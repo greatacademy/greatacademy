@@ -49,6 +49,10 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.0.0-beta.v.7",
+    "@ga/content": "workspace:*",
+    "@ga/content-chinese": "workspace:*",
+    "@ga/content-english": "workspace:*",
+    "@ga/content-math": "workspace:*",
     "@tailwindcss/vite": "4.3.3",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
