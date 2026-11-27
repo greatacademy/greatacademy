@@ -4248,6 +4248,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-corresponding-angles": {
+    intro: t(
+      "Two parallel rail tracks are crossed by a straight road. Where the road meets the first track it makes a $28^\\circ$ angle, so at the second track the angle in the same position is also $28^\\circ$.\n\nCheck: the angle beside it on the second track is $180 - 28 = 152$ degrees, the same as beside the first.\n\nIn this lesson we use corresponding angles, which are equal when lines are parallel.",
+      "两条平行的铁轨被一条笔直的公路穿过。公路与第一条铁轨相交成 $28^\\circ$ 角，所以在第二条铁轨处同一位置的角也是 $28^\\circ$。\n\n检验：第二条铁轨上与它相邻的角是 $180 - 28 = 152$ 度，与第一条铁轨上相同。\n\n本课我们利用同位角：两直线平行时同位角相等。",
+    ),
+    watch: t(
+      "Equal only when parallel: if the lines are not marked parallel, a $28^\\circ$ angle and the angle in the same position at the other line need not match.",
+      "只有平行时才相等：如果没有标明两直线平行，$28^\\circ$ 的角与另一条直线上同位置的角不一定相等。",
+    ),
+    hardWatch: t(
+      "Set the expressions equal, not adding to $180$: $(6x - 4)^\\circ$ and $(4x + 30)^\\circ$ in corresponding positions give $6x - 4 = 4x + 30$, so $x = 17$.",
+      "令两个式子相等，而不是和为 $180$：同位角 $(6x - 4)^\\circ$ 和 $(4x + 30)^\\circ$ 给出 $6x - 4 = 4x + 30$，所以 $x = 17$。",
+    ),
     tip: t(
       "When a transversal crosses parallel lines, corresponding angles sit in matching positions at each crossing, and they are equal. So if one marked angle is given, the matching one has the same measure, and no arithmetic is needed. Do not subtract from $180$; that is for angles on the same side between the lines.",
       "截线穿过平行线时，同位角位于每个交点的对应位置，而且相等。所以已知一个标出的角，对应的角度数相同，不需要计算。不要用 $180$ 去减，那是用于两线之间同旁的角。",
@@ -4258,6 +4270,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-consecutive-angles": {
+    intro: t(
+      "A ladder's two parallel rails are joined by a slanted rung. On one side of the rung, between the rails, the angle at the top rail is $112^\\circ$, so the angle at the bottom rail on that side is $180 - 112 = 68^\\circ$.\n\nCheck: $112 + 68 = 180$.\n\nIn this lesson we use consecutive interior angles, which add to $180^\\circ$ between parallel lines.",
+      "梯子的两条平行扶手被一根斜横档连接。在横档同一侧、两扶手之间，上扶手处的角是 $112^\\circ$，所以下扶手处同侧的角是 $180 - 112 = 68^\\circ$。\n\n检验：$112 + 68 = 180$。\n\n本课我们利用同旁内角：两平行线之间的同旁内角和为 $180^\\circ$。",
+    ),
+    watch: t(
+      "Same side and between the lines: angles of $20^\\circ$ and $160^\\circ$ add to $180$, but if one sits outside the parallel lines they are not consecutive interior angles.",
+      "在同侧并且在两线之间：$20^\\circ$ 和 $160^\\circ$ 的和是 $180$，但若其中一个在两平行线外侧，它们就不是同旁内角。",
+    ),
+    hardWatch: t(
+      "Add, then solve: $(5x + 12)^\\circ$ and $(2x + 7)^\\circ$ as consecutive angles give $7x + 19 = 180$, so $x = 23$, and the angles are $127^\\circ$ and $53^\\circ$.",
+      "先相加再求解：同旁内角 $(5x + 12)^\\circ$ 和 $(2x + 7)^\\circ$ 给出 $7x + 19 = 180$，所以 $x = 23$，两个角为 $127^\\circ$ 和 $53^\\circ$。",
+    ),
     tip: t(
       "Consecutive interior angles lie between the parallel lines on the same side of the transversal, and they add to $180^\\circ$. So subtract the known angle from $180$: if one is $115^\\circ$, the other is $65^\\circ$. Setting them equal is the error, which treats them as corresponding angles.",
       "同旁内角位于平行线之间、截线同一侧，它们的和是 $180^\\circ$。所以用 $180$ 减去已知角：若一个是 $115^\\circ$，另一个就是 $65^\\circ$。令它们相等就错了，那是把它们当成了同位角。",
@@ -4268,6 +4292,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-vertical-angles": {
+    intro: t(
+      "Two straight paths cross in a park. One angle between them is $14^\\circ$, so the angle directly across the crossing is also $14^\\circ$.\n\nCheck: the two angles beside it are each $180 - 14 = 166$ degrees, and $14 + 166 + 14 + 166 = 360$.\n\nIn this lesson we use vertical angles, which are always equal.",
+      "公园里两条笔直的小路相交。它们之间的一个角是 $14^\\circ$，所以交点对面的角也是 $14^\\circ$。\n\n检验：与它相邻的两个角都是 $180 - 14 = 166$ 度，而 $14 + 166 + 14 + 166 = 360$。\n\n本课我们利用对顶角：对顶角总是相等。",
+    ),
+    watch: t(
+      "Across, not beside: the angle next to $14^\\circ$ on the same line is $166^\\circ$; only the angle opposite it is $14^\\circ$.",
+      "是相对的角，不是相邻的角：同一直线上与 $14^\\circ$ 相邻的角是 $166^\\circ$；只有对面的角才是 $14^\\circ$。",
+    ),
+    hardWatch: t(
+      "Solve for $x$, then answer the question asked: vertical angles $(7x - 10)^\\circ$ and $(4x + 26)^\\circ$ give $x = 12$, and each angle is $74^\\circ$.",
+      "先解出 $x$，再回答所问：对顶角 $(7x - 10)^\\circ$ 和 $(4x + 26)^\\circ$ 给出 $x = 12$，每个角是 $74^\\circ$。",
+    ),
     tip: t(
       "Where two lines cross, the opposite angles are vertical angles and are equal. So the angle across from a marked $40^\\circ$ angle is also $40^\\circ$. An angle next to it, in contrast, is supplementary, making $140^\\circ$. Check which pair the figure marks, opposite or adjacent.",
       "两条直线相交时，相对的角是对顶角，它们相等。所以 $40^\\circ$ 角对面的角也是 $40^\\circ$。相邻的角则互补，是 $140^\\circ$。看清图中标的是哪一对：相对的还是相邻的。",
@@ -4278,6 +4314,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-problem-solving-with-corresponding-angles": {
+    intro: t(
+      "A roof truss has a horizontal beam parallel to the ground. A rafter meets the ground at $32^\\circ$, so it meets the beam at $32^\\circ$ too, and the triangle it forms with the beam and a $90^\\circ$ post has third angle $180 - 32 - 90 = 58^\\circ$.\n\nCheck: $32 + 90 + 58 = 180$.\n\nIn this lesson we carry angles between parallel lines and then use them in triangles.",
+      "屋架的一根横梁与地面平行。一根椽子与地面成 $32^\\circ$，所以与横梁也成 $32^\\circ$；它与横梁和一根 $90^\\circ$ 立柱组成的三角形，第三个角是 $180 - 32 - 90 = 58^\\circ$。\n\n检验：$32 + 90 + 58 = 180$。\n\n本课我们在平行线之间移动角，再用到三角形中。",
+    ),
+    watch: t(
+      "Move the angle first: a triangle's angle sum needs all three of its own angles, so carry the angle from the other parallel line into the triangle before subtracting from $180$.",
+      "先移动角：三角形内角和要用它自己的三个角，所以要先把另一条平行线上的角移进三角形，再用 $180$ 去减。",
+    ),
+    hardWatch: t(
+      "A supplement first, then corresponding: if the corresponding angle's neighbor is $106^\\circ$, the corresponding angle is $74^\\circ$, and $2x = 74$ gives $x = 37$.",
+      "先求补角，再用同位角：若同位角的邻角是 $106^\\circ$，同位角就是 $74^\\circ$，由 $2x = 74$ 得 $x = 37$。",
+    ),
     tip: t(
       "Move a known angle to where it is useful: the corresponding angle on the other parallel line has the same measure, and it may be inside a triangle. Then apply the angle sum. If the moved angle is $70^\\circ$ and another triangle angle is $45^\\circ$, the third is $65^\\circ$. Use both facts, in order.",
       "把已知角移到有用的地方：另一条平行线上的同位角度数相同，而它可能就在三角形内。再用内角和。若移过来的角是 $70^\\circ$，三角形另一个角是 $45^\\circ$，第三个角就是 $65^\\circ$。两个事实要依次用上。",
@@ -4288,16 +4336,40 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-interior-angles-of-triangles": {
+    intro: t(
+      "A triangular sail has angles of $90^\\circ$ at the mast and $22^\\circ$ at the top, so the third angle is $180 - 90 - 22 = 68^\\circ$.\n\nCheck: $90 + 22 + 68 = 180$.\n\nIn this lesson we use the fact that the angles of a triangle add to $180^\\circ$.",
+      "一面三角帆在桅杆处的角是 $90^\\circ$，顶端的角是 $22^\\circ$，所以第三个角是 $180 - 90 - 22 = 68^\\circ$。\n\n检验：$90 + 22 + 68 = 180$。\n\n本课我们利用三角形内角和为 $180^\\circ$。",
+    ),
+    watch: t(
+      "Subtract both known angles: with $90^\\circ$ and $22^\\circ$ given, $180 - 90 = 90$ is not the third angle until the $22$ comes off too.",
+      "两个已知角都要减：已知 $90^\\circ$ 和 $22^\\circ$ 时，$180 - 90 = 90$ 还不是第三个角，还要再减去 $22$。",
+    ),
+    hardWatch: t(
+      "Combine all the $x$ terms: angles $2x^\\circ$, $5x^\\circ$ and $40^\\circ$ give $7x + 40 = 180$, so $x = 20$, and the angles are $40$, $100$ and $40$.",
+      "合并所有含 $x$ 的项：角 $2x^\\circ$、$5x^\\circ$ 和 $40^\\circ$ 给出 $7x + 40 = 180$，所以 $x = 20$，三个角为 $40$、$100$ 和 $40$。",
+    ),
     tip: t(
       "The three angles of any triangle add to $180^\\circ$. To find the unknown, subtract the two known angles from $180$. With $62^\\circ$ and $75^\\circ$, the third is $43^\\circ$. Read the figure carefully, as a marked angle outside the triangle would not belong in this sum.",
       "任何三角形的三个内角之和都是 $180^\\circ$。要求未知角，用 $180$ 减去两个已知角。已知 $62^\\circ$ 和 $75^\\circ$，第三个角是 $43^\\circ$。看图要仔细，标在三角形外面的角不能算进这个和。",
     ),
     hardTip: t(
-      "With expressions for some angles, add all three, set the sum equal to $180$, and solve. For $x^\\circ$, $3x^\\circ$ and $80^\\circ$: $4x + 80 = 180$, so $x = 25$. Remember the plain $x$ counts as $1x$ when combining. Then check that the angles add up.",
-      "部分角用表达式表示时，把三个角相加，令和等于 $180$，再求解。对 $x^\\circ$、$3x^\\circ$ 和 $80^\\circ$：$4x + 80 = 180$，所以 $x = 25$。合并时单独的 $x$ 要算作 $1x$。最后检验三个角的和。",
+      "With expressions for some angles, add all three, set the sum equal to $180$, and solve. For $x^\\circ$, $3x^\\circ$ and $80^\\circ$: $4x + 80 = 180$, so $x = 25$. Remember the plain $x$ counts as one $x$ when combining, so $x + 3x$ is $4x$. Then check that the angles add up.",
+      "部分角用表达式表示时，把三个角相加，令和等于 $180$，再求解。对 $x^\\circ$、$3x^\\circ$ 和 $80^\\circ$：$4x + 80 = 180$，所以 $x = 25$。合并时单独的 $x$ 要算作一个 $x$，所以 $x + 3x$ 是 $4x$。最后检验三个角的和。",
     ),
   },
   "sat-exam-interior-angles-of-special-triangles": {
+    intro: t(
+      "A gable roof is an isosceles triangle with a $30^\\circ$ angle at the peak. The two equal sloping sides make the base angles equal: $\\frac{180 - 30}{2} = 75^\\circ$ each.\n\nCheck: $30 + 75 + 75 = 180$.\n\nIn this lesson we use the equal base angles of isosceles triangles.",
+      "人字形屋顶是一个等腰三角形，顶角为 $30^\\circ$。两条相等的斜边使两个底角相等：每个是 $\\frac{180 - 30}{2} = 75^\\circ$。\n\n检验：$30 + 75 + 75 = 180$。\n\n本课我们利用等腰三角形两底角相等。",
+    ),
+    watch: t(
+      "Know which angle is given: a $100^\\circ$ angle in an isosceles triangle must be the vertex angle, since two such angles would already pass $180$.",
+      "看清已知的是哪个角：等腰三角形中 $100^\\circ$ 的角只能是顶角，因为两个这样的角就超过 $180$ 了。",
+    ),
+    hardWatch: t(
+      "An equilateral triangle is isosceles every way: all three angles are equal, so each is $\\frac{180}{3} = 60^\\circ$.",
+      "等边三角形从哪边看都是等腰的：三个角都相等，每个是 $\\frac{180}{3} = 60^\\circ$。",
+    ),
     tip: t(
       "In an isosceles triangle, the angles opposite the equal sides are equal. Given the vertex angle, subtract it from $180$ and split the rest evenly. With a vertex angle of $40^\\circ$, each base angle is $\\frac{140}{2} = 70^\\circ$. Forgetting to halve is the trap.",
       "等腰三角形中，等边所对的角相等。已知顶角时，用 $180$ 减去它，再把余下的平分。顶角为 $40^\\circ$ 时，每个底角是 $\\frac{140}{2} = 70^\\circ$。这里的陷阱是忘了除以 $2$。",
@@ -4308,6 +4380,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-exterior-angles-of-triangles": {
+    intro: t(
+      "A triangular garden has angles of $35^\\circ$ and $80^\\circ$. Extending one side past the third corner makes an exterior angle of $35 + 80 = 115^\\circ$.\n\nCheck: the third interior angle is $180 - 35 - 80 = 65$, and $65 + 115 = 180$ on the straight line.\n\nIn this lesson we use the exterior angle theorem: an exterior angle equals the two remote interior angles together.",
+      "一块三角形花园的两个角是 $35^\\circ$ 和 $80^\\circ$。把一边延长越过第三个角，形成的外角是 $35 + 80 = 115^\\circ$。\n\n检验：第三个内角是 $180 - 35 - 80 = 65$，在直线上 $65 + 115 = 180$。\n\n本课我们利用外角定理：外角等于两个不相邻内角之和。",
+    ),
+    watch: t(
+      "Use the remote angles, not the neighbor: the exterior angle at a corner is $180$ minus the interior angle there, which equals the other two angles added.",
+      "用不相邻的内角，而不是相邻的那个：某顶点处的外角等于 $180$ 减去该处内角，也就等于另外两个角之和。",
+    ),
+    hardWatch: t(
+      "Set the sum equal to the exterior angle: remote angles $3x^\\circ$ and $(x + 18)^\\circ$ with exterior angle $130^\\circ$ give $4x + 18 = 130$, so $x = 28$.",
+      "令两角之和等于外角：不相邻内角 $3x^\\circ$ 和 $(x + 18)^\\circ$、外角 $130^\\circ$ 给出 $4x + 18 = 130$，所以 $x = 28$。",
+    ),
     tip: t(
       "An exterior angle of a triangle equals the sum of the two interior angles not next to it. So with remote angles of $50^\\circ$ and $65^\\circ$, the exterior angle at the third vertex is $115^\\circ$. You need not find the third interior angle, which is the supplement and a tempting wrong answer.",
       "三角形的外角等于与它不相邻的两个内角之和。所以两个不相邻的内角为 $50^\\circ$ 和 $65^\\circ$ 时，第三个顶点处的外角是 $115^\\circ$。不必求第三个内角，它与外角互补，是个诱人的错误答案。",
@@ -4318,6 +4402,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-with-multiple-triangles": {
+    intro: t(
+      "Two straight braces cross to make a bow-tie shape. In the top triangle the angles at the ends are $65^\\circ$ and $75^\\circ$, so the angle at the crossing is $40^\\circ$. The bottom triangle shares it as a vertical angle, so with $50^\\circ$ at one end its last angle is $180 - 40 - 50 = 90^\\circ$.\n\nCheck: $40 + 50 + 90 = 180$.\n\nIn this lesson we pass angles from one triangle to another.",
+      "两根笔直的支撑杆交叉成蝴蝶结形。上面的三角形两端的角是 $65^\\circ$ 和 $75^\\circ$，所以交点处的角是 $40^\\circ$。下面的三角形以对顶角共享它，一端为 $50^\\circ$，所以最后一个角是 $180 - 40 - 50 = 90^\\circ$。\n\n检验：$40 + 50 + 90 = 180$。\n\n本课我们把角从一个三角形传到另一个三角形。",
+    ),
+    watch: t(
+      "Find the link angle: the angle the triangles share, by vertical angles or a common side, has to be found before the second triangle can be solved.",
+      "先求连接的角：两个三角形共有的角，无论来自对顶角还是公共边，都要先求出来，才能解第二个三角形。",
+    ),
+    hardWatch: t(
+      "Two triangles hold $360^\\circ$: a quadrilateral split by a diagonal into two triangles has angles adding to $2 \\times 180 = 360$, so known angles of $70$, $95$ and $110$ leave $85$ for the fourth.",
+      "两个三角形共有 $360^\\circ$：被一条对角线分成两个三角形的四边形，内角和为 $2 \\times 180 = 360$，已知 $70$、$95$ 和 $110$，第四个角是 $85$。",
+    ),
     tip: t(
       "When two triangles meet at a point, the vertical angles at that crossing are equal and connect them. Find the shared angle from the first triangle by the angle sum, then use it in the second. If one triangle has angles $50^\\circ$ and $60^\\circ$, the crossing angle is $70^\\circ$, and with $45^\\circ$ the last angle is $65^\\circ$.",
       "两个三角形交于一点时，交点处的对顶角相等，把它们联系起来。先用内角和从第一个三角形求出这个角，再用到第二个三角形。若一个三角形有 $50^\\circ$ 和 $60^\\circ$，交点处的角是 $70^\\circ$，再加上 $45^\\circ$，最后一个角就是 $65^\\circ$。",
@@ -4328,6 +4424,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-interior-and-exterior-angles-in-connected-triangles": {
+    intro: t(
+      "A support wire runs from the top of a pole to a point on the ground between the pole and a stake. In the small triangle by the pole the angles are $90^\\circ$ and $54^\\circ$, so the wire meets the ground at $36^\\circ$ there and at $180 - 36 = 144^\\circ$ on the other side.\n\nCheck: $144 = 90 + 54$, the exterior angle theorem.\n\nIn this lesson we use angles inside and outside triangles that share a side.",
+      "一根支撑线从电线杆顶端拉到杆与木桩之间的地面上。靠杆的小三角形中两个角是 $90^\\circ$ 和 $54^\\circ$，所以线在这一侧与地面成 $36^\\circ$，在另一侧成 $180 - 36 = 144^\\circ$。\n\n检验：$144 = 90 + 54$，符合外角定理。\n\n本课我们利用共边三角形内外的角。",
+    ),
+    watch: t(
+      "One angle, two triangles: the angle where the segment meets the base is interior to one triangle and, as its supplement, interior to the other.",
+      "一个点处的角属于两个三角形：线段与底边相交处的角是一个三角形的内角，它的补角是另一个三角形的内角。",
+    ),
+    hardWatch: t(
+      "Add the split angle: if a segment splits a $70^\\circ$ angle into $45^\\circ$ and $25^\\circ$, the large triangle uses the whole $70^\\circ$.",
+      "被分开的角要合起来：若一条线段把 $70^\\circ$ 的角分成 $45^\\circ$ 和 $25^\\circ$，大三角形要用整个 $70^\\circ$。",
+    ),
     tip: t(
       "If a point lies on a side of a triangle, a segment from it creates a smaller triangle. The angle on the far side of that segment is an exterior angle of the smaller triangle, and equals the sum of its two remote angles. With remote angles of $35^\\circ$ and $25^\\circ$, it is $60^\\circ$.",
       "若一点在三角形的一条边上，从它引出的线段形成一个较小的三角形。线段另一侧的角是这个小三角形的外角，等于它的两个不相邻内角之和。不相邻的内角为 $35^\\circ$ 和 $25^\\circ$ 时，这个角就是 $60^\\circ$。",
@@ -4338,6 +4446,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-areas-of-rectangles-and-squares": {
+    intro: t(
+      "A rug is $3$ meters long and $1.5$ meters wide, so it covers $3 \\times 1.5 = 4.5$ square meters.\n\nCheck: $\\frac{4.5}{3} = 1.5$, the width.\n\nIn this lesson we find areas of rectangles and squares.",
+      "一块地毯长 $3$ 米、宽 $1.5$ 米，所以覆盖 $3 \\times 1.5 = 4.5$ 平方米。\n\n检验：$\\frac{4.5}{3} = 1.5$，正是宽。\n\n本课我们求矩形和正方形的面积。",
+    ),
+    watch: t(
+      "Area is square units: a square of area $49$ has side $\\sqrt{49} = 7$, not $\\frac{49}{4}$, which is a quarter of the area.",
+      "面积用平方单位：面积为 $49$ 的正方形边长是 $\\sqrt{49} = 7$，不是面积的四分之一 $\\frac{49}{4}$。",
+    ),
+    hardWatch: t(
+      "Same perimeter, different area: a $5$ by $5$ square and a $7$ by $3$ rectangle both have perimeter $20$, but their areas are $25$ and $21$.",
+      "周长相同，面积不同：$5$ 乘 $5$ 的正方形和 $7$ 乘 $3$ 的矩形周长都是 $20$，面积却分别是 $25$ 和 $21$。",
+    ),
     tip: t(
       "The area of a rectangle is its length times its width, in square units. A $9$ by $5$ rectangle has area $45$. Adding the sides instead gives half of the perimeter, a typical wrong option, so check whether the question wants the space inside or the distance around.",
       "矩形的面积等于长乘宽，单位是平方单位。$9$ 乘 $5$ 的矩形面积是 $45$。把边相加得到的是周长的一半，这是典型的错误选项，所以要看清问的是内部的面积还是周围的长度。",
@@ -4348,6 +4468,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-perimeters-of-squares-rectangles-and-triangles": {
+    intro: t(
+      "A fence goes around a triangular plot with sides $9$, $12$ and $15$ meters, so it needs $9 + 12 + 15 = 36$ meters.\n\nCheck: walking each side once returns to the start after $36$ meters.\n\nIn this lesson we find perimeters of squares, rectangles and triangles.",
+      "在一块三边为 $9$、$12$ 和 $15$ 米的三角形地周围建围栏，需要 $9 + 12 + 15 = 36$ 米。\n\n检验：每条边走一遍，走完 $36$ 米回到起点。\n\n本课我们求正方形、矩形和三角形的周长。",
+    ),
+    watch: t(
+      "Every side counts: a rectangle has two lengths and two widths, so $2(l + w)$, not $l + w$.",
+      "每条边都要算：矩形有两条长和两条宽，所以是 $2(l + w)$，而不是 $l + w$。",
+    ),
+    hardWatch: t(
+      "Name the unknown, then use it: a square of perimeter $52$ has side $\\frac{52}{4} = 13$, so its area is $169$.",
+      "先设未知数再用它：周长为 $52$ 的正方形边长为 $\\frac{52}{4} = 13$，所以面积是 $169$。",
+    ),
     tip: t(
       "A perimeter is the distance around, so add all the sides. A rectangle has two pairs of equal sides, giving $2(\\ell + w)$. A $9$ by $5$ rectangle has perimeter $28$. Adding only two sides gives half the answer, and multiplying gives the area; both appear as distractors.",
       "周长是周围一圈的长度，所以把所有边相加。矩形有两组相等的边，周长是 $2(\\ell + w)$。$9$ 乘 $5$ 的矩形周长是 $28$。只加两条边得到一半，相乘得到面积，两者都是干扰项。",
@@ -4358,6 +4490,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-areas-in-the-coordinate-plane": {
+    intro: t(
+      "On a city map a park has corners at $(1, 2)$, $(7, 2)$, $(7, 6)$ and $(1, 6)$, so it is $7 - 1 = 6$ blocks wide and $6 - 2 = 4$ blocks tall, an area of $24$ square blocks.\n\nCheck: the opposite sides, from $(1, 6)$ to $(7, 6)$ and from $(1, 2)$ to $(1, 6)$, also measure $6$ and $4$.\n\nIn this lesson we find lengths and areas from coordinates.",
+      "城市地图上一个公园的四角为 $(1, 2)$、$(7, 2)$、$(7, 6)$ 和 $(1, 6)$，所以宽 $7 - 1 = 6$ 个街区，高 $6 - 2 = 4$ 个街区，面积是 $24$ 平方街区。\n\n检验：对边从 $(1, 6)$ 到 $(7, 6)$、从 $(1, 2)$ 到 $(1, 6)$，同样长 $6$ 和 $4$。\n\n本课我们由坐标求长度和面积。",
+    ),
+    watch: t(
+      "Subtract a negative carefully: from $x = -3$ to $x = 4$ is $4 - (-3) = 7$ units, not $1$.",
+      "减去负数要小心：从 $x = -3$ 到 $x = 4$ 是 $4 - (-3) = 7$ 个单位，不是 $1$。",
+    ),
+    hardWatch: t(
+      "The height is straight up from the base: a triangle with base from $(0, 0)$ to $(8, 0)$ and top at $(11, 5)$ still has height $5$ and area $20$.",
+      "高是从底边竖直向上的距离：底边从 $(0, 0)$ 到 $(8, 0)$、顶点在 $(11, 5)$ 的三角形，高仍是 $5$，面积是 $20$。",
+    ),
     tip: t(
       "For a rectangle with sides parallel to the axes, each side length is the difference of the coordinates that change: subtract the $x$-values for one side and the $y$-values for the other. Vertices at $(-2, 1)$, $(4, 1)$ and $(4, 6)$ give sides $6$ and $5$, so the area is $30$. Subtract negatives carefully.",
       "边与坐标轴平行的矩形，每条边的长度等于变化的那个坐标之差：用 $x$ 值相减得一条边，用 $y$ 值相减得另一条。顶点 $(-2, 1)$、$(4, 1)$ 和 $(4, 6)$ 给出边长 $6$ 和 $5$，面积是 $30$。减负数时要小心。",
@@ -4368,6 +4512,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-constructing-functions-representing-area-and-perimeter": {
+    intro: t(
+      "A poster is $x$ inches wide and twice as long, so its area is $A(x) = x \\times 2x = 2x^2$ square inches.\n\nCheck: a $10$-inch-wide poster is $20$ inches long, area $200$, and $2 \\times 10^2 = 200$.\n\nIn this lesson we write area and perimeter as functions of one side.",
+      "一张海报宽 $x$ 英寸，长是宽的两倍，所以面积为 $A(x) = x \\times 2x = 2x^2$ 平方英寸。\n\n检验：宽 $10$ 英寸的海报长 $20$ 英寸，面积 $200$，而 $2 \\times 10^2 = 200$。\n\n本课我们把面积和周长写成一条边的函数。",
+    ),
+    watch: t(
+      "Area multiplies; perimeter adds: a rectangle $x$ wide and $x - 3$ long has area $x(x - 3)$ and perimeter $2x + 2(x - 3) = 4x - 6$.",
+      "面积相乘，周长相加：宽 $x$、长 $x - 3$ 的矩形面积为 $x(x - 3)$，周长为 $2x + 2(x - 3) = 4x - 6$。",
+    ),
+    hardWatch: t(
+      "Half the perimeter: a rectangle with perimeter $50$ and width $x$ has length $25 - x$, because width plus length is half of $50$.",
+      "周长的一半：周长为 $50$、宽为 $x$ 的矩形长为 $25 - x$，因为宽加长是 $50$ 的一半。",
+    ),
     tip: t(
       "Write each side in terms of the variable, then multiply for area. If the width is $x$ and the length is $9$ more, then $A(x) = x(x + 9)$. A function for area must have two factors with $x$, so forms such as $2x + 9$, which is linear, cannot describe the space inside.",
       "用变量表示每条边，再相乘得到面积。若宽为 $x$，长比宽多 $9$，则 $A(x) = x(x + 9)$。面积函数必须有两个含 $x$ 的因式，所以 $2x + 9$ 这种线性形式不可能表示内部的面积。",
@@ -4378,6 +4534,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-areas-of-right-triangles": {
+    intro: t(
+      "A corner shelf is a right triangle with legs of $40$ and $25$ centimeters along the two walls, so its area is $\\frac{1}{2} \\times 40 \\times 25 = 500$ square centimeters.\n\nCheck: two shelves would fill a $40$ by $25$ rectangle of area $1000$.\n\nIn this lesson we use the legs of a right triangle as its base and height.",
+      "一块墙角搁板是直角三角形，沿两面墙的直角边分别为 $40$ 和 $25$ 厘米，所以面积为 $\\frac{1}{2} \\times 40 \\times 25 = 500$ 平方厘米。\n\n检验：两块搁板拼成 $40$ 乘 $25$ 的矩形，面积 $1000$。\n\n本课我们把直角三角形的两条直角边当作底和高。",
+    ),
+    watch: t(
+      "The hypotenuse is not a height: in a $9$-$12$-$15$ triangle the area is $\\frac{1}{2} \\times 9 \\times 12 = 54$, not $\\frac{1}{2} \\times 9 \\times 15$.",
+      "斜边不是高：$9$-$12$-$15$ 三角形的面积是 $\\frac{1}{2} \\times 9 \\times 12 = 54$，不是 $\\frac{1}{2} \\times 9 \\times 15$。",
+    ),
+    hardWatch: t(
+      "Find the missing leg first: with a leg of $20$ and hypotenuse $29$, the other leg is $\\sqrt{841 - 400} = 21$ and the area is $210$.",
+      "先求缺少的直角边：一条直角边为 $20$、斜边为 $29$ 时，另一条直角边是 $\\sqrt{841 - 400} = 21$，面积为 $210$。",
+    ),
     tip: t(
       "The legs of a right triangle are perpendicular, so one is the base and the other the height: the area is half of their product. Legs of $10$ and $7$ give an area of $35$. Omitting the half gives the area of a whole rectangle, which is the usual wrong choice.",
       "直角三角形的两条直角边互相垂直，一条作底、一条作高，面积是它们乘积的一半。直角边为 $10$ 和 $7$ 时，面积是 $35$。漏掉一半得到的是整个矩形的面积，这是常见的错误选择。",
@@ -4388,6 +4556,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-pythagorean-theorem": {
+    intro: t(
+      "A TV screen is $48$ inches wide and $20$ inches tall. Its diagonal is $\\sqrt{48^2 + 20^2} = \\sqrt{2304 + 400} = \\sqrt{2704} = 52$ inches.\n\nCheck: $52^2 = 2704$.\n\nIn this lesson we use $a^2 + b^2 = c^2$ to find a missing side of a right triangle.",
+      "一块电视屏幕宽 $48$ 英寸、高 $20$ 英寸。它的对角线长 $\\sqrt{48^2 + 20^2} = \\sqrt{2304 + 400} = \\sqrt{2704} = 52$ 英寸。\n\n检验：$52^2 = 2704$。\n\n本课我们用 $a^2 + b^2 = c^2$ 求直角三角形的缺失边。",
+    ),
+    watch: t(
+      "The longest side is $c$: in $a^2 + b^2 = c^2$, $c$ is the hypotenuse, across from the right angle, so legs $6$ and $10$ cannot have hypotenuse $8$.",
+      "最长边才是 $c$：在 $a^2 + b^2 = c^2$ 中，$c$ 是直角所对的斜边，所以直角边 $6$ 和 $10$ 不可能配斜边 $8$。",
+    ),
+    hardWatch: t(
+      "Not every answer is whole: legs $2$ and $3$ give a hypotenuse of $\\sqrt{13}$, which stays as a root.",
+      "答案不一定是整数：直角边 $2$ 和 $3$ 的斜边是 $\\sqrt{13}$，保留根号即可。",
+    ),
     tip: t(
       "In a right triangle, the squares of the legs add up to the square of the hypotenuse: $a^2 + b^2 = c^2$. For legs $8$ and $15$: $64 + 225 = 289$, so $c = 17$. Adding the legs directly gives $23$, which exceeds any possible hypotenuse here; remember to take the root.",
       "在直角三角形中，两条直角边的平方和等于斜边的平方：$a^2 + b^2 = c^2$。直角边为 $8$ 和 $15$ 时：$64 + 225 = 289$，所以 $c = 17$。直接把直角边相加得 $23$，这不可能是斜边；记得开方。",
@@ -4398,6 +4578,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-modeling-situations-using-the-pythagorean-theorem": {
+    intro: t(
+      "A kite string is $65$ meters long, and the kite is directly above a point $33$ meters away. The height is $\\sqrt{65^2 - 33^2} = \\sqrt{4225 - 1089} = \\sqrt{3136} = 56$ meters.\n\nCheck: $33^2 + 56^2 = 1089 + 3136 = 4225 = 65^2$.\n\nIn this lesson we find the right triangle hiding in a real situation.",
+      "风筝线长 $65$ 米，风筝正好在 $33$ 米外一点的正上方。高度为 $\\sqrt{65^2 - 33^2} = \\sqrt{4225 - 1089} = \\sqrt{3136} = 56$ 米。\n\n检验：$33^2 + 56^2 = 1089 + 3136 = 4225 = 65^2$。\n\n本课我们找出实际情境中隐藏的直角三角形。",
+    ),
+    watch: t(
+      "Find the right angle: a wall and the floor, or north and east, meet at a right angle; the slanted path, ladder or string is the hypotenuse.",
+      "先找直角：墙和地面、正北和正东都成直角；斜的路径、梯子或线是斜边。",
+    ),
+    hardWatch: t(
+      "Straight-line distance is shorter: walking $9$ blocks south and $40$ blocks west covers $49$ blocks, but the distance back is only $41$.",
+      "直线距离更短：向南走 $9$ 个街区、向西走 $40$ 个街区共走了 $49$ 个街区，但离起点只有 $41$。",
+    ),
     tip: t(
       "Movements at right angles, such as north then east, form the legs of a right triangle, and the straight-line distance back is the hypotenuse. A walk of $6$ blocks north and $8$ east ends $10$ blocks away. Adding the two lengths gives the distance walked, not the distance from the start.",
       "互相垂直的移动，比如先向北再向东，构成直角三角形的两条直角边，回到起点的直线距离就是斜边。向北走 $6$ 个街区、向东走 $8$ 个街区，离起点 $10$ 个街区。两段相加得到的是走过的路程，不是离起点的距离。",
@@ -4408,6 +4600,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-problem-solving-with-isosceles-right-triangles": {
+    intro: t(
+      "A square tile has sides of $12$ centimeters. Its diagonal cuts it into two isosceles right triangles, and the diagonal is $12\\sqrt{2}$ centimeters.\n\nCheck: $(12\\sqrt{2})^2 = 288 = 12^2 + 12^2$.\n\nIn this lesson we use the $1 : 1 : \\sqrt{2}$ sides of a $45$-$45$-$90$ triangle.",
+      "一块正方形瓷砖边长 $12$ 厘米。对角线把它分成两个等腰直角三角形，对角线长 $12\\sqrt{2}$ 厘米。\n\n检验：$(12\\sqrt{2})^2 = 288 = 12^2 + 12^2$。\n\n本课我们利用 $45$-$45$-$90$ 三角形三边之比 $1 : 1 : \\sqrt{2}$。",
+    ),
+    watch: t(
+      "Multiply or divide by $\\sqrt{2}$: from leg to hypotenuse multiply, so leg $1$ gives $\\sqrt{2}$; from hypotenuse to leg divide, so hypotenuse $1$ gives $\\frac{\\sqrt{2}}{2}$.",
+      "乘还是除以 $\\sqrt{2}$：由直角边求斜边要乘，直角边 $1$ 得 $\\sqrt{2}$；由斜边求直角边要除，斜边 $1$ 得 $\\frac{\\sqrt{2}}{2}$。",
+    ),
+    hardWatch: t(
+      "The area comes from the legs: a hypotenuse of $10$ gives legs $5\\sqrt{2}$ and area $\\frac{1}{2}(5\\sqrt{2})^2 = 25$, a quarter of the hypotenuse squared.",
+      "面积要用直角边：斜边为 $10$ 时直角边是 $5\\sqrt{2}$，面积为 $\\frac{1}{2}(5\\sqrt{2})^2 = 25$，是斜边平方的四分之一。",
+    ),
     tip: t(
       "In a $45$-$45$-$90$ triangle, the two legs are equal and the hypotenuse is a leg times $\\sqrt{2}$. With legs of $7$, the hypotenuse is $7\\sqrt{2}$. This follows from $7^2 + 7^2 = 2 \\cdot 7^2$. Doubling the leg, which gives $14$, is the common wrong option.",
       "在 $45$-$45$-$90$ 三角形中，两条直角边相等，斜边等于直角边乘 $\\sqrt{2}$。直角边为 $7$ 时，斜边是 $7\\sqrt{2}$。这来自 $7^2 + 7^2 = 2 \\cdot 7^2$。把直角边加倍得 $14$ 是常见的错误选项。",
@@ -4418,6 +4622,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-problem-solving-with-special-triangles": {
+    intro: t(
+      "A ramp rises at $30^\\circ$ and is $1.6$ meters long along its slope. The rise, opposite $30^\\circ$, is half of that: $0.8$ meters, and the run is $0.8\\sqrt{3}$ meters.\n\nCheck: $0.8^2 + (0.8\\sqrt{3})^2 = 0.64 + 1.92 = 2.56 = 1.6^2$.\n\nIn this lesson we use the $1 : \\sqrt{3} : 2$ sides of a $30$-$60$-$90$ triangle.",
+      "一条坡道倾角为 $30^\\circ$，沿坡长 $1.6$ 米。升高的部分对着 $30^\\circ$，是坡长的一半：$0.8$ 米，水平距离为 $0.8\\sqrt{3}$ 米。\n\n检验：$0.8^2 + (0.8\\sqrt{3})^2 = 0.64 + 1.92 = 2.56 = 1.6^2$。\n\n本课我们利用 $30$-$60$-$90$ 三角形三边之比 $1 : \\sqrt{3} : 2$。",
+    ),
+    watch: t(
+      "Match each side to its angle: the shortest side is opposite $30^\\circ$, the $\\sqrt{3}$ side is opposite $60^\\circ$, and the hypotenuse is opposite $90^\\circ$.",
+      "每条边对应它所对的角：最短边对着 $30^\\circ$，$\\sqrt{3}$ 倍的边对着 $60^\\circ$，斜边对着 $90^\\circ$。",
+    ),
+    hardWatch: t(
+      "Start from the long leg by dividing: a side of $9$ opposite $60^\\circ$ gives a short side of $\\frac{9}{\\sqrt{3}} = 3\\sqrt{3}$ and a hypotenuse of $6\\sqrt{3}$.",
+      "由长直角边出发要除：$60^\\circ$ 所对的边为 $9$ 时，短边是 $\\frac{9}{\\sqrt{3}} = 3\\sqrt{3}$，斜边是 $6\\sqrt{3}$。",
+    ),
     tip: t(
       "A $30$-$60$-$90$ triangle has sides in the ratio $1 : \\sqrt{3} : 2$. The shortest side, opposite $30^\\circ$, is half the hypotenuse. So a short side of $6$ gives a hypotenuse of $12$. Do not mix in $\\sqrt{3}$ here; it belongs to the middle side only.",
       "$30$-$60$-$90$ 三角形的三边之比是 $1 : \\sqrt{3} : 2$。$30^\\circ$ 所对的最短边是斜边的一半。所以短边为 $6$ 时，斜边是 $12$。这里不要掺入 $\\sqrt{3}$，它只属于中间那条边。",
@@ -4428,6 +4644,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-further-problem-solving-with-special-triangles": {
+    intro: t(
+      "A road sign is an equilateral triangle with sides of $90$ centimeters. Its height splits it into two $30$-$60$-$90$ triangles with short leg $45$, so the height is $45\\sqrt{3}$ centimeters.\n\nCheck: $45^2 + (45\\sqrt{3})^2 = 2025 + 6075 = 8100 = 90^2$.\n\nIn this lesson we find heights and areas of equilateral triangles.",
+      "一块路标是边长 $90$ 厘米的等边三角形。它的高把它分成两个短直角边为 $45$ 的 $30$-$60$-$90$ 三角形，所以高是 $45\\sqrt{3}$ 厘米。\n\n检验：$45^2 + (45\\sqrt{3})^2 = 2025 + 6075 = 8100 = 90^2$。\n\n本课我们求等边三角形的高和面积。",
+    ),
+    watch: t(
+      "Halve the side first: an equilateral triangle of side $s$ has height $\\frac{s}{2}\\sqrt{3}$, not $s\\sqrt{3}$; for side $7$ that is $\\frac{7\\sqrt{3}}{2}$.",
+      "先取边长的一半：边长为 $s$ 的等边三角形高为 $\\frac{s}{2}\\sqrt{3}$，不是 $s\\sqrt{3}$；边长 $7$ 时高为 $\\frac{7\\sqrt{3}}{2}$。",
+    ),
+    hardWatch: t(
+      "Use the shortcut and check it: the area is $\\frac{\\sqrt{3}}{4}s^2$, so side $10$ gives $25\\sqrt{3}$, the same as $\\frac{1}{2} \\times 10 \\times 5\\sqrt{3}$.",
+      "用公式并验证：面积为 $\\frac{\\sqrt{3}}{4}s^2$，边长 $10$ 得 $25\\sqrt{3}$，与 $\\frac{1}{2} \\times 10 \\times 5\\sqrt{3}$ 相同。",
+    ),
     tip: t(
       "An altitude of an equilateral triangle splits it into two $30$-$60$-$90$ triangles, whose short side is half the side length. The height is that half times $\\sqrt{3}$, so $h = \\frac{s\\sqrt{3}}{2}$. For side $8$: $h = 4\\sqrt{3}$. Using the full side as the short leg doubles the answer.",
       "等边三角形的高把它分成两个 $30$-$60$-$90$ 三角形，短边是边长的一半。高等于这一半乘 $\\sqrt{3}$，所以 $h = \\frac{s\\sqrt{3}}{2}$。边长为 $8$ 时：$h = 4\\sqrt{3}$。把整条边当作短直角边，答案就翻倍了。",
@@ -4438,6 +4666,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-right-triangle-problems-by-manipulating-radicals": {
+    intro: t(
+      "A right triangle has legs of $\\sqrt{11}$ and $5$. Its hypotenuse is $\\sqrt{(\\sqrt{11})^2 + 5^2} = \\sqrt{11 + 25} = \\sqrt{36} = 6$.\n\nCheck: $6^2 - 5^2 = 11 = (\\sqrt{11})^2$.\n\nIn this lesson we square and simplify radicals inside the Pythagorean theorem.",
+      "一个直角三角形的直角边为 $\\sqrt{11}$ 和 $5$。斜边为 $\\sqrt{(\\sqrt{11})^2 + 5^2} = \\sqrt{11 + 25} = \\sqrt{36} = 6$。\n\n检验：$6^2 - 5^2 = 11 = (\\sqrt{11})^2$。\n\n本课我们在勾股定理中对根式平方并化简。",
+    ),
+    watch: t(
+      "Square the whole side: $(4\\sqrt{3})^2 = 16 \\times 3 = 48$, not $4 \\times 3 = 12$ and not $16\\sqrt{3}$.",
+      "整条边都要平方：$(4\\sqrt{3})^2 = 16 \\times 3 = 48$，不是 $4 \\times 3 = 12$，也不是 $16\\sqrt{3}$。",
+    ),
+    hardWatch: t(
+      "Simplify the root at the end: legs $\\sqrt{8}$ and $\\sqrt{10}$ give a hypotenuse of $\\sqrt{18} = 3\\sqrt{2}$.",
+      "最后化简根式：直角边 $\\sqrt{8}$ 和 $\\sqrt{10}$ 的斜边是 $\\sqrt{18} = 3\\sqrt{2}$。",
+    ),
     tip: t(
       "Squaring a product with a radical squares both factors: $(a\\sqrt{b})^2 = a^2 b$. Apply it to each leg, then add. For legs $3\\sqrt{5}$ and $\\sqrt{5}$: $45 + 5 = 50$. Forgetting to square the outside number, or keeping the radical, gives the wrong sum.",
       "含根式的乘积平方时，两个因数都要平方：$(a\\sqrt{b})^2 = a^2 b$。对每条直角边都这样算，再相加。直角边为 $3\\sqrt{5}$ 和 $\\sqrt{5}$：$45 + 5 = 50$。忘了把外面的数平方，或者保留根号，和就错了。",
@@ -4448,16 +4688,40 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-radians": {
+    intro: t(
+      "A clock's minute hand turns $360^\\circ$ in an hour, so in $5$ minutes it turns $30^\\circ$, which is $30 \\times \\frac{\\pi}{180} = \\frac{\\pi}{6}$ radians.\n\nCheck: $\\frac{\\pi}{6} \\times \\frac{180}{\\pi} = 30$.\n\nIn this lesson we convert between degrees and radians.",
+      "钟表的分针一小时转 $360^\\circ$，所以 $5$ 分钟转 $30^\\circ$，即 $30 \\times \\frac{\\pi}{180} = \\frac{\\pi}{6}$ 弧度。\n\n检验：$\\frac{\\pi}{6} \\times \\frac{180}{\\pi} = 30$。\n\n本课我们在度和弧度之间换算。",
+    ),
+    watch: t(
+      "Simplify fully: $50^\\circ$ is $\\frac{50\\pi}{180} = \\frac{5\\pi}{18}$ radians; an unsimplified fraction may not match any option.",
+      "要约分到底：$50^\\circ$ 是 $\\frac{50\\pi}{180} = \\frac{5\\pi}{18}$ 弧度；没约分的分数可能和任何选项都对不上。",
+    ),
+    hardWatch: t(
+      "A radian measure without $\\pi$ is still radians: $2$ radians is $2 \\times \\frac{180}{\\pi} \\approx 114.6^\\circ$, not $360^\\circ$.",
+      "不带 $\\pi$ 的弧度仍是弧度：$2$ 弧度是 $2 \\times \\frac{180}{\\pi} \\approx 114.6^\\circ$，不是 $360^\\circ$。",
+    ),
     tip: t(
       "Since $180^\\circ$ equals $\\pi$ radians, convert degrees to radians by multiplying by $\\frac{\\pi}{180}$, then simplify the fraction. So $45^\\circ$ is $\\frac{\\pi}{4}$ radians, and $150^\\circ$ is $\\frac{5\\pi}{6}$. Using the reciprocal fraction leaves a $\\pi$ in the wrong place, which marks an incorrect option.",
       "因为 $180^\\circ$ 等于 $\\pi$ 弧度，所以把度化为弧度要乘 $\\frac{\\pi}{180}$，再约分。所以 $45^\\circ$ 是 $\\frac{\\pi}{4}$ 弧度，$150^\\circ$ 是 $\\frac{5\\pi}{6}$。用了倒数，$\\pi$ 就会出现在错误的位置，这正是错误选项的特征。",
     ),
     hardTip: t(
-      "To go back to degrees, multiply radians by $\\frac{180}{\\pi}$, so that $\\pi$ cancels. So $\\frac{3\\pi}{4}$ radians is $\\frac{3}{4} \\cdot 180 = 135^\\circ$. A quick way is to replace $\\pi$ by $180$ and simplify. If a $\\pi$ survives in your answer, the conversion went the wrong way.",
-      "要换回度，把弧度乘 $\\frac{180}{\\pi}$，使 $\\pi$ 约去。所以 $\\frac{3\\pi}{4}$ 弧度是 $\\frac{3}{4} \\cdot 180 = 135^\\circ$。快捷做法是把 $\\pi$ 换成 $180$ 再化简。如果答案里还留着 $\\pi$，说明换算方向错了。",
+      "To go back to degrees, multiply radians by $\\frac{180}{\\pi}$, so that $\\pi$ cancels. So $\\frac{3\\pi}{4}$ radians is $\\frac{3}{4} \\times 180 = 135^\\circ$. A quick way is to replace $\\pi$ by $180$ and simplify. If a $\\pi$ survives in your answer, the conversion went the wrong way.",
+      "要换回度，把弧度乘 $\\frac{180}{\\pi}$，使 $\\pi$ 约去。所以 $\\frac{3\\pi}{4}$ 弧度是 $\\frac{3}{4} \\times 180 = 135^\\circ$。快捷做法是把 $\\pi$ 换成 $180$ 再化简。如果答案里还留着 $\\pi$，说明换算方向错了。",
     ),
   },
   "sat-exam-arc-lengths-of-sectors": {
+    intro: t(
+      "A pizza of radius $9$ inches is cut into $8$ equal slices, each with a $45^\\circ$ angle. The crust on one slice is $\\frac{45}{360} \\times 2\\pi \\times 9 = \\frac{9\\pi}{4}$ inches.\n\nCheck: $8 \\times \\frac{9\\pi}{4} = 18\\pi$, the whole circumference.\n\nIn this lesson we find arc lengths as a fraction of the circumference.",
+      "一张半径 $9$ 英寸的比萨被切成 $8$ 块相等的扇形，每块圆心角 $45^\\circ$。一块上的饼边长 $\\frac{45}{360} \\times 2\\pi \\times 9 = \\frac{9\\pi}{4}$ 英寸。\n\n检验：$8 \\times \\frac{9\\pi}{4} = 18\\pi$，正是整个周长。\n\n本课我们把弧长看作周长的一部分来求。",
+    ),
+    watch: t(
+      "Circumference, not area: an arc is part of $2\\pi r$; using $\\pi r^2$ gives the area of the sector instead.",
+      "用周长，不用面积：弧是 $2\\pi r$ 的一部分；用 $\\pi r^2$ 得到的是扇形面积。",
+    ),
+    hardWatch: t(
+      "$s = r\\theta$ needs radians: an angle of $60^\\circ$ must become $\\frac{\\pi}{3}$ first, so radius $6$ gives $2\\pi$, not $360$.",
+      "$s = r\\theta$ 要用弧度：$60^\\circ$ 要先化为 $\\frac{\\pi}{3}$，半径 $6$ 时弧长为 $2\\pi$，不是 $360$。",
+    ),
     tip: t(
       "An arc is the same fraction of the circumference as its central angle is of the full circle: $\\text{arc} = \\frac{\\theta}{360} \\cdot 2\\pi r$. For radius $12$ and angle $60^\\circ$: $\\frac{1}{6}(24\\pi) = 4\\pi$. Using the area formula, $\\pi r^2$, instead of the circumference is the classic mistake.",
       "弧长占周长的比例，等于圆心角占整圆的比例：$\\text{arc} = \\frac{\\theta}{360} \\cdot 2\\pi r$（arc 为弧长）。半径 $12$、圆心角 $60^\\circ$：$\\frac{1}{6}(24\\pi) = 4\\pi$。用面积公式 $\\pi r^2$ 而不是周长，是典型错误。",
@@ -4468,6 +4732,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-areas-and-circumferences-of-circles": {
+    intro: t(
+      "A round table has a diameter of $1.2$ meters, so its radius is $0.6$ and its top has area $\\pi \\times 0.6^2 = 0.36\\pi$ square meters, about $1.13$.\n\nCheck: the circumference is $1.2\\pi$, and $\\frac{1}{2} \\times 1.2\\pi \\times 0.6 = 0.36\\pi$, matching half the circumference times the radius.\n\nIn this lesson we use $A = \\pi r^2$ and $C = 2\\pi r$.",
+      "一张圆桌直径 $1.2$ 米，所以半径 $0.6$，桌面面积为 $\\pi \\times 0.6^2 = 0.36\\pi$ 平方米，约 $1.13$。\n\n检验：周长为 $1.2\\pi$，而 $\\frac{1}{2} \\times 1.2\\pi \\times 0.6 = 0.36\\pi$，等于半个周长乘半径。\n\n本课我们使用 $A = \\pi r^2$ 和 $C = 2\\pi r$。",
+    ),
+    watch: t(
+      "Radius, not diameter: a circle of diameter $14$ has area $\\pi \\times 7^2 = 49\\pi$, not $196\\pi$.",
+      "用半径，不用直径：直径为 $14$ 的圆面积是 $\\pi \\times 7^2 = 49\\pi$，不是 $196\\pi$。",
+    ),
+    hardWatch: t(
+      "Go through the radius: an area of $36\\pi$ means $r = 6$, so the circumference is $12\\pi$.",
+      "通过半径来转换：面积为 $36\\pi$ 说明 $r = 6$，所以周长为 $12\\pi$。",
+    ),
     tip: t(
       "A circle's area is $\\pi r^2$: square the radius first, then attach $\\pi$. For radius $9$ the area is $81\\pi$. Doubling the radius instead of squaring gives $18\\pi$, which is the circumference, the distractor to avoid. If a diameter is given, halve it first.",
       "圆的面积是 $\\pi r^2$：先把半径平方，再带上 $\\pi$。半径为 $9$ 时，面积是 $81\\pi$。把半径加倍而不是平方，得到的 $18\\pi$ 是周长，是要避开的干扰项。如果给的是直径，先减半。",
@@ -4478,6 +4754,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-isosceles-triangles-formed-within-circles": {
+    intro: t(
+      "Two spokes of a wheel meet the rim at points $A$ and $B$, with $40^\\circ$ between them at the hub $O$. The spokes are radii, so triangle $OAB$ is isosceles and each angle at the rim is $\\frac{180 - 40}{2} = 70^\\circ$.\n\nCheck: $40 + 70 + 70 = 180$.\n\nIn this lesson we use equal radii to find angles.",
+      "车轮的两根辐条与轮缘交于 $A$、$B$，在轮毂 $O$ 处夹角 $40^\\circ$。辐条是半径，所以三角形 $OAB$ 是等腰三角形，轮缘处每个角是 $\\frac{180 - 40}{2} = 70^\\circ$。\n\n检验：$40 + 70 + 70 = 180$。\n\n本课我们利用相等的半径求角。",
+    ),
+    watch: t(
+      "Equal sides face equal angles: the equal angles are at $A$ and $B$, opposite the radii, not at the center $O$.",
+      "等边对等角：相等的角在 $A$ 和 $B$ 处，对着半径，而不在圆心 $O$ 处。",
+    ),
+    hardWatch: t(
+      "A diameter makes a straight angle: if $AB$ passes through $O$, angle $AOB$ is $180^\\circ$ and there is no triangle at all.",
+      "直径构成平角：若 $AB$ 过圆心 $O$，$\\angle AOB = 180^\\circ$，根本形成不了三角形。",
+    ),
     tip: t(
       "Two radii and the chord between their ends form an isosceles triangle, since the radii are equal. So the angles at the chord are equal: subtract the central angle from $180$ and halve. A central angle of $80^\\circ$ gives base angles of $50^\\circ$. Radii are the key fact here.",
       "两条半径和连接它们端点的弦构成等腰三角形，因为半径相等。所以弦上的两个角相等：用 $180$ 减去圆心角，再除以 $2$。圆心角为 $80^\\circ$ 时，底角是 $50^\\circ$。这里的关键事实是半径相等。",
@@ -4488,6 +4776,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-tangent-lines-to-circles": {
+    intro: t(
+      "A belt leaves a pulley of radius $9$ centimeters along a tangent and reaches a point $40$ centimeters from the touching point. The radius and belt meet at a right angle, so the point is $\\sqrt{9^2 + 40^2} = 41$ centimeters from the center.\n\nCheck: $41^2 = 1681 = 81 + 1600$.\n\nIn this lesson we use the right angle between a tangent and a radius.",
+      "一条皮带沿切线离开半径 $9$ 厘米的滑轮，到达距切点 $40$ 厘米的一点。半径与皮带成直角，所以这一点距圆心 $\\sqrt{9^2 + 40^2} = 41$ 厘米。\n\n检验：$41^2 = 1681 = 81 + 1600$。\n\n本课我们利用切线与半径之间的直角。",
+    ),
+    watch: t(
+      "The right angle is at the point of tangency: the segment from the center to an outside point is the hypotenuse, never a leg.",
+      "直角在切点处：从圆心到圆外一点的线段是斜边，绝不是直角边。",
+    ),
+    hardWatch: t(
+      "Two tangents from one point are equal: from a point $13$ from the center of a circle of radius $5$, both tangent segments are $12$.",
+      "从同一点引的两条切线相等：从距半径 $5$ 的圆的圆心 $13$ 的点出发，两条切线段都是 $12$。",
+    ),
     tip: t(
       "A radius drawn to the point of tangency is perpendicular to the tangent. So the radius, the tangent segment and the line to the centre form a right triangle, with that line as the hypotenuse. With radius $8$ and tangent $15$, the distance to the centre is $17$. Look for this right angle first.",
       "连接切点的半径与切线垂直。所以半径、切线段和到圆心的连线构成直角三角形，这条连线是斜边。半径 $8$、切线 $15$ 时，到圆心的距离是 $17$。先找到这个直角。",
@@ -4498,6 +4798,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-bisectors-of-chords": {
+    intro: t(
+      "A round window of radius $50$ centimeters has a horizontal bar $30$ centimeters above its center. The perpendicular from the center bisects the bar, so half of it is $\\sqrt{50^2 - 30^2} = 40$ and the bar is $80$ centimeters long.\n\nCheck: $30^2 + 40^2 = 2500 = 50^2$.\n\nIn this lesson we use the perpendicular from the center that bisects a chord.",
+      "一扇半径 $50$ 厘米的圆窗上，一根横杆在圆心上方 $30$ 厘米处。从圆心作的垂线平分横杆，所以它的一半是 $\\sqrt{50^2 - 30^2} = 40$，横杆长 $80$ 厘米。\n\n检验：$30^2 + 40^2 = 2500 = 50^2$。\n\n本课我们利用从圆心作的垂线平分弦。",
+    ),
+    watch: t(
+      "Half the chord is a leg: the right triangle uses half the chord, the distance to the center and a radius to the chord's end.",
+      "半条弦才是直角边：直角三角形由半条弦、到圆心的距离和连到弦端点的半径组成。",
+    ),
+    hardWatch: t(
+      "A farther chord is shorter: in a circle of radius $10$, a chord $6$ from the center has length $16$, and one $8$ from the center has length $12$.",
+      "离圆心越远，弦越短：在半径为 $10$ 的圆中，距圆心 $6$ 的弦长 $16$，距圆心 $8$ 的弦长 $12$。",
+    ),
     tip: t(
       "A perpendicular from the centre to a chord bisects it, forming a right triangle with half the chord and the radius as hypotenuse. So half the chord is $\\sqrt{r^2 - d^2}$; then double it. With radius $10$ and distance $6$, half is $8$, so the chord is $16$. Forgetting to double is the trap.",
       "从圆心到弦的垂线平分这条弦，与半弦和半径（斜边）构成直角三角形。所以半弦是 $\\sqrt{r^2 - d^2}$，再加倍。半径 $10$、距离 $6$ 时，半弦是 $8$，弦长是 $16$。忘了加倍是常见的陷阱。",
@@ -4508,6 +4820,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-canonical-equation-of-a-circle": {
+    intro: t(
+      "A sprinkler at the point $(2, -1)$ waters every point within $3$ meters, so the edge of the watered region is $(x - 2)^2 + (y + 1)^2 = 9$.\n\nCheck: the point $(5, -1)$, $3$ meters east, gives $3^2 + 0^2 = 9$.\n\nIn this lesson we write and read $(x - h)^2 + (y - k)^2 = r^2$.",
+      "一个洒水器位于点 $(2, -1)$，能浇到 $3$ 米以内的每个点，所以浇水区域的边界是 $(x - 2)^2 + (y + 1)^2 = 9$。\n\n检验：向东 $3$ 米的点 $(5, -1)$ 给出 $3^2 + 0^2 = 9$。\n\n本课我们写出并读懂 $(x - h)^2 + (y - k)^2 = r^2$。",
+    ),
+    watch: t(
+      "The signs flip: $(x + 4)^2 + (y - 1)^2 = 25$ has center $(-4, 1)$, because $x + 4 = x - (-4)$.",
+      "符号要反过来：$(x + 4)^2 + (y - 1)^2 = 25$ 的圆心是 $(-4, 1)$，因为 $x + 4 = x - (-4)$。",
+    ),
+    hardWatch: t(
+      "The right side is $r^2$: $x^2 + y^2 = 20$ has radius $\\sqrt{20} = 2\\sqrt{5}$, not $20$ or $10$.",
+      "右边是 $r^2$：$x^2 + y^2 = 20$ 的半径是 $\\sqrt{20} = 2\\sqrt{5}$，不是 $20$ 也不是 $10$。",
+    ),
     tip: t(
       "A circle with centre $(h, k)$ and radius $r$ has equation $(x - h)^2 + (y - k)^2 = r^2$. A centre coordinate that is negative makes a plus sign, and the radius is squared on the right. Centre $(2, -5)$ and radius $6$ give $(x - 2)^2 + (y + 5)^2 = 36$.",
       "圆心为 $(h, k)$、半径为 $r$ 的圆，方程是 $(x - h)^2 + (y - k)^2 = r^2$。圆心坐标为负时，括号内是加号；右边是半径的平方。圆心 $(2, -5)$、半径 $6$ 就是 $(x - 2)^2 + (y + 5)^2 = 36$。",
@@ -4518,6 +4842,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-canonical-equations-of-transformed-circles": {
+    intro: t(
+      "A circular spotlight $(x - 1)^2 + (y - 3)^2 = 4$ slides $5$ units left on a stage. Its center moves to $(1 - 5, 3) = (-4, 3)$, so the new circle is $(x + 4)^2 + (y - 3)^2 = 4$.\n\nCheck: the radius is still $2$, since a slide does not change size.\n\nIn this lesson we shift and scale circles in the coordinate plane.",
+      "舞台上的圆形光斑 $(x - 1)^2 + (y - 3)^2 = 4$ 向左滑动 $5$ 个单位。圆心移到 $(1 - 5, 3) = (-4, 3)$，所以新圆为 $(x + 4)^2 + (y - 3)^2 = 4$。\n\n检验：半径仍是 $2$，因为平移不改变大小。\n\n本课我们在坐标平面中平移和缩放圆。",
+    ),
+    watch: t(
+      "Left and down subtract: moving $(3, 2)$ left $1$ and down $4$ gives $(2, -2)$.",
+      "向左和向下要减：把 $(3, 2)$ 向左移 $1$、向下移 $4$ 得 $(2, -2)$。",
+    ),
+    hardWatch: t(
+      "Scaling the radius squares the factor on the right: halving the radius of $x^2 + y^2 = 64$ gives $x^2 + y^2 = 16$, not $32$.",
+      "半径缩放时右边要乘以倍数的平方：把 $x^2 + y^2 = 64$ 的半径减半得 $x^2 + y^2 = 16$，不是 $32$。",
+    ),
     tip: t(
       "First read the centre from the equation, flipping the signs inside the parentheses. Then apply the shift to the coordinates: right adds to $x$ and up adds to $y$. The circle $(x - 1)^2 + (y + 3)^2 = 9$ has centre $(1, -3)$; moving it left $2$ and up $4$ gives $(-1, 1)$. The radius is unaffected.",
       "先从方程读出圆心，括号内的符号要反过来。再把平移作用到坐标上：向右加到 $x$，向上加到 $y$。圆 $(x - 1)^2 + (y + 3)^2 = 9$ 的圆心是 $(1, -3)$；向左移 $2$、向上移 $4$ 后是 $(-1, 1)$。半径不受影响。",
@@ -4528,6 +4864,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-general-equations-of-circles-in-the-coordinate-plane": {
+    intro: t(
+      "A designer's software stores a circle as $x^2 + y^2 - 10x + 4y + 20 = 0$. Completing the square gives $(x - 5)^2 + (y + 2)^2 = 25 + 4 - 20 = 9$, so the center is $(5, -2)$ and the radius is $3$.\n\nCheck: expanding $(x - 5)^2 + (y + 2)^2 = 9$ gives $x^2 - 10x + 25 + y^2 + 4y + 4 = 9$, the stored equation.\n\nIn this lesson we complete the square to find a circle's center and radius.",
+      "设计软件把一个圆存为 $x^2 + y^2 - 10x + 4y + 20 = 0$。配方得 $(x - 5)^2 + (y + 2)^2 = 25 + 4 - 20 = 9$，所以圆心为 $(5, -2)$，半径为 $3$。\n\n检验：展开 $(x - 5)^2 + (y + 2)^2 = 9$ 得 $x^2 - 10x + 25 + y^2 + 4y + 4 = 9$，正是存储的方程。\n\n本课我们用配方求圆的圆心和半径。",
+    ),
+    watch: t(
+      "Add the same to both sides: completing $x^2 + 6x$ adds $9$ on the left, so $9$ must be added on the right too.",
+      "两边加同样的数：给 $x^2 + 6x$ 配方时左边加了 $9$，右边也必须加 $9$。",
+    ),
+    hardWatch: t(
+      "Divide out a leading coefficient first: $2x^2 + 2y^2 - 8x = 10$ becomes $x^2 + y^2 - 4x = 5$, then $(x - 2)^2 + y^2 = 9$.",
+      "先除去首项系数：$2x^2 + 2y^2 - 8x = 10$ 化为 $x^2 + y^2 - 4x = 5$，再得 $(x - 2)^2 + y^2 = 9$。",
+    ),
     tip: t(
       "To find the centre, group the $x$ terms and the $y$ terms and complete each square: half of each linear coefficient goes inside the parentheses. In $x^2 + 4x + y^2 - 10y - 7 = 0$, these make $(x + 2)^2$ and $(y - 5)^2$, so the centre is $(-2, 5)$. Keep the opposite sign in mind.",
       "要求圆心，把 $x$ 项和 $y$ 项分别分组并配方：一次项系数的一半写进括号。在 $x^2 + 4x + y^2 - 10y - 7 = 0$ 中，得到 $(x + 2)^2$ 和 $(y - 5)^2$，所以圆心是 $(-2, 5)$。记住符号要反过来。",
@@ -4538,6 +4886,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-involving-the-canonical-equation-of-a-circle": {
+    intro: t(
+      "A radio tower at $(0, 0)$ just reaches a town at $(-9, 12)$. The range is a circle through the town, with $r^2 = 9^2 + 12^2 = 225$, so it is $x^2 + y^2 = 225$.\n\nCheck: the radius is $15$, and $(-9)^2 + 12^2 = 81 + 144 = 225$.\n\nIn this lesson we build a circle's equation from points on it.",
+      "位于 $(0, 0)$ 的电台信号刚好覆盖位于 $(-9, 12)$ 的小镇。覆盖范围是过该镇的圆，$r^2 = 9^2 + 12^2 = 225$，所以是 $x^2 + y^2 = 225$。\n\n检验：半径为 $15$，而 $(-9)^2 + 12^2 = 81 + 144 = 225$。\n\n本课我们由圆上的点写出圆的方程。",
+    ),
+    watch: t(
+      "$r^2$ is the squared distance: there is no need to take a root, since the distance from $(1, 1)$ to $(4, 3)$ gives $r^2 = 3^2 + 2^2 = 13$ directly.",
+      "$r^2$ 就是距离的平方：不必开方，由 $(1, 1)$ 到 $(4, 3)$ 的距离直接得 $r^2 = 3^2 + 2^2 = 13$。",
+    ),
+    hardWatch: t(
+      "A diameter needs halving: endpoints $(0, 0)$ and $(10, 0)$ give center $(5, 0)$ and radius $5$, so the right side is $25$, not $100$.",
+      "直径要取一半：端点为 $(0, 0)$ 和 $(10, 0)$ 时，圆心为 $(5, 0)$，半径为 $5$，右边是 $25$，不是 $100$。",
+    ),
     tip: t(
       "The radius is the distance from the centre to any point on the circle, so $r^2$ comes straight from the distance formula, with no root needed. With centre $(1, 2)$ and a point $(4, 6)$: $r^2 = 3^2 + 4^2 = 25$, giving $(x - 1)^2 + (y - 2)^2 = 25$. Put $r^2$ on the right, not $r$.",
       "半径是圆心到圆上任一点的距离，所以 $r^2$ 可以直接由距离公式得到，不必开方。圆心 $(1, 2)$、点 $(4, 6)$：$r^2 = 3^2 + 4^2 = 25$，得 $(x - 1)^2 + (y - 2)^2 = 25$。右边要写 $r^2$，不是 $r$。",
@@ -4548,6 +4908,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-involving-inscribed-squares": {
+    intro: t(
+      "A square photo is cut to fit exactly inside a round frame of diameter $20$ centimeters, with its corners on the frame. The photo's diagonal is the diameter, so its side is $\\frac{20}{\\sqrt{2}} = 10\\sqrt{2}$ centimeters and its area is $200$.\n\nCheck: $(10\\sqrt{2})^2 \\times 2 = 400 = 20^2$, the diagonal squared.\n\nIn this lesson we use the diagonal of an inscribed square as a diameter.",
+      "一张正方形照片被裁成恰好放进直径 $20$ 厘米的圆框，四个角都在框上。照片的对角线就是直径，所以边长为 $\\frac{20}{\\sqrt{2}} = 10\\sqrt{2}$ 厘米，面积为 $200$。\n\n检验：$(10\\sqrt{2})^2 \\times 2 = 400 = 20^2$，即对角线的平方。\n\n本课我们把内接正方形的对角线当作直径。",
+    ),
+    watch: t(
+      "The diagonal is the diameter, not the side: a square of side $6$ in a circle has radius $3\\sqrt{2}$, not $3$.",
+      "对角线是直径，边长不是：边长为 $6$ 的正方形内接于圆时，半径是 $3\\sqrt{2}$，不是 $3$。",
+    ),
+    hardWatch: t(
+      "Half the diagonal squared, times two: a circle of radius $7$ holds a square of area $\\frac{14^2}{2} = 98$.",
+      "对角线平方的一半：半径为 $7$ 的圆内接正方形面积为 $\\frac{14^2}{2} = 98$。",
+    ),
     tip: t(
       "When a square is inscribed in a circle, its diagonal is a diameter. The diagonal of a square with side $s$ is $s\\sqrt{2}$, so the radius is $\\frac{s\\sqrt{2}}{2}$. For side $6$: $r = 3\\sqrt{2}$. Taking half of the side instead gives the radius of the circle inscribed in the square.",
       "正方形内接于圆时，对角线就是直径。边长为 $s$ 的正方形对角线是 $s\\sqrt{2}$，所以半径是 $\\frac{s\\sqrt{2}}{2}$。边长为 $6$ 时：$r = 3\\sqrt{2}$。取边长的一半得到的是正方形内切圆的半径。",
@@ -4558,6 +4930,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-involving-inscribed-circles": {
+    intro: t(
+      "A round cake of radius $11$ centimeters fits exactly into a square box, touching all four sides. The box is $22$ centimeters on a side, with a floor of $484$ square centimeters.\n\nCheck: the cake covers $121\\pi \\approx 380$ square centimeters, less than $484$.\n\nIn this lesson we use the diameter of an inscribed circle as the side of the square.",
+      "一个半径 $11$ 厘米的圆蛋糕恰好放进方盒，与四边都相切。盒子边长 $22$ 厘米，底面积 $484$ 平方厘米。\n\n检验：蛋糕占 $121\\pi \\approx 380$ 平方厘米，小于 $484$。\n\n本课我们把内切圆的直径当作正方形的边长。",
+    ),
+    watch: t(
+      "Side equals diameter: a circle inscribed in a square of side $9$ has radius $4.5$, not $9$.",
+      "边长等于直径：内切于边长 $9$ 的正方形的圆，半径是 $4.5$，不是 $9$。",
+    ),
+    hardWatch: t(
+      "Leave $\\pi$ in the answer: the corners outside a circle of radius $5$ in its square have area $100 - 25\\pi$, which is not $75\\pi$.",
+      "答案里保留 $\\pi$：半径为 $5$ 的圆与外切正方形之间的四角面积为 $100 - 25\\pi$，不是 $75\\pi$。",
+    ),
     tip: t(
       "A circle inscribed in a square touches all four sides, so the square's side equals the circle's diameter. Double the radius, then square it. For a radius of $7$, the side is $14$ and the area is $196$. Squaring the radius alone gives a quarter of the correct area.",
       "内切于正方形的圆与四条边都相切，所以正方形的边长等于圆的直径。把半径加倍，再平方。半径为 $7$ 时，边长为 $14$，面积为 $196$。只把半径平方，得到的是正确面积的四分之一。",
@@ -4568,6 +4952,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-involving-circles-inscribed-in-equilateral-triangles": {
+    intro: t(
+      "A triangular coaster is equilateral with a round design of radius $1.5$ inches touching all three sides. The center divides each height $2 : 1$, so the height is $3 \\times 1.5 = 4.5$ inches.\n\nCheck: from the center to a corner is $3$, twice the radius, and $3 + 1.5 = 4.5$.\n\nIn this lesson we relate the inscribed circle to the height and side of an equilateral triangle.",
+      "一块等边三角形杯垫上有一个与三边都相切、半径 $1.5$ 英寸的圆形图案。圆心把每条高按 $2 : 1$ 分开，所以高是 $3 \\times 1.5 = 4.5$ 英寸。\n\n检验：圆心到顶点是 $3$，为半径的两倍，而 $3 + 1.5 = 4.5$。\n\n本课我们把内切圆与等边三角形的高和边长联系起来。",
+    ),
+    watch: t(
+      "The radius is the short part: it runs from the center to a side, one third of the height, not two thirds.",
+      "半径是较短的一段：它从圆心到边，是高的三分之一，不是三分之二。",
+    ),
+    hardWatch: t(
+      "Divide by $\\sqrt{3}$ for the side: a height of $12$ gives a side of $\\frac{24}{\\sqrt{3}} = 8\\sqrt{3}$.",
+      "求边长要除以 $\\sqrt{3}$：高为 $12$ 时，边长为 $\\frac{24}{\\sqrt{3}} = 8\\sqrt{3}$。",
+    ),
     tip: t(
       "In an equilateral triangle, the circle's centre is also the point where the altitudes meet, and it divides each in the ratio $2:1$. The inscribed radius is the shorter part, one third of the height. So the height is $3r$: for radius $4$, it is $12$. Doubling the radius gets only a part.",
       "在等边三角形中，内切圆的圆心也是各条高的交点，它把每条高分成 $2:1$。内切圆半径是较短的部分，即高的三分之一。所以高是 $3r$：半径为 $4$ 时，高为 $12$。把半径加倍只得到其中一部分。",
@@ -4578,6 +4974,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-involving-equilateral-triangles-inscribed-in-circles": {
+    intro: t(
+      "Three lamps stand evenly around a circular path of radius $9$ meters, forming an equilateral triangle. From the center to a lamp is $9$, two thirds of the triangle's height, so the height is $13.5$ meters.\n\nCheck: the center sits $4.5$ meters from each side, and $9 + 4.5 = 13.5$.\n\nIn this lesson we relate the circle around an equilateral triangle to its height and side.",
+      "三盏灯均匀地立在半径 $9$ 米的圆形小路上，组成等边三角形。圆心到灯是 $9$，为三角形高的三分之二，所以高为 $13.5$ 米。\n\n检验：圆心到每边 $4.5$ 米，而 $9 + 4.5 = 13.5$。\n\n本课我们把等边三角形的外接圆与它的高和边长联系起来。",
+    ),
+    watch: t(
+      "Here the radius is the long part: it runs from the center to a vertex, two thirds of the height, so the height is $\\frac{3}{2}$ of the radius.",
+      "这里半径是较长的一段：它从圆心到顶点，是高的三分之二，所以高是半径的 $\\frac{3}{2}$。",
+    ),
+    hardWatch: t(
+      "Side is radius times $\\sqrt{3}$: a circle of radius $5$ holds an equilateral triangle of side $5\\sqrt{3}$, not $10$.",
+      "边长等于半径乘 $\\sqrt{3}$：半径为 $5$ 的圆内接等边三角形边长为 $5\\sqrt{3}$，不是 $10$。",
+    ),
     tip: t(
       "When an equilateral triangle sits inside a circle, the radius reaches a vertex, which is the longer part of an altitude, two thirds of the height. So the height is $\\frac{3}{2}r$. For radius $8$, it is $12$. Using $3r$ confuses this with the circle inscribed in the triangle.",
       "等边三角形内接于圆时，半径连到顶点，是高中较长的部分，即高的三分之二。所以高是 $\\frac{3}{2}r$。半径为 $8$ 时，高为 $12$。用 $3r$ 就和三角形内切圆的情形弄混了。",
@@ -4588,6 +4996,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-right-rectangular-prisms": {
+    intro: t(
+      "A shipping crate is $20$ inches long, $16$ inches wide and $11$ inches tall. Its floor covers $20 \\times 16 = 320$ square inches, and $11$ layers of that fill it: $320 \\times 11 = 3520$ cubic inches.\n\nCheck: $16 \\times 11 = 176$ and $176 \\times 20 = 3520$.\n\nIn this lesson we find the volume of a box as length times width times height, and work backward to a missing dimension.",
+      "一个货箱长 $20$ 英寸、宽 $16$ 英寸、高 $11$ 英寸。底面积是 $20 \\times 16 = 320$ 平方英寸，叠 $11$ 层就装满：$320 \\times 11 = 3520$ 立方英寸。\n\n检验：$16 \\times 11 = 176$，$176 \\times 20 = 3520$。\n\n本课我们用长乘宽乘高求长方体的体积，并反过来求缺少的尺寸。",
+    ),
+    watch: t(
+      "Multiply, do not add: a box $18$ by $3$ by $2$ has volume $18 \\times 3 \\times 2 = 108$, not $18 + 3 + 2 = 23$.",
+      "要相乘，不要相加：$18$ 乘 $3$ 乘 $2$ 的长方体体积是 $18 \\times 3 \\times 2 = 108$，不是 $18 + 3 + 2 = 23$。",
+    ),
+    hardWatch: t(
+      "Divide by the base area, not by one edge: a volume of $840$ with length $20$ and width $14$ gives height $\\frac{840}{280} = 3$.",
+      "要除以底面积，不是除以一条棱：体积 $840$、长 $20$、宽 $14$ 时，高为 $\\frac{840}{280} = 3$。",
+    ),
     tip: t(
       "The volume of a rectangular box is length times width times height, which you may multiply in any order: a $4$ by $5$ by $3$ box holds $60$ cubic units. Adding the dimensions or finding the outside faces' total are the wrong operations that the options reflect.",
       "长方体的体积等于长乘宽乘高，可以按任意顺序相乘：$4$ 乘 $5$ 乘 $3$ 的箱子容积是 $60$ 立方单位。把边长相加，或者求外表面的总和，都是选项所反映的错误运算。",
@@ -4598,6 +5018,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-surface-areas-of-right-rectangular-prisms": {
+    intro: t(
+      "To wrap a gift box $20$ by $10$ by $4$ inches, you cover two faces of each size: $2(200 + 80 + 40) = 640$ square inches of paper, before any overlap.\n\nCheck: $200 + 200 + 80 + 80 + 40 + 40 = 640$.\n\nIn this lesson we find the surface area of a box from its three pairs of faces, and work backward to a missing dimension.",
+      "包一个 $20$ 乘 $10$ 乘 $4$ 英寸的礼盒，每种大小的面各要包两个：不算重叠需要 $2(200 + 80 + 40) = 640$ 平方英寸的纸。\n\n检验：$200 + 200 + 80 + 80 + 40 + 40 = 640$。\n\n本课我们用三对面求长方体的表面积，并反过来求缺少的尺寸。",
+    ),
+    watch: t(
+      "Count every face twice: a $16$ by $5$ by $1$ box has faces $80$, $16$ and $5$, so its surface area is $2 \\times 101 = 202$, not $101$.",
+      "每种面都要算两次：$16$ 乘 $5$ 乘 $1$ 的长方体面积为 $80$、$16$、$5$ 的面各两个，表面积是 $2 \\times 101 = 202$，不是 $101$。",
+    ),
+    hardWatch: t(
+      "Take off both bases before dividing: surface area $528$ with length $16$ and width $4$ leaves $528 - 128 = 400$ for the sides, which are $2(16 + 4)h = 40h$, so $h = \\frac{400}{40} = 10$.",
+      "先减去两个底面再除：表面积 $528$、长 $16$、宽 $4$ 时，侧面共 $528 - 128 = 400$，而侧面是 $2(16 + 4)h = 40h$，所以 $h = \\frac{400}{40} = 10$。",
+    ),
     tip: t(
       "A box has three pairs of matching faces, so its surface area is $2(\\ell w + \\ell h + wh)$. For a $3$ by $4$ by $5$ box: $2(12 + 15 + 20) = 94$. Forgetting the factor of $2$ counts only half the faces, and multiplying all three dimensions gives the volume instead.",
       "长方体有三组相同的面，所以表面积是 $2(\\ell w + \\ell h + wh)$。$3$ 乘 $4$ 乘 $5$ 的长方体：$2(12 + 15 + 20) = 94$。忘了乘 $2$ 只算了一半的面，三个边长相乘得到的则是体积。",
@@ -4608,6 +5040,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-and-surface-areas-of-cubes": {
+    intro: t(
+      "A sugar cube $1.5$ centimeters on each edge has six square faces of $2.25$ square centimeters, so its surface is $6 \\times 2.25 = 13.5$ square centimeters, and it holds $1.5^3 = 3.375$ cubic centimeters.\n\nCheck: $\\frac{13.5}{6} = 2.25 = 1.5 \\times 1.5$.\n\nIn this lesson we find a cube's surface area and volume from its edge, and the edge from either one.",
+      "一块棱长 $1.5$ 厘米的方糖有六个面积为 $2.25$ 平方厘米的正方形面，表面积是 $6 \\times 2.25 = 13.5$ 平方厘米，体积是 $1.5^3 = 3.375$ 立方厘米。\n\n检验：$\\frac{13.5}{6} = 2.25 = 1.5 \\times 1.5$。\n\n本课我们由棱长求正方体的表面积和体积，也由其中之一求棱长。",
+    ),
+    watch: t(
+      "Six faces, not four: a cube of edge $40$ has surface area $6 \\times 1600 = 9600$; the four sides alone are only $6400$.",
+      "是六个面，不是四个：棱长 $40$ 的正方体表面积是 $6 \\times 1600 = 9600$；只算四个侧面才是 $6400$。",
+    ),
+    hardWatch: t(
+      "Go through the edge: surface area $2400$ means a face of $400$ and an edge of $20$, so the volume is $20^3 = 8000$, not $400$.",
+      "要经过棱长：表面积 $2400$ 说明一个面是 $400$，棱长是 $20$，所以体积是 $20^3 = 8000$，不是 $400$。",
+    ),
     tip: t(
       "A cube has six identical square faces, so its surface area is $6s^2$. For edge $5$: $6(25) = 150$. Finding $s^3$ gives the volume instead, and $6s$ forgets to square. Square the edge first and then multiply by the six faces.",
       "正方体有六个相同的正方形面，所以表面积是 $6s^2$。棱长为 $5$ 时：$6(25) = 150$。算 $s^3$ 得到的是体积，$6s$ 则是忘了平方。先把棱长平方，再乘六个面。",
@@ -4618,6 +5062,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-cylinders": {
+    intro: t(
+      "A round cake pan has radius $15$ centimeters and depth $4$ centimeters. Its circular floor covers $\\pi \\times 15^2 = 225\\pi$ square centimeters, and $4$ centimeters of batter on it make $900\\pi$ cubic centimeters.\n\nCheck: $\\frac{900\\pi}{4} = 225\\pi$, the floor.\n\nIn this lesson we find the volume of a cylinder as base area times height, and work backward to the radius.",
+      "一个圆形蛋糕模半径 $15$ 厘米，深 $4$ 厘米。圆形底面积是 $\\pi \\times 15^2 = 225\\pi$ 平方厘米，铺 $4$ 厘米厚的面糊就是 $900\\pi$ 立方厘米。\n\n检验：$\\frac{900\\pi}{4} = 225\\pi$，正是底面积。\n\n本课我们用底面积乘高求圆柱的体积，并反过来求半径。",
+    ),
+    watch: t(
+      "Square the radius: a cylinder of radius $20$ and height $1$ holds $400\\pi$, not $20\\pi$.",
+      "要把半径平方：半径 $20$、高 $1$ 的圆柱体积是 $400\\pi$，不是 $20\\pi$。",
+    ),
+    hardWatch: t(
+      "Divide by the height, then take the root: volume $1600\\pi$ and height $16$ give $r^2 = 100$, so $r = 10$.",
+      "先除以高，再开平方：体积 $1600\\pi$、高 $16$ 时 $r^2 = 100$，所以 $r = 10$。",
+    ),
     tip: t(
       "A cylinder's volume is its circular base area times its height: $V = \\pi r^2 h$. For radius $3$ and height $7$: $V = 63\\pi$. Square only the radius, not the height, and do not use $2\\pi r$, which is the circumference of the base.",
       "圆柱的体积等于圆形底面积乘高：$V = \\pi r^2 h$。半径 $3$、高 $7$ 时：$V = 63\\pi$。只把半径平方，不是高，也不要用底面周长 $2\\pi r$。",
@@ -4628,6 +5084,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-cylinders-word-problems": {
+    intro: t(
+      "A rain barrel is a cylinder $30$ inches across and $40$ inches tall. Its radius is $15$, so it holds $\\pi \\times 225 \\times 40 = 9000\\pi$ cubic inches, about $28274$.\n\nCheck: a box $30$ by $30$ by $40$ around it holds $36000$, more than the barrel, as it should.\n\nIn this lesson we use the cylinder volume in real settings, where the diameter is often given and the water level can rise.",
+      "一个雨水桶是直径 $30$ 英寸、高 $40$ 英寸的圆柱。半径是 $15$，所以容积是 $\\pi \\times 225 \\times 40 = 9000\\pi$ 立方英寸，约 $28274$。\n\n检验：外接的 $30$ 乘 $30$ 乘 $40$ 的长方体容积是 $36000$，比桶大，合理。\n\n本课我们在实际情境中用圆柱体积，常常给的是直径，水面也会上升。",
+    ),
+    watch: t(
+      "Halve the diameter first: a pipe $24$ across and $1$ long holds $144\\pi$, not $576\\pi$.",
+      "先把直径减半：直径 $24$、长 $1$ 的管子容积是 $144\\pi$，不是 $576\\pi$。",
+    ),
+    hardWatch: t(
+      "The rise is the added volume over the base area: adding $1800\\pi$ to a tank of radius $15$ raises the water $\\frac{1800\\pi}{225\\pi} = 8$ feet, which is added to the old depth.",
+      "水面上升的高度等于加入的体积除以底面积：在半径 $15$ 的水箱中加 $1800\\pi$，水面上升 $\\frac{1800\\pi}{225\\pi} = 8$ 英尺，再加上原来的水深。",
+    ),
     tip: t(
       "A word problem often gives a diameter, so halve it first; then apply $V = \\pi r^2 h$. A jar with diameter $10$ inches and height $6$ inches has radius $5$ and volume $150\\pi$ cubic inches. Using the diameter directly makes the result four times too large.",
       "应用题常常给出直径，所以先减半，再用 $V = \\pi r^2 h$。直径 $10$ 英寸、高 $6$ 英寸的罐子，半径是 $5$，体积是 $150\\pi$ 立方英寸。直接用直径，结果就大了四倍。",
@@ -4638,6 +5106,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-spheres": {
+    intro: t(
+      "A ball bearing has radius $0.6$ centimeters. Its volume is $\\frac{4}{3}\\pi \\times 0.6^3 = \\frac{4}{3}\\pi \\times 0.216 = 0.288\\pi$ cubic centimeters.\n\nCheck: $0.288 \\times \\frac{3}{4} = 0.216 = 0.6^3$.\n\nIn this lesson we find the volume of a sphere as four thirds of pi times the radius cubed, and work backward to the radius.",
+      "一颗滚珠半径 $0.6$ 厘米。它的体积是 $\\frac{4}{3}\\pi \\times 0.6^3 = \\frac{4}{3}\\pi \\times 0.216 = 0.288\\pi$ 立方厘米。\n\n检验：$0.288 \\times \\frac{3}{4} = 0.216 = 0.6^3$。\n\n本课我们用三分之四乘圆周率乘半径的立方求球的体积，并反过来求半径。",
+    ),
+    watch: t(
+      "Cube, do not square: a sphere of radius $60$ has volume $\\frac{4}{3}\\pi \\times 216000 = 288000\\pi$; $4\\pi r^2 = 14400\\pi$ is its surface area.",
+      "要立方，不是平方：半径 $60$ 的球体积是 $\\frac{4}{3}\\pi \\times 216000 = 288000\\pi$；$4\\pi r^2 = 14400\\pi$ 是它的表面积。",
+    ),
+    hardWatch: t(
+      "Undo the $\\frac{4}{3}$, then take the cube root: volume $4.5\\pi$ gives $r^3 = 4.5 \\times \\frac{3}{4} = 3.375$, so $r = 1.5$, not $\\sqrt{3.375}$.",
+      "先消去 $\\frac{4}{3}$，再开立方：体积 $4.5\\pi$ 时 $r^3 = 4.5 \\times \\frac{3}{4} = 3.375$，所以 $r = 1.5$，不是 $\\sqrt{3.375}$。",
+    ),
     tip: t(
       "A sphere's volume is $V = \\frac{4}{3}\\pi r^3$. Cube the radius first, then multiply by $\\frac{4}{3}$, keeping $\\pi$ in the answer. For radius $3$: $\\frac{4}{3}(27)\\pi = 36\\pi$. Squaring instead of cubing gives the wrong power; $4\\pi r^2$ is the surface area, not the volume.",
       "球的体积是 $V = \\frac{4}{3}\\pi r^3$。先把半径立方，再乘 $\\frac{4}{3}$，答案保留 $\\pi$。半径为 $3$ 时：$\\frac{4}{3}(27)\\pi = 36\\pi$。把立方算成平方就错了；$4\\pi r^2$ 是表面积，不是体积。",
@@ -4648,6 +5128,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-cones": {
+    intro: t(
+      "A paper snow cone has radius $5$ centimeters and height $13$ centimeters. A cylinder that size holds $325\\pi$, and the cone holds one third of it: $\\frac{325}{3}\\pi$ cubic centimeters.\n\nCheck: $3 \\times \\frac{325}{3} = 325 = 25 \\times 13$.\n\nIn this lesson we find the volume of a cone as one third of base area times height, and work backward to a missing dimension.",
+      "一个纸做的冰锥杯半径 $5$ 厘米、高 $13$ 厘米。同样大小的圆柱容积是 $325\\pi$，圆锥是它的三分之一：$\\frac{325}{3}\\pi$ 立方厘米。\n\n检验：$3 \\times \\frac{325}{3} = 325 = 25 \\times 13$。\n\n本课我们用底面积乘高的三分之一求圆锥的体积，并反过来求缺少的尺寸。",
+    ),
+    watch: t(
+      "Keep the third: a cone of radius $15$ and height $1$ holds $75\\pi$; $225\\pi$ is the cylinder.",
+      "别丢掉三分之一：半径 $15$、高 $1$ 的圆锥容积是 $75\\pi$；$225\\pi$ 是圆柱。",
+    ),
+    hardWatch: t(
+      "Multiply by $3$ to undo the third: volume $40\\pi$ with radius $4$ gives $16h = 120$, so $h = 7.5$, not $\\frac{5}{6}$.",
+      "乘以 $3$ 来消去三分之一：体积 $40\\pi$、半径 $4$ 时 $16h = 120$，所以 $h = 7.5$，不是 $\\frac{5}{6}$。",
+    ),
     tip: t(
       "A cone holds one third of a cylinder with the same base and height: $V = \\frac{1}{3}\\pi r^2 h$. For radius $3$ and height $5$: $V = 15\\pi$. Omitting the $\\frac{1}{3}$ gives the cylinder's volume, which is the usual distractor.",
       "圆锥的体积是同底等高圆柱的三分之一：$V = \\frac{1}{3}\\pi r^2 h$。半径 $3$、高 $5$ 时：$V = 15\\pi$。漏掉 $\\frac{1}{3}$ 得到的是圆柱的体积，这是常见的干扰项。",
@@ -4658,6 +5150,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-volumes-of-composite-solids": {
+    intro: t(
+      "A grain silo is a cylinder of radius $12$ feet and height $40$ feet with a cone $6$ feet tall on top. The cylinder holds $5760\\pi$ and the cone $\\frac{1}{3} \\times 144\\pi \\times 6 = 288\\pi$, so the silo holds $6048\\pi$ cubic feet.\n\nCheck: $144\\pi(40 + 2) = 6048\\pi$.\n\nIn this lesson we find the volume of a solid built from simpler pieces by adding the parts, or subtracting a piece that is cut away.",
+      "一个粮仓由半径 $12$ 英尺、高 $40$ 英尺的圆柱和顶上高 $6$ 英尺的圆锥组成。圆柱容积 $5760\\pi$，圆锥 $\\frac{1}{3} \\times 144\\pi \\times 6 = 288\\pi$，所以粮仓共 $6048\\pi$ 立方英尺。\n\n检验：$144\\pi(40 + 2) = 6048\\pi$。\n\n本课我们把立体拆成简单的部分，相加求体积，或减去被切掉的部分。",
+    ),
+    watch: t(
+      "Use each piece's own formula: a cylinder and a cone, both of radius $1$ and height $30$, hold $30\\pi + 10\\pi = 40\\pi$, not $60\\pi$.",
+      "每部分用自己的公式：半径 $1$、高 $30$ 的圆柱和圆锥合起来是 $30\\pi + 10\\pi = 40\\pi$，不是 $60\\pi$。",
+    ),
+    hardWatch: t(
+      "Subtract volumes, not edges: a cube of edge $20$ with a cube of edge $18$ removed leaves $8000 - 5832 = 2168$, not $2^3 = 8$.",
+      "要减体积，不是减棱长：棱长 $20$ 的正方体切去棱长 $18$ 的正方体，剩下 $8000 - 5832 = 2168$，不是 $2^3 = 8$。",
+    ),
     tip: t(
       "Split a joined solid into pieces, find each volume with its own formula, and add. A cylinder of radius $3$ and height $4$ topped by a cone of the same radius and height $5$ has $36\\pi + 15\\pi = 51\\pi$. Be sure each piece uses its own height; only the cone has the $\\frac{1}{3}$.",
       "把组合体分成几部分，用各自的公式求体积，再相加。半径 $3$、高 $4$ 的圆柱，上面是同半径、高 $5$ 的圆锥，体积为 $36\\pi + 15\\pi = 51\\pi$。每部分要用自己的高；只有圆锥才有 $\\frac{1}{3}$。",
@@ -4668,6 +5172,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-constructing-functions-representing-surface-area-and-volume": {
+    intro: t(
+      "A can is designed so that its height is $4$ centimeters more than its radius $r$. Its base is $\\pi r^2$ and its height is $r + 4$, so its volume is $V(r) = \\pi r^2(r + 4)$.\n\nCheck: with $r = 2$ the can is $6$ tall, and $\\pi \\times 4 \\times 6 = 24\\pi = V(2)$.\n\nIn this lesson we write volume and surface area as functions of one dimension.",
+      "一个罐子设计成高比半径 $r$ 多 $4$ 厘米。底面积是 $\\pi r^2$，高是 $r + 4$，所以体积 $V(r) = \\pi r^2(r + 4)$。\n\n检验：$r = 2$ 时罐高 $6$，$\\pi \\times 4 \\times 6 = 24\\pi = V(2)$。\n\n本课我们把体积和表面积写成一个尺寸的函数。",
+    ),
+    watch: t(
+      "Write the height in terms of the variable: a cylinder of radius $x$ whose height is $3$ times the radius has $V(x) = \\pi x^2 \\times 3x = 3\\pi x^3$.",
+      "把高用变量表示：半径为 $x$、高是半径 $3$ 倍的圆柱，$V(x) = \\pi x^2 \\times 3x = 3\\pi x^3$。",
+    ),
+    hardWatch: t(
+      "List the faces that are really there: an open box with a square base of side $x$ and height $40$ has $S(x) = x^2 + 160x$, one base and four sides.",
+      "列出真正存在的面：底面边长 $x$、高 $40$ 的无盖盒子有一个底面和四个侧面，$S(x) = x^2 + 160x$。",
+    ),
     tip: t(
       "Write each dimension in terms of the variable, then insert them into the volume formula. A cylinder with radius $x$ and height $5$ less than twice its radius has $V(x) = \\pi x^2(2x - 5)$. Only the radius is squared, and the height must appear as a whole expression in parentheses.",
       "用变量表示每个尺寸，再代入体积公式。半径为 $x$、高比半径的两倍少 $5$ 的圆柱，$V(x) = \\pi x^2(2x - 5)$。只有半径平方，高要作为一个带括号的整体出现。",
@@ -4678,6 +5194,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-surface-areas-of-combined-rectangular-prisms": {
+    intro: t(
+      "Two dice $1.5$ centimeters on a side are glued together face to face. Each die has $6$ faces of $2.25$ square centimeters, but the two glued faces disappear, leaving $10 \\times 2.25 = 22.5$ square centimeters.\n\nCheck: the result is a $3$ by $1.5$ by $1.5$ box, with $2(4.5 + 4.5 + 2.25) = 22.5$.\n\nIn this lesson we find the surface area of solids made by joining boxes, removing the faces that are hidden.",
+      "两个棱长 $1.5$ 厘米的骰子面对面粘在一起。每个骰子有 $6$ 个 $2.25$ 平方厘米的面，但粘合的两个面消失了，剩下 $10 \\times 2.25 = 22.5$ 平方厘米。\n\n检验：结果是 $3$ 乘 $1.5$ 乘 $1.5$ 的长方体，$2(4.5 + 4.5 + 2.25) = 22.5$。\n\n本课我们求由长方体拼成的立体的表面积，去掉被遮住的面。",
+    ),
+    watch: t(
+      "Each join hides two faces, one from each piece: $10$ cubes in a row show $6 \\times 10 - 2 \\times 9 = 42$ faces.",
+      "每处粘合遮住两个面，每块各一个：$10$ 个正方体排成一排露出 $6 \\times 10 - 2 \\times 9 = 42$ 个面。",
+    ),
+    hardWatch: t(
+      "Multiply by the face area, not the edge: $42$ faces of a cube with edge $40$ make $42 \\times 1600 = 67200$.",
+      "要乘以面的面积，不是棱长：棱长 $40$ 的正方体的 $42$ 个面共 $42 \\times 1600 = 67200$。",
+    ),
     tip: t(
       "Gluing solids face to face hides one face on each, so two faces disappear from the total. Two cubes of edge $3$ have $12$ faces, and $10$ remain visible: $10(9) = 90$. Doubling a single cube's surface area counts the hidden faces.",
       "把两个立体面对面粘合，各隐藏一个面，所以总共少了两个面。两个棱长为 $3$ 的正方体有 $12$ 个面，露在外面的还有 $10$ 个：$10(9) = 90$。把单个正方体的表面积加倍，就把隐藏的面也算进去了。",
@@ -4688,6 +5216,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-congruent-triangles": {
+    intro: t(
+      "Two roof trusses are cut from the same pattern, so they are congruent. If one has angles of $80^\\circ$ and $50^\\circ$ at its matching corners, the other has the same angles there, and its third angle is $180 - 80 - 50 = 50$ degrees.\n\nCheck: $80 + 50 + 50 = 180$.\n\nIn this lesson we use the matching sides and angles of congruent triangles to find unknowns.",
+      "两个屋架按同一模板切出，所以它们全等。若一个的对应角是 $80^\\circ$ 和 $50^\\circ$，另一个在相同位置也是这些角，第三个角是 $180 - 80 - 50 = 50$ 度。\n\n检验：$80 + 50 + 50 = 180$。\n\n本课我们利用全等三角形的对应边和对应角求未知量。",
+    ),
+    watch: t(
+      "Follow the order of the letters: in $\\triangle PQR \\cong \\triangle STU$, angle $Q$ matches angle $T$, not angle $U$.",
+      "按字母顺序对应：在 $\\triangle PQR \\cong \\triangle STU$ 中，$\\angle Q$ 对应 $\\angle T$，不是 $\\angle U$。",
+    ),
+    hardWatch: t(
+      "Set corresponding sides equal and solve fully: $3x - 5 = 40$ gives $3x = 45$ and $x = 15$, not $45$.",
+      "令对应边相等并解到底：$3x - 5 = 40$ 得 $3x = 45$，$x = 15$，不是 $45$。",
+    ),
     tip: t(
       "In a congruence, the vertex order tells which parts match: in $ABC \\cong DEF$, $A$ matches $D$ and $B$ matches $E$. Use the matching to get two angles in the same triangle, then the angle sum. If $A$ is $50^\\circ$ and $E$ is $60^\\circ$, then $F$ is $70^\\circ$. Mismatched vertices cause the error.",
       "全等式中，顶点顺序说明哪些部分对应：在 $ABC \\cong DEF$ 中，$A$ 对应 $D$，$B$ 对应 $E$。用对应关系把两个角放到同一个三角形里，再用内角和。若 $A$ 是 $50^\\circ$，$E$ 是 $60^\\circ$，则 $F$ 是 $70^\\circ$。顶点对错就会出错。",
@@ -4698,6 +5238,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-corresponding-angles-in-similar-shapes": {
+    intro: t(
+      "A photo is enlarged to a poster $10$ times as wide. The corner of a roof that was $100^\\circ$ in the photo is still $100^\\circ$ on the poster, because enlarging keeps the shape.\n\nCheck: if angles grew too, a triangle's angles would add to $1800$ degrees, which is impossible.\n\nIn this lesson we use the fact that corresponding angles of similar shapes are equal.",
+      "一张照片放大成宽度是 $10$ 倍的海报。照片里 $100^\\circ$ 的屋角在海报上仍是 $100^\\circ$，因为放大保持形状不变。\n\n检验：如果角也变大，三角形的内角和将是 $1800$ 度，这不可能。\n\n本课我们利用相似图形的对应角相等。",
+    ),
+    watch: t(
+      "Angles do not scale: in triangles similar with factor $10$, an angle of $20^\\circ$ corresponds to $20^\\circ$, not $200^\\circ$.",
+      "角不缩放：比例因子为 $10$ 的相似三角形中，$20^\\circ$ 的角对应的仍是 $20^\\circ$，不是 $200^\\circ$。",
+    ),
+    hardWatch: t(
+      "Find the missing angle with the angle sum after matching: if $\\triangle KLM \\sim \\triangle RST$ with $K = 90^\\circ$ and $S = 15^\\circ$, then $M = 180 - 90 - 15 = 75$ degrees.",
+      "对应好之后用内角和求缺少的角：若 $\\triangle KLM \\sim \\triangle RST$，$\\angle K = 90^\\circ$，$\\angle S = 15^\\circ$，则 $\\angle M = 180 - 90 - 15 = 75$ 度。",
+    ),
     tip: t(
       "Similar figures have equal corresponding angles. Use the vertex correspondence to transfer an angle from one triangle to the other, then apply the sum of $180^\\circ$. With $P$ matching $S$ and $Q$ matching $T$, if $P$ is $30^\\circ$ and $T$ is $80^\\circ$, the third angle of the first triangle is $70^\\circ$.",
       "相似图形的对应角相等。用顶点对应关系把一个角转到另一个三角形上，再用 $180^\\circ$ 的内角和。$P$ 对应 $S$，$Q$ 对应 $T$，若 $P$ 是 $30^\\circ$，$T$ 是 $80^\\circ$，第一个三角形的第三个角就是 $70^\\circ$。",
@@ -4708,6 +5260,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-corresponding-lengths-in-similar-shapes": {
+    intro: t(
+      "A model car is built so that $1$ inch on the model is $24$ inches on the real car. A door $1.5$ inches tall on the model is $1.5 \\times 24 = 36$ inches tall on the car.\n\nCheck: $\\frac{36}{1.5} = 24$, the scale factor.\n\nIn this lesson we find a scale factor from one pair of sides and use it for the other lengths and the perimeter.",
+      "一个汽车模型按模型上 $1$ 英寸对应真车 $24$ 英寸制作。模型上高 $1.5$ 英寸的车门在真车上高 $1.5 \\times 24 = 36$ 英寸。\n\n检验：$\\frac{36}{1.5} = 24$，正是比例因子。\n\n本课我们由一组对应边求比例因子，再用它求其他长度和周长。",
+    ),
+    watch: t(
+      "Multiply, do not add: if a side of $20$ becomes $30$, a side of $8$ becomes $8 \\times 1.5 = 12$, not $8 + 10 = 18$.",
+      "要乘，不要加：若边 $20$ 变成 $30$，边 $8$ 变成 $8 \\times 1.5 = 12$，不是 $8 + 10 = 18$。",
+    ),
+    hardWatch: t(
+      "Perimeters scale like lengths, not like areas: shapes with factor $1.5$ and a smaller perimeter of $40$ have a larger perimeter of $60$, not $90$.",
+      "周长像长度一样缩放，不像面积：比例因子 $1.5$、较小周长 $40$ 时，较大周长是 $60$，不是 $90$。",
+    ),
     tip: t(
       "The scale factor between similar figures is the ratio of a pair of matching sides. Multiply any other side by it. If a $4$ by $3$ rectangle corresponds to one with a side of $20$ matching the $4$, the factor is $5$ and the other side is $15$. Adding the difference of $16$ does not preserve the shape.",
       "相似图形之间的比例系数，是一对对应边的比。把任何其他边乘这个系数。$4$ 乘 $3$ 的矩形，对应矩形中与 $4$ 对应的边是 $20$，系数就是 $5$，另一边是 $15$。加上差值 $16$ 不能保持形状。",
@@ -4718,6 +5282,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-problems-with-similar-triangles": {
+    intro: t(
+      "A tent pole $15$ feet from the corner of a triangular sail meets it at a crossbar parallel to the bottom edge. The crossbar is $12$ feet long, and the whole side is $45$ feet, so the bottom edge is $\\frac{45}{15} \\times 12 = 36$ feet.\n\nCheck: $\\frac{12}{36} = \\frac{1}{3} = \\frac{15}{45}$.\n\nIn this lesson we use a segment parallel to one side of a triangle, which cuts off a similar triangle.",
+      "一面三角形帆上，在离顶点 $15$ 英尺处有一根与底边平行的横杆。横杆长 $12$ 英尺，整条边长 $45$ 英尺，所以底边是 $\\frac{45}{15} \\times 12 = 36$ 英尺。\n\n检验：$\\frac{12}{36} = \\frac{1}{3} = \\frac{15}{45}$。\n\n本课我们利用平行于三角形一边的线段，它截出一个相似的三角形。",
+    ),
+    watch: t(
+      "Compare to the whole side, not the remaining piece: with $AD = 15$ and $DB = 30$, the factor is $\\frac{45}{15} = 3$, not $\\frac{30}{15} = 2$.",
+      "要与整条边比，不是与剩下的一段比：$AD = 15$、$DB = 30$ 时，比例因子是 $\\frac{45}{15} = 3$，不是 $\\frac{30}{15} = 2$。",
+    ),
+    hardWatch: t(
+      "Divide when going from the big triangle to the small one: $BC = 36$ with factor $6$ gives $DE = 6$, not $216$.",
+      "从大三角形到小三角形要除：$BC = 36$、比例因子 $6$ 时 $DE = 6$，不是 $216$。",
+    ),
     tip: t(
       "A segment parallel to a triangle's side cuts off a smaller, similar triangle. Find the scale factor from matching sides that share the vertex, then scale the base. With $AD = 3$, $AB = 12$ and $DE = 4$, the factor is $4$ and the full base is $16$. Compare whole sides, from the vertex.",
       "与三角形一边平行的线段截出一个较小的相似三角形。由共顶点的对应边求比例系数，再放大底边。$AD = 3$、$AB = 12$、$DE = 4$ 时，系数是 $4$，整条底边是 $16$。比较的是从顶点出发的整条边。",
@@ -4728,6 +5304,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-further-problem-solving-with-embedded-right-triangles": {
+    intro: t(
+      "A ramp's support drops straight down from the right-angle corner to the slanted floor, splitting it into pieces of $2$ and $50$ feet. The two small triangles are similar, so the support is $\\sqrt{2 \\times 50} = 10$ feet.\n\nCheck: $\\frac{2}{10} = \\frac{10}{50}$.\n\nIn this lesson we use the altitude to the hypotenuse, which is the geometric mean of the two pieces it makes.",
+      "一个坡道的支柱从直角顶点垂直落到斜面上，把斜面分成 $2$ 英尺和 $50$ 英尺两段。两个小三角形相似，所以支柱长 $\\sqrt{2 \\times 50} = 10$ 英尺。\n\n检验：$\\frac{2}{10} = \\frac{10}{50}$。\n\n本课我们利用斜边上的高，它是两段的几何平均数。",
+    ),
+    watch: t(
+      "Multiply the pieces, then take the root: pieces of $8$ and $50$ give an altitude of $\\sqrt{400} = 20$, not $\\frac{8 + 50}{2} = 29$.",
+      "把两段相乘再开平方：$8$ 和 $50$ 两段给出高 $\\sqrt{400} = 20$，不是 $\\frac{8 + 50}{2} = 29$。",
+    ),
+    hardWatch: t(
+      "For the area, use the whole hypotenuse with the altitude and keep the half: pieces of $8$ and $50$ give $\\frac{1}{2} \\times 58 \\times 20 = 580$.",
+      "求面积要用整条斜边和高，并保留二分之一：$8$ 和 $50$ 两段给出 $\\frac{1}{2} \\times 58 \\times 20 = 580$。",
+    ),
     tip: t(
       "The altitude to a right triangle's hypotenuse creates similar triangles, which gives the geometric mean rule: the altitude squared equals the product of the two hypotenuse segments. With segments $4$ and $9$: $h^2 = 36$, so $h = 6$. Averaging the segments gives the wrong value.",
       "直角三角形斜边上的高形成相似三角形，由此得到射影定理：高的平方等于斜边两段的乘积。两段为 $4$ 和 $9$ 时：$h^2 = 36$，所以 $h = 6$。把两段平均是错的。",
@@ -4738,6 +5326,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-identifying-information-needed-to-determine-similarity": {
+    intro: t(
+      "Two triangular road signs both have a $90^\\circ$ corner. That alone does not make them the same shape, but if each also has a $30^\\circ$ corner, their third corners are both $60^\\circ$ and the signs are similar.\n\nCheck: $90 + 30 + 60 = 180$ for both.\n\nIn this lesson we decide which extra fact is enough to prove two triangles similar.",
+      "两块三角形路牌都有一个 $90^\\circ$ 的角。仅凭这一点不能说明形状相同，但如果它们都还有一个 $30^\\circ$ 的角，第三个角都是 $60^\\circ$，两块路牌就相似。\n\n检验：两者都是 $90 + 30 + 60 = 180$。\n\n本课我们判断再知道哪个事实就足以证明两个三角形相似。",
+    ),
+    watch: t(
+      "Angles must correspond: $\\angle P = \\angle X$ and $\\angle Q = \\angle Z$ in $\\triangle PQR$ and $\\triangle XYZ$ show similarity as $\\triangle PQR \\sim \\triangle XZY$, with the letters reordered.",
+      "角必须对应：在 $\\triangle PQR$ 和 $\\triangle XYZ$ 中，$\\angle P = \\angle X$、$\\angle Q = \\angle Z$ 说明 $\\triangle PQR \\sim \\triangle XZY$，字母要重新排序。",
+    ),
+    hardWatch: t(
+      "For two proportional sides, the equal angle must be the one between them: $\\frac{PQ}{XY} = \\frac{PR}{XZ}$ needs $\\angle P = \\angle X$, not $\\angle Q = \\angle Y$.",
+      "两组边成比例时，相等的角必须是它们的夹角：$\\frac{PQ}{XY} = \\frac{PR}{XZ}$ 需要 $\\angle P = \\angle X$，不是 $\\angle Q = \\angle Y$。",
+    ),
     tip: t(
       "Two triangles are similar when two pairs of corresponding angles match, the AA criterion. One matching pair is known, so seek a fact about a second pair. Facts about one side, or about two angles of the same triangle, do not help. Equal angles at $B$ and $E$, for instance, are enough.",
       "两组对应角相等时，两个三角形相似，这就是 AA 判定。已知一组，所以要找关于第二组的条件。关于一条边的条件，或者同一个三角形内两个角的条件，都没有用。例如 $B$ 与 $E$ 处的角相等就足够了。",
@@ -4748,6 +5348,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-relating-length-and-area-in-similar-shapes": {
+    intro: t(
+      "A floor plan is drawn so that every length on the real house is $50$ times the drawing. A room of $2$ square inches on paper is $2 \\times 50^2 = 5000$ square inches in the house.\n\nCheck: a $1$ by $2$ inch rectangle becomes $50$ by $100$ inches, which is $5000$ square inches.\n\nIn this lesson we use the rule that areas of similar shapes scale by the square of the length factor.",
+      "一张平面图上，房子的每个长度都是图上的 $50$ 倍。图上 $2$ 平方英寸的房间在房子里是 $2 \\times 50^2 = 5000$ 平方英寸。\n\n检验：$1$ 乘 $2$ 英寸的矩形变成 $50$ 乘 $100$ 英寸，面积 $5000$ 平方英寸。\n\n本课我们利用相似图形的面积按长度比例的平方缩放。",
+    ),
+    watch: t(
+      "Square the length factor for area: shapes with factor $10$ have areas in the ratio $100$, so an area of $3$ becomes $300$.",
+      "求面积要把长度比例平方：比例因子 $10$ 的图形面积比是 $100$，面积 $3$ 变成 $300$。",
+    ),
+    hardWatch: t(
+      "Take the square root to go from area to length: areas of $5$ and $245$ have ratio $49$, so lengths scale by $7$.",
+      "由面积求长度要开平方：面积 $5$ 和 $245$ 之比是 $49$，所以长度按 $7$ 缩放。",
+    ),
     tip: t(
       "Area involves two lengths, so when lengths scale by $k$, areas scale by $k^2$. With sides in the ratio $1$ to $3$ and a small area of $7$, the large area is $9(7) = 63$. Multiplying the area by $3$ uses the length factor, which is the standard wrong answer.",
       "面积涉及两个长度，所以长度放大 $k$ 倍时，面积放大 $k^2$ 倍。边之比为 $1$ 比 $3$、小图形面积为 $7$ 时，大图形面积是 $9(7) = 63$。把面积乘 $3$ 用的是长度系数，这是标准的错误答案。",
@@ -4758,6 +5370,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-length-surface-area-and-volume-in-similar-solids": {
+    intro: t(
+      "A toy block is a scale model with every edge $\\frac{1}{10}$ of a real crate. The crate needs $10^2 = 100$ times the paint and holds $10^3 = 1000$ times the volume of the block.\n\nCheck: a $1$ by $1$ by $1$ block becomes $10$ by $10$ by $10$, with faces of $100$ and volume $1000$.\n\nIn this lesson we scale lengths by the factor, areas by its square and volumes by its cube.",
+      "一个玩具积木是货箱的缩尺模型，每条棱是货箱的 $\\frac{1}{10}$。货箱需要的油漆是积木的 $10^2 = 100$ 倍，容积是 $10^3 = 1000$ 倍。\n\n检验：$1$ 乘 $1$ 乘 $1$ 的积木变成 $10$ 乘 $10$ 乘 $10$，每个面 $100$，体积 $1000$。\n\n本课我们让长度按比例缩放，面积按平方缩放，体积按立方缩放。",
+    ),
+    watch: t(
+      "Cube for volume: solids with factor $6$ have volumes in the ratio $216$, not $36$ or $18$.",
+      "体积要立方：比例因子 $6$ 的立体体积比是 $216$，不是 $36$，也不是 $18$。",
+    ),
+    hardWatch: t(
+      "Go through the length factor: volumes of $1$ and $1000$ give length factor $10$, so surface areas scale by $100$, not $1000$.",
+      "要经过长度比例：体积 $1$ 和 $1000$ 给出长度比例 $10$，所以表面积按 $100$ 缩放，不是 $1000$。",
+    ),
     tip: t(
       "Volume involves three lengths, so a length factor of $k$ makes a volume factor of $k^3$. With edges in the ratio $1$ to $3$ and a small volume of $4$, the larger is $27(4) = 108$. Using $3$ or $9$ applies the factor for lengths or areas instead.",
       "体积涉及三个长度，所以长度系数为 $k$ 时，体积系数是 $k^3$。棱之比为 $1$ 比 $3$、小立体体积为 $4$ 时，大立体体积是 $27(4) = 108$。用 $3$ 或 $9$ 就是误用了长度或面积的系数。",
@@ -4768,6 +5392,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-trigonometric-ratios-in-right-triangles": {
+    intro: t(
+      "A wheelchair ramp rises $9$ inches over a slanted length of $41$ inches, with a horizontal run of $40$ inches. At the bottom angle $A$, $\\sin A = \\frac{9}{41}$, $\\cos A = \\frac{40}{41}$ and $\\tan A = \\frac{9}{40}$.\n\nCheck: $9^2 + 40^2 = 81 + 1600 = 1681 = 41^2$.\n\nIn this lesson we read sine, cosine and tangent from the sides of a right triangle.",
+      "一条轮椅坡道斜长 $41$ 英寸，升高 $9$ 英寸，水平长度 $40$ 英寸。在底部的角 $A$ 处，$\\sin A = \\frac{9}{41}$，$\\cos A = \\frac{40}{41}$，$\\tan A = \\frac{9}{40}$。\n\n检验：$9^2 + 40^2 = 81 + 1600 = 1681 = 41^2$。\n\n本课我们由直角三角形的边读出正弦、余弦和正切。",
+    ),
+    watch: t(
+      "Opposite and adjacent depend on the angle: in a $9$, $40$, $41$ triangle, the side $9$ is opposite one acute angle and adjacent to the other.",
+      "对边和邻边取决于角：在 $9$、$40$、$41$ 的三角形中，边 $9$ 是一个锐角的对边，却是另一个锐角的邻边。",
+    ),
+    hardWatch: t(
+      "The tangent uses the two legs: from the angle opposite $40$, $\\tan = \\frac{40}{9}$; the hypotenuse $41$ does not appear.",
+      "正切只用两条直角边：从 $40$ 所对的角看，正切是 $\\frac{40}{9}$；斜边 $41$ 不出现。",
+    ),
     tip: t(
       "Sine is the opposite side over the hypotenuse, as in SOH-CAH-TOA. Stand at the named angle, find the side across from it, and divide by the longest side. For a $3$-$4$-$5$ triangle with $3$ opposite the angle, the sine is $\\frac{3}{5}$. Then simplify if possible.",
       "正弦等于对边除以斜边（SOH-CAH-TOA）。站在指定的角上，找到它对面的边，再除以最长的边。在 $3$-$4$-$5$ 三角形中，若 $3$ 是该角的对边，正弦就是 $\\frac{3}{5}$。能约分就约分。",
@@ -4778,6 +5414,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-lengths-and-areas-using-trigonometry": {
+    intro: t(
+      "A kite string $65$ meters long makes an angle $A$ with the ground where $\\sin A = \\frac{12}{13}$. The kite's height is the side opposite $A$: $65 \\times \\frac{12}{13} = 60$ meters.\n\nCheck: $\\frac{60}{65} = \\frac{12}{13}$.\n\nIn this lesson we use a known ratio and one side to find another side, and then the area.",
+      "一根长 $65$ 米的风筝线与地面成 $A$ 角，$\\sin A = \\frac{12}{13}$。风筝的高度是 $A$ 的对边：$65 \\times \\frac{12}{13} = 60$ 米。\n\n检验：$\\frac{60}{65} = \\frac{12}{13}$。\n\n本课我们用已知的比值和一条边求另一条边，再求面积。",
+    ),
+    watch: t(
+      "A ratio is a fraction of a side, not a difference: hypotenuse $130$ with $\\sin A = \\frac{5}{13}$ gives $130 \\times \\frac{5}{13} = 50$, not $130 - 5 = 125$.",
+      "比值是边的几分之几，不是差：斜边 $130$、$\\sin A = \\frac{5}{13}$ 时对边是 $130 \\times \\frac{5}{13} = 50$，不是 $130 - 5 = 125$。",
+    ),
+    hardWatch: t(
+      "For the area, use the two legs and keep the half: legs of $33$ and $56$ give $\\frac{1}{2} \\times 33 \\times 56 = 924$.",
+      "求面积用两条直角边并保留二分之一：直角边 $33$ 和 $56$ 给出 $\\frac{1}{2} \\times 33 \\times 56 = 924$。",
+    ),
     tip: t(
       "Rearranging the definition of sine, the opposite side equals the hypotenuse times $\\sin A$. If the hypotenuse is $20$ and $\\sin A = \\frac{3}{5}$, the opposite side is $12$. Be careful: the given denominator need not be the actual hypotenuse, so multiply rather than reading a number off the fraction.",
       "把正弦的定义变形，对边等于斜边乘 $\\sin A$。斜边为 $20$、$\\sin A = \\frac{3}{5}$ 时，对边是 $12$。注意：分母不一定就是实际的斜边，所以要做乘法，而不是直接从分数上读数。",
@@ -4788,6 +5436,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-trigonometric-ratios-using-the-pythagorean-theorem": {
+    intro: t(
+      "A tent's guy rope is staked $9$ feet from the pole and ties on $12$ feet up. The rope is $\\sqrt{81 + 144} = 15$ feet, so at the stake $\\cos A = \\frac{9}{15} = \\frac{3}{5}$.\n\nCheck: $(\\frac{3}{5})^2 + (\\frac{4}{5})^2 = \\frac{9 + 16}{25} = 1$.\n\nIn this lesson we find a missing side with the Pythagorean theorem and then a trigonometric ratio.",
+      "帐篷的拉绳钉在离杆 $9$ 英尺处，系在杆上 $12$ 英尺高。绳长 $\\sqrt{81 + 144} = 15$ 英尺，所以在钉子处 $\\cos A = \\frac{9}{15} = \\frac{3}{5}$。\n\n检验：$(\\frac{3}{5})^2 + (\\frac{4}{5})^2 = \\frac{9 + 16}{25} = 1$。\n\n本课我们先用勾股定理求缺少的边，再求三角比。",
+    ),
+    watch: t(
+      "Find the hypotenuse before writing a sine or cosine: legs $11$ and $60$ give hypotenuse $61$, so the cosine at the angle beside $60$ is $\\frac{60}{61}$.",
+      "写正弦或余弦之前先求斜边：直角边 $11$ 和 $60$ 给出斜边 $61$，所以在 $60$ 旁边的角处余弦是 $\\frac{60}{61}$。",
+    ),
+    hardWatch: t(
+      "From a sine, the missing side is a leg: $\\sin A = \\frac{11}{61}$ gives an adjacent side of $\\sqrt{61^2 - 11^2} = \\sqrt{3600} = 60$, so $\\cos A = \\frac{60}{61}$.",
+      "由正弦求出的缺边是直角边：$\\sin A = \\frac{11}{61}$ 时邻边是 $\\sqrt{61^2 - 11^2} = \\sqrt{3600} = 60$，所以 $\\cos A = \\frac{60}{61}$。",
+    ),
     tip: t(
       "With both legs given, first find the hypotenuse by the Pythagorean theorem, then form the ratio and simplify. In a right triangle with legs $8$ and $6$, the hypotenuse is $10$. The cosine of the angle next to the leg of $8$ is $\\frac{8}{10} = \\frac{4}{5}$. Note which leg is adjacent.",
       "已知两条直角边时，先用勾股定理求斜边，再写比值并约分。直角边为 $8$ 和 $6$ 的三角形，斜边是 $10$。与边 $8$ 相邻的角，余弦是 $\\frac{8}{10} = \\frac{4}{5}$。注意哪条直角边是邻边。",
@@ -4798,6 +5458,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-cofunction-relationships-and-identities": {
+    intro: t(
+      "In a right triangle with acute angles of $5^\\circ$ and $85^\\circ$, the side opposite the $5^\\circ$ angle is adjacent to the $85^\\circ$ angle. So $\\sin 5^\\circ$ and $\\cos 85^\\circ$ are the same side over the same hypotenuse.\n\nCheck: $5 + 85 = 90$.\n\nIn this lesson we use the rule that the sine of an angle equals the cosine of its complement.",
+      "在锐角为 $5^\\circ$ 和 $85^\\circ$ 的直角三角形中，$5^\\circ$ 角的对边是 $85^\\circ$ 角的邻边。所以 $\\sin 5^\\circ$ 和 $\\cos 85^\\circ$ 是同一条边比同一条斜边。\n\n检验：$5 + 85 = 90$。\n\n本课我们利用一个角的正弦等于它的余角的余弦。",
+    ),
+    watch: t(
+      "Change both the function and the angle: $\\sin 5^\\circ = \\cos 85^\\circ$, while $\\cos 5^\\circ$ and $\\sin 85^\\circ$ are a different pair.",
+      "函数和角都要换：$\\sin 5^\\circ = \\cos 85^\\circ$，而 $\\cos 5^\\circ$ 与 $\\sin 85^\\circ$ 是另一对。",
+    ),
+    hardWatch: t(
+      "Set the angles to add to $90$, not to be equal: $\\sin(4x - 10)^\\circ = \\cos(x)^\\circ$ gives $5x - 10 = 90$, so $x = 20$.",
+      "令两角之和为 $90$，而不是相等：$\\sin(4x - 10)^\\circ = \\cos(x)^\\circ$ 给出 $5x - 10 = 90$，所以 $x = 20$。",
+    ),
     tip: t(
       "The two acute angles of a right triangle are complementary, and the side opposite one is adjacent to the other. So $\\sin\\theta = \\cos(90^\\circ - \\theta)$. For example, $\\sin 20^\\circ = \\cos 70^\\circ$. The tempting wrong choices keep the same angle, or subtract from $180^\\circ$.",
       "直角三角形的两个锐角互余，一个角的对边是另一个角的邻边。所以 $\\sin\\theta = \\cos(90^\\circ - \\theta)$。例如 $\\sin 20^\\circ = \\cos 70^\\circ$。诱人的错误选项是保持同一个角，或者用 $180^\\circ$ 去减。",
@@ -4808,6 +5480,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-relations-between-trigonometric-ratios-in-similar-right-triangles": {
+    intro: t(
+      "A $9$, $40$, $41$ triangle and a $90$, $400$, $410$ triangle are similar. The sine of the matching angle is $\\frac{9}{41}$ in the first and $\\frac{90}{410} = \\frac{9}{41}$ in the second.\n\nCheck: both sides of the fraction were multiplied by $10$.\n\nIn this lesson we use the fact that similar right triangles have the same trigonometric ratios.",
+      "$9$、$40$、$41$ 的三角形与 $90$、$400$、$410$ 的三角形相似。对应角的正弦在前者是 $\\frac{9}{41}$，在后者是 $\\frac{90}{410} = \\frac{9}{41}$。\n\n检验：分子分母都乘了 $10$。\n\n本课我们利用相似直角三角形的三角比相同。",
+    ),
+    watch: t(
+      "Scaling changes the sides but not the ratio: if the sides grow by $10$, $\\cos = \\frac{40}{41}$ stays $\\frac{40}{41}$, not $\\frac{400}{41}$.",
+      "缩放改变边长，不改变比值：边长扩大 $10$ 倍时，$\\cos = \\frac{40}{41}$ 仍是 $\\frac{40}{41}$，不是 $\\frac{400}{41}$。",
+    ),
+    hardWatch: t(
+      "Use the ratio to find a side of the large triangle: $\\tan D = \\frac{9}{40}$ and an opposite side of $90$ give an adjacent side of $90 \\times \\frac{40}{9} = 400$.",
+      "用比值求大三角形的边：$\\tan D = \\frac{9}{40}$、对边 $90$ 时，邻边是 $90 \\times \\frac{40}{9} = 400$。",
+    ),
     tip: t(
       "A trigonometric ratio depends only on the angle, not on the triangle's size. Scaling all sides multiplies both parts of the fraction by the same number, which cancels. So if $\\cos P = \\frac{3}{5}$ and a similar triangle is $4$ times larger, the matching angle's cosine is still $\\frac{3}{5}$.",
       "三角比只取决于角，与三角形的大小无关。所有边放大时，分数的分子分母乘同一个数，抵消了。所以若 $\\cos P = \\frac{3}{5}$，相似三角形大 $4$ 倍，对应角的余弦仍然是 $\\frac{3}{5}$。",
@@ -4818,6 +5502,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-problem-solving-using-trigonometric-ratios-in-similar-right-triangles": {
+    intro: t(
+      "A flagpole casts a shadow $80$ feet long when the sun's angle $A$ has $\\tan A = \\frac{3}{4}$. The pole is opposite $A$ and the shadow is adjacent, so the pole is $80 \\times \\frac{3}{4} = 60$ feet tall.\n\nCheck: $\\frac{60}{80} = \\frac{3}{4}$.\n\nIn this lesson we solve real problems with right triangles whose angles match, using one ratio to find a length.",
+      "当太阳角 $A$ 满足 $\\tan A = \\frac{3}{4}$ 时，一根旗杆的影子长 $80$ 英尺。旗杆是 $A$ 的对边，影子是邻边，所以旗杆高 $80 \\times \\frac{3}{4} = 60$ 英尺。\n\n检验：$\\frac{60}{80} = \\frac{3}{4}$。\n\n本课我们解决角相等的直角三角形的实际问题，用一个比值求长度。",
+    ),
+    watch: t(
+      "Know which side is which: the shadow is adjacent to the sun's angle, so a shadow of $80$ with $\\tan A = \\frac{3}{4}$ gives a height of $60$, not $\\frac{320}{3}$.",
+      "分清各边：影子是太阳角的邻边，所以影长 $80$、$\\tan A = \\frac{3}{4}$ 时高为 $60$，不是 $\\frac{320}{3}$。",
+    ),
+    hardWatch: t(
+      "Find the side the ratio gives, then the other with the Pythagorean theorem: hypotenuse $100$ with $\\cos D = \\frac{3}{5}$ gives adjacent $60$ and opposite $\\sqrt{10000 - 3600} = 80$.",
+      "先求比值给出的边，再用勾股定理求另一条：斜边 $100$、$\\cos D = \\frac{3}{5}$ 时邻边 $60$，对边 $\\sqrt{10000 - 3600} = 80$。",
+    ),
     tip: t(
       "In a pole and shadow problem, the pole is opposite the angle of the sun, and the shadow is adjacent. So height equals shadow times the tangent. A shadow of $16$ meters with $\\tan A = \\frac{3}{4}$ gives a height of $12$ meters. Multiplying by the reciprocal is the error to avoid.",
       "杆与影子的问题中，杆是太阳仰角的对边，影子是邻边。所以高等于影长乘正切。影长 $16$ 米、$\\tan A = \\frac{3}{4}$ 时，高是 $12$ 米。要避免乘了倒数。",
@@ -4828,6 +5524,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-trigonometric-ratios-of-large-special-angles": {
+    intro: t(
+      "A Ferris wheel seat starts at the right side of the wheel and turns $150^\\circ$ counterclockwise. It is now in the second quadrant, $30^\\circ$ short of the left side, so its height is $\\sin 150^\\circ = \\sin 30^\\circ = \\frac{1}{2}$ of the radius above the center.\n\nCheck: its horizontal position is $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$, and $\\frac{1}{4} + \\frac{3}{4} = 1$.\n\nIn this lesson we find sine and cosine of large angles from a reference angle and the quadrant's sign.",
+      "摩天轮的座位从轮子右侧出发，逆时针转过 $150^\\circ$。它现在在第二象限，离左侧还差 $30^\\circ$，所以它在圆心上方的高度是半径的 $\\sin 150^\\circ = \\sin 30^\\circ = \\frac{1}{2}$。\n\n检验：它的水平位置是 $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$，而 $\\frac{1}{4} + \\frac{3}{4} = 1$。\n\n本课我们由参考角和象限的符号求大角的正弦和余弦。",
+    ),
+    watch: t(
+      "The sign comes from the quadrant: $\\cos 1215^\\circ = \\cos 135^\\circ = -\\frac{\\sqrt{2}}{2}$, and $\\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$ gives only its size.",
+      "符号由象限决定：$\\cos 1215^\\circ = \\cos 135^\\circ = -\\frac{\\sqrt{2}}{2}$，$\\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$ 只给出它的大小。",
+    ),
+    hardWatch: t(
+      "Remove full turns first, then find the reference angle: $\\sin 1230^\\circ = \\sin(1230 - 1080)^\\circ = \\sin 150^\\circ = \\frac{1}{2}$.",
+      "先去掉整圈，再求参考角：$\\sin 1230^\\circ = \\sin(1230 - 1080)^\\circ = \\sin 150^\\circ = \\frac{1}{2}$。",
+    ),
     tip: t(
       "For an angle past $90^\\circ$, find its reference angle, the acute angle to the $x$-axis, and its quadrant. Sine is the $y$-coordinate on the unit circle, so it is positive in the second quadrant. Thus $\\sin 135^\\circ = \\sin 45^\\circ = \\frac{\\sqrt{2}}{2}$. The sign comes from the quadrant, the size from the reference angle.",
       "角大于 $90^\\circ$ 时，先找参考角（与 $x$ 轴所成的锐角）和所在象限。正弦是单位圆上的 $y$ 坐标，在第二象限为正。因此 $\\sin 135^\\circ = \\sin 45^\\circ = \\frac{\\sqrt{2}}{2}$。符号由象限决定，大小由参考角决定。",
