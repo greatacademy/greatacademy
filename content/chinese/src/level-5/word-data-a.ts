@@ -26,7 +26,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Disability and Contribution", "残疾和贡献"],
     data: `
-残疾 | cán jí | disability | 身体的某一部分不能正常活动 | 他的腿有＿＿，但是他每天坚持锻炼。
+残疾 | cán jí | disability | 身体的某一部分不能正常活动 | 他的腿有＿＿，但是他每天坚持锻炼。 | 疾病
 残疾人 | cán jí rén | person with a disability | 身体的某一部分不能正常活动的人 | 公共汽车上有给＿＿留的座位。
 疾病 | jí bìng | disease | 病 | 多运动可以预防很多＿＿。
 扶手 | fú shou | handrail | 楼梯或车上让人用手抓住的东西 | 车开得很快，请拉好＿＿。
@@ -177,7 +177,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Praise and Talent", "表扬和天赋"],
     data: `
-表扬 | biǎo yáng | to praise | 公开说别人好 | 他上课很认真，老师在全班同学面前＿＿了他。 | 鼓励
+表扬 | biǎo yáng | to praise | 公开说别人好 | 他上课很认真，老师在全班同学面前＿＿了他。 | 鼓励 奖励
 鼓励 | gǔ lì | to encourage | 让人更有勇气和信心 | 父母一直＿＿我做自己喜欢的事。 | 表扬
 奖励 | jiǎng lì | reward | 给做得好的人东西或钱 | 他得了第一名，学校给了他一千元＿＿。
 勉强 | miǎn qiǎng | reluctantly | 不愿意也要做 | 他不想去，但是最后还是＿＿同意了。
@@ -252,7 +252,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["At University", "在大学"],
     data: `
-博士 | bó shì | doctorate | 最高的学位 | 他读了五年，终于拿到了＿＿学位。
+博士 | bó shì | doctorate | 最高的学位 | 他读了五年，终于拿到了＿＿学位。 | 本科
 本科 | běn kē | undergraduate studies | 大学的四年学习 | 他＿＿学的是经济，后来又读了法律。
 学位 | xué wèi | academic degree | 完成学习以后得到的称号 | 他在英国拿到了硕士＿＿。
 讲座 | jiǎng zuò | lecture | 请专家给大家讲的一次课 | 今天下午有一个关于环境保护的＿＿，你去听吗？
@@ -449,7 +449,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Computers and Code", "电脑和代码"],
     data: `
-芯片 | xīn piàn | chip | 电脑、手机里做计算和储存的小零件 | 这部手机的＿＿速度很快。
+芯片 | xīn piàn | chip | 电脑、手机里做计算和储存的小零件 | 这部手机的＿＿速度很快。 | 内存 储存
 储存 | chǔ cún | to store | 存起来留着以后用 | 这台电脑可以＿＿很多照片和视频。
 内存 | nèi cún | memory (RAM) | 电脑工作时临时放数据的地方 | 同时打开太多软件，电脑的＿＿就不够用了。
 编程 | biān chéng | to program | 写电脑程序 | 他十岁就开始学习＿＿了。
@@ -509,7 +509,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Apps and Devices", "应用和设备"],
     data: `
-智能手机 | zhì néng shǒu jī | smartphone | 能上网、装软件的手机 | 现在连老人也会用＿＿。
+智能手机 | zhì néng shǒu jī | smartphone | 能上网、装软件的手机 | 现在连老人也会用＿＿。 | 二维码
 二维码 | èr wéi mǎ | QR code | 用手机扫的黑白方块图 | 用手机扫一下这个＿＿就可以付钱了。
 扫描 | sǎo miáo | to scan | 用机器把图或字读进电脑 | 请把这份文件＿＿一下，发到我的邮箱。 | 复印
 复印 | fù yìn | to photocopy | 照着原来的印一份 | 请帮我把护照＿＿两份。 | 扫描
@@ -781,7 +781,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Town and Suburbs", "城镇和郊区"],
     data: `
-郊区 | jiāo qū | suburbs | 城市外边的地方 | 他们家住在＿＿，空气比市中心好。 | 郊外
+郊区 | jiāo qū | suburbs | 城市外边的地方 | 他们家住在＿＿，空气比市中心好。 | 郊外 县城
 郊外 | jiāo wài | outskirts | 城市外面有山有水的地方 | 星期天我们去＿＿爬山。 | 郊区
 县城 | xiàn chéng | county town | 县政府所在的小城 | 他在一个小＿＿长大。 | 县
 县 | xiàn | county | 省下面管理的地方 | 这个＿＿有三十万人口。 | 县城

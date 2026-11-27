@@ -26,7 +26,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Pain and Blood", "疼痛和血"],
     data: `
-疼痛 | téng tòng | pain | 疼的感觉 | 这个药能减少病人的＿＿。 | 痛苦
+疼痛 | téng tòng | pain | 疼的感觉 | 这个药能减少病人的＿＿。 | 痛苦 头痛 出血 胃痛 心痛
 头痛 | tóu tòng | headache | 头疼 | 我昨天晚上没睡好，今天有点儿＿＿。 | 胃痛
 痛苦 | tòng kǔ | suffering | 身体或心里很难过 | 病人很＿＿，一晚上都没睡着。 | 心痛
 血压 | xuè yā | blood pressure | 血在血管里流的时候的压力 | 医生给他量了一下＿＿，有点儿高。
@@ -283,7 +283,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["The Media", "媒体"],
     data: `
-媒体 | méi tǐ | the media | 报纸、电视、网络这些传消息的东西 | 这件事很多＿＿都报道了。
+媒体 | méi tǐ | the media | 报纸、电视、网络这些传消息的东西 | 这件事很多＿＿都报道了。 | 电视台 自媒体
 自媒体 | zì méi tǐ | self-media | 个人在网上开的媒体 | 他不上班了，现在在网上做＿＿。
 电视台 | diàn shì tái | TV station | 做电视节目的地方 | 他在＿＿当记者。
 主持人 | zhǔ chí rén | host, presenter | 在节目里带着大家进行的人 | 这个节目的＿＿很会说话，大家都喜欢他。 | 主播
@@ -343,7 +343,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Lies and Rumours", "谣言和骗局"],
     data: `
-谣言 | yáo yán | rumour | 没有根据的话 | 网上的＿＿很多，不要随便相信。
+谣言 | yáo yán | rumour | 没有根据的话 | 网上的＿＿很多，不要随便相信。 | 骗子
 虚假 | xū jiǎ | false | 不真实 | 这个广告里有很多＿＿的东西。
 骗子 | piàn zi | swindler | 骗人的人 | 那个人是个＿＿，别相信他。
 骗 | piàn | to deceive | 用假话让人相信 | 你别＿＿我，我知道这不是真的。
@@ -419,7 +419,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Dynasties", "朝代"],
     data: `
-朝代 | cháo dài | dynasty | 历史上一家人当皇帝的时期 | 唐朝是中国历史上很有名的一个＿＿。
+朝代 | cháo dài | dynasty | 历史上一家人当皇帝的时期 | 唐朝是中国历史上很有名的一个＿＿。 | 时代
 唐朝 | táng cháo | the Tang dynasty | 中国七世纪到十世纪的朝代 | 李白是＿＿有名的诗人。
 汉朝 | hàn cháo | the Han dynasty | 中国两千多年前的朝代 | “汉族”的名字是从＿＿来的。
 明朝 | míng cháo | the Ming dynasty | 中国六百多年前的朝代 | 北京的故宫是＿＿的时候建的。
@@ -494,7 +494,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Remains of the Past", "古迹"],
     data: `
-遗迹 | yí jì | ruins | 古代留下来的东西或地方 | 这里有很多古代的＿＿。 | 古迹
+遗迹 | yí jì | ruins | 古代留下来的东西或地方 | 这里有很多古代的＿＿。 | 古迹 遗产 墙 城墙
 古迹 | gǔ jì | historic site | 古代的建筑或地方 | 这个城市有很多名胜＿＿。 | 遗迹
 遗产 | yí chǎn | heritage | 前人留下的东西 | 长城是世界文化＿＿。
 城墙 | chéng qiáng | city wall | 城外面的墙 | 这个老城的＿＿已经有六百年了。 | 墙
@@ -576,7 +576,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 经典 | jīng diǎn | classic | 很好的，很多人一直喜欢的 | 这是一部＿＿电影，我看了很多遍。
 古典 | gǔ diǎn | classical | 古代传下来的 | 他喜欢听＿＿音乐。 | 经典
 优雅 | yōu yǎ | elegant | 美，让人觉得很舒服 | 她走路的样子很＿＿。
-有趣 | yǒu qù | interesting | 有意思 | 这个故事很＿＿，孩子们都笑了。
+有趣 | yǒu qù | interesting | 有意思 | 这个故事很＿＿，孩子们都笑了。 | 精彩
 趣味 | qù wèi | fun | 让人觉得有意思的东西 | 这本书很有＿＿，我一下就看完了。 | 乐趣
 兴趣 | xìng qù | interest | 喜欢做某件事的心情 | 他对音乐很感＿＿。
 乐趣 | lè qù | pleasure | 快乐 | 画画给他带来了很多＿＿。
@@ -631,7 +631,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Pictures and Mirrors", "图像和镜子"],
     data: `
 图像 | tú xiàng | image | 画出来或拍出来的样子 | 电脑屏幕上的＿＿很清楚。
-好像 | hǎo xiàng | to seem | 看起来是 | 天黑了，＿＿要下雨了。
+好像 | hǎo xiàng | to seem | 看起来是 | 天黑了，＿＿要下雨了。 | 像
 像 | xiàng | to look like | 样子差不多 | 她长得很＿＿她妈妈。
 镜子 | jìng zi | mirror | 能照出人的样子的东西 | 她每天出门以前都要照＿＿。
 镜头 | jìng tóu | shot (in a film) | 电影里的一段 | 这部电影最后一个＿＿很美。
@@ -661,7 +661,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Rights", "权利"],
     data: `
-权利 | quán lì | right | 法律给人的可以做的事 | 每个孩子都有上学的＿＿。
+权利 | quán lì | right | 法律给人的可以做的事 | 每个孩子都有上学的＿＿。 | 义务
 人权 | rén quán | human rights | 人应该有的权利 | 每个国家都应该保护＿＿。
 义务 | yì wù | duty | 应该做的事 | 保护环境是每个人的＿＿。
 正义 | zhèng yì | justice | 公正的道理 | 他是一个有＿＿感的人，经常帮助别人。
@@ -676,7 +676,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Crime", "犯罪"],
     data: `
-犯罪 | fàn zuì | to commit a crime | 做了法律不让做的事 | 警察的工作是打击＿＿。
+犯罪 | fàn zuì | to commit a crime | 做了法律不让做的事 | 警察的工作是打击＿＿。 | 罪犯
 罪犯 | zuì fàn | criminal | 犯了罪的人 | 警察终于抓到了那个＿＿。
 犯 | fàn | to make (a mistake) | 做（错事） | 每个人都会＿＿错。
 罪 | zuì | crime | 违法的行为 | 他犯了什么＿＿？

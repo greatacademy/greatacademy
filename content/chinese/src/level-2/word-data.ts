@@ -223,7 +223,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     theme: ["Cleaning", "打扫"],
     data: `
 干净 | gān jìng | clean | 没有脏东西 | 你的房间真＿＿！
-打扫 | dǎ sǎo | to clean, to sweep | 除去尘土 | 星期六我们一起＿＿房间吧。 | 收拾
+打扫 | dǎ sǎo | to clean, to sweep | 除去尘土 | 星期六我们一起＿＿房间吧。 | 收拾 换
 收拾 | shōu shi | to tidy up | 把东西放好 | 出门前，你要＿＿好你的书包。 | 打扫
 换 | huàn | to change | 拿这个，不要原来那个 | 这件衣服太小了，我想＿＿一件大的。
 冰箱 | bīng xiāng | refrigerator | 使食物保持冷的电器 | 牛奶在＿＿里。 | 箱子
@@ -1032,7 +1032,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["News and Shows", "新闻和节目"],
     data: `
-节目 | jié mù | programme, show | 电视上或台上演的东西 | 这个电视＿＿很好看，我每个星期都看。 | 新闻 演出
+节目 | jié mù | programme, show | 电视上或台上演的东西 | 这个电视＿＿很好看，我每个星期都看。 | 新闻 演出 演员 故事
 新闻 | xīn wén | news | 新近发生的事情的报道 | 爸爸每天晚上都看电视＿＿。 | 节目 演出 直播
 报纸 | bào zhǐ | newspaper | 每天印出来的新闻纸 | 这张＿＿上有很多新闻。 | 杂志
 故事 | gù shi | story | 讲出来的事情 | 妈妈每天晚上给孩子讲＿＿。

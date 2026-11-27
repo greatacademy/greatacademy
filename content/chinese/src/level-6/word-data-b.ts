@@ -23,7 +23,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Newspapers and Magazines", "报刊"],
     data: `
-报刊 | bào kān | newspapers and periodicals | 报纸和杂志 | 图书馆的阅览室里有各种＿＿。
+报刊 | bào kān | newspapers and periodicals | 报纸和杂志 | 图书馆的阅览室里有各种＿＿。 | 周刊 晚报
 晚报 | wǎn bào | evening paper | 下午或晚上出版的报纸 | 爷爷每天下班回家的路上都买一份＿＿。
 周刊 | zhōu kān | weekly | 每个星期出一期的杂志或报纸 | 这本杂志每个星期一出版，是一本＿＿。
 月刊 | yuè kān | monthly | 每个月出一期的杂志 | 这本杂志每个月出一期，是一本＿＿。
@@ -204,7 +204,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Borrowing and Debt", "借钱和欠债"],
     data: `
-欠债 | qiàn zhài | to be in debt | 借了钱还没有还 | 他做生意亏了本，＿＿很多。
+欠债 | qiàn zhài | to be in debt | 借了钱还没有还 | 他做生意亏了本，＿＿很多。 | 债务
 还款 | huán kuǎn | to repay | 把借的钱还回去 | 这笔贷款要在十年内＿＿。
 债务 | zhài wù | debt | 欠下的钱 | 公司的＿＿太多，最后只好破产。 | 欠款
 欠款 | qiàn kuǎn | money owed | 欠别人的钱 | 他把＿＿全部还清了。 | 债务
@@ -219,7 +219,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Investing and Prices", "投资和物价"],
     data: `
-基金 | jī jīn | fund | 用来投资或做某件事的一笔钱 | 他每个月拿出一部分工资买＿＿。
+基金 | jī jīn | fund | 用来投资或做某件事的一笔钱 | 他每个月拿出一部分工资买＿＿。 | 保险 外币
 保险 | bǎo xiǎn | insurance | 交了钱，出事时可以得到赔偿 | 他给全家人都买了医疗＿＿。
 股民 | gǔ mín | stock investor | 买卖股票的人 | 股市一跌，很多＿＿都很着急。
 通货膨胀 | tōng huò péng zhàng | inflation | 钱越来越不值钱，物价不断上涨 | 发生＿＿的时候，同样的钱能买的东西变少了。
@@ -370,7 +370,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Making Up", "和好"],
     data: `
-和解 | hé jiě | to reconcile | 不再争吵，关系恢复 | 经过朋友的帮助，两家人终于＿＿了。 | 和好如初
+和解 | hé jiě | to reconcile | 不再争吵，关系恢复 | 经过朋友的帮助，两家人终于＿＿了。 | 和好如初 握手言和
 和好如初 | hé hǎo rú chū | to be friends again | 关系又像原来一样好 | 他们吵过一次架，后来很快就＿＿了。 | 和解
 化解 | huà jiě | to defuse | 消除 | 一句真诚的道歉，＿＿了两个人之间的矛盾。 | 调解
 调解 | tiáo jiě | to mediate | 劝说争吵的双方，让他们和好 | 邻居之间发生了矛盾，居委会派人来＿＿。
@@ -536,7 +536,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Watching and Judging", "观看和评价"],
     data: `
-上映 | shàng yìng | to be on (of a film) | 电影开始在电影院放 | 这部电影下个月＿＿。 | 首映
+上映 | shàng yìng | to be on (of a film) | 电影开始在电影院放 | 这部电影下个月＿＿。 | 首映 放映
 首映 | shǒu yìng | premiere | 电影第一次放映 | 电影＿＿那天，导演和演员都来到了电影院。 | 上映
 放映 | fàng yìng | to show (a film) | 用机器把电影放出来 | 学校每周五晚上在礼堂＿＿一部电影。
 感人 | gǎn rén | moving | 让人感动 | 这个故事非常＿＿，很多观众都哭了。

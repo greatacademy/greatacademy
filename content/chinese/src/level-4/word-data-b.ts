@@ -98,7 +98,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Finance", "金融"],
     data: `
-金融 | jīn róng | finance | 银行、股票等跟钱的流通有关的事 | 他大学学的是＿＿，现在在银行工作。
+金融 | jīn róng | finance | 银行、股票等跟钱的流通有关的事 | 他大学学的是＿＿，现在在银行工作。 | 财务 会计
 资金 | zī jīn | funds | 做事要用的钱 | 我们想开一家店，可是＿＿不够。 | 预算
 奖金 | jiǎng jīn | bonus | 工作做得好多得的钱 | 过年前，公司给每个人发了＿＿。
 金钱 | jīn qián | money | 钱 | 他认为健康比＿＿更重要。
@@ -174,7 +174,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Sadness", "悲伤"],
     data: `
-悲伤 | bēi shāng | sad | 伤心 | 听到爷爷去世的消息，他非常＿＿。 | 悲痛 心酸 痛心
+悲伤 | bēi shāng | sad | 伤心 | 听到爷爷去世的消息，他＿＿得大哭起来。 | 悲痛 心酸 痛心
 悲痛 | bēi tòng | grief-stricken | 非常非常伤心 | 他＿＿得说不出一句话。 | 悲伤 痛心
 悲观 | bēi guān | pessimistic | 总往坏处想 | 别那么＿＿，事情会好起来的。 | 伤感
 心酸 | xīn suān | heartbroken | 心里又难过又痛苦 | 想起小时候的苦日子，他就感到＿＿。 | 伤感 悲伤
@@ -189,7 +189,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Surprise and Envy", "惊讶和羡慕"],
     data: `
-惊讶 | jīng yà | surprised | 感到很奇怪 | 他的中文说得这么好，大家都很＿＿。 | 吃惊 震惊
+惊讶 | jīng yà | surprised | 感到很奇怪 | 他的中文说得这么好，大家都很＿＿。 | 吃惊 震惊 惊喜
 吃惊 | chī jīng | to be startled | 受到突然的刺激，感到意外 | 看到他瘦了这么多，我＿＿得说不出话来。 | 惊讶 震惊
 惊喜 | jīng xǐ | pleasant surprise | 又吃惊又高兴 | 生日那天，朋友们给了我一个＿＿。
 震惊 | zhèn jīng | to shock | 让人非常吃惊 | 这条新闻＿＿了全世界。
@@ -208,7 +208,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 孤独 | gū dú | solitary | 一个人，没有朋友 | 他性格内向，从小就很＿＿。 | 寂寞 孤单
 孤单 | gū dān | alone | 只有一个人，没有人陪着 | 有你陪着我，我就不＿＿了。 | 寂寞 孤独
 单独 | dān dú | in private | 不跟别人在一起 | 老师想跟你＿＿谈谈。
-独自 | dú zì | by oneself | 自己一个人 | 他＿＿一人去了国外。
+独自 | dú zì | by oneself | 自己一个人 | 他＿＿一人去了国外。 | 单独
 独立 | dú lì | independent | 不靠别人 | 孩子长大了，要学会＿＿生活。
 孤儿 | gū ér | orphan | 没有父母的孩子 | 他从小就是＿＿，没有见过自己的爸爸妈妈。
 独生子 | dú shēng zǐ | only son | 家里唯一的儿子 | 他是家里的＿＿，没有哥哥，也没有弟弟。
@@ -238,7 +238,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 幸福 | xìng fú | happy (life) | 生活美满，称心如意 | 他们一家人生活得很＿＿。 | 愉快
 幸运 | xìng yùn | lucky | 运气好 | 他很＿＿，第一次买彩票就中了大奖。
 幸好 | xìng hǎo | luckily | 多亏 | ＿＿你提醒我，不然我就忘了。
-庆幸 | qìng xìng | to be glad (of a lucky escape) | 为结果比想的好而高兴 | 车坏了，人没受伤，他觉得很＿＿。
+庆幸 | qìng xìng | to be glad (of a lucky escape) | 为结果比想的好而高兴 | 车坏了，他＿＿自己没有受伤。
 痛快 | tòng kuài | to one's heart's content | 舒畅，尽兴 | 今天玩得真＿＿！ | 愉快
 满足 | mǎn zú | satisfied | 觉得已经够了 | 他对现在的生活很＿＿。 | 心满意足
 心满意足 | xīn mǎn yì zú | perfectly content | 非常满意 | 看完这场好看的电影，他＿＿地回家了。 | 满足
@@ -325,7 +325,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Mountains and Plains", "山和平原"],
     data: `
-山峰 | shān fēng | peak | 山的尖顶 | 远处的＿＿上还有白雪。 | 雪山
+山峰 | shān fēng | peak | 山的尖顶 | 远处的＿＿上还有白雪。 | 雪山 高峰
 高峰 | gāo fēng | peak, rush hour | 高的山峰；最高点 | 上下班＿＿的时候，路上车很多。
 山谷 | shān gǔ | valley | 两山之间的低地 | 一条小河从＿＿里流过。
 平原 | píng yuán | plain | 又平又大的地方 | 这里是一片大＿＿，一眼望去看不到山。 | 草原
@@ -431,7 +431,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Running", "跑步"],
     data: `
-跑步 | pǎo bù | to jog | 跑，锻炼身体 | 他每天早上都去公园＿＿。
+跑步 | pǎo bù | to jog | 跑，锻炼身体 | 他每天早上都去公园＿＿。 | 长跑
 长跑 | cháng pǎo | long-distance running | 跑很长的距离 | 他是＿＿运动员，常常一跑就是十公里。
 短跑 | duǎn pǎo | sprint | 跑很短的距离 | 一百米是＿＿比赛。
 跑道 | pǎo dào | track | 跑步用的路 | 操场上有一条四百米的＿＿。
@@ -567,7 +567,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Exploring", "探索"],
     data: `
-探索 | tàn suǒ | to explore | 寻找答案 | 科学家一直在＿＿宇宙的秘密。
+探索 | tàn suǒ | to explore | 寻找答案 | 科学家一直在＿＿宇宙的秘密。 | 探测 探讨
 探测 | tàn cè | to probe | 用仪器检查看不见的东西 | 这台机器可以＿＿地下的水。
 探讨 | tàn tǎo | to discuss | 研究讨论 | 会上大家＿＿了这个问题。
 探险 | tàn xiǎn | to explore (danger) | 到危险的地方去考察 | 他喜欢去沙漠＿＿。
@@ -688,7 +688,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["At the Office", "办公室"],
     data: `
-主管 | zhǔ guǎn | supervisor | 管理一个部门的人 | 有问题你可以问你的＿＿。 | 主任
+主管 | zhǔ guǎn | supervisor | 管理一个部门的人 | 有问题你可以问你的＿＿。 | 主任 助理 顾问
 助理 | zhù lǐ | assistant | 帮助别人工作的人 | 经理的＿＿帮他安排每天的会议。
 顾问 | gù wèn | consultant | 给人出主意的专家 | 这家公司请了一位法律＿＿。
 主任 | zhǔ rèn | director | 一个部门的负责人 | 他当了办公室＿＿，管十几个人。 | 主管

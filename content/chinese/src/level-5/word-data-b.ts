@@ -128,7 +128,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Globalization", "全球化"],
     data: `
-全球化 | quán qiú huà | globalization | 世界各国越来越紧地连在一起 | 在＿＿的今天，各国的经济联系越来越紧。 | 一体化
+全球化 | quán qiú huà | globalization | 世界各国越来越紧地连在一起 | 在＿＿的今天，各国的经济联系越来越紧。 | 一体化 国际化
 国际化 | guó jì huà | internationalization | 变得有国际的特点 | 这所大学越来越＿＿，有很多外国学生和老师。
 地球村 | dì qiú cūn | global village | 像一个村子一样的世界 | 有了网络，世界变成了一个＿＿。
 跨国 | kuà guó | transnational | 跨过国家界线的 | 他在一家＿＿公司工作，这家公司在二十个国家都有办公室。
@@ -219,7 +219,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Marketing", "营销"],
     data: `
-营销 | yíng xiāo | marketing | 推广和卖产品 | 他在公司负责＿＿，想办法让更多的人买我们的产品。 | 推广
+营销 | yíng xiāo | marketing | 推广和卖产品 | 他在公司负责＿＿，想办法让更多的人买我们的产品。 | 推广 促销
 推广 | tuī guǎng | to promote | 让更多人知道和使用 | 学校正在＿＿一种新的学习方法。 | 营销
 促销 | cù xiāo | sales promotion | 用打折等办法让东西卖得更多 | 商店正在做＿＿活动，很多东西打五折。 | 推广
 包装 | bāo zhuāng | packaging | 包东西用的纸、袋子等 | 这个礼物的＿＿很漂亮。
@@ -295,7 +295,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Stress", "压力"],
     data: `
-焦虑 | jiāo lǜ | anxious | 非常着急、担心 | 快考试了，他很＿＿，晚上睡不好。 | 不安 担忧
+焦虑 | jiāo lǜ | anxious | 非常着急、担心 | 快考试了，他很＿＿，晚上睡不好。 | 不安 担忧 烦恼
 放松 | fàng sōng | to relax | 让身体和心情不紧张 | 工作累了，听听音乐可以＿＿一下。 | 减压
 减压 | jiǎn yā | to reduce stress | 减少压力 | 运动是一种很好的＿＿方法。 | 放松
 疲劳 | pí láo | fatigued | 身体或精神很累 | 开车时间太长，人容易＿＿。 | 精疲力尽
@@ -506,7 +506,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Stories for Children", "儿童故事"],
     data: `
-童话 | tóng huà | fairy tale | 给儿童写的想象的故事 | 在这个＿＿里，动物都会说话，还有一位漂亮的公主。 | 寓言
+童话 | tóng huà | fairy tale | 给儿童写的想象的故事 | 在这个＿＿里，动物都会说话，还有一位漂亮的公主。 | 寓言 民间故事 故事书 绘本
 寓言 | yù yán | fable | 用一个小故事讲一个道理的文学作品 | ＿＿是很短的故事，用一个小故事讲一个道理。 | 童话
 寓意 | yù yì | moral | 故事里包含的道理 | 这个故事的＿＿是：做事要坚持。
 童年 | tóng nián | childhood | 小时候 | 他的＿＿是在农村过的。
@@ -536,7 +536,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Reading and Responding", "阅读和感想"],
     data: `
-读后感 | dú hòu gǎn | book report | 读完一本书以后写下的感想 | 看完这本书，老师让我们写一篇＿＿。 | 书评
+读后感 | dú hòu gǎn | book report | 读完一本书以后写下的感想 | 看完这本书，老师让我们写一篇＿＿。 | 书评 读书笔记
 书评 | shū píng | book review | 评论书的文章 | 报纸上有一篇＿＿，说这本小说写得很好。 | 读后感
 引用 | yǐn yòng | to quote | 用别人说过或写过的话 | 他在文章里＿＿了孔子的一句话。
 读书笔记 | dú shū bǐ jì | reading notes | 读书时记下来的东西 | 他读书的时候喜欢写＿＿。
@@ -575,7 +575,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 切 | qiē | to cut | 用刀把东西分开 | 做菜以前，先把土豆＿＿成丝。
 炒菜 | chǎo cài | to cook (stir-fry) | 用锅做菜 | 厨房里，妈妈正在＿＿，厨房里都是香味。
 煮熟 | zhǔ shú | to cook through | 在水里烧到可以吃 | 肉一定要＿＿了再吃。
-加热 | jiā rè | to heat up | 让东西变热 | 饭凉了，你再＿＿一下吧。
+加热 | jiā rè | to heat up | 让东西变热 | 牛奶凉了，再＿＿一下吧。
 生吃 | shēng chī | to eat raw | 不做熟就吃 | 这种菜可以＿＿，不用做熟。
 `,
   },
@@ -770,7 +770,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 立场 | lì chǎng | standpoint | 看问题时所处的位置和态度 | 站在对方的＿＿想一想，你就能明白他为什么生气了。
 真理 | zhēn lǐ | truth | 正确的道理 | 科学家一生都在追求＿＿。
 格言 | gé yán | maxim | 能教育人的简短的话 | “活到老，学到老”是一句＿＿。
-见解 | jiàn jiě | insight; view | 对事情的看法 | 他对这个问题有自己的＿＿。
+见解 | jiàn jiě | insight; view | 对事情的看法 | 他对这个问题有自己的＿＿。 | 立场 思想
 理智 | lǐ zhì | reason | 能冷静地思考 | 生气的时候也要保持＿＿。
 进步 | jìn bù | progress | 向前发展，变得更好 | 这学期他的中文＿＿很大。
 `,

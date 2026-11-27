@@ -15,7 +15,7 @@ export const idiomClues = parseClues(`
 络绎不绝/1 | 节日里公园门口的“游人”，来来往往接连不断 | Visitors keep coming and going at the park gate during the holiday, so the idiom must mean in an endless stream.
 络绎不绝/2 | 大桥上“来往的车辆”，一辆接一辆不断 | Cars cross the bridge one after another without a break, so the idiom must mean in an endless stream.
 恍然大悟/1 | “听了老师的讲解，我才……原来”，写的是一下子明白了 | After the teacher's explanation I see at once that the problem is simple, so the idiom must mean suddenly seeing the point.
-恍然大悟/2 | “看到地上的脚印”，后面冒号说出他明白了的事 | He sees the footprints, and the colon gives what he has suddenly understood, so the idiom must mean suddenly seeing the point.
+恍然大悟/2 | “看到地上的脚印”，后面冒号说出他明白了的事 | He sees the footprints, and the colon gives what he has suddenly understood, so the idiom must mean suddenly seeing the point. | 自言自语
 津津有味/1 | “吃着妈妈做的饺子”，吃得很有味道 | My brother is eating the dumplings mother made and enjoying every bite, so the idiom must mean with great relish.
 津津有味/2 | “捧着故事书，看得”，看书兴趣很浓 | He holds the storybook and is deeply absorbed in reading it, so the idiom must mean with great relish.
 手忙脚乱/1 | “快迟到了”“把扣子都扣错了”，写的是慌张没有条理 | He is about to be late and even does his buttons up wrong, so the idiom must mean in a flurry.
@@ -88,7 +88,7 @@ export const idiomClues = parseClues(`
 自相矛盾/2 | “前面说天晴，后面又说下大雨”，文章前后抵触 | The essay says it is sunny and later says it is pouring, so the idiom must mean contradicting oneself.
 叶公好龙/1 | “说喜欢小动物，可小狗一靠近就躲开”，嘴上爱好，实际并不爱 | He says he likes small animals but backs away when a puppy comes near, so the idiom must mean professing a love one does not have.
 叶公好龙/2 | “嘴上说爱读书，却从不翻开书”，口头爱好，实际不爱 | Someone who says he loves reading never opens a book, so the idiom must mean professing a love one does not have.
-南辕北辙/1 | “想减肥却天天吃零食”，行动和目的相反 | Eating snacks every day works against losing weight, so the idiom must mean driving north to reach the south.
+南辕北辙/1 | “想减肥却天天吃零食”，行动和目的相反 | Eating snacks every day works against losing weight, so the idiom must mean driving north to reach the south. | 自相矛盾
 南辕北辙/2 | “越努力离目标越远”，行动和目的相反 | The harder he tries the wrong way, the further he gets from his goal, so the idiom must mean driving north to reach the south.
 刻舟求剑/1 | “情况已经变了，还用老办法”，不懂随情况变化 | Things have changed but he still uses the old method, so the idiom must mean marking the boat to find the lost sword.
 刻舟求剑/2 | “用十年前的旧地图找新开的商店”，不知道情况已经变了 | A ten-year-old map cannot show a shop that has just opened, so the idiom must mean marking the boat to find the lost sword.
@@ -205,7 +205,7 @@ export const idiomClues = parseClues(`
 相得益彰/1 | “红花和绿叶”互相衬托，各自更显出来 | Red flowers and green leaves set each other off, so the idiom must mean each bringing out the best in the other.
 相得益彰/2 | “音乐和动人的画面”互相配合，效果更好 | The lovely music and moving pictures work together to better effect, so the idiom must mean each bringing out the best in the other.
 众志成城/1 | “全村人”“保住了大堤”，万众一心像城墙一样坚固 | The whole village works as one and saves the dyke from the flood, so the idiom must mean unity is strength.
-众志成城/2 | “就没有克服不了的困难”，大家团结一心 | No difficulty is too great if everyone is united, so the idiom must mean unity is strength.
+众志成城/2 | “就没有克服不了的困难”，大家团结一心 | No difficulty is too great if everyone is united, so the idiom must mean unity is strength. | 再接再厉
 博大精深/1 | “中华文化”，思想学识广博高深 | Chinese culture is broad in scope and deep in thought, so the idiom must mean broad and profound.
 博大精深/2 | 老教授的“学问”，广博高深 | The old professor's learning is both wide and deep, so the idiom must mean broad and profound.
 再接再厉/1 | “取得更好的成绩”，继续努力 | The speaker hopes you will keep working and do even better, so the idiom must mean redoubling one's efforts.
@@ -252,7 +252,7 @@ export const idiomClues = parseClues(`
 前赴后继/2 | “救灾的队伍……奔赴灾区”，一批接一批向前 | Rescue teams hurry to the disaster area one after another, so the idiom must mean pressing forward wave upon wave.
 循序渐进/1 | “不能急于求成”，与之相反的是一步步提高 | The opposite of rushing for results is improving one step at a time, so the idiom must mean step by step.
 循序渐进/2 | “一下子跑太远会受伤”，训练要一步步加 | Running too far at once causes injury, so training must build up gradually, and the idiom must mean step by step.
-当机立断/1 | “看到孩子落水”“跳进河里救人”，立刻作决定 | Seeing a child fall into the water, he jumps in at once, so the idiom must mean deciding promptly.
+当机立断/1 | “看到孩子落水”“跳进河里救人”，立刻作决定 | Seeing a child fall into the water, he jumps in at once, so the idiom must mean deciding promptly. | 见义勇为
 当机立断/2 | “情况紧急”“命令大家撤离”，抓住时机立刻决定 | In the emergency the captain orders everyone out without delay, so the idiom must mean deciding promptly.
 不卑不亢/1 | “面对外国记者的提问”，回答得既不自卑也不高傲 | He answers the foreign reporters with neither too little nor too much pride, so the idiom must mean neither humble nor haughty.
 不卑不亢/2 | “大家都很尊重她”，待人得体 | Everyone respects her for the way she treats people, so the idiom must mean neither humble nor haughty.
@@ -278,7 +278,7 @@ export const idiomClues = parseClues(`
 油然而生/2 | “读完这封信，敬佩之情”，自然而然产生 | After reading the letter, admiration rises naturally, so the idiom must mean to arise of itself.
 大庭广众/1 | “大声喧哗，是不文明的”，指在人多的公开场合 | Being loud is rude in a public place full of people, so the idiom must mean in public.
 大庭广众/2 | “第一次在……面前演讲，有些紧张”，面对很多人 | She is nervous making her first speech before a large audience, so the idiom must mean in public.
-诚惶诚恐/1 | “走进了经理的办公室”，小心谨慎以至于惶恐 | He walks into the manager's office full of anxious caution, so the idiom must mean in fear and trepidation.
+诚惶诚恐/1 | “走进了经理的办公室”，小心谨慎以至于惶恐 | He walks into the manager's office full of anxious caution, so the idiom must mean in fear and trepidation. | 盛气凌人
 诚惶诚恐/2 | “生怕做不好”，惶恐不安 | Given the heavy task, he is afraid he will not do it well, so the idiom must mean in fear and trepidation.
 一气呵成/1 | 文章“读来十分流畅”，从头到尾不间断 | The essay reads smoothly from start to finish, so the idiom must mean done at one go.
 一气呵成/2 | “挥笔疾书”写完一幅字，中间不停顿 | He writes a whole scroll quickly without pausing, so the idiom must mean done at one go.
@@ -294,7 +294,7 @@ export const idiomClues = parseClues(`
 潜移默化/2 | 好书“在……中改变着我们”，不知不觉中改变 | Good books change us without our noticing, so the idiom must mean to influence imperceptibly.
 庸人自扰/1 | “事情还没发生就整天发愁”，本来没事，自己瞎着急 | Worrying all day about something that has not happened is needless trouble, so the idiom must mean to worry over nothing.
 庸人自扰/2 | “他根本没有生你的气”，本来没有问题，是自己找麻烦 | He is not angry with you at all, so the worry is self-made, and the idiom must mean to worry over nothing.
-不以为然/1 | “对他的说法，大家都”，不认为是对的 | Nobody thinks what he says is right, so the idiom must mean to disagree.
+不以为然/1 | “对他的说法，大家都”，不认为是对的 | Nobody thinks what he says is right, so the idiom must mean to disagree. | 各抒己见
 不以为然/2 | “摇了摇头”，表示不同意 | He shakes his head at my suggestion, so the idiom must mean to disagree.
 骇人听闻/1 | 横线修饰“交通事故”，使人听了非常吃惊 | The gap describes a traffic accident that shocks people who hear of it, so the idiom must mean shocking.
 骇人听闻/2 | 报纸“揭露了”的“案件”，叫人听了震惊 | The paper has exposed a case that shocks people, so the idiom must mean shocking.
@@ -336,7 +336,7 @@ export const idiomClues = parseClues(`
 大相径庭/2 | “实验结果与预想”，大不相同 | The experiment's results are very different from what was expected, so the idiom must mean widely divergent.
 黯然失色/1 | “和专业运动员相比”，我们的表演远远不如 | Our performance falls far short of the professional athletes', so the idiom must mean to be overshadowed.
 黯然失色/2 | “在这幅名画面前，其他作品都”，相比之下远远不如 | Beside the famous painting the other works look much poorer, so the idiom must mean to be overshadowed.
-鞭长莫及/1 | “父母远在国外”，力量够不着管孩子的学习 | The parents are abroad and cannot oversee their child's studies, so the idiom must mean beyond one's reach.
+鞭长莫及/1 | “父母远在国外”，力量够不着管孩子的学习 | The parents are abroad and cannot oversee their child's studies, so the idiom must mean beyond one's reach. | 置之不理
 鞭长莫及/2 | “总部离分厂太远”，管理力量达不到 | Head office is too far from the branch factory to manage it well, so the idiom must mean beyond one's reach.
 置之不理/1 | “对群众的意见，不能”，不能放在一边不理 | People's opinions must not be set aside and ignored, so the idiom must mean to ignore.
 置之不理/2 | “对我的劝告”“结果吃了大亏”，不理不睬 | He paid no attention to my advice and suffered for it, so the idiom must mean to ignore.
@@ -373,7 +373,7 @@ export const idiomClues = parseClues(`
 化险为夷/1 | “凭着丰富的经验，船长带领大家”，化危险为平安 | With his long experience the captain leads everyone out of danger, so the idiom must mean to turn danger into safety.
 化险为夷/2 | “多亏消防员及时赶到”，才转危为安 | Thanks to the firefighters arriving in time, the danger passed safely, so the idiom must mean to turn danger into safety.
 巧夺天工/1 | 盆景“经过匠人的精心设计”“宛如天然生成”，人工胜过天然 | The miniature landscapes are made by craftsmen yet look natural, so the idiom must mean surpassing nature in skill.
-巧夺天工/2 | 玉雕“看不出一点人工雕琢的痕迹”，人工精巧胜过天然 | The jade carving shows no trace of the carver's work, so the idiom must mean surpassing nature in skill.
+巧夺天工/2 | 玉雕“看不出一点人工雕琢的痕迹”，人工精巧胜过天然 | The jade carving shows no trace of the carver's work, so the idiom must mean surpassing nature in skill. | 浑然一体
 琳琅满目/1 | “商店里的货物”，好东西很多 | The shop is full of fine goods, so the idiom must mean a dazzling array.
 琳琅满目/2 | “展品”“令人目不暇接”，美好的东西很多 | There are more beautiful exhibits than the eye can take in, so the idiom must mean a dazzling array.
 浑然一体/1 | 亭子“与周围的山水”，完整不可分 | The pavilion blends with the hills and water around it, so the idiom must mean a seamless whole.
@@ -455,7 +455,7 @@ export const idiomClues = parseClues(`
 不刊之论/1 | 论文“观点精辟，论证严密”，正确无可修改 | The paper's views are sharp and its argument tight, so nothing in it needs changing, and the idiom must mean an unalterable truth.
 不刊之论/2 | 先贤的见解“后人奉为”，正确不可改的言论 | Later generations treat the sage's view as beyond correction, so the idiom must mean an unalterable truth.
 差强人意/1 | “发挥一般，成绩只能说”，大体上还能使人满意 | He did only moderately well, so his marks are just about acceptable, and the idiom must mean passable.
-差强人意/2 | “新队员第一次上场”，表现大体令人满意 | The new player's first game is on the whole satisfactory, so the idiom must mean passable.
+差强人意/2 | “虽有不足”“总体还算”，表现大体令人满意 | The new player falls short in places yet does well enough on the whole, so the idiom must mean passable.
 长袖善舞/1 | “在商界”“关系都打点得妥妥当当”，善于钻营 | He handles every connection smoothly in business, so the idiom must mean well-connected and shrewd. | 游刃有余
 长袖善舞/2 | “这位商人”“没几年就……站稳了脚跟”，有手腕，善于钻营 | The merchant made his way in the city within a few years by his skill with people, so the idiom must mean well-connected and shrewd.
 万人空巷/1 | “冠军回到家乡”“街道两旁挤满了欢迎的人群”，欢迎的盛况 | The streets are packed with crowds welcoming the champion home, so the idiom must mean the whole town turns out.

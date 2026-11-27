@@ -175,7 +175,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 线条 | xiàn tiáo | line | 画出来的线 | 这幅画的＿＿很简单，却很有力量。
 图案 | tú àn | pattern, design | 装饰用的花样和图形 | 这个盘子上印着一只熊猫的＿＿。 | 花纹
-花纹 | huā wén | decorative pattern | 东西上各种装饰的线条和图形 | 这块布上有很多细小的＿＿。 | 图案
+花纹 | huā wén | decorative pattern | 东西上各种装饰的线条和图形 | 这块布上有很多细小的＿＿。 | 图案 条纹 斑点
 纹理 | wén lǐ | grain, texture | 物体表面的线条 | 这张木桌保留了木头本来的＿＿。
 条纹 | tiáo wén | stripe | 一条一条的线形花样 | 斑马身上有黑白两色的＿＿。
 斑点 | bān diǎn | spot | 一种颜色上带着的别的颜色的小点 | 这只小狗身上有几个黑色的＿＿，非常可爱。
@@ -250,7 +250,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 美丽 | měi lì | beautiful | 好看，漂亮 | 西湖的风景非常＿＿，每年吸引很多游客。
 华丽 | huá lì | magnificent | 美丽而有光彩，常常装饰很多 | 宫殿里装饰得非常＿＿，到处都是金色。 | 美丽
-典雅 | diǎn yǎ | elegant, refined | 优美而不俗气 | 这间书房布置得＿＿大方，到处是书和字画。
+典雅 | diǎn yǎ | elegant, refined | 优美而不俗气 | 这间书房布置得＿＿大方，到处是书和字画。 | 简约
 简约 | jiǎn yuē | simple, minimalist | 简单，不复杂 | 现在很多年轻人喜欢＿＿的设计，家里的东西很少。
 美观 | měi guān | good-looking | 看起来好看 | 设计产品既要实用，又要＿＿。
 魅力 | mèi lì | charm | 很能吸引人的力量 | 这位老师讲课很有＿＿，学生们都喜欢她。
@@ -416,7 +416,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 盗窃 | dào qiè | theft | 偷别人的东西 | ＿＿是违法的行为，会受到法律的处罚。 | 偷窃
 偷窃 | tōu qiè | to steal | 偷 | 这些猴子常常＿＿游客的食物。 | 盗窃
-窃取 | qiè qǔ | to steal (secretly) | 偷偷地拿走 | 黑客＿＿了这家公司的客户资料。 | 盗窃
+窃取 | qiè qǔ | to steal (secretly) | 偷偷地拿走 | 黑客＿＿了这家公司的客户资料。 | 盗窃 偷窃
 失窃 | shī qiè | to have something stolen | 东西被偷 | 博物馆＿＿了一幅名画，警察正在调查。
 赃物 | zāng wù | stolen goods | 偷来或用不正当手段得来的东西 | 警察从小偷家里找到了三部手机和一辆自行车，都是＿＿。
 赃款 | zāng kuǎn | illicit money | 偷来或用不正当手段得来的钱 | 这名官员把收来的＿＿藏在了老家。
@@ -497,7 +497,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 冤屈 | yuān qū | wrong, injustice | 受到的不公正的待遇 | 他受了＿＿，心里很难过。
 申冤 | shēn yuān | to seek redress for a wrong | 请求有关部门查清自己受到的不公 | 他四处＿＿，终于证明了自己是清白的。
 瞒报 | mán bào | to conceal in a report | 不把真实情况报告上去 | 这家工厂＿＿了事故的真实情况。 | 谎报
-谎报 | huǎng bào | to report falsely | 故意报告假的情况 | 他＿＿了自己的年龄，想参加比赛。 | 瞒报
+谎报 | huǎng bào | to report falsely | 故意报告假的情况 | 他＿＿了自己的年龄，想参加比赛。 | 瞒报 隐瞒 篡改
 伪证 | wěi zhèng | false testimony | 故意作出的假的证明 | 在法庭上作＿＿是违法的。
 `,
   },
@@ -603,7 +603,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 疲软 | pí ruǎn | weak (demand) | 不强，没有力量 | 由于需求＿＿，这种商品的价格一直上不去。 | 低迷
 景气 | jǐng qì | boom | 经济繁荣 | 经济不＿＿的时候，很多公司都不招人。
 牛市 | niú shì | bull market | 股票价格长期上涨的市场 | 股票价格一直上涨的时候，人们把这种市场叫做＿＿。
-回暖 | huí nuǎn | to warm up again | 天气变暖；经济等好起来 | 春节以后，汽车市场开始＿＿，买车的人多了起来。
+回暖 | huí nuǎn | to warm up again | 天气变暖；经济等好起来 | 春节以后，汽车市场开始＿＿，买车的人多了起来。 | 反弹
 反弹 | fǎn tán | to rebound | 跌下去以后又往上升 | 股价跌到最低点以后，出现了＿＿。
 `,
   },

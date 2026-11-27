@@ -632,7 +632,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 眼泪 | yǎn lèi | tears | 眼睛里流出来的水 | 听到这个好消息，妈妈激动得流下了＿＿。 | 泪水
 泪水 | lèi shuǐ | flowing tears | 流出来或含在眼里的眼泪 | 她的眼睛里充满了＿＿。 | 泪花
 泪花 | lèi huā | tears in one's eyes | 含在眼里还没流下来的泪 | 老人的眼里闪着＿＿，紧紧握住了我的手。
-泪珠 | lèi zhū | teardrop | 一颗一颗的泪 | 一颗大大的＿＿从她的脸上落了下来。
+泪珠 | lèi zhū | teardrop | 一颗一颗的泪 | 一颗大大的＿＿从她的脸上落了下来。 | 眼泪
 泪流满面 | lèi liú mǎn miàn | face streaming with tears | 脸上都是泪 | 看完这部电影，很多观众都哭得＿＿。
 泣不成声 | qì bù chéng shēng | to choke with sobs | 哭得说不出话 | 她说到伤心的地方，已经＿＿了。
 喜极而泣 | xǐ jí ér qì | to weep for joy | 高兴到了极点而哭 | 得知女儿考上了大学，妈妈＿＿。

@@ -188,7 +188,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 筛查 | shāi chá | to screen (for a disease) | 在很多人中检查出有病的人 | 学校每年给学生做一次视力＿＿，看看谁近视了。 | 普查
 普查 | pǔ chá | general survey; census | 对所有的对象进行检查或调查 | 国家每十年进行一次人口＿＿。 | 筛查
 检疫 | jiǎn yì | quarantine inspection | 为防止传染病传入，对人、动物、货物进行的检查 | 从国外进口的水果要先经过＿＿，才能在市场上出售。
-排查 | pái chá | to check one by one | 一个一个地检查 | 卫生部门正在＿＿每一位和病人见过面的人。
+排查 | pái chá | to check one by one | 一个一个地检查 | 卫生部门正在＿＿每一位和病人见过面的人。 | 筛查
 密切接触者 | mì qiè jiē chù zhě | close contact | 和病人近距离接触过的人 | 病人确诊以后，他的家人作为＿＿也要接受检查。
 阳性 | yáng xìng | positive (of a test) | 检查结果显示有某种病原体 | 他的检测结果是＿＿，说明他被感染了。 | 阴性
 阴性 | yīn xìng | negative (of a test) | 检查结果显示没有某种病原体 | 检测结果是＿＿，他终于可以放心地回家了。
@@ -294,7 +294,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 水垢 | shuǐ gòu | limescale | 烧水的锅里积下的白色硬块 | 烧水的锅用久了，锅底会结一层白色的＿＿。
 牙垢 | yá gòu | tartar | 牙齿上积的脏东西 | 他每半年去洗一次牙，把＿＿清理干净。
 污渍 | wū zì | stain | 留在衣服等上面的脏痕迹 | 白衬衫上有一块咖啡留下的＿＿，很难洗掉。
-油渍 | yóu zì | grease stain | 油留下的痕迹 | 厨房的墙上满是＿＿，要用热水才能洗干净。
+油渍 | yóu zì | grease stain | 油留下的痕迹 | 厨房的墙上满是＿＿，要用热水才能洗干净。 | 污渍 污垢
 污秽 | wū huì | filth | 不干净的东西 | 这条小河曾经满是＿＿，经过治理，现在又变清了。
 洗涤 | xǐ dí | to wash | 用水去掉脏东西 | 这件毛衣只能用冷水手工＿＿。
 洗涤剂 | xǐ dí jì | detergent | 洗东西用的化学用品 | 洗碗用的＿＿要冲干净，不要留在碗上。
@@ -731,7 +731,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 掌舵 | zhǎng duò | to steer | 控制舵，掌握方向 | 这条船由经验最丰富的老船长＿＿。
 船舵 | chuán duò | ship's rudder | 船上控制方向的装置 | 船长转动＿＿，大船慢慢地改变了方向。 | 方向舵
 方向舵 | fāng xiàng duò | rudder (of a plane) | 飞机尾部控制左右方向的装置 | 飞机尾部的＿＿可以左右转动，控制飞机的方向。 | 船舵
-游艇 | yóu tǐng | yacht | 供游玩用的小船 | 周末，他们租了一条＿＿出海玩。
+游艇 | yóu tǐng | yacht | 供游玩用的小船 | 周末，他们租了一条＿＿出海玩。 | 快艇
 快艇 | kuài tǐng | speedboat | 速度很快的小艇 | 一艘＿＿从海面上飞快地开过，后面留下一道白色的浪花。
 潜艇 | qián tǐng | submarine | 能在水下航行的船 | ＿＿可以在深深的海底航行好几个月。
 救生艇 | jiù shēng tǐng | lifeboat | 大船上用来救人的小艇 | 大船遇险时，乘客们按顺序登上了＿＿。

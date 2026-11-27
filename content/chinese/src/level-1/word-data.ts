@@ -125,7 +125,7 @@ export const wordBatches: readonly WordBatchData[] = [
 女人 | nǚ rén | woman | 成年的女子 | 那个＿＿是我妈妈。
 男朋友 | nán péng you | boyfriend | 恋爱中的男方 | 他是我姐姐的＿＿。 | 爱人
 女朋友 | nǚ péng you | girlfriend | 恋爱中的女方 | 她是我哥哥的＿＿。 | 爱人
-爱人 | ài ren | husband or wife | 丈夫或妻子 | 我爸爸是我妈妈的＿＿。
+爱人 | ài ren | husband or wife | 丈夫或妻子 | 我妈妈是我爸爸的＿＿。
 子女 | zǐ nǚ | sons and daughters | 儿子和女儿 | 他们有三个＿＿：两个儿子，一个女儿。
 姐妹 | jiě mèi | sisters | 姐姐和妹妹 | 我和我姐姐是＿＿。 | 一家人
 爸妈 | bà mā | mom and dad | 爸爸和妈妈 | 我的＿＿是我爸爸和我妈妈。 | 子女 一家人
@@ -601,7 +601,7 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Work and Busy", "工作和忙"],
     data: `
-工作 | gōng zuò | job; to work | 为了生活做的事 | 我爸爸在医院＿＿。
+工作 | gōng zuò | job; to work | 为了生活做的事 | 我爸爸在医院＿＿。 | 打电话 忙
 忙 | máng | busy | 事情多，没有空 | 我今天很＿＿，没有时间玩。
 意思 | yì si | meaning | 语言文字的含义 | 这个字是什么＿＿？
 事 | shì | matter, thing | 人做的或遇到的情况 | 我今天有＿＿，不能来了。 | 工作

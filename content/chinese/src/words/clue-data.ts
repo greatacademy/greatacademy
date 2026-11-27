@@ -93,7 +93,7 @@ export const wordClues = parseClues(`
 奇怪/1 | “会是什么呢”，说的是声音跟平常的不一样 | I wonder what the noise outside the door could be, so the word must mean strange. | 温柔
 奇怪/2 | “我从来没听过”，叫声跟平常的不一样 | I have never heard a call like this bird's, so the word must mean strange. | 温柔
 讨厌/1 | “它总在耳边叫个不停”，说的是不喜欢蚊子 | The mosquito keeps buzzing by my ear, so the word must mean disliking it.
-讨厌/2 | “每次都把青菜挑出来”，说的是不喜欢吃 | My sister picks out the greens every time, so the word must mean disliking them.
+讨厌/2 | “每次都把青菜挑出来”，说的是不喜欢吃 | My sister picks out the greens every time, so the word must mean disliking them. | 害怕
 孤单/1 | “没有朋友陪它玩”，是一个人没有伴 | The rabbit has no friend to play with, so the word must mean lonely.
 孤单/2 | “交到了好多朋友”“再也不”，说的是不再没有伴 | The bear has made many friends and is "no longer" without company, so the word must mean lonely. | 害羞 害怕
 温柔/1 | 说的是妈妈“说话的声音”，温和不粗暴 | The sentence is about how mother's voice sounds, mild and never rough, so the word must mean gentle. | 奇怪
@@ -112,7 +112,7 @@ export const wordClues = parseClues(`
 原谅/2 | “对不起，我错了”，请对方不再怪我 | "Sorry, I was wrong" asks the other not to hold it against me, so the word must mean forgiving.
 争吵/1 | “谁也不让谁”，因为意见不合大声地吵 | Neither lamb will give way to the other on the bridge, so the word must mean quarrelling.
 争吵/2 | “好朋友之间”“为一点小事”，说的是吵架 | Good friends should not fall out over a small thing, so the word must mean quarrelling.
-亲切/1 | 老师“摸着我的头”夸我，让人感到亲近温暖 | The teacher strokes my head and praises me, which feels close and warm, so the word must mean kind and warm.
+亲切/1 | 老师“摸着我的头”夸我，让人感到亲近温暖 | The teacher strokes my head and praises me, which feels close and warm, so the word must mean kind and warm. | 关心
 亲切/2 | “奶奶的笑容”让人感到亲近、温暖 | Grandmother's smile always makes one feel close to her, so the word must mean kind and warm.
 欢迎/1 | “到我家来做客”，是高兴地迎接 | You are invited to come to my home as a guest, so the word must mean welcoming.
 欢迎/2 | “新同学来了”“拍手”，是高兴地迎接他 | A new pupil arrives and everyone claps, so the word must mean welcoming him.
@@ -282,7 +282,7 @@ export const wordClues = parseClues(`
 积极/2 | “报名参加植树活动”，是主动热心 | The pupils sign up for the tree planting of their own accord, so the word must mean eager.
 稳重/1 | “大人们都放心让他办事”，说话做事沉着 | The grown-ups trust my brother with errands, so the word must mean steady.
 稳重/2 | “从不毛毛躁躁”，沉着有分寸 | The class monitor is never hasty, so the word must mean steady and composed.
-果断/1 | “关键时刻”“做出了决定”，拿定主意不犹豫 | At the crucial moment the captain makes a decision, so the word must mean decisive.
+果断/1 | “关键时刻”“做出了决定”，拿定主意不犹豫 | At the crucial moment the captain makes a decision, so the word must mean decisive. | 镇定
 果断/2 | “从不犹豫不决”，拿定主意 | He never hesitates, so the word must mean decisive.
 凶猛/1 | “常常成群地攻击羊群”，气势力量凶恶 | Wolves often attack flocks of sheep in packs, so the word must mean ferocious.
 凶猛/2 | “猎手”“牙齿像锯子一样锋利”，凶恶强大 | The shark is a hunter with teeth as sharp as a saw, so the word must mean ferocious.
@@ -391,7 +391,7 @@ export const wordClues = parseClues(`
 简洁/1 | “三言两语就把事情讲清楚了”，简明扼要 | He makes the matter clear in a few words, so the word must mean concise.
 简洁/2 | “没有一句多余的话”，简明 | The short text has not one sentence too many, so the word must mean concise.
 含糊/1 | “不清”“大家都没听懂”，不明确 | No one understood what he was trying to say, so the word must mean vague.
-含糊/2 | “这件事很重要”“回答时可不能”，不清楚 | The matter is important, so the answer must not be unclear, and the word must mean vague.
+含糊/2 | “这件事很重要”“回答时可不能”，不清楚 | The matter is important, so the answer must not be unclear, and the word must mean vague. | 夸大
 委婉/1 | “拒绝”“没有让朋友难堪”，说话不直接 | She says no to her friend without embarrassing her, so the word must mean tactfully.
 委婉/2 | “批评别人”“免得伤了他的心”，说话温和曲折 | Criticism can be put so as not to hurt the other's feelings, so the word must mean tactful.
 准确/1 | “说今天下雨，果然下雨了”，符合实际 | The forecast said rain and it did rain, so the word must mean accurate.
@@ -467,7 +467,7 @@ export const wordClues = parseClues(`
 惭愧/1 | “想起自己说过的谎话”，因做错事而不安 | I remember a lie I told, so the word must mean ashamed.
 惭愧/2 | “没有完成任务”“低下了头”，没有尽到责任而不安 | He did not finish the task and lowers his head, so the word must mean ashamed.
 惊讶/1 | “从帽子里变出一只鸽子”“睁大了眼睛”，很意外 | The magician pulls a dove from his hat and everyone's eyes go wide, so the word must mean astonished.
-惊讶/2 | “十岁的孩子考上了大学”，很意外 | A ten-year-old has got into university, so the word must mean astonished.
+惊讶/2 | “十岁的孩子考上了大学”，很意外 | A ten-year-old has got into university, so the word must mean astonished. | 敬佩
 愤怒/1 | “看到有人欺负小动物”，极度不满 | He sees someone bullying small animals, so the word must mean angry.
 愤怒/2 | “敌人的暴行激起了”，极度不满 | The enemy's atrocities stir up people's outrage, so the word must mean indignation.
 思念/1 | “离开家乡多年”“家乡的亲人”，想念 | He left home years ago and still thinks of his family there, so the word must mean missing them.
@@ -494,15 +494,15 @@ export const wordClues = parseClues(`
 绵延/2 | 山脉“数百里，一眼望不到头”，延续不断 | The mountain range runs for hundreds of li beyond sight, so the word must mean stretching on and on.
 苍茫/1 | “暮色”“远处的村庄渐渐看不清了”，空阔辽远 | Dusk falls and the far villages fade from sight, so the word must mean vast and hazy.
 苍茫/2 | 大海“望不到尽头”，看不到边际 | The sea has no end in sight, so the word must mean vast and hazy.
-清朗/1 | “月光洒满了小院”，清澈明亮 | Moonlight fills the little courtyard, so the word must mean clear and bright.
-清朗/2 | “中秋之夜，月色”“一片银白”，清澈明亮 | On Mid-Autumn night the moon turns the courtyard silver, so the word must mean clear and bright.
+清朗/1 | “月光洒满了小院”，清澈明亮 | Moonlight fills the little courtyard, so the word must mean clear and bright. | 澄澈
+清朗/2 | “中秋之夜，月色”“一片银白”，清澈明亮 | On Mid-Autumn night the moon turns the courtyard silver, so the word must mean clear and bright. | 澄澈
 料峭/1 | “早春二月，春寒”“柳树才冒出嫩芽”，早春的寒冷 | In early spring the willows are only just budding, so the word must mean chilly.
 料峭/2 | “已是三月，风吹在脸上仍有几分”，早春的寒 | It is already March but the wind on the face still has a bite, so the word must mean chilly.
 绚丽/1 | 秋天的山林“色彩”“像一幅油画”，灿烂美丽 | The autumn woods are like an oil painting, so the word must mean gorgeous.
 绚丽/2 | “焰火……多彩”，色彩灿烂 | The fireworks fill the festive sky with colour, so the word must mean gorgeous.
 巍峨/1 | “泰山屹立”，山高大雄伟 | Mount Tai stands high over the land of Qi and Lu, so the word must mean towering.
 巍峨/2 | 雪山“挺拔，直插云霄”，高大雄伟 | The snow mountains rise straight into the clouds, so the word must mean towering.
-秀丽/1 | “少女眉目”，清秀美丽 | The girl in the painting has a fine, delicate face, so the word must mean beautiful.
+秀丽/1 | “少女眉目”，清秀美丽 | The girl in the painting has a fine, delicate face, so the word must mean beautiful. | 清朗
 秀丽/2 | “小桥流水，白墙灰瓦”的风光，清秀美丽 | The water town has little bridges, streams, white walls and grey tiles, so the word must mean beautiful.
 淳朴/1 | “乡亲们”“善良，待人真诚”，诚实朴素 | The villagers in the hills are kind and sincere with people, so the word must mean simple and honest.
 淳朴/2 | “民风”“夜不闭户”，诚实朴素 | Here no one needs to lock the door at night, so the word must mean simple and honest.
@@ -528,7 +528,7 @@ export const wordClues = parseClues(`
 瑟缩/2 | “寒风中”“在墙角”，因冷缩起来 | The child curls up in a corner out of the cold wind, so the word must mean cowering.
 凝视/1 | “久久地”看“旧照片”“陷入了回忆”，聚精会神地看 | She looks at the old photo for a long time, lost in memories, so the word must mean gazing.
 凝视/2 | “默默地”“对方，谁也没有说话”，聚精会神地看 | The two look at each other in silence, so the word must mean gazing.
-迟疑/1 | “在门口……了半天，才鼓起勇气”，犹豫 | He stands at the door a long while before he finds the courage to knock, so the word must mean hesitating.
+迟疑/1 | “在门口……了半天，才鼓起勇气”，犹豫 | He stands at the door a long while before he finds the courage to knock, so the word must mean hesitating. | 踱步
 迟疑/2 | “……不决，不知该走哪一条”，拿不定主意 | Facing a fork in the road, she cannot decide which way to go, so the word must mean hesitating.
 踱步/1 | “背着手在屋里”“思考着”，慢慢来回走 | Hands behind his back, he walks up and down the room thinking, so the word must mean pacing.
 踱步/2 | “吃过晚饭”“在院子里”，慢慢地来回走 | After supper grandfather likes to walk slowly to and fro in the courtyard, so the word must mean pacing.
@@ -584,10 +584,10 @@ export const wordClues = parseClues(`
 均匀/2 | 颜料要搅拌，“涂出来的颜色才一致”，各部分相同 | Paint must be stirred so its colour is the same all over, so the word must mean even.
 罕见/1 | “百年……的大雪”，很少见到 | The snow this winter is the heaviest in a hundred years, so the word must mean rare.
 罕见/2 | “全世界只剩下几百只”，很少见 | Only a few hundred of these birds are left in the world, so the word must mean rare.
-黯然/1 | “听到落选的消息”“离去”，情绪低落 | He hears he has not been chosen and leaves, so the word must mean dejected.
+黯然/1 | “听到落选的消息”“离去”，情绪低落 | He hears he has not been chosen and leaves, so the word must mean dejected. | 恼怒
 黯然/2 | “离别在即”“神伤”，心里不舒服 | Parting is near and she feels downcast, so the word must mean dejected.
 愧疚/1 | “对妈妈发了脾气”，心里惭愧不安 | He remembers losing his temper with mother yesterday, so the word must mean guilty.
-愧疚/2 | “弄丢了同学的书”，惭愧不安 | I lost a classmate's book, so the word must mean guilty.
+愧疚/2 | “弄丢了同学的书”，惭愧不安 | I lost a classmate's book, so the word must mean guilty. | 焦虑
 眷恋/1 | “对生他养他的故乡”，深切地留恋 | He feels a deep tie to the home that raised him, so the word must mean attachment.
 眷恋/2 | “毕业离校时”“对母校的”，留恋 | Leaving school at graduation, I am full of feeling for it, so the word must mean attachment.
 恼怒/1 | “无理要求”让我生气 | His unreasonable demand makes me cross, so the word must mean angry.
@@ -611,10 +611,10 @@ export const wordClues = parseClues(`
 衰败/1 | 老宅“年久失修”，破败 | The old house has long been left unrepaired, so the word must mean decaying.
 衰败/2 | “曾经兴盛一时的家族渐渐”，衰落 | The family that once flourished has gradually declined, so the word must mean decaying.
 安详/1 | “熟睡的婴儿脸上”，神态平和 | The sleeping baby's face is at peace, so the word must mean serene.
-安详/2 | “无论遇到什么事”“不慌不忙”，从容不迫 | Grandfather is never flustered whatever happens, so the word must mean serene.
+安详/2 | “无论遇到什么事”“不慌不忙”，从容不迫 | Grandfather is never flustered whatever happens, so the word must mean serene. | 悠闲
 悠闲/1 | “退休后”“每天种花养鱼”，没有事情要忙 | After retiring, grandfather spends his days with flowers and fish, so the word must mean leisurely. | 安详
-悠闲/2 | 鸭子“在河里……游来游去”，闲适自得 | The ducks swim to and fro on the river at their ease, so the word must mean leisurely.
-偏僻/1 | 小山村“至今不通公路”，交通不便 | His mountain village still has no road to it, so the word must mean remote.
+悠闲/2 | 鸭子“在河里……游来游去”，闲适自得 | The ducks swim to and fro on the river at their ease, so the word must mean leisurely. | 安详
+偏僻/1 | 小山村“至今不通公路”，交通不便 | His mountain village still has no road to it, so the word must mean remote. | 贫寒
 偏僻/2 | “很少有游客来”，离中心远 | Few tourists ever come here, so the word must mean remote.
 贫寒/1 | “母亲一件衣服穿了好多年”，家里贫穷 | Mother wore one coat for many years in those days, so the word must mean poor.
 贫寒/2 | “靠自己的努力考上了大学”，出身贫穷 | He got into university by his own efforts from a hard start, so the word must mean poor.
@@ -624,7 +624,7 @@ export const wordClues = parseClues(`
 古朴/2 | “爷爷的爷爷传下来”的家具，朴素有古风 | The furniture was handed down from grandfather's grandfather, so the word must mean quaint.
 发达/1 | “地铁通往四面八方”，交通充分发展 | The underground goes everywhere in the city, so the word must mean developed.
 发达/2 | 工业“经济繁荣”，充分发展 | The region's economy thrives on its industry, so the word must mean developed.
-弘扬/1 | “中华优秀传统文化”，发扬光大 | We should carry forward the fine traditional culture of China, so the word must mean promoting.
+弘扬/1 | “中华优秀传统文化”，发扬光大 | We should carry forward the fine traditional culture of China, so the word must mean promoting. | 倡导
 弘扬/2 | “开展志愿活动”对“助人为乐的精神”，发扬光大 | Volunteer work spreads the spirit of helping others, so the word must mean promoting. | 倡导
 遵循/1 | “客观规律”，依照着去做 | Everything we do should go by objective laws, so the word must mean following.
 遵循/2 | “严格……操作规程”，依照着去做 | An experiment must strictly keep to the procedures, so the word must mean following.

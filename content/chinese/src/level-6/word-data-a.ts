@@ -56,7 +56,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Persuading and Agreeing", "劝说和同意"],
     data: `
-劝 | quàn | to urge | 讲道理让人听从 | 医生＿＿他多休息，少看手机。 | 劝说 劝告
+劝 | quàn | to urge | 讲道理让人听从 | 医生＿＿他多休息，少看手机。 | 劝说 劝告 说服
 劝说 | quàn shuō | to persuade | 讲道理让别人同意 | 经过朋友们的＿＿，他终于决定去看医生。 | 劝 劝告 说服
 劝告 | quàn gào | advice | 劝人的话 | 他没有听父母的＿＿，结果后悔了。 | 劝 劝说
 说服 | shuō fú | to convince | 讲道理让人心里同意 | 他的理由很充分，＿＿了所有的人。
@@ -207,7 +207,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Babies", "婴儿和抚养"],
     data: `
-婴儿 | yīng ér | baby | 刚出生不久的孩子 | 医院里的这个＿＿才出生三天。 | 宝宝
+婴儿 | yīng ér | baby | 刚出生不久的孩子 | 医院里的这个＿＿才出生三天。 | 宝宝 娃娃
 宝宝 | bǎo bao | baby (affectionate) | 对小孩子亲切的叫法 | 妈妈轻声对怀里的＿＿说话。 | 婴儿
 娃娃 | wá wa | doll | 做成小孩样子的玩具 | 妹妹最喜欢她的布＿＿，每天都带着它。
 抚养 | fǔ yǎng | to raise | 照顾孩子，让他长大 | 他从小是外婆＿＿大的。 | 收养
@@ -358,7 +358,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Orchards and Trees", "果园和树木"],
     data: `
-树枝 | shù zhī | branch | 树上长出来的细的部分 | 一只小鸟站在＿＿上唱歌。 | 枝头
+树枝 | shù zhī | branch | 树上长出来的细的部分 | 一只小鸟站在＿＿上唱歌。 | 枝头 果树
 枝头 | zhī tóu | tip of a branch | 树枝的上面 | 秋天，＿＿上结满了红红的苹果。 | 树枝
 枝叶 | zhī yè | branches and leaves | 树枝和叶子 | 这些大树＿＿很多，下面很凉快。
 发芽 | fā yá | to sprout | 种子长出芽来 | 种子放进土里几天以后就＿＿了。
@@ -373,7 +373,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["City Buildings", "城市建筑"],
     data: `
-建筑 | jiàn zhù | building | 盖起来的房子、桥等 | 这座＿＿已经有一百多年的历史了。 | 大厦 高楼
+建筑 | jiàn zhù | building | 盖起来的房子、桥等 | 这座＿＿已经有一百多年的历史了。 | 大厦 高楼 公寓
 建筑师 | jiàn zhù shī | architect | 设计房子的人 | 这座博物馆是一位有名的＿＿设计的。
 大厦 | dà shà | tall building | 高大的楼房 | 这座三十层的＿＿是市里最高的楼。 | 建筑 高楼
 高楼 | gāo lóu | high-rise | 很高的楼 | 城市里的＿＿越来越多，天空越来越小了。 | 大厦 建筑
@@ -433,7 +433,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Shops and Markets", "商店和集市"],
     data: `
-超市 | chāo shì | supermarket | 东西很多、自己拿了去付钱的大商店 | 我去＿＿买点儿水果和牛奶。 | 便利店 小卖部
+超市 | chāo shì | supermarket | 东西很多、自己拿了去付钱的大商店 | 我去＿＿买点儿水果和牛奶。 | 便利店 小卖部 集市
 便利店 | biàn lì diàn | convenience store | 开到很晚、方便买东西的小商店 | 楼下的＿＿二十四小时开门。 | 超市
 小卖部 | xiǎo mài bù | tuck shop | 学校或单位里卖小东西的地方 | 学校的＿＿里有本子和笔卖。 | 超市
 集市 | jí shì | country market | 农村定期买卖东西的地方 | 每个星期天，镇上都有＿＿，买东西的人特别多。
@@ -781,7 +781,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Pottery, Porcelain and Tea", "陶瓷和茶"],
     data: `
-陶瓷 | táo cí | ceramics | 陶器和瓷器 | 这家博物馆收藏了很多古代的＿＿。 | 瓷器 陶器
+陶瓷 | táo cí | ceramics | 陶器和瓷器 | 这家博物馆收藏了很多古代的＿＿。 | 瓷器 陶器 青花瓷
 瓷器 | cí qì | porcelain | 用特别的土烧成的、很细很硬的器物 | 中国的＿＿很早就卖到了世界各地。 | 陶瓷
 陶器 | táo qì | pottery | 用泥土烧成的器物 | 考古学家在这里发现了七千年前的＿＿。 | 陶瓷
 青花瓷 | qīng huā cí | blue-and-white porcelain | 白底蓝花的瓷器 | 这个白色的瓶子上画着蓝色的花，是＿＿。
@@ -826,7 +826,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Jade, Crafts and Relics", "玉器、手艺和文物"],
     data: `
-玉 | yù | jade | 一种好看、光滑的石头 | 中国人自古就喜欢＿＿，认为它代表美好的品德。
+玉 | yù | jade | 一种好看、光滑的石头 | 中国人自古就喜欢＿＿，认为它代表美好的品德。 | 玉器
 玉器 | yù qì | jade ware | 用玉做的东西 | 博物馆里有一件三千年前的＿＿，做得非常精美。
 工匠 | gōng jiàng | craftsman | 有手艺的工人 | 这座桥是古代的＿＿们一块石头一块石头建起来的。 | 手艺人
 手艺 | shǒu yì | craftsmanship | 用手做东西的技术 | 他做面条的＿＿是跟爷爷学的。

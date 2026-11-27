@@ -158,7 +158,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Nobles and Ranks", "贵族和等级"],
     data: `
-贵族 | guì zú | aristocracy | 地位高、享有特权的家族和成员 | 在古代欧洲，＿＿的身份是一代一代传下去的。 | 诸侯
+贵族 | guì zú | aristocracy | 地位高、享有特权的家族和成员 | 在古代欧洲，＿＿的身份是一代一代传下去的。 | 诸侯 公爵
 平民 | píng mín | commoner | 没有特权的普通人 | 古代的＿＿没有特权，大多靠种地生活。 | 百姓
 百姓 | bǎi xìng | the common people | 普通的人民 | 这位县官很关心＿＿的生活，大家都很尊敬他。 | 平民
 诸侯 | zhū hóu | feudal lords | 古代君主分封的各国的统治者 | 周朝把土地分给＿＿，让他们在各自的国家里当国君。
@@ -732,7 +732,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 序言 | xù yán | preface | 写在书前面介绍内容的文章 | 这本书的＿＿是一位著名作家写的。 | 前言
 前言 | qián yán | foreword | 书前面的说明文字 | 这本教材的＿＿说明了编写的目的。 | 序言
-后记 | hòu jì | afterword | 写在书后面的文章 | 作者在＿＿里感谢了帮助过他的人。
+后记 | hòu jì | afterword | 写在书后面的文章 | 作者在＿＿里感谢了帮助过他的人。 | 序言 前言
 目录 | mù lù | table of contents | 书前面列出的章节和页码 | 看看＿＿，就能知道这本书有哪些内容。
 篇章 | piān zhāng | chapter | 文章；比喻历史上的一段 | 第一次登上月球，开启了人类探索宇宙的新＿＿。
 段落 | duàn luò | paragraph | 文章里的一段 | 这篇文章分为五个＿＿。

@@ -200,7 +200,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Stomach Troubles", "肠胃不适"],
     data: `
-呕吐 | ǒu tù | to vomit | 胃里的东西从嘴里吐出来 | 他坐船时晕得厉害，还＿＿了好几次。
+呕吐 | ǒu tù | to vomit | 胃里的东西从嘴里吐出来 | 他坐船时晕得厉害，还＿＿了好几次。 | 干呕
 干呕 | gān ǒu | to retch | 想吐又吐不出东西 | 他一闻到这股味道就＿＿，可是什么也没吐出来。
 腹泻 | fù xiè | diarrhoea | 大便次数多，而且很稀 | ＿＿就是人们常说的拉肚子。
 肠胃 | cháng wèi | stomach and intestines | 肠和胃，也指消化能力 | 他的＿＿不好，不能吃太辣的东西。
@@ -426,7 +426,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Deer, Wolves and Mice", "鹿、狼和鼠"],
     data: `
-鹿 | lù | deer | 腿细、跑得快的动物，雄的常有角 | 草地上有一只＿＿在吃草，听到声音马上跑了。
+鹿 | lù | deer | 腿细、跑得快的动物，雄的常有角 | 草地上有一只＿＿在吃草，听到声音马上跑了。 | 袋鼠
 长颈鹿 | cháng jǐng lù | giraffe | 脖子很长的动物 | ＿＿是世界上最高的动物。
 鹿角 | lù jiǎo | antler | 鹿头上长的角 | 这只鹿的＿＿又大又漂亮。
 狼 | láng | wolf | 像狗的野兽，常常成群生活 | 夜里，山上传来＿＿的叫声。 | 狼群
@@ -471,7 +471,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Wetlands", "湿地"],
     data: `
-湿地 | shī dì | wetland | 地面常有水、长着水草的地方 | ＿＿被叫做“地球之肾”，能净化水。
+湿地 | shī dì | wetland | 地面常有水、长着水草的地方 | ＿＿被叫做“地球之肾”，能净化水。 | 沼泽 沼泽地
 沼泽 | zhǎo zé | marsh, swamp | 水草多、地面软、容易陷进去的地方 | 这片＿＿很危险，人走进去可能会沉下去。 | 沼泽地 泥沼
 沼泽地 | zhǎo zé dì | marshland | 有沼泽的地方 | 这块＿＿里生活着很多水鸟。 | 沼泽 泥沼
 泥沼 | ní zhǎo | mire; predicament | 很软的泥地；比喻很难摆脱的环境 | 他的公司落入了经济困难的＿＿，很难走出来。 | 沼泽 沼泽地
@@ -531,7 +531,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Dams and Levees", "堤坝"],
     data: `
-堤坝 | dī bà | dikes and dams | 挡水的建筑的总称 | 为了防洪，人们在河边修了很多＿＿。 | 堤防 河堤
+堤坝 | dī bà | dikes and dams | 挡水的建筑的总称 | 为了防洪，人们在河边修了很多＿＿。 | 堤防 河堤 堤岸 大坝 水坝
 大坝 | dà bà | big dam | 很大的拦水建筑 | 长江上的三峡＿＿是世界上最大的水力发电工程之一。 | 水坝
 水坝 | shuǐ bà | dam | 拦住河水的建筑 | 这条河上修了一座＿＿，用来发电。 | 大坝
 河堤 | hé dī | river levee | 沿着河修的挡水的墙 | 晚饭后，很多人在＿＿上散步。 | 堤岸
@@ -579,8 +579,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 灌溉 | guàn gài | to irrigate | 把水输送到田里 | 这条河的水用来＿＿两岸的农田。 | 浇灌
 浇灌 | jiāo guàn | to water | 浇水，让植物得到水 | 老师用心＿＿着一个个“小树苗”。 | 灌溉
 灌木 | guàn mù | shrub | 比较矮、没有主干的树 | 路边种了一排＿＿，修得很好看。
-水渠 | shuǐ qú | irrigation ditch | 人工挖的引水的道 | 农民修了一条＿＿，把河水引到田里。 | 沟渠
-沟渠 | gōu qú | ditches | 水沟和水渠 | 田间的＿＿把水送到每一块地里。 | 水渠
+水渠 | shuǐ qú | irrigation ditch | 人工挖的引水的道 | 农民修了一条＿＿，把河水引到田里。 | 沟渠 渠道
+沟渠 | gōu qú | ditches | 水沟和水渠 | 田间的＿＿把水送到每一块地里。 | 水渠 渠道
 渠道 | qú dào | channel | 水道；比喻办法、途径 | 你可以通过正规＿＿买到这本书。
 滴灌 | dī guàn | drip irrigation | 让水一滴一滴地流到植物根部 | 在缺水的地方，用＿＿可以省很多水。
 灌水 | guàn shuǐ | to pour in water | 往里面放水 | 他往瓶子里＿＿，再把花插进去。
@@ -607,7 +607,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Ecological Balance", "生态平衡"],
     data: `
 生态平衡 | shēng tài píng héng | ecological balance | 生物和环境之间保持稳定 | 乱捕野生动物会破坏＿＿。
-植树造林 | zhí shù zào lín | to plant trees and make forests | 种树，让荒地变成森林 | 他们＿＿几十年，把沙地变成了森林。
+植树造林 | zhí shù zào lín | to plant trees and make forests | 种树，让荒地变成森林 | 他们＿＿几十年，把沙地变成了森林。 | 治沙
 可持续 | kě chí xù | sustainable | 能长期保持下去的 | 发展经济要走＿＿发展的道路。
 荒漠化 | huāng mò huà | desertification | 土地变成荒漠 | 植被被破坏以后，土地会慢慢＿＿。 | 沙漠化
 沙漠化 | shā mò huà | turning into desert | 土地变成沙漠 | 风沙越来越大，这里的草原正在＿＿。 | 荒漠化
@@ -628,7 +628,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 沸点 | fèi diǎn | boiling point | 液体开始烧开的温度 | 在一个标准大气压下，水的＿＿是一百度。 | 熔点
 熔点 | róng diǎn | melting point | 固体开始变成液体的温度 | 冰的＿＿是零度。 | 沸点
 沸水 | fèi shuǐ | boiling water | 烧开了的水 | 把鸡蛋放进＿＿里煮十分钟。
-沸腾 | fèi téng | to boil; to seethe | 液体烧开，冒出很多气泡；比喻情绪高涨 | 水加热到一百度就会＿＿。
+沸腾 | fèi téng | to boil; to seethe | 液体烧开，冒出很多气泡；比喻情绪高涨 | 水加热到一百度就会＿＿。 | 气化
 气化 | qì huà | to vaporize | 液体或固体变成气体 | 水受热以后会＿＿，变成水蒸气。 | 液化
 液化 | yè huà | to liquefy | 气体变成液体 | 天然气经过＿＿以后，可以用船运到很远的地方。 | 气化
 化学式 | huà xué shì | chemical formula | 用符号表示物质组成的式子 | ＿＿用符号表示一种物质是由哪些元素组成的。
@@ -697,8 +697,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Materials", "材料"],
     data: `
-合金 | hé jīn | alloy | 两种以上金属等熔合成的金属 | 钢是铁和碳的＿＿。 | 铝合金
-铝合金 | lǚ hé jīn | aluminium alloy | 以铝为主的合金 | 这辆自行车是用＿＿做的，又轻又结实。 | 合金
+合金 | hé jīn | alloy | 两种以上金属等熔合成的金属 | 钢是铁和碳的＿＿。 | 铝合金 碳纤维
+铝合金 | lǚ hé jīn | aluminium alloy | 以铝为主的合金 | 这辆自行车是用＿＿做的，又轻又结实。 | 合金 碳纤维
 不锈钢 | bù xiù gāng | stainless steel | 不容易生锈的钢 | 厨房里的锅和水池常常是用＿＿做的。 | 铝合金
 单晶硅 | dān jīng guī | monocrystalline silicon | 结构整齐的纯硅 | 太阳能电池板常常用＿＿做。
 锂电池 | lǐ diàn chí | lithium battery | 用锂做的电池 | 电动汽车大多用＿＿。

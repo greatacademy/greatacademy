@@ -85,7 +85,11 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
   const writingBank: readonly ChoiceItem[] = rounds.flatMap((r) =>
     entries.map((e): ChoiceItem => [gap(e.words[r], e.char), e.char, [...e.confusables]]),
   );
-  const byGap = new Map(rounds.flatMap((r) => entries.map((e) => [gap(e.words[r], e.char), { entry: e, word: e.words[r] }] as const)));
+  // A gap is keyed with its answer: one gap, as (tā)们, may stand for words of several characters of the set.
+  const gapKey = (shown: string, char: string): string => `${shown}\u0000${char}`;
+  const byGap = new Map(
+    rounds.flatMap((r) => entries.map((e) => [gapKey(gap(e.words[r], e.char), e.char), { entry: e, word: e.words[r] }] as const)),
+  );
   const byBold = new Map(
     rounds.flatMap((r) => entries.map((e) => [bold(e.words[r].text, e.char), { entry: e, word: e.words[r] }] as const)),
   );
@@ -213,7 +217,7 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
           t("Which character goes where the pinyin is?", "拼音处应该填哪个字？"),
           writingBank,
           (right, shown) => {
-            const found = byGap.get(shown);
+            const found = byGap.get(gapKey(shown, right));
             if (!found) throw new Error(`${spec.id}: no item ${shown}`);
             const { entry, word } = found;
             const others = entry.words.filter((w) => w.text !== word.text).map((w) => w.text);
@@ -222,8 +226,8 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
               `连着拼音把词说出来：“${shown}”是“**${word.text}**”。\n\n“${word.text}”用“${right}”字，“${right}”还用在“${others.join("”“")}”里。\n\n**检验。** 把“${right}”放回去读一读：“${word.text}”，“${right}”读 ${word.reading}，和拼音一样。`,
             );
           },
-          (wrong, _right, shown) => {
-            const found = byGap.get(shown);
+          (wrong, right, shown) => {
+            const found = byGap.get(gapKey(shown, right));
             if (!found) throw new Error(`${spec.id}: no item ${shown}`);
             return why(wrong, found);
           },

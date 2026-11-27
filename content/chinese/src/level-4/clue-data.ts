@@ -636,7 +636,7 @@ export const levelFourClues = parseClues(`
 心慌/1 | 第一次上台讲话，心里有点儿乱 | Speaking on stage for the first time makes me nervous, so the word must mean nervous.
 恐慌/1 | 疫情刚开始，很多人抢着买米和油 | People panic-bought rice and oil, so the word must mean panic.
 恐高/1 | 不敢站在十楼窗前往下看 | I dare not look down from the tenth floor, so the word must mean to be afraid of heights.
-悲伤/1 | 听到爷爷去世，他非常难过 | He was deeply sad at Grandpa's death, so the word must mean sad.
+悲伤/1 | 听到爷爷去世，难过得大哭起来 | He weeps aloud at the news of Grandpa's death, so the word must mean sad.
 悲痛/1 | 难过得说不出一句话 | He was too grief-stricken to speak, so the word must mean grief.
 悲观/1 | 别总往坏处想，事情会好起来 | Do not expect the worst, so the word must mean pessimistic.
 心酸/1 | 想起小时候的苦日子 | Remembering hard childhood days saddens him, so the word must mean to feel sad.

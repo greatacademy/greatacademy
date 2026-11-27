@@ -167,7 +167,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Rise and Fall", "兴衰"],
     data: `
-兴衰 | xīng shuāi | rise and fall | 兴盛和衰落 | 这座古城见证了好几个朝代的＿＿。
+兴衰 | xīng shuāi | rise and fall | 兴盛和衰落 | 这座古城见证了好几个朝代的＿＿。 | 兴旺 衰落
 衰落 | shuāi luò | to decline | 从兴盛变得不兴盛 | 铁路通了以后，这条老运河边的码头渐渐＿＿了。 | 衰退 没落
 衰退 | shuāi tuì | to decline (of strength or an economy) | 身体能力变弱；经济变差 | 年纪大了，人的记忆力会慢慢＿＿。 | 衰落
 没落 | mò luò | to fall into decline | 变得不如从前，走下坡路 | 这个曾经很有名的家族，到了他这一代已经＿＿了。 | 衰落
@@ -242,7 +242,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Housing", "住房"],
     data: `
-住宅 | zhù zhái | residence, housing | 住的房子 | 这片土地只能用来建＿＿，不能建工厂。 | 楼房
+住宅 | zhù zhái | residence, housing | 住的房子 | 这片土地只能用来建＿＿，不能建工厂。 | 楼房 平房
 豪宅 | háo zhái | mansion | 又大又豪华的房子 | 那位富商住在海边的一座＿＿里。
 楼梯 | lóu tī | stairs | 楼房里上下用的台阶 | 电梯坏了，我们只好走＿＿上十楼。
 电梯 | diàn tī | lift, elevator | 用电带动、载人上下楼的设备 | 这座老楼没有＿＿，老人上下楼很不方便。
@@ -302,7 +302,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Love and Family", "婚恋和家庭"],
     data: `
-婚恋 | hūn liàn | love and marriage | 恋爱和婚姻 | 这个电视节目讨论的是年轻人的＿＿观念。
+婚恋 | hūn liàn | love and marriage | 恋爱和婚姻 | 这个电视节目讨论的是年轻人的＿＿观念。 | 恋爱
 恋爱 | liàn ài | to be in love | 男女相爱 | 他们＿＿了三年才结婚。
 包办婚姻 | bāo bàn hūn yīn | arranged marriage | 由父母决定的婚姻 | 过去很多年轻人不能自己选择爱人，只能接受＿＿。
 媒人 | méi rén | matchmaker | 给男女双方介绍对象的人 | 过去结婚，常常要靠＿＿介绍。
@@ -423,7 +423,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Schools Old and New", "学校和学府"],
     data: `
-名校 | míng xiào | famous school | 很有名的学校 | 这所中学是一所百年＿＿，培养了很多人才。 | 学府
+名校 | míng xiào | famous school | 很有名的学校 | 这所中学是一所百年＿＿，培养了很多人才。 | 学府 寄宿学校 学堂
 学府 | xué fǔ | institution of higher learning | 大学等高等学校 | 北京大学是中国著名的高等＿＿。 | 名校
 公立 | gōng lì | public (of schools) | 由政府出钱办的 | ＿＿学校由政府出钱办，学费很低。
 母校 | mǔ xiào | alma mater | 自己曾经在那里学习过的学校 | 毕业二十年后，他回到＿＿给学生们做了一次讲座。
@@ -528,7 +528,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Talent and Ability", "天资和能力"],
     data: `
-愚笨 | yú bèn | stupid | 头脑不灵，不聪明 | 他觉得自己很＿＿，其实只是没找到好的学习方法。 | 迟钝
+愚笨 | yú bèn | stupid | 头脑不灵，不聪明 | 他觉得自己很＿＿，其实只是没找到好的学习方法。 | 迟钝 笨拙
 迟钝 | chí dùn | slow to react | 反应慢，不灵敏 | 他昨晚没睡好，今天反应有点＿＿。
 笨拙 | bèn zhuō | clumsy | 不灵巧 | 他第一次包饺子，动作很＿＿。 | 迟钝
 发呆 | fā dāi | to be in a daze | 什么也不做，只是愣愣地看着 | 上课的时候他常常看着窗外＿＿。
@@ -543,7 +543,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Diligence and Laziness", "勤奋和懒惰"],
     data: `
-懒惰 | lǎn duò | lazy | 不爱劳动和工作 | ＿＿的人很难取得成功。
+懒惰 | lǎn duò | lazy | 不爱劳动和工作 | ＿＿的人很难取得成功。 | 半途而废
 偷懒 | tōu lǎn | to slack off | 趁别人不注意少做事 | 老师一离开教室，有几个同学就开始＿＿。
 刻苦 | kè kǔ | hardworking | 很能吃苦，非常努力 | 他学习非常＿＿，每天很晚才睡。
 废寝忘食 | fèi qǐn wàng shí | to forget food and sleep | 非常专心努力 | 为了完成这个实验，他＿＿地工作了好几天。 | 持之以恒
@@ -618,7 +618,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Raising Children", "家庭教育"],
     data: `
-溺爱 | nì ài | to spoil (a child) | 过分地爱孩子 | 父母对孩子过分＿＿，孩子长大后可能什么都不会做。 | 娇惯
+溺爱 | nì ài | to spoil (a child) | 过分地爱孩子 | 父母对孩子过分＿＿，孩子长大后可能什么都不会做。 | 娇惯 纵容
 娇惯 | jiāo guàn | to pamper | 从小宠着，什么都顺着 | 他从小被爷爷奶奶＿＿，一点苦也吃不了。 | 溺爱
 纵容 | zòng róng | to condone | 对错误的行为不加管教 | 孩子犯了错，大人不能＿＿，要耐心地讲道理。 | 放纵
 放纵 | fàng zòng | to let oneself go | 不加约束，随着自己的性子 | 放假也不能＿＿自己，每天玩到半夜。 | 纵容
@@ -769,7 +769,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Busy and Tired", "忙碌和疲惫"],
     data: `
-忙碌 | máng lù | busy | 事情很多，没有空 | 结束了一天＿＿的工作，他终于可以休息了。
+忙碌 | máng lù | busy | 事情很多，没有空 | 结束了一天＿＿的工作，他终于可以休息了。 | 疲惫
 疲惫 | pí bèi | exhausted | 非常累 | 连续加了一周班，他感到十分＿＿。 | 倦怠
 倦怠 | juàn dài | burnout | 对工作失去热情，感到累 | 在同一个岗位干了十年，他产生了职业＿＿。 | 疲惫
 加班加点 | jiā bān jiā diǎn | to work extra hours | 在规定时间以外加时间工作 | 为了按时完成任务，大家＿＿地干了一个月。
@@ -784,7 +784,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Colleagues and Rank", "同事和资历"],
     data: `
-同僚 | tóng liáo | colleague (formal) | 一起工作的人，多指官员 | 他和几位＿＿一起向领导提出了建议。
+同僚 | tóng liáo | colleague (formal) | 一起工作的人，多指官员 | 他和几位＿＿一起向领导提出了建议。 | 新手
 官僚主义 | guān liáo zhǔ yì | bureaucracy | 只发命令，不了解实际，办事拖拉的作风 | 有些部门一点小事也要层层审批，让人等很久，这是＿＿的表现。
 管辖 | guǎn xiá | to have jurisdiction over | 管理，统辖 | 这个区＿＿着十几个街道。
 头衔 | tóu xián | title | 表示职位、身份的称号 | 他的名片上印着好几个＿＿。

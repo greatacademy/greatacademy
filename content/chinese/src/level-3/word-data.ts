@@ -177,7 +177,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Kind and Brave", "友善和勇敢"],
     data: `
-友善 | yǒu shàn | friendly | 对人和气 | 这里的人很＿＿，常常帮助我们。
+友善 | yǒu shàn | friendly | 对人和气 | 这里的人很＿＿，常常帮助我们。 | 耐心
 耐心 | nài xīn | patience | 不急不烦的性情 | 老师很有＿＿，讲了一遍又一遍。
 烦 | fán | annoyed | 心里不痛快 | 别说了，我现在心里很＿＿。
 骄傲 | jiāo ào | arrogant; proud | 自以为了不起；自豪 | 他考了第一，有点＿＿了。
@@ -807,7 +807,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Bills and Bags", "费用和袋子"],
     data: `
-水费 | shuǐ fèi | water bill | 用水要给的钱 | 这个月的＿＿是五十块。 | 电费
+水费 | shuǐ fèi | water bill | 用水要给的钱 | 这个月的＿＿是五十块。 | 电费 费用
 电费 | diàn fèi | electricity bill | 用电要给的钱 | 天热常开空调，这个月的＿＿很高。 | 水费
 塑料 | sù liào | plastic | 很轻、可以做袋子的材料 | 这个杯子是＿＿的，很轻。
 袋子 | dài zi | bag | 放东西的东西 | 我买了很多东西，要一个大＿＿。 | 口袋
@@ -949,7 +949,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 安装 | ān zhuāng | to install | 装上去 | 我在电脑上＿＿了一个新软件。
 修 | xiū | to repair | 把坏的弄好 | 我的车坏了，要去＿＿一下。
 卡 | kǎ | card | 硬纸片 | 我的＿＿里没有钱了。
-坏 | huài | broken | 不好了，不能用了 | 我的手机＿＿了。 | 修
+坏 | huài | broken | 不好了，不能用了 | 这个苹果＿＿了，不能吃了。 | 修
 程度 | chéng dù | degree | 达到的情况 | 他的中文到了很高的＿＿。
 成功 | chéng gōng | to succeed | 达到目的 | 他试了很多次，最后＿＿了。
 `,
@@ -1047,7 +1047,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Culture", "文化"],
     data: `
-传统 | chuán tǒng | tradition | 一代一代传下来的东西 | 春节是中国的＿＿节日。 | 风俗 古老
+传统 | chuán tǒng | tradition | 一代一代传下来的东西 | 春节是中国的＿＿节日。 | 风俗 古老 民族
 艺术 | yì shù | art | 画画、音乐这样的东西 | 他很喜欢＿＿，常常去看画。
 京剧 | jīng jù | Peking opera | 中国北京的一种戏 | 爷爷喜欢听＿＿。
 博物馆 | bó wù guǎn | museum | 放老东西给人看的地方 | 我们在＿＿里看了很多很老的东西。 | 展览
@@ -1182,7 +1182,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Paying", "付钱"],
     data: `
-付款 | fù kuǎn | to make a payment | 交钱 | 请到那边去＿＿。
+付款 | fù kuǎn | to make a payment | 交钱 | 请到那边去＿＿。 | 预订
 额外 | é wài | extra | 另外加的 | 这个服务要＿＿交钱。
 预订 | yù dìng | to book | 先订好 | 我已经＿＿了酒店。
 预报 | yù bào | forecast | 先说出来 | 天气＿＿说明天下雨。
@@ -1197,7 +1197,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Shopping", "购物"],
     data: `
-购物 | gòu wù | to shop | 买东西 | 周六我常去商店＿＿。 | 购买
+购物 | gòu wù | to shop | 买东西 | 周六我常去商店＿＿。 | 购买 消费
 购买 | gòu mǎi | to purchase | 买 | 你可以在网上＿＿火车票。
 消费 | xiāo fèi | spending | 花钱买东西 | 这个城市的＿＿很高，东西都很贵。
 优惠 | yōu huì | discount | 便宜一点 | 学生买票有＿＿。
@@ -1347,7 +1347,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Listeners and Readers", "听众和读者"],
     data: `
-发布 | fā bù | to release | 公开发出 | 公司＿＿了新手机。
+发布 | fā bù | to release | 公开发出 | 公司＿＿了新手机。 | 采购
 首 | shǒu | (measure word for songs and poems) | 用于诗和歌 | 他唱了一＿＿歌。
 听众 | tīng zhòng | listener | 听的人 | 这个广播节目有很多＿＿。
 民众 | mín zhòng | the populace | 老百姓 | 政府要听＿＿的意见。

@@ -5,7 +5,7 @@
 /** seniorRequiredIdioms is the idiom data of the required course, in batches of 8. */
 export const seniorRequiredIdioms = `
 不刊之论 | bù kān zhī lùn | 不能删改的言论，形容言论或文章正确，无可修改 | an unalterable truth | 这篇论文观点精辟，论证严密，堪称＿＿。 | 先贤的这番见解，后人奉为＿＿。 | 不堪之论 不刊之伦
-差强人意 | chà qiáng rén yì | 大体上还能使人满意 | passable | 这次考试他发挥一般，成绩只能说＿＿。 | 新队员第一次上场，表现还算＿＿。 | 差强人义 叉强人意
+差强人意 | chà qiáng rén yì | 大体上还能使人满意 | passable | 这次考试他发挥一般，成绩只能说＿＿。 | 新队员第一次上场，表现虽有不足，总体还算＿＿。 | 差强人义 叉强人意
 长袖善舞 | cháng xiù shàn wǔ | 袖子长，跳起舞来好看，比喻有财势、有手腕的人善于钻营 | well-connected and shrewd | 他在商界＿＿，各方面的关系都打点得妥妥当当。 | 这位商人＿＿，没几年就在城里站稳了脚跟。 | 长袖善午 长秀善舞
 万人空巷 | wàn rén kōng xiàng | 家家户户的人都从巷子里出来了，形容庆祝、欢迎等盛况 | the whole town turns out | 冠军回到家乡那天，＿＿，街道两旁挤满了欢迎的人群。 | 元宵灯会开幕，全城＿＿，大家都涌上街头赏灯。 | 万人空象 万人空港
 文不加点 | wén bù jiā diǎn | 写文章不用涂改，一气写成，形容文思敏捷 | to write without a single correction | 他才思敏捷，下笔千言，＿＿。 | 考场上她＿＿，不到半小时就写成了一篇佳作。 | 闻不加点 文不加典
