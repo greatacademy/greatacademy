@@ -2,8 +2,8 @@ import { t } from "@ga/content";
 import { Q } from "@ga/subject-math";
 import type { ExamSpec } from "../exam.ts";
 import { lowest, sketchFigure, spec, step, worked } from "../exam.ts";
-import { ask, askText, opt } from "./act-exam-kit.ts";
 import { pieFigure } from "../exam-figures.ts";
+import { ask, askText, opt } from "./act-exam-kit.ts";
 
 // ACT Math Prep, Statistics and Probability: means, tables and graphs, probability, expected value, counting and estimation.
 
