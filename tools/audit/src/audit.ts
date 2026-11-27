@@ -113,6 +113,7 @@ export function audit(subject: CompiledSubject, outlines: ReadonlyMap<string, Ou
       (l) => topic.intro && topic.summary[l].trim() && topic.intro[l].includes(topic.summary[l].trim()),
     );
     if (repeated.length > 0) add("introduction that repeats its summary", `${topic.id} (${repeated.join(", ")})`);
+    if (repeatsList(topic)) add("list repeated within a topic", topic.id);
 
     let hasFigure = false;
     const explanations = new Set<string>();
@@ -182,7 +183,56 @@ export function audit(subject: CompiledSubject, outlines: ReadonlyMap<string, Ou
     if (topic.strand !== "vocabulary" && visualTitle.test(topic.title.en) && !hasFigure && !topic.practiceOnly)
       add("visual topic without a figure", `${topic.id}: ${topic.title.en}`);
   }
+  for (const shared of sharedExamples(subject)) add("example shared between courses", shared);
   return { gaps, findings };
+}
+
+/** Taught is what a topic teaches in prose: its introduction and its explanations. */
+type Taught = CompiledSubject["topics"] extends ReadonlyMap<string, infer T> ? T : never;
+
+/** taughtText is the Chinese of a topic's introduction and of each of its explanations. */
+const taughtText = (topic: Taught): readonly string[] => [
+  topic.intro?.["zh-CN"] ?? "",
+  ...topic.knowledgePoints.map((kp) => kp.explanation["zh-CN"]),
+];
+
+/** repeatsList tells whether a topic gives one list in more than one place: it lists its words or characters once. */
+export function repeatsList(topic: Taught): boolean {
+  const lists = taughtText(topic).flatMap((x) => [...new Set(listsOf(x))]);
+  return lists.some((l, i) => lists.indexOf(l) !== i);
+}
+
+/**
+ * sharedExamples are the examples taught in topics of two courses that have no topic in common, each with its topics:
+ * a learner taking both courses meets a new example in the second.
+ */
+export function sharedExamples(subject: CompiledSubject): readonly string[] {
+  const examples = new Map<string, Set<string>>();
+  for (const topic of subject.topics.values())
+    for (const example of taughtText(topic).flatMap(examplesOf))
+      examples.set(example, new Set([...(examples.get(example) ?? []), topic.id]));
+  const coursesOf = new Map<string, Set<string>>();
+  for (const course of subject.courses.values())
+    for (const id of course.topics) coursesOf.set(id, new Set([...(coursesOf.get(id) ?? []), course.def.id]));
+  const apart = (a: string, b: string) => ![...(coursesOf.get(a) ?? [])].some((c) => coursesOf.get(b)?.has(c));
+  return [...examples]
+    .filter(([, topics]) => [...topics].some((a) => [...topics].some((b) => a < b && apart(a, b))))
+    .map(([example, topics]) => `${[...topics].join(", ")}: ${example}`);
+}
+
+/** listsOf are the bulleted lists of a text, three items or more each. */
+export function listsOf(text: string): readonly string[] {
+  return [...text.matchAll(/(?:^- .*(?:\n|$)){3,}/gmu)].map((m) => m[0].trim());
+}
+
+/**
+ * examplesOf are the Chinese examples a text gives after 比如 or 例如, each up to the end of its sentence: those of six
+ * characters or more that give something, not those that lead into a passage after a colon.
+ */
+export function examplesOf(text: string): readonly string[] {
+  return [...text.matchAll(/(?:比如|例如)[：:]?([^。\n]+)/gu)]
+    .map((m) => (m[1] ?? "").trim())
+    .filter((x) => !/[：:]$/u.test(x) && (x.match(/\p{Script=Han}/gu)?.length ?? 0) >= 6);
 }
 
 /** renderReport formats an audit as Markdown: a summary table, then course gaps, then findings by check. */
