@@ -5,6 +5,18 @@ import type { ExamLesson } from "../exam.ts";
 /** actExamLessons are the lessons of the ACT exam topics, by topic id. */
 export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
   "act-exam-expanding-powers-of-binomials": {
+    intro: t(
+      "To square $x + 5$, use $(p + q)^2 = p^2 + 2pq + q^2$: $(x + 5)^2 = x^2 + 10x + 25$.\n\nCheck: at $x = 1$, $6^2 = 36$ and $1 + 10 + 25 = 36$.\n\nIn this lesson we square binomials, including ones with coefficients and two variables.",
+      "求 $x + 5$ 的平方，用 $(p + q)^2 = p^2 + 2pq + q^2$：$(x + 5)^2 = x^2 + 10x + 25$。\n\n检验：$x = 1$ 时 $6^2 = 36$，$1 + 10 + 25 = 36$。\n\n本课我们求二项式的平方，包括带系数和含两个字母的情形。",
+    ),
+    watch: t(
+      "The square of a sum is not the sum of the squares: $(x + 5)^2$ has the middle term $10x$, twice the product, and the last term is $25$, not $10$.",
+      "和的平方不等于平方的和：$(x + 5)^2$ 有中间项 $10x$，是乘积的两倍；末项是 $25$，不是 $10$。",
+    ),
+    hardWatch: t(
+      "Square the coefficients too, and keep the sign of the middle term: $(3x - 2y)^2 = 9x^2 - 12xy + 4y^2$.",
+      "系数也要平方，中间项的符号要保留：$(3x - 2y)^2 = 9x^2 - 12xy + 4y^2$。",
+    ),
     tip: t(
       "A squared binomial follows $(a + b)^2 = a^2 + 2ab + b^2$. Square the first term, double the product of the two terms, then square the last term. So $(n - 3)^2 = n^2 - 6n + 9$. Answers that lack the middle term, like $n^2 + 9$, are the trap, because the exponent does not distribute.",
       "二项式的平方遵循 $(a + b)^2 = a^2 + 2ab + b^2$。先把第一项平方，再取两项乘积的两倍，最后把末项平方。所以 $(n - 3)^2 = n^2 - 6n + 9$。缺少中间项的答案，如 $n^2 + 9$，就是陷阱，因为指数不能分配到和的每一项。",
@@ -15,6 +27,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-rewriting-expressions-using-relations": {
+    intro: t(
+      "If $y = x + 3$, then $4y - 5 = 4(x + 3) - 5 = 4x + 12 - 5 = 4x + 7$.\n\nCheck: at $x = 0$, $y = 3$ and $4(3) - 5 = 7$, the value of $4x + 7$.\n\nIn this lesson we substitute one expression for a variable and simplify.",
+      "若 $y = x + 3$，则 $4y - 5 = 4(x + 3) - 5 = 4x + 12 - 5 = 4x + 7$。\n\n检验：$x = 0$ 时 $y = 3$，$4(3) - 5 = 7$，正是 $4x + 7$ 的值。\n\n本课我们用一个式子代替一个字母，再化简。",
+    ),
+    watch: t(
+      "Put the substituted expression in parentheses and distribute to every term: $4(x + 3)$ is $4x + 12$, not $4x + 3$.",
+      "代入的式子要加括号，并分配到每一项：$4(x + 3)$ 是 $4x + 12$，不是 $4x + 3$。",
+    ),
+    hardWatch: t(
+      "Chain the relations one at a time: if $a = 2b$ and $b = 3c$, then $a = 6c$ and $a + b = 9c$; $6c$ alone is only $a$.",
+      "逐个代入关系式：若 $a = 2b$，$b = 3c$，则 $a = 6c$，$a + b = 9c$；$6c$ 只是 $a$。",
+    ),
     tip: t(
       "Substitution means replacing the variable with its whole equal expression, in parentheses. Then distribute and combine constants. If $m = n + 3$, then $5m - 1 = 5(n + 3) - 1 = 5n + 14$. The usual slip is multiplying only the first term inside the parentheses.",
       "代入就是用相等的整个表达式替换变量，并加上括号。然后展开并合并常数。若 $m = n + 3$，则 $5m - 1 = 5(n + 3) - 1 = 5n + 14$。常见的疏漏是只乘了括号里的第一项。",
@@ -25,6 +49,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-backward-to-find-an-unknown": {
+    intro: t(
+      "A number times $4$, plus $7$, is $43$. Undo the steps in reverse: $43 - 7 = 36$, then $36 \\div 4 = 9$.\n\nCheck: $9 \\times 4 + 7 = 43$.\n\nIn this lesson we find an unknown by undoing a chain of operations from the last one back.",
+      "一个数乘 $4$ 再加 $7$ 得 $43$。按相反顺序撤销：$43 - 7 = 36$，再 $36 \\div 4 = 9$。\n\n检验：$9 \\times 4 + 7 = 43$。\n\n本课我们从最后一步往回撤销一串运算，求出未知数。",
+    ),
+    watch: t(
+      "Undo the last step first: subtract the $7$ before dividing by $4$, or the $7$ gets divided too.",
+      "先撤销最后一步：先减 $7$ 再除以 $4$，否则 $7$ 也被除了。",
+    ),
+    hardWatch: t(
+      "With three steps, undo all three in reverse order; stopping early leaves an answer that is still shifted by the first step.",
+      "有三步时，要按相反顺序撤销全部三步；提前停下得到的答案还带着第一步的偏移。",
+    ),
     tip: t(
       "To undo a chain of operations, start from the result and reverse each step, in reverse order. For a number tripled and then increased by $5$ to give $26$: subtract $5$ to get $21$, then divide by $3$ to get $7$. Dividing first breaks the chain and gives a wrong number.",
       "要还原一连串运算，从结果出发，按相反的顺序做相反的运算。一个数乘 $3$ 再加 $5$ 得 $26$：先减 $5$ 得 $21$，再除以 $3$ 得 $7$。先做除法就打乱了顺序，结果会出错。",
@@ -35,6 +71,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-expressions-after-solving": {
+    intro: t(
+      "If $3x + 2 = 17$, then $3x = 15$ and $x = 5$, so $4x + 1 = 4(5) + 1 = 21$.\n\nCheck: $3(5) + 2 = 17$, so $x = 5$ fits.\n\nIn this lesson we solve an equation and then evaluate another expression, or spot a shortcut.",
+      "若 $3x + 2 = 17$，则 $3x = 15$，$x = 5$，所以 $4x + 1 = 4(5) + 1 = 21$。\n\n检验：$3(5) + 2 = 17$，$x = 5$ 满足方程。\n\n本课我们先解方程再求另一个式子的值，或者找出捷径。",
+    ),
+    watch: t(
+      "The question asks for the expression, not for $x$: after finding $x = 5$, finish by computing $4x + 1$.",
+      "题目问的是式子的值，不是 $x$：求出 $x = 5$ 后，还要算 $4x + 1$。",
+    ),
+    hardWatch: t(
+      "Look for a multiple first: $6x + 4 = 22$ is $2(3x + 2) = 22$, so $3x + 2 = 11$ without solving for $x$.",
+      "先找倍数：$6x + 4 = 22$ 就是 $2(3x + 2) = 22$，所以不必求 $x$ 就得 $3x + 2 = 11$。",
+    ),
     tip: t(
       "These questions ask for a new expression, not the variable. Solve for $x$ in the usual two steps, then substitute into what is asked. If $3x + 2 = 14$, then $x = 4$, so $5x - 1 = 19$. The trap is stopping at $x$, since that value also appears among the options.",
       "这类题问的是一个新的表达式，而不是变量本身。按通常的两步解出 $x$，再代入所求的式子。若 $3x + 2 = 14$，则 $x = 4$，所以 $5x - 1 = 19$。陷阱是停在 $x$ 上，因为这个值也出现在选项中。",
@@ -45,6 +93,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-linear-formulas": {
+    intro: t(
+      "With $F = \\frac{9}{5}C + 32$ and $C = 25$: $\\frac{9}{5}(25) = 45$, and $45 + 32 = 77$.\n\nCheck: $77 - 32 = 45$, and $\\frac{5}{9}(45) = 25$.\n\nIn this lesson we substitute into a formula and solve a formula for one of its variables.",
+      "$F = \\frac{9}{5}C + 32$，$C = 25$ 时：$\\frac{9}{5}(25) = 45$，$45 + 32 = 77$。\n\n检验：$77 - 32 = 45$，$\\frac{5}{9}(45) = 25$。\n\n本课我们把数代入公式，并从公式中解出某个字母。",
+    ),
+    watch: t(
+      "Follow the order of operations: multiply by $\\frac{9}{5}$ first, then add $32$.",
+      "按运算顺序：先乘 $\\frac{9}{5}$，再加 $32$。",
+    ),
+    hardWatch: t(
+      "From $P = 2l + 2w$ with $P = 40$ and $l = 12$: $2w = 40 - 24 = 16$, so $w = 8$; $16$ is still $2w$.",
+      "由 $P = 2l + 2w$，$P = 40$，$l = 12$：$2w = 40 - 24 = 16$，所以 $w = 8$；$16$ 还是 $2w$。",
+    ),
     tip: t(
       "When a formula gives the output directly, substitute the input value and follow the order of operations: multiply first, then add. With $y = \\frac{3}{2}x + 7$ and $x = 10$, we get $15 + 7 = 22$. Simplify the fraction times the number before doing the addition.",
       "公式直接给出输出时，把输入值代入，按运算顺序计算：先乘后加。对 $y = \\frac{3}{2}x + 7$，$x = 10$，得 $15 + 7 = 22$。先算分数与数的乘积，再做加法。",
@@ -55,6 +115,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-linear-inequalities": {
+    intro: t(
+      "Solve $3x + 4 > 19$: subtract $4$ to get $3x > 15$, then divide by $3$ to get $x > 5$.\n\nCheck: $x = 6$ gives $22 > 19$, and $x = 5$ gives $19$, which is not greater.\n\nIn this lesson we solve linear inequalities, including ones where the sign flips.",
+      "解 $3x + 4 > 19$：减 $4$ 得 $3x > 15$，再除以 $3$ 得 $x > 5$。\n\n检验：$x = 6$ 时 $22 > 19$；$x = 5$ 时为 $19$，不大于 $19$。\n\n本课我们解一次不等式，包括不等号要反向的情形。",
+    ),
+    watch: t(
+      "Dividing by a positive number keeps the sign, and a strict $>$ leaves out the boundary itself.",
+      "除以正数时不等号方向不变；严格的 $>$ 不包括边界本身。",
+    ),
+    hardWatch: t(
+      "Dividing by a negative number flips the sign: $10 - 2x \\le 4$ gives $-2x \\le -6$ and then $x \\ge 3$.",
+      "除以负数时不等号要反向：$10 - 2x \\le 4$ 得 $-2x \\le -6$，再得 $x \\ge 3$。",
+    ),
     tip: t(
       "Solve an inequality like an equation: undo the constant, then divide by the coefficient. Dividing by a positive number keeps the direction. For $3x - 5 > 10$: $3x > 15$, so $x > 5$. Check that the answer keeps the original symbol, and do not flip it just because a number is negative.",
       "解不等式和解方程一样：先消去常数，再除以系数。除以正数时方向不变。对 $3x - 5 > 10$：$3x > 15$，所以 $x > 5$。检查答案是否保持原来的符号，不要因为某个数是负数就反转。",
@@ -65,6 +137,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-consequences-of-inequalities": {
+    intro: t(
+      "If $x - 4 > 6$, adding $4$ to both sides gives $x > 10$, which must be true.\n\nCheck: $x = 11$ gives $7 > 6$, and $x = 10$ gives exactly $6$, which is not greater.\n\nIn this lesson we decide which statements must follow from an inequality.",
+      "若 $x - 4 > 6$，两边加 $4$ 得 $x > 10$，这一定成立。\n\n检验：$x = 11$ 时 $7 > 6$；$x = 10$ 时恰为 $6$，不大于 $6$。\n\n本课我们判断哪些说法一定可以由一个不等式推出。",
+    ),
+    watch: t(
+      '"Must be true" means true for every solution: $x > 11$ fails for $x = 10.5$, so it does not follow from $x > 10$.',
+      '"一定正确"指对每个解都成立：$x = 10.5$ 不满足 $x > 11$，所以它不能由 $x > 10$ 推出。',
+    ),
+    hardWatch: t(
+      "Multiplying both sides by a negative number reverses the inequality, and two negative numbers have a positive product and a negative sum.",
+      "两边乘负数时不等号反向；两个负数之积为正，之和为负。",
+    ),
     tip: t(
       "What must be true is what you can derive by the same operation on both sides. Adding or subtracting any number keeps the direction. If $n + 3 < 9$, then $n < 6$. Statements such as $n > 6$ or $n = 6$ can fail, so test any option with a value that fits the original.",
       "必然成立的，就是两边做相同运算能推出的结论。加减任何数都不改变方向。若 $n + 3 < 9$，则 $n < 6$。像 $n > 6$ 或 $n = 6$ 这样的说法可能不成立，可用一个满足原式的值来检验选项。",
@@ -75,6 +159,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-three-variable-systems": {
+    intro: t(
+      "If $x + y = 7$, $y + z = 9$ and $x + z = 8$, adding all three gives $2(x + y + z) = 24$, so $x + y + z = 12$.\n\nCheck: then $z = 12 - 7 = 5$, $x = 3$ and $y = 4$, and all three equations hold.\n\nIn this lesson we solve systems in three variables by adding or subtracting whole equations.",
+      "若 $x + y = 7$，$y + z = 9$，$x + z = 8$，三式相加得 $2(x + y + z) = 24$，所以 $x + y + z = 12$。\n\n检验：于是 $z = 12 - 7 = 5$，$x = 3$，$y = 4$，三个方程都成立。\n\n本课我们通过整式相加或相减，解三元方程组。",
+    ),
+    watch: t(
+      "When each variable appears twice in the sum, divide by $2$; $24$ is twice the answer.",
+      "每个未知数在和中出现两次时，要除以 $2$；$24$ 是答案的两倍。",
+    ),
+    hardWatch: t(
+      "Subtracting an equation from one that differs in a single coefficient isolates that variable; find the others first, then the one asked for.",
+      "用只有一个系数不同的方程相减，可以分离出那个未知数；先求出其他未知数，再求所问的那个。",
+    ),
     tip: t(
       "When each equation adds two of the three variables, add all the equations: each variable appears twice, so the sum is $2(x + y + z)$. Then halve. If the pair sums are $3$, $5$ and $6$, they total $14$, so $x + y + z = 7$. Forgetting to halve gives the most tempting wrong answer.",
       "每个方程都是三个变量中两个的和时，把所有方程相加：每个变量出现两次，所以和是 $2(x + y + z)$。然后减半。若两两之和为 $3$、$5$、$6$，总和为 $14$，所以 $x + y + z = 7$。忘了减半是最诱人的错误答案。",
@@ -85,6 +181,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-expanding-binomial-powers": {
+    intro: t(
+      "The coefficients of a cube are $1, 3, 3, 1$, so $(x + 2)^3 = x^3 + 3(2)x^2 + 3(2)^2x + 2^3 = x^3 + 6x^2 + 12x + 8$.\n\nCheck: at $x = 1$, $3^3 = 27$ and $1 + 6 + 12 + 8 = 27$.\n\nIn this lesson we find a single coefficient of a binomial power with binomial coefficients.",
+      "三次方的系数为 $1, 3, 3, 1$，所以 $(x + 2)^3 = x^3 + 3(2)x^2 + 3(2)^2x + 2^3 = x^3 + 6x^2 + 12x + 8$。\n\n检验：$x = 1$ 时 $3^3 = 27$，$1 + 6 + 12 + 8 = 27$。\n\n本课我们用二项式系数求二项式幂中某一项的系数。",
+    ),
+    watch: t(
+      "Each term is a binomial coefficient times powers of both parts: the $x$ term of $(x + 2)^3$ is $3(2)^2x$, and the power of $2$ goes up as the power of $x$ goes down.",
+      "每一项都是二项式系数乘两部分的幂：$(x + 2)^3$ 的 $x$ 项是 $3(2)^2x$，$x$ 的次数降低时 $2$ 的次数升高。",
+    ),
+    hardWatch: t(
+      "For a fourth power the coefficients are $1, 4, 6, 4, 1$; the $x^2$ term uses $6$, and a factor outside the brackets multiplies every term.",
+      "四次方的系数为 $1, 4, 6, 4, 1$；$x^2$ 项用 $6$；括号外的因数要乘到每一项上。",
+    ),
     tip: t(
       "For a cubed binomial, $(x + a)^3 = x^3 + 3ax^2 + 3a^2x + a^3$. Identify the term with the requested power, then compute the coefficient. In $(x + 2)^3$, the $x$ term has coefficient $3(2)^2 = 12$. The usual error is using $a$ instead of $a^2$ in this term, or mixing it with the $x^2$ term.",
       "三次方的二项式：$(x + a)^3 = x^3 + 3ax^2 + 3a^2x + a^3$。找到所求次数的项，再计算系数。在 $(x + 2)^3$ 中，$x$ 项的系数是 $3(2)^2 = 12$。常见错误是这一项用了 $a$ 而不是 $a^2$，或者与 $x^2$ 项弄混。",
@@ -95,6 +203,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-higher-degree-equations": {
+    intro: t(
+      "$x(x - 3)(x + 2) = 0$ when a factor is $0$: $x = 0$, $x = 3$ or $x = -2$.\n\nCheck: at $x = -2$ the factor $x + 2$ is $0$, so the product is $0$.\n\nIn this lesson we solve factored and factorable polynomial equations and count their solutions.",
+      "$x(x - 3)(x + 2) = 0$ 时某个因式为 $0$：$x = 0$、$x = 3$ 或 $x = -2$。\n\n检验：$x = -2$ 时因式 $x + 2$ 为 $0$，所以积为 $0$。\n\n本课我们解已分解或可分解的多项式方程，并数出解的个数。",
+    ),
+    watch: t(
+      "A factor $x + 2$ gives the solution $-2$, not $2$; and the lone factor $x$ gives the solution $0$.",
+      "因式 $x + 2$ 给出解 $-2$，不是 $2$；单独的因式 $x$ 给出解 $0$。",
+    ),
+    hardWatch: t(
+      "Group to factor a cubic: $x^3 + 2x^2 - 9x - 18 = x^2(x + 2) - 9(x + 2) = (x + 2)(x - 3)(x + 3)$. Count repeated solutions once.",
+      "用分组分解三次式：$x^3 + 2x^2 - 9x - 18 = x^2(x + 2) - 9(x + 2) = (x + 2)(x - 3)(x + 3)$。重复的解只算一次。",
+    ),
     tip: t(
       "A product equals zero when any factor is zero, so set each factor equal to zero. Then read the question: it may want the largest root. For $x(x + 3)(x - 5) = 0$, the roots are $0$, $-3$ and $5$. The lone factor of $x$ counts too, and watch the sign in each parenthesis.",
       "乘积为零时，至少有一个因式为零，所以令每个因式等于零。再看题目要什么：可能是最大的根。对 $x(x + 3)(x - 5) = 0$，根是 $0$、$-3$ 和 $5$。单独的因式 $x$ 也要算，并留意每个括号里的符号。",
@@ -105,6 +225,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-characteristics-of-rational-expressions": {
+    intro: t(
+      "$\\frac{5}{x - 4}$ is not defined where its denominator is $0$: $x - 4 = 0$, so $x = 4$.\n\nCheck: at $x = 4$ the denominator is $4 - 4 = 0$.\n\nIn this lesson we find where rational expressions are not defined.",
+      "$\\frac{5}{x - 4}$ 在分母为 $0$ 处没有定义：$x - 4 = 0$，所以 $x = 4$。\n\n检验：$x = 4$ 时分母为 $4 - 4 = 0$。\n\n本课我们找出有理式没有定义的地方。",
+    ),
+    watch: t(
+      "Only the denominator decides where an expression is not defined; $x - 4 = 0$ gives $4$, not $-4$.",
+      "只有分母决定式子在哪里没有定义；$x - 4 = 0$ 得 $4$，不是 $-4$。",
+    ),
+    hardWatch: t(
+      "Set every factor of the denominator to zero: $\\frac{x + 1}{(x - 2)(x + 5)}$ is not defined at $2$ and $-5$. At $-1$ its value is $0$, which is defined.",
+      "让分母的每个因式为零：$\\frac{x + 1}{(x - 2)(x + 5)}$ 在 $2$ 和 $-5$ 处没有定义。在 $-1$ 处值为 $0$，是有定义的。",
+    ),
     tip: t(
       "A fraction is undefined exactly where its denominator is zero. Set the denominator equal to zero and solve; the numerator plays no part. For $\\frac{5}{x + 9}$, the excluded value is $x = -9$. Mind the sign: giving $9$ instead is the wrong option to avoid.",
       "分式恰好在分母为零时无定义。令分母等于零并求解；分子不起作用。对 $\\frac{5}{x + 9}$，要排除的值是 $x = -9$。注意符号：答成 $9$ 就落入了错误选项。",
@@ -115,6 +247,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-proportions": {
+    intro: t(
+      "Solve $\\frac{3}{4} = \\frac{x}{20}$: the denominator $4$ was multiplied by $5$, so $x = 3 \\times 5 = 15$.\n\nCheck: cross-multiplying, $3(20) = 60$ and $4(15) = 60$.\n\nIn this lesson we solve proportions by scaling or cross-multiplying.",
+      "解 $\\frac{3}{4} = \\frac{x}{20}$：分母 $4$ 乘了 $5$，所以 $x = 3 \\times 5 = 15$。\n\n检验：交叉相乘，$3(20) = 60$，$4(15) = 60$。\n\n本课我们通过放大或交叉相乘解比例。",
+    ),
+    watch: t(
+      "Equal fractions scale top and bottom by the same factor; adding the same number to both does not keep them equal.",
+      "相等的分数是分子分母乘同一个数；分子分母加同一个数不能保持相等。",
+    ),
+    hardWatch: t(
+      "Simplify first, then undo in order: $\\frac{x + 2}{5} = \\frac{12}{4} = 3$ gives $x + 2 = 15$ and $x = 13$.",
+      "先化简，再依次撤销：$\\frac{x + 2}{5} = \\frac{12}{4} = 3$，得 $x + 2 = 15$，$x = 13$。",
+    ),
     tip: t(
       "In a proportion, compare the two denominators to find the multiplier, and apply it to the numerator, or cross-multiply. For $\\frac{3}{5} = \\frac{x}{20}$, the denominator is multiplied by $4$, so $x = 12$. Adding the difference of $15$ to the numerator does not preserve the ratio.",
       "比例式中，比较两个分母得出倍数，再把它用到分子上，或者交叉相乘。对 $\\frac{3}{5} = \\frac{x}{20}$，分母乘了 $4$，所以 $x = 12$。给分子加上差值 $15$ 并不能保持比值。",
@@ -125,6 +269,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-isolating-variables-from-powers": {
+    intro: t(
+      "Solve $2x^3 = 54$: divide by $2$ to get $x^3 = 27$, then take the cube root: $x = 3$.\n\nCheck: $2(3)^3 = 2(27) = 54$.\n\nIn this lesson we isolate a power and undo it with a root.",
+      "解 $2x^3 = 54$：除以 $2$ 得 $x^3 = 27$，再开立方：$x = 3$。\n\n检验：$2(3)^3 = 2(27) = 54$。\n\n本课我们先分离出幂，再用开方撤销它。",
+    ),
+    watch: t(
+      "A cube is undone by a cube root, not by dividing by $3$; and $27$ is still $x^3$.",
+      "立方要用开立方撤销，而不是除以 $3$；$27$ 还是 $x^3$。",
+    ),
+    hardWatch: t(
+      "An even power has two real roots: $3x^2 - 5 = 43$ gives $x^2 = 16$, so $x = 4$ or $x = -4$.",
+      "偶次幂有两个实数根：$3x^2 - 5 = 43$ 得 $x^2 = 16$，所以 $x = 4$ 或 $x = -4$。",
+    ),
     tip: t(
       "Peel away the coefficient first, then undo the power. For $3x^3 = 24$: divide by $3$ for $x^3 = 8$, and take the cube root to get $x = 2$. A cube root keeps the sign and gives just one real answer. Dividing by $3$ again instead of taking a root is the error.",
       "先去掉系数，再消去幂。对 $3x^3 = 24$：除以 $3$ 得 $x^3 = 8$，开立方得 $x = 2$。立方根保留符号，只有一个实数解。再除以 $3$ 而不是开方是错误的。",
@@ -135,6 +291,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-characteristics-of-radical-expressions": {
+    intro: t(
+      "$\\sqrt{x - 7}$ is real when $x - 7 \\ge 0$, that is $x \\ge 7$. The least value is $7$.\n\nCheck: at $x = 7$, $\\sqrt{0} = 0$; at $x = 6$ the radicand is $-1$.\n\nIn this lesson we find the values that keep a square root real.",
+      "$\\sqrt{x - 7}$ 在 $x - 7 \\ge 0$ 即 $x \\ge 7$ 时为实数。最小值是 $7$。\n\n检验：$x = 7$ 时 $\\sqrt{0} = 0$；$x = 6$ 时根号内为 $-1$。\n\n本课我们找出使平方根为实数的取值。",
+    ),
+    watch: t(
+      "The radicand may be $0$, since $\\sqrt{0} = 0$; the boundary value itself is allowed.",
+      "根号内可以为 $0$，因为 $\\sqrt{0} = 0$；边界值本身是允许的。",
+    ),
+    hardWatch: t(
+      "When $x$ has a negative coefficient the bound is an upper one: $12 - 3x \\ge 0$ gives $x \\le 4$, so $4$ is the greatest value.",
+      "$x$ 的系数为负时得到的是上界：$12 - 3x \\ge 0$ 得 $x \\le 4$，所以 $4$ 是最大值。",
+    ),
     tip: t(
       "A square root is real only when the quantity under it is at least $0$. Write that inequality and solve. For $\\sqrt{x - 6}$: $x \\ge 6$, so the least value is $6$. Writing $x > 6$ wrongly excludes the endpoint, since the square root of $0$ is a real number.",
       "平方根只有在根号下的量至少为 $0$ 时才是实数。写出这个不等式并求解。对 $\\sqrt{x - 6}$：$x \\ge 6$，所以最小值是 $6$。写成 $x > 6$ 就错误地排除了端点，因为 $0$ 的平方根是实数。",
@@ -145,6 +313,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-characteristics-of-absolute-values": {
+    intro: t(
+      "$|3 - 10| + 2$: inside the bars $3 - 10 = -7$, and $|-7| = 7$, so the value is $7 + 2 = 9$.\n\nCheck: $3$ and $10$ are $7$ apart on the number line.\n\nIn this lesson we evaluate absolute values and find the least value of an absolute-value expression.",
+      "$|3 - 10| + 2$：绝对值内 $3 - 10 = -7$，$|-7| = 7$，所以值为 $7 + 2 = 9$。\n\n检验：$3$ 与 $10$ 在数轴上相距 $7$。\n\n本课我们求绝对值，并求含绝对值式子的最小值。",
+    ),
+    watch: t(
+      "Work inside the bars first, then take the distance from $0$; the absolute value is never negative.",
+      "先算绝对值内部，再取到 $0$ 的距离；绝对值从不为负。",
+    ),
+    hardWatch: t(
+      "$|x - 5| + 4$ is least when the bars are $0$, at $x = 5$; the least value is $4$, and $5$ is only where it happens.",
+      "$|x - 5| + 4$ 在绝对值为 $0$ 即 $x = 5$ 时最小；最小值是 $4$，$5$ 只是取得最小值的位置。",
+    ),
     tip: t(
       "Compute inside the bars first, take the absolute value, and then do the operations outside. For $|3 - 8| + 4$: inside is $-5$, its absolute value is $5$, and the total is $9$. Changing only the signs of the numbers before subtracting, such as $|3| - |8|$, is not allowed.",
       "先算绝对值符号内的部分，取绝对值，再做外面的运算。对 $|3 - 8| + 4$：里面是 $-5$，绝对值为 $5$，总和为 $9$。先分别改符号再相减，如 $|3| - |8|$，是不允许的。",
@@ -155,6 +335,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-absolute-value-solution-sets": {
+    intro: t(
+      "$|x - 2| = 5$ means $x - 2 = 5$ or $x - 2 = -5$, so $x = 7$ or $x = -3$.\n\nCheck: $|7 - 2| = 5$ and $|-3 - 2| = 5$.\n\nIn this lesson we solve absolute-value equations and count their solutions.",
+      "$|x - 2| = 5$ 即 $x - 2 = 5$ 或 $x - 2 = -5$，所以 $x = 7$ 或 $x = -3$。\n\n检验：$|7 - 2| = 5$，$|-3 - 2| = 5$。\n\n本课我们解绝对值方程，并数出解的个数。",
+    ),
+    watch: t(
+      "There are two cases, and the solutions sit the same distance on each side of the point that makes the inside zero, here $2$.",
+      "有两种情况，解位于使内部为零的点（这里是 $2$）两侧相同距离处。",
+    ),
+    hardWatch: t(
+      "Isolate the bars before counting: $3|x + 1| + 4 = 1$ gives $|x + 1| = -1$, which has no solution; $= 0$ has one and a positive number two.",
+      "数解之前先分离绝对值：$3|x + 1| + 4 = 1$ 得 $|x + 1| = -1$，无解；等于 $0$ 有一个解，等于正数有两个解。",
+    ),
     tip: t(
       "Think of $|x - a| = d$ as the points at distance $d$ from $a$, which gives $a + d$ and $a - d$. For $|x + 5| = 3$, the centre is $-5$, so the solutions are $-8$ and $-2$. Remember that a plus sign inside means the centre is negative.",
       "把 $|x - a| = d$ 看作到 $a$ 的距离为 $d$ 的点，得到 $a + d$ 和 $a - d$。对 $|x + 5| = 3$，中心是 $-5$，所以解是 $-8$ 和 $-2$。记住括号内的加号意味着中心是负数。",
@@ -165,6 +357,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-absolute-value-inequalities": {
+    intro: t(
+      "$|x - 4| < 3$ means $x$ is within $3$ of $4$: $-3 < x - 4 < 3$, so $1 < x < 7$.\n\nCheck: $x = 4$ gives $0 < 3$, and $x = 7$ gives $3$, which is not less than $3$.\n\nIn this lesson we solve absolute-value inequalities as distances.",
+      "$|x - 4| < 3$ 表示 $x$ 与 $4$ 的距离小于 $3$：$-3 < x - 4 < 3$，所以 $1 < x < 7$。\n\n检验：$x = 4$ 时 $0 < 3$；$x = 7$ 时为 $3$，不小于 $3$。\n\n本课我们把绝对值不等式看作距离来解。",
+    ),
+    watch: t(
+      '"Less than" gives one interval between the two bounds, centered where the inside is $0$; a strict sign leaves out the ends.',
+      '"小于"得到两个界之间的一个区间，以使内部为零的点为中心；严格不等号不包括端点。',
+    ),
+    hardWatch: t(
+      '"At least" gives two rays: $|x - 4| \\ge 3$ means $x \\le 1$ or $x \\ge 7$, with the ends included.',
+      '"至少"得到两条射线：$|x - 4| \\ge 3$ 即 $x \\le 1$ 或 $x \\ge 7$，包括端点。',
+    ),
     tip: t(
       'The inequality $|x - a| < d$ describes points closer than $d$ to $a$, so it is one interval: $a - d < x < a + d$. For $|x - 5| < 3$: $2 < x < 8$. Writing this with "or" gives a different set, one that is outside the interval instead of inside it.',
       "不等式 $|x - a| < d$ 描述的是到 $a$ 的距离小于 $d$ 的点，所以是一个区间：$a - d < x < a + d$。对 $|x - 5| < 3$：$2 < x < 8$。用“或”来写，得到的是另一个集合，在区间之外而不是之内。",
@@ -175,6 +379,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-writing-structural-linear-models": {
+    intro: t(
+      "A stack starts $20$ centimeters high and each book adds $3$ centimeters, so after $b$ books it is $20 + 3b$.\n\nCheck: $b = 0$ gives $20$, and $b = 1$ gives $23$.\n\nIn this lesson we write linear expressions from a fixed amount and a rate.",
+      "一摞书起始高 $20$ 厘米，每本书增加 $3$ 厘米，所以加 $b$ 本后高 $20 + 3b$。\n\n检验：$b = 0$ 时为 $20$，$b = 1$ 时为 $23$。\n\n本课我们由固定量和变化率写出一次式。",
+    ),
+    watch: t(
+      "The starting amount is added once; only the amount per item is multiplied by the number of items.",
+      "起始量只加一次；只有每件的量才乘以件数。",
+    ),
+    hardWatch: t(
+      "Build from the parts: a width $w$ and a length $2w + 3$ give a perimeter of $2(w + 2w + 3) = 6w + 6$, with the constant doubled too.",
+      "由各部分组合：宽 $w$、长 $2w + 3$，周长为 $2(w + 2w + 3) = 6w + 6$，常数也要乘 $2$。",
+    ),
     tip: t(
       "A linear model has a fixed starting amount plus a rate times the variable. Decide which number happens once and which repeats. A tank holding $50$ liters that gains $4$ liters per minute has $50 + 4m$ after $m$ minutes. Attaching the variable to the starting value reverses the roles.",
       "线性模型是固定的初始量加上变化率乘变量。判断哪个数只出现一次，哪个数不断重复。装有 $50$ 升、每分钟增加 $4$ 升的水箱，$m$ 分钟后有 $50 + 4m$ 升。把变量放到初始值上就颠倒了角色。",
@@ -185,6 +401,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-writing-quantity-and-spending-models": {
+    intro: t(
+      "Pens cost $\\$2$ and notebooks $\\$5$. Spending $\\$40$ on $x$ pens and $y$ notebooks is $2x + 5y = 40$.\n\nCheck: $5$ pens and $6$ notebooks cost $10 + 30 = 40$, and $2(5) + 5(6) = 40$.\n\nIn this lesson we write equations and expressions for the cost of several items.",
+      "钢笔 $\\$2$ 一支，笔记本 $\\$5$ 一本。用 $\\$40$ 买 $x$ 支钢笔和 $y$ 本笔记本，即 $2x + 5y = 40$。\n\n检验：$5$ 支钢笔和 $6$ 本笔记本花 $10 + 30 = 40$，而 $2(5) + 5(6) = 40$。\n\n本课我们为几种物品的费用列方程和式子。",
+    ),
+    watch: t("Each count is multiplied by its own price, and the costs are added.", "每个数量乘以各自的价格，再把费用相加。"),
+    hardWatch: t(
+      "Write every count in one variable: with $3$ times as many pens as notebooks, the pens are $3y$ and the cost is $2(3y) + 5y = 11y$.",
+      "把每个数量都用同一个字母表示：钢笔数是笔记本数的 $3$ 倍时，钢笔为 $3y$ 支，费用为 $2(3y) + 5y = 11y$。",
+    ),
     tip: t(
       "A total cost equation adds each item's price times its count: price of the first times its count, plus price of the second times its count, equals the total. Apples at $2$ dollars and melons at $5$ dollars with a total of $30$ dollars give $2a + 5m = 30$. Crossing counts and prices is the trap.",
       "总价方程把每种商品的单价乘数量相加：第一种的单价乘数量，加上第二种的单价乘数量，等于总价。苹果 $2$ 美元、甜瓜 $5$ 美元，总价 $30$ 美元，得到 $2a + 5m = 30$。把数量和单价弄混就是陷阱。",
@@ -195,6 +420,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-modeling-mixture-problems": {
+    intro: t(
+      "Mix $20$ liters of a $10\\%$ acid solution with $30$ liters of a $60\\%$ one. The acid is $2 + 18 = 20$ liters.\n\nCheck: $20$ lies between $10\\%$ and $60\\%$ of the $50$ liters, $5$ and $30$.\n\nIn this lesson we find the amount and the concentration of a substance in a mixture.",
+      "把 $20$ 升 $10\\%$ 的酸溶液与 $30$ 升 $60\\%$ 的酸溶液混合。酸有 $2 + 18 = 20$ 升。\n\n检验：$20$ 介于 $50$ 升的 $10\\%$ 与 $60\\%$ 之间，即 $5$ 与 $30$ 之间。\n\n本课我们求混合物中某种成分的量和浓度。",
+    ),
+    watch: t(
+      "Find the acid in each solution separately and add; the total volume is not the amount of acid.",
+      "分别求出每种溶液中的酸再相加；总体积不是酸的量。",
+    ),
+    hardWatch: t(
+      "The concentration is acid over total, $\\frac{20}{50} = 40\\%$, not the plain average $35\\%$, because more of the stronger solution was used.",
+      "浓度是酸除以总量，$\\frac{20}{50} = 40\\%$，而不是简单平均 $35\\%$，因为浓溶液用得更多。",
+    ),
     tip: t(
       "The amount of pure substance in a solution equals its volume times its percentage written as a decimal. Find it for each solution and add. For $20$ liters at $15\\%$ and $50$ liters at $40\\%$: $3 + 20 = 23$ liters of acid. Adding the percentages themselves gives no meaningful amount.",
       "溶液中纯物质的量等于体积乘百分比（写成小数）。对每种溶液分别算，再相加。$20$ 升浓度 $15\\%$ 和 $50$ 升浓度 $40\\%$：$3 + 20 = 23$ 升酸。把百分比直接相加没有意义。",
@@ -205,6 +442,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-equating-linear-models": {
+    intro: t(
+      "Plan A is $\\$50$ plus $\\$10$ a month and plan B $\\$20$ plus $\\$15$ a month. Setting $50 + 10x = 20 + 15x$ gives $30 = 5x$, so $x = 6$ months.\n\nCheck: $50 + 60 = 110$ and $20 + 90 = 110$.\n\nIn this lesson we find when two linear models are equal and what they equal then.",
+      "方案 A 为 $\\$50$ 加每月 $\\$10$，方案 B 为 $\\$20$ 加每月 $\\$15$。令 $50 + 10x = 20 + 15x$，得 $30 = 5x$，所以 $x = 6$ 个月。\n\n检验：$50 + 60 = 110$，$20 + 90 = 110$。\n\n本课我们求两个线性模型何时相等，以及那时的值。",
+    ),
+    watch: t(
+      "Divide the difference in starting fees by the difference in monthly rates; $30$ is a number of dollars, not months.",
+      "用起始费用之差除以月费之差；$30$ 是美元数，不是月数。",
+    ),
+    hardWatch: t(
+      "For the cost at that time, substitute the months into either model: $20 + 15(6) = 110$; mixing one plan's fee with the other's rate gives neither.",
+      "求那时的费用，把月数代入任一模型：$20 + 15(6) = 110$；把一个方案的固定费和另一个方案的月费混用，哪个都不对。",
+    ),
     tip: t(
       "Each option is a fee plus a monthly rate times the months. Set the two expressions equal, collect the months on one side and solve. With fees $30$ and $12$ and rates $2$ and $5$ dollars: $30 + 2m = 12 + 5m$ gives $18 = 3m$, so $m = 6$. Do this for any plan, gym or rental story.",
       "每种方案都是固定费用加月费乘月数。令两个表达式相等，把月数移到一边再求解。固定费用 $30$ 和 $12$、月费 $2$ 和 $5$ 美元：$30 + 2m = 12 + 5m$，得 $18 = 3m$，所以 $m = 6$。手机套餐、健身房或租赁的情境都这样做。",
@@ -215,6 +464,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-modeling-with-nonlinear-equations": {
+    intro: t(
+      "A rectangle's length is $3$ more than its width $w$, and its area is $40$: $w(w + 3) = 40$.\n\nCheck: $w = 5$ gives $5(8) = 40$.\n\nIn this lesson we write and solve quadratic equations for areas.",
+      "长方形的长比宽 $w$ 多 $3$，面积为 $40$：$w(w + 3) = 40$。\n\n检验：$w = 5$ 时 $5(8) = 40$。\n\n本课我们为面积列出并解二次方程。",
+    ),
+    watch: t(
+      "Area multiplies the two sides, so $w(w + 3)$, not $w + (w + 3)$ and not $w^2 + 3$.",
+      "面积是两边相乘，即 $w(w + 3)$，不是 $w + (w + 3)$，也不是 $w^2 + 3$。",
+    ),
+    hardWatch: t(
+      "Solve, keep the positive width, then answer what is asked: $w^2 + 3w - 40 = (w - 5)(w + 8) = 0$ gives $w = 5$, and the perimeter is $2(5 + 8) = 26$.",
+      "解方程，保留正的宽，再回答所问：$w^2 + 3w - 40 = (w - 5)(w + 8) = 0$ 得 $w = 5$，周长为 $2(5 + 8) = 26$。",
+    ),
     tip: t(
       "Name the unknown, express the other dimension using it, and apply the area formula. A rectangle whose width is $w$ and whose length is $2$ more than $w$, with area $35$, gives $w(w + 2) = 35$. The product of the sides, not their sum, is the area. Options with addition describe a half perimeter.",
       "给未知量命名，用它表示另一个尺寸，再套面积公式。宽为 $w$、长比 $w$ 多 $2$、面积为 $35$ 的矩形，得 $w(w + 2) = 35$。面积是两边之积，不是和。用加法的选项描述的是半周长。",
@@ -225,6 +486,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-absolute-value-expressions": {
+    intro: t(
+      "To find $|7 - 19|$, work inside the bars first: $7 - 19 = -12$, and the distance of $-12$ from $0$ is $12$.\n\nCheck: on a number line $7$ and $19$ are $12$ apart, since $7 + 12 = 19$.\n\nIn this lesson we evaluate expressions with absolute values, alone and inside longer expressions.",
+      "求 $|7 - 19|$，先算绝对值符号内：$7 - 19 = -12$，而 $-12$ 到 $0$ 的距离是 $12$。\n\n检验：数轴上 $7$ 与 $19$ 相距 $12$，因为 $7 + 12 = 19$。\n\n本课我们计算含绝对值的式子，包括单独出现和嵌在较长式子中的情形。",
+    ),
+    watch: t(
+      "Subtract first and then take the distance from $0$: $|7 - 19|$ is $12$, not $-12$ and not $7 + 19 = 26$.",
+      "先相减再取到 $0$ 的距离：$|7 - 19|$ 是 $12$，不是 $-12$，也不是 $7 + 19 = 26$。",
+    ),
+    hardWatch: t(
+      "Treat each pair of bars as a group, then follow the order of operations: $3|4 - 10| - |-3| = 3(6) - 3 = 15$; the term $-|-3|$ subtracts $3$.",
+      "把每对绝对值符号看作一组，再按运算顺序：$3|4 - 10| - |-3| = 3(6) - 3 = 15$；$-|-3|$ 这一项是减去 $3$。",
+    ),
     tip: t(
       "Absolute value is distance from zero, so it is never negative. Subtract inside the bars first, then drop the negative sign if there is one. For $|5 - 12|$: the inside is $-7$, so the result is $7$. Adding the numbers, or keeping the negative result, gives the options to avoid.",
       "绝对值是到零的距离，所以绝不会是负数。先算绝对值符号内的减法，如果有负号就去掉。例如 $|5 - 12|$：里面是 $-7$，结果是 $7$。把数相加，或者保留负的结果，都是要避开的选项。",
@@ -235,6 +508,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-numeric-expressions": {
+    intro: t(
+      "In $5 + 4 \\times 3$, multiply first: $4 \\times 3 = 12$, then $5 + 12 = 17$.\n\nCheck: $17 - 5 = 12$, which is $4 \\times 3$.\n\nIn this lesson we evaluate numeric expressions in the order of operations: parentheses, powers, multiplication and division, then addition and subtraction.",
+      "在 $5 + 4 \\times 3$ 中先算乘法：$4 \\times 3 = 12$，再 $5 + 12 = 17$。\n\n检验：$17 - 5 = 12$，正是 $4 \\times 3$。\n\n本课我们按运算顺序计算数值表达式：先括号，再乘方，再乘除，最后加减。",
+    ),
+    watch: t(
+      "Do not work left to right blindly: $5 + 4 \\times 3$ is $17$, not $(5 + 4) \\times 3 = 27$.",
+      "不要一味从左往右算：$5 + 4 \\times 3$ 是 $17$，不是 $(5 + 4) \\times 3 = 27$。",
+    ),
+    hardWatch: t(
+      "Square the whole result of the parentheses, sign included: $10 - 2(3 - 7)^2 = 10 - 2(16) = -22$; $(-4)^2$ is $16$, and the product is subtracted.",
+      "括号的结果连同符号一起平方：$10 - 2(3 - 7)^2 = 10 - 2(16) = -22$；$(-4)^2$ 是 $16$，乘积要被减去。",
+    ),
     tip: t(
       "Multiplication comes before addition, whatever order they are written in. For $5 + 3 \\times 4$: first $3 \\times 4 = 12$, then $5 + 12 = 17$. Working from left to right gives $32$, the wrong value exam options often include. Only parentheses may change this precedence.",
       "乘法优先于加法，不管书写顺序如何。对 $5 + 3 \\times 4$：先算 $3 \\times 4 = 12$，再算 $5 + 12 = 17$。从左到右算得 $32$，这是选项中常见的错误值。只有括号才能改变这个优先级。",
@@ -245,6 +530,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-factorials-and-quotients": {
+    intro: t(
+      "$5!$ means $5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$, so $5! + 3 = 123$.\n\nCheck: $5! = 5 \\times 4!$, and $5 \\times 24 = 120$.\n\nIn this lesson we evaluate factorials and simplify quotients of factorials by canceling.",
+      "$5!$ 表示 $5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$，所以 $5! + 3 = 123$。\n\n检验：$5! = 5 \\times 4!$，而 $5 \\times 24 = 120$。\n\n本课我们计算阶乘，并通过约分化简阶乘的商。",
+    ),
+    watch: t(
+      "A factorial multiplies all the way down to $1$: $5!$ is $120$, not $5$ and not $5 \\times 4 = 20$.",
+      "阶乘要一直乘到 $1$：$5!$ 是 $120$，不是 $5$，也不是 $5 \\times 4 = 20$。",
+    ),
+    hardWatch: t(
+      "Write the larger factorial down to the smaller one and cancel: $\\frac{9!}{7!} = \\frac{9 \\times 8 \\times 7!}{7!} = 72$; the factor $7$ belongs to $7!$ and cancels.",
+      "把较大的阶乘写到较小的阶乘为止再约分：$\\frac{9!}{7!} = \\frac{9 \\times 8 \\times 7!}{7!} = 72$；因数 $7$ 属于 $7!$，会被约去。",
+    ),
     tip: t(
       "The factorial $n!$ multiplies every whole number from $n$ down to $1$. So $3! = 3 \\cdot 2 \\cdot 1 = 6$ and $5! = 120$. Find the factorial first, then do the addition, because the symbol binds tighter than the plus. Multiplying the base by $2$ is a mistaken shortcut.",
       "阶乘 $n!$ 把从 $n$ 到 $1$ 的所有整数相乘。所以 $3! = 3 \\cdot 2 \\cdot 1 = 6$，$5! = 120$。先算阶乘，再做加法，因为这个符号比加号优先。把底数乘 $2$ 是错误的捷径。",
@@ -255,6 +552,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-signed-number-changes": {
+    intro: t(
+      "The temperature went from $-6^\\circ$ to $11^\\circ$. The rise is the later reading minus the earlier one: $11 - (-6) = 17$ degrees.\n\nCheck: $6$ degrees up to $0^\\circ$ and $11$ more to $11^\\circ$ make $17$.\n\nIn this lesson we find changes between signed numbers and compare the sizes of two changes.",
+      "气温从 $-6^\\circ$ 变到 $11^\\circ$。上升量是后来的读数减去先前的读数：$11 - (-6) = 17$ 度。\n\n检验：升 $6$ 度到 $0^\\circ$，再升 $11$ 度到 $11^\\circ$，共 $17$ 度。\n\n本课我们求有符号数之间的变化，并比较两次变化的大小。",
+    ),
+    watch: t(
+      "Subtracting a negative adds: $11 - (-6) = 17$, not $11 + (-6) = 5$.",
+      "减去负数等于加上它的相反数：$11 - (-6) = 17$，不是 $11 + (-6) = 5$。",
+    ),
+    hardWatch: t(
+      "Find each change first and then compare: from $-4$ to $9$ is $13$ and from $-10$ to $5$ is $15$, so they differ by $2$; comparing only the end readings $9$ and $5$ is wrong.",
+      "先分别求出每次变化再比较：从 $-4$ 到 $9$ 是 $13$，从 $-10$ 到 $5$ 是 $15$，相差 $2$；只比较终点读数 $9$ 和 $5$ 是错的。",
+    ),
     tip: t(
       "A change is the final value minus the initial value. When the start is negative, subtracting it adds its size. From $-6^\\circ$ to $9^\\circ$: $9 - (-6) = 15$ degrees. Giving $3$ is the classic error of combining the numbers without respecting the sign. A number line confirms the distance.",
       "变化量等于终值减初值。起点为负时，减去它等于加上它的大小。从 $-6^\\circ$ 到 $9^\\circ$：$9 - (-6) = 15$ 度。答 $3$ 是不顾符号合并数字的典型错误。数轴可以验证这个距离。",
@@ -265,6 +574,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-integer-amounts-in-context": {
+    intro: t(
+      "An account has $\\$300$, and the owner makes $4$ withdrawals of $\\$25$. The withdrawals total $4 \\times 25 = 100$, so $300 - 100 = 200$ dollars remain.\n\nCheck: $200 + 100 = 300$.\n\nIn this lesson we turn money stories into whole-number operations and carry them out in order.",
+      "账户有 $300$ 美元，户主取款 $4$ 次，每次 $25$ 美元。取款共 $4 \\times 25 = 100$，所以剩 $300 - 100 = 200$ 美元。\n\n检验：$200 + 100 = 300$。\n\n本课我们把与钱有关的情境转化为整数运算，并按顺序计算。",
+    ),
+    watch: t(
+      "Repeated amounts multiply before they are subtracted: $4$ withdrawals of $\\$25$ take away $100$, not $25$ and not $4 + 25$.",
+      "重复的金额要先相乘再减：$4$ 次每次 $25$ 美元共取走 $100$，不是 $25$，也不是 $4 + 25$。",
+    ),
+    hardWatch: t(
+      "Count every charge on every transaction: $4$ withdrawals of $\\$25$ with a $\\$2$ fee each cost $4 \\times 27 = 108$, and a later deposit is added back.",
+      "每次交易的每项费用都要算上：$4$ 次取款每次 $25$ 美元、手续费 $2$ 美元，共花 $4 \\times 27 = 108$，之后的存款要加回去。",
+    ),
     tip: t(
       "Multiply the number of equal transactions by the amount, then subtract the product from the balance. Starting with $200$ dollars and taking out $3$ payments of $15$ dollars leaves $200 - 45 = 155$ dollars. Subtracting only one payment, or adding, gives the options to avoid.",
       "把相同交易的次数乘金额，再从余额中减去这个积。从 $200$ 美元开始，取出 $3$ 笔各 $15$ 美元的款，剩下 $200 - 45 = 155$ 美元。只减一笔，或者做加法，都是要避开的选项。",
@@ -275,6 +596,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-place-value-and-properties": {
+    intro: t(
+      "In $6{,}283$ the digits stand for $6$ thousands, $2$ hundreds, $8$ tens and $3$ ones, so the hundreds digit plus the ones digit is $2 + 3 = 5$.\n\nCheck: $6(1000) + 2(100) + 8(10) + 3 = 6{,}283$.\n\nIn this lesson we read place values and name the properties of operations, such as the distributive property.",
+      "在 $6{,}283$ 中各数字表示 $6$ 个千、$2$ 个百、$8$ 个十、$3$ 个一，所以百位加个位是 $2 + 3 = 5$。\n\n检验：$6(1000) + 2(100) + 8(10) + 3 = 6{,}283$。\n\n本课我们读出数位的值，并说出运算性质的名称，例如分配律。",
+    ),
+    watch: t(
+      "Count places from the right: ones, tens, hundreds, thousands; in $6{,}283$ the hundreds digit is $2$, not $6$ or $8$.",
+      "从右往左数数位：个、十、百、千；在 $6{,}283$ 中百位数字是 $2$，不是 $6$ 或 $8$。",
+    ),
+    hardWatch: t(
+      "Name a property by what changes: $5(2 + 7) = 5(2) + 5(7)$ multiplies across a sum, which is distributive; swapping order is commutative and regrouping is associative.",
+      "按变化的方式说出性质：$5(2 + 7) = 5(2) + 5(7)$ 是把乘法分配到和上，即分配律；交换顺序是交换律，改变分组是结合律。",
+    ),
     tip: t(
       "Name the places from the right: ones, tens, hundreds, thousands. In $4{,}527$, the ones digit is $7$, the tens digit is $2$ and the hundreds digit is $5$. Identify each requested digit, then combine them as asked. A place holding $0$ still counts, and the comma separates only the thousands.",
       "从右往左给数位命名：个位、十位、百位、千位。在 $4{,}527$ 中，个位是 $7$，十位是 $2$，百位是 $5$。找出所求的每个数字，再按要求组合。数字 $0$ 所在的数位同样算数，逗号只是隔开千位。",
@@ -285,6 +618,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-adding-fractions": {
+    intro: t(
+      "To add $\\frac{2}{3} + \\frac{1}{4}$, use the common denominator $12$: $\\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12}$.\n\nCheck: $\\frac{11}{12} - \\frac{1}{4} = \\frac{11}{12} - \\frac{3}{12} = \\frac{8}{12} = \\frac{2}{3}$.\n\nIn this lesson we add fractions and mixed numbers with unlike denominators.",
+      "求 $\\frac{2}{3} + \\frac{1}{4}$，用公分母 $12$：$\\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12}$。\n\n检验：$\\frac{11}{12} - \\frac{1}{4} = \\frac{11}{12} - \\frac{3}{12} = \\frac{8}{12} = \\frac{2}{3}$。\n\n本课我们计算异分母分数和带分数的加法。",
+    ),
+    watch: t(
+      "Never add the denominators: $\\frac{2}{3} + \\frac{1}{4}$ is $\\frac{11}{12}$, not $\\frac{3}{7}$.",
+      "分母不能相加：$\\frac{2}{3} + \\frac{1}{4}$ 是 $\\frac{11}{12}$，不是 $\\frac{3}{7}$。",
+    ),
+    hardWatch: t(
+      "Keep the whole part and add the fractional parts: $2\\frac{1}{2} + \\frac{2}{3} = 2 + \\frac{7}{6} = 3\\frac{1}{6}$; dropping the $2$ loses two wholes.",
+      "保留整数部分，分数部分相加：$2\\frac{1}{2} + \\frac{2}{3} = 2 + \\frac{7}{6} = 3\\frac{1}{6}$；丢掉 $2$ 就少了两个整数。",
+    ),
     tip: t(
       "To add fractions, get a common denominator, add the numerators, keep that denominator and simplify. For $\\frac{1}{3} + \\frac{5}{6}$: rewrite as $\\frac{2}{6} + \\frac{5}{6} = \\frac{7}{6}$. Adding the denominators as well gives a value that is too small, which is a tempting wrong choice.",
       "分数相加要通分，把分子相加，分母不变，再约分。对 $\\frac{1}{3} + \\frac{5}{6}$：改写为 $\\frac{2}{6} + \\frac{5}{6} = \\frac{7}{6}$。把分母也相加，结果就太小了，这是诱人的错误选项。",
@@ -295,6 +640,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-subtracting-fractions": {
+    intro: t(
+      "To find $\\frac{5}{6} - \\frac{1}{4}$, use the common denominator $24$: $\\frac{20}{24} - \\frac{6}{24} = \\frac{14}{24} = \\frac{7}{12}$.\n\nCheck: $\\frac{7}{12} + \\frac{1}{4} = \\frac{7}{12} + \\frac{3}{12} = \\frac{10}{12} = \\frac{5}{6}$.\n\nIn this lesson we subtract fractions and mixed numbers, as in lengths cut from a whole.",
+      "求 $\\frac{5}{6} - \\frac{1}{4}$，用公分母 $24$：$\\frac{20}{24} - \\frac{6}{24} = \\frac{14}{24} = \\frac{7}{12}$。\n\n检验：$\\frac{7}{12} + \\frac{1}{4} = \\frac{7}{12} + \\frac{3}{12} = \\frac{10}{12} = \\frac{5}{6}$。\n\n本课我们计算分数和带分数的减法，例如从整体中剪去一段长度。",
+    ),
+    watch: t(
+      "Scale each numerator to the common denominator before subtracting: $\\frac{5}{6} - \\frac{1}{4}$ is not $\\frac{4}{24}$; the numerators become $20$ and $6$.",
+      "相减前要把每个分子按公分母扩大：$\\frac{5}{6} - \\frac{1}{4}$ 不是 $\\frac{4}{24}$；分子应变为 $20$ 和 $6$。",
+    ),
+    hardWatch: t(
+      "Rewrite a mixed number as an improper fraction first: $3\\frac{1}{4} - \\frac{5}{8} = \\frac{26}{8} - \\frac{5}{8} = \\frac{21}{8}$.",
+      "先把带分数化成假分数：$3\\frac{1}{4} - \\frac{5}{8} = \\frac{26}{8} - \\frac{5}{8} = \\frac{21}{8}$。",
+    ),
     tip: t(
       "Subtracting uses a common denominator too: rewrite both fractions, subtract the numerators and simplify. For $\\frac{5}{3} - \\frac{1}{6}$: $\\frac{10}{6} - \\frac{1}{6} = \\frac{9}{6} = \\frac{3}{2}$. Subtracting tops and bottoms straight across is the error, and it can even give a zero denominator.",
       "减法同样要通分：改写两个分数，分子相减，再约分。对 $\\frac{5}{3} - \\frac{1}{6}$：$\\frac{10}{6} - \\frac{1}{6} = \\frac{9}{6} = \\frac{3}{2}$。分子分母分别直接相减是错的，甚至可能得到零分母。",
@@ -305,6 +662,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-multiplying-fractions": {
+    intro: t(
+      "To multiply $\\frac{3}{4} \\times \\frac{2}{5}$, multiply straight across: $\\frac{6}{20} = \\frac{3}{10}$.\n\nCheck: $\\frac{3}{10} \\div \\frac{2}{5} = \\frac{3}{10} \\times \\frac{5}{2} = \\frac{15}{20} = \\frac{3}{4}$.\n\nIn this lesson we multiply fractions, including products with whole numbers that cancel.",
+      "求 $\\frac{3}{4} \\times \\frac{2}{5}$，分子乘分子、分母乘分母：$\\frac{6}{20} = \\frac{3}{10}$。\n\n检验：$\\frac{3}{10} \\div \\frac{2}{5} = \\frac{3}{10} \\times \\frac{5}{2} = \\frac{15}{20} = \\frac{3}{4}$。\n\n本课我们计算分数乘法，包括与整数相乘时的约分。",
+    ),
+    watch: t(
+      "Multiplying needs no common denominator: $\\frac{3}{4} \\times \\frac{2}{5} = \\frac{6}{20}$, and flipping the second fraction would divide instead.",
+      "分数相乘不需要通分：$\\frac{3}{4} \\times \\frac{2}{5} = \\frac{6}{20}$；把第二个分数颠倒就成了除法。",
+    ),
+    hardWatch: t(
+      "Cancel a whole number against a denominator first: $\\frac{2}{3} \\times \\frac{5}{7} \\times 12 = 2 \\times 4 \\times \\frac{5}{7} = \\frac{40}{7}$, because $12 \\div 3 = 4$.",
+      "先用整数约去分母：$\\frac{2}{3} \\times \\frac{5}{7} \\times 12 = 2 \\times 4 \\times \\frac{5}{7} = \\frac{40}{7}$，因为 $12 \\div 3 = 4$。",
+    ),
     tip: t(
       "To multiply fractions, multiply the numerators together and the denominators together; no common denominator is needed. So $\\frac{2}{3} \\times \\frac{5}{7} = \\frac{10}{21}$. Finding a common denominator and keeping it is a habit from addition that gives a wrong result here.",
       "分数相乘，分子乘分子，分母乘分母，不需要通分。所以 $\\frac{2}{3} \\times \\frac{5}{7} = \\frac{10}{21}$。通分后保留公分母是加法的习惯，用在这里会出错。",
@@ -315,6 +684,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-dividing-with-fractions": {
+    intro: t(
+      "To divide $\\frac{2}{3} \\div \\frac{4}{5}$, multiply by the reciprocal of the divisor: $\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$.\n\nCheck: $\\frac{5}{6} \\times \\frac{4}{5} = \\frac{20}{30} = \\frac{2}{3}$.\n\nIn this lesson we divide by fractions, including how many pieces of a given length fit in a whole.",
+      "求 $\\frac{2}{3} \\div \\frac{4}{5}$，乘除数的倒数：$\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$。\n\n检验：$\\frac{5}{6} \\times \\frac{4}{5} = \\frac{20}{30} = \\frac{2}{3}$。\n\n本课我们计算除以分数，包括一个整体能分成多少段给定长度。",
+    ),
+    watch: t(
+      "Flip only the divisor, the second fraction: flipping $\\frac{2}{3}$ instead gives $\\frac{6}{5}$, the reciprocal of the answer.",
+      "只颠倒除数，即第二个分数：若颠倒 $\\frac{2}{3}$，得到的是 $\\frac{6}{5}$，即答案的倒数。",
+    ),
+    hardWatch: t(
+      "Dividing by a piece length counts the pieces: $6 \\div \\frac{3}{4} = 6 \\times \\frac{4}{3} = 8$ pieces; multiplying $6 \\times \\frac{3}{4}$ gives a length, not a count.",
+      "除以每段长度就是数段数：$6 \\div \\frac{3}{4} = 6 \\times \\frac{4}{3} = 8$ 段；$6 \\times \\frac{3}{4}$ 得到的是长度，不是段数。",
+    ),
     tip: t(
       "Dividing by a fraction is multiplying by its reciprocal: keep the first fraction, flip the second one, and multiply. For $\\frac{2}{5} \\div \\frac{3}{10}$: $\\frac{2}{5} \\cdot \\frac{10}{3} = \\frac{4}{3}$. Flipping the first fraction instead gives the reciprocal of the answer, a likely wrong option.",
       "除以一个分数等于乘它的倒数：第一个分数不变，把第二个颠倒，再相乘。对 $\\frac{2}{5} \\div \\frac{3}{10}$：$\\frac{2}{5} \\cdot \\frac{10}{3} = \\frac{4}{3}$。颠倒第一个分数得到的是答案的倒数，很可能是错误选项。",
@@ -325,6 +706,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-midpoint-between-fractions": {
+    intro: t(
+      "The number halfway between $\\frac{1}{5}$ and $\\frac{4}{5}$ is their sum divided by $2$: $\\frac{5}{5} \\div 2 = \\frac{1}{2}$.\n\nCheck: $\\frac{1}{2} - \\frac{1}{5} = \\frac{3}{10}$ and $\\frac{4}{5} - \\frac{1}{2} = \\frac{3}{10}$.\n\nIn this lesson we find the number halfway between two fractions.",
+      "$\\frac{1}{5}$ 与 $\\frac{4}{5}$ 正中间的数是两者之和除以 $2$：$\\frac{5}{5} \\div 2 = \\frac{1}{2}$。\n\n检验：$\\frac{1}{2} - \\frac{1}{5} = \\frac{3}{10}$，$\\frac{4}{5} - \\frac{1}{2} = \\frac{3}{10}$。\n\n本课我们求两个分数正中间的数。",
+    ),
+    watch: t(
+      "The midpoint is the sum divided by $2$: halfway between $\\frac{1}{5}$ and $\\frac{3}{5}$ is $\\frac{2}{5}$, not the sum $\\frac{4}{5}$ and not half the gap, $\\frac{1}{5}$.",
+      "中点是两数之和除以 $2$：$\\frac{1}{5}$ 与 $\\frac{3}{5}$ 的中点是 $\\frac{2}{5}$，不是和 $\\frac{4}{5}$，也不是距离的一半 $\\frac{1}{5}$。",
+    ),
+    hardWatch: t(
+      "With unlike denominators, add over a common denominator and then halve: halfway between $\\frac{1}{3}$ and $\\frac{1}{2}$ is $\\frac{5}{6} \\div 2 = \\frac{5}{12}$, not $\\frac{2}{5}$.",
+      "分母不同时先通分相加再除以 $2$：$\\frac{1}{3}$ 与 $\\frac{1}{2}$ 的中点是 $\\frac{5}{6} \\div 2 = \\frac{5}{12}$，不是 $\\frac{2}{5}$。",
+    ),
     tip: t(
       "The number halfway between two values is their average. With equal denominators, average the numerators and keep the denominator. Halfway between $\\frac{5}{7}$ and $\\frac{9}{7}$ is $\\frac{7}{7} = 1$. Simply adding the two fractions overshoots the midpoint, so remember to divide by $2$.",
       "两个值的正中间是它们的平均数。分母相同时，把分子取平均，分母不变。$\\frac{5}{7}$ 和 $\\frac{9}{7}$ 的正中间是 $\\frac{7}{7} = 1$。只把两个分数相加就超过了中点，记得除以 $2$。",
@@ -335,6 +728,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-locating-numbers-on-a-number-line": {
+    intro: t(
+      "A point $5$ units to the left of $2$ is at $2 - 5 = -3$, because moving left subtracts.\n\nCheck: moving $5$ units right from $-3$ returns to $2$.\n\nIn this lesson we locate points on a number line by moving left and right and by counting equal parts.",
+      "在 $2$ 左边 $5$ 个单位的点是 $2 - 5 = -3$，因为向左移就是减。\n\n检验：从 $-3$ 向右移 $5$ 个单位回到 $2$。\n\n本课我们通过左右移动和数等份在数轴上定位。",
+    ),
+    watch: t(
+      "Left means smaller: $5$ units left of $2$ is $-3$, not $7$ and not $5 - 2 = 3$.",
+      "向左就是变小：$2$ 左边 $5$ 个单位是 $-3$，不是 $7$，也不是 $5 - 2 = 3$。",
+    ),
+    hardWatch: t(
+      "Find the size of one part before counting: from $-1$ to $11$ in $4$ equal parts, each part is $\\frac{12}{4} = 3$, so $3$ parts right of $-1$ is $8$.",
+      "先求一份的大小再数份数：从 $-1$ 到 $11$ 分成 $4$ 等份，每份 $\\frac{12}{4} = 3$，所以 $-1$ 右边第 $3$ 份是 $8$。",
+    ),
     tip: t(
       "On a number line, moving left subtracts and moving right adds. Starting from a negative number and moving left makes it more negative: $4$ units left of $-1$ is $-5$. Moving right instead, to $3$, is the tempting wrong answer. A quick sketch confirms the direction.",
       "在数轴上，向左是减，向右是加。从负数出发向左走，数会更小：$-1$ 左边 $4$ 个单位是 $-5$。向右走到 $3$ 是诱人的错误答案。画个草图就能确认方向。",
@@ -345,6 +750,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-ordering-rational-numbers": {
+    intro: t(
+      "To order $-2$, $\\frac{3}{7}$, $0.8$ and $\\frac{9}{7}$, sort by sign first, then compare with $1$: $-2 < \\frac{3}{7} < 0.8 < 1 < \\frac{9}{7}$.\n\nCheck: as decimals, $\\frac{3}{7} \\approx 0.43$ and $\\frac{9}{7} \\approx 1.29$.\n\nIn this lesson we compare and order integers, fractions and decimals.",
+      "给 $-2$、$\\frac{3}{7}$、$0.8$、$\\frac{9}{7}$ 排序，先按正负分开，再与 $1$ 比较：$-2 < \\frac{3}{7} < 0.8 < 1 < \\frac{9}{7}$。\n\n检验：化成小数，$\\frac{3}{7} \\approx 0.43$，$\\frac{9}{7} \\approx 1.29$。\n\n本课我们比较整数、分数和小数的大小并排序。",
+    ),
+    watch: t(
+      "A fraction with a smaller numerator than denominator is less than $1$: $\\frac{3}{7}$ is less than both $2$ and $2.4$.",
+      "分子小于分母的分数小于 $1$：$\\frac{3}{7}$ 比 $2$ 和 $2.4$ 都小。",
+    ),
+    hardWatch: t(
+      "Among negatives, the one farther from $0$ is less: $-3 < -\\frac{2}{5}$, even though $3$ is greater than $\\frac{2}{5}$.",
+      "负数中离 $0$ 越远越小：$-3 < -\\frac{2}{5}$，尽管 $3$ 大于 $\\frac{2}{5}$。",
+    ),
     tip: t(
       "To find the greatest, compare within sign groups: positives beat zero and negatives. Convert fractions and decimals to one form so the sizes compare. Among $-5$, $\\frac{1}{4}$, $3$ and $3.2$, the greatest is $3.2$, since $3.2 > 3$. A decimal can exceed a nearby whole number.",
       "要找最大的数，先按符号分组比较：正数大于零和负数。把分数和小数化成同一形式才好比大小。在 $-5$、$\\frac{1}{4}$、$3$ 和 $3.2$ 中，最大的是 $3.2$，因为 $3.2 > 3$。小数可能比相邻的整数大。",
@@ -355,6 +772,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-estimating-square-roots": {
+    intro: t(
+      "$\\sqrt{55}$ lies between $7$ and $8$, because $7^2 = 49$ and $8^2 = 64$, and $49 < 55 < 64$.\n\nCheck: a calculator gives $\\sqrt{55} \\approx 7.42$.\n\nIn this lesson we place square roots between whole numbers and round them to the nearest whole number.",
+      "$\\sqrt{55}$ 在 $7$ 和 $8$ 之间，因为 $7^2 = 49$，$8^2 = 64$，而 $49 < 55 < 64$。\n\n检验：计算器给出 $\\sqrt{55} \\approx 7.42$。\n\n本课我们把平方根放在两个整数之间，并取到最近的整数。",
+    ),
+    watch: t(
+      "Compare with perfect squares, not with half the number: $\\sqrt{55}$ is about $7.4$, far from $\\frac{55}{2}$.",
+      "要与完全平方数比较，而不是取这个数的一半：$\\sqrt{55}$ 约为 $7.4$，与 $\\frac{55}{2}$ 相差很远。",
+    ),
+    hardWatch: t(
+      "To round, test the halfway point: $(7.5)^2 = 56.25$, so $\\sqrt{55}$ is below $7.5$ and rounds to $7$, while $\\sqrt{57}$ rounds to $8$.",
+      "取整时检验中间值：$(7.5)^2 = 56.25$，所以 $\\sqrt{55}$ 小于 $7.5$，取整为 $7$；而 $\\sqrt{57}$ 取整为 $8$。",
+    ),
     tip: t(
       "Find the perfect squares on either side of the number; their roots are the two whole numbers. For $\\sqrt{30}$: since $5^2 = 25$ and $6^2 = 36$, it lies between $5$ and $6$. Dividing the number by $2$ is not a square root, and that shortcut produces far too large a pair.",
       "找出这个数两侧的完全平方数，它们的平方根就是那两个整数。对 $\\sqrt{30}$：因为 $5^2 = 25$，$6^2 = 36$，所以它在 $5$ 和 $6$ 之间。把这个数除以 $2$ 并不是开平方，这种捷径得到的两个数太大了。",
@@ -365,6 +794,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-whole-from-a-ratio": {
+    intro: t(
+      "Cats to dogs is $3 : 5$, and there are $18$ cats. Then one part is $18 \\div 3 = 6$, and the $3 + 5 = 8$ parts make $48$ animals.\n\nCheck: $18$ cats and $5 \\times 6 = 30$ dogs total $48$, and $18 : 30 = 3 : 5$.\n\nIn this lesson we use the size of one part to find totals and differences from a ratio.",
+      "猫与狗的比是 $3 : 5$，有 $18$ 只猫。一份是 $18 \\div 3 = 6$，$3 + 5 = 8$ 份共 $48$ 只。\n\n检验：$18$ 只猫加 $5 \\times 6 = 30$ 只狗共 $48$ 只，且 $18 : 30 = 3 : 5$。\n\n本课我们用一份的大小，由比求出总数和差。",
+    ),
+    watch: t(
+      "The numbers in a ratio count parts, not animals: with $18$ cats in a $3 : 5$ ratio there are $30$ dogs, not $5$.",
+      "比中的数是份数，不是只数：猫狗比 $3 : 5$、猫 $18$ 只时，狗是 $30$ 只，不是 $5$ 只。",
+    ),
+    hardWatch: t(
+      "With three terms, add all the parts to find one part: in $4 : 3 : 1$ with $80$ beads, one part is $\\frac{80}{8} = 10$, so the first exceeds the last by $3 \\times 10 = 30$.",
+      "有三项时把所有份数相加求一份：比为 $4 : 3 : 1$、共 $80$ 颗，一份是 $\\frac{80}{8} = 10$，所以第一种比最后一种多 $3 \\times 10 = 30$ 颗。",
+    ),
     tip: t(
       "Treat a ratio as equal parts. Divide the known group's count by its parts to get one part, then multiply by the total parts. With boys to girls at $3 : 5$ and $12$ boys, one part is $4$, and $8$ parts make $32$. Reporting only the second group misses the phrase in all.",
       "把比看作若干等份。用已知组的数量除以它的份数，得到一份，再乘总份数。男女生之比为 $3 : 5$、男生 $12$ 人时，一份是 $4$，$8$ 份共 $32$ 人。只报第二组的人数就漏了“一共”这个要求。",
@@ -375,6 +816,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-ratios": {
+    intro: t(
+      "Is $3$ cups of juice for $8$ of water the same mix as $9$ for $24$? Dividing both terms of $9 : 24$ by $3$ gives $3 : 8$, so yes.\n\nCheck: the cross products match, $3 \\times 24 = 72 = 9 \\times 8$.\n\nIn this lesson we decide whether two ratios are equal and which of two ratios is greater.",
+      "$8$ 杯水配 $3$ 杯果汁与 $24$ 杯水配 $9$ 杯果汁是同样的混合吗？把 $9 : 24$ 两项都除以 $3$ 得 $3 : 8$，所以是。\n\n检验：交叉乘积相等，$3 \\times 24 = 72 = 9 \\times 8$。\n\n本课我们判断两个比是否相等，以及哪个比更大。",
+    ),
+    watch: t(
+      "Bigger amounts in the same proportion are not a stronger mix: $9 : 24$ is exactly as strong as $3 : 8$.",
+      "按相同比例用量更多并不更浓：$9 : 24$ 与 $3 : 8$ 浓度完全一样。",
+    ),
+    hardWatch: t(
+      "Compare $\\frac{a}{b}$ and $\\frac{c}{d}$ by the cross products $ad$ and $cb$: $\\frac{5}{12}$ against $\\frac{7}{17}$ gives $85$ against $84$, so $\\frac{5}{12}$ is greater, even though $7 > 5$.",
+      "用交叉乘积 $ad$ 与 $cb$ 比较 $\\frac{a}{b}$ 和 $\\frac{c}{d}$：$\\frac{5}{12}$ 对 $\\frac{7}{17}$ 得 $85$ 对 $84$，所以 $\\frac{5}{12}$ 更大，尽管 $7 > 5$。",
+    ),
     tip: t(
       "Two ratios are equal when one pair of terms comes from the other by multiplying both terms by the same number. Reduce both to lowest terms and compare. So $6 : 15$ and $2 : 5$ match, since dividing by $3$ turns one into the other. Larger amounts do not mean a stronger mix.",
       "两个比相等，是指一组数由另一组数同乘一个数得到。把两个比都化成最简再比较。所以 $6 : 15$ 和 $2 : 5$ 相等，因为同除以 $3$ 就能互相转化。量更大并不代表混合物更浓。",
@@ -385,6 +838,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-fuel-mileage-problems": {
+    intro: t(
+      "A car goes $30$ miles per gallon. A $240$-mile trip uses $240 \\div 30 = 8$ gallons.\n\nCheck: $8 \\times 30 = 240$.\n\nIn this lesson we find fuel used and fuel cost from miles per gallon.",
+      "一辆车每加仑行驶 $30$ 英里。$240$ 英里的行程用 $240 \\div 30 = 8$ 加仑。\n\n检验：$8 \\times 30 = 240$。\n\n本课我们由每加仑里程求用油量和油费。",
+    ),
+    watch: t(
+      "Miles divided by miles per gallon gives gallons: $240 \\div 30 = 8$; multiplying $240 \\times 30$ has no meaning here.",
+      "英里数除以每加仑英里数得加仑数：$240 \\div 30 = 8$；$240 \\times 30$ 在这里没有意义。",
+    ),
+    hardWatch: t(
+      "Find the gallons before the cost: $240$ miles at $30$ miles per gallon is $8$ gallons, and at $\\$4$ a gallon that costs $32$; $30 \\times 4$ is not the cost of the trip.",
+      "先求加仑数再求费用：$240$ 英里、每加仑 $30$ 英里是 $8$ 加仑，每加仑 $4$ 美元共 $32$ 美元；$30 \\times 4$ 不是这次行程的费用。",
+    ),
     tip: t(
       "Mileage is miles per gallon, so gallons equal the distance divided by the mileage. A car getting $30$ miles per gallon uses $4$ gallons on a $120$-mile trip. Let the units guide you: multiplying miles by miles per gallon gives nonsense, and that product is the wrong option offered.",
       "油耗是每加仑行驶的英里数，所以加仑数等于路程除以油耗。每加仑 $30$ 英里的车，跑 $120$ 英里用 $4$ 加仑。让单位来引导你：英里乘每加仑英里毫无意义，这个积就是选项中的错误答案。",
@@ -395,6 +860,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-with-a-rate-of-change": {
+    intro: t(
+      "A tank holds $50$ gallons and gains $6$ gallons each hour. After $4$ hours it holds $50 + 6(4) = 74$ gallons.\n\nCheck: $(74 - 50) \\div 4 = 6$ gallons per hour.\n\nIn this lesson we use a constant rate of change, starting amount plus rate times time.",
+      "水箱有 $50$ 加仑水，每小时增加 $6$ 加仑。$4$ 小时后有 $50 + 6(4) = 74$ 加仑。\n\n检验：$(74 - 50) \\div 4 = 6$ 加仑每小时。\n\n本课我们使用恒定的变化率：起始量加速率乘时间。",
+    ),
+    watch: t(
+      "Only the rate is multiplied by the time: $50 + 6(4) = 74$, not $(50 + 6) \\times 4 = 224$.",
+      "只有速率乘时间：$50 + 6(4) = 74$，不是 $(50 + 6) \\times 4 = 224$。",
+    ),
+    hardWatch: t(
+      "Find the rate from two readings first: from $50$ to $68$ in $3$ hours is $\\frac{18}{3} = 6$ per hour, and the increase $18$ is not itself the hourly rate.",
+      "先由两个读数求速率：$3$ 小时从 $50$ 到 $68$，即每小时 $\\frac{18}{3} = 6$；增加量 $18$ 本身不是每小时的速率。",
+    ),
     tip: t(
       "A constant rate means the amount equals the start plus the rate times the time. A pool with $50$ gallons gaining $6$ gallons each hour holds $50 + 6(4) = 74$ gallons after $4$ hours. Do multiplication first; adding the start and the rate before multiplying gives an answer that is far too large.",
       "变化率恒定时，总量等于初始量加变化率乘时间。水池有 $50$ 加仑、每小时增加 $6$ 加仑，$4$ 小时后有 $50 + 6(4) = 74$ 加仑。先做乘法；先把初始量和变化率相加再乘，结果就大得多。",
@@ -405,6 +882,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-position-or-travel-time": {
+    intro: t(
+      "A train at $45$ miles per hour takes $180 \\div 45 = 4$ hours to go $180$ miles.\n\nCheck: $45 \\times 4 = 180$.\n\nIn this lesson we find travel times from distance and speed and add elapsed time on a $24$-hour clock.",
+      "火车每小时 $45$ 英里，走 $180$ 英里需要 $180 \\div 45 = 4$ 小时。\n\n检验：$45 \\times 4 = 180$。\n\n本课我们由距离和速度求行驶时间，并在 $24$ 小时制时钟上加经过的时间。",
+    ),
+    watch: t(
+      "Time is distance divided by speed: $180 \\div 45 = 4$ hours, not $180 \\times 45$.",
+      "时间等于距离除以速度：$180 \\div 45 = 4$ 小时，不是 $180 \\times 45$。",
+    ),
+    hardWatch: t(
+      "Add hours and minutes separately: leaving at $7{:}00$ for $3$ hours $45$ minutes arrives at $10{:}45$; minutes under $60$ do not add an hour.",
+      "小时和分钟分开加：$7{:}00$ 出发、行程 $3$ 小时 $45$ 分钟，$10{:}45$ 到达；不足 $60$ 的分钟不会进一小时。",
+    ),
     tip: t(
       "Distance, rate and time are linked by $d = rt$, so time equals distance over rate. A cyclist at $12$ miles per hour takes $3$ hours for $36$ miles. Multiplying distance by speed gives a large number with no meaning. Check that the rate times your answer returns the distance.",
       "距离、速度和时间的关系是 $d = rt$，所以时间等于距离除以速度。每小时 $12$ 英里的骑手走 $36$ 英里要 $3$ 小时。距离乘速度得到一个毫无意义的大数。检查速度乘答案能否回到距离。",
@@ -415,6 +904,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-an-average-speed": {
+    intro: t(
+      "A car goes $210$ miles in $3$ hours, so its average speed is $210 \\div 3 = 70$ miles per hour.\n\nCheck: $70 \\times 3 = 210$.\n\nIn this lesson we find average speed as total distance over total time, also for trips at two speeds.",
+      "汽车 $3$ 小时行驶 $210$ 英里，平均速度是 $210 \\div 3 = 70$ 英里每小时。\n\n检验：$70 \\times 3 = 210$。\n\n本课我们用总距离除以总时间求平均速度，包括两段速度不同的行程。",
+    ),
+    watch: t(
+      "Average speed is total distance over total time: $210$ miles in $3$ hours is $70$ miles per hour; $210$ itself is a distance.",
+      "平均速度是总距离除以总时间：$3$ 小时 $210$ 英里是每小时 $70$ 英里；$210$ 本身是距离。",
+    ),
+    hardWatch: t(
+      "Do not average the speeds when the times differ: $60$ mph for $3$ hours and $20$ mph for $1$ hour cover $200$ miles in $4$ hours, which is $50$ mph, not $40$.",
+      "用时不同时不能取速度的平均数：每小时 $60$ 英里行驶 $3$ 小时、每小时 $20$ 英里行驶 $1$ 小时，$4$ 小时共 $200$ 英里，即每小时 $50$ 英里，不是 $40$。",
+    ),
     tip: t(
       "Average speed is the distance divided by the time: $s = \\frac{d}{t}$. A runner covering $18$ miles in $3$ hours averages $6$ miles per hour. Mind the order, because dividing time by distance gives hours per mile, a small value that is not a speed.",
       "平均速度等于路程除以时间：$s = \\frac{d}{t}$。$3$ 小时跑 $18$ 英里，平均每小时 $6$ 英里。注意顺序，用时间除以路程得到的是每英里所需小时数，是一个很小的值，并不是速度。",
@@ -425,6 +926,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-multi-leg-speed-problems": {
+    intro: t(
+      "A driver goes $50$ mph for $2$ hours and $30$ mph for $3$ hours, covering $100 + 90 = 190$ miles.\n\nCheck: $190 - 100 = 90$, which is $30$ mph for $3$ hours.\n\nIn this lesson we find distances and times for trips made of several legs.",
+      "司机以每小时 $50$ 英里开 $2$ 小时，再以每小时 $30$ 英里开 $3$ 小时，共 $100 + 90 = 190$ 英里。\n\n检验：$190 - 100 = 90$，正是每小时 $30$ 英里行驶 $3$ 小时。\n\n本课我们求由几段组成的行程的距离和时间。",
+    ),
+    watch: t(
+      "Pair each speed with its own time: $50(2) + 30(3) = 190$, not $(50 + 30)(2 + 3) = 400$.",
+      "每个速度配它自己的时间：$50(2) + 30(3) = 190$，不是 $(50 + 30)(2 + 3) = 400$。",
+    ),
+    hardWatch: t(
+      "Subtract the known leg before dividing: of $190$ miles, the first leg is $100$, so the second leg is $90$ miles and at $30$ mph takes $3$ hours, not $190 \\div 30$.",
+      "先减去已知的一段再相除：$190$ 英里中第一段 $100$，所以第二段 $90$ 英里，每小时 $30$ 英里需 $3$ 小时，而不是 $190 \\div 30$。",
+    ),
     tip: t(
       "Each leg has its own distance, rate times time. Compute them separately and add. For $30$ miles per hour over $2$ hours, then $50$ miles per hour over $3$ hours: $60 + 150 = 210$ miles. Adding the speeds and times first and then multiplying produces a wrong total.",
       "每一段都有自己的路程，等于速度乘时间。分别计算再相加。以每小时 $30$ 英里走 $2$ 小时，再以每小时 $50$ 英里走 $3$ 小时：$60 + 150 = 210$ 英里。先把速度和时间分别相加再相乘，总数就错了。",
@@ -435,6 +948,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-combining-rates": {
+    intro: t(
+      "One machine makes $5$ parts a minute and another makes $7$. Together they make $12$ a minute, so in $10$ minutes they make $120$.\n\nCheck: $50 + 70 = 120$.\n\nIn this lesson we combine work rates, adding the rates of people or machines working together.",
+      "一台机器每分钟做 $5$ 个零件，另一台做 $7$ 个。合起来每分钟 $12$ 个，所以 $10$ 分钟做 $120$ 个。\n\n检验：$50 + 70 = 120$。\n\n本课我们合并工作效率，把一起工作的人或机器的效率相加。",
+    ),
+    watch: t(
+      "Rates working together add; they do not multiply: $5 + 7 = 12$ parts a minute, not $35$.",
+      "一起工作时效率相加，而不是相乘：每分钟 $5 + 7 = 12$ 个，不是 $35$ 个。",
+    ),
+    hardWatch: t(
+      "When given times, add the rates $\\frac{1}{\\text{time}}$, not the times: pumps taking $3$ and $6$ hours fill $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ tank an hour, so one tank takes $2$ hours.",
+      "给出时间时要把效率 $\\frac{1}{\\text{时间}}$ 相加，而不是把时间相加：分别 $3$ 小时和 $6$ 小时注满的两台泵每小时注 $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ 箱，所以一箱要 $2$ 小时。",
+    ),
     tip: t(
       "When workers run together, their rates add. Combine the rates, then multiply by the time. Printers at $6$ and $4$ pages per minute make $10$ pages per minute together, or $150$ pages in $15$ minutes. Do not average the rates, since both work the whole time.",
       "同时工作时，速率相加。先合并速率，再乘时间。每分钟 $6$ 页和 $4$ 页的打印机，合起来每分钟 $10$ 页，$15$ 分钟共 $150$ 页。不要取平均，因为两台都工作了全部时间。",
@@ -445,6 +970,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-percent-in-a-mixture": {
+    intro: t(
+      "A $50$-ounce drink has $20$ ounces of juice, so juice is $\\frac{20}{50} = \\frac{2}{5} = 40\\%$ of it.\n\nCheck: $40\\%$ of $50$ is $0.4 \\times 50 = 20$.\n\nIn this lesson we find the percent of a mixture that one ingredient makes up.",
+      "$50$ 盎司的饮料含 $20$ 盎司果汁，所以果汁占 $\\frac{20}{50} = \\frac{2}{5} = 40\\%$。\n\n检验：$50$ 的 $40\\%$ 是 $0.4 \\times 50 = 20$。\n\n本课我们求混合物中某种成分所占的百分比。",
+    ),
+    watch: t(
+      "Divide the part by the whole, not by the rest: juice $20$ out of $50$ is $40\\%$, while $\\frac{20}{30}$ compares juice with the other $30$ ounces.",
+      "部分要除以整体，而不是除以其余部分：$50$ 中果汁 $20$ 占 $40\\%$；$\\frac{20}{30}$ 是果汁与另外 $30$ 盎司之比。",
+    ),
+    hardWatch: t(
+      "Track the amount of the ingredient, not the percents: $40$ liters at $10\\%$ and $40$ liters at $30\\%$ hold $4 + 12 = 16$ liters in $80$, which is $20\\%$, not $40\\%$.",
+      "要追踪成分的量，而不是百分比：$40$ 升 $10\\%$ 和 $40$ 升 $30\\%$ 的溶液在 $80$ 升中含 $4 + 12 = 16$ 升，即 $20\\%$，不是 $40\\%$。",
+    ),
     tip: t(
       "A percent is the part divided by the whole, times $100$. Identify the whole as the entire mixture, not the other ingredient. A $50$-ounce drink with $10$ ounces of syrup is $20\\%$ syrup. Dividing $10$ by the other $40$ ounces gives the ratio to the remainder, which is a different number.",
       "百分比等于部分除以整体，再乘 $100$。整体是整个混合物，不是另一种成分。$50$ 盎司的饮料含 $10$ 盎司糖浆，糖浆占 $20\\%$。用 $10$ 除以其余的 $40$ 盎司，得到的是与其余部分的比，是另一个数。",
@@ -455,6 +992,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-converting-a-rate": {
+    intro: t(
+      "$300$ feet per minute is $300 \\div 60 = 5$ feet per second, because a minute has $60$ seconds.\n\nCheck: $5$ feet each second for $60$ seconds is $300$ feet.\n\nIn this lesson we convert rates between seconds, minutes and hours.",
+      "每分钟 $300$ 英尺就是每秒 $300 \\div 60 = 5$ 英尺，因为一分钟有 $60$ 秒。\n\n检验：每秒 $5$ 英尺，$60$ 秒是 $300$ 英尺。\n\n本课我们在秒、分、时之间换算速率。",
+    ),
+    watch: t(
+      "Per smaller unit means a smaller amount: per second is $300 \\div 60 = 5$, not $300 \\times 60$.",
+      "单位时间越短，数量越小：每秒是 $300 \\div 60 = 5$，不是 $300 \\times 60$。",
+    ),
+    hardWatch: t(
+      "Convert the time to the rate's unit: $15$ bottles a minute for $2$ hours is $15 \\times 120 = 1800$ bottles; $15 \\times 2$ treats hours as minutes.",
+      "把时间换成速率的单位：每分钟 $15$ 瓶、$2$ 小时是 $15 \\times 120 = 1800$ 瓶；$15 \\times 2$ 把小时当成了分钟。",
+    ),
     tip: t(
       "A seconds figure is smaller than the same rate per minute, since a second is shorter. So divide by $60$. A fan moving $480$ feet each minute moves $8$ feet each second. Multiplying by $60$ instead is the wrong direction, which you can spot by the unreasonably large answer.",
       "以秒计的量比以分钟计的同一速率小，因为一秒更短。所以要除以 $60$。风扇每分钟移动 $480$ 英尺，每秒移动 $8$ 英尺。乘 $60$ 则方向错了，从答案大得离谱就能看出来。",
@@ -465,6 +1014,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-a-total-from-unit-prices": {
+    intro: t(
+      "Pens cost $\\$3$ and notebooks $\\$5$. Then $4$ pens and $6$ notebooks cost $4(3) + 6(5) = 12 + 30 = 42$ dollars.\n\nCheck: $42 - 12 = 30$, which is $6$ notebooks at $\\$5$.\n\nIn this lesson we total purchases of several items, each at its own unit price.",
+      "钢笔每支 $3$ 美元，笔记本每本 $5$ 美元。$4$ 支钢笔和 $6$ 本笔记本共 $4(3) + 6(5) = 12 + 30 = 42$ 美元。\n\n检验：$42 - 12 = 30$，正是 $6$ 本每本 $5$ 美元。\n\n本课我们计算多种物品各按单价购买的总价。",
+    ),
+    watch: t(
+      "Each count goes with its own price: $4(3) + 6(5) = 42$, not $(3 + 5)(4 + 6) = 80$.",
+      "每个数量配它自己的单价：$4(3) + 6(5) = 42$，不是 $(3 + 5)(4 + 6) = 80$。",
+    ),
+    hardWatch: t(
+      "With three items, find three products and add them all: leaving out one item, such as $3$ folders at $\\$2$, misses $6$ dollars.",
+      "有三种物品时求三个积再全部相加：漏掉一种，比如 $3$ 个每个 $2$ 美元的文件夹，就少了 $6$ 美元。",
+    ),
     tip: t(
       "A total cost is the sum over items of quantity times price. Pair each count with its own price, multiply, then add. So $3$ hats at $7$ dollars and $5$ gloves at $2$ dollars cost $21 + 10 = 31$ dollars. Swapping prices and counts is the likely error.",
       "总价是各商品数量乘单价之和。每个数量配上自己的单价，相乘，再相加。所以 $3$ 顶 $7$ 美元的帽子和 $5$ 副 $2$ 美元的手套，共 $21 + 10 = 31$ 美元。把单价和数量配错是很可能的错误。",
@@ -475,6 +1036,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-total-from-repeated-amounts": {
+    intro: t(
+      "A bakery sells $12$ loaves a day, every day, for $3$ weeks. That is $3 \\times 7 = 21$ days, and $21 \\times 12 = 252$ loaves.\n\nCheck: each week brings $7 \\times 12 = 84$, and $84 \\times 3 = 252$.\n\nIn this lesson we total amounts that repeat by the day and by the week.",
+      "面包店每天卖 $12$ 条，每天营业，共 $3$ 周。那是 $3 \\times 7 = 21$ 天，$21 \\times 12 = 252$ 条。\n\n检验：每周卖 $7 \\times 12 = 84$ 条，$84 \\times 3 = 252$。\n\n本课我们计算按天、按周重复的总量。",
+    ),
+    watch: t(
+      "Convert weeks to days before using a daily amount: $3$ weeks at $12$ a day is $252$, not $3 \\times 12 = 36$.",
+      "用每天的量之前先把周换成天：$3$ 周、每天 $12$ 条是 $252$，不是 $3 \\times 12 = 36$。",
+    ),
+    hardWatch: t(
+      "Build one week's total first, then repeat it: $10$ pages on $5$ days plus $15$ on the weekend is $65$ a week, so $4$ weeks give $260$; the weekend pages come every week.",
+      "先求出一周的总量再重复：$5$ 天每天 $10$ 页、周末再读 $15$ 页，每周 $65$ 页，$4$ 周共 $260$ 页；周末的页数每周都有。",
+    ),
     tip: t(
       "Find how many days there are first, then multiply by the daily amount. A shop open $5$ days a week for $3$ weeks is open $15$ days, so at $8$ items a day it sells $120$ items. Multiplying the daily amount by the weeks alone misses the days per week.",
       "先求出天数，再乘每天的量。每周营业 $5$ 天、持续 $3$ 周的商店，共营业 $15$ 天，每天卖 $8$ 件就是 $120$ 件。只把每天的量乘周数，就漏了每周的天数。",
@@ -485,6 +1058,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-a-cost-from-a-unit-rate": {
+    intro: t(
+      "$4$ pounds of apples cost $\\$12$, so one pound costs $12 \\div 4 = 3$ dollars and $7$ pounds cost $21$ dollars.\n\nCheck: $\\frac{12}{4} = \\frac{21}{7} = 3$.\n\nIn this lesson we find a unit rate and use it, also when a flat fee is part of the bill.",
+      "$4$ 磅苹果 $12$ 美元，所以每磅 $12 \\div 4 = 3$ 美元，$7$ 磅 $21$ 美元。\n\n检验：$\\frac{12}{4} = \\frac{21}{7} = 3$。\n\n本课我们求单位率并使用它，包括账单中含固定费用的情形。",
+    ),
+    watch: t(
+      "Find the price of one unit first: $7$ pounds cost $7 \\times 3 = 21$, not $7 \\times 12$.",
+      "先求一个单位的价格：$7$ 磅是 $7 \\times 3 = 21$，不是 $7 \\times 12$。",
+    ),
+    hardWatch: t(
+      "Take out a flat fee before finding the rate: a $\\$30$ fee and $2$ hours costing $\\$110$ leave $80$ for $2$ hours, so $\\$40$ an hour; the fee is charged once on any job.",
+      "求速率前先去掉固定费：固定费 $30$ 美元、$2$ 小时共 $110$ 美元，剩 $80$ 美元对应 $2$ 小时，即每小时 $40$ 美元；任何工作固定费只收一次。",
+    ),
     tip: t(
       "Find the unit price by dividing the total cost by the number of units, then multiply by the new amount. If $5$ kilograms cost $40$ dollars, one kilogram costs $8$ dollars, and $3$ kilograms cost $24$ dollars. Comparing units directly with a ratio gives the same answer.",
       "用总价除以单位数，得到单价，再乘新的数量。若 $5$ 千克花 $40$ 美元，每千克就是 $8$ 美元，$3$ 千克花 $24$ 美元。直接用比例比较数量，结果也一样。",
@@ -495,6 +1080,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-remaining-amount": {
+    intro: t(
+      "A student has $\\$250$ and buys $3$ shirts at $\\$18$. The shirts cost $54$, so $250 - 54 = 196$ dollars are left.\n\nCheck: $196 + 54 = 250$.\n\nIn this lesson we find what remains after several purchases.",
+      "学生有 $250$ 美元，买 $3$ 件衬衫，每件 $18$ 美元。衬衫共 $54$ 美元，所以剩 $250 - 54 = 196$ 美元。\n\n检验：$196 + 54 = 250$。\n\n本课我们求几次购买之后剩下的量。",
+    ),
+    watch: t(
+      "The question asks for what is left, not what was spent: $196$, not $54$.",
+      "题目问的是剩下的，不是花掉的：答案是 $196$，不是 $54$。",
+    ),
+    hardWatch: t(
+      "Subtract every purchase: after $3$ shirts at $\\$18$ and $2$ caps at $\\$7$, $250 - 54 - 14 = 182$ dollars remain.",
+      "每次购买都要减去：买 $3$ 件每件 $18$ 美元的衬衫和 $2$ 顶每顶 $7$ 美元的帽子后，剩 $250 - 54 - 14 = 182$ 美元。",
+    ),
     tip: t(
       "Money left equals the starting amount minus the spending, and spending is the count times the price. Starting from $100$ dollars with $6$ books at $5$ dollars each, the spending is $30$ dollars and $70$ dollars remain. Reporting the spending instead of the remainder is the trap.",
       "剩余的钱等于起始金额减去花费，花费等于数量乘单价。从 $100$ 美元开始，买 $6$ 本每本 $5$ 美元的书，花 $30$ 美元，剩 $70$ 美元。把花费当作剩余就是陷阱。",
@@ -505,6 +1102,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-two-totals": {
+    intro: t(
+      "Plan $A$ costs $\\$9$ a month and plan $B$ costs $\\$20$. Over $6$ months plan $B$ costs $(20 - 9) \\times 6 = 66$ dollars more.\n\nCheck: $120 - 54 = 66$.\n\nIn this lesson we compare two totals built from monthly charges and start fees.",
+      "方案 $A$ 每月 $9$ 美元，方案 $B$ 每月 $20$ 美元。$6$ 个月方案 $B$ 多花 $(20 - 9) \\times 6 = 66$ 美元。\n\n检验：$120 - 54 = 66$。\n\n本课我们比较由月费和开通费构成的两个总额。",
+    ),
+    watch: t(
+      "The difference over several months is the monthly difference times the months: $11 \\times 6 = 66$, not $11$.",
+      "几个月的差额是每月差额乘月数：$11 \\times 6 = 66$，不是 $11$。",
+    ),
+    hardWatch: t(
+      "Build both totals with their fees before subtracting: $\\$40 + 10(5) = 90$ against $\\$15 + 18(5) = 105$ differ by $15$; the monthly difference alone, $40$, is wrong.",
+      "相减前先把两边连同开通费的总额算出：$40 + 10(5) = 90$ 与 $15 + 18(5) = 105$ 相差 $15$；只看月费差 $40$ 是错的。",
+    ),
     tip: t(
       "When both plans last the same time, the total difference is the difference in the rate times the period. For $5$ and $12$ dollars a month over $6$ months, the gap is $7(6) = 42$ dollars. You may also compute both totals and subtract. Giving a single total leaves the comparison undone.",
       "两个方案时间相同时，总差额等于费率之差乘时长。每月 $5$ 和 $12$ 美元，$6$ 个月的差额是 $7(6) = 42$ 美元。也可以求出两个总额再相减。只给出一个总额，比较就没完成。",
@@ -515,6 +1124,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-net-cost-or-profit": {
+    intro: t(
+      "A vendor buys $20$ items at $\\$4$ and sells them at $\\$11$. Each item earns $11 - 4 = 7$, so the profit is $20 \\times 7 = 140$ dollars.\n\nCheck: sales $220$ minus cost $80$ is $140$.\n\nIn this lesson we find profit from costs, prices, fees and discounts.",
+      "小贩以每件 $4$ 美元买入 $20$ 件，每件卖 $11$ 美元。每件赚 $11 - 4 = 7$，所以利润 $20 \\times 7 = 140$ 美元。\n\n检验：销售额 $220$ 减成本 $80$ 是 $140$。\n\n本课我们由成本、售价、费用和折扣求利润。",
+    ),
+    watch: t(
+      "Profit is sales minus costs: $220$ in sales is not the profit until the $80$ of cost is taken away.",
+      "利润是销售额减成本：$220$ 的销售额要减去 $80$ 的成本才是利润。",
+    ),
+    hardWatch: t(
+      "Apply the discount to the price before selling, and subtract every cost: $40$ items listed at $\\$20$ less $25\\%$ sell at $\\$15$; with cost $\\$6$ each and a $\\$50$ fee, the profit is $600 - 240 - 50 = 310$.",
+      "先在售价上打折再卖，并减去所有成本：$40$ 件标价 $20$ 美元减 $25\\%$，每件卖 $15$ 美元；每件成本 $6$ 美元、摊位费 $50$ 美元，利润是 $600 - 240 - 50 = 310$。",
+    ),
     tip: t(
       "Profit is revenue minus cost. When each item has the same prices, multiply the profit per item by the number sold. Buying at $3$ dollars and selling at $8$ dollars earns $5$ dollars per item, so $20$ items earn $100$ dollars. Using only the sale price ignores what was paid.",
       "利润等于收入减成本。每件价格相同时，用每件利润乘卖出的数量。$3$ 美元买入、$8$ 美元卖出，每件赚 $5$ 美元，$20$ 件赚 $100$ 美元。只用售价就忽略了进货的花费。",
@@ -525,6 +1146,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-overtime-pay": {
+    intro: t(
+      "A worker earns $\\$16$ an hour for $40$ hours and time-and-a-half after that. For $45$ hours: $40(16) = 640$, plus $5$ hours at $\\$24$, which is $120$, for $760$ dollars.\n\nCheck: all $45$ hours at $\\$16$ give $720$, and the extra half-rate on $5$ hours adds $5 \\times 8 = 40$.\n\nIn this lesson we compute pay with an overtime rate and work back from pay to hours.",
+      "工人前 $40$ 小时每小时 $16$ 美元，之后按 $1.5$ 倍。工作 $45$ 小时：$40(16) = 640$，加上 $5$ 小时每小时 $24$ 美元即 $120$，共 $760$ 美元。\n\n检验：$45$ 小时都按 $16$ 美元是 $720$，$5$ 小时多出的半倍再加 $5 \\times 8 = 40$。\n\n本课我们计算含加班费率的工资，并由工资倒推工时。",
+    ),
+    watch: t(
+      "Only the hours past $40$ earn the higher rate: $45$ hours at $\\$16$ with time-and-a-half pay $760$, not $45 \\times 24$.",
+      "只有超过 $40$ 小时的部分按高费率：每小时 $16$ 美元、加班 $1.5$ 倍，$45$ 小时是 $760$，不是 $45 \\times 24$。",
+    ),
+    hardWatch: t(
+      "To find hours, remove the regular pay and divide by the overtime rate: $\\$732$ with $35$ hours at $\\$12$ leaves $312$ at $\\$24$, so $13$ overtime hours and $48$ in all.",
+      "求工时时先减去正常工资，再除以加班费率：$732$ 美元中 $35$ 小时每小时 $12$ 美元，剩 $312$，按每小时 $24$ 美元是 $13$ 小时加班，共 $48$ 小时。",
+    ),
     tip: t(
       "Split the hours into regular and extra. Time-and-a-half means $1.5$ times the base wage, for the extra hours only. At $10$ dollars an hour with a $35$-hour threshold, $38$ hours pay $350 + 3(15) = 395$ dollars. Paying all hours at the higher rate is the classic error.",
       "把工时分成正常工时和加班工时。一倍半工资指基本工资的 $1.5$ 倍，只适用于加班工时。每小时 $10$ 美元、门槛 $35$ 小时，$38$ 小时的工资是 $350 + 3(15) = 395$ 美元。所有工时都按高费率算是典型错误。",
@@ -535,6 +1168,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-unit-amount": {
+    intro: t(
+      "$6$ identical tickets cost $\\$54$, so one ticket costs $54 \\div 6 = 9$ dollars.\n\nCheck: $6 \\times 9 = 54$.\n\nIn this lesson we find the amount for one unit, also after removing a fee.",
+      "$6$ 张相同的票共 $54$ 美元，所以一张 $54 \\div 6 = 9$ 美元。\n\n检验：$6 \\times 9 = 54$。\n\n本课我们求一个单位的量，包括先去掉手续费的情形。",
+    ),
+    watch: t(
+      "Share a total by dividing: $54$ for $6$ tickets is $9$ each, not $54 - 6$.",
+      "平分总价要用除法：$6$ 张共 $54$ 美元，每张 $9$ 美元，不是 $54 - 6$。",
+    ),
+    hardWatch: t(
+      "Remove a one-time fee before dividing: $6$ tickets and a $\\$4$ fee for $\\$58$ means $54$ for the tickets, so $3$ tickets cost $27$, without the fee.",
+      "相除前先去掉一次性的手续费：$6$ 张票加 $4$ 美元手续费共 $58$ 美元，票价是 $54$，所以 $3$ 张是 $27$ 美元，不含手续费。",
+    ),
     tip: t(
       "Dividing a total by the number of identical items gives the amount for one. If $6$ matching pens cost $18$ dollars together, one pen costs $3$ dollars. Multiplying instead gives a larger total, which cannot be the price of a single item, and this check quickly rejects that option.",
       "用总量除以相同物品的数量，就得到一件的量。$6$ 支相同的笔共 $18$ 美元，一支就是 $3$ 美元。做乘法会得到更大的总数，不可能是单件的价格，用这一点可以快速排除这个选项。",
@@ -545,6 +1190,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-fractional-part-of-a-whole": {
+    intro: t(
+      "To find $\\frac{3}{5}$ of $40$, find one fifth, $40 \\div 5 = 8$, and take three of them: $3 \\times 8 = 24$.\n\nCheck: $\\frac{3 \\times 40}{5} = \\frac{120}{5} = 24$.\n\nIn this lesson we find a fraction of a number and find the whole from a fractional part.",
+      "求 $40$ 的 $\\frac{3}{5}$，先求五分之一 $40 \\div 5 = 8$，再取三份：$3 \\times 8 = 24$。\n\n检验：$\\frac{3 \\times 40}{5} = \\frac{120}{5} = 24$。\n\n本课我们求一个数的几分之几，以及由部分求整体。",
+    ),
+    watch: t(
+      "Multiply by the numerator and divide by the denominator: $\\frac{3}{5}$ of $40$ is $24$; $8$ is only one fifth.",
+      "乘分子并除以分母：$40$ 的 $\\frac{3}{5}$ 是 $24$；$8$ 只是五分之一。",
+    ),
+    hardWatch: t(
+      "To find the whole, undo the fraction: if $\\frac{3}{5}$ of a number is $24$, one part is $8$ and the number is $5 \\times 8 = 40$; multiplying $24$ by $\\frac{3}{5}$ goes the wrong way.",
+      "求整体要还原分数：若一个数的 $\\frac{3}{5}$ 是 $24$，一份是 $8$，这个数是 $5 \\times 8 = 40$；用 $24$ 乘 $\\frac{3}{5}$ 方向反了。",
+    ),
     tip: t(
       "Taking a fraction of a number means multiplying: divide by the denominator, then multiply by the numerator. For $\\frac{5}{4}$ of $20$: one fourth is $5$, so the result is $25$. With the numerator above the denominator, the result exceeds the original number, which is a useful check.",
       "求一个数的几分之几就是做乘法：除以分母，再乘分子。$20$ 的 $\\frac{5}{4}$：四分之一是 $5$，结果是 $25$。分子大于分母时，结果比原数大，这是个有用的检查。",
@@ -555,6 +1212,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-successive-fractions": {
+    intro: t(
+      "A class has $60$ students; $\\frac{1}{4}$ walk, and $\\frac{1}{3}$ of the walkers walk with a friend. That is $15$ walkers and $5$ with a friend.\n\nCheck: $\\frac{1}{3} \\times \\frac{1}{4} = \\frac{1}{12}$, and $\\frac{60}{12} = 5$.\n\nIn this lesson we apply one fraction after another, each to the amount left by the step before.",
+      "班里有 $60$ 名学生；$\\frac{1}{4}$ 走路上学，走路的人中 $\\frac{1}{3}$ 与朋友同行。那是 $15$ 人走路，$5$ 人与朋友同行。\n\n检验：$\\frac{1}{3} \\times \\frac{1}{4} = \\frac{1}{12}$，$\\frac{60}{12} = 5$。\n\n本课我们连续应用分数，每次都作用于上一步留下的量。",
+    ),
+    watch: t(
+      "Each fraction applies to the group named: $\\frac{1}{3}$ of the walkers is $5$, not $\\frac{1}{3}$ of the class, $20$.",
+      "每个分数作用于题中指定的那一组：走路的人的 $\\frac{1}{3}$ 是 $5$，不是全班的 $\\frac{1}{3}$ 即 $20$。",
+    ),
+    hardWatch: t(
+      "Spend from what remains: from $\\$120$, spending $\\frac{1}{4}$ leaves $90$, and then spending $\\frac{1}{3}$ of that, $30$, leaves $60$.",
+      "从剩余部分中花：$120$ 美元花掉 $\\frac{1}{4}$ 剩 $90$，再花掉剩余部分的 $\\frac{1}{3}$ 即 $30$，剩 $60$。",
+    ),
     tip: t(
       "A fraction of a fraction of a group means multiplying them all. If $\\frac{1}{3}$ of $120$ members swim, and $\\frac{1}{4}$ of those swimmers race, then $\\frac{1}{4} \\cdot \\frac{1}{3} \\cdot 120 = 10$ members race. Taking the second fraction of the entire group ignores the phrase of those.",
       "一组的几分之几的几分之几，就是把它们全部相乘。$120$ 名成员的 $\\frac{1}{3}$ 游泳，这些人的 $\\frac{1}{4}$ 参加比赛，则有 $\\frac{1}{4} \\cdot \\frac{1}{3} \\cdot 120 = 10$ 人。把第二个分数用到全体，就忽略了“这些人中”的说法。",
@@ -565,6 +1234,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-packing-into-whole-groups": {
+    intro: t(
+      "To carry $50$ people in vans of $8$: $50 \\div 8 = 6$ remainder $2$, and the $2$ left over need a seventh van.\n\nCheck: $7$ vans hold up to $56$, while $6$ hold only $48$.\n\nIn this lesson we use quotients and remainders and decide whether to round up or down.",
+      "用每辆坐 $8$ 人的车运 $50$ 人：$50 \\div 8 = 6$ 余 $2$，剩下的 $2$ 人还需第七辆。\n\n检验：$7$ 辆最多坐 $56$ 人，而 $6$ 辆只能坐 $48$ 人。\n\n本课我们使用商和余数，并判断该进一还是舍去。",
+    ),
+    watch: t(
+      "When everyone must be carried, round up: $50$ people in vans of $8$ need $7$ vans, not $6$.",
+      "当每个人都必须运走时要进一：$50$ 人、每车 $8$ 人需要 $7$ 辆，不是 $6$ 辆。",
+    ),
+    hardWatch: t(
+      "When only full groups count, round down and report the remainder: $50$ cookies in boxes of $8$ fill $6$ boxes with $2$ left.",
+      "只算装满的组时要舍去，并写出余数：$50$ 块饼干每盒 $8$ 块，装满 $6$ 盒，剩 $2$ 块。",
+    ),
     tip: t(
       "To carry everyone, divide and round up, because a partly full group still needs a vehicle. With $5$ seats per car and $22$ people: $22 = 5(4) + 2$, so $5$ cars are needed. Ignoring the remainder leaves people behind, and this common rounding down is the trap.",
       "要把所有人都运走，就除后向上取整，因为没坐满也需要一辆车。每辆车 $5$ 个座位、$22$ 人：$22 = 5(4) + 2$，所以需要 $5$ 辆车。忽略余数就会有人被落下，这种向下取整是常见的陷阱。",
@@ -575,6 +1256,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-counts-from-waste-and-limits": {
+    intro: t(
+      "A $24$-foot board cuts into $24 \\div 3 = 8$ pieces of $3$ feet, so $5$ boards give $40$ pieces.\n\nCheck: $40$ pieces of $3$ feet use $120$ feet, which is $5 \\times 24$.\n\nIn this lesson we count what can be made after cutting, removing waste and filling containers.",
+      "$24$ 英尺的木板切成 $24 \\div 3 = 8$ 段 $3$ 英尺，所以 $5$ 块木板出 $40$ 段。\n\n检验：$40$ 段每段 $3$ 英尺共 $120$ 英尺，正是 $5 \\times 24$。\n\n本课我们计算经过切割、剔除废品和装箱之后能得到的数量。",
+    ),
+    watch: t(
+      "Find the count from one board, then multiply by the boards: $8 \\times 5 = 40$, not $8 + 5$.",
+      "先求一块木板的段数，再乘木板数：$8 \\times 5 = 40$，不是 $8 + 5$。",
+    ),
+    hardWatch: t(
+      "Remove the waste before filling containers, and count only full ones: $600$ parts with $20\\%$ waste leave $480$, and crates of $7$ hold $68$ full crates with $4$ left over.",
+      "先剔除废品再装箱，并且只算装满的箱：$600$ 个零件、废品 $20\\%$，剩 $480$ 个，每箱 $7$ 个可装满 $68$ 箱，剩 $4$ 个。",
+    ),
     tip: t(
       "Find how many pieces one unit gives by dividing, then multiply by the number of units. A $12$-foot pipe gives $4$ pieces of $3$ feet, so $5$ pipes give $20$ pieces. Dividing by the pipe count instead, or stopping after a single pipe, gives the wrong numbers.",
       "用除法求出一个单位能截成几段，再乘单位数。$12$ 英尺的管子能截成 $4$ 段 $3$ 英尺的管段，所以 $5$ 根管子共 $20$ 段。改为除以管子数，或者只算一根就停下，都得到错误的数。",
@@ -585,6 +1278,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-combining-segments-of-a-trip": {
+    intro: t(
+      "A route has legs of $12$, $35$ and $28$ miles, so its length is $12 + 35 + 28 = 75$ miles.\n\nCheck: adding in another order, $28 + 35 + 12 = 75$.\n\nIn this lesson we combine the legs of a trip into a total distance and a total time.",
+      "路线分为 $12$、$35$、$28$ 英里三段，总长 $12 + 35 + 28 = 75$ 英里。\n\n检验：换个顺序相加，$28 + 35 + 12 = 75$。\n\n本课我们把行程的各段合并为总距离和总时间。",
+    ),
+    watch: t(
+      "Include every leg: leaving out the $28$-mile leg gives $47$, not the route's length.",
+      "每一段都要算上：漏掉 $28$ 英里的一段得 $47$，不是路线的总长。",
+    ),
+    hardWatch: t(
+      "Total the distance, then divide by the speed: legs of $30$, $45$ and $15$ miles at $3$ miles a minute take $90 \\div 3 = 30$ minutes; $90$ is a distance.",
+      "先求总距离再除以速度：$30$、$45$、$15$ 英里三段、每分钟 $3$ 英里，需 $90 \\div 3 = 30$ 分钟；$90$ 是距离。",
+    ),
     tip: t(
       "A total route is just the sum of its parts. Add the legs in any convenient order, pairing numbers that make round tens. For legs of $25$, $15$ and $42$ miles: $25 + 15 = 40$, then $82$ miles. Every leg must be included; leaving one out produces a smaller wrong total.",
       "总路程就是各部分之和。按方便的顺序相加，把能凑成整十的数配对。路段 $25$、$15$ 和 $42$ 英里：$25 + 15 = 40$，再得 $82$ 英里。每一段都要算上；漏掉一段就得到较小的错误总数。",
@@ -595,6 +1300,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-a-necessary-conclusion": {
+    intro: t(
+      "Every member of a choir sings, and Lee is a member, so Lee sings.\n\nCheck: the conclusion uses only the two given facts.\n\nIn this lesson we decide which statements must follow from the given facts and which only might be true.",
+      "合唱团的每个成员都唱歌，Lee 是成员，所以 Lee 唱歌。\n\n检验：结论只用了题中给出的两条事实。\n\n本课我们判断哪些说法必然由已知事实推出，哪些只是可能成立。",
+    ),
+    watch: t(
+      "Do not reverse the rule: every member sings does not mean every singer is a member.",
+      "不要把规则倒过来：每个成员都唱歌，不等于每个唱歌的人都是成员。",
+    ),
+    hardWatch: t(
+      "A multiple of $12$ is a multiple of every factor of $12$, such as $4$ and $6$, but not always of $24$ or $13$: $36$ is a multiple of $12$ but of neither.",
+      "$12$ 的倍数也是 $12$ 的每个因数（如 $4$ 和 $6$）的倍数，但不一定是 $24$ 或 $13$ 的倍数：$36$ 是 $12$ 的倍数，却不是这两个数的倍数。",
+    ),
     tip: t(
       "A statement about every member applies to each individual in that group, and to nobody else. If every singer in a choir reads music and Kim is a singer, then Kim reads music. It does not follow that everyone who reads music sings, nor anything about those outside the group. Pick the direct conclusion.",
       "关于每个成员的陈述，适用于该组中的每个人，但不涉及别人。若合唱团每位歌手都识谱，Kim 是歌手，则 Kim 识谱。但不能推出识谱的人都唱歌，也不能推出关于组外的人的任何结论。选择直接得出的结论。",
@@ -605,6 +1322,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-value-from-a-mean": {
+    intro: t(
+      "Scores of $70$, $78$ and $75$ and a mean of $76$ after four tests: the four must total $4 \\times 76 = 304$, so the fourth is $304 - 223 = 81$.\n\nCheck: $\\frac{223 + 81}{4} = \\frac{304}{4} = 76$.\n\nIn this lesson we use the total behind a mean to find a missing or removed value.",
+      "成绩 $70$、$78$、$75$，第四次考试后平均 $76$：四次总分必须是 $4 \\times 76 = 304$，所以第四次是 $304 - 223 = 81$。\n\n检验：$\\frac{223 + 81}{4} = \\frac{304}{4} = 76$。\n\n本课我们用平均数背后的总和求出缺少的或被去掉的值。",
+    ),
+    watch: t(
+      "Work with totals, not means: the missing score is $4 \\times 76 - 223 = 81$, not $76$.",
+      "要用总和而不是平均数：缺少的成绩是 $4 \\times 76 - 223 = 81$，不是 $76$。",
+    ),
+    hardWatch: t(
+      "Compare the totals before and after: $6$ numbers with mean $50$ total $300$, and after one is removed $5$ numbers with mean $46$ total $230$, so the removed number is $70$.",
+      "比较前后两个总和：$6$ 个数平均 $50$，总和 $300$；去掉一个后 $5$ 个数平均 $46$，总和 $230$，所以去掉的数是 $70$。",
+    ),
     tip: t(
       "The mean times the number of values gives the total the values must reach. Subtract the known ones for the missing value. If $3$ scores of $80$, $70$ and $90$ and a fourth have mean $85$, the total is $340$, so the fourth is $100$. Averaging the mean with the known scores is the wrong move.",
       "平均数乘个数，得到这些值必须达到的总和。减去已知值，就得到缺失的值。$80$、$70$、$90$ 和第四个分数的平均数为 $85$ 时，总和是 $340$，所以第四个是 $100$。把平均数与已知分数再平均是错的。",
@@ -615,6 +1344,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-difference-of-center-measures": {
+    intro: t(
+      "The median of $9, 3, 7, 4, 12$ is found by sorting: $3, 4, 7, 9, 12$, and the middle value is $7$.\n\nCheck: two values lie below $7$ and two above it.\n\nIn this lesson we find medians and means and see how a change in the data moves each one.",
+      "求 $9, 3, 7, 4, 12$ 的中位数先排序：$3, 4, 7, 9, 12$，中间的数是 $7$。\n\n检验：有两个数小于 $7$，两个数大于它。\n\n本课我们求中位数和平均数，并看数据变化如何影响它们。",
+    ),
+    watch: t(
+      "Sort before taking the middle: the median of $9, 3, 7, 4, 12$ is $7$, the middle of the sorted list, not the middle of the list as written.",
+      "取中间值前先排序：$9, 3, 7, 4, 12$ 的中位数是排序后中间的 $7$，不是原列表中间位置的数。",
+    ),
+    hardWatch: t(
+      "Raising the largest value by $15$ leaves the median alone but raises the total by $15$, so the mean of $5$ values rises by $\\frac{15}{5} = 3$.",
+      "把最大值增加 $15$ 不改变中位数，但总和增加 $15$，所以 $5$ 个数的平均数增加 $\\frac{15}{5} = 3$。",
+    ),
     tip: t(
       "The median is the middle value after sorting. Put the numbers in order, then pick the centre. For $8, 2, 6, 3, 10$: sorted, they are $2, 3, 6, 8, 10$, so the median is $6$. Taking the middle number of the unsorted list is the mistake exam options reward.",
       "中位数是排序后位于中间的值。把数排好序，再取中间的。对 $8, 2, 6, 3, 10$：排序后是 $2, 3, 6, 8, 10$，中位数是 $6$。在未排序的列表中取中间的数，是选项所利用的错误。",
@@ -625,6 +1366,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-area-of-a-square": {
+    intro: t(
+      "A square with side $9$ has area $9 \\times 9 = 81$.\n\nCheck: $81 \\div 9 = 9$, the side.\n\nIn this lesson we find the area of a square from its side, and from its perimeter.",
+      "边长 $9$ 的正方形面积是 $9 \\times 9 = 81$。\n\n检验：$81 \\div 9 = 9$，正是边长。\n\n本课我们由边长以及由周长求正方形的面积。",
+    ),
+    watch: t(
+      "Area squares the side; perimeter multiplies it by $4$: side $9$ gives area $81$ and perimeter $36$.",
+      "面积是边长的平方，周长是边长乘 $4$：边长 $9$ 得面积 $81$，周长 $36$。",
+    ),
+    hardWatch: t(
+      "From a perimeter, find the side first: perimeter $48$ means side $12$ and area $144$; squaring $48$ is wrong.",
+      "已知周长时先求边长：周长 $48$ 即边长 $12$，面积 $144$；把 $48$ 平方是错的。",
+    ),
     tip: t(
       "A square's area is its side times itself: $A = s^2$. For side $9$: $A = 81$. Doubling the side confuses squaring with multiplying by $2$, and $4s$ is the perimeter, not the area. Area is reported in square units.",
       "正方形的面积是边长乘自身：$A = s^2$。边长为 $9$ 时：$A = 81$。把边长加倍是把平方和乘 $2$ 弄混了，$4s$ 是周长，不是面积。面积用平方单位表示。",
@@ -635,6 +1388,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-area-of-a-triangle": {
+    intro: t(
+      "A triangle with base $10$ and height $7$ has area $\\frac{1}{2}(10)(7) = 35$.\n\nCheck: two copies make a parallelogram of area $70$, twice $35$.\n\nIn this lesson we find triangle areas from a base and its height, including right triangles.",
+      "底 $10$、高 $7$ 的三角形面积是 $\\frac{1}{2}(10)(7) = 35$。\n\n检验：两个这样的三角形拼成面积 $70$ 的平行四边形，是 $35$ 的两倍。\n\n本课我们由底和对应的高求三角形面积，包括直角三角形。",
+    ),
+    watch: t(
+      "Do not forget the $\\frac{1}{2}$: base $10$ and height $7$ give $35$, not $70$.",
+      "不要忘了 $\\frac{1}{2}$：底 $10$、高 $7$ 得 $35$，不是 $70$。",
+    ),
+    hardWatch: t(
+      "In a right triangle the two legs are a base and its height: legs $8$ and $15$ give area $\\frac{1}{2}(8)(15) = 60$.",
+      "直角三角形的两条直角边就是底和对应的高：直角边 $8$ 和 $15$ 得面积 $\\frac{1}{2}(8)(15) = 60$。",
+    ),
     tip: t(
       "A triangle's area is half of base times height: $A = \\frac{1}{2}bh$. For base $8$ and height $5$: $A = 20$. Without the half, you get the area of the rectangle around the triangle, which is the typical wrong option. The height is perpendicular to the base.",
       "三角形面积是底乘高的一半：$A = \\frac{1}{2}bh$。底 $8$、高 $5$ 时：$A = 20$。不取一半，得到的是外围矩形的面积，这是典型的错误选项。高与底垂直。",
@@ -645,6 +1410,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-side-from-equal-areas": {
+    intro: t(
+      "A $16$ by $4$ rectangle has area $64$, so a square with the same area has side $\\sqrt{64} = 8$.\n\nCheck: $8 \\times 8 = 64$.\n\nIn this lesson we set two areas equal and solve for a missing side.",
+      "$16$ 乘 $4$ 的长方形面积是 $64$，所以面积相同的正方形边长是 $\\sqrt{64} = 8$。\n\n检验：$8 \\times 8 = 64$。\n\n本课我们令两个面积相等，求出缺少的边长。",
+    ),
+    watch: t(
+      "The side of a square is the square root of its area: area $64$ gives side $8$, not $64$ or $16$.",
+      "正方形的边长是面积的平方根：面积 $64$ 得边长 $8$，不是 $64$ 或 $16$。",
+    ),
+    hardWatch: t(
+      "Find the known area, then divide by the known side: a triangle with base $12$ and height $10$ has area $60$, so a rectangle of width $5$ has length $12$; keep the $\\frac{1}{2}$.",
+      "先求已知图形的面积，再除以已知的边：底 $12$、高 $10$ 的三角形面积 $60$，所以宽 $5$ 的长方形长 $12$；别丢了 $\\frac{1}{2}$。",
+    ),
     tip: t(
       "Equal areas let you compute one area and use it for the other shape. Multiply the rectangle's sides, then take the square root for the square's side. A $4$ by $25$ rectangle has area $100$, so the square's side is $10$. Averaging the rectangle's sides is the wrong shortcut.",
       "面积相等时，可以算出一个面积，用到另一个图形上。把矩形的两边相乘，再开方得正方形的边长。$4$ 乘 $25$ 的矩形面积是 $100$，所以正方形边长是 $10$。把矩形两边取平均是错误的捷径。",
@@ -655,6 +1432,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-combining-rectangle-areas": {
+    intro: t(
+      "A floor with a $6$ by $8$ room and a $5$ by $4$ room has area $48 + 20 = 68$.\n\nCheck: $68 - 48 = 20$, the second room.\n\nIn this lesson we find areas of shapes made of rectangles by adding pieces and subtracting holes.",
+      "由 $6$ 乘 $8$ 和 $5$ 乘 $4$ 两个房间组成的地面面积是 $48 + 20 = 68$。\n\n检验：$68 - 48 = 20$，正是第二个房间。\n\n本课我们通过加上各部分、减去空缺部分，求由长方形组成的图形的面积。",
+    ),
+    watch: t(
+      "Find each rectangle's area separately: $6 \\times 8 + 5 \\times 4 = 68$, not $(6 + 5)(8 + 4) = 132$.",
+      "每个长方形的面积要分别求：$6 \\times 8 + 5 \\times 4 = 68$，不是 $(6 + 5)(8 + 4) = 132$。",
+    ),
+    hardWatch: t(
+      "Subtract a hole once, by its own area: a $10$ by $9$ room with a $3$ by $2$ closet has $90 - 6 = 84$ to carpet; cutting $3$ and $2$ off the sides removes far more.",
+      "空缺部分按它自己的面积减一次：$10$ 乘 $9$ 的房间内有 $3$ 乘 $2$ 的壁橱，要铺 $90 - 6 = 84$；把边长分别减 $3$ 和 $2$ 去掉的要多得多。",
+    ),
     tip: t(
       "Find each room's area separately, as length times width, then add. A $4$ by $7$ room and a $5$ by $3$ room together cover $28 + 15 = 43$ square units. Adding all four numbers gives a kind of perimeter. Multiplying them all together has no meaning for a floor.",
       "分别求每个房间的面积（长乘宽），再相加。$4$ 乘 $7$ 和 $5$ 乘 $3$ 的房间，共 $28 + 15 = 43$ 平方单位。把四个数相加得到的类似周长。把它们全部相乘，对地面来说没有意义。",
@@ -665,6 +1454,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-shaded-fractional-area": {
+    intro: t(
+      "A strip of $10$ equal parts has $3$ shaded, so $\\frac{7}{10}$ of it is not shaded.\n\nCheck: $\\frac{3}{10} + \\frac{7}{10} = 1$.\n\nIn this lesson we find the fraction of a figure that is shaded or unshaded.",
+      "一条被分成 $10$ 等份的长条有 $3$ 份涂色，所以 $\\frac{7}{10}$ 没有涂色。\n\n检验：$\\frac{3}{10} + \\frac{7}{10} = 1$。\n\n本课我们求图形中涂色或未涂色部分所占的比例。",
+    ),
+    watch: t(
+      "A fraction of a figure is out of all the parts: $7$ unshaded of $10$ is $\\frac{7}{10}$, not $\\frac{7}{3}$ or $\\frac{3}{10}$.",
+      "图形的几分之几以全部份数为分母：$10$ 份中 $7$ 份未涂色是 $\\frac{7}{10}$，不是 $\\frac{7}{3}$ 或 $\\frac{3}{10}$。",
+    ),
+    hardWatch: t(
+      "Areas scale by the square of the side ratio: a square of side $4$ inside a square of side $12$ covers $\\frac{16}{144} = \\frac{1}{9}$, not $\\frac{1}{3}$.",
+      "面积之比是边长之比的平方：边长 $4$ 的正方形在边长 $12$ 的正方形内占 $\\frac{16}{144} = \\frac{1}{9}$，不是 $\\frac{1}{3}$。",
+    ),
     tip: t(
       "A fraction of equal parts is a count over the total. Subtract shaded parts from the total to get the rest, and simplify. If $4$ of $10$ equal parts are shaded, then $\\frac{6}{10} = \\frac{3}{5}$ is unshaded. Read the question closely: giving the shaded fraction answers the opposite question.",
       "等份的分数是份数除以总份数。用总数减去阴影部分得到其余部分，再约分。$10$ 个等份中有 $4$ 份是阴影，则 $\\frac{6}{10} = \\frac{3}{5}$ 无阴影。仔细看问题：给出阴影部分的分数就答反了。",
@@ -675,6 +1476,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-perimeter-of-a-rectangle": {
+    intro: t(
+      "A $12$ by $5$ rectangle has perimeter $2(12 + 5) = 34$.\n\nCheck: $12 + 5 + 12 + 5 = 34$.\n\nIn this lesson we find rectangle perimeters, also when the area and one side are given.",
+      "$12$ 乘 $5$ 的长方形周长是 $2(12 + 5) = 34$。\n\n检验：$12 + 5 + 12 + 5 = 34$。\n\n本课我们求长方形的周长，包括已知面积和一条边的情形。",
+    ),
+    watch: t(
+      "Each side appears twice: the perimeter of a $12$ by $5$ rectangle is $34$, not $17$ and not the area $60$.",
+      "每条边各有两条：$12$ 乘 $5$ 的长方形周长是 $34$，不是 $17$，也不是面积 $60$。",
+    ),
+    hardWatch: t(
+      "From an area and a width, find the length first: area $72$ and width $6$ give length $12$ and perimeter $2(12 + 6) = 36$.",
+      "已知面积和宽时先求长：面积 $72$、宽 $6$ 得长 $12$，周长 $2(12 + 6) = 36$。",
+    ),
     tip: t(
       "A rectangle's perimeter adds all four sides: $P = 2(\\ell + w)$. For $7$ by $4$: $P = 22$. Multiplying the sides gives the area instead, and adding just two sides counts only half of the way around. Add the length and width first, then double the sum.",
       "矩形的周长把四条边相加：$P = 2(\\ell + w)$。$7$ 乘 $4$ 时：$P = 22$。两边相乘得到的是面积，只加两条边只走了一半。先把长和宽相加，再把和加倍。",
@@ -685,6 +1498,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-perimeter-of-a-square": {
+    intro: t(
+      "A square with side $13$ has perimeter $4 \\times 13 = 52$.\n\nCheck: $13 + 13 + 13 + 13 = 52$.\n\nIn this lesson we find a square's perimeter from its side and from its area.",
+      "边长 $13$ 的正方形周长是 $4 \\times 13 = 52$。\n\n检验：$13 + 13 + 13 + 13 = 52$。\n\n本课我们由边长以及由面积求正方形的周长。",
+    ),
+    watch: t(
+      "A square has four equal sides: side $13$ gives perimeter $52$, not $26$ and not the area $169$.",
+      "正方形四边相等：边长 $13$ 得周长 $52$，不是 $26$，也不是面积 $169$。",
+    ),
+    hardWatch: t(
+      "From an area, take the square root to get the side: area $225$ means side $15$ and perimeter $60$.",
+      "已知面积时开平方得边长：面积 $225$ 即边长 $15$，周长 $60$。",
+    ),
     tip: t(
       "All four sides of a square are equal, so the perimeter is $4s$. A square of side $13$ has perimeter $52$. Squaring the side gives the area rather than the distance around, and that value appears as a distractor. Multiply by $4$, not by the side itself.",
       "正方形四条边相等，所以周长是 $4s$。边长 $13$ 的正方形，周长是 $52$。把边长平方得到的是面积，而不是绕一圈的距离，这个值常作为干扰项。要乘 $4$，而不是乘边长自身。",
@@ -695,6 +1520,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-scaling-a-rectangular-prism-volume": {
+    intro: t(
+      "A $3$ by $4$ by $5$ box has volume $60$. Tripling only the height gives $3 \\times 4 \\times 15 = 180$, three times as much.\n\nCheck: $60 \\times 3 = 180$.\n\nIn this lesson we see how scaling one or all dimensions of a box changes its volume.",
+      "$3$ 乘 $4$ 乘 $5$ 的盒子体积是 $60$。只把高变为 $3$ 倍得 $3 \\times 4 \\times 15 = 180$，是原来的三倍。\n\n检验：$60 \\times 3 = 180$。\n\n本课我们看放大盒子的一个或全部尺寸如何改变体积。",
+    ),
+    watch: t(
+      "Scaling one dimension by $k$ multiplies the volume by $k$, not $k^3$: tripling the height of a $60$-unit box gives $180$.",
+      "把一个尺寸乘 $k$，体积乘 $k$，而不是 $k^3$：把体积 $60$ 的盒子的高变为 $3$ 倍得 $180$。",
+    ),
+    hardWatch: t(
+      "Scaling every dimension by $k$ multiplies the volume by $k^3$: doubling all sides of a $60$-unit box gives $60 \\times 8 = 480$, not $120$ or $360$.",
+      "把每个尺寸都乘 $k$，体积乘 $k^3$：把体积 $60$ 的盒子各边加倍得 $60 \\times 8 = 480$，不是 $120$ 或 $360$。",
+    ),
     tip: t(
       "Volume is a product of three dimensions, so multiplying one dimension by a factor multiplies the whole volume by that same factor. A box of $2$ by $3$ by $4$ has volume $24$; tripling its height makes it $72$. Applying the factor to all three is a different question.",
       "体积是三个尺寸的乘积，所以把一个尺寸乘某个倍数，整个体积也乘这个倍数。$2$ 乘 $3$ 乘 $4$ 的盒子，体积是 $24$；把高变为三倍，体积就是 $72$。把倍数用到三个尺寸上是另一个问题。",
@@ -705,6 +1542,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-packed-rectangular-units": {
+    intro: t(
+      "A $4$ by $3$ by $5$ box holds a layer of $4 \\times 3 = 12$ unit cubes, and $5$ layers make $60$ cubes.\n\nCheck: the volume is $4 \\times 3 \\times 5 = 60$ cubic units.\n\nIn this lesson we count how many unit cubes or blocks fill a box.",
+      "$4$ 乘 $3$ 乘 $5$ 的盒子一层放 $4 \\times 3 = 12$ 个单位立方体，$5$ 层共 $60$ 个。\n\n检验：体积是 $4 \\times 3 \\times 5 = 60$ 立方单位。\n\n本课我们计算填满盒子需要多少个单位立方体或积木。",
+    ),
+    watch: t(
+      "The count of cubes is the product of the dimensions, not their sum and not the surface area: $4 \\times 3 \\times 5 = 60$.",
+      "立方体个数是三个尺寸的乘积，不是它们的和，也不是表面积：$4 \\times 3 \\times 5 = 60$。",
+    ),
+    hardWatch: t(
+      "For larger blocks, count along each edge first: $2 \\times 4 \\times 6$ blocks in a $10$ by $12$ by $18$ box fit $5$, $3$ and $3$ along the edges, so $45$ blocks.",
+      "积木较大时先数每条棱上的块数：$2 \\times 4 \\times 6$ 的积木放进 $10$ 乘 $12$ 乘 $18$ 的盒子，三条棱上分别放 $5$、$3$、$3$ 块，共 $45$ 块。",
+    ),
     tip: t(
       "Unit cubes fill a box exactly when the count equals the box's volume, so multiply the three edge lengths. A $3$ by $5$ by $2$ box holds $30$ one-inch cubes. Adding the edges counts only one row along each direction, and counting the surface faces would miss the cubes inside.",
       "单位小方块恰好填满箱子时，数量等于箱子的体积，所以把三条棱长相乘。$3$ 乘 $5$ 乘 $2$ 的箱子能装 $30$ 个边长为 $1$ 英寸的小方块。把棱长相加只数了每个方向的一排，数表面的面又会漏掉里面的方块。",
@@ -3874,6 +4723,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-measures-of-center": {
+    intro: t(
+      "Five quiz scores are $10, 12, 14, 16, 48$. The median is the middle value, $14$; the mean is $100 \\div 5 = 20$, pulled up by the one high score.\n\nCheck: the mean exceeds the median by $20 - 14 = 6$.\n\nIn this lesson we find the mean and median of a list and say how an outlier pulls them apart.",
+      "五次小测成绩为 $10, 12, 14, 16, 48$。中位数是中间的值 $14$；平均数是 $100 \\div 5 = 20$，被那一个高分拉高了。\n\n检验：平均数比中位数大 $20 - 14 = 6$。\n\n本课我们求一组数的平均数和中位数，并说明离群值如何把二者拉开。",
+    ),
+    watch: t(
+      "Sort the list before taking the median, and subtract in the order the question asks: mean minus median, not the reverse.",
+      "取中位数前先排序；按题目要求的顺序相减：平均数减中位数，而不是反过来。",
+    ),
+    hardWatch: t(
+      "One far value moves the mean toward it but barely moves the median: in $38, 39, 40, 41, 102$ the median is $40$ and the mean is $52$, so the mean is greater.",
+      "一个远离的值会把平均数拉向它，却几乎不改变中位数：在 $38, 39, 40, 41, 102$ 中，中位数是 $40$，平均数是 $52$，平均数更大。",
+    ),
     tip: t(
       "The median is the middle value of the sorted list, and the mean is the sum over the count. Compute both, then subtract as asked. For $2, 4, 6, 8, 20$: the median is $6$ and the mean is $8$, a gap of $2$. Choosing the middle position without sorting is the common slip.",
       "中位数是排序后的中间值，平均数是总和除以个数。两个都算出来，再按要求相减。对 $2, 4, 6, 8, 20$：中位数是 $6$，平均数是 $8$，相差 $2$。不排序就取中间位置是常见疏漏。",
@@ -3884,6 +4745,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-effects-of-changing-data": {
+    intro: t(
+      "In $3, 5, 8, 10, 14$, raise the largest value from $14$ to $20$. The sum goes from $40$ to $46$, so the mean goes from $8$ to $9.2$, and the range from $11$ to $17$.\n\nCheck: the middle value is still $8$, so the median does not change.\n\nIn this lesson we decide which of the mean, median, range and standard deviation change when data change.",
+      "在 $3, 5, 8, 10, 14$ 中，把最大值从 $14$ 改为 $20$。和从 $40$ 变为 $46$，平均数从 $8$ 变为 $9.2$，极差从 $11$ 变为 $17$。\n\n检验：中间的值仍是 $8$，所以中位数不变。\n\n本课我们判断数据变化时，平均数、中位数、极差和标准差中哪些会变。",
+    ),
+    watch: t(
+      "Changing only the largest value leaves the median alone, but every value counts in the mean, and the largest value is one end of the range.",
+      "只改最大值时中位数不变；但每个值都计入平均数，最大值又是极差的一端。",
+    ),
+    hardWatch: t(
+      "Adding the same number to every value shifts the mean and median by that number but leaves the range and standard deviation unchanged; the spread is the same.",
+      "每个值都加同一个数时，平均数和中位数都移动这个数，极差和标准差不变；离散程度没有变。",
+    ),
     tip: t(
       "Raising only the largest value changes the sum and the maximum, so the mean and range change. The middle position keeps its value, so the median stays. For $1, 3, 5, 7, 9$, raising the $9$ leaves the median at $5$. The same reasoning fails if the change alters which value is in the middle.",
       "只提高最大值，会改变总和和最大值，所以平均数和极差会变。中间位置的值不变，所以中位数不变。对 $1, 3, 5, 7, 9$，提高 $9$ 后中位数仍是 $5$。如果改变影响了中间位置的值，这个推理就不成立了。",
@@ -3894,6 +4767,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-how-a-data-change-affects-a-mean": {
+    intro: t(
+      "The mean of $4$ scores is $80$, so they add to $320$. A score recorded as $70$ should be $90$: the sum becomes $340$ and the mean $340 \\div 4 = 85$.\n\nCheck: the extra $20$ points shared among $4$ scores raise the mean by $5$.\n\nIn this lesson we correct or add a value and find the new mean through the sum.",
+      "$4$ 个成绩的平均数是 $80$，所以和为 $320$。一个记成 $70$ 的成绩应为 $90$：和变为 $340$，平均数为 $340 \\div 4 = 85$。\n\n检验：多出的 $20$ 分分给 $4$ 个成绩，平均数提高 $5$。\n\n本课我们修正或加入一个值，借助总和求新的平均数。",
+    ),
+    watch: t(
+      "Fix the sum first, then divide by the same count; the change in the mean is the change in the sum divided by the count, not the change itself.",
+      "先修正总和，再除以原来的个数；平均数的变化是总和的变化除以个数，而不是变化量本身。",
+    ),
+    hardWatch: t(
+      "Adding a value changes the count too: six numbers with mean $71$ add to $426$, and with $99$ added the mean is $525 \\div 7 = 75$, not $525 \\div 6$.",
+      "加入一个值时个数也变了：平均数为 $71$ 的六个数和为 $426$，加入 $99$ 后平均数是 $525 \\div 7 = 75$，不是 $525 \\div 6$。",
+    ),
     tip: t(
       "Correcting one value shifts the total by the error, so the mean shifts by that amount over the count. With $5$ scores of mean $80$, changing a $60$ to a $75$ adds $15$, so the mean rises by $3$ to $83$. Adding the full $15$ to the mean ignores the sharing.",
       "修正一个值使总和变化了误差那么多，所以平均数变化误差除以个数。$5$ 个分数平均 $80$，把 $60$ 改为 $75$ 多了 $15$，所以平均数提高 $3$，到 $83$。把 $15$ 全部加到平均数上，就忽略了分摊。",
@@ -3904,6 +4789,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-means-and-sums": {
+    intro: t(
+      "A runner's mean time over $5$ races is $55$ minutes, so the total is $5 \\times 55 = 275$ minutes.\n\nCheck: $275 \\div 5 = 55$, the given mean.\n\nIn this lesson we move between a mean and a total, and combine the means of two groups.",
+      "一名跑者 $5$ 场比赛的平均用时为 $55$ 分钟，所以总用时为 $5 \\times 55 = 275$ 分钟。\n\n检验：$275 \\div 5 = 55$，正是所给的平均数。\n\n本课我们在平均数和总和之间转换，并合并两组的平均数。",
+    ),
+    watch: t("The total is the mean times the count; the mean alone is not the total.", "总和等于平均数乘以个数；平均数本身不是总和。"),
+    hardWatch: t(
+      "Combine totals, not means: $10$ students averaging $70$ and $30$ averaging $90$ give $(700 + 2700) \\div 40 = 85$, not $80$. Equal groups are the only case where the plain average works.",
+      "合并的是总和，不是平均数：$10$ 名学生平均 $70$、$30$ 名平均 $90$，合起来为 $(700 + 2700) \\div 40 = 85$，不是 $80$。只有两组人数相同时才能直接平均。",
+    ),
     tip: t(
       "A mean is the total divided by the count, so the total is the mean times the count. Four trips with a mean of $25$ miles cover $100$ miles altogether. Dividing the mean by the count goes in the wrong direction, and it is easy to spot because a total cannot be smaller than its mean here.",
       "平均数是总和除以个数，所以总和是平均数乘个数。四次行程平均 $25$ 英里，一共 $100$ 英里。用平均数除以个数方向就反了，这很容易发现，因为这里总和不可能比平均数小。",
@@ -3914,6 +4808,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-unknown-values-from-center-measures": {
+    intro: t(
+      "Test scores of $74, 64, 73$ need a fourth score for a mean of $69$. Four tests must total $4 \\times 69 = 276$, and the three add to $211$, so the fourth is $276 - 211 = 65$.\n\nCheck: $(74 + 64 + 73 + 65) \\div 4 = 276 \\div 4 = 69$.\n\nIn this lesson we find a missing value from a given mean or median.",
+      "成绩 $74, 64, 73$ 还需第四次成绩使平均数为 $69$。四次总分必须是 $4 \\times 69 = 276$，前三次和为 $211$，所以第四次为 $276 - 211 = 65$。\n\n检验：$(74 + 64 + 73 + 65) \\div 4 = 276 \\div 4 = 69$。\n\n本课我们由给定的平均数或中位数求缺失的值。",
+    ),
+    watch: t(
+      "Find the total the mean requires, with the new count, and subtract what is already there; the target mean itself is not the missing score.",
+      "按新的个数求出平均数要求的总和，再减去已有的部分；目标平均数本身不是缺失的成绩。",
+    ),
+    hardWatch: t(
+      "Six numbers in order have the mean of the third and fourth as their median: if the third is $65$ and the median $69$, the fourth is $2(69) - 65 = 73$.",
+      "按顺序排列的六个数，中位数是第三、四个数的平均数：若第三个是 $65$、中位数是 $69$，第四个就是 $2(69) - 65 = 73$。",
+    ),
     tip: t(
       "Work backward: the required total is target mean times the full count, and the missing value is that total minus the known ones. Three scores of $80$, $90$ and $85$ with a target of $86$ over four tests need $344 - 255 = 89$. Averaging only the known ones with the target is the trap.",
       "倒着算：所需总和是目标平均数乘总个数，所缺的值是总和减去已知值。三次成绩 $80$、$90$、$85$，四次平均目标 $86$，需要 $344 - 255 = 89$。只把已知值与目标平均是陷阱。",
@@ -3924,6 +4830,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-measures-of-spread": {
+    intro: t(
+      "Set A is $15, 17, 20, 29$, with range $29 - 15 = 14$; set B is $16, 18, 22, 52$, with range $52 - 16 = 36$.\n\nCheck: B's range is greater by $36 - 14 = 22$.\n\nIn this lesson we compare spread through the range and the standard deviation.",
+      "集合 A 为 $15, 17, 20, 29$，极差 $29 - 15 = 14$；集合 B 为 $16, 18, 22, 52$，极差 $52 - 16 = 36$。\n\n检验：B 的极差大 $36 - 14 = 22$。\n\n本课我们用极差和标准差比较数据的离散程度。",
+    ),
+    watch: t(
+      "The range is the largest value minus the smallest, using only the two ends; it is not the count of values or the difference of the largest values.",
+      "极差是最大值减最小值，只用两端；它不是数据个数，也不是两组最大值之差。",
+    ),
+    hardWatch: t(
+      "Standard deviation measures the typical distance from the mean: $70, 71, 72$ and $60, 71, 82$ share the mean $71$, but the second lies farther from it, so its standard deviation is greater.",
+      "标准差衡量各值到平均数的典型距离：$70, 71, 72$ 和 $60, 71, 82$ 的平均数都是 $71$，但后者离平均数更远，所以标准差更大。",
+    ),
     tip: t(
       "Range is the largest minus the smallest. Find it for each set separately, then compare. Sets $2, 5, 9$ and $1, 4, 16$ have ranges $7$ and $15$, so the gap is $8$. Comparing only the largest values, or subtracting one set from the other term by term, is not the same.",
       "极差是最大值减最小值。分别求出每组的极差，再比较。$2, 5, 9$ 和 $1, 4, 16$ 的极差是 $7$ 和 $15$，所以相差 $8$。只比较最大值，或者逐项相减，都不是同一回事。",
@@ -3934,6 +4852,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-median-from-frequencies": {
+    intro: t(
+      "The values $1, 2, 3, 4$ occur $3, 4, 2, 2$ times: $11$ values, so the median is the $6$th. The running totals are $3, 7, 9, 11$, so the $6$th value is $2$.\n\nCheck: $3$ values lie below $2$ and $4$ above, neither more than half of $11$.\n\nIn this lesson we find a median from a frequency table by counting positions.",
+      "值 $1, 2, 3, 4$ 分别出现 $3, 4, 2, 2$ 次：共 $11$ 个值，中位数是第 $6$ 个。累计次数为 $3, 7, 9, 11$，所以第 $6$ 个值是 $2$。\n\n检验：低于 $2$ 的有 $3$ 个，高于的有 $4$ 个，都不超过 $11$ 的一半。\n\n本课我们在频数表中按位置数出中位数。",
+    ),
+    watch: t(
+      "The median is about positions in the full list, not the middle of the values listed in the table or the value with the largest count.",
+      "中位数看的是完整数据中的位置，不是表中所列值的中间值，也不是次数最多的值。",
+    ),
+    hardWatch: t(
+      "With an even count $n$, the median is the mean of the values in positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$; when both fall on the same value, that value is the median.",
+      "个数 $n$ 为偶数时，中位数是第 $\\frac{n}{2}$ 个与第 $\\frac{n}{2} + 1$ 个值的平均数；两者落在同一个值上时，中位数就是这个值。",
+    ),
     tip: t(
       "A frequency table is a compressed list. Add the frequencies to get $n$. For an odd count, the median sits in position $\\frac{n + 1}{2}$. Count through running totals until you reach it. With $4$, $5$ and $2$ copies of $1$, $2$ and $3$: position $6$ falls among the $2$s. The middle column may mislead.",
       "频数表是压缩的列表。把频数相加得到 $n$。个数为奇数时，中位数在第 $\\frac{n + 1}{2}$ 位。累计频数直到到达这一位。$1$、$2$、$3$ 分别有 $4$、$5$、$2$ 个：第 $6$ 位落在 $2$ 中。中间那一列可能会误导。",
@@ -3944,6 +4874,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-frequency-distributions": {
+    intro: t(
+      "A table shows $4, 7, 6, 3$ students reading $1, 2, 3, 4$ books. At least $3$ books means $3$ or $4$: $6 + 3 = 9$ students.\n\nCheck: the other $4 + 7 = 11$ students read fewer, and $9 + 11 = 20$, the whole class.\n\nIn this lesson we read counts and fractions from a frequency table.",
+      "一张表显示读 $1, 2, 3, 4$ 本书的学生分别有 $4, 7, 6, 3$ 人。至少 $3$ 本指 $3$ 本或 $4$ 本：$6 + 3 = 9$ 人。\n\n检验：其余 $4 + 7 = 11$ 人读得更少，$9 + 11 = 20$，正是全班人数。\n\n本课我们从频数表中读出人数和比例。",
+    ),
+    watch: t(
+      '"At least $3$" includes $3$; "more than $3$" does not. Add the counts, not the values in the top row.',
+      '"至少 $3$"包括 $3$；"多于 $3$"不包括。加的是人数，不是第一行的值。',
+    ),
+    hardWatch: t(
+      "For a fraction of the students, the denominator is the total of all the counts, here $20$, not the number of columns.",
+      "求学生所占比例时，分母是所有人数之和，这里是 $20$，不是列数。",
+    ),
     tip: t(
       "The top row gives the values and the bottom row gives how many people had each. At least a value includes that value and all above it, so add those frequencies. With counts $5$, $4$, $3$, $2$ for $0$ to $3$, at least $2$ means $3 + 2 = 5$. Adding the values themselves is the mistake.",
       "上面一行是值，下面一行是每个值对应的人数。“至少”包括这个值和它以上的值，所以把这些频数相加。$0$ 到 $3$ 的人数是 $5$、$4$、$3$、$2$ 时，至少 $2$ 就是 $3 + 2 = 5$。把值本身相加就错了。",
@@ -3954,6 +4896,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-category-tables": {
+    intro: t(
+      "A table lists adult and child tickets for three days. For Friday and Sunday together, add all four of those cells, for example $26 + 23 + 24 + 10 = 83$.\n\nCheck: the Friday row gives $49$ and the Sunday row $34$, and $49 + 34 = 83$.\n\nIn this lesson we read sums and fractions from a table with rows and columns.",
+      "一张表列出三天的成人票和儿童票。求周五和周日合计，就把这四格相加，例如 $26 + 23 + 24 + 10 = 83$。\n\n检验：周五一行为 $49$，周日一行为 $34$，$49 + 34 = 83$。\n\n本课我们从有行有列的表中读出和与比例。",
+    ),
+    watch: t(
+      "Match each cell to both its row and its column; a question about both kinds of ticket needs every cell in those rows.",
+      "每一格都要对准行和列；问两种票时，要用这些行中的每一格。",
+    ),
+    hardWatch: t(
+      '"What fraction of all child tickets" makes the child column the whole: with $23, 29, 10$ child tickets, Saturday\'s share is $\\frac{29}{62}$, not $29$ over the grand total.',
+      '"占全部儿童票的几分之几"说明整体是儿童票一列：儿童票为 $23, 29, 10$ 时，周六所占为 $\\frac{29}{62}$，而不是 $29$ 除以总数。',
+    ),
     tip: t(
       "Locate the rows or columns named in the question, then add every cell inside them. Asking for both kinds on two days means two whole rows: rows with $10$, $5$ and $4$, $6$ total $25$. Reading only one column, or including the row left out, gives the wrong options.",
       "找到题目所说的行或列，再把其中每个单元格相加。问两天的两种票，就是两整行：$10$、$5$ 和 $4$、$6$ 这两行共 $25$。只读一列，或者把没问的那一行算进去，都是错误选项。",
@@ -3964,6 +4918,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-trend-graphs": {
+    intro: t(
+      "A graph shows a club with $40$ members in year $2$ and $30$ in year $6$. The change, later minus earlier, is $30 - 40 = -10$.\n\nCheck: $40 + (-10) = 30$, the later reading.\n\nIn this lesson we read changes and average rates of change from a graph.",
+      "一张图显示某俱乐部第 $2$ 年有 $40$ 名会员，第 $6$ 年有 $30$ 名。变化量（后减前）为 $30 - 40 = -10$。\n\n检验：$40 + (-10) = 30$，正是后来的读数。\n\n本课我们从图中读出变化量和平均变化率。",
+    ),
+    watch: t(
+      "Subtract earlier from later, so a drop is negative; read the values off the vertical axis, not the years.",
+      "用后面的值减前面的值，所以减少为负；数值从纵轴读，不是年份。",
+    ),
+    hardWatch: t(
+      "An average rate of change divides the change by the time between: $-10$ members over $4$ years is $-\\frac{5}{2}$ members per year.",
+      "平均变化率是变化量除以经过的时间：$4$ 年减少 $10$ 人，即每年 $-\\frac{5}{2}$ 人。",
+    ),
     tip: t(
       "Find the two heights on the graph at the named times, then subtract, later minus earlier. A rise from $12$ to $18$ is a change of $6$, and a fall from $18$ to $12$ is $-6$. A falling graph needs a negative sign, so reversing the subtraction produces the trap value.",
       "在图上找到指定时间的两个高度，再用后面的减前面的。从 $12$ 升到 $18$，变化是 $6$；从 $18$ 降到 $12$，变化是 $-6$。下降的图需要负号，所以减反了就得到陷阱值。",
@@ -3974,6 +4940,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reasoning-about-data-displays": {
+    intro: t(
+      "A box plot has its box from $8$ to $14$. The interquartile range is $14 - 8 = 6$.\n\nCheck: the box holds the middle half of the data, and its width is $6$.\n\nIn this lesson we read quartiles from a box plot and use the fact that each part holds about a quarter of the data.",
+      "一个箱线图的箱子从 $8$ 到 $14$。四分位距为 $14 - 8 = 6$。\n\n检验：箱子包含中间一半的数据，宽度为 $6$。\n\n本课我们从箱线图读出四分位数，并利用每一段约含四分之一数据这一点。",
+    ),
+    watch: t(
+      "The interquartile range is the third quartile minus the first, the length of the box; the range uses the whiskers' ends.",
+      "四分位距是上四分位数减下四分位数，即箱子的长度；极差用的是两条须的端点。",
+    ),
+    hardWatch: t(
+      "Each of the four parts holds about a quarter of the values however wide it is: of $36$ values, about $9$ lie at or above the third quartile.",
+      "四段中每一段都约含四分之一的数据，与宽窄无关：$36$ 个值中约有 $9$ 个不低于上四分位数。",
+    ),
     tip: t(
       "A box plot marks five numbers. The box runs from the first quartile to the third, and the line inside is the median. The interquartile range is the box's width: for a box from $10$ to $25$, it is $15$. The full range uses the whisker ends, and that is the wrong option.",
       "箱线图标出五个数。箱子从第一四分位数到第三四分位数，里面的线是中位数。四分位距就是箱子的宽度：箱子从 $10$ 到 $25$ 时是 $15$。极差用的是须的两端，那是错误选项。",
@@ -3984,6 +4962,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-simple-probability": {
+    intro: t(
+      "A jar holds $6$ red, $9$ blue and $13$ green marbles, $28$ in all. The chance of not blue is $\\frac{6 + 13}{28} = \\frac{19}{28}$.\n\nCheck: the chance of blue is $\\frac{9}{28}$, and $\\frac{19}{28} + \\frac{9}{28} = 1$.\n\nIn this lesson we find a probability as favorable outcomes over all equally likely outcomes.",
+      "罐中有红球 $6$ 个、蓝球 $9$ 个、绿球 $13$ 个，共 $28$ 个。不是蓝球的概率为 $\\frac{6 + 13}{28} = \\frac{19}{28}$。\n\n检验：蓝球的概率为 $\\frac{9}{28}$，$\\frac{19}{28} + \\frac{9}{28} = 1$。\n\n本课我们把概率看作有利结果数除以所有等可能结果数。",
+    ),
+    watch: t(
+      'The denominator counts every outcome, all colors together; "not blue" counts the other colors, or $1$ minus the chance of blue.',
+      '分母要数所有结果，即所有颜色合起来；"不是蓝色"数的是其他颜色，或用 $1$ 减去蓝色的概率。',
+    ),
+    hardWatch: t(
+      "Count multiples by division: from $1$ to $32$ the multiples of $5$ are $5, 10, \\ldots, 30$, which is $6$ of them, so the chance is $\\frac{6}{32} = \\frac{3}{16}$.",
+      "用除法数倍数：$1$ 到 $32$ 中 $5$ 的倍数为 $5, 10, \\ldots, 30$，共 $6$ 个，所以概率为 $\\frac{6}{32} = \\frac{3}{16}$。",
+    ),
     tip: t(
       "Probability is favorable outcomes over all outcomes. Add every category for the denominator. For not a color, either add the others or subtract from the total. With $4$ red, $5$ blue and $11$ green, not green is $\\frac{9}{20}$. Comparing the other colors with the excluded color gives odds rather than a probability.",
       "概率是有利结果数除以全部结果数。把所有类别相加作分母。对“不是某种颜色”，要么加上其他颜色，要么从总数中减去。$4$ 红、$5$ 蓝、$11$ 绿，不是绿色的概率是 $\\frac{9}{20}$。用其他颜色比被排除的颜色，得到的是赔率而不是概率。",
@@ -3994,6 +4984,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-probability-from-a-two-way-table": {
+    intro: t(
+      'A table splits $102$ people by role and by bus or car; $29$ are students who come by car. The chance a random person is such a student is $\\frac{29}{102}$.\n\nCheck: the four cells $16, 24, 33, 29$ add to $102$, the denominator.\n\nIn this lesson we find probabilities for "and" and "or" from a two-way table.',
+      '一张表按身份和乘公交或开车把 $102$ 人分类；开车来的学生有 $29$ 人。随机一人是这样的学生的概率为 $\\frac{29}{102}$。\n\n检验：四格 $16, 24, 33, 29$ 之和为 $102$，正是分母。\n\n本课我们从二维表中求"且"和"或"的概率。',
+    ),
+    watch: t(
+      '"A student who comes by car" is one cell over the grand total; dividing by the students\' row total answers a different question.',
+      '"开车来的学生"是一格除以总数；除以学生一行的合计回答的是另一个问题。',
+    ),
+    hardWatch: t(
+      'For "student or car", add the students\' row and the car column, then subtract the cell they share: $62 + 53 - 29 = 86$, so $\\frac{86}{102} = \\frac{43}{51}$.',
+      '求"学生或开车"时，把学生一行和开车一列相加，再减去它们共有的一格：$62 + 53 - 29 = 86$，所以为 $\\frac{86}{102} = \\frac{43}{51}$。',
+    ),
     tip: t(
       "An outcome with two required features is one cell, and with no condition, the denominator is the whole table. So add all four cells first. A cell of $12$ in a table of $60$ gives $\\frac{1}{5}$. Dividing by that cell's row or column total answers a different, conditional question.",
       "同时具备两个特征的结果就是一个单元格，没有条件时，分母是整张表。所以先把四个单元格相加。$60$ 人的表中单元格为 $12$，概率是 $\\frac{1}{5}$。除以所在行或列的总数，回答的是另一个条件概率问题。",
@@ -4004,6 +5006,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-conditional-probability-from-a-table": {
+    intro: t(
+      "Of $40$ drivers tested in the morning, $16$ passed. Given a morning driver, the chance of passing is $\\frac{16}{40} = \\frac{2}{5}$.\n\nCheck: the morning row is $16 + 24 = 40$, the denominator.\n\nIn this lesson we find a conditional probability by keeping only the row or column the condition names.",
+      "上午参加路考的 $40$ 名司机中有 $16$ 人通过。已知是上午的司机，通过的概率为 $\\frac{16}{40} = \\frac{2}{5}$。\n\n检验：上午一行为 $16 + 24 = 40$，正是分母。\n\n本课我们只保留条件所指的行或列，求条件概率。",
+    ),
+    watch: t(
+      'The condition sets the denominator: "a driver who took it in the morning" means the morning row\'s total, not all drivers.',
+      '条件决定分母："上午参加考试的司机"指上午一行的合计，不是全部司机。',
+    ),
+    hardWatch: t(
+      "When the condition is a column, use that column's total: given a failed driver, the chance of evening is evening-failed over all who failed, $\\frac{29}{24 + 29} = \\frac{29}{53}$.",
+      "条件是某一列时，用该列的合计：已知未通过，是晚上的概率为晚上未通过人数除以全部未通过人数，$\\frac{29}{24 + 29} = \\frac{29}{53}$。",
+    ),
     tip: t(
       "A phrase such as if chosen from a group shrinks the possibilities to that group. So the denominator is that row's total, not the table's. If a row has $30$ people and $12$ of them qualify, the probability is $\\frac{2}{5}$. Dividing by the whole table is the expected mistake.",
       "“从某一组中选取”这样的说法把可能性缩小到这一组。所以分母是这一行的总数，而不是整张表的。一行有 $30$ 人，其中 $12$ 人符合，概率是 $\\frac{2}{5}$。除以整张表的总数是预料中的错误。",
@@ -4014,6 +5028,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-conditional-probability": {
+    intro: t(
+      "A club has $27$ chess players, and $12$ of them also play go. Given a chess player, the chance of go is $\\frac{12}{27} = \\frac{4}{9}$.\n\nCheck: the denominator is the $27$ chess players, the group the condition names.\n\nIn this lesson we find conditional probabilities from counts and from draws without replacement.",
+      "一个俱乐部有 $27$ 人下国际象棋，其中 $12$ 人也下围棋。已知是下国际象棋的人，也下围棋的概率为 $\\frac{12}{27} = \\frac{4}{9}$。\n\n检验：分母是条件所指的 $27$ 名国际象棋选手。\n\n本课我们由人数以及不放回抽取求条件概率。",
+    ),
+    watch: t("Divide by the size of the given group, not by the whole club.", "除以已知那一组的人数，而不是整个俱乐部的人数。"),
+    hardWatch: t(
+      "Without replacement, the first draw changes the box: after one red pen from $5$ red and $8$ black, $4$ red remain among $12$, so the chance is $\\frac{4}{12} = \\frac{1}{3}$.",
+      "不放回时，第一次抽取改变了盒子：$5$ 支红笔、$8$ 支黑笔中先抽出一支红笔后，$12$ 支中剩 $4$ 支红笔，概率为 $\\frac{4}{12} = \\frac{1}{3}$。",
+    ),
     tip: t(
       "Given a condition, the group described by it becomes the new whole. The largest number in the story is often irrelevant. Among $40$ swimmers in a larger club, if $10$ also row, a chosen swimmer rows with probability $\\frac{1}{4}$. Dividing by the entire club's size is the trap, and the club total is a distractor.",
       "有条件时，条件所描述的这一组就成了新的全体。题中最大的数往往无关。一个较大的俱乐部中有 $40$ 名游泳者，其中 $10$ 人也划船，选一名游泳者，划船的概率是 $\\frac{1}{4}$。除以整个俱乐部的人数是陷阱，俱乐部总数只是干扰。",
@@ -4024,6 +5047,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-estimating-a-population-from-a-sample-proportion": {
+    intro: t(
+      "In a random sample of $90$ bulbs, $23$ are faulty. Of $22{,}500$ bulbs, about $\\frac{23}{90}(22{,}500) = 5750$ are faulty.\n\nCheck: $22{,}500$ is $250$ samples of $90$, and $250 \\times 23 = 5750$.\n\nIn this lesson we scale a sample proportion up to a population.",
+      "随机抽取的 $90$ 个灯泡中有 $23$ 个次品。$22{,}500$ 个灯泡中约有 $\\frac{23}{90}(22{,}500) = 5750$ 个次品。\n\n检验：$22{,}500$ 是 $250$ 个 $90$，$250 \\times 23 = 5750$。\n\n本课我们把样本比例放大到总体。",
+    ),
+    watch: t(
+      "Scale the proportion, not the count: $23$ is the sample's number of faulty bulbs, not the population's.",
+      "放大的是比例，不是个数：$23$ 是样本中的次品数，不是总体中的。",
+    ),
+    hardWatch: t(
+      "In tag and recapture, the tagged share of the catch estimates the tagged share of the lake: $11$ of $55$ is $\\frac{1}{5}$, so $275$ tagged fish suggest about $275 \\times 5 = 1375$ in all.",
+      "标记重捕法中，捕获样本中被标记的比例估计湖中被标记的比例：$55$ 条中 $11$ 条是 $\\frac{1}{5}$，所以 $275$ 条标记鱼说明总数约为 $275 \\times 5 = 1375$。",
+    ),
     tip: t(
       "A random sample's share is the estimate for the whole group, so multiply the population by that share. If $4$ of $50$ sampled items are flawed, then of $5{,}000$ items about $400$ are flawed. Scaling up is the same: the batch is $100$ times the sample. Reporting the sample's count or its percent misses the request.",
       "随机样本的比例就是对整体的估计，所以用总体乘这个比例。抽样 $50$ 件有 $4$ 件有缺陷，$5{,}000$ 件中约有 $400$ 件有缺陷。按倍数放大也一样：这批是样本的 $100$ 倍。只报样本的个数或百分比，就没答到所问的内容。",
@@ -4034,6 +5069,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-judging-evidence-from-a-sample": {
+    intro: t(
+      'A school picks $160$ students at random, and $55\\%$ favor a later start. That supports "about $55\\%$ of the school favors it", not "exactly $55\\%$" and not a claim about other schools.\n\nCheck: the sample was random and from this school, so it speaks for this school only, with some margin.\n\nIn this lesson we judge what a sample can and cannot support.',
+      '一所学校随机选出 $160$ 名学生，$55\\%$ 赞成推迟上学时间。这支持"全校约 $55\\%$ 赞成"，而不是"恰好 $55\\%$"，也不能推及其他学校。\n\n检验：样本是从本校随机抽取的，只能代表本校，并有一定误差。\n\n本课我们判断一个样本能支持什么、不能支持什么。',
+    ),
+    watch: t(
+      "A random sample gives an estimate with some error, and only for the population it was drawn from.",
+      "随机样本给出的是带误差的估计，而且只适用于抽样的总体。",
+    ),
+    hardWatch: t(
+      "A sample chosen for convenience can be biased: people at a coffee shop drink more coffee than the town as a whole, and a larger such sample keeps the same bias.",
+      "为方便而选的样本可能有偏差：咖啡店里的人比全镇居民喝更多咖啡，同样方式抽更多人，偏差依然存在。",
+    ),
     tip: t(
       "A random sample supports an approximate claim about the group it was drawn from, and nothing more. So choose the conclusion that says about that percent of that group. Options that claim exactness, that extend to other groups such as all students in a country, or that assert a cause go too far.",
       "随机样本只支持对其抽样群体的近似结论，仅此而已。所以选择“这个群体中大约这个百分比”的结论。声称精确、推广到其他群体（比如全国所有学生）或者断言因果的选项，都说过头了。",
@@ -4044,6 +5091,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-a-model-type": {
+    intro: t(
+      "A table has $y = 3, 7, 19, 39, 67$ for $x = 0$ to $4$. The differences are $4, 12, 20, 28$, which grow by $8$ each step, so the model is quadratic.\n\nCheck: equal first differences would mean linear, and equal ratios exponential; neither holds here.\n\nIn this lesson we tell linear, quadratic and exponential models apart from tables and descriptions.",
+      "一张表中 $x = 0$ 到 $4$ 时 $y = 3, 7, 19, 39, 67$。差为 $4, 12, 20, 28$，每步增加 $8$，所以是二次模型。\n\n检验：一阶差相等才是线性，比值相等才是指数；这里都不成立。\n\n本课我们从表格和描述中区分线性、二次和指数模型。",
+    ),
+    watch: t(
+      "Equal differences mean linear, equal second differences mean quadratic, and equal ratios, as in $2, 6, 18, 54$, mean exponential.",
+      "差相等是线性，二阶差相等是二次，比值相等（如 $2, 6, 18, 54$）是指数。",
+    ),
+    hardWatch: t(
+      "In words, growth by the same amount each year is linear and growth by the same percent each year is exponential.",
+      "用文字描述时，每年增加相同的量是线性，每年增加相同的百分比是指数。",
+    ),
     tip: t(
       "Test a table with equally spaced inputs in order. Constant differences mean linear. Constant differences of the differences mean quadratic. A constant ratio means exponential. For $1, 2, 5, 10$, the differences are $1, 3, 5$, which rise steadily, so it is quadratic. Unequal first differences alone do not prove exponential growth.",
       "对输入等距的表格依次检验。差恒定是线性。差的差恒定是二次。比恒定是指数。$1, 2, 5, 10$ 的差是 $1, 3, 5$，稳定增加，所以是二次。仅仅一阶差不相等并不能证明是指数增长。",
@@ -4054,6 +5113,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-fitting-a-linear-model-to-data": {
+    intro: t(
+      "A line of best fit passes through $(0, 50)$ and $(10, 20)$. Its slope is $\\frac{20 - 50}{10 - 0} = -3$ and it crosses the $y$-axis at $50$, so $y = -3x + 50$.\n\nCheck: at $x = 10$, $-3(10) + 50 = 20$, a point on the line.\n\nIn this lesson we write the equation of a fitted line and use it to predict.",
+      "一条最佳拟合直线经过 $(0, 50)$ 和 $(10, 20)$。斜率为 $\\frac{20 - 50}{10 - 0} = -3$，与 $y$ 轴交于 $50$，所以 $y = -3x + 50$。\n\n检验：$x = 10$ 时 $-3(10) + 50 = 20$，正是直线上的点。\n\n本课我们写出拟合直线的方程，并用它预测。",
+    ),
+    watch: t(
+      "A line falling to the right has a negative slope; read the intercept where the line, not a data point, crosses the $y$-axis.",
+      "向右下降的直线斜率为负；截距读的是直线与 $y$ 轴的交点，而不是某个数据点。",
+    ),
+    hardWatch: t(
+      "Predict from the line's equation, not from the nearest plotted point: substitute the given $x$ and compute $y$.",
+      "用直线的方程预测，而不是用最近的数据点：代入所给的 $x$ 求 $y$。",
+    ),
     tip: t(
       "Describe the drawn line, not the dots. Read where it crosses the $y$-axis and another point it clearly passes through, then compute the slope. A line crossing at $5$ and reaching $25$ at $x = 10$ has slope $2$, so $y = 2x + 5$. Using a stray data point as an anchor skews the slope.",
       "描述的是画出的直线，不是那些点。读出它穿过 $y$ 轴的位置和它明显经过的另一点，再求斜率。在 $5$ 处穿过、$x = 10$ 时到达 $25$ 的直线，斜率是 $2$，所以 $y = 2x + 5$。用偏离的数据点作基准会使斜率出错。",
@@ -4064,6 +5135,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-a-linear-model": {
+    intro: t(
+      "A plumber charges $C = 9h + 51$ dollars. For $17$ hours that is $9(17) + 51 = 153 + 51 = 204$ dollars.\n\nCheck: $204 - 51 = 153$, and $153 \\div 9 = 17$ hours.\n\nIn this lesson we evaluate a linear model and solve it backward for the input.",
+      "一名水管工收费 $C = 9h + 51$ 美元。$17$ 小时为 $9(17) + 51 = 153 + 51 = 204$ 美元。\n\n检验：$204 - 51 = 153$，$153 \\div 9 = 17$ 小时。\n\n本课我们代入线性模型求值，并反过来求输入。",
+    ),
+    watch: t(
+      "The constant $51$ is a fixed fee charged once; the slope $9$ is the charge per hour.",
+      "常数 $51$ 是只收一次的固定费用；斜率 $9$ 是每小时的费用。",
+    ),
+    hardWatch: t(
+      "To find the hours from a bill, subtract the fixed fee first and then divide by the hourly rate; dividing the whole bill by $9$ counts the fee as hours.",
+      "由账单求小时数时，先减去固定费用，再除以每小时费用；把整张账单除以 $9$ 会把固定费用也算成小时。",
+    ),
     tip: t(
       "To evaluate a model, substitute the input, multiply, then add the fixed part. With $C = 20h + 15$ for $6$ hours: $120 + 15 = 135$. The fixed $15$ is charged once. Adding it to the rate first, and then multiplying by the hours, charges it every hour and overstates the bill.",
       "要计算模型的值，代入输入，先乘，再加固定部分。$C = 20h + 15$，$6$ 小时：$120 + 15 = 135$。固定的 $15$ 只收一次。先把它加到费率上再乘小时数，就每小时都收了，账单被高估。",
@@ -4074,6 +5157,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-partitioning-a-total-in-a-given-ratio": {
+    intro: t(
+      "Split $\\$2340$ in the ratio $2:11$. There are $2 + 11 = 13$ equal parts of $2340 \\div 13 = 180$, so the shares are $360$ and $1980$.\n\nCheck: $360 + 1980 = 2340$ and $360:1980 = 2:11$.\n\nIn this lesson we divide a total in a given ratio.",
+      "把 $\\$2340$ 按 $2:11$ 分配。共 $2 + 11 = 13$ 份，每份 $2340 \\div 13 = 180$，所以两份为 $360$ 和 $1980$。\n\n检验：$360 + 1980 = 2340$，且 $360:1980 = 2:11$。\n\n本课我们把一个总量按给定比例分配。",
+    ),
+    watch: t(
+      "Divide by the sum of the ratio's terms to find one part; the ratio's terms themselves are not dollars.",
+      "先用比的各项之和去除，求出一份；比的项本身不是美元数。",
+    ),
+    hardWatch: t(
+      "A difference between pieces is a difference of parts: in $2:11:5$ of $324$, a part is $18$, so the longest exceeds the shortest by $(11 - 2)(18) = 162$.",
+      "两段之差就是份数之差：$324$ 按 $2:11:5$ 分，每份 $18$，最长比最短多 $(11 - 2)(18) = 162$。",
+    ),
     tip: t(
       "Add the ratio's numbers to get the total parts, divide the amount by that sum to get one part, and multiply by the share's number. Splitting $400$ in the ratio $3:5$ gives $8$ parts of $50$, so the larger share is $250$. Treating $\\frac{3}{5}$ as a fraction of the whole is the trap.",
       "把比中的数相加得到总份数，用总量除以这个和得到一份，再乘这部分的份数。按 $3:5$ 分 $400$，共 $8$ 份，每份 $50$，所以较大的一份是 $250$。把 $\\frac{3}{5}$ 当作占整体的分数就是陷阱。",
@@ -4084,6 +5179,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-composing-chained-ratios": {
+    intro: t(
+      "If $a:b = 3:13$ and $b:c = 13:9$, the shared $b$ already matches, so $a:c = 3:9 = 1:3$.\n\nCheck: with $a = 3$, $b = 13$, $c = 9$, both given ratios hold.\n\nIn this lesson we chain two ratios through the quantity they share.",
+      "若 $a:b = 3:13$，$b:c = 13:9$，共同的 $b$ 已经一致，所以 $a:c = 3:9 = 1:3$。\n\n检验：取 $a = 3$、$b = 13$、$c = 9$，两个给定的比都成立。\n\n本课我们通过共同的量把两个比连起来。",
+    ),
+    watch: t(
+      "The shared term must be the same number in both ratios before you read off the outer two; then simplify.",
+      "先让共同的项在两个比中取同一个数，再读出两端的比；最后化简。",
+    ),
+    hardWatch: t(
+      "When the shared term differs, scale to a common value: roses to tulips $3:13$ and tulips to lilies $4:9$ become $12:52:117$, so $351$ lilies, three times $117$, go with $36$ roses.",
+      "共同的项不同时，先放大到同一个值：玫瑰比郁金香 $3:13$、郁金香比百合 $4:9$ 变为 $12:52:117$，所以 $351$ 朵百合（$117$ 的三倍）对应 $36$ 朵玫瑰。",
+    ),
     tip: t(
       "When the middle term has the same number in both ratios, it acts as a shared link, so the outer terms compare directly. If $a:b$ is $2:7$ and $b:c$ is $7:9$, then $a:c$ is $2:9$. Keep the order requested, because the reverse, $9:2$, is typically among the options.",
       "中间项在两个比中数值相同时，它就是共同的纽带，所以两端可以直接比较。若 $a:b$ 是 $2:7$，$b:c$ 是 $7:9$，则 $a:c$ 是 $2:9$。要保持所要求的顺序，因为反过来的 $9:2$ 通常也在选项中。",
@@ -4094,6 +5201,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-proportions": {
+    intro: t(
+      "If $4$ notebooks cost $\\$12$, one costs $\\$3$, so $10$ notebooks cost $\\$30$.\n\nCheck: $\\frac{12}{4} = \\frac{30}{10} = 3$, the same price each.\n\nIn this lesson we solve problems where quantities grow together, and ones where one shrinks as the other grows.",
+      "如果 $4$ 本笔记本要 $\\$12$，一本就是 $\\$3$，所以 $10$ 本要 $\\$30$。\n\n检验：$\\frac{12}{4} = \\frac{30}{10} = 3$，单价相同。\n\n本课我们解决两个量同增的问题，以及一个量增大时另一个减小的问题。",
+    ),
+    watch: t(
+      "Find the unit price and multiply; adding one dollar per extra item, or multiplying the counts, ignores the price.",
+      "先求单价再相乘；每多一件只加一美元，或把两个数量相乘，都忽略了单价。",
+    ),
+    hardWatch: t(
+      "More workers take fewer days: $6$ painters for $10$ days is $60$ painter-days, so $15$ painters take $60 \\div 15 = 4$ days, not more.",
+      "人越多天数越少：$6$ 人 $10$ 天是 $60$ 人天，所以 $15$ 人要 $60 \\div 15 = 4$ 天，而不是更多。",
+    ),
     tip: t(
       "With a constant price, cost is proportional to quantity, so find the cost of one and scale it. If $5$ pens cost $20$ dollars, one costs $4$ dollars, and $12$ cost $48$ dollars. Adding the difference in quantity to the cost, instead of multiplying, is the additive trap.",
       "单价不变时，费用与数量成正比，所以求出一件的费用再放大。$5$ 支笔 $20$ 美元，一支 $4$ 美元，$12$ 支 $48$ 美元。把数量的差直接加到费用上，而不是相乘，就是加法陷阱。",
@@ -4104,6 +5223,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-unit-rate": {
+    intro: t(
+      "A printer prints $180$ pages in $12$ minutes, so its rate is $180 \\div 12 = 15$ pages per minute.\n\nCheck: $15$ pages a minute for $12$ minutes is $180$ pages.\n\nIn this lesson we find unit rates and compare them.",
+      "一台打印机 $12$ 分钟打印 $180$ 页，速率为 $180 \\div 12 = 15$ 页每分钟。\n\n检验：每分钟 $15$ 页，$12$ 分钟共 $180$ 页。\n\n本课我们求单位速率并比较它们。",
+    ),
+    watch: t(
+      "A rate per minute divides the amount by the minutes; subtracting or adding them gives no rate.",
+      "每分钟的速率是总量除以分钟数；把它们相减或相加得不到速率。",
+    ),
+    hardWatch: t(
+      "Compare two machines by their rates, not their totals, since the totals cover different times: find each rate, then subtract.",
+      "比较两台机器要比速率，不比总量，因为总量对应的时间不同：先分别求速率，再相减。",
+    ),
     tip: t(
       "A rate per unit divides the first named quantity by the second. For miles per hour, it is miles over hours: $90$ miles in $5$ hours is $18$ miles per hour. Inverting gives hours per mile. Read the word after per, since that unit goes in the denominator.",
       "每单位的比率是用前面说的量除以后面说的量。每小时英里数就是英里除以小时：$5$ 小时 $90$ 英里，即每小时 $18$ 英里。颠倒过来就成了每英里的小时数。看“每”后面的词，这个单位放在分母。",
@@ -4114,6 +5245,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-distance-at-constant-speed": {
+    intro: t(
+      "A car drives at $40$ miles per hour for $2$ hours and $30$ minutes. That is $2.5$ hours, so it goes $40(2.5) = 100$ miles.\n\nCheck: $2$ hours give $80$ miles and the half hour $20$ more.\n\nIn this lesson we use distance equals speed times time, and find the average speed of a trip.",
+      '一辆车以 $40$ 英里/小时行驶 $2$ 小时 $30$ 分钟。即 $2.5$ 小时，所以行驶 $40(2.5) = 100$ 英里。\n\n检验：$2$ 小时行驶 $80$ 英里，半小时再行驶 $20$ 英里。\n\n本课我们使用"路程 = 速度 × 时间"，并求一段行程的平均速度。',
+    ),
+    watch: t(
+      "Turn minutes into hours before multiplying: $30$ minutes is $0.5$ hour, not $30$ and not a whole hour.",
+      "相乘前先把分钟化成小时：$30$ 分钟是 $0.5$ 小时，不是 $30$，也不是一整小时。",
+    ),
+    hardWatch: t(
+      "Average speed is total distance over total time: $60$ miles out at $30$ and back at $60$ takes $2 + 1 = 3$ hours for $120$ miles, so $40$, not $45$.",
+      "平均速度是总路程除以总时间：以 $30$ 去 $60$ 英里、以 $60$ 返回，用时 $2 + 1 = 3$ 小时，共 $120$ 英里，所以是 $40$，不是 $45$。",
+    ),
     tip: t(
       "Distance is speed times time, with the time in the same unit as the speed. So convert minutes to a fraction of an hour first. For $2$ hours and $15$ minutes at $40$ miles per hour: $2.25$ hours, so $90$ miles. Reading $2$ hours $15$ minutes as $2.15$ is the trap.",
       "距离是速度乘时间，时间的单位要与速度一致。所以先把分钟换算成小时的几分之几。$2$ 小时 $15$ 分钟，时速 $40$ 英里：$2.25$ 小时，所以 $90$ 英里。把 $2$ 小时 $15$ 分钟读成 $2.15$ 就是陷阱。",
@@ -4124,6 +5267,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-percent-of-a-number": {
+    intro: t(
+      "$35\\%$ of $80$ is $\\frac{35}{100}(80) = 28$.\n\nCheck: $10\\%$ of $80$ is $8$, and $3.5$ of those make $28$.\n\nIn this lesson we take a percent of a number, and find the number from one of its percents.",
+      "$80$ 的 $35\\%$ 是 $\\frac{35}{100}(80) = 28$。\n\n检验：$80$ 的 $10\\%$ 是 $8$，$3.5$ 个 $8$ 是 $28$。\n\n本课我们求一个数的百分之几，并由某个百分比求出这个数。",
+    ),
+    watch: t(
+      "A percent is a number of hundredths: divide by $100$, and do not add the percent to the number.",
+      "百分数表示多少个百分之一：要除以 $100$，不要把百分数加到这个数上。",
+    ),
+    hardWatch: t(
+      "Go through the whole: if $20\\%$ of a number is $14$, the number is $14 \\div 0.2 = 70$, and $30\\%$ of it is $21$.",
+      "借助整体：若一个数的 $20\\%$ 是 $14$，这个数是 $14 \\div 0.2 = 70$，它的 $30\\%$ 是 $21$。",
+    ),
     tip: t(
       "A percent is a number out of $100$, so change it to a decimal or fraction and multiply. For $15\\%$ of $60$: $0.15(60) = 9$. Dividing by the percent, or forgetting to shift the decimal point, gives wrong values. A rough check also helps: $10\\%$ of $60$ is $6$, so the answer should be somewhat larger.",
       "百分比是以 $100$ 为分母的数，所以把它变成小数或分数再相乘。$60$ 的 $15\\%$：$0.15(60) = 9$。除以百分比，或者忘了移动小数点，都会错。粗略检验也有帮助：$60$ 的 $10\\%$ 是 $6$，所以答案应该略大一些。",
@@ -4134,6 +5289,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-expressing-a-ratio-as-a-percent": {
+    intro: t(
+      "A player made $18$ of $24$ free throws. That is $\\frac{18}{24} = 0.75$, or $75\\%$.\n\nCheck: $75\\%$ of $24$ is $18$.\n\nIn this lesson we write one quantity as a percent of another.",
+      "一名球员 $24$ 次罚球投中 $18$ 次。即 $\\frac{18}{24} = 0.75$，也就是 $75\\%$。\n\n检验：$24$ 的 $75\\%$ 是 $18$。\n\n本课我们把一个量写成另一个量的百分之几。",
+    ),
+    watch: t(
+      "Put the part over the whole and multiply by $100$; the count made is not itself a percent.",
+      "用部分除以整体再乘以 $100$；投中的次数本身不是百分比。",
+    ),
+    hardWatch: t(
+      '"A as a percent of B" makes B the whole: $150$ is $\\frac{150}{120} = 125\\%$ of $120$. That is more than $100\\%$, and the $25\\%$ is only how much more.',
+      '"A 是 B 的百分之几"说明 B 是整体：$150$ 是 $120$ 的 $\\frac{150}{120} = 125\\%$。它超过 $100\\%$，而 $25\\%$ 只是多出的部分。',
+    ),
     tip: t(
       "To express a part as a percent, divide the part by the whole and multiply by $100$. For $15$ out of $60$: $\\frac{15}{60} \\cdot 100 = 25$. Inverting the fraction gives a value above $100$, which is impossible here because the part cannot exceed the whole.",
       "把部分表示为百分比，用部分除以整体再乘 $100$。$60$ 中的 $15$：$\\frac{15}{60} \\cdot 100 = 25$。把分数颠倒会得到大于 $100$ 的值，这里不可能，因为部分不能超过整体。",
@@ -4144,6 +5311,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-total-from-a-percent": {
+    intro: t(
+      "$12$ students are $30\\%$ of a class. Then $0.3T = 12$, so $T = 12 \\div 0.3 = 40$.\n\nCheck: $30\\%$ of $40$ is $12$.\n\nIn this lesson we find a whole from a part and its percent.",
+      "$12$ 名学生占全班的 $30\\%$。则 $0.3T = 12$，所以 $T = 12 \\div 0.3 = 40$。\n\n检验：$40$ 的 $30\\%$ 是 $12$。\n\n本课我们由部分和它的百分比求出整体。",
+    ),
+    watch: t(
+      "Divide the part by the percent written as a decimal; adding the percent to the part treats it as a count.",
+      "用部分除以化成小数的百分比；把百分数加到部分上，是把它当成了人数。",
+    ),
+    hardWatch: t(
+      "After $25\\%$ off a coat costs $\\$60$, which is $75\\%$ of the original: $60 \\div 0.75 = 80$. Adding $25\\%$ of $60$ gives $75$, which uses the wrong whole.",
+      "打折 $25\\%$ 后外套售价 $\\$60$，是原价的 $75\\%$：$60 \\div 0.75 = 80$。在 $60$ 上加 $25\\%$ 得 $75$，用错了整体。",
+    ),
     tip: t(
       "When the part is known and the whole is not, divide the part by the percent as a decimal. If $12$ is $30\\%$ of a group: $12 \\div 0.30 = 40$. Taking $30\\%$ of $12$ gives something smaller than the part, which cannot be the whole, so check the size of your answer.",
       "部分已知而整体未知时，用部分除以百分比的小数形式。若 $12$ 是一个群体的 $30\\%$：$12 \\div 0.30 = 40$。取 $12$ 的 $30\\%$ 得到的比部分还小，不可能是整体，所以要检查答案的大小。",
@@ -4154,6 +5333,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-a-percent-change": {
+    intro: t(
+      "A $15\\%$ tip on a $\\$40$ bill is $0.15(40) = 6$, so the total is $\\$46$.\n\nCheck: in one step, $40(1.15) = 46$.\n\nIn this lesson we apply a percent increase or decrease and find the percent change between two values.",
+      "$\\$40$ 账单的 $15\\%$ 小费为 $0.15(40) = 6$，所以总额为 $\\$46$。\n\n检验：一步算，$40(1.15) = 46$。\n\n本课我们应用百分比增减，并求两个值之间的百分比变化。",
+    ),
+    watch: t(
+      "Find the percent of the amount and add it; the percent alone is not dollars, and the tip alone is not the total.",
+      "先求出金额的百分之几再加上；百分数本身不是美元，小费本身也不是总额。",
+    ),
+    hardWatch: t(
+      "Percent change compares the change with the starting value: from $800$ to $680$ is a change of $120$, and $\\frac{120}{800} = 15\\%$; dividing by $680$ uses the wrong whole.",
+      "百分比变化是变化量与起始值相比：从 $800$ 到 $680$ 变化 $120$，$\\frac{120}{800} = 15\\%$；除以 $680$ 用错了整体。",
+    ),
     tip: t(
       "To find a new amount, compute the increase and add it, or multiply by one factor. A $50$-dollar meal with a $10\\%$ fee costs $50(1.10) = 55$ dollars. Stopping at $5$ gives the added part alone, and the question asks for the total, so read to the end.",
       "求新的量时，算出增加的部分再相加，或者乘一个因子。$50$ 美元的餐费加 $10\\%$ 服务费，是 $50(1.10) = 55$ 美元。停在 $5$ 上只是增加的部分，而题目问的是总额，所以要读到最后。",
@@ -4164,6 +5355,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-taking-successive-percents": {
+    intro: t(
+      "$50\\%$ of $40\\%$ of $200$: first $40\\%$ of $200$ is $80$, then $50\\%$ of $80$ is $40$.\n\nCheck: $200(0.4)(0.5) = 40$.\n\nIn this lesson we take a percent of a percent of a quantity.",
+      "$200$ 的 $40\\%$ 的 $50\\%$：先求 $200$ 的 $40\\%$ 是 $80$，再求 $80$ 的 $50\\%$ 是 $40$。\n\n检验：$200(0.4)(0.5) = 40$。\n\n本课我们求一个量的百分之几的百分之几。",
+    ),
+    watch: t(
+      '"Of" means multiply, so the percents multiply; adding them, or using only one, gives a different quantity.',
+      '"的"表示相乘，所以百分数要相乘；把它们相加或只用其中一个，得到的是别的量。',
+    ),
+    hardWatch: t(
+      "The second percent is of the subgroup: if $60\\%$ of $500$ adults own a car and $30\\%$ of owners drive to work, then $70\\%$ of the $300$ owners, $210$, own a car but do not drive to work.",
+      "第二个百分比针对的是子群体：$500$ 名成年人中 $60\\%$ 有车，有车者中 $30\\%$ 开车上班，那么 $300$ 名有车者的 $70\\%$，即 $210$ 人，有车但不开车上班。",
+    ),
     tip: t(
       "The word of means multiply, so a percent of a percent multiplies the decimals. Work from the right: $20\\%$ of $300$ is $60$, and $50\\%$ of that is $30$. Adding the percents to get $70\\%$ of the number is the trap, and the order of the two percents does not matter.",
       "“的”表示相乘，所以百分比的百分比就是小数相乘。从右往左算：$300$ 的 $20\\%$ 是 $60$，它的 $50\\%$ 是 $30$。把百分比相加成 $70\\%$ 就是陷阱；两个百分比的顺序无所谓。",
@@ -4174,6 +5377,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-successive-percent-changes": {
+    intro: t(
+      "A $\\$100$ price rises $20\\%$ to $\\$120$, then falls $20\\%$ to $120(0.8) = \\$96$.\n\nCheck: the fall takes $\\$24$, which is $20\\%$ of $120$, not of $100$.\n\nIn this lesson we apply one percent change after another.",
+      "$\\$100$ 的价格涨 $20\\%$ 到 $\\$120$，再跌 $20\\%$ 到 $120(0.8) = \\$96$。\n\n检验：下跌了 $\\$24$，是 $120$ 的 $20\\%$，不是 $100$ 的。\n\n本课我们依次应用多次百分比变化。",
+    ),
+    watch: t(
+      "Each change applies to the value it finds, so multiply the factors; a rise and a fall of the same percent do not cancel.",
+      "每次变化都作用于当时的值，所以要把因子相乘；涨跌相同的百分比并不会抵消。",
+    ),
+    hardWatch: t(
+      "For the final price as a percent of the original, multiply the factors: $(1.2)(0.8) = 0.96$, so $96\\%$, not $100 + 20 - 20$.",
+      "求最终价格是原价的百分之几时，把因子相乘：$(1.2)(0.8) = 0.96$，即 $96\\%$，而不是 $100 + 20 - 20$。",
+    ),
     tip: t(
       "Each change applies to the latest value, so multiply by one factor per change. A value of $200$ rising $10\\%$ and then falling $20\\%$ ends at $200(1.1)(0.8) = 176$. Combining the percents into a net fall of $10\\%$ gives $180$, which wrongly uses the original as both bases.",
       "每次变化都作用于最新的值，所以每次变化乘一个因子。$200$ 先升 $10\\%$ 再降 $20\\%$，最后是 $200(1.1)(0.8) = 176$。把百分比合并成净降 $10\\%$ 得到 $180$，这错把原值当作两次的基数。",
@@ -4184,6 +5399,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-with-mixed-units": {
+    intro: t(
+      "Boards of $3$ feet $5$ inches and $2$ feet $9$ inches are $36 + 5 = 41$ and $24 + 9 = 33$ inches, so $74$ inches together.\n\nCheck: $5$ feet and $14$ inches is $60 + 14 = 74$ inches.\n\nIn this lesson we add and multiply measurements given in two units.",
+      "长 $3$ 英尺 $5$ 英寸和 $2$ 英尺 $9$ 英寸的木板分别是 $36 + 5 = 41$ 和 $24 + 9 = 33$ 英寸，共 $74$ 英寸。\n\n检验：$5$ 英尺 $14$ 英寸即 $60 + 14 = 74$ 英寸。\n\n本课我们对用两种单位给出的量做加法和乘法。",
+    ),
+    watch: t(
+      "Convert to one unit before adding: a foot is $12$ inches, not $10$, and feet and inches cannot be added as they stand.",
+      "相加前先化成同一单位：$1$ 英尺是 $12$ 英寸，不是 $10$；英尺和英寸不能直接相加。",
+    ),
+    hardWatch: t(
+      "Multiply the whole converted amount: $4$ shifts of $2$ hours $15$ minutes are $4(135) = 540$ minutes; the minutes count in every shift, and an hour is $60$ minutes.",
+      "乘以整个换算后的量：$4$ 班每班 $2$ 小时 $15$ 分钟，共 $4(135) = 540$ 分钟；每一班的分钟都要算，$1$ 小时是 $60$ 分钟。",
+    ),
     tip: t(
       "Convert each mixed length to one unit before adding: feet times $12$, plus the inches. For $3$ feet $5$ inches and $2$ feet $7$ inches: $41 + 31 = 72$ inches. Adding feet and inches as if they were tenths, or leaving out the extra inches, produces the wrong options.",
       "相加之前，先把每个混合长度换成一种单位：英尺乘 $12$，再加英寸。$3$ 英尺 $5$ 英寸和 $2$ 英尺 $7$ 英寸：$41 + 31 = 72$ 英寸。把英尺和英寸当作小数相加，或者漏掉多出的英寸，都是错误选项。",
@@ -4194,6 +5421,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-converting-a-measurement": {
+    intro: t(
+      "A yard is $3$ feet, so $7$ yards are $7(3) = 21$ feet.\n\nCheck: $21 \\div 3 = 7$ yards, back where we started.\n\nIn this lesson we convert between a larger and a smaller unit.",
+      "$1$ 码是 $3$ 英尺，所以 $7$ 码是 $7(3) = 21$ 英尺。\n\n检验：$21 \\div 3 = 7$ 码，回到了原来的量。\n\n本课我们在较大单位和较小单位之间换算。",
+    ),
+    watch: t(
+      "Going to a smaller unit makes the number larger, so multiply by the factor once; adding it or multiplying twice is wrong.",
+      "换成较小单位时数值变大，所以乘一次换算因子；加上它或乘两次都不对。",
+    ),
+    hardWatch: t(
+      "Going to a larger unit makes the number smaller, so divide: $84$ inches are $84 \\div 12 = 7$ feet.",
+      "换成较大单位时数值变小，所以相除：$84$ 英寸是 $84 \\div 12 = 7$ 英尺。",
+    ),
     tip: t(
       "Going from a larger unit to a smaller one, you need more of them, so multiply by the given relationship. So $5$ yards is $15$ feet, $8$ feet is $96$ inches, and $4$ minutes is $240$ seconds. Dividing here gives a number smaller than the original, which should raise suspicion.",
       "从较大的单位换到较小的单位，数量会变多，所以乘以给定的关系。所以 $5$ 码是 $15$ 英尺，$8$ 英尺是 $96$ 英寸，$4$ 分钟是 $240$ 秒。在这里做除法，得到的数比原来还小，这就值得怀疑。",
@@ -4204,6 +5443,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-conversion-factors": {
+    intro: t(
+      "At $20$ pesos per dollar, a $600$-peso meal is $600 \\div 20 = 30$ dollars, and $3$ friends sharing it pay $10$ dollars each.\n\nCheck: $3 \\times 10 = 30$ dollars, and $30 \\times 20 = 600$ pesos.\n\nIn this lesson we chain conversion factors, keeping track of units.",
+      "按每美元 $20$ 比索，一顿 $600$ 比索的饭是 $600 \\div 20 = 30$ 美元，$3$ 位朋友平摊，每人 $10$ 美元。\n\n检验：$3 \\times 10 = 30$ 美元，$30 \\times 20 = 600$ 比索。\n\n本课我们连续使用换算因子，并跟踪单位。",
+    ),
+    watch: t(
+      "Divide pesos by pesos per dollar to get dollars, then split; check that the answer is in the unit asked and for one person.",
+      "比索除以每美元的比索数得到美元，再平摊；检查答案的单位是否正确、是否是一人的份额。",
+    ),
+    hardWatch: t(
+      "Convert both units: $30$ miles per hour is $30(5280) = 158{,}400$ feet per hour, and an hour is $3600$ seconds, so $158{,}400 \\div 3600 = 44$ feet per second.",
+      "两个单位都要换算：$30$ 英里/小时是每小时 $30(5280) = 158{,}400$ 英尺，$1$ 小时是 $3600$ 秒，所以为 $158{,}400 \\div 3600 = 44$ 英尺/秒。",
+    ),
     tip: t(
       "With two steps, convert the currency first, then share. A rate of pesos per dollar means dollars are pesos divided by the rate. At $20$ pesos per dollar, $600$ pesos is $30$ dollars, and $5$ people pay $6$ dollars each. Multiplying by the rate goes the wrong direction.",
       "有两步时，先换算货币，再分摊。每美元兑多少比索，意味着美元数是比索数除以汇率。每美元 $20$ 比索时，$600$ 比索是 $30$ 美元，$5$ 人每人付 $6$ 美元。乘以汇率就走反了方向。",
@@ -4214,6 +5465,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-mean": {
+    intro: t(
+      "The mean of $4, 7, 9, 12, 13$ is their sum, $45$, divided by $5$: $9$.\n\nCheck: the distances below $9$, $5 + 2$, equal those above, $3 + 4$.\n\nIn this lesson we find the mean of numbers and of expressions.",
+      "$4, 7, 9, 12, 13$ 的平均数是它们的和 $45$ 除以 $5$：$9$。\n\n检验：低于 $9$ 的距离 $5 + 2$ 等于高于 $9$ 的距离 $3 + 4$。\n\n本课我们求一组数以及一组式子的平均数。",
+    ),
+    watch: t(
+      "Add every value and divide by how many there are; the sum alone is not the mean.",
+      "把每个值相加再除以个数；总和本身不是平均数。",
+    ),
+    hardWatch: t(
+      "For expressions, divide the whole sum: $2x + 1$, $4x + 5$ and $6x + 9$ add to $12x + 15$, so the mean is $4x + 5$; both the $x$ term and the number are divided by $3$.",
+      "对式子要把整个和相除：$2x + 1$、$4x + 5$、$6x + 9$ 的和为 $12x + 15$，所以平均数为 $4x + 5$；$x$ 项和常数都要除以 $3$。",
+    ),
     tip: t(
       "The mean is the sum of all the values divided by how many there are, and no sorting is needed. For $2, 8, 5, 9$: the sum is $24$ and the count is $4$, so the mean is $6$. Picking the middle of the list gives something else, and dividing by the wrong count is a common slip.",
       "平均数是所有值的和除以个数，不需要排序。对 $2, 8, 5, 9$：和是 $24$，个数是 $4$，所以平均数是 $6$。取列表的中间值得到的是别的量，除错个数也是常见疏漏。",
@@ -4224,6 +5487,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-median": {
+    intro: t(
+      "To find the median of $9, 3, 7, 1, 5$, sort them: $1, 3, 5, 7, 9$. The middle value is $5$.\n\nCheck: two values lie below $5$ and two above.\n\nIn this lesson we find the median of a list with an odd or even number of values.",
+      "求 $9, 3, 7, 1, 5$ 的中位数，先排序：$1, 3, 5, 7, 9$。中间的值是 $5$。\n\n检验：比 $5$ 小的有两个，大的也有两个。\n\n本课我们求个数为奇数或偶数的一组数的中位数。",
+    ),
+    watch: t(
+      "Sort first; the middle of the list as written is not the median unless the list is already in order.",
+      "先排序；除非列表已经有序，否则原列表的中间数不是中位数。",
+    ),
+    hardWatch: t(
+      "With an even count, the median is the mean of the two middle values: for $2, 4, 7, 9$ it is $\\frac{4 + 7}{2} = \\frac{11}{2}$.",
+      "个数为偶数时，中位数是中间两个数的平均数：$2, 4, 7, 9$ 的中位数为 $\\frac{4 + 7}{2} = \\frac{11}{2}$。",
+    ),
     tip: t(
       "Sort the list before anything else, then take the middle value. For $9, 2, 7, 4, 5$, the sorted list is $2, 4, 5, 7, 9$, and the median is $5$. Taking the middle of the original list gives $7$, which is the trap. With an odd count, the median is a listed value.",
       "首先把列表排序，然后取中间的值。对 $9, 2, 7, 4, 5$，排序后是 $2, 4, 5, 7, 9$，中位数是 $5$。取原列表的中间得到 $7$，这就是陷阱。个数为奇数时，中位数是列表中的一个值。",
@@ -4234,6 +5509,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-area-of-a-rectangle": {
+    intro: t(
+      "A patio is $12$ feet long and $5$ feet wide. Its area is $12(5) = 60$ square feet.\n\nCheck: $5$ rows of $12$ one-foot squares make $60$.\n\nIn this lesson we find the area of a rectangle from its sides or from its perimeter and one side.",
+      "一个露台长 $12$ 英尺、宽 $5$ 英尺。面积为 $12(5) = 60$ 平方英尺。\n\n检验：$5$ 行，每行 $12$ 个边长 $1$ 英尺的正方形，共 $60$ 个。\n\n本课我们由边长，或由周长和一条边，求长方形的面积。",
+    ),
+    watch: t(
+      "Area multiplies length by width; adding the sides gives part of the perimeter, which is a length, not an area.",
+      "面积是长乘宽；把边相加得到的是周长的一部分，是长度而不是面积。",
+    ),
+    hardWatch: t(
+      "From a perimeter of $34$ and a width of $5$: half the perimeter is $17$, one length plus one width, so the length is $12$ and the area $60$.",
+      "由周长 $34$、宽 $5$：周长的一半 $17$ 是一条长加一条宽，所以长为 $12$，面积为 $60$。",
+    ),
     tip: t(
       "Area counts square units, so multiply length by width. A $9$ by $3$ deck has area $27$ square feet. The sum, $12$, is half the perimeter, and $24$ is the entire perimeter. Both appear among the options, so match the units in the question to the operation.",
       "面积是数平方单位，所以长乘宽。$9$ 乘 $3$ 的平台面积是 $27$ 平方英尺。和 $12$ 是周长的一半，$24$ 是整个周长。两者都会出现在选项中，所以要让题目的单位与运算相符。",
@@ -4244,6 +5531,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-volume-of-a-rectangular-prism": {
+    intro: t(
+      "A tank is $4$ feet long, $3$ feet wide and $2$ feet deep. Its volume is $4(3)(2) = 24$ cubic feet.\n\nCheck: $2$ layers of $12$ one-foot cubes make $24$.\n\nIn this lesson we find the volume of a box and count how many smaller cubes fill it.",
+      "一个水箱长 $4$ 英尺、宽 $3$ 英尺、深 $2$ 英尺。体积为 $4(3)(2) = 24$ 立方英尺。\n\n检验：$2$ 层，每层 $12$ 个边长 $1$ 英尺的立方体，共 $24$ 个。\n\n本课我们求长方体的体积，并数出填满它需要多少个小立方体。",
+    ),
+    watch: t(
+      "Volume multiplies all three dimensions; the base area leaves out the depth, and the surface area is in square units.",
+      "体积是三个尺寸相乘；底面积漏掉了深度，表面积的单位是平方单位。",
+    ),
+    hardWatch: t(
+      "A $6$ by $4$ by $8$ inch box holds $3 \\times 2 \\times 4 = 24$ cubes with $2$-inch edges; dividing volumes works too, but by $2^3 = 8$, not $2$ or $2^2$.",
+      "$6 \\times 4 \\times 8$ 英寸的盒子能装 $3 \\times 2 \\times 4 = 24$ 个棱长 $2$ 英寸的立方体；也可以用体积相除，但要除以 $2^3 = 8$，不是 $2$ 或 $2^2$。",
+    ),
     tip: t(
       "A rectangular solid's volume is length times width times height, in cubic units. A tank that is $3$ by $4$ by $6$ feet holds $72$ cubic feet. Adding the three numbers, or computing the surface area, gives the wrong options, so look for the word cubic.",
       "长方体的体积是长乘宽乘高，单位是立方单位。$3$ 乘 $4$ 乘 $6$ 英尺的水箱容积是 $72$ 立方英尺。把三个数相加，或者计算表面积，都是错误选项，所以要留意“立方”这个词。",
