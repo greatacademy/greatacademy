@@ -251,7 +251,7 @@ export const characterBatches: readonly string[] = [
 震 zhèn | to shake | 很快地动 | 振雷
 暴 bào | violent; sudden | 又急又猛 | 爆暑
 汽 qì | steam, vapour | 水变成的气 | 气洗
-油 yóu | oil | 动植物或矿里来的脂肪 | 由抽
+油 yóu | oil | 动植物的脂肪，或从矿物里来的液体 | 由抽
 煤 méi | coal | 黑色的可以烧的石头 | 媒谋
 粮 liáng | grain | 吃的米和面 | 良狼 | 食
 食 shí | food; to eat | 吃的东西 | 良餐 | 粮

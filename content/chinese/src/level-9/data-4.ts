@@ -12,7 +12,7 @@ import type { LevelWordBatch } from "../level-2/level.ts";
 export const characterBatches4: readonly string[] = [
   // Unit 10: Crafts and Folk Customs.
   `
-蜡 là | wax | 蜂或植物产生的油质，遇热变软，可以做照明用品 | 腊错
+蜡 là | wax | 从动物、植物或石油里得到的油质，遇热变软，可以做照明用品 | 腊错
 烛 zhú | candle | 用蜡做成的照明用品 | 浊独
 扎 zhā/zā/~zhá | to prick; to tie up | 刺；捆，缠 | 礼札
 浸 jìn | to soak | 泡在水或别的液体里 | 侵寝
@@ -38,7 +38,7 @@ export const characterBatches4: readonly string[] = [
   `
 掀 xiān | to lift (a cover) | 揭起，向上打开 | 欣锨
 蒲 pú | cattail | 水边长的草，叶子可以编席子、扇子 | 浦捕
-酿 niàng | to brew, to ferment | 利用发酵制造（酱油、醋、蜂蜜等） | 酸娘
+酿 niàng | to brew, to ferment | 利用发酵制造（酒、酱油、醋等） | 酸娘
 凳 dèng | stool, bench | 没有靠背的坐具 | 登蹬
 桐 tóng | tung tree, paulownia | 一种树，有的种子可以榨油 | 铜同
 汁 zhī | juice | 含有某种东西的液体 | 什计

@@ -644,7 +644,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 吞并 | tūn bìng | to annex, to swallow up | 把别的国家或企业并入自己的 | 古代一些强大的国家常常＿＿周围的小国。
 并购 | bìng gòu | merger and acquisition | 合并和收购 | 两家公司＿＿以后，成了一家更大的公司。 | 收购
 收购 | shōu gòu | to acquire, to buy up | 买进别人的公司、产品等 | 这家公司花了很多钱，买下了一家小软件公司的全部股份，完成了＿＿。 | 并购
-控股 | kòng gǔ | to hold a controlling stake | 拥有一家公司一半以上的股份，控制这家公司 | 这家公司被一家外国企业＿＿，大部分股份在对方手里。
+控股 | kòng gǔ | to hold a controlling stake | 拥有一家公司足够多的股份，控制这家公司 | 这家公司被一家外国企业＿＿，大部分股份在对方手里。
 入股 | rù gǔ | to buy into | 拿钱成为一家公司的股东 | 他拿出十万元＿＿朋友的公司，每年分红。
 市场份额 | shì chǎng fèn é | market share | 一家公司的产品在市场上所占的比例 | 这个品牌的手机占了国内三成的＿＿。
 独家 | dú jiā | exclusive | 只有一家 | 这家报纸＿＿报道了这个消息，别的报纸都没有。

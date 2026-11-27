@@ -527,7 +527,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 收音机 | shōu yīn jī | radio (set) | 接收广播的机器 | 爷爷每天早上一边散步，一边用＿＿听新闻。
 录音机 | lù yīn jī | tape recorder | 录下和放出声音的机器 | 以前学外语，很多人用＿＿反复听磁带。
 摄像机 | shè xiàng jī | video camera | 拍摄活动画面的机器 | 记者背着＿＿，跑到了事故现场。
-麦克风 | mài kè fēng | microphone | 把声音变大或录下来的用具 | 主持人拿起＿＿，宣布晚会开始。
+麦克风 | mài kè fēng | microphone | 把声音变成电信号、用来扩音或录音的用具 | 主持人拿起＿＿，宣布晚会开始。
 扬声器 | yáng shēng qì | loudspeaker | 把电信号变成声音放出来的装置 | 广场上的＿＿正在播放音乐。
 天线 | tiān xiàn | antenna | 接收或发射无线电信号的装置 | 以前很多人家的屋顶上都装着电视＿＿。
 按钮 | àn niǔ | button | 用手按的开关 | 按一下这个红色＿＿，机器就会停下来。

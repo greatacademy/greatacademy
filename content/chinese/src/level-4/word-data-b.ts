@@ -60,7 +60,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 利息 | lì xī | interest | 借钱或存钱时多出来的钱 | 把钱存在银行里，每年都有一点＿＿。 | 利率
 利率 | lì lǜ | interest rate | 利息和本金的比例 | 银行今年提高了贷款的＿＿。 | 利息
 汇款 | huì kuǎn | to send money | 通过银行把钱寄给别人 | 他每个月都给家里＿＿。
-现金 | xiàn jīn | cash | 纸做的钱 | 这家店不收＿＿，只能用手机付款。
+现金 | xiàn jīn | cash | 现成的钱，就是纸币和硬币 | 这家店不收＿＿，只能用手机付款。
 金额 | jīn é | sum of money | 钱的数目 | 付款以前，请看清楚＿＿对不对。
 本金 | běn jīn | principal | 借来或存进去的钱，不算利息 | 他借了一万块，三年后还了＿＿和利息。
 `,
@@ -274,7 +274,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 阵雨 | zhèn yǔ | shower | 下一会儿就停的雨 | 天气预报说，明天下午有＿＿。 | 雷雨
 一阵 | yí zhèn | a burst | 一会儿，一段时间 | 刮了＿＿大风，天就晴了。
 雨季 | yǔ jì | rainy season | 下雨多的季节 | 这里每年六月到八月是＿＿。
-台风 | tái fēng | typhoon | 夏天从海上来的大风 | ＿＿来了，学校都放假了。
+台风 | tái fēng | typhoon | 夏秋季节从海上来的大风 | ＿＿来了，学校都放假了。
 `,
   },
   {
@@ -406,7 +406,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 裁判 | cái pàn | referee | 比赛中判输赢、管规则的人 | ＿＿说这个球不算。
 犯规 | fàn guī | to foul | 不守比赛规则 | 他在比赛中＿＿了，被罚下场。
 罚球 | fá qiú | free throw | 因为对方犯规罚给的球 | 对方犯规了，我们得到了一个＿＿。 | 点球
-点球 | diǎn qiú | penalty kick | 足球比赛中离球门十二米踢的罚球 | 他踢进了一个＿＿。 | 罚球
+点球 | diǎn qiú | penalty kick | 足球比赛中在罚球点上踢的罚球 | 他踢进了一个＿＿。 | 罚球
 半决赛 | bàn jué sài | semi-final | 决赛前的一轮比赛 | 赢了＿＿，就能进决赛了。
 预赛 | yù sài | preliminary round | 正式比赛前选人的比赛 | 只有通过＿＿的人，才能参加决赛。
 加时 | jiā shí | extra time | 打平以后再加的时间 | 九十分钟打成平局，比赛进入了＿＿。

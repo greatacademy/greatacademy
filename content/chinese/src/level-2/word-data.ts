@@ -1129,7 +1129,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 饼干 | bǐng gān | biscuit | 烤的干的小点心 | 我饿了，吃了几块＿＿。 | 年糕
 年糕 | nián gāo | rice cake | 过年吃的米做的糕 | 过年的时候，南方人喜欢吃＿＿。 | 饼干
 福 | fú | good fortune | 幸运，好运 | 春节的时候，很多人家门上有一个大大的“＿＿”字。
-中秋节 | zhōng qiū jié | Mid-Autumn Festival | 八月十五的节日 | 八月十五是＿＿。
+中秋节 | zhōng qiū jié | Mid-Autumn Festival | 农历八月十五的节日 | 八月十五是＿＿。
 新婚 | xīn hūn | newly married | 刚结婚 | 祝你们＿＿快乐！
 离婚 | lí hūn | to divorce | 夫妻分开 | 他们已经＿＿了，现在不住在一起。
 `,

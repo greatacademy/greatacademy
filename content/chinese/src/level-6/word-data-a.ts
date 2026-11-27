@@ -622,7 +622,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 星系 | xīng xì | galaxy | 由很多恒星组成的大系统 | 宇宙里有非常多的＿＿，每个都有很多恒星。 | 银河
 天文 | tiān wén | astronomy | 研究星星和宇宙的学问 | 他从小就对＿＿很感兴趣，常常用望远镜看星星。
 天文台 | tiān wén tái | observatory | 观测星星的地方 | 山上有一座＿＿，晚上可以去看星星。
-流星 | liú xīng | meteor | 划过夜空、发出亮光的星星 | 晚上我们看到＿＿从天上划过，大家都很兴奋。
+流星 | liú xīng | meteor | 太空中的小石块落下时，划过夜空的一道亮光 | 晚上我们看到＿＿从天上划过，大家都很兴奋。
 日食 | rì shí | solar eclipse | 月亮挡住太阳的现象 | 发生＿＿的时候，白天的天色会突然变暗。
 星空 | xīng kōng | starry sky | 有星星的夜空 | 我们躺在草地上看＿＿。 | 流星
 `,
@@ -813,7 +813,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 秦朝 | qín cháo | the Qin dynasty | 中国古代第一个统一的王朝 | ＿＿只有十五年就灭亡了。
 秦始皇 | qín shǐ huáng | the First Emperor of Qin | 中国第一个皇帝 | ＿＿是第一个叫自己“皇帝”的人。
-甲骨文 | jiǎ gǔ wén | oracle-bone script | 刻在动物骨头上的古代文字 | 目前发现的最早的成熟汉字是＿＿。
+甲骨文 | jiǎ gǔ wén | oracle-bone script | 刻在龟甲和兽骨上的古代文字 | 目前发现的最早的成熟汉字是＿＿。
 青铜器 | qīng tóng qì | bronze ware | 用青铜做的器物 | 博物馆里的这件＿＿已经有三千年了。
 竹简 | zhú jiǎn | bamboo slips | 古代写字用的竹片 | 在纸出现以前，人们常常把字写在＿＿上。
 科举 | kē jǔ | imperial examinations | 古代通过考试选官员的制度 | ＿＿考试在中国有一千三百多年的历史。

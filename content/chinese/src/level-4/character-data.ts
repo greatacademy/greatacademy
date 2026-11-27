@@ -332,7 +332,7 @@ export const characterBatches: readonly string[] = [
 摔 shuāi | to fall; to throw down | 跌倒；用力扔下 | 率甩
 `,
   `
-胞 bāo | cell; womb | 构成生物的小单位；母亲的子宫 | 包抱
+胞 bāo | cell; born of the same parents | 构成生物的小单位；同父母生的 | 包抱
 基 jī | base | 房屋的底子；根本 | 其甚
 宇 yǔ | universe; house | 上下四方的空间；房屋 | 字宁 | 宙
 宙 zhòu | universe; time | 古往今来的时间 | 审宇 | 宇

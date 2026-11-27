@@ -114,8 +114,8 @@ export const characterBatches2: readonly string[] = [
 翅 chì | wing | 鸟和昆虫用来飞的部分 | 支翘
 爪 zhǎo/zhuǎ | claw | 动物的脚和尖甲 | 瓜爬
 趾 zhǐ | toe | 脚指头 | 址止
-蚯 qiū | earthworm, the first syllable of qiūyǐn | 一种在泥土里生活的软体动物，常和“蚓”连用 | 丘蚁 | 蚓
-蚓 yǐn | earthworm, the second syllable of qiūyǐn | 一种在泥土里生活的软体动物，常和“蚯”连用 | 引蚁 | 蚯
+蚯 qiū | earthworm, the first syllable of qiūyǐn | 一种在泥土里生活、身体细长柔软的小动物，常和“蚓”连用 | 丘蚁 | 蚓
+蚓 yǐn | earthworm, the second syllable of qiūyǐn | 一种在泥土里生活、身体细长柔软的小动物，常和“蚯”连用 | 引蚁 | 蚯
 蜘 zhī | spider, the first syllable of zhīzhū | 一种会结网的小动物，常和“蛛”连用 | 知蜂
 笋 sǔn | bamboo shoot | 竹子刚长出来的嫩芽 | 笔竿
 蝙 biān | bat, the first syllable of biānfú | 一种会飞的哺乳动物，常和“蝠”连用 | 编偏 | 蝠
@@ -582,7 +582,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 火星车 | huǒ xīng chē | Mars rover | 在火星表面行驶的探测车 | 中国的“祝融号”＿＿在火星表面工作了一年多。
 卫星导航 | wèi xīng dǎo háng | satellite navigation | 利用卫星确定位置和指引路线 | 有了＿＿，开车到陌生的地方也不会迷路。 | 北斗
 北斗 | běi dǒu | BeiDou (navigation system); the Big Dipper | 中国的卫星导航系统；北方天空中的七颗亮星 | 中国自己建立的卫星导航系统叫＿＿。 | 卫星导航
-同步卫星 | tóng bù wèi xīng | geostationary satellite | 绕地球转动的速度和地球自转相同的卫星 | 从地面看，＿＿好像一直停在天空中的同一个地方。
+同步卫星 | tóng bù wèi xīng | geostationary satellite | 绕地球转一圈的时间和地球自转一圈相同的卫星 | 从地面看，＿＿好像一直停在天空中的同一个地方。
 气象卫星 | qì xiàng wèi xīng | weather satellite | 用来观测天气的卫星 | 天气预报的很多资料来自＿＿。 | 卫星云图
 通信卫星 | tōng xìn wèi xīng | communications satellite | 用来传送电话、电视等信号的卫星 | 远在海上的轮船，也能通过＿＿打电话、上网。
 卫星云图 | wèi xīng yún tú | satellite cloud image | 卫星拍摄的云层图片 | 电视上的天气预报常常会播放＿＿，让观众看到云的分布。 | 气象卫星

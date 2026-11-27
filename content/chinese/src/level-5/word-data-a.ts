@@ -449,7 +449,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Computers and Code", "电脑和代码"],
     data: `
-芯片 | xīn piàn | chip | 电脑里最重要的小零件 | 这部手机的＿＿速度很快。
+芯片 | xīn piàn | chip | 电脑、手机里做计算和储存的小零件 | 这部手机的＿＿速度很快。
 储存 | chǔ cún | to store | 存起来留着以后用 | 这台电脑可以＿＿很多照片和视频。
 内存 | nèi cún | memory (RAM) | 电脑工作时临时放数据的地方 | 同时打开太多软件，电脑的＿＿就不够用了。
 编程 | biān chéng | to program | 写电脑程序 | 他十岁就开始学习＿＿了。

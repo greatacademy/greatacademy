@@ -20,7 +20,7 @@ export const characterBatches: readonly string[] = [
 吗 ma | yes-no question particle | 用在句子末尾，表示疑问 | 妈马
 `,
   `
-的 de/dí/dì | possessive particle | 用在名词前面，表示领属 | 白约
+的 de/dí/dì | possessive particle | 用在词语和名词之间，表示领属 | 白约
 有 yǒu | to have; there is | 表示具备或存在 | 友右
 在 zài | at, in; to be at | 表示人或事物所处的位置 | 再存
 这 zhè/zhèi | this | 指比较近的人或事物 | 还过
@@ -149,7 +149,7 @@ export const characterBatches: readonly string[] = [
 米 mǐ | rice; metre | 去了壳的稻的子实 | 来木
 面 miàn | noodles; face | 用小麦粉做成的细长食品；脸 | 而西
 肉 ròu | meat | 动物身上可以吃的软的部分 | 内网
-鸡 jī | chicken | 一种家禽，会打鸣 | 鸭鸟
+鸡 jī | chicken | 一种家禽，雄的会打鸣 | 鸭鸟
 `,
   `
 鱼 yú | fish | 生活在水中的动物，用鳃呼吸 | 角色

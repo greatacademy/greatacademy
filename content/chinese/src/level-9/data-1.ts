@@ -249,7 +249,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 象形 | xiàng xíng | pictography | 照着事物的样子画出来的造字方法 | “日”“月”“山”最早都是照着事物的样子画出来的，属于＿＿字。
 会意 | huì yì | compound ideography | 把几个字合在一起表示新意思的造字方法 | 一个人靠在树旁休息，就是“休”字，这是＿＿字。
 形声 | xíng shēng | phono-semantic compounding | 一部分表示意思、一部分表示读音的造字方法 | “湖”字左边表示意思，右边表示读音，是＿＿字。
-指事 | zhǐ shì | indicative signs | 用符号指出事物位置的造字方法 | 在“木”的下面加一短横，表示树根，就造出了“本”字，这种造字方法叫＿＿。
+指事 | zhǐ shì | indicative signs | 用符号或在象形字上加符号来表示意思的造字方法 | 在“木”的下面加一短横，表示树根，就造出了“本”字，这种造字方法叫＿＿。
 独体字 | dú tǐ zì | single-component character | 不能再分成几部分的字 | “人”“口”“大”不能再分成两部分，是＿＿。
 合体字 | hé tǐ zì | compound character | 由两个或更多部分组成的字 | “妈”由“女”和“马”两部分组成，是＿＿。
 简化字 | jiǎn huà zì | simplified character | 笔画减少了的字 | “书”“马”“门”的写法都比过去简单，是＿＿。

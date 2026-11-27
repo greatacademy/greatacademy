@@ -381,7 +381,7 @@ export const wordBatches: readonly WordBatchData[] = [
 认真 | rèn zhēn | conscientious | 做事仔细，不马虎 | 她学习很＿＿，考试考了第一。
 开学 | kāi xué | school starts | 学校开始上课 | 九月一日＿＿。 | 上学
 上学 | shàng xué | to go to school | 到学校学习 | 我每天早上七点去＿＿。
-学期 | xué qī | semester | 学校把一年分成的两段时间 | 这个＿＿有二十个星期。
+学期 | xué qī | semester | 学校把一年分成两段，其中的一段 | 这个＿＿有二十个星期。
 小时 | xiǎo shí | hour | 六十分钟 | 一天有二十四个＿＿。
 文字 | wén zì | writing, script | 记录语言的符号 | 汉字是中国的＿＿。
 不同 | bù tóng | different | 不一样 | 这两个汉字很＿＿。
@@ -760,7 +760,7 @@ export const wordBatches: readonly WordBatchData[] = [
 头上 | tóu shang | on the head | 头的上面 | 他＿＿有一点雪。 | 手上
 热心 | rè xīn | warm-hearted | 对人很热情 | 她很＿＿，大家有事她都帮忙。
 高大 | gāo dà | tall and big | 又高又大 | 爸爸的个子很＿＿。
-手上 | shǒu shang | in one's hand(s) | 手的上面 | 他＿＿都是水，要先洗一下。
+手上 | shǒu shang | in one's hand(s) | 手里；手的表面 | 他＿＿都是水，要先洗一下。
 `,
   },
 ];

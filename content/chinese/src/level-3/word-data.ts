@@ -876,7 +876,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 植树节 | zhí shù jié | Arbor Day | 三月里大家一起植树的节日 | 每年三月有＿＿，学校带我们去山上。
 沙尘 | shā chén | sand and dust | 风带来的沙子和土 | 春天这里常有＿＿，空气不好。
 救火 | jiù huǒ | to fight a fire | 让大火停下来 | 楼里着火了，大家都去＿＿。
-野花 | yě huā | wildflower | 山上自己长的花 | 春天，山上开满了＿＿。
+野花 | yě huā | wildflower | 野外自己长的花 | 春天，山上开满了＿＿。
 `,
   },
   {
@@ -1109,7 +1109,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 故宫 | gù gōng | the Forbidden City | 北京古老的皇宫 | 我们去北京的时候参观了＿＿。
 庙 | miào | temple | 敬神的地方 | 山上有一个很老的＿＿。
-庙会 | miào huì | temple fair | 春节时在庙里办的热闹的会 | 过年的时候，庙里有＿＿，人很多。
+庙会 | miào huì | temple fair | 节日时在庙里或庙旁办的热闹的集市 | 过年的时候，庙里有＿＿，人很多。
 纪念 | jì niàn | to commemorate | 记住 | 我们拍了一张照片做＿＿。 | 纪念品
 纪念品 | jì niàn pǐn | souvenir | 带回去纪念的东西 | 我在北京买了很多＿＿。 | 纪念
 念 | niàn | to read aloud | 读出来 | 请你把这段话＿＿给大家听。
@@ -1365,7 +1365,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 布鞋 | bù xié | cloth shoes | 布做的鞋 | 奶奶给我做了一双＿＿。
 长者 | zhǎng zhě | elder | 年纪大的人 | 我们要尊重＿＿。
 布告 | bù gào | notice | 贴出来的通知 | 门口有一张＿＿，写着明天停电。
-冷战 | lěng zhàn | cold war | 不说话的吵架 | 他们夫妻在＿＿，已经三天不说话了。
+冷战 | lěng zhàn | the silent treatment | 不说话的吵架 | 他们夫妻在＿＿，已经三天不说话了。
 争先 | zhēng xiān | to strive to be first | 抢在前面 | 下课了，同学们＿＿跑出教室。
 选举 | xuǎn jǔ | election | 选出来 | 明年这个国家要＿＿。
 布满 | bù mǎn | to be covered with | 到处都是 | 天上＿＿了星星。
@@ -1426,8 +1426,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 午夜 | wǔ yè | midnight | 夜里十二点 | 他工作到＿＿才睡。
 烟雾 | yān wù | smoke | 烟和雾 | 城市里都是＿＿，看不清楼。
 肥料 | féi liào | fertiliser | 让地里的东西长好的东西 | 农民给菜地上＿＿。
-教养 | jiào yǎng | upbringing | 有礼貌 | 这个孩子很有＿＿。
-养老 | yǎng lǎo | to live in retirement | 照顾老人 | 爷爷奶奶住在＿＿院里。
+教养 | jiào yǎng | upbringing, good manners | 从小受到的教育和养成的礼貌 | 这个孩子很有＿＿。
+养老 | yǎng lǎo | to live in retirement; to provide for the aged | 年老后不再工作，安心生活；照顾老人 | 爷爷奶奶住在＿＿院里。
 散会 | sàn huì | to end a meeting | 会议结束 | 时间到了，＿＿！
 懒散 | lǎn sàn | sluggish | 懒，不认真 | 他做事很＿＿。
 养育 | yǎng yù | to bring up | 照顾孩子长大 | 父母＿＿了我。

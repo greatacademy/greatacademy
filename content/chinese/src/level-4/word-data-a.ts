@@ -33,7 +33,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 高血压 | gāo xuè yā | high blood pressure | 血压太高的病 | 爷爷有＿＿，医生让他少吃肉，多运动。
 出血 | chū xuè | to bleed | 血从身体里流出来 | 他的手被刀划了一下，＿＿了。
 血管 | xuè guǎn | blood vessel | 身体里让血流过的管子 | 血在＿＿里流动。
-心痛 | xīn tòng | to feel sorry for | 心里很难过、舍不得 | 看到孩子病成这样，妈妈很＿＿。 | 痛苦
+心痛 | xīn tòng | to be heartsore; to hate to part with | 心里很难过、舍不得 | 看到孩子病成这样，妈妈很＿＿。 | 痛苦
 胃痛 | wèi tòng | stomachache | 胃里疼 | 他吃了太多冰的东西，晚上＿＿得睡不着。 | 头痛
 抽血 | chōu xuè | to draw blood | 用针从身体里拿出一些血 | 体检的时候要＿＿，早上别吃东西。
 `,
@@ -80,7 +80,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 传染 | chuán rǎn | to be contagious | 病从一个人到另一个人身上 | 感冒会＿＿，你最好在家休息。 | 感染
 预防 | yù fáng | to prevent | 先做准备，不让坏事发生 | 多运动可以＿＿很多病。
 疫苗 | yì miáo | vaccine | 打进身体，让人不得某种病的药 | 孩子出生以后要打很多次＿＿。
-抗生素 | kàng shēng sù | antibiotic | 一种治发炎的药 | 医生说感冒不用吃＿＿。
+抗生素 | kàng shēng sù | antibiotic | 一种杀死细菌的药 | 医生说感冒不用吃＿＿。
 `,
   },
   {
