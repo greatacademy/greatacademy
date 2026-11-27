@@ -3,10 +3,9 @@ import { t } from "@ga/content";
 import { Q } from "@ga/subject-math";
 import { gradeDrawings5 } from "../explanation-drawings-grades-5.ts";
 
-import { numberProblem, steps } from "../problems.ts";
 import type { Pair } from "./early-grades-more-kit.ts";
 import { graphFigure, monotoneWalk } from "./functions.ts";
-import { chosen, chosenMath, drawn, lesson, valued, withIntro } from "./grade-6-kit.ts";
+import { chosen, chosenMath, drawn, introduced, lesson, type Off, valued, withIntro } from "./grade-6-kit.ts";
 import { tableFigure } from "./grade-8-kit.ts";
 
 // Topics several outlines ask for that nothing else covered: telling the number of solutions of a system by inspection,
@@ -20,6 +19,7 @@ function topic(
   prerequisites: string[],
   standards: string[],
   knowledgePoints: KnowledgePointDef[],
+  intro?: readonly [scene: Pair, check: Pair, plan: Pair],
 ): TopicDef {
   return {
     id,
@@ -30,6 +30,7 @@ function topic(
     xp: 10,
     standards: standards.map((s) => `CCSS.${s}`),
     knowledgePoints,
+    ...(intro && { intro: introduced(...intro) }),
   };
 }
 
@@ -616,8 +617,8 @@ export const solvingLinearEquationsContainingBinomials = topic(
       "multiples-of-binomials-on-both-sides",
       t("Multiples of binomials on both sides", "两边都有二项式的倍数"),
       t(
-        "A multiple of a binomial has to be distributed to both of its terms: $3(x + 2)$ is $3x + 6$, not $3x + 2$. After expanding each side, collect the variable terms on one side and the constants on the other, then divide. Expanding first is what turns an unfamiliar-looking equation into an ordinary linear one.",
-        "二项式的倍数要分配到它的两项：$3(x + 2)$ 是 $3x + 6$，而不是 $3x + 2$。两边展开后，把含未知数的项移到一边，常数移到另一边，再相除。先展开，才能把看起来陌生的方程变成普通的线性方程。",
+        "A multiple of a binomial has to be distributed to both of its terms: $3(x + 2)$ is $3x + 6$, not $3x + 2$. After expanding each side, collect the variable terms on one side and the constants on the other, then divide. Expanding first is what turns an unfamiliar-looking equation into an ordinary linear one.\n\n> **Watch out.** Multiply the number outside by both terms of the binomial, not just the first. When a term moves across the equals sign, its sign changes.",
+        "二项式的倍数要分配到它的两项：$3(x + 2)$ 是 $3x + 6$，而不是 $3x + 2$。两边展开后，把含未知数的项移到一边，常数移到另一边，再相除。先展开，才能把看起来陌生的方程变成普通的线性方程。\n\n> **注意。** 括号外的数要乘二项式的两项，不能只乘第一项。把一项移到等号另一边时，要改变它的符号。",
       ),
       (rng) => {
         const v = rng.pick(letters);
@@ -629,24 +630,67 @@ export const solvingLinearEquationsContainingBinomials = topic(
         const e = c * (x + d) - a * (x + b);
         const left = `${a}${factor(v, b)}${signed(e)}`;
         const right = `${c}${factor(v, d)}`;
-        return numberProblem({
-          prompt: t(`Solve for $${v}$: $${left} = ${right}$`, `解关于 $${v}$ 的方程：$${left} = ${right}$`),
-          answer: x,
-          solveFor: v,
-          wrong: [Q.of(d - b - e, a - c), -x, x + 1, Q.of(c * d - a * b + e, a - c)],
-          solution: t(
-            `Distribute first, since each multiple applies to both terms of its binomial.${steps(`${a}${v}${signed(a * b + e)} = ${c}${v}${signed(c * d)}`, `${a - c === 1 ? "" : a - c === -1 ? "-" : a - c}${v} = ${c * d - a * b - e}`, `${v} = ${x}`)}`,
-            `先分配，因为每个倍数都作用在二项式的两项上。${steps(`${a}${v}${signed(a * b + e)} = ${c}${v}${signed(c * d)}`, `${a - c === 1 ? "" : a - c === -1 ? "-" : a - c}${v} = ${c * d - a * b - e}`, `${v} = ${x}`)}`,
-          ),
-        });
+        const side = (w: number): readonly [number, number] => [a * (w + b) + e, c * (w + d)];
+        const tried = (w: number, en: string, zh: string): Off => {
+          const [l, r] = side(w);
+          return [
+            w,
+            `Substituting $${v} = ${w}$ gives $${l}$ on the left but $${r}$ on the right; ${en}`,
+            `代入 $${v} = ${w}$，左边得 $${l}$，右边却得 $${r}$；${zh}`,
+          ];
+        };
+        return valued(
+          [`Solve for $${v}$: $${left} = ${right}$`, `解关于 $${v}$ 的方程：$${left} = ${right}$`],
+          x,
+          [
+            [
+              ["Distribute", "分配"],
+              ["Multiply each number outside by both terms of its binomial:", "把括号外的每个数乘以二项式的两项："],
+              [
+                `${a}${v}${signed(a * b)}${signed(e)} = ${c}${v}${signed(c * d)}`,
+                `${a}${v}${signed(a * b + e)} = ${c}${v}${signed(c * d)}`,
+              ],
+            ],
+            [
+              ["Collect the terms", "合并同类项"],
+              a * b + e === 0
+                ? [`Move $${c}${v}$ to the left, changing its sign:`, `把 $${c}${v}$ 移到左边，并改变符号：`]
+                : [
+                    `Move $${c}${v}$ to the left and $${a * b + e}$ to the right, changing their signs:`,
+                    `把 $${c}${v}$ 移到左边，把 $${a * b + e}$ 移到右边，并改变符号：`,
+                  ],
+              [`${a - c === 1 ? "" : a - c === -1 ? "-" : a - c}${v} = ${c * d - a * b - e}`],
+            ],
+            [["Divide", "相除"], [`Divide both sides by $${a - c}$:`, `两边同除以 $${a - c}$：`], [`${v} = ${x}`]],
+          ],
+          [
+            `With $${v} = ${x}$ the left side is $${side(x)[0]}$ and the right side is $${side(x)[1]}$.`,
+            `当 $${v} = ${x}$ 时，左边为 $${side(x)[0]}$，右边为 $${side(x)[1]}$。`,
+          ],
+          [
+            [
+              Q.of(d - b - e, a - c),
+              "This multiplies only the first term of each binomial; the number outside multiplies both terms.",
+              "这里只乘了每个二项式的第一项；括号外的数要乘两项。",
+            ],
+            tried(-x, "a sign was lost while moving terms.", "移项时丢了一个符号。"),
+            tried(x + 1, "the solution is one less.", "解还要小一。"),
+            [
+              Q.of(c * d - a * b + e, a - c),
+              `This moves $${e}$ to the right without changing its sign.`,
+              `这里把 $${e}$ 移到右边时没有改变符号。`,
+            ],
+          ],
+          { solveFor: v },
+        );
       },
     ),
     kp(
       "products-of-binomials-whose-squares-cancel",
       t("Products of binomials whose squares cancel", "平方项相消的二项式乘积"),
       t(
-        "An equation with a product of binomials can still be linear. Multiply out with each term of the first binomial times each term of the second, which gives a squared term. If the other side has the same squared term, subtracting it from both sides removes it, and what remains is a linear equation to solve as usual.",
-        "含二项式乘积的方程仍可能是线性方程。用第一个二项式的每一项乘第二个二项式的每一项展开，会得到平方项。如果另一边有相同的平方项，两边同时减去它就消掉了，剩下的是普通的线性方程。",
+        "An equation with a product of binomials can still be linear. Multiply out with each term of the first binomial times each term of the second, which gives a squared term. If the other side has the same squared term, subtracting it from both sides removes it, and what remains is a linear equation to solve as usual.\n\n> **Watch out.** The product gives a constant term too, the product of the two numbers in the binomials; do not drop it. After the squares cancel, change the sign of every term you move across the equals sign.",
+        "含二项式乘积的方程仍可能是线性方程。用第一个二项式的每一项乘第二个二项式的每一项展开，会得到平方项。如果另一边有相同的平方项，两边同时减去它就消掉了，剩下的是普通的线性方程。\n\n> **注意。** 展开乘积还会得到一个常数项，即两个二项式中两个数的积，不要漏掉。平方项消去后，把一项移到等号另一边时要改变它的符号。",
       ),
       (rng) => {
         const v = rng.pick(letters);
@@ -656,24 +700,76 @@ export const solvingLinearEquationsContainingBinomials = topic(
         const p = rng.pick([-5, -3, -2, -1, 1, 2, 3, 4, 5, 7, 8].filter((n) => n !== a + b));
         const q = (x + a) * (x + b) - x * x - p * x;
         const slope = a + b - p;
-        const rhs = `${v}^2${p === 1 ? ` + ${v}` : p === -1 ? ` - ${v}` : signed(p, v)}${signed(q)}`;
-        const wrong = [-x, x + 1, Q.of(q + a * b, slope)];
-        if (a + b + p !== 0) wrong.push(Q.of(q - a * b, a + b + p));
-        return numberProblem({
-          prompt: t(
+        const term = (n: number): string => (n === 1 ? ` + ${v}` : n === -1 ? ` - ${v}` : signed(n, v));
+        const lead = (n: number): string => (n === 1 ? v : n === -1 ? `-${v}` : `${n}${v}`);
+        const rhs = `${v}^2${term(p)}${signed(q)}`;
+        const side = (w: number): readonly [number, number] => [(w + a) * (w + b), w * w + p * w + q];
+        const tried = (w: number, en: string, zh: string): Off => {
+          const [l, r] = side(w);
+          return [
+            w,
+            `Substituting $${v} = ${w}$ gives $${l}$ on the left but $${r}$ on the right; ${en}`,
+            `代入 $${v} = ${w}$，左边得 $${l}$，右边却得 $${r}$；${zh}`,
+          ];
+        };
+        const offs: Off[] = [
+          tried(-x, "a sign was lost while moving terms.", "移项时丢了一个符号。"),
+          tried(x + 1, "the solution is one less.", "解还要小一。"),
+          [
+            Q.of(q + a * b, slope),
+            `This moves the constant $${a * b}$ to the right without changing its sign.`,
+            `这里把常数 $${a * b}$ 移到右边时没有改变符号。`,
+          ],
+        ];
+        if (a + b + p !== 0)
+          offs.push([
+            Q.of(q - a * b, a + b + p),
+            `This moves $${lead(p)}$ to the left without changing its sign.`,
+            `这里把 $${lead(p)}$ 移到左边时没有改变符号。`,
+          ]);
+        return valued(
+          [
             `Solve for $${v}$: $${factor(v, a)}${factor(v, b)} = ${rhs}$`,
             `解关于 $${v}$ 的方程：$${factor(v, a)}${factor(v, b)} = ${rhs}$`,
-          ),
-          answer: x,
-          solveFor: v,
-          wrong,
-          solution: t(
-            `Multiply out the left side, then subtract $${v}^2$ from both sides, because it appears on each side and removing it leaves a linear equation.${steps(`${v}^2${signed(a + b, v)}${signed(a * b)} = ${rhs}`, `${slope === 1 ? "" : slope === -1 ? "-" : slope}${v} = ${q - a * b}`, `${v} = ${x}`)}`,
-            `展开左边，再从两边减去 $${v}^2$，因为两边都有它，消去后剩下线性方程。${steps(`${v}^2${signed(a + b, v)}${signed(a * b)} = ${rhs}`, `${slope === 1 ? "" : slope === -1 ? "-" : slope}${v} = ${q - a * b}`, `${v} = ${x}`)}`,
-          ),
-        });
+          ],
+          x,
+          [
+            [
+              ["Multiply out", "展开"],
+              ["Multiply each term of the first binomial by each term of the second:", "用第一个二项式的每一项乘第二个二项式的每一项："],
+              [`${v}^2${term(a + b)}${signed(a * b)} = ${rhs}`],
+            ],
+            [
+              ["Cancel the squares", "消去平方项"],
+              [`Subtract $${v}^2$ from both sides:`, `两边同时减去 $${v}^2$：`],
+              [`${a + b === 0 ? `${a * b}` : `${lead(a + b)}${signed(a * b)}`} = ${lead(p)}${signed(q)}`],
+            ],
+            [
+              ["Solve the linear equation", "解线性方程"],
+              [
+                "Collect the variable terms on the left and the constants on the right, then divide:",
+                "把含未知数的项移到左边，常数移到右边，再相除：",
+              ],
+              [`${lead(slope)} = ${q - a * b}`, `${v} = ${x}`],
+            ],
+          ],
+          [`With $${v} = ${x}$ both sides equal $${side(x)[0]}$.`, `当 $${v} = ${x}$ 时，两边都等于 $${side(x)[0]}$。`],
+          offs,
+          { solveFor: v },
+        );
       },
     ),
+  ],
+  [
+    [
+      "Two phone plans cost $3(x + 2)$ and $2(x + 5)$ dollars for $x$ gigabytes of data. To find when they cost the same, a customer sets the two expressions equal.",
+      "两种手机套餐使用 $x$ GB 流量分别收费 $3(x + 2)$ 美元和 $2(x + 5)$ 美元。为了找出何时两者费用相同，一位顾客令两个式子相等。",
+    ],
+    ["Check: is $3(x + 2)$ equal to $3x + 2$ or to $3x + 6$?", "检验：$3(x + 2)$ 等于 $3x + 2$ 还是 $3x + 6$？"],
+    [
+      "In this lesson we expand the binomials on each side, cancel any squared terms, and solve the linear equation that remains.",
+      "本课我们展开两边的二项式，消去平方项，再解剩下的线性方程。",
+    ],
   ],
 );
 

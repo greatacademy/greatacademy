@@ -3,7 +3,7 @@ import { t } from "@ga/content";
 
 import { numberProblem } from "../problems.ts";
 import type { MathWrong, Pair } from "./early-grades-more-kit.ts";
-import { chosenMath, lesson, valued, withIntro } from "./grade-6-kit.ts";
+import { chosenMath, introduced, lesson, valued, withIntro } from "./grade-6-kit.ts";
 import { histogramSvg } from "./grade-7-statistics.ts";
 import { equalTape, lineFigure, tapeFigure } from "./upper-grades-kit.ts";
 
@@ -287,39 +287,61 @@ export const scaleDrawingsAndScaleFactor: TopicDef = {
       id: "scale-factor-actual-length",
       title: t("Finding Actual Dimensions from a Scale Drawing", "根据比例图计算实际尺寸"),
       explanation: t(
-        "A **scale drawing** represents an object with dimensions proportional to the actual object. The **scale** tells the relationship between the drawing measurements and the actual measurements.\n\nIf the scale is $1\\text{ cm} = 5\\text{ m}$, then a length of $4\\text{ cm}$ on the drawing corresponds to $4 \\times 5 = 20\\text{ m}$ in real life.",
-        "**比例图**按与实际物体成比例的尺寸表示物体。**比例尺**表示图纸度量与实际度量之间的对应关系。\n\n如果比例尺为 $1\\text{ cm} = 5\\text{ m}$，图纸上 $4\\text{ cm}$ 的长度对应实际的 $4 \\times 5 = 20\\text{ m}$。",
+        "A **scale drawing** represents an object with dimensions proportional to the actual object. The **scale** tells the relationship between the drawing measurements and the actual measurements.\n\nIf the scale is $1\\text{ cm} = 5\\text{ m}$, then a length of $4\\text{ cm}$ on the drawing corresponds to $4 \\times 5 = 20\\text{ m}$ in real life.\n\n> **Watch out.** Each drawing unit stands for a whole scale length, so multiply rather than add. Count the drawing units exactly: one too many or too few is off by a full scale length.",
+        "**比例图**按与实际物体成比例的尺寸表示物体。**比例尺**表示图纸度量与实际度量之间的对应关系。\n\n如果比例尺为 $1\\text{ cm} = 5\\text{ m}$，图纸上 $4\\text{ cm}$ 的长度对应实际的 $4 \\times 5 = 20\\text{ m}$。\n\n> **注意。** 每个图上单位都代表一段实际长度，所以要相乘，不是相加。数清图上的单位：多算或少算一个，结果就差一整段比例长度。",
       ),
       generate(rng) {
         const scaleMeters = rng.int(3, 12);
         const drawingCm = rng.int(4, 15);
         const actualMeters = drawingCm * scaleMeters;
-
-        const prompt = t(
-          `On a floor plan, the scale is $1\\text{ cm} = ${scaleMeters}\\text{ m}$. A living room is represented by a segment measuring $${drawingCm}\\text{ cm}$. What is the actual length of the room in meters?`,
-          `在一张平面设计图上，比例尺为 $1\\text{ cm} = ${scaleMeters}\\text{ m}$。客厅在图上由一条长 $${drawingCm}\\text{ cm}$ 的线段表示。客厅的实际长度是多少米？`,
+        return valued(
+          [
+            `On a floor plan, the scale is $1\\text{ cm} = ${scaleMeters}\\text{ m}$. A living room is represented by a segment measuring $${drawingCm}\\text{ cm}$. What is the actual length of the room in meters?`,
+            `在一张平面设计图上，比例尺为 $1\\text{ cm} = ${scaleMeters}\\text{ m}$。客厅在图上由一条长 $${drawingCm}\\text{ cm}$ 的线段表示。客厅的实际长度是多少米？`,
+          ],
+          actualMeters,
+          [
+            [
+              ["Read the scale", "读比例尺"],
+              [`Each centimeter on the plan stands for $${scaleMeters}\\text{ m}$.`, `图上每厘米代表 $${scaleMeters}\\text{ m}$。`],
+            ],
+            [
+              ["Multiply", "相乘"],
+              [`The room is $${drawingCm}$ such centimeters long:`, `客厅在图上有 $${drawingCm}$ 个这样的厘米：`],
+              [`${drawingCm} \\times ${scaleMeters} = ${actualMeters}`],
+            ],
+          ],
+          [
+            `Going back, $${actualMeters} \\div ${scaleMeters} = ${drawingCm}\\text{ cm}$, the length on the plan.`,
+            `反过来，$${actualMeters} \\div ${scaleMeters} = ${drawingCm}\\text{ cm}$，正是图上的长度。`,
+          ],
+          [
+            [
+              actualMeters + scaleMeters,
+              `That is $${drawingCm + 1}$ centimeters' worth; the segment is $${drawingCm}\\text{ cm}$.`,
+              `这是 $${drawingCm + 1}$ 厘米对应的长度；线段长 $${drawingCm}\\text{ cm}$。`,
+            ],
+            [
+              actualMeters - scaleMeters,
+              `That is $${drawingCm - 1}$ centimeters' worth; the segment is $${drawingCm}\\text{ cm}$.`,
+              `这是 $${drawingCm - 1}$ 厘米对应的长度；线段长 $${drawingCm}\\text{ cm}$。`,
+            ],
+            [
+              drawingCm + scaleMeters,
+              "That adds the scale to the drawing length; each centimeter stands for the scale length, so multiply.",
+              "这是把比例长度加到图上长度上；每厘米代表一段比例长度，所以要相乘。",
+            ],
+          ],
+          { form: "integer", unit: "m" },
         );
-        const solution = t(
-          `Multiply the drawing measurement by the scale factor: $${drawingCm} \\times ${scaleMeters} = ${actualMeters}\\text{ meters}$.`,
-          `将图纸尺寸乘比例系数：$${drawingCm} \\times ${scaleMeters} = ${actualMeters}\\text{ 米}$。`,
-        );
-
-        return numberProblem({
-          prompt,
-          answer: actualMeters,
-          form: "integer",
-          unit: "m",
-          wrong: [actualMeters + scaleMeters, actualMeters - scaleMeters, drawingCm + scaleMeters],
-          solution,
-        });
       },
     },
     {
       id: "scale-factor-drawing-length",
       title: t("Finding Drawing Lengths from Actual Dimensions", "根据实际尺寸求图上长度"),
       explanation: t(
-        "Going the other way, from a real object to the drawing, divide by the scale instead of multiplying. Each drawing unit stands for a fixed actual length, so count how many of those lengths fit into the actual measurement.\n\nWith the scale $1\\text{ cm} = 5\\text{ m}$, a wall that is $35\\text{ m}$ long is drawn as $35 \\div 5 = 7\\text{ cm}$. Check: $7\\text{ cm}$ on the drawing stands for $7 \\times 5 = 35\\text{ m}$.",
-        "反过来，由实物求图上长度时，要除以比例尺而不是乘。图上每个单位代表固定的实际长度，所以看实际长度里含有多少个这样的长度。\n\n比例尺为 $1\\text{ cm} = 5\\text{ m}$ 时，一面 $35\\text{ m}$ 长的墙在图上画成 $35 \\div 5 = 7\\text{ cm}$。检验：图上 $7\\text{ cm}$ 代表 $7 \\times 5 = 35\\text{ m}$。",
+        "Going the other way, from a real object to the drawing, divide by the scale instead of multiplying. Each drawing unit stands for a fixed actual length, so count how many of those lengths fit into the actual measurement.\n\nWith the scale $1\\text{ cm} = 5\\text{ m}$, a wall that is $35\\text{ m}$ long is drawn as $35 \\div 5 = 7\\text{ cm}$. Check: $7\\text{ cm}$ on the drawing stands for $7 \\times 5 = 35\\text{ m}$.\n\n> **Watch out.** A drawing is smaller than the object, so the drawing length must come out smaller than the actual length. Multiplying by the scale or subtracting it gives a number that is far too large.",
+        "反过来，由实物求图上长度时，要除以比例尺而不是乘。图上每个单位代表固定的实际长度，所以看实际长度里含有多少个这样的长度。\n\n比例尺为 $1\\text{ cm} = 5\\text{ m}$ 时，一面 $35\\text{ m}$ 长的墙在图上画成 $35 \\div 5 = 7\\text{ cm}$。检验：图上 $7\\text{ cm}$ 代表 $7 \\times 5 = 35\\text{ m}$。\n\n> **注意。** 图比实物小，所以求出的图上长度一定比实际长度的数小。乘以比例或减去比例，得到的数都大得多。",
       ),
       generate(rng) {
         const scale = rng.int(2, 25);
@@ -332,23 +354,66 @@ export const scaleDrawingsAndScaleFactor: TopicDef = {
           ["a swimming pool", "一个游泳池"],
           ["a warehouse", "一个仓库"],
         ] as const);
-        return numberProblem({
-          prompt: t(
+        return valued(
+          [
             `A map uses the scale $1\\text{ cm} = ${scale}\\text{ m}$. ${thing[0]!.toUpperCase()}${thing.slice(1)} is $${actual}\\text{ m}$ long. How long is it on the map, in centimeters?`,
             `一张地图的比例尺为 $1\\text{ cm} = ${scale}\\text{ m}$。${thingZh}长 $${actual}\\text{ m}$。它在地图上长多少厘米？`,
-          ),
-          answer: drawing,
-          form: "integer",
-          unit: "cm",
-          wrong: [actual * scale, actual - scale, drawing + 1],
-          solution: t(
-            `Each centimeter stands for $${scale}\\text{ m}$, so divide: $${actual} \\div ${scale} = ${drawing}\\text{ cm}$.`,
-            `每厘米代表 $${scale}\\text{ m}$，所以相除：$${actual} \\div ${scale} = ${drawing}\\text{ cm}$。`,
-          ),
-        });
+          ],
+          drawing,
+          [
+            [
+              ["Read the scale", "读比例尺"],
+              [`Each centimeter on the map stands for $${scale}\\text{ m}$.`, `地图上每厘米代表 $${scale}\\text{ m}$。`],
+            ],
+            [
+              ["Divide", "相除"],
+              [
+                `Count how many lengths of $${scale}\\text{ m}$ fit into $${actual}\\text{ m}$:`,
+                `看 $${actual}\\text{ m}$ 里含有多少个 $${scale}\\text{ m}$：`,
+              ],
+              [`${actual} \\div ${scale} = ${drawing}`],
+            ],
+          ],
+          [
+            `$${drawing}\\text{ cm}$ on the map stands for $${drawing} \\times ${scale} = ${actual}\\text{ m}$.`,
+            `地图上 $${drawing}\\text{ cm}$ 代表 $${drawing} \\times ${scale} = ${actual}\\text{ m}$。`,
+          ],
+          [
+            [
+              actual * scale,
+              "That multiplies by the scale; going from the object to the map, divide.",
+              "这是乘以了比例；由实物求图上长度要相除。",
+            ],
+            [
+              actual - scale,
+              "That subtracts the scale; count how many scale lengths fit, which is a division.",
+              "这是减去了比例；要看含有多少个比例长度，也就是做除法。",
+            ],
+            [
+              drawing + 1,
+              `That is one centimeter too many: $${drawing + 1}\\text{ cm}$ stands for $${(drawing + 1) * scale}\\text{ m}$.`,
+              `这多了一厘米：$${drawing + 1}\\text{ cm}$ 代表 $${(drawing + 1) * scale}\\text{ m}$。`,
+            ],
+          ],
+          { form: "integer", unit: "cm" },
+        );
       },
     },
   ],
+  intro: introduced(
+    [
+      "An architect draws a house plan where every centimeter on paper stands for several meters of floor. Builders read real lengths off the plan, and the architect turns real lengths into lines on it.",
+      "一位建筑师画房屋平面图，纸上每厘米代表若干米的地面。施工者从图上读出实际长度，建筑师则把实际长度画成图上的线段。",
+    ],
+    [
+      "Check: if $1\\text{ cm}$ stands for $4\\text{ m}$, how long in real life is a $6\\text{ cm}$ wall, and how long is a $20\\text{ m}$ wall on the plan?",
+      "检验：如果 $1\\text{ cm}$ 代表 $4\\text{ m}$，图上 $6\\text{ cm}$ 的墙实际多长？$20\\text{ m}$ 的墙在图上多长？",
+    ],
+    [
+      "In this lesson we multiply by the scale to go from a drawing to real life, and divide to go back.",
+      "本课我们由图求实际长度时乘以比例，反过来时相除。",
+    ],
+  ),
 };
 
 /** squareBounds gives the whole number k with k² < n < (k + 1)², for n not a perfect square. */

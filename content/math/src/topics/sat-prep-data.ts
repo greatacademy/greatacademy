@@ -39,13 +39,6 @@ function kp(id: string, title: Text, explanation: Text, generate: (rng: Rng) => 
   return { id, title, explanation, generate };
 }
 
-/** distinct drops the values equal to the answer or to an earlier value. */
-function distinct(answer: Q, values: readonly Q[]): Q[] {
-  const out: Q[] = [];
-  for (const v of values) if (!v.eq(answer) && !out.some((o) => o.eq(v))) out.push(v);
-  return out;
-}
-
 /** Slip is a wrong value with what to say about it in English and Chinese. */
 type Slip = readonly [Q | number, string, string];
 
@@ -263,8 +256,8 @@ export const solvingProblemsWithEmbeddedRightTriangles = topic(
       "two-right-triangles-sharing-a-leg",
       t("Two right triangles sharing a leg", "共用一条直角边的两个直角三角形"),
       t(
-        "An altitude $AD$ from $A$ to side $BC$ splits triangle $ABC$ into two right triangles, $ABD$ and $ACD$, which share the leg $AD$. Use the Pythagorean theorem in each one: $BD = \\sqrt{AB^{2} - AD^{2}}$ and $DC = \\sqrt{AC^{2} - AD^{2}}$. When $D$ lies between $B$ and $C$, the base is $BC = BD + DC$. With $AB = 15$, $AC = 13$ and $AD = 12$, $BD = 9$, $DC = 5$ and $BC = 14$.",
-        "从 $A$ 到边 $BC$ 的高 $AD$ 把三角形 $ABC$ 分成两个直角三角形 $ABD$ 和 $ACD$，它们共用直角边 $AD$。在每个三角形中用勾股定理：$BD = \\sqrt{AB^{2} - AD^{2}}$，$DC = \\sqrt{AC^{2} - AD^{2}}$。当 $D$ 在 $B$、$C$ 之间时，底边 $BC = BD + DC$。若 $AB = 15$、$AC = 13$、$AD = 12$，则 $BD = 9$，$DC = 5$，$BC = 14$。",
+        "An altitude $AD$ from $A$ to side $BC$ splits triangle $ABC$ into two right triangles, $ABD$ and $ACD$, which share the leg $AD$. Use the Pythagorean theorem in each one: $BD = \\sqrt{AB^{2} - AD^{2}}$ and $DC = \\sqrt{AC^{2} - AD^{2}}$. When $D$ lies between $B$ and $C$, the base is $BC = BD + DC$. With $AB = 15$, $AC = 13$ and $AD = 12$, $BD = 9$, $DC = 5$ and $BC = 14$.\n\n> **Watch out.** In each small right triangle the slanted side is the hypotenuse, so subtract the square of $AD$ from its square. The base $BC$ is $BD + DC$, not the sum of the slanted sides, and the height that goes with it is $AD$.",
+        "从 $A$ 到边 $BC$ 的高 $AD$ 把三角形 $ABC$ 分成两个直角三角形 $ABD$ 和 $ACD$，它们共用直角边 $AD$。在每个三角形中用勾股定理：$BD = \\sqrt{AB^{2} - AD^{2}}$，$DC = \\sqrt{AC^{2} - AD^{2}}$。当 $D$ 在 $B$、$C$ 之间时，底边 $BC = BD + DC$。若 $AB = 15$、$AC = 13$、$AD = 12$，则 $BD = 9$，$DC = 5$，$BC = 14$。\n\n> **注意。** 在每个小直角三角形中，斜着的边是斜边，所以要用它的平方减去 $AD$ 的平方。底边 $BC$ 是 $BD + DC$，不是两条斜边之和，与它对应的高是 $AD$。",
       ),
       (rng) => {
         const [ad, list] = rng.pick(byLeg);
@@ -279,15 +272,48 @@ export const solvingProblemsWithEmbeddedRightTriangles = topic(
               `在三角形 $ABC$ 中，点 $D$ 在 $\\overline{BC}$ 上，且 $\\overline{AD}$ 垂直于 $\\overline{BC}$。若 $AB = ${ab}$、$AC = ${ac}$、$AD = ${ad}$，求${askArea ? "三角形 $ABC$ 的面积" : " $\\overline{BC}$ 的长度"}。`,
             ),
             answer,
-            wrong: distinct(
+            mistakes: apart(
               answer,
               askArea
-                ? [Q.of(bc * ad), Q.of(ab * ac, 2), Q.of(bd * ad, 2)]
-                : [Q.of(ab + ac - ad), Q.of(Math.abs(bd - dc)), Q.of(ab + ac), Q.of(bd)],
+                ? [
+                    [
+                      Q.of(bc * ad),
+                      "This is base times height without the $\\frac{1}{2}$ of a triangle's area.",
+                      "这是底乘高，漏了三角形面积中的 $\\frac{1}{2}$。",
+                    ],
+                    [
+                      Q.of(ab * ac, 2),
+                      "This uses the slanted sides $AB$ and $AC$; the height must be perpendicular to the base, so use $AD$ with $BC$.",
+                      "这里用了斜着的边 $AB$ 和 $AC$；高必须垂直于底，所以要用 $AD$ 和 $BC$。",
+                    ],
+                    [
+                      Q.of(bd * ad, 2),
+                      "This is the area of triangle $ABD$ alone; the base of $ABC$ is all of $BC$.",
+                      "这只是三角形 $ABD$ 的面积；三角形 $ABC$ 的底是整个 $BC$。",
+                    ],
+                  ]
+                : [
+                    [
+                      Q.of(ab + ac - ad),
+                      "This adds the slanted sides and subtracts $AD$; find each piece of $BC$ with the Pythagorean theorem.",
+                      "这里把两条斜边相加再减去 $AD$；要用勾股定理分别求出 $BC$ 的两段。",
+                    ],
+                    [
+                      Q.of(Math.abs(bd - dc)),
+                      "This subtracts the pieces, as if $D$ were outside $BC$; $D$ lies between $B$ and $C$, so add them.",
+                      "这里把两段相减，好像 $D$ 在 $BC$ 之外；$D$ 在 $B$、$C$ 之间，所以要相加。",
+                    ],
+                    [
+                      Q.of(ab + ac),
+                      "This adds the slanted sides $AB$ and $AC$; the base is $BD + DC$.",
+                      "这里把斜边 $AB$ 和 $AC$ 相加了；底边是 $BD + DC$。",
+                    ],
+                    [Q.of(bd), "This is $BD$ alone; add $DC$ as well.", "这只是 $BD$；还要加上 $DC$。"],
+                  ],
             ),
             solution: t(
-              `In right triangle $ABD$, $BD = \\sqrt{${ab}^{2} - ${ad}^{2}} = ${bd}$. In right triangle $ACD$, $DC = \\sqrt{${ac}^{2} - ${ad}^{2}} = ${dc}$. So $BC = ${bd} + ${dc} = ${bc}$${askArea ? `, and the area is $\\frac{1}{2} \\cdot ${bc} \\cdot ${ad} = ${answer.toLatex()}$` : ""}.`,
-              `在直角三角形 $ABD$ 中，$BD = \\sqrt{${ab}^{2} - ${ad}^{2}} = ${bd}$；在直角三角形 $ACD$ 中，$DC = \\sqrt{${ac}^{2} - ${ad}^{2}} = ${dc}$。所以 $BC = ${bd} + ${dc} = ${bc}$${askArea ? `，面积为 $\\frac{1}{2} \\cdot ${bc} \\cdot ${ad} = ${answer.toLatex()}$` : ""}。`,
+              `**Step 1: Find BD.** In right triangle $ABD$, $AB$ is the hypotenuse:${steps(`BD = \\sqrt{${ab}^{2} - ${ad}^{2}} = \\sqrt{${ab * ab - ad * ad}} = ${bd}`)}**Step 2: Find DC.** In right triangle $ACD$, $AC$ is the hypotenuse:${steps(`DC = \\sqrt{${ac}^{2} - ${ad}^{2}} = \\sqrt{${ac * ac - ad * ad}} = ${dc}`)}**Step 3: Add the pieces.** $D$ lies between $B$ and $C$:${steps(`BC = ${bd} + ${dc} = ${bc}`)}${askArea ? `**Step 4: Find the area.** The base $BC$ goes with the height $AD$:${steps(`\\frac{1}{2} \\times ${bc} \\times ${ad} = ${answer.toLatex()}`)}` : ""}**Check.** $${bd}^{2} + ${ad}^{2} = ${ab * ab} = ${ab}^{2}$ and $${dc}^{2} + ${ad}^{2} = ${ac * ac} = ${ac}^{2}$.`,
+              `**第一步：求底边的一段。** 在直角三角形 $ABD$ 中，$AB$ 是斜边：${steps(`BD = \\sqrt{${ab}^{2} - ${ad}^{2}} = \\sqrt{${ab * ab - ad * ad}} = ${bd}`)}**第二步：求底边的另一段。** 在直角三角形 $ACD$ 中，$AC$ 是斜边：${steps(`DC = \\sqrt{${ac}^{2} - ${ad}^{2}} = \\sqrt{${ac * ac - ad * ad}} = ${dc}`)}**第三步：两段相加。** $D$ 在 $B$、$C$ 之间：${steps(`BC = ${bd} + ${dc} = ${bc}`)}${askArea ? `**第四步：求面积。** 底 $BC$ 对应的高是 $AD$：${steps(`\\frac{1}{2} \\times ${bc} \\times ${ad} = ${answer.toLatex()}`)}` : ""}**检验。** $${bd}^{2} + ${ad}^{2} = ${ab * ab} = ${ab}^{2}$，$${dc}^{2} + ${ad}^{2} = ${ac * ac} = ${ac}^{2}$。`,
             ),
           }),
           figure: embeddedFigure(
@@ -306,8 +332,8 @@ export const solvingProblemsWithEmbeddedRightTriangles = topic(
       "the-altitude-to-the-hypotenuse",
       t("The altitude to the hypotenuse", "斜边上的高"),
       t(
-        "In a right triangle, the altitude to the hypotenuse makes two smaller right triangles that are similar to each other and to the whole triangle. If the altitude $h$ divides the hypotenuse into pieces $p$ and $q$, similarity gives $\\frac{p}{h} = \\frac{h}{q}$, so $h^{2} = pq$. Pieces of $4$ and $9$ give an altitude of $\\sqrt{36} = 6$.",
-        "在直角三角形中，斜边上的高把它分成两个较小的直角三角形，它们彼此相似，也都与原三角形相似。若高 $h$ 把斜边分成 $p$ 和 $q$ 两段，由相似得 $\\frac{p}{h} = \\frac{h}{q}$，所以 $h^{2} = pq$。两段分别为 $4$ 和 $9$ 时，高为 $\\sqrt{36} = 6$。",
+        "In a right triangle, the altitude to the hypotenuse makes two smaller right triangles that are similar to each other and to the whole triangle. If the altitude $h$ divides the hypotenuse into pieces $p$ and $q$, similarity gives $\\frac{p}{h} = \\frac{h}{q}$, so $h^{2} = pq$. Pieces of $4$ and $9$ give an altitude of $\\sqrt{36} = 6$.\n\n> **Watch out.** The altitude is the square root of the product of the two pieces, not their average or their difference. To find a piece, divide the square of the altitude by the other piece.",
+        "在直角三角形中，斜边上的高把它分成两个较小的直角三角形，它们彼此相似，也都与原三角形相似。若高 $h$ 把斜边分成 $p$ 和 $q$ 两段，由相似得 $\\frac{p}{h} = \\frac{h}{q}$，所以 $h^{2} = pq$。两段分别为 $4$ 和 $9$ 时，高为 $\\sqrt{36} = 6$。\n\n> **注意。** 高是两段之积的平方根，不是两段的平均数或差。要求其中一段，用高的平方除以另一段。",
       ),
       (rng) => {
         const h = rng.int(2, 20);
@@ -331,18 +357,49 @@ export const solvingProblemsWithEmbeddedRightTriangles = topic(
                 ),
             answer,
             form: "integer",
-            wrong: distinct(
-              Q.of(answer),
-              askAltitude ? [Q.of(p + q, 2), Q.of(p * q), Q.of(q - p)] : [Q.of(h - p), Q.of(h * p), Q.of(h + p), Q.of(h * h)],
+            mistakes: apart(
+              answer,
+              askAltitude
+                ? [
+                    [
+                      Q.of(p + q, 2),
+                      "This is the average of the two pieces; the altitude is the square root of their product.",
+                      "这是两段的平均数；高是两段之积的平方根。",
+                    ],
+                    [Q.of(p * q), "This is $AD^{2}$; take its square root.", "这是 $AD^{2}$；还要开平方。"],
+                    [
+                      Q.of(q - p),
+                      "This subtracts the pieces; similarity gives $AD^{2} = BD \\times DC$.",
+                      "这里把两段相减了；由相似得 $AD^{2} = BD \\times DC$。",
+                    ],
+                  ]
+                : [
+                    [
+                      Q.of(h - p),
+                      "This subtracts $BD$ from $AD$; similarity gives $AD^{2} = BD \\times DC$, so divide $AD^{2}$ by $BD$.",
+                      "这里用 $AD$ 减去了 $BD$；由相似得 $AD^{2} = BD \\times DC$，所以用 $AD^{2}$ 除以 $BD$。",
+                    ],
+                    [
+                      Q.of(h * p),
+                      "This multiplies $AD$ by $BD$; divide $AD^{2}$ by $BD$ instead.",
+                      "这里把 $AD$ 乘以 $BD$；应该用 $AD^{2}$ 除以 $BD$。",
+                    ],
+                    [
+                      Q.of(h + p),
+                      "This adds $AD$ and $BD$; divide $AD^{2}$ by $BD$ instead.",
+                      "这里把 $AD$ 和 $BD$ 相加了；应该用 $AD^{2}$ 除以 $BD$。",
+                    ],
+                    [Q.of(h * h), "This is $AD^{2}$; divide it by $BD$ to get $DC$.", "这是 $AD^{2}$；还要除以 $BD$ 才得到 $DC$。"],
+                  ],
             ),
             solution: askAltitude
               ? t(
-                  `Triangles $ABD$ and $CAD$ are similar, so $\\frac{BD}{AD} = \\frac{AD}{DC}$ and $AD^{2} = ${p} \\cdot ${q} = ${h * h}$. So $AD = ${h}$.`,
-                  `三角形 $ABD$ 与 $CAD$ 相似，所以 $\\frac{BD}{AD} = \\frac{AD}{DC}$，$AD^{2} = ${p} \\cdot ${q} = ${h * h}$。所以 $AD = ${h}$。`,
+                  `**Step 1: Use the similar triangles.** Triangles $ABD$ and $CAD$ are similar, so $\\frac{BD}{AD} = \\frac{AD}{DC}$:${steps(`AD^{2} = BD \\times DC = ${p} \\times ${q} = ${h * h}`)}**Step 2: Take the square root.** A length is positive:${steps(`AD = \\sqrt{${h * h}} = ${h}`)}**Check.** $\\frac{${p}}{${h}}$ and $\\frac{${h}}{${q}}$ both equal $${Q.of(p, h).toLatex()}$.`,
+                  `**第一步：利用相似三角形。** 三角形 $ABD$ 与 $CAD$ 相似，所以 $\\frac{BD}{AD} = \\frac{AD}{DC}$：${steps(`AD^{2} = BD \\times DC = ${p} \\times ${q} = ${h * h}`)}**第二步：开平方。** 长度为正：${steps(`AD = \\sqrt{${h * h}} = ${h}`)}**检验。** $\\frac{${p}}{${h}}$ 与 $\\frac{${h}}{${q}}$ 都等于 $${Q.of(p, h).toLatex()}$。`,
                 )
               : t(
-                  `Triangles $ABD$ and $CAD$ are similar, so $AD^{2} = BD \\cdot DC$: $${h * h} = ${p} \\cdot DC$, which gives $DC = ${q}$.`,
-                  `三角形 $ABD$ 与 $CAD$ 相似，所以 $AD^{2} = BD \\cdot DC$：$${h * h} = ${p} \\cdot DC$，得 $DC = ${q}$。`,
+                  `**Step 1: Use the similar triangles.** Triangles $ABD$ and $CAD$ are similar, so $AD^{2} = BD \\times DC$:${steps(`${h}^{2} = ${p} \\times DC`)}**Step 2: Divide.** Divide $${h * h}$ by $${p}$:${steps(`DC = \\frac{${h * h}}{${p}} = ${q}`)}**Check.** $\\frac{${p}}{${h}}$ and $\\frac{${h}}{${q}}$ both equal $${Q.of(p, h).toLatex()}$.`,
+                  `**第一步：利用相似三角形。** 三角形 $ABD$ 与 $CAD$ 相似，所以 $AD^{2} = BD \\times DC$：${steps(`${h}^{2} = ${p} \\times DC`)}**第二步：相除。** 用 $${h * h}$ 除以 $${p}$：${steps(`DC = \\frac{${h * h}}{${p}} = ${q}`)}**检验。** $\\frac{${p}}{${h}}$ 与 $\\frac{${h}}{${q}}$ 都等于 $${Q.of(p, h).toLatex()}$。`,
                 ),
           }),
           figure: embeddedFigure(
@@ -358,6 +415,10 @@ export const solvingProblemsWithEmbeddedRightTriangles = topic(
       },
     ),
   ],
+  t(
+    "A tent pole $12$ feet tall is held by two ropes staked on opposite sides, $15$ and $13$ feet long. The pole splits the triangle of ropes and ground into two right triangles that share the pole as a leg.\n\nCheck: how far from the pole is each stake, and how far apart are the stakes?\n\nIn this lesson we split a triangle along an altitude into two right triangles and use the Pythagorean theorem and similarity to find lengths.",
+    "一根 $12$ 英尺高的帐篷杆由两侧两根分别长 $15$ 英尺和 $13$ 英尺的绳子固定在地上。杆子把绳子和地面围成的三角形分成两个直角三角形，它们共用杆子这条直角边。\n\n检验：每个地桩离杆子多远？两个地桩相距多远？\n\n本课我们沿高把三角形分成两个直角三角形，用勾股定理和相似求出长度。",
+  ),
 );
 
 // ---------------------------------------------------------------------------

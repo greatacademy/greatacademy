@@ -658,8 +658,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "the-information-that-is-not-enough",
       ["The information that is not enough", "不足以判定的条件"],
       [
-        "Three equal pairs of angles only prove that triangles have the same shape, not the same size. So matching angles alone give similarity, while the valid criteria always include at least one side.",
-        "三对相等的角只能说明三角形形状相同，不能说明大小相同。所以只有角相等得到的是相似，而有效的判定至少包含一条边。",
+        "Three equal pairs of angles only prove that triangles have the same shape, not the same size. So matching angles alone give similarity, while the valid criteria always include at least one side.\n\n> **Watch out.** SSS, SAS and ASA each prove congruence, but three equal angles do not. A small triangle and its enlargement have the same angles and different sides.",
+        "三对相等的角只能说明三角形形状相同，不能说明大小相同。所以只有角相等得到的是相似，而有效的判定至少包含一条边。\n\n> **注意。** 边边边、边角边和角边角都能证明全等，但三对角相等不能。一个小三角形和它的放大图形角都相等，边却不相等。",
       ],
       (rng) => {
         const [a, b, c, d, e, f] = rng.sample(
@@ -668,16 +668,51 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         ) as [string, string, string, string, string, string];
         const tri = `\\triangle ${a}${b}${c}`;
         const other = `\\triangle ${d}${e}${f}`;
-        return chooseFilled(
-          rng,
-          [`Which of these does not by itself prove $${tri} \\cong ${other}$?`, `下面哪一组条件本身不能证明 $${tri} \\cong ${other}$？`],
-          `\\angle ${a} = \\angle ${d},\\ \\angle ${b} = \\angle ${e},\\ \\angle ${c} = \\angle ${f}`,
+        const sss = `${a}${b} = ${d}${e},\\ ${b}${c} = ${e}${f},\\ ${a}${c} = ${d}${f}`;
+        const sas = `${a}${b} = ${d}${e},\\ \\angle ${b} = \\angle ${e},\\ ${b}${c} = ${e}${f}`;
+        const asa = `\\angle ${a} = \\angle ${d},\\ ${a}${b} = ${d}${e},\\ \\angle ${b} = \\angle ${e}`;
+        return reasoned(
+          chooseFilled(
+            rng,
+            [`Which of these does not by itself prove $${tri} \\cong ${other}$?`, `下面哪一组条件本身不能证明 $${tri} \\cong ${other}$？`],
+            `\\angle ${a} = \\angle ${d},\\ \\angle ${b} = \\angle ${e},\\ \\angle ${c} = \\angle ${f}`,
+            [sss, sas, asa],
+            walked(
+              [
+                [
+                  ["Match each set to a criterion", "把每组条件对应到判定"],
+                  [
+                    "Three sides is SSS; two sides with the angle between them is SAS; two angles with the side between them is ASA. Each proves congruence.",
+                    "三条边是边边边；两边及其夹角是边角边；两角及其夹边是角边角。它们都能证明全等。",
+                  ],
+                ],
+                [
+                  ["Look at the angles alone", "看只有角的条件"],
+                  [
+                    "Three equal angles fix the shape but not the size, so they prove only similarity.",
+                    "三对角相等只确定形状，不确定大小，所以只能证明相似。",
+                  ],
+                ],
+              ],
+              [
+                "A triangle with sides $3$, $4$, $5$ and one with sides $6$, $8$, $10$ have the same angles but are not congruent.",
+                "边长为 $3$、$4$、$5$ 的三角形与边长为 $6$、$8$、$10$ 的三角形角都相等，但并不全等。",
+              ],
+            ),
+          ),
           [
-            `${a}${b} = ${d}${e},\\ ${b}${c} = ${e}${f},\\ ${a}${c} = ${d}${f}`,
-            `${a}${b} = ${d}${e},\\ \\angle ${b} = \\angle ${e},\\ ${b}${c} = ${e}${f}`,
-            `\\angle ${a} = \\angle ${d},\\ ${a}${b} = ${d}${e},\\ \\angle ${b} = \\angle ${e}`,
+            [`$${sss}$`, "Three pairs of equal sides prove congruence by SSS.", "三对边相等，由边边边可证全等。"],
+            [
+              `$${sas}$`,
+              `The angle at $${b}$ lies between $${a}${b}$ and $${b}${c}$, so this proves congruence by SAS.`,
+              `$${b}$ 处的角夹在 $${a}${b}$ 与 $${b}${c}$ 之间，所以由边角边可证全等。`,
+            ],
+            [
+              `$${asa}$`,
+              `The side $${a}${b}$ lies between the angles at $${a}$ and $${b}$, so this proves congruence by ASA.`,
+              `边 $${a}${b}$ 夹在 $${a}$、$${b}$ 两处的角之间，所以由角边角可证全等。`,
+            ],
           ],
-          [`Equal angles allow one triangle to be a scaled copy of the other.`, `角相等时，一个三角形可以是另一个的缩放。`],
         );
       },
     ),
@@ -711,22 +746,63 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "an-area-from-a-side-ratio",
       ["An area from a side ratio", "由边长比求面积"],
       [
-        "Lengths of similar triangles scale by the ratio of matching sides, but areas scale by the square of that ratio, because area has two dimensions. So square the side ratio before scaling the area.",
-        "相似三角形的长度按对应边之比缩放，而面积按这个比的平方缩放，因为面积有两个维度。所以缩放面积前要先把边长比平方。",
+        "Lengths of similar triangles scale by the ratio of matching sides, but areas scale by the square of that ratio, because area has two dimensions. So square the side ratio before scaling the area.\n\n> **Watch out.** Scaling the area by the side ratio itself gives too small an answer, and cubing it is for volumes. Adding the difference in side lengths to the area mixes a length with an area.",
+        "相似三角形的长度按对应边之比缩放，而面积按这个比的平方缩放，因为面积有两个维度。所以缩放面积前要先把边长比平方。\n\n> **注意。** 直接按边长比缩放面积，得到的结果太小；立方是体积用的。把边长之差加到面积上，是把长度和面积混在一起了。",
       ],
       (rng) => {
         const p = rng.int(1, 6);
         const q = p + rng.int(1, 5);
         const v = rng.int(1, 8);
         const u = rng.int(1, 4);
-        return integer(
+        const area = p * p * v;
+        return wholeWhy(
           [
-            `$\\triangle ABC \\sim \\triangle DEF$, with $AB = ${p * u}$ and $DE = ${q * u}$. If the area of $\\triangle ABC$ is ${p * p * v}, what is the area of $\\triangle DEF$?`,
-            `$\\triangle ABC \\sim \\triangle DEF$，$AB = ${p * u}$，$DE = ${q * u}$。若 $\\triangle ABC$ 的面积是 ${p * p * v}，$\\triangle DEF$ 的面积是多少？`,
+            `$\\triangle ABC \\sim \\triangle DEF$, with $AB = ${p * u}$ and $DE = ${q * u}$. If the area of $\\triangle ABC$ is ${area}, what is the area of $\\triangle DEF$?`,
+            `$\\triangle ABC \\sim \\triangle DEF$，$AB = ${p * u}$，$DE = ${q * u}$。若 $\\triangle ABC$ 的面积是 ${area}，$\\triangle DEF$ 的面积是多少？`,
           ],
           q * q * v,
-          [p * q * v, q * q * q * v, p * p * v + (q - p) * u],
-          [`The area ratio is $${p * p} : ${q * q}$, so one part is ${v}.`, `面积比是 $${p * p} : ${q * q}$，所以一份是 ${v}。`],
+          [
+            [
+              p * q * v,
+              `This scales the area by the side ratio $\\frac{${q}}{${p}}$ once; areas scale by its square.`,
+              `这里只按边长比 $\\frac{${q}}{${p}}$ 缩放了一次；面积要按它的平方缩放。`,
+            ],
+            [
+              q * q * q * v,
+              `This scales by the cube of $\\frac{${q}}{${p}}$, which is for volumes; areas scale by the square.`,
+              `这里按 $\\frac{${q}}{${p}}$ 的立方缩放，那是体积用的；面积按平方缩放。`,
+            ],
+            [
+              area + (q - p) * u,
+              `This adds the difference in side lengths, $${(q - p) * u}$, to the area; scale the area by the square of the ratio.`,
+              `这里把边长之差 $${(q - p) * u}$ 加到了面积上；应把面积乘以边长比的平方。`,
+            ],
+          ],
+          [
+            [
+              ["Find the side ratio", "求边长比"],
+              ["Compare the matching sides:", "比较对应边："],
+              [`AB : DE = ${p * u} : ${q * u} = ${p} : ${q}`],
+            ],
+            [
+              ["Square it", "平方"],
+              ["Areas scale by the square of the side ratio:", "面积按边长比的平方缩放："],
+              [`${p}^{2} : ${q}^{2} = ${p * p} : ${q * q}`],
+            ],
+            [
+              ["Scale the area", "缩放面积"],
+              [`The area $${area}$ is $${p * p}$ parts, so one part is $${v}$:`, `面积 $${area}$ 是 $${p * p}$ 份，所以一份是 $${v}$：`],
+              [`${q * q} \\times ${v} = ${q * q * v}`],
+            ],
+          ],
+          [
+            `$\\frac{${q * q * v}}{${area}} = \\frac{${q * q}}{${p * p}} = \\left(\\frac{${q}}{${p}}\\right)^{2}$.`,
+            `$\\frac{${q * q * v}}{${area}} = \\frac{${q * q}}{${p * p}} = \\left(\\frac{${q}}{${p}}\\right)^{2}$。`,
+          ],
+          (w) => [
+            `$${w}$ is not $${q * q}$ parts of $${v}$; the area ratio is $${p * p} : ${q * q}$.`,
+            `$${w}$ 不是 $${q * q}$ 个 $${v}$；面积比是 $${p * p} : ${q * q}$。`,
+          ],
         );
       },
     ),
@@ -1767,8 +1843,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "angles-in-a-stated-ratio",
       ["Angles in a stated ratio", "按比例给出的角"],
       [
-        "Matching angles of similar triangles are equal, so the ratio carries over. The three parts of the ratio share 180 degrees, which gives each angle in either triangle.",
-        "相似三角形的对应角相等，所以比例不变。比例的三部分共分 180 度，由此得到任一三角形中的每个角。",
+        "Matching angles of similar triangles are equal, so the ratio carries over. The three parts of the ratio share 180 degrees, which gives each angle in either triangle.\n\n> **Watch out.** One part is not an angle unless the angle has exactly one part. Multiply the size of one part by the number of parts the angle has, and match $D$, $E$, $F$ with $A$, $B$, $C$ in order.",
+        "相似三角形的对应角相等，所以比例不变。比例的三部分共分 180 度，由此得到任一三角形中的每个角。\n\n> **注意。** 除非这个角正好占一份，一份的大小并不是这个角。要用一份的度数乘以这个角所占的份数，并按顺序把 $D$、$E$、$F$ 与 $A$、$B$、$C$ 对应。",
       ],
       (rng) => {
         const [a, b, c] = rng.pick<[number, number, number]>([
@@ -1795,17 +1871,50 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
           ["F", c],
         ]);
         const unit = 180 / (a + b + c);
-        return integer(
+        const match = { D: "A", E: "B", F: "C" }[name];
+        return wholeWhy(
           [
             `$\\triangle ABC \\sim \\triangle DEF$, and $\\angle A : \\angle B : \\angle C = ${a} : ${b} : ${c}$. What is the measure of $\\angle ${name}$, in degrees?`,
             `$\\triangle ABC \\sim \\triangle DEF$，$\\angle A : \\angle B : \\angle C = ${a} : ${b} : ${c}$。$\\angle ${name}$ 是多少度？`,
           ],
           value * unit,
-          [unit, (a + c + b - value) * unit, 180 - unit],
           [
-            `One part is $180 \\div ${a + b + c} = ${unit}$, and $\\angle ${name}$ has ${value} of them.`,
-            `一份是 $180 \\div ${a + b + c} = ${unit}$，$\\angle ${name}$ 占 ${value} 份。`,
+            [unit, `This is one part; $\\angle ${name}$ has $${value}$ parts.`, `这是一份；$\\angle ${name}$ 占 $${value}$ 份。`],
+            [
+              (a + c + b - value) * unit,
+              `This is the other two angles together; $\\angle ${name}$ has $${value}$ parts.`,
+              `这是另外两个角的和；$\\angle ${name}$ 占 $${value}$ 份。`,
+            ],
+            [
+              180 - unit,
+              "This takes one part away from $180^\\circ$; multiply one part by the angle's number of parts instead.",
+              "这是从 $180^\\circ$ 中减去一份；应该用一份乘以这个角所占的份数。",
+            ],
           ],
+          [
+            [
+              ["Carry the ratio over", "比例不变"],
+              [
+                `Matching angles are equal, so $\\angle ${name} = \\angle ${match}$, which has $${value}$ of the $${a + b + c}$ parts.`,
+                `对应角相等，所以 $\\angle ${name} = \\angle ${match}$，它占 $${a + b + c}$ 份中的 $${value}$ 份。`,
+              ],
+            ],
+            [
+              ["Find one part", "求一份"],
+              ["The parts share $180^\\circ$:", "各份共分 $180^\\circ$："],
+              [`180 \\div ${a + b + c} = ${unit}`],
+            ],
+            [
+              ["Take the angle's parts", "取这个角的份数"],
+              [`Multiply by $${value}$:`, `乘以 $${value}$：`],
+              [`${value} \\times ${unit} = ${value * unit}`],
+            ],
+          ],
+          [
+            `$${a * unit} + ${b * unit} + ${c * unit} = 180$, and $${a * unit} : ${b * unit} : ${c * unit} = ${a} : ${b} : ${c}$.`,
+            `$${a * unit} + ${b * unit} + ${c * unit} = 180$，且 $${a * unit} : ${b * unit} : ${c * unit} = ${a} : ${b} : ${c}$。`,
+          ],
+          (w) => [`$${w}^\\circ$ is not a whole number of parts of $${unit}^\\circ$.`, `$${w}^\\circ$ 不是 $${unit}^\\circ$ 的整数倍。`],
         );
       },
     ),
@@ -1870,23 +1979,53 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "a-perimeter-with-like-radicals",
       ["A perimeter with like radicals", "同类根式的周长"],
       [
-        "Like radicals add just like like terms, so sides sharing a root combine by adding the numbers in front. First simplify any root that contains a perfect square factor.",
-        "同类根式像同类项一样相加，所以含相同根号的边，把前面的数相加即可。要先化简含完全平方因数的根式。",
+        "Like radicals add just like like terms, so sides sharing a root combine by adding the numbers in front. First simplify any root that contains a perfect square factor.\n\n> **Watch out.** Take the square factor out as its root: $\\sqrt{9 \\times 2} = 3\\sqrt{2}$, not $9\\sqrt{2}$. A rectangle has four sides, so double the sum of two neighbouring sides.",
+        "同类根式像同类项一样相加，所以含相同根号的边，把前面的数相加即可。要先化简含完全平方因数的根式。\n\n> **注意。** 平方因数要开方后再提出来：$\\sqrt{9 \\times 2} = 3\\sqrt{2}$，而不是 $9\\sqrt{2}$。长方形有四条边，所以要把相邻两边之和乘以 2。",
       ],
       (rng) => {
         const n = rng.pick([2, 3, 5, 6, 7, 10]);
         const a = rng.int(1, 9);
         const b = rng.int(2, 5);
-        return integer(
+        const side = `${a === 1 ? "" : a}\\sqrt{${n}}`;
+        return wholeWhy(
           [
-            `A rectangle has sides of length $${a === 1 ? "" : a}\\sqrt{${n}}$ and $\\sqrt{${b * b * n}}$. Its perimeter is $k\\sqrt{${n}}$. What is $k$?`,
-            `长方形的边长是 $${a === 1 ? "" : a}\\sqrt{${n}}$ 和 $\\sqrt{${b * b * n}}$。周长是 $k\\sqrt{${n}}$。$k$ 是多少？`,
+            `A rectangle has sides of length $${side}$ and $\\sqrt{${b * b * n}}$. Its perimeter is $k\\sqrt{${n}}$. What is $k$?`,
+            `长方形的边长是 $${side}$ 和 $\\sqrt{${b * b * n}}$。周长是 $k\\sqrt{${n}}$。$k$ 是多少？`,
           ],
           2 * (a + b),
-          [a + b, 2 * a + b * b * 2, a * b],
           [
-            `$\\sqrt{${b * b * n}} = ${b}\\sqrt{${n}}$, so the sides add up to $${a + b}\\sqrt{${n}}$ before doubling.`,
-            `$\\sqrt{${b * b * n}} = ${b}\\sqrt{${n}}$，所以两边之和是 $${a + b}\\sqrt{${n}}$，再乘 2。`,
+            [a + b, "This adds two sides only; a rectangle has four, so double it.", "这里只加了两条边；长方形有四条边，所以要乘以 2。"],
+            [
+              2 * a + b * b * 2,
+              `This takes $${b * b}$ out of the root instead of its square root $${b}$.`,
+              `这里把 $${b * b}$ 直接提到根号外，而应提出它的平方根 $${b}$。`,
+            ],
+            [a * b, "This multiplies the sides, which gives an area; a perimeter adds them.", "这里把两边相乘，得到的是面积；周长要相加。"],
+          ],
+          [
+            [
+              ["Simplify the root", "化简根式"],
+              [`Take the square factor $${b * b}$ out as $${b}$:`, `把平方因数 $${b * b}$ 开方后提出为 $${b}$：`],
+              [`\\sqrt{${b * b * n}} = \\sqrt{${b * b} \\times ${n}} = ${b}\\sqrt{${n}}`],
+            ],
+            [
+              ["Add two sides", "相邻两边相加"],
+              ["Add like radicals:", "合并同类根式："],
+              [`${side} + ${b}\\sqrt{${n}} = ${a + b}\\sqrt{${n}}`],
+            ],
+            [
+              ["Double", "乘以 2"],
+              ["The perimeter is twice that sum:", "周长是这个和的 2 倍："],
+              [`2 \\times ${a + b}\\sqrt{${n}} = ${2 * (a + b)}\\sqrt{${n}}`],
+            ],
+          ],
+          [
+            `$${b}^{2} \\times ${n} = ${b * b * n}$, so $${b}\\sqrt{${n}}$ is the second side, and $2(${a} + ${b}) = ${2 * (a + b)}$.`,
+            `$${b}^{2} \\times ${n} = ${b * b * n}$，所以第二条边是 $${b}\\sqrt{${n}}$，而 $2(${a} + ${b}) = ${2 * (a + b)}$。`,
+          ],
+          (w) => [
+            `$k = ${w}$ is not $2(${a} + ${b})$; simplify the root, add the two sides and double.`,
+            `$k = ${w}$ 不等于 $2(${a} + ${b})$；要化简根式，把两边相加再乘以 2。`,
           ],
         );
       },
@@ -1897,8 +2036,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "subtracting-a-multiple-of-a-binomial",
       ["Subtracting a multiple of a binomial", "减去二项式的倍数"],
       [
-        "A minus sign before a parenthesis acts on each term inside. So distribute the negative multiplier to both terms, changing both signs, before collecting like terms on each side.",
-        "括号前的减号作用于里面的每一项。所以把负的乘数分配给两项，两个符号都要改变，然后再在两边合并同类项。",
+        "A minus sign before a parenthesis acts on each term inside. So distribute the negative multiplier to both terms, changing both signs, before collecting like terms on each side.\n\n> **Watch out.** $-k(n - p)$ is $-kn + kp$: the minus sign turns $-p$ into $+kp$. Writing $-kn - kp$ changes only the first sign.",
+        "括号前的减号作用于里面的每一项。所以把负的乘数分配给两项，两个符号都要改变，然后再在两边合并同类项。\n\n> **注意。** $-k(n - p)$ 等于 $-kn + kp$：减号把 $-p$ 变成 $+kp$。写成 $-kn - kp$ 就只改变了第一个符号。",
       ],
       (rng) => {
         const n = nz(rng, 12);
@@ -1907,14 +2046,44 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const p = rng.int(1, 9);
         const q = rng.int(1, 9);
         const c = m * (n + q) + k * (n - p);
-        return integer(
+        const tried = (w: number, en: string, zh: string): readonly [number, string, string] => [
+          w,
+          `With $n = ${w}$ the left side is $${c - k * (w - p)}$ but the right side is $${m * (w + q)}$; ${en}`,
+          `当 $n = ${w}$ 时，左边为 $${c - k * (w - p)}$，右边却为 $${m * (w + q)}$；${zh}`,
+        ];
+        return wholeWhy(
           [`Solve for $n$: $${c} - ${k}(n - ${p}) = ${m}(n + ${q})$`, `解出 $n$：$${c} - ${k}(n - ${p}) = ${m}(n + ${q})$`],
           n,
-          [-n, n + p, Math.trunc((c - k * p - m * q) / (m + k))],
           [
-            `Expanding gives $${c} - ${k}n + ${k * p} = ${m}n + ${m * q}$, so $${m + k}n = ${(m + k) * n}$.`,
-            `展开得 $${c} - ${k}n + ${k * p} = ${m}n + ${m * q}$，所以 $${m + k}n = ${(m + k) * n}$。`,
+            tried(-n, "a sign was lost while moving terms.", "移项时丢了一个符号。"),
+            tried(n + p, `this is $${p}$ too large.`, `这大了 $${p}$。`),
+            [
+              Math.trunc((c - k * p - m * q) / (m + k)),
+              `This writes $-${k}(n - ${p})$ as $-${k}n - ${k * p}$; the minus sign makes the second term $+${k * p}$.`,
+              `这里把 $-${k}(n - ${p})$ 写成了 $-${k}n - ${k * p}$；减号使第二项变成 $+${k * p}$。`,
+            ],
           ],
+          [
+            [
+              ["Distribute", "分配"],
+              ["Multiply both terms of each binomial, minding the minus sign:", "乘以每个二项式的两项，注意减号："],
+              [`${c} - ${k}n + ${k * p} = ${m}n + ${m * q}`],
+            ],
+            [
+              ["Collect the terms", "合并同类项"],
+              [
+                `Move $-${k}n$ to the right and $${m * q}$ to the left, changing their signs:`,
+                `把 $-${k}n$ 移到右边，把 $${m * q}$ 移到左边，并改变符号：`,
+              ],
+              [`${c + k * p - m * q} = ${m + k}n`],
+            ],
+            [["Divide", "相除"], [`Divide both sides by $${m + k}$:`, `两边同除以 $${m + k}$：`], [`n = ${n}`]],
+          ],
+          [`With $n = ${n}$ both sides equal $${m * (n + q)}$.`, `当 $n = ${n}$ 时，两边都等于 $${m * (n + q)}$。`],
+          (w) => {
+            const [, en, zh] = tried(w, "it does not balance the equation.", "它不能使方程成立。");
+            return [en, zh];
+          },
         );
       },
     ),
@@ -2141,24 +2310,64 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "the-other-angle-after-solving",
       ["The other angle after solving", "求解后的另一个角"],
       [
-        "Once one equal pair has been solved for $x$, every other angle at the crossing follows. An angle next to it along the transversal is its supplement, so subtract from 180 degrees.",
-        "由一对相等的角解出 $x$ 后，交点处其他的角都能得出。沿截线与它相邻的角是它的补角，所以用 180 度减去它。",
+        "Once one equal pair has been solved for $x$, every other angle at the crossing follows. An angle next to it along the transversal is its supplement, so subtract from 180 degrees.\n\n> **Watch out.** Solving for $x$ is not the end: substitute it to get the angle, then subtract from $180^\\circ$. Supplementary angles add to $180^\\circ$, not $90^\\circ$.",
+        "由一对相等的角解出 $x$ 后，交点处其他的角都能得出。沿截线与它相邻的角是它的补角，所以用 180 度减去它。\n\n> **注意。** 解出 $x$ 还没有结束：要代入求出角，再用 $180^\\circ$ 减去它。互补的角和为 $180^\\circ$，不是 $90^\\circ$。",
       ],
       (rng) => {
         const x = rng.int(8, 20);
         const a = rng.int(2, 5);
         const c = a + rng.int(1, 3);
         const angle = rng.int(Math.max(c * x + 1, 40), 170);
-        return integer(
+        const [b1, b2] = [angle - a * x, angle - c * x];
+        return wholeWhy(
           [
-            `Two parallel lines are cut by a transversal. Two corresponding angles measure $(${a}x${signed(angle - a * x)})^\\circ$ and $(${c}x${signed(angle - c * x)})^\\circ$. What is the measure of an angle supplementary to them, in degrees?`,
-            `两条平行线被一条截线所截。两个同位角的度数是 $(${a}x${signed(angle - a * x)})^\\circ$ 和 $(${c}x${signed(angle - c * x)})^\\circ$。与它们互补的角是多少度？`,
+            `Two parallel lines are cut by a transversal. Two corresponding angles measure $(${a}x${signed(b1)})^\\circ$ and $(${c}x${signed(b2)})^\\circ$. What is the measure of an angle supplementary to them, in degrees?`,
+            `两条平行线被一条截线所截。两个同位角的度数是 $(${a}x${signed(b1)})^\\circ$ 和 $(${c}x${signed(b2)})^\\circ$。与它们互补的角是多少度？`,
           ],
           180 - angle,
-          [angle, x, 90 - angle > 0 ? 90 - angle : 180 - angle + 10],
           [
-            `$x = ${x}$ makes each angle ${angle} degrees, and $180 - ${angle} = ${180 - angle}$.`,
-            `$x = ${x}$ 使每个角都是 ${angle} 度，$180 - ${angle} = ${180 - angle}$。`,
+            [
+              angle,
+              "This is the corresponding angle itself; its supplement is $180^\\circ$ minus it.",
+              "这是同位角本身；它的补角是 $180^\\circ$ 减去它。",
+            ],
+            [x, "This is the value of $x$, not an angle; substitute it first.", "这是 $x$ 的值，不是角；要先代入。"],
+            90 - angle > 0
+              ? [
+                  90 - angle,
+                  "This is the complement, $90^\\circ$ minus the angle; supplementary angles add to $180^\\circ$.",
+                  "这是余角，即 $90^\\circ$ 减去这个角；互补的角和为 $180^\\circ$。",
+                ]
+              : [
+                  180 - angle + 10,
+                  `This does not add to $${angle}^\\circ$ to make $180^\\circ$.`,
+                  `它与 $${angle}^\\circ$ 的和不是 $180^\\circ$。`,
+                ],
+          ],
+          [
+            [
+              ["Solve for x", "解出未知数"],
+              ["Corresponding angles are equal:", "同位角相等："],
+              [`${a}x${signed(b1)} = ${c}x${signed(b2)}`, `${b1 - b2} = ${c - a === 1 ? "" : c - a}x`, `x = ${x}`],
+            ],
+            [
+              ["Find the angle", "求角"],
+              ["Substitute into either expression:", "代入任一个式子："],
+              [`${a} \\times ${x}${signed(b1)} = ${angle}`],
+            ],
+            [
+              ["Take the supplement", "求补角"],
+              ["Subtract from $180^\\circ$:", "用 $180^\\circ$ 减去它："],
+              [`180 - ${angle} = ${180 - angle}`],
+            ],
+          ],
+          [
+            `The other expression gives $${c} \\times ${x}${signed(b2)} = ${angle}$ as well, and $${angle} + ${180 - angle} = 180$.`,
+            `另一个式子也得 $${c} \\times ${x}${signed(b2)} = ${angle}$，且 $${angle} + ${180 - angle} = 180$。`,
+          ],
+          (w) => [
+            `$${w}^\\circ$ does not add to $${angle}^\\circ$ to make $180^\\circ$.`,
+            `$${w}^\\circ$ 与 $${angle}^\\circ$ 的和不是 $180^\\circ$。`,
           ],
         );
       },
@@ -2169,8 +2378,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "a-perimeter-from-a-congruence",
       ["A perimeter from a congruence", "由全等求周长"],
       [
-        "Matching sides of congruent triangles are equal, so solve for the unknown from one such pair. The other sides can then be transferred across, and the two perimeters are the same.",
-        "全等三角形的对应边相等，所以由一对对应边解出未知数。其他边可以转移过去，两个三角形的周长相同。",
+        "Matching sides of congruent triangles are equal, so solve for the unknown from one such pair. The other sides can then be transferred across, and the two perimeters are the same.\n\n> **Watch out.** $x$ is not a side: substitute it to find $DE$. A perimeter needs all three sides, so carry $EF = BC$ across before adding.",
+        "全等三角形的对应边相等，所以由一对对应边解出未知数。其他边可以转移过去，两个三角形的周长相同。\n\n> **注意。** $x$ 不是边长：要代入求出 $DE$。周长需要三条边，所以相加前要先由 $EF = BC$ 得出 $EF$。",
       ],
       (rng) => {
         const x = rng.int(2, 20);
@@ -2179,14 +2388,40 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const side = a * x + b;
         const other = rng.int(5, 30);
         const third = Math.abs(side - other) + rng.int(1, side + other - Math.abs(side - other) - 1);
-        return integer(
+        const total = side + other + third;
+        return wholeWhy(
           [
             `$\\triangle ABC \\cong \\triangle DEF$, with $AB = ${a}x + ${b}$ and $DE = ${a + 1}x${signed(b - x)}$, $BC = ${other}$ and $DF = ${third}$. What is the perimeter of $\\triangle DEF$?`,
             `$\\triangle ABC \\cong \\triangle DEF$，$AB = ${a}x + ${b}$，$DE = ${a + 1}x${signed(b - x)}$，$BC = ${other}$，$DF = ${third}$。$\\triangle DEF$ 的周长是多少？`,
           ],
-          side + other + third,
-          [side + other, x + other + third, side + third],
-          [`$x = ${x}$ gives $DE = ${side}$, and $EF = BC = ${other}$.`, `$x = ${x}$ 得 $DE = ${side}$，且 $EF = BC = ${other}$。`],
+          total,
+          [
+            [side + other, "This leaves out $DF$; the perimeter has three sides.", "这里漏了 $DF$；周长有三条边。"],
+            [
+              x + other + third,
+              `This uses $x = ${x}$ as the side $DE$; substitute it to find $DE$.`,
+              `这里把 $x = ${x}$ 当成了边 $DE$；要代入求出 $DE$。`,
+            ],
+            [side + third, "This leaves out $EF$, which equals $BC$.", "这里漏了 $EF$，它等于 $BC$。"],
+          ],
+          [
+            [
+              ["Solve for x", "解出未知数"],
+              ["Matching sides are equal, so $AB = DE$:", "对应边相等，所以 $AB = DE$："],
+              [`${a}x + ${b} = ${a + 1}x${signed(b - x)}`, `x = ${x}`],
+            ],
+            [["Find the side", "求边长"], ["Substitute into $AB$:", "代入 $AB$："], [`DE = AB = ${a} \\times ${x} + ${b} = ${side}`]],
+            [
+              ["Add the sides", "三边相加"],
+              ["$EF$ matches $BC$, so:", "$EF$ 与 $BC$ 对应，所以："],
+              [`EF = BC = ${other}`, `${side} + ${other} + ${third} = ${total}`],
+            ],
+          ],
+          [
+            `The other expression gives $DE = ${a + 1} \\times ${x}${signed(b - x)} = ${side}$ as well.`,
+            `另一个式子也得 $DE = ${a + 1} \\times ${x}${signed(b - x)} = ${side}$。`,
+          ],
+          (w) => [`$${w}$ is not $DE + EF + DF$.`, `$${w}$ 不等于 $DE + EF + DF$。`],
         );
       },
     ),
@@ -2196,23 +2431,47 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "a-leg-from-the-hypotenuse-segments",
       ["A leg from the hypotenuse segments", "由斜边分段求直角边"],
       [
-        "The altitude to the hypotenuse makes triangles similar to the whole. So each leg squared equals the whole hypotenuse times the adjacent segment, which is called the geometric mean relation.",
-        "斜边上的高把三角形分成与原三角形相似的两部分。所以每条直角边的平方等于整条斜边乘相邻的一段，这叫几何平均关系。",
+        "The altitude to the hypotenuse makes triangles similar to the whole. So each leg squared equals the whole hypotenuse times the adjacent segment, which is called the geometric mean relation.\n\n> **Watch out.** Use the whole hypotenuse and the segment next to the leg, not the other segment, and take the square root of the product at the end.",
+        "斜边上的高把三角形分成与原三角形相似的两部分。所以每条直角边的平方等于整条斜边乘相邻的一段，这叫几何平均关系。\n\n> **注意。** 要用整条斜边和与这条直角边相邻的一段，而不是另一段，最后还要对乘积开平方。",
       ],
       (rng) => {
         const p = rng.int(1, 4);
         const u = rng.int(1, 4);
         const v = u + rng.int(1, 4);
-        return integer(
+        const [bd, bc, ab] = [p * u * u, p * v * v, p * u * v];
+        return wholeWhy(
           [
-            `In right triangle $ABC$, the right angle is at $A$ and $\\overline{AD}$ is the altitude to $\\overline{BC}$. If $BD = ${p * u * u}$ and $BC = ${p * v * v}$, what is $AB$?`,
-            `在直角三角形 $ABC$ 中，直角在 $A$，$\\overline{AD}$ 是 $\\overline{BC}$ 上的高。若 $BD = ${p * u * u}$，$BC = ${p * v * v}$，$AB$ 是多少？`,
+            `In right triangle $ABC$, the right angle is at $A$ and $\\overline{AD}$ is the altitude to $\\overline{BC}$. If $BD = ${bd}$ and $BC = ${bc}$, what is $AB$?`,
+            `在直角三角形 $ABC$ 中，直角在 $A$，$\\overline{AD}$ 是 $\\overline{BC}$ 上的高。若 $BD = ${bd}$，$BC = ${bc}$，$AB$ 是多少？`,
           ],
-          p * u * v,
-          [p * v * v - p * u * u, p * u * u + p * v, p * u * u * p * v * v],
+          ab,
           [
-            `$AB^{2} = ${p * u * u} \\cdot ${p * v * v}$, so $AB = ${p * u * v}$.`,
-            `$AB^{2} = ${p * u * u} \\cdot ${p * v * v}$，所以 $AB = ${p * u * v}$。`,
+            [bc - bd, "This is $DC$, the other segment of the hypotenuse, not the leg $AB$.", "这是斜边的另一段 $DC$，不是直角边 $AB$。"],
+            [
+              bd + p * v,
+              "This adds to $BD$; the leg comes from $AB^{2} = BD \\times BC$.",
+              "这里在 $BD$ 上做了加法；直角边由 $AB^{2} = BD \\times BC$ 求得。",
+            ],
+            [bd * bc, "This is $AB^{2}$; take its square root.", "这是 $AB^{2}$；还要开平方。"],
+          ],
+          [
+            [
+              ["Use the similar triangles", "利用相似三角形"],
+              [
+                "Triangles $DBA$ and $ABC$ are similar, so $\\frac{BD}{AB} = \\frac{AB}{BC}$:",
+                "三角形 $DBA$ 与 $ABC$ 相似，所以 $\\frac{BD}{AB} = \\frac{AB}{BC}$：",
+              ],
+              [`AB^{2} = BD \\times BC = ${bd} \\times ${bc} = ${bd * bc}`],
+            ],
+            [["Take the square root", "开平方"], ["A length is positive:", "长度为正："], [`AB = \\sqrt{${bd * bc}} = ${ab}`]],
+          ],
+          [
+            `$\\frac{${bd}}{${ab}}$ and $\\frac{${ab}}{${bc}}$ both equal $${Q.of(bd, ab).toLatex()}$.`,
+            `$\\frac{${bd}}{${ab}}$ 与 $\\frac{${ab}}{${bc}}$ 都等于 $${Q.of(bd, ab).toLatex()}$。`,
+          ],
+          (w) => [
+            `$${w}^{2} = ${w * w}$, not $${bd} \\times ${bc} = ${bd * bc}$.`,
+            `$${w}^{2} = ${w * w}$，不等于 $${bd} \\times ${bc} = ${bd * bc}$。`,
           ],
         );
       },
@@ -2393,24 +2652,59 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "the-range-under-a-negative-multiplier",
       ["The range under a negative multiplier", "负乘数下的极差"],
       [
-        "Adding a constant slides all values together, so it leaves the range alone. Multiplying stretches the gaps by the size of the multiplier, and a range is never negative even when the multiplier is.",
-        "加常数使所有的值一起平移，所以极差不变。乘一个数则按乘数的绝对值拉伸间隔，即使乘数为负，极差也不会是负数。",
+        "Adding a constant slides all values together, so it leaves the range alone. Multiplying stretches the gaps by the size of the multiplier, and a range is never negative even when the multiplier is.\n\n> **Watch out.** Do not transform the range as if it were a data value. Adding a constant leaves it unchanged, and a negative multiplier stretches it by its size, without making it negative.",
+        "加常数使所有的值一起平移，所以极差不变。乘一个数则按乘数的绝对值拉伸间隔，即使乘数为负，极差也不会是负数。\n\n> **注意。** 不要把极差当作一个数据值来变换。加常数不改变极差；负乘数按它的绝对值拉伸极差，不会使极差变成负数。",
       ],
       (rng) => {
         const r = rng.int(3, 40);
         const k = nz(rng, 9);
         const c = nz(rng, 30);
-        return integer(
+        const size = Math.abs(k);
+        return wholeWhy(
           [
             `A data set has a range of ${r}. Each value is multiplied by ${k} and then increased by ${c}. What is the range of the new data set?`,
             `数据组的极差是 ${r}。每个值乘 ${k}，再加上 ${c}。新数据组的极差是多少？`,
           ],
-          r * Math.abs(k),
-          [k * r + c, Math.abs(k) * r + Math.abs(c), r + Math.abs(c)],
+          r * size,
           [
-            `Only the size of the multiplier matters, so $${r} \\times ${Math.abs(k)} = ${r * Math.abs(k)}$.`,
-            `只有乘数的绝对值起作用，所以 $${r} \\times ${Math.abs(k)} = ${r * Math.abs(k)}$。`,
+            [
+              k * r + c,
+              `This transforms the range like a data value; adding $${c}$ moves every value together and leaves the range alone.`,
+              `这是把极差当作数据值来变换；加 $${c}$ 使所有值一起平移，极差不变。`,
+            ],
+            [
+              size * r + Math.abs(c),
+              `This adds $${Math.abs(c)}$ to the range; adding a constant does not change the gaps between values.`,
+              `这里把 $${Math.abs(c)}$ 加到了极差上；加常数不改变数据之间的间隔。`,
+            ],
+            [
+              r + Math.abs(c),
+              `This ignores the multiplier and adds $${Math.abs(c)}$; multiplying stretches the gaps by $${size}$.`,
+              `这里忽略了乘数，又加上了 $${Math.abs(c)}$；乘法把间隔拉伸为 $${size}$ 倍。`,
+            ],
           ],
+          [
+            [
+              ["Multiply", "相乘"],
+              [
+                `Multiplying by $${k}$ stretches every gap by $${size}$${k < 0 ? " and flips the order, which does not change the size" : ""}:`,
+                `乘以 $${k}$ 把每个间隔拉伸为 $${size}$ 倍${k < 0 ? "，并把顺序颠倒，这不改变间隔的大小" : ""}：`,
+              ],
+              [`${r} \\times ${size} = ${r * size}`],
+            ],
+            [
+              ["Add", "相加"],
+              [
+                `Adding $${c}$ moves every value by the same amount, so the range stays $${r * size}$.`,
+                `加 $${c}$ 使每个值移动相同的量，所以极差仍是 $${r * size}$。`,
+              ],
+            ],
+          ],
+          [
+            `Values $0$ and $${r}$ become $${c}$ and $${k * r + c}$, which are $${r * size}$ apart.`,
+            `数值 $0$ 和 $${r}$ 变为 $${c}$ 和 $${k * r + c}$，相差 $${r * size}$。`,
+          ],
+          (w) => [`$${w}$ is not $${size}$ times the old range.`, `$${w}$ 不是原极差的 $${size}$ 倍。`],
         );
       },
     ),
@@ -2695,8 +2989,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "reflecting-a-circle",
       ["Reflecting a circle", "反射圆"],
       [
-        "A reflection moves the center but keeps the radius. Over the $x$-axis the $y$-coordinate of the center changes sign, and over the $y$-axis the $x$-coordinate changes sign.",
-        "反射移动圆心而保持半径不变。关于 $x$ 轴反射时，圆心的 $y$ 坐标变号；关于 $y$ 轴反射时，$x$ 坐标变号。",
+        "A reflection moves the center but keeps the radius. Over the $x$-axis the $y$-coordinate of the center changes sign, and over the $y$-axis the $x$-coordinate changes sign.\n\n> **Watch out.** Read the center with the opposite signs of the numbers in the brackets. Reflecting over the $x$-axis changes the $y$-coordinate, not the $x$-coordinate, and only one coordinate changes.",
+        "反射移动圆心而保持半径不变。关于 $x$ 轴反射时，圆心的 $y$ 坐标变号；关于 $y$ 轴反射时，$x$ 坐标变号。\n\n> **注意。** 圆心坐标与括号内数的符号相反。关于 $x$ 轴反射改变的是 $y$ 坐标，不是 $x$ 坐标，而且只有一个坐标变号。",
       ],
       (rng) => {
         const a = nz(rng, 9);
@@ -2704,20 +2998,58 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const r = rng.int(2, 30);
         const overX = rng.bool();
         const f = (v: number, n: string) => (v < 0 ? `(${n} + ${-v})` : `(${n} - ${v})`);
-        return chooseFilled(
-          rng,
-          overX
-            ? [
-                `The circle ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} is reflected over the $x$-axis. What is the center of the new circle?`,
-                `圆 ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} 关于 $x$ 轴反射。新圆的圆心是什么？`,
-              ]
-            : [
-                `The circle ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} is reflected over the $y$-axis. What is the center of the new circle?`,
-                `圆 ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} 关于 $y$ 轴反射。新圆的圆心是什么？`,
+        const mirror = overX ? `(${-a}, ${b})` : `(${a}, ${-b})`;
+        return reasoned(
+          chooseFilled(
+            rng,
+            overX
+              ? [
+                  `The circle ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} is reflected over the $x$-axis. What is the center of the new circle?`,
+                  `圆 ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} 关于 $x$ 轴反射。新圆的圆心是什么？`,
+                ]
+              : [
+                  `The circle ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} is reflected over the $y$-axis. What is the center of the new circle?`,
+                  `圆 ${`$${f(a, "x")}^2 + ${f(b, "y")}^2 = ${r}$`} 关于 $y$ 轴反射。新圆的圆心是什么？`,
+                ],
+            overX ? `(${a}, ${-b})` : `(${-a}, ${b})`,
+            [mirror, `(${a}, ${b})`, `(${-a}, ${-b})`],
+            walked(
+              [
+                [
+                  ["Read the center", "读出圆心"],
+                  ["The center has the opposite signs of the numbers in the brackets:", "圆心坐标与括号内数的符号相反："],
+                  [`(${a}, ${b})`],
+                ],
+                [
+                  ["Reflect it", "反射圆心"],
+                  [
+                    overX ? "Over the $x$-axis, the $y$-coordinate changes sign:" : "Over the $y$-axis, the $x$-coordinate changes sign:",
+                    overX ? "关于 $x$ 轴反射，$y$ 坐标变号：" : "关于 $y$ 轴反射，$x$ 坐标变号：",
+                  ],
+                  [overX ? `(${a}, ${b}) \\to (${a}, ${-b})` : `(${a}, ${b}) \\to (${-a}, ${b})`],
+                ],
               ],
-          overX ? `(${a}, ${-b})` : `(${-a}, ${b})`,
-          [overX ? `(${-a}, ${b})` : `(${a}, ${-b})`, `(${a}, ${b})`, `(${-a}, ${-b})`],
-          [`The center starts at $(${a}, ${b})$, and one coordinate changes sign.`, `圆心原来是 $(${a}, ${b})$，有一个坐标变号。`],
+              [
+                `The two centers are the same distance from the ${overX ? "$x$" : "$y$"}-axis on opposite sides, and the radius stays $\\sqrt{${r}}$.`,
+                `两个圆心在${overX ? " $x$ " : " $y$ "}轴两侧，到它的距离相等，半径仍是 $\\sqrt{${r}}$。`,
+              ],
+            ),
+          ),
+          [
+            [
+              `$${mirror}$`,
+              overX
+                ? "This reflects over the $y$-axis; over the $x$-axis the $y$-coordinate changes sign."
+                : "This reflects over the $x$-axis; over the $y$-axis the $x$-coordinate changes sign.",
+              overX ? "这是关于 $y$ 轴反射；关于 $x$ 轴反射时 $y$ 坐标变号。" : "这是关于 $x$ 轴反射；关于 $y$ 轴反射时 $x$ 坐标变号。",
+            ],
+            [`$(${a}, ${b})$`, "This is the original center; a reflection moves it.", "这是原来的圆心；反射会移动圆心。"],
+            [
+              `$(${-a}, ${-b})$`,
+              "This changes both signs, which reflects through the origin; only one coordinate changes.",
+              "这里两个坐标都变了号，那是关于原点对称；只有一个坐标变号。",
+            ],
+          ],
         );
       },
     ),
@@ -2900,21 +3232,50 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "a-side-from-an-area-ratio",
       ["A side from an area ratio", "由面积比求边长"],
       [
-        "Areas of similar shapes are in the square of the ratio of their sides. So take the square root of the area ratio first, and then use it to scale a known side.",
-        "相似图形的面积比是边长比的平方。所以先把面积比开平方，再用它缩放已知的边。",
+        "Areas of similar shapes are in the square of the ratio of their sides. So take the square root of the area ratio first, and then use it to scale a known side.\n\n> **Watch out.** The area numbers are not side parts: take their square roots before scaling. Adding the difference of the area numbers to a side mixes an area with a length.",
+        "相似图形的面积比是边长比的平方。所以先把面积比开平方，再用它缩放已知的边。\n\n> **注意。** 面积比中的数不是边长的份数：缩放前要先开平方。把面积数之差加到边长上，是把面积和长度混在一起了。",
       ],
       (rng) => {
         const p = rng.int(1, 7);
         const q = p + rng.int(1, 5);
         const u = rng.int(1, 9);
-        return integer(
+        return wholeWhy(
           [
             `The areas of two similar pentagons are in the ratio $${p * p} : ${q * q}$. A side of the smaller is ${p * u}. What is the matching side of the larger?`,
             `两个相似五边形的面积比是 $${p * p} : ${q * q}$。较小图形的一边是 ${p * u}。较大图形的对应边是多少？`,
           ],
           q * u,
-          [q * q * u, p * u + q * q - p * p, p * q * u],
-          [`The side ratio is $${p} : ${q}$, so one part is ${u}.`, `边长比是 $${p} : ${q}$，所以一份是 ${u}。`],
+          [
+            [
+              q * q * u,
+              `This takes $${q * q}$ parts, using the area ratio as the side ratio; the side ratio is its square root.`,
+              `这里取了 $${q * q}$ 份，把面积比当作了边长比；边长比是它的平方根。`,
+            ],
+            [
+              p * u + q * q - p * p,
+              `This adds the difference of the area numbers, $${q * q - p * p}$, to the side; scale the side by the side ratio.`,
+              `这里把面积数之差 $${q * q - p * p}$ 加到了边长上；应按边长比缩放边长。`,
+            ],
+            [p * q * u, `This multiplies the side by $${q}$ without dividing by $${p}$.`, `这里把边长乘以 $${q}$，却没有除以 $${p}$。`],
+          ],
+          [
+            [
+              ["Find the side ratio", "求边长比"],
+              ["Take the square root of each part of the area ratio:", "把面积比的每一项开平方："],
+              [`\\sqrt{${p * p}} : \\sqrt{${q * q}} = ${p} : ${q}`],
+            ],
+            [
+              ["Find one part", "求一份"],
+              [`The smaller side $${p * u}$ is $${p}$ parts:`, `较小的边 $${p * u}$ 是 $${p}$ 份：`],
+              [`${p * u} \\div ${p} = ${u}`],
+            ],
+            [["Scale up", "放大"], [`The larger side is $${q}$ parts:`, `较大的边是 $${q}$ 份：`], [`${q} \\times ${u} = ${q * u}`]],
+          ],
+          [
+            `$\\left(\\frac{${q * u}}{${p * u}}\\right)^{2} = \\frac{${q * q}}{${p * p}}$, the area ratio.`,
+            `$\\left(\\frac{${q * u}}{${p * u}}\\right)^{2} = \\frac{${q * q}}{${p * p}}$，正是面积比。`,
+          ],
+          (w) => [`$${w} : ${p * u}$ is not $${q} : ${p}$.`, `$${w} : ${p * u}$ 不等于 $${q} : ${p}$。`],
         );
       },
     ),
@@ -2924,21 +3285,50 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "a-length-from-a-volume-ratio",
       ["A length from a volume ratio", "由体积比求长度"],
       [
-        "Volumes of similar solids are in the cube of the ratio of their lengths. So take the cube root of the volume ratio, and then use it to scale a known length.",
-        "相似立体的体积比是长度比的立方。所以把体积比开立方，再用它缩放已知的长度。",
+        "Volumes of similar solids are in the cube of the ratio of their lengths. So take the cube root of the volume ratio, and then use it to scale a known length.\n\n> **Watch out.** Volumes need the cube root, not the square root, and the volume numbers themselves are not length parts.",
+        "相似立体的体积比是长度比的立方。所以把体积比开立方，再用它缩放已知的长度。\n\n> **注意。** 体积比要开立方，不是开平方；体积比中的数本身也不是长度的份数。",
       ],
       (rng) => {
         const p = rng.int(1, 5);
         const q = p + rng.int(1, 4);
         const u = rng.int(1, 9);
-        return integer(
+        return wholeWhy(
           [
             `The volumes of two similar solids are in the ratio $${p ** 3} : ${q ** 3}$. An edge of the smaller is ${p * u}. What is the matching edge of the larger?`,
             `两个相似立体的体积比是 $${p ** 3} : ${q ** 3}$。较小立体的一条棱是 ${p * u}。较大立体的对应棱是多少？`,
           ],
           q * u,
-          [q * q * u, q ** 3 * u, p * q * u],
-          [`The length ratio is $${p} : ${q}$, so one part is ${u}.`, `长度比是 $${p} : ${q}$，所以一份是 ${u}。`],
+          [
+            [
+              q * q * u,
+              `This takes $${q * q}$ parts, as if the ratio were of areas; the length ratio is the cube root of the volume ratio.`,
+              `这里取了 $${q * q}$ 份，好像这是面积比；长度比是体积比的立方根。`,
+            ],
+            [
+              q ** 3 * u,
+              `This takes $${q ** 3}$ parts, using the volume ratio as the length ratio; take the cube root first.`,
+              `这里取了 $${q ** 3}$ 份，把体积比当作了长度比；要先开立方。`,
+            ],
+            [p * q * u, `This multiplies the edge by $${q}$ without dividing by $${p}$.`, `这里把棱长乘以 $${q}$，却没有除以 $${p}$。`],
+          ],
+          [
+            [
+              ["Find the length ratio", "求长度比"],
+              ["Take the cube root of each part of the volume ratio:", "把体积比的每一项开立方："],
+              [`\\sqrt[3]{${p ** 3}} : \\sqrt[3]{${q ** 3}} = ${p} : ${q}`],
+            ],
+            [
+              ["Find one part", "求一份"],
+              [`The smaller edge $${p * u}$ is $${p}$ parts:`, `较小的棱 $${p * u}$ 是 $${p}$ 份：`],
+              [`${p * u} \\div ${p} = ${u}`],
+            ],
+            [["Scale up", "放大"], [`The larger edge is $${q}$ parts:`, `较大的棱是 $${q}$ 份：`], [`${q} \\times ${u} = ${q * u}`]],
+          ],
+          [
+            `$\\left(\\frac{${q * u}}{${p * u}}\\right)^{3} = \\frac{${q ** 3}}{${p ** 3}}$, the volume ratio.`,
+            `$\\left(\\frac{${q * u}}{${p * u}}\\right)^{3} = \\frac{${q ** 3}}{${p ** 3}}$，正是体积比。`,
+          ],
+          (w) => [`$${w} : ${p * u}$ is not $${q} : ${p}$.`, `$${w} : ${p * u}$ 不等于 $${q} : ${p}$。`],
         );
       },
     ),
@@ -3010,23 +3400,40 @@ export const deeperSchoolFundamentalsThirdPoints: Readonly<Record<string, readon
       "the-scale-from-two-lengths",
       ["The scale from two lengths", "由两个长度求比例尺"],
       [
-        "A scale tells how much real length one unit on the drawing stands for. So divide the real length by the drawn length to find it, keeping the units of each.",
-        "比例尺表示图上一个单位代表多少实际长度。所以用实际长度除以图上长度，同时保留各自的单位。",
+        "A scale tells how much real length one unit on the drawing stands for. So divide the real length by the drawn length to find it, keeping the units of each.\n\n> **Watch out.** The answer is the real length for one drawing unit, not the whole real length or the drawn length. Divide the real length by the number of drawing units.",
+        "比例尺表示图上一个单位代表多少实际长度。所以用实际长度除以图上长度，同时保留各自的单位。\n\n> **注意。** 所求的是图上一个单位代表的实际长度，不是整个实际长度，也不是图上长度。要用实际长度除以图上的单位数。",
       ],
       (rng) => {
         const d = rng.int(2, 15);
         const u = rng.int(2, 25);
-        return integer(
+        return wholeWhy(
           [
             `A wall ${d * u} m long is drawn ${d} cm long on a plan. How many meters does 1 cm stand for?`,
             `长 ${d * u} 米的墙在图上画成 ${d} 厘米。1 厘米代表多少米？`,
           ],
           u,
-          [d * u, d, u + d],
           [
-            `Each of the ${d} cm stands for the same length, so $${d * u} \\div ${d} = ${u}$.`,
-            `这 ${d} 厘米中每厘米代表相同的长度，所以 $${d * u} \\div ${d} = ${u}$。`,
+            [
+              d * u,
+              `This is the whole wall, which takes $${d}$ cm; one centimeter stands for a share of it.`,
+              `这是整面墙，它占 $${d}$ 厘米；1 厘米只代表其中一份。`,
+            ],
+            [d, "This is the drawn length in centimeters, not a real length.", "这是图上的厘米数，不是实际长度。"],
+            [u + d, "This adds the drawn length; divide the real length by it instead.", "这里加上了图上长度；应该用实际长度除以它。"],
           ],
+          [
+            [
+              ["Match the lengths", "对应长度"],
+              [`$${d}$ cm on the plan stands for $${d * u}$ m.`, `图上 $${d}$ 厘米代表 $${d * u}$ 米。`],
+            ],
+            [
+              ["Divide", "相除"],
+              ["Share the real length among the centimeters:", "把实际长度平均分给每厘米："],
+              [`${d * u} \\div ${d} = ${u}`],
+            ],
+          ],
+          [`$${d} \\times ${u} = ${d * u}$ m, the length of the wall.`, `$${d} \\times ${u} = ${d * u}$ 米，正是墙的长度。`],
+          (w) => [`$${d}$ cm would stand for $${d * w}$ m, not $${d * u}$ m.`, `$${d}$ 厘米会代表 $${d * w}$ 米，而不是 $${d * u}$ 米。`],
         );
       },
     ),
