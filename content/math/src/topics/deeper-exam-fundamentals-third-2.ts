@@ -4,7 +4,7 @@ import type { KnowledgePointDef } from "@ga/content";
 import { Q } from "@ga/subject-math";
 
 import { type Reason, reasoned } from "../wrong-reasons.ts";
-import { chooseFilled, fraction, integerWhy, pow, rationalWhy, signed, skill, term, walked, wholeWhy } from "./third-kit.ts";
+import { chooseFilled, integerWhy, pow, rationalWhy, signed, skill, term, walked, wholeWhy } from "./third-kit.ts";
 
 /** Rng is the random source a generator receives. */
 type Rng = Parameters<KnowledgePointDef["generate"]>[0];
@@ -3028,9 +3028,14 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       (rng) => {
         const b = rng.int(2, 7);
         const r = nz(rng, 9);
-        let s = nz(rng, 9);
-        if (Math.abs(r + s) < 2) s += 3;
-        if (s === 0) s = 2;
+        const other = () => {
+          let v = nz(rng, 9);
+          if (Math.abs(r + v) < 2) v += 3;
+          return v === 0 ? 2 : v;
+        };
+        let s = other();
+        // A double root would leave "the sum of the solutions" ambiguous, so the two roots differ.
+        while (s === r) s = other();
         const p = -(r + s);
         const q = r * s;
         const at = (x: number) => `${paren(x)}^{2}${signed(p)} \\times ${paren(x)} = ${x * x + p * x}`;
@@ -4676,8 +4681,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const front = (a >= b ? Q.of(a, b) : Q.of(10 * a, b)).toLatex();
         return wholeWhy(
           [
-            `The value of $\\frac{${a} \\times 10^{${m}}}{${b} \\times 10^{${n}}}$ is written in scientific notation as $d \\times 10^{e}$. What is $e$?`,
-            `$\\frac{${a} \\times 10^{${m}}}{${b} \\times 10^{${n}}}$ 写成科学记数法 $d \\times 10^{e}$。$e$ 是多少？`,
+            `The value of $\\frac{${a} \\times 10^{${m}}}{${b} \\times ${pow(10, n)}}$ is written in scientific notation as $d \\times 10^{e}$. What is $e$?`,
+            `$\\frac{${a} \\times 10^{${m}}}{${b} \\times ${pow(10, n)}}$ 写成科学记数法 $d \\times 10^{e}$。$e$ 是多少？`,
           ],
           answer,
           [
@@ -5093,24 +5098,57 @@ export const deeperSchoolFundamentalsThirdPoints: Readonly<Record<string, readon
       "a-fraction-within-a-category",
       ["A fraction within a category", "某一类中的比例"],
       [
-        "A two-way table supports questions about one group alone. The whole is then the total of that group, not the total of the survey, so divide by the group's total.",
-        "双向表可以回答关于某一组的问题。这时整体是这一组的合计，而不是调查的总数，所以要除以这一组的合计。",
+        'A two-way table supports questions about one group alone. The whole is then the total of that group, not the total of the survey, so divide by the group\'s total.\n\nSuppose $12$ students play a sport and an instrument, $18$ play a sport but no instrument, $10$ play an instrument but no sport, and $20$ play neither. The students who play a sport number $12 + 18 = 30$, so the fraction of them who also play an instrument is $\\frac{12}{30} = \\frac{2}{5}$.\n\n> **Watch out.** Read which group the question is about. "Of the students who play a sport" puts the $30$ sport players in the denominator, not all $60$ students and not the $22$ who play an instrument.',
+        "双向表可以回答关于某一组的问题。这时整体是这一组的合计，而不是调查的总数，所以要除以这一组的合计。\n\n假设 $12$ 名学生既运动又演奏乐器，$18$ 名运动但不演奏，$10$ 名演奏但不运动，$20$ 名两者都不做。运动的学生共 $12 + 18 = 30$ 名，所以其中也演奏乐器的占 $\\frac{12}{30} = \\frac{2}{5}$。\n\n> **注意。** 看清题目问的是哪一组。“运动的学生中”说明分母是 $30$ 名运动的学生，不是全部 $60$ 名学生，也不是演奏乐器的 $22$ 名学生。",
       ],
       (rng) => {
         const a = rng.int(5, 40);
         const b = rng.int(5, 40);
         const c = rng.int(5, 40);
         const d = rng.int(5, 40);
-        return fraction(
+        const answer = Q.of(a, a + b);
+        const reduced = answer.toLatex() === `\\frac{${a}}{${a + b}}` ? "" : ` = ${answer.toLatex()}`;
+        return rationalWhy(
           [
             `In a survey, ${a} students play a sport and an instrument, ${b} play a sport but no instrument, ${c} play an instrument but no sport, and ${d} play neither. What fraction of the students who play a sport also play an instrument?`,
             `调查中，${a} 名学生既运动又演奏乐器，${b} 名运动但不演奏，${c} 名演奏但不运动，${d} 名两者都不做。运动的学生中，也演奏乐器的占几分之几？`,
           ],
-          Q.of(a, a + b),
-          [Q.of(a, a + c), Q.of(a, a + b + c + d), Q.of(b, a + b)],
+          answer,
           [
-            `There are ${a + b} students who play a sport, and ${a} of them also play an instrument.`,
-            `运动的学生有 ${a + b} 名，其中 ${a} 名也演奏乐器。`,
+            [
+              Q.of(a, a + c),
+              `This divides by the $${a + c}$ students who play an instrument; the group in the question is the $${a + b}$ who play a sport.`,
+              `这里除以的是演奏乐器的 $${a + c}$ 名学生；题目中的这一组是运动的 $${a + b}$ 名学生。`,
+            ],
+            [
+              Q.of(a, a + b + c + d),
+              `This divides by all $${a + b + c + d}$ students; only the $${a + b}$ who play a sport form the whole.`,
+              `这里除以的是全部 $${a + b + c + d}$ 名学生；整体只是运动的 $${a + b}$ 名学生。`,
+            ],
+            [
+              Q.of(b, a + b),
+              `This is the fraction of sport players with no instrument; the question asks for those who also play one.`,
+              `这是运动的学生中不演奏乐器的比例；题目问的是也演奏乐器的。`,
+            ],
+          ],
+          [
+            [
+              ["The group", "这一组"],
+              ["The students who play a sport, with or without an instrument:", "运动的学生，演奏乐器的和不演奏的都算："],
+              [`${a} + ${b} = ${a + b}`],
+            ],
+            [
+              ["The part", "其中的部分"],
+              [
+                `$${a}$ of them also play an instrument, so divide by the group's total:`,
+                `其中 $${a}$ 名也演奏乐器，所以除以这一组的合计：`,
+              ],
+              [`\\frac{${a}}{${a + b}}${reduced}`],
+            ],
+          ],
+          [
+            `$\\frac{${a}}{${a + b}} + \\frac{${b}}{${a + b}} = 1$: the sport players with and without an instrument make up the whole group.`,
+            `$\\frac{${a}}{${a + b}} + \\frac{${b}}{${a + b}} = 1$：运动的学生中演奏和不演奏乐器的合起来正是整组。`,
           ],
         );
       },

@@ -1,9 +1,8 @@
 import type { Figure, Rng, TopicDef } from "@ga/content";
 import { t } from "@ga/content";
 
-import { numberProblem } from "../problems.ts";
 import type { MathWrong, Pair } from "./early-grades-more-kit.ts";
-import { chosenMath, introduced, lesson, valued, withIntro } from "./grade-6-kit.ts";
+import { chosenMath, introduced, lesson, taught, valued, withIntro } from "./grade-6-kit.ts";
 import { histogramSvg } from "./grade-7-statistics.ts";
 import { equalTape, lineFigure, tapeFigure } from "./upper-grades-kit.ts";
 
@@ -406,13 +405,10 @@ export const scaleDrawingsAndScaleFactor: TopicDef = {
       "一位建筑师画房屋平面图，纸上每厘米代表若干米的地面。施工者从图上读出实际长度，建筑师则把实际长度画成图上的线段。",
     ],
     [
-      "Check: if $1\\text{ cm}$ stands for $4\\text{ m}$, how long in real life is a $6\\text{ cm}$ wall, and how long is a $20\\text{ m}$ wall on the plan?",
-      "检验：如果 $1\\text{ cm}$ 代表 $4\\text{ m}$，图上 $6\\text{ cm}$ 的墙实际多长？$20\\text{ m}$ 的墙在图上多长？",
+      "If $1\\text{ cm}$ stands for $4\\text{ m}$, how long in real life is a $6\\text{ cm}$ wall, and how long is a $20\\text{ m}$ wall on the plan?",
+      "如果 $1\\text{ cm}$ 代表 $4\\text{ m}$，图上 $6\\text{ cm}$ 的墙实际多长？$20\\text{ m}$ 的墙在图上多长？",
     ],
-    [
-      "In this lesson we multiply by the scale to go from a drawing to real life, and divide to go back.",
-      "本课我们由图求实际长度时乘以比例，反过来时相除。",
-    ],
+    ["multiply by the scale to go from a drawing to real life, and divide to go back.", "由图求实际长度时乘以比例，反过来时相除。"],
   ),
 };
 
@@ -847,9 +843,16 @@ export const twoWayFrequencyTables: TopicDef = {
     {
       id: "completing-two-way-tables",
       title: t("Completing Two-Way Frequency Tables", "填补双向频数表"),
-      explanation: t(
-        "A **two-way frequency table** shows counts for two categorical variables. The row totals and column totals must each sum to the overall total in the bottom-right cell.",
-        "**双向频数表**显示两个分类变量的频数统计。行合计与列合计加总后必须等于右下角单元格的总计数。",
+      explanation: taught(
+        [
+          "A **two-way frequency table** shows counts for two categorical variables. Each row adds up to its row total, each column to its column total, and the row totals and column totals each sum to the overall total in the bottom-right cell.\n\nIf $30$ students play a sport and $12$ of them play an instrument, the cell for a sport but no instrument is $30 - 12 = 18$.",
+          "**双向频数表**显示两个分类变量的频数统计。每行之和等于行合计，每列之和等于列合计，行合计与列合计加总后都等于右下角单元格的总计数。\n\n若有 $30$ 名学生参加体育运动，其中 $12$ 名演奏乐器，则“运动但不演奏乐器”的格子为 $30 - 12 = 18$。",
+        ],
+        ["the two cells of the row add back to its total, $12 + 18 = 30$.", "这一行的两个格子加回去等于合计，$12 + 18 = 30$。"],
+        [
+          "Stay inside the row or column the question names. The number of students who play an instrument in total, and the overall total, do not belong to the sport row.",
+          "只在题目所说的那一行或那一列里计算。演奏乐器的总人数和调查总人数都不属于“运动”这一行。",
+        ],
       ),
       generate(rng) {
         const a1 = rng.int(10, 35);
@@ -862,30 +865,67 @@ export const twoWayFrequencyTables: TopicDef = {
         const col1Total = a1 + b1;
         const grandTotal = row1Total + row2Total;
 
-        const prompt = t(
-          `In a survey of $${grandTotal}$ students, $${row1Total}$ students play a sport and $${row2Total}$ do not. Of those who play a sport, $${a1}$ play an instrument. If $${col1Total}$ students in total play an instrument, how many students play a sport but do NOT play an instrument?`,
-          `在一项对 $${grandTotal}$ 名学生的调查中，$${row1Total}$ 名学生参加体育运动，$${row2Total}$ 名不参加。在参加体育运动的学生中，$${a1}$ 名学生演奏乐器。如果总共有 $${col1Total}$ 名学生演奏乐器，有多少名学生参加体育运动但不演奏乐器？`,
+        return valued(
+          [
+            `In a survey of $${grandTotal}$ students, $${row1Total}$ students play a sport and $${row2Total}$ do not. Of those who play a sport, $${a1}$ play an instrument. If $${col1Total}$ students in total play an instrument, how many students play a sport but do NOT play an instrument?`,
+            `在一项对 $${grandTotal}$ 名学生的调查中，$${row1Total}$ 名学生参加体育运动，$${row2Total}$ 名不参加。在参加体育运动的学生中，$${a1}$ 名学生演奏乐器。如果总共有 $${col1Total}$ 名学生演奏乐器，有多少名学生参加体育运动但不演奏乐器？`,
+          ],
+          a2,
+          [
+            [
+              ["Find the row", "找到这一行"],
+              [
+                `The students who play a sport form one row of the table, with total $${row1Total}$; the column total $${col1Total}$ is not needed.`,
+                `参加体育运动的学生是表中的一行，合计为 $${row1Total}$；列合计 $${col1Total}$ 用不到。`,
+              ],
+            ],
+            [
+              ["Subtract the known cell", "减去已知的格子"],
+              [`$${a1}$ of them play an instrument, so the rest do not:`, `其中 $${a1}$ 人演奏乐器，其余的人不演奏：`],
+              [`${row1Total} - ${a1} = ${a2}`],
+            ],
+          ],
+          [
+            `$${a1} + ${a2} = ${row1Total}$, the number of students who play a sport.`,
+            `$${a1} + ${a2} = ${row1Total}$，正是参加体育运动的人数。`,
+          ],
+          [
+            [
+              a1,
+              `This is the number who play a sport and an instrument; the question asks for those who play a sport but no instrument.`,
+              `这是既运动又演奏乐器的人数；题目问的是运动但不演奏乐器的人数。`,
+            ],
+            [
+              b2,
+              `This is the number who play neither a sport nor an instrument; the question is about the students who play a sport.`,
+              `这是既不运动也不演奏乐器的人数；题目问的是参加体育运动的学生。`,
+            ],
+            [
+              grandTotal - a1,
+              `This subtracts from all $${grandTotal}$ students; only the $${row1Total}$ who play a sport belong to the row.`,
+              `这是从全部 $${grandTotal}$ 名学生中减的；这一行只有参加体育运动的 $${row1Total}$ 人。`,
+            ],
+          ],
+          { form: "integer" },
         );
-        const solution = t(
-          `Among students who play a sport, the total is $${row1Total}$. Since $${a1}$ play an instrument, subtract to find those who do not: $${row1Total} - ${a1} = ${a2}$.`,
-          `在参加体育运动的学生中，总数为 $${row1Total}$ 人。因为其中 $${a1}$ 人演奏乐器，相减即可得出不演奏乐器的人数：$${row1Total} - ${a1} = ${a2}$。`,
-        );
-
-        return numberProblem({
-          prompt,
-          answer: a2,
-          form: "integer",
-          wrong: [a1, b2, grandTotal - a1],
-          solution,
-        });
       },
     },
     {
       id: "a-cell-from-the-totals",
       title: t("Finding a Cell from Row and Column Totals", "由行列合计求单元格"),
-      explanation: t(
-        'In a two-way table every row adds up to its row total and every column adds up to its column total. A blank cell can therefore be found from any line through it whose other entries are known, and sometimes a second blank must be filled first.\n\nIf the "yes" column total is $40$ and the first row has $15$ in that column, the second row\'s "yes" cell is $40 - 15 = 25$; with a row total of $60$, the cell next to it is $60 - 25 = 35$.',
-        "在双向表中，每行之和等于行合计，每列之和等于列合计。因此只要经过空格的某一行或某一列的其余数都已知，就能求出这个空格；有时要先填出另一个空格。\n\n若“是”这一列的合计为 $40$，第一行在这一列是 $15$，则第二行“是”的格子为 $40 - 15 = 25$；若第二行合计为 $60$，它旁边的格子为 $60 - 25 = 35$。",
+      explanation: taught(
+        [
+          'In a two-way table every row adds up to its row total and every column adds up to its column total. A blank cell can therefore be found from any line through it whose other entries are known, and sometimes a second blank must be filled first.\n\nIf the "yes" column total is $40$ and the first row has $15$ in that column, the second row\'s "yes" cell is $40 - 15 = 25$; with a row total of $60$, the cell next to it is $60 - 25 = 35$.',
+          "在双向表中，每行之和等于行合计，每列之和等于列合计。因此只要经过空格的某一行或某一列的其余数都已知，就能求出这个空格；有时要先填出另一个空格。\n\n若“是”这一列的合计为 $40$，第一行在这一列是 $15$，则第二行“是”的格子为 $40 - 15 = 25$；若第二行合计为 $60$，它旁边的格子为 $60 - 25 = 35$。",
+        ],
+        [
+          'add each line back to its total: the "yes" column gives $15 + 25 = 40$ and the second row gives $25 + 35 = 60$.',
+          "把每条线加回去验证：“是”这一列 $15 + 25 = 40$，第二行 $25 + 35 = 60$。",
+        ],
+        [
+          "Subtract a cell from the total of its own row or column. Taking a cell of one column from the total of the other column gives a number that belongs nowhere in the table.",
+          "要从格子所在的那一行或那一列的合计中减去它。用一列的格子去减另一列的合计，得到的数在表中没有位置。",
+        ],
       ),
       generate(rng) {
         const a1 = rng.int(8, 40);
@@ -922,22 +962,73 @@ export const twoWayFrequencyTables: TopicDef = {
           [null, null, r2],
           [c1, c2, all],
         ] as const;
-        return numberProblem({
-          prompt: t(
+        const offs: (readonly [number, string, string])[] = [
+          [
+            b1,
+            `This is the "${colsEn[0]}" cell of the "${rowsEn[1]}" row; the question asks for the "${colsEn[1]}" cell.`,
+            `这是“${rowsZh[1]}”一行中“${colsZh[0]}”的格子；题目问的是“${colsZh[1]}”的格子。`,
+          ],
+          [
+            a2,
+            `This is the "${colsEn[1]}" cell of the "${rowsEn[0]}" row; subtract it from the column total $${c2}$.`,
+            `这是“${rowsZh[0]}”一行中“${colsZh[1]}”的格子；要用列合计 $${c2}$ 减去它。`,
+          ],
+          [
+            c2 - a1,
+            `This takes the "${colsEn[0]}" cell $${a1}$ from the "${colsEn[1]}" column total; subtract that column's own cell, $${a2}$.`,
+            `这是用“${colsZh[1]}”一列的合计减去了“${colsZh[0]}”的格子 $${a1}$；应减去这一列自己的格子 $${a2}$。`,
+          ],
+          [
+            r2 - a1,
+            `This takes a cell of the "${rowsEn[0]}" row from the "${rowsEn[1]}" row total; that row's own "${colsEn[0]}" cell is $${c1} - ${a1} = ${b1}$.`,
+            `这是用“${rowsZh[1]}”一行的合计减去了“${rowsZh[0]}”一行的格子；这一行自己“${colsZh[0]}”的格子是 $${c1} - ${a1} = ${b1}$。`,
+          ],
+        ];
+        return valued(
+          [
             `Find the value in the "${rowsEn[1]}" row and the "${colsEn[1]}" column. $$${twoWayLatex(rowsEn, colsEn, cells, "Total")}$$`,
             `求“${rowsZh[1]}”一行中“${colsZh[1]}”一列的数。$$${twoWayLatex(rowsZh, colsZh, cells, "合计")}$$`,
-          ),
-          answer: b2,
-          form: "integer",
-          wrong: [b1, a2, c2 - a1, r2 - a1].filter((w) => w !== b2 && w > 0),
-          solution: t(
-            `First the "${colsEn[1]}" cell of the first row: $${r1} - ${a1} = ${a2}$. Then the "${colsEn[1]}" column gives $${c2} - ${a2} = ${b2}$.`,
-            `先求第一行“${colsZh[1]}”的格子：$${r1} - ${a1} = ${a2}$。再由“${colsZh[1]}”一列得 $${c2} - ${a2} = ${b2}$。`,
-          ),
-        });
+          ],
+          b2,
+          [
+            [
+              ["Fill the first row", "先填第一行"],
+              [
+                `The "${colsEn[1]}" column has two blanks, so first find its cell in the "${rowsEn[0]}" row from that row's total:`,
+                `“${colsZh[1]}”一列有两个空格，所以先由“${rowsZh[0]}”一行的合计求出它在这一行的格子：`,
+              ],
+              [`${r1} - ${a1} = ${a2}`],
+            ],
+            [
+              ["Use the column", "利用这一列"],
+              [`Now the "${colsEn[1]}" column has one blank left:`, `现在“${colsZh[1]}”一列只剩一个空格：`],
+              [`${c2} - ${a2} = ${b2}`],
+            ],
+          ],
+          [
+            `The "${rowsEn[1]}" row's other cell is $${c1} - ${a1} = ${b1}$, and $${b1} + ${b2} = ${r2}$, its row total.`,
+            `“${rowsZh[1]}”一行的另一个格子是 $${c1} - ${a1} = ${b1}$，而 $${b1} + ${b2} = ${r2}$，正是这一行的合计。`,
+          ],
+          offs.filter(([w]) => w > 0),
+          { form: "integer" },
+        );
       },
     },
   ],
+  intro: introduced(
+    [
+      "A school club asks every student two questions: do you play a sport, and do you play an instrument? Each answer pair lands in one cell of a table, with the totals of each row and column written along the edges.",
+      "学校社团问每个学生两个问题：你参加体育运动吗？你演奏乐器吗？每一对回答落在表格的一个格子里，每行每列的合计写在表的边上。",
+    ],
+    [
+      "if $30$ students play a sport and $12$ of them play an instrument, how many play a sport but no instrument, and what fraction of the sport players play an instrument?",
+      "如果有 $30$ 名学生参加体育运动，其中 $12$ 名演奏乐器，有多少人运动但不演奏乐器？运动的学生中演奏乐器的占几分之几？",
+    ],
+    [
+      "read a two-way table, fill its blanks from the row and column totals, and find a fraction within one group.",
+      "读双向表，由行合计和列合计填出空格，并求某一组之中的比例。",
+    ],
+  ),
 };
 
 /** contestEdges are the class edges of the contest scores in the histogram knowledge points. */
