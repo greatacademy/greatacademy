@@ -268,11 +268,11 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
       wrong: three(wrong),
       solution: t(
         clue
-          ? `The sentence is ${whole(w)}\n\n${clue.why.en} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the gap as that meaning: ${whole(w, `[${w.meaning.en}]`)} It still says the same.`
-          : `The sentence is ${whole(w)} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the gap as that meaning: ${whole(w, `[${w.meaning.en}]`)} It still says the same.`,
+          ? `The sentence is ${whole(w)}\n\n${clue.why.en} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${whole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`
+          : `The sentence is ${whole(w)} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${whole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`,
         clue
-          ? `完整的句子是：${whole(w)}\n\n${clue.why["zh-CN"]}，“**${w.word}**”（${pinyin(w)}）的意思正是${zhQuote(w.meaning["zh-CN"])}。\n\n**检验。** 把横线换成词义来读：${whole(w, `（${zhQuote(w.meaning["zh-CN"]).slice(1, -1)}）`)}意思仍然通顺。`
-          : `完整的句子是：${whole(w)}“**${w.word}**”（${pinyin(w)}）的意思是：${w.meaning["zh-CN"]}。\n\n**检验。** 把横线换成词义来读：${whole(w, `（${zhQuote(w.meaning["zh-CN"]).slice(1, -1)}）`)}意思仍然通顺。`,
+          ? `完整的句子是：${whole(w)}\n\n${clue.why["zh-CN"]}，“**${w.word}**”（${pinyin(w)}）的意思正是${zhQuote(w.meaning["zh-CN"])}。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${whole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`
+          : `完整的句子是：${whole(w)}“**${w.word}**”（${pinyin(w)}）的意思是：${w.meaning["zh-CN"]}。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${whole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`,
       ),
       reasons: [notThe(wrong[0]), notThe(wrong[1]), notThe(wrong[2])],
     };

@@ -1,0 +1,47 @@
+import { t } from "@ga/content";
+import { describe, expect, it } from "vitest";
+
+import { type Glossary, noteOf, reasonOf } from "./grammar-reasons.ts";
+
+/** glossary is a few taught words: 只好, an adverb whose English gloss starts “to …”, and 白, an adverb read as a noun. */
+const glossary: Glossary = {
+  meanings: new Map([
+    ["只好", t("to have no choice but to", "不得不")],
+    ["白", t("for nothing", "没有效果地")],
+    ["吃", t("to eat", "吃")],
+    ["医院", t("hospital", "医院")],
+    ["看病", t("to see a doctor", "看病")],
+    ["学校", t("school", "学校")],
+  ]),
+  characters: new Map(),
+  order: t("The pattern is 不V白不V.", "格式是“不V白不V”。"),
+};
+
+/** GUESSED are the phrasings of a role guessed from a gloss or a place, which no reason may use. */
+const GUESSED = [/acts on/, /is the verb/, /is the subject/, /goes after the verb/, /是动词/, /的宾语/, /是主语/, /跟在动词后面/];
+
+const said = (r: { en: string; "zh-CN": string }) => `${r.en}\n${r["zh-CN"]}`;
+
+describe("reasonOf", () => {
+  it("never takes a word for an object or a verb because of its gloss", () => {
+    const reason = said(reasonOf("不吃白不吃。", "不吃不吃白。", glossary));
+    for (const g of GUESSED) expect(reason).not.toMatch(g);
+    const go = said(reasonOf("他只好去医院看病。", "他去只好医院看病。", glossary));
+    for (const g of GUESSED) expect(go).not.toMatch(g);
+  });
+
+  it("names the negation before 是 rather than calling 不是 one word", () => {
+    const reason = said(
+      reasonOf("她不是这里的人。", "她是不这里的人。", { ...glossary, meanings: new Map([["不是", t("is not", "不是")]]) }),
+    );
+    expect(reason).not.toMatch(/one word|一个词/);
+    expect(reason).toMatch(/不 is a word of negation/);
+  });
+});
+
+describe("noteOf", () => {
+  it("reads 呢 at the end of a statement as no question", () => {
+    expect(noteOf("呢", glossary, "他在写字呢。")?.en).toMatch(/not a question/);
+    expect(noteOf("呢", glossary, "你呢？")?.en).toMatch(/question/);
+  });
+});

@@ -95,8 +95,8 @@ const gapWhy = (right: string, shown: string): Text => {
   const idiom = idiomOf(right);
   const c = gapClue(right);
   return t(
-    `**${right}** fits: ${put(shown, right)}\n\n${c.en} ${right} (${idiom.pinyin}) means ${idiom.meaning.en}.\n\n**Check.** Read the gap as that meaning: ${put(shown, `[${idiom.meaning.en}]`)} It still says the same.`,
-    `填“**${right}**”：${put(shown, right)}\n\n${c["zh-CN"]}，“${right}”（${idiom.pinyin}）的意思正是${idiom.meaning["zh-CN"]}。\n\n**检验。** 把横线换成成语的意思来读：${zhQuote(put(shown, `（${idiom.meaning["zh-CN"]}）`))}，意思仍然说得通。`,
+    `**${right}** fits: ${put(shown, right)}\n\n${c.en} ${right} (${idiom.pinyin}) means ${idiom.meaning.en}.\n\n**Check.** Read the sentence whole with ${right} in the gap: ${put(shown, `**${right}**`)} It reads as one sentence, and the clue asks for just that meaning.`,
+    `填“**${right}**”：${put(shown, right)}\n\n${c["zh-CN"]}，“${right}”（${idiom.pinyin}）的意思正是${idiom.meaning["zh-CN"]}。\n\n**检验。** 把“${right}”放进横线，完整读一遍：${zhQuote(put(shown, `**${right}**`))}句子通顺，线索要的正是这个意思。`,
   );
 };
 

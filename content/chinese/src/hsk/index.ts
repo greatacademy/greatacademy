@@ -135,8 +135,8 @@ function gapItems(levels: readonly LevelData[], wrong: number): readonly Ask[] {
             right: same(w.word),
             wrong: others.map(same),
             solution: t(
-              `The sentence is ${gapWhole(w)}\n\n${clue ? `${clue.why.en} ` : ""}**${w.word}** (${pinyin(w)}) means "${w.meaning.en}", which is what the words around the gap call for.\n\n**Check.** Read the gap as that meaning: ${gapWhole(w, `[${w.meaning.en}]`)} It still says the same.`,
-              `完整的句子是：${gapWhole(w)}\n\n${clue ? `${clue.why["zh-CN"]}，` : ""}“**${w.word}**”（${pinyin(w)}）的意思是${zhQuote(w.meaning["zh-CN"])}，正是横线前后的词要求的意思。\n\n**检验。** 把横线换成词义来读：${gapWhole(w, `（${zhQuote(w.meaning["zh-CN"]).slice(1, -1)}）`)}意思仍然通顺。`,
+              `The sentence is ${gapWhole(w)}\n\n${clue ? `${clue.why.en} ` : ""}**${w.word}** (${pinyin(w)}) means "${w.meaning.en}", which is what the words around the gap call for.\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${gapWhole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`,
+              `完整的句子是：${gapWhole(w)}\n\n${clue ? `${clue.why["zh-CN"]}，` : ""}“**${w.word}**”（${pinyin(w)}）的意思是${zhQuote(w.meaning["zh-CN"])}，正是横线前后的词要求的意思。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${gapWhole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`,
             ),
             reasons: others.map(reason),
           };

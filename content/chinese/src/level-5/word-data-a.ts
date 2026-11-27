@@ -798,7 +798,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 光荣 | guāng róng | glorious | 让人尊敬的 | 他觉得当一名消防员很＿＿。 | 荣幸
 荣幸 | róng xìng | honored | 感到光荣和幸运 | 能参加这次活动，我感到非常＿＿。 | 光荣
-繁体字 | fán tǐ zì | traditional characters | 笔画多的汉字 | 很多老书是用＿＿印的。
+繁体字 | fán tǐ zì | traditional characters | 没有经过简化的汉字写法 | 很多老书是用＿＿印的。
 号召 | hào zhào | to call on | 请大家一起做 | 学校＿＿学生们节约用水。
 志愿者 | zhì yuàn zhě | volunteer | 自愿帮助别人、不要钱的人 | 运动会上有很多＿＿帮忙。
 誓言 | shì yán | oath | 发誓时说的话 | 他没有忘记自己的＿＿。

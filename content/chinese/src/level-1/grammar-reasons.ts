@@ -254,13 +254,8 @@ function placeRule(piece: readonly string[], start: number, whole: readonly stri
   }
   if ((kind === "adv" || kind === "neg") && piece.length === 1 && !isMark(after))
     return t(
-      `${x} is ${CLASS_NAMES[kind].en}: it goes before the verb or adjective it goes with, here before ${after}.`,
-      `“${x}”是${CLASS_NAMES[kind]["zh-CN"]}，要放在它修饰的动词或形容词前面，这里在${q(after ?? "")}前面。`,
-    );
-  if (kind === "modal" && !isMark(after))
-    return t(
-      `${x} is a helping verb: it goes before the main verb, here before ${after}.`,
-      `“${x}”是能愿动词，要放在主要动词前面，这里在${q(after ?? "")}前面。`,
+      `${x} is ${CLASS_NAMES[kind].en}: it goes before the part of the sentence it goes with, here before ${after}.`,
+      `“${x}”是${CLASS_NAMES[kind]["zh-CN"]}，要放在它所修饰的部分前面，这里在${q(after ?? "")}前面。`,
     );
   if (kind === "number" && piece.length === 1 && nextKind === "measure")
     return t(`${x} is a number: it comes before the measure word, ${x}${next}.`, `“${x}”是数词，放在量词前面：${x}${next}。`);
@@ -276,22 +271,12 @@ function placeRule(piece: readonly string[], start: number, whole: readonly stri
       const head = joined(before);
       const part = joined(whole.slice(from, to));
       return t(
-        `${x} goes right after ${head}, what this part is about, and before the rest: ${part}.`,
-        `“${x}”紧跟在这一部分所说的对象${q(head)}后面，放在其余词语前面：${part}。`,
+        `${x} goes right after ${head} and before the rest of its part: ${part}.`,
+        `“${x}”紧跟在${q(head)}后面，放在这一部分其余词语的前面：${part}。`,
       );
     }
   }
-  if (kind === "prep" && hasNext)
-    return t(
-      `A phrase with ${x} goes before the verb: here ${text} comes before ${next}.`,
-      `带${q(x)}的短语放在动词前面：这里${q(text)}在${q(next ?? "")}前面。`,
-    );
   if (inDate(piece, start, whole)) return undefined;
-  if (kind === "time" && hasNext)
-    return t(
-      `${x} is a time word: it goes before the verb, at the start or after the subject. Here ${text} comes before ${next}.`,
-      `“${x}”是时间词，放在动词前面，可以在句首，也可以在主语后面。这里${q(text)}在${q(next ?? "")}前面。`,
-    );
   if (piece.length === 1 && hasNext && nextKind === "end")
     return t(`${next} ends the sentence, so ${x} comes before it: ${x}${next}.`, `“${next}”用在句末，所以“${x}”在它前面：${x}${next}。`);
   if (kind === "end" && !hasNext && piece.length === 1)
@@ -313,26 +298,18 @@ function placeRule(piece: readonly string[], start: number, whole: readonly stri
     return t(`${x} joins ${prev} to ${next}: ${prev}${x}${next}.`, `“${x}”连接${q(prev ?? "")}和${q(next ?? "")}：${prev}${x}${next}。`);
   if (kind === "measure" && hasPrev && hasNext && piece.length === 1)
     return t(
-      `${x} is a measure word: it goes between the number and the noun, ${prev}${x}${next}.`,
-      `“${x}”是量词，放在数词和名词之间：${prev}${x}${next}。`,
+      `${x} is a measure word: here it stands between ${prev} and ${next}, ${prev}${x}${next}.`,
+      `“${x}”是量词，这里放在${q(prev ?? "")}和${q(next ?? "")}之间：${prev}${x}${next}。`,
     );
-  if (kind === "dir" && verb(prev) && piece.length === 1)
-    return t(`${x} goes after the verb it goes with: ${prev}${x}.`, `“${x}”跟在动词后面：${prev}${x}。`);
   if (kind === "conj" && JOINERS.has(x) && hasPrev && hasNext && piece.length === 1)
-    return t(`${x} joins two words and stands between them: ${prev}${x}${next}.`, `“${x}”连接两个词语，放在它们中间：${prev}${x}${next}。`);
+    return t(
+      `${x} stands between the two things it joins, here after ${prev} and before ${next}: ${prev}${x}${next}.`,
+      `“${x}”放在它连接的两项中间，这里在${q(prev ?? "")}后面、${q(next ?? "")}前面：${prev}${x}${next}。`,
+    );
   if (kind === "conj" && !hasPrev)
     return t(`${x} opens its part of the sentence: ${text} comes first there.`, `“${x}”放在它那一部分的开头：${q(text)}在前面。`);
   if (prev !== undefined && classOf(prev) === "prep" && plain(x))
-    return t(`${text} goes right after the preposition ${prev}: ${prev}${text}.`, `${q(text)}紧跟在介词${q(prev)}后面：${prev}${text}。`);
-  if (verb(x) && (plain(next) || nextKind === "number" || nextKind === "question" || nextKind === "pointer") && piece.length === 1)
-    return t(`${x} is the verb: it comes before its object, ${next}.`, `“${x}”是动词，放在它的宾语${q(next ?? "")}前面。`);
-  if (plain(x) && verb(prev))
-    return t(
-      `${text} is what ${prev} acts on: it comes after the verb, ${prev}${text}.`,
-      `${q(text)}是${q(prev ?? "")}的宾语，放在动词后面：${prev}${text}。`,
-    );
-  if (!hasPrev && hasNext && !verb(x) && (plain(x) || kind === "pointer"))
-    return t(`${text} is the subject: it comes first, before ${next}.`, `${q(text)}是主语，放在前面，在${q(next ?? "")}前面。`);
+    return t(`${text} goes right after ${prev}: ${prev}${text}.`, `${q(text)}紧跟在${q(prev)}后面：${prev}${text}。`);
   return undefined;
 }
 
@@ -371,9 +348,9 @@ const LESSER: ReadonlySet<string> = new Set(["verb", "pointer", "other", "number
 /** JOINERS are the joining words that stand between two words. */
 const JOINERS: ReadonlySet<string> = new Set(["和", "与", "以及", "或者", "还是"]);
 
-/** isVerb says whether a taught word is a verb, by its meaning: “to …”. */
-const isVerb = (word: string, glossary: Glossary): boolean =>
-  usage.get(word)?.kind === "verb" || (glossary.meanings.get(word)?.en.startsWith("to ") ?? false);
+/** isVerb says whether a word is stated to be a verb by the list of grammar words. A reason never guesses a role: an
+ * English gloss that starts “to …” may belong to an adverb, as 只好 “to have no choice but to”. */
+const isVerb = (word: string, _glossary: Glossary): boolean => usage.get(word)?.kind === "verb";
 
 /** weight ranks a piece for naming in a reason: one whose first word has a telling kind first, then the shorter. */
 function weight(piece: readonly string[]): number {
@@ -419,11 +396,24 @@ function movedOf(d: Difference): Moved | undefined {
 function reorder(d: Difference, glossary: Glossary): Text {
   const wrong = joined(d.wrong);
   const broken = d.right.find((x) => [...x].length > 1 && !wrong.includes(x));
+  const [head1 = "", ...tail1] = broken ? [...broken] : [];
+  const lead = classOf(head1);
+  const rest = tail1.join("");
+  if (broken && (lead === "neg" || lead === "adv") && isWord(rest, glossary) && !GLUE.has(classOf(rest) ?? "")) {
+    const name = CLASS_NAMES[lead];
+    return t(
+      `${head1} is ${name.en}: it goes before the part of the sentence it goes with, here right before ${rest}: ${broken}.`,
+      `“${head1}”是${name["zh-CN"]}，要放在它所修饰的部分前面，这里紧挨在${q(rest)}前面：${broken}。`,
+    );
+  }
   if (broken) {
     const i = d.whole.indexOf(broken, d.at);
     const next = d.whole[i + 1];
     const where = isMark(next) ? t("", "") : t(`, and here it stands before ${next}`, `，这里放在${q(next ?? "")}前面`);
-    return t(`${broken} is one word: its characters stay together${where.en}.`, `“${broken}”是一个词，字不能拆开${where["zh-CN"]}。`);
+    return t(
+      `${broken} is not split here: its characters stand together${where.en}.`,
+      `这里的“${broken}”不能拆开，字要连在一起${where["zh-CN"]}。`,
+    );
   }
   const moved = movedOf(d);
   const head = moved?.pieces[0];
@@ -481,10 +471,15 @@ function what(word: string, glossary: Glossary): Text | undefined {
   return m && t(`${word} means “${m.en}”`, `${q(word)}的意思是“${m["zh-CN"]}”`);
 }
 
-/** partsOf says what the words of a wrong piece are, by their kinds; undefined when a word has no kind. */
+/** SHIFTING are the kinds a word has only in some sentences: 来 is a verb of its own or a direction after another verb,
+ * 不是 joins two parts or simply says “is not”. A wrong piece is never named by one of them out of its sentence. */
+const SHIFTING: ReadonlySet<string> = new Set(["dir", "conj", "prep", "loc", "modal"]);
+
+/** partsOf says what the words of a wrong piece are, by their kinds; undefined when a word has no kind, or one it has only
+ * in some sentences. */
 function partsOf(words: readonly string[]): Text | undefined {
   const kinds = words.map((w) => classOf(w));
-  if (kinds.some((k) => k === undefined)) return undefined;
+  if (kinds.some((k) => k === undefined || SHIFTING.has(k))) return undefined;
   const parts = words.map((w, i) => {
     const name = CLASS_NAMES[kinds[i]!];
     return t(`${w} is ${name.en}`, `${q(w)}是${name["zh-CN"]}`);
@@ -558,6 +553,14 @@ function broken(r: string, w: string, glossary: Glossary): Text | undefined {
 /** IN_CONTEXT are notes on a word that hold only in sentences of a certain shape, tried in order before its usage note:
  * 也 after 哪怕 or 即使 says the result still holds, not “also”. */
 const IN_CONTEXT: readonly { readonly word: string; readonly cue: RegExp; readonly note: Text }[] = [
+  {
+    word: "呢",
+    cue: /呢[。！]/,
+    note: t(
+      "ends a statement here, not a question: it says that something is going on, or points a fact out",
+      "在这里用在陈述句末尾，不是问句：表示动作正在进行，或者指明事实",
+    ),
+  },
   {
     word: "也",
     cue: /宁可/,

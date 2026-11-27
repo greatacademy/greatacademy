@@ -207,8 +207,8 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
             return t(
               `**${right}** fits: ${put(shown, right)}
 
-${c.en} ${right} means ${meaningOfEn(right)}.\n\n**Check.** Read the gap as that meaning: ${put(shown, `[${meaningOfEn(right)}]`)} It still says the same.`,
-              `填“**${right}**”：${put(shown, right)}${c["zh-CN"]}，“${right}”的意思正是${meaningOf(right)}。\n\n**检验。** 把横线换成成语的意思来读：${zhQuote(put(shown, `（${meaningOf(right)}）`))}，意思仍然说得通。`,
+${c.en} ${right} means ${meaningOfEn(right)}.\n\n**Check.** Read the sentence whole with ${right} in the gap: ${put(shown, `**${right}**`)} It reads as one sentence, and the clue asks for just that meaning.`,
+              `填“**${right}**”：${put(shown, right)}${c["zh-CN"]}，“${right}”的意思正是${meaningOf(right)}。\n\n**检验。** 把“${right}”放进横线，完整读一遍：${zhQuote(put(shown, `**${right}**`))}句子通顺，线索要的正是这个意思。`,
             );
           },
           (wrong, _right, shown) => {
