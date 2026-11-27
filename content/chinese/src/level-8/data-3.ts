@@ -136,9 +136,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 尼罗河 | ní luó hé | the Nile | 流经埃及的著名长河 | ＿＿是非洲最长的河流，从南往北流进地中海。
 法老 | fǎ lǎo | pharaoh | 古埃及的国王 | 胡夫金字塔是一位＿＿的陵墓。
 木乃伊 | mù nǎi yī | mummy | 用特殊方法保存下来、没有腐烂的尸体 | 博物馆里展出了一具三千多年前的＿＿，外面还包着布。
-楔形文字 | xiē xíng wén zì | cuneiform | 两河流域的古人刻在泥板上、笔画像木楔的文字 | 古代两河流域的人用尖尖的笔在湿泥上写＿＿。
+楔形文字 | xiē xíng wén zì | cuneiform | 两河流域古人刻在泥板上、笔画像尖木片的书写符号 | 古代两河流域的人用尖尖的笔在湿泥上写＿＿。
 象形文字 | xiàng xíng wén zì | pictographic script | 照着事物的样子画出来的文字 | 古埃及的＿＿很像一幅幅小画，有鸟，有眼睛，也有人。
-狮身人面像 | shī shēn rén miàn xiàng | the Sphinx | 埃及金字塔旁边狮子身子、人的头的巨大石像 | 胡夫金字塔附近有一座巨大的＿＿，已经守在那里四千多年了。
+狮身人面像 | shī shēn rén miàn xiàng | the Sphinx | 埃及金字塔旁、猛兽躯体配着男子头部的巨大石雕 | 胡夫金字塔附近有一座巨大的＿＿，已经守在那里四千多年了。
 泥板 | ní bǎn | clay tablet | 用泥做成、可以在上面刻字的板子 | 考古学家在两河流域挖出了大量刻着文字的＿＿。
 古巴比伦 | gǔ bā bǐ lún | ancient Babylon | 两河流域的古代王国 | 传说中的空中花园在＿＿，被列为古代世界七大奇迹之一。
 莎草纸 | shā cǎo zhǐ | papyrus | 古埃及人用一种水草的茎做成的书写材料 | 古埃及人用尼罗河边的一种草做成＿＿，在上面写字。
@@ -163,11 +163,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["The Ruins of Yin", "殷墟和商代"],
     data: `
 殷墟 | yīn xū | the Ruins of Yin | 商朝后期都城的遗址，在河南安阳 | 大批刻着文字的甲骨，是在河南安阳的＿＿出土的。
-殷商 | yīn shāng | the Shang dynasty | 商朝，因为后期都城在殷而得名 | ＿＿时期，人们已经会铸造精美的青铜器。
+殷商 | yīn shāng | the Shang dynasty | 夏之后、周之前的那个王朝的别称 | ＿＿时期，人们已经会铸造精美的青铜器。
 废墟 | fèi xū | ruins | 房屋等被毁坏以后留下的地方 | 一场大火过后，这座老宅子变成了一片＿＿。
 甲骨 | jiǎ gǔ | oracle bones | 古人刻字用的龟甲和兽骨 | 商朝的人在＿＿上刻字，记录占卜的结果。
-兽骨 | shòu gǔ | animal bone | 野兽的骨头 | 考古学家在洞里发现了很多烧过的＿＿，说明古人在这里吃过肉。
-卜辞 | bǔ cí | divination records | 刻在甲骨上的占卜记录 | 甲骨上的＿＿记下了商王问天气、问收成的事。
+兽骨 | shòu gǔ | animal bone | 野生动物死后留下的骸骼 | 考古学家在洞里发现了很多烧过的＿＿，说明古人在这里吃过肉。
+卜辞 | bǔ cí | divination records | 刻在龟甲上的占问吉凶的记录 | 甲骨上的＿＿记下了商王问天气、问收成的事。
 礼器 | lǐ qì | ritual vessel | 古代祭祀等礼仪中用的器物 | 这件青铜鼎是商朝贵族祭祀时用的＿＿。
 野兽 | yě shòu | wild beast | 生活在山林里、不是人养的动物 | 古时候，人们晚上点起火堆，用来赶走＿＿。
 遗存 | yí cún | remains | 古代留下来的东西 | 这里发现了大量新石器时代的文化＿＿。
@@ -184,7 +184,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 陵墓 | líng mù | mausoleum | 帝王或重要人物的坟墓 | 北京的明十三陵是明朝十三位皇帝的＿＿。
 墓室 | mù shì | burial chamber | 墓里放死者和陪葬品的屋子 | 考古队员走进＿＿，看到墙上画满了壁画。
 火葬 | huǒ zàng | cremation | 用火把死者烧成骨灰 | 现在很多城市提倡＿＿，节约土地。
-秦始皇陵 | qín shǐ huáng líng | the Mausoleum of the First Qin Emperor | 中国第一个皇帝的陵墓，在陕西西安附近 | 兵马俑是在＿＿附近发现的。
+秦始皇陵 | qín shǐ huáng líng | the Mausoleum of the First Qin Emperor | 统一六国那位君王在西安附近的墓 | 兵马俑是在＿＿附近发现的。
 墓碑 | mù bēi | gravestone | 立在坟前、刻着死者名字的石头 | 这位作家的＿＿上，只刻着他的名字和一句话。
 盗墓 | dào mù | grave robbing | 偷挖古墓里的东西 | ＿＿是违法行为，会严重破坏文物。
 `,
@@ -226,7 +226,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 驮运 | tuó yùn | to carry by pack animal | 用马、骆驼等背着运东西 | 这里山高路险，汽车上不去，货物只能用马＿＿。 | 贩运
 驮马 | tuó mǎ | pack horse | 专门用来背东西的马 | 那匹＿＿背上放着两大袋茶叶。
 马鞍 | mǎ ān | saddle | 放在马背上供人骑坐的器具 | 骑马以前，要先把＿＿放好、系紧。
-茶马古道 | chá mǎ gǔ dào | the Ancient Tea Horse Road | 古代西南地区用茶叶换马的商路 | ＿＿穿过云南和四川的大山，一直通到西藏。
+茶马古道 | chá mǎ gǔ dào | the Ancient Tea Horse Road | 旧时西南地区用饮品换坐骑的山间商路 | ＿＿穿过云南和四川的大山，一直通到西藏。
 马帮 | mǎ bāng | horse caravan | 用马运货、结伴走山路的队伍 | 在高山深谷里，＿＿是古代运输货物的主要力量。 | 驮马
 皮毛 | pí máo | furs | 动物的皮和毛 | 北方的游牧民族常用＿＿换中原的布和茶。
 贩运 | fàn yùn | to transport goods for sale | 从一地买货运到另一地去卖 | 他的祖辈靠＿＿茶叶为生，常年在南方和北方之间来回。 | 驮运
@@ -238,7 +238,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Masts and Anchors", "桅杆和船锚"],
     data: `
 桅杆 | wéi gān | mast | 船上挂帆的长杆 | 船上的＿＿很高，上面挂着三面大帆。
-抛锚 | pāo máo | to drop anchor; to break down | 把锚扔进水里使船停住；车在半路坏了 | 汽车在半路上＿＿了，我们只好等人来修。
+抛锚 | pāo máo | to drop anchor; to break down | 船停下时把重铁钩扔进水里；车在半路坏了 | 汽车在半路上＿＿了，我们只好等人来修。
 起锚 | qǐ máo | to weigh anchor | 把锚拉上来，开船 | 天一亮，船长就下令＿＿出发。 | 抛锚
 铁锚 | tiě máo | iron anchor | 铁做的锚 | 水手们把沉重的＿＿抛进了海里。
 宝船 | bǎo chuán | treasure ship | 明朝出使海外的船队里最大的船 | 明朝出使海外的船队里，最大的船叫＿＿。
@@ -273,7 +273,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 即位 | jí wèi | to ascend the throne | 开始做皇帝或国王 | 他十六岁＿＿，做了五十多年的皇帝。 | 退位
 退位 | tuì wèi | to abdicate | 不再做皇帝或国王 | 一九一二年，清朝最后一位皇帝宣布＿＿。
 禅让 | shàn ràng | to cede the throne to the worthy | 把帝位让给有才德的人 | 传说上古的帝王不把位子传给儿子，而是＿＿给有才德的人。
-传位 | chuán wèi | to pass on the throne | 把帝位传给别人 | 老皇帝临终前，＿＿给了他的第三个儿子。
+传位 | chuán wèi | to pass on the throne | 把王座交给下一代 | 老皇帝临终前，＿＿给了他的第三个儿子。
 皇权 | huáng quán | imperial power | 皇帝的权力 | 秦始皇统一六国以后，＿＿变得空前强大。
 龙椅 | lóng yǐ | dragon throne | 皇帝坐的椅子 | 故宫太和殿的正中，摆着皇帝的＿＿。
 国号 | guó hào | name of a dynasty | 一个朝代的名称 | 唐朝的＿＿是“唐”，一共用了将近三百年。
@@ -283,7 +283,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Local Government of Old", "古代的地方官府"],
     data: `
 郡县制 | jùn xiàn zhì | the system of prefectures and counties | 秦朝在全国推行的地方管理制度 | 秦朝废除分封，在全国推行＿＿。
-郡守 | jùn shǒu | prefect | 一个郡的最高长官 | 秦朝时，一个郡的最高长官叫＿＿。 | 知府
+郡守 | jùn shǒu | prefect | 秦汉时一个地方行政区的最高长官 | 秦朝时，一个郡的最高长官叫＿＿。 | 知府
 衙门 | yá men | yamen | 旧时官员办公的地方 | 古时候，老百姓有冤屈，就到＿＿去告状。
 县令 | xiàn lìng | county magistrate | 古代一个县的长官 | 这位＿＿很清廉，把一个县管理得很好。
 知府 | zhī fǔ | prefect (Ming and Qing) | 明清时一个府的长官 | 明清时期，一个府的长官叫＿＿。 | 郡守
@@ -298,14 +298,14 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Peoples of the Steppe", "草原上的民族"],
     data: `
 匈奴 | xiōng nú | the Xiongnu | 古代北方的一个游牧民族 | 秦朝修长城，有一个目的是防备北方的＿＿。
-游牧民族 | yóu mù mín zú | nomadic people | 靠放牧生活、常常迁移的民族 | ＿＿跟着水草走，一年要换好几个地方住。
+游牧民族 | yóu mù mín zú | nomadic people | 靠放羊放马生活、常常迁移的人群 | ＿＿跟着水草走，一年要换好几个地方住。
 酋长 | qiú zhǎng | chief | 部落的首领 | 部落里的大事，由＿＿和老人们一起商量决定。
 蛮族 | mán zú | barbarian peoples | 古罗马人对周边民族的称呼 | 古罗马人把边境以外的部落称为＿＿。
 野蛮 | yě mán | savage, rude | 不文明，粗暴 | 抢别人的东西是一种＿＿的行为。
 部族 | bù zú | tribe, clan | 由几个氏族结合成的群体 | 草原上的许多＿＿，后来结成了一个强大的联盟。
 和亲 | hé qīn | marriage alliance | 古代为和好，两国或两族之间结亲 | 汉朝曾把公主嫁给匈奴的首领，这就是历史上的＿＿。
 可汗 | kè hán | khan | 古代一些北方民族对最高首领的称呼 | 成吉思汗被蒙古各部推举为大＿＿。
-蒙古包 | méng gǔ bāo | yurt | 蒙古族住的圆顶帐篷 | 草原上的＿＿可以拆开，方便搬到别的地方。
+蒙古包 | méng gǔ bāo | yurt | 草原上的圆顶帐篷 | 草原上的＿＿可以拆开，方便搬到别的地方。
 马背 | mǎ bèi | horseback | 马的背上 | 蒙古族被称为“＿＿上的民族”。
 `,
   },
@@ -317,11 +317,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 堡垒 | bǎo lěi | fortress | 军事上防守用的坚固建筑 | 海边的那座＿＿是古代用来防守海岸的。
 护城河 | hù chéng hé | moat | 绕着城墙挖的河 | 故宫的城墙外面有一条＿＿，水面很宽。
 关隘 | guān ài | mountain pass | 险要的关口 | 山海关是长城东边的重要＿＿。
-城楼 | chéng lóu | gate tower | 城门上面的楼 | 站在古城的＿＿上，可以看到整座城。 | 箭楼
+城楼 | chéng lóu | gate tower | 古都大门上方的高大建筑 | 站在古城的＿＿上，可以看到整座城。 | 箭楼
 城池 | chéng chí | city walls and moat; city | 城墙和护城河，也指城市 | 古代打仗，常常是为了争夺＿＿和土地。
 箭楼 | jiàn lóu | arrow tower | 城墙上开着小窗、可以向外射箭的楼 | 北京前门的＿＿上，有很多射箭用的小窗口。
-炮台 | pào tái | gun battery | 安放大炮的防守建筑 | 海边的旧＿＿现在成了一个历史博物馆。
-城门 | chéng mén | city gate | 城墙上供人出入的门 | 古代城市到了晚上就关上＿＿，不让人出入。
+炮台 | pào tái | gun battery | 安放重型火器的防守工事 | 海边的旧＿＿现在成了一个历史博物馆。
+城门 | chéng mén | city gate | 古代围墙上供人出入的大口子 | 古代城市到了晚上就关上＿＿，不让人出入。
 `,
   },
   {
@@ -329,7 +329,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 宝剑 | bǎo jiàn | fine sword | 好的剑 | 他把那把祖传的＿＿捐给了博物馆。 | 青铜剑
 青铜剑 | qīng tóng jiàn | bronze sword | 用青铜铸成的剑 | 这把两千多年前的＿＿出土时还闪闪发光，一点儿也没有生锈。
-刀剑 | dāo jiàn | swords and blades | 刀和剑 | 博物馆里陈列着各个朝代的＿＿。 | 兵器
+刀剑 | dāo jiàn | swords and blades | 古代有刃的冷兵器 | 博物馆里陈列着各个朝代的＿＿。 | 兵器
 剑术 | jiàn shù | swordsmanship | 用剑的技术 | 他从小学习＿＿，表演起来动作非常漂亮。
 干戈 | gān gē | weapons; war | 古代的两种兵器，比喻战争 | 为了一点小事，没必要大动＿＿。
 化干戈为玉帛 | huà gān gē wéi yù bó | to turn hostility into friendship | 把战争变成和平，把仇人变成朋友 | 两个国家通过谈判＿＿，从此友好相处。
@@ -346,7 +346,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 斯巴达 | sī bā dá | Sparta | 古希腊一个以军事闻名的城邦 | 古希腊的＿＿以军事强大闻名，孩子从小就要接受训练。
 奥林匹亚 | ào lín pǐ yà | Olympia | 古希腊举行运动会的地方 | 古代奥运会是在希腊的＿＿举行的。
 罗马帝国 | luó mǎ dì guó | the Roman Empire | 古罗马建立的大帝国 | 最强大的时候，＿＿的领土包括整个地中海沿岸。
-斗兽场 | dòu shòu chǎng | the Colosseum, amphitheatre | 古罗马人观看人和野兽搏斗的圆形大建筑 | 罗马的＿＿是一座巨大的圆形建筑，可以容纳几万人。
+斗兽场 | dòu shòu chǎng | the Colosseum, amphitheatre | 古罗马人观看角士与猛虎狮子搏杀的椭圆大建筑 | 罗马的＿＿是一座巨大的圆形建筑，可以容纳几万人。
 元老院 | yuán lǎo yuàn | the Senate | 古罗马的议事机构 | 古罗马的＿＿是一个重要的议事机构，很多国家大事都要在这里讨论。
 神殿 | shén diàn | temple | 供奉神的殿堂 | 雅典山顶上那座古老的＿＿是用白色大理石建的。
 柱廊 | zhù láng | colonnade | 用一排排柱子支撑的走廊 | 古希腊建筑常有长长的＿＿，一根根石柱排成一排。
@@ -362,8 +362,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 长安 | cháng ān | Chang'an | 汉唐时期的都城，在今天的西安 | 唐朝时，很多外国商人和留学生住在＿＿。
 互鉴 | hù jiàn | to learn from each other | 互相借鉴 | 不同的文明应该交流＿＿，取长补短。
 兼容并蓄 | jiān róng bìng xù | to embrace all | 把各种不同的东西都接受下来 | 唐朝的文化＿＿，吸收了很多外来的东西。
-古今中外 | gǔ jīn zhōng wài | of all times and places | 古代和现代，中国和外国 | 这本书收集了＿＿的名人故事。
-外来文化 | wài lái wén huà | foreign culture | 从别的国家或地区传来的文化 | 佛教是一种＿＿，后来和中国文化融合在了一起。
+古今中外 | gǔ jīn zhōng wài | of all times and places | 过去和现在，本国和别国 | 这本书收集了＿＿的名人故事。
+外来文化 | wài lái wén huà | foreign culture | 从别的国家传进的思想、习俗、艺术 | 佛教是一种＿＿，后来和中国文化融合在了一起。
 本土化 | běn tǔ huà | localization | 变得适合本地的情况 | 这家外国快餐店推出了包子和米饭，努力实现＿＿。
 胡服 | hú fú | Hu clothing | 古代北方和西方民族的服装 | 战国时，有一位国王让士兵穿上＿＿，方便骑马射箭。
 和而不同 | hé ér bù tóng | harmony without sameness | 和睦相处，但不必完全一样 | 不同的文化可以＿＿，互相尊重，共同发展。
@@ -455,7 +455,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 狡诈 | jiǎo zhà | crafty and deceitful | 狡猾，爱骗人 | 这个商人非常＿＿，很多顾客都上过他的当。 | 奸诈
 狡辩 | jiǎo biàn | to quibble | 明明错了还找理由为自己辩护 | 证据都摆在面前了，你就别再＿＿了。
 奸诈 | jiān zhà | treacherous | 虚伪狡猾 | 戏里的这个人物阴险＿＿，观众都很讨厌他。
-老奸巨猾 | lǎo jiān jù huá | wily old fox | 非常狡猾、经验很多的坏人 | 那个＿＿的骗子换了好几个名字，警察找了很久才抓住他。
+老奸巨猾 | lǎo jiān jù huá | wily old fox | 非常狡诈、经验很多的坏人 | 那个＿＿的骗子换了好几个名字，警察找了很久才抓住他。
 执迷不悟 | zhí mí bú wù | to persist in error | 坚持错误，不肯醒悟 | 大家都说那是骗局，他却＿＿，还要往里投钱。 | 一意孤行
 一意孤行 | yí yì gū xíng | to go one's own way | 不听别人劝告，坚持按自己的想法去做 | 队长不听大家的意见，＿＿，结果比赛输了。
 `,
@@ -480,11 +480,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 馈赠 | kuì zèng | to present as a gift | 赠送 | 这幅画是一位老朋友＿＿给他的。
 报答 | bào dá | to repay | 用行动感谢别人给的好处 | 他决心好好学习，＿＿父母的养育之恩。
-知恩图报 | zhī ēn tú bào | grateful and eager to repay | 知道别人的恩情，想办法回报 | 他是一个＿＿的人，当年邻居帮过他，他一直记着要还这份情。 | 饮水思源
+知恩图报 | zhī ēn tú bào | grateful and eager to repay | 记住别人的好处，想办法回馈 | 他是一个＿＿的人，当年邻居帮过他，他一直记着要还这份情。 | 饮水思源
 饮水思源 | yǐn shuǐ sī yuán | to remember one's roots | 不忘本，记得幸福的来源 | 他＿＿，每年都回母校看望老师。
-恩将仇报 | ēn jiāng chóu bào | to repay kindness with harm | 用仇恨回报恩情 | 我救了他，他却反过来害我，真是＿＿。 | 忘恩负义
+恩将仇报 | ēn jiāng chóu bào | to repay kindness with harm | 别人帮了你，你反而害对方 | 我救了他，他却反过来害我，真是＿＿。 | 忘恩负义
 忘恩负义 | wàng ēn fù yì | ungrateful | 忘记别人的恩情，做对不起人家的事 | 发达以后就不理当年帮过他的人，这种人太＿＿了。
-以德报怨 | yǐ dé bào yuàn | to return good for evil | 用恩德回报仇怨 | 邻居以前和他吵过架，可邻居生病时他还是主动帮忙，真是＿＿。
+以德报怨 | yǐ dé bào yuàn | to return good for evil | 别人伤害了你，你反而善待对方 | 邻居以前和他吵过架，可邻居生病时他还是主动帮忙，真是＿＿。
 礼尚往来 | lǐ shàng wǎng lái | courtesy calls for courtesy | 礼节上讲究有来有往 | ＿＿，人家送了我们礼物，我们也应该回送一份。
 拯救 | zhěng jiù | to save | 援救，使脱离危险 | 医生们用了一整夜，终于＿＿了这个病人的生命。
 恩人 | ēn rén | benefactor | 对自己有大恩的人 | 当年资助他上大学的那位老人，是他一生的＿＿。
@@ -500,7 +500,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 海纳百川 | hǎi nà bǎi chuān | the sea admits a hundred rivers | 心胸宽广，能接受各种不同的东西 | 这座城市＿＿，欢迎来自世界各地的人。
 大度 | dà dù | generous in spirit | 能容忍别人 | 他很＿＿，被人误会了也不生气。
 气量 | qì liàng | tolerance | 能接受不同意见的度量 | 一个人的＿＿要大，不要为一点小事生气。
-不计前嫌 | bú jì qián xián | to let bygones be bygones | 不再计较以前的矛盾 | 两个人＿＿，又成了好朋友。
+不计前嫌 | bú jì qián xián | to let bygones be bygones | 过去的矛盾一笔勾销，再也别追究 | 两个人＿＿，又成了好朋友。
 心平气和 | xīn píng qì hé | calm and even-tempered | 心情平静，态度温和 | 有了矛盾，大家坐下来＿＿地谈一谈。
 想得开 | xiǎng de kāi | to take things philosophically | 不把不如意的事放在心上 | 丢了钱包他也不难过，他这个人很＿＿。 | 豁达
 `,
@@ -511,7 +511,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 贪婪 | tān lán | greedy | 贪心，总想得到更多 | 那个国王非常＿＿，想把所有的东西都变成金子。 | 贪得无厌
 贪得无厌 | tān dé wú yàn | insatiable | 贪心永远不能满足 | 他已经有了三套房子还想要更多，真是＿＿。
 吝啬 | lìn sè | stingy | 舍不得花钱或给人东西 | 这个人非常＿＿，连一块钱都舍不得给别人。 | 一毛不拔
-一毛不拔 | yì máo bù bá | miserly | 一根毛也不肯拔，形容非常小气 | 让他捐点儿钱，比登天还难，他向来＿＿。
+一毛不拔 | yì máo bù bá | miserly | 形容极其吝啬、抠门 | 让他捐点儿钱，比登天还难，他向来＿＿。
 不吝 | bú lìn | not to grudge | 愿意给，不舍不得 | 文章里写得不好的地方，请大家＿＿指教。
 见利忘义 | jiàn lì wàng yì | to forget what is right for gain | 看到好处就忘了道义 | 他为了一点钱就把朋友的秘密卖给了别人，真是＿＿。
 损人利己 | sǔn rén lì jǐ | to harm others for one's own gain | 让别人吃亏，自己得好处 | 往别人家门口倒垃圾，这是＿＿的做法。 | 自私自利
@@ -590,7 +590,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 迷途知返 | mí tú zhī fǎn | to return from the wrong path | 认识到错误并回到正路上来 | 只要你能＿＿，大家还是会原谅你的。 | 浪子回头 知错就改
 改过自新 | gǎi guò zì xīn | to turn over a new leaf | 改正错误，重新做人 | 出狱以后，他＿＿，开了一家小饭馆。 | 痛改前非
 浪子回头 | làng zǐ huí tóu | the prodigal returns | 走了错路的年轻人改正错误 | ＿＿金不换，他现在是一个勤劳的好青年。
-知错就改 | zhī cuò jiù gǎi | to correct a mistake once aware of it | 知道错了马上改正 | 犯错并不可怕，只要＿＿就是好孩子。
+知错就改 | zhī cuò jiù gǎi | to correct a mistake once aware of it | 发现自己做得不对，马上纠正 | 犯错并不可怕，只要＿＿就是好孩子。
 痛改前非 | tòng gǎi qián fēi | to repent thoroughly | 彻底改正以前的错误 | 他对自己的过去非常后悔，决心＿＿。
 悔改 | huǐ gǎi | to repent | 后悔并改正 | 他犯了错还不肯＿＿，大家都很失望。 | 痛改前非
 `,
@@ -602,8 +602,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 科技伦理 | kē jì lún lǐ | ethics of technology | 科学技术研究中应该遵守的道德 | 人工智能发展很快，＿＿问题越来越受到重视。
 基因编辑 | jī yīn biān jí | gene editing | 改变生物基因的技术 | ＿＿技术可以用来治疗一些疾病，但也引起了很多争论。
 安乐死 | ān lè sǐ | euthanasia | 让病人没有痛苦地死去 | 是否允许＿＿，在许多国家都有很大的争议。
-器官捐献 | qì guān juān xiàn | organ donation | 把自己的器官捐给需要的病人 | 他生前签了＿＿同意书，去世后救了好几个病人。
-知情同意 | zhī qíng tóng yì | informed consent | 了解全部情况以后表示同意 | 做手术以前，医生要做到让病人＿＿，并请病人签字。
+器官捐献 | qì guān juān xiàn | organ donation | 把心、肝、肾等身体部件无偿给需要的病人 | 他生前签了＿＿同意书，去世后救了好几个病人。
+知情同意 | zhī qíng tóng yì | informed consent | 了解全部细节以后表示认可 | 做手术以前，医生要做到让病人＿＿，并请病人签字。
 动物福利 | dòng wù fú lì | animal welfare | 动物应该得到的良好对待 | 关注＿＿的人认为，养殖场里的动物也应该有足够的活动空间。
 医德 | yī dé | medical ethics | 医生的职业道德 | 这位大夫医术高明，＿＿高尚，病人都很信任他。
 两难 | liǎng nán | dilemma | 怎么做都有困难 | 是留在大城市工作，还是回家乡照顾父母，他陷入了＿＿。
@@ -620,7 +620,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 近体诗 | jìn tǐ shī | regulated verse | 唐代形成的、讲究格律的诗 | 律诗和绝句都属于＿＿，对字数和平仄都有严格的要求。
 古体诗 | gǔ tǐ shī | ancient-style verse | 不太讲究格律的古代诗歌 | ＿＿的句数不固定，平仄也比较自由。
 五言 | wǔ yán | five characters a line | 每句五个字的诗 | 这首诗每句五个字，是一首＿＿诗。
-七言 | qī yán | seven characters a line | 每句七个字的诗 | 杜甫的这首律诗每句有七个字，是＿＿律诗。
+七言 | qī yán | seven characters a line | 每句比五字多两个字的诗 | 杜甫的这首律诗每句有七个字，是＿＿律诗。
 曲牌 | qǔ pái | tune name | 曲子的调名 | 元曲的每一支曲子都有一个＿＿，规定了它的曲调和句式。
 咏物诗 | yǒng wù shī | poem on an object | 描写某种东西、借它抒发感情的诗 | 这首写梅花的诗是一首＿＿，借梅花赞美坚强的品格。
 送别诗 | sòng bié shī | farewell poem | 写和朋友分别的诗 | 唐代有很多＿＿，写的是诗人在路边或江边和朋友告别。
@@ -636,7 +636,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 泪流满面 | lèi liú mǎn miàn | face streaming with tears | 脸上都是泪 | 看完这部电影，很多观众都哭得＿＿。
 泣不成声 | qì bù chéng shēng | to choke with sobs | 哭得说不出话 | 她说到伤心的地方，已经＿＿了。
 喜极而泣 | xǐ jí ér qì | to weep for joy | 高兴到了极点而哭 | 得知女儿考上了大学，妈妈＿＿。
-哭泣 | kū qì | to weep quietly | 小声地哭 | 她关上门，一个人在房间里＿＿。 | 抽泣
+哭泣 | kū qì | to weep quietly | 小声地流泪抽噎 | 她关上门，一个人在房间里＿＿。 | 抽泣
 抽泣 | chōu qì | to sob | 一吸一顿地哭 | 孩子哭了很久，现在只是轻轻地＿＿着。
 声泪俱下 | shēng lèi jù xià | in a voice choked with tears | 一边说一边哭 | 他＿＿地讲述了自己的经历，大家都很感动。
 `,
@@ -662,11 +662,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 皎洁 | jiǎo jié | bright and clear | 明亮而洁白 | 中秋的夜晚，一轮＿＿的月亮挂在天上。
 明月 | míng yuè | bright moon | 明亮的月亮 | 李白的诗里常常写到＿＿，表达思乡之情。 | 月色
 月色 | yuè sè | moonlight | 月亮的光 | 窗外＿＿很好，我们到院子里散散步吧。
-月明星稀 | yuè míng xīng xī | bright moon and few stars | 月亮明亮，星星稀少 | ＿＿的夜晚，天上只能看到几颗星星。
+月明星稀 | yuè míng xīng xī | bright moon and few stars | 夜空中玉盘很亮，天上光点很少 | ＿＿的夜晚，天上只能看到几颗星星。
 眺望 | tiào wàng | to look into the distance | 从高处往远处看 | 他站在山顶上，＿＿着远方的大海。 | 远眺 极目
 远眺 | yuǎn tiào | to gaze far | 向远处看 | 登上塔顶＿＿，整座城市都在眼前。 | 极目
 登高 | dēng gāo | to climb to a height | 登上高处 | 重阳节有＿＿的习俗，人们会去爬山。
-登高望远 | dēng gāo wàng yuǎn | to climb high and look far | 登上高处看远方 | 古人喜欢＿＿，在高楼和山顶上写下了很多有名的诗句。 | 登高
+登高望远 | dēng gāo wàng yuǎn | to climb high and look far | 爬到山顶向天边看去 | 古人喜欢＿＿，在高楼和山顶上写下了很多有名的诗句。 | 登高
 极目 | jí mù | as far as the eye can see | 尽力向远处看 | ＿＿四望，草原一直连到天边。
 凭栏 | píng lán | to lean on a railing | 靠着栏杆 | 他＿＿而立，看着江上的小船。
 `,
@@ -678,7 +678,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 共鸣 | gòng míng | resonance, sympathy | 别人的思想感情引起相同的感受 | 这本书写出了年轻人的烦恼，引起了很多读者的＿＿。
 一鸣惊人 | yì míng jīng rén | to amaze the world at one go | 平时没有表现，一下子做出惊人的成绩 | 这位年轻作家的第一部小说就＿＿，获得了大奖。
 鸡鸣 | jī míng | cockcrow | 公鸡叫 | 天刚亮，村子里就传来了＿＿声。
-蝉鸣 | chán míng | the song of cicadas | 蝉的叫声 | 夏天的午后，树上的＿＿一声比一声响。
+蝉鸣 | chán míng | the song of cicadas | 夏天树上知了的叫声 | 夏天的午后，树上的＿＿一声比一声响。
 鸟鸣 | niǎo míng | birdsong | 鸟的叫声 | 清晨的公园里，到处是好听的＿＿。
 鸣笛 | míng dí | to sound a horn | 车、船等发出响声提醒别人 | 医院附近禁止汽车＿＿。
 雷鸣 | léi míng | thunderous | 打雷的声音 | 演出结束了，台下响起了＿＿般的掌声。
@@ -690,7 +690,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Birds in Poems", "诗里的鸟"],
     data: `
 喜鹊 | xǐ què | magpie | 一种黑白两色、被认为能带来好消息的鸟 | 门前的树上，一只＿＿叫个不停，奶奶说要有好事了。
-鹊桥 | què qiáo | bridge of magpies | 传说七夕时喜鹊搭成的桥 | 传说每年七月初七，牛郎和织女在＿＿上相会。
+鹊桥 | què qiáo | bridge of magpies | 传说七夕时报喜鸟搭成、让牛郎织女相会的通道 | 传说每年七月初七，牛郎和织女在＿＿上相会。
 大雁 | dà yàn | wild goose | 一种秋天往南飞的大鸟 | 秋天，一群群＿＿排着队往南飞。 | 鸿雁
 鸿雁 | hóng yàn | swan goose; a letter | 大雁；古代比喻书信 | 古人用＿＿比喻书信，传说它能替人送信。
 孤雁 | gū yàn | lone goose | 离开雁群的一只雁 | 天上飞过一只＿＿，叫声听起来很凄凉。
@@ -698,7 +698,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 黄莺 | huáng yīng | oriole | 一种羽毛黄色、叫声好听的鸟 | 柳树上的＿＿唱着好听的歌。
 燕子 | yàn zi | swallow | 一种春天从南方飞来、常在人家房子下安家的鸟 | 春天到了，＿＿又飞回来，在老房子下面安了家。
 莺歌燕舞 | yīng gē yàn wǔ | birds singing and swallows dancing | 形容春天景色美好 | 春天的江南＿＿，到处都是美丽的景色。
-仙鹤 | xiān hè | red-crowned crane | 头顶红色、羽毛白色的一种鹤 | 在中国画里，＿＿常常和松树画在一起，象征长寿。
+仙鹤 | xiān hè | red-crowned crane | 头顶红色、羽毛洁白的一种长腿大鸟 | 在中国画里，＿＿常常和松树画在一起，象征长寿。
 `,
   },
   {
@@ -707,9 +707,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 菊花 | jú huā | chrysanthemum flower | 秋天开的一种花，有黄、白等颜色 | 重阳节前后，公园里开满了＿＿。
 梅花 | méi huā | plum blossom | 冬末春初开的花 | ＿＿在寒冷的冬天开放，不怕风雪。
 荷花 | hé huā | lotus flower | 夏天在水里开的大花 | 夏天，湖面上开满了粉红色的＿＿。
-荷叶 | hé yè | lotus leaf | 荷的叶子 | 下雨了，小青蛙坐在大＿＿上面。
-枫叶 | fēng yè | maple leaf | 枫树的叶子 | 秋天，山上的＿＿都红了。
-杨柳 | yáng liǔ | willows | 柳树 | 春天来了，河边的＿＿长出了新芽。 | 杨树
+荷叶 | hé yè | lotus leaf | 池塘里莲花底下又大又圆的绿片 | 下雨了，小青蛙坐在大＿＿上面。
+枫叶 | fēng yè | maple leaf | 秋天会变红的一种树的掌状片片 | 秋天，山上的＿＿都红了。
+杨柳 | yáng liǔ | willows | 枝条细长下垂的河边树木 | 春天来了，河边的＿＿长出了新芽。 | 杨树
 杨树 | yáng shù | poplar | 一种长得高而直的树 | 路两边种着高高的＿＿，夏天可以遮阳。
 梅雨 | méi yǔ | plum rains | 初夏江南连续下的雨 | 六月，江南进入了＿＿季节，几乎天天下雨。
 岁寒三友 | suì hán sān yǒu | the three friends of winter | 松、竹、梅三种植物 | 松、竹、梅被称为“＿＿”，因为它们都不怕寒冷。
@@ -728,7 +728,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 朝霞 | zhāo xiá | morning glow | 早上天空的彩云 | 早上，东方的天空出现了美丽的＿＿。 | 彩霞
 彩霞 | cǎi xiá | rosy clouds | 彩色的云 | 雨过天晴，天边出现了一片片＿＿。
 霞光 | xiá guāng | glow of clouds | 彩云发出的光 | 山顶上，＿＿照在云海上，美得像一幅画。
-梁祝 | liáng zhù | the Butterfly Lovers | 一个古代爱情故事，主人公姓梁和祝 | ＿＿是中国古代四大民间传说之一。
+梁祝 | liáng zhù | the Butterfly Lovers | 一个古代爱情故事，结尾两人化成蝴蝶 | ＿＿是中国古代四大民间传说之一。
 `,
   },
   {
@@ -737,13 +737,13 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 托物言志 | tuō wù yán zhì | to express ideals through objects | 借描写事物表达自己的志向 | 这首诗写的是竹子，其实是＿＿，表达诗人坚强的品格。
 借景抒情 | jiè jǐng shū qíng | to express feelings through scenery | 通过描写景物来表达感情 | 这首诗写秋天的落叶，是＿＿，表达了诗人的思乡之情。
 情景交融 | qíng jǐng jiāo róng | feelings and scenery blended | 感情和景物结合得很好 | 这首诗写景写得好，写情也写得好，做到了＿＿。
-诗情画意 | shī qíng huà yì | poetic charm | 像诗和画一样美的意境 | 雨后的西湖充满了＿＿。
+诗情画意 | shī qíng huà yì | poetic charm | 像韵文和图卷一样美的境界 | 雨后的西湖充满了＿＿。
 田园诗 | tián yuán shī | pastoral poetry | 描写农村生活的诗 | 陶渊明写了很多描写农村生活的诗，是有名的＿＿人。
 山水诗 | shān shuǐ shī | landscape poetry | 描写山水风景的诗 | 王维的＿＿写得像画一样美。 | 田园诗
 怀古 | huái gǔ | to reflect on the past | 怀念古代的人和事 | 诗人来到古城的旧址，写下了这首＿＿诗。 | 咏史
 咏史 | yǒng shǐ | on historical themes | 吟咏历史人物和事件 | 这首＿＿诗借历史人物表达了作者对当时社会的看法。
 寄托 | jì tuō | to place (one's feelings) in | 把感情、理想放在某物上 | 诗人把思乡之情＿＿在明月上。
-感怀 | gǎn huái | stirred memories | 有所感触而怀念 | 重游母校，他心中有很多＿＿，写下了一首小诗。
+感怀 | gǎn huái | stirred memories | 心有触动而回想 | 重游母校，他心中有很多＿＿，写下了一首小诗。
 `,
   },
   {
@@ -764,7 +764,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Parting and Longing", "离愁和思念"],
     data: `
-离愁 | lí chóu | sorrow of parting | 离别的愁苦 | 送别朋友以后，他心里充满了＿＿。 | 愁绪
+离愁 | lí chóu | sorrow of parting | 分别时的忧伤 | 送别朋友以后，他心里充满了＿＿。 | 愁绪
 愁绪 | chóu xù | gloomy mood | 忧愁的心情 | 窗外下着小雨，她的心中充满了＿＿。
 乡愁 | xiāng chóu | homesickness | 思念家乡的忧愁 | 一碗家乡的面，让他心里涌起了浓浓的＿＿。
 感伤 | gǎn shāng | sentimental | 有所感触而悲伤 | 看着几十年前的老照片，奶奶有些＿＿。

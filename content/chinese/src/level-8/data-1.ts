@@ -174,7 +174,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 业主 | yè zhǔ | owner (of a flat or property) | 房子等财产的主人 | 这栋楼的＿＿们开会讨论要不要装电梯。
 坊间 | fāng jiān | among the people, word on the street | 民间，街头巷尾 | ＿＿流传着很多关于这座老桥的故事。
 牌坊 | pái fāng | memorial archway | 古代为纪念人或事建的门形建筑 | 村口立着一座石头＿＿，上面刻着几个大字。
-远亲不如近邻 | yuǎn qīn bù rú jìn lín | a neighbour near is better than a relative far away | 住得近的邻居比住得远的亲戚更能帮上忙 | 半夜孩子发烧，是邻居开车送去医院的，真是＿＿。
+远亲不如近邻 | yuǎn qīn bù rú jìn lín | a neighbour near is better than a relative far away | 住隔壁的人家比千里之外的家族成员更能帮上忙 | 半夜孩子发烧，是邻居开车送去医院的，真是＿＿。
 守望相助 | shǒu wàng xiāng zhù | to look out for one another | 邻里之间互相照看、互相帮助 | 这个小区的居民＿＿，谁家有事大家都来帮忙。
 热心肠 | rè xīn cháng | a warm heart; a warm-hearted person | 愿意帮助别人的性格，或有这种性格的人 | 李叔叔是个＿＿，常常帮邻居修自行车。
 社区服务 | shè qū fú wù | community services | 为社区居民提供的各种帮助 | 这家＿＿中心为老人提供理发、送饭等帮助。
@@ -267,13 +267,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 仇恨 | chóu hèn | hatred | 强烈的恨 | 这部小说告诉我们，＿＿只会带来更多的痛苦。
 记仇 | jì chóu | to bear a grudge | 把别人对自己不好的事一直记在心里 | 他从不＿＿，吵完架第二天就和好了。
 敌意 | dí yì | hostility | 不友好的想法 | 新来的猫对家里的狗充满了＿＿。 | 仇恨
-敌视 | dí shì | to be hostile to | 当作敌人看待 | 这两个村子过去互相＿＿，现在却成了好邻居。
+敌视 | dí shì | to be hostile to | 当成对头，怀着仇恨看待 | 这两个村子过去互相＿＿，现在却成了好邻居。
 `,
   },
   {
     theme: ["Quarrels and Noise", "吵闹和争执"],
     data: `
-辱骂 | rǔ mà | to hurl insults at | 用难听的话骂 | 在网上＿＿别人是不文明的行为。 | 骂人
+辱骂 | rǔ mà | to hurl insults at | 用难听的话贬低、咒人 | 在网上＿＿别人是不文明的行为。 | 骂人
 骂人 | mà rén | to swear at people | 用难听的话说别人 | 有话好好说，不要＿＿。 | 辱骂
 挨骂 | ái mà | to get a scolding | 被人骂 | 他把杯子打破了，怕＿＿，不敢告诉妈妈。
 嚷嚷 | rāng rang | to shout; to make a fuss | 大声吵闹；到处去说 | 别在楼道里大声＿＿，邻居们都在休息。 | 吵嚷
@@ -281,7 +281,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 起哄 | qǐ hòng | to jeer, to make trouble for fun | 一群人胡闹，或者故意开玩笑打扰别人 | 他上台唱歌时，台下有几个同学在＿＿。 | 嚷嚷
 哄骗 | hǒng piàn | to cheat with lies | 用假话骗人 | 有人打电话＿＿老人，说他的孙子出了事要汇钱。
 哄 | hǒng | to coax, to soothe | 用好话或行动让人高兴 | 妈妈好不容易才把哭闹的孩子＿＿睡了。
-哄堂大笑 | hōng táng dà xiào | the whole room bursts into laughter | 满屋子的人同时大笑 | 他的一句话让全班同学＿＿。
+哄堂大笑 | hōng táng dà xiào | the whole room bursts into laughter | 满屋子的人一齐乐得前仰后合 | 他的一句话让全班同学＿＿。
 口角 | kǒu jué | a quarrel | 争吵 | 两位邻居因为一点小事发生了＿＿。
 `,
   },
@@ -294,7 +294,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 妨碍 | fáng ài | to get in the way of | 使事情不能顺利进行 | 请把车停好，不要＿＿别人通行。 | 阻碍
 不妨 | bù fáng | might as well | 可以这样做，没有什么不好 | 如果你周末有空，＿＿来社区图书馆看看。
 阻力 | zǔ lì | resistance | 阻碍前进的力量 | 改革总会遇到一些＿＿，但不能因此停下来。
-阻挡 | zǔ dǎng | to block | 挡住 | 大雨也＿＿不了志愿者们服务的热情。 | 阻拦
+阻挡 | zǔ dǎng | to block | 拦着不让通过 | 大雨也＿＿不了志愿者们服务的热情。 | 阻拦
 劝阻 | quàn zǔ | to dissuade | 劝人不要做某事 | 看到有人要在禁止游泳的河边下水，保安马上上前＿＿。
 拦截 | lán jié | to intercept | 中途挡住 | 门卫＿＿了一辆想开进学校的外来汽车。 | 阻拦
 拦路虎 | lán lù hǔ | stumbling block | 前进路上的困难和障碍 | 生词是阅读中最大的＿＿。
@@ -312,7 +312,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 公德心 | gōng dé xīn | public-spiritedness | 遵守公共道德的意识 | 爱护公共设施是有＿＿的表现。
 不文明 | bù wén míng | uncivil | 不符合社会公德 | 在景区的墙上乱刻乱画是一种＿＿的行为。 | 破坏公物
 高空抛物 | gāo kōng pāo wù | throwing objects from a height | 从高楼上往下丢东西 | ＿＿非常危险，一个小小的苹果也可能砸伤路人。
-破坏公物 | pò huài gōng wù | damaging public property | 损坏公共的东西 | 在公园的椅子上乱刻名字，属于＿＿。 | 不文明
+破坏公物 | pò huài gōng wù | damaging public property | 毁损大家共用的东西 | 在公园的椅子上乱刻名字，属于＿＿。 | 不文明
 `,
   },
   {
@@ -326,7 +326,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 遮阳 | zhē yáng | to shade from the sun | 挡住太阳光 | 夏天出门最好戴一顶＿＿帽。
 掩耳盗铃 | yǎn ěr dào líng | to bury one's head in the sand | 比喻自己欺骗自己 | 把问题藏起来不去解决，只是＿＿。 | 掩人耳目
 掩人耳目 | yǎn rén ěr mù | to throw dust in people's eyes | 用假象骗人 | 他们换了个名字继续卖假货，不过是为了＿＿。 | 掩耳盗铃
-遮风挡雨 | zhē fēng dǎng yǔ | to give shelter | 挡住风和雨；比喻保护 | 这间小屋虽然简陋，但能为过路人＿＿。
+遮风挡雨 | zhē fēng dǎng yǔ | to give shelter | 让人免受恶劣天气侵袭；比喻保护 | 这间小屋虽然简陋，但能为过路人＿＿。
 掩面 | yǎn miàn | to cover one's face | 用手挡住脸 | 听到这个消息，她＿＿哭了起来。
 `,
   },
@@ -357,7 +357,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 排外 | pái wài | exclusive, hostile to outsiders | 排斥外来的人或事 | 这个小镇一点也不＿＿，很欢迎新来的居民。
 排斥 | pái chì | to reject, to keep out | 不接受，不让加入 | 新同学刚来时，不应该受到大家的＿＿。 | 排外
 坐井观天 | zuò jǐng guān tiān | to have a limited outlook | 比喻眼界小，见识少 | 不出去看看世界，就容易＿＿。 | 少见多怪
-少见多怪 | shǎo jiàn duō guài | the less one sees, the more one wonders | 见识少，遇到平常的事也觉得奇怪 | 这种手机在大城市很常见，你真是＿＿。
+少见多怪 | shǎo jiàn duō guài | the less one sees, the more one wonders | 阅历浅，碰到平常的事也觉得稀奇 | 这种手机在大城市很常见，你真是＿＿。
 `,
   },
   {
@@ -372,7 +372,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 回避 | huí bì | to evade | 让开，不愿面对 | 面对记者的问题，他没有＿＿，而是说出了真实情况。 | 逃避
 逃避 | táo bì | to run away from | 离开不愿或不敢面对的事 | 遇到困难不能＿＿，要想办法解决。 | 回避
 避难 | bì nàn | to take refuge | 为了不受灾难而去别的地方 | 地震发生后，居民们来到公园的空地上＿＿。
-避风港 | bì fēng gǎng | safe haven | 船停下来避开大风的港口；比喻安全的地方 | 家是孩子心中的＿＿。
+避风港 | bì fēng gǎng | safe haven | 船停下来躲开大浪的码头；比喻安全的地方 | 家是孩子心中的＿＿。
 `,
   },
   {
@@ -410,7 +410,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Foundations and Steps", "基础和步骤"],
     data: `
 基础 | jī chǔ | foundation, basis | 事物发展的根本或起点 | 学好数学，首先要打好＿＿。 | 根基
-基础知识 | jī chǔ zhī shi | basic knowledge | 最基本的知识 | 这本书介绍了天文学的＿＿，适合中学生阅读。 | 基础
+基础知识 | jī chǔ zhī shi | basic knowledge | 最根本、最先要学的东西 | 这本书介绍了天文学的＿＿，适合中学生阅读。 | 基础
 基础研究 | jī chǔ yán jiū | basic research | 探索自然规律、不直接追求应用的研究 | 很多改变生活的发明，都来自几十年前的＿＿。
 基础设施 | jī chǔ shè shī | infrastructure | 道路、水电、通信等公共设施 | 政府加大投入，改善了农村的道路、供水等＿＿。
 地基 | dì jī | foundations (of a building) | 建筑物下面打的基础 | 盖高楼之前，要先把＿＿打牢。 | 根基
@@ -442,7 +442,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 特殊 | tè shū | special | 不同于一般 | 这种花需要＿＿的照顾，用普通的土种不活。
 殊途同归 | shū tú tóng guī | different roads to the same end | 走不同的路到达同一个地方 | 他们用了不同的方法，却得出了相同的结论，可谓＿＿。
 悬殊 | xuán shū | widely different | 差别很大 | 两队实力＿＿，比赛结果没有一点悬念。
-罕见 | hǎn jiàn | rare | 很少见到 | 这是一种＿＿的疾病，全世界只有几百个病例。 | 罕有
+罕见 | hǎn jiàn | rare | 很少碰到 | 这是一种＿＿的疾病，全世界只有几百个病例。 | 罕有
 罕有 | hǎn yǒu | seldom seen | 很少有 | 今年冬天出现了几十年＿＿的大雪。 | 罕见
 稀罕 | xī han | rare; to set store by | 少见的；喜欢，看重 | 谁＿＿你的东西！我自己有。
 人迹罕至 | rén jì hǎn zhì | rarely visited | 很少有人去 | 科学家在＿＿的深山里发现了一种新植物。
@@ -471,7 +471,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 提纲 | tí gāng | outline | 写作或发言的要点 | 写作文之前，先列一个＿＿。 | 大纲
 大纲 | dà gāng | syllabus | 系统排列的内容要点 | 这门课的教学＿＿已经发给大家了。 | 提纲 纲要
-纲要 | gāng yào | programme, essentials | 提纲；概要 | 学校公布了未来五年的发展＿＿。 | 大纲
+纲要 | gāng yào | programme, essentials | 主干内容的简明提示 | 学校公布了未来五年的发展＿＿。 | 大纲
 综述 | zōng shù | review (of the literature) | 综合叙述 | 他写了一篇关于城市交通研究的＿＿，总结了近十年的成果。
 选题 | xuǎn tí | choice of topic | 选择研究或写作的题目 | 好的＿＿是论文成功的一半。
 开题报告 | kāi tí bào gào | research proposal | 研究开始前说明研究计划的报告 | 研究生要先通过＿＿，才能正式开始研究。
@@ -485,7 +485,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Tools of Mathematics", "数学工具"],
     data: `
 函数 | hán shù | function | 一个量随另一个量变化的对应关系 | 中学数学里，＿＿的图像可以是一条直线，也可以是一条曲线。
-一次函数 | yī cì hán shù | linear function | 图像是一条直线的函数 | ＿＿的图像是一条直线。 | 函数
+一次函数 | yī cì hán shù | linear function | 图像为直线、形如 y=kx+b 的对应关系 | ＿＿的图像是一条直线。 | 函数
 自变量 | zì biàn liàng | independent variable | 会引起别的量变化的量 | 在研究温度对植物生长的影响时，温度是＿＿。 | 因变量
 因变量 | yīn biàn liàng | dependent variable | 随着别的量变化的量 | 在研究温度对植物生长的影响时，植物的高度是＿＿。
 坐标 | zuò biāo | coordinates | 确定点的位置的一组数 | 在地图上，用经度和纬度可以确定一个地方的＿＿。
@@ -500,9 +500,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Focus and Coherence", "专注和连贯"],
     data: `
 贯穿 | guàn chuān | to run through | 从头到尾穿过 | 环保的理念＿＿了这本书的始终。
-连贯 | lián guàn | coherent | 连接贯通 | 这篇文章前后不＿＿，读起来很吃力。
+连贯 | lián guàn | coherent | 前后接得上，不断开 | 这篇文章前后不＿＿，读起来很吃力。
 一贯 | yī guàn | consistent, all along | 一向如此 | 认真负责是他＿＿的工作作风。 | 一以贯之
-一以贯之 | yī yǐ guàn zhī | to stay true to one principle throughout | 用一个道理贯穿始终 | 这位科学家对真理的追求＿＿，几十年从未改变。 | 一贯
+一以贯之 | yī yǐ guàn zhī | to stay true to one principle throughout | 用同个道理从头到尾串起来 | 这位科学家对真理的追求＿＿，几十年从未改变。 | 一贯
 贯彻 | guàn chè | to carry through | 彻底实现（方针、原则等） | 学校认真＿＿“安全第一”的原则。
 贯通 | guàn tōng | to link up | 连接相通 | 这条高速铁路全线＿＿以后，两个城市之间只要一个小时。
 融会贯通 | róng huì guàn tōng | to master thoroughly | 把各方面的知识融合起来，透彻理解 | 学知识不能死记硬背，要＿＿。
@@ -544,7 +544,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Beginnings and Making Good", "萌芽和弥补"],
     data: `
-萌芽 | méng yá | to bud; the bud of something | 植物发芽；比喻事物刚开始 | 这个想法还处在＿＿阶段，需要进一步研究。 | 萌发
+萌芽 | méng yá | to bud; the bud of something | 种子刚冒出嫩苗；比喻事物刚开始 | 这个想法还处在＿＿阶段，需要进一步研究。 | 萌发
 萌发 | méng fā | to germinate | 种子发芽；比喻事物开始发生 | 温度合适，种子很快就＿＿了。 | 萌芽
 萌生 | méng shēng | to begin to have (an idea) | 开始产生 | 读了这本书，他＿＿了当科学家的念头。 | 萌发
 弥补 | mí bǔ | to make up for | 把不够的地方补上 | 他利用暑假＿＿了落下的功课。 | 补救
@@ -606,13 +606,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 胚胎 | pēi tāi | embryo | 刚开始发育的生物体 | 科学家通过观察鸡蛋里的＿＿，研究动物是怎样发育的。
 霉菌 | méi jūn | mould | 一类会让食物等长毛、变质的真菌 | 面包放久了会长出＿＿，不能再吃了。
-发霉 | fā méi | to go mouldy | 长出霉菌 | 南方的春天空气潮湿，衣服很容易＿＿。
-青蛙 | qīng wā | frog | 一种绿色、会跳、吃害虫的蛙 | 夏天的晚上，稻田里的＿＿叫个不停。
+发霉 | fā méi | to go mouldy | 受潮后长出毛茸茸的菌斑 | 南方的春天空气潮湿，衣服很容易＿＿。
+青蛙 | qīng wā | frog | 一种绿色、会跳、吃害虫的两栖动物 | 夏天的晚上，稻田里的＿＿叫个不停。
 猩猩 | xīng xing | orangutan | 一种手臂很长、毛发偏红、生活在树上的大型动物 | ＿＿生活在东南亚的热带雨林里，手臂很长，大部分时间待在树上。
 黑猩猩 | hēi xīng xing | chimpanzee | 和人类亲缘关系最近的动物之一 | ＿＿会用小树枝从洞里取白蚁吃。
 蚂蚁 | mǎ yǐ | ant | 一种很小、成群生活的昆虫 | 一只＿＿能搬动比自己重得多的东西。
 苍蝇 | cāng ying | housefly | 一种常停在脏东西上、会传播疾病的昆虫 | ＿＿会传播疾病，食物一定要盖好。
-果蝇 | guǒ yíng | fruit fly | 一种很小的蝇，常用来做遗传实验 | 很多遗传学研究都用＿＿做实验，因为它们繁殖得很快。
+果蝇 | guǒ yíng | fruit fly | 一种很小的飞虫，常用来做遗传实验 | 很多遗传学研究都用＿＿做实验，因为它们繁殖得很快。
 苍白 | cāng bái | pale | 白而没有血色；缺少活力 | 他生病了，脸色很＿＿。
 `,
   },
@@ -636,12 +636,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 授予 | shòu yǔ | to confer, to award | 正式给予（学位、称号等） | 这所大学＿＿他名誉博士学位。
 学术界 | xué shù jiè | academia | 从事学术研究的人和团体 | 这篇论文在＿＿引起了很大的反响。
-学术会议 | xué shù huì yì | academic conference | 学者们交流研究成果的会议 | 她下个月要去国外参加一个＿＿，报告自己的研究成果。
+学术会议 | xué shù huì yì | academic conference | 研究人员交流成果的研讨活动 | 她下个月要去国外参加一个＿＿，报告自己的研究成果。
 跨学科 | kuà xué kē | interdisciplinary | 涉及两个以上的学科 | 研究气候变化是一项＿＿的工作，需要地理、化学等方面的专家合作。
 同行评议 | tóng háng píng yì | peer review | 由同一领域的专家评价研究成果 | 论文在发表之前，一般要经过＿＿。
 期刊 | qī kān | periodical, journal | 定期出版的刊物 | 图书馆订阅了两百多种＿＿，有周刊也有月刊。
 专著 | zhuān zhù | monograph | 专门研究某一问题的著作 | 他花了十年时间，写成了一部研究宋代瓷器的＿＿。
-参考文献 | cān kǎo wén xiàn | references, bibliography | 写论文时参考过的书和文章 | 论文的最后要列出＿＿。
+参考文献 | cān kǎo wén xiàn | references, bibliography | 写论著时引用过的书目和资料汇总 | 论文的最后要列出＿＿。
 抄袭 | chāo xí | to plagiarize | 把别人的作品当成自己的 | 他的文章被发现＿＿了别人的研究，被取消了发表。
 学术不端 | xué shù bù duān | academic misconduct | 在研究中违反学术规范的行为 | 抄袭、伪造数据都属于＿＿。
 `,
@@ -650,7 +650,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Ears, Seedlings and Stems", "穗、苗和茎"],
     data: `
-麦穗 | mài suì | ear of wheat | 麦子茎顶上结籽的部分 | 初夏，田里的＿＿都变黄了，农民准备收麦子了。 | 稻穗
+麦穗 | mài suì | ear of wheat | 主食作物秆顶上结籽、一粒粒排列的部分 | 初夏，田里的＿＿都变黄了，农民准备收麦子了。 | 稻穗
 稻穗 | dào suì | ear of rice | 稻子顶上结出稻谷的部分 | 金黄的＿＿把稻子压弯了腰。 | 麦穗
 秧苗 | yāng miáo | rice seedlings | 刚长出来的幼小植物，特别是稻的幼苗 | 春天，农民把＿＿一行一行地插进水田里。 | 禾苗
 插秧 | chā yāng | to transplant rice seedlings | 把稻的幼苗插到水田里 | 每年四五月，南方的农民开始忙着＿＿。
@@ -658,7 +658,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 籽粒 | zǐ lì | grain, kernel | 谷物、豆类等的颗粒 | 今年的玉米＿＿饱满，收成一定不错。
 茎 | jīng | stem | 植物连着根和叶的部分 | 植物的＿＿把根吸收的水分送到叶子上。 | 茎秆
 茎秆 | jīng gǎn | stalk (of a crop) | 庄稼的茎 | 这种新品种小麦的＿＿又短又粗，不怕大风。 | 茎
-块茎 | kuài jīng | tuber | 植物长在地下、像块状的茎 | 土豆吃的部分其实是植物的＿＿，不是根。
+块茎 | kuài jīng | tuber | 土豆那样长在地下、储存养分的肥大部分 | 土豆吃的部分其实是植物的＿＿，不是根。
 颗粒无收 | kē lì wú shōu | not a grain harvested | 一点收成也没有 | 那年大旱，很多地方的庄稼＿＿。
 `,
   },
@@ -681,14 +681,14 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Farm Tools", "农具"],
     data: `
 犁 | lí | plough | 翻土用的农具 | 过去农民用牛拉着＿＿耕地。
-犁地 | lí dì | to plough | 用犁翻土 | 春天来了，农民开着拖拉机＿＿。
+犁地 | lí dì | to plough | 用农具把土翻松 | 春天来了，农民开着拖拉机＿＿。
 锄头 | chú tou | hoe | 松土、除草的农具 | 爷爷拿着＿＿下地去了。
-锄草 | chú cǎo | to hoe up weeds | 用锄头除掉杂草 | 夏天，菜地里的草长得很快，要经常＿＿。
+锄草 | chú cǎo | to hoe up weeds | 用农具把田里没用的野生植物除掉 | 夏天，菜地里的草长得很快，要经常＿＿。
 耕耘 | gēng yún | to plough and weed; to toil | 翻地除草；比喻辛勤地工作 | 他在乡村学校默默＿＿了三十年。
-竹筐 | zhú kuāng | bamboo basket | 用竹子编的筐 | 她背着一个＿＿上山采茶。
-水桶 | shuǐ tǒng | bucket | 装水的桶 | 他提着两只＿＿去井边打水。
-收割机 | shōu gē jī | combine harvester | 收割庄稼的机器 | 现在收麦子都用＿＿，一台一天就能收一百多亩。 | 农机
-播种机 | bō zhǒng jī | seed drill | 播种用的机器 | ＿＿一边往前开，一边把种子种进土里。
+竹筐 | zhú kuāng | bamboo basket | 用细篾片编的盛东西的容器 | 她背着一个＿＿上山采茶。
+水桶 | shuǐ tǒng | bucket | 用来提、盛饮用液体的圆形容器 | 他提着两只＿＿去井边打水。
+收割机 | shōu gē jī | combine harvester | 把成熟庄稼砍下、脱粒的农用设备 | 现在收麦子都用＿＿，一台一天就能收一百多亩。 | 农机
+播种机 | bō zhǒng jī | seed drill | 把籽粒撒进地里的农用设备 | ＿＿一边往前开，一边把种子种进土里。
 农机 | nóng jī | farm machinery | 农业机械 | 政府给购买＿＿的农民发放补贴。 | 收割机 播种机
 `,
   },
@@ -696,7 +696,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Land and Harvest", "田地和收成"],
     data: `
 亩 | mǔ | mu (a unit of land) | 土地面积单位，约六百六十七平方米 | 他家承包了五十＿＿地，种的都是小麦。
-亩产 | mǔ chǎn | yield per mu | 每亩地的产量 | 新品种水稻的＿＿比原来提高了两成。
+亩产 | mǔ chǎn | yield per mu | 每一小块固定面积的田地收获多少 | 新品种水稻的＿＿比原来提高了两成。
 梯田 | tī tián | terraced fields | 在山坡上修成一层一层的田 | 云南的哈尼＿＿已经被列入世界遗产名录。
 良田 | liáng tián | good farmland | 好的田地 | 经过多年改造，这片荒地变成了＿＿。
 收成 | shōu cheng | harvest | 庄稼等的收获 | 今年雨水充足，粮食的＿＿很好。
@@ -717,20 +717,20 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 喂养 | wèi yǎng | to feed and rear | 给吃的并照顾 | 小猫刚出生，需要每隔几个小时＿＿一次。 | 饲养
 喂食 | wèi shí | to feed (an animal) | 给动物吃的东西 | 动物园提醒游客，不要随便给动物＿＿。
 粪便 | fèn biàn | excrement | 人和动物排出的废物 | 牛羊的＿＿可以用来生产沼气。
-粪肥 | fèn féi | manure | 用粪便做的肥料 | 菜农们用处理过的＿＿给菜地施肥。
+粪肥 | fèn féi | manure | 用人畜排泄物沤成的养料 | 菜农们用处理过的＿＿给菜地施肥。
 奶牛 | nǎi niú | dairy cow | 产奶的牛 | 这家牧场的＿＿每天要挤两三次奶。
-猪圈 | zhū juàn | pigsty | 养猪的地方 | 他每天早上都要把＿＿打扫干净。
+猪圈 | zhū juàn | pigsty | 关养肥头大耳家畜的栏 | 他每天早上都要把＿＿打扫干净。
 `,
   },
   {
     theme: ["New Ways of Farming", "农业新方式"],
     data: `
-大棚 | dà péng | (plastic) greenhouse | 用塑料等搭成的种植棚 | 冬天，＿＿里的黄瓜照样长得很好。
+大棚 | dà péng | (plastic) greenhouse | 用塑料薄膜搭起来、种蔬菜的温室 | 冬天，＿＿里的黄瓜照样长得很好。
 反季节 | fǎn jì jié | out of season | 不在平常的季节 | 有了大棚，人们冬天也能吃到＿＿蔬菜。
 无土栽培 | wú tǔ zāi péi | soilless culture | 不用土，用营养液种植物 | ＿＿的蔬菜不种在地里，根泡在营养液中。
-牛棚 | niú péng | cowshed | 养牛的棚子 | 下雨了，他把牛赶进了＿＿。
+牛棚 | niú péng | cowshed | 关耕田家畜的简易房 | 下雨了，他把牛赶进了＿＿。
 菜园 | cài yuán | vegetable garden | 种菜的园子 | 奶奶在屋后开了一小块＿＿，种了些青菜。
-菜农 | cài nóng | vegetable grower | 种菜的农民 | 每天天不亮，＿＿就把新鲜的蔬菜运到城里。
+菜农 | cài nóng | vegetable grower | 专门种白萝卜、青椒等出售的庄稼人 | 每天天不亮，＿＿就把新鲜的蔬菜运到城里。
 果农 | guǒ nóng | fruit grower | 种果树的农民 | 苹果成熟了，＿＿们忙着摘果子。
 有机农业 | yǒu jī nóng yè | organic farming | 不用化肥、农药的农业 | 这个农场发展＿＿，种菜不用化肥和农药。 | 生态农业
 生态农业 | shēng tài nóng yè | ecological farming | 保护环境、循环利用资源的农业 | 稻田里养鱼，鱼吃害虫，鱼粪肥田，这是一种＿＿。 | 有机农业
@@ -744,10 +744,10 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 葡萄干 | pú tao gān | raisin | 晒干的葡萄 | 吐鲁番天气干燥，很适合把葡萄做成＿＿。
 葡萄园 | pú tao yuán | vineyard | 种葡萄的园子 | 山坡上有一个大大的＿＿，架子上挂满了葡萄。
 梨 | lí | pear | 一种水分多、味道甜的水果 | 秋天天气干燥，很多人喜欢吃又甜又水灵的＿＿。
-鸭梨 | yā lí | Ya pear | 一种皮黄、水分多的梨 | 河北出产的＿＿很有名。
+鸭梨 | yā lí | Ya pear | 一种皮黄、汁多、脆甜的水果 | 河北出产的＿＿很有名。
 橘子 | jú zi | tangerine | 一种皮薄、容易剥开的水果 | ＿＿的皮很容易剥开，果肉酸酸甜甜的。
 红枣 | hóng zǎo | red jujube | 晒干的红色枣子 | 妈妈煮汤时放了几颗＿＿。
-枣树 | zǎo shù | jujube tree | 结枣的树 | 院子里的老＿＿每年秋天都结满了红红的果子。
+枣树 | zǎo shù | jujube tree | 结红色小甜果、秋天成熟的果木 | 院子里的老＿＿每年秋天都结满了红红的果子。
 嫁接 | jià jiē | to graft | 把一种植物的枝条接到另一种植物上 | 果农把好品种的枝条＿＿到老树上，结出的苹果更甜了。
 授粉 | shòu fěn | pollination | 把花粉传到花上，使植物能结果 | 果农把蜜蜂放进果园，帮助果树＿＿。
 `,
@@ -760,7 +760,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 洋葱 | yáng cōng | onion | 一种圆形、有很多层的菜 | 切＿＿的时候，很多人会被辣得眼睛发红。
 葱花 | cōng huā | chopped spring onion | 切成小段的葱 | 面条上放一点＿＿，闻起来更香。
 大蒜 | dà suàn | garlic | 一种有强烈气味、常用来调味的菜 | ＿＿的味道很重，吃完最好刷刷牙。 | 蒜苗
-蒜苗 | suàn miáo | garlic shoots | 大蒜长出来的绿色的茎和叶 | 青青的＿＿炒肉，是一道很下饭的家常菜。 | 大蒜
+蒜苗 | suàn miáo | garlic shoots | 一种调味鳞茎长出来的绿色嫩茎和叶 | 青青的＿＿炒肉，是一道很下饭的家常菜。 | 大蒜
 茄子 | qié zi | aubergine | 一种紫色的蔬菜 | 照相时大家一起说“＿＿”，脸上就有了笑容。
 番茄 | fān qié | tomato | 一种红色、水分多的果实，可以当菜也可以当水果 | ＿＿炒鸡蛋是一道简单的家常菜。
 葱绿 | cōng lǜ | lush green | 草木青翠 | 雨后的山坡一片＿＿。
@@ -787,7 +787,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 冶炼 | yě liàn | to smelt | 用加热等方法从矿石中提取金属 | 古代人很早就学会了从矿石中＿＿铜。 | 炼铁
 冶金 | yě jīn | metallurgy | 从矿石中提取和加工金属的技术 | 他大学学的是＿＿专业，毕业后去了钢厂。
-炼铁 | liàn tiě | to make iron | 从铁矿石中炼出铁 | 高炉是用来＿＿的主要设备。 | 冶炼 炼钢
+炼铁 | liàn tiě | to make iron | 把矿石放进高炉熔化、提取金属 | 高炉是用来＿＿的主要设备。 | 冶炼 炼钢
 炼钢 | liàn gāng | to make steel | 把铁炼成钢 | ＿＿时，要去掉铁里多余的碳。 | 炼铁
 高炉 | gāo lú | blast furnace | 炼铁用的高大的炉子 | 钢厂的＿＿日夜不停地工作。
 熔炉 | róng lú | furnace; melting pot | 熔化金属的炉子；比喻锻炼人的环境 | 艰苦的环境是锻炼年轻人的大＿＿。
@@ -836,7 +836,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 罐子 | guàn zi | jar, pot | 装东西的圆形容器 | 奶奶把做好的咸菜装进一个陶＿＿里。 | 陶罐
 陶罐 | táo guàn | earthenware jar | 用陶土烧成的罐子 | 考古学家在遗址里发现了一个几千年前的＿＿。 | 罐子
 罐头 | guàn tou | tinned food | 装在密封罐子里的食品 | 登山队带了很多＿＿，因为它们容易保存。
-易拉罐 | yì lā guàn | ring-pull can | 一拉就能打开的金属罐 | 喝完饮料，请把＿＿放进可回收垃圾桶。
+易拉罐 | yì lā guàn | ring-pull can | 一扯就能打开的金属饮料容器 | 喝完饮料，请把＿＿放进可回收垃圾桶。
 冷库 | lěng kù | cold store | 低温保存食物的仓库 | 刚摘下的苹果被送进＿＿，可以保存到第二年春天。
 库存 | kù cún | stock, inventory | 仓库里存放的货物 | 这款手机卖得太好了，商店的＿＿已经不多了。
 入库 | rù kù | to put into storage | 把东西放进仓库 | 收上来的粮食晒干以后才能＿＿。
@@ -847,8 +847,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 施肥 | shī féi | to apply fertilizer | 给植物加肥料 | 种庄稼要按时浇水、＿＿。 | 追肥
 追肥 | zhuī féi | top dressing | 在植物生长期间再加肥料 | 小麦长到一定高度时，要再＿＿一次。 | 施肥
-磷肥 | lín féi | phosphate fertilizer | 含磷的肥料 | ＿＿能帮助植物的根长得更好，也能让花和果实发育得更好。 | 钾肥 氮肥
-钾肥 | jiǎ féi | potash fertilizer | 含钾的肥料 | ＿＿能让庄稼的茎秆更结实，不容易倒。
+磷肥 | lín féi | phosphate fertilizer | 帮庄稼长根结果的一类化学养料 | ＿＿能帮助植物的根长得更好，也能让花和果实发育得更好。 | 钾肥 氮肥
+钾肥 | jiǎ féi | potash fertilizer | 让庄稼茎秆粗壮、抗倒伏的一类化学养料 | ＿＿能让庄稼的茎秆更结实，不容易倒。
 氮肥 | dàn féi | nitrogen fertilizer | 含氮的肥料 | ＿＿能让叶子长得又大又绿。
 复合肥 | fù hé féi | compound fertilizer | 同时含有几种养分的化肥 | 这种＿＿里同时含有氮、磷、钾三种养分。
 有机肥 | yǒu jī féi | organic fertilizer | 用动物粪便、植物残体等做的肥料 | 用＿＿种出的蔬菜价格比较高。
@@ -867,7 +867,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 开工 | kāi gōng | to start work | 工厂开始生产；工程开始建设 | 春节过后，工厂陆续＿＿了。 | 停产
 停产 | tíng chǎn | to halt production | 停止生产 | 因为原材料运不进来，工厂不得不＿＿。 | 开工
 作坊 | zuō fang | workshop (for crafts) | 手工制作东西的地方 | 这家小＿＿专门做手工布鞋，已经开了一百多年。
-加工厂 | jiā gōng chǎng | processing plant | 对原料进行加工的工厂 | 村里建了一个水果＿＿，把卖不完的水果做成果干。
+加工厂 | jiā gōng chǎng | processing plant | 把原料制作成成品的生产单位 | 村里建了一个水果＿＿，把卖不完的水果做成果干。
 质检 | zhì jiǎn | quality inspection | 检查产品的质量 | 每一件产品出厂前都要经过＿＿。
 次品 | cì pǐn | defective product | 质量不合格的产品 | 检查员把＿＿挑了出来，不让它出厂。
 `,
@@ -884,7 +884,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 削弱 | xuē ruò | to weaken | 使变弱 | 一连几年的干旱，大大＿＿了这个地区的农业生产能力。
 合作社 | hé zuò shè | co-operative | 大家合在一起经营的组织 | 村民们成立了养蜂＿＿，统一销售蜂蜜。
 家庭农场 | jiā tíng nóng chǎng | family farm | 由一家人经营的农场 | 他们一家承包了三百亩地，办起了＿＿。 | 种粮大户
-种粮大户 | zhòng liáng dà hù | large-scale grain grower | 种粮食很多的农户 | 他承包了一千多亩地，是村里有名的＿＿。 | 家庭农场
+种粮大户 | zhòng liáng dà hù | large-scale grain grower | 承包成片田地、产谷物很多的人家 | 他承包了一千多亩地，是村里有名的＿＿。 | 家庭农场
 `,
   },
 ];

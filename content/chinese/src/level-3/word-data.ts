@@ -44,7 +44,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 无聊 | wú liáo | bored | 没有意思 | 下雨天不能出去，在家里很＿＿。
 必要 | bì yào | necessary | 不能少的 | 这件事没有＿＿告诉他。
-并且 | bìng qiě | moreover | 而且 | 他会唱歌，＿＿唱得很好。
+并且 | bìng qiě | moreover | 而，还有，表示更进一步 | 他会唱歌，＿＿唱得很好。
 终点 | zhōng diǎn | terminus, finish | 最后到的地方 | 这辆车的＿＿是火车站，大家都要在那里下车。
 管 | guǎn | to bother about | 照看，过问 | 这是我的事，你别＿＿。
 由 | yóu | by (someone) | 归某人去做 | 这件事＿＿我来做。
@@ -64,7 +64,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 决定 | jué dìng | to decide | 拿定主意 | 我＿＿明年去中国学习。 | 选择 观点 赞成
 赞成 | zàn chéng | to approve | 同意 | 大家都＿＿这个计划。 | 支持 反对
 证明 | zhèng míng | to prove | 用事实说明是真的 | 你说他来过，有什么能＿＿吗？
-选票 | xuǎn piào | ballot | 选人时用的票 | 他得了一百张＿＿，当上了班长。
+选票 | xuǎn piào | ballot | 推举代表时填写的那张单子 | 他得了一百张＿＿，当上了班长。
 决不 | jué bù | never | 一定不 | 你放心，我＿＿会告诉别人的。
 观看 | guān kàn | to watch | 看 | 很多人来＿＿这场足球比赛。
 `,
@@ -87,7 +87,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["About and Whether", "关于和是否"],
     data: `
-决赛 | jué sài | final (match) | 最后决定名次的比赛 | 我们队进了＿＿，明天要和最好的队比赛。
+决赛 | jué sài | final (match) | 最后一场、定出冠亚军的比试 | 我们队进了＿＿，明天要和最好的队比赛。
 关于 | guān yú | about | 涉及 | 这是一本＿＿中国文化的书。 | 对于
 对于 | duì yú | as to | 说到某人或某事 | ＿＿这个问题，大家的意见不一样。 | 关于
 等于 | děng yú | to equal | 相等 | 二加三＿＿五。
@@ -132,7 +132,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Points of View", "看问题"],
     data: `
-观光 | guān guāng | to go sightseeing | 参观游览 | 每年有很多人来这里＿＿。
+观光 | guān guāng | to go sightseeing | 到外地去游览风景名胜 | 每年有很多人来这里＿＿。
 反问 | fǎn wèn | to ask back | 用问题来回答问题 | 他不说是也不说不是，＿＿我：“你说呢？”
 年终 | nián zhōng | end of the year | 一年的最后 | 公司＿＿会给大家发红包。
 终身 | zhōng shēn | lifelong | 一辈子 | 学习是＿＿的事。
@@ -184,7 +184,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 勇敢 | yǒng gǎn | brave | 不怕危险 | 他很＿＿，什么都不怕。
 敢 | gǎn | to dare | 有胆量 | 我不＿＿一个人晚上出门。
 粗心 | cū xīn | careless | 不仔细 | 他太＿＿了，又把名字写错了。 | 细心
-细心 | xì xīn | careful | 做事仔细 | 她做事很＿＿，从来不出错。 | 粗心 负责 耐心
+细心 | xì xīn | careful | 做事认真，不马虎 | 她做事很＿＿，从来不出错。 | 粗心 负责 耐心
 负责 | fù zé | responsible | 认真担当 | 他工作很＿＿，大家都放心。
 责任 | zé rèn | responsibility | 应该做好的事 | 做好自己的工作是每个人的＿＿。
 `,
@@ -192,7 +192,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Doing Things Well", "把事做好"],
     data: `
-通红 | tōng hóng | very red | 很红很红 | 他喝了酒，脸＿＿。
+通红 | tōng hóng | very red | 整个儿都是火一样的颜色 | 他喝了酒，脸＿＿。
 优美 | yōu měi | graceful | 好看，美 | 这里的风景十分＿＿。
 缺少 | quē shǎo | to lack | 不够，没有 | 这里＿＿水，草都黄了。
 特色 | tè sè | special feature | 特别的地方 | 这家饭馆的菜很有＿＿。
@@ -271,11 +271,11 @@ export const wordBatches: readonly LevelWordBatch[] = [
 互相 | hù xiāng | each other | 彼此 | 我们是好朋友，常常＿＿帮助。
 了解 | liǎo jiě | to know well | 知道得清楚 | 我跟他不熟，不太＿＿他。 | 理解
 理解 | lǐ jiě | to understand (someone) | 懂得别人的想法 | 我＿＿你的心情，换了我也会生气。 | 了解
-尊重 | zūn zhòng | to respect | 尊敬，看重 | 我们要＿＿别人的意见。 | 理解
+尊重 | zūn zhòng | to respect | 敬佩，看得起 | 我们要＿＿别人的意见。 | 理解
 原谅 | yuán liàng | to forgive | 不再责怪 | 对不起，请你＿＿我。 | 理解
 误会 | wù huì | to misunderstand | 理解错了别人的意思 | 你＿＿了，我不是这个意思。
 联系 | lián xì | to contact | 跟人接上关系 | 到了北京以后，请跟我＿＿。
-约会 | yuē huì | date, appointment | 约定的见面 | 今天晚上我有一个＿＿，不能和你吃饭了。
+约会 | yuē huì | date, appointment | 事先说好的见面 | 今天晚上我有一个＿＿，不能和你吃饭了。
 邀请 | yāo qǐng | to invite | 请人来 | 他＿＿我去他家吃饭。
 `,
   },
@@ -334,7 +334,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 亲自 | qīn zì | in person | 自己去做 | 这件事很重要，我要＿＿去办。 | 亲手 亲眼
 亲手 | qīn shǒu | with one's own hands | 用自己的手 | 这个蛋糕是我＿＿做的。 | 亲自
 亲眼 | qīn yǎn | with one's own eyes | 用自己的眼睛 | 我＿＿看见他拿了那本书。 | 亲自
-陪伴 | péi bàn | to keep company | 陪着 | 谢谢你一直＿＿我。
+陪伴 | péi bàn | to keep company | 跟在一起，不让对方孤单 | 谢谢你一直＿＿我。
 同伴 | tóng bàn | companion | 一起的人 | 他和＿＿们一起去爬山了。
 舞伴 | wǔ bàn | dance partner | 一起跳舞的人 | 她是我的＿＿，我们一起跳了三年舞。
 `,
@@ -357,7 +357,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Family Words", "家人的称呼"],
     data: `
-父子 | fù zǐ | father and son | 父亲和儿子 | 这对＿＿常常一起去踢球。 | 母子 父女
+父子 | fù zǐ | father and son | 爸爸和他的男孩 | 这对＿＿常常一起去踢球。 | 母子 父女
 母子 | mǔ zǐ | mother and son | 母亲和儿子 | 这对＿＿感情很好，儿子常常回家看妈妈。 | 父子 父女
 母语 | mǔ yǔ | mother tongue | 从小说的语言 | 我是在中国长大的，我的＿＿是中文。
 大叔 | dà shū | uncle (to an older man) | 对中年男子的称呼 | 路边有一个＿＿在卖水果。
@@ -390,12 +390,12 @@ export const wordBatches: readonly LevelWordBatch[] = [
 教育 | jiào yù | education | 培养和教导 | 父母都很重视孩子的＿＿。 | 成绩
 教室 | jiào shì | classroom | 上课的房间 | 下课了，学生们都走出了＿＿。
 教师 | jiào shī | teacher | 老师 | 他是一名中学＿＿。
-答案 | dá àn | answer | 问题的解答 | 这个问题的＿＿是什么？ | 回答
+答案 | dá àn | answer | 题目的正确结果 | 这个问题的＿＿是什么？ | 回答
 回答 | huí dá | to answer | 对问题说出意见 | 老师问了一个问题，没有人能＿＿。 | 答案
 成绩 | chéng jì | grades, results | 学习的结果 | 他学习很努力，＿＿一直很好。
 及格 | jí gé | to pass (a test) | 达到最低标准 | 这次考试我没有＿＿，只得了五十分。
-试卷 | shì juàn | exam paper | 考试用的卷子 | 考试结束了，请把＿＿交上来。
-年级 | nián jí | grade, year | 学校里按年分的级 | 我弟弟上小学三＿＿。
+试卷 | shì juàn | exam paper | 考场上印着题目的纸 | 考试结束了，请把＿＿交上来。
+年级 | nián jí | grade, year | 学校里按入学先后分的班次 | 我弟弟上小学三＿＿。
 历史 | lì shǐ | history | 过去的事 | 北京有三千多年的＿＿。
 `,
   },
@@ -410,7 +410,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 卷子 | juàn zi | test paper | 考试用的纸 | 老师正在看我们的＿＿。
 级 | jí | level | 等次 | 他已经通过了中文三＿＿考试。
 经历 | jīng lì | experience | 经过的事 | 这次旅行是一次难忘的＿＿。
-数学 | shù xué | mathematics | 研究数和形的学科 | 我的＿＿很好，考试常常得满分。
+数学 | shù xué | mathematics | 研究加减乘除、图形的科目 | 我的＿＿很好，考试常常得满分。
 专心 | zhuān xīn | attentive | 心思集中 | 上课的时候要＿＿听讲。
 `,
   },
@@ -418,7 +418,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     theme: ["Subjects", "学科"],
     data: `
 科学 | kē xué | science | 研究自然的学问 | 他很喜欢＿＿，常常看关于动物和星星的书。
-学科 | xué kē | subject | 学习的科目 | 数学是一门很重要的＿＿。
+学科 | xué kē | subject | 课堂上的一门门课程，如语文、物理 | 数学是一门很重要的＿＿。
 研究 | yán jiū | to research | 深入探求 | 他在大学＿＿中国历史。
 研究生 | yán jiū shēng | graduate student | 读硕士或博士的学生 | 他大学毕业以后，又当了三年＿＿。
 毕业 | bì yè | to graduate | 学完 | 他明年大学＿＿。
@@ -436,8 +436,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 分数 | fēn shù | score | 考试得的分 | 这次考试的＿＿出来了，我考了九十分。
 人数 | rén shù | number of people | 人的多少 | 我们班的＿＿是三十个。
 次数 | cì shù | number of times | 做了几次 | 他去中国的＿＿很多。
-毕业生 | bì yè shēng | graduate | 毕业的学生 | 今年这个大学有五千名＿＿。
-申请人 | shēn qǐng rén | applicant | 提出请求的人 | 这次有一百个＿＿，只能选十个。
+毕业生 | bì yè shēng | graduate | 修完全部课程、离开校园的人 | 今年这个大学有五千名＿＿。
+申请人 | shēn qǐng rén | applicant | 向上级提出要求的那一方 | 这次有一百个＿＿，只能选十个。
 得奖 | dé jiǎng | to win a prize | 得到奖 | 这次比赛，我们班有三个人＿＿了。
 研究所 | yán jiū suǒ | research institute | 做研究的地方 | 他大学毕业以后，在一个＿＿工作。
 握手 | wò shǒu | to shake hands | 两人手拿在一起 | 见面的时候，他们＿＿问好。
@@ -515,7 +515,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 发育 | fā yù | to grow (in body) | 身体长大 | 这个孩子＿＿得很好，长得很高。
 背景 | bèi jǐng | background | 后面的景物 | 这张照片的＿＿是长城。
 及早 | jí zǎo | as early as possible | 趁早 | 有病要＿＿去看医生。
-历史书 | lì shǐ shū | history book | 讲历史的书 | 他很喜欢看＿＿，知道很多过去的事。
+历史书 | lì shǐ shū | history book | 讲过去发生的事的读物 | 他很喜欢看＿＿，知道很多过去的事。
 专车 | zhuān chē | special car | 专门的车 | 公司有＿＿送我们去机场。
 `,
   },
@@ -527,7 +527,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 工资 | gōng zī | wages | 工作得到的钱 | 他的＿＿不高，一个月三千块。
 资料 | zī liào | materials, data | 用来参考的东西 | 我在网上找了很多＿＿。
 老板 | lǎo bǎn | boss | 公司或商店的主人 | 这家饭馆的＿＿人很好。 | 领导
-领导 | lǐng dǎo | leader | 带领大家的人 | 这件事要问一下我们的＿＿。 | 老板
+领导 | lǐng dǎo | leader | 带着大家干事的负责人 | 这件事要问一下我们的＿＿。 | 老板
 聘请 | pìn qǐng | to engage | 请人来工作 | 公司＿＿了三个外国专家。 | 招聘
 赚钱 | zhuàn qián | to earn money | 得到钱 | 他想多＿＿，给父母买一个大房子。
 退休 | tuì xiū | to retire | 老了不再工作 | 爷爷六十岁就＿＿了。
@@ -541,7 +541,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 实验 | shí yàn | experiment | 为了证明而做的试 | 我们今天在科学课上做了一个＿＿。
 考验 | kǎo yàn | trial, test | 用难事来试 | 这次比赛对我们是一个很大的＿＿。
 招手 | zhāo shǒu | to wave | 举手摇动 | 他在马路对面跟我＿＿。
-黑板 | hēi bǎn | blackboard | 教室里写字的板 | 老师在＿＿上写了几个字。
+黑板 | hēi bǎn | blackboard | 教室里老师用粉笔写字的那一块 | 老师在＿＿上写了几个字。
 带领 | dài lǐng | to lead | 在前面带着 | 老师＿＿学生们参观了工厂。
 导游 | dǎo yóu | tour guide | 带人游览的人 | ＿＿带我们去了很多景点。
 退 | tuì | to return (goods) | 还回去 | 这件衣服太小了，我想＿＿了。
@@ -560,14 +560,14 @@ export const wordBatches: readonly LevelWordBatch[] = [
 质量 | zhì liàng | quality | 好坏的程度 | 这双鞋很便宜，＿＿也很好。
 数量 | shù liàng | quantity | 多少 | 今年来这里旅游的人，＿＿比去年多。
 价格 | jià gé | price | 东西值的钱 | 这里的东西＿＿很便宜。
-值得 | zhí de | to be worth | 有价值 | 这本书很好，＿＿一看。
+值得 | zhí de | to be worth | 有意义，划算 | 这本书很好，＿＿一看。
 技术 | jì shù | technique | 做事的本领和方法 | 他的开车＿＿很好。
 `,
   },
   {
     theme: ["Companies", "企业"],
     data: `
-科技 | kē jì | science and technology | 科学和技术 | 有了＿＿，我们在家里也能看到全世界。
+科技 | kē jì | science and technology | 研究自然的学问和发明制造的本领 | 有了＿＿，我们在家里也能看到全世界。
 国际 | guó jì | international | 国家和国家之间 | 这是一个＿＿比赛，有很多国家的选手参加。
 实际 | shí jì | reality | 真实的情况 | 他看起来很年轻，＿＿上已经五十岁了。
 企业 | qǐ yè | enterprise | 公司 | 他在一家大＿＿工作。 | 工厂
@@ -591,7 +591,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 物品 | wù pǐn | article, item | 东西 | 请带好自己的＿＿下车。
 礼品 | lǐ pǐn | gift | 送人的东西 | 这家店卖很多＿＿，过节的时候人很多。
 大量 | dà liàng | a large amount | 很多 | 这个工厂每天用＿＿的水。
-技术员 | jì shù yuán | technician | 做技术工作的人 | 他是工厂的＿＿，有技术问题都找他。
+技术员 | jì shù yuán | technician | 掌握专门本领、做操作工作的职工 | 他是工厂的＿＿，有技术问题都找他。
 `,
   },
   {
@@ -606,7 +606,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 技能 | jì néng | skill | 做事的本领 | 学会一门＿＿很重要。
 美术 | měi shù | fine arts | 画画等艺术 | 他在＿＿馆看了很多有名的作品。
 交际 | jiāo jì | social contact | 跟人来往 | 他很会＿＿，朋友很多。
-厂长 | chǎng zhǎng | factory director | 工厂的领导 | 他是这个工厂的＿＿。
+厂长 | chǎng zhǎng | factory director | 管一座工场的负责人 | 他是这个工厂的＿＿。
 `,
   },
   {
@@ -707,8 +707,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 村 | cūn | village | 农民住在一起的地方 | 这个＿＿里只有一百个人。 | 小镇 城镇
 乡下 | xiāng xia | the country | 城市外面的地方 | 爷爷奶奶住在＿＿，那里空气很好。 | 农村 家乡 小镇 城镇 村
 家乡 | jiā xiāng | hometown | 自己出生长大的地方 | 我的＿＿在南方，冬天不太冷。
-城镇 | chéng zhèn | towns | 城市和镇 | 很多农村的人去＿＿里工作。 | 小镇
-小镇 | xiǎo zhèn | small town | 小的镇 | 他住在山边的一个＿＿上。
+城镇 | chéng zhèn | towns | 都市和乡里的小街市 | 很多农村的人去＿＿里工作。 | 小镇
+小镇 | xiǎo zhèn | small town | 不大的街市 | 他住在山边的一个＿＿上。
 经济 | jīng jì | economy | 国家的生产和花钱的情况 | 这几年这个国家的＿＿很好。
 富 | fù | rich | 钱多 | 他家很＿＿，有三个房子。
 增加 | zēng jiā | to increase | 变多 | 今年学中文的人＿＿了很多。
@@ -720,7 +720,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 减少 | jiǎn shǎo | to decrease | 变少 | 以前骑车的人很多，现在＿＿了。 | 下降
 下降 | xià jiàng | to fall | 往下落，变低 | 天冷了，气温＿＿了很多。 | 降低 减少
 降低 | jiàng dī | to lower | 使变低 | 商店＿＿了价格，买的人多了。 | 下降
-增长 | zēng zhǎng | to grow | 增加，变大 | 这几年，城市变大了，人口＿＿得很快。 | 增多
+增长 | zēng zhǎng | to grow | 变多，变大 | 这几年，城市变大了，人口＿＿得很快。 | 增多
 增多 | zēng duō | to become more | 变多 | 到了春天，来公园的人＿＿了。 | 增长
 减轻 | jiǎn qīng | to ease | 变轻 | 吃了药以后，他的病＿＿了。
 降温 | jiàng wēn | (temperature) to drop | 温度变低 | 明天要＿＿了，多穿点衣服。
@@ -734,7 +734,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 法院 | fǎ yuàn | court | 处理法律案子的地方 | 这件事他们要去＿＿解决。
 守法 | shǒu fǎ | law-abiding | 按法律做事 | 每个市民都应该＿＿。
-合法 | hé fǎ | legal | 合乎法律 | 他做的生意是＿＿的。
+合法 | hé fǎ | legal | 守规矩，按照国家条文办事 | 他做的生意是＿＿的。
 方法 | fāng fǎ | method | 做事的方式 | 学中文有很多好＿＿。 | 办法 想法
 办法 | bàn fǎ | way, means | 处理事情的方式 | 这个问题我没有＿＿解决。 | 方法
 想法 | xiǎng fǎ | idea | 想出来的意见 | 你有什么好＿＿？ | 看法 方法
@@ -748,7 +748,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     theme: ["Sharing", "共享"],
     data: `
 共享 | gòng xiǎng | to share | 大家一起用 | 这是＿＿单车，大家都可以骑。
-分享 | fēn xiǎng | to share (with others) | 和别人一起享受 | 他把蛋糕拿出来，和大家一起＿＿。
+分享 | fēn xiǎng | to share (with others) | 把自己的好东西给别人一起用、一起感受 | 他把蛋糕拿出来，和大家一起＿＿。
 一共 | yī gòng | altogether | 合起来 | 这些东西＿＿多少钱？
 座 | zuò | (measure word for mountains, buildings) | 用于山和楼 | 前面有一＿＿大山。
 位 | wèi | (polite measure word for people) | 用于人，表示尊敬 | 这＿＿是我们的新老师。
@@ -765,7 +765,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 民间 | mín jiān | folk | 老百姓中间 | 这是一个中国＿＿故事。
 公民 | gōng mín | citizen | 有一个国家国籍的人 | 他是中国＿＿，有中国护照。
 选民 | xuǎn mín | voter | 有选举权的人 | 很多＿＿都选了他。 | 公民
-罚单 | fá dān | ticket (for a fine) | 罚款的单子 | 他把车停在不能停的地方，收到了一张＿＿。
+罚单 | fá dān | ticket (for a fine) | 写着该交多少钱的处分通知 | 他把车停在不能停的地方，收到了一张＿＿。
 警方 | jǐng fāng | the police | 警察那一方 | ＿＿正在调查这件事。
 危害 | wēi hài | to harm | 伤害 | 喝太多酒会＿＿身体健康。
 规划 | guī huà | plan | 长远的计划 | 政府做了城市的＿＿。
@@ -827,8 +827,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 沙子 | shā zi | sand | 很小很小的石头 | 孩子们在海边玩＿＿。
 沙发 | shā fā | sofa | 很软的长椅子 | 他坐在＿＿上看电视。
 雾 | wù | fog | 空中的小水点 | 今天＿＿很大，看不清前面的路。
-雾天 | wù tiān | foggy day | 有雾的日子 | ＿＿开车要慢一点。
-火灾 | huǒ zāi | fire (disaster) | 着火的灾难 | 这个楼里发生了＿＿，大家都跑了出来。
+雾天 | wù tiān | foggy day | 白茫茫、看不远的时候 | ＿＿开车要慢一点。
+火灾 | huǒ zāi | fire (disaster) | 着起大的烈焰造成的祸害 | 这个楼里发生了＿＿，大家都跑了出来。
 野生 | yě shēng | wild | 在自然里自己长大的 | 这里有很多＿＿动物。
 植树 | zhí shù | to plant trees | 把小树放进土里 | 春天我们去山上＿＿。
 野外 | yě wài | the outdoors | 城市外面的自然地方 | 周六我们去＿＿玩。 | 森林
@@ -840,8 +840,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 地震 | dì zhèn | earthquake | 地下发生的很大的动 | 发生＿＿的时候，楼都在动。
 暴雨 | bào yǔ | rainstorm | 很大的雨 | 昨天下了一场＿＿，路上都是水。 | 风暴
 风暴 | fēng bào | storm | 很大的风 | 海上有＿＿，船不能出去。 | 暴雨
-汽油 | qì yóu | petrol | 汽车用的油 | 车里没有＿＿了，要去加油。 | 石油
-石油 | shí yóu | crude oil | 地下的黑色的油 | 这个国家有很多＿＿，经济很好。 | 汽油 煤
+汽油 | qì yóu | petrol | 轿车加的燃料 | 车里没有＿＿了，要去加油。 | 石油
+石油 | shí yóu | crude oil | 地下开采出来的黑色燃料 | 这个国家有很多＿＿，经济很好。 | 汽油 煤
 煤 | méi | coal | 可以生火的黑石头 | 以前冬天，人们用＿＿来让房子变暖。
 汽水 | qì shuǐ | soda | 有气的甜水 | 夏天他喜欢喝冰＿＿。
 暴力 | bào lì | violence | 打人这样的行为 | 电视上有太多＿＿，孩子不要看。
@@ -861,7 +861,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 伤心 | shāng xīn | sad | 心里很难过 | 朋友走了，他很＿＿。
 救 | jiù | to save | 帮人离开危险 | 他在河里大叫：“＿＿人啊！”
 救护车 | jiù hù chē | ambulance | 送病人去医院的车 | 他伤得很重，我们马上叫了＿＿。
-伤口 | shāng kǒu | wound | 身上伤到的地方 | 他的手上有一个小＿＿。
+伤口 | shāng kǒu | wound | 皮肉破了的地方 | 他的手上有一个小＿＿。
 `,
   },
   {
@@ -873,7 +873,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 水源 | shuǐ yuán | water source | 水从这里来的地方 | 这条河是这个城市的＿＿。
 保留 | bǎo liú | to preserve | 留下来不改 | 这个老房子被＿＿了下来。
 污水 | wū shuǐ | waste water | 用过的不干净的水 | 工厂不能把＿＿放进河里。
-植树节 | zhí shù jié | Arbor Day | 三月里大家一起植树的节日 | 每年三月有＿＿，学校带我们去山上。
+植树节 | zhí shù jié | Arbor Day | 三月里大家一起栽小苗的日子 | 每年三月有＿＿，学校带我们去山上。
 沙尘 | shā chén | sand and dust | 风带来的沙子和土 | 春天这里常有＿＿，空气不好。
 救火 | jiù huǒ | to fight a fire | 让大火停下来 | 楼里着火了，大家都去＿＿。
 野花 | yě huā | wildflower | 野外自己长的花 | 春天，山上开满了＿＿。
@@ -946,7 +946,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 系统 | xì tǒng | system | 成套的整体 | 我的电脑＿＿太老了，要换新的。 | 版本
 版本 | bǎn běn | version | 同一个东西不同的样子 | 这个软件出了新＿＿。
 功能 | gōng néng | function | 能做的事 | 这个手机有很多＿＿，还可以照相。
-安装 | ān zhuāng | to install | 装上去 | 我在电脑上＿＿了一个新软件。
+安装 | ān zhuāng | to install | 固定到位，让它能用 | 我在电脑上＿＿了一个新软件。
 修 | xiū | to repair | 把坏的弄好 | 我的车坏了，要去＿＿一下。
 卡 | kǎ | card | 硬纸片 | 我的＿＿里没有钱了。
 坏 | huài | broken | 不好了，不能用了 | 这个苹果＿＿了，不能吃了。 | 修
@@ -974,7 +974,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 录用 | lù yòng | to hire | 公司收人工作 | 他被这家公司＿＿了。
 网民 | wǎng mín | internet user | 上网的人 | 中国有很多＿＿。
-存钱 | cún qián | to save money | 把钱存起来 | 为了买车，他每个月都＿＿。 | 登山
+存钱 | cún qián | to save money | 把钞票放进储蓄里攒着 | 为了买车，他每个月都＿＿。 | 登山
 登山 | dēng shān | to climb mountains | 爬山 | 周六我们去＿＿。
 幕后 | mù hòu | behind the scenes | 不在前面的地方 | 他在＿＿帮了很多忙。
 录音 | lù yīn | to record sound | 把声音录下来 | 老师上课的时候，我用手机＿＿。
@@ -993,7 +993,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 账单 | zhàng dān | bill | 要给钱的单子 | 这个月的电话＿＿是一百块。
 存在 | cún zài | to exist | 有 | 这个问题一直＿＿。
 池子 | chí zi | pond | 放水的地方 | 公园里有一个＿＿，里面有很多鱼。 | 游泳池
-游泳池 | yóu yǒng chí | swimming pool | 游泳的地方 | 夏天我们常去＿＿游泳。 | 池子
+游泳池 | yóu yǒng chí | swimming pool | 人工修的供人在水里活动的地方 | 夏天我们常去＿＿游泳。 | 池子
 充满 | chōng mǎn | full of | 都是 | 房间里＿＿了笑声。
 电器 | diàn qì | electrical appliance | 用电的机器 | 这家商店卖冰箱和电视这样的＿＿。
 乐器 | yuè qì | musical instrument | 弹奏的东西 | 你会什么＿＿？
@@ -1002,7 +1002,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Software at Work", "工作中的软件"],
     data: `
-程序员 | chéng xù yuán | programmer | 写程序的人 | 他是一名＿＿，在电脑公司工作。
+程序员 | chéng xù yuán | programmer | 编写电脑代码的工作者 | 他是一名＿＿，在电脑公司工作。
 统计 | tǒng jì | to count up | 把数字加起来看 | 公司每个月都要＿＿一下卖了多少东西。
 器材 | qì cái | equipment | 用的机器和东西 | 学校买了很多体育＿＿。
 功夫 | gōng fu | kung fu | 中国武术 | 他会中国＿＿。
@@ -1032,7 +1032,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Smart Living", "智能生活"],
     data: `
-机器人 | jī qì rén | robot | 像人的机器 | 这个＿＿会说话，还会走路。
+机器人 | jī qì rén | robot | 能自动做事、外形常模仿我们的装置 | 这个＿＿会说话，还会走路。
 网速 | wǎng sù | internet speed | 上网的速度 | 这里的＿＿很快。 | 信号
 频率 | pín lǜ | frequency | 次数 | 他运动的＿＿是一个星期三次。
 卡通 | kǎ tōng | cartoon | 动画片 | 孩子们都喜欢看＿＿。
@@ -1047,9 +1047,9 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Culture", "文化"],
     data: `
-传统 | chuán tǒng | tradition | 一代一代传下来的东西 | 春节是中国的＿＿节日。 | 风俗 古老 民族
+传统 | chuán tǒng | tradition | 一代一代留下来的习俗和做法 | 春节是中国的＿＿节日。 | 风俗 古老 民族
 艺术 | yì shù | art | 画画、音乐这样的东西 | 他很喜欢＿＿，常常去看画。
-京剧 | jīng jù | Peking opera | 中国北京的一种戏 | 爷爷喜欢听＿＿。
+京剧 | jīng jù | Peking opera | 首都形成的一种传统戏曲，脸谱很有名 | 爷爷喜欢听＿＿。
 博物馆 | bó wù guǎn | museum | 放老东西给人看的地方 | 我们在＿＿里看了很多很老的东西。 | 展览
 展览 | zhǎn lǎn | exhibition | 把东西放出来给人看 | 这个＿＿很有意思，来看的人很多。
 民族 | mín zú | ethnic group | 有同样文化的一群人 | 中国有五十六个＿＿。
@@ -1062,7 +1062,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["The Arts", "艺术"],
     data: `
-艺术家 | yì shù jiā | artist | 做艺术的人 | 他是一位有名的＿＿。
+艺术家 | yì shù jiā | artist | 从事绘画、音乐等创作的大师 | 他是一位有名的＿＿。
 剧场 | jù chǎng | theatre | 看戏的地方 | 今天晚上我们去＿＿看话剧。
 电视剧 | diàn shì jù | TV series | 电视上的故事 | 妈妈每天晚上看＿＿。 | 话剧
 话剧 | huà jù | stage play | 只说不唱的戏 | 学生们在学校演了一个＿＿。 | 电视剧
@@ -1070,7 +1070,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 发展 | fā zhǎn | to develop | 变大变好 | 这个城市＿＿得很快。
 游览 | yóu lǎn | to tour | 到处看看 | 我们＿＿了这个古老的城市。
 家族 | jiā zú | clan | 同一家的人 | 他们＿＿里有很多医生。
-古诗 | gǔ shī | classical poem | 很老的诗 | 我会背很多中国＿＿。
+古诗 | gǔ shī | classical poem | 很早以前的人写的韵文 | 我会背很多中国＿＿。
 传说 | chuán shuō | legend | 很久以前传下来的故事 | 这是一个关于龙的＿＿。
 `,
   },
@@ -1086,7 +1086,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 艺人 | yì rén | entertainer | 唱歌演戏的人 | 他是一个很有名的＿＿。 | 诗人 古人
 剧本 | jù běn | script | 演戏用的书 | 他写了一个电影＿＿。
 博客 | bó kè | blog | 网上的日记 | 他每天在网上写＿＿。
-古画 | gǔ huà | old painting | 很老的画 | 这张＿＿有一千年了。
+古画 | gǔ huà | old painting | 很早以前的人留下的绘制作品 | 这张＿＿有一千年了。
 `,
   },
   {
@@ -1094,24 +1094,24 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 画 | huà | to paint | 用笔描出图来 | 他＿＿了一只小猫。
 画家 | huà jiā | painter | 画画的人 | 这位＿＿画的山水很有名。
-琴声 | qín shēng | sound of an instrument | 弹琴的声音 | 我听到了好听的＿＿。
+琴声 | qín shēng | sound of an instrument | 弹奏乐器发出的乐音 | 我听到了好听的＿＿。
 画笔 | huà bǐ | paintbrush | 画画用的笔 | 他买了一支新＿＿。
 演奏 | yǎn zòu | to perform (music) | 用乐器表演 | 他在音乐会上＿＿了一个小时。
 节奏 | jié zòu | rhythm | 音乐的快慢 | 这个音乐的＿＿很快。
 龙 | lóng | dragon | 中国传说里的动物 | 中国传说里的＿＿会飞。
 画画 | huà huà | to draw | 画图 | 我的爱好是＿＿。 | 演奏
 图画 | tú huà | picture | 画出来的东西 | 这本书里有很多＿＿。 | 动画
-动画 | dòng huà | animation | 会动的画 | 孩子们喜欢看＿＿片。
+动画 | dòng huà | animation | 一张张图连起来放、像活了一样的片子 | 孩子们喜欢看＿＿片。
 `,
   },
   {
     theme: ["Temples and Palaces", "庙和宫"],
     data: `
-故宫 | gù gōng | the Forbidden City | 北京古老的皇宫 | 我们去北京的时候参观了＿＿。
+故宫 | gù gōng | the Forbidden City | 北京古老的皇家建筑群 | 我们去北京的时候参观了＿＿。
 庙 | miào | temple | 敬神的地方 | 山上有一个很老的＿＿。
-庙会 | miào huì | temple fair | 节日时在庙里或庙旁办的热闹的集市 | 过年的时候，庙里有＿＿，人很多。
+庙会 | miào huì | temple fair | 节日时在寺院附近办的热闹集市 | 过年的时候，庙里有＿＿，人很多。
 纪念 | jì niàn | to commemorate | 记住 | 我们拍了一张照片做＿＿。 | 纪念品
-纪念品 | jì niàn pǐn | souvenir | 带回去纪念的东西 | 我在北京买了很多＿＿。 | 纪念
+纪念品 | jì niàn pǐn | souvenir | 带回去留作回忆的东西 | 我在北京买了很多＿＿。 | 纪念
 念 | niàn | to read aloud | 读出来 | 请你把这段话＿＿给大家听。
 想念 | xiǎng niàn | to miss | 常常想 | 我很＿＿家乡的朋友。
 庆祝 | qìng zhù | to celebrate | 为好事开心地纪念 | 我们一起＿＿他的生日。
@@ -1190,8 +1190,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 货币 | huò bì | currency | 钱 | 每个国家都有自己的＿＿。 | 硬币
 硬币 | yìng bì | coin | 硬的钱 | 他口袋里有很多＿＿。
 折扣 | zhé kòu | discount | 降低的价 | 买两件可以有＿＿吗？
-免税 | miǎn shuì | tax-free | 不用交税 | 机场里有＿＿店。
-银色 | yín sè | silver | 像银一样的颜色 | 他买了一辆＿＿的车。
+免税 | miǎn shuì | tax-free | 不用缴纳赋款 | 机场里有＿＿店。
+银色 | yín sè | silver | 一种像白金属那样发亮的灰白 | 他买了一辆＿＿的车。
 `,
   },
   {
@@ -1280,7 +1280,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 邮费 | yóu fèi | postage | 寄东西的钱 | 这个包的＿＿是十块。
 品牌 | pǐn pái | brand | 商品的名字 | 这个＿＿的衣服很贵。
 预付 | yù fù | to pay in advance | 先付钱 | 住酒店要＿＿一半的钱。
-银行卡 | yín háng kǎ | bank card | 银行的卡 | 我用＿＿付了钱。
+银行卡 | yín háng kǎ | bank card | 存取钞票、刷付用的小塑料片 | 我用＿＿付了钱。
 订购 | dìng gòu | to order | 订下来买 | 我在网上＿＿了一张桌子。
 `,
   },
@@ -1384,7 +1384,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 夜里 | yè li | at night | 晚上 | ＿＿下了一场大雨。
 肥 | féi | fatty | 油多 | 这块肉太＿＿了，我不想吃。
 宠物 | chǒng wù | pet | 家里养的小动物 | 他的＿＿是一只小狗。
-抽烟 | chōu yān | to smoke | 吸烟 | 这里不能＿＿。
+抽烟 | chōu yān | to smoke | 点着纸卷里的干草叶来吸，对健康有害 | 这里不能＿＿。
 散心 | sàn xīn | to take one's mind off things | 出去走走让心情变好 | 他心情不好，出去＿＿了。
 减肥 | jiǎn féi | to lose weight | 让自己变瘦 | 她想＿＿，所以晚饭吃得很少。
 `,
@@ -1426,7 +1426,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 午夜 | wǔ yè | midnight | 夜里十二点 | 他工作到＿＿才睡。
 烟雾 | yān wù | smoke | 烟和雾 | 城市里都是＿＿，看不清楼。
 肥料 | féi liào | fertiliser | 让地里的东西长好的东西 | 农民给菜地上＿＿。
-教养 | jiào yǎng | upbringing, good manners | 从小受到的教育和养成的礼貌 | 这个孩子很有＿＿。
+教养 | jiào yǎng | upbringing, good manners | 从小受到的熏陶和形成的礼貌 | 这个孩子很有＿＿。
 养老 | yǎng lǎo | to live in retirement; to provide for the aged | 年老后不再工作，安心生活；照顾老人 | 爷爷奶奶住在＿＿院里。
 散会 | sàn huì | to end a meeting | 会议结束 | 时间到了，＿＿！
 懒散 | lǎn sàn | sluggish | 懒，不认真 | 他做事很＿＿。
@@ -1456,7 +1456,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 夜色 | yè sè | the night | 夜里的样子 | ＿＿中的城市很美。
 熬过 | áo guò | to pull through | 很难也过去了 | 最难的时候他们都＿＿来了。
 肥大 | féi dà | baggy | 很大 | 这件衣服太＿＿了。
-宠物店 | chǒng wù diàn | pet shop | 卖宠物的店 | 我在＿＿买了一只小猫。
+宠物店 | chǒng wù diàn | pet shop | 卖小猫小狗等的地方 | 我在＿＿买了一只小猫。
 抽奖 | chōu jiǎng | lottery draw | 拿号码看能不能得奖 | 他在商店＿＿，得了一个电视。
 养花 | yǎng huā | to grow flowers | 照顾花 | 奶奶喜欢＿＿，家里有很多花。
 夜间 | yè jiān | at night | 夜里 | 这家店＿＿也开门。

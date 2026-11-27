@@ -130,15 +130,15 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Wax and Candles", "蜡和蜡烛"],
     data: `
 蜡烛 | là zhú | candle | 用蜡做成的、点着可以照明的东西 | 停电了，妈妈点起一支＿＿，屋子里一下子亮了。
-蜡笔 | là bǐ | crayon | 用蜡和颜料做成的画画用的笔 | 弟弟用彩色的＿＿画了一个太阳和一座小房子。
-蜡像 | là xiàng | wax figure | 用蜡做成的人像 | 博物馆里的＿＿做得和真人一模一样，很多人站在旁边拍照。
+蜡笔 | là bǐ | crayon | 孩子画画用的油性彩色棒 | 弟弟用彩色的＿＿画了一个太阳和一座小房子。
+蜡像 | là xiàng | wax figure | 用油脂类材料塑成、跟真人一模一样的雕塑 | 博物馆里的＿＿做得和真人一模一样，很多人站在旁边拍照。
 石蜡 | shí là | paraffin wax | 从石油里提取出来的蜡 | 现在很多蜡烛是用＿＿做的，而不是用蜂蜡做的。
 蜂蜡 | fēng là | beeswax | 蜜蜂身体里分泌出来的蜡 | 蜜蜂用＿＿造出一个个六边形的小格子，用来存放蜂蜜。
 打蜡 | dǎ là | to wax (a floor or car) | 在东西的表面涂上一层蜡 | 给木地板＿＿以后，地板又亮又滑。
 蜡黄 | là huáng | waxen, sallow | 像蜡一样的黄色，多用来说脸色不好 | 他病了好几天，脸色＿＿，一点精神也没有。
 烛光 | zhú guāng | candlelight | 蜡烛发出的光 | 生日蛋糕上的＿＿照着每个人的笑脸。
 烛台 | zhú tái | candlestick | 放蜡烛的架子 | 桌子上放着一个铜做的＿＿，上面插着三支蜡烛。
-蜡染 | là rǎn | batik | 先用蜡在布上画花纹再染色的手艺 | ＿＿是贵州一些少数民族的传统手艺，染好以后把蜡去掉，布上就出现了白色的花纹。
+蜡染 | là rǎn | batik | 先在布上用蜂油画花纹再浸色的手艺 | ＿＿是贵州一些少数民族的传统手艺，染好以后把蜡去掉，布上就出现了白色的花纹。
 `,
   },
   {
@@ -149,7 +149,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 染坊 | rǎn fáng | dye house | 旧时给布染色的作坊 | 过去镇上有一家＿＿，河边常常晒满了刚染好的蓝布。
 染料 | rǎn liào | dye | 用来给东西着色的材料 | 古人用植物的根和叶子做＿＿，给布染上蓝色和红色。
 染色 | rǎn sè | to dye | 给东西着上颜色 | 这些羊毛先洗干净，再＿＿，然后才能织成彩色的毛衣。
-蓝印花布 | lán yìn huā bù | blue calico | 一种蓝底白花的传统印花布 | 江南水乡的老人喜欢用蓝底白花的＿＿做头巾和衣服。
+蓝印花布 | lán yìn huā bù | blue calico | 一种靛青底、白色图案的传统土织物 | 江南水乡的老人喜欢用蓝底白花的＿＿做头巾和衣服。
 浸泡 | jìn pào | to soak | 放在水或别的液体里泡着 | 染布之前，要先把布放在清水里＿＿一夜。
 浸透 | jìn tòu | to soak through | 液体完全进到里面 | 大雨把他的衣服＿＿了，连里面的衬衫都是湿的。
 布料 | bù liào | cloth, fabric | 做衣服等用的布 | 这种＿＿又软又透气，很适合做夏天的衣服。
@@ -179,7 +179,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 葫芦丝 | hú lu sī | hulusi, gourd flute | 一种用葫芦做的吹奏乐器 | 她用＿＿吹了一首云南民歌，声音柔和好听。
 芦花 | lú huā | reed catkins | 芦苇的花，白色，像毛一样 | 秋天，河边的＿＿开了，远远看去白茫茫的一片。
 藤编 | téng biān | rattan weaving | 用藤条编东西的手艺 | ＿＿的篮子和椅子用的是植物的藤条，又轻又结实。
-藤椅 | téng yǐ | rattan chair | 用藤条编成的椅子 | 夏天，爷爷喜欢坐在院子里的＿＿上乘凉。
+藤椅 | téng yǐ | rattan chair | 用柔韧枝条编成的座位 | 夏天，爷爷喜欢坐在院子里的＿＿上乘凉。
 藤条 | téng tiáo | rattan cane | 藤的长茎 | 工人把＿＿泡软以后，才能把它弯成各种形状。
 竹编 | zhú biān | bamboo weaving | 用细竹条编东西的手艺 | 这个小镇的＿＿很有名，竹篮、竹席、竹灯笼都编得十分精巧。
 草编 | cǎo biān | straw weaving | 以草为材料的编织手艺 | 农民用晒干的麦子茎做＿＿，编出了草帽和草鞋。
@@ -189,8 +189,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Umbrellas and Silk Floss", "伞和绵"],
     data: `
-雨伞 | yǔ sǎn | umbrella | 下雨时挡雨用的伞 | 天气预报说下午有雨，出门别忘了带＿＿。
-油纸伞 | yóu zhǐ sǎn | oil-paper umbrella | 用竹子和涂了桐油的纸做成的伞 | 这把＿＿的伞面是纸做的，刷了桐油以后就不怕雨了。
+雨伞 | yǔ sǎn | umbrella | 遮挡天上落水用的撑开工具 | 天气预报说下午有雨，出门别忘了带＿＿。
+油纸伞 | yóu zhǐ sǎn | oil-paper umbrella | 用竹骨和刷过防水涂料的棉皮做成的遮挡用具 | 这把＿＿的伞面是纸做的，刷了桐油以后就不怕雨了。
 降落伞 | jiàng luò sǎn | parachute | 让人或东西从高空慢慢落下来的伞 | 飞行员打开＿＿，安全地落到了地面上。
 遮阳伞 | zhē yáng sǎn | sunshade, parasol | 挡太阳的伞 | 海边的沙滩上，撑着一把把彩色的＿＿。
 打伞 | dǎ sǎn | to hold up an umbrella | 把伞撑开举着 | 雨下得不大，他没有＿＿，就这样走回了家。
@@ -208,8 +208,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 饭盒 | fàn hé | lunch box | 装饭菜的盒子 | 中午，他打开＿＿，里面有米饭和两个菜。
 礼盒 | lǐ hé | gift box | 装礼物的漂亮盒子 | 中秋节前，商店里摆满了装着月饼的＿＿。
 铅笔盒 | qiān bǐ hé | pencil case | 装铅笔、橡皮等文具的盒子 | 开学前，妈妈给我买了一个新＿＿，里面能放铅笔、橡皮和尺子。
-首饰盒 | shǒu shì hé | jewellery box | 放首饰的盒子 | 妈妈把项链和耳环放进了＿＿里。
-纸浆 | zhǐ jiāng | paper pulp | 造纸用的浆 | 造纸厂把木头打碎、煮烂，做成＿＿，再用它做成纸。
+首饰盒 | shǒu shì hé | jewellery box | 收藏项链、戒指的小匣子 | 妈妈把项链和耳环放进了＿＿里。
+纸浆 | zhǐ jiāng | paper pulp | 木头、竹子打碎泡成的糊，用来抄制书写用品 | 造纸厂把木头打碎、煮烂，做成＿＿，再用它做成纸。
 豆浆 | dòu jiāng | soy milk | 黄豆加水磨成的浆 | 早饭他喝了一杯热＿＿，吃了两根油条。
 泥浆 | ní jiāng | mud, slurry | 泥和水混在一起的浆 | 大雨过后，工地上到处都是＿＿，鞋子一踩就陷进去了。
 糖浆 | táng jiāng | syrup | 糖和水熬成的浓液体 | 他咳嗽了，医生给他开了一瓶止咳＿＿。
@@ -222,13 +222,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 枕头 | zhěn tou | pillow | 睡觉时放在头下面的软东西 | 这个＿＿太高了，我睡得很不舒服。
 枕巾 | zhěn jīn | pillow towel | 铺在枕头上的毛巾 | 奶奶在枕头上铺了一块绣着花的＿＿。
 枕套 | zhěn tào | pillowcase | 套在枕头外面的布套 | 把＿＿拉开，就能把里面的枕芯拿出来晒一晒。
-瓷枕 | cí zhěn | porcelain pillow | 用瓷做的枕头 | 古代有人夏天用＿＿睡觉，因为它摸起来很凉。
+瓷枕 | cí zhěn | porcelain pillow | 用陶土烧成、睡觉垫头的硬物 | 古代有人夏天用＿＿睡觉，因为它摸起来很凉。
 毛巾 | máo jīn | towel | 擦脸、擦身体用的织物 | 游泳以后，他用一条大＿＿把身上的水擦干。
 围巾 | wéi jīn | scarf | 围在颈部保暖的织物 | 天冷了，妈妈用毛线给我织了一条红色的＿＿。
 头巾 | tóu jīn | headscarf | 包在头上的布 | 草原上风大，牧民的妻子用＿＿把头包起来。
 纸巾 | zhǐ jīn | tissue | 擦东西用的软纸 | 他感冒了，一直流鼻涕，用完了一大包＿＿。
 餐巾 | cān jīn | napkin | 吃饭时用的布或纸，可以擦嘴，也可以防止弄脏衣服 | 在西餐厅吃饭，可以先把＿＿铺在腿上。
-丝巾 | sī jīn | silk scarf | 用丝织成的围巾 | 这条＿＿是用真丝织的，又薄又滑。 | 围巾
+丝巾 | sī jīn | silk scarf | 用蚕吐的细线织成的围脖布 | 这条＿＿是用真丝织的，又薄又滑。 | 围巾
 `,
   },
   {
@@ -333,7 +333,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 门神 | mén shén | door gods | 贴在大门上、守护家门的神像 | 过年时，有些人家在大门上贴两张＿＿，希望全家平安。
 福字 | fú zì | the character for good fortune | 写着“福”的红纸 | 春节时，很多人家把＿＿倒着贴，意思是“福到了”。
 瑞雪 | ruì xuě | timely snow | 冬天下的及时的大雪 | 农民说“＿＿兆丰年”，冬天下大雪，第二年的庄稼往往长得好。
-碎碎平安 | suì suì píng ān | broken pieces bring peace | 打破东西时说的吉利话，“碎”和“岁”同音 | 过年时不小心打破了一个碗，奶奶马上笑着说：“＿＿！”
+碎碎平安 | suì suì píng ān | broken pieces bring peace | 打破东西时说的吉利话，取“岁岁”的谐音 | 过年时不小心打破了一个碗，奶奶马上笑着说：“＿＿！”
 `,
   },
   {
@@ -344,7 +344,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 糖画 | táng huà | sugar painting | 用熬化的糖在石板上画出的图案 | 老人把熬化的糖倒在石板上，画出一条龙，这就是＿＿。
 面塑 | miàn sù | dough figurines | 用面团捏成人物、动物的手艺 | ＿＿艺人用彩色的面团，几分钟就捏出了一个孙悟空。
 唐三彩 | táng sān cǎi | Tang tri-coloured pottery | 唐代一种以黄、绿、白为主色的陶器 | ＿＿是唐代的陶器，多用黄、绿、白三种颜色。
-紫砂壶 | zǐ shā hú | purple clay teapot | 用紫砂泥做的茶壶 | 江苏宜兴出产的＿＿很有名，用它泡茶，茶香不容易散。
+紫砂壶 | zǐ shā hú | purple clay teapot | 用宜兴特产泥料做的泡茶器具 | 江苏宜兴出产的＿＿很有名，用它泡茶，茶香不容易散。
 抖空竹 | dǒu kōng zhú | to spin a diabolo | 用绳子让空竹转动并发出响声的游戏 | 公园里，几位老人正在＿＿，空竹转得飞快，还发出好听的声音。
 景泰蓝 | jǐng tài lán | cloisonné | 一种在铜器上做花纹、再填上彩色釉料烧成的工艺品 | ＿＿是北京有名的工艺品，多用蓝色，所以名字里有一个“蓝”字。
 苏绣 | sū xiù | Suzhou embroidery | 苏州一带的刺绣 | ＿＿是苏州一带的刺绣，针法细密，有的作品两面都能看。
@@ -376,7 +376,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 身躯 | shēn qū | body, frame | 人的身体 | 他拖着疲倦的＿＿，慢慢地走回了家。
 躯干 | qū gàn | torso, trunk | 身体除了头和四肢以外的部分 | 人的身体可以分成头、＿＿和四肢三个部分。
 手掌 | shǒu zhǎng | palm | 手腕以下、手指以上的部分 | 他把一颗小石子放在＿＿上，让大家看。
-腹肌 | fù jī | abdominal muscles | 肚子上的肌肉 | 他每天做仰卧起坐，练出了结实的＿＿。
+腹肌 | fù jī | abdominal muscles | 肚子上的一块块肉 | 他每天做仰卧起坐，练出了结实的＿＿。
 韧带 | rèn dài | ligament | 连接骨头的结实的组织 | 他踢球时拉伤了膝盖的＿＿，要休息一个月。
 脚尖 | jiǎo jiān | tip of the toes | 脚的最前面的部分 | 跳芭蕾舞的时候，演员常常用＿＿站立。
 脚跟 | jiǎo gēn | heel; footing | 脚的后部；比喻立足的地方 | 他刚到新公司，还没站稳＿＿，所以做事很小心。
@@ -402,10 +402,10 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 木棍 | mù gùn | wooden stick | 木头做的棍子 | 爷爷走山路的时候，手里总是拿着一根＿＿，帮助自己走路。 | 竹竿
 竹竿 | zhú gān | bamboo pole | 用竹子的主干做成的长棍 | 奶奶在院子里架起一根长＿＿，把洗好的衣服挂在上面晒。 | 木棍
-钓竿 | diào gān | fishing rod | 钓鱼用的竿 | 他拿着＿＿坐在湖边，一个上午钓了三条鱼。
-撑竿跳高 | chēng gān tiào gāo | pole vault | 用一根长竿撑地、跳过横杆的运动 | ＿＿运动员拿着长竿快速助跑，然后跳过高高的横杆。
+钓竿 | diào gān | fishing rod | 捉鱼时挂线挂饵的长杆 | 他拿着＿＿坐在湖边，一个上午钓了三条鱼。
+撑竿跳高 | chēng gān tiào gāo | pole vault | 握着长杆借力越过横梁的田径项目 | ＿＿运动员拿着长竿快速助跑，然后跳过高高的横杆。
 立竿见影 | lì gān jiàn yǐng | to get instant results | 比喻马上就见到效果 | 锻炼身体的效果不会＿＿，要坚持几个月才能看出来。
-棍术 | gùn shù | staff fighting | 用棍的武术 | 他练了三年＿＿，一根长棍在他手里转得飞快。
+棍术 | gùn shù | staff fighting | 挥舞长木棒的武艺 | 他练了三年＿＿，一根长棍在他手里转得飞快。
 靶子 | bǎ zi | target | 练习射击或射箭的目标 | 射箭场上的＿＿画着一圈一圈的彩色圆环。
 靶心 | bǎ xīn | bull's-eye | 靶子的中心 | 他一箭射中了＿＿，得了十分。
 打靶 | dǎ bǎ | to do target practice | 对着靶子射击 | 军训的时候，同学们第一次去＿＿，都很紧张。 | 射箭
@@ -416,13 +416,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Ball Games", "球类运动"],
     data: `
 橄榄球 | gǎn lǎn qiú | rugby, American football | 球员可以抱着椭圆形的球跑和传的运动 | ＿＿是椭圆形的，球员可以抱着球往前跑。
-棒球 | bàng qiú | baseball | 用木棒击球、然后跑垒的运动 | ＿＿在美国和日本很受欢迎，击球手用木棒打投手投过来的球。
+棒球 | bàng qiú | baseball | 用木杆击打、然后跑垒的运动 | ＿＿在美国和日本很受欢迎，击球手用木棒打投手投过来的球。
 垒球 | lěi qiú | softball | 跟棒球相似、但球比较大的运动 | ＿＿和棒球很像，但是球比较大，场地也比较小。
-手球 | shǒu qiú | handball | 用手传球、把球扔进球门的运动 | ＿＿运动员用手传球，最后把球扔进对方的球门。
-冰球 | bīng qiú | ice hockey | 在冰上用球杆打一个小圆饼的运动 | ＿＿运动员穿着冰鞋，在冰上用球杆打一个小圆饼。
+手球 | shǒu qiú | handball | 用双掌传递、投进对方门里的运动 | ＿＿运动员用手传球，最后把球扔进对方的球门。
+冰球 | bīng qiú | ice hockey | 穿着带刀刃的鞋在场上用弯杆击打小圆饼的运动 | ＿＿运动员穿着冰鞋，在冰上用球杆打一个小圆饼。
 门球 | mén qiú | gateball | 用木槌把球打过小门的运动 | 公园的草地上，几位退休的老人在打＿＿。
 高尔夫 | gāo ěr fū | golf | 用球杆把小球打进远处的洞里的运动 | ＿＿球场很大，草地一眼望不到头。
-曲棍球 | qū gùn qiú | field hockey | 在草地上用弯头的棍子打球的运动 | ＿＿运动员用一头弯曲的棍子，把球打进对方的球门。
+曲棍球 | qū gùn qiú | field hockey | 在草地上用弯头长杆击打小圆物的运动 | ＿＿运动员用一头弯曲的棍子，把球打进对方的球门。
 球衣 | qiú yī | team shirt, jersey | 球员比赛时穿的衣服 | 每个队员的＿＿背后都印着自己的号码。
 俱乐部 | jù lè bù | club | 进行社会、文化、体育等活动的团体和场所 | 他参加了学校的足球＿＿，每周练三次球。
 `,
@@ -450,7 +450,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 接力赛 | jiē lì sài | relay race | 几个人轮流跑完全程的比赛 | 在四乘一百米＿＿中，每个队有四个人，每个人跑一百米。
 马拉松 | mǎ lā sōng | marathon | 全程约四十二公里的长跑比赛 | ＿＿全程四十二点一九五公里，要跑好几个小时。
 铅球 | qiān qiú | shot put | 用力把一个金属球推出去的项目 | 推＿＿的时候，要把球放在肩膀上，然后用力推出去。 | 标枪 铁饼
-标枪 | biāo qiāng | javelin | 把一根细长的枪用力扔出去的项目 | ＿＿又细又长，运动员助跑以后用力把它扔出去。
+标枪 | biāo qiāng | javelin | 把一根细长的矛用力投出去的田径项目 | ＿＿又细又长，运动员助跑以后用力把它扔出去。
 铁饼 | tiě bǐng | discus | 把一个像盘子的东西转身扔出去的项目 | ＿＿的形状像一个扁扁的盘子，运动员转几圈以后才把它扔出去。
 投掷 | tóu zhì | to throw | 扔 | 铅球、标枪和铁饼都是＿＿项目。
 起跑线 | qǐ pǎo xiàn | starting line | 比赛开始时运动员站的线 | 比赛开始前，运动员都在＿＿后面做好了准备。 | 终点线
@@ -468,7 +468,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 俯卧撑 | fǔ wò chēng | push-up | 面朝下，用双手把身体撑起来再放下的运动 | 他每天早上做五十个＿＿，用双手把身体撑起来再放下。
 仰卧起坐 | yǎng wò qǐ zuò | sit-up | 躺下再坐起来的运动 | 他躺在垫子上，一口气做了三十个＿＿。
 哑铃 | yǎ líng | dumbbell | 一种两头大、中间细的举重器械 | 他每天举二十分钟＿＿，手臂上的肌肉越来越结实。
-跑步机 | pǎo bù jī | treadmill | 在室内跑步用的机器 | 下雨天不能出去跑步，他就在家里的＿＿上跑。
+跑步机 | pǎo bù jī | treadmill | 在室内原地奔走锻炼的器械 | 下雨天不能出去跑步，他就在家里的＿＿上跑。
 广播体操 | guǎng bō tǐ cāo | radio calisthenics | 跟着广播里的音乐和口令做的体操 | 每天上午第二节课以后，全校同学都到操场上做＿＿。
 `,
   },
@@ -476,7 +476,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Swimming and Bathing", "游泳和洗浴"],
     data: `
 自由泳 | zì yóu yǒng | freestyle | 对泳姿没有限制的游泳项目 | ＿＿比赛对泳姿没有限制，大多数运动员用的是爬泳，因为它最快。 | 蛙泳 仰泳
-蛙泳 | wā yǒng | breaststroke | 动作像青蛙的泳姿 | ＿＿的动作像青蛙，两只手一起向外划，两条腿一起向后蹬。
+蛙泳 | wā yǒng | breaststroke | 像两栖类田鸡那样蹬腿的游法 | ＿＿的动作像青蛙，两只手一起向外划，两条腿一起向后蹬。
 仰泳 | yǎng yǒng | backstroke | 脸朝上的泳姿 | 在四种泳姿里，只有＿＿是脸朝上游的。
 花样游泳 | huā yàng yóu yǒng | artistic swimming | 在水中随着音乐做各种优美动作的项目 | ＿＿运动员在水里随着音乐做出各种优美的动作，好像在水中跳舞。
 泳池 | yǒng chí | swimming pool | 游泳的池子 | 这个＿＿长五十米，可以举行正式的比赛。
@@ -484,7 +484,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 淋浴 | lín yù | shower | 用从上面喷下来的水洗澡 | 游泳之前要先＿＿，把身体冲洗干净。
 浴巾 | yù jīn | bath towel | 洗澡后擦身体用的大毛巾 | 他洗完澡，用一条大＿＿把身上擦干。
 浴室 | yù shì | bathroom | 洗澡的房间 | 宾馆的＿＿里有热水，还准备了毛巾和牙刷。
-海水浴 | hǎi shuǐ yù | sea bathing | 在海里游泳、洗浴 | 夏天，很多人到海边去洗＿＿，在海里游泳、晒太阳。
+海水浴 | hǎi shuǐ yù | sea bathing | 在大洋里游泳、洗澡 | 夏天，很多人到海边去洗＿＿，在海里游泳、晒太阳。
 `,
   },
   {
@@ -497,7 +497,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 冰场 | bīng chǎng | ice rink | 滑冰的场地 | 冬天，公园里的湖结了厚厚的冰，变成了一个大＿＿。
 冰刀 | bīng dāo | skate blade | 冰鞋下面的金属刀片 | 冰鞋下面的＿＿又薄又锋利，要小心别划伤手。
 冰鞋 | bīng xié | ice skates | 滑冰穿的鞋 | 第一次去滑冰，他先租了一双＿＿。 | 冰刀
-滑雪场 | huá xuě chǎng | ski resort | 滑雪的场地 | 这个＿＿有很多条雪道，初学的人可以在平缓的坡上练习。
+滑雪场 | huá xuě chǎng | ski resort | 穿着长板从冬季白色坡道上冲下来的地方 | 这个＿＿有很多条雪道，初学的人可以在平缓的坡上练习。
 跳台 | tiào tái | diving platform; ski jump | 跳水或滑雪时向下跳用的高台 | 跳水运动员站在十米高的＿＿上，准备往下跳。
 单板 | dān bǎn | snowboard | 两只脚站在一块板上的滑雪用具 | 滑雪的时候，两只脚都站在一块板上的叫＿＿滑雪。
 `,
@@ -523,7 +523,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 复赛 | fù sài | second round | 预赛以后、决赛以前的比赛 | 他在预赛中成绩很好，顺利进入了＿＿。
 淘汰赛 | táo tài sài | knockout stage | 输了就不能继续比的比赛 | 到了＿＿阶段，每场比赛输的一方就要回家了。
 小组赛 | xiǎo zǔ sài | group stage | 把参赛队分成几个组、在组里比的比赛 | 在＿＿中，每个组的四支球队要互相比一场。
-加时赛 | jiā shí sài | extra time | 规定时间内打平后加的比赛 | 两队九十分钟踢成一比一，比赛进入了＿＿。
+加时赛 | jiā shí sài | extra time | 常规阶段打平后多打的一段 | 两队九十分钟踢成一比一，比赛进入了＿＿。
 种子选手 | zhǒng zi xuǎn shǒu | seeded player | 水平高、事先安排开的选手 | 他是这次比赛的头号＿＿，第一轮不会遇到很强的对手。
 黑马 | hēi mǎ | dark horse | 比喻意外取得好成绩的人 | 这支没有名气的球队打进了决赛，成了这次比赛最大的＿＿。
 爆冷 | bào lěng | to cause an upset | 出现意想不到的比赛结果 | 世界排名第一的选手第一轮就输了，比赛＿＿了。
@@ -537,8 +537,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 运动会 | yùn dòng huì | sports meeting | 很多运动项目在一起比赛的大会 | 学校每年秋天开一次＿＿，有跑步、跳远和拔河比赛。
 亚运会 | yà yùn huì | Asian Games | 亚洲运动会 | 二零一零年，第十六届＿＿在广州举行。
-全运会 | quán yùn huì | National Games of China | 中国全国运动会 | ＿＿是中国国内水平最高的综合性运动会，各省都派队参加。
-残奥会 | cán ào huì | Paralympic Games | 残疾人奥林匹克运动会 | ＿＿是残疾人运动员参加的奥运会，一般在奥运会以后举行。
+全运会 | quán yùn huì | National Games of China | 我国每四年一届的综合体育赛事 | ＿＿是中国国内水平最高的综合性运动会，各省都派队参加。
+残奥会 | cán ào huì | Paralympic Games | 为身有障碍的选手举办的四年一届全球体育赛事 | ＿＿是残疾人运动员参加的奥运会，一般在奥运会以后举行。
 代表团 | dài biǎo tuán | delegation | 代表一个国家或单位去参加活动的一群人 | 中国＿＿一共有四百多名运动员参加了这届奥运会。
 开幕式 | kāi mù shì | opening ceremony | 大会开始时举行的仪式 | 奥运会的＿＿上，各国运动员排着队走进体育场。 | 闭幕式
 闭幕式 | bì mù shì | closing ceremony | 大会结束时举行的仪式 | 在运动会的＿＿上，大家依依不舍地告别。
@@ -554,7 +554,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 后卫 | hòu wèi | defender; guard | 球队里主要负责防守的队员 | 我们的＿＿防守很好，对方一个球也没进。
 中锋 | zhōng fēng | centre | 篮球队里一般个子最高、在篮下的队员 | 他身高两米一，是篮球队的＿＿。 | 前锋
 扣篮 | kòu lán | to dunk | 跳起来把球从上往下扣进篮筐 | 他高高跳起，双手把球扣进篮筐，一个漂亮的＿＿！
-三分球 | sān fēn qiú | three-pointer | 篮球比赛中从远处投进得三分的球 | 他站在离篮筐很远的地方投出一球，得到了一个＿＿。
+三分球 | sān fēn qiú | three-pointer | 在弧线外投进、一次能得最多的那种投篮 | 他站在离篮筐很远的地方投出一球，得到了一个＿＿。
 助攻 | zhù gōng | assist | 把球传给队友、帮助队友得分 | 这个球是他传的，所以算他一次＿＿。
 越位 | yuè wèi | offside | 足球中进攻队员站的位置不合规则 | 他虽然把球踢进了，但是裁判说他＿＿了，这个球不算。
 角球 | jiǎo qiú | corner kick | 足球中从球场一角发出的球 | 球被防守队员碰出了底线，裁判判给对方一个＿＿。
@@ -569,7 +569,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 蹦极 | bèng jí | bungee jumping | 绑着有弹性的绳子从高处跳下去 | 他从五十米高的桥上跳下去，第一次玩了＿＿。
 越野 | yuè yě | cross-country | 在野外、不走平路的运动 | ＿＿跑的路线要经过树林、小河和山坡。
 翻山越岭 | fān shān yuè lǐng | to cross mountains | 越过一座座山 | 登山队＿＿，走了三天，终于到达了山顶。
-陡坡 | dǒu pō | steep slope | 很陡的山坡 | 这条路有一段＿＿，骑自行车上不去，只能推着走。
+陡坡 | dǒu pō | steep slope | 倾斜得很厉害的斜面 | 这条路有一段＿＿，骑自行车上不去，只能推着走。
 分水岭 | fēn shuǐ lǐng | watershed | 把两个水系分开的山；比喻重要的转折点 | 那次受伤是他运动生涯的＿＿，从那以后，他改当了教练。
 跳伞 | tiào sǎn | to parachute | 背着降落伞从飞机上跳下 | 他从三千米高的飞机上＿＿，在空中飞了好一会儿才打开伞。
 滑翔伞 | huá xiáng sǎn | paraglider | 人可以挂在下面、从山上飞下来的伞 | 他背着＿＿从山顶跑下去，借着风慢慢飞上了天空。
@@ -604,7 +604,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 收件人 | shōu jiàn rén | recipient | 收信或收包裹的人 | 快递员把包裹送到了，请＿＿签字。 | 发件人
 发件人 | fā jiàn rén | sender | 寄信或发包裹的人 | 这封信没写＿＿的名字，不知道是谁寄来的。
 敬启者 | jìng qǐ zhě | (opening formula of an old-style letter) | 旧式书信开头的客气话 | 旧式的书信常常用“＿＿”开头，意思是写信的人恭敬地向对方陈述。
-邮政编码 | yóu zhèng biān mǎ | postcode | 邮局为了分送信件给每个地区编的号码 | 在中国寄信，信封左上角的六个小格子里要填写＿＿。
+邮政编码 | yóu zhèng biān mǎ | postcode | 为了分送信件给每个地区排的六位数字 | 在中国寄信，信封左上角的六个小格子里要填写＿＿。
 顺颂 | shùn sòng | (closing formula) and I wish you | 信末祝福语开头的客气话 | 给长辈写信时，结尾可以写“＿＿安康”。
 `,
   },
@@ -626,14 +626,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Kinds of Letters", "各种书信"],
     data: `
-感谢信 | gǎn xiè xìn | letter of thanks | 表示感谢的信 | 他在医院住了半个月，出院时给医生和护士写了一封＿＿。 | 表扬信
+感谢信 | gǎn xiè xìn | letter of thanks | 写给帮过自己的人、表达致意的文字 | 他在医院住了半个月，出院时给医生和护士写了一封＿＿。 | 表扬信
 表扬信 | biǎo yáng xìn | letter of commendation | 向某人的单位说明他的好事、称赞他的信 | 司机把乘客丢的钱包还了回去，乘客给公司寄了一封＿＿，希望公司称赞他。 | 感谢信
-慰问信 | wèi wèn xìn | letter of sympathy | 表示安慰和问候的信 | 地震发生后，很多学生给灾区的小朋友写了＿＿，鼓励他们坚强。
+慰问信 | wèi wèn xìn | letter of sympathy | 写给受难或辛劳的人、表示关怀的书面文字 | 地震发生后，很多学生给灾区的小朋友写了＿＿，鼓励他们坚强。
 邀请函 | yāo qǐng hán | letter of invitation | 请别人来参加活动的信 | 学校给每位家长发了一份＿＿，请他们来参加毕业典礼。
 贺信 | hè xìn | letter of congratulations | 表示祝贺的信 | 学校获得了全国比赛的冠军，教育局发来＿＿，表示祝贺。
 特此证明 | tè cǐ zhèng míng | this is to certify | 证明信最后的结束语 | 学校给他开的证明上写着：“该生是我校三年级学生，＿＿。”
-介绍信 | jiè shào xìn | letter of introduction | 介绍某人去别的单位联系事情的信 | 以前出差住宾馆要带单位开的＿＿，说明这个人是谁、去做什么。
-自荐信 | zì jiàn xìn | letter of self-recommendation | 自己推荐自己的信 | 他给这家公司写了一封＿＿，介绍了自己的特长，希望能得到这份工作。
+介绍信 | jiè shào xìn | letter of introduction | 单位开给某人去别处联系事情的证明 | 以前出差住宾馆要带单位开的＿＿，说明这个人是谁、去做什么。
+自荐信 | zì jiàn xìn | letter of self-recommendation | 向对方推销本人、争取机会的书面文字 | 他给这家公司写了一封＿＿，介绍了自己的特长，希望能得到这份工作。
 辞职信 | cí zhí xìn | letter of resignation | 说明自己不再做某份工作的信 | 他决定换一份工作，就给经理写了一封＿＿。
 喜报 | xǐ bào | good news (posted or sent) | 报告好消息的文字 | 他考上了大学，学校把＿＿寄到了他家。
 `,
@@ -658,7 +658,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 简报 | jiǎn bào | brief report, bulletin | 简要的情况报告 | 公司每个星期出一份＿＿，简单介绍这一周的主要工作。
 述职报告 | shù zhí bào gào | report on one's work | 向上级或大家说明自己做了什么工作的报告 | 年底，每位经理都要写一份＿＿，说明自己一年来的工作。
-调查报告 | diào chá bào gào | survey report | 把调查的结果写成的报告 | 我们在社区里问了两百个人，写成了一份关于垃圾分类的＿＿。
+调查报告 | diào chá bào gào | survey report | 把实地了解的结果整理成的书面材料 | 我们在社区里问了两百个人，写成了一份关于垃圾分类的＿＿。
 可行性报告 | kě xíng xìng bào gào | feasibility report | 分析一个计划能不能做成的报告 | 在建新工厂以前，公司请专家写了一份＿＿，分析这个计划能不能做成。
 年度 | nián dù | annual, year | 为了工作的需要而规定的一年 | 这是我们公司的＿＿总结，回顾了一年来的工作。
 季度 | jì dù | quarter (of a year) | 一年的四分之一，三个月 | 一年有四个＿＿，第一个是一月到三月。
@@ -686,13 +686,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Applications and Requests", "申请和请示"],
     data: `
-申请书 | shēn qǐng shū | written application | 向组织或单位提出请求的文书 | 他想加入学校的志愿者协会，就写了一份＿＿。
+申请书 | shēn qǐng shū | written application | 向组织或单位提出要求的文本 | 他想加入学校的志愿者协会，就写了一份＿＿。
 倡议书 | chàng yì shū | written proposal (to the public) | 公开提出建议、号召大家一起做某事的文书 | 学生会发出＿＿，号召全校同学节约用水。
 建议书 | jiàn yì shū | letter of suggestion | 向有关人员或单位提出意见的文书 | 我们给校长写了一份＿＿，希望学校多开一些体育课。
 计划书 | jì huà shū | plan (document) | 写明要做什么、怎么做的文书 | 他们写了一份创业＿＿，说明了要做什么、需要多少钱。
 协议书 | xié yì shū | written agreement | 双方商量好以后写下来的文书 | 双方在＿＿上签了字，这件事就算定下来了。
 说明书 | shuō míng shū | instructions, manual | 说明东西的用法的文字 | 使用这台机器以前，请先仔细阅读＿＿。
-请假条 | qǐng jià tiáo | leave note | 请假时写的条子 | 他发烧了，妈妈帮他给老师写了一张＿＿。
+请假条 | qǐng jià tiáo | leave note | 缺勤前交给老师或上司的小纸片说明 | 他发烧了，妈妈帮他给老师写了一张＿＿。
 批复 | pī fù | official reply | 上级对下级的请示作出的答复 | 上级对我们的请示作了＿＿，同意了这个计划。
 批示 | pī shì | written instructions | 上级在文件上写的意见 | 校长在文件上写了＿＿：“同意，请马上办理。”
 请批示 | qǐng pī shì | (closing of a request) please instruct | 请示最后请上级给意见的话 | 请示的最后常常写“妥否，＿＿”。
@@ -769,7 +769,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 湘江 | xiāng jiāng | Xiang River | 湖南最大的河流 | ＿＿是湖南最大的河流，从南向北流进洞庭湖。
 湘菜 | xiāng cài | Hunan cuisine | 湖南风味的菜 | ＿＿是湖南的菜，很多菜又香又辣。
 辽阔 | liáo kuò | vast | 宽广，空旷 | 内蒙古的草原十分＿＿，一眼望不到边。
-联系电话 | lián xì diàn huà | contact telephone number | 用来联系的电话号码 | 报名表上要填写姓名、地址和＿＿，方便我们打电话通知你。
+联系电话 | lián xì diàn huà | contact telephone number | 打过去能找到某人的号码 | 报名表上要填写姓名、地址和＿＿，方便我们打电话通知你。
 电子邮箱 | diàn zǐ yóu xiāng | email address | 收发电子邮件的地址 | 请把你的作业发到老师的＿＿里。
 `,
   },

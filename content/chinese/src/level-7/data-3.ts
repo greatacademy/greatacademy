@@ -130,7 +130,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 君主 | jūn zhǔ | monarch | 古代国家的最高统治者，比如皇帝、国王 | 在古代，很多国家由＿＿统治，他的话就是法律。 | 天子
 天子 | tiān zǐ | Son of Heaven | 古代对皇帝的称呼，意思是上天的儿子 | 古人认为皇帝的权力来自上天，所以叫他“＿＿”。 | 君主
-君权 | jūn quán | monarchical power | 君主拥有的权力 | 在古代中国，＿＿很大，皇帝一个人就能决定国家大事。
+君权 | jūn quán | monarchical power | 皇帝拥有的统治力量 | 在古代中国，＿＿很大，皇帝一个人就能决定国家大事。
 朝廷 | cháo tíng | imperial court | 皇帝和大臣处理国家大事的地方，也指当时的政府 | 他考中以后，被＿＿派到南方做官。 | 宫廷
 宫廷 | gōng tíng | palace | 皇帝和家人住的地方 | 这部电视剧讲的是古代＿＿里的生活，有很多漂亮的衣服。 | 朝廷
 圣旨 | shèng zhǐ | imperial edict | 皇帝下的命令 | 官员们站在下面，听人宣读皇帝的＿＿。 | 旨意
@@ -165,7 +165,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 爵位 | jué wèi | rank of nobility | 贵族的等级 | 在英国，一些贵族的＿＿可以传给儿子。
 公爵 | gōng jué | duke | 欧洲贵族中等级很高的一种 | 在英国，＿＿是贵族里最高的一级。
 侯爵 | hóu jué | marquis | 比公爵低一级的贵族 | 在欧洲的爵位里，＿＿比公爵低一级。
-封侯 | fēng hóu | to be made a marquis | 被君主封为侯，得到很高的地位 | 古代很多将军希望立下大功，被君主＿＿。
+封侯 | fēng hóu | to be made a marquis | 被皇帝赐给爵位，得到很高的地位 | 古代很多将军希望立下大功，被君主＿＿。
 骑士 | qí shì | knight | 欧洲中世纪骑马打仗、为贵族服务的武士 | 中世纪的欧洲，＿＿穿着很重的铁衣服骑马打仗。
 女王 | nǚ wáng | queen regnant | 自己统治国家的女性君主 | 英国历史上有好几位＿＿，她们自己统治国家。
 `,
@@ -175,7 +175,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 奴隶 | nú lì | slave | 没有人身自由、被人当作财产买卖的人 | 在古罗马，＿＿可以被主人买卖，没有自由。 | 农奴
 奴隶主 | nú lì zhǔ | slave owner | 拥有奴隶的人 | ＿＿拥有奴隶，让他们干活却不给工钱。
-奴隶社会 | nú lì shè huì | slave society | 以奴隶主和奴隶为主要阶级的社会 | 在＿＿里，奴隶被当作财产，没有自由。
+奴隶社会 | nú lì shè huì | slave society | 主人占有劳动者人身、可以买卖他们的历史阶段 | 在＿＿里，奴隶被当作财产，没有自由。
 农奴 | nóng nú | serf | 依附于土地、给主人种地的农民 | 中世纪的＿＿不能随便离开主人的土地。 | 奴隶
 奴役 | nú yì | to enslave | 把人当作奴隶使用 | 被＿＿的人没有自由，干了活也得不到报酬。
 原始社会 | yuán shǐ shè huì | primitive society | 人类最早的社会，人们一起劳动、一起分享食物 | 在＿＿里，人们用石头做工具，靠打猎和采集生活。
@@ -227,7 +227,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 劳役 | láo yì | corvée, forced labour | 古代百姓被迫给国家干的没有报酬的活 | 修建长城的时候，很多百姓被叫去服＿＿。 | 兵役
 舰队 | jiàn duì | fleet | 由许多军舰组成的队伍 | 明朝时，一支很大的＿＿七次远航，到过非洲东部。
 军舰 | jūn jiàn | warship | 军队用的船 | 港口里停着好几条灰色的＿＿。 | 航空母舰
-航空母舰 | háng kōng mǔ jiàn | aircraft carrier | 可以让飞机起飞和降落的大型军舰 | ＿＿很大，上面可以停几十架飞机。 | 军舰
+航空母舰 | háng kōng mǔ jiàn | aircraft carrier | 甲板很长、能让战机起降的大型战船 | ＿＿很大，上面可以停几十架飞机。 | 军舰
 `,
   },
   {
@@ -272,7 +272,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 文献 | wén xiàn | documents, references | 有历史价值或参考价值的书和资料 | 写论文时，要在后面列出参考＿＿。 | 史料 典籍
 记载 | jì zǎi | to record | 把事情写下来 | 据史书＿＿，这座桥建于一千四百多年前。
 典籍 | diǎn jí | ancient classics | 古代的重要书籍 | 这座图书馆收藏了大量古代＿＿。 | 史书 文献
-史学家 | shǐ xué jiā | historian | 研究历史的专家 | 司马迁是西汉著名的＿＿和文学家。
+史学家 | shǐ xué jiā | historian | 研究过去年代的专门人才 | 司马迁是西汉著名的＿＿和文学家。
 `,
   },
   {
@@ -295,7 +295,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 夏朝 | xià cháo | the Xia dynasty | 传说中中国最早的朝代 | 根据古书的记载，＿＿是中国历史上第一个朝代。
 商朝 | shāng cháo | the Shang dynasty | 夏朝以后的朝代，留下了甲骨文 | 甲骨文是＿＿留下来的文字，刻在动物的甲和骨头上。
-周朝 | zhōu cháo | the Zhou dynasty | 商朝以后的朝代，分为西周和东周 | 孔子生活的春秋时期是＿＿的一部分。
+周朝 | zhōu cháo | the Zhou dynasty | 商以后的一代王室，分为西、东两段 | 孔子生活的春秋时期是＿＿的一部分。
 宋朝 | sòng cháo | the Song dynasty | 唐朝以后统一中国的朝代，有北宋和南宋 | 活字印刷术是在＿＿发明的。
 元朝 | yuán cháo | the Yuan dynasty | 蒙古族建立的朝代 | ＿＿是蒙古族建立的，首都在今天的北京。
 开国 | kāi guó | to found a state | 建立新的国家或朝代 | 汉朝的＿＿皇帝原来只是一个普通的小官。
@@ -323,8 +323,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["World History", "世界历史"],
     data: `
-古希腊 | gǔ xī là | ancient Greece | 两千多年前在希腊地区的文明 | 很多西方哲学思想都起源于＿＿。 | 古罗马
-古罗马 | gǔ luó mǎ | ancient Rome | 以罗马城为中心的古代国家 | ＿＿人修了很多又长又直的大路，有的今天还能看到。
+古希腊 | gǔ xī là | ancient Greece | 两千多年前爱琴海一带的文明，雅典是其中心 | 很多西方哲学思想都起源于＿＿。 | 古罗马
+古罗马 | gǔ luó mǎ | ancient Rome | 以台伯河边一座城为中心、建过庞大帝国的早期国家 | ＿＿人修了很多又长又直的大路，有的今天还能看到。
 金字塔 | jīn zì tǎ | pyramid | 古代埃及国王的坟墓 | ＿＿是用巨大的石块建成的，样子像汉字“金”。
 两河流域 | liǎng hé liú yù | Mesopotamia | 亚洲西部两条大河之间的地区 | ＿＿的人发明了最早的文字之一，把字刻在泥板上。
 古印度 | gǔ yìn dù | ancient India | 南亚的古代文明 | 佛教起源于＿＿。
@@ -417,7 +417,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 欲望 | yù wàng | desire | 想得到某种东西的强烈愿望 | 人的＿＿是没有止境的，要学会控制。 | 贪欲
 食欲 | shí yù | appetite | 想吃东西的感觉 | 他生病了，一点＿＿也没有。
 求知欲 | qiú zhī yù | thirst for knowledge | 想要得到知识的愿望 | 这个孩子的＿＿很强，什么都想知道。
-贪欲 | tān yù | greed | 贪心 | 他被自己的＿＿害了，最后什么都失去了。 | 欲望
+贪欲 | tān yù | greed | 想要更多、永远不满足的心 | 他被自己的＿＿害了，最后什么都失去了。 | 欲望
 随心所欲 | suí xīn suǒ yù | as one pleases | 想怎么做就怎么做 | 自由并不是＿＿，也要遵守规则。
 欲罢不能 | yù bà bù néng | unable to stop | 想停也停不下来 | 这本小说太好看了，我一读就＿＿。
 欲速则不达 | yù sù zé bù dá | haste makes waste | 想太快反而达不到目的 | 学语言要一步一步来，＿＿。
@@ -479,7 +479,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 祈求 | qí qiú | to pray for | 诚心地希望得到 | 农民们＿＿今年风调雨顺。 | 祈福 祈祷
 祈福 | qí fú | to pray for blessings | 求神保佑，得到幸福 | 春节时很多人去寺庙为家人＿＿。 | 祈求
 道教 | dào jiào | Taoism | 中国本土产生的宗教 | ＿＿是在中国本土产生的宗教，把老子尊为祖师。
-基督教 | jī dū jiào | Christianity | 信仰耶稣基督的宗教 | 每年的圣诞节是＿＿最重要的节日之一。 | 天主教
+基督教 | jī dū jiào | Christianity | 信仰耶稣、以圣经为经典的宗派 | 每年的圣诞节是＿＿最重要的节日之一。 | 天主教
 天主教 | tiān zhǔ jiào | Catholicism | 基督教的一个主要派别 | ＿＿的最高领导人是住在罗马的教皇。 | 基督教
 伊斯兰教 | yī sī lán jiào | Islam | 七世纪产生于阿拉伯半岛的宗教 | ＿＿产生于七世纪的亚洲西部。
 圣经 | shèng jīng | the Bible | 基督教的经典 | “＿＿”由旧约和新约两部分组成。
@@ -507,7 +507,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 灵魂 | líng hún | soul | 很多宗教认为在身体里、主宰身体的东西；心灵 | 很多宗教认为，人死后＿＿还会存在。 | 魂魄 鬼魂
 魂魄 | hún pò | spirit | 古人认为离开身体还能存在的精神 | 古人认为人死了以后，＿＿会离开身体。 | 灵魂 鬼魂
 鬼魂 | guǐ hún | ghost | 迷信的人认为人死后变成的东西 | 故事里说这座老房子里有＿＿，其实那只是风声。 | 灵魂
-鬼神 | guǐ shén | ghosts and gods | 鬼和神 | 孔子主张对＿＿要尊敬，但要远离。
+鬼神 | guǐ shén | ghosts and gods | 迷信说法里的幽灵和天上的仙灵 | 孔子主张对＿＿要尊敬，但要远离。
 天堂 | tiān táng | heaven, paradise | 宗教里说的好人死后去的美好地方 | 对喜欢看书的人来说，图书馆就是＿＿。
 地狱 | dì yù | hell | 宗教里说的坏人死后受苦的地方 | 他觉得在这么热的天里干活，简直像在＿＿里一样。
 轮回 | lún huí | the cycle of rebirth | 佛教认为生命在生死之间不断循环 | 佛教认为，人死后会进入＿＿，重新出生。 | 来世
@@ -580,7 +580,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Rites and Practice", "仪式和修行"],
     data: `
 戒律 | jiè lǜ | precepts | 宗教要求教徒遵守的规定 | 按照寺院的＿＿，这里的和尚不吃肉。
-供奉 | gòng fèng | to enshrine | 敬奉神佛、祖先 | 这座庙里＿＿着一尊很大的佛像。
+供奉 | gòng fèng | to enshrine | 摆上祭品敬拜神佛、祖先 | 这座庙里＿＿着一尊很大的佛像。
 香火 | xiāng huǒ | incense offerings | 烧香时点的火，指来庙里烧香的人多少 | 这座寺庙的＿＿很旺，每天都有很多人来。
 朝拜 | cháo bài | to make a pilgrimage | 宗教信徒到圣地去敬拜 | 每年都有许多佛教徒到这座名山＿＿。
 灵验 | líng yàn | efficacious | 预言或方法很有效 | 人们说这座庙很＿＿，求什么就能得到什么，其实这只是传说。
@@ -723,7 +723,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 批注 | pī zhù | annotation | 在书上写的评论和说明 | 这本旧书里有很多前人的＿＿。 | 眉批 评点 注释
 圈点 | quān diǎn | to mark with circles and dots | 读书时在重要的字句旁画上圈和点 | 读到好句子时，他就用笔＿＿出来。
 评点 | píng diǎn | to comment on a text | 对文章作评论并加圈点 | 清代有不少学者＿＿过“红楼梦”。 | 批注
-注释 | zhù shì | note | 解释字句的文字 | 这本古文书每页下面都有＿＿，帮助读者理解。 | 批注
+注释 | zhù shì | note | 说明字句意思的文字 | 这本古文书每页下面都有＿＿，帮助读者理解。 | 批注
 校对 | jiào duì | to proofread | 核对稿子，改正错字 | 书出版以前要经过认真的＿＿。
 `,
   },
@@ -747,14 +747,14 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 文体 | wén tǐ | literary form | 文章的种类 | 诗歌、小说、散文、戏剧是四种主要的文学＿＿。 | 体裁
 体裁 | tǐ cái | genre | 文学作品的表现形式 | 这篇作文的＿＿不限，可以写成诗，也可以写成故事。 | 文体
-记叙文 | jì xù wén | narrative essay | 记人、叙事、写景的文章 | ＿＿要写清楚时间、地点、人物和事情的经过。 | 说明文
+记叙文 | jì xù wén | narrative essay | 写人、讲经过、描绘景物的作品 | ＿＿要写清楚时间、地点、人物和事情的经过。 | 说明文
 议论文 | yì lùn wén | argumentative essay | 讲道理、发表看法的文章 | 写＿＿要有明确的观点和充分的理由。
-说明文 | shuō míng wén | expository essay | 介绍事物、说明道理的文章 | 这篇＿＿介绍了熊猫的生活习惯。
+说明文 | shuō míng wén | expository essay | 介绍事物特征、讲清道理的作品 | 这篇＿＿介绍了熊猫的生活习惯。
 应用文 | yìng yòng wén | practical writing | 日常生活和工作中用的文章，比如书信、通知 | 通知、请假条都属于＿＿。
-散文诗 | sǎn wén shī | prose poem | 像散文一样不押韵、又有诗意的作品 | ＿＿不押韵，形式像散文，内容却像诗。
+散文诗 | sǎn wén shī | prose poem | 不押韵、分段写、又富有韵味的短小作品 | ＿＿不押韵，形式像散文，内容却像诗。
 小品文 | xiǎo pǐn wén | short essay | 短小的散文 | 这本书收了作者写的五十篇＿＿，每篇都很短。
-报告文学 | bào gào wén xué | reportage | 真实地报道人和事的文学作品 | 这部＿＿真实地记录了科学家们工作的故事。
-叙事诗 | xù shì shī | narrative poem | 讲故事的诗 | “木兰诗”是一首有名的＿＿，讲了木兰替父从军的故事。
+报告文学 | bào gào wén xué | reportage | 真实地记录人物和经过的纪实作品 | 这部＿＿真实地记录了科学家们工作的故事。
+叙事诗 | xù shì shī | narrative poem | 讲一段经历的韵文 | “木兰诗”是一首有名的＿＿，讲了木兰替父从军的故事。
 `,
   },
   {
@@ -769,19 +769,19 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 设问 | shè wèn | asking and answering | 先提问再自己回答的修辞 | “春天在哪里？春天在孩子们的眼睛里。”这句话用了＿＿。
 修辞手法 | xiū cí shǒu fǎ | rhetorical device | 修饰语言的方法，比如比喻、拟人 | 比喻和拟人是两种常见的＿＿。
 首尾呼应 | shǒu wěi hū yìng | beginning and end echoing | 文章开头和结尾互相照应 | 这篇文章开头写下雨，结尾也写下雨，做到了＿＿。
-承上启下 | chéng shàng qǐ xià | to link what comes before and after | 承接上文，引出下文 | 这一段在文章中起＿＿的作用。
+承上启下 | chéng shàng qǐ xià | to link what comes before and after | 接住前面的内容，引出后面的内容 | 这一段在文章中起＿＿的作用。
 `,
   },
   {
     theme: ["Classical Literature", "古典文学"],
     data: `
 离骚 | lí sāo | Li Sao | 屈原写的长诗 | “＿＿”是屈原写的一首长诗，表达了他对国家的热爱。
-楚辞 | chǔ cí | the Songs of Chu | 战国时期楚国的一种诗歌，也指收这种诗的书 | ＿＿是以屈原的作品为代表的一种诗歌。
+楚辞 | chǔ cí | the Songs of Chu | 战国时屈原等人创作的一种诗歌，也指收录它们的书 | ＿＿是以屈原的作品为代表的一种诗歌。
 屈原 | qū yuán | Qu Yuan | 战国时期楚国的诗人 | 相传端午节是为了纪念＿＿。
 汉赋 | hàn fù | Han rhapsody | 汉代流行的一种讲究文采的文体 | ＿＿是汉代最有代表性的文学形式。
 乐府 | yuè fǔ | yuefu | 汉代收集民歌的机构，也指这类诗 | 汉代设立了＿＿，专门收集民间的歌谣。
 元曲 | yuán qǔ | Yuan qu | 元代流行的戏曲和散曲 | 唐诗、宋词、＿＿是中国古代文学的三座高峰。
-唐宋八大家 | táng sòng bā dà jiā | the Eight Masters of Tang and Song | 唐代和宋代八位著名的散文家 | 韩愈和欧阳修都属于＿＿。 | 白居易
+唐宋八大家 | táng sòng bā dà jiā | the Eight Masters of Tang and Song | 韩愈、柳宗元、欧阳修、苏轼等著名古文作者 | 韩愈和欧阳修都属于＿＿。 | 白居易
 白居易 | bái jū yì | Bai Juyi | 唐代诗人 | ＿＿的诗通俗易懂，据说连老奶奶都能听懂。
 陶渊明 | táo yuān míng | Tao Yuanming | 东晋诗人，喜欢写田园生活 | ＿＿辞官回家，写了很多田园诗。
 词牌 | cí pái | ci tune name | 填词用的曲调名 | “水调歌头”是一个＿＿的名字。
@@ -805,7 +805,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Writers and Their Works", "作家和作品"],
     data: `
-散文家 | sǎn wén jiā | essayist | 擅长写散文的作家 | 他是一位＿＿，很少写小说和诗。
+散文家 | sǎn wén jiā | essayist | 擅长写随笔、游记等的作者 | 他是一位＿＿，很少写小说和诗。
 文豪 | wén háo | literary giant | 伟大的作家 | 鲁迅被人们称为中国现代文学的大＿＿。
 文人 | wén rén | man of letters | 读书写文章的人 | 中国古代的＿＿常常一起喝茶、作诗。
 文集 | wén jí | collected works | 把一个人的文章编在一起的书 | 这本＿＿收了他一生写的散文。 | 选集

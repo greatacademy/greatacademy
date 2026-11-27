@@ -140,7 +140,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 参赞 | cān zàn | counsellor (of an embassy) | 使馆中协助大使工作的高级外交官 | 使馆的文化＿＿负责两国之间的文化交流。
 特使 | tè shǐ | special envoy | 为某项特别任务派出的外交代表 | 国家元首不能亲自出席，就派了一位＿＿去参加典礼。
 外交使团 | wài jiāo shǐ tuán | diplomatic corps | 驻在一个国家的所有外国外交代表 | 新年招待会上，各国＿＿的成员都应邀出席。
-签证官 | qiān zhèng guān | visa officer | 办理签证的官员 | 面试的时候，＿＿问了他去那个国家留学的原因。
+签证官 | qiān zhèng guān | visa officer | 在使馆审批入境许可的公务人员 | 面试的时候，＿＿问了他去那个国家留学的原因。
 外交辞令 | wài jiāo cí lìng | diplomatic language | 外交场合用的客气、委婉的话 | “我们会认真研究”这样的话，常常只是一种＿＿。
 外交途径 | wài jiāo tú jìng | diplomatic channels | 用外交的方法解决问题的道路 | 两国同意通过＿＿解决这次贸易纠纷。
 `,
@@ -150,21 +150,21 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 会晤 | huì wù | to meet (formally) | 正式见面 | 两国领导人将于下个月在北京＿＿。 | 会谈
 会谈 | huì tán | talks | 双方或几方坐在一起商谈 | 经过三个小时的＿＿，双方签署了合作协议。 | 会晤
-国事访问 | guó shì fǎng wèn | state visit | 国家元首正式的访问 | 这位总统应邀对中国进行了为期三天的＿＿。
+国事访问 | guó shì fǎng wèn | state visit | 元首代表政府到外邦进行的最高规格出行 | 这位总统应邀对中国进行了为期三天的＿＿。
 回访 | huí fǎng | return visit | 被访问以后再去访问对方 | 去年对方的校长来过我们学校，今年我们的校长去＿＿。
 访华 | fǎng huá | to visit China | 到中国访问 | 这位外国总理第一次＿＿时，参观了长城。
 访问团 | fǎng wèn tuán | visiting delegation | 为访问组成的团体 | 一个由二十名大学生组成的＿＿明天到达北京。
 随行 | suí xíng | to accompany (on a trip) | 跟着一起去 | 总统出访时，有一百多名企业家＿＿。
 外宾 | wài bīn | foreign guest | 外国客人 | 博物馆的讲解员用流利的英语为＿＿介绍展品。
 致电 | zhì diàn | to send a message (by telegram or phone) | 打电报或打电话给 | 地震发生后，多国领导人＿＿表示慰问。
-贺电 | hè diàn | congratulatory telegram | 表示祝贺的电报 | 中国队夺得冠军后，收到了许多＿＿。
+贺电 | hè diàn | congratulatory telegram | 发来表示庆祝的报文 | 中国队夺得冠军后，收到了许多＿＿。
 `,
   },
   {
     theme: ["Ceremony", "外交礼仪"],
     data: `
 国宴 | guó yàn | state banquet | 国家元首或政府首脑招待贵宾的宴会 | ＿＿上的菜不一定很贵，但都很有地方特色。
-欢迎仪式 | huān yíng yí shì | welcome ceremony | 欢迎客人时举行的仪式 | 在机场举行的＿＿上，孩子们向客人献上了鲜花。
+欢迎仪式 | huān yíng yí shì | welcome ceremony | 隆重接待来宾时举行的典礼 | 在机场举行的＿＿上，孩子们向客人献上了鲜花。
 礼炮 | lǐ pào | gun salute | 举行隆重仪式时放的炮 | 国家元首到达时，鸣＿＿二十一响表示欢迎。
 检阅 | jiǎn yuè | to review (troops) | 领导人在仪式上看队伍 | 欢迎仪式上，两国元首一起＿＿了仪仗队。
 仪仗队 | yí zhàng duì | guard of honour | 在隆重仪式上排队致敬的队伍 | ＿＿的队员个个身材高大，动作整齐。
@@ -193,15 +193,15 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["International Organizations", "国际组织"],
     data: `
-安理会 | ān lǐ huì | the Security Council | 联合国安全理事会的简称 | 联合国＿＿由十五个理事国组成。
-常任理事国 | cháng rèn lǐ shì guó | permanent member (of the Security Council) | 在安理会里长期担任理事的国家 | 安理会有五个＿＿，中国是其中之一。
+安理会 | ān lǐ huì | the Security Council | 联合国负责维护和平的核心机构 | 联合国＿＿由十五个理事国组成。
+常任理事国 | cháng rèn lǐ shì guó | permanent member (of the Security Council) | 在维护和平的核心机构里长期拥有否决权的五强 | 安理会有五个＿＿，中国是其中之一。
 会员国 | huì yuán guó | member state | 参加某个组织的国家 | 联合国现在有一百九十三个＿＿。
 观察员 | guān chá yuán | observer | 可以参加会议但没有表决权的代表 | 有些国家以＿＿的身份参加会议，可以发言，但不能投票。
 世界卫生组织 | shì jiè wèi shēng zǔ zhī | World Health Organization | 联合国负责国际卫生工作的机构 | ＿＿的总部设在瑞士日内瓦。
-世贸组织 | shì mào zǔ zhī | World Trade Organization | 世界贸易组织的简称 | 中国在二零零一年加入了＿＿。
-国际奥委会 | guó jì ào wěi huì | International Olympic Committee | 负责奥运会的国际组织 | ＿＿决定由哪座城市举办奥运会。
+世贸组织 | shì mào zǔ zhī | World Trade Organization | 管理全球商业往来规则的国际机构 | 中国在二零零一年加入了＿＿。
+国际奥委会 | guó jì ào wěi huì | International Olympic Committee | 负责主办四年一届全球体育赛事的机构 | ＿＿决定由哪座城市举办奥运会。
 非政府组织 | fēi zhèng fǔ zǔ zhī | non-governmental organization | 不属于政府的社会组织 | 这家＿＿不靠政府的钱，主要靠社会捐款开展工作。
-国际组织 | guó jì zǔ zhī | international organization | 由多个国家参加的组织 | 世界卫生组织是一个重要的＿＿。
+国际组织 | guó jì zǔ zhī | international organization | 由许多成员邦联合成立的机构 | 世界卫生组织是一个重要的＿＿。
 否决权 | fǒu jué quán | veto | 能使决议不能通过的权力 | 安理会常任理事国都有＿＿。
 `,
   },
@@ -212,7 +212,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 年会 | nián huì | annual meeting | 每年举行一次的会议 | 这个国际组织每年十二月召开＿＿，总结一年的工作。 | 峰会
 东道主 | dōng dào zhǔ | host | 请客的主人；举办活动的一方 | 作为＿＿，中国热情地接待了各国代表。 | 主办国
 主办国 | zhǔ bàn guó | host country | 举办会议或活动的国家 | 二零二二年世界杯足球赛的＿＿是卡塔尔。 | 东道主
-轮值主席 | lún zhí zhǔ xí | rotating chair | 由成员轮流担任的主席 | 安理会的＿＿每个月换一次。
+轮值主席 | lún zhí zhǔ xí | rotating chair | 由成员按顺序交替担当的负责人 | 安理会的＿＿每个月换一次。
 提案 | tí àn | proposal, motion | 提交会议讨论的建议 | 代表们可以向大会提交＿＿，供大家讨论。 | 决议
 决议 | jué yì | resolution | 会议通过的决定 | 联合国大会通过了＿＿，把每年六月八日定为世界海洋日。 | 提案
 一致通过 | yí zhì tōng guò | to pass unanimously | 全部同意而通过 | 这项决定在会上得到了＿＿，没有一个人反对。
@@ -226,8 +226,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 和平共处 | hé píng gòng chǔ | peaceful coexistence | 不同的国家和平地共同存在 | 不同制度的国家也可以＿＿。
 互不干涉 | hù bù gān shè | non-interference | 互相不管对方的内部事务 | 各国应该＿＿内政。
 平等互利 | píng děng hù lì | equality and mutual benefit | 地位平等，对双方都有好处 | 两国的贸易建立在＿＿的基础上。 | 互利共赢
-互利共赢 | hù lì gòng yíng | mutual benefit, win-win | 互相得利，共同取得成功 | 合作的目的是＿＿，而不是一方得利、一方吃亏。 | 平等互利
-睦邻友好 | mù lín yǒu hǎo | good-neighbourliness | 跟邻国和睦、友好地相处 | 中国和周边国家保持着＿＿的关系。
+互利共赢 | hù lì gòng yíng | mutual benefit, win-win | 彼此都得好处，一起成功 | 合作的目的是＿＿，而不是一方得利、一方吃亏。 | 平等互利
+睦邻友好 | mù lín yǒu hǎo | good-neighbourliness | 跟周边国家相处融洽 | 中国和周边国家保持着＿＿的关系。
 多边主义 | duō biān zhǔ yì | multilateralism | 主张多个国家共同商量解决国际问题 | 坚持＿＿，就是要大家一起商量，而不是由一个国家说了算。
 单边 | dān biān | unilateral | 只有一方的 | 一个国家＿＿提高关税，往往会引起贸易伙伴的不满。
 国际秩序 | guó jì zhì xù | international order | 国家之间相处的规则和状态 | 维护公正合理的＿＿，需要各国共同努力。
@@ -277,7 +277,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 启迪 | qǐ dí | to enlighten; enlightenment | 开导，使有所领悟 | 这次出国交流给了我很多＿＿，让我看到了不同的生活方式。
 文化差异 | wén huà chā yì | cultural difference | 不同文化之间的不同 | 在有的国家点头表示同意，在有的国家却表示不同意，这就是＿＿。
 文化冲击 | wén huà chōng jī | culture shock | 到新的文化环境时感到的不适应 | 刚到国外的时候，很多留学生都会经历＿＿，感到孤独和不习惯。
-惋惜 | wǎn xī | to feel sorry for | 对别人的不幸表示可惜 | 这位翻译家没来得及译完最后一本书就去世了，大家都十分＿＿。
+惋惜 | wǎn xī | to feel sorry for | 对别人的不幸觉得遗憾 | 这位翻译家没来得及译完最后一本书就去世了，大家都十分＿＿。
 `,
   },
   {
@@ -292,7 +292,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 外汇储备 | wài huì chǔ bèi | foreign exchange reserves | 国家持有的外国货币等 | 中国的＿＿多年来居世界第一。
 引进外资 | yǐn jìn wài zī | to attract foreign investment | 吸引外国的资金到本国 | 为了＿＿，这个城市为外国企业提供了很多便利。
 经济特区 | jīng jì tè qū | special economic zone | 实行特殊经济政策的地区 | 厦门是中国最早的＿＿之一。
-中欧班列 | zhōng ōu bān liè | China–Europe Railway Express | 中国和欧洲之间定期开行的货运列车 | 坐＿＿，货物从重庆运到德国只要十几天。
+中欧班列 | zhōng ōu bān liè | China–Europe Railway Express | 往返我国和西边大陆国家间的定期货运火车 | 坐＿＿，货物从重庆运到德国只要十几天。
 `,
   },
   {
@@ -302,12 +302,12 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 援建 | yuán jiàn | to help build | 帮助建设 | 这座体育场是中国＿＿的，当地人都叫它“友谊体育场”。
 人道主义 | rén dào zhǔ yì | humanitarianism | 关心人、尊重人的思想 | 红十字会的工作体现了＿＿精神。
 国际救援 | guó jì jiù yuán | international rescue | 多个国家参加的救援工作 | 地震发生后，十几个国家派人参加了＿＿。
-救援队 | jiù yuán duì | rescue team | 进行救援的队伍 | ＿＿带着搜救犬，连夜赶到了地震灾区。
+救援队 | jiù yuán duì | rescue team | 灾难发生后赶去营助、搜寻的专业人员 | ＿＿带着搜救犬，连夜赶到了地震灾区。
 捐助 | juān zhù | to donate | 拿出钱或东西帮助 | 很多人＿＿衣服和食物，帮助受灾的人。
 粮食安全 | liáng shí ān quán | food security | 人人都能得到足够的粮食 | 保障＿＿，是每个国家都要面对的问题。
 减贫 | jiǎn pín | poverty reduction | 减少贫困 | 中国的＿＿经验得到了国际社会的关注。
 维和 | wéi hé | peacekeeping | 维持和平 | 中国是派出＿＿人员最多的安理会常任理事国。
-发展中国家 | fā zhǎn zhōng guó jiā | developing country | 经济还不太发达的国家 | 很多＿＿需要更多的资金和技术来发展经济。
+发展中国家 | fā zhǎn zhōng guó jiā | developing country | 经济还在追赶、尚欠富裕的经济体 | 很多＿＿需要更多的资金和技术来发展经济。
 `,
   },
   {
@@ -331,10 +331,10 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 边境 | biān jìng | border area | 靠近国界的地方 | 这个小镇在中越＿＿，每天都有很多越南商人来做生意。 | 国界
 国界 | guó jiè | national boundary | 国家和国家的分界线 | 这条河就是两国的＿＿，河的对岸是另一个国家。 | 边境
 边检 | biān jiǎn | border inspection | 边防检查 | 过＿＿的时候，要把护照交给工作人员检查。
-出入境 | chū rù jìng | entry and exit (of a country) | 出国和进入国境 | 办护照要到公安局的＿＿管理部门。
+出入境 | chū rù jìng | entry and exit (of a country) | 离开和进到国界 | 办护照要到公安局的＿＿管理部门。
 免签 | miǎn qiān | visa-free | 不用办签证 | 两国互相＿＿以后，去旅游连签证都不用办了。
 落地签 | luò dì qiān | visa on arrival | 到了目的地机场再办的签证 | 去这个国家不用提前办签证，可以到机场办＿＿。
-过境 | guò jìng | to transit | 经过某国国境 | 去欧洲的时候，我们在迪拜＿＿，停留了四个小时。
+过境 | guò jìng | to transit | 途经某国边界 | 去欧洲的时候，我们在迪拜＿＿，停留了四个小时。
 跨境 | kuà jìng | cross-border | 跨越国境的 | 现在很多人在网上买外国商品，＿＿电商发展得很快。
 申报 | shēn bào | to declare (at customs) | 向有关部门报告 | 带的现金超过规定数额的，入境时要向海关＿＿。
 倒时差 | dǎo shí chā | to get over jet lag | 适应新地方的时间 | 刚到美国的几天，他忙着＿＿，白天总是想睡觉。
@@ -343,12 +343,12 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Global Challenges", "全球问题"],
     data: `
-气候变化 | qì hòu biàn huà | climate change | 地球气候长期的变化 | ＿＿让冰川融化，海平面上升。
+气候变化 | qì hòu biàn huà | climate change | 全球冷暖干湿长期的改动 | ＿＿让冰川融化，海平面上升。
 温室气体 | wēn shì qì tǐ | greenhouse gas | 使地球变暖的气体 | 二氧化碳是一种主要的＿＿。
 减排 | jiǎn pái | to cut emissions | 减少废气等的排放 | 为了＿＿，很多城市大力发展电动汽车。
 可持续发展 | kě chí xù fā zhǎn | sustainable development | 既满足现在的需要又不损害将来的发展 | ＿＿要求我们不能为了眼前的利益破坏环境。
-跨境传播 | kuà jìng chuán bō | cross-border spread | 跨越国境的传播 | 防止传染病的＿＿，需要各国合作。
-核不扩散 | hé bú kuò sàn | nuclear non-proliferation | 不让核武器扩散到更多的国家 | 世界上大多数国家都加入了＿＿条约。
+跨境传播 | kuà jìng chuán bō | cross-border spread | 越过国界的散布 | 防止传染病的＿＿，需要各国合作。
+核不扩散 | hé bú kuò sàn | nuclear non-proliferation | 别让原子武器流向更多的国家 | 世界上大多数国家都加入了＿＿条约。
 外太空 | wài tài kōng | outer space | 地球大气层以外的空间 | ＿＿属于全人类，只能用于和平目的。
 公海 | gōng hǎi | the high seas | 不属于任何国家的海域 | 在＿＿上，各国的船都可以自由航行。
 极地 | jí dì | polar regions | 地球南北两端的地区 | 科学家在＿＿研究冰层，了解地球过去的气候。
@@ -428,7 +428,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 总编辑 | zǒng biān jí | editor-in-chief | 负责全部编辑工作的人 | 每天的头版放什么新闻，最后由＿＿决定。
 责任编辑 | zé rèn biān jí | editor in charge (of a book) | 负责某本书或某篇稿子编辑工作的人 | 这本书的＿＿对每一句话都仔细核对过。
 撰稿人 | zhuàn gǎo rén | writer, contributor | 为报刊等写文章的人 | 他是好几家杂志的特约＿＿，专门写旅行文章。 | 专栏作家
-专栏作家 | zhuān lán zuò jiā | columnist | 在报刊上固定写专栏的作家 | 她是这家报纸的＿＿，每周写一篇关于教育的文章。 | 撰稿人
+专栏作家 | zhuān lán zuò jiā | columnist | 在报刊上固定撰稿的写手 | 她是这家报纸的＿＿，每周写一篇关于教育的文章。 | 撰稿人
 `,
   },
   {
@@ -457,7 +457,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 简讯 | jiǎn xùn | news in brief | 简短的消息 | 报纸第二版有一栏＿＿，每条只有几十个字。 | 快讯
 通稿 | tōng gǎo | press release, wire copy | 统一发给各媒体的稿件 | 很多报纸用的是同一份＿＿，所以内容几乎一模一样。
 新闻发布会 | xīn wén fā bù huì | press conference | 向记者发布消息的会 | 外交部每个工作日都举行例行＿＿。
-答记者问 | dá jì zhě wèn | to answer reporters' questions | 回答记者提出的问题 | 发言人在发布会上＿＿，介绍了这次访问的情况。
+答记者问 | dá jì zhě wèn | to answer reporters' questions | 对媒体提出的疑点作出说明 | 发言人在发布会上＿＿，介绍了这次访问的情况。
 新闻界 | xīn wén jiè | the press | 从事新闻工作的人的总称 | 这位老记者在＿＿工作了四十年，很受同行尊敬。
 `,
   },
@@ -483,7 +483,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 娱乐圈 | yú lè quān | show business | 演员、歌手等组成的圈子 | 她十六岁进入＿＿，已经拍了二十多部电影。
 娱乐新闻 | yú lè xīn wén | entertainment news | 有关演员、歌手等的新闻 | 他对明星的事不感兴趣，从来不看＿＿。
 文娱 | wén yú | recreation and entertainment | 文化娱乐 | 学校每周五下午组织＿＿活动，有唱歌、跳舞，也有下棋。
-自娱自乐 | zì yú zì lè | to amuse oneself | 自己使自己快乐 | 爷爷退休后学会了拉二胡，每天在家＿＿。
+自娱自乐 | zì yú zì lè | to amuse oneself | 一个人玩得高高兴兴 | 爷爷退休后学会了拉二胡，每天在家＿＿。
 综艺节目 | zōng yì jié mù | variety show | 有唱歌、游戏、表演等多种内容的电视节目 | 周末晚上，电视上有很多＿＿，又唱又跳，非常热闹。
 真人秀 | zhēn rén xiù | reality show | 拍摄普通人真实生活或比赛的节目 | 这档＿＿拍的是几个城市孩子去农村生活一个月的经历。
 选秀 | xuǎn xiù | talent show | 从很多人里选出有才能的新人的比赛 | 她是通过一个唱歌＿＿节目出名的。
@@ -539,9 +539,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Screens and Pictures", "屏幕和画面"],
     data: `
-显示屏 | xiǎn shì píng | display (screen) | 显示文字和图像的屏幕 | 车站的＿＿上显示着每列火车的出发时间。 | 大屏幕
+显示屏 | xiǎn shì píng | display (screen) | 呈现文字和图像的面板 | 车站的＿＿上显示着每列火车的出发时间。 | 大屏幕
 触摸屏 | chù mō píng | touch screen | 用手指点就能操作的屏幕 | 这台机器用的是＿＿，用手指点一点就能买票。
-大屏幕 | dà píng mù | big screen | 很大的屏幕 | 广场上的＿＿正在直播比赛，很多人站着看。 | 显示屏 荧屏
+大屏幕 | dà píng mù | big screen | 很宽的显示面板 | 广场上的＿＿正在直播比赛，很多人站着看。 | 显示屏 荧屏
 横屏 | héng píng | landscape (screen) | 把手机横过来看的方式 | 看视频时把手机横过来，用＿＿看画面更大。
 分辨率 | fēn biàn lǜ | resolution | 屏幕或图像清晰的程度 | 这张照片的＿＿是一千九百二十乘一千零八十。
 像素 | xiàng sù | pixel | 组成数字图像的最小单位 | 把照片放得很大，就能看到一个个小方块，每个小方块就是一个＿＿。
@@ -572,7 +572,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 点击率 | diǎn jī lǜ | click-through rate | 网页或广告被点开的比例 | 这个广告的＿＿只有百分之一，一百个看到的人里只有一个点开了。
 浏览量 | liú lǎn liàng | page views | 网页被看的次数 | 这篇文章发出一天，＿＿就超过了十万。 | 播放量
 播放量 | bō fàng liàng | play count, views | 视频或音乐被播放的次数 | 这首歌的视频＿＿已经超过一亿次。 | 浏览量
-发行量 | fā xíng liàng | circulation | 报刊等发行的数量 | 这份报纸的日＿＿最高时达到一百万份。
+发行量 | fā xíng liàng | circulation | 报刊等印出多少份 | 这份报纸的日＿＿最高时达到一百万份。
 蹭热度 | cèng rè dù | to ride on a trend | 借热门话题让自己出名 | 有的商家借着热门新闻＿＿，发一些跟新闻毫无关系的广告。
 吸引眼球 | xī yǐn yǎn qiú | to catch the eye | 引起人们的注意 | 为了＿＿，有的文章标题写得很夸张。
 营销号 | yíng xiāo hào | marketing account | 为了赚钱发布内容的网络账号 | 很多＿＿为了赚钱，专门编造离奇的故事。
@@ -589,8 +589,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 广告牌 | guǎng gào pái | billboard | 写着或画着广告的大牌子 | 高速公路两边立着很多巨大的＿＿。
 植入广告 | zhí rù guǎng gào | product placement | 在电影、电视剧里不知不觉地放进的广告 | 这部电视剧里，主人公总是喝同一个牌子的饮料，这就是＿＿。
 代言人 | dài yán rén | spokesperson | 替企业或产品做宣传的人 | 这位运动员是一家运动鞋公司的形象＿＿。
-品牌形象 | pǐn pái xíng xiàng | brand image | 一个品牌给人的印象 | 产品质量出了问题，会严重损害公司的＿＿。
-宣传片 | xuān chuán piàn | promotional film | 用来宣传的影片 | 这座城市拍了一部旅游＿＿，在电视上反复播放。
+品牌形象 | pǐn pái xíng xiàng | brand image | 一个商标在大家心里留下的感觉 | 产品质量出了问题，会严重损害公司的＿＿。
+宣传片 | xuān chuán piàn | promotional film | 推广某地或某物的短视频 | 这座城市拍了一部旅游＿＿，在电视上反复播放。
 传单 | chuán dān | leaflet, flyer | 印着宣传内容、发给人看的纸 | 新开的饭店派人在路口发＿＿。
 口号 | kǒu hào | slogan | 简短有力、供喊或宣传的话 | 运动会上，同学们高喊着＿＿走过主席台。 | 广告词
 幌子 | huǎng zi | pretext, front | 借口；商店门外的招牌 | 他们打着“免费体检”的＿＿，其实是为了卖保健品。
@@ -600,7 +600,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Media Literacy", "媒介素养"],
     data: `
 媒介素养 | méi jiè sù yǎng | media literacy | 正确地使用和判断各种媒体信息的能力 | 学校开设了＿＿课，教学生怎样分辨网上信息的真假。
-信息茧房 | xìn xī jiǎn fáng | information cocoon | 只看自己感兴趣的信息，像被蚕茧包住一样 | 如果只看自己喜欢的内容，人就容易陷入＿＿。
+信息茧房 | xìn xī jiǎn fáng | information cocoon | 只看自己感兴趣的内容，像被困住一样 | 如果只看自己喜欢的内容，人就容易陷入＿＿。
 算法推荐 | suàn fǎ tuī jiàn | algorithmic recommendation | 软件根据用户的习惯自动推荐内容 | ＿＿让我们总是看到同一类内容。
 信息过载 | xìn xī guò zài | information overload | 接收的信息太多，处理不过来 | 每天收到几百条消息，很多人感到＿＿，反而什么也记不住。
 淹没 | yān mò | to submerge, to drown out | 被水盖过；被大量的东西盖住 | 真实的声音常常被大量的谣言＿＿。
@@ -652,7 +652,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 石库门 | shí kù mén | shikumen (Shanghai lane house) | 上海一种老式住宅 | ＿＿是上海特有的老房子，大门是用石头做门框的。
 骑楼 | qí lóu | arcade building | 楼房下层向外伸出一部分，下面可以走人 | 广州的老街上有很多＿＿，下雨天走在下面也不怕雨。
 徽派建筑 | huī pài jiàn zhù | Huizhou-style architecture | 安徽南部一带的传统建筑风格 | 白墙黑瓦、马头墙是＿＿的特点。
-火炕 | huǒ kàng | heated brick bed | 下面可以烧火取暖的炕 | 东北的冬天很冷，很多农村人家睡＿＿。
+火炕 | huǒ kàng | heated brick bed | 北方屋里下面可以烧柴取暖的床铺 | 东北的冬天很冷，很多农村人家睡＿＿。
 土坯 | tǔ pī | sun-dried mud brick | 用泥土做成的没有烧过的砖 | 以前村里的房子大多是用＿＿盖的。
 村寨 | cūn zhài | village (esp. in mountains) | 村子，多指山区的村落 | 这个苗族＿＿建在山坡上，有一千多户人家。
 `,
@@ -675,16 +675,16 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Gardens and Parks", "园林和公园"],
     data: `
-苏州园林 | sū zhōu yuán lín | the gardens of Suzhou | 苏州的古典园林 | ＿＿面积不大，但是假山、水池、花木样样都有。
+苏州园林 | sū zhōu yuán lín | the gardens of Suzhou | 江南那座古城里的古典庭院 | ＿＿面积不大，但是假山、水池、花木样样都有。
 曲径通幽 | qū jìng tōng yōu | a winding path leads to a quiet place | 弯弯曲曲的小路通到安静美丽的地方 | 园中的小路绕过假山，通向一片竹林，真是＿＿。
 借景 | jiè jǐng | borrowed scenery | 把园子外面的景色引进园子里来 | 这座园林用了＿＿的方法，把远处的山和塔也变成了园中的风景。
 草坪 | cǎo píng | lawn | 种着草的平地 | 请爱护＿＿，不要在上面踩。
 花坛 | huā tán | flower bed | 种花的、高出地面的土台 | 广场中央有一个圆形的＿＿，里面开满了各种颜色的花。
 人工湖 | rén gōng hú | artificial lake | 人工挖成的湖 | 公园中间的＿＿是十年前挖的，现在湖边已经长满了树。
-湿地公园 | shī dì gōng yuán | wetland park | 建在湿地上的公园 | 这个＿＿里有很多水鸟，是观鸟的好地方。
+湿地公园 | shī dì gōng yuán | wetland park | 建在沼泽水乡里供人游玩的绿化区 | 这个＿＿里有很多水鸟，是观鸟的好地方。
 口袋公园 | kǒu dai gōng yuán | pocket park | 建在城市小块空地上的小公园 | 街角的那块空地变成了一个＿＿，附近的老人常去那里坐坐。
 喷泉 | pēn quán | fountain | 向上喷水的装置 | 广场上的＿＿随着音乐喷出高高的水柱。
-观景台 | guān jǐng tái | viewing platform | 供人观看风景的平台 | 站在山顶的＿＿上，可以看到整座城市。
+观景台 | guān jǐng tái | viewing platform | 供人眺望风光的高处 | 站在山顶的＿＿上，可以看到整座城市。
 `,
   },
   {
@@ -695,7 +695,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 罗马式 | luó mǎ shì | Romanesque | 欧洲中世纪早期的一种建筑风格，墙厚，窗小 | ＿＿教堂的墙很厚，窗户很小，里面比较暗。
 现代主义 | xiàn dài zhǔ yì | modernism | 二十世纪主张简洁、实用的一种建筑思潮 | 二十世纪流行的＿＿建筑反对多余的装饰，讲究实用。
 极简 | jí jiǎn | minimalist | 极其简单 | 这套公寓装修得很＿＿，房间里除了一张床和一张桌子，几乎什么也没有。
-地中海风格 | dì zhōng hǎi fēng gé | Mediterranean style | 地中海沿岸常见的建筑风格，多用白墙和蓝色 | 这家酒店是＿＿的，白色的墙配着蓝色的门窗。
+地中海风格 | dì zhōng hǎi fēng gé | Mediterranean style | 欧洲南部沿岸常见的建筑式样，多用白墙和蓝色 | 这家酒店是＿＿的，白色的墙配着蓝色的门窗。
 新中式 | xīn zhōng shì | new Chinese style | 把中国传统元素和现代设计结合起来的风格 | 这套房子装修成了＿＿，既有传统的味道，又很舒适。
 尖顶 | jiān dǐng | spire | 尖形的屋顶 | 这座教堂的＿＿高高地伸向天空。
 圆顶 | yuán dǐng | dome | 圆形的屋顶 | 罗马万神殿的＿＿已经有近两千年的历史了。
@@ -705,9 +705,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Structure and Materials", "结构和材料"],
     data: `
-砖木结构 | zhuān mù jié gòu | brick-and-timber structure | 用砖墙和木头做主要承重部分的结构 | 这座老房子是＿＿的，墙是砖砌的，屋顶是木头的。
-框架结构 | kuàng jià jié gòu | frame structure | 用梁和柱子组成的框架承重的结构 | 现在的高楼大多采用＿＿，墙只起分隔的作用。
-钢筋混凝土 | gāng jīn hùn níng tǔ | reinforced concrete | 里面放了钢筋的混凝土 | 这座大桥是用＿＿建成的，非常坚固。
+砖木结构 | zhuān mù jié gòu | brick-and-timber structure | 用烧土块墙和梁柱做主要承重部分的建造方式 | 这座老房子是＿＿的，墙是砖砌的，屋顶是木头的。
+框架结构 | kuàng jià jié gòu | frame structure | 用梁和柱子撑起整座楼的建造方式 | 现在的高楼大多采用＿＿，墙只起分隔的作用。
+钢筋混凝土 | gāng jīn hùn níng tǔ | reinforced concrete | 里面放了铁条的水泥砂石材料 | 这座大桥是用＿＿建成的，非常坚固。
 承重墙 | chéng zhòng qiáng | load-bearing wall | 支撑上面重量的墙 | 装修的时候不能随便拆＿＿，否则楼房会有危险。
 打地基 | dǎ dì jī | to lay a foundation | 建房子前先做好下面的基础 | 盖高楼首先要＿＿，基础打得牢，楼才稳。
 夯土 | hāng tǔ | rammed earth | 用力砸实的土 | 长城有些地方是用＿＿筑成的，已经有两千多年的历史。
@@ -736,7 +736,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["Floor Plans", "户型"],
     data: `
 户型 | hù xíng | flat layout | 住房内部房间的布局 | 买房子不光要看价钱，还要看＿＿好不好。
-两室一厅 | liǎng shì yì tīng | two bedrooms and a living room | 两个卧室、一个客厅的住房 | 他们一家三口住在一套＿＿的房子里。
+两室一厅 | liǎng shì yì tīng | two bedrooms and a living room | 二间卧房、外加会客间的住宅 | 他们一家三口住在一套＿＿的房子里。
 主卧 | zhǔ wò | master bedroom | 最大的卧室 | ＿＿最大，还带一个卫生间，是爸爸妈妈住的。 | 次卧
 次卧 | cì wò | second bedroom | 比最大的卧室小的卧室 | 我住的是＿＿，比爸妈的房间小一点。
 阳台 | yáng tái | balcony | 楼房伸出墙外的平台 | 奶奶在＿＿上种了很多花。
@@ -757,7 +757,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 地毯 | dì tǎn | carpet, rug | 铺在地上的毯子 | 客厅里铺着一块厚厚的＿＿，光着脚走在上面很舒服。
 挂毯 | guà tǎn | tapestry | 挂在墙上做装饰的毯子 | 墙上挂着一幅＿＿，上面织着雪山和草原。
 狭窄 | xiá zhǎi | narrow | 宽度小 | 老城区的街道很＿＿，两辆车很难同时通过。 | 窄小
-窄小 | zhǎi xiǎo | narrow and small | 又窄又小 | 他们住在一间＿＿的屋子里，只能放下一张床。 | 狭窄
+窄小 | zhǎi xiǎo | narrow and small | 地方很局促 | 他们住在一间＿＿的屋子里，只能放下一张床。 | 狭窄
 地窖 | dì jiào | cellar | 储存东西的地洞或地下室 | 冬天，北方的农民把白菜和土豆放在＿＿里。
 被窝 | bèi wō | quilt (folded for sleeping) | 睡觉时叠成长筒形的被子 | 冬天的早上，他总是不想从＿＿里出来。
 `,
@@ -769,7 +769,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 地标建筑 | dì biāo jiàn zhù | landmark building | 能代表一个地方的有名的建筑 | 东方明珠塔是上海的＿＿之一。 | 摩天大楼 观光塔
 天际线 | tiān jì xiàn | skyline | 天空和地面建筑相接的线 | 夜晚，江边的高楼亮起灯光，城市的＿＿非常美。
 超高层 | chāo gāo céng | super high-rise | 特别高的楼房 | 一般把高度超过一百米的楼房叫作＿＿建筑。
-电梯房 | diàn tī fáng | flat in a building with lifts | 装有电梯的楼房里的住房 | 爷爷年纪大了，爬楼梯困难，就搬进了＿＿。
+电梯房 | diàn tī fáng | flat in a building with lifts | 装有升降机的楼里的住宅 | 爷爷年纪大了，爬楼梯困难，就搬进了＿＿。
 顶层 | dǐng céng | top floor | 最高的一层 | 他住在＿＿，夏天屋里特别热。 | 底层
 底层 | dǐ céng | ground floor | 最低的一层 | 这栋楼的＿＿是商店，二楼以上是住宅。
 别墅 | bié shù | villa | 带花园的独立住宅 | 他们在海边买了一栋＿＿，周末去那里度假。
@@ -788,14 +788,14 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 住宅区 | zhù zhái qū | residential area | 主要用来住人的地区 | 工厂不能建在＿＿旁边，免得噪音影响居民。
 工业区 | gōng yè qū | industrial zone | 工厂集中的地区 | 城市的＿＿一般建在下风的地方，减少对居民的污染。
 开发区 | kāi fā qū | development zone | 为发展经济专门划出来的地区 | 十年前这里还是农田，现在成了经济＿＿，建了很多工厂。
-老城区 | lǎo chéng qū | old town | 城市里历史比较长的区域 | ＿＿的街道很窄，但是保留了很多老房子。
+老城区 | lǎo chéng qū | old town | 都会里年代久远的街巷 | ＿＿的街道很窄，但是保留了很多老房子。
 卫星城 | wèi xīng chéng | satellite town | 在大城市周围、分担大城市功能的小城市 | 为了减轻市中心的压力，政府在大城市周围建了几座＿＿。
 `,
   },
   {
     theme: ["Renewal and Housing", "更新和住房"],
     data: `
-旧城改造 | jiù chéng gǎi zào | redevelopment of old districts | 改造城市里的旧区 | 在＿＿中，有价值的老建筑应该保留下来。 | 城市更新
+旧城改造 | jiù chéng gǎi zào | redevelopment of old districts | 翻新都会里年代久远的街巷 | 在＿＿中，有价值的老建筑应该保留下来。 | 城市更新
 城市更新 | chéng shì gēng xīn | urban renewal | 对城市旧区的改造和更新 | 这个老工厂经过＿＿，变成了一个艺术区。 | 旧城改造
 棚户区 | péng hù qū | shanty area | 用简陋材料搭的房子集中的地区 | 经过改造，过去的＿＿变成了整齐的小区。
 安置房 | ān zhì fáng | resettlement housing | 为拆迁居民提供的住房 | 拆迁以后，这些居民都搬进了政府建的＿＿。 | 保障房
@@ -829,7 +829,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 无障碍设施 | wú zhàng ài shè shī | barrier-free facilities | 方便残疾人、老人使用的设施 | 坡道、盲道和带扶手的厕所都是＿＿。
 消防栓 | xiāo fáng shuān | fire hydrant | 供消防车取水的设备 | 路边红色的＿＿是用来灭火的，不能在它前面停车。
 坡道 | pō dào | ramp | 有坡度的通道 | 大楼门口修了一条＿＿，坐轮椅的人也能进去。
-消防通道 | xiāo fáng tōng dào | fire lane | 着火时消防车走的通道 | ＿＿上不能停车，否则着火时消防车进不来。
+消防通道 | xiāo fáng tōng dào | fire lane | 着火时救火车走的路 | ＿＿上不能停车，否则着火时消防车进不来。
 应急避难所 | yìng jí bì nàn suǒ | emergency shelter | 发生灾害时人们临时躲避的地方 | 地震发生后，居民们都转移到了附近的＿＿。
 停机坪 | tíng jī píng | apron, helipad | 停放飞机的地方 | 医院楼顶有一个＿＿，直升机可以直接把病人送来。
 污水处理厂 | wū shuǐ chǔ lǐ chǎng | sewage treatment plant | 把脏水变干净的工厂 | 城市的脏水要先送到＿＿，变干净了才能流进河里。

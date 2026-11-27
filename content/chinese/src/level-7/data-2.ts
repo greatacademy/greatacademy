@@ -147,7 +147,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 内脏 | nèi zàng | internal organs | 胸和肚子里的各种器官 | 心、肝、肺、胃、肠都是长在身体里面的＿＿。 | 器官
 肠道 | cháng dào | intestinal tract | 消化食物、吸收营养的长管子 | 人的＿＿有好几米长，分成小肠和大肠两部分。
 大肠 | dà cháng | large intestine | 肠的后一段，比较粗 | 食物先经过小肠，再进入＿＿。
-小肠 | xiǎo cháng | small intestine | 肠的前一段，细而长，吸收营养最多 | 食物里的营养主要在＿＿里被吸收。 | 肠道
+小肠 | xiǎo cháng | small intestine | 胃下面那段细长的消化器官，吸收营养最多 | 食物里的营养主要在＿＿里被吸收。 | 肠道
 声带 | shēng dài | vocal cords | 喉部发出声音的部分 | 他大声喊了一天，＿＿受了伤，几天说不出话。
 颈部 | jǐng bù | neck | 头下面连接身体的部分 | 长时间低头看手机，＿＿会很累。
 `,
@@ -164,7 +164,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 筋骨 | jīn gǔ | sinews and bones | 筋和骨头，也指身体 | 爷爷每天早上打太极拳，活动＿＿。 | 四肢
 抽筋 | chōu jīn | to get a cramp | 肌肉突然变紧、很疼 | 他游泳时腿突然＿＿了，赶紧上了岸。
 假肢 | jiǎ zhī | artificial limb | 人工做的胳膊或腿 | 他失去了一条腿，装上＿＿以后又能走路了。
-伤筋动骨 | shāng jīn dòng gǔ | to injure bones and sinews | 骨头和筋受了伤 | 俗话说“＿＿一百天”，骨头伤了要休息很久才能好。
+伤筋动骨 | shāng jīn dòng gǔ | to injure bones and sinews | 身体硬架子和韧带受了损 | 俗话说“＿＿一百天”，骨头伤了要休息很久才能好。
 `,
   },
   {
@@ -175,7 +175,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 喉咙 | hóu lóng | throat | 嘴后面通向食道和气管的地方 | 医生用小灯照了照他的＿＿，说有点儿发炎。
 咽 | yàn | to swallow | 让东西从嘴里进到胃里 | 这片药太大了，他＿＿不下去。
 痰 | tán | phlegm | 从嗓子里咳出来的黏东西 | 不要随地吐＿＿，这样不卫生。
-化痰 | huà tán | to clear phlegm | 让痰变少、变稀 | 这种药能＿＿，喝了以后嗓子里舒服多了。 | 止咳
+化痰 | huà tán | to clear phlegm | 让咳出来的黏液变少变稀 | 这种药能＿＿，喝了以后嗓子里舒服多了。 | 止咳
 止咳 | zhǐ ké | to stop a cough | 让咳嗽停下来 | 这种药是＿＿的，咳得厉害的时候喝一点。 | 化痰
 喘气 | chuǎn qì | to breathe hard | 大口地呼吸 | 他一口气跑上了十楼，累得直＿＿。
 呼吸道 | hū xī dào | respiratory tract | 空气进入肺要经过的通道 | 冬天＿＿疾病比较多，出门要戴好口罩。
@@ -186,21 +186,21 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Skin Troubles", "皮肤问题"],
     data: `
 痒 | yǎng | itchy | 皮肤上让人想去抓的感觉 | 被虫子叮了一口，皮肤又红又＿＿。 | 发痒
-发痒 | fā yǎng | to itch | 皮肤开始痒起来 | 他对羊毛过敏，穿上这件毛衣全身＿＿。 | 痒
+发痒 | fā yǎng | to itch | 皮肤开始又刺又难受，想去挠 | 他对羊毛过敏，穿上这件毛衣全身＿＿。 | 痒
 湿疹 | shī zhěn | eczema | 皮肤发红、很痒、常常反复出现的病 | 天气潮湿的时候，她的＿＿又犯了。
 水痘 | shuǐ dòu | chickenpox | 儿童常得的一种传染病，身上起小水泡 | 他小时候得过＿＿，身上起了很多小红点。
 麻疹 | má zhěn | measles | 一种传染病，发烧，全身起红点 | 打疫苗可以预防＿＿。 | 水痘
 青春痘 | qīng chūn dòu | acne, pimples | 年轻人脸上长的小红点 | 他十几岁的时候，脸上长了很多＿＿。
-疤痕 | bā hén | scar | 伤好了以后留下的痕迹 | 手术以后，他的肚子上留下了一道＿＿。 | 伤疤
+疤痕 | bā hén | scar | 伤好了以后留下的印子 | 手术以后，他的肚子上留下了一道＿＿。 | 伤疤
 伤疤 | shāng bā | scar of a wound | 伤口长好后留下的印子 | 俗话说“好了＿＿忘了疼”。 | 疤痕
 脱皮 | tuō pí | to peel | 皮肤一层一层地掉下来 | 他在海边晒了一整天，第二天背上开始＿＿。
-皮肤科 | pí fū kē | dermatology | 医院里看皮肤病的科室 | 他脸上起了很多红点，妈妈带他去医院的＿＿看病。
+皮肤科 | pí fū kē | dermatology | 医院里看湿疹、痘痘等病的部门 | 他脸上起了很多红点，妈妈带他去医院的＿＿看病。
 `,
   },
   {
     theme: ["Stomach Troubles", "肠胃不适"],
     data: `
-呕吐 | ǒu tù | to vomit | 胃里的东西从嘴里吐出来 | 他坐船时晕得厉害，还＿＿了好几次。 | 干呕
+呕吐 | ǒu tù | to vomit | 胃里的东西从嘴里翻涌出来 | 他坐船时晕得厉害，还＿＿了好几次。 | 干呕
 干呕 | gān ǒu | to retch | 想吐又吐不出东西 | 他一闻到这股味道就＿＿，可是什么也没吐出来。
 腹泻 | fù xiè | diarrhoea | 大便次数多，而且很稀 | ＿＿就是人们常说的拉肚子。
 肠胃 | cháng wèi | stomach and intestines | 肠和胃，也指消化能力 | 他的＿＿不好，不能吃太辣的东西。
@@ -208,7 +208,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 泻药 | xiè yào | laxative | 让人大便的药 | ＿＿不能随便吃，吃多了会拉肚子。
 便秘 | biàn mì | constipation | 大便很干，好几天解不出来 | 多吃蔬菜、多喝水可以预防＿＿。
 胀气 | zhàng qì | bloating | 肚子里气太多，觉得胀 | 他吃了太多豆子，肚子＿＿，很不舒服。 | 消化不良
-消化不良 | xiāo huà bù liáng | indigestion | 吃下去的东西不容易消化 | 晚饭吃得太多太晚，容易＿＿。 | 胀气
+消化不良 | xiāo huà bù liáng | indigestion | 吃下去的东西难以吸收，肚子胀 | 晚饭吃得太多太晚，容易＿＿。 | 胀气
 食物中毒 | shí wù zhòng dú | food poisoning | 吃了坏的或有毒的东西而生病 | 夏天饭菜容易坏，要小心＿＿。
 `,
   },
@@ -235,10 +235,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 局部 | jú bù | local; part | 一部分，不是全部 | 这只是一个小手术，只需要＿＿麻醉。
 剖腹产 | pōu fù chǎn | caesarean section | 切开肚子把孩子取出来的手术 | 孩子太大了，医生建议她做＿＿。
 缝合 | féng hé | to suture | 用针线把伤口连起来 | 手术结束后，医生把伤口＿＿好了。
-缝针 | féng zhēn | to have stitches | 用针线缝伤口 | 伤口很深，需要去医院＿＿。 | 缝合
+缝针 | féng zhēn | to have stitches | 用丝线把伤口合起来 | 伤口很深，需要去医院＿＿。 | 缝合
 解剖 | jiě pōu | to dissect | 把人或动物的身体切开来研究 | 医学生要上＿＿课，了解人体的结构。
 切除 | qiē chú | to remove surgically | 用手术切掉 | 医生给他＿＿了发炎的盲肠。
-手术刀 | shǒu shù dāo | scalpel | 做手术用的小刀 | 外科医生拿起＿＿，开始做手术。
+手术刀 | shǒu shù dāo | scalpel | 医生做外科切割用的锋利器具 | 外科医生拿起＿＿，开始做手术。
 术后 | shù hòu | after an operation | 手术以后 | ＿＿要好好休息，按时吃药。
 `,
   },
@@ -265,7 +265,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 用药 | yòng yào | to use medicine | 给病人吃药、打针等 | 孩子＿＿要特别小心，不能随便吃大人的药。 | 服药
 疗效 | liáo xiào | curative effect | 治疗的效果 | 这种新药的＿＿很好，病人吃了一个星期就好多了。
 口服 | kǒu fú | to take orally | 从嘴里吃下去 | 这种药是＿＿的，一天三次，每次两片。
-外用 | wài yòng | for external use | 只用在皮肤外面 | 这瓶药水只能＿＿，千万不能喝。
+外用 | wài yòng | for external use | 只抹在皮肤上，不能吃 | 这瓶药水只能＿＿，千万不能喝。
 疗程 | liáo chéng | course of treatment | 治疗需要的一段时间 | 这种药要吃满一个＿＿，不能好了一点儿就停。
 药丸 | yào wán | pill | 圆粒的药 | 这种＿＿很小，很容易咽下去。
 退烧药 | tuì shāo yào | fever medicine | 让体温降下来的药 | 他发烧到三十九度，医生给他开了＿＿。
@@ -276,7 +276,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Fat and Diet", "脂肪和饮食"],
     data: `
 脂肪 | zhī fáng | fat | 人和动物身体里储存能量的油 | 这种肉＿＿很多，不要吃太多。 | 油脂
-减脂 | jiǎn zhī | to cut body fat | 减少身体里的脂肪 | 他每天跑步，想要＿＿。
+减脂 | jiǎn zhī | to cut body fat | 让身体里的肥肉变少 | 他每天跑步，想要＿＿。
 油脂 | yóu zhī | oils and fats | 油的总称 | 炸的食物含有很多＿＿。 | 脂肪
 高血脂 | gāo xuè zhī | high blood lipids | 血液里的脂肪太多 | 爸爸检查出了＿＿，医生让他少吃肥肉。 | 脂肪肝
 体脂 | tǐ zhī | body fat | 身体里脂肪的多少 | 这台机器不但能称体重，还能测＿＿。
@@ -284,7 +284,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 脂肪肝 | zhī fáng gān | fatty liver | 肝里脂肪太多的病 | 经常吃得太油又不运动，容易得＿＿。 | 高血脂
 暴饮暴食 | bào yǐn bào shí | to overeat | 一下子吃得、喝得太多 | 过节的时候要注意，不要＿＿。
 皮下 | pí xià | under the skin | 皮肤下面 | 打针有好几种，有的打在肌肉里，有的打在＿＿。
-营养不良 | yíng yǎng bù liáng | malnutrition | 吃的东西不够或不全面，身体缺营养 | 这个孩子太挑食，有点儿＿＿。
+营养不良 | yíng yǎng bù liáng | malnutrition | 吃得太少或太单一，身体缺所需的成分 | 这个孩子太挑食，有点儿＿＿。
 `,
   },
   {
@@ -293,7 +293,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 肿瘤 | zhǒng liú | tumour | 身体某部分不正常地长出来的块 | 检查发现他肺部有一个小＿＿，好在不严重。 | 病变
 良性 | liáng xìng | benign | 对生命没有大危险的 | ＿＿肿瘤一般长得慢，不会扩散到别的地方。
 恶性 | è xìng | malignant | 会扩散、对生命有很大危险的 | ＿＿肿瘤就是人们常说的癌症。
-脑瘤 | nǎo liú | brain tumour | 长在脑子里的肿瘤 | 他总是头疼，检查后发现长了一个＿＿。 | 肿瘤
+脑瘤 | nǎo liú | brain tumour | 长在头颅里的肿块 | 他总是头疼，检查后发现长了一个＿＿。 | 肿瘤
 化疗 | huà liáo | chemotherapy | 用药物治疗癌症 | ＿＿是用药物杀死癌细胞，病人可能会掉头发。
 放疗 | fàng liáo | radiotherapy | 用射线照射治疗癌症 | ＿＿是用射线照射来杀死癌细胞。
 早期 | zǎo qī | early stage | 一种病开始的阶段 | 很多癌症如果在＿＿发现，是可以治好的。
@@ -321,7 +321,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Disability", "残障"],
     data: `
 聋人 | lóng rén | deaf person | 听不见声音的人 | 很多＿＿用手语和别人交流。
-耳聋 | ěr lóng | deaf | 耳朵听不见 | 爷爷年纪大了，有点儿＿＿，你说话要大声点。
+耳聋 | ěr lóng | deaf | 听不见声音 | 爷爷年纪大了，有点儿＿＿，你说话要大声点。
 聋哑 | lóng yǎ | deaf and mute | 听不见也不能说话 | 这所学校专门教＿＿儿童。
 障碍 | zhàng ài | obstacle | 挡在前面的东西 | 语言不通是他在国外生活的最大＿＿。
 残障 | cán zhàng | disability | 身体或智力有残缺 | 这家公司愿意招聘＿＿人士。 | 视障
@@ -374,7 +374,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 调理 | tiáo lǐ | to nurse back to health | 慢慢地调养身体 | 病好了以后，她又吃了一个月中药＿＿身体。
 上火 | shàng huǒ | to suffer from internal heat | 中医说的嘴里长泡、嗓子疼等症状 | 他最近吃了太多辣的东西，有点儿＿＿。
 阴阳 | yīn yáng | yin and yang | 中国古代思想中相对的两个方面 | 中医用＿＿来解释身体的变化。
-中成药 | zhōng chéng yào | ready-made Chinese medicine | 做成药丸、药片等、可以直接吃的中药 | 比起自己熬汤药，吃＿＿方便得多。
+中成药 | zhōng chéng yào | ready-made Chinese medicine | 用传统医方制好丸、片等、可直接服用的制剂 | 比起自己熬汤药，吃＿＿方便得多。
 `,
   },
   // Unit 5: Nature and Ecology.
@@ -430,12 +430,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 长颈鹿 | cháng jǐng lù | giraffe | 脖子很长的动物 | ＿＿是世界上最高的动物。
 鹿角 | lù jiǎo | antler | 鹿头上长的角 | 这只鹿的＿＿又大又漂亮。
 狼 | láng | wolf | 像狗的野兽，常常成群生活 | 夜里，山上传来＿＿的叫声。 | 狼群
-狼群 | láng qún | wolf pack | 一群狼 | 一个＿＿里有好几只狼，它们一起打猎。 | 狼
+狼群 | láng qún | wolf pack | 许多凶猛的野兽结伴捕猎 | 一个＿＿里有好几只狼，它们一起打猎。 | 狼
 老鼠 | lǎo shǔ | mouse, rat | 尾巴长、爱偷吃粮食的小动物 | 猫会抓＿＿。
 松鼠 | sōng shǔ | squirrel | 尾巴大、在树上生活、爱吃果子的小动物 | 公园的树上有一只＿＿，正抱着果子吃。 | 老鼠
 袋鼠 | dài shǔ | kangaroo | 腿很有力、肚子上有口袋的动物 | ＿＿主要生活在澳大利亚，用后腿跳着走。
 鼠疫 | shǔ yì | plague | 由老鼠等传播的一种严重的传染病 | 历史上，＿＿曾经让欧洲很多人死去。
-胆小如鼠 | dǎn xiǎo rú shǔ | timid as a mouse | 胆子非常小 | 他＿＿，晚上一个人不敢出门。
+胆小如鼠 | dǎn xiǎo rú shǔ | timid as a mouse | 非常害怕，一点也不勇敢 | 他＿＿，晚上一个人不敢出门。
 `,
   },
   {
@@ -460,12 +460,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 蚊帐 | wén zhàng | mosquito net | 挂在床上挡蚊子的网 | 以前夏天睡觉时，人们常常挂＿＿。
 蚊香 | wén xiāng | mosquito coil | 点着以后能赶走蚊子的东西 | 他在屋里点了一盘＿＿。
 驱蚊 | qū wén | to repel mosquitoes | 把蚊子赶走 | 出去露营别忘了带＿＿水。 | 灭蚊
-灭蚊 | miè wén | to kill mosquitoes | 把蚊子消灭 | 夏天到了，社区组织大家＿＿，清理积水。
+灭蚊 | miè wén | to kill mosquitoes | 把吸血的小飞虫杀死 | 夏天到了，社区组织大家＿＿，清理积水。
 益虫 | yì chóng | beneficial insect | 对人有好处的昆虫 | 蜜蜂能帮植物传花粉，是＿＿。
 虫卵 | chóng luǎn | insect egg | 昆虫产下的卵 | 叶子背面有很多＿＿，过几天就会变成小虫子。
 寄生 | jì shēng | to be a parasite | 生活在别的生物身上，靠它活着 | 有些虫子＿＿在动物身体里，让动物生病。
 共生 | gòng shēng | to live in symbiosis | 两种生物生活在一起，互相得到好处 | 蜜蜂采花蜜，也帮花传粉，这种两方都得到好处的生活关系叫＿＿。
-珊瑚虫 | shān hú chóng | coral polyp | 生活在海里、能造出珊瑚的小动物 | 珊瑚是由很多小小的＿＿造成的。
+珊瑚虫 | shān hú chóng | coral polyp | 生活在海里、能造出礁石的小动物 | 珊瑚是由很多小小的＿＿造成的。
 `,
   },
   {
@@ -473,7 +473,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 湿地 | shī dì | wetland | 地面常有水、长着水草的地方 | ＿＿被叫做“地球之肾”，能净化水。 | 沼泽 沼泽地
 沼泽 | zhǎo zé | marsh, swamp | 水草多、地面软、容易陷进去的地方 | 这片＿＿很危险，人走进去可能会沉下去。 | 沼泽地 泥沼
-沼泽地 | zhǎo zé dì | marshland | 有沼泽的地方 | 这块＿＿里生活着很多水鸟。 | 沼泽 泥沼
+沼泽地 | zhǎo zé dì | marshland | 水草丛生、又湿又软、容易陷下去的低洼处 | 这块＿＿里生活着很多水鸟。 | 沼泽 泥沼
 泥沼 | ní zhǎo | mire; predicament | 很软的泥地；比喻很难摆脱的环境 | 他的公司落入了经济困难的＿＿，很难走出来。 | 沼泽 沼泽地
 沼气 | zhǎo qì | marsh gas, biogas | 草和粪便等在水里腐烂后产生的可以燃烧的气体 | 农村用＿＿做饭，又干净又省钱。
 河滩 | hé tān | river beach | 河边的沙地 | 孩子们在＿＿上找漂亮的石头。 | 沙滩 海滩
@@ -487,7 +487,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Coral Reefs", "珊瑚礁"],
     data: `
 珊瑚 | shān hú | coral | 海里一种像树枝的东西，由小动物造成 | 海底的＿＿五颜六色，非常好看。 | 珊瑚礁
-珊瑚礁 | shān hú jiāo | coral reef | 由珊瑚形成的礁石 | 澳大利亚东北海岸有世界上最大的＿＿。
+珊瑚礁 | shān hú jiāo | coral reef | 由海里小动物的骨骼堆成的浅海岩石 | 澳大利亚东北海岸有世界上最大的＿＿。
 礁石 | jiāo shí | rock (in the sea) | 海里或江河里的大石头 | 海浪一次又一次地打在＿＿上。 | 暗礁
 暗礁 | àn jiāo | hidden reef | 在水面下、看不见的礁石 | 这一带海里有很多＿＿，船很容易出事故。 | 礁石
 礁岛 | jiāo dǎo | reef island | 由礁石形成的小岛 | 这个＿＿很小，上面只长着几种小树。
@@ -507,7 +507,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 内涝 | nèi lào | urban waterlogging | 城市里下大雨后积水排不出去 | 一场大雨以后，城里很多路段出现了＿＿。 | 积水
 排涝 | pái lào | to drain waterlogged land | 把地里或路上的积水排出去 | 大雨以后，工人们连夜＿＿。
 积水 | jī shuǐ | standing water | 地上存着的水 | 下完雨，路上有很多＿＿，开车要慢一点。
-决堤 | jué dī | to breach a dike | 河水冲破了堤 | 河水太大，＿＿了，附近的村子都进了水。
+决堤 | jué dī | to breach a dike | 河水冲垮了岸边挡水的土坝 | 河水太大，＿＿了，附近的村子都进了水。
 枯水期 | kū shuǐ qī | low-water season | 一年里江河水最少的时期 | 冬天是这条河的＿＿，河里的水很少。
 水位 | shuǐ wèi | water level | 江河湖海水面的高度 | 连着下了几天雨，河里的＿＿涨了很多。
 旱灾 | hàn zāi | drought | 长时间不下雨造成的灾害 | 今年这里发生了＿＿，很多庄稼都干死了。
@@ -521,10 +521,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 霜降 | shuāng jiàng | Frost's Descent (solar term) | 二十四节气之一，在十月下旬 | ＿＿以后，天气越来越冷了。
 结霜 | jié shuāng | to frost over | 东西表面上结了霜 | 天太冷了，窗户上都＿＿了。
 寒潮 | hán cháo | cold wave | 从北方来的强冷空气 | ＿＿来了，气温一天就下降了十几度。
-冰霜 | bīng shuāng | ice and frost | 冰和霜；比喻态度冷 | 她脸上冷若＿＿，一句话也不说。 | 霜
-风霜 | fēng shuāng | hardships | 风和霜，比喻经历的困难 | 老人的脸上写满了＿＿。
+冰霜 | bīng shuāng | ice and frost | 冻结的水和地面的白色结晶；比喻态度冷 | 她脸上冷若＿＿，一句话也不说。 | 霜
+风霜 | fēng shuāng | hardships | 比喻经历的艰难困苦 | 老人的脸上写满了＿＿。
 雪上加霜 | xuě shàng jiā shuāng | one disaster on top of another | 比喻接连遭受灾难 | 他刚丢了工作，又生了病，真是＿＿。
-霜叶 | shuāng yè | autumn leaves | 秋天经过霜变红的叶子 | 秋天，满山的＿＿红得像火一样。
+霜叶 | shuāng yè | autumn leaves | 深秋经寒冷变红的枫树片片 | 秋天，满山的＿＿红得像火一样。
 无霜期 | wú shuāng qī | frost-free period | 一年里没有霜的日子 | 这里的＿＿很长，一年可以种两次庄稼。
 `,
   },
@@ -538,7 +538,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 堤岸 | dī àn | embankment | 河、湖边上的堤 | 洪水冲坏了一段＿＿。 | 河堤
 堤防 | dī fáng | levees | 防水的堤 | 雨季以前，政府加固了＿＿。 | 河堤
 筑坝 | zhù bà | to build a dam | 修水坝 | 在河上＿＿会影响鱼的游动。
-海堤 | hǎi dī | sea wall | 沿着海边修的堤 | 这道＿＿挡住了海水，保护了后面的村子。
+海堤 | hǎi dī | sea wall | 沿着岸边修的挡浪的坝 | 这道＿＿挡住了海水，保护了后面的村子。
 水电站 | shuǐ diàn zhàn | hydroelectric station | 用水力发电的地方 | 这个＿＿发的电可以供好几个城市用。 | 水坝
 蓄水 | xù shuǐ | to store water | 把水存起来 | 雨季的时候，大坝开始＿＿，留着旱季用。
 `,
@@ -547,15 +547,15 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Soil", "土壤"],
     data: `
 肥沃 | féi wò | fertile | 土地里养分多 | 这里的土地很＿＿，种什么都长得好。
-沃土 | wò tǔ | fertile soil | 肥沃的土地 | 黑土地是一片＿＿，出产大量粮食。 | 沃野
-沃野 | wò yě | fertile plain | 肥沃的大片田野 | 站在山上往下看，＿＿千里，一眼望不到边。 | 沃土
+沃土 | wò tǔ | fertile soil | 很肥、适合耕种的田地 | 黑土地是一片＿＿，出产大量粮食。 | 沃野
+沃野 | wò yě | fertile plain | 很肥的大片田地 | 站在山上往下看，＿＿千里，一眼望不到边。 | 沃土
 腐烂 | fǔ làn | to rot | 东西坏了、烂了 | 落叶＿＿以后会变成土里的养分。
-腐殖质 | fǔ zhí zhì | humus | 动植物腐烂以后在土里形成的物质 | 森林的土里有很多＿＿，所以很肥。 | 腐叶
-腐叶 | fǔ yè | rotting leaves | 腐烂的落叶 | 用＿＿做的土特别适合养花。
+腐殖质 | fǔ zhí zhì | humus | 动植物烂掉以后在土里形成的黑色养料 | 森林的土里有很多＿＿，所以很肥。 | 腐叶
+腐叶 | fǔ yè | rotting leaves | 落地后烂掉的枯黄片片 | 用＿＿做的土特别适合养花。
 侵蚀 | qīn shí | to erode | 慢慢地损坏 | 风和水长年＿＿着山上的石头。
 水土流失 | shuǐ tǔ liú shī | soil erosion | 土被水冲走，土地变坏 | 山上的树被砍光了，造成了严重的＿＿。
 风化 | fēng huà | to weather | 石头长时间受风吹日晒而变得松散 | 这块石头＿＿得很厉害，用手一摸就掉下来很多沙子。
-堆肥 | duī féi | compost | 把落叶等堆起来变成的肥料 | 她用厨房里的菜叶做＿＿。
+堆肥 | duī féi | compost | 把落叶等积起来沤成的养料 | 她用厨房里的菜叶做＿＿。
 `,
   },
   {
@@ -568,7 +568,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 退耕还林 | tuì gēng huán lín | to return farmland to forest | 不在山坡上种庄稼，改种树 | 为了保护环境，这里实行＿＿。
 农耕 | nóng gēng | farming | 种地 | 中国有几千年的＿＿历史。
 春耕 | chūn gēng | spring ploughing | 春天的耕地播种 | 天气暖和了，农民开始忙着＿＿。 | 深耕
-深耕 | shēn gēng | to plough deep | 把地耕得很深 | ＿＿能让土变松，庄稼长得更好。
+深耕 | shēn gēng | to plough deep | 犁地时翻到地下很远的地方 | ＿＿能让土变松，庄稼长得更好。
 精耕细作 | jīng gēng xì zuò | intensive farming | 认真细心地种地 | 他们靠＿＿，在这块小地上收了很多粮食。
 耕牛 | gēng niú | plough ox | 用来耕地的牛 | 以前农民家里都有＿＿，现在大多用机器了。
 `,
@@ -577,12 +577,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Irrigation", "灌溉"],
     data: `
 灌溉 | guàn gài | to irrigate | 把水输送到田里 | 这条河的水用来＿＿两岸的农田。 | 浇灌
-浇灌 | jiāo guàn | to water | 浇水，让植物得到水 | 老师用心＿＿着一个个“小树苗”。 | 灌溉
+浇灌 | jiāo guàn | to water | 给植物供水 | 老师用心＿＿着一个个“小树苗”。 | 灌溉
 灌木 | guàn mù | shrub | 比较矮、没有主干的树 | 路边种了一排＿＿，修得很好看。
 水渠 | shuǐ qú | irrigation ditch | 人工挖的引水的道 | 农民修了一条＿＿，把河水引到田里。 | 沟渠 渠道
 沟渠 | gōu qú | ditches | 水沟和水渠 | 田间的＿＿把水送到每一块地里。 | 水渠 渠道
 渠道 | qú dào | channel | 水道；比喻办法、途径 | 你可以通过正规＿＿买到这本书。
-滴灌 | dī guàn | drip irrigation | 让水一滴一滴地流到植物根部 | 在缺水的地方，用＿＿可以省很多水。
+滴灌 | dī guàn | drip irrigation | 让水一点点地流到植物根部 | 在缺水的地方，用＿＿可以省很多水。
 灌水 | guàn shuǐ | to pour in water | 往里面放水 | 他往瓶子里＿＿，再把花插进去。
 灌输 | guàn shū | to instil | 把思想、知识传给人 | 好的教育不只是＿＿知识，还要教学生自己思考。
 水到渠成 | shuǐ dào qú chéng | to come naturally | 条件成熟了，事情自然成功 | 只要你努力学习，考上大学是＿＿的事。
@@ -615,7 +615,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 防风林 | fáng fēng lín | windbreak | 用来挡风的树林 | 村子北边种了一排＿＿，挡住了风沙。
 碳排放 | tàn pái fàng | carbon emissions | 排到空气里的二氧化碳 | 少开车、多坐公交车可以减少＿＿。
 垃圾分类 | lā jī fēn lèi | waste sorting | 把垃圾按种类分开放 | 现在很多城市都实行＿＿，纸、塑料要分开放。
-节能减排 | jié néng jiǎn pái | to save energy and cut emissions | 节约能源，减少污染物的排放 | 为了＿＿，工厂换了新的机器。
+节能减排 | jié néng jiǎn pái | to save energy and cut emissions | 少用燃料电力，少放废气废水 | 为了＿＿，工厂换了新的机器。
 `,
   },
   // Unit 6: Science and Technology.
@@ -638,9 +638,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Filters and Solutions", "过滤和溶液"],
     data: `
 过滤 | guò lǜ | to filter | 让液体或气体通过，把杂质留下 | 河水要经过＿＿才能喝。
-滤网 | lǜ wǎng | filter screen | 用来过滤的网 | 空调的＿＿要经常清洗。 | 滤纸
+滤网 | lǜ wǎng | filter screen | 拦住杂质、只让液体通过的细孔筛 | 空调的＿＿要经常清洗。 | 滤纸
 滤纸 | lǜ zhǐ | filter paper | 用来过滤的纸 | 做实验时，老师用＿＿把水里的沙子分离出来。 | 滤网
-净水器 | jìng shuǐ qì | water purifier | 把水变干净的机器 | 家里装了一台＿＿，水可以直接喝。
+净水器 | jìng shuǐ qì | water purifier | 让饮用的自来液体变得更清洁的过滤设备 | 家里装了一台＿＿，水可以直接喝。
 溶液 | róng yè | solution | 一种物质溶解在另一种物质里形成的液体 | 把盐放进水里，盐溶解以后就成了盐水＿＿。
 杂质 | zá zhì | impurity | 混在里面的不纯的东西 | 这块金子里含有一些＿＿。
 渗透 | shèn tòu | to permeate | 液体慢慢透过去；比喻慢慢进入 | 雨水慢慢地＿＿到地下。 | 渗水
@@ -652,25 +652,25 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Cracks and Splitting", "裂缝和分裂"],
     data: `
-裂缝 | liè fèng | crack | 裂开的细长的缝儿 | 地震以后，墙上出现了一道＿＿。 | 裂痕 裂口
+裂缝 | liè fèng | crack | 破开的细长的空隙 | 地震以后，墙上出现了一道＿＿。 | 裂痕 裂口
 裂开 | liè kāi | to split open | 破开，分开 | 天太干了，地都＿＿了。
 分裂 | fēn liè | to divide | 一个分成几个 | 一个细胞＿＿成两个细胞。
 裂变 | liè biàn | fission | 原子核分成两个或几个，放出能量 | 核电站利用原子核＿＿产生的能量发电。
 破裂 | pò liè | to rupture | 完整的东西破开 | 气球充气太多，一下子＿＿了。 | 断裂
 断裂 | duàn liè | to fracture | 断开 | 这根钢管受力太大，已经＿＿了。
-裂痕 | liè hén | crack; rift | 东西裂开的痕迹；比喻感情上的分歧 | 那次吵架以后，两个人的友谊有了＿＿。 | 裂缝
+裂痕 | liè hén | crack; rift | 东西破开的纹路；比喻感情上的分歧 | 那次吵架以后，两个人的友谊有了＿＿。 | 裂缝
 四分五裂 | sì fēn wǔ liè | to fall apart | 分成很多部分，不完整、不团结 | 杯子掉在地上，摔得＿＿。
-核裂变 | hé liè biàn | nuclear fission | 原子核分裂放出能量的过程 | 原子弹的能量来自＿＿。 | 裂变
-裂口 | liè kǒu | split, gash | 裂开的口子 | 他的嘴唇干得起了＿＿。 | 裂缝
+核裂变 | hé liè biàn | nuclear fission | 原子中心分开、放出巨大能量的过程 | 原子弹的能量来自＿＿。 | 裂变
+裂口 | liè kǒu | split, gash | 破开的缺处 | 他的嘴唇干得起了＿＿。 | 裂缝
 `,
   },
   {
     theme: ["Chemical Elements", "化学元素"],
     data: `
 氮 | dàn | nitrogen | 空气里含量最多的元素 | 空气中大约有百分之七十八是＿＿。 | 氮气
-氮气 | dàn qì | nitrogen gas | 由氮组成的气体 | 食品包装袋里常常充＿＿，让食品不容易坏。 | 氮
+氮气 | dàn qì | nitrogen gas | 空中占比最高、无色无味的成分 | 食品包装袋里常常充＿＿，让食品不容易坏。 | 氮
 氯 | lǜ | chlorine | 一种黄绿色、有毒的元素 | 游泳池的水里常常加一点含＿＿的东西来消毒。 | 氯气
-氯气 | lǜ qì | chlorine gas | 由氯组成的有毒气体 | ＿＿是黄绿色的，有很强的味道。 | 氯
+氯气 | lǜ qì | chlorine gas | 一种黄绿色、有毒、可用来消毒的东西 | ＿＿是黄绿色的，有很强的味道。 | 氯
 铝 | lǚ | aluminium | 一种轻的银白色金属 | 这种锅是用＿＿做的，又轻又不容易生锈。
 硅 | guī | silicon | 用来做芯片的一种元素 | 电脑的芯片主要是用＿＿做的。
 锂 | lǐ | lithium | 一种很轻的金属，常用来做电池 | 手机电池里一般含有＿＿。
@@ -685,11 +685,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 酸性 | suān xìng | acidic | 有酸的性质 | 醋是＿＿的，味道很酸。 | 碱性
 碱性 | jiǎn xìng | alkaline | 有碱的性质 | 这块地的土是＿＿的，不适合种喜欢酸性土的花。 | 酸性
 中和 | zhōng hé | to neutralize | 酸和碱合在一起，变成没有酸性和碱性 | 胃酸太多时，可以吃一点药来＿＿。
-酸碱度 | suān jiǎn dù | pH | 表示酸性或碱性强弱的程度 | 种花之前，最好先测一下土的＿＿。
+酸碱度 | suān jiǎn dù | pH | 表示溶液 pH 高低的数值 | 种花之前，最好先测一下土的＿＿。
 烧杯 | shāo bēi | beaker | 实验室里用来装液体、可以加热的杯子 | 他把溶液倒进＿＿里，放在火上加热。 | 试管
 试管 | shì guǎn | test tube | 实验室里用的细长的玻璃管 | 他往＿＿里滴了几滴药水，液体马上变红了。 | 烧杯
 实验报告 | shí yàn bào gào | lab report | 记录实验过程和结果的文字 | 做完实验以后，每个学生都要写一份＿＿。
-对照组 | duì zhào zǔ | control group | 实验中不做处理、用来比较的一组 | 实验分两组，一组吃新药，另一组是＿＿，不吃药。
+对照组 | duì zhào zǔ | control group | 实验中不做处理、专门拿来比较的那部分样本 | 实验分两组，一组吃新药，另一组是＿＿，不吃药。
 样品 | yàng pǐn | sample | 用来检验或展示的一部分东西 | 工人把一小块＿＿送到实验室检查。
 精度 | jīng dù | precision | 准确的程度 | 这台仪器的＿＿很高，误差不到千分之一。
 `,
@@ -698,13 +698,13 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Materials", "材料"],
     data: `
 合金 | hé jīn | alloy | 两种以上金属等熔合成的金属 | 钢是铁和碳的＿＿。 | 铝合金 碳纤维
-铝合金 | lǚ hé jīn | aluminium alloy | 以铝为主的合金 | 这辆自行车是用＿＿做的，又轻又结实。 | 合金 碳纤维
-不锈钢 | bù xiù gāng | stainless steel | 不容易生锈的钢 | 厨房里的锅和水池常常是用＿＿做的。 | 铝合金
-单晶硅 | dān jīng guī | monocrystalline silicon | 结构整齐的纯硅 | 太阳能电池板常常用＿＿做。
-锂电池 | lǐ diàn chí | lithium battery | 用锂做的电池 | 电动汽车大多用＿＿。
+铝合金 | lǚ hé jīn | aluminium alloy | 以一种银白轻质材质为主熔成的东西，常用来做门窗 | 这辆自行车是用＿＿做的，又轻又结实。 | 合金 碳纤维
+不锈钢 | bù xiù gāng | stainless steel | 含铬、很难氧化变色的合金 | 厨房里的锅和水池常常是用＿＿做的。 | 铝合金
+单晶硅 | dān jīng guī | monocrystalline silicon | 原子排得很整齐的纯净半导体材料，可做芯片 | 太阳能电池板常常用＿＿做。
+锂电池 | lǐ diàn chí | lithium battery | 手机里常用、能反复充的储能部件 | 电动汽车大多用＿＿。
 韧性 | rèn xìng | toughness | 受力时不容易断的性质 | 这种材料＿＿很好，弯过来也不会断。 | 柔韧 坚韧
 坚韧 | jiān rèn | tenacious | 结实，不容易被破坏；意志坚强 | 他凭着＿＿的意志，终于完成了这项研究。 | 韧性
-柔韧 | róu rèn | supple | 又软又有韧性 | 经常做体操，身体会变得很＿＿。 | 韧性
+柔韧 | róu rèn | supple | 又软又结实，不易断 | 经常做体操，身体会变得很＿＿。 | 韧性
 纤维 | xiān wéi | fibre | 细长像丝的东西 | 多吃蔬菜能补充＿＿，帮助消化。
 碳纤维 | tàn xiān wéi | carbon fibre | 用碳做的又轻又结实的纤维 | 这种自行车的车架是用＿＿做的，非常轻。
 `,
@@ -721,7 +721,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 双杠 | shuāng gàng | parallel bars | 两根平行横杆的运动器械 | 体操运动员在＿＿上做出了漂亮的动作。 | 单杠
 旗杆 | qí gān | flagpole | 挂旗子的杆子 | 学校操场中间立着一根高高的＿＿。 | 电线杆
 栏杆 | lán gān | railing | 桥边、楼梯边的拦挡 | 过桥的时候，小孩子要扶着＿＿。
-电线杆 | diàn xiàn gān | telegraph pole | 架电线的杆子 | 路边每隔几十米就有一根＿＿。 | 旗杆
+电线杆 | diàn xiàn gān | telegraph pole | 路边竖着、架起输送导缆的长柱 | 路边每隔几十米就有一根＿＿。 | 旗杆
 `,
   },
   {
@@ -748,7 +748,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 缆车 | lǎn chē | cable car | 挂在钢缆上运人的车 | 我们坐＿＿上了山顶。
 铸造 | zhù zào | to cast | 把熔化的金属倒进模子里做成东西 | 这口大钟是用铜＿＿的。
 焊接 | hàn jiē | to weld | 用加热的方法把金属连在一起 | 工人在＿＿钢管，火花四射。 | 电焊
-电焊 | diàn hàn | electric welding | 用电加热的焊接 | 做＿＿的时候，一定要戴上保护眼睛的面罩。 | 焊接
+电焊 | diàn hàn | electric welding | 用强烈火花高温熔化金属让它们相接 | 做＿＿的时候，一定要戴上保护眼睛的面罩。 | 焊接
 钻头 | zuàn tóu | drill bit | 钻孔用的尖头 | 这个＿＿很硬，连石头都能钻开。
 钻孔 | zuān kǒng | to drill a hole | 用钻打洞 | 他在墙上＿＿，准备装一个架子。
 光纤 | guāng xiān | optical fibre | 传送光信号的极细的玻璃丝 | 家里装了＿＿以后，网速快多了。 | 光缆
@@ -781,7 +781,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 径直 | jìng zhí | straight, directly | 直接，不绕弯 | 他下了车，＿＿走进了办公室。
 锥子 | zhuī zi | awl | 用来扎孔的尖工具 | 鞋底很硬，奶奶用＿＿先打一个孔再缝。
 柱形 | zhù xíng | column-shaped | 像柱子一样的形状 | 这张＿＿图清楚地显示了每个月的销售数据。
-圆锥形 | yuán zhuī xíng | conical | 像圆锥一样的形状 | 这座山是＿＿的，山顶尖尖的。
+圆锥形 | yuán zhuī xíng | conical | 像冰淇淋蛋筒一样的样子 | 这座山是＿＿的，山顶尖尖的。
 `,
   },
   {
@@ -790,7 +790,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 边缘 | biān yuán | edge, margin | 靠近边的部分 | 小心！不要站在悬崖的＿＿。
 绝缘 | jué yuán | to insulate | 不让电通过 | 电线外面包着一层＿＿材料。
 半导体 | bàn dǎo tǐ | semiconductor | 导电能力在导体和绝缘体之间的材料 | 硅是做芯片的重要＿＿材料。
-电路 | diàn lù | circuit | 电流通过的路线 | 灯不亮了，可能是＿＿出了问题。 | 电压
+电路 | diàn lù | circuit | 由导线、开关、灯泡等连成的通道 | 灯不亮了，可能是＿＿出了问题。 | 电压
 电压 | diàn yā | voltage | 电的压力，单位是伏特 | 电池的＿＿太低了，灯不亮了。
 短路 | duǎn lù | short circuit | 电流不经过用电器直接流回去 | 电线老化容易引起＿＿，甚至着火。
 超导 | chāo dǎo | superconductivity | 在很低的温度下电阻变成零 | ＿＿材料在很低的温度下导电时几乎没有损失。
@@ -832,7 +832,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Exploring Space", "太空探索"],
     data: `
-运载火箭 | yùn zài huǒ jiàn | carrier rocket | 把卫星等送上太空的火箭 | ＿＿把卫星送上了轨道。
+运载火箭 | yùn zài huǒ jiàn | carrier rocket | 把卫星等送上太空的大型飞行器 | ＿＿把卫星送上了轨道。
 月球车 | yuè qiú chē | lunar rover | 在月亮上行驶的车 | ＿＿在月亮上行驶，拍下了很多照片。
 新材料 | xīn cái liào | new materials | 新发明的、性能更好的材料 | 航天器上用了很多又轻又结实的＿＿。
 气凝胶 | qì níng jiāo | aerogel | 一种很轻的固体材料 | ＿＿是世界上最轻的固体材料之一。
@@ -849,7 +849,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 科研 | kē yán | scientific research | 科学研究 | 这所大学的＿＿水平很高，发表了很多论文。
 攻关 | gōng guān | to tackle a key problem | 集中力量解决难题 | 研究小组正在＿＿，想尽快解决这个技术难题。
-科技成果 | kē jì chéng guǒ | scientific achievements | 科学技术研究得到的结果 | 这项＿＿已经用到了农业生产中。
+科技成果 | kē jì chéng guǒ | scientific achievements | 研究发明带来的新收获 | 这项＿＿已经用到了农业生产中。
 试验 | shì yàn | trial, test | 为了看效果先试着做 | 这种新药正在做临床＿＿。
 知识产权 | zhī shi chǎn quán | intellectual property | 人对自己的发明、作品等享有的权利 | 随便复制别人的软件，侵犯了＿＿。
 技术革新 | jì shù gé xīn | technical innovation | 对技术进行改进 | 经过＿＿，工厂的生产效率提高了很多。

@@ -23,7 +23,7 @@ export const wordBatches: readonly WordBatchData[] = [
 对不起 | duì bu qǐ | sorry | 向别人道歉的话 | “＿＿！”“没关系。”
 没关系 | méi guān xi | it doesn't matter | 回答别人道歉的话 | “对不起！”“＿＿。”
 再见 | zài jiàn | goodbye | 分别时说的话 | “谢谢你们，＿＿！”
-请问 | qǐng wèn | excuse me, may I ask | 有礼貌地向人提问前说的话 | ＿＿，这是什么？ | 你好 您好 对不起
+请问 | qǐng wèn | excuse me, may I ask | 有礼貌地向别人打听事情前说的话 | ＿＿，这是什么？ | 你好 您好 对不起
 名字 | míng zi | name | 人的称呼 | 你叫什么＿＿？
 叫 | jiào | to be called | 名称是 | 请问你＿＿什么名字？
 `,
@@ -76,16 +76,16 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Counting People", "数一数人"],
     data: `
-一起 | yī qǐ | together | 在同一个地方，一同 | 我们三个人＿＿在这里。
+一起 | yī qǐ | together | 在同个地方，共同 | 我们三个人＿＿在这里。
 不少 | bù shǎo | quite a lot | 数量比较多 | 这里有＿＿人。 | 很多
-很多 | hěn duō | many, a lot | 数量很大 | 这里有＿＿人，那里人很少。 | 不少
+很多 | hěn duō | many, a lot | 数量非常大 | 这里有＿＿人，那里人很少。 | 不少
 有名 | yǒu míng | famous | 被很多人知道 | 他是很＿＿的人。
-客人 | kè rén | guest | 被请来的人 | 他们是我请的＿＿。 | 人们
-人们 | rén men | people | 许多人 | 这里的＿＿都很好。 | 客人 关系
-关系 | guān xì | relationship | 人和人之间的联系 | 他们两个人＿＿很好。
-哪个 | nǎ ge | which (one) | 问几个中的一个 | ＿＿是你的名字？ | 这个 那个
-这个 | zhè ge | this (one) | 指近处的一个 | ＿＿是我的，那个是你的。 | 那个 哪个
-那个 | nà ge | that (one) | 指远处的一个 | 这个是我的，＿＿是他的。 | 这个 哪个
+客人 | kè rén | guest | 被请到家里来吃饭、聊天的朋友 | 他们是我请的＿＿。 | 人们
+人们 | rén men | people | 大家，许多的男女老少 | 这里的＿＿都很好。 | 客人 关系
+关系 | guān xì | relationship | 人和人、事和事之间的联结 | 他们两个人＿＿很好。
+哪个 | nǎ ge | which (one) | 问几样中的某一样 | ＿＿是你的名字？ | 这个 那个
+这个 | zhè ge | this (one) | 指离得近的那一样 | ＿＿是我的，那个是你的。 | 那个 哪个
+那个 | nà ge | that (one) | 指离得远的某一样 | 这个是我的，＿＿是他的。 | 这个 哪个
 `,
   },
   {
@@ -99,18 +99,18 @@ export const wordBatches: readonly WordBatchData[] = [
 妹妹 | mèi mei | younger sister | 同父母所生、年纪比自己小的女子 | 我是她姐姐，她是我＿＿。
 爷爷 | yé ye | grandpa (father's father) | 父亲的父亲 | 爸爸的爸爸是我＿＿。
 奶奶 | nǎi nai | grandma (father's mother) | 父亲的母亲 | 爸爸的妈妈是我＿＿。
-女儿 | nǚ ér | daughter | 父母的女孩子 | 她是我妈妈的＿＿，也是我姐姐。
-儿子 | ér zi | son | 父母的男孩子 | 他是我爸爸的＿＿，也是我哥哥。
+女儿 | nǚ ér | daughter | 爸爸妈妈的小姑娘 | 她是我妈妈的＿＿，也是我姐姐。
+儿子 | ér zi | son | 爸爸妈妈的男孩 | 他是我爸爸的＿＿，也是我哥哥。
 `,
   },
   {
     theme: ["Family and Home", "家和家人"],
     data: `
 家 | jiā | home, family | 亲人一起生活的地方 | 我＿＿有四个人。 | 家人
-家人 | jiā rén | family members | 一家里的人 | 爸爸、妈妈、哥哥都是我的＿＿。 | 朋友
+家人 | jiā rén | family members | 一起生活的亲属 | 爸爸、妈妈、哥哥都是我的＿＿。 | 朋友
 孩子 | hái zi | child | 儿童；儿女 | 他们有两个＿＿：一个男孩，一个女孩。 | 家人 朋友
-男孩 | nán hái | boy | 男性的小孩 | 他是＿＿，她是女孩。
-女孩 | nǚ hái | girl | 女性的小孩 | 她是＿＿，他是男孩。
+男孩 | nán hái | boy | 年纪小的小伙子 | 他是＿＿，她是女孩。
+女孩 | nǚ hái | girl | 小姑娘 | 她是＿＿，他是男孩。
 朋友 | péng you | friend | 有交情的人 | 他不是我哥哥，他是我的好＿＿。
 爱 | ài | to love | 对人有很深的感情 | 我很＿＿我的家人。
 和 | hé | and | 连接两个并列的词 | 我＿＿哥哥都是男孩。
@@ -127,8 +127,8 @@ export const wordBatches: readonly WordBatchData[] = [
 女朋友 | nǚ péng you | girlfriend | 恋爱中的女方 | 她是我哥哥的＿＿。 | 爱人
 爱人 | ài ren | husband or wife | 丈夫或妻子 | 我妈妈是我爸爸的＿＿。
 子女 | zǐ nǚ | sons and daughters | 儿子和女儿 | 他们有三个＿＿：两个儿子，一个女儿。
-姐妹 | jiě mèi | sisters | 姐姐和妹妹 | 我和我姐姐是＿＿。 | 一家人
-爸妈 | bà mā | mom and dad | 爸爸和妈妈 | 我的＿＿是我爸爸和我妈妈。 | 子女 一家人
+姐妹 | jiě mèi | sisters | 一家里的几个女孩 | 我和我姐姐是＿＿。 | 一家人
+爸妈 | bà mā | mom and dad | 父亲和母亲 | 我的＿＿是我爸爸和我妈妈。 | 子女 一家人
 一家人 | yī jiā rén | the whole family | 全家的人 | 爸爸、妈妈和我，我们＿＿都很好。 | 家里
 家里 | jiā li | at home, in the family | 家中 | 我＿＿有五个人。
 `,
@@ -155,11 +155,11 @@ export const wordBatches: readonly WordBatchData[] = [
 分 | fēn | minute | 钟点下面的单位，六十个是一小时 | 现在是八点十＿＿。
 号 | hào | date (day of the month) | 一个月中的日子 | 今天是几月几＿＿？
 现在 | xiàn zài | now | 这个时候 | ＿＿几点了？
-时候 | shí hou | time, moment | 时间里的某一点 | 你什么＿＿来？
+时候 | shí hou | time, moment | 一段钟点里的某一刻 | 你什么＿＿来？
 半 | bàn | half | 二分之一 | 现在是三点＿＿。
 早上 | zǎo shang | (early) morning | 天亮以后的一段时间 | ＿＿好！你今天几点起来的？
-前天 | qián tiān | the day before yesterday | 昨天的前一天 | 今天是星期三，＿＿是星期一。
-后天 | hòu tiān | the day after tomorrow | 明天的后一天 | 今天是星期一，＿＿是星期三。
+前天 | qián tiān | the day before yesterday | 昨日的头一日 | 今天是星期三，＿＿是星期一。
+后天 | hòu tiān | the day after tomorrow | 明日的再下一日 | 今天是星期一，＿＿是星期三。
 每天 | měi tiān | every day | 天天 | 我＿＿早上六点起来。 | 前天 后天 现在
 `,
   },
@@ -168,7 +168,7 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 上 | shàng | last; up | 位置在高处的；次序在前的 | ＿＿个月是三月，这个月是四月。
 下 | xià | next; down | 位置在低处的；次序在后的 | 这个月是四月，＿＿个月是五月。
-上午 | shàng wǔ | morning (before noon) | 中午以前的时间 | 早上九点是＿＿九点。 | 晚上
+上午 | shàng wǔ | morning (before noon) | 天亮以后、吃中饭之前的那段时间 | 早上九点是＿＿九点。 | 晚上
 晚上 | wǎn shang | evening | 太阳落山以后的时间 | ＿＿好！你要去哪里？
 过 | guò | (marks past experience) | 表示曾经有这样的事 | 我见＿＿他的妈妈。 | 了
 了 | le | (marks completion) | 用在动词后，表示完成 | 我昨天见＿＿他。 | 过
@@ -184,13 +184,13 @@ export const wordBatches: readonly WordBatchData[] = [
 今年 | jīn nián | this year | 说话时的这一年 | 我＿＿十岁，明年十一岁。
 明年 | míng nián | next year | 今年的下一年 | 我今年十岁，＿＿十一岁。
 去年 | qù nián | last year | 今年的前一年 | 我今年十岁，＿＿九岁。
-每年 | měi nián | every year | 年年 | ＿＿五月，我们都去爷爷家。 | 今年 明年 去年 前年 后年
-下午 | xià wǔ | afternoon | 中午以后到晚上的时间 | ＿＿三点，我们在朋友家见。 | 星期六
+每年 | měi nián | every year | 岁岁都有，一次不落 | ＿＿五月，我们都去爷爷家。 | 今年 明年 去年 前年 后年
+下午 | xià wǔ | afternoon | 十二点以后到晚上 | ＿＿三点，我们在朋友家见。 | 星期六
 一月 | yī yuè | January | 一年的头一个月 | 十二月的下一个月是＿＿。
 十二月 | shí èr yuè | December | 一年的最后一个月 | 十一月的下一个月是＿＿。
-前年 | qián nián | the year before last | 去年的前一年 | 我今年十岁，＿＿八岁。
-后年 | hòu nián | the year after next | 明年的后一年 | 我今年十岁，＿＿十二岁。
-星期六 | xīng qī liù | Saturday | 每周的第六天 | 星期五的下一天是＿＿。
+前年 | qián nián | the year before last | 比去岁还早一载的那个时候 | 我今年十岁，＿＿八岁。
+后年 | hòu nián | the year after next | 比明岁还晚一载的那个时候 | 我今年十岁，＿＿十二岁。
+星期六 | xīng qī liù | Saturday | 周五的下一天 | 星期五的下一天是＿＿。
 `,
   },
   {
@@ -198,24 +198,24 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 吃 | chī | to eat | 把食物放进嘴里咽下 | 我饿了，我想＿＿米饭。
 喝 | hē | to drink | 把水等咽下去 | 我想＿＿一杯热茶。
-米饭 | mǐ fàn | cooked rice | 用米做成的饭 | 我不想吃面，我想吃＿＿。 | 鸡蛋
+米饭 | mǐ fàn | cooked rice | 稻谷去了壳煮熟以后的主食 | 我不想吃面，我想吃＿＿。 | 鸡蛋
 茶 | chá | tea | 用一种树叶泡成的饮料 | 我想喝一杯热＿＿。
-鸡蛋 | jī dàn | egg | 母鸡生下的蛋 | 我早上吃了两个＿＿。
+鸡蛋 | jī dàn | egg | 一种家禽生下的、有壳的食物 | 我早上吃了两个＿＿。
 饿 | è | hungry | 肚子空了，想吃东西 | 我很＿＿，我想吃饭。
 热 | rè | hot | 温度高 | 这杯茶太＿＿了，我现在不喝。
 杯子 | bēi zi | cup, glass | 喝水用的器具 | 请给我一个＿＿，我想喝水。
-做饭 | zuò fàn | to cook | 把米和菜做成饭菜 | 妈妈在家＿＿，我们晚上一起吃。 | 吃
+做饭 | zuò fàn | to cook | 把米和菜弄熟，准备吃的 | 妈妈在家＿＿，我们晚上一起吃。 | 吃
 喜欢 | xǐ huan | to like | 对人或事物有好感 | 我很＿＿喝茶。
 `,
   },
   {
     theme: ["Breakfast", "早饭"],
     data: `
-早饭 | zǎo fàn | breakfast | 早上吃的饭 | 我每天早上七点吃＿＿。 | 面包 鸡肉
-牛奶 | niú nǎi | milk | 母牛的奶 | 早上我喝了一杯＿＿。 | 水
+早饭 | zǎo fàn | breakfast | 每天起床后吃的第一顿 | 我每天早上七点吃＿＿。 | 面包 鸡肉
+牛奶 | niú nǎi | milk | 一种从家畜身上挤出来的白色饮料，常在早上喝 | 早上我喝了一杯＿＿。 | 水
 水 | shuǐ | water | 无色无味、可以喝的液体 | 天太热了，我想喝冷＿＿。
-面包 | miàn bāo | bread | 用面粉做的、烤熟的食物 | 我早饭吃了一个＿＿。
-鸡肉 | jī ròu | chicken (meat) | 鸡身上的肉 | 这个菜是用＿＿做的，不是牛肉。 | 面包
+面包 | miàn bāo | bread | 用麦子粉烤熟的食物 | 我早饭吃了一个＿＿。
+鸡肉 | jī ròu | chicken (meat) | 一种家禽身上可以吃的部分 | 这个菜是用＿＿做的，不是牛肉。 | 面包
 好吃 | hǎo chī | tasty | 吃起来味道好 | 妈妈做的菜很＿＿。 | 好喝 冷
 好喝 | hǎo hē | tasty (of drinks) | 喝起来味道好 | 这杯茶真＿＿！ | 冷
 冷 | lěng | cold | 温度低 | 今天很＿＿，我想喝热茶。
@@ -227,10 +227,10 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Meals", "一日三餐"],
     data: `
 午饭 | wǔ fàn | lunch | 中午吃的饭 | 吃了早饭，十二点吃＿＿，晚上吃晚饭。 | 菜 鱼 水果
-晚饭 | wǎn fàn | dinner | 晚上吃的饭 | 我们晚上七点吃＿＿。 | 菜 鱼 水果
+晚饭 | wǎn fàn | dinner | 天黑以后吃的那一顿 | 我们晚上七点吃＿＿。 | 菜 鱼 水果
 菜 | cài | dish | 做好的一盘食物 | 妈妈做了三个＿＿。
 鱼 | yú | fish | 生活在水里的动物 | 这个菜是用＿＿做的，不是用肉做的。 | 水果
-水果 | shuǐ guǒ | fruit | 树上结的、可以吃的果实 | 我每天都吃很多＿＿。 | 菜 鱼
+水果 | shuǐ guǒ | fruit | 香蕉、西瓜、葡萄这一类吃的东西 | 我每天都吃很多＿＿。 | 菜 鱼
 酒 | jiǔ | alcohol | 能让人醉的饮料 | 爸爸晚饭的时候喝了一杯＿＿。
 太 | tài | too (much) | 过于 | 这个菜＿＿热了，我现在不吃。 | 真
 真 | zhēn | really | 确实，的确 | 妈妈做的鱼＿＿好吃！
@@ -241,7 +241,7 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Food Words", "食物"],
     data: `
-牛肉 | niú ròu | beef | 牛身上的肉 | 这个菜是用＿＿做的，不是用鸡肉做的。
+牛肉 | niú ròu | beef | 一种大家畜身上可以吃的部分 | 这个菜是用＿＿做的，不是用鸡肉做的。
 包子 | bāo zi | steamed stuffed bun | 有馅儿的蒸面食 | 早上我吃了两个＿＿。
 饭菜 | fàn cài | food, meal | 饭和菜 | 妈妈做的＿＿真好吃。 | 牛肉 包子 面
 热水 | rè shuǐ | hot water | 温度高的水 | 天很冷，请给我一杯＿＿。
@@ -264,7 +264,7 @@ export const wordBatches: readonly WordBatchData[] = [
 东西 | dōng xi | thing, stuff | 物品 | 我去商店买＿＿。
 贵 | guì | expensive | 价钱高 | 这件衣服太＿＿了，我不买。
 便宜 | pián yi | cheap | 价钱低 | 这个很＿＿，我们买吧。
-多少钱 | duō shao qián | how much (money) | 问价钱 | 这件衣服＿＿？ | 贵 便宜
+多少钱 | duō shao qián | how much (money) | 问价格 | 这件衣服＿＿？ | 贵 便宜
 商店 | shāng diàn | shop | 卖东西的地方 | 我家前面有一个＿＿。
 `,
   },
@@ -279,7 +279,7 @@ export const wordBatches: readonly WordBatchData[] = [
 小 | xiǎo | small | 面积、体积不及一般 | 这件衣服太＿＿了，我要大一点的。
 白 | bái | white | 像雪那样的颜色 | 米饭是＿＿的。
 黑 | hēi | black | 像墨那样的颜色 | 晚上天＿＿了。
-大小 | dà xiǎo | size | 大的程度 | 这件衣服的＿＿很好。
+大小 | dà xiǎo | size | 东西的尺寸 | 这件衣服的＿＿很好。
 一些 | yī xiē | some | 若干，一点儿 | 我买了＿＿水果。
 `,
   },
@@ -322,8 +322,8 @@ export const wordBatches: readonly WordBatchData[] = [
 同学 | tóng xué | classmate | 在一个学校学习的人 | 他和我在一个班，是我的＿＿。
 书 | shū | book | 装订成册的著作 | 我买了一本＿＿。
 本 | běn | (measure word for books) | 量词，用于书 | 我有三＿＿汉语书。
-上课 | shàng kè | to have class | 开始讲课或听课 | 我们八点＿＿。 | 下课 学习
-下课 | xià kè | class is over | 一节课结束 | ＿＿了，我们去吃午饭吧。
+上课 | shàng kè | to have class | 老师开始教，学生开始听讲 | 我们八点＿＿。 | 下课 学习
+下课 | xià kè | class is over | 这一节讲完了，可以休息 | ＿＿了，我们去吃午饭吧。
 班 | bān | class (group) | 学校里按学生分成的组 | 我们＿＿有三十个学生。 | 学校
 学习 | xué xí | to study | 获得知识或技能 | 我在中国＿＿汉语。
 `,
@@ -331,10 +331,10 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Language", "语言"],
     data: `
-中国 | zhōng guó | China | 亚洲东部的一个国家 | 我想去＿＿学习汉语。
-汉语 | hàn yǔ | Chinese (language) | 汉族的语言 | 他会说一点＿＿。 | 中文
-中文 | zhōng wén | Chinese (language and writing) | 中国的语言文字 | 这本书是用＿＿写的。 | 汉语 汉字
-汉字 | hàn zì | Chinese character | 记录汉语的文字 | 这个＿＿怎么读？
+中国 | zhōng guó | China | 亚洲东部、首都在北京的地方 | 我想去＿＿学习汉语。
+汉语 | hàn yǔ | Chinese (language) | 中国人说的话 | 他会说一点＿＿。 | 中文
+中文 | zhōng wén | Chinese (language and writing) | 汉族人说和写的语言 | 这本书是用＿＿写的。 | 汉语 汉字
+汉字 | hàn zì | Chinese character | 我们写的那种方块形的符号 | 这个＿＿怎么读？
 读 | dú | to read aloud | 看着文字念出声音 | 这个字怎么＿＿？ | 写 说
 写 | xiě | to write | 用笔在纸上做出字 | 我在本子上＿＿了我的名字。 | 读
 听 | tīng | to listen | 用耳朵接受声音 | 请你＿＿，老师在说话。
@@ -348,7 +348,7 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 知道 | zhī dao | to know | 了解，明白 | 我不＿＿他叫什么名字。
 认识 | rèn shi | to know (a person) | 见过面，知道是谁 | 我＿＿他，他是我的同学。 | 知道
-考试 | kǎo shì | exam | 用问题测试知识 | 明天我们有汉语＿＿。 | 课 课本 题
+考试 | kǎo shì | exam | 用题目检查学到了多少 | 明天我们有汉语＿＿。 | 课 课本 题
 题 | tí | question (in an exercise) | 练习或考试中要回答的地方 | 这道＿＿太难了。 | 问题
 难 | nán | difficult | 不容易 | 汉字很＿＿写。
 第一 | dì yī | first | 次序在最前的 | 他考试考了＿＿。
@@ -365,10 +365,10 @@ export const wordBatches: readonly WordBatchData[] = [
 中学 | zhōng xué | middle school | 小学以后的学校 | 我十四岁，在＿＿读书。
 小学 | xiǎo xué | primary school | 儿童最先上的学校 | 我妹妹七岁，在＿＿读书。
 学会 | xué huì | to learn (and master) | 学了以后会了 | 我＿＿了写我的名字。
-生日 | shēng rì | birthday | 出生的日子 | 今天是我的＿＿，我十岁了。
+生日 | shēng rì | birthday | 一个人来到世上的那一天 | 今天是我的＿＿，我十岁了。
 本子 | běn zi | notebook | 用来写字的本儿 | 我在＿＿上写字。 | 书包
 书包 | shū bāo | schoolbag | 学生上学用的包 | 我的书和本子都在＿＿里。
-写字 | xiě zì | to write characters | 用笔写出文字 | 我用这个本子＿＿。 | 读书
+写字 | xiě zì | to write characters | 拿着笔在纸上一笔一画地练 | 我用这个本子＿＿。 | 读书
 读书 | dú shū | to read; to study | 看书学习；上学 | 他在大学＿＿。
 中午 | zhōng wǔ | noon | 白天十二点前后 | 我们＿＿十二点吃午饭。
 `,
@@ -379,7 +379,7 @@ export const wordBatches: readonly WordBatchData[] = [
 老人 | lǎo rén | old person | 年纪大的人 | 爷爷奶奶都是＿＿了。
 国家 | guó jiā | country | 有土地、人民和政府的地方 | 中国是一个很大的＿＿。
 认真 | rèn zhēn | conscientious | 做事仔细，不马虎 | 她学习很＿＿，考试考了第一。
-开学 | kāi xué | school starts | 学校开始上课 | 九月一日＿＿。 | 上学
+开学 | kāi xué | school starts | 假期结束，回到教室上课 | 九月一日＿＿。 | 上学
 上学 | shàng xué | to go to school | 到学校学习 | 我每天早上七点去＿＿。
 学期 | xué qī | semester | 学校把一年分成两段，其中的一段 | 这个＿＿有二十个星期。
 小时 | xiǎo shí | hour | 六十分钟 | 一天有二十四个＿＿。
@@ -391,12 +391,12 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Directions", "方向"],
     data: `
-左边 | zuǒ bian | left | 左手那一边 | 我坐在他的＿＿，他坐在我的右边。
-右边 | yòu bian | right | 右手那一边 | 他坐在我的＿＿，我坐在他的左边。
+左边 | zuǒ bian | left | 跟右相反的那一侧 | 我坐在他的＿＿，他坐在我的右边。
+右边 | yòu bian | right | 跟左相反的那一侧 | 他坐在我的＿＿，我坐在他的左边。
 前边 | qián bian | front | 面对着的一边 | 我在他后边，他在我＿＿。
 后边 | hòu bian | back | 背对着的一边 | 他在我前边，我在他＿＿。
 里边 | lǐ bian | inside | 一定范围以内 | 外边很冷，我们去＿＿吧。 | 前边 后边 左边 右边
-外边 | wài bian | outside | 一定范围以外 | 里边人太多了，我们去＿＿吧。 | 前边 后边 左边 右边
+外边 | wài bian | outside | 不在里面的地方 | 里边人太多了，我们去＿＿吧。 | 前边 后边 左边 右边
 北京 | běi jīng | Beijing | 中国的首都 | 我想去＿＿大学读书。
 近 | jìn | near | 距离短 | 我家到学校很＿＿，走一会儿就到了。
 远 | yuǎn | far | 距离长 | 我家到学校很＿＿，要走一个小时。
@@ -407,15 +407,15 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Places in Town", "城里的地方"],
     data: `
 门 | mén | door | 房子的出入口 | 请开＿＿。 | 大门
-房间 | fáng jiān | room | 房子里隔开的部分 | 家里有三个＿＿。 | 门 大门
+房间 | fáng jiān | room | 屋子里隔出来的一块地方 | 家里有三个＿＿。 | 门 大门
 公园 | gōng yuán | park | 大家游玩的地方 | 星期天我们去＿＿走走。 | 饭店 东边
 医院 | yī yuàn | hospital | 治病的地方 | 我妈妈是医生，每天去＿＿上班。
 医生 | yī shēng | doctor | 给人治病的人 | 他去医院找＿＿。
 路 | lù | road | 人或车走的地方 | 从我家到学校的＿＿很近。
 楼 | lóu | floor; building | 两层以上的房子 | 我家住在三＿＿。
-大门 | dà mén | main gate | 外边的大的门 | 我在学校＿＿等你。 | 东边
+大门 | dà mén | main gate | 房子或院子最前面的出入口 | 我在学校＿＿等你。 | 东边
 饭店 | fàn diàn | restaurant | 吃饭的地方 | 我们晚上去＿＿吃饭吧。 | 东边
-东边 | dōng bian | east | 东的那一边 | 学校在公园的＿＿。
+东边 | dōng bian | east | 太阳升起的那一面 | 学校在公园的＿＿。
 `,
   },
   {
@@ -436,30 +436,30 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Coming and Going", "来来去去"],
     data: `
-回家 | huí jiā | to go home | 回到自己家里 | 下课了，我们＿＿吧。 | 出去 回来
+回家 | huí jiā | to go home | 从外面到自己住的地方去 | 下课了，我们＿＿吧。 | 出去 回来
 出去 | chū qù | to go out | 从里面到外面去 | 外边天很好，我们＿＿走走吧。
 进来 | jìn lái | to come in | 从外面到里面来 | 外边冷，请＿＿坐。
-回来 | huí lái | to come back | 回到原来的地方 | 爸爸去北京了，明天＿＿。
+回来 | huí lái | to come back | 从别处返到原先的地方 | 爸爸去北京了，明天＿＿。
 这里 | zhè li | here | 这个地方 | “你家在哪里？”“我家就在＿＿。” | 那里
 那里 | nà li | there | 那个地方 | 我在这里，他在＿＿。
 方便 | fāng biàn | convenient | 做事容易 | 从我家去学校很＿＿，走一会儿就到了。
 楼上 | lóu shàng | upstairs | 上边的楼层 | 我家在楼下，他家在＿＿。
 楼下 | lóu xià | downstairs | 下边的楼层 | 他家在楼上，我家在＿＿。
-西边 | xī bian | west | 西的那一边 | 学校在公园的东边，我家在公园的＿＿。
+西边 | xī bian | west | 太阳落下的那一面 | 学校在公园的东边，我家在公园的＿＿。
 `,
   },
   {
     theme: ["Around Town", "在城里走走"],
     data: `
-走路 | zǒu lù | to walk | 用脚走 | 我家很近，我每天＿＿去学校。
+走路 | zǒu lù | to walk | 用两只脚一步一步向前 | 我家很近，我每天＿＿去学校。
 进去 | jìn qù | to go in | 从外面到里面去 | 门开了，我们＿＿吧。 | 坐下
 过来 | guò lái | to come over | 从别处到这里来 | 你＿＿，坐在我这里。
-南方 | nán fāng | the south | 南边的地方 | 北京在中国的北方，不在＿＿。
-北方 | běi fāng | the north | 北边的地方 | 北京在中国的＿＿。 | 南方
+南方 | nán fāng | the south | 跟北相反的那一面 | 北京在中国的北方，不在＿＿。
+北方 | běi fāng | the north | 跟南相反的那一面 | 北京在中国的＿＿。 | 南方
 路上 | lù shang | on the way | 去某地的途中 | 我在回家的＿＿找到了一个书包。
-等等 | děng deng | wait a moment | 等一下 | ＿＿我，我也去！
-找到 | zhǎo dào | to find | 找了以后得到 | 我在房间里＿＿了我的书。
-坐下 | zuò xià | to sit down | 坐到座位上 | 请＿＿，我们要上课了。
+等等 | děng deng | wait a moment | 稍微停一下，别着急 | ＿＿我，我也去！
+找到 | zhǎo dào | to find | 寻了以后得着了 | 我在房间里＿＿了我的书。
+坐下 | zuò xià | to sit down | 把屁股放到椅子上 | 请＿＿，我们要上课了。
 房子 | fáng zi | house | 住人的建筑 | 我家的＿＿很大，有三个房间。
 `,
   },
@@ -468,9 +468,9 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 外语 | wài yǔ | foreign language | 外国的语言 | 我在学校学习＿＿。
 外国 | wài guó | foreign country | 本国以外的国家 | 我想去＿＿学习。 | 国外 外面 校园 院子
-外国人 | wài guó rén | foreigner | 外国的人 | 他是＿＿，他不是中国人。
+外国人 | wài guó rén | foreigner | 从别的地方来、说别的语言的旅客或朋友 | 他是＿＿，他不是中国人。
 国外 | guó wài | abroad | 本国以外 | 他在＿＿住了两年。 | 外面 校园 院子
-校园 | xiào yuán | campus | 学校里的地方 | 我们的＿＿很大，有很多楼。 | 院子
+校园 | xiào yuán | campus | 学生上学的那一片地方 | 我们的＿＿很大，有很多楼。 | 院子
 院子 | yuàn zi | courtyard | 房子前后用墙围起来的地方 | 奶奶家的＿＿里有一个小门。
 回国 | huí guó | to return to one's country | 回到自己的国家 | 他在中国学习了两年，明年要＿＿了。 | 出国
 出国 | chū guó | to go abroad | 到外国去 | 我想＿＿学习外语。
@@ -481,12 +481,12 @@ export const wordBatches: readonly WordBatchData[] = [
   {
     theme: ["Vehicles", "交通工具"],
     data: `
-飞机 | fēi jī | plane | 在天上飞的交通工具 | ＿＿在天上飞。
+飞机 | fēi jī | plane | 在天上航行的交通工具 | ＿＿在天上飞。
 船 | chuán | boat | 水上的交通工具 | ＿＿在水上走。
 火车 | huǒ chē | train | 在铁路上走的车 | ＿＿在铁路上走。 | 地铁
 坐车 | zuò chē | to take a bus or car | 坐在车里去别的地方 | 我们＿＿去公园吧。 | 开车
-地铁 | dì tiě | subway | 在地下走的火车 | ＿＿在地下走。
-机场 | jī chǎng | airport | 飞机起飞和下来的地方 | 我们去＿＿坐飞机。
+地铁 | dì tiě | subway | 在城市底下跑的火车 | ＿＿在地下走。
+机场 | jī chǎng | airport | 乘客登上航班、航班起降的地方 | 我们去＿＿坐飞机。
 火车站 | huǒ chē zhàn | railway station | 火车停下的地方 | 我们去＿＿坐火车。 | 车站
 票 | piào | ticket | 坐车或进场的凭证 | 坐火车要先买＿＿。
 开车 | kāi chē | to drive | 驾驶汽车 | 我爸爸会＿＿。
@@ -531,18 +531,18 @@ export const wordBatches: readonly WordBatchData[] = [
 上次 | shàng cì | last time | 上一回 | ＿＿我们去了公园，这次去哪里？
 慢慢 | màn màn | slowly | 很慢地 | 路上车多，请＿＿开。
 地上 | dì shang | on the ground | 地面上 | 你的书在＿＿。 | 地下
-送给 | sòng gěi | to give (as a present) | 把东西给别人 | 这本书是我＿＿你的。
-快要 | kuài yào | about to | 很快就要 | 火车＿＿开了，我们快上车吧。
+送给 | sòng gěi | to give (as a present) | 把东西交到别人手里，让对方留着 | 这本书是我＿＿你的。
+快要 | kuài yào | about to | 马上就会 | 火车＿＿开了，我们快上车吧。
 带来 | dài lái | to bring | 拿来 | 你＿＿了什么好吃的？
 地下 | dì xià | underground | 地面以下 | 地铁在＿＿走。
-有事 | yǒu shì | to have something to do | 有要做的事情 | 我今天＿＿，不能去机场送你了。
+有事 | yǒu shì | to have something to do | 手头正忙着要办的活儿 | 我今天＿＿，不能去机场送你了。
 `,
   },
   {
     theme: ["Weather", "天气"],
     data: `
 天气 | tiān qì | weather | 阴晴冷热等情况 | 今天＿＿很好，我们去公园吧。
-下雨 | xià yǔ | to rain | 雨从天上落下来 | ＿＿了，别出去了。 | 下雪
+下雨 | xià yǔ | to rain | 天上落水滴 | ＿＿了，别出去了。 | 下雪
 下雪 | xià xuě | to snow | 雪从天上落下来 | 冬天＿＿了，地上都是白的。
 雨 | yǔ | rain | 从云里落下的水 | 今天的＿＿很大，你别出去。 | 风 雪
 雪 | xuě | snow | 冬天从天上落下的白色冰花 | ＿＿是白的。
@@ -588,13 +588,13 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 玩 | wán | to play, to have fun | 做游戏 | 我们明年去北京＿＿。 | 休息 唱歌 打球 睡觉
 看 | kàn | to look at, to watch | 使视线接触人或物 | 我喜欢＿＿书。
-电视 | diàn shì | television | 用来看节目的电器 | 晚上我在家看＿＿。 | 电影
+电视 | diàn shì | television | 家里放节目的那个带屏幕的东西 | 晚上我在家看＿＿。 | 电影
 电影 | diàn yǐng | film | 在大屏幕上看的故事片 | 我想去看一个新＿＿。
-唱歌 | chàng gē | to sing | 按照曲调唱 | 她很喜欢＿＿，她唱得很好。 | 打球
-打球 | dǎ qiú | to play ball | 用手或器具玩球 | 我和同学去球场＿＿。
+唱歌 | chàng gē | to sing | 按着曲调发出好听的声音 | 她很喜欢＿＿，她唱得很好。 | 打球
+打球 | dǎ qiú | to play ball | 用手或拍子玩那种圆的运动用品 | 我和同学去球场＿＿。
 跑 | pǎo | to run | 两只脚很快地向前 | 他＿＿得很快。
 休息 | xiū xi | to rest | 停下工作 | 工作了一天，我想＿＿一下。 | 睡觉
-睡觉 | shuì jiào | to sleep | 进入睡眠 | 晚上十点，我要＿＿了。
+睡觉 | shuì jiào | to sleep | 躺下休息，进入梦乡 | 晚上十点，我要＿＿了。
 有意思 | yǒu yì si | interesting | 能引起兴趣 | 这个电影很＿＿。
 `,
   },
@@ -606,8 +606,8 @@ export const wordBatches: readonly WordBatchData[] = [
 意思 | yì si | meaning | 语言文字的含义 | 这个字是什么＿＿？
 事 | shì | matter, thing | 人做的或遇到的情况 | 我今天有＿＿，不能来了。 | 工作
 觉得 | jué de | to think, to feel | 认为，感到 | 我＿＿这个电影很有意思。
-看见 | kàn jiàn | to see | 看到 | 我在路上＿＿了我的老师。 | 听见
-听见 | tīng jiàn | to hear | 听到 | 你＿＿了吗？外边有人叫你。
+看见 | kàn jiàn | to see | 眼睛注意到了 | 我在路上＿＿了我的老师。 | 听见
+听见 | tīng jiàn | to hear | 耳朵收到了声音 | 你＿＿了吗？外边有人叫你。
 打电话 | dǎ diàn huà | to make a phone call | 用电话跟别人说话 | 我给妈妈＿＿。 | 电话
 电话 | diàn huà | telephone | 能把声音传到远处的机器 | 你的＿＿号是多少？
 工人 | gōng rén | worker | 做工的人 | 他是＿＿，每天工作八个小时。
@@ -617,7 +617,7 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Watching and Listening", "看和听"],
     data: `
 看书 | kàn shū | to read books | 阅读书本 | 我喜欢在家＿＿，不喜欢看电视。 | 唱
-电影院 | diàn yǐng yuàn | cinema | 看电影的地方 | 我们去＿＿看电影。
+电影院 | diàn yǐng yuàn | cinema | 买票进去看大屏幕放映的地方 | 我们去＿＿看电影。
 歌 | gē | song | 可以唱的曲子 | 这个＿＿很好听。
 好听 | hǎo tīng | pleasant to hear | 听起来舒服 | 她唱歌很＿＿。 | 好看 好玩
 好看 | hǎo kàn | good-looking | 看起来美 | 这件衣服很＿＿。 | 好玩
@@ -647,7 +647,7 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Talking and Doing", "说和做"],
     data: `
 听说 | tīng shuō | to hear (that) | 听别人说 | 我＿＿你要去北京了。
-别的 | bié de | other | 另外的 | 这个不好，你有＿＿吗？ | 时间
+别的 | bié de | other | 另外，其他 | 这个不好，你有＿＿吗？ | 时间
 有用 | yǒu yòng | useful | 能起作用 | 这本书很＿＿。
 没事 | méi shì | it's nothing | 没有关系 | “对不起！”“＿＿。”
 不用 | bù yòng | no need | 用不着 | 明天＿＿上课，我们去玩吧。
@@ -677,7 +677,7 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Hobbies", "爱好"],
     data: `
 爱好 | ài hào | hobby | 喜欢做的事 | 我的＿＿是唱歌。
-电视机 | diàn shì jī | TV set | 看电视用的机器 | 我家的＿＿是新买的。 | 电影票 书店
+电视机 | diàn shì jī | TV set | 放节目用的带屏幕的家用设备 | 我家的＿＿是新买的。 | 电影票 书店
 作家 | zuò jiā | writer | 写书的人 | 他写了很多小说，是一个有名的＿＿。
 打工 | dǎ gōng | to work part-time | 做临时的工作 | 他是学生，晚上去饭店＿＿。
 打字 | dǎ zì | to type | 用机器写字 | 我＿＿很快。
@@ -695,12 +695,12 @@ export const wordBatches: readonly WordBatchData[] = [
 脚 | jiǎo | foot | 人走路用的身体部分 | 我们用＿＿走路。
 眼 | yǎn | eye | 人看东西用的器官 | 我们用＿＿看东西。
 头 | tóu | head | 身体最上面的部分 | 他点了点＿＿，说：“好的。”
-身体 | shēn tǐ | body; health | 人或动物的全身 | 爷爷的＿＿很好，每天都走路。
+身体 | shēn tǐ | body; health | 人或动物从头到脚的整个儿 | 爷爷的＿＿很好，每天都走路。
 心里 | xīn li | in one's heart | 思想、感情的里面 | 我＿＿很想我的家人。
 高 | gāo | tall | 从下到上距离大 | 我哥哥很＿＿，有一米八。
 长 | cháng | long | 两端距离大 | 从这里到学校的路很＿＿，要走一个小时。
 个子 | gè zi | height (of a person) | 人身体的高矮 | 我哥哥的＿＿很高。
-左手 | zuǒ shǒu | left hand | 左边的手 | 他用＿＿写字，不用右手。
+左手 | zuǒ shǒu | left hand | 跟右边那只相对的另一只（长在胳膊末端） | 他用＿＿写字，不用右手。
 `,
   },
   {
@@ -713,7 +713,7 @@ export const wordBatches: readonly WordBatchData[] = [
 吃药 | chī yào | to take medicine | 把药吃下去 | 你病了，要多喝水，还要＿＿。
 病人 | bìng rén | patient | 生病的人 | 医院里有很多＿＿。
 疼 | téng | to hurt | 有病或受伤时难受的感觉 | 我的头很＿＿。 | 累
-头疼 | tóu téng | headache | 头里面疼 | 我＿＿，想休息一下。 | 累
+头疼 | tóu téng | headache | 脑袋里难受 | 我＿＿，想休息一下。 | 累
 累 | lèi | tired | 身体或心里感到很疲劳 | 工作了一天，我很＿＿。
 药店 | yào diàn | pharmacy | 卖药的商店 | 我去＿＿买药。
 `,
@@ -725,18 +725,18 @@ export const wordBatches: readonly WordBatchData[] = [
 洗手 | xǐ shǒu | to wash one's hands | 用水把手弄干净 | 吃饭前，我们要先＿＿。
 洗手间 | xǐ shǒu jiān | toilet | 厕所 | 我想洗手，请问＿＿在哪里？
 帮 | bāng | to help | 替别人做事 | 你能＿＿我一下吗？ | 帮忙 关心
-帮忙 | bāng máng | to help out | 帮助别人做事 | 我很忙，你能来＿＿吗？
+帮忙 | bāng máng | to help out | 替别人做事，出一把力 | 我很忙，你能来＿＿吗？
 小心 | xiǎo xīn | careful | 注意，留神 | 路上车多，你要＿＿。
 关心 | guān xīn | to care about | 把人或事放在心上 | 妈妈很＿＿我的身体。
 开心 | kāi xīn | happy | 心里高兴 | 今天是我的生日，我很＿＿。
-身上 | shēn shang | on one's body | 身体上 | 我＿＿没有钱了。
+身上 | shēn shang | on one's body | 从头到脚的各个地方 | 我＿＿没有钱了。
 手机 | shǒu jī | mobile phone | 能带在身上的电话 | 我的＿＿在书包里。
 `,
   },
   {
     theme: ["Reasons", "原因"],
     data: `
-因为 | yīn wèi | because | 说明原因 | ＿＿下雨，我们没去公园。 | 最近
+因为 | yīn wèi | because | 说出缘故、理由的时候用 | ＿＿下雨，我们没去公园。 | 最近
 所以 | suǒ yǐ | so | 说明结果 | 今天下雨，＿＿我们没去公园。
 为什么 | wèi shén me | why | 问原因 | 你＿＿不来上课？
 为了 | wèi le | in order to | 表示目的 | ＿＿学好汉语，他每天都看中文书。
@@ -752,7 +752,7 @@ export const wordBatches: readonly WordBatchData[] = [
     theme: ["Growing Up", "长大"],
     data: `
 长大 | zhǎng dà | to grow up | 从小变大 | 我＿＿以后想做医生。
-身高 | shēn gāo | height | 身体的高度 | 我的＿＿是一米六。
+身高 | shēn gāo | height | 一个人从脚到头顶有多长 | 我的＿＿是一米六。
 右手 | yòu shǒu | right hand | 右边的手 | 我用＿＿写字。
 中心 | zhōng xīn | centre | 正中间的地方 | 这个商店在北京的＿＿。
 好心 | hǎo xīn | kind-hearted | 心地好 | 他是＿＿人，大家都喜欢他。 | 热心

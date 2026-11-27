@@ -184,7 +184,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 巨变 | jù biàn | huge change | 非常大的变化 | 三十年来，这个小渔村发生了＿＿，现在到处是高楼。 | 飞跃
 缓慢 | huǎn màn | slow | 不快 | 老人走路很＿＿，我们要耐心地等他。
-迅猛 | xùn měng | swift and powerful | 又快又猛 | 近年来网上购物发展＿＿，很多人已经很少去商店了。 | 突飞猛进
+迅猛 | xùn měng | swift and powerful | 又快又凶 | 近年来网上购物发展＿＿，很多人已经很少去商店了。 | 突飞猛进
 飞跃 | fēi yuè | leap | 很大的进步或变化 | 从写信到发电子邮件，人们的通信方式实现了一次＿＿。
 突飞猛进 | tū fēi měng jìn | to advance by leaps and bounds | 发展、进步得非常快 | 经过一年的努力，他的汉语水平＿＿。 | 迅猛
 日新月异 | rì xīn yuè yì | changing with each passing day | 每天都有新的变化 | 科技＿＿，去年买的手机今年就有了新型号。
@@ -198,8 +198,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Moving and Settling", "迁移和定居"],
     data: `
 迁徙 | qiān xǐ | to migrate | 离开原来的地方，搬到很远的地方 | 每年秋天，很多鸟都会向南＿＿。 | 迁居
-拆迁 | chāi qiān | to demolish and relocate | 拆掉旧房子，让住户搬走 | 这片老房子要＿＿，居民们都搬进了新楼。 | 拆除
-拆除 | chāi chú | to demolish | 拆掉，去掉 | 这座危险的旧桥已经被＿＿了。
+拆迁 | chāi qiān | to demolish and relocate | 推倒旧房子，让住户搬走 | 这片老房子要＿＿，居民们都搬进了新楼。 | 拆除
+拆除 | chāi chú | to demolish | 推倒、拿掉 | 这座危险的旧桥已经被＿＿了。
 涌入 | yǒng rù | to pour into | 大量地进入 | 春节过后，大批打工的人＿＿城市。
 流动人口 | liú dòng rén kǒu | floating population | 离开户口所在地，到别处生活的人 | 这座城市有大量＿＿，他们大多是从外地来打工的。
 返乡 | fǎn xiāng | to return to one's hometown | 回到家乡 | 很多在外读书的大学生毕业后选择＿＿创业。
@@ -227,7 +227,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Population", "人口的变化"],
     data: `
-少子化 | shǎo zǐ huà | falling number of children | 出生的孩子越来越少的现象 | 日本和韩国都有＿＿的问题，新生儿越来越少。
+少子化 | shǎo zǐ huà | falling number of children | 新生儿越来越稀缺的社会现象 | 日本和韩国都有＿＿的问题，新生儿越来越少。
 生育率 | shēng yù lǜ | fertility rate | 女性平均一生生孩子的数量 | 要让人口保持稳定，＿＿大约需要达到二点一。
 人均寿命 | rén jūn shòu mìng | life expectancy | 一个地区的人平均能活的岁数 | 随着医疗条件的改善，＿＿不断提高。
 独生子女 | dú shēng zǐ nǚ | only child | 没有兄弟姐妹的孩子 | 他是＿＿，小时候常常羡慕有哥哥姐姐的同学。 | 留守儿童
@@ -243,7 +243,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Housing", "住房"],
     data: `
 住宅 | zhù zhái | residence, housing | 住的房子 | 这片土地只能用来建＿＿，不能建工厂。 | 楼房 平房
-豪宅 | háo zhái | mansion | 又大又豪华的房子 | 那位富商住在海边的一座＿＿里。
+豪宅 | háo zhái | mansion | 又大又奢华的住所 | 那位富商住在海边的一座＿＿里。
 楼梯 | lóu tī | stairs | 楼房里上下用的台阶 | 电梯坏了，我们只好走＿＿上十楼。
 电梯 | diàn tī | lift, elevator | 用电带动、载人上下楼的设备 | 这座老楼没有＿＿，老人上下楼很不方便。
 简陋 | jiǎn lòu | crude, bare | 简单，设备不全 | 当年他们住的房子很＿＿，只有一张床和一张桌子。
@@ -257,13 +257,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Rich and Poor", "贫和富"],
     data: `
-温饱 | wēn bǎo | having enough food and clothing | 吃得饱，穿得暖 | 几十年前，很多家庭最大的愿望就是解决＿＿问题。
+温饱 | wēn bǎo | having enough food and clothing | 不挨饿也不受冻的基本生活 | 几十年前，很多家庭最大的愿望就是解决＿＿问题。
 小康 | xiǎo kāng | moderately well-off | 生活比较富裕 | 经过多年的努力，他们一家过上了＿＿生活。
 脱贫 | tuō pín | to escape poverty | 不再贫困 | 这个山村靠种茶叶成功＿＿了。 | 扶贫
 扶贫 | fú pín | poverty relief | 帮助贫困的地区或人家 | 他大学毕业后到山区参加＿＿工作，帮村民卖水果。
 贫富差距 | pín fù chā jù | wealth gap | 富人和穷人之间的差别 | 怎样减小＿＿，是很多国家都要面对的难题。
 富豪 | fù háo | tycoon | 非常有钱的人 | 这位＿＿把一大半财产都捐给了慈善机构。
-饥饿 | jī è | hunger | 肚子饿 | 世界上仍有很多人在忍受＿＿。 | 饥荒
+饥饿 | jī è | hunger | 肚子空空，很想吃东西 | 世界上仍有很多人在忍受＿＿。 | 饥荒
 饥荒 | jī huang | famine | 因为年成不好，粮食严重不足 | 历史上，大旱常常会造成＿＿。 | 饥饿
 微薄 | wēi bó | meagre | 很少，很少的 | 他用自己＿＿的工资帮助了几个上不起学的孩子。
 宽裕 | kuān yù | well-off, comfortably off | 钱比较多，不紧张 | 这几年家里的经济条件＿＿了一些，买了一辆车。
@@ -302,7 +302,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Love and Family", "婚恋和家庭"],
     data: `
-婚恋 | hūn liàn | love and marriage | 恋爱和婚姻 | 这个电视节目讨论的是年轻人的＿＿观念。 | 恋爱
+婚恋 | hūn liàn | love and marriage | 谈对象和结成夫妻的事 | 这个电视节目讨论的是年轻人的＿＿观念。 | 恋爱
 恋爱 | liàn ài | to be in love | 男女相爱 | 他们＿＿了三年才结婚。
 包办婚姻 | bāo bàn hūn yīn | arranged marriage | 由父母决定的婚姻 | 过去很多年轻人不能自己选择爱人，只能接受＿＿。
 媒人 | méi rén | matchmaker | 给男女双方介绍对象的人 | 过去结婚，常常要靠＿＿介绍。
@@ -332,7 +332,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Town and Country", "城和乡"],
     data: `
-城镇化 | chéng zhèn huà | urbanization | 农村人口变成城镇人口的过程 | 随着＿＿的发展，越来越多的农民住进了城镇。
+城镇化 | chéng zhèn huà | urbanization | 农民大批搬到都市生活的过程 | 随着＿＿的发展，越来越多的农民住进了城镇。
 机械化 | jī xiè huà | mechanization | 用机器代替人力 | 农业＿＿以后，一台机器就能干几十个人的活。
 种地 | zhòng dì | to farm | 种庄稼 | 他爷爷一辈子都在农村＿＿。
 化肥 | huà féi | chemical fertilizer | 用化学方法生产的肥料 | 用太多＿＿会让土地变差。
@@ -354,8 +354,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 奔小康 | bēn xiǎo kāng | to strive for prosperity | 努力过上比较富裕的生活 | 村民们一起种果树，走上了＿＿的路。
 逆转 | nì zhuǎn | to reverse | 向相反的方向转变 | 球队在最后五分钟连进两球，＿＿了比赛。 | 扭转
 扭转 | niǔ zhuǎn | to turn around | 改变事情发展的方向 | 新经理上任后，很快＿＿了公司亏钱的局面。 | 逆转
-势不可挡 | shì bù kě dǎng | unstoppable | 来势很猛，挡不住 | 新能源汽车的发展＿＿。
-跨越 | kuà yuè | to span, to leap over | 越过 | 这座大桥＿＿长江，把两岸连了起来。
+势不可挡 | shì bù kě dǎng | unstoppable | 力量猛烈，谁也阻拦无效 | 新能源汽车的发展＿＿。
+跨越 | kuà yuè | to span, to leap over | 迈过去 | 这座大桥＿＿长江，把两岸连了起来。
 淘汰 | táo tài | to eliminate | 去掉不好的、不合适的 | 不肯学新技术的工厂，很快就会被市场＿＿。
 `,
   },
@@ -368,7 +368,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 排长队 | pái cháng duì | to stand in a long queue | 很多人排成长长的队 | 新店开业，门口有很多人在＿＿。
 物资 | wù zī | goods and materials | 生产和生活需要的东西 | 地震以后，各地把救灾＿＿送到了灾区。
 短缺 | duǎn quē | shortage | 缺少，不够 | 那时候商品＿＿，买一台电视机都很难。
-计划经济 | jì huà jīng jì | planned economy | 由国家统一计划生产和分配的经济 | 在＿＿时期，工厂生产什么都由国家安排。
+计划经济 | jì huà jīng jì | planned economy | 由国家统一安排生产和分配的体制 | 在＿＿时期，工厂生产什么都由国家安排。
 个体户 | gè tǐ hù | self-employed trader | 自己做小生意的人 | 他是一个＿＿，在街上开了一家小饭馆。
 下海 | xià hǎi | to go into business | 放弃原来的工作去做生意 | 上世纪九十年代，他辞去了工厂的工作，＿＿经商。
 万元户 | wàn yuán hù | ten-thousand-yuan household | 改革开放初期收入达到一万元的富裕家庭 | 在改革开放初期，＿＿是很让人羡慕的。
@@ -408,12 +408,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Stages of Education", "教育的阶段"],
     data: `
-学前教育 | xué qián jiào yù | preschool education | 孩子上小学以前受的教育 | 幼儿园是进行＿＿的主要地方。
+学前教育 | xué qián jiào yù | preschool education | 幼儿园阶段受的培养 | 幼儿园是进行＿＿的主要地方。
 托儿所 | tuō ér suǒ | nursery | 照看三岁以下小孩的地方 | 她上班前先把一岁的女儿送到＿＿。
 义务教育 | yì wù jiào yù | compulsory education | 国家规定孩子必须接受的教育 | 在中国，＿＿一共九年，包括小学和初中。
 高等教育 | gāo děng jiào yù | higher education | 大学阶段的教育 | 越来越多的年轻人有机会接受＿＿，走进大学校园。
 职业教育 | zhí yè jiào yù | vocational education | 教人某种工作技能的教育 | ＿＿培养的是厨师、电工、汽车修理工这样的技术人才。
-成人教育 | chéng rén jiào yù | adult education | 给已经工作的成年人的教育 | 成年人在工作之余接受的教育叫做＿＿。
+成人教育 | chéng rén jiào yù | adult education | 给已经工作的大龄学员提供的培养 | 成年人在工作之余接受的教育叫做＿＿。
 终身学习 | zhōng shēn xué xí | lifelong learning | 一辈子不停地学习 | 社会变化很快，人们需要＿＿，不能毕业了就不再学了。
 夜校 | yè xiào | night school | 晚上上课的学校 | 他白天上班，晚上去＿＿学会计。
 远程教育 | yuǎn chéng jiào yù | distance education | 通过网络等进行的教育 | 通过＿＿，山区的孩子也能听到城里老师的课。
@@ -429,7 +429,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 母校 | mǔ xiào | alma mater | 自己曾经在那里学习过的学校 | 毕业二十年后，他回到＿＿给学生们做了一次讲座。
 寄宿学校 | jì sù xué xiào | boarding school | 学生住在学校里的学校 | 他在一所＿＿读书，每个月只回家一次。
 学堂 | xué táng | school (the old word) | 旧时对学校的叫法 | 一百多年前，这里开办了县里第一所新式＿＿。
-补习班 | bǔ xí bān | cram class | 课外补习功课的班 | 为了提高数学成绩，他周末去上＿＿。
+补习班 | bǔ xí bān | cram class | 课外加课的辅导组 | 为了提高数学成绩，他周末去上＿＿。
 兴趣班 | xìng qù bān | hobby class | 学习画画、音乐等爱好的班 | 她给女儿报了画画和跳舞两个＿＿。
 家教 | jiā jiào | private tutor | 到家里给学生补课的老师 | 他请了一位大学生当＿＿，每周来给他讲两次英语。
 学区房 | xué qū fáng | house in a good school district | 能让孩子上附近好学校的房子 | 为了让孩子上好学校，他们花大价钱买了＿＿。
@@ -439,8 +439,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Degrees and Titles", "学位和职称"],
     data: `
 学士 | xué shì | bachelor's degree | 大学本科毕业得到的学位 | 他大学毕业，拿到了＿＿学位。
-博士后 | bó shì hòu | postdoctoral research | 得到博士学位以后继续做研究的阶段 | 他拿到博士学位以后，又在国外做了两年＿＿。
-本科生 | běn kē shēng | undergraduate | 正在读大学本科的学生 | 这门课只对研究生开放，＿＿不能选。
+博士后 | bó shì hòu | postdoctoral research | 拿到最高学位之余继续做研究的阶段 | 他拿到博士学位以后，又在国外做了两年＿＿。
+本科生 | běn kē shēng | undergraduate | 正在读大学四年制学历的人 | 这门课只对研究生开放，＿＿不能选。
 大专 | dà zhuān | junior college | 大学专科 | 他没有读本科，读的是三年制的＿＿。
 院士 | yuàn shì | academician | 科学院等授予的最高学术称号 | 这位科学家八十岁时当选为中国科学院＿＿。
 副教授 | fù jiào shòu | associate professor | 比教授低一级的职称 | 她三十五岁当上了＿＿，四十岁成了教授。
@@ -457,9 +457,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 熄灯 | xī dēng | to turn off the lights | 把灯关掉 | 宿舍晚上十一点＿＿，大家必须上床睡觉。
 晨读 | chén dú | morning reading | 早上读书 | 每天早上七点，学生们在教室里＿＿，大声朗读课文。
 早操 | zǎo cāo | morning exercises | 早上做的体操 | 每天早上六点半，住校的学生要到操场上做＿＿。 | 课间操
-课间操 | kè jiān cāo | exercises between classes | 上午两节课中间做的体操 | 第二节课下课后，全校同学都到操场上做＿＿。
-晚自习 | wǎn zì xí | evening self-study | 晚上在教室里自己学习 | 高三的学生每天都有＿＿，九点半才放学。
-上课铃 | shàng kè líng | bell for the start of class | 开始上课时响的铃 | ＿＿响了，同学们赶快跑回教室。
+课间操 | kè jiān cāo | exercises between classes | 第二节下了以后全校一起做的锻炼 | 第二节课下课后，全校同学都到操场上做＿＿。
+晚自习 | wǎn zì xí | evening self-study | 夜里在教室里独立读书写作业 | 高三的学生每天都有＿＿，九点半才放学。
+上课铃 | shàng kè líng | bell for the start of class | 提醒同学们回教室的电子响声 | ＿＿响了，同学们赶快跑回教室。
 走读 | zǒu dú | to attend school as a day student | 在学校上课，回家住 | 他家离学校很近，所以他＿＿，不在学校住。
 住校 | zhù xiào | to board at school | 住在学校宿舍里 | 他家在山里，离学校太远，只能＿＿，周末才回家。
 校服 | xiào fú | school uniform | 学校规定学生穿的衣服 | 每周一升国旗的时候，大家都要穿＿＿。
@@ -476,7 +476,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 课桌 | kè zhuō | desk | 学生上课用的桌子 | 每个同学的＿＿上都放着一本新书。
 文具 | wén jù | stationery | 笔、本子等学习用品 | 开学前，妈妈给他买了很多＿＿。
 圆规 | yuán guī | pair of compasses | 画圆的工具 | 数学课上，我们用＿＿画了一个圆。
-作业本 | zuò yè běn | exercise book | 写作业用的本子 | 老师把改好的＿＿发给了大家。 | 练习册
+作业本 | zuò yè běn | exercise book | 写课后练习用的小册子 | 老师把改好的＿＿发给了大家。 | 练习册
 练习册 | liàn xí cè | workbook | 印好了练习题的书 | 这本数学＿＿里有很多题，他每天做一页。 | 作业本
 `,
   },
@@ -490,7 +490,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 学长 | xué zhǎng | senior (male) schoolmate | 比自己早进学校的男同学 | 他是我的＿＿，比我早两年进大学。
 学妹 | xué mèi | junior (female) schoolmate | 比自己晚进学校的女同学 | 她是我的＿＿，比我晚一年进学校。
 班风 | bān fēng | class atmosphere | 一个班的风气 | 这个班的＿＿很好，同学们都很努力，互相帮助。
-三好学生 | sān hǎo xué sheng | merit student | 品德、学习、身体都好的学生 | 他学习好、身体好、品德好，被评为＿＿。
+三好学生 | sān hǎo xué sheng | merit student | 品德、成绩、体质都出色而受表彰的少年 | 他学习好、身体好、品德好，被评为＿＿。
 尖子生 | jiān zi shēng | top student | 成绩特别好的学生 | 他是班里的＿＿，每次考试都是第一名。 | 三好学生
 后进生 | hòu jìn shēng | student who lags behind | 学习或表现比较落后的学生 | 老师从不放弃＿＿，总是耐心地帮他们补课。
 `,
@@ -536,7 +536,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 资质 | zī zhì | natural endowment | 人生来的素质 | 学习的好坏不光看＿＿，更要看是不是努力。 | 天分
 呆板 | dāi bǎn | rigid, wooden | 死板，不灵活 | 这篇文章写得很＿＿，读起来没有意思。 | 笨拙
 大智若愚 | dà zhì ruò yú | the truly wise seem slow | 很有智慧的人表面上看起来很笨 | 他平时话不多，看上去有点笨，其实是＿＿。
-心灵手巧 | xīn líng shǒu qiǎo | clever and deft | 心思灵敏，手也灵巧 | 她＿＿，用一张纸就能剪出一只漂亮的小鸟。
+心灵手巧 | xīn líng shǒu qiǎo | clever and deft | 头脑聪明，做精细活儿利落 | 她＿＿，用一张纸就能剪出一只漂亮的小鸟。
 愚公移山 | yú gōng yí shān | the foolish old man moves the mountains | 比喻做事有毅力，不怕困难 | 我们要学习＿＿的精神，再难的事也坚持去做。
 `,
   },
@@ -567,7 +567,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 启蒙 | qǐ méng | to give elementary instruction | 使初学的人得到基本知识 | 爷爷是他学书法的＿＿老师。
 熏陶 | xūn táo | to nurture, to influence | 长期接触而受到好的影响 | 在音乐家庭的＿＿下，她从小就爱上了钢琴。
 栽培 | zāi péi | to cultivate (a person) | 种植；培养人才 | 感谢老师多年的＿＿，我才有今天的成绩。 | 教诲
-尊师重道 | zūn shī zhòng dào | to respect teachers and their teaching | 尊敬老师，重视老师传授的道理 | 中国自古就有＿＿的传统。
+尊师重道 | zūn shī zhòng dào | to respect teachers and their teaching | 敬爱教书人，珍视所传授的学问 | 中国自古就有＿＿的传统。
 `,
   },
   {
@@ -588,13 +588,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Admissions and Moving Up", "升学和录取"],
     data: `
-录取通知书 | lù qǔ tōng zhī shū | letter of admission | 学校通知学生被录取的文件 | 他收到了大学的＿＿，高兴得跳了起来。
+录取通知书 | lù qǔ tōng zhī shū | letter of admission | 校方告诉考生已被招收的信件 | 他收到了大学的＿＿，高兴得跳了起来。
 保送 | bǎo sòng | to admit without an entrance exam | 不用考试，由学校送进上一级学校 | 他在全国数学比赛中得了一等奖，被＿＿上了大学。
 填报 | tián bào | to fill in and submit | 填写以后报给有关部门 | 高考成绩出来以后，考生要＿＿志愿。
 调剂 | tiáo jì | to reassign | 把多的和少的调整一下 | 他没被第一志愿录取，被＿＿到了别的专业。
 慎重 | shèn zhòng | prudent, careful | 认真小心，不轻率 | 选择专业是件大事，一定要＿＿考虑。
 升学 | shēng xué | to go on to a higher school | 进入上一级学校学习 | 很多家长很关心孩子的＿＿问题。 | 择校
-择校 | zé xiào | to choose a school | 选择学校 | 为了＿＿，有的家长很早就开始打听各个学校的情况。
+择校 | zé xiào | to choose a school | 挑选要上的学堂 | 为了＿＿，有的家长很早就开始打听各个学校的情况。
 插班 | chā bān | to join a class midway | 中途进入某个班学习 | 他是从外地转来的，这学期＿＿到我们班。
 跳级 | tiào jí | to skip a grade | 越过一个年级去读高一级 | 他成绩特别好，从三年级直接＿＿到了五年级。
 留级 | liú jí | to repeat a grade | 没有升级，留在原来的年级再读一年 | 他因为生病缺了很多课，只好＿＿一年。
@@ -622,9 +622,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 娇惯 | jiāo guàn | to pamper | 从小宠着，什么都顺着 | 他从小被爷爷奶奶＿＿，一点苦也吃不了。 | 溺爱
 纵容 | zòng róng | to condone | 对错误的行为不加管教 | 孩子犯了错，大人不能＿＿，要耐心地讲道理。 | 放纵
 放纵 | fàng zòng | to let oneself go | 不加约束，随着自己的性子 | 放假也不能＿＿自己，每天玩到半夜。 | 纵容
-叮嘱 | dīng zhǔ | to urge again and again | 一再地嘱咐 | 出门前，妈妈＿＿他路上注意安全。
+叮嘱 | dīng zhǔ | to urge again and again | 一再地交代 | 出门前，妈妈＿＿他路上注意安全。
 娇气 | jiāo qì | soft, unable to bear hardship | 意志不坚强，不能吃苦 | 这孩子太＿＿了，走一点路就喊累。 | 娇惯
-望子成龙 | wàng zǐ chéng lóng | to long for one's child to succeed | 希望孩子成为有出息的人 | 很多家长＿＿，给孩子报了很多补习班。
+望子成龙 | wàng zǐ chéng lóng | to long for one's child to succeed | 盼着儿女将来有大出息 | 很多家长＿＿，给孩子报了很多补习班。
 拔苗助长 | bá miáo zhù zhǎng | to spoil things by excessive haste | 违反规律，急于求成，反而坏事 | 让三岁的孩子每天学五个小时，简直是＿＿。
 栋梁 | dòng liáng | pillar (of society) | 能担当重任的人 | 老师希望学生们将来都能成为国家的＿＿。
 逆反心理 | nì fǎn xīn lǐ | rebelliousness | 故意做相反的事的心理 | 父母越逼他学习，他越不想学，这是一种＿＿。
@@ -638,7 +638,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 求知 | qiú zhī | to seek knowledge | 想得到知识 | 孩子们＿＿的愿望很强，什么都想知道。
 求学 | qiú xué | to pursue one's studies | 到学校学习 | 十八岁那年，他离开家乡，到北京＿＿。
 治学 | zhì xué | to pursue scholarship | 研究学问 | 这位老教授＿＿严谨，每个数据都要检查好几遍。
-研讨会 | yán tǎo huì | symposium | 专家们一起研究讨论问题的会 | 上百位专家参加了这次关于环境保护的国际＿＿。
+研讨会 | yán tǎo huì | symposium | 专家们聚在一起交流、探究问题的活动 | 上百位专家参加了这次关于环境保护的国际＿＿。
 毕业论文 | bì yè lùn wén | graduation thesis | 大学毕业时要写的论文 | 大四下学期，他一直在忙着写＿＿。
 答辩 | dá biàn | to defend (a thesis) | 回答别人对论文的提问 | 论文写完以后，还要通过＿＿才能毕业。
 开题 | kāi tí | to present a research proposal | 说明论文研究的计划 | 研究生在正式写论文之前，要先做＿＿报告。
@@ -687,7 +687,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 年假 | nián jià | annual leave | 每年可以休的带薪假期 | 他用了五天＿＿，带家人去海边玩了几天。
 病假 | bìng jià | sick leave | 因为生病请的假 | 他发烧了，向公司请了两天＿＿。
 产假 | chǎn jià | maternity leave | 女员工生孩子时休的假 | 她生完孩子，休了三个多月的＿＿。
-事假 | shì jià | personal leave | 因为私人的事情请的假 | 他家里有急事，请了一天＿＿。
+事假 | shì jià | personal leave | 因为私人原因请的休息 | 他家里有急事，请了一天＿＿。
 全勤奖 | quán qín jiǎng | perfect attendance bonus | 整个月不迟到、不请假得到的奖金 | 他这个月一天假也没请，拿到了＿＿。
 `,
   },
@@ -712,11 +712,11 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 赴任 | fù rèn | to go to take up a post | 去新的地方担任职务 | 他被派到南方分公司当经理，下个月＿＿。 | 走马上任
 走马上任 | zǒu mǎ shàng rèn | to take up a new post | 到职，开始做新的工作 | 新校长昨天＿＿，第一天就去听了好几节课。 | 赴任
 卸任 | xiè rèn | to leave office | 不再担任某个职务 | 他明年就要从总经理的位置上＿＿了。
-撤职 | chè zhí | to dismiss from a post | 撤去职务 | 他因为严重失职被＿＿了。
+撤职 | chè zhí | to dismiss from a post | 免去官位 | 他因为严重失职被＿＿了。
 接替 | jiē tì | to take over (from) | 接着做别人的工作 | 老王退休以后，由小李＿＿他的工作。
 留任 | liú rèn | to remain in office | 继续担任原来的职务 | 他工作出色，董事会决定让他＿＿三年。
-前任 | qián rèn | predecessor | 以前担任这个职务的人 | 新经理改变了＿＿的很多做法。
-现任 | xiàn rèn | current, incumbent | 现在担任 | 他是这所学校的＿＿校长，已经干了五年了。
+前任 | qián rèn | predecessor | 早先坐这个位置的那位 | 新经理改变了＿＿的很多做法。
+现任 | xiàn rèn | current, incumbent | 眼下正在当这个官的 | 他是这所学校的＿＿校长，已经干了五年了。
 兼任 | jiān rèn | to hold concurrently | 同时担任两个以上的职务 | 他是数学老师，同时还＿＿班主任。
 出任 | chū rèn | to take up (a post) | 出来担任 | 这位著名学者被请来＿＿研究所所长。 | 兼任
 `,
@@ -733,7 +733,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 协作 | xié zuò | to cooperate | 互相配合一起做 | 这个项目需要几个部门＿＿完成。
 传帮带 | chuán bāng dài | to pass experience on to newcomers | 老员工把经验传给新员工 | 公司希望老员工对新员工＿＿，帮他们尽快适应工作。
 工位 | gōng wèi | workstation | 办公室里每个人工作的位置 | 他的＿＿在窗户边上，阳光很好。
-茶水间 | chá shuǐ jiān | pantry | 办公室里打水、泡茶的小房间 | 休息的时候，同事们常在＿＿聊天。
+茶水间 | chá shuǐ jiān | pantry | 办公室里烧开饮用液体、泡饮品的小屋 | 休息的时候，同事们常在＿＿聊天。
 `,
   },
   {
@@ -754,7 +754,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Slacking", "懈怠和敷衍"],
     data: `
-懈怠 | xiè dài | to slack off | 松懈，不努力 | 取得了一点成绩就＿＿下来，是很危险的。
+懈怠 | xiè dài | to slack off | 放松下来，不再用心努力 | 取得了一点成绩就＿＿下来，是很危险的。
 敷衍 | fū yǎn | perfunctory | 做事不认真，只做个样子 | 他回答问题很＿＿，随便说了两句就走了。 | 马虎
 怠工 | dài gōng | to go slow (at work) | 故意不好好干活 | 工人们对新规定不满，开始消极＿＿。
 怠慢 | dài màn | to slight (a guest) | 对人冷淡，不热情 | 客人来了要热情招待，不要＿＿了人家。
@@ -786,7 +786,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 同僚 | tóng liáo | colleague (formal) | 一起工作的人，多指官员 | 他和几位＿＿一起向领导提出了建议。 | 新手
 官僚主义 | guān liáo zhǔ yì | bureaucracy | 只发命令，不了解实际，办事拖拉的作风 | 有些部门一点小事也要层层审批，让人等很久，这是＿＿的表现。
-管辖 | guǎn xiá | to have jurisdiction over | 管理，统辖 | 这个区＿＿着十几个街道。
+管辖 | guǎn xiá | to have jurisdiction over | 统领，治理 | 这个区＿＿着十几个街道。
 头衔 | tóu xián | title | 表示职位、身份的称号 | 他的名片上印着好几个＿＿。
 资深 | zī shēn | senior, veteran | 资历深 | 她是一名＿＿记者，干这一行已经二十年了。
 新手 | xīn shǒu | novice | 刚开始做某种工作的人 | 他刚开车不久，还是个＿＿。
@@ -882,7 +882,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 职业病 | zhí yè bìng | occupational disease | 因为工作环境长期影响而得的病 | 老师长期大声讲课，嗓子不好是常见的＿＿。
 职场 | zhí chǎng | the workplace | 工作的环境 | 刚走进＿＿的年轻人，要学会和同事沟通。
 事业单位 | shì yè dān wèi | public institution | 由国家办的学校、医院等单位 | 学校、医院大多是＿＿。
-央企 | yāng qǐ | central state-owned enterprise | 由中央政府管理的国有企业 | 他在一家＿＿工作，公司由中央政府直接管理。
+央企 | yāng qǐ | central state-owned enterprise | 由国家最高行政机关直接管理的大公司 | 他在一家＿＿工作，公司由中央政府直接管理。
 跨国公司 | kuà guó gōng sī | multinational company | 在很多国家有业务的公司 | 这家＿＿在三十多个国家都有分公司。
 `,
   },

@@ -13,8 +13,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 交易 | jiāo yì | deal, transaction | 一次买和卖 | 这笔＿＿让两家公司都赚了钱。 | 贸易
 进口 | jìn kǒu | to import | 从外国买进来 | 这些水果是从南方的国家＿＿的。
 买家 | mǎi jiā | buyer | 买东西的人 | 这个房子卖了很久，还没有找到＿＿。
-卖家 | mài jiā | seller | 卖东西的人 | 我在网上买的鞋太小了，就请＿＿给我换一双。
-供应商 | gōng yìng shāng | supplier | 提供货物的公司 | 这家工厂的零件都来自同一个＿＿。
+卖家 | mài jiā | seller | 出售东西的人 | 我在网上买的鞋太小了，就请＿＿给我换一双。
+供应商 | gōng yìng shāng | supplier | 向别家出售原料货物的公司 | 这家工厂的零件都来自同一个＿＿。
 零售 | líng shòu | retail | 一件一件地卖给顾客 | 这家公司不做＿＿，只把货卖给商店。
 汇率 | huì lǜ | exchange rate | 两国的钱换算的比例 | 今天美元的＿＿又变了，一百美元能换多少人民币？
 外汇 | wài huì | foreign currency | 外国的钱 | 去国外旅行以前，他到银行换了一些＿＿。
@@ -31,7 +31,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 股东 | gǔ dōng | shareholder | 有公司股份的人 | 公司每年都要开一次＿＿大会。 | 投资者
 股份 | gǔ fèn | stake | 公司资本里的一份 | 他在这家公司有百分之十的＿＿。 | 股票
 分红 | fēn hóng | to pay a dividend | 把赚的钱分给股东 | 公司今年赚了很多钱，过年前给大家＿＿。
-风险 | fēng xiǎn | risk | 可能出现的危险 | 买股票有＿＿，你要想清楚。
+风险 | fēng xiǎn | risk | 可能出现的危害 | 买股票有＿＿，你要想清楚。
 资本 | zī běn | capital | 用来做生意、赚钱的钱 | 开公司需要很多＿＿。 | 投资
 `,
   },
@@ -104,7 +104,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 金钱 | jīn qián | money | 钱 | 他认为健康比＿＿更重要。
 财务 | cái wù | finances | 单位里管钱的事 | 他在公司的＿＿部门工作，每天跟数字打交道。 | 会计
 会计 | kuài jì | accountant | 管账的人 | 公司的＿＿每个月都要算一次账。
-预算 | yù suàn | budget | 事先算好要花的钱 | 这次旅行的＿＿是五千元。 | 资金
+预算 | yù suàn | budget | 事前计划好要花的钱数 | 这次旅行的＿＿是五千元。 | 资金
 开支 | kāi zhī | spending | 花出去的钱 | 孩子上学以后，家里的＿＿大了很多。 | 收支
 收支 | shōu zhī | income and spending | 收入和花出去的钱 | 他每个月都记下家里的＿＿。 | 开支
 支付 | zhī fù | to pay | 付钱 | 现在很多人用手机＿＿。
@@ -162,10 +162,10 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 恐怕 | kǒng pà | I'm afraid that | 表示担心，估计 | 天这么黑，＿＿要下雨了。
 恐惧 | kǒng jù | fear | 很深的害怕 | 很多人对死亡都有＿＿。 | 惧怕
 惧怕 | jù pà | to dread | 害怕 | 他从小就＿＿黑夜，不敢一个人睡觉。 | 恐惧
-惊恐 | jīng kǒng | terrified | 又吃惊又害怕 | 地震发生时，人们＿＿地跑出了大楼。 | 惊慌 慌张
+惊恐 | jīng kǒng | terrified | 被吓到，非常害怕 | 地震发生时，人们＿＿地跑出了大楼。 | 惊慌 慌张
 慌 | huāng | flustered | 心里很急，不知道怎么办 | 别＿＿，我们慢慢想办法。 | 心慌 慌张 惊慌 恐慌
 慌张 | huāng zhāng | in a fluster | 着急，动作乱 | 他＿＿地跑进教室，说他的钱包不见了。 | 慌 惊慌 惊恐
-惊慌 | jīng huāng | alarmed | 吃惊而手忙脚乱 | 着火了！大家不要＿＿，从这个门出去。 | 慌 慌张 惊恐 恐慌
+惊慌 | jīng huāng | alarmed | 受了吓、手忙脚乱 | 着火了！大家不要＿＿，从这个门出去。 | 慌 慌张 惊恐 恐慌
 心慌 | xīn huāng | nervous | 心里着急不安 | 第一次上台讲话，我有点儿＿＿。 | 慌 慌张 惊慌
 恐慌 | kǒng huāng | panic | 很多人一起害怕不安 | 疫情刚开始时，很多人都很＿＿，抢着买米和油。 | 慌 惊慌
 恐高 | kǒng gāo | afraid of heights | 怕站在高处 | 我＿＿，不敢站在十楼的窗前往下看。
@@ -256,7 +256,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 真心 | zhēn xīn | sincere | 真实的心意 | 我是＿＿想帮你的。
 内心 | nèi xīn | inner heart | 心里面 | 他表面上很平静，＿＿却很着急。
 心事 | xīn shì | something on one's mind | 心里放不下的事 | 你今天一句话也不说，有什么＿＿吗？
-思念 | sī niàn | to miss | 想念 | 在国外的时候，他非常＿＿家乡。
+思念 | sī niàn | to miss | 牵挂不在身边的人 | 在国外的时候，他非常＿＿家乡。
 信任 | xìn rèn | to trust | 相信，敢让他做事 | 他做事很认真，老板很＿＿他。
 感动 | gǎn dòng | moved | 心里受到很大的影响 | 他的话让我非常＿＿。
 `,
@@ -283,7 +283,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 洪水 | hóng shuǐ | flood | 河里涨得很高的大水 | 下了一个星期的大雨，发了＿＿。
 防洪 | fáng hóng | flood control | 防止大水 | 大雨下个不停，村里的人都去河边＿＿了。
 干旱 | gān hàn | drought | 很久不下雨，缺水 | 今年夏天很＿＿，河里的水都干了。
-抗旱 | kàng hàn | to fight drought | 想办法对付干旱 | 农民们正在＿＿，从很远的地方运水来。
+抗旱 | kàng hàn | to fight drought | 想办法对付长期不下雨的灾情 | 农民们正在＿＿，从很远的地方运水来。
 雨水 | yǔ shuǐ | rainwater | 下的雨 | 今年＿＿多，水果长得特别好。
 水土 | shuǐ tǔ | local conditions | 土地和水；一个地方的自然环境 | 刚到南方时，他有点＿＿不服。
 沙漠 | shā mò | desert | 都是沙子、很少有水的地方 | ＿＿里很少下雨，白天很热，晚上很冷。
@@ -326,7 +326,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Mountains and Plains", "山和平原"],
     data: `
 山峰 | shān fēng | peak | 山的尖顶 | 远处的＿＿上还有白雪。 | 雪山 高峰
-高峰 | gāo fēng | peak, rush hour | 高的山峰；最高点 | 上下班＿＿的时候，路上车很多。
+高峰 | gāo fēng | peak, rush hour | 最顶上的山头；最顶点 | 上下班＿＿的时候，路上车很多。
 山谷 | shān gǔ | valley | 两山之间的低地 | 一条小河从＿＿里流过。
 平原 | píng yuán | plain | 又平又大的地方 | 这里是一片大＿＿，一眼望去看不到山。 | 草原
 草原 | cǎo yuán | grassland | 长满草的大平地 | ＿＿上有很多牛和羊。
@@ -346,17 +346,17 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 品种 | pǐn zhǒng | variety | 同一种植物里不同的样子 | 这家店的苹果有十几个＿＿。
 物种 | wù zhǒng | species | 生物的种类 | 地球上有很多＿＿正在消失。
 种 | zhǒng | kind | 类 | 我喜欢这＿＿颜色。
-落叶 | luò yè | fallen leaves | 从树上掉下来的叶子 | 秋天，地上都是＿＿。
-虫子 | chóng zi | insect, bug | 小虫 | 这个苹果里有一条＿＿。 | 害虫
+落叶 | luò yè | fallen leaves | 秋天从枝头飘下来的枯黄片片 | 秋天，地上都是＿＿。
+虫子 | chóng zi | insect, bug | 蚂蚁、毛毛之类爬来爬去的小动物 | 这个苹果里有一条＿＿。 | 害虫
 土 | tǔ | soil | 地上的泥沙 | 他从地里拿了一些＿＿，种上了花。
-害虫 | hài chóng | pest | 对植物有害的虫子 | 这种药能杀死＿＿，保护苹果树。 | 虫子
+害虫 | hài chóng | pest | 啃坏庄稼的小东西 | 这种药能杀死＿＿，保护苹果树。 | 虫子
 `,
   },
   {
     theme: ["Climate", "气候"],
     data: `
 碳 | tàn | carbon | 一种化学元素 | 汽车和工厂排出的＿＿太多，地球就会变暖。
-低碳 | dī tàn | low-carbon | 用的能源少，放出的碳少 | 少开车，多坐地铁，过＿＿生活。
+低碳 | dī tàn | low-carbon | 用的能源少，排放少 | 少开车，多坐地铁，过＿＿生活。
 大自然 | dà zì rán | nature | 自然界 | 放假的时候，我们去山里，走进＿＿。
 日落 | rì luò | sunset | 太阳下山 | 我们在海边看＿＿。
 落下 | luò xià | to go down | 掉下来，降下来 | 太阳从西边＿＿。
@@ -393,9 +393,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 奖牌 | jiǎng pái | medal | 比赛前几名得到的牌子 | 这次比赛，中国队一共得了二十块＿＿。 | 金牌
 领奖台 | lǐng jiǎng tái | podium | 发奖时运动员站的台子 | 三名运动员站在＿＿上，笑得很开心。
 纪录 | jì lù | record | 最好的成绩 | 他打破了自己保持了十年的＿＿。
-连胜 | lián shèng | winning streak | 一连几次都赢 | 这支球队已经＿＿五场了。 | 连败
+连胜 | lián shèng | winning streak | 一次接一次地赢 | 这支球队已经＿＿五场了。 | 连败
 击败 | jī bài | to defeat | 打败 | 中国队二比一＿＿了对手。
-连败 | lián bài | losing streak | 一连几次都输 | 这支球队已经＿＿五场了，球迷都很失望。
+连败 | lián bài | losing streak | 一次接一次地输 | 这支球队已经＿＿五场了，球迷都很失望。
 `,
   },
   {
@@ -433,12 +433,12 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 跑步 | pǎo bù | to jog | 跑，锻炼身体 | 他每天早上都去公园＿＿。 | 长跑
 长跑 | cháng pǎo | long-distance running | 跑很长的距离 | 他是＿＿运动员，常常一跑就是十公里。
-短跑 | duǎn pǎo | sprint | 跑很短的距离 | 一百米是＿＿比赛。
+短跑 | duǎn pǎo | sprint | 距离不长的竞速比赛，如一百米 | 一百米是＿＿比赛。
 跑道 | pǎo dào | track | 跑步用的路 | 操场上有一条四百米的＿＿。
 冲刺 | chōng cì | to sprint | 最后用全力向前跑 | 离终点还有一百米，他开始＿＿了。 | 冲
 冲 | chōng | to rush | 很快地向前 | 他一下子就＿＿到了最前面。 | 冲刺
 起跑 | qǐ pǎo | to start a race | 开始跑 | 比赛开始了，他＿＿最快，一下子就跑到了前面。
-脚步 | jiǎo bù | footstep | 走路时脚的动作 | 门外传来了一阵＿＿声。
+脚步 | jiǎo bù | footstep | 走路时双腿的动作 | 门外传来了一阵＿＿声。
 步 | bù | step | 走路时两脚之间的距离 | 他往前走了两＿＿。
 热身 | rè shēn | to warm up | 运动前先做些轻的运动 | 比赛前，运动员们先＿＿十分钟。
 `,
@@ -462,11 +462,11 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Ball and Board Games", "球和棋"],
     data: `
 羽毛球 | yǔ máo qiú | badminton | 用球拍打的一种带羽毛的球 | 我们去打＿＿吧。
-羽毛 | yǔ máo | feather | 鸟的毛 | 这只鸟的＿＿很漂亮。 | 毛
+羽毛 | yǔ máo | feather | 鸟身上长的东西 | 这只鸟的＿＿很漂亮。 | 毛
 毛 | máo | fur | 动物身上长的细丝 | 这只小猫的＿＿是白色的。
 球拍 | qiú pāi | racket | 打球用的拍子 | 他的＿＿坏了，要买一个新的。
 下棋 | xià qí | to play chess | 玩棋 | 爷爷每天下午都在公园里跟朋友＿＿。
-象棋 | xiàng qí | Chinese chess | 中国的一种棋 | 他很会下中国＿＿。 | 棋
+象棋 | xiàng qí | Chinese chess | 楚河汉界两边对弈的中国传统游戏 | 他很会下中国＿＿。 | 棋
 棋 | qí | chess | 一种在格子上下的游戏 | 我们来下一盘＿＿吧。 | 象棋
 拳击 | quán jī | boxing | 戴手套用拳打的运动 | 他是＿＿运动员，每天都要练习打沙袋。
 太极拳 | tài jí quán | tai chi | 中国的一种动作很慢的拳 | 公园里有很多老人在打＿＿。
@@ -477,7 +477,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Big Events", "大赛"],
     data: `
 奥运会 | ào yùn huì | Olympic Games | 四年一次的世界运动会 | 北京在两千零八年办了＿＿。
-世界杯 | shì jiè bēi | World Cup | 世界上最大的足球比赛 | 每四年有一次足球＿＿。
+世界杯 | shì jiè bēi | World Cup | 全球最大的足球比赛 | 每四年有一次足球＿＿。
 联赛 | lián sài | league | 很多队一起打的比赛，时间很长 | 这支球队在＿＿里排第一。
 赛季 | sài jì | season | 一年里比赛的那段时间 | 新的＿＿下个月开始。
 主场 | zhǔ chǎng | home ground | 在自己城市的比赛场地 | 今天是我们的＿＿，来看比赛的人很多。
@@ -515,7 +515,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 人类 | rén lèi | humankind | 所有的人 | ＿＿只有一个地球，大家都要爱护地球。
 大脑 | dà nǎo | brain | 头里面想事情的器官 | 多读书、多想问题，能让＿＿更灵活。
 神经 | shén jīng | nerve | 在身体里传递感觉的组织 | 手上有很多＿＿，所以手很敏感。
-生物学 | shēng wù xué | biology | 研究生物的科学 | 他大学学的是＿＿，研究植物和动物。
+生物学 | shēng wù xué | biology | 研究花草、鸟兽、细菌的科目 | 他大学学的是＿＿，研究植物和动物。
 鱼类 | yú lèi | fish | 各种鱼 | 海里有几万种＿＿。
 `,
   },
@@ -531,7 +531,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 月球 | yuè qiú | the Moon | 月亮 | 人类第一次登上＿＿是在一九六九年。
 火星 | huǒ xīng | Mars | 太阳系里一个红色的行星 | ＿＿是红色的，离地球不太远。
 飞船 | fēi chuán | spaceship | 去太空用的飞行器 | 他们坐＿＿去了太空。
-引力 | yǐn lì | gravity | 物体之间相互吸引的力 | 因为地球的＿＿，东西都会往下落。
+引力 | yǐn lì | gravity | 物体之间相互吸着的作用 | 因为地球的＿＿，东西都会往下落。
 `,
   },
   {
@@ -587,7 +587,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 原子 | yuán zǐ | atom | 构成物质的很小的单位 | 物质是由很小很小的＿＿构成的。 | 分子
 分子 | fēn zǐ | molecule | 由原子构成的小单位 | 一个水＿＿里有三个原子。 | 原子
 原子核 | yuán zǐ hé | atomic nucleus | 原子中心的部分 | ＿＿在原子的中间。
-核能 | hé néng | nuclear energy | 原子核放出的能量 | 这个国家用＿＿来发电。
+核能 | hé néng | nuclear energy | 原子内部放出的巨大力量 | 这个国家用＿＿来发电。
 元素 | yuán sù | element | 由同一种原子构成的物质 | 氧是一种化学＿＿。
 物质 | wù zhì | matter | 所有占空间的东西 | 水、空气、石头都是＿＿。
 能量 | néng liàng | energy | 能做功的力量 | 吃饭能给身体提供＿＿。
@@ -600,7 +600,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 分析 | fēn xī | to analyse | 把事物分开来研究 | 我们来＿＿一下失败的原因。
 结构 | jié gòu | structure | 各部分的组合 | 这座楼的＿＿很好，地震时没有坏。
 构成 | gòu chéng | to make up | 组成 | 这个句子由三个部分＿＿。
-分类 | fēn lèi | to sort | 按种类分开 | 请把垃圾＿＿以后再放进去。
+分类 | fēn lèi | to sort | 按种别归在一起 | 请把垃圾＿＿以后再放进去。
 种类 | zhǒng lèi | variety | 种 | 这家商店水果的＿＿很多。
 状态 | zhuàng tài | state | 样子，情况 | 他今天的＿＿很好，跑得很快。
 形状 | xíng zhuàng | shape | 外表的样子 | 这块石头的＿＿像一只鸟。
@@ -652,7 +652,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 雇主 | gù zhǔ | employer | 出钱请人做事的人 | 他的＿＿对他很好。
 雇员 | gù yuán | employee | 被请来做事的人 | 这家公司有三百多个＿＿。
 雇 | gù | to hire | 出钱请人做事 | 他们＿＿了一个人帮忙打扫房间。
-工资单 | gōng zī dān | payslip | 写着工资多少的单子 | 每个月发工资时，公司都会给我一张＿＿。
+工资单 | gōng zī dān | payslip | 写着每月薪水多少的清册 | 每个月发工资时，公司都会给我一张＿＿。
 `,
   },
   {
@@ -663,7 +663,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 培训班 | péi xùn bān | training course | 短时间学习一种技能的班 | 他报了一个电脑＿＿。
 训练 | xùn liàn | to drill | 有计划地练习 | 运动员每天都要＿＿六个小时。 | 培训
 实习 | shí xí | to do an internship | 学生到工作的地方去学习 | 他大学三年级在一家公司＿＿了三个月。
-实习生 | shí xí shēng | intern | 实习的学生 | 我们公司今年来了五个＿＿。
+实习生 | shí xí shēng | intern | 在单位里练手、积累经验的在读者 | 我们公司今年来了五个＿＿。
 教训 | jiào xun | lesson | 从错误中得到的经验 | 这次失败给了他一个很大的＿＿。
 证书 | zhèng shū | certificate | 证明的文件 | 学完这个课，你会拿到一张＿＿。
 本领 | běn lǐng | skill | 能力，技能 | 他有修车的＿＿。

@@ -50,7 +50,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 同龄人 | tóng líng rén | peers | 年纪一样的人 | 他比＿＿成熟很多。
 劳动 | láo dòng | to labor | 做工作，出力 | 孩子们在学校里种菜，感受＿＿的快乐。
 劳动力 | láo dòng lì | labor force | 能工作的人 | 城市的发展需要大量的＿＿。
-劳累 | láo lèi | tired out | 工作太多，很累 | 他工作了一天，非常＿＿。
+劳累 | láo lèi | tired out | 工作太多，很疲倦 | 他工作了一天，非常＿＿。
 `,
   },
   {
@@ -271,9 +271,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 考生 | kǎo shēng | examinee | 参加考试的人 | 考试开始以前，＿＿要先找到自己的座位。
 高考 | gāo kǎo | college entrance exam | 中国考大学的考试 | 在中国，＿＿一般在每年六月。
 录取 | lù qǔ | to admit | 学校决定接受（学生） | 他被一所很好的大学＿＿了。
-成绩单 | chéng jì dān | report card | 写着考试成绩的纸 | 妈妈看了他的＿＿，非常高兴。
+成绩单 | chéng jì dān | report card | 写着考试分数的纸 | 妈妈看了他的＿＿，非常高兴。
 班主任 | bān zhǔ rèn | head teacher | 负责管理一个班的老师 | 我们的＿＿很关心每一个学生。
-家长会 | jiā zhǎng huì | parents' meeting | 学校请家长来开的会 | 下星期五学校要开＿＿，爸爸妈妈都会去。
+家长会 | jiā zhǎng huì | parents' meeting | 校方请爸爸妈妈来的聚谈 | 下星期五学校要开＿＿，爸爸妈妈都会去。
 同桌 | tóng zhuō | deskmate | 坐在一张桌子旁边的同学 | 我的＿＿学习很好，经常帮助我。
 寒假 | hán jià | winter vacation | 冬天学校放的假 | 春节在＿＿里，学生们可以回家过年。
 入学 | rù xué | to start school | 开始进学校学习 | 很多国家的孩子六岁＿＿。
@@ -284,12 +284,12 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Forests and Wildlife", "森林和野生动物"],
     data: `
 砍 | kǎn | to chop | 用刀用力劈 | 你不能随便＿＿公园里的树。 | 砍伐
-砍伐 | kǎn fá | to fell (trees) | 把大树砍倒 | 森林被大量＿＿，很多动物失去了家。 | 砍
+砍伐 | kǎn fá | to fell (trees) | 用斧头、锯子放倒大树 | 森林被大量＿＿，很多动物失去了家。 | 砍
 灭绝 | miè jué | to become extinct | 完全没有了 | 很多年以前，恐龙就已经＿＿了。
 绝对 | jué duì | absolutely | 完全，一定 | 你放心，这件事我＿＿不告诉别人。
 野生动物 | yě shēng dòng wù | wildlife | 在自然里生活、不是人养的动物 | 这里不能打猎，因为要保护＿＿。 | 生物多样性
 打猎 | dǎ liè | to hunt | 在野外捉野兽 | 过去这里的人靠＿＿生活。
-猎人 | liè rén | hunter | 打猎的人 | 森林里住着一个老＿＿。
+猎人 | liè rén | hunter | 专门在山林里捕野兽为生的 | 森林里住着一个老＿＿。
 珍稀 | zhēn xī | rare and precious | 少而宝贵 | 大熊猫是一种＿＿动物。
 生物多样性 | shēng wù duō yàng xìng | biodiversity | 地球上生物种类很多的情况 | 保护森林就是保护＿＿。 | 野生动物
 保护区 | bǎo hù qū | nature reserve | 保护动物和植物的地方 | 这个自然＿＿里生活着很多大熊猫。
@@ -313,7 +313,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Water and Land", "水和土地"],
     data: `
-冰川 | bīng chuān | glacier | 高山上很多年也不化的冰 | 因为气候变暖，很多＿＿正在变小。
+冰川 | bīng chuān | glacier | 高山上常年积雪冻成的、会慢慢流动的巨大冻块 | 因为气候变暖，很多＿＿正在变小。
 四川 | sì chuān | Sichuan | 中国西南的一个省 | 大熊猫的家在中国的＿＿。
 小溪 | xiǎo xī | brook | 小河 | 山上流下来一条清清的＿＿。
 泥土 | ní tǔ | earth | 地上的土 | 下过雨以后，＿＿很湿。 | 土壤 泥
@@ -365,7 +365,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 节约 | jié yuē | to save | 少用，不浪费 | 洗手的时候要＿＿用水。
 臭氧 | chòu yǎng | ozone | 一种气体，在天上保护地球 | ＿＿层保护着地球上的生命。
 稀少 | xī shǎo | scarce | 很少 | 沙漠里雨水＿＿，植物也很少。
-可再生 | kě zài shēng | renewable | 用了还能再有的 | 太阳能是一种＿＿能源。
+可再生 | kě zài shēng | renewable | 用了以后还能重新有的 | 太阳能是一种＿＿能源。
 太阳能 | tài yáng néng | solar energy | 从太阳光得到的能量 | 这种车用＿＿，不用油。
 高温 | gāo wēn | high temperature | 很高的温度 | 今年夏天很多地方都出现了＿＿天气。
 `,
@@ -373,9 +373,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Protecting Nature", "保护自然"],
     data: `
-珍贵 | zhēn guì | precious | 很宝贵，很难得到 | 这些老照片对我们家来说非常＿＿。
+珍贵 | zhēn guì | precious | 很稀罕，很难得到 | 这些老照片对我们家来说非常＿＿。
 环保袋 | huán bǎo dài | reusable bag | 可以用很多次的购物袋 | 去商店买东西的时候，最好带上＿＿。 | 塑料袋
-塑料袋 | sù liào dài | plastic bag | 用塑料做的袋子 | 很多商店已经不免费给顾客＿＿了。 | 环保袋
+塑料袋 | sù liào dài | plastic bag | 超市里装东西的薄薄一层的提兜 | 很多商店已经不免费给顾客＿＿了。 | 环保袋
 绿化 | lǜ huà | to make green | 种树种草，让地方变绿 | 这个城市的＿＿做得很好，到处都是树。
 动植物 | dòng zhí wù | animals and plants | 动物和植物 | 这片森林里有上千种＿＿。
 自然界 | zì rán jiè | the natural world | 大自然里的一切 | 在＿＿里，每种生物都有自己的作用。
@@ -389,7 +389,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Energy", "能源"],
     data: `
 风能 | fēng néng | wind energy | 从风得到的能量 | 这个地方风很大，适合用＿＿发电。 | 风车
-核电站 | hé diàn zhàn | nuclear power plant | 用核能发电的地方 | 法国的电大部分来自＿＿。
+核电站 | hé diàn zhàn | nuclear power plant | 利用原子力产生动力的工厂 | 法国的电大部分来自＿＿。
 发电 | fā diàn | to generate electricity | 生产电 | 人们用风、水和太阳来＿＿。
 天然气 | tiān rán qì | natural gas | 地下的一种能烧的气 | 很多家庭用＿＿做饭。
 省电 | shěng diàn | to save electricity | 少用电 | 出门的时候关灯，可以＿＿。
@@ -397,7 +397,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 电力 | diàn lì | electric power | 电 | 夏天天气热，用空调的人多，＿＿紧张。
 风车 | fēng chē | windmill | 风吹着转的机器 | 草原上有很多大＿＿，用来发电。 | 风能
 用电 | yòng diàn | to use electricity | 让电器工作 | 晚上七点到十点是＿＿最多的时候。
-水电 | shuǐ diàn | water and electricity bills | 用水和用电 | 这个月的＿＿费一共三百块。
+水电 | shuǐ diàn | water and electricity bills | 做饭洗衣喝的与点灯用的两种日常供应 | 这个月的＿＿费一共三百块。
 `,
   },
   {
@@ -405,7 +405,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 水灾 | shuǐ zāi | flood disaster | 因为水太多造成的灾害 | 连续下了十天大雨，这里发生了＿＿。 | 泥石流
 山火 | shān huǒ | wildfire | 山上的大火 | 天气又干又热，很容易发生＿＿。
-泥石流 | ní shí liú | mudslide | 大雨以后山上的泥和石头一起流下来 | 下大雨的时候，山区要小心＿＿。 | 水灾
+泥石流 | ní shí liú | mudslide | 暴雨后山坡上的土块和碎岩一起冲下来 | 下大雨的时候，山区要小心＿＿。 | 水灾
 降雨 | jiàng yǔ | rainfall | 下雨 | 这个地区夏天＿＿多，冬天很少下雨。
 防灾 | fáng zāi | disaster prevention | 提前做准备，减少灾害 | 学校经常给学生上＿＿课，教大家地震时怎么保护自己。 | 防火
 受灾 | shòu zāi | to be hit by a disaster | 遇到灾害 | 这次台风让很多村子＿＿。
@@ -422,7 +422,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 卫星 | wèi xīng | satellite | 在太空中绕着星球转的东西 | 月亮是地球的＿＿。
 火箭 | huǒ jiàn | rocket | 能飞到太空的飞行器 | ＿＿把卫星送上了太空。
 航天 | háng tiān | spaceflight | 飞到太空去 | 中国的＿＿事业发展得很快。
-发射 | fā shè | to launch | 送出去，射出去 | 这个卫星是去年＿＿的。
+发射 | fā shè | to launch | 把火箭、卫星等送上天 | 这个卫星是去年＿＿的。
 轨道 | guǐ dào | orbit; track | 星球或卫星走的路线 | 卫星进入了预定的＿＿。
 航天员 | háng tiān yuán | astronaut | 到太空去工作的人 | 三名＿＿在太空中生活了半年。
 遥远 | yáo yuǎn | distant | 很远 | 火星离地球非常＿＿。
@@ -436,13 +436,13 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 机械 | jī xiè | machinery | 各种机器 | 他在工厂里修理＿＿。
 控制 | kòng zhì | to control | 管住，让它按要求动 | 他生气的时候很难＿＿自己。
-遥控器 | yáo kòng qì | remote control | 在远处控制电视等的小东西 | 电视的＿＿找不到了。
+遥控器 | yáo kòng qì | remote control | 在远处操纵电视等的小东西 | 电视的＿＿找不到了。
 自动 | zì dòng | automatic | 不用人管，自己动 | 人走近的时候，这个门会＿＿打开。
 驱动 | qū dòng | to drive (a machine) | 推动机器工作 | 这辆车是用电来＿＿的。
 无人机 | wú rén jī | drone | 没有人在上面开的小飞机 | 他用＿＿从天上拍了很多照片。
-钢铁 | gāng tiě | steel | 钢和铁 | 这座桥是用＿＿建成的。
-插头 | chā tóu | plug | 电线头上插进去的东西 | 这个＿＿太大了，插不进去。 | 插座
-插座 | chā zuò | socket | 墙上让插头插进去的地方 | 墙上有三个＿＿，可以同时给手机充电。 | 插头
+钢铁 | gāng tiě | steel | 两种坚硬的金属，也比喻坚强 | 这座桥是用＿＿建成的。
+插头 | chā tóu | plug | 电线末端用来接通电源的部件 | 这个＿＿太大了，插不进去。 | 插座
+插座 | chā zuò | socket | 墙上接通电源的孔 | 墙上有三个＿＿，可以同时给手机充电。 | 插头
 开关 | kāi guān | switch | 打开或关上电器的东西 | 灯的＿＿在门的右边。
 `,
   },
@@ -470,7 +470,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 电源 | diàn yuán | power supply | 提供电的地方 | 修理电器以前，要先关上＿＿。
 无线 | wú xiàn | wireless | 不用线连接的 | 这家咖啡馆有免费的＿＿网络。
 蓝牙 | lán yá | Bluetooth | 一种近距离连接的技术 | 我用＿＿把手机和电脑连在一起。
-耳机 | ěr jī | earphones | 戴在耳朵上听声音的东西 | 在图书馆听音乐要戴＿＿。
+耳机 | ěr jī | earphones | 戴着听声音的小设备 | 在图书馆听音乐要戴＿＿。
 音箱 | yīn xiāng | speaker | 放出声音的机器 | 这个＿＿的声音很大。
 通信 | tōng xìn | communication | 用电话、网络等传送信息 | 现代＿＿技术让人们联系更方便。
 尖端 | jiān duān | cutting-edge | 最先进的 | 这家公司有很多＿＿技术。
@@ -494,7 +494,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Energy and Matter", "能量和物质"],
     data: `
-电波 | diàn bō | radio wave | 在空中传送信号的波 | 手机是用＿＿来传送声音的。
+电波 | diàn bō | radio wave | 在空中传送信号、让收音机能收到声音的东西 | 手机是用＿＿来传送声音的。
 波浪 | bō làng | wave | 水面上一起一伏的水 | 海上的风很大，＿＿很高。
 辐射 | fú shè | radiation | 向四周放出的能量 | 太阳的＿＿很强，夏天要注意防晒。
 磁铁 | cí tiě | magnet | 能吸铁的东西 | ＿＿可以吸住铁做的东西。
@@ -509,7 +509,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Apps and Devices", "应用和设备"],
     data: `
-智能手机 | zhì néng shǒu jī | smartphone | 能上网、装软件的手机 | 现在连老人也会用＿＿。 | 二维码
+智能手机 | zhì néng shǒu jī | smartphone | 可以上网、安装各种应用的移动电话 | 现在连老人也会用＿＿。 | 二维码
 二维码 | èr wéi mǎ | QR code | 用手机扫的黑白方块图 | 用手机扫一下这个＿＿就可以付钱了。
 扫描 | sǎo miáo | to scan | 用机器把图或字读进电脑 | 请把这份文件＿＿一下，发到我的邮箱。 | 复印
 复印 | fù yìn | to photocopy | 照着原来的印一份 | 请帮我把护照＿＿两份。 | 扫描
@@ -518,7 +518,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 外卖 | wài mài | takeout | 送到家里的饭菜 | 今天太累了，不想做饭，我们叫＿＿吧。
 录像 | lù xiàng | to record video | 用机器把画面录下来 | 爸爸用手机给孩子的生日会＿＿。
 锁 | suǒ | to lock | 关上门，让别人打不开 | 出门的时候，别忘了＿＿门。
-解锁 | jiě suǒ | to unlock | 打开锁；让手机可以用 | 他看了一眼手机，手机就＿＿了。
+解锁 | jiě suǒ | to unlock | 把手机屏幕打开，让它可以用 | 他看了一眼手机，手机就＿＿了。
 `,
   },
   {
@@ -542,13 +542,13 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 高铁 | gāo tiě | high-speed rail | 速度很快的火车 | 坐＿＿从北京到上海只要四个多小时。
 充电宝 | chōng diàn bǎo | power bank | 能给手机充电的小电池 | 手机快没电了，你带＿＿了吗？
 流量 | liú liàng | mobile data | 手机上网用的数据 | 这个月的手机＿＿快用完了，我只能用无线网络。
-机器翻译 | jī qì fān yì | machine translation | 用电脑自动翻译 | 现在的＿＿已经很准确了，但是有时候还会出错。
+机器翻译 | jī qì fān yì | machine translation | 用电脑把一种语言自动转成另一种 | 现在的＿＿已经很准确了，但是有时候还会出错。
 刷卡 | shuā kǎ | to pay by card | 用卡付钱 | 这家店不收现金，只能＿＿。
 导航 | dǎo háng | navigation | 告诉人怎么走 | 开车的时候打开手机＿＿，就不会走错路。
 电子书 | diàn zǐ shū | e-book | 在电脑或手机上读的书 | 我喜欢看纸做的书，不太喜欢看＿＿。
 电动车 | diàn dòng chē | electric vehicle | 用电跑的车 | ＿＿不用油，没有尾气。
 钢笔 | gāng bǐ | fountain pen | 用墨水写字的笔 | 爷爷喜欢用＿＿写字。
-扫地机器人 | sǎo dì jī qì rén | robot vacuum | 自动打扫地面的机器 | 家里有了＿＿，打扫房间容易多了。
+扫地机器人 | sǎo dì jī qì rén | robot vacuum | 自动清洁房间脚下的小装置 | 家里有了＿＿，打扫房间容易多了。
 `,
   },
   // Unit 5: Traditions and Customs.
@@ -574,11 +574,11 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 粽子 | zòng zi | zongzi | 用叶子包着米煮熟的食品 | 妈妈包的＿＿里面有肉，非常好吃。
 龙舟 | lóng zhōu | dragon boat | 做成龙的样子的船 | 每年这个时候，河上都有＿＿比赛。
 清明节 | qīng míng jié | Qingming Festival | 四月初纪念去世的亲人的节日 | ＿＿在每年四月初，人们会去纪念去世的亲人。
-扫墓 | sǎo mù | to tend the graves | 去打扫去世的亲人的墓 | 每年四月，我们全家都去给爷爷＿＿。
+扫墓 | sǎo mù | to tend the graves | 去祭奠去世的亲人 | 每年四月，我们全家都去给爷爷＿＿。
 重阳节 | chóng yáng jié | Double Ninth Festival | 农历九月初九的节日 | 农历九月初九是＿＿，人们会去爬山。
-七夕 | qī xī | Qixi Festival | 农历七月初七的节日 | ＿＿被叫做中国的情人节。
+七夕 | qī xī | Qixi Festival | 牛郎织女鹊桥相会的那个传统节日 | ＿＿被叫做中国的情人节。
 腊月 | là yuè | twelfth lunar month | 农历十二月 | 到了＿＿，大家就开始准备过年了。
-腊八 | là bā | Laba Festival | 农历十二月初八 | 农历十二月初八叫＿＿。
+腊八 | là bā | Laba Festival | 农历十二月里喝杂粮粥的传统节日 | 农历十二月初八叫＿＿。
 中秋 | zhōng qiū | Mid-Autumn | 农历八月十五 | ＿＿的月亮又大又亮。
 `,
   },
@@ -616,7 +616,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Traditional Arts", "传统艺术"],
     data: `
 剪纸 | jiǎn zhǐ | paper cutting | 用剪刀在纸上剪出图案的艺术 | 奶奶用红纸做了很多＿＿，有小鸟，有小鱼。
-剪刀 | jiǎn dāo | scissors | 剪东西的工具 | 小孩子用＿＿的时候要小心。
+剪刀 | jiǎn dāo | scissors | 两片利刃交叉、用来裁布裁纸的工具 | 小孩子用＿＿的时候要小心。
 书法 | shū fǎ | calligraphy | 写毛笔字的艺术 | 爷爷每天都练习＿＿，他的毛笔字写得很好。
 武术 | wǔ shù | martial arts | 中国传统的打拳、用刀等的功夫 | 他从小就学习＿＿，身体特别好。
 舞狮 | wǔ shī | lion dance | 人在狮子的道具里跳舞 | 过年的时候，街上有＿＿表演。 | 杂技
@@ -630,7 +630,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Flags and Circles", "旗子和圆"],
     data: `
-国旗 | guó qí | national flag | 代表国家的旗 | 每个国家都有自己的＿＿。 | 旗子
+国旗 | guó qí | national flag | 每个主权政府都有的、升在高杆上的标志布 | 每个国家都有自己的＿＿。 | 旗子
 旗子 | qí zi | flag | 挂在杆子上的布 | 运动员们手里拿着小＿＿走进了体育场。 | 国旗
 圆 | yuán | round | 像球一样 | 中秋节的月亮又大又＿＿。 | 圆形
 圆形 | yuán xíng | circle (shape) | 圆的形状 | 这张桌子是＿＿的，可以坐十个人。 | 圆
@@ -680,7 +680,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 寿命 | shòu mìng | lifespan | 活的时间 | 现在人们的＿＿比过去长多了。
 笼子 | lóng zi | cage | 关鸟或动物的东西 | 他打开＿＿，把小鸟放走了。
 敬老 | jìng lǎo | to respect the elderly | 尊重和照顾老人 | 重阳节也是一个＿＿的节日。 | 尊老爱幼
-尊老爱幼 | zūn lǎo ài yòu | to respect the old and care for the young | 尊敬老人，爱护孩子 | ＿＿是中国的传统美德。 | 敬老
+尊老爱幼 | zūn lǎo ài yòu | to respect the old and care for the young | 敬重长辈，关心孩子 | ＿＿是中国的传统美德。 | 敬老
 同舟共济 | tóng zhōu gòng jì | to pull together in hard times | 在困难的时候一起努力 | 遇到困难的时候，大家要＿＿。
 鞭子 | biān zi | whip | 赶马用的长条 | 马车上的人手里拿着一根＿＿。
 大吉大利 | dà jí dà lì | great good fortune | 非常吉利 | 春节的时候，人们常说“＿＿”，希望新的一年事事顺利。
@@ -695,7 +695,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 官员 | guān yuán | official | 在政府里工作、管事的人 | 政府＿＿应该认真听市民的意见。
 法官 | fǎ guān | judge | 在法院里审案子的人 | ＿＿听完了双方的意见，做出了判决。
 外交官 | wài jiāo guān | diplomat | 代表国家和别的国家打交道的人 | 他的父亲是一名＿＿，在很多国家工作过。
-政策 | zhèng cè | policy | 政府做事的计划和办法 | 政府出了新的＿＿，帮助年轻人找工作。 | 对策
+政策 | zhèng cè | policy | 官方做事的计划和办法 | 政府出了新的＿＿，帮助年轻人找工作。 | 对策
 对策 | duì cè | countermeasure | 对付问题的办法 | 遇到问题的时候，我们要想出好的＿＿。 | 政策
 委员 | wěi yuán | committee member | 负责某件事的一群人中的一个 | 他被选为学生会的＿＿。 | 委员会
 委员会 | wěi yuán huì | committee | 一群负责某件事的人 | 这个问题由一个专门的＿＿来解决。 | 委员
@@ -714,7 +714,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 届 | jiè | (measure word for sessions or graduating classes) | 用来计算会议、毕业年级等的单位 | 他是我们学校第一＿＿毕业生。
 宣誓 | xuān shì | to take an oath | 正式地说出一定要做到的话 | 新市长上任的时候要＿＿。
 召开 | zhào kāi | to convene | 开（会） | 学校下星期一要＿＿全体老师大会。
-选举权 | xuǎn jǔ quán | right to vote | 参加选举的权利 | 在很多国家，公民年满十八岁就有＿＿。
+选举权 | xuǎn jǔ quán | right to vote | 投票推出代表的资格 | 在很多国家，公民年满十八岁就有＿＿。
 多数 | duō shù | majority | 大部分 | 会上，大＿＿人同意这个计划。
 `,
   },
@@ -723,7 +723,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 填写 | tián xiě | to fill in | 在表格空的地方写上 | 请用黑色的笔＿＿你的姓名和地址。
 填表 | tián biǎo | to fill in a form | 在表格上写好需要的信息 | 办护照的时候要先＿＿。
-盖章 | gài zhāng | to stamp | 在文件上印上章 | 这份文件要＿＿以后才有效。
+盖章 | gài zhāng | to stamp | 在文件上按上印记 | 这份文件要＿＿以后才有效。
 手续 | shǒu xù | procedures | 办事的步骤 | 办签证的＿＿很简单。
 窗口 | chuāng kǒu | service window | 办事的地方 | 请到三号＿＿交钱。
 档案 | dàng àn | file, records | 保存起来的材料 | 学生的＿＿保存在学校的办公室里。
@@ -757,7 +757,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 依靠 | yī kào | to rely on | 靠 | 他不想＿＿父母，想自己赚钱。
 惩罚 | chéng fá | to punish | 处罚 | 违反规定的人会受到＿＿。
 侵犯 | qīn fàn | to violate (rights) | 伤害别人的权利 | 不经别人同意用别人的照片，可能会＿＿别人的权利。 | 侵权
-侵权 | qīn quán | infringement | 侵犯别人的权利 | 随便使用别人的作品是＿＿行为。 | 侵犯
+侵权 | qīn quán | infringement | 损害别人的合法利益 | 随便使用别人的作品是＿＿行为。 | 侵犯
 拒绝 | jù jué | to refuse | 不接受 | 他＿＿了我的邀请。
 执照 | zhí zhào | license | 政府发的允许做某事的证明 | 开饭店需要营业＿＿。
 依然 | yī rán | still | 还是 | 十年过去了，他＿＿住在那个小城。
@@ -775,7 +775,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 公交站 | gōng jiāo zhàn | bus stop | 等公交车的地方 | 我在＿＿等了十分钟，车才来。 | 地铁站
 准点 | zhǔn diǎn | on time | 按规定的时间 | 这里的地铁很＿＿，很少晚到。
 公交卡 | gōng jiāo kǎ | transit card | 坐公交和地铁用的卡 | 上车的时候，刷一下＿＿就行了。
-让座 | ràng zuò | to give up one's seat | 把座位让给别人 | 他在地铁上给一位老人＿＿。
+让座 | ràng zuò | to give up one's seat | 把自己的位子给别人坐 | 他在地铁上给一位老人＿＿。
 `,
   },
   {
@@ -783,7 +783,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 郊区 | jiāo qū | suburbs | 城市外边的地方 | 他们家住在＿＿，空气比市中心好。 | 郊外 县城
 郊外 | jiāo wài | outskirts | 城市外面有山有水的地方 | 星期天我们去＿＿爬山。 | 郊区
-县城 | xiàn chéng | county town | 县政府所在的小城 | 他在一个小＿＿长大。 | 县
+县城 | xiàn chéng | county town | 比市小一级的地方的中心市镇 | 他在一个小＿＿长大。 | 县
 县 | xiàn | county | 省下面管理的地方 | 这个＿＿有三十万人口。 | 县城
 小巷 | xiǎo xiàng | alley | 窄的小街 | 老城区有很多弯弯的＿＿。 | 街道
 街道 | jiē dào | street | 城市里的路 | 这条＿＿非常干净。 | 小巷
@@ -797,7 +797,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Honor and Service", "荣誉和服务"],
     data: `
 光荣 | guāng róng | glorious | 让人尊敬的 | 他觉得当一名消防员很＿＿。 | 荣幸
-荣幸 | róng xìng | honored | 感到光荣和幸运 | 能参加这次活动，我感到非常＿＿。 | 光荣
+荣幸 | róng xìng | honored | 觉得光彩、有福气 | 能参加这次活动，我感到非常＿＿。 | 光荣
 繁体字 | fán tǐ zì | traditional characters | 没有经过简化的汉字写法 | 很多老书是用＿＿印的。
 号召 | hào zhào | to call on | 请大家一起做 | 学校＿＿学生们节约用水。
 志愿者 | zhì yuàn zhě | volunteer | 自愿帮助别人、不要钱的人 | 运动会上有很多＿＿帮忙。
@@ -819,7 +819,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 填空 | tián kòng | to fill in the blank | 在空的地方写上答案 | 这次考试有二十道＿＿题。
 市政府 | shì zhèng fǔ | city government | 管理城市的政府 | ＿＿决定在市中心建一个新公园。
 公共场所 | gōng gòng chǎng suǒ | public place | 大家都可以去的地方 | 在＿＿不能吸烟。
-盖子 | gài zi | lid | 盖在上面的东西 | 喝完水以后，记得把瓶子的＿＿盖好。
+盖子 | gài zi | lid | 罩在容器上面的东西 | 喝完水以后，记得把瓶子的＿＿盖好。
 公共服务 | gōng gòng fú wù | public services | 政府给大家提供的服务 | 图书馆、公园和医院都是＿＿的一部分。
 `,
   },

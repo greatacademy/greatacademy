@@ -163,7 +163,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 结核病 | jié hé bìng | tuberculosis | 一种主要伤害肺的慢性传染病 | 得了＿＿的人常常长时间咳嗽，需要按时吃好几个月的药。
 肝炎 | gān yán | hepatitis | 肝发炎的病 | 甲型＿＿主要是通过不干净的食物和水传播的。
 流感 | liú gǎn | flu | 流行性感冒 | 每年秋天，很多老人都会去打＿＿疫苗。
-手足口病 | shǒu zú kǒu bìng | hand, foot and mouth disease | 一种多见于小孩、手脚和嘴里长小疹子的传染病 | 幼儿园里有几个孩子得了＿＿，手上和嘴里都长了小疹子。
+手足口病 | shǒu zú kǒu bìng | hand, foot and mouth disease | 一种多见于小孩、四肢末端和嘴里长小疹子的传染性疾患 | 幼儿园里有几个孩子得了＿＿，手上和嘴里都长了小疹子。
 登革热 | dēng gé rè | dengue fever | 一种由蚊子传播、在热带常见的传染病 | ＿＿和疟疾一样，也是由蚊子传播的。
 `,
   },
@@ -171,7 +171,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Vaccines", "疫苗"],
     data: `
 接种 | jiē zhòng | to inoculate | 把疫苗注射或口服到人体里 | 孩子出生以后，要按时＿＿各种疫苗。
-预防针 | yù fáng zhēn | preventive injection | 为了预防疾病打的针 | 小明怕疼，每次打＿＿都要哭。 | 加强针
+预防针 | yù fáng zhēn | preventive injection | 为了不生病提前打的疫苗 | 小明怕疼，每次打＿＿都要哭。 | 加强针
 加强针 | jiā qiáng zhēn | booster shot | 为了让免疫效果更持久而再打的一针 | 打完前两针过了半年，医生建议他再打一针＿＿。 | 预防针
 抗体 | kàng tǐ | antibody | 身体里能对付病原体的蛋白质 | 接种疫苗以后，身体里会产生＿＿，以后就不容易得这种病了。
 免疫系统 | miǎn yì xì tǒng | immune system | 身体里抵抗疾病的系统 | 艾滋病病毒会破坏人的＿＿，使人很容易生病。
@@ -207,7 +207,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 通风 | tōng fēng | to ventilate | 让空气流通 | 屋里人多，要经常开窗＿＿。
 勤洗手 | qín xǐ shǒu | to wash hands often | 经常洗手 | 饭前便后要＿＿，这是预防肠道传染病的好办法。
 社交距离 | shè jiāo jù lí | social distance | 人和人之间为了防止传染而保持的距离 | 排队的时候，大家都保持一米以上的＿＿。
-喷雾 | pēn wù | spray | 喷成雾一样的液体 | 天气太干，她往脸上喷了一点儿保湿＿＿。
+喷雾 | pēn wù | spray | 用瓶子压出细细的水珠 | 天气太干，她往脸上喷了一点儿保湿＿＿。
 防护 | fáng hù | protection | 防备和保护 | 在矿井下工作，要做好安全＿＿。
 居家 | jū jiā | at home | 在家里 | 退休以后，他大部分时间＿＿，很少出门。
 `,
@@ -216,7 +216,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Symptoms", "症状"],
     data: `
 喷嚏 | pēn tì | sneeze | 鼻子受刺激后猛地出气发出的声音 | 他对花粉过敏，一到春天就不停地打＿＿。
-鼻涕 | bí tì | nasal mucus | 鼻子里流出的液体 | 小弟弟感冒了，一直流＿＿。
+鼻涕 | bí tì | nasal mucus | 感冒时从呼吸器官流出的黏液 | 小弟弟感冒了，一直流＿＿。
 唾液 | tuò yè | saliva | 嘴里的口水 | 吃饭时慢慢嚼，可以让食物和＿＿充分接触，帮助消化。
 发热 | fā rè | to run a fever | 体温升高 | 他＿＿到三十九度，妈妈赶紧带他去医院。
 乏力 | fá lì | weak, lacking strength | 没有力气 | 他最近总是感到疲倦＿＿，做什么都没有精神。 | 酸痛
@@ -224,7 +224,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 僵硬 | jiāng yìng | stiff | 不能灵活活动 | 在电脑前坐了一上午，他觉得肩膀和后背都很＿＿。
 脸颊 | liǎn jiá | cheek | 脸的两边 | 小女孩冻得＿＿通红。
 口疮 | kǒu chuāng | mouth ulcer | 嘴里长的小疮 | 他最近总熬夜，嘴里长了好几个＿＿，吃饭都疼。
-冻疮 | dòng chuāng | chilblain | 因为冷而在手脚上长的疮 | 以前冬天屋里没有暖气，很多孩子的手上都长了＿＿。
+冻疮 | dòng chuāng | chilblain | 因为寒冷在手脚上长的红肿伤处 | 以前冬天屋里没有暖气，很多孩子的手上都长了＿＿。
 `,
   },
   {
@@ -264,10 +264,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 公厕 | gōng cè | public toilet | 公共场所供大家使用的厕所 | 这个公园新建了几座＿＿，游客方便多了。 | 厕所
 旱厕 | hàn cè | pit latrine | 不用水冲的简易厕所 | 村里把老式的＿＿改成了水冲厕所，环境干净多了。
 肥皂 | féi zào | soap | 洗衣服、洗手用的去污用品 | 奶奶习惯用＿＿洗衣服，说比洗衣粉好用。 | 香皂
-香皂 | xiāng zào | toilet soap | 有香味的、洗手洗脸用的肥皂 | 她用＿＿洗了脸，身上有一股淡淡的花香。 | 肥皂
+香皂 | xiāng zào | toilet soap | 带芬芳、洗手洗脸用的块状清洁品 | 她用＿＿洗了脸，身上有一股淡淡的花香。 | 肥皂
 漱口 | shù kǒu | to rinse the mouth | 用水冲洗口腔 | 吃完饭以后，最好用清水＿＿。
 排泄物 | pái xiè wù | excreta | 人或动物排出体外的大小便等 | 病人的＿＿要经过消毒处理，防止病菌传播。
-下水道 | xià shuǐ dào | sewer | 排放污水的地下管道 | 不要把油倒进＿＿，时间长了会堵住。
+下水道 | xià shuǐ dào | sewer | 排放脏东西的地底管子 | 不要把油倒进＿＿，时间长了会堵住。
 污水处理 | wū shuǐ chǔ lǐ | sewage treatment | 把脏水变干净的过程 | 工厂排出的废水必须经过＿＿，才能排进河里。
 化粪池 | huà fèn chí | septic tank | 处理厕所粪便的池子 | 农村修了＿＿以后，厕所里的脏东西不再直接流进河里。
 `,
@@ -275,7 +275,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Pests and Mould", "害虫和霉菌"],
     data: `
-霉斑 | méi bān | mould spots | 东西受潮后长出的小斑点 | 墙角长了一片黑色的＿＿，要用消毒水擦掉。
+霉斑 | méi bān | mould spots | 东西受潮后长出的小黑点 | 墙角长了一片黑色的＿＿，要用消毒水擦掉。
 霉味 | méi wèi | musty smell | 东西受潮后发出的难闻的气味 | 很久没开窗的屋子里有一股＿＿。
 霉变 | méi biàn | mould damage | 粮食等因为受潮而变质 | ＿＿的花生会产生有毒的物质，千万不能吃。
 滋生 | zī shēng | to breed (of germs, pests) | 大量地生长、繁殖 | 夏天垃圾要及时清理，不然容易＿＿蚊虫。
@@ -322,9 +322,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 膳食 | shàn shí | meals, diet | 每天吃的饭菜 | 学校食堂请营养师来安排学生的＿＿。
 补钙 | bǔ gài | to take calcium | 让身体得到更多的钙 | 老人骨头容易断，医生建议他多喝牛奶＿＿。
-钙片 | gài piàn | calcium tablet | 含钙的药片 | 奶奶每天晚饭后吃一片＿＿。
-碘盐 | diǎn yán | iodized salt | 加了碘的食盐 | 在内陆山区，吃＿＿可以预防甲状腺肿大。
-缺碘 | quē diǎn | iodine deficiency | 身体里的碘不够 | 长期＿＿会使甲状腺变大。
+钙片 | gài piàn | calcium tablet | 补充骨骼所需元素的药丸 | 奶奶每天晚饭后吃一片＿＿。
+碘盐 | diǎn yán | iodized salt | 加了一种防大脖子病元素的调味品 | 在内陆山区，吃＿＿可以预防甲状腺肿大。
+缺碘 | quē diǎn | iodine deficiency | 身体里少了一种防大脖子病的元素 | 长期＿＿会使甲状腺变大。
 咀嚼 | jǔ jué | to chew | 用牙齿把食物磨烂 | 老人的牙不好，＿＿比较硬的东西很吃力。
 细嚼慢咽 | xì jiáo màn yàn | to chew well and swallow slowly | 吃饭时慢慢地吃 | 吃饭要＿＿，吃得太快对胃不好。
 营养均衡 | yíng yǎng jūn héng | balanced nutrition | 各种营养都有，不多也不少 | 每顿饭都要有菜有肉，才能做到＿＿。
@@ -339,7 +339,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 成瘾 | chéng yǐn | addiction | 形成离不开的依赖 | 吸烟容易＿＿，所以最好一开始就不要吸。 | 上瘾
 网瘾 | wǎng yǐn | internet addiction | 过分迷恋上网 | 他有严重的＿＿，每天上网十几个小时。
 烟瘾 | yān yǐn | craving for cigarettes | 对吸烟的强烈需要 | 爷爷以前＿＿很大，后来为了健康终于戒了烟。
-吸烟区 | xī yān qū | smoking area | 允许吸烟的地方 | 机场里设有专门的＿＿，其他地方都不能吸烟。
+吸烟区 | xī yān qū | smoking area | 准许抽雪茄、纸卷的划定场所 | 机场里设有专门的＿＿，其他地方都不能吸烟。
 控烟 | kòng yān | tobacco control | 控制吸烟 | 很多城市出台了＿＿条例，在公共场所禁止吸烟。
 戒除 | jiè chú | to give up (a habit) | 改掉不好的习惯 | 他下决心＿＿熬夜的坏习惯。
 自控 | zì kòng | self-control | 控制自己 | 小孩子的＿＿能力比较弱，家长要帮助他们合理安排上网时间。
@@ -354,8 +354,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 疾控中心 | jí kòng zhōng xīn | centre for disease control | 负责预防和控制疾病的机构 | 发现传染病病例后，医院要马上向＿＿报告。 | 卫生部门
 卫生院 | wèi shēng yuàn | township health centre | 乡镇里的小医院 | 村民生了小病，一般去镇上的＿＿看。
 防疫站 | fáng yì zhàn | epidemic prevention station | 以前负责预防传染病的机构 | 以前，孩子打预防针要去＿＿，现在大多在社区医院打。
-家庭医生 | jiā tíng yī shēng | family doctor | 和家庭签约、长期照顾一家人健康的医生 | 社区给每户老人都安排了＿＿，有问题可以随时打电话。
-卫生部门 | wèi shēng bù mén | health authority | 政府里管理卫生工作的部门 | ＿＿每年都会检查饭店的厨房是否干净。 | 疾控中心
+家庭医生 | jiā tíng yī shēng | family doctor | 和住户签约、长期照顾全户人健康的大夫 | 社区给每户老人都安排了＿＿，有问题可以随时打电话。
+卫生部门 | wèi shēng bù mén | health authority | 政府里管理医疗与防疫的机构 | ＿＿每年都会检查饭店的厨房是否干净。 | 疾控中心
 基层医疗 | jī céng yī liáo | primary health care | 最接近居民的医疗服务 | 发展＿＿，让村民在家门口就能看病。
 医疗卫生 | yī liáo wèi shēng | health care | 治病和预防疾病的事业 | 国家每年都在＿＿方面投入大量资金。 | 公共卫生
 卫生监督 | wèi shēng jiān dū | health inspection | 检查饭店、学校等是否符合卫生要求 | ＿＿人员来到这家饭店，检查了厨房和餐具。
@@ -386,7 +386,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 原油 | yuán yóu | crude oil | 从地下开采出来、还没有加工的石油 | 从油井里开采出来的＿＿，要送到工厂去加工。
 柴油 | chái yóu | diesel | 一种从石油中提炼出来、多用于大卡车的燃料 | 大卡车和拖拉机大多烧＿＿，不烧汽油。
 煤油 | méi yóu | kerosene | 一种从石油中提炼出来、以前常用来点灯的燃料 | 以前农村没有电，晚上点的是＿＿灯。
-页岩气 | yè yán qì | shale gas | 储存在页岩里的天然气 | 美国大量开采＿＿以后，天然气的产量大大增加了。
+页岩气 | yè yán qì | shale gas | 藏在层状石头缝里的天然燃料 | 美国大量开采＿＿以后，天然气的产量大大增加了。
 液化气 | yè huà qì | liquefied petroleum gas | 压成液体装在罐里的燃气 | 没有通天然气的地方，人们做饭常用罐装的＿＿。
 火力发电 | huǒ lì fā diàn | thermal power generation | 用烧煤等产生的热来发电 | 中国的电大部分来自＿＿，主要靠烧煤。
 油田 | yóu tián | oilfield | 地下有大量石油、可以开采的地区 | 大庆＿＿是中国有名的石油产地。
@@ -399,13 +399,13 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 勘探 | kān tàn | to prospect | 查明地下矿产的情况 | 地质队在这片山区＿＿了三年，终于找到了一个大铜矿。 | 勘测
 勘测 | kān cè | to survey | 实地查看和测量 | 修铁路以前，工程师要先＿＿沿线的地形。 | 勘探
 开采 | kāi cǎi | to extract (minerals) | 把地下的矿产挖出来 | 这座煤矿已经＿＿了一百多年，煤快挖完了。 | 挖掘
-挖掘 | wā jué | to excavate | 挖 | 工人们用机器＿＿地基，准备盖大楼。 | 开采
+挖掘 | wā jué | to excavate | 刨开、掏出 | 工人们用机器＿＿地基，准备盖大楼。 | 开采
 矿产 | kuàng chǎn | mineral resources | 地下的各种矿物 | 这个国家地下的＿＿非常丰富，有煤、铁、铜等。
 露天矿 | lù tiān kuàng | open-pit mine | 在地面上直接开采的矿 | 这座＿＿的煤就在地面下不深的地方，不用打井就能开采。
 矿井 | kuàng jǐng | mine shaft | 为开采矿产挖的井 | 工人们每天坐着升降机下到几百米深的＿＿里工作。
 矿工 | kuàng gōng | miner | 在矿里工作的工人 | 爷爷年轻时是一名＿＿，在井下挖了二十年煤。
 储量 | chǔ liàng | reserves | 地下矿产的数量 | 这个油田的石油＿＿很大，可以开采几十年。
-选矿 | xuǎn kuàng | ore dressing | 把矿石中有用的部分选出来 | 开采出来的矿石要先经过＿＿，去掉没用的石头。
+选矿 | xuǎn kuàng | ore dressing | 把开采来的原石中有用的部分挑出来 | 开采出来的矿石要先经过＿＿，去掉没用的石头。
 `,
   },
   {
@@ -434,7 +434,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 锡器 | xī qì | tinware | 用锡做的器物 | 这个茶叶罐是＿＿，能让茶叶保存得很好。
 水银 | shuǐ yín | mercury (common name) | 汞的通俗叫法 | 温度计里的＿＿遇热会膨胀。
 锡纸 | xī zhǐ | tinfoil | 很薄的金属纸 | 烤红薯的时候，可以用＿＿把红薯包起来。
-锰钢 | měng gāng | manganese steel | 加了锰的硬钢 | ＿＿又硬又耐磨，常用来做铁轨。
+锰钢 | měng gāng | manganese steel | 加了一种金属元素的高强度合金 | ＿＿又硬又耐磨，常用来做铁轨。
 钢材 | gāng cái | steel products | 用钢做成的各种材料 | 盖这座大楼用了几万吨＿＿。
 `,
   },
@@ -447,7 +447,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 薪火相传 | xīn huǒ xiāng chuán | to pass the torch | 比喻学问、技艺等一代一代传下去 | 这门手艺在他们家＿＿，已经传了五代。
 焰火 | yàn huǒ | fireworks | 节日里放的、在空中开出彩色火花的东西 | 新年晚上，广场上放起了美丽的＿＿。
 火焰 | huǒ yàn | flame | 燃烧时发光发热的部分 | 炉子里的＿＿是蓝色的，说明燃烧得很充分。 | 火苗
-杯水车薪 | bēi shuǐ chē xīn | a drop in the bucket | 一杯水救不了一车着火的柴，比喻力量太小，解决不了问题 | 他们家的医药费要几十万，这一点儿捐款只是＿＿。
+杯水车薪 | bēi shuǐ chē xīn | a drop in the bucket | 一点儿水救不了满满一大堆着火的柴，比喻力量太小，解决不了问题 | 他们家的医药费要几十万，这一点儿捐款只是＿＿。
 秸秆 | jiē gǎn | crop stalks | 农作物收获以后留下的茎和叶 | 以前农民收完庄稼就在地里烧＿＿，现在这样做已经被禁止了。
 生物质 | shēng wù zhì | biomass | 可以用作能源的植物、动物粪便等 | 秸秆、树枝都属于＿＿能源。
 烧柴 | shāo chái | to burn firewood | 用柴做燃料 | 现在村里家家都用上了天然气，很少有人再＿＿做饭了。
@@ -457,14 +457,14 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Stoves and Chimneys", "炉灶和烟囱"],
     data: `
 炉灶 | lú zào | kitchen range | 做饭用的炉子和灶 | 新房子的厨房里装上了新的＿＿。 | 灶台
-灶台 | zào tái | stove top | 灶上放锅的平台 | 做完饭，妈妈把＿＿擦得干干净净。 | 炉灶
+灶台 | zào tái | stove top | 厨房里放锅烧火的砖砌平面 | 做完饭，妈妈把＿＿擦得干干净净。 | 炉灶
 煤炉 | méi lú | coal stove | 烧煤的炉子 | 以前冬天在屋里生＿＿取暖，要注意开窗通风，防止煤气中毒。 | 火炉
 火炉 | huǒ lú | stove (for heating) | 生火取暖的炉子 | 冬天，一家人围坐在＿＿旁边聊天。 | 煤炉
 烟囱 | yān cōng | chimney | 让炉灶等的烟排到外面的高管子 | 工厂的＿＿冒着黑烟。
 炊烟 | chuī yān | smoke from kitchen chimneys | 做饭时冒出的烟 | 天快黑了，村子里家家户户升起了＿＿。
 炊具 | chuī jù | cooking utensils | 做饭用的锅、碗等工具 | 去野外露营，要带上帐篷和简单的＿＿。
 烘干 | hōng gān | to dry (by heat) | 用热使东西变干 | 下雨天衣服晒不干，只好用机器＿＿。
-烘烤 | hōng kǎo | to bake | 用火或热气烤 | 面包要放进烤箱里＿＿二十分钟。
+烘烤 | hōng kǎo | to bake | 用火或热气使变干变熟 | 面包要放进烤箱里＿＿二十分钟。
 燃气灶 | rán qì zào | gas stove | 烧天然气或煤气的灶 | 用完＿＿，一定要关好开关。
 `,
   },
@@ -474,26 +474,26 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 发电站 | fā diàn zhàn | power station | 生产电力的工厂 | 这座＿＿发出的电，够一百万户家庭使用。
 电网 | diàn wǎng | power grid | 把发电站和用户连起来的输电线路 | 风力发电站发出的电要接入＿＿，才能送到千家万户。
 输电 | shū diàn | to transmit electricity | 把电从一个地方送到另一个地方 | 西部的电要通过长长的＿＿线路送到东部城市。
-停电 | tíng diàn | power cut | 电停止供应 | 昨天晚上突然＿＿了，我们只好用手机照明。
+停电 | tíng diàn | power cut | 断了供能，灯不亮了 | 昨天晚上突然＿＿了，我们只好用手机照明。
 用电量 | yòng diàn liàng | electricity consumption | 用电的多少 | 夏天开空调的人多，城市的＿＿大大增加。
 千瓦 | qiān wǎ | kilowatt | 功率单位，等于一千个瓦特 | 这台空调的功率是两＿＿。
 瓦特 | wǎ tè | watt; James Watt | 功率单位；改良蒸汽机的英国人 | 改良蒸汽机的英国人叫＿＿，功率的单位就是用他的名字命名的。
 变电站 | biàn diàn zhàn | substation | 改变电压的地方 | 高压电要先经过＿＿把电压降低，才能送进居民家里。
-高压线 | gāo yā xiàn | high-voltage line | 输送高压电的电线 | 不要在＿＿下面放风筝，非常危险。
+高压线 | gāo yā xiàn | high-voltage line | 架在铁塔上、输送强大电流的导缆 | 不要在＿＿下面放风筝，非常危险。
 电闸 | diàn zhá | power switch | 控制电路通断的开关 | 修电灯以前，要先把＿＿拉下来。
 `,
   },
   {
     theme: ["Water Power", "水力"],
     data: `
-水力发电 | shuǐ lì fā diàn | hydroelectric power | 利用水流的力量发电 | 三峡大坝是世界上最大的＿＿工程。
+水力发电 | shuǐ lì fā diàn | hydroelectric power | 利用河流落差驱动涡轮获取能源 | 三峡大坝是世界上最大的＿＿工程。
 水能 | shuǐ néng | water energy | 水流所具有的能量 | 这条河落差大、水量多，＿＿资源非常丰富。
 落差 | luò chā | drop in height | 两个地方高度的差 | 这个瀑布上下的＿＿有一百多米。
 闸门 | zhá mén | sluice gate | 控制水流的门 | 大雨过后，水库打开＿＿放水。 | 水闸
 水闸 | shuǐ zhá | sluice | 建在河上控制水流的建筑 | 河上修了一座＿＿，可以控制下游的水量。 | 闸门
 船闸 | chuán zhá | ship lock | 帮助船通过大坝的设施 | 轮船要通过＿＿，才能从大坝的下游开到上游。
 涡轮机 | wō lún jī | turbine | 靠水流、气流推动叶轮转动的机器 | 水流冲击＿＿，使它转动起来，带动发电机发电。 | 水轮机
-水轮机 | shuǐ lún jī | water turbine | 靠水流推动的涡轮机 | 水电站里的＿＿被水流冲得飞快地转动。 | 涡轮机
+水轮机 | shuǐ lún jī | water turbine | 靠河流冲击转动的叶片装置 | 水电站里的＿＿被水流冲得飞快地转动。 | 涡轮机
 都江堰 | dū jiāng yàn | Dujiangyan irrigation system | 两千多年前在四川修建的水利工程 | ＿＿是两千多年前修建的水利工程，到今天还在灌溉成都平原。
 抽水 | chōu shuǐ | to pump water | 用机器把水吸上来 | 天旱的时候，农民用水泵从河里＿＿浇地。
 `,
@@ -506,11 +506,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 涨潮 | zhǎng cháo | rising tide | 海水上涨 | ＿＿的时候，海水会盖住这片沙滩，要早点儿离开。 | 退潮
 退潮 | tuì cháo | ebb tide | 海水下降 | ＿＿以后，海边露出了一大片沙滩。
 风力发电 | fēng lì fā diàn | wind power | 用风的力量发电 | 这片草原上风很大，适合发展＿＿。 | 风电场 海上风电
-风电场 | fēng diàn chǎng | wind farm | 很多风力发电机组成的发电场 | 海边的＿＿里，几十台大风车在不停地转动。 | 风力发电 海上风电
+风电场 | fēng diàn chǎng | wind farm | 许多大叶片机组集中竖立的区域 | 海边的＿＿里，几十台大风车在不停地转动。 | 风力发电 海上风电
 螺旋桨 | luó xuán jiǎng | propeller | 靠转动推动船或飞机前进的装置 | 小飞机的＿＿转得飞快，飞机开始在跑道上滑行。
 叶片 | yè piàn | blade | 风车、涡轮机等上面像叶子一样的部分 | 一台大型风力发电机的＿＿长达几十米。
 船桨 | chuán jiǎng | oar | 划船用的工具 | 他用力划着＿＿，小船很快到了对岸。
-海上风电 | hǎi shàng fēng diàn | offshore wind power | 在海上建的风力发电 | ＿＿不占用陆地，海上的风也比陆地上更大、更稳定。 | 风力发电 风电场
+海上风电 | hǎi shàng fēng diàn | offshore wind power | 在近岸大洋里竖起叶片、把气流变成能源的工程 | ＿＿不占用陆地，海上的风也比陆地上更大、更稳定。 | 风力发电 风电场
 `,
   },
   {
@@ -519,12 +519,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 光伏 | guāng fú | photovoltaic | 把太阳光直接变成电的技术 | 很多农民在屋顶上装了＿＿板，发的电还能卖给电网。
 可再生能源 | kě zài shēng néng yuán | renewable energy | 用了以后还能自然恢复的能源 | 风能、太阳能和水能都是＿＿，用不完。 | 清洁能源
 清洁能源 | qīng jié néng yuán | clean energy | 使用时不产生污染的能源 | 用＿＿代替煤，可以减少空气污染。 | 可再生能源
-新能源汽车 | xīn néng yuán qì chē | new energy vehicle | 用电等新型能源的汽车 | 在中国，＿＿的车牌是绿色的，很容易认出来。
+新能源汽车 | xīn néng yuán qì chē | new energy vehicle | 不烧燃油、靠电池或氢驱动的机动交通工具 | 在中国，＿＿的车牌是绿色的，很容易认出来。
 氢能 | qīng néng | hydrogen energy | 用氢作燃料产生的能量 | ＿＿燃烧以后只产生水，非常干净。
 地热 | dì rè | geothermal heat | 地球内部的热 | 冰岛利用丰富的＿＿资源发电和取暖。
 储能 | chǔ néng | energy storage | 把能量储存起来 | 太阳能晚上不能发电，所以需要＿＿设备把白天的电存起来。
 太阳能热水器 | tài yáng néng rè shuǐ qì | solar water heater | 利用太阳光加热水的装置 | 屋顶上装了＿＿，晴天的时候洗澡不用花电费。
-动力电池 | dòng lì diàn chí | traction battery | 给电动车提供动力的电池 | 一辆电动汽车最贵的部分往往是它的＿＿。
+动力电池 | dòng lì diàn chí | traction battery | 给新式车辆提供能量的储能装置 | 一辆电动汽车最贵的部分往往是它的＿＿。
 充电站 | chōng diàn zhàn | charging station | 给电动车充电的地方 | 高速公路的服务区都建了＿＿，开电动车出远门也方便了。
 `,
   },
@@ -534,9 +534,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 核燃料 | hé rán liào | nuclear fuel | 核电站里用来产生能量的放射性物质 | 铀是核电站最常用的＿＿。
 核反应堆 | hé fǎn yìng duī | nuclear reactor | 核电站里产生核能的装置 | 核电站的心脏是＿＿，那里每时每刻都在进行核裂变。
 浓缩铀 | nóng suō yóu | enriched uranium | 提高了有用成分比例的铀 | 天然的铀要经过加工变成＿＿，才能用作核燃料。
-放射性 | fàng shè xìng | radioactivity | 某些元素放出射线的性质 | 铀具有＿＿，人长时间接触会损害健康。
+放射性 | fàng shè xìng | radioactivity | 某些元素自发释出看不见的辐线的特征 | 铀具有＿＿，人长时间接触会损害健康。
 核废料 | hé fèi liào | nuclear waste | 核电站用过的、有放射性的废物 | ＿＿要密封起来，埋在很深的地下。
-核泄漏 | hé xiè lòu | nuclear leak | 放射性物质从核设施里漏出来 | 大地震以后，日本一座核电站发生了＿＿。
+核泄漏 | hé xiè lòu | nuclear leak | 有辐射的物质从原子能设施里跑出来 | 大地震以后，日本一座核电站发生了＿＿。
 核安全 | hé ān quán | nuclear safety | 核设施不发生事故 | 核电站必须把＿＿放在第一位。
 核聚变 | hé jù biàn | nuclear fusion | 轻的原子核结合成重的原子核 | 太阳发光发热靠的是＿＿。
 铀矿 | yóu kuàng | uranium ore | 含铀的矿 | 从＿＿里开采出来的铀，要经过加工才能用作燃料。
@@ -549,7 +549,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 干涸 | gān hé | dried up | 河、湖等的水干了 | 连续三年没下雨，这条小河已经＿＿了。
 汲取 | jí qǔ | to draw, to absorb | 吸取 | 树根从土里＿＿水分和养分。
 汲水 | jí shuǐ | to draw water | 从井里打水 | 古时候，人们用木桶从井里＿＿。
-地下水 | dì xià shuǐ | groundwater | 地面以下的水 | 过度抽取＿＿，会使地面慢慢下沉。
+地下水 | dì xià shuǐ | groundwater | 埋藏在土层岩层里的饮用液体资源 | 过度抽取＿＿，会使地面慢慢下沉。
 淡水 | dàn shuǐ | fresh water | 不含盐或含盐很少的水 | 地球上的水大部分是海水，＿＿只占很小一部分。
 缺水 | quē shuǐ | water shortage | 水不够用 | 这个地区严重＿＿，居民每天只能用很少的水。
 节水 | jié shuǐ | water saving | 节约用水 | 洗菜的水可以用来浇花，这是一个＿＿的好办法。
@@ -565,10 +565,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 硫黄 | liú huáng | sulphur (substance) | 黄色的硫 | ＿＿是制造火药的原料之一。
 烟尘 | yān chén | smoke and dust | 烟和灰尘 | 工厂装了除尘设备以后，排出的＿＿少多了。
 废渣 | fèi zhā | waste residue | 工厂排出的固体废物 | 工厂的＿＿不能随便堆放，要运到专门的地方处理。 | 炉渣 煤渣
-炉渣 | lú zhā | slag | 炼铁等时炉子里留下的渣 | 炼铁产生的＿＿可以用来做水泥。 | 废渣 煤渣
+炉渣 | lú zhā | slag | 炼铁等时剩下的废料 | 炼铁产生的＿＿可以用来做水泥。 | 废渣 煤渣
 煤渣 | méi zhā | coal cinder | 煤烧过后留下的东西 | 以前冬天下雪以后，人们常常把＿＿铺在路上防滑。 | 废渣 炉渣
 废气 | fèi qì | waste gas | 工厂等排出的有害气体 | 工厂排放的＿＿里含有二氧化硫等有害气体，必须经过处理。
-汞污染 | gǒng wū rǎn | mercury pollution | 汞造成的污染 | 这个湖受到了＿＿，湖里的鱼不能吃。
+汞污染 | gǒng wū rǎn | mercury pollution | 一种常温下是液态的有毒金属带来的危害 | 这个湖受到了＿＿，湖里的鱼不能吃。
 污浊 | wū zhuó | foul, dirty | 不干净 | 屋里人多，空气很＿＿，快开窗吧。
 排污 | pái wū | to discharge pollutants | 排放污水、废气等 | 这家工厂偷偷向河里＿＿，被罚了很多钱。
 `,
@@ -582,7 +582,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 节能灯 | jié néng dēng | energy-saving lamp | 用电少的灯 | 把普通灯泡换成＿＿，可以省下不少电费。
 碳中和 | tàn zhōng hé | carbon neutrality | 排放的二氧化碳和吸收的一样多 | 很多国家都提出要在本世纪中叶实现＿＿。
 隔热 | gé rè | heat insulation | 挡住热量传递 | 这种窗户有很好的＿＿效果，夏天屋里不会太热。
-暖气片 | nuǎn qì piàn | radiator | 屋里散发暖气的金属片 | 冬天把湿衣服放在＿＿上，很快就干了。
+暖气片 | nuǎn qì piàn | radiator | 冬天屋里散热的金属板 | 冬天把湿衣服放在＿＿上，很快就干了。
 热水器 | rè shuǐ qì | water heater | 把水加热的设备 | 洗澡前要先打开＿＿，等水热了再洗。
 待机 | dài jī | standby | 电器开着但不工作的状态 | 电视不看的时候最好拔掉插头，因为＿＿也会耗电。
 电表 | diàn biǎo | electricity meter | 记录用了多少电的仪表 | 工作人员每个月来查一次＿＿，看看我们家用了多少度电。
@@ -596,10 +596,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 不可再生 | bù kě zài shēng | non-renewable | 用掉了就不能再产生 | 煤和石油都是＿＿的资源，用一点儿就少一点儿。
 稀缺 | xī quē | scarce | 很少，不够 | 在沙漠地区，水是最＿＿的资源。
 过度开采 | guò dù kāi cǎi | over-exploitation | 开采得太多 | 由于＿＿，这座矿山的资源很快就用完了。
-能源危机 | néng yuán wēi jī | energy crisis | 能源严重不足造成的危机 | 二十世纪七十年代，石油价格突然大涨，引发了一场＿＿。
+能源危机 | néng yuán wēi jī | energy crisis | 燃料和电力严重短缺造成的困境 | 二十世纪七十年代，石油价格突然大涨，引发了一场＿＿。
 能源结构 | néng yuán jié gòu | energy mix | 各种能源所占的比例 | 中国正在调整＿＿，减少煤的比例，增加清洁能源。
 竭泽而渔 | jié zé ér yú | to drain the pond to catch the fish | 只顾眼前利益，不顾长远 | 为了眼前的利益过度开采资源，是＿＿的做法。
-开源节流 | kāi yuán jié liú | to open new sources and cut use | 增加来源，节省开支 | 面对水资源短缺，城市一方面引水，一方面节水，做到＿＿。
+开源节流 | kāi yuán jié liú | to open new sources and cut use | 增加收入，减少花费 | 面对水资源短缺，城市一方面引水，一方面节水，做到＿＿。
 循环利用 | xún huán lì yòng | to recycle | 重复使用 | 废纸、塑料瓶都可以＿＿。
 `,
   },
@@ -607,14 +607,14 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Oil and Gas", "石油和天然气"],
     data: `
 炼油 | liàn yóu | to refine oil | 把原油加工成汽油等 | 这座＿＿厂每年能加工一千万吨原油。
-输油管 | shū yóu guǎn | oil pipeline | 输送石油的管道 | 一条几千公里长的＿＿，把石油从油田送到了沿海的工厂。
+输油管 | shū yóu guǎn | oil pipeline | 长距离运送燃料液体的长长通道 | 一条几千公里长的＿＿，把石油从油田送到了沿海的工厂。
 油井 | yóu jǐng | oil well | 开采石油的井 | 这口＿＿每天能产几十吨原油。
 钻井 | zuān jǐng | to drill wells | 用机器向地下打深井 | 工人们正在用机器＿＿，寻找地下的石油。
 阀门 | fá mén | valve | 控制液体或气体流动的装置 | 修水管以前，要先关上总＿＿。
 油罐 | yóu guàn | oil tank | 储存油的大罐 | 加油站地下埋着几个大＿＿，里面储存着汽油。
 瓦斯 | wǎ sī | firedamp | 煤矿里的可燃气体 | 煤矿里的＿＿如果爆炸，后果非常严重。
-安全阀 | ān quán fá | safety valve | 压力太高时自动打开的阀门 | 高压锅上有一个＿＿，压力太大时会自动放气。
-石油化工 | shí yóu huà gōng | petrochemicals | 用石油做原料生产化工产品的工业 | 塑料、化肥很多都是＿＿产品。
+安全阀 | ān quán fá | safety valve | 压力太高时自动打开、放出气体的装置 | 高压锅上有一个＿＿，压力太大时会自动放气。
+石油化工 | shí yóu huà gōng | petrochemicals | 用原生燃料做原料生产塑料、纤维等的产业 | 塑料、化肥很多都是＿＿产品。
 油轮 | yóu lún | oil tanker | 运输石油的大船 | 一艘巨大的＿＿正在港口卸下从中东运来的原油。
 `,
   },
@@ -624,10 +624,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 桥墩 | qiáo dūn | bridge pier | 支撑桥身的柱子 | 这座大桥的＿＿立在江底，承受着整座桥的重量。
 拱桥 | gǒng qiáo | arch bridge | 桥身中间高、两头低、弯弯的桥 | 公园的小河上有一座＿＿，和水中的倒影合起来像一个圆。 | 石拱桥
-石拱桥 | shí gǒng qiáo | stone arch bridge | 用石头砌成的拱桥 | 中国河北有一座一千四百多年前建成的＿＿，至今还能使用。 | 拱桥
-吊桥 | diào qiáo | rope bridge; drawbridge | 用绳索或铁链吊起来的桥 | 走在山谷上的＿＿上，脚下的木板一直在动，他紧张得不敢往下看。 | 悬索桥
-斜拉桥 | xié lā qiáo | cable-stayed bridge | 用很多斜着的钢索拉住桥面的桥 | ＿＿的桥塔上有很多斜着的钢索，把桥面拉住。
-悬索桥 | xuán suǒ qiáo | suspension bridge | 用两根大钢索把桥面吊起来的桥 | 美国旧金山的金门大桥是一座有名的＿＿。 | 吊桥
+石拱桥 | shí gǒng qiáo | stone arch bridge | 用岩块砌成、中间弯成半圆的过河通道 | 中国河北有一座一千四百多年前建成的＿＿，至今还能使用。 | 拱桥
+吊桥 | diào qiáo | rope bridge; drawbridge | 用绳索或铁链悬挂、可升降的过河通道 | 走在山谷上的＿＿上，脚下的木板一直在动，他紧张得不敢往下看。 | 悬索桥
+斜拉桥 | xié lā qiáo | cable-stayed bridge | 用许多倾倒着的钢缆牵住路面的过江通道 | ＿＿的桥塔上有很多斜着的钢索，把桥面拉住。
+悬索桥 | xuán suǒ qiáo | suspension bridge | 用两根大钢缆把路面挂起来的过江通道 | 美国旧金山的金门大桥是一座有名的＿＿。 | 吊桥
 跨度 | kuà dù | span | 桥等两个支点之间的距离 | 这座桥的＿＿有一千多米，中间没有一个桥墩。
 桥面 | qiáo miàn | bridge deck | 桥上走人走车的部分 | 下雪以后，＿＿很滑，开车要特别小心。
 立交桥 | lì jiāo qiáo | interchange | 不同方向的路上下交会的桥 | 有了＿＿，不同方向的车都不用停下来等红绿灯。
@@ -661,7 +661,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 渡船 | dù chuán | ferryboat | 送人过河的船 | 老人撑着一条小＿＿，把村民送到河对岸。 | 渡轮
 摆渡 | bǎi dù | to ferry | 用船把人或东西运过河 | 他在这条河上＿＿了三十年，送过成千上万的人过河。
 过渡 | guò dù | transition | 从一个阶段变到另一个阶段 | 从小学到中学有一个＿＿阶段，孩子需要慢慢适应。
-远渡重洋 | yuǎn dù chóng yáng | to travel across the oceans | 渡过大海到很远的地方去 | 他十八岁就＿＿，到国外去留学。
+远渡重洋 | yuǎn dù chóng yáng | to travel across the oceans | 跨过大海到天涯海角去 | 他十八岁就＿＿，到国外去留学。
 `,
   },
   {
@@ -672,10 +672,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 桩基 | zhuāng jī | pile foundation | 用很多桩做成的地基 | 高楼要打很深的＿＿，才能站得稳。
 塔吊 | tǎ diào | tower crane | 塔形的起重机 | 工地上立着几台高高的＿＿，正在往楼顶吊钢材。 | 吊车 起重机
 吊车 | diào chē | crane truck | 能把重东西吊起来的车 | 一辆＿＿把出事的汽车从沟里吊了上来。 | 塔吊 起重机
-起重机 | qǐ zhòng jī | crane | 把重物吊起来移动的机器 | 港口的大型＿＿正把集装箱一个个吊上船。 | 塔吊 吊车
+起重机 | qǐ zhòng jī | crane | 把很沉的东西吊上去移动的装置 | 港口的大型＿＿正把集装箱一个个吊上船。 | 塔吊 吊车
 起吊 | qǐ diào | to hoist | 把重物吊起来 | 这个零件有十几吨重，要用大型机器才能＿＿。 | 吊装
 吊装 | diào zhuāng | to hoist into place | 用起重机把构件吊起来安装 | 大桥的最后一段桥面＿＿完成，整座桥连接起来了。 | 起吊
-撑杆跳 | chēng gān tiào | pole vault | 用一根长杆撑着跳过高处的运动 | ＿＿运动员拿着长长的杆子，跑几步就能跳过五米多的高度。
+撑杆跳 | chēng gān tiào | pole vault | 握着长竿借力越过高处横梁的田径项目 | ＿＿运动员拿着长长的杆子，跑几步就能跳过五米多的高度。
 充电桩 | chōng diàn zhuāng | charging point | 给电动汽车充电的设备 | 小区停车场装了十几个＿＿，电动车充电很方便。
 `,
   },
@@ -699,13 +699,13 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 扳手 | bān shou | spanner, wrench | 用来拧螺丝、螺母的工具 | 自行车的螺母松了，爸爸拿＿＿把它拧紧了。
 钳子 | qián zi | pliers | 能拿住、剪断小东西的工具 | 电工用＿＿把电线剪断了。
-锯子 | jù zi | saw | 把木头等锯开的工具 | 他用＿＿把木板锯成了两半。 | 电锯
-刨子 | bào zi | plane (tool) | 把木头表面刨平的工具 | 木匠用＿＿把桌面刨得又平又光。
+锯子 | jù zi | saw | 带一排尖齿、用来割开木头的工具 | 他用＿＿把木板锯成了两半。 | 电锯
+刨子 | bào zi | plane (tool) | 把木板表面削平的木工工具 | 木匠用＿＿把桌面刨得又平又光。
 斧头 | fǔ tou | axe | 砍木头的工具 | 他用＿＿把大木头砍成了一块块的柴。
 铲子 | chǎn zi | shovel | 挖土、沙等的工具 | 孩子们用小＿＿在沙滩上挖沙子。
 电钻 | diàn zuàn | electric drill | 用电带动的钻孔工具 | 他用＿＿在墙上打了两个孔，挂上了一幅画。
-电锯 | diàn jù | electric saw | 用电带动的锯 | 工人用＿＿锯木头，几分钟就锯断了一根大木头。 | 锯子
-锅铲 | guō chǎn | spatula | 炒菜用的铲子 | 妈妈一手拿锅，一手拿＿＿，很快炒好了一盘菜。
+电锯 | diàn jù | electric saw | 靠马达带动、切割木头的工具 | 工人用＿＿锯木头，几分钟就锯断了一根大木头。 | 锯子
+锅铲 | guō chǎn | spatula | 炒菜用来翻动食物的扁头工具 | 妈妈一手拿锅，一手拿＿＿，很快炒好了一盘菜。
 凿子 | záo zi | chisel | 打孔或雕刻用的工具 | 石匠用锤子敲着＿＿，在石头上刻出了字。
 `,
   },
@@ -732,7 +732,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 船舵 | chuán duò | ship's rudder | 船上控制方向的装置 | 船长转动＿＿，大船慢慢地改变了方向。 | 方向舵
 方向舵 | fāng xiàng duò | rudder (of a plane) | 飞机尾部控制左右方向的装置 | 飞机尾部的＿＿可以左右转动，控制飞机的方向。 | 船舵
 游艇 | yóu tǐng | yacht | 供游玩用的小船 | 周末，他们租了一条＿＿出海玩。 | 快艇
-快艇 | kuài tǐng | speedboat | 速度很快的小艇 | 一艘＿＿从海面上飞快地开过，后面留下一道白色的浪花。
+快艇 | kuài tǐng | speedboat | 速度很高的小型船只 | 一艘＿＿从海面上飞快地开过，后面留下一道白色的浪花。
 潜艇 | qián tǐng | submarine | 能在水下航行的船 | ＿＿可以在深深的海底航行好几个月。
 救生艇 | jiù shēng tǐng | lifeboat | 大船上用来救人的小艇 | 大船遇险时，乘客们按顺序登上了＿＿。
 皮划艇 | pí huá tǐng | canoe, kayak | 用桨划的轻便小艇 | 他们在湖上划＿＿，比赛谁划得快。
@@ -758,12 +758,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Old Machines", "古老的机械"],
     data: `
 梭子 | suō zi | shuttle | 织布时带着线来回穿的工具 | 奶奶坐在织布机前，手里的＿＿来回飞快地穿着。
-织布机 | zhī bù jī | loom | 织布用的机器 | 工业革命时，人们发明了用蒸汽带动的＿＿。
-穿梭 | chuān suō | to shuttle back and forth | 像梭子一样来回不停 | 街上的车辆来来往往，＿＿不停。
-纺车 | fǎng chē | spinning wheel | 把棉花等纺成线的工具 | 以前农村的妇女用＿＿把棉花纺成线。
+织布机 | zhī bù jī | loom | 把纱线交叉编成料子的装置 | 工业革命时，人们发明了用蒸汽带动的＿＿。
+穿梭 | chuān suō | to shuttle back and forth | 像织布用具那样来回不停 | 街上的车辆来来往往，＿＿不停。
+纺车 | fǎng chē | spinning wheel | 把棉花捻成线的旧式手摇工具 | 以前农村的妇女用＿＿把棉花纺成线。
 活字印刷 | huó zì yìn shuā | movable-type printing | 用一个个可以拼排的字印刷 | 宋朝的时候，中国人发明了＿＿，印书更快了。
 水车 | shuǐ chē | waterwheel | 利用水力转动、把水提上来的工具 | 河边的＿＿慢慢转着，把河水送进了田里。 | 筒车
-筒车 | tǒng chē | bamboo-tube waterwheel | 装着很多竹筒、靠水流转动来提水的水车 | ＿＿上装着一个个竹筒，转动时竹筒把河水提上来，倒进水槽里。 | 水车
+筒车 | tǒng chē | bamboo-tube waterwheel | 装着许多竹管、靠河流冲转来提灌溉用水的古老装置 | ＿＿上装着一个个竹筒，转动时竹筒把河水提上来，倒进水槽里。 | 水车
 风箱 | fēng xiāng | bellows | 推拉时产生风、让火烧得更旺的工具 | 以前铁匠打铁时，要不停地拉＿＿，让炉火更旺。
 算盘 | suàn pán | abacus | 用珠子计算的工具 | 以前商店里的会计都用＿＿算账。
 地动仪 | dì dòng yí | seismoscope | 古代测地震的仪器 | 东汉的张衡发明了＿＿，用来测地震的方向。
@@ -773,8 +773,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Engines", "发动机"],
     data: `
 引擎 | yǐn qíng | engine | 发动机 | 在网上找资料，可以用搜索＿＿。 | 发动机
-蒸汽机 | zhēng qì jī | steam engine | 用蒸汽推动的机器 | 十八世纪＿＿的改良，推动了工业革命。
-内燃机 | nèi rán jī | internal combustion engine | 燃料在机器内部燃烧产生动力的机器 | 汽车上的汽油机和柴油机都属于＿＿。 | 发动机
+蒸汽机 | zhēng qì jī | steam engine | 靠烧开锅炉产生的气推动活塞的装置 | 十八世纪＿＿的改良，推动了工业革命。
+内燃机 | nèi rán jī | internal combustion engine | 汽油、柴油在气缸里烧、推动活塞的发动装置 | 汽车上的汽油机和柴油机都属于＿＿。 | 发动机
 发动机 | fā dòng jī | engine, motor | 产生动力的机器 | 飞机的＿＿出了故障，只好紧急降落。 | 引擎 内燃机
 马力 | mǎ lì | horsepower | 功率单位 | 这辆跑车的发动机有五百＿＿。
 曲轴 | qū zhóu | crankshaft | 发动机里把上下运动变成转动的轴 | ＿＿把发动机里的上下运动变成了转动。
@@ -787,12 +787,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Surfaces", "表面处理"],
     data: `
-镀金 | dù jīn | gold-plated | 在东西表面镀一层金 | 这块手表不是纯金的，只是表面＿＿。 | 镀银 电镀
-镀银 | dù yín | silver-plated | 在表面镀一层银 | 这套餐具是＿＿的，看起来亮闪闪的，其实里面是铜。 | 镀金 电镀
+镀金 | dù jīn | gold-plated | 在东西表面附上一层黄澄澄的贵重涂层 | 这块手表不是纯金的，只是表面＿＿。 | 镀银 电镀
+镀银 | dù yín | silver-plated | 在表面附上一层白亮的贵重涂层 | 这套餐具是＿＿的，看起来亮闪闪的，其实里面是铜。 | 镀金 电镀
 电镀 | diàn dù | electroplating | 用电的方法在金属表面加一层别的金属 | ＿＿厂排出的废水含有重金属，必须处理。 | 镀金 镀银
 涂层 | tú céng | coating | 涂在物体表面的一层东西 | 这口锅有一层不粘＿＿，做饭时不容易粘锅。
 防锈 | fáng xiù | rust-proof | 防止生锈 | 铁栏杆刷上了一层＿＿漆。
-打磨 | dǎ mó | to polish, to grind | 用工具在表面磨，使光滑 | 木匠把桌面＿＿得光光的，摸起来很舒服。 | 抛光
+打磨 | dǎ mó | to polish, to grind | 用砂纸等反复擦，使表面光滑 | 木匠把桌面＿＿得光光的，摸起来很舒服。 | 抛光
 抛光 | pāo guāng | to polish to a shine | 把表面磨得非常光亮 | 这块玉经过＿＿以后，亮得能照出人影。 | 打磨
 喷漆 | pēn qī | to spray-paint | 把油漆喷在表面上 | 他给旧自行车＿＿以后，看起来像新的一样。
 砂纸 | shā zhǐ | sandpaper | 表面有砂、用来磨光东西的纸 | 他用＿＿把木板上的毛刺磨平了。
@@ -807,7 +807,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 胶带 | jiāo dài | adhesive tape | 一面有胶的带子 | 他用透明＿＿把破了的书页贴好了。 | 双面胶
 双面胶 | shuāng miàn jiāo | double-sided tape | 两面都有胶的胶带 | 用＿＿把照片贴在墙上，看不出胶的痕迹。 | 胶带
 粘性 | nián xìng | stickiness | 能粘住东西的性质 | 这种米的＿＿很强，煮出来的饭都粘在一起。
-笔筒 | bǐ tǒng | pen holder | 插笔用的筒 | 他桌上的＿＿里插满了铅笔。
+笔筒 | bǐ tǒng | pen holder | 书桌上插文具的圆柱形容器 | 他桌上的＿＿里插满了铅笔。
 话筒 | huà tǒng | microphone | 说话时把声音放大的工具 | 主持人拿着＿＿走上了舞台。
 竹筒 | zhú tǒng | bamboo tube | 竹子做的筒 | 有一种饭是把米装进＿＿里烤出来的，有竹子的香味。
 万花筒 | wàn huā tǒng | kaleidoscope | 转动时能看到各种花样的玩具 | 转动＿＿，里面的图案一直在变。

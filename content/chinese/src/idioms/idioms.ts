@@ -8,6 +8,7 @@
 import { type Text, type TopicDef, t } from "@ga/content";
 import { type ChoiceItem, choiceGenerator, joinPinyin, point, spokenSyllables, zhQuote } from "@ga/subject-chinese";
 
+import { masked } from "../level-1/kit.ts";
 import { type Clue, clueOf } from "../words/clues.ts";
 
 /** Idiom is an idiom with its reading, meaning, two sentences that use it and the ways it is miswritten. */
@@ -85,6 +86,8 @@ export interface IdiomSpec {
   readonly idioms: readonly Idiom[];
   /** clues are the clues of the gap sentences, by clueKey; every sentence of the batch has one. */
   readonly clues: ReadonlyMap<string, Clue>;
+  /** earlier are the idioms of the batches before this one, offered where a meaning holds a character of its idiom. */
+  readonly earlier?: readonly Idiom[];
 }
 
 /** SETS is how many sets of wrong options each item is asked with. */
@@ -113,10 +116,24 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
   const { idioms } = spec;
   if (idioms.length < 8) throw new Error(`${spec.id}: an idiom batch needs 8 idioms`);
   const byText = new Map(idioms.map((i) => [i.text, i]));
+  const earlier = spec.earlier ?? [];
+  const known = new Map([...earlier, ...idioms].map((i) => [i.text, i]));
   const sets = idioms.map((_, i) => neighbours(idioms, i));
   const rounds = Array.from({ length: SETS }, (_, k) => k);
   const meaningBank: readonly ChoiceItem[] = rounds.flatMap((k) =>
-    idioms.map((idiom, i): ChoiceItem => [idiom.meaning["zh-CN"], idiom.text, sets[i]![k]!.map((o) => o.text)]),
+    idioms.map(
+      (idiom, i): ChoiceItem => [
+        idiom.meaning["zh-CN"],
+        idiom.text,
+        // A meaning that holds a character of its idiom is matched against idioms that hold it too, from this batch or before.
+        masked(
+          idiom.text,
+          idiom.meaning["zh-CN"],
+          sets[i]![k]!.map((o) => o.text),
+          () => [...idioms, ...earlier].filter((o) => o !== idiom).map((o) => o.text),
+        ),
+      ],
+    ),
   );
   const clueAt = new Map<string, Clue>();
   for (const i of idioms) for (const n of [1, 2]) clueAt.set(i.sentences[n - 1]!, clueOf(spec.clues, i.text, n, spec.id));
@@ -143,8 +160,8 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
   const meaningListEn = idioms.map((i) => `- **${i.text}** (${i.pinyin}): ${i.meaning.en}`).join("\n");
   const useList = idioms.map((i) => `- ${i.sentences[0].replace(GAP, `**${i.text}**`)}`).join("\n");
   const writingList = idioms.map((i) => `- **${i.text}**，不要写成“${i.miswritten.join("”“")}”`).join("\n");
-  const meaningOf = (text: string): string => byText.get(text)?.meaning["zh-CN"] ?? "";
-  const meaningOfEn = (text: string): string => byText.get(text)?.meaning.en ?? "";
+  const meaningOf = (text: string): string => known.get(text)?.meaning["zh-CN"] ?? "";
+  const meaningOfEn = (text: string): string => known.get(text)?.meaning.en ?? "";
   const first = idioms[0]!;
   const mate = idioms[1]!;
   const firstClue = clueOfSentence(first.sentences[0]);

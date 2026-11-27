@@ -18,7 +18,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 急诊 | jí zhěn | emergency room | 医院里看急病的地方 | 半夜他肚子疼得很，只好去医院看＿＿。
 诊所 | zhěn suǒ | clinic | 小的看病的地方 | 我家楼下开了一家小＿＿，看病很方便。 | 门诊
 护士 | hù shi | nurse | 在医院照顾病人的人 | 那位＿＿给病人打了一针。
-打针 | dǎ zhēn | to have an injection | 用针把药送进身体 | 孩子怕疼，不想＿＿。
+打针 | dǎ zhēn | to have an injection | 用注射器把药推进身体 | 孩子怕疼，不想＿＿。
 治病 | zhì bìng | to cure illnesses | 给人看病，把病看好 | 医生的工作就是＿＿救人。
 医疗 | yī liáo | medical care | 跟看病有关的 | 这个城市的＿＿条件很好，有很多大医院。
 `,
@@ -30,11 +30,11 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 头痛 | tóu tòng | headache | 头疼 | 我昨天晚上没睡好，今天有点儿＿＿。 | 胃痛
 痛苦 | tòng kǔ | suffering | 身体或心里很难过 | 病人很＿＿，一晚上都没睡着。 | 心痛
 血压 | xuè yā | blood pressure | 血在血管里流的时候的压力 | 医生给他量了一下＿＿，有点儿高。
-高血压 | gāo xuè yā | high blood pressure | 血压太高的病 | 爷爷有＿＿，医生让他少吃肉，多运动。
-出血 | chū xuè | to bleed | 血从身体里流出来 | 他的手被刀划了一下，＿＿了。
+高血压 | gāo xuè yā | high blood pressure | 脉管里的推动力偏大、常让人头晕的慢性病 | 爷爷有＿＿，医生让他少吃肉，多运动。
+出血 | chū xuè | to bleed | 红色的液体从伤口流了下来 | 他的手被刀划了一下，＿＿了。
 血管 | xuè guǎn | blood vessel | 身体里让血流过的管子 | 血在＿＿里流动。
 心痛 | xīn tòng | to be heartsore; to hate to part with | 心里很难过、舍不得 | 看到孩子病成这样，妈妈很＿＿。 | 痛苦
-胃痛 | wèi tòng | stomachache | 胃里疼 | 他吃了太多冰的东西，晚上＿＿得睡不着。 | 头痛
+胃痛 | wèi tòng | stomachache | 肚子里消化食物的地方难受 | 他吃了太多冰的东西，晚上＿＿得睡不着。 | 头痛
 抽血 | chōu xuè | to draw blood | 用针从身体里拿出一些血 | 体检的时候要＿＿，早上别吃东西。
 `,
   },
@@ -47,7 +47,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 胃口 | wèi kǒu | appetite | 想吃东西的感觉 | 他生病了，没有＿＿，什么都不想吃。
 胃病 | wèi bìng | stomach trouble | 胃里的毛病 | 他吃饭不准时，得了＿＿。
 骨头 | gǔ tou | bone | 身体里硬的东西 | 狗最喜欢吃＿＿。
-骨折 | gǔ zhé | fracture | 骨头断了 | 他踢足球的时候腿受伤了，医生说是＿＿。
+骨折 | gǔ zhé | fracture | 身体里的硬架子断了 | 他踢足球的时候腿受伤了，医生说是＿＿。
 压力 | yā lì | pressure, stress | 让人紧张的事 | 快要考试了，他的＿＿很大。
 心跳 | xīn tiào | heartbeat | 心一下一下地动 | 跑了半个小时以后，他的＿＿很快。
 皮肤 | pí fū | skin | 身体外面的一层 | 夏天太阳很大，要保护好你的＿＿。
@@ -116,12 +116,12 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Body and Feelings", "身体和感受"],
     data: `
-体温 | tǐ wēn | body temperature | 身体的温度 | 护士给他量了＿＿，三十八度。
+体温 | tǐ wēn | body temperature | 人身上的冷热程度 | 护士给他量了＿＿，三十八度。
 体力 | tǐ lì | physical strength | 身体的力气 | 爬山要有很好的＿＿。 | 活力
 活力 | huó lì | vigor | 让人觉得年轻、有力气的样子 | 这个城市很年轻，很有＿＿。 | 体力
 养生 | yǎng shēng | to look after one's health | 照顾好身体，让自己少生病 | 爷爷很懂＿＿，每天早睡早起。
 快活 | kuài huo | merry | 高兴 | 孩子们在公园里玩得很＿＿。
-受不了 | shòu bu liǎo | cannot stand | 忍不住，太难受了 | 天太热了，我真＿＿。
+受不了 | shòu bu liǎo | cannot stand | 实在忍耐到极点，太难过 | 天太热了，我真＿＿。
 接受 | jiē shòu | to accept | 收下，同意 | 他＿＿了医生的意见，开始每天运动。
 感受 | gǎn shòu | feelings | 心里的感觉 | 说说你第一次出国的＿＿吧。
 受到 | shòu dào | to receive | 得到 | 他的作品＿＿了大家的欢迎。
@@ -165,7 +165,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 驾驶 | jià shǐ | to drive, to pilot | 开（车、船、飞机） | 他会＿＿飞机。
 驾照 | jià zhào | driving licence | 可以开车的证 | 他刚拿到＿＿，还不敢上高速。
 拐弯 | guǎi wān | to turn a corner | 改变方向走 | 前面路口往左＿＿就到了。
-轮胎 | lún tāi | tyre | 车轮外面的那一圈 | 车的＿＿坏了，我们得换一个新的。 | 轮子
+轮胎 | lún tāi | tyre | 车子转动部分外面那一圈橡胶 | 车的＿＿坏了，我们得换一个新的。 | 轮子
 轮子 | lún zi | wheel | 车下面会动的圆东西 | 这个箱子下面有四个＿＿，拉起来很方便。
 弯 | wān | curved | 不直 | 这条路很＿＿，开车要小心。
 靠边 | kào biān | to pull over | 往路边去 | 前面有警察，请把车＿＿停一下。
@@ -284,7 +284,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["The Media", "媒体"],
     data: `
 媒体 | méi tǐ | the media | 报纸、电视、网络这些传消息的东西 | 这件事很多＿＿都报道了。 | 电视台 自媒体
-自媒体 | zì méi tǐ | self-media | 个人在网上开的媒体 | 他不上班了，现在在网上做＿＿。
+自媒体 | zì méi tǐ | self-media | 普通人在网上开的发布消息的账号 | 他不上班了，现在在网上做＿＿。
 电视台 | diàn shì tái | TV station | 做电视节目的地方 | 他在＿＿当记者。
 主持人 | zhǔ chí rén | host, presenter | 在节目里带着大家进行的人 | 这个节目的＿＿很会说话，大家都喜欢他。 | 主播
 主播 | zhǔ bō | streamer, anchor | 在网上直播的人 | 这位＿＿每天晚上在网上直播三个小时。 | 主持人
@@ -351,7 +351,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 造谣 | zào yáo | to spread rumours | 说没有的事来害别人 | 这个人在网上＿＿，被警察找上了门。
 编 | biān | to make up | 想出假的事 | 他＿＿了一个故事，骗了很多人。
 情况 | qíng kuàng | situation | 事情的样子 | 你那边的＿＿怎么样？
-况且 | kuàng qiě | besides | 而且 | 太晚了，＿＿外面在下雨，你别走了。
+况且 | kuàng qiě | besides | 再说，另外还有一层 | 太晚了，＿＿外面在下雨，你别走了。
 虚心 | xū xīn | modest | 不骄傲，愿意听别人的意见 | 他很＿＿，经常向别人学习。
 `,
   },
@@ -428,7 +428,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 年代 | nián dài | decade | 一个世纪里的十年 | 这是八十＿＿的老照片。
 时代 | shí dài | era | 历史上的一段时期 | 我们生活在网络＿＿。
 皇帝 | huáng dì | emperor | 古代国家最高的统治者 | 这个宫里以前住着＿＿。
-皇宫 | huáng gōng | imperial palace | 皇帝住的地方 | 故宫以前是＿＿，现在是博物馆。
+皇宫 | huáng gōng | imperial palace | 君主住的殿堂 | 故宫以前是＿＿，现在是博物馆。
 `,
   },
   {
@@ -439,7 +439,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 公主 | gōng zhǔ | princess | 国王的女儿 | 小女孩最喜欢听＿＿的故事。 | 王子
 皇后 | huáng hòu | empress | 皇帝的妻子 | 皇帝和＿＿住在皇宫里。
 王 | wáng | king, monarch | 一个国家最高的统治者 | 很久以前，他是这个国家的＿＿。 | 国王
-帝王 | dì wáng | monarchs | 皇帝和国王 | 这里是古代＿＿住过的地方。 | 皇后 国王
+帝王 | dì wáng | monarchs | 君主，统治国家的人 | 这里是古代＿＿住过的地方。 | 皇后 国王
 王朝 | wáng cháo | royal dynasty | 一个皇帝家的统治 | 这个＿＿只有三十年就没了。
 后代 | hòu dài | descendants | 后来的人；孩子们 | 我们要保护好环境，留给＿＿。
 清朝 | qīng cháo | the Qing dynasty | 中国最后一个朝代 | ＿＿结束以后，中国就没有皇帝了。
@@ -456,7 +456,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 当兵 | dāng bīng | to serve in the army | 去军队里 | 他十八岁就去＿＿了。
 兵 | bīng | soldiers | 军人 | 将军带着一万个＿＿出发了。 | 士兵
 空军 | kōng jūn | air force | 在天上打仗的军队 | 他想当＿＿，开飞机。 | 海军
-海军 | hǎi jūn | navy | 在海上打仗的军队 | 他在＿＿工作，经常坐船出海。 | 空军
+海军 | hǎi jūn | navy | 在大洋上作战的部队 | 他在＿＿工作，经常坐船出海。 | 空军
 军事 | jūn shì | military affairs | 跟军队、战争有关的事 | 他喜欢看＿＿新闻。
 战士 | zhàn shì | warrior | 打仗的人 | 这些年轻的＿＿保护了国家。 | 士兵
 `,
@@ -497,7 +497,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 遗迹 | yí jì | ruins | 古代留下来的东西或地方 | 这里有很多古代的＿＿。 | 古迹 遗产 墙 城墙
 古迹 | gǔ jì | historic site | 古代的建筑或地方 | 这个城市有很多名胜＿＿。 | 遗迹
 遗产 | yí chǎn | heritage | 前人留下的东西 | 长城是世界文化＿＿。
-城墙 | chéng qiáng | city wall | 城外面的墙 | 这个老城的＿＿已经有六百年了。 | 墙
+城墙 | chéng qiáng | city wall | 围着古都、又高又厚的砖砌屏障 | 这个老城的＿＿已经有六百年了。 | 墙
 墙 | qiáng | wall | 房子四边立着的部分 | ＿＿上有一张地图。
 名胜 | míng shèng | famous scenic spot | 有名的风景好的地方 | 这里有很多＿＿，每年有很多人来旅游。 | 古迹 遗迹
 将来 | jiāng lái | future | 以后的日子 | 你＿＿想做什么工作？
@@ -555,7 +555,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Music and Dance", "音乐和舞蹈"],
     data: `
-舞蹈 | wǔ dǎo | dance | 跳的舞 | 她从小学＿＿，跳得很好。
+舞蹈 | wǔ dǎo | dance | 随着音乐用身体做出优美动作的艺术 | 她从小学＿＿，跳得很好。
 歌曲 | gē qǔ | song | 歌 | 这首＿＿很好听，我听了很多遍。 | 曲子
 曲子 | qǔ zi | tune | 一段音乐 | 他在弹一首好听的＿＿。 | 歌曲
 作曲 | zuò qǔ | to compose music | 写音乐 | 这首歌是他＿＿的。
@@ -564,7 +564,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 鼓 | gǔ | drum | 用手或木头打的乐器 | 他在乐队里打＿＿。
 乐团 | yuè tuán | orchestra | 一起表演音乐的人 | 这个＿＿有一百多个人。
 角色 | jué sè | role | 演员演的人 | 她在这部电影里演一个老师的＿＿。 | 主角
-主角 | zhǔ jué | leading role | 最重要的角色 | 他是这部电影的＿＿。 | 角色
+主角 | zhǔ jué | leading role | 戏里最重要的人物 | 他是这部电影的＿＿。 | 角色
 `,
   },
   {
@@ -677,7 +677,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Crime", "犯罪"],
     data: `
 犯罪 | fàn zuì | to commit a crime | 做了法律不让做的事 | 警察的工作是打击＿＿。 | 罪犯
-罪犯 | zuì fàn | criminal | 犯了罪的人 | 警察终于抓到了那个＿＿。
+罪犯 | zuì fàn | criminal | 违反刑法被判刑的人 | 警察终于抓到了那个＿＿。
 犯 | fàn | to make (a mistake) | 做（错事） | 每个人都会＿＿错。
 罪 | zuì | crime | 违法的行为 | 他犯了什么＿＿？
 犯错 | fàn cuò | to make a mistake | 做错事 | 小孩子＿＿了，大人要好好跟他说。
@@ -694,7 +694,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 法庭 | fǎ tíng | court | 审判案件的地方 | 今天下午，他要上＿＿。
 审判 | shěn pàn | to try (a case) | 法院对案件作出决定 | 这个案子下个月＿＿。
 证人 | zhèng rén | witness | 看到事情发生，能说出经过的人 | 他是这件事的＿＿，看到了全部经过。
-被告 | bèi gào | defendant | 被别人告的人 | ＿＿说他没有偷东西。 | 原告
+被告 | bèi gào | defendant | 在法庭上受到起诉的一方 | ＿＿说他没有偷东西。 | 原告
 原告 | yuán gào | plaintiff | 去法院告别人的人 | ＿＿说对方拿了东西没有付钱。 | 被告
 辩论 | biàn lùn | to debate | 说出理由，跟别人争 | 我们班明天和二班＿＿，题目是网上购物好不好。
 辩护 | biàn hù | to defend (in court) | 为自己或别人说理由 | 律师在法庭上为他＿＿。

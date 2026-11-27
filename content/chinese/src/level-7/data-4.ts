@@ -129,7 +129,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Colours", "颜色"],
     data: `
 鲜艳 | xiān yàn | bright-coloured | 颜色明亮好看 | 春天到了，公园里开满了＿＿的花。 | 艳丽
-艳丽 | yàn lì | gorgeous | 颜色鲜明美丽 | 这只鸟的羽毛非常＿＿，有红有绿。 | 鲜艳
+艳丽 | yàn lì | gorgeous | 颜色鲜明好看 | 这只鸟的羽毛非常＿＿，有红有绿。 | 鲜艳
 紫色 | zǐ sè | purple | 红和蓝合成的颜色 | 把红色和蓝色的颜料放在一起，就能调出＿＿。
 碧绿 | bì lǜ | jade green | 像玉一样的青绿色 | 湖水＿＿，像一块大玉石。 | 翠绿
 翠绿 | cuì lǜ | emerald green | 鲜亮的绿色 | 雨后，山上的竹子显得更加＿＿。 | 碧绿
@@ -143,14 +143,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Painting Materials", "绘画材料"],
     data: `
-颜料 | yán liào | pigment, paint | 画画用的有颜色的东西 | 他把几种＿＿挤在一起，调出了想要的颜色。
+颜料 | yán liào | pigment, paint | 绘画用的、带色彩的东西 | 他把几种＿＿挤在一起，调出了想要的颜色。
 画布 | huà bù | canvas | 画油画用的布 | 油画一般画在＿＿上，再装上框挂起来。
 画纸 | huà zhǐ | drawing paper | 画画用的纸 | 水彩落到＿＿上就慢慢化开了。
-涂料 | tú liào | coating, paint | 涂在墙等表面的材料 | 新房子的墙上刷了一层白色的＿＿。 | 油漆
+涂料 | tú liào | coating, paint | 刷在墙面上的油漆一类东西 | 新房子的墙上刷了一层白色的＿＿。 | 油漆
 油漆 | yóu qī | oil paint, lacquer | 涂在木头、铁等表面的油状液体 | 门上的＿＿还没干，请不要用手摸。 | 涂料
 上色 | shàng sè | to colour in | 给画好的线条涂上颜色 | 他先用铅笔画好线条，再给画＿＿。
 笔触 | bǐ chù | brushstroke | 画画、写字时笔留下的痕迹 | 从这些粗粗的＿＿里，能感觉到画家作画时的激情。
-水彩画 | shuǐ cǎi huà | watercolour | 用水调颜料画的画 | ＿＿颜色透明，看起来很清新。
+水彩画 | shuǐ cǎi huà | watercolour | 用清亮的液体调颜料绘成的作品 | ＿＿颜色透明，看起来很清新。
 油画 | yóu huà | oil painting | 用油调颜料画在布上的画 | ＿＿的颜料干得慢，可以一层一层地往上画。
 素描 | sù miáo | sketch | 只用铅笔等画出的单色的画 | 学画画的人一般先学＿＿，练好线条和明暗。
 `,
@@ -159,9 +159,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Subjects of Painting", "绘画题材"],
     data: `
 版画 | bǎn huà | print, engraving | 先刻在木板等上面，再印出来的画 | ＿＿可以印出很多张，每一张都差不多。
-花鸟画 | huā niǎo huà | flower-and-bird painting | 画花草和鸟的中国画 | 这幅＿＿上画着两只小鸟站在树枝上。
+花鸟画 | huā niǎo huà | flower-and-bird painting | 描绘草木和禽类的传统笔墨作品 | 这幅＿＿上画着两只小鸟站在树枝上。
 人物画 | rén wù huà | figure painting | 主要画人的画 | 这幅＿＿画的是一位正在读书的老人。
-风景画 | fēng jǐng huà | landscape painting | 主要画山水、田野等自然景色的画 | 他的＿＿里有高山、大河和远处的村庄。
+风景画 | fēng jǐng huà | landscape painting | 主要描绘山水、田野等大自然的作品 | 他的＿＿里有高山、大河和远处的村庄。
 静物 | jìng wù | still life | 画画时作为对象的花瓶、水果等不动的东西 | 桌子上放着一个苹果和一个花瓶，学生们在画＿＿。
 写生 | xiě shēng | to sketch from life | 对着实物或风景直接画 | 美术老师带我们到公园里去＿＿。
 写实 | xiě shí | realistic | 按照事物真实的样子画或写 | 这幅画非常＿＿，连树叶上的水珠都画出来了。
@@ -182,7 +182,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 波纹 | bō wén | ripple | 水面上一圈圈的小波浪 | 起风了，湖面上起了一圈圈＿＿。
 对称 | duì chèn | symmetrical | 两边的形状、大小一样 | 人的脸大体上是左右＿＿的。
 比例 | bǐ lì | proportion | 一部分跟另一部分或全体在数量上的关系 | 画人物时，头和身体的＿＿要画对。
-边框 | biān kuàng | frame, border | 围在四周的框 | 这张照片四周有一圈金色的＿＿。
+边框 | biān kuàng | frame, border | 围在四周的一圈轮廓 | 这张照片四周有一圈金色的＿＿。
 `,
   },
   {
@@ -207,7 +207,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 饰品 | shì pǐn | ornament, accessory | 戴在身上或放在家里使人好看的小东西 | 这家小店卖手链、戒指等各种小＿＿。 | 首饰
 首饰 | shǒu shi | jewellery | 戴在身上的金银、玉石等装饰品 | 她把金银＿＿都放在一个小木箱里。 | 饰品
 珍珠 | zhēn zhū | pearl | 在一些贝类的身体里慢慢长成的圆而发亮的东西 | 这条项链上的＿＿又圆又亮。
-珠宝 | zhū bǎo | jewels | 珍珠、宝石一类贵重的东西 | 这家店卖钻石、玉石等＿＿，价格都很贵。
+珠宝 | zhū bǎo | jewels | 钻石、翡翠一类贵重的饰物 | 这家店卖钻石、玉石等＿＿，价格都很贵。
 项链 | xiàng liàn | necklace | 戴在颈部的链子 | 她胸前戴着一条银＿＿。
 耳环 | ěr huán | earring | 戴在耳上的装饰品 | 这对＿＿很小，戴在耳上几乎看不见。
 修饰 | xiū shì | to embellish | 打扮，使好看；使语言更好 | 这篇作文写得很朴实，没有过多的＿＿。 | 装饰
@@ -225,7 +225,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 服饰 | fú shì | dress and adornment | 衣服和装饰品 | 从各个民族的＿＿上，能看出不同的生活习惯。
 款式 | kuǎn shì | style, design | 衣服、鞋等做成的样子 | 这双鞋有好几种＿＿，你喜欢哪一种？
 面料 | miàn liào | fabric | 做衣服表面用的布 | 这件衣服的＿＿是纯棉的，穿着很舒服。
-纺织 | fǎng zhī | spinning and weaving, textiles | 把棉、麻、丝等做成线，再织成布 | 这个城市的＿＿业很发达，生产大量的布。
+纺织 | fǎng zhī | spinning and weaving, textiles | 把棉、麻、丝等捻成线，再编成布 | 这个城市的＿＿业很发达，生产大量的布。
 羽绒服 | yǔ róng fú | down jacket | 里面装着鸭子等的细软羽毛的冬衣 | 冬天下雪了，他穿上了暖和的＿＿。
 服装设计 | fú zhuāng shè jì | fashion design | 设计衣服的工作 | 她大学学的是＿＿，现在自己做衣服卖。
 `,
@@ -242,14 +242,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 泥塑 | ní sù | clay sculpture | 用泥做成的人物、动物等 | 他用泥捏了一个小人，这种民间艺术叫＿＿。
 釉色 | yòu sè | colour of a glaze | 陶瓷表面那层发亮的东西的颜色 | 这只瓷碗的＿＿像雨后的天空一样青。
 扇子 | shàn zi | fan | 摇动起来生风的用具 | 夏天天气热，奶奶手里总是拿着一把＿＿。 | 折扇
-折扇 | zhé shàn | folding fan | 可以打开也可以合起来的扇子 | 这把＿＿合起来以后，可以放进口袋。 | 扇子
+折扇 | zhé shàn | folding fan | 能展开也能收拢、用来送凉的手持用具 | 这把＿＿合起来以后，可以放进口袋。 | 扇子
 `,
   },
   {
     theme: ["Beauty and Style", "美和风格"],
     data: `
 美丽 | měi lì | beautiful | 好看，漂亮 | 西湖的风景非常＿＿，每年吸引很多游客。
-华丽 | huá lì | magnificent | 美丽而有光彩，常常装饰很多 | 宫殿里装饰得非常＿＿，到处都是金色。 | 美丽
+华丽 | huá lì | magnificent | 漂亮而有光彩，常常装饰很多 | 宫殿里装饰得非常＿＿，到处都是金色。 | 美丽
 典雅 | diǎn yǎ | elegant, refined | 优美而不俗气 | 这间书房布置得＿＿大方，到处是书和字画。 | 简约
 简约 | jiǎn yuē | simple, minimalist | 简单，不复杂 | 现在很多年轻人喜欢＿＿的设计，家里的东西很少。
 美观 | měi guān | good-looking | 看起来好看 | 设计产品既要实用，又要＿＿。
@@ -282,18 +282,18 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 长廊 | cháng láng | long corridor | 很长的有顶的走道 | 北京有一座古代的皇家花园，里面有一条七百多米长的＿＿，上面画着一万多幅画。 | 走廊
 亭子 | tíng zi | pavilion | 有顶没有墙、供人休息的小房子 | 山顶上有一座小＿＿，可以让游人休息。
 报亭 | bào tíng | news kiosk | 街边卖报纸和杂志的小房子 | 以前，街边的＿＿里卖报纸和杂志。
-砖墙 | zhuān qiáng | brick wall | 用砖盖起来的墙 | 这座老房子是红色的＿＿，很结实。
+砖墙 | zhuān qiáng | brick wall | 用一块块烧过的土坯砌成的挡壁 | 这座老房子是红色的＿＿，很结实。
 园林 | yuán lín | classical garden | 种着花草树木、有山有水、供人游玩的地方 | 苏州的古典＿＿很有名，被列入了世界遗产。
 庭院 | tíng yuàn | courtyard | 房子前后或中间的空地 | 四合院中间有一个方方的＿＿。
 假山 | jiǎ shān | rockery | 园林里用石头堆成的小山 | 花园里常用石头堆成＿＿，山下再修一个水池。
-屋顶 | wū dǐng | roof | 房子的顶 | 下雪以后，＿＿上一片白。
+屋顶 | wū dǐng | roof | 房子最上面的部分 | 下雪以后，＿＿上一片白。
 室内设计 | shì nèi shè jì | interior design | 设计房子里面的布置 | 她是做＿＿的，帮别人布置房子里面。
 `,
   },
   {
     theme: ["Graphic Design", "平面设计"],
     data: `
-平面设计 | píng miàn shè jì | graphic design | 在纸、屏幕等平面上设计文字和图形 | 她做＿＿，主要为公司设计广告和书的封面。
+平面设计 | píng miàn shè jì | graphic design | 在纸、屏幕上安排文字和图形的创意工作 | 她做＿＿，主要为公司设计广告和书的封面。
 海报 | hǎi bào | poster | 贴在公共场所的广告画 | 电影院门口贴着新电影的＿＿。
 标志 | biāo zhì | logo, sign | 表示某种特点的记号 | 这家公司的＿＿是一只蓝色的鸟，印在每一件产品上。 | 图标
 字体 | zì tǐ | typeface | 文字的不同写法 | 这本书的＿＿太小了，老人看不清楚。
@@ -325,7 +325,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 美术馆 | měi shù guǎn | art museum | 收藏和展出美术作品的地方 | 这座城市的＿＿收藏了很多现代画家的作品。 | 画廊
 画廊 | huà láng | gallery | 展出和卖画的地方 | 这家私人＿＿也卖画，价格不太贵。 | 美术馆
-展品 | zhǎn pǐn | exhibit | 展出的物品 | 请不要用手摸＿＿。
+展品 | zhǎn pǐn | exhibit | 陈列出来给人参观的东西 | 请不要用手摸＿＿。
 展厅 | zhǎn tīng | exhibition hall | 展出东西的大房间 | 一楼的＿＿正在展出古代的瓷器。
 藏品 | cáng pǐn | collection item | 收藏的物品 | 这个博物馆有十万多件＿＿，但每次只能展出一小部分。
 讲解员 | jiǎng jiě yuán | guide, docent | 给观众介绍展品的人 | ＿＿给我们介绍了每幅画背后的故事。
@@ -347,7 +347,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 仿品 | fǎng pǐn | imitation | 照着真的东西做的假东西 | 地摊上卖的“古董”大多是＿＿，不值钱。 | 复制品
 落款 | luò kuǎn | signature (on a painting) | 在书画上写的作者名字、日期等 | 这幅画右下角的＿＿写着画家的名字和作画的年份。
 题字 | tí zì | inscription | 为纪念或留念写的字 | 这座大门上的＿＿是一位有名的书法家写的。
-涂改 | tú gǎi | to alter (by blotting out) | 涂掉原来的字，再改写 | 考试时答案要写清楚，不要随意＿＿。
+涂改 | tú gǎi | to alter (by blotting out) | 抹掉原来的字，重新写上 | 考试时答案要写清楚，不要随意＿＿。
 `,
   },
   // Unit 11: Law and Society.
@@ -359,7 +359,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 上诉 | shàng sù | to appeal (to a higher court) | 不服判决，请求上一级法院重新审理 | 他对判决不满意，决定向上一级法院＿＿。
 申诉 | shēn sù | to lodge a complaint | 认为处理不公，向有关部门说明理由，请求重新处理 | 他认为学校的处理不公平，向教育部门提出了＿＿。
 民事 | mín shì | civil (case) | 跟财产、婚姻等有关的 | 邻居之间因为房子发生的纠纷属于＿＿案件。
-刑事 | xíng shì | criminal (case) | 跟犯罪和刑法有关的 | 诈骗、受贿都属于＿＿犯罪。
+刑事 | xíng shì | criminal (case) | 跟犯罪和判罪有关的 | 诈骗、受贿都属于＿＿犯罪。
 立案 | lì àn | to open a case | 法院或警察决定正式处理一个案件 | 警方接到报警以后，马上＿＿调查。
 结案 | jié àn | to close a case | 案件处理完毕 | 经过半年的调查，这个案子终于＿＿了。
 案情 | àn qíng | facts of a case | 案件的情况 | 法官认真了解了＿＿，才作出判决。
@@ -460,9 +460,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Rights", "权利"],
     data: `
 肖像 | xiào xiàng | portrait | 画或照出来的人像 | 这位画家为村里的老人画了很多＿＿。
-肖像权 | xiào xiàng quán | right of portrait | 人对自己的照片、画像等享有的权利 | 没有经过同意就把别人的照片用在广告里，侵犯了别人的＿＿。
+肖像权 | xiào xiàng quán | right of portrait | 人对自己的照片和画出的样貌享有的专属利益 | 没有经过同意就把别人的照片用在广告里，侵犯了别人的＿＿。
 隐私权 | yǐn sī quán | right to privacy | 个人的秘密不被别人知道和打听的权利 | 看别人的日记，侵犯了别人的＿＿。
-商标权 | shāng biāo quán | trademark right | 对注册的商标享有的权利 | 这家公司用了别人的商标，被告上法院，理由是侵犯＿＿。
+商标权 | shāng biāo quán | trademark right | 对注册过的品牌图案享有的专用资格 | 这家公司用了别人的商标，被告上法院，理由是侵犯＿＿。
 著作权 | zhù zuò quán | copyright | 作者对自己的作品享有的权利 | 这本书的＿＿属于作者，别人不能随便印刷出售。
 知情权 | zhī qíng quán | right to know | 知道有关情况的权利 | 病人有＿＿，医生应该把病情告诉他。
 捍卫 | hàn wèi | to defend | 保卫，不让受到侵犯 | 律师的工作是＿＿当事人的合法权利。
@@ -564,8 +564,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Civic Duties", "公民责任"],
     data: `
-牢记 | láo jì | to keep firmly in mind | 牢牢地记住 | 我们要＿＿安全常识，遇到危险不要慌。
-遵纪守法 | zūn jì shǒu fǎ | to abide by the law | 遵守纪律和法律 | 每个公民都应该＿＿。
+牢记 | láo jì | to keep firmly in mind | 一直不忘 | 我们要＿＿安全常识，遇到危险不要慌。
+遵纪守法 | zūn jì shǒu fǎ | to abide by the law | 按规定办事，不违反条文 | 每个公民都应该＿＿。
 服兵役 | fú bīng yì | to do military service | 按照法律到军队里服务 | 在一些国家，成年男子必须＿＿。
 法治 | fǎ zhì | rule of law | 依照法律治理国家 | 在＿＿社会里，任何人都不能超越法律。
 普法 | pǔ fǎ | to spread legal knowledge | 普及法律知识 | 社区经常开展＿＿活动，给居民讲解法律知识。
@@ -595,7 +595,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Bubbles and Crashes", "泡沫和崩溃"],
     data: `
-泡沫 | pào mò | bubble, froth | 液体上的许多小泡；表面繁荣、实际上不真实的经济现象 | 房价涨得太快，远远超过了它真正的价值，很多人担心出现＿＿。
+泡沫 | pào mò | bubble, froth | 液体表面许多小气珠；比喻表面繁荣、实际虚假的经济现象 | 房价涨得太快，远远超过了它真正的价值，很多人担心出现＿＿。
 崩溃 | bēng kuì | to collapse | 完全被破坏，倒下来 | 这个国家的货币大幅贬值，经济几乎＿＿。
 崩盘 | bēng pán | market crash | 市场价格大幅、迅速地下跌 | 股市＿＿那天，很多股票都跌了一半。
 金融危机 | jīn róng wēi jī | financial crisis | 银行、股市等出现的严重问题 | 这场＿＿从美国的银行开始，很快影响到了全世界。
@@ -619,7 +619,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 定价 | dìng jià | to price | 确定商品的价钱 | 这本书＿＿三十元，网上打八折。
 还价 | huán jià | to counter-offer | 买的人说出自己愿意付的价格 | 在这个市场买东西可以＿＿，不一定按标价付钱。
 天价 | tiān jià | sky-high price | 非常高的价格 | 这幅名画在拍卖会上卖出了＿＿。
-电子秤 | diàn zǐ chèng | electronic scale | 用电工作的秤 | 超市用＿＿称水果，价格一下子就算出来了。
+电子秤 | diàn zǐ chèng | electronic scale | 显示屏上直接读出重量的称重工具 | 超市用＿＿称水果，价格一下子就算出来了。
 `,
   },
   {
@@ -793,8 +793,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 经济学 | jīng jì xué | economics | 研究经济活动和规律的学科 | 他大学学的是＿＿，研究市场和价格。
 宏观 | hóng guān | macro | 从大的方面、整体上看的 | 政府从＿＿上调控经济，比如调整利率。
 微观 | wēi guān | micro | 从小的方面、个人或企业的角度看的 | 研究一家企业怎样定价，属于＿＿经济学。
-增长率 | zēng zhǎng lǜ | growth rate | 增长的比率 | 这个国家去年的经济＿＿是百分之五。
-国内生产总值 | guó nèi shēng chǎn zǒng zhí | gross domestic product | 一个国家一年里生产的所有产品和服务的总价值 | ＿＿常常用来比较各个国家经济的大小。
+增长率 | zēng zhǎng lǜ | growth rate | 比上一期多出来的百分比 | 这个国家去年的经济＿＿是百分之五。
+国内生产总值 | guó nèi shēng chǎn zǒng zhí | gross domestic product | 一个经济体一年里创造的全部商品和服务的价格合计 | ＿＿常常用来比较各个国家经济的大小。
 失业率 | shī yè lǜ | unemployment rate | 没有工作的人在劳动人口中所占的比例 | 经济不景气的时候，＿＿往往会上升。
 供求 | gōng qiú | supply and demand | 供给和需求 | 商品的价格常常由市场的＿＿关系决定。
 市场经济 | shì chǎng jīng jì | market economy | 主要由市场决定生产和价格的经济 | 在＿＿中，价格主要由市场决定。

@@ -58,7 +58,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 劝 | quàn | to urge | 讲道理让人听从 | 医生＿＿他多休息，少看手机。 | 劝说 劝告 说服
 劝说 | quàn shuō | to persuade | 讲道理让别人同意 | 经过朋友们的＿＿，他终于决定去看医生。 | 劝 劝告 说服
-劝告 | quàn gào | advice | 劝人的话 | 他没有听父母的＿＿，结果后悔了。 | 劝 劝说
+劝告 | quàn gào | advice | 让人改正或照着做的话 | 他没有听父母的＿＿，结果后悔了。 | 劝 劝说
 说服 | shuō fú | to convince | 讲道理让人心里同意 | 他的理由很充分，＿＿了所有的人。
 肯定 | kěn dìng | to affirm | 承认事情是对的、好的 | 老师＿＿了他的做法，说这个办法很好。 | 赞同
 不肯 | bù kěn | to refuse to | 不愿意 | 他生气了，＿＿跟任何人说话。
@@ -104,7 +104,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 标点 | biāo diǎn | punctuation | 句号、逗号这一类写文章用的记号 | 写作文的时候，每个＿＿也要用对。
 逗号 | dòu hào | comma | 句子中间表示停一下的记号 | 一句话还没说完，中间要停一下的地方常常用＿＿。 | 顿号
 句号 | jù hào | full stop | 一句话结束时用的小圆圈 | 一句话说完了，要在最后写一个＿＿。
-问号 | wèn hào | question mark | 问句最后用的记号 | “你几点回来”后面应该用＿＿。
+问号 | wèn hào | question mark | 提出疑惑的句子末尾那个弯弯的标点 | “你几点回来”后面应该用＿＿。
 引号 | yǐn hào | quotation marks | 写别人说的话时前后加的记号 | 写别人说的原话，前后要加上＿＿。
 感叹号 | gǎn tàn hào | exclamation mark | 表示强烈感情的记号 | 表示很强的感情时，句子最后可以用＿＿。
 顿号 | dùn hào | enumeration comma | 并列的词语中间用的记号 | “春、夏、秋、冬”这几个字中间用的是＿＿。 | 逗号
@@ -166,8 +166,8 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 舅舅 | jiù jiu | uncle (mother's brother) | 妈妈的哥哥或弟弟 | 妈妈的弟弟是我的＿＿。
 婶婶 | shěn shen | aunt (wife of father's younger brother) | 叔叔的妻子 | 叔叔去年结婚了，我有了一位＿＿。
 嫂子 | sǎo zi | sister-in-law (elder brother's wife) | 哥哥的妻子 | 哥哥结婚以后，＿＿常常来我们家吃饭。
-姑父 | gū fu | uncle (husband of father's sister) | 姑姑的丈夫 | 姑姑和＿＿带着表妹来我家过年。
-舅妈 | jiù mā | aunt (wife of mother's brother) | 舅舅的妻子 | 舅舅做饭不好吃，＿＿做的菜特别香。
+姑父 | gū fu | uncle (husband of father's sister) | 爸爸的姐妹的丈夫 | 姑姑和＿＿带着表妹来我家过年。
+舅妈 | jiù mā | aunt (wife of mother's brother) | 母亲的兄弟的妻子 | 舅舅做饭不好吃，＿＿做的菜特别香。
 外婆 | wài pó | grandmother (mother's mother) | 妈妈的妈妈 | 妈妈的妈妈是我的＿＿。
 外公 | wài gōng | grandfather (mother's father) | 妈妈的爸爸 | 外婆的丈夫是我的＿＿。
 表哥 | biǎo gē | elder male cousin (son of a father's sister or of a mother's sibling) | 姑姑、舅舅或阿姨家里比自己大的男孩 | 舅舅的儿子比我大两岁，他是我的＿＿。
@@ -200,7 +200,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 一辈子 | yí bèi zi | all one's life | 从出生到老的整个时间 | 他＿＿都住在这个小村子里。
 孙子 | sūn zi | grandson | 儿子的儿子 | 爷爷奶奶有一个孙女和一个＿＿。 | 外孙
 外孙 | wài sūn | grandson (daughter's son) | 女儿的儿子 | 女儿生了个儿子，外公外婆有了＿＿。 | 孙子
-兄弟 | xiōng dì | brothers | 哥哥和弟弟 | 他们＿＿两个长得很像，大家常常分不清。 | 兄妹
+兄弟 | xiōng dì | brothers | 哥哥和他的小同胞 | 他们＿＿两个长得很像，大家常常分不清。 | 兄妹
 兄妹 | xiōng mèi | brother and sister | 哥哥和妹妹 | 这对＿＿感情很好，哥哥总是照顾妹妹。
 `,
   },
@@ -215,7 +215,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 摇篮 | yáo lán | cradle | 让婴儿睡觉的、可以来回动的小床 | 妈妈轻轻地推着＿＿，孩子很快就睡着了。
 收养 | shōu yǎng | to adopt | 把别人的孩子当作自己的孩子养 | 他们＿＿了一个女孩，对她像亲生的一样。
 育儿 | yù ér | childcare | 养育孩子 | 这本书讲了很多＿＿知识，很适合刚当父母的人。 | 早教
-母婴室 | mǔ yīng shì | nursing room | 给妈妈照顾婴儿用的房间 | 机场里有＿＿，妈妈可以在里面给孩子换衣服。
+母婴室 | mǔ yīng shì | nursing room | 给妈妈照顾刚出生的孩子用的房间 | 机场里有＿＿，妈妈可以在里面给孩子换衣服。
 疼爱 | téng ài | to love dearly | 非常爱 | 奶奶最＿＿这个小孙女。
 `,
   },
@@ -283,7 +283,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Growing Up", "成长"],
     data: `
 成年 | chéng nián | to come of age | 长到法律规定的大人的年龄 | 在很多国家，十八岁就算＿＿了。 | 长大成人
-长大成人 | zhǎng dà chéng rén | to grow up | 长大，变成大人 | 一转眼，当年的小女孩已经＿＿了。 | 成年
+长大成人 | zhǎng dà chéng rén | to grow up | 发育完毕，能够自立 | 一转眼，当年的小女孩已经＿＿了。 | 成年
 未成年人 | wèi chéng nián rén | minor | 还没有成年的人 | 法律特别保护＿＿的权利。
 懂事 | dǒng shì | sensible | 明白道理，知道替别人着想 | 这个孩子很＿＿，常常帮妈妈做家务。 | 听话
 听话 | tīng huà | obedient | 照着长辈的话去做 | 小狗很＿＿，主人让它坐下它就坐下。 | 懂事
@@ -304,7 +304,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 当家 | dāng jiā | to run the household | 管理家里的事 | 在我们家，是妈妈＿＿，买什么都由她决定。
 勤俭 | qín jiǎn | hardworking and thrifty | 努力工作，节约用钱 | 爷爷奶奶一辈子＿＿，从来不浪费。
 拥有 | yōng yǒu | to possess | 有（很多或很重要的东西） | 他＿＿一个幸福的家庭。
-期盼 | qī pàn | to look forward to | 盼着 | 父母＿＿着在外地工作的孩子早点回家。
+期盼 | qī pàn | to look forward to | 心里一直想着、等着 | 父母＿＿着在外地工作的孩子早点回家。
 姑娘 | gū niang | girl | 年轻的女子 | 王家的＿＿考上了大学，全家人都很高兴。
 厉害 | lì hai | formidable | 很强；程度深 | 她一个人能说五种语言，真＿＿！
 `,
@@ -329,9 +329,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["The Village", "村庄"],
     data: `
 村庄 | cūn zhuāng | village | 农民住的地方 | 山脚下有一个小＿＿，住着三十多户人家。
-水井 | shuǐ jǐng | well | 从地下取水的井 | 以前村里人喝的水都是从＿＿里打上来的。
+水井 | shuǐ jǐng | well | 院子里往下挖、用桶打上清凉饮用液体的深洞 | 以前村里人喝的水都是从＿＿里打上来的。
 竹子 | zhú zi | bamboo | 一种中间空、长得很快的植物 | 熊猫最爱吃＿＿。
-竹林 | zhú lín | bamboo grove | 很多竹子长在一起的地方 | 房子后面有一片＿＿，风一来沙沙地响。
+竹林 | zhú lín | bamboo grove | 许多翠绿的空心长秆植物长在一起的地方 | 房子后面有一片＿＿，风一来沙沙地响。
 鸭子 | yā zi | duck | 嘴扁、会游泳的家禽 | 几只＿＿在水里游来游去。
 池塘 | chí táng | pond | 比较小的水池 | 院子后面有个小＿＿，里面有几条小鱼。
 泉水 | quán shuǐ | spring water | 从地下流出来的水 | 山里的＿＿又清又甜。
@@ -361,9 +361,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 树枝 | shù zhī | branch | 树上长出来的细的部分 | 一只小鸟站在＿＿上唱歌。 | 枝头 果树
 枝头 | zhī tóu | tip of a branch | 树枝的上面 | 秋天，＿＿上结满了红红的苹果。 | 树枝
 枝叶 | zhī yè | branches and leaves | 树枝和叶子 | 这些大树＿＿很多，下面很凉快。
-发芽 | fā yá | to sprout | 种子长出芽来 | 种子放进土里几天以后就＿＿了。
+发芽 | fā yá | to sprout | 种子冒出嫩苗 | 种子放进土里几天以后就＿＿了。
 桃子 | táo zi | peach | 一种圆圆的、皮上有毛的水果 | 这个＿＿又大又甜。
-桃花 | táo huā | peach blossom | 桃树开的花 | 三月，山上的＿＿都开了，一片粉红。
+桃花 | táo huā | peach blossom | 春天一种果树枝头开的粉红色朵儿 | 三月，山上的＿＿都开了，一片粉红。
 果园 | guǒ yuán | orchard | 种水果的地方 | 秋天，我们去＿＿里采苹果。
 果树 | guǒ shù | fruit tree | 结水果的树 | 爷爷在院子里种了一些＿＿，每年秋天都有水果吃。
 浇水 | jiāo shuǐ | to water | 给植物水 | 天气太热，每天都要给花＿＿。
@@ -441,7 +441,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 摆 | bǎi | to put | 放 | 桌子上＿＿着几本书。 | 摆放
 摆放 | bǎi fàng | to arrange | 有次序地放 | 商店里的东西根据种类＿＿，很好找。 | 摆
 铺 | pū | to spread | 把东西展开平放 | 妈妈在床上＿＿了一条新床单。
-中介 | zhōng jiè | agent | 帮两方介绍买卖的人或公司 | 他通过＿＿租到了一间房子。
+中介 | zhōng jiè | agent | 帮两方牵线做买卖的人或公司 | 他通过＿＿租到了一间房子。
 丰富 | fēng fù | abundant | 种类多，数量大 | 这家商店的东西很＿＿，什么都能买到。
 `,
   },
@@ -456,7 +456,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 超级 | chāo jí | super | 特别，非常 | 这家店的蛋糕＿＿好吃！
 邻里 | lín lǐ | neighbors | 住得近的人家 | 我们小区的＿＿关系很好，常常互相帮忙。
 地标 | dì biāo | landmark | 一个地方有代表性的建筑 | 这座大桥是这座城市的＿＿。
-广场舞 | guǎng chǎng wǔ | square dancing | 很多人在广场上一起跳的舞 | 每天晚上，很多老人在公园里跳＿＿。
+广场舞 | guǎng chǎng wǔ | square dancing | 很多人在公共空地上一起随音乐跳的健身活动 | 每天晚上，很多老人在公园里跳＿＿。
 大妈 | dà mā | auntie | 对年纪比较大的女人的客气的叫法 | 这位＿＿每天早上都在路口帮孩子们过马路。
 `,
   },
@@ -466,7 +466,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 肺 | fèi | lung | 人用来呼吸的器官 | 我们靠＿＿呼吸，吸烟会伤害它。
 肝 | gān | liver | 人体里分解有毒物质的器官 | ＿＿是人体里最重的内脏。
-胸口 | xiōng kǒu | chest | 胸的中间部分 | 他用手按着＿＿，觉得心跳得很快。
+胸口 | xiōng kǒu | chest | 身体前面、脖子下方正中间的部分 | 他用手按着＿＿，觉得心跳得很快。
 腰 | yāo | waist | 身体中部，肚子后面的部分 | 这条裤子的＿＿太大了，穿着往下掉。
 腹部 | fù bù | abdomen | 肚子 | 吃了不干净的东西以后，他觉得＿＿很不舒服。 | 胸口
 膝盖 | xī gài | knee | 大腿和小腿连接的地方 | 裤子在＿＿的地方破了一个洞。
@@ -482,13 +482,13 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 咳 | ké | to cough | 用力往外出气并发出声音 | 他感冒了，晚上一直＿＿个不停。 | 吐
 肿 | zhǒng | swollen | 皮肉鼓起来 | 他的脚受伤了，＿＿得穿不进鞋。
 头晕 | tóu yūn | dizzy | 觉得周围在转 | 他一整天没吃东西，站起来的时候觉得＿＿。 | 晕车
-晕车 | yùn chē | carsick | 坐车时头晕、想吐 | 她坐长途汽车容易＿＿，所以总是坐在前面。 | 头晕
+晕车 | yùn chē | carsick | 乘坐交通工具时头昏、想吐 | 她坐长途汽车容易＿＿，所以总是坐在前面。 | 头晕
 症状 | zhèng zhuàng | symptom | 生病时身体出现的不正常的情况 | 发烧和头疼是感冒常见的＿＿。
 吐 | tù | to vomit | 胃里的东西从嘴里出来 | 他吃了不新鲜的东西，＿＿了好几次。
 躺 | tǎng | to lie down | 身体平放在床上或地上 | 你不舒服就去床上＿＿一会儿吧。
 癌症 | ái zhèng | cancer | 一种很危险的病，身体里的细胞乱长 | 早发现、早治疗，很多＿＿是可以治好的。
 糖尿病 | táng niào bìng | diabetes | 一种血里的糖太多的病 | 他得了＿＿，吃东西要少放糖。
-腰疼 | yāo téng | backache | 腰部疼 | 他在电脑前坐了一整天，＿＿得站不直。
+腰疼 | yāo téng | backache | 身体中部后面那段发酸、难受 | 他在电脑前坐了一整天，＿＿得站不直。
 `,
   },
   {
@@ -498,11 +498,11 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 细菌 | xì jūn | bacteria | 很小的、只能用显微镜看到的生物 | 饭前要洗手，因为手上有很多＿＿。
 口罩 | kǒu zhào | face mask | 戴在嘴和鼻子上的东西 | 感冒的时候，出门最好戴上＿＿。
 输液 | shū yè | to have an IV drip | 把药水通过血管送进身体 | 他病得很重，在医院＿＿了三天。
-血液 | xuè yè | blood | 身体里红色的液体 | 心脏把＿＿送到全身。
+血液 | xuè yè | blood | 心脏推动、流遍全身的红色流体 | 心脏把＿＿送到全身。
 按时 | àn shí | on time | 根据规定的时间 | 吃药一定要＿＿，不能忘了。
 剂量 | jì liàng | dosage | 药的用量 | 孩子吃药的＿＿和大人不一样。
 牙齿 | yá chǐ | teeth | 牙 | 每天早晚刷牙，才能保护好＿＿。
-消炎 | xiāo yán | to reduce inflammation | 让发炎的地方好起来 | 医生给他开了一些＿＿药。
+消炎 | xiāo yán | to reduce inflammation | 让红肿发热的地方好起来 | 医生给他开了一些＿＿药。
 体温计 | tǐ wēn jì | thermometer | 量体温的东西 | 你好像发烧了，用＿＿量一下吧。
 `,
   },
@@ -514,7 +514,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 伸懒腰 | shēn lǎn yāo | to stretch oneself | 累了的时候把身体展开 | 坐了一上午，他站起来＿＿。
 跳绳 | tiào shéng | to skip rope | 一种跳过绳子的运动 | 下课以后，女孩子们在操场上＿＿。 | 慢跑
 绳子 | shéng zi | rope | 用来捆东西的长条 | 这根＿＿很结实，可以用来拉车。
-汗水 | hàn shuǐ | sweat | 身体出的汗 | 他跑完步，衣服都被＿＿打湿了。
+汗水 | hàn shuǐ | sweat | 天热或运动时从皮肤上冒出的咸咸的湿珠子 | 他跑完步，衣服都被＿＿打湿了。
 擦 | cā | to wipe | 用布等来回地抹 | 他跑完步，用纸＿＿了一下脸。
 扭伤 | niǔ shāng | to sprain | 关节转错方向受伤 | 他打篮球的时候＿＿了脚。
 脱 | tuō | to take off | 把衣服、鞋子等拿下来 | 进门以后，请先＿＿鞋。
@@ -525,7 +525,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Daily Habits", "作息和习惯"],
     data: `
 作息 | zuò xī | work and rest | 工作、学习和休息 | 放假的时候也要保持有规律的＿＿。
-早睡早起 | zǎo shuì zǎo qǐ | early to bed, early to rise | 晚上早点儿睡，早上早点儿起 | 爷爷每天＿＿，身体很好。
+早睡早起 | zǎo shuì zǎo qǐ | early to bed, early to rise | 夜里不熬夜，天亮就下床 | 爷爷每天＿＿，身体很好。
 生物钟 | shēng wù zhōng | body clock | 身体里控制睡觉和醒来时间的规律 | 坐飞机到了别的国家，＿＿一下子乱了。
 散步 | sàn bù | to take a walk | 随便走走 | 吃完晚饭，我们去河边＿＿。
 久坐 | jiǔ zuò | to sit for a long time | 坐很长时间不动 | ＿＿对身体不好，每过一个小时要站起来走走。
@@ -546,7 +546,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 主食 | zhǔ shí | staple food | 米饭、面条这样的主要食物 | 很多中国北方人喜欢把饺子和面条当＿＿。
 空腹 | kōng fù | on an empty stomach | 肚子里没有吃东西 | 这种药不能＿＿吃，要吃完饭再吃。
 饭后 | fàn hòu | after a meal | 吃完饭以后 | ＿＿不要马上跑步，最好休息一会儿。
-保健品 | bǎo jiàn pǐn | health supplement | 帮助保持健康的产品 | 很多＿＿并没有广告说的那么有用。
+保健品 | bǎo jiàn pǐn | health supplement | 号称能增强体质的补充类货物 | 很多＿＿并没有广告说的那么有用。
 卡路里 | kǎ lù lǐ | calorie | 计算食物热量的单位 | 一块蛋糕的＿＿比一个苹果高很多。
 有机 | yǒu jī | organic | 不用化学肥料种出来的 | 这家超市卖的＿＿蔬菜比较贵。
 `,
@@ -556,9 +556,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 卫生 | wèi shēng | hygiene | 干净，能预防疾病 | 饭店的厨房一定要注意＿＿。
 卫生间 | wèi shēng jiān | bathroom | 洗手、上厕所的房间 | 请问，＿＿在哪儿？
-洗手液 | xǐ shǒu yè | hand soap | 洗手用的液体 | 洗手的时候用点儿＿＿，能洗得更干净。
+洗手液 | xǐ shǒu yè | hand soap | 清洁双掌用的瓶装肥皂 | 洗手的时候用点儿＿＿，能洗得更干净。
 脏 | zāng | dirty | 不干净 | 他在外面玩了一天，衣服都＿＿了。
-擦干 | cā gān | to wipe dry | 把水擦掉 | 洗完手以后，要用纸把手＿＿。
+擦干 | cā gān | to wipe dry | 用毛巾把湿的地方抹得不再有水 | 洗完手以后，要用纸把手＿＿。
 病菌 | bìng jūn | germ | 让人生病的细菌 | 经常洗手可以减少＿＿的传播。
 传染病 | chuán rǎn bìng | infectious disease | 能从一个人传给别人的病 | 流感是一种＿＿，要注意预防。
 免疫 | miǎn yì | immunity | 身体能抵抗某种病，不再得这种病 | 疫苗能帮助身体建立对某种病的＿＿。 | 抵抗力
@@ -569,8 +569,8 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["First Aid", "急救"],
     data: `
-急救 | jí jiù | first aid | 遇到危险时马上进行的救护 | 学校请医生来教学生简单的＿＿知识。
-急救箱 | jí jiù xiāng | first-aid kit | 放急救用品的箱子 | 家里最好准备一个＿＿，放些常用的药。
+急救 | jí jiù | first aid | 伤病发生时就地马上进行的初步处理 | 学校请医生来教学生简单的＿＿知识。
+急救箱 | jí jiù xiāng | first-aid kit | 放危难时用的药品和纱布的盒子 | 家里最好准备一个＿＿，放些常用的药。
 创可贴 | chuāng kě tiē | adhesive bandage | 贴在小伤口上的东西 | 他的手指破了，贴上了一个＿＿。
 药片 | yào piàn | tablet | 一片一片的药 | 这种＿＿很小，很容易吃下去。 | 药水
 药水 | yào shuǐ | liquid medicine | 水一样的药 | 孩子不爱吃药片，医生就开了＿＿。 | 药片
@@ -584,10 +584,10 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Chinese and Western Medicine", "中医和西医"],
     data: `
-中医 | zhōng yī | traditional Chinese medicine | 中国传统的医学 | 他喜欢看＿＿，觉得中药对他有用。
+中医 | zhōng yī | traditional Chinese medicine | 我国传统的、讲阴阳和经络的治病学问 | 他喜欢看＿＿，觉得中药对他有用。
 西药 | xī yào | Western medicine | 按照西方医学做的药 | 这种病吃中药和＿＿都可以。
 草药 | cǎo yào | herbal medicine | 用植物做的药 | 奶奶在院子里种了几种＿＿。
-按摩 | àn mó | massage | 用手在身上按、推、揉 | 工作累了，去做个＿＿，身体会放松很多。 | 推拿
+按摩 | àn mó | massage | 用手在身上推、捏、揉 | 工作累了，去做个＿＿，身体会放松很多。 | 推拿
 推拿 | tuī ná | tuina (Chinese massage) | 中医用手治病的方法 | 他的腰疼，医生用＿＿给他治好了。 | 按摩
 偏方 | piān fāng | folk remedy | 民间流传的、没有经过科学证明的药方 | 生病要看医生，不要随便相信＿＿。
 保健 | bǎo jiàn | health care | 保护健康 | 爷爷很重视身体＿＿，每天都打太极拳。
@@ -599,16 +599,16 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Keeping Fit", "健身"],
     data: `
-健身操 | jiàn shēn cāo | aerobics | 锻炼身体的一种操 | 每天早上，很多人在广场上做＿＿。
+健身操 | jiàn shēn cāo | aerobics | 跟着音乐做的一套锻炼动作 | 每天早上，很多人在广场上做＿＿。
 快走 | kuài zǒu | brisk walking | 很快地走路 | 不喜欢跑步的人，可以试试＿＿。 | 骑行
 骑行 | qí xíng | cycling | 骑自行车出行 | 星期六他和朋友一起去郊外＿＿。
 球类 | qiú lèi | ball games | 用球的运动 | 足球、篮球都是＿＿运动。
 运动量 | yùn dòng liàng | amount of exercise | 运动的多少 | 他每天只走一千步，＿＿太少了。
-瘦身 | shòu shēn | to slim down | 让身体变瘦 | 为了＿＿，她每天晚上都去跑步。
+瘦身 | shòu shēn | to slim down | 减肥，让体形变苗条 | 为了＿＿，她每天晚上都去跑步。
 超重 | chāo zhòng | overweight | 重量超过标准 | 你的行李＿＿了，要多付钱。
 出汗 | chū hàn | to sweat | 皮肤里流出水来 | 天太热了，坐着不动也会＿＿。
 体育课 | tǐ yù kè | PE class | 学校里锻炼身体的课 | 今天下午有＿＿，记得穿运动鞋。
-摔倒 | shuāi dǎo | to fall over | 身体失去平衡倒在地上 | 路上有冰，小心别＿＿。
+摔倒 | shuāi dǎo | to fall over | 身体失去平衡跌在地上 | 路上有冰，小心别＿＿。
 `,
   },
   // Unit 5: Science and Discovery.
@@ -654,7 +654,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 惯性 | guàn xìng | inertia | 物体保持原来运动状态的性质 | 汽车突然停下的时候，因为＿＿，人会往前倒。
 斜面 | xié miàn | inclined plane | 跟地面不平的面 | 把重的箱子沿着＿＿推上去，比直接搬上去省力。
 牛顿 | niú dùn | Newton | 英国科学家，发现了万有引力定律 | 传说＿＿看到苹果落地，想到了万有引力。
-磁力 | cí lì | magnetic force | 磁铁吸铁的力 | 磁铁能吸住铁，是因为有＿＿。
+磁力 | cí lì | magnetic force | 吸铁石吸住铁钉的作用 | 磁铁能吸住铁，是因为有＿＿。
 `,
   },
   {
@@ -677,12 +677,12 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     data: `
 昆虫 | kūn chóng | insect | 身体分三部分、有六条腿的小动物 | 蜜蜂是一种＿＿，有六条腿。
 蜜蜂 | mì fēng | bee | 会采花蜜、会做蜂蜜的小虫子 | 花园里有很多＿＿在花上飞来飞去。 | 昆虫
-蜂蜜 | fēng mì | honey | 蜜蜂做的又甜又稠的东西 | 他喝茶的时候喜欢放一点儿＿＿。
+蜂蜜 | fēng mì | honey | 小昆虫采花酿成的又甜又稠的东西 | 他喝茶的时候喜欢放一点儿＿＿。
 鲸鱼 | jīng yú | whale | 生活在海里的最大的动物 | ＿＿虽然生活在海里，但它不是鱼。
 老鹰 | lǎo yīng | eagle | 眼睛很亮、会抓小动物的大鸟 | 一只＿＿在天上飞，看着地上的小动物。
 猴子 | hóu zi | monkey | 会爬树、样子有点像人的动物 | 动物园里的＿＿在树上跳来跳去。
 老虎 | lǎo hǔ | tiger | 身上有黑色条纹的大型猫科动物 | ＿＿是猫科动物中体形最大的一种。
-产卵 | chǎn luǎn | to lay eggs | 动物生下卵 | 有些鱼每年都会游回出生的河里＿＿。
+产卵 | chǎn luǎn | to lay eggs | 鸟、鱼、虫子生下蛋 | 有些鱼每年都会游回出生的河里＿＿。
 幼虫 | yòu chóng | larva | 昆虫刚从卵里出来时的样子 | 很多昆虫的＿＿和长大以后的样子完全不一样。
 恐龙 | kǒng lóng | dinosaur | 很久以前生活在地球上的大型爬行动物 | ＿＿在六千多万年前就灭绝了。
 `,
@@ -697,7 +697,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 铜 | tóng | copper | 一种红色的金属 | ＿＿很容易导电，所以电线里常用它。
 化石 | huà shí | fossil | 古代生物留在石头里的样子 | 科学家在这里发现了恐龙的＿＿。
 地质 | dì zhì | geology | 地球的结构和变化 | 这位＿＿学家研究这里的山已经二十年了。
-青铜 | qīng tóng | bronze | 铜和别的金属混合成的金属 | 中国古代用＿＿做了很多器物。 | 铜
+青铜 | qīng tóng | bronze | 古代常用的一种由锡和红色金属熔成的合金 | 中国古代用＿＿做了很多器物。 | 铜
 灰色 | huī sè | gray | 黑和白中间的颜色 | 这种石头是＿＿的，不黑也不白。
 金子 | jīn zi | gold | 一种黄色的、很贵的金属 | 这块手表是用＿＿做的，所以很贵。
 `,
@@ -713,7 +713,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 获奖 | huò jiǎng | to win a prize | 得到奖 | 这部电影在国际上多次＿＿。
 诺贝尔奖 | nuò bèi ěr jiǎng | Nobel Prize | 世界上很有名的科学和文学奖 | 居里夫人两次获得了＿＿。
 假说 | jiǎ shuō | hypothesis | 还没有被证明的科学说法 | 这个＿＿还需要更多的实验来证明。 | 推测
-突破 | tū pò | breakthrough | 打破原来的限制，有很大的进步 | 这项研究取得了重大＿＿。
+突破 | tū pò | breakthrough | 打开原来的限制，有很大的进步 | 这项研究取得了重大＿＿。
 推测 | tuī cè | to infer | 根据已知的东西去想 | 科学家根据化石＿＿，这种动物会飞。
 `,
   },
@@ -723,7 +723,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 胶水 | jiāo shuǐ | glue | 能把东西粘在一起的液体 | 我用＿＿把两张纸贴在一起。
 氢气 | qīng qì | hydrogen | 一种没有颜色、非常轻的气体 | ＿＿是最轻的气体。
 灰尘 | huī chén | dust | 很细的土 | 很久没打扫了，桌子上都是＿＿。
-生锈 | shēng xiù | to rust | 金属表面长出锈 | 铁放在潮湿的地方容易＿＿。
+生锈 | shēng xiù | to rust | 铁器表面变得红褐、斑驳 | 铁放在潮湿的地方容易＿＿。
 清晰 | qīng xī | clear | 清楚 | 用显微镜可以＿＿地看到细胞。
 接触 | jiē chù | to come into contact with | 碰到 | 做实验的时候，手不要直接＿＿这种液体。
 斜 | xié | slanting | 不正 | 这张照片放＿＿了，往右边转一点。
@@ -769,19 +769,19 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 寺庙 | sì miào | temple | 供奉佛像的地方 | 山上有一座古老的＿＿，每天早上都能听到钟声。
 宝塔 | bǎo tǎ | pagoda | 一层一层、上面尖尖的高建筑 | 河边有一座七层的＿＿。
 佛教 | fó jiào | Buddhism | 一种从古代印度传来的宗教 | ＿＿大约在两千年前从印度传到了中国。
-佛像 | fó xiàng | statue of the Buddha | 佛的像 | 石窟里有很多大大小小的＿＿。
+佛像 | fó xiàng | statue of the Buddha | 寺院里供奉的菩萨雕塑 | 石窟里有很多大大小小的＿＿。
 和尚 | hé shang | Buddhist monk | 在寺庙里修行的男子 | 寺里的＿＿每天很早就起床读经。
 宫殿 | gōng diàn | palace | 皇帝住的高大的房子 | 故宫是明清两代皇帝住的＿＿。 | 大殿
-大殿 | dà diàn | main hall | 寺庙或宫殿里最主要的大房子 | 寺庙的＿＿里有一座很大的佛像。
-少林寺 | shào lín sì | Shaolin Temple | 河南的一座以武术出名的寺庙 | ＿＿的和尚会功夫，在世界上很有名。
+大殿 | dà diàn | main hall | 寺庙或皇宫里最主要的正屋 | 寺庙的＿＿里有一座很大的佛像。
+少林寺 | shào lín sì | Shaolin Temple | 河南嵩山一座以武术出名的古刹 | ＿＿的和尚会功夫，在世界上很有名。
 石窟 | shí kū | grotto | 在山上开出来的洞，里面常有佛像 | 这里的＿＿是一千多年前开出来的。 | 莫高窟
-莫高窟 | mò gāo kū | Mogao Caves | 中国西北一处有名的石窟 | ＿＿在中国西北，里面有很多一千多年前的画。
+莫高窟 | mò gāo kū | Mogao Caves | 甘肃敦煌一处有名的石洞群，壁画很多 | ＿＿在中国西北，里面有很多一千多年前的画。
 `,
   },
   {
     theme: ["Pottery, Porcelain and Tea", "陶瓷和茶"],
     data: `
-陶瓷 | táo cí | ceramics | 陶器和瓷器 | 这家博物馆收藏了很多古代的＿＿。 | 瓷器 陶器 青花瓷
+陶瓷 | táo cí | ceramics | 用黏土烧制的器皿 | 这家博物馆收藏了很多古代的＿＿。 | 瓷器 陶器 青花瓷
 瓷器 | cí qì | porcelain | 用特别的土烧成的、很细很硬的器物 | 中国的＿＿很早就卖到了世界各地。 | 陶瓷
 陶器 | táo qì | pottery | 用泥土烧成的器物 | 考古学家在这里发现了七千年前的＿＿。 | 陶瓷
 青花瓷 | qīng huā cí | blue-and-white porcelain | 白底蓝花的瓷器 | 这个白色的瓶子上画着蓝色的花，是＿＿。
@@ -796,11 +796,11 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Silk and Folk Arts", "丝绸和民间艺术"],
     data: `
-丝绸 | sī chóu | silk | 用丝织成的又软又亮的布 | 中国是最早生产＿＿的国家。
+丝绸 | sī chóu | silk | 用蚕吐出的细线织成的又软又亮的料子 | 中国是最早生产＿＿的国家。
 丝绸之路 | sī chóu zhī lù | the Silk Road | 古代连接中国和西方的贸易道路 | 两千多年前，商人们沿着＿＿把中国的东西运到西方。
-刺绣 | cì xiù | embroidery | 用针线在布上绣出图案 | 这件衣服上的＿＿非常漂亮，是手工做的。 | 绣花
+刺绣 | cì xiù | embroidery | 用针线在布上缝出图案 | 这件衣服上的＿＿非常漂亮，是手工做的。 | 绣花
 绣花 | xiù huā | to embroider flowers | 在布上绣出花 | 奶奶年轻的时候很会＿＿。 | 刺绣
-锦绣 | jǐn xiù | splendid | 好看，像锦和绣一样 | 这里山清水秀，真是一片＿＿河山。
+锦绣 | jǐn xiù | splendid | 华美，像彩色的织品一样 | 这里山清水秀，真是一片＿＿河山。
 唐装 | táng zhuāng | Tang-style jacket | 一种中国传统样式的上衣 | 过年的时候，爷爷穿上了红色的＿＿。
 中国结 | zhōng guó jié | Chinese knot | 用红绳编成的传统手工艺品 | 这个＿＿是奶奶用一根长长的红绳编出来的。
 年画 | nián huà | New Year picture | 过年时贴的、表示吉祥的画 | 过年的时候，家家户户都贴＿＿和春联。
@@ -811,10 +811,10 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Ancient China", "古代中国"],
     data: `
-秦朝 | qín cháo | the Qin dynasty | 中国古代第一个统一的王朝 | ＿＿只有十五年就灭亡了。
+秦朝 | qín cháo | the Qin dynasty | 始皇帝建立的、中国第一个统一的大帝国 | ＿＿只有十五年就灭亡了。
 秦始皇 | qín shǐ huáng | the First Emperor of Qin | 中国第一个皇帝 | ＿＿是第一个叫自己“皇帝”的人。
-甲骨文 | jiǎ gǔ wén | oracle-bone script | 刻在龟甲和兽骨上的古代文字 | 目前发现的最早的成熟汉字是＿＿。
-青铜器 | qīng tóng qì | bronze ware | 用青铜做的器物 | 博物馆里的这件＿＿已经有三千年了。
+甲骨文 | jiǎ gǔ wén | oracle-bone script | 刻在龟壳和牛肩胛上的商代字 | 目前发现的最早的成熟汉字是＿＿。
+青铜器 | qīng tóng qì | bronze ware | 古代用锡合金铸的鼎、爵等礼具 | 博物馆里的这件＿＿已经有三千年了。
 竹简 | zhú jiǎn | bamboo slips | 古代写字用的竹片 | 在纸出现以前，人们常常把字写在＿＿上。
 科举 | kē jǔ | imperial examinations | 古代通过考试选官员的制度 | ＿＿考试在中国有一千三百多年的历史。
 状元 | zhuàng yuán | top scorer | 科举考试中的第一名 | 他考了全省第一名，大家都叫他“＿＿”。
@@ -827,7 +827,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Jade, Crafts and Relics", "玉器、手艺和文物"],
     data: `
 玉 | yù | jade | 一种好看、光滑的石头 | 中国人自古就喜欢＿＿，认为它代表美好的品德。 | 玉器
-玉器 | yù qì | jade ware | 用玉做的东西 | 博物馆里有一件三千年前的＿＿，做得非常精美。
+玉器 | yù qì | jade ware | 用温润的美石雕刻的东西 | 博物馆里有一件三千年前的＿＿，做得非常精美。
 工匠 | gōng jiàng | craftsman | 有手艺的工人 | 这座桥是古代的＿＿们一块石头一块石头建起来的。 | 手艺人
 手艺 | shǒu yì | craftsmanship | 用手做东西的技术 | 他做面条的＿＿是跟爷爷学的。
 手艺人 | shǒu yì rén | craftsperson | 靠手艺生活的人 | 老街上有很多＿＿，有的会做灯笼，有的会剪纸。 | 工匠
@@ -845,12 +845,12 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 道家 | dào jiā | Daoism | 老子、庄子开创的学派 | 老子是＿＿的代表人物。
 圣人 | shèng rén | sage | 品德和智慧最高的人 | 古代很多人把孔子叫做“＿＿”。
 神圣 | shén shèng | sacred | 非常重要、不能随便对待的 | 对很多人来说，这座山是＿＿的地方。
-孝道 | xiào dào | filial piety | 孝敬父母的道理 | 中国传统文化很重视＿＿。
+孝道 | xiào dào | filial piety | 子女敬爱、奉养父母的规矩 | 中国传统文化很重视＿＿。
 仁 | rén | benevolence | 对人有爱心 | 孔子认为“＿＿”就是爱人。
 家训 | jiā xùn | family precepts | 长辈留给后代的做人的道理 | 他家的＿＿是“多读书，做好人”。
 中华 | zhōng huá | China (as a civilization) | 中国和中国文化 | ＿＿文化有几千年的历史。 | 华夏
 华夏 | huá xià | Huaxia | 中国古代的名字 | “＿＿”是中国古代的一个名字。 | 中华
-孔庙 | kǒng miào | Confucian temple | 纪念孔子的庙 | 很多城市都有＿＿，是纪念孔子的地方。
+孔庙 | kǒng miào | Confucian temple | 纪念儒家创始人的祠堂 | 很多城市都有＿＿，是纪念孔子的地方。
 `,
   },
   {
@@ -859,8 +859,8 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 楷书 | kǎi shū | regular script | 一种工整的汉字字体 | 学书法的人一般先学＿＿。
 书法家 | shū fǎ jiā | calligrapher | 字写得特别好的艺术家 | 这位＿＿写的字被很多人收藏。
 国画 | guó huà | traditional Chinese painting | 中国传统的绘画 | ＿＿常常用毛笔和墨在纸上画。 | 水墨画
-山水画 | shān shuǐ huà | landscape painting | 画山和水的中国画 | 这张＿＿画的是黄山的风景。 | 国画 水墨画
-水墨画 | shuǐ mò huà | ink-wash painting | 只用墨和水画的画 | ＿＿只有黑白两种颜色，却很有味道。 | 国画
+山水画 | shān shuǐ huà | landscape painting | 描绘峰峦河流的传统笔墨作品 | 这张＿＿画的是黄山的风景。 | 国画 水墨画
+水墨画 | shuǐ mò huà | ink-wash painting | 只用黑色颜料调和后绘成的传统作品 | ＿＿只有黑白两种颜色，却很有味道。 | 国画
 毛笔 | máo bǐ | writing brush | 用动物的毛做的笔 | 写书法要用＿＿。
 宣纸 | xuān zhǐ | Xuan paper | 写字画画用的一种好纸 | 他在＿＿上写了一个大大的“福”字。
 印章 | yìn zhāng | seal | 刻着名字、可以印在纸上的东西 | 画画完以后，画家在画上盖了自己的＿＿。
@@ -907,7 +907,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 对联 | duì lián | couplet | 写在纸上、贴在门两边的两句话 | 春节的时候，家家户户都在门上贴＿＿。
 围棋 | wéi qí | go (the board game) | 一种用黑白棋子下的棋 | ＿＿起源于中国，已经有几千年的历史。
 古都 | gǔ dū | ancient capital | 古代的首都 | 西安是有名的＿＿，很多朝代都在这里建都。
-周围 | zhōu wéi | surroundings | 四周 | 这座古塔＿＿有很多老房子。
+周围 | zhōu wéi | surroundings | 四面，环绕着中心的地方 | 这座古塔＿＿有很多老房子。
 范围 | fàn wéi | scope | 一定的界限 | 这次考试的＿＿是前五课。
 包围 | bāo wéi | to surround | 从四面围住 | 古城被一条河＿＿着。
 烂 | làn | rotten | 坏了 | 这个苹果放得太久，已经＿＿了。

@@ -6,6 +6,7 @@
 import { type Text, type TopicDef, t } from "@ga/content";
 import { type ChoiceItem, choiceGenerator, joinPinyin, point, spokenSyllables, zhQuote } from "@ga/subject-chinese";
 
+import { masked } from "../level-1/kit.ts";
 import { type Clue, clueOf } from "./clues.ts";
 
 /** Word is a word with its reading, meaning, two sentences that use it, a near-synonym and an antonym. */
@@ -67,6 +68,8 @@ export interface WordSpec {
   readonly words: readonly Word[];
   /** clues are the clues of the gap sentences, by clueKey; every sentence of the batch has one. */
   readonly clues: ReadonlyMap<string, Clue>;
+  /** earlier are the words of the batches before this one, offered where a meaning holds a character of its word. */
+  readonly earlier?: readonly Word[];
 }
 
 /** SETS is how many sets of wrong options each item is asked with. */
@@ -86,10 +89,24 @@ export function wordTopic(spec: WordSpec): TopicDef {
   const all = new Set(words.flatMap((w) => [w.text, w.synonym, w.antonym]));
   if (all.size !== words.length * 3) throw new Error(`${spec.id}: a word, near-synonym or antonym appears twice`);
   const byText = new Map(words.map((w) => [w.text, w]));
+  const earlier = spec.earlier ?? [];
+  const known = new Map([...earlier, ...words].map((w) => [w.text, w]));
   const sets = words.map((_, i) => neighbours(words, i));
   const rounds = Array.from({ length: SETS }, (_, k) => k);
   const meaningBank: readonly ChoiceItem[] = rounds.flatMap((k) =>
-    words.map((word, i): ChoiceItem => [word.meaning["zh-CN"], word.text, sets[i]![k]!.map((o) => o.text)]),
+    words.map(
+      (word, i): ChoiceItem => [
+        word.meaning["zh-CN"],
+        word.text,
+        // A meaning that holds a character of its word is matched against words that hold it too, from this batch or before.
+        masked(
+          word.text,
+          word.meaning["zh-CN"],
+          sets[i]![k]!.map((o) => o.text),
+          () => [...words, ...earlier].filter((o) => o !== word).map((o) => o.text),
+        ),
+      ],
+    ),
   );
   // A sentence is asked against the other words of the batch that cannot fill its gap, four sets of three.
   const clueAt = new Map<string, Clue>();
@@ -131,8 +148,8 @@ export function wordTopic(spec: WordSpec): TopicDef {
   const useList = words.map((w) => `- ${w.sentences[0].replace(GAP, `**${w.text}**`)}`).join("\n");
   const relationList = words.map((w) => `- **${w.text}**：近义词“${w.synonym}”，反义词“${w.antonym}”`).join("\n");
   const relationListEn = words.map((w) => `- **${w.text}**: near-synonym ${w.synonym}, antonym ${w.antonym}`).join("\n");
-  const meaningOf = (text: string): string => byText.get(text)?.meaning["zh-CN"] ?? "";
-  const meaningOfEn = (text: string): string => byText.get(text)?.meaning.en ?? "";
+  const meaningOf = (text: string): string => known.get(text)?.meaning["zh-CN"] ?? "";
+  const meaningOfEn = (text: string): string => known.get(text)?.meaning.en ?? "";
   const first = words[0]!;
   const mate = words[1]!;
   const firstClue = clueAt.get(first.sentences[0])!;

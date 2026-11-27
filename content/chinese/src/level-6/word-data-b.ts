@@ -10,7 +10,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 报道 | bào dào | to report; report | 通过报纸、电视等把新闻告诉大家 | 这家报纸＿＿了昨天的大雨。
 头条 | tóu tiáo | headline story | 报纸第一版或网站最上面最重要的新闻 | 这件事上了今天各大网站的＿＿。
-新闻稿 | xīn wén gǎo | press release | 写好准备发出去的新闻文字 | 公司把＿＿发给了几家报社。
+新闻稿 | xīn wén gǎo | press release | 写好准备发给媒体的报道文字 | 公司把＿＿发给了几家报社。
 现场 | xiàn chǎng | scene; on the spot | 事情发生的地方 | 记者第一时间来到了＿＿。
 访谈 | fǎng tán | interview | 采访和谈话 | 这期节目是一个＿＿，主持人和一位科学家聊了一个小时。
 报社 | bào shè | newspaper office | 编辑、出版报纸的单位 | 她大学毕业后在一家＿＿当记者。
@@ -42,7 +42,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 发帖 | fā tiě | to post | 在网上发表文章 | 他在网上＿＿，问大家去北京旅行要准备什么。 | 跟帖
 跟帖 | gēn tiě | to reply to a post | 在别人的文章后面发表意见 | 看了这个帖子，很多人在下面＿＿，说出自己的看法。 | 发帖
 弹幕 | dàn mù | bullet comments | 看视频时在画面上飞过的评论 | 看视频的时候，屏幕上飞过很多＿＿。
-热搜 | rè sōu | trending searches | 网上搜索最多的话题 | 这件事一下子上了＿＿，很多人都看到了。
+热搜 | rè sōu | trending searches | 网上查找最多的话题 | 这件事一下子上了＿＿，很多人都看到了。
 博主 | bó zhǔ | blogger | 在网上发文章、视频的人 | 这位美食＿＿每周发一个做菜的视频。
 点评 | diǎn píng | to comment on | 评论，指出好的和不好的地方 | 老师逐一＿＿了每个同学的作文。 | 议论
 争议 | zhēng yì | controversy | 不同意见的争论 | 这部电影的结局很有＿＿，有人喜欢，有人不喜欢。
@@ -167,17 +167,17 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 余额 | yú é | balance | 账户里剩下的钱 | 买东西以前，他先看了看卡里的＿＿。
 扫码 | sǎo mǎ | to scan a code | 用手机扫二维码 | 现在在中国买东西，大部分人都用手机＿＿付款。
 柜台 | guì tái | counter | 银行或商店里办事、卖东西的台子 | 他在银行的＿＿前排队存钱。
-柜员 | guì yuán | bank clerk | 在银行柜台工作的人 | 他在银行当＿＿，每天帮顾客存钱、取钱。
+柜员 | guì yuán | bank clerk | 在银行窗口办业务的工作者 | 他在银行当＿＿，每天帮顾客存钱、取钱。
 发票 | fā piào | invoice; receipt | 买东西或付钱以后拿到的正式单据 | 公司报销的时候需要＿＿。
 `,
   },
   {
     theme: ["Shopping and Prices", "购物和价格"],
     data: `
-特价 | tè jià | special price | 特别降低的价钱 | 这件衣服是＿＿，只卖五十块。
-原价 | yuán jià | original price | 原来的价钱 | 这本书＿＿一百块，现在打八折。
+特价 | tè jià | special price | 大幅降低的售卖金额 | 这件衣服是＿＿，只卖五十块。
+原价 | yuán jià | original price | 打折以前要付的钱数 | 这本书＿＿一百块，现在打八折。
 标价 | biāo jià | marked price | 商品上标出的价钱 | 商店里每件商品上都贴着＿＿。
-性价比 | xìng jià bǐ | value for money | 质量和价钱的比 | 这台电脑价钱不贵，质量又好，＿＿很高。
+性价比 | xìng jià bǐ | value for money | 东西好坏和花费对照起来是否划算 | 这台电脑价钱不贵，质量又好，＿＿很高。
 物美价廉 | wù měi jià lián | good and cheap | 东西好，价钱又低 | 这家小店的东西＿＿，顾客很多。
 廉价 | lián jià | cheap | 价钱低的 | 这种＿＿的塑料玩具很容易坏。
 贵重 | guì zhòng | valuable | 价值高的 | 请不要把＿＿物品放在车里。
@@ -249,7 +249,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Offers and Members", "优惠和会员"],
     data: `
-优惠券 | yōu huì quàn | coupon | 买东西时可以少付钱的券 | 用这张＿＿，可以少付二十块。
+优惠券 | yōu huì quàn | coupon | 买东西时可以少付钱的凭证 | 用这张＿＿，可以少付二十块。
 赠品 | zèng pǐn | free gift | 买东西时送的东西 | 买这台电视，商店还送一个小音箱作为＿＿。
 赠送 | zèng sòng | to give as a gift | 送给 | 这本书是作者＿＿给学校图书馆的。
 会员 | huì yuán | member | 某个团体或组织的成员 | 他办了这家健身房的＿＿卡。
@@ -258,7 +258,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 换货 | huàn huò | to exchange goods | 把买的东西换成别的 | 鞋子小了一号，他拿到商店去＿＿。 | 退款
 保修 | bǎo xiū | warranty | 在一定时间内免费修理 | 这台冰箱＿＿三年，坏了可以免费修。
 收据 | shōu jù | receipt | 收到钱以后写给对方的证明 | 交完学费，学校给了他一张＿＿。
-礼券 | lǐ quàn | gift voucher | 可以当钱用来买东西的券 | 生日那天，朋友送了她一张书店的＿＿。 | 优惠券
+礼券 | lǐ quàn | gift voucher | 可以当现金用来买东西的凭证 | 生日那天，朋友送了她一张书店的＿＿。 | 优惠券
 `,
   },
   {
@@ -285,7 +285,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 老同学 | lǎo tóng xué | old schoolmate | 以前一起上学的人 | 毕业二十年后，他在街上遇到了一位＿＿。 | 校友
 校友 | xiào yǒu | alumnus | 同一个学校毕业的人 | 这位著名科学家是我们学校的＿＿。 | 老同学
 无话不谈 | wú huà bù tán | to share everything | 什么话都可以说 | 我们俩是好朋友，在一起＿＿。
-志同道合 | zhì tóng dào hé | like-minded | 理想和志向相同 | 他在大学里找到了几个＿＿的朋友，一起做科学研究。
+志同道合 | zhì tóng dào hé | like-minded | 理想相近，想法一致 | 他在大学里找到了几个＿＿的朋友，一起做科学研究。
 共同语言 | gòng tóng yǔ yán | common ground | 相同的兴趣和想法 | 我们都喜欢足球，很有＿＿。
 结识 | jié shí | to get to know | 跟人认识并开始来往 | 在夏令营里，他＿＿了很多新朋友。
 义气 | yì qi | loyalty to friends | 为了朋友愿意承担风险的感情 | 他很讲＿＿，朋友有困难他一定帮忙。
@@ -400,7 +400,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Admiration and Distance", "敬佩和疏远"],
     data: `
-敬佩 | jìng pèi | to esteem | 尊敬，佩服 | 他为别人做了这么多好事，大家都很＿＿他。 | 佩服
+敬佩 | jìng pèi | to esteem | 打心底里尊重、服气 | 他为别人做了这么多好事，大家都很＿＿他。 | 佩服
 佩服 | pèi fú | to admire | 觉得别人很了不起 | 他能用三种语言演讲，我真＿＿他。 | 敬佩
 冷漠 | lěng mò | indifferent | 对人对事不关心 | 看到别人有困难，我们不能＿＿，应该主动帮忙。
 疏远 | shū yuǎn | to drift apart | 关系变得不亲近 | 搬家以后，他和老朋友渐渐＿＿了。
@@ -420,8 +420,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 舞剧 | wǔ jù | dance drama | 用舞蹈表演故事的戏剧 | 这部＿＿没有一句台词，演员全靠跳舞讲故事。
 音乐剧 | yīn yuè jù | musical | 有唱歌、跳舞和说话的戏剧 | 这部＿＿里有唱歌，有跳舞，也有对话。 | 歌剧
 儿童剧 | ér tóng jù | children's play | 给孩子看的戏剧 | 这部＿＿很受小朋友欢迎，很多爸爸妈妈都带孩子来看。 | 木偶戏
-木偶戏 | mù ǒu xì | puppet show | 用木头做的小人表演的戏 | 演员在幕后用线拉着木头小人，表演了一场＿＿。
-皮影戏 | pí yǐng xì | shadow play | 用灯光把皮做的人影照在白布上的戏 | ＿＿是用灯光把小人的影子照在白布上表演的。
+木偶戏 | mù ǒu xì | puppet show | 用提线小人表演的剧目 | 演员在幕后用线拉着木头小人，表演了一场＿＿。
+皮影戏 | pí yǐng xì | shadow play | 用灯光把刻好的人形投在白布上演的剧目 | ＿＿是用灯光把小人的影子照在白布上表演的。
 马戏 | mǎ xì | circus | 动物和杂技表演 | 在＿＿表演中，小狗会跳绳，小熊会骑自行车。
 小品 | xiǎo pǐn | comedy sketch | 短小的喜剧表演 | 春节晚会上的＿＿让观众笑个不停。
 昆曲 | kūn qǔ | Kunqu opera | 中国很古老的一种戏曲，起源于江苏 | ＿＿是中国最古老的戏曲之一，已经有六百年左右的历史。
@@ -453,7 +453,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 鼓手 | gǔ shǒu | drummer | 在乐队里打鼓的人 | 他是乐队的＿＿，每次演出都坐在最后面。
 打鼓 | dǎ gǔ | to play the drums | 敲鼓 | 他在乐队里负责＿＿。
 乐谱 | yuè pǔ | sheet music | 记录音乐的书或纸 | 演奏以前，他先看了看＿＿。
-音符 | yīn fú | musical note | 记录音的符号 | 这首曲子的每个＿＿他都记得清清楚楚。
+音符 | yīn fú | musical note | 乐谱上表示高低和长短的小记号 | 这首曲子的每个＿＿他都记得清清楚楚。
 旋律 | xuán lǜ | melody | 音乐的调子 | 这首歌的＿＿很美，听一遍就记住了。
 谱曲 | pǔ qǔ | to set to music | 给歌词写音乐 | 这首诗被音乐家＿＿以后，成了一首流行歌曲。
 `,
@@ -479,7 +479,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 配角 | pèi jué | supporting role | 戏里不是最重要的角色 | 他在这部电影里演一个＿＿，只出现了五分钟。 | 反派
 扮演 | bàn yǎn | to play (a role) | 在戏里演某个人物 | 她在这部电影里＿＿一位老师。
 化妆 | huà zhuāng | to put on make-up | 用颜色、粉等让脸更好看或变样子 | 演员上台前要先＿＿。 | 打扮
-化妆师 | huà zhuāng shī | make-up artist | 专门给人化妆的人 | ＿＿只用了半个小时，就把年轻演员变成了一位老人。
+化妆师 | huà zhuāng shī | make-up artist | 专门给演员打扮面容的人 | ＿＿只用了半个小时，就把年轻演员变成了一位老人。
 打扮 | dǎ ban | to dress up | 让外表更好看 | 参加晚会以前，她把自己＿＿得很漂亮。
 装扮 | zhuāng bàn | to disguise oneself as | 化妆成另一个人的样子 | 他＿＿成一位老爷爷，谁也没认出他来。 | 打扮
 小丑 | xiǎo chǒu | clown | 用好笑的动作逗人笑的演员 | 马戏团的＿＿戴着红鼻子，逗得孩子们哈哈大笑。
@@ -495,7 +495,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 嗓音 | sǎng yīn | voice | 说话或唱歌的声音 | 这位歌手的＿＿很特别，一听就知道是她。 | 嗓子
 唱腔 | chàng qiāng | style of singing (opera) | 戏曲里唱的调子 | 京剧的＿＿很特别，外国人第一次听常常觉得很新鲜。
 高音 | gāo yīn | high note | 很高的音 | 她唱到最高的那个＿＿时，大家都鼓起掌来。
-低音 | dī yīn | low note; bass | 很低的音 | 他的声音很低，在合唱团里唱＿＿。
+低音 | dī yīn | low note; bass | 很沉、很粗的嗓门或乐声 | 他的声音很低，在合唱团里唱＿＿。
 走调 | zǒu diào | to sing off-key | 唱歌时音不准 | 他唱歌常常＿＿，大家听了都笑了。
 舞姿 | wǔ zī | dancer's posture | 跳舞的样子 | 她的＿＿很优美，大家都看得入迷了。 | 姿势
 姿势 | zī shì | posture | 身体的样子 | 写字的时候，要保持正确的＿＿。
@@ -530,7 +530,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 魔术师 | mó shù shī | magician | 表演魔术的人 | ＿＿从帽子里变出了一只小鸟。
 变脸 | biàn liǎn | face-changing | 川剧里很快换脸谱的表演 | 四川戏里的＿＿表演很神奇，演员一转头就换了一张脸。
 魔法 | mó fǎ | magic (in stories) | 故事里神奇的力量 | 在这个童话里，一位老人用＿＿把石头变成了金子。 | 魔术
-舞蹈家 | wǔ dǎo jiā | dancer (artist) | 跳舞很好的艺术家 | 她从小学跳舞，后来成了一位有名的＿＿。
+舞蹈家 | wǔ dǎo jiā | dancer (artist) | 擅长跳芭蕾、民族风等形体表演的艺术工作者 | 她从小学跳舞，后来成了一位有名的＿＿。
 `,
   },
   {
@@ -557,7 +557,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 纬度 | wěi dù | latitude | 地球上南北方向位置的度数 | 赤道的＿＿是零度。
 赤道 | chì dào | the equator | 地球上离南北两极一样远的一圈线 | ＿＿附近的地方一年四季都很热。
 北半球 | běi bàn qiú | northern hemisphere | 赤道以北的半个地球 | 中国在＿＿，十二月是冬天。
-南半球 | nán bàn qiú | southern hemisphere | 赤道以南的半个地球 | 澳大利亚在＿＿，十二月正是夏天。
+南半球 | nán bàn qiú | southern hemisphere | 赤道以下的那一侧，澳大利亚就在那里 | 澳大利亚在＿＿，十二月正是夏天。
 地球仪 | dì qiú yí | globe | 地球的模型 | 老师转动＿＿，告诉我们中国在哪里。
 方向感 | fāng xiàng gǎn | sense of direction | 分辨方向的能力 | 他的＿＿很好，在陌生的城市也不会迷路。
 方位 | fāng wèi | bearings | 东西南北的方向和位置 | 他看了看太阳，判断出了自己所在的＿＿。
@@ -571,9 +571,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 盆地 | pén dì | basin | 四周高、中间低的地方 | 四川＿＿四周都是山，中间比较低。
 丘陵 | qiū líng | hills | 连在一起的小山 | 这一带都是不太高的＿＿，很适合种茶。
 山脉 | shān mài | mountain range | 连成一大片的山 | 喜马拉雅＿＿有世界上最高的山峰。
-峡谷 | xiá gǔ | gorge | 两边是很陡的山、中间很深的谷 | 河水在两座大山之间流过，形成了一条很深的＿＿。
+峡谷 | xiá gǔ | gorge | 两边是陡峭的山、中间又深又窄的沟 | 河水在两座大山之间流过，形成了一条很深的＿＿。
 海拔 | hǎi bá | altitude | 高出海平面的高度 | 这座城市的＿＿很高，刚来的人可能会头疼。
-黄土高原 | huáng tǔ gāo yuán | the Loess Plateau | 中国北方一个满是黄土的高原 | ＿＿上的土是黄色的，下大雨时很容易被水冲走。
+黄土高原 | huáng tǔ gāo yuán | the Loess Plateau | 陕西、山西一带海拔多在一千米以上、覆盖着厚厚泥沙的地区 | ＿＿上的土是黄色的，下大雨时很容易被水冲走。
 青藏高原 | qīng zàng gāo yuán | the Tibetan Plateau | 中国西南部世界上最高的高原 | ＿＿是世界上海拔最高的高原。
 山腰 | shān yāo | mountainside | 山顶和山脚中间的地方 | 我们爬到＿＿就累了，休息了一会儿才继续往上爬。
 山脚 | shān jiǎo | foot of a mountain | 山的最下面 | 这个小村子就在＿＿下，门前有一条小河。
@@ -603,7 +603,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 对岸 | duì àn | the opposite bank | 河、湖、海的那一边 | 河的＿＿是一片树林。
 上岸 | shàng àn | to go ashore | 从水里或船上到陆地上 | 船停好以后，乘客们一个接一个＿＿了。
 停泊 | tíng bó | to lie at anchor | 船停在某个地方 | 很多渔船＿＿在港口里。
-港湾 | gǎng wān | harbour | 可以停船的海湾 | 这个＿＿风平浪静，渔船都喜欢停在这里。
+港湾 | gǎng wān | harbour | 可以停船避风的海边码头 | 这个＿＿风平浪静，渔船都喜欢停在这里。
 海南岛 | hǎi nán dǎo | Hainan Island | 中国南部的一个大岛 | ＿＿在中国南部，冬天也很温暖。
 内陆 | nèi lù | inland | 离海很远的地方 | 新疆在中国的西北＿＿，离海很远。
 大洋 | dà yáng | ocean | 地球上很大的海 | 地球上一共有四大＿＿，太平洋是最大的。
@@ -614,7 +614,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 季风 | jì fēng | monsoon | 随季节改变方向的风 | 夏天的＿＿从海上来，带来了很多雨。
 降水 | jiàng shuǐ | precipitation | 雨、雪等从天上落下来的水 | 这个地方一年的＿＿很少，非常干燥。
-热带雨林 | rè dài yǔ lín | tropical rainforest | 热带雨水很多的森林 | 亚马孙河流域有世界上最大的＿＿。
+热带雨林 | rè dài yǔ lín | tropical rainforest | 赤道附近常年降水很多的茂密树木 | 亚马孙河流域有世界上最大的＿＿。
 绿洲 | lǜ zhōu | oasis | 沙漠里有水、有植物的地方 | 在沙漠中走了一天，他们终于看到了一片＿＿。
 冰山 | bīng shān | iceberg | 在海上漂着的大冰块 | 海上的＿＿只有一小部分露在水面上。
 极光 | jí guāng | aurora | 南北两极附近天空中出现的彩色的光 | 在北极附近的地方，冬天的夜里有时能看到彩色的＿＿。
@@ -628,11 +628,11 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Regions of China", "中国的地区"],
     data: `
 西北 | xī běi | northwest | 西和北之间的方向 | 新疆在中国的＿＿。 | 边疆
-西南 | xī nán | southwest | 西和南之间的方向 | 四川和云南在中国的＿＿。
+西南 | xī nán | southwest | 日落方向和正午太阳方向之间 | 四川和云南在中国的＿＿。
 东南 | dōng nán | southeast | 东和南之间的方向 | 福建在中国的＿＿沿海。
 华北 | huá běi | North China | 中国北部地区 | 北京在＿＿地区。
 华南 | huá nán | South China | 中国南部地区 | 广东在＿＿，冬天也不太冷。
-江南 | jiāng nán | south of the lower Yangtze | 长江下游南边的地区 | ＿＿水多，有很多小桥和小船。
+江南 | jiāng nán | south of the lower Yangtze | 苏州、杭州一带的水乡 | ＿＿水多，有很多小桥和小船。
 边疆 | biān jiāng | border region | 靠近国界的地区 | 他大学毕业后去了＿＿工作，那里离国界很近。
 省会 | shěng huì | provincial capital | 一个省的政府所在的城市 | 广州是广东省的＿＿。
 面积 | miàn jī | area | 平面的大小 | 俄罗斯是世界上国土＿＿最大的国家。
@@ -675,12 +675,12 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 徒步 | tú bù | on foot | 走路 | 他们＿＿走了二十公里，晚上才到村子。
 露营 | lù yíng | to camp | 在野外住 | 星期六我们去湖边＿＿，晚上就睡在外面。
 帐篷 | zhàng peng | tent | 用布做的、可以带着走的小房子 | 到了晚上，我们在湖边支起了＿＿。
-悬崖 | xuán yá | cliff | 很陡的山崖 | 走在＿＿边上要特别小心。
+悬崖 | xuán yá | cliff | 又高又陡的山壁 | 走在＿＿边上要特别小心。
 冒险 | mào xiǎn | to take risks | 不管危险去做 | 天气这么坏，还是不要＿＿去爬山了。
-溶洞 | róng dòng | karst cave | 石头被水溶化形成的山洞 | 这个地方有很多＿＿，洞里的石头形状很特别。
+溶洞 | róng dòng | karst cave | 石灰岩被水慢慢侵蚀形成的地下空间 | 这个地方有很多＿＿，洞里的石头形状很特别。
 山清水秀 | shān qīng shuǐ xiù | green hills and clear waters | 山水风景美 | 这个小村子＿＿，像画一样美。
-名山大川 | míng shān dà chuān | famous mountains and rivers | 有名的大山大河 | 他一生走遍了全国的＿＿。
-风景区 | fēng jǐng qū | scenic area | 风景好、供人游览的地区 | 这个＿＿每年有几百万游客。
+名山大川 | míng shān dà chuān | famous mountains and rivers | 著称的高峰和河流 | 他一生走遍了全国的＿＿。
+风景区 | fēng jǐng qū | scenic area | 山水优美、供人游览的地方 | 这个＿＿每年有几百万游客。
 日出 | rì chū | sunrise | 太阳出来 | 为了看＿＿，他们早上四点就起床了。
 `,
   },
@@ -692,11 +692,11 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 论据 | lùn jù | supporting evidence | 用来证明看法的事实和道理 | 你的看法很好，但是＿＿不够，需要更多的事实来支持。 | 依据
 论证 | lùn zhèng | to argue (a point) | 用事实和道理证明一个看法 | 他用三个例子＿＿了自己的观点。 | 论述
 前提 | qián tí | premise; precondition | 事情发生或推理先要有的条件 | 身体健康是做好一切工作的＿＿。
-推论 | tuī lùn | inference | 从知道的道理推出来的结论 | 从这些数据得出的＿＿是：多运动的人睡得更好。
+推论 | tuī lùn | inference | 由已知的道理得出的判断 | 从这些数据得出的＿＿是：多运动的人睡得更好。
 依据 | yī jù | basis | 作为根据的事实或道理 | 法官判案要以法律为＿＿。 | 论据
 要点 | yào diǎn | main points | 话或文章里最重要的内容 | 老师让我们把这篇文章的＿＿写下来。 | 论点
-论述 | lùn shù | to expound | 有条理地叙述和分析 | 这本书用了很多例子＿＿中国古代的教育制度。
-有理有据 | yǒu lǐ yǒu jù | well-founded | 有道理，也有根据 | 他的发言＿＿，大家都被说服了。 | 站得住脚
+论述 | lùn shù | to expound | 有条理地讲清楚、分析透彻 | 这本书用了很多例子＿＿中国古代的教育制度。
+有理有据 | yǒu lǐ yǒu jù | well-founded | 说得通，也拿得出凭证 | 他的发言＿＿，大家都被说服了。 | 站得住脚
 站得住脚 | zhàn de zhù jiǎo | to hold water | 理由充分，经得起反驳 | 只要证据充足，你的观点就＿＿。 | 有理有据
 `,
   },
@@ -710,7 +710,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 对比 | duì bǐ | to contrast | 把两样东西放在一起比较 | 把这两张照片放在一起＿＿，就能看出很大的不同。
 综合 | zōng hé | to put together; overall | 把各方面合在一起考虑 | 学校要＿＿考虑学生的成绩、表现和兴趣。
 推断 | tuī duàn | to deduce | 根据知道的情况推出结论 | 从地上的脚印可以＿＿，有人来过这里。
-因果关系 | yīn guǒ guān xì | cause and effect | 原因和结果之间的联系 | 下雨和地湿之间有＿＿。
+因果关系 | yīn guǒ guān xì | cause and effect | 前头的缘故和随后的结局怎样连在一起 | 下雨和地湿之间有＿＿。
 前因后果 | qián yīn hòu guǒ | causes and consequences | 事情的原因和结果 | 他把事情的＿＿都讲清楚了。 | 来龙去脉
 来龙去脉 | lái lóng qù mài | ins and outs | 事情发生、发展的过程 | 记者花了一个月，终于了解了这件事的＿＿。 | 前因后果
 `,
@@ -737,7 +737,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 估算 | gū suàn | to estimate (a number) | 大概地计算 | 他＿＿了一下，这次旅行大约要花五千块。 | 估计
 低估 | dī gū | to underestimate | 估计得太低 | 不要＿＿对手的能力，他们很强。
 高估 | gāo gū | to overestimate | 估计得太高 | 他＿＿了自己的能力，结果没能按时完成任务。
-评估 | píng gū | to assess | 评价和估计 | 专家正在＿＿这个计划的风险。
+评估 | píng gū | to assess | 衡量、判断好坏和价值 | 专家正在＿＿这个计划的风险。
 断定 | duàn dìng | to conclude | 下结论，确定 | 没有足够的证据，我们还不能＿＿他就是写这封信的人。
 确信 | què xìn | to be sure | 确实地相信 | 我＿＿他一定能成功，因为他比谁都努力。 | 估计
 无可置疑 | wú kě zhì yí | indisputable | 没有可以怀疑的地方 | 这些数据是＿＿的事实。

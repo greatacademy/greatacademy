@@ -180,7 +180,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 烦躁 | fán zào | irritable, fretful | 心里烦，不安静 | 天气又热又吵，让人感到很＿＿。
 惦记 | diàn ji | to keep thinking about | 心里总想着，放不下 | 他在外地上大学，妈妈天天＿＿着他。
 懊悔 | ào huǐ | to regret | 做错了事，心里后悔 | 他很＿＿当初没有听老师的话，错过了报名的时间。 | 懊恼
-懊恼 | ào nǎo | upset, vexed | 心里别扭，烦恼 | 他刚出门就下起了大雨，偏偏又没带雨衣，心里很＿＿。 | 懊悔
+懊恼 | ào nǎo | upset, vexed | 心里别扭、后悔、烦闷 | 他刚出门就下起了大雨，偏偏又没带雨衣，心里很＿＿。 | 懊悔
 `,
   },
   {
@@ -266,8 +266,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 敏捷 | mǐn jié | nimble, agile | 动作迅速而灵活 | 小猴子动作＿＿，一下子就爬到了树顶上。
 扔掉 | rēng diào | to throw away | 丢弃不要 | 过期的食物要及时＿＿，不能再吃了。
 扑通 | pū tōng | splash, thud | 东西落地或落水的声音 | 他＿＿一声跳进了河里。
-踩踏 | cǎi tà | to trample | 用脚踩 | 请不要＿＿草地。
-挺胸 | tǐng xiōng | to throw out one's chest | 把胸部挺起来 | 站队的时候要抬头＿＿，不要弯腰。
+踩踏 | cǎi tà | to trample | 用脚往下压 | 请不要＿＿草地。
+挺胸 | tǐng xiōng | to throw out one's chest | 把上身前部向前直起 | 站队的时候要抬头＿＿，不要弯腰。
 撞击 | zhuàng jī | to strike, to collide with | 物体猛烈地互相碰在一起 | 海浪不停地＿＿着岸边的石头。
 掏出 | tāo chū | to pull out (from a pocket) | 从口袋等里面拿出来 | 他从口袋里＿＿一张纸条，递给了我。
 撒腿 | sā tuǐ | to take to one's heels | 迈开腿跑 | 放学铃声一响，孩子们就＿＿往外跑。
@@ -391,7 +391,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 茫茫 | máng máng | boundless and indistinct | 广阔，看不到边 | 在＿＿宇宙中，地球只是一个小小的蓝点。 | 浩渺
 天文单位 | tiān wén dān wèi | astronomical unit | 计量天体距离的单位，约等于地球到太阳的平均距离 | 一个＿＿大约是一亿五千万公里。
 光速 | guāng sù | speed of light | 光传播的速度 | ＿＿大约是每秒三十万公里，从太阳到地球的光要走八分多钟。
-宇宙膨胀 | yǔ zhòu péng zhàng | expansion of the universe | 宇宙不断变大的现象 | 远处的星系都在离我们而去，这是＿＿的证据。
+宇宙膨胀 | yǔ zhòu péng zhàng | expansion of the universe | 整个太空不断变大的现象 | 远处的星系都在离我们而去，这是＿＿的证据。
 `,
   },
   {
@@ -399,12 +399,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 陨石 | yǔn shí | meteorite | 从太空落到地面的石头 | 博物馆里展出了一块从天上掉下来的＿＿，已经有四十多亿年的历史。
 陨落 | yǔn luò | to fall from the sky; to pass away (of a great person) | 天体从高空落下；比喻重要人物去世 | 这位伟大的科学家去世了，人们说一颗巨星＿＿了。
-陨石坑 | yǔn shí kēng | impact crater | 太空中的石头撞击地面形成的坑 | 美国亚利桑那州有一个巨大的＿＿，是五万年前一块太空中的石头撞出来的。
+陨石坑 | yǔn shí kēng | impact crater | 天外岩块撞击地面形成的凹地 | 美国亚利桑那州有一个巨大的＿＿，是五万年前一块太空中的石头撞出来的。
 坠落 | zhuì luò | to fall | 从高处落下 | 一块大石头从山上＿＿下来，砸坏了路边的护栏。 | 下坠
 滑翔 | huá xiáng | to glide | 不用动力，借着气流在空中斜着飞行 | 老鹰在高空中慢慢地＿＿，寻找地上的猎物。
 下坠 | xià zhuì | to drop, to sink | 往下落 | 气球漏气以后，慢慢地向地面＿＿。 | 坠落
 流星雨 | liú xīng yǔ | meteor shower | 很多流星在短时间内划过天空的现象 | 每年八月，北半球都能看到英仙座＿＿。
-飘落 | piāo luò | to drift down | 轻轻地在空中飘着落下来 | 雪花轻轻地＿＿在她的头发上。
+飘落 | piāo luò | to drift down | 轻轻地在空中晃着往下掉 | 雪花轻轻地＿＿在她的头发上。
 掠过 | lüè guò | to sweep past | 很快地从旁边或上面擦过 | 一只鸟从水面上轻轻＿＿。
 太空垃圾 | tài kōng lā jī | space debris | 留在太空中没有用的人造物体 | 报废的卫星和火箭的残片变成了＿＿，威胁着正在工作的卫星。
 `,
@@ -420,19 +420,19 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 海王星 | hǎi wáng xīng | Neptune | 太阳系中离太阳最远的行星 | ＿＿是先用数学计算预言出来、后来才被找到的行星。
 冥王星 | míng wáng xīng | Pluto | 一颗矮行星，从前被看作第九大行星 | 二零零六年以后，＿＿不再被算作大行星，而被叫作矮行星。
 土星环 | tǔ xīng huán | rings of Saturn | 围绕土星的光环 | ＿＿主要是由大大小小的冰块和石块组成的。
-行星环 | xíng xīng huán | planetary ring | 围绕行星的环 | 不只土星有＿＿，木星、天王星和海王星也有，只是很暗。
-小行星带 | xiǎo xíng xīng dài | asteroid belt | 火星和木星轨道之间小行星集中的地方 | 火星和木星之间的＿＿里，有数不清的大小不一的天体。
+行星环 | xíng xīng huán | planetary ring | 绕着某些大天体旋转的一圈圈碎冰尘埃 | 不只土星有＿＿，木星、天王星和海王星也有，只是很暗。
+小行星带 | xiǎo xíng xīng dài | asteroid belt | 绕太阳的第四和第五个大天体之间、碎石集中的区域 | 火星和木星之间的＿＿里，有数不清的大小不一的天体。
 `,
   },
   {
     theme: ["Orbits", "轨道和引力"],
     data: `
 椭圆 | tuǒ yuán | ellipse | 长圆形 | 行星绕太阳运动的轨道不是正圆，而是＿＿。
-自转 | zì zhuàn | rotation (of a planet) | 天体绕着自己的轴转动 | 地球＿＿一周大约是二十四小时，于是有了白天和黑夜。 | 公转
+自转 | zì zhuàn | rotation (of a planet) | 天体绕着本身的轴旋动 | 地球＿＿一周大约是二十四小时，于是有了白天和黑夜。 | 公转
 公转 | gōng zhuàn | revolution (in orbit) | 一个天体绕着另一个天体转动 | 地球绕太阳＿＿一周是一年。
 公转轨道 | gōng zhuàn guǐ dào | orbit | 天体公转时走的路线 | 八大行星的＿＿差不多都在同一个平面上。
-近地点 | jìn dì diǎn | perigee | 月亮或卫星离地球最近的点 | 月亮运行到＿＿附近时如果正好是满月，看起来会特别大。 | 远地点
-远地点 | yuǎn dì diǎn | apogee | 月亮或卫星离地球最远的点 | 月亮在＿＿的时候，离地球大约四十万公里。
+近地点 | jìn dì diǎn | perigee | 卫星环绕时离我们所住的星球距离最短的位置 | 月亮运行到＿＿附近时如果正好是满月，看起来会特别大。 | 远地点
+远地点 | yuǎn dì diǎn | apogee | 卫星环绕时离我们所住的星球距离最长的位置 | 月亮在＿＿的时候，离地球大约四十万公里。
 地轴 | dì zhóu | Earth's axis | 地球自转的轴 | 因为＿＿是倾斜的，地球上才有了四季的变化。
 万有引力 | wàn yǒu yǐn lì | universal gravitation | 任何两个物体之间互相吸引的力 | 牛顿提出了＿＿定律，解释了行星为什么绕太阳运动。
 引力波 | yǐn lì bō | gravitational wave | 时空的波动 | 二零一五年，科学家第一次直接探测到了＿＿。
@@ -443,13 +443,13 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["The Life of Stars", "恒星的一生"],
     data: `
 白矮星 | bái ǎi xīng | white dwarf | 体积小、密度很大的暗淡恒星 | ＿＿的体积和地球差不多，质量却可以和太阳差不多。
-红巨星 | hóng jù xīng | red giant | 体积巨大、颜色发红的老年恒星 | 大约五十亿年后，太阳会膨胀成一颗＿＿。
+红巨星 | hóng jù xīng | red giant | 体积庞大、颜色赤色的老年发光天体 | 大约五十亿年后，太阳会膨胀成一颗＿＿。
 中子星 | zhōng zǐ xīng | neutron star | 密度极大的恒星残骸 | ＿＿的密度极大，一块方糖大小的物质就有上亿吨重。
 超新星 | chāo xīn xīng | supernova | 恒星发生大爆炸，突然变得极亮 | 宋代的天文学家记录过一次＿＿爆发，那颗星连白天都能看见。
 双星 | shuāng xīng | binary star | 互相绕着转的两颗恒星 | 有些星星看起来是一颗，其实是一对＿＿。
 星团 | xīng tuán | star cluster | 聚在一起的一群恒星 | 用望远镜一看，这团模糊的光原来是由很多恒星组成的＿＿。
 星云 | xīng yún | nebula | 由气体和尘埃组成的云雾状天体 | 新的恒星就是在＿＿里由气体和尘埃聚集而形成的。
-恒星系 | héng xīng xì | star system | 恒星和围绕它运行的天体组成的系统 | 太阳系就是一个以太阳为中心的＿＿。
+恒星系 | héng xīng xì | star system | 一颗发光天体和环绕它运行的天体组成的整体 | 太阳系就是一个以太阳为中心的＿＿。
 星等 | xīng děng | magnitude (of a star) | 表示星星亮度的等级 | ＿＿的数字越小，星星就越亮。
 亮度 | liàng dù | brightness | 明亮的程度 | 这台灯可以调节＿＿，看书的时候可以调亮一点。
 `,
@@ -461,7 +461,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 星光 | xīng guāng | starlight | 星星的光 | 我们借着微弱的＿＿，在山路上慢慢地走。
 闪烁 | shǎn shuò | to twinkle | 光亮一闪一闪地 | 远处的灯光在雨中＿＿着。
 北极星 | běi jí xīng | Polaris, the Pole Star | 正北方天空中的一颗亮星 | 在野外迷路的时候，可以靠＿＿找到北方。
-北斗七星 | běi dǒu qī xīng | the Big Dipper | 北方天空中排成长柄形状的七颗亮星 | ＿＿是北方天空中很亮的七颗星，沿着它可以找到北极星。
+北斗七星 | běi dǒu qī xīng | the Big Dipper | 夜空中排成长柄勺子形状的一组明亮天体 | ＿＿是北方天空中很亮的七颗星，沿着它可以找到北极星。
 星座 | xīng zuò | constellation | 天文学家把星空分成的区域 | 天文学家把整个星空分成了八十八个＿＿。
 银河系 | yín hé xì | the Milky Way galaxy | 太阳系所在的星系 | 太阳只是＿＿里一千多亿颗恒星中的一颗。
 天河 | tiān hé | the Milky Way (as seen in the sky) | 夜空中看到的银河 | 夏天的夜晚，在乡下能看到一条白色的＿＿横在天上。
@@ -490,7 +490,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 昼夜 | zhòu yè | day and night | 白天和黑夜 | 工人们＿＿不停地工作，终于按时修好了大桥。
 极昼 | jí zhòu | polar day | 极地太阳整天不落的现象 | 夏天的北极会出现＿＿，太阳整天都不落下去。
 旭日东升 | xù rì dōng shēng | the morning sun rising in the east | 早晨的太阳从东方升起 | ＿＿，海面上一片金光。
-昼夜温差 | zhòu yè wēn chā | day-night temperature difference | 白天和夜里温度的差别 | 沙漠里的＿＿很大，白天很热，晚上却很冷。
+昼夜温差 | zhòu yè wēn chā | day-night temperature difference | 白天和晚上冷热相距多少 | 沙漠里的＿＿很大，白天很热，晚上却很冷。
 凌晨 | líng chén | the small hours | 天快亮的时候 | 他每天＿＿四点就起床去送牛奶。 | 黎明
 黎明 | lí míng | dawn | 天快要亮的时候 | ＿＿时分，东方的天空渐渐发白。 | 凌晨
 曙光 | shǔ guāng | first light of dawn; hope | 早晨的阳光；比喻希望 | 经过多年的研究，治疗这种病终于有了＿＿。
@@ -503,7 +503,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Light and Colour", "光和色彩"],
     data: `
 光芒 | guāng máng | rays of light | 向四面放射的强烈光线 | 太阳的＿＿照亮了整个山谷。
-光芒万丈 | guāng máng wàn zhàng | radiant, shining far and wide | 光芒照得极远 | 太阳从海面上升起来，＿＿。
+光芒万丈 | guāng máng wàn zhàng | radiant, shining far and wide | 亮度极高、照射极远 | 太阳从海面上升起来，＿＿。
 彩虹 | cǎi hóng | rainbow | 阳光被空中的水滴分散后形成的彩色圆弧 | 雨停了，天边出现了一道美丽的＿＿。
 蔚蓝 | wèi lán | azure | 像晴朗天空那样的蓝色 | 从太空看，地球是一个＿＿色的星球。
 忽明忽暗 | hū míng hū àn | flickering | 一会儿亮，一会儿暗 | 那颗星星＿＿，好像在对我们眨眼睛。
@@ -520,7 +520,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 地壳 | dì qiào | Earth's crust | 地球表面一层坚硬的外壳 | ＿＿的运动会引起地震和火山爆发。
 外壳 | wài ké | outer shell, casing | 外面的硬壳 | 这部手机的＿＿是金属做的。
 贝壳 | bèi ké | seashell | 贝类的硬壳 | 孩子们在海滩上找到了很多漂亮的＿＿。
-蛋壳 | dàn ké | eggshell | 蛋外面的硬壳 | ＿＿很薄，一碰就破。
+蛋壳 | dàn ké | eggshell | 鸡卵外面的硬皮 | ＿＿很薄，一碰就破。
 大气层 | dà qì céng | atmosphere | 包围地球的气体层 | 流星是小天体进入＿＿时，摩擦燃烧发出的光。
 臭氧层 | chòu yǎng céng | ozone layer | 大气中能吸收紫外线的一层 | ＿＿能挡住太阳的大部分紫外线，保护地球上的生命。
 地平线 | dì píng xiàn | horizon | 天和地相接的线 | 太阳慢慢地从＿＿上升了起来。 | 天际
@@ -556,7 +556,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 深空探测 | shēn kōng tàn cè | deep-space exploration | 对月球和更远天体的探测 | 月球和火星都是＿＿的重要目标。
 探月 | tàn yuè | lunar exploration | 探测月球 | 中国的＿＿工程分为“绕、落、回”三步。
 天文观测 | tiān wén guān cè | astronomical observation | 用仪器观察天体 | 高山上空气稀薄、干燥，适合进行＿＿。 | 观星
-星空摄影 | xīng kōng shè yǐng | astrophotography | 拍摄星空 | 他爱好＿＿，常常半夜带着相机上山拍银河。 | 观星
+星空摄影 | xīng kōng shè yǐng | astrophotography | 用相机拍下夜幕上的银河与天体 | 他爱好＿＿，常常半夜带着相机上山拍银河。 | 观星
 `,
   },
   {
@@ -568,7 +568,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 云霄 | yún xiāo | the sky, the clouds | 极高的天空 | 火箭喷着火焰，直冲＿＿。
 太空行走 | tài kōng xíng zǒu | spacewalk | 宇航员离开飞船在太空中活动 | 二零零八年，中国航天员第一次进行了＿＿。
 微重力 | wēi zhòng lì | microgravity | 非常小的重力 | 在空间站的＿＿环境里，水会变成一个个漂浮的水球。
-中国空间站 | zhōng guó kōng jiān zhàn | the China Space Station | 中国建造的空间站 | ＿＿又叫“天宫”，在二零二二年完成了建造。
+中国空间站 | zhōng guó kōng jiān zhàn | the China Space Station | 我们在近地轨道上建造的天宫实验室 | ＿＿又叫“天宫”，在二零二二年完成了建造。
 对接 | duì jiē | to dock | 两个航天器在太空中连接在一起 | 飞船和空间站在太空中成功地＿＿在了一起。
 升空 | shēng kōng | to lift off | 升到空中 | 火箭点火以后，带着飞船慢慢＿＿。
 倒计时 | dào jì shí | countdown | 从预定时间倒着数 | 火箭发射前要进行＿＿，数到零就点火。
@@ -579,13 +579,13 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 发射场 | fā shè chǎng | launch site | 发射火箭的地方 | 中国海南有一个靠近赤道的航天＿＿。
 着陆器 | zhuó lù qì | lander | 降落在天体表面的探测器 | 二零一九年，中国的＿＿第一次在月球背面安全降落。
-火星车 | huǒ xīng chē | Mars rover | 在火星表面行驶的探测车 | 中国的“祝融号”＿＿在火星表面工作了一年多。
+火星车 | huǒ xīng chē | Mars rover | 在红色邻居天体表面行驶的探测装置 | 中国的“祝融号”＿＿在火星表面工作了一年多。
 卫星导航 | wèi xīng dǎo háng | satellite navigation | 利用卫星确定位置和指引路线 | 有了＿＿，开车到陌生的地方也不会迷路。 | 北斗
 北斗 | běi dǒu | BeiDou (navigation system); the Big Dipper | 中国的卫星导航系统；北方天空中的七颗亮星 | 中国自己建立的卫星导航系统叫＿＿。 | 卫星导航
 同步卫星 | tóng bù wèi xīng | geostationary satellite | 绕地球转一圈的时间和地球自转一圈相同的卫星 | 从地面看，＿＿好像一直停在天空中的同一个地方。
 气象卫星 | qì xiàng wèi xīng | weather satellite | 用来观测天气的卫星 | 天气预报的很多资料来自＿＿。 | 卫星云图
 通信卫星 | tōng xìn wèi xīng | communications satellite | 用来传送电话、电视等信号的卫星 | 远在海上的轮船，也能通过＿＿打电话、上网。
-卫星云图 | wèi xīng yún tú | satellite cloud image | 卫星拍摄的云层图片 | 电视上的天气预报常常会播放＿＿，让观众看到云的分布。 | 气象卫星
+卫星云图 | wèi xīng yún tú | satellite cloud image | 从太空拍到的大气中水汽团分布的照片 | 电视上的天气预报常常会播放＿＿，让观众看到云的分布。 | 气象卫星
 航天器 | háng tiān qì | spacecraft | 在太空中飞行的各种飞行器 | 卫星、飞船和空间站都属于＿＿。
 `,
   },
@@ -597,9 +597,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 暗物质 | àn wù zhì | dark matter | 看不见、却有引力作用的物质 | 科学家认为宇宙中存在大量＿＿，它不发光，却有引力。
 星际 | xīng jì | interstellar | 星体与星体之间 | 未来，人类也许能进行＿＿旅行。
 外星人 | wài xīng rén | alien | 地球以外的智慧生命 | 人类一直在寻找＿＿，可是还没有找到他们存在的证据。
-系外行星 | xì wài xíng xīng | exoplanet | 太阳系以外的行星 | 天文学家已经发现了几千颗＿＿。
+系外行星 | xì wài xíng xīng | exoplanet | 围着别的发光天体运动的大型天体，不属于太阳家族 | 天文学家已经发现了几千颗＿＿。
 宜居带 | yí jū dài | habitable zone | 恒星周围适合液态水存在的区域 | 地球正好位于太阳的＿＿里，所以表面有液态水。
-天圆地方 | tiān yuán dì fāng | round heaven, square earth | 中国古人认为天是圆的、地是方的 | ＿＿是中国古代人对天地形状的一种看法。
+天圆地方 | tiān yuán dì fāng | round heaven, square earth | 古人对宇宙形状的看法：苍穹像个罩子、大陆有四个角 | ＿＿是中国古代人对天地形状的一种看法。
 渺茫 | miǎo máng | remote, slim (of hope) | 遥远而模糊；希望很小 | 在大海里找一个小小的戒指，希望十分＿＿。
 迄今为止 | qì jīn wéi zhǐ | up to now | 到现在为止 | ＿＿，地球是人类知道的唯一有生命的星球。
 `,
@@ -624,7 +624,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Cells", "细胞"],
     data: `
 细胞核 | xì bāo hé | nucleus | 细胞中央储存遗传物质的部分 | 遗传物质主要储存在＿＿里。
-细胞膜 | xì bāo mó | cell membrane | 包在细胞外面的一层薄膜 | ＿＿控制着物质进出细胞。 | 细胞壁
+细胞膜 | xì bāo mó | cell membrane | 包在生命基本单位外面的那层薄皮 | ＿＿控制着物质进出细胞。 | 细胞壁
 细胞质 | xì bāo zhì | cytoplasm | 细胞膜以内、细胞核以外的部分 | 线粒体等结构都分布在＿＿中。
 细胞壁 | xì bāo bì | cell wall | 植物细胞最外面坚硬的一层 | 植物细胞有＿＿，动物细胞却没有。
 细胞分裂 | xì bāo fēn liè | cell division | 一个细胞分成两个细胞 | 生物体通过＿＿使细胞的数量不断增加。
@@ -658,7 +658,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 葡萄糖 | pú táo táng | glucose | 细胞的主要能量来源 | 人饿得发晕的时候，补充一点＿＿就能很快恢复力气。
 脂肪酸 | zhī fáng suān | fatty acid | 组成脂肪的物质 | 脂肪在身体里会被分解成甘油和＿＿。
 碳水化合物 | tàn shuǐ huà hé wù | carbohydrate | 糖和淀粉等物质的总称 | 米饭和面条的主要成分是＿＿。
-氯化钠 | lǜ huà nà | sodium chloride | 一种由氯和钠组成的化合物 | 海水之所以是咸的，是因为里面溶解了大量的＿＿等盐类。
+氯化钠 | lǜ huà nà | sodium chloride | 食盐的主要成分 | 海水之所以是咸的，是因为里面溶解了大量的＿＿等盐类。
 微量元素 | wēi liàng yuán sù | trace element | 人体需要量很少的元素 | 铁和碘都是人体需要的＿＿。
 矿物质 | kuàng wù zhì | minerals | 人体需要的无机盐 | 牛奶中含有钙等多种＿＿。
 激素 | jī sù | hormone | 身体分泌的调节生命活动的物质 | 到了青春期，身体会分泌更多的＿＿，个子长得特别快。
@@ -705,7 +705,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 受精 | shòu jīng | to be fertilised | 精子和卵子结合 | 卵子＿＿以后，开始发育成新的个体。
 雌性 | cí xìng | female | 能产生卵子的性别 | 在蜜蜂中，负责产卵的蜂王是＿＿的。 | 雄性
 雄性 | xióng xìng | male | 能产生精子的性别 | 头上有一圈长毛的是＿＿狮子。
-雌雄 | cí xióng | male and female | 雌性和雄性 | 很多鸟类的＿＿羽毛颜色不同，雄鸟往往更漂亮。
+雌雄 | cí xióng | male and female | 母和公 | 很多鸟类的＿＿羽毛颜色不同，雄鸟往往更漂亮。
 试管婴儿 | shì guǎn yīng ér | test-tube baby | 用体外受精技术出生的孩子 | 一九七八年，世界上第一个＿＿在英国出生。
 生命周期 | shēng mìng zhōu qī | life cycle | 生物从出生到死亡的全过程 | 蝴蝶的＿＿包括卵、幼虫等四个阶段。
 `,
@@ -715,8 +715,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 进化论 | jìn huà lùn | theory of evolution | 关于生物由简单到复杂发展的理论 | 达尔文提出了＿＿，认为生物是逐渐演变而来的。
 自然选择 | zì rán xuǎn zé | natural selection | 适应环境的生物生存下来，不适应的被淘汰 | 环境不断变化，经过长期的＿＿，生物变得越来越适应环境。
-适者生存 | shì zhě shēng cún | survival of the fittest | 适应环境的才能生存下来 | 在大自然中，＿＿，不适应环境的生物会被淘汰。 | 物竞天择
-物竞天择 | wù jìng tiān zé | competition and natural selection | 生物互相竞争，由自然来选择 | ＿＿，适者生存，这是严复翻译进化论时用的话。 | 适者生存
+适者生存 | shì zhě shēng cún | survival of the fittest | 能顺应环境的才能活下来 | 在大自然中，＿＿，不适应环境的生物会被淘汰。 | 物竞天择
+物竞天择 | wù jìng tiān zé | competition and natural selection | 各种生灵互相争夺，大自然来挑选 | ＿＿，适者生存，这是严复翻译进化论时用的话。 | 适者生存
 拟态 | nǐ tài | mimicry | 动物模仿别的生物或物体的样子 | 有的昆虫长得像树枝，这种＿＿能让它躲开天敌。 | 伪装
 保护色 | bǎo hù sè | protective colouring | 和环境相似的颜色 | 青蛙的绿色是一种＿＿，让它在草地里很难被发现。
 伪装 | wěi zhuāng | camouflage, disguise | 改变外表来掩盖真相 | 变色龙能改变皮肤的颜色来＿＿自己。 | 拟态
@@ -728,16 +728,16 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Groups of Animals", "动物的类别"],
     data: `
-哺乳动物 | bǔ rǔ dòng wù | mammal | 用乳汁喂养后代的动物 | 鲸是生活在海里的＿＿。
+哺乳动物 | bǔ rǔ dòng wù | mammal | 用奶水喂养后代的生灵 | 鲸是生活在海里的＿＿。
 脊椎动物 | jǐ zhuī dòng wù | vertebrate | 有脊椎骨的动物 | 鱼、鸟和人都是＿＿。 | 无脊椎动物
-无脊椎动物 | wú jǐ zhuī dòng wù | invertebrate | 没有脊椎骨的动物 | 昆虫和蚯蚓都是＿＿。 | 节肢动物 软体动物
-节肢动物 | jié zhī dòng wù | arthropod | 身体和脚分节的动物 | 虾和蜘蛛都属于＿＿。 | 无脊椎动物
-软体动物 | ruǎn tǐ dòng wù | mollusc | 身体柔软、多数有壳的动物 | 章鱼和贝类都是＿＿。 | 无脊椎动物
+无脊椎动物 | wú jǐ zhuī dòng wù | invertebrate | 背上没有骨头支撑的生灵，如虾 | 昆虫和蚯蚓都是＿＿。 | 节肢动物 软体动物
+节肢动物 | jié zhī dòng wù | arthropod | 身体和腿分成一段段的生灵，如蜘蛛 | 虾和蜘蛛都属于＿＿。 | 无脊椎动物
+软体动物 | ruǎn tǐ dòng wù | mollusc | 身子柔嫩、多数背着壳的生灵，如蜗牛 | 章鱼和贝类都是＿＿。 | 无脊椎动物
 鸟类 | niǎo lèi | birds | 有羽毛、会生蛋的脊椎动物 | 很多＿＿的骨头是空心的，所以身体比较轻。
 杂食动物 | zá shí dòng wù | omnivore | 既吃植物又吃动物的动物 | 熊既吃果子又吃鱼，是＿＿。
-恒温动物 | héng wēn dòng wù | warm-blooded animal | 体温保持不变的动物 | 鸟和哺乳动物都是＿＿，体温基本不变。 | 变温动物
-变温动物 | biàn wēn dòng wù | cold-blooded animal | 体温随环境变化的动物 | 蛇是＿＿，天冷的时候要冬眠。
-水生动物 | shuǐ shēng dòng wù | aquatic animal | 生活在水里的动物 | 鱼、虾和水母都是＿＿。
+恒温动物 | héng wēn dòng wù | warm-blooded animal | 身体冷热保持稳定的生灵，如鸟 | 鸟和哺乳动物都是＿＿，体温基本不变。 | 变温动物
+变温动物 | biàn wēn dòng wù | cold-blooded animal | 身体冷热随环境升降的生灵，如蛇 | 蛇是＿＿，天冷的时候要冬眠。
+水生动物 | shuǐ shēng dòng wù | aquatic animal | 在江河湖海里居住的鱼虾等 | 鱼、虾和水母都是＿＿。
 `,
   },
   {
@@ -750,7 +750,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 信鸽 | xìn gē | carrier pigeon | 经过训练能送信的鸽子 | 古时候，人们用＿＿传递消息，它们能找到很远的家。
 和平鸽 | hé píng gē | dove of peace | 象征和平的白鸽 | 白色的＿＿是和平的象征。
 天鹅 | tiān é | swan | 一种羽毛洁白、脖子很长的大鸟 | 冬天，成群的＿＿从北方飞到湖上过冬。
-鹅毛 | é máo | goose feather | 鹅的羽毛 | 千里送＿＿，礼轻情意重。
+鹅毛 | é máo | goose feather | 一种白色大家禽身上的羽绒 | 千里送＿＿，礼轻情意重。
 翅膀 | chì bǎng | wing | 鸟和昆虫用来飞的部分 | 小鸟张开＿＿，飞向了天空。
 鸡翅 | jī chì | chicken wing | 鸡的翅膀 | 今天的晚饭有红烧＿＿。
 `,
@@ -762,7 +762,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 对虾 | duì xiā | prawn | 一种个头较大的海虾 | ＿＿是中国北方沿海常见的一种大虾。
 龙虾 | lóng xiā | lobster | 一种体形大、有一对大钳的虾 | ＿＿有一对很大的钳子，煮熟以后会变成红色。
 虾米 | xiā mi | dried shrimp | 晒干去壳的小虾 | 奶奶做汤的时候，喜欢放一些＿＿来提味。
-河蟹 | hé xiè | river crab | 生长在河湖里的螃蟹 | 秋天是吃＿＿的季节。
+河蟹 | hé xiè | river crab | 生长在江湖里、横着爬的有壳生灵 | 秋天是吃＿＿的季节。
 海龟 | hǎi guī | sea turtle | 生活在海里的龟 | 雌＿＿会爬到沙滩上产卵。
 藻类 | zǎo lèi | algae | 生长在水里的低等植物 | 湖水里的＿＿太多，水就会变绿、发臭。
 海藻 | hǎi zǎo | seaweed | 生长在海里的藻类 | 海带和紫菜都是可以吃的＿＿。
@@ -841,8 +841,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 向日葵 | xiàng rì kuí | sunflower | 花盘大、会朝着太阳转的植物 | 小＿＿的花盘会跟着太阳转动。
 植株 | zhí zhū | plant (as an individual) | 一棵一棵的植物 | 这些玉米＿＿长得又高又壮。
 被子植物 | bèi zǐ zhí wù | angiosperm, flowering plant | 种子包在果实里的植物 | 苹果、桃和水稻都是＿＿。 | 种子植物
-种子植物 | zhǒng zǐ zhí wù | seed plant | 用种子繁殖的植物 | 松树和苹果树都是用种子繁殖的＿＿。
-雌雄同株 | cí xióng tóng zhū | monoecious | 同一株植物上既有雌花又有雄花 | 玉米是＿＿的植物，雄花长在顶上，雌花长在中间。
+种子植物 | zhǒng zǐ zhí wù | seed plant | 靠籽粒繁殖的花草树木 | 松树和苹果树都是用种子繁殖的＿＿。
+雌雄同株 | cí xióng tóng zhū | monoecious | 一棵上面兼有两种性别的花 | 玉米是＿＿的植物，雄花长在顶上，雌花长在中间。
 `,
   },
   {
@@ -850,7 +850,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 微生物 | wēi shēng wù | microorganism | 很小的生物 | 很多＿＿非常小，要用显微镜才能看见。
 真菌 | zhēn jūn | fungus | 蘑菇、霉菌等生物 | 蘑菇不是植物，而是一种＿＿。
-乳酸菌 | rǔ suān jūn | lactic acid bacteria | 能把糖变成乳酸的细菌 | 酸奶就是牛奶加入＿＿以后做成的。 | 益生菌
+乳酸菌 | rǔ suān jūn | lactic acid bacteria | 让牛奶发酵、做出益生饮品的微生物 | 酸奶就是牛奶加入＿＿以后做成的。 | 益生菌
 益生菌 | yì shēng jūn | probiotic | 对身体有好处的活菌 | 有些食品里加了＿＿，对肠道有好处。 | 乳酸菌
 耐药性 | nài yào xìng | drug resistance | 病菌对药物产生的抵抗力 | 滥用抗生素会使细菌产生＿＿。
 禽流感 | qín liú gǎn | bird flu | 鸟类感染的流行性感冒 | ＿＿主要在鸡、鸭等鸟类中传播。

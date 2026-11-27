@@ -135,12 +135,12 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 唢呐 | suǒ nà | suona, a Chinese shawm | 一种声音高亢响亮的民间吹奏乐器 | 农村办喜事的时候，常常请人来吹＿＿，热闹极了。 | 箫
 琵琶 | pí pa | pipa, a Chinese lute | 一种有四根弦、抱在怀里弹的乐器 | 她怀里抱着一把＿＿，手指在弦上飞快地弹着。
 箫 | xiāo | vertical bamboo flute | 一种直着拿着吹的竹制乐器 | 笛子是平着拿在嘴边吹的，＿＿是直着拿着吹的。
-锣鼓 | luó gǔ | gongs and drums | 锣和鼓，也泛指打击乐器 | 春节庙会上＿＿喧天，舞狮队来了。
+锣鼓 | luó gǔ | gongs and drums | 铜制圆盘乐器和蒙皮的击打乐器，也泛指打击乐器 | 春节庙会上＿＿喧天，舞狮队来了。
 扬琴 | yáng qín | yangqin, a hammered dulcimer | 用两根小竹片敲弦发声的乐器 | ＿＿是用两根小竹片敲打琴弦发出声音的。
 编钟 | biān zhōng | chime bells | 古代一组大小不同、按音的高低排列的铜钟 | 博物馆里的这套＿＿已经有两千多年的历史，现在还能敲出音乐。
 琴弦 | qín xián | string (of an instrument) | 乐器上发声的线 | 他弹得太用力，一根＿＿断了。
-吹拉弹唱 | chuī lā tán chàng | playing and singing of all kinds | 吹管乐、拉弦乐、弹琴、唱歌，指各种音乐本领 | 爷爷年轻时在剧团工作，＿＿样样都会。
-敲锣打鼓 | qiāo luó dǎ gǔ | with gongs and drums, joyfully | 敲着锣打着鼓，形容热烈庆祝 | 比赛得了冠军，全村人＿＿地欢迎他们回家。
+吹拉弹唱 | chuī lā tán chàng | playing and singing of all kinds | 管乐、弦乐、琴、歌，指各种音乐本领 | 爷爷年轻时在剧团工作，＿＿样样都会。
+敲锣打鼓 | qiāo luó dǎ gǔ | with gongs and drums, joyfully | 热烈庆祝时的喧闹击乐场面 | 比赛得了冠军，全村人＿＿地欢迎他们回家。
 民族乐器 | mín zú yuè qì | traditional instruments (of a people) | 一个民族特有的乐器 | 二胡、古筝和笛子都是中国的＿＿。
 `,
   },
@@ -150,24 +150,24 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 长笛 | cháng dí | flute | 一种横着吹的西洋管乐器 | 乐队里的＿＿声音清亮，常常用来模仿鸟叫。
 单簧管 | dān huáng guǎn | clarinet | 一种木管乐器，吹口上有一片簧片 | ＿＿的吹口上有一片薄薄的簧片，吹气时它会振动发声。
 圆号 | yuán hào | French horn | 一种管子绕成圆形的铜管乐器 | ＿＿的管子绕成一个圆圈，吹的人常常把一只手放进它的大口里。
-定音鼓 | dìng yīn gǔ | timpani | 能调出一定音高的大鼓 | 交响乐团里的＿＿可以调出不同的音高，不只是打节奏。
-架子鼓 | jià zi gǔ | drum kit | 几个大小不同、放在架子上由一个人敲的鼓 | 摇滚乐队里，坐在后面敲＿＿的人负责掌握节奏。
-弦乐器 | xián yuè qì | string instrument | 靠弦振动发声的乐器 | 小提琴、大提琴和吉他都是＿＿。 | 管乐器 打击乐器
+定音鼓 | dìng yīn gǔ | timpani | 能调出确切高低的大型击乐器 | 交响乐团里的＿＿可以调出不同的音高，不只是打节奏。
+架子鼓 | jià zi gǔ | drum kit | 几个大小不同、由一个人敲打的整套击乐器 | 摇滚乐队里，坐在后面敲＿＿的人负责掌握节奏。
+弦乐器 | xián yuè qì | string instrument | 靠细丝振动发声的小提琴、二胡一类 | 小提琴、大提琴和吉他都是＿＿。 | 管乐器 打击乐器
 管乐器 | guǎn yuè qì | wind instrument | 靠吹气发声的乐器 | 长笛和单簧管都属于＿＿，都要用嘴吹。 | 铜管乐器
 打击乐器 | dǎ jī yuè qì | percussion instrument | 敲打发声的乐器 | 锣、鼓和木鱼都是＿＿。
-铜管乐器 | tóng guǎn yuè qì | brass instrument | 用铜等金属做的管乐器 | 小号和圆号都是金属做的＿＿，声音很响亮。 | 管乐器
-琴弓 | qín gōng | bow (for a string instrument) | 拉小提琴等乐器用的弓 | 拉小提琴的时候，右手拿着＿＿，左手按弦。
+铜管乐器 | tóng guǎn yuè qì | brass instrument | 小号、长号一类黄色金属吹奏用具 | 小号和圆号都是金属做的＿＿，声音很响亮。 | 管乐器
+琴弓 | qín gōng | bow (for a string instrument) | 拉二胡、大提胡一类乐器用的马尾杆 | 拉小提琴的时候，右手拿着＿＿，左手按弦。
 `,
   },
   {
     theme: ["Playing", "演奏"],
     data: `
-吹奏 | chuī zòu | to play (a wind instrument) | 用嘴吹乐器演奏 | 他用笛子＿＿了一首家乡的民歌。
+吹奏 | chuī zòu | to play (a wind instrument) | 用嘴对着笛子等出气演出 | 他用笛子＿＿了一首家乡的民歌。
 弹奏 | tán zòu | to play (by plucking or keys) | 用手指弹乐器演奏 | 她在钢琴上＿＿了一首小曲。
-拨弦 | bō xián | to pluck strings | 用手指拨动琴弦 | 拉小提琴一般用弓，但有时也用手指＿＿，声音短而轻。
+拨弦 | bō xián | to pluck strings | 用手指挑动琴丝 | 拉小提琴一般用弓，但有时也用手指＿＿，声音短而轻。
 合奏 | hé zòu | ensemble playing | 几个人用乐器一起演奏 | 这首曲子不是独奏，而是十几种乐器的＿＿。
 调音 | tiáo yīn | to tune | 把乐器的音高调准 | 演出开始前，乐手们都在给自己的乐器＿＿。
-演奏会 | yǎn zòu huì | recital, concert | 演奏音乐给大家听的会 | 这位钢琴家下个月要在音乐厅举办个人＿＿。
+演奏会 | yǎn zòu huì | recital, concert | 乐手登台为听众献上乐曲的活动 | 这位钢琴家下个月要在音乐厅举办个人＿＿。
 指法 | zhǐ fǎ | fingering | 演奏乐器时手指的用法 | 学钢琴先要练好＿＿，每个手指按哪个键都有规定。
 乐感 | yuè gǎn | feel for music | 对音乐的感受和理解能力 | 这孩子＿＿很好，听一遍就能把曲子哼出来。
 乐手 | yuè shǒu | instrumentalist | 乐队里演奏乐器的人 | 这支乐队一共有五名＿＿，每人负责一种乐器。
@@ -184,9 +184,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 协奏曲 | xié zòu qǔ | concerto | 一件乐器独奏、乐队伴奏的大型乐曲 | 在这首钢琴＿＿里，钢琴独奏，乐队伴奏。
 序曲 | xù qǔ | overture; prelude | 歌剧等开始前演奏的乐曲；比喻开端 | 歌剧开始前，乐队先演奏了一段＿＿。
 乐章 | yuè zhāng | movement (of a symphony) | 大型乐曲中相对独立的部分 | 这部交响曲一共有四个＿＿，第二个最慢。
-指挥家 | zhǐ huī jiā | conductor | 以指挥乐队为职业的音乐家 | 那位＿＿把手一举，整个乐团就开始演奏了。
+指挥家 | zhǐ huī jiā | conductor | 站在乐队前面用小棒带领演奏的音乐大师 | 那位＿＿把手一举，整个乐团就开始演奏了。
 交响曲 | jiāo xiǎng qǔ | symphony | 由管弦乐队演奏的大型乐曲 | ＿＿是由管弦乐队演奏的大型乐曲，一般有四个乐章。 | 协奏曲 管弦乐
-音乐厅 | yīn yuè tīng | concert hall | 专门演奏音乐的大厅 | 这座＿＿的声音效果非常好，坐在最后一排也听得很清楚。
+音乐厅 | yīn yuè tīng | concert hall | 专门演奏交响曲等的大型场馆 | 这座＿＿的声音效果非常好，坐在最后一排也听得很清楚。
 `,
   },
   {
@@ -196,7 +196,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 和声 | hé shēng | harmony | 几个音按规律组合在一起的声音效果 | 合唱时，几个声部唱的音不一样，合起来就成了好听的＿＿。 | 和弦
 节拍 | jié pāi | beat, metre | 音乐中强弱有规律的重复 | 跳舞的时候要跟上音乐的＿＿。
 音阶 | yīn jiē | scale | 按高低顺序排列的一组音 | 练钢琴的人每天都要先把＿＿从低到高、再从高到低弹几遍。
-五线谱 | wǔ xiàn pǔ | staff notation | 在五条平行线上记音符的乐谱 | ＿＿用五条平行的线来记录音的高低。 | 简谱
+五线谱 | wǔ xiàn pǔ | staff notation | 用一组平行横道记录音高的记法 | ＿＿用五条平行的线来记录音的高低。 | 简谱
 简谱 | jiǎn pǔ | numbered musical notation | 用数字表示音高的乐谱 | 在＿＿里，用数字一到七表示七个基本的音。
 大调 | dà diào | major key | 一种听起来明亮的调式 | 这首曲子是＿＿的，听起来明亮欢快。 | 小调
 小调 | xiǎo diào | minor key; ditty | 听起来比较忧伤的调式；民间小曲 | 这首曲子用的是＿＿，听起来有点忧伤。
@@ -223,15 +223,15 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Kinds of Music", "音乐类型"],
     data: `
 古典音乐 | gǔ diǎn yīn yuè | classical music | 欧洲传统的严肃音乐 | ＿＿在欧洲已经流传了几百年，今天的交响乐团还常常演奏。
-流行音乐 | liú xíng yīn yuè | pop music | 大众喜爱、广泛流传的音乐 | 年轻人大多喜欢听＿＿，排行榜上的新歌他们都会唱。
+流行音乐 | liú xíng yīn yuè | pop music | 大众喜爱、广为传唱的歌曲 | 年轻人大多喜欢听＿＿，排行榜上的新歌他们都会唱。
 摇滚乐 | yáo gǔn yuè | rock music | 节奏强烈、常用电吉他和架子鼓的音乐 | ＿＿二十世纪五十年代在美国兴起，常用电吉他和架子鼓演奏。
 爵士乐 | jué shì yuè | jazz | 起源于美国黑人音乐、常常即兴演奏的音乐 | ＿＿起源于美国的新奥尔良，即兴演奏是它的一大特点。
 嘻哈 | xī hā | hip-hop | 起源于美国街头、包括说唱和街舞的文化 | ＿＿文化起源于美国纽约的街头，包括说唱和街舞等。
 说唱 | shuō chàng | rap | 跟着节奏快速地说出押韵的词 | 他不是在唱歌，而是在跟着节奏＿＿。
-轻音乐 | qīng yīn yuè | light music | 轻快、通俗、适合放松时听的音乐 | 咖啡馆里放着轻柔的＿＿，让人觉得很放松。 | 流行音乐
-乡村音乐 | xiāng cūn yīn yuè | country music | 起源于美国南部农村的音乐 | ＿＿起源于美国南部的农村，常用吉他和小提琴伴奏。
-电子音乐 | diàn zǐ yīn yuè | electronic music | 用电子设备制作的音乐 | ＿＿不用传统乐器，而是用电脑做出各种声音。
-民族音乐 | mín zú yīn yuè | traditional music (of a people) | 一个民族传统的音乐 | 这位作曲家走遍了西部山区，收集当地的＿＿。
+轻音乐 | qīng yīn yuè | light music | 节奏舒缓、通俗、适合放松时听的曲子 | 咖啡馆里放着轻柔的＿＿，让人觉得很放松。 | 流行音乐
+乡村音乐 | xiāng cūn yīn yuè | country music | 起源于美国南方田园、常配吉他的歌曲 | ＿＿起源于美国南部的农村，常用吉他和小提琴伴奏。
+电子音乐 | diàn zǐ yīn yuè | electronic music | 用合成器和计算机制作的曲目 | ＿＿不用传统乐器，而是用电脑做出各种声音。
+民族音乐 | mín zú yīn yuè | traditional music (of a people) | 某个人群世代相传的传统曲调 | 这位作曲家走遍了西部山区，收集当地的＿＿。
 `,
   },
   {
@@ -257,7 +257,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 加演 | jiā yǎn | to add performances | 在原定的场次以外再多演几场 | 门票几分钟就卖完了，主办方决定再＿＿两场。
 追星 | zhuī xīng | to idolize stars | 非常喜爱、追随明星 | 她喜欢＿＿，墙上贴满了歌手的照片。
 帅气 | shuài qi | handsome, dashing | 英俊，潇洒 | 舞台上的男歌手穿着白色西装，显得很＿＿。 | 酷
-蹦蹦跳跳 | bèng bèng tiào tiào | bouncing and jumping | 一会儿蹦，一会儿跳，形容活泼 | 音乐一响，小朋友们就＿＿地跑到台前。
+蹦蹦跳跳 | bèng bèng tiào tiào | bouncing and jumping | 一下一下地往上窜，形容活泼 | 音乐一响，小朋友们就＿＿地跑到台前。
 酷 | kù | cool | 很有个性，很潇洒 | 他戴着黑色墨镜弹电吉他的样子真＿＿！
 乐迷 | yuè mí | music fan | 喜爱音乐的人 | 每年夏天的音乐节都会吸引成千上万的＿＿。
 音乐节 | yīn yuè jié | music festival | 在一段时间里集中举办的大型音乐演出活动 | 这个＿＿连续举行三天，有几十支乐队参加。
@@ -269,7 +269,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 录音棚 | lù yīn péng | recording studio | 专门录制声音的房间 | 歌手在＿＿里录了一整天，才把这首歌录好。
 唱片 | chàng piàn | record | 录有声音、可以播放的圆片 | 爷爷家里还收藏着很多老＿＿，要用唱机才能播放。
-光碟 | guāng dié | optical disc, CD | 用激光读取的圆形碟片 | 现在大家都在网上听歌，很少有人去商店买＿＿了。 | 唱片
+光碟 | guāng dié | optical disc, CD | 用镭射读取的圆形盘片 | 现在大家都在网上听歌，很少有人去商店买＿＿了。 | 唱片
 专辑 | zhuān jí | album | 一次发行、收集几首歌曲的一套作品 | 这位歌手的新＿＿里一共有十首歌。
 单曲 | dān qǔ | single | 单独发行的一首歌 | 这首＿＿一发行，就在网上被播放了一百万次。
 母带 | mǔ dài | master tape | 录音后最原始的录音带 | 这张老唱片是根据原来的＿＿重新制作的。
@@ -284,14 +284,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 恐怖片 | kǒng bù piàn | horror film | 让人害怕的电影 | 他胆子小，从来不敢看＿＿。 | 惊悚片 悬疑片
 惊悚片 | jīng sǒng piàn | thriller | 情节紧张、让人心跳加快的电影 | 这部＿＿情节紧张，观众的心一直提到最后一分钟。 | 悬疑片
-武侠片 | wǔ xiá piàn | martial-arts film | 讲有功夫的侠客故事的电影 | 很多外国人是通过＿＿认识中国功夫的。
+武侠片 | wǔ xiá piàn | martial-arts film | 讲江湖好汉凭功夫行善除恶的电影 | 很多外国人是通过＿＿认识中国功夫的。
 喜剧片 | xǐ jù piàn | comedy | 让人发笑的电影 | 这部＿＿让观众从头笑到尾。
-动画片 | dòng huà piàn | animated film, cartoon | 用画出来或电脑做出的图像拍成的影片 | 孩子们最喜欢看＿＿里那只会说话的小熊。
-科幻片 | kē huàn piàn | science-fiction film | 讲科学幻想故事的电影 | 这部＿＿讲的是人类移民到火星的故事。
+动画片 | dòng huà piàn | animated film, cartoon | 一张张图连起来放映、像活了一样的影视作品 | 孩子们最喜欢看＿＿里那只会说话的小熊。
+科幻片 | kē huàn piàn | science-fiction film | 讲未来世界、外星人、高新技术等想象故事的电影 | 这部＿＿讲的是人类移民到火星的故事。
 爱情片 | ài qíng piàn | romance film | 讲爱情故事的电影 | 这部＿＿讲的是一对年轻人相爱的故事。
 悬疑片 | xuán yí piàn | mystery film | 情节有很多疑问、到最后才揭开的电影 | 这部＿＿直到最后几分钟，观众才知道画是谁拿走的。
 剧情片 | jù qíng piàn | drama (film) | 以故事和人物为主的电影 | ＿＿不靠特效，而是靠故事和人物打动观众。
-武侠 | wǔ xiá | martial-arts chivalry | 会武功、讲义气的侠客 | 他从小爱看＿＿小说，梦想自己也能行侠仗义。
+武侠 | wǔ xiá | martial-arts chivalry | 有功夫、讲义气、行走江湖的英雄 | 他从小爱看＿＿小说，梦想自己也能行侠仗义。
 `,
   },
   {
@@ -314,7 +314,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 特写 | tè xiě | close-up | 把人或物的一部分放大的镜头 | 镜头慢慢推近，最后给了她的眼睛一个＿＿。
 长镜头 | cháng jìng tóu | long take | 很长时间不切换的一个镜头 | 这个＿＿拍了整整五分钟，中间一次都没有剪开。
-慢镜头 | màn jìng tóu | slow motion | 动作比实际慢的镜头 | 运动员冲过终点的那一刻，电视里用＿＿重放了一遍。
+慢镜头 | màn jìng tóu | slow motion | 画面动作比实际速度缓的拍摄效果 | 运动员冲过终点的那一刻，电视里用＿＿重放了一遍。
 蒙太奇 | méng tài qí | montage | 把不同的镜头组接在一起的方法 | ＿＿是把不同的镜头剪接在一起，讲出一个完整的故事。
 剪辑 | jiǎn jí | to edit (film) | 把拍好的镜头选择、组合起来 | 拍了一百个小时的素材，＿＿以后只留下两个小时。
 配乐 | pèi yuè | film score | 为电影等配的音乐 | 这部电影的＿＿非常感人，很多人看完都去买了原声唱片。
@@ -394,8 +394,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 邮戳 | yóu chuō | postmark | 邮局盖在信上的日期印记 | 报名表以寄出时的＿＿日期为准。
 公函 | gōng hán | official letter | 机关之间来往的信件 | 两个部门之间常常通过＿＿联系。
 批文 | pī wén | written approval | 上级批准的文件 | 拿到政府的＿＿以后，这座桥才能开工。
-红头文件 | hóng tóu wén jiàn | official directive | 政府机关发出的、标题印成红色的正式文件 | 这件事已经写进了＿＿，各部门都要执行。
-复印件 | fù yìn jiàn | photocopy | 复印出来的文件 | 办理手续时，要带身份证原件和＿＿。
+红头文件 | hóng tóu wén jiàn | official directive | 政府机关下发的、标题为醒目朱色的正式公告 | 这件事已经写进了＿＿，各部门都要执行。
+复印件 | fù yìn jiàn | photocopy | 照着原稿拷贝出的副本 | 办理手续时，要带身份证原件和＿＿。
 原件 | yuán jiàn | original (document) | 最初的文件，不是复印的 | 这份是复印件，请把＿＿也拿来给我看一下。 | 复印件
 一沓 | yì dá | a stack (of paper) | 叠在一起的一些纸 | 他从包里拿出＿＿文件，放在桌上。
 `,
@@ -463,7 +463,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Posts", "任免"],
     data: `
-任命 | rèn mìng | to appoint | 下命令让某人担任职务 | 他被＿＿为这所大学的校长。
+任命 | rèn mìng | to appoint | 正式委派某人担当职务 | 他被＿＿为这所大学的校长。
 任免 | rèn miǎn | to appoint and dismiss | 任命和免去职务 | 干部的＿＿要按照规定的程序进行。
 上任 | shàng rèn | to take office | 开始担任职务 | 新市长＿＿以后，先去了几个老街区走访。 | 就职
 就职 | jiù zhí | to assume office | 正式开始担任某个职务 | 新总统在＿＿典礼上发表了讲话。
@@ -485,7 +485,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 赦免 | shè miǎn | to pardon | 依法免除或减轻罪犯的刑罚 | 国王＿＿了这名犯人，让他回家与家人团聚。 | 特赦 大赦
 特赦 | tè shè | special pardon | 国家对特定的罪犯免除或减轻刑罚 | 在国庆的时候，政府＿＿了一批表现好的犯人。 | 大赦
 大赦 | dà shè | general amnesty | 国家对某一时期内的犯人普遍免除或减轻刑罚 | 古代新皇帝登基时，常常宣布＿＿天下。
-有法可依 | yǒu fǎ kě yī | to have laws to go by | 做事有法律可以依照 | 这部法律施行以后，保护野生动物就＿＿了。
+有法可依 | yǒu fǎ kě yī | to have laws to go by | 做事拿得出成文规定作凭借 | 这部法律施行以后，保护野生动物就＿＿了。
 条文 | tiáo wén | clause, article | 法律、规章里分条的文字 | 这部法律一共有一百多条＿＿。
 细则 | xì zé | detailed rules | 有关规章、制度的详细规定 | 新规定公布以后，有关部门还要制定实施＿＿。
 `,
@@ -517,7 +517,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 冰释前嫌 | bīng shì qián xián | to bury the hatchet | 像冰融化一样消除以前的怨恨 | 经过一次长谈，两位老朋友终于＿＿，又像以前一样好了。
 停火 | tíng huǒ | ceasefire | 停止交战 | 双方同意从明天开始＿＿，进行和平谈判。
 求同存异 | qiú tóng cún yì | to seek common ground | 找出共同点，保留不同意见 | 双方本着＿＿的精神，达成了协议。 | 各让一步
-各让一步 | gè ràng yí bù | each side gives a little | 双方都做出一些让步 | 只要大家＿＿，问题就能解决。
+各让一步 | gè ràng yí bù | each side gives a little | 双方都退了些，互相妥协 | 只要大家＿＿，问题就能解决。
 `,
   },
   {
@@ -568,8 +568,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Local Government", "地方行政"],
     data: `
-直辖市 | zhí xiá shì | municipality (directly governed) | 由中央政府直接管理的城市 | 中国有四个＿＿：北京、天津、上海和重庆。
-自治区 | zì zhì qū | autonomous region | 少数民族聚居、实行区域自治的省一级行政区 | 中国有五个＿＿，比如西藏和新疆。
+直辖市 | zhí xiá shì | municipality (directly governed) | 和省同级、归国务院管的都会，如北京、上海 | 中国有四个＿＿：北京、天津、上海和重庆。
+自治区 | zì zhì qū | autonomous region | 少数民族聚居、和省同级的行政单位，如西藏 | 中国有五个＿＿，比如西藏和新疆。
 特区 | tè qū | special zone | 实行特殊政策的地区 | 中国最早设立的经济＿＿有四个，都在南方沿海。
 乡镇 | xiāng zhèn | townships and towns | 乡和镇，县以下的行政区 | 这条公路通到了县里所有的＿＿。
 村委会 | cūn wěi huì | village committee | 村民选出来管理村里事务的组织 | 修路的事，＿＿召开村民大会讨论决定。
@@ -577,7 +577,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 首府 | shǒu fǔ | capital (of a region) | 自治区或州等的政府所在地 | 呼和浩特是内蒙古自治区的＿＿。
 市政 | shì zhèng | municipal administration | 城市的行政管理工作和公共设施 | 修路、供水和路灯都属于＿＿工程。
 区划 | qū huà | zoning, division | 区域的划分 | 根据新的行政＿＿，这两个县合并成了一个区。
-地级市 | dì jí shì | prefecture-level city | 行政地位相当于地区一级的城市 | 这个＿＿下面管着三个县和两个区。 | 直辖市
+地级市 | dì jí shì | prefecture-level city | 比省低、比县高一档的都会 | 这个＿＿下面管着三个县和两个区。 | 直辖市
 `,
   },
   // Unit 12: Finance and Markets.
@@ -585,7 +585,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Credit and Pawning", "赊账和典当"],
     data: `
 赊账 | shē zhàng | to buy on credit | 买东西时先记账，以后再付钱 | 以前村里的小店允许熟人＿＿，到月底再一起付钱。 | 赊购
-赊购 | shē gòu | to purchase on credit | 用赊账的方式购买 | 这家工厂向供应商＿＿了一批原料，约定三个月后付款。
+赊购 | shē gòu | to purchase on credit | 先拿货、以后再付钱 | 这家工厂向供应商＿＿了一批原料，约定三个月后付款。
 赎回 | shú huí | to redeem | 用钱把抵押的东西换回来 | 他攒够了钱，终于把当掉的手表＿＿了。
 借据 | jiè jù | IOU, receipt for a loan | 借钱或借东西时写的凭证 | 借钱给别人时，最好让对方写一张＿＿。
 借贷 | jiè dài | to borrow or lend money | 借钱或者把钱借给别人 | 银行的主要业务之一就是＿＿。
@@ -623,7 +623,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 跳楼价 | tiào lóu jià | rock-bottom price | 低得不能再低的价钱 | 商店门口写着：“全场＿＿，一件十元！”
 大减价 | dà jiǎn jià | big sale | 价钱大幅度降低 | 年底商场＿＿，很多东西都打五折。 | 甩卖
 摆摊 | bǎi tān | to set up a stall | 在路边摆放货物出售 | 他每天晚上在夜市＿＿卖小吃。
-货真价实 | huò zhēn jià shí | genuine goods at a fair price | 货物不是假的，价钱也公道 | 这家老店的东西＿＿，几十年来一直很受欢迎。
+货真价实 | huò zhēn jià shí | genuine goods at a fair price | 东西不是假的，要的钱也公道 | 这家老店的东西＿＿，几十年来一直很受欢迎。
 `,
   },
   {
@@ -646,12 +646,12 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 英镑 | yīng bàng | pound sterling | 英国的货币 | 在英国买东西要用＿＿。
 卢布 | lú bù | rouble | 俄罗斯的货币 | 去莫斯科旅游，要先把钱换成＿＿。
-泰铢 | tài zhū | baht | 泰国的货币 | 在泰国街头吃一碗面，大约要五十＿＿。
+泰铢 | tài zhū | baht | 曼谷所在国家使用的钱 | 在泰国街头吃一碗面，大约要五十＿＿。
 美金 | měi jīn | US dollar (informal) | 美元 | 在美国买东西用美元，人们也常常把美元叫作＿＿。
 港币 | gǎng bì | Hong Kong dollar | 香港的货币 | 在香港坐地铁要用＿＿。
 汇价 | huì jià | exchange rate | 一种货币兑换另一种货币的价格 | 最近欧元的＿＿一直在上涨。
 换汇 | huàn huì | to exchange currency | 用本国货币换外国货币 | 出国留学以前，他先到银行＿＿。
-本币 | běn bì | local currency | 本国的货币 | 这个国家的＿＿贬值以后，进口商品都变贵了。
+本币 | běn bì | local currency | 自己国家发行的钱 | 这个国家的＿＿贬值以后，进口商品都变贵了。
 硬通货 | yìng tōng huò | hard currency | 价值稳定、在国际上容易兑换的货币 | 在国际贸易中，美元一直是重要的＿＿。
 保值 | bǎo zhí | to preserve value | 保持价值不降低 | 很多人买黄金是为了＿＿。
 `,
@@ -680,7 +680,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 口岸 | kǒu àn | port of entry | 可以进出国境的港口或地点 | 这个边境＿＿每天有几千辆货车通过。
 栈桥 | zhàn qiáo | pier, jetty | 伸进水里、供上下船用的桥 | 青岛的＿＿伸进海里四百多米，是这座城市的标志之一。
 客栈 | kè zhàn | inn | 旧时供客商住宿的地方 | 古镇上有一家老＿＿，现在还接待游客。
-转口 | zhuǎn kǒu | entrepôt, re-export | 货物运到一个港口再转运到别的地方 | 新加坡的＿＿贸易非常发达。
+转口 | zhuǎn kǒu | entrepôt, re-export | 商品运到一个港埠再改运到别的地方 | 新加坡的＿＿贸易非常发达。
 通关 | tōng guān | to clear customs | 货物或人员经过海关检查放行 | 有了新系统，货物一个小时就能＿＿。
 驳船 | bó chuán | barge | 在河道或港口里运货的平底船 | 一艘艘＿＿把货物从大船运到岸上。
 中转站 | zhōng zhuǎn zhàn | transfer station | 货物或旅客转运的地方 | 这个港口是亚洲重要的货物＿＿。 | 转口
