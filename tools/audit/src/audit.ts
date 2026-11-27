@@ -108,6 +108,11 @@ export function audit(subject: CompiledSubject, outlines: ReadonlyMap<string, Ou
     const sameTitle = byTitle.get(normalizeTitle(topic.title.en)) ?? [];
     if (sameTitle.length > 1 && sameTitle[0] === topic.id) add("duplicate topic titles", `${topic.title.en}: ${sameTitle.join(", ")}`);
     if (!cjk.test(topic.title["zh-CN"])) add("zh title without Chinese", `${topic.id}: ${topic.title["zh-CN"]}`);
+    // An introduction says more than the description beside it, not the same words again.
+    const repeated = (["en", "zh-CN"] as const).filter(
+      (l) => topic.intro && topic.summary[l].trim() && topic.intro[l].includes(topic.summary[l].trim()),
+    );
+    if (repeated.length > 0) add("introduction that repeats its summary", `${topic.id} (${repeated.join(", ")})`);
 
     let hasFigure = false;
     const explanations = new Set<string>();
