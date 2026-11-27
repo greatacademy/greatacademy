@@ -295,13 +295,15 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Done when.** The audit reports no list repeated in a topic and no example shared between courses, and a test checks the spacing of the pinyin of every phrase.
 
-### C7.13 One Language for Native Courses (S)
+### C7.13 One Language for Native Courses (S, done)
 
 **Found.** The native courses explain in Chinese, but Gaokao's reading topics switch to English, explanations and prompts both, when the interface is in English, while grade 5 keeps Chinese; an introduction sometimes repeats the topic's description word for word.
 
 **Build.** Every native course shows its explanations and prompts in Chinese whatever the interface language; introductions say more than the description.
 
 **Done when.** A test over the native courses and the audit.
+
+**Done.** The Gaokao course now teaches in Chinese like the grades and the senior courses it is built from, so its reading topics no longer switch to English with the interface. The six reading introductions of Gaokao that opened with their description now open with how the paper's wrong options and short answers are made. `content/chinese/src/native.test.ts` fails when a native course does not explain in Chinese or one of its topics has an introduction no longer than its description or holding it word for word; the audit reports every topic whose introduction repeats its summary, in any subject.
 
 ### C7.14 Texts Laid Out as in a Textbook (M)
 
