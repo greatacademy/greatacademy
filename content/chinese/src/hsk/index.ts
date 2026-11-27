@@ -36,7 +36,7 @@ import {
   sentenceGenerator,
   sentencesIntro,
 } from "../level-1/sentences.ts";
-import { GAP, type LevelOneWord, pinyinOf } from "../level-1/words.ts";
+import { GAP, type LevelOneWord } from "../level-1/words.ts";
 import { type LevelWriting, levelWorked, levelWritingId } from "../level-1/writing.ts";
 import { levelTwoPlan } from "../level-2/plan.ts";
 import { sentences as levelTwoSentences } from "../level-2/sentence-data.ts";
@@ -98,7 +98,7 @@ function wordMates(batch: readonly LevelOneWord[], level: number): readonly (rea
   return batch.map((w, i) => spread(batch, i).filter((v) => !near.get(w.word)!.has(v.word)));
 }
 
-const pinyin = (w: LevelOneWord): string => pinyinOf(w.syllables);
+const pinyin = (w: LevelOneWord): string => w.written;
 
 /** gapWhole is a sentence of a word with the gap filled by `put`, the word itself when left out. */
 const gapWhole = (w: LevelOneWord, put: string = w.word): string => w.sentence.replace(GAP, put);
@@ -598,8 +598,8 @@ function speechExam(spec: HskSpec): readonly TopicDef[] {
         `不看文字，听 HSK ${spec.name} 所考等级各个单元的词语和句子，各个话题混在一起。`,
       ),
       intro: t(
-        `Take **${w.word}** ${pinyinOf(w.syllables)}, which means "${w.meaning.en}": here it comes up among the words of every unit of the levels HSK ${spec.name} tests, every theme mixed, heard without being seen. You choose what a word you hear means, then which word a sentence you hear says, as the listening paper asks.`,
-        `比如 **${w.word}** ${pinyinOf(w.syllables)}，意思是${zhQuote(w.meaning["zh-CN"])}：这里它和 HSK ${spec.name} 所考等级各个单元的词语混在一起，只听不看。先选出听到的词是什么意思，再选出听到的句子里说了哪个词，像听力试卷那样。`,
+        `Take **${w.word}** ${w.written}, which means "${w.meaning.en}": here it comes up among the words of every unit of the levels HSK ${spec.name} tests, every theme mixed, heard without being seen. You choose what a word you hear means, then which word a sentence you hear says, as the listening paper asks.`,
+        `比如 **${w.word}** ${w.written}，意思是${zhQuote(w.meaning["zh-CN"])}：这里它和 HSK ${spec.name} 所考等级各个单元的词语混在一起，只听不看。先选出听到的词是什么意思，再选出听到的句子里说了哪个词，像听力试卷那样。`,
       ),
       prerequisites: [levelListeningId(last.level, last.unit)],
       encompasses: [],

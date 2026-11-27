@@ -9,7 +9,7 @@ import { point, toneless, zhQuote } from "@ga/subject-chinese";
 import { heard } from "../audio.ts";
 import type { LevelOneCharacter } from "./characters.ts";
 import { toneOf, withTone } from "./kit.ts";
-import { GAP, type LevelOneWord, pinyinOf } from "./words.ts";
+import { GAP, type LevelOneWord } from "./words.ts";
 
 /** LANGUAGE is the language the levels' speaking is heard in: standard Mandarin. */
 const LANGUAGE = "zh-CN";
@@ -123,7 +123,7 @@ const ordinal = (k: number): Text => t(ORDINALS[k] ?? `${k + 1}th`, `第${"一�
 function contrast(heardWord: LevelOneWord, other: LevelOneWord): Text {
   const h = heardWord.syllables;
   const o = other.syllables;
-  const p = pinyinOf(o);
+  const p = other.written;
   if (h.length !== o.length)
     return t(
       `**${other.word}** ${p} has ${o.length} syllable${o.length === 1 ? "" : "s"}, not ${h.length}`,
@@ -174,7 +174,7 @@ function foundIn(w: LevelOneWord): Text {
 
 /** absent says how a word offered against a sentence would sound, and that the sentence has no such sound, so it can be checked against the recording. */
 function absent(o: LevelOneWord): Text {
-  const p = pinyinOf(o.syllables);
+  const p = o.written;
   return o.syllables.length === 1
     ? t(
         `**${o.word}** would be ${p}, and the sentence has no ${p}, nor ${toneless(p)} in another tone`,
@@ -191,7 +191,7 @@ function absent(o: LevelOneWord): Text {
  * time; a word of one syllable, which that would only repeat, is put back into its sentence and read for its meaning.
  */
 function wordCheck(w: LevelOneWord): Text {
-  const p = pinyinOf(w.syllables);
+  const p = w.written;
   return w.syllables.length === 1
     ? t(
         `**Check.** Put **${w.word}** ${p} back into a sentence of this unit and read it for sense: ${marked(w)} There it means "${w.meaning.en}", and the sentence makes sense.`,
@@ -217,12 +217,12 @@ export interface ListeningExample {
 export function wordsExplanation(ex: ListeningExample): Text {
   const { word: w, wrong } = ex.word;
   const [a, b] = wrong;
-  const p = pinyinOf(w.syllables);
+  const p = w.written;
   const alike = ex.alike;
   const watch = alike
     ? t(
-        `> **Watch out.** Do not choose after the first syllable: **${alike[0].word}** ${pinyinOf(alike[0].syllables)} and **${alike[1].word}** ${pinyinOf(alike[1].syllables)} start alike. Hear the word to its last syllable.`,
-        `> **注意。** 不要只听第一个音节就选：“${alike[0].word}”${pinyinOf(alike[0].syllables)}和“${alike[1].word}”${pinyinOf(alike[1].syllables)}开头一样。要把词听到最后一个音节。`,
+        `> **Watch out.** Do not choose after the first syllable: **${alike[0].word}** ${alike[0].written} and **${alike[1].word}** ${alike[1].written} start alike. Hear the word to its last syllable.`,
+        `> **注意。** 不要只听第一个音节就选：“${alike[0].word}”${alike[0].written}和“${alike[1].word}”${alike[1].written}开头一样。要把词听到最后一个音节。`,
       )
     : t(
         `> **Watch out.** Do not choose after the first syllable: hear the word to its last syllable, tone and all, before you look at the meanings.`,
@@ -252,7 +252,7 @@ export function listeningBanks(spec: UnitSpeechSpec): {
 } {
   const id = levelListeningId(spec.level, spec.unit);
   const { words, chars } = spec;
-  const pinyin = (w: LevelOneWord) => pinyinOf(w.syllables);
+  const pinyin = (w: LevelOneWord) => w.written;
   // Every pair of words is compared, so each text's sound is worked out once: at a Worker's startup this is most of the cost.
   const sounds = new Map<string, readonly string[]>();
   const soundOf = (text: string): readonly string[] => {
@@ -358,8 +358,8 @@ function buildUnitListeningTopic(spec: UnitSpeechSpec): TopicDef {
       `不看文字，听懂“${spec.theme["zh-CN"]}”单元的词语，单说的和在句子里的。`,
     ),
     intro: t(
-      `Take **${w.word}** ${pinyinOf(w.syllables)}: here you hear it played without seeing it, and choose what it means, "${w.meaning.en}". Then you hear the unit's words in their sentences, as in ${filled(sw)}, and pick out the word that was said, **${sw.word}**. Listen for every syllable and its tone; you can play each recording as often as you like.`,
-      `比如 **${w.word}** ${pinyinOf(w.syllables)}：这里只听录音、不看文字，选出它的意思${zhQuote(w.meaning["zh-CN"])}。然后听本单元的词语在句子里怎么说，比如“${filled(sw)}”，找出句子里说到的词“${sw.word}”。要听清每个音节和它的声调；录音可以反复播放。`,
+      `Take **${w.word}** ${w.written}: here you hear it played without seeing it, and choose what it means, "${w.meaning.en}". Then you hear the unit's words in their sentences, as in ${filled(sw)}, and pick out the word that was said, **${sw.word}**. Listen for every syllable and its tone; you can play each recording as often as you like.`,
+      `比如 **${w.word}** ${w.written}：这里只听录音、不看文字，选出它的意思${zhQuote(w.meaning["zh-CN"])}。然后听本单元的词语在句子里怎么说，比如“${filled(sw)}”，找出句子里说到的词“${sw.word}”。要听清每个音节和它的声调；录音可以反复播放。`,
     ),
     prerequisites: [spec.after],
     encompasses: [],
@@ -512,7 +512,7 @@ export interface SpeakingExample {
 /** sayExplanation explains saying a word after its recording with an example word. */
 export function sayExplanation(ex: SpeakingExample): Text {
   const w = ex.word;
-  const p = pinyinOf(w.syllables);
+  const p = w.written;
   const pair = thirdPairs(w)[0];
   const watch =
     pair === undefined
@@ -533,7 +533,7 @@ export function sayExplanation(ex: SpeakingExample): Text {
 /** readExplanation explains reading a sentence aloud with an example sentence. */
 export function readExplanation(ex: SpeakingExample): Text {
   const { text, word: w } = ex.sentence;
-  const p = pinyinOf(w.syllables);
+  const p = w.written;
   return t(
     `Read the sentence aloud at a calm speed, as if telling someone. First find the unit's word and keep it together, then read the sentence in its parts. Take “${text}”: the word is **${w.word}** ${p}, its ${w.syllables.length} syllable${w.syllables.length === 1 ? "" : "s"} said in one go. ${pauseStep(text).en}\n\n> **Watch out.** Do not read one character at a time with the same gap after each: the characters of a word go together. If you stumble, finish the sentence, then read it again from the start.`,
     `用平稳的速度大声朗读句子，像在讲给别人听。先找出本单元的词，把它连起来读；再按句子的段落读。比如“${text}”：本单元的词是 **${w.word}** ${p}，${w.syllables.length}个音节一口气读出来。${pauseStep(text)["zh-CN"]}\n\n> **注意。** 不要一个字一个字地读、每个字后面停得一样长：一个词里的字要连起来读。读错了不要停在半路改，先把句子读完，再从头读一遍。`,
@@ -571,7 +571,7 @@ export function speakingBanks(spec: UnitSpeechSpec): {
   // The recordings are named here, not when a problem is asked, so the recording tool finds every one.
   const sayAudio = said.map(heard);
   const sayWord: readonly Asked[] = sayable.map((w, i) => () => {
-    const p = pinyinOf(w.syllables);
+    const p = w.written;
     const o = sayable[otherOf(said, i, 0)]!;
     return spokenProblem(
       {
@@ -616,8 +616,8 @@ export function speakingBanks(spec: UnitSpeechSpec): {
         prompt: t(`Read the sentence aloud:\n\n> ${s}`, `大声朗读这个句子：\n\n> ${s}`),
         listen: [readAudio[i]!],
         solution: t(
-          `**Step 1: find the unit's word.** ${boldIn(s, w.word)} Keep **${w.word}** ${pinyinOf(w.syllables)} together.\n\n**Step 2: read it in its parts.** ${pauseStep(s).en}\n\n**Check.** Read it once more with the recording: ${n} characters, none added or left out, and **${w.word}** said in one go.`,
-          `**第一步：找出本单元的词。** ${boldIn(s, w.word)}“${w.word}”${pinyinOf(w.syllables)}要连起来读。\n\n**第二步：按段落读。** ${pauseStep(s)["zh-CN"]}\n\n**检验。** 跟着录音再读一遍：${n}个字，不加字、不漏字，“${w.word}”一口气读出来。`,
+          `**Step 1: find the unit's word.** ${boldIn(s, w.word)} Keep **${w.word}** ${w.written} together.\n\n**Step 2: read it in its parts.** ${pauseStep(s).en}\n\n**Check.** Read it once more with the recording: ${n} characters, none added or left out, and **${w.word}** said in one go.`,
+          `**第一步：找出本单元的词。** ${boldIn(s, w.word)}“${w.word}”${w.written}要连起来读。\n\n**第二步：按段落读。** ${pauseStep(s)["zh-CN"]}\n\n**检验。** 跟着录音再读一遍：${n}个字，不加字、不漏字，“${w.word}”一口气读出来。`,
         ),
       },
       "read",
@@ -645,8 +645,8 @@ export function speakingIntro(ex: SpeakingExample, where: Text): Text {
   const w = ex.word;
   const s = ex.sentence;
   return t(
-    `Take **${w.word}** ${pinyinOf(w.syllables)}, "${w.meaning.en}": you hear it, then say it after the recording, ${w.syllables.length} syllable${w.syllables.length === 1 ? "" : "s"}, each in its tone. Then you read sentences aloud, such as “${s.text}”, keeping **${s.word.word}** together and pausing at the punctuation. ${where.en} A speech service hears what you say and checks that it is the word or sentence shown.`,
-    `比如 **${w.word}** ${pinyinOf(w.syllables)}，意思是${zhQuote(w.meaning["zh-CN"])}：先听录音，再跟着说，${w.syllables.length}个音节，每个都读准声调。然后大声朗读句子，比如“${s.text}”，把“${s.word.word}”连起来读，在标点处停顿。${where["zh-CN"]}语音服务听你说的话，检查是不是题目里的词或句子。`,
+    `Take **${w.word}** ${w.written}, "${w.meaning.en}": you hear it, then say it after the recording, ${w.syllables.length} syllable${w.syllables.length === 1 ? "" : "s"}, each in its tone. Then you read sentences aloud, such as “${s.text}”, keeping **${s.word.word}** together and pausing at the punctuation. ${where.en} A speech service hears what you say and checks that it is the word or sentence shown.`,
+    `比如 **${w.word}** ${w.written}，意思是${zhQuote(w.meaning["zh-CN"])}：先听录音，再跟着说，${w.syllables.length}个音节，每个都读准声调。然后大声朗读句子，比如“${s.text}”，把“${s.word.word}”连起来读，在标点处停顿。${where["zh-CN"]}语音服务听你说的话，检查是不是题目里的词或句子。`,
   );
 }
 

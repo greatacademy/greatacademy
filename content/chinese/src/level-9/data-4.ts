@@ -149,7 +149,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 染坊 | rǎn fáng | dye house | 旧时给布染色的作坊 | 过去镇上有一家＿＿，河边常常晒满了刚染好的蓝布。
 染料 | rǎn liào | dye | 用来给东西着色的材料 | 古人用植物的根和叶子做＿＿，给布染上蓝色和红色。
 染色 | rǎn sè | to dye | 给东西着上颜色 | 这些羊毛先洗干净，再＿＿，然后才能织成彩色的毛衣。
-蓝印花布 | lán yìn huā bù | blue calico | 一种靛青底、白色图案的传统土织物 | 江南水乡的老人喜欢用蓝底白花的＿＿做头巾和衣服。
+蓝印花布 | lán yìn / huā bù | blue calico | 一种靛青底、白色图案的传统土织物 | 江南水乡的老人喜欢用蓝底白花的＿＿做头巾和衣服。
 浸泡 | jìn pào | to soak | 放在水或别的液体里泡着 | 染布之前，要先把布放在清水里＿＿一夜。
 浸透 | jìn tòu | to soak through | 液体完全进到里面 | 大雨把他的衣服＿＿了，连里面的衬衫都是湿的。
 布料 | bù liào | cloth, fabric | 做衣服等用的布 | 这种＿＿又软又透气，很适合做夏天的衣服。
@@ -166,7 +166,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 扎营 | zhā yíng | to pitch camp | 搭起帐篷住下 | 天快黑了，登山队决定在山脚下＿＿，第二天一早再出发。
 挣扎 | zhēng zhá | to struggle | 用力想摆脱 | 一只小鸟被网缠住了，正在拼命＿＿。
 包裹 | bāo guǒ | parcel | 包好要寄出去的东西 | 快递员送来一个＿＿，里面是奶奶寄来的家乡特产。
-裹足不前 | guǒ zú bù qián | to hesitate to go forward | 停下来不敢往前走 | 遇到一点困难就＿＿，是不会成功的。
+裹足不前 | guǒ zú - bù qián | to hesitate to go forward | 停下来不敢往前走 | 遇到一点困难就＿＿，是不会成功的。
 沉浸 | chén jìn | to be immersed in | 完全进入某种气氛或想法之中 | 节日的晚上，大家都＿＿在快乐之中。
 浸湿 | jìn shī | to wet, to soak | 被液体泡湿 | 他跑完步，额头上的头发都被汗水＿＿了。
 `,
@@ -183,7 +183,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 藤条 | téng tiáo | rattan cane | 藤的长茎 | 工人把＿＿泡软以后，才能把它弯成各种形状。
 竹编 | zhú biān | bamboo weaving | 用细竹条编东西的手艺 | 这个小镇的＿＿很有名，竹篮、竹席、竹灯笼都编得十分精巧。
 草编 | cǎo biān | straw weaving | 以草为材料的编织手艺 | 农民用晒干的麦子茎做＿＿，编出了草帽和草鞋。
-顺藤摸瓜 | shùn téng mō guā | to follow a clue to its source | 比喻沿着线索找到要找的人或东西 | 警察＿＿，很快就找到了丢失的自行车。
+顺藤摸瓜 | shùn téng - mō guā | to follow a clue to its source | 比喻沿着线索找到要找的人或东西 | 警察＿＿，很快就找到了丢失的自行车。
 `,
   },
   {
@@ -283,7 +283,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 蒲公英 | pú gōng yīng | dandelion | 一种开黄花的草，种子带着白毛，能随风飞 | 我轻轻一吹，＿＿的种子就飞走了。
 蒲团 | pú tuán | round straw cushion | 用蒲草等编成的圆形坐垫 | 寺庙里的地上放着几个圆圆的＿＿。
 凳子 | dèng zi | stool | 没有靠背的坐具 | 他踩着＿＿，把书放到了书架的最上面。
-坐冷板凳 | zuò lěng bǎn dèng | to be kept on the bench | 比喻受到冷落，长期没有机会做事 | 他在球队里＿＿了一个赛季，一场比赛也没上。
+坐冷板凳 | zuò / lěng bǎn dèng | to be kept on the bench | 比喻受到冷落，长期没有机会做事 | 他在球队里＿＿了一个赛季，一场比赛也没上。
 桐油 | tóng yóu | tung oil | 用油桐的种子榨出来的油 | 木船涂上一层＿＿，就不容易被水泡坏了。
 泡桐 | pāo tóng | paulownia | 一种长得很快、木材很轻的树 | 农村常常在房前屋后种＿＿，因为它长得快，木头又轻。
 油桐 | yóu tóng | tung tree | 种子可以榨油的一种树 | 四月，山上的＿＿开满了白花，秋天结的果实里有能榨油的种子。
@@ -299,7 +299,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 丹青 | dān qīng | painting | 红色和青色的颜料，指绘画 | 这位老画家一生爱好＿＿，画了很多山水和花鸟。
 泼墨 | pō mò | splashed-ink painting | 一种把墨大片地洒在纸上的画法 | 他用＿＿的画法，几笔就画出了一片烟雨中的远山。
 活泼 | huó po | lively | 生动自然，不呆板 | 画上的几只小猫画得很＿＿，好像要从纸上跳下来。
-文房四宝 | wén fáng sì bǎo | the four treasures of the study | 毛笔、墨、纸和砚台 | 毛笔、墨和宣纸都属于＿＿。
+文房四宝 | wén fáng - sì bǎo | the four treasures of the study | 毛笔、墨、纸和砚台 | 毛笔、墨和宣纸都属于＿＿。
 雕版 | diāo bǎn | woodblock | 刻上文字或图画、用来印刷的木板 | 唐代的人已经会用＿＿印书，先把字刻在木板上，再印到纸上。
 活字 | huó zì | movable type | 一个一个可以拼起来印刷的字 | 北宋的时候，中国人发明了＿＿印刷，一个字可以用很多次。
 刻刀 | kè dāo | carving knife | 雕刻用的小刀 | 师傅拿起＿＿，在木板上一点一点地刻出了花纹。
@@ -333,7 +333,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 门神 | mén shén | door gods | 贴在大门上、守护家门的神像 | 过年时，有些人家在大门上贴两张＿＿，希望全家平安。
 福字 | fú zì | the character for good fortune | 写着“福”的红纸 | 春节时，很多人家把＿＿倒着贴，意思是“福到了”。
 瑞雪 | ruì xuě | timely snow | 冬天下的及时的大雪 | 农民说“＿＿兆丰年”，冬天下大雪，第二年的庄稼往往长得好。
-碎碎平安 | suì suì píng ān | broken pieces bring peace | 打破东西时说的吉利话，取“岁岁”的谐音 | 过年时不小心打破了一个碗，奶奶马上笑着说：“＿＿！”
+碎碎平安 | suì suì - píng ān | broken pieces bring peace | 打破东西时说的吉利话，取“岁岁”的谐音 | 过年时不小心打破了一个碗，奶奶马上笑着说：“＿＿！”
 `,
   },
   {
@@ -361,7 +361,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 脉搏 | mài bó | pulse | 心脏跳动时血管的跳动 | 跑完步以后，他的＿＿每分钟跳一百多次。
 奔驰 | bēn chí | to gallop, to speed | 车马等很快地跑 | 一群马在草原上＿＿，扬起了一片尘土。
 驰名 | chí míng | famous far and wide | 名声传得很远 | 景德镇的瓷器＿＿中外。
-背道而驰 | bèi dào ér chí | to run counter to | 比喻方向和目标完全相反 | 他说要减肥，每天却吃很多甜食，这和他的目标＿＿。
+背道而驰 | bèi dào - ér chí | to run counter to | 比喻方向和目标完全相反 | 他说要减肥，每天却吃很多甜食，这和他的目标＿＿。
 凯旋 | kǎi xuán | to return in triumph | 打了胜仗或比赛得胜回来 | 拿了冠军的队员们＿＿归来，很多人到机场欢迎他们。
 凯歌 | kǎi gē | song of triumph | 庆祝胜利的歌 | 我们的球队一路高奏＿＿，打进了决赛。
 夺冠 | duó guàn | to win the championship | 夺得冠军 | 经过一年的努力，这支年轻的球队终于＿＿了。
@@ -403,8 +403,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 木棍 | mù gùn | wooden stick | 木头做的棍子 | 爷爷走山路的时候，手里总是拿着一根＿＿，帮助自己走路。 | 竹竿
 竹竿 | zhú gān | bamboo pole | 用竹子的主干做成的长棍 | 奶奶在院子里架起一根长＿＿，把洗好的衣服挂在上面晒。 | 木棍
 钓竿 | diào gān | fishing rod | 捉鱼时挂线挂饵的长杆 | 他拿着＿＿坐在湖边，一个上午钓了三条鱼。
-撑竿跳高 | chēng gān tiào gāo | pole vault | 握着长杆借力越过横梁的田径项目 | ＿＿运动员拿着长竿快速助跑，然后跳过高高的横杆。
-立竿见影 | lì gān jiàn yǐng | to get instant results | 比喻马上就见到效果 | 锻炼身体的效果不会＿＿，要坚持几个月才能看出来。
+撑竿跳高 | chēng gān / tiào gāo | pole vault | 握着长杆借力越过横梁的田径项目 | ＿＿运动员拿着长竿快速助跑，然后跳过高高的横杆。
+立竿见影 | lì gān - jiàn yǐng | to get instant results | 比喻马上就见到效果 | 锻炼身体的效果不会＿＿，要坚持几个月才能看出来。
 棍术 | gùn shù | staff fighting | 挥舞长木棒的武艺 | 他练了三年＿＿，一根长棍在他手里转得飞快。
 靶子 | bǎ zi | target | 练习射击或射箭的目标 | 射箭场上的＿＿画着一圈一圈的彩色圆环。
 靶心 | bǎ xīn | bull's-eye | 靶子的中心 | 他一箭射中了＿＿，得了十分。
@@ -460,16 +460,16 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Gymnastics and Fitness", "体操和健身"],
     data: `
-自由体操 | zì yóu tǐ cāo | floor exercise | 在大地毯上做翻腾、跳跃等动作的体操项目 | ＿＿是在一块大地毯上完成的，运动员要做翻腾、跳跃等动作。
+自由体操 | zì yóu / tǐ cāo | floor exercise | 在大地毯上做翻腾、跳跃等动作的体操项目 | ＿＿是在一块大地毯上完成的，运动员要做翻腾、跳跃等动作。
 吊环 | diào huán | rings | 双手抓住两个挂在空中的圆环做动作的项目 | ＿＿运动员双手抓住两个挂在空中的圆环，做出各种动作。
 鞍马 | ān mǎ | pommel horse | 用双手撑在有两个把手的器械上转动身体的项目 | ＿＿的上面有两个把手，运动员用双手撑着，让身体和腿不停地转动。
 跳马 | tiào mǎ | vault | 助跑以后用手撑一下器械，在空中翻转的项目 | ＿＿运动员快速助跑以后，用手撑一下器械，在空中翻转，再落到地上。
 平衡木 | píng héng mù | balance beam | 在一根窄木头上做动作的项目 | ＿＿只有十厘米宽，运动员在上面跳跃、翻转，一点也不能出错。
 俯卧撑 | fǔ wò chēng | push-up | 面朝下，用双手把身体撑起来再放下的运动 | 他每天早上做五十个＿＿，用双手把身体撑起来再放下。
-仰卧起坐 | yǎng wò qǐ zuò | sit-up | 躺下再坐起来的运动 | 他躺在垫子上，一口气做了三十个＿＿。
+仰卧起坐 | yǎng wò / qǐ zuò | sit-up | 躺下再坐起来的运动 | 他躺在垫子上，一口气做了三十个＿＿。
 哑铃 | yǎ líng | dumbbell | 一种两头大、中间细的举重器械 | 他每天举二十分钟＿＿，手臂上的肌肉越来越结实。
 跑步机 | pǎo bù jī | treadmill | 在室内原地奔走锻炼的器械 | 下雨天不能出去跑步，他就在家里的＿＿上跑。
-广播体操 | guǎng bō tǐ cāo | radio calisthenics | 跟着广播里的音乐和口令做的体操 | 每天上午第二节课以后，全校同学都到操场上做＿＿。
+广播体操 | guǎng bō / tǐ cāo | radio calisthenics | 跟着广播里的音乐和口令做的体操 | 每天上午第二节课以后，全校同学都到操场上做＿＿。
 `,
   },
   {
@@ -478,7 +478,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 自由泳 | zì yóu yǒng | freestyle | 对泳姿没有限制的游泳项目 | ＿＿比赛对泳姿没有限制，大多数运动员用的是爬泳，因为它最快。 | 蛙泳 仰泳
 蛙泳 | wā yǒng | breaststroke | 像两栖类田鸡那样蹬腿的游法 | ＿＿的动作像青蛙，两只手一起向外划，两条腿一起向后蹬。
 仰泳 | yǎng yǒng | backstroke | 脸朝上的泳姿 | 在四种泳姿里，只有＿＿是脸朝上游的。
-花样游泳 | huā yàng yóu yǒng | artistic swimming | 在水中随着音乐做各种优美动作的项目 | ＿＿运动员在水里随着音乐做出各种优美的动作，好像在水中跳舞。
+花样游泳 | huā yàng / yóu yǒng | artistic swimming | 在水中随着音乐做各种优美动作的项目 | ＿＿运动员在水里随着音乐做出各种优美的动作，好像在水中跳舞。
 泳池 | yǒng chí | swimming pool | 游泳的池子 | 这个＿＿长五十米，可以举行正式的比赛。
 泳镜 | yǒng jìng | swimming goggles | 游泳时戴的眼镜 | 他戴上＿＿，在水下也能看得很清楚。
 淋浴 | lín yù | shower | 用从上面喷下来的水洗澡 | 游泳之前要先＿＿，把身体冲洗干净。
@@ -492,7 +492,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 冰壶 | bīng hú | curling | 在冰上推石头做的壶的运动 | ＿＿比赛中，运动员把石头做的壶推出去，队友在前面用刷子刷冰。
 速滑 | sù huá | speed skating | 比速度的滑冰项目 | ＿＿运动员弯着腰，在冰上滑得飞快，比的是谁用的时间少。
-花样滑冰 | huā yàng huá bīng | figure skating | 在冰上随着音乐跳跃、旋转的项目 | ＿＿运动员在冰上随着音乐跳跃、旋转，像跳舞一样。
+花样滑冰 | huā yàng / huá bīng | figure skating | 在冰上随着音乐跳跃、旋转的项目 | ＿＿运动员在冰上随着音乐跳跃、旋转，像跳舞一样。
 冬奥会 | dōng ào huì | Winter Olympics | 冬季奥林匹克运动会 | 二零二二年，北京举办了第二十四届＿＿。
 冰场 | bīng chǎng | ice rink | 滑冰的场地 | 冬天，公园里的湖结了厚厚的冰，变成了一个大＿＿。
 冰刀 | bīng dāo | skate blade | 冰鞋下面的金属刀片 | 冰鞋下面的＿＿又薄又锋利，要小心别划伤手。
@@ -524,7 +524,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 淘汰赛 | táo tài sài | knockout stage | 输了就不能继续比的比赛 | 到了＿＿阶段，每场比赛输的一方就要回家了。
 小组赛 | xiǎo zǔ sài | group stage | 把参赛队分成几个组、在组里比的比赛 | 在＿＿中，每个组的四支球队要互相比一场。
 加时赛 | jiā shí sài | extra time | 常规阶段打平后多打的一段 | 两队九十分钟踢成一比一，比赛进入了＿＿。
-种子选手 | zhǒng zi xuǎn shǒu | seeded player | 水平高、事先安排开的选手 | 他是这次比赛的头号＿＿，第一轮不会遇到很强的对手。
+种子选手 | zhǒng zi / xuǎn shǒu | seeded player | 水平高、事先安排开的选手 | 他是这次比赛的头号＿＿，第一轮不会遇到很强的对手。
 黑马 | hēi mǎ | dark horse | 比喻意外取得好成绩的人 | 这支没有名气的球队打进了决赛，成了这次比赛最大的＿＿。
 爆冷 | bào lěng | to cause an upset | 出现意想不到的比赛结果 | 世界排名第一的选手第一轮就输了，比赛＿＿了。
 打平 | dǎ píng | to draw | 比赛双方得分相同 | 两队踢了九十分钟，最后一比一＿＿。
@@ -544,7 +544,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 闭幕式 | bì mù shì | closing ceremony | 大会结束时举行的仪式 | 在运动会的＿＿上，大家依依不舍地告别。
 圣火 | shèng huǒ | sacred flame | 奥运会等大会上点燃的火 | 奥运会的＿＿要在希腊点燃，再传到举办的城市。
 奖牌榜 | jiǎng pái bǎng | medal table | 按得到的奖牌多少排的名次表 | 比赛的最后一天，这个国家在＿＿上排到了第一名。
-不胜枚举 | bù shèng méi jǔ | too many to list | 多得没办法一个一个地说出来 | 这位运动员一生得过的奖牌和奖杯＿＿。
+不胜枚举 | bù shèng - méi jǔ | too many to list | 多得没办法一个一个地说出来 | 这位运动员一生得过的奖牌和奖杯＿＿。
 `,
   },
   {
@@ -568,13 +568,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 攀岩 | pān yán | rock climbing | 用手和脚爬上陡的岩石 | 他戴好安全绳，开始在一面陡直的墙上＿＿。
 蹦极 | bèng jí | bungee jumping | 绑着有弹性的绳子从高处跳下去 | 他从五十米高的桥上跳下去，第一次玩了＿＿。
 越野 | yuè yě | cross-country | 在野外、不走平路的运动 | ＿＿跑的路线要经过树林、小河和山坡。
-翻山越岭 | fān shān yuè lǐng | to cross mountains | 越过一座座山 | 登山队＿＿，走了三天，终于到达了山顶。
+翻山越岭 | fān shān - yuè lǐng | to cross mountains | 越过一座座山 | 登山队＿＿，走了三天，终于到达了山顶。
 陡坡 | dǒu pō | steep slope | 倾斜得很厉害的斜面 | 这条路有一段＿＿，骑自行车上不去，只能推着走。
 分水岭 | fēn shuǐ lǐng | watershed | 把两个水系分开的山；比喻重要的转折点 | 那次受伤是他运动生涯的＿＿，从那以后，他改当了教练。
 跳伞 | tiào sǎn | to parachute | 背着降落伞从飞机上跳下 | 他从三千米高的飞机上＿＿，在空中飞了好一会儿才打开伞。
 滑翔伞 | huá xiáng sǎn | paraglider | 人可以挂在下面、从山上飞下来的伞 | 他背着＿＿从山顶跑下去，借着风慢慢飞上了天空。
 淋湿 | lín shī | to get soaked | 被雨水等浇湿 | 突然下起了大雨，我们没带伞，全身都被＿＿了。
-白跑一趟 | bái pǎo yī tàng | to make a wasted trip | 去了一次，没有达到目的 | 我到了体育馆才知道比赛改了时间，＿＿。
+白跑一趟 | bái / pǎo / yī tàng | to make a wasted trip | 去了一次，没有达到目的 | 我到了体育馆才知道比赛改了时间，＿＿。
 `,
   },
   // Unit 12: Formal Writing.
@@ -584,9 +584,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 公告 | gōng gào | public announcement | 政府、机关或公司向大家公开发布的重要事情 | 公司在网站上发布＿＿，宣布新产品下个月上市。 | 通告
 通告 | tōng gào | public notice | 普遍通知大家的文告 | 因为修路，交通部门发出＿＿：这条路下周起禁止车辆通行。 | 公告
 启事 | qǐ shì | notice (to ask for or announce something) | 为了说明某件事而登在报上或贴在墙上的短文 | 他丢了钱包，就在学校门口贴了一张寻物＿＿。
-失物招领 | shī wù zhāo lǐng | lost and found | 公开请丢东西的人来领回自己的东西 | 他在操场上拾到一块手表，交到了学校的＿＿处。
+失物招领 | shī wù / zhāo lǐng | lost and found | 公开请丢东西的人来领回自己的东西 | 他在操场上拾到一块手表，交到了学校的＿＿处。
 兹定于 | zī dìng yú | it is hereby decided that (on) | 现在决定在（某个时间） | 通知：＿＿本月十五日下午两点召开全体教师会议。
-特此通知 | tè cǐ tōng zhī | this is hereby announced | 通知最后的结束语 | 一份通知写完了正文，最后一般写上“＿＿”四个字。
+特此通知 | tè cǐ / tōng zhī | this is hereby announced | 通知最后的结束语 | 一份通知写完了正文，最后一般写上“＿＿”四个字。
 届时 | jiè shí | when the time comes | 到时候 | 明天上午九点举行开学典礼，＿＿请全体同学准时到操场集合。
 务必 | wù bì | must | 一定要 | 这份材料很重要，请你＿＿在星期五以前交上来。
 敬请 | jìng qǐng | to respectfully request | 恭敬地请 | 本周六晚上学校举行新年晚会，＿＿各位家长光临。
@@ -604,7 +604,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 收件人 | shōu jiàn rén | recipient | 收信或收包裹的人 | 快递员把包裹送到了，请＿＿签字。 | 发件人
 发件人 | fā jiàn rén | sender | 寄信或发包裹的人 | 这封信没写＿＿的名字，不知道是谁寄来的。
 敬启者 | jìng qǐ zhě | (opening formula of an old-style letter) | 旧式书信开头的客气话 | 旧式的书信常常用“＿＿”开头，意思是写信的人恭敬地向对方陈述。
-邮政编码 | yóu zhèng biān mǎ | postcode | 为了分送信件给每个地区排的六位数字 | 在中国寄信，信封左上角的六个小格子里要填写＿＿。
+邮政编码 | yóu zhèng / biān mǎ | postcode | 为了分送信件给每个地区排的六位数字 | 在中国寄信，信封左上角的六个小格子里要填写＿＿。
 顺颂 | shùn sòng | (closing formula) and I wish you | 信末祝福语开头的客气话 | 给长辈写信时，结尾可以写“＿＿安康”。
 `,
   },
@@ -631,7 +631,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 慰问信 | wèi wèn xìn | letter of sympathy | 写给受难或辛劳的人、表示关怀的书面文字 | 地震发生后，很多学生给灾区的小朋友写了＿＿，鼓励他们坚强。
 邀请函 | yāo qǐng hán | letter of invitation | 请别人来参加活动的信 | 学校给每位家长发了一份＿＿，请他们来参加毕业典礼。
 贺信 | hè xìn | letter of congratulations | 表示祝贺的信 | 学校获得了全国比赛的冠军，教育局发来＿＿，表示祝贺。
-特此证明 | tè cǐ zhèng míng | this is to certify | 证明信最后的结束语 | 学校给他开的证明上写着：“该生是我校三年级学生，＿＿。”
+特此证明 | tè cǐ / zhèng míng | this is to certify | 证明信最后的结束语 | 学校给他开的证明上写着：“该生是我校三年级学生，＿＿。”
 介绍信 | jiè shào xìn | letter of introduction | 单位开给某人去别处联系事情的证明 | 以前出差住宾馆要带单位开的＿＿，说明这个人是谁、去做什么。
 自荐信 | zì jiàn xìn | letter of self-recommendation | 向对方推销本人、争取机会的书面文字 | 他给这家公司写了一封＿＿，介绍了自己的特长，希望能得到这份工作。
 辞职信 | cí zhí xìn | letter of resignation | 说明自己不再做某份工作的信 | 他决定换一份工作，就给经理写了一封＿＿。
@@ -649,7 +649,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 默哀 | mò āi | to stand in silent tribute | 低头不说话，表示哀悼 | 全场的人起立，低头＿＿一分钟。 | 致哀
 瞻仰 | zhān yǎng | to look at with reverence | 恭敬地看 | 清明节，同学们到烈士陵园＿＿烈士纪念碑。
 肃静 | sù jìng | solemn and silent | 严肃安静 | 阅览室里请保持＿＿，不要大声说话。
-肃然起敬 | sù rán qǐ jìng | to be filled with deep respect | 很严肃地产生敬意 | 听了这位老医生在山村看病几十年的故事，大家都＿＿。
+肃然起敬 | sù rán - qǐ jìng | to be filled with deep respect | 很严肃地产生敬意 | 听了这位老医生在山村看病几十年的故事，大家都＿＿。
 严肃 | yán sù | serious, solemn | 使人感到敬畏的；认真 | 老师的表情很＿＿，大家知道这件事很重要。
 `,
   },
@@ -657,9 +657,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Reports", "报告"],
     data: `
 简报 | jiǎn bào | brief report, bulletin | 简要的情况报告 | 公司每个星期出一份＿＿，简单介绍这一周的主要工作。
-述职报告 | shù zhí bào gào | report on one's work | 向上级或大家说明自己做了什么工作的报告 | 年底，每位经理都要写一份＿＿，说明自己一年来的工作。
-调查报告 | diào chá bào gào | survey report | 把实地了解的结果整理成的书面材料 | 我们在社区里问了两百个人，写成了一份关于垃圾分类的＿＿。
-可行性报告 | kě xíng xìng bào gào | feasibility report | 分析一个计划能不能做成的报告 | 在建新工厂以前，公司请专家写了一份＿＿，分析这个计划能不能做成。
+述职报告 | shù zhí / bào gào | report on one's work | 向上级或大家说明自己做了什么工作的报告 | 年底，每位经理都要写一份＿＿，说明自己一年来的工作。
+调查报告 | diào chá / bào gào | survey report | 把实地了解的结果整理成的书面材料 | 我们在社区里问了两百个人，写成了一份关于垃圾分类的＿＿。
+可行性报告 | kě xíng xìng / bào gào | feasibility report | 分析一个计划能不能做成的报告 | 在建新工厂以前，公司请专家写了一份＿＿，分析这个计划能不能做成。
 年度 | nián dù | annual, year | 为了工作的需要而规定的一年 | 这是我们公司的＿＿总结，回顾了一年来的工作。
 季度 | jì dù | quarter (of a year) | 一年的四分之一，三个月 | 一年有四个＿＿，第一个是一月到三月。
 上半年 | shàng bàn nián | first half of the year | 一年的前六个月 | 从一月到六月，也就是今年＿＿，这家工厂生产了五万辆汽车。
@@ -675,7 +675,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 加倍 | jiā bèi | to redouble | 增加到原来的两倍；比原来更 | 考试快到了，他＿＿努力地复习。
 成倍 | chéng bèi | manyfold | 一倍一倍地 | 这几年，在网上买东西的人＿＿增加。
 倍增 | bèi zēng | to double, to multiply | 成倍地增加 | 用了新机器以后，工厂的产量＿＿，从每天一百件变成了两百件。
-事半功倍 | shì bàn gōng bèi | to get twice the result with half the effort | 用的力气小，收到的效果大 | 方法对了，学习就能＿＿。
+事半功倍 | shì bàn - gōng bèi | to get twice the result with half the effort | 用的力气小，收到的效果大 | 方法对了，学习就能＿＿。
 同比 | tóng bǐ | year on year | 跟去年同一时期相比 | 今年五月的销售额比去年五月增长了百分之十，也就是＿＿增长百分之十。 | 环比
 环比 | huán bǐ | compared with the previous period | 跟上一个时期相比 | 这个月的销售额比上个月增长了百分之五，也就是＿＿增长百分之五。
 百分点 | bǎi fēn diǎn | percentage point | 百分比中相当于百分之一的单位 | 失业率从百分之五降到百分之四，下降了一个＿＿。
@@ -701,14 +701,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Minutes of a Meeting", "会议记录"],
     data: `
-会议纪要 | huì yì jì yào | summary of a meeting | 记下会议的主要事项和决定的文件 | 开完会以后，秘书把会上决定的事情整理成一份＿＿，发给各个部门。 | 会议记录
-会议记录 | huì yì jì lù | minutes | 会议中当场记下的内容 | ＿＿要写清楚开会的时间、地点和每个人的发言。
+会议纪要 | huì yì / jì yào | summary of a meeting | 记下会议的主要事项和决定的文件 | 开完会以后，秘书把会上决定的事情整理成一份＿＿，发给各个部门。 | 会议记录
+会议记录 | huì yì / jì lù | minutes | 会议中当场记下的内容 | ＿＿要写清楚开会的时间、地点和每个人的发言。
 记录人 | jì lù rén | minute-taker | 负责记录的人 | 会议记录的最后要写上＿＿的名字。
 列席 | liè xí | to attend without a vote | 参加会议，但是没有表决权 | 这次会议，几位学生代表也＿＿了，但是他们不参加表决。
 缺席 | quē xí | to be absent | 应该参加会议而没有参加 | 今天的会议有两个人因为生病＿＿了。
 签到 | qiān dào | to sign in | 参加会议时在本子上写上自己的名字 | 参加会议的人到了以后，先在门口＿＿。
 签到表 | qiān dào biǎo | sign-in sheet | 参加会议的人写名字的表 | 会议结束后，秘书数了数＿＿上的名字，一共来了三十个人。
-举手表决 | jǔ shǒu biǎo jué | to vote by a show of hands | 用举手的方式表示同意或不同意 | 大家对这个计划没有不同意见，＿＿以后全部同意。
+举手表决 | jǔ shǒu / biǎo jué | to vote by a show of hands | 用举手的方式表示同意或不同意 | 大家对这个计划没有不同意见，＿＿以后全部同意。
 与会 | yù huì | to attend a meeting | 参加会议 | ＿＿的人都在会议记录上签了名。 | 列席
 议定 | yì dìng | to agree on after discussion | 商量以后决定 | 经过讨论，大家＿＿下次会议在三月五日召开。
 `,
@@ -749,7 +749,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 收条 | shōu tiáo | receipt (note) | 收到钱或东西时写给对方的条子 | 他把班费交给了老师，老师给他写了一张＿＿：今收到班费叁拾元整。 | 欠条 领条
 欠条 | qiàn tiáo | IOU | 欠别人钱或东西时写的条子 | 他买东西时钱不够，给店主写了一张＿＿：今欠货款玖拾元整。
 领条 | lǐng tiáo | note acknowledging items received | 领东西时写的条子 | 他从体育室领了八个篮球，在＿＿上写着：今领到篮球捌个。
-大写金额 | dà xiě jīn é | amount in capital numerals | 用壹、贰、叁等大写数字写的钱数 | 填写支票的时候，＿＿要写成“壹万元整”，不容易被别人改动。
+大写金额 | dà xiě / jīn é | amount in capital numerals | 用壹、贰、叁等大写数字写的钱数 | 填写支票的时候，＿＿要写成“壹万元整”，不容易被别人改动。
 元整 | yuán zhěng | exactly (so many) yuan | 写钱数时写在最后，表示没有零头 | 这张收据上写着：人民币壹拾捌＿＿。
 合计 | hé jì | to add up to | 合起来计算 | 三本书的价钱＿＿六十元。
 累计 | lěi jì | cumulative | 一次一次加起来 | 这个月他＿＿跑了一百公里。 | 合计
@@ -769,8 +769,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 湘江 | xiāng jiāng | Xiang River | 湖南最大的河流 | ＿＿是湖南最大的河流，从南向北流进洞庭湖。
 湘菜 | xiāng cài | Hunan cuisine | 湖南风味的菜 | ＿＿是湖南的菜，很多菜又香又辣。
 辽阔 | liáo kuò | vast | 宽广，空旷 | 内蒙古的草原十分＿＿，一眼望不到边。
-联系电话 | lián xì diàn huà | contact telephone number | 打过去能找到某人的号码 | 报名表上要填写姓名、地址和＿＿，方便我们打电话通知你。
-电子邮箱 | diàn zǐ yóu xiāng | email address | 收发电子邮件的地址 | 请把你的作业发到老师的＿＿里。
+联系电话 | lián xì / diàn huà | contact telephone number | 打过去能找到某人的号码 | 报名表上要填写姓名、地址和＿＿，方便我们打电话通知你。
+电子邮箱 | diàn zǐ / yóu xiāng | email address | 收发电子邮件的地址 | 请把你的作业发到老师的＿＿里。
 `,
   },
   {
@@ -778,8 +778,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 希冀 | xī jì | hope | 希望 | 他心里怀着对未来的＿＿，离开家乡去了大城市。
 瞩目 | zhǔ mù | to attract attention | 注视，注目 | 这位年轻科学家的研究成果引人＿＿。
-举世瞩目 | jǔ shì zhǔ mù | to attract the attention of the whole world | 全世界的人都注视着 | 长城是＿＿的伟大工程。
-高瞻远瞩 | gāo zhān yuǎn zhǔ | to look far ahead | 站得高，看得远 | 这位老校长＿＿，几十年前就开始重视学生的外语学习。
+举世瞩目 | jǔ shì - zhǔ mù | to attract the attention of the whole world | 全世界的人都注视着 | 长城是＿＿的伟大工程。
+高瞻远瞩 | gāo zhān - yuǎn zhǔ | to look far ahead | 站得高，看得远 | 这位老校长＿＿，几十年前就开始重视学生的外语学习。
 禀报 | bǐng bào | to report (to a superior) | 向上级或长辈报告 | 古时候，家里的下人把客人来访的消息＿＿给主人。
 禀性 | bǐng xìng | natural disposition | 天生的性格 | 他从小＿＿善良，总是愿意帮助别人。
 恩赐 | ēn cì | favour, bestowal | 出于怜悯而给予的好处 | 好的成绩不是别人的＿＿，而是自己努力得来的。 | 赏赐
@@ -794,9 +794,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 傍晚 | bàng wǎn | dusk | 太阳快落下去的时候 | ＿＿时分，太阳快落山了，天边一片红色。
 顷刻 | qǐng kè | in an instant | 极短的时间 | 大雨来得很快，＿＿之间，路上就全是水了。
 每逢 | měi féng | every time (it comes) | 每到 | ＿＿周一早上，学校都要举行升旗仪式。
-逢年过节 | féng nián guò jié | at New Year and on festivals | 遇到过年或过节 | ＿＿的时候，他都会给远方的父母打电话问好。
-千载难逢 | qiān zǎi nán féng | once in a lifetime | 一千年也难遇到一次，形容机会非常难得 | 能到国家队训练是一个＿＿的机会，他一定要好好珍惜。
-久别重逢 | jiǔ bié chóng féng | to meet again after a long separation | 分别了很久以后再见面 | 两位老同学＿＿，紧紧地抱在了一起。
+逢年过节 | féng nián - guò jié | at New Year and on festivals | 遇到过年或过节 | ＿＿的时候，他都会给远方的父母打电话问好。
+千载难逢 | qiān zǎi - nán féng | once in a lifetime | 一千年也难遇到一次，形容机会非常难得 | 能到国家队训练是一个＿＿的机会，他一定要好好珍惜。
+久别重逢 | jiǔ bié - chóng féng | to meet again after a long separation | 分别了很久以后再见面 | 两位老同学＿＿，紧紧地抱在了一起。
 钥匙 | yào shi | key | 开锁用的东西 | 他出门时忘了带＿＿，只好在门口等妈妈回来。
 徐徐 | xú xú | slowly, gently | 慢慢地 | 国歌响起，国旗＿＿升起。
 公顷 | gōng qǐng | hectare | 土地面积单位，等于一万平方米 | 这个农场有五百＿＿土地，种的全是小麦。

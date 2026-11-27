@@ -12,6 +12,8 @@ export interface Asked {
   readonly solution: Text;
   /** reasons say why each wrong option is wrong, in the order of wrong. */
   readonly reasons?: readonly [Text, Text, Text];
+  /** first keeps the first wrong option, the word most often taken for the right one, among the options every time. */
+  readonly first?: boolean;
 }
 
 /** Item is one bank item of a choice: an Asked with two of its wrong options and their reasons. */
@@ -44,16 +46,18 @@ const quoted = (s: Text): Text => t(quote(s.en), quote(s["zh-CN"]));
  * round, so that consecutive seeds never show the same item; it shuffles the options by seed.
  */
 export function askedGenerator(question: Text, asked: readonly Asked[]): Generator {
-  const bank: readonly Item[] = PAIRS.flatMap(([a, b]) =>
-    asked.map(
-      (q): Item => ({
+  const bank: readonly Item[] = PAIRS.flatMap(([pa, b]) =>
+    asked.map((q): Item => {
+      // An item that keeps its first wrong option offers it in place of the second when the pair leaves it out.
+      const a = q.first && pa !== 0 ? 0 : pa;
+      return {
         shown: q.shown,
         right: q.right,
         solution: q.solution,
         wrong: [q.wrong[a], q.wrong[b]],
         ...(q.reasons && { reasons: [q.reasons[a], q.reasons[b]] as const }),
-      }),
-    ),
+      };
+    }),
   );
   return (rng: Rng): Problem => {
     const item = rng.cycle(bank);

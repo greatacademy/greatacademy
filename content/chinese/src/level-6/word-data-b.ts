@@ -71,10 +71,10 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 辟谣 | pì yáo | to refute a rumour | 说明谣言不是真的 | 网上说这种水果有毒，专家马上出来＿＿。
 谣传 | yáo chuán | to be rumoured | 没有根据地传说 | 网上＿＿这种水果有毒，其实根本没有这回事。
 求证 | qiú zhèng | to seek confirmation | 找证据，看是不是真的 | 看到这条消息后，他马上打电话给医院＿＿。
-小道消息 | xiǎo dào xiāo xi | grapevine news | 不是正式公布的、私下传的消息 | 他总喜欢打听＿＿，可是这些消息常常不准。
+小道消息 | xiǎo dào / xiāo xi | grapevine news | 不是正式公布的、私下传的消息 | 他总喜欢打听＿＿，可是这些消息常常不准。
 捏造 | niē zào | to fabricate | 把没有的事说成有 | 这篇报道完全是＿＿的，没有一点事实根据。 | 歪曲
 截图 | jié tú | screenshot; to take a screenshot | 把屏幕上的画面保存下来的图片 | 他把聊天记录＿＿发给了老师。
-断章取义 | duàn zhāng qǔ yì | to quote out of context | 只取一段话的意思，不管全文 | 他只引用了我话里的一句，这是＿＿。
+断章取义 | duàn zhāng - qǔ yì | to quote out of context | 只取一段话的意思，不管全文 | 他只引用了我话里的一句，这是＿＿。
 歪曲 | wāi qū | to distort | 故意改变事实本来的样子 | 这篇文章＿＿了专家的原话。 | 捏造
 误导 | wù dǎo | to mislead | 让人理解错 | 这个标题很容易＿＿读者。
 核查 | hé chá | to check | 审核检查 | 编辑部专门有人负责＿＿文章里的数字。 | 求证
@@ -122,7 +122,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 夸张 | kuā zhāng | exaggerated | 说得过分，超过实际 | 他说自己一次能吃十碗饭，这也太＿＿了。
 证实 | zhèng shí | to confirm | 证明是真的 | 这个消息已经被医院＿＿了。
 中立 | zhōng lì | neutral | 不站在哪一边 | 记者在报道时要保持＿＿，不能偏向哪一方。
-一面之词 | yī miàn zhī cí | one side of the story | 只是一方说的话 | 这只是他的＿＿，我们还要听听另一方怎么说。
+一面之词 | yī miàn - zhī cí | one side of the story | 只是一方说的话 | 这只是他的＿＿，我们还要听听另一方怎么说。
 `,
   },
   {
@@ -135,7 +135,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 爆料 | bào liào | to leak a story | 说出别人不知道的消息 | 有网友向记者＿＿，说这家饭馆卫生很差。
 声称 | shēng chēng | to claim | 公开地说 | 这家公司＿＿自己的产品能治百病，其实没有根据。
 据悉 | jù xī | it is reported that | 根据了解到的情况 | ＿＿，这座新桥明年就能通车。
-道听途说 | dào tīng tú shuō | hearsay | 从路上听来的、没有根据的话 | 别相信那些＿＿的消息。
+道听途说 | dào tīng - tú shuō | hearsay | 从路上听来的、没有根据的话 | 别相信那些＿＿的消息。
 名誉 | míng yù | reputation | 个人或团体的名声 | 这篇假新闻严重伤害了他的＿＿。
 刊物 | kān wù | publication | 报纸杂志等出版物 | 学校每学期出一本学生＿＿，登同学们写的文章。
 `,
@@ -178,7 +178,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 原价 | yuán jià | original price | 打折以前要付的钱数 | 这本书＿＿一百块，现在打八折。
 标价 | biāo jià | marked price | 商品上标出的价钱 | 商店里每件商品上都贴着＿＿。
 性价比 | xìng jià bǐ | value for money | 东西好坏和花费对照起来是否划算 | 这台电脑价钱不贵，质量又好，＿＿很高。
-物美价廉 | wù měi jià lián | good and cheap | 东西好，价钱又低 | 这家小店的东西＿＿，顾客很多。
+物美价廉 | wù měi - jià lián | good and cheap | 东西好，价钱又低 | 这家小店的东西＿＿，顾客很多。
 廉价 | lián jià | cheap | 价钱低的 | 这种＿＿的塑料玩具很容易坏。
 贵重 | guì zhòng | valuable | 价值高的 | 请不要把＿＿物品放在车里。
 砍价 | kǎn jià | to haggle | 买东西时要求卖的人降价 | 在市场买东西，可以和老板＿＿。
@@ -222,7 +222,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 基金 | jī jīn | fund | 用来投资或做某件事的一笔钱 | 他每个月拿出一部分工资买＿＿。 | 保险 外币
 保险 | bǎo xiǎn | insurance | 交了钱，出事时可以得到赔偿 | 他给全家人都买了医疗＿＿。
 股民 | gǔ mín | stock investor | 买卖股票的人 | 股市一跌，很多＿＿都很着急。
-通货膨胀 | tōng huò péng zhàng | inflation | 钱越来越不值钱，物价不断上涨 | 发生＿＿的时候，同样的钱能买的东西变少了。
+通货膨胀 | tōng huò / péng zhàng | inflation | 钱越来越不值钱，物价不断上涨 | 发生＿＿的时候，同样的钱能买的东西变少了。
 购买力 | gòu mǎi lì | purchasing power | 能买东西的能力 | 收入增加以后，大家的＿＿提高了。
 外币 | wài bì | foreign currency | 外国的钱 | 这家银行可以兑换十几种＿＿。
 富裕 | fù yù | well-off | 钱财多，生活好 | 经过多年的努力，这里的农民生活越来越＿＿了。
@@ -238,9 +238,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 奢侈品 | shē chǐ pǐn | luxury goods | 非常贵、不是生活必需的东西 | 名牌包、名牌手表都是＿＿。
 攀比 | pān bǐ | to keep up with others | 不顾自己的条件，跟别人比 | 同学之间不要＿＿谁的手机更贵。
 炫耀 | xuàn yào | to show off | 故意让别人看到自己的好 | 他总喜欢向别人＿＿自己的新鞋。
-大手大脚 | dà shǒu dà jiǎo | to spend freely | 花钱很随便，不节省 | 他花钱＿＿，每个月的工资都不够用。
-精打细算 | jīng dǎ xì suàn | to budget carefully | 仔细地计算 | 妈妈过日子＿＿，从来不多花一分钱。
-量入为出 | liàng rù wéi chū | to live within one's means | 根据收入决定花多少 | 过日子要＿＿，不能花得比挣得多。
+大手大脚 | dà shǒu - dà jiǎo | to spend freely | 花钱很随便，不节省 | 他花钱＿＿，每个月的工资都不够用。
+精打细算 | jīng dǎ - xì suàn | to budget carefully | 仔细地计算 | 妈妈过日子＿＿，从来不多花一分钱。
+量入为出 | liàng rù - wéi chū | to live within one's means | 根据收入决定花多少 | 过日子要＿＿，不能花得比挣得多。
 记账 | jì zhàng | to keep accounts | 把收入和支出写下来 | 她每天都＿＿，所以知道钱花在了哪里。
 开销 | kāi xiāo | expenses | 花的钱 | 搬到大城市以后，家里的＿＿大了很多。
 消费观 | xiāo fèi guān | attitude to spending | 对花钱的看法 | 年轻人的＿＿和老年人很不一样。
@@ -264,16 +264,16 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Accounts and Business", "账目和生意"],
     data: `
-收支平衡 | shōu zhī píng héng | to break even | 收入和支出一样多 | 这家小店刚开的时候亏本，现在终于做到了＿＿。
+收支平衡 | shōu zhī / píng héng | to break even | 收入和支出一样多 | 这家小店刚开的时候亏本，现在终于做到了＿＿。
 赔本 | péi běn | to lose money | 做生意亏了钱 | 用这样低的价钱卖，他一定会＿＿。
 营业额 | yíng yè é | turnover | 一段时间里卖东西收到的钱 | 这家饭店一天的＿＿有两万块。
 账本 | zhàng běn | account book | 记账用的本子 | 老板每天晚上都要看一遍＿＿。 | 账目
 账目 | zhàng mù | accounts | 账上记的项目 | 公司的＿＿要清清楚楚，不能有错。 | 账本
 抵押 | dǐ yā | to mortgage | 用东西作为借钱的保证 | 他用房子作＿＿，向银行借了一笔钱。
 债主 | zhài zhǔ | creditor | 借钱给别人的人 | 他欠了很多钱，＿＿天天来找他。
-货到付款 | huò dào fù kuǎn | cash on delivery | 收到东西时再付钱 | 在这家网店买东西可以＿＿，不用先付钱。
+货到付款 | huò dào / fù kuǎn | cash on delivery | 收到东西时再付钱 | 在这家网店买东西可以＿＿，不用先付钱。
 商贩 | shāng fàn | trader | 做小买卖的人 | 这条街上的＿＿很多，卖什么的都有。
-理财产品 | lǐ cái chǎn pǐn | wealth-management product | 银行等卖的投资产品 | 银行向他介绍了一种＿＿，说收益比存定期高。
+理财产品 | lǐ cái / chǎn pǐn | wealth-management product | 银行等卖的投资产品 | 银行向他介绍了一种＿＿，说收益比存定期高。
 `,
   },
   // Relationships
@@ -284,9 +284,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 知己 | zhī jǐ | close friend | 非常了解自己的朋友 | 他是我的＿＿，我心里想什么他都知道。
 老同学 | lǎo tóng xué | old schoolmate | 以前一起上学的人 | 毕业二十年后，他在街上遇到了一位＿＿。 | 校友
 校友 | xiào yǒu | alumnus | 同一个学校毕业的人 | 这位著名科学家是我们学校的＿＿。 | 老同学
-无话不谈 | wú huà bù tán | to share everything | 什么话都可以说 | 我们俩是好朋友，在一起＿＿。
-志同道合 | zhì tóng dào hé | like-minded | 理想相近，想法一致 | 他在大学里找到了几个＿＿的朋友，一起做科学研究。
-共同语言 | gòng tóng yǔ yán | common ground | 相同的兴趣和想法 | 我们都喜欢足球，很有＿＿。
+无话不谈 | wú huà - bù tán | to share everything | 什么话都可以说 | 我们俩是好朋友，在一起＿＿。
+志同道合 | zhì tóng - dào hé | like-minded | 理想相近，想法一致 | 他在大学里找到了几个＿＿的朋友，一起做科学研究。
+共同语言 | gòng tóng / yǔ yán | common ground | 相同的兴趣和想法 | 我们都喜欢足球，很有＿＿。
 结识 | jié shí | to get to know | 跟人认识并开始来往 | 在夏令营里，他＿＿了很多新朋友。
 义气 | yì qi | loyalty to friends | 为了朋友愿意承担风险的感情 | 他很讲＿＿，朋友有困难他一定帮忙。
 亲密 | qīn mì | close; intimate | 关系非常近 | 她们俩是＿＿的朋友，常常一起上学。 | 志同道合
@@ -297,7 +297,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 相处 | xiāng chǔ | to get along | 在一起生活、来往 | 他性格很好，和谁都能＿＿得很好。
 合群 | hé qún | sociable | 跟大家处得好 | 他很＿＿，跟班里的同学都玩得来。
-人际关系 | rén jì guān xì | relations with others | 人和人之间的关系 | 在公司里，处理好＿＿很重要。
+人际关系 | rén jì / guān xì | relations with others | 人和人之间的关系 | 在公司里，处理好＿＿很重要。
 社交 | shè jiāo | social life | 社会上人和人的交往 | 她不太喜欢＿＿，星期天更愿意在家看书。
 打招呼 | dǎ zhāo hu | to greet | 见面时问好 | 早上在楼下见到邻居，他总是主动＿＿。
 道谢 | dào xiè | to thank | 说感谢的话 | 别人帮了你，你应该向他＿＿。
@@ -313,7 +313,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 默契 | mò qì | tacit understanding | 不用说话也能互相理解 | 两个人之间很有＿＿，一个眼神就知道对方想做什么。
 合得来 | hé de lái | to get on well | 性格、想法相近，相处得好 | 他们俩性格差不多，很＿＿。 | 默契
 关照 | guān zhào | to look after | 关心照顾 | 我刚来公司，请大家多多＿＿。
-合作伙伴 | hé zuò huǒ bàn | partner | 一起合作的人或公司 | 这两家公司是多年的＿＿。
+合作伙伴 | hé zuò / huǒ bàn | partner | 一起合作的人或公司 | 这两家公司是多年的＿＿。
 交心 | jiāo xīn | to open one's heart | 把心里的真话告诉对方 | 他们是可以＿＿的朋友，什么心事都愿意说。
 人情 | rén qíng | favour | 别人给的、以后应该回报的帮助 | 他帮了我很多，我欠他一个＿＿。
 面子 | miàn zi | face; dignity | 在别人面前的名声 | 当着大家的面批评他，他觉得很没＿＿。
@@ -332,8 +332,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 失约 | shī yuē | to fail to keep an appointment | 没有按约定去做 | 我们约好三点见面，他却＿＿了。
 诺言 | nuò yán | promise | 答应别人的话 | 他实现了自己的＿＿，按时把书还给了我。
 许诺 | xǔ nuò | to promise | 答应 | 爸爸＿＿，如果我考得好，暑假就带我去旅行。
-真心实意 | zhēn xīn shí yì | wholeheartedly | 完全是真的，没有假的 | 他是＿＿地想帮你，你别误会。
-虚情假意 | xū qíng jiǎ yì | insincere | 不是真心的 | 他对你好都是＿＿，只是想让你帮他做事。
+真心实意 | zhēn xīn - shí yì | wholeheartedly | 完全是真的，没有假的 | 他是＿＿地想帮你，你别误会。
+虚情假意 | xū qíng - jiǎ yì | insincere | 不是真心的 | 他对你好都是＿＿，只是想让你帮他做事。
 坦诚 | tǎn chéng | frank and sincere | 心里怎么想就怎么说，没有隐藏 | 朋友之间应该＿＿相待。
 `,
   },
@@ -359,7 +359,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 嫉妒 | jí dù | to be jealous | 看到别人比自己好就不舒服 | 看到朋友考了第一名，他心里有点儿＿＿。
 怨恨 | yuàn hèn | resentment | 对人强烈的不满 | 过了这么多年，他心里对那件事已经没有＿＿了。
 嘲笑 | cháo xiào | to laugh at | 用话笑别人 | 别人说错了话，我们不应该＿＿他。 | 冷嘲热讽
-冷嘲热讽 | lěng cháo rè fěng | sarcasm | 用冷冷的、带刺的话笑话人 | 他不但不帮忙，还在一边＿＿。
+冷嘲热讽 | lěng cháo - rè fěng | sarcasm | 用冷冷的、带刺的话笑话人 | 他不但不帮忙，还在一边＿＿。
 难为情 | nán wéi qíng | embarrassed | 不好意思 | 在大家面前唱歌，她觉得很＿＿。
 抱怨 | bào yuàn | to complain | 心里不满，说出来 | 他总是＿＿工作太累，工资太低。
 吵闹 | chǎo nào | to make a racket | 大声地争吵 | 两个孩子在客厅里＿＿，妈妈让他们安静一点。
@@ -371,12 +371,12 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Making Up", "和好"],
     data: `
 和解 | hé jiě | to reconcile | 不再争吵，关系恢复 | 经过朋友的帮助，两家人终于＿＿了。 | 和好如初 握手言和
-和好如初 | hé hǎo rú chū | to be friends again | 关系又像原来一样好 | 他们吵过一次架，后来很快就＿＿了。 | 和解
+和好如初 | hé hǎo - rú chū | to be friends again | 关系又像原来一样好 | 他们吵过一次架，后来很快就＿＿了。 | 和解
 化解 | huà jiě | to defuse | 消除 | 一句真诚的道歉，＿＿了两个人之间的矛盾。 | 调解
 调解 | tiáo jiě | to mediate | 劝说争吵的双方，让他们和好 | 邻居之间发生了矛盾，居委会派人来＿＿。
 劝架 | quàn jià | to break up a quarrel | 劝吵架的人不要吵 | 看到两个同学吵起来，班长马上过来＿＿。 | 调解
-握手言和 | wò shǒu yán hé | to make peace | 握手，表示不再争吵 | 比赛结束后，两个队员＿＿，成了好朋友。
-赔礼道歉 | péi lǐ dào qiàn | to apologize formally | 向别人认错并表示歉意 | 他打破了邻居家的窗户，主动上门＿＿。
+握手言和 | wò shǒu - yán hé | to make peace | 握手，表示不再争吵 | 比赛结束后，两个队员＿＿，成了好朋友。
+赔礼道歉 | péi lǐ / dào qiàn | to apologize formally | 向别人认错并表示歉意 | 他打破了邻居家的窗户，主动上门＿＿。
 认错 | rèn cuò | to admit a mistake | 说自己错了 | 他知道自己错了，主动向老师＿＿。 | 赔礼道歉
 抱歉 | bào qiàn | sorry | 心里不安，觉得对不起别人 | 让你等了这么久，真＿＿。
 妥协 | tuǒ xié | to compromise | 双方都让一步 | 经过讨论，双方都做了一些＿＿，问题解决了。
@@ -409,7 +409,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 爱面子 | ài miàn zi | to care about face | 很在乎别人怎么看自己 | 他很＿＿，做错了事也不愿意承认。
 坦然 | tǎn rán | calm; at ease | 心里平静，没有顾虑 | 他没有做错事，所以很＿＿。
 闹着玩 | nào zhe wán | to joke | 开玩笑，不是认真的 | 别生气，我刚才是＿＿的。
-亲如一家 | qīn rú yī jiā | as close as family | 关系亲密得像一家人 | 这两家邻居住了二十年，＿＿。
+亲如一家 | qīn rú - yī jiā | as close as family | 关系亲密得像一家人 | 这两家邻居住了二十年，＿＿。
 `,
   },
   // The Performing Arts
@@ -513,8 +513,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 偶像 | ǒu xiàng | idol | 被很多人崇拜的人 | 这位运动员是很多年轻人的＿＿。
 票房 | piào fáng | box office | 电影卖票得到的钱 | 这部电影很受欢迎，＿＿很高。
 喝彩 | hè cǎi | to cheer | 大声叫好 | 他的表演太精彩了，观众都为他＿＿。
-一举成名 | yī jǔ chéng míng | to become famous at a stroke | 一下子就出了名 | 她在这次比赛中得了第一名，＿＿。
-家喻户晓 | jiā yù hù xiǎo | known to every household | 每家每户都知道 | 这个故事在中国＿＿，连小孩子都知道。
+一举成名 | yī jǔ - chéng míng | to become famous at a stroke | 一下子就出了名 | 她在这次比赛中得了第一名，＿＿。
+家喻户晓 | jiā yù - hù xiǎo | known to every household | 每家每户都知道 | 这个故事在中国＿＿，连小孩子都知道。
 歌迷 | gē mí | music fan | 喜欢某个歌手或歌曲的人 | 演唱会结束后，很多＿＿等在门口，想见见歌手。
 `,
   },
@@ -542,7 +542,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 感人 | gǎn rén | moving | 让人感动 | 这个故事非常＿＿，很多观众都哭了。
 出色 | chū sè | outstanding | 特别好 | 她在演出中表现得非常＿＿，得到了大家的称赞。
 传神 | chuán shén | lifelike | 表现得很像真的，很生动 | 他把老人的样子演得非常＿＿，好像真的一样。 | 出色
-绘声绘色 | huì shēng huì sè | vividly | 讲得非常生动 | 他把那天的事讲得＿＿，大家都听入迷了。 | 传神
+绘声绘色 | huì shēng - huì sè | vividly | 讲得非常生动 | 他把那天的事讲得＿＿，大家都听入迷了。 | 传神
 即兴 | jí xìng | improvised | 当场想出来的，没有准备 | 他没有准备，＿＿表演了一段相声。
 发挥 | fā huī | to bring into play | 把能力表现出来 | 他太紧张了，没有＿＿出平时的水平。
 仿佛 | fǎng fú | as if | 好像 | 听着这首歌，我＿＿回到了小时候。
@@ -573,8 +573,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 山脉 | shān mài | mountain range | 连成一大片的山 | 喜马拉雅＿＿有世界上最高的山峰。
 峡谷 | xiá gǔ | gorge | 两边是陡峭的山、中间又深又窄的沟 | 河水在两座大山之间流过，形成了一条很深的＿＿。
 海拔 | hǎi bá | altitude | 高出海平面的高度 | 这座城市的＿＿很高，刚来的人可能会头疼。
-黄土高原 | huáng tǔ gāo yuán | the Loess Plateau | 陕西、山西一带海拔多在一千米以上、覆盖着厚厚泥沙的地区 | ＿＿上的土是黄色的，下大雨时很容易被水冲走。
-青藏高原 | qīng zàng gāo yuán | the Tibetan Plateau | 中国西南部世界上最高的高原 | ＿＿是世界上海拔最高的高原。
+黄土高原 | huáng tǔ / gāo yuán | the Loess Plateau | 陕西、山西一带海拔多在一千米以上、覆盖着厚厚泥沙的地区 | ＿＿上的土是黄色的，下大雨时很容易被水冲走。
+青藏高原 | qīng zàng / gāo yuán | the Tibetan Plateau | 中国西南部世界上最高的高原 | ＿＿是世界上海拔最高的高原。
 山腰 | shān yāo | mountainside | 山顶和山脚中间的地方 | 我们爬到＿＿就累了，休息了一会儿才继续往上爬。
 山脚 | shān jiǎo | foot of a mountain | 山的最下面 | 这个小村子就在＿＿下，门前有一条小河。
 `,
@@ -614,7 +614,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 季风 | jì fēng | monsoon | 随季节改变方向的风 | 夏天的＿＿从海上来，带来了很多雨。
 降水 | jiàng shuǐ | precipitation | 雨、雪等从天上落下来的水 | 这个地方一年的＿＿很少，非常干燥。
-热带雨林 | rè dài yǔ lín | tropical rainforest | 赤道附近常年降水很多的茂密树木 | 亚马孙河流域有世界上最大的＿＿。
+热带雨林 | rè dài / yǔ lín | tropical rainforest | 赤道附近常年降水很多的茂密树木 | 亚马孙河流域有世界上最大的＿＿。
 绿洲 | lǜ zhōu | oasis | 沙漠里有水、有植物的地方 | 在沙漠中走了一天，他们终于看到了一片＿＿。
 冰山 | bīng shān | iceberg | 在海上漂着的大冰块 | 海上的＿＿只有一小部分露在水面上。
 极光 | jí guāng | aurora | 南北两极附近天空中出现的彩色的光 | 在北极附近的地方，冬天的夜里有时能看到彩色的＿＿。
@@ -651,7 +651,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 自助游 | zì zhù yóu | independent travel | 不跟团，自己安排吃住和路线的旅行 | 他不喜欢跟着导游走，更喜欢＿＿。
 自驾游 | zì jià yóu | road trip | 自己开车去旅行 | 暑假里，爸爸开车带我们去＿＿。
 背包客 | bèi bāo kè | backpacker | 背着包、花钱很少的旅行者 | 这家旅馆很便宜，住的大多是年轻的＿＿。
-名胜古迹 | míng shèng gǔ jì | places of interest | 有名的风景和古代留下来的建筑 | 北京有很多＿＿，比如长城和故宫。
+名胜古迹 | míng shèng / gǔ jì | places of interest | 有名的风景和古代留下来的建筑 | 北京有很多＿＿，比如长城和故宫。
 `,
   },
   {
@@ -678,8 +678,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 悬崖 | xuán yá | cliff | 又高又陡的山壁 | 走在＿＿边上要特别小心。
 冒险 | mào xiǎn | to take risks | 不管危险去做 | 天气这么坏，还是不要＿＿去爬山了。
 溶洞 | róng dòng | karst cave | 石灰岩被水慢慢侵蚀形成的地下空间 | 这个地方有很多＿＿，洞里的石头形状很特别。
-山清水秀 | shān qīng shuǐ xiù | green hills and clear waters | 山水风景美 | 这个小村子＿＿，像画一样美。
-名山大川 | míng shān dà chuān | famous mountains and rivers | 著称的高峰和河流 | 他一生走遍了全国的＿＿。
+山清水秀 | shān qīng - shuǐ xiù | green hills and clear waters | 山水风景美 | 这个小村子＿＿，像画一样美。
+名山大川 | míng shān - dà chuān | famous mountains and rivers | 著称的高峰和河流 | 他一生走遍了全国的＿＿。
 风景区 | fēng jǐng qū | scenic area | 山水优美、供人游览的地方 | 这个＿＿每年有几百万游客。
 日出 | rì chū | sunrise | 太阳出来 | 为了看＿＿，他们早上四点就起床了。
 `,
@@ -696,8 +696,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 依据 | yī jù | basis | 作为根据的事实或道理 | 法官判案要以法律为＿＿。 | 论据
 要点 | yào diǎn | main points | 话或文章里最重要的内容 | 老师让我们把这篇文章的＿＿写下来。 | 论点
 论述 | lùn shù | to expound | 有条理地讲清楚、分析透彻 | 这本书用了很多例子＿＿中国古代的教育制度。
-有理有据 | yǒu lǐ yǒu jù | well-founded | 说得通，也拿得出凭证 | 他的发言＿＿，大家都被说服了。 | 站得住脚
-站得住脚 | zhàn de zhù jiǎo | to hold water | 理由充分，经得起反驳 | 只要证据充足，你的观点就＿＿。 | 有理有据
+有理有据 | yǒu lǐ - yǒu jù | well-founded | 说得通，也拿得出凭证 | 他的发言＿＿，大家都被说服了。 | 站得住脚
+站得住脚 | zhàn de zhù / jiǎo | to hold water | 理由充分，经得起反驳 | 只要证据充足，你的观点就＿＿。 | 有理有据
 `,
   },
   {
@@ -710,9 +710,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 对比 | duì bǐ | to contrast | 把两样东西放在一起比较 | 把这两张照片放在一起＿＿，就能看出很大的不同。
 综合 | zōng hé | to put together; overall | 把各方面合在一起考虑 | 学校要＿＿考虑学生的成绩、表现和兴趣。
 推断 | tuī duàn | to deduce | 根据知道的情况推出结论 | 从地上的脚印可以＿＿，有人来过这里。
-因果关系 | yīn guǒ guān xì | cause and effect | 前头的缘故和随后的结局怎样连在一起 | 下雨和地湿之间有＿＿。
-前因后果 | qián yīn hòu guǒ | causes and consequences | 事情的原因和结果 | 他把事情的＿＿都讲清楚了。 | 来龙去脉
-来龙去脉 | lái lóng qù mài | ins and outs | 事情发生、发展的过程 | 记者花了一个月，终于了解了这件事的＿＿。 | 前因后果
+因果关系 | yīn guǒ / guān xì | cause and effect | 前头的缘故和随后的结局怎样连在一起 | 下雨和地湿之间有＿＿。
+前因后果 | qián yīn - hòu guǒ | causes and consequences | 事情的原因和结果 | 他把事情的＿＿都讲清楚了。 | 来龙去脉
+来龙去脉 | lái lóng - qù mài | ins and outs | 事情发生、发展的过程 | 记者花了一个月，终于了解了这件事的＿＿。 | 前因后果
 `,
   },
   {
@@ -727,7 +727,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 证伪 | zhèng wěi | to falsify | 证明一个说法是假的 | 一个科学理论应该是可以被＿＿的。
 不成立 | bù chéng lì | untenable | 站不住，不对 | 这个推理的前提错了，所以结论也＿＿。 | 讲不通
 讲不通 | jiǎng bu tōng | not to make sense | 道理上说不过去 | 你的这个理由＿＿，大家都不会接受。 | 不成立
-胡说八道 | hú shuō bā dào | nonsense | 没有根据地乱说 | 别听他＿＿，这件事根本不是那样的。
+胡说八道 | hú shuō - bā dào | nonsense | 没有根据地乱说 | 别听他＿＿，这件事根本不是那样的。
 `,
   },
   {
@@ -740,7 +740,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 评估 | píng gū | to assess | 衡量、判断好坏和价值 | 专家正在＿＿这个计划的风险。
 断定 | duàn dìng | to conclude | 下结论，确定 | 没有足够的证据，我们还不能＿＿他就是写这封信的人。
 确信 | què xìn | to be sure | 确实地相信 | 我＿＿他一定能成功，因为他比谁都努力。 | 估计
-无可置疑 | wú kě zhì yí | indisputable | 没有可以怀疑的地方 | 这些数据是＿＿的事实。
+无可置疑 | wú kě - zhì yí | indisputable | 没有可以怀疑的地方 | 这些数据是＿＿的事实。
 判定 | pàn dìng | to rule; to determine | 分辨以后作出决定 | 裁判＿＿这个球没有进。
 成见 | chéng jiàn | preconception | 对人或事早就有的固定看法 | 我们不应该对别人有＿＿。
 `,
@@ -755,8 +755,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 斟酌 | zhēn zhuó | to weigh one's words | 仔细考虑后决定 | 这封信很重要，每个词他都反复＿＿。 | 琢磨
 琢磨 | zuó mo | to ponder | 反复思考 | 这道题他＿＿了一个晚上，终于想出来了。
 权衡 | quán héng | to weigh up | 比较好处和坏处 | 他＿＿了两份工作的好处和坏处，最后选择了第一份。
-深思熟虑 | shēn sī shú lǜ | careful consideration | 很深很仔细地考虑 | 经过＿＿，他决定出国留学。 | 三思而后行
-三思而后行 | sān sī ér hòu xíng | to think twice before acting | 考虑好了再去做 | 做重要的决定以前，最好＿＿。
+深思熟虑 | shēn sī - shú lǜ | careful consideration | 很深很仔细地考虑 | 经过＿＿，他决定出国留学。 | 三思而后行
+三思而后行 | sān sī / ér / hòu / xíng | to think twice before acting | 考虑好了再去做 | 做重要的决定以前，最好＿＿。
 想当然 | xiǎng dāng rán | to take for granted | 不调查，凭自己的想法就认为是这样 | 做事不能＿＿，要先了解实际情况。
 `,
   },
@@ -778,14 +778,14 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Faulty Thinking", "错误的思维"],
     data: `
-以偏概全 | yǐ piān gài quán | to overgeneralize | 用部分的情况代替全部 | 只见过两个北方人，就说北方人都很高，这是＿＿。
-自相矛盾 | zì xiāng máo dùn | self-contradictory | 自己说的话前后不一致 | 他一会儿说去过，一会儿说没去过，真是＿＿。
-本末倒置 | běn mò dào zhì | to put the cart before the horse | 把重要的和不重要的弄反了 | 为了买漂亮的书包而不买书，这是＿＿。
-偷换概念 | tōu huàn gài niàn | to shift the meaning of a term | 在讨论中偷偷地改变词的意思 | 我们讨论的是“学习时间”，他却说起“上课时间”，这是在＿＿。
-循环论证 | xún huán lùn zhèng | circular argument | 用结论本身来证明结论 | “这本书是对的，因为书上这样写”，这是＿＿。
-似是而非 | sì shì ér fēi | plausible but wrong | 好像对，其实不对 | 这种说法＿＿，听起来有道理，认真想想却不对。
-先入为主 | xiān rù wéi zhǔ | first impressions stick | 先听到的看法占了主要地位 | 不要＿＿，听完双方的话再下结论。
-张冠李戴 | zhāng guān lǐ dài | to mix things up | 把这个的弄到那个上 | 他把李白的诗说成是杜甫写的，真是＿＿。
+以偏概全 | yǐ piān - gài quán | to overgeneralize | 用部分的情况代替全部 | 只见过两个北方人，就说北方人都很高，这是＿＿。
+自相矛盾 | zì xiāng - máo dùn | self-contradictory | 自己说的话前后不一致 | 他一会儿说去过，一会儿说没去过，真是＿＿。
+本末倒置 | běn mò - dào zhì | to put the cart before the horse | 把重要的和不重要的弄反了 | 为了买漂亮的书包而不买书，这是＿＿。
+偷换概念 | tōu huàn / gài niàn | to shift the meaning of a term | 在讨论中偷偷地改变词的意思 | 我们讨论的是“学习时间”，他却说起“上课时间”，这是在＿＿。
+循环论证 | xún huán / lùn zhèng | circular argument | 用结论本身来证明结论 | “这本书是对的，因为书上这样写”，这是＿＿。
+似是而非 | sì shì - ér fēi | plausible but wrong | 好像对，其实不对 | 这种说法＿＿，听起来有道理，认真想想却不对。
+先入为主 | xiān rù - wéi zhǔ | first impressions stick | 先听到的看法占了主要地位 | 不要＿＿，听完双方的话再下结论。
+张冠李戴 | zhāng guān - lǐ dài | to mix things up | 把这个的弄到那个上 | 他把李白的诗说成是杜甫写的，真是＿＿。
 牵强 | qiān qiǎng | far-fetched | 勉强把没关系的事拉在一起 | 你的解释太＿＿了，大家都不相信。
 盲从 | máng cóng | to follow blindly | 不加思考地跟着别人 | 做事要有自己的判断，不能＿＿。
 `,
@@ -793,29 +793,29 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Ways of Thinking", "思维方式"],
     data: `
-独立思考 | dú lì sī kǎo | to think for oneself | 自己动脑想问题 | 老师鼓励我们＿＿，不要总是问答案。
-换位思考 | huàn wèi sī kǎo | to put oneself in another's shoes | 站在别人的立场上想问题 | 遇到矛盾时，试着＿＿，就容易理解对方了。
-举一反三 | jǔ yī fǎn sān | to learn by analogy | 从一件事推出很多同类的事 | 学数学要会＿＿，学会一道题，就会做一类题。
-学以致用 | xué yǐ zhì yòng | to put learning into practice | 把学到的东西用到实际中 | 我们要＿＿，把课上学的知识用到生活中。
-一分为二 | yī fēn wéi èr | to see both sides | 看事情要看到好的和坏的两个方面 | 任何事都有好的一面和坏的一面，看问题要＿＿。 | 全面
+独立思考 | dú lì / sī kǎo | to think for oneself | 自己动脑想问题 | 老师鼓励我们＿＿，不要总是问答案。
+换位思考 | huàn wèi / sī kǎo | to put oneself in another's shoes | 站在别人的立场上想问题 | 遇到矛盾时，试着＿＿，就容易理解对方了。
+举一反三 | jǔ yī - fǎn sān | to learn by analogy | 从一件事推出很多同类的事 | 学数学要会＿＿，学会一道题，就会做一类题。
+学以致用 | xué yǐ - zhì yòng | to put learning into practice | 把学到的东西用到实际中 | 我们要＿＿，把课上学的知识用到生活中。
+一分为二 | yī fēn - wéi èr | to see both sides | 看事情要看到好的和坏的两个方面 | 任何事都有好的一面和坏的一面，看问题要＿＿。 | 全面
 思路 | sī lù | line of thought | 思考的线索 | 他的＿＿很清楚，一下子就找到了解决办法。
 批判性 | pī pàn xìng | critical | 对事情进行分析、判断，不盲目接受 | 我们应该培养＿＿思维，不要什么都相信。
 全面 | quán miàn | comprehensive | 各个方面都有 | 看问题要＿＿，不能只看一个方面。 | 一分为二
-一针见血 | yī zhēn jiàn xiě | to hit the nail on the head | 说话直接说到要害 | 他的话＿＿，指出了问题的关键。
+一针见血 | yī zhēn - jiàn xiě | to hit the nail on the head | 说话直接说到要害 | 他的话＿＿，指出了问题的关键。
 本质 | běn zhì | essence | 事物最根本的特点 | 我们要透过现象看＿＿。
 `,
   },
   {
     theme: ["Linking an Argument", "连接论证"],
     data: `
-由此可见 | yóu cǐ kě jiàn | thus it can be seen | 从这里可以看出 | 他每天都练习，从来不休息。＿＿，他的成功不是因为运气好。 | 综上所述
-综上所述 | zōng shàng suǒ shù | to sum up | 总结上面说的 | ＿＿，我认为学生应该多参加体育运动。
+由此可见 | yóu cǐ / kě jiàn | thus it can be seen | 从这里可以看出 | 他每天都练习，从来不休息。＿＿，他的成功不是因为运气好。 | 综上所述
+综上所述 | zōng shàng / suǒ shù | to sum up | 总结上面说的 | ＿＿，我认为学生应该多参加体育运动。
 从而 | cóng ér | thereby | 因此就 | 他改进了学习方法，＿＿提高了成绩。 | 进而
 进而 | jìn ér | and then; further | 在这个基础上进一步 | 先学好拼音，＿＿学习汉字。 | 从而
 反之 | fǎn zhī | conversely | 相反地 | 多运动身体就好，＿＿，不运动身体就会变差。
 倘若 | tǎng ruò | if | 如果 | ＿＿明天下雨，比赛就改到下周。
-归根到底 | guī gēn dào dǐ | in the final analysis | 最终说来 | 这次失败，＿＿是因为准备不够。
-与此同时 | yǔ cǐ tóng shí | at the same time | 在这个时候 | 城市越来越大，＿＿，交通问题也越来越严重。
+归根到底 | guī gēn - dào dǐ | in the final analysis | 最终说来 | 这次失败，＿＿是因为准备不够。
+与此同时 | yǔ cǐ / tóng shí | at the same time | 在这个时候 | 城市越来越大，＿＿，交通问题也越来越严重。
 偶然 | ǒu rán | by chance | 不是一定会发生的 | 他们在国外遇到，完全是＿＿的。
 实践 | shí jiàn | practice | 实际去做 | 理论要和＿＿结合起来。
 `,

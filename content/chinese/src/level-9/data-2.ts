@@ -149,8 +149,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 犯傻 | fàn shǎ | to act foolishly | 一时糊涂，做不聪明的事 | 别＿＿了，这么重要的考试，怎么能一点也不复习？
 愚蠢 | yú chǔn | stupid | 很笨，不明白事理 | 相信这种骗人的广告，是一种＿＿的行为。
 蠢事 | chǔn shì | foolish act | 不聪明的行为 | 他常常后悔自己年轻时做过的那些＿＿。
-自作聪明 | zì zuò cōng míng | to think oneself clever | 以为自己聪明而随便行事 | 他＿＿，没看说明书就动手安装，结果装错了。 | 耍小聪明
-耍小聪明 | shuǎ xiǎo cōng míng | to play petty tricks | 用不正当的小手段占便宜 | 考试的时候＿＿，把答案写在手上，是不诚实的。 | 自作聪明
+自作聪明 | zì zuò - cōng míng | to think oneself clever | 以为自己聪明而随便行事 | 他＿＿，没看说明书就动手安装，结果装错了。 | 耍小聪明
+耍小聪明 | shuǎ / xiǎo cōng míng | to play petty tricks | 用不正当的小手段占便宜 | 考试的时候＿＿，把答案写在手上，是不诚实的。 | 自作聪明
 `,
   },
   {
@@ -160,7 +160,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 暴躁 | bào zào | hot-tempered | 很容易发火 | 他脾气＿＿，一点小事就大喊大叫。
 浮躁 | fú zào | restless, unsettled | 不踏实，静不下心来 | 做学问要沉得住气，不能＿＿。 | 急躁
 毛躁 | máo zao | careless and hasty | 性子急，做事粗心 | 他做事很＿＿，作业里常常有写错的字。 | 急躁
-戒骄戒躁 | jiè jiāo jiè zào | to guard against pride and impatience | 不骄傲，也不急躁 | 比赛赢了以后，教练提醒队员们要＿＿，继续努力。
+戒骄戒躁 | jiè jiāo - jiè zào | to guard against pride and impatience | 不骄傲，也不急躁 | 比赛赢了以后，教练提醒队员们要＿＿，继续努力。
 好脾气 | hǎo pí qi | good temper | 性情温和，不容易生气 | 王老师是个＿＿，从来不对学生发火。
 耍脾气 | shuǎ pí qi | to throw a tantrum | 故意发脾气 | 小妹妹没买到玩具，就在商店门口＿＿，不肯走。
 倔脾气 | juè pí qi | stubborn temper | 性子硬，不容易改变主意 | 爷爷是个＿＿，他决定的事谁也劝不动。
@@ -174,9 +174,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 沉闷 | chén mèn | dull, oppressive | 气氛不活跃，让人不舒畅 | 会议开了三个小时，大家都不说话，十分＿＿。
 纳闷 | nà mèn | puzzled | 感到奇怪，不明白 | 我很＿＿，他昨天还好好的，今天怎么没来上课？
 解闷 | jiě mèn | to relieve boredom | 消除烦闷 | 奶奶一个人在家，养了一只小猫＿＿。
-闷闷不乐 | mèn mèn bú lè | unhappy, in low spirits | 心里不痛快 | 自从好朋友搬走以后，他整天＿＿。
+闷闷不乐 | mèn mèn - bú lè | unhappy, in low spirits | 心里不痛快 | 自从好朋友搬走以后，他整天＿＿。
 生闷气 | shēng mèn qì | to sulk | 心里生气，却不说出来 | 有什么不满就说出来，别一个人＿＿。
-闷声不响 | mēn shēng bù xiǎng | to keep silent | 一句话也不说 | 他＿＿地吃完饭，就回自己房间了。
+闷声不响 | mēn shēng - bù xiǎng | to keep silent | 一句话也不说 | 他＿＿地吃完饭，就回自己房间了。
 烦躁 | fán zào | irritable, fretful | 心里烦，不安静 | 天气又热又吵，让人感到很＿＿。
 惦记 | diàn ji | to keep thinking about | 心里总想着，放不下 | 他在外地上大学，妈妈天天＿＿着他。
 懊悔 | ào huǐ | to regret | 做错了事，心里后悔 | 他很＿＿当初没有听老师的话，错过了报名的时间。 | 懊恼
@@ -191,7 +191,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 死心眼 | sǐ xīn yǎn | one-track mind | 想法固执，不会灵活思考 | 这条路走不通就换一条，别那么＿＿。 | 认死理 一根筋
 一根筋 | yì gēn jīn | single-minded | 只朝一个方向想，不会转弯 | 他做事＿＿，一旦开始就非做完不可，连饭都忘了吃。 | 认死理 死心眼
 咬定 | yǎo dìng | to insist on (a statement) | 说定了，不改口 | 他一口＿＿那天自己在家，没有出门。
-咬紧牙关 | yǎo jǐn yá guān | to grit one's teeth | 用最大的努力忍住痛苦 | 最后一公里，她＿＿，终于跑到了终点。
+咬紧牙关 | yǎo jǐn - yá guān | to grit one's teeth | 用最大的努力忍住痛苦 | 最后一公里，她＿＿，终于跑到了终点。
 发狠 | fā hěn | to make a grim resolve | 下定决心，用尽力气 | 他＿＿要在一年内学会游泳，每天都去游泳馆练习。
 狠心 | hěn xīn | heartless; to steel oneself | 心肠硬，不心软 | 为了让孩子学会独立，父母只好＿＿让他一个人去外地上学。
 逞强 | chěng qiáng | to try to do more than one can | 明明做不到却硬要去做 | 你发烧了就好好休息，别＿＿去上课。
@@ -203,7 +203,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 瞪眼 | dèng yǎn | to glare | 睁大眼睛看人，表示不满 | 他刚想插话，妈妈就对他＿＿，他只好不说了。
 干瞪眼 | gān dèng yǎn | to look on helplessly | 只能着急，没有办法 | 火车开走了，晚到的他只能站在站台上＿＿。
-目瞪口呆 | mù dèng kǒu dāi | dumbfounded | 吃惊得说不出话来 | 魔术师从空帽子里拿出一只小鸟，观众们看得＿＿。
+目瞪口呆 | mù dèng - kǒu dāi | dumbfounded | 吃惊得说不出话来 | 魔术师从空帽子里拿出一只小鸟，观众们看得＿＿。
 瞅见 | chǒu jiàn | to catch sight of | 看到（多用于北方口语） | 我刚才在超市门口＿＿你哥哥了。 | 瞧见
 瞅准 | chǒu zhǔn | to watch for (the right moment) | 看准时机 | 守门员＿＿机会，一把抓住了球。
 瞧见 | qiáo jiàn | to see | 看见（多用于口语） | 你＿＿我的眼镜了吗？我找了半天也没找到。 | 瞅见
@@ -218,7 +218,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 睁眼 | zhēng yǎn | to open one's eyes | 张开眼睛 | 早上一＿＿，他就发现外面下雪了。
 眼睁睁 | yǎn zhēng zhēng | helplessly (watching) | 看着不好的事发生，却没有办法 | 他＿＿地看着风把气球吹走了。
-睁一只眼闭一只眼 | zhēng yì zhī yǎn bì yì zhī yǎn | to turn a blind eye | 假装没看见，不去管 | 对这种违反规定的事，管理员不能＿＿。
+睁一只眼闭一只眼 | zhēng / yì / zhī / yǎn / bì / yì / zhī / yǎn | to turn a blind eye | 假装没看见，不去管 | 对这种违反规定的事，管理员不能＿＿。
 皱眉 | zhòu méi | to frown | 眉头收紧，表示不满或发愁 | 看到儿子的成绩单，爸爸＿＿说：“怎么又退步了？”
 皱纹 | zhòu wén | wrinkle | 皮肤上的纹路 | 爷爷的额头上有很多＿＿。
 不屑 | bú xiè | disdainful | 认为不值得，看不起 | 听了他的话，她露出了＿＿的表情。
@@ -238,9 +238,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 躲藏 | duǒ cáng | to hide | 把自己藏起来，不让人发现 | 小猫＿＿在草地里，一动也不动。
 躲避 | duǒ bì | to avoid, to shelter from | 有意离开或避开 | 地震时，要快速找安全的地方＿＿。 | 躲闪
 躲闪 | duǒ shǎn | to dodge | 迅速让开身体 | 球飞过来的时候，他来不及＿＿，被打中了肩膀。 | 躲避
-东躲西藏 | dōng duǒ xī cáng | to hide here and there | 到处躲藏 | 做了坏事的人，只能每天＿＿，过不了安心的日子。
+东躲西藏 | dōng duǒ - xī cáng | to hide here and there | 到处躲藏 | 做了坏事的人，只能每天＿＿，过不了安心的日子。
 悄悄 | qiāo qiāo | quietly | 声音很低或没有声音地 | 妹妹睡着了，我们＿＿地走出了房间。
-悄无声息 | qiǎo wú shēng xī | without a sound | 一点儿声音也没有 | 夜里下了一场大雪，＿＿地把整个城市盖住了。
+悄无声息 | qiǎo wú - shēng xī | without a sound | 一点儿声音也没有 | 夜里下了一场大雪，＿＿地把整个城市盖住了。
 `,
   },
   {
@@ -252,8 +252,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 瞎编 | xiā biān | to make up (a story) | 凭空编造 | 这个故事是他＿＿的，根本没有发生过。 | 瞎说
 瞎操心 | xiā cāo xīn | to worry needlessly | 为不需要担心的事操心 | 孩子已经长大了，你就别＿＿了。
 糊涂 | hú tu | muddled, confused | 不明白事理，头脑不清楚 | 他年纪大了，有时候有点＿＿，连眼镜放在哪儿都忘了。 | 迷糊
-稀里糊涂 | xī li hú tú | in a muddle | 什么都不清楚，马马虎虎地 | 他＿＿地签了合同，后来才发现上了当。
-丢三落四 | diū sān là sì | scatterbrained | 做事马虎，不是忘了这个就是忘了那个 | 他做事总是＿＿，今天又把作业本忘在家里了。 | 马大哈
+稀里糊涂 | xī li - hú tú | in a muddle | 什么都不清楚，马马虎虎地 | 他＿＿地签了合同，后来才发现上了当。
+丢三落四 | diū sān - là sì | scatterbrained | 做事马虎，不是忘了这个就是忘了那个 | 他做事总是＿＿，今天又把作业本忘在家里了。 | 马大哈
 迷糊 | mí hu | dazed, half-asleep | 神志或眼睛模糊不清 | 他刚睡醒，还有点＿＿，把牙膏当成了洗面奶。 | 糊涂
 马大哈 | mǎ dà hā | careless person | 粗心大意的人 | 他是个＿＿，出门常常忘了带东西。 | 丢三落四
 `,
@@ -285,7 +285,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 撞见 | zhuàng jiàn | to catch (someone) unexpectedly | 不想见到时正好碰上 | 他偷偷在教室吃零食，被老师＿＿了。 | 碰见
 趁机 | chèn jī | to seize the chance | 利用机会 | 下课了，他＿＿向老师请教了一个问题。
 趁早 | chèn zǎo | as early as possible | 抓紧时间，提前 | 这个计划不行，我们还是＿＿改一改吧。
-趁热打铁 | chèn rè dǎ tiě | to strike while the iron is hot | 抓住有利时机，马上去做 | 学过的知识要＿＿，当天就复习。
+趁热打铁 | chèn rè - dǎ tiě | to strike while the iron is hot | 抓住有利时机，马上去做 | 学过的知识要＿＿，当天就复习。
 `,
   },
   {
@@ -309,12 +309,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 惹事 | rě shì | to make trouble | 引起麻烦或争端 | 他在外面从来不＿＿，大家都说他是个好孩子。 | 惹祸
 招惹 | zhāo rě | to provoke, to tease | 用言行引起对方反应 | 这条狗很凶，你别去＿＿它。
 惹祸 | rě huò | to bring disaster on oneself | 引起灾祸 | 玩火很容易＿＿，一不小心就会引起火灾。 | 惹事
-惹是生非 | rě shì shēng fēi | to stir up trouble | 到处制造麻烦 | 他小时候常常＿＿，长大后变得懂事多了。
+惹是生非 | rě shì - shēng fēi | to stir up trouble | 到处制造麻烦 | 他小时候常常＿＿，长大后变得懂事多了。
 惹不起 | rě bu qǐ | cannot afford to offend | 不敢得罪 | 他脾气那么大，谁也＿＿。
 冲撞 | chōng zhuàng | to offend | 说话、做事使对方不高兴 | 他说话太直，不小心＿＿了客人。
 抬杠 | tái gàng | to argue for the sake of it | 无意义地争辩 | 他总喜欢跟人＿＿，你说东他偏说西。
 撕破脸 | sī pò liǎn | to have an open falling-out | 公开闹翻 | 两家公司为了合同的事＿＿，最后打起了官司。
-耍嘴皮子 | shuǎ zuǐ pí zi | to be all talk | 只会说，不会做 | 光＿＿没有用，要拿出实际行动来。
+耍嘴皮子 | shuǎ / zuǐ pí zi | to be all talk | 只会说，不会做 | 光＿＿没有用，要拿出实际行动来。
 撒气 | sā qì | to vent one's anger | 把怒气发泄到别人身上 | 你考得不好，别拿弟弟＿＿。
 `,
   },
@@ -326,9 +326,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 直爽 | zhí shuǎng | forthright | 性格直率，有话就说 | 她性格＿＿，有什么意见都会当面说出来。 | 心直口快
 爽朗 | shuǎng lǎng | hearty, cheerful | 开朗，令人愉快 | 院子里传来了爷爷＿＿的笑声。
 乖巧 | guāi qiǎo | sweet and clever (of a child) | 听话，招人喜爱 | 这个小女孩很＿＿，见到客人总是先问好。
-心直口快 | xīn zhí kǒu kuài | outspoken | 性情直爽，有话就说 | 她＿＿，说话有时会伤人，其实没有坏心。 | 直爽
+心直口快 | xīn zhí - kǒu kuài | outspoken | 性情直爽，有话就说 | 她＿＿，说话有时会伤人，其实没有坏心。 | 直爽
 直肠子 | zhí cháng zi | straight-talking person | 说话直，不会拐弯的人 | 他是个＿＿，心里想什么就说什么。
-刀子嘴豆腐心 | dāo zi zuǐ dòu fu xīn | sharp tongue but soft heart | 说话厉害，心却很软 | 奶奶是＿＿，嘴上骂我，心里却最疼我。
+刀子嘴豆腐心 | dāo zi / zuǐ / dòu fu / xīn | sharp tongue but soft heart | 说话厉害，心却很软 | 奶奶是＿＿，嘴上骂我，心里却最疼我。
 老好人 | lǎo hǎo rén | someone who never offends | 不讲原则、谁也不得罪的人 | 他是个＿＿，谁也不得罪，从不说别人的不是。
 自来熟 | zì lái shú | someone who is instantly friendly | 第一次见面就像老朋友一样亲热的人 | 他是个＿＿，刚到新班级第一天就和大家打成了一片。
 `,
@@ -359,7 +359,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 费劲 | fèi jìn | strenuous | 花很多力气 | 这个箱子太重，搬起来很＿＿。
 差劲 | chà jìn | poor, disappointing | 质量或品质不好 | 这家饭店的服务太＿＿了，等了一个小时才上菜。
 没劲 | méi jìn | boring | 没有意思 | 这部电影太＿＿了，我看到一半就睡着了。
-挺身而出 | tǐng shēn ér chū | to step forward bravely | 在困难或危险的时候勇敢地站出来 | 看到有人落水，他＿＿，跳进河里把人救了上来。
+挺身而出 | tǐng shēn - ér chū | to step forward bravely | 在困难或危险的时候勇敢地站出来 | 看到有人落水，他＿＿，跳进河里把人救了上来。
 加把劲 | jiā bǎ jìn | to make an extra effort | 再用一些力气 | 只有最后一题了，大家再＿＿！
 `,
   },
@@ -367,12 +367,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Mixing and Muddling", "混和弄"],
     data: `
 混日子 | hùn rì zi | to muddle along | 没有目标，马马虎虎地生活 | 年轻人要有理想，不能整天＿＿。
-蒙混过关 | méng hùn guò guān | to get by under false pretences | 用欺骗的手段通过检查 | 作业抄别人的，想＿＿，结果被老师发现了。
-混为一谈 | hùn wéi yì tán | to lump together | 把不同的事物当成同样的 | 学习好和品德好是两回事，不能＿＿。
-鱼目混珠 | yú mù hùn zhū | to pass off fakes as genuine | 用假的冒充真的 | 市场上有些商家＿＿，用假货冒充名牌。
+蒙混过关 | méng hùn - guò guān | to get by under false pretences | 用欺骗的手段通过检查 | 作业抄别人的，想＿＿，结果被老师发现了。
+混为一谈 | hùn wéi - yì tán | to lump together | 把不同的事物当成同样的 | 学习好和品德好是两回事，不能＿＿。
+鱼目混珠 | yú mù - hùn zhū | to pass off fakes as genuine | 用假的冒充真的 | 市场上有些商家＿＿，用假货冒充名牌。
 弄错 | nòng cuò | to get wrong | 搞错 | 对不起，我＿＿了你的名字。
 弄清 | nòng qīng | to clarify | 搞明白 | 遇到问题，要先＿＿原因，再想办法解决。
-弄虚作假 | nòng xū zuò jiǎ | to practise fraud | 用虚假的东西骗人 | 做科学研究不能＿＿，数据必须真实。
+弄虚作假 | nòng xū - zuò jiǎ | to practise fraud | 用虚假的东西骗人 | 做科学研究不能＿＿，数据必须真实。
 糊弄 | hù nong | to fool; to do carelessly | 欺骗；马马虎虎地做 | 这份报告是你随便写来＿＿我的吧？
 混乱 | hùn luàn | chaotic | 没有秩序 | 停电以后，地铁站里一片＿＿。
 弄坏 | nòng huài | to break (something) | 使东西坏掉 | 小心点，别把借来的相机＿＿了。
@@ -383,15 +383,15 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["The Scale of the Universe", "宇宙的尺度"],
     data: `
 亿万 | yì wàn | hundreds of millions, countless | 数量极多 | 这场比赛通过电视传给了全世界＿＿观众。 | 数以亿计
-数以亿计 | shù yǐ yì jì | in the hundreds of millions | 用亿来计算，形容极多 | 银河系里的恒星＿＿，太阳只是其中普通的一颗。 | 亿万
+数以亿计 | shù yǐ - yì jì | in the hundreds of millions | 用亿来计算，形容极多 | 银河系里的恒星＿＿，太阳只是其中普通的一颗。 | 亿万
 亿万年 | yì wàn nián | hundreds of millions of years | 非常非常长的时间 | 地球经过了＿＿的变化，才形成了今天的样子。
 十亿 | shí yì | a billion | 一千个一百万 | 中国的人口超过了＿＿。
 渺小 | miǎo xiǎo | tiny, insignificant | 非常小，微不足道 | 和广阔的宇宙相比，人类显得十分＿＿。
 浩渺 | hào miǎo | vast, boundless | 广阔无边 | 站在海边，望着＿＿的大海，他的心情一下子开阔了。 | 茫茫
 茫茫 | máng máng | boundless and indistinct | 广阔，看不到边 | 在＿＿宇宙中，地球只是一个小小的蓝点。 | 浩渺
-天文单位 | tiān wén dān wèi | astronomical unit | 计量天体距离的单位，约等于地球到太阳的平均距离 | 一个＿＿大约是一亿五千万公里。
+天文单位 | tiān wén / dān wèi | astronomical unit | 计量天体距离的单位，约等于地球到太阳的平均距离 | 一个＿＿大约是一亿五千万公里。
 光速 | guāng sù | speed of light | 光传播的速度 | ＿＿大约是每秒三十万公里，从太阳到地球的光要走八分多钟。
-宇宙膨胀 | yǔ zhòu péng zhàng | expansion of the universe | 整个太空不断变大的现象 | 远处的星系都在离我们而去，这是＿＿的证据。
+宇宙膨胀 | yǔ zhòu / péng zhàng | expansion of the universe | 整个太空不断变大的现象 | 远处的星系都在离我们而去，这是＿＿的证据。
 `,
   },
   {
@@ -406,7 +406,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 流星雨 | liú xīng yǔ | meteor shower | 很多流星在短时间内划过天空的现象 | 每年八月，北半球都能看到英仙座＿＿。
 飘落 | piāo luò | to drift down | 轻轻地在空中晃着往下掉 | 雪花轻轻地＿＿在她的头发上。
 掠过 | lüè guò | to sweep past | 很快地从旁边或上面擦过 | 一只鸟从水面上轻轻＿＿。
-太空垃圾 | tài kōng lā jī | space debris | 留在太空中没有用的人造物体 | 报废的卫星和火箭的残片变成了＿＿，威胁着正在工作的卫星。
+太空垃圾 | tài kōng / lā jī | space debris | 留在太空中没有用的人造物体 | 报废的卫星和火箭的残片变成了＿＿，威胁着正在工作的卫星。
 `,
   },
   {
@@ -421,7 +421,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 冥王星 | míng wáng xīng | Pluto | 一颗矮行星，从前被看作第九大行星 | 二零零六年以后，＿＿不再被算作大行星，而被叫作矮行星。
 土星环 | tǔ xīng huán | rings of Saturn | 围绕土星的光环 | ＿＿主要是由大大小小的冰块和石块组成的。
 行星环 | xíng xīng huán | planetary ring | 绕着某些大天体旋转的一圈圈碎冰尘埃 | 不只土星有＿＿，木星、天王星和海王星也有，只是很暗。
-小行星带 | xiǎo xíng xīng dài | asteroid belt | 绕太阳的第四和第五个大天体之间、碎石集中的区域 | 火星和木星之间的＿＿里，有数不清的大小不一的天体。
+小行星带 | xiǎo / xíng xīng dài | asteroid belt | 绕太阳的第四和第五个大天体之间、碎石集中的区域 | 火星和木星之间的＿＿里，有数不清的大小不一的天体。
 `,
   },
   {
@@ -430,11 +430,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 椭圆 | tuǒ yuán | ellipse | 长圆形 | 行星绕太阳运动的轨道不是正圆，而是＿＿。
 自转 | zì zhuàn | rotation (of a planet) | 天体绕着本身的轴旋动 | 地球＿＿一周大约是二十四小时，于是有了白天和黑夜。 | 公转
 公转 | gōng zhuàn | revolution (in orbit) | 一个天体绕着另一个天体转动 | 地球绕太阳＿＿一周是一年。
-公转轨道 | gōng zhuàn guǐ dào | orbit | 天体公转时走的路线 | 八大行星的＿＿差不多都在同一个平面上。
+公转轨道 | gōng zhuàn / guǐ dào | orbit | 天体公转时走的路线 | 八大行星的＿＿差不多都在同一个平面上。
 近地点 | jìn dì diǎn | perigee | 卫星环绕时离我们所住的星球距离最短的位置 | 月亮运行到＿＿附近时如果正好是满月，看起来会特别大。 | 远地点
 远地点 | yuǎn dì diǎn | apogee | 卫星环绕时离我们所住的星球距离最长的位置 | 月亮在＿＿的时候，离地球大约四十万公里。
 地轴 | dì zhóu | Earth's axis | 地球自转的轴 | 因为＿＿是倾斜的，地球上才有了四季的变化。
-万有引力 | wàn yǒu yǐn lì | universal gravitation | 任何两个物体之间互相吸引的力 | 牛顿提出了＿＿定律，解释了行星为什么绕太阳运动。
+万有引力 | wàn yǒu / yǐn lì | universal gravitation | 任何两个物体之间互相吸引的力 | 牛顿提出了＿＿定律，解释了行星为什么绕太阳运动。
 引力波 | yǐn lì bō | gravitational wave | 时空的波动 | 二零一五年，科学家第一次直接探测到了＿＿。
 引潮力 | yǐn cháo lì | tide-generating force | 月亮和太阳引起潮水涨落的力 | 海水每天涨落两次，主要是由月亮的＿＿造成的。
 `,
@@ -461,7 +461,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 星光 | xīng guāng | starlight | 星星的光 | 我们借着微弱的＿＿，在山路上慢慢地走。
 闪烁 | shǎn shuò | to twinkle | 光亮一闪一闪地 | 远处的灯光在雨中＿＿着。
 北极星 | běi jí xīng | Polaris, the Pole Star | 正北方天空中的一颗亮星 | 在野外迷路的时候，可以靠＿＿找到北方。
-北斗七星 | běi dǒu qī xīng | the Big Dipper | 夜空中排成长柄勺子形状的一组明亮天体 | ＿＿是北方天空中很亮的七颗星，沿着它可以找到北极星。
+北斗七星 | běi dǒu / qī xīng | the Big Dipper | 夜空中排成长柄勺子形状的一组明亮天体 | ＿＿是北方天空中很亮的七颗星，沿着它可以找到北极星。
 星座 | xīng zuò | constellation | 天文学家把星空分成的区域 | 天文学家把整个星空分成了八十八个＿＿。
 银河系 | yín hé xì | the Milky Way galaxy | 太阳系所在的星系 | 太阳只是＿＿里一千多亿颗恒星中的一颗。
 天河 | tiān hé | the Milky Way (as seen in the sky) | 夜空中看到的银河 | 夏天的夜晚，在乡下能看到一条白色的＿＿横在天上。
@@ -472,7 +472,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["The Sun and the Moon", "太阳和月亮"],
     data: `
-太阳黑子 | tài yáng hēi zǐ | sunspot | 太阳表面温度较低、看起来较暗的区域 | ＿＿多的年份，太阳的活动也比较强烈。
+太阳黑子 | tài yáng / hēi zǐ | sunspot | 太阳表面温度较低、看起来较暗的区域 | ＿＿多的年份，太阳的活动也比较强烈。
 太阳风 | tài yáng fēng | solar wind | 太阳向外喷出的带电粒子流 | 极光是＿＿带来的粒子进入地球大气层时发出的光。
 日全食 | rì quán shí | total solar eclipse | 月亮完全挡住太阳的现象 | 发生＿＿的时候，白天会突然变得像夜晚一样黑。 | 日环食
 日环食 | rì huán shí | annular solar eclipse | 月亮挡住太阳中间，四周留下一圈光环的现象 | 发生＿＿时，太阳像一个金色的圆环挂在天上。 | 日全食
@@ -480,7 +480,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 满月 | mǎn yuè | full moon | 圆圆的月亮 | 中秋节的晚上，天上挂着一轮＿＿。 | 新月
 新月 | xīn yuè | new moon | 农历月初的月亮 | 农历每月初一前后是＿＿，在地球上几乎看不到月亮。
 月相 | yuè xiàng | phase of the moon | 月亮圆缺的样子 | 月亮从圆到缺、又从缺到圆，这种变化叫作＿＿变化。
-天狗吃月亮 | tiān gǒu chī yuè liang | the heavenly dog eating the moon | 古人对月食的说法 | 古人不明白月食的原因，以为是＿＿。
+天狗吃月亮 | tiān gǒu / chī / yuè liang | the heavenly dog eating the moon | 古人对月食的说法 | 古人不明白月食的原因，以为是＿＿。
 环形山 | huán xíng shān | lunar crater | 月球表面的圆形凹地 | 用望远镜看月亮，可以看到表面有很多圆形的＿＿。
 `,
   },
@@ -489,8 +489,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 昼夜 | zhòu yè | day and night | 白天和黑夜 | 工人们＿＿不停地工作，终于按时修好了大桥。
 极昼 | jí zhòu | polar day | 极地太阳整天不落的现象 | 夏天的北极会出现＿＿，太阳整天都不落下去。
-旭日东升 | xù rì dōng shēng | the morning sun rising in the east | 早晨的太阳从东方升起 | ＿＿，海面上一片金光。
-昼夜温差 | zhòu yè wēn chā | day-night temperature difference | 白天和晚上冷热相距多少 | 沙漠里的＿＿很大，白天很热，晚上却很冷。
+旭日东升 | xù rì - dōng shēng | the morning sun rising in the east | 早晨的太阳从东方升起 | ＿＿，海面上一片金光。
+昼夜温差 | zhòu yè / wēn chā | day-night temperature difference | 白天和晚上冷热相距多少 | 沙漠里的＿＿很大，白天很热，晚上却很冷。
 凌晨 | líng chén | the small hours | 天快亮的时候 | 他每天＿＿四点就起床去送牛奶。 | 黎明
 黎明 | lí míng | dawn | 天快要亮的时候 | ＿＿时分，东方的天空渐渐发白。 | 凌晨
 曙光 | shǔ guāng | first light of dawn; hope | 早晨的阳光；比喻希望 | 经过多年的研究，治疗这种病终于有了＿＿。
@@ -503,15 +503,15 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Light and Colour", "光和色彩"],
     data: `
 光芒 | guāng máng | rays of light | 向四面放射的强烈光线 | 太阳的＿＿照亮了整个山谷。
-光芒万丈 | guāng máng wàn zhàng | radiant, shining far and wide | 亮度极高、照射极远 | 太阳从海面上升起来，＿＿。
+光芒万丈 | guāng máng - wàn zhàng | radiant, shining far and wide | 亮度极高、照射极远 | 太阳从海面上升起来，＿＿。
 彩虹 | cǎi hóng | rainbow | 阳光被空中的水滴分散后形成的彩色圆弧 | 雨停了，天边出现了一道美丽的＿＿。
 蔚蓝 | wèi lán | azure | 像晴朗天空那样的蓝色 | 从太空看，地球是一个＿＿色的星球。
-忽明忽暗 | hū míng hū àn | flickering | 一会儿亮，一会儿暗 | 那颗星星＿＿，好像在对我们眨眼睛。
+忽明忽暗 | hū míng - hū àn | flickering | 一会儿亮，一会儿暗 | 那颗星星＿＿，好像在对我们眨眼睛。
 洒落 | sǎ luò | to fall in scattered drops or beams | 分散地落下 | 阳光透过树叶，＿＿在林间的小路上。
 光谱 | guāng pǔ | spectrum | 光分解后按波长排列成的彩色光带 | 分析星光的＿＿，科学家就能知道恒星是由什么组成的。
 红移 | hóng yí | redshift | 光谱线向红色一端移动的现象 | 远处星系的光谱出现＿＿，说明它们正在离我们而去。
-宇宙射线 | yǔ zhòu shè xiàn | cosmic rays | 来自宇宙的高能粒子流 | 宇航员在太空中会受到更多＿＿的照射。
-皓月当空 | hào yuè dāng kōng | a bright moon in the sky | 明亮的月亮挂在天空 | 中秋之夜，＿＿，一家人坐在院子里赏月。
+宇宙射线 | yǔ zhòu / shè xiàn | cosmic rays | 来自宇宙的高能粒子流 | 宇航员在太空中会受到更多＿＿的照射。
+皓月当空 | hào yuè - dāng kōng | a bright moon in the sky | 明亮的月亮挂在天空 | 中秋之夜，＿＿，一家人坐在院子里赏月。
 `,
   },
   {
@@ -550,25 +550,25 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 观星 | guān xīng | stargazing | 观看星星 | 周末我们去郊外＿＿，看到了很多在城里看不到的星星。 | 天文观测
 天象 | tiān xiàng | celestial phenomena | 天空中出现的各种现象 | 古代的天文学家仔细记录了日食、流星等各种＿＿。
 天文馆 | tiān wén guǎn | planetarium | 普及天文知识的场馆 | 学校组织我们参观＿＿，了解宇宙的知识。
-射电望远镜 | shè diàn wàng yuǎn jìng | radio telescope | 接收天体发出的电波的望远镜 | 贵州有一台口径五百米的＿＿，被人们叫作“中国天眼”。
-天文望远镜 | tiān wén wàng yuǎn jìng | astronomical telescope | 观测天体用的望远镜 | 他用自己的＿＿拍到了土星的光环。
+射电望远镜 | shè diàn / wàng yuǎn jìng | radio telescope | 接收天体发出的电波的望远镜 | 贵州有一台口径五百米的＿＿，被人们叫作“中国天眼”。
+天文望远镜 | tiān wén / wàng yuǎn jìng | astronomical telescope | 观测天体用的望远镜 | 他用自己的＿＿拍到了土星的光环。
 瞄准 | miáo zhǔn | to aim at | 对准目标 | 他把望远镜＿＿了月亮，调好了焦距。
-深空探测 | shēn kōng tàn cè | deep-space exploration | 对月球和更远天体的探测 | 月球和火星都是＿＿的重要目标。
+深空探测 | shēn kōng / tàn cè | deep-space exploration | 对月球和更远天体的探测 | 月球和火星都是＿＿的重要目标。
 探月 | tàn yuè | lunar exploration | 探测月球 | 中国的＿＿工程分为“绕、落、回”三步。
-天文观测 | tiān wén guān cè | astronomical observation | 用仪器观察天体 | 高山上空气稀薄、干燥，适合进行＿＿。 | 观星
-星空摄影 | xīng kōng shè yǐng | astrophotography | 用相机拍下夜幕上的银河与天体 | 他爱好＿＿，常常半夜带着相机上山拍银河。 | 观星
+天文观测 | tiān wén / guān cè | astronomical observation | 用仪器观察天体 | 高山上空气稀薄、干燥，适合进行＿＿。 | 观星
+星空摄影 | xīng kōng / shè yǐng | astrophotography | 用相机拍下夜幕上的银河与天体 | 他爱好＿＿，常常半夜带着相机上山拍银河。 | 观星
 `,
   },
   {
     theme: ["Crewed Spaceflight", "载人航天"],
     data: `
-载人航天 | zài rén háng tiān | crewed spaceflight | 人乘坐航天器进入太空的活动 | 二零零三年，神舟五号飞船把中国第一位航天员送上了太空，这是中国＿＿的开始。
+载人航天 | zài rén / háng tiān | crewed spaceflight | 人乘坐航天器进入太空的活动 | 二零零三年，神舟五号飞船把中国第一位航天员送上了太空，这是中国＿＿的开始。
 飘浮 | piāo fú | to float | 在空中或水面上轻轻地浮动 | 在空间站里，没有固定好的东西都会＿＿在空中。
 太空舱 | tài kōng cāng | space capsule | 航天器中供人生活和工作的舱 | 宇航员在＿＿里吃饭、睡觉和做实验。
 云霄 | yún xiāo | the sky, the clouds | 极高的天空 | 火箭喷着火焰，直冲＿＿。
-太空行走 | tài kōng xíng zǒu | spacewalk | 宇航员离开飞船在太空中活动 | 二零零八年，中国航天员第一次进行了＿＿。
+太空行走 | tài kōng / xíng zǒu | spacewalk | 宇航员离开飞船在太空中活动 | 二零零八年，中国航天员第一次进行了＿＿。
 微重力 | wēi zhòng lì | microgravity | 非常小的重力 | 在空间站的＿＿环境里，水会变成一个个漂浮的水球。
-中国空间站 | zhōng guó kōng jiān zhàn | the China Space Station | 我们在近地轨道上建造的天宫实验室 | ＿＿又叫“天宫”，在二零二二年完成了建造。
+中国空间站 | zhōng guó / kōng jiān zhàn | the China Space Station | 我们在近地轨道上建造的天宫实验室 | ＿＿又叫“天宫”，在二零二二年完成了建造。
 对接 | duì jiē | to dock | 两个航天器在太空中连接在一起 | 飞船和空间站在太空中成功地＿＿在了一起。
 升空 | shēng kōng | to lift off | 升到空中 | 火箭点火以后，带着飞船慢慢＿＿。
 倒计时 | dào jì shí | countdown | 从预定时间倒着数 | 火箭发射前要进行＿＿，数到零就点火。
@@ -580,12 +580,12 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 发射场 | fā shè chǎng | launch site | 发射火箭的地方 | 中国海南有一个靠近赤道的航天＿＿。
 着陆器 | zhuó lù qì | lander | 降落在天体表面的探测器 | 二零一九年，中国的＿＿第一次在月球背面安全降落。
 火星车 | huǒ xīng chē | Mars rover | 在红色邻居天体表面行驶的探测装置 | 中国的“祝融号”＿＿在火星表面工作了一年多。
-卫星导航 | wèi xīng dǎo háng | satellite navigation | 利用卫星确定位置和指引路线 | 有了＿＿，开车到陌生的地方也不会迷路。 | 北斗
+卫星导航 | wèi xīng / dǎo háng | satellite navigation | 利用卫星确定位置和指引路线 | 有了＿＿，开车到陌生的地方也不会迷路。 | 北斗
 北斗 | běi dǒu | BeiDou (navigation system); the Big Dipper | 中国的卫星导航系统；北方天空中的七颗亮星 | 中国自己建立的卫星导航系统叫＿＿。 | 卫星导航
-同步卫星 | tóng bù wèi xīng | geostationary satellite | 绕地球转一圈的时间和地球自转一圈相同的卫星 | 从地面看，＿＿好像一直停在天空中的同一个地方。
-气象卫星 | qì xiàng wèi xīng | weather satellite | 用来观测天气的卫星 | 天气预报的很多资料来自＿＿。 | 卫星云图
-通信卫星 | tōng xìn wèi xīng | communications satellite | 用来传送电话、电视等信号的卫星 | 远在海上的轮船，也能通过＿＿打电话、上网。
-卫星云图 | wèi xīng yún tú | satellite cloud image | 从太空拍到的大气中水汽团分布的照片 | 电视上的天气预报常常会播放＿＿，让观众看到云的分布。 | 气象卫星
+同步卫星 | tóng bù / wèi xīng | geostationary satellite | 绕地球转一圈的时间和地球自转一圈相同的卫星 | 从地面看，＿＿好像一直停在天空中的同一个地方。
+气象卫星 | qì xiàng / wèi xīng | weather satellite | 用来观测天气的卫星 | 天气预报的很多资料来自＿＿。 | 卫星云图
+通信卫星 | tōng xìn / wèi xīng | communications satellite | 用来传送电话、电视等信号的卫星 | 远在海上的轮船，也能通过＿＿打电话、上网。
+卫星云图 | wèi xīng / yún tú | satellite cloud image | 从太空拍到的大气中水汽团分布的照片 | 电视上的天气预报常常会播放＿＿，让观众看到云的分布。 | 气象卫星
 航天器 | háng tiān qì | spacecraft | 在太空中飞行的各种飞行器 | 卫星、飞船和空间站都属于＿＿。
 `,
   },
@@ -597,11 +597,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 暗物质 | àn wù zhì | dark matter | 看不见、却有引力作用的物质 | 科学家认为宇宙中存在大量＿＿，它不发光，却有引力。
 星际 | xīng jì | interstellar | 星体与星体之间 | 未来，人类也许能进行＿＿旅行。
 外星人 | wài xīng rén | alien | 地球以外的智慧生命 | 人类一直在寻找＿＿，可是还没有找到他们存在的证据。
-系外行星 | xì wài xíng xīng | exoplanet | 围着别的发光天体运动的大型天体，不属于太阳家族 | 天文学家已经发现了几千颗＿＿。
+系外行星 | xì wài / xíng xīng | exoplanet | 围着别的发光天体运动的大型天体，不属于太阳家族 | 天文学家已经发现了几千颗＿＿。
 宜居带 | yí jū dài | habitable zone | 恒星周围适合液态水存在的区域 | 地球正好位于太阳的＿＿里，所以表面有液态水。
-天圆地方 | tiān yuán dì fāng | round heaven, square earth | 古人对宇宙形状的看法：苍穹像个罩子、大陆有四个角 | ＿＿是中国古代人对天地形状的一种看法。
+天圆地方 | tiān yuán - dì fāng | round heaven, square earth | 古人对宇宙形状的看法：苍穹像个罩子、大陆有四个角 | ＿＿是中国古代人对天地形状的一种看法。
 渺茫 | miǎo máng | remote, slim (of hope) | 遥远而模糊；希望很小 | 在大海里找一个小小的戒指，希望十分＿＿。
-迄今为止 | qì jīn wéi zhǐ | up to now | 到现在为止 | ＿＿，地球是人类知道的唯一有生命的星球。
+迄今为止 | qì jīn / wéi zhǐ | up to now | 到现在为止 | ＿＿，地球是人类知道的唯一有生命的星球。
 `,
   },
   {
@@ -627,7 +627,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 细胞膜 | xì bāo mó | cell membrane | 包在生命基本单位外面的那层薄皮 | ＿＿控制着物质进出细胞。 | 细胞壁
 细胞质 | xì bāo zhì | cytoplasm | 细胞膜以内、细胞核以外的部分 | 线粒体等结构都分布在＿＿中。
 细胞壁 | xì bāo bì | cell wall | 植物细胞最外面坚硬的一层 | 植物细胞有＿＿，动物细胞却没有。
-细胞分裂 | xì bāo fēn liè | cell division | 一个细胞分成两个细胞 | 生物体通过＿＿使细胞的数量不断增加。
+细胞分裂 | xì bāo / fēn liè | cell division | 一个细胞分成两个细胞 | 生物体通过＿＿使细胞的数量不断增加。
 单细胞 | dān xì bāo | single-celled | 只由一个细胞构成的 | 细菌是＿＿生物，要用显微镜才能看见。
 多细胞 | duō xì bāo | multicellular | 由很多个细胞构成的 | 人和大多数动植物都是＿＿生物。
 线粒体 | xiàn lì tǐ | mitochondrion | 细胞里产生能量的结构 | ＿＿被叫作细胞的“动力工厂”，为生命活动提供能量。
@@ -639,7 +639,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Genes and Heredity", "基因和遗传"],
     data: `
 染色体 | rǎn sè tǐ | chromosome | 细胞核里携带遗传信息的结构 | 人的体细胞里有二十三对＿＿。
-遗传物质 | yí chuán wù zhì | genetic material | 决定生物遗传特征的物质 | 脱氧核糖核酸是大多数生物的＿＿。
+遗传物质 | yí chuán / wù zhì | genetic material | 决定生物遗传特征的物质 | 脱氧核糖核酸是大多数生物的＿＿。
 双螺旋 | shuāng luó xuán | double helix | 两条链互相缠绕的结构 | 一九五三年，科学家发现了脱氧核糖核酸的＿＿结构。
 基因组 | jī yīn zǔ | genome | 一种生物全部的遗传信息 | 人类＿＿计划在二零零三年基本完成。
 遗传病 | yí chuán bìng | hereditary disease | 由遗传物质改变引起的病 | 色盲是一种常见的＿＿。
@@ -657,22 +657,22 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 胆固醇 | dǎn gù chún | cholesterol | 人体内的一种脂类物质 | 经常吃太多油炸食品，血液里的＿＿可能会升高。
 葡萄糖 | pú táo táng | glucose | 细胞的主要能量来源 | 人饿得发晕的时候，补充一点＿＿就能很快恢复力气。
 脂肪酸 | zhī fáng suān | fatty acid | 组成脂肪的物质 | 脂肪在身体里会被分解成甘油和＿＿。
-碳水化合物 | tàn shuǐ huà hé wù | carbohydrate | 糖和淀粉等物质的总称 | 米饭和面条的主要成分是＿＿。
+碳水化合物 | tàn shuǐ / huà hé wù | carbohydrate | 糖和淀粉等物质的总称 | 米饭和面条的主要成分是＿＿。
 氯化钠 | lǜ huà nà | sodium chloride | 食盐的主要成分 | 海水之所以是咸的，是因为里面溶解了大量的＿＿等盐类。
-微量元素 | wēi liàng yuán sù | trace element | 人体需要量很少的元素 | 铁和碘都是人体需要的＿＿。
+微量元素 | wēi liàng / yuán sù | trace element | 人体需要量很少的元素 | 铁和碘都是人体需要的＿＿。
 矿物质 | kuàng wù zhì | minerals | 人体需要的无机盐 | 牛奶中含有钙等多种＿＿。
 激素 | jī sù | hormone | 身体分泌的调节生命活动的物质 | 到了青春期，身体会分泌更多的＿＿，个子长得特别快。
-新陈代谢 | xīn chén dài xiè | metabolism | 生物体不断吸收养分、排出废物的过程 | 经常运动可以促进身体的＿＿。
+新陈代谢 | xīn chén - dài xiè | metabolism | 生物体不断吸收养分、排出废物的过程 | 经常运动可以促进身体的＿＿。
 `,
   },
   {
     theme: ["Systems of the Body", "人体的系统"],
     data: `
-消化系统 | xiāo huà xì tǒng | digestive system | 负责消化食物、吸收营养的器官 | 胃和肠都属于＿＿。
-循环系统 | xún huán xì tǒng | circulatory system | 负责运送血液的器官 | 心脏和血管组成了人体的＿＿。
-神经系统 | shén jīng xì tǒng | nervous system | 负责感觉和控制身体活动的器官 | 大脑和脊髓是＿＿的中心部分。
-呼吸系统 | hū xī xì tǒng | respiratory system | 负责吸入氧气、呼出二氧化碳的器官 | 肺是＿＿最重要的器官。
-血液循环 | xuè yè xún huán | blood circulation | 血液在身体里不停地流动 | 冬天手脚总是冰冷，可能是＿＿不好。
+消化系统 | xiāo huà / xì tǒng | digestive system | 负责消化食物、吸收营养的器官 | 胃和肠都属于＿＿。
+循环系统 | xún huán / xì tǒng | circulatory system | 负责运送血液的器官 | 心脏和血管组成了人体的＿＿。
+神经系统 | shén jīng / xì tǒng | nervous system | 负责感觉和控制身体活动的器官 | 大脑和脊髓是＿＿的中心部分。
+呼吸系统 | hū xī / xì tǒng | respiratory system | 负责吸入氧气、呼出二氧化碳的器官 | 肺是＿＿最重要的器官。
+血液循环 | xuè yè / xún huán | blood circulation | 血液在身体里不停地流动 | 冬天手脚总是冰冷，可能是＿＿不好。
 红细胞 | hóng xì bāo | red blood cell | 运输氧气的血细胞 | ＿＿负责把氧气运送到身体各处。 | 白细胞
 白细胞 | bái xì bāo | white blood cell | 消灭病菌的血细胞 | 身体发炎的时候，血液里的＿＿会增多。
 血小板 | xuè xiǎo bǎn | platelet | 帮助血液凝固的血细胞 | 手指划破以后，＿＿会帮助止血。
@@ -687,7 +687,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 小脑 | xiǎo nǎo | cerebellum | 大脑后下方控制身体平衡的部分 | ＿＿受伤的人，走路很难保持平衡。
 脑干 | nǎo gàn | brainstem | 连接大脑和脊髓的部分 | ＿＿控制着呼吸和心跳等最基本的生命活动。
 脊髓 | jǐ suǐ | spinal cord | 脊柱里面的神经组织 | ＿＿在脊柱里面，连接着大脑和身体的各个部分。
-条件反射 | tiáo jiàn fǎn shè | conditioned reflex | 后天学会的反射 | 狗每次吃东西前都听到铃声，后来一听到铃声就流口水，这就是＿＿。
+条件反射 | tiáo jiàn / fǎn shè | conditioned reflex | 后天学会的反射 | 狗每次吃东西前都听到铃声，后来一听到铃声就流口水，这就是＿＿。
 鼓膜 | gǔ mó | eardrum | 耳朵里接收声音振动的薄膜 | 声音传进耳道，使＿＿振动，我们就听到了声音。
 角膜 | jiǎo mó | cornea | 眼球前面透明的一层膜 | 光线先通过透明的＿＿，再进入眼球里面。
 视网膜 | shì wǎng mó | retina | 眼球里接收光线的一层膜 | 外界的物体在＿＿上形成图像，我们就看见了东西。
@@ -706,38 +706,38 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 雌性 | cí xìng | female | 能产生卵子的性别 | 在蜜蜂中，负责产卵的蜂王是＿＿的。 | 雄性
 雄性 | xióng xìng | male | 能产生精子的性别 | 头上有一圈长毛的是＿＿狮子。
 雌雄 | cí xióng | male and female | 母和公 | 很多鸟类的＿＿羽毛颜色不同，雄鸟往往更漂亮。
-试管婴儿 | shì guǎn yīng ér | test-tube baby | 用体外受精技术出生的孩子 | 一九七八年，世界上第一个＿＿在英国出生。
-生命周期 | shēng mìng zhōu qī | life cycle | 生物从出生到死亡的全过程 | 蝴蝶的＿＿包括卵、幼虫等四个阶段。
+试管婴儿 | shì guǎn / yīng ér | test-tube baby | 用体外受精技术出生的孩子 | 一九七八年，世界上第一个＿＿在英国出生。
+生命周期 | shēng mìng / zhōu qī | life cycle | 生物从出生到死亡的全过程 | 蝴蝶的＿＿包括卵、幼虫等四个阶段。
 `,
   },
   {
     theme: ["Evolution", "进化"],
     data: `
 进化论 | jìn huà lùn | theory of evolution | 关于生物由简单到复杂发展的理论 | 达尔文提出了＿＿，认为生物是逐渐演变而来的。
-自然选择 | zì rán xuǎn zé | natural selection | 适应环境的生物生存下来，不适应的被淘汰 | 环境不断变化，经过长期的＿＿，生物变得越来越适应环境。
-适者生存 | shì zhě shēng cún | survival of the fittest | 能顺应环境的才能活下来 | 在大自然中，＿＿，不适应环境的生物会被淘汰。 | 物竞天择
-物竞天择 | wù jìng tiān zé | competition and natural selection | 各种生灵互相争夺，大自然来挑选 | ＿＿，适者生存，这是严复翻译进化论时用的话。 | 适者生存
+自然选择 | zì rán / xuǎn zé | natural selection | 适应环境的生物生存下来，不适应的被淘汰 | 环境不断变化，经过长期的＿＿，生物变得越来越适应环境。
+适者生存 | shì zhě - shēng cún | survival of the fittest | 能顺应环境的才能活下来 | 在大自然中，＿＿，不适应环境的生物会被淘汰。 | 物竞天择
+物竞天择 | wù jìng - tiān zé | competition and natural selection | 各种生灵互相争夺，大自然来挑选 | ＿＿，适者生存，这是严复翻译进化论时用的话。 | 适者生存
 拟态 | nǐ tài | mimicry | 动物模仿别的生物或物体的样子 | 有的昆虫长得像树枝，这种＿＿能让它躲开天敌。 | 伪装
 保护色 | bǎo hù sè | protective colouring | 和环境相似的颜色 | 青蛙的绿色是一种＿＿，让它在草地里很难被发现。
 伪装 | wěi zhuāng | camouflage, disguise | 改变外表来掩盖真相 | 变色龙能改变皮肤的颜色来＿＿自己。 | 拟态
 天敌 | tiān dí | natural enemy | 自然界中捕食某种生物的动物 | 猫头鹰是老鼠的＿＿。
-共同祖先 | gòng tóng zǔ xiān | common ancestor | 不同生物最早共有的祖先 | 科学研究表明，人和黑猩猩有＿＿。
-变态发育 | biàn tài fā yù | metamorphosis | 幼体和成体形态差别很大的发育方式 | 从毛毛虫变成蝴蝶，这种发育方式叫＿＿。
+共同祖先 | gòng tóng / zǔ xiān | common ancestor | 不同生物最早共有的祖先 | 科学研究表明，人和黑猩猩有＿＿。
+变态发育 | biàn tài / fā yù | metamorphosis | 幼体和成体形态差别很大的发育方式 | 从毛毛虫变成蝴蝶，这种发育方式叫＿＿。
 `,
   },
   {
     theme: ["Groups of Animals", "动物的类别"],
     data: `
-哺乳动物 | bǔ rǔ dòng wù | mammal | 用奶水喂养后代的生灵 | 鲸是生活在海里的＿＿。
-脊椎动物 | jǐ zhuī dòng wù | vertebrate | 有脊椎骨的动物 | 鱼、鸟和人都是＿＿。 | 无脊椎动物
-无脊椎动物 | wú jǐ zhuī dòng wù | invertebrate | 背上没有骨头支撑的生灵，如虾 | 昆虫和蚯蚓都是＿＿。 | 节肢动物 软体动物
-节肢动物 | jié zhī dòng wù | arthropod | 身体和腿分成一段段的生灵，如蜘蛛 | 虾和蜘蛛都属于＿＿。 | 无脊椎动物
-软体动物 | ruǎn tǐ dòng wù | mollusc | 身子柔嫩、多数背着壳的生灵，如蜗牛 | 章鱼和贝类都是＿＿。 | 无脊椎动物
+哺乳动物 | bǔ rǔ / dòng wù | mammal | 用奶水喂养后代的生灵 | 鲸是生活在海里的＿＿。
+脊椎动物 | jǐ zhuī / dòng wù | vertebrate | 有脊椎骨的动物 | 鱼、鸟和人都是＿＿。 | 无脊椎动物
+无脊椎动物 | wú jǐ zhuī / dòng wù | invertebrate | 背上没有骨头支撑的生灵，如虾 | 昆虫和蚯蚓都是＿＿。 | 节肢动物 软体动物
+节肢动物 | jié zhī / dòng wù | arthropod | 身体和腿分成一段段的生灵，如蜘蛛 | 虾和蜘蛛都属于＿＿。 | 无脊椎动物
+软体动物 | ruǎn tǐ / dòng wù | mollusc | 身子柔嫩、多数背着壳的生灵，如蜗牛 | 章鱼和贝类都是＿＿。 | 无脊椎动物
 鸟类 | niǎo lèi | birds | 有羽毛、会生蛋的脊椎动物 | 很多＿＿的骨头是空心的，所以身体比较轻。
-杂食动物 | zá shí dòng wù | omnivore | 既吃植物又吃动物的动物 | 熊既吃果子又吃鱼，是＿＿。
-恒温动物 | héng wēn dòng wù | warm-blooded animal | 身体冷热保持稳定的生灵，如鸟 | 鸟和哺乳动物都是＿＿，体温基本不变。 | 变温动物
-变温动物 | biàn wēn dòng wù | cold-blooded animal | 身体冷热随环境升降的生灵，如蛇 | 蛇是＿＿，天冷的时候要冬眠。
-水生动物 | shuǐ shēng dòng wù | aquatic animal | 在江河湖海里居住的鱼虾等 | 鱼、虾和水母都是＿＿。
+杂食动物 | zá shí / dòng wù | omnivore | 既吃植物又吃动物的动物 | 熊既吃果子又吃鱼，是＿＿。
+恒温动物 | héng wēn / dòng wù | warm-blooded animal | 身体冷热保持稳定的生灵，如鸟 | 鸟和哺乳动物都是＿＿，体温基本不变。 | 变温动物
+变温动物 | biàn wēn / dòng wù | cold-blooded animal | 身体冷热随环境升降的生灵，如蛇 | 蛇是＿＿，天冷的时候要冬眠。
+水生动物 | shuǐ shēng / dòng wù | aquatic animal | 在江河湖海里居住的鱼虾等 | 鱼、虾和水母都是＿＿。
 `,
   },
   {
@@ -745,7 +745,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 家禽 | jiā qín | poultry | 人养的鸡、鸭、鹅等 | 鸡、鸭、鹅都是农村常见的＿＿。
 猛禽 | měng qín | bird of prey | 凶猛的鸟 | 老鹰是一种＿＿，能从高空冲下来抓住猎物。
-飞禽走兽 | fēi qín zǒu shòu | birds and beasts | 各种鸟和兽 | 这片森林里生活着各种各样的＿＿。
+飞禽走兽 | fēi qín - zǒu shòu | birds and beasts | 各种鸟和兽 | 这片森林里生活着各种各样的＿＿。
 鸽子 | gē zi | pigeon, dove | 一种常见的鸟 | 广场上有很多＿＿，游客们常常给它们喂食。
 信鸽 | xìn gē | carrier pigeon | 经过训练能送信的鸽子 | 古时候，人们用＿＿传递消息，它们能找到很远的家。
 和平鸽 | hé píng gē | dove of peace | 象征和平的白鸽 | 白色的＿＿是和平的象征。
@@ -767,7 +767,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 藻类 | zǎo lèi | algae | 生长在水里的低等植物 | 湖水里的＿＿太多，水就会变绿、发臭。
 海藻 | hǎi zǎo | seaweed | 生长在海里的藻类 | 海带和紫菜都是可以吃的＿＿。
 甲壳 | jiǎ qiào | carapace, shell | 虾、蟹等动物身上坚硬的外壳 | 虾和蟹身上都有一层坚硬的＿＿。
-浮游生物 | fú yóu shēng wù | plankton | 在水中漂浮的微小生物 | 很多鱼以水中的＿＿为食。
+浮游生物 | fú yóu / shēng wù | plankton | 在水中漂浮的微小生物 | 很多鱼以水中的＿＿为食。
 `,
   },
   {
@@ -803,10 +803,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["How Plants Live", "植物怎样生活"],
     data: `
-光合作用 | guāng hé zuò yòng | photosynthesis | 植物利用阳光把二氧化碳和水变成养分 | 绿色植物通过＿＿制造养分，同时放出氧气。
-呼吸作用 | hū xī zuò yòng | respiration | 生物吸入氧气、分解养分、放出能量的过程 | 植物在夜里不进行光合作用，但一直在进行＿＿。
+光合作用 | guāng hé / zuò yòng | photosynthesis | 植物利用阳光把二氧化碳和水变成养分 | 绿色植物通过＿＿制造养分，同时放出氧气。
+呼吸作用 | hū xī / zuò yòng | respiration | 生物吸入氧气、分解养分、放出能量的过程 | 植物在夜里不进行光合作用，但一直在进行＿＿。
 叶绿素 | yè lǜ sù | chlorophyll | 使植物呈绿色的色素 | 秋天，树叶里的＿＿减少，叶子就变黄了。
-蒸腾作用 | zhēng téng zuò yòng | transpiration | 水分从叶子表面散发出去的过程 | 通过＿＿，植物把根吸收的水分从叶子里散发出去。
+蒸腾作用 | zhēng téng / zuò yòng | transpiration | 水分从叶子表面散发出去的过程 | 通过＿＿，植物把根吸收的水分从叶子里散发出去。
 气孔 | qì kǒng | stoma | 叶子表面进出气体的小孔 | 叶子表面有很多＿＿，气体和水分从这里进出。
 根系 | gēn xì | root system | 植物全部的根 | 这种草的＿＿很发达，能牢牢地抓住沙土。
 根毛 | gēn máo | root hair | 根尖上细小的毛 | 植物主要靠根尖上的＿＿吸收水分。
@@ -834,15 +834,15 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     theme: ["Plants We Know", "常见的植物"],
     data: `
 竹笋 | zhú sǔn | bamboo shoot | 竹子的嫩芽 | 春天，竹林里长出了很多＿＿。
-雨后春笋 | yǔ hòu chūn sǔn | (springing up) like bamboo shoots after rain | 比喻新事物大量出现 | 近几年，新的咖啡店像＿＿一样出现在城市里。
+雨后春笋 | yǔ hòu - chūn sǔn | (springing up) like bamboo shoots after rain | 比喻新事物大量出现 | 近几年，新的咖啡店像＿＿一样出现在城市里。
 莲花 | lián huā | lotus flower | 莲开的花 | 夏天，池塘里的＿＿开了。
 莲子 | lián zǐ | lotus seed | 莲的种子 | 妈妈用＿＿和红豆煮了一锅甜汤。
 莲蓬 | lián peng | lotus seedpod | 莲的果实，里面有很多种子 | 夏末，池塘里的＿＿成熟了，孩子们划着小船去采。
 向日葵 | xiàng rì kuí | sunflower | 花盘大、会朝着太阳转的植物 | 小＿＿的花盘会跟着太阳转动。
 植株 | zhí zhū | plant (as an individual) | 一棵一棵的植物 | 这些玉米＿＿长得又高又壮。
-被子植物 | bèi zǐ zhí wù | angiosperm, flowering plant | 种子包在果实里的植物 | 苹果、桃和水稻都是＿＿。 | 种子植物
-种子植物 | zhǒng zǐ zhí wù | seed plant | 靠籽粒繁殖的花草树木 | 松树和苹果树都是用种子繁殖的＿＿。
-雌雄同株 | cí xióng tóng zhū | monoecious | 一棵上面兼有两种性别的花 | 玉米是＿＿的植物，雄花长在顶上，雌花长在中间。
+被子植物 | bèi zǐ / zhí wù | angiosperm, flowering plant | 种子包在果实里的植物 | 苹果、桃和水稻都是＿＿。 | 种子植物
+种子植物 | zhǒng zǐ / zhí wù | seed plant | 靠籽粒繁殖的花草树木 | 松树和苹果树都是用种子繁殖的＿＿。
+雌雄同株 | cí xióng - tóng zhū | monoecious | 一棵上面兼有两种性别的花 | 玉米是＿＿的植物，雄花长在顶上，雌花长在中间。
 `,
   },
   {
@@ -855,8 +855,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 耐药性 | nài yào xìng | drug resistance | 病菌对药物产生的抵抗力 | 滥用抗生素会使细菌产生＿＿。
 禽流感 | qín liú gǎn | bird flu | 鸟类感染的流行性感冒 | ＿＿主要在鸡、鸭等鸟类中传播。
 转基因 | zhuǎn jī yīn | genetically modified | 用技术改变生物的基因 | 科学家用＿＿技术培育出了不怕虫子的棉花。
-生物技术 | shēng wù jì shù | biotechnology | 利用生物来生产或改造的技术 | 利用现代＿＿，可以大量生产药品和疫苗。
-基因工程 | jī yīn gōng chéng | genetic engineering | 按人的需要改变生物基因的技术 | 现在，糖尿病人用的一些药是用＿＿的方法生产的。
+生物技术 | shēng wù / jì shù | biotechnology | 利用生物来生产或改造的技术 | 利用现代＿＿，可以大量生产药品和疫苗。
+基因工程 | jī yīn / gōng chéng | genetic engineering | 按人的需要改变生物基因的技术 | 现在，糖尿病人用的一些药是用＿＿的方法生产的。
 杂交 | zá jiāo | to hybridise | 让不同品种的生物交配或结合 | 科学家用＿＿的方法培育出了高产的水稻。
 `,
   },

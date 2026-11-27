@@ -20,9 +20,15 @@ export const GAP = "＿＿";
 export interface LevelOneWord {
   readonly word: string;
   readonly syllables: readonly string[];
+  /** breaks are what stands between each syllable and the next: nothing, a space or a hyphen. */
+  readonly breaks: readonly string[];
+  /** written is the word's pinyin as written by GB/T 16159: a word joined, the words of a phrase apart, the halves of an idiom hyphened. */
+  readonly written: string;
   readonly meaning: Text;
   readonly sentence: string;
   readonly near: readonly string[];
+  /** confusable are the words of the batch most often taken for this one, offered first among its wrong options. */
+  readonly confusable: readonly string[];
   readonly clue?: Clue;
 }
 
@@ -38,15 +44,79 @@ export function parseLevelOneWords(data: string): readonly LevelOneWord[] {
 export function parseLevelWords(data: string, level: number, clues?: ReadonlyMap<string, Clue>): readonly LevelOneWord[] {
   return dataLines(data).map((line) => {
     const [word = "", pinyin = "", en = "", zh = "", sentence = "", near = ""] = fields(line, 5, 6, `level ${level}`);
-    const written = pinyin.split(" ").map((s) => s.normalize("NFC"));
+    const tokens = pinyin.split(" ").map((s) => s.normalize("NFC"));
+    const written = tokens.filter((s) => !SEPARATORS.has(s));
     if ([...word].length !== written.length) throw new Error(`level ${level} words: the pinyin of ${word}`);
     const syllables = spokenSyllables(word, written);
     if (zh.includes(word)) throw new Error(`level ${level} words: the meaning of ${word} uses it`);
     if (sentence.split(GAP).length !== 2) throw new Error(`level ${level} words: the sentence of ${word} needs one gap`);
     if (sentence.includes(word)) throw new Error(`level ${level} words: the sentence of ${word} gives it away`);
     const clue = clues?.get(clueKey(word, 1));
-    return { word, syllables, meaning: t(en, zh), sentence, near: near === "" ? [] : near.split(" "), ...(clue ? { clue } : {}) };
+    const breaks = breaksOf(word, tokens, level);
+    return {
+      word,
+      syllables,
+      breaks,
+      written: writeSyllables(syllables, breaks),
+      meaning: t(en, zh),
+      sentence,
+      near: tokensOf(near).filter((n) => !n.startsWith(CONFUSABLE)),
+      confusable: tokensOf(near)
+        .filter((n) => n.startsWith(CONFUSABLE))
+        .map((n) => n.slice(CONFUSABLE.length)),
+      ...(clue ? { clue } : {}),
+    };
   });
+}
+
+/** CONFUSABLE marks a word of the near column that is not kept apart but offered first: the word of the set most often taken for it. */
+const CONFUSABLE = "≠";
+
+/** tokensOf are the words of a column, none for an empty one. */
+const tokensOf = (column: string): readonly string[] => (column === "" ? [] : column.split(" "));
+
+/** SEPARATORS are the marks a word line puts between the syllables of two words: / for a space, - for the hyphen of an idiom. */
+const SEPARATORS = new Map([
+  ["/", " "],
+  ["-", "-"],
+]);
+
+/**
+ * breaksOf reads the marks of a word line's pinyin: what stands between each syllable and the next, nothing within a
+ * word, a space between two words of a phrase, a hyphen between the halves of a four-character idiom.
+ */
+function breaksOf(word: string, tokens: readonly string[], level: number): readonly string[] {
+  const breaks: string[] = [];
+  let count = 0;
+  for (const [i, token] of tokens.entries()) {
+    const mark = SEPARATORS.get(token);
+    if (mark === undefined) {
+      if (count > 0 && breaks.length < count) breaks.push("");
+      count++;
+      continue;
+    }
+    if (count === 0 || i === tokens.length - 1 || SEPARATORS.has(tokens[i + 1]!))
+      throw new Error(`level ${level} words: the pinyin of ${word} has a mark out of place`);
+    if (mark === "-" && (tokens.length !== 5 || count !== 2))
+      throw new Error(`level ${level} words: only the halves of a four-character idiom take a hyphen, not ${word}`);
+    breaks.push(mark);
+  }
+  return breaks;
+}
+
+/** writeSyllables writes syllables as pinyin with the breaks between them, each word's syllables joined (see joinPinyin). */
+export function writeSyllables(syllables: readonly string[], breaks: readonly string[]): string {
+  const words: string[][] = [[]];
+  const marks: string[] = [];
+  syllables.forEach((s, i) => {
+    words.at(-1)!.push(s);
+    const mark = breaks[i] ?? "";
+    if (i < syllables.length - 1 && mark !== "") {
+      marks.push(mark);
+      words.push([]);
+    }
+  });
+  return words.map((w, i) => (i === 0 ? "" : marks[i - 1]) + joinPinyin(w)).join("");
 }
 
 /** pinyinOf writes the syllables of a word as one word of pinyin (see joinPinyin). */
@@ -72,7 +142,14 @@ function wrongReadings(w: LevelOneWord, chars: ReadonlyMap<string, LevelOneChara
       .filter((k) => k !== toneOf(w.syllables[index]!))
       .map((k) => withTone(w.syllables[index]!, k))
       .filter((s) => !others.has(s))
-      .map((s) => ({ text: pinyinOf(w.syllables.map((x, j) => (j === index ? s : x))), at: index, as: s }));
+      .map((s) => ({
+        text: writeSyllables(
+          w.syllables.map((x, j) => (j === index ? s : x)),
+          w.breaks,
+        ),
+        at: index,
+        as: s,
+      }));
   const indices = w.syllables.map((_, i) => i).filter((i) => !KEPT.has(own[i]!));
   const toned = indices.filter((i) => toneOf(w.syllables[i]!) !== 0).map((i) => variants(i, [1, 2, 3, 4]));
   const neutral = indices.filter((i) => toneOf(w.syllables[i]!) === 0).map((i) => variants(i, [1, 2, 3, 4]));
@@ -110,6 +187,16 @@ function syllablesOf(w: LevelOneWord, locale: "en" | "zh-CN"): string {
 function joinedNote(w: LevelOneWord): Text {
   const marked = w.syllables.filter((s, i) => i > 0 && /^[aoe]/u.test(toneless(s)));
   if (w.syllables.length === 1) return t("It is one syllable, written alone.", "它只有一个音节，单独写。");
+  if (w.breaks.includes("-"))
+    return t(
+      `An idiom of two halves, it is written ${w.written}: each half joined, a hyphen between them.`,
+      `成语分成前后两半，写作 ${w.written}：每一半连写，中间加连接号。`,
+    );
+  if (w.breaks.includes(" "))
+    return t(
+      `It is a phrase of several words, written ${w.written}: each word's syllables joined, a space between words.`,
+      `它由几个词组成，写作 ${w.written}：每个词的音节连写，词和词之间空格。`,
+    );
   return marked.length > 0
     ? t(
         `Written as one word, they are joined, with an apostrophe before ${marked.join(", ")}, which starts with a, o or e.`,
@@ -124,7 +211,7 @@ function joinedNote(w: LevelOneWord): Text {
  */
 function backCheck(w: LevelOneWord, level: number): Text {
   const chars = [...w.word];
-  const right = pinyinOf(w.syllables);
+  const right = w.written;
   const [only] = w.syllables;
   if (chars.length === 1 && only !== undefined) {
     const other = companionOf(w.word, only, level);
@@ -163,6 +250,7 @@ function saidNote(w: LevelOneWord): Text {
 function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
   const { batch, id } = spec;
   const level = spec.level ?? 1;
+  const byWordAll = new Set(batch.map((w) => w.word));
   const near = nearOf(
     batch.map((w) => ({ key: w.word, near: w.near })),
     `level ${level}`,
@@ -174,8 +262,17 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
       }
     }
   }
-  const mates = (w: LevelOneWord, i: number): readonly LevelOneWord[] => spread(batch, i).filter((v) => !near.get(w.word)!.has(v.word));
-  const pinyin = (w: LevelOneWord): string => pinyinOf(w.syllables);
+  // A word's confusable words come first among its mates, in either direction (see LevelOneWord).
+  const confusable = (w: LevelOneWord, v: LevelOneWord) => w.confusable.includes(v.word) || v.confusable.includes(w.word);
+  for (const w of batch)
+    for (const c of w.confusable)
+      if (!byWordAll.has(c) || near.get(w.word)!.has(c))
+        throw new Error(`level ${level} words: ${c}, offered first against ${w.word}, is not in its batch or is kept apart`);
+  const mates = (w: LevelOneWord, i: number): readonly LevelOneWord[] => {
+    const all = spread(batch, i).filter((v) => !near.get(w.word)!.has(v.word));
+    return [...all.filter((v) => confusable(w, v)), ...all.filter((v) => !confusable(w, v))];
+  };
+  const pinyin = (w: LevelOneWord): string => w.written;
   const byWord = new Map(batch.map((w) => [w.word, w]));
   const earlier = spec.earlier ?? [];
   const known = new Map([...earlier, ...batch].map((w) => [w.word, w]));
@@ -210,6 +307,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
       shown: w.meaning,
       right: same(w.word),
       wrong: three(wrong),
+      ...(wrong[0] !== undefined && byWord.has(wrong[0]) && confusable(w, byWord.get(wrong[0])!) && { first: true }),
       solution: t(
         `The meaning "${w.meaning.en}" is the word **${w.word}**, read ${pinyin(w)}.\n\n${inSentence(w).en}`,
         `${zhQuote(w.meaning["zh-CN"])}这个意思，是词语 **${w.word}**，读 ${pinyin(w)}。\n\n${inSentence(w)["zh-CN"]}`,
@@ -278,6 +376,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
       shown: same(w.sentence),
       right: same(w.word),
       wrong: three(wrong),
+      ...(wrong[0] !== undefined && byWord.has(wrong[0]) && confusable(w, byWord.get(wrong[0])!) && { first: true }),
       solution: t(
         clue
           ? `The sentence is ${whole(w)}\n\n${clue.why.en} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${whole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`
@@ -296,10 +395,25 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
   const first = batch[0]!;
   // The instances: a word and one of the set kept apart from it, a word of several syllables, a sentence and a word that does not fit it.
   const firstMate = mates(first, 0)[0]!;
+  const oneWord = batch.filter((w) => w.breaks.every((b) => b === ""));
   const joined =
-    batch.find((w) => w.syllables.some((s, i) => i > 0 && /^[aoe]/u.test(toneless(s)))) ??
-    batch.find((w) => w.syllables.length > 1) ??
+    oneWord.find((w) => w.syllables.some((s, i) => i > 0 && /^[aoe]/u.test(toneless(s)))) ??
+    oneWord.find((w) => w.syllables.length > 1) ??
+    oneWord[0] ??
     first;
+  // A set with phrases or idioms says how their pinyin is written in parts.
+  const phrase = batch.find((w) => w.breaks.includes(" "));
+  const idiom = batch.find((w) => w.breaks.includes("-"));
+  const phraseRule = t(
+    [
+      phrase ? ` A phrase is written word by word, a space between its words: **${phrase.word}** is ${pinyin(phrase)}.` : "",
+      idiom ? ` An idiom of two halves is written with a hyphen between them: **${idiom.word}** is ${pinyin(idiom)}.` : "",
+    ].join(""),
+    [
+      phrase ? `词组按词分写，词和词之间空格：“${phrase.word}”写作 ${pinyin(phrase)}。` : "",
+      idiom ? `能分成两半的成语，两半之间加连接号：“${idiom.word}”写作 ${pinyin(idiom)}。` : "",
+    ].join(""),
+  );
   const joinedWrong = wrongReadings(joined, spec.chars)[0];
   const readWatch = joinedWrong
     ? t(
@@ -330,8 +444,8 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
         `${id}-meaning`,
         t("Finding the Word", "按意思找词"),
         t(
-          `Each word is written with characters you know. Think of what each character means, then of the word they make together. Take "${first.meaning.en}": it is the word **${first.word}**, read ${pinyin(first)}.\n\n${list("en")}\n\n> **Watch out.** The words of one set share a theme, so they are easy to swap: ${first.word} means "${first.meaning.en}", but ${firstMate.word} means "${firstMate.meaning.en}". Match the whole meaning, not only the theme.`,
-          `这些词都是用学过的字写的。想一想每个字的意思，再想它们合起来是什么词。比如${zhQuote(first.meaning["zh-CN"])}，就是词语 **${first.word}**，读 ${pinyin(first)}。\n\n${list("zh-CN")}\n\n> **注意。** 同一组的词说的是同一类事，容易混：“${first.word}”的意思是${zhQuote(first.meaning["zh-CN"])}，“${firstMate.word}”的意思却是${zhQuote(firstMate.meaning["zh-CN"])}。要对上整个意思，不能只看是哪一类。`,
+          `Each word is written with characters you know. Think of what each character means, then of the word they make together. Take "${first.meaning.en}": it is the word **${first.word}**, read ${pinyin(first)}.\n\n> **Watch out.** The words of one set share a theme, so they are easy to swap: ${first.word} means "${first.meaning.en}", but ${firstMate.word} means "${firstMate.meaning.en}". Match the whole meaning, not only the theme.`,
+          `这些词都是用学过的字写的。想一想每个字的意思，再想它们合起来是什么词。比如${zhQuote(first.meaning["zh-CN"])}，就是词语 **${first.word}**，读 ${pinyin(first)}。\n\n> **注意。** 同一组的词说的是同一类事，容易混：“${first.word}”的意思是${zhQuote(first.meaning["zh-CN"])}，“${firstMate.word}”的意思却是${zhQuote(firstMate.meaning["zh-CN"])}。要对上整个意思，不能只看是哪一类。`,
         ),
         askedGenerator(t("Which word has this meaning?", "哪个词语是这个意思？"), form),
       ),
@@ -339,8 +453,8 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
         `${id}-reading`,
         t("Reading the Word", "读准词语"),
         t(
-          `A word of pinyin is written as one: its syllables are joined, and an apostrophe comes before a syllable that starts with a, o or e. A syllable with no tone mark is read in the neutral tone, light and short. 一 and 不 are marked in the tone they are said in: yí and bú before a fourth tone, yì before the other tones, and 一 keeps yī at the end of a word or as a number. Take **${joined.word}**: ${syllablesOf(joined, "en")}; joined, it is **${pinyin(joined)}**.\n\n${list("en")}\n\n${readWatch.en}`,
-          `一个词的拼音连在一起写；以 a、o、e 开头的音节前面加隔音符号“'”。没有调号的音节读轻声，又轻又短。“一”“不”按实际读的变调标写：在第四声前标 yí、bú，“一”在其他声调前标 yì，在词尾或表示数目、次序时标 yī。比如 **${joined.word}**：${syllablesOf(joined, "zh-CN")}，连起来写作 **${pinyin(joined)}**。\n\n${list("zh-CN")}\n\n${readWatch["zh-CN"]}`,
+          `A word of pinyin is written as one: its syllables are joined, and an apostrophe comes before a syllable that starts with a, o or e. A syllable with no tone mark is read in the neutral tone, light and short. 一 and 不 are marked in the tone they are said in: yí and bú before a fourth tone, yì before the other tones, and 一 keeps yī at the end of a word or as a number.${phraseRule.en} Take **${joined.word}**: ${syllablesOf(joined, "en")}; joined, it is **${pinyin(joined)}**.\n\n${readWatch.en}`,
+          `一个词的拼音连在一起写；以 a、o、e 开头的音节前面加隔音符号“'”。没有调号的音节读轻声，又轻又短。“一”“不”按实际读的变调标写：在第四声前标 yí、bú，“一”在其他声调前标 yì，在词尾或表示数目、次序时标 yī。${phraseRule["zh-CN"]}比如 **${joined.word}**：${syllablesOf(joined, "zh-CN")}，连起来写作 **${pinyin(joined)}**。\n\n${readWatch["zh-CN"]}`,
         ),
         askedGenerator(t("Which is the pinyin of this word?", "这个词语的拼音是什么？"), reading),
       ),
@@ -348,8 +462,8 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
         `${id}-use`,
         t("Using the Word", "选词填空"),
         t(
-          `Read the whole sentence first, then try each word in the gap: only one makes the sentence say something true and complete. Take ${first.sentence}${first.clue ? ` ${first.clue.why.en}` : ""} With **${first.word}** it reads ${whole(first)}\n\n${list("en")}\n\n> **Watch out.** A word of the same theme can look right at a glance: with ${firstMate.word} the sentence would read ${whole(first, firstMate.word)}${first.clue ? ` ${firstMate.word} means "${firstMate.meaning.en}", which is not what the sentence needs.` : ""} Read the words just before and after the gap with the word in place.`,
-          `先读完整个句子，再把每个词放进横线处试一试：只有一个词能让句子通顺、意思完整。比如${zhQuote(first.sentence)}，${first.clue ? `${first.clue.why["zh-CN"]}，` : ""}填 **${first.word}**，就是：${whole(first)}\n\n${list("zh-CN")}\n\n> **注意。** 同一类的词乍一看也像能填：填“${firstMate.word}”，句子成了${zhQuote(whole(first, firstMate.word))}，${first.clue ? `而“${firstMate.word}”的意思是${zhQuote(firstMate.meaning["zh-CN"])}，不是句子需要的。` : "意思不对或说不通。"}要把词放进去，连着横线前后的词一起读。`,
+          `Read the whole sentence first, then try each word in the gap: only one makes the sentence say something true and complete. Take ${first.sentence}${first.clue ? ` ${first.clue.why.en}` : ""} With **${first.word}** it reads ${whole(first)}\n\n> **Watch out.** A word of the same theme can look right at a glance: with ${firstMate.word} the sentence would read ${whole(first, firstMate.word)}${first.clue ? ` ${firstMate.word} means "${firstMate.meaning.en}", which is not what the sentence needs.` : ""} Read the words just before and after the gap with the word in place.`,
+          `先读完整个句子，再把每个词放进横线处试一试：只有一个词能让句子通顺、意思完整。比如${zhQuote(first.sentence)}，${first.clue ? `${first.clue.why["zh-CN"]}，` : ""}填 **${first.word}**，就是：${whole(first)}\n\n> **注意。** 同一类的词乍一看也像能填：填“${firstMate.word}”，句子成了${zhQuote(whole(first, firstMate.word))}，${first.clue ? `而“${firstMate.word}”的意思是${zhQuote(firstMate.meaning["zh-CN"])}，不是句子需要的。` : "意思不对或说不通。"}要把词放进去，连着横线前后的词一起读。`,
         ),
         askedGenerator(t("Which word fills the gap?", "横线处填哪个词语？"), use),
       ),

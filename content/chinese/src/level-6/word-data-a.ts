@@ -49,7 +49,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 无所谓 | wú suǒ wèi | not to care | 怎么样都可以 | 去哪儿吃饭我都＿＿，你决定吧。
 在乎 | zài hu | to care about | 放在心上 | 他很＿＿别人怎么看他。
 意味着 | yì wèi zhe | to mean, to signify | 表示某种意思或结果 | 红灯亮了，＿＿车必须停下来。
-言外之意 | yán wài zhī yì | implied meaning | 话里没有直接说出来的意思 | 他说“时间不早了”，＿＿是想回家了。 | 含义
+言外之意 | yán wài - zhī yì | implied meaning | 话里没有直接说出来的意思 | 他说“时间不早了”，＿＿是想回家了。 | 含义
 概括 | gài kuò | to summarize | 把主要的意思简单地说出来 | 请用一句话＿＿这篇文章的内容。
 `,
   },
@@ -283,8 +283,8 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Growing Up", "成长"],
     data: `
 成年 | chéng nián | to come of age | 长到法律规定的大人的年龄 | 在很多国家，十八岁就算＿＿了。 | 长大成人
-长大成人 | zhǎng dà chéng rén | to grow up | 发育完毕，能够自立 | 一转眼，当年的小女孩已经＿＿了。 | 成年
-未成年人 | wèi chéng nián rén | minor | 还没有成年的人 | 法律特别保护＿＿的权利。
+长大成人 | zhǎng dà / chéng rén | to grow up | 发育完毕，能够自立 | 一转眼，当年的小女孩已经＿＿了。 | 成年
+未成年人 | wèi chéng nián / rén | minor | 还没有成年的人 | 法律特别保护＿＿的权利。
 懂事 | dǒng shì | sensible | 明白道理，知道替别人着想 | 这个孩子很＿＿，常常帮妈妈做家务。 | 听话
 听话 | tīng huà | obedient | 照着长辈的话去做 | 小狗很＿＿，主人让它坐下它就坐下。 | 懂事
 调皮 | tiáo pí | naughty | 爱玩爱闹，不听话 | 弟弟很＿＿，总是爬到桌子上玩。
@@ -298,7 +298,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["A Family Through Time", "家庭的变化"],
     data: `
 曾祖父 | zēng zǔ fù | great-grandfather | 爷爷的父亲 | 我的＿＿出生在一百多年前。
-家庭成员 | jiā tíng chéng yuán | family member | 一个家里的人 | 他家一共有五个＿＿，还有一只狗。
+家庭成员 | jiā tíng / chéng yuán | family member | 一个家里的人 | 他家一共有五个＿＿，还有一只狗。
 亲子 | qīn zǐ | parent and child | 父母和孩子 | 幼儿园星期六有一个＿＿活动，爸爸妈妈和孩子一起做游戏。
 母女 | mǔ nǚ | mother and daughter | 妈妈和女儿 | 这对＿＿长得很像，走在一起像姐妹一样。
 当家 | dāng jiā | to run the household | 管理家里的事 | 在我们家，是妈妈＿＿，买什么都由她决定。
@@ -422,7 +422,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 通勤 | tōng qín | to commute | 每天在家和工作的地方之间来回 | 他每天＿＿要花两个小时。
 上班族 | shàng bān zú | office workers | 每天按时上班的人 | 早上八点，地铁里都是＿＿。
 早高峰 | zǎo gāo fēng | morning rush hour | 早上上班时车和人最多的时候 | ＿＿的时候，路上特别堵。
-十字路口 | shí zì lù kǒu | crossroads | 两条路交叉的地方 | 在下一个＿＿往左转就到了。
+十字路口 | shí zì / lù kǒu | crossroads | 两条路交叉的地方 | 在下一个＿＿往左转就到了。
 拖拉机 | tuō lā jī | tractor | 在农田里用的机器车 | 农民开着＿＿去地里干活。
 超车 | chāo chē | to overtake | 从别的车旁边开到它前面 | 这段路有很多弯，不能＿＿。 | 超过
 超过 | chāo guò | to exceed | 比……更多 | 这座城市的人口已经＿＿一千万了。
@@ -525,7 +525,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Daily Habits", "作息和习惯"],
     data: `
 作息 | zuò xī | work and rest | 工作、学习和休息 | 放假的时候也要保持有规律的＿＿。
-早睡早起 | zǎo shuì zǎo qǐ | early to bed, early to rise | 夜里不熬夜，天亮就下床 | 爷爷每天＿＿，身体很好。
+早睡早起 | zǎo shuì / zǎo qǐ | early to bed, early to rise | 夜里不熬夜，天亮就下床 | 爷爷每天＿＿，身体很好。
 生物钟 | shēng wù zhōng | body clock | 身体里控制睡觉和醒来时间的规律 | 坐飞机到了别的国家，＿＿一下子乱了。
 散步 | sàn bù | to take a walk | 随便走走 | 吃完晚饭，我们去河边＿＿。
 久坐 | jiǔ zuò | to sit for a long time | 坐很长时间不动 | ＿＿对身体不好，每过一个小时要站起来走走。
@@ -540,7 +540,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Food and Health", "饮食和健康"],
     data: `
 油炸 | yóu zhá | deep-fried | 在热油里做熟的 | ＿＿食品虽然好吃，但是不能多吃。
-碳酸饮料 | tàn suān yǐn liào | fizzy drink | 有气的甜饮料 | ＿＿里糖很多，最好少喝。
+碳酸饮料 | tàn suān / yǐn liào | fizzy drink | 有气的甜饮料 | ＿＿里糖很多，最好少喝。
 甜食 | tián shí | sweets | 甜的食物 | 她特别爱吃＿＿，比如蛋糕和巧克力。
 粗粮 | cū liáng | coarse grains | 小米、红豆等没有精细加工的粮食 | 多吃一些＿＿，比如小米和红豆，对身体有好处。
 主食 | zhǔ shí | staple food | 米饭、面条这样的主要食物 | 很多中国北方人喜欢把饺子和面条当＿＿。
@@ -797,7 +797,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
     theme: ["Silk and Folk Arts", "丝绸和民间艺术"],
     data: `
 丝绸 | sī chóu | silk | 用蚕吐出的细线织成的又软又亮的料子 | 中国是最早生产＿＿的国家。
-丝绸之路 | sī chóu zhī lù | the Silk Road | 古代连接中国和西方的贸易道路 | 两千多年前，商人们沿着＿＿把中国的东西运到西方。
+丝绸之路 | sī chóu / zhī / lù | the Silk Road | 古代连接中国和西方的贸易道路 | 两千多年前，商人们沿着＿＿把中国的东西运到西方。
 刺绣 | cì xiù | embroidery | 用针线在布上缝出图案 | 这件衣服上的＿＿非常漂亮，是手工做的。 | 绣花
 绣花 | xiù huā | to embroider flowers | 在布上绣出花 | 奶奶年轻的时候很会＿＿。 | 刺绣
 锦绣 | jǐn xiù | splendid | 华美，像彩色的织品一样 | 这里山清水秀，真是一片＿＿河山。
@@ -876,7 +876,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 宏伟 | hóng wěi | magnificent | 规模大，雄伟 | 长城是一个非常＿＿的建筑。 | 辉煌
 杰作 | jié zuò | masterpiece | 非常好的作品 | 大家都认为这张画是他的＿＿。
 杰出 | jié chū | outstanding | 能力和成就比一般人高很多 | 他是一位＿＿的科学家。
-四大发明 | sì dà fā míng | the Four Great Inventions | 造纸术、印刷术、火药和指南针 | 造纸术是中国古代的＿＿之一。
+四大发明 | sì dà / fā míng | the Four Great Inventions | 造纸术、印刷术、火药和指南针 | 造纸术是中国古代的＿＿之一。
 造纸术 | zào zhǐ shù | papermaking | 做纸的方法 | 在＿＿出现以前，人们把字写在竹简上。
 印刷术 | yìn shuā shù | printing | 印书的技术 | 有了＿＿，书就可以一次印很多本了。
 火药 | huǒ yào | gunpowder | 一种点了火就会突然烧起来的东西 | 古人用＿＿做成了烟花。
@@ -890,8 +890,8 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 寻根 | xún gēn | to seek one's roots | 去了解自己祖先的来历 | 很多海外华人回到中国＿＿。
 追寻 | zhuī xún | to pursue | 不停地找 | 他一生都在＿＿自己的梦想。 | 寻找
 悠久 | yōu jiǔ | long-standing | 时间很长 | 中国有＿＿的历史。
-世界遗产 | shì jiè yí chǎn | World Heritage Site | 联合国认定的有特别价值的地方 | 长城早在三十多年前就成为了＿＿。 | 文化遗产
-文化遗产 | wén huà yí chǎn | cultural heritage | 前人留下来的文化财富 | 保护＿＿是每个人的责任。 | 世界遗产
+世界遗产 | shì jiè / yí chǎn | World Heritage Site | 联合国认定的有特别价值的地方 | 长城早在三十多年前就成为了＿＿。 | 文化遗产
+文化遗产 | wén huà / yí chǎn | cultural heritage | 前人留下来的文化财富 | 保护＿＿是每个人的责任。 | 世界遗产
 遗址 | yí zhǐ | ruins | 古代建筑或城市留下的地方 | 这里是一座古城的＿＿，现在只有一些石头了。
 考古 | kǎo gǔ | archaeology | 研究古代留下来的东西 | 他是＿＿学家，经常去野外寻找古代的东西。
 古籍 | gǔ jí | ancient books | 古代的书 | 图书馆里收藏了很多珍贵的＿＿。

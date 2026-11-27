@@ -164,7 +164,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 筋骨 | jīn gǔ | sinews and bones | 筋和骨头，也指身体 | 爷爷每天早上打太极拳，活动＿＿。 | 四肢
 抽筋 | chōu jīn | to get a cramp | 肌肉突然变紧、很疼 | 他游泳时腿突然＿＿了，赶紧上了岸。
 假肢 | jiǎ zhī | artificial limb | 人工做的胳膊或腿 | 他失去了一条腿，装上＿＿以后又能走路了。
-伤筋动骨 | shāng jīn dòng gǔ | to injure bones and sinews | 身体硬架子和韧带受了损 | 俗话说“＿＿一百天”，骨头伤了要休息很久才能好。
+伤筋动骨 | shāng jīn - dòng gǔ | to injure bones and sinews | 身体硬架子和韧带受了损 | 俗话说“＿＿一百天”，骨头伤了要休息很久才能好。
 `,
   },
   {
@@ -208,15 +208,15 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 泻药 | xiè yào | laxative | 让人大便的药 | ＿＿不能随便吃，吃多了会拉肚子。
 便秘 | biàn mì | constipation | 大便很干，好几天解不出来 | 多吃蔬菜、多喝水可以预防＿＿。
 胀气 | zhàng qì | bloating | 肚子里气太多，觉得胀 | 他吃了太多豆子，肚子＿＿，很不舒服。 | 消化不良
-消化不良 | xiāo huà bù liáng | indigestion | 吃下去的东西难以吸收，肚子胀 | 晚饭吃得太多太晚，容易＿＿。 | 胀气
-食物中毒 | shí wù zhòng dú | food poisoning | 吃了坏的或有毒的东西而生病 | 夏天饭菜容易坏，要小心＿＿。
+消化不良 | xiāo huà / bù liáng | indigestion | 吃下去的东西难以吸收，肚子胀 | 晚饭吃得太多太晚，容易＿＿。 | 胀气
+食物中毒 | shí wù / zhòng dú | food poisoning | 吃了坏的或有毒的东西而生病 | 夏天饭菜容易坏，要小心＿＿。
 `,
   },
   {
     theme: ["Dizziness and Shaking", "头晕和发抖"],
     data: `
 眩晕 | xuàn yùn | vertigo | 觉得自己或周围的东西在转 | 他突然觉得一阵＿＿，赶紧扶住了墙。 | 头晕目眩
-头晕目眩 | tóu yūn mù xuàn | to feel faint and dizzy | 头发晕，眼发花 | 他饿了一整天，站起来时＿＿。 | 眩晕
+头晕目眩 | tóu yūn - mù xuàn | to feel faint and dizzy | 头发晕，眼发花 | 他饿了一整天，站起来时＿＿。 | 眩晕
 晕倒 | yūn dǎo | to faint | 失去知觉倒下 | 天太热了，有个老人在路上＿＿了。
 发抖 | fā dǒu | to shake with cold or fear | 因为冷或怕，身体不停地动 | 他穿得太少，冻得直＿＿。 | 颤抖 打颤
 颤抖 | chàn dǒu | to tremble | 身体轻轻地、不停地抖 | 她太紧张了，说话的声音都在＿＿。 | 发抖
@@ -282,9 +282,9 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 体脂 | tǐ zhī | body fat | 身体里脂肪的多少 | 这台机器不但能称体重，还能测＿＿。
 低脂 | dī zhī | low-fat | 脂肪含量很少的 | 她减肥的时候只喝＿＿牛奶。
 脂肪肝 | zhī fáng gān | fatty liver | 肝里脂肪太多的病 | 经常吃得太油又不运动，容易得＿＿。 | 高血脂
-暴饮暴食 | bào yǐn bào shí | to overeat | 一下子吃得、喝得太多 | 过节的时候要注意，不要＿＿。
+暴饮暴食 | bào yǐn - bào shí | to overeat | 一下子吃得、喝得太多 | 过节的时候要注意，不要＿＿。
 皮下 | pí xià | under the skin | 皮肤下面 | 打针有好几种，有的打在肌肉里，有的打在＿＿。
-营养不良 | yíng yǎng bù liáng | malnutrition | 吃得太少或太单一，身体缺所需的成分 | 这个孩子太挑食，有点儿＿＿。
+营养不良 | yíng yǎng / bù liáng | malnutrition | 吃得太少或太单一，身体缺所需的成分 | 这个孩子太挑食，有点儿＿＿。
 `,
   },
   {
@@ -310,11 +310,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 忧郁 | yōu yù | melancholy | 发愁，不开心 | 她的眼睛里总带着一点儿＿＿。 | 抑郁
 压抑 | yā yì | to hold back; stifling | 把感情压在心里不表现出来 | 他总是把不满＿＿在心里，从来不说出来。
 抑制 | yì zhì | to inhibit | 压下去，不让发展 | 这种药可以＿＿细菌生长。
-心理咨询 | xīn lǐ zī xún | counselling | 专业的人帮人解决心里的问题 | 学校有＿＿室，学生有烦恼可以去聊聊。
-情绪低落 | qíng xù dī luò | in low spirits | 心情不好，没精神 | 考试没考好，他这几天＿＿，话也不多。 | 抑郁
+心理咨询 | xīn lǐ / zī xún | counselling | 专业的人帮人解决心里的问题 | 学校有＿＿室，学生有烦恼可以去聊聊。
+情绪低落 | qíng xù / dī luò | in low spirits | 心情不好，没精神 | 考试没考好，他这几天＿＿，话也不多。 | 抑郁
 心结 | xīn jié | knot in one's heart | 心里解不开的问题 | 两个人好好谈了一次，终于解开了＿＿。
 疏导 | shū dǎo | to guide (feelings) | 帮人把不好的情绪排解出去 | 老师耐心地＿＿他的情绪，他慢慢地平静了下来。
-心理问题 | xīn lǐ wèn tí | psychological problem | 心里不健康的状态 | 长期压力太大，可能会产生＿＿。
+心理问题 | xīn lǐ / wèn tí | psychological problem | 心里不健康的状态 | 长期压力太大，可能会产生＿＿。
 `,
   },
   {
@@ -340,7 +340,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 耳背 | ěr bèi | hard of hearing | 耳朵不太灵，听不清 | 外公有点儿＿＿，常常听不清电视里在说什么。
 老花眼 | lǎo huā yǎn | presbyopia | 年纪大了，看近处的东西看不清 | 奶奶有＿＿，看报纸时要戴眼镜。
 白内障 | bái nèi zhàng | cataract | 眼睛里变白、看不清东西的病 | 老人得了＿＿，可以做手术治疗。
-骨质疏松 | gǔ zhì shū sōng | osteoporosis | 骨头变得不结实，容易骨折 | 老人容易＿＿，摔一下就可能骨折。
+骨质疏松 | gǔ zhì / shū sōng | osteoporosis | 骨头变得不结实，容易骨折 | 老人容易＿＿，摔一下就可能骨折。
 抗衰老 | kàng shuāi lǎo | anti-ageing | 让人老得慢一点 | 这种护肤品说能＿＿，其实效果并不明显。
 老年病 | lǎo nián bìng | diseases of old age | 老人常得的病 | 高血压、糖尿病都是常见的＿＿。
 早衰 | zǎo shuāi | premature ageing | 不到年纪就衰老 | 长期熬夜、压力太大，可能导致＿＿。 | 老化
@@ -356,7 +356,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 产科 | chǎn kē | obstetrics | 照顾快生孩子的妇女的科室 | 她快生孩子了，住进了医院的＿＿。
 住院部 | zhù yuàn bù | inpatient department | 医院里病人住院的地方 | 门诊在前面的楼里，＿＿在后面的大楼里。
 化验 | huà yàn | to test in a lab | 用化学或物理方法检查 | 医生让他先去＿＿一下血。
-主治医生 | zhǔ zhì yī shēng | attending doctor | 负责治疗某个病人的医生 | 你的＿＿是李医生，有问题可以找他。
+主治医生 | zhǔ zhì / yī shēng | attending doctor | 负责治疗某个病人的医生 | 你的＿＿是李医生，有问题可以找他。
 副院长 | fù yuàn zhǎng | deputy hospital director | 医院里职位第二的领导 | 他是这家医院的＿＿，协助院长管理医院。
 医嘱 | yī zhǔ | doctor's orders | 医生对病人的嘱咐 | 出院以后，请按照＿＿按时吃药。
 挂号 | guà hào | to register (at a hospital) | 看病前在医院登记 | 看病要先＿＿，再去诊室排队。
@@ -387,7 +387,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 巢穴 | cháo xué | den, lair | 鸟兽住的地方 | 天黑了，狼带着食物回到了＿＿。 | 洞穴
 鸟巢 | niǎo cháo | bird's nest | 鸟用草和树枝做的窝 | 树上有一个＿＿，里面有三个鸟蛋。
 筑巢 | zhù cháo | to build a nest | 鸟做窝 | 春天到了，小鸟们忙着衔来小树枝＿＿。
-生态系统 | shēng tài xì tǒng | ecosystem | 一个地方的生物和环境组成的整体 | 一片森林就是一个＿＿，里面的生物互相依存。
+生态系统 | shēng tài / xì tǒng | ecosystem | 一个地方的生物和环境组成的整体 | 一片森林就是一个＿＿，里面的生物互相依存。
 食物链 | shí wù liàn | food chain | 生物之间吃和被吃的关系 | 草被羊吃，羊被狼吃，这就是一条＿＿。
 候鸟 | hòu niǎo | migratory bird | 随着季节变化飞到别处去的鸟 | 每年秋天，这些＿＿都要飞到南方过冬。
 冬眠 | dōng mián | to hibernate | 动物冬天长时间睡觉、不吃东西 | 冬天，熊在洞里＿＿，到春天才出来。
@@ -401,10 +401,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 偷猎 | tōu liè | to poach | 违法地偷偷打猎 | 为了保护野生动物，法律严禁＿＿。
 大熊猫 | dà xióng māo | giant panda | 中国特有的黑白色的熊，爱吃竹子 | ＿＿是中国特有的动物，主要吃竹子。
 种群 | zhǒng qún | population (of a species) | 一个地方同一种生物的全体 | 经过多年保护，这里的鹿＿＿越来越大了。
-自然保护区 | zì rán bǎo hù qū | nature reserve | 国家划出来保护自然环境和野生生物的地区 | 这片森林被划为＿＿，不许随便砍树。
+自然保护区 | zì rán / bǎo hù qū | nature reserve | 国家划出来保护自然环境和野生生物的地区 | 这片森林被划为＿＿，不许随便砍树。
 救助 | jiù zhù | to rescue and help | 帮助有困难的人或动物 | 他们＿＿了一只受伤的小鹿，等它好了再放回山里。
-人工繁殖 | rén gōng fán zhí | captive breeding | 用人的帮助让动物生出后代 | 通过＿＿，这种动物的数量慢慢增加了。
-外来物种 | wài lái wù zhǒng | alien species | 从别的地方带进来的生物 | 有些＿＿到了新的地方，没有别的动物吃它们，会大量繁殖。
+人工繁殖 | rén gōng / fán zhí | captive breeding | 用人的帮助让动物生出后代 | 通过＿＿，这种动物的数量慢慢增加了。
+外来物种 | wài lái / wù zhǒng | alien species | 从别的地方带进来的生物 | 有些＿＿到了新的地方，没有别的动物吃它们，会大量繁殖。
 入侵 | rù qīn | to invade | 从外面进来侵害 | 这种草被带到别的国家以后，＿＿了当地的河流。
 `,
   },
@@ -416,8 +416,8 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 养殖 | yǎng zhí | to farm (fish, animals) | 人工养鱼、养鸡等 | 他在海边办了一个＿＿场，养了很多鱼。
 捕食 | bǔ shí | to prey on | 动物捉别的动物来吃 | 猫头鹰在夜里出来＿＿老鼠。
 猎物 | liè wù | prey | 被捉来吃的动物 | 狮子慢慢地靠近它的＿＿。
-食草动物 | shí cǎo dòng wù | herbivore | 只吃植物的动物 | 牛、羊和鹿都是＿＿。
-食肉动物 | shí ròu dòng wù | carnivore | 吃别的动物的动物 | 狮子和狼都是＿＿。
+食草动物 | shí cǎo / dòng wù | herbivore | 只吃植物的动物 | 牛、羊和鹿都是＿＿。
+食肉动物 | shí ròu / dòng wù | carnivore | 吃别的动物的动物 | 狮子和狼都是＿＿。
 群居 | qún jū | to live in groups | 很多同类在一起生活 | 狼是＿＿的动物，常常一起打猎。
 夜行 | yè xíng | nocturnal | 夜里出来活动 | 猫头鹰是＿＿动物，白天睡觉，晚上出来活动。
 栖身 | qī shēn | to stay (for a time) | 暂时住 | 他刚到城市的时候，只能在朋友家＿＿。
@@ -435,7 +435,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 松鼠 | sōng shǔ | squirrel | 尾巴大、在树上生活、爱吃果子的小动物 | 公园的树上有一只＿＿，正抱着果子吃。 | 老鼠
 袋鼠 | dài shǔ | kangaroo | 腿很有力、肚子上有口袋的动物 | ＿＿主要生活在澳大利亚，用后腿跳着走。
 鼠疫 | shǔ yì | plague | 由老鼠等传播的一种严重的传染病 | 历史上，＿＿曾经让欧洲很多人死去。
-胆小如鼠 | dǎn xiǎo rú shǔ | timid as a mouse | 非常害怕，一点也不勇敢 | 他＿＿，晚上一个人不敢出门。
+胆小如鼠 | dǎn xiǎo - rú shǔ | timid as a mouse | 非常害怕，一点也不勇敢 | 他＿＿，晚上一个人不敢出门。
 `,
   },
   {
@@ -443,14 +443,14 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 蛇 | shé | snake | 身体长而圆、没有脚的动物 | 草里有一条＿＿，大家小心点儿。 | 毒蛇
 毒蛇 | dú shé | venomous snake | 有毒的蛇 | 这种＿＿很危险，人被它伤了要马上去医院。 | 蛇
-爬行动物 | pá xíng dòng wù | reptile | 用身体或短腿在地上爬的动物 | 蛇是一种＿＿，没有脚，靠身体在地上爬。
-两栖动物 | liǎng qī dòng wù | amphibian | 小时候在水里、长大后能到陆地上生活的动物 | ＿＿小时候在水里生活，长大以后也能上岸生活。
+爬行动物 | pá xíng / dòng wù | reptile | 用身体或短腿在地上爬的动物 | 蛇是一种＿＿，没有脚，靠身体在地上爬。
+两栖动物 | liǎng qī / dòng wù | amphibian | 小时候在水里、长大后能到陆地上生活的动物 | ＿＿小时候在水里生活，长大以后也能上岸生活。
 鳞片 | lín piàn | scale | 鱼、蛇等身上一片一片的硬皮 | 这条鱼身上的＿＿在阳光下闪着光。 | 鱼鳞
 鱼鳞 | yú lín | fish scales | 鱼身上的鳞 | 做鱼以前，要先把＿＿刮干净。 | 鳞片
 羽翼 | yǔ yì | wings; feathers | 鸟的翅膀，也比喻帮助和保护 | 小鸟的＿＿还没有长好，还不能飞。
 机翼 | jī yì | wing of a plane | 飞机两边像鸟翅膀的部分 | 从飞机窗口往外看，能看到长长的＿＿。
-遍体鳞伤 | biàn tǐ lín shāng | covered with wounds | 全身都是伤 | 这只小狗被救回来的时候，已经＿＿了。
-打草惊蛇 | dǎ cǎo jīng shé | to alert the enemy | 做事不小心，让对方有了准备 | 我们先别说出去，免得＿＿。
+遍体鳞伤 | biàn tǐ - lín shāng | covered with wounds | 全身都是伤 | 这只小狗被救回来的时候，已经＿＿了。
+打草惊蛇 | dǎ cǎo - jīng shé | to alert the enemy | 做事不小心，让对方有了准备 | 我们先别说出去，免得＿＿。
 `,
   },
   {
@@ -493,7 +493,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 礁岛 | jiāo dǎo | reef island | 由礁石形成的小岛 | 这个＿＿很小，上面只长着几种小树。
 海底 | hǎi dǐ | sea floor | 海的最下面 | 这条船沉到了＿＿。
 潜水 | qián shuǐ | to dive | 在水面下活动 | 他们戴上工具去＿＿，看海底的鱼。
-海洋生物 | hǎi yáng shēng wù | marine life | 生活在海里的生物 | 珊瑚礁里生活着很多种＿＿。
+海洋生物 | hǎi yáng / shēng wù | marine life | 生活在海里的生物 | 珊瑚礁里生活着很多种＿＿。
 白化 | bái huà | bleaching | 变成白色 | 海水温度太高，会让珊瑚＿＿死亡。
 礁盘 | jiāo pán | reef flat | 礁石形成的平的大片地方 | 退潮的时候，＿＿露出了水面。 | 礁石
 `,
@@ -523,7 +523,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 寒潮 | hán cháo | cold wave | 从北方来的强冷空气 | ＿＿来了，气温一天就下降了十几度。
 冰霜 | bīng shuāng | ice and frost | 冻结的水和地面的白色结晶；比喻态度冷 | 她脸上冷若＿＿，一句话也不说。 | 霜
 风霜 | fēng shuāng | hardships | 比喻经历的艰难困苦 | 老人的脸上写满了＿＿。
-雪上加霜 | xuě shàng jiā shuāng | one disaster on top of another | 比喻接连遭受灾难 | 他刚丢了工作，又生了病，真是＿＿。
+雪上加霜 | xuě shàng - jiā shuāng | one disaster on top of another | 比喻接连遭受灾难 | 他刚丢了工作，又生了病，真是＿＿。
 霜叶 | shuāng yè | autumn leaves | 深秋经寒冷变红的枫树片片 | 秋天，满山的＿＿红得像火一样。
 无霜期 | wú shuāng qī | frost-free period | 一年里没有霜的日子 | 这里的＿＿很长，一年可以种两次庄稼。
 `,
@@ -553,7 +553,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 腐殖质 | fǔ zhí zhì | humus | 动植物烂掉以后在土里形成的黑色养料 | 森林的土里有很多＿＿，所以很肥。 | 腐叶
 腐叶 | fǔ yè | rotting leaves | 落地后烂掉的枯黄片片 | 用＿＿做的土特别适合养花。
 侵蚀 | qīn shí | to erode | 慢慢地损坏 | 风和水长年＿＿着山上的石头。
-水土流失 | shuǐ tǔ liú shī | soil erosion | 土被水冲走，土地变坏 | 山上的树被砍光了，造成了严重的＿＿。
+水土流失 | shuǐ tǔ / liú shī | soil erosion | 土被水冲走，土地变坏 | 山上的树被砍光了，造成了严重的＿＿。
 风化 | fēng huà | to weather | 石头长时间受风吹日晒而变得松散 | 这块石头＿＿得很厉害，用手一摸就掉下来很多沙子。
 堆肥 | duī féi | compost | 把落叶等积起来沤成的养料 | 她用厨房里的菜叶做＿＿。
 `,
@@ -565,11 +565,11 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 耕种 | gēng zhòng | to cultivate | 翻土、种庄稼 | 他们一家人世世代代在这里＿＿。
 开垦 | kāi kěn | to reclaim (land) | 把荒地变成可以种庄稼的地 | 农民在山下＿＿了一大片荒地。 | 垦荒
 垦荒 | kěn huāng | to open up wasteland | 开发荒地 | 几十年前，很多年轻人来到北方＿＿。 | 开垦
-退耕还林 | tuì gēng huán lín | to return farmland to forest | 不在山坡上种庄稼，改种树 | 为了保护环境，这里实行＿＿。
+退耕还林 | tuì gēng / huán lín | to return farmland to forest | 不在山坡上种庄稼，改种树 | 为了保护环境，这里实行＿＿。
 农耕 | nóng gēng | farming | 种地 | 中国有几千年的＿＿历史。
 春耕 | chūn gēng | spring ploughing | 春天的耕地播种 | 天气暖和了，农民开始忙着＿＿。 | 深耕
 深耕 | shēn gēng | to plough deep | 犁地时翻到地下很远的地方 | ＿＿能让土变松，庄稼长得更好。
-精耕细作 | jīng gēng xì zuò | intensive farming | 认真细心地种地 | 他们靠＿＿，在这块小地上收了很多粮食。
+精耕细作 | jīng gēng - xì zuò | intensive farming | 认真细心地种地 | 他们靠＿＿，在这块小地上收了很多粮食。
 耕牛 | gēng niú | plough ox | 用来耕地的牛 | 以前农民家里都有＿＿，现在大多用机器了。
 `,
   },
@@ -585,7 +585,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 滴灌 | dī guàn | drip irrigation | 让水一点点地流到植物根部 | 在缺水的地方，用＿＿可以省很多水。
 灌水 | guàn shuǐ | to pour in water | 往里面放水 | 他往瓶子里＿＿，再把花插进去。
 灌输 | guàn shū | to instil | 把思想、知识传给人 | 好的教育不只是＿＿知识，还要教学生自己思考。
-水到渠成 | shuǐ dào qú chéng | to come naturally | 条件成熟了，事情自然成功 | 只要你努力学习，考上大学是＿＿的事。
+水到渠成 | shuǐ dào - qú chéng | to come naturally | 条件成熟了，事情自然成功 | 只要你努力学习，考上大学是＿＿的事。
 `,
   },
   {
@@ -606,16 +606,16 @@ export const wordBatches2: readonly LevelWordBatch[] = [
   {
     theme: ["Ecological Balance", "生态平衡"],
     data: `
-生态平衡 | shēng tài píng héng | ecological balance | 生物和环境之间保持稳定 | 乱捕野生动物会破坏＿＿。
-植树造林 | zhí shù zào lín | to plant trees and make forests | 种树，让荒地变成森林 | 他们＿＿几十年，把沙地变成了森林。 | 治沙
+生态平衡 | shēng tài / píng héng | ecological balance | 生物和环境之间保持稳定 | 乱捕野生动物会破坏＿＿。
+植树造林 | zhí shù / zào lín | to plant trees and make forests | 种树，让荒地变成森林 | 他们＿＿几十年，把沙地变成了森林。 | 治沙
 可持续 | kě chí xù | sustainable | 能长期保持下去的 | 发展经济要走＿＿发展的道路。
 荒漠化 | huāng mò huà | desertification | 土地变成荒漠 | 植被被破坏以后，土地会慢慢＿＿。 | 沙漠化
 沙漠化 | shā mò huà | turning into desert | 土地变成沙漠 | 风沙越来越大，这里的草原正在＿＿。 | 荒漠化
 治沙 | zhì shā | to control desertification | 防止和治理风沙 | 经过多年＿＿，这片沙地长出了草和树。
 防风林 | fáng fēng lín | windbreak | 用来挡风的树林 | 村子北边种了一排＿＿，挡住了风沙。
 碳排放 | tàn pái fàng | carbon emissions | 排到空气里的二氧化碳 | 少开车、多坐公交车可以减少＿＿。
-垃圾分类 | lā jī fēn lèi | waste sorting | 把垃圾按种类分开放 | 现在很多城市都实行＿＿，纸、塑料要分开放。
-节能减排 | jié néng jiǎn pái | to save energy and cut emissions | 少用燃料电力，少放废气废水 | 为了＿＿，工厂换了新的机器。
+垃圾分类 | lā jī / fēn lèi | waste sorting | 把垃圾按种类分开放 | 现在很多城市都实行＿＿，纸、塑料要分开放。
+节能减排 | jié néng / jiǎn pái | to save energy and cut emissions | 少用燃料电力，少放废气废水 | 为了＿＿，工厂换了新的机器。
 `,
   },
   // Unit 6: Science and Technology.
@@ -659,7 +659,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 破裂 | pò liè | to rupture | 完整的东西破开 | 气球充气太多，一下子＿＿了。 | 断裂
 断裂 | duàn liè | to fracture | 断开 | 这根钢管受力太大，已经＿＿了。
 裂痕 | liè hén | crack; rift | 东西破开的纹路；比喻感情上的分歧 | 那次吵架以后，两个人的友谊有了＿＿。 | 裂缝
-四分五裂 | sì fēn wǔ liè | to fall apart | 分成很多部分，不完整、不团结 | 杯子掉在地上，摔得＿＿。
+四分五裂 | sì fēn - wǔ liè | to fall apart | 分成很多部分，不完整、不团结 | 杯子掉在地上，摔得＿＿。
 核裂变 | hé liè biàn | nuclear fission | 原子中心分开、放出巨大能量的过程 | 原子弹的能量来自＿＿。 | 裂变
 裂口 | liè kǒu | split, gash | 破开的缺处 | 他的嘴唇干得起了＿＿。 | 裂缝
 `,
@@ -676,7 +676,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 锂 | lǐ | lithium | 一种很轻的金属，常用来做电池 | 手机电池里一般含有＿＿。
 碱 | jiǎn | alkali | 和酸相对的一类物质 | 做面食时，在面里放一点＿＿，可以去掉酸味。
 周期表 | zhōu qī biǎo | periodic table | 把化学元素按规律排成的表 | 化学课上，我们学习了元素＿＿。
-化学反应 | huà xué fǎn yìng | chemical reaction | 物质变成新物质的变化 | 铁生锈是一种＿＿。
+化学反应 | huà xué / fǎn yìng | chemical reaction | 物质变成新物质的变化 | 铁生锈是一种＿＿。
 `,
   },
   {
@@ -688,7 +688,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 酸碱度 | suān jiǎn dù | pH | 表示溶液 pH 高低的数值 | 种花之前，最好先测一下土的＿＿。
 烧杯 | shāo bēi | beaker | 实验室里用来装液体、可以加热的杯子 | 他把溶液倒进＿＿里，放在火上加热。 | 试管
 试管 | shì guǎn | test tube | 实验室里用的细长的玻璃管 | 他往＿＿里滴了几滴药水，液体马上变红了。 | 烧杯
-实验报告 | shí yàn bào gào | lab report | 记录实验过程和结果的文字 | 做完实验以后，每个学生都要写一份＿＿。
+实验报告 | shí yàn / bào gào | lab report | 记录实验过程和结果的文字 | 做完实验以后，每个学生都要写一份＿＿。
 对照组 | duì zhào zǔ | control group | 实验中不做处理、专门拿来比较的那部分样本 | 实验分两组，一组吃新药，另一组是＿＿，不吃药。
 样品 | yàng pǐn | sample | 用来检验或展示的一部分东西 | 工人把一小块＿＿送到实验室检查。
 精度 | jīng dù | precision | 准确的程度 | 这台仪器的＿＿很高，误差不到千分之一。
@@ -763,7 +763,7 @@ export const wordBatches2: readonly LevelWordBatch[] = [
 圆锥 | yuán zhuī | cone | 底面是圆、上面尖的形状 | 这种帽子是＿＿形的，上面尖尖的。
 凹 | āo | concave, sunken | 中间低下去 | 他的车门被打了一下，＿＿进去一块。 | 凹凸不平
 凸 | tū | convex, bulging | 中间高起来 | 他吃得太多，肚子都＿＿出来了。 | 凹凸不平
-凹凸不平 | āo tū bù píng | bumpy | 表面高高低低，不平 | 这条山路＿＿，骑车很危险。 | 凹 凸
+凹凸不平 | āo tū - bù píng | bumpy | 表面高高低低，不平 | 这条山路＿＿，骑车很危险。 | 凹 凸
 柱子 | zhù zi | pillar, post | 立着支撑房子的东西 | 这座古老的大殿里有几十根红色的＿＿。 | 圆柱
 凸透镜 | tū tòu jìng | convex lens | 中间厚、边上薄的镜片 | 用＿＿可以把太阳光集中到一个点上。 | 凹透镜
 凹透镜 | āo tòu jìng | concave lens | 中间薄、边上厚的镜片 | 近视眼镜用的是＿＿。 | 凸透镜
@@ -819,20 +819,20 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 云计算 | yún jì suàn | cloud computing | 通过网络使用远方电脑的计算能力 | 有了＿＿，小公司不用买很多服务器也能处理大量数据。
 服务器 | fú wù qì | server | 网络上提供服务的电脑 | 网站访问的人太多，＿＿出了问题。
-操作系统 | cāo zuò xì tǒng | operating system | 管理电脑的基础软件 | 手机的＿＿需要定期更新。
+操作系统 | cāo zuò / xì tǒng | operating system | 管理电脑的基础软件 | 手机的＿＿需要定期更新。
 宽带 | kuān dài | broadband | 速度快的上网方式 | 我们家装了＿＿，上网很快。
 触屏 | chù píng | touch screen | 用手指点就能操作的屏幕 | 现在的手机大多是＿＿的，没有键盘了。
 鼠标 | shǔ biāo | mouse (of a computer) | 控制电脑屏幕上光标的工具 | 用＿＿点一下这个图标，就能打开文件。
 摄像头 | shè xiàng tóu | camera (lens) | 拍摄视频的装置 | 开视频会议之前，先检查一下电脑的＿＿。
 输入法 | shū rù fǎ | input method | 往电脑里打字的方法 | 我用拼音＿＿打汉字。
 基站 | jī zhàn | base station | 收发手机信号的设备 | 山区新建了很多＿＿，手机信号好多了。
-自动驾驶 | zì dòng jià shǐ | self-driving | 车不用人开，自己行驶 | ＿＿汽车靠传感器和电脑来判断路况。
+自动驾驶 | zì dòng / jià shǐ | self-driving | 车不用人开，自己行驶 | ＿＿汽车靠传感器和电脑来判断路况。
 `,
   },
   {
     theme: ["Exploring Space", "太空探索"],
     data: `
-运载火箭 | yùn zài huǒ jiàn | carrier rocket | 把卫星等送上太空的大型飞行器 | ＿＿把卫星送上了轨道。
+运载火箭 | yùn zài / huǒ jiàn | carrier rocket | 把卫星等送上太空的大型飞行器 | ＿＿把卫星送上了轨道。
 月球车 | yuè qiú chē | lunar rover | 在月亮上行驶的车 | ＿＿在月亮上行驶，拍下了很多照片。
 新材料 | xīn cái liào | new materials | 新发明的、性能更好的材料 | 航天器上用了很多又轻又结实的＿＿。
 气凝胶 | qì níng jiāo | aerogel | 一种很轻的固体材料 | ＿＿是世界上最轻的固体材料之一。
@@ -849,10 +849,10 @@ export const wordBatches2: readonly LevelWordBatch[] = [
     data: `
 科研 | kē yán | scientific research | 科学研究 | 这所大学的＿＿水平很高，发表了很多论文。
 攻关 | gōng guān | to tackle a key problem | 集中力量解决难题 | 研究小组正在＿＿，想尽快解决这个技术难题。
-科技成果 | kē jì chéng guǒ | scientific achievements | 研究发明带来的新收获 | 这项＿＿已经用到了农业生产中。
+科技成果 | kē jì / chéng guǒ | scientific achievements | 研究发明带来的新收获 | 这项＿＿已经用到了农业生产中。
 试验 | shì yàn | trial, test | 为了看效果先试着做 | 这种新药正在做临床＿＿。
-知识产权 | zhī shi chǎn quán | intellectual property | 人对自己的发明、作品等享有的权利 | 随便复制别人的软件，侵犯了＿＿。
-技术革新 | jì shù gé xīn | technical innovation | 对技术进行改进 | 经过＿＿，工厂的生产效率提高了很多。
+知识产权 | zhī shi / chǎn quán | intellectual property | 人对自己的发明、作品等享有的权利 | 随便复制别人的软件，侵犯了＿＿。
+技术革新 | jì shù / gé xīn | technical innovation | 对技术进行改进 | 经过＿＿，工厂的生产效率提高了很多。
 高科技 | gāo kē jì | high technology | 最新、最先进的科学技术 | 这家公司生产＿＿产品，比如机器人和无人机。
 前沿 | qián yán | frontier | 最前面的部分；最新的领域 | 量子计算是现在科学研究的＿＿。
 仿生 | fǎng shēng | bionic | 学习生物的结构和功能来设计东西 | 人们模仿鱼的身体设计船，这就是＿＿学的一个例子。

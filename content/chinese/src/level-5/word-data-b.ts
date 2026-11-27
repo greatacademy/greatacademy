@@ -47,7 +47,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 意大利语 | yì dà lì yǔ | Italian | 意大利人说的语言 | 在罗马，人们说＿＿。
 方言 | fāng yán | dialect | 某个地方的人说的跟普通话不同的话 | 上海人在家常常说上海话，这是一种＿＿。
 双语 | shuāng yǔ | bilingual | 用两种语言的 | 这所学校用中文和英文上课，是一所＿＿学校。
-官方语言 | guān fāng yǔ yán | official language | 一个国家或组织正式使用的话 | 联合国有六种＿＿，中文是其中之一。
+官方语言 | guān fāng / yǔ yán | official language | 一个国家或组织正式使用的话 | 联合国有六种＿＿，中文是其中之一。
 `,
   },
   {
@@ -69,11 +69,11 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     theme: ["Meeting Other Cultures", "文化交流"],
     data: `
 差异 | chā yì | difference | 不同的地方 | 两个国家的饮食习惯有很大的＿＿。
-刻板印象 | kè bǎn yìn xiàng | stereotype | 对某一种人固定、简单的看法 | 认为某个国家的人都一样，这是一种＿＿。
+刻板印象 | kè bǎn / yìn xiàng | stereotype | 对某一种人固定、简单的看法 | 认为某个国家的人都一样，这是一种＿＿。
 好奇心 | hào qí xīn | curiosity | 想知道新东西的心情 | 孩子的＿＿很强，什么都想问一问。
 包容 | bāo róng | tolerant | 心胸宽大，能接受不同的人和事 | 一个＿＿的社会，能接受不同的文化。 | 多元
 多元 | duō yuán | diverse | 有很多不同的成分 | 这个城市的文化很＿＿，有来自世界各地的人。 | 包容
-入乡随俗 | rù xiāng suí sú | when in Rome, do as the Romans do | 到一个地方就按那里的习惯做 | 到了别的国家，要＿＿，尊重当地的习惯。
+入乡随俗 | rù xiāng - suí sú | when in Rome, do as the Romans do | 到一个地方就按那里的习惯做 | 到了别的国家，要＿＿，尊重当地的习惯。
 冲突 | chōng tū | conflict | 互相对立，合不来 | 两种文化之间有时会发生＿＿。
 融入 | róng rù | to blend into | 进入并成为其中的一部分 | 他来中国两年了，已经＿＿了这里的生活。
 见识 | jiàn shi | knowledge from experience | 见过和知道的东西 | 出国旅行可以增长＿＿。
@@ -122,7 +122,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 互利 | hù lì | mutually beneficial | 互相都有好处 | 两国的贸易是＿＿的。 | 共赢
 联手 | lián shǒu | to join forces | 一起做一件事 | 几个国家的科学家＿＿研究这种病。
 互访 | hù fǎng | to exchange visits | 互相访问 | 两所学校的学生每年都会＿＿，到对方的学校学习。
-伙伴关系 | huǒ bàn guān xì | partnership | 合作的关系 | 两国建立了友好的＿＿，一起发展经济。
+伙伴关系 | huǒ bàn / guān xì | partnership | 合作的关系 | 两国建立了友好的＿＿，一起发展经济。
 `,
   },
   {
@@ -137,7 +137,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 本土 | běn tǔ | local; homegrown | 本国的，本地的 | 这家咖啡店是中国＿＿的品牌。
 多样化 | duō yàng huà | diversification | 变得有很多不同的样子 | 现在人们的生活方式越来越＿＿了。 | 国际化
 影响力 | yǐng xiǎng lì | influence | 能改变别人想法和做法的本事 | 这位歌手在年轻人中很有＿＿。
-世界各地 | shì jiè gè dì | all over the world | 世界上的每个地方 | 来自＿＿的学生在这里学习中文。
+世界各地 | shì jiè / gè dì | all over the world | 世界上的每个地方 | 来自＿＿的学生在这里学习中文。
 `,
   },
   // Business and Management
@@ -150,7 +150,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 国有 | guó yǒu | state-owned | 属于国家的 | 这家公司属于国家，是一家＿＿企业。
 民营 | mín yíng | non-state-run | 不是国家开办的 | ＿＿企业不是国家办的，是一些人自己出钱办的。 | 私营
 创办 | chuàng bàn | to found | 开始办（学校、公司等） | 这所大学是一百年前＿＿的。
-中小企业 | zhōng xiǎo qǐ yè | small and medium-sized enterprises | 规模不大的企业 | 很多＿＿只有几十个员工。
+中小企业 | zhōng xiǎo / qǐ yè | small and medium-sized enterprises | 规模不大的企业 | 很多＿＿只有几十个员工。
 分公司 | fēn gōng sī | branch company | 总公司在别的地方开的公司 | 这家公司在上海和广州都有＿＿。
 上市 | shàng shì | to go public; to come on the market | 股票开始在股市上买卖；新产品开始卖 | 这家公司的股票去年在股市＿＿了。
 外企 | wài qǐ | foreign company | 外国人开办的企业 | 他在一家＿＿工作，常常要说英语。
@@ -189,7 +189,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
   {
     theme: ["Careers in a Company", "在公司工作"],
     data: `
-人力资源 | rén lì zī yuán | human resources | 公司里管招人和员工事务的部门 | 他在＿＿部工作，负责招聘新员工。
+人力资源 | rén lì / zī yuán | human resources | 公司里管招人和员工事务的部门 | 他在＿＿部工作，负责招聘新员工。
 离职 | lí zhí | to leave one's job | 离开工作的单位 | 他上个月＿＿了，现在在找新工作。 | 跳槽 解雇
 跳槽 | tiào cáo | to change jobs | 离开原来的单位去别的单位工作 | 他觉得工资太低，就＿＿去了另一家公司。 | 离职
 薪资 | xīn zī | pay | 工资 | 这家公司的＿＿很高，假期也多。
@@ -225,7 +225,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 包装 | bāo zhuāng | packaging | 包东西用的纸、袋子等 | 这个礼物的＿＿很漂亮。
 消费者 | xiāo fèi zhě | consumer | 买东西、用东西的人 | 产品的质量有问题，＿＿可以要求退货。
 售后 | shòu hòu | after-sales | 卖出以后（的服务） | 这家店的＿＿服务很好，东西坏了可以免费修。
-市场调查 | shì chǎng diào chá | market research | 了解顾客需求的调查 | 推出新产品以前，公司做了＿＿。
+市场调查 | shì chǎng / diào chá | market research | 了解顾客需求的调查 | 推出新产品以前，公司做了＿＿。
 问卷 | wèn juàn | questionnaire | 写着问题让人回答的纸 | 请大家填一下这份＿＿，告诉我们您的意见。
 口碑 | kǒu bēi | word of mouth | 大家口头上的评价 | 这家饭馆的＿＿很好，吃过的人都说菜好吃。 | 信誉
 信誉 | xìn yù | reputation for trustworthiness | 诚实可信的名声 | 做生意要讲＿＿，答应客人的事一定要做到。 | 口碑
@@ -267,7 +267,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 盈利 | yíng lì | to make a profit | 赚钱 | 这家公司开了三年，今年终于开始＿＿了。
 倒闭 | dǎo bì | to go out of business | 公司、商店关门不再开 | 这家书店生意不好，上个月＿＿了。
 扩大 | kuò dà | to expand | 让范围、规模变大 | 公司打算＿＿生产，再建一个工厂。
-竞争对手 | jìng zhēng duì shǒu | competitor | 跟自己竞争的人或公司 | 这两家手机公司是多年的＿＿。
+竞争对手 | jìng zhēng / duì shǒu | competitor | 跟自己竞争的人或公司 | 这两家手机公司是多年的＿＿。
 份额 | fèn é | share | 在全部里面有的那一部分 | 这家公司的手机在中国市场的＿＿越来越大。
 强项 | qiáng xiàng | strong point | 最擅长的方面 | 数学是他的＿＿，他每次考试都考得很好。
 弱点 | ruò diǎn | weak point | 不够好的地方 | 小公司的＿＿是资金少。
@@ -283,9 +283,9 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 心理 | xīn lǐ | mind; mental | 人的想法、感情等活动 | 比赛以前，运动员的＿＿压力很大。
 心理学 | xīn lǐ xué | psychology | 研究人的想法和感情的科学 | 他在大学学的是＿＿，对人的想法很感兴趣。
 心理学家 | xīn lǐ xué jiā | psychologist | 研究人的精神活动的专门人才 | 这位＿＿研究了很多年人的记忆。 | 心理医生
-心理医生 | xīn lǐ yī shēng | therapist | 帮人解决情绪、精神困扰的大夫 | 他最近心情一直不好，朋友建议他去看＿＿。 | 心理学家 咨询师
+心理医生 | xīn lǐ / yī shēng | therapist | 帮人解决情绪、精神困扰的大夫 | 他最近心情一直不好，朋友建议他去看＿＿。 | 心理学家 咨询师
 咨询师 | zī xún shī | counsellor | 给人出主意、帮人解决问题的专业人员 | 学校有一位心理＿＿，学生有烦恼可以去找她。 | 心理医生
-心理健康 | xīn lǐ jiàn kāng | mental health | 心里正常、愉快的状态 | 身体健康很重要，＿＿也同样重要。
+心理健康 | xīn lǐ / jiàn kāng | mental health | 心里正常、愉快的状态 | 身体健康很重要，＿＿也同样重要。
 心态 | xīn tài | mindset | 对事情的看法和情绪 | 考试的时候要有好的＿＿，不要太紧张。 | 情绪
 心灵 | xīn líng | soul; heart | 人的内心 | 这首音乐让人的＿＿感到很平静。
 情绪 | qíng xù | mood | 高兴、生气、难过等心情 | 他今天＿＿不好，你说话小心一点。 | 心态
@@ -299,12 +299,12 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 放松 | fàng sōng | to relax | 让身体和心情不紧张 | 工作累了，听听音乐可以＿＿一下。 | 减压
 减压 | jiǎn yā | to reduce stress | 让紧张、负担少一些 | 运动是一种很好的＿＿方法。 | 放松
 疲劳 | pí láo | fatigued | 身体或精神很累 | 开车时间太长，人容易＿＿。 | 精疲力尽
-精疲力尽 | jīng pí lì jìn | exhausted | 精神和力气都用完了 | 爬了一天的山，大家都＿＿了。 | 疲劳
+精疲力尽 | jīng pí - lì jìn | exhausted | 精神和力气都用完了 | 爬了一天的山，大家都＿＿了。 | 疲劳
 失眠 | shī mián | to have insomnia | 晚上睡不着 | 他最近压力很大，常常＿＿。 | 焦虑
 烦恼 | fán nǎo | worries | 让人心里不舒服的事 | 每个人都有自己的＿＿。
 担忧 | dān yōu | to be worried | 担心，发愁 | 妈妈对孩子的健康很＿＿。 | 焦虑 不安
 不安 | bù ān | uneasy | 心里不平静 | 他做了错事，心里一直很＿＿。 | 焦虑 担忧
-心理压力 | xīn lǐ yā lì | mental pressure | 心里感到的压力 | 工作太多，他的＿＿越来越大。
+心理压力 | xīn lǐ / yā lì | mental pressure | 心里感到的压力 | 工作太多，他的＿＿越来越大。
 `,
   },
   {
@@ -358,7 +358,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 遗忘 | yí wàng | to forget | 忘记，不再记得 | 这段历史不应该被＿＿。
 健忘 | jiàn wàng | forgetful | 容易忘事 | 奶奶年纪大了，有点儿＿＿，常常找不到眼镜。
 记性 | jì xing | memory (ability) | 记东西的能力 | 我的＿＿不好，昨天学的词今天就忘了。
-记忆犹新 | jì yì yóu xīn | fresh in one's memory | 过去的事还记得很清楚 | 那次旅行已经过去很多年了，我还＿＿。
+记忆犹新 | jì yì - yóu xīn | fresh in one's memory | 过去的事还记得很清楚 | 那次旅行已经过去很多年了，我还＿＿。
 失忆 | shī yì | to lose one's memory | 失去记忆 | 他在事故中伤了头，＿＿了，连自己的名字都想不起来。
 回想 | huí xiǎng | to look back | 想过去的事 | ＿＿起小时候的事，他笑了。 | 想起
 脑海 | nǎo hǎi | mind | 脑子里 | 那天的情景一直留在我的＿＿里。
@@ -418,14 +418,14 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 文学 | wén xué | literature | 用语言写成的艺术，比如小说、诗歌 | 他从小就喜欢＿＿，读了很多小说和诗歌。
 文学家 | wén xué jiā | man of letters | 在文学上有很大成就的人 | 鲁迅是中国有名的＿＿。 | 小说家
-文学作品 | wén xué zuò pǐn | literary work | 小说、诗歌、剧本等用语言塑造形象的艺术 | 很多中国的＿＿被翻译成了别的语言。 | 著作
+文学作品 | wén xué / zuò pǐn | literary work | 小说、诗歌、剧本等用语言塑造形象的艺术 | 很多中国的＿＿被翻译成了别的语言。 | 著作
 散文 | sǎn wén | prose essay | 形式比较自由的文章 | 这篇＿＿写的是作者小时候的家。
 小说家 | xiǎo shuō jiā | novelist | 写小说的作家 | 这位＿＿一生写了二十多部小说。 | 文学家
 著作 | zhù zuò | written work | 写出来的书 | 这位历史学家的＿＿很多，最有名的是一本关于唐朝的书。 | 文学作品
-长篇小说 | cháng piān xiǎo shuō | novel | 很长的小说 | 红楼梦是一部＿＿，有一百二十回。
-科幻小说 | kē huàn xiǎo shuō | science fiction | 写未来科学技术的小说 | 他喜欢看＿＿，书里常常写到机器人和外星人。
-历史小说 | lì shǐ xiǎo shuō | historical novel | 写历史上的人和事的小说 | 他喜欢看＿＿，书里写的都是古代的事。
-诺贝尔文学奖 | nuò bèi ěr wén xué jiǎng | the Nobel Prize in Literature | 世界上很有名的写作类大荣誉 | 二零一二年，一位中国作家得到了＿＿。
+长篇小说 | cháng piān / xiǎo shuō | novel | 很长的小说 | 红楼梦是一部＿＿，有一百二十回。
+科幻小说 | kē huàn / xiǎo shuō | science fiction | 写未来科学技术的小说 | 他喜欢看＿＿，书里常常写到机器人和外星人。
+历史小说 | lì shǐ / xiǎo shuō | historical novel | 写历史上的人和事的小说 | 他喜欢看＿＿，书里写的都是古代的事。
+诺贝尔文学奖 | nuò bèi ěr / wén xué / jiǎng | the Nobel Prize in Literature | 世界上很有名的写作类大荣誉 | 二零一二年，一位中国作家得到了＿＿。
 `,
   },
   {
@@ -439,7 +439,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 高潮 | gāo cháo | climax | 故事里最紧张、最精彩的部分 | 电影到了＿＿，大家都不说话了，紧张地看着。
 题材 | tí cái | subject matter | 作品所写的内容的种类 | 这位作家最喜欢写历史＿＿的小说。
 线索 | xiàn suǒ | clue | 帮助找到答案的信息 | 警察终于找到了重要的＿＿。
-人物形象 | rén wù xíng xiàng | characterization | 作品里人物的样子和性格 | 这部小说的＿＿写得很生动，读者好像能看到他们。 | 人物
+人物形象 | rén wù / xíng xiàng | characterization | 作品里人物的样子和性格 | 这部小说的＿＿写得很生动，读者好像能看到他们。 | 人物
 章节 | zhāng jié | chapter | 书里分成的一部分一部分 | 这本书分成十个＿＿，每个讲一个故事。
 `,
   },
@@ -511,8 +511,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 寓意 | yù yì | moral | 故事里包含的道理 | 这个故事的＿＿是：做事要坚持。
 童年 | tóng nián | childhood | 小时候 | 他的＿＿是在农村过的。
 幽默 | yōu mò | humorous | 说话有意思，让人发笑 | 他说话很＿＿，大家都喜欢听他讲故事。
-民间故事 | mín jiān gù shi | folk tale | 在老百姓中间口头传下来的故事 | 这个＿＿在老百姓中间传了几百年，没有人知道作者是谁。
-儿童文学 | ér tóng wén xué | children's literature | 写给孩子看的文学作品 | 她专门写＿＿，她的书很受孩子们欢迎。
+民间故事 | mín jiān / gù shi | folk tale | 在老百姓中间口头传下来的故事 | 这个＿＿在老百姓中间传了几百年，没有人知道作者是谁。
+儿童文学 | ér tóng / wén xué | children's literature | 写给孩子看的文学作品 | 她专门写＿＿，她的书很受孩子们欢迎。
 故事书 | gù shi shū | storybook | 写着故事的书 | 弟弟有很多＿＿，每天睡觉前都要看。 | 绘本
 绘本 | huì běn | picture book | 主要用图画讲故事的书 | 这本＿＿字很少，每页都是画。 | 故事书
 插图 | chā tú | illustration | 书里的图画 | 这本小说里有很多漂亮的＿＿。
@@ -523,12 +523,12 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 红楼梦 | hóng lóu mèng | Dream of the Red Chamber | 曹雪芹写的长篇小说 | ＿＿的作者是曹雪芹。
 西游记 | xī yóu jì | Journey to the West | 写唐朝的人去印度取经的长篇小说 | ＿＿写的是唐朝的人去印度取经的故事。
-三国演义 | sān guó yǎn yì | Romance of the Three Kingdoms | 写魏蜀吴争天下的长篇小说 | ＿＿写的是一千八百年前中国三个国家之间的故事。
+三国演义 | sān guó / yǎn yì | Romance of the Three Kingdoms | 写魏蜀吴争天下的长篇小说 | ＿＿写的是一千八百年前中国三个国家之间的故事。
 曹雪芹 | cáo xuě qín | Cao Xueqin | 清朝的作家 | 红楼梦的作者是＿＿。
 鲁迅 | lǔ xùn | Lu Xun | 中国现代有名的作家 | ＿＿是中国现代文学最重要的作家之一，写了很多短篇小说。
 孔子 | kǒng zǐ | Confucius | 中国古代有名的思想家和教育家 | ＿＿是两千五百多年前的大教育家。
 论语 | lún yǔ | the Analects | 记录孔子和学生说的话的书 | ＿＿记下了孔子和他的学生说过的话。
-四大名著 | sì dà míng zhù | the Four Great Classical Novels | 中国最有名的四部古代长篇小说 | 西游记是中国的＿＿之一。
+四大名著 | sì dà / míng zhù | the Four Great Classical Novels | 中国最有名的四部古代长篇小说 | 西游记是中国的＿＿之一。
 名句 | míng jù | famous line | 有名的句子 | 这首诗里有很多＿＿，到今天还有很多人会背。
 文言文 | wén yán wén | classical Chinese | 古代用的书面语 | 很多古书是用＿＿写的，现在的人读起来有点难。
 `,
@@ -539,7 +539,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 读后感 | dú hòu gǎn | book report | 看完一部作品写下的体会 | 看完这本书，老师让我们写一篇＿＿。 | 书评 读书笔记
 书评 | shū píng | book review | 评论书的文章 | 报纸上有一篇＿＿，说这本小说写得很好。 | 读后感
 引用 | yǐn yòng | to quote | 用别人说过或写过的话 | 他在文章里＿＿了孔子的一句话。
-读书笔记 | dú shū bǐ jì | reading notes | 看完一部作品时摘抄的内容和体会 | 他读书的时候喜欢写＿＿。
+读书笔记 | dú shū / bǐ jì | reading notes | 看完一部作品时摘抄的内容和体会 | 他读书的时候喜欢写＿＿。
 自传 | zì zhuàn | autobiography | 写自己一生的书 | 这位老人写了一本＿＿，讲他自己的一生。 | 传记
 传记 | zhuàn jì | biography | 写一个人一生的书 | 我读过一本孔子的＿＿，知道了他的一生。 | 自传
 游记 | yóu jì | travel writing | 写旅行经历的文章 | 他把这次旅行写成了一篇＿＿。
@@ -678,7 +678,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 素食 | sù shí | vegetarian food | 不带肉的饭菜 | 他从来不吃肉，只吃＿＿。
 挑食 | tiāo shí | to be a picky eater | 只吃自己喜欢吃的 | 孩子＿＿，只吃肉不吃菜。
 光盘 | guāng pán | to clean one's plate | 把盘子里的饭菜吃完 | 吃饭的时候要＿＿，不要浪费粮食。
-食品安全 | shí pǐn ān quán | food safety | 吃的东西对人没有害处 | ＿＿关系到每个人的健康。
+食品安全 | shí pǐn / ān quán | food safety | 吃的东西对人没有害处 | ＿＿关系到每个人的健康。
 保质期 | bǎo zhì qī | shelf life | 食品能保证质量的时间 | 这瓶牛奶的＿＿是七天。
 过期 | guò qī | expired | 超过了规定的时间 | 这瓶牛奶已经＿＿了，不能喝了。
 节食 | jié shí | to diet | 少吃东西 | 为了健康，医生让他＿＿，少吃油和糖。
@@ -691,7 +691,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 价值观 | jià zhí guān | values | 对什么重要、什么好的看法 | 每个人的＿＿不一样，有人觉得钱最重要，有人觉得家人最重要。 | 人生观
 世界观 | shì jiè guān | worldview | 对整个世界的看法 | 读书和旅行会改变一个人看世界的方式，也就是改变他的＿＿。
 人生观 | rén shēng guān | outlook on life | 对人生的看法 | 那次生病以后，他对人生的看法变了，他的＿＿也变了。 | 价值观
-传统观念 | chuán tǒng guān niàn | traditional idea | 过去传下来的想法 | 在中国人的＿＿里，过年的时候一家人要在一起吃饭。
+传统观念 | chuán tǒng / guān niàn | traditional idea | 过去传下来的想法 | 在中国人的＿＿里，过年的时候一家人要在一起吃饭。
 信念 | xìn niàn | conviction | 坚定地相信的想法 | 他有一个＿＿：只要努力，就一定能成功。
 信仰 | xìn yǎng | faith | 非常相信并尊重的东西 | 我们要尊重别人的宗教＿＿。
 原则 | yuán zé | principle | 说话做事要遵守的标准 | 他做事很有＿＿，从来不说假话。
@@ -726,14 +726,14 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 承诺 | chéng nuò | promise | 答应别人要做的事 | 公司做出＿＿，三天以内给顾客送到。
 虚伪 | xū wěi | hypocritical | 不真心 | 他当面说好话，背后说坏话，太＿＿了。
 守时 | shǒu shí | punctual | 准时到 | 他很＿＿，从来没有迟到过。
-实事求是 | shí shì qiú shì | to seek truth from facts | 照事情本来的样子说和做 | 做调查要＿＿，不能自己编数字。
-以诚待人 | yǐ chéng dài rén | to treat others sincerely | 用真心对待别人 | ＿＿的人，别人也会真心对他。
+实事求是 | shí shì - qiú shì | to seek truth from facts | 照事情本来的样子说和做 | 做调查要＿＿，不能自己编数字。
+以诚待人 | yǐ chéng - dài rén | to treat others sincerely | 用真心对待别人 | ＿＿的人，别人也会真心对他。
 `,
   },
   {
     theme: ["Simple Living", "简朴的生活"],
     data: `
-省吃俭用 | shěng chī jiǎn yòng | to live frugally | 过日子很节约，舍不得多花钱 | 父母＿＿，把钱都花在孩子的教育上。 | 节俭
+省吃俭用 | shěng chī - jiǎn yòng | to live frugally | 过日子很节约，舍不得多花钱 | 父母＿＿，把钱都花在孩子的教育上。 | 节俭
 节俭 | jié jiǎn | thrifty | 用钱很省 | 奶奶过日子很＿＿，一件衣服穿了十年。 | 省吃俭用 朴素
 朴素 | pǔ sù | plain | 不讲究打扮 | 她穿得很＿＿，从来不买贵的衣服。 | 简朴 节俭
 简朴 | jiǎn pǔ | simple and frugal | 简单，不讲究 | 他住的房子很＿＿，只有一张床和一张桌子。 | 朴素
@@ -753,8 +753,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 关爱 | guān ài | care | 关心爱护 | 老人需要家人的＿＿。
 体贴 | tǐ tiē | considerate | 细心地关心别人 | 他对妻子很＿＿，每天给她做早饭。
 回报 | huí bào | to repay | 用行动报答 | 他想好好学习，＿＿父母。
-助人为乐 | zhù rén wéi lè | to find joy in helping others | 把帮别家的忙当作开心的事 | 他总是＿＿，大家都很喜欢他。
-舍己为人 | shě jǐ wèi rén | to put others before oneself | 宁肯自身吃亏，也去帮别家 | 他把最后一张票让给了别人，这种＿＿的精神值得学习。
+助人为乐 | zhù rén - wéi lè | to find joy in helping others | 把帮别家的忙当作开心的事 | 他总是＿＿，大家都很喜欢他。
+舍己为人 | shě jǐ - wèi rén | to put others before oneself | 宁肯自身吃亏，也去帮别家 | 他把最后一张票让给了别人，这种＿＿的精神值得学习。
 友爱 | yǒu ài | friendly affection | 友好亲爱 | 同学之间要团结＿＿。
 谅解 | liàng jiě | to understand and forgive | 明白对方的难处，不再怪罪 | 我迟到是因为路上堵车，希望你能＿＿。
 谦虚 | qiān xū | modest | 不骄傲 | 他取得了好成绩，可是很＿＿，说还要继续努力。
@@ -795,13 +795,13 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
     data: `
 个人 | gè rén | individual | 单个的人 | 这是我＿＿的看法，不代表公司。
 集体 | jí tǐ | collective | 很多人组成的整体 | 我们班是一个团结的＿＿。
-个人主义 | gè rén zhǔ yì | individualism | 把个人放在最重要位置的想法 | 只想着自己、不管别人，这是＿＿。
-集体主义 | jí tǐ zhǔ yì | collectivism | 把集体利益放在最重要位置的想法 | ＿＿认为，集体的利益比个人的利益更重要。
+个人主义 | gè rén / zhǔ yì | individualism | 把个人放在最重要位置的想法 | 只想着自己、不管别人，这是＿＿。
+集体主义 | jí tǐ / zhǔ yì | collectivism | 把集体利益放在最重要位置的想法 | ＿＿认为，集体的利益比个人的利益更重要。
 无私 | wú sī | selfless | 不为自己 | 母亲的爱是最＿＿的。
 奉献 | fèng xiàn | to devote | 把力量、时间交给事业或别人 | 这位老师把一生都＿＿给了教育。
-社会责任 | shè huì zé rèn | social responsibility | 对公众应该承担的义务 | 企业不只是要赚钱，也要承担＿＿。
-一视同仁 | yī shì tóng rén | to treat all alike | 对谁都一样对待 | 老师对所有学生都＿＿。
-以人为本 | yǐ rén wéi běn | people-centred | 把人放在最重要的位置 | 城市的建设要＿＿，多为市民着想。
+社会责任 | shè huì / zé rèn | social responsibility | 对公众应该承担的义务 | 企业不只是要赚钱，也要承担＿＿。
+一视同仁 | yī shì - tóng rén | to treat all alike | 对谁都一样对待 | 老师对所有学生都＿＿。
+以人为本 | yǐ rén - wéi běn | people-centred | 把人放在最重要的位置 | 城市的建设要＿＿，多为市民着想。
 自强 | zì qiáng | to strive to better oneself | 自己努力向上 | 他从小没有父母，但很＿＿，自己考上了大学。
 `,
   },

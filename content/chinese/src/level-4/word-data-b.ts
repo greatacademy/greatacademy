@@ -91,8 +91,8 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 提供 | tí gōng | to provide | 拿出来给别人用 | 这家旅馆为客人＿＿免费的早饭。 | 供应
 要求 | yāo qiú | to require | 提出希望做到的事 | 老板＿＿我们明天早上八点到公司。
 成本 | chéng běn | cost | 做出东西要用的钱 | 做这个杯子的＿＿只要两块钱。
-讨价还价 | tǎo jià huán jià | to bargain | 买东西时双方争价钱 | 在这个市场买东西，可以＿＿。
-供不应求 | gōng bù yìng qiú | demand exceeds supply | 想买的人多，货少 | 这个新手机卖得太好了，一直＿＿。
+讨价还价 | tǎo jià - huán jià | to bargain | 买东西时双方争价钱 | 在这个市场买东西，可以＿＿。
+供不应求 | gōng bù - yìng qiú | demand exceeds supply | 想买的人多，货少 | 这个新手机卖得太好了，一直＿＿。
 `,
   },
   {
@@ -241,7 +241,7 @@ export const wordBatchesB: readonly LevelWordBatch[] = [
 庆幸 | qìng xìng | to be glad (of a lucky escape) | 为结果比想的好而高兴 | 车坏了，他＿＿自己没有受伤。
 痛快 | tòng kuài | to one's heart's content | 舒畅，尽兴 | 今天玩得真＿＿！ | 愉快
 满足 | mǎn zú | satisfied | 觉得已经够了 | 他对现在的生活很＿＿。 | 心满意足
-心满意足 | xīn mǎn yì zú | perfectly content | 非常满意 | 看完这场好看的电影，他＿＿地回家了。 | 满足
+心满意足 | xīn mǎn - yì zú | perfectly content | 非常满意 | 看完这场好看的电影，他＿＿地回家了。 | 满足
 笑容 | xiào róng | smile | 笑的样子 | 她脸上总是带着＿＿。
 幸福感 | xìng fú gǎn | sense of well-being | 觉得生活美好的感觉 | 有了自己的小家，他的＿＿更高了。
 `,

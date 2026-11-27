@@ -139,9 +139,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 扬琴 | yáng qín | yangqin, a hammered dulcimer | 用两根小竹片敲弦发声的乐器 | ＿＿是用两根小竹片敲打琴弦发出声音的。
 编钟 | biān zhōng | chime bells | 古代一组大小不同、按音的高低排列的铜钟 | 博物馆里的这套＿＿已经有两千多年的历史，现在还能敲出音乐。
 琴弦 | qín xián | string (of an instrument) | 乐器上发声的线 | 他弹得太用力，一根＿＿断了。
-吹拉弹唱 | chuī lā tán chàng | playing and singing of all kinds | 管乐、弦乐、琴、歌，指各种音乐本领 | 爷爷年轻时在剧团工作，＿＿样样都会。
-敲锣打鼓 | qiāo luó dǎ gǔ | with gongs and drums, joyfully | 热烈庆祝时的喧闹击乐场面 | 比赛得了冠军，全村人＿＿地欢迎他们回家。
-民族乐器 | mín zú yuè qì | traditional instruments (of a people) | 一个民族特有的乐器 | 二胡、古筝和笛子都是中国的＿＿。
+吹拉弹唱 | chuī lā - tán chàng | playing and singing of all kinds | 管乐、弦乐、琴、歌，指各种音乐本领 | 爷爷年轻时在剧团工作，＿＿样样都会。
+敲锣打鼓 | qiāo luó - dǎ gǔ | with gongs and drums, joyfully | 热烈庆祝时的喧闹击乐场面 | 比赛得了冠军，全村人＿＿地欢迎他们回家。
+民族乐器 | mín zú / yuè qì | traditional instruments (of a people) | 一个民族特有的乐器 | 二胡、古筝和笛子都是中国的＿＿。
 `,
   },
   {
@@ -154,8 +154,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 架子鼓 | jià zi gǔ | drum kit | 几个大小不同、由一个人敲打的整套击乐器 | 摇滚乐队里，坐在后面敲＿＿的人负责掌握节奏。
 弦乐器 | xián yuè qì | string instrument | 靠细丝振动发声的小提琴、二胡一类 | 小提琴、大提琴和吉他都是＿＿。 | 管乐器 打击乐器
 管乐器 | guǎn yuè qì | wind instrument | 靠吹气发声的乐器 | 长笛和单簧管都属于＿＿，都要用嘴吹。 | 铜管乐器
-打击乐器 | dǎ jī yuè qì | percussion instrument | 敲打发声的乐器 | 锣、鼓和木鱼都是＿＿。
-铜管乐器 | tóng guǎn yuè qì | brass instrument | 小号、长号一类黄色金属吹奏用具 | 小号和圆号都是金属做的＿＿，声音很响亮。 | 管乐器
+打击乐器 | dǎ jī / yuè qì | percussion instrument | 敲打发声的乐器 | 锣、鼓和木鱼都是＿＿。
+铜管乐器 | tóng guǎn / yuè qì | brass instrument | 小号、长号一类黄色金属吹奏用具 | 小号和圆号都是金属做的＿＿，声音很响亮。 | 管乐器
 琴弓 | qín gōng | bow (for a string instrument) | 拉二胡、大提胡一类乐器用的马尾杆 | 拉小提琴的时候，右手拿着＿＿，左手按弦。
 `,
   },
@@ -177,7 +177,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["The Orchestra", "交响乐团"],
     data: `
-交响乐团 | jiāo xiǎng yuè tuán | symphony orchestra | 演奏交响乐的大型乐队 | 这个＿＿有一百多名乐手，在世界各地演出过。
+交响乐团 | jiāo xiǎng / yuè tuán | symphony orchestra | 演奏交响乐的大型乐队 | 这个＿＿有一百多名乐手，在世界各地演出过。
 管弦乐 | guǎn xián yuè | orchestral music | 用管乐器、弦乐器和打击乐器合奏的音乐 | 这支＿＿队里既有弦乐器，又有管乐器。
 首席 | shǒu xí | principal (player); chief | 乐队中某个声部的第一位乐手；职位最高的 | 她是乐团的小提琴＿＿，坐在指挥左手边第一个位子。
 声部 | shēng bù | part, section (in music) | 合唱或合奏中的一个部分 | 合唱团分成高音和低音几个＿＿。
@@ -222,16 +222,16 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Kinds of Music", "音乐类型"],
     data: `
-古典音乐 | gǔ diǎn yīn yuè | classical music | 欧洲传统的严肃音乐 | ＿＿在欧洲已经流传了几百年，今天的交响乐团还常常演奏。
-流行音乐 | liú xíng yīn yuè | pop music | 大众喜爱、广为传唱的歌曲 | 年轻人大多喜欢听＿＿，排行榜上的新歌他们都会唱。
+古典音乐 | gǔ diǎn / yīn yuè | classical music | 欧洲传统的严肃音乐 | ＿＿在欧洲已经流传了几百年，今天的交响乐团还常常演奏。
+流行音乐 | liú xíng / yīn yuè | pop music | 大众喜爱、广为传唱的歌曲 | 年轻人大多喜欢听＿＿，排行榜上的新歌他们都会唱。
 摇滚乐 | yáo gǔn yuè | rock music | 节奏强烈、常用电吉他和架子鼓的音乐 | ＿＿二十世纪五十年代在美国兴起，常用电吉他和架子鼓演奏。
 爵士乐 | jué shì yuè | jazz | 起源于美国黑人音乐、常常即兴演奏的音乐 | ＿＿起源于美国的新奥尔良，即兴演奏是它的一大特点。
 嘻哈 | xī hā | hip-hop | 起源于美国街头、包括说唱和街舞的文化 | ＿＿文化起源于美国纽约的街头，包括说唱和街舞等。
 说唱 | shuō chàng | rap | 跟着节奏快速地说出押韵的词 | 他不是在唱歌，而是在跟着节奏＿＿。
 轻音乐 | qīng yīn yuè | light music | 节奏舒缓、通俗、适合放松时听的曲子 | 咖啡馆里放着轻柔的＿＿，让人觉得很放松。 | 流行音乐
-乡村音乐 | xiāng cūn yīn yuè | country music | 起源于美国南方田园、常配吉他的歌曲 | ＿＿起源于美国南部的农村，常用吉他和小提琴伴奏。
-电子音乐 | diàn zǐ yīn yuè | electronic music | 用合成器和计算机制作的曲目 | ＿＿不用传统乐器，而是用电脑做出各种声音。
-民族音乐 | mín zú yīn yuè | traditional music (of a people) | 某个人群世代相传的传统曲调 | 这位作曲家走遍了西部山区，收集当地的＿＿。
+乡村音乐 | xiāng cūn / yīn yuè | country music | 起源于美国南方田园、常配吉他的歌曲 | ＿＿起源于美国南部的农村，常用吉他和小提琴伴奏。
+电子音乐 | diàn zǐ / yīn yuè | electronic music | 用合成器和计算机制作的曲目 | ＿＿不用传统乐器，而是用电脑做出各种声音。
+民族音乐 | mín zú / yīn yuè | traditional music (of a people) | 某个人群世代相传的传统曲调 | 这位作曲家走遍了西部山区，收集当地的＿＿。
 `,
   },
   {
@@ -244,7 +244,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 喇叭 | lǎ ba | horn; loudspeaker | 一种铜管乐器；扩大声音的设备 | 村口的大＿＿里正在通知大家明天开会。
 口哨 | kǒu shào | whistle (with the lips) | 嘴唇撮起来吹出的声音 | 他心情很好，一边走一边吹着＿＿。 | 哨子
 哨子 | shào zi | whistle (the object) | 吹起来发出尖声的小东西 | 体育老师用力一吹＿＿，同学们马上排好了队。
-震耳欲聋 | zhèn ěr yù lóng | deafening | 声音大得耳朵都快听不见了 | 音响开得太大，声音＿＿。 | 刺耳
+震耳欲聋 | zhèn ěr - yù lóng | deafening | 声音大得耳朵都快听不见了 | 音响开得太大，声音＿＿。 | 刺耳
 刺耳 | cì ěr | ear-piercing, harsh | 声音尖锐难听 | 指甲划过黑板的声音特别＿＿。
 回响 | huí xiǎng | to echo | 声音反射回来 | 歌声在山谷里久久＿＿。
 `,
@@ -257,7 +257,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 加演 | jiā yǎn | to add performances | 在原定的场次以外再多演几场 | 门票几分钟就卖完了，主办方决定再＿＿两场。
 追星 | zhuī xīng | to idolize stars | 非常喜爱、追随明星 | 她喜欢＿＿，墙上贴满了歌手的照片。
 帅气 | shuài qi | handsome, dashing | 英俊，潇洒 | 舞台上的男歌手穿着白色西装，显得很＿＿。 | 酷
-蹦蹦跳跳 | bèng bèng tiào tiào | bouncing and jumping | 一下一下地往上窜，形容活泼 | 音乐一响，小朋友们就＿＿地跑到台前。
+蹦蹦跳跳 | bèng bèng - tiào tiào | bouncing and jumping | 一下一下地往上窜，形容活泼 | 音乐一响，小朋友们就＿＿地跑到台前。
 酷 | kù | cool | 很有个性，很潇洒 | 他戴着黑色墨镜弹电吉他的样子真＿＿！
 乐迷 | yuè mí | music fan | 喜爱音乐的人 | 每年夏天的音乐节都会吸引成千上万的＿＿。
 音乐节 | yīn yuè jié | music festival | 在一段时间里集中举办的大型音乐演出活动 | 这个＿＿连续举行三天，有几十支乐队参加。
@@ -306,7 +306,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 杀青 | shā qīng | to wrap (filming) | 拍完全部镜头 | 电影拍了半年，今天终于＿＿了，大家一起合影留念。
 开机 | kāi jī | to start shooting | 电影开始拍摄 | 这部电影将在下个月＿＿，计划拍四个月。 | 杀青
 试镜 | shì jìng | screen test | 演员在镜头前试演 | 几百名演员参加了＿＿，最后只选上了三个。
-群众演员 | qún zhòng yǎn yuán | extra | 在电影里扮演普通人群、一般没有台词的演员 | 他在电影里当过＿＿，只在街上走了两步。
+群众演员 | qún zhòng / yǎn yuán | extra | 在电影里扮演普通人群、一般没有台词的演员 | 他在电影里当过＿＿，只在街上走了两步。
 `,
   },
   {
@@ -394,7 +394,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 邮戳 | yóu chuō | postmark | 邮局盖在信上的日期印记 | 报名表以寄出时的＿＿日期为准。
 公函 | gōng hán | official letter | 机关之间来往的信件 | 两个部门之间常常通过＿＿联系。
 批文 | pī wén | written approval | 上级批准的文件 | 拿到政府的＿＿以后，这座桥才能开工。
-红头文件 | hóng tóu wén jiàn | official directive | 政府机关下发的、标题为醒目朱色的正式公告 | 这件事已经写进了＿＿，各部门都要执行。
+红头文件 | hóng tóu / wén jiàn | official directive | 政府机关下发的、标题为醒目朱色的正式公告 | 这件事已经写进了＿＿，各部门都要执行。
 复印件 | fù yìn jiàn | photocopy | 照着原稿拷贝出的副本 | 办理手续时，要带身份证原件和＿＿。
 原件 | yuán jiàn | original (document) | 最初的文件，不是复印的 | 这份是复印件，请把＿＿也拿来给我看一下。 | 复印件
 一沓 | yì dá | a stack (of paper) | 叠在一起的一些纸 | 他从包里拿出＿＿文件，放在桌上。
@@ -412,7 +412,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 层层 | céng céng | layer upon layer | 一层又一层 | 一份申请要经过＿＿审批，三个月才批下来。
 重叠 | chóng dié | to overlap | 一层层堆在一起；重复 | 这两个部门的工作有很多＿＿的地方，应该合并。 | 叠床架屋
 叠加 | dié jiā | to superimpose, to add up | 一层层加上去 | 几个问题＿＿在一起，事情就更难办了。 | 重叠
-叠床架屋 | dié chuáng jià wū | needless duplication | 比喻机构或文章重复、多余 | 机构设置＿＿，一件小事要好几个部门管。
+叠床架屋 | dié chuáng - jià wū | needless duplication | 比喻机构或文章重复、多余 | 机构设置＿＿，一件小事要好几个部门管。
 `,
   },
   {
@@ -423,10 +423,10 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 扯皮 | chě pí | to wrangle | 互相争论，推来推去 | 两个部门为了这件事＿＿了半年，问题还是没有解决。 | 踢皮球
 拖沓 | tuō tà | dilatory, sluggish | 做事拖拉，不爽快 | 他做事＿＿，一个星期的工作拖了一个月。
 踢皮球 | tī pí qiú | to pass the buck | 比喻互相推卸责任 | 群众去办事，部门之间互相＿＿，让他白跑了好几次。 | 推诿 扯皮
-形式主义 | xíng shì zhǔ yì | formalism | 只看形式、不重实际的作风 | 开会只是走走过场，这是典型的＿＿。
-文山会海 | wén shān huì hǎi | flood of documents and meetings | 文件和会议太多 | 他整天陷在＿＿里，根本没有时间下去调查。
-敷衍塞责 | fū yǎn sè zé | to do a perfunctory job | 做事不认真，随便应付 | 工作要认真负责，不能＿＿。
-东拉西扯 | dōng lā xī chě | to ramble | 说话没有中心，乱说一通 | 他回答问题时＿＿，说了半天也没说到重点。
+形式主义 | xíng shì / zhǔ yì | formalism | 只看形式、不重实际的作风 | 开会只是走走过场，这是典型的＿＿。
+文山会海 | wén shān - huì hǎi | flood of documents and meetings | 文件和会议太多 | 他整天陷在＿＿里，根本没有时间下去调查。
+敷衍塞责 | fū yǎn - sè zé | to do a perfunctory job | 做事不认真，随便应付 | 工作要认真负责，不能＿＿。
+东拉西扯 | dōng lā - xī chě | to ramble | 说话没有中心，乱说一通 | 他回答问题时＿＿，说了半天也没说到重点。
 扯后腿 | chě hòu tuǐ | to hold back | 拖累别人，使不能前进 | 大家都在努力，你可别＿＿。
 `,
   },
@@ -435,14 +435,14 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 搁置 | gē zhì | to shelve | 放在一边，停止进行 | 因为资金不够，这个计划被＿＿了。 | 搁浅
 搁浅 | gē qiǎn | to run aground; to stall | 船停在浅水处不能走；比喻事情停顿 | 大船＿＿了，要等涨潮才能离开。
-悬而未决 | xuán ér wèi jué | unresolved | 一直没有解决 | 这个问题已经＿＿好几年了。 | 搁置
-一拖再拖 | yì tuō zài tuō | to put off again and again | 一次又一次地拖延 | 工程＿＿，原定去年完工，到现在还没修好。
-议而不决 | yì ér bù jué | to discuss without deciding | 讨论了却没有做出决定 | 会开了三次，可是＿＿，大家都很着急。
-当机立断 | dāng jī lì duàn | to decide promptly | 抓住时机，马上做出决定 | 情况紧急，他＿＿，让所有人马上离开大楼。
+悬而未决 | xuán ér - wèi jué | unresolved | 一直没有解决 | 这个问题已经＿＿好几年了。 | 搁置
+一拖再拖 | yì tuō - zài tuō | to put off again and again | 一次又一次地拖延 | 工程＿＿，原定去年完工，到现在还没修好。
+议而不决 | yì ér - bù jué | to discuss without deciding | 讨论了却没有做出决定 | 会开了三次，可是＿＿，大家都很着急。
+当机立断 | dāng jī - lì duàn | to decide promptly | 抓住时机，马上做出决定 | 情况紧急，他＿＿，让所有人马上离开大楼。
 拍板 | pāi bǎn | to make the final decision | 负责的人做出决定 | 这件事最后还得由校长来＿＿。 | 定夺
 定夺 | dìng duó | to decide | 决定可以还是不可以 | 这两个方案各有好处，请领导＿＿。
 否决 | fǒu jué | to veto, to vote down | 不同意，推翻 | 这个提案在会上被大多数人＿＿了。
-从长计议 | cóng cháng jì yì | to take time to think it over | 慢慢地商量，不急于决定 | 这件事很复杂，不能马上决定，我们还是＿＿吧。
+从长计议 | cóng cháng - jì yì | to take time to think it over | 慢慢地商量，不急于决定 | 这件事很复杂，不能马上决定，我们还是＿＿吧。
 `,
   },
   {
@@ -451,9 +451,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 弹劾 | tán hé | to impeach | 议会等对违法的高级官员提出控告 | 在一些国家，议会可以＿＿违法的总统。
 问责 | wèn zé | to hold accountable | 追究责任 | 事故发生后，有关负责人被＿＿。
 巡视 | xún shì | to inspect, to make rounds | 到各处察看 | 校长每天早上都在校园里＿＿一圈。
-秉公办事 | bǐng gōng bàn shì | to act impartially | 按照公正的原则处理事情 | 他当法官三十年，一直＿＿，从不偏向任何一方。
+秉公办事 | bǐng gōng - bàn shì | to act impartially | 按照公正的原则处理事情 | 他当法官三十年，一直＿＿，从不偏向任何一方。
 恪守 | kè shǒu | to abide by strictly | 严格遵守 | 医生必须＿＿职业道德，保护病人的隐私。 | 秉持
-恪尽职守 | kè jìn zhí shǒu | to do one's duty conscientiously | 认真负责地做好本职工作 | 他在这个岗位上＿＿，三十年没出过一次错。
+恪尽职守 | kè jìn - zhí shǒu | to do one's duty conscientiously | 认真负责地做好本职工作 | 他在这个岗位上＿＿，三十年没出过一次错。
 秉持 | bǐng chí | to uphold | 坚持原则或理念 | 这家医院始终＿＿“病人第一”的理念。
 遴选 | lín xuǎn | to select carefully | 慎重地挑选 | 学校从一百多名老师中＿＿出十人参加比赛。
 舞弊 | wǔ bì | fraud, malpractice | 用欺骗的方法做违法的事 | 考试中如果发现＿＿，成绩一律作废。
@@ -485,7 +485,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 赦免 | shè miǎn | to pardon | 依法免除或减轻罪犯的刑罚 | 国王＿＿了这名犯人，让他回家与家人团聚。 | 特赦 大赦
 特赦 | tè shè | special pardon | 国家对特定的罪犯免除或减轻刑罚 | 在国庆的时候，政府＿＿了一批表现好的犯人。 | 大赦
 大赦 | dà shè | general amnesty | 国家对某一时期内的犯人普遍免除或减轻刑罚 | 古代新皇帝登基时，常常宣布＿＿天下。
-有法可依 | yǒu fǎ kě yī | to have laws to go by | 做事拿得出成文规定作凭借 | 这部法律施行以后，保护野生动物就＿＿了。
+有法可依 | yǒu fǎ - kě yī | to have laws to go by | 做事拿得出成文规定作凭借 | 这部法律施行以后，保护野生动物就＿＿了。
 条文 | tiáo wén | clause, article | 法律、规章里分条的文字 | 这部法律一共有一百多条＿＿。
 细则 | xì zé | detailed rules | 有关规章、制度的详细规定 | 新规定公布以后，有关部门还要制定实施＿＿。
 `,
@@ -514,10 +514,10 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 照会 | zhào huì | diplomatic note | 一国政府给另一国政府的正式外交信件 | 外交部向对方发出＿＿，表示了自己的立场。
 多边 | duō biān | multilateral | 三个或更多的方面 | 这次会议是一次＿＿会谈，二十多个国家参加了。
 中间人 | zhōng jiān rén | intermediary | 在两方之间介绍或调解的人 | 双方不愿意直接见面，就请了一位＿＿来传话。
-冰释前嫌 | bīng shì qián xián | to bury the hatchet | 像冰融化一样消除以前的怨恨 | 经过一次长谈，两位老朋友终于＿＿，又像以前一样好了。
+冰释前嫌 | bīng shì - qián xián | to bury the hatchet | 像冰融化一样消除以前的怨恨 | 经过一次长谈，两位老朋友终于＿＿，又像以前一样好了。
 停火 | tíng huǒ | ceasefire | 停止交战 | 双方同意从明天开始＿＿，进行和平谈判。
-求同存异 | qiú tóng cún yì | to seek common ground | 找出共同点，保留不同意见 | 双方本着＿＿的精神，达成了协议。 | 各让一步
-各让一步 | gè ràng yí bù | each side gives a little | 双方都退了些，互相妥协 | 只要大家＿＿，问题就能解决。
+求同存异 | qiú tóng - cún yì | to seek common ground | 找出共同点，保留不同意见 | 双方本着＿＿的精神，达成了协议。 | 各让一步
+各让一步 | gè ràng - yí bù | each side gives a little | 双方都退了些，互相妥协 | 只要大家＿＿，问题就能解决。
 `,
   },
   {
@@ -545,9 +545,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 戳穿 | chuō chuān | to expose (a lie) | 揭露，说穿 | 他的谎话很快就被＿＿了。
 透明 | tòu míng | transparent | 能看透的；公开的 | 政府的财政收支应该公开＿＿，让人民监督。
 公开 | gōng kāi | open, public; to make public | 不隐蔽的；使大家都知道 | 这次招聘的结果会在网上＿＿。
-暗箱操作 | àn xiāng cāo zuò | under-the-table dealing | 不公开地、私下里处理应该公开的事 | 招标要公开进行，防止＿＿。
-真相大白 | zhēn xiàng dà bái | the truth comes out | 事情的真实情况完全清楚了 | 经过调查，事情终于＿＿。
-蒙在鼓里 | méng zài gǔ lǐ | kept in the dark | 比喻被瞒着，不知道真实情况 | 大家都知道了，只有他还被＿＿。
+暗箱操作 | àn xiāng / cāo zuò | under-the-table dealing | 不公开地、私下里处理应该公开的事 | 招标要公开进行，防止＿＿。
+真相大白 | zhēn xiàng - dà bái | the truth comes out | 事情的真实情况完全清楚了 | 经过调查，事情终于＿＿。
+蒙在鼓里 | méng zài - gǔ lǐ | kept in the dark | 比喻被瞒着，不知道真实情况 | 大家都知道了，只有他还被＿＿。
 `,
   },
   {
@@ -555,8 +555,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 松弛 | sōng chí | slack, lax | 不紧张，不严格 | 运动以后，全身的肌肉都＿＿下来了。
 废弛 | fèi chí | to fall into neglect | 制度等因为不执行而失去作用 | 工厂的管理制度长期＿＿，机器坏了也没有人修。
-一张一弛 | yì zhāng yì chí | alternation of work and rest | 比喻工作和休息合理安排 | 学习要＿＿，光学习不休息，效率反而不高。
-张弛有度 | zhāng chí yǒu dù | to strike a balance | 紧张和放松安排得恰当 | 这位导演讲故事＿＿，影片节奏非常好。 | 一张一弛
+一张一弛 | yì zhāng - yì chí | alternation of work and rest | 比喻工作和休息合理安排 | 学习要＿＿，光学习不休息，效率反而不高。
+张弛有度 | zhāng chí - yǒu dù | to strike a balance | 紧张和放松安排得恰当 | 这位导演讲故事＿＿，影片节奏非常好。 | 一张一弛
 阻挠 | zǔ náo | to obstruct | 阻止，故意设法使不能顺利进行 | 他们想尽办法＿＿这项工程，可是没有成功。
 挠头 | náo tóu | to scratch one's head; troublesome | 用手指抓头，形容事情难办 | 这道题真让人＿＿，我想了一个小时也没想出来。
 收紧 | shōu jǐn | to tighten | 使变紧，变严 | 由于物价上涨，政府开始＿＿贷款政策。 | 放宽
@@ -591,7 +591,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 借贷 | jiè dài | to borrow or lend money | 借钱或者把钱借给别人 | 银行的主要业务之一就是＿＿。
 还清 | huán qīng | to pay off | 全部还完 | 他工作了十年，终于＿＿了买房子的贷款。
 本息 | běn xī | principal and interest | 本金和利息 | 这笔贷款三年后要连＿＿一起还给银行。
-分期付款 | fēn qī fù kuǎn | to pay in instalments | 把钱分成几次付清 | 这台电脑可以＿＿，每个月付三百元，一年付完。
+分期付款 | fēn qī / fù kuǎn | to pay in instalments | 把钱分成几次付清 | 这台电脑可以＿＿，每个月付三百元，一年付完。
 典当 | diǎn dàng | to pawn | 把东西押给当铺换钱 | 他急需用钱，只好把祖传的手表拿去＿＿。
 当铺 | dàng pù | pawnshop | 收东西作抵押、借钱给人的店 | 以前人们缺钱时，常常把值钱的东西送到＿＿换钱。
 `,
@@ -603,12 +603,12 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 窘迫 | jiǒng pò | in straits; embarrassed | 非常穷困；十分为难 | 被大家看着，他一时说不出话来，样子十分＿＿。
 阔绰 | kuò chuò | lavish, free-spending | 花钱多，排场大 | 他出手很＿＿，一顿饭就花了好几千元。
 手头紧 | shǒu tóu jǐn | short of cash | 暂时缺少钱 | 这个月＿＿，等发了工资再买新手机吧。
-入不敷出 | rù bù fū chū | to spend more than one earns | 收入不够支出 | 他每个月花的比挣的多，常常＿＿。 | 手头紧
-节衣缩食 | jié yī suō shí | to scrimp and save | 省吃省穿，非常节省 | 父母＿＿，把钱都用在了孩子的教育上。
-挥金如土 | huī jīn rú tǔ | to spend money like water | 花钱像撒土一样，形容非常浪费 | 他中了大奖以后＿＿，没过两年就把钱花光了。
+入不敷出 | rù bù - fū chū | to spend more than one earns | 收入不够支出 | 他每个月花的比挣的多，常常＿＿。 | 手头紧
+节衣缩食 | jié yī - suō shí | to scrimp and save | 省吃省穿，非常节省 | 父母＿＿，把钱都用在了孩子的教育上。
+挥金如土 | huī jīn - rú tǔ | to spend money like water | 花钱像撒土一样，形容非常浪费 | 他中了大奖以后＿＿，没过两年就把钱花光了。
 腰包 | yāo bāo | purse, pocket | 钱包，也指个人的钱 | 这次聚会的钱，都是从他自己的＿＿里出的。
-慷慨解囊 | kāng kǎi jiě náng | to give generously | 大方地拿出钱来帮助别人 | 听说那个孩子病了，邻居们纷纷＿＿。
-一贫如洗 | yì pín rú xǐ | penniless | 穷得什么都没有 | 一场大火烧掉了他的房子，他一下子变得＿＿。
+慷慨解囊 | kāng kǎi - jiě náng | to give generously | 大方地拿出钱来帮助别人 | 听说那个孩子病了，邻居们纷纷＿＿。
+一贫如洗 | yì pín - rú xǐ | penniless | 穷得什么都没有 | 一场大火烧掉了他的房子，他一下子变得＿＿。
 `,
   },
   {
@@ -619,11 +619,11 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 兜售 | dōu shòu | to peddle | 到处找人推销 | 有人在车站门口向游客＿＿假手表。
 叫卖 | jiào mài | to hawk | 大声招呼人来买 | 早上，菜市场里到处都是＿＿声。
 清仓 | qīng cāng | clearance | 把仓库里的货全部卖掉 | 冬天快过去了，商店开始＿＿处理冬天的衣服。
-薄利多销 | bó lì duō xiāo | small profits, quick returns | 每件赚得少，但卖得多 | 这家小店靠＿＿，生意越做越大。
+薄利多销 | bó lì - duō xiāo | small profits, quick returns | 每件赚得少，但卖得多 | 这家小店靠＿＿，生意越做越大。
 跳楼价 | tiào lóu jià | rock-bottom price | 低得不能再低的价钱 | 商店门口写着：“全场＿＿，一件十元！”
 大减价 | dà jiǎn jià | big sale | 价钱大幅度降低 | 年底商场＿＿，很多东西都打五折。 | 甩卖
 摆摊 | bǎi tān | to set up a stall | 在路边摆放货物出售 | 他每天晚上在夜市＿＿卖小吃。
-货真价实 | huò zhēn jià shí | genuine goods at a fair price | 东西不是假的，要的钱也公道 | 这家老店的东西＿＿，几十年来一直很受欢迎。
+货真价实 | huò zhēn - jià shí | genuine goods at a fair price | 东西不是假的，要的钱也公道 | 这家老店的东西＿＿，几十年来一直很受欢迎。
 `,
   },
   {
@@ -690,15 +690,15 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Weights and Haggling", "斤两和掂量"],
     data: `
 斤 | jīn | jin (half a kilogram) | 重量单位，五百克 | 一＿＿苹果是五百克。
-斤斤计较 | jīn jīn jì jiào | to haggle over every ounce | 对很小的事情也过分地计较 | 朋友之间不要为了一点小钱＿＿。
+斤斤计较 | jīn jīn - jì jiào | to haggle over every ounce | 对很小的事情也过分地计较 | 朋友之间不要为了一点小钱＿＿。
 掂量 | diān liang | to weigh in the hand; to consider | 用手估计轻重；考虑 | 他把西瓜拿在手里＿＿了一下，说：“这个大约有十斤。”
 公斤 | gōng jīn | kilogram | 重量单位，一千克 | 这袋米重十＿＿。
-半斤八两 | bàn jīn bā liǎng | six of one and half a dozen of the other | 比喻两个人一样，不相上下 | 他们俩的成绩＿＿，谁也不比谁好多少。
-缺斤短两 | quē jīn duǎn liǎng | to give short weight | 卖东西时少给分量 | 市场管理人员检查了每个摊位，防止有人＿＿。
+半斤八两 | bàn jīn - bā liǎng | six of one and half a dozen of the other | 比喻两个人一样，不相上下 | 他们俩的成绩＿＿，谁也不比谁好多少。
+缺斤短两 | quē jīn - duǎn liǎng | to give short weight | 卖东西时少给分量 | 市场管理人员检查了每个摊位，防止有人＿＿。
 称重 | chēng zhòng | to weigh | 用秤称出重量 | 水果要先＿＿，再到收银台付钱。
 毛重 | máo zhòng | gross weight | 货物连同包装的重量 | 这箱货的＿＿是二十公斤，净重是十八公斤。 | 净重
 净重 | jìng zhòng | net weight | 去掉包装以后货物本身的重量 | 这袋饼干的＿＿是五百克，不包括袋子的重量。
-一分钱一分货 | yì fēn qián yì fēn huò | you get what you pay for | 价钱高，东西就好 | 这件衣服虽然贵，但是质量很好，真是＿＿。
+一分钱一分货 | yì / fēn / qián / yì / fēn / huò | you get what you pay for | 价钱高，东西就好 | 这件衣服虽然贵，但是质量很好，真是＿＿。
 `,
   },
   {
@@ -712,7 +712,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 跌幅 | diē fú | size of a fall | 下跌的幅度 | 这只股票今天下跌了百分之五，是今年＿＿最大的一天。
 回落 | huí luò | to fall back | 上升以后又下降 | 油价上涨了一个月，最近开始＿＿。
 走势 | zǒu shì | trend | 发展的方向 | 专家认为，明年的房价＿＿会比较平稳。
-萎靡不振 | wěi mǐ bú zhèn | listless, in the doldrums | 精神不好，没有活力 | 市场＿＿，很多商店的生意都不好。
+萎靡不振 | wěi mǐ - bú zhèn | listless, in the doldrums | 精神不好，没有活力 | 市场＿＿，很多商店的生意都不好。
 增值 | zēng zhí | to appreciate, to add value | 价值增加 | 这套房子买了十年，已经＿＿了很多。
 `,
   },
@@ -755,9 +755,9 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 榨取 | zhà qǔ | to squeeze, to extort | 用压迫的手段取得 | 那个工厂主用低工资＿＿工人的血汗。 | 压榨
 压榨 | yā zhà | to press; to exploit | 用力压出汁；剥削 | 这台机器专门用来＿＿花生，做成花生油。
 暴利 | bào lì | huge profits | 用不正当手段在短时间里得到的大量利润 | 这些假药成本很低，卖假药的人从中获得了＿＿。
-不义之财 | bú yì zhī cái | ill-gotten gains | 用不正当手段得到的钱财 | 他从来不拿＿＿，一辈子清清白白。
-坐收渔利 | zuò shōu yú lì | to profit from others' quarrel | 利用别人的矛盾得到好处 | 两家公司争得两败俱伤，第三家公司却＿＿。
-中饱私囊 | zhōng bǎo sī náng | to line one's pockets | 把经手的钱财非法地放进自己的口袋 | 他利用职务把公款＿＿，最后被判了刑。
+不义之财 | bú yì - zhī cái | ill-gotten gains | 用不正当手段得到的钱财 | 他从来不拿＿＿，一辈子清清白白。
+坐收渔利 | zuò shōu - yú lì | to profit from others' quarrel | 利用别人的矛盾得到好处 | 两家公司争得两败俱伤，第三家公司却＿＿。
+中饱私囊 | zhōng bǎo - sī náng | to line one's pockets | 把经手的钱财非法地放进自己的口袋 | 他利用职务把公款＿＿，最后被判了刑。
 大肆 | dà sì | wantonly | 毫无顾忌地 | 这家公司＿＿宣传自己的产品，可是质量并不好。
 `,
   },
@@ -773,7 +773,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 查封 | chá fēng | to seal up (by authorities) | 检查后贴上封条，禁止使用 | 这家卖假药的商店被有关部门＿＿了。
 追缴 | zhuī jiǎo | to recover (money owed) | 命令补交 | 税务部门向这家公司＿＿了三百万元税款。
 走私 | zǒu sī | to smuggle | 违反法律偷偷运送货物进出国境 | 海关查获了一批＿＿的手机。
-囤积居奇 | tún jī jū qí | to hoard for profit | 把货物大量收藏起来，等价钱高时再卖 | 灾情发生后，有些商人＿＿，把粮价提得很高。
+囤积居奇 | tún jī - jū qí | to hoard for profit | 把货物大量收藏起来，等价钱高时再卖 | 灾情发生后，有些商人＿＿，把粮价提得很高。
 `,
   },
   {
@@ -782,8 +782,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 储户 | chǔ hù | depositor | 在银行存钱的人 | 银行要保护＿＿的存款安全。
 销户 | xiāo hù | to close an account | 取消账户 | 这张银行卡很久不用了，他去银行办理了＿＿。
 网银 | wǎng yín | online banking | 网上银行 | 现在用＿＿转账，不用去银行排队了。
-零存整取 | líng cún zhěng qǔ | regular savings deposit | 每月存一点，到期一次取出 | 她每个月存五百元，办的是＿＿，一年后一起取出来。
-自动取款机 | zì dòng qǔ kuǎn jī | cash machine | 能自动取钱的机器 | 晚上银行关门了，他到＿＿取了钱。
+零存整取 | líng cún - zhěng qǔ | regular savings deposit | 每月存一点，到期一次取出 | 她每个月存五百元，办的是＿＿，一年后一起取出来。
+自动取款机 | zì dòng / qǔ kuǎn jī | cash machine | 能自动取钱的机器 | 晚上银行关门了，他到＿＿取了钱。
 存单 | cún dān | certificate of deposit | 银行存款的凭证 | 定期存款到期以后，要带着＿＿和身份证去银行取钱。
 挂失 | guà shī | to report a loss | 丢了证件等以后向有关部门登记 | 银行卡丢了，要马上打电话＿＿。
 利滚利 | lì gǔn lì | compound interest | 利息又生利息 | 借了这种贷款，＿＿，几年后要还的钱比借的多很多。
@@ -794,13 +794,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["The Economy", "经济形势"],
     data: `
-经济危机 | jīng jì wēi jī | economic crisis | 经济生活中突然出现的严重困难 | 一九二九年的＿＿使很多工厂倒闭，大量工人失业。
-通货紧缩 | tōng huò jǐn suō | deflation | 物价普遍持续下降 | 发生＿＿的时候，物价不断下降，人们反而不愿意花钱。
-经济周期 | jīng jì zhōu qī | business cycle | 经济从繁荣到衰退再到复苏的循环 | 繁荣、衰退、萧条、复苏，是一个完整的＿＿。
+经济危机 | jīng jì / wēi jī | economic crisis | 经济生活中突然出现的严重困难 | 一九二九年的＿＿使很多工厂倒闭，大量工人失业。
+通货紧缩 | tōng huò / jǐn suō | deflation | 物价普遍持续下降 | 发生＿＿的时候，物价不断下降，人们反而不愿意花钱。
+经济周期 | jīng jì / zhōu qī | business cycle | 经济从繁荣到衰退再到复苏的循环 | 繁荣、衰退、萧条、复苏，是一个完整的＿＿。
 内需 | nèi xū | domestic demand | 国内的需求 | 政府希望通过扩大＿＿，让国内的人多消费。 | 外需
 外需 | wài xū | foreign demand | 外国对本国商品的需求 | 由于＿＿减少，很多出口工厂的订单少了。
 拉动 | lā dòng | to drive, to boost | 带动，使增长 | 旅游业的发展＿＿了当地经济。
-供过于求 | gōng guò yú qiú | supply exceeds demand | 供应的多，需要的少 | 今年苹果大丰收，市场上＿＿，价格下降了。
+供过于求 | gōng guò - yú qiú | supply exceeds demand | 供应的多，需要的少 | 今年苹果大丰收，市场上＿＿，价格下降了。
 过热 | guò rè | overheating | 经济增长太快，超过了正常水平 | 为了防止经济＿＿，政府提高了贷款利率。
 软着陆 | ruǎn zhuó lù | soft landing | 经济平稳地放慢速度，没有引起大的震动 | 政府希望经济增长的速度慢慢降下来，实现＿＿。
 降息 | jiàng xī | to cut interest rates | 降低利率 | 中央银行宣布＿＿，鼓励企业借钱发展。

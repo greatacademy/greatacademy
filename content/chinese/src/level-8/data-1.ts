@@ -169,15 +169,15 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Neighbours", "街坊邻里"],
     data: `
 街坊 | jiē fang | neighbours | 住在附近的人家 | 我们在这条胡同住了二十年，和＿＿们都很熟。 | 左邻右舍
-左邻右舍 | zuǒ lín yòu shè | the people next door | 住在左右两边和周围的人家 | 王大妈为人热心，＿＿有什么困难都愿意找她。 | 街坊
-挨家挨户 | āi jiā āi hù | from door to door | 一家一家地，一户也不落下 | 社区工作人员＿＿地通知大家明天停水。
+左邻右舍 | zuǒ lín - yòu shè | the people next door | 住在左右两边和周围的人家 | 王大妈为人热心，＿＿有什么困难都愿意找她。 | 街坊
+挨家挨户 | āi jiā - āi hù | from door to door | 一家一家地，一户也不落下 | 社区工作人员＿＿地通知大家明天停水。
 业主 | yè zhǔ | owner (of a flat or property) | 房子等财产的主人 | 这栋楼的＿＿们开会讨论要不要装电梯。
 坊间 | fāng jiān | among the people, word on the street | 民间，街头巷尾 | ＿＿流传着很多关于这座老桥的故事。
 牌坊 | pái fāng | memorial archway | 古代为纪念人或事建的门形建筑 | 村口立着一座石头＿＿，上面刻着几个大字。
-远亲不如近邻 | yuǎn qīn bù rú jìn lín | a neighbour near is better than a relative far away | 住隔壁的人家比千里之外的家族成员更能帮上忙 | 半夜孩子发烧，是邻居开车送去医院的，真是＿＿。
-守望相助 | shǒu wàng xiāng zhù | to look out for one another | 邻里之间互相照看、互相帮助 | 这个小区的居民＿＿，谁家有事大家都来帮忙。
+远亲不如近邻 | yuǎn qīn / bù rú / jìn lín | a neighbour near is better than a relative far away | 住隔壁的人家比千里之外的家族成员更能帮上忙 | 半夜孩子发烧，是邻居开车送去医院的，真是＿＿。
+守望相助 | shǒu wàng - xiāng zhù | to look out for one another | 邻里之间互相照看、互相帮助 | 这个小区的居民＿＿，谁家有事大家都来帮忙。
 热心肠 | rè xīn cháng | a warm heart; a warm-hearted person | 愿意帮助别人的性格，或有这种性格的人 | 李叔叔是个＿＿，常常帮邻居修自行车。
-社区服务 | shè qū fú wù | community services | 为社区居民提供的各种帮助 | 这家＿＿中心为老人提供理发、送饭等帮助。
+社区服务 | shè qū / fú wù | community services | 为社区居民提供的各种帮助 | 这家＿＿中心为老人提供理发、送饭等帮助。
 `,
   },
   {
@@ -191,8 +191,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 帮扶 | bāng fú | to help and support | 帮助和扶持有困难的人 | 这些大学生长期＿＿山区的孩子学习英语。
 提携 | tí xié | to guide and promote (a junior) | 在事业上帮助后辈 | 他能有今天的成绩，离不开老师们的＿＿。
 携带 | xié dài | to carry (on one's person) | 随身带着 | 乘坐飞机时，不能＿＿太多的液体。
-伸出援手 | shēn chū yuán shǒu | to lend a helping hand | 主动去帮助别人 | 看到老人摔倒了，路过的人纷纷＿＿。
-互帮互助 | hù bāng hù zhù | to help each other | 你帮我，我帮你 | 同学们＿＿，全班的成绩都提高了。
+伸出援手 | shēn chū / yuán shǒu | to lend a helping hand | 主动去帮助别人 | 看到老人摔倒了，路过的人纷纷＿＿。
+互帮互助 | hù bāng - hù zhù | to help each other | 你帮我，我帮你 | 同学们＿＿，全班的成绩都提高了。
 `,
   },
   {
@@ -207,22 +207,22 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 动员 | dòng yuán | to mobilize | 发动大家参加某项活动 | 社区＿＿居民们一起打扫小区的卫生。 | 呼吁
 联名 | lián míng | jointly signed | 很多人一起签名 | 几十位家长＿＿写信，希望学校门口加装红绿灯。
 征集 | zhēng jí | to collect, to call for | 公开寻找并收集 | 图书馆正在＿＿老照片，准备办一个城市历史展览。
-公益广告 | gōng yì guǎng gào | public service announcement | 宣传公共道德、不为赚钱的广告 | 地铁里的这则＿＿提醒大家给老人让座。
+公益广告 | gōng yì / guǎng gào | public service announcement | 宣传公共道德、不为赚钱的广告 | 地铁里的这则＿＿提醒大家给老人让座。
 `,
   },
   {
     theme: ["A Thriving Place", "蓬勃兴旺"],
     data: `
 蓬勃 | péng bó | vigorous, booming | 繁荣，旺盛 | 近年来，社区里的各种兴趣小组＿＿发展。
-朝气蓬勃 | zhāo qì péng bó | full of youthful vigour | 有生气，有活力 | 操场上的年轻人＿＿，正在打篮球。 | 生机勃勃
-生机勃勃 | shēng jī bó bó | full of life | 充满生命力 | 春天来了，公园里的树木花草一片＿＿。 | 欣欣向荣 朝气蓬勃
-兴致勃勃 | xìng zhì bó bó | in high spirits | 兴趣很浓 | 孩子们＿＿地听老爷爷讲这条街的历史。
-欣欣向荣 | xīn xīn xiàng róng | flourishing | 草木长得旺盛；比喻事业兴旺发达 | 改造以后，这条老街的商店越开越多，一片＿＿的景象。 | 生机勃勃
+朝气蓬勃 | zhāo qì - péng bó | full of youthful vigour | 有生气，有活力 | 操场上的年轻人＿＿，正在打篮球。 | 生机勃勃
+生机勃勃 | shēng jī - bó bó | full of life | 充满生命力 | 春天来了，公园里的树木花草一片＿＿。 | 欣欣向荣 朝气蓬勃
+兴致勃勃 | xìng zhì - bó bó | in high spirits | 兴趣很浓 | 孩子们＿＿地听老爷爷讲这条街的历史。
+欣欣向荣 | xīn xīn - xiàng róng | flourishing | 草木长得旺盛；比喻事业兴旺发达 | 改造以后，这条老街的商店越开越多，一片＿＿的景象。 | 生机勃勃
 尤其 | yóu qí | especially | 特别 | 这里的冬天很冷，＿＿是晚上。 | 尤为
 尤为 | yóu wéi | particularly | 特别（用在两个字的形容词前） | 这个问题在老城区＿＿突出。 | 尤其
-热火朝天 | rè huǒ cháo tiān | in full swing | 场面热烈，情绪高涨 | 大家干得＿＿，一个上午就把公园打扫干净了。 | 红红火火
-红红火火 | hóng hóng huǒ huǒ | flourishing, prosperous | 兴旺，热闹 | 他们一家把小饭馆开得＿＿的。
-蒸蒸日上 | zhēng zhēng rì shàng | going from strength to strength | 一天比一天兴旺 | 他的小公司办得＿＿，员工已经有一百多人了。 | 红红火火
+热火朝天 | rè huǒ - cháo tiān | in full swing | 场面热烈，情绪高涨 | 大家干得＿＿，一个上午就把公园打扫干净了。 | 红红火火
+红红火火 | hóng hóng - huǒ huǒ | flourishing, prosperous | 兴旺，热闹 | 他们一家把小饭馆开得＿＿的。
+蒸蒸日上 | zhēng zhēng - rì shàng | going from strength to strength | 一天比一天兴旺 | 他的小公司办得＿＿，员工已经有一百多人了。 | 红红火火
 `,
   },
   {
@@ -237,7 +237,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 艰险 | jiān xiǎn | hardships and dangers | 困难和危险 | 登山队员们不怕＿＿，终于登上了山顶。 | 艰难
 悲哀 | bēi āi | sad, sorrowful | 伤心 | 一个人失去了梦想，是最大的＿＿。
 发愁 | fā chóu | to worry | 因为没有办法而担心 | 他正为找不到便宜的房子＿＿呢。
-愁眉苦脸 | chóu méi kǔ liǎn | a worried look | 很苦恼的样子 | 他考试没考好，一整天都＿＿的。
+愁眉苦脸 | chóu méi - kǔ liǎn | a worried look | 很苦恼的样子 | 他考试没考好，一整天都＿＿的。
 `,
   },
   {
@@ -250,7 +250,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 乞讨 | qǐ tǎo | to beg (for food or money) | 向别人要钱、要饭 | 城市里设立了救助站，帮助在街头＿＿的人。
 乞求 | qǐ qiú | to plead for | 低声下气地请求 | 他用＿＿的眼神看着妈妈，希望再玩一会儿。 | 哀求
 哀求 | āi qiú | to implore | 苦苦地请求 | 小狗在门外叫着，好像在＿＿主人让它进来。 | 乞求
-孤寡老人 | gū guǎ lǎo rén | elderly people with no family | 没有子女、配偶等亲人照顾的老人 | 社区为＿＿安装了紧急呼叫器。
+孤寡老人 | gū guǎ / lǎo rén | elderly people with no family | 没有子女、配偶等亲人照顾的老人 | 社区为＿＿安装了紧急呼叫器。
 多寡 | duō guǎ | amount, number | 多少 | 捐款不论＿＿，都是一份心意。
 善举 | shàn jǔ | charitable deed | 善良的行为 | 他把奖金全部捐给了学校，这一＿＿感动了很多人。
 `,
@@ -261,9 +261,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 愤怒 | fèn nù | anger; angry | 非常生气 | 听说有人往河里倒垃圾，村民们非常＿＿。 | 气愤
 气愤 | qì fèn | indignant | 生气，不满 | 他说话不算数，让大家很＿＿。 | 愤怒
 公愤 | gōng fèn | public outrage | 大众的愤怒 | 这家工厂偷偷排放污水，引起了＿＿。 | 愤怒
-愤愤不平 | fèn fèn bù píng | aggrieved and resentful | 觉得不公平而很生气 | 他觉得这次比赛的结果不公平，一直＿＿。
+愤愤不平 | fèn fèn - bù píng | aggrieved and resentful | 觉得不公平而很生气 | 他觉得这次比赛的结果不公平，一直＿＿。
 悲愤 | bēi fèn | grief and indignation | 伤心又愤怒 | 看到被大火烧光的森林，他心中充满了＿＿。 | 愤怒
-发愤图强 | fā fèn tú qiáng | to work hard to make good | 下定决心，努力向上 | 他从小家里穷，于是＿＿，终于考上了大学。
+发愤图强 | fā fèn - tú qiáng | to work hard to make good | 下定决心，努力向上 | 他从小家里穷，于是＿＿，终于考上了大学。
 仇恨 | chóu hèn | hatred | 强烈的恨 | 这部小说告诉我们，＿＿只会带来更多的痛苦。
 记仇 | jì chóu | to bear a grudge | 把别人对自己不好的事一直记在心里 | 他从不＿＿，吵完架第二天就和好了。
 敌意 | dí yì | hostility | 不友好的想法 | 新来的猫对家里的狗充满了＿＿。 | 仇恨
@@ -281,7 +281,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 起哄 | qǐ hòng | to jeer, to make trouble for fun | 一群人胡闹，或者故意开玩笑打扰别人 | 他上台唱歌时，台下有几个同学在＿＿。 | 嚷嚷
 哄骗 | hǒng piàn | to cheat with lies | 用假话骗人 | 有人打电话＿＿老人，说他的孙子出了事要汇钱。
 哄 | hǒng | to coax, to soothe | 用好话或行动让人高兴 | 妈妈好不容易才把哭闹的孩子＿＿睡了。
-哄堂大笑 | hōng táng dà xiào | the whole room bursts into laughter | 满屋子的人一齐乐得前仰后合 | 他的一句话让全班同学＿＿。
+哄堂大笑 | hōng táng - dà xiào | the whole room bursts into laughter | 满屋子的人一齐乐得前仰后合 | 他的一句话让全班同学＿＿。
 口角 | kǒu jué | a quarrel | 争吵 | 两位邻居因为一点小事发生了＿＿。
 `,
   },
@@ -307,12 +307,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 闯祸 | chuǎng huò | to get into trouble | 引出麻烦或事故 | 小猫又＿＿了，把桌上的花瓶推到了地上。
 闯入 | chuǎng rù | to burst into | 突然进入 | 一只野猪＿＿了村民的菜地。
 插队 | chā duì | to jump the queue | 不按顺序排队，挤到前面去 | 大家都在排队买票，请不要＿＿。
-随地吐痰 | suí dì tǔ tán | to spit on the ground | 在公共场所随便吐口水 | 在公共场所＿＿，既不卫生，也会传播疾病。
-违章停车 | wéi zhāng tíng chē | illegal parking | 把车停在不允许停的地方 | 他把车停在了消防通道上，因为＿＿被罚了款。
+随地吐痰 | suí dì / tǔ tán | to spit on the ground | 在公共场所随便吐口水 | 在公共场所＿＿，既不卫生，也会传播疾病。
+违章停车 | wéi zhāng / tíng chē | illegal parking | 把车停在不允许停的地方 | 他把车停在了消防通道上，因为＿＿被罚了款。
 公德心 | gōng dé xīn | public-spiritedness | 遵守公共道德的意识 | 爱护公共设施是有＿＿的表现。
 不文明 | bù wén míng | uncivil | 不符合社会公德 | 在景区的墙上乱刻乱画是一种＿＿的行为。 | 破坏公物
-高空抛物 | gāo kōng pāo wù | throwing objects from a height | 从高楼上往下丢东西 | ＿＿非常危险，一个小小的苹果也可能砸伤路人。
-破坏公物 | pò huài gōng wù | damaging public property | 毁损大家共用的东西 | 在公园的椅子上乱刻名字，属于＿＿。 | 不文明
+高空抛物 | gāo kōng / pāo wù | throwing objects from a height | 从高楼上往下丢东西 | ＿＿非常危险，一个小小的苹果也可能砸伤路人。
+破坏公物 | pò huài / gōng wù | damaging public property | 毁损大家共用的东西 | 在公园的椅子上乱刻名字，属于＿＿。 | 不文明
 `,
   },
   {
@@ -324,9 +324,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 遮挡 | zhē dǎng | to block (light or view) | 挡在前面，使看不见或照不到 | 窗外的大树＿＿了阳光，屋里很暗。 | 遮盖
 遮盖 | zhē gài | to cover over | 从上面盖住 | 下了一夜的雪，白雪＿＿了整个院子。 | 掩盖 遮挡
 遮阳 | zhē yáng | to shade from the sun | 挡住太阳光 | 夏天出门最好戴一顶＿＿帽。
-掩耳盗铃 | yǎn ěr dào líng | to bury one's head in the sand | 比喻自己欺骗自己 | 把问题藏起来不去解决，只是＿＿。 | 掩人耳目
-掩人耳目 | yǎn rén ěr mù | to throw dust in people's eyes | 用假象骗人 | 他们换了个名字继续卖假货，不过是为了＿＿。 | 掩耳盗铃
-遮风挡雨 | zhē fēng dǎng yǔ | to give shelter | 让人免受恶劣天气侵袭；比喻保护 | 这间小屋虽然简陋，但能为过路人＿＿。
+掩耳盗铃 | yǎn ěr - dào líng | to bury one's head in the sand | 比喻自己欺骗自己 | 把问题藏起来不去解决，只是＿＿。 | 掩人耳目
+掩人耳目 | yǎn rén - ěr mù | to throw dust in people's eyes | 用假象骗人 | 他们换了个名字继续卖假货，不过是为了＿＿。 | 掩耳盗铃
+遮风挡雨 | zhē fēng - dǎng yǔ | to give shelter | 让人免受恶劣天气侵袭；比喻保护 | 这间小屋虽然简陋，但能为过路人＿＿。
 掩面 | yǎn miàn | to cover one's face | 用手挡住脸 | 听到这个消息，她＿＿哭了起来。
 `,
   },
@@ -340,9 +340,9 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 诱人 | yòu rén | tempting | 吸引人 | 面包店里传出＿＿的香味。
 盗贼 | dào zéi | robber | 偷东西或抢东西的人 | 警察很快抓到了偷走名画的＿＿。 | 窃贼
 窃贼 | qiè zéi | thief | 偷别人东西的人 | 小区装了摄像头以后，＿＿再也不敢来了。 | 盗贼
-做贼心虚 | zuò zéi xīn xū | to have a guilty conscience | 做了坏事怕别人知道 | 他一看见警察就跑，真是＿＿。
-上当受骗 | shàng dàng shòu piàn | to be taken in | 被人骗了 | 接到陌生电话要先核实，以免＿＿。
-防不胜防 | fáng bù shèng fáng | impossible to guard against | 想防也防不过来 | 骗子的手段越来越多，真让人＿＿。
+做贼心虚 | zuò zéi - xīn xū | to have a guilty conscience | 做了坏事怕别人知道 | 他一看见警察就跑，真是＿＿。
+上当受骗 | shàng dàng - shòu piàn | to be taken in | 被人骗了 | 接到陌生电话要先核实，以免＿＿。
+防不胜防 | fáng bù - shèng fáng | impossible to guard against | 想防也防不过来 | 骗子的手段越来越多，真让人＿＿。
 `,
   },
   {
@@ -352,12 +352,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 狭小 | xiá xiǎo | cramped | 地方小，不宽敞 | 一家五口住在＿＿的房间里。
 狭义 | xiá yì | narrow sense | 范围比较小的意思 | 从＿＿上讲，“文化”指的是文学、艺术等。 | 广义
 广义 | guǎng yì | broad sense | 范围比较大的意思 | ＿＿的“文化”包括人类创造的一切。 | 狭义
-以貌取人 | yǐ mào qǔ rén | to judge by appearances | 根据外表来判断人 | 不要＿＿，穿着简单的人也可能很有学问。
-另眼相看 | lìng yǎn xiāng kàn | to see in a new light | 用不同的眼光看待 | 他在比赛中表现出色，大家都对他＿＿。
+以貌取人 | yǐ mào - qǔ rén | to judge by appearances | 根据外表来判断人 | 不要＿＿，穿着简单的人也可能很有学问。
+另眼相看 | lìng yǎn - xiāng kàn | to see in a new light | 用不同的眼光看待 | 他在比赛中表现出色，大家都对他＿＿。
 排外 | pái wài | exclusive, hostile to outsiders | 排斥外来的人或事 | 这个小镇一点也不＿＿，很欢迎新来的居民。
 排斥 | pái chì | to reject, to keep out | 不接受，不让加入 | 新同学刚来时，不应该受到大家的＿＿。 | 排外
-坐井观天 | zuò jǐng guān tiān | to have a limited outlook | 比喻眼界小，见识少 | 不出去看看世界，就容易＿＿。 | 少见多怪
-少见多怪 | shǎo jiàn duō guài | the less one sees, the more one wonders | 阅历浅，碰到平常的事也觉得稀奇 | 这种手机在大城市很常见，你真是＿＿。
+坐井观天 | zuò jǐng - guān tiān | to have a limited outlook | 比喻眼界小，见识少 | 不出去看看世界，就容易＿＿。 | 少见多怪
+少见多怪 | shǎo jiàn - duō guài | the less one sees, the more one wonders | 阅历浅，碰到平常的事也觉得稀奇 | 这种手机在大城市很常见，你真是＿＿。
 `,
   },
   {
@@ -387,20 +387,20 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 损毁 | sǔn huǐ | to damage beyond use | 损坏到不能用 | 台风过后，村里很多房屋都有不同程度的＿＿。 | 毁坏
 销毁 | xiāo huǐ | to destroy (on purpose) | 把东西完全毁掉，让它不能再用 | 这批过期的药品已经被统一＿＿。
 毁约 | huǐ yuē | to break an agreement | 不遵守约定 | 对方突然＿＿，让公司损失了一大笔钱。
-前功尽弃 | qián gōng jìn qì | all previous efforts wasted | 以前的努力全部白费 | 都练了半年了，现在放弃的话，就＿＿了。
+前功尽弃 | qián gōng - jìn qì | all previous efforts wasted | 以前的努力全部白费 | 都练了半年了，现在放弃的话，就＿＿了。
 `,
   },
   {
     theme: ["Social Issues", "社会问题"],
     data: `
-弱势群体 | ruò shì qún tǐ | disadvantaged groups | 在社会中处于不利地位的人群 | 社会应该给予老人、残疾人等＿＿更多关心。
-无家可归 | wú jiā kě guī | homeless | 没有地方住 | 地震过后，很多人＿＿，只好住在帐篷里。
+弱势群体 | ruò shì / qún tǐ | disadvantaged groups | 在社会中处于不利地位的人群 | 社会应该给予老人、残疾人等＿＿更多关心。
+无家可归 | wú jiā - kě guī | homeless | 没有地方住 | 地震过后，很多人＿＿，只好住在帐篷里。
 流浪 | liú làng | to wander without a home | 没有固定的住处，到处漂泊 | 这只＿＿猫被一位好心人带回了家。
 救助站 | jiù zhù zhàn | relief shelter | 为生活没有着落的人提供帮助的地方 | 天冷了，＿＿的工作人员上街寻找需要帮助的人。
-网络暴力 | wǎng luò bào lì | online abuse | 在网上用语言攻击、伤害别人 | 在网上随便骂人、公开别人的隐私，都属于＿＿。
+网络暴力 | wǎng luò / bào lì | online abuse | 在网上用语言攻击、伤害别人 | 在网上随便骂人、公开别人的隐私，都属于＿＿。
 贫困户 | pín kùn hù | poor household | 生活困难的家庭 | 村里的＿＿靠养蜂过上了好日子。
 城中村 | chéng zhōng cūn | urban village | 城市里保留下来的旧村子 | 很多刚来城市打工的人住在租金便宜的＿＿里。
-外来人口 | wài lái rén kǒu | incoming population | 从外地来的人 | 这座城市的＿＿已经超过了本地人口。
+外来人口 | wài lái / rén kǒu | incoming population | 从外地来的人 | 这座城市的＿＿已经超过了本地人口。
 民生 | mín shēng | people's livelihood | 人民的生活 | 住房、教育、医疗都是关系到＿＿的大事。
 二手烟 | èr shǒu yān | second-hand smoke | 不吸烟的人吸入别人吐出的烟 | 吸烟不仅伤害自己，＿＿也会伤害身边的人。
 `,
@@ -410,15 +410,15 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Foundations and Steps", "基础和步骤"],
     data: `
 基础 | jī chǔ | foundation, basis | 事物发展的根本或起点 | 学好数学，首先要打好＿＿。 | 根基
-基础知识 | jī chǔ zhī shi | basic knowledge | 最根本、最先要学的东西 | 这本书介绍了天文学的＿＿，适合中学生阅读。 | 基础
-基础研究 | jī chǔ yán jiū | basic research | 探索自然规律、不直接追求应用的研究 | 很多改变生活的发明，都来自几十年前的＿＿。
-基础设施 | jī chǔ shè shī | infrastructure | 道路、水电、通信等公共设施 | 政府加大投入，改善了农村的道路、供水等＿＿。
+基础知识 | jī chǔ / zhī shi | basic knowledge | 最根本、最先要学的东西 | 这本书介绍了天文学的＿＿，适合中学生阅读。 | 基础
+基础研究 | jī chǔ / yán jiū | basic research | 探索自然规律、不直接追求应用的研究 | 很多改变生活的发明，都来自几十年前的＿＿。
+基础设施 | jī chǔ / shè shī | infrastructure | 道路、水电、通信等公共设施 | 政府加大投入，改善了农村的道路、供水等＿＿。
 地基 | dì jī | foundations (of a building) | 建筑物下面打的基础 | 盖高楼之前，要先把＿＿打牢。 | 根基
 根基 | gēn jī | roots, foundation | 根本，基础 | 这家老店能开一百多年，诚信是它的＿＿。 | 地基 基石 基础
 基石 | jī shí | cornerstone | 作为基础的石头；比喻事物的根本 | 教育是一个国家发展的＿＿。 | 根基 基础
 步骤 | bù zhòu | step, procedure | 事情进行的顺序 | 做实验要严格按照＿＿进行。
 骤然 | zhòu rán | suddenly | 突然 | 一进山洞，气温＿＿下降。
-由浅入深 | yóu qiǎn rù shēn | from the simple to the complex | 从容易的到难的 | 这套教材＿＿，很适合初学者。
+由浅入深 | yóu qiǎn - rù shēn | from the simple to the complex | 从容易的到难的 | 这套教材＿＿，很适合初学者。
 `,
   },
   {
@@ -428,7 +428,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 详尽 | xiáng jìn | exhaustive | 详细完备，没有遗漏 | 这份报告提供了＿＿的数据。 | 详细 详实
 详实 | xiáng shí | full and accurate | 又详细又真实 | 这本传记资料＿＿，写得很可信。 | 详尽
 详情 | xiáng qíng | details | 详细的情况 | 活动＿＿请看学校网站上的通知。
-详略得当 | xiáng lüè dé dàng | well judged in what to dwell on | 该详细的详细，该简略的简略 | 这篇作文＿＿，重点很突出。
+详略得当 | xiáng lüè - dé dàng | well judged in what to dwell on | 该详细的详细，该简略的简略 | 这篇作文＿＿，重点很突出。
 仔细 | zǐ xì | careful | 细心 | 交卷之前，请再＿＿检查一遍。 | 细致
 细致 | xì zhì | meticulous | 细心周到 | 她做事非常＿＿，从来不出错。 | 仔细
 彻底 | chè dǐ | thorough | 一直到底，完全 | 这次大扫除把教室＿＿打扫了一遍。 | 透彻 仔细
@@ -440,12 +440,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Special, Rare and Broad", "特殊、罕见和广泛"],
     data: `
 特殊 | tè shū | special | 不同于一般 | 这种花需要＿＿的照顾，用普通的土种不活。
-殊途同归 | shū tú tóng guī | different roads to the same end | 走不同的路到达同一个地方 | 他们用了不同的方法，却得出了相同的结论，可谓＿＿。
+殊途同归 | shū tú - tóng guī | different roads to the same end | 走不同的路到达同一个地方 | 他们用了不同的方法，却得出了相同的结论，可谓＿＿。
 悬殊 | xuán shū | widely different | 差别很大 | 两队实力＿＿，比赛结果没有一点悬念。
 罕见 | hǎn jiàn | rare | 很少碰到 | 这是一种＿＿的疾病，全世界只有几百个病例。 | 罕有
 罕有 | hǎn yǒu | seldom seen | 很少有 | 今年冬天出现了几十年＿＿的大雪。 | 罕见
 稀罕 | xī han | rare; to set store by | 少见的；喜欢，看重 | 谁＿＿你的东西！我自己有。
-人迹罕至 | rén jì hǎn zhì | rarely visited | 很少有人去 | 科学家在＿＿的深山里发现了一种新植物。
+人迹罕至 | rén jì - hǎn zhì | rarely visited | 很少有人去 | 科学家在＿＿的深山里发现了一种新植物。
 广泛 | guǎng fàn | wide-ranging | 范围大，普遍 | 这本书的读者很＿＿，从小学生到老人都爱看。 | 宽泛
 宽泛 | kuān fàn | broad, loose | 涉及的面宽，不具体 | 这个题目太＿＿了，最好缩小范围。 | 空泛 广泛
 空泛 | kōng fàn | vague and empty | 内容空洞，不具体 | 文章要有具体的例子，不能只讲＿＿的道理。 | 宽泛
@@ -459,7 +459,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 踪迹 | zōng jì | traces, tracks | 行动留下的痕迹 | 雪地上留下了小动物的＿＿。 | 踪影
 踪影 | zōng yǐng | sign, trace (usually in the negative) | 看得见的形象，多用于否定 | 找了半天，还是不见小狗的＿＿。 | 踪迹
 失踪 | shī zōng | to go missing | 下落不明 | 那架＿＿多年的飞机终于找到了。
-无影无踪 | wú yǐng wú zōng | without a trace | 一点痕迹也没有 | 太阳一出来，雾就消失得＿＿。
+无影无踪 | wú yǐng - wú zōng | without a trace | 一点痕迹也没有 | 太阳一出来，雾就消失得＿＿。
 溯源 | sù yuán | to trace to the source | 往上游寻找水的源头；比喻探求根源 | 扫一扫包装上的码，就能＿＿这包大米的产地。
 摘录 | zhāi lù | to take extracts | 选择一部分记下来 | 他在笔记本上＿＿了书中的好句子。 | 摘抄
 摘抄 | zhāi chāo | to copy out (passages) | 选择一部分抄下来 | 老师让我们每天＿＿一段优美的文字。 | 摘录
@@ -474,7 +474,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 纲要 | gāng yào | programme, essentials | 主干内容的简明提示 | 学校公布了未来五年的发展＿＿。 | 大纲
 综述 | zōng shù | review (of the literature) | 综合叙述 | 他写了一篇关于城市交通研究的＿＿，总结了近十年的成果。
 选题 | xuǎn tí | choice of topic | 选择研究或写作的题目 | 好的＿＿是论文成功的一半。
-开题报告 | kāi tí bào gào | research proposal | 研究开始前说明研究计划的报告 | 研究生要先通过＿＿，才能正式开始研究。
+开题报告 | kāi tí / bào gào | research proposal | 研究开始前说明研究计划的报告 | 研究生要先通过＿＿，才能正式开始研究。
 结题 | jié tí | to conclude a project | 课题完成并通过检查 | 这个课题研究了三年，今年终于＿＿了。
 立项 | lì xiàng | to approve a project | 正式确定某个项目 | 这个研究项目去年＿＿，获得了五十万元的经费。
 经费 | jīng fèi | funds | 做事需要的钱 | 由于缺少＿＿，这项研究不得不停了下来。 | 资助
@@ -485,7 +485,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Tools of Mathematics", "数学工具"],
     data: `
 函数 | hán shù | function | 一个量随另一个量变化的对应关系 | 中学数学里，＿＿的图像可以是一条直线，也可以是一条曲线。
-一次函数 | yī cì hán shù | linear function | 图像为直线、形如 y=kx+b 的对应关系 | ＿＿的图像是一条直线。 | 函数
+一次函数 | yī cì / hán shù | linear function | 图像为直线、形如 y=kx+b 的对应关系 | ＿＿的图像是一条直线。 | 函数
 自变量 | zì biàn liàng | independent variable | 会引起别的量变化的量 | 在研究温度对植物生长的影响时，温度是＿＿。 | 因变量
 因变量 | yīn biàn liàng | dependent variable | 随着别的量变化的量 | 在研究温度对植物生长的影响时，植物的高度是＿＿。
 坐标 | zuò biāo | coordinates | 确定点的位置的一组数 | 在地图上，用经度和纬度可以确定一个地方的＿＿。
@@ -502,13 +502,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 贯穿 | guàn chuān | to run through | 从头到尾穿过 | 环保的理念＿＿了这本书的始终。
 连贯 | lián guàn | coherent | 前后接得上，不断开 | 这篇文章前后不＿＿，读起来很吃力。
 一贯 | yī guàn | consistent, all along | 一向如此 | 认真负责是他＿＿的工作作风。 | 一以贯之
-一以贯之 | yī yǐ guàn zhī | to stay true to one principle throughout | 用同个道理从头到尾串起来 | 这位科学家对真理的追求＿＿，几十年从未改变。 | 一贯
+一以贯之 | yī yǐ - guàn zhī | to stay true to one principle throughout | 用同个道理从头到尾串起来 | 这位科学家对真理的追求＿＿，几十年从未改变。 | 一贯
 贯彻 | guàn chè | to carry through | 彻底实现（方针、原则等） | 学校认真＿＿“安全第一”的原则。
 贯通 | guàn tōng | to link up | 连接相通 | 这条高速铁路全线＿＿以后，两个城市之间只要一个小时。
-融会贯通 | róng huì guàn tōng | to master thoroughly | 把各方面的知识融合起来，透彻理解 | 学知识不能死记硬背，要＿＿。
-全神贯注 | quán shén guàn zhù | with rapt attention | 精神完全集中 | 他＿＿地看着显微镜，连有人进来都没发现。 | 聚精会神
-聚精会神 | jù jīng huì shén | to concentrate hard | 集中注意力 | 同学们＿＿地听老师讲课。 | 全神贯注
-一心一意 | yī xīn yī yì | wholeheartedly | 心思只放在一件事上 | 退休以后，他＿＿地研究家乡的历史。 | 全神贯注 聚精会神
+融会贯通 | róng huì - guàn tōng | to master thoroughly | 把各方面的知识融合起来，透彻理解 | 学知识不能死记硬背，要＿＿。
+全神贯注 | quán shén - guàn zhù | with rapt attention | 精神完全集中 | 他＿＿地看着显微镜，连有人进来都没发现。 | 聚精会神
+聚精会神 | jù jīng - huì shén | to concentrate hard | 集中注意力 | 同学们＿＿地听老师讲课。 | 全神贯注
+一心一意 | yī xīn - yī yì | wholeheartedly | 心思只放在一件事上 | 退休以后，他＿＿地研究家乡的历史。 | 全神贯注 聚精会神
 `,
   },
   {
@@ -531,14 +531,14 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 颇为 | pō wéi | rather, quite | 很，相当 | 他对中国古代天文学＿＿了解。 | 颇有
 颇有 | pō yǒu | to have a good deal of | 有很多 | 这位老教授在植物学方面＿＿研究。 | 颇为
-人人皆知 | rén rén jiē zhī | known to all | 每个人都知道 | 地球围着太阳转，如今已是＿＿的常识。
-比比皆是 | bǐ bǐ jiē shì | to be found everywhere | 到处都是 | 在这个城市里，咖啡馆＿＿。
-皆大欢喜 | jiē dà huān xǐ | to the satisfaction of all | 大家都很高兴 | 问题解决了，双方都满意，真是＿＿。
+人人皆知 | rén rén - jiē zhī | known to all | 每个人都知道 | 地球围着太阳转，如今已是＿＿的常识。
+比比皆是 | bǐ bǐ - jiē shì | to be found everywhere | 到处都是 | 在这个城市里，咖啡馆＿＿。
+皆大欢喜 | jiē dà - huān xǐ | to the satisfaction of all | 大家都很高兴 | 问题解决了，双方都满意，真是＿＿。
 凡是 | fán shì | every, any | 只要是 | ＿＿参加比赛的同学，都可以得到一张证书。
 非凡 | fēi fán | extraordinary | 超过一般 | 这位科学家有着＿＿的想象力。 | 不同凡响
 平凡 | píng fán | ordinary | 平常 | 她只是一名＿＿的乡村教师，却影响了几代学生。
 凡人 | fán rén | ordinary mortal | 平常的人 | 我们都是＿＿，难免会犯错误。
-不同凡响 | bù tóng fán xiǎng | out of the ordinary | 不一般，很出色 | 这位年轻导演的第一部电影就＿＿，获了大奖。 | 非凡
+不同凡响 | bù tóng - fán xiǎng | out of the ordinary | 不一般，很出色 | 这位年轻导演的第一部电影就＿＿，获了大奖。 | 非凡
 `,
   },
   {
@@ -550,18 +550,18 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 弥补 | mí bǔ | to make up for | 把不够的地方补上 | 他利用暑假＿＿了落下的功课。 | 补救
 补救 | bǔ jiù | to remedy | 在出了问题以后想办法挽回 | 发现错误后要及时＿＿，不要等到问题更严重。 | 弥补
 弥漫 | mí màn | to fill the air | 烟、雾、气味等布满 | 清晨，山谷里＿＿着白雾。
-弥足珍贵 | mí zú zhēn guì | all the more precious | 非常宝贵 | 这些一百年前的照片＿＿，记录了城市当年的样子。
-填补空白 | tián bǔ kòng bái | to fill a gap | 补上原来没有的东西 | 这项研究成果＿＿，受到了同行的重视。
+弥足珍贵 | mí zú - zhēn guì | all the more precious | 非常宝贵 | 这些一百年前的照片＿＿，记录了城市当年的样子。
+填补空白 | tián bǔ / kòng bái | to fill a gap | 补上原来没有的东西 | 这项研究成果＿＿，受到了同行的重视。
 起步 | qǐ bù | to start out | 开始走；开始做 | 我国的这项技术虽然＿＿晚，但发展很快。
-初具规模 | chū jù guī mó | to take shape | 刚开始有一定的规模 | 经过三年的建设，这座科学城已经＿＿。
+初具规模 | chū jù / guī mó | to take shape | 刚开始有一定的规模 | 经过三年的建设，这座科学城已经＿＿。
 `,
   },
   {
     theme: ["Moments", "瞬间和暂时"],
     data: `
 瞬间 | shùn jiān | an instant | 极短的时间 | 相机记录下了闪电出现的那一＿＿。
-转瞬即逝 | zhuǎn shùn jí shì | gone in an instant | 一转眼就消失了 | 机会往往＿＿，要及时抓住。
-瞬息万变 | shùn xī wàn biàn | changing from moment to moment | 在极短的时间里变化很多 | 山里的天气＿＿，刚才还出着太阳，现在就下雨了。
+转瞬即逝 | zhuǎn shùn - jí shì | gone in an instant | 一转眼就消失了 | 机会往往＿＿，要及时抓住。
+瞬息万变 | shùn xī - wàn biàn | changing from moment to moment | 在极短的时间里变化很多 | 山里的天气＿＿，刚才还出着太阳，现在就下雨了。
 片刻 | piàn kè | a moment | 很短的一段时间 | 他沉思了＿＿，然后回答了问题。
 暂时 | zàn shí | for the time being | 短时间内 | 他＿＿住在朋友家，下个月再找房子。 | 暂且
 暂且 | zàn qiě | for now | 先这样，以后再说 | 这个问题我们＿＿放一放，先讨论下一个。 | 暂时
@@ -575,13 +575,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Effort", "竭尽全力"],
     data: `
 竭力 | jié lì | to do one's utmost | 用尽全部力量 | 医生们＿＿抢救，病人终于脱离了危险。 | 竭尽全力
-竭尽全力 | jié jìn quán lì | to spare no effort | 把全部力量都用上 | 只要我们＿＿，就没有什么可后悔的。 | 竭力
-精疲力竭 | jīng pí lì jié | utterly exhausted | 精神和体力都用完了 | 爬了一天山，大家都＿＿了。 | 筋疲力尽
-筋疲力尽 | jīn pí lì jìn | worn out | 非常累，一点力气也没有了 | 搬完家，他累得＿＿，倒头就睡。 | 精疲力竭
+竭尽全力 | jié jìn - quán lì | to spare no effort | 把全部力量都用上 | 只要我们＿＿，就没有什么可后悔的。 | 竭力
+精疲力竭 | jīng pí - lì jié | utterly exhausted | 精神和体力都用完了 | 爬了一天山，大家都＿＿了。 | 筋疲力尽
+筋疲力尽 | jīn pí - lì jìn | worn out | 非常累，一点力气也没有了 | 搬完家，他累得＿＿，倒头就睡。 | 精疲力竭
 枯竭 | kū jié | to dry up, to run out | 水源干了；资源用完了 | 过度开采会让地下水＿＿。
 一番 | yī fān | a spell of (effort) | 一次，一回，多指花了时间和力气的 | 经过＿＿认真的准备，他的报告非常精彩。
-三番五次 | sān fān wǔ cì | again and again | 一次又一次 | 他＿＿地向导师请教，终于明白了这个问题。
-毛遂自荐 | máo suì zì jiàn | to put oneself forward | 自己推荐自己 | 实验室招助手，他＿＿，得到了这个机会。
+三番五次 | sān fān - wǔ cì | again and again | 一次又一次 | 他＿＿地向导师请教，终于明白了这个问题。
+毛遂自荐 | máo suì - zì jiàn | to put oneself forward | 自己推荐自己 | 实验室招助手，他＿＿，得到了这个机会。
 未遂 | wèi suì | unfulfilled | 没有达到目的 | 他出国留学的心愿＿＿，一直有些失落。
 心血 | xīn xuè | painstaking effort | 心思和精力 | 这本词典凝聚了他二十年的＿＿。
 `,
@@ -592,12 +592,12 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 纯粹 | chún cuì | pure; purely | 不含别的成分；完全 | 他学画画＿＿是出于兴趣，不是为了考试。
 精粹 | jīng cuì | the essence, the best | 最好的部分 | 这本书收集了中国古代诗歌的＿＿。
 国粹 | guó cuì | national treasure (of culture) | 一个国家文化中的精华 | 京剧被称为中国的＿＿。
-博大精深 | bó dà jīng shēn | broad and profound | 思想、学识广博高深 | 中国的书法艺术＿＿，值得用一生去学习。
-浩如烟海 | hào rú yān hǎi | vast as the ocean | 像大海一样广大，形容非常多 | 图书馆里的书＿＿，一辈子也读不完。
+博大精深 | bó dà - jīng shēn | broad and profound | 思想、学识广博高深 | 中国的书法艺术＿＿，值得用一生去学习。
+浩如烟海 | hào rú - yān hǎi | vast as the ocean | 像大海一样广大，形容非常多 | 图书馆里的书＿＿，一辈子也读不完。
 浩大 | hào dà | huge (of a project) | 规模非常大 | 修建三峡大坝是一项＿＿的工程。
 玄妙 | xuán miào | profound and subtle | 深奥微妙 | 宇宙起源的道理十分＿＿，很多问题至今没有答案。
 玄机 | xuán jī | hidden key, secret | 深奥的道理；藏着的秘密 | 这道题看起来简单，其实暗藏＿＿。
-惟妙惟肖 | wéi miào wéi xiào | true to life | 描写或模仿得非常像 | 他模仿各种鸟叫，学得＿＿。
+惟妙惟肖 | wéi miào - wéi xiào | true to life | 描写或模仿得非常像 | 他模仿各种鸟叫，学得＿＿。
 惟有 | wéi yǒu | only | 只有 | ＿＿坚持下去，才能看到成果。
 `,
   },
@@ -636,14 +636,14 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 授予 | shòu yǔ | to confer, to award | 正式给予（学位、称号等） | 这所大学＿＿他名誉博士学位。
 学术界 | xué shù jiè | academia | 从事学术研究的人和团体 | 这篇论文在＿＿引起了很大的反响。
-学术会议 | xué shù huì yì | academic conference | 研究人员交流成果的研讨活动 | 她下个月要去国外参加一个＿＿，报告自己的研究成果。
+学术会议 | xué shù / huì yì | academic conference | 研究人员交流成果的研讨活动 | 她下个月要去国外参加一个＿＿，报告自己的研究成果。
 跨学科 | kuà xué kē | interdisciplinary | 涉及两个以上的学科 | 研究气候变化是一项＿＿的工作，需要地理、化学等方面的专家合作。
-同行评议 | tóng háng píng yì | peer review | 由同一领域的专家评价研究成果 | 论文在发表之前，一般要经过＿＿。
+同行评议 | tóng háng / píng yì | peer review | 由同一领域的专家评价研究成果 | 论文在发表之前，一般要经过＿＿。
 期刊 | qī kān | periodical, journal | 定期出版的刊物 | 图书馆订阅了两百多种＿＿，有周刊也有月刊。
 专著 | zhuān zhù | monograph | 专门研究某一问题的著作 | 他花了十年时间，写成了一部研究宋代瓷器的＿＿。
-参考文献 | cān kǎo wén xiàn | references, bibliography | 写论著时引用过的书目和资料汇总 | 论文的最后要列出＿＿。
+参考文献 | cān kǎo / wén xiàn | references, bibliography | 写论著时引用过的书目和资料汇总 | 论文的最后要列出＿＿。
 抄袭 | chāo xí | to plagiarize | 把别人的作品当成自己的 | 他的文章被发现＿＿了别人的研究，被取消了发表。
-学术不端 | xué shù bù duān | academic misconduct | 在研究中违反学术规范的行为 | 抄袭、伪造数据都属于＿＿。
+学术不端 | xué shù / bù duān | academic misconduct | 在研究中违反学术规范的行为 | 抄袭、伪造数据都属于＿＿。
 `,
   },
   // Unit 3: Industry and Farming.
@@ -659,7 +659,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 茎 | jīng | stem | 植物连着根和叶的部分 | 植物的＿＿把根吸收的水分送到叶子上。 | 茎秆
 茎秆 | jīng gǎn | stalk (of a crop) | 庄稼的茎 | 这种新品种小麦的＿＿又短又粗，不怕大风。 | 茎
 块茎 | kuài jīng | tuber | 土豆那样长在地下、储存养分的肥大部分 | 土豆吃的部分其实是植物的＿＿，不是根。
-颗粒无收 | kē lì wú shōu | not a grain harvested | 一点收成也没有 | 那年大旱，很多地方的庄稼＿＿。
+颗粒无收 | kē lì - wú shōu | not a grain harvested | 一点收成也没有 | 那年大旱，很多地方的庄稼＿＿。
 `,
   },
   {
@@ -703,8 +703,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 歉收 | qiàn shōu | poor harvest | 收成不好 | 由于干旱，这个地区的小麦＿＿了。
 秋收 | qiū shōu | autumn harvest | 秋天收获庄稼 | ＿＿时节，田野里到处是收玉米的人。 | 农忙
 农忙 | nóng máng | busy farming season | 农活多的时候 | 过去，农村学校在＿＿时节会放几天假，让孩子们帮家里干活。 | 秋收
-五谷丰登 | wǔ gǔ fēng dēng | a bumper harvest | 各种粮食都获得丰收 | 过年时，很多农家在门上贴着“＿＿”四个大字。
-风调雨顺 | fēng tiáo yǔ shùn | favourable weather | 风雨适时，适合庄稼生长 | 今年＿＿，庄稼长得特别好。
+五谷丰登 | wǔ gǔ - fēng dēng | a bumper harvest | 各种粮食都获得丰收 | 过年时，很多农家在门上贴着“＿＿”四个大字。
+风调雨顺 | fēng tiáo - yǔ shùn | favourable weather | 风雨适时，适合庄稼生长 | 今年＿＿，庄稼长得特别好。
 `,
   },
   {
@@ -727,14 +727,14 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 大棚 | dà péng | (plastic) greenhouse | 用塑料薄膜搭起来、种蔬菜的温室 | 冬天，＿＿里的黄瓜照样长得很好。
 反季节 | fǎn jì jié | out of season | 不在平常的季节 | 有了大棚，人们冬天也能吃到＿＿蔬菜。
-无土栽培 | wú tǔ zāi péi | soilless culture | 不用土，用营养液种植物 | ＿＿的蔬菜不种在地里，根泡在营养液中。
+无土栽培 | wú tǔ / zāi péi | soilless culture | 不用土，用营养液种植物 | ＿＿的蔬菜不种在地里，根泡在营养液中。
 牛棚 | niú péng | cowshed | 关耕田家畜的简易房 | 下雨了，他把牛赶进了＿＿。
 菜园 | cài yuán | vegetable garden | 种菜的园子 | 奶奶在屋后开了一小块＿＿，种了些青菜。
 菜农 | cài nóng | vegetable grower | 专门种白萝卜、青椒等出售的庄稼人 | 每天天不亮，＿＿就把新鲜的蔬菜运到城里。
 果农 | guǒ nóng | fruit grower | 种果树的农民 | 苹果成熟了，＿＿们忙着摘果子。
-有机农业 | yǒu jī nóng yè | organic farming | 不用化肥、农药的农业 | 这个农场发展＿＿，种菜不用化肥和农药。 | 生态农业
-生态农业 | shēng tài nóng yè | ecological farming | 保护环境、循环利用资源的农业 | 稻田里养鱼，鱼吃害虫，鱼粪肥田，这是一种＿＿。 | 有机农业
-智慧农业 | zhì huì nóng yè | smart farming | 用信息技术管理的农业 | 农民用手机就能控制大棚的温度，这就是＿＿。
+有机农业 | yǒu jī / nóng yè | organic farming | 不用化肥、农药的农业 | 这个农场发展＿＿，种菜不用化肥和农药。 | 生态农业
+生态农业 | shēng tài / nóng yè | ecological farming | 保护环境、循环利用资源的农业 | 稻田里养鱼，鱼吃害虫，鱼粪肥田，这是一种＿＿。 | 有机农业
+智慧农业 | zhì huì / nóng yè | smart farming | 用信息技术管理的农业 | 农民用手机就能控制大棚的温度，这就是＿＿。
 `,
   },
   {
@@ -794,7 +794,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 锻造 | duàn zào | to forge | 把金属加热后锤打成形 | 这把刀是工匠一锤一锤＿＿出来的。 | 打铁
 打铁 | dǎ tiě | to forge iron | 把烧红的铁锤打成器物 | 老人说，他十几岁就跟着师傅学＿＿。 | 锻造
 铁匠 | tiě jiang | blacksmith | 打铁的工匠 | 村口的＿＿铺里，常常传出叮叮当当的声音。
-炉火纯青 | lú huǒ chún qīng | to reach perfection | 比喻技术、学问达到了纯熟完美的地步 | 他做了四十年木工，手艺已经＿＿。
+炉火纯青 | lú huǒ - chún qīng | to reach perfection | 比喻技术、学问达到了纯熟完美的地步 | 他做了四十年木工，手艺已经＿＿。
 `,
   },
   {
@@ -803,7 +803,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 锤子 | chuí zi | hammer | 敲打东西的工具 | 他用＿＿把钉子钉进了木板。
 锤打 | chuí dǎ | to hammer | 用锤子打 | 铁匠把烧红的铁块反复＿＿。
 锤炼 | chuí liàn | to temper; to hone | 锻炼；反复推敲使精练 | 这篇文章的语言经过了作者的反复＿＿。 | 千锤百炼
-千锤百炼 | qiān chuí bǎi liàn | thoroughly tempered | 比喻经过多次的锻炼和考验 | 一位好的运动员，都是经过＿＿才成长起来的。 | 锤炼
+千锤百炼 | qiān chuí - bǎi liàn | thoroughly tempered | 比喻经过多次的锻炼和考验 | 一位好的运动员，都是经过＿＿才成长起来的。 | 锤炼
 钩子 | gōu zi | hook | 弯曲的挂东西的用具 | 门后有一个＿＿，可以挂衣服。 | 挂钩
 挂钩 | guà gōu | hook; to link (to) | 挂东西的钩子；建立联系 | 这家公司把员工的工资和工作成绩＿＿。 | 钩子
 鱼钩 | yú gōu | fishhook | 挂上鱼食、用来抓鱼的小钩子 | 他把＿＿抛进河里，耐心地等鱼上钩。
@@ -818,7 +818,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 木炭 | mù tàn | charcoal | 木头烧成的黑色燃料 | 过去冬天，有的人家用＿＿取暖。 | 炭火 煤炭 炉子
 煤炭 | méi tàn | coal | 从地下开采出来的黑色燃料 | 山西是中国重要的＿＿产地。
 炭火 | tàn huǒ | charcoal fire | 木炭烧起来的火 | 大家围着＿＿烤红薯，一边吃一边聊天。
-雪中送炭 | xuě zhōng sòng tàn | to help in time of need | 比喻在别人急需时给予帮助 | 在他最困难的时候，你借给他钱，真是＿＿。
+雪中送炭 | xuě zhōng - sòng tàn | to help in time of need | 比喻在别人急需时给予帮助 | 在他最困难的时候，你借给他钱，真是＿＿。
 锅炉 | guō lú | boiler | 烧水产生热水或蒸汽的设备 | 学校的＿＿房每天早上都烧好开水。
 炉子 | lú zi | stove | 用来做饭或取暖的设备 | 屋里生着＿＿，一点也不冷。 | 炭火
 采煤 | cǎi méi | coal mining | 开采地下的煤 | 现在很多煤矿都用机器＿＿，工人比过去安全多了。
@@ -883,8 +883,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 削减 | xuē jiǎn | to cut back | 减少 | 为了节约成本，公司＿＿了一半的广告费用。
 削弱 | xuē ruò | to weaken | 使变弱 | 一连几年的干旱，大大＿＿了这个地区的农业生产能力。
 合作社 | hé zuò shè | co-operative | 大家合在一起经营的组织 | 村民们成立了养蜂＿＿，统一销售蜂蜜。
-家庭农场 | jiā tíng nóng chǎng | family farm | 由一家人经营的农场 | 他们一家承包了三百亩地，办起了＿＿。 | 种粮大户
-种粮大户 | zhòng liáng dà hù | large-scale grain grower | 承包成片田地、产谷物很多的人家 | 他承包了一千多亩地，是村里有名的＿＿。 | 家庭农场
+家庭农场 | jiā tíng / nóng chǎng | family farm | 由一家人经营的农场 | 他们一家承包了三百亩地，办起了＿＿。 | 种粮大户
+种粮大户 | zhòng liáng / dà hù | large-scale grain grower | 承包成片田地、产谷物很多的人家 | 他承包了一千多亩地，是村里有名的＿＿。 | 家庭农场
 `,
   },
 ];

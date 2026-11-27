@@ -95,14 +95,16 @@ const INDEX: ReadonlyMap<string, readonly (Companion & { readonly level: number 
         const [word = "", pinyin = ""] = line.split(" | ");
         const chars = [...word];
         if (chars.length < 2) continue;
+        // A phrase marks the breaks between its words with / and - (see parseLevelWords).
+        const tokens = pinyin.split(" ").map((s) => s.normalize("NFC"));
         const syllables = spokenSyllables(
           word,
-          pinyin.split(" ").map((s) => s.normalize("NFC")),
+          tokens.filter((s) => s !== "/" && s !== "-"),
         );
         for (const [k, ch] of chars.entries()) {
           const key = `${ch} ${syllables[k]}`;
           const list = index.get(key) ?? [];
-          if (!list.some((c) => c.word === word)) list.push({ word, pinyin: joinPinyin(syllables), level: i + 1 });
+          if (!list.some((c) => c.word === word)) list.push({ word, pinyin: writtenWithBreaks(syllables, tokens), level: i + 1 });
           index.set(key, list);
         }
       }
@@ -124,4 +126,18 @@ export function companionOf(word: string, syllable: string, level: number): Comp
   if (!written) throw new Error(`level ${level} words: no other word reads ${word} ${syllable}`);
   const [phrase = "", pinyin = ""] = written.split(" | ");
   return { word: phrase, pinyin };
+}
+
+/** writtenWithBreaks writes spoken syllables in the parts a word line's tokens mark, each part joined (see joinPinyin). */
+function writtenWithBreaks(syllables: readonly string[], tokens: readonly string[]): string {
+  let out = "";
+  let part: string[] = [];
+  let at = 0;
+  for (const token of tokens) {
+    if (token === "/" || token === "-") {
+      out += joinPinyin(part) + (token === "/" ? " " : "-");
+      part = [];
+    } else part.push(syllables[at++] ?? token);
+  }
+  return out + joinPinyin(part);
 }

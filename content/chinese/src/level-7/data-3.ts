@@ -175,11 +175,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 奴隶 | nú lì | slave | 没有人身自由、被人当作财产买卖的人 | 在古罗马，＿＿可以被主人买卖，没有自由。 | 农奴
 奴隶主 | nú lì zhǔ | slave owner | 拥有奴隶的人 | ＿＿拥有奴隶，让他们干活却不给工钱。
-奴隶社会 | nú lì shè huì | slave society | 主人占有劳动者人身、可以买卖他们的历史阶段 | 在＿＿里，奴隶被当作财产，没有自由。
+奴隶社会 | nú lì / shè huì | slave society | 主人占有劳动者人身、可以买卖他们的历史阶段 | 在＿＿里，奴隶被当作财产，没有自由。
 农奴 | nóng nú | serf | 依附于土地、给主人种地的农民 | 中世纪的＿＿不能随便离开主人的土地。 | 奴隶
 奴役 | nú yì | to enslave | 把人当作奴隶使用 | 被＿＿的人没有自由，干了活也得不到报酬。
-原始社会 | yuán shǐ shè huì | primitive society | 人类最早的社会，人们一起劳动、一起分享食物 | 在＿＿里，人们用石头做工具，靠打猎和采集生活。
-封建社会 | fēng jiàn shè huì | feudal society | 地主拥有土地、农民给地主种地的社会 | 在＿＿里，大部分土地属于地主和贵族，农民要交很重的租。
+原始社会 | yuán shǐ / shè huì | primitive society | 人类最早的社会，人们一起劳动、一起分享食物 | 在＿＿里，人们用石头做工具，靠打猎和采集生活。
+封建社会 | fēng jiàn / shè huì | feudal society | 地主拥有土地、农民给地主种地的社会 | 在＿＿里，大部分土地属于地主和贵族，农民要交很重的租。
 封建 | fēng jiàn | feudal; old-fashioned | 君主把土地分给亲属和功臣的制度；思想陈旧 | 他的想法太＿＿了，竟然认为女孩子不用上学。
 部落 | bù luò | tribe | 由一些家族组成的集体 | 这个＿＿的人住在森林里，靠打猎生活。 | 氏族
 氏族 | shì zú | clan | 原始社会里有共同祖先的人组成的集体 | 一个＿＿的成员有共同的祖先，一起生活，一起劳动。 | 部落
@@ -227,7 +227,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 劳役 | láo yì | corvée, forced labour | 古代百姓被迫给国家干的没有报酬的活 | 修建长城的时候，很多百姓被叫去服＿＿。 | 兵役
 舰队 | jiàn duì | fleet | 由许多军舰组成的队伍 | 明朝时，一支很大的＿＿七次远航，到过非洲东部。
 军舰 | jūn jiàn | warship | 军队用的船 | 港口里停着好几条灰色的＿＿。 | 航空母舰
-航空母舰 | háng kōng mǔ jiàn | aircraft carrier | 甲板很长、能让战机起降的大型战船 | ＿＿很大，上面可以停几十架飞机。 | 军舰
+航空母舰 | háng kōng / mǔ jiàn | aircraft carrier | 甲板很长、能让战机起降的大型战船 | ＿＿很大，上面可以停几十架飞机。 | 军舰
 `,
   },
   {
@@ -299,7 +299,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 宋朝 | sòng cháo | the Song dynasty | 唐朝以后统一中国的朝代，有北宋和南宋 | 活字印刷术是在＿＿发明的。
 元朝 | yuán cháo | the Yuan dynasty | 蒙古族建立的朝代 | ＿＿是蒙古族建立的，首都在今天的北京。
 开国 | kāi guó | to found a state | 建立新的国家或朝代 | 汉朝的＿＿皇帝原来只是一个普通的小官。
-改朝换代 | gǎi cháo huàn dài | change of dynasty | 旧的朝代被新的朝代代替 | 中国历史上经历了很多次＿＿，每个朝代都留下了自己的文化。
+改朝换代 | gǎi cháo - huàn dài | change of dynasty | 旧的朝代被新的朝代代替 | 中国历史上经历了很多次＿＿，每个朝代都留下了自己的文化。
 在位 | zài wèi | to be on the throne | 正在做皇帝或国王 | 汉武帝＿＿五十四年，做了很多大事。
 继位 | jì wèi | to succeed to the throne | 接替前一个君主做皇帝或国王 | 老国王去世以后，他的大儿子＿＿当了国王。 | 登基
 登基 | dēng jī | to ascend the throne | 正式开始做皇帝 | 新皇帝＿＿的那天，全城的百姓都出来庆祝。 | 继位
@@ -326,13 +326,13 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 古希腊 | gǔ xī là | ancient Greece | 两千多年前爱琴海一带的文明，雅典是其中心 | 很多西方哲学思想都起源于＿＿。 | 古罗马
 古罗马 | gǔ luó mǎ | ancient Rome | 以台伯河边一座城为中心、建过庞大帝国的早期国家 | ＿＿人修了很多又长又直的大路，有的今天还能看到。
 金字塔 | jīn zì tǎ | pyramid | 古代埃及国王的坟墓 | ＿＿是用巨大的石块建成的，样子像汉字“金”。
-两河流域 | liǎng hé liú yù | Mesopotamia | 亚洲西部两条大河之间的地区 | ＿＿的人发明了最早的文字之一，把字刻在泥板上。
+两河流域 | liǎng hé / liú yù | Mesopotamia | 亚洲西部两条大河之间的地区 | ＿＿的人发明了最早的文字之一，把字刻在泥板上。
 古印度 | gǔ yìn dù | ancient India | 南亚的古代文明 | 佛教起源于＿＿。
 中世纪 | zhōng shì jì | the Middle Ages | 欧洲历史上大约从五世纪到十五世纪的时期 | 在欧洲＿＿，很多大教堂花了一百多年才建成。
-文艺复兴 | wén yì fù xīng | the Renaissance | 十四到十六世纪欧洲的思想文化运动 | ＿＿时期，意大利出现了许多伟大的画家。
+文艺复兴 | wén yì / fù xīng | the Renaissance | 十四到十六世纪欧洲的思想文化运动 | ＿＿时期，意大利出现了许多伟大的画家。
 新大陆 | xīn dà lù | the New World | 欧洲人对美洲的称呼 | 一四九二年以后，欧洲人把美洲叫做“＿＿”。
-工业革命 | gōng yè gé mìng | the Industrial Revolution | 十八世纪从英国开始的、用机器代替手工的大变革 | ＿＿以后，工厂里的机器代替了很多手工劳动。
-世界大战 | shì jiè dà zhàn | world war | 很多国家参加的世界范围的战争 | 二十世纪发生过两次＿＿，给人类带来了巨大的灾难。
+工业革命 | gōng yè / gé mìng | the Industrial Revolution | 十八世纪从英国开始的、用机器代替手工的大变革 | ＿＿以后，工厂里的机器代替了很多手工劳动。
+世界大战 | shì jiè / dà zhàn | world war | 很多国家参加的世界范围的战争 | 二十世纪发生过两次＿＿，给人类带来了巨大的灾难。
 `,
   },
   {
@@ -354,8 +354,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     theme: ["History in Everyday Words", "日常里的历史字"],
     data: `
 鼎力 | dǐng lì | with all one's strength | 很大的力量(多用于感谢) | 感谢各位朋友的＿＿相助。
-大名鼎鼎 | dà míng dǐng dǐng | famous | 名气很大 | 他就是那位＿＿的科学家，很多人都读过他的书。
-三足鼎立 | sān zú dǐng lì | a three-way balance | 三方力量平衡，互相对立 | 这个市场上三家大公司＿＿，谁也压不倒谁。
+大名鼎鼎 | dà míng - dǐng dǐng | famous | 名气很大 | 他就是那位＿＿的科学家，很多人都读过他的书。
+三足鼎立 | sān zú - dǐng lì | a three-way balance | 三方力量平衡，互相对立 | 这个市场上三家大公司＿＿，谁也压不倒谁。
 主宰 | zhǔ zǎi | master; to dominate | 掌握、支配；起决定作用的人或力量 | 我们要努力，做自己命运的＿＿。
 依仗 | yī zhàng | to rely on (backing) | 靠别人的势力 | 他＿＿父亲的权力，在公司里谁都不放在眼里。 | 仗着
 仗着 | zhàng zhe | to count on | 靠着某种条件，多用于不好的方面 | 他＿＿自己个子高，常常抢别人的东西。 | 依仗
@@ -369,7 +369,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["The Hundred Schools", "诸子百家"],
     data: `
-诸子百家 | zhū zǐ bǎi jiā | the Hundred Schools of Thought | 先秦时期各种思想派别的总称 | 春秋战国时期出现了＿＿，各种思想互相争论。
+诸子百家 | zhū zǐ - bǎi jiā | the Hundred Schools of Thought | 先秦时期各种思想派别的总称 | 春秋战国时期出现了＿＿，各种思想互相争论。
 老子 | lǎo zǐ | Laozi | 春秋时期的思想家，道家的创始人 | “道德经”相传是＿＿写的。
 庄子 | zhuāng zǐ | Zhuangzi | 战国时期道家的代表人物 | ＿＿曾经和朋友在桥上争论：鱼快乐不快乐？
 墨子 | mò zǐ | Mozi | 战国初期的思想家，墨家的创始人 | ＿＿主张“兼爱”，认为人们应该不分亲疏地互相爱护。
@@ -389,11 +389,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 诡辩 | guǐ biàn | sophistry | 表面上有理、其实歪曲事实的辩论 | 他说的话听起来有道理，其实是＿＿。
 辩证法 | biàn zhèng fǎ | dialectics | 从发展、联系的角度看问题的方法 | ＿＿认为，事物总是在变化发展的，不是一成不变的。
 范畴 | fàn chóu | category | 类型，范围 | 这个问题不属于数学的＿＿，而属于哲学。
-唯物主义 | wéi wù zhǔ yì | materialism | 认为物质第一、意识第二的哲学 | ＿＿认为世界是由物质构成的。 | 唯心主义
-唯心主义 | wéi xīn zhǔ yì | idealism | 认为意识第一、物质第二的哲学 | ＿＿认为意识比物质更根本。
+唯物主义 | wéi wù / zhǔ yì | materialism | 认为物质第一、意识第二的哲学 | ＿＿认为世界是由物质构成的。 | 唯心主义
+唯心主义 | wéi xīn / zhǔ yì | idealism | 认为意识第一、物质第二的哲学 | ＿＿认为意识比物质更根本。
 伦理学 | lún lǐ xué | ethics | 研究道德的学问 | ＿＿研究什么是善、什么是恶，人应该怎样做。
 神学 | shén xué | theology | 研究宗教道理的学问 | 中世纪欧洲的很多大学都有＿＿，研究基督教的道理。
-并行不悖 | bìng xíng bù bèi | to coexist without conflict | 同时进行，互不冲突 | 经济发展和保护环境可以＿＿。
+并行不悖 | bìng xíng - bù bèi | to coexist without conflict | 同时进行，互不冲突 | 经济发展和保护环境可以＿＿。
 `,
   },
   {
@@ -401,7 +401,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 伦理 | lún lǐ | moral principles | 人与人相处应该遵守的道理 | 用动物做实验引起了很多＿＿问题的讨论。 | 人伦
 人伦 | rén lún | human relations | 人与人之间的道德关系 | 古人认为，孝顺父母是最重要的＿＿。 | 伦理
-天伦之乐 | tiān lún zhī lè | the joys of family life | 家人团聚的快乐 | 春节时一家人团聚，老人享受着＿＿。
+天伦之乐 | tiān lún - zhī lè | the joys of family life | 家人团聚的快乐 | 春节时一家人团聚，老人享受着＿＿。
 宽恕 | kuān shù | to forgive | 原谅别人的过错 | 他真心地道了歉，最后得到了朋友的＿＿。
 忠恕 | zhōng shù | loyalty and consideration | 儒家的道德：对人忠诚，推己及人 | 孔子的学生说，老师的道理可以用“＿＿”两个字来概括。
 良知 | liáng zhī | conscience | 天生就知道是非善恶的心 | 一个有＿＿的人，不会做伤害别人的事。
@@ -418,9 +418,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 食欲 | shí yù | appetite | 想吃东西的感觉 | 他生病了，一点＿＿也没有。
 求知欲 | qiú zhī yù | thirst for knowledge | 想要得到知识的愿望 | 这个孩子的＿＿很强，什么都想知道。
 贪欲 | tān yù | greed | 想要更多、永远不满足的心 | 他被自己的＿＿害了，最后什么都失去了。 | 欲望
-随心所欲 | suí xīn suǒ yù | as one pleases | 想怎么做就怎么做 | 自由并不是＿＿，也要遵守规则。
-欲罢不能 | yù bà bù néng | unable to stop | 想停也停不下来 | 这本小说太好看了，我一读就＿＿。
-欲速则不达 | yù sù zé bù dá | haste makes waste | 想太快反而达不到目的 | 学语言要一步一步来，＿＿。
+随心所欲 | suí xīn - suǒ yù | as one pleases | 想怎么做就怎么做 | 自由并不是＿＿，也要遵守规则。
+欲罢不能 | yù bà - bù néng | unable to stop | 想停也停不下来 | 这本小说太好看了，我一读就＿＿。
+欲速则不达 | yù / sù / zé / bù / dá | haste makes waste | 想太快反而达不到目的 | 学语言要一步一步来，＿＿。
 戒备 | jiè bèi | to be on guard | 防备 | 他对陌生人很有＿＿，不轻易说出自己的地址。 | 戒心
 戒心 | jiè xīn | wariness | 防备的心 | 刚认识的时候，她对我有一点＿＿，后来我们才变成好朋友。 | 戒备
 警戒 | jǐng jiè | to be on alert | 防备危险，保持警惕 | 台风快来了，海边已经进入＿＿状态。 | 戒备
@@ -431,14 +431,14 @@ export const wordBatches3: readonly LevelWordBatch[] = [
     data: `
 谦逊 | qiān xùn | modest | 谦虚，不骄傲 | 他取得了很大的成就，却一直很＿＿。
 逊色 | xùn sè | inferior | 比不上 | 这部新电影比第一部＿＿多了。
-出言不逊 | chū yán bù xùn | to speak rudely | 说话没有礼貌，冒犯别人 | 他在会上＿＿，得罪了很多人。
+出言不逊 | chū yán - bù xùn | to speak rudely | 说话没有礼貌，冒犯别人 | 他在会上＿＿，得罪了很多人。
 狂妄 | kuáng wàng | arrogant | 极端自高自大 | 他刚赢了一场比赛，就＿＿地说自己是世界第一。 | 唯我独尊
 妄想 | wàng xiǎng | wishful thinking | 不可能实现的想法 | 不努力学习就想考第一，这简直是＿＿。
-胆大妄为 | dǎn dà wàng wéi | reckless | 没有顾忌地乱做坏事 | 这个小偷真是＿＿，白天就敢进屋偷东西。
+胆大妄为 | dǎn dà - wàng wéi | reckless | 没有顾忌地乱做坏事 | 这个小偷真是＿＿，白天就敢进屋偷东西。
 虚妄 | xū wàng | illusory | 不真实的 | 他后来发现，自己过去追求的名利都是＿＿的。
-唯我独尊 | wéi wǒ dú zūn | to think oneself above all | 认为只有自己最了不起 | 他总是一副＿＿的样子，从来不听别人的意见。 | 狂妄
-唯唯诺诺 | wéi wéi nuò nuò | submissive | 别人说什么都答应，没有主见 | 他在老板面前总是＿＿，不敢说出自己的想法。 | 唯命是从
-唯命是从 | wéi mìng shì cóng | to obey blindly | 别人怎么命令就怎么做 | 我们要有自己的判断，不能对别人＿＿。 | 唯唯诺诺
+唯我独尊 | wéi wǒ - dú zūn | to think oneself above all | 认为只有自己最了不起 | 他总是一副＿＿的样子，从来不听别人的意见。 | 狂妄
+唯唯诺诺 | wéi wéi - nuò nuò | submissive | 别人说什么都答应，没有主见 | 他在老板面前总是＿＿，不敢说出自己的想法。 | 唯命是从
+唯命是从 | wéi mìng - shì cóng | to obey blindly | 别人怎么命令就怎么做 | 我们要有自己的判断，不能对别人＿＿。 | 唯唯诺诺
 `,
   },
   {
@@ -447,11 +447,11 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 唯一 | wéi yī | only, sole | 只有一个 | 他是班里＿＿一个会说法语的学生。
 唯有 | wéi yǒu | only (if) | 只有 | ＿＿坚持下去，才能取得成功。 | 唯独
 唯独 | wéi dú | only, alone | 单单 | 大家都来了，＿＿他没有来。 | 唯有
-唯利是图 | wéi lì shì tú | to care only for profit | 只追求利益，别的什么都不顾 | 这家公司＿＿，卖的东西质量很差。
+唯利是图 | wéi lì - shì tú | to care only for profit | 只追求利益，别的什么都不顾 | 这家公司＿＿，卖的东西质量很差。
 诡计 | guǐ jì | trick, ruse | 欺骗人的坏主意 | 故事里的坏人想出了一个＿＿，但最后被聪明的小女孩识破了。
 诡异 | guǐ yì | eerie | 奇怪，让人不安 | 半夜里，空房子里传出了＿＿的声音。 | 邪门
 邪门 | xié mén | weird (colloquial) | 不正常，奇怪 | 真＿＿，我刚放在桌子上的手机怎么不见了？ | 诡异
-歪门邪道 | wāi mén xié dào | dishonest means | 不正当的方法 | 想成功要靠努力，不能走＿＿。
+歪门邪道 | wāi mén - xié dào | dishonest means | 不正当的方法 | 想成功要靠努力，不能走＿＿。
 无与伦比 | wú yǔ lún bǐ | incomparable | 没有能比得上的 | 站在山顶上看日出，那种美是＿＿的。
 妄言 | wàng yán | to talk rashly | 随便乱说 | 事情还没调查清楚，大家不要＿＿。
 `,
@@ -552,13 +552,13 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 灾祸 | zāi huò | disaster | 自然的或人为的灾害 | 这场大火是一个小烟头引起的＿＿。 | 祸害
 祸害 | huò hai | to do harm; bane | 引起灾难的人或事；损害 | 这些老鼠在田里＿＿庄稼，农民很头疼。 | 灾祸
 祸福 | huò fú | misfortune and fortune | 灾祸和幸福 | 古人说“＿＿相依”，好事和坏事可以互相转化。
-祸不单行 | huò bù dān xíng | misfortunes never come singly | 不幸的事接连发生 | 他刚丢了钱包，又摔伤了腿，真是＿＿。
-因祸得福 | yīn huò dé fú | a blessing in disguise | 因为遇到坏事反而得到好处 | 他没考上那所大学，却＿＿，在另一所学校找到了自己喜欢的专业。
-凶多吉少 | xiōng duō jí shǎo | more bad luck than good | 坏的可能性大 | 这么大的风浪，那条小船恐怕＿＿。
+祸不单行 | huò bù - dān xíng | misfortunes never come singly | 不幸的事接连发生 | 他刚丢了钱包，又摔伤了腿，真是＿＿。
+因祸得福 | yīn huò - dé fú | a blessing in disguise | 因为遇到坏事反而得到好处 | 他没考上那所大学，却＿＿，在另一所学校找到了自己喜欢的专业。
+凶多吉少 | xiōng duō - jí shǎo | more bad luck than good | 坏的可能性大 | 这么大的风浪，那条小船恐怕＿＿。
 忌讳 | jì huì | taboo | 因为风俗或习惯而避开的话或事 | 在中国，送礼时有一些＿＿，比如不送钟。
 讳言 | huì yán | to be unwilling to mention | 不敢或不愿说 | 不可＿＿，我们的工作中还存在很多问题。
-讳疾忌医 | huì jí jì yī | to hide one's faults | 怕别人知道自己的缺点而不愿改正 | 有了错误就要改正，不能＿＿。
-直言不讳 | zhí yán bù huì | to speak bluntly | 说话坦率，没有顾忌 | 他对我的文章＿＿地提出了很多批评。
+讳疾忌医 | huì jí - jì yī | to hide one's faults | 怕别人知道自己的缺点而不愿改正 | 有了错误就要改正，不能＿＿。
+直言不讳 | zhí yán - bù huì | to speak bluntly | 说话坦率，没有顾忌 | 他对我的文章＿＿地提出了很多批评。
 `,
   },
   {
@@ -567,9 +567,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 魄力 | pò lì | boldness | 做事果断的作风 | 新校长很有＿＿，一上任就做了很多改革。 | 气魄
 气魄 | qì pò | grandeur | 气势 | 长城非常雄伟，很有＿＿。 | 魄力
 体魄 | tǐ pò | physique | 身体和精力 | 经常锻炼可以让人拥有健康的＿＿。
-失魂落魄 | shī hún luò pò | distraught | 心神不定，非常慌张 | 他丢了重要的文件，整个下午都＿＿的。 | 魂不守舍
-魂不守舍 | hún bù shǒu shè | absent-minded | 精神不集中 | 他今天上课一直＿＿的，老师问他问题他都没听见。 | 失魂落魄
-惊心动魄 | jīng xīn dòng pò | thrilling | 使人感受很深、非常紧张 | 这是一场＿＿的比赛，直到最后一秒才分出胜负。
+失魂落魄 | shī hún - luò pò | distraught | 心神不定，非常慌张 | 他丢了重要的文件，整个下午都＿＿的。 | 魂不守舍
+魂不守舍 | hún bù - shǒu shè | absent-minded | 精神不集中 | 他今天上课一直＿＿的，老师问他问题他都没听见。 | 失魂落魄
+惊心动魄 | jīng xīn - dòng pò | thrilling | 使人感受很深、非常紧张 | 这是一场＿＿的比赛，直到最后一秒才分出胜负。
 胆小鬼 | dǎn xiǎo guǐ | coward | 胆子很小的人 | 别做＿＿，勇敢地上台说吧！
 机灵鬼 | jī ling guǐ | clever little one | 聪明灵活的人，多指孩子 | 这个小＿＿一下子就猜出了答案。
 鬼脸 | guǐ liǎn | funny face | 故意做出的滑稽的表情 | 弟弟对着镜子做了一个＿＿，把大家都逗笑了。
@@ -646,8 +646,8 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 婉转 | wǎn zhuǎn | sweet and lilting | 声音柔和动听 | 她的歌声很＿＿，像小鸟在唱歌。 | 婉约
 风格 | fēng gé | style | 作品表现出来的特点 | 这位画家的＿＿很特别，一看就知道是他画的。 | 笔调
 流派 | liú pài | school (of art) | 风格相同的一群作家或艺术家 | 中国画有很多＿＿，每个都有自己的特点。
-浪漫主义 | làng màn zhǔ yì | romanticism | 用丰富的想象表达理想的创作方法 | 李白的诗充满了＿＿色彩。
-现实主义 | xiàn shí zhǔ yì | realism | 真实地反映社会生活的创作方法 | 杜甫的诗真实地写出了百姓的苦难，是＿＿的代表。
+浪漫主义 | làng màn / zhǔ yì | romanticism | 用丰富的想象表达理想的创作方法 | 李白的诗充满了＿＿色彩。
+现实主义 | xiàn shí / zhǔ yì | realism | 真实地反映社会生活的创作方法 | 杜甫的诗真实地写出了百姓的苦难，是＿＿的代表。
 笔调 | bǐ diào | tone of writing | 文章的格调和情调 | 这篇散文用轻松的＿＿写了作者童年的生活。 | 风格
 文采 | wén cǎi | literary talent | 文章写得好的才华 | 他很有＿＿，写的信都像散文一样美。
 `,
@@ -670,15 +670,15 @@ export const wordBatches3: readonly LevelWordBatch[] = [
   {
     theme: ["Words from Classical Chinese", "文言词语"],
     data: `
-之乎者也 | zhī hū zhě yě | pedantic talk | 指说话、写文章喜欢用文言词 | 他说话总是＿＿的，大家都听不懂。
-岂有此理 | qǐ yǒu cǐ lǐ | outrageous | 哪有这样的道理 | 他借了我的书不还，还说是我的错，真是＿＿！
+之乎者也 | zhī hū - zhě yě | pedantic talk | 指说话、写文章喜欢用文言词 | 他说话总是＿＿的，大家都听不懂。
+岂有此理 | qǐ yǒu - cǐ lǐ | outrageous | 哪有这样的道理 | 他借了我的书不还，还说是我的错，真是＿＿！
 岂能 | qǐ néng | how could | 怎么能 | 大家都在努力工作，我＿＿一个人休息？
 乃至 | nǎi zhì | and even | 甚至 | 这个发现对中国＿＿整个世界都有重要意义。
 乃是 | nǎi shì | to be (formal) | 就是 | 诚实＿＿做人的根本。
 吾辈 | wú bèi | we, people like us | 我们这些人 | 保护传统文化，是＿＿的责任。
-亦步亦趋 | yì bù yì qū | to imitate slavishly | 别人怎么做就怎么做，没有自己的主张 | 学习写作不能对名家＿＿，要有自己的风格。
-知己知彼 | zhī jǐ zhī bǐ | know yourself and the other side | 了解自己也了解对方 | ＿＿，才能百战百胜。
-此起彼伏 | cǐ qǐ bǐ fú | to rise one after another | 这里起来，那里落下，连续不断 | 比赛开始了，观众的欢呼声＿＿。
+亦步亦趋 | yì bù - yì qū | to imitate slavishly | 别人怎么做就怎么做，没有自己的主张 | 学习写作不能对名家＿＿，要有自己的风格。
+知己知彼 | zhī jǐ - zhī bǐ | know yourself and the other side | 了解自己也了解对方 | ＿＿，才能百战百胜。
+此起彼伏 | cǐ qǐ - bǐ fú | to rise one after another | 这里起来，那里落下，连续不断 | 比赛开始了，观众的欢呼声＿＿。
 彼此 | bǐ cǐ | each other | 对方和自己 | 他们是多年的老朋友，＿＿都很了解。
 `,
   },
@@ -753,7 +753,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 应用文 | yìng yòng wén | practical writing | 日常生活和工作中用的文章，比如书信、通知 | 通知、请假条都属于＿＿。
 散文诗 | sǎn wén shī | prose poem | 不押韵、分段写、又富有韵味的短小作品 | ＿＿不押韵，形式像散文，内容却像诗。
 小品文 | xiǎo pǐn wén | short essay | 短小的散文 | 这本书收了作者写的五十篇＿＿，每篇都很短。
-报告文学 | bào gào wén xué | reportage | 真实地记录人物和经过的纪实作品 | 这部＿＿真实地记录了科学家们工作的故事。
+报告文学 | bào gào / wén xué | reportage | 真实地记录人物和经过的纪实作品 | 这部＿＿真实地记录了科学家们工作的故事。
 叙事诗 | xù shì shī | narrative poem | 讲一段经历的韵文 | “木兰诗”是一首有名的＿＿，讲了木兰替父从军的故事。
 `,
   },
@@ -767,9 +767,9 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 渲染 | xuàn rǎn | to play up | 用文字着力描写，突出气氛；用水墨或颜色涂抹 | 作者用了很多笔墨＿＿节日的热闹。
 排比 | pái bǐ | parallelism of three or more | 用三个以上结构相同的句子 | “我爱春天的花，我爱夏天的雨，我爱秋天的叶”用了＿＿的修辞手法。
 设问 | shè wèn | asking and answering | 先提问再自己回答的修辞 | “春天在哪里？春天在孩子们的眼睛里。”这句话用了＿＿。
-修辞手法 | xiū cí shǒu fǎ | rhetorical device | 修饰语言的方法，比如比喻、拟人 | 比喻和拟人是两种常见的＿＿。
-首尾呼应 | shǒu wěi hū yìng | beginning and end echoing | 文章开头和结尾互相照应 | 这篇文章开头写下雨，结尾也写下雨，做到了＿＿。
-承上启下 | chéng shàng qǐ xià | to link what comes before and after | 接住前面的内容，引出后面的内容 | 这一段在文章中起＿＿的作用。
+修辞手法 | xiū cí / shǒu fǎ | rhetorical device | 修饰语言的方法，比如比喻、拟人 | 比喻和拟人是两种常见的＿＿。
+首尾呼应 | shǒu wěi - hū yìng | beginning and end echoing | 文章开头和结尾互相照应 | 这篇文章开头写下雨，结尾也写下雨，做到了＿＿。
+承上启下 | chéng shàng - qǐ xià | to link what comes before and after | 接住前面的内容，引出后面的内容 | 这一段在文章中起＿＿的作用。
 `,
   },
   {
@@ -781,7 +781,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 汉赋 | hàn fù | Han rhapsody | 汉代流行的一种讲究文采的文体 | ＿＿是汉代最有代表性的文学形式。
 乐府 | yuè fǔ | yuefu | 汉代收集民歌的机构，也指这类诗 | 汉代设立了＿＿，专门收集民间的歌谣。
 元曲 | yuán qǔ | Yuan qu | 元代流行的戏曲和散曲 | 唐诗、宋词、＿＿是中国古代文学的三座高峰。
-唐宋八大家 | táng sòng bā dà jiā | the Eight Masters of Tang and Song | 韩愈、柳宗元、欧阳修、苏轼等著名古文作者 | 韩愈和欧阳修都属于＿＿。 | 白居易
+唐宋八大家 | táng sòng / bā / dà jiā | the Eight Masters of Tang and Song | 韩愈、柳宗元、欧阳修、苏轼等著名古文作者 | 韩愈和欧阳修都属于＿＿。 | 白居易
 白居易 | bái jū yì | Bai Juyi | 唐代诗人 | ＿＿的诗通俗易懂，据说连老奶奶都能听懂。
 陶渊明 | táo yuān míng | Tao Yuanming | 东晋诗人，喜欢写田园生活 | ＿＿辞官回家，写了很多田园诗。
 词牌 | cí pái | ci tune name | 填词用的曲调名 | “水调歌头”是一个＿＿的名字。
@@ -814,7 +814,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 书信 | shū xìn | letters | 信 | 他们几十年来一直用＿＿交流。
 随笔 | suí bǐ | informal essay | 随手写下的短文 | 他每天晚上都写一篇＿＿，记录自己的想法。
 回忆录 | huí yì lù | memoir | 回忆往事的文章或书 | 这位老科学家写了一本＿＿，讲他年轻时的经历。
-短篇小说 | duǎn piān xiǎo shuō | short story | 篇幅短的小说 | 这本书收了十篇＿＿，每篇只有几千字。
+短篇小说 | duǎn piān / xiǎo shuō | short story | 篇幅短的小说 | 这本书收了十篇＿＿，每篇只有几千字。
 `,
   },
   {
@@ -824,7 +824,7 @@ export const wordBatches3: readonly LevelWordBatch[] = [
 讥笑 | jī xiào | to sneer at | 嘲笑 | 不要＿＿那些犯了错误的同学。 | 讥讽
 讽刺 | fěng cì | satire; to satirize | 用夸张、比喻的方法揭露或批评 | 这部小说＿＿了社会上爱慕虚荣的人。 | 讥讽
 赏析 | shǎng xī | to appreciate and analyse | 欣赏并分析文学作品 | 今天的语文课，老师带我们＿＿了一首宋词。 | 品味
-文学评论 | wén xué píng lùn | literary criticism | 评价文学作品的文章或学问 | 他在大学里研究＿＿，专门分析小说。
+文学评论 | wén xué / píng lùn | literary criticism | 评价文学作品的文章或学问 | 他在大学里研究＿＿，专门分析小说。
 品味 | pǐn wèi | to savour | 仔细体会 | 好的诗要慢慢＿＿，才能体会它的美。 | 回味
 回味 | huí wèi | to recall with pleasure | 事后回想 | 这次旅行让我＿＿了很久。 | 品味
 生动 | shēng dòng | vivid | 有活力，能感动人 | 他讲故事讲得很＿＿，孩子们都听入迷了。

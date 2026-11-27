@@ -287,11 +287,11 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 砍伐 | kǎn fá | to fell (trees) | 用斧头、锯子放倒大树 | 森林被大量＿＿，很多动物失去了家。 | 砍
 灭绝 | miè jué | to become extinct | 完全没有了 | 很多年以前，恐龙就已经＿＿了。
 绝对 | jué duì | absolutely | 完全，一定 | 你放心，这件事我＿＿不告诉别人。
-野生动物 | yě shēng dòng wù | wildlife | 在自然里生活、不是人养的动物 | 这里不能打猎，因为要保护＿＿。 | 生物多样性
+野生动物 | yě shēng / dòng wù | wildlife | 在自然里生活、不是人养的动物 | 这里不能打猎，因为要保护＿＿。 | 生物多样性
 打猎 | dǎ liè | to hunt | 在野外捉野兽 | 过去这里的人靠＿＿生活。
 猎人 | liè rén | hunter | 专门在山林里捕野兽为生的 | 森林里住着一个老＿＿。
 珍稀 | zhēn xī | rare and precious | 少而宝贵 | 大熊猫是一种＿＿动物。
-生物多样性 | shēng wù duō yàng xìng | biodiversity | 地球上生物种类很多的情况 | 保护森林就是保护＿＿。 | 野生动物
+生物多样性 | shēng wù / duō yàng xìng | biodiversity | 地球上生物种类很多的情况 | 保护森林就是保护＿＿。 | 野生动物
 保护区 | bǎo hù qū | nature reserve | 保护动物和植物的地方 | 这个自然＿＿里生活着很多大熊猫。
 `,
   },
@@ -346,7 +346,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 玻璃 | bō li | glass | 透明的硬材料 | 窗户上的＿＿很干净。
 属于 | shǔ yú | to belong to | 是某一类的 | 塑料瓶＿＿可回收垃圾。
 金属 | jīn shǔ | metal | 铁、金这样的材料 | 铁和金都是＿＿。
-厨余垃圾 | chú yú lā jī | food waste | 吃剩的饭菜和果皮 | 西瓜皮是＿＿。
+厨余垃圾 | chú yú / lā jī | food waste | 吃剩的饭菜和果皮 | 西瓜皮是＿＿。
 其余 | qí yú | the rest | 别的 | 我们班有三个人去了，＿＿的同学都在家。
 业余 | yè yú | amateur; spare-time | 不是专业的；工作以外的 | 他是一个＿＿画家，平时在银行工作。
 埋 | mái | to bury | 放进土里盖上 | 小狗把骨头＿＿在了树下。
@@ -358,7 +358,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["A Changing Climate", "气候变化"],
     data: `
-全球变暖 | quán qiú biàn nuǎn | global warming | 地球的温度不断升高 | ＿＿让冰川变小，海平面升高。
+全球变暖 | quán qiú / biàn nuǎn | global warming | 地球的温度不断升高 | ＿＿让冰川变小，海平面升高。
 温室 | wēn shì | greenhouse | 种植物用的保暖的房子 | 冬天，农民在＿＿里种菜。
 排放 | pái fàng | to emit | 把废气、废水排出去 | 我们要减少二氧化碳的＿＿。
 节能 | jié néng | energy-saving | 节约能源 | 这种灯很＿＿，用电很少。
@@ -509,7 +509,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Apps and Devices", "应用和设备"],
     data: `
-智能手机 | zhì néng shǒu jī | smartphone | 可以上网、安装各种应用的移动电话 | 现在连老人也会用＿＿。 | 二维码
+智能手机 | zhì néng / shǒu jī | smartphone | 可以上网、安装各种应用的移动电话 | 现在连老人也会用＿＿。 | 二维码
 二维码 | èr wéi mǎ | QR code | 用手机扫的黑白方块图 | 用手机扫一下这个＿＿就可以付钱了。
 扫描 | sǎo miáo | to scan | 用机器把图或字读进电脑 | 请把这份文件＿＿一下，发到我的邮箱。 | 复印
 复印 | fù yìn | to photocopy | 照着原来的印一份 | 请帮我把护照＿＿两份。 | 扫描
@@ -524,7 +524,7 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
   {
     theme: ["Science and Research", "科学研究"],
     data: `
-人工智能 | rén gōng zhì néng | artificial intelligence | 让机器像人一样思考的技术 | 现在，＿＿已经可以帮助医生判断病情了。
+人工智能 | rén gōng / zhì néng | artificial intelligence | 让机器像人一样思考的技术 | 现在，＿＿已经可以帮助医生判断病情了。
 自动化 | zì dòng huà | automation | 机器自己完成工作 | 这家工厂实现了＿＿，只需要很少的工人。
 领域 | lǐng yù | field | 一定的范围 | 他是电脑＿＿的专家。
 模拟 | mó nǐ | to simulate | 照着真的做出来 | 科学家用电脑＿＿地震发生时的情况。
@@ -542,13 +542,13 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 高铁 | gāo tiě | high-speed rail | 速度很快的火车 | 坐＿＿从北京到上海只要四个多小时。
 充电宝 | chōng diàn bǎo | power bank | 能给手机充电的小电池 | 手机快没电了，你带＿＿了吗？
 流量 | liú liàng | mobile data | 手机上网用的数据 | 这个月的手机＿＿快用完了，我只能用无线网络。
-机器翻译 | jī qì fān yì | machine translation | 用电脑把一种语言自动转成另一种 | 现在的＿＿已经很准确了，但是有时候还会出错。
+机器翻译 | jī qì / fān yì | machine translation | 用电脑把一种语言自动转成另一种 | 现在的＿＿已经很准确了，但是有时候还会出错。
 刷卡 | shuā kǎ | to pay by card | 用卡付钱 | 这家店不收现金，只能＿＿。
 导航 | dǎo háng | navigation | 告诉人怎么走 | 开车的时候打开手机＿＿，就不会走错路。
 电子书 | diàn zǐ shū | e-book | 在电脑或手机上读的书 | 我喜欢看纸做的书，不太喜欢看＿＿。
 电动车 | diàn dòng chē | electric vehicle | 用电跑的车 | ＿＿不用油，没有尾气。
 钢笔 | gāng bǐ | fountain pen | 用墨水写字的笔 | 爷爷喜欢用＿＿写字。
-扫地机器人 | sǎo dì jī qì rén | robot vacuum | 自动清洁房间脚下的小装置 | 家里有了＿＿，打扫房间容易多了。
+扫地机器人 | sǎo dì / jī qì rén | robot vacuum | 自动清洁房间脚下的小装置 | 家里有了＿＿，打扫房间容易多了。
 `,
   },
   // Unit 5: Traditions and Customs.
@@ -680,10 +680,10 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 寿命 | shòu mìng | lifespan | 活的时间 | 现在人们的＿＿比过去长多了。
 笼子 | lóng zi | cage | 关鸟或动物的东西 | 他打开＿＿，把小鸟放走了。
 敬老 | jìng lǎo | to respect the elderly | 尊重和照顾老人 | 重阳节也是一个＿＿的节日。 | 尊老爱幼
-尊老爱幼 | zūn lǎo ài yòu | to respect the old and care for the young | 敬重长辈，关心孩子 | ＿＿是中国的传统美德。 | 敬老
-同舟共济 | tóng zhōu gòng jì | to pull together in hard times | 在困难的时候一起努力 | 遇到困难的时候，大家要＿＿。
+尊老爱幼 | zūn lǎo - ài yòu | to respect the old and care for the young | 敬重长辈，关心孩子 | ＿＿是中国的传统美德。 | 敬老
+同舟共济 | tóng zhōu - gòng jì | to pull together in hard times | 在困难的时候一起努力 | 遇到困难的时候，大家要＿＿。
 鞭子 | biān zi | whip | 赶马用的长条 | 马车上的人手里拿着一根＿＿。
-大吉大利 | dà jí dà lì | great good fortune | 非常吉利 | 春节的时候，人们常说“＿＿”，希望新的一年事事顺利。
+大吉大利 | dà jí - dà lì | great good fortune | 非常吉利 | 春节的时候，人们常说“＿＿”，希望新的一年事事顺利。
 剪彩 | jiǎn cǎi | to cut the ribbon | 新的地方开始使用时剪开红色的带子 | 新医院开业那天，市长来＿＿。
 `,
   },
@@ -818,9 +818,9 @@ export const wordBatchesA: readonly LevelWordBatch[] = [
 规章 | guī zhāng | regulations | 规定 | 每个员工都要遵守公司的＿＿制度。
 填空 | tián kòng | to fill in the blank | 在空的地方写上答案 | 这次考试有二十道＿＿题。
 市政府 | shì zhèng fǔ | city government | 管理城市的政府 | ＿＿决定在市中心建一个新公园。
-公共场所 | gōng gòng chǎng suǒ | public place | 大家都可以去的地方 | 在＿＿不能吸烟。
+公共场所 | gōng gòng / chǎng suǒ | public place | 大家都可以去的地方 | 在＿＿不能吸烟。
 盖子 | gài zi | lid | 罩在容器上面的东西 | 喝完水以后，记得把瓶子的＿＿盖好。
-公共服务 | gōng gòng fú wù | public services | 政府给大家提供的服务 | 图书馆、公园和医院都是＿＿的一部分。
+公共服务 | gōng gòng / fú wù | public services | 政府给大家提供的服务 | 图书馆、公园和医院都是＿＿的一部分。
 `,
   },
 ];

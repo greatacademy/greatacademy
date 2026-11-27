@@ -2,7 +2,9 @@
 // only with characters taught by its unit, each with a short sentence of those characters to fill.
 //
 // A line a word: `word | pinyin, a syllable each | meaning in English | meaning in Chinese | sentence with ＿＿ for the
-// word[ | words of the batch that could also fill the gap or mean nearly the same, kept apart from it]`. 一 and 不 are
+// word[ | words of the batch that could also fill the gap or mean nearly the same, kept apart from it]`. In the pinyin of
+// a phrase, / stands between two of its words and - between the halves of an idiom, as GB/T 16159 writes them; in the
+// last column, a word marked ≠ is not kept apart but offered first, the word of the batch most often taken for this one. 一 and 不 are
 // written in their own tones here; the words mark them in the tone said, as textbooks and the HSK lists do (see spokenSyllables).
 
 /** WordBatchData is a batch of level 1 words: its theme and its lines. */
@@ -139,12 +141,12 @@ export const wordBatches: readonly WordBatchData[] = [
 今天 | jīn tiān | today | 说话时的这一天 | ＿＿是星期一，明天是星期二。
 明天 | míng tiān | tomorrow | 今天的下一天 | 今天是星期一，＿＿是星期二。
 昨天 | zuó tiān | yesterday | 今天的前一天 | ＿＿是星期日，今天是星期一。
+前天 | qián tiān | the day before yesterday | 昨日的头一日 | 今天是星期三，＿＿是星期一。
+后天 | hòu tiān | the day after tomorrow | 明日的再下一日 | 今天是星期一，＿＿是星期三。
 星期 | xīng qī | week | 七天的时间 | 一个＿＿有七天。
 星期一 | xīng qī yī | Monday | 每周的头一天 | 星期日的下一天是＿＿。
+星期六 | xīng qī liù | Saturday | 周五的下一天 | 星期五的下一天是＿＿。
 星期日 | xīng qī rì | Sunday | 每周的最后一天 | 星期六的下一天是＿＿。
-天 | tiān | day | 一昼夜 | 一个星期有七＿＿。 | 日 年
-年 | nián | year | 十二个月的时间 | 我今＿＿十岁。 | 日
-月 | yuè | month | 一年的十二分之一 | 一年有十二个＿＿。
 日 | rì | day of the month | 一个月里的某一天 | 今天是五月一＿＿。
 `,
   },
@@ -153,44 +155,44 @@ export const wordBatches: readonly WordBatchData[] = [
     data: `
 点 | diǎn | o'clock | 表示整个钟头的时间单位 | 现在是下午三＿＿。
 分 | fēn | minute | 钟点下面的单位，六十个是一小时 | 现在是八点十＿＿。
-号 | hào | date (day of the month) | 一个月中的日子 | 今天是几月几＿＿？
+半 | bàn | half | 二分之一 | 现在是三点＿＿。
 现在 | xiàn zài | now | 这个时候 | ＿＿几点了？
 时候 | shí hou | time, moment | 一段钟点里的某一刻 | 你什么＿＿来？
-半 | bàn | half | 二分之一 | 现在是三点＿＿。
-早上 | zǎo shang | (early) morning | 天亮以后的一段时间 | ＿＿好！你今天几点起来的？
-前天 | qián tiān | the day before yesterday | 昨日的头一日 | 今天是星期三，＿＿是星期一。
-后天 | hòu tiān | the day after tomorrow | 明日的再下一日 | 今天是星期一，＿＿是星期三。
-每天 | měi tiān | every day | 天天 | 我＿＿早上六点起来。 | 前天 后天 现在
+早上 | zǎo shang | (early) morning | 天亮以后的一段时间 | ＿＿好！你今天几点起来的？ | 上午
+上午 | shàng wǔ | morning (before noon) | 天亮以后、吃中饭之前的那段时间 | 早上九点是＿＿九点。 | 早上
+下午 | xià wǔ | afternoon | 十二点以后到晚上 | 十五点是＿＿三点。
+晚上 | wǎn shang | evening | 太阳落山以后的时间 | 二十点是＿＿八点。
+起来 | qǐ lái | to get up | 由躺、坐而站 | 现在七点了，你要＿＿了！
 `,
   },
   {
-    theme: ["Before and After", "前后"],
+    theme: ["Last, Next and How Often", "上下和多久一次"],
     data: `
-上 | shàng | last; up | 位置在高处的；次序在前的 | ＿＿个月是三月，这个月是四月。
-下 | xià | next; down | 位置在低处的；次序在后的 | 这个月是四月，＿＿个月是五月。
-上午 | shàng wǔ | morning (before noon) | 天亮以后、吃中饭之前的那段时间 | 早上九点是＿＿九点。 | 晚上
-晚上 | wǎn shang | evening | 太阳落山以后的时间 | ＿＿好！你要去哪里？
-过 | guò | (marks past experience) | 表示曾经有这样的事 | 我见＿＿他的妈妈。 | 了
-了 | le | (marks completion) | 用在动词后，表示完成 | 我昨天见＿＿他。 | 过
-会 | huì | can (know how); will | 懂得怎样做；有可能 | 我妹妹三岁了，她＿＿叫爸爸妈妈了。 | 要 上午 晚上
-要 | yào | to want; to be going to | 希望得到；表示快发生 | 我＿＿去朋友家。 | 会 上午 晚上
-住 | zhù | to live, to stay | 长时间在某处生活 | 你＿＿在哪里？ | 会 要 上午 晚上
-周 | zhōu | week | 星期 | 一＿＿有七天。
+上 | shàng | last; up | 位置在高处的；次序在前的 | ＿＿个月是三月，这个月是四月。 | ≠下
+下 | xià | next; down | 位置在低处的；次序在后的 | 这个月是四月，＿＿个月是五月。 | ≠上
+天 | tiān | day | 一昼夜 | 一个星期有七＿＿。 | ≠周
+周 | zhōu | week | 星期 | 一＿＿有七天。 | ≠天
+每天 | měi tiān | every day | 天天 | 我＿＿早上六点起来。 | 有时候 很少 ≠每年
+每年 | měi nián | every year | 岁岁都有，一次不落 | ＿＿五月，我们都去爷爷家。 | 有时候
+有时候 | yǒu shí hou | sometimes | 有的时候 | 他不是每天都来，＿＿来。 | 很少 每年
+很少 | hěn shǎo | seldom | 不常 | 她不爱去朋友家，＿＿去。 | ≠好多
+一下 | yī xià | (briefly, once) | 表示做一次或时间短 | 请你来＿＿，好吗？
+好多 | hǎo duō | a lot of | 数目很大 | 他家有＿＿朋友。
 `,
   },
   {
     theme: ["Months and Years", "年和月"],
     data: `
+年 | nián | year | 十二个月的时间 | 我今＿＿十岁。
+月 | yuè | month | 一年的十二分之一 | 一年有十二个＿＿。
+号 | hào | date (day of the month) | 一个月中的日子 | 今天是几月几＿＿？
 今年 | jīn nián | this year | 说话时的这一年 | 我＿＿十岁，明年十一岁。
 明年 | míng nián | next year | 今年的下一年 | 我今年十岁，＿＿十一岁。
 去年 | qù nián | last year | 今年的前一年 | 我今年十岁，＿＿九岁。
-每年 | měi nián | every year | 岁岁都有，一次不落 | ＿＿五月，我们都去爷爷家。 | 今年 明年 去年 前年 后年
-下午 | xià wǔ | afternoon | 十二点以后到晚上 | ＿＿三点，我们在朋友家见。 | 星期六
-一月 | yī yuè | January | 一年的头一个月 | 十二月的下一个月是＿＿。
-十二月 | shí èr yuè | December | 一年的最后一个月 | 十一月的下一个月是＿＿。
 前年 | qián nián | the year before last | 比去岁还早一载的那个时候 | 我今年十岁，＿＿八岁。
 后年 | hòu nián | the year after next | 比明岁还晚一载的那个时候 | 我今年十岁，＿＿十二岁。
-星期六 | xīng qī liù | Saturday | 周五的下一天 | 星期五的下一天是＿＿。
+一月 | yī yuè | January | 一年的头一个月 | 十二月的下一个月是＿＿。
+十二月 | shí èr yuè | December | 一年的最后一个月 | 十一月的下一个月是＿＿。
 `,
   },
   {
@@ -576,9 +578,9 @@ export const wordBatches: readonly WordBatchData[] = [
 雨衣 | yǔ yī | raincoat | 下雨时穿的衣服 | 下雨了，你要穿＿＿。
 冷水 | lěng shuǐ | cold water | 温度低的水 | 天太热了，我想喝一杯＿＿。
 天天 | tiān tiān | every day | 每天 | 他＿＿早上都喝一杯牛奶。
-很少 | hěn shǎo | seldom | 不常 | 北京的春天＿＿下雨。 | 不太
+了 | le | (marks completion) | 用在动词后，表示完成 | 我昨天见＿＿他。
 不太 | bù tài | not very | 程度不高 | 今天＿＿冷，你不用多穿衣服。
-好多 | hǎo duō | a lot of | 很多 | 公园里有＿＿人。
+要 | yào | to want; to be going to | 希望得到；表示快发生 | 我＿＿去朋友家。 | 不太
 雪白 | xuě bái | snow-white | 像雪那样白 | 他的衣服是＿＿的。 | 红
 红 | hóng | red | 像血那样的颜色 | 中国新年的时候，很多东西都是＿＿的。
 `,
@@ -625,7 +627,7 @@ export const wordBatches: readonly WordBatchData[] = [
 打开 | dǎ kāi | to open | 使关着的东西开 | 请＿＿门。
 球 | qiú | ball | 圆形的、能滚动的东西 | 你带＿＿了吗？我们去打一会儿。
 唱 | chàng | to sing | 按照曲调发出声音 | 她＿＿得很好。
-有时候 | yǒu shí hou | sometimes | 有的时候 | 星期天我＿＿去公园，有的时候在家。
+过 | guò | (marks past experience) | 表示曾经有这样的事 | 这个电影我看＿＿，很好看。
 `,
   },
   {
@@ -651,10 +653,10 @@ export const wordBatches: readonly WordBatchData[] = [
 有用 | yǒu yòng | useful | 能起作用 | 这本书很＿＿。
 没事 | méi shì | it's nothing | 没有关系 | “对不起！”“＿＿。”
 不用 | bù yòng | no need | 用不着 | 明天＿＿上课，我们去玩吧。
-回去 | huí qù | to go back | 回到原来的地方去 | 太晚了，我要＿＿了。 | 起来 上去
-起来 | qǐ lái | to get up | 由躺、坐而站 | 早上七点了，你快＿＿！ | 上去
+回去 | huí qù | to go back | 回到原来的地方去 | 太晚了，我要＿＿了。 | 上去
+会 | huì | can (know how); will | 懂得怎样做；有可能 | 我妹妹三岁了，她＿＿叫爸爸妈妈了。 | 不用
 上去 | shàng qù | to go up | 从低处到高处去 | 他在楼上，我们＿＿吧。
-一下 | yī xià | (briefly, once) | 表示做一次或时间短 | 请等＿＿。
+住 | zhù | to live, to stay | 长时间在某处生活 | 你＿＿在哪里？
 时间 | shí jiān | time | 时光 | 我今天很忙，没有＿＿。
 `,
   },

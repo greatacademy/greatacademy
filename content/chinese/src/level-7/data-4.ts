@@ -227,7 +227,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 面料 | miàn liào | fabric | 做衣服表面用的布 | 这件衣服的＿＿是纯棉的，穿着很舒服。
 纺织 | fǎng zhī | spinning and weaving, textiles | 把棉、麻、丝等捻成线，再编成布 | 这个城市的＿＿业很发达，生产大量的布。
 羽绒服 | yǔ róng fú | down jacket | 里面装着鸭子等的细软羽毛的冬衣 | 冬天下雪了，他穿上了暖和的＿＿。
-服装设计 | fú zhuāng shè jì | fashion design | 设计衣服的工作 | 她大学学的是＿＿，现在自己做衣服卖。
+服装设计 | fú zhuāng / shè jì | fashion design | 设计衣服的工作 | 她大学学的是＿＿，现在自己做衣服卖。
 `,
   },
   {
@@ -287,13 +287,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 庭院 | tíng yuàn | courtyard | 房子前后或中间的空地 | 四合院中间有一个方方的＿＿。
 假山 | jiǎ shān | rockery | 园林里用石头堆成的小山 | 花园里常用石头堆成＿＿，山下再修一个水池。
 屋顶 | wū dǐng | roof | 房子最上面的部分 | 下雪以后，＿＿上一片白。
-室内设计 | shì nèi shè jì | interior design | 设计房子里面的布置 | 她是做＿＿的，帮别人布置房子里面。
+室内设计 | shì nèi / shè jì | interior design | 设计房子里面的布置 | 她是做＿＿的，帮别人布置房子里面。
 `,
   },
   {
     theme: ["Graphic Design", "平面设计"],
     data: `
-平面设计 | píng miàn shè jì | graphic design | 在纸、屏幕上安排文字和图形的创意工作 | 她做＿＿，主要为公司设计广告和书的封面。
+平面设计 | píng miàn / shè jì | graphic design | 在纸、屏幕上安排文字和图形的创意工作 | 她做＿＿，主要为公司设计广告和书的封面。
 海报 | hǎi bào | poster | 贴在公共场所的广告画 | 电影院门口贴着新电影的＿＿。
 标志 | biāo zhì | logo, sign | 表示某种特点的记号 | 这家公司的＿＿是一只蓝色的鸟，印在每一件产品上。 | 图标
 字体 | zì tǐ | typeface | 文字的不同写法 | 这本书的＿＿太小了，老人看不清楚。
@@ -308,7 +308,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
   {
     theme: ["Product Design", "产品设计"],
     data: `
-工业设计 | gōng yè shè jì | industrial design | 设计工厂生产的产品的样子和用法 | 汽车、手机的外观都离不开＿＿。
+工业设计 | gōng yè / shè jì | industrial design | 设计工厂生产的产品的样子和用法 | 汽车、手机的外观都离不开＿＿。
 造型 | zào xíng | form, design | 做出来的东西的样子 | 这把椅子的＿＿很特别，看起来像一只大手。 | 外形
 人性化 | rén xìng huà | user-friendly | 按照人的需要和习惯设计的 | 这个电梯设计得很＿＿，坐轮椅的人也能按到要去的楼层。
 创意 | chuàng yì | creative idea | 新的想法 | 这个广告很有＿＿，让人一看就记住了。
@@ -437,7 +437,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 清廉 | qīng lián | honest and upright | 当官不贪钱财 | 这位县长一生＿＿，去世以后家里没有什么钱。 | 廉洁
 反腐 | fǎn fǔ | to fight corruption | 反对和查处腐败 | 国家加大了＿＿的力度，查处了很多贪官。
 职权 | zhí quán | authority of office | 职务上的权力 | 他利用＿＿为亲戚安排工作，受到了处分。
-以权谋私 | yǐ quán móu sī | to abuse power for personal gain | 用手里的权力为自己谋好处 | 当官的人如果＿＿，就会失去人们的信任。
+以权谋私 | yǐ quán - móu sī | to abuse power for personal gain | 用手里的权力为自己谋好处 | 当官的人如果＿＿，就会失去人们的信任。
 滥用 | làn yòng | to abuse, to misuse | 不加限制地乱用 | 这个官员＿＿权力，被撤职了。
 `,
   },
@@ -508,8 +508,8 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 泄密 | xiè mì | to leak a secret | 让秘密被别人知道 | 他把公司的技术告诉了别人，因为＿＿被开除了。
 机密 | jī mì | classified, secret | 重要而不能公开的事 | 这份文件是公司的＿＿，不能随便看。
 窃听 | qiè tīng | to eavesdrop | 偷偷地听别人说话 | 有人在他的电话里装了＿＿器。
-个人信息 | gè rén xìn xī | personal information | 跟个人有关的姓名、住址、电话等 | 注册的时候，不要随便填写太多＿＿。
-网络安全 | wǎng luò ān quán | cybersecurity | 网上的信息和设备不受破坏的状态 | 学校给学生上了一堂＿＿课，教大家怎样保护自己。
+个人信息 | gè rén / xìn xī | personal information | 跟个人有关的姓名、住址、电话等 | 注册的时候，不要随便填写太多＿＿。
+网络安全 | wǎng luò / ān quán | cybersecurity | 网上的信息和设备不受破坏的状态 | 学校给学生上了一堂＿＿课，教大家怎样保护自己。
 泄漏 | xiè lòu | to leak (gas, liquid) | 气体或液体从里面流出来 | 厨房里有煤气＿＿的味道，要马上开窗。 | 泄露
 加密 | jiā mì | to encrypt | 用特别的方法使别人看不懂信息 | 这个文件被＿＿了，没有密码打不开。
 监控 | jiān kòng | surveillance | 用机器察看和控制 | 小区门口装了＿＿，可以看到进出的人。
@@ -537,13 +537,13 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 欺诈 | qī zhà | fraud | 用假话或假的东西骗人 | 商家把旧手机当新的卖，属于＿＿行为。
 假冒 | jiǎ mào | counterfeit | 用假的冒充真的 | 这些名牌包都是＿＿的，质量很差。 | 伪劣
 伪劣 | wěi liè | fake and shoddy | 假的、质量差的 | 这批＿＿产品已经被全部没收了。
-电信诈骗 | diàn xìn zhà piàn | phone and online fraud | 通过电话、网络骗钱 | 有人打电话说你中了大奖，要你先交钱，这很可能是＿＿。
+电信诈骗 | diàn xìn / zhà piàn | phone and online fraud | 通过电话、网络骗钱 | 有人打电话说你中了大奖，要你先交钱，这很可能是＿＿。
 索赔 | suǒ péi | to claim compensation | 要求对方赔偿损失 | 买到坏的东西，可以向商家＿＿。
 赔偿金 | péi cháng jīn | compensation | 赔偿损失的钱 | 保险公司给了他一笔＿＿。
-法律意识 | fǎ lǜ yì shí | legal awareness | 对法律的了解和遵守法律的观念 | 我们从小就要增强＿＿，懂法守法。
+法律意识 | fǎ lǜ / yì shí | legal awareness | 对法律的了解和遵守法律的观念 | 我们从小就要增强＿＿，懂法守法。
 打官司 | dǎ guān si | to go to court | 到法院去告状、解决争执 | 两家人为了一块地＿＿，最后由法院判了。
-霸王条款 | bà wáng tiáo kuǎn | unfair terms | 商家定的对消费者很不公平的规定 | 商店规定“商品一经出售，概不退换”，这是一种＿＿。
-售后服务 | shòu hòu fú wù | after-sales service | 商品卖出去以后，商家提供的维修等服务 | 这家公司的＿＿很好，东西坏了随时上门修。
+霸王条款 | bà wáng / tiáo kuǎn | unfair terms | 商家定的对消费者很不公平的规定 | 商店规定“商品一经出售，概不退换”，这是一种＿＿。
+售后服务 | shòu hòu / fú wù | after-sales service | 商品卖出去以后，商家提供的维修等服务 | 这家公司的＿＿很好，东西坏了随时上门修。
 `,
   },
   {
@@ -556,7 +556,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 巡逻 | xún luó | to patrol | 来回走着察看 | 晚上，保安在小区里来回＿＿。
 刑警 | xíng jǐng | criminal police | 负责侦查刑事案件的警察 | 这位＿＿破过很多大案。
 超速 | chāo sù | to speed | 超过规定的速度 | 开车＿＿很危险，会被罚款。
-交通规则 | jiāo tōng guī zé | traffic rules | 行人和车辆在路上要遵守的规定 | 过马路要遵守＿＿，看清红绿灯。
+交通规则 | jiāo tōng / guī zé | traffic rules | 行人和车辆在路上要遵守的规定 | 过马路要遵守＿＿，看清红绿灯。
 检察院 | jiǎn chá yuàn | procuratorate | 代表国家起诉犯罪和监督法律执行的机关 | 在中国，＿＿代表国家向法院起诉犯罪嫌疑人。
 法警 | fǎ jǐng | court police | 在法院维持秩序的警察 | 法庭上，＿＿负责维持秩序。
 `,
@@ -565,12 +565,12 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     theme: ["Civic Duties", "公民责任"],
     data: `
 牢记 | láo jì | to keep firmly in mind | 一直不忘 | 我们要＿＿安全常识，遇到危险不要慌。
-遵纪守法 | zūn jì shǒu fǎ | to abide by the law | 按规定办事，不违反条文 | 每个公民都应该＿＿。
+遵纪守法 | zūn jì - shǒu fǎ | to abide by the law | 按规定办事，不违反条文 | 每个公民都应该＿＿。
 服兵役 | fú bīng yì | to do military service | 按照法律到军队里服务 | 在一些国家，成年男子必须＿＿。
 法治 | fǎ zhì | rule of law | 依照法律治理国家 | 在＿＿社会里，任何人都不能超越法律。
 普法 | pǔ fǎ | to spread legal knowledge | 普及法律知识 | 社区经常开展＿＿活动，给居民讲解法律知识。
-法律援助 | fǎ lǜ yuán zhù | legal aid | 为没钱请律师的人免费提供法律帮助 | 没钱请律师的人可以申请＿＿。
-社会保障 | shè huì bǎo zhàng | social security | 国家对生活困难的人、老人等提供的帮助 | 养老和医疗保险都属于＿＿的内容。
+法律援助 | fǎ lǜ / yuán zhù | legal aid | 为没钱请律师的人免费提供法律帮助 | 没钱请律师的人可以申请＿＿。
+社会保障 | shè huì / bǎo zhàng | social security | 国家对生活困难的人、老人等提供的帮助 | 养老和医疗保险都属于＿＿的内容。
 养老金 | yǎng lǎo jīn | pension | 老人退休后按月领的钱 | 爷爷退休以后，每个月都能领到＿＿。
 低保 | dī bǎo | minimum living allowance | 政府给生活特别困难的家庭的最低生活保障 | 政府给收入特别低的家庭发＿＿，保障他们的基本生活。
 监护人 | jiān hù rén | guardian | 依照法律照管未成年人等的人 | 一般来说，未成年人的父母就是他们的＿＿。
@@ -598,7 +598,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 泡沫 | pào mò | bubble, froth | 液体表面许多小气珠；比喻表面繁荣、实际虚假的经济现象 | 房价涨得太快，远远超过了它真正的价值，很多人担心出现＿＿。
 崩溃 | bēng kuì | to collapse | 完全被破坏，倒下来 | 这个国家的货币大幅贬值，经济几乎＿＿。
 崩盘 | bēng pán | market crash | 市场价格大幅、迅速地下跌 | 股市＿＿那天，很多股票都跌了一半。
-金融危机 | jīn róng wēi jī | financial crisis | 银行、股市等出现的严重问题 | 这场＿＿从美国的银行开始，很快影响到了全世界。
+金融危机 | jīn róng / wēi jī | financial crisis | 银行、股市等出现的严重问题 | 这场＿＿从美国的银行开始，很快影响到了全世界。
 低迷 | dī mí | sluggish | 不景气，不活跃 | 最近房地产市场＿＿，房子很难卖出去。 | 疲软
 疲软 | pí ruǎn | weak (demand) | 不强，没有力量 | 由于需求＿＿，这种商品的价格一直上不去。 | 低迷
 景气 | jǐng qì | boom | 经济繁荣 | 经济不＿＿的时候，很多公司都不招人。
@@ -646,7 +646,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 收购 | shōu gòu | to acquire, to buy up | 买进别人的公司、产品等 | 这家公司花了很多钱，买下了一家小软件公司的全部股份，完成了＿＿。 | 并购
 控股 | kòng gǔ | to hold a controlling stake | 拥有一家公司足够多的股份，控制这家公司 | 这家公司被一家外国企业＿＿，大部分股份在对方手里。
 入股 | rù gǔ | to buy into | 拿钱成为一家公司的股东 | 他拿出十万元＿＿朋友的公司，每年分红。
-市场份额 | shì chǎng fèn é | market share | 一家公司的产品在市场上所占的比例 | 这个品牌的手机占了国内三成的＿＿。
+市场份额 | shì chǎng / fèn é | market share | 一家公司的产品在市场上所占的比例 | 这个品牌的手机占了国内三成的＿＿。
 独家 | dú jiā | exclusive | 只有一家 | 这家报纸＿＿报道了这个消息，别的报纸都没有。
 连锁店 | lián suǒ diàn | chain store | 同一个公司在各地开的、名字和经营方式一样的店 | 这家咖啡馆在全国有一千多家＿＿。
 加盟 | jiā méng | to join (as a franchisee) | 交钱成为一个品牌的成员 | 他交了一笔钱，＿＿了一个有名的快餐品牌，开了一家店。
@@ -748,7 +748,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 船舶 | chuán bó | ships, vessels | 各种船的总称 | 这个港口每天都有大量＿＿进出。
 舶来品 | bó lái pǐn | imported goods | 从外国传进来的东西 | 咖啡在一百多年前还是＿＿，现在很多中国人都喝。
 帆船 | fān chuán | sailing boat | 挂着帆、靠风力前进的船 | 很久以前，商人们坐着＿＿在海上做买卖。
-一帆风顺 | yī fān fēng shùn | plain sailing | 做事非常顺利，没有遇到困难 | 祝你在新的工作中＿＿！
+一帆风顺 | yī fān - fēng shùn | plain sailing | 做事非常顺利，没有遇到困难 | 祝你在新的工作中＿＿！
 货轮 | huò lún | freighter | 运货的大船 | 一艘大＿＿可以装几千个集装箱。 | 商船
 商船 | shāng chuán | merchant ship | 运货物或客人做买卖的船 | 古代，很多国家的＿＿来到中国的港口买丝绸和瓷器。 | 货轮
 远洋 | yuǎn yáng | ocean-going | 离开大陆很远的海洋 | 这艘＿＿货轮要开一个月才能到达非洲。
@@ -777,7 +777,7 @@ export const wordBatches4: readonly LevelWordBatch[] = [
     data: `
 壁垒 | bì lěi | barrier | 军营的墙；比喻挡住往来的东西 | 有的国家设置贸易＿＿，限制外国商品进入。
 关税 | guān shuì | customs duty | 商品进出国境时要交的税 | 进口汽车要交＿＿，所以价格比较高。
-自由贸易 | zì yóu mào yì | free trade | 国家之间不加限制地买卖商品 | 两国签订了＿＿协议，大部分商品不再收关税。
+自由贸易 | zì yóu / mào yì | free trade | 国家之间不加限制地买卖商品 | 两国签订了＿＿协议，大部分商品不再收关税。
 自贸区 | zì mào qū | free trade zone | 实行特别贸易政策的地区 | 在＿＿里，进口的商品可以享受更低的税。
 顺差 | shùn chā | trade surplus | 出口比进口多 | 这个国家出口的商品比进口的多，有贸易＿＿。 | 逆差
 逆差 | nì chā | trade deficit | 进口比出口多 | 这个国家进口的商品比出口的多，有贸易＿＿。
@@ -794,10 +794,10 @@ export const wordBatches4: readonly LevelWordBatch[] = [
 宏观 | hóng guān | macro | 从大的方面、整体上看的 | 政府从＿＿上调控经济，比如调整利率。
 微观 | wēi guān | micro | 从小的方面、个人或企业的角度看的 | 研究一家企业怎样定价，属于＿＿经济学。
 增长率 | zēng zhǎng lǜ | growth rate | 比上一期多出来的百分比 | 这个国家去年的经济＿＿是百分之五。
-国内生产总值 | guó nèi shēng chǎn zǒng zhí | gross domestic product | 一个经济体一年里创造的全部商品和服务的价格合计 | ＿＿常常用来比较各个国家经济的大小。
+国内生产总值 | guó nèi / shēng chǎn / zǒng zhí | gross domestic product | 一个经济体一年里创造的全部商品和服务的价格合计 | ＿＿常常用来比较各个国家经济的大小。
 失业率 | shī yè lǜ | unemployment rate | 没有工作的人在劳动人口中所占的比例 | 经济不景气的时候，＿＿往往会上升。
 供求 | gōng qiú | supply and demand | 供给和需求 | 商品的价格常常由市场的＿＿关系决定。
-市场经济 | shì chǎng jīng jì | market economy | 主要由市场决定生产和价格的经济 | 在＿＿中，价格主要由市场决定。
+市场经济 | shì chǎng / jīng jì | market economy | 主要由市场决定生产和价格的经济 | 在＿＿中，价格主要由市场决定。
 产业链 | chǎn yè liàn | industrial chain | 从原料到产品各个环节连成的整体 | 这个城市有完整的汽车＿＿，从零件到整车都能生产。
 服务业 | fú wù yè | service industry | 为人们提供服务的行业 | 餐饮、旅游、银行都属于＿＿。
 `,

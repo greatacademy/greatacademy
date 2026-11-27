@@ -245,7 +245,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 换车 | huàn chē | to change buses or trains | 下了一辆车再上另一辆 | 去机场要先坐地铁，然后＿＿。
 空手 | kōng shǒu | empty-handed | 手里没有东西 | 去朋友家不能＿＿去，要带一点东西。
 冷静 | lěng jìng | calm | 不慌不忙 | 考试的时候要＿＿，慢慢想。
-一干二净 | yī gān èr jìng | completely, thoroughly | 一点也不剩 | 他把饭菜吃得＿＿。
+一干二净 | yī gān - èr jìng | completely, thoroughly | 一点也不剩 | 他把饭菜吃得＿＿。
 天空 | tiān kōng | sky | 地面上面很高的地方 | 晚上的＿＿上有很多星星。
 `,
   },
@@ -492,7 +492,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
   {
     theme: ["Time and Effort", "时间和努力"],
     data: `
-点钟 | diǎn zhōng | o'clock | 表示整点的时间 | 现在是下午三＿＿。
+点钟 | diǎn zhōng | o'clock | 表示整点的时间 | 明天上午九＿＿，我们在学校见。
 分钟 | fēn zhōng | minute | 一小时的六十分之一 | 从我家到学校走路要十＿＿。
 一刻 | yī kè | a quarter of an hour | 十五分 | 现在是八点＿＿，还有一个小时才上课。
 迟到 | chí dào | to be late | 比规定的时间晚来 | 他今天早上起晚了，上课＿＿了。
@@ -1140,7 +1140,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 过年 | guò nián | to celebrate the New Year | 过春节 | ＿＿的时候，孩子们最高兴。 | 长假
 红包 | hóng bāo | red envelope | 装着钱的红色小包 | 过年的时候，爷爷给了我一个＿＿。
 好运 | hǎo yùn | good luck | 好的运气 | 明天就要考试了，祝你＿＿！ | 万事如意
-万事如意 | wàn shì rú yì | may all go well | 什么事都顺心 | 新年快乐，＿＿！ | 好运
+万事如意 | wàn shì - rú yì | may all go well | 什么事都顺心 | 新年快乐，＿＿！ | 好运
 新人 | xīn rén | bride and groom | 刚结婚的两个人 | 婚礼上，大家都祝福这对＿＿。
 喜糖 | xǐ táng | wedding sweets | 结婚时送人的糖 | 他们结婚了，给同事们送了＿＿。 | 红包
 喜酒 | xǐ jiǔ | wedding banquet | 结婚时请人喝的酒 | 下个星期我要去喝他们的＿＿。

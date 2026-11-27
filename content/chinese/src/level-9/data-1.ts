@@ -228,7 +228,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Punctuation", "标点符号"],
     data: `
-标点符号 | biāo diǎn fú hào | punctuation marks | 书面语里表示停顿、语气的那些小记的总称 | 逗号、句号、问号都属于＿＿。
+标点符号 | biāo diǎn / fú hào | punctuation marks | 书面语里表示停顿、语气的那些小记的总称 | 逗号、句号、问号都属于＿＿。
 省略号 | shěng lüè hào | ellipsis | 表示话没说完的符号，写成六个小圆点 | 话没有说完，可以用＿＿表示。
 括号 | kuò hào | brackets | 用来放注释的符号 | 句子里起解释作用的话，可以放在＿＿里。
 破折号 | pò zhé hào | dash | 表示解释说明或意思转换的符号，写成一条长横线 | 歇后语的前后两部分之间，常常用＿＿隔开。
@@ -289,14 +289,14 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Ways of Speaking", "说话的样子"],
     data: `
 口吻 | kǒu wěn | tone, voice (of a speaker) | 说话时流露出来的感情或身份 | 这篇作文是用一只小猫的＿＿写的，读起来很有趣。
-抑扬顿挫 | yì yáng dùn cuò | with rising and falling cadence | 声音高低起伏，有停顿有转折 | 他朗读诗歌时声音＿＿，非常好听。
-吞吞吐吐 | tūn tūn tǔ tǔ | to hem and haw | 想说又不敢说，说得不痛快 | 问他为什么迟到，他＿＿地半天说不出原因。 | 含糊
+抑扬顿挫 | yì yáng - dùn cuò | with rising and falling cadence | 声音高低起伏，有停顿有转折 | 他朗读诗歌时声音＿＿，非常好听。
+吞吞吐吐 | tūn tūn - tǔ tǔ | to hem and haw | 想说又不敢说，说得不痛快 | 问他为什么迟到，他＿＿地半天说不出原因。 | 含糊
 结巴 | jiē ba | to stammer | 说话不流利，字音重复或停顿 | 他一紧张说话就＿＿，一个字要重复好几遍。
 啰嗦 | luō suo | long-winded | 说话重复，不简洁 | 他讲话太＿＿了，一件小事说了半个小时。 | 唠叨
 唠叨 | láo dao | to nag, to go on and on | 没完没了地说 | 妈妈每天都＿＿我多穿衣服、早点睡觉。 | 啰嗦
 嘀咕 | dí gu | to mutter | 小声地说，私下议论 | 他不敢大声反对，只在下面小声＿＿。
-滔滔不绝 | tāo tāo bù jué | to talk on and on | 话很多，连续不断 | 一说起足球，他就＿＿，谁也插不上嘴。
-口齿伶俐 | kǒu chǐ líng lì | articulate | 说话清楚流利 | 这个小姑娘＿＿，主持节目一点也不紧张。
+滔滔不绝 | tāo tāo - bù jué | to talk on and on | 话很多，连续不断 | 一说起足球，他就＿＿，谁也插不上嘴。
+口齿伶俐 | kǒu chǐ - líng lì | articulate | 说话清楚流利 | 这个小姑娘＿＿，主持节目一点也不紧张。
 含糊 | hán hu | vague | 不明确，不清楚 | 他的回答很＿＿，说了半天也没说同意还是不同意。 | 吞吞吐吐
 `,
   },
@@ -319,8 +319,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Choosing Words", "斟酌字句"],
     data: `
 措辞 | cuò cí | wording | 说话或写文章时选用词语 | 给校长写信，＿＿要礼貌得体。
-字斟句酌 | zì zhēn jù zhuó | to weigh every word | 每个字每句话都仔细推敲 | 这份合同很重要，他＿＿，看了一遍又一遍。 | 咬文嚼字
-咬文嚼字 | yǎo wén jiáo zì | to be pedantic about words | 过分地在字句上下功夫 | 说话不必太＿＿，意思清楚就行了。 | 字斟句酌
+字斟句酌 | zì zhēn - jù zhuó | to weigh every word | 每个字每句话都仔细推敲 | 这份合同很重要，他＿＿，看了一遍又一遍。 | 咬文嚼字
+咬文嚼字 | yǎo wén - jiáo zì | to be pedantic about words | 过分地在字句上下功夫 | 说话不必太＿＿，意思清楚就行了。 | 字斟句酌
 贴切 | tiē qiè | apt | 用词恰当，很合适 | 这个比喻用得很＿＿，一下子就让人明白了。
 直白 | zhí bái | blunt, plain | 说话直接，不委婉 | 他的话说得太＿＿，一点也不考虑别人的感受。
 拗口 | ào kǒu | awkward to say | 说起来不顺 | 这句话里读音相近的字太多，读起来很＿＿。
@@ -335,7 +335,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 哎呀 | āi yā | oh dear, oh my | 表示惊讶、着急或埋怨 | ＿＿，我把作业本忘在教室里了！ | 哎哟
 哎哟 | āi yō | ouch; oh | 表示痛苦或惊讶 | ＿＿，我的脚扭了一下，好疼！ | 哎呀
-唉声叹气 | āi shēng tàn qì | to moan and sigh | 因为烦恼而不断叹气 | 他这次没考好，一回家就＿＿。
+唉声叹气 | āi shēng - tàn qì | to moan and sigh | 因为烦恼而不断叹气 | 他这次没考好，一回家就＿＿。
 哦 | ò | oh, I see | 表示明白了 | ＿＿，原来是这样，我终于明白了。
 哇 | wā | wow | 表示惊讶或赞叹 | 孩子们一走进海洋馆，就＿＿地叫了起来。
 嘛 | ma | a particle stressing the obvious | 用在句末，表示道理很明显 | 他本来就是个孩子＿＿，你别对他要求太高。 | 啦
@@ -351,13 +351,13 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 烘托 | hōng tuō | to set off, to heighten | 用别的事物来突出主要的事物 | 作者用阴沉的天气来＿＿人物悲伤的心情。
 照应 | zhào yìng | to echo (within a text) | 文章前后内容互相配合 | 文章的结尾和开头互相＿＿，结构显得很完整。
 铺垫 | pū diàn | groundwork | 为后面的内容预先做准备 | 前面几段写主人公的辛苦，是为最后的成功作＿＿。
-开门见山 | kāi mén jiàn shān | to come straight to the point | 一开始就直接进入正题 | 这篇文章＿＿，第一句话就点明了主题。
-寓情于景 | yù qíng yú jǐng | to convey feeling through scenery | 把感情放在景物描写里 | 作者没有直接写自己的思念，而是＿＿，通过秋天的落叶来表达。
-画龙点睛 | huà lóng diǎn jīng | the finishing touch | 在关键处加上一笔，使内容更生动传神 | 结尾这一句起到了＿＿的作用，让文章的主题更加鲜明。
-欲扬先抑 | yù yáng xiān yì | to belittle before praising | 想要表扬，先故意贬低 | 文章开头写他很不起眼，后来才写他的了不起，这是＿＿的写法。
-侧面描写 | cè miàn miáo xiě | indirect description | 通过别人的反应来写人物 | 作者没有直接写她有多美，而是写路上的人都回头看她，这是＿＿。
-正面描写 | zhèng miàn miáo xiě | direct description | 直接写人物的样子、语言和动作 | 作者直接写了他的外貌、语言和动作，这是＿＿。 | 侧面描写
-借物喻人 | jiè wù yù rén | to portray people through things | 写某种东西来映射某类群体的品格 | 这篇文章写的是路边的小草，其实是＿＿，赞美那些默默工作的普通人。
+开门见山 | kāi mén - jiàn shān | to come straight to the point | 一开始就直接进入正题 | 这篇文章＿＿，第一句话就点明了主题。
+寓情于景 | yù qíng - yú jǐng | to convey feeling through scenery | 把感情放在景物描写里 | 作者没有直接写自己的思念，而是＿＿，通过秋天的落叶来表达。
+画龙点睛 | huà lóng - diǎn jīng | the finishing touch | 在关键处加上一笔，使内容更生动传神 | 结尾这一句起到了＿＿的作用，让文章的主题更加鲜明。
+欲扬先抑 | yù yáng - xiān yì | to belittle before praising | 想要表扬，先故意贬低 | 文章开头写他很不起眼，后来才写他的了不起，这是＿＿的写法。
+侧面描写 | cè miàn / miáo xiě | indirect description | 通过别人的反应来写人物 | 作者没有直接写她有多美，而是写路上的人都回头看她，这是＿＿。
+正面描写 | zhèng miàn / miáo xiě | direct description | 直接写人物的样子、语言和动作 | 作者直接写了他的外貌、语言和动作，这是＿＿。 | 侧面描写
+借物喻人 | jiè wù - yù rén | to portray people through things | 写某种东西来映射某类群体的品格 | 这篇文章写的是路边的小草，其实是＿＿，赞美那些默默工作的普通人。
 `,
   },
   {
@@ -409,211 +409,211 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Animal Fables", "动物寓言"],
     data: `
-守株待兔 | shǒu zhū dài tù | to wait for windfalls | 比喻不主动努力，只想靠运气得到好处 | 一次考得好就不再复习，只盼着下次还有好运气，这就是＿＿。
-狐假虎威 | hú jiǎ hǔ wēi | to bully others with someone else's power | 比喻依仗别人的势力欺负人 | 他仗着哥哥是班长，在同学面前作威作福，真是＿＿。
-画蛇添足 | huà shé tiān zú | to spoil something by adding what is unnecessary | 做多余的事，反而不好 | 文章已经写得很好了，最后再加一段说明，反而是＿＿。
-井底之蛙 | jǐng dǐ zhī wā | a frog in a well, a narrow-minded person | 比喻见识很少的人 | 不出去看看外面的世界，我们就会像＿＿一样，以为天只有井口那么大。
-杯弓蛇影 | bēi gōng shé yǐng | to be frightened by imaginary fears | 比喻疑神疑鬼，自己吓自己 | 一点小声音就以为有小偷，他这样＿＿，晚上总也睡不好。 | 惊弓之鸟
-惊弓之鸟 | jīng gōng zhī niǎo | a bird startled by the twang of a bow | 比喻受过惊吓、遇到一点动静就害怕的人 | 他被狗咬过一次，现在一听到狗叫就像＿＿一样。 | 杯弓蛇影
-对牛弹琴 | duì niú tán qín | to play the lute to a cow | 比喻对不懂道理的人讲道理，也指说话不看对象 | 跟三岁的孩子讲经济学，简直是＿＿。
-亡羊补牢 | wáng yáng bǔ láo | better late than never | 出了问题以后赶快想办法补救 | 这次考试错了很多，现在＿＿，认真复习还来得及。
-龟兔赛跑 | guī tù sài pǎo | the tortoise and the hare | 比喻骄傲的会失败，坚持的会成功 | 在＿＿的故事里，跑得快的那个因为骄傲睡大觉，最后输了比赛。
-乌鸦喝水 | wū yā hē shuǐ | the crow and the pitcher | 比喻遇到困难时动脑筋想办法 | 在＿＿的故事里，那只鸟往瓶子里放小石子，让水升了上来。
+守株待兔 | shǒu zhū - dài tù | to wait for windfalls | 比喻不主动努力，只想靠运气得到好处 | 一次考得好就不再复习，只盼着下次还有好运气，这就是＿＿。
+狐假虎威 | hú jiǎ - hǔ wēi | to bully others with someone else's power | 比喻依仗别人的势力欺负人 | 他仗着哥哥是班长，在同学面前作威作福，真是＿＿。
+画蛇添足 | huà shé - tiān zú | to spoil something by adding what is unnecessary | 做多余的事，反而不好 | 文章已经写得很好了，最后再加一段说明，反而是＿＿。
+井底之蛙 | jǐng dǐ - zhī wā | a frog in a well, a narrow-minded person | 比喻见识很少的人 | 不出去看看外面的世界，我们就会像＿＿一样，以为天只有井口那么大。
+杯弓蛇影 | bēi gōng - shé yǐng | to be frightened by imaginary fears | 比喻疑神疑鬼，自己吓自己 | 一点小声音就以为有小偷，他这样＿＿，晚上总也睡不好。 | 惊弓之鸟
+惊弓之鸟 | jīng gōng - zhī niǎo | a bird startled by the twang of a bow | 比喻受过惊吓、遇到一点动静就害怕的人 | 他被狗咬过一次，现在一听到狗叫就像＿＿一样。 | 杯弓蛇影
+对牛弹琴 | duì niú - tán qín | to play the lute to a cow | 比喻对不懂道理的人讲道理，也指说话不看对象 | 跟三岁的孩子讲经济学，简直是＿＿。
+亡羊补牢 | wáng yáng - bǔ láo | better late than never | 出了问题以后赶快想办法补救 | 这次考试错了很多，现在＿＿，认真复习还来得及。
+龟兔赛跑 | guī tù / sài pǎo | the tortoise and the hare | 比喻骄傲的会失败，坚持的会成功 | 在＿＿的故事里，跑得快的那个因为骄傲睡大觉，最后输了比赛。
+乌鸦喝水 | wū yā / hē / shuǐ | the crow and the pitcher | 比喻遇到困难时动脑筋想办法 | 在＿＿的故事里，那只鸟往瓶子里放小石子，让水升了上来。
 `,
   },
   {
     theme: ["Birds and Beasts", "鸟兽成语"],
     data: `
-兔死狐悲 | tù sǐ hú bēi | to grieve for one's own kind | 比喻因同类的不幸而伤心 | 看到同行的公司一家家倒闭，他不免有些＿＿。
-鸦雀无声 | yā què wú shēng | silent as the grave | 形容非常安静 | 老师一走进教室，刚才还很吵的同学们立刻＿＿。
-门可罗雀 | mén kě luó què | to have few visitors | 形容来的人很少，非常冷清 | 这家饭店以前客人很多，现在却＿＿。
-鸡犬不宁 | jī quǎn bù níng | pandemonium | 形容闹得很厉害，不得安宁 | 邻居家装修了一个月，吵得整栋楼＿＿。
-鹏程万里 | péng chéng wàn lǐ | a bright future | 比喻前程远大 | 毕业典礼上，老师祝同学们＿＿，前程似锦。
-金蝉脱壳 | jīn chán tuō qiào | to escape by a ruse | 比喻用计策脱身 | 他借口去洗手间，来了个＿＿，悄悄离开了会场，避开了那些记者。
-呆若木鸡 | dāi ruò mù jī | dumbstruck | 形容因害怕或惊讶而发呆 | 听到这个消息，他＿＿地站在那里，半天说不出话来。
-卧虎藏龙 | wò hǔ cáng lóng | crouching tiger, hidden dragon | 比喻隐藏着很多人才 | 这个小村子＿＿，出过好几位有名的画家。
-龙飞凤舞 | lóng fēi fèng wǔ | lively and vigorous (of handwriting) | 形容书法笔势有力，灵活多变 | 爷爷的毛笔字写得＿＿，非常有气势。
-如鱼得水 | rú yú dé shuǐ | like a fish in water | 比喻遇到了很适合自己的环境 | 他到了新的研究所，工作得＿＿，进步很快。
+兔死狐悲 | tù sǐ - hú bēi | to grieve for one's own kind | 比喻因同类的不幸而伤心 | 看到同行的公司一家家倒闭，他不免有些＿＿。
+鸦雀无声 | yā què - wú shēng | silent as the grave | 形容非常安静 | 老师一走进教室，刚才还很吵的同学们立刻＿＿。
+门可罗雀 | mén kě - luó què | to have few visitors | 形容来的人很少，非常冷清 | 这家饭店以前客人很多，现在却＿＿。
+鸡犬不宁 | jī quǎn - bù níng | pandemonium | 形容闹得很厉害，不得安宁 | 邻居家装修了一个月，吵得整栋楼＿＿。
+鹏程万里 | péng chéng - wàn lǐ | a bright future | 比喻前程远大 | 毕业典礼上，老师祝同学们＿＿，前程似锦。
+金蝉脱壳 | jīn chán - tuō qiào | to escape by a ruse | 比喻用计策脱身 | 他借口去洗手间，来了个＿＿，悄悄离开了会场，避开了那些记者。
+呆若木鸡 | dāi ruò - mù jī | dumbstruck | 形容因害怕或惊讶而发呆 | 听到这个消息，他＿＿地站在那里，半天说不出话来。
+卧虎藏龙 | wò hǔ - cáng lóng | crouching tiger, hidden dragon | 比喻隐藏着很多人才 | 这个小村子＿＿，出过好几位有名的画家。
+龙飞凤舞 | lóng fēi - fèng wǔ | lively and vigorous (of handwriting) | 形容书法笔势有力，灵活多变 | 爷爷的毛笔字写得＿＿，非常有气势。
+如鱼得水 | rú yú - dé shuǐ | like a fish in water | 比喻遇到了很适合自己的环境 | 他到了新的研究所，工作得＿＿，进步很快。
 `,
   },
   {
     theme: ["Horses in Idioms", "带马字的成语"],
     data: `
-塞翁失马 | sài wēng shī mǎ | a blessing in disguise | 比喻坏事在一定条件下可以变成好事 | 他没考上那所学校，却在另一所学校遇到了好老师，真是＿＿，坏事变成了好事。
-老马识途 | lǎo mǎ shí tú | an old horse knows the way | 比喻有经验的人熟悉情况 | 爷爷在这里住了一辈子，＿＿，带我们找到了那条小路。
-一马当先 | yì mǎ dāng xiān | to take the lead | 比喻走在最前面，带头 | 遇到困难时，队长总是＿＿，冲在最前面。
-走马观花 | zǒu mǎ guān huā | to take a cursory look | 比喻粗略地观察 | 参观博物馆不能＿＿，要停下来仔细看。
-害群之马 | hài qún zhī mǎ | a black sheep | 比喻危害集体的人 | 球队里出了一个＿＿，常常故意不配合大家。
-马不停蹄 | mǎ bù tíng tí | without a pause | 比喻一刻也不停地进行 | 他下了飞机就＿＿地赶到了会场。
-单枪匹马 | dān qiāng pǐ mǎ | single-handed | 比喻一个人单独行动，没有别人帮助 | 他＿＿来到这座城市创业，什么都要靠自己。
-蛛丝马迹 | zhū sī mǎ jì | traces, clues | 比喻隐约可寻的线索 | 警察仔细检查了房间，不放过任何＿＿。
-千军万马 | qiān jūn wàn mǎ | a mighty host | 形容兵马很多，声势浩大 | 高考那天，人们常说考生们像＿＿过独木桥。
-马到成功 | mǎ dào chéng gōng | to win instant success | 一开始就取得成功 | 比赛前，朋友们都祝他＿＿。
+塞翁失马 | sài wēng - shī mǎ | a blessing in disguise | 比喻坏事在一定条件下可以变成好事 | 他没考上那所学校，却在另一所学校遇到了好老师，真是＿＿，坏事变成了好事。
+老马识途 | lǎo mǎ - shí tú | an old horse knows the way | 比喻有经验的人熟悉情况 | 爷爷在这里住了一辈子，＿＿，带我们找到了那条小路。
+一马当先 | yì mǎ - dāng xiān | to take the lead | 比喻走在最前面，带头 | 遇到困难时，队长总是＿＿，冲在最前面。
+走马观花 | zǒu mǎ - guān huā | to take a cursory look | 比喻粗略地观察 | 参观博物馆不能＿＿，要停下来仔细看。
+害群之马 | hài qún - zhī mǎ | a black sheep | 比喻危害集体的人 | 球队里出了一个＿＿，常常故意不配合大家。
+马不停蹄 | mǎ bù - tíng tí | without a pause | 比喻一刻也不停地进行 | 他下了飞机就＿＿地赶到了会场。
+单枪匹马 | dān qiāng - pǐ mǎ | single-handed | 比喻一个人单独行动，没有别人帮助 | 他＿＿来到这座城市创业，什么都要靠自己。
+蛛丝马迹 | zhū sī - mǎ jì | traces, clues | 比喻隐约可寻的线索 | 警察仔细检查了房间，不放过任何＿＿。
+千军万马 | qiān jūn - wàn mǎ | a mighty host | 形容兵马很多，声势浩大 | 高考那天，人们常说考生们像＿＿过独木桥。
+马到成功 | mǎ dào - chéng gōng | to win instant success | 一开始就取得成功 | 比赛前，朋友们都祝他＿＿。
 `,
   },
   {
     theme: ["Foolish Ways", "愚人蠢事"],
     data: `
-刻舟求剑 | kè zhōu qiú jiàn | to mark the boat to find a lost sword | 比喻不懂得事情已经变化，还用老办法 | 情况已经完全变了，你还用十年前的老办法，这不是＿＿吗？
-郑人买履 | zhèng rén mǎi lǚ | to trust a measurement more than one's own feet | 比喻只相信死规矩，不相信实际 | 买鞋不试穿，非要回家拿量好的尺码，这就像＿＿的故事一样可笑。
-骑驴找驴 | qí lǘ zhǎo lǘ | to look for what one already has | 比喻东西就在自己身边还到处去找 | 他到处找眼镜，其实眼镜就戴在头上，真是＿＿。
-叶公好龙 | yè gōng hào lóng | professed love of what one really fears | 比喻口头上说爱好某事物，其实并不是真的爱好 | 他天天说喜欢小狗，可真有一只小狗跑过来，他却害怕得直往后退，真是＿＿。
-盲人摸象 | máng rén mō xiàng | the blind men and the elephant | 比喻只了解一部分就以为知道了全部 | 只看了一章就评价整本书，好比＿＿。
-画饼充饥 | huà bǐng chōng jī | to draw cakes to allay hunger | 比喻用空想来安慰自己 | 饿的时候光想着好吃的东西，不过是＿＿，肚子还是饿。 | 望梅止渴
-望梅止渴 | wàng méi zhǐ kě | to quench one's thirst by thinking of plums | 比喻用想象中的希望来鼓舞自己 | 曹操告诉口渴的士兵前面有一大片梅林，士兵们一听就流出了口水，这就是＿＿的故事。 | 画饼充饥
-纸上谈兵 | zhǐ shàng tán bīng | armchair strategy | 比喻空谈理论，不能解决实际问题 | 他读了很多关于游泳的书，却从来没下过水，这只是＿＿。
-弄巧成拙 | nòng qiǎo chéng zhuō | to overreach oneself | 想耍聪明，结果反而做坏了事 | 他想把蛋糕装饰得更漂亮，结果＿＿，把奶油弄得到处都是。
-朝三暮四 | zhāo sān mù sì | to blow hot and cold | 比喻反复无常 | 他今天想学画画，明天又想学钢琴，这样＿＿，什么都学不好。
+刻舟求剑 | kè zhōu - qiú jiàn | to mark the boat to find a lost sword | 比喻不懂得事情已经变化，还用老办法 | 情况已经完全变了，你还用十年前的老办法，这不是＿＿吗？
+郑人买履 | zhèng rén - mǎi lǚ | to trust a measurement more than one's own feet | 比喻只相信死规矩，不相信实际 | 买鞋不试穿，非要回家拿量好的尺码，这就像＿＿的故事一样可笑。
+骑驴找驴 | qí lǘ - zhǎo lǘ | to look for what one already has | 比喻东西就在自己身边还到处去找 | 他到处找眼镜，其实眼镜就戴在头上，真是＿＿。
+叶公好龙 | yè gōng - hào lóng | professed love of what one really fears | 比喻口头上说爱好某事物，其实并不是真的爱好 | 他天天说喜欢小狗，可真有一只小狗跑过来，他却害怕得直往后退，真是＿＿。
+盲人摸象 | máng rén - mō xiàng | the blind men and the elephant | 比喻只了解一部分就以为知道了全部 | 只看了一章就评价整本书，好比＿＿。
+画饼充饥 | huà bǐng - chōng jī | to draw cakes to allay hunger | 比喻用空想来安慰自己 | 饿的时候光想着好吃的东西，不过是＿＿，肚子还是饿。 | 望梅止渴
+望梅止渴 | wàng méi - zhǐ kě | to quench one's thirst by thinking of plums | 比喻用想象中的希望来鼓舞自己 | 曹操告诉口渴的士兵前面有一大片梅林，士兵们一听就流出了口水，这就是＿＿的故事。 | 画饼充饥
+纸上谈兵 | zhǐ shàng - tán bīng | armchair strategy | 比喻空谈理论，不能解决实际问题 | 他读了很多关于游泳的书，却从来没下过水，这只是＿＿。
+弄巧成拙 | nòng qiǎo - chéng zhuō | to overreach oneself | 想耍聪明，结果反而做坏了事 | 他想把蛋糕装饰得更漂亮，结果＿＿，把奶油弄得到处都是。
+朝三暮四 | zhāo sān - mù sì | to blow hot and cold | 比喻反复无常 | 他今天想学画画，明天又想学钢琴，这样＿＿，什么都学不好。
 `,
   },
   {
     theme: ["Allusions from History", "历史典故"],
     data: `
-完璧归赵 | wán bì guī zhào | to return something intact to its owner | 比喻把借来的原物丝毫无损地还给本人 | 借来的书我一定会好好保管，到时候＿＿。
-负荆请罪 | fù jīng qǐng zuì | to offer a humble apology | 主动向人认错 | 他知道自己错了，第二天就主动＿＿，向朋友道了歉。
-围魏救赵 | wéi wèi jiù zhào | to relieve an ally by attacking the enemy's home | 比喻攻击对方的要害，迫使对方撤退 | 战国时齐国军队不直接去赵国，而是去攻打魏国的都城，逼魏军回来，这就是＿＿。
-退避三舍 | tuì bì sān shè | to give way to avoid a clash | 主动让步，不跟人争 | 他力气大，脾气又急，同学们见了他都＿＿。
-唇亡齿寒 | chún wáng chǐ hán | if the lips are gone, the teeth feel the cold | 比喻双方关系密切，互相依存 | 这两个小国＿＿，一个灭亡了，另一个也很难保住。
-卧薪尝胆 | wò xīn cháng dǎn | to endure hardship in order to rise again | 形容刻苦自励，发愤图强 | 输掉比赛后，他＿＿，每天苦练，第二年终于拿了冠军。
-四面楚歌 | sì miàn chǔ gē | besieged on all sides | 比喻四面受敌，陷入孤立 | 他的观点没有一个人支持，在会上陷入了＿＿的处境。
-背水一战 | bèi shuǐ yí zhàn | to fight with one's back to the river | 比喻在没有退路的情况下拼一次 | 这是最后一次机会，我们只能＿＿，全力去拼。
-草木皆兵 | cǎo mù jiē bīng | to see enemies everywhere | 形容非常惊慌，疑神疑鬼 | 古代有个国君打仗时远远望见山上的草木，以为都是敌人的士兵，这就是＿＿的来历。
-指鹿为马 | zhǐ lù wéi mǎ | to call a deer a horse | 比喻故意颠倒是非 | 秦朝的赵高把一头鹿说成是马，大臣们不敢反对，这就是＿＿的故事。
+完璧归赵 | wán bì - guī zhào | to return something intact to its owner | 比喻把借来的原物丝毫无损地还给本人 | 借来的书我一定会好好保管，到时候＿＿。
+负荆请罪 | fù jīng - qǐng zuì | to offer a humble apology | 主动向人认错 | 他知道自己错了，第二天就主动＿＿，向朋友道了歉。
+围魏救赵 | wéi wèi - jiù zhào | to relieve an ally by attacking the enemy's home | 比喻攻击对方的要害，迫使对方撤退 | 战国时齐国军队不直接去赵国，而是去攻打魏国的都城，逼魏军回来，这就是＿＿。
+退避三舍 | tuì bì - sān shè | to give way to avoid a clash | 主动让步，不跟人争 | 他力气大，脾气又急，同学们见了他都＿＿。
+唇亡齿寒 | chún wáng - chǐ hán | if the lips are gone, the teeth feel the cold | 比喻双方关系密切，互相依存 | 这两个小国＿＿，一个灭亡了，另一个也很难保住。
+卧薪尝胆 | wò xīn - cháng dǎn | to endure hardship in order to rise again | 形容刻苦自励，发愤图强 | 输掉比赛后，他＿＿，每天苦练，第二年终于拿了冠军。
+四面楚歌 | sì miàn - chǔ gē | besieged on all sides | 比喻四面受敌，陷入孤立 | 他的观点没有一个人支持，在会上陷入了＿＿的处境。
+背水一战 | bèi shuǐ - yí zhàn | to fight with one's back to the river | 比喻在没有退路的情况下拼一次 | 这是最后一次机会，我们只能＿＿，全力去拼。
+草木皆兵 | cǎo mù - jiē bīng | to see enemies everywhere | 形容非常惊慌，疑神疑鬼 | 古代有个国君打仗时远远望见山上的草木，以为都是敌人的士兵，这就是＿＿的来历。
+指鹿为马 | zhǐ lù - wéi mǎ | to call a deer a horse | 比喻故意颠倒是非 | 秦朝的赵高把一头鹿说成是马，大臣们不敢反对，这就是＿＿的故事。
 `,
   },
   {
     theme: ["The Three Kingdoms", "三国故事"],
     data: `
-三顾茅庐 | sān gù máo lú | to visit three times to win over a talent | 比喻真心诚意地一再邀请 | 为了请这位专家来工作，校长＿＿，终于打动了他。
-初出茅庐 | chū chū máo lú | young and inexperienced | 比喻刚进入社会，缺少经验 | 他刚毕业，还是个＿＿的年轻人，很多事情都不懂。
-草船借箭 | cǎo chuán jiè jiàn | borrowing arrows with straw boats | 比喻巧妙地利用别人的力量 | 在小说三国演义里，诸葛亮用＿＿的办法，三天就得到了十万支箭。
+三顾茅庐 | sān gù - máo lú | to visit three times to win over a talent | 比喻真心诚意地一再邀请 | 为了请这位专家来工作，校长＿＿，终于打动了他。
+初出茅庐 | chū chū - máo lú | young and inexperienced | 比喻刚进入社会，缺少经验 | 他刚毕业，还是个＿＿的年轻人，很多事情都不懂。
+草船借箭 | cǎo chuán - jiè jiàn | borrowing arrows with straw boats | 比喻巧妙地利用别人的力量 | 在小说三国演义里，诸葛亮用＿＿的办法，三天就得到了十万支箭。
 刘备 | liú bèi | Liu Bei | 三国时蜀国的建立者 | ＿＿三次去请诸葛亮，才请他出山帮忙。
 诸葛亮 | zhū gě liàng | Zhuge Liang | 三国时蜀国的丞相，以智慧闻名 | 人们常用＿＿来比喻非常聪明、会出主意的人。
 曹操 | cáo cāo | Cao Cao | 三国时魏国的奠基人 | ＿＿是东汉末年的政治家，也是一位诗人。
 关羽 | guān yǔ | Guan Yu | 刘备手下的大将，以忠义闻名 | 后人尊称＿＿为“关公”。
 张飞 | zhāng fēi | Zhang Fei | 刘备手下的大将，性格勇猛直爽 | 在三国故事里，＿＿是一个脾气急、说话直的猛将。
-说曹操曹操到 | shuō cáo cāo cáo cāo dào | speak of the devil | 刚说到某人，某人就来了 | 我们正说着小王呢，他就推门进来了，真是＿＿。
-三个臭皮匠 | sān gè chòu pí jiàng | three cobblers (with their wits combined) | 比喻人多智慧多 | 俗话说：“＿＿，顶个诸葛亮。”大家一起想办法吧。
+说曹操曹操到 | shuō / cáo cāo / cáo cāo / dào | speak of the devil | 刚说到某人，某人就来了 | 我们正说着小王呢，他就推门进来了，真是＿＿。
+三个臭皮匠 | sān / gè / chòu pí jiàng | three cobblers (with their wits combined) | 比喻人多智慧多 | 俗话说：“＿＿，顶个诸葛亮。”大家一起想办法吧。
 `,
   },
   {
     theme: ["Studying Hard", "勤学的故事"],
     data: `
-凿壁偷光 | záo bì tōu guāng | to bore through the wall for light to read by | 形容家境贫寒而刻苦读书 | 古时候有个孩子家里点不起灯，就在墙上挖了个小洞，借邻居家的光读书，这就是＿＿。
-囊萤映雪 | náng yíng yìng xuě | to read by fireflies and snow | 形容勤学苦读 | 古人把会发光的小虫装在袋子里照明，或者借雪的反光读书，后人用＿＿形容刻苦学习。
-悬梁刺股 | xuán liáng cì gǔ | to tie one's hair to a beam to keep awake | 形容学习极其刻苦，不怕吃苦 | 古人读书困了，就把头发系在房梁上，这种精神后来被说成＿＿。
-程门立雪 | chéng mén lì xuě | to stand in the snow at the master's door | 形容尊敬老师、诚心求学 | 杨时在老师门外的大雪里站着等老师醒来，这就是＿＿的故事。
-孟母三迁 | mèng mǔ sān qiān | Mencius's mother moves house three times | 比喻父母为孩子选择好的环境 | 为了让孩子在好环境里成长，她搬了好几次家，真有点像＿＿。
-手不释卷 | shǒu bù shì juàn | always with a book in hand | 形容勤奋好学 | 爷爷＿＿，八十岁了每天还要读两个小时的书。
-学富五车 | xué fù wǔ chē | very learned | 形容读书多，学问大 | 这位老教授＿＿，什么问题都难不倒他。 | 才高八斗
-才高八斗 | cái gāo bā dǒu | of great literary talent | 形容很有文才 | 人们称赞他＿＿，写出的诗文没有人比得上。 | 学富五车
-七步成诗 | qī bù chéng shī | to compose a poem in seven paces | 形容才思敏捷 | 传说曹植在走七步路的时间里作了一首诗，这就是＿＿的故事。
-江郎才尽 | jiāng láng cái jìn | to have exhausted one's talent | 比喻才思减退 | 他年轻时写了很多好诗，后来却再也写不出好作品，人们说他＿＿了。
+凿壁偷光 | záo bì - tōu guāng | to bore through the wall for light to read by | 形容家境贫寒而刻苦读书 | 古时候有个孩子家里点不起灯，就在墙上挖了个小洞，借邻居家的光读书，这就是＿＿。
+囊萤映雪 | náng yíng - yìng xuě | to read by fireflies and snow | 形容勤学苦读 | 古人把会发光的小虫装在袋子里照明，或者借雪的反光读书，后人用＿＿形容刻苦学习。
+悬梁刺股 | xuán liáng - cì gǔ | to tie one's hair to a beam to keep awake | 形容学习极其刻苦，不怕吃苦 | 古人读书困了，就把头发系在房梁上，这种精神后来被说成＿＿。
+程门立雪 | chéng mén - lì xuě | to stand in the snow at the master's door | 形容尊敬老师、诚心求学 | 杨时在老师门外的大雪里站着等老师醒来，这就是＿＿的故事。
+孟母三迁 | mèng mǔ - sān qiān | Mencius's mother moves house three times | 比喻父母为孩子选择好的环境 | 为了让孩子在好环境里成长，她搬了好几次家，真有点像＿＿。
+手不释卷 | shǒu bù - shì juàn | always with a book in hand | 形容勤奋好学 | 爷爷＿＿，八十岁了每天还要读两个小时的书。
+学富五车 | xué fù - wǔ chē | very learned | 形容读书多，学问大 | 这位老教授＿＿，什么问题都难不倒他。 | 才高八斗
+才高八斗 | cái gāo - bā dǒu | of great literary talent | 形容很有文才 | 人们称赞他＿＿，写出的诗文没有人比得上。 | 学富五车
+七步成诗 | qī bù - chéng shī | to compose a poem in seven paces | 形容才思敏捷 | 传说曹植在走七步路的时间里作了一首诗，这就是＿＿的故事。
+江郎才尽 | jiāng láng - cái jìn | to have exhausted one's talent | 比喻才思减退 | 他年轻时写了很多好诗，后来却再也写不出好作品，人们说他＿＿了。
 `,
   },
   {
     theme: ["Craft and Skill", "技艺"],
     data: `
-胸有成竹 | xiōng yǒu chéng zhú | to have a well-thought-out plan | 做事之前已经有了全面的打算 | 这道题他早就想好了解法，回答起来＿＿。
-班门弄斧 | bān mén nòng fǔ | to show off before an expert | 在行家面前炫耀本领 | 在书法家面前写毛笔字，我这是＿＿了。
-入木三分 | rù mù sān fēn | penetrating, profound | 形容分析深刻或书法有力 | 这篇评论把问题分析得＿＿，让人很佩服。
-目无全牛 | mù wú quán niú | to have mastered one's craft | 形容技术非常熟练，看得透事物的内部 | 老师傅修了一辈子钟表，拆开任何一块表都＿＿，几分钟就能找出问题。
-百步穿杨 | bǎi bù chuān yáng | to hit a willow leaf from a hundred paces | 形容射箭非常准 | 他射箭的本领很高，能够＿＿。
-运斤成风 | yùn jīn chéng fēng | to wield the axe like the wind | 形容手法熟练，技艺高超 | 这位木匠＿＿，一把斧子用得非常灵活。 | 出神入化
-巧夺天工 | qiǎo duó tiān gōng | workmanship surpassing nature | 人造的精美胜过自然 | 这件玉雕＿＿，雕出来的花像真的一样。
-出神入化 | chū shén rù huà | to reach perfection | 形容技艺达到了极高的境界 | 他的魔术表演＿＿，观众们都看呆了。 | 运斤成风
+胸有成竹 | xiōng yǒu - chéng zhú | to have a well-thought-out plan | 做事之前已经有了全面的打算 | 这道题他早就想好了解法，回答起来＿＿。
+班门弄斧 | bān mén - nòng fǔ | to show off before an expert | 在行家面前炫耀本领 | 在书法家面前写毛笔字，我这是＿＿了。
+入木三分 | rù mù - sān fēn | penetrating, profound | 形容分析深刻或书法有力 | 这篇评论把问题分析得＿＿，让人很佩服。
+目无全牛 | mù wú - quán niú | to have mastered one's craft | 形容技术非常熟练，看得透事物的内部 | 老师傅修了一辈子钟表，拆开任何一块表都＿＿，几分钟就能找出问题。
+百步穿杨 | bǎi bù - chuān yáng | to hit a willow leaf from a hundred paces | 形容射箭非常准 | 他射箭的本领很高，能够＿＿。
+运斤成风 | yùn jīn - chéng fēng | to wield the axe like the wind | 形容手法熟练，技艺高超 | 这位木匠＿＿，一把斧子用得非常灵活。 | 出神入化
+巧夺天工 | qiǎo duó - tiān gōng | workmanship surpassing nature | 人造的精美胜过自然 | 这件玉雕＿＿，雕出来的花像真的一样。
+出神入化 | chū shén - rù huà | to reach perfection | 形容技艺达到了极高的境界 | 他的魔术表演＿＿，观众们都看呆了。 | 运斤成风
 鲁班 | lǔ bān | Lu Ban | 春秋时有名的工匠 | ＿＿是古代有名的工匠，被后来的木匠尊为祖师。
-一技之长 | yí jì zhī cháng | a particular skill | 某一种专门的技能 | 学会一门手艺，有了＿＿，就不怕找不到工作。
+一技之长 | yí jì - zhī cháng | a particular skill | 某一种专门的技能 | 学会一门手艺，有了＿＿，就不怕找不到工作。
 `,
   },
   {
     theme: ["Persistence and Giving Up", "坚持和放弃"],
     data: `
-水滴石穿 | shuǐ dī shí chuān | constant dripping wears away the stone | 比喻只要坚持，力量小也能成功 | ＿＿，只要每天背十个单词，一年下来就很可观了。 | 聚沙成塔
-一曝十寒 | yí pù shí hán | to work by fits and starts | 比喻学习或工作没有恒心 | 学习不能＿＿，要天天坚持。
-有始有终 | yǒu shǐ yǒu zhōng | to see something through | 做事坚持到底 | 既然答应了这件事，就要＿＿，不能做到一半就不管了。
-百折不挠 | bǎi zhé bù náo | undaunted by repeated setbacks | 无论受多少挫折都不退缩 | 他经历了很多失败，却＿＿，最后终于成功了。
-聚沙成塔 | jù shā chéng tǎ | many a little makes a mickle | 比喻积少成多 | 每人捐一点，＿＿，就能帮助很多有困难的人。 | 水滴石穿
-虎头蛇尾 | hǔ tóu shé wěi | a strong start and a weak finish | 比喻开始声势很大，后来劲头很小 | 他做事总是＿＿，开头很热情，没几天就放弃了。
-一鼓作气 | yì gǔ zuò qì | to press on in one go | 趁劲头大的时候一下子把事情做完 | 我们＿＿爬上了山顶，中间一次也没休息。
-再接再厉 | zài jiē zài lì | to keep up the effort | 继续努力，更加努力 | 这次比赛你们表现得很好，希望＿＿，争取更好的成绩。
-卷土重来 | juǎn tǔ chóng lái | to make a comeback | 失败以后重新恢复力量再来 | 去年输了比赛，今年他们又＿＿，终于赢了冠军。
-功败垂成 | gōng bài chuí chéng | to fail on the verge of success | 事情快要成功的时候失败了 | 只差最后一步，他却＿＿，真让人可惜。
+水滴石穿 | shuǐ dī - shí chuān | constant dripping wears away the stone | 比喻只要坚持，力量小也能成功 | ＿＿，只要每天背十个单词，一年下来就很可观了。 | 聚沙成塔
+一曝十寒 | yí pù - shí hán | to work by fits and starts | 比喻学习或工作没有恒心 | 学习不能＿＿，要天天坚持。
+有始有终 | yǒu shǐ - yǒu zhōng | to see something through | 做事坚持到底 | 既然答应了这件事，就要＿＿，不能做到一半就不管了。
+百折不挠 | bǎi zhé - bù náo | undaunted by repeated setbacks | 无论受多少挫折都不退缩 | 他经历了很多失败，却＿＿，最后终于成功了。
+聚沙成塔 | jù shā - chéng tǎ | many a little makes a mickle | 比喻积少成多 | 每人捐一点，＿＿，就能帮助很多有困难的人。 | 水滴石穿
+虎头蛇尾 | hǔ tóu - shé wěi | a strong start and a weak finish | 比喻开始声势很大，后来劲头很小 | 他做事总是＿＿，开头很热情，没几天就放弃了。
+一鼓作气 | yì gǔ - zuò qì | to press on in one go | 趁劲头大的时候一下子把事情做完 | 我们＿＿爬上了山顶，中间一次也没休息。
+再接再厉 | zài jiē - zài lì | to keep up the effort | 继续努力，更加努力 | 这次比赛你们表现得很好，希望＿＿，争取更好的成绩。
+卷土重来 | juǎn tǔ - chóng lái | to make a comeback | 失败以后重新恢复力量再来 | 去年输了比赛，今年他们又＿＿，终于赢了冠军。
+功败垂成 | gōng bài - chuí chéng | to fail on the verge of success | 事情快要成功的时候失败了 | 只差最后一步，他却＿＿，真让人可惜。
 `,
   },
   {
     theme: ["Friends in Need", "朋友之间"],
     data: `
-高山流水 | gāo shān liú shuǐ | lofty mountains and flowing water (a perfect friendship) | 比喻知己难得，也比喻乐曲高妙 | 他们两人都爱音乐，彼此最懂对方，是一对＿＿般的知己。
+高山流水 | gāo shān - liú shuǐ | lofty mountains and flowing water (a perfect friendship) | 比喻知己难得，也比喻乐曲高妙 | 他们两人都爱音乐，彼此最懂对方，是一对＿＿般的知己。
 知音 | zhī yīn | a friend who truly understands one | 非常了解自己的朋友 | 人生难得遇到一个＿＿。
-锦上添花 | jǐn shàng tiān huā | to make what is good even better | 在好的上面再加好的 | 他本来就很优秀，这次获奖更是＿＿。
-落井下石 | luò jǐng xià shí | to hit a person when he is down | 趁别人危难时加以陷害 | 别人遇到困难，他不但不帮忙，反而在这个时候说他的坏话，这是＿＿。
-过河拆桥 | guò hé chāi qiáo | to abandon one's helpers after success | 比喻达到目的以后，就不再理会帮助过自己的人 | 他事情办成了，就再也不理那些帮过他的人，真是＿＿。
-拔刀相助 | bá dāo xiāng zhù | to come to someone's aid | 见到不平的事挺身出来帮助 | 看到弱小的同学被欺负，他总是站出来＿＿。
-一臂之力 | yí bì zhī lì | a helping hand | 一部分力量，一点帮助 | 你有困难就说，我愿意助你＿＿。
-同甘共苦 | tóng gān gòng kǔ | to share joys and sorrows | 共同享受幸福，共同承担困难 | 他们夫妻＿＿几十年，感情一直很好。 | 患难与共
-患难与共 | huàn nàn yǔ gòng | to stand together through hardship | 共同承担危险和困难 | 在那场大地震中，全村人＿＿，一起重建了家园。 | 同甘共苦
-齐心协力 | qí xīn xié lì | to work as one | 大家一条心，共同努力 | 只要我们＿＿，就一定能把这件事办好。
+锦上添花 | jǐn shàng - tiān huā | to make what is good even better | 在好的上面再加好的 | 他本来就很优秀，这次获奖更是＿＿。
+落井下石 | luò jǐng - xià shí | to hit a person when he is down | 趁别人危难时加以陷害 | 别人遇到困难，他不但不帮忙，反而在这个时候说他的坏话，这是＿＿。
+过河拆桥 | guò hé - chāi qiáo | to abandon one's helpers after success | 比喻达到目的以后，就不再理会帮助过自己的人 | 他事情办成了，就再也不理那些帮过他的人，真是＿＿。
+拔刀相助 | bá dāo - xiāng zhù | to come to someone's aid | 见到不平的事挺身出来帮助 | 看到弱小的同学被欺负，他总是站出来＿＿。
+一臂之力 | yí bì - zhī lì | a helping hand | 一部分力量，一点帮助 | 你有困难就说，我愿意助你＿＿。
+同甘共苦 | tóng gān - gòng kǔ | to share joys and sorrows | 共同享受幸福，共同承担困难 | 他们夫妻＿＿几十年，感情一直很好。 | 患难与共
+患难与共 | huàn nàn - yǔ gòng | to stand together through hardship | 共同承担危险和困难 | 在那场大地震中，全村人＿＿，一起重建了家园。 | 同甘共苦
+齐心协力 | qí xīn - xié lì | to work as one | 大家一条心，共同努力 | 只要我们＿＿，就一定能把这件事办好。
 `,
   },
   {
     theme: ["Growing Up and Growing Old", "成长和年纪"],
     data: `
-刮目相看 | guā mù xiāng kàn | to see someone in a new light | 用新的眼光来看待 | 他这学期进步很快，老师和同学都对他＿＿。
-士别三日 | shì bié sān rì | after three days apart (one must look at a person anew) | 比喻人的进步很快，不能用老眼光看人 | 俗话说＿＿，当刮目相看，半年不见，你的汉语说得这么好了！
-青出于蓝 | qīng chū yú lán | the pupil surpasses the master | 比喻学生超过老师 | 他的学生后来比他更有名，真是＿＿。
-大器晚成 | dà qì wǎn chéng | great talents mature late | 比喻有杰出才能的人往往出名得迟 | 他五十岁才出版第一本小说，可以说是＿＿。
-少年老成 | shào nián lǎo chéng | mature beyond one's years | 年纪虽轻，却很稳重 | 这个孩子才十二岁，说话做事却很稳重，真是＿＿。
-乳臭未干 | rǔ xiù wèi gān | wet behind the ears | 形容人年纪小，不懂事，带有轻视的意思 | 别看不起他是个＿＿的孩子，他的想法可不简单。
-宝刀不老 | bǎo dāo bù lǎo | still going strong | 比喻年纪虽老，本领不减 | 七十岁的老教练上场示范，动作还是那么标准，真是＿＿。 | 老当益壮
-老当益壮 | lǎo dāng yì zhuàng | old but vigorous | 年纪虽老，志气更大，干劲更足 | 爷爷＿＿，退休以后还学会了开车，每天去公园锻炼。 | 宝刀不老
-后起之秀 | hòu qǐ zhī xiù | a promising newcomer | 后来出现的优秀人才 | 这位年轻的棋手是围棋界的＿＿，已经赢了好几位老将。
-年富力强 | nián fù lì qiáng | in the prime of life | 正当壮岁，精神足 | 他三十多岁，正是＿＿的时候。
+刮目相看 | guā mù - xiāng kàn | to see someone in a new light | 用新的眼光来看待 | 他这学期进步很快，老师和同学都对他＿＿。
+士别三日 | shì bié - sān rì | after three days apart (one must look at a person anew) | 比喻人的进步很快，不能用老眼光看人 | 俗话说＿＿，当刮目相看，半年不见，你的汉语说得这么好了！
+青出于蓝 | qīng chū - yú lán | the pupil surpasses the master | 比喻学生超过老师 | 他的学生后来比他更有名，真是＿＿。
+大器晚成 | dà qì - wǎn chéng | great talents mature late | 比喻有杰出才能的人往往出名得迟 | 他五十岁才出版第一本小说，可以说是＿＿。
+少年老成 | shào nián - lǎo chéng | mature beyond one's years | 年纪虽轻，却很稳重 | 这个孩子才十二岁，说话做事却很稳重，真是＿＿。
+乳臭未干 | rǔ xiù - wèi gān | wet behind the ears | 形容人年纪小，不懂事，带有轻视的意思 | 别看不起他是个＿＿的孩子，他的想法可不简单。
+宝刀不老 | bǎo dāo - bù lǎo | still going strong | 比喻年纪虽老，本领不减 | 七十岁的老教练上场示范，动作还是那么标准，真是＿＿。 | 老当益壮
+老当益壮 | lǎo dāng - yì zhuàng | old but vigorous | 年纪虽老，志气更大，干劲更足 | 爷爷＿＿，退休以后还学会了开车，每天去公园锻炼。 | 宝刀不老
+后起之秀 | hòu qǐ - zhī xiù | a promising newcomer | 后来出现的优秀人才 | 这位年轻的棋手是围棋界的＿＿，已经赢了好几位老将。
+年富力强 | nián fù - lì qiáng | in the prime of life | 正当壮岁，精神足 | 他三十多岁，正是＿＿的时候。
 `,
   },
   {
     theme: ["Healers of Old", "医术典故"],
     data: `
 扁鹊 | biǎn què | Bian Que | 战国时的名医 | ＿＿是战国时期的名医，传说他总结了望、闻、问、切的看病方法。
-对症下药 | duì zhèng xià yào | to suit the remedy to the problem | 比喻针对具体情况想办法 | 学习成绩不好，要先找到原因，才能＿＿。
-妙手回春 | miào shǒu huí chūn | to restore to health with skilled hands | 称赞医生医术高明 | 病人出院时送给医生一面锦旗，上面写着“＿＿”。 | 起死回生
-起死回生 | qǐ sǐ huí shēng | to bring back from the brink | 把快要死的人救活，比喻把没有希望的事情挽救过来 | 新来的经理改变了经营方法，让这家快要倒闭的工厂＿＿。 | 妙手回春
-悬壶济世 | xuán hú jì shì | to practise medicine for the good of all | 指行医救人 | 他从医学院毕业后回到家乡，＿＿，给乡亲们看病。
+对症下药 | duì zhèng - xià yào | to suit the remedy to the problem | 比喻针对具体情况想办法 | 学习成绩不好，要先找到原因，才能＿＿。
+妙手回春 | miào shǒu - huí chūn | to restore to health with skilled hands | 称赞医生医术高明 | 病人出院时送给医生一面锦旗，上面写着“＿＿”。 | 起死回生
+起死回生 | qǐ sǐ - huí shēng | to bring back from the brink | 把快要死的人救活，比喻把没有希望的事情挽救过来 | 新来的经理改变了经营方法，让这家快要倒闭的工厂＿＿。 | 妙手回春
+悬壶济世 | xuán hú - jì shì | to practise medicine for the good of all | 指行医救人 | 他从医学院毕业后回到家乡，＿＿，给乡亲们看病。
 杏林 | xìng lín | apricot grove (the medical world) | 指医学界 | 三国时的董奉给人治病不收钱，只请病好的人种几株杏树，后来人们用＿＿称医学界。
-望闻问切 | wàng wén wèn qiè | the four diagnostic methods | 中医看病的四种方法 | 中医看病讲究＿＿，看、听、问、摸脉都很重要。
-药到病除 | yào dào bìng chú | an instant cure | 药一吃，病就好 | 这位医生经验丰富，开的药常常＿＿。
-防微杜渐 | fáng wēi dù jiàn | to nip in the bud | 在错误或坏事刚开始时就加以制止 | 小错不改会变成大错，所以要＿＿。
+望闻问切 | wàng wén - wèn qiè | the four diagnostic methods | 中医看病的四种方法 | 中医看病讲究＿＿，看、听、问、摸脉都很重要。
+药到病除 | yào dào - bìng chú | an instant cure | 药一吃，病就好 | 这位医生经验丰富，开的药常常＿＿。
+防微杜渐 | fáng wēi - dù jiàn | to nip in the bud | 在错误或坏事刚开始时就加以制止 | 小错不改会变成大错，所以要＿＿。
 李时珍 | lǐ shí zhēn | Li Shizhen | 明代医学家，写了本草纲目 | 明朝的医学家＿＿花了近三十年时间，写成了本草纲目。
 `,
   },
   {
     theme: ["Numbers and Measures", "数字和量词的成语"],
     data: `
-一举两得 | yì jǔ liǎng dé | to kill two birds with one stone | 干了一回，却有双份收获 | 骑自行车上班，既锻炼了身体，又保护了环境，真是＿＿。
-三心二意 | sān xīn èr yì | half-hearted | 不专心，拿不定主意 | 做作业要专心，不能＿＿。
-九牛一毛 | jiǔ niú yì máo | a drop in the ocean | 比喻很多中的极少部分 | 这点钱对他来说只是＿＿。
-一字千金 | yí zì qiān jīn | each word worth a thousand pieces of gold | 形容文辞精妙，价值极高 | 这位作家的文章写得精彩，被誉为＿＿。
-七上八下 | qī shàng bā xià | on tenterhooks | 心里不安，慌乱 | 等考试成绩的时候，他心里＿＿的。
-十全十美 | shí quán shí měi | perfect | 各方面都非常完美 | 世界上没有＿＿的人，每个人都有缺点。
-万无一失 | wàn wú yì shī | perfectly safe | 绝对不会出差错 | 出发前他把计划检查了好几遍，保证＿＿。
-五湖四海 | wǔ hú sì hǎi | all corners of the land | 指全国各地 | 我们来自＿＿，为了同一个目标走到一起。
-一波三折 | yì bō sān zhé | full of twists and turns | 比喻事情进行中变化很多 | 这次旅行＿＿，先是航班取消，后来又丢了行李。
-得寸进尺 | dé cùn jìn chǐ | give an inch and they will take a mile | 得到一点还想要更多 | 你让了他一次，他就＿＿，要求越来越多。
+一举两得 | yì jǔ - liǎng dé | to kill two birds with one stone | 干了一回，却有双份收获 | 骑自行车上班，既锻炼了身体，又保护了环境，真是＿＿。
+三心二意 | sān xīn - èr yì | half-hearted | 不专心，拿不定主意 | 做作业要专心，不能＿＿。
+九牛一毛 | jiǔ niú - yì máo | a drop in the ocean | 比喻很多中的极少部分 | 这点钱对他来说只是＿＿。
+一字千金 | yí zì - qiān jīn | each word worth a thousand pieces of gold | 形容文辞精妙，价值极高 | 这位作家的文章写得精彩，被誉为＿＿。
+七上八下 | qī shàng - bā xià | on tenterhooks | 心里不安，慌乱 | 等考试成绩的时候，他心里＿＿的。
+十全十美 | shí quán - shí měi | perfect | 各方面都非常完美 | 世界上没有＿＿的人，每个人都有缺点。
+万无一失 | wàn wú - yì shī | perfectly safe | 绝对不会出差错 | 出发前他把计划检查了好几遍，保证＿＿。
+五湖四海 | wǔ hú - sì hǎi | all corners of the land | 指全国各地 | 我们来自＿＿，为了同一个目标走到一起。
+一波三折 | yì bō - sān zhé | full of twists and turns | 比喻事情进行中变化很多 | 这次旅行＿＿，先是航班取消，后来又丢了行李。
+得寸进尺 | dé cùn - jìn chǐ | give an inch and they will take a mile | 得到一点还想要更多 | 你让了他一次，他就＿＿，要求越来越多。
 `,
   },
   {
     theme: ["Myths and Old Tales", "神话和古代故事"],
     data: `
-盘古开天 | pán gǔ kāi tiān | Pangu separates heaven and earth | 传说中最早的巨人劈分乾坤的神话 | 在＿＿的神话里，天和地原来是连在一起的。
-精卫填海 | jīng wèi tián hǎi | Jingwei fills the sea | 比喻意志坚决，不怕困难 | 在＿＿的神话里，一只小鸟每天衔着石子去填大海。
-夸父逐日 | kuā fù zhú rì | Kuafu chases the sun | 比喻有远大的志向 | 在＿＿的神话里，一个巨人追着太阳一直跑。
-牛郎织女 | niú láng zhī nǚ | the Cowherd and the Weaver Girl | 传说中的一对夫妻，每年只能见一次面 | 传说每年七月初七，＿＿会在鹊桥上相会。
-天衣无缝 | tiān yī wú fèng | flawless | 比喻事物完美，没有破绽 | 他们的配合＿＿，一点问题也没有。
-八仙过海 | bā xiān guò hǎi | the Eight Immortals cross the sea | 比喻各有各的办法 | ＿＿，各显神通，比赛中每个队都用上了自己的绝招。
-姜太公钓鱼 | jiāng tài gōng diào yú | Jiang Taigong fishing | 比喻心甘情愿地去做某事 | ＿＿，愿者上钩，他自己愿意参加，谁也没逼他。
-王婆卖瓜 | wáng pó mài guā | to blow one's own trumpet | 比喻自己夸自己 | 他总说自己做的菜最好吃，真是＿＿，自卖自夸。
-孔融让梨 | kǒng róng ràng lí | Kong Rong gives up the bigger pear | 比喻懂得谦让 | ＿＿的故事告诉孩子们要学会谦让。
-曹冲称象 | cáo chōng chēng xiàng | Cao Chong weighs the elephant | 比喻用聪明的办法解决难题 | 在＿＿的故事里，一个小孩子用船和石头称出了大象的重量。
+盘古开天 | pán gǔ - kāi tiān | Pangu separates heaven and earth | 传说中最早的巨人劈分乾坤的神话 | 在＿＿的神话里，天和地原来是连在一起的。
+精卫填海 | jīng wèi - tián hǎi | Jingwei fills the sea | 比喻意志坚决，不怕困难 | 在＿＿的神话里，一只小鸟每天衔着石子去填大海。
+夸父逐日 | kuā fù - zhú rì | Kuafu chases the sun | 比喻有远大的志向 | 在＿＿的神话里，一个巨人追着太阳一直跑。
+牛郎织女 | niú láng - zhī nǚ | the Cowherd and the Weaver Girl | 传说中的一对夫妻，每年只能见一次面 | 传说每年七月初七，＿＿会在鹊桥上相会。
+天衣无缝 | tiān yī - wú fèng | flawless | 比喻事物完美，没有破绽 | 他们的配合＿＿，一点问题也没有。
+八仙过海 | bā xiān - guò hǎi | the Eight Immortals cross the sea | 比喻各有各的办法 | ＿＿，各显神通，比赛中每个队都用上了自己的绝招。
+姜太公钓鱼 | jiāng tài gōng / diào yú | Jiang Taigong fishing | 比喻心甘情愿地去做某事 | ＿＿，愿者上钩，他自己愿意参加，谁也没逼他。
+王婆卖瓜 | wáng pó - mài guā | to blow one's own trumpet | 比喻自己夸自己 | 他总说自己做的菜最好吃，真是＿＿，自卖自夸。
+孔融让梨 | kǒng róng - ràng lí | Kong Rong gives up the bigger pear | 比喻懂得谦让 | ＿＿的故事告诉孩子们要学会谦让。
+曹冲称象 | cáo chōng - chēng xiàng | Cao Chong weighs the elephant | 比喻用聪明的办法解决难题 | 在＿＿的故事里，一个小孩子用船和石头称出了大象的重量。
 `,
   },
   {
@@ -621,7 +621,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     data: `
 出处 | chū chù | source (of a quotation) | 引文或典故的来源 | 这个成语的＿＿在哪本古书里，你查过吗？ | 来历
 用典 | yòng diǎn | to use allusions | 在诗文里引述古代的故事或语句 | 古人写诗喜欢＿＿，读的时候要了解背后的故事。
-引经据典 | yǐn jīng jù diǎn | to quote the classics | 引用经典书籍里的语句或故事 | 他说话喜欢＿＿，一开口就是古书里的话。
+引经据典 | yǐn jīng - jù diǎn | to quote the classics | 引用经典书籍里的语句或故事 | 他说话喜欢＿＿，一开口就是古书里的话。
 来历 | lái lì | origin, background | 人或事物的来源和经历 | 这块石碑的＿＿，村里的老人都说得清楚。 | 出处
 掌故 | zhǎng gù | anecdotes of history and customs | 关于历史人物和制度的故事 | 这位老先生熟悉北京的＿＿，讲起老胡同的故事来头头是道。
 佳话 | jiā huà | a story passed on with praise | 流传开来、被人称赞的事 | 两位老人互相帮助几十年的故事，在村里传为＿＿。 | 美谈
@@ -634,16 +634,16 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Fortune Turns", "祸福变化"],
     data: `
-苦尽甘来 | kǔ jìn gān lái | after bitterness comes sweetness | 困难过去，好日子到来 | 他们经过多年的努力，终于＿＿，过上了好日子。 | 时来运转
-乐极生悲 | lè jí shēng bēi | extreme joy begets sorrow | 高兴过了头，反而遇上伤心事 | 他赢了比赛高兴得跳起来，结果扭伤了脚，真是＿＿。
-时来运转 | shí lái yùn zhuǎn | luck turns for the better | 机会到了，处境变好 | 他失业了好几个月，最近＿＿，找到了一份好工作。 | 苦尽甘来
-好事多磨 | hǎo shì duō mó | good things take trouble | 美满的结果常要经过一番波折才能实现 | ＿＿，这件事虽然不顺利，但最后一定能办成。
-柳暗花明 | liǔ àn huā míng | light at the end of the tunnel | 比喻在困难中出现了转机 | 正当他们找不到出路的时候，事情突然＿＿，有了新的希望。
-转危为安 | zhuǎn wēi wéi ān | to pull through | 从险境变得平稳 | 经过医生的抢救，病人终于＿＿。
-喜出望外 | xǐ chū wàng wài | overjoyed | 遇到意想不到的好事而特别高兴 | 收到大学的录取通知书，他＿＿。
-节外生枝 | jié wài shēng zhī | to raise unexpected complications | 比喻在原有问题之外又出现了新问题 | 事情就快办好了，你可别再＿＿。
-失而复得 | shī ér fù dé | to recover what was lost | 丢了的东西又找了回来 | 丢了三天的小狗自己跑回了家，这只＿＿的小狗让全家人高兴极了。
-福无双至 | fú wú shuāng zhì | blessings never come in pairs | 好事不会接连到来 | 俗话说＿＿，祸不单行，他刚丢了钱包，又把手机弄坏了。
+苦尽甘来 | kǔ jìn - gān lái | after bitterness comes sweetness | 困难过去，好日子到来 | 他们经过多年的努力，终于＿＿，过上了好日子。 | 时来运转
+乐极生悲 | lè jí - shēng bēi | extreme joy begets sorrow | 高兴过了头，反而遇上伤心事 | 他赢了比赛高兴得跳起来，结果扭伤了脚，真是＿＿。
+时来运转 | shí lái - yùn zhuǎn | luck turns for the better | 机会到了，处境变好 | 他失业了好几个月，最近＿＿，找到了一份好工作。 | 苦尽甘来
+好事多磨 | hǎo shì - duō mó | good things take trouble | 美满的结果常要经过一番波折才能实现 | ＿＿，这件事虽然不顺利，但最后一定能办成。
+柳暗花明 | liǔ àn - huā míng | light at the end of the tunnel | 比喻在困难中出现了转机 | 正当他们找不到出路的时候，事情突然＿＿，有了新的希望。
+转危为安 | zhuǎn wēi - wéi ān | to pull through | 从险境变得平稳 | 经过医生的抢救，病人终于＿＿。
+喜出望外 | xǐ chū - wàng wài | overjoyed | 遇到意想不到的好事而特别高兴 | 收到大学的录取通知书，他＿＿。
+节外生枝 | jié wài - shēng zhī | to raise unexpected complications | 比喻在原有问题之外又出现了新问题 | 事情就快办好了，你可别再＿＿。
+失而复得 | shī ér - fù dé | to recover what was lost | 丢了的东西又找了回来 | 丢了三天的小狗自己跑回了家，这只＿＿的小狗让全家人高兴极了。
+福无双至 | fú wú - shuāng zhì | blessings never come in pairs | 好事不会接连到来 | 俗话说＿＿，祸不单行，他刚丢了钱包，又把手机弄坏了。
 `,
   },
   // Unit 3: Philosophy.
@@ -658,8 +658,8 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 毕达哥拉斯 | bì dá gē lā sī | Pythagoras | 古希腊哲学家和数学家 | ＿＿认为万物都是数，西方用他的名字称呼勾股定理。
 芝诺 | zhī nuò | Zeno of Elea | 古希腊哲学家，以提出悖论闻名 | ＿＿提出了一个有名的问题：跑得最快的人也追不上前面的乌龟。
 第欧根尼 | dì ōu gēn ní | Diogenes | 古希腊哲学家，过着极其简单的生活 | 传说＿＿住在一个大缸里，除了一件衣服和一根木棒，几乎什么都没有。
-犬儒学派 | quǎn rú xué pài | the Cynics | 主张过最简单的生活、不在乎财富和名声的古希腊学派 | 第欧根尼是＿＿的代表人物，他认为人应该像狗一样简单地生活。
-斯多葛学派 | sī duō gé xué pài | the Stoics | 古希腊和古罗马的一个哲学派别，重视理性和自制 | ＿＿主张用理性控制情绪，平静地接受无法改变的事情。
+犬儒学派 | quǎn rú / xué pài | the Cynics | 主张过最简单的生活、不在乎财富和名声的古希腊学派 | 第欧根尼是＿＿的代表人物，他认为人应该像狗一样简单地生活。
+斯多葛学派 | sī duō gé / xué pài | the Stoics | 古希腊和古罗马的一个哲学派别，重视理性和自制 | ＿＿主张用理性控制情绪，平静地接受无法改变的事情。
 `,
   },
   {
@@ -695,26 +695,26 @@ export const wordBatches1: readonly LevelWordBatch[] = [
   {
     theme: ["Sayings of Confucius", "孔子的话"],
     data: `
-见贤思齐 | jiàn xián sī qí | to emulate the worthy | 看到比自己好的人就想向对方学习 | 我们要＿＿，向身边优秀的同学学习。
-非礼勿视 | fēi lǐ wù shì | look not at what is improper | 不合礼的东西不看 | 孔子教导学生，不合礼的事不看、不听、不说、不做，其中第一条就是＿＿。
-三十而立 | sān shí ér lì | at thirty one stands firm | 人到了壮年就该能够自主 | 孔子说自己到了三十岁能够自立，后人就用“＿＿”来指三十岁。
-四十不惑 | sì shí bù huò | at forty one has no doubts | 人到中年能够明白事理，心里清楚 | 他今年刚好四十岁，用孔子的话说，已经到了＿＿的年纪。
+见贤思齐 | jiàn xián - sī qí | to emulate the worthy | 看到比自己好的人就想向对方学习 | 我们要＿＿，向身边优秀的同学学习。
+非礼勿视 | fēi lǐ - wù shì | look not at what is improper | 不合礼的东西不看 | 孔子教导学生，不合礼的事不看、不听、不说、不做，其中第一条就是＿＿。
+三十而立 | sān shí - ér lì | at thirty one stands firm | 人到了壮年就该能够自主 | 孔子说自己到了三十岁能够自立，后人就用“＿＿”来指三十岁。
+四十不惑 | sì shí - bù huò | at forty one has no doubts | 人到中年能够明白事理，心里清楚 | 他今年刚好四十岁，用孔子的话说，已经到了＿＿的年纪。
 知天命 | zhī tiān mìng | to know the will of heaven (at fifty) | 指五十岁 | 孔子说“五十而＿＿”，后来人们也用它来指五十岁。
-有教无类 | yǒu jiào wú lèi | education for all | 教育人不分贵贱贫富 | 孔子主张＿＿，不管学生是穷是富，他都愿意教。
-仁者爱人 | rén zhě ài rén | the benevolent love others | 有仁德的人关心和爱护别人 | 儒家主张＿＿，认为有仁德的人一定会关心别人。
+有教无类 | yǒu jiào - wú lèi | education for all | 教育人不分贵贱贫富 | 孔子主张＿＿，不管学生是穷是富，他都愿意教。
+仁者爱人 | rén zhě - ài rén | the benevolent love others | 有仁德的人关心和爱护别人 | 儒家主张＿＿，认为有仁德的人一定会关心别人。
 圣贤 | shèng xián | sages and worthies | 品德高尚、才智超群的人 | 古代读书人以＿＿为榜样，希望自己也能成为有德行的人。
-己所不欲 | jǐ suǒ bù yù | what you would not have done to you | 自己不愿意的事 | “＿＿，勿施于人”的意思是：自己不愿意的事，不要强加给别人。
+己所不欲 | jǐ suǒ - bù yù | what you would not have done to you | 自己不愿意的事 | “＿＿，勿施于人”的意思是：自己不愿意的事，不要强加给别人。
 君子 | jūn zǐ | a person of noble character | 品德高尚的人 | 孔子说，＿＿和而不同，小人同而不和。
 `,
   },
   {
     theme: ["The Way of the Daoists", "道家思想"],
     data: `
-上善若水 | shàng shàn ruò shuǐ | the highest good is like water | 最好的品德像水一样，滋养万物而不争 | 老子说＿＿，因为水帮助万物，却从来不争。
-道法自然 | dào fǎ zì rán | the Dao follows what is natural | 万事万物顺应本性去运行 | 老子主张＿＿，人应该顺着自然的规律去做事。
-无为而治 | wú wéi ér zhì | to govern without interfering | 不过多干涉，让社会自然发展 | 汉朝初年，统治者采用＿＿的办法，让百姓休养生息。
-大巧若拙 | dà qiǎo ruò zhuō | great skill seems clumsy | 真正聪明灵巧的人，表面上看起来很笨 | 这位老工匠平时话不多，看上去笨手笨脚，其实是＿＿。
-庄周梦蝶 | zhuāng zhōu mèng dié | Zhuangzi dreams he is a butterfly | 古代哲人睡着后变成飞虫、醒来分不清真假的故事 | 在＿＿的故事里，庄子醒来以后分不清是自己梦见了蝴蝶，还是蝴蝶梦见了自己。
+上善若水 | shàng shàn - ruò shuǐ | the highest good is like water | 最好的品德像水一样，滋养万物而不争 | 老子说＿＿，因为水帮助万物，却从来不争。
+道法自然 | dào fǎ - zì rán | the Dao follows what is natural | 万事万物顺应本性去运行 | 老子主张＿＿，人应该顺着自然的规律去做事。
+无为而治 | wú wéi - ér zhì | to govern without interfering | 不过多干涉，让社会自然发展 | 汉朝初年，统治者采用＿＿的办法，让百姓休养生息。
+大巧若拙 | dà qiǎo - ruò zhuō | great skill seems clumsy | 真正聪明灵巧的人，表面上看起来很笨 | 这位老工匠平时话不多，看上去笨手笨脚，其实是＿＿。
+庄周梦蝶 | zhuāng zhōu - mèng dié | Zhuangzi dreams he is a butterfly | 古代哲人睡着后变成飞虫、醒来分不清真假的故事 | 在＿＿的故事里，庄子醒来以后分不清是自己梦见了蝴蝶，还是蝴蝶梦见了自己。
 齐物论 | qí wù lùn | On the Equality of Things | 庄子的一篇文章，认为万物没有根本的差别 | 庄子在＿＿里说，从道的角度看，万物都是平等的。
 子非鱼 | zǐ fēi yú | you are not a fish | 比喻不是对方，就不能完全了解对方的感受 | 惠施对庄子说：“＿＿，怎么知道鱼的快乐？”
 道德经 | dào dé jīng | the Daodejing | 老子写的书，又叫老子 | 相传老子留下了五千多字的＿＿。
@@ -730,11 +730,11 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 乾坤 | qián kūn | heaven and earth | 天地；也指局面 | 人们常说“扭转＿＿”，意思是根本改变局面。
 太极 | tài jí | the Supreme Ultimate | 古代哲学中指最原始的本体 | 古人认为＿＿生出阴阳两仪，再生出万物。
 五行 | wǔ xíng | the five phases | 古人认为构成万物的五种基本元素 | 古人用金、木、水、火、土＿＿来解释万物的关系。
-天人合一 | tiān rén hé yī | the unity of heaven and humankind | 人和自然是一个整体 | ＿＿的思想认为，人应该和自然和谐相处。
-相生相克 | xiāng shēng xiāng kè | to generate and overcome one another | 互相促进又互相制约 | 古人认为五行之间＿＿，比如木生火，水克火。
-自强不息 | zì qiáng bù xī | to strive ceaselessly | 自己努力向上，永不停止 | 周易里说“天行健，君子以＿＿”。
-厚德载物 | hòu dé zài wù | to bear all things with great virtue | 用宽广的品格包容一切 | 周易里说“地势坤，君子以＿＿”。
-浑然一体 | hún rán yì tǐ | an integral whole | 完整而不可分割 | 这座园林的建筑和山水＿＿，好像天然生成的一样。
+天人合一 | tiān rén - hé yī | the unity of heaven and humankind | 人和自然是一个整体 | ＿＿的思想认为，人应该和自然和谐相处。
+相生相克 | xiāng shēng - xiāng kè | to generate and overcome one another | 互相促进又互相制约 | 古人认为五行之间＿＿，比如木生火，水克火。
+自强不息 | zì qiáng - bù xī | to strive ceaselessly | 自己努力向上，永不停止 | 周易里说“天行健，君子以＿＿”。
+厚德载物 | hòu dé - zài wù | to bear all things with great virtue | 用宽广的品格包容一切 | 周易里说“地势坤，君子以＿＿”。
+浑然一体 | hún rán - yì tǐ | an integral whole | 完整而不可分割 | 这座园林的建筑和山水＿＿，好像天然生成的一样。
 `,
   },
   {
@@ -746,55 +746,55 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 二程 | èr chéng | the two Cheng brothers | 北宋的程颢和程颐两兄弟 | 北宋有一对兄弟都是理学家，后人合称他们为“＿＿”。
 理学 | lǐ xué | the School of Principle | 宋明时期以“理”为核心的儒家学说 | 宋朝的＿＿认为，天地万物都有一个“理”。 | 心学
 心学 | xīn xué | the School of Mind | 宋明时期认为“心”就是“理”的儒家学说 | 王阳明的＿＿认为，道理不在外面，就在自己的心里。
-知行合一 | zhī xíng hé yī | the unity of knowing and doing | 认识和行动是统一的 | 光知道道理还不够，还要去做，这就是＿＿。
+知行合一 | zhī xíng - hé yī | the unity of knowing and doing | 认识和行动是统一的 | 光知道道理还不够，还要去做，这就是＿＿。
 致良知 | zhì liáng zhī | to extend one's innate knowing | 把本来就有的善心推广到做事上 | 王阳明晚年提出＿＿，认为每个人心里本来就有分辨善恶的能力。
-龙场悟道 | lóng chǎng wù dào | the awakening at Longchang | 王阳明在贵州驿站被贬时领会心学的故事 | 王阳明被贬到贵州以后，在那里想通了很多道理，这就是有名的＿＿。
+龙场悟道 | lóng chǎng - wù dào | the awakening at Longchang | 王阳明在贵州驿站被贬时领会心学的故事 | 王阳明被贬到贵州以后，在那里想通了很多道理，这就是有名的＿＿。
 心即理 | xīn jí lǐ | the mind is principle | 心就是理 | 陆九渊和王阳明都主张＿＿，认为道理就在人的心中。
 `,
   },
   {
     theme: ["Faulty Arguments", "逻辑和诡辩"],
     data: `
-非黑即白 | fēi hēi jí bái | black-and-white thinking | 认为事情只有两种可能，不是这样就是那样 | 他觉得不是好人就是坏人，这种＿＿的想法太简单了。
-因果倒置 | yīn guǒ dào zhì | to mistake effect for cause | 把结果当成原因 | 说“消防车越多的地方火灾越多，所以消防车引起了火灾”，这是＿＿。
-自圆其说 | zì yuán qí shuō | to make one's story hold together | 使自己的说法没有漏洞 | 他的解释前后矛盾，根本无法＿＿。
-漏洞百出 | lòu dòng bǎi chū | full of holes | 说话或做事破绽很多 | 他编的理由＿＿，谁也不相信。
-强词夺理 | qiǎng cí duó lǐ | to argue unreasonably | 没有理还要硬说出理来 | 明明是他错了，他还＿＿，说是别人的错。 | 胡搅蛮缠
-理屈词穷 | lǐ qū cí qióng | to be bested in argument | 理由站不住，没有话可说了 | 在大家的追问下，他＿＿，只好承认了错误。
-胡搅蛮缠 | hú jiǎo mán chán | to pester unreasonably | 不讲道理、死乞白赖地跟人闹 | 这位顾客＿＿，一直不让售货员走。 | 强词夺理
-颠倒黑白 | diān dǎo hēi bái | to turn the truth upside down | 故意把是说成非，把非说成是 | 明明是他弄坏的，他却说是别人弄坏的，这不是＿＿吗？
-牵强附会 | qiān qiǎng fù huì | far-fetched | 把没有关系的事硬扯在一起 | 把考试成绩和星座联系在一起，实在是＿＿。
-无懈可击 | wú xiè kě jī | unassailable | 完美得找不出一点漏洞 | 他的论证＿＿，对方一句也反驳不了。
+非黑即白 | fēi hēi - jí bái | black-and-white thinking | 认为事情只有两种可能，不是这样就是那样 | 他觉得不是好人就是坏人，这种＿＿的想法太简单了。
+因果倒置 | yīn guǒ - dào zhì | to mistake effect for cause | 把结果当成原因 | 说“消防车越多的地方火灾越多，所以消防车引起了火灾”，这是＿＿。
+自圆其说 | zì yuán - qí shuō | to make one's story hold together | 使自己的说法没有漏洞 | 他的解释前后矛盾，根本无法＿＿。
+漏洞百出 | lòu dòng - bǎi chū | full of holes | 说话或做事破绽很多 | 他编的理由＿＿，谁也不相信。
+强词夺理 | qiǎng cí - duó lǐ | to argue unreasonably | 没有理还要硬说出理来 | 明明是他错了，他还＿＿，说是别人的错。 | 胡搅蛮缠
+理屈词穷 | lǐ qū - cí qióng | to be bested in argument | 理由站不住，没有话可说了 | 在大家的追问下，他＿＿，只好承认了错误。
+胡搅蛮缠 | hú jiǎo - mán chán | to pester unreasonably | 不讲道理、死乞白赖地跟人闹 | 这位顾客＿＿，一直不让售货员走。 | 强词夺理
+颠倒黑白 | diān dǎo - hēi bái | to turn the truth upside down | 故意把是说成非，把非说成是 | 明明是他弄坏的，他却说是别人弄坏的，这不是＿＿吗？
+牵强附会 | qiān qiǎng - fù huì | far-fetched | 把没有关系的事硬扯在一起 | 把考试成绩和星座联系在一起，实在是＿＿。
+无懈可击 | wú xiè - kě jī | unassailable | 完美得找不出一点漏洞 | 他的论证＿＿，对方一句也反驳不了。
 `,
   },
   {
     theme: ["Ways of Knowing", "认识的方法"],
     data: `
-管中窥豹 | guǎn zhōng kuī bào | to see only part of the picture | 只看到事物的一小部分 | 只看了一篇文章就评价一位作家，难免＿＿。
-一叶知秋 | yí yè zhī qiū | a falling leaf heralds autumn | 从小的迹象可以推知大的变化 | ＿＿，从这件小事就能看出社会风气的变化。 | 见微知著
-见微知著 | jiàn wēi zhī zhù | to see the whole from a small clue | 看到细小的苗头就知道它的发展方向 | 一个好的医生能够＿＿，从很小的症状发现大病。 | 一叶知秋
-触类旁通 | chù lèi páng tōng | to comprehend by analogy | 掌握了一种事物的道理，就能推知同类事物 | 学会了一道题的解法，就能＿＿，解出一类题。
-以小见大 | yǐ xiǎo jiàn dà | to see the big through the small | 通过小事反映出大道理 | 这篇文章＿＿，通过一家人的小故事写出了整个时代的变化。
-由表及里 | yóu biǎo jí lǐ | from the surface to the core | 从表面深入到内部 | 分析问题要＿＿，不能只看表面现象。
-去伪存真 | qù wěi cún zhēn | to discard the false and keep the true | 去掉假的，留下真的 | 网上的信息很多，我们要学会＿＿，不能什么都信。
+管中窥豹 | guǎn zhōng - kuī bào | to see only part of the picture | 只看到事物的一小部分 | 只看了一篇文章就评价一位作家，难免＿＿。
+一叶知秋 | yí yè - zhī qiū | a falling leaf heralds autumn | 从小的迹象可以推知大的变化 | ＿＿，从这件小事就能看出社会风气的变化。 | 见微知著
+见微知著 | jiàn wēi - zhī zhù | to see the whole from a small clue | 看到细小的苗头就知道它的发展方向 | 一个好的医生能够＿＿，从很小的症状发现大病。 | 一叶知秋
+触类旁通 | chù lèi - páng tōng | to comprehend by analogy | 掌握了一种事物的道理，就能推知同类事物 | 学会了一道题的解法，就能＿＿，解出一类题。
+以小见大 | yǐ xiǎo - jiàn dà | to see the big through the small | 通过小事反映出大道理 | 这篇文章＿＿，通过一家人的小故事写出了整个时代的变化。
+由表及里 | yóu biǎo - jí lǐ | from the surface to the core | 从表面深入到内部 | 分析问题要＿＿，不能只看表面现象。
+去伪存真 | qù wěi - cún zhēn | to discard the false and keep the true | 去掉假的，留下真的 | 网上的信息很多，我们要学会＿＿，不能什么都信。
 认识论 | rèn shi lùn | epistemology | 研究知识的来源和真理标准的哲学理论 | 人是怎样获得知识的？这是＿＿要回答的问题。
 方法论 | fāng fǎ lùn | methodology | 关于认识世界和改造世界的途径的学说 | 科学研究不仅要有知识，还要有正确的＿＿。
-格物致知 | gé wù zhì zhī | to investigate things to extend knowledge | 研究事物的道理来获得知识 | 王阳明年轻时为了＿＿，对着竹子看了七天，结果什么也没想明白。
+格物致知 | gé wù - zhì zhī | to investigate things to extend knowledge | 研究事物的道理来获得知识 | 王阳明年轻时为了＿＿，对着竹子看了七天，结果什么也没想明白。
 `,
   },
   {
     theme: ["Thought Experiments", "思想实验"],
     data: `
-思想实验 | sī xiǎng shí yàn | thought experiment | 只在头脑中进行、不需要真正动手的实验 | 爱因斯坦想象自己追着光跑，这是一个有名的＿＿。
-电车难题 | diàn chē nán tí | the trolley problem | 一个关于是否牺牲少数人来救多数人的伦理问题 | ＿＿问的是：为了救五个人，是否应该让另一个人受到伤害？
-囚徒困境 | qiú tú kùn jìng | the prisoner's dilemma | 两个人各自选择对自己最有利的做法，结果对双方都不利 | ＿＿说明，每个人都只考虑自己，结果可能对大家都不好。
-缸中之脑 | gāng zhōng zhī nǎo | brain in a vat | 设想一个人只剩思维器官泡在容器里、靠计算机提供感觉 | ＿＿这个思想实验问：我们怎么知道自己看到的世界是真实的？
-奥卡姆剃刀 | ào kǎ mǔ tì dāo | Occam's razor | 如果没有必要，就不要增加多余的假设 | 根据＿＿，能用简单的解释说明问题，就不要用复杂的解释。
-芝诺悖论 | zhī nuò bèi lùn | Zeno's paradoxes | 古希腊哲人提出的“飞矢不动”等关于运动的难题 | “飞着的箭其实是不动的”是有名的＿＿之一。
-说谎者悖论 | shuō huǎng zhě bèi lùn | the liar paradox | 一句说自己是假话的话到底是真是假的问题 | 如果一个人说“我现在说的这句话是假话”，这句话到底是真是假？这就是＿＿。
-理发师悖论 | lǐ fà shī bèi lùn | the barber paradox | 一个只给不给自己理发的人理发的理发师，该不该给自己理发的问题 | 罗素用＿＿来说明集合论里的一个问题。
-中文房间 | zhōng wén fáng jiān | the Chinese room | 一个关于机器是否真正理解语言的思想实验 | ＿＿这个思想实验问：一台只会按规则处理汉字的机器，算不算真的懂中文？
-无知之幕 | wú zhī zhī mù | the veil of ignorance | 设想人们在不知道自己将来身份的情况下制定规则 | 根据＿＿的设想，如果你不知道自己会出生在什么家庭，你就会选择更公平的规则。
+思想实验 | sī xiǎng / shí yàn | thought experiment | 只在头脑中进行、不需要真正动手的实验 | 爱因斯坦想象自己追着光跑，这是一个有名的＿＿。
+电车难题 | diàn chē / nán tí | the trolley problem | 一个关于是否牺牲少数人来救多数人的伦理问题 | ＿＿问的是：为了救五个人，是否应该让另一个人受到伤害？
+囚徒困境 | qiú tú / kùn jìng | the prisoner's dilemma | 两个人各自选择对自己最有利的做法，结果对双方都不利 | ＿＿说明，每个人都只考虑自己，结果可能对大家都不好。
+缸中之脑 | gāng zhōng - zhī nǎo | brain in a vat | 设想一个人只剩思维器官泡在容器里、靠计算机提供感觉 | ＿＿这个思想实验问：我们怎么知道自己看到的世界是真实的？
+奥卡姆剃刀 | ào kǎ mǔ / tì dāo | Occam's razor | 如果没有必要，就不要增加多余的假设 | 根据＿＿，能用简单的解释说明问题，就不要用复杂的解释。
+芝诺悖论 | zhī nuò / bèi lùn | Zeno's paradoxes | 古希腊哲人提出的“飞矢不动”等关于运动的难题 | “飞着的箭其实是不动的”是有名的＿＿之一。
+说谎者悖论 | shuō huǎng zhě / bèi lùn | the liar paradox | 一句说自己是假话的话到底是真是假的问题 | 如果一个人说“我现在说的这句话是假话”，这句话到底是真是假？这就是＿＿。
+理发师悖论 | lǐ fà shī / bèi lùn | the barber paradox | 一个只给不给自己理发的人理发的理发师，该不该给自己理发的问题 | 罗素用＿＿来说明集合论里的一个问题。
+中文房间 | zhōng wén / fáng jiān | the Chinese room | 一个关于机器是否真正理解语言的思想实验 | ＿＿这个思想实验问：一台只会按规则处理汉字的机器，算不算真的懂中文？
+无知之幕 | wú zhī - zhī mù | the veil of ignorance | 设想人们在不知道自己将来身份的情况下制定规则 | 根据＿＿的设想，如果你不知道自己会出生在什么家庭，你就会选择更公平的规则。
 `,
   },
   {
@@ -804,25 +804,25 @@ export const wordBatches1: readonly LevelWordBatch[] = [
 不可知论 | bù kě zhī lùn | agnosticism | 认为世界的本质无法被认识的理论 | ＿＿认为，事物背后的本质是人永远无法认识的。 | 怀疑论
 决定论 | jué dìng lùn | determinism | 认为一切事情都由起因必然引出的学说 | 按照＿＿的看法，只要知道了所有的原因，就能准确地预测将来发生的事。 | 宿命论
 宿命论 | sù mìng lùn | fatalism | 认为一切都由命运决定、人无法改变的观点 | 他相信＿＿，觉得努力也没有用，因为一切都是命中注定的。 | 决定论
-经验主义 | jīng yàn zhǔ yì | empiricism | 认为知识来自感觉经验的理论 | 洛克是＿＿的代表人物，他认为一切知识都来自经验。 | 理性主义
-理性主义 | lǐ xìng zhǔ yì | rationalism | 认为认识根本上靠推导和思考的学说 | 笛卡尔是＿＿的代表人物，他相信理性是知识最可靠的来源。
-实用主义 | shí yòng zhǔ yì | pragmatism | 以实际效果来判断真理的理论 | 美国哲学家杜威是＿＿的代表人物。
-虚无主义 | xū wú zhǔ yì | nihilism | 否定一切意义和价值的思想 | ＿＿认为，人生没有任何意义和价值。
-存在主义 | cún zài zhǔ yì | existentialism | 强调个人自由选择和责任的哲学 | 萨特认为，人首先存在，然后通过选择决定自己是什么样的人，这是＿＿的核心观点。
+经验主义 | jīng yàn / zhǔ yì | empiricism | 认为知识来自感觉经验的理论 | 洛克是＿＿的代表人物，他认为一切知识都来自经验。 | 理性主义
+理性主义 | lǐ xìng / zhǔ yì | rationalism | 认为认识根本上靠推导和思考的学说 | 笛卡尔是＿＿的代表人物，他相信理性是知识最可靠的来源。
+实用主义 | shí yòng / zhǔ yì | pragmatism | 以实际效果来判断真理的理论 | 美国哲学家杜威是＿＿的代表人物。
+虚无主义 | xū wú / zhǔ yì | nihilism | 否定一切意义和价值的思想 | ＿＿认为，人生没有任何意义和价值。
+存在主义 | cún zài / zhǔ yì | existentialism | 强调个人自由选择和责任的哲学 | 萨特认为，人首先存在，然后通过选择决定自己是什么样的人，这是＿＿的核心观点。
 形而上学 | xíng ér shàng xué | metaphysics | 研究世界最根本的存在和本质的学问 | 世界的本原是什么？这是＿＿要研究的问题。
 `,
   },
   {
     theme: ["Mencius and Moral Choice", "孟子和道德选择"],
     data: `
-浩然之气 | hào rán zhī qì | the flood-like spirit of righteousness | 正大刚直的精神 | 孟子说要善于培养自己的＿＿，做一个正直的人。
-舍生取义 | shě shēng qǔ yì | to give one's life for righteousness | 为了正道宁可丢掉性命 | 孟子说，生命和正义不能同时得到的时候，应该＿＿。 | 牺牲
-民贵君轻 | mín guì jūn qīng | the people matter more than the ruler | 百姓比君主更重要 | 孟子提出＿＿的思想，认为国家的根本在于百姓。
-鱼与熊掌 | yú yǔ xióng zhǎng | fish and bear's paw (one cannot have both) | 比喻两样好东西不能同时得到 | 既想多玩又想考第一，这就像＿＿，不可兼得。
-五十步笑百步 | wǔ shí bù xiào bǎi bù | the pot calling the kettle black | 比喻自己和别人有同样的缺点，只是程度轻一些，却嘲笑别人 | 你自己也迟到了五分钟，还笑他迟到了十分钟，这是＿＿。
+浩然之气 | hào rán - zhī qì | the flood-like spirit of righteousness | 正大刚直的精神 | 孟子说要善于培养自己的＿＿，做一个正直的人。
+舍生取义 | shě shēng - qǔ yì | to give one's life for righteousness | 为了正道宁可丢掉性命 | 孟子说，生命和正义不能同时得到的时候，应该＿＿。 | 牺牲
+民贵君轻 | mín guì - jūn qīng | the people matter more than the ruler | 百姓比君主更重要 | 孟子提出＿＿的思想，认为国家的根本在于百姓。
+鱼与熊掌 | yú yǔ - xióng zhǎng | fish and bear's paw (one cannot have both) | 比喻两样好东西不能同时得到 | 既想多玩又想考第一，这就像＿＿，不可兼得。
+五十步笑百步 | wǔ shí / bù / xiào / bǎi / bù | the pot calling the kettle black | 比喻自己和别人有同样的缺点，只是程度轻一些，却嘲笑别人 | 你自己也迟到了五分钟，还笑他迟到了十分钟，这是＿＿。
 性善论 | xìng shàn lùn | the theory that human nature is good | 认为人的本性是善良的学说 | 孟子主张＿＿，认为每个人天生都有同情心。 | 性恶论
 性恶论 | xìng è lùn | the theory that human nature is bad | 认为人的本性是恶的、需要后天教化的学说 | 与孟子相反，有的儒家学者主张＿＿，认为人要靠学习和礼法才能变好。
-生于忧患 | shēng yú yōu huàn | to thrive in adversity | 在忧愁和困难中使人奋发而生存 | 孟子说“＿＿，死于安乐”，困难能让人变得坚强。
+生于忧患 | shēng yú - yōu huàn | to thrive in adversity | 在忧愁和困难中使人奋发而生存 | 孟子说“＿＿，死于安乐”，困难能让人变得坚强。
 牺牲 | xī shēng | to sacrifice | 为了某种目的舍弃自己的生命或利益 | 为了照顾生病的妈妈，她＿＿了很多休息时间。
 不朽 | bù xiǔ | immortal, everlasting | 永远不会消失 | 古人认为立德、立功、立言是人生的三＿＿。
 `,
@@ -831,39 +831,39 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Time and Change", "时间和变化"],
     data: `
 刹那 | chà nà | an instant | 极短的时间 | 流星从天空划过，只在一＿＿间就消失了。
-白驹过隙 | bái jū guò xì | time flies like a white colt glimpsed through a crack | 比喻时间过得非常快 | 人生如＿＿，我们要珍惜每一天。 | 斗转星移
-逝者如斯 | shì zhě rú sī | time passes like the flowing river | 时间像流水一样不停地过去 | 孔子站在河边说“＿＿”，感叹时间像河水一样不停地流走。
-稍纵即逝 | shāo zòng jí shì | fleeting | 一放松就会失去，形容机会很容易错过 | 机会＿＿，看准了就要马上抓住。
-沧海桑田 | cāng hǎi sāng tián | the sea becomes mulberry fields | 比喻世事变化很大 | 几千年前这里还是一片大海，如今成了平原，真是＿＿。
-变化无常 | biàn huà wú cháng | ever-changing, unpredictable | 时时改动，没有规律 | 山上的天气＿＿，刚才还是晴天，一会儿就下起了雨。
-时过境迁 | shí guò jìng qiān | times have changed | 时间过去了，情况也变了 | ＿＿，当年那些烦恼现在看起来都不算什么了。 | 物是人非
-物是人非 | wù shì rén fēi | things remain but people have changed | 东西还是原来的，人却已经不同了 | 回到小时候住过的老房子，＿＿，邻居们都已经搬走了。 | 时过境迁
-斗转星移 | dǒu zhuǎn xīng yí | the stars change their places | 比喻时间和季节的变化 | ＿＿，几十年过去了，当年的小树已经长成了大树。 | 白驹过隙
+白驹过隙 | bái jū - guò xì | time flies like a white colt glimpsed through a crack | 比喻时间过得非常快 | 人生如＿＿，我们要珍惜每一天。 | 斗转星移
+逝者如斯 | shì zhě - rú sī | time passes like the flowing river | 时间像流水一样不停地过去 | 孔子站在河边说“＿＿”，感叹时间像河水一样不停地流走。
+稍纵即逝 | shāo zòng - jí shì | fleeting | 一放松就会失去，形容机会很容易错过 | 机会＿＿，看准了就要马上抓住。
+沧海桑田 | cāng hǎi - sāng tián | the sea becomes mulberry fields | 比喻世事变化很大 | 几千年前这里还是一片大海，如今成了平原，真是＿＿。
+变化无常 | biàn huà - wú cháng | ever-changing, unpredictable | 时时改动，没有规律 | 山上的天气＿＿，刚才还是晴天，一会儿就下起了雨。
+时过境迁 | shí guò - jìng qiān | times have changed | 时间过去了，情况也变了 | ＿＿，当年那些烦恼现在看起来都不算什么了。 | 物是人非
+物是人非 | wù shì - rén fēi | things remain but people have changed | 东西还是原来的，人却已经不同了 | 回到小时候住过的老房子，＿＿，邻居们都已经搬走了。 | 时过境迁
+斗转星移 | dǒu zhuǎn - xīng yí | the stars change their places | 比喻时间和季节的变化 | ＿＿，几十年过去了，当年的小树已经长成了大树。 | 白驹过隙
 匆匆 | cōng cōng | hurriedly | 急急忙忙的样子 | 他＿＿吃了几口饭，就赶去上班了。
 `,
   },
   {
     theme: ["Attitudes to Life", "人生态度"],
     data: `
-知足常乐 | zhī zú cháng lè | contentment brings happiness | 不贪心，就会时时开心 | 奶奶常说＿＿，有吃有住、家人健康就很好了。 | 安贫乐道
-安贫乐道 | ān pín lè dào | to be content in poverty and delight in the Way | 甘于清苦，坚守信念并以此为满足 | 孔子的学生颜回住在简陋的小巷里，却＿＿，从不抱怨。 | 知足常乐
-淡泊名利 | dàn bó míng lì | indifferent to fame and gain | 不追求名声和利益 | 这位科学家＿＿，把奖金全部捐给了学校。
-宁静致远 | níng jìng zhì yuǎn | tranquillity leads far | 内心平静才能实现远大的目标 | 诸葛亮在给儿子的信里说“非宁静无以致远”，后来人们常说＿＿。
-随遇而安 | suí yù ér ān | to be at ease wherever one is | 在任何环境中都能安心 | 他是个＿＿的人，不管搬到哪里都能很快适应。
+知足常乐 | zhī zú - cháng lè | contentment brings happiness | 不贪心，就会时时开心 | 奶奶常说＿＿，有吃有住、家人健康就很好了。 | 安贫乐道
+安贫乐道 | ān pín - lè dào | to be content in poverty and delight in the Way | 甘于清苦，坚守信念并以此为满足 | 孔子的学生颜回住在简陋的小巷里，却＿＿，从不抱怨。 | 知足常乐
+淡泊名利 | dàn bó - míng lì | indifferent to fame and gain | 不追求名声和利益 | 这位科学家＿＿，把奖金全部捐给了学校。
+宁静致远 | níng jìng - zhì yuǎn | tranquillity leads far | 内心平静才能实现远大的目标 | 诸葛亮在给儿子的信里说“非宁静无以致远”，后来人们常说＿＿。
+随遇而安 | suí yù - ér ān | to be at ease wherever one is | 在任何环境中都能安心 | 他是个＿＿的人，不管搬到哪里都能很快适应。
 喜悦 | xǐ yuè | joy | 高兴，愉快 | 看到自己种的花开了，她心里充满了＿＿。
-心浮气躁 | xīn fú qì zào | restless and impatient | 心里不踏实，不冷静 | 做研究不能＿＿，要沉下心来慢慢做。
+心浮气躁 | xīn fú - qì zào | restless and impatient | 心里不踏实，不冷静 | 做研究不能＿＿，要沉下心来慢慢做。
 安逸 | ān yì | easy and comfortable | 安闲舒适 | 他不满足于＿＿的生活，辞掉了工作去山区教书。
 迷茫 | mí máng | lost, at a loss | 对前途感到不知所措 | 高中毕业时，他对将来很＿＿，不知道该选什么专业。
-顺其自然 | shùn qí zì rán | to let things take their course | 不勉强，让事情自然发展 | 结果怎么样已经不重要了，我们努力过了，就＿＿吧。
+顺其自然 | shùn qí - zì rán | to let things take their course | 不勉强，让事情自然发展 | 结果怎么样已经不重要了，我们努力过了，就＿＿吧。
 `,
   },
   {
     theme: ["Dialectics", "辩证法"],
     data: `
-祸福相倚 | huò fú xiāng yǐ | fortune and misfortune lean on each other | 坏事和好事互相依存，可以互相转化 | 老子认为＿＿，坏事里藏着好事，好事里也藏着坏事。
-物极必反 | wù jí bì fǎn | extremes turn into their opposites | 事情发展到顶点就会向对立面转化 | 吃东西也要适量，＿＿，吃得太多反而伤身体。
-否极泰来 | pǐ jí tài lái | after the storm comes the calm | 坏运到了尽头，好运就来了 | ＿＿，经过那几年的艰难，他们一家终于过上了好日子。
-对立统一 | duì lì tǒng yī | the unity of opposites | 矛盾双方既互相排斥又互相依存 | 冷和热、上和下、有和无，都是＿＿的关系。
+祸福相倚 | huò fú - xiāng yǐ | fortune and misfortune lean on each other | 坏事和好事互相依存，可以互相转化 | 老子认为＿＿，坏事里藏着好事，好事里也藏着坏事。
+物极必反 | wù jí - bì fǎn | extremes turn into their opposites | 事情发展到顶点就会向对立面转化 | 吃东西也要适量，＿＿，吃得太多反而伤身体。
+否极泰来 | pǐ jí - tài lái | after the storm comes the calm | 坏运到了尽头，好运就来了 | ＿＿，经过那几年的艰难，他们一家终于过上了好日子。
+对立统一 | duì lì / tǒng yī | the unity of opposites | 矛盾双方既互相排斥又互相依存 | 冷和热、上和下、有和无，都是＿＿的关系。
 量变 | liàng biàn | quantitative change | 数量上的变化 | 水温一度一度升高，是＿＿，到了一百度变成水蒸气，就是质变了。 | 质变
 质变 | zhì biàn | qualitative change | 根本性质的变化 | 每天进步一点点，积累多了就会发生＿＿。
 相对 | xiāng duì | relative | 依靠一定条件而存在的，不是绝对的 | 大和小是＿＿的，一座山比石头大，可是比地球小得多。
@@ -876,7 +876,7 @@ export const wordBatches1: readonly LevelWordBatch[] = [
     theme: ["Meditation and Insight", "静思和觉悟"],
     data: `
 冥想 | míng xiǎng | meditation | 静下心来深深地思考或放松 | 每天早上他都要闭上眼睛＿＿十分钟，让自己平静下来。 | 静坐 沉思
-当头棒喝 | dāng tóu bàng hè | a sharp warning | 比喻使人猛然醒悟的警告 | 老师的批评对他来说是＿＿，让他明白了自己的问题。
+当头棒喝 | dāng tóu - bàng hè | a sharp warning | 比喻使人猛然醒悟的警告 | 老师的批评对他来说是＿＿，让他明白了自己的问题。
 机锋 | jī fēng | pointed, subtle words | 禅宗里含义深刻、巧妙的话 | 禅师们说话常带＿＿，意思要细细体会。
 顿悟 | dùn wù | sudden enlightenment | 突然明白 | 他想了很久都没想通，看到窗外的落叶时一下子＿＿了。 | 渐悟
 沉思 | chén sī | to ponder | 深深地思考 | 他站在窗前，陷入了长久的＿＿。 | 冥想

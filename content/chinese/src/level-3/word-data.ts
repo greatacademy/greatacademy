@@ -261,7 +261,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 善于 | shàn yú | to be good at | 很会做 | 她很＿＿跟人聊天。
 格外 | gé wài | especially | 和平常不一样地 | 下过雪以后，空气＿＿新鲜。
 实现 | shí xiàn | to come true | 成为事实 | 他的愿望终于＿＿了。
-粗心大意 | cū xīn dà yì | careless | 做事不仔细 | 他做事＿＿，常常忘记带东西。
+粗心大意 | cū xīn - dà yì | careless | 做事不仔细 | 他做事＿＿，常常忘记带东西。
 `,
   },
   {
@@ -1159,7 +1159,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
 剧院 | jù yuàn | theatre | 演戏的大楼 | 城里新开了一家＿＿。
 念头 | niàn tou | thought | 心里的想法 | 他有了一个去中国留学的＿＿。
 古怪 | gǔ guài | odd | 很奇怪 | 他的脾气很＿＿。
-少数民族 | shǎo shù mín zú | ethnic minority | 人口少的民族 | 这个地方住着很多＿＿。
+少数民族 | shǎo shù / mín zú | ethnic minority | 人口少的民族 | 这个地方住着很多＿＿。
 博览会 | bó lǎn huì | expo | 很大的展览 | 上海办过世界＿＿。
 传来 | chuán lái | to come (of news or sound) | 从远处过来 | 远处＿＿了笑声。
 `,
