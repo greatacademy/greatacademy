@@ -5,7 +5,7 @@ import { t } from "@ga/content";
 import type { Q } from "@ga/subject-math";
 
 import { numberProblem } from "../problems.ts";
-import { chooseMath, type Pair } from "./early-grades-more-kit.ts";
+import { chooseMath, type Pair, type Walk, walkThrough } from "./early-grades-more-kit.ts";
 
 /** skill builds a knowledge point from its texts and generator. */
 export const skill = (id: string, title: Pair, explanation: Pair, generate: KnowledgePointDef["generate"]): KnowledgePointDef => ({
@@ -86,4 +86,57 @@ export const chooseFilled = (
     if (near !== correct && !options.includes(near)) options.push(near);
   }
   return chooseMath(rng, prompt, correct, options, solution);
+};
+
+/** pn writes a number, in parentheses when it is negative. */
+export const pn = (n: number) => (n < 0 ? `(${n})` : `${n}`);
+
+/** term writes a coefficient times a letter, as "x", "-x" or "3x". */
+export const term = (m: number, v = "x") => (m === 1 ? v : m === -1 ? `-${v}` : `${m}${v}`);
+
+/** pow writes a power, leaving out an exponent of 1. */
+export const pow = (base: number | string, e: number | string) => (e === 1 ? `${base}` : `${base}^{${e}}`);
+
+/** walked writes labelled steps and a check as the solution pair that the builders above take. */
+export const walked = (walk: readonly Walk[], check: Pair): Pair => {
+  const s = walkThrough(walk, check);
+  return [s.en, s["zh-CN"]];
+};
+
+/**
+ * wholeWhy builds a problem whose answer is an integer, worked in labelled steps with a check, with a reason for each wrong answer.
+ * When fewer than three distinct wrong answers remain, it adds the next integers above the answer, each with the reason `near`
+ * gives, as `integer` does.
+ */
+export const wholeWhy = (
+  prompt: Pair,
+  answer: number,
+  mistakes: readonly Mistake[],
+  walk: readonly Walk[],
+  check: Pair,
+  near: (v: number) => readonly [string, string],
+) => {
+  const kept = mistakes.filter(([v], i) => Number.isInteger(v) && v !== answer && mistakes.findIndex(([w]) => w === v) === i);
+  const all: Mistake[] = [...kept];
+  for (let k = 1; all.length < 3; k++) if (!all.some(([v]) => v === answer + k)) all.push([answer + k, ...near(answer + k)]);
+  return integerWhy(prompt, answer, all, walked(walk, check));
+};
+
+/** Slip is a wrong rational answer with what to say about it, in English and Chinese. */
+export type Slip = readonly [value: Q, en: string, zh: string];
+
+/**
+ * rationalWhy builds a problem whose answer is a fraction, or a decimal when `decimal` is set, worked in labelled steps with a
+ * check, with a reason for each wrong answer; a wrong answer equal to the answer or to an earlier one is dropped.
+ */
+export const rationalWhy = (prompt: Pair, answer: Q, slips: readonly Slip[], walk: readonly Walk[], check: Pair, decimal = false) => {
+  const kept = slips.filter(([v], i) => !v.eq(answer) && slips.findIndex(([w]) => w.eq(v)) === i);
+  const [en, zh] = walked(walk, check);
+  return numberProblem({
+    prompt: t(prompt[0], prompt[1]),
+    answer,
+    ...(decimal && { form: "decimal" as const }),
+    mistakes: kept.map(([value, en, zh]) => ({ value, why: t(en, zh) })),
+    solution: t(en, zh),
+  });
 };

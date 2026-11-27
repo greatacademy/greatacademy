@@ -6,7 +6,7 @@ import { Q } from "@ga/subject-math";
 import { reasoned } from "../wrong-reasons.ts";
 import { choose, tableFigure } from "./early-grades-more-kit.ts";
 import { lesson, valued } from "./grade-6-kit.ts";
-import { chooseFilled, decimal, fraction, integer, signed, skill } from "./third-kit.ts";
+import { chooseFilled, decimal, fraction, integer, pn, pow, rationalWhy, signed, skill, term, walked, wholeWhy } from "./third-kit.ts";
 import { tapeFigure } from "./upper-grades-kit.ts";
 
 /** Rng is the random source a generator receives. */
@@ -40,22 +40,56 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "subtracting-with-a-factored-denominator",
       ["Subtracting with a factored denominator", "分母可分解时的减法"],
       [
-        "Subtraction follows the same path as addition. Factor the denominators, rewrite over the common denominator, and look for a factor in the new numerator that cancels with the denominator.",
-        "减法与加法的步骤相同。分解分母，通分，再看新分子中有没有能与分母约去的因式。",
+        "Subtraction follows the same path as addition. Factor the denominators, rewrite over the common denominator, and look for a factor in the new numerator that cancels with the denominator.\n\n> **Watch out.** Rewrite both fractions over the common denominator before you subtract. $\\frac{1}{x - 3}$ becomes $\\frac{x + 3}{x^{2} - 9}$, not $\\frac{1}{x^{2} - 9}$.",
+        "减法与加法的步骤相同。分解分母，通分，再看新分子中有没有能与分母约去的因式。\n\n> **注意。** 两个分数都通分后再相减。$\\frac{1}{x - 3}$ 要变成 $\\frac{x + 3}{x^{2} - 9}$，不是 $\\frac{1}{x^{2} - 9}$。",
       ],
       (rng) => {
         const a = rng.int(1, 40);
-        return chooseFilled(
-          rng,
+        const den = `(x - ${a})(x + ${a})`;
+        return reasoned(
+          chooseFilled(
+            rng,
+            [
+              `Write $\\frac{1}{x - ${a}} - \\frac{${2 * a}}{x^2 - ${a * a}}$ as a single fraction in lowest terms.`,
+              `把 $\\frac{1}{x - ${a}} - \\frac{${2 * a}}{x^2 - ${a * a}}$ 写成一个最简分式。`,
+            ],
+            `\\frac{1}{x + ${a}}`,
+            [`\\frac{1}{x - ${a}}`, `\\frac{${1 - 2 * a}}{x^2 - ${a * a}}`, `\\frac{x + ${a}}{x^2 - ${a * a}}`],
+            walked(
+              [
+                [["Factor the denominator", "分解分母"], ["It is a difference of squares:", "它是平方差："], [`x^{2} - ${a * a} = ${den}`]],
+                [
+                  ["Use the common denominator", "通分"],
+                  [
+                    `Multiply the first fraction by $\\frac{x + ${a}}{x + ${a}}$ and subtract the numerators:`,
+                    `把第一个分数乘以 $\\frac{x + ${a}}{x + ${a}}$，再把分子相减：`,
+                  ],
+                  [`\\frac{x + ${a} - ${2 * a}}{${den}} = \\frac{x - ${a}}{${den}}`],
+                ],
+                [["Cancel", "约分"], [`The factor $x - ${a}$ cancels:`, `因式 $x - ${a}$ 约去：`], [`\\frac{1}{x + ${a}}`]],
+              ],
+              [
+                `At $x = ${a + 1}$: $1 - \\frac{${2 * a}}{${2 * a + 1}} = \\frac{1}{${2 * a + 1}}$, and $\\frac{1}{${a + 1} + ${a}} = \\frac{1}{${2 * a + 1}}$ too.`,
+                `$x = ${a + 1}$ 时：$1 - \\frac{${2 * a}}{${2 * a + 1}} = \\frac{1}{${2 * a + 1}}$，而 $\\frac{1}{${a + 1} + ${a}}$ 也等于 $\\frac{1}{${2 * a + 1}}$。`,
+              ],
+            ),
+          ),
           [
-            `Write $\\frac{1}{x - ${a}} - \\frac{${2 * a}}{x^2 - ${a * a}}$ as a single fraction in lowest terms.`,
-            `把 $\\frac{1}{x - ${a}} - \\frac{${2 * a}}{x^2 - ${a * a}}$ 写成一个最简分式。`,
-          ],
-          `\\frac{1}{x + ${a}}`,
-          [`\\frac{1}{x - ${a}}`, `\\frac{${1 - 2 * a}}{x^2 - ${a * a}}`, `\\frac{x + ${a}}{x^2 - ${a * a}}`],
-          [
-            `The numerator over the common denominator is $(x + ${a}) - ${2 * a} = x - ${a}$, which cancels.`,
-            `通分后的分子是 $(x + ${a}) - ${2 * a} = x - ${a}$，可以约去。`,
+            [
+              `$\\frac{1}{x - ${a}}$`,
+              `This cancels the wrong factor. The numerator $x - ${a}$ cancels with $x - ${a}$ below, leaving $x + ${a}$.`,
+              `这里约错了因式。分子 $x - ${a}$ 与分母的 $x - ${a}$ 约去，剩下的是 $x + ${a}$。`,
+            ],
+            [
+              `$\\frac{${1 - 2 * a}}{x^2 - ${a * a}}$`,
+              `This subtracts the numerators without rewriting $\\frac{1}{x - ${a}}$ over the common denominator.`,
+              `这里没有先把 $\\frac{1}{x - ${a}}$ 通分，就直接把分子相减了。`,
+            ],
+            [
+              `$\\frac{x + ${a}}{x^2 - ${a * a}}$`,
+              `This rewrites the first fraction but forgets to subtract $\\frac{${2 * a}}{x^{2} - ${a * a}}$.`,
+              `这里只把第一个分数通分了，忘了减去 $\\frac{${2 * a}}{x^{2} - ${a * a}}$。`,
+            ],
           ],
         );
       },
@@ -154,8 +188,8 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-input-for-a-given-output",
       ["The input for a given output", "由输出求输入"],
       [
-        "A table may not show the input you need. Find the slope and the rule from two entries, and then set the rule equal to the given output and solve for the input.",
-        "表格里可能没有你要的输入。先由两组数据求斜率和解析式，再令解析式等于给定的输出，解出输入。",
+        "A table may not show the input you need. Find the slope and the rule from two entries, and then set the rule equal to the given output and solve for the input.\n\n> **Watch out.** The question gives an output and asks for the input. Solve $f(x) = $ the output for $x$; do not evaluate $f$ at that number.",
+        "表格里可能没有你要的输入。先由两组数据求斜率和解析式，再令解析式等于给定的输出，解出输入。\n\n> **注意。** 题目给的是输出，问的是输入。要解方程 $f(x) =$ 这个输出，而不是把这个数代入 $f$。",
       ],
       (rng) => {
         const m = nz(rng, 7);
@@ -163,7 +197,11 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
         const start = rng.int(-4, 3);
         const xs = [start, start + 2, start + 4, start + 6];
         const answer = start + rng.int(8, 30);
-        return integer(
+        const f = (x: number) => m * x + b;
+        const out = f(answer);
+        const gives = (v: number) =>
+          [`At $x = ${v}$ the rule gives $${f(v)}$, not $${out}$.`, `$x = ${v}$ 时解析式给出 $${f(v)}$，不是 $${out}$。`] as const;
+        return wholeWhy(
           [
             `The table shows values of a linear function $f$. For what $x$ is $f(x) = ${m * answer + b}$? ${table(
               xs,
@@ -175,11 +213,37 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
             )}`,
           ],
           answer,
-          [m * answer, answer + 2, answer - m],
           [
-            `The rule is $f(x) = ${m}x${signed(b)}$, and solving gives $x = ${answer}$.`,
-            `解析式是 $f(x) = ${m}x${signed(b)}$，解得 $x = ${answer}$。`,
+            [
+              m * answer,
+              `This is $${term(m)}$ at the answer, not $x$ itself. ${gives(m * answer)[0]}`,
+              `这是答案处 $${term(m)}$ 的值，不是 $x$。${gives(m * answer)[1]}`,
+            ],
+            [answer + 2, `This is one table step too far. ${gives(answer + 2)[0]}`, `这多走了表格的一步。${gives(answer + 2)[1]}`],
+            [answer - m, `This subtracts the slope at the end. ${gives(answer - m)[0]}`, `这里最后多减了斜率。${gives(answer - m)[1]}`],
           ],
+          [
+            [
+              ["Find the slope", "求斜率"],
+              ["The inputs go up by $2$:", "输入每次增加 $2$："],
+              [`m = \\frac{${f(start + 2)} - ${pn(f(start))}}{2} = ${m}`],
+            ],
+            [
+              ["Find the rule", "求解析式"],
+              [`Use the entry $f(${start}) = ${f(start)}$ to find the constant:`, `用 $f(${start}) = ${f(start)}$ 求常数项：`],
+              [`f(x) = ${term(m)}${signed(b)}`],
+            ],
+            [
+              ["Solve for the input", "解出输入"],
+              ["Set the rule equal to the output:", "令解析式等于给定的输出："],
+              [`${term(m)}${signed(b)} = ${out}`, ...(m === 1 ? [] : [`${term(m)} = ${out - b}`]), `x = ${answer}`],
+            ],
+          ],
+          [
+            `$f(${answer}) = ${m} \\times ${pn(answer)}${signed(b)} = ${out}$.`,
+            `$f(${answer}) = ${m} \\times ${pn(answer)}${signed(b)} = ${out}$。`,
+          ],
+          gives,
         );
       },
     ),
@@ -283,22 +347,45 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "solving-after-factoring-a-power",
       ["Solving after factoring a power", "提取幂后求解"],
       [
-        "Two powers of the same base add up only after a common power is factored out. What remains is an ordinary number, which you divide by to reveal a single power of the base.",
-        "同底的两个幂提取公共幂之后才能相加。剩下的是一个普通的数，除以它就得到底数的一个幂。",
+        "Two powers of the same base add up only after a common power is factored out. What remains is an ordinary number, which you divide by to reveal a single power of the base.\n\n> **Watch out.** $2^{n + 3} + 2^{n}$ is not $2^{2n + 3}$. Exponents add when powers multiply, not when they are added.",
+        "同底的两个幂提取公共幂之后才能相加。剩下的是一个普通的数，除以它就得到底数的一个幂。\n\n> **注意。** $2^{n + 3} + 2^{n}$ 不等于 $2^{2n + 3}$。幂相乘时指数才相加，幂相加时不是。",
       ],
       (rng) => {
         const b = rng.pick([2, 3]);
         const k = rng.int(1, 3);
         const n = rng.int(1, b === 2 ? 9 : 6);
         const m = b ** k + 1;
-        return integer(
+        const near = (v: number) =>
+          [`$${pow(b, v)} = ${b ** v}$, not $${b ** n}$.`, `$${pow(b, v)} = ${b ** v}$，不是 $${b ** n}$。`] as const;
+        return wholeWhy(
           [`Solve for $n$: $${b}^{n + ${k}} + ${b}^{n} = ${m * b ** n}$.`, `解出 $n$：$${b}^{n + ${k}} + ${b}^{n} = ${m * b ** n}$。`],
           n,
-          [n + k, n + 1 === k ? n + 2 : n + 1, m],
           [
-            `The left side is $${m} \\cdot ${b}^{n}$, so $${b}^{n} = ${b ** n}$ and $n = ${n}$.`,
-            `左边等于 $${m} \\cdot ${b}^{n}$，所以 $${b}^{n} = ${b ** n}$，$n = ${n}$。`,
+            [n + k, `This is the larger exponent, $n + ${k}$, not $n$.`, `这是较大的指数 $n + ${k}$，不是 $n$。`],
+            [n + 1 === k ? n + 2 : n + 1, ...near(n + 1 === k ? n + 2 : n + 1)],
+            [m, `This is the factor $${m}$ left after factoring, not the exponent.`, `这是提取后剩下的因数 $${m}$，不是指数。`],
           ],
+          [
+            [
+              ["Factor out the smaller power", "提取较小的幂"],
+              [`$${b}^{n + ${k}} = ${pow(b, k)} \\times ${b}^{n}$, so:`, `$${b}^{n + ${k}} = ${pow(b, k)} \\times ${b}^{n}$，所以：`],
+              [`${b}^{n + ${k}} + ${b}^{n} = ${b}^{n}(${b ** k} + 1) = ${m} \\times ${b}^{n}`],
+            ],
+            [
+              ["Divide", "两边相除"],
+              [`Divide both sides by $${m}$:`, `两边同除以 $${m}$：`],
+              [`${b}^{n} = ${m * b ** n} \\div ${m} = ${b ** n}`],
+            ],
+            [
+              ["Read the exponent", "读出指数"],
+              [`$${b ** n} = ${b}^{${n}}$, so $n = ${n}$.`, `$${b ** n} = ${b}^{${n}}$，所以 $n = ${n}$。`],
+            ],
+          ],
+          [
+            `$${pow(b, n + k)} + ${pow(b, n)} = ${b ** (n + k)} + ${b ** n} = ${m * b ** n}$.`,
+            `$${pow(b, n + k)} + ${pow(b, n)} = ${b ** (n + k)} + ${b ** n} = ${m * b ** n}$。`,
+          ],
+          near,
         );
       },
     ),
@@ -308,23 +395,55 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "conjugate-pairs",
       ["Conjugate pairs", "共轭式"],
       [
-        "Multiplying a sum by the same difference makes the two middle terms cancel. With a surd, this leaves no surd at all, since the square of a square root is the number inside.",
-        "和与差相乘时，中间两项互相抵消。含根式时，结果里就没有根式了，因为平方根的平方就是根号内的数。",
+        "Multiplying a sum by the same difference makes the two middle terms cancel. With a surd, this leaves no surd at all, since the square of a square root is the number inside.\n\n> **Watch out.** Square the whole surd term, coefficient and all: $(2\\sqrt{3})^{2} = 4 \\times 3 = 12$, not $2 \\times 3 = 6$.",
+        "和与差相乘时，中间两项互相抵消。含根式时，结果里就没有根式了，因为平方根的平方就是根号内的数。\n\n> **注意。** 要把整个根式项连同系数一起平方：$(2\\sqrt{3})^{2} = 4 \\times 3 = 12$，不是 $2 \\times 3 = 6$。",
       ],
       (rng) => {
         const a = rng.int(1, 12);
         const c = rng.int(1, 4);
         const b = rng.pick([2, 3, 5, 6, 7, 10, 11]);
-        return integer(
+        const answer = a * a - c * c * b;
+        const x = `${c === 1 ? "" : c}\\sqrt{${b}}`;
+        const cross = `${a * c === 1 ? "" : a * c}\\sqrt{${b}}`;
+        const squared = c === 1 ? `$(${x})^{2} = ${b}$` : `$(${x})^{2} = ${c * c} \\times ${b} = ${c * c * b}$`;
+        return wholeWhy(
           [
             `Expand and simplify $(${a} + ${c === 1 ? "" : c}\\sqrt{${b}})(${a} - ${c === 1 ? "" : c}\\sqrt{${b}})$.`,
             `展开并化简 $(${a} + ${c === 1 ? "" : c}\\sqrt{${b}})(${a} - ${c === 1 ? "" : c}\\sqrt{${b}})$。`,
           ],
-          a * a - c * c * b,
-          [a * a + c * c * b, a * a - c * b, a * a - b],
+          answer,
           [
-            `The middle terms cancel, leaving $${a}^{2} - ${c * c} \\cdot ${b} = ${a * a - c * c * b}$.`,
-            `中间两项抵消，剩下 $${a}^{2} - ${c * c} \\cdot ${b} = ${a * a - c * c * b}$。`,
+            [
+              a * a + c * c * b,
+              "This adds the two squares. A sum times a difference gives a difference of squares.",
+              "这里把两个平方相加了。和乘以差得到的是平方差。",
+            ],
+            [
+              a * a - c * b,
+              `This squares $\\sqrt{${b}}$ but not the $${c}$ in front: $(${x})^{2} = ${c * c * b}$.`,
+              `这里只把 $\\sqrt{${b}}$ 平方了，没有把前面的 $${c}$ 平方：$(${x})^{2} = ${c * c * b}$。`,
+            ],
+            [a * a - b, `This drops the coefficient $${c}$ of the surd.`, `这里丢掉了根式的系数 $${c}$。`],
+          ],
+          [
+            [
+              ["Spot the pattern", "找出规律"],
+              ["A sum times a difference of the same two terms is a difference of squares:", "同样两项的和乘以差，等于平方差："],
+              [`(${a} + ${x})(${a} - ${x}) = ${a}^{2} - (${x})^{2}`],
+            ],
+            [
+              ["Square each term", "把每项平方"],
+              [`${squared}, so no root is left:`, `${squared}，根号消失了：`],
+              [`${a * a} - ${c * c * b} = ${answer}`],
+            ],
+          ],
+          [
+            `Expand all four products: $${a * a} - ${cross} + ${cross} - ${c * c * b}$. The middle terms cancel and leave $${answer}$.`,
+            `把四个乘积都展开：$${a * a} - ${cross} + ${cross} - ${c * c * b}$。中间两项抵消，剩下 $${answer}$。`,
+          ],
+          (v) => [
+            `This is not the difference $${a * a} - ${c * c * b}$, which is $${answer}$, not $${v}$.`,
+            `这不是差 $${a * a} - ${c * c * b}$ 的结果；它等于 $${answer}$，不是 $${v}$。`,
           ],
         );
       },
@@ -570,8 +689,8 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-quotient-with-a-common-base",
       ["A quotient with a common base", "同底的商"],
       [
-        "Rewrite each base as a power of the same prime, multiplying exponents as you do. Then products add the exponents and quotients subtract them, which leaves a single power.",
-        "把每个底数都写成同一个质数的幂，同时把指数相乘。这样乘积的指数相加，商的指数相减，最后只剩一个幂。",
+        "Rewrite each base as a power of the same prime, multiplying exponents as you do. Then products add the exponents and quotients subtract them, which leaves a single power.\n\n> **Watch out.** Rewrite the bases before you combine. $4^{3}$ is $2^{6}$, so its exponent counts as $6$, not $3$.",
+        "把每个底数都写成同一个质数的幂，同时把指数相乘。这样乘积的指数相加，商的指数相减，最后只剩一个幂。\n\n> **注意。** 要先改写底数再合并。$4^{3}$ 是 $2^{6}$，所以它的指数算 $6$，不是 $3$。",
       ],
       (rng) => {
         const a = rng.int(1, 9);
@@ -581,17 +700,54 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
           [2, 4, 8],
           [3, 9, 27],
         ]);
-        return integer(
+        const [p, sq, cu] = base;
+        const answer = 2 * a + b - 3 * c;
+        const shown = `\\frac{${pow(sq, a)} \\cdot ${pow(p, b)}}{${pow(cu, c)}}`;
+        const near = (_v: number) =>
           [
-            `Write $\\frac{${base[1]}^{${a}} \\cdot ${base[0]}^{${b}}}{${base[2]}^{${c}}}$ as $${base[0]}^{E}$. What is $E$?`,
-            `把 $\\frac{${base[1]}^{${a}} \\cdot ${base[0]}^{${b}}}{${base[2]}^{${c}}}$ 写成 $${base[0]}^{E}$。$E$ 是多少？`,
-          ],
-          2 * a + b - 3 * c,
-          [a + b - c, 2 * a + b + 3 * c, 2 * a * b - 3 * c],
+            `This is not $${2 * a} + ${b} - ${3 * c} = ${answer}$. Recheck the exponents.`,
+            `这不是 $${2 * a} + ${b} - ${3 * c} = ${answer}$ 的结果。请重新检查指数。`,
+          ] as const;
+        return wholeWhy(
+          [`Write $${shown}$ as $${p}^{E}$. What is $E$?`, `把 $${shown}$ 写成 $${p}^{E}$。$E$ 是多少？`],
+          answer,
           [
-            `The exponents give $${2 * a} + ${b} - ${3 * c} = ${2 * a + b - 3 * c}$.`,
-            `指数为 $${2 * a} + ${b} - ${3 * c} = ${2 * a + b - 3 * c}$。`,
+            [
+              a + b - c,
+              `This uses the exponents as they stand. Rewrite $${sq}$ as $${p}^{2}$ and $${cu}$ as $${p}^{3}$ first.`,
+              `这里直接用了原来的指数。应先把 $${sq}$ 写成 $${p}^{2}$，把 $${cu}$ 写成 $${p}^{3}$。`,
+            ],
+            [
+              2 * a + b + 3 * c,
+              "This adds the exponent of the denominator. Dividing subtracts it.",
+              "这里加上了分母的指数。相除时要减去。",
+            ],
+            [
+              2 * a * b - 3 * c,
+              "This multiplies the exponents of the numerator. Multiplying powers adds them.",
+              "这里把分子的指数相乘了。幂相乘时指数相加。",
+            ],
           ],
+          [
+            [
+              ["Rewrite each base", "改写每个底数"],
+              [
+                `Write $${sq} = ${p}^{2}$ and $${cu} = ${p}^{3}$, multiplying the exponents:`,
+                `把 $${sq}$ 写成 $${p}^{2}$，$${cu}$ 写成 $${p}^{3}$，指数相乘：`,
+              ],
+              [`${pow(sq, a)} = ${p}^{${2 * a}} \\quad ${pow(cu, c)} = ${p}^{${3 * c}}`],
+            ],
+            [
+              ["Combine the exponents", "合并指数"],
+              ["Multiplying adds exponents and dividing subtracts them:", "相乘时指数相加，相除时指数相减："],
+              [`E = ${2 * a} + ${b} - ${3 * c} = ${answer}`],
+            ],
+          ],
+          [
+            `Count the factors of $${p}$: the top has $${2 * a} + ${b} = ${2 * a + b}$ and the bottom $${3 * c}$, so $${2 * a + b} - ${3 * c} = ${answer}$ are left.`,
+            `数一数 $${p}$ 的因数个数：分子有 $${2 * a} + ${b} = ${2 * a + b}$ 个，分母有 $${3 * c}$ 个，剩下 $${2 * a + b} - ${3 * c} = ${answer}$ 个。`,
+          ],
+          near,
         );
       },
     ),
@@ -720,21 +876,55 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-integer-just-below-a-radical",
       ["The integer just below a radical", "根式下方最近的整数"],
       [
-        "To compare $a\\sqrt{b}$ with whole numbers, move $a$ under the root by squaring it. Then the greatest integer below is the largest whole number whose square does not go past that value.",
-        "要把 $a\\sqrt{b}$ 与整数比较，把 $a$ 平方后移到根号内。这样，下方最大的整数就是平方不超过这个值的最大整数。",
+        "To compare $a\\sqrt{b}$ with whole numbers, move $a$ under the root by squaring it. Then the greatest integer below is the largest whole number whose square does not go past that value.\n\n> **Watch out.** The coefficient goes under the root as its square. $3\\sqrt{2}$ is $\\sqrt{18}$, not $\\sqrt{6}$.",
+        "要把 $a\\sqrt{b}$ 与整数比较，把 $a$ 平方后移到根号内。这样，下方最大的整数就是平方不超过这个值的最大整数。\n\n> **注意。** 系数要平方后才能移进根号。$3\\sqrt{2}$ 是 $\\sqrt{18}$，不是 $\\sqrt{6}$。",
       ],
       (rng) => {
         const a = rng.int(2, 9);
         const b = rng.pick([2, 3, 5, 6, 7, 10, 11, 13]);
         const answer = Math.floor(Math.sqrt(a * a * b));
-        return integer(
+        const inside = a * a * b;
+        const over = (v: number) =>
+          [
+            `This is too big: $${v}^{2} = ${v * v}$ is more than $${inside}$.`,
+            `这个数太大了：$${v}^{2} = ${v * v}$ 比 $${inside}$ 大。`,
+          ] as const;
+        return wholeWhy(
           [`What is the greatest integer less than $${a}\\sqrt{${b}}$?`, `小于 $${a}\\sqrt{${b}}$ 的最大整数是多少？`],
           answer,
-          [answer + 1, a * b, a + b],
           [
-            `$${a}\\sqrt{${b}} = \\sqrt{${a * a * b}}$, and $${answer}^{2} = ${answer * answer}$ while $${answer + 1}^{2} = ${(answer + 1) ** 2}$.`,
-            `$${a}\\sqrt{${b}} = \\sqrt{${a * a * b}}$，而 $${answer}^{2} = ${answer * answer}$，$${answer + 1}^{2} = ${(answer + 1) ** 2}$。`,
+            [answer + 1, ...over(answer + 1)],
+            [
+              a * b,
+              `This multiplies $${a}$ by $${b}$. Move $${a}$ under the root as its square: $\\sqrt{${inside}}$.`,
+              `这里用 $${a}$ 乘了 $${b}$。应把 $${a}$ 平方后移进根号：$\\sqrt{${inside}}$。`,
+            ],
+            [
+              a + b,
+              `This adds $${a}$ and $${b}$. Move $${a}$ under the root as its square: $\\sqrt{${inside}}$.`,
+              `这里把 $${a}$ 和 $${b}$ 相加了。应把 $${a}$ 平方后移进根号：$\\sqrt{${inside}}$。`,
+            ],
           ],
+          [
+            [
+              ["Move the coefficient under the root", "把系数移进根号"],
+              ["Square it and multiply it into the radicand:", "把它平方，再乘进被开方数："],
+              [`${a}\\sqrt{${b}} = \\sqrt{${a * a} \\times ${b}} = \\sqrt{${inside}}`],
+            ],
+            [
+              ["Find the squares around it", "找出两侧的平方数"],
+              [
+                `$${inside}$ lies between two consecutive squares, so $\\sqrt{${inside}}$ lies between $${answer}$ and $${answer + 1}$:`,
+                `$${inside}$ 介于两个相邻的平方数之间，所以 $\\sqrt{${inside}}$ 介于 $${answer}$ 和 $${answer + 1}$ 之间：`,
+              ],
+              [`${answer}^{2} = ${answer * answer} < ${inside} < ${(answer + 1) ** 2} = ${answer + 1}^{2}`],
+            ],
+          ],
+          [
+            `Estimate: $${a}\\sqrt{${b}} \\approx ${(a * Math.sqrt(b)).toFixed(2)}$, and the greatest integer below it is $${answer}$.`,
+            `估算：$${a}\\sqrt{${b}} \\approx ${(a * Math.sqrt(b)).toFixed(2)}$，比它小的最大整数是 $${answer}$。`,
+          ],
+          over,
         );
       },
     ),
@@ -1198,25 +1388,49 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-initial-value-from-two-points",
       ["The initial value from two points", "由两点求初值"],
       [
-        "Dividing the two outputs cancels $a$ and leaves a power of $b$. Once $b$ is known, substitute either point back in to find $a$, which is the value of the function at 0.",
-        "两个输出相除消去 $a$，剩下 $b$ 的幂。求出 $b$ 后，把任一点代回去求 $a$，它就是函数在 0 处的值。",
+        "Dividing the two outputs cancels $a$ and leaves a power of $b$. Once $b$ is known, substitute either point back in to find $a$, which is the value of the function at 0.\n\n> **Watch out.** Divide the outputs, do not subtract them. An exponential function grows by a factor, not by a fixed amount.",
+        "两个输出相除消去 $a$，剩下 $b$ 的幂。求出 $b$ 后，把任一点代回去求 $a$，它就是函数在 0 处的值。\n\n> **注意。** 两个输出要相除，不是相减。指数函数是按倍数增长，不是按固定的量增长。",
       ],
       (rng) => {
         const b = rng.int(2, 5);
         const a = rng.int(2, 15);
         const gap = rng.pick([2, 2, 3]);
         const s = rng.int(1, 2);
-        return integer(
+        const y1 = a * b ** s;
+        const y2 = a * b ** (s + gap);
+        const near = (v: number) =>
+          [
+            `$${v} \\times ${pow(b, s)} = ${v * b ** s}$, not $${y1}$.`,
+            `$${v} \\times ${pow(b, s)} = ${v * b ** s}$，不是 $${y1}$。`,
+          ] as const;
+        return wholeWhy(
           [
             `The graph of $f(x) = a \\cdot b^x$, with $b > 0$, passes through $(${s}, ${a * b ** s})$ and $(${s + gap}, ${a * b ** (s + gap)})$. What is $a$?`,
             `$f(x) = a \\cdot b^x$（$b > 0$）的图象经过 $(${s}, ${a * b ** s})$ 和 $(${s + gap}, ${a * b ** (s + gap)})$。$a$ 是多少？`,
           ],
           a,
-          [b, a * b, a + b],
           [
-            `The quotient is $${b ** gap} = b^{${gap}}$, so $b = ${b}$ and $a = ${a * b ** s} \\div ${b ** s} = ${a}$.`,
-            `商是 $${b ** gap} = b^{${gap}}$，所以 $b = ${b}$，$a = ${a * b ** s} \\div ${b ** s} = ${a}$。`,
+            [b, "This is the base $b$, not the initial value $a$.", "这是底数 $b$，不是初值 $a$。"],
+            [a * b, `This is $f(1)$. Divide by $b$ once more to reach $x = 0$.`, `这是 $f(1)$。还要再除以一次 $b$ 才到 $x = 0$。`],
+            [a + b, "This adds $a$ and $b$. The initial value is $a$ alone.", "这里把 $a$ 和 $b$ 相加了。初值只是 $a$。"],
           ],
+          [
+            [
+              ["Divide the outputs", "两个输出相除"],
+              ["The factor $a$ cancels:", "因数 $a$ 约去："],
+              [`\\frac{${y2}}{${y1}} = b^{${gap}} = ${b ** gap}`, `b = ${b}`],
+            ],
+            [
+              ["Work back to x = 0", "倒推到输入为零"],
+              [`Divide $f(${s})$ by $${pow(b, s)}$:`, `用 $f(${s})$ 除以 $${pow(b, s)}$：`],
+              [`a = ${y1} \\div ${b ** s} = ${a}`],
+            ],
+          ],
+          [
+            `$${a} \\times ${b}^{${s + gap}} = ${a} \\times ${b ** (s + gap)} = ${y2}$, the second point.`,
+            `$${a} \\times ${b}^{${s + gap}} = ${a} \\times ${b ** (s + gap)} = ${y2}$，正是第二个点。`,
+          ],
+          near,
         );
       },
     ),
@@ -1226,22 +1440,49 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-line-with-an-unknown-slope",
       ["A line with an unknown slope", "斜率未知的直线"],
       [
-        "A line through the origin meets $y = x^{2} + c$ where $x^{2} - mx + c = 0$. One intersection means the discriminant is zero, so $m^{2} = 4c$, which has a positive and a negative answer.",
-        "过原点的直线与 $y = x^{2} + c$ 相交于 $x^{2} - mx + c = 0$ 的解。只有一个交点意味着判别式为零，所以 $m^{2} = 4c$，有一个正解和一个负解。",
+        "A line through the origin meets $y = x^{2} + c$ where $x^{2} - mx + c = 0$. One intersection means the discriminant is zero, so $m^{2} = 4c$, which has a positive and a negative answer.\n\n> **Watch out.** $m^{2} = 4c$ gives $m^{2}$, not $m$. Take the square root, and keep the sign the question asks for.",
+        "过原点的直线与 $y = x^{2} + c$ 相交于 $x^{2} - mx + c = 0$ 的解。只有一个交点意味着判别式为零，所以 $m^{2} = 4c$，有一个正解和一个负解。\n\n> **注意。** $m^{2} = 4c$ 求出的是 $m^{2}$，不是 $m$。要开平方，并按题目要求取符号。",
       ],
       (rng) => {
         const s = rng.int(1, 40);
-        return integer(
+        const near = (v: number) =>
+          [
+            `With $m = ${v}$, the discriminant is $${v * v} - ${4 * s * s} = ${v * v - 4 * s * s}$, not $0$.`,
+            `$m = ${v}$ 时判别式是 $${v * v} - ${4 * s * s} = ${v * v - 4 * s * s}$，不是 $0$。`,
+          ] as const;
+        return wholeWhy(
           [
             `The line $y = mx$, with $m > 0$, intersects the parabola $y = x^2 + ${s * s}$ at exactly one point. What is $m$?`,
             `直线 $y = mx$（$m > 0$）与抛物线 $y = x^2 + ${s * s}$ 恰有一个交点。$m$ 是多少？`,
           ],
           2 * s,
-          [s, 4 * s * s, s * s],
           [
-            `$m^{2} = 4 \\cdot ${s * s} = ${4 * s * s}$, so $m = ${2 * s}$.`,
-            `$m^{2} = 4 \\cdot ${s * s} = ${4 * s * s}$，所以 $m = ${2 * s}$。`,
+            [
+              s,
+              `This is $\\sqrt{${s * s}}$. But $m^{2} = 4 \\times ${s * s}$, so $m$ is twice that.`,
+              `这是 $\\sqrt{${s * s}}$。但 $m^{2} = 4 \\times ${s * s}$，所以 $m$ 是它的两倍。`,
+            ],
+            [4 * s * s, `This is $m^{2}$. Take its square root.`, `这是 $m^{2}$。还要开平方。`],
+            [s * s, "This is the constant of the parabola, not the slope.", "这是抛物线的常数项，不是斜率。"],
           ],
+          [
+            [
+              ["Set the two equal", "令两式相等"],
+              ["The intersections solve:", "交点满足："],
+              [`x^{2} + ${s * s} = mx`, `x^{2} - mx + ${s * s} = 0`],
+            ],
+            [
+              ["Make the discriminant zero", "令判别式为零"],
+              ["Exactly one intersection means one solution:", "恰有一个交点意味着方程只有一个解："],
+              [`m^{2} - 4 \\times ${s * s} = 0`, `m^{2} = ${4 * s * s}`],
+            ],
+            [["Take the positive root", "取正根"], ["Since $m > 0$:", "因为 $m > 0$："], [`m = ${2 * s}`]],
+          ],
+          [
+            `$x^{2} - ${2 * s}x + ${s * s} = (x - ${s})^{2}$, which is zero only at $x = ${s}$: one point.`,
+            `$x^{2} - ${2 * s}x + ${s * s} = (x - ${s})^{2}$，只在 $x = ${s}$ 处为零：只有一个交点。`,
+          ],
+          near,
         );
       },
     ),
@@ -1251,22 +1492,58 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-least-integer-for-two-intersections",
       ["The least integer for two intersections", "有两个交点的最小整数"],
       [
-        "Two intersections need a positive discriminant, which gives a strict inequality for the parameter. The boundary value itself gives only one intersection, so the least integer is one step beyond it.",
-        "有两个交点要求判别式为正，这给出参数的严格不等式。边界值本身只有一个交点，所以最小整数还要再往外一步。",
+        "Two intersections need a positive discriminant, which gives a strict inequality for the parameter. The boundary value itself gives only one intersection, so the least integer is one step beyond it.\n\n> **Watch out.** At the boundary the line only touches the parabola. That is one intersection, so the boundary itself does not count.",
+        "有两个交点要求判别式为正，这给出参数的严格不等式。边界值本身只有一个交点，所以最小整数还要再往外一步。\n\n> **注意。** 在边界值处直线只与抛物线相切，只有一个交点，所以边界值本身不算。",
       ],
       (rng) => {
         const a = nz(rng, 15);
-        return integer(
+        const answer = -a * a + 1;
+        const quad = `x^{2} ${a < 0 ? "+" : "-"} ${2 * Math.abs(a)}x - k = 0`;
+        const near = (_v: number) =>
+          [
+            `This works, but it is not the least: $k = ${answer}$ already gives two intersections.`,
+            `这个值可以，但不是最小的：$k = ${answer}$ 就已经有两个交点了。`,
+          ] as const;
+        return wholeWhy(
           [
             `What is the least integer $k$ for which the graphs of $y = x^2$ and $y = ${2 * a}x + k$ have two points of intersection?`,
             `使 $y = x^2$ 和 $y = ${2 * a}x + k$ 的图象有两个交点的最小整数 $k$ 是多少？`,
           ],
-          -a * a + 1,
-          [-a * a, a * a + 1, -a * a - 1],
+          answer,
           [
-            `The discriminant of $x^{2} ${a < 0 ? "+" : "-"} ${2 * Math.abs(a)}x - k = 0$ is positive when $k > ${-a * a}$.`,
-            `$x^{2} ${a < 0 ? "+" : "-"} ${2 * Math.abs(a)}x - k = 0$ 的判别式在 $k > ${-a * a}$ 时为正。`,
+            [
+              -a * a,
+              `At $k = ${-a * a}$ the discriminant is $0$: the line only touches the parabola once.`,
+              `$k = ${-a * a}$ 时判别式为 $0$：直线只与抛物线相切一次。`,
+            ],
+            [
+              a * a + 1,
+              `This gets the sign of the boundary wrong. The condition is $k > ${-a * a}$.`,
+              `这里把边界的符号弄错了。条件是 $k > ${-a * a}$。`,
+            ],
+            [
+              -a * a - 1,
+              `This goes the wrong way. Two intersections need $k > ${-a * a}$, not less.`,
+              `方向反了。有两个交点需要 $k > ${-a * a}$，而不是更小。`,
+            ],
           ],
+          [
+            [["Set the two equal", "令两式相等"], ["The intersections solve:", "交点满足："], [quad]],
+            [
+              ["Make the discriminant positive", "令判别式为正"],
+              ["Two intersections need two solutions:", "两个交点需要两个解："],
+              [`${4 * a * a} + 4k > 0`, `k > ${-a * a}`],
+            ],
+            [
+              ["Take the least integer", "取最小整数"],
+              [`The least integer greater than $${-a * a}$ is $${answer}$.`, `大于 $${-a * a}$ 的最小整数是 $${answer}$。`],
+            ],
+          ],
+          [
+            `At $k = ${-a * a}$ the equation is $(x ${a < 0 ? "+" : "-"} ${Math.abs(a)})^{2} = 0$, a single touching point, so one more is needed.`,
+            `$k = ${-a * a}$ 时方程是 $(x ${a < 0 ? "+" : "-"} ${Math.abs(a)})^{2} = 0$，只有一个切点，所以还要再大一点。`,
+          ],
+          near,
         );
       },
     ),
@@ -1439,25 +1716,52 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-greatest-value-of-a-decaying-function",
       ["The greatest value of a decaying function", "衰减函数的最大值"],
       [
-        "With a base between 0 and 1, an exponential function decreases, so its greatest value on an interval is at the left end. A negative exponent there turns the fraction into a whole number.",
-        "底数在 0 和 1 之间时，指数函数递减，所以区间上的最大值在左端点。那里的负指数使分数变成整数。",
+        "With a base between 0 and 1, an exponential function decreases, so its greatest value on an interval is at the left end. A negative exponent there turns the fraction into a whole number.\n\n> **Watch out.** For a decaying function the greatest value is at the left end, not the right. $\\left(\\frac{1}{2}\\right)^{-3} = 8$ is larger than $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8}$.",
+        "底数在 0 和 1 之间时，指数函数递减，所以区间上的最大值在左端点。那里的负指数使分数变成整数。\n\n> **注意。** 衰减函数的最大值在左端点，不在右端点。$\\left(\\frac{1}{2}\\right)^{-3} = 8$ 比 $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8}$ 大。",
       ],
       (rng) => {
         const b = rng.pick([2, 3, 4, 5]);
         const p = rng.int(1, b === 2 ? 6 : 3);
         const q = rng.int(0, 3);
         const c = nz(rng, 30);
-        return integer(
+        const answer = b ** p + c;
+        const right = q === 0 ? `1${signed(c)}` : `\\frac{1}{${b ** q}}${signed(c)}`;
+        const near = (_v: number) =>
+          [
+            `This is not $${b ** p}${signed(c)} = ${answer}$. Recheck the power at $x = ${-p}$.`,
+            `这不是 $${b ** p}${signed(c)} = ${answer}$ 的结果。请重新检查 $x = ${-p}$ 处的幂。`,
+          ] as const;
+        return wholeWhy(
           [
             `What is the greatest value of $f(x) = \\left(\\frac{1}{${b}}\\right)^{x}${signed(c)}$ for $${-p} \\le x \\le ${q}$?`,
             `当 $${-p} \\le x \\le ${q}$ 时，$f(x) = \\left(\\frac{1}{${b}}\\right)^{x}${signed(c)}$ 的最大值是多少？`,
           ],
-          b ** p + c,
-          [1 + c, b ** q + c, b ** p],
+          answer,
           [
-            `The function decreases, so the greatest value is at $x = ${-p}$, where the power is ${b ** p}.`,
-            `函数递减，所以最大值在 $x = ${-p}$ 处，那里的幂是 ${b ** p}。`,
+            [1 + c, "This is the value at $x = 0$, which is not the left end.", "这是 $x = 0$ 处的值，不是左端点的值。"],
+            [
+              b ** q + c,
+              `This takes the power at the right end as $${b ** q}$. The function decreases, so use the left end.`,
+              `这里把右端点的幂当成了 $${b ** q}$。函数递减，应该用左端点。`,
+            ],
+            [b ** p, `This forgets to add $${c}$.`, `这里忘了加上 $${c}$。`],
           ],
+          [
+            [
+              ["Decide the direction", "判断增减"],
+              [
+                `The base $\\frac{1}{${b}}$ is between $0$ and $1$, so $f$ decreases. Its greatest value is at the left end, $x = ${-p}$.`,
+                `底数 $\\frac{1}{${b}}$ 在 $0$ 和 $1$ 之间，所以 $f$ 递减。最大值在左端点 $x = ${-p}$。`,
+              ],
+            ],
+            [
+              ["Evaluate at the left end", "求左端点的值"],
+              ["A negative exponent flips the fraction:", "负指数把分数倒过来："],
+              [`\\left(\\frac{1}{${b}}\\right)^{${-p}} = ${pow(b, p)} = ${b ** p}`, `f(${-p}) = ${b ** p}${signed(c)} = ${answer}`],
+            ],
+          ],
+          [`At the right end, $f(${q}) = ${right}$, which is less than $${answer}$.`, `右端点处 $f(${q}) = ${right}$，比 $${answer}$ 小。`],
+          near,
         );
       },
     ),
@@ -1467,23 +1771,58 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "two-surds-in-the-factors",
       ["Two surds in the factors", "因式中的两个根式"],
       [
-        "A coefficient that is not a perfect square also goes under a root, because any positive number is the square of its square root. So both terms of the difference become squares of surds.",
-        "不是完全平方数的系数也可以放到根号下，因为任何正数都是其平方根的平方。所以差的两项都成为根式的平方。",
+        "A coefficient that is not a perfect square also goes under a root, because any positive number is the square of its square root. So both terms of the difference become squares of surds.\n\n> **Watch out.** The first term is $(\\sqrt{a}x)^{2}$, so the factor holds $\\sqrt{a}$, not $a$. $(5x)^{2}$ would be $25x^{2}$.",
+        "不是完全平方数的系数也可以放到根号下，因为任何正数都是其平方根的平方。所以差的两项都成为根式的平方。\n\n> **注意。** 第一项是 $(\\sqrt{a}x)^{2}$，所以因式里是 $\\sqrt{a}$，不是 $a$。$(5x)^{2}$ 会是 $25x^{2}$。",
       ],
       (rng) => {
         const [a, b] = rng.sample([2, 3, 5, 6, 7, 10, 11, 13, 14, 15, 17, 19], 2) as [number, number];
-        return chooseFilled(
-          rng,
-          [`Which expression is equal to $${a}x^{2} - ${b}$?`, `哪个式子等于 $${a}x^{2} - ${b}$？`],
-          `(\\sqrt{${a}}x - \\sqrt{${b}})(\\sqrt{${a}}x + \\sqrt{${b}})`,
+        const p = `\\sqrt{${a}}x`;
+        const q = `\\sqrt{${b}}`;
+        return reasoned(
+          chooseFilled(
+            rng,
+            [`Which expression is equal to $${a}x^{2} - ${b}$?`, `哪个式子等于 $${a}x^{2} - ${b}$？`],
+            `(\\sqrt{${a}}x - \\sqrt{${b}})(\\sqrt{${a}}x + \\sqrt{${b}})`,
+            [
+              `(\\sqrt{${a}}x - \\sqrt{${b}})^{2}`,
+              `(${a}x - \\sqrt{${b}})(${a}x + \\sqrt{${b}})`,
+              `(\\sqrt{${b}}x - \\sqrt{${a}})(\\sqrt{${b}}x + \\sqrt{${a}})`,
+            ],
+            walked(
+              [
+                [
+                  ["Write both terms as squares", "把两项写成平方"],
+                  ["Any positive number is the square of its square root:", "任何正数都是它的平方根的平方："],
+                  [`${a}x^{2} = (${p})^{2} \\quad ${b} = (${q})^{2}`],
+                ],
+                [
+                  ["Factor the difference of squares", "分解平方差"],
+                  ["Use $p^{2} - q^{2} = (p - q)(p + q)$:", "利用 $p^{2} - q^{2} = (p - q)(p + q)$："],
+                  [`${a}x^{2} - ${b} = (${p} - ${q})(${p} + ${q})`],
+                ],
+              ],
+              [
+                `Expand: $(${p})^{2} + ${p} \\times ${q} - ${q} \\times ${p} - (${q})^{2} = ${a}x^{2} - ${b}$, since the middle terms cancel.`,
+                `展开：$(${p})^{2} + ${p} \\times ${q} - ${q} \\times ${p} - (${q})^{2} = ${a}x^{2} - ${b}$，中间两项抵消。`,
+              ],
+            ),
+          ),
           [
-            `(\\sqrt{${a}}x - \\sqrt{${b}})^{2}`,
-            `(${a}x - \\sqrt{${b}})(${a}x + \\sqrt{${b}})`,
-            `(\\sqrt{${b}}x - \\sqrt{${a}})(\\sqrt{${b}}x + \\sqrt{${a}})`,
-          ],
-          [
-            `The first term is $(\\sqrt{${a}}x)^{2}$ and the second is $(\\sqrt{${b}})^{2}$.`,
-            `第一项是 $(\\sqrt{${a}}x)^{2}$，第二项是 $(\\sqrt{${b}})^{2}$。`,
+            [
+              `$(\\sqrt{${a}}x - \\sqrt{${b}})^{2}$`,
+              `This is a squared difference. It has a middle term, $-2\\sqrt{${a * b}}x$, and adds $${b}$ instead of subtracting it.`,
+              `这是差的平方。它有中间项 $-2\\sqrt{${a * b}}x$，而且是加 $${b}$，不是减 $${b}$。`,
+            ],
+            [
+              `$(${a}x - \\sqrt{${b}})(${a}x + \\sqrt{${b}})$`,
+              `This gives $${a * a}x^{2} - ${b}$. The first term needs $\\sqrt{${a}}x$, whose square is $${a}x^{2}$.`,
+              `这得到 $${a * a}x^{2} - ${b}$。第一项应是 $\\sqrt{${a}}x$，它的平方才是 $${a}x^{2}$。`,
+            ],
+            [
+              `$(\\sqrt{${b}}x - \\sqrt{${a}})(\\sqrt{${b}}x + \\sqrt{${a}})$`,
+              `This swaps the numbers. It equals $${b}x^{2} - ${a}$.`,
+              `这里把两个数对调了。它等于 $${b}x^{2} - ${a}$。`,
+            ],
           ],
         );
       },
@@ -1494,20 +1833,55 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-common-binomial-factor",
       ["A common binomial factor", "公共的二项式因式"],
       [
-        "A binomial can be factored out just like a single number or letter. When two terms share it, what remains from each term forms the other factor, which is usually a binomial too.",
-        "二项式可以像单个的数或字母那样被提取。两项都含它时，每项剩下的部分组成另一个因式，通常也是二项式。",
+        "A binomial can be factored out just like a single number or letter. When two terms share it, what remains from each term forms the other factor, which is usually a binomial too.\n\n> **Watch out.** Take the common binomial out once. What is left of the two terms, $x$ and the number, forms the other factor; the $x$ does not stay outside.",
+        "二项式可以像单个的数或字母那样被提取。两项都含它时，每项剩下的部分组成另一个因式，通常也是二项式。\n\n> **注意。** 公共的二项式只提取一次。两项剩下的 $x$ 和那个数组成另一个因式；$x$ 不会留在外面。",
       ],
       (rng) => {
         const a = nz(rng, 12);
         let b = nz(rng, 12);
         if (b === -a) b = -b;
         const f = (n: number) => (n < 0 ? `x - ${-n}` : `x + ${n}`);
-        return chooseFilled(
-          rng,
-          [`Factor $x(${f(a)})${signed(b)}(${f(a)})$.`, `分解因式 $x(${f(a)})${signed(b)}(${f(a)})$。`],
-          `(${f(a)})(${f(b)})`,
-          [`x(${f(a)})(${f(b)})`, `(${f(a)})^{2}`, `(${f(-a)})(${f(b)})`],
-          [`Both terms contain $(${f(a)})$, and what remains is $x${signed(b)}$.`, `两项都含 $(${f(a)})$，剩下的是 $x${signed(b)}$。`],
+        return reasoned(
+          chooseFilled(
+            rng,
+            [`Factor $x(${f(a)})${signed(b)}(${f(a)})$.`, `分解因式 $x(${f(a)})${signed(b)}(${f(a)})$。`],
+            `(${f(a)})(${f(b)})`,
+            [`x(${f(a)})(${f(b)})`, `(${f(a)})^{2}`, `(${f(-a)})(${f(b)})`],
+            walked(
+              [
+                [
+                  ["Spot the common factor", "找出公因式"],
+                  [`Both terms contain the binomial $(${f(a)})$.`, `两项都含有二项式 $(${f(a)})$。`],
+                ],
+                [
+                  ["Factor it out", "提取公因式"],
+                  [`What remains is $x$ from the first term and $${b}$ from the second:`, `第一项剩下 $x$，第二项剩下 $${b}$：`],
+                  [`x(${f(a)})${signed(b)}(${f(a)}) = (${f(a)})(${f(b)})`],
+                ],
+              ],
+              [
+                `At $x = 1$ both sides are $${(1 + a) * (1 + b)}$: $${1 + a}${signed(b * (1 + a))} = ${1 + a} \\times ${pn(1 + b)}$.`,
+                `$x = 1$ 时两边都等于 $${(1 + a) * (1 + b)}$：$${1 + a}${signed(b * (1 + a))} = ${1 + a} \\times ${pn(1 + b)}$。`,
+              ],
+            ),
+          ),
+          [
+            [
+              `$x(${f(a)})(${f(b)})$`,
+              `This keeps an extra $x$ outside. The $x$ is already in the factor $(${f(b)})$.`,
+              `这里在外面多留了一个 $x$。$x$ 已经在因式 $(${f(b)})$ 里了。`,
+            ],
+            [
+              `$(${f(a)})^{2}$`,
+              `This takes what remains to be $(${f(a)})$ again. What remains is $x${signed(b)}$.`,
+              `这里把剩下的部分又当成了 $(${f(a)})$。剩下的是 $x${signed(b)}$。`,
+            ],
+            [
+              `$(${f(-a)})(${f(b)})$`,
+              `This changes the sign inside the common factor. It is $(${f(a)})$.`,
+              `这里把公因式里的符号弄反了。公因式是 $(${f(a)})$。`,
+            ],
+          ],
         );
       },
     ),
@@ -1517,18 +1891,54 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-negative-common-factor",
       ["A negative common factor", "负的公因数"],
       [
-        "When the leading term is negative, factor out a negative number so the remaining quadratic starts with a positive $x^{2}$. Every sign inside changes, and then the difference of squares appears.",
-        "首项为负时，提取一个负数，使剩下的二次式以正的 $x^{2}$ 开头。括号内每个符号都变了，这时平方差就出现了。",
+        "When the leading term is negative, factor out a negative number so the remaining quadratic starts with a positive $x^{2}$. Every sign inside changes, and then the difference of squares appears.\n\n> **Watch out.** Taking out a negative number changes the sign of every term inside, the constant too: $-3x^{2} + 12 = -3(x^{2} - 4)$.",
+        "首项为负时，提取一个负数，使剩下的二次式以正的 $x^{2}$ 开头。括号内每个符号都变了，这时平方差就出现了。\n\n> **注意。** 提取负数时，括号里每一项都要变号，常数项也不例外：$-3x^{2} + 12 = -3(x^{2} - 4)$。",
       ],
       (rng) => {
         const k = rng.int(2, 9);
         const n = rng.int(1, 12);
-        return chooseFilled(
-          rng,
-          [`Factor $-${k}x^2 + ${k * n * n}$ completely.`, `完全分解 $-${k}x^2 + ${k * n * n}$。`],
-          `-${k}(x - ${n})(x + ${n})`,
-          [`${k}(x - ${n})(x + ${n})`, `-${k}(x - ${n})^{2}`, `-${k}(x^{2} + ${n * n})`],
-          [`Taking out $-${k}$ leaves $x^{2} - ${n * n}$, a difference of squares.`, `提取 $-${k}$ 后剩下 $x^{2} - ${n * n}$，是平方差。`],
+        return reasoned(
+          chooseFilled(
+            rng,
+            [`Factor $-${k}x^2 + ${k * n * n}$ completely.`, `完全分解 $-${k}x^2 + ${k * n * n}$。`],
+            `-${k}(x - ${n})(x + ${n})`,
+            [`${k}(x - ${n})(x + ${n})`, `-${k}(x - ${n})^{2}`, `-${k}(x^{2} + ${n * n})`],
+            walked(
+              [
+                [
+                  ["Take out the negative factor", "提取负的公因数"],
+                  [`Factor out $-${k}$ and change the sign of each term inside:`, `提取 $-${k}$，括号里每一项都变号：`],
+                  [`-${k}x^{2} + ${k * n * n} = -${k}(x^{2} - ${n * n})`],
+                ],
+                [
+                  ["Factor the difference of squares", "分解平方差"],
+                  [`$x^{2} - ${n * n} = x^{2} - ${n}^{2}$:`, `$x^{2} - ${n * n} = x^{2} - ${n}^{2}$：`],
+                  [`-${k}(x^{2} - ${n * n}) = -${k}(x - ${n})(x + ${n})`],
+                ],
+              ],
+              [
+                `At $x = 0$: $-${k} \\times (-${n}) \\times ${n} = ${k * n * n}$, the constant term.`,
+                `$x = 0$ 时：$-${k} \\times (-${n}) \\times ${n} = ${k * n * n}$，正是常数项。`,
+              ],
+            ),
+          ),
+          [
+            [
+              `$${k}(x - ${n})(x + ${n})$`,
+              `This drops the minus sign of the common factor. It equals $${k}x^{2} - ${k * n * n}$.`,
+              `这里丢掉了公因数的负号。它等于 $${k}x^{2} - ${k * n * n}$。`,
+            ],
+            [
+              `$-${k}(x - ${n})^{2}$`,
+              `$x^{2} - ${n * n}$ is not $(x - ${n})^{2}$, which has a middle term $-${2 * n}x$.`,
+              `$x^{2} - ${n * n}$ 不等于 $(x - ${n})^{2}$，后者有中间项 $-${2 * n}x$。`,
+            ],
+            [
+              `$-${k}(x^{2} + ${n * n})$`,
+              `This keeps the constant's sign. Taking out $-${k}$ turns $+${k * n * n}$ into $-${n * n}$ inside.`,
+              `这里没给常数项变号。提取 $-${k}$ 后，$+${k * n * n}$ 在括号里变成 $-${n * n}$。`,
+            ],
+          ],
         );
       },
     ),
@@ -1594,23 +2004,58 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "where-a-point-moves",
       ["Where a point moves", "点移到哪里"],
       [
-        "In $g(x) = f(x - h) + k$, each point of the graph of $f$ moves $h$ units right and $k$ units up. So add $h$ to the input and $k$ to the output of any known point.",
-        "在 $g(x) = f(x - h) + k$ 中，$f$ 图象上每个点向右移 $h$ 个单位，向上移 $k$ 个单位。所以把已知点的输入加 $h$，输出加 $k$。",
+        "In $g(x) = f(x - h) + k$, each point of the graph of $f$ moves $h$ units right and $k$ units up. So add $h$ to the input and $k$ to the output of any known point.\n\n> **Watch out.** The shift inside moves the opposite way to its sign: $f(x - 3)$ moves the graph $3$ to the right, so the input grows by $3$.",
+        "在 $g(x) = f(x - h) + k$ 中，$f$ 图象上每个点向右移 $h$ 个单位，向上移 $k$ 个单位。所以把已知点的输入加 $h$，输出加 $k$。\n\n> **注意。** 括号里的平移方向与符号相反：$f(x - 3)$ 使图象向右移 $3$，所以输入增加 $3$。",
       ],
       (rng) => {
         const a = nz(rng, 9);
         const b = nz(rng, 9);
         const h = nz(rng, 7);
         const k = nz(rng, 7);
-        return chooseFilled(
-          rng,
+        const inside = `x ${h < 0 ? "+" : "-"} ${Math.abs(h)}`;
+        return reasoned(
+          chooseFilled(
+            rng,
+            [
+              `The point $(${a}, ${b})$ is on the graph of $f$. Which point must be on the graph of $g(x) = f(x ${h < 0 ? "+" : "-"} ${Math.abs(h)})${signed(k)}$?`,
+              `点 $(${a}, ${b})$ 在 $f$ 的图象上。哪个点一定在 $g(x) = f(x ${h < 0 ? "+" : "-"} ${Math.abs(h)})${signed(k)}$ 的图象上？`,
+            ],
+            `(${a + h}, ${b + k})`,
+            [`(${a - h}, ${b + k})`, `(${a + h}, ${b - k})`, `(${a - h}, ${b - k})`],
+            walked(
+              [
+                [
+                  ["Read the shifts", "读出平移"],
+                  [
+                    `$f(${inside})$ moves the graph $${Math.abs(h)}$ ${h > 0 ? "right" : "left"}, and $${signed(k).trim()}$ outside moves it $${Math.abs(k)}$ ${k > 0 ? "up" : "down"}.`,
+                    `$f(${inside})$ 使图象向${h > 0 ? "右" : "左"}移 $${Math.abs(h)}$，外面的 $${signed(k).trim()}$ 使它向${k > 0 ? "上" : "下"}移 $${Math.abs(k)}$。`,
+                  ],
+                ],
+                [
+                  ["Move the point", "移动这个点"],
+                  [`Add $${h}$ to the input and $${k}$ to the output:`, `输入加 $${h}$，输出加 $${k}$：`],
+                  [`(${a}${signed(h)}, ${b}${signed(k)}) = (${a + h}, ${b + k})`],
+                ],
+              ],
+              [
+                `$g(${a + h}) = f(${a + h}${signed(-h)})${signed(k)} = f(${a})${signed(k)} = ${b}${signed(k)} = ${b + k}$.`,
+                `$g(${a + h}) = f(${a + h}${signed(-h)})${signed(k)} = f(${a})${signed(k)} = ${b}${signed(k)} = ${b + k}$。`,
+              ],
+            ),
+          ),
           [
-            `The point $(${a}, ${b})$ is on the graph of $f$. Which point must be on the graph of $g(x) = f(x ${h < 0 ? "+" : "-"} ${Math.abs(h)})${signed(k)}$?`,
-            `点 $(${a}, ${b})$ 在 $f$ 的图象上。哪个点一定在 $g(x) = f(x ${h < 0 ? "+" : "-"} ${Math.abs(h)})${signed(k)}$ 的图象上？`,
+            [
+              `$(${a - h}, ${b + k})$`,
+              `This moves the input the wrong way. $f(${inside})$ adds $${h}$ to the input.`,
+              `这里输入移动的方向反了。$f(${inside})$ 使输入加上 $${h}$。`,
+            ],
+            [
+              `$(${a + h}, ${b - k})$`,
+              `This moves the output the wrong way. The $${signed(k).trim()}$ outside adds $${k}$ to the output.`,
+              `这里输出移动的方向反了。外面的 $${signed(k).trim()}$ 使输出加上 $${k}$。`,
+            ],
+            [`$(${a - h}, ${b - k})$`, "This moves both the input and the output the wrong way.", "这里输入和输出移动的方向都反了。"],
           ],
-          `(${a + h}, ${b + k})`,
-          [`(${a - h}, ${b + k})`, `(${a + h}, ${b - k})`, `(${a - h}, ${b - k})`],
-          [`The input moves by ${h} and the output moves by ${k}.`, `输入移动 ${h}，输出移动 ${k}。`],
         );
       },
     ),
@@ -1735,25 +2180,60 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-matching-point-by-symmetry",
       ["The matching point by symmetry", "由对称找对应点"],
       [
-        "A parabola is symmetric about the vertical line through its vertex. So a data point on one side has a matching point at the same height, the same distance away on the other side.",
-        "抛物线关于过顶点的竖直线对称。所以一侧的数据点在另一侧有一个高度相同、距离相等的对应点。",
+        "A parabola is symmetric about the vertical line through its vertex. So a data point on one side has a matching point at the same height, the same distance away on the other side.\n\n> **Watch out.** Reflect across the axis $x = h$, not across the $y$-axis. The match of $x = h + d$ is $h - d$, not $-(h + d)$.",
+        "抛物线关于过顶点的竖直线对称。所以一侧的数据点在另一侧有一个高度相同、距离相等的对应点。\n\n> **注意。** 要关于对称轴 $x = h$ 对称，而不是关于 $y$ 轴。$x = h + d$ 的对应点是 $h - d$，不是 $-(h + d)$。",
       ],
       (rng) => {
         const h = rng.int(-8, 12);
         const d = nz(rng, 9);
         const a = nz(rng, 4);
         const k = rng.int(-9, 30);
-        return integer(
+        const y = k + a * d * d;
+        const near = (v: number) =>
+          [
+            `$x = ${v}$ is $${Math.abs(v - h)}$ from the axis, not $${Math.abs(d)}$, so it is not at the same height.`,
+            `$x = ${v}$ 到对称轴的距离是 $${Math.abs(v - h)}$，不是 $${Math.abs(d)}$，所以高度不同。`,
+          ] as const;
+        return wholeWhy(
           [
             `A quadratic model has its vertex at $(${h}, ${k})$ and passes through $(${h + d}, ${k + a * d * d})$. At what other $x$ does the model give $y = ${k + a * d * d}$?`,
             `二次模型的顶点是 $(${h}, ${k})$，经过 $(${h + d}, ${k + a * d * d})$。在另外哪个 $x$ 处模型给出 $y = ${k + a * d * d}$？`,
           ],
           h - d,
-          [h, h + 2 * d, -h - d],
           [
-            `The point is ${Math.abs(d)} from $x = ${h}$, so its match is at ${h - d}.`,
-            `这个点距 $x = ${h}$ 有 ${Math.abs(d)}，所以对应点在 ${h - d}。`,
+            [
+              h,
+              `This is the axis itself. Only the vertex sits on it, at height $${k}$.`,
+              `这是对称轴本身。只有顶点在它上面，高度是 $${k}$。`,
+            ],
+            [
+              h + 2 * d,
+              "This goes on past the given point. The match is on the other side of the axis.",
+              "这是越过已知点继续走了。对应点在对称轴的另一侧。",
+            ],
+            [
+              -h - d,
+              "This reflects across the $y$-axis instead of across the axis of the parabola.",
+              "这是关于 $y$ 轴对称，而不是关于抛物线的对称轴。",
+            ],
           ],
+          [
+            [
+              ["Find the distance to the axis", "求到对称轴的距离"],
+              [`The axis is $x = ${h}$:`, `对称轴是 $x = ${h}$：`],
+              [`${h + d} - ${pn(h)} = ${d}`],
+            ],
+            [
+              ["Go the same distance the other way", "向另一侧走同样的距离"],
+              ["The matching point is as far from the axis on the other side:", "对应点在另一侧，到对称轴的距离相同："],
+              [`${h} - ${pn(d)} = ${h - d}`],
+            ],
+          ],
+          [
+            `The model is $y = a(x - h)^{2} + k$ with $a = ${a}$. At $x = ${h - d}$ it gives $${a === 1 ? "" : `${a} \\times `}(${-d})^{2}${signed(k)} = ${y}$.`,
+            `模型是 $y = a(x - h)^{2} + k$，其中 $a = ${a}$。$x = ${h - d}$ 时得 $${a === 1 ? "" : `${a} \\times `}(${-d})^{2}${signed(k)} = ${y}$。`,
+          ],
+          near,
         );
       },
     ),
@@ -1792,21 +2272,46 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-sum-on-top-of-a-fraction",
       ["A sum on top of a fraction", "分子是和的繁分式"],
       [
-        "Combine the fractions in the top first, since they share a denominator. Then dividing by the bottom fraction is multiplying by its reciprocal, and the common letter cancels.",
-        "先合并分子中的分数，因为它们的分母相同。然后除以下面的分数就是乘它的倒数，相同的字母约去。",
+        "Combine the fractions in the top first, since they share a denominator. Then dividing by the bottom fraction is multiplying by its reciprocal, and the common letter cancels.\n\n> **Watch out.** Dividing by $\\frac{c}{x}$ means multiplying by $\\frac{x}{c}$. Do not flip the top fraction instead.",
+        "先合并分子中的分数，因为它们的分母相同。然后除以下面的分数就是乘它的倒数，相同的字母约去。\n\n> **注意。** 除以 $\\frac{c}{x}$ 就是乘以 $\\frac{x}{c}$。不要把上面的分数倒过来。",
       ],
       (rng) => {
         const [a, b, c] = [rng.int(1, 12), rng.int(1, 12), rng.int(2, 12)];
-        return fraction(
+        const answer = Q.of(a + b, c);
+        const reduced = answer.toLatex() === `\\frac{${a + b}}{${c}}` ? "" : ` = ${answer.toLatex()}`;
+        return rationalWhy(
           [
             `For $x \\ne 0$, simplify $\\frac{\\frac{${a}}{x} + \\frac{${b}}{x}}{\\frac{${c}}{x}}$.`,
             `当 $x \\ne 0$ 时，化简 $\\frac{\\frac{${a}}{x} + \\frac{${b}}{x}}{\\frac{${c}}{x}}$。`,
           ],
-          Q.of(a + b, c),
-          [Q.of(c, a + b), Q.of(a * b, c), Q.of(a + b + c, c)],
+          answer,
           [
-            `The top is $\\frac{${a + b}}{x}$, and dividing by $\\frac{${c}}{x}$ cancels $x$.`,
-            `分子是 $\\frac{${a + b}}{x}$，除以 $\\frac{${c}}{x}$ 时 $x$ 约去。`,
+            [Q.of(c, a + b), "This turns the answer upside down. The sum on top stays on top.", "这里把结果颠倒了。上面的和仍在分子上。"],
+            [
+              Q.of(a * b, c),
+              `This multiplies $${a}$ and $${b}$. The fractions on top add.`,
+              `这里把 $${a}$ 和 $${b}$ 相乘了。上面的分数要相加。`,
+            ],
+            [Q.of(a + b + c, c), `This adds $${c}$ to the top instead of dividing by it.`, `这里把 $${c}$ 加到分子上，而不是除以它。`],
+          ],
+          [
+            [
+              ["Combine the top", "合并分子"],
+              ["The fractions on top share the denominator $x$:", "分子中的分数分母都是 $x$："],
+              [`\\frac{${a}}{x} + \\frac{${b}}{x} = \\frac{${a + b}}{x}`],
+            ],
+            [
+              ["Multiply by the reciprocal", "乘以倒数"],
+              [
+                `Dividing by $\\frac{${c}}{x}$ is multiplying by $\\frac{x}{${c}}$, and $x$ cancels:`,
+                `除以 $\\frac{${c}}{x}$ 就是乘以 $\\frac{x}{${c}}$，$x$ 约去：`,
+              ],
+              [`\\frac{${a + b}}{x} \\times \\frac{x}{${c}} = \\frac{${a + b}}{${c}}${reduced}`],
+            ],
+          ],
+          [
+            `Take $x = 1$: the expression is $\\frac{${a} + ${b}}{${c}} = \\frac{${a + b}}{${c}}$.`,
+            `取 $x = 1$：式子等于 $\\frac{${a} + ${b}}{${c}} = \\frac{${a + b}}{${c}}$。`,
           ],
         );
       },
@@ -1843,18 +2348,55 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "counting-integers-where-it-is-negative",
       ["Counting integers where it is negative", "数函数值为负的整数"],
       [
-        "A quadratic with positive leading coefficient is negative only strictly between its zeros. So the integers where it is negative are those strictly inside the interval, leaving out both zeros.",
-        "首项系数为正的二次函数，只有在两个零点严格之间才为负。所以函数值为负的整数是严格位于区间内的整数，不包括两个零点。",
+        "A quadratic with positive leading coefficient is negative only strictly between its zeros. So the integers where it is negative are those strictly inside the interval, leaving out both zeros.\n\n> **Watch out.** At the zeros the value is $0$, which is not negative. Leave both of them out of the count.",
+        "首项系数为正的二次函数，只有在两个零点严格之间才为负。所以函数值为负的整数是严格位于区间内的整数，不包括两个零点。\n\n> **注意。** 零点处函数值是 $0$，不是负数。两个零点都不能算进去。",
       ],
       (rng) => {
         const a = rng.int(-12, 6);
         const b = a + rng.int(2, 20);
         const f = (p: number) => (p < 0 ? `(x + ${-p})` : p === 0 ? "x" : `(x - ${p})`);
-        return integer(
+        const answer = b - a - 1;
+        const near = (v: number) =>
+          [
+            `This is not the count of $${a + 1}$ to $${b - 1}$, which is $${answer}$, not $${v}$.`,
+            `这不是 $${a + 1}$ 到 $${b - 1}$ 的整数个数；它是 $${answer}$，不是 $${v}$。`,
+          ] as const;
+        return wholeWhy(
           [`For how many integers $x$ is $f(x) = ${f(a)}${f(b)}$ negative?`, `$f(x) = ${f(a)}${f(b)}$ 在多少个整数 $x$ 处为负？`],
-          b - a - 1,
-          [b - a, b - a + 1, b - a - 2],
-          [`These are the integers strictly between ${a} and ${b}.`, `这些是严格介于 ${a} 和 ${b} 之间的整数。`],
+          answer,
+          [
+            [b - a, "This counts one of the zeros, where $f(x) = 0$.", "这里算进了一个零点，那里 $f(x) = 0$。"],
+            [
+              b - a + 1,
+              "This counts both zeros, where $f(x) = 0$ is not negative.",
+              "这里两个零点都算进去了，而那里 $f(x) = 0$ 不是负数。",
+            ],
+            [b - a - 2, "This leaves out one integer too many from the inside.", "这里在区间内多去掉了一个整数。"],
+          ],
+          [
+            [
+              ["Find the zeros", "求零点"],
+              [`$f(x) = 0$ at $x = ${a}$ and $x = ${b}$.`, `$f(x) = 0$ 的解是 $x = ${a}$ 和 $x = ${b}$。`],
+            ],
+            [
+              ["Find where it is negative", "找出函数值为负的区间"],
+              [
+                "The parabola opens upward, so it is below zero only strictly between the zeros:",
+                "抛物线开口向上，所以只有在两个零点严格之间才小于零：",
+              ],
+              [`${a} < x < ${b}`],
+            ],
+            [
+              ["Count the integers", "数整数个数"],
+              [`The integers run from $${a + 1}$ to $${b - 1}$:`, `整数从 $${a + 1}$ 到 $${b - 1}$：`],
+              [`${b - 1} - ${pn(a + 1)} + 1 = ${answer}`],
+            ],
+          ],
+          [
+            `At $x = ${a + 1}$ the factors are $1$ and $${a + 1 - b}$, so $f(${a + 1}) = ${a + 1 - b} < 0$, while $f(${b + 1}) = ${b + 1 - a} > 0$.`,
+            `$x = ${a + 1}$ 时两个因式是 $1$ 和 $${a + 1 - b}$，所以 $f(${a + 1}) = ${a + 1 - b} < 0$，而 $f(${b + 1}) = ${b + 1 - a} > 0$。`,
+          ],
+          near,
         );
       },
     ),
@@ -1864,24 +2406,55 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-most-of-one-quantity",
       ["The most of one quantity", "某一种的最大数量"],
       [
-        "The largest amount of one quantity comes when the other is zero. Since real counts are whole numbers, divide the total by its coefficient and keep only the whole part.",
-        "当另一个量为零时，这个量最大。因为实际个数是整数，所以用总量除以它的系数，只取整数部分。",
+        "The largest amount of one quantity comes when the other is zero. Since real counts are whole numbers, divide the total by its coefficient and keep only the whole part.\n\n> **Watch out.** Round down, never up. Rounding up spends more than the total allows.",
+        "当另一个量为零时，这个量最大。因为实际个数是整数，所以用总量除以它的系数，只取整数部分。\n\n> **注意。** 只能向下取整，不能向上取整。向上取整会超出总量。",
       ],
       (rng) => {
         const a = rng.int(3, 15);
         const b = rng.int(7, 40);
         const t = rng.int(100, 900);
-        return integer(
+        const answer = Math.floor(t / b);
+        const near = (v: number) =>
+          [
+            `This is too many: $${b} \\times ${v} = ${b * v}$ is more than $${t}$.`,
+            `这太多了：$${b} \\times ${v} = ${b * v}$ 超过了 $${t}$。`,
+          ] as const;
+        return wholeWhy(
           [
             `A customer buys $x$ small boxes and $y$ large boxes, where $${a}x + ${b}y \\le ${t}$ gives the budget. What is the greatest whole number of large boxes the customer can buy?`,
             `顾客买 $x$ 个小盒和 $y$ 个大盒，预算满足 $${a}x + ${b}y \\le ${t}$。顾客最多能买多少个大盒？`,
           ],
-          Math.floor(t / b),
-          [Math.floor(t / a), Math.floor(t / b) + 1, Math.floor(t / (a + b))],
+          answer,
           [
-            `With $x = 0$, $y$ can be at most $${t} \\div ${b}$, whose whole part is ${Math.floor(t / b)}.`,
-            `$x = 0$ 时 $y$ 至多是 $${t} \\div ${b}$，其整数部分是 ${Math.floor(t / b)}。`,
+            [
+              Math.floor(t / a),
+              `This is the most small boxes. The large boxes are the ones with coefficient $${b}$.`,
+              `这是小盒的最大数量。大盒对应的系数是 $${b}$。`,
+            ],
+            [answer + 1, ...near(answer + 1)],
+            [
+              Math.floor(t / (a + b)),
+              "This buys as many small boxes as large ones. For the most large boxes, buy no small ones.",
+              "这是让小盒和大盒一样多。要让大盒最多，就不买小盒。",
+            ],
           ],
+          [
+            [
+              ["Buy no small boxes", "不买小盒"],
+              ["The budget goes furthest on large boxes when $x = 0$:", "$x = 0$ 时，预算全部用来买大盒："],
+              [`${b}y \\le ${t}`],
+            ],
+            [
+              ["Divide and round down", "相除并向下取整"],
+              [`Divide by $${b}$. A count is a whole number, so keep the whole part:`, `两边除以 $${b}$。个数是整数，所以只取整数部分：`],
+              [`y \\le \\frac{${t}}{${b}} \\quad y = ${answer}`],
+            ],
+          ],
+          [
+            `$${b} \\times ${answer} = ${b * answer}$ fits in $${t}$, but $${b} \\times ${answer + 1} = ${b * (answer + 1)}$ does not.`,
+            `$${b} \\times ${answer} = ${b * answer}$ 不超过 $${t}$，而 $${b} \\times ${answer + 1} = ${b * (answer + 1)}$ 超过了。`,
+          ],
+          near,
         );
       },
     ),
@@ -2056,22 +2629,54 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "one-unknown-from-pairwise-sums",
       ["One unknown from pairwise sums", "由两两之和求一个未知数"],
       [
-        "Adding all three pairwise sums counts each unknown twice. So half of that is the total of the three, and subtracting the equation without the wanted unknown leaves it alone.",
-        "把三个两两之和相加，每个未知数都算了两次。所以一半就是三者之和，再减去不含所求未知数的那个方程，就只剩下它。",
+        "Adding all three pairwise sums counts each unknown twice. So half of that is the total of the three, and subtracting the equation without the wanted unknown leaves it alone.\n\n> **Watch out.** Halve the sum of the three equations before you subtract. It is twice $x + y + z$.",
+        "把三个两两之和相加，每个未知数都算了两次。所以一半就是三者之和，再减去不含所求未知数的那个方程，就只剩下它。\n\n> **注意。** 三个方程相加后要先除以 $2$ 再相减。它是 $x + y + z$ 的两倍。",
       ],
       (rng) => {
         const [x, y, z] = [nz(rng, 12), nz(rng, 12), nz(rng, 12)];
         const name = rng.pick(["x", "y", "z"]);
         const answer = name === "x" ? x : name === "y" ? y : z;
         const rest = x + y + z - answer;
-        return integer(
+        const total = x + y + z;
+        const without = name === "x" ? "y + z" : name === "y" ? "x + z" : "x + y";
+        const near = (_v: number) =>
+          [
+            `This is not $${total} - ${pn(rest)} = ${answer}$. Recheck the subtraction.`,
+            `这不是 $${total} - ${pn(rest)} = ${answer}$ 的结果。请重新检查减法。`,
+          ] as const;
+        return wholeWhy(
           [
             `If $x + y = ${x + y}$, $y + z = ${y + z}$ and $x + z = ${x + z}$, what is the value of $${name}$?`,
             `若 $x + y = ${x + y}$，$y + z = ${y + z}$，$x + z = ${x + z}$，$${name}$ 的值是多少？`,
           ],
           answer,
-          [x + y + z, rest, 2 * answer],
-          [`The three add up to ${x + y + z}, and the other two add up to ${rest}.`, `三者之和是 ${x + y + z}，另外两个的和是 ${rest}。`],
+          [
+            [total, `This is $x + y + z$. Subtract $${without}$ from it.`, `这是 $x + y + z$。还要减去 $${without}$。`],
+            [rest, `This is $${without}$, the other two together.`, `这是 $${without}$，即另外两个之和。`],
+            [
+              2 * answer,
+              `This is twice $${name}$. The three equations add up to twice $x + y + z$, so halve first.`,
+              `这是 $${name}$ 的两倍。三个方程相加得到的是 $x + y + z$ 的两倍，要先除以 $2$。`,
+            ],
+          ],
+          [
+            [
+              ["Add the three equations", "三个方程相加"],
+              ["Each unknown appears in two of the equations:", "每个未知数都出现在两个方程里："],
+              [`2x + 2y + 2z = ${2 * total}`],
+            ],
+            [["Halve", "除以 2"], ["Divide by $2$:", "两边除以 $2$："], [`x + y + z = ${total}`]],
+            [
+              ["Subtract the other two", "减去另外两个"],
+              [`The equation without $${name}$ is $${without} = ${rest}$:`, `不含 $${name}$ 的方程是 $${without} = ${rest}$：`],
+              [`${name} = ${total} - ${pn(rest)} = ${answer}`],
+            ],
+          ],
+          [
+            `All three are $x = ${x}$, $y = ${y}$ and $z = ${z}$, and each pair adds up to the sum given.`,
+            `三个数分别是 $x = ${x}$，$y = ${y}$，$z = ${z}$，每两个的和都与所给的相符。`,
+          ],
+          near,
         );
       },
     ),
@@ -2081,8 +2686,8 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "the-intercept-from-a-table",
       ["The intercept from a table", "由表格求截距"],
       [
-        "A table need not include the input 0. Find the slope from two entries, then step backward from a known entry to 0, which gives the $y$-intercept of the graph.",
-        "表格不一定含输入 0。由两组数据求斜率，再从已知的一组倒推到 0，就得到图象的 $y$ 轴截距。",
+        "A table need not include the input 0. Find the slope from two entries, then step backward from a known entry to 0, which gives the $y$-intercept of the graph.\n\n> **Watch out.** The first entry is not the intercept unless its input is 0. Here the table starts at a different input.",
+        "表格不一定含输入 0。由两组数据求斜率，再从已知的一组倒推到 0，就得到图象的 $y$ 轴截距。\n\n> **注意。** 只有输入为 0 时，第一组数据才是截距。这里表格从别的输入开始。",
       ],
       (rng) => {
         const m = nz(rng, 7);
@@ -2090,7 +2695,13 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
         const s = rng.int(1, 5);
         const gap = rng.int(2, 3);
         const xs = [s, s + gap, s + 2 * gap, s + 3 * gap];
-        return integer(
+        const f = (x: number) => m * x + b;
+        const near = (_v: number) =>
+          [
+            `This is not $${f(s)} - ${s} \\times ${pn(m)} = ${b}$. Recheck the steps back to $0$.`,
+            `这不是 $${f(s)} - ${s} \\times ${pn(m)} = ${b}$ 的结果。请重新检查倒推到 $0$ 的步骤。`,
+          ] as const;
+        return wholeWhy(
           [
             `The table shows some values of the linear function $f$. What is $f(0)$? ${table(
               xs,
@@ -2102,11 +2713,36 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
             )}`,
           ],
           b,
-          [m * s + b, m, b + m],
           [
-            `The slope is ${m}, and going back ${s} from $f(${s}) = ${m * s + b}$ gives ${b}.`,
-            `斜率是 ${m}，从 $f(${s}) = ${m * s + b}$ 往回 ${s} 步得 ${b}。`,
+            [
+              f(s),
+              `This is $f(${s})$, the first entry. The table starts at $x = ${s}$, not $0$.`,
+              `这是第一组数据 $f(${s})$。表格从 $x = ${s}$ 开始，不是从 $0$。`,
+            ],
+            [m, "This is the slope, not the value at $0$.", "这是斜率，不是 $x = 0$ 时的值。"],
+            [
+              b + m,
+              `This steps back only once. From $x = ${s}$ to $0$ is $${s}$ steps of $1$.`,
+              `这里只往回推了一步。从 $x = ${s}$ 到 $0$ 要往回推 $${s}$ 个单位。`,
+            ],
           ],
+          [
+            [
+              ["Find the slope", "求斜率"],
+              [`The inputs go up by $${gap}$:`, `输入每次增加 $${gap}$：`],
+              [`m = \\frac{${f(s + gap)} - ${pn(f(s))}}{${gap}} = ${m}`],
+            ],
+            [
+              ["Step back to 0", "倒推到 0"],
+              [`Go back $${s}$ from $x = ${s}$, losing the slope each time:`, `从 $x = ${s}$ 往回推 $${s}$ 个单位，每次减去一个斜率：`],
+              [`f(0) = ${f(s)} - ${s} \\times ${pn(m)} = ${b}`],
+            ],
+          ],
+          [
+            `The rule $f(x) = ${term(m)}${signed(b)}$ gives the table: $f(${s + gap}) = ${m} \\times ${s + gap}${signed(b)} = ${f(s + gap)}$.`,
+            `解析式 $f(x) = ${term(m)}${signed(b)}$ 与表格相符：$f(${s + gap}) = ${m} \\times ${s + gap}${signed(b)} = ${f(s + gap)}$。`,
+          ],
+          near,
         );
       },
     ),
@@ -2116,22 +2752,52 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-later-value-with-an-unknown-constant",
       ["A later value with an unknown constant", "含未知常数的后续值"],
       [
-        "If the slope is known but the constant is not, one table entry is enough to find it. Substitute that entry, solve for the constant, and then the rule gives any later value.",
-        "如果斜率已知而常数未知，一组表格数据就足以求出它。代入这组数据解出常数，解析式就能给出后面任何一个值。",
+        "If the slope is known but the constant is not, one table entry is enough to find it. Substitute that entry, solve for the constant, and then the rule gives any later value.\n\n> **Watch out.** Find $b$ before you evaluate. $f(x)$ is not just the slope times $x$.",
+        "如果斜率已知而常数未知，一组表格数据就足以求出它。代入这组数据解出常数，解析式就能给出后面任何一个值。\n\n> **注意。** 要先求出 $b$ 再求值。$f(x)$ 不只是斜率乘 $x$。",
       ],
       (rng) => {
         const m = nz(rng, 8);
         const b = nz(rng, 15);
         const p = rng.int(1, 8);
         const r = p + rng.int(2, 15);
-        return integer(
+        const answer = m * r + b;
+        const near = (_v: number) =>
+          [
+            `This is not $${m} \\times ${r}${signed(b)} = ${answer}$. Recheck the arithmetic.`,
+            `这不是 $${m} \\times ${r}${signed(b)} = ${answer}$ 的结果。请重新检查计算。`,
+          ] as const;
+        return wholeWhy(
           [
             `The function $f(x) = ${m}x + b$ has $f(${p}) = ${m * p + b}$. What is $f(${r})$?`,
             `函数 $f(x) = ${m}x + b$ 满足 $f(${p}) = ${m * p + b}$。求 $f(${r})$。`,
           ],
-          m * r + b,
-          [m * r, b, m * (r - p)],
-          [`$b = ${b}$, so $f(${r}) = ${m * r}${signed(b)}$.`, `$b = ${b}$，所以 $f(${r}) = ${m * r}${signed(b)}$。`],
+          answer,
+          [
+            [m * r, `This leaves out the constant $b = ${b}$.`, `这里漏掉了常数 $b = ${b}$。`],
+            [b, `This is the constant $b$, not $f(${r})$.`, `这是常数 $b$，不是 $f(${r})$。`],
+            [
+              m * (r - p),
+              `This is only the change from $f(${p})$ to $f(${r})$. Add it to $f(${p}) = ${m * p + b}$.`,
+              `这只是从 $f(${p})$ 到 $f(${r})$ 的变化量，还要加上 $f(${p}) = ${m * p + b}$。`,
+            ],
+          ],
+          [
+            [
+              ["Find the constant", "求常数"],
+              [`Substitute $x = ${p}$:`, `代入 $x = ${p}$：`],
+              [`${m} \\times ${p} + b = ${m * p + b}`, `b = ${m * p + b} - ${pn(m * p)} = ${b}`],
+            ],
+            [
+              ["Evaluate", "求值"],
+              [`Substitute $x = ${r}$:`, `代入 $x = ${r}$：`],
+              [`f(${r}) = ${m} \\times ${r}${signed(b)} = ${answer}`],
+            ],
+          ],
+          [
+            `From $x = ${p}$ to $x = ${r}$ the output changes by $${m} \\times ${r - p} = ${m * (r - p)}$, and $${m * p + b}${signed(m * (r - p))} = ${answer}$.`,
+            `从 $x = ${p}$ 到 $x = ${r}$，输出变化 $${m} \\times ${r - p} = ${m * (r - p)}$，而 $${m * p + b}${signed(m * (r - p))} = ${answer}$。`,
+          ],
+          near,
         );
       },
     ),
@@ -2166,21 +2832,44 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-ratio-from-an-equation",
       ["A ratio from an equation", "由方程求比值"],
       [
-        "An equation with two letters can fix their ratio without fixing either one. Divide both sides by one letter and by the coefficient on the other, leaving the ratio on its own.",
-        "含两个字母的方程可以确定它们的比，而不确定其中任何一个。两边同除以一个字母和另一字母的系数，就只剩下比值。",
+        "An equation with two letters can fix their ratio without fixing either one. Divide both sides by one letter and by the coefficient on the other, leaving the ratio on its own.\n\n> **Watch out.** The ratio is upside down from the coefficients. From $3x = 5y$, $\\frac{x}{y} = \\frac{5}{3}$, not $\\frac{3}{5}$.",
+        "含两个字母的方程可以确定它们的比，而不确定其中任何一个。两边同除以一个字母和另一字母的系数，就只剩下比值。\n\n> **注意。** 比值与系数的位置正好相反。由 $3x = 5y$ 得 $\\frac{x}{y} = \\frac{5}{3}$，不是 $\\frac{3}{5}$。",
       ],
       (rng) => {
         const [a, b] = rng.sample([2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15], 2) as [number, number];
-        return fraction(
+        const answer = Q.of(b, a);
+        const shown = answer.toLatex();
+        const reduced = shown === `\\frac{${b}}{${a}}` ? "" : ` = ${shown}`;
+        return rationalWhy(
           [
             `If $${a}x = ${b}y$ and $y \\ne 0$, what is the value of $\\frac{x}{y}$?`,
             `若 $${a}x = ${b}y$，且 $y \\ne 0$，$\\frac{x}{y}$ 的值是多少？`,
           ],
-          Q.of(b, a),
-          [Q.of(a, b), Q.of(a * b), Q.of(a + b, a)],
+          answer,
           [
-            `Dividing both sides by $${a}y$ gives $\\frac{x}{y} = ${Q.of(b, a).toLatex()}$.`,
-            `两边同除以 $${a}y$，得 $\\frac{x}{y} = ${Q.of(b, a).toLatex()}$。`,
+            [
+              Q.of(a, b),
+              `This turns the ratio upside down. Dividing by $${a}y$ puts $${b}$ on top.`,
+              `这里把比值颠倒了。两边除以 $${a}y$ 后，$${b}$ 在分子上。`,
+            ],
+            [Q.of(a * b), "This multiplies the two coefficients. Divide instead.", "这里把两个系数相乘了。应该相除。"],
+            [Q.of(a + b, a), `This adds $${a}$ to the top. Only $${b}$ goes over $${a}$.`, `这里在分子上多加了 $${a}$。分子只有 $${b}$。`],
+          ],
+          [
+            [
+              ["Divide by y", "两边同除"],
+              ["Since $y \\ne 0$, divide both sides by $y$:", "因为 $y \\ne 0$，两边同除以 $y$："],
+              [`${a} \\times \\frac{x}{y} = ${b}`],
+            ],
+            [
+              ["Divide by the coefficient", "除以系数"],
+              [`Divide both sides by $${a}$:`, `两边同除以 $${a}$：`],
+              [`\\frac{x}{y} = \\frac{${b}}{${a}}${reduced}`],
+            ],
+          ],
+          [
+            `Take $x = ${b}$ and $y = ${a}$: then $${a}x = ${a * b} = ${b}y$, and $\\frac{x}{y} = \\frac{${b}}{${a}}$.`,
+            `取 $x = ${b}$，$y = ${a}$：此时 $${a}x = ${a * b} = ${b}y$，且 $\\frac{x}{y} = \\frac{${b}}{${a}}$。`,
           ],
         );
       },
