@@ -354,7 +354,7 @@ bù zhī bù jué | 没有察觉到 | without noticing | 不知不觉 | 不知�
 qī shàng bā xià | 心里慌乱不安 | on tenterhooks | 七上八下 | 七上八夏 | 起上八下 | 七尚八下 | “上”“下”是方向，心里像东西上上下下不安定 | 上 and 下 are up and down: a heart going up and down
 jīn jīn yǒu wèi | 吃得或听得很有滋味 | with relish | 津津有味 | 津津有未 | 斤斤有味 | 津津有昧 | “味”是滋味的“味”，“津津”是很有兴味的样子 | 味 is the 味 of taste, and 津津 is relishing it
 shǒu zhū dài tù | 死守经验，不知变通 | waiting for windfalls | 守株待兔 | 守珠待兔 | 守株代兔 | 手株待兔 | “守”是守着，“株”是露出地面的树桩，“待”是等待 | 守 is to keep watch, 株 a tree stump, 待 to wait
-yì jǔ liǎng dé | 做一件事得到两种好处 | two birds with one stone | 一举两得 | 一举两的 | 一句两得 | 一举俩得 | “举”是举动，“两”是两种，“得”是得到 | 举 is a deed, 两 two, 得 to gain
+yì jǔ liǎng dé | 干了一回，却有双份收获 | two birds with one stone | 一举两得 | 一举两的 | 一句两得 | 一举俩得 | “举”是举动，“两”是两种，“得”是得到 | 举 is a deed, 两 two, 得 to gain
 `,
   idiomPinyin,
 );
@@ -463,17 +463,17 @@ const spokenBySpoken = new Map(SPOKEN.map((s) => [`“${s.spoken}”`, s]));
 /** FORMAL are the wordings of a notice: the plain and polite one, the words that make it so, and three spoken ones with what is wrong with each. */
 const FORMAL = lines(
   `
-明天上午九点在礼堂开会，请准时参加。 | 请、准时 | please, on time | 明儿个九点礼堂开会，别迟到啊。 | 用了口语词“明儿个”和语气词“啊” | uses the spoken 明儿个 and the particle 啊 | 明天九点咱们去礼堂开个会呗。 | 用了口语的“咱们”“开个会”和语气词“呗” | uses the spoken 咱们 and 开个会 and the particle 呗 | 大伙儿明早九点礼堂见哈。 | 用了口语词“大伙儿”和语气词“哈” | uses the spoken 大伙儿 and the particle 哈
-图书馆周一闭馆，请大家合理安排时间。 | 闭馆、请 | closed, please | 图书馆周一不开门哦，大家看着办吧。 | 用了语气词“哦”，“看着办吧”是随口的说法 | uses the particle 哦, and 看着办吧 is offhand speech | 礼拜一图书馆关门，甭去了。 | 用了口语的“礼拜一”“甭” | uses the spoken 礼拜一 and 甭 | 周一图书馆歇业啦，别白跑一趟。 | 用了语气词“啦”，“白跑一趟”是口语 | uses the particle 啦, and 白跑一趟 is speech
+明天上午九点在礼堂开会，请准时参加。 | 请、准时 | please, on time | 明儿个上午九点在礼堂开会，大家别迟到啊。 | 用了口语词“明儿个”和语气词“啊” | uses the spoken 明儿个 and the particle 啊 | 明天上午九点咱们一起去礼堂开个会呗。 | 用了口语的“咱们”“开个会”和语气词“呗” | uses the spoken 咱们 and 开个会 and the particle 呗 | 大伙儿明早九点礼堂见哈。 | 用了口语词“大伙儿”和语气词“哈” | uses the spoken 大伙儿 and the particle 哈
+图书馆周一闭馆，请大家合理安排时间。 | 闭馆、请 | closed, please | 图书馆每周一都不开门哦，大家自己看着办吧。 | 用了语气词“哦”，“看着办吧”是随口的说法 | uses the particle 哦, and 看着办吧 is offhand speech | 礼拜一图书馆关门，甭去了。 | 用了口语的“礼拜一”“甭” | uses the spoken 礼拜一 and 甭 | 每周一图书馆都歇业啦，大家可别白跑一趟。 | 用了语气词“啦”，“白跑一趟”是口语 | uses the particle 啦, and 白跑一趟 is speech
 请勿在走廊奔跑。 | 请勿 | please do not | 别在走廊里瞎跑啊。 | 用了口语的“瞎跑”和语气词“啊” | uses the spoken 瞎跑 and the particle 啊 | 走廊里不许乱跑哈。 | 用了语气词“哈”，语气像当面说话 | uses the particle 哈 and sounds like talk face to face | 走廊上跑啥跑？ | 用了口语词“啥”，还是质问的语气，不礼貌 | uses the spoken 啥 and a rude, scolding question
-感谢您的来信，我已收到。 | 感谢、您、来信、已 | thank you, the polite you, your letter, already | 信收到了，谢啦。 | 用了随口的“谢啦”，对收信人不够礼貌 | uses the offhand 谢啦, not polite to the writer | 你的信俺收着了。 | 用了方言词“俺”和口语的“收着了” | uses the dialect 俺 and the spoken 收着了 | 收到你的信啦，开心死了。 | 用了语气词“啦”和夸张的口语“开心死了” | uses the particle 啦 and the spoken exaggeration 开心死了
-如有疑问，请与班主任联系。 | 如有、请、与 | if there are, please, with | 有啥不懂的找班主任去。 | 用了口语词“啥”，“找……去”像随口吩咐 | uses the spoken 啥, and 找……去 sounds like an offhand order | 不明白就问班主任呗。 | 用了语气词“呗” | uses the particle 呗 | 有问题甭客气，找班主任哈。 | 用了口语的“甭”和语气词“哈” | uses the spoken 甭 and the particle 哈
-因天气原因，运动会延期举行。 | 因、延期、举行 | owing to, postponed, held | 天不好，运动会往后推了。 | “天不好”“往后推”都是口语 | 天不好 and 往后推 are both speech | 下雨了，运动会改天再开吧。 | 用了语气词“吧”，“改天”没说清日期 | uses the particle 吧, and 改天 gives no date | 老天不给面子，运动会挪日子了。 | “老天不给面子”是开玩笑，“挪日子”是口语 | 老天不给面子 is a joke, and 挪日子 is speech
-请保持安静，不要大声喧哗。 | 请、保持、喧哗 | please, keep, make noise | 都小点声儿，别嚷嚷。 | 用了口语的“小点声儿”“嚷嚷” | uses the spoken 小点声儿 and 嚷嚷 | 安静点儿行不行？ | 用了口语的“点儿”，反问语气不礼貌 | uses the spoken 点儿 and an impatient question | 大家伙儿别吵吵了。 | 用了口语的“大家伙儿”“吵吵” | uses the spoken 大家伙儿 and 吵吵
-在操场拾到黑色水杯一个，请失主到办公室认领。 | 拾到、失主、认领 | found, the owner, to claim | 谁丢了个黑杯子？去办公室拿。 | 用随口的问句开头，“去办公室拿”像吩咐，没有“请” | opens with an offhand question and orders without 请 | 操场上捡了个杯子，谁的赶紧来拿哈。 | 用了语气词“哈”，“赶紧来拿”是口语 | uses the particle 哈, and 赶紧来拿 is speech | 有人掉了黑杯子，自己去办公室找吧。 | 用了口语的“掉了”和语气词“吧” | uses the spoken 掉了 and the particle 吧
-为了大家的健康，校园内禁止吸烟。 | 校园内、禁止、吸烟 | within the school, forbidden, smoking | 学校里别抽烟啊，对身体不好。 | 用了语气词“啊”和口语的“别抽烟” | uses the particle 啊 and the spoken 别抽烟 | 抽烟找个别的地方去。 | 像当面打发人，不礼貌，也没说清规定 | sounds like shooing someone off, impolite and no rule stated | 校园里甭抽烟了哈。 | 用了口语的“甭”和语气词“哈” | uses the spoken 甭 and the particle 哈
-欢迎各位家长参加本周五的家长会。 | 各位、本周五 | all of you, this Friday | 家长们周五来开会哈。 | 用了语气词“哈” | uses the particle 哈 | 周五开家长会，爸妈都来呗。 | 用了口语的“爸妈”和语气词“呗” | uses the spoken 爸妈 and the particle 呗 | 礼拜五家长会，记得来啊。 | 用了口语的“礼拜五”和语气词“啊” | uses the spoken 礼拜五 and the particle 啊
-本店营业时间为每天八点至二十点。 | 本店、营业时间、为、至 | this shop, opening hours, is, to | 咱这店八点开门，晚上八点关门。 | 用了口语的“咱这店” | uses the spoken 咱这店 | 我们店每天八点开到晚上八点哦。 | 用了语气词“哦” | uses the particle 哦 | 小店早八晚八，欢迎来玩儿。 | “早八晚八”是随口的简称，“来玩儿”是口语 | 早八晚八 is an offhand short form, and 来玩儿 is speech
+感谢您的来信，我已收到。 | 感谢、您、来信、已 | thank you, the polite you, your letter, already | 你写来的信我收到了，谢啦。 | 用了随口的“谢啦”，对收信人不够礼貌 | uses the offhand 谢啦, not polite to the writer | 你的信俺收着了。 | 用了方言词“俺”和口语的“收着了” | uses the dialect 俺 and the spoken 收着了 | 收到你的信啦，开心死了。 | 用了语气词“啦”和夸张的口语“开心死了” | uses the particle 啦 and the spoken exaggeration 开心死了
+如有疑问，请与班主任联系。 | 如有、请、与 | if there are, please, with | 有啥不懂的地方就找班主任去。 | 用了口语词“啥”，“找……去”像随口吩咐 | uses the spoken 啥, and 找……去 sounds like an offhand order | 不明白就问班主任呗。 | 用了语气词“呗” | uses the particle 呗 | 有问题甭客气，找班主任哈。 | 用了口语的“甭”和语气词“哈” | uses the spoken 甭 and the particle 哈
+因天气原因，运动会延期举行。 | 因、延期、举行 | owing to, postponed, held | 天不好，运动会往后推了。 | “天不好”“往后推”都是口语 | 天不好 and 往后推 are both speech | 下雨了，这次运动会改天再开吧。 | 用了语气词“吧”，“改天”没说清日期 | uses the particle 吧, and 改天 gives no date | 老天不给面子，运动会挪日子了。 | “老天不给面子”是开玩笑，“挪日子”是口语 | 老天不给面子 is a joke, and 挪日子 is speech
+请保持安静，不要大声喧哗。 | 请、保持、喧哗 | please, keep, make noise | 大家都小点声儿，不要在这里嚷嚷。 | 用了口语的“小点声儿”“嚷嚷” | uses the spoken 小点声儿 and 嚷嚷 | 安静点儿行不行？ | 用了口语的“点儿”，反问语气不礼貌 | uses the spoken 点儿 and an impatient question | 大家伙儿别再吵吵了，安静一下。 | 用了口语的“大家伙儿”“吵吵” | uses the spoken 大家伙儿 and 吵吵
+在操场拾到黑色水杯一个，请失主到办公室认领。 | 拾到、失主、认领 | found, the owner, to claim | 谁丢了个黑杯子？去办公室拿。 | 用随口的问句开头，“去办公室拿”像吩咐，没有“请” | opens with an offhand question and orders without 请 | 在操场上捡了个黑水杯，放办公室了，谁的赶紧来拿哈。 | 用了语气词“哈”，“赶紧来拿”是口语 | uses the particle 哈, and 赶紧来拿 is speech | 不知道是谁在操场上掉了一个黑杯子，自己去办公室找吧。 | 用了口语的“掉了”和语气词“吧” | uses the spoken 掉了 and the particle 吧
+为了大家的健康，校园内禁止吸烟。 | 校园内、禁止、吸烟 | within the school, forbidden, smoking | 在学校里可别抽烟啊，对大家的身体都不好。 | 用了语气词“啊”和口语的“别抽烟” | uses the particle 啊 and the spoken 别抽烟 | 要抽烟就自己找个别的地方去，别在这里抽。 | 像当面打发人，不礼貌，也没说清规定 | sounds like shooing someone off, impolite and no rule stated | 校园里甭抽烟了哈。 | 用了口语的“甭”和语气词“哈” | uses the spoken 甭 and the particle 哈
+欢迎各位家长参加本周五的家长会。 | 各位、本周五 | all of you, this Friday | 家长们周五来开会哈。 | 用了语气词“哈” | uses the particle 哈 | 这个周五学校开家长会，爸妈都来参加呗。 | 用了口语的“爸妈”和语气词“呗” | uses the spoken 爸妈 and the particle 呗 | 这个礼拜五开家长会，各位家长记得来啊。 | 用了口语的“礼拜五”和语气词“啊” | uses the spoken 礼拜五 and the particle 啊
+本店营业时间为每天八点至二十点。 | 本店、营业时间、为、至 | this shop, opening hours, is, to | 咱这店每天早上八点开门，晚上八点关门。 | 用了口语的“咱这店” | uses the spoken 咱这店 | 我们店每天早上八点一直开到晚上八点哦。 | 用了语气词“哦” | uses the particle 哦 | 小店早八晚八，欢迎来玩儿。 | “早八晚八”是随口的简称，“来玩儿”是口语 | 早八晚八 is an offhand short form, and 来玩儿 is speech
 `,
   12,
 );

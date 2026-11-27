@@ -36,7 +36,7 @@ export const NON_CONTINUOUS_5 = `
 ≈ 读过《昆虫记》的人比读过《水浒传》的多 | 《昆虫记》：12人 | 《水浒传》：8人
 % 表上，读过《昆虫记》的是12人，读过《水浒传》的是8人，12比8多。所以“读过《昆虫记》的人比读过《水浒传》的多”是对的。 | The table gives 12 for The Insect World and 8 for The Water Margin, and 12 is more than 8. So more have read the first than the second.
 - 全班每个人都读过《西游记》 ~figure
-- 读《水浒传》的人最多 ~figure
+- 读《水浒传》的人最多，比读其他几本书的人都要多得多 ~figure
 
 # 下周天气预报
 星期一：晴，18℃到26℃
@@ -72,7 +72,7 @@ export const NON_CONTINUOUS_5 = `
 ?2 从这张预报看，这一周的天气怎样变化？ | How does the week's weather change?
 ≈ 先晴后雨，再转晴，周末又暖和起来 | 星期日：晴，18℃到27℃ | 星期一：晴，18℃到26℃ | 星期三：小雨，15℃到20℃ | 星期四：中雨，13℃到17℃ | 星期六：晴，16℃到25℃
 % 按顺序看：星期一、二晴或多云；星期三、四下雨，气温也降到最低；星期五转阴；星期六、日又晴了，最高气温回到25℃、27℃。连起来就是先晴后雨，再转晴，周末又暖和起来。 | In order: Monday and Tuesday are sunny or cloudy; Wednesday and Thursday rain, and the temperature falls lowest; Friday turns overcast; Saturday and Sunday are sunny again, with highs back at 25℃ and 27℃. Put together: fine, then rain, fine again, and warmer at the weekend.
-- 一直下雨，越来越冷 ~figure
+- 一直下雨，一天比一天冷，到了周末还在下雨降温 ~figure
 - 每天都一样 ~figure
 
 # 城际列车时刻表（从东城到西城）
@@ -103,7 +103,7 @@ D209　15:00　16:55　35元
 ?2 小明要在10点以前到西城，又想少花钱，他该坐哪一趟？ | Before ten, and cheapest?
 ≈ G101或G103，只有它们能在10点前到 | G101　7:00　8:10　60元 | G103　8:30　9:20　60元 | D205　9:15　11:05　35元
 % 先看到达时间：10点以前到的只有G101（8:10）和G103（9:20）；便宜的D205要11:05才到，赶不上。两趟能赶上的车票价都是60元，所以只能坐G101或G103。 | First the arrivals: only G101 (8:10) and G103 (9:20) arrive before ten; the cheaper D205 arrives at 11:05, too late. Both that arrive in time cost 60 yuan, so it must be G101 or G103.
-- D205，因为它最便宜 ~figure
+- D205，因为它的票价最便宜，又能在10点以前到达西城 ~figure
 - G107，因为它最快 ~figure
 ?2 从表上看，G字头的车和D字头的车比，有什么不同？ | How do G trains differ from D trains?
 ≈ G字头的车快，但票价贵 | D209　15:00　16:55　35元 | G101　7:00　8:10　60元 | D205　9:15　11:05　35元
@@ -128,7 +128,7 @@ D209　15:00　16:55　35元
 - 星期五 ~figure
 ?1 对鸡蛋过敏的同学应该怎么做？ | What should pupils allergic to egg do?
 = 提前告诉老师，可以换菜 | 请提前告诉老师，可以换菜
-- 那天不来上学 ~unsaid
+- 那天干脆不来上学，在家里休息一天 ~unsaid
 - 自己带饭 ~unsaid
 ?2 对鸡蛋过敏的同学，要特别留心哪一天的菜？ | Which day should the egg-allergic watch?
 ≈ 星期二 | 星期二：米饭、番茄炒蛋、土豆丝、冬瓜汤 | 对鸡蛋过敏的同学
@@ -162,7 +162,7 @@ D209　15:00　16:55　35元
 - 7月和8月 ~figure
 ?1 这张表记的是什么？ | What does the table record?
 = 一个南方城市每个月的降雨量 | 一年中各月的降雨量 | 南方某城市
-- 每个月的气温 ~unsaid
+- 这个城市一年里每个月的最高气温和最低气温 ~unsaid
 - 每个月下雨的天数 ~unsaid
 ?2 这个城市一年中雨最多的是哪个月？ | Which month is wettest?
 ≈ 6月 | 6月：310毫米 | 5月：260毫米
@@ -172,13 +172,13 @@ D209　15:00　16:55　35元
 ?2 从表上看，这个城市的雨主要集中在什么时候？ | When does most rain fall?
 ≈ 春末到夏天 | 5月：260毫米　6月：310毫米 | 4月：180毫米 | 7月：220毫米　8月：200毫米
 % 4月到8月的降雨量都在180毫米以上，其中5月、6月最多；冬天几个月只有四五十毫米。所以雨主要集中在春末到夏天。 | From April to August the rainfall is over 180 mm each month, with May and June the most; the winter months have only forty or fifty. So the rain falls mostly from late spring to summer.
-- 冬天 ~figure
+- 冬天，十二月到第二年二月 ~figure
 - 秋天 ~figure
 ?2 如果想在雨少的时候去这个城市旅游，最好选哪个月？ | The best month for a dry trip?
 ≈ 12月 | 12月：40毫米 | 1月：50毫米
 % 雨最少的月份降雨量最小。十二个月里，12月只有40毫米，比哪个月都少，所以最好选12月。 | The driest month has the least rain. December's 40 mm is less than any other, so December is best.
 - 6月 ~figure
-- 4月 ~figure
+- 4月，春天 ~figure
 
 # 校运动会五年级跳绳比赛成绩（一分钟）
 王小雨：168下
@@ -194,7 +194,7 @@ D209　15:00　16:55　35元
 ?1 这是什么比赛的成绩？ | What contest is this?
 = 五年级一分钟跳绳 | 校运动会五年级跳绳比赛成绩（一分钟）
 - 五年级跑步 ~unsaid
-- 六年级跳绳 ~changed
+- 六年级女生一分钟跳绳比赛 ~changed
 ?1 成绩相同的怎么排名次？ | How are equal results ranked?
 = 名次并列 | 成绩相同的，名次并列
 - 再比一次 ~unsaid
@@ -225,17 +225,17 @@ D209　15:00　16:55　35元
 - 星期二 ~changed
 ?1 学生的门票多少钱？ | What does a pupil pay?
 = 凭学生证10元 | 学生凭学生证10元
-- 20元 ~figure
+- 学生和大人一样，都是20元 ~figure
 - 免费 ~figure
 ?1 在馆里拍照要注意什么？ | What must one mind taking photos?
 = 不要用闪光灯 | 拍照时请不要用闪光灯
-- 不能拍照 ~changed
+- 馆里一律不能拍照，也不能录像 ~changed
 - 要先买票 ~unsaid
 ?2 星期六下午四点半去，能进馆吗？ | Can one go in at half past four on Saturday?
 ≈ 不能，16:00就停止入馆了 | 9:00—17:00（16:00停止入馆） | 开放时间：星期二到星期日
 % 星期六在开放的日子里，可是16:00就停止入馆了。下午四点半是16:30，比16:00晚，所以进不去。 | Saturday is an opening day, but entry stops at 16:00. Half past four is 16:30, later than 16:00, so there is no getting in.
 - 能，17:00才关门 ~part
-- 能，星期六全天开放 ~figure
+- 能，星期六全天开放，晚上才关门 ~figure
 ?2 一家人去参观：爸爸、妈妈、上五年级带着学生证的小明、72岁的奶奶，一共要买多少钱的票？ | What do Father, Mother, Xiaoming with his card and Granny of 72 pay?
 ≈ 50元 | 1.2米以下儿童和70岁以上老人免费 | 门票：成人20元；学生凭学生证10元
 % 爸爸、妈妈是成人，每人20元，共40元；小明带着学生证，10元；奶奶72岁，在70岁以上，免费。加起来是40加10，一共50元。 | Father and mother are adults at 20 yuan each, 40 in all; Xiaoming has his student card, 10; grandmother is 72, over seventy, and free. Together 40 and 10 make 50 yuan.
@@ -244,7 +244,7 @@ D209　15:00　16:55　35元
 ?2 根据须知，下面哪种做法是对的？ | Which is allowed?
 ≈ 星期三上午十点去参观 | 星期二到星期日，9:00—17:00 | 星期一闭馆 | 馆内不能吃东西
 % 拿每种做法对照须知：星期一闭馆，馆里不能吃东西，拍照不能用闪光灯。星期三在开放的日子里，上午十点在9:00到16:00入馆的时间里，所以星期三上午十点去参观是对的。 | Check each against the notice: closed on Mondays, no food inside, no flash. Wednesday is an opening day and ten in the morning falls between 9:00 and the 16:00 last entry, so going then is right.
-- 在展厅里吃面包 ~opposite
+- 在展厅里一边吃面包一边参观 ~opposite
 - 星期一带着学生证去 ~figure
 
 # 我们班同学上学方式调查
@@ -281,7 +281,7 @@ D209　15:00　16:55　35元
 ≈ 一半的同学是步行或骑车上学的 | 步行：14人 | 骑自行车：6人 | 全班40人
 % 步行的14人加上骑车的6人是20人，全班40人，20正好是40的一半。所以“一半的同学是步行或骑车上学的”是对的。 | Walkers, 14, and cyclists, 6, make 20; the class has 40, and 20 is exactly half. So half the class walk or cycle.
 - 坐地铁的人最多 ~figure
-- 家长开车送的比坐公交车的多 ~figure
+- 家长开车送的比坐公交车的多，人数排第一 ~figure
 
 # 豆苗生长记录
 3月1日：种下豆子，浇透水。
@@ -301,7 +301,7 @@ D209　15:00　16:55　35元
 ?1 为什么3月16日要搭架子？ | Why a frame on 16 March?
 ≈ 豆苗长高了，又长出了卷须 | 3月16日：高约20厘米，用竹棍搭了架子 | 开始长出卷须
 % 记录没有直接写搭架子的原因。可是3月13日豆苗“开始长出卷须”，到3月16日已经长到约20厘米高。苗长高了，卷须要有东西可以缠，所以要用竹棍搭架子。 | The record does not say why the frame went up. But on 13 March the seedling “began to put out tendrils”, and by 16 March it stood about 20 cm. Grown tall, its tendrils need something to wind round, so a frame of sticks went up.
-- 怕被小鸟吃掉 ~unsaid
+- 怕豆苗被小鸟啄吃掉，要用网罩起来 ~unsaid
 - 豆苗停止生长了 ~opposite
 ?2 从3月10日到3月13日，豆苗长高了多少？ | How much did it grow from the 10th to the 13th?
 ≈ 约6厘米 | 3月13日：高约15厘米，开始长出卷须 | 3月10日：高约9厘米，叶子变大了
@@ -316,7 +316,7 @@ D209　15:00　16:55　35元
 ?2 从记录看，豆苗长得怎样？ | What does the record show of its growth?
 ≈ 越长越快，后来每三天长五六厘米 | 3月13日：高约15厘米 | 3月7日：长出两片绿叶，高约4厘米 | 3月10日：高约9厘米 | 3月16日：高约20厘米
 % 算每三天长高多少：从1厘米到4厘米长3厘米，到9厘米长5厘米，到15厘米长6厘米，到20厘米长5厘米。一开始长得慢，后来每三天长五六厘米，越长越快。 | Work out each three days' growth: 1 to 4 cm is 3, to 9 is 5, to 15 is 6, to 20 is 5. Slow at first, then five or six centimetres every three days, faster as it grows.
-- 越长越慢 ~figure
+- 越长越慢，后来几乎一点也不长了，叶子也黄了 ~figure
 - 每次都长得一样多 ~figure
 
 # 社区周末活动安排
@@ -356,16 +356,16 @@ export const WORDS_5 = `
 小河从村子中间流过。夏天，孩子们在河里摸鱼、打水仗，河面上飘着一片笑声。后来，上游建了一家小工厂，河水变得又黑又臭，再也没有孩子来玩了。村里的老人们常常坐在河边叹气。去年，工厂搬走了，大家一起清理河道。今年夏天，河水又清了，孩子们的笑声又回来了。
 ?1 “河面上飘着一片笑声”中的“飘”是什么意思？ | What does 飘 mean here?
 = 笑声在河面上传开，到处都听得到 | 河面上飘着一片笑声
-- 河面上有东西在漂浮 ~literal
+- 河面上有很多东西在水上漂来漂去 ~literal
 - 风很大 ~unsaid
 ?1 “老人们常常坐在河边叹气”，说明了什么？ | What does the old people's sighing show?
 = 他们为小河被污染感到难过 | 村里的老人们常常坐在河边叹气
-- 他们走累了 ~unsaid
+- 他们走累了，坐在河边歇一歇脚 ~unsaid
 - 他们在河边钓鱼 ~unsaid
 ?1 “孩子们的笑声又回来了”是什么意思？ | What does “the laughter came back” mean?
 = 孩子们又来河里玩了 | 孩子们的笑声又回来了
 - 笑声被录了下来 ~literal
-- 孩子们搬回了村子 ~unsaid
+- 孩子们一家一家又搬回了村子 ~unsaid
 ?2 文中“又黑又臭”带有什么感情色彩？ | What colour has 又黑又臭?
 ≈ 贬义，表达厌恶 | 河水变得又黑又臭
 % 在“河水变得又黑又臭”里，“又黑又臭”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。在这里，它表达厌恶。 | In “河水变得又黑又臭”, “又黑又臭” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory. Here: “表达厌恶”.
@@ -385,7 +385,7 @@ export const WORDS_5 = `
 邻居家有两只猫。大黄胖乎乎的，整天懒洋洋地躺在太阳底下，连老鼠从身边跑过都懒得抬头。小花却机灵得很，耳朵一动，就知道哪里有动静，一个箭步扑过去，从来不落空。主人常常夸小花“能干”，说大黄“好吃懒做”。可是到了晚上，大黄总会悄悄地钻进小主人的被窝，陪她睡觉。
 ?1 “一个箭步扑过去”是什么意思？ | What does 一个箭步 mean?
 = 像射出的箭一样，一步就跨过去 | 一个箭步扑过去
-- 拿着箭跑过去 ~literal
+- 手里拿着弓箭，一步一步地跑过去 ~literal
 - 慢慢地走过去 ~opposite
 ?1 “从来不落空”是什么意思？ | What does 从来不落空 mean?
 = 每次都能抓到 | 从来不落空
@@ -393,7 +393,7 @@ export const WORDS_5 = `
 - 从来不出门 ~unsaid
 ?1 文章最后写大黄陪小主人睡觉，想说明什么？ | What does the last sentence suggest of Dahuang?
 = 大黄虽然懒，也有让人喜欢的地方 | 大黄总会悄悄地钻进小主人的被窝，陪她睡觉
-- 大黄也很会抓老鼠 ~unsaid
+- 大黄其实也很会抓老鼠，一点也不懒 ~unsaid
 - 小主人不喜欢大黄 ~opposite
 ?2 “好吃懒做”带有什么感情色彩？ | What colour has 好吃懒做?
 ≈ 贬义 | 说大黄“好吃懒做”
@@ -414,11 +414,11 @@ export const WORDS_5 = `
 比赛还剩最后一分钟，我们落后一分。小刚抢到球，没有传给空着的队友，而是自己往篮下冲，结果被对方断了球。下场后，有人说小刚“逞能”，也有人说他“勇敢”。教练没有批评他，只是问：“你当时看到左边的小李了吗？”小刚低下了头。第二天训练，他传球比谁都积极。
 ?1 “被对方断了球”中的“断”是什么意思？ | What does 断 mean in “the ball was 断”?
 = 球被对方抢走了 | 结果被对方断了球
-- 球被弄破了 ~literal
+- 球被对方踢破了，不能再用了 ~literal
 - 比赛停止了 ~unsaid
 ?1 “小刚低下了头”，说明了什么？ | What does Xiaogang lowering his head show?
 = 他明白自己错了，感到惭愧 | 小刚低下了头
-- 他在找地上的东西 ~literal
+- 他在低头找刚才掉在地上的东西 ~literal
 - 他很生气 ~mismatch
 ?1 “他传球比谁都积极”，说明小刚有了什么变化？ | What change in Xiaogang?
 = 懂得了要和队友配合 | 他传球比谁都积极
@@ -431,7 +431,7 @@ export const WORDS_5 = `
 - 中性，只说他投了篮 ~neutral
 ?2 同一件事，有人说“逞能”，有人说“勇敢”，说明了什么？ | What do the two words for one deed show?
 ≈ 不同的人对这件事看法不同 | 也有人说他“勇敢” | 有人说小刚“逞能”
-- 两个词的意思一样 ~sense
+- “逞能”和“勇敢”两个词的意思一样 ~sense
 - 小刚做了两件事 ~unsaid
 ?2 “勇敢”带有什么感情色彩？ | What colour has 勇敢?
 ≈ 褒义 | 也有人说他“勇敢”
@@ -444,14 +444,14 @@ export const WORDS_5 = `
 ?1 “青石板路被人们的脚磨得发亮”说明了什么？ | What do the worn stones tell?
 = 老街很古老，走过的人很多 | 青石板路被人们的脚磨得发亮
 - 青石板是新铺的 ~opposite
-- 有人每天擦石板 ~unsaid
+- 有人每天都拿着布来擦这些石板 ~unsaid
 ?1 “是城市的记忆”是什么意思？ | What does “the city's memory” mean?
 = 老街留着城市过去的样子和故事 | 是城市的记忆
 - 老街会记住每一个人 ~literal
-- 城市里有一座图书馆 ~unsaid
+- 老街会记住每一个走过它的人的名字和样子 ~unsaid
 ?1 老街最后怎样了？ | What became of the old street?
 = 修整后成了人们周末爱去的地方 | 成了人们周末最爱去的地方
-- 被拆掉盖了高楼 ~opposite
+- 被拆掉了，原来的地方盖起了一座座高楼 ~opposite
 - 没有人再去了 ~opposite
 ?2 “破旧”带有什么感情色彩？ | What colour has 破旧?
 ≈ 贬义 | 有人说老街“破旧”
@@ -481,7 +481,7 @@ export const WORDS_5 = `
 - 低处太热了 ~unsaid
 ?1 “摔倒了，爬起来，又摔倒了，又爬起来”，写出了小蚂蚁怎样？ | What does falling and rising again show?
 = 不怕困难，坚持不放弃 | 摔倒了，爬起来，又摔倒了，又爬起来
-- 走路不小心 ~sense
+- 走路不小心，总是看不清脚下的路 ~sense
 - 不想搬家 ~opposite
 ?2 “这些小东西真了不起”中的“小东西”，带有什么感情？ | What feeling is in 小东西 here?
 ≈ 喜爱 | 觉得这些小东西真了不起 | 我蹲在地上看了很久
@@ -502,23 +502,23 @@ export const WORDS_5 = `
 班上来了一个新同学，叫阿杰。他说话带着很重的口音，有几个同学在背后学他，偷偷地笑。阿杰脸红了，下课就一个人待在座位上。班长看见了，走过去说：“你的家乡话真好听，能教我说几句吗？”阿杰愣了一下，笑了。从那以后，下课时阿杰身边常常围着一圈人，大家都跟他学家乡话。
 ?1 “在背后学他”是什么意思？ | What does 在背后学他 mean?
 = 不当着他的面，模仿他说话取笑他 | 有几个同学在背后学他，偷偷地笑
-- 站在他身后学习 ~literal
+- 站在他的身后，跟着他一起学习功课，向他请教问题 ~literal
 - 向他学习功课 ~literal
 ?1 “阿杰愣了一下”，说明了什么？ | What does his start show?
 = 他没想到班长会这样说 | 阿杰愣了一下，笑了
-- 他没听清班长的话 ~unsaid
+- 他没听清班长说的话，以为听错了 ~unsaid
 - 他生气了 ~mismatch
 ?1 “身边常常围着一圈人”，说明了什么？ | What do the people round him show?
 = 阿杰有了很多朋友 | 下课时阿杰身边常常围着一圈人
 - 阿杰做错了事 ~unsaid
-- 大家在看热闹 ~sense
+- 大家围在一起看热闹 ~sense
 ?2 “偷偷地笑”在这里带有什么感情色彩？ | What colour has 偷偷地笑 here?
 ≈ 贬义，是在取笑别人 | 偷偷地笑 | 有几个同学在背后学他 | 阿杰脸红了
 - 褒义，是在鼓励别人 ~praise
 - 中性，只是笑一笑 ~neutral
 ?2 班长说“你的家乡话真好听”，表达了什么态度？ | What attitude is in the monitor's words?
 ≈ 友好、尊重 | 你的家乡话真好听 | 能教我说几句吗
-- 取笑 ~pejorative
+- 取笑，嘲讽 ~pejorative
 - 冷淡 ~neutral
 ?2 文中哪个词最能表现阿杰被取笑时的难堪？ | Which words show his embarrassment best?
 = 脸红了 | 阿杰脸红了
@@ -533,20 +533,20 @@ export const WORDS_5 = `
 - 树很矮 ~unsaid
 ?1 “撑开一把巨大的绿伞”是什么意思？ | What does “opens a huge green umbrella” mean?
 = 老柳树的枝叶又多又密，遮出一大片阴凉 | 它撑开一把巨大的绿伞
-- 有人在树下打伞 ~literal
+- 有人在大树下面撑开了一把很大的绿色雨伞 ~literal
 - 树上挂着一把伞 ~literal
 ?1 “全村人都不答应”说明了什么？ | What does the whole village refusing show?
 = 村里人都很爱护老柳树 | 全村人都不答应
-- 村里人想自己卖树 ~opposite
+- 村里人想自己把老柳树砍了卖钱 ~opposite
 - 树长得不好 ~unsaid
 ?2 “守望着这个村子”中的“守望”带有什么感情？ | What feeling is in 守望?
 ≈ 把老柳树当作守护村子的亲人，充满感情 | 守望着这个村子 | 全村人都不答应 | 都爱到树下乘凉、聊天
 - 讨厌老柳树挡路 ~pejorative
-- 只是说树长在那里，没有感情 ~neutral
+- 只是说老柳树一直长在那里，没有带什么感情 ~neutral
 ?2 把树皮比作“老人脸上的皱纹”，带有什么感情色彩？ | What colour has likening the bark to an old man's wrinkles?
 ≈ 亲切，把老柳树当作老人来写 | 像老人脸上的皱纹 | 守望着这个村子
 - 嫌它难看 ~pejorative
-- 只是说树皮的颜色 ~neutral
+- 只是说树皮的颜色和样子，没有带什么感情 ~neutral
 ?2 “砍了卖钱”这几个字，写出了作者对这件事的什么态度？ | What attitude do the words “cut it down to sell” show?
 ≈ 不赞成，只看到钱 | 有人想把它砍了卖钱 | 全村人都不答应
 - 赞成，觉得很聪明 ~praise
@@ -561,15 +561,15 @@ export const WORDS_5 = `
 ?1 “此起彼伏”在这里是什么意思？ | What does 此起彼伏 mean here?
 = 这里响了那里又响，一直不停 | 喇叭声此起彼伏
 - 喇叭声一下子停了 ~opposite
-- 车子一会儿上一会儿下 ~literal
+- 车子在路上一会儿往上一会儿往下 ~literal
 ?1 “有条不紊”是什么意思？ | What does 有条不紊 mean?
 = 有条理，一点也不乱 | 有条不紊地指挥着
 - 手里拿着一条绳子 ~literal
-- 很着急，乱指一气 ~opposite
+- 很着急，乱指一气，越指越乱 ~opposite
 ?2 “乱成一团”带有什么感情色彩？ | What colour has 乱成一团?
 ≈ 贬义，写出交通的混乱 | 车辆一下子乱成一团
 % 在“车辆一下子乱成一团”里，“乱成一团”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。在这里，它写出交通的混乱。 | In “车辆一下子乱成一团”, “乱成一团” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory. Here: “写出交通的混乱”.
-- 褒义，写出热闹 ~praise
+- 褒义，写出路上的热闹 ~praise
 - 中性，看不出好坏 ~neutral
 ?2 “挺拔”带有什么感情色彩？ | What colour has 挺拔?
 ≈ 褒义 | 像一棵挺拔的白杨
@@ -589,7 +589,7 @@ export const WORDS_5 = `
 - 名字很好听的 ~literal
 ?1 “心里酸酸的”是什么意思？ | What does 心里酸酸的 mean?
 = 想念爸爸，心里有点难过 | 心里酸酸的
-- 吃了酸的东西 ~literal
+- 吃了很酸的东西，嘴里难受 ~literal
 - 心里很高兴 ~opposite
 ?1 我“捂着耳朵跑开”，说明当时我对爸爸的唠叨怎样？ | What does covering my ears show?
 = 觉得很烦 | 我嫌他烦，常常捂着耳朵跑开
@@ -597,31 +597,31 @@ export const WORDS_5 = `
 - 听不清楚 ~unsaid
 ?2 题目中的“唠叨”加上了引号，表达了什么？ | What do the quotation marks round 唠叨 show?
 ≈ 嘴上说唠叨，心里明白那是爸爸的关心 | 我竟然想起他的唠叨来 | 心里酸酸的 | 爸爸是个出了名的“唠叨”人
-- 爸爸真的非常讨厌 ~pejorative
+- 爸爸真的非常讨厌，说个没完，我一点也不想听 ~pejorative
 - 只是一个普通的词 ~neutral
 ?2 “唠叨”这个词本身带有什么感情色彩？ | What colour has 唠叨 by itself?
 ≈ 贬义，说人话多、让人烦 | 我嫌他烦 | 常常捂着耳朵跑开
-- 褒义 ~praise
+- 褒义，夸人说话说得好、说得清楚明白 ~praise
 - 中性 ~neutral
 ?2 “竟然”这个词，表现了我怎样的心情？ | What does 竟然 show of my feeling?
 ≈ 没想到自己会想念爸爸的唠叨 | 我竟然想起他的唠叨来 | 我嫌他烦，常常捂着耳朵跑开
-- 早就知道自己会想他 ~opposite
+- 早就知道自己一定会想念他，一点也不奇怪 ~opposite
 - 很生气 ~mismatch
 
 # 一盆桂花
 奶奶养了一盆桂花。它不像牡丹那样富丽堂皇，也不像月季那样鲜艳夺目，只开着一朵朵米粒大的小黄花。可是一到秋天的晚上，满屋都是它淡淡的清香。奶奶说，做人也要像桂花，不张扬，默默地把香气留给别人。
 ?1 “富丽堂皇”是用来形容什么的？ | What does 富丽堂皇 describe?
 = 牡丹花朵又大又艳，十分华丽 | 它不像牡丹那样富丽堂皇
-- 桂花又小又黄 ~other
+- 桂花又小又黄，香气很淡，不容易被人发现 ~other
 - 奶奶的衣服很贵 ~unsaid
 ?1 “不张扬”是什么意思？ | What does 不张扬 mean?
 = 不炫耀自己 | 不张扬，默默地把香气留给别人
-- 不说话 ~literal
+- 不说话，不出声 ~literal
 - 不开花 ~unsaid
 ?1 奶奶从桂花身上想到了什么？ | What lesson does Granny take from it?
 = 做人要不张扬，默默地为别人付出 | 做人也要像桂花
 - 要多种桂花花 ~unsaid
-- 做人要像牡丹一样引人注目 ~opposite
+- 做人要像牡丹一样大大方方，引人注目 ~opposite
 ?2 “鲜艳夺目”带有什么感情色彩？ | What colour has 鲜艳夺目?
 ≈ 褒义 | 也不像月季那样鲜艳夺目
 % 在“也不像月季那样鲜艳夺目”里，“鲜艳夺目”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “也不像月季那样鲜艳夺目”, “鲜艳夺目” is a word of praise and liking: whoever uses it approves, so it is commendatory.
@@ -629,7 +629,7 @@ export const WORDS_5 = `
 - 中性 ~neutral
 ?2 作者写牡丹和月季，是为了表达对桂花怎样的感情？ | Why bring in the peony and the Chinese rose?
 ≈ 用对比衬托出对桂花朴素清香的喜爱 | 只开着一朵朵米粒大的小黄花 | 它不像牡丹那样富丽堂皇，也不像月季那样鲜艳夺目 | 满屋都是它淡淡的清香
-- 说明桂花不好看，作者不喜欢 ~pejorative
+- 说明桂花不如牡丹和月季好看，作者不喜欢桂花 ~pejorative
 - 只是介绍三种花 ~neutral
 ?2 “淡淡的清香”带有什么感情色彩？ | What colour has 淡淡的清香?
 ≈ 褒义，带着喜爱 | 满屋都是它淡淡的清香 | 做人也要像桂花
@@ -647,7 +647,7 @@ export const STRUCTURE_5 = `
 - 先写结果再写经过 ~wrongorder
 ?1 下面哪组词最能看出文章的顺序？ | Which words mark the order best?
 = 一进门、往左走、往北走、东边 | 一进门 | 往左走 | 往北走 | 荷花池的东边
-- 粉红、高大、沙沙 ~sense
+- 粉红、高大、沙沙、绿油油、亮晶晶、软软的 ~sense
 - 早上、快落山 ~part
 ?1 作者游览的第三个地方是哪里？ | What is the third place visited?
 = 荷花池 | 往北走，就到了荷花池
@@ -676,11 +676,11 @@ export const STRUCTURE_5 = `
 - 按从整体到部分 ~wrongorder
 ?1 哪组词表示了做事的先后？ | Which words mark the steps?
 = 先、接着、然后、最后 | 先把两个鸡蛋打进碗里 | 接着，在锅里倒油 | 然后，把米饭倒进锅里 | 最后，撒上一点盐和葱花
-- 金黄、香喷喷 ~sense
+- 金黄、香喷喷、亮晶晶 ~sense
 - 星期天、不错 ~sense
 ?1 倒进米饭之前，要做的一步是什么？ | What step comes before the rice?
 = 把蛋液倒进热油里炒 | 把蛋液倒进去 | 然后，把米饭倒进锅里
-- 撒上盐和葱花 ~wrongorder
+- 先撒上盐和葱花再翻炒 ~wrongorder
 - 请妈妈尝一尝 ~wrongorder
 ?2 “‘滋啦’一声，金黄的鸡蛋一下子鼓了起来”用的是什么表达方法？ | What way of writing is this sentence?
 ≈ 描写 | 金黄的鸡蛋一下子鼓了起来
@@ -689,12 +689,12 @@ export const STRUCTURE_5 = `
 - 抒情 ~notlyric
 ?2 “我心里比吃了蜜还甜”表达了什么？ | What does the last sentence express?
 ≈ 得到妈妈称赞后的高兴 | 我心里比吃了蜜还甜 | 妈妈尝了一口，说：“不错！”
-- 蛋炒饭里放了蜂蜜 ~literal
+- 蛋炒饭里放了很多蜂蜜，特别甜 ~literal
 - 我不喜欢蛋炒饭 ~opposite
 ?2 写妈妈尝了一口说“不错”，在文中有什么作用？ | What does Mother's “not bad” do?
 ≈ 写出做饭的结果，引出我的心情 | 妈妈尝了一口，说：“不错！” | 一盘香喷喷的蛋炒饭就做好了 | 我心里比吃了蜜还甜
 - 说明妈妈不会做饭 ~unsaid
-- 开始写做饭的第一步 ~wrongorder
+- 开始写做蛋炒饭的第一步，准备材料 ~wrongorder
 
 # 那次迷路
 现在想起来，我还会出一身冷汗。那是我七岁的时候，跟着妈妈去逛庙会。
@@ -711,20 +711,20 @@ export const STRUCTURE_5 = `
 - 按事物的几个方面 ~wrongorder
 ?1 我是怎样和妈妈走散的？ | How did I lose Mother?
 = 被吹糖人的摊子吸引住了 | 我被一个吹糖人的摊子吸引住了
-- 妈妈去买气球了 ~unsaid
+- 妈妈去买气球了，让我站在原地等她 ~unsaid
 - 我去找朋友了 ~unsaid
 ?2 “妈妈满头大汗地跑来，一把抱住了我”用的是什么表达方法？ | What way of writing is this sentence?
 ≈ 描写人物的动作和样子 | 妈妈满头大汗地跑来，一把抱住了我
 % “妈妈满头大汗地跑来，一把抱住了我”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。它描写的是人物的动作和样子。 | “妈妈满头大汗地跑来，一把抱住了我” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description. What it describes: “人物的动作和样子”.
-- 议论 ~notargue
+- 议论，发表自己的看法 ~notargue
 - 说明 ~notnarrate
 ?2 最后一段在文中有什么作用？ | What does the last paragraph do?
 ≈ 写出这件事给我的教训 | 我都会记住家人的电话 | 从那以后，出门在外 | 也会紧紧跟着大人
-- 接着写庙会上的事 ~sense
+- 接着往下写庙会上发生的事 ~sense
 - 介绍庙会的样子 ~sense
 ?2 开头写“还会出一身冷汗”，有什么作用？ | What does the opening sweat do?
 ≈ 写出那次迷路有多可怕，引起读者的兴趣 | 我还会出一身冷汗 | 我急得大哭，到处乱跑
-- 说明那天天气很热 ~literal
+- 说明那天天气很热，我在庙会上走来走去出了一身汗 ~literal
 - 说明我生病了 ~unsaid
 
 # 秋天的果园
@@ -732,7 +732,7 @@ export const STRUCTURE_5 = `
 ?1 这段话是怎样组织的？ | How is the passage built?
 ≈ 先总写，再分写，最后总结 | 秋天的果园，到处都是丰收的喜悦 | 秋天的果园是一幅美丽的画 | 苹果树上挂满了红彤彤的苹果 | 梨树上的梨黄澄澄的
 % 第一句“秋天的果园是一幅美丽的画”，是总的说；中间几句分别写苹果、梨、葡萄和果农，是分开写；最后一句“到处都是丰收的喜悦”，又总起来说。所以是先总写，再分写，最后总结。 | The first sentence, “the orchard in autumn is a lovely picture”, speaks of the whole; the middle ones take apples, pears, grapes and the growers one at a time; the last, “joy of harvest everywhere”, sums up again. So: whole, then parts, then a summing up.
-- 按时间先后写 ~wrongorder
+- 按时间的先后顺序一件一件地写 ~wrongorder
 - 按事情的发展写 ~wrongorder
 ?1 第一句话在文中有什么作用？ | What does the first sentence do?
 ≈ 总起全段 | 秋天的果园是一幅美丽的画 | 苹果树上挂满了红彤彤的苹果
@@ -749,11 +749,11 @@ export const STRUCTURE_5 = `
 - 议论 ~notargue
 ?2 写果农“说说笑笑”，有什么作用？ | What do the laughing growers add?
 ≈ 由景写到人，写出丰收的喜悦 | 果农们一边摘果子，一边说说笑笑 | 秋天的果园，到处都是丰收的喜悦
-- 说明果农不认真劳动 ~opposite
+- 说明果农只顾说笑，不认真劳动 ~opposite
 - 介绍果农的名字 ~unsaid
 ?2 “压弯了枝头”写出了什么？ | What does “bending the branches” show?
 ≈ 梨结得又多又大 | 压弯了枝头 | 梨树上的梨黄澄澄的
-- 梨树生病了 ~unsaid
+- 梨树生病了，枝头垂下来 ~unsaid
 - 风很大 ~unsaid
 
 # 等车
@@ -764,7 +764,7 @@ export const STRUCTURE_5 = `
 - 按从整体到部分 ~wrongorder
 ?1 老奶奶为什么一直不上车？ | Why does Granny take no bus?
 = 她在等放学的孙子 | 她是在等放学的孙子 | 车来了一辆，又走了一辆，她都没有上
-- 她没有带钱 ~unsaid
+- 她没有带钱，坐不了车 ~unsaid
 - 车上人太多了 ~unsaid
 ?1 “太阳慢慢偏西”说明了什么？ | What does the sun sinking show?
 ≈ 老奶奶等了很久 | 太阳慢慢偏西，她还在那里坐着 | 车来了一辆，又走了一辆
@@ -773,28 +773,28 @@ export const STRUCTURE_5 = `
 ?2 “脸上的皱纹一下子都舒展开了”用的是什么表达方法？ | What way of writing is this?
 ≈ 描写人物的神态 | 脸上的皱纹一下子都舒展开了
 % “脸上的皱纹一下子都舒展开了”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。它描写的是人物的神态。 | “脸上的皱纹一下子都舒展开了” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description. What it describes: “人物的神态”.
-- 议论 ~notargue
+- 议论，说出自己的看法 ~notargue
 - 抒情 ~notlyric
 ?2 最后一句用的是什么表达方法？ | What way of writing is the last sentence?
 ≈ 议论和抒情 | 世上最长的等待，大概就是亲人的等待吧 | 我想
 % 最后一句以“我想”开头，说出“我”对这件事的看法：世上最长的等待是亲人的等待，这是议论；这句话又带着“我”被打动的感情，所以也是抒情。 | The last sentence begins “I think” and gives my view of what happened, that the longest wait is a family's: that is comment; and it carries how I was moved: that is feeling. So it is both.
-- 描写 ~notdescribe
+- 描写，写人物的样子 ~notdescribe
 - 叙述 ~notnarrate
 ?2 “车来了一辆，又走了一辆，她都没有上”，有什么作用？ | What does the coming and going of buses do?
 ≈ 写出老奶奶等得久，引起“我”的好奇 | 我忍不住走过去问她 | 车来了一辆，又走了一辆，她都没有上 | 太阳慢慢偏西
-- 说明车站的车很少 ~opposite
+- 说明这个车站的车很少，要等很久才来一辆 ~opposite
 - 说明老奶奶不会坐车 ~unsaid
 
 # 我的书桌
 我的书桌靠着窗户，是爸爸亲手做的。桌面上，左边放着一个笔筒，里面插满了各种颜色的笔；右边是一盏小台灯，晚上我就在它的光下写作业。桌子中间铺着一块玻璃，玻璃下面压着我的课程表和几张照片。抽屉里放着我的宝贝：一个旧口琴和一叠明信片。这张书桌陪了我五年，我爱它。
 ?1 作者介绍书桌上的东西，是按什么顺序写的？ | In what order are the things on the desk told?
 = 按左、右、中间的位置 | 左边放着一个笔筒 | 右边是一盏小台灯 | 桌子中间铺着一块玻璃
-- 按时间的先后 ~wrongorder
+- 按时间的先后，一件一件写 ~wrongorder
 - 按事情的发展 ~wrongorder
 ?1 玻璃下面压着什么？ | What lies under the glass?
 = 课程表和几张照片 | 玻璃下面压着我的课程表和几张照片
 - 旧口琴和明信片 ~other
-- 笔筒和台灯 ~other
+- 笔筒、台灯和一个旧闹钟 ~other
 ?1 这张书桌是谁做的？ | Who made the desk?
 = 爸爸 | 是爸爸亲手做的
 - 爷爷 ~changed
@@ -812,26 +812,26 @@ export const STRUCTURE_5 = `
 ?2 开头写书桌“是爸爸亲手做的”，和结尾的“我爱它”有什么联系？ | How does “made by Father” tie to “I love it”?
 ≈ 书桌是爸爸亲手做的，所以我格外珍爱 | 是爸爸亲手做的 | 这张书桌陪了我五年，我爱它
 - 没有联系 ~sense
-- 说明爸爸是木匠 ~unsaid
+- 说明爸爸是一个木匠，很会做书桌、椅子和各种家具 ~unsaid
 
 # 一天的大海
 清晨，大海是安静的，淡淡的雾笼罩着海面，几只海鸥在雾里飞来飞去。中午，太阳高高地挂在天上，海水蓝得发亮，浪花一层一层地涌上沙滩。傍晚，夕阳把海面染成了金红色，渔船一只只地回来了。夜里，海风轻轻地吹，海浪哗哗地唱着歌，好像在哄人们入睡。
 ?1 这段话是按什么顺序写大海的？ | In what order is the sea told?
 = 按一天中时间的先后 | 清晨，大海是安静的 | 中午，太阳高高地挂在天上 | 傍晚，夕阳把海面染成了金红色 | 夜里，海风轻轻地吹
-- 按地点的变换 ~wrongorder
+- 按地点的变换，从海边写到海上 ~wrongorder
 - 先总写，后分写 ~wrongorder
 ?1 哪组词表示了时间的变化？ | Which words mark the times?
 = 清晨、中午、傍晚、夜里 | 清晨 | 中午 | 傍晚 | 夜里
-- 淡淡、蓝蓝、金红 ~sense
+- 淡淡、蓝蓝、金红、亮闪闪 ~sense
 - 海鸥、渔船、海风 ~sense
 ?1 傍晚的大海是什么样子的？ | What is the sea like at dusk?
 = 海面被夕阳染成金红色，渔船回来了 | 傍晚，夕阳把海面染成了金红色 | 渔船一只只地回来了
-- 雾笼罩着海面 ~other
+- 雾笼罩着海面，白茫茫的一片，什么都看不清楚 ~other
 - 海水蓝得发亮 ~other
 ?2 “海浪哗哗地唱着歌，好像在哄人们入睡”用了什么表达方法？ | What way of writing is this?
 ≈ 描写，把海浪当作人来写 | 海浪哗哗地唱着歌，好像在哄人们入睡
 % “海浪哗哗地唱着歌，好像在哄人们入睡”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。这句话还把海浪当作人来写。 | “海浪哗哗地唱着歌，好像在哄人们入睡” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description. It also: “把海浪当作人来写”.
-- 议论 ~notargue
+- 议论，说出自己对大海的看法 ~notargue
 - 叙述事情经过 ~notnarrate
 ?2 这段话主要用了哪种表达方法？ | What way of writing is used most?
 ≈ 描写 | 海水蓝得发亮 | 淡淡的雾笼罩着海面 | 夕阳把海面染成了金红色 | 海浪哗哗地唱着歌
@@ -840,7 +840,7 @@ export const STRUCTURE_5 = `
 - 抒情 ~notlyric
 ?2 写清晨时提到海鸥在雾里飞，有什么作用？ | What do the gulls in the mist add?
 ≈ 静中有动，写出清晨大海的宁静 | 几只海鸥在雾里飞来飞去 | 清晨，大海是安静的
-- 说明海上很热闹 ~opposite
+- 说明清晨的海上很热闹，到处都是海鸥 ~opposite
 - 介绍海鸥吃什么 ~unsaid
 
 # 失败也是一种收获
@@ -850,14 +850,14 @@ export const STRUCTURE_5 = `
 ?1 文章是按什么顺序写的？ | In what order is it told?
 ≈ 按事情的发展，先写失败，再写改进，最后写体会 | 我明白了 | 上学期的作文比赛，我没有得奖 | 我把这句评语抄在本子上 | 我的作文第一次被老师当作范文读给全班听
 - 按地点的变换 ~wrongorder
-- 先写体会，再写失败 ~wrongorder
+- 先写体会，再写失败，最后写参加比赛的经过和得奖的结果 ~wrongorder
 ?1 老师说我的作文有什么问题？ | What did the teacher fault?
 = 写得太空，没有具体的事 | 写得太空了，没有一件具体的事
-- 字写得不好 ~unsaid
+- 字写得不好，太潦草了，老师看不清 ~unsaid
 - 写得太长了 ~unsaid
 ?1 我是怎样改进的？ | How did I improve?
 = 把评语抄下来，每次写作文都想一想 | 我把这句评语抄在本子上 | 每次写作文都想一想
-- 请别人帮我写 ~unsaid
+- 请别人帮我写，自己再照着抄一遍交上去 ~unsaid
 - 不再参加比赛 ~unsaid
 ?2 最后一段用的是什么表达方法？ | What way of writing is the last paragraph?
 ≈ 议论 | 失败并不可怕，只要找到原因，失败也是一种收获
@@ -872,7 +872,7 @@ export const STRUCTURE_5 = `
 ?2 “我很难过，一个人坐了很久”用的是什么表达方法？ | What way of writing is this?
 ≈ 叙述，写出当时的心情 | 我很难过，一个人坐了很久
 % “我很难过，一个人坐了很久”交代了发生了什么事，这种表达方法叫叙述。这句话还写出当时的心情。 | “我很难过，一个人坐了很久” tells what happened: that way of writing is narration. It also: “写出当时的心情”.
-- 议论 ~notargue
+- 议论，说出自己的道理 ~notargue
 - 说明 ~sense
 
 # 爷爷的老照片
@@ -882,7 +882,7 @@ export const STRUCTURE_5 = `
 ?1 文章是怎样一步步写下来的？ | How does the text unfold?
 ≈ 从一张照片写起，引出修桥的往事，再回到现在 | 现在，那座大桥还在 | 爷爷有一张老照片 | 爷爷给我讲起了那座大桥的故事
 - 按一年四季写 ~wrongorder
-- 按桥的各个部分写 ~wrongorder
+- 按桥的各个部分，从桥头写到桥中间，再一直写到桥尾 ~wrongorder
 ?1 爷爷他们修桥用了多长时间？ | How long did the bridge take?
 = 整整三年 | 整整三年，大桥终于修好了
 - 一个冬天 ~changed
@@ -890,19 +890,19 @@ export const STRUCTURE_5 = `
 ?1 第二段主要写了什么？ | What does the second paragraph tell?
 ≈ 爷爷和战友们艰苦修桥的往事 | 爷爷给我讲起了那座大桥的故事 | 他们的手冻裂了，缠上布条接着干 | 整整三年，大桥终于修好了
 - 照片上的人是谁 ~elsewhere
-- 现在的大桥是什么样子 ~elsewhere
+- 现在的大桥是什么样子，有多长多宽 ~elsewhere
 ?2 “他们的手冻裂了，缠上布条接着干”用的是什么表达方法？ | What way of writing is this?
 ≈ 描写人物的动作 | 缠上布条接着干
 % “缠上布条接着干”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。它描写的是人物的动作。 | “缠上布条接着干” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description. What it describes: “人物的动作”.
-- 议论 ~notargue
+- 议论，说出对修桥的看法 ~notargue
 - 抒情 ~notlyric
 ?2 “每次看到它，就像看到了自己的青春”表达了爷爷怎样的感情？ | What feeling is in “like seeing my youth”?
 ≈ 对那段岁月的怀念和自豪 | 就像看到了自己的青春 | 每天有成千上万的车从桥上开过
-- 后悔去修桥 ~mismatch
+- 后悔当年去修桥，太辛苦了 ~mismatch
 - 讨厌那座桥 ~mismatch
 ?2 开头写照片上的人“笑得很灿烂”，有什么作用？ | What does the bright smile do?
 ≈ 引出下文，也写出修好大桥的喜悦 | 笑得很灿烂 | 爷爷给我讲起了那座大桥的故事 | 大桥终于修好了
-- 说明爷爷爱拍照 ~unsaid
+- 说明爷爷很喜欢拍照，常常对着镜头笑 ~unsaid
 - 说明照片很新 ~unsaid
 
 # 小区的早晨
@@ -910,10 +910,10 @@ export const STRUCTURE_5 = `
 ?1 这段话写小区的早晨，是按什么顺序写的？ | In what order is the morning told?
 ≈ 按地点的变换，一处一处地写 | 篮球场上，几个年轻人在跑步 | 花坛边 | 门口的早点铺冒着热气
 - 按时间从早到晚 ~wrongorder
-- 按事情的起因、经过和结果 ~wrongorder
+- 按事情的起因、经过和结果一步一步地写 ~wrongorder
 ?1 这段话写了小区里哪几处地方？ | Which places are told?
 = 花坛边、篮球场、门口的早点铺 | 花坛边 | 篮球场上 | 门口的早点铺冒着热气
-- 学校、公园、商店 ~never
+- 学校、公园、商店和菜市场，还有一家电影院 ~never
 - 只有篮球场 ~part
 ?1 最后一句在这段话中起什么作用？ | What does the last sentence do?
 ≈ 总结全段 | 小区的早晨，热闹又温暖 | 天刚亮，小区就醒了
@@ -927,7 +927,7 @@ export const STRUCTURE_5 = `
 ?2 这段话把老人、年轻人、孩子都写进来，这种写法叫什么？ | What is it to set several groups in one scene?
 ≈ 点面结合，写出整个小区的热闹 | 背着书包的孩子们三三两两地走出来 | 几位老人在打太极拳 | 几个年轻人在跑步 | 小区的早晨，热闹又温暖
 - 只写一个人 ~sense
-- 先写结果再写原因 ~wrongorder
+- 先写结果再写原因，最后再写经过 ~wrongorder
 ?2 “油条在锅里翻滚着，香味飘得老远”调动了哪些感觉？ | Which senses does this call on?
 ≈ 看到的和闻到的 | 香味飘得老远 | 门口的早点铺冒着热气，油条在锅里翻滚着
 - 听到的和摸到的 ~unsaid

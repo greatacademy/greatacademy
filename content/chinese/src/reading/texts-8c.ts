@@ -11,27 +11,27 @@ export const FICTION_8 = `
 我这才发现，刚才排在我前面的，全是要赶回家做饭的大人。
 ?1 小说开端写孙师傅“说话粗声粗气。同学们都有点怕他”，在情节上有什么作用？ | What does the opening's gruff Sun do for the plot?
 ≈ 先写人们对他的印象，为后面“我”对他看法的转变做铺垫，使情节有波澜 | 说话粗声粗气。同学们都有点怕他 | 心里直嘀咕：这人真不讲理 | 又从工具箱里摸出一只旧车铃
-- 说明孙师傅真的很凶 ~opposite
+- 说明孙师傅真的很凶，脾气很坏，同学们怕他是有道理的，后面的情节也证明了这一点，他一直不讲理 ~opposite
 - 说明同学们不爱修车 ~unsaid
 ?1 结尾“我这才发现……”交代了什么？ | What does the last line reveal?
 ≈ 孙师傅让“我”等，是因为先照顾赶着回家做饭的大人，解开了前面“不讲理”的误会 | 刚才排在我前面的，全是要赶回家做饭的大人 | 心里直嘀咕：这人真不讲理
-- 孙师傅故意不给“我”修车 ~opposite
+- 孙师傅故意不给“我”修车，让“我”在旁边一直等着，因为他看不起学生，觉得学生给的钱太少了 ~opposite
 - 大人们修车比学生贵 ~unsaid
 ?1 小说的高潮是哪一部分？ | Where is the climax?
 ≈ 孙师傅修好车，只收两块钱，还送“我”一只旧车铃 | 他伸出两个手指头 | 又从工具箱里摸出一只旧车铃
-- “我”的车胎扎了 ~elsewhere
+- “我”的车胎在放学路上被扎了，只好推着车去找孙师傅修 ~elsewhere
 - “我”等了二十分钟 ~elsewhere
 ?2 第三段一连串的动作描写，表现了孙师傅怎样的特点？ | What do the actions of paragraph three show?
 ≈ 手艺好，做事认真细致 | 一圈一圈地转 | 再用小锤子轻轻敲平 | 又把我的刹车紧了紧
 - 做事马马虎虎 ~opposite
-- 动作很慢，想多收钱 ~opposite
+- 动作很慢，故意拖时间，想多收一点钱 ~opposite
 ?2 孙师傅说“你那个铃不响了，骑车不安全”，表现了他怎样的性格？ | What does his remark show?
 ≈ 外表粗，心却细，关心孩子的安全 | 你那个铃不响了，骑车不安全 | 说话粗声粗气
-- 他想卖给“我”一个车铃 ~opposite
+- 他想把一个旧车铃卖给“我”，好多赚一点钱 ~opposite
 - 他嫌“我”的车太旧 ~unsaid
 ?2 从全文看，孙师傅是一个怎样的人？ | What kind of man is Sun on the whole?
 ≈ 外表粗声粗气，其实热心、实在，手艺好，懂得体谅人 | 说话粗声粗气 | 他找回八块 | 刚才排在我前面的，全是要赶回家做饭的大人
-- 脾气坏，不讲道理 ~reversed
+- 脾气很坏，说话粗声粗气，不讲道理，只关心挣钱，看不起学生 ~reversed
 - 只关心挣钱 ~reversed
 
 # 一封没寄出的信
@@ -42,28 +42,28 @@ export const FICTION_8 = `
 我这才明白，信纸上那几处模糊的字迹，不是被水洇的。
 ?1 小说是以什么为线索展开情节的？ | What thread does the story follow?
 = 一封没寄出的信 | 我在最底下发现了一个牛皮纸信封 | 我拿着信去问妈妈 | 这封信，大概是她写到一半
-- 奶奶的旧箱子 ~narrow
+- 奶奶放在床底下的那只旧箱子 ~narrow
 - 妈妈上高中 ~narrow
 ?1 信里说“猪我喂着，地我种着”，和妈妈后来讲的事有什么不同？这样安排有什么作用？ | How does the letter differ from Mum's account, and why?
 ≈ 信里说家里一切都好，其实奶奶摔断了腿，地是邻居种的；前后对照，揭开真相，让人感动 | 猪我喂着，地我种着 | 奶奶那年秋天摔断了腿 | 地是邻居帮着种的
 - 两处说的完全一样 ~opposite
-- 说明奶奶说了谎，是个不诚实的人 ~overread
+- 说明奶奶在信里说了谎，是个不诚实的人，家里其实什么事都没有，她只是想让妈妈早点回来看她 ~overread
 ?1 开头写信封“没有贴邮票”，在情节上起什么作用？ | What does “no stamp” do for the plot?
 ≈ 设置悬念：信为什么没寄出？引出下文对真相的追问 | 没有贴邮票 | 信只写了半页，后面空着 | 我拿着信去问妈妈
-- 说明奶奶没钱买邮票 ~unsaid
+- 说明奶奶家里太穷了，连一张邮票都买不起，所以这封信才一直放在箱子里 ~unsaid
 - 说明信已经寄到了 ~opposite
 ?2 结尾“信纸上那几处模糊的字迹，不是被水洇的”是什么意思？ | What does the last line mean?
 ≈ 暗示那是奶奶写信时流下的眼泪，含蓄地写出了奶奶的牵挂和委屈 | 信纸上那几处模糊的字迹，不是被水洇的 | 觉得写不下去了
 % 结尾没有直说那是什么，只说“不是被水洇的”。联系前面“写到一半，觉得写不下去了”，可以知道是奶奶边写边流泪，泪水打湿了字迹。不直接说出来，反而更让人难过，余味更长。 | The end does not say what blurred the ink, only that it was not water. With “halfway, she could not go on”, it was her tears. Leaving it unsaid makes it sadder and linger longer.
-- 信纸被雨淋湿了 ~opposite
+- 信纸被雨淋湿了，所以有几处字迹看不清楚，这封信一直放在漏雨的地方 ~opposite
 - 奶奶的字写得不好 ~unsaid
 ?2 妈妈“愣了一下，接过信，看了很久”，表现了她怎样的心情？ | What feeling does Mum's long look show?
 ≈ 意外、感动又愧疚，想起了当年的往事 | 妈妈愣了一下，接过信，看了很久 | 妈妈的声音低了下去
-- 她很生气，怪我乱翻东西 ~mismatch
+- 她很生气，怪“我”乱翻奶奶的箱子，想把信抢过去藏起来 ~mismatch
 - 她看不懂信上的字 ~unsaid
 ?2 小说中的奶奶是一个怎样的人？ | What kind of woman is the grandmother?
 ≈ 坚强、隐忍，处处为孩子着想，宁愿自己吃苦也不让孩子分心 | 她怕我分心，一直瞒着我 | 奶奶那年秋天摔断了腿
-- 粗心大意，忘了寄信 ~misread
+- 粗心大意，写好了信却忘了寄出去，后来也一直想不起来这件事 ~misread
 - 不关心孩子的学习 ~opposite
 
 # 半块月饼
@@ -74,28 +74,28 @@ export const FICTION_8 = `
 后来我长大了，才知道爹的牙从来没有疼过。
 ?1 小说的情节是怎样发展的？ | How does the plot unfold?
 ≈ 娘把一块月饼切成四份，爹和娘先后把自己的那份让给孩子，最后点明爹的牙从没疼过 | 用刀小心地切成四份 | 把他那一份推到弟弟跟前 | 才知道爹的牙从来没有疼过
-- 一家人一起去买月饼，买了很多 ~opposite
+- 一家人一起去街上买月饼，买了很多很多，每个人都分到了一整块，大家坐在院子里一边赏月一边吃，吃得很开心 ~opposite
 - 弟弟和“我”抢月饼，吵了起来 ~unsaid
 ?1 结尾“爹的牙从来没有疼过”和前文哪一句照应？有什么作用？ | Which line does the ending answer, and to what end?
 ≈ 照应爹说的“我牙疼，吃不了甜的”，揭示爹是借口把月饼让给孩子，深化了父爱 | 我牙疼，吃不了甜的 | 才知道爹的牙从来没有疼过
-- 照应“家里穷”，说明家里没钱看牙 ~other
+- 照应“家里穷”，说明家里没有钱带爹去看牙，所以爹的牙疼一直没有治好，只能忍着 ~other
 - 说明爹后来把牙治好了 ~sense
 ?1 开头一句“娘只买了一块月饼”在情节上有什么作用？ | What does the opening line do for the plot?
 ≈ 交代家里穷、月饼少，为后面父母让月饼的情节做铺垫 | 那一年中秋，家里穷，娘只买了一块月饼 | 用刀小心地切成四份
 - 说明娘不爱吃月饼 ~misread
-- 说明月饼很大，够全家吃 ~opposite
+- 说明这块月饼很大很大，切成四份也够全家人吃饱，娘一点也不担心不够吃 ~opposite
 ?2 第四段写月光照在刀上，刀刃上“还粘着一点点月饼的碎屑”，这个细节有什么作用？ | What does the crumb on the blade do?
 ≈ 用细节写出月饼的珍贵，连碎屑都显眼，也衬托出父母把月饼让出的深情 | 刀刃上还粘着一点点月饼的碎屑 | 娘只买了一块月饼
 % 一块月饼切成四份，每一份都很小，连刀上粘着的一点点碎屑都看得清清楚楚。这个细节写出了月饼的少和珍贵；越珍贵，父母让出来的情意也就越重。 | One cake in four leaves each piece tiny; even the crumb on the knife stands out. The detail shows how scarce and precious the cake is, and the more precious, the deeper the parents' gift.
-- 说明娘切月饼不小心 ~misread
+- 说明娘切月饼的时候不小心，把月饼切碎了，碎屑粘在刀上也没有擦掉，浪费了月饼 ~misread
 - 说明刀很久没洗了 ~unsaid
 ?2 娘“笑着说：‘我不爱吃这个。’”这句话表现了什么？ | What does Mum's smile and word show?
 ≈ 娘用笑和假话掩饰自己的心意，把月饼让给孩子，表现了母爱的无私 | 娘也笑着说：“我不爱吃这个。” | 她把自己那份掰成两半
-- 娘真的不爱吃月饼 ~surface
+- 娘是真的不爱吃月饼这种甜东西，所以笑着把自己的那份给了“我”，一点也不可惜 ~surface
 - 娘在生“我”的气 ~mismatch
 ?2 “我捧着一块半月饼，看看爹，看看娘”，表现了“我”怎样的心情？ | What feeling does the narrator show?
 ≈ 意外，又隐隐感到了爹娘的爱，心里不安 | 我捧着一块半月饼，看看爹，看看娘 | 把他那一份推到弟弟跟前
-- 得意，觉得自己分得多 ~mismatch
+- 得意，觉得自己比弟弟分得多，心里很高兴 ~mismatch
 - 生气，嫌月饼太小 ~mismatch
 
 # 球场边的老人
@@ -107,28 +107,28 @@ export const FICTION_8 = `
 后来，阿杰在报纸的旧照片里看见了老人年轻时的样子：他曾是省篮球队的队长。
 ?1 小说的开端写了什么？ | What does the opening tell?
 = 每天傍晚，一位白发老人坐在球场边静静地看少年们打球 | 球场边的长椅上，总坐着一位白发老人，静静地看
-- 老人投进了一个球 ~elsewhere
+- 老人在球场边上投进了一个很漂亮的球，少年们都看呆了 ~elsewhere
 - 校队拿了第一名 ~elsewhere
 ?1 老人“单手轻轻一推”投进一球，在情节上有什么作用？ | What does the effortless shot do for the plot?
 ≈ 是情节的转折，引出少年们请老人指点，也为结尾揭示老人的身份埋下伏笔 | 单手轻轻一推 | 从那以后，大家常请老人指点 | 他曾是省篮球队的队长
-- 说明老人想和少年们比赛 ~unsaid
+- 说明老人想和少年们比一比赛，看看谁投得更准，好让少年们知道他的厉害 ~unsaid
 - 和后面的情节没有关系 ~sense
 ?1 结尾揭示老人曾是省篮球队的队长，这样安排有什么好处？ | What does revealing his past at the end gain?
 ≈ 出人意料又在情理之中，解开了他投篮那么准的疑问，让人回味 | 他曾是省篮球队的队长 | “唰”地进了篮筐 | 少年们都愣住了
-- 说明老人一直在吹牛 ~opposite
+- 说明老人一直在吹牛，他其实从来没有打过篮球，投进那个球只是运气好 ~opposite
 - 结尾和前文对不上 ~opposite
 ?2 老人说“不急，再来一个”，表现了他怎样的特点？ | What does “No hurry, one more” show?
 ≈ 耐心、宽厚，善于鼓励少年 | 不急，再来一个 | 有人投不进，急得直跺脚
-- 性子急，爱发脾气 ~opposite
+- 性子急，爱发脾气，嫌少年们学得慢 ~opposite
 - 不愿意教 ~opposite
 ?2 “长椅上却空着”这一句有什么作用？ | What does the empty bench do?
 ≈ 和少年们的喜悦形成对比，写出意外和失落，推动情节发展 | 阿杰抱着奖杯跑到球场，长椅上却空着 | 第二天，长椅上放着一张纸条
-- 说明长椅坏了 ~unsaid
+- 说明球场边的那张长椅坏了，老人不能再坐在上面看球了，只好站到别的地方去看 ~unsaid
 - 说明老人不想看他们打球 ~opposite
 ?2 纸条上字写得“歪歪扭扭”，暗示了什么？ | What do the shaky letters hint?
 ≈ 暗示老人年纪大了，身体不好，所以要搬去女儿家，让人感慨 | 字写得歪歪扭扭 | 我搬去女儿家住了
 % 老人能单手把球投进篮筐，手上的功夫很稳，可纸条上的字却“歪歪扭扭”。联系“搬去女儿家住了”，可以想到老人年纪大了，身体可能不如从前，需要家人照顾。这个细节让离别更让人伤感。 | The man whose shot was so steady writes a shaky hand. With his move to his daughter's, it hints that age and health are failing and he needs his family. The detail makes the parting sadder.
-- 老人不识字 ~unsaid
+- 老人其实不识字，纸条是请别人帮忙写的，所以字才写得歪歪扭扭 ~unsaid
 - 老人写字时很着急，想快点走 ~overread
 
 # 迟到
@@ -140,28 +140,28 @@ export const FICTION_8 = `
 王老师什么也没说，带头鼓起掌来。
 ?1 刘洋迟到的真正原因是什么？ | Why was Liu Yang really late?
 = 他在大雨中把滑倒的老奶奶背到了医院 | 是一个男孩把她背到了医院
-- 他贪睡起晚了 ~opposite
+- 他早上贪睡，起得太晚了，所以考试才迟到 ~opposite
 - 他骄傲了，不重视考试 ~opposite
 ?1 小说中，刘洋迟到的原因直到后面才交代，这样写有什么作用？ | Why is the cause told only later?
 ≈ 设置悬念，吸引读者读下去，结局揭开真相时更让人感动 | 刘洋张了张嘴，没说话 | 刘洋一句也不解释 | 原来，那天早上下着大雨
-- 作者忘了在开头交代 ~sense
+- 作者忘了在开头交代刘洋迟到的原因，只好在后面补上去 ~sense
 - 为了说明刘洋不爱说话 ~narrow
 ?1 第二段写刘洋“裤腿上全是泥”，在情节上有什么作用？ | What does the mud do for the plot?
 ≈ 是伏笔，暗示他路上遇到了事，和后文雨天背老奶奶相照应 | 裤腿上全是泥 | 那天早上下着大雨
-- 说明刘洋不爱干净 ~misread
+- 说明刘洋不爱干净，上学的路上故意踩水坑，把裤腿弄得全是泥 ~misread
 - 说明刘洋走路不小心摔倒了 ~misread
 ?2 刘洋面对误会“一句也不解释”，表现了他怎样的品质？ | What does his silence show?
 ≈ 做了好事不图回报，不愿张扬 | 刘洋一句也不解释 | 连名字也没留就跑了
-- 他觉得自己做错了事 ~misread
+- 他觉得自己确实做错了事，所以不好意思解释 ~misread
 - 他不在乎考试成绩 ~overread
 ?2 “他看了看老奶奶，红着脸挠了挠头”是什么描写？表现了什么？ | What kind of description is this, and what does it show?
 ≈ 神态和动作描写，表现刘洋的朴实和不好意思 | 红着脸挠了挠头 | 他看了看老奶奶
-- 语言描写，表现他很会说话 ~nospeech
+- 语言描写，表现他很会说话，能把事情说清楚 ~nospeech
 - 环境描写，写出教室很热 ~nosetting
 ?2 结尾“王老师什么也没说，带头鼓起掌来”有什么好处？ | What does the silent clapping gain?
 ≈ 以动作代替语言，含蓄地表达了王老师的歉意和赞赏，余味无穷 | 王老师什么也没说，带头鼓起掌来 | 班长带头迟到
 % 王老师开头还批评“班长带头迟到”，结尾却“什么也没说”，带头鼓掌。前后对照，一个动作就包含了歉意和赞赏，比说一大段话更有力量，也给读者留下了想象的空间。 | At first the teacher rebukes the late monitor; at the end he says nothing and leads the applause. Set against the start, one gesture holds apology and praise, stronger than a speech, and leaves room to imagine.
-- 王老师还在生刘洋的气 ~mismatch
+- 王老师还在生刘洋的气，鼓掌只是做给别的同学看的，心里并没有原谅他 ~mismatch
 - 王老师不知道该说什么 ~surface
 
 # 山里的邮递员
@@ -172,27 +172,27 @@ export const FICTION_8 = `
 天黑时，他敲开了李婶的门。李婶接过汇款单，手直发抖。老马的眉毛和胡子上结满了白霜，他咧嘴一笑：“婶子，过年的钱，到了。”
 ?1 小说的情节可以分成哪几部分？ | Into which parts does the plot fall?
 ≈ 开端：李婶托人捎话；发展：大雪封山，老马坚持出发；高潮：冰河落水仍往前走；结局：送到汇款单 | 石坳村的李婶托人捎话 | 第二天天不亮 | 老马一条腿掉进了冰水里 | 天黑时，他敲开了李婶的门
-- 开端：老马退休；结局：李婶来镇上取钱 ~unsaid
+- 开端：老马快要退休了；发展：他最后一次送信，路上很顺利；高潮：站长给他开欢送会；结局：李婶来镇上取钱，谢谢老马 ~unsaid
 - 全文只写了一件事，不能分 ~sense
 ?1 开头交代“要翻三座山，过两条河，来回一趟得两天”，有什么作用？ | What does the distance at the start do?
 ≈ 写出送信路远难走，为后文雪天送信的艰难做铺垫 | 要翻三座山，过两条河 | 雪没过了膝盖 | 过河时，冰面裂了
-- 介绍山里风景优美 ~mismatch
+- 介绍山里的风景很优美，要翻三座山、过两条河，一路上能看到很多好看的景色 ~mismatch
 - 说明老马不想去送信 ~unsaid
 ?1 站长说“等雪停了再去吧”，在情节上有什么作用？ | What does the station chief's word do?
 ≈ 设置阻力，衬托老马不顾困难坚持送信的决心 | 等雪停了再去吧 | 老马看了看窗外，没吭声 | 第二天天不亮
-- 说明站长不关心村民 ~misread
+- 说明站长不关心山里的村民，不想让老马去送信 ~misread
 - 说明老马听了站长的话 ~opposite
 ?2 第四段的环境描写有什么作用？ | What does the setting of paragraph four do?
 ≈ 写出天寒路险，突出老马不怕艰苦、尽职尽责的精神 | 雪没过了膝盖，山风裹着雪粒往脖子里灌 | 他爬上岸，把湿透的裤腿拧了拧，接着往前走
-- 说明冬天的山景很美 ~mismatch
+- 说明冬天下雪以后的山景很美，到处白茫茫的，老马一路上看得很开心 ~mismatch
 - 说明老马喜欢下雪天 ~unsaid
 ?2 “把邮包裹在怀里”这个细节表现了什么？ | What does the bag held to his chest show?
 ≈ 老马把邮件看得比自己还重要，十分负责 | 他把邮包裹在怀里 | 李婶接过汇款单
-- 老马怕冷，用邮包取暖 ~misread
+- 老马怕冷，把邮包抱在怀里取暖，这样身上能暖和一点 ~misread
 - 邮包很轻，随便拿着就行 ~unsaid
 ?2 结尾老马“咧嘴一笑”，说了一句“过年的钱，到了”，表现了他怎样的形象？ | What figure does his grin and word make?
 ≈ 朴实乐观，吃了苦却只想着把事办成，觉得值得 | 他咧嘴一笑 | 婶子，过年的钱，到了
-- 他想要李婶给他报酬 ~unsaid
+- 他想要李婶给他一点报酬，作为这一趟辛苦送信的感谢 ~unsaid
 - 他抱怨路太难走 ~mismatch
 
 # 新同桌
@@ -203,28 +203,28 @@ export const FICTION_8 = `
 一个学期过去了，班里举行朗诵比赛。林晓走上讲台，深吸了一口气。她读得字正腔圆，读完以后，教室里安静了几秒，接着响起了热烈的掌声。我拍得手都红了。
 ?1 小说是按什么顺序叙述的？情节是怎样发展的？ | In what order, and how does the plot move?
 ≈ 按时间顺序，从林晓读课文被笑，到“我”陪她练习，再到朗诵比赛获得掌声 | 开学第一天 | 从那天起，我每天中午陪她读课文 | 一个学期过去了
-- 倒叙，先写朗诵比赛 ~wrongorder
+- 倒叙，先写朗诵比赛上林晓获得了热烈的掌声，再回过头来写她以前读课文被同学们笑的事 ~wrongorder
 - 插叙，中间插入林晓以前的事 ~wrongorder
 ?1 第二段同学们笑出声，在情节上有什么作用？ | What does the laughter do for the plot?
 ≈ 制造矛盾，引出林晓的努力和“我”的帮助，也和结尾的掌声形成对比 | 教室里就有人笑出了声 | 接着响起了热烈的掌声
-- 说明同学们都很讨厌林晓 ~overread
+- 说明同学们都很讨厌林晓，看不起她，所以才故意笑出声来让她难堪，不想和她做朋友 ~overread
 - 说明林晓读得很好 ~opposite
 ?1 结尾“教室里安静了几秒，接着响起了热烈的掌声”在情节中处于什么位置？ | Where in the plot is the applause?
 ≈ 高潮和结局，林晓的努力得到了认可 | 接着响起了热烈的掌声 | 她读得字正腔圆
-- 开端 ~elsewhere
+- 开端，交代故事的起因，说明林晓为什么要练习普通话 ~elsewhere
 - 发展 ~elsewhere
 ?2 “手指在课本上一遍遍地划，嘴里小声念着”表现了林晓怎样的性格？ | What do her finger and murmur show?
 ≈ 自尊要强，肯下苦功 | 手指在课本上一遍遍地划，嘴里小声念着 | 每个字旁边都用铅笔标着拼音
-- 她在偷偷地哭 ~unsaid
+- 她在偷偷地哭，不想让别人看见 ~unsaid
 - 她不想学普通话 ~opposite
 ?2 “我拍得手都红了”，表现了“我”怎样的心情？ | What feeling does the narrator's red palms show?
 ≈ 为林晓的进步由衷地高兴、自豪 | 我拍得手都红了 | 接着响起了热烈的掌声
-- “我”嫉妒林晓 ~mismatch
+- “我”嫉妒林晓，不想让她得奖 ~mismatch
 - “我”拍手是为了让老师看见 ~unsaid
 ?2 “教室里安静了几秒”，这一细节有什么作用？ | What do the few seconds of silence do?
 ≈ 写出同学们被林晓的朗诵震住了，衬托出她进步之大，也让后面的掌声更有力量 | 教室里安静了几秒 | 她读得字正腔圆
 % 开学时她一开口就“有人笑出了声”，现在读完却是一片安静。这几秒的安静，是大家没想到她能读得这么好，一时愣住了。先静后响，掌声就显得更热烈。 | At the start someone laughed as soon as she spoke; now there is silence. The pause is surprise at how well she reads; quiet first, then the applause sounds all the warmer.
-- 说明同学们都不喜欢她的朗诵 ~opposite
+- 说明同学们都不喜欢她的朗诵，觉得读得不好，所以都不想鼓掌，过了几秒才勉强拍手 ~opposite
 - 说明教室里没有人 ~sense
 
 # 卖花的女孩
@@ -235,28 +235,28 @@ export const FICTION_8 = `
 第二天，天桥上的风还是那么大。女孩把花一枝一枝地递给路过的阿姨们，每递一枝，就说一句：“节日快乐！”
 ?1 中年人买花以后又把花插回桶里，在情节上起了什么作用？ | What does giving the flowers back do for the plot?
 ≈ 是情节的转折，出人意料，引出女孩第二天送花的结局 | 又停下，把花全部插回了女孩的小桶里 | 女孩把花一枝一枝地递给路过的阿姨们
-- 说明中年人不喜欢花 ~misread
+- 说明中年人其实不喜欢花，买了以后又觉得没用，就把花插回桶里不要了 ~misread
 - 说明中年人后悔买花了 ~misread
 ?1 小说的结局是什么？ | How does the story end?
 = 第二天，女孩把花送给路过的阿姨们，祝她们节日快乐 | 女孩把花一枝一枝地递给路过的阿姨们 | 节日快乐
-- 女孩把花又卖了一遍 ~opposite
+- 女孩把中年人还回来的花又卖了一遍，多赚了一份钱，很高兴 ~opposite
 - 中年人第二天又来买花 ~unsaid
 ?1 开头写“没有人停下来”，为后面的情节做了什么铺垫？ | What does “no one stopped” prepare?
 ≈ 写出女孩卖花的冷清和艰难，衬托中年人的善意 | 行人来来往往，没有人停下来 | 这些花，我全买了
-- 说明花很难看 ~unsaid
+- 说明女孩卖的花很难看，所以没有人愿意停下来买 ~unsaid
 - 说明女孩不想卖花 ~opposite
 ?2 开头和结尾都写“天桥上的风”，有什么作用？ | Why does the wind come at the start and the end?
 ≈ 首尾呼应；风还是那么大，人心却温暖了，用环境衬托人物的善良和温情 | 天桥上的风特别大 | 天桥上的风还是那么大
 % 开头的风大，写出天冷和女孩卖花的辛苦；结尾说风“还是那么大”，天气没有变，变的是人：女孩把温暖送给了别人。前后呼应，冷风反衬出人心的温暖。 | At first the strong wind shows the cold and her hardship; at the end it is “still as strong”. The weather is the same; the people have changed, and she passes warmth on. The echo makes the cold set off the warmth.
-- 说明天桥上的风一直不停 ~surface
+- 说明天桥上的风一直刮个不停，从早到晚都很大，女孩站在那里很冷，没有人愿意在天桥上停下来 ~surface
 - 说明女孩很喜欢刮风 ~unsaid
 ?2 “女孩站在风里，抱着那桶花，好半天没动”表现了女孩怎样的心情？ | What feeling does her stillness show?
 ≈ 意外、感动，一时不知道说什么 | 女孩站在风里，抱着那桶花，好半天没动 | 女孩愣了愣
-- 冻僵了，走不动 ~surface
+- 冻僵了，站在风里走不动了，手也抬不起来 ~surface
 - 生气，觉得被人戏弄 ~mismatch
 ?2 中年人是一个怎样的人？ | What kind of man is he?
 ≈ 善良体贴，帮助别人又照顾到别人的自尊，还把爱传给更多的人 | 这些花，我全买了 | 帮我把它们送给经过这里的妈妈们吧
-- 很有钱，喜欢乱花钱 ~overread
+- 很有钱，喜欢乱花钱，看到什么就买什么，买了又不要，随手就扔掉了 ~overread
 - 粗心，忘了把花带走 ~misread
 
 # 一盏台灯
@@ -268,27 +268,27 @@ export const FICTION_8 = `
 联欢会那天，孩子们举着木头小鸟在院子里跑，像一群真的鸟儿。张爷爷站在阳台上，看了很久很久。
 ?1 小说以什么为题？它在情节中起了什么作用？ | What is the title, and what does it do?
 ≈ 以“一盏台灯”为题，台灯贯穿全文，引出张爷爷连夜做小鸟的故事 | 就着一盏充电台灯 | 那盏台灯，是他特意去买的
-- 写的是停电，所以以台灯为题 ~narrow
+- 写的是停电那一晚的事，所以以“一盏台灯”为题，台灯只在开头出现了一次 ~narrow
 - 台灯和故事没有关系 ~sense
 ?1 “后来我才知道……”一段在情节上有什么作用？ | What does “Later I learned…” do?
 ≈ 补充交代张爷爷眼睛不好，让前面熬夜做小鸟的事更让人感动 | 张爷爷的眼睛不好，医生不让他晚上用眼 | 张爷爷正趴在桌上
-- 说明张爷爷不听医生的话，很固执 ~overread
+- 说明张爷爷不听医生的话，很固执，眼睛不好还要熬夜做事，让家里人很担心，也很生气 ~overread
 - 说明台灯很贵 ~unsaid
 ?1 小说是怎样开端的？ | How does the story open?
 = 停电的晚上，“我”下楼时发现张爷爷家亮着灯 | 小区里停电的那个晚上 | 里面亮着一点光
-- 联欢会上孩子们拿着小鸟 ~elsewhere
+- 联欢会上，孩子们手里都拿着张爷爷做的小鸟，很开心 ~elsewhere
 - 张爷爷去买台灯 ~elsewhere
 ?2 开头写“楼道里漆黑一片”，有什么作用？ | What does the dark stairwell do?
 ≈ 交代停电的环境，和张爷爷家的一点灯光形成对比，引出下文 | 楼道里漆黑一片 | 里面亮着一点光
-- 说明楼道里很危险 ~mismatch
+- 说明楼道里很危险，没有灯，走路容易摔倒，提醒大家停电的时候下楼一定要小心 ~mismatch
 - 说明“我”怕黑 ~unsaid
 ?2 张爷爷说“来电了，我就该睡了”，表现了他怎样的特点？ | What does his remark show?
 ≈ 风趣，抓紧一切时间为孩子们做事，不顾自己 | 来电了，我就该睡了 | 明天他们要开联欢会
-- 他喜欢早睡 ~surface
+- 他喜欢早睡，来电了就要马上去睡觉，不愿意再做别的事 ~surface
 - 他不想给孩子们做小鸟 ~opposite
 ?2 结尾“张爷爷站在阳台上，看了很久很久”，有什么含义？ | What does his long look mean?
 ≈ 看到孩子们快乐，张爷爷感到欣慰和满足，含蓄地表现了他对孩子的爱 | 张爷爷站在阳台上，看了很久很久 | 孩子们举着木头小鸟在院子里跑
-- 张爷爷在找丢了的小鸟 ~unsaid
+- 张爷爷在阳台上找自己丢了的那只小鸟，找了很久很久也没找到，心里很着急，也很难过 ~unsaid
 - 张爷爷嫌孩子们太吵 ~mismatch
 
 # 第一次掌勺
@@ -299,26 +299,26 @@ export const FICTION_8 = `
 晚上，我起来倒水，看见爷爷在厨房里，一杯接一杯地喝着白开水。
 ?1 小说的情节是怎样一步步推进的？ | How does the plot move step by step?
 ≈ 爷爷感冒，“我”决定做饭；切菜、炒菜手忙脚乱；菜咸了，爷爷却全吃了；夜里爷爷喝水 | 我决定给他做一顿饭 | 我吓得把锅铲都扔了 | 把那盘土豆丝吃得干干净净 | 一杯接一杯地喝着白开水
-- “我”做了一桌好菜，爷爷夸“我” ~opposite
+- “我”做了一桌子好菜，爷爷吃得很开心，夸“我”长大了，会做饭了，以后天天都让“我”做饭 ~opposite
 - 爷爷做饭给“我”吃 ~opposite
 ?1 结尾写爷爷“一杯接一杯地喝着白开水”，和前文哪里相照应？ | Which part does the water at the end answer?
 ≈ 照应“咸得发苦”和爷爷说的“咸点好，下饭”，说明菜确实太咸，爷爷是为了不让“我”难过才吃完的 | 咸得发苦 | 咸点好，下饭 | 一杯接一杯地喝着白开水
-- 照应爷爷感冒，说明感冒要多喝水 ~other
+- 照应爷爷感冒了，说明感冒的人要多喝水，所以爷爷夜里一杯接一杯地喝白开水，这样病才能好得快一些，和菜咸不咸没有关系 ~other
 - 说明爷爷夜里睡不着 ~surface
 ?1 小说的结尾有什么特点？ | What is special about the ending?
 ≈ 出人意料又在情理之中，不加议论，用一个画面留下回味 | 一杯接一杯地喝着白开水 | 爷爷却夹了一大筷子，嚼得津津有味
-- 用一大段议论点明中心 ~opposite
+- 用一大段议论点明中心，说明爷爷很爱“我”，告诉读者要孝敬老人 ~opposite
 - 结尾和前文没有关系 ~sense
 ?2 “土豆丝切得有粗有细，像一把乱柴”运用了什么修辞？表现了什么？ | What figure is the firewood, and what does it show?
 ≈ 比喻，写出“我”刀工生疏，第一次做饭手忙脚乱 | 土豆丝切得有粗有细，像一把乱柴 | 我吓得把锅铲都扔了
-- 拟人，写出土豆丝很可爱 ~sense
+- 拟人，把土豆丝当作人来写，写出土豆丝很可爱，像一群在锅里跳舞的小孩子 ~sense
 - 说明土豆丝切得很好 ~opposite
 ?2 爷爷“嚼得津津有味”是什么描写？表现了什么？ | What kind of description is this, and what does it show?
 ≈ 动作和神态描写，表现爷爷不愿让“我”伤心，疼爱孙子 | 爷爷却夹了一大筷子，嚼得津津有味 | 我又急又难过，差点哭出来
-- 语言描写，表现爷爷爱说话 ~nospeech
+- 语言描写，表现爷爷爱说话，一边吃一边说个不停，把每道菜都夸了一遍 ~nospeech
 - 说明菜真的很好吃 ~surface
 ?2 从全文看，爷爷是一个怎样的人？ | What kind of man is Grandpa on the whole?
 ≈ 慈爱、体贴，宁可自己受罪，也要保护孙子的心意 | 咸点好，下饭 | 一杯接一杯地喝着白开水
-- 口味重，爱吃咸的 ~surface
+- 口味重，爱吃咸的，所以觉得菜咸点好，平时做菜也放很多盐 ~surface
 - 不在乎孙子做的饭 ~opposite
 `;

@@ -12,26 +12,26 @@ export const PROSE_7 = `
 ?1 “风一吹，整条街都是甜丝丝的香味”中的“甜丝丝”好在哪里？ | What is good in 甜丝丝?
 ≈ 把闻到的香写成尝到的甜，写出槐花香得浓、香得让人喜欢 | 风一吹，整条街都是甜丝丝的香味 | 吃得满嘴是花香
 - 说明槐花是糖做的 ~literal
-- 说明街上有人卖糖 ~unsaid
+- 说明街上有人在卖糖，风把甜甜的糖香吹得满街都是，闻着很甜 ~unsaid
 ?1 “热气‘呼’地冒出来”中的“呼”字有什么表达效果？ | What does 呼 do?
 ≈ 写出揭锅时热气一下子涌出来的样子，让人如在眼前 | 热气“呼”地冒出来 | 满屋子都香了
 - 说明锅坏了 ~unsaid
-- 说明妈妈在吹气 ~literal
+- 说明妈妈在对着锅吹气，想让热气快点散开，好早点吃上饭 ~literal
 ?1 “可吃起来总少了点什么”，“少了点什么”指的是什么？ | What is the something missing?
 ≈ 少了妈妈做的味道和家的感情 | 可吃起来总少了点什么 | 那一锅槐花饭，还是从前的味道
-- 少了一些面粉 ~face
+- 少了一些面粉，蒸出来不够松软 ~face
 - 少了一些盐 ~face
 ?2 本文表达了作者怎样的感情？ | What feeling does the piece carry?
 ≈ 对妈妈的爱和对童年、家的怀念 | 小时候，每到这个季节 | 再也没吃过那样的槐花饭 | 那一锅槐花饭，还是从前的味道
-- 对城里饭店的不满 ~misread
+- 对城里饭店做的槐花饭不好吃的不满和埋怨 ~misread
 - 对槐花香味的讨厌 ~opposite
 ?2 写妈妈“背已经有些驼了，够不着高处的花枝”，流露出作者怎样的心情？ | What feeling shows in Mother's bent back?
 ≈ 感到妈妈老了，心里有心疼和感慨 | 妈妈的背已经有些驼了 | 我接过竹竿，学着她当年的样子
 - 嫌妈妈做事太慢 ~misread
-- 觉得槐花树长得太高 ~face
+- 觉得槐花树长得太高了，妈妈怎么也够不着高处的花枝 ~face
 ?2 “我接过竹竿，学着她当年的样子”，这一细节表达了什么？ | What does taking the pole show?
 ≈ 我长大了，愿意像妈妈当年照顾我那样去照顾妈妈 | 我接过竹竿，学着她当年的样子 | 妈妈就搬来梯子，踮着脚
-- 我想学会做槐花饭去卖 ~unsaid
+- 我想学会妈妈钩槐花、做槐花饭的本事，以后拿到城里去卖钱 ~unsaid
 - 我觉得钩槐花很好玩 ~misread
 
 # 老井
@@ -42,28 +42,28 @@ export const PROSE_7 = `
 井不说话。可是它什么都记得。
 ?1 把井绳磨出的沟比作“老人额头上的皱纹”，有什么效果？ | What does the likeness to wrinkles do?
 ≈ 形象地写出老井经历的岁月长久 | 像老人额头上的皱纹 | 不知道是哪一辈人挖的
-- 说明井边住着一位老人 ~face
+- 说明井边一直住着一位很老很老的老人 ~face
 - 说明井沿就要坏了 ~unsaid
 ?1 “切开一咬，凉到心里”中的“凉到心里”有什么表达效果？ | What does “cold to the heart” do?
 ≈ 写出井水镇过的西瓜特别凉爽，也写出童年的快乐 | 切开一咬，凉到心里 | 夏天，井水冰凉冰凉的
 - 说明西瓜坏掉了 ~unsaid
-- 说明我心里很难过 ~misread
+- 说明我心里很难过，吃着凉凉的西瓜，一点也高兴不起来 ~misread
 ?1 结尾“井不说话。可是它什么都记得”用了什么手法？好在哪里？ | What figure is the last line, and why is it good?
 ≈ 拟人：把井当作人来写，写出井见证了村里过去的日子 | 可是它什么都记得 | 大人们挑着水桶，一边打水，一边说着今年的庄稼
 - 夸张：说明井很大 ~face
-- 比喻：把井比作一个哑巴 ~face
+- 比喻：把老井比作一个不会说话的哑巴，写出它很安静 ~face
 ?2 “井口盖上了一块木板，井边长出了青苔”流露出作者怎样的感情？ | What feeling shows in the covered well?
 ≈ 老井被冷落了，作者有些失落和感慨 | 井边长出了青苔 | 再也没有人去打水了
-- 作者为通了自来水而失望 ~misread
+- 作者为村里通了自来水而感到失望，不想再用自来水 ~misread
 - 作者觉得青苔很好看 ~misread
 ?2 作者“好像又听见了那‘吱呀吱呀’的声音”，表达了什么？ | What does hearing the old creak again express?
 ≈ 对过去村里生活和奶奶的怀念 | 我好像又听见了那“吱呀吱呀”的声音 | 听见了奶奶喊我回家吃瓜
-- 井边真的有人在打水 ~face
+- 井边真的又有人在用井绳打水，发出吱呀的声音 ~face
 - 作者的耳朵出了问题 ~unsaid
 ?2 全文主要表达了作者怎样的感情？ | What feeling does the whole piece carry?
 ≈ 对老井和它连着的旧日乡村生活的怀念 | 小时候，天还没亮 | 可是它什么都记得 | 前几天回村，我掀开木板往下看
 - 盼着把老井填平 ~opposite
-- 对自来水的不满 ~misread
+- 对村里通了自来水的不满，觉得自来水没有井水好喝 ~misread
 
 # 窗台上的花
 奶奶的窗台上，摆着一排花盆。说是花盆，其实是旧搪瓷缸、破茶壶，还有一个缺了口的饭碗。
@@ -73,27 +73,27 @@ export const PROSE_7 = `
 春天，奶奶出院了。窗台上的花，一盆一盆地又绿了起来。
 ?1 “像一群抢着说话的小孩子”写出了太阳花怎样的特点？ | What does the likeness to chattering children show?
 ≈ 开得多、颜色多、热闹有生气 | 像一群抢着说话的小孩子 | 一到中午就开得热热闹闹
-- 太阳花会说话 ~face
+- 太阳花会说话，一朵一朵抢着开口 ~face
 - 太阳花长得很矮 ~unsaid
 ?1 “绿得发亮”写出了吊兰怎样的样子？ | What does 绿得发亮 give of the spider plant?
 ≈ 长得很好，绿油油的，很有精神 | 绿得发亮 | 一棵吊兰从茶壶嘴里垂下来
 - 叶子上涂了油漆 ~face
-- 吊兰快要枯死了 ~opposite
+- 吊兰快要枯死了，叶子发黄发干 ~opposite
 ?1 “叶子垂着，像在等谁”，这样写有什么效果？ | What does “as if waiting for someone” do?
 ≈ 把花当作人来写，写出花也在想念奶奶，衬托家里人的牵挂 | 叶子垂着，像在等谁 | 奶奶住院了，一个多月没回家
 - 说明花在等我来浇水 ~narrow
-- 说明叶子长得太长了 ~face
+- 说明吊兰的叶子长得太长太长了，一直垂到了窗台下面，应该剪一剪了 ~face
 ?2 奶奶用旧搪瓷缸、破茶壶种花，表现了奶奶什么？ | What do the old mugs and teapots show of Grandma?
 ≈ 节俭、热爱生活 | 其实是旧搪瓷缸、破茶壶 | 别人送什么，她就种什么 | 喝吧，喝饱了好长
 - 奶奶买不起花盆 ~unsaid
 - 奶奶不喜欢花 ~opposite
 ?2 “喝吧，喝饱了好长”这句话流露出奶奶对花怎样的感情？ | What feeling shows in “drink up and grow”?
 ≈ 像对待孩子一样疼爱这些花 | 喝吧，喝饱了好长 | 她端着一个小碗，一盆一盆地浇
-- 奶奶嫌花长得太慢 ~misread
+- 奶奶嫌花长得太慢，催它们快点长 ~misread
 - 奶奶在跟我说话 ~who
 ?2 结尾“窗台上的花，一盆一盆地又绿了起来”表达了什么？ | What does the last line express?
 ≈ 奶奶回来了，花和家又有了生机，充满了欣喜 | 一盆一盆地又绿了起来 | 春天，奶奶出院了
-- 说明春天的花都会变绿 ~face
+- 说明到了春天，窗台上的花都会自己慢慢变绿 ~face
 - 说明我浇水浇得很好 ~narrow
 
 # 灯下
@@ -103,27 +103,27 @@ export const PROSE_7 = `
 现在，这盏灯摆在我的书桌上。每天晚上，我也坐在灯下读书。灯光还是那么暖，只是照着的，换成了我的手。
 ?1 “灯光圈出一小块亮亮的地方”中的“圈”字用得好在哪里？ | What is good in 圈?
 ≈ 写出灯光只照亮一小片、四周都暗的样子 | 灯光圈出一小块亮亮的地方 | 屋子里别的地方都暗着
-- 说明灯是圆形的 ~literal
+- 说明台灯的灯罩是圆形的，照出来的光也是圆圆的 ~literal
 - 说明灯光很刺眼 ~opposite
 ?1 “他翻得很轻，好像怕吵醒书里的人”，这样写有什么效果？ | What does “afraid to wake the people in the book” do?
 ≈ 写出爸爸读书的专注和对书的爱惜 | 他翻得很轻，好像怕吵醒书里的人 | 爸爸就坐在这盏灯下看书
-- 说明书里真的睡着人 ~face
+- 说明书里真的有人在睡觉，爸爸怕吵醒他们 ~face
 - 说明爸爸怕吵醒我 ~who
 ?1 把爸爸念书的声音比作“夜里的流水”，写出了声音怎样的特点？ | What does the likeness to water at night give of his voice?
 ≈ 低沉、柔和、让人安心 | 声音低低的，像夜里的流水 | 可我喜欢听他念
 - 声音又大又急 ~opposite
-- 窗外有一条河 ~face
+- 窗外有一条河，夜里一直在哗哗地流 ~face
 ?2 本文借台灯表达了作者怎样的感情？ | What feeling does the lamp carry?
 ≈ 对爸爸的敬爱和对灯下读书时光的珍惜 | 爸爸就坐在这盏灯下看书 | 可我喜欢听他念 | 我也坐在灯下读书
-- 对旧台灯的嫌弃 ~opposite
+- 对那盏旧台灯的嫌弃，觉得它又旧又暗 ~opposite
 - 对读书的厌烦 ~opposite
 ?2 结尾“只是照着的，换成了我的手”有什么含意？ | What is meant by “now it lights my hands”?
 ≈ 爸爸爱读书的习惯传给了我，我接着在灯下读书 | 只是照着的，换成了我的手 | 每天晚上，我也坐在灯下读书
-- 爸爸已经不读书了 ~unsaid
+- 爸爸已经老了，不再读书了，台灯只好放在我的桌子上 ~unsaid
 - 我的手比爸爸的手大 ~face
 ?2 “暖暖的，静静的”除了写灯光，还写出了什么？ | What else do 暖暖的, 静静的 give?
 ≈ 写出灯下读书时温馨、宁静的气氛和我心里的感受 | 暖暖的，静静的 | 我常常趴在他旁边，看他翻书
-- 说明那天晚上停电了 ~unsaid
+- 说明那天晚上停电了，家里只有一盏台灯还亮着，光线很暗很暗 ~unsaid
 - 说明台灯坏了，不太亮 ~opposite
 
 # 石桥
@@ -134,27 +134,27 @@ export const PROSE_7 = `
 前年，村里修了一座水泥大桥，汽车可以开过去。可每次回村，我还是要绕到小石桥上，站一会儿。
 ?1 “我像是从云里走过去”写出了怎样的情景？ | What scene does “walking through cloud” give?
 ≈ 早上河上雾气很浓，走在桥上像走在云里 | 桥下的河面上浮着一层白雾 | 我像是从云里走过去
-- 石桥架在天上 ~face
+- 石桥是架在天上的，桥下面全是白白的云，没有河水 ~face
 - 那天在下大雨 ~unsaid
 ?1 “我的影子长长地躺在桥面上”中的“躺”字有什么表达效果？ | What does 躺 do?
 ≈ 把影子当作人来写，写出夕阳下影子又长又安静 | 我的影子长长地躺在桥面上 | 夕阳把河水染红了
-- 说明我累得躺在桥上 ~literal
+- 说明我走累了，躺在桥面上休息，影子也跟着躺下 ~literal
 - 说明桥面很脏 ~unsaid
 ?1 “九块石板，一块不少”这句话表现了石桥什么特点？ | What does “not one stone missing” show?
 ≈ 坚固、经得住风雨 | 九块石板，一块不少 | 水退以后，它还在
-- 石桥很短 ~sense
+- 石桥很短，只有九块石板 ~sense
 - 石板被人偷走了 ~opposite
 ?2 写石狮子“却还蹲在那里，守着桥”，流露出作者怎样的感情？ | What feeling shows in the lion still on guard?
 ≈ 对石狮子和石桥默默坚守的敬意 | 却还蹲在那里，守着桥 | 它不知道在这里站了多少年
-- 嫌石狮子太旧，应该换掉 ~opposite
+- 嫌石狮子太旧太破了，应该早点换掉 ~opposite
 - 害怕石狮子 ~misread
 ?2 有了水泥大桥，“我还是要绕到小石桥上，站一会儿”，为什么？ | Why do I still stand on the old bridge?
 ≈ 石桥留着我童年的记忆，我对它有很深的感情 | 我还是要绕到小石桥上，站一会儿 | 我上小学的时候，每天都要从桥上走两趟
-- 水泥大桥不能走人 ~unsaid
+- 水泥大桥还没有修好，不能走人，只好绕到小石桥上 ~unsaid
 - 小石桥离家更近 ~unsaid
 ?2 本文表达了作者怎样的感情？ | What feeling does the piece carry?
 ≈ 对石桥的赞美和眷恋，也有对童年的怀念 | 九块石板，一块不少 | 我上小学的时候 | 我还是要绕到小石桥上
-- 对水泥大桥的不满 ~misread
+- 对新修的水泥大桥的不满，觉得它没有石桥好看 ~misread
 - 对发大水的害怕 ~narrow
 
 # 等一场雪
@@ -167,27 +167,27 @@ export const PROSE_7 = `
 ?1 “冷冰冰的，落在脸上像针”写出了冬雨怎样的特点？ | What does “like needles” give of the winter rain?
 ≈ 又冷又刺人，让人很不舒服 | 冷冰冰的，落在脸上像针
 % “冷冰冰的”写出了雨的冷，“落在脸上像针”把雨点比作针，写出了雨打在脸上的刺痛。两处合起来，冬雨又冷又刺人，正和作者盼的雪相反。 | “冷冰冰的” gives the cold of the rain, and “落在脸上像针” likens the drops to needles for the sting on the face. Together the winter rain is cold and stinging, the opposite of the snow the writer longs for.
-- 雨是针做的 ~face
+- 雨是一根根针做的，扎得人疼 ~face
 - 雨很温暖 ~opposite
 ?1 “外婆的眼睛里有光”是什么意思？ | What does the light in Grandma's eyes mean?
 ≈ 外婆回忆那场大雪时，心里充满了快乐和向往 | 外婆的眼睛里有光 | 还咯咯地笑
-- 外婆的眼睛生病了 ~face
+- 外婆的眼睛生病了，看东西的时候眼睛里总是亮亮的 ~face
 - 屋里的灯照在外婆的眼睛上 ~face
 ?1 “一片，两片，轻轻地落在窗台上”这样写有什么好处？ | What is good in “one flake, two”?
 ≈ 写出雪下得很小、很轻，也写出我看得仔细、心里惊喜 | 一片，两片，轻轻地落在窗台上 | 我推开窗，愣住了
-- 说明雪下得很大 ~opposite
+- 说明雪下得很大很大，一会儿就把窗台和院子全都盖满了，白茫茫的 ~opposite
 - 说明我在数学课上数数 ~unsaid
 ?2 外婆说“和那年的一样”，流露出怎样的感情？ | What feeling is in “just like that year”?
 ≈ 想起了童年的那场雪，又欣喜又怀念 | 和那年的一样 | 她看了很久
-- 对小雪的失望 ~misread
+- 对这场雪下得太小、一会儿就停了的失望和不满 ~misread
 - 担心雪会下得太大 ~unsaid
 ?2 雪很快就停了，“我”为什么说“我已经等到了”？ | Why do I say I have had my wait rewarded?
 ≈ 我等到的不只是雪，还有和外婆一起看雪的心愿和快乐 | 我觉得我已经等到了 | 我跑去叫外婆 | 和那年的一样
 - 我知道明天还会下大雪 ~unsaid
-- 我觉得这场雪太小了，不算数 ~opposite
+- 我觉得这场雪太小了，下了一会儿就停了，根本不算数 ~opposite
 ?2 全文表达了作者怎样的感情？ | What feeling does the whole piece carry?
 ≈ 对雪的盼望和等到雪的喜悦，也有和外婆相通的温情 | 我从小就盼着下雪 | 外婆站在门口，伸出手 | 我觉得我已经等到了
-- 对南方冬天的讨厌 ~narrow
+- 对南方冬天又冷又湿、总是下冬雨的讨厌和不满，盼着早点过冬天 ~narrow
 - 对天气预报的不满 ~narrow
 
 # 炊烟
@@ -198,28 +198,28 @@ export const PROSE_7 = `
 现在，我在城里住高楼，再也看不见炊烟了。可每到傍晚，我心里还会升起那么一缕，细细的，一直飘回那个小山村。
 ?1 “它们从各家的烟囱里钻出来”中的“钻”字好在哪里？ | What is good in 钻?
 ≈ 把炊烟当作活的东西来写，写出炊烟一点点冒出来的样子 | 它们从各家的烟囱里钻出来 | 起先是一根细细的线
-- 说明烟囱被堵住了 ~unsaid
+- 说明烟囱被堵住了，炊烟出不来，只好从烟囱的小缝里一点一点钻出来 ~unsaid
 - 说明炊烟很黑很浓 ~opposite
 ?1 “风一来，它们就弯下腰……像一群赶路的人”，这样写有什么效果？ | What does “bending like travellers” do?
 ≈ 把炊烟写成人，写出风中炊烟飘动的样子，生动形象 | 风一来，它们就弯下腰 | 像一群赶路的人
-- 说明村里有很多人在赶路 ~face
+- 说明村里有很多人在路上赶路，风一吹就弯下腰往前走 ~face
 - 说明风很小 ~opposite
 ?1 “我心里还会升起那么一缕”，这“一缕”指的是什么？ | What is the wisp that rises in my heart?
 ≈ 对家乡和家的思念 | 我心里还会升起那么一缕 | 一直飘回那个小山村
-- 真的炊烟 ~face
+- 真的从烟囱里冒出来的炊烟 ~face
 - 城里高楼的烟 ~face
 ?2 “看见炊烟，我就知道，该回家了”这句话表达了什么？ | What does this sentence express?
 ≈ 炊烟是家的召唤，连着妈妈和饭菜的温暖 | 看见炊烟，我就知道，该回家了 | 洗手，吃饭
 - 我害怕天黑 ~unsaid
-- 我不喜欢在山坡上玩 ~opposite
+- 我不喜欢在山坡上玩，早就想回家了，正好找个理由 ~opposite
 ?2 妈妈只说了“洗手，吃饭”，这样写有什么好处？ | What is good in Mother's four words?
 ≈ 平常的一句话，写出了家的温暖和母爱，让人觉得亲切 | 洗手，吃饭 | 推开门，灶膛里的火正旺
-- 说明妈妈对我很冷淡 ~misread
+- 说明妈妈对我很冷淡，看见我回来也不想多说一句话，只让我快去吃饭 ~misread
 - 说明妈妈不爱说话 ~face
 ?2 全文表达了作者怎样的感情？ | What feeling does the whole piece carry?
 ≈ 对家乡、童年和母爱的思念 | 小时候放了学 | 再也看不见炊烟了 | 一直飘回那个小山村
 - 对城市生活的赞美 ~misread
-- 对炊烟污染空气的担心 ~unsaid
+- 对炊烟会污染空气、把天弄脏的担心 ~unsaid
 
 # 上学的小路
 从我家到学校，有一条小路，弯弯曲曲的，要走二十分钟。
@@ -229,27 +229,27 @@ export const PROSE_7 = `
 ?1 “稻浪一层推着一层，沙沙地响，像在说悄悄话”，从哪几个方面写稻田？ | From which senses is the rice field written?
 ≈ 从看到的和听到的两方面写 | 稻浪一层推着一层，沙沙地响
 % “稻浪一层推着一层”是眼睛看到的，“沙沙地响”是耳朵听到的。作者从视觉和听觉两方面写稻田，又把它写成在“说悄悄话”。 | “稻浪一层推着一层” is what the eye sees and “沙沙地响” what the ear hears: the field is written from sight and sound, and then as if whispering.
-- 只从闻到的气味来写 ~nosense
+- 只从闻到的稻子的香味来写 ~nosense
 - 只从摸到的感觉来写 ~nosense
 ?1 “我呼出的白气，一团一团地跟着我”，这样写有什么效果？ | What does “the white breath followed me” do?
 ≈ 写出冬天的寒冷，又写得有趣，带着童年的快乐 | 一团一团地跟着我 | 冬天，路上结了霜
-- 说明有人在后面跟着我 ~face
+- 说明有人在后面一直跟着我，我走到哪里他就跟到哪里 ~face
 - 说明我生病了 ~unsaid
 ?1 文章写小路的四季，是按什么顺序写的？ | In what order are the seasons written?
 ≈ 按春、夏、秋、冬的时间顺序 | 春天，路两边的油菜花开了 | 夏天，雨后的小路很滑 | 秋天，稻子熟了 | 冬天，路上结了霜
-- 按从近到远的地点顺序 ~wrongorder
+- 按从近到远的地点顺序，从家门口写到学校 ~wrongorder
 - 按从冬到春的顺序 ~wrongorder
 ?2 “同学们笑，我也笑”，写出了我怎样的心情？ | What feeling shows in “they laughed, and so did I”?
 ≈ 摔跤了也不在乎，觉得上学的路很快乐 | 同学们笑，我也笑 | 我常常摔跤
 - 我很生气 ~misread
-- 我很难过，偷偷哭了 ~opposite
+- 我很难过，摔疼了，又怕被同学笑话，偷偷地哭了 ~opposite
 ?2 “路边的每一棵树，每一块石头，我都认得”表达了什么？ | What does knowing every tree and stone express?
 ≈ 我对这条小路非常熟悉，有很深的感情 | 路边的每一棵树，每一块石头，我都认得 | 这条路，我走了六年
-- 我喜欢数树和石头 ~face
+- 我喜欢一棵一棵地数树，一块一块地数石头 ~face
 - 小路上只有几棵树 ~unsaid
 ?2 结尾写小路“好像在跟我说：‘路上小心。’”，表达了什么？ | What does the path's “take care” express?
 ≈ 我舍不得小路，觉得它像亲人一样牵挂着我 | 我总忍不住回头看一眼 | 好像在跟我说：“路上小心。”
-- 小路真的会说话 ~face
+- 小路真的会说话，每天都会跟我说“路上小心” ~face
 - 坐车上学很危险 ~unsaid
 
 # 老屋的门槛
@@ -260,27 +260,27 @@ export const PROSE_7 = `
 爷爷走后，老屋卖了。我最后一次跨过那道门槛，回头看了好久。它还是那样凹着，静静的，像在等我再坐上去。
 ?1 把门槛凹下去的地方比作“一只浅浅的木碗”，写出了什么？ | What does the likeness to a bowl give?
 ≈ 写出门槛被踩得很深，也写出老屋的年代久远 | 像一只浅浅的木碗 | 被几代人的脚踩得中间凹了下去
-- 说明门槛可以用来盛饭 ~face
+- 说明门槛可以用来盛饭，像一只木碗一样，爷爷常常在上面放饭碗 ~face
 - 说明门槛是新做的 ~opposite
 ?1 “烟一明一灭的，像一颗小小的星星”有什么表达效果？ | What does the likeness of the pipe to a star do?
 ≈ 写出傍晚烟火一闪一闪的样子，衬托出安静温馨的气氛 | 像一颗小小的星星 | 我们不说话，听院子里的蟋蟀叫
-- 说明爷爷在看星星 ~face
+- 说明爷爷在门口一边抽烟一边看天上的星星，一直到很晚 ~face
 - 说明天还没黑 ~sense
 ?1 “我们不说话，听院子里的蟋蟀叫”，这一句写出了怎样的气氛？ | What mood does this sentence give?
 ≈ 安静、温馨，祖孙两人默默相伴 | 我们不说话，听院子里的蟋蟀叫 | 爷爷坐在旁边的竹椅上抽烟
-- 爷爷和我吵架了 ~misread
+- 爷爷和我吵架了，谁也不理谁，都不想说话 ~misread
 - 院子里很吵闹 ~opposite
 ?2 爷爷说“门槛不能踩，要跨过去……人要懂规矩”，表现了爷爷什么？ | What does “step over, not on” show of Grandpa?
 ≈ 爷爷重规矩，用小事教我做人的道理 | 这是规矩，人要懂规矩 | 门槛不能踩，要跨过去
-- 爷爷怕门槛被踩坏 ~narrow
+- 爷爷怕门槛被我们踩坏了，以后还要花钱修 ~narrow
 - 爷爷对我很凶 ~misread
 ?2 “我最后一次跨过那道门槛，回头看了好久”表达了怎样的感情？ | What feeling is in looking back long at the sill?
 ≈ 对老屋和爷爷的不舍与怀念 | 回头看了好久 | 爷爷走后，老屋卖了
-- 卖了老屋的高兴 ~opposite
+- 卖了老屋以后，心里很高兴 ~opposite
 - 担心门槛会被拆掉 ~unsaid
 ?2 本文借门槛表达了作者怎样的感情？ | What feeling does the sill carry?
 ≈ 对爷爷、老屋和童年生活的怀念 | 爷爷看见了，哈哈笑 | 夏天的傍晚，我坐在门槛上剥毛豆 | 像在等我再坐上去
-- 对规矩的讨厌 ~opposite
+- 对爷爷定下的那些规矩的讨厌，觉得它们太多了 ~opposite
 - 对新房子的向往 ~unsaid
 
 # 蝉声
@@ -293,26 +293,26 @@ export const PROSE_7 = `
 ?1 “好像在试嗓子”写出了第一声蝉鸣怎样的特点？ | What does “trying its voice” give of the first cicada?
 ≈ 声音长长的，还有些生涩，像刚开始唱歌的人 | 拖得长长的，好像在试嗓子 | 窗外忽然响起了第一声蝉鸣
 - 蝉的嗓子哑了 ~face
-- 蝉叫得又短又急 ~opposite
+- 蝉叫得又短又急，一声接着一声，很吵，让人心里很烦 ~opposite
 ?1 “像谁把一锅水烧开了，咕嘟咕嘟地翻滚着”写出了蝉声怎样的特点？ | What does the boiling pot give of the cicadas?
 ≈ 蝉多，叫声密集、热闹，此起彼伏 | 一声高过一声 | 像谁把一锅水烧开了
-- 天气热得能把水烧开 ~face
+- 天气热得能把一锅水烧开，咕嘟咕嘟地响 ~face
 - 蝉声很轻很小 ~opposite
 ?1 “好像要把攒了好几年的话，一口气说完”，这样写有什么好处？ | What is good in “all the years' words at once”?
 ≈ 把蝉当作人来写，写出蝉珍惜短暂的夏天、拼命歌唱 | 好像要把攒了好几年的话，一口气说完 | 蝉在地下要待好几年
-- 说明蝉很爱说话 ~face
+- 说明蝉很爱说话，每天都在树上说个不停，一直说到天黑 ~face
 - 说明蝉叫得很难听 ~misread
 ?2 “我以前嫌蝉吵”，后来为什么“再也没有敲过树”？ | Why did I stop striking the tree?
 ≈ 知道了蝉生命的不易和短暂，开始尊重和珍惜它们 | 蝉在地下要待好几年 | 夏天一过，它就死了 | 从那以后，我再也没有敲过树
-- 我的竹竿丢了 ~unsaid
+- 我的竹竿丢了，找不到了，所以就再也没有敲过树 ~unsaid
 - 蝉不再叫了 ~opposite
 ?2 作者对蝉的感情前后有什么变化？ | How does my feeling about cicadas change?
 ≈ 从嫌它吵、心烦，到理解、敬重 | 我以前嫌蝉吵 | 我再也没有敲过树
-- 从喜欢到讨厌 ~opposite
+- 从喜欢到讨厌，后来再也不想听到蝉叫 ~opposite
 - 一直都很讨厌 ~opposite
 ?2 文章借蝉表达了怎样的感受？ | What does the piece feel through the cicada?
 ≈ 生命不易，要珍惜和热爱生命 | 在阳光下唱一个夏天 | 夏天一过，它就死了 | 一口气说完
-- 夏天太热，让人难受 ~misread
+- 夏天太热了，蝉又叫个不停，让人很难受 ~misread
 - 蝉对树有害，应该赶走 ~unsaid
 `;
 
@@ -329,12 +329,12 @@ export const EXPOSITORY_7 = `
 - 应县木塔 ~narrow
 ?1 榫卯是什么？ | What is a mortise and tenon?
 = 在两块木头上做出凸出和凹进的部分，让它们咬合在一起的连接方法 | 榫卯是在两块木头上做出凸出和凹进的部分，让它们咬合在一起的连接方法
-- 一种特别结实的钉子 ~unsaid
+- 一种特别结实的木头钉子，可以把两块木头牢牢地钉在一起，比铁钉更牢，也不会生锈 ~unsaid
 - 一种古代的木头房子 ~unsaid
 ?1 文中说榫卯连接的木头为什么更结实？ | Why are tenoned joints the stronger?
 = 热胀冷缩时能有一点活动的余地 | 热胀冷缩时能有一点活动的余地，反而更结实
 - 用了很多钉子 ~opposite
-- 木头不会热胀冷缩 ~opposite
+- 木头不会热胀冷缩，所以一直很结实 ~opposite
 ?2 “榫卯是在两块木头上做出凸出和凹进的部分……的连接方法”用了什么说明方法？ | What method is this sentence?
 ≈ 下定义 | 榫卯是在两块木头上做出凸出和凹进的部分，让它们咬合在一起的连接方法
 % 这句话用“……是……”的句式，概括地说明了榫卯是什么，这种说明方法叫下定义。 | The sentence says in general what a mortise and tenon is, in the form “… 是 …”: that method is defining.
@@ -342,12 +342,12 @@ export const EXPOSITORY_7 = `
 - 列数字 ~nonumber
 ?2 “和钉子比起来，榫卯有它的好处”一段主要用了什么说明方法？有什么作用？ | What method is the comparison with nails, and to what end?
 ≈ 作比较，突出榫卯比钉子连接更结实的特点 | 和钉子比起来，榫卯有它的好处 | 钉子会生锈
-- 打比方，说明榫卯像钉子 ~nolikening
+- 打比方，说明榫卯就像钉子一样，可以把木头钉牢 ~nolikening
 - 分类别，把钉子分成几种 ~nokinds
 ?2 举应县木塔的例子，有什么作用？ | What does the wooden pagoda do?
 ≈ 举例子、列数字，具体有力地说明榫卯结实耐久 | 山西应县木塔高六十多米 | 已经站了九百多年
 - 介绍山西的旅游景点 ~role
-- 说明木塔是用钉子建的 ~opposite
+- 说明应县木塔是用了很多很多钉子才建起来的，所以一千年也不倒 ~opposite
 
 # 蜻蜓的眼睛
 蜻蜓的头上，有两只又大又圆的眼睛，几乎占了整个头部。这不是普通的眼睛，而是复眼。
@@ -360,24 +360,24 @@ export const EXPOSITORY_7 = `
 - 人的眼睛 ~narrow
 ?1 文中说蜻蜓的复眼有哪些特点？ | What features of the eye are given?
 ≈ 由许多小眼组成，视野开阔，对运动的东西特别敏感 | 复眼是由许许多多小眼组成的 | 复眼让蜻蜓的视野特别开阔 | 复眼对运动的东西特别敏感
-- 只能看到前面，看不到后面 ~opposite
+- 只能看到前面，看不到后面，对不动的东西也看得不太清楚 ~opposite
 - 只由一只大眼睛组成 ~opposite
 ?1 蜻蜓为什么是捕虫的能手？ | Why is it a good hunter of insects?
 = 复眼对运动的东西特别敏感 | 复眼对运动的东西特别敏感
 - 蜻蜓飞得很高 ~unsaid
-- 蜻蜓的嘴很大 ~unsaid
+- 蜻蜓的嘴很大，一口能吃很多虫 ~unsaid
 ?2 “大约有一万到两万八千只小眼”用了什么说明方法？“大约”能不能去掉？ | What method is this, and can 大约 go?
 ≈ 列数字；不能去掉，“大约”说明这是一个大概的数，说得更准确 | 大约有一万到两万八千只小眼
 % “一万到两万八千只”用数字来说明小眼之多，是列数字。不同的蜻蜓小眼数目不一样，这只是一个大概的数，所以要用“大约”，去掉就说得不准确了。 | “一万到两万八千只” gives figures for how many small eyes there are: that is giving figures. The count differs from dragonfly to dragonfly and is only rough, so 大约 is needed; without it the account is less accurate.
-- 打比方；能去掉，去掉更简洁 ~nolikening
+- 打比方；能去掉，去掉以后句子更简洁，意思也一样，读起来更顺口 ~nolikening
 - 举例子；能去掉，“大约”没有意思 ~noexample
 ?2 “就像用许多小方块拼成的拼图”用了什么说明方法？有什么作用？ | What method is the jigsaw, and to what end?
 ≈ 打比方，把复眼成像说得形象易懂 | 就像用许多小方块拼成的拼图 | 许多小块拼在一起，就成了一幅完整的画面
-- 作比较，说明复眼比拼图大 ~nocompare
+- 作比较，说明蜻蜓的复眼比一张拼图还要大得多 ~nocompare
 - 下定义，说明复眼就是拼图 ~nodefine
 ?2 “人的眼睛只能看到前面”一句用了什么说明方法？ | What method is the human eye?
 ≈ 作比较，突出复眼视野开阔 | 人的眼睛只能看到前面，蜻蜓不用转头，就能看到前后左右 | 复眼让蜻蜓的视野特别开阔
-- 列数字 ~nonumber
+- 列数字，说明人的眼睛到底能看多远、看多宽 ~nonumber
 - 分类别 ~nokinds
 
 # 银杏
@@ -387,19 +387,19 @@ export const EXPOSITORY_7 = `
 银杏的用处很多。它的果子叫白果，可以吃，也可以做药；它的木头细密，可以做家具；它不怕烟尘，常常种在城市的路边。
 ?1 本文介绍了银杏的哪些特点？ | Which features of the ginkgo are given?
 ≈ 古老、叶子像扇子、生长慢、用处多 | 银杏是世界上最古老的树种之一 | 像一把小小的扇子 | 银杏长得很慢 | 银杏的用处很多
-- 长得很快，一年就能结果 ~opposite
+- 长得很快，一年就能结果，叶子像针 ~opposite
 - 只能长在冰川上 ~unsaid
 ?1 银杏为什么被叫作“活化石”？ | Why is it called a living fossil?
 ≈ 它两亿多年前就有了，冰川时期在中国活了下来 | 早在两亿多年前，它就生活在地球上了 | 只有在中国的一些地方，银杏活了下来
-- 它的叶子像石头一样硬 ~unsaid
+- 它的叶子像石头一样硬，掉在地上很多年都不会烂 ~unsaid
 - 它是石头变成的 ~face
 ?1 民间为什么又叫它“公孙树”？ | Why is it called the grandfather-grandson tree?
 = 爷爷种树，孙子才能吃到果子 | 意思是爷爷种树，孙子才能吃到果子
-- 爷爷和孙子都喜欢它 ~unsaid
+- 爷爷和孙子都很喜欢它，常常一起在树下玩 ~unsaid
 - 它长得像一位老爷爷 ~unsaid
 ?2 “早在两亿多年前”用了什么说明方法？有什么作用？ | What method is “200 million years ago”, and to what end?
 ≈ 列数字，具体地说明银杏历史古老 | 早在两亿多年前 | 银杏是世界上最古老的树种之一
-- 打比方，说明银杏像化石 ~nolikening
+- 打比方，说明银杏的样子像一块化石 ~nolikening
 - 举例子，介绍别的古老植物 ~noexample
 ?2 “像一把小小的扇子”用了什么说明方法？ | What method is “like a little fan”?
 ≈ 打比方 | 像一把小小的扇子
@@ -408,7 +408,7 @@ export const EXPOSITORY_7 = `
 - 列数字 ~nonumber
 ?2 最后一段说明银杏的用处，主要用了什么说明方法？ | What method does the last paragraph chiefly use?
 ≈ 举例子，分几方面说明它用处多 | 它的果子叫白果 | 它的木头细密
-- 下定义 ~nodefine
+- 下定义，说明什么是银杏树，它属于哪一类植物 ~nodefine
 - 打比方 ~nolikening
 
 # 竹简
@@ -423,7 +423,7 @@ export const EXPOSITORY_7 = `
 - 秦始皇 ~narrow
 ?1 竹简是怎么做的？ | How was a bamboo slip made?
 = 把竹子劈成细长的竹片，用火烤干，再在上面写字 | 竹简是把竹子劈成一根根细长的竹片，用火烤干，再在上面写字
-- 把竹子磨成粉做成纸 ~unsaid
+- 把竹子磨成细细的粉，再用水调成纸浆，晒干以后做成一张张薄薄的纸 ~unsaid
 - 把字刻在龟甲上 ~other
 ?1 文中说竹简有什么缺点？ | What drawback of slips is given?
 = 很重 | 竹简很重
@@ -440,7 +440,7 @@ export const EXPOSITORY_7 = `
 - 作比较，说明秦始皇很强壮 ~nocompare
 ?2 说“学富五车”这个成语，有什么作用？ | What does the idiom do?
 ≈ 引用说法，说明竹简又多又重，读书多就要用车拉 | 所以那时候说一个人学问大，叫“学富五车” | 竹简很重
-- 说明古代的车很多 ~face
+- 说明古代的车很多，读书人出门都要坐五辆车，拉很多东西 ~face
 - 说明古人不喜欢读书 ~opposite
 
 # 豆腐
@@ -450,7 +450,7 @@ export const EXPOSITORY_7 = `
 豆腐营养丰富。一百克豆腐，含有八克左右的蛋白质，比同样多的大米还多，人们叫它“植物肉”。
 ?1 本文从哪几个方面介绍豆腐？ | From which sides is tofu explained?
 ≈ 历史、做法、种类和营养 | 已经有两千多年的历史了 | 做豆腐，先把黄豆泡软 | 豆腐有老有嫩 | 豆腐营养丰富
-- 价格和产地 ~unsaid
+- 价格和产地，还有在哪里能买到 ~unsaid
 - 只介绍了怎样做豆腐 ~narrow
 ?1 “点”豆腐时，豆浆里会发生什么变化？ | What happens when the curdling is done?
 = 蛋白质会凝结起来 | 豆浆里的蛋白质就会凝结起来
@@ -458,7 +458,7 @@ export const EXPOSITORY_7 = `
 - 豆浆里的水会全部烧干 ~unsaid
 ?1 老豆腐和嫩豆腐有什么不同？ | How do firm and soft tofu differ?
 = 老豆腐压得久、水分少，嫩豆腐压得短、水分多 | 压得久、水分少的是老豆腐 | 压得短、水分多的是嫩豆腐
-- 老豆腐放得久，嫩豆腐是新做的 ~unsaid
+- 老豆腐是放了很多天的旧豆腐，嫩豆腐是今天刚做出来的新豆腐 ~unsaid
 - 老豆腐是老人做的 ~literal
 ?2 第三段把豆腐分成老豆腐和嫩豆腐，用了什么说明方法？ | What method sorts tofu in two?
 ≈ 分类别 | 豆腐有老有嫩
@@ -467,11 +467,11 @@ export const EXPOSITORY_7 = `
 - 打比方 ~nolikening
 ?2 引用俗话“卤水点豆腐，一物降一物”，有什么作用？ | What does the saying do?
 ≈ 引用俗语，使说明生动有趣，也说明“点”这一步很关键 | 俗话说“卤水点豆腐，一物降一物” | 这时候要“点”
-- 说明卤水比豆腐好吃 ~unsaid
+- 说明卤水比豆腐更好吃，营养也更多，所以做豆腐一定要放卤水 ~unsaid
 - 说明做豆腐很容易 ~misread
 ?2 “比同样多的大米还多”用了什么说明方法？ | What method is the comparison with rice?
 ≈ 作比较，突出豆腐蛋白质多、营养丰富 | 比同样多的大米还多 | 豆腐营养丰富
-- 举例子 ~noexample
+- 举例子，举出大米的例子，说明一斤大米里有多少粮食 ~noexample
 - 下定义 ~nodefine
 
 # 萤火虫
@@ -485,24 +485,24 @@ export const EXPOSITORY_7 = `
 - 城市的灯光 ~narrow
 ?1 萤火虫为什么会发光？ | Why does a firefly glow?
 = 发光器里的荧光素和氧气碰到一起，就会发出光来 | 荧光素和氧气碰到一起，就会发出光来
-- 它吃了会发光的草 ~unsaid
+- 它吃了一种会发光的草，肚子里的草就会发出光来，一闪一闪的 ~unsaid
 - 它的身体很热 ~opposite
 ?1 萤火虫的光有什么特点？ | What is special about its light?
 = 几乎不发热，叫“冷光” | 这种光几乎不发热，科学家叫它“冷光”
-- 很热，能把草点着 ~opposite
+- 很热很热，能把旁边的草点着 ~opposite
 - 是红色的 ~unsaid
 ?2 “萤火虫发光，是在‘说话’”中的“说话”加了引号，表示什么？ | What do the quotation marks on 说话 mean?
 ≈ 不是真的说话，是打比方，指萤火虫用光互相传递信息 | 萤火虫发光，是在“说话” | 雌虫在草丛里看见了，就用光回答
 - 萤火虫真的会说话 ~literal
-- 表示引用别人的话 ~nocite
+- 表示这句话是引用别人说的话，是科学家说萤火虫会说话的 ~nocite
 ?2 “就像不同的人说着不同的话”用了什么说明方法？有什么作用？ | What method is the likeness to people speaking, and to what end?
 ≈ 打比方，形象地说明不同萤火虫的闪光不一样 | 就像不同的人说着不同的话 | 闪光的快慢、长短不一样
-- 列数字，说明萤火虫有多少种 ~nonumber
+- 列数字，说明世界上的萤火虫一共有多少种、闪光有几种 ~nonumber
 - 下定义，说明什么是语言 ~nodefine
 ?2 最后一段说“萤火虫越来越少了”，用意是什么？ | What is the end about fewer fireflies for?
 ≈ 说明环境变差了，提醒人们保护环境 | 说明那里的水和空气都比较干净 | 萤火虫越来越少了
 - 说明萤火虫不喜欢夏天 ~unsaid
-- 说明城市里的灯不够亮 ~opposite
+- 说明城市里的路灯不够亮，需要萤火虫来照亮 ~opposite
 
 # 地铁站台的屏蔽门
 现在，很多城市的地铁站台边上都装了一道玻璃门，把站台和轨道隔开。这道门叫屏蔽门。
@@ -511,7 +511,7 @@ export const EXPOSITORY_7 = `
 屏蔽门上贴着“请勿倚靠”的提示，乘客等车时，要站在黄线以内。
 ?1 本文的说明对象是什么？ | What does the text explain?
 ≈ 地铁站台的屏蔽门 | 这道门叫屏蔽门 | 屏蔽门平时是关着的 | 屏蔽门的作用主要有三点
-- 地铁列车 ~narrow
+- 地铁站里来来往往的列车 ~narrow
 - 地铁站的空调 ~narrow
 ?1 屏蔽门有哪些作用？ | What does the screen door do?
 = 安全、节能、安静 | 屏蔽门的作用主要有三点 | 第一，安全 | 第二，节能 | 第三，安静
@@ -519,20 +519,20 @@ export const EXPOSITORY_7 = `
 - 只是为了安全 ~part
 ?1 屏蔽门什么时候打开？ | When does it open?
 = 列车进站停稳以后，和车门同时打开 | 列车进站停稳以后，列车的车门和屏蔽门会同时打开
-- 列车还没进站就打开 ~opposite
+- 列车还没有进站的时候，屏蔽门就提前一直打开着 ~opposite
 - 一直开着 ~opposite
 ?2 第三段用“第一”“第二”“第三”来说明，有什么好处？ | What is good in “first, second, third”?
 ≈ 条理清楚，一条一条地说明屏蔽门的作用 | 屏蔽门的作用主要有三点 | 第一，安全 | 第三，安静
-- 说明三点一样重要，可以随便调换 ~sense
+- 说明这三点作用一样重要，所以它们的顺序可以随便调换 ~sense
 - 说明屏蔽门有三道 ~face
 ?2 “可以节省三成左右的空调用电”中，“左右”能不能去掉？ | Can 左右 be dropped?
 ≈ 不能，这是测算出的大概数字，“左右”使说明更准确 | 据测算，可以节省三成左右的空调用电
 % “据测算”说明这个数是算出来的，不同的车站、不同的季节，节省的电不会正好是三成。用“左右”，表示是个大约的数，说得更准确；去掉了，就成了一个说死的数。 | “据测算” shows the figure is estimated, and stations and seasons will not save exactly three tenths. 左右 marks it as rough and keeps it accurate; without it the figure is fixed.
-- 能，去掉后更简洁 ~sense
+- 能，去掉以后句子更简洁，意思也一点都不会改变，说得一样准确 ~sense
 - 能，“左右”是方位词，和用电没有关系 ~sense
 ?2 “它像一道墙”用了什么说明方法？ | What method is “like a wall”?
 ≈ 打比方，形象地说明屏蔽门挡住危险 | 它像一道墙，挡住了人和东西掉下轨道的危险 | 第一，安全
-- 作比较 ~nocompare
+- 作比较，说明屏蔽门比一道真正的墙还要结实得多 ~nocompare
 - 列数字 ~nonumber
 
 # 冻土
@@ -542,27 +542,27 @@ export const EXPOSITORY_7 = `
 修青藏铁路时，工程师们想了很多办法。比如，在路基里插上一根根“热棒”，把地下的热量带走，让冻土保持冻着；又比如，在一些地方架起桥，让铁路从冻土上面“跨”过去。如今，列车在冻土上已经平稳地跑了十多年。
 ?1 什么叫多年冻土？ | What is permafrost?
 = 地下的土一年到头都是冻着的 | 地下的土一年到头都是冻着的，这叫多年冻土
-- 夏天化开、冬天又冻上的土 ~other
+- 夏天化开、冬天又冻上的那一层土 ~other
 - 冻在冰箱里的土 ~literal
 ?1 冻土为什么给修路带来难题？ | Why is permafrost hard to build on?
 ≈ 活动层夏天化开下沉，冬天冻住鼓起，路面很快就坏 | 夏天，活动层化开，地面变软、下沉 | 冬天又冻住，地面鼓起来
-- 冻土太硬，挖不动 ~unsaid
+- 冻土太硬太硬了，工人们怎么挖也挖不动，没办法铺铁轨 ~unsaid
 - 高原上没有修路的工人 ~unsaid
 ?1 修青藏铁路时用了哪些办法对付冻土？ | What answers were found?
 = 插“热棒”带走热量，架桥让铁路跨过去 | 在路基里插上一根根“热棒” | 在一些地方架起桥
 - 把冻土全部挖走 ~unsaid
-- 在冻土上烧火让它化开 ~opposite
+- 在冻土上烧火，让它全部化开以后再修路 ~opposite
 ?2 把冻土比作“冰冻蛋糕”，有什么作用？ | What does the frozen cake do?
 ≈ 打比方，形象地说明冻土分上下两层 | 冻土的样子像一块大大的“冰冻蛋糕” | 最上面一层 | 下面的一层
-- 说明冻土可以吃 ~face
+- 说明冻土和冰冻蛋糕一样，又甜又凉，可以拿来吃 ~face
 - 列数字，说明冻土有多厚 ~nonumber
 ?2 第四段用“比如”“又比如”，用了什么说明方法？ | What method do “for instance” and “or again” mark?
 ≈ 举例子，具体说明工程师怎样克服冻土难题 | 比如，在路基里插上一根根“热棒” | 又比如，在一些地方架起桥
-- 分类别 ~nokinds
+- 分类别，把冻土分成几种不同的类型，一种一种地来说明 ~nokinds
 - 下定义 ~nodefine
 ?2 “让铁路从冻土上面‘跨’过去”中，“跨”为什么加引号？ | Why is 跨 in quotation marks?
 ≈ 把铁路当作人来写，形象地说明铁路架在桥上，不压在冻土上 | 让铁路从冻土上面“跨”过去 | 在一些地方架起桥
-- 表示铁路真的会迈腿 ~face
+- 表示铁路真的会像人一样迈开两条腿，从冻土上面一步一步地跨过去 ~face
 - 表示引用别人的话 ~nocite
 
 # 啄木鸟
@@ -573,15 +573,15 @@ export const EXPOSITORY_7 = `
 一对啄木鸟，可以保护几十亩的树林。
 ?1 本文介绍了啄木鸟的哪些特点？ | Which features of the woodpecker are given?
 ≈ 嘴尖硬、舌头细长有倒钩、头不怕震 | 啄木鸟的嘴又尖又硬 | 它的舌头很特别 | 它的头骨里有一层像海绵一样的骨头
-- 羽毛五颜六色 ~unsaid
+- 羽毛五颜六色，非常好看，尾巴很长 ~unsaid
 - 叫声很好听 ~unsaid
 ?1 啄木鸟怎样知道树里有虫？ | How does it know a grub is there?
 = 用嘴敲树干，听到里面空空的声音 | 听到里面空空的声音，就知道有虫
-- 用眼睛看到树里的虫 ~unsaid
+- 用眼睛仔细看到树皮里面藏着的虫 ~unsaid
 - 闻到虫子的气味 ~unsaid
 ?1 啄木鸟的头为什么不会震坏？ | Why is its head not shaken to pieces?
 = 头骨里有能减轻震动的骨头，脑子和头骨之间空隙很小 | 能减轻震动 | 它的脑子和头骨之间空隙很小
-- 它敲得很轻 ~opposite
+- 它敲得很轻很轻，一点也不用力，所以它的头一点也不会被震坏 ~opposite
 - 它一天只敲一下 ~opposite
 ?2 “像一把凿子”用了什么说明方法？ | What method is “like a chisel”?
 ≈ 打比方 | 啄木鸟的嘴又尖又硬，像一把凿子
@@ -590,11 +590,11 @@ export const EXPOSITORY_7 = `
 - 分类别 ~nokinds
 ?2 “一秒钟能敲十几下”“能伸出嘴外十几厘米”用了什么说明方法？ | What method are these two sentences?
 ≈ 列数字，具体准确地说明啄木鸟敲得快、舌头长 | 一秒钟能敲十几下 | 能伸出嘴外十几厘米
-- 打比方 ~nolikening
+- 打比方，把啄木鸟的嘴比作锤子，舌头比作钩子 ~nolikening
 - 作比较 ~nocompare
 ?2 第四段先提出“头为什么不会震坏”的问题，有什么作用？ | What does the question opening the fourth paragraph do?
 ≈ 引起读者的兴趣，引出下面的说明 | 啄木鸟的头为什么不会震坏 | 科学家发现
-- 说明科学家也不知道答案 ~opposite
+- 说明科学家也不知道这个问题的答案 ~opposite
 - 说明啄木鸟的头常常震坏 ~opposite
 
 # 雪花
@@ -609,10 +609,10 @@ export const EXPOSITORY_7 = `
 ?1 雪花为什么大多是六角形的？ | Why are most flakes six-sided?
 = 水结成冰的时候，它的小颗粒总是按六角形排列 | 这是因为水结成冰的时候，它的小颗粒总是按六角形排列
 - 云是六角形的 ~unsaid
-- 雪花落下来时被风吹成了六角形 ~unsaid
+- 雪花从天上落下来的时候，被风一吹就吹成了六角形 ~unsaid
 ?1 为什么几乎找不到两片完全一样的雪花？ | Why are no two flakes alike?
 = 每一片经过的地方冷热不同、湿度不同 | 每一片经过的地方冷热不同、湿度不同
-- 雪花是人做出来的 ~unsaid
+- 雪花是人在工厂里做出来的，每一片都不一样 ~unsaid
 - 雪花下得太少了 ~unsaid
 ?2 “雪花是从云里落下来的冰晶”用了什么说明方法？ | What method is the first sentence?
 ≈ 下定义 | 雪花是从云里落下来的冰晶
@@ -621,11 +621,11 @@ export const EXPOSITORY_7 = `
 - 列数字 ~nonumber
 ?2 “有人拍过五千多张雪花的照片，没有发现两张是一样的”用了什么说明方法？有什么作用？ | What method is the five thousand photographs, and to what end?
 ≈ 举例子、列数字，有力地说明雪花各不相同 | 有人拍过五千多张雪花的照片 | 世界上几乎找不到两片完全一样的雪花
-- 打比方，说明雪花像照片 ~nolikening
+- 打比方，说明雪花就像一张张照片一样，每一张都能拍下来 ~nolikening
 - 下定义，说明什么是照片 ~nodefine
 ?2 “世界上几乎找不到两片完全一样的雪花”中的“几乎”能不能去掉？ | Can 几乎 be dropped?
 ≈ 不能，“几乎”表示极少，留有余地，说得更准确 | 世界上几乎找不到两片完全一样的雪花
 % 人们没有看遍世界上所有的雪花，只能说极少有两片一样的。“几乎”给说法留了余地；去掉它，就成了“绝对找不到”，说得太满，不够准确。 | No one has seen every snowflake, so one can only say that two alike are very rare. 几乎 leaves room; without it the claim becomes “none at all”, too absolute to be accurate.
-- 能，去掉后更简洁有力 ~sense
+- 能，去掉以后句子更简洁有力，意思也一点都不会改变 ~sense
 - 能，“几乎”和雪花没有关系 ~sense
 `;

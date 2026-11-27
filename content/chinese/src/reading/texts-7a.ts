@@ -11,31 +11,31 @@ export const NARRATIVE_7 = `
 去年，奶奶走了。我把书包贴在脸上，好像又闻到了那盏台灯下淡淡的肥皂味。
 ?1 本文的线索是什么？ | What is the thread of the text?
 ≈ 蓝布书包 | 我在最底层摸到了一个蓝布书包 | 一个方方正正的书包放在我的床头 | 我把书包贴在脸上
-- 老花镜 ~notthread
+- 奶奶的老花镜 ~notthread
 - 衣柜 ~notthread
 ?1 本文采用了什么记叙顺序？ | In what order is it told?
 ≈ 倒叙：先写现在找到书包，再回忆六年前 | 一下子想起了六年前的那个夏天 | 整理衣柜的时候
 % 文章开头写的是现在整理衣柜时找到书包，接着“一下子想起了六年前的那个夏天”，回过头写奶奶缝书包。先写后来的事，再回头写以前的事，这是倒叙。 | It opens now, finding the bag while tidying, and then “一下子想起了六年前的那个夏天” goes back to Grandma sewing it. Telling the later moment first and then going back is flashback.
-- 顺叙：从上小学一直写到现在 ~notchrono
+- 顺叙：从我上小学的第一天开始，一直按时间写到现在找到书包 ~notchrono
 - 按地点的变换来写 ~wrongorder
 ?1 奶奶缝书包时，穿针为什么要试好几次？ | Why did threading the needle take several tries?
 = 她的手有些抖 | 她的手有些抖，穿针要试好几次
-- 线太粗了 ~unsaid
+- 线太粗了，穿不过针眼 ~unsaid
 - 灯光太暗了 ~unsaid
 ?2 文中详写的是哪一部分？ | Which part is told in detail?
 ≈ 奶奶在灯下缝书包的那个晚上 | 那天晚上，奶奶戴上老花镜 | 一针一针地缝背带 | 后来，我背着它走过了六年
 % 缝书包的那个晚上，作者写了量布、剪布、穿针、缝背带、咬线头，一个动作接一个动作；上学的六年只用“后来，我背着它走过了六年”一句话带过。写得最细的，是那个晚上。 | For the night of sewing the writer gives measuring, cutting, threading, sewing the strap and biting the thread, one action after another; the six years at school get one sentence. The night is told in the most detail.
-- 我背着书包上学的六年 ~notdetailed
+- 我背着这个书包上学的整整六年里发生的事 ~notdetailed
 - 奶奶补书包的经过 ~notdetailed
 ?2 “后来，我背着它走过了六年”为什么只用一句话带过？ | Why are six years given one sentence?
 ≈ 这六年不是文章的重点，重点是奶奶缝书包时对我的爱 | 后来，我背着它走过了六年 | 一针一针地缝背带
 % 文章写书包，是为了写奶奶。缝书包的那一晚最能看出奶奶的爱，所以写得细；上学的六年和这份爱关系不大，一句话带过就够了。 | The bag is written about for Grandma's sake. The night of sewing shows her love best, so it is told closely; the six years at school bear little on it, and one sentence is enough.
-- 作者忘了这六年的事 ~unsaid
+- 作者已经忘了这六年里发生的事，只记得书包，所以只写一句 ~unsaid
 - 这六年里没有发生任何事 ~unsaid
 ?2 “缝几针，就用牙咬一下线头”这个细节表现了什么？ | What does biting the thread show?
 ≈ 奶奶缝得认真，一直缝到半夜，对我充满了爱 | 缝几针，就用牙咬一下线头 | 半夜醒来，灯还亮着
 - 奶奶的牙齿很好 ~face
-- 奶奶家里没有剪刀 ~unsaid
+- 奶奶家里没有剪刀，只好每缝几针就用牙齿把线头咬断 ~unsaid
 
 # 那把伞
 放学的时候，天突然下起了大雨。同学们一个个被家长接走了，我站在教学楼的屋檐下，看着越下越大的雨，心里发慌。
@@ -46,29 +46,29 @@ export const NARRATIVE_7 = `
 从那以后，每次走过校门口，我都会大声地喊一声：“李伯好！”
 ?1 本文围绕什么来写？ | What is the text built around?
 ≈ 一把黑色的旧伞 | 一把黑色的旧伞递到我面前 | 李伯把伞塞进我手里 | 我把伞还给李伯
-- 塑料布 ~notthread
+- 李伯顶在头上的那块塑料布 ~notthread
 - 操场上的雪 ~notthread
 ?1 第三段写“去年冬天”的事，在记叙顺序上叫什么？ | What is the order of the third paragraph called?
 ≈ 插叙：叙述中间插进以前的事 | 去年冬天，李伯扫操场上的雪 | 我愣住了，脸一下子红了 | 快拿着，天黑了路滑
 % 前面写的是放学下雨、李伯递伞，到“去年冬天”却回到了以前的事，写完又接着写李伯把伞塞给我。在叙述中间插进以前的事，再接着往下写，这叫插叙。 | Before it come the rain and the umbrella held out; “去年冬天” goes back to something earlier, and then the story goes on with the umbrella pressed into my hand. Putting an earlier event into the middle of a telling and then going on is an inserted recollection.
-- 倒叙：先写结果再写经过 ~notflashback
+- 倒叙：先写还伞的结果，再回过头来写李伯送伞的经过 ~notflashback
 - 顺叙：按先后接着写下去 ~notchrono
 ?1 李伯自己是怎样回去的？ | How did Li Bo himself go?
 = 把塑料布顶在头上，冲进了雨里 | 自己把塑料布往头上一顶，冲进了雨里
-- 打着另一把伞 ~unsaid
+- 打着另一把伞，慢慢地走回了学校门口的小屋 ~unsaid
 - 等雨停了才走 ~opposite
 ?2 插叙“去年冬天”的事有什么作用？ | What does the recollection of last winter do?
 ≈ 说明我为什么脸红，也更显出李伯的宽厚 | 我愣住了，脸一下子红了 | 他抬头看了我们一眼，什么也没说 | 快拿着，天黑了路滑
-- 介绍冬天操场上的雪景 ~role
+- 介绍去年冬天学校操场上下雪以后的雪景，让文章更美 ~role
 - 说明李伯扫雪扫得很慢 ~role
 ?2 文中详写的是什么？ | What is told in detail?
 ≈ 李伯在雨中递伞、塞伞的经过 | 一把黑色的旧伞递到我面前 | 快拿着，天黑了路滑 | 第二天一早，我把伞还给李伯
 % 递伞写了李伯的话、他湿了一半的头发和手里的塑料布，塞伞写了他的话、动作和冲进雨里的样子；还伞和后来的事，各用几句话就写完了。可见详写的是雨中递伞。 | The umbrella held out comes with his words, his half-wet hair and the plastic sheet, and the umbrella pressed on me with his words, his movements and his dash into the rain; returning it and what came after take a few sentences each. The handing over in the rain is told in detail.
-- 第二天还伞的经过 ~notdetailed
+- 第二天我拿着伞去还给李伯的经过 ~notdetailed
 - 我以后每天向李伯问好 ~notdetailed
 ?2 结尾只用一句话写我后来的变化，为什么？ | Why does one sentence tell how I changed?
 ≈ 一句话点出我的变化就够了，重点在前面的雨中送伞 | 我都会大声地喊一声 | 一把黑色的旧伞递到我面前
-- 作者不再喜欢李伯 ~opposite
+- 作者后来不再喜欢李伯了，所以不想多写他以后的事情 ~opposite
 - 后来李伯离开了学校 ~unsaid
 
 # 跑道上的最后一名
@@ -79,11 +79,11 @@ export const NARRATIVE_7 = `
 我是最后一名。班主任扶着我，说：“你跑完了，这比什么都重要。”
 ?1 本文按什么顺序记叙？ | In what order is it told?
 ≈ 按比赛的先后，一圈一圈地写 | 第一圈，我咬着牙追 | 第二圈 | 第三圈 | 最后一圈
-- 倒叙：先写得了最后一名 ~notflashback
+- 倒叙：先写我最后得了最后一名，再回头写比赛 ~notflashback
 - 插叙：中间回忆以前的比赛 ~notinsert
 ?1 我开始为什么落在了后面？ | Why did I fall behind at the start?
 = 被人挤了一下，摔倒在跑道上 | 我就被人挤了一下，摔倒在跑道上
-- 我故意跑得很慢 ~unsaid
+- 我故意跑得很慢，想留着力气 ~unsaid
 - 我的鞋带开了 ~unsaid
 ?1 最后一圈，看台上的加油声是怎样变化的？ | How did the cheering change on the last lap?
 = 从一个人到全班同学一起喊 | 接着是两个、十个，最后是全班同学一起喊
@@ -91,15 +91,15 @@ export const NARRATIVE_7 = `
 - 一直只有班主任一个人在喊 ~opposite
 ?2 文中写得最详细的是哪一部分？ | Which part is told in the most detail?
 ≈ 最后一圈我在加油声中冲向终点 | 最后一圈，跑道上只剩我一个人了 | 我听见看台上响起了一个声音 | 我不知道哪来的力气，迈开腿冲了过去
-- 我报名参加一千五百米 ~notdetailed
+- 我报名参加一千五百米比赛的经过 ~notdetailed
 - 比赛以后的颁奖 ~never
 ?2 前三圈各用一两句写，这样安排有什么好处？ | What do the brief first three laps do?
 ≈ 一圈比一圈难，为最后一圈蓄势 | 我的腿像灌了铅 | 第一圈，我咬着牙追 | 最后一圈，跑道上只剩我一个人了
-- 说明前三圈不重要，可以不写 ~role
+- 说明前三圈都不重要，跑得怎么样都无所谓，可以不写 ~role
 - 说明我跑得越来越快 ~opposite
 ?2 结尾写出班主任的话，有什么作用？ | What does the teacher's last remark do?
 ≈ 点明中心：坚持跑完比名次更重要 | 你跑完了，这比什么都重要 | 我是最后一名
-- 说明班主任对我很失望 ~opposite
+- 说明班主任对我跑最后一名很失望，在批评我 ~opposite
 - 说明我其实跑了第一名 ~opposite
 
 # 老街的修表铺
@@ -121,20 +121,20 @@ export const NARRATIVE_7 = `
 - 按地点的变换来写 ~wrongorder
 ?1 陈师傅为什么不收钱？ | Why did Master Chen take no money?
 = 我爷爷当年在他那儿修过二十年的表 | 你爷爷当年在我这儿修过二十年的表
-- 修表很容易，用不着收钱 ~unsaid
+- 修表很容易，用不着收钱，几分钟就能修好 ~unsaid
 - 修表铺马上就要关门了 ~other
 ?2 文中详写了什么？ | What is told in detail?
 ≈ 陈师傅用镊子修表的样子 | 陈师傅用细细的镊子 | 他的手很稳，呼吸都放得很轻
-- 我把手表摔在地上 ~notdetailed
+- 我不小心把手表摔在地上的经过 ~notdetailed
 - 修表铺关门的经过 ~notdetailed
 ?2 为什么要详写陈师傅修表？ | Why is the mending told closely?
 ≈ 写出陈师傅手艺精、做事用心，也让结尾的感慨有了根据 | 他的手很稳，呼吸都放得很轻，好像怕吹跑了什么 | 有些东西，是会一直走下去的
 - 介绍手表里面的构造 ~role
-- 说明修表是一件无聊的事 ~misread
+- 说明修表是一件又慢又无聊的事，作者在旁边等得都快要打瞌睡了 ~misread
 ?2 结尾“有些东西，是会一直走下去的”中的“有些东西”指什么？ | What are the things that keep going?
 ≈ 不只是手表，还有陈师傅和爷爷那一代人的情义和认真 | 有些东西，是会一直走下去的 | 你爷爷当年在我这儿修过二十年的表 | 可这块表还在走
 - 只是那块旧手表 ~face
-- 老街上来来往往的行人 ~unsaid
+- 老街上每天来来往往的行人和车辆，他们会一直这样走下去，从来不停 ~unsaid
 
 # 小黑回来了
 小黑是我家的狗，全身乌黑，只有四只爪子是白的。
@@ -144,15 +144,15 @@ export const NARRATIVE_7 = `
 那天晚上，小黑趴在我的床边睡着了。我摸着它的背，觉得家又完整了。
 ?1 本文的线索是什么？ | What is the thread of the text?
 ≈ 小黑的走失和找回 | 小黑吓得挣断绳子跑了 | 小黑缩成一团 | 小黑趴在我的床边睡着了
-- 废车棚 ~notthread
+- 小区后面的废车棚 ~notthread
 - 那一阵雷 ~notthread
 ?1 第一天我们找了哪些地方？ | Where did we search on the first day?
 = 从楼下找到菜市场，又找到河边 | 我和爸爸从楼下找到菜市场，又从菜市场找到河边
-- 废车棚和旧三轮车底下 ~other
+- 废车棚和旧三轮车底下，还有小区的花坛里 ~other
 - 学校和公园 ~unsaid
 ?1 本文是按什么顺序记叙的？ | In what order is it told?
 ≈ 顺叙：按事情发生的先后，从走失写到找回 | 星期六下午，打了一阵雷 | 第二天天刚亮，我又出了门 | 那天晚上，小黑趴在我的床边睡着了
-- 倒叙 ~notflashback
+- 倒叙：先写找到小黑，再回头写它是怎样走失的 ~notflashback
 - 插叙 ~notinsert
 ?2 文中哪一部分写得最详细？ | Which part is told in the most detail?
 ≈ 在废车棚找到小黑 | 走到小区后面的废车棚 | 往一辆旧三轮车底下一看 | 把脑袋拱进我的怀里
@@ -160,11 +160,11 @@ export const NARRATIVE_7 = `
 - 晚上小黑在床边睡觉 ~notdetailed
 ?2 “爸爸给它剪断了铁丝，妈妈给它洗了个热水澡”为什么写得简略？ | Why is the care at home told briefly?
 ≈ 这些不是重点，重点是我找到小黑时的情景和心情 | 爸爸给它剪断了铁丝 | 一双亮亮的眼睛正望着我
-- 爸爸妈妈不喜欢小黑 ~unsaid
+- 爸爸妈妈不喜欢小黑，不愿意帮它，所以作者写得很少 ~unsaid
 - 铁丝很容易剪断 ~unsaid
 ?2 “晚饭我一口也吃不下，饭碗端起来又放下”这一细节表现了什么？ | What does the untouched supper show?
 ≈ 我找不到小黑时的着急和难过 | 晚饭我一口也吃不下，饭碗端起来又放下 | 喊哑了嗓子，也没有它的影子
-- 晚饭做得不好吃 ~face
+- 晚饭做得不好吃，饭菜太咸了 ~face
 - 我生病了 ~unsaid
 
 # 外公的二胡
@@ -188,16 +188,16 @@ export const NARRATIVE_7 = `
 - 顺叙 ~notchrono
 ?2 插叙小时候听外公拉二胡，有什么作用？ | What does the recollection do?
 ≈ 写出我和外公的感情，也说明我为什么下决心学二胡 | 外公说，等我长大了，就教我拉 | 我抱着二胡，心里暗暗下了决心
-- 介绍二胡是怎样做成的 ~role
+- 介绍二胡是怎样一步一步做成的，用的是什么木头和什么样的琴弦 ~role
 - 说明外公的院子很大 ~role
 ?2 文中详写的是什么？ | What is told in detail?
 ≈ 小时候夏夜听外公拉二胡的情景 | 吃过晚饭，外公就搬一把竹椅坐在树下 | 琴声一会儿像流水 | 可是，还没等我长大，外公就病倒了
 % 夏夜听琴写了老槐树、竹椅、外公拉琴的样子、琴声和数星星；外公病倒只用了一句话。详写的是夏夜听琴。 | The summer night has the old tree, the bamboo chair, Grandpa playing, the music and the counted stars; his illness takes one sentence. The summer night is told in detail.
-- 外公生病的经过 ~notdetailed
+- 外公生病住院、看病吃药的经过 ~notdetailed
 - 我学会拉一支曲子的经过 ~never
 ?2 “可是，还没等我长大，外公就病倒了”为什么只用一句话？ | Why does Grandpa's illness get one sentence?
 ≈ 一句话带过，把难过藏在里面，文章的重点是琴声和我的决心 | 还没等我长大，外公就病倒了 | 我抱着二胡，心里暗暗下了决心
-- 作者一点也不难过 ~misread
+- 作者一点也不难过，外公生病和他没有什么关系，所以一句带过 ~misread
 - 外公的病很快就好了 ~unsaid
 
 # 第一次主持班会
@@ -210,15 +210,15 @@ export const NARRATIVE_7 = `
 ?1 本文以什么为线索？ | What thread runs through the text?
 ≈ 我第一次主持班会时心情的变化 | 我的心一下子提到了嗓子眼 | 我的脸烫得像火烧 | 我觉得自己的脚步轻快极了
 % 从“心一下子提到了嗓子眼”的紧张，到说错话时“脸烫得像火烧”，再到最后“脚步轻快极了”，文章一路写的是我心情的变化，各部分都由它串起来。 | From the tension of the heart in the throat, through the burning face at the slip, to the light steps at the end, the text follows how my feelings change, and that joins its parts.
-- 主持稿的小卡片 ~notthread
+- 写着主持稿的那几张小卡片和上面的字 ~notthread
 - 第三组的节目 ~notthread
 ?1 我把哪句话说错了？ | Which line did I get wrong?
 = 把“下面请第三组表演”说成了“下面请第三组下课” | 我就把“下面请第三组表演”说成了“下面请第三组下课”
-- 把小雨的名字念错了 ~unsaid
+- 把小雨的名字念错了，念成了另一个同学的名字，大家都笑了起来 ~unsaid
 - 忘了说“班会开始” ~unsaid
 ?1 说错话以后，我是怎样接下去的？ | How did I go on after the slip?
 = 笑着说那就把节目演得精彩一点，早点下课 | 那我们就把节目演得精彩一点，早点下课
-- 向大家道歉，然后走下了讲台 ~opposite
+- 向大家道歉说自己说错了，然后红着脸走下了讲台 ~opposite
 - 请班主任上来替我主持 ~unsaid
 ?2 文中详写的是哪一部分？ | Which part is told in detail?
 ≈ 班会上说错话和接话的经过 | 刚念了两句 | 教室里一下子哄堂大笑 | 我深吸一口气，也笑了
@@ -226,11 +226,11 @@ export const NARRATIVE_7 = `
 - 后面的节目一个接一个地演 ~notdetailed
 ?2 “后面的节目一个接一个，我越说越顺”为什么略写？ | Why is the rest of the meeting told briefly?
 ≈ 这部分没有新的波折，重点已经在说错话和接话里写过了 | 后面的节目一个接一个，我越说越顺 | 刚念了两句
-- 后面的节目都取消了 ~opposite
+- 后面的节目都临时取消了，没有什么可写的，所以只写一句 ~opposite
 - 作者不记得后面的节目了 ~unsaid
 ?2 结尾写“夕阳照在走廊上，我觉得自己的脚步轻快极了”有什么作用？ | What does the closing image do?
 ≈ 借景写出我战胜紧张以后的轻松和喜悦 | 我觉得自己的脚步轻快极了 | 主持得不错，那个错，你接得很好
-- 说明那天的天气很好 ~face
+- 说明那天的天气很好，夕阳很美，作者想多看一会儿 ~face
 - 说明我急着回家 ~unsaid
 
 # 赶集
@@ -249,7 +249,7 @@ export const NARRATIVE_7 = `
 - 菜摊、糖果店、书店 ~unsaid
 ?1 奶奶在菜摊做了什么？ | What did Grandma do at the vegetable stall?
 = 挑了两棵白菜，又和大婶聊家常 | 奶奶挑了两棵白菜，又跟卖菜的大婶聊了好一会儿家常
-- 买了一把镰刀 ~unsaid
+- 买了一把新镰刀和一个竹篮子，又买了几斤肉 ~unsaid
 - 给我买了一只糖公鸡 ~other
 ?2 文中详写的是什么？ | What is told in detail?
 ≈ 老爷爷吹糖人 | 他从锅里挑起一小团糖稀 | 用手指捏、拉、掐 | 往前走是铁匠铺
@@ -258,11 +258,11 @@ export const NARRATIVE_7 = `
 - 路上挤满了人 ~notdetailed
 ?2 作者为什么要详写吹糖人？ | Why is the sugar blowing told closely?
 ≈ 这是赶集中最吸引我的事，详写它最能写出赶集的乐趣 | 孩子们“哇”地叫起来 | 舍不得吃一口 | 他一边吹，一边用手指捏、拉、掐
-- 作者想学吹糖人 ~unsaid
+- 作者自己也想学吹糖人，以后好去集上摆个摊子卖糖人 ~unsaid
 - 糖人是集上最便宜的东西 ~unsaid
 ?2 结尾把糖公鸡比作“一块会发光的琥珀”，表达了什么？ | What does the amber likeness express?
 ≈ 我对糖公鸡的喜爱和赶集的快乐 | 像一块会发光的琥珀 | 舍不得吃一口
-- 糖公鸡已经化了 ~face
+- 糖公鸡已经慢慢化了，变得像一块黄黄的琥珀 ~face
 - 我想把糖公鸡卖掉 ~unsaid
 
 # 一百二十级台阶
@@ -273,11 +273,11 @@ export const NARRATIVE_7 = `
 现在，每个周末，我们都一起去爬那一百二十级台阶。妈妈走在前面，我跟在后面，谁也不用再数了。
 ?1 本文的线索是什么？ | What is the thread of the text?
 ≈ 一百二十级台阶 | 回头望着那一百二十级台阶 | 一共一百二十级 | 我们都一起去爬那一百二十级台阶
-- 山顶的亭子 ~notthread
+- 山顶上的那座小亭子 ~notthread
 - 客厅里的沙发 ~notthread
 ?1 文章开头写的是哪一天的情景？ | Which day does the opening show?
 ≈ 妈妈第一次走到山顶的那天 | 我真的上来了 | 她第一次走到了山顶
-- 妈妈做手术的那天 ~elsewhere
+- 妈妈在医院里做手术的那天 ~elsewhere
 - 妈妈第一次爬台阶的那天 ~elsewhere
 ?1 本文采用了什么记叙顺序？ | In what order is it told?
 ≈ 倒叙 | 妈妈站在山顶的亭子边 | 半年前，妈妈的膝盖做了手术
@@ -286,15 +286,15 @@ export const NARRATIVE_7 = `
 - 按地点的变换来写 ~wrongorder
 ?2 文中详写的是哪一部分？ | Which part is told in detail?
 ≈ 妈妈刚开始练爬台阶时的艰难 | 第一天，她只上了五级 | 她踩空了一下 | 三个月后，她能上到一半
-- 三个月以后的练习 ~notdetailed
+- 三个月以后妈妈天天练习的经过 ~notdetailed
 - 做手术的经过 ~notdetailed
 ?2 “三个月后，她能上到一半；又过了两个月，她第一次走到了山顶”为什么写得很简略？ | Why are five months told so briefly?
 ≈ 用时间一带而过，写出坚持的漫长，重点放在开头的艰难上 | 三个月后，她能上到一半 | 第一天，她只上了五级
-- 这几个月里妈妈没有练习 ~opposite
+- 这几个月里妈妈其实一直没有练习，没有什么可写的，所以写得很少 ~opposite
 - 作者觉得爬山很无聊 ~unsaid
 ?2 结尾“谁也不用再数了”是什么意思？ | What does “no one needs to count now” mean?
 ≈ 妈妈已经能稳稳地走完台阶，不再需要我扶着她一级一级地数了 | 谁也不用再数了 | 我扶着她的胳膊，一级一级地数
-- 我们忘了台阶有多少级 ~face
+- 我们都忘了这条路上的台阶一共有多少级，谁也不想再去一级一级地数了 ~face
 - 山上的台阶被拆掉了 ~unsaid
 
 # 雪地里的脚印
@@ -313,19 +313,19 @@ export const NARRATIVE_7 = `
 - 顺叙 ~notchrono
 ?1 公交站旁的雪是怎么没的？ | What became of the snow at the stop?
 = 被人用铁锹铲开了 | 雪被人用铁锹铲开了一大片
-- 自己化掉了 ~unsaid
+- 太阳一出来，自己就化掉了 ~unsaid
 - 被风吹走了 ~unsaid
 ?2 本文详写的是什么？ | What is told in detail?
 ≈ 我踩着脚印走、发现爸爸手套的经过 | 我踩着那些脚印往前走 | 铁锹的木柄上，搭着一副旧手套 | 那是爸爸的手套，我认得
-- 我上初中以后一个人上学 ~notdetailed
+- 我上了初中以后，每天一个人走路去上学的经过 ~notdetailed
 - 爸爸早起铲雪的经过 ~notdetailed
 ?2 文章为什么不直接写爸爸铲雪，只写脚印和手套？ | Why only the footprints and the gloves?
 ≈ 让读者和我一起从脚印、手套里发现是爸爸，含蓄地写出父爱 | 那是爸爸的手套，我认得 | 脚印一个接一个，正好是我一步的距离 | 心里暖暖的，又有点酸
-- 作者不知道是谁铲的雪 ~opposite
+- 作者自己也不知道是谁铲的雪，所以没办法直接写爸爸早起铲雪的经过 ~opposite
 - 爸爸不想让我知道他去过公交站 ~unsaid
 ?2 插叙小时候踩着爸爸脚印走的事，有什么作用？ | What does the recollection do?
 ≈ 说明脚印为什么“正好是我一步的距离”，也引出我对爸爸的愧疚 | 他总是故意把步子迈得很小 | 正好是我一步的距离 | 嫌他啰嗦
-- 说明小时候下雪很多 ~role
+- 说明小时候冬天下雪很多，每年都有很厚很厚的雪，路很难走，我常常摔跤 ~role
 - 介绍爸爸的工作 ~role
 `;
 
@@ -354,15 +354,15 @@ export const DESCRIPTION_7 = `
 - 外貌描写 ~nolooks
 ?2 开头的环境描写有什么作用？ | What does the opening description of the weather do?
 ≈ 写出天气的寒冷，衬托老人卖红薯的辛苦和红薯带来的温暖 | 北风卷着雪粒 | 脸冻得通红 | 手心是热的，心里也是热的
-- 说明那天的雪景很美 ~misread
+- 说明那天的雪景很美，到处白茫茫的，让人看了心里很舒服 ~misread
 - 和文中的人物没有关系 ~role
 ?2 老人挑了一个更大的，又送一个小的，这些动作表现了什么？ | What do the bigger choice and the gift show?
 ≈ 老人厚道、心善，处处替买红薯的人着想 | 又换了一个更大的 | 这个烤焦了一点，送你，路上暖手
-- 老人想多卖一些钱 ~misread
+- 老人想多卖一些钱，所以挑大的给人，再送小的拉住客人 ~misread
 - 老人不会挑红薯 ~sense
 ?2 结尾把老人比作“一尊小小的雕像”，有什么效果？ | What does the likeness to a statue do?
 ≈ 写出老人在寒风里一动不动守着炉子的样子，让人又敬佩又心疼 | 像一尊小小的雕像 | 老人又缩着身子坐回了炉子旁边
-- 说明老人是石头做的 ~face
+- 说明老人是石头做的，一动也不动，像一尊雕像一样一直站在街边的炉子旁 ~face
 - 说明老人生气了 ~unsaid
 
 # 数学考试
@@ -388,15 +388,15 @@ export const DESCRIPTION_7 = `
 - 外貌描写 ~nolooks
 ?2 “教室里静极了……”这句环境描写有什么作用？ | What does the silent room do?
 ≈ 用安静衬托我心里的紧张和慌乱 | 教室里静极了 | 我的手心开始冒汗 | 我越想越慌
-- 说明同学们都不会做题 ~unsaid
+- 说明同学们都不会做这道题，大家都不敢出声 ~unsaid
 - 说明教室里没有人 ~opposite
 ?2 文中几处心理描写，写出了我怎样的心情变化？ | How do my feelings change through the thoughts shown?
 ≈ 从慌张到冷静，再到解出题的兴奋 | 我越想越慌 | 我的心慢慢静了 | 心也跟着跳了起来
-- 从高兴到失望 ~misread
+- 从高兴到失望，最后变得很难过、很伤心 ~misread
 - 从头到尾一直很平静 ~opposite
 ?2 “一个三角形一下子跳了出来”中的“跳”字有什么表达效果？ | What does 跳 do in “a triangle jumped out”?
 ≈ 写出三角形突然被看出来，也写出我想通时的惊喜 | 一个三角形一下子跳了出来 | 心也跟着跳了起来
-- 三角形真的从纸上跳了起来 ~literal
+- 三角形真的从纸上跳了起来，把我吓了一跳，我很惊讶 ~literal
 - 说明我把线画错了 ~unsaid
 
 # 最后一投
@@ -419,19 +419,19 @@ export const DESCRIPTION_7 = `
 ?1 第三段写啦啦队和小胖，是从哪个方面写投篮前的紧张的？ | How does the third paragraph show the tension?
 ≈ 侧面描写：通过旁人的反应来写 | 啦啦队的女生们停下了挥动的彩带 | 连手里的矿泉水瓶被捏扁了都没发觉
 % 这一段没有写阿杰，而是写场边的人：彩带停了，小胖把瓶子捏扁了都不知道。用旁人的样子来表现场上的紧张，这是侧面描写。 | This paragraph leaves A Jie aside and shows the people round the court: the streamers stop, and Xiaopang crushes his bottle without noticing. Showing the tension through others is indirect description.
-- 正面写阿杰的动作 ~who
+- 正面描写：直接写阿杰投篮的动作 ~who
 - 写阿杰心里怎么想 ~nothought
 ?2 “嘴唇抿得紧紧的”表现了阿杰怎样的心情？ | What do the pressed lips show?
 ≈ 紧张又专注，下定决心要投进 | 嘴唇抿得紧紧的 | 抬头看了一眼篮筐
-- 他很生气 ~misread
+- 他很生气，在和对方队员赌气 ~misread
 - 他不想投这个球 ~unsaid
 ?2 第三段的侧面描写有什么作用？ | What does the indirect description do?
 ≈ 用场边观众的反应衬托出最后一投时的紧张气氛 | 场边一下子安静了 | 连手里的矿泉水瓶被捏扁了都没发觉
-- 介绍啦啦队的表演 ~role
+- 介绍啦啦队都表演了哪些节目，跳得好不好看，小胖为什么想喝水 ~role
 - 说明小胖想喝水 ~face
 ?2 结尾阿杰“愣了一下，才咧开嘴笑了”，写出了什么？ | What does his pause before smiling show?
 ≈ 他自己都没想到会投进，愣了一下才反应过来，满心惊喜 | 球进了 | 愣了一下，才咧开嘴笑了
-- 他投丢了这个球 ~opposite
+- 他投丢了这个球，愣了一下，才不好意思地笑了，心里很难过 ~opposite
 - 他觉得比赛很无聊 ~misread
 
 # 雨中荷塘
@@ -451,19 +451,19 @@ export const DESCRIPTION_7 = `
 - 荷叶上的青蛙 ~narrow
 ?1 第二段写荷叶上的水珠，是动态描写还是静态描写？ | Is the second paragraph moving or still?
 ≈ 动态描写：写水珠滚动、倒进塘里 | 滚来滚去 | 水珠全倒进了塘里
-- 静态描写：写水珠一动不动 ~opposite
+- 静态描写：写水珠一动不动地停在荷叶上 ~opposite
 - 心理描写 ~nothought
 ?2 “叶子承不住了，身子一歪……”把荷叶当作人来写，有什么效果？ | What does writing the leaf as a person do?
 ≈ 写得生动形象，让人看到荷叶倒水又弹起的样子 | 叶子承不住了，身子一歪 | 叶子又弹了回来，轻轻地摇着
-- 说明荷叶被雨打坏了 ~opposite
+- 说明荷叶被大雨打坏了，叶子都歪倒在水里，再也起不来了 ~opposite
 - 说明荷叶会说话 ~face
 ?2 “整个荷塘只有雨声，却让人觉得格外安静”，这样写有什么作用？ | What does “only the rain, yet so quiet” do?
 ≈ 以声写静，用雨声衬托荷塘的宁静 | 整个荷塘只有雨声，却让人觉得格外安静 | 一动不动，好像在听雨
-- 说明雨下得很大，非常吵 ~opposite
+- 说明雨下得很大，雨声非常吵，整个荷塘一点也不安静 ~opposite
 - 说明作者的耳朵不好 ~sense
 ?2 结尾“我站了很久，舍不得走”表达了什么？ | What does the last line express?
 ≈ 我对雨中荷塘的喜爱和陶醉 | 我站了很久，舍不得走 | 比晴天里更干净了
-- 我在等雨停 ~unsaid
+- 我在等雨停了再走，因为没有带伞 ~unsaid
 - 我迷路了 ~unsaid
 
 # 爷爷的手
@@ -489,7 +489,7 @@ export const DESCRIPTION_7 = `
 - 心理描写 ~nothought
 ?2 第一段把爷爷的手写得那么粗糙，有什么作用？ | What does the roughness of the hands do?
 ≈ 写出爷爷一辈子劳动的辛苦，也和后面动作的轻柔形成对比 | 硬得像一块树皮 | 他的动作那么轻，好像怕把我碰碎了
-- 说明爷爷不爱干净 ~misread
+- 说明爷爷不爱干净，干完活从来不洗手，手上全是脏东西，我很不喜欢 ~misread
 - 说明我一直不喜欢爷爷 ~onepart
 ?2 “好像怕把我碰碎了”表现了什么？ | What does “as if afraid to break me” show?
 ≈ 爷爷照顾我时的小心和疼爱 | 好像怕把我碰碎了 | 把湿毛巾拧干，叠成方块
@@ -497,7 +497,7 @@ export const DESCRIPTION_7 = `
 - 爷爷的手上没有力气 ~unsaid
 ?2 “窗外的知了叫了一夜，爷爷也守了一夜”有什么作用？ | What does the night of cicadas do?
 ≈ 用知了叫了一夜写出夜的漫长，衬托爷爷守护的辛苦 | 窗外的知了叫了一夜，爷爷也守了一夜 | 爷爷靠在椅子上睡着了
-- 说明知了吵得我睡不着 ~unsaid
+- 说明知了吵了一整夜，吵得我睡不着觉，爷爷只好陪着我 ~unsaid
 - 介绍夏天的知了 ~role
 
 # 早市
@@ -519,20 +519,20 @@ export const DESCRIPTION_7 = `
 - 环境描写 ~nosetting
 ?1 最后一段写的是什么？ | What does the last paragraph give?
 ≈ 早市热闹的整体场面 | 整个早市像一锅煮开了的粥 | 吆喝声、讨价声、油锅的“滋滋”声混在一起
-- 小男孩想吃油条 ~narrow
+- 小男孩缠着妈妈想吃油条 ~narrow
 - 鱼摊老板娘的手艺 ~narrow
 ?2 文中写了好几种吆喝，有什么作用？ | What do the several cries do?
 ≈ 写出不同摊主的特点，表现早市的热闹和生气 | 新鲜的黄瓜，刚摘的，还带着刺儿呢 | 推车的老汉把调子拖得长长的 | 整个早市像一锅煮开了的粥
-- 说明早市太吵，让人讨厌 ~misread
+- 说明早市太吵太乱，让人讨厌，作者一点也不喜欢 ~misread
 - 说明早市的菜很贵 ~unsaid
 ?2 小男孩的话“妈妈，就买一根，好不好？”写出了他怎样的心理？ | What does the boy's plea show of his mind?
 ≈ 很想吃油条，又怕妈妈不答应 | 就买一根，好不好 | 眼睛盯着炸油条的锅，小声说
-- 他不喜欢吃油条 ~opposite
+- 他不喜欢吃油条，想让妈妈买别的 ~opposite
 - 他想帮妈妈提菜 ~unsaid
 ?2 把早市比作“一锅煮开了的粥”，好在哪里？ | What is good in likening it to a pot of boiling porridge?
 ≈ 形象地写出各种声音混在一起、热气腾腾的热闹 | 整个早市像一锅煮开了的粥 | 吆喝声、讨价声、油锅的“滋滋”声混在一起
 - 说明早市上有人卖粥 ~face
-- 说明早市乱糟糟的，没人买东西 ~misread
+- 说明早市乱糟糟的，到处都是人和菜，可是没人买东西 ~misread
 
 # 新来的语文老师
 上课铃响了，一位年轻的女老师走进教室。她个子不高，短头发，戴着一副圆圆的眼镜，眼镜后面的眼睛弯弯的，好像随时都要笑出来。
@@ -554,20 +554,20 @@ export const DESCRIPTION_7 = `
 ?1 “这个老师，好像有点不一样”是什么描写？ | What kind of description is the last thought?
 ≈ 心理描写：写我心里的想法 | 这个老师，好像有点不一样
 % 前面有“我心想”，这句是我心里想的话，这是心理描写。 | It follows “我心想”: these are words I think, and that is describing thought.
-- 外貌描写 ~nolooks
+- 外貌描写：写老师长什么样子 ~nolooks
 - 环境描写 ~nosetting
 ?2 “眼镜后面的眼睛弯弯的，好像随时都要笑出来”表现了老师怎样的特点？ | What does this show of the teacher?
 ≈ 亲切、爱笑 | 好像随时都要笑出来 | 笑眯眯地等着
-- 很严厉 ~misread
+- 很严厉，不爱笑 ~misread
 - 眼睛不好 ~face
 ?2 老师“也不急”，“笑眯眯地等着”，这样写有什么作用？ | What does her calm waiting do?
 ≈ 写出她有耐心，也正好和她讲的“慢”字相合 | 她也不急 | 心里不着急，才能读出味道来
-- 说明她不会讲课 ~misread
+- 说明她不会讲课，上课的时候只会站在讲台上等着学生 ~misread
 - 说明她在生学生的气 ~opposite
 ?2 “小凯红着脸坐下，嘴角却悄悄翘了起来”写出了小凯怎样的心情？ | What does Xiaokai's blush and smile show?
 ≈ 有点害羞，心里却很高兴 | 小凯红着脸坐下，嘴角却悄悄翘了起来 | 说得好
 - 很难过 ~misread
-- 很生气 ~misread
+- 很生气，觉得被大家笑话了 ~misread
 
 # 台风过境
 傍晚，天黑得像锅底。风先是一阵一阵地吹，后来就不停了，呜呜地吼着，像一群野兽在楼外打转。
@@ -577,7 +577,7 @@ export const DESCRIPTION_7 = `
 ?1 第一段主要是什么描写？ | What kind of description is the first paragraph?
 ≈ 环境描写：写天色和风 | 天黑得像锅底
 % 第一段写天色和风声，是人物所处的天气和环境，这是环境描写。 | The first paragraph gives the dark sky and the wind, the weather the people are in: that is describing the setting.
-- 外貌描写 ~nolooks
+- 外貌描写：写人物的样子 ~nolooks
 - 语言描写 ~nospeech
 ?1 “妈妈把窗户关紧，又用胶带在玻璃上贴了一个大大的‘米’字”是什么描写？ | What kind of description is Mother's taping the glass?
 ≈ 动作描写 | 妈妈把窗户关紧
@@ -590,7 +590,7 @@ export const DESCRIPTION_7 = `
 - 雨很快就停了 ~unsaid
 ?2 第二段的环境描写有什么作用？ | What does the second paragraph do?
 ≈ 写出台风的猛烈，营造紧张可怕的气氛 | 一块广告牌“哐当”一声砸在马路上 | 楼下的大榕树被吹得东倒西歪 | 我抱着小狗缩在沙发上，大气都不敢出
-- 说明榕树长得很高大 ~role
+- 说明窗外的榕树长得很高大，台风也吹不倒它 ~role
 - 写出台风天的美丽 ~misread
 ?2 “我抱着小狗缩在沙发上，大气都不敢出”表现了什么？ | What does huddling on the sofa show?
 ≈ 我很害怕 | 大气都不敢出 | 像一群野兽在楼外打转
@@ -598,7 +598,7 @@ export const DESCRIPTION_7 = `
 - 我感冒了 ~unsaid
 ?2 结尾写物业的叔叔们冒雨清理下水道，有什么作用？ | What does the end, the workers in the rain, do?
 ≈ 在可怕的台风夜里写出人们的担当，让文章有了暖意 | 是物业的叔叔们冒着雨，在清理堵住的下水道 | 我抱着小狗缩在沙发上
-- 说明台风已经完全过去了 ~unsaid
+- 说明台风已经完全过去了，天也晴了，大家都出来干活了 ~unsaid
 - 说明下水道的质量不好 ~role
 
 # 学骑车
@@ -616,24 +616,24 @@ export const DESCRIPTION_7 = `
 ?1 “往前看，别看地！”是什么描写？ | What kind of description is “Look ahead!”?
 ≈ 语言描写：爸爸说的话 | 往前看，别看地
 % 这是爸爸在后面喊出来的话，这是语言描写。 | These are the words Father shouts from behind: that is describing speech.
-- 心理描写 ~nothought
+- 心理描写：写我心里的想法 ~nothought
 - 外貌描写 ~nolooks
 ?1 “路两边的梧桐树一棵一棵往后退”写的是什么？ | What does “the plane trees fell back one by one” give?
 ≈ 我骑快了以后看到的景物 | 路两边的梧桐树一棵一棵往后退 | 我越骑越快
-- 梧桐树真的在往后走 ~face
+- 路两边的梧桐树真的在往后走 ~face
 - 爸爸在往后退 ~who
 ?2 “眼睛只敢盯着前面一米的地面”表现了什么？ | What does staring at the ground a metre ahead show?
 ≈ 刚学骑车时的紧张和害怕 | 眼睛只敢盯着前面一米的地面 | 我心里直打鼓
-- 地上掉了东西 ~unsaid
+- 地上掉了东西，我在低头找 ~unsaid
 - 我很自信 ~misread
 ?2 “心里一下子敞亮了”写出了我怎样的心情？ | What does “my heart cleared at once” show?
 ≈ 学会骑车的兴奋和得意 | 心里一下子敞亮了 | 我会骑了
-- 天一下子变亮了 ~face
+- 天一下子变亮了，太阳出来了 ~face
 - 很害怕 ~misread
 ?2 摔倒了，我为什么还“哈哈大笑起来”？ | Why did I laugh after falling?
 ≈ 我已经学会了骑车，摔一跤也挡不住心里的高兴 | 我却躺在草地上哈哈大笑起来 | 原来他早就松手了 | 我会骑了
 - 我在笑话爸爸 ~who
-- 我摔得一点也不疼 ~unsaid
+- 我摔得一点也不疼，所以觉得很好玩，就哈哈大笑起来了 ~unsaid
 
 # 后台
 演出还有十分钟开始，后台乱成了一团。
@@ -654,18 +654,18 @@ export const DESCRIPTION_7 = `
 - 环境描写 ~nosetting
 ?1 “后台乱成了一团”之后，作者是怎样写出“乱”的？ | How is the disorder shown?
 ≈ 写几个人各自忙乱的样子：化妆、背台词、找帽子 | 后台乱成了一团 | 化妆台前，小美闭着眼睛 | 在角落里一圈一圈地走 | 把道具箱翻了个底朝天
-- 只写王老师一个人 ~who
+- 只写王老师一个人在后台走来走去，帮大家整理东西 ~who
 - 写台下观众的样子 ~unsaid
 ?2 阿明“在角落里一圈一圈地走，嘴里念念有词”表现了什么？ | What does A Ming's pacing and muttering show?
 ≈ 他很紧张，怕忘了台词 | 在角落里一圈一圈地走，嘴里念念有词 | 背的是他唯一的一句台词
-- 他在锻炼身体 ~misread
+- 他在锻炼身体，绕着圈走路 ~misread
 - 他不想演老树 ~unsaid
 ?2 王老师进来后“没有说话”，只帮大家整衣领，这样写有什么作用？ | What does her silent care do?
 ≈ 用安静的动作稳住大家，写出她的细心和对学生的关爱 | 她没有说话，只是挨个儿帮大家整了整衣领 | 后台一下子静了 | 原来帽子早就被她拿去缝好了松掉的耳朵
-- 说明王老师生气了 ~misread
+- 说明王老师在生大家的气，所以一句话也不说，只是低头整衣领 ~misread
 - 说明王老师不会说话 ~face
 ?2 结尾“我们一个跟着一个走上了舞台”说明了什么？ | What does the last line show?
 ≈ 大家已经不慌了，安心地上台演出 | 我们一个跟着一个走上了舞台 | 台下的人，都是来看你们开心的
-- 演出被取消了 ~opposite
+- 演出被临时取消了，大家只好排着队走了 ~opposite
 - 只有我一个人上了台 ~opposite
 `;
