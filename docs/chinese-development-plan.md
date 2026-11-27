@@ -287,13 +287,15 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Done when.** The audit counts passages and prompts and finds no prompt shared and no recitation cue that is not a whole line or sense unit.
 
-### C7.12 Word Topics (S)
+### C7.12 Word Topics (S, done)
 
 **Found.** A topic of ten words shows the same list four times, in its introduction and in each knowledge point, and the same example sentences recur across courses. Some sets gather words that do not share their theme: "Before and After" holds 了, 过, 会, 要 and 住. Wrong options miss the word most easily confused: "next; down" offers 下, 了 and 上午 but not 上. Phrases of levels 7 to 9 are written in pinyin as one word, jiùchénggǎizào, where the rules of Hanyu Pinyin orthography write jiùchéng gǎizào.
 
 **Build.** The list shown once, in the introduction; examples varied by course; sets regrouped by meaning, with function words taught in grammar points; the confusable word of the set offered first; pinyin of phrases written by GB/T 16159.
 
 **Done when.** The audit reports no list repeated in a topic and no example shared between courses, and a test checks the spacing of the pinyin of every phrase.
+
+**Done.** A word, character, idiom, handwriting, connective, rhetoric or punctuation topic now shows its list once, in its introduction or in the one explanation that needs it. The level handwriting topics take a different example character from the native writing topics that write the same characters; a poem's example of a meaning avoids a line another poem shares; Gaokao and level 2 no longer borrow an example of another course. The four sets of level 1 unit 4 are regrouped by meaning, days, clock time, last and next and how often, months and years, and 了, 过, 会, 要 and 住, taught as grammar points in the unit, move to later sets where they are used: 过 with watching, 了 and 要 with the weather, 会 and 住 with talking and doing. A word line may mark the word most often taken for it with ≠, and that word is offered first: 上 against 下, 天 against 周. The pinyin of the 1,154 entries of four characters or more is written by GB/T 16159, jiùchéng gǎizào and yìyáng-dùncuò, names and single terms joined; reading explanations name the rule where a set holds a phrase or an idiom. The audit reports a list repeated within a topic and an example shared between courses, and `tools/audit/src/audit.test.ts` requires none in Chinese; `content/chinese/src/spacing.test.ts` checks the spacing of every entry and `confusable.test.ts` that a marked word is offered.
 
 ### C7.13 One Language for Native Courses (S, done)
 
