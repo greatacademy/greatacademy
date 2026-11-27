@@ -4,7 +4,7 @@ import { Q } from "@ga/subject-math";
 import type { ExamSpec } from "../exam.ts";
 import { curveFigure, cx, ordinal, sg, spec, step, tx, words, worked } from "../exam.ts";
 import { curvePlot, polyFigure, sasPts } from "../exam-figures.ts";
-import { ask } from "./act-exam-kit.ts";
+import { ask, askText, opt } from "./act-exam-kit.ts";
 
 // ACT Math Prep, Functions: notation, logarithms, graphs and their features, sequences and trigonometric functions.
 
@@ -1557,16 +1557,16 @@ export const actExamFunctions: ExamSpec[] = [
         ),
         curvePlot((x) => a * x + b, [-10, 10], [-20, 20]),
       );
-    return ask(
+    return askText(
       rng,
       `The graph of $y = (x - ${k})^2$ is shifted down $${a * a}$ units. What are the $x$-intercepts of the new graph?`,
       `$y = (x - ${k})^2$ 的图像向下平移 $${a * a}$ 个单位。新图像的 $x$ 轴截距是什么？`,
-      `x = ${k - a} \\text{ and } x = ${k + a}`,
+      opt(`x = ${k - a} \\text{ and } x = ${k + a}`),
       [
-        `x = ${k - a * a} \\text{ and } x = ${k + a * a}`,
-        `x = ${-k - a} \\text{ and } x = ${-k + a}`,
-        `x = ${k} \\text{ only}`,
-        `x = ${k + a} \\text{ only}`,
+        opt(`x = ${k - a * a} \\text{ and } x = ${k + a * a}`),
+        opt(`x = ${-k - a} \\text{ and } x = ${-k + a}`),
+        opt(`x = ${k} \\text{ only}`),
+        opt(`x = ${k + a} \\text{ only}`),
       ],
       worked(
         [

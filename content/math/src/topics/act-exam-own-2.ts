@@ -4,7 +4,7 @@ import { Q } from "@ga/subject-math";
 import type { ExamSpec } from "../exam.ts";
 import { cx, par, sg, step, table, tx, words, worked } from "../exam.ts";
 import { curvePlot, lineFigure } from "../exam-figures.ts";
-import { ask } from "./act-exam-kit.ts";
+import { ask, askText, opt } from "./act-exam-kit.ts";
 
 // ACT Math Prep, questions of its own for the topics it shares with SAT Math Prep: quadratics, polynomials, rational and radical equations, models and functions.
 
@@ -93,12 +93,12 @@ export const actOwnAlgebra2: Record<string, ExamSpec["make"]> = {
     const r = rng.int(-9, -1);
     const s = rng.pick([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((v) => v !== -r));
     if (!hard)
-      return ask(
+      return askText(
         rng,
         `The product $${fac(r)}${fac(s)}$ equals $0$ for which values of $x$?`,
         `$x$ 取何值时，乘积 $${fac(r)}${fac(s)}$ 等于 $0$？`,
-        `${r} \\text{ and } ${s}`,
-        [`${-r} \\text{ and } ${-s}`, `${r} \\text{ and } ${-s}`, `${-r} \\text{ and } ${s}`],
+        opt(`${r} \\text{ and } ${s}`),
+        [opt(`${-r} \\text{ and } ${-s}`), opt(`${r} \\text{ and } ${-s}`), opt(`${-r} \\text{ and } ${s}`)],
         worked(
           [
             step(
@@ -968,12 +968,12 @@ export const actOwnAlgebra2: Record<string, ExamSpec["make"]> = {
   "Solving Absolute Value Equations": (rng, hard) => {
     const [a, b, c] = [rng.int(1, 12), rng.int(2, 15), rng.int(2, 5)];
     if (!hard)
-      return ask(
+      return askText(
         rng,
         `What are the solutions of $|x - ${a}| = ${b}$?`,
         `$|x - ${a}| = ${b}$ 的解是什么？`,
-        `${a - b} \\text{ and } ${a + b}`,
-        [`${a + b} \\text{ only}`, `${-a - b} \\text{ and } ${b - a}`, `${a - b} \\text{ only}`],
+        opt(`${a - b} \\text{ and } ${a + b}`),
+        [opt(`${a + b} \\text{ only}`), opt(`${-a - b} \\text{ and } ${b - a}`), opt(`${a - b} \\text{ only}`)],
         worked(
           [
             step(

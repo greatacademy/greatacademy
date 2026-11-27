@@ -4,7 +4,7 @@ import { Q } from "@ga/subject-math";
 import type { ExamSpec } from "../exam.ts";
 import { lowest, spec, step, words, worked } from "../exam.ts";
 import { heightFigure, nestedSquaresFigure, numberLineFigure, polyFigure, rightPts, stripFigure } from "../exam-figures.ts";
-import { ask } from "./act-exam-kit.ts";
+import { ask, askText, opt } from "./act-exam-kit.ts";
 
 // ACT Math Prep, Foundations: arithmetic, fractions, ratios and rates, word problems, and basic data and geometry.
 
@@ -1104,16 +1104,16 @@ export const actExamFoundations: ExamSpec[] = [
     );
     const root = Math.sqrt(v).toFixed(2);
     if (!hard)
-      return ask(
+      return askText(
         rng,
         `The value of $\\sqrt{${v}}$ lies between which two consecutive whole numbers?`,
         `$\\sqrt{${v}}$ 的值在哪两个连续整数之间？`,
-        `${n} \\text{ and } ${n + 1}`,
+        opt(`${n} \\text{ and } ${n + 1}`),
         [
-          `${n - 1} \\text{ and } ${n}`,
-          `${n + 1} \\text{ and } ${n + 2}`,
-          `${n + 2} \\text{ and } ${n + 3}`,
-          `${2 * n} \\text{ and } ${2 * n + 1}`,
+          opt(`${n - 1} \\text{ and } ${n}`),
+          opt(`${n + 1} \\text{ and } ${n + 2}`),
+          opt(`${n + 2} \\text{ and } ${n + 3}`),
+          opt(`${2 * n} \\text{ and } ${2 * n + 1}`),
         ],
         worked(
           [bracket, step("Take square roots", "开平方", `So $${n} < \\sqrt{${v}} < ${n + 1}$.`, `所以 $${n} < \\sqrt{${v}} < ${n + 1}$。`)],
@@ -2727,17 +2727,14 @@ export const actExamFoundations: ExamSpec[] = [
           ],
         ),
       );
-    return ask(
+    // boxes is an option naming full boxes and cookies left, with the same English as before and the units in Chinese.
+    const boxes = (b: number, l: number) => t(`$${b} \\text{ boxes}, ${l} \\text{ left}$`, `装满 $${b}$ 盒，剩 $${l}$ 块`);
+    return askText(
       rng,
       `Cookies are packed in full boxes of $${g}$, and leftover cookies are not boxed. If a bakery has $${n}$ cookies, how many complete boxes can it fill, and how many cookies are left?`,
       `饼干按每盒 $${g}$ 块装满，不足一盒的不装。面包店有 $${n}$ 块饼干，能装满多少盒，剩多少块？`,
-      `${q} \\text{ boxes}, ${r} \\text{ left}`,
-      [
-        `${q + 1} \\text{ boxes}, ${r} \\text{ left}`,
-        `${q} \\text{ boxes}, ${r + 1} \\text{ left}`,
-        `${q + 1} \\text{ boxes}, 0 \\text{ left}`,
-        `${q - 1} \\text{ boxes}, ${r} \\text{ left}`,
-      ],
+      boxes(q, r),
+      [boxes(q + 1, r), boxes(q, r + 1), boxes(q + 1, 0), boxes(q - 1, r)],
       worked(
         [
           divide,

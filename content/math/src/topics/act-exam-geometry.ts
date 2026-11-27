@@ -4237,18 +4237,18 @@ export const actExamGeometry: ExamSpec[] = [
   }),
   spec("Identifying Features of a Solid", "判断立体的特征", ["composite-solids"], (rng, hard) => {
     const n = rng.int(3, 30);
+    // fev is an option naming the counts of faces, edges and vertices, with the same English as before and the units in Chinese.
+    const fev = (f: number, e: number, v: number) =>
+      t(`$${f} \\text{ faces}, ${e} \\text{ edges}, ${v} \\text{ vertices}$`, `$${f}$ 个面，$${e}$ 条棱，$${v}$ 个顶点`);
     if (!hard)
-      return ask(
+      return words(
         rng,
-        `How many faces, edges and vertices does a prism have if its bases are $${n}$-sided polygons?`,
-        `底面是 $${n}$ 边形的棱柱有多少个面、棱和顶点？`,
-        `${n + 2} \\text{ faces}, ${3 * n} \\text{ edges}, ${2 * n} \\text{ vertices}`,
-        [
-          `${n} \\text{ faces}, ${3 * n} \\text{ edges}, ${2 * n} \\text{ vertices}`,
-          `${n + 2} \\text{ faces}, ${2 * n} \\text{ edges}, ${2 * n} \\text{ vertices}`,
-          `${n + 1} \\text{ faces}, ${2 * n} \\text{ edges}, ${n + 1} \\text{ vertices}`,
-          `${n + 2} \\text{ faces}, ${3 * n} \\text{ edges}, ${n} \\text{ vertices}`,
-        ],
+        t(
+          `How many faces, edges and vertices does a prism have if its bases are $${n}$-sided polygons?`,
+          `底面是 $${n}$ 边形的棱柱有多少个面、棱和顶点？`,
+        ),
+        fev(n + 2, 3 * n, 2 * n),
+        [fev(n, 3 * n, 2 * n), fev(n + 2, 2 * n, 2 * n), fev(n + 1, 2 * n, n + 1), fev(n + 2, 3 * n, n)],
         worked(
           [
             step(
@@ -4288,17 +4288,14 @@ export const actExamGeometry: ExamSpec[] = [
           ],
         ),
       );
-    return ask(
+    return words(
       rng,
-      `How many faces, edges and vertices does a pyramid have if its base is ${article(n)} $${n}$-sided polygon?`,
-      `底面是 $${n}$ 边形的棱锥有多少个面、棱和顶点？`,
-      `${n + 1} \\text{ faces}, ${2 * n} \\text{ edges}, ${n + 1} \\text{ vertices}`,
-      [
-        `${n} \\text{ faces}, ${2 * n} \\text{ edges}, ${n + 1} \\text{ vertices}`,
-        `${n + 1} \\text{ faces}, ${3 * n} \\text{ edges}, ${n + 1} \\text{ vertices}`,
-        `${n + 2} \\text{ faces}, ${3 * n} \\text{ edges}, ${2 * n} \\text{ vertices}`,
-        `${n + 1} \\text{ faces}, ${2 * n} \\text{ edges}, ${n} \\text{ vertices}`,
-      ],
+      t(
+        `How many faces, edges and vertices does a pyramid have if its base is ${article(n)} $${n}$-sided polygon?`,
+        `底面是 $${n}$ 边形的棱锥有多少个面、棱和顶点？`,
+      ),
+      fev(n + 1, 2 * n, n + 1),
+      [fev(n, 2 * n, n + 1), fev(n + 1, 3 * n, n + 1), fev(n + 2, 3 * n, 2 * n), fev(n + 1, 2 * n, n)],
       worked(
         [
           step(

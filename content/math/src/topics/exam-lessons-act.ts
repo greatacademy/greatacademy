@@ -3623,6 +3623,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-simplifying-integer-powers": {
+    intro: t(
+      "To multiply powers of the same base, add the exponents: $a^{3} \\cdot a^{4} = a^{7}$.\n\nCheck: at $a = 2$, $8 \\cdot 16 = 128 = 2^{7}$.\n\nIn this lesson we multiply powers and raise products to a power.",
+      "同底数幂相乘，指数相加：$a^{3} \\cdot a^{4} = a^{7}$。\n\n检验：$a = 2$ 时 $8 \\cdot 16 = 128 = 2^{7}$。\n\n本课我们做幂的乘法，以及积的乘方。",
+    ),
+    watch: t(
+      "Add the exponents, do not multiply them: $a^{3} \\cdot a^{4}$ is $a^{7}$, not $a^{12}$.",
+      "指数相加，不是相乘：$a^{3} \\cdot a^{4}$ 是 $a^{7}$，不是 $a^{12}$。",
+    ),
+    hardWatch: t(
+      "A power of a product raises every factor: $(3a^{2})^{2} = 9a^{4}$; the coefficient is squared too, and $(a^{2})^{2} = a^{4}$ multiplies the exponents.",
+      "积的乘方要给每个因数乘方：$(3a^{2})^{2} = 9a^{4}$；系数也要平方，而 $(a^{2})^{2} = a^{4}$ 是指数相乘。",
+    ),
     tip: t(
       "When multiplying powers of the same base, keep the base and add the exponents: $a^3 \\cdot a^4 = a^7$. Multiplying the exponents, as $a^{12}$, is the classic error. Writing each power out as repeated factors shows why adding is right.",
       "同底数幂相乘，底数不变，指数相加：$a^3 \\cdot a^4 = a^7$。把指数相乘得 $a^{12}$ 是典型错误。把每个幂写成重复的因数，就能看出为什么要相加。",
@@ -3633,6 +3645,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-simplifying-negative-exponents": {
+    intro: t(
+      "A negative exponent means a reciprocal: $3^{-2} = \\frac{1}{3^{2}} = \\frac{1}{9}$, so $3^{-2} \\cdot 18 = 2$.\n\nCheck: $3^{2} \\cdot 3^{-2} = 3^{0} = 1$, and $9 \\cdot \\frac{1}{9} = 1$.\n\nIn this lesson we evaluate negative powers and simplify quotients of powers.",
+      "负指数表示倒数：$3^{-2} = \\frac{1}{3^{2}} = \\frac{1}{9}$，所以 $3^{-2} \\cdot 18 = 2$。\n\n检验：$3^{2} \\cdot 3^{-2} = 3^{0} = 1$，而 $9 \\cdot \\frac{1}{9} = 1$。\n\n本课我们求负指数幂的值，并化简幂的商。",
+    ),
+    watch: t(
+      "A negative exponent does not make the number negative: $3^{-2}$ is $\\frac{1}{9}$, not $-9$ or $-6$.",
+      "负指数不会让数变成负数：$3^{-2}$ 是 $\\frac{1}{9}$，不是 $-9$ 或 $-6$。",
+    ),
+    hardWatch: t(
+      "To divide powers, subtract the exponent below from the one above: $\\frac{x^{4}}{x^{9}} = x^{-5} = \\frac{1}{x^{5}}$, not $x^{5}$.",
+      "同底数幂相除，用上面的指数减下面的：$\\frac{x^{4}}{x^{9}} = x^{-5} = \\frac{1}{x^{5}}$，不是 $x^{5}$。",
+    ),
     tip: t(
       "A negative exponent means a reciprocal, not a negative number: $b^{-1} = \\frac{1}{b}$. So $5^{-1} \\cdot 3 = \\frac{3}{5}$. Treating the base as $-5$ gives a negative answer, which is the most frequent error, since the reciprocal of a positive number stays positive.",
       "负指数表示倒数，不是负数：$b^{-1} = \\frac{1}{b}$。所以 $5^{-1} \\cdot 3 = \\frac{3}{5}$。把底数当作 $-5$ 会得到负的答案，这是最常见的错误，因为正数的倒数仍然是正数。",
@@ -3643,6 +3667,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-scientific-notation": {
+    intro: t(
+      "Multiply the leading numbers and add the exponents: $(3 \\times 10^{4})(2 \\times 10^{5}) = 6 \\times 10^{9}$.\n\nCheck: $30{,}000 \\times 200{,}000 = 6{,}000{,}000{,}000$, which has $9$ zeros.\n\nIn this lesson we multiply and divide numbers in scientific notation.",
+      "前面的数相乘，指数相加：$(3 \\times 10^{4})(2 \\times 10^{5}) = 6 \\times 10^{9}$。\n\n检验：$30{,}000 \\times 200{,}000 = 6{,}000{,}000{,}000$，有 $9$ 个零。\n\n本课我们做科学记数法的乘法和除法。",
+    ),
+    watch: t(
+      "Keep the leading number between $1$ and $10$: $(5 \\times 10^{3})(4 \\times 10^{2}) = 20 \\times 10^{5} = 2 \\times 10^{6}$.",
+      "前面的数要在 $1$ 到 $10$ 之间：$(5 \\times 10^{3})(4 \\times 10^{2}) = 20 \\times 10^{5} = 2 \\times 10^{6}$。",
+    ),
+    hardWatch: t(
+      '"How many times" means divide, and dividing subtracts the exponents: $\\frac{8 \\times 10^{9}}{2 \\times 10^{3}} = 4 \\times 10^{6}$.',
+      "“是多少倍”要用除法，相除时指数相减：$\\frac{8 \\times 10^{9}}{2 \\times 10^{3}} = 4 \\times 10^{6}$。",
+    ),
     tip: t(
       "To multiply numbers in scientific notation, multiply the leading parts and add the powers of ten. So $(3 \\times 10^5)(2 \\times 10^6) = 6 \\times 10^{11}$. Multiplying the exponents gives $10^{30}$, a hugely wrong size. Adjust if the leading part reaches $10$.",
       "科学记数法相乘，把前面的数相乘，$10$ 的指数相加。所以 $(3 \\times 10^5)(2 \\times 10^6) = 6 \\times 10^{11}$。把指数相乘得 $10^{30}$，大得离谱。前面的数达到 $10$ 时要调整。",
@@ -3653,6 +3689,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-simplifying-rational-exponents": {
+    intro: t(
+      "The denominator of an exponent is a root: $x^{\\frac{1}{3}} = \\sqrt[3]{x}$, and $8^{\\frac{2}{3}} = (\\sqrt[3]{8})^{2} = 2^{2} = 4$.\n\nCheck: $4^{3} = 64 = 8^{2}$, so $4 = 8^{\\frac{2}{3}}$.\n\nIn this lesson we turn fractional exponents into roots and evaluate them.",
+      "指数的分母表示开方：$x^{\\frac{1}{3}} = \\sqrt[3]{x}$，而 $8^{\\frac{2}{3}} = (\\sqrt[3]{8})^{2} = 2^{2} = 4$。\n\n检验：$4^{3} = 64 = 8^{2}$，所以 $4 = 8^{\\frac{2}{3}}$。\n\n本课我们把分数指数化成根式并求值。",
+    ),
+    watch: t(
+      "Split an improper exponent into a whole part and a fraction: $x^{\\frac{7}{3}} = x^{2} \\cdot x^{\\frac{1}{3}} = x^{2}\\sqrt[3]{x}$.",
+      "假分数指数拆成整数部分和分数部分：$x^{\\frac{7}{3}} = x^{2} \\cdot x^{\\frac{1}{3}} = x^{2}\\sqrt[3]{x}$。",
+    ),
+    hardWatch: t(
+      "Take the root first to keep numbers small: $27^{\\frac{2}{3}} = 3^{2} = 9$; it is not $27 \\cdot \\frac{2}{3} = 18$.",
+      "先开方可以让数小一些：$27^{\\frac{2}{3}} = 3^{2} = 9$；它不是 $27 \\cdot \\frac{2}{3} = 18$。",
+    ),
     tip: t(
       "A fractional exponent has a root in its denominator and a power in its numerator: $x^{\\frac{a}{b}} = \\sqrt[b]{x^a}$. So $x^{\\frac{2}{3}} = \\sqrt[3]{x^2}$. Placing the numerator as the root's index reverses them, and that swap is the error to avoid.",
       "分数指数的分母表示开方，分子表示乘方：$x^{\\frac{a}{b}} = \\sqrt[b]{x^a}$。所以 $x^{\\frac{2}{3}} = \\sqrt[3]{x^2}$。把分子当作根指数就颠倒了，这种对调是要避免的错误。",
@@ -3663,6 +3711,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-powers": {
+    intro: t(
+      "Evaluate each power before adding: $2^{3} + 3^{2} = 8 + 9 = 17$.\n\nCheck: $2^{3} = 2 \\cdot 2 \\cdot 2$ and $3^{2} = 3 \\cdot 3$.\n\nIn this lesson we evaluate powers of whole numbers and of fractions.",
+      "先算每个幂再相加：$2^{3} + 3^{2} = 8 + 9 = 17$。\n\n检验：$2^{3} = 2 \\cdot 2 \\cdot 2$，$3^{2} = 3 \\cdot 3$。\n\n本课我们求整数和分数的幂。",
+    ),
+    watch: t(
+      "A power is repeated multiplication, not multiplication by the exponent: $2^{3} = 8$, not $6$.",
+      "幂是重复相乘，不是乘以指数：$2^{3} = 8$，不是 $6$。",
+    ),
+    hardWatch: t(
+      "A power of a fraction raises the top and the bottom: $\\left(\\frac{2}{5}\\right)^{2} = \\frac{4}{25}$, not $\\frac{4}{5}$.",
+      "分数的乘方，分子分母都要乘方：$\\left(\\frac{2}{5}\\right)^{2} = \\frac{4}{25}$，不是 $\\frac{4}{5}$。",
+    ),
     tip: t(
       "Evaluate each power by itself, then add. So $3^2 + 5^2 = 9 + 25 = 34$. A power means repeated multiplication, so $3^2$ is not $6$. Adding the bases first and then squaring, $(3 + 5)^2$, gives $64$, which is the standard wrong answer.",
       "分别算出每个幂，再相加。所以 $3^2 + 5^2 = 9 + 25 = 34$。幂表示重复相乘，所以 $3^2$ 不是 $6$。先把底数相加再平方，$(3 + 5)^2$ 得 $64$，这是标准的错误答案。",
@@ -3673,6 +3733,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reducing-radical-expressions": {
+    intro: t(
+      "Take out the largest perfect square factor: $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$.\n\nCheck: $(6\\sqrt{2})^{2} = 36 \\cdot 2 = 72$.\n\nIn this lesson we simplify square roots of numbers and of expressions with variables.",
+      "提出最大的完全平方因数：$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$。\n\n检验：$(6\\sqrt{2})^{2} = 36 \\cdot 2 = 72$。\n\n本课我们化简数的平方根，以及含字母式子的平方根。",
+    ),
+    watch: t(
+      "Use the largest square factor, or the root is not fully simplified: $\\sqrt{72} = 2\\sqrt{18}$ still has $\\sqrt{18} = 3\\sqrt{2}$ inside.",
+      "要用最大的平方因数，否则没有化简完：$\\sqrt{72} = 2\\sqrt{18}$ 里的 $\\sqrt{18}$ 还能化成 $3\\sqrt{2}$。",
+    ),
+    hardWatch: t(
+      "For $x > 0$, $\\sqrt{x^{2}} = x$, and the outside coefficient multiplies what comes out: $5\\sqrt{12x^{2}} = 5 \\cdot 2x\\sqrt{3} = 10x\\sqrt{3}$.",
+      "当 $x > 0$ 时 $\\sqrt{x^{2}} = x$，外面的系数要乘上开出来的数：$5\\sqrt{12x^{2}} = 5 \\cdot 2x\\sqrt{3} = 10x\\sqrt{3}$。",
+    ),
     tip: t(
       "To simplify a square root, split out the largest perfect square factor, and take its root: $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$. Using a smaller square, like $4$, leaves more to simplify. Note that the factor remaining inside must be square free in the final form.",
       "化简平方根时，分离出最大的完全平方因数，再开方：$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$。用较小的平方数，如 $4$，还要继续化简。注意最后根号内的因数不能再含平方因数。",
@@ -3683,6 +3755,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-rewriting-radical-sums-and-binomials": {
+    intro: t(
+      "Simplify each root, then add like roots: $\\sqrt{8} + \\sqrt{18} = 2\\sqrt{2} + 3\\sqrt{2} = 5\\sqrt{2}$.\n\nCheck: $(5\\sqrt{2})^{2} = 50$, and $\\sqrt{8} + \\sqrt{18} \\approx 2.83 + 4.24 = 7.07 \\approx \\sqrt{50}$.\n\nIn this lesson we add roots and square binomials that contain a root.",
+      "先化简每个根式，再合并同类根式：$\\sqrt{8} + \\sqrt{18} = 2\\sqrt{2} + 3\\sqrt{2} = 5\\sqrt{2}$。\n\n检验：$(5\\sqrt{2})^{2} = 50$，而 $\\sqrt{8} + \\sqrt{18} \\approx 2.83 + 4.24 = 7.07 \\approx \\sqrt{50}$。\n\n本课我们做根式的加法，以及含根式的二项式的平方。",
+    ),
+    watch: t(
+      "Roots do not add under one sign: $\\sqrt{8} + \\sqrt{18}$ is not $\\sqrt{26}$.",
+      "根式不能合到一个根号下相加：$\\sqrt{8} + \\sqrt{18}$ 不是 $\\sqrt{26}$。",
+    ),
+    hardWatch: t(
+      "Squaring a binomial gives a middle term: $(3 + \\sqrt{2})^{2} = 9 + 6\\sqrt{2} + 2 = 11 + 6\\sqrt{2}$, not $9 + 2$.",
+      "二项式平方有中间项：$(3 + \\sqrt{2})^{2} = 9 + 6\\sqrt{2} + 2 = 11 + 6\\sqrt{2}$，不是 $9 + 2$。",
+    ),
     tip: t(
       "Roots combine only when the number inside matches, so simplify each first, then add the coefficients. So $\\sqrt{12} + \\sqrt{27} = 2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$. Adding the numbers under the root to get $\\sqrt{39}$ is not valid, and it is the option to avoid.",
       "只有根号内的数相同时才能合并，所以先分别化简，再把系数相加。所以 $\\sqrt{12} + \\sqrt{27} = 2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$。把根号内的数相加得 $\\sqrt{39}$ 是错的，这是要避开的选项。",
@@ -3693,6 +3777,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-estimating-roots": {
+    intro: t(
+      "Find the perfect squares on each side: $25 < 30 < 36$, so $5 < \\sqrt{30} < 6$.\n\nCheck: $5.5^{2} = 30.25$, close to $30$ and between $25$ and $36$.\n\nIn this lesson we place square and cube roots between consecutive integers.",
+      "找出两侧的完全平方数：$25 < 30 < 36$，所以 $5 < \\sqrt{30} < 6$。\n\n检验：$5.5^{2} = 30.25$，接近 $30$，在 $25$ 与 $36$ 之间。\n\n本课我们判断平方根和立方根在哪两个相邻整数之间。",
+    ),
+    watch: t(
+      "Compare with squares, not with halves: $\\sqrt{30}$ is about $5.5$, not $15$.",
+      "要与平方数比较，而不是取一半：$\\sqrt{30}$ 约是 $5.5$，不是 $15$。",
+    ),
+    hardWatch: t(
+      "For a cube root, compare with cubes: $125 < 200 < 216$, so $5 < \\sqrt[3]{200} < 6$.",
+      "立方根要与立方数比较：$125 < 200 < 216$，所以 $5 < \\sqrt[3]{200} < 6$。",
+    ),
     tip: t(
       "To bracket a square root, recall consecutive perfect squares and find the pair around the number. Since $16 < 20 < 25$, the value $\\sqrt{20}$ lies between $4$ and $5$. Keep a list of squares in mind through $15^2$, as these estimates come up without a calculator.",
       "要夹逼平方根，想想连续的完全平方数，找出这个数两侧的一对。因为 $16 < 20 < 25$，所以 $\\sqrt{20}$ 在 $4$ 和 $5$ 之间。要记住到 $15^2$ 的平方数，这类估算不用计算器也常会遇到。",
@@ -3703,6 +3799,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-characteristics-of-powers": {
+    intro: t(
+      "For $x < 0$, an even power is positive and an odd power is negative: $(-2)^{4} = 16$ and $(-2)^{3} = -8$.\n\nCheck: each pair of negative factors makes a positive product, and an odd count leaves one negative over.\n\nIn this lesson we decide signs of powers and use the rules of exponents to find values.",
+      "当 $x < 0$ 时，偶次幂是正的，奇次幂是负的：$(-2)^{4} = 16$，$(-2)^{3} = -8$。\n\n检验：每两个负因数的积为正，奇数个时会剩下一个负因数。\n\n本课我们判断幂的符号，并用幂的运算法则求值。",
+    ),
+    watch: t(
+      "A minus sign in front is not part of the base: $-3x^{2}$ is negative for every $x \\ne 0$, while $3x^{2}$ is positive.",
+      "前面的负号不属于底数：对任何 $x \\ne 0$，$-3x^{2}$ 是负的，而 $3x^{2}$ 是正的。",
+    ),
+    hardWatch: t(
+      "Split the power instead of solving for $x$: if $3^{x} = 5$, then $3^{x + 2} = 3^{x} \\cdot 3^{2} = 45$, not $5 + 2$.",
+      "拆开幂，不必求出 $x$：若 $3^{x} = 5$，则 $3^{x + 2} = 3^{x} \\cdot 3^{2} = 45$，不是 $5 + 2$。",
+    ),
     tip: t(
       "For a negative base, an even power is positive and an odd power is negative; a negative coefficient flips the sign again. If $x < 0$: $3x^4$ is positive, $3x^5$ is negative and $-3x^4$ is negative. Check sign rules on an example like $x = -1$ to eliminate options fast.",
       "底数为负时，偶次幂为正，奇次幂为负；负系数再把符号翻转一次。若 $x < 0$：$3x^4$ 为正，$3x^5$ 为负，$-3x^4$ 为负。用 $x = -1$ 这样的例子检验符号规则，可以快速排除选项。",
@@ -3713,6 +3821,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-exponential-equations": {
+    intro: t(
+      "With the same base on both sides, set the exponents equal: $3^{2x + 1} = 3^{9}$ gives $2x + 1 = 9$, so $x = 4$.\n\nCheck: $2(4) + 1 = 9$.\n\nIn this lesson we solve equations with the unknown in an exponent.",
+      "两边底数相同时，令指数相等：$3^{2x + 1} = 3^{9}$ 得 $2x + 1 = 9$，所以 $x = 4$。\n\n检验：$2(4) + 1 = 9$。\n\n本课我们解未知数在指数上的方程。",
+    ),
+    watch: t(
+      "Set the exponents equal only when the bases match; then solve the linear equation fully: $2x + 1 = 9$ gives $x = 4$, not $x = 8$.",
+      "只有底数相同才能令指数相等；然后把一次方程解完：$2x + 1 = 9$ 得 $x = 4$，不是 $x = 8$。",
+    ),
+    hardWatch: t(
+      "Rewrite the bases first: $9^{x} = 3^{2x}$, so $9^{x} = 3^{10}$ gives $2x = 10$ and $x = 5$.",
+      "先统一底数：$9^{x} = 3^{2x}$，所以 $9^{x} = 3^{10}$ 得 $2x = 10$，$x = 5$。",
+    ),
     tip: t(
       "If two powers of the same base are equal, their exponents are equal, so drop the base and solve the linear equation. For $3^{4x - 2} = 3^{10}$: $4x - 2 = 10$, so $x = 3$. Do not divide by the base, since it is only the exponents that remain to compare.",
       "同底数的两个幂相等，指数就相等，所以去掉底数解线性方程。对 $3^{4x - 2} = 3^{10}$：$4x - 2 = 10$，所以 $x = 3$。不要除以底数，因为只需比较指数。",
@@ -3723,6 +3843,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-greatest-common-factor": {
+    intro: t(
+      "List the factors or use primes: $24 = 2^{3} \\cdot 3$ and $36 = 2^{2} \\cdot 3^{2}$, so the GCF is $2^{2} \\cdot 3 = 12$.\n\nCheck: $24 \\div 12 = 2$ and $36 \\div 12 = 3$, and $2$ and $3$ share no factor.\n\nIn this lesson we find greatest common factors, also in word problems about equal groups.",
+      "列出因数或分解质因数：$24 = 2^{3} \\cdot 3$，$36 = 2^{2} \\cdot 3^{2}$，最大公因数是 $2^{2} \\cdot 3 = 12$。\n\n检验：$24 \\div 12 = 2$，$36 \\div 12 = 3$，$2$ 和 $3$ 没有公因数。\n\n本课我们求最大公因数，包括平均分组的应用题。",
+    ),
+    watch: t(
+      "A common factor is not always the greatest: $6$ divides $24$ and $36$, but $12$ does too.",
+      "公因数不一定是最大的：$6$ 能整除 $24$ 和 $36$，但 $12$ 也能。",
+    ),
+    hardWatch: t(
+      "Identical groups with nothing left over call for the GCF, not the LCM: $24$ and $36$ items make at most $12$ kits.",
+      "分成相同的组且没有剩余，要用最大公因数而不是最小公倍数：$24$ 件和 $36$ 件最多分成 $12$ 份。",
+    ),
     tip: t(
       "Factor both numbers into primes, then multiply the primes they share, each to its smaller power. Since $20 = 2^2 \\cdot 5$ and $70 = 2 \\cdot 5 \\cdot 7$, the greatest common factor is $2 \\cdot 5 = 10$. Stopping at a smaller shared factor, or taking a multiple of the two, gives wrong options.",
       "把两个数分解成质因数，再把共有的质因数相乘，每个取较小的次数。因为 $20 = 2^2 \\cdot 5$，$70 = 2 \\cdot 5 \\cdot 7$，最大公因数是 $2 \\cdot 5 = 10$。停在较小的公因数上，或者取两数的倍数，都是错误选项。",
@@ -3733,6 +3865,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-divisibility-conditions": {
+    intro: t(
+      "A number is divisible by $6$ when it is even and its digit sum is divisible by $3$: $234$ is even and $2 + 3 + 4 = 9$.\n\nCheck: $234 \\div 6 = 39$.\n\nIn this lesson we use the digit tests for $2$, $3$, $5$, $6$ and $9$.",
+      "一个数能被 $6$ 整除，要求它是偶数且各位数字之和能被 $3$ 整除：$234$ 是偶数，$2 + 3 + 4 = 9$。\n\n检验：$234 \\div 6 = 39$。\n\n本课我们使用 $2$、$3$、$5$、$6$、$9$ 的整除特征。",
+    ),
+    watch: t(
+      "Divisible by $6$ needs both tests: $243$ has digit sum $9$ but is odd, so it is not divisible by $6$.",
+      "被 $6$ 整除两个条件都要满足：$243$ 的数字和是 $9$，但它是奇数，不能被 $6$ 整除。",
+    ),
+    hardWatch: t(
+      "For a missing digit, find the smallest digit that makes the sum work: for $52d$ to be divisible by $3$, $7 + d$ must be a multiple of $3$, so $d = 2$.",
+      "求缺失的数字时，找使数字和满足条件的最小数字：要使 $52d$ 能被 $3$ 整除，$7 + d$ 要是 $3$ 的倍数，所以 $d = 2$。",
+    ),
     tip: t(
       "A number is divisible by $3$ exactly when the sum of its digits is. For $87$: $8 + 7 = 15$, a multiple of $3$, so $87 = 3(29)$. Rules also exist for others: even for $2$, and ending in $0$ or $5$ for $5$. Looking only at the last digit does not work for $3$.",
       "一个数能被 $3$ 整除，当且仅当它的数字和能被 $3$ 整除。对 $87$：$8 + 7 = 15$，是 $3$ 的倍数，所以 $87 = 3(29)$。其他数也有规则：偶数能被 $2$ 整除，末位是 $0$ 或 $5$ 能被 $5$ 整除。只看末位对 $3$ 不适用。",
@@ -3743,6 +3887,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-least-common-multiple": {
+    intro: t(
+      "Take each prime to its highest power: $8 = 2^{3}$ and $12 = 2^{2} \\cdot 3$, so the LCM is $2^{3} \\cdot 3 = 24$.\n\nCheck: $24 = 8 \\cdot 3 = 12 \\cdot 2$, and no smaller multiple of $12$, which is only $12$, is a multiple of $8$.\n\nIn this lesson we find least common multiples, also for events that repeat.",
+      "每个质因数取最高次幂：$8 = 2^{3}$，$12 = 2^{2} \\cdot 3$，最小公倍数是 $2^{3} \\cdot 3 = 24$。\n\n检验：$24 = 8 \\cdot 3 = 12 \\cdot 2$，而比它小的 $12$ 的倍数只有 $12$，不是 $8$ 的倍数。\n\n本课我们求最小公倍数，包括周期重复的事件。",
+    ),
+    watch: t(
+      "The product is a common multiple but not always the least: $8 \\cdot 12 = 96$, while the LCM is $24$.",
+      "两数之积是公倍数，但不一定最小：$8 \\cdot 12 = 96$，而最小公倍数是 $24$。",
+    ),
+    hardWatch: t(
+      "Things that repeat every $8$ and every $12$ seconds next happen together after the LCM, $24$ seconds; when one number divides the other, the LCM is the larger one.",
+      "每 $8$ 秒和每 $12$ 秒重复一次的事，下次同时发生是在最小公倍数 $24$ 秒后；若一个数整除另一个，最小公倍数就是较大的那个。",
+    ),
     tip: t(
       "The least common multiple is the smallest number both divide. List multiples of the larger until the smaller divides, or use product over greatest common factor. For $6$ and $15$: $\\frac{90}{3} = 30$. The full product is a common multiple but not always the least, so it is a tempting wrong choice.",
       "最小公倍数是两个数都能整除的最小的数。列出较大数的倍数，直到较小数能整除，或者用乘积除以最大公因数。$6$ 和 $15$：$\\frac{90}{3} = 30$。两数之积是公倍数，但不一定最小，所以是诱人的错误选项。",
@@ -3753,6 +3909,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-remainders": {
+    intro: t(
+      "Find the largest multiple below the number: $47 = 6 \\cdot 7 + 5$, so $47$ divided by $6$ leaves remainder $5$.\n\nCheck: $42 + 5 = 47$, and $5 < 6$.\n\nIn this lesson we find remainders and track how they change.",
+      "找出不超过这个数的最大倍数：$47 = 6 \\cdot 7 + 5$，所以 $47$ 除以 $6$ 余 $5$。\n\n检验：$42 + 5 = 47$，且 $5 < 6$。\n\n本课我们求余数，并分析余数的变化。",
+    ),
+    watch: t(
+      "The remainder is what is left, not the quotient: $47 \\div 6$ has quotient $7$ and remainder $5$.",
+      "余数是剩下的部分，不是商：$47 \\div 6$ 商 $7$ 余 $5$。",
+    ),
+    hardWatch: t(
+      "Adding a multiple of the divisor keeps the remainder; adding other amounts shifts it: if $n$ leaves $4$ when divided by $6$, then $n + 12$ leaves $4$ and $n + 3$ leaves $1$.",
+      "加上除数的倍数，余数不变；加上其他数，余数会移动：若 $n$ 除以 $6$ 余 $4$，则 $n + 12$ 余 $4$，$n + 3$ 余 $1$。",
+    ),
     tip: t(
       "Find the largest multiple of the divisor that fits, then subtract. The remainder must be less than the divisor. For $29$ divided by $4$: $29 = 4(7) + 1$, so the remainder is $1$. The quotient $7$, or the digits after a decimal point, are not the remainder.",
       "找出不超过这个数的除数的最大倍数，再相减。余数必须小于除数。$29$ 除以 $4$：$29 = 4(7) + 1$，所以余数是 $1$。商 $7$ 或者小数点后的数字，都不是余数。",
@@ -3763,6 +3931,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-digit-in-a-repeating-decimal": {
+    intro: t(
+      "The block $0.\\overline{25}$ repeats every $2$ digits, so odd places hold $2$ and even places hold $5$; the $30$th digit is $5$.\n\nCheck: $30 = 2 \\cdot 15$ ends a block, and each block ends in $5$.\n\nIn this lesson we use the length of the repeating block and remainders to find a digit.",
+      "循环节 $0.\\overline{25}$ 每 $2$ 位重复，奇数位是 $2$，偶数位是 $5$；第 $30$ 位是 $5$。\n\n检验：$30 = 2 \\cdot 15$ 正好是一个循环节的末尾，每个循环节以 $5$ 结尾。\n\n本课我们用循环节的长度和余数求某一位数字。",
+    ),
+    watch: t("A remainder of $0$ means the last digit of the block, not the first.", "余数为 $0$ 对应循环节的最后一位，不是第一位。"),
+    hardWatch: t(
+      "Divide the place by the block length and use the remainder: in $0.\\overline{3176}$, place $50 = 4 \\cdot 12 + 2$ holds the $2$nd digit, $1$.",
+      "用位数除以循环节长度，看余数：在 $0.\\overline{3176}$ 中，第 $50 = 4 \\cdot 12 + 2$ 位是循环节第 $2$ 位，即 $1$。",
+    ),
     tip: t(
       "The digits repeat in a cycle, so divide the place number by the cycle length and use the remainder. In $0.\\overline{247}$, the $20$th place has remainder $2$, which gives the second digit, $4$. A remainder of $0$ means the last digit of the cycle, so the $30$th place holds $7$.",
       "数字按循环节重复，所以用位数除以循环节长度，再看余数。在 $0.\\overline{247}$ 中，第 $20$ 位余 $2$，对应第二个数字 $4$。余数为 $0$ 表示循环节的最后一个数字，所以第 $30$ 位是 $7$。",
@@ -3773,6 +3950,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-repeating-decimals": {
+    intro: t(
+      "Write the repeating part as a fraction: $0.\\overline{6} = \\frac{2}{3}$, so $2.\\overline{6} = 2 + \\frac{2}{3} = \\frac{8}{3}$.\n\nCheck: $8 \\div 3 = 2.666\\ldots$\n\nIn this lesson we change repeating decimals to fractions and compare them.",
+      "把循环部分写成分数：$0.\\overline{6} = \\frac{2}{3}$，所以 $2.\\overline{6} = 2 + \\frac{2}{3} = \\frac{8}{3}$。\n\n检验：$8 \\div 3 = 2.666\\ldots$\n\n本课我们把循环小数化成分数，并比较大小。",
+    ),
+    watch: t(
+      "A one-digit repeat is over $9$, not $10$: $0.\\overline{6} = \\frac{6}{9} = \\frac{2}{3}$, while $\\frac{6}{10} = 0.6$ stops.",
+      "一位循环节的分母是 $9$，不是 $10$：$0.\\overline{6} = \\frac{6}{9} = \\frac{2}{3}$，而 $\\frac{6}{10} = 0.6$ 是有限小数。",
+    ),
+    hardWatch: t(
+      "Compare digit by digit after writing a few places: $0.\\overline{45} = 0.4545\\ldots$ is greater than $0.\\overline{4} = 0.4444\\ldots$ and than $0.45$.",
+      "多写几位再逐位比较：$0.\\overline{45} = 0.4545\\ldots$ 比 $0.\\overline{4} = 0.4444\\ldots$ 大，也比 $0.45$ 大。",
+    ),
     tip: t(
       "A single repeating digit $d$ equals $\\frac{d}{9}$, so split off the whole part and add it. So $2.\\overline{7} = 2 + \\frac{7}{9} = \\frac{25}{9}$. Writing the digit over $10$ describes a terminating decimal, which is a value slightly too small. Convert to one fraction and reduce.",
       "单个循环数字 $d$ 等于 $\\frac{d}{9}$，所以把整数部分分开，再加上去。所以 $2.\\overline{7} = 2 + \\frac{7}{9} = \\frac{25}{9}$。把这个数字写在 $10$ 上表示的是有限小数，值略小。化成一个分数并约分。",
@@ -3783,6 +3972,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-prime-factorizations": {
+    intro: t(
+      "Split into primes and collect them: $360 = 2^{3} \\cdot 3^{2} \\cdot 5$.\n\nCheck: $8 \\cdot 9 \\cdot 5 = 360$.\n\nIn this lesson we write prime factorizations and use them to count factors.",
+      "分解成质因数并合并：$360 = 2^{3} \\cdot 3^{2} \\cdot 5$。\n\n检验：$8 \\cdot 9 \\cdot 5 = 360$。\n\n本课我们写出质因数分解，并用它数因数的个数。",
+    ),
+    watch: t(
+      "Every factor must be prime: $360 = 8 \\cdot 45$ is a factorization, but $8$ and $45$ are not primes.",
+      "每个因数都必须是质数：$360 = 8 \\cdot 45$ 是一种分解，但 $8$ 和 $45$ 不是质数。",
+    ),
+    hardWatch: t(
+      "Add one to each exponent and multiply: $2^{3} \\cdot 3^{2} \\cdot 5$ has $(3 + 1)(2 + 1)(1 + 1) = 24$ factors, since each exponent can run from $0$ up.",
+      "每个指数加一再相乘：$2^{3} \\cdot 3^{2} \\cdot 5$ 有 $(3 + 1)(2 + 1)(1 + 1) = 24$ 个因数，因为每个指数都可以从 $0$ 取起。",
+    ),
     tip: t(
       "Divide by the smallest primes repeatedly until only $1$ remains, then collect repeated primes as powers. For $360$: dividing by $2$ three times, by $3$ twice and by $5$ once gives $2^3 \\cdot 3^2 \\cdot 5$. Multiply the result back to check it. Non-prime factors like $4$ or $9$ cannot be left in the answer.",
       "反复除以最小的质数，直到只剩 $1$，再把重复的质数写成幂。对 $360$：除以 $2$ 三次，除以 $3$ 两次，除以 $5$ 一次，得 $2^3 \\cdot 3^2 \\cdot 5$。把结果乘回去验算。答案中不能留下 $4$ 或 $9$ 这样的合数因数。",
@@ -3793,6 +3994,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-prime-numbers": {
+    intro: t(
+      "A prime has exactly two factors, $1$ and itself. To test $47$, try the primes up to $\\sqrt{47} < 7$: $2$, $3$ and $5$ do not divide it, so $47$ is prime.\n\nCheck: $7^{2} = 49 > 47$, so no larger test is needed.\n\nIn this lesson we test numbers for primality and count primes in a range.",
+      "质数恰有两个因数：$1$ 和它本身。检验 $47$ 时，试不超过 $\\sqrt{47} < 7$ 的质数：$2$、$3$、$5$ 都不整除它，所以 $47$ 是质数。\n\n检验：$7^{2} = 49 > 47$，不必再试更大的数。\n\n本课我们判断一个数是否为质数，并数出一个范围内的质数。",
+    ),
+    watch: t(
+      "Odd does not mean prime: $91 = 7 \\cdot 13$ and $51 = 3 \\cdot 17$.",
+      "奇数不一定是质数：$91 = 7 \\cdot 13$，$51 = 3 \\cdot 17$。",
+    ),
+    hardWatch: t(
+      "In a range, cross out evens, multiples of $3$, $5$ and $7$ before testing: from $20$ to $29$ only $23$ and $29$ remain, both prime.",
+      "在一个范围内，先划去偶数和 $3$、$5$、$7$ 的倍数：$20$ 到 $29$ 只剩 $23$ 和 $29$，都是质数。",
+    ),
     tip: t(
       "A prime has exactly two factors, $1$ and itself. Test each option by $2$, $3$, $5$ and $7$. Odd numbers can look prime without being so: $51 = 3(17)$ and $57 = 3(19)$. Use the digit sum to catch the multiples of $3$, and remember that $1$ itself is not prime.",
       "质数恰好有两个因数：$1$ 和它本身。用 $2$、$3$、$5$、$7$ 检验每个选项。奇数可能看起来像质数但其实不是：$51 = 3(17)$，$57 = 3(19)$。用数字和发现 $3$ 的倍数；另外记住 $1$ 不是质数。",
@@ -3803,6 +4016,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-parity": {
+    intro: t(
+      "Odd times odd is odd, and odd plus odd is even. For odd $n$, $3n$ is odd, so $3n + 5$ is even.\n\nCheck: at $n = 1$, $3 + 5 = 8$; at $n = 3$, $9 + 5 = 14$.\n\nIn this lesson we decide whether an expression must be even or odd.",
+      "奇数乘奇数是奇数，奇数加奇数是偶数。$n$ 为奇数时，$3n$ 是奇数，所以 $3n + 5$ 是偶数。\n\n检验：$n = 1$ 时 $3 + 5 = 8$；$n = 3$ 时 $9 + 5 = 14$。\n\n本课我们判断一个式子一定是偶数还是奇数。",
+    ),
+    watch: t(
+      "Test the rule, then one value: an even number times anything is even, so $4n$ is even for every integer $n$.",
+      "先用法则判断，再代一个数验证：偶数乘任何整数都是偶数，所以对任何整数 $n$，$4n$ 都是偶数。",
+    ),
+    hardWatch: t(
+      "Track each part: with $m$ even and $n$ odd, $n^{4}$ is odd, $5n^{4}$ is odd, and $m + 5n^{4}$ is even plus odd, which is odd.",
+      "逐项分析：$m$ 为偶数、$n$ 为奇数时，$n^{4}$ 是奇数，$5n^{4}$ 是奇数，$m + 5n^{4}$ 是偶数加奇数，是奇数。",
+    ),
     tip: t(
       "Know the rules: odd plus odd is even, odd plus even is odd, and any product involving an even is even. With $n$ odd, $3n$ is odd, so $3n + 1$ is even and $3n + 2$ is odd. Substitute $n = 1$ to test, though a rule argument shows the answer holds for every odd $n$.",
       "要记住规则：奇数加奇数是偶数，奇数加偶数是奇数，只要有偶数因数，积就是偶数。$n$ 为奇数时，$3n$ 是奇数，所以 $3n + 1$ 是偶数，$3n + 2$ 是奇数。可以代入 $n = 1$ 检验，但用规则推理才能说明答案对每个奇数 $n$ 都成立。",
@@ -3813,6 +4038,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-irrational-numbers": {
+    intro: t(
+      "The square root of a whole number that is not a perfect square is irrational: $\\sqrt{12}$ is irrational, while $\\sqrt{16} = 4$ is rational.\n\nCheck: $3^{2} = 9 < 12 < 16 = 4^{2}$, so $\\sqrt{12}$ is not a whole number.\n\nIn this lesson we tell rational and irrational numbers apart, also after combining roots.",
+      "非完全平方数的整数的平方根是无理数：$\\sqrt{12}$ 是无理数，而 $\\sqrt{16} = 4$ 是有理数。\n\n检验：$3^{2} = 9 < 12 < 16 = 4^{2}$，所以 $\\sqrt{12}$ 不是整数。\n\n本课我们区分有理数和无理数，包括根式运算之后的结果。",
+    ),
+    watch: t(
+      "A fraction of whole numbers is rational, and so is a root that comes out whole, such as $\\sqrt[3]{27} = 3$.",
+      "整数之比是有理数，开得尽的根式也是，例如 $\\sqrt[3]{27} = 3$。",
+    ),
+    hardWatch: t(
+      "A product of roots can be rational: $\\sqrt{3} \\cdot \\sqrt{12} = \\sqrt{36} = 6$, but $\\sqrt{3} + \\sqrt{12} = 3\\sqrt{3}$ is not.",
+      "根式的积可能是有理数：$\\sqrt{3} \\cdot \\sqrt{12} = \\sqrt{36} = 6$，但 $\\sqrt{3} + \\sqrt{12} = 3\\sqrt{3}$ 不是。",
+    ),
     tip: t(
       "A root is rational when the number inside is a perfect square, or a perfect cube for a cube root. Otherwise it is irrational. So $\\sqrt{16}$ and $\\sqrt[3]{8}$ are whole numbers, $\\frac{3}{4}$ is rational, and $\\sqrt{12}$ is irrational. A fraction is always rational, however unusual it looks.",
       "根号内是完全平方数时，平方根是有理数；立方根则要是完全立方数。否则是无理数。所以 $\\sqrt{16}$ 和 $\\sqrt[3]{8}$ 是整数，$\\frac{3}{4}$ 是有理数，而 $\\sqrt{12}$ 是无理数。分数总是有理数，不管看起来多么特别。",
@@ -3823,6 +4060,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-properties-of-consecutive-integers": {
+    intro: t(
+      "Name the middle integer $n$: three consecutive integers adding to $45$ are $n - 1$, $n$, $n + 1$ with $3n = 45$, so they are $14$, $15$ and $16$.\n\nCheck: $14 + 15 + 16 = 45$.\n\nIn this lesson we find consecutive integers, and consecutive even or odd integers, from their sum.",
+      "设中间的整数为 $n$：和为 $45$ 的三个连续整数是 $n - 1$、$n$、$n + 1$，$3n = 45$，所以是 $14$、$15$、$16$。\n\n检验：$14 + 15 + 16 = 45$。\n\n本课我们由和求连续整数，以及连续偶数或奇数。",
+    ),
+    watch: t(
+      "Answer the question asked: the sum divided by the count is the middle number, not the greatest.",
+      "回答题目问的数：和除以个数得到的是中间的数，不是最大的数。",
+    ),
+    hardWatch: t(
+      "Consecutive even integers differ by $2$: $x$, $x + 2$, $x + 4$, $x + 6$ add to $4x + 12$, so a sum of $60$ gives $x = 12$.",
+      "连续偶数相差 $2$：$x$、$x + 2$、$x + 4$、$x + 6$ 之和是 $4x + 12$，和为 $60$ 时 $x = 12$。",
+    ),
     tip: t(
       "Three consecutive integers average to the middle one, so divide the sum by $3$, then read off what is asked. A sum of $45$ gives a middle of $15$ and a greatest of $16$. Answering with the middle is the usual error. You may also use $x + (x + 1) + (x + 2)$.",
       "三个连续整数的平均数就是中间那个，所以用和除以 $3$，再读出所问的数。和为 $45$ 时，中间是 $15$，最大是 $16$。答成中间数是常见错误。也可以用 $x + (x + 1) + (x + 2)$。",
@@ -3833,6 +4082,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-true-statements-about-integers": {
+    intro: t(
+      '"Must be true" means true for every allowed case. If $x + y = 15$ with positive integers $x > y$, then $x \\ge 8$, since $x = 7$ would need $y = 8 > x$.\n\nCheck: $x = 8$, $y = 7$ works, and so does $x = 14$, $y = 1$; both have $x \\ge 8$.\n\nIn this lesson we test statements about integers by reasoning and by counterexamples.',
+      "“一定成立”指对每种允许的情形都成立。若正整数 $x > y$ 且 $x + y = 15$，则 $x \\ge 8$，因为 $x = 7$ 时 $y = 8 > x$。\n\n检验：$x = 8$、$y = 7$ 成立，$x = 14$、$y = 1$ 也成立，两者都有 $x \\ge 8$。\n\n本课我们用推理和反例检验关于整数的说法。",
+    ),
+    watch: t(
+      "One example that works does not make a statement true; one that fails makes it false.",
+      "一个成立的例子不能说明一个说法一定成立；一个不成立的例子就能说明它不成立。",
+    ),
+    hardWatch: t(
+      "Divisible by two numbers means divisible by their LCM, not their product: divisible by $6$ and $10$ means divisible by $30$, but not necessarily by $60$.",
+      "能被两个数整除，意味着能被它们的最小公倍数整除，而不是它们的积：能被 $6$ 和 $10$ 整除即能被 $30$ 整除，但不一定能被 $60$ 整除。",
+    ),
     tip: t(
       "When two different positive numbers have a fixed sum, the larger exceeds half the sum, and the smaller is below it. So if $x > y$ and $x + y = 41$, then $x > 20$. Statements about exact values may fail, so test each option with a pair like $x = 40$ and $y = 1$.",
       "两个不同的正数和固定时，较大的数超过和的一半，较小的数低于它。所以若 $x > y$，$x + y = 41$，则 $x > 20$。关于确切值的说法可能不成立，所以用 $x = 40$，$y = 1$ 这样的一对来检验每个选项。",
@@ -3843,6 +4104,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-simplifying-expressions-with-the-imaginary-unit": {
+    intro: t(
+      "The powers of $i$ repeat every $4$: $i, -1, -i, 1$. So $i^{10} = i^{8} \\cdot i^{2} = -1$.\n\nCheck: $10 = 4 \\cdot 2 + 2$, and $i^{2} = -1$.\n\nIn this lesson we reduce powers of $i$ and simplify expressions with them.",
+      "$i$ 的幂每 $4$ 个循环一次：$i, -1, -i, 1$。所以 $i^{10} = i^{8} \\cdot i^{2} = -1$。\n\n检验：$10 = 4 \\cdot 2 + 2$，而 $i^{2} = -1$。\n\n本课我们化简 $i$ 的幂及含它的式子。",
+    ),
+    watch: t(
+      "Use the remainder when the exponent is divided by $4$: $i^{7}$ has remainder $3$, so it is $-i$, not $i$ or $-1$.",
+      "用指数除以 $4$ 的余数：$i^{7}$ 余 $3$，所以是 $-i$，不是 $i$ 或 $-1$。",
+    ),
+    hardWatch: t(
+      "Replace each power, then combine: $5i^{2} + 3i^{4} = 5(-1) + 3(1) = -2$.",
+      "先替换每个幂，再合并：$5i^{2} + 3i^{4} = 5(-1) + 3(1) = -2$。",
+    ),
     tip: t(
       "The powers of $i$ cycle through $i$, $-1$, $-i$ and $1$, so only the remainder on division by $4$ matters. For $i^{23}$: the remainder is $3$, so $i^{23} = -i$. A remainder of $0$ gives $1$. Dividing the exponent to get a smaller power, or multiplying it, is not valid.",
       "$i$ 的幂按 $i$、$-1$、$-i$、$1$ 循环，所以只有除以 $4$ 的余数起作用。对 $i^{23}$：余数是 $3$，所以 $i^{23} = -i$。余数为 $0$ 时得 $1$。把指数除一下得到更小的幂，或者把它相乘，都是错的。",
@@ -3853,6 +4126,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-with-complex-numbers": {
+    intro: t(
+      "Add real parts and imaginary parts separately: $(2 + 3i) + (4 - 5i) = 6 - 2i$.\n\nCheck: $2 + 4 = 6$ and $3 - 5 = -2$.\n\nIn this lesson we add, subtract and scale complex numbers.",
+      "实部与实部相加，虚部与虚部相加：$(2 + 3i) + (4 - 5i) = 6 - 2i$。\n\n检验：$2 + 4 = 6$，$3 - 5 = -2$。\n\n本课我们做复数的加法、减法和数乘。",
+    ),
+    watch: t("Keep the sign of each imaginary part: $3i + (-5i) = -2i$, not $8i$.", "保留每个虚部的符号：$3i + (-5i) = -2i$，不是 $8i$。"),
+    hardWatch: t(
+      "Subtracting a complex number changes both signs: $2(2 + 3i) - (4 - 5i) = 4 + 6i - 4 + 5i = 11i$.",
+      "减去一个复数，两部分都要变号：$2(2 + 3i) - (4 - 5i) = 4 + 6i - 4 + 5i = 11i$。",
+    ),
     tip: t(
       "A complex number has a real part and an imaginary part, and these combine separately, like terms in a polynomial. So $(2 + 5i) + (4 - i) = 6 + 4i$. A real number and an imaginary number do not merge into a single term, so $6 + 4i$ cannot become $10i$.",
       "复数有实部和虚部，它们分别合并，就像多项式中的同类项。所以 $(2 + 5i) + (4 - i) = 6 + 4i$。实数和虚数不能合并成一项，所以 $6 + 4i$ 不能变成 $10i$。",
@@ -3863,6 +4145,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-multiplying-complex-numbers": {
+    intro: t(
+      "Multiply like binomials and replace $i^{2}$ by $-1$: $(2 + i)(3 + 4i) = 6 + 8i + 3i + 4i^{2} = 2 + 11i$.\n\nCheck: $6 - 4 = 2$ and $8 + 3 = 11$.\n\nIn this lesson we multiply complex numbers.",
+      "像二项式一样相乘，并把 $i^{2}$ 换成 $-1$：$(2 + i)(3 + 4i) = 6 + 8i + 3i + 4i^{2} = 2 + 11i$。\n\n检验：$6 - 4 = 2$，$8 + 3 = 11$。\n\n本课我们做复数的乘法。",
+    ),
+    watch: t(
+      "$i \\cdot i$ is $-1$, a real number: $2i(3 + 4i) = 6i + 8i^{2} = -8 + 6i$.",
+      "$i \\cdot i$ 是实数 $-1$：$2i(3 + 4i) = 6i + 8i^{2} = -8 + 6i$。",
+    ),
+    hardWatch: t(
+      "Do not multiply only the real parts and only the imaginary parts: $(2 + i)(3 + 4i)$ is not $6 + 4i$; the cross terms $8i$ and $3i$ count.",
+      "不能只把实部相乘、虚部相乘：$(2 + i)(3 + 4i)$ 不是 $6 + 4i$；交叉项 $8i$ 和 $3i$ 也要算。",
+    ),
     tip: t(
       "Distribute the imaginary factor over both terms, then replace $i^2$ with $-1$, and write the real part first. So $2i(5 + 4i) = 10i + 8i^2 = -8 + 10i$. Keeping $8i^2$ as if it were positive gives a wrong sign. The final form should contain no power of $i$ above one.",
       "把含 $i$ 的因数分配到两项，再把 $i^2$ 换成 $-1$，实部写在前面。所以 $2i(5 + 4i) = 10i + 8i^2 = -8 + 10i$。把 $8i^2$ 当作正数，符号就错了。最终形式不应含 $i$ 的高次幂。",
@@ -3873,6 +4167,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-complex-conjugates": {
+    intro: t(
+      "The conjugate of $a + bi$ is $a - bi$: the conjugate of $3 + 2i$ is $3 - 2i$.\n\nCheck: $(3 + 2i) + (3 - 2i) = 6$, a real number.\n\nIn this lesson we find conjugates and multiply a number by its conjugate.",
+      "$a + bi$ 的共轭是 $a - bi$：$3 + 2i$ 的共轭是 $3 - 2i$。\n\n检验：$(3 + 2i) + (3 - 2i) = 6$，是实数。\n\n本课我们求共轭复数，并计算一个数与其共轭的积。",
+    ),
+    watch: t(
+      "Only the imaginary part changes sign: the conjugate of $3 + 2i$ is $3 - 2i$, not $-3 - 2i$.",
+      "只有虚部变号：$3 + 2i$ 的共轭是 $3 - 2i$，不是 $-3 - 2i$。",
+    ),
+    hardWatch: t(
+      "A number times its conjugate is $a^{2} + b^{2}$: $(3 + 2i)(3 - 2i) = 9 - 4i^{2} = 13$, not $9 - 4 = 5$.",
+      "一个数乘它的共轭等于 $a^{2} + b^{2}$：$(3 + 2i)(3 - 2i) = 9 - 4i^{2} = 13$，不是 $9 - 4 = 5$。",
+    ),
     tip: t(
       "The conjugate of $a + bi$ is $a - bi$: the real part stays and the imaginary part changes sign. So the conjugate of $3 - 2i$ is $3 + 2i$. Changing the real part's sign, or both signs, gives the negative of the number or a different number, not the conjugate.",
       "$a + bi$ 的共轭是 $a - bi$：实部不变，虚部变号。所以 $3 - 2i$ 的共轭是 $3 + 2i$。改变实部的符号，或者两个符号都变，得到的是这个数的相反数或另一个数，不是共轭。",
@@ -3883,6 +4189,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-dividing-complex-numbers": {
+    intro: t(
+      "Dividing by a real number divides each part: $\\frac{6 + 9i}{3} = 2 + 3i$.\n\nCheck: $3(2 + 3i) = 6 + 9i$.\n\nIn this lesson we divide complex numbers, using the conjugate when the divisor is complex.",
+      "除以实数时每一部分都除：$\\frac{6 + 9i}{3} = 2 + 3i$。\n\n检验：$3(2 + 3i) = 6 + 9i$。\n\n本课我们做复数的除法，除数是复数时用共轭。",
+    ),
+    watch: t(
+      "Divide both parts, not just the first: $\\frac{6 + 9i}{3}$ is not $2 + 9i$.",
+      "两部分都要除，不能只除第一部分：$\\frac{6 + 9i}{3}$ 不是 $2 + 9i$。",
+    ),
+    hardWatch: t(
+      "Multiply top and bottom by the conjugate of the bottom: $\\frac{5 + 5i}{2 + i} \\cdot \\frac{2 - i}{2 - i} = \\frac{15 + 5i}{5} = 3 + i$; check that $(2 + i)(3 + i) = 5 + 5i$.",
+      "分子分母同乘分母的共轭：$\\frac{5 + 5i}{2 + i} \\cdot \\frac{2 - i}{2 - i} = \\frac{15 + 5i}{5} = 3 + i$；检验 $(2 + i)(3 + i) = 5 + 5i$。",
+    ),
     tip: t(
       "Dividing by a real number divides each part separately, since it distributes over the sum. So $\\frac{12 + 9i}{3} = 4 + 3i$. Dividing only the real part leaves the imaginary part too large. No conjugate is needed when the denominator has no imaginary part.",
       "除以实数时，每部分分别相除，因为除法对和有分配律。所以 $\\frac{12 + 9i}{3} = 4 + 3i$。只除实部，虚部就太大了。分母没有虚部时不需要共轭。",
@@ -3893,6 +4211,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-combining-matrices": {
+    intro: t(
+      "Add matrices of the same size entry by entry: $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} + \\begin{bmatrix} 5 & 0 \\\\ 1 & 2 \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 4 & 6 \\end{bmatrix}$.\n\nCheck: each entry of the sum is the sum of the entries in the same place.\n\nIn this lesson we add and subtract matrices.",
+      "同型矩阵按对应元素相加：$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} + \\begin{bmatrix} 5 & 0 \\\\ 1 & 2 \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 4 & 6 \\end{bmatrix}$。\n\n检验：和的每个元素都是同一位置上两个元素之和。\n\n本课我们做矩阵的加法和减法。",
+    ),
+    watch: t(
+      "Match entries by position: the first row of the first matrix goes with the first row of the second, not with its first column.",
+      "按位置对应：第一个矩阵的第一行与第二个矩阵的第一行对应，而不是与它的第一列对应。",
+    ),
+    hardWatch: t(
+      "In a difference, subtract in order and keep signs: $3 - 5 = -2$ and $1 - 2 = -1$, so entries can be negative or zero.",
+      "做减法时按顺序相减并保留符号：$3 - 5 = -2$，$1 - 2 = -1$，元素可以是负数或零。",
+    ),
     tip: t(
       "Matrices of the same size add entry by entry in matching positions. So $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} + \\begin{bmatrix} 5 & 0 \\\\ -1 & 2 \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 2 & 6 \\end{bmatrix}$. Matrix multiplication rules do not apply here, and neither position should mix rows with columns.",
       "大小相同的矩阵，把对应位置的元素相加。所以 $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} + \\begin{bmatrix} 5 & 0 \\\\ -1 & 2 \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 2 & 6 \\end{bmatrix}$。这里不用矩阵乘法规则，也不能把行和列混起来。",
@@ -3903,6 +4233,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-multiplying-a-matrix-by-a-scalar": {
+    intro: t(
+      "A scalar multiplies every entry: $2\\begin{bmatrix} 1 & 3 \\\\ 4 & 5 \\end{bmatrix} = \\begin{bmatrix} 2 & 6 \\\\ 8 & 10 \\end{bmatrix}$.\n\nCheck: adding the matrix to itself gives the same entries.\n\nIn this lesson we multiply matrices by numbers and undo that multiplication.",
+      "数乘矩阵要乘每个元素：$2\\begin{bmatrix} 1 & 3 \\\\ 4 & 5 \\end{bmatrix} = \\begin{bmatrix} 2 & 6 \\\\ 8 & 10 \\end{bmatrix}$。\n\n检验：矩阵与自身相加得到同样的元素。\n\n本课我们做数与矩阵的乘法，以及它的逆运算。",
+    ),
+    watch: t("Multiply all four entries, not just the first row or the diagonal.", "四个元素都要乘，不能只乘第一行或对角线。"),
+    hardWatch: t(
+      "If $2X$ is known, divide every entry by $2$ to get $X$; then read the entry by row first, then column.",
+      "已知 $2X$ 时，把每个元素除以 $2$ 得到 $X$；读元素时先看行，再看列。",
+    ),
     tip: t(
       "A scalar multiplies every entry of the matrix: $3\\begin{bmatrix} 1 & -2 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 3 & -6 \\\\ 0 & 12 \\end{bmatrix}$. Multiplying only the first row or the diagonal is the error these options contain. Every position must change, except for those holding $0$.",
       "数乘矩阵时，每个元素都要乘：$3\\begin{bmatrix} 1 & -2 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 3 & -6 \\\\ 0 & 12 \\end{bmatrix}$。只乘第一行或对角线，是这些选项中的错误。除了 $0$ 所在的位置，每个位置都要变。",
@@ -3913,6 +4252,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-multiplying-matrices": {
+    intro: t(
+      "An entry of a product is a row times a column: in $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 5 & 6 \\\\ 7 & 8 \\end{bmatrix}$, row $1$ times column $1$ is $1 \\cdot 5 + 2 \\cdot 7 = 19$.\n\nCheck: the full product is $\\begin{bmatrix} 19 & 22 \\\\ 43 & 50 \\end{bmatrix}$, and its first entry is $19$.\n\nIn this lesson we compute entries of a product and whole products of $2 \\times 2$ matrices.",
+      "积的元素是行乘列：在 $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 5 & 6 \\\\ 7 & 8 \\end{bmatrix}$ 中，第 $1$ 行乘第 $1$ 列是 $1 \\cdot 5 + 2 \\cdot 7 = 19$。\n\n检验：整个积是 $\\begin{bmatrix} 19 & 22 \\\\ 43 & 50 \\end{bmatrix}$，第一个元素是 $19$。\n\n本课我们求积的某个元素，以及 $2 \\times 2$ 矩阵的整个积。",
+    ),
+    watch: t(
+      "Matrix products are not entry by entry: the first entry is $1 \\cdot 5 + 2 \\cdot 7$, not $1 \\cdot 5$.",
+      "矩阵乘法不是对应元素相乘：第一个元素是 $1 \\cdot 5 + 2 \\cdot 7$，不是 $1 \\cdot 5$。",
+    ),
+    hardWatch: t(
+      "Order matters: entry in row $r$, column $c$ uses row $r$ of the left matrix and column $c$ of the right, and swapping the factors usually changes the product.",
+      "顺序有关：第 $r$ 行第 $c$ 列的元素用左边矩阵的第 $r$ 行和右边矩阵的第 $c$ 列，交换两个因子通常会改变积。",
+    ),
     tip: t(
       "An entry of a product combines a row of the first matrix with a column of the second: multiply matching pairs and add. In $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 5 & 6 \\\\ 7 & 8 \\end{bmatrix}$, row $1$ with column $1$ gives $1(5) + 2(7) = 19$. Multiplying matching entries directly gives only $5$.",
       "乘积中的元素由第一个矩阵的行与第二个矩阵的列组合而成：对应项相乘再相加。在 $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 5 & 6 \\\\ 7 & 8 \\end{bmatrix}$ 中，第 $1$ 行与第 $1$ 列得 $1(5) + 2(7) = 19$。直接把对应元素相乘只得到 $5$。",
@@ -3923,6 +4274,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-determinants": {
+    intro: t(
+      "For $\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ the determinant is $ad - bc$: for $\\begin{bmatrix} 4 & 2 \\\\ 3 & 5 \\end{bmatrix}$ it is $20 - 6 = 14$.\n\nCheck: the main diagonal product $4 \\cdot 5$ comes first, and the other diagonal $2 \\cdot 3$ is subtracted.\n\nIn this lesson we compute $2 \\times 2$ determinants and solve for a missing entry.",
+      "$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ 的行列式是 $ad - bc$：$\\begin{bmatrix} 4 & 2 \\\\ 3 & 5 \\end{bmatrix}$ 的行列式是 $20 - 6 = 14$。\n\n检验：主对角线之积 $4 \\cdot 5$ 在前，减去另一条对角线之积 $2 \\cdot 3$。\n\n本课我们计算 $2 \\times 2$ 行列式，并求缺失的元素。",
+    ),
+    watch: t(
+      "Subtract, do not add, and keep the order $ad - bc$: $6 - 20 = -14$ has the wrong sign.",
+      "是相减不是相加，顺序是 $ad - bc$：$6 - 20 = -14$ 符号错了。",
+    ),
+    hardWatch: t(
+      "With an unknown entry, write $ad - bc$ as an equation: $\\begin{vmatrix} 4 & 2 \\\\ 3 & x \\end{vmatrix} = 10$ gives $4x - 6 = 10$, so $x = 4$.",
+      "有未知元素时，把 $ad - bc$ 写成方程：$\\begin{vmatrix} 4 & 2 \\\\ 3 & x \\end{vmatrix} = 10$ 得 $4x - 6 = 10$，所以 $x = 4$。",
+    ),
     tip: t(
       "The determinant of $\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ is $ad - bc$: main diagonal product minus the other diagonal product. For $\\begin{bmatrix} 4 & 2 \\\\ 3 & 5 \\end{bmatrix}$: $20 - 6 = 14$. Adding the two products, or subtracting in the other order, gives the expected wrong options.",
       "$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ 的行列式是 $ad - bc$：主对角线之积减另一条对角线之积。对 $\\begin{bmatrix} 4 & 2 \\\\ 3 & 5 \\end{bmatrix}$：$20 - 6 = 14$。把两个积相加，或者按相反的顺序减，都是预料中的错误选项。",
@@ -3933,6 +4296,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-components-of-a-vector": {
+    intro: t(
+      "Subtract the start from the end: from $(1, 2)$ to $(4, 6)$ the vector is $\\langle 4 - 1, 6 - 2 \\rangle = \\langle 3, 4 \\rangle$.\n\nCheck: $(1, 2)$ moved by $\\langle 3, 4 \\rangle$ lands at $(4, 6)$.\n\nIn this lesson we find a vector's components and its magnitude.",
+      "终点减起点：从 $(1, 2)$ 到 $(4, 6)$ 的向量是 $\\langle 4 - 1, 6 - 2 \\rangle = \\langle 3, 4 \\rangle$。\n\n检验：$(1, 2)$ 平移 $\\langle 3, 4 \\rangle$ 后落在 $(4, 6)$。\n\n本课我们求向量的分量和模。",
+    ),
+    watch: t("End minus start, not start minus end, and not the sum of the points.", "是终点减起点，不是起点减终点，也不是两点相加。"),
+    hardWatch: t(
+      "The magnitude of $\\langle a, b \\rangle$ is $\\sqrt{a^{2} + b^{2}}$: $|\\langle 3, 4 \\rangle| = \\sqrt{9 + 16} = 5$, not $3 + 4 = 7$.",
+      "$\\langle a, b \\rangle$ 的模是 $\\sqrt{a^{2} + b^{2}}$：$|\\langle 3, 4 \\rangle| = \\sqrt{9 + 16} = 5$，不是 $3 + 4 = 7$。",
+    ),
     tip: t(
       "A vector's components are the end point minus the start point, for each coordinate. From $(1, 2)$ to $(4, -2)$: $\\langle 3, -4 \\rangle$. Subtracting in the opposite order reverses the direction, and adding the coordinates gives a midpoint-like value that has no meaning here.",
       "向量的分量是每个坐标的终点减起点。从 $(1, 2)$ 到 $(4, -2)$：$\\langle 3, -4 \\rangle$。反过来减，方向就反了；把坐标相加得到的是类似中点的值，在这里没有意义。",
@@ -3943,6 +4315,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-combining-vectors": {
+    intro: t(
+      "Add vectors component by component: $\\langle 1, 2 \\rangle + \\langle 3, -5 \\rangle = \\langle 4, -3 \\rangle$.\n\nCheck: moving by $\\langle 1, 2 \\rangle$ and then by $\\langle 3, -5 \\rangle$ moves $4$ right and $3$ down.\n\nIn this lesson we add, subtract and scale vectors.",
+      "向量按分量相加：$\\langle 1, 2 \\rangle + \\langle 3, -5 \\rangle = \\langle 4, -3 \\rangle$。\n\n检验：先平移 $\\langle 1, 2 \\rangle$ 再平移 $\\langle 3, -5 \\rangle$，共向右 $4$、向下 $3$。\n\n本课我们做向量的加法、减法和数乘。",
+    ),
+    watch: t(
+      "Add first components together and second components together; do not mix them.",
+      "第一个分量与第一个分量相加，第二个与第二个相加，不要混用。",
+    ),
+    hardWatch: t(
+      "Scale before subtracting, and subtract both components: $2\\langle 1, 2 \\rangle - \\langle 3, -5 \\rangle = \\langle 2 - 3, 4 + 5 \\rangle = \\langle -1, 9 \\rangle$.",
+      "先数乘再相减，两个分量都要减：$2\\langle 1, 2 \\rangle - \\langle 3, -5 \\rangle = \\langle 2 - 3, 4 + 5 \\rangle = \\langle -1, 9 \\rangle$。",
+    ),
     tip: t(
       "Vectors add component by component: first with first, second with second. So $\\langle 2, -3 \\rangle + \\langle 5, 1 \\rangle = \\langle 7, -2 \\rangle$. Combining all the numbers into one total loses the direction, and mixing the components is the other error. Carry each sign along.",
       "向量按分量相加：第一个与第一个，第二个与第二个。所以 $\\langle 2, -3 \\rangle + \\langle 5, 1 \\rangle = \\langle 7, -2 \\rangle$。把所有数合成一个总数就失去了方向，把分量混起来是另一个错误。每个符号都要带上。",
@@ -6672,6 +7056,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-weighted-mean": {
+    intro: t(
+      "Scores of $80$ on $3$ quizzes and $90$ on $2$ quizzes have mean $\\frac{3(80) + 2(90)}{5} = \\frac{420}{5} = 84$.\n\nCheck: $84$ lies between $80$ and $90$, nearer $80$, which has more quizzes.\n\nIn this lesson we find means when values come with counts or weights.",
+      "$3$ 次测验各得 $80$ 分、$2$ 次各得 $90$ 分，平均分是 $\\frac{3(80) + 2(90)}{5} = \\frac{420}{5} = 84$。\n\n检验：$84$ 在 $80$ 与 $90$ 之间，更靠近次数更多的 $80$。\n\n本课我们求带次数或权重的平均数。",
+    ),
+    watch: t(
+      "Do not average the two values: $\\frac{80 + 90}{2} = 85$ ignores that $80$ occurs more often.",
+      "不能直接平均两个值：$\\frac{80 + 90}{2} = 85$ 忽略了 $80$ 出现得更多。",
+    ),
+    hardWatch: t(
+      "Divide by the total weight: with weights $3$ and $1$, $\\frac{3(80) + 1(92)}{4} = 83$, not $\\frac{332}{2}$.",
+      "要除以总权重：权重为 $3$ 和 $1$ 时，$\\frac{3(80) + 1(92)}{4} = 83$，不是 $\\frac{332}{2}$。",
+    ),
     tip: t(
       "Repeated scores need weighting: multiply each by how often it occurs, add, then divide by the total count. Three scores of $70$ and one of $90$ give $\\frac{210 + 90}{4} = 75$. The simple average of the two values, $80$, treats the groups as equal in size, which is the trap.",
       "重复的分数需要加权：每个分数乘它出现的次数，相加，再除以总次数。三次 $70$ 和一次 $90$，得 $\\frac{210 + 90}{4} = 75$。两个值的简单平均 $80$ 把两组当成一样大，这就是陷阱。",
@@ -6682,6 +7078,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-two-way-tables": {
+    intro: t(
+      "Each cell counts one row category and one column category together. If $12$ of the $30$ ninth graders are in band, then $12$ is the cell in that row and column, and $30$ is the row total.\n\nCheck: the cells of a row add to its total.\n\nIn this lesson we read cells and totals of two-way tables and form fractions from them.",
+      "每个格子同时统计一个行类别和一个列类别。若 $30$ 名九年级学生中有 $12$ 人参加乐队，$12$ 就是那一行那一列的格子，$30$ 是行合计。\n\n检验：一行的各格之和等于该行合计。\n\n本课我们读双向表的格子和合计，并由它们组成分数。",
+    ),
+    watch: t("Find the row and the column the question names; a total is not a cell.", "找到题目说的行和列；合计不是某个格子。"),
+    hardWatch: t(
+      'The words after "of" set the denominator: the fraction of band members who are ninth graders divides by the band total, not by the ninth-grade total.',
+      "“在……中”之后的群体决定分母：乐队成员中九年级的比例要除以乐队合计，不是九年级合计。",
+    ),
     tip: t(
       "A two-way table sorts each person by two features, so a group described by both sits where its row meets its column. Find the row, move across to the column, and read that one cell. If a row reads $7$, $12$ and $19$, the last is the row's total and not a category.",
       "双向表按两个特征给每个人分类，所以同时具备两个特征的一组，位于它的行与列的交叉处。找到这一行，横向移到这一列，读出这个单元格。如果一行是 $7$、$12$、$19$，最后一个是这一行的总数，不是一个类别。",
@@ -6692,6 +7097,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-bar-graphs": {
+    intro: t(
+      "Read each bar's height against the scale, then compute: bars of $30$ and $45$ make $75$ in all.\n\nCheck: line the top of each bar up with the axis.\n\nIn this lesson we read values from bar graphs and combine them.",
+      "按刻度读出每个条形的高度再计算：$30$ 和 $45$ 两个条形共 $75$。\n\n检验：把每个条形的顶端与坐标轴对齐。\n\n本课我们从条形图读数并做运算。",
+    ),
+    watch: t(
+      "Use only the bars the question names, and read the scale, not the gridline count.",
+      "只用题目说的条形，读刻度值，而不是数格线。",
+    ),
+    hardWatch: t(
+      "A mean per bar is the total of all bars divided by the number of bars: $\\frac{30 + 45 + 20 + 25}{4} = 30$.",
+      "每个条形的平均值是所有条形之和除以条形个数：$\\frac{30 + 45 + 20 + 25}{4} = 30$。",
+    ),
     tip: t(
       "Read each bar by running across from its top to the vertical axis, and check the axis's step size first. Then combine only the bars named. Bars at $40$ and $25$ total $65$. Grid lines may skip numbers, so assuming each line is $1$ gives wrong values, and including other bars overshoots.",
       "从每根柱子的顶端横向对到竖轴来读数，并且先看清轴的刻度间隔。然后只合并题目点名的柱子。$40$ 和 $25$ 的柱子共 $65$。网格线可能跳过数字，所以假定每条线代表 $1$ 就会读错，算上其他柱子也会超出。",
@@ -6702,6 +7119,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-with-circle-graphs": {
+    intro: t(
+      "A sector's percent is its share of the whole: $25\\%$ of $\\$200$ is $0.25 \\times 200 = \\$50$.\n\nCheck: four such sectors would make $100\\%$ and $\\$200$.\n\nIn this lesson we turn sector percents into amounts and into central angles.",
+      "扇形的百分比是它占整体的份额：$200$ 美元的 $25\\%$ 是 $0.25 \\times 200 = 50$ 美元。\n\n检验：四个这样的扇形合起来是 $100\\%$，即 $200$ 美元。\n\n本课我们把扇形的百分比化成数量和圆心角。",
+    ),
+    watch: t("Multiply by the percent as a decimal: $25\\%$ is $0.25$, not $25$.", "百分比要化成小数再乘：$25\\%$ 是 $0.25$，不是 $25$。"),
+    hardWatch: t(
+      "A full circle is $360^\\circ$, so a sector's angle is its percent of $360^\\circ$: $25\\%$ gives $90^\\circ$; the number of responses does not change the angle.",
+      "整个圆是 $360^\\circ$，扇形的角是 $360^\\circ$ 的相应百分比：$25\\%$ 对应 $90^\\circ$；回答的人数不影响角度。",
+    ),
     tip: t(
       "Each sector's label is its percent of the whole amount, so multiply the total by that percent as a decimal. A $25\\%$ slice of a $200$-dollar budget is $50$ dollars. The label is not the amount itself, and the percents across the whole graph add to $100\\%$.",
       "每个扇形的标签是它占总量的百分比，所以用总量乘这个百分比的小数形式。$200$ 美元预算中 $25\\%$ 的部分是 $50$ 美元。标签不是金额本身，整个图的百分比之和是 $100\\%$。",
@@ -6712,6 +7138,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-for-a-count-given-a-probability": {
+    intro: t(
+      "If $P(\\text{red}) = \\frac{1}{3}$ and there are $5$ red marbles, the total $T$ satisfies $\\frac{5}{T} = \\frac{1}{3}$, so $T = 15$.\n\nCheck: $\\frac{5}{15} = \\frac{1}{3}$.\n\nIn this lesson we use a probability to find an unknown count.",
+      "若 $P(\\text{红}) = \\frac{1}{3}$ 且有 $5$ 颗红球，总数 $T$ 满足 $\\frac{5}{T} = \\frac{1}{3}$，所以 $T = 15$。\n\n检验：$\\frac{5}{15} = \\frac{1}{3}$。\n\n本课我们由概率求未知的数量。",
+    ),
+    watch: t(
+      "The probability compares red with the whole bag, not with the other colors: $15$ in all means $10$ are not red.",
+      "概率是红球与全部球之比，不是与其他颜色之比：共 $15$ 颗，非红球是 $10$ 颗。",
+    ),
+    hardWatch: t(
+      "After removing some marbles, find the new total first: $5$ red at $\\frac{1}{3}$ needs $15$ in all, so from $5$ red and $14$ blue remove $19 - 15 = 4$ blue.",
+      "取出一些球后，先求新的总数：$5$ 颗红球占 $\\frac{1}{3}$ 需要共 $15$ 颗，所以从 $5$ 红 $14$ 蓝中取出 $19 - 15 = 4$ 颗蓝球。",
+    ),
     tip: t(
       "A probability is favorable over total, so write that fraction with the total as an unknown and solve. With $5$ favorable and a probability of $\\frac{1}{3}$: $\\frac{5}{n} = \\frac{1}{3}$, so $n = 15$. Adding the numerator and denominator, or treating the favorable count as the total, is the trap.",
       "概率是有利数除以总数，所以把总数设为未知数，写出这个分数再求解。有利数 $5$，概率 $\\frac{1}{3}$：$\\frac{5}{n} = \\frac{1}{3}$，所以 $n = 15$。把分子分母相加，或者把有利数当成总数，都是陷阱。",
@@ -6722,6 +7160,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-with-event-relationships": {
+    intro: t(
+      "An event and its complement add to $100\\%$: if rain has probability $30\\%$, no rain has $70\\%$.\n\nCheck: $30\\% + 70\\% = 100\\%$.\n\nIn this lesson we use complements and events that cannot happen together.",
+      "一个事件与它的对立事件概率之和是 $100\\%$：下雨的概率是 $30\\%$，不下雨就是 $70\\%$。\n\n检验：$30\\% + 70\\% = 100\\%$。\n\n本课我们使用对立事件和互斥事件。",
+    ),
+    watch: t(
+      "The complement is $100\\%$ minus the probability, not the probability itself or half of it.",
+      "对立事件的概率是 $100\\%$ 减去原概率，不是原概率，也不是它的一半。",
+    ),
+    hardWatch: t(
+      "If $A$ and $B$ cannot both occur, $P(A \\text{ or } B) = P(A) + P(B)$, so neither has $100\\% - 20\\% - 30\\% = 50\\%$.",
+      "若 $A$ 与 $B$ 不能同时发生，$P(A \\text{ 或 } B) = P(A) + P(B)$，两者都不发生的概率是 $100\\% - 20\\% - 30\\% = 50\\%$。",
+    ),
     tip: t(
       "An event and its opposite cover everything, so their probabilities add to $100\\%$. If the chance of snow is $35\\%$, the chance of no snow is $65\\%$. Subtract from $100\\%$ rather than from $1$ when working in percents, since mixing the two forms gives a nonsense value.",
       "一个事件与它的对立事件涵盖全部情况，所以概率之和是 $100\\%$。下雪的概率是 $35\\%$，不下雪的概率就是 $65\\%$。用百分比时要从 $100\\%$ 中减，而不是从 $1$ 中减，混用两种形式会得到荒谬的值。",
@@ -6732,6 +7182,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-union-with-overlap": {
+    intro: t(
+      "Add the two groups and subtract the overlap once: $10$ in a sport, $12$ in music and $4$ in both make $10 + 12 - 4 = 18$ in at least one.\n\nCheck: sport only $6$, music only $8$, both $4$: $6 + 8 + 4 = 18$.\n\nIn this lesson we count unions and use them to find probabilities.",
+      "两组相加，再减去一次重叠：$10$ 人运动、$12$ 人学音乐、$4$ 人都参加，至少参加一项的有 $10 + 12 - 4 = 18$ 人。\n\n检验：只运动 $6$，只学音乐 $8$，都参加 $4$：$6 + 8 + 4 = 18$。\n\n本课我们求并集的人数，并用它求概率。",
+    ),
+    watch: t(
+      "The overlap is counted in both groups, so subtract it; $10 + 12 = 22$ counts those $4$ twice.",
+      "重叠部分在两组中各算了一次，要减去；$10 + 12 = 22$ 把这 $4$ 人算了两次。",
+    ),
+    hardWatch: t(
+      '"Neither" is the total minus the union: of $30$ people, $30 - 18 = 12$ are in neither, so the probability is $\\frac{12}{30} = \\frac{2}{5}$.',
+      "“都不”是总数减并集：$30$ 人中有 $30 - 18 = 12$ 人都不参加，概率是 $\\frac{12}{30} = \\frac{2}{5}$。",
+    ),
     tip: t(
       "Adding two groups counts people in both twice, so subtract the overlap once: at least one equals first plus second minus both. With $10$, $7$ and $3$ in both: $14$. The sum alone is too big, and subtracting the overlap twice gives those in exactly one group.",
       "把两组相加时，同时属于两组的人被数了两次，所以减去一次重叠：至少属于一组等于第一组加第二组减两者都有。$10$、$7$，两者都有 $3$：共 $14$。只相加就太大了，减两次重叠得到的是恰好属于一组的人。",
@@ -6742,6 +7204,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-a-conditional-probability": {
+    intro: t(
+      "Given that a student is a senior, look only at seniors: if $6$ of $20$ seniors drive, the probability is $\\frac{6}{20} = \\frac{3}{10}$.\n\nCheck: the denominator is the group the condition names.\n\nIn this lesson we read conditional probabilities and use $P(A \\text{ and } B) = P(A) \\cdot P(B \\mid A)$.",
+      "已知是高年级学生，就只看高年级学生：$20$ 名高年级学生中 $6$ 人开车，概率是 $\\frac{6}{20} = \\frac{3}{10}$。\n\n检验：分母是条件所说的群体。\n\n本课我们理解条件概率，并使用 $P(A \\text{ 且 } B) = P(A) \\cdot P(B \\mid A)$。",
+    ),
+    watch: t(
+      "The condition shrinks the sample space: divide by the seniors, not by all students.",
+      "条件缩小了样本空间：要除以高年级学生数，不是全体学生数。",
+    ),
+    hardWatch: t(
+      "Multiply, do not add: $P(A) = \\frac{1}{2}$ and $P(B \\mid A) = \\frac{1}{3}$ give $P(A \\text{ and } B) = \\frac{1}{6}$.",
+      "要相乘，不是相加：$P(A) = \\frac{1}{2}$，$P(B \\mid A) = \\frac{1}{3}$，则 $P(A \\text{ 且 } B) = \\frac{1}{6}$。",
+    ),
     tip: t(
       "The stated condition restricts the possibilities to one group, so that group's size becomes the denominator. If $3$ of $20$ juniors cycle, a chosen junior cycles with probability $\\frac{3}{20}$. Dividing by a whole school's count is the trap. Reduce the fraction if it can be simplified.",
       "所述的条件把可能性限制在一组内，所以这一组的人数成为分母。$20$ 名三年级学生中有 $3$ 人骑车，选一名三年级学生，骑车的概率是 $\\frac{3}{20}$。除以全校人数是陷阱。分数能约分就约分。",
@@ -6752,6 +7226,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-multiplying-independent-probabilities": {
+    intro: t(
+      "For independent events, the probability that both occur is the product: $\\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}$.\n\nCheck: half of the time the first occurs, and two thirds of those times the second does too.\n\nIn this lesson we multiply probabilities of independent events, including repeated trials.",
+      "独立事件同时发生的概率是它们的积：$\\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}$。\n\n检验：一半的情况下第一个发生，其中三分之二的情况下第二个也发生。\n\n本课我们把独立事件的概率相乘，包括重复试验。",
+    ),
+    watch: t(
+      '"Both" multiplies; adding $\\frac{1}{2} + \\frac{2}{3}$ gives more than $1$, which no probability can be.',
+      "“都发生”要相乘；$\\frac{1}{2} + \\frac{2}{3}$ 大于 $1$，不可能是概率。",
+    ),
+    hardWatch: t(
+      "Repeated trials multiply once per trial: $3$ heads in $3$ flips is $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8}$, not $\\frac{3}{2}$.",
+      "重复试验每次都要乘一次：$3$ 次都是正面的概率是 $\\left(\\frac{1}{2}\\right)^{3} = \\frac{1}{8}$，不是 $\\frac{3}{2}$。",
+    ),
     tip: t(
       "Independent means one outcome has no effect on the other, so the chance that both occur is the product. For $\\frac{1}{4}$ and $\\frac{2}{3}$: $\\frac{1}{6}$. Adding gives a larger number, but requiring two things should make the probability smaller. Reduce the given fractions first to make it simple.",
       "独立表示一个结果不影响另一个，所以两者同时发生的概率是积。$\\frac{1}{4}$ 和 $\\frac{2}{3}$：$\\frac{1}{6}$。相加得到更大的数，但要求两件事都发生，概率应该更小。先把给定的分数约分，计算更简单。",
@@ -6762,6 +7248,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-without-replacement-probability": {
+    intro: t(
+      "Without replacement, the second draw has one card fewer: from $3$ red and $4$ blue, both red is $\\frac{3}{7} \\cdot \\frac{2}{6} = \\frac{1}{7}$.\n\nCheck: there are $\\binom{7}{2} = 21$ pairs and $\\binom{3}{2} = 3$ red pairs: $\\frac{3}{21} = \\frac{1}{7}$.\n\nIn this lesson we multiply probabilities when the draws are not replaced.",
+      "不放回时，第二次少了一张：从 $3$ 红 $4$ 蓝中抽两张都是红色的概率是 $\\frac{3}{7} \\cdot \\frac{2}{6} = \\frac{1}{7}$。\n\n检验：共 $\\binom{7}{2} = 21$ 对，红色对有 $\\binom{3}{2} = 3$ 个：$\\frac{3}{21} = \\frac{1}{7}$。\n\n本课我们在不放回抽取时把概率相乘。",
+    ),
+    watch: t(
+      "Both the count and the total drop after a red is drawn: the second factor is $\\frac{2}{6}$, not $\\frac{3}{7}$ again.",
+      "抽出一张红色后，红色数和总数都减少：第二个因数是 $\\frac{2}{6}$，不是再用 $\\frac{3}{7}$。",
+    ),
+    hardWatch: t(
+      "For red then blue, the blue count stays the same while the total drops: $\\frac{3}{7} \\cdot \\frac{4}{6} = \\frac{2}{7}$.",
+      "先红后蓝时，蓝色数不变而总数减少：$\\frac{3}{7} \\cdot \\frac{4}{6} = \\frac{2}{7}$。",
+    ),
     tip: t(
       "Multiply along the draws, adjusting after each one. For two of the same kind, both the top and the bottom drop by $1$. With $5$ green and $3$ white: $\\frac{5}{8} \\cdot \\frac{4}{7} = \\frac{5}{14}$. Using $\\frac{5}{8}$ twice describes putting the card back, which the problem rules out.",
       "沿着抽取的顺序相乘，每次抽取后都要调整。两次抽同一种时，分子分母都减 $1$。$5$ 绿 $3$ 白：$\\frac{5}{8} \\cdot \\frac{4}{7} = \\frac{5}{14}$。两次都用 $\\frac{5}{8}$ 描述的是把卡片放回，而题目排除了这一点。",
@@ -6772,6 +7270,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-problem-solving-with-dependent-selections": {
+    intro: t(
+      "Once a girl is picked from $3$ girls and $4$ boys, $2$ girls remain among $6$ people, so the second is a girl with probability $\\frac{2}{6} = \\frac{1}{3}$.\n\nCheck: the first pick changes both counts for the second.\n\nIn this lesson we solve problems with selections that depend on earlier ones.",
+      "从 $3$ 名女生、$4$ 名男生中选出一名女生后，$6$ 人中剩 $2$ 名女生，所以第二个是女生的概率是 $\\frac{2}{6} = \\frac{1}{3}$。\n\n检验：第一次选择改变了第二次的两个数。\n\n本课我们解决前后相关的选择问题。",
+    ),
+    watch: t("A given first pick is already known; do not multiply by its probability again.", "已知第一次的结果时，不要再乘它的概率。"),
+    hardWatch: t(
+      '"Different" happens two ways, girl then boy or boy then girl: $\\frac{3}{7} \\cdot \\frac{4}{6} + \\frac{4}{7} \\cdot \\frac{3}{6} = \\frac{4}{7}$.',
+      "“不同”有两种情况，先女后男或先男后女：$\\frac{3}{7} \\cdot \\frac{4}{6} + \\frac{4}{7} \\cdot \\frac{3}{6} = \\frac{4}{7}$。",
+    ),
     tip: t(
       "Once the first pick is known, only the second is uncertain, so update the group and write a single fraction. From $5$ seniors and $4$ juniors, after a senior is chosen, the chance of another is $\\frac{4}{8} = \\frac{1}{2}$. Multiplying by the first pick's chance answers a different question.",
       "第一次的结果已知后，只有第二次不确定，所以更新这一组，写出一个分数。$5$ 名高年级和 $4$ 名低年级学生，选出一名高年级后，再选到高年级的概率是 $\\frac{4}{8} = \\frac{1}{2}$。再乘第一次的概率，回答的是另一个问题。",
@@ -6782,6 +7289,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-probability-of-an-arrangement": {
+    intro: t(
+      "In a random line of $6$ people, each person is equally likely to be in any position, so the chance Ana is third is $\\frac{1}{6}$.\n\nCheck: $5!$ of the $6!$ orders put Ana third, and $\\frac{5!}{6!} = \\frac{1}{6}$.\n\nIn this lesson we find probabilities of arrangements by counting orders.",
+      "$6$ 人随机排成一行，每人在每个位置的可能性相同，所以 Ana 排第三的概率是 $\\frac{1}{6}$。\n\n检验：$6!$ 种排法中有 $5!$ 种让 Ana 排第三，$\\frac{5!}{6!} = \\frac{1}{6}$。\n\n本课我们通过数排列求概率。",
+    ),
+    watch: t(
+      "The particular position does not matter; each of the $6$ positions has the same chance $\\frac{1}{6}$.",
+      "具体是哪个位置不影响结果；$6$ 个位置的概率都是 $\\frac{1}{6}$。",
+    ),
+    hardWatch: t(
+      "Glue the two items into one block: $X$ right before $Y$ in $6$ items gives $5!$ orders out of $6!$, so the probability is $\\frac{1}{6}$; either order would be $\\frac{2}{6}$.",
+      "把两件物品捆成一块：$6$ 件中 $X$ 紧挨在 $Y$ 左边有 $5!$ 种排法，占 $6!$ 种，概率是 $\\frac{1}{6}$；若不论顺序则是 $\\frac{2}{6}$。",
+    ),
     tip: t(
       "In a random lineup, a given person is equally likely to occupy each spot, so the probability of one specific spot is $1$ over the number of people. With $8$ people, it is $\\frac{1}{8}$. No factorials are needed, and counting all arrangements gives the same result the long way.",
       "随机排队时，某个人占据每个位置的可能性相同，所以在某个特定位置的概率是 $1$ 除以人数。$8$ 个人时是 $\\frac{1}{8}$。不需要阶乘，数出所有排列也会得到同样的结果，只是绕了远路。",
@@ -6792,6 +7311,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-probability-from-a-sample-space": {
+    intro: t(
+      "With equally likely outcomes, divide the favorable count by the total: a spinner numbered $1$ to $10$ lands above $7$ in $3$ ways, so the probability is $\\frac{3}{10}$.\n\nCheck: $8$, $9$ and $10$ are the only numbers above $7$.\n\nIn this lesson we count outcomes in a sample space, including pairs from two dice.",
+      "结果等可能时，用有利结果数除以总数：编号 $1$ 到 $10$ 的转盘转到大于 $7$ 的数有 $3$ 种，概率是 $\\frac{3}{10}$。\n\n检验：大于 $7$ 的只有 $8$、$9$、$10$。\n\n本课我们在样本空间中数结果，包括两个骰子的点数对。",
+    ),
+    watch: t(
+      '"Greater than $7$" leaves out $7$ itself; count $10 - 7 = 3$ numbers, not $4$.',
+      "“大于 $7$”不包括 $7$ 本身；共 $10 - 7 = 3$ 个数，不是 $4$ 个。",
+    ),
+    hardWatch: t(
+      "Two dice give ordered pairs: a $4$-sided and a $6$-sided die have $4 \\cdot 6 = 24$ outcomes, not $4 + 6 = 10$; list the pairs with the target sum.",
+      "两个骰子的结果是有序数对：$4$ 面和 $6$ 面的骰子有 $4 \\cdot 6 = 24$ 个结果，不是 $4 + 6 = 10$ 个；列出和为目标值的点数对。",
+    ),
     tip: t(
       "List the favorable outcomes and count them, watching whether the boundary counts. On a spinner from $1$ to $8$, greater than $5$ means $6$, $7$ and $8$, so the probability is $\\frac{3}{8}$. Including the $5$ itself gives one too many, as the word greater excludes it.",
       "列出有利结果并数一数，注意边界算不算。在 $1$ 到 $8$ 的转盘上，大于 $5$ 意味着 $6$、$7$、$8$，所以概率是 $\\frac{3}{8}$。把 $5$ 也算进去就多了一个，因为“大于”排除了它。",
@@ -6802,6 +7333,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-geometric-probability": {
+    intro: t(
+      "For a random point, the probability is the favorable area over the whole area: a square of side $2$ inside a square of side $8$ gives $\\frac{4}{64} = \\frac{1}{16}$.\n\nCheck: the side ratio is $\\frac{1}{4}$, and $\\left(\\frac{1}{4}\\right)^{2} = \\frac{1}{16}$.\n\nIn this lesson we find probabilities from areas and from lengths.",
+      "随机取点时，概率是有利面积除以总面积：边长 $8$ 的正方形内有边长 $2$ 的正方形，概率是 $\\frac{4}{64} = \\frac{1}{16}$。\n\n检验：边长之比是 $\\frac{1}{4}$，$\\left(\\frac{1}{4}\\right)^{2} = \\frac{1}{16}$。\n\n本课我们用面积和长度求概率。",
+    ),
+    watch: t(
+      "Compare areas, not sides: $\\frac{2}{8}$ is the ratio of sides, not the probability.",
+      "比较面积而不是边长：$\\frac{2}{8}$ 是边长之比，不是概率。",
+    ),
+    hardWatch: t(
+      'On a segment use lengths, and "within $d$ of a point" covers $d$ on each side: within $2$ of the midpoint of a segment of length $20$ has probability $\\frac{4}{20} = \\frac{1}{5}$.',
+      "在线段上用长度，“距某点不超过 $d$”包括两侧各 $d$：在长 $20$ 的线段上距中点不超过 $2$ 的概率是 $\\frac{4}{20} = \\frac{1}{5}$。",
+    ),
     tip: t(
       "A random point in a region lands in a part with probability equal to the area of the part over the whole. Compare areas, so square the sides: a square of side $4$ inside one of side $10$ gives $\\frac{16}{100} = \\frac{4}{25}$. The ratio of sides, $\\frac{2}{5}$, is the trap.",
       "随机点落在某部分的概率，等于这部分的面积除以整体的面积。比较的是面积，所以要把边长平方：边长 $10$ 的正方形中有边长 $4$ 的正方形，概率是 $\\frac{16}{100} = \\frac{4}{25}$。边长之比 $\\frac{2}{5}$ 就是陷阱。",
@@ -6812,6 +7355,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-an-expected-value": {
+    intro: t(
+      "Multiply each value by its probability and add: paying $\\$10$ with probability $20\\%$ and $\\$5$ otherwise gives $0.2(10) + 0.8(5) = 6$ dollars.\n\nCheck: $6$ lies between $5$ and $10$, nearer the more likely $5$.\n\nIn this lesson we compute expected values of variables with two or three values.",
+      "每个值乘以它的概率再相加：以 $20\\%$ 的概率付 $10$ 美元、否则付 $5$ 美元，期望是 $0.2(10) + 0.8(5) = 6$ 美元。\n\n检验：$6$ 在 $5$ 与 $10$ 之间，更靠近可能性更大的 $5$。\n\n本课我们计算取两个或三个值的变量的期望值。",
+    ),
+    watch: t(
+      '"Otherwise" has the remaining probability, $100\\% - 20\\% = 80\\%$; the values are not equally likely.',
+      "“否则”的概率是剩下的 $100\\% - 20\\% = 80\\%$；各值不是等可能的。",
+    ),
+    hardWatch: t(
+      "Use every value: with three values, check that the probabilities add to $100\\%$ and that the expected value lies between the least and greatest values.",
+      "每个值都要用到：有三个值时，检查概率之和是 $100\\%$，并且期望值在最小值和最大值之间。",
+    ),
     tip: t(
       "Expected value is the sum of each outcome times its probability. If a game pays $10$ dollars at $30\\%$ and $1$ dollar otherwise, the other chance is $70\\%$: $3 + 0.7 = 3.7$ dollars. The plain average of the two payouts ignores how likely each is, so it is wrong here.",
       "期望值是每个结果乘它的概率之和。游戏以 $30\\%$ 的概率付 $10$ 美元，否则付 $1$ 美元，另一个概率是 $70\\%$：$3 + 0.7 = 3.7$ 美元。两个赔付的简单平均忽略了各自的可能性，所以这里是错的。",
@@ -6822,6 +7377,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-problem-solving-with-expected-value": {
+    intro: t(
+      "One prize of $\\$50$ among $20$ tickets gives each ticket expected winnings of $\\frac{1}{20} \\cdot 50 = \\$2.50$.\n\nCheck: the $20$ tickets together win $\\$50$, and $\\frac{50}{20} = 2.5$.\n\nIn this lesson we use expected value to judge raffles and games, including their costs.",
+      "$20$ 张票中有一个 $50$ 美元的奖，每张票的期望奖金是 $\\frac{1}{20} \\cdot 50 = 2.50$ 美元。\n\n检验：$20$ 张票合计赢 $50$ 美元，$\\frac{50}{20} = 2.5$。\n\n本课我们用期望值分析抽奖和游戏，包括它们的成本。",
+    ),
+    watch: t(
+      "A ticket does not win the prize for sure; weight the prize by the chance of winning it.",
+      "一张票不一定中奖；奖金要乘以中奖的概率。",
+    ),
+    hardWatch: t(
+      "The cost is paid on every play, so subtract it after weighting the prize: $\\frac{1}{10} \\cdot 40 - 5 = -1$ dollar per play.",
+      "每次玩都要付成本，所以先给奖金加权再减成本：$\\frac{1}{10} \\cdot 40 - 5 = -1$ 美元每次。",
+    ),
     tip: t(
       "A ticket's expected winnings are the prize times the chance of winning. With one prize among $N$ tickets, that is the prize over $N$. A $20$-dollar prize among $50$ tickets gives $\\frac{2}{5}$ of a dollar. The cost is excluded here, because the question asks for winnings before it.",
       "一张票的期望奖金是奖金乘中奖概率。$N$ 张票中有一个奖时，就是奖金除以 $N$。$50$ 张票中 $20$ 美元的奖，期望是 $\\frac{2}{5}$ 美元。这里不算成本，因为题目问的是扣除成本前的奖金。",
@@ -6832,6 +7399,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-independent-choices": {
+    intro: t(
+      "When each choice can go with every other, multiply: $3$ shirts, $4$ pants and $2$ hats make $3 \\cdot 4 \\cdot 2 = 24$ outfits.\n\nCheck: one shirt goes with $4 \\cdot 2 = 8$ outfits, and $3 \\cdot 8 = 24$.\n\nIn this lesson we count choices with the product rule.",
+      "每个选择都能与其他选择搭配时相乘：$3$ 件衬衫、$4$ 条裤子、$2$ 顶帽子共 $3 \\cdot 4 \\cdot 2 = 24$ 种搭配。\n\n检验：一件衬衫有 $4 \\cdot 2 = 8$ 种搭配，$3 \\cdot 8 = 24$。\n\n本课我们用乘法原理计数。",
+    ),
+    watch: t(
+      "One of each multiplies; adding $3 + 4 + 2 = 9$ counts picking a single item.",
+      "各选一种要相乘；$3 + 4 + 2 = 9$ 是只选一件的数目。",
+    ),
+    hardWatch: t(
+      "Remove unavailable options before multiplying: with $1$ of $3$ shirts out, there are $2 \\cdot 4 \\cdot 2 = 16$ outfits.",
+      "先去掉不能选的再相乘：$3$ 件衬衫中 $1$ 件不能穿时，共 $2 \\cdot 4 \\cdot 2 = 16$ 种搭配。",
+    ),
     tip: t(
       "When a choice from each category is made independently, multiply the numbers of options. With $3$ hats, $5$ shirts and $2$ belts, there are $30$ outfits. Adding them gives $10$, which counts single items and not full combinations. A tree diagram confirms that each branch splits again.",
       "每一类各选一项且相互独立时，把选项数相乘。$3$ 顶帽子、$5$ 件衬衫、$2$ 条腰带，有 $30$ 种搭配。相加得 $10$，数的是单件而不是完整搭配。树状图可以确认每个分支都会再分。",
@@ -6842,6 +7421,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-character-codes": {
+    intro: t(
+      "Each place multiplies by its number of options: $2$ letters from $5$ and then $1$ digit from $10$, repeats allowed, make $5 \\cdot 5 \\cdot 10 = 250$ codes.\n\nCheck: $5^{2} = 25$ letter parts, each followed by $10$ digits.\n\nIn this lesson we count codes with and without repeated characters.",
+      "每一位都乘以它的选择数：从 $5$ 个字母中选 $2$ 个、再从 $10$ 个数字中选 $1$ 个，可以重复，共 $5 \\cdot 5 \\cdot 10 = 250$ 种编码。\n\n检验：字母部分有 $5^{2} = 25$ 种，每种后面接 $10$ 个数字。\n\n本课我们数可以重复和不能重复的编码。",
+    ),
+    watch: t(
+      "Two places of $5$ options are $5^{2} = 25$, not $5 \\cdot 2 = 10$.",
+      "两位各 $5$ 种选择是 $5^{2} = 25$，不是 $5 \\cdot 2 = 10$。",
+    ),
+    hardWatch: t(
+      "If two digits must differ, the second has one option fewer: $10 \\cdot 9 = 90$, not $10^{2} = 100$.",
+      "若两个数字必须不同，第二个少一种选择：$10 \\cdot 9 = 90$，不是 $10^{2} = 100$。",
+    ),
     tip: t(
       "Each position is a separate choice, so multiply one factor per character. With repetition allowed, the count of options stays fixed, giving powers. With $3$ letters from $5$ and $2$ digits from $10$: $5^3 \\cdot 10^2 = 12{,}500$. Multiplying the number of positions by the options, as in $3 \\cdot 5$, is wrong.",
       "每个位置都是单独的选择，所以每个字符乘一个因子。允许重复时，选项数不变，就得到幂。从 $5$ 个字母选 $3$ 个、从 $10$ 个数字选 $2$ 个：$5^3 \\cdot 10^2 = 12{,}500$。用位置数乘选项数，比如 $3 \\cdot 5$，就错了。",
@@ -6852,6 +7443,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-permutations": {
+    intro: t(
+      "When order matters and nothing repeats, multiply down: the top $3$ places among $6$ runners can go $6 \\cdot 5 \\cdot 4 = 120$ ways.\n\nCheck: $\\binom{6}{3} = 20$ groups, each in $3! = 6$ orders: $20 \\cdot 6 = 120$.\n\nIn this lesson we count ordered arrangements.",
+      "顺序有关且不重复时，依次递减相乘：$6$ 名选手争前 $3$ 名有 $6 \\cdot 5 \\cdot 4 = 120$ 种结果。\n\n检验：$\\binom{6}{3} = 20$ 组，每组有 $3! = 6$ 种顺序：$20 \\cdot 6 = 120$。\n\n本课我们数有顺序的排列。",
+    ),
+    watch: t(
+      "One runner cannot take two places, so the options drop by one each time: $6 \\cdot 5 \\cdot 4$, not $6^{3}$.",
+      "一名选手不能占两个名次，所以选择数每次减一：$6 \\cdot 5 \\cdot 4$，不是 $6^{3}$。",
+    ),
+    hardWatch: t(
+      "With a block rule, arrange each block and multiply: $4$ books first and then $2$ maps give $4! \\cdot 2! = 48$ orders, not $4! + 2!$.",
+      "有分段要求时，分别排列每段再相乘：先 $4$ 本书后 $2$ 张地图有 $4! \\cdot 2! = 48$ 种排法，不是 $4! + 2!$。",
+    ),
     tip: t(
       "Filling ordered places, each one uses a person who cannot appear again, so the options fall by $1$. For the top $3$ of $8$ runners: $8 \\cdot 7 \\cdot 6 = 336$. Dividing by a factorial treats order as irrelevant, which is the wrong model, since first and second differ.",
       "填充有顺序的名次时，每个名次用掉一个人，这个人不能再出现，所以选项减 $1$。$8$ 名选手的前 $3$ 名：$8 \\cdot 7 \\cdot 6 = 336$。除以阶乘就是认为顺序无关，模型错了，因为第一名和第二名不同。",
@@ -6862,6 +7465,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-combinations": {
+    intro: t(
+      "When order does not matter, divide out the orders: groups of $2$ from $8$ people number $\\frac{8 \\cdot 7}{2} = 28$.\n\nCheck: each of $8$ people pairs with $7$ others, and each pair is counted twice.\n\nIn this lesson we count unordered groups, also groups made of two parts.",
+      "顺序无关时，要除去顺序：从 $8$ 人中选 $2$ 人有 $\\frac{8 \\cdot 7}{2} = 28$ 组。\n\n检验：$8$ 人每人与其他 $7$ 人配对，每对被算了两次。\n\n本课我们数不计顺序的组合，包括由两部分组成的组合。",
+    ),
+    watch: t(
+      "A group of $2$ is the same in either order; $8 \\cdot 7 = 56$ counts each group twice.",
+      "$2$ 人一组，顺序不同仍是同一组；$8 \\cdot 7 = 56$ 把每组算了两次。",
+    ),
+    hardWatch: t(
+      "For a team from two groups, choose from each and multiply: $\\binom{5}{2}\\binom{4}{2} = 10 \\cdot 6 = 60$, not $\\binom{9}{4}$.",
+      "从两组中选人组队，每组分别选再相乘：$\\binom{5}{2}\\binom{4}{2} = 10 \\cdot 6 = 60$，不是 $\\binom{9}{4}$。",
+    ),
     tip: t(
       "When order does not matter, count ordered selections and divide by the repeats. For pairs, each is counted twice, so $\\binom{n}{2} = \\frac{n(n - 1)}{2}$. From $12$ people, that is $66$ pairs. Forgetting to divide gives $132$, which counts each pair in both orders.",
       "顺序无关时，数出有序选择，再除以重复次数。对于两人组，每组被数了两次，所以 $\\binom{n}{2} = \\frac{n(n - 1)}{2}$。$12$ 个人有 $66$ 组。忘了除，得到 $132$，这是把每组按两种顺序都数了一遍。",
@@ -6872,6 +7487,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-counting-overlapping-sets": {
+    intro: t(
+      "A Venn diagram splits each set into an only part and a shared part: if $A$ has $15$ elements and $6$ are shared, then $15 - 6 = 9$ are in $A$ only.\n\nCheck: $9 + 6 = 15$.\n\nIn this lesson we find the parts of overlapping sets.",
+      "韦恩图把每个集合分成独有部分和公共部分：$A$ 有 $15$ 个元素，公共元素 $6$ 个，则只在 $A$ 中的有 $15 - 6 = 9$ 个。\n\n检验：$9 + 6 = 15$。\n\n本课我们求重叠集合的各个部分。",
+    ),
+    watch: t('"$A$ only" leaves out the shared elements; $15$ is all of $A$.', "“只在 $A$ 中”不包括公共元素；$15$ 是 $A$ 的全部。"),
+    hardWatch: t(
+      "Remove those in neither first, then use $|A| + |B| - \\text{both} = |A \\cup B|$: of $40$, with $8$ in neither, $20 + 18 - x = 32$ gives $x = 6$.",
+      "先去掉都不在的，再用 $|A| + |B| - \\text{公共} = |A \\cup B|$：$40$ 人中 $8$ 人都不在，$20 + 18 - x = 32$ 得 $x = 6$。",
+    ),
     tip: t(
       "Elements in only one set are those remaining after shared ones are removed: $|A| - |A \\cap B|$. If $A$ has $20$ and $7$ are shared, then $13$ are in $A$ only. The size of $B$ is not needed, and it is a distractor. Adding the sets finds the union instead.",
       "只属于一个集合的元素，是去掉共有元素后剩下的：$|A| - |A \\cap B|$。$A$ 有 $20$ 个，共有 $7$ 个，则只属于 $A$ 的有 $13$ 个。不需要 $B$ 的大小，它只是干扰。把集合相加求的是并集。",
@@ -6882,6 +7506,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-possible-set-sizes": {
+    intro: t(
+      "The overlap of two sets cannot exceed the smaller set: with $|A| = 6$ and $|B| = 10$, at most $6$ elements are in both, when $A$ lies inside $B$.\n\nCheck: every shared element belongs to $A$, which has only $6$.\n\nIn this lesson we find the greatest and least possible sizes of overlaps and unions.",
+      "两个集合的交集不会超过较小的集合：$|A| = 6$，$|B| = 10$ 时，至多 $6$ 个元素在两者中，即 $A$ 包含在 $B$ 中时。\n\n检验：每个公共元素都属于 $A$，而 $A$ 只有 $6$ 个元素。\n\n本课我们求交集和并集可能的最大值和最小值。",
+    ),
+    watch: t(
+      "A bound is the answer only if some case reaches it; $A$ inside $B$ reaches the greatest overlap.",
+      "上界只有能取到时才是答案；$A$ 包含在 $B$ 中时取到最大交集。",
+    ),
+    hardWatch: t(
+      "The union contains the larger set, so it has at least $|B| = 10$ elements, reached when $A$ lies inside $B$; at most it has $6 + 10 = 16$.",
+      "并集包含较大的集合，所以至少有 $|B| = 10$ 个元素，在 $A$ 包含在 $B$ 中时取到；至多有 $6 + 10 = 16$ 个。",
+    ),
     tip: t(
       "A shared element must belong to each set, so the overlap cannot exceed the smaller set. The most it can hold is when the smaller set lies entirely inside the larger. For sizes $12$ and $20$, the greatest overlap is $12$. Choosing the larger size or the sum breaks that limit.",
       "共有元素必须同时属于两个集合，所以重叠不能超过较小的集合。当较小的集合完全包含在较大的集合内时，重叠最多。大小 $12$ 和 $20$ 时，最大重叠是 $12$。选较大的值或和，都超过了这个限度。",
@@ -6892,6 +7528,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-estimating-a-population-mean": {
+    intro: t(
+      "A random sample's mean estimates the population mean: a sample mean of $2.5$ pets per household in a town of $1000$ households suggests about $2.5 \\times 1000 = 2500$ pets.\n\nCheck: $\\frac{2500}{1000} = 2.5$.\n\nIn this lesson we scale sample means to totals and read margins of error.",
+      "随机样本的平均数可以估计总体平均数：样本平均每户 $2.5$ 只宠物，$1000$ 户的城镇约有 $2.5 \\times 1000 = 2500$ 只。\n\n检验：$\\frac{2500}{1000} = 2.5$。\n\n本课我们用样本平均数估计总量，并理解误差范围。",
+    ),
+    watch: t("Multiply by the number of households in the town, not in the sample.", "要乘以全镇的户数，不是样本的户数。"),
+    hardWatch: t(
+      "A margin of error applies on both sides: a mean of $50$ with margin $3$ gives the interval from $47$ to $53$.",
+      "误差范围在两侧都适用：平均数 $50$、误差范围 $3$，区间是 $47$ 到 $53$。",
+    ),
     tip: t(
       "A random sample's mean estimates the mean of the whole population, so multiply it by the population's size for a total. With a mean of $2.5$ across $1{,}000$ homes, the estimate is $2{,}500$. The sample's size only affects how reliable this is, so using it in the calculation is the trap.",
       "随机样本的平均数估计了总体的平均数，所以乘总体的大小得到总量。$1{,}000$ 户平均 $2.5$，估计值是 $2{,}500$。样本大小只影响可靠程度，所以把它代入计算就是陷阱。",
@@ -6902,6 +7547,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-the-empirical-rule": {
+    intro: t(
+      "For a normal distribution, about $68\\%$ of values lie within one standard deviation of the mean, $95\\%$ within two and $99.7\\%$ within three. With mean $50$ and standard deviation $5$, about $68\\%$ lie between $45$ and $55$.\n\nCheck: $45 = 50 - 5$ and $55 = 50 + 5$.\n\nIn this lesson we use the empirical rule for percents and counts.",
+      "正态分布中，约 $68\\%$ 的值在平均数一个标准差以内，$95\\%$ 在两个以内，$99.7\\%$ 在三个以内。平均数 $50$、标准差 $5$ 时，约 $68\\%$ 在 $45$ 与 $55$ 之间。\n\n检验：$45 = 50 - 5$，$55 = 50 + 5$。\n\n本课我们用经验法则求百分比和人数。",
+    ),
+    watch: t(
+      "First count how many standard deviations the interval reaches on each side, then pick $68\\%$, $95\\%$ or $99.7\\%$.",
+      "先看区间每侧到几个标准差，再选 $68\\%$、$95\\%$ 或 $99.7\\%$。",
+    ),
+    hardWatch: t(
+      "A tail above the mean is half of what lies outside: above two standard deviations is $\\frac{100\\% - 95\\%}{2} = 2.5\\%$, not $5\\%$.",
+      "平均数上方的尾部是区间外部分的一半：高于两个标准差的是 $\\frac{100\\% - 95\\%}{2} = 2.5\\%$，不是 $5\\%$。",
+    ),
     tip: t(
       "In a normal distribution, about $68\\%$ of values lie within one standard deviation of the mean, $95\\%$ within two and $99.7\\%$ within three. First find how many deviations the bounds are from the mean. With mean $100$ and deviation $10$, the range from $80$ to $120$ holds $95\\%$.",
       "在正态分布中，约 $68\\%$ 的值在平均数的一个标准差之内，$95\\%$ 在两个之内，$99.7\\%$ 在三个之内。先求出边界离平均数有几个标准差。平均数 $100$、标准差 $10$ 时，$80$ 到 $120$ 之间占 $95\\%$。",

@@ -3,7 +3,7 @@ import { Q } from "@ga/subject-math";
 
 import type { ExamSpec } from "../exam.ts";
 import { cx, sg, spec, step, tx, words, worked } from "../exam.ts";
-import { ask, askExact } from "./act-exam-kit.ts";
+import { ask, askExact, askText, opt } from "./act-exam-kit.ts";
 
 // ACT Math Prep, Algebra: the expressions, equations, inequalities and models that have no SAT Math Prep counterpart.
 
@@ -736,12 +736,17 @@ export const actExamAlgebra: ExamSpec[] = [
           ),
         );
       const other = b === a ? a + 1 : b;
-      return ask(
+      return askText(
         rng,
         `The expression $\\frac{x + ${c}}{(x - ${a})(x ${sg(-other)})}$ is not defined for which values of $x$?`,
         `$\\frac{x + ${c}}{(x - ${a})(x ${sg(-other)})}$ 在 $x$ 为哪些值时没有定义？`,
-        `${a} \\text{ and } ${other}`,
-        [`${-a} \\text{ and } ${-other}`, `${-c} \\text{ only}`, `${a} \\text{ only}`, `${-c}, ${a} \\text{ and } ${other}`],
+        opt(`${a} \\text{ and } ${other}`),
+        [
+          opt(`${-a} \\text{ and } ${-other}`),
+          opt(`${-c} \\text{ only}`),
+          opt(`${a} \\text{ only}`),
+          opt(`${-c}, ${a} \\text{ and } ${other}`),
+        ],
         worked(
           [
             step("Set the denominator to zero", "令分母为零", `$(x - ${a})(x ${sg(-other)}) = 0$.`, `$(x - ${a})(x ${sg(-other)}) = 0$。`),
@@ -1089,12 +1094,17 @@ export const actExamAlgebra: ExamSpec[] = [
   spec("Solving Absolute Value Inequalities", "解绝对值不等式", ["absolute-value-inequalities"], (rng, hard) => {
     const [c, d] = [rng.int(1, 12), rng.int(1, 15)];
     if (!hard)
-      return ask(
+      return askText(
         rng,
         `What is the solution set of $|x - ${c}| < ${d}$?`,
         `$|x - ${c}| < ${d}$ 的解集是什么？`,
-        `${c - d} < x < ${c + d}`,
-        [`x < ${c - d} \\text{ or } x > ${c + d}`, `${-c - d} < x < ${-c + d}`, `x < ${c + d}`, `${c - d - 1} < x < ${c + d + 1}`],
+        opt(`${c - d} < x < ${c + d}`),
+        [
+          opt(`x < ${c - d} \\text{ or } x > ${c + d}`),
+          opt(`${-c - d} < x < ${-c + d}`),
+          opt(`x < ${c + d}`),
+          opt(`${c - d - 1} < x < ${c + d + 1}`),
+        ],
         worked(
           [
             step("Write it without bars", "去掉绝对值", `$-${d} < x - ${c} < ${d}$.`, `$-${d} < x - ${c} < ${d}$。`),
@@ -1118,16 +1128,16 @@ export const actExamAlgebra: ExamSpec[] = [
           ],
         ),
       );
-    return ask(
+    return askText(
       rng,
       `What is the solution set of $|x - ${c}| \\ge ${d}$?`,
       `$|x - ${c}| \\ge ${d}$ 的解集是什么？`,
-      `x \\le ${c - d} \\text{ or } x \\ge ${c + d}`,
+      opt(`x \\le ${c - d} \\text{ or } x \\ge ${c + d}`),
       [
-        `${c - d} \\le x \\le ${c + d}`,
-        `x \\ge ${c + d}`,
-        `x \\le ${-c - d} \\text{ or } x \\ge ${-c + d}`,
-        `x \\le ${c - d - 1} \\text{ or } x \\ge ${c + d + 1}`,
+        opt(`${c - d} \\le x \\le ${c + d}`),
+        opt(`x \\ge ${c + d}`),
+        opt(`x \\le ${-c - d} \\text{ or } x \\ge ${-c + d}`),
+        opt(`x \\le ${c - d - 1} \\text{ or } x \\ge ${c + d + 1}`),
       ],
       worked(
         [
