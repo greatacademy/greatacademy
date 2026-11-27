@@ -54,7 +54,15 @@ const region = env.AZURE_SPEECH_REGION;
 if (!key || !region) throw new Error("AZURE_SPEECH_KEY and AZURE_SPEECH_REGION are missing from .env.local");
 
 mkdirSync(folder, { recursive: true });
-const madeNow = () => new Set(readdirSync(folder).filter((f) => /\.(mp3|wav)$/u.test(f)));
+// A recording listed in recordings.ts was made and uploaded before, though this folder may no longer hold it.
+const listedBefore = (() => {
+  try {
+    return [...readFileSync(listFile, "utf8").matchAll(/^ {2}"([^"]+)",$/gmu)].map((m) => m[1]!);
+  } catch {
+    return [];
+  }
+})();
+const madeNow = () => new Set([...listedBefore, ...readdirSync(folder).filter((f) => /\.(mp3|wav)$/u.test(f))]);
 const known = new Set((chosen.subject.reading ?? []).map((u) => u.id));
 for (const id of values.unit ?? []) if (!known.has(id)) throw new Error(`unknown reading unit ${id}`);
 const wanted = chosen.wanted();
