@@ -1,13 +1,60 @@
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
 import katex from "katex";
-import { Marked } from "marked";
+import { Marked, type TokenizerAndRendererExtension } from "marked";
 import markedKatex from "marked-katex-extension";
 
 import { tx } from "./i18n.ts";
 import { SITE_URL } from "./rpc.ts";
 
+// Han, kana and Hangul, CJK punctuation and the fullwidth forms.
+const cjk = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\u3000-\u303f\uff00-\uffef]/u;
+
+// Bold, **…**, whose text holds no further **; its closing may touch more asterisks, as in **哇****哇** or **注意。***because*.
+const strongRule = /^\*\*(?![\s*])((?:[^*]|\*(?!\*))*?[^\s*\\])\*\*/;
+// Italics, *…*, which may hold bold, as in *Is the cat wet**?***; then italics that touch further asterisks, as in *谁？**什么？*.
+const bold = String.raw`\*\*[^\s*](?:[^*]*?[^\s*])?\*\*`;
+const emRule = new RegExp(String.raw`^\*(?![\s*])((?:[^*]|${bold})*?(?:[^\s*\\]|${bold}))\*(?!\*)`);
+const emTouching = /^\*(?![\s*])([^*]*?[^\s*\\])\*/;
+const punctuation = /^[\p{P}\p{S}]+$/u;
+
+/**
+ * cjkEmphasis closes bold and italics next to CJK text, as in `**第一步。**文字`, where
+ * CommonMark's rule, written for languages with spaces, leaves the asterisks showing;
+ * and bold that marks only a punctuation mark, as in `noon**.**`, or that sits in
+ * italics, as in `*big**ger** than*`. The rest is left to the standard rule. The web
+ * and the apps render with the same rule (apps/web/src/components/Markdown.tsx and
+ * apps/nsh/lib/content.ts).
+ */
+export const cjkEmphasis: TokenizerAndRendererExtension = {
+  name: "cjkEmphasis",
+  level: "inline",
+  start(src) {
+    const at = src.indexOf("*");
+    return at < 0 ? undefined : at;
+  },
+  tokenizer(src) {
+    const touches = (match: RegExpExecArray, text: string) => cjk.test(text) || cjk.test(src.charAt(match[0].length));
+    const strong = strongRule.exec(src);
+    const strongText = strong?.[1];
+    if (strong && strongText !== undefined && (touches(strong, strongText) || punctuation.test(strongText)))
+      return { type: "strong", raw: strong[0], text: strongText, tokens: this.lexer.inlineTokens(strongText) };
+    if (src.startsWith("**")) return undefined;
+    const em = emRule.exec(src);
+    const emText = em?.[1];
+    if (em && emText !== undefined && (touches(em, emText) || emText.includes("**")))
+      return { type: "em", raw: em[0], text: emText, tokens: this.lexer.inlineTokens(emText) };
+    const near = emTouching.exec(src);
+    const nearText = near?.[1];
+    if (near && nearText !== undefined && touches(near, nearText))
+      return { type: "em", raw: near[0], text: nearText, tokens: this.lexer.inlineTokens(nearText) };
+    return undefined;
+  },
+};
+
 // Content is Markdown with TeX between $…$ and $$…$$ (docs/content.md §2), set up as on the web.
-const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }));
+const marked = new Marked(markedKatex({ throwOnError: false, nonStandard: true }), {
+  extensions: [cjkEmphasis],
+});
 
 /** isPlain tells whether a content text needs nothing but a native text view: no math and no Markdown. */
 export function isPlain(source: string): boolean {
