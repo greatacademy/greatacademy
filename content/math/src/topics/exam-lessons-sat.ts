@@ -2972,6 +2972,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-sampling-bias-and-validity": {
+    intro: t(
+      "A librarian wants to know how many of a town's residents read e-books. Asking only the people inside the library would over-count readers; choosing $200$ residents at random from the town's address list gives every resident the same chance.\n\nCheck: the random list also reaches residents who never visit the library.\n\nIn this lesson we judge whether a sampling method gives a valid estimate for a population.",
+      "图书管理员想知道镇上有多少居民读电子书。只问图书馆里的人会高估读者人数；从全镇地址名单中随机抽取 $200$ 名居民，则每位居民被选中的机会相同。\n\n检验：随机名单也会抽到从不去图书馆的居民。\n\n本课我们判断一种抽样方法能否对总体给出有效的估计。",
+    ),
+    watch: t(
+      "A large sample does not repair a biased one: $5000$ online volunteers can still misrepresent a town, while $100$ residents chosen at random represent it.",
+      "样本大并不能弥补偏差：$5000$ 名网上自愿者仍可能不能代表全镇，而随机选出的 $100$ 名居民却能代表它。",
+    ),
+    hardWatch: t(
+      "A random sample from one group supports claims about that group only: a random sample of a school's athletes says nothing reliable about all of its students.",
+      "从某一群体中随机抽样，只能支持关于这个群体的结论：随机抽取学校的运动员，并不能可靠地说明全校学生的情况。",
+    ),
     tip: t(
       "A valid estimate needs a sample chosen at random from the entire population in question. Asking only a convenient or self-selected group, such as visitors to a single place, leaves others out. To learn about a town's drivers, pick drivers at random from every driver in town, not just those near one garage.",
       "有效的估计需要从所研究的整个总体中随机抽样。只问方便接触或自愿响应的群体，比如某一地点的来访者，就把其他人排除在外了。要了解全镇司机，应从全镇所有司机中随机抽取，而不是只问某个车库附近的司机。",
@@ -2982,9 +2994,21 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-estimation-from-proportions-and-samples": {
+    intro: t(
+      "A random sample of $25$ trees in a forest of $3000$ trees finds $4$ with a disease, so about $\\frac{4}{25} \\times 3000 = 480$ trees in the forest are diseased.\n\nCheck: $\\frac{480}{3000} = \\frac{4}{25}$, the proportion in the sample.\n\nIn this lesson we estimate counts in a population from a random sample.",
+      "在有 $3000$ 棵树的森林里随机抽取 $25$ 棵，发现 $4$ 棵患病，所以森林中约有 $\\frac{4}{25} \\times 3000 = 480$ 棵树患病。\n\n检验：$\\frac{480}{3000} = \\frac{4}{25}$，正是样本中的比例。\n\n本课我们由随机样本估计总体中的数量。",
+    ),
+    watch: t(
+      "The fraction comes from the sample and the multiplier from the population: $\\frac{6}{30}$ of $750$ is $150$; do not divide by the population.",
+      "比例来自样本，乘数来自总体：$750$ 的 $\\frac{6}{30}$ 是 $150$；不要除以总体数量。",
+    ),
+    hardWatch: t(
+      "For the items without the trait, use the complement: if $\\frac{3}{20}$ of sampled bulbs fail, about $\\frac{17}{20} \\times 1200 = 1020$ of $1200$ bulbs work.",
+      "问不具备该特征的部分时，用互补的比例：若抽样灯泡中有 $\\frac{3}{20}$ 不亮，则 $1200$ 个灯泡中约有 $\\frac{17}{20} \\times 1200 = 1020$ 个能亮。",
+    ),
     tip: t(
-      "A random sample's proportion estimates the population's. Multiply the population by the fraction found in the sample. If $8$ of $40$ sampled students walk to school and there are $900$ students, about $\\frac{8}{40} \\cdot 900 = 180$ walk. Do not simply scale by a difference between the two sizes.",
-      "随机样本的比例可以用来估计总体的比例。用总体数量乘样本中的比例。若抽样的 $40$ 名学生中有 $8$ 名走路上学，全校 $900$ 人，则约有 $\\frac{8}{40} \\cdot 900 = 180$ 人走路上学。不要按两个规模之差来估算。",
+      "A random sample's proportion estimates the population's. Multiply the population by the fraction found in the sample. If $8$ of $40$ sampled students walk to school and there are $900$ students, about $\\frac{8}{40} \\times 900 = 180$ walk. Do not simply scale by a difference between the two sizes.",
+      "随机样本的比例可以用来估计总体的比例。用总体数量乘样本中的比例。若抽样的 $40$ 名学生中有 $8$ 名走路上学，全校 $900$ 人，则约有 $\\frac{8}{40} \\times 900 = 180$ 人走路上学。不要按两个规模之差来估算。",
     ),
     hardTip: t(
       "If the question asks about those without the trait, estimate those with it, then subtract, or multiply by the complement. If $3$ of $60$ sampled parts fail and a plant makes $2000$ parts, then about $100$ fail, and about $1900$ pass. Reading carefully which group is asked for avoids the distractor.",
@@ -2992,16 +3016,40 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-interpreting-survey-data": {
+    intro: t(
+      "In a random sample of $250$ members of a library, $64\\%$ want longer opening hours. That supports the claim that about $64\\%$ of all the library's members want them: not exactly $64\\%$, and nothing about other libraries.\n\nCheck: $0.64 \\times 250 = 160$ members of the sample said so.\n\nIn this lesson we decide which conclusions a survey supports and count responses within a sample.",
+      "随机抽取某图书馆的 $250$ 名会员，$64\\%$ 希望延长开放时间。这支持“该图书馆全体会员中约有 $64\\%$ 希望延长”的结论：不是恰好 $64\\%$，也说明不了其他图书馆。\n\n检验：样本中有 $0.64 \\times 250 = 160$ 名会员这样说。\n\n本课我们判断调查支持哪些结论，并计算样本中的回答人数。",
+    ),
+    watch: t(
+      'A sample result is an estimate: a random sample in which $64\\%$ agree supports "about $64\\%$" of the population, never "exactly $64\\%$".',
+      "样本结果是估计值：随机样本中 $64\\%$ 赞成，支持的是总体中“约 $64\\%$”，而不是“恰好 $64\\%$”。",
+    ),
+    hardWatch: t(
+      "A count within the sample uses the sample size: $35\\%$ of a sample of $260$ is $0.35 \\times 260 = 91$ people, whatever the size of the population.",
+      "样本内的人数用样本容量计算：$260$ 人样本的 $35\\%$ 是 $0.35 \\times 260 = 91$ 人，与总体大小无关。",
+    ),
     tip: t(
       "A random sample supports an approximate claim about only the group it was drawn from. So if $60\\%$ of randomly chosen members of a gym prefer mornings, about $60\\%$ of all members of that gym do. Claims about everyone in the country, or claims that it is exactly so, go too far.",
       "随机样本只能支持关于其来源总体的近似结论。所以如果随机选取的健身房会员中有 $60\\%$ 喜欢早晨，那么该健身房全体会员中约有 $60\\%$ 喜欢早晨。声称全国的人都如此，或者说恰好如此，都超出了结论的范围。",
     ),
     hardTip: t(
-      "A count within the sample uses the sample size, not the population, multiplied by the percent as a decimal. For $60\\%$ of a sample of $150$: $0.6 \\cdot 150 = 90$. Read what the question counts: people in the sample, not an estimate for the whole group.",
-      "样本内部的人数，要用样本容量（而不是总体）乘小数形式的百分比。样本 $150$ 人的 $60\\%$：$0.6 \\cdot 150 = 90$。看清题目数的是什么：是样本里的人，而不是对整个群体的估计。",
+      "A count within the sample uses the sample size, not the population, multiplied by the percent as a decimal. For $60\\%$ of a sample of $150$: $0.6 \\times 150 = 90$. Read what the question counts: people in the sample, not an estimate for the whole group.",
+      "样本内部的人数，要用样本容量（而不是总体）乘小数形式的百分比。样本 $150$ 人的 $60\\%$：$0.6 \\times 150 = 90$。看清题目数的是什么：是样本里的人，而不是对整个群体的估计。",
     ),
   },
   "sat-exam-margin-of-error": {
+    intro: t(
+      "A poll reports that $42\\%$ of a city's residents bike to work, with a margin of error of $1.5\\%$, so the plausible values run from $40.5\\%$ to $43.5\\%$.\n\nCheck: $43.5 - 42 = 1.5$ and $42 - 40.5 = 1.5$, the same on each side.\n\nIn this lesson we turn an estimate and its margin of error into an interval of plausible values and a plausible count.",
+      "一项民调显示某市 $42\\%$ 的居民骑车上班，误差范围为 $1.5\\%$，所以合理的取值从 $40.5\\%$ 到 $43.5\\%$。\n\n检验：$43.5 - 42 = 1.5$，$42 - 40.5 = 1.5$，两侧相同。\n\n本课我们把估计值和误差范围化为合理取值的区间以及合理的人数。",
+    ),
+    watch: t(
+      "The margin goes on both sides: $55\\%$ with a margin of $8\\%$ gives $47\\%$ to $63\\%$, an interval $16$ points wide.",
+      "误差范围加在两侧：$55\\%$、误差范围 $8\\%$，得 $47\\%$ 到 $63\\%$，区间宽 $16$ 个百分点。",
+    ),
+    hardWatch: t(
+      "For a count, take the end of the interval first: $30\\%$ with a margin of $4\\%$ in a town of $2500$ gives at most $0.34 \\times 2500 = 850$ people.",
+      "求人数时先取区间端点：$2500$ 人的镇上，$30\\%$、误差范围 $4\\%$，最多为 $0.34 \\times 2500 = 850$ 人。",
+    ),
     tip: t(
       "A margin of error creates a range around an estimate: subtract it for the low end and add it for the high end. If $56\\%$ is reported with a margin of $3\\%$, the plausible values run from $53\\%$ to $59\\%$. Doubling the margin or using only one side of it is the wrong approach.",
       "误差范围在估计值周围形成一个区间：减去它得到下端，加上它得到上端。若报告 $56\\%$、误差范围 $3\\%$，合理的取值从 $53\\%$ 到 $59\\%$。把误差范围加倍，或者只用一侧，都不对。",
@@ -3012,6 +3060,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-mean-of-a-dataset": {
+    intro: t(
+      "Three seedlings grow $4$, $7$ and $10$ centimeters in a week, so their mean growth is $\\frac{4 + 7 + 10}{3} = \\frac{21}{3} = 7$ centimeters.\n\nCheck: $4$ is $3$ below $7$ and $10$ is $3$ above it, so they balance.\n\nIn this lesson we find the mean of a data set and follow it when every value changes.",
+      "三株幼苗一周分别长了 $4$、$7$、$10$ 厘米，所以平均长了 $\\frac{4 + 7 + 10}{3} = \\frac{21}{3} = 7$ 厘米。\n\n检验：$4$ 比 $7$ 小 $3$，$10$ 比 $7$ 大 $3$，两者平衡。\n\n本课我们求数据集的平均数，并看每个值都变化时平均数怎样变。",
+    ),
+    watch: t(
+      "Divide by every value in the count, zeros included: $0, 6, 9$ has mean $\\frac{15}{3} = 5$, not $\\frac{15}{2}$.",
+      "要除以全部值的个数，包括 $0$：$0, 6, 9$ 的平均数是 $\\frac{15}{3} = 5$，不是 $\\frac{15}{2}$。",
+    ),
+    hardWatch: t(
+      "Multiplying every value multiplies the mean: if $6$ numbers have mean $8$ and each is doubled, the new mean is $2 \\times 8 = 16$.",
+      "每个值都乘以一个数，平均数也乘以它：$6$ 个数平均数为 $8$，每个都翻倍，新平均数为 $2 \\times 8 = 16$。",
+    ),
     tip: t(
       "The mean is the sum of all values divided by how many there are. Include negative values with their signs. For $9, -3, 6, 12, 1$: the sum is $25$ and the count is $5$, so the mean is $5$. Dropping a negative sign or dividing by the wrong count gives wrong options.",
       "平均数等于所有值之和除以个数。负值要带符号计入。对 $9, -3, 6, 12, 1$：和为 $25$，个数为 $5$，平均数是 $5$。漏掉负号或除错个数，就会得到错误选项。",
@@ -3022,6 +3082,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-median-of-a-dataset": {
+    intro: t(
+      "Five commute times are $18$, $7$, $25$, $12$ and $30$ minutes. In order they are $7, 12, 18, 25, 30$, so the median is $18$ minutes.\n\nCheck: two times lie below $18$ and two lie above it.\n\nIn this lesson we find the median of data sets with an odd or an even number of values.",
+      "五次通勤时间为 $18$、$7$、$25$、$12$、$30$ 分钟。按顺序是 $7, 12, 18, 25, 30$，所以中位数是 $18$ 分钟。\n\n检验：有两个时间小于 $18$，两个大于 $18$。\n\n本课我们求值的个数为奇数或偶数的数据集的中位数。",
+    ),
+    watch: t(
+      "Sort before choosing the middle: for $9, 2, 5$ the median is $5$, not the middle-listed $2$.",
+      "先排序再取中间：$9, 2, 5$ 的中位数是 $5$，不是排在中间的 $2$。",
+    ),
+    hardWatch: t(
+      "With an even count, average the two middle values: $3, 8, 10, 15$ has median $\\frac{8 + 10}{2} = 9$, a number not in the data.",
+      "个数为偶数时，取中间两个值的平均：$3, 8, 10, 15$ 的中位数是 $\\frac{8 + 10}{2} = 9$，并不在数据中。",
+    ),
     tip: t(
       "Sort the data first; the median of an odd number of values is the middle one. For $8, 1, 9, 3, 6$: the sorted list is $1, 3, 6, 8, 9$, so the median is $6$. Taking the middle entry of the unsorted list is the mistake the options reward.",
       "先排序；奇数个数据的中位数就是正中间的那个。对 $8, 1, 9, 3, 6$：排序后为 $1, 3, 6, 8, 9$，中位数是 $6$。直接取未排序列表的中间项，正是选项所预设的错误。",
@@ -3032,6 +3104,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-measures-of-center": {
+    intro: t(
+      "Five homes on a street sell for $200$, $210$, $220$, $230$ and $900$ thousand dollars. The median is $220$, but the mean is $\\frac{1760}{5} = 352$: the one expensive home pulls the mean up.\n\nCheck: $200 + 210 + 220 + 230 + 900 = 1760$.\n\nIn this lesson we compare the mean and the median and see how an outlier moves each.",
+      "一条街上五套房的售价为 $200$、$210$、$220$、$230$、$900$ 千美元。中位数是 $220$，平均数却是 $\\frac{1760}{5} = 352$：那一套昂贵的房子把平均数拉高了。\n\n检验：$200 + 210 + 220 + 230 + 900 = 1760$。\n\n本课我们比较平均数与中位数，看离群值对它们各有什么影响。",
+    ),
+    watch: t(
+      "A small outlier pulls the mean down: $2, 40, 41, 42$ has mean $\\frac{125}{4}$, below its median $\\frac{81}{2}$.",
+      "小的离群值会把平均数拉低：$2, 40, 41, 42$ 的平均数为 $\\frac{125}{4}$，低于中位数 $\\frac{81}{2}$。",
+    ),
+    hardWatch: t(
+      "Removing an outlier moves the mean far more than the median: dropping $100$ from $1, 2, 3, 4, 100$ moves the mean from $22$ to $\\frac{5}{2}$ but the median only from $3$ to $\\frac{5}{2}$.",
+      "去掉离群值对平均数的影响远大于对中位数：从 $1, 2, 3, 4, 100$ 中去掉 $100$，平均数从 $22$ 变为 $\\frac{5}{2}$，中位数只从 $3$ 变为 $\\frac{5}{2}$。",
+    ),
     tip: t(
       "The mean uses every value's size, while the median uses only the middle position. So a single extreme high value pulls the mean above the median. In $3, 4, 5, 6, 42$, the median is $5$ and the mean is $12$. You can often decide without calculating, by spotting the outlier's side.",
       "平均数用到每个值的大小，中位数只用中间的位置。所以一个极大值会把平均数拉到中位数之上。在 $3, 4, 5, 6, 42$ 中，中位数是 $5$，平均数是 $12$。常常不用计算，只看离群值在哪一侧就能判断。",
@@ -3042,6 +3126,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-relationship-between-means-and-sums": {
+    intro: t(
+      "Four boxes have a mean mass of $12$ kilograms, so together they weigh $4 \\times 12 = 48$ kilograms.\n\nCheck: $\\frac{48}{4} = 12$.\n\nIn this lesson we move between means and sums and combine the means of two groups.",
+      "四个箱子的平均质量为 $12$ 千克，所以总共重 $4 \\times 12 = 48$ 千克。\n\n检验：$\\frac{48}{4} = 12$。\n\n本课我们在平均数与总和之间转换，并合并两组的平均数。",
+    ),
+    watch: t(
+      "The sum is the count times the mean, even with decimals: $3$ bags averaging $2.5$ kilograms hold $3 \\times 2.5 = 7.5$ kilograms.",
+      "总和等于个数乘平均数，有小数也一样：$3$ 袋平均 $2.5$ 千克，共 $3 \\times 2.5 = 7.5$ 千克。",
+    ),
+    hardWatch: t(
+      "Combined means are weighted by group size: $2$ items averaging $10$ and $8$ items averaging $20$ average $\\frac{20 + 160}{10} = 18$, not $15$.",
+      "合并平均数要按组的大小加权：$2$ 件平均 $10$，$8$ 件平均 $20$，合起来平均为 $\\frac{20 + 160}{10} = 18$，不是 $15$。",
+    ),
     tip: t(
       "Rearranging the definition of the mean gives sum $=$ mean $\\times$ count. For $12$ runners with a mean time of $30$ minutes, the total time is $360$ minutes. No individual values are needed, and dividing rather than multiplying is the most common slip here.",
       "把平均数的定义变形，就得到总和 $=$ 平均数 $\\times$ 个数。$12$ 名跑者的平均用时为 $30$ 分钟，总用时就是 $360$ 分钟。不需要知道每个人的值，这里最常见的疏漏是把乘法做成了除法。",
@@ -3052,6 +3148,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-unknown-observations-from-centrality-measures": {
+    intro: t(
+      "A bowler scores $120$, $135$ and $150$ in three games. For a mean of $140$ over four games the total must be $4 \\times 140 = 560$, so the fourth game needs $560 - 405 = 155$.\n\nCheck: $\\frac{120 + 135 + 150 + 155}{4} = \\frac{560}{4} = 140$.\n\nIn this lesson we find a missing value from a mean or a median.",
+      "一位保龄球手三局得分为 $120$、$135$、$150$。要使四局平均分为 $140$，总分须为 $4 \\times 140 = 560$，所以第四局要得 $560 - 405 = 155$。\n\n检验：$\\frac{120 + 135 + 150 + 155}{4} = \\frac{560}{4} = 140$。\n\n本课我们由平均数或中位数求缺失的值。",
+    ),
+    watch: t(
+      "Work from the total the mean requires: if $3, 7, x$ has mean $6$, the total is $18$, so $x = 18 - 10 = 8$.",
+      "从平均数要求的总和出发：若 $3, 7, x$ 的平均数为 $6$，总和为 $18$，所以 $x = 18 - 10 = 8$。",
+    ),
+    hardWatch: t(
+      "With an odd count, the median is the middle value itself: if $2, 5, x, 11, 13$ is in increasing order with median $9$, then $x = 9$.",
+      "个数为奇数时，中位数就是中间那个值：若 $2, 5, x, 11, 13$ 按递增排列且中位数为 $9$，则 $x = 9$。",
+    ),
     tip: t(
       "Multiply the target mean by the total count to get the sum required, then subtract the known values. To average $80$ over $4$ tests with scores of $70$, $85$ and $90$: the sum must be $320$, so the last score is $75$. Averaging the known scores with the target does not work.",
       "用目标平均数乘总个数，得到所需的总和，再减去已知的值。要让 $4$ 次测验平均 $80$，前三次为 $70$、$85$、$90$：总和应为 $320$，所以最后一次是 $75$。把已知分数与目标值一起平均是不行的。",
@@ -3062,6 +3170,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-tabular-datasets": {
+    intro: t(
+      "A table lists a town's rainfall as $3$, $5$ and $8$ centimeters in three months, so the total is $3 + 5 + 8 = 16$ centimeters.\n\nCheck: $16 - 8 = 8 = 3 + 5$.\n\nIn this lesson we read totals and changes from a table.",
+      "表格列出某镇三个月的降雨量为 $3$、$5$、$8$ 厘米，所以总量为 $3 + 5 + 8 = 16$ 厘米。\n\n检验：$16 - 8 = 8 = 3 + 5$。\n\n本课我们从表格中读出总量和变化量。",
+    ),
+    watch: t(
+      "A change is the later value minus the earlier one, and it can be negative: from $50$ to $42$ the change is $42 - 50 = -8$.",
+      "变化量是后一个值减前一个值，可以是负数：从 $50$ 到 $42$，变化量为 $42 - 50 = -8$。",
+    ),
+    hardWatch: t(
+      "Keep the table's units: in a table given in thousands, a value of $12$ means $12000$, and the answer is asked in the same units.",
+      "注意表格的单位：表格以千为单位时，值 $12$ 表示 $12000$，答案也按同样的单位给出。",
+    ),
     tip: t(
       "Read the row with the values and check the units in its label. A total means adding every column in that row. If a table shows rainfall of $4, 7, 2, 5$ over four months, the total is $18$, in whatever units the label names. Do not include the year or month headers in the sum.",
       "读出存放数值的那一行，并看清标签上的单位。总量就是把这一行的每一列相加。若表中四个月的降雨量为 $4, 7, 2, 5$，总量就是 $18$，单位按标签所写。不要把年份或月份的表头算进去。",
@@ -3072,6 +3192,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-frequency-tables": {
+    intro: t(
+      "A coach records shoe sizes: size $7$ appears $3$ times, size $8$ appears $5$ times and size $9$ appears $2$ times, so there are $3 + 5 + 2 = 10$ players.\n\nCheck: listed out, the sizes are $7, 7, 7, 8, 8, 8, 8, 8, 9, 9$, ten in all.\n\nIn this lesson we count the values summarized by a frequency table.",
+      "教练记录鞋码：$7$ 码出现 $3$ 次，$8$ 码出现 $5$ 次，$9$ 码出现 $2$ 次，所以共有 $3 + 5 + 2 = 10$ 名队员。\n\n检验：逐个列出为 $7, 7, 7, 8, 8, 8, 8, 8, 9, 9$，共十个。\n\n本课我们数出频数表所概括的值的个数。",
+    ),
+    watch: t(
+      "Add the frequencies, not the values: values $10$ and $20$ with frequencies $4$ and $6$ make $10$ data values, not $30$.",
+      "要加频数，不是加值：值 $10$ 和 $20$ 的频数为 $4$ 和 $6$，共 $10$ 个数据，不是 $30$。",
+    ),
+    hardWatch: t(
+      'Read the inequality: "at least $7$" includes the $7$s, while "greater than $7$" does not.',
+      "看清不等关系：“至少 $7$”包含 $7$，而“大于 $7$”不包含。",
+    ),
     tip: t(
       "In a frequency table, each frequency tells how many times its value occurs. So the number of data values equals the sum of the frequencies, not the number of columns and not a sum of the values themselves. With frequencies $3, 6, 2$, the data set contains $11$ values.",
       "在频数表中，每个频数表示对应的值出现了几次。所以数据的总个数等于频数之和，既不是列数，也不是这些值本身的和。频数为 $3, 6, 2$ 时，数据共有 $11$ 个值。",
@@ -3082,6 +3214,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-box-plots": {
+    intro: t(
+      "A box plot of quiz scores has minimum $2$, first quartile $4$, median $5$, third quartile $7$ and maximum $9$. The middle half of the scores lies in the box, from $4$ to $7$.\n\nCheck: the interquartile range $7 - 4 = 3$ is less than the range $9 - 2 = 7$.\n\nIn this lesson we read the five numbers of a box plot and the spreads they give.",
+      "一组测验成绩的箱线图：最小值 $2$，下四分位数 $4$，中位数 $5$，上四分位数 $7$，最大值 $9$。中间一半的成绩在箱子里，从 $4$ 到 $7$。\n\n检验：四分位距 $7 - 4 = 3$ 小于极差 $9 - 2 = 7$。\n\n本课我们读出箱线图的五个数及其给出的离散程度。",
+    ),
+    watch: t(
+      "The median need not sit in the middle of the box: with quartiles $10$ and $30$, the median can be $12$.",
+      "中位数不一定在箱子正中：四分位数为 $10$ 和 $30$ 时，中位数可以是 $12$。",
+    ),
+    hardWatch: t(
+      "The interquartile range ignores the whiskers: a box from $3$ to $8$ has an interquartile range of $5$, whatever the minimum and maximum.",
+      "四分位距与须线无关：箱子从 $3$ 到 $8$，四分位距就是 $5$，不论最小值和最大值是多少。",
+    ),
     tip: t(
       "A box plot shows five numbers: minimum, first quartile, median, third quartile and maximum. The line inside the box marks the median; read its position on the scale. The middle of the box's width and the centre of the whiskers are not necessarily the median, so trust the inner line.",
       "箱线图显示五个数：最小值、第一四分位数、中位数、第三四分位数和最大值。箱内的线标出中位数，在刻度上读出它的位置。箱宽的中点或须线的中心不一定是中位数，要以箱内这条线为准。",
@@ -3092,6 +3236,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-measuring-centrality-from-frequency-tables": {
+    intro: t(
+      "A survey asks $10$ families how many pets they have: $2$ families have $1$ pet, $3$ have $2$ and $5$ have $3$. The mean is $\\frac{2 \\times 1 + 3 \\times 2 + 5 \\times 3}{10} = \\frac{23}{10}$ pets.\n\nCheck: $10 \\times \\frac{23}{10} = 23$ pets in all.\n\nIn this lesson we find the mean and the median of data given in a frequency table.",
+      "调查 $10$ 个家庭的宠物数：$2$ 家有 $1$ 只，$3$ 家有 $2$ 只，$5$ 家有 $3$ 只。平均数为 $\\frac{2 \\times 1 + 3 \\times 2 + 5 \\times 3}{10} = \\frac{23}{10}$ 只。\n\n检验：$10 \\times \\frac{23}{10} = 23$，正是宠物总数。\n\n本课我们求频数表所给数据的平均数和中位数。",
+    ),
+    watch: t(
+      "Weight each value by its frequency: values $0$ and $5$ with frequencies $3$ and $1$ have mean $\\frac{5}{4}$, not $\\frac{0 + 5}{2}$.",
+      "每个值都要按频数加权：值 $0$ 和 $5$ 的频数为 $3$ 和 $1$，平均数是 $\\frac{5}{4}$，不是 $\\frac{0 + 5}{2}$。",
+    ),
+    hardWatch: t(
+      "The median can fall between two values: for the pets table, the 5th value is $2$ and the 6th is $3$, so the median is $\\frac{5}{2}$.",
+      "中位数可能落在两个值之间：在宠物表中，第 $5$ 个值是 $2$，第 $6$ 个值是 $3$，所以中位数是 $\\frac{5}{2}$。",
+    ),
     tip: t(
       "For the mean, multiply each value by its frequency and add, then divide by the sum of the frequencies. With value $1$ twice, value $3$ five times and value $5$ three times: $\\frac{2 + 15 + 15}{10} = 3.2$. Dividing by the number of columns, or just averaging the listed values, ignores repetition.",
       "求平均数时，把每个值乘它的频数再相加，然后除以频数之和。值 $1$ 出现 $2$ 次，值 $3$ 出现 $5$ 次，值 $5$ 出现 $3$ 次：$\\frac{2 + 15 + 15}{10} = 3.2$。除以列数，或者只平均表中列出的值，都忽略了重复。",
@@ -3102,6 +3258,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-bounding-statistical-metrics": {
+    intro: t(
+      "Of a group of campers, $3$ are $10$ to $12$ years old and $5$ are $13$ to $15$, in whole years. The greatest possible total age is $3 \\times 12 + 5 \\times 15 = 111$.\n\nCheck: the least total is $3 \\times 10 + 5 \\times 13 = 95$, and raising all $8$ ages by $2$ adds $16$: $95 + 16 = 111$.\n\nIn this lesson we bound sums, means and ranges of data given in groups.",
+      "一群露营者中，$3$ 人 $10$ 到 $12$ 岁，$5$ 人 $13$ 到 $15$ 岁（按整岁计）。年龄总和最大可能为 $3 \\times 12 + 5 \\times 15 = 111$。\n\n检验：最小总和为 $3 \\times 10 + 5 \\times 13 = 95$，$8$ 人各加 $2$ 岁共增加 $16$：$95 + 16 = 111$。\n\n本课我们估计分组数据的总和、平均数和极差的范围。",
+    ),
+    watch: t(
+      "A group of integers ends at its last listed value: the group $20$ to $29$ holds values at most $29$, not $30$.",
+      "整数分组以列出的最后一个值为止：$20$ 到 $29$ 这一组的值最大为 $29$，不是 $30$。",
+    ),
+    hardWatch: t(
+      "The least possible range differs from the greatest: with values in both $0$ to $4$ and $5$ to $9$, the range is at least $5 - 4 = 1$ and at most $9 - 0 = 9$.",
+      "极差的最小可能值与最大可能值不同：若 $0$ 到 $4$ 和 $5$ 到 $9$ 两组都有值，极差至少为 $5 - 4 = 1$，至多为 $9 - 0 = 9$。",
+    ),
     tip: t(
       "With grouped integers, the exact values are unknown, but the largest sum comes from putting every value at the top of its group. Multiply each frequency by the upper limit and add. For $3$ values in $0\\text{-}9$ and $2$ in $10\\text{-}19$: $3(9) + 2(19) = 65$. For the least sum, use lower limits.",
       "分组的整数数据虽然具体值未知，但总和最大时，每个值都取所在组的上限。把每个频数乘上限再相加。$0\\text{-}9$ 组有 $3$ 个，$10\\text{-}19$ 组有 $2$ 个：$3(9) + 2(19) = 65$。求最小总和时用下限。",
@@ -3112,6 +3280,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-data-sets": {
+    intro: t(
+      "Two classes both average $70$ on a test: one scored $68, 70, 72$ and the other $50, 70, 90$. The second class has the greater spread.\n\nCheck: the ranges are $72 - 68 = 4$ and $90 - 50 = 40$.\n\nIn this lesson we compare the centers and spreads of two data sets.",
+      "两个班的测验平均分都是 $70$：一个班是 $68, 70, 72$，另一个班是 $50, 70, 90$。第二个班的离散程度更大。\n\n检验：极差分别为 $72 - 68 = 4$ 和 $90 - 50 = 40$。\n\n本课我们比较两个数据集的中心和离散程度。",
+    ),
+    watch: t(
+      "Equal means do not mean equal spreads: $5, 5, 5$ and $0, 5, 10$ both have mean $5$, but only the second varies.",
+      "平均数相等不代表离散程度相等：$5, 5, 5$ 与 $0, 5, 10$ 的平均数都是 $5$，但只有后者有波动。",
+    ),
+    hardWatch: t(
+      "A range with negative values still subtracts the minimum: for $-4, 0, 4$ the range is $4 - (-4) = 8$.",
+      "有负数时极差仍是最大值减最小值：$-4, 0, 4$ 的极差是 $4 - (-4) = 8$。",
+    ),
     tip: t(
       "Compare a centre and a spread. Sets symmetric about the same value share a mean. Then look at how far the values lie from it: the farther, the greater the standard deviation. So $4, 5, 6$ and $0, 5, 10$ have equal means, but the second has more spread. A larger range usually signals this.",
       "比较中心和离散程度。关于同一个值对称的数据集，平均数相同。再看各值离它多远：离得越远，标准差越大。所以 $4, 5, 6$ 和 $0, 5, 10$ 平均数相同，但后者更分散。全距更大通常也说明了这一点。",
@@ -3122,6 +3302,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-data-sets-presented-visually": {
+    intro: t(
+      "Every price in a shop rises by $3$ dollars, so a box plot of the prices slides $3$ to the right. Quartiles of $10$ and $18$ become $13$ and $21$.\n\nCheck: the box is $18 - 10 = 8$ wide before and $21 - 13 = 8$ wide after.\n\nIn this lesson we compare data sets shown in plots and follow a shift of every value.",
+      "商店里每件商品都涨价 $3$ 美元，价格的箱线图就向右平移 $3$。四分位数 $10$ 和 $18$ 变为 $13$ 和 $21$。\n\n检验：平移前箱宽 $18 - 10 = 8$，平移后箱宽 $21 - 13 = 8$。\n\n本课我们比较以图形呈现的数据集，并分析每个值都平移时的变化。",
+    ),
+    watch: t(
+      "Scaling changes spread, unlike shifting: doubling every value doubles an interquartile range of $6$ to $12$.",
+      "缩放会改变离散程度，平移不会：每个值都翻倍，四分位距从 $6$ 变为 $12$。",
+    ),
+    hardWatch: t(
+      "Compare plots by center and spread, not by the number of points: dot plots with $8$ and $12$ dots can have the same median.",
+      "比较图形要看中心和离散程度，而不是点的多少：有 $8$ 个点和 $12$ 个点的点图可以有相同的中位数。",
+    ),
     tip: t(
       "Read the median from the line inside the box. If every value of a set is raised by the same amount, the whole plot slides along the scale, so the median rises by that amount. A plot with median $40$ shifted up by $6$ has median $46$. Do not read the shifted value from the unchanged plot.",
       "从箱内的线读出中位数。如果数据集的每个值都增加同一个数，整个图沿刻度平移，中位数也增加这个数。中位数为 $40$ 的图上移 $6$ 后，中位数是 $46$。不要直接拿未平移的图来回答。",
@@ -3132,6 +3324,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-centrality-measures-from-frequency-tables": {
+    intro: t(
+      "In a table of household sizes, the values $1$, $2$ and $3$ each appear $5$ times and $12$ appears once. The median is $2$, while the mean is $\\frac{5 + 10 + 15 + 12}{16} = \\frac{21}{8}$.\n\nCheck: $\\frac{21}{8} - 2 = \\frac{5}{8}$, which is positive: the one large household pulls the mean up.\n\nIn this lesson we compare the mean and the median of data in a frequency table.",
+      "一张家庭人数表中，值 $1$、$2$、$3$ 各出现 $5$ 次，$12$ 出现一次。中位数是 $2$，平均数是 $\\frac{5 + 10 + 15 + 12}{16} = \\frac{21}{8}$。\n\n检验：$\\frac{21}{8} - 2 = \\frac{5}{8}$，是正数：那一个大家庭把平均数拉高了。\n\n本课我们比较频数表数据的平均数与中位数。",
+    ),
+    watch: t(
+      "A small outlier pulls the mean below the median: values $0, 10, 11, 12$ with frequencies $1, 3, 3, 3$ have mean $\\frac{99}{10}$ and median $11$.",
+      "小的离群值把平均数拉到中位数之下：值 $0, 10, 11, 12$ 的频数为 $1, 3, 3, 3$，平均数为 $\\frac{99}{10}$，中位数为 $11$。",
+    ),
+    hardWatch: t(
+      "Find the median from running totals, not from the middle row: with frequencies $9, 1, 1$ for the values $1, 2, 3$, the median is $1$.",
+      "中位数要由累计个数确定，而不是取中间一行：值 $1, 2, 3$ 的频数为 $9, 1, 1$ 时，中位数是 $1$。",
+    ),
     tip: t(
       "Find the median by locating the middle position through the frequencies, and the mean by weighting each value with its frequency. A rare large value barely moves the median but raises the mean. For values $1, 2, 3, 30$ with frequencies $4, 4, 4, 1$: median $2$, mean $\\frac{54}{13}$, so the mean is greater.",
       "通过频数定位中间位置得到中位数，用频数加权得到平均数。很少出现的大值几乎不影响中位数，却能抬高平均数。值 $1, 2, 3, 30$ 的频数为 $4, 4, 4, 1$ 时：中位数是 $2$，平均数是 $\\frac{54}{13}$，所以平均数更大。",
@@ -3142,6 +3346,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-centrality-measures-with-symmetric-datasets": {
+    intro: t(
+      "Five temperatures $-2, 1, 4, 7, 10$ degrees step evenly, so they balance around $4$: the median and the mean are both $4$.\n\nCheck: $-2 + 1 + 4 + 7 + 10 = 20$, and $\\frac{20}{5} = 4$.\n\nIn this lesson we use symmetry to compare the mean and the median and to find missing values.",
+      "五个温度 $-2, 1, 4, 7, 10$ 度等距排列，围绕 $4$ 平衡：中位数和平均数都是 $4$。\n\n检验：$-2 + 1 + 4 + 7 + 10 = 20$，$\\frac{20}{5} = 4$。\n\n本课我们利用对称性比较平均数与中位数，并求缺失的值。",
+    ),
+    watch: t(
+      "Symmetry works with an even count too: $3, 5, 9, 11$ has mean $7$ and median $\\frac{5 + 9}{2} = 7$.",
+      "个数为偶数时对称性同样适用：$3, 5, 9, 11$ 的平均数为 $7$，中位数为 $\\frac{5 + 9}{2} = 7$。",
+    ),
+    hardWatch: t(
+      "In a symmetric set centered at $0$, each value pairs with its opposite: $-5$ pairs with $5$, and the mean is $0$.",
+      "中心为 $0$ 的对称数据集中，每个值与它的相反数配对：$-5$ 与 $5$ 配对，平均数为 $0$。",
+    ),
     tip: t(
       "A symmetric data set has values mirrored about a centre, so the mean and the median both equal that centre. In $3, 8, 10, 12, 17$, each value pairs with one equally far from $10$. Hence the two measures agree without any calculation. Check the pairs before reaching for the arithmetic.",
       "对称数据集的值关于中心成镜像，所以平均数和中位数都等于这个中心。在 $3, 8, 10, 12, 17$ 中，每个值都能配到一个与 $10$ 距离相等的值。所以不必计算，两个量就相等。动手算之前先看能否配对。",
@@ -3152,6 +3368,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-comparing-statistical-effects-of-data-change": {
+    intro: t(
+      "A teacher adds $5$ bonus points to the scores $60, 70, 80$, making them $65, 75, 85$. The mean rises from $70$ to $75$, and the spread does not change.\n\nCheck: the range is $80 - 60 = 20$ before and $85 - 65 = 20$ after.\n\nIn this lesson we follow the mean and the spread when every value is shifted or scaled.",
+      "老师给 $60, 70, 80$ 三个成绩各加 $5$ 分，变为 $65, 75, 85$。平均数从 $70$ 升到 $75$，离散程度不变。\n\n检验：加分前极差 $80 - 60 = 20$，加分后极差 $85 - 65 = 20$。\n\n本课我们分析每个值都平移或缩放时平均数和离散程度的变化。",
+    ),
+    watch: t(
+      "Multiplying changes the spread: multiplying $1, 3, 6$ by $10$ makes the range $50$ instead of $5$.",
+      "乘法会改变离散程度：$1, 3, 6$ 都乘以 $10$，极差从 $5$ 变为 $50$。",
+    ),
+    hardWatch: t(
+      "Subtracting a constant lowers the mean but keeps the standard deviation: subtracting $4$ from $4, 8, 12$ gives $0, 4, 8$, with the same gaps of $4$.",
+      "减去常数使平均数降低，但标准差不变：$4, 8, 12$ 各减 $4$ 得 $0, 4, 8$，间隔仍都是 $4$。",
+    ),
     tip: t(
       "Adding a constant to every value moves the centre by that constant but leaves the gaps between values alone. So the mean and median grow, and the range and standard deviation stay the same. For $2, 5, 9$ plus $4$: $6, 9, 13$ has a mean greater by $4$ and the same spread.",
       "每个值都加一个常数，中心就移动这个常数，而值与值之间的间距不变。所以平均数和中位数增大，全距和标准差不变。$2, 5, 9$ 都加 $4$ 得 $6, 9, 13$，平均数大 $4$，分散程度相同。",
@@ -3162,6 +3390,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-effects-of-additional-data-on-centrality-measures": {
+    intro: t(
+      "A team of $3$ players averages $150$ centimeters in height. A player of $170$ centimeters joins, and the new mean is $\\frac{450 + 170}{4} = 155$ centimeters.\n\nCheck: the new player is $20$ above the old mean, and $20$ shared among $4$ players raises the mean by $5$.\n\nIn this lesson we find how a new value changes a mean.",
+      "一支 $3$ 人队伍的平均身高为 $150$ 厘米。一名 $170$ 厘米的队员加入后，新平均数为 $\\frac{450 + 170}{4} = 155$ 厘米。\n\n检验：新队员比原平均数高 $20$，$20$ 分摊到 $4$ 人使平均数增加 $5$。\n\n本课我们求新增一个值后平均数如何变化。",
+    ),
+    watch: t(
+      "A new value equal to the mean leaves it unchanged: adding $8$ to $6, 8, 10$ keeps the mean at $8$.",
+      "新增的值等于平均数时，平均数不变：向 $6, 8, 10$ 中加入 $8$，平均数仍是 $8$。",
+    ),
+    hardWatch: t(
+      "A value below the mean lowers it, less so in a larger set: adding $0$ to $2$ values averaging $9$ gives a mean of $6$, but to $8$ such values gives $8$.",
+      "低于平均数的值会把它拉低，数据越多影响越小：向平均数为 $9$ 的 $2$ 个值中加入 $0$，平均数变为 $6$；向 $8$ 个这样的值中加入，平均数变为 $8$。",
+    ),
     tip: t(
       "Compare the new value to the current mean. A value above the mean pulls it up, one below pulls it down, and one exactly at the mean leaves it unchanged. If $6$ scores average $70$ and a $75$ arrives, the mean increases. The size of the set affects only how much.",
       "把新值与当前平均数比较。高于平均数会拉高它，低于会拉低它，恰好相等则不变。若 $6$ 个分数平均 $70$，新来一个 $75$，平均数就增大。数据多少只影响变化的大小。",
@@ -3172,6 +3412,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-simple-probabilities-in-real-world-contexts": {
+    intro: t(
+      "A spinner has $8$ equal sections, $3$ of them blue, so the probability of landing on blue is $\\frac{3}{8}$.\n\nCheck: the probability of not blue is $\\frac{5}{8}$, and $\\frac{3}{8} + \\frac{5}{8} = 1$.\n\nIn this lesson we find simple probabilities and the change that makes a probability reach a target.",
+      "转盘有 $8$ 个相等的区域，其中 $3$ 个是蓝色，所以转到蓝色的概率是 $\\frac{3}{8}$。\n\n检验：不是蓝色的概率为 $\\frac{5}{8}$，$\\frac{3}{8} + \\frac{5}{8} = 1$。\n\n本课我们求简单概率，并求使概率达到目标所需的改变。",
+    ),
+    watch: t(
+      "The denominator counts every outcome: $2$ winning tickets and $6$ losing ones give $\\frac{2}{8} = \\frac{1}{4}$, not $\\frac{2}{6}$.",
+      "分母要数所有结果：$2$ 张中奖票和 $6$ 张未中奖票，概率是 $\\frac{2}{8} = \\frac{1}{4}$，不是 $\\frac{2}{6}$。",
+    ),
+    hardWatch: t(
+      "Removing items changes the total too: from $4$ red and $6$ blue, removing $2$ blue makes the probability of red $\\frac{4}{8} = \\frac{1}{2}$.",
+      "取走物品也会改变总数：$4$ 个红、$6$ 个蓝中取走 $2$ 个蓝，取到红色的概率变为 $\\frac{4}{8} = \\frac{1}{2}$。",
+    ),
     tip: t(
       "Probability is the number of favorable outcomes over the total number of outcomes. Add all the groups first to get the total. A box with $3$ pink, $6$ gray and $11$ black pens gives pink a chance of $\\frac{3}{20}$. Comparing pink with the non-pink only, which gives $\\frac{3}{17}$, is a ratio and not a probability.",
       "概率等于有利结果数除以总结果数。先把所有组加起来得到总数。盒中有 $3$ 支粉色、$6$ 支灰色、$11$ 支黑色笔时，抽到粉色的概率是 $\\frac{3}{20}$。只与非粉色相比得到 $\\frac{3}{17}$，这是比值，不是概率。",
@@ -3182,6 +3434,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-probabilities-from-datasets": {
+    intro: t(
+      "A shop logs $8$ wait times: $3, 12, 7, 15, 9, 4, 11, 6$ minutes. Three of them, $12$, $15$ and $11$, exceed $10$ minutes, so the probability that a wait chosen at random exceeds $10$ minutes is $\\frac{3}{8}$.\n\nCheck: the other $5$ waits are at most $10$, and $3 + 5 = 8$.\n\nIn this lesson we find probabilities by counting in a list of data.",
+      "商店记录了 $8$ 次等候时间：$3, 12, 7, 15, 9, 4, 11, 6$ 分钟。其中 $12$、$15$、$11$ 三次超过 $10$ 分钟，所以随机选一次等候超过 $10$ 分钟的概率是 $\\frac{3}{8}$。\n\n检验：其余 $5$ 次不超过 $10$，$3 + 5 = 8$。\n\n本课我们通过在数据列表中计数来求概率。",
+    ),
+    watch: t(
+      '"Greater than" leaves out the cutoff: in $5, 8, 8, 12$, the probability of a value greater than $8$ is $\\frac{1}{4}$.',
+      "“大于”不包括分界值：在 $5, 8, 8, 12$ 中，取到大于 $8$ 的值的概率是 $\\frac{1}{4}$。",
+    ),
+    hardWatch: t(
+      "Zero is even: in $0, 3, 5, 6$, the probability of an even value is $\\frac{2}{4} = \\frac{1}{2}$.",
+      "$0$ 是偶数：在 $0, 3, 5, 6$ 中，取到偶数的概率是 $\\frac{2}{4} = \\frac{1}{2}$。",
+    ),
     tip: t(
       'Count the list\'s entries that satisfy the condition, counting repeats each time, and divide by the full number of entries. In $3, 8, 12, 12, 5$, those greater than $10$ number two, so the probability is $\\frac{2}{5}$. Note that "greater than" excludes the boundary value itself.',
       "数出列表中满足条件的项，重复的值每次都要算，再除以总项数。在 $3, 8, 12, 12, 5$ 中，大于 $10$ 的有两项，概率是 $\\frac{2}{5}$。注意“大于”不包括边界值本身。",
@@ -3192,6 +3456,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-simple-probabilities-from-two-way-frequency-tables": {
+    intro: t(
+      "A shelter has $50$ pets: $12$ indoor dogs, $18$ outdoor dogs, $15$ indoor cats and $5$ outdoor cats. The probability that a pet chosen at random is an indoor cat is $\\frac{15}{50} = \\frac{3}{10}$.\n\nCheck: $12 + 18 + 15 + 5 = 50$, the grand total.\n\nIn this lesson we find probabilities from a two-way table when the choice is made from everyone.",
+      "收容所有 $50$ 只宠物：室内狗 $12$ 只，室外狗 $18$ 只，室内猫 $15$ 只，室外猫 $5$ 只。随机选一只，是室内猫的概率为 $\\frac{15}{50} = \\frac{3}{10}$。\n\n检验：$12 + 18 + 15 + 5 = 50$，正是总计。\n\n本课我们在从所有人中选取时，由双向表求概率。",
+    ),
+    watch: t(
+      '"A cat" uses the whole row: the probability of a cat is $\\frac{15 + 5}{50} = \\frac{20}{50}$, not $\\frac{15}{50}$.',
+      "“是猫”要用整行：选到猫的概率为 $\\frac{15 + 5}{50} = \\frac{20}{50}$，不是 $\\frac{15}{50}$。",
+    ),
+    hardWatch: t(
+      '"Or" counts each pet once: the probability of a cat or an indoor pet is $\\frac{20 + 27 - 15}{50} = \\frac{32}{50}$, since the $15$ indoor cats are in both groups.',
+      "“或”要让每只宠物只算一次：选到猫或室内宠物的概率为 $\\frac{20 + 27 - 15}{50} = \\frac{32}{50}$，因为 $15$ 只室内猫同时属于两组。",
+    ),
     tip: t(
       'For "one person chosen from everyone", the denominator is the grand total. An "and" condition selects a single inner cell. If $12$ people are both adults and said no, among $60$ surveyed, the probability is $\\frac{12}{60} = \\frac{1}{5}$. Dividing by a row total instead answers a conditional question.',
       "“从所有人中选一人”时，分母是总计。“且”条件对应一个内部单元格。如果 $60$ 名受访者中有 $12$ 人既是成年人又回答否，概率就是 $\\frac{12}{60} = \\frac{1}{5}$。除以行合计回答的是条件概率问题。",
@@ -3202,6 +3478,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-conditional-probabilities-from-two-way-frequency-tables": {
+    intro: t(
+      "In the shelter with $15$ indoor and $5$ outdoor cats, a pet is chosen at random from the cats. The probability that it lives indoors is $\\frac{15}{20} = \\frac{3}{4}$.\n\nCheck: $\\frac{15}{20} + \\frac{5}{20} = 1$, using only the cats' row.\n\nIn this lesson we find conditional probabilities from a two-way table.",
+      "收容所有 $15$ 只室内猫和 $5$ 只室外猫，从猫中随机选一只，它住在室内的概率为 $\\frac{15}{20} = \\frac{3}{4}$。\n\n检验：只用猫这一行，$\\frac{15}{20} + \\frac{5}{20} = 1$。\n\n本课我们由双向表求条件概率。",
+    ),
+    watch: t(
+      "The condition sets the denominator: given an indoor pet, with $27$ indoor pets in all, the probability of a cat is $\\frac{15}{27}$, not $\\frac{15}{20}$.",
+      "条件决定分母：已知是室内宠物（共 $27$ 只），是猫的概率为 $\\frac{15}{27}$，不是 $\\frac{15}{20}$。",
+    ),
+    hardWatch: t(
+      "A conditional probability is not a joint one: an indoor cat from all $50$ pets has probability $\\frac{15}{50}$, but an indoor pet from the cats has probability $\\frac{15}{20}$.",
+      "条件概率不同于联合概率：从全部 $50$ 只中选到室内猫的概率为 $\\frac{15}{50}$，而从猫中选到室内的概率为 $\\frac{15}{20}$。",
+    ),
     tip: t(
       '"Given that" shrinks the group you choose from, so the denominator is the total for the given category. Find the matching cell within that row. If $9$ of the $15$ adults said yes, the probability of yes given adult is $\\frac{9}{15}$. The grand total plays no part in this.',
       "“已知”缩小了选取的范围，所以分母是已知类别的合计。再在那一行中找到符合的单元格。若 $15$ 名成年人中有 $9$ 人回答是，已知成年人时回答是的概率就是 $\\frac{9}{15}$。总计在这里不起作用。",
@@ -3212,6 +3500,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-conditional-probabilities": {
+    intro: t(
+      "In a school of $500$ students, $40\\%$ play an instrument, and $25\\%$ of the players also sing: $0.4 \\times 500 = 200$ play, and $0.25 \\times 200 = 50$ also sing.\n\nCheck: $500 \\times 0.4 \\times 0.25 = 50$.\n\nIn this lesson we use conditional percents to find probabilities and counts.",
+      "一所 $500$ 人的学校中，$40\\%$ 的学生演奏乐器，演奏者中有 $25\\%$ 也唱歌：$0.4 \\times 500 = 200$ 人演奏，$0.25 \\times 200 = 50$ 人也唱歌。\n\n检验：$500 \\times 0.4 \\times 0.25 = 50$。\n\n本课我们用条件百分比求概率和人数。",
+    ),
+    watch: t(
+      "When the choice is made from the group, the answer is the second percent alone: among the players, the probability of singing is $\\frac{50}{200} = \\frac{1}{4}$.",
+      "在该组内选取时，答案就是第二个百分比：在演奏者中，唱歌的概率为 $\\frac{50}{200} = \\frac{1}{4}$。",
+    ),
+    hardWatch: t(
+      "A percent of a part multiplies: $15\\%$ of $60\\%$ is $0.15 \\times 0.6 = 0.09$, or $9\\%$ of the whole, not $75\\%$.",
+      "部分的百分比要相乘：$60\\%$ 的 $15\\%$ 是 $0.15 \\times 0.6 = 0.09$，即整体的 $9\\%$，不是 $75\\%$。",
+    ),
     tip: t(
       "If the chosen person comes from a named subgroup, the percent stated for that subgroup is already the probability. Other percents, and the overall size, do not matter. If $75\\%$ of a club's drivers carpool, a driver chosen at random carpools with probability $\\frac{3}{4}$. Multiplying the percents answers a different question.",
       "如果选取的人来自指定的子群，为这个子群给出的百分比就是概率。其他百分比和总人数都无关紧要。若俱乐部的司机中有 $75\\%$ 拼车，随机选一名司机，拼车的概率就是 $\\frac{3}{4}$。把百分比相乘回答的是另一个问题。",
@@ -3222,6 +3522,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-making-predictions-using-best-fit-lines": {
+    intro: t(
+      "A best-fit line for taxi fares is $y = 2.5x + 3$, in dollars for a ride of $x$ miles. It predicts that a $10$-mile ride costs $2.5 \\times 10 + 3 = 28$ dollars.\n\nCheck: $\\frac{28 - 3}{2.5} = 10$.\n\nIn this lesson we make predictions from a line of best fit and work back from a prediction.",
+      "出租车车费的最佳拟合线为 $y = 2.5x + 3$（行驶 $x$ 英里的费用，美元）。它预测 $10$ 英里的车费为 $2.5 \\times 10 + 3 = 28$ 美元。\n\n检验：$\\frac{28 - 3}{2.5} = 10$。\n\n本课我们用最佳拟合线作预测，并由预测值倒推。",
+    ),
+    watch: t(
+      "A negative slope predicts a decrease: $y = -3x + 40$ predicts $-3 \\times 5 + 40 = 25$ at $x = 5$.",
+      "负斜率预测的是减少：$y = -3x + 40$ 在 $x = 5$ 处预测 $-3 \\times 5 + 40 = 25$。",
+    ),
+    hardWatch: t(
+      "To work back from a prediction, undo the steps in reverse: for $y = 0.5x + 4$ and $y = 9$, subtract $4$ and divide by $0.5$ to get $x = 10$.",
+      "由预测值倒推时，按相反顺序还原：对 $y = 0.5x + 4$ 且 $y = 9$，先减 $4$ 再除以 $0.5$，得 $x = 10$。",
+    ),
     tip: t(
       "A prediction is the line's output at the given input. Substitute $x$ into the equation and calculate, multiplying before adding. For the line $y = 3x + 8$ at $x = 20$, the predicted value is $68$. A prediction is not a guarantee, and actual data points may lie off the line.",
       "预测值就是直线在给定输入处的输出。把 $x$ 代入方程计算，先乘后加。对直线 $y = 3x + 8$，在 $x = 20$ 处的预测值是 $68$。预测并不保证准确，实际数据点可能不在直线上。",
@@ -3232,6 +3544,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-the-slope-of-a-best-fit-line": {
+    intro: t(
+      "The line $y = -0.5x + 20$ models a candle's height in centimeters after $x$ hours. The slope $-0.5$ means the candle loses half a centimeter each hour.\n\nCheck: the height is $20$ at $x = 0$ and $19$ at $x = 2$, a drop of $1$ in $2$ hours.\n\nIn this lesson we interpret the slope of a best-fit line and find it from two points.",
+      "直线 $y = -0.5x + 20$ 描述蜡烛燃烧 $x$ 小时后的高度（厘米）。斜率 $-0.5$ 表示蜡烛每小时变短半厘米。\n\n检验：$x = 0$ 时高度为 $20$，$x = 2$ 时为 $19$，$2$ 小时降低 $1$。\n\n本课我们解释最佳拟合线的斜率，并由两点求斜率。",
+    ),
+    watch: t(
+      "The intercept is the value at $x = 0$, not a rate: in $y = -0.5x + 20$, $20$ is the starting height.",
+      "截距是 $x = 0$ 时的值，不是变化率：在 $y = -0.5x + 20$ 中，$20$ 是起始高度。",
+    ),
+    hardWatch: t(
+      "A slope from two points can be a fraction: $(2, 7)$ and $(6, 9)$ give $\\frac{9 - 7}{6 - 2} = \\frac{1}{2}$.",
+      "由两点求出的斜率可以是分数：$(2, 7)$ 和 $(6, 9)$ 得 $\\frac{9 - 7}{6 - 2} = \\frac{1}{2}$。",
+    ),
     tip: t(
       "The slope of a best-fit line is the predicted change in the output per one unit of the input. Say both units in your interpretation. For $y = 2x + 15$ modeling weight in grams after $x$ days, $2$ means a predicted gain of $2$ grams per day. The number $15$ is the predicted starting weight.",
       "最佳拟合线的斜率是输入每增加一个单位时输出的预测变化量。解释时要说出两个单位。对表示 $x$ 天后重量（克）的 $y = 2x + 15$，$2$ 表示预计每天增加 $2$ 克。$15$ 是预测的初始重量。",
@@ -3242,6 +3566,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-identifying-best-fit-lines": {
+    intro: t(
+      "The points $(0, 20)$, $(2, 16)$, $(4, 11)$ and $(6, 8)$ fall about $2$ per unit from near $20$, so $y = -2x + 20$ fits them.\n\nCheck: at $x = 4$ the line gives $12$, within $1$ of the point $(4, 11)$.\n\nIn this lesson we choose the line that best fits a scatterplot and describe the association.",
+      "点 $(0, 20)$、$(2, 16)$、$(4, 11)$、$(6, 8)$ 从约 $20$ 开始每个单位下降约 $2$，所以 $y = -2x + 20$ 符合它们。\n\n检验：在 $x = 4$ 处直线给出 $12$，与点 $(4, 11)$ 相差 $1$。\n\n本课我们选出最符合散点图的直线，并描述变量间的关系。",
+    ),
+    watch: t(
+      "The intercept must match too: points that start near $50$ cannot fit $y = 2x + 5$, even if they rise $2$ per unit.",
+      "截距也要相符：从约 $50$ 开始的点不可能符合 $y = 2x + 5$，即使它们每个单位上升 $2$。",
+    ),
+    hardWatch: t(
+      "A negative association falls from left to right: as daily screen time rises, hours of sleep fall.",
+      "负相关是从左到右下降：每天看屏幕的时间增加，睡眠时间减少。",
+    ),
     tip: t(
       "Estimate two things from the scatterplot. The slope is how much the cloud rises per unit across, with the sign showing up or down. The intercept is where the cloud would hit the vertical axis. If the points rise about $2$ per unit from near $3$, choose $y = 2x + 3$. Reject options with the wrong sign first.",
       "从散点图估计两件事。斜率是点云每向右一个单位上升多少，符号表示上升或下降。截距是点云延伸到竖轴的位置。若点约每单位上升 $2$，从 $3$ 附近开始，就选 $y = 2x + 3$。先排除符号错误的选项。",
@@ -3252,6 +3588,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-analyzing-residuals-of-best-fit-lines": {
+    intro: t(
+      "A line of best fit is $y = 3x + 2$. At $x = 4$ it predicts $14$, but the data point is $(4, 12)$, so the residual is $12 - 14 = -2$: the point lies $2$ below the line.\n\nCheck: the prediction plus the residual gives the actual value, $14 - 2 = 12$.\n\nIn this lesson we find residuals and read where a point lies relative to the line.",
+      "最佳拟合线为 $y = 3x + 2$。在 $x = 4$ 处预测 $14$，而数据点是 $(4, 12)$，所以残差为 $12 - 14 = -2$：点在直线下方 $2$。\n\n检验：预测值加残差得实际值，$14 - 2 = 12$。\n\n本课我们求残差，并判断点相对于直线的位置。",
+    ),
+    watch: t(
+      "A residual of $0$ means the point is on the line: for $y = 3x + 2$, the point $(1, 5)$ has residual $5 - 5 = 0$.",
+      "残差为 $0$ 表示点在直线上：对 $y = 3x + 2$，点 $(1, 5)$ 的残差为 $5 - 5 = 0$。",
+    ),
+    hardWatch: t(
+      "A fractional slope works the same way: for $y = 0.5x + 1$, the point $(6, 5)$ has residual $5 - 4 = 1$, so it lies $1$ above the line.",
+      "分数斜率也一样：对 $y = 0.5x + 1$，点 $(6, 5)$ 的残差为 $5 - 4 = 1$，所以在直线上方 $1$。",
+    ),
     tip: t(
       "A residual is the actual value minus the predicted value. Compute the line's output at the point's $x$, then subtract it from the point's $y$. For the line $y = 2x + 5$ and the point $(10, 28)$, the prediction is $25$, so the residual is $3$. Reversing the subtraction flips the sign.",
       "残差等于实际值减预测值。先算直线在该点 $x$ 处的输出，再用该点的 $y$ 减去它。对直线 $y = 2x + 5$ 和点 $(10, 28)$，预测值是 $25$，残差就是 $3$。减反了，符号就相反。",
@@ -3262,6 +3610,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-interpreting-data-plots": {
+    intro: t(
+      "A plot of daily visitors shows the points $(1, 30)$, $(2, 45)$, $(3, 40)$ and $(4, 55)$. The greatest number of visitors is $55$, on day $4$.\n\nCheck: $30$, $45$ and $40$ are all less than $55$.\n\nIn this lesson we read values from a plot and count the points that meet a condition.",
+      "每日访客图显示点 $(1, 30)$、$(2, 45)$、$(3, 40)$、$(4, 55)$。访客最多为 $55$ 人，在第 $4$ 天。\n\n检验：$30$、$45$、$40$ 都小于 $55$。\n\n本课我们从图中读值，并数出满足条件的点。",
+    ),
+    watch: t(
+      "Read the axis scale: if each grid line stands for $5$, a point three lines up is at $15$, not $3$.",
+      "看清坐标轴的刻度：每条网格线代表 $5$ 时，高出三条线的点在 $15$，不是 $3$。",
+    ),
+    hardWatch: t(
+      'A point exactly on the cutoff does not count for "greater than": a point at $y = 30$ is not among those with $y > 30$.',
+      "恰好在分界线上的点不算“大于”：$y = 30$ 的点不在 $y > 30$ 的点之中。",
+    ),
     tip: t(
       "To find the greatest $y$-value, look for the highest point on the plot and read straight across to the vertical axis. It need not be the point farthest to the right. Check the axis scale, because each gridline may stand for more than one unit, and do not report the point's $x$-value.",
       "要找最大的 $y$ 值，就找图上最高的点，水平读到竖轴上。它不一定是最右边的点。要看清坐标轴的刻度，因为每条网格线可能不止代表一个单位，也不要回答这个点的 $x$ 值。",
@@ -3272,6 +3632,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-interpreting-time-series-graphs": {
+    intro: t(
+      "A graph of a lake's depth over $12$ months falls to a low of $3$ meters at month $8$ and then rises. The least depth is $3$ meters, reached $8$ months in.\n\nCheck: at months $7$ and $9$ the graph is above $3$.\n\nIn this lesson we read the greatest or least value of a time-series graph and when it happens.",
+      "湖水深度在 $12$ 个月中的变化图：先降到第 $8$ 个月的最低点 $3$ 米，然后回升。最小深度为 $3$ 米，出现在第 $8$ 个月。\n\n检验：第 $7$ 和第 $9$ 个月时图像都高于 $3$。\n\n本课我们读出时间序列图的最大值或最小值以及出现的时间。",
+    ),
+    watch: t(
+      "The time and the value are different coordinates: a peak at $(14, 31)$ means a value of $31$ at time $14$.",
+      "时间和数值是不同的坐标：峰值在 $(14, 31)$ 表示在时间 $14$ 时数值为 $31$。",
+    ),
+    hardWatch: t(
+      "A minimum is read the same way as a maximum: the lowest point of a graph gives both the least value and the time it occurs.",
+      "最小值的读法与最大值相同：图像的最低点同时给出最小值和它出现的时间。",
+    ),
     tip: t(
       "On a time graph, the horizontal axis gives when and the vertical axis gives how much. To find when something peaks, locate the highest point of the curve, then read straight down to the time axis. A peak over $x = 6$ happens $6$ hours in. The peak's height is not what is asked.",
       "在时间图上，横轴表示何时，纵轴表示多少。要找何时达到峰值，就找曲线的最高点，再竖直向下读到时间轴。峰值在 $x = 6$ 上方，表示第 $6$ 小时达到。这里问的不是峰值的高度。",
@@ -3282,6 +3654,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-average-rate-of-change-from-data-plots": {
+    intro: t(
+      "A tank holds $50$ liters at $t = 0$ and $20$ liters at $t = 6$ minutes, so its average rate of change is $\\frac{20 - 50}{6 - 0} = -5$ liters per minute.\n\nCheck: $50 - 5 \\times 6 = 20$.\n\nIn this lesson we find average rates of change from plotted points and use a rate to find a value.",
+      "水箱在 $t = 0$ 时有 $50$ 升，在 $t = 6$ 分钟时有 $20$ 升，所以平均变化率为 $\\frac{20 - 50}{6 - 0} = -5$ 升每分钟。\n\n检验：$50 - 5 \\times 6 = 20$。\n\n本课我们由图中的点求平均变化率，并用变化率求函数值。",
+    ),
+    watch: t(
+      "An average rate uses only the endpoints: for the points $(0, 2)$, $(1, 9)$ and $(2, 4)$, the rate from $x = 0$ to $x = 2$ is $\\frac{4 - 2}{2} = 1$.",
+      "平均变化率只用两个端点：对点 $(0, 2)$、$(1, 9)$、$(2, 4)$，从 $x = 0$ 到 $x = 2$ 的变化率为 $\\frac{4 - 2}{2} = 1$。",
+    ),
+    hardWatch: t(
+      "A negative rate lowers the value: $f(1) = 10$ with a rate of $-3$ from $x = 1$ to $x = 5$ gives $f(5) = 10 - 3 \\times 4 = -2$.",
+      "负的变化率使函数值减小：$f(1) = 10$，从 $x = 1$ 到 $x = 5$ 的变化率为 $-3$，得 $f(5) = 10 - 3 \\times 4 = -2$。",
+    ),
     tip: t(
       "The average rate of change between two points is the change in output divided by the change in input, the slope of the segment joining them. Between $(2, 5)$ and $(6, 17)$: $\\frac{12}{4} = 3$. Dividing by the input alone, or inverting the fraction, are the typical mistakes.",
       "两点之间的平均变化率等于输出变化除以输入变化，也就是连接它们的线段的斜率。在 $(2, 5)$ 和 $(6, 17)$ 之间：$\\frac{12}{4} = 3$。只除以输入值，或者把分数颠倒，都是典型错误。",
@@ -3292,6 +3676,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-linear-vs-exponential-models": {
+    intro: t(
+      "A savings jar gains $5$ dollars a week: $10, 15, 20, 25$, a linear pattern. A bacteria count doubles each hour: $10, 20, 40, 80$, an exponential pattern.\n\nCheck: the jar's differences are all $5$; the count's ratios are all $2$.\n\nIn this lesson we tell linear models from exponential ones and evaluate exponential growth.",
+      "存钱罐每周多 $5$ 美元：$10, 15, 20, 25$，是线性规律。细菌数量每小时翻倍：$10, 20, 40, 80$，是指数规律。\n\n检验：存钱罐的差都是 $5$；细菌数量的比都是 $2$。\n\n本课我们区分线性模型与指数模型，并计算指数增长的值。",
+    ),
+    watch: t(
+      "Decay is exponential too: $80, 40, 20, 10$ has a constant factor of $\\frac{1}{2}$.",
+      "衰减同样可以是指数的：$80, 40, 20, 10$ 的恒定倍数是 $\\frac{1}{2}$。",
+    ),
+    hardWatch: t(
+      "A percent growth rate is a factor: growing $10\\%$ a year from $200$ gives $200 \\times 1.1^2 = 242$ after $2$ years, not $240$.",
+      "百分比增长率就是倍数：从 $200$ 起每年增长 $10\\%$，$2$ 年后为 $200 \\times 1.1^2 = 242$，不是 $240$。",
+    ),
     tip: t(
       "Check equally spaced outputs. A constant difference means a linear model, and a constant ratio means an exponential one. The values $5, 9, 13, 17$ add $4$ each time, so they are linear; $5, 10, 20, 40$ double each time, so they are exponential. Compute both when unsure.",
       "检查等间隔的输出。差固定是线性模型，比固定是指数模型。$5, 9, 13, 17$ 每次加 $4$，是线性的；$5, 10, 20, 40$ 每次翻倍，是指数的。不确定时两者都算一下。",
@@ -3302,9 +3698,21 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-parts-of-numbers-from-percentages": {
+    intro: t(
+      "A stadium with $1250$ seats is $36\\%$ full, so $0.36 \\times 1250 = 450$ seats are taken.\n\nCheck: $\\frac{450}{1250} = 0.36$, which is $36\\%$.\n\nIn this lesson we find a percent of a number and the part that is left.",
+      "一座有 $1250$ 个座位的体育场坐满了 $36\\%$，所以有 $0.36 \\times 1250 = 450$ 个座位有人。\n\n检验：$\\frac{450}{1250} = 0.36$，即 $36\\%$。\n\n本课我们求一个数的百分之几，以及剩下的部分。",
+    ),
+    watch: t(
+      "A percent above $100$ gives more than the whole: $150\\%$ of $60$ is $1.5 \\times 60 = 90$.",
+      "超过 $100$ 的百分比得到的比整体还多：$60$ 的 $150\\%$ 是 $1.5 \\times 60 = 90$。",
+    ),
+    hardWatch: t(
+      "A small percent keeps its leading zero: $4\\%$ is $0.04$, so $4\\%$ of $350$ is $14$, not $140$.",
+      "小的百分比要保留前面的零：$4\\%$ 是 $0.04$，所以 $350$ 的 $4\\%$ 是 $14$，不是 $140$。",
+    ),
     tip: t(
-      'To find a percent of a number, write the percent as a fraction of $100$ or as a decimal and multiply. So $15\\%$ of $80$ is $0.15 \\cdot 80 = 12$. The word "of" means multiply. Dividing the number by the percent, or moving the decimal the wrong way, gives wrong options.',
-      "求一个数的百分之几，把百分比写成以 $100$ 为分母的分数或小数，再相乘。所以 $80$ 的 $15\\%$ 是 $0.15 \\cdot 80 = 12$。“的”表示相乘。把这个数除以百分比，或者小数点移错方向，都会得到错误选项。",
+      'To find a percent of a number, write the percent as a fraction of $100$ or as a decimal and multiply. So $15\\%$ of $80$ is $0.15 \\times 80 = 12$. The word "of" means multiply. Dividing the number by the percent, or moving the decimal the wrong way, gives wrong options.',
+      "求一个数的百分之几，把百分比写成以 $100$ 为分母的分数或小数，再相乘。所以 $80$ 的 $15\\%$ 是 $0.15 \\times 80 = 12$。“的”表示相乘。把这个数除以百分比，或者小数点移错方向，都会得到错误选项。",
     ),
     hardTip: t(
       "If the question asks about the rest, find the part and subtract from the whole, or use the complementary percent directly. With $80$ people and $15\\%$ cycling, $12$ cycle and $68$ do not, which also equals $85\\%$ of $80$. Stopping at the stated percent's part answers the opposite question.",
@@ -3312,9 +3720,21 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-expressing-ratios-of-numbers-as-percentages": {
+    intro: t(
+      "A recipe uses $3$ cups of flour among $12$ cups of ingredients: $\\frac{3}{12} = 0.25$, so flour is $25\\%$ of the mix.\n\nCheck: $0.25 \\times 12 = 3$.\n\nIn this lesson we write one number as a percent of another.",
+      "一份食谱的 $12$ 杯原料中有 $3$ 杯面粉：$\\frac{3}{12} = 0.25$，所以面粉占 $25\\%$。\n\n检验：$0.25 \\times 12 = 3$。\n\n本课我们把一个数表示为另一个数的百分之几。",
+    ),
+    watch: t(
+      "A part can be more than $100\\%$ of the base: $45$ is $\\frac{45}{30} \\times 100 = 150$ percent of $30$.",
+      "部分可以超过基数的 $100\\%$：$45$ 是 $30$ 的 $\\frac{45}{30} \\times 100 = 150$ 个百分点。",
+    ),
+    hardWatch: t(
+      "Read which part is asked: if $7$ of $8$ students pass, the percent who fail is $\\frac{1}{8} \\times 100 = 12.5$.",
+      "看清问的是哪一部分：$8$ 名学生中 $7$ 名通过，不及格的百分比是 $\\frac{1}{8} \\times 100 = 12.5$。",
+    ),
     tip: t(
-      'To express a part as a percent of a whole, divide the part by the whole and multiply by $100$. The number after "of" is the whole. So $9$ is $\\frac{9}{45} \\cdot 100 = 20$ percent of $45$. Dividing the whole by the part gives a number greater than $100$ for a part below the whole.',
-      "要把部分表示成整体的百分比，用部分除以整体再乘 $100$。“的”字前面的数（英文中 of 后面的数）是整体。所以 $9$ 是 $45$ 的 $\\frac{9}{45} \\cdot 100 = 20$ 个百分点。用整体除以部分，会得到大于 $100$ 的结果。",
+      'To express a part as a percent of a whole, divide the part by the whole and multiply by $100$. The number after "of" is the whole. So $9$ is $\\frac{9}{45} \\times 100 = 20$ percent of $45$. Dividing the whole by the part gives a number greater than $100$ for a part below the whole.',
+      "要把部分表示成整体的百分比，用部分除以整体再乘 $100$。“的”字前面的数（英文中 of 后面的数）是整体。所以 $9$ 是 $45$ 的 $\\frac{9}{45} \\times 100 = 20$ 个百分点。用整体除以部分，会得到大于 $100$ 的结果。",
     ),
     hardTip: t(
       "If the question concerns the other group, find its count by subtraction first, then divide by the whole. A team that won $9$ of $45$ games lost $36$, which is $\\frac{36}{45}$, or $80\\%$. Subtracting the winning percent from $100$ gives the same result, a useful check.",
@@ -3322,6 +3742,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-totals-from-percentages": {
+    intro: t(
+      "A town's $42$ firefighters make up $12\\%$ of its workers, so $0.12x = 42$ and there are $x = \\frac{42}{0.12} = 350$ workers.\n\nCheck: $0.12 \\times 350 = 42$.\n\nIn this lesson we find a whole from a part and its percent.",
+      "某镇的 $42$ 名消防员占全镇职工的 $12\\%$，所以 $0.12x = 42$，职工共 $x = \\frac{42}{0.12} = 350$ 人。\n\n检验：$0.12 \\times 350 = 42$。\n\n本课我们由部分及其百分比求整体。",
+    ),
+    watch: t(
+      "Divide by the percent, do not multiply: $18$ is $40\\%$ of $\\frac{18}{0.4} = 45$, not of $0.4 \\times 18$.",
+      "要除以百分比，而不是乘：$18$ 是 $\\frac{18}{0.4} = 45$ 的 $40\\%$，不是 $0.4 \\times 18$ 的。",
+    ),
+    hardWatch: t(
+      "The rest is the whole minus the part: if $42$ workers are $12\\%$, the other $88\\%$ are $350 - 42 = 308$ workers.",
+      "其余部分是整体减去这一部分：$42$ 人占 $12\\%$ 时，其余 $88\\%$ 是 $350 - 42 = 308$ 人。",
+    ),
     tip: t(
       "If a part and its percent are known, divide the part by the percent written as a decimal; the result is the whole. So if $18$ is $45\\%$ of a number, that number is $\\frac{18}{0.45} = 40$. Multiplying instead gives a value smaller than the part, which cannot be a whole.",
       "已知部分和它的百分比时，用部分除以写成小数的百分比，结果就是整体。所以若 $18$ 是某数的 $45\\%$，这个数就是 $\\frac{18}{0.45} = 40$。如果做乘法，结果比部分还小，不可能是整体。",
@@ -3332,6 +3764,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-applying-percentages-in-succession": {
+    intro: t(
+      "Of $240$ seeds, $75\\%$ sprout, and $40\\%$ of the sprouts flower: $0.75 \\times 240 = 180$ sprout, and $0.4 \\times 180 = 72$ flower.\n\nCheck: $0.75 \\times 0.4 = 0.3$, and $0.3 \\times 240 = 72$.\n\nIn this lesson we take a percent of a percent of a number.",
+      "$240$ 粒种子中 $75\\%$ 发芽，发芽的种子中 $40\\%$ 开花：$0.75 \\times 240 = 180$ 粒发芽，$0.4 \\times 180 = 72$ 粒开花。\n\n检验：$0.75 \\times 0.4 = 0.3$，$0.3 \\times 240 = 72$。\n\n本课我们求一个数的百分之几的百分之几。",
+    ),
+    watch: t(
+      "The order does not matter in a product of percents: $25\\%$ of $60\\%$ of $200$ and $60\\%$ of $25\\%$ of $200$ are both $30$.",
+      "百分比连乘与顺序无关：$200$ 的 $60\\%$ 的 $25\\%$ 与 $200$ 的 $25\\%$ 的 $60\\%$ 都是 $30$。",
+    ),
+    hardWatch: t(
+      "Percents in succession do not add: $50\\%$ of $50\\%$ of a number is $25\\%$ of it, not $100\\%$.",
+      "连续的百分比不能相加：一个数的 $50\\%$ 的 $50\\%$ 是它的 $25\\%$，不是 $100\\%$。",
+    ),
     tip: t(
       "A percent of a percent means multiply in turn: work from the right. To find $20\\%$ of $50\\%$ of $900$, take $50\\%$ of $900$ for $450$, and then $20\\%$ of that for $90$. Adding the percents to get $70\\%$ is the classic wrong approach.",
       "百分比的百分比就是依次相乘，从右往左算。求 $900$ 的 $50\\%$ 的 $20\\%$，先算 $900$ 的 $50\\%$ 得 $450$，再算它的 $20\\%$ 得 $90$。把百分比相加得 $70\\%$ 是典型的错误做法。",
@@ -3342,6 +3786,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-expressing-percentage-change-using-decimals": {
+    intro: t(
+      "A salary $s$ rises by $5\\%$, so the new salary is $s + 0.05s = 1.05s$.\n\nCheck: a salary of $100$ becomes $1.05 \\times 100 = 105$, which is $5$ more.\n\nIn this lesson we write a percent increase or decrease as multiplication by a decimal.",
+      "工资 $s$ 增加 $5\\%$，所以新工资为 $s + 0.05s = 1.05s$。\n\n检验：工资 $100$ 变为 $1.05 \\times 100 = 105$，多了 $5$。\n\n本课我们把百分比的增加或减少写成乘以一个小数。",
+    ),
+    watch: t(
+      "An increase of more than $100\\%$ gives a factor above $2$: a $150\\%$ increase multiplies by $1 + 1.5 = 2.5$.",
+      "增加超过 $100\\%$ 时，倍数大于 $2$：增加 $150\\%$ 就是乘以 $1 + 1.5 = 2.5$。",
+    ),
+    hardWatch: t(
+      "An odd percent decrease works the same way: a decrease of $7\\%$ multiplies by $1 - 0.07 = 0.93$, not by $0.07$.",
+      "奇数百分比的减少也一样：减少 $7\\%$ 就是乘以 $1 - 0.07 = 0.93$，而不是乘以 $0.07$。",
+    ),
     tip: t(
       "An increase of $r$ percent keeps the original and adds a share, so the multiplier is $1 + \\frac{r}{100}$. A $25\\%$ rise of $x$ is $1.25x$. The tempting expression $0.25x$ gives only the increase, and $x + 0.25$ adds a fixed number rather than a percent of $x$.",
       "增加 $r$ 个百分点，就是保留原值再加上一部分，所以乘数是 $1 + \\frac{r}{100}$。$x$ 增加 $25\\%$ 就是 $1.25x$。诱人的 $0.25x$ 只是增加量，而 $x + 0.25$ 加的是固定的数，不是 $x$ 的百分比。",
@@ -3352,19 +3808,43 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-percentage-change": {
+    intro: t(
+      "A bus fare rises from $2.5$ to $3$ dollars. The change is $0.5$, and $\\frac{0.5}{2.5} \\times 100 = 20$, so the fare rose $20\\%$.\n\nCheck: $2.5 \\times 1.2 = 3$.\n\nIn this lesson we compute percent increases and decreases from the original value.",
+      "公交票价从 $2.5$ 美元涨到 $3$ 美元。变化量为 $0.5$，$\\frac{0.5}{2.5} \\times 100 = 20$，所以涨了 $20\\%$。\n\n检验：$2.5 \\times 1.2 = 3$。\n\n本课我们以原值为基准计算百分比的增加和减少。",
+    ),
+    watch: t(
+      "The base is the original value: from $80$ to $60$ is a $25\\%$ decrease, but from $60$ to $80$ is an increase of $\\frac{100}{3}$ percent.",
+      "基准是原值：从 $80$ 到 $60$ 是减少 $25\\%$，而从 $60$ 到 $80$ 是增加 $\\frac{100}{3}$ 个百分点。",
+    ),
+    hardWatch: t(
+      "A percent increase can exceed $100$: from $40$ to $100$ the change is $60$, and $\\frac{60}{40} \\times 100 = 150$ percent.",
+      "百分比增加可以超过 $100$：从 $40$ 到 $100$ 变化了 $60$，$\\frac{60}{40} \\times 100 = 150$ 个百分点。",
+    ),
     tip: t(
-      "Percent increase is the change divided by the original value, times $100$. The original is the earlier number. A price going from $40$ to $50$ changes by $10$, so the increase is $\\frac{10}{40} \\cdot 100 = 25$ percent. Dividing by the new value is the frequent trap.",
-      "百分比增长等于变化量除以原值再乘 $100$。原值是较早的那个数。价格从 $40$ 涨到 $50$，变化 $10$，增长就是 $\\frac{10}{40} \\cdot 100 = 25$ 个百分点。除以新值是常见的陷阱。",
+      "Percent increase is the change divided by the original value, times $100$. The original is the earlier number. A price going from $40$ to $50$ changes by $10$, so the increase is $\\frac{10}{40} \\times 100 = 25$ percent. Dividing by the new value is the frequent trap.",
+      "百分比增长等于变化量除以原值再乘 $100$。原值是较早的那个数。价格从 $40$ 涨到 $50$，变化 $10$，增长就是 $\\frac{10}{40} \\times 100 = 25$ 个百分点。除以新值是常见的陷阱。",
     ),
     hardTip: t(
-      "For a decrease, the original is now the larger number, so the same change gives a smaller percent. From $50$ to $40$: $\\frac{10}{50} \\cdot 100 = 20$ percent. An increase and a decrease between the same two numbers are therefore not equal. Exact answers may come out as fractions.",
-      "下降时，原值是较大的数，所以同样的变化量对应的百分比更小。从 $50$ 降到 $40$：$\\frac{10}{50} \\cdot 100 = 20$ 个百分点。因此同样两个数之间的增长率和下降率并不相等。精确答案可能是分数。",
+      "For a decrease, the original is now the larger number, so the same change gives a smaller percent. From $50$ to $40$: $\\frac{10}{50} \\times 100 = 20$ percent. An increase and a decrease between the same two numbers are therefore not equal. Exact answers may come out as fractions.",
+      "下降时，原值是较大的数，所以同样的变化量对应的百分比更小。从 $50$ 降到 $40$：$\\frac{10}{50} \\times 100 = 20$ 个百分点。因此同样两个数之间的增长率和下降率并不相等。精确答案可能是分数。",
     ),
   },
   "sat-exam-applying-percentage-change": {
+    intro: t(
+      "A shirt that costs $45$ dollars is $20\\%$ off: the discount is $0.2 \\times 45 = 9$, so the sale price is $45 - 9 = 36$ dollars.\n\nCheck: the sale keeps $80\\%$, and $0.8 \\times 45 = 36$.\n\nIn this lesson we apply discounts, markups and taxes to a price.",
+      "一件 $45$ 美元的衬衫打八折（减 $20\\%$）：折扣额 $0.2 \\times 45 = 9$，所以折后价为 $45 - 9 = 36$ 美元。\n\n检验：折后保留 $80\\%$，$0.8 \\times 45 = 36$。\n\n本课我们对价格应用折扣、加价和税。",
+    ),
+    watch: t(
+      "Changes applied in order multiply: a $10\\%$ markup and then a $5\\%$ tax on $200$ give $200 \\times 1.1 \\times 1.05 = 231$.",
+      "依次应用的变化要相乘：$200$ 先加价 $10\\%$ 再加 $5\\%$ 的税，得 $200 \\times 1.1 \\times 1.05 = 231$。",
+    ),
+    hardWatch: t(
+      "Tax is charged on the discounted price: $20\\%$ off $50$ and then an $8\\%$ tax gives $40 \\times 1.08 = 43.2$.",
+      "税按折后价计算：$50$ 先减 $20\\%$ 再加 $8\\%$ 的税，得 $40 \\times 1.08 = 43.2$。",
+    ),
     tip: t(
-      "A discount leaves a share of the price, so multiply by that share instead of finding the discount and stopping. At $25\\%$ off a price of $120$, the buyer pays $75\\%$, so the sale price is $0.75 \\cdot 120 = 90$. The discount amount itself, $30$, is the wrong option to avoid.",
-      "折扣后剩下价格的一部分，所以要乘这个比例，而不是只算出折扣额就停下。价格 $120$ 打折 $25\\%$，买家支付 $75\\%$，售价是 $0.75 \\cdot 120 = 90$。折扣额 $30$ 本身是要避开的错误选项。",
+      "A discount leaves a share of the price, so multiply by that share instead of finding the discount and stopping. At $25\\%$ off a price of $120$, the buyer pays $75\\%$, so the sale price is $0.75 \\times 120 = 90$. The discount amount itself, $30$, is the wrong option to avoid.",
+      "折扣后剩下价格的一部分，所以要乘这个比例，而不是只算出折扣额就停下。价格 $120$ 打折 $25\\%$，买家支付 $75\\%$，售价是 $0.75 \\times 120 = 90$。折扣额 $30$ 本身是要避开的错误选项。",
     ),
     hardTip: t(
       "Two increases in a row multiply; each applies to the new amount. A price of $200$ marked up $20\\%$, then taxed $5\\%$, is $200(1.2)(1.05) = 252$. Adding the percents to $25\\%$ gives $250$, which ignores tax on the markup. An exact answer may involve cents, so do not round early.",
@@ -3372,6 +3852,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-finding-original-values-from-percentage-change": {
+    intro: t(
+      "After a $15\\%$ raise, a wage is $23$ dollars an hour, so $1.15x = 23$ and the old wage was $\\frac{23}{1.15} = 20$ dollars.\n\nCheck: $20 \\times 1.15 = 23$.\n\nIn this lesson we find an original value from the value after a percent change.",
+      "加薪 $15\\%$ 后时薪为 $23$ 美元，所以 $1.15x = 23$，原时薪为 $\\frac{23}{1.15} = 20$ 美元。\n\n检验：$20 \\times 1.15 = 23$。\n\n本课我们由百分比变化后的值求原值。",
+    ),
+    watch: t(
+      "Undo a change by dividing, not by applying the opposite change: after a $30\\%$ discount a price is $70$, so the original was $\\frac{70}{0.7} = 100$, not $70 \\times 1.3 = 91$.",
+      "要用除法还原，而不是做相反的变化：打折 $30\\%$ 后价格为 $70$，原价是 $\\frac{70}{0.7} = 100$，而不是 $70 \\times 1.3 = 91$。",
+    ),
+    hardWatch: t(
+      "A large increase is undone the same way: after a $60\\%$ increase a value is $48$, so it was $\\frac{48}{1.6} = 30$.",
+      "大幅增加也这样还原：增加 $60\\%$ 后为 $48$，原值是 $\\frac{48}{1.6} = 30$。",
+    ),
     tip: t(
       "A new value after an increase is the original times $1 + r$, so divide to recover the original. If a value is $130$ after a $30\\%$ rise, the original is $\\frac{130}{1.3} = 100$. Taking $30\\%$ off the new value, which gives $91$, is the classic mistake, since the percent applied to the original.",
       "增长后的新值等于原值乘 $1 + r$，所以用除法还原原值。若增长 $30\\%$ 后为 $130$，原值就是 $\\frac{130}{1.3} = 100$。从新值中减去 $30\\%$ 得 $91$ 是典型错误，因为百分比是相对原值的。",
@@ -3382,6 +3874,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-applying-successive-percentage-changes": {
+    intro: t(
+      "A bike priced at $500$ dollars is marked up $15\\%$ and then discounted $15\\%$: $500 \\times 1.15 = 575$, and $575 \\times 0.85 = 488.75$ dollars.\n\nCheck: $1.15 \\times 0.85 = 0.9775$, and $500 \\times 0.9775 = 488.75$.\n\nIn this lesson we apply one percent change after another.",
+      "一辆 $500$ 美元的自行车先加价 $15\\%$，再降价 $15\\%$：$500 \\times 1.15 = 575$，$575 \\times 0.85 = 488.75$ 美元。\n\n检验：$1.15 \\times 0.85 = 0.9775$，$500 \\times 0.9775 = 488.75$。\n\n本课我们依次应用多个百分比变化。",
+    ),
+    watch: t(
+      "A decrease followed by an equal increase also loses: $1000$ down $5\\%$ and then up $5\\%$ is $1000 \\times 0.95 \\times 1.05 = 997.5$.",
+      "先减少再增加相同的百分比同样会变少：$1000$ 先降 $5\\%$ 再升 $5\\%$，得 $1000 \\times 0.95 \\times 1.05 = 997.5$。",
+    ),
+    hardWatch: t(
+      "Two increases compound: $10\\%$ and then $10\\%$ more is a $21\\%$ increase, since $1.1 \\times 1.1 = 1.21$.",
+      "两次增加会复合：先增加 $10\\%$ 再增加 $10\\%$，共增加 $21\\%$，因为 $1.1 \\times 1.1 = 1.21$。",
+    ),
     tip: t(
       "Each percentage change applies to the most recent value, so multiply the corresponding factors in order. A value of $500$ raised $20\\%$ and then cut $25\\%$ becomes $500(1.2)(0.75) = 450$. Adding the changes to a net $-5\\%$ gives $475$, which is wrong because the bases differ.",
       "每次百分比变化都作用于最新的值，所以按顺序乘对应的因数。$500$ 先升 $20\\%$ 再降 $25\\%$，变成 $500(1.2)(0.75) = 450$。把变化相加成净变化 $-5\\%$ 得 $475$ 是错的，因为基数不同。",
@@ -3392,6 +3896,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-multistep-percentage-problems": {
+    intro: t(
+      "A baker makes $250$ rolls, sells $60\\%$ by noon and $50\\%$ of the rest later: $250 - 150 = 100$ remain at noon, and $100 - 50 = 50$ at the end.\n\nCheck: $250 \\times 0.4 \\times 0.5 = 50$.\n\nIn this lesson we follow a quantity through several percent changes, each on what remains.",
+      "面包师做了 $250$ 个面包，中午前卖出 $60\\%$，之后又卖出剩下的 $50\\%$：中午剩 $250 - 150 = 100$ 个，最后剩 $100 - 50 = 50$ 个。\n\n检验：$250 \\times 0.4 \\times 0.5 = 50$。\n\n本课我们跟踪一个量经过几次百分比变化，每次都以剩余量为基准。",
+    ),
+    watch: t(
+      "Percents of a remainder do not subtract from the original: selling $30\\%$ and then $30\\%$ of the rest leaves $0.7 \\times 0.7 = 0.49$, or $49\\%$, not $40\\%$.",
+      "对剩余量取的百分比不能直接从原量中减：先卖 $30\\%$，再卖剩下的 $30\\%$，剩 $0.7 \\times 0.7 = 0.49$，即 $49\\%$，不是 $40\\%$。",
+    ),
+    hardWatch: t(
+      "Keep the base straight: $25\\%$ of what is left after costs of $60\\%$ is $0.25 \\times 0.4 = 0.1$, or $10\\%$ of the revenue.",
+      "看清基准：扣除 $60\\%$ 成本后余额的 $25\\%$，是收入的 $0.25 \\times 0.4 = 0.1$，即 $10\\%$。",
+    ),
     tip: t(
       "Track what is left at each stage: the second percent refers to the remaining items, not the original. If a shop has $400$ books and sells $25\\%$ in June and $50\\%$ of the remainder in July, then $300$ remain after June and $150$ after July. Adding the percents is wrong.",
       "跟踪每个阶段剩下多少：第二个百分比针对的是剩余量，而不是原来的量。书店有 $400$ 本书，六月卖出 $25\\%$，七月卖出剩余的 $50\\%$，那么六月后剩 $300$ 本，七月后剩 $150$ 本。把百分比相加是错的。",
@@ -3402,6 +3918,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-unit-conversions-to-smaller-units-of-length": {
+    intro: t(
+      "A ribbon $3$ yards long is $3 \\times 3 = 9$ feet, which is $9 \\times 12 = 108$ inches.\n\nCheck: a yard is $36$ inches, and $3 \\times 36 = 108$.\n\nIn this lesson we convert lengths to smaller units by multiplying.",
+      "一条 $3$ 码长的丝带是 $3 \\times 3 = 9$ 英尺，即 $9 \\times 12 = 108$ 英寸。\n\n检验：一码是 $36$ 英寸，$3 \\times 36 = 108$。\n\n本课我们用乘法把长度换算成更小的单位。",
+    ),
+    watch: t(
+      "A smaller unit always gives a larger number, decimals included: $1.5$ feet is $1.5 \\times 12 = 18$ inches.",
+      "换成更小的单位，数总会变大，小数也一样：$1.5$ 英尺是 $1.5 \\times 12 = 18$ 英寸。",
+    ),
+    hardWatch: t(
+      "Mixed lengths add after converting: $2$ kilometers $350$ meters is $2 \\times 1000 + 350 = 2350$ meters.",
+      "混合单位的长度要先换算再相加：$2$ 千米 $350$ 米是 $2 \\times 1000 + 350 = 2350$ 米。",
+    ),
     tip: t(
       "Going to a smaller unit needs more of them, so multiply by the conversion number. Since $1$ foot is $12$ inches, $9$ feet is $108$ inches. If your answer is smaller than the original number, you divided by mistake, which is exactly what the wrong option does.",
       "换算成更小的单位，数量会变多，所以要乘换算数。因为 $1$ 英尺是 $12$ 英寸，$9$ 英尺就是 $108$ 英寸。如果结果比原来的数还小，那就是误做了除法，错误选项正是这样来的。",
@@ -3412,6 +3940,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-unit-conversions-to-larger-units-of-length": {
+    intro: t(
+      "A runner covers $12750$ meters, which is $\\frac{12750}{1000} = 12.75$ kilometers.\n\nCheck: $12.75 \\times 1000 = 12750$.\n\nIn this lesson we convert lengths to larger units by dividing.",
+      "一名跑步者跑了 $12750$ 米，即 $\\frac{12750}{1000} = 12.75$ 千米。\n\n检验：$12.75 \\times 1000 = 12750$。\n\n本课我们用除法把长度换算成更大的单位。",
+    ),
+    watch: t(
+      "A larger unit gives a smaller number: $45$ millimeters is $\\frac{45}{10} = 4.5$ centimeters.",
+      "换成更大的单位，数会变小：$45$ 毫米是 $\\frac{45}{10} = 4.5$ 厘米。",
+    ),
+    hardWatch: t(
+      "Check the factor for the units given: $250$ centimeters is $2.5$ meters, but $250$ millimeters is $0.25$ meters.",
+      "根据所给单位确定换算因数：$250$ 厘米是 $2.5$ 米，而 $250$ 毫米是 $0.25$ 米。",
+    ),
     tip: t(
       "Larger units are fewer, so divide by the conversion number. Since $100$ centimeters make $1$ meter, $700$ centimeters is $7$ meters. Multiply only when going down to a smaller unit; a result larger than where you began means the operation was reversed.",
       "换算成更大的单位，数量会变少，所以要除以换算数。因为 $100$ 厘米是 $1$ 米，$700$ 厘米就是 $7$ 米。只有换算成更小的单位时才相乘；结果比原来更大，说明运算做反了。",
@@ -3422,6 +3962,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-unit-conversions-between-units-of-mass-and-volume": {
+    intro: t(
+      "A bottle holds $1.5$ liters, which is $1.5 \\times 1000 = 1500$ milliliters, enough for $\\frac{1500}{250} = 6$ glasses of $250$ milliliters.\n\nCheck: $6 \\times 250 = 1500$.\n\nIn this lesson we convert units of mass and volume and count servings.",
+      "一个瓶子装 $1.5$ 升，即 $1.5 \\times 1000 = 1500$ 毫升，可以倒 $\\frac{1500}{250} = 6$ 杯 $250$ 毫升的饮料。\n\n检验：$6 \\times 250 = 1500$。\n\n本课我们换算质量和体积单位，并计算份数。",
+    ),
+    watch: t(
+      "Grams to kilograms divides: $750$ grams is $\\frac{750}{1000} = 0.75$ kilograms.",
+      "克换成千克要除：$750$ 克是 $\\frac{750}{1000} = 0.75$ 千克。",
+    ),
+    hardWatch: t(
+      "Convert before dividing into servings: $3$ liters makes $\\frac{3000}{150} = 20$ cups of $150$ milliliters, not $\\frac{3}{150}$ of a cup.",
+      "先换算再分份：$3$ 升可倒 $\\frac{3000}{150} = 20$ 杯 $150$ 毫升，而不是 $\\frac{3}{150}$ 杯。",
+    ),
     tip: t(
       "Going from kilograms to grams means a smaller unit, so multiply by $1{,}000$; to go back, divide. Thus $6$ kilograms is $6{,}000$ grams. Use the same reasoning for liters and milliliters. Check the size of the result: grams must come out as a much bigger number.",
       "从千克换算成克是换成更小的单位，所以乘 $1{,}000$；反过来就除。因此 $6$ 千克是 $6{,}000$ 克。升和毫升也是同样的道理。检查结果的大小：克数必须大得多。",
@@ -3432,6 +3984,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-two-step-unit-conversions": {
+    intro: t(
+      "A $2.5$-hour flight lasts $2.5 \\times 60 = 150$ minutes, which is $150 \\times 60 = 9000$ seconds.\n\nCheck: an hour is $3600$ seconds, and $2.5 \\times 3600 = 9000$.\n\nIn this lesson we convert in two steps through a middle unit.",
+      "一次 $2.5$ 小时的飞行历时 $2.5 \\times 60 = 150$ 分钟，即 $150 \\times 60 = 9000$ 秒。\n\n检验：一小时是 $3600$ 秒，$2.5 \\times 3600 = 9000$。\n\n本课我们经过一个中间单位分两步换算。",
+    ),
+    watch: t(
+      "Chain the factors one unit at a time: $3$ gallons is $3 \\times 4 = 12$ quarts, which is $12 \\times 2 = 24$ pints.",
+      "逐个单位连乘换算因数：$3$ 加仑是 $3 \\times 4 = 12$ 夸脱，即 $12 \\times 2 = 24$ 品脱。",
+    ),
+    hardWatch: t(
+      "Going to larger units divides at each step: $7200$ seconds is $\\frac{7200}{60} = 120$ minutes, which is $\\frac{120}{60} = 2$ hours.",
+      "换成更大的单位，每一步都要除：$7200$ 秒是 $\\frac{7200}{60} = 120$ 分钟，即 $\\frac{120}{60} = 2$ 小时。",
+    ),
     tip: t(
       "A conversion through a middle unit chains two factors. Hours to seconds goes hours to minutes and minutes to seconds, so multiply by $60$ twice. Thus $3$ hours is $3(60)(60) = 10{,}800$ seconds. Stopping after one factor gives the minutes, which is a listed wrong choice.",
       "经过中间单位的换算要连乘两个因数。小时到秒要经过小时到分钟、分钟到秒，所以乘两次 $60$。因此 $3$ 小时是 $3(60)(60) = 10{,}800$ 秒。只乘一个因数得到的是分钟数，这是预设的错误选项。",
@@ -3442,6 +4006,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-unit-conversions-between-mixed-units": {
+    intro: t(
+      "A baby weighs $7$ pounds $5$ ounces. A pound is $16$ ounces, so the weight is $7 \\times 16 + 5 = 117$ ounces.\n\nCheck: $117 - 112 = 5$, fewer than $16$, so the pounds and ounces match.\n\nIn this lesson we convert a measurement in mixed units to a single unit.",
+      "一个婴儿重 $7$ 磅 $5$ 盎司。一磅是 $16$ 盎司，所以体重为 $7 \\times 16 + 5 = 117$ 盎司。\n\n检验：$117 - 112 = 5$，少于 $16$，所以磅与盎司都对得上。\n\n本课我们把混合单位的量换算成单一单位。",
+    ),
+    watch: t(
+      "Converting back gives a remainder, not a decimal: $100$ minutes is $1$ hour $40$ minutes, not $1.4$ hours.",
+      "换算回去得到的是余数，不是小数：$100$ 分钟是 $1$ 小时 $40$ 分钟，不是 $1.4$ 小时。",
+    ),
+    hardWatch: t(
+      "Each pair of units has its own factor: $1$ yard $2$ feet is $1 \\times 3 + 2 = 5$ feet, using $3$ feet per yard.",
+      "每对单位都有自己的换算因数：$1$ 码 $2$ 英尺是 $1 \\times 3 + 2 = 5$ 英尺，用的是每码 $3$ 英尺。",
+    ),
     tip: t(
       "A measurement in two units converts to the smaller one in two steps: multiply the larger part by the conversion number and add the smaller part. So $6$ feet $5$ inches is $6(12) + 5 = 77$ inches. Writing $65$ by placing digits together ignores that a foot is $12$ inches.",
       "用两种单位表示的量换算成较小单位要两步：较大单位的部分乘换算数，再加上较小单位的部分。所以 $6$ 英尺 $5$ 英寸是 $6(12) + 5 = 77$ 英寸。把数字拼成 $65$ 忽略了 $1$ 英尺是 $12$ 英寸。",
@@ -3452,6 +4028,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-converting-between-mixed-units-containing-squares": {
+    intro: t(
+      "A rug is $2$ yards by $3$ yards, an area of $6$ square yards. Each square yard is $3 \\times 3 = 9$ square feet, so the rug covers $6 \\times 9 = 54$ square feet.\n\nCheck: in feet the rug is $6$ by $9$, and $6 \\times 9 = 54$.\n\nIn this lesson we convert areas by squaring the length factor.",
+      "一块地毯长 $2$ 码、宽 $3$ 码，面积 $6$ 平方码。每平方码是 $3 \\times 3 = 9$ 平方英尺，所以地毯面积为 $6 \\times 9 = 54$ 平方英尺。\n\n检验：用英尺表示，地毯是 $6$ 乘 $9$，$6 \\times 9 = 54$。\n\n本课我们通过把长度换算因数平方来换算面积。",
+    ),
+    watch: t(
+      "Volumes cube the factor: $1$ cubic foot is $12 \\times 12 \\times 12 = 1728$ cubic inches.",
+      "体积要把换算因数立方：$1$ 立方英尺是 $12 \\times 12 \\times 12 = 1728$ 立方英寸。",
+    ),
+    hardWatch: t(
+      "Metric areas square the factor too: $3$ square meters is $3 \\times 100 \\times 100 = 30000$ square centimeters.",
+      "公制面积同样要平方：$3$ 平方米是 $3 \\times 100 \\times 100 = 30000$ 平方厘米。",
+    ),
     tip: t(
       "A square foot is a square of side $12$ inches, so it holds $12^2 = 144$ square inches, not $12$. Multiply the area by the square of the length conversion number. So $3$ square feet is $432$ square inches. Using the plain length factor gives the wrong option.",
       "一平方英尺是边长 $12$ 英寸的正方形，所以含 $12^2 = 144$ 平方英寸，而不是 $12$。用面积乘长度换算数的平方。所以 $3$ 平方英尺是 $432$ 平方英寸。只用长度换算数就会得到错误选项。",
@@ -3462,6 +4050,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-ratios": {
+    intro: t(
+      "A bag has $6$ red beads and $10$ blue beads. Red to blue is $6:10 = 3:5$, and red to all the beads is $\\frac{6}{16} = \\frac{3}{8}$.\n\nCheck: blue is $\\frac{10}{16} = \\frac{5}{8}$ of the beads, and $\\frac{3}{8} + \\frac{5}{8} = 1$.\n\nIn this lesson we write ratios of parts and wholes and scale them.",
+      "袋中有 $6$ 颗红珠和 $10$ 颗蓝珠。红与蓝的比是 $6:10 = 3:5$，红与全部珠子的比是 $\\frac{6}{16} = \\frac{3}{8}$。\n\n检验：蓝珠占 $\\frac{10}{16} = \\frac{5}{8}$，$\\frac{3}{8} + \\frac{5}{8} = 1$。\n\n本课我们写出部分与部分、部分与整体的比，并按比例放大。",
+    ),
+    watch: t(
+      "A part-to-part ratio is not a fraction of the whole: $3:5$ means the first part is $\\frac{3}{8}$ of the total, not $\\frac{3}{5}$.",
+      "部分与部分的比不是占整体的分数：$3:5$ 表示前一部分占总量的 $\\frac{3}{8}$，不是 $\\frac{3}{5}$。",
+    ),
+    hardWatch: t(
+      "The scale can be a fraction: if $2:7$ has first term $5$, the scale is $\\frac{5}{2}$ and the second term is $\\frac{35}{2}$.",
+      "倍数可以是分数：若 $2:7$ 的前项为 $5$，倍数是 $\\frac{5}{2}$，后项是 $\\frac{35}{2}$。",
+    ),
     tip: t(
       "A ratio of a part to the whole needs the whole, which is the sum of the parts. With $18$ cats and $6$ dogs, the ratio of cats to all pets is $\\frac{18}{24} = \\frac{3}{4}$. Comparing cats with dogs instead gives a part-to-part ratio, a distinct question that the options exploit.",
       "部分与整体之比需要整体，也就是各部分之和。有 $18$ 只猫和 $6$ 只狗时，猫与所有宠物之比是 $\\frac{18}{24} = \\frac{3}{4}$。拿猫与狗比，得到的是部分与部分之比，这是另一个问题，选项正利用了这一点。",
@@ -3472,6 +4072,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-applying-ratios": {
+    intro: t(
+      "Concrete mixes cement, sand and gravel in the ratio $1:2:3$. A $30$-kilogram batch has $6$ parts of $5$ kilograms: $5$ of cement, $10$ of sand and $15$ of gravel.\n\nCheck: $5 + 10 + 15 = 30$.\n\nIn this lesson we split a total in a given ratio and find a total from one part.",
+      "混凝土按水泥、沙、石子 $1:2:3$ 配制。$30$ 千克的一批共 $6$ 份，每份 $5$ 千克：水泥 $5$，沙 $10$，石子 $15$。\n\n检验：$5 + 10 + 15 = 30$。\n\n本课我们按比分配总量，并由一部分求总量。",
+    ),
+    watch: t(
+      "A ratio with three terms has as many parts as its terms add to: $2:3:5$ splits a total into $10$ parts.",
+      "三项的比的总份数是各项之和：$2:3:5$ 把总量分成 $10$ 份。",
+    ),
+    hardWatch: t(
+      "From one ingredient to the total: with $1:2:3$ and $12$ kilograms of sand, one part is $6$ kilograms and the total is $6 \\times 6 = 36$ kilograms.",
+      "由一种原料求总量：按 $1:2:3$ 且沙为 $12$ 千克，一份是 $6$ 千克，总量为 $6 \\times 6 = 36$ 千克。",
+    ),
     tip: t(
       "A ratio $a:b$ splits a total into $a + b$ equal parts. Divide the total by the number of parts, then multiply by the share you want. Flour and sugar in the ratio $5:3$, with $40$ cups in all: one part is $5$ cups, so flour is $25$ cups. Dividing the total by one ratio number alone is wrong.",
       "比例 $a:b$ 把总量分成 $a + b$ 等份。用总量除以份数，再乘所要的份数。面粉与糖之比为 $5:3$，共 $40$ 杯：一份是 $5$ 杯，面粉就是 $25$ 杯。只用其中一个比例数去除总量是错的。",
@@ -3482,6 +4094,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-working-with-ratios-in-various-settings": {
+    intro: t(
+      "A model car is built at a scale of $1:24$, so a model $10$ centimeters long stands for a car $10 \\times 24 = 240$ centimeters long.\n\nCheck: $\\frac{240}{10} = 24$.\n\nIn this lesson we use scales and chains of ratios.",
+      "一辆模型车按 $1:24$ 的比例制作，所以 $10$ 厘米长的模型代表 $10 \\times 24 = 240$ 厘米长的汽车。\n\n检验：$\\frac{240}{10} = 24$。\n\n本课我们运用比例尺和连比。",
+    ),
+    watch: t(
+      "A scale need not be a whole number per unit: if $3$ centimeters stands for $10$ kilometers, then $12$ centimeters stands for $40$ kilometers.",
+      "比例尺不一定每单位是整数：若 $3$ 厘米代表 $10$ 千米，则 $12$ 厘米代表 $40$ 千米。",
+    ),
+    hardWatch: t(
+      "Link two ratios through their shared term: $a:b = 2:3$ and $b:c = 4:5$ give $a:b:c = 8:12:15$, with $b$ written as $12$ in both.",
+      "通过公共项连接两个比：$a:b = 2:3$，$b:c = 4:5$，把 $b$ 都写成 $12$，得 $a:b:c = 8:12:15$。",
+    ),
     tip: t(
       "A map scale is a constant rate. Find the value of one unit by dividing, then multiply by the number of units required. If $4$ centimeters represent $100$ kilometers, one centimeter is $25$ kilometers, and $3$ centimeters represent $75$ kilometers. Setting up the proportion also works if the units line up.",
       "地图比例尺是固定的比率。用除法求出一个单位代表多少，再乘所需的单位数。若 $4$ 厘米代表 $100$ 千米，一厘米就是 $25$ 千米，$3$ 厘米代表 $75$ 千米。单位对齐时，列比例式也可以。",
@@ -3492,6 +4116,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-rate-problems": {
+    intro: t(
+      "A faucet drips $3$ milliliters a minute, so in $2$ hours, which is $120$ minutes, it drips $3 \\times 120 = 360$ milliliters.\n\nCheck: $\\frac{360}{120} = 3$ milliliters per minute.\n\nIn this lesson we use rates to find amounts and find unit rates.",
+      "水龙头每分钟滴 $3$ 毫升，所以 $2$ 小时即 $120$ 分钟内滴 $3 \\times 120 = 360$ 毫升。\n\n检验：$\\frac{360}{120} = 3$ 毫升每分钟。\n\n本课我们用速率求数量，并求单位速率。",
+    ),
+    watch: t(
+      "Match the time units before multiplying: $40$ words per minute for $90$ seconds is $40 \\times 1.5 = 60$ words.",
+      "相乘前要统一时间单位：每分钟 $40$ 个词，打 $90$ 秒是 $40 \\times 1.5 = 60$ 个词。",
+    ),
+    hardWatch: t(
+      "The unit rate can be a decimal: $51$ dollars for $6$ hours is $\\frac{51}{6} = 8.5$ dollars an hour, so $4$ hours pay $8.5 \\times 4 = 34$ dollars.",
+      "单位速率可以是小数：$6$ 小时挣 $51$ 美元，即每小时 $\\frac{51}{6} = 8.5$ 美元，所以 $4$ 小时挣 $8.5 \\times 4 = 34$ 美元。",
+    ),
     tip: t(
       "A total is the rate multiplied by the time, and the units confirm it: pages per minute times minutes leaves pages. A machine making $7$ parts per minute makes $35$ parts in $5$ minutes. Dividing instead gives a meaningless number of minutes per part, which the options may include.",
       "总量等于变化率乘时间，单位也能印证：每分钟的页数乘分钟，剩下的就是页数。每分钟生产 $7$ 个零件的机器，$5$ 分钟生产 $35$ 个。做除法得到的是每个零件用时之类的无关数字，选项中可能有它。",
@@ -3502,6 +4138,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-multistep-rate-problems": {
+    intro: t(
+      "A copier makes $40$ copies a minute, and paper comes in packs of $500$ sheets for $6$ dollars. In $25$ minutes it uses $40 \\times 25 = 1000$ sheets, which is $2$ packs, or $12$ dollars.\n\nCheck: $\\frac{6}{500} = 0.012$ dollars a sheet, and $1000 \\times 0.012 = 12$.\n\nIn this lesson we chain rates and combine rates that work together.",
+      "复印机每分钟复印 $40$ 张，纸每包 $500$ 张、售价 $6$ 美元。$25$ 分钟用纸 $40 \\times 25 = 1000$ 张，即 $2$ 包，共 $12$ 美元。\n\n检验：每张 $\\frac{6}{500} = 0.012$ 美元，$1000 \\times 0.012 = 12$。\n\n本课我们把速率串联起来，并合并同时工作的速率。",
+    ),
+    watch: t(
+      "A price per pack becomes a price per item by dividing: a $12$-pack for $9$ dollars is $\\frac{9}{12} = 0.75$ dollars each.",
+      "每包的价格除以个数得每个的价格：$12$ 个一包售 $9$ 美元，每个 $\\frac{9}{12} = 0.75$ 美元。",
+    ),
+    hardWatch: t(
+      "Rates of a job add like other rates: painters doing $\\frac{1}{4}$ and $\\frac{1}{6}$ of a room an hour do $\\frac{5}{12}$ together, so the room takes $\\frac{12}{5}$ hours.",
+      "完成工作的速率也可以相加：两位油漆工每小时分别刷 $\\frac{1}{4}$ 和 $\\frac{1}{6}$ 个房间，合起来每小时刷 $\\frac{5}{12}$，所以刷完一间需 $\\frac{12}{5}$ 小时。",
+    ),
     tip: t(
       "Chain the rates so that units cancel. First find the count produced, then the value per item, and finally multiply. A press makes $30$ labels per hour, and packs of $5$ labels sell for $10$ dollars, so each label is worth $2$ dollars; in $3$ hours it makes $90$ labels, worth $180$ dollars.",
       "把几个变化率连起来，让单位相互抵消。先求产量，再求每件的价值，最后相乘。印刷机每小时印 $30$ 张标签，每包 $5$ 张卖 $10$ 美元，所以每张值 $2$ 美元；$3$ 小时印 $90$ 张，价值 $180$ 美元。",
@@ -3512,6 +4160,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-speed-problems": {
+    intro: t(
+      "A cyclist rides $18$ kilometers in $45$ minutes, which is $0.75$ hours, so her speed is $\\frac{18}{0.75} = 24$ kilometers per hour.\n\nCheck: $24 \\times 0.75 = 18$.\n\nIn this lesson we use distance, speed and time, and find average speeds.",
+      "一名骑车人 $45$ 分钟（即 $0.75$ 小时）骑了 $18$ 千米，所以速度为 $\\frac{18}{0.75} = 24$ 千米每小时。\n\n检验：$24 \\times 0.75 = 18$。\n\n本课我们运用路程、速度与时间的关系，并求平均速度。",
+    ),
+    watch: t(
+      "Convert minutes to hours with a speed per hour: $30$ minutes at $60$ miles per hour is $60 \\times 0.5 = 30$ miles, not $1800$.",
+      "速度按小时计时，要把分钟化成小时：以每小时 $60$ 英里行驶 $30$ 分钟是 $60 \\times 0.5 = 30$ 英里，不是 $1800$。",
+    ),
+    hardWatch: t(
+      "Equal distances do not give the plain average of the speeds: $60$ kilometers at $30$ and $60$ kilometers at $60$ take $3$ hours, so the average is $\\frac{120}{3} = 40$, not $45$.",
+      "路程相等时，平均速度不是两个速度的简单平均：以 $30$ 行驶 $60$ 千米、以 $60$ 行驶 $60$ 千米共用 $3$ 小时，平均速度是 $\\frac{120}{3} = 40$，不是 $45$。",
+    ),
     tip: t(
       "Distance equals speed times time, as long as the time is in the unit used by the speed. At $55$ miles per hour for $4$ hours, the distance is $220$ miles. If a duration comes in minutes, convert it to hours first. Dividing here would give hours per mile.",
       "距离等于速度乘时间，前提是时间的单位与速度一致。以每小时 $55$ 英里行驶 $4$ 小时，距离是 $220$ 英里。如果时长以分钟给出，要先换算成小时。这里做除法得到的是每英里的用时。",
@@ -3522,6 +4182,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-solving-equations-describing-proportional-relationships": {
+    intro: t(
+      "$5$ notebooks cost $8$ dollars, so the cost is proportional with constant $\\frac{8}{5}$, and $15$ notebooks cost $\\frac{8}{5} \\times 15 = 24$ dollars.\n\nCheck: $\\frac{24}{15} = \\frac{8}{5}$.\n\nIn this lesson we use the constant of a proportional relationship and solve proportions.",
+      "$5$ 本笔记本 $8$ 美元，所以价格成正比，比例常数为 $\\frac{8}{5}$，$15$ 本要 $\\frac{8}{5} \\times 15 = 24$ 美元。\n\n检验：$\\frac{24}{15} = \\frac{8}{5}$。\n\n本课我们运用正比例关系的常数并解比例式。",
+    ),
+    watch: t(
+      "A proportional relationship has no added constant: $y = 3x$ is proportional, but $y = 3x + 2$ is not.",
+      "正比例关系没有附加常数：$y = 3x$ 是正比例，而 $y = 3x + 2$ 不是。",
+    ),
+    hardWatch: t(
+      "Cross-multiply a proportion whose ratio is a fraction: $\\frac{x}{6} = \\frac{10}{4}$ gives $4x = 60$, so $x = 15$.",
+      "比值为分数的比例式可以交叉相乘：$\\frac{x}{6} = \\frac{10}{4}$ 得 $4x = 60$，所以 $x = 15$。",
+    ),
     tip: t(
       "Direct proportion means $y = kx$, so the ratio $\\frac{y}{x}$ stays fixed. Use the known pair to find $k$, then multiply by the new input. If $y = 12$ when $x = 3$, then $k = 4$, and for $x = 10$ we get $y = 40$. Adding the difference in inputs is not proportional reasoning.",
       "正比例意味着 $y = kx$，所以比值 $\\frac{y}{x}$ 不变。用已知的一组数求 $k$，再乘新的输入。若 $x = 3$ 时 $y = 12$，则 $k = 4$，$x = 10$ 时 $y = 40$。把输入的差直接加上去并不是比例思维。",
@@ -3532,6 +4204,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-calculating-density": {
+    intro: t(
+      "An aluminum block has a mass of $54$ grams and a volume of $20$ cubic centimeters, so its density is $\\frac{54}{20} = 2.7$ grams per cubic centimeter.\n\nCheck: $2.7 \\times 20 = 54$.\n\nIn this lesson we find density from mass and volume and find mass from density.",
+      "一块铝的质量为 $54$ 克，体积为 $20$ 立方厘米，所以密度为 $\\frac{54}{20} = 2.7$ 克每立方厘米。\n\n检验：$2.7 \\times 20 = 54$。\n\n本课我们由质量和体积求密度，并由密度求质量。",
+    ),
+    watch: t(
+      "Density also measures people per area: $1200$ people on $4$ square kilometers is $\\frac{1200}{4} = 300$ people per square kilometer.",
+      "密度也可以表示每单位面积的人数：$4$ 平方千米上住 $1200$ 人，即每平方千米 $\\frac{1200}{4} = 300$ 人。",
+    ),
+    hardWatch: t(
+      "A box that is not a cube multiplies its three edges: a $2$ by $3$ by $5$ centimeter block of density $4$ has mass $4 \\times 30 = 120$ grams.",
+      "不是立方体的长方体要把三条棱相乘：$2 \\times 3 \\times 5$ 厘米、密度为 $4$ 的块体，质量为 $4 \\times 30 = 120$ 克。",
+    ),
     tip: t(
       "Density is mass per unit of volume, so divide mass by volume: $\\rho = \\frac{m}{V}$. A block of $48$ grams and $6$ cubic centimeters has density $8$ grams per cubic centimeter. The units in the question tell you the order: grams on top, volume below.",
       "密度是单位体积的质量，所以用质量除以体积：$\\rho = \\frac{m}{V}$。$48$ 克、$6$ 立方厘米的物块，密度是每立方厘米 $8$ 克。题目中的单位告诉你顺序：克在上，体积在下。",
@@ -3542,6 +4226,18 @@ export const satExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "sat-exam-descriptions-of-physical-phenomena": {
+    intro: t(
+      "A dropped ball falls $d = 5t^2$ meters in $t$ seconds. Doubling the time from $1$ to $2$ seconds multiplies the distance by $2^2 = 4$, from $5$ to $20$ meters.\n\nCheck: $5 \\times 2^2 = 20$ and $\\frac{20}{5} = 4$.\n\nIn this lesson we read how a formula responds when one quantity is scaled.",
+      "下落的球 $t$ 秒内落下 $d = 5t^2$ 米。时间从 $1$ 秒加倍到 $2$ 秒，距离乘以 $2^2 = 4$，从 $5$ 米变为 $20$ 米。\n\n检验：$5 \\times 2^2 = 20$，$\\frac{20}{5} = 4$。\n\n本课我们分析公式中一个量按比例变化时结果如何变化。",
+    ),
+    watch: t(
+      "An inverse square divides by the square: if $I = \\frac{k}{r^2}$, tripling $r$ divides $I$ by $3^2 = 9$.",
+      "平方反比要除以平方：若 $I = \\frac{k}{r^2}$，$r$ 变为三倍时 $I$ 除以 $3^2 = 9$。",
+    ),
+    hardWatch: t(
+      "Shrinking a denominator raises the result: $P = \\frac{60}{V}$ goes from $10$ to $20$ when $V$ goes from $6$ to $3$.",
+      "分母变小，结果变大：$V$ 从 $6$ 变为 $3$ 时，$P = \\frac{60}{V}$ 从 $10$ 变为 $20$。",
+    ),
     tip: t(
       "To see how a formula responds to a change, follow the variable's power. If a quantity is squared, multiplying it by $n$ multiplies the output by $n^2$; the constant in front does not matter. For $F = 3s^2$, multiplying $s$ by $4$ multiplies $F$ by $16$. A factor of just $4$ forgets the square.",
       "要看公式如何随变化而变，就盯住变量的幂次。若某个量被平方，把它乘 $n$，输出就乘 $n^2$；前面的常数无关紧要。对 $F = 3s^2$，把 $s$ 乘 $4$，$F$ 就乘 $16$。只乘 $4$ 就忘了平方。",

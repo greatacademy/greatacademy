@@ -41,6 +41,24 @@ export const integer = (prompt: Pair, answer: number, wrong: readonly number[], 
   return numberProblem({ prompt: t(prompt[0], prompt[1]), answer, form: "integer", wrong: kept, solution: t(solution[0], solution[1]) });
 };
 
+/** Mistake is a wrong integer with what to say about it, in English and Chinese. */
+export type Mistake = readonly [value: number, en: string, zh: string];
+
+/**
+ * integerWhy builds a problem whose answer is an integer, telling a learner what mistake leads to each wrong answer; a wrong
+ * answer that is not a whole number, equals the answer, or repeats an earlier one is dropped.
+ */
+export const integerWhy = (prompt: Pair, answer: number, mistakes: readonly Mistake[], solution: Pair) => {
+  const kept = mistakes.filter(([v], i) => Number.isInteger(v) && v !== answer && mistakes.findIndex(([w]) => w === v) === i);
+  return numberProblem({
+    prompt: t(prompt[0], prompt[1]),
+    answer,
+    form: "integer",
+    mistakes: kept.map(([value, en, zh]) => ({ value, why: t(en, zh) })),
+    solution: t(solution[0], solution[1]),
+  });
+};
+
 /** frac writes a fraction in LaTeX. */
 export const frac = (n: number | string, d: number | string) => `\\frac{${n}}{${d}}`;
 

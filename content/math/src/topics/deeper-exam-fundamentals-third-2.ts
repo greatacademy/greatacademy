@@ -3,7 +3,7 @@
 import type { KnowledgePointDef } from "@ga/content";
 import { Q } from "@ga/subject-math";
 
-import { chooseFilled, decimal, fraction, integer, signed, skill } from "./third-kit.ts";
+import { chooseFilled, decimal, fraction, integer, integerWhy, signed, skill } from "./third-kit.ts";
 
 /** Rng is the random source a generator receives. */
 type Rng = Parameters<KnowledgePointDef["generate"]>[0];
@@ -1050,20 +1050,36 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "sat-the-sum-of-the-coefficients",
       ["The sum of the coefficients", "系数之和"],
       [
-        "An identity holds for every $x$, so it holds at $x = 1$. There the right side becomes the sum of its coefficients and the left side is easy, which avoids expanding.",
-        "恒等式对每个 $x$ 都成立，所以在 $x = 1$ 时也成立。这时右边变成系数之和，左边容易计算，不必展开。",
+        "An identity holds for every $x$, so it holds at $x = 1$. There the right side becomes the sum of its coefficients and the left side is easy, which avoids expanding.\n\n> **Watch out.** At $x = 1$ the left side is a product of two sums, so multiply them; adding the four numbers is not the same. And $A + B + C$ includes the middle coefficient $B$, so the first terms' product plus the last terms' product is not enough.",
+        "恒等式对每个 $x$ 都成立，所以在 $x = 1$ 时也成立。这时右边变成系数之和，左边容易计算，不必展开。\n\n> **注意。** 在 $x = 1$ 时，左边是两个和的乘积，要相乘；把四个数相加是不对的。$A + B + C$ 还包括中间的系数 $B$，只算首项之积加末项之积是不够的。",
       ],
       (rng) => {
         const [a, c] = [rng.int(1, 6), rng.int(1, 6)];
         const [b, d] = [nz(rng, 9), nz(rng, 9)];
-        return integer(
+        const sum = (a + b) * (c + d);
+        return integerWhy(
           [
             `The equation $(${a === 1 ? "" : a}x${signed(b)})(${c === 1 ? "" : c}x${signed(d)}) = Ax^2 + Bx + C$ is true for all values of $x$. What is $A + B + C$?`,
             `方程 $(${a === 1 ? "" : a}x${signed(b)})(${c === 1 ? "" : c}x${signed(d)}) = Ax^2 + Bx + C$ 对所有 $x$ 成立。$A + B + C$ 是多少？`,
           ],
-          (a + b) * (c + d),
-          [a * c + b * d, a * d + b * c, a + b + c + d],
-          [`Setting $x = 1$ gives $${a + b} \\cdot ${paren(c + d)}$.`, `令 $x = 1$，得 $${a + b} \\cdot ${paren(c + d)}$。`],
+          sum,
+          [
+            [
+              a * c + b * d,
+              `This is $A + C$ only. The middle coefficient $B = ${a * d + b * c}$ is left out.`,
+              `这只是 $A + C$，漏掉了中间的系数 $B = ${a * d + b * c}$。`,
+            ],
+            [a * d + b * c, "This is $B$ alone. $A$ and $C$ must be added to it.", "这只是 $B$，还要加上 $A$ 和 $C$。"],
+            [
+              a + b + c + d,
+              "This adds the values of the two factors at $x = 1$. The left side is their product.",
+              "这是把两个因式在 $x = 1$ 时的值相加，而左边是它们的乘积。",
+            ],
+          ],
+          [
+            `**Step 1: Set $x = 1$ on the right.** Every power of $1$ is $1$, so the right side becomes $A + B + C$.\n\n**Step 2: Set $x = 1$ on the left.** Each factor becomes the sum of its numbers:\n$$(${a} + ${paren(b)})(${c} + ${paren(d)}) = ${paren(a + b)} \\times ${paren(c + d)} = ${sum}$$\nso $A + B + C = ${sum}$.\n\n**Check.** Expanding gives $A = ${a * c}$, $B = ${a * d + b * c}$ and $C = ${b * d}$, and $${a * c} + ${paren(a * d + b * c)} + ${paren(b * d)} = ${sum}$.`,
+            `**第一步：在右边代入 $1$。**令 $x = 1$，$1$ 的任何次幂都是 $1$，所以右边变成 $A + B + C$。\n\n**第二步：在左边代入 $1$。**每个因式变成其中各数之和：\n$$(${a} + ${paren(b)})(${c} + ${paren(d)}) = ${paren(a + b)} \\times ${paren(c + d)} = ${sum}$$\n所以 $A + B + C = ${sum}$。\n\n**检验。**展开得 $A = ${a * c}$，$B = ${a * d + b * c}$，$C = ${b * d}$，而 $${a * c} + ${paren(a * d + b * c)} + ${paren(b * d)} = ${sum}$。`,
+          ],
         );
       },
     ),
@@ -1073,20 +1089,41 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "sat-the-percent-decrease",
       ["The percent decrease", "下降的百分比"],
       [
-        "A growth factor below 1 means decrease. Each period keeps that fraction of the amount, so the percent lost is 100 minus the factor written as a percent, not the factor itself.",
-        "小于 1 的增长因子表示下降。每个周期保留这个比例，所以损失的百分比是 100 减去该因子的百分数形式，而不是因子本身。",
+        "A growth factor below 1 means decrease. Each period keeps that fraction of the amount, so the percent lost is 100 minus the factor written as a percent, not the factor itself.\n\n> **Watch out.** The factor tells what is kept, not what is lost: $0.85$ keeps $85\\%$ and loses $15\\%$. The answer is a percent of the value, not the amount lost in the first year, and a fall is stated as a positive percent.",
+        "小于 1 的增长因子表示下降。每个周期保留这个比例，所以损失的百分比是 100 减去该因子的百分数形式，而不是因子本身。\n\n> **注意。** 因子表示保留的部分，而不是损失的部分：$0.85$ 表示保留 $85\\%$、损失 $15\\%$。答案是占价值的百分比，不是第一年损失的金额；下降的百分比用正数表示。",
       ],
       (rng) => {
         const f = rng.int(55, 98);
         const a = rng.int(2, 90) * 50;
-        return integer(
+        const factor = (f / 100).toFixed(2);
+        const lost = (a * (100 - f)) / 100;
+        return integerWhy(
           [
-            `The value of a machine is modeled by $V(t) = ${a}(${(f / 100).toFixed(2)})^t$, where $t$ is in years. By what percent does the value fall each year?`,
-            `机器的价值由 $V(t) = ${a}(${(f / 100).toFixed(2)})^t$ 给出，$t$ 以年计。价值每年下降百分之几？`,
+            `The value of a machine is modeled by $V(t) = ${a}(${factor})^t$, where $t$ is in years. By what percent does the value fall each year?`,
+            `机器的价值由 $V(t) = ${a}(${factor})^t$ 给出，$t$ 以年计。价值每年下降百分之几？`,
           ],
           100 - f,
-          [f, 100 - f + 10, 1 + f],
-          [`Each year keeps ${f} percent, so ${100 - f} percent is lost.`, `每年保留百分之 ${f}，所以损失百分之 ${100 - f}。`],
+          [
+            [
+              f,
+              `This is the percent kept each year, $${f}\\%$. The percent lost is what remains of $100\\%$.`,
+              `这是每年保留的百分比 $${f}\\%$。损失的百分比是 $100\\%$ 减去它。`,
+            ],
+            [
+              lost,
+              "This is the amount lost in the first year. The question asks for a percent of the value.",
+              "这是第一年损失的金额，而题目问的是占价值的百分比。",
+            ],
+            [
+              f - 100,
+              "This is the change written with a minus sign. The question asks by how much the value falls, a positive percent.",
+              "这是带负号的变化量。题目问价值下降百分之几，应答正数。",
+            ],
+          ],
+          [
+            `**Step 1: Read the factor.** Each year the value is multiplied by $${factor}$, so it keeps $${f}\\%$ of itself.\n\n**Step 2: Find the part lost.** The rest of $100\\%$ is lost:\n$$100 - ${f} = ${100 - f}$$\nso the value falls by $${100 - f}\\%$ each year.\n\n**Check.** After one year the value is $${a} \\times ${factor} = ${(a * f) / 100}$, a fall of $${lost}$, and $\\frac{${lost}}{${a}} = ${(100 - f) / 100}$, which is $${100 - f}\\%$.`,
+            `**第一步：读出因子。**价值每年乘以 $${factor}$，所以保留自身的 $${f}\\%$。\n\n**第二步：求损失的部分。**$100\\%$ 中其余的部分损失了：\n$$100 - ${f} = ${100 - f}$$\n所以价值每年下降 $${100 - f}\\%$。\n\n**检验。**一年后价值为 $${a} \\times ${factor} = ${(a * f) / 100}$，下降了 $${lost}$，而 $\\frac{${lost}}{${a}} = ${(100 - f) / 100}$，即 $${100 - f}\\%$。`,
+          ],
         );
       },
     ),
@@ -1096,8 +1133,8 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "sat-a-constant-from-a-known-solution",
       ["A constant from a known solution", "由已知解求常数"],
       [
-        "A solution of a system satisfies each equation. So substitute the given point into the equation that contains the constant, and solve the resulting equation for that constant.",
-        "方程组的解满足每个方程。所以把给定的点代入含常数的方程，解出这个常数。",
+        "A solution of a system satisfies each equation. So substitute the given point into the equation that contains the constant, and solve the resulting equation for that constant.\n\n> **Watch out.** Keep the signs of the coordinates: with $x = -3$ the term $kx$ is $-3k$. Moving $-y$ to the other side adds $y$, and after that you still divide by $x$; the product $kx$ is not $k$.",
+        "方程组的解满足每个方程。所以把给定的点代入含常数的方程，解出这个常数。\n\n> **注意。** 坐标的符号要保留：$x = -3$ 时，$kx$ 是 $-3k$。把 $-y$ 移到另一边要加上 $y$，之后还要除以 $x$；乘积 $kx$ 不是 $k$。",
       ],
       (rng) => {
         const x = nz(rng, 9);
@@ -1105,14 +1142,41 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const k = nz(rng, 8);
         const a = rng.int(1, 6);
         const b = nz(rng, 6);
-        return integer(
+        const r = k * x - y;
+        const kx = x === 1 ? "k" : x === -1 ? "-k" : `${x}k`;
+        const first = `${a === 1 ? "" : a}x${b === 1 ? " + " : b === -1 ? " - " : signed(b)}y`;
+        return integerWhy(
           [
-            `The system $${a}x${signed(b)}y = ${a * x + b * y}$, $kx - y = ${k * x - y}$ has the solution $(${x}, ${y})$. What is the value of the constant $k$?`,
-            `方程组 $${a}x${signed(b)}y = ${a * x + b * y}$，$kx - y = ${k * x - y}$ 的解是 $(${x}, ${y})$。常数 $k$ 的值是多少？`,
+            `The system $${first} = ${a * x + b * y}$, $kx - y = ${r}$ has the solution $(${x}, ${y})$. What is the value of the constant $k$?`,
+            `方程组 $${first} = ${a * x + b * y}$，$kx - y = ${r}$ 的解是 $(${x}, ${y})$。常数 $k$ 的值是多少？`,
           ],
           k,
-          [-k, k * x, y],
-          [`$${paren(x)}k - ${paren(y)} = ${k * x - y}$ gives $k = ${k}$.`, `$${paren(x)}k - ${paren(y)} = ${k * x - y}$，得 $k = ${k}$。`],
+          [
+            [
+              k * x,
+              `This is $${kx}$, the value of $${r} + ${paren(y)}$. It still has to be divided by $${x}$.`,
+              `这是 $${kx}$，即 $${r} + ${paren(y)}$ 的值，还要除以 $${x}$。`,
+            ],
+            [
+              (r - y) / x,
+              "This subtracts $y$ when moving $-y$ across. Moving $-y$ to the other side adds $y$.",
+              "这是移项时减去了 $y$。把 $-y$ 移到另一边应加上 $y$。",
+            ],
+            [r / x, "This leaves out the $-y$ term and divides the right side alone by $x$.", "这是漏掉了 $-y$ 这一项，只把右边除以 $x$。"],
+            ...(x < 0
+              ? ([
+                  [
+                    -k,
+                    `This divides by $${-x}$ instead of $${x}$, losing the sign of $x$.`,
+                    `这是除以 $${-x}$ 而不是 $${x}$，丢掉了 $x$ 的符号。`,
+                  ],
+                ] as const)
+              : []),
+          ],
+          [
+            `**Step 1: Substitute the solution.** The point $(${x}, ${y})$ satisfies $kx - y = ${r}$, so\n$$${kx} - ${paren(y)} = ${r}$$\n\n**Step 2: Solve for $k$.** Add $${paren(y)}$ to both sides and divide by $${x}$:\n$$${kx} = ${r} + ${paren(y)} = ${k * x}$$\n$$k = ${k * x} \\div ${paren(x)} = ${k}$$\n\n**Check.** In the first equation, $${a} \\times ${paren(x)} + ${paren(b)} \\times ${paren(y)} = ${a * x + b * y}$, and in the second, $${paren(k)} \\times ${paren(x)} - ${paren(y)} = ${r}$.`,
+            `**第一步：代入解。**点 $(${x}, ${y})$ 满足 $kx - y = ${r}$，所以\n$$${kx} - ${paren(y)} = ${r}$$\n\n**第二步：求常数。**两边加上 $${paren(y)}$，再除以 $${x}$：\n$$${kx} = ${r} + ${paren(y)} = ${k * x}$$\n$$k = ${k * x} \\div ${paren(x)} = ${k}$$\n\n**检验。**第一个方程中 $${a} \\times ${paren(x)} + ${paren(b)} \\times ${paren(y)} = ${a * x + b * y}$，第二个方程中 $${paren(k)} \\times ${paren(x)} - ${paren(y)} = ${r}$。`,
+          ],
         );
       },
     ),
@@ -1122,23 +1186,40 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "sat-a-plausible-count-in-the-population",
       ["A plausible count in the population", "总体中合理的人数"],
       [
-        "A margin of error gives an interval of plausible percents for the whole population. Multiply the top end of the interval by the population size to find the largest plausible count.",
-        "误差范围给出总体百分比的合理区间。用区间的上端乘总体大小，就得到合理人数的最大值。",
+        "A margin of error gives an interval of plausible percents for the whole population. Multiply the top end of the interval by the population size to find the largest plausible count.\n\n> **Watch out.** The margin is in percentage points, so add it to the percent once, before multiplying. The estimate alone gives the middle of the range, and subtracting the margin gives the smallest plausible count.",
+        "误差范围给出总体百分比的合理区间。用区间的上端乘总体大小，就得到合理人数的最大值。\n\n> **注意。** 误差范围以百分点计，要在相乘之前把它加到百分比上，只加一次。只用估计值得到的是区间中间的人数，减去误差范围得到的是最小的合理人数。",
       ],
       (rng) => {
         const p = rng.int(20, 70);
         const m = rng.int(2, 6);
         const n = rng.int(2, 50) * 1000;
-        return integer(
+        const most = ((p + m) * n) / 100;
+        return integerWhy(
           [
             `A random survey in a city of $${n}$ adults finds that $${p}\\%$ favor a measure, with a margin of error of $${m}$ percentage points. What is the largest plausible number of adults in the city who favor it?`,
             `在有 $${n}$ 名成年人的城市中，随机调查发现 $${p}\\%$ 赞成某项措施，误差范围是 $${m}$ 个百分点。该市赞成的成年人最多合理估计是多少？`,
           ],
-          ((p + m) * n) / 100,
-          [(p * n) / 100, ((p - m) * n) / 100, ((p + 2 * m) * n) / 100],
+          most,
           [
-            `The largest plausible share is the estimate plus the margin, $${p + m}\\%$, and $${p + m}\\%$ of $${n}$ is $${((p + m) * n) / 100}$.`,
-            `最大合理比例是估计值加误差范围，即 $${p + m}\\%$，而 $${n}$ 的 $${p + m}\\%$ 是 $${((p + m) * n) / 100}$。`,
+            [
+              (p * n) / 100,
+              "This uses the estimate itself, the middle of the range. The largest plausible share adds the margin.",
+              "这是只用估计值，得到的是区间中间的人数。最大合理比例要加上误差范围。",
+            ],
+            [
+              ((p - m) * n) / 100,
+              "This subtracts the margin, which gives the smallest plausible count.",
+              "这是减去了误差范围，得到的是最小合理人数。",
+            ],
+            [
+              ((p + 2 * m) * n) / 100,
+              "This adds the margin twice. The range reaches only one margin above the estimate.",
+              "这是把误差范围加了两次。区间只比估计值高一个误差范围。",
+            ],
+          ],
+          [
+            `**Step 1: Find the largest plausible share.** Add the margin to the estimate:\n$$${p} + ${m} = ${p + m}$$\nso up to $${p + m}\\%$ of the adults plausibly favor the measure.\n\n**Step 2: Turn the share into a count.**\n$$${(p + m) / 100} \\times ${n} = ${most}$$\n\n**Check.** $\\frac{${most}}{${n}} = ${(p + m) / 100}$, which is $${p + m}\\%$, one margin above the estimate $${p}\\%$.`,
+            `**第一步：求最大合理比例。**把误差范围加到估计值上：\n$$${p} + ${m} = ${p + m}$$\n所以最多有 $${p + m}\\%$ 的成年人可能赞成。\n\n**第二步：把比例化为人数。**\n$$${(p + m) / 100} \\times ${n} = ${most}$$\n\n**检验。**$\\frac{${most}}{${n}} = ${(p + m) / 100}$，即 $${p + m}\\%$，比估计值 $${p}\\%$ 高一个误差范围。`,
           ],
         );
       },
@@ -1149,20 +1230,38 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "sat-the-minimum-from-the-zeros",
       ["The minimum from the zeros", "由零点求最小值"],
       [
-        "The vertex of a parabola sits halfway between its zeros. So average the zeros to find where the minimum occurs, and substitute that input to find the minimum value.",
-        "抛物线的顶点在两个零点的正中间。所以把零点取平均，得到最小值的位置，再代入求最小值。",
+        "The vertex of a parabola sits halfway between its zeros. So average the zeros to find where the minimum occurs, and substitute that input to find the minimum value.\n\n> **Watch out.** The midpoint of the zeros is where the minimum occurs, not the minimum itself; substitute it into $f$. Between the zeros one factor is positive and the other negative, so the minimum is negative.",
+        "抛物线的顶点在两个零点的正中间。所以把零点取平均，得到最小值的位置，再代入求最小值。\n\n> **注意。** 零点的中点是取得最小值的位置，不是最小值本身，要把它代入 $f$。在两个零点之间，一个因式为正，另一个为负，所以最小值是负数。",
       ],
       (rng) => {
         const p = rng.int(-12, 8);
         const d = rng.int(1, 12);
         const q = p + 2 * d;
-        return integer(
+        const v = p + d;
+        const shift = v < 0 ? `x + ${-v}` : v === 0 ? "x" : `x - ${v}`;
+        return integerWhy(
           [`What is the minimum value of $f(x) = ${factorOf(p)}${factorOf(q)}$?`, `$f(x) = ${factorOf(p)}${factorOf(q)}$ 的最小值是多少？`],
           -d * d,
-          [p + d, p * q, d * d],
           [
-            `The minimum is at $x = ${p + d}$, where the factors are ${d} and ${-d}.`,
-            `最小值在 $x = ${p + d}$ 处，那里两个因式是 ${d} 和 ${-d}。`,
+            [
+              v,
+              "This is where the minimum occurs, the $x$-coordinate of the vertex. Substitute it to find the minimum value.",
+              "这是取得最小值的位置，即顶点的横坐标。要代入它求最小值。",
+            ],
+            [
+              p * q,
+              "This is $f(0)$, the value at $x = 0$. The minimum is at the vertex, halfway between the zeros.",
+              "这是 $f(0)$，即 $x = 0$ 时的值。最小值在顶点处，即两个零点的正中间。",
+            ],
+            [
+              d * d,
+              "This has lost the sign. At the vertex one factor is positive and the other negative, so the product is negative.",
+              "符号丢了。在顶点处一个因式为正、另一个为负，所以乘积是负数。",
+            ],
+          ],
+          [
+            `**Step 1: Find the vertex.** The zeros are $${p}$ and $${q}$, and the vertex is halfway between them:\n$$\\frac{${p} + ${paren(q)}}{2} = ${v}$$\n\n**Step 2: Substitute.** At $x = ${v}$ the factors are $${v} - ${paren(p)} = ${d}$ and $${v} - ${paren(q)} = ${-d}$, so\n$$f(${v}) = ${d} \\times (${-d}) = ${-d * d}$$\n\n**Check.** With $u = ${shift}$, the factors are $u + ${d}$ and $u - ${d}$, so $f(x) = u^2 - ${d * d}$. The square is never negative, so $f(x)$ is never below $${-d * d}$, and it equals $${-d * d}$ when $u = 0$.`,
+            `**第一步：求顶点。**零点是 $${p}$ 和 $${q}$，顶点在它们的正中间：\n$$\\frac{${p} + ${paren(q)}}{2} = ${v}$$\n\n**第二步：代入。**当 $x = ${v}$ 时，两个因式是 $${v} - ${paren(p)} = ${d}$ 和 $${v} - ${paren(q)} = ${-d}$，所以\n$$f(${v}) = ${d} \\times (${-d}) = ${-d * d}$$\n\n**检验。**设 $u = ${shift}$，两个因式是 $u + ${d}$ 和 $u - ${d}$，所以 $f(x) = u^2 - ${d * d}$。平方不会是负数，所以 $f(x)$ 不会小于 $${-d * d}$，且 $u = 0$ 时等于 $${-d * d}$。`,
           ],
         );
       },
