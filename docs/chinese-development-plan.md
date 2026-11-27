@@ -196,7 +196,7 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Done.** Both renderers take the rule `cjkEmphasis`: bold and italics that hold or touch CJK close as their author meant, as do bold around a lone punctuation mark (`noon**.**`) and bold inside italics (`*big**ger** than*`), which `marked` also left open; text without these is rendered as before. The tests are `apps/web/src/components/Markdown.test.tsx` and `apps/nsh/lib/content.test.ts`, and `Markdown.content.test.ts` renders every text of every topic and of its problems at seeds 1 to 3, in all three subjects, and finds no `**`. One English text was missing the asterisk that closes its italics and was corrected.
 
-### C7.2 Feedback That Is Wrong (M)
+### C7.2 Feedback That Is Wrong (M, built; the read of definitions waits)
 
 **Found.** A learner alone believes what the feedback says, and some of it is false:
 
@@ -208,6 +208,8 @@ The milestones close what was found, in the order of the harm to a learner alone
 **Build.** Each grammar point states the roles of its pieces, and a reason is given only from a role stated; where none fits, the reason names the pattern and the right order. The Check line puts the word itself, not its gloss, into the sentence. Every reason and definition of levels 1 to 9 is listed and read once.
 
 **Done when.** A test fails on a reason built from a guessed role and on a Check line holding a gloss in brackets; the list of reasons and definitions, read in full, holds no false statement.
+
+**Done.** A reason states a role only where the list of grammar words, `grammar-usage.ts`, gives the word's class, and a class that a word has only in some sentences (a direction, a joining word, a preposition, a place word, a helping verb) is never stated out of its sentence; elsewhere the reason says where the piece stands and quotes the topic's own rule of order. So 白, 所, 叫, 去 and 只好 are no longer called objects or verbs, 不是 and 就是 are explained by the negation or adverb in front, a 呢 that ends a statement is read as one, and a word kept whole is said to stay together in that sentence. The Check line of every word and gap knowledge point puts the word, in bold, into the sentence. 繁体字 is defined as the forms not simplified. `content/chinese/src/feedback.test.ts` samples every topic of every course at seeds 0 to 99 and fails on any phrasing of a guessed role and on a Check line with a gloss in brackets; `level-1/grammar-reasons.test.ts` tests the rules. The 175,000 reasons of levels 1 to 9 were listed, grouped by shape and read by shape with samples of each; the 12,700 word definitions are listed but not yet read in full.
 
 ### C7.3 Answers That Are Not Unique (S)
 
