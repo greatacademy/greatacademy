@@ -10,8 +10,8 @@ import { trigDrawings } from "../explanation-drawings-trig.ts";
 import { explainedChoice } from "../problems.ts";
 import { walked } from "./calculus-i-differentiation.ts";
 import { slip, worked } from "./calculus-ii-parametric.ts";
-import { choose, type Pair, whole } from "./early-grades-more-kit.ts";
-import { chooseFilled, decimal, frac, integer, signed, skill } from "./third-kit.ts";
+import { choose, type Pair, type Walk, whole } from "./early-grades-more-kit.ts";
+import { chooseFilled, decimal, frac, integer, rationalWhy, signed, skill, wholeWhy } from "./third-kit.ts";
 
 /** Rng is the random source a generator receives. */
 type Rng = Parameters<KnowledgePointDef["generate"]>[0];
@@ -1062,39 +1062,63 @@ $$\\left(x + ${frac(b, 2)}\\right)^{2} = ${r * s} + ${frac(b * b, 4)} = ${frac((
       "area-from-lengths-in-smaller-units",
       ["Area from lengths in smaller units", "由较小单位的长度求面积"],
       [
-        `When the sides are in centimeters and the area is wanted in square meters, either convert each side to meters first, or find the area in square centimeters and convert it at the end. A square meter is $100$ cm by $100$ cm, so it holds $100 \\cdot 100 = 10000$ square centimeters, and converting the area **divides by $10000$**.
+        `When the sides are in centimeters and the area is wanted in square meters, either convert each side to meters first, or find the area in square centimeters and convert it at the end. A square meter is $100$ cm by $100$ cm, so it holds $100 \\times 100 = 10000$ square centimeters, and converting the area **divides by $10000$**.
 
-A rectangle $250$ cm by $80$ cm has area $250 \\cdot 80 = 20000\\text{ cm}^{2}$, which is $20000 \\div 10000 = 2\\text{ m}^{2}$. Converting the sides first gives the same: $2.5 \\cdot 0.8 = 2\\text{ m}^{2}$.
+A rectangle $250$ cm by $80$ cm has area $250 \\times 80 = 20000\\text{ cm}^{2}$, which is $20000 \\div 10000 = 2\\text{ m}^{2}$. Converting the sides first gives the same: $2.5 \\times 0.8 = 2\\text{ m}^{2}$.
 
 > **Watch out.** Dividing the area by $100$ uses the length factor on an area, and $1000$ is the factor of no unit here. And an area multiplies the sides; adding them, as in $250 + 80$, gives half the perimeter.`,
-        `边长以厘米给出、面积要用平方米表示时，可以先把每条边化成米，也可以先求平方厘米数，最后换算。$1$ 平方米是 $100$ cm 乘 $100$ cm，含 $100 \\cdot 100 = 10000$ 平方厘米，所以换算面积要**除以 $10000$**。
+        `边长以厘米给出、面积要用平方米表示时，可以先把每条边化成米，也可以先求平方厘米数，最后换算。$1$ 平方米是 $100$ cm 乘 $100$ cm，含 $100 \\times 100 = 10000$ 平方厘米，所以换算面积要**除以 $10000$**。
 
-$250$ cm 乘 $80$ cm 的长方形，面积是 $250 \\cdot 80 = 20000\\text{ cm}^{2}$，即 $20000 \\div 10000 = 2\\text{ m}^{2}$。先换算边长结果相同：$2.5 \\cdot 0.8 = 2\\text{ m}^{2}$。
+$250$ cm 乘 $80$ cm 的长方形，面积是 $250 \\times 80 = 20000\\text{ cm}^{2}$，即 $20000 \\div 10000 = 2\\text{ m}^{2}$。先换算边长结果相同：$2.5 \\times 0.8 = 2\\text{ m}^{2}$。
 
 > **注意。** 面积除以 $100$，是把长度的换算率用在面积上；$1000$ 在这里不是任何单位的换算率。面积是边长相乘；把边长相加，如 $250 + 80$，得到的是周长的一半。`,
       ],
       (rng) => {
         const a = rng.int(2, 40) * 50;
         const b = rng.int(2, 40) * 10;
-        return decimal(
+        const walk: readonly Walk[] = [
+          [
+            ["The area in square centimeters", "平方厘米数"],
+            [`$${a} \\times ${b} = ${a * b}\\text{ cm}^{2}$.`, `$${a} \\times ${b} = ${a * b}\\text{ cm}^{2}$。`],
+          ],
+          [
+            ["Convert", "换算"],
+            [
+              "A square meter holds $100 \\times 100 = 10000\\text{ cm}^{2}$, a larger unit, so divide by $10000$:",
+              "$1$ 平方米含 $100 \\times 100 = 10000\\text{ cm}^{2}$，是较大的单位，所以除以 $10000$：",
+            ],
+            [`${a * b} \\div 10000 = ${(a * b) / 10000}\\text{ m}^{2}`],
+          ],
+        ];
+        return rationalWhy(
           [
             `A rectangle is $${a}\\text{ cm}$ by $${b}\\text{ cm}$. What is its area in square meters?`,
             `长方形的长是 $${a}\\text{ cm}$，宽是 $${b}\\text{ cm}$。它的面积是多少平方米？`,
           ],
           Q.of(a * b, 10000),
-          [Q.of(a * b, 100), Q.of(a * b, 1000), Q.of(a + b, 100)],
           [
-            `**Step 1: the area in square centimeters.** $${a} \\times ${b} = ${a * b}\\text{ cm}^{2}$.
-
-**Step 2: convert.** A square meter holds $100 \\cdot 100 = 10000\\text{ cm}^{2}$, a larger unit, so divide by $10000$: $${a * b} \\div 10000 = ${(a * b) / 10000}\\text{ m}^{2}$.
-
-**Check.** Converting the sides first, $${a}\\text{ cm} = ${a / 100}\\text{ m}$ and $${b}\\text{ cm} = ${b / 100}\\text{ m}$, and $${a / 100} \\times ${b / 100} = ${(a * b) / 10000}$.`,
-            `**第一步：平方厘米数。** $${a} \\times ${b} = ${a * b}\\text{ cm}^{2}$。
-
-**第二步：换算。** $1$ 平方米含 $100 \\cdot 100 = 10000\\text{ cm}^{2}$，是较大的单位，所以除以 $10000$：$${a * b} \\div 10000 = ${(a * b) / 10000}\\text{ m}^{2}$。
-
-**检验。** 先换算边长，$${a}\\text{ cm} = ${a / 100}\\text{ m}$，$${b}\\text{ cm} = ${b / 100}\\text{ m}$，而 $${a / 100} \\times ${b / 100} = ${(a * b) / 10000}$。`,
+            [
+              Q.of(a * b, 100),
+              "This divides the area by $100$, the length factor; a square meter is $100 \\times 100 = 10000$ square centimeters.",
+              "这里把面积除以了长度的换算率 $100$；$1$ 平方米是 $100 \\times 100 = 10000$ 平方厘米。",
+            ],
+            [
+              Q.of(a * b, 1000),
+              "This divides by $1000$, which is the factor of neither unit here; square centimeters to square meters is $10000$.",
+              "这里除以了 $1000$，它不是这里任何单位的换算率；平方厘米换算成平方米要除以 $10000$。",
+            ],
+            [
+              Q.of(a + b, 100),
+              "This adds the two sides and converts the sum; an area multiplies the sides.",
+              "这里把两条边相加再换算；面积要把边长相乘。",
+            ],
           ],
+          walk,
+          [
+            `Converting the sides first, $${a}\\text{ cm} = ${a / 100}\\text{ m}$ and $${b}\\text{ cm} = ${b / 100}\\text{ m}$, and $${a / 100} \\times ${b / 100} = ${(a * b) / 10000}$.`,
+            `先换算边长，$${a}\\text{ cm} = ${a / 100}\\text{ m}$，$${b}\\text{ cm} = ${b / 100}\\text{ m}$，而 $${a / 100} \\times ${b / 100} = ${(a * b) / 10000}$。`,
+          ],
+          true,
         );
       },
     ),
@@ -1156,12 +1180,12 @@ $$(x + 7)^{2} = x^{2} + 14x + 49 \\qquad \\text{或} \\qquad (x - 7)^{2} = x^{2}
       [
         `For a fence around a rectangle, first find the perimeter in the unit of the sides, and then convert it once. A yard is $3$ times as long as a foot, so every $3$ feet make one yard: the number of yards is the number of feet **divided** by $3$.
 
-A garden $20$ ft by $16$ ft has perimeter $2 \\cdot (20 + 16) = 72$ ft, which is $72 \\div 3 = 24$ yd.
+A garden $20$ ft by $16$ ft has perimeter $2 \\times (20 + 16) = 72$ ft, which is $72 \\div 3 = 24$ yd.
 
 > **Watch out.** Do not stop at $72$, the perimeter in feet, and go around all four sides: $20 + 16$ is only half the way. Multiplying by $3$ makes the number bigger, but a yard is the larger unit, so there are fewer yards than feet.`,
         `给长方形围篱笆，先用边的单位求周长，再一次换算。$1$ 码是 $1$ 英尺的 $3$ 倍长，所以每 $3$ 英尺合成 $1$ 码：码数是英尺数**除以** $3$。
 
-长 $20$ 英尺、宽 $16$ 英尺的花园，周长是 $2 \\cdot (20 + 16) = 72$ 英尺，即 $72 \\div 3 = 24$ 码。
+长 $20$ 英尺、宽 $16$ 英尺的花园，周长是 $2 \\times (20 + 16) = 72$ 英尺，即 $72 \\div 3 = 24$ 码。
 
 > **注意。** 不要停在 $72$，那是英尺数；也要绕满四条边：$20 + 16$ 只是一半。乘 $3$ 会使数变大，但码是较大的单位，码数应比英尺数少。`,
       ],
@@ -1171,25 +1195,57 @@ A garden $20$ ft by $16$ ft has perimeter $2 \\cdot (20 + 16) = 72$ ft, which is
         const b = (3 * yards - 2 * a) / 2;
         const usable = Number.isInteger(b) ? b : b + 1.5;
         const y = (2 * (a + usable)) / 3;
-        return whole(
+        const p = 2 * (a + usable);
+        const half = (a + usable) / 3 === Math.floor((a + usable) / 3);
+        const near = (v: number) =>
+          [
+            `$${v}$ yards is $${3 * v}$ feet, not the perimeter of $${p}$ feet; add all four sides again.`,
+            `$${v}$ 码是 $${3 * v}$ 英尺，不是周长 $${p}$ 英尺；把四条边重新加一遍。`,
+          ] as const;
+        return wholeWhy(
           [
             `How many yards of fence go around a rectangle that is $${a}$ feet by $${usable}$ feet?`,
             `围住长 $${a}$ 英尺、宽 $${usable}$ 英尺的长方形需要多少码围栏？`,
           ],
           y,
-          [2 * (a + usable), (a + usable) / 3 === Math.floor((a + usable) / 3) ? (a + usable) / 3 : y + 2, y * 9],
           [
-            `**Step 1: the perimeter in feet.** Go around all four sides: $2 \\cdot (${a} + ${usable}) = ${2 * (a + usable)}$ feet.
-
-**Step 2: convert to yards.** A yard is $3$ feet, a larger unit, so divide: $${2 * (a + usable)} \\div 3 = ${y}$ yards.
-
-**Check.** There are fewer yards than feet, $${y} < ${2 * (a + usable)}$, and $${y} \\cdot 3 = ${2 * (a + usable)}$ feet, the perimeter.`,
-            `**第一步：以英尺计的周长。** 绕满四条边：$2 \\cdot (${a} + ${usable}) = ${2 * (a + usable)}$ 英尺。
-
-**第二步：换算成码。** $1$ 码是 $3$ 英尺，码是较大的单位，所以除：$${2 * (a + usable)} \\div 3 = ${y}$ 码。
-
-**检验。** 码数比英尺数少，$${y} < ${2 * (a + usable)}$；而 $${y} \\cdot 3 = ${2 * (a + usable)}$ 英尺，正是周长。`,
+            [
+              p,
+              `This stops at $${p}$, the perimeter in feet; it still has to be divided by $3$ to count yards.`,
+              `这里停在了 $${p}$，那是以英尺计的周长；还要除以 $3$ 才是码数。`,
+            ],
+            half
+              ? [
+                  (a + usable) / 3,
+                  `This converts $${a} + ${usable}$, only two of the four sides; the perimeter is twice that.`,
+                  `这里换算的是 $${a} + ${usable}$，只是四条边中的两条；周长是它的 $2$ 倍。`,
+                ]
+              : [y + 2, ...near(y + 2)],
+            [
+              y * 9,
+              `This multiplies the feet by $3$ instead of dividing; a yard is the larger unit, so there are fewer yards than feet.`,
+              `这里把英尺数乘以了 $3$，应该除以 $3$；码是较大的单位，码数比英尺数少。`,
+            ],
           ],
+          [
+            [
+              ["The perimeter in feet", "以英尺计的周长"],
+              [
+                `Go around all four sides: $2 \\times (${a} + ${usable}) = ${p}$ feet.`,
+                `绕满四条边：$2 \\times (${a} + ${usable}) = ${p}$ 英尺。`,
+              ],
+            ],
+            [
+              ["Convert to yards", "换算成码"],
+              ["A yard is $3$ feet, a larger unit, so divide:", "$1$ 码是 $3$ 英尺，码是较大的单位，所以除："],
+              [`${p} \\div 3 = ${y}`],
+            ],
+          ],
+          [
+            `The fence is $${y}$ yards. There are fewer yards than feet, $${y} < ${p}$, and $${y} \\times 3 = ${p}$ feet, the perimeter.`,
+            `围栏长 $${y}$ 码。码数比英尺数少，$${y} < ${p}$；而 $${y} \\times 3 = ${p}$ 英尺，正是周长。`,
+          ],
+          near,
         );
       },
     ),
@@ -1201,12 +1257,12 @@ A garden $20$ ft by $16$ ft has perimeter $2 \\cdot (20 + 16) = 72$ ft, which is
       [
         `Multiply first to find the total in the smaller unit, and then convert it once. A pound is $16$ times as heavy as an ounce, so every $16$ ounces make a pound: the number of pounds is the number of ounces **divided** by $16$.
 
-$24$ packets of $4$ oz weigh $24 \\cdot 4 = 96$ oz, which is $96 \\div 16 = 6$ lb.
+$24$ packets of $4$ oz weigh $24 \\times 4 = 96$ oz, which is $96 \\div 16 = 6$ lb.
 
 > **Watch out.** Do not stop at $96$, the total in ounces, and do not answer with the number of packets. A pound is $16$ ounces, not $8$: dividing by $8$ gives twice the right number of pounds.`,
         `先相乘得到较小单位的总量，再一次换算。$1$ 磅是 $1$ 盎司的 $16$ 倍重，所以每 $16$ 盎司合成 $1$ 磅：磅数是盎司数**除以** $16$。
 
-$24$ 包每包 $4$ 盎司，共重 $24 \\cdot 4 = 96$ 盎司，即 $96 \\div 16 = 6$ 磅。
+$24$ 包每包 $4$ 盎司，共重 $24 \\times 4 = 96$ 盎司，即 $96 \\div 16 = 6$ 磅。
 
 > **注意。** 不要停在 $96$，那是盎司数，也不要用包数作答。$1$ 磅是 $16$ 盎司，不是 $8$ 盎司：除以 $8$ 得到的磅数多了一倍。`,
       ],
@@ -1214,24 +1270,47 @@ $24$ 包每包 $4$ 盎司，共重 $24 \\cdot 4 = 96$ 盎司，即 $96 \\div 16 
         const pounds = rng.int(2, 60);
         const each = rng.pick([2, 4, 8]);
         const n = (16 * pounds) / each;
-        return whole(
+        const oz = n * each;
+        return wholeWhy(
           [
             `A shop has $${n}$ packets, each weighing $${each}$ ounces. What is their total weight in pounds?`,
             `商店有 $${n}$ 包货物，每包重 $${each}$ 盎司。总重是多少磅？`,
           ],
           pounds,
-          [n * each, n, pounds * 2],
           [
-            `**Step 1: the total in ounces.** $${n}$ packets of $${each}$ ounces weigh $${n} \\times ${each} = ${n * each}$ ounces.
-
-**Step 2: convert to pounds.** A pound is $16$ ounces, a larger unit, so divide: $${n * each} \\div 16 = ${pounds}$ pounds.
-
-**Check.** There are fewer pounds than ounces, and $${pounds} \\cdot 16 = ${n * each}$ ounces, the total.`,
-            `**第一步：总盎司数。** $${n}$ 包每包 $${each}$ 盎司，共 $${n} \\times ${each} = ${n * each}$ 盎司。
-
-**第二步：换算成磅。** $1$ 磅是 $16$ 盎司，磅是较大的单位，所以除：$${n * each} \\div 16 = ${pounds}$ 磅。
-
-**检验。** 磅数比盎司数少；而 $${pounds} \\cdot 16 = ${n * each}$ 盎司，正是总重。`,
+            [
+              oz,
+              `This stops at $${oz}$, the total in ounces; it still has to be divided by $16$ to count pounds.`,
+              `这里停在了 $${oz}$，那是总盎司数；还要除以 $16$ 才是磅数。`,
+            ],
+            [n, "This is the number of packets, not their weight.", "这是包数，不是总重。"],
+            [
+              pounds * 2,
+              `This divides by $8$; a pound is $16$ ounces, so this is twice the right number of pounds.`,
+              `这里除以了 $8$；$1$ 磅是 $16$ 盎司，所以得到的磅数多了一倍。`,
+            ],
+          ],
+          [
+            [
+              ["The total in ounces", "总盎司数"],
+              [
+                `$${n}$ packets of $${each}$ ounces weigh $${n} \\times ${each} = ${oz}$ ounces.`,
+                `$${n}$ 包每包 $${each}$ 盎司，共 $${n} \\times ${each} = ${oz}$ 盎司。`,
+              ],
+            ],
+            [
+              ["Convert to pounds", "换算成磅"],
+              ["A pound is $16$ ounces, a larger unit, so divide:", "$1$ 磅是 $16$ 盎司，磅是较大的单位，所以除："],
+              [`${oz} \\div 16 = ${pounds}`],
+            ],
+          ],
+          [
+            `The packets weigh $${pounds}$ pounds. There are fewer pounds than ounces, and $${pounds} \\times 16 = ${oz}$ ounces, the total.`,
+            `这些货物重 $${pounds}$ 磅。磅数比盎司数少；而 $${pounds} \\times 16 = ${oz}$ 盎司，正是总重。`,
+          ],
+          (v) => [
+            `$${v}$ pounds is $${16 * v}$ ounces, not the $${oz}$ ounces the packets weigh.`,
+            `$${v}$ 磅是 $${16 * v}$ 盎司，不是这些货物的 $${oz}$ 盎司。`,
           ],
         );
       },
@@ -1244,12 +1323,12 @@ $24$ 包每包 $4$ 盎司，共重 $24 \\cdot 4 = 96$ 盎司，即 $96 \\div 16 
       [
         `Times per item often use a small unit, while a total reads better in a larger one. Multiply first to find the total in seconds, and then convert once: a minute is $60$ times as long as a second, so every $60$ s make one minute, and we **divide** by $60$.
 
-A printer that takes $12$ s per page needs $25 \\cdot 12 = 300$ s for $25$ pages, which is $300 \\div 60 = 5$ min.
+A printer that takes $12$ s per page needs $25 \\times 12 = 300$ s for $25$ pages, which is $300 \\div 60 = 5$ min.
 
 > **Watch out.** Do not stop at $300$, which counts seconds, not minutes, and do not answer with the number of items. A minute is $60$ seconds, not $100$.`,
         `每件所用的时间常用小单位，而总时间用大单位更清楚。先相乘得到总秒数，再一次换算：$1$ 分钟是 $1$ 秒的 $60$ 倍长，所以每 $60$ 秒合成 $1$ 分钟，要**除以** $60$。
 
-打印机每页用 $12$ 秒，打 $25$ 页要 $25 \\cdot 12 = 300$ 秒，即 $300 \\div 60 = 5$ 分钟。
+打印机每页用 $12$ 秒，打 $25$ 页要 $25 \\times 12 = 300$ 秒，即 $300 \\div 60 = 5$ 分钟。
 
 > **注意。** 不要停在 $300$，那是秒数，不是分钟数，也不要用件数作答。$1$ 分钟是 $60$ 秒，不是 $100$ 秒。`,
       ],
@@ -1257,24 +1336,42 @@ A printer that takes $12$ s per page needs $25 \\cdot 12 = 300$ s for $25$ pages
         const minutes = rng.int(2, 60);
         const each = rng.pick([2, 3, 4, 5, 6, 10, 12, 15, 20, 30]);
         const n = (60 * minutes) / each;
-        return whole(
+        const s = n * each;
+        return wholeWhy(
           [
             `A machine takes $${each}$ seconds per item. How many minutes does it take to make $${n}$ items?`,
             `一台机器每件用 $${each}$ 秒。做 $${n}$ 件要多少分钟？`,
           ],
           minutes,
-          [n * each, n, minutes * 60],
           [
-            `**Step 1: the total in seconds.** $${n}$ items at $${each}$ seconds each take $${n} \\times ${each} = ${n * each}$ seconds.
-
-**Step 2: convert to minutes.** A minute is $60$ seconds, a larger unit, so divide: $${n * each} \\div 60 = ${minutes}$ minutes.
-
-**Check.** There are fewer minutes than seconds, and $${minutes} \\cdot 60 = ${n * each}$ seconds, the total.`,
-            `**第一步：总秒数。** $${n}$ 件每件 $${each}$ 秒，共 $${n} \\times ${each} = ${n * each}$ 秒。
-
-**第二步：换算成分钟。** $1$ 分钟是 $60$ 秒，分钟是较大的单位，所以除：$${n * each} \\div 60 = ${minutes}$ 分钟。
-
-**检验。** 分钟数比秒数少；而 $${minutes} \\cdot 60 = ${n * each}$ 秒，正是总时间。`,
+            [
+              s,
+              `This stops at $${s}$, which counts seconds; it still has to be divided by $60$ to count minutes.`,
+              `这里停在了 $${s}$，那是秒数；还要除以 $60$ 才是分钟数。`,
+            ],
+            [n, "This is the number of items, not the time they take.", "这是件数，不是所用的时间。"],
+          ],
+          [
+            [
+              ["The total in seconds", "总秒数"],
+              [
+                `$${n}$ items at $${each}$ seconds each take $${n} \\times ${each} = ${s}$ seconds.`,
+                `$${n}$ 件每件 $${each}$ 秒，共 $${n} \\times ${each} = ${s}$ 秒。`,
+              ],
+            ],
+            [
+              ["Convert to minutes", "换算成分钟"],
+              ["A minute is $60$ seconds, a larger unit, so divide:", "$1$ 分钟是 $60$ 秒，分钟是较大的单位，所以除："],
+              [`${s} \\div 60 = ${minutes}`],
+            ],
+          ],
+          [
+            `It takes $${minutes}$ minutes. There are fewer minutes than seconds, and $${minutes} \\times 60 = ${s}$ seconds, the total.`,
+            `要用 $${minutes}$ 分钟。分钟数比秒数少；而 $${minutes} \\times 60 = ${s}$ 秒，正是总时间。`,
+          ],
+          (v) => [
+            `$${v}$ minutes is $${60 * v}$ seconds, not the $${s}$ seconds the items take.`,
+            `$${v}$ 分钟是 $${60 * v}$ 秒，不是这些件所用的 $${s}$ 秒。`,
           ],
         );
       },

@@ -2,7 +2,7 @@ import type { KnowledgePointDef, Problem, Rng, Text, TopicDef } from "@ga/conten
 import { t } from "@ga/content";
 import { dec, linear, Q } from "@ga/subject-math";
 
-import { numberProblem, steps } from "../problems.ts";
+import { numberProblem } from "../problems.ts";
 import { type Reason, reasoned } from "../wrong-reasons.ts";
 import { type Pair, type Walk, walkThrough } from "./early-grades-more-kit.ts";
 import { pickChoice } from "./grade-4-fractions.ts";
@@ -85,46 +85,123 @@ function convertProblem(rng: Rng, units: readonly Unit[], base: Unit, amounts: (
   const one = (u: Unit) => (u.en === "feet" ? "foot" : u.en === "inches" ? "inch" : u.en.slice(0, -1));
   const larger = to.size.sub(from.size).sign() > 0;
   const a = (u: Unit) => (/^[aeiou]|^hour/.test(one(u)) ? "an" : "a");
-  const intoBase = (label: string) =>
-    `${label}Each ${one(from)} is $${show(fromB)}$ ${base.en}, so multiply by $${show(fromB)}$ to count the ${base.en}:${steps(`${show(amount)} \\cdot ${show(fromB)} = ${show(inBase)}`)}`;
-  const outOfBase = (label: string) =>
-    `${label}Each ${one(to)} is $${show(toB)}$ ${base.en}, so divide by $${show(toB)}$ to count how many ${to.en} the ${base.en} make:${steps(`${show(inBase)} \\div ${show(toB)} = ${show(value)}`)}`;
-  const intoBaseZh = (label: string) =>
-    `${label}每 $1$ ${from.zh}是 $${show(fromB)}$ ${base.zh}，所以乘以 $${show(fromB)}$，求出有多少${base.zh}：${steps(`${show(amount)} \\cdot ${show(fromB)} = ${show(inBase)}`)}`;
-  const outOfBaseZh = (label: string) =>
-    `${label}每 $1$ ${to.zh}是 $${show(toB)}$ ${base.zh}，所以除以 $${show(toB)}$，求出这些${base.zh}能凑成多少${to.zh}：${steps(`${show(inBase)} \\div ${show(toB)} = ${show(value)}`)}`;
+  const intoBase: Walk = [
+    [`Into ${base.en}`, `换算成${base.zh}`],
+    [
+      `Each ${one(from)} is $${show(fromB)}$ ${base.en}, so multiply by $${show(fromB)}$ to count the ${base.en}:`,
+      `每 $1$ ${from.zh}是 $${show(fromB)}$ ${base.zh}，所以乘以 $${show(fromB)}$，求出有多少${base.zh}：`,
+    ],
+    [`${show(amount)} \\times ${show(fromB)} = ${show(inBase)}`],
+  ];
+  const outOfBase: Walk = [
+    [`Into ${to.en}`, `换算成${to.zh}`],
+    [
+      `Each ${one(to)} is $${show(toB)}$ ${base.en}, so divide by $${show(toB)}$ to count how many ${to.en} the ${base.en} make:`,
+      `每 $1$ ${to.zh}是 $${show(toB)}$ ${base.zh}，所以除以 $${show(toB)}$，求出这些${base.zh}能凑成多少${to.zh}：`,
+    ],
+    [`${show(inBase)} \\div ${show(toB)} = ${show(value)}`],
+  ];
   const back = from.size.eq(base.size)
-    ? `${show(value)} \\cdot ${show(toB)} = ${show(amount)}`
+    ? `${show(value)} \\times ${show(toB)} = ${show(amount)}`
     : to.size.eq(base.size)
       ? `${show(value)} \\div ${show(fromB)} = ${show(amount)}`
-      : `${show(value)} \\cdot ${show(toB)} \\div ${show(fromB)} = ${show(amount)}`;
-  const check = `**Check.** ${a(to) === "an" ? "An" : "A"} ${one(to)} is ${larger ? "larger" : "smaller"} than ${a(from)} ${one(from)}, so the number should get ${larger ? "smaller" : "bigger"}, and $${show(value)}$ is ${larger ? "less" : "more"} than $${show(amount)}$. Converting back gives $${back}$ ${from.en}.`;
-  const checkZh = `**检验。** ${to.zh}比${from.zh}${larger ? "大" : "小"}，所以数值应该变${larger ? "小" : "大"}；$${show(value)}$ 确实比 $${show(amount)}$ ${larger ? "小" : "大"}。反过来换算：$${back}$ ${from.zh}。`;
-  const en = from.size.eq(base.size)
-    ? `The amount is already in the base unit, ${base.en}. ${outOfBase("")}`
+      : `${show(value)} \\times ${show(toB)} \\div ${show(fromB)} = ${show(amount)}`;
+  const walk: readonly Walk[] = from.size.eq(base.size)
+    ? [
+        [
+          ["Start in the base unit", "从基本单位出发"],
+          [`The amount is already in the base unit, ${base.en}.`, `数量已经用基本单位${base.zh}表示。`],
+        ],
+        outOfBase,
+      ]
     : to.size.eq(base.size)
-      ? `The new unit is the base unit, ${base.en}. ${intoBase("")}`
-      : `${intoBase(`**Step 1: into ${base.en}.** `)}\n\n${outOfBase(`**Step 2: into ${to.en}.** `)}`;
-  const zh = from.size.eq(base.size)
-    ? `数量已经用基本单位${base.zh}表示。${outOfBaseZh("")}`
-    : to.size.eq(base.size)
-      ? `新单位就是基本单位${base.zh}。${intoBaseZh("")}`
-      : `${intoBaseZh(`**第一步：换算成${base.zh}。** `)}\n\n${outOfBaseZh(`**第二步：换算成${to.zh}。** `)}`;
-  return numberProblem({
-    prompt: t(`Convert $${show(amount)}$ ${from.en} to ${to.en}.`, `把 $${show(amount)}$ ${from.zh}换算成${to.zh}。`),
-    answer: value,
-    form: "decimal",
-    unit: to.symbol,
-    wrong: [amount.mul(to.size).div(from.size), amount.mul(from.size), amount.div(to.size), value.mul(Q.of(10))].filter(
-      (w) => !w.eq(value),
+      ? [
+          [
+            ["Name the base unit", "认出基本单位"],
+            [`The new unit is the base unit, ${base.en}.`, `新单位就是基本单位${base.zh}。`],
+          ],
+          intoBase,
+        ]
+      : [intoBase, outOfBase];
+  return worked(
+    [`Convert $${show(amount)}$ ${from.en} to ${to.en}.`, `把 $${show(amount)}$ ${from.zh}换算成${to.zh}。`],
+    value,
+    walk,
+    [
+      `${a(to) === "an" ? "An" : "A"} ${one(to)} is ${larger ? "larger" : "smaller"} than ${a(from)} ${one(from)}, so the number should get ${larger ? "smaller" : "bigger"}, and $${show(value)}$ is ${larger ? "less" : "more"} than $${show(amount)}$. Converting back gives $${back}$ ${from.en}.`,
+      `${to.zh}比${from.zh}${larger ? "大" : "小"}，所以数值应该变${larger ? "小" : "大"}；$${show(value)}$ 确实比 $${show(amount)}$ ${larger ? "小" : "大"}。反过来换算：$${back}$ ${from.zh}。`,
+    ],
+    (
+      [
+        [
+          amount.mul(to.size).div(from.size),
+          "This multiplies by the size of the new unit and divides by the size of the old one: the factor is upside down.",
+          "这里乘以新单位的大小、除以原单位的大小，把系数颠倒了。",
+        ],
+        [
+          amount.mul(from.size),
+          `This stops at ${base.en}; the question asks for ${to.en}, so the ${base.en} still have to be divided by the size of one ${one(to)}.`,
+          `这里停在了${base.zh}；题目问的是${to.zh}，还要再除以 $1$ ${to.zh}的大小。`,
+        ],
+        [
+          amount.div(to.size),
+          `This divides the starting amount by the size of the new unit without first changing it to ${base.en}.`,
+          `这里没有先换算成${base.zh}，就直接用原数除以新单位的大小。`,
+        ],
+        [value.mul(Q.of(10)), "This is ten times the answer: a place value was miscounted.", "这是正确答案的 $10$ 倍：数位数错了。"],
+      ] as const
+    ).map(
+      ([v, en, zh]): Why =>
+        v.eq(amount)
+          ? [
+              v,
+              `This copies the starting number; ${to.en} and ${from.en} are different sizes, so the number must change.`,
+              `这里照抄了原来的数；${to.zh}和${from.zh}大小不同，数值必须改变。`,
+            ]
+          : [v, en, zh],
     ),
-    solution: t(`${en}\n\n${check}`, `${zh}\n\n${checkZh}`),
-  });
+    { form: "decimal", unit: to.symbol },
+  );
 }
 
 /** amountFor picks an amount with at most two decimal places. */
 function amountFor(rng: Rng): () => Q {
   return () => Q.of(rng.int(1, 999), rng.pick([1, 10, 100]));
+}
+
+/** areaWalk works an area conversion to a larger square unit: the size of that unit, then the division. */
+function areaWalk(from: string, to: string, f: number, amount: Q, value: Q): readonly Walk[] {
+  const ff = dec(Q.of(f * f));
+  return [
+    [
+      ["The size of the large square unit", "大平方单位有多大"],
+      [
+        `$1 \\text{ ${to}} = ${f} \\text{ ${from}}$, so a square $1$ ${to} on each side holds $${f}$ rows of $${f}$ small squares: $1 \\text{ ${to}}^2 = ${f}^2 = ${ff} \\text{ ${from}}^2$.`,
+        `$1 \\text{ ${to}} = ${f} \\text{ ${from}}$，所以边长 $1$ ${to} 的正方形里有 $${f}$ 行、每行 $${f}$ 个小正方形：$1 \\text{ ${to}}^2 = ${f}^2 = ${ff} \\text{ ${from}}^2$。`,
+      ],
+    ],
+    [
+      ["Divide", "相除"],
+      [`Each large square uses $${ff}$ small ones, so count the groups:`, `每个大正方形要用 $${ff}$ 个小正方形，所以数一数有多少组：`],
+      [`${dec(amount)} \\div ${ff} = ${dec(value)}`],
+    ],
+  ];
+}
+
+/** areaSlips are the wrong areas from using the length factor once and from multiplying, with their reasons. */
+function areaSlips(f: number, amount: Q): Why[] {
+  return [
+    [
+      amount.div(Q.of(f)),
+      `This divides by the length factor $${f}$ only; a square unit is $${f}$ by $${f}$, so divide by $${f}^2 = ${dec(Q.of(f * f))}$.`,
+      `这里只除以了长度系数 $${f}$；平方单位是 $${f}$ 乘 $${f}$，要除以 $${f}^2 = ${dec(Q.of(f * f))}$。`,
+    ],
+    [
+      amount.mul(Q.of(f * f)),
+      `This multiplies by $${dec(Q.of(f * f))}$; a larger unit needs fewer of itself, so the area must be divided.`,
+      `这里乘以了 $${dec(Q.of(f * f))}$；单位越大，需要的个数越少，所以要做除法。`,
+    ],
+  ];
 }
 
 /** mean is the mean of a list of numbers. */
@@ -362,92 +439,108 @@ const times: readonly Unit[] = [
 ];
 
 /** unitConversionsUsingBaseUnitsOfMass converts between metric or customary units of mass. */
-export const unitConversionsUsingBaseUnitsOfMass: TopicDef = {
-  ...topic(
-    "unit-conversions-using-base-units-of-mass",
-    t("Unit Conversions Using Base Units of Mass", "以基本单位换算质量单位"),
-    t(
-      "Convert between units of mass by going through a base unit: grams for metric units and ounces for customary units.",
-      "通过基本单位换算质量单位：公制单位通过克，英制单位通过盎司。",
+export const unitConversionsUsingBaseUnitsOfMass: TopicDef = topic(
+  "unit-conversions-using-base-units-of-mass",
+  t("Unit Conversions Using Base Units of Mass", "以基本单位换算质量单位"),
+  t(
+    "Convert between units of mass by going through a base unit: grams for metric units and ounces for customary units.",
+    "通过基本单位换算质量单位：公制单位通过克，英制单位通过盎司。",
+  ),
+  ["two-step-unit-conversions", "converting-units-of-mass-to-larger-units"],
+  ["6.RP.A.3.D", "HSN.Q.A.1"],
+  [
+    kp(
+      "metric-mass",
+      t("Metric units of mass", "公制质量单位"),
+      t(
+        "Every metric unit of mass is a power of ten times a gram: a milligram is $0.001$ g, a centigram $0.01$ g and a kilogram $1000$ g. Multiplying by the size of the old unit counts the grams; dividing by the size of the new unit counts how many new units those grams fill. For example, $2.5$ kg in centigrams: $2.5 \\times 1000 = 2500$ g, and $2500 \\div 0.01 = 250{,}000$ cg. Centigrams are much smaller, so the number grows.\n\n> **Watch out.** Do both steps. Stopping at grams, or dividing the starting amount by the new unit's size without first changing it to grams, gives the wrong number, and so does turning the factor upside down. Count the zeros carefully: one place too many is ten times too big.",
+        "每个公制质量单位都是克的十的幂倍：毫克是 $0.001$ g，厘克是 $0.01$ g，千克是 $1000$ g。乘以原单位的大小，就数出了有多少克；除以新单位的大小，就数出这些克能凑成多少个新单位。例如把 $2.5$ kg 换算成厘克：$2.5 \\times 1000 = 2500$ g，$2500 \\div 0.01 = 250{,}000$ cg。厘克小得多，所以数值变大。\n\n> **注意。** 两步都要做。只换算到克就停下，或者没有先换成克就直接用原数除以新单位的大小，都会出错；把系数颠倒也不对。数零要仔细：多一位就大了十倍。",
+      ),
+      (rng) => convertProblem(rng, metricMass, gram, amountFor(rng)),
     ),
-    ["two-step-unit-conversions", "converting-units-of-mass-to-larger-units"],
-    ["6.RP.A.3.D", "HSN.Q.A.1"],
+    kp(
+      "customary-mass",
+      t("Customary units of mass", "英制质量单位"),
+      t(
+        "In customary units, $1$ pound is $16$ ounces and $1$ ton is $2000$ pounds, so a ton is $2000 \\times 16 = 32{,}000$ ounces. Convert through ounces: multiply by the number of ounces in the starting unit, then divide by the number in the new unit. For example, $3$ tons is $3 \\times 32{,}000 = 96{,}000$ oz, and $96{,}000 \\div 16 = 6000$ lb.\n\n> **Watch out.** Going to a larger unit makes the number smaller, so multiplying there is a sign the factor is upside down. Do not stop at ounces when the question asks for pounds or tons.",
+        "在英制单位中，$1$ 磅等于 $16$ 盎司，$1$ 短吨等于 $2000$ 磅，所以 $1$ 短吨等于 $2000 \\times 16 = 32{,}000$ 盎司。通过盎司换算：先乘以原单位含有的盎司数，再除以新单位含有的盎司数。例如 $3$ 短吨是 $3 \\times 32{,}000 = 96{,}000$ 盎司，$96{,}000 \\div 16 = 6000$ 磅。\n\n> **注意。** 换算成较大的单位，数值会变小；如果这时却在做乘法，说明系数颠倒了。题目问磅或短吨时，不要停在盎司。",
+      ),
+      (rng) =>
+        convertProblem(rng, customaryMass, { ...customaryMass[0]! }, (from, to) => {
+          const ratio = to.size.div(from.size);
+          return ratio.sub(Q.one).sign() > 0
+            ? ratio.mul(Q.of(rng.int(1, 40), rng.pick([1, 2, 4])))
+            : Q.of(rng.int(1, 60), rng.pick([1, 2, 4]));
+        }),
+    ),
+  ],
+  [
     [
-      kp(
-        "metric-mass",
-        t("Metric units of mass", "公制质量单位"),
-        t(
-          "Every metric unit of mass is a power of ten times a gram: a milligram is $0.001$ g, a centigram $0.01$ g and a kilogram $1000$ g. Multiplying by the size of the old unit counts the grams; dividing by the size of the new unit counts how many new units those grams fill. For example, $2.5$ kg in centigrams: $2.5 \\cdot 1000 = 2500$ g, and $2500 \\div 0.01 = 250{,}000$ cg. Centigrams are much smaller, so the number grows.\n\n> **Watch out.** Do both steps. Stopping at grams, or dividing the starting amount by the new unit's size without first changing it to grams, gives the wrong number, and so does turning the factor upside down. Count the zeros carefully: one place too many is ten times too big.",
-          "每个公制质量单位都是克的十的幂倍：毫克是 $0.001$ g，厘克是 $0.01$ g，千克是 $1000$ g。乘以原单位的大小，就数出了有多少克；除以新单位的大小，就数出这些克能凑成多少个新单位。例如把 $2.5$ kg 换算成厘克：$2.5 \\cdot 1000 = 2500$ g，$2500 \\div 0.01 = 250{,}000$ cg。厘克小得多，所以数值变大。\n\n> **注意。** 两步都要做。只换算到克就停下，或者没有先换成克就直接用原数除以新单位的大小，都会出错；把系数颠倒也不对。数零要仔细：多一位就大了十倍。",
-        ),
-        (rng) => convertProblem(rng, metricMass, gram, amountFor(rng)),
-      ),
-      kp(
-        "customary-mass",
-        t("Customary units of mass", "英制质量单位"),
-        t(
-          "In customary units, $1$ pound is $16$ ounces and $1$ ton is $2000$ pounds, so a ton is $2000 \\cdot 16 = 32{,}000$ ounces. Convert through ounces: multiply by the number of ounces in the starting unit, then divide by the number in the new unit. For example, $3$ tons is $3 \\cdot 32{,}000 = 96{,}000$ oz, and $96{,}000 \\div 16 = 6000$ lb.\n\n> **Watch out.** Going to a larger unit makes the number smaller, so multiplying there is a sign the factor is upside down. Do not stop at ounces when the question asks for pounds or tons.",
-          "在英制单位中，$1$ 磅等于 $16$ 盎司，$1$ 短吨等于 $2000$ 磅，所以 $1$ 短吨等于 $2000 \\cdot 16 = 32{,}000$ 盎司。通过盎司换算：先乘以原单位含有的盎司数，再除以新单位含有的盎司数。例如 $3$ 短吨是 $3 \\cdot 32{,}000 = 96{,}000$ 盎司，$96{,}000 \\div 16 = 6000$ 磅。\n\n> **注意。** 换算成较大的单位，数值会变小；如果这时却在做乘法，说明系数颠倒了。题目问磅或短吨时，不要停在盎司。",
-        ),
-        (rng) =>
-          convertProblem(rng, customaryMass, { ...customaryMass[0]! }, (from, to) => {
-            const ratio = to.size.div(from.size);
-            return ratio.sub(Q.one).sign() > 0
-              ? ratio.mul(Q.of(rng.int(1, 40), rng.pick([1, 2, 4])))
-              : Q.of(rng.int(1, 60), rng.pick([1, 2, 4]));
-          }),
-      ),
+      "A recipe calls for $1.5$ kg of flour, but your kitchen scale only shows grams, and a second recipe gives sugar in centigrams. Rather than learning a factor for every pair of units, measure every unit in one base unit: grams for metric masses, ounces for customary ones.",
+      "一份食谱要 $1.5$ kg 面粉，可你的厨房秤只显示克；另一份食谱又用厘克给出糖的量。与其为每一对单位记一个系数，不如把每个单位都用同一个基本单位来量：公制质量用克，英制质量用盎司。",
     ],
-  ),
-  intro: t(
-    "Remembering a conversion factor for every pair of units is hard, and it is easy to multiply when you should divide. A safer route is to choose one base unit and know how big every other unit is in it: grams for metric masses, ounces for customary ones. Then any conversion is two short steps. First multiply by the size of the old unit to find how many base units there are, then divide by the size of the new unit to see how many new units they fill. A larger unit always needs fewer of itself, so you can check each answer by asking whether the number should get bigger or smaller.",
-    "每一对单位都记一个换算系数很难，也容易把该除的算成乘。更稳妥的办法是选定一个基本单位，并知道其他单位各相当于多少个基本单位：公制质量用克，英制质量用盎司。这样任何换算都只要两小步：先乘以原单位的大小，求出有多少个基本单位；再除以新单位的大小，看这些基本单位能凑成多少个新单位。单位越大，需要的个数就越少，所以每个答案都可以通过“数值应该变大还是变小”来检验。",
-  ),
-};
+    [
+      "$1.5 \\times 1000 = 1500$ g, and grams are smaller than kilograms, so the number should grow, and it does.",
+      "$1.5 \\times 1000 = 1500$ g；克比千克小，所以数值应该变大，确实变大了。",
+    ],
+    [
+      "convert any mass in two steps, multiplying by the size of the old unit to reach the base unit and dividing by the size of the new one, and check whether the number should get bigger or smaller.",
+      "分两步换算任何质量：乘以原单位的大小得到基本单位，再除以新单位的大小，并检验数值应该变大还是变小。",
+    ],
+  ],
+);
 
 /** unitConversionsUsingBaseUnitsOfLength converts between metric or customary units of length. */
-export const unitConversionsUsingBaseUnitsOfLength: TopicDef = {
-  ...topic(
-    "unit-conversions-using-base-units-of-length",
-    t("Unit Conversions Using Base Units of Length", "以基本单位换算长度单位"),
-    t(
-      "Convert between units of length by going through a base unit: meters for metric units and inches for customary units.",
-      "通过基本单位换算长度单位：公制单位通过米，英制单位通过英寸。",
+export const unitConversionsUsingBaseUnitsOfLength: TopicDef = topic(
+  "unit-conversions-using-base-units-of-length",
+  t("Unit Conversions Using Base Units of Length", "以基本单位换算长度单位"),
+  t(
+    "Convert between units of length by going through a base unit: meters for metric units and inches for customary units.",
+    "通过基本单位换算长度单位：公制单位通过米，英制单位通过英寸。",
+  ),
+  ["two-step-unit-conversions", "converting-metric-units-of-length-to-larger-units"],
+  ["6.RP.A.3.D", "HSN.Q.A.1"],
+  [
+    kp(
+      "metric-length",
+      t("Metric units of length", "公制长度单位"),
+      t(
+        "Metric lengths are powers of ten times a meter: $1$ mm is $0.001$ m, $1$ cm is $0.01$ m and $1$ km is $1000$ m. Converting from kilometers to millimeters therefore multiplies by $1000$ to reach meters and then divides by $0.001$, which is the same as multiplying by $1000$ again: $1000 \\times 1000 = 1{,}000{,}000$. For example, $0.4$ km is $0.4 \\times 1000 = 400$ m, and $400 \\div 0.001 = 400{,}000$ mm.\n\n> **Watch out.** Without the meter in between it is easy to use only one of the two factors, or to apply a factor the wrong way round. Check the direction: millimeters are smaller, so there must be more of them.",
+        "公制长度单位是米的十的幂倍：$1$ mm 是 $0.001$ m，$1$ cm 是 $0.01$ m，$1$ km 是 $1000$ m。所以从千米换算到毫米，先乘以 $1000$ 得到米，再除以 $0.001$，也就是再乘以 $1000$：$1000 \\times 1000 = 1{,}000{,}000$。例如 $0.4$ km 是 $0.4 \\times 1000 = 400$ m，$400 \\div 0.001 = 400{,}000$ mm。\n\n> **注意。** 不经过米这一步，就容易只用了两个系数中的一个，或者把系数用反。检查方向：毫米更小，个数一定更多。",
+      ),
+      (rng) => convertProblem(rng, metricLength, meter, amountFor(rng)),
     ),
-    ["two-step-unit-conversions", "converting-metric-units-of-length-to-larger-units"],
-    ["6.RP.A.3.D", "HSN.Q.A.1"],
+    kp(
+      "customary-length",
+      t("Customary units of length", "英制长度单位"),
+      t(
+        "In customary units, $1$ foot is $12$ inches and $1$ yard is $3$ feet, so a yard is $3 \\times 12 = 36$ inches. Convert through inches: multiply by the inches in the old unit, then divide by the inches in the new one. For example, $8$ yd is $8 \\times 36 = 288$ in, and $288 \\div 12 = 24$ ft. A larger unit gives a smaller number, so feet, being smaller than yards, give more.\n\n> **Watch out.** Stopping at inches answers a different question, and dividing by the old unit's size instead of multiplying turns the factor upside down. Compare the size of the answer with the starting number before you finish.",
+        "在英制单位中，$1$ 英尺等于 $12$ 英寸，$1$ 码等于 $3$ 英尺，所以 $1$ 码等于 $3 \\times 12 = 36$ 英寸。通过英寸换算：先乘以原单位含有的英寸数，再除以新单位含有的英寸数。例如 $8$ 码是 $8 \\times 36 = 288$ 英寸，$288 \\div 12 = 24$ 英尺。单位越大，数值越小；英尺比码小，所以个数更多。\n\n> **注意。** 停在英寸就答非所问了；该乘原单位的大小却去除，就是把系数颠倒了。结束之前，把答案的大小和原来的数比一比。",
+      ),
+      (rng) =>
+        convertProblem(rng, customaryLength, { ...customaryLength[0]! }, (from, to) => {
+          const ratio = to.size.div(from.size);
+          return ratio.sub(Q.one).sign() > 0
+            ? ratio.mul(Q.of(rng.int(1, 40), rng.pick([1, 2, 4])))
+            : Q.of(rng.int(1, 60), rng.pick([1, 2, 4]));
+        }),
+    ),
+  ],
+  [
     [
-      kp(
-        "metric-length",
-        t("Metric units of length", "公制长度单位"),
-        t(
-          "Metric lengths are powers of ten times a meter: $1$ mm is $0.001$ m, $1$ cm is $0.01$ m and $1$ km is $1000$ m. Converting from kilometers to millimeters therefore multiplies by $1000$ to reach meters and then divides by $0.001$, which is the same as multiplying by $1000$ again: $1000 \\cdot 1000 = 1{,}000{,}000$. For example, $0.4$ km is $0.4 \\cdot 1000 = 400$ m, and $400 \\div 0.001 = 400{,}000$ mm.\n\n> **Watch out.** Without the meter in between it is easy to use only one of the two factors, or to apply a factor the wrong way round. Check the direction: millimeters are smaller, so there must be more of them.",
-          "公制长度单位是米的十的幂倍：$1$ mm 是 $0.001$ m，$1$ cm 是 $0.01$ m，$1$ km 是 $1000$ m。所以从千米换算到毫米，先乘以 $1000$ 得到米，再除以 $0.001$，也就是再乘以 $1000$：$1000 \\cdot 1000 = 1{,}000{,}000$。例如 $0.4$ km 是 $0.4 \\cdot 1000 = 400$ m，$400 \\div 0.001 = 400{,}000$ mm。\n\n> **注意。** 不经过米这一步，就容易只用了两个系数中的一个，或者把系数用反。检查方向：毫米更小，个数一定更多。",
-        ),
-        (rng) => convertProblem(rng, metricLength, meter, amountFor(rng)),
-      ),
-      kp(
-        "customary-length",
-        t("Customary units of length", "英制长度单位"),
-        t(
-          "In customary units, $1$ foot is $12$ inches and $1$ yard is $3$ feet, so a yard is $3 \\cdot 12 = 36$ inches. Convert through inches: multiply by the inches in the old unit, then divide by the inches in the new one. For example, $8$ yd is $8 \\cdot 36 = 288$ in, and $288 \\div 12 = 24$ ft. A larger unit gives a smaller number, so feet, being smaller than yards, give more.\n\n> **Watch out.** Stopping at inches answers a different question, and dividing by the old unit's size instead of multiplying turns the factor upside down. Compare the size of the answer with the starting number before you finish.",
-          "在英制单位中，$1$ 英尺等于 $12$ 英寸，$1$ 码等于 $3$ 英尺，所以 $1$ 码等于 $3 \\cdot 12 = 36$ 英寸。通过英寸换算：先乘以原单位含有的英寸数，再除以新单位含有的英寸数。例如 $8$ 码是 $8 \\cdot 36 = 288$ 英寸，$288 \\div 12 = 24$ 英尺。单位越大，数值越小；英尺比码小，所以个数更多。\n\n> **注意。** 停在英寸就答非所问了；该乘原单位的大小却去除，就是把系数颠倒了。结束之前，把答案的大小和原来的数比一比。",
-        ),
-        (rng) =>
-          convertProblem(rng, customaryLength, { ...customaryLength[0]! }, (from, to) => {
-            const ratio = to.size.div(from.size);
-            return ratio.sub(Q.one).sign() > 0
-              ? ratio.mul(Q.of(rng.int(1, 40), rng.pick([1, 2, 4])))
-              : Q.of(rng.int(1, 60), rng.pick([1, 2, 4]));
-          }),
-      ),
+      "A trail map gives a hike as $2.4$ km, and your step counter wants the distance in centimeters. A direct factor between kilometers and centimeters is easy to get wrong, so measure every unit in one base unit: meters for metric lengths, inches for customary ones.",
+      "一张步道地图标出一段路长 $2.4$ km，而计步器要用厘米输入距离。千米和厘米之间的直接系数很容易弄错，所以把每个单位都用同一个基本单位来量：公制长度用米，英制长度用英寸。",
     ],
-  ),
-  intro: t(
-    "A length can be measured in many units, and a direct factor between two of them, like millimeters per kilometer, is easy to get wrong. Instead, measure every unit in one base unit: meters for metric lengths, inches for customary ones. To convert, multiply by the size of the old unit to get the length in base units, then divide by the size of the new unit to see how many of it fit. The base unit is a stepping stone, and each step is a single multiplication or division you can explain. A larger unit fits fewer times, so the answer should shrink when the unit grows.",
-    "长度可以用许多单位来量，两个单位之间的直接系数（比如每千米多少毫米）很容易弄错。不如把每个单位都用同一个基本单位来量：公制长度用米，英制长度用英寸。换算时，先乘以原单位的大小，得到用基本单位表示的长度；再除以新单位的大小，看能容纳多少个新单位。基本单位是一块垫脚石，每一步都只是一次说得清道理的乘法或除法。单位越大，能容纳的个数越少，所以单位变大时，答案应该变小。",
-  ),
-};
+    [
+      "$2.4 \\times 1000 = 2400$ m, and $2400 \\div 0.01 = 240{,}000$ cm; centimeters are smaller, so there should be more of them, and there are.",
+      "$2.4 \\times 1000 = 2400$ m，$2400 \\div 0.01 = 240{,}000$ cm；厘米更小，个数应该更多，确实更多。",
+    ],
+    [
+      "convert any length through its base unit, multiplying by the size of the old unit and dividing by the size of the new one, and check that a larger unit gives a smaller number.",
+      "通过基本单位换算任何长度：乘以原单位的大小，再除以新单位的大小，并检验单位越大、数值越小。",
+    ],
+  ],
+);
 
 /** unitConversionsUsingUnitsOfTime converts between seconds, minutes, hours, days and weeks. */
 export const unitConversionsUsingUnitsOfTime: TopicDef = {
@@ -465,8 +558,8 @@ export const unitConversionsUsingUnitsOfTime: TopicDef = {
         "converting-times",
         t("Converting between units of time", "时间单位之间的换算"),
         t(
-          "Units of time are not powers of ten: $1$ minute is $60$ seconds, $1$ hour is $60 \\cdot 60 = 3600$ seconds, $1$ day is $24 \\cdot 3600 = 86{,}400$ seconds and $1$ week is $7$ days. Writing each unit in seconds turns any conversion into one multiplication and one division. For example, $3$ hours in minutes: $3 \\cdot 3600 = 10{,}800$ s, and $10{,}800 \\div 60 = 180$ min. Minutes are shorter than hours, so there are more of them.\n\n> **Watch out.** Stopping at seconds, or skipping the first step and dividing the starting number by the new unit's size, gives the wrong count; so does turning a factor upside down. Shifting the decimal point by habit does not work here, because these factors are not powers of ten.",
-          "时间单位不是十的幂倍：$1$ 分钟是 $60$ 秒，$1$ 小时是 $60 \\cdot 60 = 3600$ 秒，$1$ 天是 $24 \\cdot 3600 = 86{,}400$ 秒，$1$ 周是 $7$ 天。把每个单位都写成秒，任何换算都只需要一次乘法和一次除法。例如把 $3$ 小时换算成分钟：$3 \\cdot 3600 = 10{,}800$ 秒，$10{,}800 \\div 60 = 180$ 分钟。分钟比小时短，所以个数更多。\n\n> **注意。** 停在秒，或者跳过第一步直接用原数除以新单位的大小，得到的个数都不对；把系数颠倒也不对。这里的系数不是十的幂，不能凭习惯移动小数点。",
+          "Units of time are not powers of ten: $1$ minute is $60$ seconds, $1$ hour is $60 \\times 60 = 3600$ seconds, $1$ day is $24 \\times 3600 = 86{,}400$ seconds and $1$ week is $7$ days. Writing each unit in seconds turns any conversion into one multiplication and one division. For example, $3$ hours in minutes: $3 \\times 3600 = 10{,}800$ s, and $10{,}800 \\div 60 = 180$ min. Minutes are shorter than hours, so there are more of them.\n\n> **Watch out.** Stopping at seconds, or skipping the first step and dividing the starting number by the new unit's size, gives the wrong count; so does turning a factor upside down. Shifting the decimal point by habit does not work here, because these factors are not powers of ten.",
+          "时间单位不是十的幂倍：$1$ 分钟是 $60$ 秒，$1$ 小时是 $60 \\times 60 = 3600$ 秒，$1$ 天是 $24 \\times 3600 = 86{,}400$ 秒，$1$ 周是 $7$ 天。把每个单位都写成秒，任何换算都只需要一次乘法和一次除法。例如把 $3$ 小时换算成分钟：$3 \\times 3600 = 10{,}800$ 秒，$10{,}800 \\div 60 = 180$ 分钟。分钟比小时短，所以个数更多。\n\n> **注意。** 停在秒，或者跳过第一步直接用原数除以新单位的大小，得到的个数都不对；把系数颠倒也不对。这里的系数不是十的幂，不能凭习惯移动小数点。",
         ),
         (rng) =>
           convertProblem(rng, times, second, (from, to) => {
@@ -480,8 +573,8 @@ export const unitConversionsUsingUnitsOfTime: TopicDef = {
         "converting-a-rate-per-time",
         t("Converting a rate per unit of time", "换算单位时间的比率"),
         t(
-          "A rate such as liters per minute tells how much flows in one unit of time. A longer unit of time lets more flow, so the rate moves the same way as the time unit, the opposite of a plain conversion: there are $60$ minutes in an hour, so $3$ liters per minute is $3 \\cdot 60 = 180$ liters per hour. Multiply by the number of small units in the large one when going to the larger time unit, and divide when going to the smaller one.\n\n> **Watch out.** Dividing when you go to a longer time unit gives a rate that is too small; ask whether more or less water flows in the new unit of time. Multiply by the factor once, not by its square, and do not just copy the given rate.",
-          "像每分钟多少升这样的比率，表示一个单位时间里流过多少。时间单位越长，流过的就越多，所以比率与时间单位同向变化，这和普通的单位换算正好相反：$1$ 小时有 $60$ 分钟，所以每分钟 $3$ 升就是每小时 $3 \\cdot 60 = 180$ 升。换算到较大的时间单位时，乘以大单位中所含小单位的个数；换算到较小的时间单位时，就除以这个数。\n\n> **注意。** 换算到更长的时间单位时如果做了除法，比率就太小了；先想一想，在新的时间单位里流过的水是更多还是更少。系数只乘一次，不要乘它的平方，也不要照抄已知的比率。",
+          "A rate such as liters per minute tells how much flows in one unit of time. A longer unit of time lets more flow, so the rate moves the same way as the time unit, the opposite of a plain conversion: there are $60$ minutes in an hour, so $3$ liters per minute is $3 \\times 60 = 180$ liters per hour. Multiply by the number of small units in the large one when going to the larger time unit, and divide when going to the smaller one.\n\n> **Watch out.** Dividing when you go to a longer time unit gives a rate that is too small; ask whether more or less water flows in the new unit of time. Multiply by the factor once, not by its square, and do not just copy the given rate.",
+          "像每分钟多少升这样的比率，表示一个单位时间里流过多少。时间单位越长，流过的就越多，所以比率与时间单位同向变化，这和普通的单位换算正好相反：$1$ 小时有 $60$ 分钟，所以每分钟 $3$ 升就是每小时 $3 \\times 60 = 180$ 升。换算到较大的时间单位时，乘以大单位中所含小单位的个数；换算到较小的时间单位时，就除以这个数。\n\n> **注意。** 换算到更长的时间单位时如果做了除法，比率就太小了；先想一想，在新的时间单位里流过的水是更多还是更少。系数只乘一次，不要乘它的平方，也不要照抄已知的比率。",
         ),
         (rng) => {
           const [small, big, factor] = rng.pick([
@@ -496,28 +589,74 @@ export const unitConversionsUsingUnitsOfTime: TopicDef = {
           const given = toBig ? r : r.mul(Q.of(factor));
           const value = toBig ? r.mul(Q.of(factor)) : r;
           const [fromU, toU] = toBig ? [small, big] : [big, small];
-          return numberProblem({
-            prompt: t(
+          const an = (u: string) => (u === "hour" ? "an" : "a");
+          return worked(
+            [
               `A pump moves $${dec(given)}$ liters of water per ${fromU}. How many liters does it move per ${toU}?`,
               `一台水泵每${zh[fromU]}抽水 $${dec(given)}$ 升。它每${zh[toU]}抽水多少升？`,
-            ),
-            answer: value,
-            form: "decimal",
-            wrong: [toBig ? given.div(Q.of(factor)) : given.mul(Q.of(factor)), given, given.mul(Q.of(factor * factor))].filter(
-              (w) => !w.eq(value),
-            ),
-            solution: t(
-              `**Step 1: compare the time units.** There are $${factor}$ ${small}s in ${big === "hour" ? "an" : "a"} ${big}, so one ${toU} is ${toBig ? `$${factor}$ times as long as one ${fromU}` : `$\\frac{1}{${factor}}$ of one ${fromU}`}.\n\n**Step 2: scale the rate.** In ${toBig ? "the longer" : "the shorter"} time the pump moves ${toBig ? `$${factor}$ times as much` : `$\\frac{1}{${factor}}$ as much`} water, so ${toBig ? "multiply" : "divide"} by $${factor}$:${steps(`${dec(given)} ${toBig ? "\\cdot" : "\\div"} ${factor} = ${dec(value)}`)}The pump moves $${dec(value)}$ liters per ${toU}.\n\n**Check.** ${toBig ? `A ${big} is longer than ${small === "hour" ? "an" : "a"} ${small}, so the rate per ${big} should be the larger number` : `${small === "hour" ? "An" : "A"} ${small} is shorter than ${big === "hour" ? "an" : "a"} ${big}, so the rate per ${small} should be the smaller number`}, and it is. Going back: $${dec(value)} ${toBig ? "\\div" : "\\cdot"} ${factor} = ${dec(given)}$.`,
-              `**第一步：比较时间单位。** $1$ ${zh[big]}有 $${factor}$ ${zh[small]}，所以 $1$ ${zh[toU]}${toBig ? `是 $1$ ${zh[fromU]}的 $${factor}$ 倍` : `是 $1$ ${zh[fromU]}的 $\\frac{1}{${factor}}$`}。\n\n**第二步：换算比率。** 在${toBig ? "更长" : "更短"}的时间里，水泵抽的水是原来的${toBig ? ` $${factor}$ 倍` : ` $\\frac{1}{${factor}}$`}，所以${toBig ? "乘以" : "除以"} $${factor}$：${steps(`${dec(given)} ${toBig ? "\\cdot" : "\\div"} ${factor} = ${dec(value)}`)}水泵每${zh[toU]}抽水 $${dec(value)}$ 升。\n\n**检验。** ${toBig ? `${zh[big]}比${zh[small]}长，所以每${zh[big]}的比率应该是较大的数` : `${zh[small]}比${zh[big]}短，所以每${zh[small]}的比率应该是较小的数`}，确实如此。反过来算：$${dec(value)} ${toBig ? "\\div" : "\\cdot"} ${factor} = ${dec(given)}$。`,
-            ),
-          });
+            ],
+            value,
+            [
+              [
+                ["Compare the time units", "比较时间单位"],
+                [
+                  `There are $${factor}$ ${small}s in ${an(big)} ${big}, so one ${toU} is ${toBig ? `$${factor}$ times as long as one ${fromU}` : `$\\frac{1}{${factor}}$ of one ${fromU}`}.`,
+                  `$1$ ${zh[big]}有 $${factor}$ ${zh[small]}，所以 $1$ ${zh[toU]}${toBig ? `是 $1$ ${zh[fromU]}的 $${factor}$ 倍` : `是 $1$ ${zh[fromU]}的 $\\frac{1}{${factor}}$`}。`,
+                ],
+              ],
+              [
+                ["Scale the rate", "换算比率"],
+                [
+                  `In ${toBig ? "the longer" : "the shorter"} time the pump moves ${toBig ? `$${factor}$ times as much` : `$\\frac{1}{${factor}}$ as much`} water, so ${toBig ? "multiply" : "divide"} by $${factor}$:`,
+                  `在${toBig ? "更长" : "更短"}的时间里，水泵抽的水是原来的${toBig ? ` $${factor}$ 倍` : ` $\\frac{1}{${factor}}$`}，所以${toBig ? "乘以" : "除以"} $${factor}$：`,
+                ],
+                [`${dec(given)} ${toBig ? "\\times" : "\\div"} ${factor} = ${dec(value)}`],
+              ],
+            ],
+            [
+              `The pump moves $${dec(value)}$ liters per ${toU}. ${toBig ? `A ${big} is longer than ${an(small)} ${small}, so the rate per ${big} should be the larger number` : `${an(small) === "an" ? "An" : "A"} ${small} is shorter than ${an(big)} ${big}, so the rate per ${small} should be the smaller number`}, and it is. Going back: $${dec(value)} ${toBig ? "\\div" : "\\times"} ${factor} = ${dec(given)}$.`,
+              `水泵每${zh[toU]}抽水 $${dec(value)}$ 升。${toBig ? `${zh[big]}比${zh[small]}长，所以每${zh[big]}的比率应该是较大的数` : `${zh[small]}比${zh[big]}短，所以每${zh[small]}的比率应该是较小的数`}，确实如此。反过来算：$${dec(value)} ${toBig ? "\\div" : "\\times"} ${factor} = ${dec(given)}$。`,
+            ],
+            [
+              [
+                toBig ? given.div(Q.of(factor)) : given.mul(Q.of(factor)),
+                toBig
+                  ? `This divides by $${factor}$, but more water flows in ${an(big)} ${big} than in ${an(small)} ${small}, so the rate must grow.`
+                  : `This multiplies by $${factor}$, but less water flows in ${an(small)} ${small} than in ${an(big)} ${big}, so the rate must shrink.`,
+                toBig
+                  ? `这里除以了 $${factor}$；可是 $1$ ${zh[big]}里流过的水比 $1$ ${zh[small]}多，比率应该变大。`
+                  : `这里乘以了 $${factor}$；可是 $1$ ${zh[small]}里流过的水比 $1$ ${zh[big]}少，比率应该变小。`,
+              ],
+              [
+                given,
+                `This copies the given rate; a rate per ${fromU} is not the same as a rate per ${toU}.`,
+                `这里照抄了已知的比率；每${zh[fromU]}的比率不等于每${zh[toU]}的比率。`,
+              ],
+              [
+                given.mul(Q.of(factor * factor)),
+                `This multiplies by $${factor}$ twice; the time unit changes by the factor only once${toBig ? "" : ", and here the rate should be divided"}.`,
+                `这里乘了两次 $${factor}$；时间单位只变了一次这个倍数${toBig ? "" : "，而且这里应该做除法"}。`,
+              ],
+            ],
+            { form: "decimal" },
+          );
         },
       ),
     ],
   ),
-  intro: t(
-    "Times are measured in seconds, minutes, hours, days and weeks, and the steps between them are $60$, $60$, $24$ and $7$, not powers of ten. So the decimal-point shortcuts of metric units do not apply, and it pays to work through one base unit, the second. Multiply by the size of the old unit in seconds, then divide by the size of the new unit. Rates per unit of time behave differently: a longer stretch of time holds more of whatever flows, so liters per hour is a larger number than liters per minute. In each problem, first decide whether the number should get bigger or smaller.",
-    "时间用秒、分钟、小时、天和周来量，相邻单位之间是 $60$、$60$、$24$ 和 $7$ 倍，不是十的幂，所以公制单位那种移动小数点的捷径用不上，最好通过一个基本单位“秒”来换算：先乘以原单位相当于多少秒，再除以新单位相当于多少秒。单位时间的比率则不同：时间越长，流过的量越多，所以每小时多少升比每分钟多少升的数值大。每道题都先判断数值应该变大还是变小。",
+  intro: introduced(
+    [
+      "A film runs $2.5$ hours and you want its length in minutes; a tap drips $3$ liters per minute and you want liters per hour. The steps between time units are $60$, $60$, $24$ and $7$, not powers of ten, so it pays to work through one base unit, the second.",
+      "一部电影长 $2.5$ 小时，你想知道它有多少分钟；一个水龙头每分钟滴 $3$ 升，你想知道每小时多少升。相邻时间单位之间是 $60$、$60$、$24$ 和 $7$ 倍，不是十的幂，所以最好通过一个基本单位“秒”来换算。",
+    ],
+    [
+      "$2.5 \\times 3600 = 9000$ s and $9000 \\div 60 = 150$ min, more minutes than hours; a longer time holds more water, so $3 \\times 60 = 180$ liters per hour.",
+      "$2.5 \\times 3600 = 9000$ 秒，$9000 \\div 60 = 150$ 分钟，分钟数比小时数多；时间越长流过的水越多，所以每小时 $3 \\times 60 = 180$ 升。",
+    ],
+    [
+      "convert between seconds, minutes, hours, days and weeks through seconds, and convert a rate per unit of time, deciding first whether the number should get bigger or smaller.",
+      "通过秒在秒、分钟、小时、天和周之间换算，并换算单位时间的比率，每次先判断数值应该变大还是变小。",
+    ],
   ),
 };
 
@@ -549,20 +688,27 @@ export const convertingUnitsOfAreaToLargerUnits: TopicDef = {
           ] as const);
           const amount = Q.of(rng.int(1, 99) * f * rng.pick([1, 10, 100]), rng.pick([1, 10]));
           const value = amount.div(Q.of(f * f));
-          return numberProblem({
-            prompt: t(
+          return worked(
+            [
               `A region has an area of $${dec(amount)} \\text{ ${from}}^2$. What is its area in square ${{ cm: "centimeters", m: "meters", km: "kilometers", mm: "millimeters" }[to]}?`,
               `一个区域的面积为 $${dec(amount)} \\text{ ${from}}^2$。它的面积是多少${toZh}？`,
-            ),
-            answer: value,
-            form: "decimal",
-            unit: `${to}^2`,
-            wrong: [amount.div(Q.of(f)), amount.mul(Q.of(f * f)), amount.div(Q.of(f * f * 10))],
-            solution: t(
-              `**Step 1: the size of the large square unit.** $1 \\text{ ${to}} = ${f} \\text{ ${from}}$, so a square $1$ ${to} on each side holds $${f}$ rows of $${f}$ small squares: $1 \\text{ ${to}}^2 = ${f}^2 = ${dec(Q.of(f * f))} \\text{ ${from}}^2$.\n\n**Step 2: divide.** Each large square uses $${dec(Q.of(f * f))}$ small ones, so count the groups:${steps(`${dec(amount)} \\div ${dec(Q.of(f * f))} = ${dec(value)}`)}The area is $${dec(value)} \\text{ ${to}}^2$.\n\n**Check.** The new unit is larger, so the number should get smaller, and it does. Going back: $${dec(value)} \\cdot ${dec(Q.of(f * f))} = ${dec(amount)}$.`,
-              `**第一步：大平方单位有多大。** $1 \\text{ ${to}} = ${f} \\text{ ${from}}$，所以边长 $1$ ${to} 的正方形里有 $${f}$ 行、每行 $${f}$ 个小正方形：$1 \\text{ ${to}}^2 = ${f}^2 = ${dec(Q.of(f * f))} \\text{ ${from}}^2$。\n\n**第二步：相除。** 每个大正方形要用 $${dec(Q.of(f * f))}$ 个小正方形，所以数一数有多少组：${steps(`${dec(amount)} \\div ${dec(Q.of(f * f))} = ${dec(value)}`)}面积是 $${dec(value)} \\text{ ${to}}^2$。\n\n**检验。** 新单位更大，数值应该变小，确实变小了。反过来算：$${dec(value)} \\cdot ${dec(Q.of(f * f))} = ${dec(amount)}$。`,
-            ),
-          });
+            ],
+            value,
+            areaWalk(from, to, f, amount, value),
+            [
+              `The area is $${dec(value)} \\text{ ${to}}^2$. The new unit is larger, so the number should get smaller, and it does. Going back: $${dec(value)} \\times ${dec(Q.of(f * f))} = ${dec(amount)}$.`,
+              `面积是 $${dec(value)} \\text{ ${to}}^2$。新单位更大，数值应该变小，确实变小了。反过来算：$${dec(value)} \\times ${dec(Q.of(f * f))} = ${dec(amount)}$。`,
+            ],
+            [
+              ...areaSlips(f, amount),
+              [
+                amount.div(Q.of(f * f * 10)),
+                `This divides by $${dec(Q.of(f * f * 10))}$, ten times $${f}^2$: a zero too many was counted in the squared factor.`,
+                `这里除以了 $${dec(Q.of(f * f * 10))}$，是 $${f}^2$ 的 $10$ 倍：平方后的系数多数了一个零。`,
+              ],
+            ],
+            { form: "decimal", unit: `${to}^2` },
+          );
         },
       ),
       kp(
@@ -580,27 +726,44 @@ export const convertingUnitsOfAreaToLargerUnits: TopicDef = {
           ] as const);
           const value = Q.of(rng.int(1, 60), rng.pick([1, 2, 4]));
           const amount = value.mul(Q.of(f * f));
-          return numberProblem({
-            prompt: t(
+          return worked(
+            [
               `A floor has an area of $${dec(amount)} \\text{ ${from}}^2$. What is its area in square ${toEn}?`,
               `一块地板的面积为 $${dec(amount)} \\text{ ${from}}^2$。它的面积是多少${toZh}？`,
-            ),
-            answer: value,
-            form: "decimal",
-            unit: `${to}^2`,
-            wrong: [amount.div(Q.of(f)), amount.mul(Q.of(f * f)), amount.div(Q.of(2 * f))],
-            solution: t(
-              `**Step 1: the size of the large square unit.** $1 \\text{ ${to}} = ${f} \\text{ ${from}}$, so a square $1$ ${to} on each side holds $${f}$ rows of $${f}$ small squares: $1 \\text{ ${to}}^2 = ${f}^2 = ${dec(Q.of(f * f))} \\text{ ${from}}^2$.\n\n**Step 2: divide.** Each large square uses $${dec(Q.of(f * f))}$ small ones, so count the groups:${steps(`${dec(amount)} \\div ${dec(Q.of(f * f))} = ${dec(value)}`)}The area is $${dec(value)} \\text{ ${to}}^2$.\n\n**Check.** Square ${toEn} are larger, so the number should get smaller, and it does. Going back: $${dec(value)} \\cdot ${dec(Q.of(f * f))} = ${dec(amount)}$.`,
-              `**第一步：大平方单位有多大。** $1 \\text{ ${to}} = ${f} \\text{ ${from}}$，所以边长 $1$ ${to} 的正方形里有 $${f}$ 行、每行 $${f}$ 个小正方形：$1 \\text{ ${to}}^2 = ${f}^2 = ${dec(Q.of(f * f))} \\text{ ${from}}^2$。\n\n**第二步：相除。** 每个大正方形要用 $${dec(Q.of(f * f))}$ 个小正方形，所以数一数有多少组：${steps(`${dec(amount)} \\div ${dec(Q.of(f * f))} = ${dec(value)}`)}面积是 $${dec(value)} \\text{ ${to}}^2$。\n\n**检验。** ${toZh}更大，数值应该变小，确实变小了。反过来算：$${dec(value)} \\cdot ${dec(Q.of(f * f))} = ${dec(amount)}$。`,
-            ),
-          });
+            ],
+            value,
+            areaWalk(from, to, f, amount, value),
+            [
+              `The area is $${dec(value)} \\text{ ${to}}^2$. Square ${toEn} are larger, so the number should get smaller, and it does. Going back: $${dec(value)} \\times ${dec(Q.of(f * f))} = ${dec(amount)}$.`,
+              `面积是 $${dec(value)} \\text{ ${to}}^2$。${toZh}更大，数值应该变小，确实变小了。反过来算：$${dec(value)} \\times ${dec(Q.of(f * f))} = ${dec(amount)}$。`,
+            ],
+            [
+              ...areaSlips(f, amount),
+              [
+                amount.div(Q.of(2 * f)),
+                `This divides by $2 \\times ${f} = ${2 * f}$; doubling the length factor is not squaring it, and $${f}^2 = ${f * f}$.`,
+                `这里除以了 $2 \\times ${f} = ${2 * f}$；把长度系数乘以 $2$ 不是平方，$${f}^2 = ${f * f}$。`,
+              ],
+            ],
+            { form: "decimal", unit: `${to}^2` },
+          );
         },
       ),
     ],
   ),
-  intro: t(
-    "Area counts unit squares, and a larger square unit is made of many smaller ones. A square meter is $100$ cm on each side, so it is filled by $100$ rows of $100$ square centimeters, $10{,}000$ in all, not $100$. So whenever a length factor is $f$, the area factor is $f^2$. To change an area to a larger square unit, divide by $f^2$: you are counting how many large squares the small ones make. The answer should be a smaller number, and multiplying it back by $f^2$ should return the area you started with.",
-    "面积数的是单位正方形，大的平方单位由许多小的平方单位组成。$1$ 平方米边长 $100$ cm，所以由 $100$ 行、每行 $100$ 个平方厘米铺满，一共 $10{,}000$ 个，而不是 $100$ 个。因此长度系数是 $f$ 时，面积系数就是 $f^2$。把面积换算成较大的平方单位，就除以 $f^2$：数一数这些小正方形能拼成多少个大正方形。答案应该是更小的数，再乘以 $f^2$ 应该回到原来的面积。",
+  intro: introduced(
+    [
+      "A tiler has covered a floor with $90{,}000$ tiles, each one square centimeter, and the shop prices flooring by the square meter. A square meter is $100$ cm on each side, so it is filled by $100$ rows of $100$ square centimeters, $10{,}000$ in all, not $100$.",
+      "一位铺砖工用 $90{,}000$ 块边长 $1$ 厘米的小砖铺满了一块地面，而商店按平方米给地板定价。$1$ 平方米边长 $100$ cm，所以由 $100$ 行、每行 $100$ 个平方厘米铺满，一共 $10{,}000$ 个，而不是 $100$ 个。",
+    ],
+    [
+      "$90{,}000 \\div 10{,}000 = 9 \\text{ m}^2$, a smaller number for the larger unit, and $9 \\times 10{,}000 = 90{,}000$ brings back the area.",
+      "$90{,}000 \\div 10{,}000 = 9 \\text{ m}^2$，单位更大，数值更小；$9 \\times 10{,}000 = 90{,}000$ 又回到原来的面积。",
+    ],
+    [
+      "change an area to a larger square unit by dividing by the square of the length factor, in metric and customary units, and check by multiplying back.",
+      "在公制和英制单位中，用长度系数的平方去除，把面积换算成较大的平方单位，并乘回去检验。",
+    ],
   ),
 };
 
