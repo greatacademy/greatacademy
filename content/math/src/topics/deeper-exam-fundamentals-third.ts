@@ -3,6 +3,7 @@
 import type { KnowledgePointDef } from "@ga/content";
 import { Q } from "@ga/subject-math";
 
+import { reasoned } from "../wrong-reasons.ts";
 import { choose, tableFigure } from "./early-grades-more-kit.ts";
 import { lesson, valued } from "./grade-6-kit.ts";
 import { chooseFilled, decimal, fraction, integer, signed, skill } from "./third-kit.ts";
@@ -101,8 +102,8 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
       "a-cost-with-a-unit-change",
       ["A cost with a unit change", "含单位换算的费用"],
       [
-        "Divide to get the rate for one item, multiply by the number of items, and then deal with the units. A cost in cents becomes a cost in dollars by dividing by 100.",
-        "先相除得到一件的单价，再乘件数，最后处理单位。以分计的费用除以 100 就变成以元计的费用。",
+        "Divide to get the rate for one item, multiply by the number of items, and then deal with the units. A cost in cents becomes a cost in dollars by dividing by 100.\n\n> **Watch out.** A larger unit holds many of the smaller ones, so the number of larger units is smaller: divide by the conversion factor, do not multiply. And the amount for one part is the total divided by the number of parts, not the other way around.",
+        "先相除得到一件的单价，再乘件数，最后处理单位。以分计的费用除以 100 就变成以元计的费用。\n\n> **注意。** 一个较大的单位包含许多较小的单位，所以换成较大单位后数目变小：要除以换算率，而不是乘以它。一个零件所需的量是总量除以零件数，不要颠倒。",
       ],
       (rng) => {
         const [a, b, c] = rng.sample(["a", "b", "c", "d", "k", "m", "n", "p", "q", "r", "s", "t"], 3) as [string, string, string];
@@ -113,17 +114,36 @@ export const deeperExamFundamentalsThirdPoints: Readonly<Record<string, readonly
             : per === 1000
               ? (["grams", "kilograms", "克", "千克"] as const)
               : (["seconds", "minutes", "秒", "分钟"] as const);
-        return chooseFilled(
-          rng,
+        return reasoned(
+          chooseFilled(
+            rng,
+            [
+              `It takes ${unit[0] === "cents" ? `$${a}$ cents to buy` : unit[0] === "grams" ? `$${a}$ grams of metal to make` : `$${a}$ seconds to make`} $${b}$ parts. At this rate, how many ${unit[1]} does it take for $${c}$ parts?`,
+              `做 $${b}$ 个零件需要 $${a}$ ${unit[2]}。按此比率，$${c}$ 个零件需要多少${unit[3]}？`,
+            ],
+            `\\frac{${a}${c}}{${per}${b}}`,
+            [`\\frac{${a}${c}}{${b}}`, `\\frac{${per}${a}${c}}{${b}}`, `\\frac{${b}${c}}{${per}${a}}`],
+            [
+              `**Step 1: Find the amount for one part.** One part takes $\\frac{${a}}{${b}}$ ${unit[0]}.\n\n**Step 2: Multiply by the number of parts.** $${c}$ parts take $\\frac{${a}${c}}{${b}}$ ${unit[0]}.\n\n**Step 3: Change the unit.** Every $${per}$ ${unit[0]} make $1$ in ${unit[1]}, so divide by $${per}$:\n\n$$\\frac{${a}${c}}{${b}} \\div ${per} = \\frac{${a}${c}}{${per}${b}}$$\n\n**Check.** Try $${a} = ${per}$ and $${b} = 1$, so that one part takes $${per}$ ${unit[0]}, which is $1$ when measured in ${unit[1]}: then $${c}$ parts take $${c}$ ${unit[1]}, and the expression gives $\\frac{${per}${c}}{${per}} = ${c}$.`,
+              `**第一步：求一个零件所需的量。** 一个零件需要 $\\frac{${a}}{${b}}$ ${unit[2]}。\n\n**第二步：乘以零件数。** $${c}$ 个零件需要 $\\frac{${a}${c}}{${b}}$ ${unit[2]}。\n\n**第三步：换算单位。** 一${unit[3]}等于 $${per}$ ${unit[2]}，所以除以 $${per}$：\n\n$$\\frac{${a}${c}}{${b}} \\div ${per} = \\frac{${a}${c}}{${per}${b}}$$\n\n**检验。** 取 $${a} = ${per}$、$${b} = 1$，即一个零件需要 $${per}$ ${unit[2]}，也就是一${unit[3]}：$${c}$ 个零件需要 $${c}$ ${unit[3]}，而代数式给出 $\\frac{${per}${c}}{${per}} = ${c}$。`,
+            ],
+          ),
           [
-            `It takes ${unit[0] === "cents" ? `$${a}$ cents to buy` : unit[0] === "grams" ? `$${a}$ grams of metal to make` : `$${a}$ seconds to make`} $${b}$ parts. At this rate, how many ${unit[1]} does it take for $${c}$ parts?`,
-            `做 $${b}$ 个零件需要 $${a}$ ${unit[2]}。按此比率，$${c}$ 个零件需要多少${unit[3]}？`,
-          ],
-          `\\frac{${a}${c}}{${per}${b}}`,
-          [`\\frac{${a}${c}}{${b}}`, `\\frac{${per}${a}${c}}{${b}}`, `\\frac{${b}${c}}{${per}${a}}`],
-          [
-            `One part takes $\\frac{${a}}{${b}}$ ${unit[0]}, so $${c}$ parts take $\\frac{${a}${c}}{${b}}$, and dividing by ${per} changes the unit.`,
-            `一个零件需要 $\\frac{${a}}{${b}}$ ${unit[2]}，$${c}$ 个需要 $\\frac{${a}${c}}{${b}}$，除以 ${per} 就换了单位。`,
+            [
+              `$\\frac{${a}${c}}{${b}}$`,
+              `This is the amount in ${unit[0]}. It still has to be divided by $${per}$ to give ${unit[1]}.`,
+              `这是以${unit[2]}为单位的量，还要除以 $${per}$ 才换成${unit[3]}。`,
+            ],
+            [
+              `$\\frac{${per}${a}${c}}{${b}}$`,
+              `This multiplies by $${per}$ instead of dividing. There are fewer ${unit[1]} than ${unit[0]}.`,
+              `这里乘以了 $${per}$，而不是除以。换成${unit[3]}后数目应当变小。`,
+            ],
+            [
+              `$\\frac{${b}${c}}{${per}${a}}$`,
+              `This uses $\\frac{${b}}{${a}}$, the parts per one of the ${unit[0]}, instead of the amount for one part, $\\frac{${a}}{${b}}$.`,
+              `这里用的是 $\\frac{${b}}{${a}}$，即每${unit[2]}做的零件数，而不是一个零件所需的量 $\\frac{${a}}{${b}}$。`,
+            ],
           ],
         );
       },

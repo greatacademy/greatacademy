@@ -39,21 +39,49 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "an-isosceles-triangle-from-its-perimeter",
       ["An isosceles triangle from its perimeter", "由周长求等腰三角形"],
       [
-        "An isosceles triangle has two equal sides, so the expression for a leg is counted twice in the perimeter. Adding the base gives one linear equation for the unknown.",
-        "等腰三角形有两条相等的边，所以腰的式子在周长中算两次。再加上底，就得到关于未知数的一个一次方程。",
+        "An isosceles triangle has two equal sides, so the expression for a leg is counted twice in the perimeter. Adding the base gives one linear equation for the unknown.\n\n> **Watch out.** Both legs carry the added constant, so it appears twice in the perimeter. The sides are not all equal, so dividing the perimeter by $3$ does not give $x$, and $x$ is the base, not a leg.",
+        "等腰三角形有两条相等的边，所以腰的式子在周长中算两次。再加上底，就得到关于未知数的一个一次方程。\n\n> **注意。** 两条腰都带着所加的常数，所以它在周长中出现两次。三条边并不都相等，所以周长除以 $3$ 得不到 $x$；而且 $x$ 是底，不是腰。",
       ],
       (rng) => {
         const x = rng.int(3, 40);
         const a = rng.int(1, 15);
         const p = 3 * x + 2 * a;
-        return integer(
+        const slips: readonly (readonly [number, string, string])[] = [
+          [
+            x + a,
+            `This is the length of each equal side, $x + ${a}$. The question asks for the base $x$.`,
+            `这是每条腰的长 $x + ${a}$。题目问的是底 $x$。`,
+          ],
+          [
+            Math.floor(p / 3),
+            `This divides the perimeter by $3$ as if all three sides were equal. The legs are each $${a}$ longer than the base.`,
+            `这里把周长除以 $3$，好像三条边都相等。实际上每条腰都比底长 $${a}$。`,
+          ],
+          [
+            Math.floor((p - a) / 2),
+            `This subtracts $${a}$ only once and divides by $2$. The perimeter is $3x + ${2 * a}$, so subtract $${2 * a}$ and divide by $3$.`,
+            `这里只减去了一个 $${a}$，又除以 $2$。周长是 $3x + ${2 * a}$，应减去 $${2 * a}$ 再除以 $3$。`,
+          ],
+        ];
+        const kept = slips.filter(([v], i) => v !== x && slips.findIndex(([w]) => w === v) === i);
+        for (let k = 1; kept.length < 3; k++)
+          if (!kept.some(([v]) => v === x + k))
+            kept.push([
+              x + k,
+              `With $x = ${x + k}$ the perimeter would be $${p + 3 * k}$, not $${p}$.`,
+              `若 $x = ${x + k}$，周长是 $${p + 3 * k}$，而不是 $${p}$。`,
+            ]);
+        return integerWhy(
           [
             `The base of an isosceles triangle is $x$, each equal side is $x + ${a}$, and the perimeter is ${p}. What is $x$?`,
             `等腰三角形的底是 $x$，每条腰是 $x + ${a}$，周长是 ${p}。$x$ 是多少？`,
           ],
           x,
-          [x + a, Math.floor(p / 3), Math.floor((p - a) / 2)],
-          [`$3x + ${2 * a} = ${p}$ gives $x = ${x}$.`, `$3x + ${2 * a} = ${p}$，得 $x = ${x}$。`],
+          kept,
+          [
+            `**Step 1: Add the three sides.** The perimeter is the base plus two equal sides:\n\n$$x + 2(x + ${a}) = 3x + ${2 * a} = ${p}$$\n\n**Step 2: Solve.** Subtract $${2 * a}$ and divide by $3$:\n\n$$3x = ${p - 2 * a}, \\quad x = ${x}$$\n\n**Check.** The sides are $${x}$, $${x + a}$ and $${x + a}$, and $${x} + ${x + a} + ${x + a} = ${p}$.`,
+            `**第一步：把三条边相加。** 周长等于底加上两条相等的腰：\n\n$$x + 2(x + ${a}) = 3x + ${2 * a} = ${p}$$\n\n**第二步：求解。** 减去 $${2 * a}$ 再除以 $3$：\n\n$$3x = ${p - 2 * a}, \\quad x = ${x}$$\n\n**检验。** 三条边是 $${x}$、$${x + a}$ 和 $${x + a}$，而 $${x} + ${x + a} + ${x + a} = ${p}$。`,
+          ],
         );
       },
     ),
@@ -190,21 +218,65 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
       "the-next-entry-from-the-pattern",
       ["The next entry from the pattern", "由规律求下一项"],
       [
-        "Constant second differences mark a quadratic, while a constant ratio marks an exponential. Once the pattern is identified, it extends the table by one more entry without needing the whole formula.",
-        "二阶差分恒定说明是二次函数，比值恒定说明是指数函数。识别规律之后，不需要完整公式就能把表格再延伸一项。",
+        "Constant second differences mark a quadratic, while a constant ratio marks an exponential. Once the pattern is identified, it extends the table by one more entry without needing the whole formula.\n\n> **Watch out.** For a quadratic the next difference is the last difference plus the second difference, not the last difference again. For an exponential multiply the last entry by the ratio; adding the last difference treats the data as linear.",
+        "二阶差分恒定说明是二次函数，比值恒定说明是指数函数。识别规律之后，不需要完整公式就能把表格再延伸一项。\n\n> **注意。** 对二次函数，下一个差等于最后一个差加上二阶差分，而不是再用一次最后一个差。对指数函数，要把最后一项乘以比值；加上最后一个差就把数据当成一次的了。",
       ],
       (rng) => {
         const expo = rng.bool();
         const xs = [0, 1, 2, 3];
+        /** fill keeps the distinct wrong values other than the answer and adds nearby ones until there are three. */
+        const fill = (
+          answer: number,
+          slips: readonly (readonly [number, string, string])[],
+          near: (v: number) => readonly [string, string],
+        ) => {
+          const kept = slips.filter(([v], i) => v !== answer && slips.findIndex(([w]) => w === v) === i);
+          for (let k = 1; kept.length < 3; k++) if (!kept.some(([v]) => v === answer + k)) kept.push([answer + k, ...near(answer + k)]);
+          return kept;
+        };
         if (expo) {
           const a = rng.int(1, 9);
           const b = rng.int(2, 5);
           const ys = xs.map((x) => a * b ** x);
-          return integer(
+          const last = a * b ** 3;
+          const answer = a * b ** 4;
+          const notTimes = (v: number) =>
+            [
+              `This is not $${b}$ times the last entry: $${last} \\times ${b} = ${answer}$, not $${v}$.`,
+              `这不是最后一项的 $${b}$ 倍：$${last} \\times ${b} = ${answer}$，而不是 $${v}$。`,
+            ] as const;
+          return integerWhy(
             [`What is $f(4)$ if the table follows its pattern? ${table(xs, ys)}`, `如果表格符合它的规律，$f(4)$ 是多少？${table(xs, ys)}`],
-            a * b ** 4,
-            [a * b ** 3 + (a * b ** 3 - a * b ** 2), a * b ** 3 + a, a * b ** 3 * 2 === a * b ** 4 ? a * b ** 4 + 1 : a * b ** 3 * 2],
-            [`Each entry is ${b} times the one before.`, `每一项是前一项的 ${b} 倍。`],
+            answer,
+            fill(
+              answer,
+              [
+                [
+                  last + (last - a * b ** 2),
+                  `This adds the last difference, $${last - a * b ** 2}$, again, as if the data were linear. Each entry is $${b}$ times the one before.`,
+                  `这里又加了一次最后一个差 $${last - a * b ** 2}$，好像数据是一次的。实际上每一项是前一项的 $${b}$ 倍。`,
+                ],
+                [
+                  last + a,
+                  `This adds the first entry, $${a}$, to the last one. Each entry is $${b}$ times the one before.`,
+                  `这里把第一项 $${a}$ 加到了最后一项上。实际上每一项是前一项的 $${b}$ 倍。`,
+                ],
+                [
+                  last * 2 === answer ? answer + 1 : last * 2,
+                  ...(last * 2 === answer
+                    ? notTimes(answer + 1)
+                    : ([
+                        `This doubles the last entry, but the ratio is $${b}$, not $2$.`,
+                        `这里把最后一项乘以了 $2$，但比值是 $${b}$，不是 $2$。`,
+                      ] as const)),
+                ],
+              ],
+              notTimes,
+            ),
+            [
+              `**Step 1: Find the ratio.** Each entry is $${b}$ times the one before: $\\frac{${ys[1]}}{${ys[0]}} = ${b}$, and so on along the table.\n\n**Step 2: Multiply the last entry by the ratio.**\n\n$$f(4) = ${last} \\times ${b} = ${answer}$$\n\n**Check.** Starting from $f(0) = ${a}$ and multiplying by $${b}$ four times gives $${a === 1 ? "" : `${a} \\times `}${b}^{4} = ${answer}$.`,
+              `**第一步：求比值。** 每一项都是前一项的 $${b}$ 倍：$\\frac{${ys[1]}}{${ys[0]}} = ${b}$，表中其余各项也一样。\n\n**第二步：把最后一项乘以比值。**\n\n$$f(4) = ${last} \\times ${b} = ${answer}$$\n\n**检验。** 从 $f(0) = ${a}$ 开始乘以 $${b}$ 四次，得 $${a === 1 ? "" : `${a} \\times `}${b}^{4} = ${answer}$。`,
+            ],
           );
         }
         const a = rng.int(1, 5);
@@ -212,16 +284,45 @@ export const deeperExamFundamentalsThird2Points: Readonly<Record<string, readonl
         const c = rng.int(-9, 9);
         const ys = xs.map((x) => a * x * x + b * x + c);
         const d = (ys[3] as number) - (ys[2] as number);
-        return integer(
+        const y3 = ys[3] as number;
+        const answer = 16 * a + 4 * b + c;
+        const next = d + 2 * a;
+        const diffs = ys.slice(1).map((y, i) => y - (ys[i] as number));
+        const wrongDiff = (v: number) =>
+          [
+            `This makes the next difference $${v - y3}$, but it must be $${paren(d)} + ${2 * a} = ${next}$.`,
+            `这样下一个差是 $${v - y3}$，但它应当是 $${paren(d)} + ${2 * a} = ${next}$。`,
+          ] as const;
+        return integerWhy(
           [
             `The table shows values of a quadratic function $f$. What is $f(4)$? ${table(xs, ys)}`,
             `表格给出二次函数 $f$ 的一些值。$f(4)$ 是多少？${table(xs, ys)}`,
           ],
-          16 * a + 4 * b + c,
-          [(ys[3] as number) + d, (ys[3] as number) + 2 * d, (ys[3] as number) + d + a],
+          answer,
+          fill(
+            answer,
+            [
+              [
+                y3 + d,
+                `This repeats the last difference, $${d}$, as if the data were linear. The differences grow by $${2 * a}$ each time.`,
+                `这里重复了最后一个差 $${d}$，好像数据是一次的。差每次增加 $${2 * a}$。`,
+              ],
+              [
+                y3 + 2 * d,
+                `This doubles the last difference. The next difference is the last one plus the second difference, $${2 * a}$.`,
+                `这里把最后一个差乘以了 $2$。下一个差等于最后一个差加上二阶差分 $${2 * a}$。`,
+              ],
+              [
+                y3 + d + a,
+                `This adds $${a}$ to the last difference. The second difference is $${2 * a}$.`,
+                `这里给最后一个差加上了 $${a}$。二阶差分是 $${2 * a}$。`,
+              ],
+            ],
+            wrongDiff,
+          ),
           [
-            `The second differences are all $${2 * a}$, so the next difference is $${d + 2 * a}$. Adding it to the last value $${ys[3] as number}$ gives $${16 * a + 4 * b + c}$.`,
-            `二阶差分都是 $${2 * a}$，所以下一个差是 $${d + 2 * a}$。把它加到最后一个值 $${ys[3] as number}$ 上得到 $${16 * a + 4 * b + c}$。`,
+            `**Step 1: Find the differences.** The outputs change by ${diffs.map((v) => `$${v}$`).join(", ")}, and these differences grow by $${2 * a}$ each time.\n\n**Step 2: Extend the pattern.** The next difference is $${paren(d)} + ${2 * a} = ${next}$, so\n\n$$f(4) = ${y3}${signed(next)} = ${answer}$$\n\n**Check.** With $f(4) = ${answer}$ the last difference is $${answer} - ${paren(y3)} = ${next}$, and $${next} - ${paren(d)} = ${2 * a}$, the same second difference.`,
+            `**第一步：求差。** 函数值依次变化 ${diffs.map((v) => `$${v}$`).join("、")}，这些差每次增加 $${2 * a}$。\n\n**第二步：延续规律。** 下一个差是 $${paren(d)} + ${2 * a} = ${next}$，所以\n\n$$f(4) = ${y3}${signed(next)} = ${answer}$$\n\n**检验。** 当 $f(4) = ${answer}$ 时，最后一个差是 $${answer} - ${paren(y3)} = ${next}$，而 $${next} - ${paren(d)} = ${2 * a}$，二阶差分不变。`,
           ],
         );
       },
