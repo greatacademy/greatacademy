@@ -525,6 +525,7 @@ export function gaokaoCourse(required: CourseDef, selective: CourseDef): CourseD
       "高考语文的练习，依据高中课标学业质量水平 4：必修和选择性必修课程的单元，然后是成语辨析、情景式默写、文言字词、病句和修辞手法、由 AI 评判的语段补写和句子改写，七至十一年级的内容像试卷一样混在一起，信息类和文学类文本阅读以及古代诗歌阅读（简答由 AI 评判），以及同样由 AI 评判的作文。本课程不教新知识：它自己的主题一开始就是练习。用中文讲解。",
     ),
     group: examGroup,
+    explanationLocale: "zh-CN",
     buildsOn: [...(required.buildsOn ?? [])],
     units: [
       ...required.units,

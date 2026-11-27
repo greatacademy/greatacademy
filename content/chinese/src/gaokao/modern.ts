@@ -235,8 +235,8 @@ export function modernTopics(spec: ModernSpec): readonly [TopicDef, TopicDef] {
       title: spec.title,
       summary: spec.summary,
       intro: t(
-        `${spec.summary.en} Take 《${first.title}》: asked **${asked.ask}**, the right option is ${zhQuote(asked.right)}; it ${where.en}.\n\nThe first knowledge point is ${spec.understanding.title.en}; the second is ${spec.analysis.title.en}. In both, every option is taken back to the passage.`,
-        `${spec.summary["zh-CN"]}比如《${first.title}》问“${asked.ask}”，正确选项是${zhQuote(asked.right)}，它${where["zh-CN"]}。\n\n第一个知识点是${spec.understanding.title["zh-CN"]}，第二个是${spec.analysis.title["zh-CN"]}。两者都要把每个选项带回原文核对。`,
+        `A wrong option of the paper usually differs from the passage in one small point: a word swapped for another, a claim stretched further than the passage goes, a cause and its effect turned round, or something the passage never says taken as said. Take 《${first.title}》: asked **${asked.ask}**, the right option is ${zhQuote(asked.right)}; it ${where.en}.\n\nThe first knowledge point is ${spec.understanding.title.en}; the second is ${spec.analysis.title.en}. In both, every option is taken back to the passage.`,
+        `试卷的错误选项往往只和原文差一点：换了一个词，说得比原文更宽，把因果说反了，或者把文章没说的当成说了。比如《${first.title}》问“${asked.ask}”，正确选项是${zhQuote(asked.right)}，它${where["zh-CN"]}。\n\n第一个知识点是${spec.understanding.title["zh-CN"]}，第二个是${spec.analysis.title["zh-CN"]}。两者都要把每个选项带回原文核对。`,
       ),
       prerequisites: [...spec.prerequisites],
       encompasses: [],
@@ -253,8 +253,8 @@ export function modernTopics(spec: ModernSpec): readonly [TopicDef, TopicDef] {
       title: spec.answersTitle,
       summary: spec.answersSummary,
       intro: t(
-        `${spec.answersSummary.en} Take 《${first.title}》, asked **${answered.ask}**. One good answer:\n\n${quote(answered.model)}\n\nThe one knowledge point is ${spec.answers.title.en}.`,
-        `${spec.answersSummary["zh-CN"]}比如《${first.title}》问“${answered.ask}”，一个好的答案是：\n\n${quote(answered.model)}\n\n本主题只有一个知识点：${spec.answers.title["zh-CN"]}。`,
+        `A short answer is marked point by point. First see what the question asks for, then find the sentences of the passage that answer it, and put each point in a sentence of your own; a device named without what it does earns nothing. Take 《${first.title}》, asked **${answered.ask}**. One good answer:\n\n${quote(answered.model)}\n\nThe one knowledge point is ${spec.answers.title.en}.`,
+        `简答题按要点给分。先看清题目问的是什么，再到原文里找出回答它的句子，每个要点用自己的话写成一句；只说出手法、不说它的作用，不得分。比如《${first.title}》问“${answered.ask}”，一个好的答案是：\n\n${quote(answered.model)}\n\n本主题只有一个知识点：${spec.answers.title["zh-CN"]}。`,
       ),
       prerequisites: [reading],
       encompasses: [],
