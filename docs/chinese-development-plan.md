@@ -186,13 +186,15 @@ Stages 1 to 6 built every course; this stage makes them teach a learner who work
 
 The milestones close what was found, in the order of the harm to a learner alone. Each is checked by a test or the audit over every course, not over the courses reviewed.
 
-### C7.1 Bold in Chinese Text (S)
+### C7.1 Bold in Chinese Text (S, done)
 
 **Found.** Bold that closes after Chinese punctuation and runs straight on into a character, as in `**第一步：找到调号。**kuì 的调号`, shows its asterisks: `marked` follows the CommonMark rule that such a `**` cannot close. About 230 places in the Chinese content and about 1,270 in the Chinese of mathematics are hit, in solutions and in the feedback on a wrong answer; English text, with its spaces, is not.
 
 **Build.** One rule for both renderers, `apps/web/src/components/Markdown.tsx` and `apps/nsh/lib/content.ts`, that closes emphasis next to CJK characters and punctuation; no content changes.
 
 **Done when.** A test renders `**第一步。**文字` and `**检验。** 文字` as bold in both apps, and a scan of every rendered solution and feedback of every subject finds no `**` left.
+
+**Done.** Both renderers take the rule `cjkEmphasis`: bold and italics that hold or touch CJK close as their author meant, as do bold around a lone punctuation mark (`noon**.**`) and bold inside italics (`*big**ger** than*`), which `marked` also left open; text without these is rendered as before. The tests are `apps/web/src/components/Markdown.test.tsx` and `apps/nsh/lib/content.test.ts`, and `Markdown.content.test.ts` renders every text of every topic and of its problems at seeds 1 to 3, in all three subjects, and finds no `**`. One English text was missing the asterisk that closes its italics and was corrected.
 
 ### C7.2 Feedback That Is Wrong (M)
 
