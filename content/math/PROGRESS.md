@@ -295,6 +295,7 @@ Stages 4 and 5 were reopened on 2026-11-25 and are written by whoever coordinate
 | `sat-fundamentals-advanced.ts`, `sat-fundamentals-algebra.ts` | 38 | done | coordinator, helper B | SAT fundamentals of algebra and advanced math, with walked solutions ending in a check and explained wrong answers, and their third points in `deeper-exam-fundamentals-third.ts` and `deeper-exam-fundamentals-third-2.ts` through new helpers in `third-kit.ts` |
 | `sat-fundamentals-geometry.ts`, `sat-fundamentals-data.ts`, `grade-6-8-foundations.ts`, `outline-gaps.ts`, `sat-prep-data.ts` | 13 | done | coordinator, helper B | SAT fundamentals of geometry and data, with walked solutions ending in a check and explained wrong answers, and their third points in `deeper-exam-fundamentals-third-2.ts`; 21 more wait on their third points in `deeper-exam-fundamentals-third.ts` |
 | `act-fundamentals-*.ts`, `act-geometry-data.ts`, `act-number-algebra.ts`, `deeper-exam-fundamentals-third.ts` | 68 | done | coordinator, helpers A and B | ACT fundamentals and the SAT topics whose third points are in `deeper-exam-fundamentals-third.ts`, with walked solutions ending in a check and explained wrong answers; the topics whose third points are in `deeper-exam-fundamentals-third-2.ts` follow |
+| `deeper-exam-fundamentals-third-2.ts` | 46 | done | coordinator, helpers A and B | The third points of the ACT fundamentals topics, with callouts, walked solutions ending in a check and explained wrong answers |
 
 ## Open Gaps
 
