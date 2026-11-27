@@ -211,13 +211,15 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Done.** A reason states a role only where the list of grammar words, `grammar-usage.ts`, gives the word's class, and a class that a word has only in some sentences (a direction, a joining word, a preposition, a place word, a helping verb) is never stated out of its sentence; elsewhere the reason says where the piece stands and quotes the topic's own rule of order. So 白, 所, 叫, 去 and 只好 are no longer called objects or verbs, 不是 and 就是 are explained by the negation or adverb in front, a 呢 that ends a statement is read as one, and a word kept whole is said to stay together in that sentence. The Check line of every word and gap knowledge point puts the word, in bold, into the sentence. 繁体字 is defined as the forms not simplified. `content/chinese/src/feedback.test.ts` samples every topic of every course at seeds 0 to 99 and fails on any phrasing of a guessed role and on a Check line with a gloss in brackets; `level-1/grammar-reasons.test.ts` tests the rules. The 175,000 reasons of levels 1 to 9 were listed, grouped by shape and read by shape with samples of each; the 12,700 word and character definitions were read in full, and the 28 that said something false were corrected: among them 抗生素 as a drug against inflammation, 流星 as a star, 甲骨文 as carved on bone alone, 点球 from twelve metres, 蚯蚓 as a mollusc, 酿 as making honey, and three English glosses (冷战, 教养, 养老) that did not match their Chinese definitions.
 
-### C7.3 Answers That Are Not Unique (S)
+### C7.3 Answers That Are Not Unique (S, done)
 
 **Found.** Some questions mark a right answer wrong: （tā）们 accepts only one of 他, 她 and 它, and in one run its solution speaks of 她们 while the answer is 他; `gaokao-language-sound` marks the acceptable sentence with 欣赏鸟鸣 as faulty; 百年＿＿ accepts 名校 but not 学堂.
 
 **Build.** Gaps whose context admits several characters or words either accept them all or are given context that admits one; every item of the language-use topics is read for a second right answer.
 
 **Done when.** A test over the gap generators finds no gap that a second option of the same set fills correctly, and the solution names the answer the checker expects.
+
+**Done.** A character gap is keyed by its answer as well as its pinyin, so （tā）们 explains the character it asks for, and no character that makes a taught word of the same reading is offered against it. Where a word or idiom gap admits another word of its batch, that word is declared for the sentence (the last field of its clue, or the near words of an HSK word) and is never offered there; where too few words would be left, the sentence is rewritten so only one fits, as for 悲伤 and 差强人意. The 欣赏鸟鸣 item now pairs 观赏 with 聆听, and the reported question 他问我今天去不去图书馆 no longer offers the acceptable quoted form as wrong. `content/chinese/src/gaps.test.ts` samples every knowledge point of every topic at seeds 0 to 99 and fails when one gap is offered with another of its own answers, when a character gap offers a homophone that makes a taught word, and when the solution does not name the expected answer. Every gap of the word, idiom, HSK, gaokao and language-use topics, with the extra option of each harder variant, was read for a second right answer, and each one found was removed.
 
 ### C7.4 Options That Give the Answer Away (M)
 
