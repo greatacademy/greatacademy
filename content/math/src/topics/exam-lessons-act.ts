@@ -1564,6 +1564,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-a-function-in-context": {
+    intro: t(
+      "Renting a bike for $h$ hours costs $C(h) = 20 + 12h$ dollars. For $5$ hours, put $5$ in place of $h$: $C(5) = 20 + 12(5) = 80$.\n\nCheck: $80 - 20 = 60$, which is $12$ dollars for each of the $5$ hours.\n\nIn this lesson we evaluate functions that describe real situations and read what the outputs mean.",
+      "租一辆自行车 $h$ 小时的费用是 $C(h) = 20 + 12h$ 美元。租 $5$ 小时，用 $5$ 代替 $h$：$C(5) = 20 + 12(5) = 80$。\n\n检验：$80 - 20 = 60$，正是 $5$ 小时每小时 $12$ 美元。\n\n本课我们计算描述实际情境的函数，并解读输出的含义。",
+    ),
+    watch: t(
+      "Multiply before adding: $C(5) = 20 + 12(5) = 80$, not $(20 + 12) \\cdot 5 = 160$.",
+      "先乘后加：$C(5) = 20 + 12(5) = 80$，不是 $(20 + 12) \\cdot 5 = 160$。",
+    ),
+    hardWatch: t(
+      "An increase is a difference of two outputs: from $5$ to $8$ hours the cost rises by $C(8) - C(5) = 116 - 80 = 36$, which is $12 \\cdot 3$; it is not $C(3) = 56$.",
+      "增加量是两个输出之差：从 $5$ 小时到 $8$ 小时，费用增加 $C(8) - C(5) = 116 - 80 = 36$，即 $12 \\cdot 3$；不是 $C(3) = 56$。",
+    ),
     tip: t(
       "The number in parentheses replaces the variable everywhere in the rule. Multiply first, then add the fixed part. For a fee given by $C(t) = 10 + 3t$: $C(5) = 10 + 15 = 25$. Here the $10$ is the starting charge and the $3$ the charge per unit, so do not combine them before multiplying.",
       "括号里的数替换规则中所有的变量。先乘，再加固定部分。费用为 $C(t) = 10 + 3t$ 时：$C(5) = 10 + 15 = 25$。这里 $10$ 是起始费用，$3$ 是每单位的费用，所以不要在相乘之前把它们合并。",
@@ -1574,6 +1586,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-a-multivariable-function": {
+    intro: t(
+      "For $f(x, y) = 3x + 2y$, the first number goes in for $x$ and the second for $y$: $f(4, 5) = 3(4) + 2(5) = 22$.\n\nCheck: $22 - 3(4) = 10$, which is $2(5)$.\n\nIn this lesson we evaluate functions of two variables by putting each value in its own place.",
+      "对 $f(x, y) = 3x + 2y$，第一个数代入 $x$，第二个数代入 $y$：$f(4, 5) = 3(4) + 2(5) = 22$。\n\n检验：$22 - 3(4) = 10$，正是 $2(5)$。\n\n本课我们计算二元函数的值，把每个值代入各自的位置。",
+    ),
+    watch: t(
+      "Keep the order of the pair: $f(4, 5) = 22$, while swapping the values gives $f(5, 4) = 15 + 8 = 23$.",
+      "保持数对的顺序：$f(4, 5) = 22$，而把两个值交换得到 $f(5, 4) = 15 + 8 = 23$。",
+    ),
+    hardWatch: t(
+      "The middle term uses both values at once: for $f(x, y) = x^2 - 3xy + y^2$, $f(4, 2) = 16 - 3(4)(2) + 4 = 16 - 24 + 4 = -4$.",
+      "中间一项同时用到两个值：对 $f(x, y) = x^2 - 3xy + y^2$，$f(4, 2) = 16 - 3(4)(2) + 4 = 16 - 24 + 4 = -4$。",
+    ),
     tip: t(
       "The order of the inputs tells you which variable gets each number: the first goes to $x$, the second to $y$. Keep negatives in parentheses. For $f(x, y) = 3x - 2y$: $f(2, -5) = 6 + 10 = 16$. Swapping the inputs changes the value, and this mix-up is a likely wrong option.",
       "输入的顺序决定每个数给哪个变量：第一个给 $x$，第二个给 $y$。负数要加括号。对 $f(x, y) = 3x - 2y$：$f(2, -5) = 6 + 10 = 16$。交换输入会改变结果，这种混淆很可能就是错误选项。",
@@ -1584,6 +1608,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-performing-operations-on-functions": {
+    intro: t(
+      "If $f(x) = 2x + 5$ and $g(x) = 3x - 1$, then $(f + g)(x) = (2x + 5) + (3x - 1) = 5x + 4$.\n\nCheck: at $x = 1$, $f(1) + g(1) = 7 + 2 = 9$, and $5(1) + 4 = 9$.\n\nIn this lesson we add, subtract and multiply functions, as expressions and at a given input.",
+      "若 $f(x) = 2x + 5$，$g(x) = 3x - 1$，则 $(f + g)(x) = (2x + 5) + (3x - 1) = 5x + 4$。\n\n检验：在 $x = 1$ 处，$f(1) + g(1) = 7 + 2 = 9$，而 $5(1) + 4 = 9$。\n\n本课我们对函数做加、减、乘运算，既写成式子，也在给定输入处求值。",
+    ),
+    watch: t(
+      "Adding functions adds like terms: $2x + 3x = 5x$, not $6x$; and in $f - g$ the minus sign reaches every term of $g$.",
+      "函数相加就是合并同类项：$2x + 3x = 5x$，不是 $6x$；而在 $f - g$ 中，减号作用于 $g$ 的每一项。",
+    ),
+    hardWatch: t(
+      "$(fg)(2)$ is a product of outputs: $f(2) = 9$ and $g(2) = 5$, so $(fg)(2) = 45$; adding them would give $14$.",
+      "$(fg)(2)$ 是输出的乘积：$f(2) = 9$，$g(2) = 5$，所以 $(fg)(2) = 45$；把它们相加会得到 $14$。",
+    ),
     tip: t(
       "The notation $(f + g)(x)$ means $f(x) + g(x)$. Add the two rules and combine like terms: $x$ terms together and constants together. With $f(x) = 2x + 1$ and $g(x) = 5x - 4$, the sum is $7x - 3$. Carry each constant's own sign into the addition.",
       "记号 $(f + g)(x)$ 表示 $f(x) + g(x)$。把两个规则相加并合并同类项：$x$ 项合在一起，常数合在一起。$f(x) = 2x + 1$，$g(x) = 5x - 4$ 时，和为 $7x - 3$。每个常数都要带着自己的符号相加。",
@@ -1594,6 +1630,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-composing-functions-algebraically": {
+    intro: t(
+      "If $f(x) = x^2$ and $g(x) = 2x + 3$, then $f(g(x))$ puts the whole of $g(x)$ into $f$: $f(g(x)) = (2x + 3)^2 = 4x^2 + 12x + 9$.\n\nCheck: at $x = 1$, $g(1) = 5$ and $f(5) = 25$, and $4 + 12 + 9 = 25$.\n\nIn this lesson we write a composition of two functions as one expression.",
+      "若 $f(x) = x^2$，$g(x) = 2x + 3$，则 $f(g(x))$ 把整个 $g(x)$ 代入 $f$：$f(g(x)) = (2x + 3)^2 = 4x^2 + 12x + 9$。\n\n检验：在 $x = 1$ 处，$g(1) = 5$，$f(5) = 25$，而 $4 + 12 + 9 = 25$。\n\n本课我们把两个函数的复合写成一个式子。",
+    ),
+    watch: t(
+      "Square the whole binomial: $(2x + 3)^2 = 4x^2 + 12x + 9$, not $4x^2 + 9$; the middle term $12x$ is easy to lose.",
+      "对整个二项式平方：$(2x + 3)^2 = 4x^2 + 12x + 9$，不是 $4x^2 + 9$；中间项 $12x$ 容易漏掉。",
+    ),
+    hardWatch: t(
+      "The inner function goes in first: with $f(x) = 2x + 5$ and $g(x) = x^2 + 1$, $f(g(x)) = 2(x^2 + 1) + 5 = 2x^2 + 7$; at $x = 2$, $g(2) = 5$ and $f(5) = 15 = 2(4) + 7$. The order $g(f(x))$ would square $2x + 5$ instead.",
+      "内层函数先代入：$f(x) = 2x + 5$，$g(x) = x^2 + 1$ 时，$f(g(x)) = 2(x^2 + 1) + 5 = 2x^2 + 7$；在 $x = 2$ 处，$g(2) = 5$，$f(5) = 15 = 2(4) + 7$。反过来的 $g(f(x))$ 则是对 $2x + 5$ 平方。",
+    ),
     tip: t(
       "In $f(g(x))$, the inner rule goes in wherever $f$ has an $x$. If $f(x) = x^2$ and $g(x) = 2x + 3$, then $f(g(x)) = (2x + 3)^2$. Writing $2x^2 + 3$ is the composition in the opposite order, so check which function is on the outside.",
       "在 $f(g(x))$ 中，内层规则要放到 $f$ 中每个 $x$ 的位置上。若 $f(x) = x^2$，$g(x) = 2x + 3$，则 $f(g(x)) = (2x + 3)^2$。写成 $2x^2 + 3$ 是相反顺序的复合，所以要看清哪个函数在外层。",
@@ -1604,6 +1652,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-an-inverse-function": {
+    intro: t(
+      "If $f(x) = 3x + 4$, then $f^{-1}(19)$ is the input that $f$ sends to $19$: $3x + 4 = 19$ gives $x = 5$.\n\nCheck: $f(5) = 3(5) + 4 = 19$.\n\nIn this lesson we find values of an inverse function and write the inverse as an expression.",
+      "若 $f(x) = 3x + 4$，则 $f^{-1}(19)$ 是被 $f$ 送到 $19$ 的那个输入：由 $3x + 4 = 19$ 得 $x = 5$。\n\n检验：$f(5) = 3(5) + 4 = 19$。\n\n本课我们求反函数的值，并把反函数写成式子。",
+    ),
+    watch: t(
+      "$f^{-1}(19)$ is not $f(19) = 61$ and not $\\frac{1}{f(19)}$; it answers the question which input gives $19$.",
+      "$f^{-1}(19)$ 不是 $f(19) = 61$，也不是 $\\frac{1}{f(19)}$；它回答的是哪个输入得到 $19$。",
+    ),
+    hardWatch: t(
+      "Undo the steps in reverse order: $f$ multiplies by $3$ and then adds $4$, so $f^{-1}(x) = \\frac{x - 4}{3}$, not $3x - 4$ and not $\\frac{x}{3} - 4$. Check: $f^{-1}(19) = \\frac{15}{3} = 5$.",
+      "按相反的顺序撤销各步：$f$ 先乘 $3$ 再加 $4$，所以 $f^{-1}(x) = \\frac{x - 4}{3}$，不是 $3x - 4$，也不是 $\\frac{x}{3} - 4$。检验：$f^{-1}(19) = \\frac{15}{3} = 5$。",
+    ),
     tip: t(
       "The value $f^{-1}(b)$ is the input that makes $f$ output $b$. So set $f(x) = b$ and solve, without first finding the inverse's formula. For $f(x) = 3x + 2$: $3x + 2 = 14$ gives $x = 4$, so $f^{-1}(14) = 4$. Evaluating $f(14)$ goes the wrong way.",
       "$f^{-1}(b)$ 的值是使 $f$ 输出 $b$ 的输入。所以令 $f(x) = b$ 并求解，不必先求反函数的表达式。对 $f(x) = 3x + 2$：$3x + 2 = 14$ 得 $x = 4$，所以 $f^{-1}(14) = 4$。计算 $f(14)$ 就走反了方向。",
@@ -1614,6 +1674,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-characteristics-of-functions": {
+    intro: t(
+      "A function gives each input exactly one output. The set $\\{(2, 5), (4, 5)\\}$ is a function, but $\\{(2, 5), (2, 7)\\}$ is not.\n\nCheck: in the second set the input $2$ has two outputs, $5$ and $7$.\n\nIn this lesson we decide which relations are functions and compare features such as intercepts and least values.",
+      "函数让每个输入恰好对应一个输出。集合 $\\{(2, 5), (4, 5)\\}$ 是函数，而 $\\{(2, 5), (2, 7)\\}$ 不是。\n\n检验：在第二个集合中，输入 $2$ 有两个输出 $5$ 和 $7$。\n\n本课我们判断哪些关系是函数，并比较截距、最小值等特征。",
+    ),
+    watch: t(
+      "Two inputs may share an output, as in $(2, 5)$ and $(4, 5)$; only one input with two different outputs breaks the rule.",
+      "两个输入可以共用一个输出，如 $(2, 5)$ 与 $(4, 5)$；只有一个输入对应两个不同输出才违反规则。",
+    ),
+    hardWatch: t(
+      "Compare $f(x) = 2x^2 + 3$ with $g(x) = 2x + 3$: both have $y$-intercept $3$, but only $f$ has a least value, $3$ at $x = 0$, because $x^2 \\ge 0$; the line $g$ keeps falling to the left.",
+      "比较 $f(x) = 2x^2 + 3$ 与 $g(x) = 2x + 3$：两者的 $y$ 轴截距都是 $3$，但只有 $f$ 有最小值，在 $x = 0$ 处取 $3$，因为 $x^2 \\ge 0$；直线 $g$ 向左一直下降。",
+    ),
     tip: t(
       "A function assigns exactly one output to each input. In a set of pairs, look for a repeated first coordinate with different second coordinates. The set $\\{(1, 2), (1, 5)\\}$ fails, but $\\{(1, 2), (5, 2)\\}$ is fine, since sharing an output is allowed. Only repeated inputs cause trouble.",
       "函数给每个输入指定恰好一个输出。在一组有序对中，找第一个坐标相同、第二个坐标不同的情况。集合 $\\{(1, 2), (1, 5)\\}$ 不是函数，而 $\\{(1, 2), (5, 2)\\}$ 可以，因为允许输出相同。只有重复的输入才有问题。",
@@ -1624,6 +1696,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-function-outputs": {
+    intro: t(
+      "A linear $f$ has $f(0) = 3$ and $f(1) = 7$, so each step of $1$ in $x$ adds $4$: $f(x) = 4x + 3$ and $f(6) = 27$.\n\nCheck: from $x = 1$ to $x = 6$ is $5$ steps, and $7 + 5 \\cdot 4 = 27$.\n\nIn this lesson we find outputs of a linear function from a few known values.",
+      "线性函数 $f$ 满足 $f(0) = 3$，$f(1) = 7$，所以 $x$ 每增加 $1$，输出增加 $4$：$f(x) = 4x + 3$，$f(6) = 27$。\n\n检验：从 $x = 1$ 到 $x = 6$ 共 $5$ 步，而 $7 + 5 \\cdot 4 = 27$。\n\n本课我们由几个已知值求线性函数的输出。",
+    ),
+    watch: t(
+      "A linear function with a starting value is not proportional: $f(6)$ is $27$, not $6 \\cdot f(1) = 42$.",
+      "有起始值的线性函数不是正比例函数：$f(6)$ 是 $27$，不是 $6 \\cdot f(1) = 42$。",
+    ),
+    hardWatch: t(
+      "Equal steps in $x$ give equal steps in $f$: if $f(4) = 10$ and $f(7) = 19$, each step of $3$ adds $9$, so $f(10) = 28$; the slope is $\\frac{9}{3} = 3$.",
+      "$x$ 的等步长对应 $f$ 的等增量：若 $f(4) = 10$，$f(7) = 19$，则 $x$ 每增加 $3$，输出增加 $9$，所以 $f(10) = 28$；斜率是 $\\frac{9}{3} = 3$。",
+    ),
     tip: t(
       "For a linear function, the value at $0$ is the intercept, and the change from $0$ to $1$ is the slope. Write the rule and substitute. If $f(0) = 3$ and $f(1) = 5$, then $f(x) = 2x + 3$ and $f(6) = 15$. Multiplying $f(1)$ by the input ignores the intercept.",
       "线性函数在 $0$ 处的值是截距，从 $0$ 到 $1$ 的变化是斜率。写出规则再代入。若 $f(0) = 3$，$f(1) = 5$，则 $f(x) = 2x + 3$，$f(6) = 15$。用 $f(1)$ 乘输入就忽略了截距。",
@@ -1634,6 +1718,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-inputs-of-exponential-functions": {
+    intro: t(
+      "To solve $2 \\cdot 3^x + 5 = 59$, undo the outside first: subtract $5$ to get $2 \\cdot 3^x = 54$, divide by $2$ to get $3^x = 27$, so $x = 3$.\n\nCheck: $2 \\cdot 27 + 5 = 59$.\n\nIn this lesson we find the input that gives an output of an exponential function.",
+      "解 $2 \\cdot 3^x + 5 = 59$，先撤销外层：减去 $5$ 得 $2 \\cdot 3^x = 54$，除以 $2$ 得 $3^x = 27$，所以 $x = 3$。\n\n检验：$2 \\cdot 27 + 5 = 59$。\n\n本课我们求使指数函数取得某个输出的输入。",
+    ),
+    watch: t(
+      "Remove the added $5$ and the factor $2$ before reading the exponent; $3^x = 27$ means $x = 3$, not $x = 9$.",
+      "先去掉加上的 $5$ 和因数 $2$，再读指数；$3^x = 27$ 意味着 $x = 3$，不是 $x = 9$。",
+    ),
+    hardWatch: t(
+      "Write both sides with the same base: $4^{x + 1} = 2^{2x + 2}$, so $2^{3x - 1} = 4^{x + 1}$ gives $3x - 1 = 2x + 2$ and $x = 3$; both sides are then $2^8 = 4^4 = 256$.",
+      "把两边写成同一底数：$4^{x + 1} = 2^{2x + 2}$，所以 $2^{3x - 1} = 4^{x + 1}$ 给出 $3x - 1 = 2x + 2$，$x = 3$；此时两边都是 $2^8 = 4^4 = 256$。",
+    ),
     tip: t(
       "Peel off the outside in reverse: subtract the constant, divide by the coefficient, then express the result as a power of the base. For $3 \\cdot 2^x + 5 = 29$: $3 \\cdot 2^x = 24$, $2^x = 8$ and $x = 3$. Multiplying the coefficient into the base, as $6^x$, is the invalid step to avoid.",
       "由外向内逆向剥离：减去常数，除以系数，再把结果写成底数的幂。对 $3 \\cdot 2^x + 5 = 29$：$3 \\cdot 2^x = 24$，$2^x = 8$，$x = 3$。把系数乘进底数，写成 $6^x$，是必须避免的错误步骤。",
@@ -1644,6 +1740,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-evaluating-logarithms": {
+    intro: t(
+      "$\\log_{2} 32$ asks which power of $2$ is $32$. Since $2^5 = 32$, $\\log_{2} 32 = 5$, and $\\log_{2} 32 + 5 = 10$.\n\nCheck: $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$, five factors.\n\nIn this lesson we evaluate logarithms by finding the exponent.",
+      "$\\log_{2} 32$ 问的是 $2$ 的几次幂是 $32$。因为 $2^5 = 32$，所以 $\\log_{2} 32 = 5$，$\\log_{2} 32 + 5 = 10$。\n\n检验：$2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$，共五个因数。\n\n本课我们通过找指数来计算对数。",
+    ),
+    watch: t(
+      "A logarithm is an exponent: $\\log_{2} 32 = 5$, not $\\frac{32}{2} = 16$.",
+      "对数是一个指数：$\\log_{2} 32 = 5$，不是 $\\frac{32}{2} = 16$。",
+    ),
+    hardWatch: t(
+      "The log of a reciprocal is negative: $\\frac{1}{8} = 2^{-3}$, so $\\log_{2} \\frac{1}{8} + \\log_{3} 9 = -3 + 2 = -1$.",
+      "倒数的对数是负的：$\\frac{1}{8} = 2^{-3}$，所以 $\\log_{2} \\frac{1}{8} + \\log_{3} 9 = -3 + 2 = -1$。",
+    ),
     tip: t(
       "The logarithm $\\log_b a$ is the exponent that turns $b$ into $a$. Ask to what power the base must be raised. Since $2^3 = 8$, we have $\\log_2 8 = 3$, and $\\log_2 8 + 5 = 8$. Dividing the two numbers, or adding the argument, is not what a logarithm does.",
       "对数 $\\log_b a$ 是把 $b$ 变成 $a$ 的那个指数。要问底数需要多少次方。因为 $2^3 = 8$，所以 $\\log_2 8 = 3$，$\\log_2 8 + 5 = 8$。把两个数相除或加上真数，都不是对数的含义。",
@@ -1654,6 +1762,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-logarithm-properties": {
+    intro: t(
+      "A difference of logs with the same base is the log of a quotient: $\\log_{2} 48 - \\log_{2} 3 = \\log_{2} 16 = 4$.\n\nCheck: $2^4 \\cdot 3 = 48$.\n\nIn this lesson we use the product, quotient and power rules of logarithms.",
+      "同底对数之差是商的对数：$\\log_{2} 48 - \\log_{2} 3 = \\log_{2} 16 = 4$。\n\n检验：$2^4 \\cdot 3 = 48$。\n\n本课我们使用对数的积、商、幂法则。",
+    ),
+    watch: t(
+      "Subtracting logs divides the numbers inside: $\\log_{2} 48 - \\log_{2} 3$ is $\\log_{2} 16$, not $\\log_{2} 45$.",
+      "对数相减就是里面的数相除：$\\log_{2} 48 - \\log_{2} 3$ 是 $\\log_{2} 16$，不是 $\\log_{2} 45$。",
+    ),
+    hardWatch: t(
+      "The power rule applies only to the factor with the exponent: if $\\log_{2} x = 3$ and $\\log_{2} y = 5$, then $\\log_{2} (x^2 y) = 2(3) + 5 = 11$, not $2(3 + 5) = 16$.",
+      "幂法则只作用于带指数的那个因数：若 $\\log_{2} x = 3$，$\\log_{2} y = 5$，则 $\\log_{2} (x^2 y) = 2(3) + 5 = 11$，不是 $2(3 + 5) = 16$。",
+    ),
     tip: t(
       "With the same base, a difference of logarithms is the logarithm of the quotient: $\\log_b m - \\log_b n = \\log_b \\frac{m}{n}$. So $\\log_2 20 - \\log_2 5 = \\log_2 4 = 2$. Subtracting the arguments to get $\\log_2 15$ is the invalid move, since logarithms do not distribute that way.",
       "底数相同时，对数之差等于商的对数：$\\log_b m - \\log_b n = \\log_b \\frac{m}{n}$。所以 $\\log_2 20 - \\log_2 5 = \\log_2 4 = 2$。把真数相减得到 $\\log_2 15$ 是错误的，对数不能这样分配。",
@@ -1664,6 +1784,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-relating-exponential-and-logarithmic-forms": {
+    intro: t(
+      "$3^x = 81$ and $x = \\log_{3} 81$ say the same thing: the base stays $3$ and the logarithm is the exponent.\n\nCheck: $\\log_{3} 81 = 4$ and $3^4 = 81$.\n\nIn this lesson we rewrite equations between exponential and logarithmic form.",
+      "$3^x = 81$ 与 $x = \\log_{3} 81$ 说的是同一件事：底数仍是 $3$，对数就是指数。\n\n检验：$\\log_{3} 81 = 4$，而 $3^4 = 81$。\n\n本课我们在指数形式与对数形式之间改写方程。",
+    ),
+    watch: t(
+      "The base of the power becomes the base of the log: $3^x = 81$ is $x = \\log_{3} 81$, not $x = \\log_{81} 3$.",
+      "幂的底数就是对数的底数：$3^x = 81$ 是 $x = \\log_{3} 81$，不是 $x = \\log_{81} 3$。",
+    ),
+    hardWatch: t(
+      "Going from log to power, the base is raised to the log's value: $\\log_{4} x = 3$ means $x = 4^3 = 64$, not $3^4 = 81$.",
+      "从对数改写为幂时，底数的指数是对数的值：$\\log_{4} x = 3$ 意味着 $x = 4^3 = 64$，不是 $3^4 = 81$。",
+    ),
     tip: t(
       "An exponential statement converts to a logarithm through $b^x = a \\iff x = \\log_b a$. The base stays the base, and the exponent stands alone. So $2^x = 11$ becomes $x = \\log_2 11$. Writing $\\log_{11} 2$ swaps the base and the argument, the classic wrong choice.",
       "指数式可以通过 $b^x = a \\iff x = \\log_b a$ 化成对数式。底数仍是底数，指数单独放在一边。所以 $2^x = 11$ 变成 $x = \\log_2 11$。写成 $\\log_{11} 2$ 是把底数和真数对调了，这是典型的错误选项。",
@@ -1674,6 +1806,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-logarithmic-equations": {
+    intro: t(
+      "To solve $\\log_{3} (x - 3) = 2$, write it as a power: $x - 3 = 3^2 = 9$, so $x = 12$.\n\nCheck: $\\log_{3} (12 - 3) = \\log_{3} 9 = 2$.\n\nIn this lesson we solve equations with logarithms by rewriting them as powers.",
+      "解 $\\log_{3} (x - 3) = 2$，把它写成幂：$x - 3 = 3^2 = 9$，所以 $x = 12$。\n\n检验：$\\log_{3} (12 - 3) = \\log_{3} 9 = 2$。\n\n本课我们把含对数的方程改写成幂来求解。",
+    ),
+    watch: t(
+      "The base is raised to the right side: $x - 3 = 3^2 = 9$, not $2^3 = 8$.",
+      "底数的指数是等号右边的值：$x - 3 = 3^2 = 9$，不是 $2^3 = 8$。",
+    ),
+    hardWatch: t(
+      "Combine a sum of logs into one log first: $\\log_{2} x + \\log_{2} 5 = 4$ becomes $\\log_{2} (5x) = 4$, so $5x = 16$ and $x = \\frac{16}{5}$; the $5$ multiplies $x$, it is not added to it.",
+      "先把对数之和合成一个对数：$\\log_{2} x + \\log_{2} 5 = 4$ 化为 $\\log_{2} (5x) = 4$，所以 $5x = 16$，$x = \\frac{16}{5}$；$5$ 是乘以 $x$，不是加到 $x$ 上。",
+    ),
     tip: t(
       "Convert the logarithm to exponential form, which removes it. Then solve the linear equation inside. For $\\log_2(x + 1) = 3$: $x + 1 = 2^3 = 8$, so $x = 7$. Make sure to raise the base to the given value; multiplying them instead gives a different and wrong number.",
       "把对数化成指数形式，就去掉了对数。再解里面的线性方程。对 $\\log_2(x + 1) = 3$：$x + 1 = 2^3 = 8$，所以 $x = 7$。一定要把底数升到给定的次方；改成相乘会得到另一个错误的数。",
@@ -1684,6 +1828,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-features-of-logarithmic-functions": {
+    intro: t(
+      "A logarithm takes only positive inputs, so $f(x) = \\log_{2} (x - 5)$ needs $x - 5 > 0$: its domain is $x > 5$.\n\nCheck: at $x = 6$, $f(6) = \\log_{2} 1 = 0$; at $x = 5$ the input would be $0$, which has no logarithm.\n\nIn this lesson we find the domain, intercepts and asymptote of logarithmic functions.",
+      "对数只接受正的输入，所以 $f(x) = \\log_{2} (x - 5)$ 需要 $x - 5 > 0$：定义域是 $x > 5$。\n\n检验：$x = 6$ 时，$f(6) = \\log_{2} 1 = 0$；$x = 5$ 时输入为 $0$，没有对数。\n\n本课我们求对数函数的定义域、截距和渐近线。",
+    ),
+    watch: t(
+      "The inequality is strict: the domain of $\\log_{2} (x - 5)$ is $x > 5$, not $x \\ge 5$.",
+      "不等号是严格的：$\\log_{2} (x - 5)$ 的定义域是 $x > 5$，不是 $x \\ge 5$。",
+    ),
+    hardWatch: t(
+      "The asymptote is where the input reaches $0$: for $y = \\log_{3} (x + 2) + 4$ it is $x = -2$, not $x = 2$; the $+4$ moves the graph up and leaves the asymptote in place.",
+      "渐近线在输入为 $0$ 的地方：$y = \\log_{3} (x + 2) + 4$ 的渐近线是 $x = -2$，不是 $x = 2$；$+4$ 使图像上移，渐近线不动。",
+    ),
     tip: t(
       "A logarithm accepts only positive inputs, so set the expression inside greater than $0$ and solve. For $\\log_2(x + 5)$: $x + 5 > 0$ gives $x > -5$. Using $\\ge$ wrongly includes the endpoint, since the logarithm of $0$ is undefined. The base has no effect on this domain.",
       "对数只接受正的输入，所以令里面的表达式大于 $0$ 并求解。对 $\\log_2(x + 5)$：$x + 5 > 0$ 得 $x > -5$。用 $\\ge$ 就错误地包含了端点，因为 $0$ 的对数无定义。底数不影响这个定义域。",
@@ -1694,6 +1850,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-domain-from-an-equation": {
+    intro: t(
+      "A fraction cannot have a denominator of $0$, so $f(x) = \\frac{5}{x - 3}$ has domain $x \\ne 3$.\n\nCheck: at $x = 3$ the denominator is $3 - 3 = 0$; at $x = 4$, $f(4) = 5$.\n\nIn this lesson we find the domain of a function from its equation: denominators and square roots.",
+      "分母不能为 $0$，所以 $f(x) = \\frac{5}{x - 3}$ 的定义域是 $x \\ne 3$。\n\n检验：$x = 3$ 时分母为 $3 - 3 = 0$；$x = 4$ 时 $f(4) = 5$。\n\n本课我们由方程求函数的定义域：分母与平方根。",
+    ),
+    watch: t(
+      "Set the denominator to $0$ and solve: $x - 3 = 0$ gives the excluded value $3$, not $-3$.",
+      "令分母为 $0$ 并求解：$x - 3 = 0$ 给出要排除的值 $3$，不是 $-3$。",
+    ),
+    hardWatch: t(
+      "Under a square root the expression must be at least $0$: $\\sqrt{2x - 10}$ needs $2x - 10 \\ge 0$, so $x \\ge 5$. At $x = 5$ the root is $0$; at $x = 4$ it would be $\\sqrt{-2}$.",
+      "平方根下的式子必须不小于 $0$：$\\sqrt{2x - 10}$ 需要 $2x - 10 \\ge 0$，所以 $x \\ge 5$。$x = 5$ 时根号为 $0$；$x = 4$ 时会得到 $\\sqrt{-2}$。",
+    ),
     tip: t(
       "The domain of a fraction excludes any input that makes the denominator zero. Set the denominator to zero, solve, and exclude that value. For $f(x) = \\frac{3}{x + 5}$, the domain is $x \\ne -5$. The numerator's value never matters, even if it happens to be large.",
       "分式的定义域要排除使分母为零的输入。令分母为零，求解，再排除这个值。对 $f(x) = \\frac{3}{x + 5}$，定义域是 $x \\ne -5$。分子的值从不起作用，哪怕它很大。",
@@ -1704,6 +1872,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-reading-domain-from-a-graph": {
+    intro: t(
+      "A segment runs from $(-3, 4)$ to $(5, -2)$, endpoints included. Its domain is the set of $x$-values it covers: $-3 \\le x \\le 5$.\n\nCheck: the leftmost point has $x = -3$ and the rightmost has $x = 5$.\n\nIn this lesson we read the domain and range of a function from its graph.",
+      "一条线段从 $(-3, 4)$ 到 $(5, -2)$，包含端点。它的定义域是它覆盖的 $x$ 值：$-3 \\le x \\le 5$。\n\n检验：最左边的点 $x = -3$，最右边的点 $x = 5$。\n\n本课我们从图像读出函数的定义域和值域。",
+    ),
+    watch: t(
+      "The domain uses $x$-coordinates only: for this segment it is $-3 \\le x \\le 5$, whatever the heights are.",
+      "定义域只用 $x$ 坐标：这条线段的定义域是 $-3 \\le x \\le 5$，与高度无关。",
+    ),
+    hardWatch: t(
+      "The range uses the $y$-coordinates, written from lowest to highest: here $-2 \\le y \\le 4$, not $-3 \\le y \\le 5$ and not $4 \\le y \\le -2$.",
+      "值域用 $y$ 坐标，从小写到大：这里是 $-2 \\le y \\le 4$，不是 $-3 \\le y \\le 5$，也不是 $4 \\le y \\le -2$。",
+    ),
     tip: t(
       "The domain is what the graph covers horizontally. Look down to the $x$-axis from the leftmost and rightmost points of the segment. A segment from $(1, -2)$ to $(5, 3)$ has domain $1 \\le x \\le 5$. Solid endpoints use $\\le$, and reading the $y$-values gives the range, which is the wrong set.",
       "定义域是图象在水平方向覆盖的范围。从线段最左和最右的点向 $x$ 轴看。从 $(1, -2)$ 到 $(5, 3)$ 的线段，定义域是 $1 \\le x \\le 5$。包含端点时用 $\\le$；读 $y$ 值得到的是值域，是错误的集合。",
@@ -1714,6 +1894,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-asymptotes-of-a-rational-function": {
+    intro: t(
+      "The graph of $y = \\frac{3}{x - 4}$ has a vertical asymptote where the denominator is $0$: $x = 4$.\n\nCheck: at $x = 4.01$, $y = \\frac{3}{0.01} = 300$, and the values grow without bound as $x$ nears $4$.\n\nIn this lesson we find the vertical and horizontal asymptotes of rational functions.",
+      "$y = \\frac{3}{x - 4}$ 的图像在分母为 $0$ 处有竖直渐近线：$x = 4$。\n\n检验：$x = 4.01$ 时，$y = \\frac{3}{0.01} = 300$，$x$ 越接近 $4$，函数值越大。\n\n本课我们求有理函数的竖直渐近线和水平渐近线。",
+    ),
+    watch: t(
+      "Solve $x - 4 = 0$: the asymptote is $x = 4$, not $x = -4$, and not the numerator $3$.",
+      "解 $x - 4 = 0$：渐近线是 $x = 4$，不是 $x = -4$，也不是分子 $3$。",
+    ),
+    hardWatch: t(
+      "For large $x$, $\\frac{2x}{x - 4}$ approaches $2$, so $y = \\frac{2x}{x - 4} + 1$ has horizontal asymptote $y = 2 + 1 = 3$; at $x = 1004$, $y = 2.008 + 1$. Do not drop the added $1$.",
+      "当 $x$ 很大时，$\\frac{2x}{x - 4}$ 趋近于 $2$，所以 $y = \\frac{2x}{x - 4} + 1$ 的水平渐近线是 $y = 2 + 1 = 3$；$x = 1004$ 时 $y = 2.008 + 1$。不要丢掉加上的 $1$。",
+    ),
     tip: t(
       "A vertical asymptote occurs where the denominator is zero and the numerator is not. Solve for the input and write the answer as a vertical line. For $y = \\frac{3}{x + 2}$, the asymptote is $x = -2$. Watch the sign, and do not answer with an equation for $y$.",
       "竖直渐近线出现在分母为零而分子不为零的地方。求出这个输入，答案写成一条竖直线。对 $y = \\frac{3}{x + 2}$，渐近线是 $x = -2$。注意符号，也不要写成 $y$ 的方程。",
@@ -1724,6 +1916,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-describing-behavior-of-a-function-graph": {
+    intro: t(
+      "As $x$ grows, $x^3$ grows without bound, so $f(x) = -2x^3$ decreases without bound.\n\nCheck: $f(10) = -2000$ and $f(100) = -2000000$.\n\nIn this lesson we describe what a polynomial graph does far to the left and far to the right.",
+      "当 $x$ 增大时，$x^3$ 无限增大，所以 $f(x) = -2x^3$ 无限减小。\n\n检验：$f(10) = -2000$，$f(100) = -2000000$。\n\n本课我们描述多项式图像在最左端和最右端的走向。",
+    ),
+    watch: t(
+      "The sign of the leading coefficient matters: $x^3$ rises to the right, but $-2x^3$ falls.",
+      "首项系数的符号很重要：$x^3$ 向右上升，而 $-2x^3$ 向右下降。",
+    ),
+    hardWatch: t(
+      "The leading term decides: $3x^4 - 5x$ has even degree and a positive coefficient, so it rises on both sides; $f(-10) = 30050$ and $f(10) = 29950$.",
+      "由首项决定：$3x^4 - 5x$ 次数为偶数且系数为正，所以两端都上升；$f(-10) = 30050$，$f(10) = 29950$。",
+    ),
     tip: t(
       "For large $x$, the highest power dominates. A positive input to any power stays positive, so the coefficient's sign decides the direction. For $f(x) = -3x^5$, the values fall without bound as $x$ grows. Thinking only about the odd power, without the coefficient, leads to the opposite answer.",
       "$x$ 很大时，最高次项起决定作用。正的输入的任何次方仍是正数，所以方向由系数的符号决定。对 $f(x) = -3x^5$，随着 $x$ 增大，值无限下降。只考虑奇次幂而不看系数，就会得出相反的答案。",
@@ -1734,6 +1938,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-determining-the-range-of-a-function": {
+    intro: t(
+      "Since $x^2 \\ge 0$, $f(x) = 2x^2 + 3$ is never less than $3$: its range is $y \\ge 3$.\n\nCheck: $f(0) = 3$ and $f(1) = 5$, and no input gives less than $3$.\n\nIn this lesson we find the range of quadratic and absolute value functions.",
+      "因为 $x^2 \\ge 0$，$f(x) = 2x^2 + 3$ 永远不小于 $3$：值域是 $y \\ge 3$。\n\n检验：$f(0) = 3$，$f(1) = 5$，没有输入能得到小于 $3$ 的值。\n\n本课我们求二次函数和绝对值函数的值域。",
+    ),
+    watch: t(
+      "A positive coefficient on $x^2$ gives a least value: the range of $2x^2 + 3$ is $y \\ge 3$, not $y \\le 3$.",
+      "$x^2$ 的系数为正时函数有最小值：$2x^2 + 3$ 的值域是 $y \\ge 3$，不是 $y \\le 3$。",
+    ),
+    hardWatch: t(
+      "A minus sign in front of the bars flips the direction: $-|x - 1| + 5$ is at most $5$, so its range is $y \\le 5$; $f(1) = 5$ and $f(3) = 3$.",
+      "绝对值前的负号使方向反转：$-|x - 1| + 5$ 最多为 $5$，所以值域是 $y \\le 5$；$f(1) = 5$，$f(3) = 3$。",
+    ),
     tip: t(
       "A square is never negative, so a quadratic like $a x^2 + c$ with positive $a$ is smallest at $x = 0$. There the value is $c$, and the range is everything at or above it. For $f(x) = 3x^2 + 5$, the range is $y \\ge 5$. Stating a domain restriction on $x$ answers the wrong question.",
       "平方绝不为负，所以 $a$ 为正的二次函数 $a x^2 + c$ 在 $x = 0$ 处最小。此时的值是 $c$，值域是所有不小于它的数。对 $f(x) = 3x^2 + 5$，值域是 $y \\ge 5$。写出 $x$ 的定义域限制就答错了问题。",
@@ -1744,6 +1960,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-translating-function-graphs-vertically": {
+    intro: t(
+      "Shifting $y = 2x + 1$ up $4$ units adds $4$ to every output: $y = 2x + 5$.\n\nCheck: the point $(0, 1)$ moves to $(0, 5)$, and $2(0) + 5 = 5$.\n\nIn this lesson we shift graphs up and down and track what changes in the equation.",
+      "把 $y = 2x + 1$ 向上平移 $4$ 个单位，就是给每个输出加 $4$：$y = 2x + 5$。\n\n检验：点 $(0, 1)$ 移到 $(0, 5)$，而 $2(0) + 5 = 5$。\n\n本课我们把图像上下平移，并跟踪方程的变化。",
+    ),
+    watch: t(
+      "A vertical shift changes the constant, not the slope: $y = 2x + 5$, not $y = 6x + 1$.",
+      "竖直平移改变的是常数项，不是斜率：$y = 2x + 5$，不是 $y = 6x + 1$。",
+    ),
+    hardWatch: t(
+      "After shifting $y = (x - 3)^2$ down $4$, solve $(x - 3)^2 - 4 = 0$: $x - 3 = \\pm 2$, so the $x$-intercepts are $x = 1$ and $x = 5$; check $(1 - 3)^2 = 4$.",
+      "把 $y = (x - 3)^2$ 向下平移 $4$ 后，解 $(x - 3)^2 - 4 = 0$：$x - 3 = \\pm 2$，所以 $x$ 轴截距是 $x = 1$ 和 $x = 5$；检验 $(1 - 3)^2 = 4$。",
+    ),
     tip: t(
       "Shifting up by $k$ adds $k$ to the output, so add it to the whole right side, then combine with any constant there. For $y = 2x + 1$ shifted up $5$: $y = 2x + 6$. The slope stays the same. Adding to the $x$ inside instead would be a horizontal move.",
       "向上平移 $k$ 就是给输出加 $k$，所以加到整个右边，再与那里的常数合并。$y = 2x + 1$ 向上移 $5$：$y = 2x + 6$。斜率不变。如果加到里面的 $x$ 上，就成了水平移动。",
@@ -1754,6 +1982,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-translating-horizontally-and-reflecting-graphs": {
+    intro: t(
+      "Shifting $y = x^2$ right $3$ units replaces $x$ with $x - 3$: $y = (x - 3)^2$.\n\nCheck: the vertex $(0, 0)$ moves to $(3, 0)$, and $(3 - 3)^2 = 0$.\n\nIn this lesson we shift graphs left and right and reflect them across the axes.",
+      "把 $y = x^2$ 向右平移 $3$ 个单位，就是把 $x$ 换成 $x - 3$：$y = (x - 3)^2$。\n\n检验：顶点 $(0, 0)$ 移到 $(3, 0)$，而 $(3 - 3)^2 = 0$。\n\n本课我们把图像左右平移，并关于坐标轴作对称。",
+    ),
+    watch: t(
+      "Right $3$ is $x - 3$, not $x + 3$; and $x^2 + 3$ would move the graph up, not right.",
+      "向右 $3$ 是 $x - 3$，不是 $x + 3$；而 $x^2 + 3$ 是向上平移，不是向右。",
+    ),
+    hardWatch: t(
+      "Reflecting across the $x$-axis negates every output: $y = (x - 2)^2 + 5$ becomes $y = -(x - 2)^2 - 5$, so the vertex $(2, 5)$ goes to $(2, -5)$; the $x$-coordinate stays.",
+      "关于 $x$ 轴对称就是把每个输出取相反数：$y = (x - 2)^2 + 5$ 变为 $y = -(x - 2)^2 - 5$，顶点 $(2, 5)$ 变到 $(2, -5)$；$x$ 坐标不变。",
+    ),
     tip: t(
       "A horizontal shift changes the input, against what your intuition may say: moving right by $h$ replaces $x$ with $x - h$. So $y = 2x^2$ moved right $3$ is $y = 2(x - 3)^2$. Writing $x + 3$ moves it left, and placing the $3$ outside the square moves it vertically.",
       "水平平移改变的是输入，这与直觉相反：向右移 $h$ 是把 $x$ 换成 $x - h$。所以 $y = 2x^2$ 向右移 $3$ 是 $y = 2(x - 3)^2$。写成 $x + 3$ 是向左移，把 $3$ 放在平方外面则是竖直移动。",
@@ -1764,6 +2004,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-matching-a-graph-to-an-equation": {
+    intro: t(
+      "A parabola that opens down and crosses the $x$-axis at $-1$ and $3$ fits $y = -(x + 1)(x - 3)$.\n\nCheck: $x = -1$ and $x = 3$ give $0$, and $x = 1$ gives $-(2)(-2) = 4$, a point above the axis.\n\nIn this lesson we match graphs of parabolas to equations by their intercepts, vertex and direction.",
+      "开口向下、与 $x$ 轴交于 $-1$ 和 $3$ 的抛物线符合 $y = -(x + 1)(x - 3)$。\n\n检验：$x = -1$ 和 $x = 3$ 都得 $0$，$x = 1$ 得 $-(2)(-2) = 4$，在轴的上方。\n\n本课我们根据截距、顶点和开口方向把抛物线的图像与方程对应起来。",
+    ),
+    watch: t(
+      "An intercept at $-1$ comes from the factor $x + 1$, not $x - 1$; and a leading minus sign is what makes the parabola open down.",
+      "截距 $-1$ 来自因式 $x + 1$，不是 $x - 1$；开口向下靠的是前面的负号。",
+    ),
+    hardWatch: t(
+      "In vertex form the vertex $(2, 4)$ of a downward parabola gives $y = -(x - 2)^2 + 4$; check $x = 0$: $-4 + 4 = 0$, so the graph passes through the origin.",
+      "顶点式中，开口向下、顶点为 $(2, 4)$ 的抛物线是 $y = -(x - 2)^2 + 4$；检验 $x = 0$：$-4 + 4 = 0$，图像经过原点。",
+    ),
     tip: t(
       "Use the graph's $x$-intercepts to write the factors: each crossing at $r$ gives a factor $(x - r)$, with the sign reversed. A parabola opening up that crosses at $3$ and $-1$ fits $y = (x - 3)(x + 1)$. A positive leading coefficient confirms the upward shape. Same-sign factors are the common error.",
       "用图象的 $x$ 轴截距写因式：在 $r$ 处穿过，对应因式 $(x - r)$，符号相反。开口向上、在 $3$ 和 $-1$ 处穿过的抛物线符合 $y = (x - 3)(x + 1)$。首项系数为正，证实了开口向上。因式符号写错是常见错误。",
@@ -1774,6 +2026,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-interpreting-piecewise-graphs": {
+    intro: t(
+      "Suppose a graph shows the line $y = x + 3$ for $x < 1$ and the horizontal ray $y = 2$ for $x \\ge 1$. To find $f(-2)$, use the piece above $x = -2$: $f(-2) = -2 + 3 = 1$.\n\nCheck: the point $(-2, 1)$ lies on the slanted piece, and $-2 < 1$.\n\nIn this lesson we read values and features from the graph of a piecewise function.",
+      "设图像在 $x < 1$ 时是直线 $y = x + 3$，在 $x \\ge 1$ 时是水平射线 $y = 2$。求 $f(-2)$，看 $x = -2$ 上方的那一段：$f(-2) = -2 + 3 = 1$。\n\n检验：点 $(-2, 1)$ 在斜的那一段上，且 $-2 < 1$。\n\n本课我们从分段函数的图像读出函数值和特征。",
+    ),
+    watch: t(
+      "Use only the piece whose interval contains the input; an open circle marks a point the function does not take.",
+      "只用区间包含该输入的那一段；空心圆表示函数不取的点。",
+    ),
+    hardWatch: t(
+      "$f$ is constant where its graph is horizontal: here on $x \\ge 1$, where $f(x) = 2$; any interval that reaches into the slanted piece is not one where $f$ is constant.",
+      "图像水平的地方 $f$ 为常数：这里是 $x \\ge 1$，此处 $f(x) = 2$；任何伸进斜的那一段的区间上 $f$ 都不是常数。",
+    ),
     tip: t(
       "To read a value from a graph, find the input on the $x$-axis, move vertically until you hit the piece covering that input, then read the height. A piecewise graph may have several parts, so select the part above that input. Reporting the input itself or a nearby endpoint's height is the common slip.",
       "要从图象读值，在 $x$ 轴上找到输入，竖直移动到覆盖这个输入的那一段，再读高度。分段图象可能有几个部分，所以要选这个输入上方的那部分。报告输入本身或相邻端点的高度是常见的疏漏。",
@@ -1784,6 +2048,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-with-arithmetic-sequences": {
+    intro: t(
+      "In $4, 9, 14, 19, \\ldots$ each term is $5$ more than the one before, so the next term is $24$.\n\nCheck: $9 - 4 = 14 - 9 = 19 - 14 = 5$, and $24 - 19 = 5$.\n\nIn this lesson we find the common difference and terms of arithmetic sequences.",
+      "在 $4, 9, 14, 19, \\ldots$ 中，每一项比前一项多 $5$，所以下一项是 $24$。\n\n检验：$9 - 4 = 14 - 9 = 19 - 14 = 5$，且 $24 - 19 = 5$。\n\n本课我们求等差数列的公差和各项。",
+    ),
+    watch: t(
+      "Add the difference to the last term shown: the next term is $19 + 5 = 24$, not $19 + 1$.",
+      "把公差加到给出的最后一项上：下一项是 $19 + 5 = 24$，不是 $19 + 1$。",
+    ),
+    hardWatch: t(
+      "Between two terms, divide by the number of steps: if $a_5 = 23$ and $a_9 = 43$, there are $9 - 5 = 4$ steps, so $d = \\frac{43 - 23}{4} = 5$; check $23 + 4 \\cdot 5 = 43$.",
+      "两项之间要除以步数：若 $a_5 = 23$，$a_9 = 43$，共 $9 - 5 = 4$ 步，所以 $d = \\frac{43 - 23}{4} = 5$；检验 $23 + 4 \\cdot 5 = 43$。",
+    ),
     tip: t(
       "An arithmetic sequence adds the same difference each step. Subtract neighbouring terms to find it, then add it to the last term shown. In $3, 7, 11, \\ldots$ the difference is $4$, so the next term is $15$. Check at least two gaps, because a sequence that multiplies has unequal gaps.",
       "等差数列每一步加相同的公差。用相邻两项相减求公差，再加到最后一项上。在 $3, 7, 11, \\ldots$ 中公差是 $4$，所以下一项是 $15$。至少检查两个间隔，因为按倍数增长的数列间隔不相等。",
@@ -1794,6 +2070,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-term-of-a-geometric-sequence": {
+    intro: t(
+      "In $2, 6, 18, \\ldots$ each term is $3$ times the one before, so the next term is $18 \\cdot 3 = 54$.\n\nCheck: $\\frac{6}{2} = \\frac{18}{6} = 3$.\n\nIn this lesson we find the common ratio and terms of geometric sequences.",
+      "在 $2, 6, 18, \\ldots$ 中，每一项是前一项的 $3$ 倍，所以下一项是 $18 \\cdot 3 = 54$。\n\n检验：$\\frac{6}{2} = \\frac{18}{6} = 3$。\n\n本课我们求等比数列的公比和各项。",
+    ),
+    watch: t(
+      "A geometric sequence multiplies: the next term after $18$ is $54$, not $18 + 12 = 30$.",
+      "等比数列是相乘：$18$ 之后是 $54$，不是 $18 + 12 = 30$。",
+    ),
+    hardWatch: t(
+      "The $n$th term is $a r^{n - 1}$: with $a = 2$ and $r = 3$, the $5$th term is $2 \\cdot 3^4 = 162$, not $2 \\cdot 3^5 = 486$; listing gives $2, 6, 18, 54, 162$.",
+      "第 $n$ 项是 $a r^{n - 1}$：$a = 2$，$r = 3$ 时，第 $5$ 项是 $2 \\cdot 3^4 = 162$，不是 $2 \\cdot 3^5 = 486$；逐项列出为 $2, 6, 18, 54, 162$。",
+    ),
     tip: t(
       "A geometric sequence multiplies by the same ratio each step. Divide a term by the previous one to get the ratio, then multiply the last term shown. In $2, 6, 18, \\ldots$ the ratio is $3$, so the next term is $54$. Adding the gap treats it as arithmetic, which is the wrong pattern.",
       "等比数列每一步乘相同的公比。用一项除以前一项得公比，再乘最后一项。在 $2, 6, 18, \\ldots$ 中公比是 $3$，所以下一项是 $54$。加上差值是把它当作等差数列，模式错了。",
@@ -1804,6 +2092,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-writing-an-explicit-formula-for-a-sequence": {
+    intro: t(
+      "The sequence $5, 8, 11, \\ldots$ starts at $5$ and adds $3$ each time. The $n$th term is $n - 1$ steps after the first, so $a_n = 5 + 3(n - 1)$.\n\nCheck: $a_1 = 5 + 0 = 5$ and $a_3 = 5 + 3(2) = 11$.\n\nIn this lesson we write explicit formulas for arithmetic and geometric sequences.",
+      "数列 $5, 8, 11, \\ldots$ 从 $5$ 开始，每次加 $3$。第 $n$ 项在首项之后 $n - 1$ 步，所以 $a_n = 5 + 3(n - 1)$。\n\n检验：$a_1 = 5 + 0 = 5$，$a_3 = 5 + 3(2) = 11$。\n\n本课我们为等差数列和等比数列写通项公式。",
+    ),
+    watch: t("Count steps from the first term: $a_n = 5 + 3n$ would make $a_1 = 8$.", "从首项开始数步数：$a_n = 5 + 3n$ 会使 $a_1 = 8$。"),
+    hardWatch: t(
+      "For $4, 12, 36, \\ldots$ the ratio is $3$, so $a_n = 4(3)^{n - 1}$; check $a_3 = 4 \\cdot 9 = 36$. The exponent is $n - 1$, and $3(4)^{n - 1}$ swaps the first term and the ratio.",
+      "对 $4, 12, 36, \\ldots$，公比是 $3$，所以 $a_n = 4(3)^{n - 1}$；检验 $a_3 = 4 \\cdot 9 = 36$。指数是 $n - 1$，而 $3(4)^{n - 1}$ 把首项与公比交换了。",
+    ),
     tip: t(
       "An arithmetic formula takes the first term and adds the difference $n - 1$ times: $a_n = a_1 + d(n - 1)$. For $4, 7, 10, \\ldots$: $a_n = 4 + 3(n - 1)$. Test the formula with $n = 1$; it must return the first term. Using $dn$ alone would make it overshoot by one step.",
       "等差数列的公式取首项，再加 $n - 1$ 次公差：$a_n = a_1 + d(n - 1)$。对 $4, 7, 10, \\ldots$：$a_n = 4 + 3(n - 1)$。用 $n = 1$ 检验公式，必须得到首项。只用 $dn$ 就会多走一步。",
@@ -1814,6 +2111,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-computing-terms-of-a-recursive-sequence": {
+    intro: t(
+      "If $a_1 = 2$ and $a_{n+1} = 2a_n + 1$, each term comes from the one before: $a_2 = 2(2) + 1 = 5$ and $a_3 = 2(5) + 1 = 11$.\n\nCheck: $11 - 1 = 10$, which is $2 \\cdot 5$.\n\nIn this lesson we compute terms of sequences defined by a recursive rule.",
+      "若 $a_1 = 2$，$a_{n+1} = 2a_n + 1$，每一项由前一项得到：$a_2 = 2(2) + 1 = 5$，$a_3 = 2(5) + 1 = 11$。\n\n检验：$11 - 1 = 10$，正是 $2 \\cdot 5$。\n\n本课我们计算由递推规则定义的数列的项。",
+    ),
+    watch: t(
+      "Go one term at a time: $a_3$ needs $a_2 = 5$ first; putting $n = 3$ into $2n + 1$ gives $7$, which is not a term here.",
+      "一项一项地算：求 $a_3$ 先要 $a_2 = 5$；把 $n = 3$ 代入 $2n + 1$ 得到 $7$，它不是这里的项。",
+    ),
+    hardWatch: t(
+      "When each term is the sum of the two before, keep both: with $a_1 = 1$ and $a_2 = 3$, $a_3 = 4$, $a_4 = 7$ and $a_5 = 4 + 7 = 11$.",
+      "当每一项是前两项之和时，两项都要保留：$a_1 = 1$，$a_2 = 3$ 时，$a_3 = 4$，$a_4 = 7$，$a_5 = 4 + 7 = 11$。",
+    ),
     tip: t(
       "A recursive rule builds each term from the one before, so work one step at a time. With $a_1 = 2$ and $a_{n+1} = 3a_n - 1$: $a_2 = 5$ and $a_3 = 14$. You cannot jump straight to a later term. Stopping one step short gives a wrong option.",
       "递推规则由前一项得到后一项，所以要一步一步来。$a_1 = 2$，$a_{n+1} = 3a_n - 1$ 时：$a_2 = 5$，$a_3 = 14$。不能直接跳到后面的项。少算一步就得到错误选项。",
@@ -1824,6 +2133,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-summing-an-arithmetic-series": {
+    intro: t(
+      "The sum of $10$ terms of an arithmetic sequence from $3$ to $30$ is the number of terms times the average of the first and last: $\\frac{10(3 + 30)}{2} = 165$.\n\nCheck: pairing first with last gives $5$ pairs of $33$, and $5 \\cdot 33 = 165$.\n\nIn this lesson we add the terms of arithmetic sequences.",
+      "从 $3$ 到 $30$ 的等差数列共 $10$ 项，其和等于项数乘以首末两项的平均数：$\\frac{10(3 + 30)}{2} = 165$。\n\n检验：首尾配对得到 $5$ 对，每对和为 $33$，$5 \\cdot 33 = 165$。\n\n本课我们求等差数列各项之和。",
+    ),
+    watch: t("Divide by $2$ once: $10(3 + 30) = 330$ counts every pair twice.", "只除以一次 $2$：$10(3 + 30) = 330$ 把每一对算了两次。"),
+    hardWatch: t(
+      "When only the first terms are listed, find the last term first: for $3, 7, 11, \\ldots$ the $10$th term is $3 + 9 \\cdot 4 = 39$, so the sum is $\\frac{10(3 + 39)}{2} = 210$; there are $9$ steps, not $10$.",
+      "只列出前几项时，先求末项：$3, 7, 11, \\ldots$ 的第 $10$ 项是 $3 + 9 \\cdot 4 = 39$，所以和为 $\\frac{10(3 + 39)}{2} = 210$；共 $9$ 步，不是 $10$ 步。",
+    ),
     tip: t(
       "The sum of an arithmetic series is the number of terms times the average of the first and last: $S_n = \\frac{n(a_1 + a_n)}{2}$. For $10$ terms from $3$ to $21$: $S = \\frac{10(24)}{2} = 120$. Forgetting to divide by $2$ doubles the result.",
       "等差数列的和等于项数乘首末项的平均数：$S_n = \\frac{n(a_1 + a_n)}{2}$。从 $3$ 到 $21$ 共 $10$ 项：$S = \\frac{10(24)}{2} = 120$。忘了除以 $2$，结果就翻倍了。",
@@ -1834,6 +2152,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-summing-geometric-and-other-series": {
+    intro: t(
+      "The first $5$ terms of the geometric sequence with first term $2$ and ratio $3$ sum to $\\frac{2(3^5 - 1)}{3 - 1} = \\frac{2 \\cdot 242}{2} = 242$.\n\nCheck: $2 + 6 + 18 + 54 + 162 = 242$.\n\nIn this lesson we sum geometric series and series written with sigma notation.",
+      "首项为 $2$、公比为 $3$ 的等比数列前 $5$ 项之和是 $\\frac{2(3^5 - 1)}{3 - 1} = \\frac{2 \\cdot 242}{2} = 242$。\n\n检验：$2 + 6 + 18 + 54 + 162 = 242$。\n\n本课我们求等比级数以及用求和符号写出的级数。",
+    ),
+    watch: t(
+      "The sum is not a single term: the $5$th term is $162$ and the $6$th is $486$, but the sum of five terms is $242$.",
+      "和不是某一项：第 $5$ 项是 $162$，第 $6$ 项是 $486$，而前五项之和是 $242$。",
+    ),
+    hardWatch: t(
+      "In $\\sum_{k=1}^{6} (2k + 1)$ the terms are $3, 5, 7, 9, 11, 13$, so the sum is $\\frac{6(3 + 13)}{2} = 48$; the constant $1$ is added six times, once in each term.",
+      "在 $\\sum_{k=1}^{6} (2k + 1)$ 中各项是 $3, 5, 7, 9, 11, 13$，所以和为 $\\frac{6(3 + 13)}{2} = 48$；常数 $1$ 每项加一次，共加六次。",
+    ),
     tip: t(
       "A short geometric sum may be added by hand, or use $S_n = \\frac{a_1(r^n - 1)}{r - 1}$. With first term $2$, ratio $3$ and $4$ terms: $2 + 6 + 18 + 54 = 80$, and the formula agrees. The exponent is $n$ here, not $n - 1$ as in the term formula, which is the trap.",
       "项数不多的等比数列可以手工相加，也可以用 $S_n = \\frac{a_1(r^n - 1)}{r - 1}$。首项 $2$、公比 $3$、$4$ 项：$2 + 6 + 18 + 54 = 80$，公式结果一致。这里指数是 $n$，不是通项公式中的 $n - 1$，这就是陷阱。",
@@ -1844,6 +2174,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-converting-angle-measures": {
+    intro: t(
+      "$480^\\circ$ is one full turn plus $120^\\circ$. Multiply by $\\frac{\\pi}{180}$: $120 \\cdot \\frac{\\pi}{180} = \\frac{2\\pi}{3}$.\n\nCheck: $\\frac{2\\pi}{3} \\cdot \\frac{180}{\\pi} = 120$, and $120 + 360 = 480$.\n\nIn this lesson we convert between degrees and radians and find coterminal angles.",
+      "$480^\\circ$ 是转一整圈再加 $120^\\circ$。乘以 $\\frac{\\pi}{180}$：$120 \\cdot \\frac{\\pi}{180} = \\frac{2\\pi}{3}$。\n\n检验：$\\frac{2\\pi}{3} \\cdot \\frac{180}{\\pi} = 120$，而 $120 + 360 = 480$。\n\n本课我们在角度与弧度之间换算，并求终边相同的角。",
+    ),
+    watch: t(
+      "Degrees to radians multiplies by $\\frac{\\pi}{180}$, not $\\frac{180}{\\pi}$; and to land between $0$ and $2\\pi$, subtract full turns of $360^\\circ$ first.",
+      "角度化弧度乘以 $\\frac{\\pi}{180}$，不是 $\\frac{180}{\\pi}$；要落在 $0$ 与 $2\\pi$ 之间，先减去若干个 $360^\\circ$。",
+    ),
+    hardWatch: t(
+      "Put both parts in the same unit before adding: $\\frac{\\pi}{4}$ radians is $45^\\circ$, so $\\frac{\\pi}{4}$ increased by $360^\\circ$ is $405^\\circ$.",
+      "相加前先把两部分换成同一单位：$\\frac{\\pi}{4}$ 弧度是 $45^\\circ$，所以 $\\frac{\\pi}{4}$ 加上 $360^\\circ$ 是 $405^\\circ$。",
+    ),
     tip: t(
       "To convert degrees to radians, multiply by $\\frac{\\pi}{180}$ and simplify. If the angle exceeds $360^\\circ$, subtract full turns first to get an equivalent angle. For $150^\\circ$: $\\frac{5\\pi}{6}$. For $400^\\circ$: use $40^\\circ$, which is $\\frac{2\\pi}{9}$. Multiplying by $\\frac{180}{\\pi}$ is the opposite conversion.",
       "度化弧度，乘 $\\frac{\\pi}{180}$ 并约分。如果角超过 $360^\\circ$，先减去整圈得到等价角。$150^\\circ$ 是 $\\frac{5\\pi}{6}$。$400^\\circ$ 要用 $40^\\circ$，即 $\\frac{2\\pi}{9}$。乘 $\\frac{180}{\\pi}$ 是相反的换算。",
@@ -1854,6 +2196,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-points-in-standard-position": {
+    intro: t(
+      "The terminal side of $\\theta$ passes through $(-3, 4)$. Its distance from the origin is $r = \\sqrt{9 + 16} = 5$, so $\\cos\\theta = \\frac{x}{r} = -\\frac{3}{5}$.\n\nCheck: $(-3)^2 + 4^2 = 25 = 5^2$.\n\nIn this lesson we find the trigonometric values of an angle from a point on its terminal side.",
+      "$\\theta$ 的终边经过 $(-3, 4)$。它到原点的距离是 $r = \\sqrt{9 + 16} = 5$，所以 $\\cos\\theta = \\frac{x}{r} = -\\frac{3}{5}$。\n\n检验：$(-3)^2 + 4^2 = 25 = 5^2$。\n\n本课我们由终边上的一点求角的三角函数值。",
+    ),
+    watch: t(
+      "Keep the sign of the coordinate: $x = -3$ gives $\\cos\\theta = -\\frac{3}{5}$, and $r$ is always positive.",
+      "保留坐标的符号：$x = -3$ 给出 $\\cos\\theta = -\\frac{3}{5}$，而 $r$ 总是正的。",
+    ),
+    hardWatch: t(
+      "Tangent uses the two coordinates and not $r$: $\\tan\\theta = \\frac{y}{x} = \\frac{4}{-3} = -\\frac{4}{3}$, not $\\frac{4}{5}$.",
+      "正切用两个坐标，不用 $r$：$\\tan\\theta = \\frac{y}{x} = \\frac{4}{-3} = -\\frac{4}{3}$，不是 $\\frac{4}{5}$。",
+    ),
     tip: t(
       "For a point on the terminal side, find its distance from the origin, $r = \\sqrt{x^2 + y^2}$, which is always positive. Then $\\cos\\theta = \\frac{x}{r}$ and keeps the sign of $x$. For $(-3, 4)$: $r = 5$, so $\\cos\\theta = -\\frac{3}{5}$. Dropping the sign, or using $y$ instead, is the trap.",
       "对于终边上的点，求它到原点的距离 $r = \\sqrt{x^2 + y^2}$，它总是正数。则 $\\cos\\theta = \\frac{x}{r}$，保留 $x$ 的符号。对 $(-3, 4)$：$r = 5$，所以 $\\cos\\theta = -\\frac{3}{5}$。丢掉符号，或者用了 $y$，都是陷阱。",
@@ -1864,6 +2218,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-the-pythagorean-identity": {
+    intro: t(
+      "Since $\\sin^2\\theta + \\cos^2\\theta = 1$, $5\\sin^2\\theta + 5\\cos^2\\theta + 2 = 5(1) + 2 = 7$ for every $\\theta$.\n\nCheck: at $\\theta = 0$, $5(0) + 5(1) + 2 = 7$.\n\nIn this lesson we simplify and evaluate with $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+      "因为 $\\sin^2\\theta + \\cos^2\\theta = 1$，对每个 $\\theta$ 都有 $5\\sin^2\\theta + 5\\cos^2\\theta + 2 = 5(1) + 2 = 7$。\n\n检验：$\\theta = 0$ 时，$5(0) + 5(1) + 2 = 7$。\n\n本课我们用 $\\sin^2\\theta + \\cos^2\\theta = 1$ 化简和求值。",
+    ),
+    watch: t(
+      "Factor out the common coefficient first: $5\\sin^2\\theta + 5\\cos^2\\theta$ is $5$, not $1$ and not $10$.",
+      "先提出公共系数：$5\\sin^2\\theta + 5\\cos^2\\theta$ 是 $5$，不是 $1$，也不是 $10$。",
+    ),
+    hardWatch: t(
+      "Find $\\cos^2\\theta$ and then apply the coefficient: if $\\sin^2\\theta = \\frac{9}{25}$, then $\\cos^2\\theta = \\frac{16}{25}$ and $4\\cos^2\\theta = \\frac{64}{25}$; stopping at $\\frac{16}{25}$ leaves out the $4$.",
+      "先求 $\\cos^2\\theta$，再乘系数：若 $\\sin^2\\theta = \\frac{9}{25}$，则 $\\cos^2\\theta = \\frac{16}{25}$，$4\\cos^2\\theta = \\frac{64}{25}$；停在 $\\frac{16}{25}$ 就漏掉了 $4$。",
+    ),
     tip: t(
       "The identity $\\sin^2\\theta + \\cos^2\\theta = 1$ holds for every angle. When both squares have the same coefficient, factor it out so the identity applies. So $3\\sin^2\\theta + 3\\cos^2\\theta - 1 = 3(1) - 1 = 2$. No specific angle is needed. Counting the two squares as $2$ is a mistake.",
       "恒等式 $\\sin^2\\theta + \\cos^2\\theta = 1$ 对每个角都成立。两个平方项系数相同时，把系数提出来就能用这个恒等式。所以 $3\\sin^2\\theta + 3\\cos^2\\theta - 1 = 3(1) - 1 = 2$。不需要知道具体的角。把两个平方算作 $2$ 是错的。",
@@ -1874,6 +2240,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-cosine-from-sine": {
+    intro: t(
+      "If $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ is in the first quadrant, then $\\cos\\theta = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$.\n\nCheck: $\\left(\\frac{3}{5}\\right)^2 + \\left(\\frac{4}{5}\\right)^2 = \\frac{9 + 16}{25} = 1$.\n\nIn this lesson we find cosine from sine and choose its sign by the quadrant.",
+      "若 $\\sin\\theta = \\frac{3}{5}$，且 $\\theta$ 在第一象限，则 $\\cos\\theta = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$。\n\n检验：$\\left(\\frac{3}{5}\\right)^2 + \\left(\\frac{4}{5}\\right)^2 = \\frac{9 + 16}{25} = 1$。\n\n本课我们由正弦求余弦，并根据象限确定符号。",
+    ),
+    watch: t(
+      "Reduce the given sine first: $\\frac{15}{25}$ is $\\frac{3}{5}$, which makes the right triangle $3$, $4$, $5$ easy to see.",
+      "先把给出的正弦约分：$\\frac{15}{25}$ 是 $\\frac{3}{5}$，这样容易看出直角三角形 $3$、$4$、$5$。",
+    ),
+    hardWatch: t(
+      "In the second quadrant $x$ is negative, so cosine is negative: with $\\sin\\theta = \\frac{3}{5}$ and $\\frac{\\pi}{2} < \\theta < \\pi$, $\\cos\\theta = -\\frac{4}{5}$.",
+      "在第二象限 $x$ 为负，所以余弦为负：$\\sin\\theta = \\frac{3}{5}$ 且 $\\frac{\\pi}{2} < \\theta < \\pi$ 时，$\\cos\\theta = -\\frac{4}{5}$。",
+    ),
     tip: t(
       "Draw a right triangle from the given ratio: sine is opposite over hypotenuse. Find the missing leg, and take adjacent over hypotenuse. If $\\sin\\theta = \\frac{3}{5}$ with a first-quadrant angle, the sides are $3$, $4$ and $5$, so $\\cos\\theta = \\frac{4}{5}$. Inverting the sine gives a value above $1$, which a cosine can't have.",
       "由给定的比画一个直角三角形：正弦是对边比斜边。求出缺的直角边，再取邻边比斜边。若 $\\sin\\theta = \\frac{3}{5}$，角在第一象限，三边为 $3$、$4$、$5$，所以 $\\cos\\theta = \\frac{4}{5}$。把正弦颠倒得到的值大于 $1$，余弦不可能取到。",
@@ -1884,6 +2262,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-quotient-and-angle-identities": {
+    intro: t(
+      "If $\\sin\\theta = \\frac{3}{5}$ and $\\cos\\theta = \\frac{4}{5}$, then $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{3}{4}$, and $2\\tan\\theta = \\frac{3}{2}$.\n\nCheck: $\\tan\\theta \\cdot \\cos\\theta = \\frac{3}{4} \\cdot \\frac{4}{5} = \\frac{3}{5} = \\sin\\theta$.\n\nIn this lesson we use the quotient identity and the double-angle identity for sine.",
+      "若 $\\sin\\theta = \\frac{3}{5}$，$\\cos\\theta = \\frac{4}{5}$，则 $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{3}{4}$，$2\\tan\\theta = \\frac{3}{2}$。\n\n检验：$\\tan\\theta \\cdot \\cos\\theta = \\frac{3}{4} \\cdot \\frac{4}{5} = \\frac{3}{5} = \\sin\\theta$。\n\n本课我们使用商数关系和正弦的二倍角公式。",
+    ),
+    watch: t(
+      "Tangent is sine over cosine: $\\frac{3}{4}$, not $\\frac{4}{3}$.",
+      "正切是正弦除以余弦：$\\frac{3}{4}$，不是 $\\frac{4}{3}$。",
+    ),
+    hardWatch: t(
+      "$\\sin 2\\theta = 2\\sin\\theta\\cos\\theta = 2 \\cdot \\frac{3}{5} \\cdot \\frac{4}{5} = \\frac{24}{25}$; it is not $2\\sin\\theta = \\frac{6}{5}$, which is greater than $1$.",
+      "$\\sin 2\\theta = 2\\sin\\theta\\cos\\theta = 2 \\cdot \\frac{3}{5} \\cdot \\frac{4}{5} = \\frac{24}{25}$；它不是 $2\\sin\\theta = \\frac{6}{5}$，那个值大于 $1$。",
+    ),
     tip: t(
       "Tangent is the quotient of sine over cosine: $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$. When both have the same denominator, it cancels. With $\\sin\\theta = \\frac{3}{5}$ and $\\cos\\theta = \\frac{4}{5}$: $\\tan\\theta = \\frac{3}{4}$. Then apply any constant factor. Inverting the quotient gives the cotangent, not the tangent.",
       "正切是正弦与余弦的商：$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$。两者分母相同时可以约去。$\\sin\\theta = \\frac{3}{5}$，$\\cos\\theta = \\frac{4}{5}$ 时：$\\tan\\theta = \\frac{3}{4}$。再乘上给定的常数。把商颠倒得到的是余切，不是正切。",
@@ -1894,6 +2284,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-equivalent-trig-representations": {
+    intro: t(
+      "The sine of an angle equals the cosine of its complement: $\\sin 30^\\circ = \\cos 60^\\circ$, since $30 + 60 = 90$.\n\nCheck: both equal $\\frac{1}{2}$.\n\nIn this lesson we recognize equal trigonometric expressions through complements, full turns and symmetry.",
+      "一个角的正弦等于其余角的余弦：$\\sin 30^\\circ = \\cos 60^\\circ$，因为 $30 + 60 = 90$。\n\n检验：两者都等于 $\\frac{1}{2}$。\n\n本课我们借助余角、整圈和对称性识别相等的三角表达式。",
+    ),
+    watch: t(
+      "Switching sine to cosine also changes the angle: $\\sin 30^\\circ$ is $\\cos 60^\\circ$, not $\\cos 30^\\circ$.",
+      "正弦换成余弦时角度也要变：$\\sin 30^\\circ$ 是 $\\cos 60^\\circ$，不是 $\\cos 30^\\circ$。",
+    ),
+    hardWatch: t(
+      "Adding full turns does not change any trigonometric value: $\\cos(40^\\circ + 720^\\circ) = \\cos 40^\\circ$, because $720^\\circ$ is two full turns; it is not $-\\cos 40^\\circ$.",
+      "加上整圈不改变任何三角函数值：$\\cos(40^\\circ + 720^\\circ) = \\cos 40^\\circ$，因为 $720^\\circ$ 是两整圈；它不是 $-\\cos 40^\\circ$。",
+    ),
     tip: t(
       "Complementary angles add to $90^\\circ$, and the sine of one equals the cosine of the other. So $\\sin 20^\\circ = \\cos 70^\\circ$. Subtract the given angle from $90^\\circ$ and switch the function. Using $180^\\circ$ gives the supplement, for which the sine keeps its value, but the cofunction rule does not hold.",
       "互余的角和为 $90^\\circ$，一个角的正弦等于另一个角的余弦。所以 $\\sin 20^\\circ = \\cos 70^\\circ$。用 $90^\\circ$ 减去给定的角，再换函数。用 $180^\\circ$ 得到的是补角，对补角而言正弦不变，但余函数规则不成立。",
@@ -1904,6 +2306,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-amplitude-period-and-range": {
+    intro: t(
+      "For $y = 3\\sin(2x) + 1$, the amplitude is $3$ and the period is $\\frac{2\\pi}{2} = \\pi$.\n\nCheck: $x = \\frac{\\pi}{4}$ gives $3\\sin\\frac{\\pi}{2} + 1 = 4$, a peak, and $x = \\frac{5\\pi}{4}$, one period later, gives $4$ again.\n\nIn this lesson we read amplitude, period and range from the equation of a sine or cosine function.",
+      "对 $y = 3\\sin(2x) + 1$，振幅是 $3$，周期是 $\\frac{2\\pi}{2} = \\pi$。\n\n检验：$x = \\frac{\\pi}{4}$ 时 $3\\sin\\frac{\\pi}{2} + 1 = 4$，是波峰；一个周期后的 $x = \\frac{5\\pi}{4}$ 又得到 $4$。\n\n本课我们从正弦或余弦函数的方程读出振幅、周期和值域。",
+    ),
+    watch: t(
+      "The period divides $2\\pi$ by the coefficient of $x$: $\\frac{2\\pi}{2} = \\pi$, not $2 \\cdot 2\\pi = 4\\pi$.",
+      "周期是 $2\\pi$ 除以 $x$ 的系数：$\\frac{2\\pi}{2} = \\pi$，不是 $2 \\cdot 2\\pi = 4\\pi$。",
+    ),
+    hardWatch: t(
+      "The range runs from the midline minus the amplitude to the midline plus it: $y = 3\\cos(2x) + 1$ has range $-2 \\le y \\le 4$, not $-3 \\le y \\le 3$.",
+      "值域从中心线减振幅到中心线加振幅：$y = 3\\cos(2x) + 1$ 的值域是 $-2 \\le y \\le 4$，不是 $-3 \\le y \\le 3$。",
+    ),
     tip: t(
       "In $y = A\\sin(Bx) + D$, the period depends only on $B$: it equals $\\frac{2\\pi}{B}$. For $y = 3\\sin(4x) - 1$, the period is $\\frac{\\pi}{2}$. The coefficient in front sets the height, and the constant shifts the graph, so neither belongs in this calculation. Using $\\frac{2\\pi}{A}$ is the trap.",
       "在 $y = A\\sin(Bx) + D$ 中，周期只取决于 $B$：等于 $\\frac{2\\pi}{B}$。对 $y = 3\\sin(4x) - 1$，周期是 $\\frac{\\pi}{2}$。前面的系数决定高度，常数使图象平移，两者都不参与这个计算。用 $\\frac{2\\pi}{A}$ 就是陷阱。",
@@ -1914,6 +2328,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-matching-and-transforming-trig-graphs": {
+    intro: t(
+      "A wave rises to $3$ and falls to $-1$. Its midline is halfway, $y = 1$, and its amplitude is the distance from the midline to a peak: $3 - 1 = 2$.\n\nCheck: $\\frac{3 - (-1)}{2} = 2$.\n\nIn this lesson we read the amplitude, midline and period from a graph and match it to an equation.",
+      "一个波形最高到 $3$，最低到 $-1$。中心线在正中间，$y = 1$；振幅是中心线到波峰的距离：$3 - 1 = 2$。\n\n检验：$\\frac{3 - (-1)}{2} = 2$。\n\n本课我们从图像读出振幅、中心线和周期，并与方程对应。",
+    ),
+    watch: t(
+      "The amplitude is half the height from trough to peak: $2$ here, not $4$ and not the peak value $3$.",
+      "振幅是波谷到波峰高度的一半：这里是 $2$，不是 $4$，也不是波峰值 $3$。",
+    ),
+    hardWatch: t(
+      "A wave between $-2$ and $2$ that repeats every $\\pi$ has $A = 2$ and $B = \\frac{2\\pi}{\\pi} = 2$; if it passes through the origin rising, it is $y = 2\\sin(2x)$, and if it starts at a peak it is $y = 2\\cos(2x)$.",
+      "在 $-2$ 与 $2$ 之间、每 $\\pi$ 重复一次的波形有 $A = 2$，$B = \\frac{2\\pi}{\\pi} = 2$；若它经过原点并上升，则是 $y = 2\\sin(2x)$；若从波峰开始，则是 $y = 2\\cos(2x)$。",
+    ),
     tip: t(
       "The amplitude is half the vertical distance from a trough to a peak, equal to the distance from the centre line to a peak. A graph peaking at $1$ with troughs at $-5$ has amplitude $3$. The full height of $6$ is the tempting wrong value, and so is the peak's height itself.",
       "振幅是波谷到波峰竖直距离的一半，也等于中线到波峰的距离。波峰为 $1$、波谷为 $-5$ 的图象，振幅是 $3$。整个高度 $6$ 是诱人的错误值，波峰本身的高度也是。",
@@ -1924,6 +2350,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-triangle-area-using-sine": {
+    intro: t(
+      "A triangle with sides $8$ and $5$ and a $30^\\circ$ angle between them has area $\\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\sin 30^\\circ = \\frac{1}{2} \\cdot 40 \\cdot \\frac{1}{2} = 10$.\n\nCheck: the height to the side $8$ is $5\\sin 30^\\circ = \\frac{5}{2}$, and $\\frac{1}{2} \\cdot 8 \\cdot \\frac{5}{2} = 10$.\n\nIn this lesson we find the area of a triangle from two sides and the angle between them.",
+      "两边为 $8$ 和 $5$、夹角为 $30^\\circ$ 的三角形，面积是 $\\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\sin 30^\\circ = \\frac{1}{2} \\cdot 40 \\cdot \\frac{1}{2} = 10$。\n\n检验：边 $8$ 上的高是 $5\\sin 30^\\circ = \\frac{5}{2}$，而 $\\frac{1}{2} \\cdot 8 \\cdot \\frac{5}{2} = 10$。\n\n本课我们由两边及其夹角求三角形的面积。",
+    ),
+    watch: t(
+      "Use the angle between the two given sides, and keep both factors: the $\\frac{1}{2}$ of the formula and the sine.",
+      "要用两条已知边的夹角，并保留两个因数：公式中的 $\\frac{1}{2}$ 和正弦。",
+    ),
+    hardWatch: t(
+      "When the sine is given as a fraction, multiply it in directly: sides $8$ and $5$ with $\\sin C = \\frac{3}{5}$ give $\\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\frac{3}{5} = 12$; leaving out the $\\frac{1}{2}$ gives $24$.",
+      "正弦以分数给出时直接乘进去：两边 $8$、$5$，$\\sin C = \\frac{3}{5}$，面积是 $\\frac{1}{2} \\cdot 8 \\cdot 5 \\cdot \\frac{3}{5} = 12$；漏掉 $\\frac{1}{2}$ 会得到 $24$。",
+    ),
     tip: t(
       "With two sides and the angle between them, the area is $\\frac{1}{2}ab\\sin C$. The angle must be the included one. For sides $10$ and $6$ with a $30^\\circ$ angle between them: $\\frac{1}{2}(10)(6)\\left(\\frac{1}{2}\\right) = 15$. Omitting the sine treats the triangle as if it were right-angled.",
       "已知两边及其夹角时，面积是 $\\frac{1}{2}ab\\sin C$。这个角必须是夹角。边 $10$ 和 $6$、夹角 $30^\\circ$：$\\frac{1}{2}(10)(6)\\left(\\frac{1}{2}\\right) = 15$。漏掉正弦就相当于把三角形当成了直角三角形。",
@@ -1934,6 +2372,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-the-law-of-sines": {
+    intro: t(
+      "The law of sines says $\\frac{a}{\\sin A} = \\frac{c}{\\sin C}$, so $c = \\frac{a\\sin C}{\\sin A}$. With $a = 10$, $A = 30^\\circ$ and $C = 90^\\circ$: $c = \\frac{10 \\cdot 1}{\\frac{1}{2}} = 20$.\n\nCheck: in a $30^\\circ$-$60^\\circ$-$90^\\circ$ triangle the hypotenuse is twice the shortest side, and $2 \\cdot 10 = 20$.\n\nIn this lesson we use the law of sines to find sides of triangles.",
+      "正弦定理说 $\\frac{a}{\\sin A} = \\frac{c}{\\sin C}$，所以 $c = \\frac{a\\sin C}{\\sin A}$。取 $a = 10$，$A = 30^\\circ$，$C = 90^\\circ$：$c = \\frac{10 \\cdot 1}{\\frac{1}{2}} = 20$。\n\n检验：在 $30^\\circ$-$60^\\circ$-$90^\\circ$ 三角形中，斜边是最短边的两倍，$2 \\cdot 10 = 20$。\n\n本课我们用正弦定理求三角形的边。",
+    ),
+    watch: t(
+      "Each side is paired with the sine of its opposite angle: $c = \\frac{a\\sin C}{\\sin A}$, not $\\frac{\\sin C}{a\\sin A}$.",
+      "每条边与它对角的正弦配对：$c = \\frac{a\\sin C}{\\sin A}$，不是 $\\frac{\\sin C}{a\\sin A}$。",
+    ),
+    hardWatch: t(
+      "With sines given as fractions, divide them carefully: $\\sin A = \\frac{3}{5}$, $\\sin B = \\frac{4}{5}$ and $a = 30$ give $b = 30 \\cdot \\frac{4}{5} \\div \\frac{3}{5} = 40$; both ratios are then $50$.",
+      "正弦以分数给出时要仔细相除：$\\sin A = \\frac{3}{5}$，$\\sin B = \\frac{4}{5}$，$a = 30$ 给出 $b = 30 \\cdot \\frac{4}{5} \\div \\frac{3}{5} = 40$；此时两个比值都是 $50$。",
+    ),
     tip: t(
       "The law of sines pairs each side with its opposite angle: $\\frac{a}{\\sin A} = \\frac{c}{\\sin C}$. Solve for the unknown by multiplying: $c = \\frac{a\\sin C}{\\sin A}$. With $a = 8$, $A = 40^\\circ$ and $C = 75^\\circ$: $\\frac{8\\sin 75^\\circ}{\\sin 40^\\circ}$. Swapping the sines is the wrong expression to avoid.",
       "正弦定理把每条边与它的对角配对：$\\frac{a}{\\sin A} = \\frac{c}{\\sin C}$。乘过去解出未知量：$c = \\frac{a\\sin C}{\\sin A}$。$a = 8$，$A = 40^\\circ$，$C = 75^\\circ$ 时：$\\frac{8\\sin 75^\\circ}{\\sin 40^\\circ}$。把两个正弦对调就是要避开的错误表达式。",
@@ -1944,6 +2394,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-the-law-of-cosines": {
+    intro: t(
+      "For sides $5$ and $8$ with a $60^\\circ$ angle between them, the law of cosines gives $c^2 = 25 + 64 - 2 \\cdot 5 \\cdot 8 \\cos 60^\\circ = 89 - 40 = 49$, so $c = 7$.\n\nCheck: $7^2 = 49$.\n\nIn this lesson we use the law of cosines to find a side from two sides and the angle between them.",
+      "两边为 $5$ 和 $8$、夹角为 $60^\\circ$ 时，余弦定理给出 $c^2 = 25 + 64 - 2 \\cdot 5 \\cdot 8 \\cos 60^\\circ = 89 - 40 = 49$，所以 $c = 7$。\n\n检验：$7^2 = 49$。\n\n本课我们用余弦定理由两边及其夹角求第三边。",
+    ),
+    watch: t(
+      "The last term is subtracted: $c^2 = a^2 + b^2 - 2ab\\cos C$; writing $+ 2ab\\cos C$ is the most common slip.",
+      "最后一项是减去的：$c^2 = a^2 + b^2 - 2ab\\cos C$；写成 $+ 2ab\\cos C$ 是最常见的错误。",
+    ),
+    hardWatch: t(
+      "Multiply $2ab$ by the cosine before subtracting: for sides $6$ and $10$ with $\\cos C = \\frac{1}{2}$, $c^2 = 36 + 100 - 120 \\cdot \\frac{1}{2} = 76$, not $(136 - 120) \\cdot \\frac{1}{2} = 8$.",
+      "先把 $2ab$ 乘以余弦再相减：两边 $6$、$10$，$\\cos C = \\frac{1}{2}$ 时，$c^2 = 36 + 100 - 120 \\cdot \\frac{1}{2} = 76$，不是 $(136 - 120) \\cdot \\frac{1}{2} = 8$。",
+    ),
     tip: t(
       "With two sides and their included angle, the third side satisfies $c^2 = a^2 + b^2 - 2ab\\cos C$. For sides $5$ and $3$ with angle $120^\\circ$: $25 + 9 - 30\\cos 120^\\circ$. Keep the minus sign, keep the cosine as written, and do not forget the factor of $2$ in the last term.",
       "已知两边及其夹角时，第三边满足 $c^2 = a^2 + b^2 - 2ab\\cos C$。边 $5$ 和 $3$、夹角 $120^\\circ$：$25 + 9 - 30\\cos 120^\\circ$。保留减号，余弦按原样写出，也不要忘了最后一项的因数 $2$。",
@@ -1954,6 +2416,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-trig-equations-and-inequalities": {
+    intro: t(
+      "To solve $2\\sin t + 1 = 2$ for $0^\\circ < t < 90^\\circ$, isolate the sine: $\\sin t = \\frac{1}{2}$, so $t = 30^\\circ$.\n\nCheck: $2 \\cdot \\frac{1}{2} + 1 = 2$.\n\nIn this lesson we solve trigonometric equations and count their solutions in an interval.",
+      "在 $0^\\circ < t < 90^\\circ$ 内解 $2\\sin t + 1 = 2$，先把正弦单独留下：$\\sin t = \\frac{1}{2}$，所以 $t = 30^\\circ$。\n\n检验：$2 \\cdot \\frac{1}{2} + 1 = 2$。\n\n本课我们解三角方程，并数出它在一个区间内的解的个数。",
+    ),
+    watch: t(
+      "Isolate $\\sin t$ before naming an angle: subtract $1$, then divide by $2$.",
+      "先把 $\\sin t$ 单独留下再找角：先减去 $1$，再除以 $2$。",
+    ),
+    hardWatch: t(
+      "Over a full turn, $\\sin t = \\frac{1}{2}$ has two solutions, $30^\\circ$ and $150^\\circ$; but if isolating gives a sine greater than $1$, as $8\\sin t + 8 = 20$ gives $\\frac{3}{2}$, there are none.",
+      "在一整圈内，$\\sin t = \\frac{1}{2}$ 有两个解，$30^\\circ$ 和 $150^\\circ$；但若单独留下后正弦大于 $1$，如 $8\\sin t + 8 = 20$ 得到 $\\frac{3}{2}$，就没有解。",
+    ),
     tip: t(
       "Treat $\\sin t$ as the unknown: undo the constant and the coefficient to isolate it, then recall which angle gives that value. For $2\\sin t - \\sqrt{3} = 0$ in the first quadrant: $\\sin t = \\frac{\\sqrt{3}}{2}$, so $t = 60^\\circ$. Know the sines of $30^\\circ$, $45^\\circ$ and $60^\\circ$ by heart.",
       "把 $\\sin t$ 当作未知量：消去常数和系数把它孤立出来，再回想哪个角有这个值。第一象限内 $2\\sin t - \\sqrt{3} = 0$：$\\sin t = \\frac{\\sqrt{3}}{2}$，所以 $t = 60^\\circ$。$30^\\circ$、$45^\\circ$、$60^\\circ$ 的正弦值要熟记。",
@@ -1964,6 +2438,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-lengths-on-a-line": {
+    intro: t(
+      "Points $A$, $B$ and $C$ lie on a line in that order, so the two short pieces make the whole: $AB + BC = AC$. With $AC = 30$ and $AB = 12$, $BC = 30 - 12 = 18$.\n\nCheck: $12 + 18 = 30$.\n\nIn this lesson we find lengths on a line by adding and subtracting the pieces, and by writing an equation when one piece is a multiple of another.",
+      "点 $A$、$B$、$C$ 依次在一条直线上，所以两段短的合起来是整段：$AB + BC = AC$。$AC = 30$，$AB = 12$，则 $BC = 30 - 12 = 18$。\n\n检验：$12 + 18 = 30$。\n\n本课我们通过把各段相加、相减求直线上的长度，当一段是另一段的倍数时就列方程。",
+    ),
+    watch: t(
+      "Subtract the known piece from the whole; adding them gives $12 + 30 = 42$, longer than the whole segment.",
+      "用整段减去已知的一段；把它们相加得 $12 + 30 = 42$，比整条线段还长。",
+    ),
+    hardWatch: t(
+      "When $BC$ is $3$ times $AB$, call $AB = x$: then $x + 3x = 4x = AC$. With $AC = 48$, $x = 12$, and the question may ask for $BC = 36$ rather than $x$.",
+      "当 $BC$ 是 $AB$ 的 $3$ 倍时，设 $AB = x$：则 $x + 3x = 4x = AC$。$AC = 48$ 时 $x = 12$，而题目问的可能是 $BC = 36$，不是 $x$。",
+    ),
     tip: t(
       "For points in order on a line, the parts add to the whole: $AB + BC = AC$. Find an unknown part by subtracting. With $PR = 20$ and $PQ = 8$, we get $QR = 12$. Adding the two given lengths is the wrong operation when one of them is already the whole segment.",
       "直线上按顺序排列的点，部分之和等于整体：$AB + BC = AC$。求未知部分时做减法。$PR = 20$，$PQ = 8$ 时，$QR = 12$。如果其中一个已是整条线段，把两个给定的长度相加就错了。",
@@ -1974,6 +2460,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-reflex-and-divided-angles": {
+    intro: t(
+      "A full turn is $360^\\circ$, so the reflex angle that completes an angle of $70^\\circ$ is $360^\\circ - 70^\\circ = 290^\\circ$.\n\nCheck: $70 + 290 = 360$, and $290^\\circ$ is more than $180^\\circ$, as a reflex angle must be.\n\nIn this lesson we find reflex angles and the parts of an angle split by a ray in a given ratio.",
+      "一整圈是 $360^\\circ$，所以补全 $70^\\circ$ 角的优角是 $360^\\circ - 70^\\circ = 290^\\circ$。\n\n检验：$70 + 290 = 360$，且 $290^\\circ$ 大于 $180^\\circ$，符合优角的要求。\n\n本课我们求优角，以及被射线按给定比例分成的角的各部分。",
+    ),
+    watch: t(
+      "A reflex angle completes a full turn, $360^\\circ$; subtracting from $180^\\circ$ gives the supplement, $110^\\circ$, which is not reflex.",
+      "优角补全的是一整圈 $360^\\circ$；用 $180^\\circ$ 去减得到的是补角 $110^\\circ$，它不是优角。",
+    ),
+    hardWatch: t(
+      "A ratio $2 : 7$ splits the angle into $2 + 7 = 9$ equal shares. For $90^\\circ$, one share is $10^\\circ$, so the parts are $20^\\circ$ and $70^\\circ$; divide by the total of the ratio, not by either number.",
+      "比 $2 : 7$ 把角分成 $2 + 7 = 9$ 等份。对 $90^\\circ$，每份 $10^\\circ$，两部分是 $20^\\circ$ 和 $70^\\circ$；要除以比的总份数，而不是其中一个数。",
+    ),
     tip: t(
       "A full turn is $360^\\circ$, and a reflex angle is the larger part that completes it, between $180^\\circ$ and $360^\\circ$. So an angle of $40^\\circ$ pairs with a reflex angle of $320^\\circ$. Subtracting from $180^\\circ$ gives a supplement instead, which is not reflex.",
       "一整圈是 $360^\\circ$，优角是把它补满的较大部分，在 $180^\\circ$ 和 $360^\\circ$ 之间。所以 $40^\\circ$ 的角对应 $320^\\circ$ 的优角。用 $180^\\circ$ 去减得到的是补角，不是优角。",
@@ -1984,6 +2482,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-problem-solving-with-intersecting-lines": {
+    intro: t(
+      "Two intersecting lines make two pairs of vertical angles. If one angle is $50^\\circ$, the angle across from it is also $50^\\circ$, and each neighbor is $180^\\circ - 50^\\circ = 130^\\circ$.\n\nCheck: $50 + 130 + 50 + 130 = 360$.\n\nIn this lesson we use vertical angles, which are equal, and adjacent angles, which add to $180^\\circ$.",
+      "两条相交直线形成两对对顶角。若一个角是 $50^\\circ$，它对面的角也是 $50^\\circ$，相邻的角都是 $180^\\circ - 50^\\circ = 130^\\circ$。\n\n检验：$50 + 130 + 50 + 130 = 360$。\n\n本课我们利用对顶角相等、邻角之和为 $180^\\circ$ 来解题。",
+    ),
+    watch: t(
+      "Only the angle across is equal; the angles beside it are supplementary, so the four angles are $50^\\circ$, $130^\\circ$, $50^\\circ$, $130^\\circ$, not four of $50^\\circ$ or $90^\\circ$.",
+      "只有对面的角相等；旁边的角与它互补，所以四个角是 $50^\\circ$、$130^\\circ$、$50^\\circ$、$130^\\circ$，不是四个 $50^\\circ$ 或 $90^\\circ$。",
+    ),
+    hardWatch: t(
+      "For vertical angles $(3x + 10)^\\circ$ and $(5x - 20)^\\circ$, set them equal: $3x + 10 = 5x - 20$, so $x = 15$. For adjacent angles the equation would add them to $180$ instead.",
+      "对顶角 $(3x + 10)^\\circ$ 和 $(5x - 20)^\\circ$ 相等：$3x + 10 = 5x - 20$，所以 $x = 15$。若是邻角，方程应是二者之和等于 $180$。",
+    ),
     tip: t(
       "Two crossing lines form two pairs of equal vertical angles, and neighbouring angles add to $180^\\circ$. If one angle is $50^\\circ$, the others are $50^\\circ$, $130^\\circ$ and $130^\\circ$. All four must total $360^\\circ$, which is a quick check. Giving a complement, from $90^\\circ$, is the trap.",
       "两条相交直线形成两对相等的对顶角，相邻的角和为 $180^\\circ$。若一个角是 $50^\\circ$，其余是 $50^\\circ$、$130^\\circ$、$130^\\circ$。四个角之和必须是 $360^\\circ$，这是个快速检查。用 $90^\\circ$ 求余角就是陷阱。",
@@ -1994,6 +2504,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-solving-angle-bisector-problems": {
+    intro: t(
+      "A bisector splits an angle into two equal angles. If ray $BD$ bisects $\\angle ABC$ and $m\\angle ABC = 80^\\circ$, then $m\\angle ABD = 80^\\circ \\div 2 = 40^\\circ$.\n\nCheck: $40 + 40 = 80$.\n\nIn this lesson we halve and double angles with a bisector, and set the two halves equal when they are given as expressions.",
+      "角平分线把角分成两个相等的角。若射线 $BD$ 平分 $\\angle ABC$，$m\\angle ABC = 80^\\circ$，则 $m\\angle ABD = 80^\\circ \\div 2 = 40^\\circ$。\n\n检验：$40 + 40 = 80$。\n\n本课我们用角平分线把角减半或加倍，当两半用代数式给出时就令它们相等。",
+    ),
+    watch: t(
+      "Read which angle is given: if the half $\\angle ABD$ is $40^\\circ$, the whole $\\angle ABC$ is $80^\\circ$, not $20^\\circ$.",
+      "看清给的是哪个角：若一半 $\\angle ABD$ 是 $40^\\circ$，整个 $\\angle ABC$ 是 $80^\\circ$，不是 $20^\\circ$。",
+    ),
+    hardWatch: t(
+      "With halves $(2x + 9)^\\circ$ and $(3x - 1)^\\circ$, $2x + 9 = 3x - 1$ gives $x = 10$, each half is $29^\\circ$, and the whole angle is $58^\\circ$. Finish the question: $x$ alone is not the angle.",
+      "两半为 $(2x + 9)^\\circ$ 和 $(3x - 1)^\\circ$，由 $2x + 9 = 3x - 1$ 得 $x = 10$，每半 $29^\\circ$，整个角 $58^\\circ$。要答完题目：$x$ 本身不是角的度数。",
+    ),
     tip: t(
       "A bisector cuts an angle into two equal parts, so each part is half of the whole. If the whole angle is $80^\\circ$, each part is $40^\\circ$. Doubling instead goes the wrong way, and that value appears when the question is misread. Name the requested part from the letters.",
       "角平分线把角分成相等的两部分，所以每部分是整体的一半。整个角是 $80^\\circ$ 时，每部分是 $40^\\circ$。加倍是方向错了，看错题时就会得到这个值。根据字母确认所求的是哪部分。",
@@ -2004,6 +2526,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-relating-sides-to-opposite-angles": {
+    intro: t(
+      "In a triangle the longest side lies opposite the largest angle. With $m\\angle P = 40^\\circ$ and $m\\angle Q = 60^\\circ$, $m\\angle R = 180^\\circ - 40^\\circ - 60^\\circ = 80^\\circ$, so the longest side is opposite $\\angle R$.\n\nCheck: $80^\\circ$ is larger than both $40^\\circ$ and $60^\\circ$.\n\nIn this lesson we order the sides of a triangle by its angles, and the angles by its sides.",
+      "三角形中最长的边对着最大的角。$m\\angle P = 40^\\circ$，$m\\angle Q = 60^\\circ$，则 $m\\angle R = 180^\\circ - 40^\\circ - 60^\\circ = 80^\\circ$，所以最长边对着 $\\angle R$。\n\n检验：$80^\\circ$ 比 $40^\\circ$ 和 $60^\\circ$ 都大。\n\n本课我们根据角给三角形的边排序，也根据边给角排序。",
+    ),
+    watch: t(
+      "Find the third angle before comparing; the largest angle may be the one that is not given.",
+      "比较之前先求出第三个角；最大的角可能正是没有给出的那个。",
+    ),
+    hardWatch: t(
+      "The angle opposite a side is at the vertex not on that side. For $PQ = 5$, $QR = 7$, $PR = 9$: the smallest angle is $\\angle R$ (opposite $PQ$) and the largest is $\\angle Q$ (opposite $PR$).",
+      "一条边所对的角在不在这条边上的顶点处。$PQ = 5$，$QR = 7$，$PR = 9$：最小角是 $\\angle R$（对着 $PQ$），最大角是 $\\angle Q$（对着 $PR$）。",
+    ),
     tip: t(
       "In a triangle, the longest side lies opposite the largest angle. Find the missing angle from the sum of $180^\\circ$, then compare all three. With angles $50^\\circ$ and $60^\\circ$, the third is $70^\\circ$, so it faces the longest side. Picking the largest given angle without finding the third is the trap.",
       "三角形中，最长边对着最大角。用 $180^\\circ$ 的内角和求出缺的角，再比较三个角。两角为 $50^\\circ$ 和 $60^\\circ$ 时，第三个角是 $70^\\circ$，它对着最长边。不求第三个角，就在给定的角中选最大的，是陷阱。",
@@ -2014,6 +2548,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-the-triangle-inequality": {
+    intro: t(
+      "Each side of a triangle is shorter than the other two together. With sides $4$ and $10$, the third side $x$ must satisfy $10 - 4 < x < 10 + 4$, that is $6 < x < 14$.\n\nCheck: with $x = 8$, $4 + 8 > 10$, $4 + 10 > 8$ and $8 + 10 > 4$.\n\nIn this lesson we use the triangle inequality to decide which third sides are possible and to count them.",
+      "三角形任一边都比另两边之和短。两边为 $4$ 和 $10$，第三边 $x$ 必须满足 $10 - 4 < x < 10 + 4$，即 $6 < x < 14$。\n\n检验：$x = 8$ 时，$4 + 8 > 10$，$4 + 10 > 8$，$8 + 10 > 4$。\n\n本课我们用三角形不等式判断哪些第三边是可能的，并数出它们的个数。",
+    ),
+    watch: t(
+      "The inequalities are strict: with sides $4$ and $10$, a third side of $6$ or $14$ makes the triangle collapse into a segment.",
+      "不等式是严格的：两边为 $4$ 和 $10$ 时，第三边为 $6$ 或 $14$ 会使三角形压成一条线段。",
+    ),
+    hardWatch: t(
+      "To count whole-number lengths in $6 < x < 14$, take $7$ through $13$: $13 - 7 + 1 = 7$ lengths. Leave out both ends.",
+      "数 $6 < x < 14$ 中的整数长度，取 $7$ 到 $13$：$13 - 7 + 1 = 7$ 个。两端都不算。",
+    ),
     tip: t(
       "Each side must be shorter than the sum of the other two, so the third side lies strictly between the difference and the sum of the known ones. For sides $3$ and $8$: between $5$ and $11$. The endpoints fail, since they produce a flat figure rather than a triangle.",
       "每条边都必须小于其他两边之和，所以第三边严格介于已知两边的差与和之间。边 $3$ 和 $8$：在 $5$ 和 $11$ 之间。端点不行，因为它们形成的是一条线段而不是三角形。",
@@ -2024,6 +2570,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-classifying-triangles": {
+    intro: t(
+      "A triangle with angles $50^\\circ$ and $60^\\circ$ has third angle $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$. All three are less than $90^\\circ$, so it is acute, and the angles are all different, so it is scalene.\n\nCheck: $50 + 60 + 70 = 180$.\n\nIn this lesson we classify triangles by their angles and sides, and use side lengths to decide whether the largest angle is acute, right or obtuse.",
+      "三角形两个角为 $50^\\circ$ 和 $60^\\circ$，第三个角是 $180^\\circ - 50^\\circ - 60^\\circ = 70^\\circ$。三个角都小于 $90^\\circ$，所以是锐角三角形；三个角各不相同，所以是不等边三角形。\n\n检验：$50 + 60 + 70 = 180$。\n\n本课我们按角和边给三角形分类，并用边长判断最大角是锐角、直角还是钝角。",
+    ),
+    watch: t(
+      "Decide by the largest angle, which may be the missing one: angles $30^\\circ$ and $40^\\circ$ leave $110^\\circ$, so that triangle is obtuse.",
+      "按最大角判断，它可能是没给出的那个：$30^\\circ$ 和 $40^\\circ$ 留下 $110^\\circ$，所以那是钝角三角形。",
+    ),
+    hardWatch: t(
+      "Compare the square of the longest side with the sum of the other two squares. For $6$, $8$, $11$: $121 > 36 + 64 = 100$, so the triangle is obtuse; equal would mean right, less would mean acute.",
+      "把最长边的平方与另两边平方和比较。对 $6$、$8$、$11$：$121 > 36 + 64 = 100$，所以是钝角三角形；相等则为直角，小于则为锐角。",
+    ),
     tip: t(
       "Find the third angle from the sum of $180^\\circ$, then classify by the largest angle: over $90^\\circ$ is obtuse, exactly $90^\\circ$ is right, and otherwise acute. Angles of $50^\\circ$ and $30^\\circ$ leave $100^\\circ$, so the triangle is obtuse. Judging from the two given angles alone is the trap.",
       "用 $180^\\circ$ 的内角和求出第三个角，再按最大角分类：大于 $90^\\circ$ 是钝角，恰好 $90^\\circ$ 是直角，否则是锐角。$50^\\circ$ 和 $30^\\circ$ 的角剩下 $100^\\circ$，所以是钝角三角形。只看给定的两个角就是陷阱。",
@@ -2034,6 +2592,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-angle-and-shape-properties": {
+    intro: t(
+      "A quadrilateral with four right angles is a rectangle; if its sides are $9$, $4$, $9$ and $4$, the sides are not all equal, so it is not a square, and rectangle is the best name.\n\nCheck: opposite sides are equal and every angle is $90^\\circ$, as in any rectangle.\n\nIn this lesson we name quadrilaterals by their properties and decide which statements about them must be true.",
+      "有四个直角的四边形是长方形；若边长为 $9$、$4$、$9$、$4$，四边不全相等，所以不是正方形，最恰当的名称是长方形。\n\n检验：对边相等，每个角都是 $90^\\circ$，与长方形一致。\n\n本课我们根据性质给四边形命名，并判断关于它们的哪些说法一定成立。",
+    ),
+    watch: t(
+      "Pick the most specific name that fits: a rectangle is also a parallelogram, but rectangle says more.",
+      "选最具体又符合的名称：长方形也是平行四边形，但“长方形”说得更多。",
+    ),
+    hardWatch: t(
+      "In parallelogram $ABCD$ with $m\\angle A = 70^\\circ$, what must hold is $m\\angle C = 70^\\circ$, $m\\angle B = 110^\\circ$ and $CD = AB$. Nothing forces the diagonals to be equal or the sides to be equal.",
+      "在平行四边形 $ABCD$ 中，$m\\angle A = 70^\\circ$，一定成立的是 $m\\angle C = 70^\\circ$，$m\\angle B = 110^\\circ$，$CD = AB$。没有条件使对角线相等或四边相等。",
+    ),
     tip: t(
       "Choose the most specific name that fits. Four right angles make a rectangle; it is a square only if all sides are equal. A rhombus needs four equal sides, and a trapezoid has parallel sides but lacks these conditions. A figure with sides of $6$, $4$, $6$ and $4$ and right angles is a rectangle.",
       "选择最具体且符合的名称。四个直角是矩形；只有所有边相等才是正方形。菱形需要四条边相等，梯形有平行边但不具备这些条件。边为 $6$、$4$、$6$、$4$ 且都是直角的图形是矩形。",
@@ -2044,6 +2614,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-interior-angles-of-polygons": {
+    intro: t(
+      "A polygon with $n$ sides splits into $n - 2$ triangles from one vertex, so its angles add to $(n - 2) \\cdot 180^\\circ$. For $8$ sides: $6 \\cdot 180^\\circ = 1080^\\circ$.\n\nCheck: a square has $(4 - 2) \\cdot 180 = 360$, four right angles.\n\nIn this lesson we find the sum of the interior angles of a polygon and use it to find a missing angle.",
+      "$n$ 边形从一个顶点出发可分成 $n - 2$ 个三角形，所以内角和是 $(n - 2) \\cdot 180^\\circ$。$8$ 边形：$6 \\cdot 180^\\circ = 1080^\\circ$。\n\n检验：正方形是 $(4 - 2) \\cdot 180 = 360$，正好四个直角。\n\n本课我们求多边形的内角和，并用它求缺少的角。",
+    ),
+    watch: t(
+      "Use $n - 2$ triangles, not $n$: an $8$-sided polygon has $1080^\\circ$, not $8 \\cdot 180^\\circ = 1440^\\circ$.",
+      "用 $n - 2$ 个三角形，不是 $n$ 个：$8$ 边形的内角和是 $1080^\\circ$，不是 $8 \\cdot 180^\\circ = 1440^\\circ$。",
+    ),
+    hardWatch: t(
+      "A hexagon's angles add to $720^\\circ$. With five angles of $110^\\circ$, $130^\\circ$, $120^\\circ$, $125^\\circ$ and $115^\\circ$, the sixth is $720^\\circ - 600^\\circ = 120^\\circ$.",
+      "六边形的内角和是 $720^\\circ$。五个角为 $110^\\circ$、$130^\\circ$、$120^\\circ$、$125^\\circ$、$115^\\circ$，第六个是 $720^\\circ - 600^\\circ = 120^\\circ$。",
+    ),
     tip: t(
       "A polygon with $n$ sides divides into $n - 2$ triangles from one vertex, so its interior angles add to $(n - 2)180^\\circ$. For a decagon: $8(180^\\circ) = 1440^\\circ$. Multiplying $n$ by $180^\\circ$ overcounts by two triangles, and that number is usually offered among the options.",
       "$n$ 边形从一个顶点出发可分成 $n - 2$ 个三角形，所以内角和是 $(n - 2)180^\\circ$。十边形：$8(180^\\circ) = 1440^\\circ$。用 $n$ 乘 $180^\\circ$ 多算了两个三角形，这个数通常就在选项中。",
@@ -2054,6 +2636,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-angles-in-parallelograms": {
+    intro: t(
+      "In a parallelogram, consecutive angles add to $180^\\circ$ and opposite angles are equal. If $m\\angle A = 75^\\circ$, then $m\\angle B = 180^\\circ - 75^\\circ = 105^\\circ$.\n\nCheck: $75 + 105 + 75 + 105 = 360$.\n\nIn this lesson we find angles in parallelograms, using equal opposite angles and supplementary consecutive angles.",
+      "平行四边形中邻角之和为 $180^\\circ$，对角相等。若 $m\\angle A = 75^\\circ$，则 $m\\angle B = 180^\\circ - 75^\\circ = 105^\\circ$。\n\n检验：$75 + 105 + 75 + 105 = 360$。\n\n本课我们利用对角相等、邻角互补求平行四边形的角。",
+    ),
+    watch: t(
+      "$\\angle A$ and $\\angle B$ are neighbors, so they are supplementary; $\\angle C$ is the one equal to $\\angle A$.",
+      "$\\angle A$ 与 $\\angle B$ 相邻，所以互补；与 $\\angle A$ 相等的是 $\\angle C$。",
+    ),
+    hardWatch: t(
+      "Opposite angles $(4x + 6)^\\circ$ and $(5x - 9)^\\circ$ are equal, so $x = 15$ and each is $66^\\circ$; then $m\\angle B = 180^\\circ - 66^\\circ = 114^\\circ$. The question asks for $\\angle B$, not $x$.",
+      "对角 $(4x + 6)^\\circ$ 与 $(5x - 9)^\\circ$ 相等，所以 $x = 15$，每个都是 $66^\\circ$；于是 $m\\angle B = 180^\\circ - 66^\\circ = 114^\\circ$。题目问的是 $\\angle B$，不是 $x$。",
+    ),
     tip: t(
       "Consecutive angles of a parallelogram are supplementary, since the parallel sides make co-interior angles. So $\\angle A$ and $\\angle B$ add to $180^\\circ$. If $\\angle A$ is $60^\\circ$, then $\\angle B$ is $120^\\circ$. Answering with the same angle treats them as opposite, which they are not.",
       "平行四边形的邻角互补，因为平行边形成同旁内角。所以 $\\angle A$ 和 $\\angle B$ 之和为 $180^\\circ$。若 $\\angle A$ 是 $60^\\circ$，则 $\\angle B$ 是 $120^\\circ$。答成相同的角，就把它们当成了对角，其实不是。",
@@ -2064,6 +2658,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-lengths-with-parallel-sides": {
+    intro: t(
+      "A parallelogram has two pairs of equal sides, so its perimeter is twice the sum of two adjacent sides. With one side $8$ and perimeter $50$, the adjacent side is $50 \\div 2 - 8 = 17$.\n\nCheck: $2(8 + 17) = 50$.\n\nIn this lesson we find side lengths of parallelograms from perimeters and the midsegment of a trapezoid from its bases.",
+      "平行四边形有两组相等的边，所以周长是两条邻边之和的两倍。一边为 $8$、周长为 $50$，邻边是 $50 \\div 2 - 8 = 17$。\n\n检验：$2(8 + 17) = 50$。\n\n本课我们由周长求平行四边形的边长，由上下底求梯形的中位线。",
+    ),
+    watch: t(
+      "Halve the perimeter before subtracting: $50 - 8 = 42$ counts the other three sides, not one.",
+      "先把周长减半再相减：$50 - 8 = 42$ 是另外三条边的和，不是一条边。",
+    ),
+    hardWatch: t(
+      "The segment joining the midpoints of a trapezoid's legs is the average of the bases: for bases $10$ and $24$, it is $\\frac{10 + 24}{2} = 17$, not their sum or difference.",
+      "连接梯形两腰中点的线段等于两底的平均数：两底为 $10$ 和 $24$ 时，它是 $\\frac{10 + 24}{2} = 17$，不是两底之和或之差。",
+    ),
     tip: t(
       "A parallelogram's perimeter is twice the sum of two adjacent sides, since opposite sides match. So halve the perimeter, then subtract the known side. A perimeter of $40$ with one side $8$ leaves an adjacent side of $12$. Subtracting the side from the whole perimeter skips the halving and overshoots.",
       "平行四边形的周长是两条邻边之和的两倍，因为对边相等。所以先把周长减半，再减去已知边。周长 $40$、一边 $8$，邻边就是 $12$。直接从整个周长中减去这条边，没有减半，结果偏大。",
@@ -2074,6 +2680,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-lengths-in-regular-polygons": {
+    intro: t(
+      "All sides of a regular polygon are equal, so each side is the perimeter divided by the number of sides. A regular octagon with perimeter $72$ has sides $72 \\div 8 = 9$.\n\nCheck: $8 \\cdot 9 = 72$.\n\nIn this lesson we find sides and perimeters of regular polygons, including figures built from equal triangles.",
+      "正多边形各边相等，所以每条边等于周长除以边数。周长 $72$ 的正八边形边长为 $72 \\div 8 = 9$。\n\n检验：$8 \\cdot 9 = 72$。\n\n本课我们求正多边形的边长和周长，包括由相等三角形拼成的图形。",
+    ),
+    watch: t(
+      "Divide by the number of sides of this polygon; a hexagon has $6$ sides and a pentagon $5$.",
+      "要除以这个多边形的边数；六边形有 $6$ 条边，五边形有 $5$ 条。",
+    ),
+    hardWatch: t(
+      "A regular hexagon made of $6$ equilateral triangles has the triangles' outer sides as its perimeter. If one triangle's perimeter is $30$, each side is $10$, and the hexagon's perimeter is $6 \\cdot 10 = 60$: the inner sides are not part of it.",
+      "由 $6$ 个等边三角形组成的正六边形，周长由三角形的外边组成。若一个三角形周长为 $30$，每边是 $10$，六边形周长是 $6 \\cdot 10 = 60$：内部的边不算在内。",
+    ),
     tip: t(
       "A regular polygon has equal sides, so one side is the perimeter divided by the number of sides. A regular pentagon with a perimeter of $35$ has sides of $7$. Multiplying instead gives a larger number than the perimeter, an impossible value for one side of the shape.",
       "正多边形的边都相等，所以一条边等于周长除以边数。周长 $35$ 的正五边形，边长是 $7$。做乘法得到的数比周长还大，对图形的一条边来说是不可能的。",
@@ -2084,6 +2702,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-translating-and-reflecting-a-point": {
+    intro: t(
+      "Reflecting across the $x$-axis keeps $x$ and changes the sign of $y$: $(3, -5)$ becomes $(3, 5)$.\n\nCheck: $(3, -5)$ and $(3, 5)$ are the same distance, $5$, from the $x$-axis, on opposite sides.\n\nIn this lesson we reflect points across the axes and translate them, one move at a time and in order.",
+      "关于 $x$ 轴对称时 $x$ 不变，$y$ 变号：$(3, -5)$ 变成 $(3, 5)$。\n\n检验：$(3, -5)$ 与 $(3, 5)$ 到 $x$ 轴的距离都是 $5$，分在两侧。\n\n本课我们把点关于坐标轴对称，并作平移，一步一步按顺序进行。",
+    ),
+    watch: t(
+      "Across the $x$-axis, $y$ changes sign; across the $y$-axis, $x$ changes sign. Mixing them up gives $(-3, -5)$ instead of $(3, 5)$.",
+      "关于 $x$ 轴对称，$y$ 变号；关于 $y$ 轴对称，$x$ 变号。弄混了就会得到 $(-3, -5)$ 而不是 $(3, 5)$。",
+    ),
+    hardWatch: t(
+      "Do the moves in the order given. $(2, 4)$ moved $3$ right and $1$ down is $(5, 3)$, and reflected across the $y$-axis it is $(-5, 3)$; reflecting first would give $(1, 3)$.",
+      "按给定的顺序移动。$(2, 4)$ 向右 $3$、向下 $1$ 得 $(5, 3)$，再关于 $y$ 轴对称得 $(-5, 3)$；先对称会得到 $(1, 3)$。",
+    ),
     tip: t(
       "A reflection across the $x$-axis keeps $x$ and negates $y$, and a reflection across the $y$-axis does the reverse. So $(2, -5)$ across the $x$-axis becomes $(2, 5)$. Mixing up the axes changes the wrong coordinate; the axis named is the one whose coordinate stays put.",
       "关于 $x$ 轴的对称保持 $x$ 不变，把 $y$ 变号；关于 $y$ 轴的对称正好相反。所以 $(2, -5)$ 关于 $x$ 轴的对称点是 $(2, 5)$。把轴弄混就改错了坐标；所指定的轴，其对应坐标不变。",
@@ -2094,6 +2724,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-applying-a-rigid-motion": {
+    intro: t(
+      "Rotations, reflections and translations move a figure without stretching it, so lengths and angles stay the same. A segment of length $12$ that is rotated and then translated still has length $12$.\n\nCheck: no step of a rigid motion changes a distance, so no number in the question changes the answer.\n\nIn this lesson we use what rigid motions keep, and rotate points by $90^\\circ$ about the origin.",
+      "旋转、轴对称和平移移动图形而不拉伸它，所以长度和角度不变。长度为 $12$ 的线段经旋转再平移后长度仍是 $12$。\n\n检验：刚体运动的每一步都不改变距离，所以题目里的其他数都不影响答案。\n\n本课我们利用刚体运动保持不变的量，并把点绕原点旋转 $90^\\circ$。",
+    ),
+    watch: t(
+      "The angle a segment makes with a line can change under a rotation, but its length cannot; do not mix the given angle into the length.",
+      "旋转后线段与直线的夹角可以改变，但长度不能变；不要把给出的角混进长度里。",
+    ),
+    hardWatch: t(
+      "A $90^\\circ$ counterclockwise rotation about the origin sends $(x, y)$ to $(-y, x)$: $(3, 5)$ goes to $(-5, 3)$. Clockwise would give $(5, -3)$.",
+      "绕原点逆时针旋转 $90^\\circ$ 把 $(x, y)$ 变成 $(-y, x)$：$(3, 5)$ 变成 $(-5, 3)$。顺时针则得到 $(5, -3)$。",
+    ),
     tip: t(
       "Rotations, translations and reflections are rigid motions: they move a figure without changing lengths or angle measures. So after any sequence, a segment of length $9$ still has length $9$. The stated angle of the rotation is irrelevant to the length, so do not use it in a calculation.",
       "旋转、平移和对称都是刚体运动：它们移动图形，但不改变长度和角度。所以经过任何一连串这样的变换，长度为 $9$ 的线段仍是 $9$。给出的角度与长度无关，所以不要用它来计算。",
@@ -2104,6 +2746,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-dilating-a-figure": {
+    intro: t(
+      "A dilation centered at the origin with scale factor $k$ multiplies both coordinates by $k$: with $k = 3$, $(2, -5)$ goes to $(6, -15)$.\n\nCheck: $(6, -15)$ is on the same ray from the origin, $3$ times as far.\n\nIn this lesson we dilate points and figures and see how lengths and areas change.",
+      "以原点为中心、比例因子为 $k$ 的位似变换把两个坐标都乘以 $k$：$k = 3$ 时 $(2, -5)$ 变成 $(6, -15)$。\n\n检验：$(6, -15)$ 在从原点出发的同一条射线上，距离是原来的 $3$ 倍。\n\n本课我们对点和图形作位似变换，看长度和面积如何变化。",
+    ),
+    watch: t(
+      "Multiply, do not add: $(2, -5)$ with factor $3$ is $(6, -15)$, not $(5, -2)$.",
+      "要相乘，不是相加：$(2, -5)$ 乘因子 $3$ 是 $(6, -15)$，不是 $(5, -2)$。",
+    ),
+    hardWatch: t(
+      "Lengths scale by $k$ and areas by $k^2$. A $2$ by $5$ rectangle dilated by $3$ is $6$ by $15$, with area $90 = 9 \\cdot 10$, not $3 \\cdot 10 = 30$.",
+      "长度乘 $k$，面积乘 $k^2$。$2$ 乘 $5$ 的长方形按 $3$ 放大后是 $6$ 乘 $15$，面积 $90 = 9 \\cdot 10$，不是 $3 \\cdot 10 = 30$。",
+    ),
     tip: t(
       "A dilation centred at the origin with scale factor $k$ multiplies both coordinates by $k$, keeping their signs. So $(2, -3)$ with $k = 4$ goes to $(8, -12)$. Adding $k$ to the coordinates describes a translation, which is the error that these options exploit.",
       "以原点为中心、比例系数为 $k$ 的位似，把两个坐标都乘 $k$，符号不变。所以 $(2, -3)$ 在 $k = 4$ 时变为 $(8, -12)$。给坐标加 $k$ 描述的是平移，这些选项正是利用了这个错误。",
@@ -2114,6 +2768,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-lengths-using-parallel-lines": {
+    intro: t(
+      "When $DE \\parallel BC$ in triangle $ABC$, the parallel line cuts the sides in the same ratio: $\\frac{AD}{DB} = \\frac{AE}{EC}$. With $AD = 6$, $DB = 9$ and $AE = 8$, $EC = 8 \\cdot \\frac{9}{6} = 12$.\n\nCheck: $\\frac{6}{9} = \\frac{8}{12}$, both $\\frac{2}{3}$.\n\nIn this lesson we use parallel lines in triangles to find lengths, through equal ratios and similar triangles.",
+      "三角形 $ABC$ 中 $DE \\parallel BC$ 时，平行线按相同的比例截两边：$\\frac{AD}{DB} = \\frac{AE}{EC}$。$AD = 6$，$DB = 9$，$AE = 8$，则 $EC = 8 \\cdot \\frac{9}{6} = 12$。\n\n检验：$\\frac{6}{9} = \\frac{8}{12}$，都等于 $\\frac{2}{3}$。\n\n本课我们利用三角形中的平行线，通过相等的比和相似三角形求长度。",
+    ),
+    watch: t(
+      "Match the pieces in the same order on both sides: $AD$ goes with $AE$ and $DB$ with $EC$.",
+      "两边的线段要按同样的顺序对应：$AD$ 对 $AE$，$DB$ 对 $EC$。",
+    ),
+    hardWatch: t(
+      "For $DE$ use the whole side: triangle $ADE$ is similar to $ABC$ with ratio $\\frac{AD}{AB} = \\frac{6}{15}$, so with $BC = 20$, $DE = 20 \\cdot \\frac{6}{15} = 8$. Using $\\frac{AD}{DB}$ here would be wrong.",
+      "求 $DE$ 要用整条边：三角形 $ADE$ 与 $ABC$ 相似，比为 $\\frac{AD}{AB} = \\frac{6}{15}$，所以 $BC = 20$ 时 $DE = 20 \\cdot \\frac{6}{15} = 8$。这里用 $\\frac{AD}{DB}$ 就错了。",
+    ),
     tip: t(
       "A line parallel to one side of a triangle cuts the other two sides in the same ratio: $\\frac{AD}{DB} = \\frac{AE}{EC}$. With $AD = 6$, $DB = 3$ and $AE = 8$, we get $EC = 4$. Match the pieces in the same order on both sides. Flipping one fraction is the trap.",
       "与三角形一边平行的直线，把另外两边分成相同的比：$\\frac{AD}{DB} = \\frac{AE}{EC}$。$AD = 6$，$DB = 3$，$AE = 8$ 时，$EC = 4$。两边的线段要按相同顺序对应。颠倒一个分数就是陷阱。",
@@ -2124,6 +2790,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-diagonals-and-perimeters-with-the-pythagorean-theorem": {
+    intro: t(
+      "A rectangle's diagonal is the hypotenuse of a right triangle whose legs are the sides. For a $9$ by $12$ rectangle: $\\sqrt{9^2 + 12^2} = \\sqrt{225} = 15$.\n\nCheck: $81 + 144 = 225 = 15^2$.\n\nIn this lesson we find diagonals of rectangles, and use a diagonal and one side to find the other side and the perimeter.",
+      "长方形的对角线是以两边为直角边的直角三角形的斜边。$9$ 乘 $12$ 的长方形：$\\sqrt{9^2 + 12^2} = \\sqrt{225} = 15$。\n\n检验：$81 + 144 = 225 = 15^2$。\n\n本课我们求长方形的对角线，并由对角线和一边求另一边和周长。",
+    ),
+    watch: t(
+      "Square, add, then take the root: the diagonal is $15$, not $9 + 12 = 21$.",
+      "先平方、再相加、再开方：对角线是 $15$，不是 $9 + 12 = 21$。",
+    ),
+    hardWatch: t(
+      "From a diagonal of $15$ and a side of $9$, the other side is $\\sqrt{225 - 81} = 12$, and the perimeter is $2(9 + 12) = 42$. Subtract the squares, and count every side.",
+      "由对角线 $15$ 和一边 $9$，另一边是 $\\sqrt{225 - 81} = 12$，周长是 $2(9 + 12) = 42$。平方要相减，每条边都要算上。",
+    ),
     tip: t(
       "A rectangle's diagonal is the hypotenuse of a right triangle whose legs are the sides: $d = \\sqrt{\\ell^2 + w^2}$. For $6$ by $8$: $d = 10$. Adding the sides, to $14$, is the shortcut that fails; a straight diagonal is shorter than going along two sides.",
       "矩形的对角线是直角三角形的斜边，两条直角边是矩形的边：$d = \\sqrt{\\ell^2 + w^2}$。$6$ 乘 $8$ 时：$d = 10$。把边相加得 $14$，这个捷径行不通；直的对角线比沿两边走要短。",
@@ -2134,6 +2812,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-lengths-in-figures-with-the-pythagorean-theorem": {
+    intro: t(
+      "A $13$-foot ladder leans on a wall with its foot $5$ feet out. The wall, the ground and the ladder form a right triangle with hypotenuse $13$, so the height is $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$ feet.\n\nCheck: $5^2 + 12^2 = 25 + 144 = 169 = 13^2$.\n\nIn this lesson we find the right triangle hidden in a situation and use the Pythagorean theorem on it.",
+      "一架 $13$ 英尺的梯子靠在墙上，梯脚离墙 $5$ 英尺。墙、地面和梯子组成斜边为 $13$ 的直角三角形，所以高度是 $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$ 英尺。\n\n检验：$5^2 + 12^2 = 25 + 144 = 169 = 13^2$。\n\n本课我们找出情境中隐藏的直角三角形，并对它使用勾股定理。",
+    ),
+    watch: t(
+      "Decide which length is the hypotenuse: the slanted ladder or cable is, so subtract squares to find a leg.",
+      "先判断哪段是斜边：斜着的梯子或缆绳是斜边，所以求直角边时平方相减。",
+    ),
+    hardWatch: t(
+      "A walk $5$ miles north and then $12$ miles east ends $\\sqrt{5^2 + 12^2} = 13$ miles from the start in a straight line; the $17$ miles walked is the path, not the distance.",
+      "向北走 $5$ 英里再向东走 $12$ 英里，终点到起点的直线距离是 $\\sqrt{5^2 + 12^2} = 13$ 英里；走过的 $17$ 英里是路程，不是距离。",
+    ),
     tip: t(
       "Locate the right angle and label the slanted length as the hypotenuse. To find a leg, subtract: $\\text{leg} = \\sqrt{c^2 - a^2}$. A $10$-foot ladder whose foot is $6$ feet from a wall reaches $8$ feet up. Adding the squares would make the leg longer than the ladder, which is impossible.",
       "找到直角，把斜着的长度标为斜边。求直角边时做减法：$\\text{leg} = \\sqrt{c^2 - a^2}$（leg 为直角边）。$10$ 英尺的梯子，底端离墙 $6$ 英尺，能够到 $8$ 英尺高。把平方相加，直角边就比梯子还长，这是不可能的。",
@@ -2144,6 +2834,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-altitudes-and-areas-with-the-pythagorean-theorem": {
+    intro: t(
+      "The altitude to the base of an isosceles triangle splits the base in half. With legs $10$ and base $12$, each half is $6$, so the altitude is $\\sqrt{10^2 - 6^2} = \\sqrt{64} = 8$.\n\nCheck: $6^2 + 8^2 = 100 = 10^2$.\n\nIn this lesson we find altitudes with the Pythagorean theorem and use them to find areas.",
+      "等腰三角形底边上的高把底边平分。腰为 $10$、底为 $12$，每半是 $6$，所以高是 $\\sqrt{10^2 - 6^2} = \\sqrt{64} = 8$。\n\n检验：$6^2 + 8^2 = 100 = 10^2$。\n\n本课我们用勾股定理求高，再用高求面积。",
+    ),
+    watch: t(
+      "Use half the base as the leg of the right triangle; using the whole base, $12$, gives $\\sqrt{100 - 144}$, which is not a length.",
+      "直角三角形的直角边要用底边的一半；用整条底边 $12$ 会得到 $\\sqrt{100 - 144}$，这不是长度。",
+    ),
+    hardWatch: t(
+      "Once the altitude is $8$, the area is $\\frac{1}{2} \\cdot 12 \\cdot 8 = 48$. Use the whole base here, and the altitude rather than the slanted leg.",
+      "求出高为 $8$ 后，面积是 $\\frac{1}{2} \\cdot 12 \\cdot 8 = 48$。这里要用整条底边，并用高而不是斜着的腰。",
+    ),
     tip: t(
       "In an isosceles triangle, the altitude to the base cuts the base in half, forming two right triangles. The leg of the isosceles triangle is the hypotenuse. With equal sides of $10$ and base $12$: half the base is $6$, so the altitude is $8$. Using the entire base is the common slip.",
       "等腰三角形中，底边上的高把底边平分，形成两个直角三角形。等腰三角形的腰是斜边。腰为 $10$、底为 $12$ 时：底的一半是 $6$，所以高是 $8$。用整条底边是常见的疏漏。",
@@ -2154,6 +2856,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-checking-and-applying-pythagorean-relationships": {
+    intro: t(
+      "A triangle is right exactly when the square of its longest side equals the sum of the other two squares. For $8$, $15$, $17$: $64 + 225 = 289 = 17^2$, so it is a right triangle.\n\nCheck: the right angle is opposite the longest side, $17$.\n\nIn this lesson we test whether three lengths form a right triangle and find the length that makes one.",
+      "三角形是直角三角形，当且仅当最长边的平方等于另两边平方和。对 $8$、$15$、$17$：$64 + 225 = 289 = 17^2$，所以是直角三角形。\n\n检验：直角对着最长边 $17$。\n\n本课我们检验三条长度能否组成直角三角形，并求出使它成为直角三角形的长度。",
+    ),
+    watch: t(
+      "Test with squares, not the lengths: $8 + 15 = 23$ tells nothing about a right angle.",
+      "要用平方检验，而不是长度本身：$8 + 15 = 23$ 与直角无关。",
+    ),
+    hardWatch: t(
+      "For sides $8$, $15$ and a longest side $x$ with a right angle opposite $x$: $x^2 = 64 + 225 = 289$, so $x = 17$. Take the root at the end.",
+      "边为 $8$、$15$，最长边为 $x$ 且 $x$ 所对的角是直角：$x^2 = 64 + 225 = 289$，所以 $x = 17$。最后要开平方。",
+    ),
     tip: t(
       "If the two shorter sides' squares add to the longest side's square, the triangle is right, and the right angle lies opposite the longest side. For $8$, $15$ and $17$: $64 + 225 = 289$. An option that places the right angle elsewhere fails: the longest side faces the largest angle.",
       "如果两条较短边的平方和等于最长边的平方，这个三角形是直角三角形，直角对着最长边。对 $8$、$15$、$17$：$64 + 225 = 289$。把直角放在别处的选项不成立：最长边对着最大的角。",
@@ -2164,6 +2878,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-length-from-an-angle-measure": {
+    intro: t(
+      "In a right triangle, $\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$. With hypotenuse $20$ and an angle of $40^\\circ$, the opposite side is $20\\sin 40^\\circ$.\n\nCheck: $\\frac{20\\sin 40^\\circ}{20} = \\sin 40^\\circ$, the opposite side over the hypotenuse.\n\nIn this lesson we write expressions for sides of right triangles from one side and an acute angle, choosing sine, cosine or tangent.",
+      "直角三角形中 $\\sin\\theta = \\frac{\\text{对边}}{\\text{斜边}}$。斜边 $20$、角 $40^\\circ$，则对边是 $20\\sin 40^\\circ$。\n\n检验：$\\frac{20\\sin 40^\\circ}{20} = \\sin 40^\\circ$，正是对边比斜边。\n\n本课我们由一条边和一个锐角，选用正弦、余弦或正切，写出直角三角形边长的表达式。",
+    ),
+    watch: t(
+      "Name the sides from the given angle: opposite with hypotenuse is sine, adjacent with hypotenuse is cosine, opposite with adjacent is tangent.",
+      "从给定的角出发确定各边：对边与斜边用正弦，邻边与斜边用余弦，对边与邻边用正切。",
+    ),
+    hardWatch: t(
+      "For a $50$-foot shadow and an angle of elevation of $30^\\circ$ at its tip, the shadow is adjacent and the height opposite: $\\tan 30^\\circ = \\frac{h}{50}$, so $h = 50\\tan 30^\\circ$, not $\\frac{50}{\\tan 30^\\circ}$.",
+      "影长 $50$ 英尺，从影子末端看杆顶的仰角为 $30^\\circ$：影子是邻边，杆高是对边，$\\tan 30^\\circ = \\frac{h}{50}$，所以 $h = 50\\tan 30^\\circ$，不是 $\\frac{50}{\\tan 30^\\circ}$。",
+    ),
     tip: t(
       "Label the sides from the given angle, then choose the ratio linking the known side and the unknown one. With the hypotenuse known and the opposite side wanted, use sine: opposite equals hypotenuse times $\\sin\\theta$. For hypotenuse $9$ at $50^\\circ$: $9\\sin 50^\\circ$. Cosine would give the adjacent side.",
       "从给定的角出发标出各边，再选择连接已知边和未知边的比。已知斜边、求对边，用正弦：对边等于斜边乘 $\\sin\\theta$。斜边 $9$、角 $50^\\circ$：$9\\sin 50^\\circ$。余弦给出的是邻边。",
@@ -2174,6 +2900,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-writing-an-inverse-trigonometric-expression": {
+    intro: t(
+      "If the side opposite $\\theta$ is $5$ and the hypotenuse is $13$, then $\\sin\\theta = \\frac{5}{13}$, so $\\theta = \\sin^{-1}\\left(\\frac{5}{13}\\right)$.\n\nCheck: taking the sine of both sides gives back $\\sin\\theta = \\frac{5}{13}$.\n\nIn this lesson we write an angle with an inverse trigonometric function once we know which two sides are given.",
+      "若 $\\theta$ 的对边是 $5$、斜边是 $13$，则 $\\sin\\theta = \\frac{5}{13}$，所以 $\\theta = \\sin^{-1}\\left(\\frac{5}{13}\\right)$。\n\n检验：两边取正弦，又得到 $\\sin\\theta = \\frac{5}{13}$。\n\n本课我们在知道给出的是哪两条边后，用反三角函数写出角。",
+    ),
+    watch: t(
+      "Choose the inverse that matches the sides: opposite and hypotenuse call for $\\sin^{-1}$, not $\\cos^{-1}$ or $\\tan^{-1}$.",
+      "选与边对应的反函数：对边和斜边用 $\\sin^{-1}$，不是 $\\cos^{-1}$ 或 $\\tan^{-1}$。",
+    ),
+    hardWatch: t(
+      "A ramp that rises $3$ over a horizontal run of $10$ gives the opposite and adjacent sides, so its angle is $\\tan^{-1}\\left(\\frac{3}{10}\\right)$; the $10$ is not the ramp's slanted length.",
+      "坡道在水平距离 $10$ 上升高 $3$，给出的是对边和邻边，所以角是 $\\tan^{-1}\\left(\\frac{3}{10}\\right)$；$10$ 不是坡道斜面的长度。",
+    ),
     tip: t(
       "An inverse function recovers an angle from a ratio. Identify which sides you know relative to the angle, form the ratio, then apply the matching inverse. With opposite $3$ and hypotenuse $8$: $\\theta = \\sin^{-1}\\left(\\frac{3}{8}\\right)$. Using $\\cos^{-1}$ needs the adjacent side, and the fraction must not be flipped.",
       "反函数由比值还原角度。确定已知的边相对于这个角是哪两条，写出比值，再用对应的反函数。对边 $3$、斜边 $8$：$\\theta = \\sin^{-1}\\left(\\frac{3}{8}\\right)$。用 $\\cos^{-1}$ 需要邻边，分数也不能颠倒。",
@@ -2184,6 +2922,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-areas-of-composite-rectilinear-figures": {
+    intro: t(
+      "An L-shaped figure with right corners can be cut into two rectangles. If it is a $10$ by $6$ rectangle with a $4$ by $3$ corner removed, its area is $60 - 12 = 48$.\n\nCheck: cut it instead into a $6$ by $6$ piece and a $4$ by $3$ piece: $36 + 12 = 48$.\n\nIn this lesson we find areas and perimeters of figures made of rectangles, filling in missing lengths from the ones given.",
+      "直角拐角的 L 形图形可以切成两个长方形。若它是 $10$ 乘 $6$ 的长方形去掉一个 $4$ 乘 $3$ 的角，面积是 $60 - 12 = 48$。\n\n检验：改切成 $6$ 乘 $6$ 和 $4$ 乘 $3$ 两块：$36 + 12 = 48$。\n\n本课我们求由长方形组成的图形的面积和周长，并由已知长度补出缺少的长度。",
+    ),
+    watch: t(
+      "Find each missing length from a full side before multiplying; a piece of a side is the full side minus the other piece.",
+      "相乘之前先由整条边求出缺少的长度；边的一段等于整条边减去另一段。",
+    ),
+    hardWatch: t(
+      "For the perimeter of a figure with only right corners, the horizontal edges add to twice the width and the vertical edges to twice the height: the L-shape above has perimeter $2(10 + 6) = 32$.",
+      "只有直角拐角的图形，水平边之和是宽的两倍，竖直边之和是高的两倍：上面的 L 形周长是 $2(10 + 6) = 32$。",
+    ),
     tip: t(
       "Split a figure with right-angle corners into rectangles with a line, working out any unlabelled lengths by subtraction. Then add the areas. An L shape made from a $6$ by $2$ rectangle above a $3$ by $5$ rectangle has area $12 + 15 = 27$. Using the outer box alone counts the missing corner.",
       "用一条线把直角拐角的图形分成矩形，没有标注的长度用减法求出。再把面积相加。由上方 $6$ 乘 $2$ 和下方 $3$ 乘 $5$ 的矩形组成的 L 形，面积是 $12 + 15 = 27$。只用外框就把缺的角也算进去了。",
@@ -2194,6 +2944,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-areas-of-divided-rectangles": {
+    intro: t(
+      "A rectangle of height $8$ split into widths $3$ and $5$ has area $8 \\cdot (3 + 5) = 64$, the same as the two pieces together, $24 + 40$.\n\nCheck: $24 + 40 = 64$.\n\nIn this lesson we find areas of rectangles divided into pieces, working between the whole and its parts.",
+      "高为 $8$、被分成宽 $3$ 和 $5$ 两部分的长方形，面积是 $8 \\cdot (3 + 5) = 64$，与两块之和 $24 + 40$ 相同。\n\n检验：$24 + 40 = 64$。\n\n本课我们求被分成几块的长方形的面积，在整体与部分之间换算。",
+    ),
+    watch: t(
+      "Every piece has the full height: multiply the height by the total width, not by one width.",
+      "每一块都有完整的高：用高乘总宽，而不是乘其中一个宽。",
+    ),
+    hardWatch: t(
+      "From areas $24$ and $40$ with height $8$, the widths are $3$ and $5$. Adding a piece of width $2$ and the same height adds $16$, for $80$ in all.",
+      "由面积 $24$ 和 $40$、高 $8$，可得宽为 $3$ 和 $5$。再加一块宽 $2$、高相同的部分，增加 $16$，共 $80$。",
+    ),
     tip: t(
       "A vertical cut gives two rectangles of equal height, so the whole width is the sum of the two widths. Multiply it by the height. With height $6$ and widths $3$ and $4$: $6(7) = 42$. Multiplying only one width, or multiplying the three numbers together, gives wrong options.",
       "竖直切割得到两个高度相同的矩形，所以总宽度是两个宽度之和。再乘高。高 $6$、宽 $3$ 和 $4$：$6(7) = 42$。只乘一个宽度，或者把三个数全部相乘，都是错误选项。",
@@ -2204,6 +2966,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-using-a-given-perimeter": {
+    intro: t(
+      "A rectangle's perimeter is twice its length plus twice its width. With perimeter $40$ and width $7$, the length is $40 \\div 2 - 7 = 13$.\n\nCheck: $2(13 + 7) = 40$.\n\nIn this lesson we use a given perimeter to find a missing side, and then the area.",
+      "长方形的周长是长的两倍加宽的两倍。周长 $40$、宽 $7$，长是 $40 \\div 2 - 7 = 13$。\n\n检验：$2(13 + 7) = 40$。\n\n本课我们由给定的周长求缺少的边，再求面积。",
+    ),
+    watch: t(
+      "Half the perimeter is one length plus one width; $40 - 7 = 33$ still includes the other three sides.",
+      "周长的一半是一条长加一条宽；$40 - 7 = 33$ 仍包含另外三条边。",
+    ),
+    hardWatch: t(
+      "If the length is $3$ times the width and the perimeter is $48$, then $2(3w + w) = 8w = 48$, so $w = 6$, the length is $18$ and the area is $108$.",
+      "若长是宽的 $3$ 倍、周长是 $48$，则 $2(3w + w) = 8w = 48$，所以 $w = 6$，长为 $18$，面积为 $108$。",
+    ),
     tip: t(
       "Halve the perimeter to get length plus width, then subtract the known dimension. A perimeter of $30$ and a width of $6$ give $\\ell + 6 = 15$, so $\\ell = 9$. Subtracting the width from the perimeter directly ignores the second pair of sides, which is the usual error.",
       "把周长减半，得到长加宽，再减去已知的尺寸。周长 $30$、宽 $6$：$\\ell + 6 = 15$，所以 $\\ell = 9$。直接从周长中减去宽，就忽略了另一组边，这是常见错误。",
@@ -2214,6 +2988,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-areas-of-quadrilaterals": {
+    intro: t(
+      "A parallelogram has area base times height, where the height is perpendicular to the base. With base $9$ and height $4$, the area is $36$.\n\nCheck: cut off a right triangle from one end and move it to the other: the parallelogram becomes a $9$ by $4$ rectangle.\n\nIn this lesson we find areas of parallelograms and trapezoids.",
+      "平行四边形的面积是底乘高，高与底垂直。底 $9$、高 $4$，面积是 $36$。\n\n检验：从一端切下一个直角三角形移到另一端，平行四边形变成 $9$ 乘 $4$ 的长方形。\n\n本课我们求平行四边形和梯形的面积。",
+    ),
+    watch: t(
+      "Use the perpendicular height, not a slanted side, and do not halve: halving is for triangles.",
+      "要用垂直的高，不是斜边，也不要减半：减半是三角形的公式。",
+    ),
+    hardWatch: t(
+      "A trapezoid's area is the average of the bases times the height: bases $5$ and $11$ with height $6$ give $\\frac{5 + 11}{2} \\cdot 6 = 48$.",
+      "梯形的面积是两底的平均数乘高：两底 $5$ 和 $11$、高 $6$，得 $\\frac{5 + 11}{2} \\cdot 6 = 48$。",
+    ),
     tip: t(
       "A parallelogram's area is base times height, where the height is perpendicular to the base. For base $9$ and height $4$: $A = 36$. There is no half here, unlike a triangle. A slanted side given in a figure must not be used as the height.",
       "平行四边形的面积是底乘高，高与底垂直。底 $9$、高 $4$ 时：$A = 36$。这里不像三角形那样取一半。图中给出的斜边不能当作高。",
@@ -2224,6 +3010,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-areas-of-triangles": {
+    intro: t(
+      "A triangle is half of a parallelogram with the same base and height, so its area is $\\frac{1}{2}bh$. With base $10$ and height $7$: $\\frac{1}{2} \\cdot 10 \\cdot 7 = 35$.\n\nCheck: two copies make a parallelogram of area $70$.\n\nIn this lesson we find areas of triangles and see how the area changes when the base or height changes.",
+      "三角形是同底同高平行四边形的一半，所以面积是 $\\frac{1}{2}bh$。底 $10$、高 $7$：$\\frac{1}{2} \\cdot 10 \\cdot 7 = 35$。\n\n检验：两个这样的三角形拼成面积 $70$ 的平行四边形。\n\n本课我们求三角形的面积，并看底或高变化时面积怎样变化。",
+    ),
+    watch: t(
+      "Remember the $\\frac{1}{2}$: $10 \\cdot 7 = 70$ is the parallelogram, not the triangle.",
+      "别忘了 $\\frac{1}{2}$：$10 \\cdot 7 = 70$ 是平行四边形的面积，不是三角形的。",
+    ),
+    hardWatch: t(
+      "Area is proportional to the height when the base stays fixed: tripling the height of a triangle of area $35$ gives $105$. Only if both base and height triple does the area grow nine times.",
+      "底不变时面积与高成正比：把面积 $35$ 的三角形的高变为三倍，面积是 $105$。只有底和高都变为三倍，面积才变为九倍。",
+    ),
     tip: t(
       "Take half of the product of base and height: $A = \\frac{1}{2}bh$. For base $6$ and height $7$: $A = 21$. The answer without the half is the area of the rectangle that surrounds the triangle, and so it is the favourite wrong option.",
       "取底与高乘积的一半：$A = \\frac{1}{2}bh$。底 $6$、高 $7$ 时：$A = 21$。不取一半的答案是外围矩形的面积，所以它是最常见的错误选项。",
@@ -2234,6 +3032,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-shaded-areas-with-circles": {
+    intro: t(
+      "A circle of radius $5$ inscribed in a square touches all four sides, so the square has side $10$. The region inside the square and outside the circle has area $100 - 25\\pi$.\n\nCheck: $25\\pi \\approx 78.5$, less than $100$, so the area is positive.\n\nIn this lesson we find shaded areas by subtracting the area of one shape from another.",
+      "半径 $5$ 的圆内切于正方形，与四条边都相切，所以正方形边长是 $10$。正方形内、圆外的区域面积是 $100 - 25\\pi$。\n\n检验：$25\\pi \\approx 78.5$，小于 $100$，所以面积为正。\n\n本课我们用一个图形的面积减去另一个图形的面积，求阴影部分的面积。",
+    ),
+    watch: t(
+      "The square's side is the circle's diameter, $10$, not the radius $5$: using $5^2 = 25$ for the square leaves a negative area.",
+      "正方形的边长是圆的直径 $10$，不是半径 $5$：用 $5^2 = 25$ 作正方形面积会得到负数。",
+    ),
+    hardWatch: t(
+      "The ring between circles of radii $3$ and $7$ has area $49\\pi - 9\\pi = 40\\pi$. Subtract the areas, not the radii: $\\pi(7 - 3)^2 = 16\\pi$ is wrong.",
+      "半径 $3$ 和 $7$ 的两圆之间的圆环面积是 $49\\pi - 9\\pi = 40\\pi$。要把面积相减，而不是半径：$\\pi(7 - 3)^2 = 16\\pi$ 是错的。",
+    ),
     tip: t(
       "The region between a square and its inscribed circle is the square's area minus the circle's. The side equals the diameter, or twice the radius. For radius $5$: the side is $10$, so the shaded area is $100 - 25\\pi$. Squaring the radius for the square gives only a quarter of it.",
       "正方形与其内切圆之间的区域，面积等于正方形面积减圆面积。边长等于直径，即半径的两倍。半径为 $5$ 时：边长为 $10$，阴影面积是 $100 - 25\\pi$。把半径平方作为正方形面积，只得到四分之一。",
@@ -2244,6 +3054,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-areas-of-figures": {
+    intro: t(
+      "If one square has side $4$ and another side $12$, the sides are in ratio $3$, and the areas, $16$ and $144$, are in ratio $144 \\div 16 = 9 = 3^2$.\n\nCheck: $3$ rows of $3$ small squares fill the large square.\n\nIn this lesson we compare areas of figures: scaled figures, and figures that share a base and a height.",
+      "一个正方形边长 $4$，另一个边长 $12$，边长之比是 $3$，面积 $16$ 和 $144$ 之比是 $144 \\div 16 = 9 = 3^2$。\n\n检验：$3$ 行、每行 $3$ 个小正方形正好铺满大正方形。\n\n本课我们比较图形的面积：放大缩小的图形，以及同底同高的图形。",
+    ),
+    watch: t(
+      "Areas compare as the square of the scale factor; tripling the side does not triple the area.",
+      "面积之比是比例因子的平方；边长变为三倍，面积不是变为三倍。",
+    ),
+    hardWatch: t(
+      "A rectangle and a triangle with the same base $6$ and height $4$ have areas $24$ and $12$: the rectangle exceeds the triangle by $12$, exactly one more triangle.",
+      "底都是 $6$、高都是 $4$ 的长方形和三角形，面积分别是 $24$ 和 $12$：长方形比三角形多 $12$，正好是一个三角形。",
+    ),
     tip: t(
       "For two squares, the area ratio equals the side ratio squared. Sides of $3$ and $9$ have a side ratio of $3$, so the larger area is $9$ times the smaller. Check with $81$ and $9$. Answering with the side ratio itself is the standard mistake on these questions.",
       "两个正方形的面积比等于边长比的平方。边长 $3$ 和 $9$ 的边长比是 $3$，所以大的面积是小的 $9$ 倍。用 $81$ 和 $9$ 验算。直接答边长比是这类题的标准错误。",
@@ -2254,6 +3076,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-areas-of-nested-regions": {
+    intro: t(
+      "A $20$ by $15$ yard containing a $4$ by $4$ shed has $300 - 16 = 284$ square feet outside the shed.\n\nCheck: $284 + 16 = 300$, the whole yard.\n\nIn this lesson we find the area of a region left when one shape sits inside another, including frames and borders.",
+      "$20$ 乘 $15$ 的院子里有一个 $4$ 乘 $4$ 的小屋，小屋外的面积是 $300 - 16 = 284$ 平方英尺。\n\n检验：$284 + 16 = 300$，正是整个院子。\n\n本课我们求一个图形位于另一个图形内部时剩下区域的面积，包括画框和边框。",
+    ),
+    watch: t(
+      "Subtract the inner area, not its perimeter: $4 \\cdot 4 = 16$ happens to match here, but a $3$ by $3$ shed has area $9$ and perimeter $12$.",
+      "要减去内部图形的面积，不是周长：这里 $4 \\cdot 4 = 16$ 恰好相同，但 $3$ 乘 $3$ 的小屋面积是 $9$，周长是 $12$。",
+    ),
+    hardWatch: t(
+      "A frame $2$ wide around a $10$ by $8$ picture adds $2$ on each side, so the outside is $14$ by $12$, and the frame alone is $168 - 80 = 88$. Adding the width only once, $12$ by $10$, misses half the frame.",
+      "宽 $2$ 的画框围在 $10$ 乘 $8$ 的画四周，每边都加 $2$，所以外面是 $14$ 乘 $12$，画框本身是 $168 - 80 = 88$。只加一次宽度，得 $12$ 乘 $10$，就漏掉了一半画框。",
+    ),
     tip: t(
       "The area of the region around an inner shape is the outer area minus the inner area. A $12$ by $8$ lot with a $2$ by $2$ shed has $96 - 4 = 92$ square units free. Subtracting lengths before multiplying, as in $10$ by $6$, removes a strip rather than the shed.",
       "内部图形周围的区域，面积等于外部面积减内部面积。$12$ 乘 $8$ 的地块里有 $2$ 乘 $2$ 的小屋，空地有 $96 - 4 = 92$ 平方单位。先减长度再相乘，如 $10$ 乘 $6$，去掉的是一条带子，而不是小屋。",
@@ -2264,6 +3098,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-length-from-area": {
+    intro: t(
+      "A square's area is its side squared, so its side is the square root of the area. A square of area $81$ has side $\\sqrt{81} = 9$.\n\nCheck: $9 \\cdot 9 = 81$.\n\nIn this lesson we work backward from an area to a length, for squares and triangles.",
+      "正方形的面积是边长的平方，所以边长是面积的平方根。面积 $81$ 的正方形边长为 $\\sqrt{81} = 9$。\n\n检验：$9 \\cdot 9 = 81$。\n\n本课我们由面积倒推长度，包括正方形和三角形。",
+    ),
+    watch: t(
+      "Take the square root; halving the area, $40.5$, or dividing by $4$, which gives a quarter of the area, does not give the side.",
+      "要开平方；把面积减半得 $40.5$，或除以 $4$ 得面积的四分之一，都不是边长。",
+    ),
+    hardWatch: t(
+      "For a triangle of area $30$ and base $12$: $\\frac{1}{2} \\cdot 12 \\cdot h = 30$, so $6h = 30$ and $h = 5$. Keep the $\\frac{1}{2}$ when solving.",
+      "面积 $30$、底 $12$ 的三角形：$\\frac{1}{2} \\cdot 12 \\cdot h = 30$，所以 $6h = 30$，$h = 5$。解方程时要保留 $\\frac{1}{2}$。",
+    ),
     tip: t(
       "A square's area is its side squared, so reverse it with a square root. An area of $81$ means a side of $9$. Dividing by $2$ or by $4$ confuses the square root with other operations. Check your answer by squaring: the result should return the original area.",
       "正方形的面积是边长的平方，所以用开平方来还原。面积 $81$ 意味着边长 $9$。除以 $2$ 或 $4$ 是把开平方和其他运算弄混了。用平方来验算：结果应回到原来的面积。",
@@ -2274,6 +3120,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-circumference-of-a-circle": {
+    intro: t(
+      "The circumference is $\\pi$ times the diameter, or $2\\pi$ times the radius. A circle with diameter $14$ has circumference $14\\pi$.\n\nCheck: its radius is $7$, and $2\\pi \\cdot 7 = 14\\pi$.\n\nIn this lesson we find circumferences from a diameter, a radius or an area.",
+      "周长是 $\\pi$ 乘直径，或 $2\\pi$ 乘半径。直径 $14$ 的圆周长是 $14\\pi$。\n\n检验：它的半径是 $7$，$2\\pi \\cdot 7 = 14\\pi$。\n\n本课我们由直径、半径或面积求周长。",
+    ),
+    watch: t(
+      "Do not confuse circumference with area: $\\pi r^2 = 49\\pi$ is the area of that circle, not its circumference.",
+      "不要把周长和面积弄混：$\\pi r^2 = 49\\pi$ 是这个圆的面积，不是周长。",
+    ),
+    hardWatch: t(
+      "From an area of $36\\pi$, the radius is $6$. A circle with $3$ times that radius has radius $18$ and circumference $36\\pi$: a length grows by the factor itself, not its square.",
+      "由面积 $36\\pi$ 得半径 $6$。半径为它 $3$ 倍的圆半径是 $18$，周长 $36\\pi$：长度只乘倍数本身，不乘它的平方。",
+    ),
     tip: t(
       "Circumference is $\\pi$ times the diameter, or $2\\pi r$. With a diameter given, multiply by $\\pi$ directly: a diameter of $10$ gives $10\\pi$. Doubling the diameter treats it as a radius, and $\\pi r^2$ gives the area instead, so check which measure you have.",
       "周长等于 $\\pi$ 乘直径，或 $2\\pi r$。已知直径时直接乘 $\\pi$：直径 $10$ 得 $10\\pi$。把直径加倍是把它当成了半径，$\\pi r^2$ 得到的则是面积，所以要看清已知的是哪个量。",
@@ -2284,6 +3142,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-distance-along-a-circle": {
+    intro: t(
+      "A wheel rolling without slipping moves one circumference each turn. A wheel of radius $10$ inches making $5$ turns travels $5 \\cdot 20\\pi = 100\\pi$ inches.\n\nCheck: the diameter is $20$, and $5$ turns of $\\pi d$ give $100\\pi$.\n\nIn this lesson we find distances along circles: whole turns and arcs that are a fraction of the circle.",
+      "无滑动滚动的轮子每转一圈走一个周长。半径 $10$ 英寸的轮子转 $5$ 圈，走 $5 \\cdot 20\\pi = 100\\pi$ 英寸。\n\n检验：直径是 $20$，$5$ 圈 $\\pi d$ 得 $100\\pi$。\n\n本课我们求沿圆走过的距离：整圈的，以及占圆一部分的弧。",
+    ),
+    watch: t(
+      "One turn is $2\\pi r$, not $\\pi r$ and not the area $\\pi r^2$.",
+      "一圈是 $2\\pi r$，不是 $\\pi r$，也不是面积 $\\pi r^2$。",
+    ),
+    hardWatch: t(
+      "An arc with a central angle of $60^\\circ$ is $\\frac{60}{360} = \\frac{1}{6}$ of the circle. On a circle of radius $9$, it is $\\frac{1}{6} \\cdot 18\\pi = 3\\pi$; divide by $360$, not $180$.",
+      "圆心角 $60^\\circ$ 的弧占整圆的 $\\frac{60}{360} = \\frac{1}{6}$。在半径 $9$ 的圆上，弧长是 $\\frac{1}{6} \\cdot 18\\pi = 3\\pi$；要除以 $360$，不是 $180$。",
+    ),
     tip: t(
       "One full rotation of a rolling wheel moves it forward by one circumference, $2\\pi r$. Multiply by the number of turns. A wheel of radius $5$ rolling $4$ turns travels $4(10\\pi) = 40\\pi$. Using $\\pi r$ alone or the area formula gives the wrong distance.",
       "车轮滚动一整圈，向前移动一个周长 $2\\pi r$。再乘圈数。半径 $5$ 的车轮滚 $4$ 圈，移动 $4(10\\pi) = 40\\pi$。只用 $\\pi r$ 或者用面积公式，距离都不对。",
@@ -2294,6 +3164,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-areas-of-circles": {
+    intro: t(
+      "Circles of radius $3$ and $12$ have areas $9\\pi$ and $144\\pi$. The radius grows by a factor of $4$, and the area by $4^2 = 16$.\n\nCheck: $144\\pi \\div 9\\pi = 16$.\n\nIn this lesson we compare areas of circles through their radii and circumferences.",
+      "半径 $3$ 和 $12$ 的圆面积是 $9\\pi$ 和 $144\\pi$。半径扩大为 $4$ 倍，面积扩大为 $4^2 = 16$ 倍。\n\n检验：$144\\pi \\div 9\\pi = 16$。\n\n本课我们通过半径和周长比较圆的面积。",
+    ),
+    watch: t(
+      "The area ratio is the square of the radius ratio, and it does not depend on the size of the circles.",
+      "面积之比是半径之比的平方，与圆的大小无关。",
+    ),
+    hardWatch: t(
+      "From circumferences $6\\pi$ and $10\\pi$, the radii are $3$ and $5$, and the areas differ by $25\\pi - 9\\pi = 16\\pi$. Squaring the difference of the radii, $4\\pi$, gives the wrong answer.",
+      "由周长 $6\\pi$ 和 $10\\pi$ 得半径 $3$ 和 $5$，面积之差是 $25\\pi - 9\\pi = 16\\pi$。把半径之差平方得 $4\\pi$，是错的。",
+    ),
     tip: t(
       "A circle's area depends on the square of its radius, so a radius factor of $k$ makes an area factor of $k^2$. Radii of $3$ and $9$ differ by a factor of $3$, so the areas differ by a factor of $9$. Quoting $3$ uses the radius ratio, which is the expected wrong answer.",
       "圆的面积取决于半径的平方，所以半径倍数为 $k$ 时，面积倍数是 $k^2$。半径 $3$ 和 $9$ 相差 $3$ 倍，面积相差 $9$ 倍。答 $3$ 用的是半径比，这是意料之中的错误答案。",
@@ -2304,6 +3186,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-arc-measure": {
+    intro: t(
+      "An arc has the same measure as its central angle, and the arcs around a circle add to $360^\\circ$. A central angle of $100^\\circ$ cuts a minor arc of $100^\\circ$ and a major arc of $260^\\circ$.\n\nCheck: $100 + 260 = 360$.\n\nIn this lesson we find arc measures from central angles and from the rest of the circle.",
+      "弧的度数等于它的圆心角，绕圆一周的弧之和是 $360^\\circ$。$100^\\circ$ 的圆心角所对的劣弧是 $100^\\circ$，优弧是 $260^\\circ$。\n\n检验：$100 + 260 = 360$。\n\n本课我们由圆心角和圆的其余部分求弧的度数。",
+    ),
+    watch: t(
+      "A full circle is $360^\\circ$; subtracting from $180^\\circ$ gives a supplement, not an arc of the circle.",
+      "整圆是 $360^\\circ$；用 $180^\\circ$ 去减得到的是补角，不是圆上的弧。",
+    ),
+    hardWatch: t(
+      "Three central angles fill the circle: if two are $110^\\circ$ and $90^\\circ$, the third and its arc are $360^\\circ - 110^\\circ - 90^\\circ = 160^\\circ$. Both given angles come off.",
+      "三个圆心角铺满整圆：若两个是 $110^\\circ$ 和 $90^\\circ$，第三个及其所对的弧是 $360^\\circ - 110^\\circ - 90^\\circ = 160^\\circ$。两个已知角都要减去。",
+    ),
     tip: t(
       "An arc's measure in degrees equals its central angle, and the whole circle measures $360^\\circ$. The major arc is the longer way around, $360^\\circ$ minus the minor arc. A central angle of $50^\\circ$ has a major arc of $310^\\circ$. Using $180^\\circ$ confuses a circle with a line.",
       "弧的度数等于它的圆心角，整个圆是 $360^\\circ$。优弧是较长的那一段，等于 $360^\\circ$ 减去劣弧。$50^\\circ$ 的圆心角对应的优弧是 $310^\\circ$。用 $180^\\circ$ 是把圆和直线弄混了。",
@@ -2314,6 +3208,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-angles-in-circles": {
+    intro: t(
+      "An inscribed angle is half the central angle that cuts the same arc. If the central angle is $80^\\circ$, the inscribed angle is $40^\\circ$.\n\nCheck: the arc measures $80^\\circ$, and half of it is $40^\\circ$.\n\nIn this lesson we find inscribed angles, including angles that cut a semicircle.",
+      "圆周角等于同弧所对圆心角的一半。圆心角为 $80^\\circ$，圆周角为 $40^\\circ$。\n\n检验：这段弧是 $80^\\circ$，它的一半是 $40^\\circ$。\n\n本课我们求圆周角，包括对着半圆的角。",
+    ),
+    watch: t(
+      "The inscribed angle is half the central angle, not twice it: an inscribed angle of $160^\\circ$ for an $80^\\circ$ arc is the mistake.",
+      "圆周角是圆心角的一半，不是两倍：对 $80^\\circ$ 的弧得到 $160^\\circ$ 的圆周角就错了。",
+    ),
+    hardWatch: t(
+      "An inscribed angle that cuts a diameter is $90^\\circ$. In triangle $ABC$ with diameter $AB$ and $m\\angle A = 25^\\circ$, $m\\angle C = 90^\\circ$, so $m\\angle B = 65^\\circ$.",
+      "对着直径的圆周角是 $90^\\circ$。三角形 $ABC$ 中 $AB$ 是直径，$m\\angle A = 25^\\circ$，则 $m\\angle C = 90^\\circ$，所以 $m\\angle B = 65^\\circ$。",
+    ),
     tip: t(
       "An inscribed angle has its vertex on the circle, and it measures half of the central angle cutting the same arc. A central angle of $80^\\circ$ pairs with an inscribed angle of $40^\\circ$. Doubling instead is the mistake when going in this direction, so note which of the two angles is given.",
       "圆周角的顶点在圆上，它等于同弧所对圆心角的一半。$80^\\circ$ 的圆心角对应 $40^\\circ$ 的圆周角。朝这个方向却做了加倍，就错了，所以要注意给出的是这两个角中的哪一个。",
@@ -2324,6 +3230,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-problem-solving-with-circle-lengths": {
+    intro: t(
+      "From an area of $64\\pi$, $r^2 = 64$, so the radius is $8$ and the diameter $16$.\n\nCheck: a diameter of $16$ gives radius $8$ and area $\\pi \\cdot 8^2 = 64\\pi$.\n\nIn this lesson we move between a circle's area, radius and diameter, and use the diameter in figures drawn inside the circle.",
+      "由面积 $64\\pi$ 得 $r^2 = 64$，所以半径是 $8$，直径是 $16$。\n\n检验：直径 $16$ 对应半径 $8$，面积 $\\pi \\cdot 8^2 = 64\\pi$。\n\n本课我们在圆的面积、半径和直径之间换算，并利用画在圆内的图形中的直径。",
+    ),
+    watch: t(
+      "Divide by $\\pi$ and take the square root before doubling; $64$ itself is $r^2$, not a length.",
+      "先除以 $\\pi$ 再开平方，然后加倍；$64$ 本身是 $r^2$，不是长度。",
+    ),
+    hardWatch: t(
+      "A square inscribed in a circle of radius $5$ has a diagonal equal to the diameter, $10$, so its area is $\\frac{10^2}{2} = 50$. Its side is not the radius, and the square around the circle, with area $100$, is twice as large.",
+      "半径 $5$ 的圆的内接正方形对角线等于直径 $10$，所以面积是 $\\frac{10^2}{2} = 50$。它的边长不是半径，而外切正方形的面积 $100$ 是它的两倍。",
+    ),
     tip: t(
       "Move from area to radius by dividing by $\\pi$ and taking the root, then double the radius for the diameter. An area of $64\\pi$ means $r = 8$ and $d = 16$. Dividing the area by $2$ does not work. Stopping at the radius is the most common wrong answer.",
       "由面积求半径，先除以 $\\pi$ 再开方，然后把半径加倍得到直径。面积 $64\\pi$ 意味着 $r = 8$，$d = 16$。用面积除以 $2$ 行不通。停在半径上是最常见的错误答案。",
@@ -2334,6 +3252,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-midpoint-of-a-segment": {
+    intro: t(
+      "The midpoint averages the coordinates. For $(2, -3)$ and $(8, 5)$: $\\left(\\frac{2 + 8}{2}, \\frac{-3 + 5}{2}\\right) = (5, 1)$.\n\nCheck: from $(2, -3)$ to $(5, 1)$ is $3$ right and $4$ up, and from $(5, 1)$ to $(8, 5)$ is the same.\n\nIn this lesson we find midpoints and use a midpoint to find a missing endpoint.",
+      "中点是坐标的平均数。$(2, -3)$ 与 $(8, 5)$：$\\left(\\frac{2 + 8}{2}, \\frac{-3 + 5}{2}\\right) = (5, 1)$。\n\n检验：从 $(2, -3)$ 到 $(5, 1)$ 是向右 $3$、向上 $4$，从 $(5, 1)$ 到 $(8, 5)$ 也一样。\n\n本课我们求中点，并用中点求缺少的端点。",
+    ),
+    watch: t(
+      "Add the coordinates and then divide by $2$; half the difference, $(3, 4)$, is the step to the midpoint, not the midpoint.",
+      "坐标相加后再除以 $2$；差的一半 $(3, 4)$ 是到中点的变化量，不是中点。",
+    ),
+    hardWatch: t(
+      "If $(5, 1)$ is the midpoint and $(2, -3)$ one endpoint, take the same step again from the midpoint: $3$ right and $4$ up gives $(8, 5)$.",
+      "若 $(5, 1)$ 是中点、$(2, -3)$ 是一个端点，从中点再走同样一步：向右 $3$、向上 $4$，得 $(8, 5)$。",
+    ),
     tip: t(
       "The midpoint averages the two $x$-coordinates and, separately, the two $y$-coordinates. For $(1, 2)$ and $(5, -6)$: $(3, -2)$. Keep the signs when adding. Subtracting instead of adding gives half the difference, which belongs to a distance calculation, not to a location.",
       "中点分别取两个 $x$ 坐标的平均数和两个 $y$ 坐标的平均数。$(1, 2)$ 和 $(5, -6)$：$(3, -2)$。相加时保留符号。把加改成减得到的是差的一半，属于距离计算，不是位置。",
@@ -2344,6 +3274,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-point-dividing-a-segment": {
+    intro: t(
+      "To go $\\frac{1}{4}$ of the way from $A(1, 2)$ to $B(9, 14)$, take $\\frac{1}{4}$ of each change and add it to $A$: the changes are $8$ and $12$, so $P = (1 + 2, 2 + 3) = (3, 5)$.\n\nCheck: from $P$ to $B$ the changes are $6$ and $9$, three times those from $A$ to $P$.\n\nIn this lesson we find points that divide a segment in a given fraction or ratio.",
+      "从 $A(1, 2)$ 到 $B(9, 14)$ 走 $\\frac{1}{4}$，取各变化量的 $\\frac{1}{4}$ 加到 $A$ 上：变化量是 $8$ 和 $12$，所以 $P = (1 + 2, 2 + 3) = (3, 5)$。\n\n检验：从 $P$ 到 $B$ 的变化量是 $6$ 和 $9$，是从 $A$ 到 $P$ 的三倍。\n\n本课我们求按给定比例或分数分割线段的点。",
+    ),
+    watch: t(
+      "Add the fraction of the change to the starting point; $(2, 3)$ by itself is only the step from $A$.",
+      "要把变化量的那一部分加到起点上；$(2, 3)$ 本身只是从 $A$ 出发的一步。",
+    ),
+    hardWatch: t(
+      "A ratio $AP : PB = 1 : 3$ means $4$ equal parts with $P$ one part from $A$, so $P$ is $\\frac{1}{4}$ of the way, not $\\frac{1}{3}$.",
+      "比 $AP : PB = 1 : 3$ 表示分成 $4$ 等份，$P$ 离 $A$ 一份，所以 $P$ 在 $\\frac{1}{4}$ 处，不是 $\\frac{1}{3}$。",
+    ),
     tip: t(
       "To go a fraction of the way from $A$ to $B$, take that fraction of each coordinate difference and add it to $A$. A quarter of the way from $(1, 2)$ to $(9, 14)$: the differences are $8$ and $12$, so the point is $(3, 5)$. Start from $A$, not from the origin.",
       "要从 $A$ 走向 $B$ 的几分之几，取每个坐标差的这个分数，再加到 $A$ 上。从 $(1, 2)$ 到 $(9, 14)$ 的四分之一处：差为 $8$ 和 $12$，所以这点是 $(3, 5)$。要从 $A$ 出发，不是从原点。",
@@ -2354,6 +3296,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-the-distance-between-points": {
+    intro: t(
+      "The distance between two points is the hypotenuse of a right triangle whose legs are the changes in $x$ and $y$. From $(1, 2)$ to $(7, 10)$ the changes are $6$ and $8$, so the distance is $\\sqrt{36 + 64} = 10$.\n\nCheck: $6^2 + 8^2 = 100 = 10^2$.\n\nIn this lesson we use the distance formula, and work backward from a distance to a coordinate.",
+      "两点之间的距离是以 $x$ 和 $y$ 的变化量为直角边的直角三角形的斜边。从 $(1, 2)$ 到 $(7, 10)$，变化量是 $6$ 和 $8$，所以距离是 $\\sqrt{36 + 64} = 10$。\n\n检验：$6^2 + 8^2 = 100 = 10^2$。\n\n本课我们使用距离公式，并由距离倒推坐标。",
+    ),
+    watch: t(
+      "Square the changes before adding: $6 + 8 = 14$ is the path along the legs, longer than the straight distance.",
+      "变化量要先平方再相加：$6 + 8 = 14$ 是沿直角边走的路程，比直线距离长。",
+    ),
+    hardWatch: t(
+      "If $(7, t)$ is $10$ from $(1, 2)$, the horizontal leg is $6$, so the vertical leg is $\\sqrt{100 - 36} = 8$ and $t = 2 + 8 = 10$ or $2 - 8 = -6$; a condition such as $t > 2$ picks one.",
+      "若 $(7, t)$ 到 $(1, 2)$ 的距离是 $10$，水平直角边是 $6$，竖直直角边是 $\\sqrt{100 - 36} = 8$，所以 $t = 2 + 8 = 10$ 或 $2 - 8 = -6$；像 $t > 2$ 这样的条件选定其中一个。",
+    ),
     tip: t(
       "The distance formula is the Pythagorean theorem on the coordinate differences: $d = \\sqrt{\\Delta x^2 + \\Delta y^2}$. For $(1, 2)$ and $(4, 6)$, the differences are $3$ and $4$, so $d = 5$. Adding the differences, to $7$, gives the path along grid lines, which is too long.",
       "距离公式就是把勾股定理用在坐标差上：$d = \\sqrt{\\Delta x^2 + \\Delta y^2}$。$(1, 2)$ 和 $(4, 6)$ 的差是 $3$ 和 $4$，所以 $d = 5$。把差相加得 $7$，是沿网格线的路径，太长了。",
@@ -2364,6 +3318,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-slope-from-two-points": {
+    intro: t(
+      "Slope is rise over run. Through $(1, 3)$ and $(5, 11)$, the rise is $11 - 3 = 8$ and the run is $5 - 1 = 4$, so the slope is $\\frac{8}{4} = 2$.\n\nCheck: from $(1, 3)$, moving $4$ right at slope $2$ raises $y$ by $8$, to $11$.\n\nIn this lesson we find slopes from two points and a missing coordinate from a slope.",
+      "斜率是竖直变化比水平变化。经过 $(1, 3)$ 和 $(5, 11)$，竖直变化 $11 - 3 = 8$，水平变化 $5 - 1 = 4$，所以斜率是 $\\frac{8}{4} = 2$。\n\n检验：从 $(1, 3)$ 向右 $4$，斜率 $2$ 使 $y$ 增加 $8$，到 $11$。\n\n本课我们由两点求斜率，并由斜率求缺少的坐标。",
+    ),
+    watch: t(
+      "Put the change in $y$ on top; run over rise, $\\frac{4}{8}$, is the reciprocal of the slope.",
+      "$y$ 的变化放在上面；水平变化比竖直变化 $\\frac{4}{8}$ 是斜率的倒数。",
+    ),
+    hardWatch: t(
+      "Through $(2, 1)$ and $(6, c)$ with slope $3$, the run is $4$, so the rise is $3 \\cdot 4 = 12$ and $c = 1 + 12 = 13$; the rise is the slope times the run, not the slope alone.",
+      "经过 $(2, 1)$ 和 $(6, c)$、斜率为 $3$，水平变化是 $4$，竖直变化是 $3 \\cdot 4 = 12$，所以 $c = 1 + 12 = 13$；竖直变化是斜率乘水平变化，不只是斜率。",
+    ),
     tip: t(
       "Slope is the change in $y$ over the change in $x$, subtracting in the same order on top and bottom: $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Through $(1, 2)$ and $(3, -4)$: $m = -3$. Inverting the fraction, or mixing the order, gives a wrong size or sign.",
       "斜率是 $y$ 的变化除以 $x$ 的变化，分子分母按相同的顺序相减：$m = \\frac{y_2 - y_1}{x_2 - x_1}$。过 $(1, 2)$ 和 $(3, -4)$：$m = -3$。把分数颠倒，或者顺序混乱，大小或符号就错了。",
@@ -2374,6 +3340,15 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-slope-from-an-equation": {
+    intro: t(
+      "In $y = mx + b$, the slope is the coefficient of $x$. The line $y = 4x + 7$ has slope $4$ and $y$-intercept $7$.\n\nCheck: from $x = 0$ to $x = 1$, $y$ goes from $7$ to $11$, a rise of $4$.\n\nIn this lesson we read slopes from equations, first solving for $y$ when the equation is not in slope-intercept form.",
+      "在 $y = mx + b$ 中，斜率是 $x$ 的系数。直线 $y = 4x + 7$ 的斜率是 $4$，$y$ 轴截距是 $7$。\n\n检验：$x$ 从 $0$ 到 $1$，$y$ 从 $7$ 到 $11$，上升 $4$。\n\n本课我们从方程中读出斜率，方程不是斜截式时先解出 $y$。",
+    ),
+    watch: t("The constant term is the intercept, not the slope.", "常数项是截距，不是斜率。"),
+    hardWatch: t(
+      "For $3x + 4y = 12$, solve for $y$: $4y = -3x + 12$, so $y = -\\frac{3}{4}x + 3$ and the slope is $-\\frac{3}{4}$. Keep the minus sign and divide by the coefficient of $y$.",
+      "对 $3x + 4y = 12$ 解出 $y$：$4y = -3x + 12$，所以 $y = -\\frac{3}{4}x + 3$，斜率是 $-\\frac{3}{4}$。要保留负号，并除以 $y$ 的系数。",
+    ),
     tip: t(
       "In the form $y = mx + b$, the coefficient of $x$ is the slope and the constant is the $y$-intercept. For $y = -3x + 5$, the slope is $-3$. Keep the sign that is attached to the coefficient. Answering with the constant confuses the two parts of the equation.",
       "在 $y = mx + b$ 中，$x$ 的系数是斜率，常数是 $y$ 轴截距。对 $y = -3x + 5$，斜率是 $-3$。要保留系数的符号。答成常数就把方程的两部分弄混了。",
@@ -2384,6 +3359,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-comparing-and-reading-slopes": {
+    intro: t(
+      "Steepness is the size of the slope, whatever its sign. Of $y = 2x$, $y = -5x$ and $y = \\frac{1}{3}x$, the steepest is $y = -5x$, since $5$ is the largest size.\n\nCheck: for each step of $1$ in $x$, $y = -5x$ changes by $5$, the others by $2$ and $\\frac{1}{3}$.\n\nIn this lesson we compare slopes and use the slopes of parallel and perpendicular lines.",
+      "陡峭程度看斜率的大小，不论正负。$y = 2x$、$y = -5x$、$y = \\frac{1}{3}x$ 中最陡的是 $y = -5x$，因为 $5$ 最大。\n\n检验：$x$ 每增加 $1$，$y = -5x$ 变化 $5$，另两条分别变化 $2$ 和 $\\frac{1}{3}$。\n\n本课我们比较斜率，并使用平行线和垂直线的斜率。",
+    ),
+    watch: t(
+      "A negative slope is not small: $-5$ is steeper than $2$, because steepness ignores the sign.",
+      "负斜率并不小：$-5$ 比 $2$ 陡，因为陡峭程度不看符号。",
+    ),
+    hardWatch: t(
+      "A line parallel to $y = 3x + 1$ has slope $3$, and a perpendicular one has slope $-\\frac{1}{3}$, the negative reciprocal; their sum is $3 - \\frac{1}{3} = \\frac{8}{3}$.",
+      "与 $y = 3x + 1$ 平行的直线斜率是 $3$，垂直的斜率是负倒数 $-\\frac{1}{3}$；二者之和是 $3 - \\frac{1}{3} = \\frac{8}{3}$。",
+    ),
     tip: t(
       "Steepness is about the absolute value of the slope, regardless of direction. So $y = -5x$ is steeper than $y = 2x + 7$, since $5 > 2$. The constant term moves a line without changing its steepness. Picking the greatest signed slope overlooks a steep downhill line, which is the trap.",
       "陡峭程度看斜率的绝对值，与方向无关。所以 $y = -5x$ 比 $y = 2x + 7$ 更陡，因为 $5 > 2$。常数项只移动直线，不改变陡峭程度。只选带符号的最大斜率，会忽略陡峭的下降直线，这就是陷阱。",
@@ -2394,6 +3381,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-point-on-a-line": {
+    intro: t(
+      "A point lies on a line when its coordinates make the equation true. On $y = 3x - 2$, at $x = 4$, $y = 3 \\cdot 4 - 2 = 10$, so $(4, 10)$ is on the line.\n\nCheck: $10 = 12 - 2$.\n\nIn this lesson we test points against an equation and find a missing coordinate from a point and a slope.",
+      "一个点在直线上，当且仅当它的坐标使方程成立。在 $y = 3x - 2$ 上，$x = 4$ 时 $y = 3 \\cdot 4 - 2 = 10$，所以 $(4, 10)$ 在直线上。\n\n检验：$10 = 12 - 2$。\n\n本课我们用方程检验点，并由一个点和斜率求缺少的坐标。",
+    ),
+    watch: t(
+      "Keep $x$ first in the pair: $(10, 4)$ swaps the coordinates and is not on the line.",
+      "数对中 $x$ 在前：$(10, 4)$ 把坐标交换了，不在直线上。",
+    ),
+    hardWatch: t(
+      "On the line through $(5, 9)$ with slope $2$, the point at $x = 3$ is $2$ to the left, so $y$ drops by $2 \\cdot 2 = 4$, to $5$. Moving left lowers $y$ when the slope is positive.",
+      "在经过 $(5, 9)$、斜率为 $2$ 的直线上，$x = 3$ 处的点在左边 $2$，所以 $y$ 减少 $2 \\cdot 2 = 4$，为 $5$。斜率为正时向左移 $y$ 减小。",
+    ),
     tip: t(
       "A point lies on a line exactly when its coordinates satisfy the equation. Test each option: substitute the $x$-value and compare the result with the $y$-value. On $y = 3x + 1$, the point $(2, 7)$ works, because $3(2) + 1 = 7$. Do not swap the coordinates when you substitute.",
       "点在直线上，当且仅当它的坐标满足方程。逐个检验选项：代入 $x$ 值，把结果与 $y$ 值比较。在 $y = 3x + 1$ 上，点 $(2, 7)$ 成立，因为 $3(2) + 1 = 7$。代入时不要把坐标对调。",
@@ -2404,6 +3403,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-placing-figures-in-the-coordinate-plane": {
+    intro: t(
+      "A rectangle with sides along the grid has vertices that share coordinates in pairs. Given $(1, 2)$, $(6, 2)$ and $(6, 5)$, the fourth vertex shares $x = 1$ with the first and $y = 5$ with the third: $(1, 5)$.\n\nCheck: the sides from $(1, 5)$ are $5$ across and $3$ down, matching the opposite sides.\n\nIn this lesson we place rectangles in the coordinate plane and find their missing vertices and areas.",
+      "边沿网格方向的长方形，顶点的坐标两两相同。已知 $(1, 2)$、$(6, 2)$、$(6, 5)$，第四个顶点的 $x = 1$ 与第一个相同，$y = 5$ 与第三个相同：$(1, 5)$。\n\n检验：从 $(1, 5)$ 出发的两边是水平 $5$、竖直 $3$，与对边相等。\n\n本课我们在坐标平面中放置长方形，求缺少的顶点和面积。",
+    ),
+    watch: t(
+      "Close the rectangle; continuing a side past a vertex, such as $(6, 8)$ or $(11, 5)$, leaves the figure open.",
+      "要闭合长方形；把边延长越过顶点，如 $(6, 8)$ 或 $(11, 5)$，图形就闭不上了。",
+    ),
+    hardWatch: t(
+      "The sides come from differences of coordinates: from $(-2, -1)$ to $(3, 4)$ the width is $3 - (-2) = 5$ and the height $4 - (-1) = 5$, for an area of $25$. Do not multiply the coordinates of a vertex.",
+      "边长由坐标之差得到：从 $(-2, -1)$ 到 $(3, 4)$，宽是 $3 - (-2) = 5$，高是 $4 - (-1) = 5$，面积 $25$。不要把一个顶点的坐标相乘。",
+    ),
     tip: t(
       "A rectangle with horizontal and vertical sides uses just two $x$-values and two $y$-values, each appearing twice. So the missing corner takes whichever value appears only once in each list. From $(1, 2)$, $(6, 2)$ and $(6, 5)$, the fourth vertex is $(1, 5)$. Sketch it to avoid swapping.",
       "边平行于坐标轴的矩形，只用到两个 $x$ 值和两个 $y$ 值，各出现两次。所以缺的顶点取每个列表中只出现一次的值。由 $(1, 2)$、$(6, 2)$、$(6, 5)$，第四个顶点是 $(1, 5)$。画个草图可避免对调。",
@@ -2414,6 +3425,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-locating-points-in-the-coordinate-plane": {
+    intro: t(
+      "The quadrants are numbered counterclockwise from the upper right. The point $(-4, 3)$ has a negative $x$ and a positive $y$, so it lies in Quadrant II.\n\nCheck: from the origin it is $4$ to the left and $3$ up, in the upper left of the plane.\n\nIn this lesson we locate points by the signs of their coordinates and track how they move.",
+      "象限从右上方开始按逆时针编号。点 $(-4, 3)$ 的 $x$ 为负、$y$ 为正，所以在第二象限。\n\n检验：从原点出发它在左方 $4$、上方 $3$，位于平面的左上部分。\n\n本课我们根据坐标的正负确定点的位置，并跟踪点的移动。",
+    ),
+    watch: t(
+      "The quadrants go counterclockwise, so Quadrant II is upper left and Quadrant IV lower right.",
+      "象限按逆时针编号，所以第二象限在左上，第四象限在右下。",
+    ),
+    hardWatch: t(
+      "Left and right change $x$; up and down change $y$. From $(2, -1)$, moving $5$ left and $4$ up gives $(-3, 3)$.",
+      "左右移动改变 $x$，上下移动改变 $y$。从 $(2, -1)$ 向左 $5$、向上 $4$，得 $(-3, 3)$。",
+    ),
     tip: t(
       "Quadrants are numbered counterclockwise from the upper right: I has $(+, +)$, II has $(-, +)$, III has $(-, -)$ and IV has $(+, -)$. So $(-2, 3)$ lies in Quadrant II. Check each coordinate's sign. Numbering them clockwise is the error that swaps II and IV.",
       "象限从右上方开始按逆时针编号：第一象限 $(+, +)$，第二象限 $(-, +)$，第三象限 $(-, -)$，第四象限 $(+, -)$。所以 $(-2, 3)$ 在第二象限。检查每个坐标的符号。按顺时针编号的错误会把第二、第四象限对调。",
@@ -2424,6 +3447,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-a-dimension-from-volume": {
+    intro: t(
+      "A box's volume is length times width times height, so a missing height is the volume divided by the base area. A box of volume $120$ with length $6$ and width $4$ has height $120 \\div 24 = 5$.\n\nCheck: $6 \\cdot 4 \\cdot 5 = 120$.\n\nIn this lesson we find a missing dimension of a box or a cylinder from its volume.",
+      "长方体体积是长乘宽乘高，所以缺少的高等于体积除以底面积。体积 $120$、长 $6$、宽 $4$ 的盒子高为 $120 \\div 24 = 5$。\n\n检验：$6 \\cdot 4 \\cdot 5 = 120$。\n\n本课我们由体积求长方体或圆柱缺少的尺寸。",
+    ),
+    watch: t(
+      "Divide by the product of the two known dimensions; $24$ is the base area, not the height.",
+      "要除以两个已知尺寸的积；$24$ 是底面积，不是高。",
+    ),
+    hardWatch: t(
+      "A cylinder of volume $75\\pi$ and radius $5$: $\\pi \\cdot 5^2 \\cdot h = 75\\pi$, so $25h = 75$ and $h = 3$. Square the radius before dividing.",
+      "体积 $75\\pi$、半径 $5$ 的圆柱：$\\pi \\cdot 5^2 \\cdot h = 75\\pi$，所以 $25h = 75$，$h = 3$。相除之前先把半径平方。",
+    ),
     tip: t(
       "Since volume is length times width times height, divide the volume by the product of the known dimensions. A volume of $72$ with length $6$ and width $3$ gives a height of $4$. Dividing by just one of the two, or subtracting them, leaves a wrong value.",
       "体积等于长乘宽乘高，所以用体积除以已知尺寸的乘积。体积 $72$、长 $6$、宽 $3$，高是 $4$。只除以其中一个，或者把它们减去，都得到错误的值。",
@@ -2434,6 +3469,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-converting-volume-in-context": {
+    intro: t(
+      "A yard is $3$ feet, so a cubic yard is $3 \\cdot 3 \\cdot 3 = 27$ cubic feet. A box of $6$ by $3$ by $3$ feet holds $54$ cubic feet, which is $54 \\div 27 = 2$ cubic yards.\n\nCheck: in yards the box is $2$ by $1$ by $1$, and $2 \\cdot 1 \\cdot 1 = 2$.\n\nIn this lesson we convert volumes between cubic units and use the result in a cost.",
+      "$1$ 码是 $3$ 英尺，所以 $1$ 立方码是 $3 \\cdot 3 \\cdot 3 = 27$ 立方英尺。$6$ 乘 $3$ 乘 $3$ 英尺的盒子有 $54$ 立方英尺，即 $54 \\div 27 = 2$ 立方码。\n\n检验：以码计盒子是 $2$ 乘 $1$ 乘 $1$，而 $2 \\cdot 1 \\cdot 1 = 2$。\n\n本课我们在立方单位之间换算体积，并用结果计算费用。",
+    ),
+    watch: t(
+      "Volume converts by the cube of the length factor, $27$, not by $3$ or by $9$.",
+      "体积换算用长度换算系数的立方 $27$，不是 $3$ 或 $9$。",
+    ),
+    hardWatch: t(
+      "Convert before you price: $2$ cubic yards at $4$ dollars per cubic foot is $2 \\cdot 27 \\cdot 4 = 216$ dollars, not $2 \\cdot 4 = 8$.",
+      "先换算再计价：$2$ 立方码、每立方英尺 $4$ 美元，费用是 $2 \\cdot 27 \\cdot 4 = 216$ 美元，不是 $2 \\cdot 4 = 8$。",
+    ),
     tip: t(
       "A cubic yard is $3 \\cdot 3 \\cdot 3 = 27$ cubic feet, because each dimension converts. So find the volume in cubic feet and divide by $27$. A $6$ by $3$ by $9$ foot space is $162$ cubic feet, or $6$ cubic yards. Dividing by $3$ is the trap; it handles only one dimension.",
       "$1$ 立方码等于 $3 \\cdot 3 \\cdot 3 = 27$ 立方英尺，因为每个方向都要换算。所以先求立方英尺数，再除以 $27$。$6$ 乘 $3$ 乘 $9$ 英尺的空间是 $162$ 立方英尺，即 $6$ 立方码。除以 $3$ 是陷阱，它只换算了一个方向。",
@@ -2444,6 +3491,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-packing-congruent-solids": {
+    intro: t(
+      "Cubes of edge $2$ fit $4$, $3$ and $5$ times along the edges of an $8$ by $6$ by $10$ box, so the box holds $4 \\cdot 3 \\cdot 5 = 60$ cubes.\n\nCheck: $480 \\div 2^3 = 480 \\div 8 = 60$, and the cubes fill the box exactly.\n\nIn this lesson we count how many congruent cubes fit in a box, edge by edge.",
+      "棱长 $2$ 的立方体沿 $8$ 乘 $6$ 乘 $10$ 的盒子的三条棱分别能放 $4$、$3$、$5$ 个，所以盒子能装 $4 \\cdot 3 \\cdot 5 = 60$ 个。\n\n检验：$480 \\div 2^3 = 480 \\div 8 = 60$，立方体正好填满盒子。\n\n本课我们沿每条棱数出盒子能装多少个全等的立方体。",
+    ),
+    watch: t(
+      "Multiply the counts along the three edges; adding them, $4 + 3 + 5$, counts only one row in each direction.",
+      "把三条棱上的个数相乘；相加 $4 + 3 + 5$ 只数了每个方向的一排。",
+    ),
+    hardWatch: t(
+      "When the edges do not divide evenly, round each count down: a $7$ by $5$ by $4$ box holds $3 \\cdot 2 \\cdot 2 = 12$ cubes of edge $2$, although $140 \\div 8 = 17.5$. Leftover space thinner than a cube is wasted.",
+      "棱长除不尽时，每个个数都向下取整：$7$ 乘 $5$ 乘 $4$ 的盒子能装 $3 \\cdot 2 \\cdot 2 = 12$ 个棱长 $2$ 的立方体，尽管 $140 \\div 8 = 17.5$。比立方体薄的剩余空间用不上。",
+    ),
     tip: t(
       "Divide each box edge by the cube's edge to find how many fit in each direction, and multiply the three counts. Cubes of edge $3$ in a $9$ by $6$ by $12$ box fit $3$, $2$ and $4$ along the edges, so $24$ in all. Forgetting a direction leaves the count too small.",
       "用箱子的每条棱除以小方块的棱，求出每个方向能放几个，再把三个数相乘。棱长 $3$ 的方块放入 $9$ 乘 $6$ 乘 $12$ 的箱子，沿棱分别放 $3$、$2$、$4$ 个，共 $24$ 个。漏掉一个方向，数量就太少了。",
@@ -2454,6 +3513,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-identifying-features-of-a-solid": {
+    intro: t(
+      "A prism with $5$-sided bases has $2$ bases and $5$ side faces, $7$ faces in all; $5$ edges on each base and $5$ joining them, $15$ edges; and $5$ corners on each base, $10$ vertices.\n\nCheck: $V - E + F = 10 - 15 + 7 = 2$.\n\nIn this lesson we count the faces, edges and vertices of prisms and pyramids.",
+      "底面是五边形的棱柱有 $2$ 个底面和 $5$ 个侧面，共 $7$ 个面；每个底面 $5$ 条棱，另有 $5$ 条连接，共 $15$ 条棱；每个底面 $5$ 个角，共 $10$ 个顶点。\n\n检验：$V - E + F = 10 - 15 + 7 = 2$。\n\n本课我们数棱柱和棱锥的面、棱和顶点。",
+    ),
+    watch: t(
+      "A prism has two bases: count both as faces and count the corners of both.",
+      "棱柱有两个底面：两个都要算作面，两个底面的角都要数。",
+    ),
+    hardWatch: t(
+      "A pyramid with a $5$-sided base has $1 + 5 = 6$ faces, $5 + 5 = 10$ edges and $5 + 1 = 6$ vertices, the apex included; check with $6 - 10 + 6 = 2$.",
+      "底面是五边形的棱锥有 $1 + 5 = 6$ 个面，$5 + 5 = 10$ 条棱，$5 + 1 = 6$ 个顶点（含顶点）；用 $6 - 10 + 6 = 2$ 检验。",
+    ),
     tip: t(
       "For a prism whose bases have $n$ sides, count parts by the structure: faces are $n + 2$, edges are $3n$ and vertices are $2n$. A pentagonal prism has $7$ faces, $15$ edges and $10$ vertices. Counting only one base's edges is the usual slip, since each base and the joins all contribute.",
       "底面为 $n$ 边形的棱柱，按结构来数：面有 $n + 2$ 个，棱有 $3n$ 条，顶点有 $2n$ 个。五棱柱有 $7$ 个面、$15$ 条棱、$10$ 个顶点。只数一个底面的棱是常见的疏漏，因为两个底面和连接它们的棱都要算。",
@@ -2464,6 +3535,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-writing-ellipse-equations": {
+    intro: t(
+      "An ellipse with center $(2, -1)$ that extends $5$ horizontally and $3$ vertically is $\\frac{(x - 2)^2}{25} + \\frac{(y + 1)^2}{9} = 1$.\n\nCheck: at $(7, -1)$, $\\frac{25}{25} + 0 = 1$, and at $(2, 2)$, $0 + \\frac{9}{9} = 1$.\n\nIn this lesson we write equations of ellipses from their center and extents, or from their vertices.",
+      "中心为 $(2, -1)$、水平伸展 $5$、竖直伸展 $3$ 的椭圆是 $\\frac{(x - 2)^2}{25} + \\frac{(y + 1)^2}{9} = 1$。\n\n检验：在 $(7, -1)$ 处 $\\frac{25}{25} + 0 = 1$，在 $(2, 2)$ 处 $0 + \\frac{9}{9} = 1$。\n\n本课我们由中心和伸展量，或由顶点，写出椭圆的方程。",
+    ),
+    watch: t(
+      "The center $(2, -1)$ appears as $(x - 2)$ and $(y + 1)$: the signs inside flip, and the denominators are the squares of the extents.",
+      "中心 $(2, -1)$ 写作 $(x - 2)$ 和 $(y + 1)$：括号内的符号相反，分母是伸展量的平方。",
+    ),
+    hardWatch: t(
+      "Vertices at $(-3, -1)$ and $(7, -1)$ give center $(2, -1)$ and a horizontal extent of $5$, half their distance; the denominator is $5^2 = 25$, not $10^2$.",
+      "顶点在 $(-3, -1)$ 和 $(7, -1)$，中心是 $(2, -1)$，水平伸展量是它们距离的一半 $5$；分母是 $5^2 = 25$，不是 $10^2$。",
+    ),
     tip: t(
       "An ellipse centred at $(h, k)$ is $\\frac{(x - h)^2}{a^2} + \\frac{(y - k)^2}{b^2} = 1$, where $a$ and $b$ are the horizontal and vertical reaches. For centre $(2, -1)$ with reaches $5$ and $3$: $\\frac{(x - 2)^2}{25} + \\frac{(y + 1)^2}{9} = 1$. Square the reaches, and flip the signs of the centre.",
       "圆心在 $(h, k)$ 的椭圆是 $\\frac{(x - h)^2}{a^2} + \\frac{(y - k)^2}{b^2} = 1$，$a$ 和 $b$ 是水平和竖直方向的延伸长度。中心 $(2, -1)$、延伸 $5$ 和 $3$：$\\frac{(x - 2)^2}{25} + \\frac{(y + 1)^2}{9} = 1$。延伸长度要平方，中心的符号要反过来。",
@@ -2474,6 +3557,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-finding-features-of-an-ellipse": {
+    intro: t(
+      "In $\\frac{(x + 3)^2}{25} + \\frac{(y - 4)^2}{9} = 1$, the values subtracted from $x$ and $y$ are $-3$ and $4$, so the center is $(-3, 4)$.\n\nCheck: at $(-3, 4)$ both squares are $0$, the smallest they can be.\n\nIn this lesson we read the center, axes and foci of an ellipse from its equation.",
+      "在 $\\frac{(x + 3)^2}{25} + \\frac{(y - 4)^2}{9} = 1$ 中，从 $x$ 和 $y$ 中减去的值是 $-3$ 和 $4$，所以中心是 $(-3, 4)$。\n\n检验：在 $(-3, 4)$ 处两个平方都是 $0$，取到最小值。\n\n本课我们从方程中读出椭圆的中心、轴和焦点。",
+    ),
+    watch: t(
+      "$(x + 3)$ means $x - (-3)$, so the center has $x = -3$, not $3$.",
+      "$(x + 3)$ 表示 $x - (-3)$，所以中心的 $x = -3$，不是 $3$。",
+    ),
+    hardWatch: t(
+      "For extents $5$ and $3$, each focus is $f$ from the center with $f^2 = 25 - 9 = 16$, so $f = 4$ and the foci are $8$ apart. The major axis, $10$, and the minor axis, $6$, are different lengths.",
+      "伸展量为 $5$ 和 $3$ 时，每个焦点到中心的距离 $f$ 满足 $f^2 = 25 - 9 = 16$，所以 $f = 4$，两焦点相距 $8$。长轴 $10$ 和短轴 $6$ 是另外的长度。",
+    ),
     tip: t(
       "The centre comes from the numbers subtracted in the squares, so reverse the signs in the parentheses. For $\\frac{(x - 3)^2}{25} + \\frac{(y + 2)^2}{9} = 1$, the centre is $(3, -2)$. The denominators give the size, not the position, so they do not belong in this answer.",
       "中心来自平方中减去的数，所以把括号里的符号反过来。对 $\\frac{(x - 3)^2}{25} + \\frac{(y + 2)^2}{9} = 1$，中心是 $(3, -2)$。分母决定大小，不决定位置，所以不属于这个答案。",
@@ -2484,6 +3579,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-working-with-hyperbolas": {
+    intro: t(
+      "The hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ has its positive term in $x$, so it opens left and right, with vertices where $y = 0$: $x^2 = 16$, so $(\\pm 4, 0)$.\n\nCheck: $\\frac{16}{16} - 0 = 1$.\n\nIn this lesson we find the vertices and asymptotes of hyperbolas centered at the origin.",
+      "双曲线 $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ 的正项是 $x$ 项，所以向左右开口，顶点在 $y = 0$ 处：$x^2 = 16$，所以是 $(\\pm 4, 0)$。\n\n检验：$\\frac{16}{16} - 0 = 1$。\n\n本课我们求中心在原点的双曲线的顶点和渐近线。",
+    ),
+    watch: t(
+      "The vertices lie on the axis of the positive term and use the square root of its denominator, $4$, not $16$.",
+      "顶点在正项对应的轴上，取它的分母的平方根 $4$，不是 $16$。",
+    ),
+    hardWatch: t(
+      "For $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, the asymptotes are $y = \\pm\\frac{3}{4}x$: the root under $y^2$ over the root under $x^2$, not $\\pm\\frac{4}{3}$ and not $\\pm\\frac{9}{16}$.",
+      "对 $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$，渐近线是 $y = \\pm\\frac{3}{4}x$：$y^2$ 下分母的平方根比 $x^2$ 下分母的平方根，不是 $\\pm\\frac{4}{3}$，也不是 $\\pm\\frac{9}{16}$。",
+    ),
     tip: t(
       "A hyperbola's vertices lie along the axis of the positive term, at a distance of the root of that term's denominator. For $\\frac{y^2}{9} - \\frac{x^2}{16} = 1$, the positive term is in $y$, so the vertices are $(0, \\pm 3)$. Assuming that the larger denominator decides, as in an ellipse, is wrong here.",
       "双曲线的顶点在正项所对应的轴上，距离是这一项分母的平方根。对 $\\frac{y^2}{9} - \\frac{x^2}{16} = 1$，正项含 $y$，所以顶点是 $(0, \\pm 3)$。像椭圆那样以为较大的分母起决定作用，在这里是错的。",
@@ -2494,6 +3601,18 @@ export const actExamLessons: Readonly<Record<string, ExamLesson>> = {
     ),
   },
   "act-exam-analyzing-intersections-of-conics": {
+    intro: t(
+      "The circle $x^2 + y^2 = 25$ has radius $5$ and reaches from $y = -5$ to $y = 5$. The line $y = 7$ is above it, so they have no common points.\n\nCheck: substituting gives $x^2 = 25 - 49 = -24$, which has no solution.\n\nIn this lesson we decide how many times a line meets a circle and find where.",
+      "圆 $x^2 + y^2 = 25$ 的半径是 $5$，从 $y = -5$ 到 $y = 5$。直线 $y = 7$ 在它上方，所以没有公共点。\n\n检验：代入得 $x^2 = 25 - 49 = -24$，无解。\n\n本课我们判断直线与圆有几个交点，并求出交点。",
+    ),
+    watch: t(
+      "A line meets a circle in $0$, $1$ or $2$ points; it touches once only at exactly the radius's height.",
+      "直线与圆有 $0$、$1$ 或 $2$ 个交点；只有恰好在半径的高度处才相切于一点。",
+    ),
+    hardWatch: t(
+      "The circle $x^2 + y^2 = 25$ and the line $y = 3$ meet where $x^2 = 25 - 9 = 16$, at $(\\pm 4, 3)$, which are $8$ apart. The diameter, $10$, is longer, since the line misses the center.",
+      "圆 $x^2 + y^2 = 25$ 与直线 $y = 3$ 交于 $x^2 = 25 - 9 = 16$ 处，即 $(\\pm 4, 3)$，相距 $8$。直径 $10$ 更长，因为直线不经过圆心。",
+    ),
     tip: t(
       "A circle $x^2 + y^2 = r^2$ reaches only as high as $y = r$. Compare a horizontal line with that height: above means no common point, equal means one and below means two. For $x^2 + y^2 = 25$, the line $y = 7$ misses, while $y = 5$ touches once. Take the root of the right side first.",
       "圆 $x^2 + y^2 = r^2$ 最高只到 $y = r$。把水平线与这个高度比较：高于它没有公共点，相等有一个，低于它有两个。对 $x^2 + y^2 = 25$，直线 $y = 7$ 不相交，而 $y = 5$ 相切一次。先对右边开方。",

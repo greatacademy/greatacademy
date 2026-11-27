@@ -289,6 +289,7 @@ Stages 4 and 5 were reopened on 2026-11-25 and are written by whoever coordinate
 | `act-exam-own-4.ts`, `act-exam-algebra.ts`, `act-exam-foundations.ts` | 109 | done | coordinator, helper A | ACT exam-style topics, with walked solutions ending in a check and explained wrong answers, and intros and callouts for their lessons in `exam-lessons-act.ts` |
 | `sat-exam-data-1.ts`, `sat-exam-data-2.ts`, `sat-math-strategies.ts` | 63 | done | coordinator, helper B | SAT exam-style data analysis and strategy topics, with walked solutions ending in a check and explained wrong answers, intros and callouts in `exam-lessons-sat.ts`, and the strategy topics' third points in `deeper-exam-fundamentals-third-2.ts` through `integerWhy` in `third-kit.ts` |
 | `sat-exam-geometry-1.ts`, `sat-exam-geometry-2.ts` | 59 | done | coordinator, helper B | SAT exam-style geometry and trigonometry topics, with walked solutions ending in a check and explained wrong answers, and intros and callouts for their lessons in `exam-lessons-sat.ts` |
+| `act-exam-functions.ts`, `act-exam-geometry.ts` | 94 | done | coordinator, helper A | ACT exam-style function and geometry topics, with walked solutions ending in a check and explained wrong answers, and intros and callouts for their lessons in `exam-lessons-act.ts` |
 
 ## Open Gaps
 
