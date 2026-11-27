@@ -189,8 +189,8 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
         `${spec.id}-meaning`,
         t("What They Mean", "理解意思"),
         t(
-          `An idiom means more than its four characters say one by one; learn each as a whole. Take **${first.text}**: as a whole it means "${first.meaning.en}".\n\n${meaningListEn}\n\n> **Watch out.** Do not choose by one familiar character: ${first.text} means "${first.meaning.en}", while ${mate.text} means "${mate.meaning.en}". Match the meaning of the whole idiom.`,
-          `成语的意思往往不是字面意思的简单相加，要整体理解。比如 **${first.text}**，整体的意思是${first.meaning["zh-CN"]}。\n\n${meaningList}\n\n> **注意。** 不能只凭一个认识的字来选：“${first.text}”的意思是${first.meaning["zh-CN"]}，“${mate.text}”的意思却是${mate.meaning["zh-CN"]}。要对上整个成语的意思。`,
+          `An idiom means more than its four characters say one by one; learn each as a whole. Take **${first.text}**: as a whole it means "${first.meaning.en}".\n\n> **Watch out.** Do not choose by one familiar character: ${first.text} means "${first.meaning.en}", while ${mate.text} means "${mate.meaning.en}". Match the meaning of the whole idiom.`,
+          `成语的意思往往不是字面意思的简单相加，要整体理解。比如 **${first.text}**，整体的意思是${first.meaning["zh-CN"]}。\n\n> **注意。** 不能只凭一个认识的字来选：“${first.text}”的意思是${first.meaning["zh-CN"]}，“${mate.text}”的意思却是${mate.meaning["zh-CN"]}。要对上整个成语的意思。`,
         ),
         choiceGenerator(
           t("Which idiom has this meaning?", "哪个成语是这个意思？"),

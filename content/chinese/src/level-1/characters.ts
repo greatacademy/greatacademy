@@ -336,8 +336,8 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
         `${id}-form`,
         t("Finding the Character", "按意思找字"),
         t(
-          `Each character writes a meaning, and it is found by its whole shape. Take "${seen.meaning.en}": it is written **${seen.char}**, read ${seen.reading}.\n\n${list("en")}\n\n${likeWatch("en")}`,
-          `每个字表示一个意思，要靠整个字形找到它。比如“${seen.meaning["zh-CN"]}”，写作 **${seen.char}**，读 ${seen.reading}。\n\n${list("zh-CN")}\n\n${likeWatch("zh-CN")}`,
+          `Each character writes a meaning, and it is found by its whole shape. Take "${seen.meaning.en}": it is written **${seen.char}**, read ${seen.reading}.\n\n${likeWatch("en")}`,
+          `每个字表示一个意思，要靠整个字形找到它。比如“${seen.meaning["zh-CN"]}”，写作 **${seen.char}**，读 ${seen.reading}。\n\n${likeWatch("zh-CN")}`,
         ),
         askedGenerator(t("Which character has this meaning?", "哪个汉字是这个意思？"), form),
       ),
@@ -345,8 +345,8 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
         `${id}-reading`,
         t("Reading It", "读准拼音"),
         t(
-          `Each character is one syllable, and its tone is part of the syllable. Take **${heard.char}**: it is read **${heard.reading}**, with ${heardTone.name.en}, said ${heardTone.sound.en}. Where a character has another reading, it follows the first in the list.\n\n${list("en")}\n\n> **Watch out.** A wrong tone makes another syllable: ${heardWrong} is not ${heard.reading}. Read the tone mark as well as the letters.`,
-          `每个字读一个音节，声调是音节的一部分。比如 **${heard.char}**：读 **${heard.reading}**，${heardTone.name["zh-CN"]}，读起来${heardTone.sound["zh-CN"]}。有两个读音的字，另一个读音写在后面。\n\n${list("zh-CN")}\n\n> **注意。** 声调错了就是另一个音节：${heardWrong} 不是 ${heard.reading}。看拼音时，字母和声调符号都要看。`,
+          `Each character is one syllable, and its tone is part of the syllable. Take **${heard.char}**: it is read **${heard.reading}**, with ${heardTone.name.en}, said ${heardTone.sound.en}. Where a character has another reading, it follows the first in the list.\n\n> **Watch out.** A wrong tone makes another syllable: ${heardWrong} is not ${heard.reading}. Read the tone mark as well as the letters.`,
+          `每个字读一个音节，声调是音节的一部分。比如 **${heard.char}**：读 **${heard.reading}**，${heardTone.name["zh-CN"]}，读起来${heardTone.sound["zh-CN"]}。有两个读音的字，另一个读音写在后面。\n\n> **注意。** 声调错了就是另一个音节：${heardWrong} 不是 ${heard.reading}。看拼音时，字母和声调符号都要看。`,
         ),
         askedGenerator(t("Which is the pinyin of this character?", "这个汉字的拼音是什么？"), reading),
       ),
@@ -354,8 +354,8 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
         `${id}-meaning`,
         t("Knowing the Meaning", "说出字义"),
         t(
-          `Say what a character means before you look at the choices. Take **${seen.char}** (${seen.reading}): it means "${seen.meaning.en}".\n\n${list("en")}\n\n${likeWatch("en")}`,
-          `先想一想字的意思，再看选项。比如 **${seen.char}**（${seen.reading}）：意思是“${seen.meaning["zh-CN"]}”。\n\n${list("zh-CN")}\n\n${likeWatch("zh-CN")}`,
+          `Say what a character means before you look at the choices. Take **${seen.char}** (${seen.reading}): it means "${seen.meaning.en}".\n\n${likeWatch("en")}`,
+          `先想一想字的意思，再看选项。比如 **${seen.char}**（${seen.reading}）：意思是“${seen.meaning["zh-CN"]}”。\n\n${likeWatch("zh-CN")}`,
         ),
         askedGenerator(t("What does this character mean?", "这个汉字是什么意思？"), meaning),
       ),

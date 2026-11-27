@@ -184,6 +184,16 @@ export function handGenerator(tasks: readonly HandTask[], trace: boolean): Gener
  * buildHandTopic builds the writing topic of a batch of characters from its tasks, ordered so that consecutive seeds never
  * show the same character, and the list of its characters each explanation ends with, in English and in Chinese.
  */
+/**
+ * handExample is the task a writing topic takes as its example: a character whose first stroke is straight, so its way
+ * can be told, and one another course does not take as its example, where the batch has one.
+ */
+export function handExample(tasks: readonly HandTask[], avoid: ReadonlySet<string> = new Set()): HandTask | undefined {
+  const straight = tasks.filter((x) => firstShape(x.char) !== "turning" && firstShape(x.char) !== "unknown");
+  const fresh = (list: readonly HandTask[]) => list.find((x) => !avoid.has(x.char));
+  return fresh(straight) ?? fresh(tasks) ?? straight[0] ?? tasks[0];
+}
+
 function buildHandTopic(
   id: string,
   title: TopicDef["title"],
@@ -191,10 +201,10 @@ function buildHandTopic(
   tasks: readonly HandTask[],
   list: Text,
   prerequisites: readonly string[],
+  avoid: ReadonlySet<string> = new Set(),
 ): TopicDef {
   const joined = chars.join("、");
-  // The instance is a character whose first stroke is straight, if the batch has one: its way can be told.
-  const task = tasks.find((x) => firstShape(x.char) !== "turning" && firstShape(x.char) !== "unknown") ?? tasks[0];
+  const task = handExample(tasks, avoid);
   if (!task) throw new Error(`${id}: no tasks`);
   const c = task.char;
   const n = strokeCount(c);
@@ -208,16 +218,16 @@ function buildHandTopic(
     xp: chars.length,
     strand: "characters",
     intro: t(
-      `These ${chars.length} characters are ones you already read; now you write them. Take ${c}, ${task.cue.en}: it has ${n} strokes, and ${first.en}. You trace each character first, then write it from memory, always in the standard order, and count the strokes as you go.`,
-      `这 ${chars.length} 个字你已经认识了，现在来写。比如“${c}”，${task.cue["zh-CN"]}：它共 ${n} 画，${first["zh-CN"]}。每个字先描红，再凭记忆写，都按笔顺写，边写边数笔画。`,
+      `These ${chars.length} characters are ones you already read; now you write them. Take ${c}, ${task.cue.en}: it has ${n} strokes, and ${first.en}. You trace each character first, then write it from memory, always in the standard order, and count the strokes as you go.\n\n${list.en}`,
+      `这 ${chars.length} 个字你已经认识了，现在来写。比如“${c}”，${task.cue["zh-CN"]}：它共 ${n} 画，${first["zh-CN"]}。每个字先描红，再凭记忆写，都按笔顺写，边写边数笔画。\n\n${list["zh-CN"]}`,
     ),
     knowledgePoints: [
       point(
         `${id}-tracing`,
         t("Tracing Them", "描红"),
         t(
-          `Look at the whole character first: which parts it has and where each sits. Then write it as the standard order goes, top before bottom, left before right, outside before inside and closing last, each stroke from where it starts to where it ends, without joining strokes.\n\nTake ${c}: ${first.en}. Follow its ${n} strokes one by one over the model, counting: when you lift the pen after the last, the count is ${n}.\n\n> **Watch out.** A stroke written the wrong way or out of order, or two strokes joined into one, is marked wrong even when the character looks right: ${c} must come out as ${n} strokes in the standard order.\n\n${list.en}`,
-          `先看清整个字：由哪几部分组成，每部分在什么位置。再按笔顺规则写：先上后下，先左后右，先外后内再封口；每一笔从起笔写到收笔，笔画之间不要连起来。\n\n比如“${c}”：${first["zh-CN"]}。照着字一笔一笔描，边描边数，写完最后一笔，正好是 ${n} 画。\n\n> **注意。** 笔画方向写反、笔顺写错，或者把两笔连成一笔，就算字的样子对，也算写错：“${c}”要按笔顺写满 ${n} 画。\n\n${list["zh-CN"]}`,
+          `Look at the whole character first: which parts it has and where each sits. Then write it as the standard order goes, top before bottom, left before right, outside before inside and closing last, each stroke from where it starts to where it ends, without joining strokes.\n\nTake ${c}: ${first.en}. Follow its ${n} strokes one by one over the model, counting: when you lift the pen after the last, the count is ${n}.\n\n> **Watch out.** A stroke written the wrong way or out of order, or two strokes joined into one, is marked wrong even when the character looks right: ${c} must come out as ${n} strokes in the standard order.`,
+          `先看清整个字：由哪几部分组成，每部分在什么位置。再按笔顺规则写：先上后下，先左后右，先外后内再封口；每一笔从起笔写到收笔，笔画之间不要连起来。\n\n比如“${c}”：${first["zh-CN"]}。照着字一笔一笔描，边描边数，写完最后一笔，正好是 ${n} 画。\n\n> **注意。** 笔画方向写反、笔顺写错，或者把两笔连成一笔，就算字的样子对，也算写错：“${c}”要按笔顺写满 ${n} 画。`,
         ),
         handGenerator(tasks, true),
       ),
@@ -225,8 +235,8 @@ function buildHandTopic(
         `${id}-writing`,
         t("Writing Them", "默写"),
         t(
-          `Now write each character from memory: read what is given, the word or the reading and meaning, think of the character its pinyin stands for, picture it, then write it in order. Count the strokes as you go.\n\nTake ${c}, ${task.cue.en}: say what is given, picture ${c}, then write its ${n} strokes in order; when the count reaches ${n}, it is done.\n\n> **Watch out.** Another character of the same sound is not the one asked for: write the character of this word or meaning. A stroke left out or added changes the count, and ${c} has ${n}.\n\n${list.en}`,
-          `这次不描红，凭记忆写：读给出的词语或读音和意思，想一想拼音处是哪个字，先在心里想好字形，再按笔顺写，边写边数笔画。\n\n比如“${c}”，${task.cue["zh-CN"]}：先读给出的内容，在心里想好“${c}”的样子，再按笔顺写 ${n} 画，数到 ${n} 画就写完了。\n\n> **注意。** 读音相同的别的字不是要写的字：要写这个词、这个意思的字。少写或多写一笔，笔画数就不对了，“${c}”共 ${n} 画。\n\n${list["zh-CN"]}`,
+          `Now write each character from memory: read what is given, the word or the reading and meaning, think of the character its pinyin stands for, picture it, then write it in order. Count the strokes as you go.\n\nTake ${c}, ${task.cue.en}: say what is given, picture ${c}, then write its ${n} strokes in order; when the count reaches ${n}, it is done.\n\n> **Watch out.** Another character of the same sound is not the one asked for: write the character of this word or meaning. A stroke left out or added changes the count, and ${c} has ${n}.`,
+          `这次不描红，凭记忆写：读给出的词语或读音和意思，想一想拼音处是哪个字，先在心里想好字形，再按笔顺写，边写边数笔画。\n\n比如“${c}”，${task.cue["zh-CN"]}：先读给出的内容，在心里想好“${c}”的样子，再按笔顺写 ${n} 画，数到 ${n} 画就写完了。\n\n> **注意。** 读音相同的别的字不是要写的字：要写这个词、这个意思的字。少写或多写一笔，笔画数就不对了，“${c}”共 ${n} 画。`,
         ),
         handGenerator(tasks, false),
       ),

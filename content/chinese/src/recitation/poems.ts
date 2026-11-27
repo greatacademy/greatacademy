@@ -157,7 +157,12 @@ const pair = (lines: readonly Line[], i: number, j: number): string => {
 };
 
 /** poemTopic builds the topic of a poem; neighbours are other poems of its grade, whose lines are offered against its own. */
-export function poemTopic(poem: Poem, prerequisites: readonly string[], neighbours: readonly Poem[]): TopicDef {
+export function poemTopic(
+  poem: Poem,
+  prerequisites: readonly string[],
+  neighbours: readonly Poem[],
+  shared: ReadonlySet<string> = new Set(),
+): TopicDef {
   const { lines } = poem;
   const n = lines.length;
   const title = poem.title["zh-CN"];
@@ -258,7 +263,8 @@ export function poemTopic(poem: Poem, prerequisites: readonly string[], neighbou
     `先把${w.whole}多读几遍，读懂了，再不看书，一句一句地背下来。背的时候抓住意思的先后：每一句都接着上一句往下写，想起这一句写了什么，下一句也就跟着出来了。\n\n比如“${a.text}”，意思是：${a.meaning}。接下去的“${b.text}”写的是：${b.meaning}。记住这个先后，问到“${a.text}”的下一句，就能想起“${b.text}”。\n\n${head}\n\n> **注意。** 要写的是问到的那一句，不是题目里给出的那一句；还要留心容易写错的字，比如${careful(b)}。`,
   );
 
-  const c = lines[n - 2]!;
+  // The example of a meaning is the last line but one, or the nearest before it that no other poem has.
+  const c = [...lines.slice(0, n - 1)].reverse().find((l) => !shared.has(l.text)) ?? lines[n - 2]!;
   const meaningList = lines.map((l) => `- ${l.text}：${l.meaning}`).join("\n");
   const meaningExplanation = t(
     `${w.meaningEn} To match a meaning with its ${w.line}, look for the ${w.line} that tells the same thing as a whole.\n\nFor example, the meaning "${c.meaning}" belongs to ${c.text}: that ${w.line} says exactly this. Another ${w.line} may share a word or a picture with it, but as a whole it says something else.\n\n${headEn}\n\n${meaningList}\n\n> **Watch out.** The options include other ${w.line}s of this ${w.text} and ${w.line}s of other ${w.text}s, close in meaning. Match the whole ${w.line}, not one word of it.`,

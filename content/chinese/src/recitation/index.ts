@@ -17,6 +17,24 @@ export interface GradePoem {
   readonly topic: TopicDef;
 }
 
+/** sharedLines are the lines more than one recited poem has, which no poem takes as its example. */
+const sharedLines: ReadonlySet<string> = (() => {
+  const all = [
+    gradeOnePoems,
+    gradeTwoPoems,
+    gradeThreePoems,
+    gradeFourPoems,
+    gradeFivePoems,
+    gradeSixPoems,
+    gradeSevenPoems,
+    gradeEightPoems,
+    gradeNinePoems,
+    seniorRequiredPoems,
+    seniorSelectivePoems,
+  ].flatMap((g) => g.flatMap((p) => [...new Set(p.lines.map((l) => l.text))]));
+  return new Set(all.filter((x, i) => all.indexOf(x) !== i));
+})();
+
 function grade(n: number, poems: readonly Poem[]): readonly GradePoem[] {
   return poems.map((poem, i) => ({
     grade: n,
@@ -25,6 +43,7 @@ function grade(n: number, poems: readonly Poem[]): readonly GradePoem[] {
       poem,
       i === 0 ? [] : [poems[i - 1]!.id],
       poems.filter((p) => p !== poem),
+      sharedLines,
     ),
   }));
 }

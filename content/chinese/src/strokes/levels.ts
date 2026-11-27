@@ -20,6 +20,7 @@ import { levelSevenPlan } from "../level-7/plan.ts";
 import { levelEightPlan } from "../level-8/plan.ts";
 import { levelNinePlan } from "../level-9/plan.ts";
 import { HAND_BATCH, type HandTask, handSteps, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
+import { nativeHandExamples } from "./writing.ts";
 
 /** WRITTEN_BY_LEVEL is how many characters a learner writes by the end of each level, from level 1. */
 export const WRITTEN_BY_LEVEL = [100, 200, 300, 400, 550, 700, 870, 1030, 1200] as const;
@@ -201,6 +202,8 @@ export const levelHandwritingByLevel: readonly { readonly level: number; readonl
         tasks,
         listed(chars),
         [...(previous ? [previous] : []), ...reading],
+        // The native writing courses write many of these characters too; this course takes other examples.
+        nativeHandExamples,
       );
       batches.push({ level, topic, chars });
       previous = id;

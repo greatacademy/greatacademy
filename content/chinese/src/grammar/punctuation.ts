@@ -354,8 +354,8 @@ export function punctuationTopic(spec: PunctuationSpec): TopicDef {
         `${spec.id}-checking`,
         t("Checking a Sentence", "检查标点"),
         t(
-          `To check a sentence, read it mark by mark and ask what each one does there.\n\n${markListEn}\n\n${workedCheck.en}\n\n${callout.en}`,
-          `检查标点时，一个一个地看句子里的标点，想一想每个标点在这里起什么作用。\n\n${markList}\n\n${workedCheck["zh-CN"]}\n\n${callout["zh-CN"]}`,
+          `To check a sentence, read it mark by mark and ask what each one does there and whether that is what the mark is for.\n\n${workedCheck.en}\n\n${callout.en}`,
+          `检查标点时，一个一个地看句子里的标点，想一想每个标点在这里起什么作用，这是不是它的用法。\n\n${workedCheck["zh-CN"]}\n\n${callout["zh-CN"]}`,
         ),
         choiceGenerator(
           t("Which sentence is punctuated correctly?", "哪个句子的标点符号用得正确？"),

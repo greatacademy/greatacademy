@@ -104,6 +104,11 @@ const clue = (sentence: string): Text => clueOf.get(sentence) ?? t("", "");
 
 const connectiveList = PAIRS.map((p) => `- ${p}：${RELATIONS[p]}`).join("\n");
 const connectiveListEn = PAIRS.map((p) => `- ${p}: ${RELATION_SAYS[p]!.en}`).join("\n");
+/** connectiveRun names each pair with its relation in one sentence, for an explanation after the one that lists them. */
+const connectiveRun = t(
+  `${PAIRS.map((p) => `${p} shows ${RELATION_SAYS[p]!.en.split(":")[0]}`).join(", ")}.`,
+  `${PAIRS.map((p) => `“${p}”表示${RELATIONS[p]}`).join("，")}。`,
+);
 
 const connectivesOne: DrillData = {
   grade: 3,
@@ -146,8 +151,8 @@ const connectivesOne: DrillData = {
       suffix: "relations",
       title: t("Naming the Relation", "判断关系"),
       explanation: t(
-        `The connectives of a sentence tell how its clauses are related:\n\n${connectiveListEn}\n\nFor example, 如果明天天气晴朗，我们就去公园放风筝。 uses 如果……就……: tomorrow's weather is only supposed, and the outing waits on it, so the relation is 假设关系, condition.\n\n> **Watch out.** A pair with 就 is not always cause and result. In 如果……就…… the first clause has not happened: it is only supposed, so the relation is condition, not cause.`,
-        `句子里的关联词告诉我们分句之间是什么关系。\n\n${connectiveList}\n\n例如：如果明天天气晴朗，我们就去公园放风筝。句子用了“如果……就……”，明天的天气还不知道，晴朗只是假设，去不去放风筝要看这个条件，所以是假设关系。\n\n> **注意。** 用了“就”不一定是因果关系。“如果……就……”的前一句说的事还没有发生，只是假设，所以是假设关系，不是因果关系。`,
+        `The connectives of a sentence tell how its clauses are related: ${connectiveRun.en}\n\nFor example, 如果明天天气晴朗，我们就去公园放风筝。 uses 如果……就……: tomorrow's weather is only supposed, and the outing waits on it, so the relation is 假设关系, condition.\n\n> **Watch out.** A pair with 就 is not always cause and result. In 如果……就…… the first clause has not happened: it is only supposed, so the relation is condition, not cause.`,
+        `句子里的关联词告诉我们分句之间是什么关系：${connectiveRun["zh-CN"]}\n\n例如：如果明天天气晴朗，我们就去公园放风筝。句子用了“如果……就……”，明天的天气还不知道，晴朗只是假设，去不去放风筝要看这个条件，所以是假设关系。\n\n> **注意。** 用了“就”不一定是因果关系。“如果……就……”的前一句说的事还没有发生，只是假设，所以是假设关系，不是因果关系。`,
       ),
       question: t("How are the clauses of this sentence related?", "这个句子的分句之间是什么关系？"),
       items: firstConnectives.map(({ sentence, pair }) =>
@@ -192,10 +197,6 @@ const secondConnectives = lines(
   5,
 );
 
-const secondList = Object.entries(SECOND)
-  .map(([a, b]) => `- ${a}……${b}……`)
-  .join("\n");
-
 /** MEANS says what each first connective of grade 4 means with its second. */
 const MEANS: Readonly<Record<string, Text>> = {
   即使: t("即使……也…… says the result holds even then", "“即使……也……”表示就算这样，结果也不变"),
@@ -226,7 +227,7 @@ const MEANS_TEST: Readonly<Record<string, Text>> = {
 const secondExplanation = (worked: Text): Text =>
   t(
     `The first connective of a pair must match the second. 只要……就…… gives a condition that is enough; 只有……才…… gives the only condition that works; 即使……也…… says the result holds even then; 无论……都…… says it holds whatever happens; 既然……就…… starts from what is already true.\n\n${worked.en}\n\n> **Watch out.** 只要 and 只有 sound alike but take different second words: 只要……就……, 只有……才……. Find the second word in the sentence before you choose the first.`,
-    `一对关联词前后要搭配。\n\n${secondList}\n\n“只要……就……”表示有了这个条件就够了；“只有……才……”表示必须有这个条件，缺了不行；“即使……也……”表示就算这样，结果也不变；“无论……都……”表示不管什么情况，结果都一样；“既然……就……”先说已经成为事实的情况，再说由此得出的结论。\n\n${worked["zh-CN"]}\n\n> **注意。** “只要”和“只有”读音相近，搭配的词却不同：“只要……就……”“只有……才……”。先找到句子里后面的关联词，再选前面的。`,
+    `一对关联词前后要搭配。“只要……就……”表示有了这个条件就够了；“只有……才……”表示必须有这个条件，缺了不行；“即使……也……”表示就算这样，结果也不变；“无论……都……”表示不管什么情况，结果都一样；“既然……就……”先说已经成为事实的情况，再说由此得出的结论。\n\n${worked["zh-CN"]}\n\n> **注意。** “只要”和“只有”读音相近，搭配的词却不同：“只要……就……”“只有……才……”。先找到句子里后面的关联词，再选前面的。`,
   );
 
 /** inSecond finds which first connective a sentence of grade 4 uses, and the item it comes from. */
@@ -813,6 +814,13 @@ function deviceTopic(
     `Each device works in its own way:\n\n${listEn}\n\nFor example, in ${s0} ${c0.en}: that is ${d0.name}, ${d0.en}.\n\n${callout.en}`,
     `每种修辞手法都有自己的特点：\n\n${list}\n\n例如：${s0}这个句子${c0["zh-CN"]}，用的是${d0.name}。\n\n${callout["zh-CN"]}`,
   );
+  const [d1, s1] = firsts[1] ?? firsts[0]!;
+  const c1 = clueOfDevice(s1);
+  // The second point names no list again: it starts from a device and reads the sentences for its mark.
+  const findingExplanation = t(
+    `Here the device is given and you look for the sentence that uses it. Recall its mark first, then read each sentence for that mark: a sentence about the same kind of thing, or sharing one word with it, is not enough. For example, ${d1.name} (${d1.en}) ${d1.mark.en}; in ${s1} ${c1.en}, so that sentence uses ${d1.name}.\n\n${callout.en}`,
+    `这次给出修辞手法，要找出用了它的句子。先想清这种手法的特点，再一句一句地对照：写的是同一类事物，或者有一个相同的词，都不算。例如：${d1.name}的特点是${d1.mark["zh-CN"]}；${s1}这个句子${c1["zh-CN"]}，用的就是${d1.name}。\n\n${callout["zh-CN"]}`,
+  );
   const intro = t(
     `A rhetorical device is a way of saying something that makes it strike the reader. This topic teaches four, each with its own mark. One sentence of each:\n\n${firsts.map(([d, x]) => `- ${x} ${d.name}, ${d.en}: ${clueOfDevice(x).en}.`).join("\n")}\n\nThe first knowledge point names the device a sentence uses; the second finds the sentence that uses a device.`,
     `修辞手法是让话说得更生动、更有力的方法。这个专题学习四种，各有特点。每种看一个句子：\n\n${firsts.map(([d, x]) => `- ${x}${d.name}：${clueOfDevice(x)["zh-CN"]}。`).join("\n")}\n\n第一个知识点判断句子用了什么修辞手法，第二个找出用了某种修辞手法的句子。`,
@@ -857,7 +865,7 @@ function deviceTopic(
       {
         suffix: "finding",
         title: t("Finding the Device", "找出修辞手法"),
-        explanation,
+        explanation: findingExplanation,
         question: t("Which sentence uses this rhetorical device?", "哪个句子用了这种修辞手法？"),
         items: found,
         show: (name) => t(`${name} (${device(name).en})`, name),

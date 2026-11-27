@@ -9,7 +9,7 @@ import { type TopicDef, t } from "@ga/content";
 
 import { recognitionByGrade, recognitionId } from "../characters/index.ts";
 import type { CharacterEntry } from "../characters/recognition.ts";
-import { HAND_BATCH, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
+import { HAND_BATCH, handExample, handTopic, medians, strokeCount, wordTask } from "./hand.ts";
 
 /** WRITTEN_BY_GRADE is how many characters a learner writes by the end of each grade, from grade 1. */
 export const WRITTEN_BY_GRADE = [400, 800, 1200, 1600, 2050, 2500, 2670, 2830, 3000] as const;
@@ -40,10 +40,14 @@ const recognizedIn = new Map(
 const listed = (entries: readonly CharacterEntry[]): string =>
   entries.map((e) => `- **${e.char}**（${e.reading}，${strokeCount(e.char)} 画）${e.words.map((w) => w.text).join("、")}`).join("\n");
 
+/** nativeTasks are the writing tasks of a batch of native characters, character by character within each round of words. */
+const nativeTasks = (entries: readonly CharacterEntry[]) =>
+  ([0, 1, 2] as const).flatMap((r) => entries.map((e) => wordTask(e.char, e.reading, e.words[r])));
+
 /** nativeTopic builds the writing topic of a batch of native characters, each written in each of its three words. */
 function nativeTopic(id: string, title: TopicDef["title"], entries: readonly CharacterEntry[], prerequisites: readonly string[]): TopicDef {
   // Character by character within each round of words, so consecutive seeds never show the same character.
-  const tasks = ([0, 1, 2] as const).flatMap((r) => entries.map((e) => wordTask(e.char, e.reading, e.words[r])));
+  const tasks = nativeTasks(entries);
   const list = listed(entries);
   return handTopic(
     id,
@@ -118,3 +122,8 @@ export const handwritingByGrade: readonly { readonly grade: number; readonly bat
 
 /** handwritingTopics are every writing topic. */
 export const handwritingTopics: readonly TopicDef[] = handwritingByGrade.flatMap((g) => g.batches.map((b) => b.topic));
+
+/** nativeHandExamples are the characters the native writing topics take as examples, which the level courses do not take again. */
+export const nativeHandExamples: ReadonlySet<string> = new Set(
+  handwritingByGrade.flatMap((g) => g.batches.flatMap((b) => handExample(nativeTasks(b.entries))?.char ?? [])),
+);

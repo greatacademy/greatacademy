@@ -362,8 +362,8 @@ const languageTopic: TopicDef = {
       "gaokao-language-sound",
       t("The Sentence Without a Fault", "没有语病的一项"),
       t(
-        "Check each sentence in turn for the six kinds of fault: a wrong word order, a mismatch of parts, a part missing or extra, a mixed structure, a meaning unclear, or a lapse of logic. Find the main parts first, subject, verb and object, and see whether they fit together.\n\nFor example, 春天的公园是一个美丽的季节。 Its main parts are 公园是季节, and a park is not a season: the words do not go together. 春天是一个美丽的季节。 has 春天是季节, which fits, so it is the sound one.\n\n> **Watch out.** A sentence that sounds smooth can still be faulty. 为了防止今后不再发生类似的事故 reads easily, but 防止 and 不再 are two negatives and wish the accident back: count the negatives, do not trust the ear.",
-        "逐句检查六类语病：语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明、不合逻辑。先找出主干，即主语、谓语和宾语，看它们能不能搭配。\n\n例如：春天的公园是一个美丽的季节。主干是“公园是季节”，公园不是季节，搭配不当。“春天是一个美丽的季节。”主干是“春天是季节”，搭配得当，没有语病。\n\n> **注意。** 读起来顺口的句子也可能有语病。“为了防止今后不再发生类似的事故”很通顺，可“防止”和“不再”两重否定，意思成了希望事故再发生：要数清否定，不能只凭语感。",
+        "Check each sentence in turn for the six kinds of fault: a wrong word order, a mismatch of parts, a part missing or extra, a mixed structure, a meaning unclear, or a lapse of logic. Find the main parts first, subject, verb and object, and see whether they fit together.\n\nFor example, 秋天的香山是一个观赏红叶的好季节。 Its main parts are 香山是季节, and a hill is not a season: the words do not go together. 秋天是到香山观赏红叶的好季节。 has 秋天是季节, which fits, so it is the sound one.\n\n> **Watch out.** A sentence that sounds smooth can still be faulty. 为了防止今后不再发生类似的事故 reads easily, but 防止 and 不再 are two negatives and wish the accident back: count the negatives, do not trust the ear.",
+        "逐句检查六类语病：语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明、不合逻辑。先找出主干，即主语、谓语和宾语，看它们能不能搭配。\n\n例如：秋天的香山是一个观赏红叶的好季节。主干是“香山是季节”，香山不是季节，搭配不当。“秋天是到香山观赏红叶的好季节。”主干是“秋天是季节”，搭配得当，没有语病。\n\n> **注意。** 读起来顺口的句子也可能有语病。“为了防止今后不再发生类似的事故”很通顺，可“防止”和“不再”两重否定，意思成了希望事故再发生：要数清否定，不能只凭语感。",
       ),
       choiceGenerator(
         t("Which sentence has no fault?", "下列句子中，没有语病的一项是"),
