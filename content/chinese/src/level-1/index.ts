@@ -75,6 +75,7 @@ function build(): Built {
     const wordIds: string[] = [];
     for (let k = 0; k < unit.words; k++) {
       const batch = words[w]!;
+      const earlier = words.slice(0, w).flat();
       const { theme } = wordBatches[w]!;
       w++;
       const id = levelOneWordId(w);
@@ -95,6 +96,7 @@ function build(): Built {
                 : [levelOneWordId(w - 1)],
           batch,
           chars: levelOneCharacters,
+          earlier,
         }),
       );
       wordIds.push(id);

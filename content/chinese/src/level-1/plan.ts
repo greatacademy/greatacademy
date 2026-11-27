@@ -83,6 +83,8 @@ export const levelOnePlan: {
   readonly meanings: ReadonlyMap<string, Text>;
   readonly characterBatches: readonly (readonly LevelOneCharacter[])[];
   readonly wordBatches: readonly (readonly LevelOneWord[])[];
+  /** wordList are the words of level 1 with their readings and meanings. */
+  readonly wordList: readonly LevelOneWord[];
   readonly speech: readonly UnitSpeechSpec[];
   readonly last: { readonly characters: string; readonly words: string };
 } = {
@@ -91,6 +93,7 @@ export const levelOnePlan: {
   meanings: new Map(levelOneWordBatches.flat().map((w) => [w.word, w.meaning])),
   characterBatches: levelOneCharacterBatches,
   wordBatches: levelOneWordBatches,
+  wordList: levelOneWordBatches.flat(),
   speech: levelOneSpeech,
   last: { characters: levelOneCharacterId(levelOneCharacterBatches.length), words: levelOneWordId(levelOneWordBatches.length) },
 };

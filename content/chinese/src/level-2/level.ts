@@ -44,6 +44,8 @@ export interface LevelSpec {
   readonly earlierWords: readonly string[];
   /** earlierMeanings are the meanings of the words of the earlier levels, by word. */
   readonly earlierMeanings: ReadonlyMap<string, Text>;
+  /** earlierWordList are the words of the earlier levels with their readings and meanings. */
+  readonly earlierWordList: readonly LevelOneWord[];
   /** after is the last word topic of the level before, which itself needs the rest of that level. */
   readonly after: string;
   /** grammar are the level's grammar topics, each naming its unit. */
@@ -88,6 +90,8 @@ export interface LevelPlan {
   readonly words: readonly string[];
   /** meanings are the meanings of the words of this level and the earlier ones, by word. */
   readonly meanings: ReadonlyMap<string, Text>;
+  /** wordList are the words of this level and the earlier ones with their readings and meanings. */
+  readonly wordList: readonly LevelOneWord[];
   /** characterBatches and wordBatches are this level's own batches, in order. */
   readonly characterBatches: readonly (readonly LevelOneCharacter[])[];
   readonly wordBatches: readonly (readonly LevelOneWord[])[];
@@ -130,6 +134,7 @@ export function planLevel(spec: LevelSpec): LevelPlan {
     characters,
     words,
     meanings,
+    wordList: [...spec.earlierWordList, ...wordBatches.flat()],
     characterBatches,
     wordBatches,
     speech,
@@ -175,6 +180,7 @@ export function buildLevel(plan: LevelPlan): Level {
     const wordIds: string[] = [];
     for (let k = 0; k < unit.words; k++) {
       const batch = words[w]!;
+      const earlier = [...spec.earlierWordList, ...words.slice(0, w).flat()];
       const { theme } = spec.wordBatches[w]!;
       w++;
       const id = levelWordId(level, w);
@@ -197,6 +203,7 @@ export function buildLevel(plan: LevelPlan): Level {
           batch,
           chars: characters,
           level,
+          earlier,
         }),
       );
       wordIds.push(id);

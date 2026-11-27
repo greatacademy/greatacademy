@@ -36,6 +36,9 @@ function title(n: number, k: number) {
   return t(`Grade ${n} Idioms, Set ${k}`, `${NUMERALS[n]}年级成语 第${k}组`);
 }
 
+/** taughtIdioms are the idioms of the grades built so far, in teaching order, offered against the meanings of later ones. */
+const taughtIdioms: Idiom[] = [];
+
 function grade(n: number, data: string): GradeIdioms {
   const idioms = parseIdioms(data);
   const batches: IdiomBatch[] = [];
@@ -50,8 +53,10 @@ function grade(n: number, data: string): GradeIdioms {
         prerequisites: k === 1 ? [] : [idiomId(n, k - 1)],
         idioms: part,
         clues: idiomClues,
+        earlier: [...taughtIdioms],
       }),
     });
+    taughtIdioms.push(...part);
   }
   return { grade: n, batches };
 }

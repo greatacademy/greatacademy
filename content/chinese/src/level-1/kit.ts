@@ -130,3 +130,41 @@ export function nearOf(
   }
   return out;
 }
+
+/** sharedOf are the Chinese characters of an answer that its clue also holds, each once. */
+export function sharedOf(answer: string, clue: string): readonly string[] {
+  return [...new Set([...answer].filter((c) => /\p{Script=Han}/u.test(c) && clue.includes(c)))];
+}
+
+/**
+ * masked swaps wrong options for candidates so that each character the answer shares with its clue is held by at least
+ * `least` wrong options too, where candidates hold it (given as a function, they are listed only when needed): a learner who matches characters is then no nearer the answer.
+ * With three wrong options of which a problem shows two, `least` is 2. Candidates that hold more of those characters come first, then those as long as the answer; an option given up is
+ * the last that holds none of them.
+ */
+export function masked(
+  answer: string,
+  clue: string,
+  wrong: readonly string[],
+  candidates: readonly string[] | (() => readonly string[]),
+  least = 1,
+): string[] {
+  const out = [...wrong];
+  const shared = sharedOf(answer, clue);
+  if (shared.length === 0) return out;
+  const size = [...answer].length;
+  const held = (v: string): number => shared.filter((c) => v.includes(c)).length;
+  const all = typeof candidates === "function" ? candidates() : candidates;
+  const ranked = all
+    .filter((v) => held(v) > 0)
+    .sort((a, b) => held(b) - held(a) || Math.abs([...a].length - size) - Math.abs([...b].length - size));
+  for (const c of shared) {
+    while (out.filter((o) => o.includes(c)).length < least) {
+      const pick = ranked.find((v) => v !== answer && v.includes(c) && !out.includes(v));
+      const at = out.findLastIndex((o) => !shared.some((s) => o.includes(s)));
+      if (pick === undefined || at < 0) break;
+      out[at] = pick;
+    }
+  }
+  return out;
+}

@@ -8,7 +8,7 @@ import { toneName } from "../characters/teach.ts";
 import { type Clue, clueKey } from "../words/clues.ts";
 import type { LevelOneCharacter } from "./characters.ts";
 import { companionOf } from "./companions.ts";
-import { type Asked, askedGenerator, dataLines, fields, nearOf, spread, three, threeOf, toneOf, withTone } from "./kit.ts";
+import { type Asked, askedGenerator, dataLines, fields, masked, nearOf, spread, three, threeOf, toneOf, withTone } from "./kit.ts";
 
 /** GAP marks where the word goes in a sentence. */
 export const GAP = "＿＿";
@@ -92,6 +92,8 @@ export interface LevelOneWordSpec {
   readonly chars: ReadonlyMap<string, LevelOneCharacter>;
   /** level names the level in errors; it is 1 when left out. */
   readonly level?: number;
+  /** earlier are the words of the level's batches before this one, offered where a meaning holds a character of its word. */
+  readonly earlier?: readonly LevelOneWord[];
 }
 
 /** syllablesOf names each character of a word with its syllable and tone, in a locale. */
@@ -175,6 +177,8 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
   const mates = (w: LevelOneWord, i: number): readonly LevelOneWord[] => spread(batch, i).filter((v) => !near.get(w.word)!.has(v.word));
   const pinyin = (w: LevelOneWord): string => pinyinOf(w.syllables);
   const byWord = new Map(batch.map((w) => [w.word, w]));
+  const earlier = spec.earlier ?? [];
+  const known = new Map([...earlier, ...batch].map((w) => [w.word, w]));
   const whole = (w: LevelOneWord, put: string = w.word): string => w.sentence.replace(GAP, put);
   const inSentence = (w: LevelOneWord): Text =>
     t(
@@ -188,12 +192,20 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
     );
 
   const form: readonly Asked[] = batch.map((w, i) => {
-    const wrong = threeOf(
-      `the word of ${w.word}`,
+    // A meaning that holds a character of its word is matched against words that hold it too, from this batch or before.
+    const others = [...mates(w, i), ...earlier.filter((v) => !w.near.includes(v.word) && v.meaning["zh-CN"] !== w.meaning["zh-CN"])];
+    const wrong = masked(
       w.word,
-      mates(w, i).map((v) => v.word),
-      `level ${level}`,
-    );
+      w.meaning["zh-CN"],
+      threeOf(
+        `the word of ${w.word}`,
+        w.word,
+        mates(w, i).map((v) => v.word),
+        `level ${level}`,
+      ),
+      others.map((v) => v.word),
+      2,
+    ) as [string, string, string];
     return {
       shown: w.meaning,
       right: same(w.word),
@@ -202,7 +214,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
         `The meaning "${w.meaning.en}" is the word **${w.word}**, read ${pinyin(w)}.\n\n${inSentence(w).en}`,
         `${zhQuote(w.meaning["zh-CN"])}这个意思，是词语 **${w.word}**，读 ${pinyin(w)}。\n\n${inSentence(w)["zh-CN"]}`,
       ),
-      reasons: [otherWord(w, byWord.get(wrong[0])!), otherWord(w, byWord.get(wrong[1])!), otherWord(w, byWord.get(wrong[2])!)],
+      reasons: [otherWord(w, known.get(wrong[0])!), otherWord(w, known.get(wrong[1])!), otherWord(w, known.get(wrong[2])!)],
     };
   });
 

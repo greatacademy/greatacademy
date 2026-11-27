@@ -45,6 +45,7 @@ export const wordBatches: readonly WordBatch[] = wordData.map((batch, i) => {
       prerequisites: k === 1 ? [] : [wordId(batch.grade, k - 1)],
       words: batch.words,
       clues: wordClues,
+      earlier: wordData.slice(0, i).flatMap((b) => b.words),
     }),
   };
 });

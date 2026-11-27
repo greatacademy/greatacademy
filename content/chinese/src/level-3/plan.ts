@@ -44,5 +44,6 @@ export const levelThreePlan: LevelPlan = planLevel({
   earlierCharacters: levelTwoPlan.characters,
   earlierWords: levelTwoPlan.words,
   earlierMeanings: levelTwoPlan.meanings,
+  earlierWordList: levelTwoPlan.wordList,
   after: levelTwoPlan.last.words,
 });

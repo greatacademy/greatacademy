@@ -10,7 +10,7 @@
 import { type CourseDef, type CriterionSpec, type Generator, same, slimTopics, type Text, type TopicDef, t } from "@ga/content";
 import { criterionById, point, toneless, writingGenerator, zhQuote } from "@ga/subject-chinese";
 import { checkApart, type LevelOneCharacter, lookalikeOf, notTheCharacter } from "../level-1/characters.ts";
-import { nearOf, spread } from "../level-1/kit.ts";
+import { masked, nearOf, spread } from "../level-1/kit.ts";
 import {
   type Asked,
   fromBank,
@@ -152,9 +152,21 @@ function meaningItems(levels: readonly LevelData[], reverse: boolean): readonly 
     levels.flatMap((l) =>
       l.words.map((batch) => {
         const mates = wordMates(batch, l.level);
+        // Words of this level and the ones before, offered where a meaning holds a character of its word.
+        const pool = levels.filter((m) => m.level <= l.level).flatMap((m) => m.words.flat());
         return batch.map((w, i): Ask => {
-          const others = mates[i]!.slice(0, 3);
-          if (others.length < 3) throw new Error(`hsk: too few wrong answers for the meaning of ${w.word}`);
+          const near = new Set([...w.near, ...batch.filter((v) => v.near.includes(w.word)).map((v) => v.word)]);
+          const candidates = (): LevelOneWord[] =>
+            pool.filter((v) => v.word !== w.word && !near.has(v.word) && v.meaning["zh-CN"] !== w.meaning["zh-CN"]);
+          const first = mates[i]!.slice(0, 3);
+          if (first.length < 3) throw new Error(`hsk: too few wrong answers for the meaning of ${w.word}`);
+          const byKey = new Map([...first].map((v) => [reverse ? v.meaning["zh-CN"] : v.word, v]));
+          const key = (v: LevelOneWord): string => (reverse ? v.meaning["zh-CN"] : v.word);
+          const others = (
+            reverse
+              ? masked(w.meaning["zh-CN"], w.word, first.map(key), () => candidates().map(key))
+              : masked(w.word, w.meaning["zh-CN"], first.map(key), () => candidates().map(key))
+          ).map((k) => byKey.get(k) ?? pool.find((v) => key(v) === k)!);
           const check = t(
             `**Check.** Put it in its sentence: ${gapWhole(w)} The meaning fits there.`,
             `**检验。** 把它放进句子里读：${gapWhole(w)}按这个意思读，句子通顺。`,
