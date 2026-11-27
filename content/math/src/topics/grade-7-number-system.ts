@@ -2706,7 +2706,7 @@ export const multiplyingAndDividingWithZero = withIntro(
             "先算出每一部分，看看有没有零。因数是零，积就是 $0$；分子是零，分数就是 $0$；但分母是零，分数就没有意义。$\\frac{8}{3 - 3}$ 的分母是 $0$，所以它没有意义。$(4 + (-4)) \\times 17$ 的第一个因数是 $0$，所以积是 $0$。",
           ],
           [
-            "Check $(4 + (-4)) \\times 17$ by distributing: $4 \\times 17 + (-4) \\times 17 = 68 - 68 = 0$.",
+            "$(4 + (-4)) \\times 17$ by distributing: $4 \\times 17 + (-4) \\times 17 = 68 - 68 = 0$.",
             "用分配律检验 $(4 + (-4)) \\times 17$：$4 \\times 17 + (-4) \\times 17 = 68 - 68 = 0$。",
           ],
           [
@@ -3214,8 +3214,8 @@ export const interpretingProductsAndQuotientsOfRationalNumbers = withIntro(
             "重复发生的变化用乘法表示：次数乘每次带符号的变化量。把总变化平均分开用除法表示：带符号的总量除以份数。潜水员每分钟下潜 $4.5$ 米，持续 $6$ 分钟：变化量是 $6 \\times (-4.5)$。某只股票 $6$ 天下跌 $\\$18$：每天的变化量是 $(-18) \\div 6$。",
           ],
           [
-            "Check the meaning: $6 \\times (-4.5) = -27$, so the diver is $27$ meters lower; and $(-18) \\div 6 = -3$, a loss of $\\$3$ a day.",
-            "检验含义：$6 \\times (-4.5) = -27$，潜水员低了 $27$ 米；$(-18) \\div 6 = -3$，每天损失 $\\$3$。",
+            "back in the story, $6 \\times (-4.5) = -27$, so the diver is $27$ meters lower; and $(-18) \\div 6 = -3$, a loss of $\\$3$ a day.",
+            "回到情境中，$6 \\times (-4.5) = -27$，潜水员低了 $27$ 米；$(-18) \\div 6 = -3$，每天损失 $\\$3$。",
           ],
           ["A loss or a fall is negative: leaving out the sign describes a gain.", "减少或下降是负数：漏掉负号就变成了增加。"],
         ],

@@ -2075,7 +2075,7 @@ export const furtherSolvingLinearInequalities = withIntro(
             ],
             [
               "Test $x = 6$, which should work: the left side is $3 \\times 10 = 30$ and the right side is $28$, and $30 > 28$.",
-              "检验 $x = 6$，它应该是解：左边是 $3 \\times 10 = 30$，右边是 $28$，而 $30 > 28$。",
+              "把 $x = 6$ 代入，它应该是解：左边是 $3 \\times 10 = 30$，右边是 $28$，而 $30 > 28$。",
             ],
             [
               "Reverse the symbol only when dividing by a negative number, not every time a minus sign appears.",
@@ -2204,7 +2204,7 @@ export const furtherSolvingLinearInequalities = withIntro(
             ],
             [
               "Test $x = -6$, which should work: $-\\frac{2}{3} \\cdot (-6) + 1 = 5$, and $5 \\le 7$.",
-              "检验 $x = -6$，它应该是解：$-\\frac{2}{3} \\cdot (-6) + 1 = 5$，而 $5 \\le 7$。",
+              "把 $x = -6$ 代入，它应该是解：$-\\frac{2}{3} \\cdot (-6) + 1 = 5$，而 $5 \\le 7$。",
             ],
             [
               "Multiplying by a negative reciprocal reverses the symbol, just like dividing by a negative number.",
@@ -2385,7 +2385,7 @@ export const representingSolutionsToInequalitiesOnNumberLines = withIntro(
             ],
             [
               "Test $x = -3$, on the shaded side: $-4(-3) + 1 = 13$, and $13 \\ge 9$ is true.",
-              "检验涂色一侧的 $x = -3$：$-4(-3) + 1 = 13$，$13 \\ge 9$ 成立。",
+              "试涂色一侧的 $x = -3$：$-4(-3) + 1 = 13$，$13 \\ge 9$ 成立。",
             ],
             [
               "Do not read the direction off the original symbol: $\\ge$ in $-4x + 1 \\ge 9$ ends up shading to the left.",
@@ -2425,7 +2425,7 @@ export const representingSolutionsToInequalitiesOnNumberLines = withIntro(
           ],
           [
             "Test $x = 2$, on the shaded side: $-2(2) = -4$, and $-4 > -6$ is true.",
-            "检验涂色一侧的 $x = 2$：$-2(2) = -4$，$-4 > -6$ 成立。",
+            "试涂色一侧的 $x = 2$：$-2(2) = -4$，$-4 > -6$ 成立。",
           ],
           ["$-2x < -6$ looks like it matches $x < 3$, but it solves to $x > 3$.", "$-2x < -6$ 看起来像 $x < 3$，但解出来是 $x > 3$。"],
         ],

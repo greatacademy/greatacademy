@@ -289,7 +289,7 @@ export const solvingOneStepInequalities: TopicDef = withIntro(
               "Adding or subtracting the same number on both sides keeps an inequality true, so solve it like an equation. $x + 6 < 2$: subtract $6$ from both sides, $x < -4$. The answer is not one number but every number less than $-4$.",
               "不等式两边同时加上或减去同一个数，不等式仍然成立，所以像解方程一样解它。$x + 6 < 2$：两边同时减去 $6$，得 $x < -4$。答案不是一个数，而是所有小于 $-4$ 的数。",
             ],
-            ["Test $x = -5$: $-5 + 6 = 1$, and $1 < 2$ is true.", "检验 $x = -5$：$-5 + 6 = 1$，$1 < 2$ 成立。"],
+            ["Test $x = -5$: $-5 + 6 = 1$, and $1 < 2$ is true.", "试 $x = -5$：$-5 + 6 = 1$，$1 < 2$ 成立。"],
             [
               "Subtract $6$, do not add it: $2 + 6 = 8$ would give $x < 8$, which is wrong.",
               "要减去 $6$，不是加上：$2 + 6 = 8$ 会得到 $x < 8$，是错的。",
@@ -344,7 +344,7 @@ export const solvingOneStepInequalities: TopicDef = withIntro(
               "Multiplying or dividing both sides by a **positive** number keeps the symbol as it is. $4x \\ge -12$: divide by $4$, $x \\ge -3$.",
               "两边同时乘以或除以一个**正数**，不等号方向不变。$4x \\ge -12$：两边除以 $4$，得 $x \\ge -3$。",
             ],
-            ["Test $x = 0$: $4(0) = 0$, and $0 \\ge -12$ is true.", "检验 $x = 0$：$4(0) = 0$，$0 \\ge -12$ 成立。"],
+            ["Test $x = 0$: $4(0) = 0$, and $0 \\ge -12$ is true.", "试 $x = 0$：$4(0) = 0$，$0 \\ge -12$ 成立。"],
             [
               "Only a negative divisor reverses the symbol. Here $-12$ is negative but the divisor $4$ is not, so $\\ge$ stays.",
               "只有除以负数才改变方向。这里 $-12$ 是负数，但除数 $4$ 不是，所以 $\\ge$ 不变。",
@@ -398,7 +398,7 @@ export const solvingOneStepInequalities: TopicDef = withIntro(
           ],
           [
             "Test $x = 0$, which satisfies $x > -4$: $-3(0) = 0$, and $0 < 12$ is true.",
-            "检验满足 $x > -4$ 的 $x = 0$：$-3(0) = 0$，$0 < 12$ 成立。",
+            "试满足 $x > -4$ 的 $x = 0$：$-3(0) = 0$，$0 < 12$ 成立。",
           ],
           [
             "Reverse the symbol at the moment you divide by the negative number, and only then.",
@@ -478,7 +478,7 @@ export const solvingMultiStepInequalities: TopicDef = withIntro(
               "Solve as for a two-step equation, and reverse the symbol only at the moment you divide by a negative number. $7 - 2x \\ge 13$: subtract $7$, $-2x \\ge 6$; divide by $-2$ and reverse, $x \\le -3$.",
               "按两步方程的方法求解，只在除以负数的那一步改变不等号方向。$7 - 2x \\ge 13$：减去 $7$，得 $-2x \\ge 6$；除以 $-2$ 并改变方向，得 $x \\le -3$。",
             ],
-            ["Test $x = -4$: $7 - 2(-4) = 15$, and $15 \\ge 13$ is true.", "检验 $x = -4$：$7 - 2(-4) = 15$，$15 \\ge 13$ 成立。"],
+            ["Test $x = -4$: $7 - 2(-4) = 15$, and $15 \\ge 13$ is true.", "试 $x = -4$：$7 - 2(-4) = 15$，$15 \\ge 13$ 成立。"],
             ["Subtracting $7$ does not reverse anything; only the division by $-2$ does.", "减去 $7$ 不改变方向；只有除以 $-2$ 才改变。"],
           ],
           (rng) => {
@@ -541,7 +541,7 @@ export const solvingMultiStepInequalities: TopicDef = withIntro(
           ],
           [
             "Test $x = 2$: $2(2) + 5 = 9$ and $5(2) - 4 = 6$, and $9 > 6$ is true.",
-            "检验 $x = 2$：$2(2) + 5 = 9$，$5(2) - 4 = 6$，$9 > 6$ 成立。",
+            "试 $x = 2$：$2(2) + 5 = 9$，$5(2) - 4 = 6$，$9 > 6$ 成立。",
           ],
           [
             "Watch the sign of the coefficient you divide by, not the sign of the number on the right: $-3x > -9$ reverses because of $-3$.",

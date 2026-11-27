@@ -765,10 +765,10 @@ export const solvingLinearEquationsContainingBinomials = topic(
       "Two phone plans cost $3(x + 2)$ and $2(x + 5)$ dollars for $x$ gigabytes of data. To find when they cost the same, a customer sets the two expressions equal.",
       "两种手机套餐使用 $x$ GB 流量分别收费 $3(x + 2)$ 美元和 $2(x + 5)$ 美元。为了找出何时两者费用相同，一位顾客令两个式子相等。",
     ],
-    ["Check: is $3(x + 2)$ equal to $3x + 2$ or to $3x + 6$?", "检验：$3(x + 2)$ 等于 $3x + 2$ 还是 $3x + 6$？"],
+    ["is $3(x + 2)$ equal to $3x + 2$ or to $3x + 6$?", "$3(x + 2)$ 等于 $3x + 2$ 还是 $3x + 6$？"],
     [
-      "In this lesson we expand the binomials on each side, cancel any squared terms, and solve the linear equation that remains.",
-      "本课我们展开两边的二项式，消去平方项，再解剩下的线性方程。",
+      "expand the binomials on each side, cancel any squared terms, and solve the linear equation that remains.",
+      "展开两边的二项式，消去平方项，再解剩下的线性方程。",
     ],
   ],
 );

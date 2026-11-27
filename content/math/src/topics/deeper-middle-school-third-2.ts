@@ -2411,7 +2411,7 @@ export const deeperMiddleSchoolThird2Points: Readonly<Record<string, readonly Kn
           "A simulation matches a probability by giving success the same share of the random numbers. To simulate $30\\%$ with whole numbers from $1$ to $20$, let $30\\%$ of the $20$ numbers, which is $6$ of them, stand for success.",
           "模拟时要让代表成功的随机数所占份额等于概率。用 $1$ 到 $20$ 的整数模拟 $30\\%$ 的概率时，让 $20$ 个数中的 $30\\%$，即 $6$ 个数代表成功。",
         ],
-        ["Check the share: $\\frac{6}{20} = \\frac{3}{10} = 30\\%$.", "检验比例：$\\frac{6}{20} = \\frac{3}{10} = 30\\%$。"],
+        ["the share is $\\frac{6}{20} = \\frac{3}{10} = 30\\%$.", "所占比例是 $\\frac{6}{20} = \\frac{3}{10} = 30\\%$。"],
         [
           "The percent is not itself the count: $30\\%$ of $20$ numbers is $6$, not $30$.",
           "百分数本身不是个数：$20$ 个数的 $30\\%$ 是 $6$，不是 $30$。",

@@ -793,7 +793,7 @@ export const comparingAndOrderingRealNumbers = withIntro(
           ],
           [
             "Test $5.75$, which lies between the two largest: $5.75^{3} = 190.109375$ is less than $200$, and $5.75 \\times 3 = 17.25$ is more than $17$. So $\\sqrt[3]{200}$ is above $5.75$ and $\\frac{17}{3}$ is below it.",
-            "检验介于最大两个数之间的 $5.75$：$5.75^{3} = 190.109375$ 小于 $200$，$5.75 \\times 3 = 17.25$ 大于 $17$。所以 $\\sqrt[3]{200}$ 大于 $5.75$，$\\frac{17}{3}$ 小于它。",
+            "试介于最大两个数之间的 $5.75$：$5.75^{3} = 190.109375$ 小于 $200$，$5.75 \\times 3 = 17.25$ 大于 $17$。所以 $\\sqrt[3]{200}$ 大于 $5.75$，$\\frac{17}{3}$ 小于它。",
           ],
           [
             "Do not judge a root by the number under it: $\\sqrt[3]{200}$ has the largest number under its sign, yet it is only a little more than $5.8$.",

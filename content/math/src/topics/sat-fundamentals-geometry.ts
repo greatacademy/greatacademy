@@ -1036,12 +1036,12 @@ export const workingWithDescriptionsOfSimilarShapes = topic(
       "一位建筑师按实物的二十分之一做了一个房屋模型。模型的墙很容易量，但她需要真实的地板面积来订购瓷砖。",
     ],
     [
-      "Check: if the model's floor is twice as wide as it is long, is the real floor too? And is the real floor twenty times the model's area?",
-      "检验：如果模型的地板宽是长的两倍，真实的地板也是这样吗？真实地板的面积是模型的二十倍吗？",
+      "if the model's floor is twice as wide as it is long, is the real floor too? And is the real floor twenty times the model's area?",
+      "如果模型的地板宽是长的两倍，真实的地板也是这样吗？真实地板的面积是模型的二十倍吗？",
     ],
     [
-      "In this lesson we find the scale factor between similar figures described in words, multiply lengths and perimeters by it, and multiply areas by its square.",
-      "本课我们求出文字描述的相似图形之间的相似比，把长度和周长乘以它，把面积乘以它的平方。",
+      "find the scale factor between similar figures described in words, multiply lengths and perimeters by it, and multiply areas by its square.",
+      "求出文字描述的相似图形之间的相似比，把长度和周长乘以它，把面积乘以它的平方。",
     ],
   ],
 );
@@ -1215,12 +1215,12 @@ export const solvingAngleProblemsFromDescriptionsOfSimilarTriangles = topic(
       "一位招牌师傅为高速公路放大一块三角形警示牌。新牌子宽了三倍，但它的角必须和原来的一模一样。",
     ],
     [
-      "Check: if a corner of the small sign measures $50^\\circ$, does the matching corner of the big sign measure $150^\\circ$?",
-      "检验：如果小牌子的一个角是 $50^\\circ$，大牌子上对应的角是 $150^\\circ$ 吗？",
+      "if a corner of the small sign measures $50^\\circ$, does the matching corner of the big sign measure $150^\\circ$?",
+      "如果小牌子的一个角是 $50^\\circ$，大牌子上对应的角是 $150^\\circ$ 吗？",
     ],
     [
-      "In this lesson we match the angles of similar triangles from a similarity statement, use the angle sum to find missing angles, and solve for angles given by expressions.",
-      "本课我们根据相似式找出相似三角形的对应角，利用内角和求缺失的角，并求出用表达式表示的角。",
+      "match the angles of similar triangles from a similarity statement, use the angle sum to find missing angles, and solve for angles given by expressions.",
+      "根据相似式找出相似三角形的对应角，利用内角和求缺失的角，并求出用表达式表示的角。",
     ],
   ],
 );
@@ -1415,12 +1415,12 @@ export const reasoningAboutSimilarTriangles = topic(
       "一位测量员想不过河就知道河有多宽。她瞄准对岸的一棵树，在自己这一侧钉出一个小三角形，它的边与一直延伸到树的大三角形的边对齐。",
     ],
     [
-      "Check: if the small triangle's sides are $3$, $4$ and $5$ metres and the large one's shortest side is $30$ metres, is its longest side $50$ metres or $32$ metres?",
-      "检验：如果小三角形的三边分别是 $3$、$4$、$5$ 米，大三角形最短的边是 $30$ 米，它最长的边是 $50$ 米还是 $32$ 米？",
+      "if the small triangle's sides are $3$, $4$ and $5$ metres and the large one's shortest side is $30$ metres, is its longest side $50$ metres or $32$ metres?",
+      "如果小三角形的三边分别是 $3$、$4$、$5$ 米，大三角形最短的边是 $30$ 米，它最长的边是 $50$ 米还是 $32$ 米？",
     ],
     [
-      "In this lesson we find unknown sides of similar triangles from the scale factor, including a triangle cut by a line parallel to one side.",
-      "本课我们利用相似比求相似三角形的未知边，包括被平行于一边的直线所截的三角形。",
+      "find unknown sides of similar triangles from the scale factor, including a triangle cut by a line parallel to one side.",
+      "利用相似比求相似三角形的未知边，包括被平行于一边的直线所截的三角形。",
     ],
   ],
 );
@@ -1593,12 +1593,12 @@ export const solvingParallelLineProblemsFromDescriptions = topic(
       "一个小镇修了两条平行的街道，一条斜向的大道横穿它们。规划师知道一个路口的角度，需要求出其他所有路口的角来画路缘图。",
     ],
     [
-      "Check: if the avenue meets the first street at $70^\\circ$, which corners on the second street are $70^\\circ$ too, and which are $110^\\circ$?",
-      "检验：如果大道与第一条街成 $70^\\circ$，第二条街上哪些角也是 $70^\\circ$，哪些是 $110^\\circ$？",
+      "if the avenue meets the first street at $70^\\circ$, which corners on the second street are $70^\\circ$ too, and which are $110^\\circ$?",
+      "如果大道与第一条街成 $70^\\circ$，第二条街上哪些角也是 $70^\\circ$，哪些是 $110^\\circ$？",
     ],
     [
-      "In this lesson we set equal angle pairs equal, add supplementary pairs to $180^\\circ$, and solve the equations for $x$ and for the angles.",
-      "本课我们令相等的角对相等，把互补的角对相加等于 $180^\\circ$，再解方程求出 $x$ 和角的度数。",
+      "set equal angle pairs equal, add supplementary pairs to $180^\\circ$, and solve the equations for $x$ and for the angles.",
+      "令相等的角对相等，把互补的角对相加等于 $180^\\circ$，再解方程求出 $x$ 和角的度数。",
     ],
   ],
 );
@@ -1771,12 +1771,12 @@ export const workingWithDescriptionsOfSimilarSolids = topic(
       "一家玩具公司生产同一款模型船的大小两个版本。船外面要刷漆，船身里要填泡沫。",
     ],
     [
-      "Check: if the large boat is twice as long, does it need twice as much paint and twice as much foam?",
-      "检验：如果大船的长度是小船的两倍，它需要的漆和泡沫也都是两倍吗？",
+      "if the large boat is twice as long, does it need twice as much paint and twice as much foam?",
+      "如果大船的长度是小船的两倍，它需要的漆和泡沫也都是两倍吗？",
     ],
     [
-      "In this lesson we scale lengths of similar solids by $k$, surface areas by $k^2$ and volumes by $k^3$, and pass from an area ratio to a volume ratio through the lengths.",
-      "本课我们把相似立体的长度乘以 $k$，表面积乘以 $k^2$，体积乘以 $k^3$，并通过长度比由面积比求出体积比。",
+      "scale lengths of similar solids by $k$, surface areas by $k^2$ and volumes by $k^3$, and pass from an area ratio to a volume ratio through the lengths.",
+      "把相似立体的长度乘以 $k$，表面积乘以 $k^2$，体积乘以 $k^3$，并通过长度比由面积比求出体积比。",
     ],
   ],
 );
@@ -1917,12 +1917,12 @@ export const borderProblems = topic(
       "一位园丁在长方形草坪四周铺一条等宽的碎石小路。她知道草坪的大小，也知道买了多少碎石。",
     ],
     [
-      "Check: if the path is $1$ m wide, does the outer edge grow by $1$ m or by $2$ m in each direction?",
-      "检验：如果小路宽 $1$ m，外边缘在每个方向上增加 $1$ m 还是 $2$ m？",
+      "if the path is $1$ m wide, does the outer edge grow by $1$ m or by $2$ m in each direction?",
+      "如果小路宽 $1$ m，外边缘在每个方向上增加 $1$ m 还是 $2$ m？",
     ],
     [
-      "In this lesson we find the area of a border as the outer area minus the inner one, and find a border's width by solving a quadratic.",
-      "本课我们用外部面积减去内部面积求边框面积，并通过解二次方程求边框的宽度。",
+      "find the area of a border as the outer area minus the inner one, and find a border's width by solving a quadratic.",
+      "用外部面积减去内部面积求边框面积，并通过解二次方程求边框的宽度。",
     ],
   ],
 );
@@ -2069,13 +2069,10 @@ export const constructingFunctionsRepresentingPropertiesOf2dShapes = topic(
       "A farmer has a fixed length of fence and wants to pen in a rectangular field. Making the field wider makes it shorter, and the area changes as she tries different widths.",
       "一位农民有一段长度固定的篱笆，想围出一块长方形的地。地越宽就越短，她试不同的宽度时，面积也随之变化。",
     ],
+    ["with $20$ m of fence, is a $2$ m wide pen $8$ m long or $18$ m long?", "用 $20$ m 篱笆，宽 $2$ m 的围栏长是 $8$ m 还是 $18$ m？"],
     [
-      "Check: with $20$ m of fence, is a $2$ m wide pen $8$ m long or $18$ m long?",
-      "检验：用 $20$ m 篱笆，宽 $2$ m 的围栏长是 $8$ m 还是 $18$ m？",
-    ],
-    [
-      "In this lesson we write every length of a rectangle in terms of one variable, multiply them into an area function, and evaluate it.",
-      "本课我们用一个变量表示长方形的每个长度，把它们相乘写成面积函数，再求函数值。",
+      "write every length of a rectangle in terms of one variable, multiply them into an area function, and evaluate it.",
+      "用一个变量表示长方形的每个长度，把它们相乘写成面积函数，再求函数值。",
     ],
   ],
 );
@@ -2335,12 +2332,12 @@ export const equilateralTrianglesInscribedInCircles = topic(
       "一位珠宝匠把一颗三边相等的三角形宝石切好，放进圆形的托座里，三个角刚好碰到边缘。",
     ],
     [
-      "Check: if the setting has radius $1$ cm, can a side of the gem be as long as $2$ cm, the full diameter?",
-      "检验：如果托座半径为 $1$ cm，宝石的一条边能长到 $2$ cm，也就是整条直径吗？",
+      "if the setting has radius $1$ cm, can a side of the gem be as long as $2$ cm, the full diameter?",
+      "如果托座半径为 $1$ cm，宝石的一条边能长到 $2$ cm，也就是整条直径吗？",
     ],
     [
-      "In this lesson we use the center two thirds of the way down each height to relate the side and area of an inscribed equilateral triangle to the radius.",
-      "本课我们利用圆心位于每条高三分之二处这一点，建立内接正三角形的边长、面积与半径之间的关系。",
+      "use the center two thirds of the way down each height to relate the side and area of an inscribed equilateral triangle to the radius.",
+      "利用圆心位于每条高三分之二处这一点，建立内接正三角形的边长、面积与半径之间的关系。",
     ],
   ],
 );
@@ -2480,12 +2477,12 @@ export const circlesInscribedInEquilateralTriangles = topic(
       "一位招牌师傅在一块三边相等的三角形路牌里画一个圆形标志，让圆与三角形的每条边各相切一次。",
     ],
     [
-      "Check: is the circle's radius the distance from the center to a corner, or to the middle of an edge?",
-      "检验：圆的半径是从圆心到角的距离，还是到边中点的距离？",
+      "is the circle's radius the distance from the center to a corner, or to the middle of an edge?",
+      "圆的半径是从圆心到角的距离，还是到边中点的距离？",
     ],
     [
-      "In this lesson we find the radius of the circle inscribed in an equilateral triangle as one third of the height, and from it the circle's area.",
-      "本课我们求出正三角形内切圆的半径，即高的三分之一，再由它求出圆的面积。",
+      "find the radius of the circle inscribed in an equilateral triangle as one third of the height, and from it the circle's area.",
+      "求出正三角形内切圆的半径，即高的三分之一，再由它求出圆的面积。",
     ],
   ],
 );
@@ -2653,12 +2650,12 @@ export const areasOfInscribedTriangles = topic(
       "一位设计师在圆形框架里绷一面三角形的帆：一条边正好穿过圆心横贯整个圆，第三个角系在边框上。",
     ],
     [
-      "Check: where on the rim should the third corner go to make the sail as large as possible, and how high is it then?",
-      "检验：第三个角系在边框的哪个位置，帆的面积最大？这时它有多高？",
+      "where on the rim should the third corner go to make the sail as large as possible, and how high is it then?",
+      "第三个角系在边框的哪个位置，帆的面积最大？这时它有多高？",
     ],
     [
-      "In this lesson we use the right angle opposite a diameter to find areas of inscribed triangles, and find the greatest such area.",
-      "本课我们利用直径所对的角是直角求内接三角形的面积，并求出这种三角形的最大面积。",
+      "use the right angle opposite a diameter to find areas of inscribed triangles, and find the greatest such area.",
+      "利用直径所对的角是直角求内接三角形的面积，并求出这种三角形的最大面积。",
     ],
   ],
 );
@@ -2811,12 +2808,12 @@ export const constructingFunctionsRepresentingPropertiesOfRectangularSolids = to
       "一家包装公司用平整的纸板折盒子。体积取决于每个角剪去的正方形有多大，所需纸板则取决于盒子的尺寸。",
     ],
     [
-      "Check: if you cut a $2$ cm square from each corner of a $10$ cm sheet, is the base $8$ cm or $6$ cm across?",
-      "检验：如果从 $10$ cm 纸板的每个角剪去 $2$ cm 的正方形，底面的边长是 $8$ cm 还是 $6$ cm？",
+      "if you cut a $2$ cm square from each corner of a $10$ cm sheet, is the base $8$ cm or $6$ cm across?",
+      "如果从 $10$ cm 纸板的每个角剪去 $2$ cm 的正方形，底面的边长是 $8$ cm 还是 $6$ cm？",
     ],
     [
-      "In this lesson we write the volume and surface area of a box as functions of one length and evaluate them.",
-      "本课我们把盒子的体积和表面积写成某一长度的函数，并求函数值。",
+      "write the volume and surface area of a box as functions of one length and evaluate them.",
+      "把盒子的体积和表面积写成某一长度的函数，并求函数值。",
     ],
   ],
 );
@@ -2975,12 +2972,12 @@ export const constructingFunctionsRepresentingVolumesOfCylindersConesAndPyramids
       "一位蜡烛匠把蜡倒进圆锥形和棱锥形的模具里，模具的高与宽是关联的，所以量一个尺寸就能确定整个模具。",
     ],
     [
-      "Check: if a cone is as tall as its diameter and its radius is $1$, is its height $1$ or $2$?",
-      "检验：如果一个圆锥的高等于它的直径，半径为 $1$，它的高是 $1$ 还是 $2$？",
+      "if a cone is as tall as its diameter and its radius is $1$, is its height $1$ or $2$?",
+      "如果一个圆锥的高等于它的直径，半径为 $1$，它的高是 $1$ 还是 $2$？",
     ],
     [
-      "In this lesson we write every dimension of a cylinder, cone or pyramid in terms of one length and substitute into the volume formula.",
-      "本课我们用一个长度表示圆柱、圆锥或棱锥的每个尺寸，再代入体积公式。",
+      "write every dimension of a cylinder, cone or pyramid in terms of one length and substitute into the volume formula.",
+      "用一个长度表示圆柱、圆锥或棱锥的每个尺寸，再代入体积公式。",
     ],
   ],
 );
@@ -3145,12 +3142,12 @@ export const compositeSolids = topic(
       "一座粮仓是顶上有圆顶的圆柱，一位木匠从一块木头上切下一个缺口。每个形状都是由更简单的立体组成的。",
     ],
     [
-      "Check: should the dome's volume be added to the cylinder's, and the notch's be subtracted from the block's?",
-      "检验：圆顶的体积应加到圆柱上，缺口的体积应从木块中减去吗？",
+      "should the dome's volume be added to the cylinder's, and the notch's be subtracted from the block's?",
+      "圆顶的体积应加到圆柱上，缺口的体积应从木块中减去吗？",
     ],
     [
-      "In this lesson we add the volumes of solids joined together and subtract the volume of a part that is removed.",
-      "本课我们把拼接在一起的立体体积相加，并减去挖去部分的体积。",
+      "add the volumes of solids joined together and subtract the volume of a part that is removed.",
+      "把拼接在一起的立体体积相加，并减去挖去部分的体积。",
     ],
   ],
 );
@@ -3443,12 +3440,12 @@ export const isoscelesTrianglesInCircles = topic(
       "一位钟表匠在圆形钟面上从一个刻度到另一个刻度装一根直的支撑杆。从圆心到这两个刻度的距离都是一个半径。",
     ],
     [
-      "Check: if the marks are $60^\\circ$ apart, is the brace shorter than, equal to or longer than the radius?",
-      "检验：如果两个刻度相隔 $60^\\circ$，支撑杆比半径短、等长还是更长？",
+      "if the marks are $60^\\circ$ apart, is the brace shorter than, equal to or longer than the radius?",
+      "如果两个刻度相隔 $60^\\circ$，支撑杆比半径短、等长还是更长？",
     ],
     [
-      "In this lesson we use the isosceles triangle formed by two radii and a chord to find its angles and, for special central angles, the chord's length.",
-      "本课我们利用两条半径与一条弦构成的等腰三角形求它的角，并求出特殊圆心角所对的弦长。",
+      "use the isosceles triangle formed by two radii and a chord to find its angles and, for special central angles, the chord's length.",
+      "利用两条半径与一条弦构成的等腰三角形求它的角，并求出特殊圆心角所对的弦长。",
     ],
   ],
 );
@@ -3627,12 +3624,12 @@ export const transformingCircles = topic(
       "一位游戏设计师把一个圆形靶子在屏幕上平移，再把它放大。靶子的圆心移动了，大小也变了。",
     ],
     [
-      "Check: when the target slides, does its radius change? When it is enlarged about its centre, does the centre move?",
-      "检验：靶子平移时，半径会变吗？以圆心为中心放大时，圆心会动吗？",
+      "when the target slides, does its radius change? When it is enlarged about its centre, does the centre move?",
+      "靶子平移时，半径会变吗？以圆心为中心放大时，圆心会动吗？",
     ],
     [
-      "In this lesson we move a circle's center for a translation and scale its radius for a dilation, and read both off the equation.",
-      "本课我们在平移时移动圆心，在伸缩时缩放半径，并从方程中读出它们。",
+      "move a circle's center for a translation and scale its radius for a dilation, and read both off the equation.",
+      "在平移时移动圆心，在伸缩时缩放半径，并从方程中读出它们。",
     ],
   ],
 );
@@ -3812,13 +3809,10 @@ export const calculatingTrigonometricRatiosFromDescriptions = topic(
       "A ramp builder is told only that a ramp rises 5 metres along a 13-metre slope, with no drawing. She still needs the angle's sine, cosine and tangent.",
       "一位坡道施工员只被告知：坡道沿 13 米长的斜面升高 5 米，没有图。她仍然需要求出这个角的正弦、余弦和正切。",
     ],
+    ["in that ramp, which length is the hypotenuse, and how long is the horizontal run?", "在这个坡道中，哪段长度是斜边？水平距离是多少？"],
     [
-      "Check: in that ramp, which length is the hypotenuse, and how long is the horizontal run?",
-      "检验：在这个坡道中，哪段长度是斜边？水平距离是多少？",
-    ],
-    [
-      "In this lesson we name the sides from a description, find the missing one, and read the ratios of both acute angles.",
-      "本课我们根据描述确定各边，求出缺少的边，并读出两个锐角的三角比。",
+      "name the sides from a description, find the missing one, and read the ratios of both acute angles.",
+      "根据描述确定各边，求出缺少的边，并读出两个锐角的三角比。",
     ],
   ],
 );

@@ -1801,7 +1801,7 @@ export const thePowerOfProductRuleForExponents = withIntro(
             "$(2x^{3}y^{-1})^{-2} = 2^{-2}x^{-6}y^{2} = \\frac{y^{2}}{4x^{6}}$。每个指数都乘以外面的指数（连同符号），再把带负整数指数的因数移到分数线下方。系数 $2^{-2}$ 变成四分之一。",
           ],
           [
-            "Check one factor: $y^{-1}$ to the power $-2$ is $y^{(-1)(-2)} = y^{2}$, which stays on top.",
+            "for one factor, $y^{-1}$ to the power $-2$ is $y^{(-1)(-2)} = y^{2}$, which stays on top.",
             "检查一个因数：$y^{-1}$ 的 $-2$ 次方是 $y^{(-1)(-2)} = y^{2}$，留在分子上。",
           ],
           [
