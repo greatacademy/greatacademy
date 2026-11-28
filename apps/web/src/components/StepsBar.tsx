@@ -72,7 +72,7 @@ export function StepsBar({
                   className={`group flex h-6 min-w-2 flex-1 items-center rounded-full ${open ? "cursor-pointer" : "cursor-default"}`}
                 >
                   <span
-                    className={`flex h-1.5 w-full gap-px overflow-hidden rounded-full transition-[height] ${open ? "group-hover:h-2" : ""} ${
+                    className={`flex h-1.5 w-full gap-px overflow-hidden rounded-full transition-[height] ${open && !ringed ? "group-hover:h-2" : ""} ${
                       ringed ? "h-2.5 border-2 border-ink" : now ? "h-2" : ""
                     } ${step.kind === "question" ? "" : "opacity-80"}`}
                   >
