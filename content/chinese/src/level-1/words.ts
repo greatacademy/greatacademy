@@ -1,10 +1,11 @@
 // The word topics of level 1 (docs/chinese-curriculum.md §8.3): a batch of ten words of one theme, each found by its
 // meaning, read in pinyin and put into a short sentence written with the characters taught so far.
 
-import { same, slimmed, type Text, type TopicDef, t } from "@ga/content";
-import { joinPinyin, point, spokenSyllables, toneless, zhQuote } from "@ga/subject-chinese";
+import { type Generator, type Problem, same, slimmed, type Text, type TopicDef, t } from "@ga/content";
+import { joinPinyin, pinyinSpellings, point, spokenSyllables, toneless, typed, typedGenerator, zhQuote } from "@ga/subject-chinese";
 
-import { toneName } from "../characters/teach.ts";
+import { heard } from "../audio.ts";
+import { toneName, typedAs } from "../characters/teach.ts";
 import { type Clue, clueKey } from "../words/clues.ts";
 import type { LevelOneCharacter } from "./characters.ts";
 import { companionOf } from "./companions.ts";
@@ -389,6 +390,42 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
     };
   });
 
+  // Producing the word, not only finding it: its pinyin typed from its characters, the word typed from its sound and meaning.
+  const typedPinyin = batch.map((w, i) => {
+    const accepted = [...new Set([pinyin(w), ...pinyinSpellings(w.word, w.syllables)])];
+    const keys = new Set(accepted.map((a) => toneless(a)));
+    const wrong = wrongReadings(w, spec.chars)
+      .map((r) => r.text)
+      .filter((x) => !accepted.includes(x) && keys.has(toneless(x)))
+      .slice(0, 3);
+    return { item: typed(w.word, accepted, wrong), solution: reading[i]!.solution };
+  });
+  const pinyinSolution = new Map(typedPinyin.map((x) => [x.item.shown, x.solution]));
+  // The meaning in Chinese may hold the word itself, which would give it away; it is shown with a swung dash instead.
+  const meaningOf = (w: LevelOneWord): Text => ({ ...w.meaning, "zh-CN": w.meaning["zh-CN"].replaceAll(w.word, "～") });
+  for (const w of batch) heard(w.word);
+  const writeWord: Generator = (rng): Problem => {
+    const w = rng.cycle(batch);
+    const i = batch.indexOf(w);
+    const shown = meaningOf(w);
+    return {
+      prompt: t(
+        `Listen, then type in characters the word you hear. It means "${shown.en}".`,
+        `听录音，用汉字写出听到的词语。它的意思是${zhQuote(shown["zh-CN"])}。`,
+      ),
+      listen: [heard(w.word)],
+      answer: { checker: "hanzi", expected: [w.word], input: { kind: "text" } },
+      solution: t(
+        `The recording says ${pinyin(w)}, and "${w.meaning.en}" is the word **${w.word}**. Type its pinyin and pick ${w.word} among the characters offered.\n\n${inSentence(w).en}`,
+        `录音读的是 ${pinyin(w)}，意思是${zhQuote(w.meaning["zh-CN"])}的词语是 **${w.word}**。输入拼音，再从候选的字里选出“${w.word}”。\n\n${inSentence(w)["zh-CN"]}`,
+      ),
+      canonical: w.word,
+      wrong: mates(w, i)
+        .slice(0, 2)
+        .map((v) => v.word),
+    };
+  };
+
   const list = (locale: "en" | "zh-CN"): string =>
     batch.map((w) => `- **${w.word}** ${pinyin(w)}${locale === "en" ? ":" : "："} ${w.meaning[locale]}`).join("\n");
   const words = batch.map((w) => w.word).join("、");
@@ -428,8 +465,8 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
     id,
     title: spec.title,
     summary: t(
-      `Ten words about ${spec.theme.en.toLowerCase()}, ${words}: finding each by its meaning, reading it, and using it in a sentence.`,
-      `“${spec.theme["zh-CN"]}”的十个词语：${words}。按意思找词，读准拼音，在句子里用对。`,
+      `Ten words about ${spec.theme.en.toLowerCase()}, ${words}: finding each by its meaning, reading it, using it in a sentence, and writing it.`,
+      `“${spec.theme["zh-CN"]}”的十个词语：${words}。按意思找词，读准拼音，在句子里用对，再自己写出来。`,
     ),
     intro: t(
       `These ${batch.length} words are about ${spec.theme.en.toLowerCase()}, each written with characters you know. Take **${first.word}**: it is read **${pinyin(first)}** and means "${first.meaning.en}", as in ${whole(first)} You will find each word by its meaning, read it in pinyin and put it into a sentence.\n\n${list("en")}`,
@@ -466,6 +503,29 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
           `先读完整个句子，再把每个词放进横线处试一试：只有一个词能让句子通顺、意思完整。比如${zhQuote(first.sentence)}，${first.clue ? `${first.clue.why["zh-CN"]}，` : ""}填 **${first.word}**，就是：${whole(first)}\n\n> **注意。** 同一类的词乍一看也像能填：填“${firstMate.word}”，句子成了${zhQuote(whole(first, firstMate.word))}，${first.clue ? `而“${firstMate.word}”的意思是${zhQuote(firstMate.meaning["zh-CN"])}，不是句子需要的。` : "意思不对或说不通。"}要把词放进去，连着横线前后的词一起读。`,
         ),
         askedGenerator(t("Which word fills the gap?", "横线处填哪个词语？"), use),
+      ),
+      point(
+        `${id}-typing`,
+        t("Typing the Pinyin", "写出拼音"),
+        t(
+          `Now write the pinyin yourself, every syllable with its tone, as the word is said. Take **${joined.word}**: type **${pinyin(joined)}**, or with a number after each syllable, ${joined.syllables.map(typedAs).join(" ")}.\n\n${readWatch.en}`,
+          `现在自己写出拼音，每个音节都带上声调，按词语实际的读音写。比如 **${joined.word}**：输入 **${pinyin(joined)}**，也可以在每个音节后面写数字：${joined.syllables.map(typedAs).join(" ")}。\n\n${readWatch["zh-CN"]}`,
+        ),
+        typedGenerator(
+          "pinyin",
+          t("Type the pinyin of this word.", "写出这个词语的拼音。"),
+          typedPinyin.map((x) => x.item),
+          (_canonical, shown) => pinyinSolution.get(shown)!,
+        ),
+      ),
+      point(
+        `${id}-writing`,
+        t("Writing the Word", "听写词语"),
+        t(
+          `Write the word from its sound: listen, think of its meaning, then type its pinyin and pick its characters among those offered. Take "${first.meaning.en}", said ${pinyin(first)}: the word is **${first.word}**.\n\n> **Watch out.** Words of one sound can be written with other characters. Check that the characters you pick write the meaning you are given.`,
+          `听音写词：听录音，想一想意思，再输入拼音，从候选的字里选出这个词。比如${zhQuote(first.meaning["zh-CN"])}，读 ${pinyin(first)}，这个词是 **${first.word}**。\n\n> **注意。** 同一个读音可以写成别的字。要看清选出的字写的是不是给出的意思。`,
+        ),
+        writeWord,
       ),
     ],
   };

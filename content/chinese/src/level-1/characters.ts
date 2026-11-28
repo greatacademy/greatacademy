@@ -2,10 +2,10 @@
 // meaning, read in pinyin and given its meaning, the meaning in the learner's language.
 
 import { same, slimmed, type Text, type TopicDef, t } from "@ga/content";
-import { point, toneless } from "@ga/subject-chinese";
+import { point, toneless, typed, typedGenerator } from "@ga/subject-chinese";
 import { knownCharacters } from "../characters/index.ts";
 import { rareReadings } from "../characters/rare.ts";
-import { toneName } from "../characters/teach.ts";
+import { toneName, typedAs } from "../characters/teach.ts";
 
 import { type Asked, askedGenerator, dataLines, fields, nearOf, spread, three, threeOf, toneOf, withTone } from "./kit.ts";
 
@@ -304,6 +304,18 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     };
   });
 
+  // Producing the reading, not only finding it: the pinyin typed from the character, any of its readings accepted.
+  const typedReading = batch.map((c, i) => {
+    const own = [c.reading, ...c.others];
+    const ownKeys = new Set(own.map((r) => r.normalize("NFC")));
+    const wrong = [1, 2, 3, 4, 0]
+      .map((k) => withTone(c.reading, k))
+      .filter((r) => !ownKeys.has(r.normalize("NFC")))
+      .slice(0, 3);
+    return { item: typed(c.char, own, wrong), solution: reading[i]!.solution };
+  });
+  const readingSolution = new Map(typedReading.map((x) => [x.item.shown, x.solution]));
+
   const list = (locale: "en" | "zh-CN"): string =>
     batch.map((c) => `- **${c.char}** ${readingsOf(c)}${locale === "en" ? ":" : "："} ${c.meaning[locale]}`).join("\n");
   const chars = batch.map((c) => c.char).join("");
@@ -328,8 +340,8 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     id,
     title: spec.title,
     summary: t(
-      `The characters ${chars}: finding each by its meaning, reading it in pinyin, and saying what it means.`,
-      `认识“${chars}”这十个字：按意思找字，读准拼音，说出字义。`,
+      `The characters ${chars}: finding each by its meaning, reading it in pinyin, saying what it means, and typing its pinyin.`,
+      `认识“${chars}”这十个字：按意思找字，读准拼音，说出字义，再写出拼音。`,
     ),
     intro: t(
       `These ${batch.length} characters each write one syllable and one meaning. Take **${first.char}**: it is read **${first.reading}** and means "${first.meaning.en}". You will go from the meaning to the character, from the character to its pinyin, and from the character to its meaning.\n\n${list("en")}`,
@@ -366,6 +378,20 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
           `先想一想字的意思，再看选项。比如 **${seen.char}**（${seen.reading}）：意思是“${seen.meaning["zh-CN"]}”。\n\n${likeWatch("zh-CN")}`,
         ),
         askedGenerator(t("What does this character mean?", "这个汉字是什么意思？"), meaning),
+      ),
+      point(
+        `${id}-typing`,
+        t("Typing the Pinyin", "写出拼音"),
+        t(
+          `Now write the pinyin yourself, with its tone. Take **${heard.char}**: type **${heard.reading}**, or with the tone as a number, ${typedAs(heard.reading)}. A character with more than one reading may be typed in any of them.\n\n> **Watch out.** A wrong tone makes another syllable: ${heardWrong} is not ${heard.reading}.`,
+          `现在自己写出拼音，带上声调。比如 **${heard.char}**：输入 **${heard.reading}**，也可以把声调写成数字：${typedAs(heard.reading)}。有几个读音的字，写哪一个读音都可以。\n\n> **注意。** 声调错了就是另一个音节：${heardWrong} 不是 ${heard.reading}。`,
+        ),
+        typedGenerator(
+          "pinyin",
+          t("Type the pinyin of this character.", "写出这个汉字的拼音。"),
+          typedReading.map((x) => x.item),
+          (_canonical, shown) => readingSolution.get(shown)!,
+        ),
       ),
     ],
   };
