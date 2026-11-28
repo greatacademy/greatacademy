@@ -12,7 +12,7 @@ import { nav } from "../lib/nav.ts";
 import { markMoved, query } from "../lib/query.ts";
 import { account, learning, timeZone } from "../lib/rpc.ts";
 import { type Place, tint } from "../lib/subject.tsx";
-import { Card, colors, ErrorNote, Icon, MonthField, Muted, Quiet } from "../lib/ui.tsx";
+import { Card, colors, ErrorNote, Icon, MonthField, Muted, Quiet, Ring } from "../lib/ui.tsx";
 
 const DAY = 86_400_000;
 
@@ -70,11 +70,23 @@ export function CardTitle(props: { icon: ImageAsset; title: string; note?: strin
 export function EarnedCard(props: { xp: XpSummary | undefined }) {
   return (
     <Card>
-      <CardTitle icon={lightning} title={m().totalEarned} />
-      <Text style={{ color: colors().ink, fontSize: 30, fontVariant: ["tabular-nums"], fontWeight: "700" }}>
-        {`${grouped(props.xp?.total ?? 0)} XP`}
-      </Text>
-      <Muted>{m().xpToday(props.xp?.today ?? 0)}</Muted>
+      <View style={{ alignItems: "center", flexDirection: "row", gap: 14 }}>
+        {/* Today's XP against the day's goal, as on the web; full once the goal is met. */}
+        <Ring
+          share={(props.xp?.goalToday ?? 0) > 0 ? (props.xp?.today ?? 0) / (props.xp?.goalToday ?? 1) : (props.xp?.today ?? 0) > 0 ? 1 : 0}
+          size={56}
+          color={(props.xp?.goalToday ?? 0) > 0 && (props.xp?.today ?? 0) >= (props.xp?.goalToday ?? 0) ? colors().good : colors().accent}
+        >
+          <Icon src={lightning} size={22} color={colors().accent} />
+        </Ring>
+        <View style={{ flex: 1, gap: 2 }}>
+          <Muted>{m().totalEarned}</Muted>
+          <Text style={{ color: colors().ink, fontSize: 28, fontVariant: ["tabular-nums"], fontWeight: "700" }}>
+            {`${grouped(props.xp?.total ?? 0)} XP`}
+          </Text>
+          <Muted>{m().xpToday(props.xp?.today ?? 0)}</Muted>
+        </View>
+      </View>
     </Card>
   );
 }
@@ -123,6 +135,27 @@ function Days(props: { xp: XpSummary | undefined }) {
   );
 }
 
+/** GoalNone says, where no goal is set, what a goal is for, in a dashed box, as on the web. */
+function GoalNone() {
+  return (
+    <View
+      style={{
+        alignItems: "center",
+        borderColor: colors().line,
+        borderRadius: 10,
+        borderStyle: "dashed",
+        borderWidth: 1,
+        flexDirection: "row",
+        gap: 10,
+        padding: 12,
+      }}
+    >
+      <Icon src={flag} size={18} color={colors().accent} />
+      <Text style={{ color: colors().muted, flex: 1, fontSize: 13, lineHeight: 19 }}>{m().goalNoneBody}</Text>
+    </View>
+  );
+}
+
 /**
  * WeeklyGoals shows today's XP and the week's in a subject against its goals, and the last 14 days; whoever decides
  * for the learner sets the goals, and the learner of a guardian is told who does. It is the same on Learn and Progress.
@@ -139,7 +172,14 @@ export function WeeklyGoals(props: { dash: GetDashboardResponse; place: Place })
         action={m().setGoals}
         onAction={props.dash.canDecide ? () => nav.push({ name: "goals", subjectId: props.dash.subjectId }) : undefined}
       />
-      <If when={!paused() && goalWeek() > 0} else={<Muted>{paused() ? m().goalsPausedNote : m().goalNone}</Muted>}>
+      <If
+        when={!paused() && goalWeek() > 0}
+        else={
+          <If when={paused()} else={<GoalNone />}>
+            <Muted>{m().goalsPausedNote}</Muted>
+          </If>
+        }
+      >
         <If when={(xp()?.goalToday ?? 0) > 0}>
           <GoalBar label={m().goalToday} xp={xp()?.today ?? 0} goal={xp()?.goalToday ?? 0} />
         </If>

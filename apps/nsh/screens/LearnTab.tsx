@@ -1,65 +1,160 @@
-import type { Essay, FinishedSession, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
-import { computed, effect, type Resource, signal, Text, View, windowSize } from "nsh";
+import type { Essay, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
+import { computed, effect, type JSX, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
+import lightning from "../assets/icons/lightning.svg";
 import xCircle from "../assets/icons/x-circle.svg";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav, openTab } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
 import { courseTitle, type Place, usePlace } from "../lib/subject.tsx";
-import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Skeleton } from "../lib/ui.tsx";
+import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 import { Conversations } from "./Talk.tsx";
-import { describeTask, TaskCard } from "./TaskCard.tsx";
+import { describeTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
 
 /** ASIDE_FROM is the window width, in points, from which the cards sit in a column of ASIDE_WIDTH beside the tasks. */
 const ASIDE_FROM = 1024;
 const ASIDE_WIDTH = 320;
 
 /** CourseHead heads the Learn tab, as on the web: the course, which opens the Progress tab, how far it is and what is due. */
-function CourseHead(props: { place: Place; dash: GetDashboardResponse }) {
+function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boolean }) {
   const stats = () => props.dash.stats;
+  const today = () => props.dash.xp?.today ?? 0;
+  const goal = () => props.dash.xp?.goalToday ?? 0;
   return (
-    <View style={{ gap: 8, maxWidth: 560 }}>
-      <Text role="button" onPress={() => openTab("progress")} style={{ color: colors().ink, fontSize: 24, fontWeight: "700" }}>
-        {courseTitle(props.place.data.list, props.dash.courseId)}
-      </Text>
-      <CourseBar stats={stats()} courseId={props.dash.courseId} />
-    </View>
-  );
-}
-
-/** RecentLine is one recent task as on the web: passed or not, what it was and its XP; it opens the task's result. */
-function RecentLine(props: { session: FinishedSession; first: boolean }) {
-  const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
-  const diagnostic = () => props.session.task?.kind.case === "diagnostic";
-  return (
-    <View
-      role="button"
-      onPress={() => nav.push({ name: "session", sessionId: props.session.id })}
-      hoverStyle={{ backgroundColor: colors().page }}
-      style={{
-        alignItems: "center",
-        borderColor: colors().line,
-        borderTopWidth: props.first ? 0 : 1,
-        flexDirection: "row",
-        gap: 12,
-        paddingHorizontal: 16,
-        paddingVertical: 12,
-      }}
-    >
-      <Icon src={props.session.passed ? checkCircle : xCircle} size={20} color={props.session.passed ? colors().good : colors().bad} />
-      <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
-      <If when={!diagnostic()}>
-        <Text style={{ color: props.session.xp < 0 ? colors().bad : colors().muted, fontSize: 14 }}>{`${props.session.xp} XP`}</Text>
+    <View style={{ alignItems: "center", flexDirection: "row", gap: 16 }}>
+      <View style={{ flex: 1, gap: 8, maxWidth: 560 }}>
+        <Text role="button" onPress={() => openTab("progress")} style={{ color: colors().ink, fontSize: 24, fontWeight: "700" }}>
+          {courseTitle(props.place.data.list, props.dash.courseId)}
+        </Text>
+        <CourseBar stats={stats()} courseId={props.dash.courseId} />
+      </View>
+      {/* Where the XP card is far below, today's XP against the day's goal stays in sight beside the course, as on the web. */}
+      <If when={props.ring}>
+        <View style={{ alignItems: "center", gap: 4 }}>
+          <Ring
+            share={goal() > 0 ? today() / goal() : today() > 0 ? 1 : 0}
+            size={52}
+            color={goal() > 0 && today() >= goal() ? colors().good : colors().accent}
+          >
+            <Icon src={lightning} size={20} color={colors().accent} />
+          </Ring>
+          <Text style={{ color: colors().muted, fontSize: 12 }}>{m().xpToday(today())}</Text>
+        </View>
       </If>
     </View>
   );
 }
+
+/** NODE is the size of a place on the path, in points; the path's line runs through their middles. */
+const NODE = 36;
+
+/** PathNode is a task's place on the Learn page's path, as on the web: done (passed or not), the one to do now, or later. */
+function PathNode(props: { kind: TaskKind; state: "now" | "later" } | { state: "done"; passed: boolean }) {
+  const look = () => {
+    const c = colors();
+    if (props.state === "done") return { bg: props.passed ? c["good-soft"] : c["bad-soft"], fg: props.passed ? c.good : c.bad };
+    if (props.state === "now") return { bg: c.accent, fg: c["on-accent"] };
+    return { bg: c.surface, fg: taskTone(props.kind).fg };
+  };
+  return (
+    <View
+      accessibilityElementsHidden
+      style={{
+        alignItems: "center",
+        backgroundColor: look().bg,
+        borderColor: colors().page,
+        borderRadius: NODE / 2,
+        borderWidth: 3,
+        height: NODE,
+        justifyContent: "center",
+        width: NODE,
+      }}
+    >
+      <If
+        when={props.state !== "done" ? props.kind : undefined}
+        else={
+          <Text style={{ color: look().fg, fontSize: 15, fontWeight: "700" }}>{props.state === "done" && props.passed ? "✓" : "✕"}</Text>
+        }
+      >
+        {(kind) => <Icon src={taskIcon(kind())} size={props.state === "now" ? 18 : 16} color={look().fg} />}
+      </If>
+    </View>
+  );
+}
+
+/** PathLabel names a stretch of the path, beside it rather than on it. */
+function PathLabel(props: { children: JSX.Element; action?: JSX.Element }) {
+  return (
+    <View style={{ alignItems: "baseline", flexDirection: "row", gap: 8, paddingLeft: NODE + 12 }}>
+      <Text style={{ color: colors().muted, flex: 1, fontSize: 13, fontWeight: "500" }}>{props.children}</Text>
+      {props.action}
+    </View>
+  );
+}
+
+/** PathRow is one place on the path: its node, and what it holds beside it. */
+function PathRow(props: { node: JSX.Element; children: JSX.Element }) {
+  return (
+    <View style={{ alignItems: "center", flexDirection: "row", gap: 12 }}>
+      {props.node}
+      <View style={{ flex: 1, minWidth: 0 }}>{props.children}</View>
+    </View>
+  );
+}
+
+/** RecentSteps starts the path with the learner's last three tasks in the course, the oldest first, and opens the whole history. */
+function RecentSteps(props: { courseId: string; visible: () => boolean }) {
+  const shown = computed(() => (props.visible() && props.courseId) || undefined);
+  const rpc = query(
+    shown,
+    (courseId) => ["sessions", courseId],
+    (courseId, { signal: abort }) => learning.listSessions({ courseId }, { signal: abort }),
+  );
+  const recent = () => (rpc()?.sessions.slice(0, 3) ?? []).reverse();
+  return (
+    <If when={recent().length > 0}>
+      <PathLabel
+        action={
+          <Text
+            role="button"
+            onPress={() => nav.push({ name: "history", courseId: props.courseId })}
+            style={{ color: colors().accent, fontSize: 13 }}
+          >
+            {m().seeAll}
+          </Text>
+        }
+      >
+        {m().recentTasks}
+      </PathLabel>
+      <Each of={recent()} key={(session) => session.id}>
+        {(session) => {
+          const about = () => (session().task ? describeTask(session().task as Task) : undefined);
+          return (
+            <View role="button" onPress={() => nav.push({ name: "session", sessionId: session().id })}>
+              <PathRow node={<PathNode state="done" passed={session().passed} />}>
+                <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
+                  <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
+                  <If when={session().task?.kind.case !== "diagnostic"}>
+                    <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${session().xp} XP`}</Text>
+                  </If>
+                </View>
+              </PathRow>
+            </View>
+          );
+        }}
+      </Each>
+    </If>
+  );
+}
+
+/** kindOf is a task's kind, the diagnostic for one the app does not know. */
+const kindOf = (task: Task): TaskKind => (task.kind.case ?? "diagnostic") as TaskKind;
 
 /** EssayLine is one essay as on the web: being judged, passed or not; it opens the essay's page. */
 function EssayLine(props: { essay: Essay; first: boolean }) {
@@ -99,38 +194,6 @@ function Essays(props: { essays: readonly Essay[] }) {
         <View style={{ backgroundColor: colors().surface, borderColor: colors().line, borderRadius: 12, borderWidth: 1 }}>
           <Each of={props.essays} key={(e) => e.sessionId}>
             {(e, index) => <EssayLine essay={e()} first={index() === 0} />}
-          </Each>
-        </View>
-      </View>
-    </If>
-  );
-}
-
-/** RecentWork lists the learner's last three tasks in the course and opens the whole history, as on the web. */
-function RecentWork(props: { courseId: string; visible: () => boolean }) {
-  const shown = computed(() => (props.visible() && props.courseId) || undefined);
-  const rpc = query(
-    shown,
-    (courseId) => ["sessions", courseId],
-    (courseId, { signal: abort }) => learning.listSessions({ courseId }, { signal: abort }),
-  );
-  const recent = () => rpc()?.sessions.slice(0, 3) ?? [];
-  return (
-    <If when={recent().length > 0}>
-      <View style={{ gap: 8 }}>
-        <View style={{ alignItems: "baseline", flexDirection: "row", gap: 8 }}>
-          <Text style={{ color: colors().muted, flex: 1, fontSize: 14, fontWeight: "500" }}>{m().recentTasks}</Text>
-          <Text
-            role="button"
-            onPress={() => nav.push({ name: "history", courseId: props.courseId })}
-            style={{ color: colors().accent, fontSize: 14 }}
-          >
-            {m().seeAll}
-          </Text>
-        </View>
-        <View style={{ backgroundColor: colors().surface, borderColor: colors().line, borderRadius: 12, borderWidth: 1 }}>
-          <Each of={recent()} key={(session) => session.id}>
-            {(session, index) => <RecentLine session={session()} first={index() === 0} />}
           </Each>
         </View>
       </View>
@@ -192,13 +255,13 @@ function Today(props: {
         <PullScroll onRefresh={props.dash.refetch} refreshing={props.dash.state() === "refreshing"} underBar>
           <View style={{ alignItems: wide() ? "flex-start" : "stretch", flexDirection: wide() ? "row" : "column", gap: wide() ? 24 : 12 }}>
             <View style={{ flexBasis: wide() ? 0 : "auto", flexGrow: 1, flexShrink: 1, gap: 12, minWidth: 0 }}>
-              <CourseHead place={props.place} dash={d()} />
+              <CourseHead place={props.place} dash={d()} ring={!wide()} />
               <Promoted dash={d()} />
               <PlacementReport dash={d()} onAnswered={props.onAnswered} />
               <StartEarlier dash={d()} onChosen={props.onAnswered} />
               <CourseDone dash={d()} />
               <View style={{ alignItems: "baseline", flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 4 }}>
-                <Text style={{ color: colors().ink, flex: 1, fontSize: 18, fontWeight: "600" }}>{m().nextUp}</Text>
+                <Text style={{ color: colors().ink, flex: 1, fontSize: 18, fontWeight: "600" }}>{m().learningPath}</Text>
                 <If when={(d().xp?.goalToday ?? 0) > 0}>
                   <Muted>
                     {(d().xp?.today ?? 0) >= (d().xp?.goalToday ?? 0)
@@ -210,37 +273,50 @@ function Today(props: {
               <If when={error()}>
                 <ErrorNote message={error()} />
               </If>
-              <If when={d().active?.task}>
-                {(task) => (
-                  <TaskCard
-                    task={task()}
-                    action={m().resume}
-                    onStart={() => nav.push({ name: "session", sessionId: d().active?.id ?? "" })}
-                  />
-                )}
-              </If>
-              <If when={!d().active}>
-                <Each of={d().tasks}>
+              {/* The path, as on the web: the last tasks done, then the task to do now, lit, and those after it, on one line. */}
+              <View style={{ gap: 12 }}>
+                <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
+                <RecentSteps courseId={d().courseId} visible={props.visible} />
+                <PathLabel>{m().nextUp}</PathLabel>
+                <If when={d().active?.task}>
                   {(task) => (
-                    <TaskCard
-                      task={task()}
-                      action={m().start}
-                      busy={busy()}
-                      onStart={() => void start(d().courseId, task())}
-                      extra={task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
-                    />
+                    <PathRow node={<PathNode kind={kindOf(task())} state="now" />}>
+                      <TaskCard
+                        task={task()}
+                        action={m().resume}
+                        primary
+                        onStart={() => nav.push({ name: "session", sessionId: d().active?.id ?? "" })}
+                      />
+                    </PathRow>
                   )}
-                </Each>
-                <If when={d().tasks.length > 1}>
+                </If>
+                <If when={!d().active}>
+                  <Each of={d().tasks}>
+                    {(task, index) => (
+                      <PathRow node={<PathNode kind={kindOf(task())} state={index() === 0 ? "now" : "later"} />}>
+                        <TaskCard
+                          task={task()}
+                          action={m().start}
+                          busy={busy()}
+                          primary={index() === 0}
+                          onStart={() => void start(d().courseId, task())}
+                          extra={task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
+                        />
+                      </PathRow>
+                    )}
+                  </Each>
+                </If>
+              </View>
+              <If when={!d().active && d().tasks.length > 1}>
+                <View style={{ paddingLeft: NODE + 12 }}>
                   <Muted>{m().tasksHint}</Muted>
-                </If>
-                <If when={d().tasks.length === 0}>
-                  <Muted>{m().nothingToDo}</Muted>
-                </If>
+                </View>
+              </If>
+              <If when={!d().active && d().tasks.length === 0}>
+                <Muted>{m().nothingToDo}</Muted>
               </If>
               <Essays essays={d().essays} />
               <Conversations courseId={d().courseId} visible={props.visible} />
-              <RecentWork courseId={d().courseId} visible={props.visible} />
               <If when={!wide()}>
                 <Aside place={props.place} dash={d()} visible={props.visible} onChanged={props.onChanged} />
               </If>

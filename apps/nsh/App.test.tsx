@@ -715,7 +715,7 @@ test("sets the weekly goals of the subject from Learn", async () => {
     }),
     platform: "macos",
   });
-  await app.waitFor("text:No goal yet");
+  await app.waitFor("text:No weekly goal yet. A goal sets how much to do each day, and the forecast follows it.");
   await app.press("text:Set goals");
   await app.waitFor("text:150 XP a week");
   expect(app.texts()).toContain("Weekly goals · Mathematics");
@@ -901,6 +901,8 @@ test("starts a subject over from the Course tab, after asking", async () => {
   });
   await app.keyboard.press("mod+3");
   await app.waitFor("text:Start over");
+  // The decisions are folded away until opened.
+  await app.press("text:Start over");
   const answers = ["Cancel", "Retake the diagnostic", "Reset the knowledge profile"];
   const asked: string[] = [];
   app.onDialog((dialog) => {

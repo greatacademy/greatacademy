@@ -1,4 +1,5 @@
 import { type Stage, type StepTarget, sameTarget, sessionSteps, stepTargets } from "@ga/design";
+import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   type AnsweredPart,
   type AnsweredQuestion,
@@ -16,25 +17,26 @@ import {
 import {
   cleanup,
   computed,
+  createMotion,
   type JSX,
-  keyboardFrame,
   keymap,
   platform,
+  reduceMotion,
   resource,
   Scroll,
   type ScrollRef,
-  safeAreaInsets,
   signal,
   Text,
   View,
 } from "nsh";
 import { AlertDialog, NavPage } from "nsh/base";
-
+import lightning from "../assets/icons/lightning.svg";
 import { HEADER_HEIGHT, headerInset } from "../lib/chrome.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
-import { Action, Card, colors, ErrorNote, headerStyle, Loaded, Muted, Quiet } from "../lib/ui.tsx";
+import { SubjectMark, usePlace } from "../lib/subject.tsx";
+import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Listen } from "./Listen.tsx";
@@ -43,6 +45,7 @@ import { FigureView, Rich } from "./Rich.tsx";
 import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
 import { StepArrow, StepsBar } from "./Steps.tsx";
+import { describeTask, TaskKindChip } from "./TaskCard.tsx";
 import { JudgedFeedback, WritingFlow } from "./Writing.tsx";
 
 type Answered = { feedback: Feedback; next: Session; response: string };
@@ -80,7 +83,7 @@ function stepLabel(session: Session, question: Question): string {
     : task?.case === "diagnostic"
       ? m().questionUpTo(question.index + 1, task.value.maxQuestions)
       : m().question(question.index + 1, question.total);
-  return `${taskLabel(session)} · ${at}`;
+  return at;
 }
 
 /**
@@ -88,7 +91,7 @@ function stepLabel(session: Session, question: Question): string {
  * title bar's row too, as a page's header is: as tall, dragging the window, and clear of macOS's traffic lights, with
  * the way out at its right and a button as large as the sidebar's, which a pointer needs rather than a finger.
  */
-function FocusBar(props: { label: string; onClose: () => void; children?: JSX.Element }) {
+function FocusBar(props: { label?: string; onClose: () => void; children?: JSX.Element }) {
   return (
     <View
       desktop={{ windowDrag: true }}
@@ -115,7 +118,11 @@ function FocusBar(props: { label: string; onClose: () => void; children?: JSX.El
         }
       >
         <View style={{ flex: platform.desktop ? 1 : 0 }}>{props.children}</View>
-        <Text style={{ color: colors().muted, fontSize: 12, textAlign: platform.desktop ? "right" : "center" }}>{props.label}</Text>
+        <If when={props.label}>
+          {(label) => (
+            <Text style={{ color: colors().muted, fontSize: 12, textAlign: platform.desktop ? "right" : "center" }}>{label()}</Text>
+          )}
+        </If>
       </View>
       {/* A phone keeps the bar centered; a desktop's button is at the right, away from the window's own close button. */}
       <If when={platform.desktop} else={<View style={{ width: 8 }} />}>
@@ -140,22 +147,40 @@ function CloseButton(props: { size: number; onPress: () => void }) {
   );
 }
 
-/** BottomBar holds a step's actions at the bottom of the screen, above the keyboard and the home indicator. */
-function BottomBar(props: { children: JSX.Element; tone?: "good" | "bad" | undefined }) {
-  const insets = safeAreaInsets();
-  const background = () => (props.tone === "good" ? colors()["good-soft"] : props.tone === "bad" ? colors()["bad-soft"] : colors().surface);
+/** Actions holds a step's actions where its content ends, in the flow of the page, as on the web: never pinned to the screen's bottom. */
+function Actions(props: { children: JSX.Element; end?: boolean }) {
   return (
     <View
       style={{
-        backgroundColor: background(),
-        borderColor: props.tone ? background() : colors().line,
-        borderTopWidth: 1,
-        paddingHorizontal: 16,
-        paddingTop: 12,
-        paddingBottom: 12 + (keyboardFrame().height > 0 || mathKeyboardHeight() > 0 ? 0 : insets().bottom),
+        alignItems: props.end ? "flex-end" : "flex-start",
+        flexDirection: "row",
+        flexWrap: "wrap",
+        gap: 12,
+        justifyContent: props.end ? "flex-end" : "flex-start",
       }}
     >
-      <View style={{ alignSelf: "center", gap: 10, maxWidth: 720, width: "100%" }}>{props.children}</View>
+      {props.children}
+    </View>
+  );
+}
+
+/** Entering plays a motion on its content as it first shows, unless the system asks for less motion. */
+function Entering(props: { motion: "fadeInUp" | "popIn" | "headShake"; children: JSX.Element }) {
+  const motion = createMotion({ enter: props.motion });
+  return <View style={motion.style}>{props.children}</View>;
+}
+
+/** PlayerHeader heads a step under the bar, as on the web: the subject's mark, the kind of task, where in it the learner is, and its title. */
+function PlayerHeader(props: { session: Session; subject: Subject | undefined; at?: string }) {
+  const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
+  return (
+    <View style={{ gap: 6 }}>
+      <View style={{ alignItems: "center", flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+        <If when={props.subject}>{(subject) => <SubjectMark subject={subject()} size={22} />}</If>
+        <If when={props.session.task}>{(task) => <TaskKindChip task={task()} label={taskLabel(props.session)} />}</If>
+        <If when={props.at}>{(at) => <Muted>{at()}</Muted>}</If>
+      </View>
+      <If when={about()?.title}>{(title) => <Rich source={title()} inline bold fontSize={24} />}</If>
     </View>
   );
 }
@@ -203,7 +228,7 @@ function Buttons(props: {
 function Body(props: { children: JSX.Element; ref?: (scroll: ScrollRef) => void }) {
   return (
     <Scroll ref={props.ref} style={{ flex: 1 }} keyboardDismissMode="on-drag" keyboardShouldPersistTaps="handled">
-      <View style={{ alignSelf: "center", gap: 16, maxWidth: 720, padding: 16, paddingBottom: 32, width: "100%" }}>{props.children}</View>
+      <View style={{ alignSelf: "center", gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}>{props.children}</View>
     </Scroll>
   );
 }
@@ -357,7 +382,7 @@ function EarlierParts(props: { parts: readonly AnsweredPart[] }) {
 }
 
 /** VerdictBody is the verdict on an answer: right or wrong, the message, the right answer and the solution, open after a wrong answer. */
-function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefined }) {
+function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefined; live?: boolean }) {
   const feedback = props.feedback;
   const judged = feedback.criteria.length > 0;
   const open = signal(!feedback.correct || judged);
@@ -365,7 +390,11 @@ function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefi
   return (
     <View style={{ gap: 10 }}>
       <View role="alert" style={{ alignItems: "center", flexDirection: "row", gap: 10 }}>
-        <Mark correct={feedback.correct} size={28} />
+        <If when={props.live} else={<Mark correct={feedback.correct} size={28} />}>
+          <Entering motion={feedback.correct ? "popIn" : "headShake"}>
+            <Mark correct={feedback.correct} size={32} />
+          </Entering>
+        </If>
         <Text style={{ color: feedback.correct ? colors().good : colors().bad, flex: 1, fontSize: 18, fontWeight: "700" }}>
           {feedback.correct ? m().correct : m().incorrect}
         </Text>
@@ -463,18 +492,16 @@ function LookBack(props: { session: Session; question: Question; target: StepTar
     target.kind === "intro" || target.kind === "example" ? introOf(props.session, props.question, target.knowledgePoint) : undefined;
   const answered = target.kind === "answered" ? props.session.trail?.answered.find((a) => a.index === target.index) : undefined;
   return (
-    <>
-      <Body>
-        <View style={{ backgroundColor: colors().surface, borderColor: colors().line, borderRadius: 10, borderWidth: 1, padding: 10 }}>
-          <Muted>{target.kind === "answered" ? m().lookingBack : target.kind === "example" ? m().workedExample : m().stepIntro}</Muted>
-        </View>
-        <If when={seen}>{(intro) => (target.kind === "intro" ? <IntroCard intro={intro()} /> : <ExampleCard intro={intro()} />)}</If>
-        <If when={answered}>{(shown) => <AnsweredView answered={shown()} />}</If>
-      </Body>
-      <BottomBar>
+    <Body>
+      <View style={{ backgroundColor: colors().surface, borderColor: colors().line, borderRadius: 10, borderWidth: 1, padding: 10 }}>
+        <Muted>{target.kind === "answered" ? m().lookingBack : target.kind === "example" ? m().workedExample : m().stepIntro}</Muted>
+      </View>
+      <If when={seen}>{(intro) => (target.kind === "intro" ? <IntroCard intro={intro()} /> : <ExampleCard intro={intro()} />)}</If>
+      <If when={answered}>{(shown) => <AnsweredView answered={shown()} />}</If>
+      <Actions>
         <Action label={m().backToCurrent} onPress={props.onBack} />
-      </BottomBar>
-    </>
+      </Actions>
+    </Body>
   );
 }
 
@@ -490,9 +517,11 @@ function StepsFlow(props: {
   onAnswered: OnAnswered;
   onContinue: () => void;
   onClose: () => void;
+  subject: Subject | undefined;
 }) {
   const { session, question } = props;
   const lesson = question.lesson;
+  const header = () => <PlayerHeader session={session} subject={props.subject} at={stepLabel(session, question)} />;
   const intro = question.intro && question.earlier.length === 0 && !question.judging ? question.intro : undefined;
   const stage = signal<Stage>(intro ? "intro" : "question");
   const viewing = signal<StepTarget | undefined>(undefined);
@@ -560,7 +589,7 @@ function StepsFlow(props: {
   );
   return (
     <>
-      <FocusBar label={stepLabel(session, question)} onClose={props.onClose}>
+      <FocusBar onClose={props.onClose}>
         <StepsBar
           groups={groups()}
           looking={looking()}
@@ -579,11 +608,14 @@ function StepsFlow(props: {
           {(shown) => (
             <>
               <Body>
-                <IntroCard intro={shown()} />
+                {header()}
+                <Entering motion="fadeInUp">
+                  <IntroCard intro={shown()} />
+                </Entering>
+                <Actions>
+                  <Action label={shown().example ? m().next : m().gotIt} onPress={advance} />
+                </Actions>
               </Body>
-              <BottomBar>
-                <Action label={shown().example ? m().next : m().gotIt} onPress={advance} />
-              </BottomBar>
             </>
           )}
         </If>
@@ -591,11 +623,14 @@ function StepsFlow(props: {
           {(shown) => (
             <>
               <Body>
-                <ExampleCard intro={shown()} />
+                {header()}
+                <Entering motion="fadeInUp">
+                  <ExampleCard intro={shown()} />
+                </Entering>
+                <Actions>
+                  <Action label={m().gotIt} onPress={advance} />
+                </Actions>
               </Body>
-              <BottomBar>
-                <Action label={m().gotIt} onPress={advance} />
-              </BottomBar>
             </>
           )}
         </If>
@@ -607,6 +642,7 @@ function StepsFlow(props: {
             onAnswered={props.onAnswered}
             onContinue={props.onContinue}
             paused={() => !!viewing()}
+            header={header}
             onEnter={(run) => {
               answer = run;
             }}
@@ -651,6 +687,7 @@ function QuestionFlow(props: {
   paused: () => boolean;
   /** onEnter hands the flow's way on by Return, to the flow of steps, which binds the key. */
   onEnter: (run: () => void) => void;
+  header: () => JSX.Element;
 }) {
   const question = props.question;
   const problem = question.problem;
@@ -717,6 +754,7 @@ function QuestionFlow(props: {
     <>
       <If when={scenario}>{(shown) => <ScenarioCard scenario={shown()} />}</If>
       <Body ref={(node) => (scroll = node)}>
+        {props.header()}
         <If when={question.passage}>
           {(passage) => (
             <Card>
@@ -785,8 +823,14 @@ function QuestionFlow(props: {
           </If>
           <If when={props.answered()}>
             {(shown) => (
-              <View style={{ borderColor: colors().line, borderTopWidth: 1, paddingTop: 12 }}>
-                <VerdictBody feedback={shown().feedback} problem={problem} />
+              <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 12, paddingTop: 12 }}>
+                <VerdictBody feedback={shown().feedback} problem={problem} live />
+                {/* The way on ends the card, in the flow of its content, as on the web. */}
+                <Actions end>
+                  <View style={{ minWidth: 120 }}>
+                    <Action label={m().next} onPress={props.onContinue} />
+                  </View>
+                </Actions>
               </View>
             )}
           </If>
@@ -795,14 +839,6 @@ function QuestionFlow(props: {
           <WritingFlow session={props.session} question={question} onAnswered={answered} />
         </If>
       </Body>
-      {/* The way on stays at the bottom, in the verdict's color, where a thumb finds it. */}
-      <If when={props.answered()}>
-        {(shown) => (
-          <BottomBar tone={toneOf(shown().feedback)}>
-            <Action label={m().next} onPress={props.onContinue} />
-          </BottomBar>
-        )}
-      </If>
     </>
   );
 }
@@ -812,7 +848,13 @@ function QuestionFlow(props: {
  * answered or its answer changed, the time left and the count answered; nothing is judged until it is handed in, or
  * the time runs out.
  */
-function QuizFlow(props: { session: Session; question: Question; onSession: (next: Session) => void; onClose: () => void }) {
+function QuizFlow(props: {
+  session: Session;
+  question: Question;
+  onSession: (next: Session) => void;
+  onClose: () => void;
+  subject: Subject | undefined;
+}) {
   const { session, question } = props;
   const slots = question.sheet?.slots ?? [];
   const here = slots[question.index];
@@ -894,7 +936,7 @@ function QuizFlow(props: { session: Session; question: Question; onSession: (nex
   };
   return (
     <>
-      <FocusBar label={taskLabel(session)} onClose={props.onClose}>
+      <FocusBar onClose={props.onClose}>
         <View
           role="progressbar"
           accessibilityLabel={m().quizAnswered(answeredCount(), count)}
@@ -913,6 +955,7 @@ function QuizFlow(props: { session: Session; question: Question; onSession: (nex
       </FocusBar>
       <If when={scenario}>{(shown) => <ScenarioCard scenario={shown()} />}</If>
       <Body>
+        <PlayerHeader session={session} subject={props.subject} />
         <View style={{ alignItems: "center", flexDirection: "row", justifyContent: "space-between" }}>
           <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{m().quizAnswered(answeredCount(), count)}</Text>
           <If when={deadline > 0}>
@@ -994,16 +1037,14 @@ function QuizFlow(props: { session: Session; question: Question; onSession: (nex
           <If when={error()}>
             <ErrorNote message={error()} />
           </If>
+          <Buttons
+            quiet={{ label: m().handIn, onPress: () => void handIn() }}
+            main={{ label: partBefore || onward === undefined ? m().saveAnswer : m().saveAndNext, onPress: save }}
+            disabled={busy() || timeUp()}
+            mainDisabled={!dirty() && (partBefore || onward === undefined)}
+          />
         </Card>
       </Body>
-      <BottomBar>
-        <Buttons
-          quiet={{ label: m().handIn, onPress: () => void handIn() }}
-          main={{ label: partBefore || onward === undefined ? m().saveAnswer : m().saveAndNext, onPress: save }}
-          disabled={busy() || timeUp()}
-          mainDisabled={!dirty() && (partBefore || onward === undefined)}
-        />
-      </BottomBar>
     </>
   );
 }
@@ -1102,23 +1143,21 @@ function SubmittedView(props: { session: Session; submitted: Submitted; onJudged
   };
   if (waiting()) timer = setTimeout(() => void poll(), 0);
   return (
-    <>
-      <Body>
-        <Card>
-          <Text style={{ color: colors().ink, fontSize: 22, fontWeight: "700" }}>{m().essaySubmittedTitle}</Text>
-          <Muted>{props.submitted.failed ? m().essayFailed : m().essaySubmitted}</Muted>
-          <If when={waiting()}>
-            <Muted>{m().judging}</Muted>
-          </If>
-        </Card>
-        <Card>
-          <Text style={{ color: colors().ink, fontSize: 16, lineHeight: 24 }}>{props.submitted.response}</Text>
-        </Card>
-      </Body>
-      <BottomBar>
+    <Body>
+      <Card>
+        <Text style={{ color: colors().ink, fontSize: 22, fontWeight: "700" }}>{m().essaySubmittedTitle}</Text>
+        <Muted>{props.submitted.failed ? m().essayFailed : m().essaySubmitted}</Muted>
+        <If when={waiting()}>
+          <Muted>{m().judging}</Muted>
+        </If>
+      </Card>
+      <Card>
+        <Text style={{ color: colors().ink, fontSize: 16, lineHeight: 24 }}>{props.submitted.response}</Text>
+      </Card>
+      <Actions>
         <Action label={m().backToDashboard} onPress={() => nav.pop()} />
-      </BottomBar>
-    </>
+      </Actions>
+    </Body>
   );
 }
 
@@ -1149,7 +1188,53 @@ function EssayVerdict(props: { feedback: Feedback; item: ResultItem }) {
   );
 }
 
-function ResultView(props: { session: Session; result: Result }) {
+/** COUNT_MS is how long the XP earned takes to count up on a result. */
+const COUNT_MS = 900;
+
+/** countUp is a number that rises from 0 to `target` as the page opens, easing out; at once when the system asks for less motion. */
+function countUp(target: number): () => number {
+  const shown = signal(reduceMotion() ? target : 0);
+  if (!reduceMotion() && target !== 0) {
+    const from = Date.now();
+    const timer = setInterval(() => {
+      const t = Math.min(1, (Date.now() - from) / COUNT_MS);
+      shown.set(Math.round(target * (1 - (1 - t) ** 3)));
+      if (t >= 1) clearInterval(timer);
+    }, 16);
+    cleanup(() => clearInterval(timer));
+  }
+  return shown;
+}
+
+/** ResultTile is one figure of a result, as on the web: a ring or a mark beside a number and what it counts. */
+function ResultTile(props: { lead: JSX.Element; value: string; label: string; color?: string }) {
+  return (
+    <View
+      style={{
+        alignItems: "center",
+        backgroundColor: colors().page,
+        borderColor: colors().line,
+        borderRadius: 12,
+        borderWidth: 1,
+        flexBasis: 150,
+        flexDirection: "row",
+        flexGrow: 1,
+        gap: 12,
+        padding: 12,
+      }}
+    >
+      {props.lead}
+      <View style={{ flex: 1, gap: 2 }}>
+        <Text style={{ color: props.color ?? colors().ink, fontSize: 22, fontVariant: ["tabular-nums"], fontWeight: "700" }}>
+          {props.value}
+        </Text>
+        <Text style={{ color: colors().muted, fontSize: 13 }}>{props.label}</Text>
+      </View>
+    </View>
+  );
+}
+
+function ResultView(props: { session: Session; result: Result; subject: Subject | undefined }) {
   const { result } = props;
   const kind = props.session.task?.kind.case;
   const task = props.session.task?.kind;
@@ -1191,86 +1276,115 @@ function ResultView(props: { session: Session; result: Result }) {
     }
   };
   keymap.bind("enter", () => void next(), { when: "notEditing" });
+  const total = result.asked + result.unanswered;
+  const passed = kind === "diagnostic" || result.passed;
+  const xp = countUp(result.xp);
   return (
-    <>
-      <Body>
+    <Body>
+      <PlayerHeader session={props.session} subject={props.subject} />
+      <Card tone={kind === "diagnostic" ? undefined : passed ? "good" : "bad"}>
+        <View style={{ alignItems: "center", flexDirection: "row", gap: 14 }}>
+          <Entering motion={passed ? "popIn" : "headShake"}>
+            <Mark correct={passed} size={48} />
+          </Entering>
+          <Text style={{ color: colors().ink, flex: 1, fontSize: 22, fontWeight: "700" }}>{headline}</Text>
+        </View>
+        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
+          <If when={kind !== "diagnostic" && total > 0}>
+            <ResultTile
+              lead={<Ring share={result.correct / total} size={44} color={result.correct === total ? colors().good : colors().accent} />}
+              value={`${Math.round((result.correct / total) * 100)}%`}
+              label={m().score(result.correct, total)}
+            />
+          </If>
+          <If when={result.xp !== 0}>
+            <ResultTile
+              lead={
+                <View
+                  style={{
+                    alignItems: "center",
+                    backgroundColor: result.xp > 0 ? colors()["accent-soft"] : colors()["bad-soft"],
+                    borderRadius: 22,
+                    height: 44,
+                    justifyContent: "center",
+                    width: 44,
+                  }}
+                >
+                  <Icon src={lightning} size={22} color={result.xp > 0 ? colors().accent : colors().bad} />
+                </View>
+              }
+              value={result.xp > 0 ? m().earned(xp()) : m().lostXp(xp())}
+              label={
+                result.xp > 0 && result.fullXp > 0
+                  ? result.xp > result.fullXp
+                    ? m().perfectBonus
+                    : m().earnedOf(result.xp, result.fullXp)
+                  : ""
+              }
+              color={result.xp > 0 ? colors().accent : colors().bad}
+            />
+          </If>
+        </View>
+        <If when={result.blownOff}>
+          <Text style={{ color: colors().warn, fontWeight: "600" }}>{m().blownOffTitle}</Text>
+          <Muted>{result.xp < 0 ? m().blownOffLost : m().blownOffWarn}</Muted>
+        </If>
+        <If when={kind === "lesson" && !result.passed && !result.blownOff}>
+          <Muted>{m().lessonFailed}</Muted>
+        </If>
+        <If when={kind === "review" && !result.passed && !result.blownOff}>
+          <Muted>{m().reviewFailed}</Muted>
+        </If>
+        <If when={result.unanswered > 0}>
+          <Muted>{m().unanswered(result.unanswered)}</Muted>
+        </If>
+        <If when={quizMissed}>
+          <Muted>{m().quizFollowUps}</Muted>
+        </If>
+      </Card>
+      <If when={result.remedial.length > 0}>
         <Card>
-          <Text style={{ color: colors().ink, fontSize: 22, fontWeight: "700" }}>{headline}</Text>
-          <If when={kind !== "diagnostic"}>
-            <Text style={{ color: colors().muted, fontSize: 16 }}>{m().score(result.correct, result.asked + result.unanswered)}</Text>
-          </If>
-          <If when={result.xp > 0}>
-            <Text style={{ color: colors().accent, fontSize: 28, fontWeight: "700" }}>{m().earned(result.xp)}</Text>
-            <If when={result.fullXp > 0}>
-              <Muted>{result.xp > result.fullXp ? m().perfectBonus : m().earnedOf(result.xp, result.fullXp)}</Muted>
-            </If>
-          </If>
-          <If when={result.xp < 0}>
-            <Text style={{ color: colors().bad, fontSize: 28, fontWeight: "700" }}>{m().lostXp(result.xp)}</Text>
-          </If>
-          <If when={result.blownOff}>
-            <Text style={{ color: colors().warn, fontWeight: "600" }}>{m().blownOffTitle}</Text>
-            <Muted>{result.xp < 0 ? m().blownOffLost : m().blownOffWarn}</Muted>
-          </If>
-          <If when={kind === "lesson" && !result.passed && !result.blownOff}>
-            <Muted>{m().lessonFailed}</Muted>
-          </If>
-          <If when={kind === "review" && !result.passed && !result.blownOff}>
-            <Muted>{m().reviewFailed}</Muted>
-          </If>
-          <If when={result.unanswered > 0}>
-            <Muted>{m().unanswered(result.unanswered)}</Muted>
-          </If>
-          <If when={quizMissed}>
-            <Muted>{m().quizFollowUps}</Muted>
-          </If>
+          <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().remedialTitle}</Text>
+          <Muted>{m().remedialBody}</Muted>
+          <TopicLinks links={result.remedial} />
         </Card>
-        <If when={result.remedial.length > 0}>
+      </If>
+      <If when={result.prerequisites.length > 0}>
+        <Card>
+          <Muted>{m().buildsOn}</Muted>
+          <TopicLinks links={result.prerequisites} />
+        </Card>
+      </If>
+      <If when={result.passage}>
+        {(passage) => (
           <Card>
-            <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "700" }}>{m().remedialTitle}</Text>
-            <Muted>{m().remedialBody}</Muted>
-            <TopicLinks links={result.remedial} />
+            <Illustration path={passage().illustration} />
+            <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
+            <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
           </Card>
-        </If>
-        <If when={result.prerequisites.length > 0}>
-          <Card>
-            <Muted>{m().buildsOn}</Muted>
-            <TopicLinks links={result.prerequisites} />
-          </Card>
-        </If>
-        <If when={result.passage}>
-          {(passage) => (
-            <Card>
-              <Illustration path={passage().illustration} />
-              <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
-              <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
-            </Card>
-          )}
-        </If>
-        <If
-          when={result.feedback && result.items[0] ? { feedback: result.feedback, item: result.items[0] } : undefined}
-          else={<Each of={items}>{(entry) => <ResultItemCard item={entry()[1]} at={entry()[0]} />}</Each>}
-        >
-          {(essay) => <EssayVerdict feedback={essay().feedback} item={essay().item} />}
-        </If>
-      </Body>
-      <BottomBar>
-        <If when={error()}>
-          <ErrorNote message={error()} />
-        </If>
-        <Buttons
-          quiet={{ label: m().backToDashboard, onPress: () => nav.pop() }}
-          main={{ label: m().nextTask, onPress: () => void next() }}
-          disabled={busy()}
-        />
-      </BottomBar>
-    </>
+        )}
+      </If>
+      <If
+        when={result.feedback && result.items[0] ? { feedback: result.feedback, item: result.items[0] } : undefined}
+        else={<Each of={items}>{(entry) => <ResultItemCard item={entry()[1]} at={entry()[0]} />}</Each>}
+      >
+        {(essay) => <EssayVerdict feedback={essay().feedback} item={essay().item} />}
+      </If>
+      <If when={error()}>
+        <ErrorNote message={error()} />
+      </If>
+      <Buttons
+        quiet={{ label: m().backToDashboard, onPress: () => nav.pop() }}
+        main={{ label: m().nextTask, onPress: () => void next() }}
+        disabled={busy()}
+      />
+    </Body>
   );
 }
 
 /**
  * Player runs a session in focus: no navigation, a bar with the way out and the
- * steps, and the step's actions at the bottom. Lessons step through knowledge
+ * steps, and the step's actions where its content ends. Lessons step through knowledge
  * points (explanation, worked example, practice with feedback); reviews give
  * feedback per answer; the diagnostic gives none until the end, and a quiz is
  * answered as an exam, in any order, and judged once handed in.
@@ -1281,6 +1395,13 @@ export function Player(props: { sessionId: string }) {
   const latest = signal<Session | undefined>(undefined);
   const answered = signal<Answered | undefined>(undefined);
   const session = computed(() => latest() ?? loaded()?.session);
+  // The subject's mark heads each step; the place is the tabs' own, read once more at most.
+  const { place } = usePlace(() => true);
+  const subject = computed(() => {
+    const here = place();
+    const course = here?.data.list.courses.find((c) => c.id === session()?.courseId);
+    return here?.subjects.find((s) => s.id === course?.subjectId);
+  });
   const title = computed(() => {
     const current = session();
     return current ? taskLabel(current) : "";
@@ -1358,6 +1479,7 @@ export function Player(props: { sessionId: string }) {
                             answered.set(undefined);
                           }}
                           onClose={() => void leave()}
+                          subject={subject()}
                         />
                       }
                     >
@@ -1366,6 +1488,7 @@ export function Player(props: { sessionId: string }) {
                         question={question}
                         onSession={(next) => latest.set(next)}
                         onClose={() => void leave()}
+                        subject={subject()}
                       />
                     </If>
                   );
@@ -1377,7 +1500,7 @@ export function Player(props: { sessionId: string }) {
                 )}
               </If>
               <If when={session()?.step.case === "result" ? (session()?.step.value as Result) : undefined}>
-                {(result) => <ResultView session={session() as Session} result={result()} />}
+                {(result) => <ResultView session={session() as Session} result={result()} subject={subject()} />}
               </If>
             </View>
           )}
