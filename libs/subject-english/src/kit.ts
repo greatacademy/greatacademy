@@ -261,7 +261,8 @@ export function writingGenerator(
 ): Generator {
   return (rng: Rng): Problem => {
     const item = rng.cycle(bank);
-    const stub = item.model.split(/\s+/u).slice(0, 3).join(" ");
+    // A learner types plain words, so the stub drops the model's Markdown emphasis, as in "*A school hallway.*".
+    const stub = item.model.replace(/\*/g, "").split(/\s+/u).slice(0, 3).join(" ");
     return {
       prompt: joinText([question, sameText(item.task), ...(item.source ? [sameText(quote(item.source))] : [])]),
       answer: {
