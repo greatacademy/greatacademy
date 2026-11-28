@@ -173,7 +173,7 @@ function PathNode({
 
 /** PathLabel heads a stretch of the path, such as what was done lately or what comes next. */
 function PathLabel({ children }: { children: ReactNode }) {
-  // Kept clear of the line, which reaches above the first row. The side column's offset beside the path counts its height.
+  // Kept clear of the line, which reaches above the first row.
   return (
     <div className="flex items-baseline justify-between gap-3 pb-4 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
       {children}
@@ -293,14 +293,13 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
         <span className="justify-self-center text-xs text-muted tabular-nums lg:hidden">{m.xpToday(xp.today)}</span>
       </div>
 
-      {/* When the path leads the page, the side column starts level with the path's first card, below its heading and label. */}
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:[&:has(>div>[data-path]:first-child)>aside]:pt-21">
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0 space-y-6">
           <Promoted d={d} />
           <PlacementReport d={d} />
           <StartEarlier d={d} />
           <CourseDone d={d} />
-          <section data-path className="space-y-3">
+          <section className="space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
               <h2 className="text-lg font-semibold">{m.learningPath}</h2>
               {goalNote && <p className="text-sm text-muted">{goalNote}</p>}
