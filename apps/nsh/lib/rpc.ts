@@ -1,4 +1,4 @@
-import { type Client, createClient, type Interceptor } from "@connectrpc/connect";
+import { type Client, Code, ConnectError, createClient, type Interceptor } from "@connectrpc/connect";
 import { createConnectTransport } from "@connectrpc/connect-web";
 import { AccountService } from "@ga/proto/account/v1/account_pb";
 import { BillingService } from "@ga/proto/billing/v1/billing_pb";
@@ -71,4 +71,9 @@ export function timeZone(): string {
   } catch {
     return "";
   }
+}
+
+/** isMovedOn reports whether a call failed because what it acts on has moved on: a question answered, a session ended. */
+export function isMovedOn(error: unknown): boolean {
+  return ConnectError.from(error).code === Code.FailedPrecondition;
 }

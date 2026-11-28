@@ -34,7 +34,7 @@ import lightning from "../assets/icons/lightning.svg";
 import { HEADER_HEIGHT, headerInset, windowControlsRight } from "../lib/chrome.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
-import { learning, timeZone } from "../lib/rpc.ts";
+import { isMovedOn, learning, timeZone } from "../lib/rpc.ts";
 import { SubjectMark, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quiet, Ring } from "../lib/ui.tsx";
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
@@ -749,7 +749,10 @@ function QuestionFlow(props: {
       });
       if (result.session) answered(result.feedback, result.session, skip ? "" : response());
     } catch (e) {
-      error.set(errorText(e));
+      // The question was answered, or the session ended, on another device: what the session is now is shown instead.
+      const now = isMovedOn(e) ? await learning.getSession({ id: props.session.id }).catch(() => undefined) : undefined;
+      if (now?.session) answered(undefined, now.session, "");
+      else error.set(errorText(e));
     } finally {
       busy.set(false);
     }
