@@ -126,12 +126,15 @@ function PathRow(props: { node: JSX.Element; children: JSX.Element }) {
   );
 }
 
-/** Path is a stretch of the path: its places on one line through the middles of their nodes. */
-function Path(props: { children: JSX.Element }) {
+/** Path is a stretch of the path: its label, then its places on one line through the middles of their nodes. */
+function Path(props: { label: JSX.Element; children: JSX.Element }) {
   return (
     <View style={{ gap: 12 }}>
-      <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
-      {props.children}
+      {props.label}
+      <View style={{ gap: 12 }}>
+        <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
+        {props.children}
+      </View>
     </View>
   );
 }
@@ -148,20 +151,23 @@ function RecentSteps(props: { courseId: string; visible: () => boolean }) {
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
     <If when={recent().length > 0}>
-      <Path>
-        <PathLabel
-          action={
-            <Text
-              role="button"
-              onPress={() => nav.push({ name: "history", courseId: props.courseId })}
-              style={{ color: colors().accent, fontSize: 13 }}
-            >
-              {m().seeAll}
-            </Text>
-          }
-        >
-          {m().recentTasks}
-        </PathLabel>
+      <Path
+        label={
+          <PathLabel
+            action={
+              <Text
+                role="button"
+                onPress={() => nav.push({ name: "history", courseId: props.courseId })}
+                style={{ color: colors().accent, fontSize: 13 }}
+              >
+                {m().seeAll}
+              </Text>
+            }
+          >
+            {m().recentTasks}
+          </PathLabel>
+        }
+      >
         <Each of={recent()} key={(session) => session.id}>
           {(session) => {
             const about = () => (session().task ? describeTask(session().task as Task) : undefined);
@@ -311,8 +317,7 @@ function Today(props: {
               </If>
               {/* The path, as on the web: the task to do now, lit, and those after it in order, then the last tasks done,
                   the latest first, on one line. */}
-              <Path>
-                <PathLabel>{m().nextUp}</PathLabel>
+              <Path label={<PathLabel>{m().nextUp}</PathLabel>}>
                 <If when={d().active?.task}>
                   {(task) => (
                     <PathRow node={<PathNode state="now" />}>
