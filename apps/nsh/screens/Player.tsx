@@ -40,7 +40,7 @@ import { Illustration } from "./Illustration.tsx";
 import { Listen } from "./Listen.tsx";
 import { MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
 import { FigureView, Rich } from "./Rich.tsx";
-import { Sounds } from "./Sounds.tsx";
+import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
 import { StepArrow, StepsBar } from "./Steps.tsx";
 import { JudgedFeedback, WritingFlow } from "./Writing.tsx";
@@ -230,6 +230,7 @@ function IntroCard(props: { intro: KnowledgePointIntro }) {
       <Card>
         <Rich source={tx(props.intro.title)} inline fontSize={18} bold />
         <Rich source={tx(props.intro.explanation)} figures={props.intro.figures} />
+        <ReadAloud text={props.intro.explanation} />
         <If when={props.intro.figure}>{(figure) => <FigureView figure={figure()} caption />}</If>
       </Card>
     </View>
@@ -244,6 +245,7 @@ function TopicIntro(props: { intro: KnowledgePointIntro }) {
         <Card>
           <Text style={{ color: colors().muted, fontSize: 14, fontWeight: "600" }}>{m().topicIntro}</Text>
           <Rich source={tx(intro())} figures={props.intro.topicIntroFigures} />
+          <ReadAloud text={intro()} />
         </Card>
       )}
     </If>
@@ -262,6 +264,7 @@ function ExampleCard(props: { intro: KnowledgePointIntro }) {
           <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 8, paddingTop: 12 }}>
             <Muted>{m().solution}</Muted>
             <Rich source={tx(worked().solution)} figures={worked().solutionFigures} />
+            <ReadAloud text={worked().solution} />
             <If when={worked().solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
             <Sounds sounds={worked().solutionSounds} />
             <Muted>{m().answer}</Muted>
@@ -367,7 +370,14 @@ function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefi
           {feedback.correct ? m().correct : m().incorrect}
         </Text>
       </View>
-      <If when={feedback.message}>{(message) => <Rich source={tx(message())} />}</If>
+      <If when={feedback.message}>
+        {(message) => (
+          <View style={{ gap: 4 }}>
+            <Rich source={tx(message())} />
+            <ReadAloud text={message()} />
+          </View>
+        )}
+      </If>
       <If when={judged}>
         <JudgedFeedback feedback={feedback} />
       </If>
@@ -384,6 +394,7 @@ function VerdictBody(props: { feedback: Feedback; problem?: ProblemView | undefi
           <View style={{ gap: 8 }}>
             <Muted>{judged ? m().modelAnswer : m().solution}</Muted>
             <Rich source={tx(feedback.solution)} figures={feedback.solutionFigures} />
+            <ReadAloud text={feedback.solution} />
             <If when={feedback.solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
             <Sounds sounds={feedback.solutionSounds} />
           </View>
@@ -722,6 +733,7 @@ function QuestionFlow(props: {
               <Text style={{ color: colors().warn, fontSize: 13, fontWeight: "600" }}>{m().reference}</Text>
               <Rich source={tx(shown().title)} inline bold />
               <Rich source={tx(shown().explanation)} figures={shown().figures} />
+              <ReadAloud text={shown().explanation} />
               <If when={shown().figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
             </Card>
           )}
@@ -1026,6 +1038,7 @@ function ResultItemCard(props: { item: ResultItem; at: number }) {
               <AnswerText problem={problem()} answer={props.item.answer} />
               <Muted>{m().solution}</Muted>
               <Rich source={tx(props.item.solution)} figures={props.item.solutionFigures} />
+              <ReadAloud text={props.item.solution} />
               <If when={props.item.solutionFigure}>{(figure) => <FigureView figure={figure()} />}</If>
               <Sounds sounds={props.item.solutionSounds} />
             </If>

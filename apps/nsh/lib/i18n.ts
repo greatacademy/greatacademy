@@ -18,6 +18,11 @@ export function tx(text: Text | undefined): string {
   return text?.values[language()] ?? text?.values.en ?? "";
 }
 
+/** ax are the recordings of the text tx picks read aloud, played in turn; none when it has none. */
+export function ax(text: Text | undefined): readonly string[] {
+  return (text?.values[language()] !== undefined ? text.audio[language()] : text?.audio.en)?.paths ?? [];
+}
+
 const messages = {
   en: {
     account: "Account",
@@ -206,6 +211,7 @@ const messages = {
     sayLimit: (max: number) => `Press record, speak, then stop. Up to ${max} seconds.`,
     micDenied: "The app may not use the microphone. Allow it in the system settings, then record again.",
     cantSpeak: "Can't speak now",
+    typeWhatIsSaid: "Say it aloud, and have a grown-up type what you say.",
     cantSpeakNote: "Speaking questions are left out until tomorrow, and this lesson ends without counting.",
     weHeard: "We heard",
     stepsBar: "Steps",
@@ -283,6 +289,7 @@ const messages = {
     essayFailed: "Your essay could not be judged this time. The lesson will come again, and this attempt leaves no result.",
     essayVerdict: "The verdict on your essay",
     listen: "Listen",
+    readToMe: "Read it to me",
     pause: "Pause",
     listenFailed: "The recording could not be played.",
     essays: "Your essays",
@@ -761,6 +768,7 @@ const messages = {
     sayLimit: (max: number) => `按下录音，开口说，说完按停止。最长 ${max} 秒。`,
     micDenied: "应用没有使用麦克风的权限。请在系统设置中允许后再录音。",
     cantSpeak: "现在不方便说话",
+    typeWhatIsSaid: "把要说的话说出来，请大人帮你打下来。",
     cantSpeakNote: "今天先跳过口语题，明天恢复；这节课直接结束，不计结果。",
     weHeard: "我们听到",
     stepsBar: "步骤",
@@ -834,6 +842,7 @@ const messages = {
     essayFailed: "这次没能评判你的文章。这节课以后还会再来，这次不留下结果。",
     essayVerdict: "对你文章的评判",
     listen: "听",
+    readToMe: "读给我听",
     pause: "暂停",
     listenFailed: "录音无法播放。",
     essays: "你的文章",

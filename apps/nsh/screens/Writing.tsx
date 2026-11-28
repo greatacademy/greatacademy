@@ -3,9 +3,11 @@ import { cleanup, effect, Storage, signal, Text, View } from "nsh";
 import { Input } from "nsh/base";
 
 import { errorText, m, tx } from "../lib/i18n.ts";
-import { learning } from "../lib/rpc.ts";
+import { query } from "../lib/query.ts";
+import { learning, timeZone } from "../lib/rpc.ts";
 import { Action, Card, colors, ErrorNote, fieldStyle, Muted, Quiet } from "../lib/ui.tsx";
 import { Rich } from "./Rich.tsx";
+import { Recorder } from "./Speech.tsx";
 
 /** POLL_MS is how often the app asks whether a text has been judged, as the web app does. */
 const POLL_MS = 2_000;
@@ -64,7 +66,9 @@ export function JudgedFeedback(props: { feedback: Feedback }) {
  * whose draft is kept on the device, a wait while the text is judged, and a
  * rewrite when the feedback sends it back. A verdict that counts goes to
  * onAnswered, like any other answer; a judgment that failed for good lets the
- * learner skip with no result.
+ * learner skip with no result. A text a learner may say (spoken) is recorded,
+ * when they speak, and what the speech service heard is judged; one who does
+ * not speak has it typed for them.
  */
 export function WritingFlow(props: {
   session: Session;
@@ -73,7 +77,14 @@ export function WritingFlow(props: {
 }) {
   const { session, question } = props;
   const input = question.problem?.input?.kind;
-  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000 };
+  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0 };
+  const profile = query(
+    () => !!limits.spoken && "profile",
+    () => ["profile", "speaking"],
+    (_, { signal: abort }) => learning.getProfile({ timeZone: timeZone() }, { signal: abort }),
+  );
+  const speaking = () => !!limits.spoken && !!profile()?.speaking;
+  const again = signal("");
   const key = `ga.draft.${session.id}.${question.index}`;
   const text = signal(question.judging?.response ?? "");
   const sent = signal(question.judging?.response ?? "");
@@ -149,6 +160,41 @@ export function WritingFlow(props: {
     }
   };
 
+  const say = async (audio: Uint8Array): Promise<"again" | "done"> => {
+    again.set("");
+    error.set("");
+    try {
+      const res = await learning.submitAnswer({ sessionId: session.id, index: question.index, audio });
+      if (res.recordAgain) {
+        again.set(tx(res.recordAgain));
+        return "again";
+      }
+      const next = res.session;
+      if (!next) return "again";
+      const step = next.step.case === "question" && next.step.value.index === question.index ? next.step.value : undefined;
+      if (res.pending) {
+        const heard = step?.judging?.response ?? "";
+        text.set(heard);
+        sent.set(heard);
+        revise.set(undefined);
+        judging.set(step?.judging);
+        waiting.set(true);
+        clearTimeout(timer);
+        timer = setTimeout(() => void poll(), POLL_MS);
+        return "done";
+      }
+      if (!step) {
+        finish(res.feedback, next, text());
+        return "done";
+      }
+      revise.set(res.feedback);
+      return "again";
+    } catch (e) {
+      error.set(errorText(e));
+      return "again";
+    }
+  };
+
   const words = () => countWords(text());
   const canSend = () => words() >= limits.minWords && text().length <= limits.maxChars && !busy();
   return (
@@ -180,26 +226,41 @@ export function WritingFlow(props: {
       <If
         when={waiting()}
         else={
-          <Card>
-            <Input
-              accessibilityLabel={m().yourAnswer}
-              value={text()}
-              multiline
-              maxLength={limits.maxChars}
-              autoCapitalize="sentences"
-              disabled={busy()}
-              onChange={({ value }) => text.set(value)}
-              style={{ ...fieldStyle(), minHeight: question.essay ? 360 : 180, textAlignVertical: "top" }}
-            />
-            <Text style={{ color: words() >= limits.minWords ? colors().muted : colors().warn, fontSize: 14 }}>
-              {m().writingWords(words(), limits.minWords, inCharacters(text()))}
-            </Text>
-            <Action
-              label={revise() ? m().rewrite : question.essay ? m().submitEssay : m().sendWriting}
-              disabled={!canSend()}
-              onPress={() => void submit(false)}
-            />
-          </Card>
+          <If
+            when={speaking()}
+            else={
+              <Card>
+                <If when={limits.spoken}>
+                  <Muted>{m().typeWhatIsSaid}</Muted>
+                </If>
+                <Input
+                  accessibilityLabel={m().yourAnswer}
+                  value={text()}
+                  multiline
+                  maxLength={limits.maxChars}
+                  autoCapitalize="sentences"
+                  disabled={busy()}
+                  onChange={({ value }) => text.set(value)}
+                  style={{ ...fieldStyle(), minHeight: question.essay ? 360 : 180, textAlignVertical: "top" }}
+                />
+                <Text style={{ color: words() >= limits.minWords ? colors().muted : colors().warn, fontSize: 14 }}>
+                  {m().writingWords(words(), limits.minWords, inCharacters(text()))}
+                </Text>
+                <Action
+                  label={revise() ? m().rewrite : question.essay ? m().submitEssay : m().sendWriting}
+                  disabled={!canSend()}
+                  onPress={() => void submit(false)}
+                />
+              </Card>
+            }
+          >
+            <Card>
+              <Recorder max={limits.maxSeconds} send={say} />
+              <If when={again()}>
+                <Text style={{ color: colors().bad, fontSize: 15 }}>{again()}</Text>
+              </If>
+            </Card>
+          </If>
         }
       >
         <Card>

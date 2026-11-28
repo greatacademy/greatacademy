@@ -28,23 +28,14 @@ const NO_FRAMES_MS = 1500;
 type Phase = { kind: "idle" } | { kind: "recording"; started: number } | { kind: "recorded"; pcm: Uint8Array };
 
 /**
- * SpeechFlow answers a spoken question, as on the web: the learner records,
- * may play the recording back, and sends it; the server has it heard and checks
- * what was heard. Recording stops by itself at the question's limit. The
- * recording stays on the device until it is sent, and is never stored; "Can't
- * speak now" turns speaking off for the day and leaves the lesson.
+ * Recorder records the learner for at most max seconds, lets them play it back, and hands the WAV to send, which tells
+ * whether to record again (the server asked for another). Recording stops by itself at the limit; the recording stays on
+ * the device until it is sent, and is never stored.
  */
-export function SpeechFlow(props: {
-  session: Session;
-  question: Question;
-  input: SpeechInput;
-  onAnswered: (feedback: Feedback | undefined, next: Session, response: string) => void;
-}) {
-  const max = props.input.maxSeconds;
+export function Recorder(props: { max: number; disabled?: () => boolean; send: (wav: Uint8Array) => Promise<"again" | "done"> }) {
+  const max = props.max;
   const phase = signal<Phase>({ kind: "idle" });
   const problem = signal("");
-  const again = signal("");
-  const error = signal("");
   const busy = signal(false);
   const level = signal(0);
   const now = signal(0);
@@ -89,8 +80,6 @@ export function SpeechFlow(props: {
 
   const start = async () => {
     problem.set("");
-    again.set("");
-    error.set("");
     if (!voiceAvailable()) return problem.set(m().micUnsupported);
     if (stale) drop();
     try {
@@ -118,22 +107,86 @@ export function SpeechFlow(props: {
   const send = async (pcm: Uint8Array) => {
     if (busy()) return;
     busy.set(true);
-    error.set("");
     try {
-      const res = await learning.submitAnswer({ sessionId: props.session.id, index: props.question.index, audio: wavOf(pcm) });
-      if (res.recordAgain) {
-        again.set(tx(res.recordAgain));
-        phase.set({ kind: "idle" });
-        return;
-      }
-      if (!res.session) return;
-      voice?.close();
-      voice = undefined;
-      props.onAnswered(res.feedback, res.session, res.feedback?.heard ?? "");
-    } catch (e) {
-      error.set(errorText(e));
+      if ((await props.send(wavOf(pcm))) === "again") phase.set({ kind: "idle" });
+      else drop();
     } finally {
       busy.set(false);
+    }
+  };
+
+  const off = () => busy() || !!props.disabled?.();
+  const current = () => phase();
+  const recorded = () => {
+    const p = phase();
+    return p.kind === "recorded" ? p : undefined;
+  };
+  const seconds = () => {
+    const p = current();
+    return p.kind === "recording" ? Math.min(max, Math.floor((now() - p.started) / 1000)) : 0;
+  };
+  return (
+    <View style={{ gap: 16 }}>
+      <Muted>{m().sayLimit(max)}</Muted>
+      <If
+        when={current().kind === "recording"}
+        else={
+          <View style={{ gap: 10 }}>
+            <Action label={current().kind === "recorded" ? m().recordAgain : m().record} disabled={off()} onPress={() => void start()} />
+            <If when={recorded()}>
+              {(recorded) => (
+                <View style={{ gap: 10 }}>
+                  <Quiet label={m().playBack} onPress={() => voice?.play(recorded().pcm)} />
+                  <Action label={m().submit} disabled={off()} onPress={() => void send(recorded().pcm)} />
+                </View>
+              )}
+            </If>
+          </View>
+        }
+      >
+        <View style={{ gap: 8 }}>
+          <Text style={{ color: colors().bad, fontSize: 15 }}>{m().recordingNow(seconds(), max)}</Text>
+          <Bar share={level()} color={colors().accent} />
+          <Action label={m().stopRecording} onPress={stop} />
+        </View>
+      </If>
+      <If when={problem()}>
+        <Text style={{ color: colors().bad, fontSize: 15 }}>{problem()}</Text>
+      </If>
+    </View>
+  );
+}
+
+/**
+ * SpeechFlow answers a spoken question, as on the web: the learner records (Recorder), may play the recording back,
+ * and sends it; the server has it heard and checks what was heard. "Can't speak now" turns speaking off for the day
+ * and leaves the lesson.
+ */
+export function SpeechFlow(props: {
+  session: Session;
+  question: Question;
+  input: SpeechInput;
+  onAnswered: (feedback: Feedback | undefined, next: Session, response: string) => void;
+}) {
+  const again = signal("");
+  const error = signal("");
+  const busy = signal(false);
+
+  const send = async (wav: Uint8Array): Promise<"again" | "done"> => {
+    again.set("");
+    error.set("");
+    try {
+      const res = await learning.submitAnswer({ sessionId: props.session.id, index: props.question.index, audio: wav });
+      if (res.recordAgain) {
+        again.set(tx(res.recordAgain));
+        return "again";
+      }
+      if (!res.session) return "again";
+      props.onAnswered(res.feedback, res.session, res.feedback?.heard ?? "");
+      return "done";
+    } catch (e) {
+      error.set(errorText(e));
+      return "again";
     }
   };
 
@@ -149,15 +202,6 @@ export function SpeechFlow(props: {
     }
   };
 
-  const current = () => phase();
-  const recorded = () => {
-    const p = phase();
-    return p.kind === "recorded" ? p : undefined;
-  };
-  const seconds = () => {
-    const p = current();
-    return p.kind === "recording" ? Math.min(max, Math.floor((now() - p.started) / 1000)) : 0;
-  };
   return (
     <View style={{ gap: 16 }}>
       <If when={props.input.text}>
@@ -168,40 +212,15 @@ export function SpeechFlow(props: {
           </Card>
         )}
       </If>
-      <Muted>{m().sayLimit(max)}</Muted>
-      <If
-        when={current().kind === "recording"}
-        else={
-          <View style={{ gap: 10 }}>
-            <Action label={current().kind === "recorded" ? m().recordAgain : m().record} disabled={busy()} onPress={() => void start()} />
-            <If when={recorded()}>
-              {(recorded) => (
-                <View style={{ gap: 10 }}>
-                  <Quiet label={m().playBack} onPress={() => voice?.play(recorded().pcm)} />
-                  <Action label={m().submit} disabled={busy()} onPress={() => void send(recorded().pcm)} />
-                </View>
-              )}
-            </If>
-          </View>
-        }
-      >
-        <View style={{ gap: 8 }}>
-          <Text style={{ color: colors().bad, fontSize: 15 }}>{m().recordingNow(seconds(), max)}</Text>
-          <Bar share={level()} color={colors().accent} />
-          <Action label={m().stopRecording} onPress={stop} />
-        </View>
-      </If>
+      <Recorder max={props.input.maxSeconds} disabled={busy} send={send} />
       <If when={again()}>
         <Text style={{ color: colors().bad, fontSize: 15 }}>{again()}</Text>
-      </If>
-      <If when={problem()}>
-        <Text style={{ color: colors().bad, fontSize: 15 }}>{problem()}</Text>
       </If>
       <If when={error()}>
         <ErrorNote message={error()} />
       </If>
       <View style={{ borderColor: colors().line, borderTopWidth: 1, gap: 4, paddingTop: 12 }}>
-        <Quiet label={m().cantSpeak} disabled={busy() || current().kind === "recording"} onPress={() => void cantSpeak()} />
+        <Quiet label={m().cantSpeak} disabled={busy()} onPress={() => void cantSpeak()} />
         <Muted>{m().cantSpeakNote}</Muted>
       </View>
     </View>

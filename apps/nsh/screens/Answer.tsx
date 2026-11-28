@@ -8,7 +8,7 @@ import { Illustration } from "./Illustration.tsx";
 import { MathField } from "./MathField.tsx";
 import { PlotField } from "./PlotField.tsx";
 import { FigureView, Rich, Tex } from "./Rich.tsx";
-import { Sounds } from "./Sounds.tsx";
+import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { heardText } from "./Speech.tsx";
 import { StrokesField } from "./StrokesField.tsx";
 
@@ -44,6 +44,7 @@ export function Prompt(props: { problem: ProblemView; answering?: boolean; apart
       <Illustration path={props.problem.picture} />
       {/* A multistep part whose scenario shows apart asks only its own question. */}
       <Rich source={tx(props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt)} fontSize={18} />
+      <ReadAloud text={props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt} />
       <Sounds sounds={listenTo(props.problem.listen)} />
       <If when={figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
       <If when={!props.answering && input?.case === "order"}>
