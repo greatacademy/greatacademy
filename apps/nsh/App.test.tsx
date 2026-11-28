@@ -1073,6 +1073,26 @@ test("verifies a guardian with a signed form, then adds a child", async () => {
   expect(children.map((c) => c.username)).toEqual(["kid-2"]);
 });
 
+test("lists a followed learner's courses on the learners page after the sidebar read the learners", async () => {
+  const app = await open("./App.tsx", {
+    storage: { "ga.session": "tok.sig" },
+    platform: "macos",
+    network: {
+      ...settingsNetwork,
+      [`POST ${privacyUrl}/GetAccess`]: json({ status: "ACCESS_STATUS_OK", band: "BAND_ADULT" }),
+      [`POST ${accountUrl}/ListGuardedLearners`]: json({
+        learners: [
+          { learnerId: "kid1", name: "Kid", enrollments: [{ subjectId: "math", courseId: "algebra", stats: { learned: 1, total: 2 } }] },
+        ],
+      }),
+    },
+  });
+  // The sidebar shows Learners once it has read that the account follows someone.
+  await app.press("text:Learners");
+  await app.waitFor("text:Kid");
+  await app.waitFor("text:Algebra");
+});
+
 test("follows a learner with a code, opens on their Learn page and sets their daily limit", async () => {
   const limits: number[] = [];
   const app = await open("./App.tsx", {

@@ -18,7 +18,8 @@ import { Bar } from "./SubjectCards.tsx";
  * follows another with an invitation code.
  */
 export function Learners() {
-  const rpc = query(["learners"], async ({ signal: abort }) => {
+  // Its own key: Home and Plans keep the learners alone under ["learners"], without the catalog.
+  const rpc = query(["learners", "catalog"], async ({ signal: abort }) => {
     const [guarded, list] = await Promise.all([
       account.listGuardedLearners({ timeZone: timeZone() }, { signal: abort }),
       catalog.listCourses({}, { signal: abort }),
