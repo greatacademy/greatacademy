@@ -64,7 +64,8 @@ f.executeCommand(d.command)}
 })();</script>`;
 
 // The keyboard's page: MathLive's keyboard on its own, speaking to the field through the app. It slides down as it
-// hides, as on the web (apps/web/src/lib/keyboard.ts).
+// hides, as on the web (apps/web/src/lib/keyboard.ts). Its height is its backdrop's, toolbar and bottom inset included: MathLive's
+// bounding rect is only the keys' plate, and a web view that short cuts the toolbar off above the keys.
 const keyboardScript = `
 if(typeof MathfieldElement==="undefined"){post({failed:true})}else{
 MathfieldElement.fontsDirectory=null;MathfieldElement.soundsDirectory=null;
@@ -86,7 +87,8 @@ if(!d||d.type!=="${MESSAGE}"||d.action==="disconnect")return;
 if(d.action==="update-toolbar"){k.update(d);return}
 k.connectedMathfieldWindow=field;k.handleMessage(d,d.action==="execute-command"?window:field);
 });
-k.addEventListener("geometrychange",function(){post({keypad:k.boundingRect.height})});
+function tallness(){var b=k._element&&k._element.querySelector(".MLK__backdrop");return k.visible&&b?b.offsetHeight:k.boundingRect.height}
+k.addEventListener("geometrychange",function(){post({keypad:tallness()})});
 k.addEventListener("virtual-keyboard-toggle",function(){post({open:k.visible})});
 }`;
 
