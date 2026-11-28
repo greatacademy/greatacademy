@@ -1,5 +1,5 @@
 import type { Essay, Task, XpSummary } from "@ga/proto/learning/v1/learning_pb";
-import { Check, CheckCircle, HourglassMedium, Lightning, Trophy, X, XCircle } from "@phosphor-icons/react";
+import { Check, CheckCircle, HourglassMedium, Lightning, Play, Trophy, X, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
 import type { ReactNode } from "react";
@@ -13,7 +13,7 @@ import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } from "./PlacementReport.tsx";
 import { ForecastCard, GoalsCard } from "./SubjectDecisions.tsx";
-import { sameTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
+import { sameTask, TaskCard } from "./TaskCard.tsx";
 import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
 
 const DAY = 86_400_000;
@@ -124,15 +124,17 @@ function EssaysCard({ essays }: { essays: readonly Essay[] }) {
   );
 }
 
-/** PathNode is a task's mark on the path: a check or a cross once finished, the lit icon of the task to do now, the icon of one to come. */
-function PathNode({ kind, state, passed }: { kind: TaskKind; state: "done" | "now" | "later"; passed?: boolean }) {
-  const Glyph = taskIcon[kind];
+/**
+ * PathNode is a task's mark on the path, which tells where the task stands and leaves its kind to the card's chip: a
+ * check or a cross once finished, a lit play mark on the task to do now, and the place in line of one to come.
+ */
+function PathNode({ state, passed, step }: { state: "done" | "now" | "later"; passed?: boolean; step?: number }) {
   const look =
     state === "done"
       ? `top-1/2 size-8 -translate-y-1/2 left-0.5 ${passed ? "bg-good-soft text-good" : "bg-bad-soft text-bad"}`
       : state === "now"
         ? "top-5 -left-1 size-11 bg-accent text-on-accent shadow-md motion-safe:animate-glow sm:top-6"
-        : `top-1/2 left-0 size-9 -translate-y-1/2 ${taskTone[kind]}`;
+        : "top-1/2 left-0.5 size-8 -translate-y-1/2 border border-line bg-surface text-sm font-semibold text-muted tabular-nums";
   return (
     <span aria-hidden className={`absolute z-10 flex items-center justify-center rounded-full ring-4 ring-page ${look}`}>
       {state === "done" ? (
@@ -141,8 +143,10 @@ function PathNode({ kind, state, passed }: { kind: TaskKind; state: "done" | "no
         ) : (
           <X size={16} weight="bold" />
         )
+      ) : state === "now" ? (
+        <Play size={20} weight="fill" className="translate-x-px" />
       ) : (
-        <Glyph size={state === "now" ? 24 : 18} weight={state === "now" ? "fill" : "duotone"} />
+        step
       )}
     </span>
   );
@@ -177,7 +181,6 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
       </PathLabel>
       {recent.map((s) => {
         const task = s.task?.kind;
-        const kind: TaskKind = task?.case ?? "diagnostic";
         const label =
           task?.case === "lesson"
             ? m.lesson
@@ -190,7 +193,7 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
                   : m.diagnostic;
         return (
           <li key={s.id} className="relative pl-12">
-            <PathNode kind={kind} state="done" passed={s.passed} />
+            <PathNode state="done" passed={s.passed} />
             <Link
               to="/session/$sessionId"
               params={{ sessionId: s.id }}
@@ -283,7 +286,7 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
               <PathLabel>{m.nextUp}</PathLabel>
               {d.active?.task && (
                 <li className="relative pl-12">
-                  <PathNode kind={d.active.task.kind.case ?? "diagnostic"} state="now" />
+                  <PathNode state="now" />
                   <TaskCard
                     task={d.active.task}
                     primary
@@ -295,7 +298,7 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
               {upcoming.map((task, i) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
                 <li key={i} className="relative pl-12">
-                  <PathNode kind={task.kind.case ?? "diagnostic"} state={!d.active && i === 0 ? "now" : "later"} />
+                  <PathNode state={!d.active && i === 0 ? "now" : "later"} step={(d.active ? 1 : 0) + i + 1} />
                   <TaskCard
                     task={task}
                     primary={!d.active && i === 0}
@@ -318,7 +321,6 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                 </li>
               )}
             </ol>
-            {!d.active && upcoming.length > 1 && <p className="pl-12 text-sm text-muted">{m.tasksHint}</p>}
             <RecentSteps courseId={courseId} subject={subjectId} />
           </section>
           <EssaysCard essays={d.essays} />
