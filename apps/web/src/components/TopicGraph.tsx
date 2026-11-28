@@ -15,6 +15,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { progressKey } from "../lib/guardian.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { catalog, learning } from "../lib/rpc.ts";
 import { useSubjectPlace } from "../lib/subject.tsx";
@@ -41,10 +42,19 @@ interface View {
  * it builds on, shaded as on the progress map, over the whole screen. A topic's page speaks of the current course, so
  * only its graph links to them.
  */
-export function TopicGraphButton({ courseId, className = "" }: { courseId: string; className?: string }) {
+export function TopicGraphButton({
+  courseId,
+  learnerId = "",
+  className = "",
+}: {
+  courseId: string;
+  /** learnerId shows a followed learner's graph, whose topics open no page. */
+  learnerId?: string;
+  className?: string;
+}) {
   const { m } = useI18n();
   const place = useSubjectPlace();
-  const subject = place?.enrollment?.courseId === courseId ? place.subject.id : undefined;
+  const subject = !learnerId && place?.enrollment?.courseId === courseId ? place.subject.id : undefined;
   const [open, setOpen] = useState(false);
   return (
     <Dialog.Root open={open} onOpenChange={setOpen}>
@@ -53,7 +63,7 @@ export function TopicGraphButton({ courseId, className = "" }: { courseId: strin
       </Dialog.Trigger>
       <Dialog.Portal>
         <Dialog.Popup className="fixed inset-0 z-50 flex flex-col bg-page outline-none">
-          {open && <GraphScreen courseId={courseId} subject={subject} onClose={() => setOpen(false)} />}
+          {open && <GraphScreen courseId={courseId} learnerId={learnerId} subject={subject} onClose={() => setOpen(false)} />}
         </Dialog.Popup>
       </Dialog.Portal>
     </Dialog.Root>
@@ -61,12 +71,22 @@ export function TopicGraphButton({ courseId, className = "" }: { courseId: strin
 }
 
 /** GraphScreen loads a course and the learner's progress in it, and shows its graph with the way to move around it. */
-function GraphScreen({ courseId, subject, onClose }: { courseId: string; subject?: string; onClose: () => void }) {
+function GraphScreen({
+  courseId,
+  learnerId,
+  subject,
+  onClose,
+}: {
+  courseId: string;
+  learnerId: string;
+  subject?: string;
+  onClose: () => void;
+}) {
   const { m, tx } = useI18n();
   const course = useQuery({ queryKey: ["course", courseId], queryFn: () => catalog.getCourse({ courseId }) });
   const progress = useQuery({
-    queryKey: ["progress", courseId],
-    queryFn: () => learning.getCourseProgress({ courseId }),
+    queryKey: progressKey(courseId, learnerId),
+    queryFn: () => learning.getCourseProgress({ courseId, learnerId }),
     staleTime: 0,
   });
   const title = course.data?.course ? tx(course.data.course.title) : "";

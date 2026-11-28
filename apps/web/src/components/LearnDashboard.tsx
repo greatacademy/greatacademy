@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 
+import { dashboardKey, historyKey } from "../lib/guardian.ts";
 import { useRequireSession } from "../lib/hooks.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { account, catalog, learning, timeZone } from "../lib/rpc.ts";
@@ -181,10 +182,17 @@ function PathLabel({ children }: { children: ReactNode }) {
   );
 }
 
-/** RecentSteps ends the path: the learner's last finished tasks in the course, the latest first, each opening its result. */
-function RecentSteps({ courseId, subject }: { courseId: string; subject: string }) {
+/**
+ * RecentSteps ends the path: the learner's last finished tasks in the course, the latest first, each opening its result.
+ * A followed learner's open nothing, since their answers stay theirs, and their history is on their Progress page.
+ */
+function RecentSteps({ courseId, subject, learnerId = "" }: { courseId: string; subject: string; learnerId?: string }) {
   const { m, tx } = useI18n();
-  const history = useQuery({ queryKey: ["history", courseId], queryFn: () => learning.listSessions({ courseId }), staleTime: 0 });
+  const history = useQuery({
+    queryKey: historyKey(courseId, learnerId),
+    queryFn: () => learning.listSessions({ courseId, learnerId }),
+    staleTime: 0,
+  });
   const recent = history.data?.sessions.slice(0, 3) ?? [];
   if (recent.length === 0) return null;
   // A path of its own, apart from what comes next: the order runs back in time here.
@@ -192,9 +200,11 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
     <div className="space-y-3 pt-12">
       <PathLabel>
         <span>{m.recentTasks}</span>
-        <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
-          {m.seeAll}
-        </Link>
+        {!learnerId && (
+          <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
+            {m.seeAll}
+          </Link>
+        )}
       </PathLabel>
       <ol className="space-y-3">
         {recent.map((s, i) => {
@@ -209,27 +219,36 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
                   : task?.case === "reading"
                     ? m.reading
                     : m.diagnostic;
+          const row = (
+            <>
+              <span className="min-w-0 flex-1 truncate">
+                {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
+                  <Markdown source={tx(task.value.title)} inline />
+                ) : (
+                  label
+                )}
+              </span>
+              {task?.case !== "diagnostic" && (
+                <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
+                  {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
+                </span>
+              )}
+            </>
+          );
           return (
             <li key={s.id} className="relative pl-12">
               <PathNode state="done" passed={s.passed} first={i === 0} last={i === recent.length - 1} />
-              <Link
-                to="/session/$sessionId"
-                params={{ sessionId: s.id }}
-                className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
-              >
-                <span className="min-w-0 flex-1 truncate">
-                  {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
-                    <Markdown source={tx(task.value.title)} inline />
-                  ) : (
-                    label
-                  )}
-                </span>
-                {task?.case !== "diagnostic" && (
-                  <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
-                    {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
-                  </span>
-                )}
-              </Link>
+              {learnerId ? (
+                <div className="flex items-center gap-3 px-3 py-2 text-sm text-muted">{row}</div>
+              ) : (
+                <Link
+                  to="/session/$sessionId"
+                  params={{ sessionId: s.id }}
+                  className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
+                >
+                  {row}
+                </Link>
+              )}
             </li>
           );
         })}
@@ -241,17 +260,29 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
 /**
  * LearnDashboard is a subject's Learn page (docs/experience.md §3). The next task comes first, since it is what the
  * learner came for; the subject's XP, goals, forecast and the league sit beside it, the goals and the forecast as on the
- * Progress page.
+ * Progress page. With learnerId it is a followed learner's, read-only as their guardian sees it (§5): no task starts,
+ * nothing opens their answers, and the decisions are the guardian's; `notes` go above the path.
  */
-export function LearnDashboard({ courseId, subjectId }: { courseId: string; subjectId: string }) {
+export function LearnDashboard({
+  courseId,
+  subjectId,
+  learnerId = "",
+  notes,
+}: {
+  courseId: string;
+  subjectId: string;
+  learnerId?: string;
+  notes?: ReactNode;
+}) {
   const { m, tx } = useI18n();
   const session = useRequireSession();
   const navigate = useNavigate();
   const qc = useQueryClient();
+  const guarded = !!learnerId;
   const course = useQuery({ queryKey: ["course", courseId], queryFn: () => catalog.getCourse({ courseId }) });
   const dash = useQuery({
-    queryKey: ["dashboard", courseId],
-    queryFn: () => learning.getDashboard({ courseId, timeZone: timeZone() }),
+    queryKey: dashboardKey(courseId, learnerId),
+    queryFn: () => learning.getDashboard({ courseId, timeZone: timeZone(), learnerId }),
     enabled: !!session,
     staleTime: 0,
   });
@@ -261,7 +292,7 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
   });
   const skip = useMutation({
     mutationFn: () => learning.skipDiagnostic({ courseId }),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ["dashboard", courseId] }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: dashboardKey(courseId) }),
   });
   const moved = usePromotion(dash.data, courseId);
 
@@ -279,25 +310,30 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
     <div className="space-y-6">
       {/* Two rows: the title beside the ring, the bar beside the ring's caption, so the caption sits on the bar's line. */}
       <div className="grid grid-cols-[minmax(0,36rem)_auto] items-center justify-between gap-x-4 gap-y-1.5 lg:grid-cols-[minmax(0,36rem)]">
-        <Link
-          to="/$subject/progress"
-          params={{ subject: subjectId }}
-          className="block min-w-0 text-2xl font-semibold tracking-tight hover:text-accent sm:text-3xl"
-        >
-          {tx(course.data?.course?.title)}
-        </Link>
+        {guarded ? (
+          <h2 className="min-w-0 text-2xl font-semibold tracking-tight sm:text-3xl">{tx(course.data?.course?.title)}</h2>
+        ) : (
+          <Link
+            to="/$subject/progress"
+            params={{ subject: subjectId }}
+            className="block min-w-0 text-2xl font-semibold tracking-tight hover:text-accent sm:text-3xl"
+          >
+            {tx(course.data?.course?.title)}
+          </Link>
+        )}
         <div className="justify-self-center lg:hidden">
           <TodayRing xp={xp} size={44} stroke={5} />
         </div>
-        <CourseBar stats={stats} courseId={d.courseId} />
+        <CourseBar stats={stats} courseId={d.courseId} learnerId={learnerId} />
         <span className="justify-self-center text-xs text-muted tabular-nums lg:hidden">{m.xpToday(xp.today)}</span>
       </div>
 
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0 space-y-6">
+          {notes}
           <Promoted d={d} />
-          <PlacementReport d={d} />
-          <StartEarlier d={d} />
+          <PlacementReport d={d} learnerId={learnerId || undefined} />
+          <StartEarlier d={d} learnerId={learnerId || undefined} />
           <CourseDone d={d} />
           <section className="space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
@@ -314,7 +350,9 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                     task={d.active.task}
                     primary
                     action={m.resume}
-                    onStart={() => navigate({ to: "/session/$sessionId", params: { sessionId: d.active!.id } })}
+                    {...(!guarded && {
+                      onStart: () => navigate({ to: "/session/$sessionId", params: { sessionId: d.active!.id } }),
+                    })}
                   />
                 </li>
               )}
@@ -331,10 +369,10 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                     task={task}
                     primary={!d.active && i === 0}
                     // After a task in progress, the next ones wait for it: starting one would resume it.
-                    {...(!d.active && { action: m.start, onStart: () => start.mutate(task) })}
+                    {...(!d.active && !guarded && { action: m.start, onStart: () => start.mutate(task) })}
                     busy={start.isPending}
                     extra={
-                      !d.active && task.kind.case === "diagnostic" ? (
+                      !d.active && !guarded && task.kind.case === "diagnostic" ? (
                         <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
                           {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
                         </Button>
@@ -349,17 +387,18 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                 </li>
               )}
             </ol>
-            <RecentSteps courseId={courseId} subject={subjectId} />
+            <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} />
           </section>
-          <EssaysCard essays={d.essays} />
-          <ConversationsCard courseId={courseId} subjectId={subjectId} />
+          {/* A learner's essays and conversations open their answers, which stay theirs. */}
+          {!guarded && <EssaysCard essays={d.essays} />}
+          {!guarded && <ConversationsCard courseId={courseId} subjectId={subjectId} />}
         </div>
 
         <aside className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-1">
           <EarnedCard xp={xp} />
-          <GoalsCard d={d} />
-          <ForecastCard d={d} />
-          <LeagueSummary />
+          <GoalsCard d={d} learnerId={learnerId || undefined} />
+          <ForecastCard d={d} learnerId={learnerId || undefined} />
+          {!guarded && <LeagueSummary />}
         </aside>
       </div>
     </div>

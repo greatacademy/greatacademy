@@ -1,25 +1,24 @@
 import type { FinishedSession, Task } from "@ga/proto/learning/v1/learning_pb";
-import { ArrowLeft, CheckCircle, Warning, XCircle } from "@phosphor-icons/react";
+import { ArrowLeft, BookOpen, ChartLineUp, CheckCircle, PlayCircle, Warning, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 
 import { ChooseCourse } from "../../components/ChooseCourse.tsx";
-import { percentLearned, ShadedBar } from "../../components/CourseBar.tsx";
+import { CourseView } from "../../components/CourseView.tsx";
+import { LearnDashboard } from "../../components/LearnDashboard.tsx";
 import { LearnerPrivacy } from "../../components/LearnerPrivacy.tsx";
 import { ActiveLine, signText } from "../../components/LearnerStatus.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
-import { CourseDone, PlacementReport, StartEarlier, usePromotion } from "../../components/PlacementReport.tsx";
-import { ForecastCard, GoalsCard, StartOverCard } from "../../components/SubjectDecisions.tsx";
-import { legendCounts, TopicLegend, TopicMap } from "../../components/TopicMap.tsx";
+import { ProgressView } from "../../components/ProgressView.tsx";
 import { Button, buttonClass, Card, Spinner } from "../../components/ui.tsx";
 import { useAccess } from "../../lib/access.ts";
 import { useBillingText } from "../../lib/billing-text.ts";
-import { signsOf, stuckLessons } from "../../lib/guardian.ts";
+import { historyKey, signsOf, stuckLessons } from "../../lib/guardian.ts";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
-import { account, catalog, learning, privacy, timeZone } from "../../lib/rpc.ts";
+import { account, learning, privacy, timeZone } from "../../lib/rpc.ts";
 import { SubjectMark, useCatalog } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/guardian/$learnerId")({ component: GuardedLearner });
@@ -56,29 +55,23 @@ function daysOf(sessions: readonly FinishedSession[], locale: string) {
   return days;
 }
 
-/** Activity shows what the learner will do next and what they did, day by day. Sessions are not opened: their answers stay the learner's. */
-function Activity({ learnerId, courseId }: { learnerId: string; courseId: string }) {
-  const { m, locale } = useI18n();
-  const label = useTaskLabel();
-  const dash = useQuery({
-    queryKey: ["guarded", learnerId, "dashboard", courseId],
-    queryFn: () => learning.getDashboard({ courseId, timeZone: timeZone(), learnerId }),
-    staleTime: 0,
-  });
-  const history = useQuery({
-    queryKey: ["guarded", learnerId, "history", courseId],
+/** useGuardedHistory reads a followed learner's finished tasks in a course, newest first. */
+function useGuardedHistory(learnerId: string, courseId: string) {
+  return useQuery({
+    queryKey: historyKey(courseId, learnerId),
     queryFn: () => learning.listSessions({ courseId, learnerId }),
     staleTime: 0,
   });
-  if (dash.isPending || history.isPending) return <Spinner label={m.loading} />;
-  if (dash.isError) return <LoadError error={dash.error} onRetry={() => dash.refetch()} />;
-  if (history.isError) return <LoadError error={history.error} onRetry={() => history.refetch()} />;
-  const time = new Intl.DateTimeFormat(locale, { timeStyle: "short" });
-  const coming = dash.data.active?.task ? [dash.data.active.task] : dash.data.tasks;
-  const stuck = stuckLessons(history.data.sessions);
-  const days = daysOf(history.data.sessions, locale);
+}
+
+/** StuckNotes warn of the lessons the learner failed again and again, above their path. */
+function StuckNotes({ learnerId, courseId }: { learnerId: string; courseId: string }) {
+  const { m } = useI18n();
+  const history = useGuardedHistory(learnerId, courseId);
+  const stuck = stuckLessons(history.data?.sessions ?? []);
+  if (stuck.length === 0) return null;
   return (
-    <div className="space-y-6">
+    <div className="space-y-3">
       {stuck.map((s) => (
         <Card key={s.session.id} className="flex gap-3 border-warn/40 bg-warn-soft p-4 text-sm">
           <Warning size={20} className="shrink-0 text-warn" />
@@ -90,27 +83,26 @@ function Activity({ learnerId, courseId }: { learnerId: string; courseId: string
           </div>
         </Card>
       ))}
-      {coming.length > 0 && (
-        <section className="space-y-2">
-          <h2 className="text-sm font-medium text-muted">{dash.data.active ? m.workingOn : m.nextUp}</h2>
-          <ul className="divide-y divide-line rounded-2xl border border-line bg-surface text-sm">
-            {coming.map((t, i) => (
-              // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
-              <li key={i} className="flex items-center gap-3 px-4 py-3">
-                <span className="w-16 shrink-0 text-xs text-muted">{label(t)}</span>
-                <span className="min-w-0 flex-1 truncate font-medium">
-                  <TaskName task={t} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {days.length === 0 && <p className="text-sm text-muted">{m.noActivity}</p>}
+    </div>
+  );
+}
+
+/** GuardedHistory is what the learner did, day by day. Sessions are not opened: their answers stay the learner's. */
+function GuardedHistory({ learnerId, courseId }: { learnerId: string; courseId: string }) {
+  const { m, locale } = useI18n();
+  const label = useTaskLabel();
+  const history = useGuardedHistory(learnerId, courseId);
+  if (history.isPending) return <Spinner label={m.loading} />;
+  if (history.isError) return <LoadError error={history.error} onRetry={() => history.refetch()} />;
+  const time = new Intl.DateTimeFormat(locale, { timeStyle: "short" });
+  const days = daysOf(history.data.sessions, locale);
+  if (days.length === 0) return <p className="text-sm text-muted">{m.noActivity}</p>;
+  return (
+    <div className="space-y-6">
       {days.map((day) => (
         <section key={day.label} className="space-y-2">
           <div className="flex items-baseline justify-between gap-3 text-sm">
-            <h2 className="font-medium">{day.label}</h2>
+            <h3 className="font-medium">{day.label}</h3>
             <span className="text-muted">{day.xp} XP</span>
           </div>
           <ul className="divide-y divide-line rounded-2xl border border-line bg-surface text-sm">
@@ -142,62 +134,14 @@ function Activity({ learnerId, courseId }: { learnerId: string; courseId: string
   );
 }
 
-function CourseProgress({ learnerId, courseId }: { learnerId: string; courseId: string }) {
-  const { m } = useI18n();
-  const course = useQuery({ queryKey: ["course", courseId], queryFn: () => catalog.getCourse({ courseId }) });
-  const progress = useQuery({
-    queryKey: ["guarded", learnerId, "progress", courseId],
-    queryFn: () => learning.getCourseProgress({ courseId, learnerId }),
-    staleTime: 0,
-  });
-  if (course.isPending || progress.isPending) return <Spinner label={m.loading} />;
-  if (course.isError) return <LoadError error={course.error} onRetry={() => course.refetch()} />;
-  if (progress.isError) return <LoadError error={progress.error} onRetry={() => progress.refetch()} />;
-  if (!course.data.course) return null;
-  return (
-    <div className="space-y-4">
-      <TopicLegend counts={legendCounts(progress.data.topics)} />
-      <TopicMap course={course.data.course} topics={progress.data.topics} />
-    </div>
-  );
-}
+/** GuardedPage names the learner's pages of a subject, as the learner's own navigation does. */
+type GuardedPage = "learn" | "progress" | "course";
 
-/** useGuardedDashboard reads the learner's dashboard of a course, which carries the subject's decisions. */
-function useGuardedDashboard(learnerId: string, courseId: string) {
-  return useQuery({
-    queryKey: ["guarded", learnerId, "dashboard", courseId],
-    queryFn: () => learning.getDashboard({ courseId, timeZone: timeZone(), learnerId }),
-    staleTime: 0,
-  });
-}
-
-/** GuardedReport shows the learner's diagnostic report or finished course, for the guardian to answer. */
-function GuardedReport({ learnerId, courseId }: { learnerId: string; courseId: string }) {
-  const dash = useGuardedDashboard(learnerId, courseId);
-  const moved = usePromotion(dash.data, courseId);
-  if (!dash.data || moved) return null;
-  return (
-    <>
-      <PlacementReport d={dash.data} learnerId={learnerId} />
-      <StartEarlier d={dash.data} learnerId={learnerId} />
-      <CourseDone d={dash.data} />
-    </>
-  );
-}
-
-/** GuardedDecisions are the subject's goals, end date and starting over, which the guardian decides (docs/experience.md §5). */
-function GuardedDecisions({ learnerId, courseId }: { learnerId: string; courseId: string }) {
-  const dash = useGuardedDashboard(learnerId, courseId);
-  if (!dash.data) return null;
-  return (
-    <>
-      <GoalsCard d={dash.data} learnerId={learnerId} />
-      <ForecastCard d={dash.data} learnerId={learnerId} />
-      <StartOverCard d={dash.data} learnerId={learnerId} />
-    </>
-  );
-}
-
+/**
+ * GuardedLearner is a followed learner's page (docs/experience.md §5): the same subject switcher as the learner's, and
+ * their Learn, Progress and Course pages read-only, with the subject's decisions the guardian's to make. It opens on the
+ * subject most recently worked in (§6).
+ */
 function GuardedLearner() {
   const { learnerId } = Route.useParams();
   const { m, tx } = useI18n();
@@ -208,9 +152,8 @@ function GuardedLearner() {
   const qc = useQueryClient();
   const consents = useQuery({ queryKey: ["consents", learnerId], queryFn: () => privacy.listConsents({ learnerId }), enabled: !!session });
   const [picked, setPicked] = useState<string>();
-  const [tab, setTab] = useState<"activity" | "progress">("activity");
+  const [page, setPage] = useState<GuardedPage>("learn");
   const [confirming, setConfirming] = useState(false);
-  const [changing, setChanging] = useState(false);
   const detail = useQuery({
     queryKey: ["guarded", learnerId],
     queryFn: () => account.getGuardedLearner({ learnerId, timeZone: timeZone() }),
@@ -236,11 +179,13 @@ function GuardedLearner() {
   const subject = subjects.find((s) => s.id === (picked ?? learner.enrollments[0]?.subjectId)) ?? subjects[0];
   const current = learner.enrollments.find((e) => e.subjectId === subject?.id);
   const courseId = current?.courseId;
-  const titleOf = (id: string) => tx(list.data.courses.find((c) => c.id === id)?.title);
   const signs = signsOf(learner, Date.now());
-  const segment = (active: boolean) =>
-    `rounded-lg px-3 py-1.5 text-sm font-medium transition ${active ? "bg-subject-soft text-on-subject-soft" : "text-muted hover:text-ink"}`;
   const subjectTab = "-mb-px flex items-center gap-2 border-b-2 px-1 pb-2.5 text-sm font-medium transition";
+  const pages: { id: GuardedPage; label: string; icon: ReactNode }[] = [
+    { id: "learn", label: m.navLearn, icon: <PlayCircle size={18} weight={page === "learn" ? "fill" : "regular"} /> },
+    { id: "progress", label: m.navProgress, icon: <ChartLineUp size={18} weight={page === "progress" ? "fill" : "regular"} /> },
+    { id: "course", label: m.navCourse, icon: <BookOpen size={18} weight={page === "course" ? "fill" : "regular"} /> },
+  ];
 
   return (
     <div className="space-y-6">
@@ -276,10 +221,7 @@ function GuardedLearner() {
               type="button"
               data-subject={s.id}
               aria-pressed={s.id === subject?.id}
-              onClick={() => {
-                setPicked(s.id);
-                setChanging(false);
-              }}
+              onClick={() => setPicked(s.id)}
               className={`${subjectTab} ${s.id === subject?.id ? "border-subject text-ink" : "border-transparent text-muted hover:text-ink"}`}
             >
               <SubjectMark subject={s} size={22} />
@@ -289,96 +231,70 @@ function GuardedLearner() {
         </nav>
       )}
 
-      <div data-subject={subject?.id} className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <div className="min-w-0 space-y-4">
-          {(!courseId || changing) && (
-            <div className="space-y-3">
-              <div className="flex items-center justify-between gap-3">
-                <h2 className="text-lg font-semibold">{courseId ? m.changeCourse : m.chooseForChild(learner.name)}</h2>
-                {changing && (
-                  <Button variant="ghost" onClick={() => setChanging(false)}>
-                    {m.cancel}
-                  </Button>
-                )}
-              </div>
-              <p className="text-sm text-muted">{courseId ? m.changeCourseWhen : m.chooseForChildBody}</p>
-              <ChooseCourse learnerId={learnerId} subject={subject?.id} current={courseId} onChosen={() => setChanging(false)} />
-            </div>
-          )}
-          {courseId && !changing && (
-            <>
-              <GuardedReport learnerId={learnerId} courseId={courseId} />
-              <div className="flex gap-1">
+      <div data-subject={subject?.id} className="space-y-6">
+        {!courseId || !subject ? (
+          <div className="space-y-3">
+            <h2 className="text-lg font-semibold">{m.chooseForChild(learner.name)}</h2>
+            <p className="text-sm text-muted">{m.chooseForChildBody}</p>
+            <ChooseCourse learnerId={learnerId} subject={subject?.id} />
+          </div>
+        ) : (
+          <>
+            <nav className="flex gap-1" aria-label={tx(subject.title)}>
+              {pages.map((p) => (
                 <button
+                  key={p.id}
                   type="button"
-                  aria-pressed={tab === "activity"}
-                  className={segment(tab === "activity")}
-                  onClick={() => setTab("activity")}
+                  aria-pressed={page === p.id}
+                  onClick={() => setPage(p.id)}
+                  className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${page === p.id ? "bg-subject-soft text-on-subject-soft" : "text-muted hover:text-ink"}`}
                 >
-                  {m.activity}
+                  {p.icon} {p.label}
                 </button>
-                <button
-                  type="button"
-                  aria-pressed={tab === "progress"}
-                  className={segment(tab === "progress")}
-                  onClick={() => setTab("progress")}
-                >
-                  {m.progress}
-                </button>
-              </div>
-              {tab === "activity" ? (
-                <Activity learnerId={learnerId} courseId={courseId} />
-              ) : (
-                <CourseProgress learnerId={learnerId} courseId={courseId} />
-              )}
-            </>
-          )}
-        </div>
+              ))}
+            </nav>
+            {page === "learn" && (
+              <LearnDashboard
+                courseId={courseId}
+                subjectId={subject.id}
+                learnerId={learnerId}
+                notes={<StuckNotes learnerId={learnerId} courseId={courseId} />}
+              />
+            )}
+            {page === "progress" && (
+              <ProgressView
+                courseId={courseId}
+                subjectId={subject.id}
+                learnerId={learnerId}
+                history={<GuardedHistory learnerId={learnerId} courseId={courseId} />}
+              />
+            )}
+            {page === "course" && (
+              <CourseView place={{ subject, enrollment: current }} learnerId={learnerId} onChosen={() => setPage("learn")} />
+            )}
+          </>
+        )}
+      </div>
 
-        <aside className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-          {current && (
-            <Card className="space-y-3 p-5">
-              <div className="text-sm text-muted">{m.currentCourse}</div>
-              <div className="flex justify-between gap-3 font-medium">
-                <span className="min-w-0">{titleOf(current.courseId)}</span>
-                <span className="shrink-0 text-muted">{current?.stats ? percentLearned(current.stats) : 0}%</span>
-              </div>
-              {current.stats && <ShadedBar stats={current.stats} />}
-              <div className="text-xs text-muted">
-                {current.stats?.learned ?? 0} / {current.stats?.total ?? 0} {m.topics}
-              </div>
-              {current.stats?.due ? (
-                <div className="text-xs text-warn">
-                  {m.due}: {current.stats.due}
-                </div>
-              ) : null}
-              {!changing && (
-                <Button variant="ghost" className="-ml-4" onClick={() => setChanging(true)}>
-                  {m.changeCourse}
-                </Button>
-              )}
-            </Card>
-          )}
-          {courseId && <GuardedDecisions learnerId={learnerId} courseId={courseId} />}
-          <LearnerPrivacy learnerId={learnerId} name={learner.name} />
-          {consents.data?.managed ? null : confirming ? (
-            <Card className="space-y-3 p-5 text-sm">
-              <p>{m.stopFollowingConfirm(learner.name)}</p>
-              <div className="flex flex-wrap gap-2">
-                <Button variant="secondary" onClick={() => remove.mutate()} disabled={remove.isPending}>
-                  {m.stopFollowing}
-                </Button>
-                <Button variant="ghost" onClick={() => setConfirming(false)}>
-                  {m.keepFollowing}
-                </Button>
-              </div>
-            </Card>
-          ) : (
-            <Button variant="ghost" className="justify-self-start" onClick={() => setConfirming(true)}>
-              {m.stopFollowing}
-            </Button>
-          )}
-        </aside>
+      <div className="grid items-start gap-4 border-t border-line pt-6 sm:grid-cols-2">
+        <LearnerPrivacy learnerId={learnerId} name={learner.name} />
+        {consents.data?.managed ? null : confirming ? (
+          <Card className="space-y-3 p-5 text-sm">
+            <p>{m.stopFollowingConfirm(learner.name)}</p>
+            <div className="flex flex-wrap gap-2">
+              <Button variant="secondary" onClick={() => remove.mutate()} disabled={remove.isPending}>
+                {m.stopFollowing}
+              </Button>
+              <Button variant="ghost" onClick={() => setConfirming(false)}>
+                {m.keepFollowing}
+              </Button>
+            </div>
+          </Card>
+        ) : (
+          <Button variant="ghost" className="justify-self-start" onClick={() => setConfirming(true)}>
+            {m.stopFollowing}
+          </Button>
+        )}
       </div>
     </div>
   );

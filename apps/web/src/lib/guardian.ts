@@ -48,3 +48,18 @@ export function stuckLessons(sessions: readonly FinishedSession[]): Stuck[] {
   }
   return [...streaks.entries()].filter(([, s]) => s.times >= 2).map(([, s]) => s);
 }
+
+/** dashboardKey is the query key of a course's dashboard, the caller's or, with learnerId, a followed learner's. */
+export function dashboardKey(courseId: string, learnerId = ""): string[] {
+  return learnerId ? ["guarded", learnerId, "dashboard", courseId] : ["dashboard", courseId];
+}
+
+/** progressKey is the query key of the progress in a course, the caller's or, with learnerId, a followed learner's. */
+export function progressKey(courseId: string, learnerId = ""): string[] {
+  return learnerId ? ["guarded", learnerId, "progress", courseId] : ["progress", courseId];
+}
+
+/** historyKey is the query key of the finished tasks of a course, the caller's or, with learnerId, a followed learner's. */
+export function historyKey(courseId: string, learnerId = ""): string[] {
+  return learnerId ? ["guarded", learnerId, "history", courseId] : ["history", courseId];
+}

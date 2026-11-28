@@ -44,11 +44,22 @@ export const percentLearned = (s: Shaded) => (s.total > 0 ? Math.floor((s.learne
  * leaves the layout as it is: the course sequence as tabs, and for the course picked, how many topics have each shade
  * and its units numbered with their own bars, with the way to its knowledge graph.
  */
-export function CourseBar({ stats, courseId, className = "" }: { stats: CourseStats; courseId: string; className?: string }) {
+export function CourseBar({
+  stats,
+  courseId,
+  learnerId = "",
+  className = "",
+}: {
+  stats: CourseStats;
+  courseId: string;
+  /** learnerId shows a followed learner's courses. */
+  learnerId?: string;
+  className?: string;
+}) {
   const { m } = useI18n();
   const [open, setOpen] = useState(false);
   const [picked, setPicked] = useState<string>();
-  const sequence = useCourseSequence(courseId, open);
+  const sequence = useCourseSequence(courseId, open, learnerId);
   const courses = sequence.data?.courses ?? [];
   const shown = courses.find((c) => c.courseId === (picked ?? courseId)) ?? courses.find((c) => c.courseId === courseId);
   return (
@@ -74,7 +85,7 @@ export function CourseBar({ stats, courseId, className = "" }: { stats: CourseSt
               )}
               {shown?.stats && <ShadeCounts stats={shown.stats} />}
               {shown && <UnitList course={shown} />}
-              {shown && <TopicGraphButton courseId={shown.courseId} />}
+              {shown && <TopicGraphButton courseId={shown.courseId} learnerId={learnerId} />}
             </Popover.Popup>
           </Popover.Positioner>
         </Popover.Portal>
