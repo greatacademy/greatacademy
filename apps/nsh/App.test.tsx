@@ -795,7 +795,7 @@ test("shows the progress map and the history of a course from Progress", async (
   await app.press("label:Learned 1");
   expect(app.texts()).not.toContain(note);
   await app.press("text:History");
-  await app.waitFor("text:10 of 10 XP");
+  await app.waitFor("text:10/10 XP");
   expect(app.texts()).toContain("3 of 3 correct");
   expect(app.texts()).toContain("10 XP");
 });

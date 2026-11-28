@@ -171,7 +171,9 @@ function RecentSteps(props: { courseId: string; visible: () => boolean }) {
                   <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
                     <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
                     <If when={session().task?.kind.case !== "diagnostic"}>
-                      <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${session().xp} XP`}</Text>
+                      <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>
+                        {session().fullXp > 0 ? m().earnedOf(session().xp, session().fullXp) : `${session().xp} XP`}
+                      </Text>
                     </If>
                   </View>
                 </PathRow>
