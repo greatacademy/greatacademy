@@ -1587,4 +1587,398 @@ export const SIGNS = `
 = 早上十点 | 星期六、星期日　早上十点
 - 早上九点 ~other
 - 下午四点 ~other
+
+# 游泳池
+开放时间：下午两点到晚上八点
+请先洗一洗再下水
+小朋友要有大人陪着
+?1 游泳池下午几点开放？ | At what time does the pool open in the afternoon?
+= 两点 | 下午两点
+- 八点 ~other
+- 一点 ~unsaid
+?1 下水以前要做什么？ | What must one do before getting in?
+= 洗一洗 | 请先洗一洗再下水
+- 吃东西 ~unsaid
+- 睡觉 ~unsaid
+?1 小朋友要和谁一起来？ | With whom must children come?
+= 大人 | 小朋友要有大人陪着
+- 同学 ~unsaid
+- 小狗 ~unsaid
+
+# 医院
+请先在一楼拿号
+看病请到二楼
+不要大声说话
+?1 看病要到几楼？ | To which floor does one go to see a doctor?
+= 二楼 | 看病请到二楼
+- 一楼 ~unsaid
+- 三楼 ~unsaid
+?1 看病以前要先做什么？ | What does one do before seeing the doctor?
+= 在一楼拿号 | 请先在一楼拿号
+- 回家 ~unsaid
+- 买药 ~unsaid
+?1 在医院里不能做什么？ | What must one not do in the hospital?
+= 大声说话 | 不要大声说话
+- 小声说话 ~opposite
+- 拿号 ~other
+
+# 饼干
+做好的日子：九月一日
+放在干的地方
+打开以后要早点吃完
+?1 这包饼干是哪天做的？ | On what day were these biscuits made?
+= 九月一日 | 做好的日子：九月一日
+- 一月九日 ~unsaid
+- 九月十日 ~unsaid
+?1 饼干要放在哪里？ | Where are the biscuits kept?
+= 干的地方 | 放在干的地方
+- 水里 ~opposite
+- 冰箱里 ~unsaid
+?1 饼干打开以后要怎么样？ | What should one do once the packet is open?
+= 早点吃完 | 打开以后要早点吃完
+- 放很久再吃 ~opposite
+- 送给别人 ~unsaid
+
+# 电影院
+放电影的时候请不要大声说话
+请把手机关上
+请不要站起来走来走去
+?1 看电影的时候手机要怎么样？ | What happens to phones during the film?
+= 关上 | 请把手机关上
+- 打开 ~opposite
+- 放在门口 ~unsaid
+?1 放电影的时候不能做什么？ | What must one not do while the film is on?
+= 大声说话 | 放电影的时候请不要大声说话
+- 看电影 ~opposite
+- 坐着 ~unsaid
+?1 看电影的时候还不能做什么？ | What else must one not do during the film?
+= 站起来走来走去 | 请不要站起来走来走去
+- 坐着看 ~opposite
+- 吃东西 ~unsaid
+
+# 教室里
+请把书放好
+走的时候请关上门
+不要在教室里跑
+?1 书要怎么样？ | What should one do with the books?
+= 放好 | 请把书放好
+- 带回家 ~unsaid
+- 放在地上 ~unsaid
+?1 走的时候要做什么？ | What should one do on leaving?
+= 关上门 | 走的时候请关上门
+- 打开门 ~opposite
+- 关上窗 ~unsaid
+?1 在教室里不能做什么？ | What must one not do in the classroom?
+= 跑 | 不要在教室里跑
+- 慢慢走 ~opposite
+- 看书 ~unsaid
+
+# 商店
+早上八点开门
+晚上九点关门
+买东西请到门口给钱
+?1 商店早上几点开门？ | At what time does the shop open in the morning?
+= 八点 | 早上八点开门
+- 九点 ~other
+- 七点 ~unsaid
+?1 商店晚上几点关门？ | At what time does the shop close at night?
+= 九点 | 晚上九点关门
+- 八点 ~other
+- 十点 ~unsaid
+?1 买了东西要到哪里给钱？ | Where does one pay?
+= 门口 | 买东西请到门口给钱
+- 楼上 ~unsaid
+- 后边 ~unsaid
+
+# 火车站
+进站请先买票
+三号口去北京
+四号口去上海
+?1 进站以前要做什么？ | What must one do before going in?
+= 买票 | 进站请先买票
+- 上车 ~unsaid
+- 吃饭 ~unsaid
+?1 去北京要走几号口？ | Which gate is for Beijing?
+= 三号口 | 三号口去北京
+- 四号口 ~other
+- 一号口 ~unsaid
+?1 四号口去哪里？ | Where does gate four go?
+= 上海 | 四号口去上海
+- 北京 ~other
+- 南京 ~unsaid
+
+# 药盒
+一天吃三次
+一次吃两片
+吃饭以后再吃
+?1 这个药一天吃几次？ | How many times a day is it taken?
+= 三次 | 一天吃三次
+- 两次 ~other
+- 一次 ~unsaid
+?1 这个药一次吃几片？ | How many tablets a time?
+= 两片 | 一次吃两片
+- 三片 ~other
+- 一片 ~unsaid
+?1 什么时候吃这个药？ | When is the medicine taken?
+= 吃饭以后 | 吃饭以后再吃
+- 吃饭以前 ~opposite
+- 睡觉以前 ~unsaid
+
+# 饭店门口
+开门时间：中午十一点到晚上十点
+今天有鱼
+请在门口等一等，会有人带您进去
+?1 饭店中午几点开门？ | At what time does the restaurant open at noon?
+= 十一点 | 中午十一点
+- 十点 ~other
+- 十二点 ~unsaid
+?1 今天饭店有什么？ | What does the restaurant have today?
+= 鱼 | 今天有鱼
+- 鸡 ~unsaid
+- 面条 ~unsaid
+?1 来吃饭的人先要做什么？ | What do diners do first?
+= 在门口等一等 | 请在门口等一等
+- 自己进去坐 ~opposite
+- 马上点菜 ~unsaid
+
+# 草地边
+小草在睡觉
+请不要在我身上走
+请把吃完的东西带走
+?1 这块牌子请大家不要做什么？ | What does this sign ask people not to do?
+= 在小草上走 | 请不要在我身上走
+- 看小草 ~opposite
+- 走大路 ~unsaid
+?1 牌子上说小草在做什么？ | What does the sign say the grass is doing?
+= 睡觉 | 小草在睡觉
+- 唱歌 ~unsaid
+- 喝水 ~unsaid
+?1 吃完的东西要怎么办？ | What should one do with what is left from eating?
+= 带走 | 请把吃完的东西带走
+- 放在草地上 ~opposite
+- 送给小草 ~unsaid
+
+# 星期二的课程表
+第一节　数学
+第二节　语文
+第三节　体育
+第四节　语文
+下午第一节　音乐
+?2 第一节是什么课？ | What is the first lesson?
+= 数学 | 第一节　数学
+- 语文 ~other
+- 体育 ~other
+?2 体育课是第几节？ | Which lesson is PE?
+= 第三节 | 第三节　体育
+- 第二节 ~other
+- 第四节 ~other
+?2 下午第一节是什么课？ | What is the first lesson of the afternoon?
+= 音乐 | 下午第一节　音乐
+- 数学 ~other
+- 美术 ~unsaid
+?2 星期二有几节语文课？ | How many Chinese lessons are there on Tuesday?
+≈ 两节 | 第二节　语文 | 第四节　语文
+% 课程表上没有直接写语文课有几节，要自己数。第二节是语文，第四节也是语文，别的几节是数学、体育和音乐。写着语文的有两处，所以星期二有两节语文课。 | The timetable does not say how many Chinese lessons there are; you count them. The second lesson is Chinese, and so is the fourth; the others are maths, PE and music. Chinese stands in two places, so there are two Chinese lessons on Tuesday.
+- 一节 ~part
+- 三节 ~unsaid
+
+# 五月的日历
+五月一日　星期四　劳动节，放假
+五月四日　星期日　去公园
+五月六日　星期二　上学
+?2 劳动节是几月几日？ | What is the date of Labour Day?
+= 五月一日 | 五月一日　星期四　劳动节
+- 五月四日 ~other
+- 五月六日 ~other
+?2 哪一天去公园？ | On which day do we go to the park?
+= 五月四日 | 五月四日　星期日　去公园
+- 五月一日 ~other
+- 五月六日 ~other
+?2 五月六日是星期几？ | What day of the week is the sixth of May?
+= 星期二 | 五月六日　星期二
+- 星期四 ~other
+- 星期日 ~other
+?2 五月六日要做什么？ | What happens on the sixth of May?
+= 上学 | 五月六日　星期二　上学
+- 去公园 ~other
+- 放假 ~other
+
+# 小方一个星期的事
+星期一　学写字
+星期二　去打球
+星期三　学画画
+星期四　去看奶奶
+星期五　和同学去公园
+?2 小方星期几去打球？ | On which day does Xiaofang play ball?
+= 星期二 | 星期二　去打球
+- 星期一 ~other
+- 星期四 ~other
+?2 星期三小方做什么？ | What does Xiaofang do on Wednesday?
+= 学画画 | 星期三　学画画
+- 学写字 ~other
+- 去看奶奶 ~other
+?2 小方哪天去看奶奶？ | On which day does Xiaofang visit Grandma?
+= 星期四 | 星期四　去看奶奶
+- 星期三 ~other
+- 星期五 ~other
+?2 星期五小方和谁去公园？ | With whom does Xiaofang go to the park on Friday?
+= 同学 | 星期五　和同学去公园
+- 奶奶 ~other
+- 妈妈 ~unsaid
+
+# 火车时间
+到北京的车　早上八点开
+到上海的车　中午十二点开
+到南京的车　下午三点开
+?2 到北京的车几点开？ | When does the train to Beijing leave?
+= 早上八点 | 到北京的车　早上八点开
+- 中午十二点 ~other
+- 下午三点 ~other
+?2 中午十二点开的车到哪里？ | Where does the noon train go?
+= 上海 | 到上海的车　中午十二点开
+- 北京 ~other
+- 南京 ~other
+?2 到南京的车几点开？ | When does the train to Nanjing leave?
+= 下午三点 | 到南京的车　下午三点开
+- 早上八点 ~other
+- 下午五点 ~unsaid
+?2 哪一班车开得最早？ | Which train leaves earliest?
+≈ 到北京的车 | 到北京的车　早上八点开
+% 表上没有直接写哪班车最早，要自己比一比。早上八点比中午十二点早，也比下午三点早，所以到北京的车开得最早。 | The table does not say which train is earliest; you compare. Eight in the morning is before noon and before three in the afternoon, so the Beijing train leaves first.
+- 到南京的车 ~opposite
+- 到上海的车 ~other
+
+# 我家的生日
+爸爸　三月十日
+妈妈　七月二日
+我　十一月五日
+?2 妈妈的生日是几月几日？ | When is Mother's birthday?
+= 七月二日 | 妈妈　七月二日
+- 三月十日 ~other
+- 十一月五日 ~other
+?2 谁的生日是三月十日？ | Whose birthday is the tenth of March?
+= 爸爸 | 爸爸　三月十日
+- 妈妈 ~other
+- 我 ~other
+?2 我的生日是几月几日？ | When is my birthday?
+= 十一月五日 | 我　十一月五日
+- 七月二日 ~other
+- 十月五日 ~unsaid
+?2 一年里谁先过生日？ | Whose birthday comes first in the year?
+≈ 爸爸 | 爸爸　三月十日
+% 表上没有直接写谁先过生日，要比一比月份。三月比七月早，也比十一月早，所以爸爸先过生日。 | The table does not say whose birthday comes first; compare the months. March is before July and before November, so Father's comes first.
+- 我 ~opposite
+- 妈妈 ~other
+
+# 一个星期的午饭
+星期一　米饭　鸡
+星期二　面条　鱼
+星期三　米饭　鸡蛋
+星期四　饺子
+?2 星期二的午饭吃什么？ | What is lunch on Tuesday?
+= 面条和鱼 | 星期二　面条　鱼
+- 米饭和鸡 ~other
+- 饺子 ~other
+?2 哪一天吃饺子？ | On which day are there dumplings?
+= 星期四 | 星期四　饺子
+- 星期三 ~other
+- 星期一 ~other
+?2 星期三吃米饭和什么？ | Rice and what on Wednesday?
+= 鸡蛋 | 星期三　米饭　鸡蛋
+- 鸡 ~other
+- 鱼 ~other
+?2 星期一吃什么？ | What is lunch on Monday?
+= 米饭和鸡 | 星期一　米饭　鸡
+- 米饭和鸡蛋 ~other
+- 面条和鱼 ~other
+
+# 小东星期日的时间
+八点　起床
+九点　写作业
+十一点　和爸爸去买东西
+下午三点　去同学家玩
+晚上九点　睡觉
+?2 小东星期日几点起床？ | At what time does Xiaodong get up on Sunday?
+= 八点 | 八点　起床
+- 九点 ~other
+- 十一点 ~other
+?2 九点小东做什么？ | What does Xiaodong do at nine?
+= 写作业 | 九点　写作业
+- 睡觉 ~other
+- 去同学家玩 ~other
+?2 小东和谁去买东西？ | With whom does Xiaodong go shopping?
+= 爸爸 | 十一点　和爸爸去买东西
+- 妈妈 ~unsaid
+- 同学 ~other
+?2 小东下午几点去同学家？ | At what time does Xiaodong go to his classmate's?
+= 下午三点 | 下午三点　去同学家玩
+- 十一点 ~other
+- 晚上九点 ~other
+
+# 星期四的课程表
+第一节　语文
+第二节　语文
+第三节　数学
+第四节　美术
+下午第一节　体育
+?2 美术课是第几节？ | Which lesson is art?
+= 第四节 | 第四节　美术
+- 第三节 ~other
+- 下午第一节 ~other
+?2 第三节是什么课？ | What is the third lesson?
+= 数学 | 第三节　数学
+- 语文 ~other
+- 美术 ~other
+?2 下午第一节是什么课？ | What is the first lesson of the afternoon?
+= 体育 | 下午第一节　体育
+- 美术 ~other
+- 音乐 ~unsaid
+?2 星期四上午第一节和第二节都是什么课？ | What are the first and second lessons on Thursday morning?
+= 语文 | 第一节　语文
+- 数学 ~other
+- 体育 ~other
+
+# 6路公共汽车
+第一班车　早上五点半
+最后一班车　晚上十点
+每十五分钟一班
+?2 第一班车是几点？ | At what time is the first bus?
+= 早上五点半 | 第一班车　早上五点半
+- 晚上十点 ~other
+- 早上六点 ~unsaid
+?2 最后一班车是几点？ | At what time is the last bus?
+= 晚上十点 | 最后一班车　晚上十点
+- 早上五点半 ~other
+- 晚上九点 ~unsaid
+?2 多长时间来一班车？ | How often does a bus come?
+= 十五分钟 | 每十五分钟一班
+- 五分钟 ~unsaid
+- 一个小时 ~unsaid
+?2 早上五点能坐上这路车吗？ | Can one catch this bus at five in the morning?
+≈ 不能，第一班车是五点半 | 第一班车　早上五点半
+% 时刻表上没有写早上五点，要自己推。第一班车是早上五点半，五点比五点半早，那时还没有车，所以坐不上。 | The timetable says nothing about five; you work it out. The first bus is at half past five, and five is earlier, when there is no bus yet, so you cannot catch it.
+- 能 ~opposite
+- 能，每十五分钟一班 ~part
+
+# 游泳课
+星期二　下午四点到五点
+星期六　上午十点到十一点
+每次一个小时
+?2 星期二几点上游泳课？ | When is the swimming lesson on Tuesday?
+= 下午四点 | 星期二　下午四点到五点
+- 上午十点 ~other
+- 下午五点 ~part
+?2 星期六的游泳课几点下课？ | When does Saturday's lesson end?
+= 上午十一点 | 星期六　上午十点到十一点
+- 上午十点 ~part
+- 下午五点 ~other
+?2 每次游泳课上多长时间？ | How long is each lesson?
+= 一个小时 | 每次一个小时
+- 两个小时 ~unsaid
+- 半个小时 ~unsaid
+?2 一个星期有几次游泳课？ | How many lessons are there a week?
+≈ 两次 | 星期二　下午四点到五点 | 星期六　上午十点到十一点
+% 表上没有直接写一个星期有几次课，要自己数。星期二有一次，星期六有一次，一共两次。 | The table does not say how many lessons there are a week; you count. There is one on Tuesday and one on Saturday, two in all.
+- 一次 ~part
+- 三次 ~unsaid
 `;
