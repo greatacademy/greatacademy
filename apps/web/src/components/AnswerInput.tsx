@@ -9,13 +9,18 @@ import { OrderField } from "./OrderField.tsx";
 import { PlotField } from "./PlotField.tsx";
 import { StrokesField } from "./StrokesField.tsx";
 
-/** AnswerInput is the field a problem is answered in, by its kind of input; with feedback it marks the right choice. */
+/**
+ * AnswerInput is the field a problem is answered in, by its kind of input; with feedback it marks the right choice.
+ * `busy` holds it while an answer is being checked without taking its hints away, which go only as the verdict comes,
+ * so that the page moves once.
+ */
 export function AnswerInput({
   problem,
   value,
   onChange,
   onSubmit,
-  disabled,
+  disabled: closed,
+  busy = false,
   feedback,
 }: {
   problem?: ProblemView;
@@ -23,9 +28,11 @@ export function AnswerInput({
   onChange(v: string): void;
   onSubmit(): void;
   disabled: boolean;
+  busy?: boolean;
   feedback?: Feedback;
 }) {
   const { m, tx } = useI18n();
+  const disabled = closed || busy;
   const input = problem?.input?.kind;
   const options = input?.case === "choice" ? input.value.options.length : 0;
 
@@ -91,7 +98,7 @@ export function AnswerInput({
               );
             })}
           </div>
-          {!disabled && <p className="text-xs text-muted">{m.choiceHint}</p>}
+          {!closed && <p className="text-xs text-muted">{m.choiceHint}</p>}
         </div>
       );
     case "order":
@@ -132,7 +139,7 @@ export function AnswerInput({
             </div>
             {input.value.suffix && <Tex tex={input.value.suffix} className="shrink-0 text-xl" />}
           </div>
-          {!disabled && <p className="text-xs text-muted">{m.mathHint}</p>}
+          {!closed && <p className="text-xs text-muted">{m.mathHint}</p>}
         </div>
       );
     default:
@@ -146,7 +153,7 @@ export function AnswerInput({
             onKeyDown={(e) => e.key === "Enter" && onSubmit()}
             className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-lg outline-none focus:border-accent focus:ring-2 focus:ring-accent/25"
           />
-          {input?.case === "text" && input.value.hint && !disabled && <p className="text-xs text-muted">{tx(input.value.hint)}</p>}
+          {input?.case === "text" && input.value.hint && !closed && <p className="text-xs text-muted">{tx(input.value.hint)}</p>}
         </div>
       );
   }

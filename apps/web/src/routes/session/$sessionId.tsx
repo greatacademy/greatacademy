@@ -765,7 +765,8 @@ function QuestionFlow({
           value={pending ? pending.response : response}
           onChange={setResponse}
           onSubmit={send}
-          disabled={answered || submit.isPending}
+          disabled={answered}
+          busy={submit.isPending}
           feedback={pending?.feedback}
         />
         {submit.isError && <ErrorNote message={m.error} />}
