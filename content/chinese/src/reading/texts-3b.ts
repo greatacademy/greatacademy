@@ -273,6 +273,276 @@ export const KEY_SENTENCES_3 = `
 = 树给人果子、木头、阴凉，能保护泥土、让空气清新 | 树的用处可真多。
 - 树能结果子 ~narrow
 - 所有的植物都对人有用，我们要好好保护身边的花草和小树 ~broad
+
+# 下课的操场
+下课铃一响，操场上一下子热闹起来。几个男生在跑道上你追我赶，跑得满头大汗。女生们在树下跳绳，绳子甩得呼呼响。还有几个同学围在一起拍皮球，一边拍一边数着数。老师站在一旁，笑眯眯地看着大家。
+?1 “你追我赶”在这里是什么意思？ | What does 你追我赶 mean here?
+= 大家互相追着跑，比谁跑得快 | 几个男生在跑道上你追我赶
+- 一个人追着另一个人打 ~sense
+- 大家坐在地上不动 ~opposite
+?1 “满头大汗”说明男生们怎么样？ | What does "sweat all over their heads" show?
+= 跑得很用力，很热 | 跑得满头大汗
+- 头上被雨淋湿了 ~literal
+- 他们很害怕 ~sense
+?1 “笑眯眯”说明老师心情怎么样？ | What does 笑眯眯 show about the teacher?
+= 很高兴 | 笑眯眯地看着大家
+- 很生气 ~opposite
+- 眼睛不舒服 ~literal
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 下课铃一响，操场上一下子热闹起来。 | 下课铃一响，操场上一下子热闹起来。
+- 女生们在树下跳绳，绳子甩得呼呼响。 ~example
+- 老师站在一旁，笑眯眯地看着大家。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 下课铃一响，操场上一下子热闹起来。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 同学们跑步、跳绳、拍皮球，操场很热闹 | 操场上一下子热闹起来
+- 女生们在树下跳绳 ~narrow
+- 学校里每个地方都很安静 ~broad
+
+# 奶奶的菜园
+奶奶的菜园里，黄瓜挂在架子上，又细又长。西红柿红红的，像一个个小灯笼。茄子穿着紫色的衣服，躲在叶子下面。小白菜一棵挨着一棵，绿油油的。奶奶的菜园真是一个热闹的大家庭。
+?1 “一棵挨着一棵”说明小白菜长得怎么样？ | What does "one beside another" show about the cabbages?
+= 很多，长得很密 | 小白菜一棵挨着一棵
+- 只有一棵 ~opposite
+- 小白菜在打架 ~literal
+?1 “绿油油”在这里是什么意思？ | What does 绿油油 mean here?
+= 绿得发亮，很好看 | 绿油油的
+- 菜上面有很多油 ~literal
+- 菜快要黄了 ~opposite
+?1 “茄子穿着紫色的衣服”是什么意思？ | What does "the aubergine wears purple clothes" mean?
+= 茄子的皮是紫色的 | 茄子穿着紫色的衣服
+- 奶奶给茄子穿了衣服 ~literal
+- 茄子是绿色的 ~opposite
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 奶奶的菜园真是一个热闹的大家庭。 | 奶奶的菜园真是一个热闹的大家庭。
+- 黄瓜挂在架子上，又细又长。 ~example
+- 西红柿红红的，像一个个小灯笼。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 结尾 | 奶奶的菜园真是一个热闹的大家庭。
+- 开头 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 黄瓜、西红柿、茄子、小白菜都长得很好 | 奶奶的菜园真是一个热闹的大家庭。
+- 茄子躲在叶子下面 ~narrow
+- 村子里家家都种了菜 ~broad
+
+# 勤劳的小蜜蜂
+小蜜蜂是很勤劳的。天刚亮，它们就飞出了家，去花丛里采花粉。它们从这朵花飞到那朵花，一刻也不停。太阳下山了，它们才带着满身的花粉飞回家。一只小蜜蜂一天要飞好多好多路。
+?1 “一刻也不停”是什么意思？ | What does 一刻也不停 mean?
+= 一直在忙，一点儿也不休息 | 一刻也不停
+- 只停了一刻钟 ~literal
+- 一直在睡觉 ~opposite
+?1 “天刚亮”说明蜜蜂什么时候出门？ | What does 天刚亮 say about when the bees leave?
+= 很早，天才亮 | 天刚亮，它们就飞出了家
+- 中午 ~sense
+- 天黑以后 ~opposite
+?1 “满身的花粉”说明了什么？ | What does "covered in pollen" show?
+= 蜜蜂采了很多花粉 | 带着满身的花粉飞回家
+- 蜜蜂生病了 ~sense
+- 蜜蜂一点儿花粉也没采到 ~opposite
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 小蜜蜂是很勤劳的。 | 小蜜蜂是很勤劳的。
+- 太阳下山了，它们才带着满身的花粉飞回家。 ~example
+- 它们从这朵花飞到那朵花，一刻也不停。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 小蜜蜂是很勤劳的。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 蜜蜂从早到晚不停地采花粉 | 小蜜蜂是很勤劳的。
+- 蜜蜂从这朵花飞到那朵花 ~narrow
+- 所有的小动物都很勤劳 ~broad
+
+# 雨中的街道
+下雨了，街上的人们撑起了各种各样的伞。有红的，有蓝的，有花的，像一朵朵移动的大蘑菇。汽车开得慢慢的，车灯亮亮的。小朋友穿着雨衣、雨鞋，踩着地上的小水坑。雨中的街道就像一幅好看的画。
+?1 “各种各样”在这里是什么意思？ | What does 各种各样 mean here?
+= 很多不同的样子 | 撑起了各种各样的伞
+- 只有一种样子 ~opposite
+- 很大很大 ~sense
+?1 “像一朵朵移动的大蘑菇”写的是什么？ | What does "moving mushrooms" describe?
+= 人们打着的伞 | 像一朵朵移动的大蘑菇
+- 地上长出的蘑菇 ~literal
+- 街上的汽车 ~sense
+?1 汽车为什么“开得慢慢的”？ | Why are the cars going slowly?
+≈ 下雨天路滑，看不清 | 下雨了 | 汽车开得慢慢的
+- 汽车坏了 ~unsaid
+- 司机想看风景 ~unsaid
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 雨中的街道就像一幅好看的画。 | 雨中的街道就像一幅好看的画。
+- 汽车开得慢慢的，车灯亮亮的。 ~example
+- 小朋友穿着雨衣、雨鞋，踩着地上的小水坑。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 结尾 | 雨中的街道就像一幅好看的画。
+- 开头 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 雨中的伞、汽车和小朋友，构成了好看的景色 | 雨中的街道就像一幅好看的画。
+- 小朋友踩着小水坑 ~narrow
+- 城里下雨的时候到处都不好看 ~broad
+
+# 能干的妈妈
+我的妈妈很能干。她做的饭菜又香又好吃，我每次都吃得饱饱的。家里的东西坏了，她拿起工具一修就好了。她还会画画，我房间墙上的画都是她画的。邻居们遇到难事，也常常来找妈妈帮忙。
+?1 “能干”在这里是什么意思？ | What does 能干 mean here?
+= 会做很多事，做得又好 | 我的妈妈很能干
+- 力气很大 ~sense
+- 什么也不会做 ~opposite
+?1 “一修就好了”说明妈妈修东西怎么样？ | What does "fixed in no time" show?
+= 修得又快又好 | 她拿起工具一修就好了
+- 修了很久也没修好 ~opposite
+- 修完东西就坏了 ~opposite
+?1 “遇到难事”是什么意思？ | What does 遇到难事 mean?
+= 碰到不好办的事情 | 邻居们遇到难事
+- 碰到好玩的事 ~opposite
+- 走路碰到了墙 ~literal
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 我的妈妈很能干。 | 我的妈妈很能干。
+- 她做的饭菜又香又好吃，我每次都吃得饱饱的。 ~example
+- 她还会画画，我房间墙上的画都是她画的。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 我的妈妈很能干。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 妈妈会做饭、修东西、画画，还帮助邻居 | 我的妈妈很能干。
+- 妈妈的画挂在墙上 ~narrow
+- 所有的妈妈都很能干 ~broad
+
+# 公园的早晨
+早晨的公园里，到处都是锻炼的人。老爷爷在树下打太极拳，动作慢慢的。阿姨们跟着音乐跳舞，跳得整整齐齐。叔叔们沿着小路跑步，一圈又一圈。还有几个小朋友在草地上踢球，笑声传得很远。
+?1 “一圈又一圈”说明叔叔们跑步怎么样？ | What does "lap after lap" show?
+= 跑了很多圈，跑得很久 | 一圈又一圈
+- 只跑了一圈 ~opposite
+- 他们在画圆圈 ~literal
+?1 “整整齐齐”在这里是什么意思？ | What does 整整齐齐 mean here?
+= 大家的动作都一样，很齐 | 跳得整整齐齐
+- 东西摆得很整齐 ~sense
+- 跳得乱七八糟 ~opposite
+?1 “笑声传得很远”说明小朋友怎么样？ | What does "laughter carrying far" show?
+= 玩得很开心 | 笑声传得很远
+- 他们在哭 ~opposite
+- 他们跑到了很远的地方 ~literal
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 早晨的公园里，到处都是锻炼的人。 | 早晨的公园里，到处都是锻炼的人。
+- 老爷爷在树下打太极拳，动作慢慢的。 ~example
+- 叔叔们沿着小路跑步，一圈又一圈。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 早晨的公园里，到处都是锻炼的人。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 老人、阿姨、叔叔和小朋友在公园里锻炼 | 到处都是锻炼的人
+- 阿姨们跟着音乐跳舞 ~narrow
+- 一年四季公园里都有很多花 ~broad
+
+# 小狗豆豆
+豆豆是我家的小狗，它全身白白的，像一团棉花。我放学回家，它老远就跑过来，摇着尾巴围着我转。我写作业的时候，它就静静地趴在我的脚边。晚上我睡觉了，它就守在门口。豆豆真是我的好朋友。
+?1 “像一团棉花”写出了豆豆的什么？ | What does "like a ball of cotton" say about Doudou?
+= 毛白白的、软软的 | 它全身白白的，像一团棉花
+- 豆豆是用棉花做的 ~literal
+- 豆豆全身黑黑的 ~opposite
+?1 “老远就跑过来”说明豆豆怎么样？ | What does "running from far off" show?
+= 很想念“我”，盼着“我”回家 | 它老远就跑过来
+- 豆豆想跑到很远的地方去 ~sense
+- 豆豆不喜欢“我” ~opposite
+?1 “守在门口”是什么意思？ | What does 守在门口 mean?
+= 待在门口看着家 | 它就守在门口
+- 在门口玩球 ~sense
+- 跑出了家门 ~opposite
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 豆豆真是我的好朋友。 | 豆豆真是我的好朋友。
+- 我写作业的时候，它就静静地趴在我的脚边。 ~example
+- 晚上我睡觉了，它就守在门口。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 结尾 | 豆豆真是我的好朋友。
+- 开头 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 豆豆迎“我”回家、陪“我”写作业、晚上看家 | 豆豆真是我的好朋友。
+- 豆豆全身白白的 ~narrow
+- 世界上的小狗都很可爱 ~broad
+
+# 丰收的果园
+秋天到了，果园里一片丰收的景象。苹果挂满了枝头，红得像小朋友的脸。梨子黄澄澄的，把树枝都压弯了。葡萄一串一串的，紫得发亮。果农们提着篮子，忙着采摘，脸上笑开了花。
+?1 “把树枝都压弯了”说明梨子怎么样？ | What does "bending the branches" show about the pears?
+= 结得又多又大 | 把树枝都压弯了
+- 树枝坏了 ~sense
+- 梨子很少 ~opposite
+?1 “脸上笑开了花”是什么意思？ | What does "faces blooming with smiles" mean?
+= 笑得很开心 | 脸上笑开了花
+- 脸上长出了花 ~literal
+- 他们很难过 ~opposite
+?1 “丰收”在这里是什么意思？ | What does 丰收 mean here?
+= 果子结得很多，收成很好 | 果园里一片丰收的景象
+- 果子都掉光了 ~opposite
+- 果园里种了很多花 ~sense
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 秋天到了，果园里一片丰收的景象。 | 秋天到了，果园里一片丰收的景象。
+- 葡萄一串一串的，紫得发亮。 ~example
+- 苹果挂满了枝头，红得像小朋友的脸。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 秋天到了，果园里一片丰收的景象。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 苹果、梨子、葡萄都结满了，果农们忙着采摘 | 果园里一片丰收的景象
+- 果农们提着篮子 ~narrow
+- 秋天到处都在下雨 ~broad
+
+# 我们的教室
+我们的教室干干净净的。地面擦得亮亮的，一点儿纸屑也没有。桌椅排得整整齐齐，像一排排小树。黑板擦得干干净净，窗台上摆着几盆小花。每天放学，值日的同学都会把教室打扫一遍。
+?1 “一点儿纸屑也没有”说明地面怎么样？ | What does "not a scrap of paper" show?
+= 非常干净 | 一点儿纸屑也没有
+- 很脏 ~opposite
+- 地上有很多纸 ~opposite
+?1 “像一排排小树”写出了桌椅的什么？ | What does "like rows of little trees" show?
+= 排得很整齐 | 桌椅排得整整齐齐，像一排排小树
+- 桌椅是用小树做的 ~literal
+- 桌椅放得乱七八糟 ~opposite
+?1 “值日”在这里是什么意思？ | What does 值日 mean here?
+= 轮到这一天打扫教室 | 值日的同学都会把教室打扫一遍
+- 每天都去晒太阳 ~sense
+- 不用打扫 ~opposite
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 我们的教室干干净净的。 | 我们的教室干干净净的。
+- 地面擦得亮亮的，一点儿纸屑也没有。 ~example
+- 窗台上摆着几盆小花。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 开头 | 我们的教室干干净净的。
+- 结尾 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 地面、桌椅、黑板都很干净整齐 | 我们的教室干干净净的。
+- 窗台上摆着小花 ~narrow
+- 学校里每个地方都很干净 ~broad
+
+# 热闹的春节
+春节的时候，家家户户都贴上了红红的对联。大人们忙着包饺子，小孩子穿上了新衣服。到了晚上，一家人围坐在一起吃年夜饭，有说有笑。天上的烟花一朵接一朵地开，把夜空照得亮亮的。春节真是一年里最热闹的日子。
+?1 “家家户户”是什么意思？ | What does 家家户户 mean?
+= 每一家 | 家家户户都贴上了红红的对联
+- 只有一家 ~opposite
+- 很多门 ~literal
+?1 “有说有笑”说明一家人怎么样？ | What does "talking and laughing" show?
+= 很开心，很热闹 | 有说有笑
+- 很安静，没人说话 ~opposite
+- 一家人在吵架 ~sense
+?1 “一朵接一朵地开”写的是什么？ | What does "one after another blooming" describe?
+= 烟花不停地放 | 天上的烟花一朵接一朵地开
+- 地上的花开了 ~literal
+- 只放了一个烟花 ~opposite
+?2 哪一句说出了这一段的主要意思？ | Which sentence sums up the paragraph?
+= 春节真是一年里最热闹的日子。 | 春节真是一年里最热闹的日子。
+- 大人们忙着包饺子，小孩子穿上了新衣服。 ~example
+- 天上的烟花一朵接一朵地开，把夜空照得亮亮的。 ~example
+?2 这一段的关键句在哪里？ | Where is the key sentence?
+= 结尾 | 春节真是一年里最热闹的日子。
+- 开头 ~place
+- 中间 ~place
+?2 这一段围绕关键句写了什么？ | What does the paragraph tell around its key sentence?
+= 贴对联、包饺子、吃年夜饭、放烟花，非常热闹 | 春节真是一年里最热闹的日子。
+- 小孩子穿上了新衣服 ~narrow
+- 一年四季每天都很热闹 ~broad
 `;
 
 /** MAIN_IDEA_3 are the texts of reading-3-main-idea, of two or three paragraphs each. */
@@ -566,6 +836,296 @@ export const MAIN_IDEA_3 = `
 = 只要坚持练习，就能学会本领 | 一个星期后，我终于能松开手，在水里游上一小段了
 - 学游泳一定会喝水 ~detail
 - 学游泳实在太难了，不如早点放弃 ~reversed
+
+# 学骑自行车
+暑假里，爸爸给我买了一辆新自行车，我决定学会骑车。
+刚开始，我一坐上去，车子就歪向一边，我摔了好几次，膝盖都破了。我有点想放弃，爸爸说：“眼睛看前面，脚用力踩。”我照着做，一次又一次地练。
+到了第五天，我终于能自己骑着车在小路上转一圈了。风从耳边吹过，我高兴得大声喊：“我会骑车啦！”
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 爸爸给“我”买了新自行车，“我”决定学骑车 | 我决定学会骑车
+- 那是一辆新自行车 ~narrow
+- “我”学会了骑车 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”学车时摔了很多次，在爸爸的帮助下一次次地练 | 我照着做，一次又一次地练
+- “我”的膝盖摔破了 ~narrow
+- “我”一下子就学会了 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 第五天“我”终于学会了骑车，非常高兴 | 我终于能自己骑着车在小路上转一圈了
+- 风从耳边吹过 ~narrow
+- 爸爸教“我”看前面 ~other
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”不怕摔，坚持练习，终于学会了骑自行车 | 我会骑车啦
+- 爸爸给“我”买了一辆新自行车 ~detail
+- “我”摔了几次就不学了 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 暑假里“我”学骑车，摔了很多次，第五天终于学会了 | 到了第五天
+- “我”的膝盖摔破了，很疼 ~detail
+- 暑假里“我”去海边玩 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 学骑车虽然很难，坚持下去就学会了 | 一次又一次地练
+- 刚开始车子总是歪向一边 ~onepart
+- 爸爸骑车带“我”去公园 ~never
+
+# 一盆小花
+春天，我在花盆里种下了几颗花种子，每天给它浇水，把它放在窗台上晒太阳。
+过了一个星期，土里钻出了几棵小绿芽。我天天去看，小芽一天比一天高，长出了好几片叶子。
+又过了一个月，小花开了，红红的，香香的。妈妈说：“这是你自己种出来的，真了不起。”我看着小花，心里美滋滋的。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= “我”种下花种子，每天照顾它 | 每天给它浇水
+- “我”把花盆放在窗台上 ~narrow
+- 小花开了 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= 种子发了芽，一天天长高 | 小芽一天比一天高
+- 小芽长出了好几片叶子 ~narrow
+- 种子一直没有发芽 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 小花开了，妈妈夸“我”，“我”很高兴 | 我看着小花，心里美滋滋的
+- 小花是红色的 ~narrow
+- “我”去花店买花 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”种下种子，细心照顾，种出了一盆小花 | 这是你自己种出来的
+- 种子一个星期后发了芽 ~detail
+- “我”种的花死了 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= “我”从种下种子到小花开放，一直细心照顾它 | 又过了一个月，小花开了
+- 妈妈说“我”真了不起 ~detail
+- “我”和妈妈去公园看花 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 自己种出一盆小花，“我”觉得很开心 | 心里美滋滋的
+- 小芽从土里钻了出来 ~onepart
+- 窗台上的花被风吹倒了 ~never
+
+# 帮奶奶过马路
+放学的路上，我看见一位老奶奶站在路口，手里提着很重的菜，想过马路又不敢过。
+我走过去，说：“奶奶，我扶您过去吧。”我一手接过她的菜，一手扶着她。等到绿灯亮了，我们慢慢地走过了马路。
+奶奶拉着我的手，说：“好孩子，谢谢你！”我笑着跟奶奶说了再见，觉得今天的天特别蓝。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= “我”看见一位老奶奶不敢过马路 | 想过马路又不敢过
+- 奶奶手里提着很重的菜 ~narrow
+- 奶奶谢谢“我” ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”扶着奶奶，帮她过了马路 | 我们慢慢地走过了马路
+- 绿灯亮了 ~narrow
+- “我”自己跑过了马路 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 奶奶谢谢“我”，“我”心里很高兴 | 觉得今天的天特别蓝
+- 奶奶拉着“我”的手 ~narrow
+- “我”送奶奶回了家 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= 放学路上，“我”扶老奶奶过了马路 | 我一手接过她的菜，一手扶着她
+- 奶奶提着很重的菜 ~detail
+- 奶奶扶着“我”过了马路 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= “我”帮不敢过马路的奶奶过了马路，奶奶谢谢了“我” | 好孩子，谢谢你
+- 那天的天特别蓝 ~detail
+- “我”在路口等妈妈 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 帮助了别人，“我”心里很快乐 | 觉得今天的天特别蓝
+- “我”等到绿灯亮了才走 ~onepart
+- 奶奶送给“我”一些菜 ~never
+
+# 雪地里的上午
+早上起床，我拉开窗帘，外面白茫茫的一片，原来昨天夜里下了一场大雪。
+吃过早饭，我和小伙伴跑到院子里。我们堆了一个大雪人，给它戴上帽子；又打起了雪仗，雪球飞来飞去，大家笑个不停。
+玩了一上午，我的手冻得红红的，可是心里热乎乎的。我真希望天天都下雪。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 早上起来，“我”发现夜里下了大雪 | 原来昨天夜里下了一场大雪
+- “我”拉开了窗帘 ~narrow
+- “我”在院子里堆雪人 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”和小伙伴在雪地里堆雪人、打雪仗 | 我们堆了一个大雪人
+- 雪人戴上了帽子 ~narrow
+- “我”一个人在家看书 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 玩雪很开心，“我”希望天天下雪 | 我真希望天天都下雪
+- “我”的手冻红了 ~narrow
+- “我”生病了 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= 下雪了，“我”和小伙伴在雪地里玩得很开心 | 大家笑个不停
+- 雪人戴着一顶帽子 ~detail
+- 下雪了，“我”不能出去玩，很难过 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 夜里下了大雪，“我”和小伙伴堆雪人、打雪仗，玩得很高兴 | 玩了一上午
+- 吃过早饭，“我”跑到了院子里 ~detail
+- 冬天“我”去爷爷家过年 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 在雪地里玩耍，“我”度过了快乐的一上午 | 心里热乎乎的
+- 雪球飞来飞去 ~onepart
+- 雪下了一个星期 ~never
+
+# 同桌小林
+我的同桌叫小林，她扎着两条小辫子，一笑眼睛就弯成了月牙。
+小林很爱帮助别人。有一次我忘了带铅笔，她马上把自己的铅笔借给我。数学题不会做，她就耐心地讲给我听，一遍不懂讲两遍。
+有一天小林生病没来上学，我觉得身边空空的。第二天她来了，我高兴地对她说：“你回来了真好！”
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 介绍同桌小林的样子 | 我的同桌叫小林
+- 小林扎着两条小辫子 ~narrow
+- 小林借给“我”铅笔 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= 小林很爱帮助别人 | 小林很爱帮助别人
+- 小林借给“我”一支铅笔 ~narrow
+- 小林从来不帮别人 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 小林生病没来，“我”很想她 | 我觉得身边空空的
+- 小林第二天来了 ~narrow
+- 小林转学了 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”的同桌小林爱帮助人，“我”和她是好朋友 | 你回来了真好
+- 小林一笑眼睛就弯成了月牙 ~detail
+- “我”和同桌常常吵架 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 同桌小林爱帮助人，她不在时“我”很想她 | 小林很爱帮助别人
+- 小林借给“我”铅笔 ~detail
+- “我”帮小林讲数学题 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= “我”喜欢爱帮助人的同桌小林 | 我高兴地对她说
+- 小林有一天生病没来上学 ~onepart
+- 小林当上了班长 ~never
+
+# 爸爸的生日
+明天是爸爸的生日，我想给他一个惊喜，可是不知道送什么好。
+我想了很久，决定自己做一张贺卡。我在卡片上画了一个大蛋糕，又写上“祝爸爸生日快乐”，还贴上了我和爸爸的照片。
+第二天，我把贺卡送给爸爸。爸爸看了，把我抱起来，说：“这是我收到的最好的礼物！”
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= “我”想在爸爸生日时给他一个惊喜 | 我想给他一个惊喜
+- 明天是爸爸的生日 ~narrow
+- 爸爸收到了贺卡 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”自己动手给爸爸做了一张贺卡 | 决定自己做一张贺卡
+- 贺卡上画了一个大蛋糕 ~narrow
+- “我”去商店买了一个蛋糕 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 爸爸收到贺卡很高兴 | 这是我收到的最好的礼物
+- 爸爸把“我”抱了起来 ~narrow
+- 爸爸带“我”去吃饭 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”给爸爸做了生日贺卡，爸爸非常喜欢 | 这是我收到的最好的礼物
+- 贺卡上贴着“我”和爸爸的照片 ~detail
+- 爸爸不喜欢“我”送的礼物 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 爸爸生日时，“我”送了亲手做的贺卡，爸爸说是最好的礼物 | 第二天，我把贺卡送给爸爸
+- 贺卡上写着“祝爸爸生日快乐” ~detail
+- 爸爸给“我”过生日 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 亲手做的贺卡让爸爸很感动 | 爸爸看了，把我抱起来
+- “我”想了很久不知道送什么 ~onepart
+- 全家人一起吃蛋糕 ~never
+
+# 我们的植树节
+三月十二日是植树节，老师带我们到学校后面的小山坡上种树。
+我和小明一组。他挖坑，我扶着小树苗，再一起把土填回去，用脚踩实。最后，我们提来一桶水，给小树浇得饱饱的。
+看着一排排小树站在山坡上，我想：过几年，这里就会变成一片绿绿的树林了。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 植树节，老师带“我们”去山坡上种树 | 老师带我们到学校后面的小山坡上种树
+- 三月十二日是植树节 ~narrow
+- 小树长成了树林 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”和小明一起种树、浇水 | 我和小明一组
+- 小明挖了一个坑 ~narrow
+- “我”一个人种了很多树 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= “我”盼着山坡以后变成树林 | 这里就会变成一片绿绿的树林了
+- 山坡上站着一排排小树 ~narrow
+- “我们”在山坡上放风筝 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= 植树节“我们”去山坡上种树，盼着它们长成树林 | 看着一排排小树站在山坡上
+- “我们”提来了一桶水 ~detail
+- 植树节“我们”在教室里上课 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 植树节那天，“我”和小明一起种了树，希望山坡以后变绿 | 我和小明一组
+- 小明挖坑，“我”扶树苗 ~detail
+- “我们”去公园看花 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 植树节种下小树，“我”盼着它们长大 | 过几年，这里就会变成一片绿绿的树林了
+- 用脚把土踩实 ~onepart
+- 山坡上的树被砍了 ~never
+
+# 迷路的小猫
+放学回家，我在楼下看见一只小花猫，它躲在角落里，“喵喵”地叫，好像迷路了。
+我把它抱回家，给它倒了一碗牛奶。然后我写了一张寻猫启事，贴在楼下。
+傍晚，一位阿姨来敲门，说是她家的猫。小花猫一看见阿姨，就扑进了她的怀里。阿姨连声说谢谢，我心里也很高兴。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= “我”在楼下发现了一只迷路的小猫 | 好像迷路了
+- 小猫“喵喵”地叫 ~narrow
+- 阿姨来敲门 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”把小猫抱回家，还贴了寻猫启事 | 我写了一张寻猫启事，贴在楼下
+- “我”给小猫倒了一碗牛奶 ~narrow
+- “我”把小猫赶走了 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 小猫的主人找来了，把小猫接回了家 | 说是她家的猫
+- 阿姨连声说谢谢 ~narrow
+- 小猫留在了“我”家 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”帮迷路的小猫找到了主人 | 小花猫一看见阿姨，就扑进了她的怀里
+- “我”给小猫喝了牛奶 ~detail
+- “我”的小猫丢了，阿姨帮“我”找到了 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= “我”收留了迷路的小猫，贴了启事，帮它回到了主人身边 | 然后我写了一张寻猫启事
+- 小猫躲在楼下的角落里 ~detail
+- “我”在楼下和小猫玩了一下午 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 帮小猫找到主人，“我”很高兴 | 我心里也很高兴
+- 阿姨傍晚来敲门 ~onepart
+- 小猫抓伤了“我” ~never
+
+# 第一次上台
+学校要开联欢会，老师让我上台朗诵一首诗。我又高兴又紧张。
+那几天，我每天放学都在家里练，对着镜子读，读给爸爸妈妈听。可是到了台上，看着下面那么多人，我的腿一直在抖，声音也小了。
+我深深地吸了一口气，想着平时练习的样子，慢慢地读完了。台下响起了掌声，我的脸红了，心里却很开心。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 老师让“我”在联欢会上朗诵诗，“我”又高兴又紧张 | 我又高兴又紧张
+- 学校要开联欢会 ~narrow
+- 台下响起了掌声 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= “我”认真练习，可上了台还是很紧张 | 我的腿一直在抖
+- “我”对着镜子读 ~narrow
+- “我”一点儿也没练习 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= “我”稳住自己读完了诗，得到了掌声 | 台下响起了掌声
+- “我”深深地吸了一口气 ~narrow
+- “我”哭着跑下了台 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= “我”第一次上台朗诵，虽然紧张，还是成功了 | 慢慢地读完了
+- “我”读给爸爸妈妈听 ~detail
+- “我”太紧张了，没有读完诗 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= “我”认真练习，第一次上台朗诵，克服紧张读完了诗 | 想着平时练习的样子
+- 台上的“我”腿一直在抖 ~detail
+- “我”在联欢会上唱了一首歌 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 第一次上台虽然紧张，“我”还是做到了 | 心里却很开心
+- 那几天“我”每天放学都练 ~onepart
+- 老师上台朗诵了一首诗 ~never
+
+# 小区里的图书角
+我们小区里新开了一个图书角，里面放着几百本书，谁都可以来借。
+每天傍晚，图书角里都坐满了人。小朋友看童话，爷爷奶奶看报纸，叔叔阿姨也常常带着孩子来读书。看完的书，大家都会放回原来的地方。
+自从有了图书角，小区里读书的人多了，大家见面也常常聊起看过的书。
+?1 第一段主要写了什么？ | What is the first paragraph mainly about?
+= 小区里新开了一个图书角 | 我们小区里新开了一个图书角
+- 图书角里有几百本书 ~narrow
+- 大家常常聊起看过的书 ~other
+?1 第二段主要写了什么？ | What is the second paragraph mainly about?
+= 每天傍晚很多人来图书角读书 | 每天傍晚，图书角里都坐满了人
+- 爷爷奶奶看报纸 ~narrow
+- 图书角里一个人也没有 ~opposite
+?1 第三段主要写了什么？ | What is the third paragraph mainly about?
+= 有了图书角，小区里读书的人多了 | 小区里读书的人多了
+- 大家见面聊书 ~narrow
+- 图书角关门了 ~unsaid
+?2 这篇短文主要写了什么？ | What is the text mainly about?
+= 小区新开了图书角，大家都爱来读书 | 自从有了图书角，小区里读书的人多了
+- 看完的书要放回原来的地方 ~detail
+- 小区里的人都不喜欢读书 ~reversed
+?2 用一句话说说这篇短文的主要内容，哪一句最好？ | Which one sentence best sums up the text?
+= 小区开了图书角，老老少少都来读书，读书的人多了 | 每天傍晚，图书角里都坐满了人
+- 小朋友在图书角看童话 ~detail
+- 小区里新开了一家商店 ~never
+?2 下面哪一句说出了这篇短文的主要内容？ | Which sentence sums up the text?
+= 图书角让小区里多了读书的人 | 小区里读书的人多了
+- 叔叔阿姨带着孩子来读书 ~onepart
+- 图书角的书都被借光了 ~never
 `;
 
 /** SCIENCE_3 are the texts of popular science of reading-3-science. */
@@ -841,4 +1401,275 @@ export const SCIENCE_3 = `
 = 保护仙人掌，不让动物来咬 | 刺还能保护仙人掌，不让动物来咬它
 - 帮仙人掌从沙子里吸收水分 ~unsaid
 - 让仙人掌开花 ~unsaid
+
+# 叶子为什么是绿的
+春天和夏天，树叶大多是绿色的。这是因为叶子里有一种绿色的东西，叫叶绿素。叶绿素很了不起，它能借着太阳光，把水和空气变成树要吃的“饭”。所以树叶要向着太阳长，太阳光越多，树长得越好。到了秋天，天气变冷，叶绿素少了，叶子就慢慢变黄了。
+?1 叶子里绿色的东西叫什么？ | What is the green stuff in leaves called?
+= 叶绿素 | 叶子里有一种绿色的东西，叫叶绿素
+- 太阳光 ~unsaid
+- 水 ~unsaid
+?1 叶绿素能做什么？ | What can chlorophyll do?
+= 借着太阳光，把水和空气变成树要吃的“饭” | 它能借着太阳光，把水和空气变成树要吃的“饭”
+- 让叶子变黄 ~opposite
+- 把树叶吹落 ~unsaid
+?1 秋天叶子会怎么样？ | What happens to leaves in autumn?
+= 慢慢变黄 | 叶子就慢慢变黄了
+- 变得更绿 ~opposite
+- 长出花来 ~unsaid
+?2 树叶为什么是绿色的？ | Why are leaves green?
+= 叶子里有绿色的叶绿素 | 这是因为叶子里有一种绿色的东西，叫叶绿素
+- 叶子喝了绿色的水 ~unsaid
+- 有人给叶子画上了颜色 ~unsaid
+?2 秋天叶子为什么会变黄？ | Why do leaves turn yellow in autumn?
+= 天气变冷，叶绿素少了 | 到了秋天，天气变冷，叶绿素少了
+- 秋天雨水太多 ~unsaid
+- 太阳光太强了 ~unsaid
+?2 树叶为什么要向着太阳长？ | Why do leaves grow toward the sun?
+= 叶绿素要借着太阳光给树做“饭” | 所以树叶要向着太阳长
+- 叶子怕冷，要晒太阳取暖 ~unsaid
+- 叶子想看太阳 ~unsaid
+
+# 长颈鹿的长脖子
+长颈鹿是世界上最高的动物，它的脖子特别长。长颈鹿爱吃树上的叶子，长长的脖子能让它吃到高处的嫩叶，别的动物都够不着。长颈鹿站得高，看得远，远处有危险，它最先发现，就赶快跑开。不过脖子太长也有麻烦：它喝水的时候，要把两条前腿叉开，才能低下头。
+?1 长颈鹿爱吃什么？ | What do giraffes like to eat?
+= 树上的叶子 | 长颈鹿爱吃树上的叶子
+- 地上的小草 ~unsaid
+- 小鱼 ~unsaid
+?1 长颈鹿喝水的时候要怎么做？ | What must a giraffe do to drink?
+= 把两条前腿叉开，才能低下头 | 要把两条前腿叉开，才能低下头
+- 跳到水里 ~unsaid
+- 抬起头来 ~opposite
+?1 长颈鹿是一种怎样的动物？ | What kind of animal is the giraffe?
+= 世界上最高的动物 | 长颈鹿是世界上最高的动物
+- 世界上最小的动物 ~opposite
+- 跑得最慢的动物 ~unsaid
+?2 长脖子对长颈鹿吃东西有什么好处？ | How does the long neck help it feed?
+= 能吃到高处别的动物够不着的嫩叶 | 长长的脖子能让它吃到高处的嫩叶，别的动物都够不着
+- 能吃到水里的鱼 ~unsaid
+- 能把树推倒 ~unsaid
+?2 为什么长颈鹿能最先发现危险？ | Why does the giraffe spot danger first?
+= 它站得高，看得远 | 长颈鹿站得高，看得远
+- 它的耳朵最大 ~unsaid
+- 它从来不睡觉 ~unsaid
+?2 长脖子给长颈鹿带来了什么麻烦？ | What trouble does the long neck bring?
+= 喝水时要叉开前腿才能低头 | 不过脖子太长也有麻烦
+- 吃不到树上的叶子 ~opposite
+- 看不见远处 ~opposite
+
+# 树的年轮
+把一棵大树砍断，能在树干上看到一圈一圈的线，这就是年轮。树每长一年，就多一圈年轮，所以数一数年轮，就能知道这棵树有多少岁了。年轮还能让我们知道方向：树朝南的一面阳光多，长得快，那边的年轮就宽一些；朝北的一面年轮窄一些。
+?1 年轮在哪里能看到？ | Where can growth rings be seen?
+= 砍断的树干上 | 能在树干上看到一圈一圈的线
+- 树叶上 ~unsaid
+- 树根上 ~unsaid
+?1 树每长一年，年轮会怎么样？ | What happens to the rings each year?
+= 多一圈 | 树每长一年，就多一圈年轮
+- 少一圈 ~opposite
+- 变成别的颜色 ~unsaid
+?1 树朝北的一面年轮怎么样？ | What are the rings like on the north side?
+= 窄一些 | 朝北的一面年轮窄一些
+- 宽一些 ~other
+- 没有年轮 ~unsaid
+?2 为什么数年轮能知道树的年纪？ | Why do rings tell a tree's age?
+= 树每长一年就多一圈年轮 | 树每长一年，就多一圈年轮
+- 树越老叶子越多 ~unsaid
+- 年轮上写着数字 ~unsaid
+?2 为什么朝南一面的年轮宽一些？ | Why are the rings wider on the south side?
+= 那一面阳光多，长得快 | 树朝南的一面阳光多，长得快
+- 那一面雨水少 ~unsaid
+- 那一面风大 ~unsaid
+?2 在树林里迷了路，年轮能帮什么忙？ | How might rings help someone lost in a wood?
+≈ 看年轮的宽窄能分辨南北 | 年轮还能让我们知道方向 | 那边的年轮就宽一些
+- 年轮能告诉我们回家的路有多远 ~unsaid
+- 年轮能发光照路 ~unsaid
+
+# 鱼在水里怎样呼吸
+人用鼻子呼吸，鱼在水里怎么呼吸呢？鱼的头两边各有一个鳃。鱼张开嘴，把水吸进去，水从鳃里流出来。水里有空气，鳃能把水里的空气留下来，鱼就能呼吸了。鱼离开了水，鳃就会干掉，不能呼吸，所以鱼离开水不久就会死。
+?1 鱼用什么呼吸？ | What do fish breathe with?
+= 鳃 | 鱼的头两边各有一个鳃
+- 鼻子 ~opposite
+- 尾巴 ~unsaid
+?1 鳃长在鱼的什么地方？ | Where are the gills?
+= 头的两边 | 鱼的头两边各有一个鳃
+- 尾巴上 ~unsaid
+- 肚子下面 ~unsaid
+?1 水进到鱼身体里以后，从哪里流出来？ | Where does the water leave the fish?
+= 鳃里 | 水从鳃里流出来
+- 尾巴 ~unsaid
+- 眼睛 ~unsaid
+?2 鱼为什么能在水里呼吸？ | Why can fish breathe in water?
+= 鳃能把水里的空气留下来 | 鳃能把水里的空气留下来，鱼就能呼吸了
+- 水里没有空气 ~opposite
+- 鱼不需要空气 ~unsaid
+?2 鱼为什么离开水不久就会死？ | Why do fish soon die out of water?
+= 鳃干了，不能呼吸 | 鱼离开了水，鳃就会干掉，不能呼吸
+- 鱼找不到吃的 ~unsaid
+- 太阳太热了 ~unsaid
+?2 鱼为什么要不停地张嘴？ | Why does a fish keep opening its mouth?
+≈ 把水吸进去，让鳃得到空气 | 鱼张开嘴，把水吸进去 | 鳃能把水里的空气留下来
+- 它在吃东西 ~unsaid
+- 它在唱歌 ~unsaid
+
+# 雨从哪里来
+太阳照在河里、湖里和大海里，水变成看不见的水汽，飞到天上。天上很冷，水汽遇冷变成了小水滴。很多很多小水滴聚在一起，就成了云。小水滴越聚越多，越来越重，云托不住了，它们就落下来，变成了雨。雨落到地上，流进河里、湖里和大海里，又会变成水汽飞上天。
+?1 水汽飞到天上，遇冷会变成什么？ | What does vapour become in the cold sky?
+= 小水滴 | 水汽遇冷变成了小水滴
+- 太阳 ~unsaid
+- 大石头 ~unsaid
+?1 云是怎么形成的？ | How do clouds form?
+= 很多小水滴聚在一起 | 很多很多小水滴聚在一起，就成了云
+- 风吹来的白烟 ~unsaid
+- 天上的棉花 ~unsaid
+?1 雨落到地上以后去了哪里？ | Where does rain go on the ground?
+= 流进河里、湖里和大海里 | 流进河里、湖里和大海里
+- 一直留在地上 ~opposite
+- 飞到了太阳上 ~unsaid
+?2 小水滴为什么会落下来？ | Why do the droplets fall?
+= 越聚越多，越来越重，云托不住了 | 小水滴越聚越多，越来越重，云托不住了
+- 太阳把它们推了下来 ~unsaid
+- 天上太热了 ~opposite
+?2 河里的水为什么会跑到天上去？ | How does river water get into the sky?
+= 太阳照着，水变成水汽飞上了天 | 太阳照在河里、湖里和大海里，水变成看不见的水汽，飞到天上
+- 鸟把水带上了天 ~unsaid
+- 风把河吹到了天上 ~unsaid
+?2 为什么说水是在天和地之间转圈的？ | Why say water circles between sky and earth?
+≈ 水变成水汽上天，又变成雨落下来，一直这样 | 飞到天上 | 变成了雨 | 又会变成水汽飞上天
+- 水只会往下流 ~opposite
+- 天上的水永远不会下来 ~opposite
+
+# 吸铁石
+把吸铁石放在铁钉旁边，铁钉一下子就被吸过去了。可是吸铁石吸不住木头、纸和布。吸铁石两头的力气最大，中间最小。拿两块吸铁石，有时它们紧紧地吸在一起，有时你推我、我推你，怎么也到不了一起，这要看是哪两头碰在一起。
+?1 吸铁石吸不住哪些东西？ | What can a magnet not pick up?
+= 木头、纸和布 | 可是吸铁石吸不住木头、纸和布
+- 铁钉 ~opposite
+- 只有铁 ~unsaid
+?1 吸铁石能吸住什么？ | What can a magnet pick up?
+= 铁钉 | 铁钉一下子就被吸过去了
+- 木头 ~opposite
+- 纸 ~opposite
+?1 吸铁石哪里的力气最大？ | Where is a magnet strongest?
+= 两头 | 吸铁石两头的力气最大
+- 中间 ~opposite
+- 每个地方都一样 ~opposite
+?2 两块吸铁石为什么有时吸在一起，有时推开？ | Why do two magnets sometimes cling and sometimes push apart?
+= 要看是哪两头碰在一起 | 这要看是哪两头碰在一起
+- 要看天气好不好 ~unsaid
+- 要看吸铁石的颜色 ~unsaid
+?2 掉在地上的铁钉，用什么办法捡起来又快又方便？ | What is a quick way to gather dropped nails?
+≈ 用吸铁石把它们吸起来 | 铁钉一下子就被吸过去了 | 把吸铁石放在铁钉旁边
+- 用纸把它们包起来 ~unsaid
+- 用木头去碰它们 ~opposite
+?2 用吸铁石能把掉进米里的小木块找出来吗？ | Could a magnet find a wood chip in rice?
+= 不能，吸铁石吸不住木头 | 可是吸铁石吸不住木头、纸和布
+- 能，吸铁石什么都能吸 ~opposite
+- 能，只要用中间去吸 ~opposite
+
+# 长得飞快的竹子
+竹子是长得最快的植物之一。春天下过雨，竹笋就从土里钻出来，一天能长高几十厘米。为什么竹子长得这么快呢？原来别的树是一年一年慢慢长粗长高，而竹笋生出来的时候，竹子有多少节就已经定好了，以后每一节一起往上长，所以长得特别快。
+?1 竹笋什么时候从土里钻出来？ | When do bamboo shoots come up?
+= 春天下过雨以后 | 春天下过雨，竹笋就从土里钻出来
+- 冬天下雪以后 ~unsaid
+- 秋天刮风以后 ~unsaid
+?1 竹笋一天能长多高？ | How much can a shoot grow in a day?
+= 几十厘米 | 一天能长高几十厘米
+- 几厘米 ~unsaid
+- 几米 ~unsaid
+?1 竹子有多少节是什么时候定好的？ | When is the number of joints fixed?
+= 竹笋生出来的时候 | 竹笋生出来的时候，竹子有多少节就已经定好了
+- 竹子长大以后 ~opposite
+- 竹子开花的时候 ~unsaid
+?2 竹子为什么长得这么快？ | Why does bamboo grow so fast?
+= 每一节一起往上长 | 以后每一节一起往上长，所以长得特别快
+- 竹子喝的水最多 ~unsaid
+- 竹子晚上不睡觉 ~unsaid
+?2 竹子和别的树长高有什么不同？ | How is bamboo's growth unlike other trees?
+= 别的树一年一年慢慢长，竹子是每一节一起长 | 原来别的树是一年一年慢慢长粗长高 | 以后每一节一起往上长
+- 竹子比别的树长得慢 ~opposite
+- 竹子和别的树一样 ~opposite
+?2 为什么竹笋常在下雨以后钻出来？ | Why do shoots come up after rain?
+≈ 下雨后土里水多，竹笋喝饱了水就长出来 | 春天下过雨，竹笋就从土里钻出来
+% 文中说下过雨竹笋就钻出来，雨水让土里有了足够的水 | The text ties the shoots to rain: rain gives the soil the water they need
+- 雨把竹笋从土里冲了出来 ~unsaid
+- 竹笋怕太阳 ~unsaid
+
+# 会跳舞的蜜蜂
+一只蜜蜂找到了很多花，它飞回蜂房，在同伴面前跳起舞来。如果花离得近，它就转着圆圈跳；如果花离得远，它就跳“8”字形的舞，还会摇摆着身体。同伴们看懂了，就按照它跳的舞飞出去，很快就找到了那些花。
+?1 蜜蜂找到花以后做了什么？ | What does the bee do after finding flowers?
+= 飞回蜂房，在同伴面前跳舞 | 它飞回蜂房，在同伴面前跳起舞来
+- 一个人把花粉吃光 ~unsaid
+- 在花上睡觉 ~unsaid
+?1 花离得近的时候，蜜蜂怎么跳？ | How does the bee dance for near flowers?
+= 转着圆圈跳 | 如果花离得近，它就转着圆圈跳
+- 跳“8”字形的舞 ~other
+- 一动不动 ~unsaid
+?1 花离得远的时候，蜜蜂怎么跳？ | How does the bee dance for far flowers?
+= 跳“8”字形的舞，还摇摆身体 | 它就跳“8”字形的舞，还会摇摆着身体
+- 转着圆圈跳 ~other
+- 停下来不跳 ~unsaid
+?2 蜜蜂为什么要跳舞？ | Why does the bee dance?
+≈ 告诉同伴花在哪里 | 同伴们看懂了，就按照它跳的舞飞出去 | 很快就找到了那些花
+- 它太高兴了 ~unsaid
+- 它想让同伴看它好看 ~unsaid
+?2 同伴们是怎样找到花的？ | How do the others find the flowers?
+= 按照它跳的舞飞出去 | 就按照它跳的舞飞出去
+- 跟着香味随便飞 ~unsaid
+- 跟着那只蜜蜂一起飞 ~unsaid
+?2 蜜蜂跳不同的舞，是为了说明什么？ | What do the different dances tell?
+= 花离得远还是近 | 如果花离得近 | 如果花离得远
+- 花是什么颜色 ~unsaid
+- 天气好不好 ~unsaid
+
+# 声音怎么跑到耳朵里
+敲一下鼓，鼓面会很快地抖动起来，我们就听到了“咚”的一声。声音是东西抖动发出来的。抖动让空气也跟着动，一层一层地传开，传到我们的耳朵里，我们就听到了。声音不光能在空气里跑，还能在水里和墙里跑。把耳朵贴在桌子上，轻轻敲另一头，听到的声音比在空气里还大。
+?1 敲鼓的时候，鼓面怎么样？ | What does the drumhead do when struck?
+= 很快地抖动起来 | 鼓面会很快地抖动起来
+- 一动不动 ~opposite
+- 破了一个洞 ~unsaid
+?1 声音除了在空气里跑，还能在哪里跑？ | Besides air, what can sound travel through?
+= 水里和墙里 | 还能在水里和墙里跑
+- 只能在空气里 ~opposite
+- 只能在太阳下 ~unsaid
+?1 耳朵贴在桌子上，敲另一头，听到的声音怎么样？ | How loud is the knock with an ear to the table?
+= 比在空气里还大 | 听到的声音比在空气里还大
+- 一点儿也听不见 ~opposite
+- 比在空气里小 ~opposite
+?2 声音是怎样发出来的？ | How is sound made?
+= 东西抖动发出来的 | 声音是东西抖动发出来的
+- 东西变冷发出来的 ~unsaid
+- 东西变大发出来的 ~unsaid
+?2 我们为什么能听见远处的鼓声？ | Why can we hear a drum far off?
+= 抖动让空气跟着动，一层一层传到耳朵里 | 抖动让空气也跟着动，一层一层地传开，传到我们的耳朵里
+- 鼓声是风吹过来的 ~unsaid
+- 鼓自己会走过来 ~unsaid
+?2 用手按住正在响的鼓面，声音会怎么样？为什么？ | What happens if you press a sounding drum, and why?
+≈ 声音停了，因为鼓面不再抖动了 | 声音是东西抖动发出来的 | 鼓面会很快地抖动起来
+- 声音变大，因为手也在抖 ~opposite
+- 声音不变，因为声音和鼓面没关系 ~opposite
+
+# 蜘蛛的网
+蜘蛛会从肚子后面吐出细细的丝，用丝织成一张网。网上有的丝是黏的，有的不是。蜘蛛自己走在不黏的丝上，所以不会被粘住。小虫子飞过来撞到网上，就被黏丝粘住了，越动粘得越紧。网一动，蜘蛛就知道有吃的了，赶快爬过去。
+?1 蜘蛛的丝是从哪里吐出来的？ | Where does the spider's silk come from?
+= 肚子后面 | 蜘蛛会从肚子后面吐出细细的丝
+- 嘴里 ~unsaid
+- 脚上 ~unsaid
+?1 蜘蛛网上的丝都一样吗？ | Is all the silk the same?
+= 不一样，有的黏，有的不黏 | 网上有的丝是黏的，有的不是
+- 一样，都是黏的 ~opposite
+- 一样，都不黏 ~opposite
+?1 小虫子撞到网上会怎么样？ | What happens to an insect that hits the web?
+= 被黏丝粘住了 | 小虫子飞过来撞到网上，就被黏丝粘住了
+- 把网撞破飞走了 ~opposite
+- 在网上睡觉 ~unsaid
+?2 蜘蛛为什么不会被自己的网粘住？ | Why does the spider not stick to its own web?
+= 它走在不黏的丝上 | 蜘蛛自己走在不黏的丝上，所以不会被粘住
+- 它的脚上有水 ~unsaid
+- 它的网全都不黏 ~opposite
+?2 蜘蛛怎么知道有虫子被粘住了？ | How does the spider know something is caught?
+= 网一动，它就知道了 | 网一动，蜘蛛就知道有吃的了
+- 它听见虫子在喊 ~unsaid
+- 它一直盯着网看 ~unsaid
+?2 小虫子为什么越动粘得越紧？ | Why does struggling make it worse?
+≈ 动的时候碰到了更多黏丝 | 越动粘得越紧 | 网上有的丝是黏的
+- 蜘蛛在拉它 ~unsaid
+- 虫子自己会吐丝 ~unsaid
 `;

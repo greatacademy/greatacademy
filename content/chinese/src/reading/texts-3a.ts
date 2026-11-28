@@ -273,6 +273,276 @@ export const FAIRY_TALES_3 = `
 ≈ 他看到了像星星一样的露水 | 真像满地的星星 | 小熊拍着手笑了 | 长出来的一定是星星
 - 他又从妈妈那里得到了一颗糖 ~unsaid
 - 妈妈给他摘了一颗星星 ~unsaid
+
+# 借尾巴的小壁虎
+小壁虎在墙上捉蚊子，一条蛇咬住了他的尾巴。小壁虎一挣，尾巴断了，他逃走了。没有尾巴多难看啊！他去向小鱼借尾巴，小鱼说：“我要用尾巴拨水呢。”他去向老牛借尾巴，老牛说：“我要用尾巴赶蚊子呢。”小壁虎很难过，只好爬回家。妈妈笑着说：“你转过身看看。”小壁虎一看，原来自己又长出了一条新尾巴，他高兴得叫了起来。
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小壁虎断了尾巴，去借尾巴没借到，最后自己长出了新尾巴 | 原来自己又长出了一条新尾巴
+- 小壁虎在墙上捉蚊子 ~onepart
+- 小鱼把尾巴借给了小壁虎 ~reversed
+?1 小壁虎的尾巴是怎么断的？ | How did the gecko lose its tail?
+= 蛇咬住了它的尾巴，它一挣，尾巴断了 | 一条蛇咬住了他的尾巴。小壁虎一挣，尾巴断了
+- 它在墙上摔了一跤 ~unsaid
+- 老牛踩断了它的尾巴 ~unsaid
+?1 老牛为什么不借尾巴？ | Why would the ox not lend its tail?
+= 它要用尾巴赶蚊子 | 我要用尾巴赶蚊子呢
+- 它要用尾巴拨水 ~who
+- 它的尾巴太短了 ~unsaid
+?2 没借到尾巴，小壁虎心情怎么样？ | How did the gecko feel when no one would lend a tail?
+= 很难过 | 小壁虎很难过
+- 很得意 ~opposite
+- 很生气，骂了小鱼和老牛 ~unsaid
+?2 看到自己长出新尾巴，小壁虎心情怎么样？ | How did the gecko feel on seeing its new tail?
+= 非常高兴 | 他高兴得叫了起来
+- 很害怕 ~unsaid
+- 还是很难过 ~opposite
+?2 妈妈“笑着说”，说明妈妈心里怎么样？ | What does Mother's smile show?
+≈ 她知道尾巴会长出来，一点儿也不着急 | 妈妈笑着说 | 原来自己又长出了一条新尾巴
+- 她很着急，不知道怎么办 ~opposite
+- 她在笑小壁虎难看 ~unsaid
+
+# 想飞的小乌龟
+小乌龟看见大雁在天上飞，羡慕极了。他求大雁带他一起飞。两只大雁想了个办法：它们咬住一根木棍的两头，让小乌龟咬住木棍的中间，千万不要开口。大雁飞起来了，小乌龟也飞上了天。地上的小动物看见了，都喊：“快看，乌龟飞起来了！”小乌龟得意极了，张开嘴说：“是我想的……”话还没说完，他就从天上掉了下来，掉进了池塘里。
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小乌龟靠大雁飞上了天，因为得意张开了嘴，掉了下来 | 小乌龟得意极了，张开嘴说
+- 大雁在天上飞 ~detail
+- 小乌龟一直咬住木棍，最后平平安安地飞到了南方 ~reversed
+?1 大雁想了什么办法带小乌龟飞？ | How did the geese plan to carry the tortoise?
+= 大雁咬住木棍两头，小乌龟咬住木棍中间 | 它们咬住一根木棍的两头，让小乌龟咬住木棍的中间
+- 让小乌龟坐在大雁的背上 ~unsaid
+- 给小乌龟做了一对翅膀 ~unsaid
+?1 小乌龟为什么掉了下来？ | Why did the tortoise fall?
+= 它张开嘴说话，松开了木棍 | 张开嘴说：“是我想的……”话还没说完，他就从天上掉了下来
+- 大雁把木棍放开了 ~who
+- 木棍断了 ~unsaid
+?2 小乌龟看见大雁在天上飞，心里怎么样？ | How did the tortoise feel watching the geese?
+= 非常羡慕 | 羡慕极了
+- 很害怕 ~unsaid
+- 一点儿也不在意 ~opposite
+?2 听到小动物们喊，小乌龟心情怎么样？ | How did the tortoise feel hearing the animals shout?
+= 得意极了 | 小乌龟得意极了
+- 很难过 ~opposite
+- 很害羞，一句话也不说 ~opposite
+?2 小乌龟说“是我想的”，可以看出他是一个怎样的小动物？ | What does "it was my idea" show about the tortoise?
+≈ 爱面子、爱夸自己 | 小乌龟得意极了 | 是我想的
+- 很谦虚 ~opposite
+- 很胆小 ~unsaid
+
+# 小熊的小木屋
+小熊自己盖了一座小木屋。下雨天，小兔跑来躲雨，小熊让她进来了。刮风天，小鸟飞来避风，小熊也让她进来了。下雪天，小鹿冻得直打哆嗦，小熊又让他进来了。小木屋太小，大家挤在一起。第二年春天，小兔、小鸟和小鹿一起来帮小熊，把小木屋盖得又高又大。小熊站在新屋子前面，乐得合不拢嘴。
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小熊让大家进屋躲风雨雪，大家后来帮小熊盖了大屋子 | 小兔、小鸟和小鹿一起来帮小熊，把小木屋盖得又高又大
+- 下雨天小兔来躲雨 ~onepart
+- 小熊把大家都关在了门外 ~reversed
+?1 下面哪一句按顺序讲清了故事？ | Which retelling keeps the order of the story?
+= 小兔、小鸟、小鹿先后来躲风雨雪，春天大家帮小熊盖了大屋子 | 第二年春天
+- 大家先帮小熊盖了大屋子，后来才来躲雨 ~order
+- 小熊去小兔家躲雨 ~who
+?1 下雪天谁来了？ | Who came on the snowy day?
+= 小鹿 | 下雪天，小鹿冻得直打哆嗦
+- 小兔 ~other
+- 小鸟 ~other
+?2 小鹿来的时候是什么样子？ | What state was the deer in when it came?
+= 冻得直打哆嗦 | 小鹿冻得直打哆嗦
+- 高高兴兴地唱着歌 ~unsaid
+- 热得满头大汗 ~opposite
+?2 看到新屋子，小熊心情怎么样？ | How did the bear feel at the new house?
+= 非常高兴 | 乐得合不拢嘴
+- 很伤心 ~opposite
+- 很生气 ~unsaid
+?2 小兔、小鸟和小鹿为什么来帮小熊？ | Why did the animals come to help the bear?
+≈ 它们感谢小熊帮助过它们 | 小熊让她进来了 | 小熊又让他进来了 | 一起来帮小熊
+- 小熊给了它们很多钱 ~unsaid
+- 它们想把小熊赶走 ~opposite
+
+# 太阳公公的花园
+太阳公公有一个大花园，可是花园里一朵花也没有。他请风伯伯帮忙。风伯伯把种子吹到了花园里，可是种子不发芽。他又请雨姐姐帮忙，雨姐姐洒下细细的雨，种子喝饱了水。太阳公公天天照着花园，没过多久，种子发芽了，开出了红的、黄的、白的花。太阳公公说：“这是我们大家的花园。”
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 风、雨和太阳一起努力，让花园开满了花 | 这是我们大家的花园
+- 风伯伯把种子吹到了花园里 ~onepart
+- 太阳公公一个人种出了花 ~reversed
+?1 种子为什么开始不发芽？ | Why did the seeds not sprout at first?
+≈ 种子还没有喝到水 | 可是种子不发芽 | 雨姐姐洒下细细的雨，种子喝饱了水
+- 种子被风吹走了 ~unsaid
+- 太阳太热，把种子晒坏了 ~unsaid
+?1 雨姐姐是怎么帮忙的？ | How did Sister Rain help?
+= 洒下细细的雨 | 雨姐姐洒下细细的雨
+- 把种子吹到花园里 ~who
+- 天天照着花园 ~who
+?2 太阳公公为什么请风伯伯帮忙？ | Why did Grandpa Sun ask the wind for help?
+= 花园里一朵花也没有 | 可是花园里一朵花也没有
+- 花园里花太多了 ~opposite
+- 风伯伯想看花 ~unsaid
+?2 花开了，太阳公公心里怎么样？ | How did Grandpa Sun feel when the flowers opened?
+≈ 很高兴，也很感谢大家 | 开出了红的、黄的、白的花 | 这是我们大家的花园
+- 很生气 ~unsaid
+- 很得意，觉得都是自己的功劳 ~opposite
+?2 “这是我们大家的花园”说明了什么？ | What does "this garden is all of ours" show?
+≈ 花园是大家一起种出来的 | 这是我们大家的花园 | 风伯伯把种子吹到了花园里 | 雨姐姐洒下细细的雨
+- 太阳公公不要花园了 ~unsaid
+- 花园是太阳公公一个人的 ~opposite
+
+# 胆小的小老鼠
+小老鼠胆子很小，听见一点儿声音就躲进洞里。一天晚上，他看见猫来了，正要去抓睡着的小老鼠们。小老鼠的心怦怦直跳，可是他还是跑出洞，大喊一声：“猫来了！”大家都醒了，一下子都跑进了洞里，猫一只也没抓到。大家围着小老鼠说：“你真勇敢！”小老鼠红着脸说：“其实我也很害怕。”
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 胆小的小老鼠在猫来时大胆喊醒了大家 | 他还是跑出洞，大喊一声
+- 小老鼠听见一点儿声音就躲进洞里 ~onepart
+- 小老鼠一个人躲进洞里，大家都被猫抓走了 ~reversed
+?1 小老鼠看见猫来了，做了什么？ | What did the mouse do on seeing the cat?
+= 跑出洞，大喊“猫来了” | 他还是跑出洞，大喊一声：“猫来了！”
+- 马上躲进洞里 ~opposite
+- 和猫打了一架 ~unsaid
+?1 故事的结果是什么？ | How does the story end?
+= 大家都跑进了洞里，猫一只也没抓到 | 猫一只也没抓到
+- 猫抓到了很多小老鼠 ~opposite
+- 小老鼠被猫抓走了 ~unsaid
+?2 看见猫来了，小老鼠心里怎么样？ | How did the mouse feel when it saw the cat?
+= 很紧张，心怦怦直跳 | 小老鼠的心怦怦直跳
+- 一点儿也不怕 ~opposite
+- 很高兴 ~unsaid
+?2 大家夸小老鼠时，小老鼠是什么样子？ | How did the mouse look when praised?
+= 红着脸 | 小老鼠红着脸说
+- 得意地大笑 ~opposite
+- 生气地跑开了 ~unsaid
+?2 小老鼠说“其实我也很害怕”，可以看出什么？ | What does "I was scared too" show?
+≈ 他虽然害怕，还是为了大家去做了 | 其实我也很害怕 | 他还是跑出洞
+- 他一点儿也不害怕 ~opposite
+- 他不想救大家 ~opposite
+
+# 小河和小草
+小河在山下流过，小草长在小河边。小河说：“小草，你真没用，只会站在这里。”小草没说话。一年夏天，天很久不下雨，小河的水越来越少，岸边的泥土被太阳晒得裂开了。小草把根扎进土里，牢牢地抓住泥土，没让泥土落进河里。小河红着脸说：“小草，谢谢你，原来你也这么有用。”
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小河看不起小草，后来小草护住了泥土，小河明白了小草也有用 | 原来你也这么有用
+- 天很久不下雨 ~detail
+- 小草一直看不起小河 ~who
+?1 小草是怎么帮小河的？ | How did the grass help the river?
+= 把根扎进土里，抓住泥土，没让泥土落进河里 | 小草把根扎进土里，牢牢地抓住泥土，没让泥土落进河里
+- 给小河送来了雨水 ~unsaid
+- 把小河的水喝光了 ~opposite
+?1 天很久不下雨，小河怎么样了？ | What happened to the river in the long dry spell?
+= 水越来越少 | 小河的水越来越少
+- 水越来越多 ~opposite
+- 水变成了冰 ~unsaid
+?2 开头小河觉得小草怎么样？ | What did the river think of the grass at first?
+= 很没用 | 小草，你真没用
+- 很了不起 ~opposite
+- 很漂亮 ~unsaid
+?2 小河最后“红着脸”，说明它心里怎么样？ | What does the river's blush show at the end?
+≈ 为自己说过的话感到不好意思 | 小河红着脸说 | 小草，你真没用
+- 被太阳晒红了 ~life
+- 很生气 ~unsaid
+?2 被小河说没用，小草是怎么做的？ | What did the grass do when called useless?
+= 没说话 | 小草没说话
+- 和小河大吵了一架 ~opposite
+- 哭着跑开了 ~unsaid
+
+# 会讲故事的小书
+小书住在书架的最高层，好久没有人来看他了，他身上落满了灰。他很孤单，每天都盼着有人把他拿下来。一天，小明踩着凳子，把小书拿了下来，擦干净灰，一页一页地读起来。小书高兴极了，把自己的故事全都讲给小明听。从那以后，小明每天放学都来读小书，小书再也不孤单了。
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 孤单的小书被小明拿下来读，从此不再孤单 | 小书再也不孤单了
+- 小书住在书架的最高层 ~detail
+- 小明把小书放到了书架最高层 ~reversed
+?1 下面哪一句按顺序讲清了故事？ | Which retelling keeps the order of the story?
+= 小书很孤单，小明把它拿下来读，以后天天来读 | 一天，小明踩着凳子，把小书拿了下来
+- 小明天天来读小书，后来小书才变得孤单 ~order
+- 小书自己跳下书架去找小明 ~unsaid
+?1 小书身上为什么落满了灰？ | Why was the book covered in dust?
+= 好久没有人来看他了 | 好久没有人来看他了，他身上落满了灰
+- 小明把灰撒在了他身上 ~unsaid
+- 风把灰吹进了屋子 ~unsaid
+?2 没有人来看的时候，小书心里怎么样？ | How did the book feel when nobody came?
+= 很孤单 | 他很孤单
+- 很快乐 ~opposite
+- 很生气 ~unsaid
+?2 小明读小书的时候，小书心情怎么样？ | How did the book feel when Xiaoming read it?
+= 高兴极了 | 小书高兴极了
+- 很害怕 ~unsaid
+- 很难过 ~opposite
+?2 “每天都盼着有人把他拿下来”，说明小书心里想什么？ | What does the book long for?
+≈ 他很想有人来读他 | 每天都盼着有人把他拿下来 | 小书高兴极了，把自己的故事全都讲给小明听
+- 他想一直待在书架上 ~opposite
+- 他想变成一张纸 ~unsaid
+
+# 小蚂蚁过河
+小蚂蚁要到河对岸去找妈妈，可是河太宽了，他过不去，急得在岸边团团转。一片树叶从树上落下来，飘到了河边。小蚂蚁爬上树叶，树叶像一只小船，慢慢地漂到了对岸。小蚂蚁跳上岸，看见了妈妈，高兴地扑进妈妈怀里。他回过头，对着树叶大声说：“谢谢你，小船！”
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小蚂蚁坐着树叶过了河，找到了妈妈 | 树叶像一只小船，慢慢地漂到了对岸
+- 一片树叶从树上落下来 ~onepart
+- 妈妈坐着树叶过河来找小蚂蚁 ~who
+?1 小蚂蚁为什么过不去河？ | Why could the ant not cross?
+= 河太宽了 | 可是河太宽了，他过不去
+- 河里有大鱼 ~unsaid
+- 天太黑了 ~unsaid
+?1 小蚂蚁是怎么过河的？ | How did the ant cross?
+= 爬上一片树叶，树叶漂到了对岸 | 小蚂蚁爬上树叶，树叶像一只小船，慢慢地漂到了对岸
+- 游过去的 ~unsaid
+- 妈妈把他背过去的 ~unsaid
+?2 过不去河时，小蚂蚁心里怎么样？ | How did the ant feel when it could not cross?
+= 很着急 | 急得在岸边团团转
+- 很开心 ~opposite
+- 一点儿也不在意 ~opposite
+?2 看见妈妈时，小蚂蚁心情怎么样？ | How did the ant feel on seeing its mother?
+= 很高兴 | 高兴地扑进妈妈怀里
+- 很害怕 ~unsaid
+- 很难过 ~opposite
+?2 小蚂蚁为什么叫树叶“小船”？ | Why does the ant call the leaf a little boat?
+≈ 树叶像船一样把他送过了河 | 树叶像一只小船 | 慢慢地漂到了对岸
+- 树叶真的是一只船 ~life
+- 他不知道树叶的名字 ~unsaid
+
+# 不爱分享的小松鼠
+秋天，小松鼠存了满满一屋子松果，谁来借他都不给。冬天到了，下了一场大雪，小松鼠的屋顶被雪压坏了，他冻得发抖。他去敲小兔的门，心里想：我没有借给她松果，她一定不让我进去。没想到小兔打开门，把他拉进屋，还给他端来一碗热汤。小松鼠低下头，说：“明天我请你吃松果。”
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 不爱分享的小松鼠得到了小兔的帮助，愿意分享了 | 明天我请你吃松果
+- 小松鼠存了满满一屋子松果 ~onepart
+- 小兔不让小松鼠进门 ~reversed
+?1 小松鼠为什么去敲小兔的门？ | Why did the squirrel knock at the rabbit's door?
+= 他的屋顶被雪压坏了，他冻得发抖 | 小松鼠的屋顶被雪压坏了，他冻得发抖
+- 他想去借松果 ~unsaid
+- 小兔请他去吃饭 ~unsaid
+?1 小兔是怎么做的？ | What did the rabbit do?
+= 把他拉进屋，给他端来一碗热汤 | 把他拉进屋，还给他端来一碗热汤
+- 关上门不理他 ~opposite
+- 向他要松果 ~unsaid
+?2 敲门的时候，小松鼠心里怎么想？ | What did the squirrel think as it knocked?
+= 担心小兔不让他进去 | 她一定不让我进去
+- 相信小兔一定会欢迎他 ~opposite
+- 想着要吃小兔的萝卜 ~unsaid
+?2 小松鼠“低下头”，说明他心里怎么样？ | What does the squirrel lowering its head show?
+≈ 为以前不肯借松果感到不好意思 | 小松鼠低下头 | 谁来借他都不给
+- 他很冷，想睡觉 ~unsaid
+- 他很得意 ~opposite
+?2 小兔开门的时候，小松鼠心里怎么样？ | How did the squirrel feel when the rabbit opened the door?
+= 没想到，很吃惊 | 没想到小兔打开门
+- 早就知道会这样 ~opposite
+- 很生气 ~unsaid
+
+# 小灯笼
+小灯笼挂在门口，每天晚上都亮着。他觉得自己的光太小了，比不上天上的月亮。一天晚上，天上没有月亮，也没有星星，路上黑黑的。一个小女孩迷了路，正在哭。她看见了小灯笼的光，就顺着光走到了家门口。妈妈抱住她，对小灯笼说：“谢谢你给我们照亮了路。”小灯笼听了，觉得自己的光一点儿也不小。
+?1 这个故事主要讲了什么？ | What is the story mainly about?
+= 小灯笼的光帮迷路的小女孩找到了家，他不再觉得自己没用 | 小灯笼听了，觉得自己的光一点儿也不小
+- 小灯笼挂在门口，每天晚上都亮着 ~onepart
+- 月亮帮小女孩找到了家 ~who
+?1 小女孩是怎么回到家的？ | How did the girl get home?
+= 顺着小灯笼的光走到了家门口 | 她看见了小灯笼的光，就顺着光走到了家门口
+- 看着月亮找到了家 ~opposite
+- 妈妈出来找到了她 ~unsaid
+?1 那天晚上路上为什么黑黑的？ | Why was the road dark that night?
+= 天上没有月亮，也没有星星 | 天上没有月亮，也没有星星，路上黑黑的
+- 小灯笼没有亮 ~opposite
+- 下了大雨 ~unsaid
+?2 开头小灯笼觉得自己怎么样？ | What did the lantern think of itself at first?
+= 光太小，比不上月亮 | 他觉得自己的光太小了，比不上天上的月亮
+- 比月亮还亮 ~opposite
+- 光太大了 ~opposite
+?2 迷路的时候，小女孩心里怎么样？ | How did the girl feel when lost?
+≈ 很害怕，很着急 | 一个小女孩迷了路，正在哭 | 路上黑黑的
+- 很开心 ~opposite
+- 很得意 ~unsaid
+?2 小灯笼最后为什么觉得自己的光一点儿也不小？ | Why does the lantern stop thinking its light small?
+≈ 它的光帮别人找到了家 | 谢谢你给我们照亮了路 | 就顺着光走到了家门口
+- 它的光变得和月亮一样大了 ~unsaid
+- 天上的月亮不见了 ~other
 `;
 
 /** FABLES_3 are the fables of reading-3-fables, retold for the subject from old tales. */
@@ -547,6 +817,276 @@ export const FABLES_3 = `
 = 反而让他保住了性命 | 保住了性命 | 他的儿子因为腿伤留在了家里
 - 让他再也不能回家 ~reversed
 - 让他被叫去当了兵，再也没回来 ~reversed
+
+# 纪昌学射
+古时候，纪昌想学射箭，去拜一位射箭的高手为老师。老师说：“你先学会盯住东西不眨眼。”纪昌回家躺在织布机下面，看着上下动的梭子，练了两年，就算针尖刺到眼前，他也不眨眼。老师又说：“你还要学会把小东西看成大东西。”纪昌把一只虱子挂在窗口，天天看着它，三年以后，小小的虱子在他眼里像车轮那么大。这时他拿起弓箭一射，正好射中了虱子。
+?1 老师先让纪昌学什么？ | What did the teacher have Ji Chang learn first?
+= 盯住东西不眨眼 | 你先学会盯住东西不眨眼
+- 拉弓射箭 ~unsaid
+- 把小东西看成大东西 ~other
+?1 纪昌是怎么练不眨眼的？ | How did Ji Chang train himself not to blink?
+= 躺在织布机下面，看着上下动的梭子 | 纪昌回家躺在织布机下面，看着上下动的梭子
+- 天天盯着太阳看 ~unsaid
+- 盯着挂在窗口的虱子 ~other
+?1 练了三年以后，虱子在纪昌眼里有多大？ | How big did the louse look after three years?
+= 像车轮那么大 | 小小的虱子在他眼里像车轮那么大
+- 像针尖那么小 ~opposite
+- 像一座房子那么大 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 学本领要先打好基本功，下苦功夫 | 练了两年 | 三年以后 | 正好射中了虱子
+- 纪昌把虱子挂在窗口 ~detail
+- 学射箭只要多拉弓就行，用不着练眼力 ~reversed
+?2 纪昌为什么最后能射中虱子？ | Why could Ji Chang hit the louse in the end?
+≈ 他按老师说的，花了很多年练好了眼力 | 练了两年 | 三年以后，小小的虱子在他眼里像车轮那么大
+- 虱子真的变成了车轮那么大 ~never
+- 他的弓箭特别好 ~never
+?2 下面哪一项最能说明纪昌学得很用心？ | Which best shows how hard Ji Chang worked?
+= 就算针尖刺到眼前，他也不眨眼 | 就算针尖刺到眼前，他也不眨眼
+- 纪昌想学射箭 ~onepart
+- 老师说话不算话 ~never
+
+# 铁杵磨针
+传说李白小时候不爱读书，常常跑出去玩。一天，他在小河边看见一位老奶奶，正拿着一根粗粗的铁棒在石头上磨。李白问她磨铁棒做什么，老奶奶说：“我要把它磨成一根针。”李白说：“铁棒这么粗，什么时候才能磨成针呢？”老奶奶说：“只要天天磨，铁棒越磨越细，总有一天会磨成针。”李白听了，很受感动，回去以后就用心读书了。
+?1 老奶奶在河边做什么？ | What was the old woman doing by the stream?
+= 拿着一根铁棒在石头上磨 | 正拿着一根粗粗的铁棒在石头上磨
+- 在河边洗衣服 ~unsaid
+- 在河边钓鱼 ~unsaid
+?1 老奶奶要把铁棒磨成什么？ | What did she mean to grind the bar into?
+= 一根针 | 我要把它磨成一根针
+- 一把刀 ~unsaid
+- 一根铁棒 ~opposite
+?1 李白小时候是什么样的？ | What was Li Bai like as a boy?
+= 不爱读书，常常跑出去玩 | 李白小时候不爱读书，常常跑出去玩
+- 天天用心读书 ~opposite
+- 天天去河边磨铁棒 ~who
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 只要有恒心，天天坚持，难事也能做成 | 只要天天磨，铁棒越磨越细，总有一天会磨成针 | 回去以后就用心读书了
+- 老奶奶在河边磨铁棒 ~detail
+- 难事做不成，就别去做了 ~reversed
+?2 李白为什么后来用心读书了？ | Why did Li Bai start studying hard?
+≈ 老奶奶的话让他明白了天天坚持就能成功 | 只要天天磨 | 李白听了，很受感动，回去以后就用心读书了
+- 老奶奶送给他一根针 ~never
+- 他不想再去河边玩了，因为河边太冷 ~never
+?2 “铁棒越磨越细”说明了什么？ | What does "the bar gets thinner" show?
+= 每天做一点，事情就会一点点变成 | 铁棒越磨越细，总有一天会磨成针
+- 铁棒是软的 ~never
+- 磨一天就能磨成针 ~reversed
+
+# 卖油翁
+古时候，有个人射箭很准，十支箭能射中八九支，他很得意。一个卖油的老人看了，只是点点头。射箭的人不高兴地问：“你也会射箭吗？我射得不好吗？”老人说：“没什么，只是手熟罢了。”说着，他把一个葫芦放在地上，在葫芦口上放一枚有孔的铜钱，拿起一碗油，从高处倒下去。油像一条线，从钱孔里流进了葫芦，铜钱一点儿也没湿。老人说：“我也没什么，只是手熟罢了。”射箭的人笑着让他走了。
+?1 那个人射箭射得怎么样？ | How well did the archer shoot?
+= 十支箭能射中八九支 | 十支箭能射中八九支
+- 一支也射不中 ~opposite
+- 十支只能射中一两支 ~opposite
+?1 卖油的老人看那个人射箭，有什么表现？ | How did the old man react to the archery?
+= 只是点点头 | 一个卖油的老人看了，只是点点头
+- 拍手叫好 ~unsaid
+- 大笑起来 ~unsaid
+?1 老人倒油的时候，铜钱怎么样？ | What happened to the coin as he poured?
+= 一点儿也没湿 | 铜钱一点儿也没湿
+- 全被油弄湿了 ~opposite
+- 掉进了葫芦里 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 熟能生巧，本领是天天练出来的 | 只是手熟罢了 | 我也没什么，只是手熟罢了
+- 卖油的老人比射箭的人射得准 ~never
+- 有了本领就可以看不起别人 ~reversed
+?2 老人为什么要倒油给射箭的人看？ | Why did the old man pour the oil?
+≈ 说明自己的本领也是手熟练出来的，射箭也是一样 | 只是手熟罢了 | 油像一条线，从钱孔里流进了葫芦
+- 他想把油卖给射箭的人 ~never
+- 他想让射箭的人也去卖油 ~never
+?2 下面哪一句是这个故事想说的？ | Which sentence says what the story means?
+= 只是手熟罢了 | 只是手熟罢了
+- 那个人射箭很准 ~detail
+- 老人把一个葫芦放在地上 ~detail
+
+# 黔驴技穷
+古时候，黔这个地方没有驴。有个人用船运来一头驴，放在山下。老虎看见这个大家伙，以为是神，躲在树林里偷偷看。有一天，驴大叫一声，老虎吓得逃得远远的。过了几天，老虎走近一些，发现驴也没什么本领，就去碰它。驴生气了，抬起脚来踢老虎。老虎高兴地想：“原来它只有这点本领！”就扑上去把驴吃了。
+?1 老虎第一次看见驴，以为它是什么？ | What did the tiger think the donkey was at first?
+= 神 | 以为是神
+- 一头小牛 ~unsaid
+- 一只老虎 ~unsaid
+?1 驴大叫一声，老虎怎么样？ | What did the tiger do when the donkey brayed?
+= 吓得逃得远远的 | 老虎吓得逃得远远的
+- 扑上去把驴吃了 ~other
+- 也大叫了一声 ~unsaid
+?1 驴生气了，做了什么？ | What did the angry donkey do?
+= 抬起脚来踢老虎 | 抬起脚来踢老虎
+- 大叫着逃进了树林 ~unsaid
+- 坐船走了 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 没有真本领，样子再大也会被人看穿 | 发现驴也没什么本领 | 原来它只有这点本领
+- 黔这个地方没有驴 ~detail
+- 个子大的就一定很厉害 ~reversed
+?2 老虎为什么最后敢吃驴？ | Why did the tiger dare eat the donkey in the end?
+≈ 它看出驴只会叫和踢，没有别的本领 | 驴大叫一声 | 抬起脚来踢老虎 | 原来它只有这点本领
+- 驴睡着了 ~never
+- 驴把老虎当成了朋友 ~never
+?2 老虎是怎样一步步了解驴的？ | How did the tiger come to know the donkey?
+= 先偷偷看，再走近，最后去碰它 | 躲在树林里偷偷看 | 老虎走近一些，发现驴也没什么本领，就去碰它
+- 一看见驴就扑上去 ~reversed
+- 一直躲在树林里不出来 ~onepart
+
+# 画龙点睛
+古时候，有个画家很会画龙。有一次，他在墙上画了四条龙，画得活灵活现，可是都没有画眼睛。人们问他为什么，他说：“画上眼睛，龙就会飞走。”大家都不信，一定要他画。画家只好拿起笔，给两条龙点上了眼睛。忽然，天上打起雷来，那两条龙从墙上飞了起来，飞上了天。没有点眼睛的两条龙，还留在墙上。
+?1 画家在墙上画了几条龙？ | How many dragons did the painter paint?
+= 四条 | 他在墙上画了四条龙
+- 两条 ~part
+- 一条 ~unsaid
+?1 画家为什么不给龙画眼睛？ | Why did the painter leave out the eyes?
+= 画上眼睛，龙就会飞走 | 画上眼睛，龙就会飞走
+- 他不会画眼睛 ~unsaid
+- 他的笔没有墨了 ~unsaid
+?1 点上眼睛的龙怎么样了？ | What happened to the dragons given eyes?
+= 从墙上飞了起来，飞上了天 | 那两条龙从墙上飞了起来，飞上了天
+- 还留在墙上 ~other
+- 从墙上掉了下来 ~unsaid
+?2 “画龙点睛”现在常用来比喻什么？ | What does 画龙点睛 now describe?
+≈ 在关键的地方加上一笔，让整个东西更加生动 | 给两条龙点上了眼睛 | 那两条龙从墙上飞了起来
+- 画家在墙上画了四条龙 ~detail
+- 画画时最不要紧的就是眼睛 ~reversed
+?2 这个故事里，最重要的一笔是什么？ | Which stroke mattered most in the story?
+= 龙的眼睛 | 给两条龙点上了眼睛
+- 龙的尾巴 ~never
+- 龙身上的鳞 ~never
+?2 没有点眼睛的龙为什么还留在墙上？ | Why did the eyeless dragons stay?
+≈ 没有眼睛，龙就活不起来 | 没有点眼睛的两条龙，还留在墙上 | 画上眼睛，龙就会飞走
+- 它们不想飞 ~never
+- 画家把它们擦掉了 ~never
+
+# 杯弓蛇影
+古时候，有个人请朋友到家里喝酒。朋友端起杯子，看见杯子里好像有一条小蛇，心里很害怕，可是又不好意思不喝，只好喝了下去。回到家，他就病倒了。主人知道了，到喝酒的屋子里一看，原来墙上挂着一张弓，弓的影子正好照在杯子里，样子像一条蛇。主人又请朋友来，让他坐在原来的地方，朋友一看，杯里又有“蛇”。主人指着墙上的弓说明了原因，朋友一下子明白了，病也马上好了。
+?1 朋友在杯子里看见了什么？ | What did the friend see in his cup?
+= 好像有一条小蛇 | 看见杯子里好像有一条小蛇
+- 一片树叶 ~unsaid
+- 一只小虫子 ~unsaid
+?1 杯子里的“蛇”其实是什么？ | What was the "snake" really?
+= 墙上挂着的弓的影子 | 弓的影子正好照在杯子里，样子像一条蛇
+- 一条真的小蛇 ~opposite
+- 一根绳子 ~unsaid
+?1 朋友回到家以后怎么样了？ | What happened to the friend at home?
+= 病倒了 | 回到家，他就病倒了
+- 高高兴兴地睡觉了 ~opposite
+- 又去喝酒了 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 不要疑神疑鬼，弄清事情的真相就不会白白害怕 | 朋友一下子明白了，病也马上好了 | 原来墙上挂着一张弓
+- 墙上挂着一张弓 ~detail
+- 看见可怕的东西，不用弄清楚，躲开就好了 ~reversed
+?2 朋友的病为什么马上就好了？ | Why did the friend recover at once?
+≈ 他知道了杯里没有蛇，不再害怕了 | 主人指着墙上的弓说明了原因 | 朋友一下子明白了，病也马上好了
+- 主人给他吃了药 ~never
+- 他把那只杯子扔掉了 ~never
+?2 主人为什么请朋友坐在原来的地方？ | Why seat the friend in the same place?
+≈ 让他亲眼看到“蛇”是从哪里来的 | 让他坐在原来的地方 | 杯里又有“蛇” | 主人指着墙上的弓说明了原因
+- 那个地方最暖和 ~never
+- 主人想再吓他一次 ~never
+
+# 买椟还珠
+古时候，楚国有个人要卖一颗珍珠。他用木头做了一个漂亮的盒子，用香料把盒子熏得香香的，又在盒子上装饰了很多美玉。一个郑国人看见了，很喜欢这个盒子，就买了下来。可是他打开盒子，把里面的珍珠拿出来，还给了卖珍珠的人，只拿着空盒子高高兴兴地走了。
+?1 楚国人要卖什么？ | What was the man of Chu selling?
+= 一颗珍珠 | 楚国有个人要卖一颗珍珠
+- 一个木头盒子 ~unsaid
+- 一块美玉 ~unsaid
+?1 郑国人买下了以后做了什么？ | What did the man of Zheng do after buying?
+= 把珍珠还给了卖珍珠的人，只拿走了盒子 | 把里面的珍珠拿出来，还给了卖珍珠的人
+- 把盒子还了回去，只拿走了珍珠 ~opposite
+- 把珍珠和盒子都拿走了 ~unsaid
+?1 那个盒子是什么样的？ | What was the box like?
+= 香香的，装饰了很多美玉 | 用香料把盒子熏得香香的，又在盒子上装饰了很多美玉
+- 又旧又破 ~opposite
+- 是用铁做的 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 不要只看外表，丢掉了真正有价值的东西 | 只拿着空盒子高高兴兴地走了 | 把里面的珍珠拿出来，还给了卖珍珠的人
+- 楚国人用木头做了一个盒子 ~detail
+- 盒子比里面的东西更重要 ~reversed
+?2 郑国人错在哪里？ | Where did the man of Zheng go wrong?
+= 只看中了好看的盒子，却不要更贵重的珍珠 | 很喜欢这个盒子 | 只拿着空盒子高高兴兴地走了
+- 他买东西花的钱太少 ~never
+- 他不该到楚国去 ~never
+?2 卖珍珠的人把盒子做得太漂亮，结果怎么样？ | What came of the box being so fine?
+≈ 买的人只看见了盒子，没看重珍珠 | 很喜欢这个盒子 | 把里面的珍珠拿出来，还给了卖珍珠的人
+- 珍珠卖了更多的钱 ~never
+- 大家都夸珍珠好 ~never
+
+# 邯郸学步
+古时候，燕国有个少年，听说赵国邯郸的人走路姿势特别好看，就跑到邯郸去学。他看见小孩走路，就学小孩；看见老人走路，就学老人；看见女子走路，又学女子。学了很久，邯郸人走路的样子他没学会，连自己原来怎么走路也忘了，最后只好爬着回了家。
+?1 少年为什么要去邯郸？ | Why did the youth go to Handan?
+= 听说邯郸人走路姿势特别好看 | 听说赵国邯郸的人走路姿势特别好看
+- 去邯郸买东西 ~unsaid
+- 去邯郸看朋友 ~unsaid
+?1 少年在邯郸都学了谁走路？ | Whose walks did he copy?
+= 小孩、老人和女子 | 看见小孩走路，就学小孩；看见老人走路，就学老人；看见女子走路，又学女子
+- 只学了小孩 ~part
+- 学了马和牛 ~unsaid
+?1 少年最后是怎么回家的？ | How did he get home in the end?
+= 爬着回了家 | 最后只好爬着回了家
+- 坐车回了家 ~unsaid
+- 用邯郸人的姿势走回了家 ~opposite
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 一味地照搬别人，会连自己原来的本领也丢掉 | 连自己原来怎么走路也忘了 | 看见小孩走路，就学小孩
+- 少年是燕国人 ~detail
+- 只要多学别人，什么都能学会 ~reversed
+?2 少年为什么没学会邯郸人走路？ | Why did he fail to learn?
+≈ 他看见谁就学谁，没有自己的想法 | 看见小孩走路，就学小孩 | 看见老人走路，就学老人 | 看见女子走路，又学女子
+- 邯郸人不让他学 ~never
+- 他在邯郸只待了一天 ~never
+?2 “连自己原来怎么走路也忘了”说明了什么？ | What does forgetting his own walk show?
+= 他丢掉了自己本来会的本领 | 连自己原来怎么走路也忘了
+- 他学会了邯郸人走路 ~reversed
+- 他的脚受伤了 ~never
+
+# 盲人摸象
+从前，有几个看不见的人想知道大象是什么样子，就一起去摸大象。一个人摸到了象牙，说：“大象像一根又光又滑的大木棍。”一个人摸到了耳朵，说：“大象像一把大扇子。”一个人摸到了腿，说：“大象像一根柱子。”一个人摸到了尾巴，说：“大象像一根绳子。”他们争个不停，谁也不服谁。
+?1 摸到耳朵的人说大象像什么？ | What did the one who felt the ear say?
+= 一把大扇子 | 一个人摸到了耳朵，说：“大象像一把大扇子。”
+- 一根柱子 ~other
+- 一根绳子 ~other
+?1 说大象像柱子的人摸到了什么？ | What had the one who said "pillar" felt?
+= 腿 | 一个人摸到了腿，说：“大象像一根柱子。”
+- 尾巴 ~other
+- 象牙 ~other
+?1 他们最后怎么样了？ | How did it end?
+= 争个不停，谁也不服谁 | 他们争个不停，谁也不服谁
+- 大家一下子想明白了 ~opposite
+- 一起把大象牵回了家 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 只看到一部分，就不能弄清楚整个东西的样子 | 一个人摸到了象牙 | 一个人摸到了尾巴 | 他们争个不停，谁也不服谁
+- 摸到尾巴的人说大象像绳子 ~detail
+- 摸到一点儿，就能知道大象的全部样子 ~reversed
+?2 他们为什么说得都不一样？ | Why did they all say different things?
+≈ 每个人只摸到了大象的一部分 | 一个人摸到了象牙 | 一个人摸到了耳朵 | 一个人摸到了腿
+- 他们摸的是不同的大象 ~never
+- 大象一直在变样子 ~never
+?2 要知道大象真正的样子，他们应该怎么做？ | How should they have found out what an elephant is like?
+≈ 把大象全身都摸一摸，再把大家摸到的合起来 | 一个人摸到了象牙 | 他们争个不停，谁也不服谁
+- 只摸大象的鼻子 ~onepart
+- 谁的声音大就听谁的 ~never
+
+# 朝三暮四
+从前，有个老人养了很多猴子。后来家里粮食不多了，他就对猴子们说：“以后每天早上给你们三颗果子，晚上给四颗，好不好？”猴子们一听，都跳起来，很不高兴。老人又说：“那么早上给四颗，晚上给三颗，好不好？”猴子们听了，都高兴地拍起手来。
+?1 老人第一次说早上给几颗果子？ | How many fruits did he first offer each morning?
+= 三颗 | 每天早上给你们三颗果子，晚上给四颗
+- 四颗 ~other
+- 七颗 ~unsaid
+?1 听了老人第一次的话，猴子们怎么样？ | How did the monkeys take the first offer?
+= 都跳起来，很不高兴 | 猴子们一听，都跳起来，很不高兴
+- 高兴地拍起手来 ~other
+- 一句话也不说 ~unsaid
+?1 老人为什么要少给猴子果子？ | Why did the old man cut the fruit?
+= 家里粮食不多了 | 后来家里粮食不多了
+- 猴子们吃得太胖了 ~unsaid
+- 猴子们不听话 ~unsaid
+?2 两次说的，猴子们每天得到的果子一样多吗？ | Did the two offers give the same total?
+≈ 一样多，都是一天七颗 | 早上给你们三颗果子，晚上给四颗 | 早上给四颗，晚上给三颗
+- 第二次多了很多 ~never
+- 第一次比第二次多 ~never
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 要看清事情的实质，不要被说法的变化弄糊涂 | 早上给四颗，晚上给三颗 | 猴子们听了，都高兴地拍起手来
+- 老人养了很多猴子 ~detail
+- 先多后少，就一定比先少后多得到的多 ~reversed
+?2 猴子们第二次为什么高兴了？ | Why were the monkeys pleased the second time?
+≈ 它们只看到早上多了一颗，没想到晚上少了一颗 | 早上给四颗，晚上给三颗 | 都高兴地拍起手来
+- 老人给了它们更多的果子 ~never
+- 它们不饿了 ~never
 `;
 
 /** POEMS_3 are the children's poems of reading-3-poems, written for the subject. */
@@ -889,4 +1429,348 @@ export const POEMS_3 = `
 = 对春天的喜爱 | 在阳光里摇啊摇
 - 害怕春天的雨 ~reversed
 - 想念冬天 ~never
+
+# 夏夜
+夏天的夜晚，
+萤火虫提着小灯笼，
+在草丛里飞来飞去；
+青蛙在池塘边唱歌，
+星星在天上眨眼睛。
+我躺在竹床上，
+听着，看着，
+慢慢地睡着了。
+?1 诗里的萤火虫在做什么？ | What are the fireflies doing in the poem?
+= 提着小灯笼，在草丛里飞来飞去 | 萤火虫提着小灯笼，
+- 在池塘边唱歌 ~other
+- 在天上眨眼睛 ~other
+?1 诗里写了夏夜的哪些景物？ | Which things of the summer night are in the poem?
+= 萤火虫、青蛙和星星 | 萤火虫提着小灯笼， | 青蛙在池塘边唱歌， | 星星在天上眨眼睛。
+- 只写了星星 ~part
+- 太阳和白云 ~unsaid
+?1 “萤火虫提着小灯笼”写的是什么？ | What is "the firefly carrying a lantern" really?
+= 萤火虫身上一闪一闪的光 | 萤火虫提着小灯笼，
+- 萤火虫真的提着一个灯笼 ~life
+- 有人提着灯笼找萤火虫 ~who
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 夏天夜晚安静美好的景色 | 夏天的夜晚，
+- 青蛙在池塘边唱歌 ~narrow
+- 夏天中午很热，大家都睡不着 ~never
+?2 最后一句“慢慢地睡着了”，说明“我”心里怎么样？ | What does "slowly fell asleep" show about the speaker?
+≈ 很舒服，很安心 | 慢慢地睡着了。 | 我躺在竹床上，
+- 很害怕，不敢睡 ~reversed
+- 很生气 ~never
+?2 这首诗表达了怎样的感情？ | What feeling does the poem show?
+= 对夏夜的喜爱 | 夏天的夜晚，
+- 对夏夜的讨厌 ~reversed
+- 对冬天的盼望 ~never
+
+# 雨点
+雨点落进池塘里，
+在池塘里睡觉；
+雨点落进小溪里，
+在小溪里散步；
+雨点落进江河里，
+在江河里奔跑；
+雨点落进大海里，
+在大海里跳舞。
+?1 雨点在小溪里做什么？ | What does the raindrop do in the stream?
+= 散步 | 在小溪里散步；
+- 睡觉 ~other
+- 跳舞 ~other
+?1 雨点在大海里做什么？ | What does the raindrop do in the sea?
+= 跳舞 | 在大海里跳舞。
+- 奔跑 ~other
+- 散步 ~other
+?1 诗里写了雨点落进哪些地方？ | Where does the rain fall in the poem?
+= 池塘、小溪、江河和大海 | 雨点落进池塘里， | 雨点落进小溪里， | 雨点落进江河里， | 雨点落进大海里，
+- 只有池塘 ~part
+- 山上和树林里 ~unsaid
+?2 “在池塘里睡觉”说明池塘里的水怎么样？ | What does "sleeping in the pond" say about the pond water?
+≈ 很平静，不怎么流动 | 在池塘里睡觉； | 在江河里奔跑；
+- 流得很急 ~reversed
+- 很热 ~never
+?2 诗里雨点的样子为什么一次次变了？ | Why does the raindrop act differently each time?
+≈ 落进的地方不同，水流动的样子也不同 | 在池塘里睡觉； | 在小溪里散步； | 在江河里奔跑； | 在大海里跳舞。
+- 雨点越来越累了 ~never
+- 雨点一直在睡觉 ~reversed
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 雨点落进不同的地方，有不同的样子 | 雨点落进池塘里，
+- 雨点在大海里跳舞 ~narrow
+- 雨下得太大，淹没了田地 ~never
+
+# 我家的小花猫
+我家有只小花猫，
+白天爱睡大懒觉，
+太阳晒着它的背，
+它把眼睛眯成线。
+到了晚上它最忙，
+屋里屋外到处跑，
+老鼠一见它就逃，
+谁说小猫爱睡觉？
+?1 白天小花猫在做什么？ | What does the cat do by day?
+= 睡大懒觉 | 白天爱睡大懒觉，
+- 到处跑 ~other
+- 捉老鼠 ~other
+?1 晒太阳的时候，小花猫的眼睛是什么样子？ | What are the cat's eyes like in the sun?
+= 眯成一条线 | 它把眼睛眯成线。
+- 睁得圆圆的 ~opposite
+- 一直在哭 ~unsaid
+?1 老鼠看见小花猫会怎么样？ | What do mice do when they see the cat?
+= 赶快逃跑 | 老鼠一见它就逃，
+- 和它一起玩 ~unsaid
+- 追着它跑 ~who
+?2 “谁说小猫爱睡觉”是什么意思？ | What does "who says the cat only sleeps" mean?
+≈ 小猫不是只爱睡觉，晚上它很能干 | 谁说小猫爱睡觉？ | 到了晚上它最忙，
+- 小猫白天晚上都在睡觉 ~reversed
+- 小猫想睡觉，可是睡不着 ~never
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 小花猫白天睡觉，晚上很忙 | 白天爱睡大懒觉， | 到了晚上它最忙，
+- 小花猫白天晒太阳 ~narrow
+- 小花猫被老鼠吓跑了 ~reversed
+?2 这首诗表达了“我”对小花猫怎样的感情？ | How does the speaker feel about the cat?
+= 喜爱 | 我家有只小花猫，
+- 讨厌 ~reversed
+- 害怕 ~never
+
+# 山的那边
+山的那边是什么？
+妈妈说，是另一座山。
+另一座山的那边呢？
+妈妈说，是一条大河。
+大河的那边呢？
+妈妈笑着说：
+等你长大了，
+自己去看一看。
+?1 妈妈说山的那边是什么？ | What does Mother say is beyond the mountain?
+= 另一座山 | 妈妈说，是另一座山。
+- 一条大河 ~other
+- 一片大海 ~unsaid
+?1 妈妈说另一座山的那边是什么？ | What is beyond the next mountain, Mother says?
+= 一条大河 | 妈妈说，是一条大河。
+- 另一座山 ~other
+- 一个大城市 ~unsaid
+?1 问到大河的那边，妈妈是怎么说的？ | What does Mother say when asked beyond the river?
+= 等你长大了，自己去看一看 | 等你长大了， | 自己去看一看。
+- 那边什么也没有 ~unsaid
+- 不许你再问了 ~opposite
+?2 诗里的孩子是一个怎样的孩子？ | What kind of child is in the poem?
+≈ 好奇，爱问问题 | 山的那边是什么？ | 另一座山的那边呢？ | 大河的那边呢？
+- 什么都不想知道 ~reversed
+- 很胆小，不敢说话 ~never
+?2 妈妈最后的话有什么意思？ | What does Mother's last answer mean?
+≈ 鼓励孩子长大后自己去看外面的世界 | 等你长大了， | 自己去看一看。
+- 让孩子永远不要离开家 ~reversed
+- 妈妈不喜欢回答问题 ~never
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 孩子一次次问山那边是什么，妈妈鼓励他长大自己去看 | 自己去看一看。
+- 山的那边是另一座山 ~narrow
+- 妈妈带孩子爬上了山 ~never
+
+# 小草
+春风一吹，
+小草从土里钻出来，
+探出绿绿的小脑袋。
+人们走过，
+把它踩弯了腰，
+人们走了，
+它又慢慢地站起来。
+小草不怕踩，
+它一年一年地绿着。
+?1 春风吹来，小草怎么样？ | What does the grass do when the spring wind blows?
+= 从土里钻出来 | 小草从土里钻出来，
+- 被踩弯了腰 ~other
+- 变黄了 ~unsaid
+?1 人们走过的时候，小草怎么样了？ | What happens to the grass when people walk by?
+= 被踩弯了腰 | 把它踩弯了腰，
+- 长得更高了 ~opposite
+- 开出了花 ~unsaid
+?1 人们走了以后，小草怎么样？ | What does the grass do after people leave?
+= 又慢慢地站起来 | 它又慢慢地站起来。
+- 一直弯着腰 ~opposite
+- 被风吹走了 ~unsaid
+?2 这首诗写出了小草怎样的特点？ | What quality of the grass does the poem show?
+≈ 不怕困难，顽强地生长 | 小草不怕踩， | 它又慢慢地站起来。 | 它一年一年地绿着。
+- 很娇气，一碰就死 ~reversed
+- 长得很高很大 ~never
+?2 “探出绿绿的小脑袋”写出了小草怎样的样子？ | What does "poking out a green head" show?
+= 刚长出来，小小的，很可爱 | 探出绿绿的小脑袋。
+- 小草长出了一个真的脑袋 ~life
+- 小草已经很老了 ~reversed
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 小草被踩弯了还能站起来，年年都绿 | 它一年一年地绿着。
+- 春风吹来了 ~narrow
+- 人们在草地上玩 ~narrow
+
+# 一双粗手
+爷爷的手，
+像老树皮，
+粗粗的，硬硬的。
+这双手，
+种出了一地的麦子，
+盖起了我们的家。
+我拉着爷爷的手，
+觉得暖暖的。
+?1 爷爷的手像什么？ | What is Grandpa's hand like?
+= 老树皮 | 像老树皮，
+- 棉花 ~unsaid
+- 小石头 ~unsaid
+?1 爷爷的手摸起来怎么样？ | How does Grandpa's hand feel?
+= 粗粗的，硬硬的 | 粗粗的，硬硬的。
+- 又细又软 ~opposite
+- 冰冰的 ~opposite
+?1 爷爷的这双手做过哪些事？ | What have Grandpa's hands done?
+= 种出了麦子，盖起了家 | 种出了一地的麦子， | 盖起了我们的家。
+- 只种了麦子 ~part
+- 画了很多画 ~unsaid
+?2 爷爷的手为什么像老树皮？ | Why is Grandpa's hand like old bark?
+≈ 爷爷一辈子辛苦地干活 | 种出了一地的麦子， | 盖起了我们的家。 | 粗粗的，硬硬的。
+- 爷爷的手生病了 ~never
+- 爷爷常常摸树 ~never
+?2 “觉得暖暖的”表达了“我”怎样的感情？ | What feeling does "it feels warm" show?
+= 对爷爷的爱和感谢 | 觉得暖暖的。
+- 觉得爷爷的手太热了 ~life
+- 不喜欢爷爷的手 ~reversed
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 爷爷的手粗糙，却为家里做了很多事，让“我”觉得温暖 | 我拉着爷爷的手，
+- 爷爷种出了一地的麦子 ~narrow
+- 爷爷的手很好看 ~reversed
+
+# 秋天的树叶
+秋天来了，
+树叶黄了，
+一片一片飘下来。
+有的像蝴蝶，
+在空中跳舞；
+有的像小船，
+在水里漂；
+有的落在地上，
+给大地盖上一床金色的被子。
+?1 秋天来了，树叶怎么样？ | What happens to the leaves in autumn?
+= 黄了，一片一片飘下来 | 树叶黄了， | 一片一片飘下来。
+- 绿了 ~opposite
+- 长得更多了 ~unsaid
+?1 像蝴蝶的树叶在做什么？ | What do the butterfly leaves do?
+= 在空中跳舞 | 有的像蝴蝶， | 在空中跳舞；
+- 在水里漂 ~other
+- 落在地上 ~other
+?1 落在地上的树叶像什么？ | What are the fallen leaves like?
+= 一床金色的被子 | 给大地盖上一床金色的被子。
+- 小船 ~other
+- 蝴蝶 ~other
+?2 “给大地盖上一床金色的被子”是什么意思？ | What does "a golden quilt over the earth" mean?
+= 落下的黄叶铺满了地面 | 给大地盖上一床金色的被子。
+- 有人给大地盖了一床被子 ~life
+- 地上下满了雪 ~never
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 秋天的黄叶飘落下来的样子 | 一片一片飘下来。
+- 树叶在水里漂 ~narrow
+- 春天的树叶长出来了 ~never
+?2 这首诗表达了怎样的感情？ | What feeling does the poem show?
+= 对秋天美景的喜爱 | 秋天来了，
+- 对秋天的害怕 ~reversed
+- 对夏天的想念 ~never
+
+# 我和影子
+太阳出来了，
+影子跟着我。
+我走，它也走，
+我跳，它也跳。
+早上它长长的，
+中午它短短的，
+到了晚上，
+它和我一起回家，
+不见了。
+?1 我跳的时候，影子怎么样？ | What does the shadow do when the speaker jumps?
+= 也跳 | 我跳，它也跳
+- 一动不动 ~opposite
+- 跑开了 ~unsaid
+?1 中午的影子是什么样子？ | What is the shadow like at noon?
+= 短短的 | 中午它短短的，
+- 长长的 ~other
+- 不见了 ~other
+?1 到了晚上，影子怎么样了？ | What becomes of the shadow at night?
+= 不见了 | 不见了。
+- 长长的 ~other
+- 变成了两个 ~unsaid
+?2 影子为什么早上长、中午短？ | Why is the shadow long in the morning and short at noon?
+≈ 太阳的位置不一样 | 早上它长长的， | 中午它短短的，
+- 影子早上没睡醒 ~life
+- 影子中午不想动 ~never
+?2 “它和我一起回家”写出了影子怎样的特点？ | What does "it goes home with me" show?
+= 影子一直跟着“我” | 影子跟着我。
+- 影子比我先回家 ~reversed
+- 影子不喜欢我 ~never
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= 影子跟着“我”，一天里长短不同 | 影子跟着我。 | 早上它长长的，
+- 太阳出来了 ~narrow
+- 影子和我吵了一架 ~never
+
+# 雪娃娃
+下雪了，
+我和弟弟堆了一个雪娃娃。
+黑石头是眼睛，
+红萝卜是鼻子，
+戴上一顶旧帽子。
+太阳出来了，
+雪娃娃流下了眼泪，
+一天比一天小，
+我们说：明年冬天再见！
+?1 雪娃娃的眼睛是用什么做的？ | What are the snowman's eyes made of?
+= 黑石头 | 黑石头是眼睛，
+- 红萝卜 ~other
+- 旧帽子 ~other
+?1 是谁堆的雪娃娃？ | Who built the snowman?
+= 我和弟弟 | 我和弟弟堆了一个雪娃娃。
+- 爸爸和妈妈 ~who
+- 我一个人 ~part
+?1 太阳出来以后，雪娃娃怎么样了？ | What happens to the snowman when the sun comes out?
+= 一天比一天小 | 一天比一天小，
+- 一天比一天大 ~opposite
+- 跑到别的地方去了 ~unsaid
+?2 “雪娃娃流下了眼泪”写的是什么？ | What is the snowman's "crying" really?
+= 雪娃娃被太阳晒化了 | 太阳出来了， | 雪娃娃流下了眼泪，
+- 雪娃娃真的很伤心 ~life
+- 雪娃娃在洗脸 ~never
+?2 “明年冬天再见”表达了“我们”怎样的心情？ | What does "see you next winter" show?
+≈ 舍不得雪娃娃，盼着明年再堆 | 我们说：明年冬天再见！ | 一天比一天小，
+- 很高兴雪娃娃不见了 ~reversed
+- 不想再堆雪娃娃了 ~reversed
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= “我们”堆雪娃娃，看着它慢慢化了 | 我和弟弟堆了一个雪娃娃。 | 一天比一天小，
+- 雪娃娃戴着一顶旧帽子 ~narrow
+- 冬天下了一场雨 ~never
+
+# 小路
+门前有一条小路，
+弯弯曲曲伸向远方。
+小路的这一头，是我的家；
+小路的那一头，是我的学校。
+每天早上，
+我和小鸟一起走上小路；
+每天傍晚，
+我和夕阳一起走回家。
+?1 小路的这一头是什么？ | What is at this end of the path?
+= 我的家 | 小路的这一头，是我的家；
+- 我的学校 ~other
+- 一条大河 ~unsaid
+?1 每天早上“我”和谁一起走上小路？ | Who walks the path with the speaker each morning?
+= 小鸟 | 我和小鸟一起走上小路；
+- 夕阳 ~other
+- 妈妈 ~unsaid
+?1 诗里的小路是什么样子的？ | What is the path like?
+= 弯弯曲曲伸向远方 | 弯弯曲曲伸向远方。
+- 又直又宽 ~opposite
+- 又短又小，一下子就走完了 ~unsaid
+?2 “我和夕阳一起走回家”说明“我”什么时候回家？ | When does the speaker go home?
+= 傍晚，太阳快落山的时候 | 每天傍晚， | 我和夕阳一起走回家。
+- 早上 ~reversed
+- 中午 ~never
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+= “我”每天走小路上学、回家 | 每天早上， | 每天傍晚，
+- 小路弯弯曲曲 ~narrow
+- “我”在小路上迷了路 ~never
+?2 这首诗表达了“我”对小路怎样的感情？ | How does the speaker feel about the path?
+≈ 喜爱，小路连着家和学校，天天陪着我 | 小路的这一头，是我的家； | 小路的那一头，是我的学校。 | 我和小鸟一起走上小路；
+- 讨厌小路，不想走 ~reversed
+- 害怕小路 ~never
 `;
