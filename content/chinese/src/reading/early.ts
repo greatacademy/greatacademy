@@ -346,7 +346,7 @@ const gradeOneSeasons = unit(
       title: ["知了知道什么", "What the Cicada Knows"],
       body: `夏天的下午，天很热。知了在树上叫个不停：“知了，知了。”
 
-我问奶奶：“知了知道什么呀？”奶奶笑着说：“它知道夏天热呀！”
+我问奶奶：“知了知道什么呢？”奶奶笑着说：“它知道夏天热啊！”
 
 哥哥从冰箱里拿来西瓜，凉凉的，甜甜的。我们吃了西瓜，就不热了。我想：知了热不热呢？我要给它留一块西瓜！`,
       xp: 2,
@@ -369,7 +369,7 @@ const gradeOneSeasons = unit(
             ["秋天凉", "That autumn is cool"],
             ["西瓜甜", "That watermelon is sweet"],
           ],
-          ["第二段奶奶说：“它知道夏天热呀！”", "In the second paragraph Grandma says it knows that summer is hot."],
+          ["第二段奶奶说：“它知道夏天热啊！”", "In the second paragraph Grandma says it knows that summer is hot."],
         ),
         question(
           ["哥哥从冰箱里拿来了什么？", "What does the elder brother take out of the fridge?"],
@@ -388,7 +388,7 @@ const gradeOneSeasons = unit(
       title: ["冰花", "Frost Flowers"],
       body: `冬天的早上，我醒来一看，窗上有好多冰花。冰花有的像小草，有的像星星，有的像大树。我对着窗户哈了一口气，冰花慢慢不见了。
 
-太阳出来了，窗上的冰花都不见了。我想：冰花，冰花，明天再来呀！`,
+太阳出来了，窗上的冰花都不见了。我想：冰花，冰花，明天再来啊！`,
       xp: 2,
       questions: [
         question(
@@ -596,7 +596,7 @@ const gradeTwoGarden = unit(
 黄瓜顺着架子爬，
 茄子穿上紫外套。
 土豆躲在泥土里，
-露出绿叶摇呀摇。
+露出绿叶摇啊摇。
 我给菜园浇浇水，
 大家长得高又高。`,
       xp: 3,
@@ -619,7 +619,7 @@ const gradeTwoGarden = unit(
             ["水里", "In the water"],
             ["青菜下面", "Under the greens"],
           ],
-          ["儿歌说：“土豆躲在泥土里，露出绿叶摇呀摇。”", "The rhyme says the potato hides in the soil with its green leaves showing."],
+          ["儿歌说：“土豆躲在泥土里，露出绿叶摇啊摇。”", "The rhyme says the potato hides in the soil with its green leaves showing."],
         ),
         question(
           ["这首儿歌主要写了什么？", "What is the rhyme mainly about?"],
@@ -841,7 +841,7 @@ const gradeTwoHelping = unit(
 
 小猪看见了，心想：我来把路修一修吧！他推来一车小石子，把坑一个一个填平。
 
-小熊路过，问：“小猪，你在干什么？”小猪说：“修路呀！”小熊说：“我也来帮忙！”后来，小羊、小猴也都来了。
+小熊路过，问：“小猪，你在干什么？”小猪说：“修路啊！”小熊说：“我也来帮忙！”后来，小羊、小猴也都来了。
 
 没过几天，小路变得又平又宽。大家给这条路起了个名字，叫“大家路”。`,
       xp: 3,

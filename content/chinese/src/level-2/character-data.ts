@@ -268,8 +268,8 @@ export const characterBatches: readonly string[] = [
 厌 yàn | to be fed up with | 嫌弃，不喜欢 | 压厉
 怪 guài | strange; to blame | 少见的，不平常的；怨 | 径圣
 哈 hā | (sound of laughter) ha | 笑的声音 | 合恰
-啊 a/ā/á/ǎ/à | (particle of feeling) ah | 用在句子末尾，表示感叹 | 阿呵 | 呀
-呀 ya | (particle of surprise) oh | 用在句子末尾，表示惊讶 | 牙呵
+啊 a/ā/á/ǎ/à | (particle of feeling) ah | 用在句子末尾，表示感叹 | 阿呵
+它 tā | it | 指人以外的东西 | 宅也
 `,
   `
 山 shān | mountain | 地面上高起的部分 | 出仙

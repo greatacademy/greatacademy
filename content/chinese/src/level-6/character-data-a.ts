@@ -10,7 +10,7 @@ export const characterBatchesA: readonly string[] = [
   // Unit 1: Language and Communication.
   `
 或 huò | or; perhaps | 表示选择；也许 | 戒域
-它 tā | it | 指人以外的东西 | 宅也
+呀 ya | (particle of surprise) oh | 用在句子末尾，表示惊讶 | 牙呵
 青 qīng | blue-green; young | 蓝色或绿色；年轻 | 请清
 派 pài | to send; school, faction | 让人去做事；主张或风格相同的一群人 | 脉旅
 令 lìng | order; to make (one feel) | 上级的要求；使，让 | 今冷

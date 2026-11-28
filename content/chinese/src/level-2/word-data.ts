@@ -769,8 +769,8 @@ export const wordBatches: readonly LevelWordBatch[] = [
 讨厌 | tǎo yàn | to dislike | 很不喜欢 | 我＿＿下雨天，不能出去玩。 | 害怕
 难怪 | nán guài | no wonder | 明白了缘故，不再觉得稀奇 | 他昨天晚上没睡觉，＿＿今天这么累。
 哈哈 | hā hā | (sound of laughter) | 大笑的声音 | “＿＿，你说得太好玩了！”
-啊 | a | (particle of exclamation) | 表示感叹的语气词 | 今天的天气多好＿＿！ | 呀
-呀 | ya | (particle of surprise) | 表示惊奇的语气词 | 你怎么现在才来＿＿？ | 啊
+啊 | a | (particle of exclamation) | 表示感叹的语气词 | 今天的天气多好＿＿！
+它 | tā | it | 指人以外的东西 | 这本书很好看，我很喜欢＿＿。
 急 | jí | in a hurry, anxious | 想马上做完 | 别＿＿，慢慢说。 | 着急 紧张
 `,
   },

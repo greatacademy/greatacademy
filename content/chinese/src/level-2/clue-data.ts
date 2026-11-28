@@ -514,7 +514,7 @@ export const levelTwoClues = parseClues(`
 难怪/1 | 没睡觉，所以今天这么累，不奇怪 | He did not sleep last night, so it is no surprise he is tired, and the word must mean no wonder.
 哈哈/1 | 你说得太好玩了，笑的声音 | What you said was very funny, so it is the sound of laughter, and the word must be haha.
 啊/1 | 句末，感叹天气多好 | It ends an exclamation about the fine weather, so the word must be the exclamation particle a.
-呀/1 | 句末，问怎么现在才来，带着语气 | It ends a question about why you came so late, so the word must be the particle ya.
+它/1 | 我喜欢的是前面说的这本书 | What I like is the book just named, so the word must mean it.
 急/1 | 别这样，慢慢说 | The listener is told to speak slowly instead, so the word must mean impatient.
 爱情/1 | 电影讲两个人非常相爱 | The film is about two people deeply in love, so the word must mean love.
 热情/1 | 常常请我去他们家吃饭 | People here often invite me home for meals, so the word must mean warm, hospitable.
