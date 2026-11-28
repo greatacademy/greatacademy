@@ -2,7 +2,7 @@ import { createRng } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { recordingName, syllableSsml, voice, wantedRecordings } from "./audio.ts";
-import { chinese } from "./index.ts";
+import { askChineseRecordings, chinese } from "./index.ts";
 import { recordings } from "./recordings.ts";
 
 describe("listening", () => {
@@ -23,8 +23,10 @@ describe("listening", () => {
   }, 60_000);
 
   it("lists each recording the content asks for as it is now, so none is stale", () => {
+    // tools/audio samples the problems read aloud to children before it lists what it made, and so does this check.
+    askChineseRecordings();
     expect(recordings.filter((file) => !wantedRecordings().has(file))).toEqual([]);
-  });
+  }, 60_000);
 
   it("says a syllable by its SAPI phonemes, with ü as v, carried by a character", () => {
     const ssml = syllableSsml("女", "nü", 3);
