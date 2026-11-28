@@ -155,9 +155,9 @@ function PathNode({ state, passed, step }: { state: "done" | "now" | "later"; pa
 /** PathLabel heads a stretch of the path, such as what was done lately or what comes next. */
 function PathLabel({ children }: { children: ReactNode }) {
   return (
-    <li className="relative flex items-baseline justify-between gap-3 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
+    <div className="flex items-baseline justify-between gap-3 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
       {children}
-    </li>
+    </div>
   );
 }
 
@@ -172,50 +172,52 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
   if (recent.length === 0) return null;
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
-    <ol className={`relative space-y-3 pt-3 ${PATH_LINE}`}>
+    <div className="space-y-3 pt-3">
       <PathLabel>
         <span>{m.recentTasks}</span>
         <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
           {m.seeAll}
         </Link>
       </PathLabel>
-      {recent.map((s) => {
-        const task = s.task?.kind;
-        const label =
-          task?.case === "lesson"
-            ? m.lesson
-            : task?.case === "review"
-              ? m.review
-              : task?.case === "quiz"
-                ? m.quiz
-                : task?.case === "reading"
-                  ? m.reading
-                  : m.diagnostic;
-        return (
-          <li key={s.id} className="relative pl-12">
-            <PathNode state="done" passed={s.passed} />
-            <Link
-              to="/session/$sessionId"
-              params={{ sessionId: s.id }}
-              className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
-            >
-              <span className="min-w-0 flex-1 truncate">
-                {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
-                  <Markdown source={tx(task.value.title)} inline />
-                ) : (
-                  label
-                )}
-              </span>
-              {task?.case !== "diagnostic" && (
-                <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
-                  {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
+      <ol className={`relative space-y-3 ${PATH_LINE}`}>
+        {recent.map((s) => {
+          const task = s.task?.kind;
+          const label =
+            task?.case === "lesson"
+              ? m.lesson
+              : task?.case === "review"
+                ? m.review
+                : task?.case === "quiz"
+                  ? m.quiz
+                  : task?.case === "reading"
+                    ? m.reading
+                    : m.diagnostic;
+          return (
+            <li key={s.id} className="relative pl-12">
+              <PathNode state="done" passed={s.passed} />
+              <Link
+                to="/session/$sessionId"
+                params={{ sessionId: s.id }}
+                className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
+              >
+                <span className="min-w-0 flex-1 truncate">
+                  {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
+                    <Markdown source={tx(task.value.title)} inline />
+                  ) : (
+                    label
+                  )}
                 </span>
-              )}
-            </Link>
-          </li>
-        );
-      })}
-    </ol>
+                {task?.case !== "diagnostic" && (
+                  <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
+                    {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
+                  </span>
+                )}
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }
 
@@ -274,20 +276,21 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
         <span className="justify-self-center text-xs text-muted tabular-nums lg:hidden">{m.xpToday(xp.today)}</span>
       </div>
 
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      {/* When the path leads the page, the side column starts level with the path's first card, below its heading and label. */}
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:[&:has(>div>[data-path]:first-child)>aside]:pt-17">
         <div className="min-w-0 space-y-6">
           <Promoted d={d} />
           <PlacementReport d={d} />
           <StartEarlier d={d} />
           <CourseDone d={d} />
-          <section className="space-y-3">
+          <section data-path className="space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
               <h2 className="text-lg font-semibold">{m.learningPath}</h2>
               {goalNote && <p className="text-sm text-muted">{goalNote}</p>}
             </div>
             {start.isError && <ErrorNote message={m.error} />}
+            <PathLabel>{m.nextUp}</PathLabel>
             <ol className={`relative space-y-3 ${PATH_LINE}`}>
-              <PathLabel>{m.nextUp}</PathLabel>
               {d.active?.task && (
                 <li className="relative pl-12">
                   <PathNode state="now" />
