@@ -316,6 +316,313 @@ export const CLASSICAL_9 = `
 ≈ 守信用能赢得人心，得到的比失去的更多 | 攻原得卫者，信也 | 得原失信，吾不为也
 - 打仗的时候一定要多带一些粮食，才能打胜仗 ~detail
 - 攻城要先攻小地方 ~misread
+
+# 楚王好细腰（《墨子》）
+昔者楚灵王好士细要，故灵王之臣皆以一饭为节，胁息然后带，扶墙然后起。比期年，朝有黧黑之色。
+注：要，同“腰”。节，限度。胁息，屏住呼吸。带，系腰带。比，等到。期年，一年。黧黑，脸色黑而发黄。
+?1 “故灵王之臣皆以一饭为节”中的“故”是什么意思？ | What does 故 mean here?
+≈ 所以 | 昔者楚灵王好士细要，故灵王之臣皆以一饭为节
+% 前半句说楚灵王喜欢腰细的人，后半句说他的大臣都只吃一顿饭，前面是原因，后面是结果。“故”把两件事连起来，就是“所以”。 | First the king likes slim waists, then his ministers eat one meal a day: cause, then result. 故 joins them as “so”.
+- 故意 ~modern
+- 从前 ~sense
+?1 “胁息然后带”的意思是什么？ | What does 胁息然后带 mean?
+≈ 先屏住呼吸，然后才系上腰带 | 胁息然后带 | 扶墙然后起
+- 喘着粗气系好腰带，然后去上朝 ~sense
+- 把腰带系在胸口上 ~literal
+?1 “比期年，朝有黧黑之色”的意思是什么？ | What does this sentence mean?
+≈ 等到一年以后，朝廷上的大臣都脸色黑黄 | 比期年，朝有黧黑之色
+% 注释说“比”是等到，“期年”是一年，“黧黑”是脸色黑而发黄。大臣们天天饿肚子，一年下来，上朝的人脸色都变得又黑又黄。“朝”在这里指朝廷，不是早晨。 | The notes give 比 as until, 期年 as a year, 黧黑 as dark and sallow. Starved daily, a year on the whole court looks sallow; 朝 here is the court, not morning.
+- 和去年相比，朝廷里的大臣脸色变黑了 ~modern
+- 早上的天色是黑的 ~literal
+?2 楚灵王的大臣为什么只吃一顿饭？ | Why do the ministers eat one meal a day?
+≈ 因为楚灵王喜欢腰细的人，大臣们想讨好他 | 楚灵王好士细要 | 皆以一饭为节
+- 因为楚国那几年闹饥荒，粮食不够吃，大臣们只好一天吃一顿饭 ~unsaid
+- 因为大臣们自己喜欢细腰 ~misread
+?2 “扶墙然后起”写出了什么？ | What does 扶墙然后起 show?
+≈ 大臣们饿得没有力气，要扶着墙才能站起来 | 扶墙然后起 | 以一饭为节
+- 大臣们喝醉了酒，站不稳，只好扶着墙慢慢地站起来 ~unsaid
+- 写朝廷的墙很矮 ~face
+?2 这个故事说明了什么？ | What does the story show?
+≈ 在上位的人有什么喜好，下面的人就会跟着去做，甚至伤害自己 | 楚灵王好士细要 | 朝有黧黑之色
+- 腰细的人身体最好，大家都应该少吃饭，让自己的腰变细 ~opposite
+- 一天吃一顿饭就够了 ~face
+
+# 齐宣王好射（《吕氏春秋》）
+齐宣王好射，说人之谓己能用强也。其尝所用不过三石，以示左右，左右皆试引之，中关而止，皆曰：“此不下九石，非王其孰能用是？”宣王之情，所用不过三石，而终身自以为用九石，岂不悲哉！
+注：说，同“悦”，喜欢。强，硬弓。石，古代计算弓力的单位。中关，拉到一半。孰，谁。
+?1 “说人之谓己能用强也”中的“说”是什么意思？ | What does 说 mean here?
+≈ 同“悦”，喜欢 | 说人之谓己能用强也
+% 注释说“说”同“悦”。宣王喜欢射箭，“说人之谓己能用强”，就是喜欢别人说自己能拉硬弓。讲成“说话”，句子就不通了。 | The note gives 说 as 悦. He loves archery and likes people saying he can draw a stiff bow; read as “speak”, the sentence fails.
+- 说话 ~modern
+- 解释 ~sense
+?1 “中关而止”的意思是什么？ | What does 中关而止 mean?
+≈ 拉到一半就停下了 | 左右皆试引之，中关而止
+% 左右的人都试着拉这张弓，注释说“中关”是拉到一半。他们只拉到一半就停下来，装作拉不动，好让宣王觉得这张弓很硬。 | The attendants try the bow; 中关 is halfway. They stop halfway as if it were too stiff, to make the king think it strong.
+- 射中了关口就停下来 ~literal
+- 关上门停了下来 ~modern
+?1 “非王其孰能用是”的意思是什么？ | What does this mean?
+≈ 除了大王，还有谁能用这张弓呢 | 非王其孰能用是
+% 注释说“孰”是谁。“非王”是不是大王，“孰能用是”是谁能用这个。连起来是：不是大王，谁能用得了它？这是反问，意思是只有大王才能用。 | 孰 is who. Who but the king could use it? A rhetorical question: only the king can.
+- 这不是大王的弓，是谁的弓 ~sense
+- 大王不能用这张弓 ~opposite
+?2 宣王的弓实际上有多少石？左右为什么说是九石？ | How strong is the bow really, and why say nine?
+≈ 实际上不过三石，左右为了讨好宣王，故意说成九石 | 其尝所用不过三石 | 此不下九石
+- 实际上就是九石，左右说的是真话，宣王的力气确实很大 ~opposite
+- 左右的力气太大了 ~unsaid
+?2 “岂不悲哉”表达了作者怎样的态度？ | What stance does 岂不悲哉 show?
+≈ 为宣王一辈子被人蒙骗、自以为了不起感到可悲 | 而终身自以为用九石，岂不悲哉
+% 宣王用的不过是三石的弓，却被左右哄得一辈子以为自己能拉九石。他自己一点也不知道，还很得意。作者说“岂不悲哉”，是为这种被奉承蒙住眼睛的人感到可悲。 | He draws a three-shi bow and is flattered all his life into thinking it nine, unaware and pleased. The author finds it pitiable to be so blinded by flattery.
+- 作者为宣王不会射箭、一辈子都没有射中过靶子感到伤心 ~misread
+- 作者称赞宣王 ~opposite
+?2 这则故事告诉我们什么道理？ | What lesson does the story teach?
+≈ 喜欢听好话的人，容易被奉承蒙蔽，看不清自己 | 说人之谓己能用强也 | 终身自以为用九石
+- 射箭一定要用硬弓，弓越硬，射得越远，越能显出本领 ~face
+- 左右的人力气很小 ~detail
+
+# 赵襄子学御（《韩非子》）
+赵襄主学御于王子期，俄而与子期逐，三易马而三后。襄主曰：“子之教我御，术未尽也。”对曰：“术已尽，用之则过也。凡御之所贵，马体安于车，人心调于马，而后可以进速致远。今君后则欲逮臣，先则恐逮于臣。夫诱道争远，非先则后也，而先后心皆在于臣，上何以调于马？此君之所以后也。”
+注：御，驾车。俄而，不久。逐，比赛。易，换。逮，追上。诱道争远，在路上比赛远近。
+?1 “三易马而三后”中的“易”是什么意思？ | What does 易 mean?
+≈ 换 | 三易马而三后
+% 注释说“易”是换。襄主和王子期比赛，换了三次马，三次都落在后面。讲成“容易”，句子就说不通了。 | The note gives 易 as change. He changes horses three times and is behind three times; “easy” makes no sense.
+- 容易 ~modern
+- 交易 ~modern
+?1 “今君后则欲逮臣，先则恐逮于臣”的意思是什么？ | What does this sentence mean?
+≈ 现在您落在后面就想追上我，跑在前面又怕被我追上 | 今君后则欲逮臣，先则恐逮于臣
+% 注释说“逮”是追上。“后则欲逮臣”，落后了就想追上我；“先则恐逮于臣”，领先了就怕被我追上。“逮于臣”是被我追上。这里的“先”“后”说的是位置，不是时间。 | 逮 is catch up. Behind, you want to catch me; ahead, you fear being caught. 先 and 后 are places in the race, not times.
+- 您以后想超过我，以前又怕我超过您 ~modern
+- 您在后面想让我等一等您 ~sense
+?1 “术已尽，用之则过也”的意思是什么？ | What does this sentence mean?
+≈ 技术已经全教给您了，是您用的时候出了错 | 术已尽，用之则过也 | 子之教我御，术未尽也
+- 技术已经用完了，再用就会用过了头 ~literal
+- 技术还没有教完 ~opposite
+?2 王子期认为驾车最重要的是什么？ | What does Wangzi Qi think matters most in driving?
+= 马套在车上安稳，人的心思和马协调一致 | 马体安于车，人心调于马
+- 马一定要跑得快，越快越好 ~narrow
+- 人要会挥鞭子 ~unsaid
+?2 襄主为什么总是输？ | Why does the lord keep losing?
+≈ 他的心思全在王子期身上，不能和马协调一致 | 而先后心皆在于臣，上何以调于马 | 此君之所以后也
+- 因为王子期没有把技术全部教给他，自己留了一手 ~opposite
+- 因为他的马不好 ~unsaid
+?2 这则故事告诉我们什么道理？ | What lesson does the story teach?
+≈ 做事要专心在事情本身上，不能只想着和别人争先后 | 先后心皆在于臣 | 人心调于马
+- 驾车比赛一定要多换几匹好马，马好了才能赢 ~face
+- 学技术要找好老师 ~unsaid
+
+# 北人食菱（《雪涛小说》）
+北人生而不识菱者，仕于南方，席上啖菱，并壳入口。或曰：“食菱须去壳。”其人自护其短，曰：“我非不知，并壳者，欲以去热也。”问者曰：“北土亦有此物否？”答曰：“前山后山，何地不有！”夫菱生于水而曰土产，此坐强不知以为知也。
+注：菱，菱角，长在水里。仕，做官。啖，吃。并，连同。或，有人。护其短，掩饰自己的缺点。坐，因为。
+?1 “并壳入口”中的“并”是什么意思？ | What does 并 mean?
+≈ 连同 | 并壳入口 | 并壳者，欲以去热也
+- 并且 ~modern
+- 合并 ~modern
+?1 “其人自护其短”的意思是什么？ | What does 其人自护其短 mean?
+≈ 那个人掩饰自己的缺点 | 其人自护其短
+% 注释说“护其短”是掩饰自己的缺点。有人告诉他吃菱要去壳，他不承认自己不知道，反而找了个理由。这正是在掩饰自己的不足，“短”是短处，不是长短的短。 | The note gives it as hiding one's faults. Told to peel, he will not admit ignorance and makes an excuse; 短 is a shortcoming, not shortness.
+- 那个人保护自己的短衣服 ~literal
+- 那个人很护着自己的孩子 ~sense
+?1 “此坐强不知以为知也”的意思是什么？ | What does this sentence mean?
+≈ 这是因为把不知道的硬说成知道 | 此坐强不知以为知也
+% 注释说“坐”是因为。“强”是勉强、硬要，“不知以为知”是不知道却当作知道。连起来：这是因为硬把不知道的说成知道。“坐”不是坐下。 | 坐 is because; 强 is force; not knowing taken for knowing. This comes of forcing ignorance into knowledge; 坐 is not sit.
+- 这个人坐着，硬说自己什么都知道 ~modern
+- 这个人很强，知道很多 ~literal
+?2 北方人说“前山后山，何地不有”，错在哪里？ | Where is he wrong in “every hill has it”?
+≈ 菱长在水里，他却说是山上的土产 | 夫菱生于水而曰土产 | 前山后山，何地不有
+- 他没有说错，北方的山上真的长满了菱角，前山后山到处都是 ~face
+- 北方没有山 ~unsaid
+?2 北方人说“欲以去热也”，说明了什么？ | What does his excuse about cooling show?
+≈ 他不懂装懂，被人指出后还找借口掩饰 | 我非不知，并壳者，欲以去热也 | 其人自护其短
+- 菱角的壳真的能去热，他是一个很懂养生的人，比别人知道得多 ~face
+- 他很怕热 ~overread
+?2 这则故事告诉我们什么道理？ | What lesson does the story teach?
+≈ 知道就是知道，不知道就是不知道，不要不懂装懂 | 此坐强不知以为知也
+% 文章最后一句点明了北方人的毛病：“强不知以为知”。他本来只是不知道菱要去壳，这不丢人；可他硬要装作知道，一错再错，最后连菱长在水里都说错了。故事告诉我们，不懂就承认，不要装懂。 | The last line names his fault: forcing ignorance into knowledge. Not knowing to peel is no shame, but pretending leads him from error to error, even to putting the plant on hills. Admit what you do not know.
+- 吃菱角的时候一定要先把壳去掉，不然会很难吃 ~detail
+- 南方人不好客 ~unsaid
+
+# 公仪休嗜鱼（《韩非子》）
+公仪休相鲁而嗜鱼，一国尽争买鱼而献之，公仪子不受。其弟子谏曰：“夫子嗜鱼而不受者，何也？”对曰：“夫唯嗜鱼，故不受也。夫即受鱼，必有下人之色；有下人之色，将枉于法；枉于法，则免于相。虽嗜鱼，此不必致我鱼，我又不能自给鱼。即无受鱼而不免于相，虽嗜鱼，我能长自给鱼。”
+注：相，做宰相。嗜，特别爱好。谏，劝。即，如果。下人之色，迁就别人的样子。枉于法，违反法律。致，送给。
+?1 “一国尽争买鱼而献之”的意思是什么？ | What does this mean?
+≈ 全国的人都争着买鱼送给他 | 一国尽争买鱼而献之
+% 公仪休做了鲁国的宰相，又爱吃鱼，所以“一国尽争买鱼而献之”。“一国”是全国的人，“尽”是都，“献之”是送给他。讲成一个国家把鱼买光，就把“一国”的意思弄错了。 | He is chancellor of Lu and loves fish, so the whole country vies to buy fish for him: 一国 is everyone in the state, 尽 all, 献之 give him.
+- 一个国家把所有的鱼都买了下来 ~literal
+- 国家里的鱼都卖完了 ~sense
+?1 “夫唯嗜鱼，故不受也”的意思是什么？ | What does this sentence mean?
+≈ 正因为喜欢吃鱼，所以才不接受 | 夫唯嗜鱼，故不受也
+% 弟子问他：您爱吃鱼，为什么不收？他回答“夫唯嗜鱼，故不受也”。“唯”是只、正，“故”是所以。正是因为爱吃鱼，才不收别人送的鱼，后面他接着讲了原因。 | Asked why he refuses though he loves fish, he answers: precisely because I love it. 唯 is just, 故 so; he then explains.
+- 只有喜欢吃鱼的人，才不接受别人送的鱼 ~sense
+- 因为不喜欢吃鱼，所以不接受 ~opposite
+?1 “即无受鱼而不免于相”中的“即”是什么意思？ | What does 即 mean here?
+≈ 如果 | 即无受鱼而不免于相 | 夫即受鱼，必有下人之色
+- 立即 ~modern
+- 就是 ~modern
+?2 公仪休不受鱼的理由是什么？ | Why does he refuse the fish?
+≈ 受了鱼就要迁就送鱼的人，会违反法律，被免去宰相，以后反而吃不上鱼 | 夫即受鱼，必有下人之色 | 枉于法，则免于相 | 我又不能自给鱼
+- 他觉得别人送的鱼不新鲜，怕吃坏了肚子，所以一条也不收 ~unsaid
+- 他其实不爱吃鱼 ~opposite
+?2 “虽嗜鱼，我能长自给鱼”说明了什么？ | What does his last line show?
+≈ 不受鱼保住了官职，就能长久地自己买鱼吃 | 即无受鱼而不免于相 | 我能长自给鱼
+- 说明公仪休自己很会钓鱼，每天都去河边钓，根本不用别人送 ~face
+- 他家里养了很多鱼 ~unsaid
+?2 这则故事表现了公仪休怎样的品质？ | What virtue does the story show in him?
+≈ 清廉自守，看得长远 | 公仪子不受 | 我能长自给鱼
+- 很固执，弟子好心劝他，他一点也听不进去，非要拒绝 ~overread
+- 很怕鱼 ~unsaid
+
+# 一齐人傅之（《孟子》）
+有楚大夫于此，欲其子之齐语也，则使齐人傅诸？使楚人傅诸？曰：使齐人傅之。曰：一齐人傅之，众楚人咻之，虽日挞而求其齐也，不可得矣；引而置之庄岳之间数年，虽日挞而求其楚，亦不可得矣。
+注：齐语，说齐国话。傅，教。诸，之乎。咻，喧闹，这里指用楚国话打扰。挞，用鞭子打。庄岳，齐国都城里热闹的街道。
+?1 “欲其子之齐语也”的意思是什么？ | What does this mean?
+≈ 想让他的儿子学会说齐国话 | 欲其子之齐语也
+% 注释说“齐语”是说齐国话。这位楚国大夫想让儿子说齐国话，下文就问请齐国人教还是请楚国人教。“之”在这里是助词，不是“到……去”。 | 齐语 is speaking the speech of Qi. The lord wants his son to speak it, and next asks who should teach him; 之 here is a particle, not “go”.
+- 想让他的儿子到齐国去 ~literal
+- 想让他的儿子和齐国人说话 ~sense
+?1 “一齐人傅之”中的“傅”是什么意思？ | What does 傅 mean?
+≈ 教 | 一齐人傅之 | 使齐人傅之
+- 师傅 ~modern
+- 帮助 ~sense
+?1 “虽日挞而求其齐也，不可得矣”的意思是什么？ | What does this mean?
+≈ 即使每天用鞭子打他，要他说齐国话，也做不到 | 虽日挞而求其齐也，不可得矣
+% 注释说“挞”是用鞭子打。“日挞”是天天打，“求其齐”是要求他说齐国话，“不可得矣”是做不到。“日”在这里是每天，不是太阳。 | 挞 is to whip. Whipped daily and pressed to speak Qi, he cannot; 日 is daily, not the sun.
+- 虽然每天打他，他最后还是学会了说齐国话 ~opposite
+- 太阳下山了还在打他 ~literal
+?2 为什么一个齐人教、许多楚人打扰，孩子就学不会？ | Why can the boy not learn?
+≈ 教的人少，打扰的人多，周围都是说楚国话的环境 | 一齐人傅之，众楚人咻之
+% 教他的只有“一齐人”，在旁边用楚国话吵吵嚷嚷的是“众楚人”。一个人教，一群人打扰，孩子天天听到的都是楚国话，齐国话当然学不会。 | One man of Qi teaches; a crowd of Chu chatter about. One against many, he hears Chu all day, and cannot learn Qi.
+- 因为请来的齐国人教得不好，不会教小孩子说话 ~unsaid
+- 因为孩子太笨 ~unsaid
+?2 “引而置之庄岳之间数年”这一句有什么作用？ | What does the line about Zhuang Yue do?
+≈ 和前面对照，说明换到说齐国话的环境里，想说楚国话反倒做不到了 | 引而置之庄岳之间数年 | 虽日挞而求其楚，亦不可得矣
+- 说明孩子在庄岳的街上学会了打架，家里人只好每天用鞭子打他 ~unsaid
+- 说明孩子不想学 ~misread
+?2 这段话说明了什么道理？ | What does the passage teach?
+≈ 环境对学习的影响很大 | 众楚人咻之 | 引而置之庄岳之间数年
+- 学说话一定要用鞭子打，打得越多，学得越快 ~face
+- 齐国话比楚国话好学 ~unsaid
+
+# 文侯期猎（《战国策》）
+文侯与虞人期猎。是日，饮酒乐，天雨。文侯将出，左右曰：“今日饮酒乐，天又雨，公将焉之？”文侯曰：“吾与虞人期猎，虽乐，岂可不一会期哉！”乃往，身自罢之。
+注：文侯，魏文侯。虞人，管山林的官。期，约定。焉之，到哪里去。罢，取消。
+?1 “文侯与虞人期猎”中的“期”是什么意思？ | What does 期 mean?
+≈ 约定 | 文侯与虞人期猎 | 岂可不一会期哉
+- 时期 ~modern
+- 期待 ~modern
+?1 “公将焉之”的意思是什么？ | What does 公将焉之 mean?
+≈ 您要到哪里去 | 公将焉之
+% 注释说“焉之”是到哪里去。文侯要出门，左右的人觉得又在喝酒、又在下雨，不明白他要去哪里，所以这样问。 | The note gives 焉之 as go where. The attendants, with wine and rain, do not see where he is going, and ask.
+- 您要去打猎吗 ~sense
+- 您将要怎么办 ~sense
+?1 “乃往，身自罢之”的意思是什么？ | What does this mean?
+≈ 于是前去，亲自取消了这次打猎 | 乃往，身自罢之
+% “乃往”是于是前去，“身自”是亲自，注释说“罢”是取消。雨天不能打猎，文侯还是亲自去和虞人见面，当面把打猎取消了。 | 乃往 is so he went; 身自 in person; 罢 cancel. Rain stops the hunt, yet he goes himself to call it off face to face.
+- 于是前去打猎，打得很累才回来 ~sense
+- 派人去取消了打猎 ~opposite
+?2 文侯为什么冒雨前去？ | Why does he go out in the rain?
+≈ 他和虞人有约在先，即使不打猎了，也要亲自去说明，不能失约 | 吾与虞人期猎 | 岂可不一会期哉
+- 他特别喜欢打猎，下多大的雨也一定要去打，谁劝也不听 ~misread
+- 他喝醉了 ~unsaid
+?2 文中写“饮酒乐，天雨”有什么作用？ | What does the wine and rain do?
+≈ 写出赴约的困难，衬托文侯守信 | 是日，饮酒乐，天雨 | 虽乐，岂可不一会期哉
+- 写出文侯很爱喝酒，每天都要喝得很高兴才行 ~narrow
+- 介绍那天的天气 ~role
+?2 这则故事表现了文侯怎样的品质？ | What virtue does the story show in him?
+≈ 讲信用，说到做到 | 岂可不一会期哉 | 乃往，身自罢之
+- 不听劝告，左右的人好心劝他不要出门，他偏要出去 ~misread
+- 喜欢下雨 ~unsaid
+
+# 徙木立信（《史记》）
+令既具，未布，恐民之不信，已乃立三丈之木于国都市南门，募民有能徙置北门者予十金。民怪之，莫敢徙。复曰：“能徙者予五十金。”有一人徙之，辄予五十金，以明不欺。卒下令。
+注：令，法令。具，准备好。布，公布。募，招。予，给。辄，就。卒，终于。
+?1 “令既具，未布”的意思是什么？ | What does 令既具，未布 mean?
+≈ 法令已经准备好了，还没有公布 | 令既具，未布
+% 注释说“令”是法令，“具”是准备好，“布”是公布。法令已经定好了，还没有公布出去，因为怕百姓不相信，才有了后面立木的事。 | 令 is law, 具 ready, 布 proclaim. The law is ready but not yet proclaimed, for fear the people will not believe it; hence the pole.
+- 命令已经下了，可是没有布匹 ~modern
+- 命令都准备好了，还没有布置下去 ~sense
+?1 “民怪之，莫敢徙”中的“怪”是什么意思？ | What does 怪 mean?
+≈ 感到奇怪 | 民怪之，莫敢徙
+% 搬一根木头就给十金，这在百姓看来太奇怪了，不相信有这样的好事，所以“莫敢徙”，没有人敢去搬。“怪”是觉得奇怪。 | Ten pieces of gold for moving a pole seems too strange to be true, so no one dares; 怪 is find strange.
+- 怪物 ~modern
+- 责怪 ~modern
+?1 “辄予五十金”中的“辄”是什么意思？ | What does 辄 mean?
+≈ 就 | 有一人徙之，辄予五十金
+% 注释说“辄”是就。有一个人把木头搬过去了，就给了他五十金。说到做到，马上兑现，正是为了“以明不欺”。 | 辄 is then. Someone moves it and is at once given fifty: the promise kept, to show there is no deceit.
+- 总是 ~modern
+- 才 ~sense
+?2 为什么要先立木？ | Why set up the pole first?
+≈ 怕百姓不相信新法令，先用搬木头给钱的事取得信任 | 恐民之不信 | 以明不欺
+- 因为南门有一根木头挡住了路，要找人把它搬到北门去 ~unsaid
+- 为了奖励力气大的人 ~face
+?2 赏金从十金加到五十金，有什么作用？ | What does raising the reward do?
+≈ 百姓不信，加重赏金吸引人去搬，最后说到做到，更显得说话算数 | 复曰：“能徙者予五十金。” | 辄予五十金，以明不欺
+- 说明国家很有钱，搬一根木头就能给五十金，大家都应该去搬 ~overread
+- 说明木头很重 ~face
+?2 这则故事说明了什么道理？ | What does the story teach?
+≈ 要让人遵守法令，先要取得人们的信任 | 恐民之不信 | 以明不欺。卒下令
+- 搬木头可以赚很多钱，大家都应该多干力气活 ~face
+- 法令都写在木头上 ~unsaid
+
+# 陆绩怀橘（《三国志》）
+陆绩年六岁，于九江见袁术。术出橘，绩怀三枚，去，拜辞堕地。术谓曰：“陆郎作宾客而怀橘乎？”绩跪答曰：“欲归遗母。”术大奇之。
+注：怀，揣在怀里。堕，掉下。遗，送给。奇，认为……了不起。
+?1 “绩怀三枚”中的“怀”是什么意思？ | What does 怀 mean?
+≈ 揣在怀里 | 绩怀三枚 | 陆郎作宾客而怀橘乎
+- 怀念 ~modern
+- 坏了 ~sense
+?1 “欲归遗母”的意思是什么？ | What does 欲归遗母 mean?
+≈ 想带回家送给母亲 | 欲归遗母
+% 注释说“遗”是送给。“欲归”是想回家，“遗母”是送给母亲。陆绩把橘子揣在怀里，是想带回去给母亲吃。讲成“丢下母亲”，就把“遗”的意思弄错了。 | 遗 is to give. He wants to go home and give them to his mother; read as “abandon”, 遗 is mistaken.
+- 想回家，把母亲丢下 ~modern
+- 想回家看望母亲 ~sense
+?1 “术大奇之”的意思是什么？ | What does 术大奇之 mean?
+≈ 袁术认为他很了不起 | 术大奇之
+% 注释说“奇”是认为……了不起。一个六岁的孩子，做客时还想着母亲，袁术很惊讶，觉得他非常难得。这里“奇”不是觉得奇怪。 | 奇 is to think remarkable. A six-year-old guest who thinks of his mother astonishes Yuan Shu; 奇 here is not “strange”.
+- 袁术觉得很奇怪 ~modern
+- 袁术大吃一惊 ~sense
+?2 橘子是怎样被发现的？ | How are the oranges found?
+= 陆绩拜别时，橘子从怀里掉到了地上 | 拜辞堕地
+- 袁术看见陆绩偷偷地把橘子揣进怀里 ~unsaid
+- 陆绩自己说了出来 ~opposite
+?2 袁术说“陆郎作宾客而怀橘乎”，是什么语气？ | In what tone does Yuan Shu speak?
+≈ 带着玩笑地责问，说他做客人还把橘子揣在怀里 | 陆郎作宾客而怀橘乎
+% 陆绩是来做客的，拜别时橘子掉了一地。袁术称他“陆郎”，问他做客怎么还揣橘子，语气里有一点责问，也带着逗孩子的意思，并不是真的生气。听了陆绩的回答，他马上“大奇之”。 | A guest drops oranges on leaving. Calling him young Lu, Yuan asks why a guest pockets fruit: half reproach, half teasing, not real anger, for at the answer he marvels.
+- 称赞陆绩很懂礼貌，做客人的时候知道把橘子带回家 ~opposite
+- 很生气，要把陆绩赶出去 ~overread
+?2 这则故事表现了陆绩怎样的品质？ | What virtue does the story show in him?
+≈ 孝顺母亲 | 欲归遗母 | 术大奇之
+- 贪吃，做客的时候还偷偷地拿主人家的橘子 ~misread
+- 胆小 ~unsaid
+
+# 陈元方候袁公（《世说新语》）
+陈元方年十一时，候袁公。袁公问曰：“贤家君在太丘，远近称之，何所履行？”元方曰：“老父在太丘，强者绥之以德，弱者抚之以仁，恣其所安，久而益敬。”袁公曰：“孤往者尝为邺令，正行此事。不知卿家君法孤，孤法卿父？”元方曰：“周公、孔子，异世而出，周旋动静，万里如一。周公不师孔子，孔子亦不师周公。”
+注：候，拜访。家君，对别人称自己的父亲。太丘，地名，陈元方的父亲在那里做官。履行，做法。绥，安抚。恣，听任。孤，袁公自称。法，效法。
+?1 “陈元方年十一时，候袁公”中的“候”是什么意思？ | What does 候 mean?
+≈ 拜访 | 陈元方年十一时，候袁公
+% 注释说“候”是拜访。陈元方十一岁时去看望袁公，下面就是两人见面说的话。讲成“等候”，就和后面的对话接不上了。 | 候 is to call on. At eleven he visits Yuan, and their talk follows; “wait for” would not fit.
+- 等候 ~modern
+- 气候 ~modern
+?1 “强者绥之以德，弱者抚之以仁”的意思是什么？ | What does this mean?
+≈ 对强横的人用德行去安抚，对弱小的人用仁爱去关怀 | 强者绥之以德，弱者抚之以仁
+% 注释说“绥”是安抚。“强者绥之以德”，强的人用德行去安抚他；“弱者抚之以仁”，弱的人用仁爱去关怀他。两句结构相同，说的是陈元方的父亲对不同的人有不同的办法。 | 绥 is to calm. The strong he calms by virtue, the weak he tends with kindness: two matched clauses on how his father treats each.
+- 强的人要用武力去打，弱的人要用好话去哄 ~opposite
+- 强的人和弱的人都要一样对待 ~sense
+?1 “不知卿家君法孤，孤法卿父？”的意思是什么？ | What does Yuan's question mean?
+≈ 不知道是您父亲效法我，还是我效法您父亲 | 不知卿家君法孤，孤法卿父
+% 注释说“孤”是袁公自称，“法”是效法。“卿家君法孤”是您父亲学我，“孤法卿父”是我学您父亲。袁公把两种说法摆在一起，问是哪一种。“法”不是法律。 | 孤 is Yuan himself, 法 to model on. Did your father follow me, or I him? He sets both side by side; 法 is not law.
+- 不知道您父亲懂不懂法律 ~modern
+- 不知道您父亲是不是孤儿 ~literal
+?2 袁公问“不知卿家君法孤，孤法卿父”，有什么用意？ | What is Yuan after in his question?
+≈ 想让元方说出是他父亲学了自己，以此显出自己高明 | 孤往者尝为邺令，正行此事 | 不知卿家君法孤，孤法卿父
+- 真心向元方请教治理地方的办法，想学陈元方父亲的做法 ~face
+- 想请元方的父亲来做官 ~unsaid
+?2 元方用周公、孔子来回答，妙在哪里？ | What is clever in the answer about the Duke of Zhou and Confucius?
+≈ 说两人不同时代而做法相同，谁也没有学谁，既不贬低父亲，也不得罪袁公 | 周公、孔子，异世而出 | 周公不师孔子，孔子亦不师周公
+- 说明自己的父亲是学孔子的，袁公是学周公的，两个人都很了不起 ~misread
+- 说周公比孔子高明 ~unsaid
+?2 这则故事表现了陈元方怎样的特点？ | What does the story show of Chen Yuanfang?
+≈ 聪明机智，善于应对，维护了父亲的尊严 | 周公不师孔子，孔子亦不师周公 | 陈元方年十一时
+- 不尊重长辈，袁公问他话，他故意说些别的来顶撞袁公 ~opposite
+- 只会背书 ~narrow
 `;
 
 /** POEMS_9 are the classical poems of reading-9-poems: the sense of their famous lines, and the poet and times behind their feeling. */
@@ -643,4 +950,310 @@ export const POEMS_9 = `
 ≈ 离开官场的愁绪，和虽然辞官仍要为国家出力的献身精神 | 化作春泥更护花 | 浩荡离愁白日斜
 - 对京城生活的留恋，舍不得离开京城的朋友，不想回乡去过苦日子 ~nomood
 - 对落花凋谢的惋惜 ~nomood
+
+# 约客（宋·赵师秀）
+黄梅时节家家雨，青草池塘处处蛙。
+有约不来过夜半，闲敲棋子落灯花。
+注：黄梅时节，江南梅子成熟的时候，常常连日下雨。灯花，灯芯烧过后结成的花一样的东西，灯点得久了才会有。
+?1 “黄梅时节家家雨，青草池塘处处蛙”写出了怎样的环境？ | What setting do the first two lines paint?
+≈ 连日下雨，池塘边到处是蛙声，夜里显得更加安静 | 黄梅时节家家雨，青草池塘处处蛙 | 常常连日下雨
+- 天气晴朗，家家户户都在池塘边乘凉，热热闹闹地说笑 ~opposite
+- 池塘里没有青蛙 ~literal
+?1 “有约不来过夜半”中的“过夜半”说明了什么？ | What does 过夜半 tell?
+≈ 诗人等客人等了很久，已经过了半夜 | 有约不来过夜半 | 灯点得久了才会有
+- 客人半夜就已经到了 ~opposite
+- 诗人习惯每天都要过了半夜才睡觉，睡得很晚，跟客人来不来没有关系 ~unsaid
+?1 “闲敲棋子落灯花”一句中，“敲棋子”这个动作写出了诗人怎样的心情？ | What mood does tapping the chess pieces show?
+≈ 等人不来时的无聊和有一点焦急 | 有约不来过夜半，闲敲棋子落灯花
+% 客人约好了却过了半夜还没来，诗人一个人没法下棋，只能拿棋子随手敲着。这个小动作看起来很闲，其实透出等得久了的无聊和心里的一点着急。 | The guest is past midnight late; alone he cannot play, so he taps the pieces. Idle on its face, the gesture lets out the boredom and slight unease of long waiting.
+- 诗人一个人下棋，下得很开心，越下越高兴，完全忘了客人要来的事 ~nomood
+- 生气地把棋子摔在地上 ~overread
+?2 诗人约的客人来了没有？ | Did the guest come?
+= 没有来 | 有约不来过夜半
+- 来了，两人一起下棋下到半夜，灯花都落了下来 ~opposite
+- 来了又走了 ~unsaid
+?2 “灯花”是怎样来的？ | Where do the 灯花 come from?
+= 灯芯烧过以后结成的花一样的东西 | 灯花，灯芯烧过后结成的花一样的东西
+- 是窗外飘进来的花瓣，落在灯旁边 ~literal
+- 是诗人画的花 ~unsaid
+?2 这首诗主要写了什么？ | What is the poem mainly about?
+≈ 雨夜等候约好的客人，客人一直没来 | 有约不来过夜半 | 黄梅时节家家雨
+- 江南黄梅时节的雨景和池塘里青蛙的叫声 ~onepart
+- 诗人教孩子下棋 ~unsaid
+
+# 卜算子·咏梅（宋·陆游）
+驿外断桥边，寂寞开无主。已是黄昏独自愁，更著风和雨。
+无意苦争春，一任群芳妒。零落成泥碾作尘，只有香如故。
+注：卜算子，词牌名。开头一句说梅花长在路边的驿站外面、断了的桥旁边。无主，没有人照管、欣赏。著，同“着”，遭受。一任，完全听凭。群芳，百花。碾，压碎。
+?1 “驿外断桥边，寂寞开无主”写出了梅花怎样的处境？ | What is the plum's plight in the opening?
+≈ 长在荒凉的路边，孤零零地开着，没有人照管欣赏 | 驿外断桥边，寂寞开无主 | 无主，没有人照管、欣赏
+- 长在热闹的花园里，许多人来看它、夸它，开得很快乐 ~opposite
+- 梅花长在桥上 ~literal
+?1 “已是黄昏独自愁，更著风和雨”中的“更”字有什么作用？ | What does 更 do?
+≈ 写出梅花在孤独发愁之外，又遭受风雨的打击，处境更难 | 已是黄昏独自愁，更著风和雨 | 著，同“着”，遭受
+- 说明风雨比黄昏更美，梅花在风雨里开得最好 ~opposite
+- 表示时间更晚了 ~sense
+?1 “一任群芳妒”的意思是什么？ | What does 一任群芳妒 mean?
+≈ 完全听凭百花去嫉妒 | 一任群芳妒
+% 注释说“一任”是完全听凭，“群芳”是百花。梅花本来无意和百花争春，百花却嫉妒它；梅花不去理会，随它们去嫉妒。这里写出梅花不争、也不在乎的态度。 | 一任 is let entirely; 群芳 the flowers. The plum does not compete, yet is envied; it pays no heed. The line shows a flower that neither strives nor cares.
+- 一个人去和所有的花比美 ~literal
+- 梅花嫉妒百花开得比自己早、比自己香，心里很不服气 ~who
+?2 “零落成泥碾作尘，只有香如故”表现了梅花怎样的品格？ | What character do the last lines give the plum?
+≈ 即使凋落被碾成灰尘，香气依旧，始终不改本色 | 零落成泥碾作尘 | 只有香如故
+- 梅花落了以后就什么也没有了，又可怜又没用 ~opposite
+- 梅花的颜色很好看 ~unsaid
+?2 “无意苦争春”说明梅花怎样对待百花？ | How does the plum treat the other flowers?
+≈ 不想和百花去争春天的风光 | 无意苦争春 | 一任群芳妒
+- 一心要和百花比个高低，非要在春天里开得最早、最好、最美 ~opposite
+- 梅花喜欢百花 ~unsaid
+?2 这首词借梅花表达了作者怎样的情怀？ | What does the poet express through the plum?
+≈ 身处困境、受人排挤，也要坚守自己的品格 | 寂寞开无主 | 一任群芳妒 | 只有香如故
+- 作者喜欢在黄昏的时候到桥边去看梅花，觉得梅花很好看 ~face
+- 盼望春天快点来 ~nomood
+
+# 望岳（唐·杜甫）
+岱宗夫如何？齐鲁青未了。
+造化钟神秀，阴阳割昏晓。
+荡胸生曾云，决眦入归鸟。
+会当凌绝顶，一览众山小。
+注：这首诗写的是泰山，诗人年轻时在山下远望泰山。齐鲁，古代两个国家，在泰山的北面和南面。造化，大自然。钟，聚集。阴阳，山的北面和南面。曾，同“层”。“决眦”一句，是说睁大眼睛看飞回山林的鸟。会当，一定要。凌，登上。
+?1 “齐鲁青未了”写出了泰山的什么特点？ | What does 齐鲁青未了 show of the mountain?
+≈ 山很大，在齐鲁两地都能望见它青色的山影，没有尽头 | 齐鲁青未了 | 齐鲁，古代两个国家，在泰山的北面和南面
+- 泰山的山顶是青色的石头，太阳一照，就闪出青色的光 ~literal
+- 齐国和鲁国打仗 ~unsaid
+?1 “阴阳割昏晓”的意思是什么？ | What does 阴阳割昏晓 mean?
+≈ 山的北面和南面明暗不同，像被分成了黄昏和早晨 | 阴阳割昏晓 | 阴阳，山的北面和南面
+- 天一会儿阴一会儿晴，从早到晚变来变去 ~sense
+- 有人把山割开 ~literal
+?1 “会当凌绝顶，一览众山小”一句中的“会当”是什么意思？ | What does 会当 mean?
+≈ 一定要 | 会当凌绝顶
+% 诗人在山下望着泰山，说将来“会当凌绝顶”，一定要登上最高的山顶，去看群山都变小的样子。这里说的是一定要做到的决心，不是问会不会。 | Below the mountain he says he will surely climb the summit and see all peaks small: a resolve, not a question of whether.
+- 会不会 ~sense
+- 开会 ~sense
+?2 诗人是在什么地方写泰山的？ | From where does the poet see the mountain?
+≈ 在山下远望 | 会当凌绝顶
+% 最后两句说“会当凌绝顶”，将来一定要登上山顶，可见诗人这时还没有登上去。前面写的齐鲁青色、阴阳昏晓，都是从远处望去看到的泰山。 | 会当凌绝顶 says he will one day climb the top, so he is not yet there; the green over Qi and Lu and the light and shade are the mountain seen from afar.
+- 已经站在泰山最高的山顶上，往下看着周围一座座小山 ~imagined
+- 在家里看画 ~unsaid
+?2 “荡胸生曾云，决眦入归鸟”写了什么？ | What do these lines describe?
+≈ 层层云气让心胸激荡，睁大眼睛看飞回山林的鸟 | 荡胸生曾云，决眦入归鸟 | 曾，同“层”
+- 诗人胸口很闷，看见天上的鸟都飞走了，心里很难过 ~nomood
+- 诗人在山上捉鸟 ~literal
+?2 最后两句表达了诗人怎样的志向？ | What ambition is in the last lines?
+≈ 不怕困难、敢于登上顶峰的雄心 | 会当凌绝顶 | 一览众山小
+- 诗人觉得别的山都很小，不值得一看，只有泰山才值得去 ~misread
+- 想在山顶住下来 ~unsaid
+
+# 野望（唐·王绩）
+东皋薄暮望，徙倚欲何依。
+树树皆秋色，山山唯落晖。
+牧人驱犊返，猎马带禽归。
+相顾无相识，长歌怀采薇。
+注：开头一句说诗人傍晚在家乡的东边高地上远望。薄暮，傍晚。徙倚，走来走去。牧人赶着小牛回家。采薇，古代有两个人不愿做官，隐居在山中采野菜吃，这里指想过隐居的生活。
+?1 “徙倚欲何依”写出了诗人怎样的心情？ | What mood is in 徙倚欲何依?
+≈ 走来走去，不知道依靠什么，心里孤独迷茫 | 徙倚欲何依 | 徙倚，走来走去
+- 诗人找不到可以靠着休息的地方，走得很累，想坐下来 ~literal
+- 心情愉快 ~opposite
+?1 “树树皆秋色，山山唯落晖”描写了怎样的景色？ | What scene do these lines paint?
+≈ 每棵树都是秋天的颜色，每座山都只有落日的余光 | 树树皆秋色，山山唯落晖
+% “树树”是每一棵树，“山山”是每一座山。树都染上了秋色，山上只剩落日的余光，一片萧条安静的傍晚景色，和诗人的孤独心情相合。 | 树树 is every tree, 山山 every hill. Every tree in autumn color, every hill only the last light: a bare, quiet dusk that matches his loneliness.
+- 春天的山上开满了花，树木绿油油的，到处都是鸟叫声 ~opposite
+- 只有一棵树 ~literal
+?1 “牧人驱犊返，猎马带禽归”中的人们在做什么？ | What are the people doing?
+= 牧人赶着小牛回家，打猎的人带着猎物回来 | 牧人驱犊返，猎马带禽归 | 牧人赶着小牛回家
+- 牧人和打猎的人一起出门，要到山里去 ~opposite
+- 牧人卖牛 ~unsaid
+?2 “相顾无相识”说明了什么？ | What does 相顾无相识 show?
+≈ 周围的人虽然都回家了，却没有一个是诗人的知心朋友 | 相顾无相识 | 长歌怀采薇
+- 诗人刚刚搬到这里，什么人也不认识，想去和牧人交朋友 ~unsaid
+- 牧人不认识路 ~who
+?2 “长歌怀采薇”表达了诗人怎样的想法？ | What does 长歌怀采薇 express?
+≈ 想念古代隐居的人，也想过隐居的生活 | 长歌怀采薇 | 这里指想过隐居的生活
+- 想到山上去采野菜，回家做一顿好吃的晚饭 ~literal
+- 喜欢唱歌 ~onepart
+?2 这首诗的感情基调是怎样的？ | What is the poem's emotional tone?
+≈ 孤独、苦闷 | 徙倚欲何依 | 相顾无相识
+- 欢快、热闹，诗人看到秋天丰收的景象，心里很高兴 ~nomood
+- 愤怒 ~nomood
+
+# 渔家傲·秋思（宋·范仲淹）
+塞下秋来风景异，衡阳雁去无留意。四面边声连角起，千嶂里，长烟落日孤城闭。
+浊酒一杯家万里，燕然未勒归无计。羌管悠悠霜满地，人不寐，将军白发征夫泪。
+注：渔家傲，词牌名。范仲淹当时在西北边地带兵守边。塞下，边境上。衡阳雁去，传说大雁飞到衡阳就不再往南飞。边声，边地特有的声音。角，军中吹的号角。千嶂，一座座像屏障一样的山。燕然未勒，还没有打败敌人、立下战功。羌管，一种笛子。人不寐，人睡不着。征夫，守边的士兵。
+?1 “衡阳雁去无留意”写出了什么？ | What does this line show?
+≈ 边地秋天荒凉，连大雁都毫不留恋地往南飞走了 | 衡阳雁去无留意 | 塞下秋来风景异
+- 大雁很喜欢衡阳，所以飞到那里去住下，再也不回来了 ~misread
+- 衡阳有很多大雁 ~detail
+?1 “长烟落日孤城闭”描写了怎样的景象？ | What scene does this line paint?
+≈ 落日下烟雾缭绕，一座孤城早早地关上了城门 | 长烟落日孤城闭 | 千嶂里
+- 城里的人们点起了炊烟，在落日下高高兴兴地做晚饭 ~nomood
+- 城门大开 ~opposite
+?1 “浊酒一杯家万里”中“一杯”和“万里”放在一起，有什么效果？ | What do 一杯 and 万里 do together?
+≈ 一杯酒消不了离家万里的思念，写出思乡之情的深 | 浊酒一杯家万里
+% “一杯”很少，“万里”很远。守边的人借一杯浊酒想解愁，可家在万里之外，这一点酒怎么消得了这么深的思念？少和多放在一起，思乡的情就显得更重了。 | One cup is little, ten thousand li far. A cup of rough wine against a home so distant cannot ease the longing; the small set beside the vast makes the homesickness heavier.
+- 说明边地的酒很好喝，一杯酒就能让人醉上很久 ~unsaid
+- 说明家里很穷 ~unsaid
+?2 “燕然未勒归无计”说明守边的人为什么不能回家？ | Why can the soldiers not go home?
+≈ 还没有打败敌人、立下战功，没有办法回去 | 燕然未勒归无计 | 燕然未勒，还没有打败敌人、立下战功
+- 回家的路太远了，又下了霜，路上不好走 ~unsaid
+- 他们不想回家 ~opposite
+?2 “将军白发征夫泪”写出了什么？ | What does the last line show?
+≈ 将军和士兵都因长期守边、思念家乡而愁苦 | 人不寐 | 将军白发征夫泪
+- 将军年纪很大了，头发都白了，士兵们为他难过得流下了眼泪 ~misread
+- 士兵在打仗时受伤了 ~unsaid
+?2 这首词表达了怎样的感情？ | What feelings does the poem carry?
+≈ 守边将士的思乡之情和不能立功回家的忧愁 | 浊酒一杯家万里 | 燕然未勒归无计 | 将军白发征夫泪
+- 对边地秋天独特风景的喜爱和赞美 ~onepart
+- 对敌人的害怕 ~nomood
+
+# 南乡子·登京口北固亭有怀（宋·辛弃疾）
+何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。
+年少万兜鍪，坐断东南战未休。天下英雄谁敌手？曹刘。生子当如孙仲谋。
+注：南乡子，词牌名。辛弃疾当时在京口做官，北方的土地被金兵占领了很多年。神州，指中原。万兜鍪，指千军万马。坐断，占据。曹刘，曹操和刘备。孙仲谋，孙权，三国时吴国的君主，年纪很轻就守住了东南。
+?1 “千古兴亡多少事？悠悠”一句是什么语气？ | In what mood is this line?
+≈ 自问自答，感叹历史上的兴亡变化太多太久 | 千古兴亡多少事？悠悠 | 不尽长江滚滚流
+- 诗人真的不知道历史上发生了多少事，在请教别人 ~face
+- 很高兴 ~nomood
+?1 “不尽长江滚滚流”这一句有什么作用？ | What does this line do?
+≈ 用长江不停地流比历史不断地变化，写出作者的感慨 | 千古兴亡多少事 | 不尽长江滚滚流
+- 只是写长江的水很多、流得很急，跟前面说的事没有一点关系 ~nolikening
+- 说明作者在江上坐船 ~unsaid
+?1 “天下英雄谁敌手？曹刘”的意思是什么？ | What does this line mean?
+≈ 天下的英雄谁能和孙权相比？只有曹操和刘备 | 天下英雄谁敌手？曹刘 | 曹刘，曹操和刘备
+- 天下的英雄都打不过曹操和刘备两个人 ~who
+- 曹刘是一个人 ~literal
+?2 作者为什么称赞孙权？ | Why does the poet praise Sun Quan?
+≈ 孙权年纪很轻就带兵占据东南，和曹操刘备对抗 | 年少万兜鍪，坐断东南战未休 | 年纪很轻就守住了东南
+- 孙权是作者的老朋友，两个人一起在京口做过官 ~unsaid
+- 孙权很会写词 ~unsaid
+?2 作者是在什么地方远望的？ | Where does the poet look out from?
+= 北固楼上 | 满眼风光北固楼
+- 长江上的一条小船里，一边划船一边看两岸的风光 ~unsaid
+- 京口的城门外 ~detail
+?2 “生子当如孙仲谋”表达了作者怎样的感情？ | What feeling is in the last line?
+≈ 盼望有孙权那样的英雄出来，收复北方 | 生子当如孙仲谋 | 何处望神州 | 北方的土地被金兵占领了很多年
+- 作者想要一个儿子，给儿子取名叫孙仲谋 ~literal
+- 作者很羡慕孙权的家 ~face
+
+# 赤壁（唐·杜牧）
+折戟沉沙铁未销，自将磨洗认前朝。
+东风不与周郎便，铜雀春深锁二乔。
+注：三国时，孙权、刘备的军队在赤壁用火攻打败了曹操。折戟，断了的兵器。前朝，指三国时代。周郎，周瑜，吴国的将领。铜雀，曹操建的一座台。二乔，吴国的两位美女，大乔和小乔。
+?1 “折戟沉沙铁未销”写的是什么？ | What does the first line describe?
+≈ 一支断了的兵器埋在沙里，铁还没有锈烂 | 折戟沉沙铁未销 | 折戟，断了的兵器
+- 有人在沙滩上打铁，做了一支新的兵器 ~opposite
+- 一块铁沉到了江底 ~literal
+?1 “自将磨洗认前朝”的意思是什么？ | What does this line mean?
+≈ 自己把它磨光洗净，认出是三国时代的东西 | 自将磨洗认前朝 | 前朝，指三国时代
+- 诗人自己去打磨兵器，准备去打仗 ~unsaid
+- 诗人认识前朝的人 ~literal
+?1 “东风不与周郎便”中的“东风”指什么？ | What is the east wind here?
+≈ 帮助周瑜火攻曹军的风 | 东风不与周郎便
+% 赤壁之战中，吴军用火攻打败了曹军，火要靠风才能烧到对面。诗句说“东风不与周郎便”，假如东风不给周瑜方便，可见这东风就是帮周瑜放火的风。 | At Red Cliff fire won the day, and fire needs wind to cross. Had the east wind not favored Zhou Yu, the line says; so it is the wind that carried his fire.
+- 春天从东边吹来的暖风，让铜雀台的春天来得更早 ~sense
+- 一个人的名字 ~literal
+?2 诗人是由什么想到赤壁之战的？ | What makes the poet think of the battle?
+= 一支埋在沙里的断戟 | 折戟沉沙铁未销
+- 诗人读了一本三国的历史书 ~unsaid
+- 看到了铜雀台 ~imagined
+?2 “铜雀春深锁二乔”是在假设什么？ | What does the last line suppose?
+≈ 如果没有东风，吴国就会打败，二乔会被曹操关进铜雀台 | 东风不与周郎便 | 铜雀春深锁二乔
+- 说的是二乔真的被关在铜雀台里，过着孤单的日子 ~imagined
+- 二乔住在铜雀台 ~literal
+?2 这首诗表达了诗人怎样的看法？ | What view does the poet give?
+≈ 赤壁之战的胜利有偶然的机会，靠了东风的帮助 | 东风不与周郎便
+% 诗人说，如果东风不给周瑜方便，结局就会完全不同。这是说周瑜的胜利有一部分靠的是运气，并不全是本领。诗人借历史说出了自己的看法。 | Had the east wind not favored Zhou Yu, all would differ: his victory owed part to luck, not skill alone. The poet speaks his view through history.
+- 诗人认为周瑜是天下最会打仗的人，什么条件都不需要 ~opposite
+- 诗人想去铜雀台 ~unsaid
+
+# 题破山寺后禅院（唐·常建）
+清晨入古寺，初日照高林。
+竹径通幽处，禅房花木深。
+山光悦鸟性，潭影空人心。
+万籁此俱寂，但余钟磬音。
+注：破山寺，在今天的江苏。禅房，和尚住的房子。悦，使……高兴。空人心，使人心里一片清静。万籁，各种声音。俱，都。但余，只留下。钟磬音，寺里敲钟和敲击乐器的声音。
+?1 “竹径通幽处，禅房花木深”描写了怎样的景色？ | What scene do these lines paint?
+≈ 竹林中的小路通向幽静的地方，禅房掩映在茂密的花木里 | 竹径通幽处，禅房花木深
+% 小路两边是竹子，弯弯曲曲通到幽静深处；和尚住的禅房藏在花草树木中间。“通”和“深”写出寺院深而静，越走越安静。 | A path lined with bamboo winds into quiet depth; the monks' rooms lie hidden in flowering trees. 通 and 深 make the temple deep and still.
+- 竹子长得很高，把路都挡住了，人进不去 ~opposite
+- 禅房在山顶上 ~unsaid
+?1 “山光悦鸟性”中的“悦”是什么意思？ | What does 悦 mean here?
+≈ 使……高兴 | 山光悦鸟性
+% “山光悦鸟性”和下一句“潭影空人心”结构一样：山光使鸟儿欢快，潭影使人心清静。“悦”在这里是让鸟高兴，不只是说高兴的样子。 | The line pairs with 潭影空人心: the light makes the birds glad as the pool makes the mind still. 悦 is to gladden, not merely glad.
+- 喜悦的样子 ~sense
+- 讨厌 ~opposite
+?1 “万籁此俱寂，但余钟磬音”写出了寺院怎样的特点？ | What do these lines show of the temple?
+≈ 各种声音都静下来，只有钟磬声，更显出寺院的安静 | 万籁此俱寂，但余钟磬音 | 万籁，各种声音
+- 寺院里钟声一直不停，响得很吵，让人听了心烦 ~nomood
+- 寺院里没有人 ~unsaid
+?2 诗人是什么时候来到寺院的？ | When does the poet arrive?
+= 清晨 | 清晨入古寺
+- 傍晚太阳快要落山的时候 ~detail
+- 半夜 ~detail
+?2 “潭影空人心”说明了什么？ | What does 潭影空人心 show?
+≈ 清澈的潭水倒影让人心里一片清静 | 潭影空人心 | 空人心，使人心里一片清静
+- 潭水很深，人看了心里害怕，觉得空落落的，很难过 ~nomood
+- 人掉进了潭里 ~literal
+?2 这首诗表达了诗人怎样的感情？ | What feeling does the poem carry?
+≈ 对寺院幽静景色的喜爱，以及心中的宁静 | 竹径通幽处 | 潭影空人心 | 万籁此俱寂
+- 对寺院里敲钟的和尚的同情，觉得他们每天都很辛苦 ~unsaid
+- 对家乡的思念 ~nomood
+
+# 秋词（唐·刘禹锡）
+自古逢秋悲寂寥，我言秋日胜春朝。
+晴空一鹤排云上，便引诗情到碧霄。
+注：刘禹锡当时被贬到外地做官。寂寥，冷落、孤单。春朝，春天。排云，推开云层。碧霄，蓝天。
+?1 “自古逢秋悲寂寥”说的是什么？ | What does the first line say?
+≈ 自古以来，人们一到秋天就感到悲伤冷落 | 自古逢秋悲寂寥 | 寂寥，冷落、孤单
+- 诗人自己一到秋天就很难过，觉得秋天最冷清 ~who
+- 秋天很热闹 ~opposite
+?1 “我言秋日胜春朝”和第一句是什么关系？ | How does the second line stand to the first?
+≈ 用自己的看法和古人的看法相反，说秋天比春天好 | 自古逢秋悲寂寥 | 我言秋日胜春朝
+- 两句意思一样，都在说秋天让人伤心，春天才是最好的时候 ~nocompare
+- 第二句写春天的景色 ~sense
+?1 “晴空一鹤排云上”描写了怎样的画面？ | What picture does this line paint?
+≈ 晴朗的天空中，一只鹤推开云层高高地飞上去 | 晴空一鹤排云上 | 排云，推开云层
+- 天空中有很多鹤排成一队飞过 ~literal
+- 鹤从云上落下来 ~opposite
+?2 诗中的鹤是怎样飞的？ | How does the crane fly?
+= 在晴空中推开云层往上飞 | 晴空一鹤排云上
+- 在阴天里低低地贴着江面飞，一会儿就落到了沙滩上 ~opposite
+- 跟着鹤群飞 ~literal
+?2 “便引诗情到碧霄”表达了什么？ | What does the last line express?
+≈ 看到鹤高飞，诗人的诗兴也跟着飞上蓝天 | 晴空一鹤排云上 | 便引诗情到碧霄
+- 诗人想骑着鹤飞到天上去，再也不回来 ~imagined
+- 诗人在写云 ~onepart
+?2 这首诗表现了诗人怎样的精神？ | What spirit does the poem show?
+≈ 身处逆境也乐观向上，不随大家悲秋 | 我言秋日胜春朝 | 刘禹锡当时被贬到外地做官
+- 诗人很怕冷，所以只喜欢秋天，不喜欢别的季节 ~unsaid
+- 悲伤 ~opposite
+
+# 竹枝词（唐·刘禹锡）
+杨柳青青江水平，闻郎江上唱歌声。
+东边日出西边雨，道是无晴却有晴。
+注：竹枝词，是根据民歌改写的一种诗。郎，女子对心上人的称呼。晴，和“情”同音。
+?1 “杨柳青青江水平”描写了怎样的景色？ | What scene does the first line paint?
+= 江边杨柳青青，江水平静 | 杨柳青青江水平
+- 秋天的杨柳叶子都黄了，江上的风浪很大 ~opposite
+- 杨柳长在水里 ~literal
+?1 “闻郎江上唱歌声”中的“郎”指谁？ | Who is 郎?
+≈ 女子的心上人 | 闻郎江上唱歌声 | 郎，女子对心上人的称呼
+- 女子的哥哥，从江上划船回来 ~who
+- 一个姓郎的人 ~literal
+?1 “东边日出西边雨”写的是怎样的天气？ | What weather does this line describe?
+= 东边出太阳，西边在下雨 | 东边日出西边雨
+- 早上出太阳，晚上下大雨 ~sense
+- 一直下雨 ~detail
+?2 “道是无晴却有晴”中的“晴”还有什么意思？ | What else does 晴 mean here?
+≈ 和“情”同音，暗指感情 | 道是无晴却有晴 | 晴，和“情”同音
+- 只是说天气晴不晴，没有别的意思 ~literal
+- 指太阳出来 ~onepart
+?2 女子听到歌声时心里怎样？ | What does the girl feel on hearing the song?
+≈ 猜不透对方的心意，又希望他对自己有情 | 闻郎江上唱歌声 | 道是无晴却有晴
+- 她很讨厌这个人唱歌，觉得太吵了，想让他别唱 ~opposite
+- 她在担心下雨 ~face
+?2 结合注释，竹枝词是一种什么样的诗？ | Given the note, what kind of poem is a 竹枝词?
+= 根据民歌改写的诗 | 竹枝词，是根据民歌改写的一种诗
+- 专门写竹子的诗 ~literal
+- 古代皇帝写的诗 ~unsaid
 `;
