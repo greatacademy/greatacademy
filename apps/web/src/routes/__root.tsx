@@ -102,7 +102,7 @@ function Root() {
         <AccessGate />
         <SubjectStyles />
         {!task && <Header sidebar={sidebar} />}
-        <div className={sidebar ? "lg:pl-[var(--sidebar-width,256px)]" : ""}>
+        <div className={sidebar ? "lg:pl-[var(--sidebar-width,200px)]" : ""}>
           <main
             className={task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`}
           >
