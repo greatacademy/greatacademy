@@ -362,6 +362,7 @@ function signedIn(extra: Record<string, unknown>) {
         canDecide: true,
       }),
       [`POST ${accountUrl}/GetSettings`]: json({ username: "learner" }),
+      [`POST ${accountUrl}/ListGuardedLearners`]: json({ learners: [] }),
       ...extra,
     },
     storage: { "ga.session": "tok.sig" },
@@ -617,20 +618,38 @@ const settingsNetwork = {
   [`POST ${authUrl}/delete-user`]: json({ success: true }),
 };
 
+/** openSettings opens the settings from the account menu at the sidebar's foot, as on the web. */
+async function openSettings(app: Awaited<ReturnType<typeof open>>): Promise<void> {
+  await app.press("role:button[, account menu]");
+  await app.press("role:menuitem[Settings]");
+}
+
 test("keeps the language chosen in the settings", async () => {
-  const app = await open("./App.tsx", { storage: { "ga.session": "tok.sig" }, network: settingsNetwork, platform: "macos" });
-  await app.press("label:Settings");
+  const app = await open("./App.tsx", {
+    storage: { "ga.session": "tok.sig" },
+    network: settingsNetwork,
+    platform: "macos",
+    width: 1200,
+    height: 800,
+  });
+  await openSettings(app);
   await app.press("text:简体中文");
   await app.waitFor("text:语言");
   expect(app.storage()["ga.language"]).toBe("zh-CN");
-  const again = await open("./App.tsx", { storage: app.storage(), network: settingsNetwork, platform: "macos" });
-  await again.waitFor("label:设置");
+  const again = await open("./App.tsx", { storage: app.storage(), network: settingsNetwork, platform: "macos", width: 1200, height: 800 });
+  await again.waitFor("text:更多");
 });
 
 test("deletes the account after its password and a confirmation", async () => {
-  const app = await open("./App.tsx", { storage: { "ga.session": "tok.sig" }, network: settingsNetwork, platform: "macos" });
+  const app = await open("./App.tsx", {
+    storage: { "ga.session": "tok.sig" },
+    network: settingsNetwork,
+    platform: "macos",
+    width: 1200,
+    height: 800,
+  });
   app.onDialog(() => "Delete my account");
-  await app.press("label:Settings");
+  await openSettings(app);
   await app.scroll("text:Contrast", 1500);
   await app.press("text:Delete my account");
   await app.type("label:Password", "correct horse");
@@ -822,7 +841,8 @@ test("lists the courses by shelf as the web does, the learner's with how far the
     platform: "macos",
   });
   await app.press("label:Mathematics, switch subject");
-  await app.press("text:Course catalog");
+  // The switcher's link, after the sidebar's own.
+  await app.press("text:Course catalog >> nth=1");
   await app.waitFor("text:Learned 1 / 2");
   // The shelves come first; the roadmap of the subject's courses follows them.
   const all = app.texts();
@@ -926,6 +946,8 @@ test("turns a purpose on and, after asking, off on the privacy page", async () =
   const app = await open("./App.tsx", {
     storage: { "ga.session": "tok.sig" },
     platform: "macos",
+    width: 1200,
+    height: 800,
     network: {
       ...settingsNetwork,
       [`POST ${privacyUrl}/ListConsents`]: () =>
@@ -947,7 +969,7 @@ test("turns a purpose on and, after asking, off on the privacy page", async () =
       },
     },
   });
-  await app.press("label:Settings");
+  await openSettings(app);
   await app.scroll("text:Contrast", 600);
   await app.press("text:Privacy and your data");
   await app.waitFor("text:AI-judged writing");
@@ -996,7 +1018,7 @@ test("follows a learner with a code and sets their daily limit", async () => {
       },
     },
   });
-  await app.press("label:Settings");
+  await openSettings(app);
   await app.scroll("text:Contrast", 1500);
   await app.press("text:Learners you follow");
   await app.waitFor("text:You are not following anyone yet.");

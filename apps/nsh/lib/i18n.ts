@@ -388,6 +388,8 @@ const messages = {
     sendLink: "Send the link",
     signOutTitle: "Sign out on this device?",
     theme: "Theme",
+    navMore: "More",
+    navLearners: "Learners",
     themes: { system: "System", light: "Light", dark: "Dark" },
     welcomeBody:
       "Great Academy finds out what you already know, teaches the next step in small pieces, and brings each topic back just before you would forget it.",
@@ -941,6 +943,8 @@ const messages = {
     sendLink: "发送链接",
     signOutTitle: "在这台设备上退出登录？",
     theme: "主题",
+    navMore: "更多",
+    navLearners: "学习者",
     themes: { system: "跟随系统", light: "浅色", dark: "深色" },
     welcomeBody: "Great Academy 先弄清你已经会什么，再把下一步拆成小块来教，并在你快要忘记之前安排复习。",
     welcomeEyebrow: "自适应数学课程，从小学到大学",

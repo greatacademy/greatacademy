@@ -3,7 +3,7 @@ import { computed, effect, mount, platform, untracked, View } from "nsh";
 import { NavPage, NavStack } from "nsh/base";
 
 import { access } from "./lib/auth.ts";
-import { HEADER_HEIGHT, sidebarShown } from "./lib/chrome.ts";
+import { HEADER_HEIGHT, sidebarShown, sidebarWidth } from "./lib/chrome.ts";
 import { ACCESS, AGE, afterSignUp, ENTRY, HOME, nav, OPEN, tab, WELCOME } from "./lib/nav.ts";
 import { comeBack, watchForeground } from "./lib/net.ts";
 import { restorePrefs } from "./lib/prefs.ts";
@@ -194,7 +194,7 @@ function App() {
       <If when={tabsShown()}>
         <PhoneTabs />
       </If>
-      <OfflineNote bottom={24 + barSpace()} />
+      <OfflineNote bottom={24 + barSpace()} left={sidebar() ? sidebarWidth() : 0} />
       <Launch />
     </View>
   );

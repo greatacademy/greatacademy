@@ -1040,12 +1040,21 @@ export function PullScroll(props: {
   );
 }
 
-/** OfflineNote floats over the page while the server cannot be reached. */
-export function OfflineNote(props: { bottom: number }) {
+/** OfflineNote floats over the page while the server cannot be reached, centered over the pages beside a desktop's sidebar. */
+export function OfflineNote(props: { bottom: number; left?: number }) {
   return (
     <If when={!online()}>
       {/* A full-width row centers the note: the page lays its children out in a row, so alignSelf would center it vertically. */}
-      <View style={{ alignItems: "center", bottom: props.bottom, pointerEvents: "box-none", left: 0, position: "absolute", right: 0 }}>
+      <View
+        style={{
+          alignItems: "center",
+          bottom: props.bottom,
+          pointerEvents: "box-none",
+          left: props.left ?? 0,
+          position: "absolute",
+          right: 0,
+        }}
+      >
         <View
           android={{ accessibilityLiveRegion: "polite" }}
           style={{

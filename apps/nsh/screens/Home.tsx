@@ -1,21 +1,40 @@
-import { Band } from "@ga/proto/privacy/v1/privacy_pb";
-import { Image, keymap, platform, safeAreaInsets, signal, Text, View } from "nsh";
+import type { Appearance } from "@ga/design";
+import { Image, type JSX, keymap, platform, safeAreaInsets, signal, Text, View } from "nsh";
 import { NavPage, Popover } from "nsh/base";
 import { TabBar } from "nsh/mobile";
 
-import caretDown from "../assets/icons/caret-down.svg";
+import bookOpen from "../assets/icons/book-open.svg";
+import bookOpenFill from "../assets/icons/book-open-fill.svg";
+import books from "../assets/icons/books.svg";
+import booksFill from "../assets/icons/books-fill.svg";
+import caretUpDown from "../assets/icons/caret-up-down.svg";
+import chartLineUp from "../assets/icons/chart-line-up.svg";
+import chartLineUpFill from "../assets/icons/chart-line-up-fill.svg";
+import monitor from "../assets/icons/monitor.svg";
+import moon from "../assets/icons/moon.svg";
+import playCircle from "../assets/icons/play-circle.svg";
+import playCircleFill from "../assets/icons/play-circle-fill.svg";
+import sun from "../assets/icons/sun.svg";
+import trophy from "../assets/icons/trophy.svg";
+import trophyFill from "../assets/icons/trophy-fill.svg";
+import userCircle from "../assets/icons/user-circle.svg";
+import usersThree from "../assets/icons/users-three.svg";
+import usersThreeFill from "../assets/icons/users-three-fill.svg";
+import logo from "../assets/logo.svg";
 import course from "../assets/tabs/courses.svg";
 import learn from "../assets/tabs/learn.svg";
 import me from "../assets/tabs/me.svg";
 import progress from "../assets/tabs/progress.svg";
 import gear from "../assets/tabs/settings.svg";
-import { access, sessionUser } from "../lib/auth.ts";
+import { sessionUser } from "../lib/auth.ts";
 import { HEADER_HEIGHT, sidebarWidth } from "../lib/chrome.ts";
 import { m } from "../lib/i18n.ts";
-import { nav, openTab, TABS, type TabId, tab } from "../lib/nav.ts";
-import { resizeSidebar, SIDEBAR_WIDTHS, sidebarSpan } from "../lib/prefs.ts";
+import { HOME, nav, openTab, type Route, TABS, type TabId, tab } from "../lib/nav.ts";
+import { appearance, chooseAppearance, resizeSidebar, SIDEBAR_WIDTHS, sidebarSpan } from "../lib/prefs.ts";
 import { p } from "../lib/privacy-text.ts";
-import { SubjectSwitcher, usePlace } from "../lib/subject.tsx";
+import { query } from "../lib/query.ts";
+import { account, timeZone } from "../lib/rpc.ts";
+import { SubjectSwitcher, tint, usePlace } from "../lib/subject.tsx";
 import { barStyle, colors, glass, headerStyle, isDark, TopBar } from "../lib/ui.tsx";
 import { CourseTab } from "./CourseTab.tsx";
 import { Header } from "./Header.tsx";
@@ -181,33 +200,6 @@ function Hint(props: { index: number; hovered: boolean }) {
   );
 }
 
-/** SidebarButton is a small square button in the sidebar with an icon: the collapse and settings buttons. */
-function SidebarButton(props: { icon: typeof gear; label: string; tooltip?: string; chosen?: boolean; onPress: () => void }) {
-  return (
-    <View
-      role="button"
-      accessibilityLabel={props.label}
-      accessibilityState={props.chosen === undefined ? undefined : { selected: props.chosen }}
-      tooltip={props.tooltip ?? props.label}
-      onPress={props.onPress}
-      hoverStyle={{ backgroundColor: props.chosen ? colors()["accent-soft"] : colors().line }}
-      style={{
-        alignItems: "center",
-        backgroundColor: props.chosen ? colors()["accent-soft"] : "transparent",
-        borderRadius: 8,
-        height: 32,
-        justifyContent: "center",
-        width: 32,
-      }}
-    >
-      <Image src={props.icon} style={{ height: 20, tintColor: props.chosen ? colors().accent : colors().muted, width: 20 }} />
-    </View>
-  );
-}
-
-/** sidebarRow is the width of a row's content in full, which a narrower sidebar clips rather than lays out again. */
-const sidebarRow = () => sidebarSpan() - 24;
-
 /**
  * SidebarResizer is the sidebar's edge below the title bar's row while it shows in full, as on the web: dragging it
  * widens or narrows the sidebar within SIDEBAR_WIDTHS, a double click returns it to the narrowest, and the width is
@@ -298,30 +290,71 @@ export function ContentCorner() {
 }
 
 /** MenuItem is one line of the account menu; choosing it closes the menu first. */
-function MenuItem(props: { label: string; tone?: "bad"; onPress: () => void }) {
+function MenuItem(props: { label: string; onPress: () => void }) {
   return (
     <Text
       role="menuitem"
       onPress={props.onPress}
       hoverStyle={{ backgroundColor: colors().line }}
-      style={{
-        borderRadius: 8,
-        color: props.tone === "bad" ? colors().bad : colors().ink,
-        fontSize: 14,
-        paddingHorizontal: 10,
-        paddingVertical: 8,
-      }}
+      style={{ borderRadius: 8, color: colors().ink, fontSize: 14, paddingHorizontal: 12, paddingVertical: 8 }}
     >
       {props.label}
     </Text>
   );
 }
 
+/** Theme is a theme the account menu's switch chooses. */
+type Theme = Appearance["theme"];
+
+/** THEMES are the themes on the account menu's switch, in the web's order. */
+const THEMES: readonly Theme[] = ["system", "light", "dark"];
+
+/** THEME_ICONS are the icons of the themes on the account menu's switch, as on the web. */
+const THEME_ICONS: Record<Theme, typeof sun> = { system: monitor, light: sun, dark: moon };
+
+/** ThemeButtons switch the theme from the account menu's head, as on the web: the system's, light and dark. */
+function ThemeButtons() {
+  return (
+    <View
+      role="radiogroup"
+      accessibilityLabel={m().theme}
+      style={{
+        backgroundColor: colors().page,
+        borderColor: colors().line,
+        borderRadius: 8,
+        borderWidth: 1,
+        flexDirection: "row",
+        flexShrink: 0,
+        padding: 2,
+      }}
+    >
+      <Each of={[...THEMES]}>
+        {(theme) => {
+          const chosen = () => appearance().theme === theme();
+          return (
+            <View
+              role="radio"
+              accessibilityLabel={m().themes[theme()]}
+              accessibilityState={{ checked: chosen() }}
+              tooltip={m().themes[theme()]}
+              onPress={() => chooseAppearance({ ...appearance(), theme: theme() })}
+              style={{ backgroundColor: chosen() ? colors().surface : "transparent", borderRadius: 6, padding: 6 }}
+            >
+              <Image src={THEME_ICONS[theme()]} style={{ height: 16, tintColor: chosen() ? colors().ink : colors().muted, width: 16 }} />
+            </View>
+          );
+        }}
+      </Each>
+    </View>
+  );
+}
+
 /**
- * AccountMenu is who is signed in at the sidebar's foot, which opens a menu above it as the web's account menu does:
- * the name and email, then the course catalog, the league, the learners followed, the settings and signing out.
+ * AccountMenu is who is signed in at the sidebar's foot, a row across it as on the web, which opens the web's account
+ * menu above it: the name and email beside the theme's switch, then the course catalog, the learners followed, the
+ * settings and signing out.
  */
-function AccountMenu(props: { name: string; width: number }) {
+function AccountMenu(props: { name: string }) {
   const shown = signal(false);
   const email = () => sessionUser()?.email ?? "";
   const go = (run: () => void) => () => {
@@ -334,7 +367,7 @@ function AccountMenu(props: { name: string; width: number }) {
       onOpenChange={({ open }) => shown.set(open)}
       placement="top"
       align="start"
-      offset={6}
+      offset={4}
       margin={8}
       popupStyle={{
         backgroundColor: colors().surface,
@@ -343,7 +376,7 @@ function AccountMenu(props: { name: string; width: number }) {
         borderWidth: 1,
         gap: 2,
         padding: 6,
-        width: 260,
+        width: 288,
       }}
       trigger={
         <View
@@ -352,165 +385,213 @@ function AccountMenu(props: { name: string; width: number }) {
           hoverStyle={{ backgroundColor: colors().line }}
           style={{
             alignItems: "center",
-            alignSelf: "flex-start",
             borderRadius: 8,
             flexDirection: "row",
-            gap: 8,
-            height: 32,
-            maxWidth: props.width,
-            paddingLeft: 6,
-            paddingRight: 8,
+            gap: 10,
+            paddingHorizontal: 8,
+            paddingVertical: 8,
+            width: "100%",
           }}
         >
-          <View
-            style={{
-              alignItems: "center",
-              backgroundColor: colors()["accent-soft"],
-              borderRadius: 11,
-              height: 22,
-              justifyContent: "center",
-              width: 22,
-            }}
-          >
-            <Text style={{ color: colors().accent, fontSize: 11, fontWeight: "600" }}>{[...props.name][0]?.toUpperCase() ?? ""}</Text>
-          </View>
-          <Text style={{ color: colors().ink, flexShrink: 1, fontSize: 14, fontWeight: "500", numberOfLines: 1 }}>{props.name}</Text>
-          <Image src={caretDown} style={{ height: 12, tintColor: colors().muted, width: 12 }} />
+          <Image src={userCircle} style={{ height: 26, tintColor: colors().muted, width: 26 }} />
+          <Text style={{ color: colors().ink, flex: 1, fontSize: 14, fontWeight: "500", minWidth: 0, numberOfLines: 1 }}>{props.name}</Text>
+          <Image src={caretUpDown} style={{ height: 16, tintColor: colors().muted, width: 16 }} />
         </View>
       }
     >
       <View
         style={{
+          alignItems: "center",
           borderBottomWidth: 1,
           borderColor: colors().line,
-          gap: 2,
+          flexDirection: "row",
+          gap: 12,
           marginBottom: 4,
-          paddingBottom: 8,
-          paddingHorizontal: 10,
-          paddingTop: 4,
+          paddingBottom: 10,
+          paddingHorizontal: 12,
+          paddingTop: 6,
         }}
       >
-        <Text style={{ color: colors().ink, fontSize: 14, fontWeight: "600", numberOfLines: 1 }}>{props.name}</Text>
-        <If when={email() && !email().endsWith(".invalid")}>
-          <Text style={{ color: colors().muted, fontSize: 12, numberOfLines: 1 }}>{email()}</Text>
-        </If>
+        <View style={{ flex: 1, gap: 2, minWidth: 0 }}>
+          <Text style={{ color: colors().ink, fontSize: 14, fontWeight: "500", numberOfLines: 1 }}>{props.name}</Text>
+          <If when={email() && !email().endsWith(".invalid")}>
+            <Text style={{ color: colors().muted, fontSize: 12, numberOfLines: 1 }}>{email()}</Text>
+          </If>
+        </View>
+        <ThemeButtons />
       </View>
-      <MenuItem label={m().courses} onPress={go(() => nav.push({ name: "courses" }))} />
-      <MenuItem label={m().league} onPress={go(() => nav.push({ name: "standings" }))} />
-      <If when={access()?.band === Band.ADULT}>
-        <MenuItem label={p().guardedTitle} onPress={go(() => nav.push({ name: "learners" }))} />
-      </If>
+      <MenuItem label={m().courses} onPress={go(() => openPage("courses"))} />
+      <MenuItem label={p().guardedTitle} onPress={go(() => openPage("learners"))} />
       <MenuItem label={m().settingsTab} onPress={go(() => openTab("me"))} />
-      <View style={{ backgroundColor: colors().line, height: 1, marginVertical: 4 }} />
       <MenuItem label={m().signOut} onPress={go(() => void confirmSignOut())} />
     </Popover>
   );
 }
 
+/** openPage opens a page of the sidebar's More from wherever the window is, as the web's links do. */
+function openPage(name: "standings" | "learners" | "courses"): void {
+  nav.setRoutes([HOME, { name } as Route]);
+}
+
+/** SidebarItem is a line of the sidebar, as on the web: its icon, filled while it is the page shown, and its name. */
+function SidebarItem(props: {
+  label: string;
+  icon: typeof sun;
+  iconChosen: typeof sun;
+  chosen: boolean;
+  tone: { bg: string; fg: string };
+  onPress: () => void;
+  onHover?: (hovered: boolean) => void;
+  role?: "tab" | "link";
+  children?: JSX.Element;
+}) {
+  return (
+    <View
+      role={props.role ?? "link"}
+      accessibilityLabel={props.label}
+      accessibilityState={{ selected: props.chosen }}
+      onPress={props.onPress}
+      onMouseEnter={() => props.onHover?.(true)}
+      onMouseLeave={() => props.onHover?.(false)}
+      hoverStyle={{ backgroundColor: props.chosen ? props.tone.bg : colors().line }}
+      style={{
+        alignItems: "center",
+        backgroundColor: props.chosen ? props.tone.bg : "transparent",
+        borderRadius: 8,
+        flexDirection: "row",
+        gap: 12,
+        height: 36,
+        paddingHorizontal: 12,
+      }}
+    >
+      <Image
+        src={props.chosen ? props.iconChosen : props.icon}
+        style={{ height: 20, tintColor: props.chosen ? props.tone.fg : colors().muted, width: 20 }}
+      />
+      <Text style={{ color: props.chosen ? props.tone.fg : colors().muted, flex: 1, fontSize: 14, fontWeight: "500", numberOfLines: 1 }}>
+        {props.label}
+      </Text>
+      {props.children}
+    </View>
+  );
+}
+
+/** SIDEBAR_ICONS are the subject's pages' icons in the sidebar, as on the web: regular, and filled while shown. */
+const SIDEBAR_ICONS: Record<TabId, [typeof sun, typeof sun]> = {
+  learn: [playCircle, playCircleFill],
+  progress: [chartLineUp, chartLineUpFill],
+  course: [bookOpen, bookOpenFill],
+  me: [gear, gear],
+};
+
 /**
- * Sidebar holds the tabs on a desktop, where a bottom bar does not belong: first the subject shown, which opens the
- * switch to another, then the subject's tabs, each with its icon, ⌘1 to ⌘3 (Ctrl on
- * Windows and Linux) switch them, and a tab shows its key while the mouse is over it or ⌘ is held. Its top row is
- * the window's title bar, with the window controls over it; at its foot who is signed in and the settings button,
- * which ⌘, opens too. It always shows in full, as on the web, as wide as the learner dragged its edge.
+ * Sidebar is a desktop's navigation, laid out as the web's (docs/experience.md §4): below the title bar's row, with
+ * the window controls over it, the logo; the subject chip, which opens the switch to another, then the subject's three
+ * pages, ⌘1 to ⌘3 (Ctrl on Windows and Linux) switching them, a page showing its key while the mouse is over it or ⌘
+ * is held; then More: the league, the learners followed when there are any, and the course catalog; at its foot who is
+ * signed in, which opens the account menu, ⌘, opening the settings. It always shows in full, as wide as the learner
+ * dragged its edge.
  */
 export function Sidebar() {
   SIDEBAR.forEach((id, index) => {
     keymap.bind(`mod+${index + 1}`, () => openTab(id));
   });
   keymap.bind("mod+,", () => openTab("me"));
-  const width = sidebarWidth;
-  const home = () => nav.routes().length === 1;
+  const routes = () => nav.routes();
+  const home = () => routes().length === 1;
+  const top = () => routes().at(-1)?.name;
   const name = () => sessionUser()?.name ?? "";
   const hovered = signal<TabId | null>(null);
-  const settings = () => tab() === "me" && home();
   const { place } = usePlace(() => true);
+  const followed = query(["learners"], ({ signal: abort }) => account.listGuardedLearners({ timeZone: timeZone() }, { signal: abort }));
+  const guards = () => (followed()?.learners.length ?? 0) > 0;
+  const subjectTone = () => {
+    const c = tint(place()?.subject);
+    return { bg: c.soft, fg: c.onSoft };
+  };
+  const otherTone = () => ({ bg: colors()["accent-soft"], fg: colors().accent });
   return (
     <View
       role="navigation"
       style={{
         backgroundColor: colors().surface,
-        gap: 4,
+        gap: 24,
         overflow: "hidden",
         paddingBottom: 16,
         paddingHorizontal: 12,
-        width: width(),
+        width: sidebarWidth(),
       }}
     >
       {/* The edge beside the pages, below the title bar's row, which runs on into the header without a line. */}
       <View style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: HEADER_HEIGHT, width: 1 }} />
       {/* The title bar's row: it drags the window, under the window controls. */}
-      <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT + 8, marginHorizontal: -12 }} />
-      <View style={{ marginBottom: 16, paddingHorizontal: 8, width: sidebarRow() }}>
-        <SubjectSwitcher place={place()} size={16} />
-      </View>
-      <Each of={[...SIDEBAR]}>
-        {(id, index) => {
-          const chosen = () => tab() === id();
-          return (
-            <View
-              role="tab"
-              accessibilityLabel={tabTitle(id())}
-              accessibilityState={{ selected: chosen() }}
-              onPress={() => openTab(id())}
-              onMouseEnter={() => hovered.set(id())}
-              onMouseLeave={() => hovered.set(null)}
-              hoverStyle={{ backgroundColor: chosen() && home() ? colors()["accent-soft"] : colors().line }}
-              style={{
-                backgroundColor: chosen() && home() ? colors()["accent-soft"] : "transparent",
-                borderRadius: 8,
-                height: 36,
-                overflow: "hidden",
-              }}
-            >
-              <View
-                style={{
-                  alignItems: "center",
-                  flexDirection: "row",
-                  gap: 10,
-                  height: 36,
-                  paddingHorizontal: 10,
-                  width: sidebarRow(),
-                }}
-              >
-                <Image src={drawn[id()]} style={{ height: 20, tintColor: chosen() ? colors().accent : colors().muted, width: 20 }} />
-                <Text
-                  style={{
-                    color: chosen() ? colors().accent : colors().ink,
-                    flex: 1,
-                    fontSize: 15,
-                    fontWeight: chosen() ? "600" : "400",
-                  }}
-                >
-                  {tabTitle(id())}
-                </Text>
-                <Hint index={index()} hovered={hovered() === id()} />
-              </View>
-            </View>
-          );
-        }}
-      </Each>
-      <View style={{ flex: 1 }} />
+      <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT - 8, marginBottom: -24, marginHorizontal: -12 }} />
       <View
-        style={{
-          alignItems: "center",
-          borderColor: colors().line,
-          borderTopWidth: 1,
-          flexDirection: "row",
-          paddingHorizontal: 4,
-          paddingTop: 12,
-        }}
+        role="link"
+        accessibilityLabel="Great Academy"
+        onPress={() => openTab("learn")}
+        style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 10, paddingHorizontal: 8 }}
       >
-        <View style={{ flex: 1, minWidth: 0 }}>
-          <AccountMenu name={name()} width={sidebarRow() - 8 - 32} />
+        <Image src={logo} style={{ height: 28, width: 28 }} />
+        <Text style={{ color: colors().ink, fontSize: 16, fontWeight: "600" }}>Great Academy</Text>
+      </View>
+      <View style={{ gap: 16 }}>
+        <View style={{ paddingHorizontal: 4 }}>
+          <SubjectSwitcher place={place()} size={16} />
         </View>
-        <SidebarButton
-          icon={gear}
-          label={m().settingsTab}
-          tooltip={`${m().settingsTab} ${keymap.label("mod+,")}`}
-          chosen={settings()}
-          onPress={() => openTab("me")}
+        <View role="tablist" style={{ gap: 2 }}>
+          <Each of={[...SIDEBAR]}>
+            {(id, index) => (
+              <SidebarItem
+                role="tab"
+                label={tabTitle(id())}
+                icon={SIDEBAR_ICONS[id()][0]}
+                iconChosen={SIDEBAR_ICONS[id()][1]}
+                chosen={tab() === id() && home()}
+                tone={subjectTone()}
+                onPress={() => openTab(id())}
+                onHover={(on) => hovered.set(on ? id() : null)}
+              >
+                <Hint index={index()} hovered={hovered() === id()} />
+              </SidebarItem>
+            )}
+          </Each>
+        </View>
+      </View>
+      <View style={{ gap: 2 }}>
+        <Text style={{ color: colors().muted, fontSize: 12, fontWeight: "500", paddingBottom: 4, paddingHorizontal: 12 }}>
+          {m().navMore}
+        </Text>
+        <SidebarItem
+          label={m().league}
+          icon={trophy}
+          iconChosen={trophyFill}
+          chosen={top() === "standings" || top() === "league"}
+          tone={otherTone()}
+          onPress={() => openPage("standings")}
         />
+        <If when={guards()}>
+          <SidebarItem
+            label={m().navLearners}
+            icon={usersThree}
+            iconChosen={usersThreeFill}
+            chosen={top() === "learners" || top() === "learner"}
+            tone={otherTone()}
+            onPress={() => openPage("learners")}
+          />
+        </If>
+        <SidebarItem
+          label={m().courses}
+          icon={books}
+          iconChosen={booksFill}
+          chosen={top() === "courses" || top() === "course"}
+          tone={otherTone()}
+          onPress={() => openPage("courses")}
+        />
+      </View>
+      <View style={{ flex: 1, marginTop: -24 }} />
+      <View style={{ borderColor: colors().line, borderTopWidth: 1, paddingTop: 12 }}>
+        <AccountMenu name={name()} />
       </View>
     </View>
   );
