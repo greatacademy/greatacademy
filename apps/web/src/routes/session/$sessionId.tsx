@@ -1130,10 +1130,11 @@ function ResultView({ session, result }: { session: Session; result: Result }) {
           <div className="mx-auto flex max-w-md flex-wrap justify-center gap-3">
             {kind !== "diagnostic" && total > 0 && (
               <div className="flex min-w-40 flex-1 items-center gap-3 rounded-xl border border-line bg-page px-4 py-3 text-left">
-                <Ring value={result.correct / total} label={m.score(result.correct, total)}>
-                  <span className="text-xs font-semibold tabular-nums">{Math.round((result.correct / total) * 100)}%</span>
-                </Ring>
-                <span className="text-sm font-medium">{m.score(result.correct, total)}</span>
+                <Ring value={result.correct / total} label={m.score(result.correct, total)} />
+                <div className="flex flex-col">
+                  <span className="text-2xl font-semibold tabular-nums">{Math.round((result.correct / total) * 100)}%</span>
+                  <span className="text-xs text-muted">{m.score(result.correct, total)}</span>
+                </div>
               </div>
             )}
             {result.xp !== 0 && <EarnedTile result={result} />}
