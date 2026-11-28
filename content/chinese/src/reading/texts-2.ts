@@ -274,6 +274,276 @@ export const FABLES = `
 ≈ 它吃不到，就说葡萄不好 | 狐狸只好走开了 | 跳了几次也够不着 | 这些葡萄一定是酸的，不好吃
 - 它尝了一个 ~unsaid
 - 别人告诉它的 ~unsaid
+
+# 狗和它的影子
+一只狗叼着一块肉，走过一座小桥。它往河里一看，看见水里也有一只狗，嘴里也叼着一块肉，好像比自己的还大。狗想把那块肉也拿过来，就张开嘴大叫。它嘴一张，自己的肉“扑通”一声掉进了河里，水里的那块肉也不见了。
+?1 狗走过小桥时，嘴里有什么？ | What did the dog carry over the bridge?
+= 一块肉 | 一只狗叼着一块肉
+- 一根骨头 ~unsaid
+- 一条鱼 ~unsaid
+?1 狗在河里看见了什么？ | What did the dog see in the river?
+= 一只叼着肉的狗 | 看见水里也有一只狗，嘴里也叼着一块肉
+- 一条大鱼 ~unsaid
+- 一块很大的石头 ~unsaid
+?1 狗张开嘴以后，怎么样了？ | What happened when the dog opened its mouth?
+= 自己的肉掉进了河里 | 自己的肉“扑通”一声掉进了河里
+- 拿到了两块肉 ~opposite
+- 水里的狗跑了 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 太贪心，连自己有的也会丢掉 | 狗想把那块肉也拿过来 | 自己的肉“扑通”一声掉进了河里
+- 过桥要小心 ~detail
+- 想要的东西越多越好 ~reversed
+?2 水里的那只狗其实是什么？ | What really was the dog in the water?
+≈ 它自己的影子 | 它往河里一看 | 水里的那块肉也不见了
+- 另一只真的狗 ~reversed
+- 一只小猫 ~never
+?2 狗错在哪里？ | Where did the dog go wrong?
+≈ 有了一块肉还想要别人的 | 狗想把那块肉也拿过来 | 好像比自己的还大
+- 它不该走过小桥 ~never
+- 它的肉太小了 ~never
+
+# 两只山羊过桥
+河上有一座很窄的小桥，只能走过一只羊。一只白山羊从这边上桥，一只黑山羊从那边上桥，两只羊在桥中间碰上了。白山羊说：“你退回去！”黑山羊说：“你退回去！”谁也不肯让谁，两只羊用角顶了起来，结果都掉进了河里。
+?1 小桥是什么样的？ | What was the bridge like?
+= 很窄，只能走过一只羊 | 河上有一座很窄的小桥，只能走过一只羊
+- 很宽，能走很多羊 ~opposite
+- 很长很高 ~unsaid
+?1 两只羊在哪里碰上了？ | Where did the two goats meet?
+= 桥中间 | 两只羊在桥中间碰上了
+- 河边 ~unsaid
+- 山上 ~unsaid
+?1 最后两只羊怎么样了？ | What became of the goats?
+= 都掉进了河里 | 结果都掉进了河里
+- 都过了桥 ~opposite
+- 白山羊过了桥 ~opposite
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 遇事互相让一让，大家都好 | 谁也不肯让谁 | 结果都掉进了河里
+- 山羊有角 ~detail
+- 遇到别人，一定不能让 ~reversed
+?2 两只羊为什么都掉进了河里？ | Why did both goats fall in?
+≈ 谁也不肯让谁，在窄桥上顶了起来 | 谁也不肯让谁 | 两只羊用角顶了起来 | 很窄的小桥
+- 桥被大水冲走了 ~never
+- 它们想去河里喝水 ~never
+?2 两只羊本来可以怎么做？ | What could the goats have done?
+≈ 一只先退回去，让另一只先过 | 你退回去 | 只能走过一只羊
+- 两只一起往前走 ~reversed
+- 用角顶得更用力 ~reversed
+
+# 狐狸和乌鸦
+乌鸦找到一块肉，站在树上，正要吃。狐狸看见了，也想吃，就在树下说：“乌鸦，你的羽毛真漂亮，你的歌一定很好听，给我唱一个吧！”乌鸦听了很得意，张开嘴“哇”地叫了一声，肉就掉了下来。狐狸叼起肉，一下子跑远了。
+?1 乌鸦站在树上，正要做什么？ | What was the crow about to do in the tree?
+= 吃一块肉 | 乌鸦找到一块肉，站在树上，正要吃
+- 唱歌 ~other
+- 睡觉 ~unsaid
+?1 狐狸是怎么夸乌鸦的？ | How did the fox flatter the crow?
+= 说它羽毛漂亮，歌一定好听 | 你的羽毛真漂亮，你的歌一定很好听
+- 说它飞得很高 ~unsaid
+- 说它找的肉很大 ~unsaid
+?1 乌鸦张开嘴以后，怎么样了？ | What happened when the crow opened its beak?
+= 肉掉了下来，被狐狸叼走了 | 肉就掉了下来。狐狸叼起肉
+- 乌鸦把肉吃完了 ~opposite
+- 狐狸给乌鸦送来了肉 ~opposite
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 不要听了好话就得意，当心上当 | 乌鸦听了很得意 | 肉就掉了下来
+- 乌鸦的羽毛很漂亮 ~detail
+- 别人夸你，就照他说的去做 ~reversed
+?2 狐狸为什么要夸乌鸦？ | Why did the fox praise the crow?
+≈ 想让乌鸦张嘴，把肉骗到手 | 狐狸看见了，也想吃 | 狐狸叼起肉，一下子跑远了
+- 它真心喜欢乌鸦唱歌 ~never
+- 它想和乌鸦做朋友 ~never
+?2 乌鸦错在哪里？ | Where did the crow go wrong?
+≈ 听了好话就得意，忘了嘴里的肉 | 乌鸦听了很得意，张开嘴 | 肉就掉了下来
+- 它不该站在树上 ~never
+- 它唱得不好听 ~never
+
+# 城里老鼠和乡下老鼠
+乡下老鼠请城里老鼠到家里来，给它吃麦子和豆子。城里老鼠说：“这些太难吃了，到我家去吧！”到了城里，桌上有很多好吃的。它们刚要吃，门开了，一个人走进来，两只老鼠吓得赶快躲进洞里。这样跑了好几次，乡下老鼠说：“我还是回家吧。吃得不好，可是吃得安心。”
+?1 乡下老鼠给城里老鼠吃什么？ | What did the country mouse serve the town mouse?
+= 麦子和豆子 | 给它吃麦子和豆子
+- 桌上好吃的东西 ~other
+- 肉和鱼 ~unsaid
+?1 在城里，两只老鼠刚要吃，发生了什么？ | What happened in town just as they began to eat?
+= 一个人走了进来 | 门开了，一个人走进来
+- 下起了大雨 ~unsaid
+- 桌子倒了 ~unsaid
+?1 最后乡下老鼠决定怎么做？ | What did the country mouse decide?
+= 回乡下的家 | 我还是回家吧
+- 留在城里 ~opposite
+- 搬到别的地方 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 安安心心的日子比担惊受怕的好吃好喝更好 | 吃得不好，可是吃得安心 | 两只老鼠吓得赶快躲进洞里
+- 城里的东西很好吃 ~detail
+- 只要有好吃的，害怕也没关系 ~reversed
+?2 乡下老鼠为什么不想留在城里？ | Why did the country mouse not want to stay?
+≈ 在城里吃东西总要躲来躲去，不安心 | 这样跑了好几次 | 吃得不好，可是吃得安心
+- 城里没有吃的 ~reversed
+- 城里老鼠不让它吃 ~never
+?2 “吃得安心”是什么意思？ | What does 吃得安心 mean?
+≈ 吃的时候心里不害怕 | 吃得不好，可是吃得安心 | 吓得赶快躲进洞里
+- 吃得很多 ~never
+- 吃得很快 ~never
+
+# 对牛弹琴
+古时候，有个人很会弹琴。一天，他看见一头牛在吃草，就坐在旁边，给牛弹了一首很好听的曲子。可是牛只顾低头吃草，一点也不理他。他换了一首，学着蚊子和小牛的叫声来弹，牛竖起耳朵，甩甩尾巴，走过来听了。
+?1 这个人给谁弹琴？ | For whom did the man play?
+= 一头牛 | 给牛弹了一首很好听的曲子
+- 一群小朋友 ~unsaid
+- 一只小鸟 ~unsaid
+?1 第一首曲子弹完，牛怎么样？ | How did the ox take the first tune?
+= 只顾低头吃草，不理他 | 可是牛只顾低头吃草，一点也不理他
+- 走过来听了 ~other
+- 跟着唱了起来 ~unsaid
+?1 第二首曲子学的是什么声音？ | What sounds did the second tune copy?
+= 蚊子和小牛的叫声 | 学着蚊子和小牛的叫声来弹
+- 鸟的叫声 ~unsaid
+- 下雨的声音 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 说话做事要看对象，让对方听得懂 | 学着蚊子和小牛的叫声来弹 | 牛竖起耳朵 | 一点也不理他
+- 牛喜欢吃草 ~detail
+- 弹得越难越好 ~reversed
+?2 牛为什么不听第一首曲子？ | Why did the ox ignore the first tune?
+≈ 它听不懂，觉得和自己没关系 | 一点也不理他 | 学着蚊子和小牛的叫声来弹
+- 第一首曲子不好听 ~reversed
+- 牛的耳朵听不见 ~never
+?2 牛为什么走过来听第二首？ | Why did the ox come to the second tune?
+≈ 曲子里有它熟悉的声音 | 学着蚊子和小牛的叫声来弹 | 走过来听了
+- 它吃饱了，想睡觉 ~never
+- 弹琴的人给它吃的 ~never
+
+# 老鼠开会
+老鼠们常常被猫捉住，大家开会想办法。一只小老鼠说：“给猫的脖子上挂一个铃，猫一来，铃一响，我们就能跑了。”大家都说：“好办法！”这时，一只老老鼠问：“那么，谁去给猫挂铃呢？”大家你看看我，我看看你，谁也不说话了。
+?1 老鼠们为什么开会？ | Why did the mice meet?
+= 常常被猫捉住，要想办法 | 老鼠们常常被猫捉住，大家开会想办法
+- 要找吃的 ~unsaid
+- 要过生日 ~unsaid
+?1 小老鼠想了什么办法？ | What plan did the young mouse offer?
+= 给猫的脖子上挂一个铃 | 给猫的脖子上挂一个铃
+- 把猫赶走 ~unsaid
+- 搬到别的地方住 ~unsaid
+?1 谁问了“谁去给猫挂铃”？ | Who asked who would bell the cat?
+= 一只老老鼠 | 一只老老鼠问
+- 那只小老鼠 ~who
+- 猫 ~who
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 说得好听容易，做得到才难 | 那么，谁去给猫挂铃呢 | 谁也不说话了
+- 老鼠怕猫 ~detail
+- 想出办法，事情就办成了 ~reversed
+?2 大家为什么不说话了？ | Why did they all fall silent?
+≈ 谁都不敢走到猫身边去挂铃 | 谁去给猫挂铃呢 | 你看看我，我看看你
+- 大家都睡着了 ~never
+- 他们找不到铃 ~never
+?2 小老鼠的办法有什么问题？ | What is wrong with the young mouse's plan?
+≈ 办法听着好，可是没法做到 | 大家都说：“好办法！” | 谁也不说话了
+- 铃的声音太小 ~never
+- 猫不喜欢铃 ~never
+
+# 乌鸦喝水
+一只乌鸦口渴了，到处找水喝。它看见一个瓶子，里面有水，可是水太少，瓶口又小，它喝不着。乌鸦看见旁边有很多小石子，就把石子一个一个地放进瓶子里。水慢慢升高了，乌鸦终于喝着了水。
+?1 乌鸦为什么喝不着瓶子里的水？ | Why could the crow not reach the water?
+= 水太少，瓶口又小 | 可是水太少，瓶口又小
+- 瓶子里没有水 ~opposite
+- 瓶子太高了 ~unsaid
+?1 乌鸦把什么放进了瓶子？ | What did the crow drop into the jug?
+= 小石子 | 就把石子一个一个地放进瓶子里
+- 树叶 ~unsaid
+- 小草 ~unsaid
+?1 最后乌鸦喝着水了吗？ | Did the crow drink in the end?
+= 喝着了 | 乌鸦终于喝着了水
+- 没喝着 ~opposite
+- 把瓶子打破才喝着 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 遇到难事要动脑筋想办法 | 乌鸦看见旁边有很多小石子 | 水慢慢升高了 | 乌鸦终于喝着了水
+- 乌鸦很口渴 ~detail
+- 喝不着水就该马上飞走 ~reversed
+?2 为什么放进石子，水就升高了？ | Why does the water rise as stones go in?
+≈ 石子占了瓶子里的地方，把水挤上来了 | 一个一个地放进瓶子里 | 水慢慢升高了
+- 石子里有水 ~never
+- 天下雨了 ~never
+?2 乌鸦是一只怎样的鸟？ | What kind of bird is the crow?
+≈ 爱动脑筋的鸟 | 就把石子一个一个地放进瓶子里 | 乌鸦终于喝着了水
+- 很懒的鸟 ~reversed
+- 很爱唱歌的鸟 ~never
+
+# 北风和太阳
+北风和太阳比本领，看谁能让路上的人把衣服脱下来。北风先来，它呼呼地吹，可是吹得越大，那个人就把衣服裹得越紧。太阳出来了，暖暖地照着大地。那个人觉得越来越热，就自己把衣服脱了下来。
+?1 北风和太阳比什么？ | What was the contest between the North Wind and the Sun?
+= 看谁能让路上的人脱下衣服 | 看谁能让路上的人把衣服脱下来
+- 看谁跑得快 ~unsaid
+- 看谁更大 ~unsaid
+?1 北风吹得越大，那个人怎么样？ | What did the man do as the wind blew harder?
+= 把衣服裹得越紧 | 那个人就把衣服裹得越紧
+- 把衣服脱了下来 ~opposite
+- 跑回了家 ~unsaid
+?1 最后谁赢了？ | Who won in the end?
+= 太阳 | 就自己把衣服脱了下来
+- 北风 ~opposite
+- 谁也没赢 ~opposite
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 温和的办法有时比强硬的办法更有用 | 太阳出来了，暖暖地照着大地 | 吹得越大，那个人就把衣服裹得越紧 | 就自己把衣服脱了下来
+- 北风吹得很大 ~detail
+- 力气越大越能办成事 ~reversed
+?2 北风为什么输了？ | Why did the North Wind lose?
+≈ 它越用力，人越要保护自己 | 吹得越大，那个人就把衣服裹得越紧 | 它呼呼地吹
+- 北风来得太晚了 ~never
+- 北风没有吹 ~reversed
+?2 那个人为什么自己脱下了衣服？ | Why did the man take off his coat himself?
+≈ 太阳照得他越来越热 | 那个人觉得越来越热 | 暖暖地照着大地
+- 北风把衣服吹走了 ~reversed
+- 他要去河里游泳 ~never
+
+# 狮子和老鼠
+一只狮子在树下睡觉，一只小老鼠从它身上跑过，把它吵醒了。狮子一把捉住老鼠，要吃掉它。小老鼠说：“放了我吧，以后我会帮你的。”狮子笑了，把它放了。过了几天，狮子被一张大网网住了，怎么也出不来。小老鼠听见狮子的叫声，跑过来，用牙一点一点咬断了网，狮子得救了。
+?1 狮子为什么捉住小老鼠？ | Why did the lion seize the mouse?
+= 小老鼠把它吵醒了 | 一只小老鼠从它身上跑过，把它吵醒了
+- 狮子饿了，出去找吃的 ~unsaid
+- 小老鼠偷了它的东西 ~unsaid
+?1 过了几天，狮子怎么了？ | What happened to the lion a few days later?
+= 被一张大网网住了 | 狮子被一张大网网住了
+- 生病了 ~unsaid
+- 被小老鼠吵醒了 ~other
+?1 小老鼠是怎样救狮子的？ | How did the mouse save the lion?
+= 用牙咬断了网 | 用牙一点一点咬断了网
+- 去叫别的狮子来帮忙 ~unsaid
+- 把网拿走了 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 不要看不起小人物，他们也能帮大忙 | 小老鼠听见狮子的叫声 | 狮子笑了 | 狮子得救了
+- 狮子喜欢在树下睡觉 ~detail
+- 小的动物什么也做不了 ~reversed
+?2 狮子听了小老鼠的话，为什么笑了？ | Why did the lion laugh at the mouse's words?
+≈ 它不相信这么小的老鼠能帮自己 | 狮子笑了 | 以后我会帮你的
+- 它觉得小老鼠很好吃 ~never
+- 它想和小老鼠做游戏 ~never
+?2 小老鼠是一只怎样的老鼠？ | What kind of mouse is it?
+≈ 说话算数、知恩图报的老鼠 | 以后我会帮你的 | 用牙一点一点咬断了网
+- 爱吵别人睡觉的坏老鼠 ~reversed
+- 很害怕狮子，不敢过来 ~reversed
+
+# 蚂蚁和知了
+夏天，蚂蚁们天天忙着把吃的搬回洞里。知了在树上一边唱歌，一边笑它们：“这么热的天，干吗这么累？”蚂蚁说：“冬天就要来了。”冬天到了，地上什么吃的也找不到了。蚂蚁在洞里有吃有住，知了又冷又饿。
+?1 夏天，蚂蚁们天天忙着做什么？ | What were the ants busy with every summer day?
+= 把吃的搬回洞里 | 蚂蚁们天天忙着把吃的搬回洞里
+- 在树上唱歌 ~who
+- 在河里游水 ~unsaid
+?1 知了在夏天做什么？ | What did the cicada do in summer?
+= 在树上唱歌 | 知了在树上一边唱歌
+- 把吃的搬回洞里 ~who
+- 盖房子 ~unsaid
+?1 冬天到了，知了怎么样？ | How was the cicada when winter came?
+= 又冷又饿 | 知了又冷又饿
+- 有吃有住 ~who
+- 很开心地唱歌 ~opposite
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 要早做准备，不能只顾眼前玩乐 | 冬天就要来了 | 蚂蚁在洞里有吃有住，知了又冷又饿
+- 知了唱歌很好听 ~detail
+- 夏天应该好好玩，不用干活 ~reversed
+?2 蚂蚁说“冬天就要来了”，是什么意思？ | What did the ants mean by “winter is coming”?
+≈ 现在要为冬天准备吃的 | 冬天就要来了 | 地上什么吃的也找不到了
+- 冬天的天气很好 ~never
+- 它们想去别的地方玩 ~never
+?2 知了为什么又冷又饿？ | Why was the cicada cold and hungry?
+≈ 夏天只顾唱歌，没有准备吃的 | 知了在树上一边唱歌 | 地上什么吃的也找不到了
+- 蚂蚁抢走了它的东西 ~never
+- 它生病了 ~never
 `;
 
 /** FAIRY_TALES are the fairy tales of reading-2-fairy-tales. */
@@ -547,6 +817,276 @@ export const FAIRY_TALES = `
 = 书包里能放作业本 | 作业本放进来了吗
 - 书包会不高兴 ~imagined
 - 书包会说话 ~imagined
+
+# 会走路的房子
+小蜗牛背着自己的房子，慢慢地在草地上走。小兔看见了，问：“你为什么天天背着房子？”小蜗牛说：“下雨了，我就进去睡觉；天晴了，我就出来走走。走到哪里，哪里就是我的家。”小兔说：“真好！我也想要一个会走路的房子。”
+?1 小蜗牛背着什么？ | What does the little snail carry?
+= 自己的房子 | 小蜗牛背着自己的房子
+- 书包 ~unsaid
+- 小兔 ~who
+?1 下雨了，小蜗牛做什么？ | What does the snail do when it rains?
+= 进去睡觉 | 下雨了，我就进去睡觉
+- 出来走走 ~other
+- 去找小兔 ~unsaid
+?1 小兔想要什么？ | What does the rabbit want?
+= 一个会走路的房子 | 我也想要一个会走路的房子
+- 一把伞 ~unsaid
+- 去草地上玩 ~unsaid
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小蜗牛和小兔说话 | 小蜗牛说
+- 蜗牛背着壳走路 ~real
+- 下雨了，草地湿了 ~real
+?2 故事里的小兔像人一样会做什么？ | What does the rabbit do like a person in the story?
+= 问问题、说话 | 小兔看见了，问
+- 在草地上跳 ~real
+- 吃青草 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 蜗牛在草地上慢慢地爬 | 慢慢地在草地上走
+- 小兔说想要一个房子 ~imagined
+- 蜗牛对小兔说话 ~imagined
+
+# 小白云
+天上有一片小白云，它想到地上看看。它飘来飘去，看见小草干得低下了头，花儿也不开了。小白云说：“我来帮你们！”它变成小雨点，一点一点地下到地上。小草抬起了头，花儿开了，小白云笑了。
+?1 小白云想做什么？ | What does the little cloud want to do?
+= 到地上看看 | 它想到地上看看
+- 飞到太阳上 ~unsaid
+- 回家睡觉 ~unsaid
+?1 小白云看见小草怎么了？ | What has happened to the grass?
+= 干得低下了头 | 看见小草干得低下了头
+- 长得很高 ~opposite
+- 开了花 ~unsaid
+?1 小白云是怎样帮小草和花儿的？ | How does the cloud help?
+= 变成小雨点落下来 | 它变成小雨点，一点一点地下到地上
+- 给它们唱歌 ~unsaid
+- 把太阳挡住 ~unsaid
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小白云说话、笑了 | 小白云说：“我来帮你们！”
+- 天上有白云 ~real
+- 下雨以后小草长得好 ~real
+?2 故事里的小草像人一样会怎么样？ | What does the grass do like a person in the story?
+= 低下头，又抬起头 | 小草抬起了头
+- 长在地上 ~real
+- 是绿色的 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 云变成雨落下来 | 它变成小雨点，一点一点地下到地上
+- 小白云对小草说话 ~imagined
+- 小白云笑了 ~imagined
+
+# 小熊要米
+小熊要做饭，可是家里没有米了。它去找小兔，小兔正在吃青草。小熊问：“你有米吗？给我一点好吗？”小兔给了它一包米。第二天，小熊买了新的米，马上给小兔送去，还送了一个大苹果。小兔说：“小熊真好，以后有事还找我！”
+?1 小熊要做饭，家里没有什么了？ | What has the bear run out of?
+= 米 | 可是家里没有米了
+- 水 ~unsaid
+- 青草 ~other
+?1 小熊去找谁？ | Whom does the bear go to?
+= 小兔 | 它去找小兔
+- 小猫 ~who
+- 妈妈 ~who
+?1 第二天，小熊做了什么？ | What does the bear do the next day?
+= 给小兔送去新买的米，还有苹果 | 马上给小兔送去，还送了一个大苹果
+- 又去要了一包米 ~unsaid
+- 只送去了苹果 ~part
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小熊去商店买米 | 小熊买了新的米
+- 兔子吃青草 ~real
+- 熊的身上有毛 ~real
+?2 故事里的小兔像人一样会做什么？ | What does the rabbit do like a person in the story?
+= 把米给别人、说话 | 小兔给了它一包米
+- 吃青草 ~real
+- 在草地上跳 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 兔子吃青草 | 小兔正在吃青草
+- 小熊向小兔要米 ~imagined
+- 小兔说话 ~imagined
+
+# 雪花的旅行
+冬天，一片小雪花从天上飘下来。它飘到小狗的鼻子上，小狗动了动鼻子；它飘到小女孩的手心里，小女孩说：“好凉啊！”最后，它飘到大树上，和好多雪花一起，给大树穿上了一件白衣服。
+?1 小雪花先飘到哪里？ | Where does the snowflake land first?
+= 小狗的鼻子上 | 它飘到小狗的鼻子上
+- 大树上 ~other
+- 小女孩的头上 ~unsaid
+?1 小女孩说了什么？ | What does the girl say?
+= 好凉啊 | 小女孩说：“好凉啊！”
+- 好热啊 ~opposite
+- 真好看 ~unsaid
+?1 最后小雪花飘到哪里？ | Where does the snowflake land in the end?
+= 大树上 | 最后，它飘到大树上
+- 小狗的鼻子上 ~other
+- 河里 ~unsaid
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 雪花给大树穿上衣服 | 给大树穿上了一件白衣服
+- 冬天下雪 ~real
+- 雪到了手心里很凉 ~real
+?2 “给大树穿上了一件白衣服”说的其实是什么？ | What does dressing the tree in white really describe?
+≈ 大树上落满了白白的雪 | 给大树穿上了一件白衣服 | 和好多雪花一起
+- 有人给大树穿了衣服 ~imagined
+- 大树自己长出了白叶子 ~imagined
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 雪花到了鼻子上，小狗动鼻子 | 小狗动了动鼻子
+- 雪花去旅行 ~imagined
+- 大树穿上了白衣服 ~imagined
+
+# 小猪画画
+小猪拿起笔，想画一张画送给妈妈。它画了一个太阳，太阳是红红的；画了一片草地，草地是绿绿的；最后，它在草地上画了一只小猪和一只大猪。小猪把画送给妈妈，说：“这是我和你！”猪妈妈高兴地亲了亲它。
+?1 小猪想把画送给谁？ | For whom does the piglet paint the picture?
+= 妈妈 | 想画一张画送给妈妈
+- 爸爸 ~who
+- 老师 ~who
+?1 小猪先画了什么？ | What does the piglet paint first?
+= 一个太阳 | 它画了一个太阳
+- 一片草地 ~other
+- 一只大猪 ~other
+?1 画上的小猪和大猪是谁？ | Who are the piglet and the big pig in the picture?
+= 小猪和妈妈 | 这是我和你
+- 小猪和爸爸 ~who
+- 两个朋友 ~who
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小猪拿笔画画 | 小猪拿起笔
+- 太阳是圆的 ~real
+- 草地是绿的 ~real
+?2 故事里的小猪像人一样会做什么？ | What does the piglet do like a person in the story?
+= 画画、送礼物 | 小猪把画送给妈妈
+- 在地上跑 ~real
+- 吃东西 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 草地是绿绿的 | 草地是绿绿的
+- 小猪画画 ~imagined
+- 小猪对妈妈说话 ~imagined
+
+# 风姐姐
+风姐姐来到公园。她轻轻地吹，小树点点头，花儿跳起舞；她用力一吹，小朋友的头发都飞了起来。小朋友们说：“谢谢你，风姐姐！”风姐姐笑着，又跑到别的地方去了。
+?1 风姐姐来到了哪里？ | Where does Sister Wind come?
+= 公园 | 风姐姐来到公园
+- 学校 ~unsaid
+- 河边 ~unsaid
+?1 风姐姐轻轻地吹，小树怎么样？ | What does the tree do when she blows gently?
+= 点点头 | 小树点点头
+- 倒下了 ~unsaid
+- 跳起舞 ~other
+?1 风姐姐用力一吹，什么飞了起来？ | What flies up when she blows hard?
+= 小朋友的头发 | 小朋友的头发都飞了起来
+- 小鸟 ~unsaid
+- 花儿 ~other
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 风是一个会笑的姐姐 | 风姐姐笑着
+- 风一吹，头发会飞起来 ~real
+- 风一吹，小树摇一摇 ~real
+?2 “花儿跳起舞”说的其实是什么？ | What does “the flowers dance” really describe?
+≈ 花儿被风吹得动来动去 | 花儿跳起舞 | 她轻轻地吹
+- 花儿真的会跳舞 ~imagined
+- 花儿开了 ~imagined
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 有风的时候头发会飞起来 | 小朋友的头发都飞了起来
+- 风姐姐跑到别的地方去 ~imagined
+- 风姐姐笑了 ~imagined
+
+# 小船找朋友
+小河里有一只纸做的小船。它跟着河水往前走，看见一条小鱼，就问：“我们做朋友好吗？”小鱼说：“好！”小鱼在下面游，小船在上面走。它们一起看见了青蛙、荷花，还有天上的月亮。
+?1 小船是用什么做的？ | What is the little boat made of?
+= 纸 | 小河里有一只纸做的小船
+- 木头 ~unsaid
+- 树叶 ~unsaid
+?1 小船想和谁做朋友？ | Whom does the boat ask to be friends?
+= 小鱼 | 看见一条小鱼，就问
+- 青蛙 ~who
+- 月亮 ~who
+?1 它们一起看见了什么？ | What do they see together?
+= 青蛙、荷花和月亮 | 它们一起看见了青蛙、荷花，还有天上的月亮
+- 只有青蛙 ~part
+- 太阳和小鸟 ~unsaid
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小船会说话、找朋友 | 我们做朋友好吗
+- 纸船能在水上漂 ~real
+- 小鱼在水里游 ~real
+?2 故事里的小船像人一样会做什么？ | What does the boat do like a person in the story?
+= 问问题、交朋友 | 就问：“我们做朋友好吗？”
+- 在水上漂 ~real
+- 跟着河水往前走 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 小河里长着荷花 | 它们一起看见了青蛙、荷花
+- 小鱼和小船说话 ~imagined
+- 纸船找朋友 ~imagined
+
+# 不爱洗脸的小狗
+小狗不爱洗脸，脸上黑黑的。它去找小猫玩，小猫说：“你的脸真黑！”它去找小兔玩，小兔也跑开了。小狗回到家，请妈妈给它洗了脸。第二天，大家都来找它玩了。
+?1 小狗的脸怎么样？ | What is the puppy's face like?
+= 黑黑的 | 脸上黑黑的
+- 干干净净的 ~opposite
+- 湿湿的 ~unsaid
+?1 小狗先去找谁玩？ | Whom does the puppy go to first?
+= 小猫 | 它去找小猫玩
+- 小兔 ~other
+- 妈妈 ~who
+?1 最后为什么大家都来找它玩了？ | Why does everyone come to play in the end?
+≈ 小狗洗了脸，变干净了 | 请妈妈给它洗了脸 | 第二天，大家都来找它玩了
+- 小狗送给大家礼物 ~unsaid
+- 小狗变得更脏了 ~opposite
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小猫说小狗的脸真黑 | 小猫说：“你的脸真黑！”
+- 小狗会在地上跑 ~real
+- 小狗身上有毛 ~real
+?2 故事里的小狗像人一样会做什么？ | What does the puppy do like a person in the story?
+= 请妈妈给它洗脸 | 请妈妈给它洗了脸
+- 脸上变黑 ~real
+- 到处跑 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 小狗洗了脸变干净 | 请妈妈给它洗了脸
+- 小兔说话 ~imagined
+- 小猫和小狗说话 ~imagined
+
+# 太阳和月亮
+太阳每天白天出来，月亮每天晚上出来，它们从来没见过面。一天，太阳请风给月亮带了一句话：“你好，月亮！”月亮请星星带回一句话：“你好，太阳！晚上我会帮你照着大家。”从那以后，它们成了好朋友。
+?1 太阳什么时候出来？ | When does the sun come out?
+= 白天 | 太阳每天白天出来
+- 晚上 ~other
+- 只在早上 ~changed
+?1 太阳请谁给月亮带话？ | Whom does the sun ask to carry its message?
+= 风 | 太阳请风给月亮带了一句话
+- 星星 ~other
+- 小鸟 ~unsaid
+?1 月亮说晚上会做什么？ | What does the moon say it will do at night?
+= 帮太阳照着大家 | 晚上我会帮你照着大家
+- 去找太阳 ~unsaid
+- 睡觉 ~unsaid
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 太阳和月亮互相带话 | 太阳请风给月亮带了一句话
+- 太阳白天出来 ~real
+- 月亮晚上出来 ~real
+?2 故事里的星星像人一样会做什么？ | What do the stars do like people in the story?
+= 帮月亮带话 | 月亮请星星带回一句话
+- 晚上在天上亮 ~real
+- 一闪一闪 ~real
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 晚上天上有月亮 | 月亮每天晚上出来
+- 太阳和月亮成了好朋友 ~imagined
+- 风给月亮带话 ~imagined
+
+# 小树的帽子
+春天，小树光着头，一片叶子也没有。小鸟说：“我给你做一顶帽子吧！”小鸟在小树上做了一个家。过了几天，小树长出了绿绿的叶子，小鸟的家藏在叶子中间，小树说：“我有两顶帽子了！”
+?1 春天开始的时候，小树怎么样？ | What is the tree like at the start of spring?
+= 一片叶子也没有 | 小树光着头，一片叶子也没有
+- 长满了叶子 ~opposite
+- 开满了花 ~unsaid
+?1 小鸟在小树上做了什么？ | What does the bird make in the tree?
+= 一个家 | 小鸟在小树上做了一个家
+- 一顶真帽子 ~changed
+- 一个小房子 ~changed
+?1 小树说它有了几顶帽子？ | How many hats does the tree say it has?
+= 两顶 | 我有两顶帽子了
+- 一顶 ~changed
+- 三顶 ~changed
+?2 哪件事是想象出来的？ | Which of these is imagined?
+= 小树说自己有两顶帽子 | 我有两顶帽子了
+- 小鸟在树上安家 ~real
+- 春天树会长出叶子 ~real
+?2 小树说的“两顶帽子”其实是什么？ | What are the tree's “two hats” really?
+≈ 小鸟的家和新长出来的叶子 | 我有两顶帽子了 | 小鸟在小树上做了一个家 | 小树长出了绿绿的叶子
+- 两顶真的帽子 ~imagined
+- 两个小鸟 ~imagined
+?2 下面哪件事在生活中真的会有？ | Which of these happens in real life?
+= 小鸟在树上安家 | 小鸟在小树上做了一个家
+- 小鸟和小树说话 ~imagined
+- 小树戴帽子 ~imagined
 `;
 
 /** NATURE are the short texts on nature and things of reading-2-science. */
@@ -821,4 +1361,274 @@ export const NATURE = `
 = 风推着它转 | 还能推着风车转
 - 电让它转 ~opposite
 - 有人在推它 ~unsaid
+
+# 露珠
+夏天的早上，草叶上常常有一颗颗亮亮的小水珠，这就是露珠。晚上天气变凉，空气里的水汽碰到凉凉的草叶，就变成了小水珠。太阳出来以后，天气变热，露珠又变成水汽飞走了。
+?1 露珠常常在什么时候出现？ | When do dewdrops usually appear?
+= 夏天的早上 | 夏天的早上，草叶上常常有一颗颗亮亮的小水珠
+- 冬天的中午 ~unsaid
+- 下午 ~unsaid
+?1 露珠在哪里？ | Where are the dewdrops?
+= 草叶上 | 草叶上常常有一颗颗亮亮的小水珠
+- 天上 ~unsaid
+- 河里 ~unsaid
+?1 太阳出来以后，露珠怎么样了？ | What becomes of the dew when the sun is up?
+= 变成水汽飞走了 | 露珠又变成水汽飞走了
+- 变得更大了 ~opposite
+- 变成了冰 ~unsaid
+?2 草叶上为什么会有露珠？ | Why is there dew on the grass?
+= 空气里的水汽碰到凉凉的草叶，变成了小水珠 | 空气里的水汽碰到凉凉的草叶，就变成了小水珠
+- 晚上下了雨 ~unsaid
+- 草叶自己会出水 ~unsaid
+?2 为什么太阳出来，露珠就不见了？ | Why does the dew go once the sun is up?
+= 天气变热，露珠变成水汽飞走了 | 太阳出来以后，天气变热
+- 小鸟把露珠喝光了 ~unsaid
+- 草叶把露珠吃掉了 ~unsaid
+?2 露珠为什么常在晚上和早上出现？ | Why does dew form at night and in the morning?
+= 晚上天气变凉 | 晚上天气变凉
+- 晚上太阳最热 ~opposite
+- 早上有人浇水 ~unsaid
+
+# 小蝌蚪变青蛙
+春天，青蛙妈妈在水里生下很多卵。卵变成了小蝌蚪，小蝌蚪黑黑的，有一条长尾巴，在水里游来游去。过了一些天，小蝌蚪长出了后腿，又长出了前腿，尾巴越来越短，最后不见了。小蝌蚪变成了小青蛙，跳到了岸上。
+?1 小蝌蚪是什么样子的？ | What does a tadpole look like?
+= 黑黑的，有一条长尾巴 | 小蝌蚪黑黑的，有一条长尾巴
+- 绿绿的，有四条腿 ~unsaid
+- 白白的，没有尾巴 ~opposite
+?1 小蝌蚪先长出了什么腿？ | Which legs does a tadpole grow first?
+= 后腿 | 小蝌蚪长出了后腿，又长出了前腿
+- 前腿 ~other
+- 四条腿一起长出来 ~unsaid
+?1 小蝌蚪最后变成了什么？ | What does the tadpole become in the end?
+= 小青蛙 | 小蝌蚪变成了小青蛙
+- 小鱼 ~unsaid
+- 大蝌蚪 ~unsaid
+?2 小蝌蚪是从哪里来的？ | Where do tadpoles come from?
+= 青蛙妈妈生下的卵变的 | 卵变成了小蝌蚪
+- 从小鱼变来的 ~unsaid
+- 从天上下来的 ~unsaid
+?2 小青蛙为什么能跳到岸上？ | Why can the little frog leap ashore?
+≈ 它长出了腿 | 长出了后腿，又长出了前腿 | 跳到了岸上
+- 它的尾巴变长了 ~opposite
+- 有人把它放到了岸上 ~unsaid
+?2 小蝌蚪的尾巴后来怎么样了？ | What became of the tadpole's tail?
+= 越来越短，最后不见了 | 尾巴越来越短，最后不见了
+- 越来越长 ~opposite
+- 被小鱼吃掉了 ~unsaid
+
+# 燕子飞向南方
+秋天到了，燕子一群一群地飞向南方。燕子爱吃在空中飞的小虫子。北方的冬天很冷，小虫子都不见了，燕子找不到吃的，就要飞到暖和的南方去过冬。第二年春天，北方暖和了，小虫子又多起来，燕子就飞回来了。
+?1 燕子什么时候飞向南方？ | When do swallows fly south?
+= 秋天 | 秋天到了，燕子一群一群地飞向南方
+- 春天 ~other
+- 夏天 ~unsaid
+?1 燕子爱吃什么？ | What do swallows like to eat?
+= 在空中飞的小虫子 | 燕子爱吃在空中飞的小虫子
+- 地上的米 ~unsaid
+- 树上的果子 ~unsaid
+?1 燕子什么时候飞回来？ | When do swallows come back?
+= 第二年春天 | 第二年春天，北方暖和了
+- 冬天 ~opposite
+- 秋天 ~other
+?2 燕子为什么要飞到南方去？ | Why do swallows fly south?
+= 北方冬天小虫子都不见了，找不到吃的 | 北方的冬天很冷，小虫子都不见了，燕子找不到吃的
+- 南方的风景好看 ~unsaid
+- 燕子喜欢旅行 ~unsaid
+?2 燕子为什么春天又飞回来？ | Why do swallows come back in spring?
+= 北方暖和了，小虫子又多起来 | 北方暖和了，小虫子又多起来
+- 南方下雪了 ~unsaid
+- 南方没有房子 ~unsaid
+?2 冬天北方为什么没有小虫子？ | Why are there no insects in the north in winter?
+= 北方的冬天很冷 | 北方的冬天很冷
+- 燕子把虫子吃光了 ~unsaid
+- 虫子飞到南方去了 ~unsaid
+
+# 下雨前的蚂蚁
+夏天，有时会看见一队一队的蚂蚁从低的地方往高的地方搬家。蚂蚁的洞在地下，下大雨的时候，水会流进洞里。快下雨的时候，空气变得很湿，蚂蚁能感觉到，就赶快搬到高的地方去。所以人们常说：“蚂蚁搬家，大雨要下。”
+?1 蚂蚁的洞在哪里？ | Where are the ants' nests?
+= 地下 | 蚂蚁的洞在地下
+- 树上 ~unsaid
+- 房子里 ~unsaid
+?1 蚂蚁从什么地方往什么地方搬家？ | From where to where do the ants move?
+= 从低的地方往高的地方 | 从低的地方往高的地方搬家
+- 从高的地方往低的地方 ~opposite
+- 从地下搬到水里 ~unsaid
+?1 人们常说什么？ | What do people often say?
+= 蚂蚁搬家，大雨要下 | 蚂蚁搬家，大雨要下
+- 蚂蚁搬家，太阳出来 ~changed
+- 蚂蚁搬家，天要冷了 ~changed
+?2 蚂蚁为什么要往高的地方搬？ | Why do the ants move uphill?
+= 下大雨时水会流进低处的洞里 | 下大雨的时候，水会流进洞里
+- 高的地方吃的多 ~unsaid
+- 蚂蚁喜欢爬高 ~unsaid
+?2 蚂蚁为什么知道快下雨了？ | How do ants know rain is coming?
+= 它们能感觉到空气变得很湿 | 空气变得很湿，蚂蚁能感觉到
+- 它们听到了打雷 ~unsaid
+- 它们看见了乌云 ~unsaid
+?2 为什么说“蚂蚁搬家，大雨要下”？ | Why do people say ants moving means rain?
+≈ 蚂蚁快下雨时才搬家 | 快下雨的时候 | 就赶快搬到高的地方去
+- 蚂蚁搬家会把雨叫来 ~unsaid
+- 蚂蚁每天都搬家 ~unsaid
+
+# 雨后的蚯蚓
+下过大雨以后，地上常常能看到很多蚯蚓。蚯蚓住在土里，它没有鼻子，是用身上的皮来呼吸的。下大雨时，土里灌满了水，蚯蚓喘不过气来，只好爬到地面上来。
+?1 下过大雨以后，地上常常能看到什么？ | What is often seen on the ground after heavy rain?
+= 很多蚯蚓 | 地上常常能看到很多蚯蚓
+- 很多蚂蚁 ~unsaid
+- 很多小鱼 ~unsaid
+?1 蚯蚓平时住在哪里？ | Where do earthworms usually live?
+= 土里 | 蚯蚓住在土里
+- 水里 ~unsaid
+- 树上 ~unsaid
+?1 蚯蚓用什么呼吸？ | What do earthworms breathe through?
+= 身上的皮 | 是用身上的皮来呼吸的
+- 鼻子 ~opposite
+- 嘴巴 ~unsaid
+?2 下大雨时蚯蚓为什么爬出来？ | Why do earthworms come up in heavy rain?
+= 土里灌满了水，喘不过气来 | 土里灌满了水，蚯蚓喘不过气来
+- 它们想出来洗澡 ~unsaid
+- 它们出来找吃的 ~unsaid
+?2 为什么土里有了很多水，蚯蚓就不好受？ | Why does waterlogged soil trouble earthworms?
+≈ 水把空气挤走了，它不能用皮呼吸了 | 是用身上的皮来呼吸的 | 喘不过气来
+- 水太冷了 ~unsaid
+- 水把它的家冲走了 ~unsaid
+?2 平时为什么很少看到蚯蚓？ | Why are earthworms seldom seen?
+= 它们住在土里 | 蚯蚓住在土里
+- 它们只在晚上出来 ~unsaid
+- 它们住在很远的地方 ~unsaid
+
+# 冰化了
+冬天，把一杯水放在外面，第二天水就变成了冰。这是因为天气太冷，水冷到一定的时候，就会变成冰。把冰拿回暖和的屋子里，过一会儿，冰又化成了水。水和冰其实是一样东西，冷了变成冰，热了又变回水。
+?1 冬天，水放在外面会怎么样？ | What happens to water left outside in winter?
+= 变成冰 | 第二天水就变成了冰
+- 变热 ~opposite
+- 不见了 ~unsaid
+?1 冰拿回屋子里，会怎么样？ | What happens to ice brought indoors?
+= 化成水 | 冰又化成了水
+- 变得更硬 ~opposite
+- 一直是冰 ~opposite
+?1 水和冰是什么关系？ | How are water and ice related?
+= 是一样东西 | 水和冰其实是一样东西
+- 是两样完全不同的东西 ~opposite
+- 冰是石头变的 ~unsaid
+?2 水为什么会变成冰？ | Why does water turn to ice?
+= 天气太冷 | 这是因为天气太冷
+- 有人在水里放了东西 ~unsaid
+- 水放得太久了 ~unsaid
+?2 冰为什么会化成水？ | Why does ice melt?
+= 屋子里暖和，冰热了 | 把冰拿回暖和的屋子里
+- 冰被风吹化了 ~unsaid
+- 冰放进了冰箱 ~unsaid
+?2 怎样才能让水变成冰？ | How can water be made into ice?
+= 让它变得很冷 | 冷了变成冰
+- 让它变热 ~opposite
+- 让它晒太阳 ~opposite
+
+# 猫的胡子
+猫的嘴边长着长长的胡子。猫的胡子很有用，它能感觉到身边的东西。猫进洞以前，先用胡子碰一碰洞口，胡子能过去，身子也就能过去。到了晚上，猫看不见，也能靠胡子知道前面有没有东西。
+?1 猫的胡子长在哪里？ | Where do a cat's whiskers grow?
+= 嘴边 | 猫的嘴边长着长长的胡子
+- 头上 ~unsaid
+- 脚上 ~unsaid
+?1 猫进洞以前，先做什么？ | What does a cat do before squeezing through a hole?
+= 用胡子碰一碰洞口 | 先用胡子碰一碰洞口
+- 用脚量一量 ~unsaid
+- 叫一声 ~unsaid
+?1 晚上猫靠什么知道前面有没有东西？ | What tells a cat at night whether something is ahead?
+= 胡子 | 也能靠胡子知道前面有没有东西
+- 耳朵 ~unsaid
+- 尾巴 ~unsaid
+?2 猫为什么先用胡子碰洞口？ | Why does a cat test a hole with its whiskers?
+= 胡子能过去，身子也就能过去 | 胡子能过去，身子也就能过去
+- 胡子太长，会挡住洞口 ~unsaid
+- 它想把洞口弄大 ~unsaid
+?2 猫的胡子为什么很有用？ | Why are a cat's whiskers useful?
+= 它能感觉到身边的东西 | 它能感觉到身边的东西
+- 它很好看 ~unsaid
+- 它能帮猫吃饭 ~unsaid
+?2 为什么晚上猫也不会碰到东西？ | Why does a cat not bump into things at night?
+≈ 它的胡子能感觉到前面的东西 | 也能靠胡子知道前面有没有东西 | 它能感觉到身边的东西
+- 晚上的东西都会让开 ~unsaid
+- 猫晚上不走路 ~unsaid
+
+# 白天的星星
+晚上，天上有很多星星。到了白天，星星都到哪里去了呢？其实，星星白天也在天上。白天太阳太亮了，把星星的光盖住了，我们就看不见星星了。等太阳下山，天黑了，星星就又“出来”了。
+?1 白天星星在哪里？ | Where are the stars in the daytime?
+= 也在天上 | 其实，星星白天也在天上
+- 躲到山后面去了 ~unsaid
+- 掉到地上了 ~unsaid
+?1 什么时候星星又“出来”了？ | When do the stars “come out” again?
+= 太阳下山，天黑了 | 等太阳下山，天黑了
+- 中午 ~unsaid
+- 早上太阳出来的时候 ~opposite
+?1 晚上天上有什么？ | What is in the sky at night?
+= 很多星星 | 晚上，天上有很多星星
+- 太阳 ~unsaid
+- 彩虹 ~unsaid
+?2 白天为什么看不见星星？ | Why can stars not be seen by day?
+= 太阳太亮了，把星星的光盖住了 | 白天太阳太亮了，把星星的光盖住了
+- 星星白天去睡觉了 ~unsaid
+- 白天天上没有星星 ~opposite
+?2 为什么天黑了才能看见星星？ | Why are stars seen only after dark?
+≈ 没有太阳的光，星星的光就显出来了 | 等太阳下山，天黑了 | 把星星的光盖住了
+- 星星晚上才飞到天上 ~opposite
+- 晚上星星变大了 ~unsaid
+?2 “出来”为什么加上引号？ | Why is 出来 in quotation marks?
+≈ 星星本来就在天上，不是真的出来 | 星星就又“出来”了 | 其实，星星白天也在天上
+- 星星真的从家里走出来 ~opposite
+- 这是星星说的话 ~unsaid
+
+# 根喝水
+花草树木要喝水，它们没有嘴，靠的是长在土里的根。根上有很多小小的根毛，能把土里的水吸进来，再送到叶子里。所以，给花浇水要浇在土里，不要只浇在叶子上。
+?1 花草树木靠什么喝水？ | What do plants drink with?
+= 长在土里的根 | 靠的是长在土里的根
+- 叶子 ~unsaid
+- 花 ~unsaid
+?1 根上有什么？ | What is on the roots?
+= 很多小小的根毛 | 根上有很多小小的根毛
+- 很多小叶子 ~unsaid
+- 很多小花 ~unsaid
+?1 给花浇水要浇在哪里？ | Where should flowers be watered?
+= 土里 | 给花浇水要浇在土里
+- 只浇在叶子上 ~opposite
+- 花上 ~unsaid
+?2 为什么浇水要浇在土里？ | Why water the soil?
+= 根在土里，根毛能把土里的水吸进来 | 能把土里的水吸进来
+- 叶子不喜欢水 ~unsaid
+- 土里的水好看 ~unsaid
+?2 根吸进来的水送到了哪里？ | Where does the water drawn up go?
+= 叶子里 | 再送到叶子里
+- 只留在根里 ~opposite
+- 送回土里 ~unsaid
+?2 花草为什么不用嘴喝水？ | Why do plants not drink with a mouth?
+= 它们没有嘴 | 它们没有嘴
+- 它们不需要水 ~opposite
+- 它们的嘴太小了 ~opposite
+
+# 太阳从东边升起
+每天早上，太阳从东边升起来；到了晚上，太阳从西边落下去。其实太阳并没有走动，是我们住的地球在不停地转。地球转到朝着太阳的一面，就是白天；转到背着太阳的一面，就是晚上。
+?1 太阳每天从哪边升起来？ | From where does the sun rise each day?
+= 东边 | 太阳从东边升起来
+- 西边 ~other
+- 南边 ~unsaid
+?1 晚上太阳从哪边落下去？ | Where does the sun set?
+= 西边 | 太阳从西边落下去
+- 东边 ~other
+- 北边 ~unsaid
+?1 地球朝着太阳的一面是什么时候？ | What time is it on the side facing the sun?
+= 白天 | 转到朝着太阳的一面，就是白天
+- 晚上 ~other
+- 半夜 ~unsaid
+?2 为什么我们看到太阳东升西落？ | Why do we see the sun rise and set?
+= 地球在不停地转 | 是我们住的地球在不停地转
+- 太阳每天绕着我们走 ~opposite
+- 风把太阳吹走了 ~unsaid
+?2 为什么会有白天和晚上？ | Why are there day and night?
+= 地球转着，一面朝着太阳，一面背着太阳 | 转到朝着太阳的一面，就是白天；转到背着太阳的一面，就是晚上
+- 太阳晚上去睡觉了 ~unsaid
+- 月亮把太阳挡住了 ~unsaid
+?2 太阳真的从东边走到西边了吗？ | Does the sun really travel east to west?
+= 没有，太阳并没有走动 | 其实太阳并没有走动
+- 是的，太阳每天走一圈 ~opposite
+- 太阳只在白天走 ~opposite
 `;

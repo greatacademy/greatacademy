@@ -302,6 +302,306 @@ export const RHYMES = `
 = ai | 大家都说真可爱
 - a ~final
 - ei ~final
+
+# 小青蛙
+小青蛙，大嘴巴，
+坐在荷叶上说话。
+天天唱歌不回家，
+晚上睡在荷叶下。
+?1 小青蛙坐在哪里说话？ | Where does the little frog sit and talk?
+= 荷叶上 | 坐在荷叶上说话
+- 大树上 ~unsaid
+- 河边 ~unsaid
+?1 小青蛙天天做什么？ | What does the little frog do every day?
+= 唱歌 | 天天唱歌不回家
+- 捉小鱼 ~unsaid
+- 回家睡觉 ~opposite
+?1 小青蛙晚上睡在哪里？ | Where does the little frog sleep at night?
+= 荷叶下 | 晚上睡在荷叶下
+- 家里 ~opposite
+- 荷叶上 ~other
+?2 哪几个字押韵？ | Which characters rhyme?
+= 巴、话、家、下 | 坐在荷叶上说话
+- 巴、话、歌、下 ~mixed
+- 蛙、叶、天 ~notend
+?2 和“家”押韵的是哪个字？ | Which character rhymes with 家?
+= 下 | 晚上睡在荷叶下
+- 歌 ~rhyme
+- 天 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= a | 小青蛙，大嘴巴
+- e ~final
+- ao ~final
+
+# 小白兔
+小白兔，白又白，
+一跳一跳跑过来。
+爱吃青草爱吃菜，
+大家看了都喜爱。
+?1 小白兔是什么颜色的？ | What colour is the little rabbit?
+= 白色的 | 小白兔，白又白
+- 黑色的 ~unsaid
+- 黄色的 ~unsaid
+?1 小白兔怎样跑过来？ | How does the little rabbit come?
+= 一跳一跳 | 一跳一跳跑过来
+- 慢慢地爬 ~unsaid
+- 飞过来 ~unsaid
+?1 小白兔爱吃什么？ | What does the little rabbit like to eat?
+= 青草和菜 | 爱吃青草爱吃菜
+- 只爱吃青草 ~part
+- 小鱼 ~life
+?2 哪几个字押韵？ | Which characters rhyme?
+= 白、来、菜、爱 | 一跳一跳跑过来
+- 白、来、草、爱 ~mixed
+- 兔、跳、吃 ~notend
+?2 和“来”押韵的是哪个字？ | Which character rhymes with 来?
+= 菜 | 爱吃青草爱吃菜
+- 草 ~rhyme
+- 跳 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ai | 小白兔，白又白
+- ao ~final
+- u ~final
+
+# 大公鸡
+大公鸡，有力气，
+天还没亮就早起。
+叫醒太阳叫醒我，
+我和公鸡比一比。
+?1 大公鸡什么时候起来？ | When does the rooster get up?
+= 天还没亮的时候 | 天还没亮就早起
+- 太阳下山的时候 ~unsaid
+- 中午的时候 ~unsaid
+?1 大公鸡叫醒了谁？ | Whom does the rooster wake?
+= 太阳和我 | 叫醒太阳叫醒我
+- 只有太阳 ~part
+- 小花猫 ~who
+?1 “我”要和谁比一比？ | With whom will the speaker have a contest?
+= 公鸡 | 我和公鸡比一比
+- 太阳 ~who
+- 妈妈 ~who
+?2 哪几个字押韵？ | Which characters rhyme?
+= 气、起、比 | 天还没亮就早起
+- 气、起、我 ~mixed
+- 鸡、亮、阳 ~notend
+?2 和“起”押韵的是哪个字？ | Which character rhymes with 起?
+= 比 | 我和公鸡比一比
+- 我 ~rhyme
+- 亮 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= i | 大公鸡，有力气
+- o ~final
+- ang ~final
+
+# 小星星
+小星星，亮又明，
+好像天上的眼睛。
+晚上出来看着我，
+我也抬头看星星。
+?1 小星星怎么样？ | What are the little stars like?
+= 亮又明 | 小星星，亮又明
+- 黑黑的 ~unsaid
+- 红红的 ~unsaid
+?1 小星星好像什么？ | What are the little stars like, the verse says?
+= 天上的眼睛 | 好像天上的眼睛
+- 天上的灯 ~changed
+- 小花 ~unsaid
+?1 小星星什么时候出来？ | When do the little stars come out?
+= 晚上 | 晚上出来看着我
+- 早上 ~unsaid
+- 中午 ~unsaid
+?2 哪几个字押韵？ | Which characters rhyme?
+= 明、睛、星 | 好像天上的眼睛
+- 明、睛、我 ~mixed
+- 天、出、抬 ~notend
+?2 和“明”押韵的是哪个字？ | Which character rhymes with 明?
+= 星 | 我也抬头看星星
+- 我 ~rhyme
+- 天 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ing | 小星星，亮又明
+- ang ~final
+- an ~final
+
+# 花伞
+下雨了，打花伞，
+我和妹妹走得慢。
+雨水打在伞上面，
+大家都说真好看。
+?1 下雨了，“我”打着什么？ | It rains; what does the speaker hold up?
+= 花伞 | 下雨了，打花伞
+- 雨衣 ~unsaid
+- 帽子 ~unsaid
+?1 “我”和谁一起走？ | With whom does the speaker walk?
+= 妹妹 | 我和妹妹走得慢
+- 妈妈 ~who
+- 哥哥 ~who
+?1 雨水打在哪里？ | Where does the rain fall?
+= 伞上面 | 雨水打在伞上面
+- 头上 ~unsaid
+- 窗户上 ~unsaid
+?2 哪几个字押韵？ | Which characters rhyme?
+= 伞、慢、面、看 | 我和妹妹走得慢
+- 伞、慢、水、看 ~mixed
+- 雨、妹、打 ~notend
+?2 和“伞”押韵的是哪个字？ | Which character rhymes with 伞?
+= 慢 | 我和妹妹走得慢
+- 了 ~rhyme
+- 雨 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= an | 下雨了，打花伞
+- a ~final
+- u ~final
+
+# 水里的小鱼
+小鱼小鱼水里游，
+游来游去点点头。
+小鸟飞来说你好，
+我们一起做朋友。
+?1 小鱼在哪里游？ | Where does the little fish swim?
+= 水里 | 小鱼小鱼水里游
+- 天上 ~unsaid
+- 树上 ~unsaid
+?1 谁飞来说你好？ | Who flies over and says hello?
+= 小鸟 | 小鸟飞来说你好
+- 小鱼 ~who
+- 小猫 ~who
+?1 小鱼和小鸟要做什么？ | What will the fish and the bird be?
+= 做朋友 | 我们一起做朋友
+- 一起睡觉 ~unsaid
+- 一起吃饭 ~unsaid
+?2 哪几个字押韵？ | Which characters rhyme?
+= 游、头、友 | 游来游去点点头
+- 游、头、好 ~mixed
+- 鱼、点、飞 ~notend
+?2 和“头”押韵的是哪个字？ | Which character rhymes with 头?
+= 友 | 我们一起做朋友
+- 好 ~rhyme
+- 鱼 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ou | 小鱼小鱼水里游
+- ao ~final
+- u ~final
+
+# 红灯绿灯
+红灯亮，停一停，
+绿灯亮了再前行。
+小朋友，要记清，
+过马路时看灯明。
+?1 红灯亮了要怎么做？ | What does one do at a red light?
+= 停一停 | 红灯亮，停一停
+- 快快走 ~opposite
+- 跑过去 ~opposite
+?1 什么时候可以往前走？ | When may one go ahead?
+= 绿灯亮了 | 绿灯亮了再前行
+- 红灯亮了 ~opposite
+- 天黑了 ~unsaid
+?1 过马路的时候要看什么？ | What does one watch when crossing the road?
+= 灯 | 过马路时看灯明
+- 小鸟 ~unsaid
+- 天空 ~unsaid
+?2 哪几个字押韵？ | Which characters rhyme?
+= 停、行、清、明 | 绿灯亮了再前行
+- 停、行、友、明 ~mixed
+- 灯、亮、朋 ~notend
+?2 和“行”押韵的是哪个字？ | Which character rhymes with 行?
+= 清 | 小朋友，要记清
+- 友 ~rhyme
+- 路 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ing | 红灯亮，停一停
+- ang ~final
+- ou ~final
+
+# 我的小书包
+小书包，真可爱，
+书和笔都放进来。
+天天背它上学去，
+我和书包不分开。
+?1 小书包怎么样？ | What is the school bag like?
+= 真可爱 | 小书包，真可爱
+- 很旧了 ~unsaid
+- 很重 ~unsaid
+?1 什么放进了书包？ | What goes into the bag?
+= 书和笔 | 书和笔都放进来
+- 只有书 ~part
+- 苹果 ~unsaid
+?1 “我”天天背着书包去哪里？ | Where does the speaker carry the bag every day?
+= 上学 | 天天背它上学去
+- 去公园 ~unsaid
+- 去外婆家 ~unsaid
+?2 哪几个字押韵？ | Which characters rhyme?
+= 爱、来、开 | 书和笔都放进来
+- 爱、来、去 ~mixed
+- 包、笔、学 ~notend
+?2 和“爱”押韵的是哪个字？ | Which character rhymes with 爱?
+= 开 | 我和书包不分开
+- 去 ~rhyme
+- 包 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ai | 小书包，真可爱
+- ao ~final
+- u ~final
+
+# 太阳
+太阳出来红又亮，
+照着高山照着房。
+小鸟醒来把歌唱，
+我也醒来下了床。
+?1 太阳出来是什么样子？ | What is the sun like when it rises?
+= 红又亮 | 太阳出来红又亮
+- 白白的 ~unsaid
+- 黑黑的 ~unsaid
+?1 太阳照着什么？ | What does the sun shine on?
+= 高山和房 | 照着高山照着房
+- 只有高山 ~part
+- 小河 ~unsaid
+?1 小鸟醒来做什么？ | What does the bird do on waking?
+= 唱歌 | 小鸟醒来把歌唱
+- 吃虫子 ~life
+- 下了床 ~other
+?2 哪几个字押韵？ | Which characters rhyme?
+= 亮、房、唱、床 | 照着高山照着房
+- 亮、房、来、床 ~mixed
+- 阳、山、鸟 ~notend
+?2 和“房”押韵的是哪个字？ | Which character rhymes with 房?
+= 床 | 我也醒来下了床
+- 来 ~rhyme
+- 山 ~rhyme
+?2 押韵的字，读起来末尾都是哪个音？ | The characters that rhyme all end in which sound?
+= ang | 太阳出来红又亮
+- an ~final
+- ai ~final
+
+# 拍手歌
+你拍一，我拍一，
+我们都是好朋友。
+你拍二，我拍二，
+大家一起拍拍手。
+?1 “我们”都是什么？ | What are “we” all?
+= 好朋友 | 我们都是好朋友
+- 好兄弟 ~changed
+- 小老师 ~unsaid
+?1 拍到二，大家做什么？ | At the count of two, what does everyone do?
+= 一起拍拍手 | 大家一起拍拍手
+- 坐下来休息 ~unsaid
+- 一起去吃饭 ~unsaid
+?1 这首儿歌里，大家在做什么游戏？ | What game is played in the verse?
+= 拍手 | 你拍一，我拍一
+- 跳绳 ~unsaid
+- 捉迷藏 ~unsaid
+?2 和“友”押韵的是哪个字？ | Which character rhymes with 友?
+= 手 | 大家一起拍拍手
+- 一 ~rhyme
+- 二 ~rhyme
+?2 第二句和第四句末尾押韵的是哪两个字？ | Which two characters rhyme at the ends of lines two and four?
+= 友、手 | 我们都是好朋友
+- 友、二 ~mixed
+- 们、家 ~notend
+?2 “友”和“手”读起来末尾都是哪个音？ | 友 and 手 both end in which sound?
+= ou | 大家一起拍拍手
+- i ~final
+- er ~final
 `;
 
 /** STORIES are the short stories of reading-1-stories. */
@@ -575,6 +875,276 @@ export const STORIES = `
 = 后背的上面 | 坐到我的背上来吧
 - 背书的时候 ~sense
 - 头的上面 ~sense
+
+# 小猫找朋友
+小猫一个人在家，觉得很没意思。它走到门外，看见小狗在草地上玩球。小猫问：“我可以和你一起玩吗？”小狗说：“好啊！”两个好朋友玩了一下午，玩得很开心。
+?1 小猫在家觉得怎么样？ | How does the kitten feel at home?
+= 很没意思 | 觉得很没意思
+- 很开心 ~other
+- 很害怕 ~unsaid
+?1 小狗在草地上做什么？ | What is the puppy doing on the grass?
+= 玩球 | 看见小狗在草地上玩球
+- 睡觉 ~unsaid
+- 吃饭 ~unsaid
+?1 它们玩了多久？ | How long do they play?
+= 一下午 | 两个好朋友玩了一下午
+- 一会儿 ~changed
+- 一个晚上 ~changed
+?2 “一个人在家”是什么意思？ | What does 一个人在家 mean?
+= 家里只有小猫自己 | 小猫一个人在家
+- 家里有很多人 ~opposite
+- 小猫变成了人 ~sense
+?2 “好啊”说明小狗怎么样？ | What does 好啊 show about the puppy?
+= 愿意一起玩 | 小狗说：“好啊！”
+- 不想一起玩 ~opposite
+- 想回家睡觉 ~sense
+?2 “两个好朋友”说的是谁？ | Who are the two good friends?
+≈ 小猫和小狗 | 两个好朋友 | 小猫问 | 小狗说
+- 小猫和小鸟 ~who
+- 小狗和妈妈 ~who
+
+# 种花
+春天到了，奶奶给了我一些花的种子。我把种子种在门前，天天给它加水。过了很多天，绿绿的小叶子出来了。夏天，门前开满了红红的花，奶奶笑着说：“你种得真好！”
+?1 谁给了“我”花的种子？ | Who gives the speaker the flower seeds?
+= 奶奶 | 奶奶给了我一些花的种子
+- 妈妈 ~who
+- 老师 ~who
+?1 “我”把种子种在哪里？ | Where does the speaker sow the seeds?
+= 门前 | 我把种子种在门前
+- 山上 ~unsaid
+- 河边 ~unsaid
+?1 夏天，门前怎么样了？ | What is it like by the door in summer?
+= 开满了红红的花 | 门前开满了红红的花
+- 长出了大树 ~unsaid
+- 什么也没有 ~opposite
+?2 “天天给它加水”，“天天”是什么意思？ | What does 天天 mean here?
+= 每一天 | 天天给它加水
+- 天空 ~sense
+- 有一天 ~sense
+?2 “小叶子出来了”，“出来”是什么意思？ | What does 出来 mean of the leaves?
+= 从土里长出来 | 绿绿的小叶子出来了
+- 从家里走出来 ~sense
+- 跑出门外 ~sense
+?2 奶奶说“你种得真好”，是什么意思？ | What does Grandma mean by 你种得真好?
+≈ 夸“我”花种得好 | 你种得真好 | 门前开满了红红的花
+- 说“我”种得不好 ~opposite
+- 让“我”去买花 ~sense
+
+# 大黄牛和小鸡
+小鸡要到河对面去。小鸡说：“我不会游水，怎么过河呢？”大黄牛说：“你坐在我的背上吧！”大黄牛背着小鸡，慢慢地走过了河。小鸡说：“谢谢你，大黄牛！”
+?1 谁不会游水？ | Who cannot swim?
+= 小鸡 | 我不会游水
+- 大黄牛 ~who
+- 小狗 ~who
+?1 小鸡坐在哪里过河？ | Where does the chick sit to cross the river?
+= 大黄牛的背上 | 你坐在我的背上吧
+- 船上 ~unsaid
+- 大黄牛的头上 ~changed
+?1 大黄牛怎样走过了河？ | How does the ox cross?
+= 慢慢地 | 慢慢地走过了河
+- 很快地 ~opposite
+- 跳着 ~unsaid
+?2 “河对面”是什么地方？ | What is 河对面?
+= 河的那一边 | 要到河对面去
+- 河的下面 ~sense
+- 河的里面 ~sense
+?2 “背着小鸡”，“背”是什么意思？ | What does 背 mean here?
+= 让小鸡在自己的背上 | 大黄牛背着小鸡
+- 把书背下来 ~sense
+- 转过身去 ~sense
+?2 小鸡说“谢谢你”，心里怎么样？ | When the chick says thank you, how does it feel?
+≈ 很感谢大黄牛 | 谢谢你，大黄牛 | 大黄牛背着小鸡
+- 很生气 ~opposite
+- 很害怕 ~sense
+
+# 雪人
+冬天，下了一场大雪。地上白白的，树上也白白的。哥哥和我跑到外面，一起做了一个大雪人。我们把红帽子放在雪人头上，雪人好像在对我们笑。
+?1 这件事发生在什么时候？ | When does this happen?
+= 冬天 | 冬天，下了一场大雪
+- 夏天 ~opposite
+- 秋天 ~unsaid
+?1 “我”和谁一起做雪人？ | With whom does the speaker make the snowman?
+= 哥哥 | 哥哥和我跑到外面
+- 姐姐 ~who
+- 爸爸 ~who
+?1 雪人头上有什么？ | What is on the snowman's head?
+= 红帽子 | 我们把红帽子放在雪人头上
+- 黑帽子 ~changed
+- 红衣服 ~changed
+?2 “地上白白的”，为什么是白白的？ | Why is the ground white?
+≈ 地上都是雪 | 地上白白的 | 下了一场大雪
+- 地上开满了白花 ~sense
+- 地上的纸很多 ~sense
+?2 “跑到外面”，“外面”是哪里？ | Where is 外面?
+= 家门外 | 哥哥和我跑到外面
+- 家里 ~opposite
+- 学校里 ~sense
+?2 “雪人好像在对我们笑”，雪人真的会笑吗？ | Can the snowman really smile?
+≈ 不会，是看起来像在笑 | 雪人好像在对我们笑 | 好像
+- 会，雪人真的笑了 ~opposite
+- 雪人在哭 ~opposite
+
+# 小熊过生日
+今天是小熊的生日。小兔送来一个苹果，小狗送来一个大桃子，小鸟唱了歌。小熊说：“谢谢大家！今天我最开心了！”大家一起吃了苹果和桃子，玩得真好。
+?1 今天是谁的生日？ | Whose birthday is it?
+= 小熊 | 今天是小熊的生日
+- 小兔 ~who
+- 小狗 ~who
+?1 小狗送来了什么？ | What does the puppy bring?
+= 一个大桃子 | 小狗送来一个大桃子
+- 一个苹果 ~other
+- 唱歌 ~other
+?1 小鸟做了什么？ | What does the bird do?
+= 唱了歌 | 小鸟唱了歌
+- 送来一个苹果 ~who
+- 跳了一个舞 ~unsaid
+?2 “送来”是什么意思？ | What does 送来 mean?
+= 拿来给小熊 | 小兔送来一个苹果
+- 拿走 ~opposite
+- 买来自己吃 ~sense
+?2 “我最开心了”，是说小熊怎么样？ | What does 我最开心了 say about the bear?
+= 非常开心 | 今天我最开心了
+- 有一点儿不开心 ~opposite
+- 很想睡觉 ~sense
+?2 “大家”说的是谁？ | Who are 大家?
+≈ 小熊、小兔、小狗和小鸟 | 大家一起吃了苹果和桃子 | 小兔送来一个苹果 | 小狗送来一个大桃子 | 小鸟唱了歌
+- 只有小熊 ~part
+- 小熊的爸爸妈妈 ~who
+
+# 小红的笔
+上课了，小明找不到自己的笔。同桌小红看见了，把自己的笔给他用。小明说：“谢谢你！”下课了，小明把笔还给了小红。
+?1 上课的时候，小明怎么了？ | What happens to Xiaoming in class?
+= 找不到自己的笔 | 小明找不到自己的笔
+- 书本丢了 ~unsaid
+- 肚子疼了 ~unsaid
+?1 谁把笔给小明用？ | Who lets Xiaoming use a pen?
+= 小红 | 同桌小红看见了，把自己的笔给他用
+- 老师 ~who
+- 小明的妈妈 ~who
+?1 下课了，小明做了什么？ | What does Xiaoming do after class?
+= 把笔还给小红 | 小明把笔还给了小红
+- 把笔带回家 ~opposite
+- 去外面玩 ~unsaid
+?2 “同桌”是什么人？ | Who is a 同桌?
+= 坐在一张桌子的同学 | 同桌小红看见了
+- 一张桌子 ~sense
+- 小明的姐姐 ~sense
+?2 小红是把笔送给小明了吗？ | Did Xiaohong give the pen away?
+≈ 没有，只是给他用一下 | 把自己的笔给他用 | 小明把笔还给了小红
+- 是的，送给他了 ~opposite
+- 是卖给他的 ~sense
+?2 “还给了小红”，“还”是什么意思？ | What does 还 mean here?
+= 把用过的东西送回去 | 小明把笔还给了小红
+- 还要 ~sense
+- 又一次 ~sense
+
+# 弯弯的月亮
+晚上，我坐在窗前看月亮。弯弯的月亮像一条小船。我想：要是能坐上月亮船，就可以去看星星了。想着想着，我就睡着了。
+?1 “我”在哪里看月亮？ | Where does the speaker watch the moon?
+= 窗前 | 我坐在窗前看月亮
+- 门外 ~unsaid
+- 山上 ~unsaid
+?1 弯弯的月亮像什么？ | What does the curved moon look like?
+= 一条小船 | 弯弯的月亮像一条小船
+- 一个大球 ~changed
+- 一把伞 ~changed
+?1 “我”想坐上月亮船去做什么？ | What would the speaker do aboard the moon boat?
+= 去看星星 | 就可以去看星星了
+- 去找妈妈 ~unsaid
+- 去河边玩 ~unsaid
+?2 “弯弯的月亮”，“弯弯的”是什么样子？ | What shape is 弯弯的?
+= 不直，像小船那样 | 弯弯的月亮像一条小船
+- 圆圆的 ~opposite
+- 长长直直的 ~opposite
+?2 “想着想着”是什么意思？ | What does 想着想着 mean?
+= 一直在想 | 想着想着，我就睡着了
+- 想了一下就不想了 ~opposite
+- 想要睡觉 ~sense
+?2 “我”真的坐上了月亮船吗？ | Does the speaker really board the moon boat?
+≈ 没有，只是在想 | 我想：要是能坐上月亮船 | 我就睡着了
+- 坐上了，还看到了星星 ~opposite
+- 坐上了，又回来了 ~opposite
+
+# 分果子
+妈妈买回来五个苹果。小红先给爷爷一个，再给奶奶一个，又给爸爸和妈妈一人一个，最后自己留了一个。妈妈说：“小红真懂事！”
+?1 妈妈买回来几个苹果？ | How many apples does Mother bring home?
+= 五个 | 妈妈买回来五个苹果
+- 三个 ~changed
+- 十个 ~changed
+?1 小红先把苹果给了谁？ | Whom does Xiaohong give an apple first?
+= 爷爷 | 小红先给爷爷一个
+- 奶奶 ~other
+- 自己 ~opposite
+?1 最后小红给自己留了几个？ | How many does Xiaohong keep for herself?
+= 一个 | 最后自己留了一个
+- 两个 ~changed
+- 一个也没有 ~opposite
+?2 “留了一个”，“留”是什么意思？ | What does 留 mean here?
+= 放着不给别人 | 最后自己留了一个
+- 走了 ~sense
+- 丢了 ~sense
+?2 妈妈说小红“懂事”，是什么意思？ | What does Mother mean by 懂事?
+≈ 小红知道先想着家里的人 | 小红真懂事 | 小红先给爷爷一个
+- 小红很会读书 ~sense
+- 小红很爱吃苹果 ~sense
+?2 “一人一个”是什么意思？ | What does 一人一个 mean?
+= 每个人一个 | 又给爸爸和妈妈一人一个
+- 只给一个人 ~sense
+- 两个人一共一个 ~sense
+
+# 小树叶
+秋天到了，风来了，树上的叶子一片一片飞下来。小狗拿一片叶子当帽子，小鸟拿一片叶子当伞。小树叶说：“我还能帮大家，真好！”
+?1 这件事发生在什么时候？ | When does this happen?
+= 秋天 | 秋天到了
+- 春天 ~unsaid
+- 冬天 ~unsaid
+?1 小鸟拿叶子当什么？ | What does the bird use a leaf as?
+= 伞 | 小鸟拿一片叶子当伞
+- 帽子 ~other
+- 床 ~unsaid
+?1 谁拿叶子当帽子？ | Who uses a leaf as a hat?
+= 小狗 | 小狗拿一片叶子当帽子
+- 小鸟 ~who
+- 小鱼 ~who
+?2 “一片一片飞下来”，是怎样下来的？ | How do the leaves come down?
+= 一片接着一片地下来 | 树上的叶子一片一片飞下来
+- 一下子全下来 ~sense
+- 往天上飞 ~opposite
+?2 “当伞”，“当”是什么意思？ | What does 当 mean here?
+= 把它作为 | 小鸟拿一片叶子当伞
+- 应当 ~sense
+- 当时 ~sense
+?2 小树叶说“真好”，心里怎么样？ | How does the leaf feel when it says 真好?
+≈ 很高兴 | 我还能帮大家，真好 | 我还能帮大家
+- 很伤心 ~opposite
+- 很害怕 ~sense
+
+# 等一等
+放学了，小明跑得很快。这时，他听见后面有人叫他，原来是小刚走得慢。小明停下来说：“我等你，我们一起走。”两个人说着话一起回家了。
+?1 放学了，谁跑得很快？ | Who runs fast after school?
+= 小明 | 小明跑得很快
+- 小刚 ~who
+- 老师 ~who
+?1 小刚为什么叫小明？ | Why does Xiaogang call Xiaoming?
+≈ 小刚走得慢，跟不上 | 原来是小刚走得慢 | 后面有人叫他
+- 小刚的书丢了 ~unsaid
+- 小刚要先走 ~opposite
+?1 最后两个人怎样回家？ | How do the two go home?
+= 说着话一起回家 | 两个人说着话一起回家了
+- 一个先走，一个后走 ~opposite
+- 坐车 ~unsaid
+?2 “原来是小刚”，“原来”是什么意思？ | What does 原来 mean here?
+= 一看才知道 | 原来是小刚走得慢
+- 以前的 ~sense
+- 本来不在 ~sense
+?2 “停下来”是什么意思？ | What does 停下来 mean?
+= 不再往前跑 | 小明停下来说
+- 跑得更快 ~opposite
+- 坐下来休息 ~sense
+?2 小明为什么要等小刚？ | Why does Xiaoming wait for Xiaogang?
+≈ 想和小刚一起走 | 我等你，我们一起走 | 原来是小刚走得慢
+- 小明累了 ~sense
+- 小明忘了路 ~sense
 `;
 
 /** SIGNS are the signs, labels, timetables and calendars of reading-1-signs. */
@@ -911,4 +1481,110 @@ export const SIGNS = `
 = 星期三 | 星期三　小东　小花
 - 星期四 ~other
 - 星期五 ~other
+
+# 星期五的课程表
+第一节　语文
+第二节　数学
+第三节　体育
+第四节　语文
+下午第一节　音乐
+下午第二节　班会
+?2 第二节是什么课？ | What is the second lesson?
+= 数学 | 第二节　数学
+- 语文 ~other
+- 体育 ~other
+?2 星期五上午有几节语文课？ | How many Chinese lessons are there on Friday morning?
+≈ 两节 | 第一节　语文 | 第四节　语文
+- 一节 ~part
+- 三节 ~unsaid
+?2 下午第二节是什么课？ | What is the second lesson of the afternoon?
+= 班会 | 下午第二节　班会
+- 音乐 ~other
+- 数学 ~other
+?2 音乐课是第几节？ | Which lesson is music?
+= 下午第一节 | 下午第一节　音乐
+- 第三节 ~other
+- 第四节 ~other
+?2 第三节是什么课？ | What is the third lesson?
+= 体育 | 第三节　体育
+- 语文 ~other
+- 音乐 ~other
+
+# 一月的日历
+一月一日　星期四　新年，放假
+一月十日　星期六　去爷爷家
+一月二十日　星期二　考试
+?2 新年是几月几日？ | What is the date of New Year's Day?
+= 一月一日 | 一月一日　星期四　新年
+- 一月十日 ~other
+- 一月二十日 ~other
+?2 一月十日要做什么？ | What happens on the tenth of January?
+= 去爷爷家 | 一月十日　星期六　去爷爷家
+- 考试 ~other
+- 放假 ~other
+?2 哪一天考试？ | On which day is the test?
+= 一月二十日 | 一月二十日　星期二　考试
+- 一月一日 ~other
+- 一月十日 ~other
+?2 一月一日是星期几？ | What day of the week is the first of January?
+= 星期四 | 一月一日　星期四
+- 星期六 ~other
+- 星期一 ~unsaid
+?2 一月二十日是星期几？ | What day of the week is the twentieth of January?
+= 星期二 | 一月二十日　星期二
+- 星期四 ~other
+- 星期日 ~unsaid
+
+# 小红星期六的时间
+八点　起床
+九点　去公园
+十二点　吃午饭
+下午三点　画画
+晚上九点　睡觉
+?2 星期六小红几点起床？ | At what time does Xiaohong get up on Saturday?
+= 八点 | 八点　起床
+- 九点 ~other
+- 七点 ~unsaid
+?2 小红几点去公园？ | At what time does Xiaohong go to the park?
+= 九点 | 九点　去公园
+- 八点 ~other
+- 十二点 ~other
+?2 下午三点，小红做什么？ | What does Xiaohong do at three in the afternoon?
+= 画画 | 下午三点　画画
+- 去公园 ~other
+- 睡觉 ~other
+?2 小红晚上几点睡觉？ | At what time does Xiaohong go to bed?
+= 九点 | 晚上九点　睡觉
+- 八点 ~other
+- 十点 ~unsaid
+?2 小红几点吃午饭？ | At what time does Xiaohong have lunch?
+= 十二点 | 十二点　吃午饭
+- 九点 ~other
+- 下午三点 ~other
+
+# 图书馆开门时间
+星期一　不开门
+星期二到星期五　早上九点到下午五点
+星期六、星期日　早上十点到下午四点
+?2 图书馆星期几不开门？ | On which day is the library shut?
+= 星期一 | 星期一　不开门
+- 星期二 ~other
+- 星期日 ~other
+?2 星期三图书馆几点开门？ | At what time does the library open on Wednesday?
+≈ 早上九点 | 星期二到星期五　早上九点到下午五点 | 星期二到星期五
+% 表上没有单写星期三。星期三在星期二和星期五中间，所以要看“星期二到星期五”那一行：早上九点开门。 | Wednesday has no line of its own. It falls between Tuesday and Friday, so the line for Tuesday to Friday applies: it opens at nine.
+- 早上十点 ~other
+- 不开门 ~other
+?2 星期日图书馆几点关门？ | At what time does the library close on Sunday?
+= 下午四点 | 星期六、星期日　早上十点到下午四点
+- 下午五点 ~other
+- 早上十点 ~other
+?2 星期二到星期五，图书馆几点关门？ | At what time does the library close Tuesday to Friday?
+= 下午五点 | 星期二到星期五　早上九点到下午五点
+- 下午四点 ~other
+- 早上九点 ~other
+?2 星期六图书馆几点开门？ | At what time does the library open on Saturday?
+= 早上十点 | 星期六、星期日　早上十点
+- 早上九点 ~other
+- 下午四点 ~other
 `;
