@@ -126,13 +126,27 @@ function PathRow(props: { node: JSX.Element; children: JSX.Element }) {
   );
 }
 
-/** Path is a stretch of the path: its label, then its places on one line through the middles of their nodes. */
+/**
+ * Path is a stretch of the path: its label, then its places on one line through the middles of their nodes. The line runs
+ * on by the same length past the first row and the last, as on the web, since the page shows a stretch of a much longer path.
+ */
 function Path(props: { label: JSX.Element; children: JSX.Element }) {
   return (
-    <View style={{ gap: 12 }}>
+    // The label stands clear of the line, which reaches 20 points beyond the first row and the last.
+    <View style={{ gap: 28 }}>
       {props.label}
       <View style={{ gap: 12 }}>
-        <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
+        <View
+          style={{
+            backgroundColor: colors().line,
+            borderRadius: 1,
+            bottom: -20,
+            left: NODE / 2 - 1,
+            position: "absolute",
+            top: -20,
+            width: 2,
+          }}
+        />
         {props.children}
       </View>
     </View>
@@ -356,7 +370,7 @@ function Today(props: {
                   </View>
                 </If>
               </Path>
-              <View style={{ marginTop: 12 }}>
+              <View style={{ marginTop: 44 }}>
                 <RecentSteps courseId={d().courseId} visible={props.visible} />
               </View>
               <Essays essays={d().essays} />
