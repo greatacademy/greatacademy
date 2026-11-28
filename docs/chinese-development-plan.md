@@ -239,13 +239,15 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Done when.** A test: every word and character of a list in these courses, every syllable of the pinyin course and every text of reading aloud and recitation has a recording, and no native listening question shows its text before it is answered.
 
-### C7.6 Producing, Not Only Recognizing (L)
+### C7.6 Producing, Not Only Recognizing (L, done)
 
 **Found.** No knowledge point of a level or an HSK course is answered by typing, and about 90 percent are answered by a choice (level 1: 362 of 414; HSK 7–9: 2,444 of 2,666). The pinyin course has 8 topics, without the neutral tone or tone pairs, and never asks for pinyin to be typed. A learner who only recognizes a word cannot yet say or write it.
 
 **Build.** In every topic of words, after finding and reading a word, a knowledge point that produces it: the pinyin typed from the character, the word typed from its meaning or from a recording, with the checkers the heritage bridges already use. The pinyin course gains the neutral tone, the tone pairs and typed pinyin from a recording.
 
 **Done when.** Every topic of words of levels 1 to 9 holds at least one knowledge point answered by typing; no level answers more than 70 percent of its knowledge points by a choice; the pinyin course types pinyin and teaches the neutral tone and the tone pairs.
+
+**Done.** Every word topic of the levels gains two knowledge points answered by typing, `-typing`, the pinyin of the word typed from its characters with `pinyinSpellings` accepted and one wrong tone rejected, and `-writing`, the word typed in characters from its recording and meaning, the meaning in Chinese masking the word itself; every character topic gains `-typing`, the pinyin typed from the character, any of its readings accepted. The recordings of every level word were already made. A level now answers 62 to 67 percent of its knowledge points by a choice, level 1 368 of 550 and level 9 812 of 1,298, and the HSK courses as much. The pinyin course gains `pinyin-neutral-tone` and `pinyin-tone-pairs`, ten topics in all, each hearing a word among spellings that change one tone and then typing the pinyin of a word heard; the tone pairs take the fifteen pairs other than a third before a third, two words each. `content/chinese/src/produce.test.ts` checks the three criteria.
 
 ### C7.7 Within the Learner's Reach (M, done)
 
