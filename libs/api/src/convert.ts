@@ -1,5 +1,6 @@
 import type { MessageInitShape } from "@bufbuild/protobuf";
 import type { Figure, InputSpec, KnowledgePointLesson, PassageView, Problem, ProblemRef, Sound, Text } from "@ga/content";
+import { MAX_SPEECH_SECONDS } from "@ga/content";
 import {
   diagnosticCandidates,
   diagnosticLength,
@@ -62,7 +63,8 @@ export function sounds(list: readonly Sound[] | undefined): MessageInitShape<typ
 
 /** text converts a content text to its message. */
 export function text(t: Text): MessageInitShape<typeof TextSchema> {
-  return { values: { ...t } };
+  const { audio, ...values } = t;
+  return { values, ...(audio && { audio: Object.fromEntries(Object.entries(audio).map(([l, paths]) => [l, { paths: [...paths] }])) }) };
 }
 
 /** figure converts a content figure to its message. */
@@ -83,7 +85,17 @@ function input(spec: InputSpec): MessageInitShape<typeof InputSchema> {
     case "plot":
       return { kind: { case: "plot", value: { ...spec.grid, points: spec.points } } };
     case "writing":
-      return { kind: { case: "writing", value: { minWords: spec.minWords, maxChars: spec.maxChars } } };
+      return {
+        kind: {
+          case: "writing",
+          value: {
+            minWords: spec.minWords,
+            maxChars: spec.maxChars,
+            spoken: spec.spoken ?? "",
+            maxSeconds: spec.spoken ? MAX_SPEECH_SECONDS : 0,
+          },
+        },
+      };
     case "strokes":
       return { kind: { case: "strokes", value: { strokes: spec.strokes, trace: spec.trace ?? "" } } };
     case "speech":

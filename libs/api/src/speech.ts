@@ -2,6 +2,7 @@ import { Code, ConnectError } from "@connectrpc/connect";
 import {
   type Heard,
   heardResponse,
+  MAX_SPEECH_SECONDS,
   MIN_CONFIDENCE,
   type Problem,
   type SpeechExpected,
@@ -51,7 +52,8 @@ const RECORD_FAILED = t("We could not hear that just now. Please try again.", "�
  * problem, and returns what was heard as the response to check. The recording
  * goes to the route allowed to hear this learner (one that assesses
  * pronunciation when there is a text to repeat or read and such a route
- * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; the call is recorded with its seconds and
+ * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; writing said aloud is
+ * heard the same way, and what was heard is the text to judge. The call is recorded with its seconds and
  * cost. A recording too short, not understood, or not heard by the service asks
  * for another and counts nothing, as does one heard with low confidence that would be wrong.
  */
@@ -64,8 +66,12 @@ export async function hearRecording(
   now: number,
   verbatim = false,
 ): Promise<Hearing> {
-  const spec = problem.answer.input;
-  if (spec.kind !== "speech") throw new ConnectError("this question is not answered by speaking", Code.InvalidArgument);
+  const input = problem.answer.input;
+  // Writing said aloud by a learner who cannot write yet is heard as a sentence of their own, and what was heard is
+  // the text judged.
+  const writing = input.kind === "writing" && input.spoken !== undefined;
+  const spec = input.kind === "speech" ? input : writing ? { language: input.spoken!, maxSeconds: MAX_SPEECH_SECONDS } : undefined;
+  if (!spec) throw new ConnectError("this question is not answered by speaking", Code.InvalidArgument);
   const refuse = (message: string) => new ConnectError(message, Code.ResourceExhausted);
   if ((await callsSince(db, learnerId, "speech", new Date(now - 60_000))) >= RECORDINGS_PER_MINUTE)
     throw refuse("too many recordings in a minute; wait a moment");
@@ -80,8 +86,8 @@ export async function hearRecording(
     if (e.message === "too-long") return { again: t(`Keep it under ${spec.maxSeconds} seconds.`, `请控制在 ${spec.maxSeconds} 秒以内。`) };
     throw new ConnectError("a recording is a WAV of 16 kHz mono 16-bit PCM", Code.InvalidArgument);
   }
-  const expected = problem.answer.expected as unknown as SpeechExpected;
-  const reference = expected.mode === "say" ? undefined : expected.reference;
+  const expected = writing ? undefined : (problem.answer.expected as unknown as SpeechExpected);
+  const reference = !expected || expected.mode === "say" ? undefined : expected.reference;
   const assessing = reference ? await speechRoute(db, "pronunciation", spec.language, learnerId, now) : undefined;
   const route = assessing ?? (await speechRoute(db, "stt", spec.language, learnerId, now, verbatim));
   if (!route) throw new ConnectError("speaking is not available", Code.FailedPrecondition);
@@ -112,6 +118,8 @@ export async function hearRecording(
   }
   await recordCalls(db, [call(route, true)]);
   if (spokenWords(heard.text).length === 0) return { again: RECORD_UNCLEAR };
+  // What a judge reads must be what was said: writing heard with low confidence is said again.
+  if (writing) return heard.confidence < MIN_CONFIDENCE ? { again: RECORD_UNCLEAR } : { response: heard.text, heard };
   const response = heardResponse(heard);
   // Low confidence only keeps a recording from counting against the learner: a service is often unsure of a single
   // word said clearly, so what it heard still counts when it is what was asked.

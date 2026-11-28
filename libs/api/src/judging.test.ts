@@ -1,6 +1,6 @@
 import { Code, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
 import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall, type JsonObject } from "@earendil-works/pi-ai";
-import { compileSubject, type Problem, type SubjectDef, same, type TopicDef, t } from "@ga/content";
+import { compileSubject, type Heard, type Problem, type SubjectDef, same, type TopicDef, t } from "@ga/content";
 import {
   addChecks,
   createProvider,
@@ -14,6 +14,7 @@ import {
   updateProvider,
 } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
+import { writeWav } from "@ga/judge";
 import { AdminService } from "@ga/proto/admin/v1/admin_pb";
 import { LearningService, type Session } from "@ga/proto/learning/v1/learning_pb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -31,12 +32,15 @@ const SECRET = "test-secret-for-keys-0123456789";
 const states = { id: "states-point", version: "1", question: "Does the paragraph state its point first?", quoteWhenMet: true };
 const details = { id: "gives-detail", version: "1", question: "Does the paragraph give a detail?", quoteWhenMet: true };
 
+/** spoken makes the writing of the next problems said rather than typed, as by a child who cannot write yet. */
+let spoken = false;
+
 const writing = (n: number): Problem => ({
   prompt: t(`Write a paragraph about pet number ${n}.`, `用英语写一段话，谈第 ${n} 只宠物。`),
   answer: {
     checker: "writing",
     expected: { minWords: 8, maxChars: 800 },
-    input: { kind: "writing", minWords: 8, maxChars: 800 },
+    input: { kind: "writing", minWords: 8, maxChars: 800, ...(spoken && { spoken: "en-US" }) },
     judged: { criteria: ["states-point", "gives-detail"] },
   },
   solution: same("Cats are easy pets. They clean themselves and sleep most of the day."),
@@ -104,6 +108,7 @@ let now: number;
 let deferred: Promise<unknown>[];
 let faux: ReturnType<typeof fauxProvider>;
 let learning: ReturnType<typeof createClient<typeof LearningService>>;
+let heard: Heard;
 
 const respond = (met: [boolean, boolean]) =>
   fauxAssistantMessage(
@@ -165,6 +170,8 @@ beforeEach(async () => {
   now = Date.UTC(2026, 9, 1, 8);
   deferred = [];
   faux = fauxProvider();
+  spoken = false;
+  heard = { text: TEXT, confidence: 0.9, seconds: 4 };
   let seed = 1;
   const auth: Interceptor = (next) => (req) => {
     req.contextValues.set(dbKey, db);
@@ -184,6 +191,7 @@ beforeEach(async () => {
             aiKeysSecret: SECRET,
             // Every finished judgment is sampled, so the checks can be tested.
             checkShare: 1,
+            hear: () => ({ hear: async () => heard }),
             connect: () => {
               const models = createModels();
               models.setProvider(faux.provider);
@@ -276,6 +284,54 @@ describe("judged writing", () => {
       [2, "done", 1],
     ]);
     expect(judgments.every((j) => j.criteria.join() === "states-point@1,gives-detail@1" && j.model === "m1")).toBe(true);
+  });
+
+  it("judges writing said aloud as the words heard, asking again for words heard unsure", async () => {
+    await addRoutes();
+    const at = new Date(now);
+    const speech = await createProvider(db, {
+      name: "Speech",
+      api: "",
+      baseUrl: "https://eastus.api.cognitive.microsoft.com",
+      keyCipher: await encryptSecret(SECRET, "speech-key"),
+      enabled: true,
+      createdAt: at,
+      updatedAt: at,
+    });
+    await setPrice(db, { providerId: speech, model: "default", inputPerMillion: 277.78, outputPerMillion: 0, updatedAt: at });
+    await recordCalibration(db, {
+      criterion: "stt:en",
+      providerId: speech,
+      model: "default",
+      promptVersion: "",
+      kappa: 0.98,
+      humanKappa: 0.95,
+      passed: true,
+      at,
+    });
+    await setRoute(db, {
+      use: "stt",
+      target: "en",
+      position: "primary",
+      providerId: speech,
+      model: "default",
+      promptVersion: "",
+      live: true,
+      updatedAt: at,
+    });
+    spoken = true;
+    const session = await startParagraphs();
+    expect(questionOf(session).problem?.input?.kind).toMatchObject({ case: "writing", value: { spoken: "en-US", maxSeconds: 30 } });
+    const audio = writeWav(new Uint8Array(32_000 * 4));
+    heard = { text: TEXT, confidence: 0.3, seconds: 4 };
+    expect((await learning.submitAnswer({ sessionId: session.id, index: 0, audio })).recordAgain?.values.en).toMatch(/could not make out/);
+    heard = { text: TEXT, confidence: 0.9, seconds: 4 };
+    faux.setResponses([respond([true, true])]);
+    const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio });
+    expect(res.pending).toBe(true);
+    expect(questionOf(res.session).judging?.response).toBe(TEXT);
+    await settled();
+    expect((await learning.getJudgment({ sessionId: session.id, index: 0 })).feedback?.correct).toBe(true);
   });
 
   it("retries a failing model, keeps its reason without the text, and after the limit lets the learner skip", async () => {
