@@ -12,16 +12,18 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = [
   // Grade 1: writing what one wants to say.
   {
     id: "zh1-say-self",
-    version: "1",
+    version: "2",
     question:
-      "Is the text, written in Chinese, made of complete sentences about the writer, saying something true of them such as their name, their family or what they do, as the task asks?",
+      "Is the text, in Chinese, made of complete sentences about the writer, saying something true of them such as their name, their family or what they do, as the task asks?",
     quoteWhenMet: true,
   },
   {
     id: "zh1-say-ends",
-    version: "1",
+    version: "2",
+    // A child of grade 1 says the text, and a speech service writes it down; where its sentences end is where the
+    // child paused, so a run-on is a run-on said aloud.
     question:
-      "Does each sentence say one whole thing and end with a full stop, a question mark or an exclamation mark, rather than running on without an end?",
+      "Does each sentence say one whole thing and end where it is complete, rather than running several things together without an end?",
     quoteWhenMet: false,
   },
   {

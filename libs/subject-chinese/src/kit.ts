@@ -31,12 +31,22 @@ function withReasons(solution: Text, reasons: readonly Text[]): Text {
 /** Show writes what an item shows in each locale, where the shown string alone would mix the languages. */
 export type Show = (shown: string) => Text;
 
+/** Listen gives the recordings a choice problem plays, from what it shows and its right answer. */
+export type Listen = (shown: string, right: string) => readonly string[];
+
 /**
  * choiceGenerator picks an item of a bank by seed and shuffles its options. Each wrong option is a plausible mistake, so
  * it also serves as a listed wrong response; with whyNot, choosing it gets feedback of its own. With show, what is
- * shown is written in each locale.
+ * shown is written in each locale; with listen, the problem plays the recordings it gives.
  */
-export function choiceGenerator(question: Text, bank: readonly ChoiceItem[], why: Why, whyNot?: WhyNot, show?: Show): Generator {
+export function choiceGenerator(
+  question: Text,
+  bank: readonly ChoiceItem[],
+  why: Why,
+  whyNot?: WhyNot,
+  show?: Show,
+  listen?: Listen,
+): Generator {
   return (rng: Rng): Problem => {
     const [shown, right, wrong] = rng.cycle(bank);
     const options = rng.shuffle([right, ...wrong]);
@@ -51,6 +61,7 @@ export function choiceGenerator(question: Text, bank: readonly ChoiceItem[], why
       ...(whyNot && {
         mistakes: wrong.map((w) => ({ response: String(options.indexOf(w)), feedback: whyNot(w, right, shown) })),
       }),
+      ...(listen && { listen: listen(shown, right) }),
     };
   };
 }
