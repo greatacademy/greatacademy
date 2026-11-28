@@ -408,8 +408,11 @@ function Today(props: {
                 <Essays essays={d().essays} />
                 <Conversations courseId={d().courseId} visible={props.visible} />
               </If>
+              {/* Under the path, the cards keep as far from its line as the recent tasks do. */}
               <If when={!wide()}>
-                <Aside place={props.place} dash={d()} visible={props.visible} onChanged={props.onChanged} />
+                <View style={{ gap: 12, marginTop: 32 }}>
+                  <Aside place={props.place} dash={d()} visible={props.visible} onChanged={props.onChanged} />
+                </View>
               </If>
             </View>
             <If when={wide()}>

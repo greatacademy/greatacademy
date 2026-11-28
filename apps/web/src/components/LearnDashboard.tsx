@@ -328,7 +328,8 @@ export function LearnDashboard({
         <span className="justify-self-center text-xs text-muted tabular-nums lg:hidden">{m.xpToday(xp.today)}</span>
       </div>
 
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      {/* On a phone the cards come under the path, as far below its line as the recent tasks are. */}
+      <div className="grid items-start gap-x-6 gap-y-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0 space-y-6">
           {notes}
           <Promoted d={d} />
