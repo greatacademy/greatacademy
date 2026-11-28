@@ -10,7 +10,7 @@
 
 ## Aim
 
-The third bridge completes the 2,500 characters of the first table with the 900 of grades 3 and 4, tells spoken from written Chinese, and reads traditional characters by their simplified forms, by the components they change in the same way, and where one simplified character stands for several traditional ones, in the forms shared by Hong Kong and Taiwan. After it, the diagnostic places the learner in the grade course that matches their reading. Its characters are the recognition topics of the native courses; passages written for older learners are still to come. They write 900 of these characters by hand, stroke by stroke in the standard order, 2,500 in all.
+The third bridge completes the 2,500 characters of the first table with the 900 of grades 3 and 4, tells spoken from written Chinese, and reads traditional characters by their simplified forms, by the components they change in the same way, and where one simplified character stands for several traditional ones, in the forms shared by Hong Kong and Taiwan. After it, the diagnostic places the learner in the grade course that matches their reading. Its characters are the recognition topics of the native courses. It reads 24 passages written for the subject, for children and for adults, in the characters the bridge has taught by then, each recorded so that the learner can read along with what they understand when heard. They write 900 of these characters by hand, stroke by stroke in the standard order, 2,500 in all.
 
 ## Units
 
@@ -278,6 +278,9 @@ The third bridge completes the 2,500 characters of the first table with the 900 
 
 - `chinese-reading-heritage-3-work` Between Two Languages: The Translator at Table Six; Teaching the Little Ones; Calling on Grandpa's Behalf
 - `chinese-reading-heritage-3-roots` Where the Family Came From: My First Letter in Chinese; The Old Photo Album; Two Ways of Saying It
+- `chinese-reading-heritage-3-society` Living in the City: The Night Market Stall; The Community Garden; Mum Goes Back to School; Xiao Wang the Delivery Rider; Grandpa Learns to Pay by Phone; The Volunteer at the Library
+- `chinese-reading-heritage-3-culture` Old Stories, New Stories: The Shadow Puppets; The Story of the Twelve Animals; The Old Teahouse; Writing with a Brush for the First Time; The Village Wedding; Grandma's Old Songs
+- `chinese-reading-heritage-3-nature` Nature Around Us: The Swallows Come Back; Why Leaves Change Colour; A Night of Stars; The Ants Move House; The Tree Dad Planted; The Cleanest Beach
 
 ## Simulated Students
 

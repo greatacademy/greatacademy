@@ -64,6 +64,18 @@ export function textSsml(text: string): string {
   return speak(readAs(text.replace(/\s+/gu, " ").trim()));
 }
 
+/** PARAGRAPH_BREAK is the pause between the paragraphs of a passage read aloud. */
+const PARAGRAPH_BREAK = "800ms";
+
+/** passageSsml is the SSML that reads a reading passage aloud, its paragraphs in turn with a pause between them. */
+export function passageSsml(body: string): string {
+  const paragraphs = body
+    .split(/\n\s*\n/u)
+    .map((p) => p.replace(/\s+/gu, " ").trim())
+    .filter((p) => p !== "");
+  return speak(paragraphs.map(readAs).join(`<break time="${PARAGRAPH_BREAK}"/>`));
+}
+
 /** partner is the second speaker of a dialogue, a man's voice beside the usual one, at the same speed. */
 export const partner: Voice = { name: "zh-CN-YunxiNeural", lang: "zh-CN", rate: "-10%" };
 
@@ -243,3 +255,7 @@ export function isRecorded(path: string): boolean {
 
 /** heardTalk asks for the recording of a talk by one speaker, its sentences read in turn, and gives its path. */
 export const heardTalk = (text: string): string => want("talk", `text ${text}`, () => textSsml(text));
+
+/** heardPassage asks for the recording of a reading passage read aloud and gives its name, which a passage's audio holds. */
+export const heardPassage = (body: string): string =>
+  want("talk", `passage ${body}`, () => passageSsml(body)).slice("audio/chinese/".length);

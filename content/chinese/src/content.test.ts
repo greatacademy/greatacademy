@@ -1,6 +1,7 @@
 import { CompileError, createRng, formatIssue, sampleGenerators } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
+import { isRecorded } from "./audio.ts";
 import { type GradeCharacters, recognitionByGrade } from "./characters/index.ts";
 import { chinese, compileChinese } from "./index.ts";
 import { heritageReading } from "./reading/heritage.ts";
@@ -113,10 +114,17 @@ describe("chinese content", () => {
     for (const { bridge, unit } of heritageReading) {
       const known = taught[bridge - 1]!;
       for (const passage of unit.passages) {
-        const all = [...passage.body].filter((c) => han.test(c));
-        const unknown = all.filter((c) => !known.has(c));
-        expect(unknown.length / all.length, `${passage.id}: ${[...new Set(unknown)].join("")}`).toBeLessThanOrEqual(0.02);
+        const unknown = [...passage.body].filter((c) => han.test(c) && !known.has(c));
+        expect([...new Set(unknown)].join(""), passage.id).toBe("");
       }
+    }
+  });
+
+  it("gives each heritage bridge at least 24 passages, each recorded", () => {
+    for (const bridge of [1, 2, 3]) {
+      const passages = heritageReading.filter((r) => r.bridge === bridge).flatMap((r) => r.unit.passages);
+      expect(passages.length, `bridge ${bridge}`).toBeGreaterThanOrEqual(24);
+      for (const p of passages) expect(p.audio && isRecorded(`audio/chinese/${p.audio}`), p.id).toBe(true);
     }
   });
 });

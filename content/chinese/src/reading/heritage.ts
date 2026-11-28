@@ -3,6 +3,10 @@
 
 import type { ReadingUnitDef } from "@ga/content";
 
+import { heardPassage } from "../audio.ts";
+import { bridgeOneReading } from "./heritage-1.ts";
+import { bridgeTwoReading } from "./heritage-2.ts";
+import { bridgeThreeReading } from "./heritage-3.ts";
 import { question, unitAfter } from "./kit.ts";
 
 /** bridgeOneFamily is the first bridge's reading unit about a family across two countries. */
@@ -965,12 +969,15 @@ const bridgeThreeRoots = unitAfter(
   ],
 );
 
-/** heritageReading are the reading units of the heritage bridges, with the bridge that offers each. */
+/** read gives a unit whose passages each carry the recording of their body read aloud. */
+const read = (unit: ReadingUnitDef): ReadingUnitDef => ({
+  ...unit,
+  passages: unit.passages.map((p) => ({ ...p, audio: heardPassage(p.body) })),
+});
+
+/** heritageReading are the reading units of the heritage bridges, with the bridge that offers each, their passages recorded. */
 export const heritageReading: readonly { readonly bridge: number; readonly unit: ReadingUnitDef }[] = [
-  { bridge: 1, unit: bridgeOneFamily },
-  { bridge: 1, unit: bridgeOneWeekends },
-  { bridge: 2, unit: bridgeTwoVisit },
-  { bridge: 2, unit: bridgeTwoKitchen },
-  { bridge: 3, unit: bridgeThreeWork },
-  { bridge: 3, unit: bridgeThreeRoots },
-];
+  ...[bridgeOneFamily, bridgeOneWeekends, ...bridgeOneReading].map((unit) => ({ bridge: 1, unit })),
+  ...[bridgeTwoVisit, bridgeTwoKitchen, ...bridgeTwoReading].map((unit) => ({ bridge: 2, unit })),
+  ...[bridgeThreeWork, bridgeThreeRoots, ...bridgeThreeReading].map((unit) => ({ bridge: 3, unit })),
+].map(({ bridge, unit }) => ({ bridge, unit: read(unit) }));

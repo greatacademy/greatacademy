@@ -10,7 +10,7 @@
 
 ## Aim
 
-The second bridge adds the other 1,000 characters that grades 1 and 2 teach, 1,600 in all, with the written forms of everyday words and set phrases a learner already says, and the Mandarin of common Cantonese and Shanghainese words. Its characters are the recognition topics of the native courses; passages written for older learners are still to come. They write 1,000 of these characters by hand, stroke by stroke in the standard order, 1,600 in all.
+The second bridge adds the other 1,000 characters that grades 1 and 2 teach, 1,600 in all, with the written forms of everyday words and set phrases a learner already says, and the Mandarin of common Cantonese and Shanghainese words. Its characters are the recognition topics of the native courses. It reads 24 passages written for the subject, for children and for adults, in the characters the bridge has taught by then, each recorded so that the learner can read along with what they understand when heard. They write 1,000 of these characters by hand, stroke by stroke in the standard order, 1,600 in all.
 
 ## Units
 
@@ -313,6 +313,9 @@ The second bridge adds the other 1,000 characters that grades 1 and 2 teach, 1,6
 
 - `chinese-reading-heritage-2-visit` Back to the Home Town: The First Trip Back; The Morning Market; Saying Goodbye
 - `chinese-reading-heritage-2-kitchen` The Taste of Home: Mum's Red-Braised Pork; Mooncakes in Our Kitchen; Learning Grandma's Soup by Phone
+- `chinese-reading-heritage-2-neighbours` Neighbours and Friends: The New Neighbour; Grandpa Wang Downstairs; The Family Group Chat; A Friend from Chinese School; The Parents' Evening; The Chess Players in the Park
+- `chinese-reading-heritage-2-journeys` Out and About: Lost at the Airport; The Night Train; Asking the Way in Chinese; A Taxi in Chengdu; Cycling to School; A Postcard from the Great Wall
+- `chinese-reading-heritage-2-festivals` The Taste of Festivals: Dragon Boats on the River; The Mid-Autumn Moon; The Red Envelope; Lanterns at School; Qingming from Afar; The Reunion Dinner
 
 ## Simulated Students
 

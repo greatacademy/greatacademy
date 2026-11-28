@@ -10,7 +10,7 @@
 
 ## Aim
 
-The first literacy bridge takes a learner who speaks Chinese but cannot yet read it to about 600 characters: pinyin, the strokes and their order, the common components, the first 600 characters of the first table in words, and the two things a speaker most often writes wrong, characters that sound alike and 的, 地, 得 with the pronouns of the third person. Its characters are the recognition topics of the native courses; passages written for older learners are still to come. They write 600 of these characters by hand, stroke by stroke in the standard order.
+The first literacy bridge takes a learner who speaks Chinese but cannot yet read it to about 600 characters: pinyin, the strokes and their order, the common components, the first 600 characters of the first table in words, and the two things a speaker most often writes wrong, characters that sound alike and 的, 地, 得 with the pronouns of the third person. Its characters are the recognition topics of the native courses. It reads 24 passages written for the subject, for children and for adults, in the characters the bridge has taught by then, each recorded so that the learner can read along with what they understand when heard. They write 600 of these characters by hand, stroke by stroke in the standard order.
 
 ## Units
 
@@ -241,6 +241,9 @@ The first literacy bridge takes a learner who speaks Chinese but cannot yet read
 
 - `chinese-reading-heritage-1-family` One Family, Two Countries: Grandma on the Screen; New Year Far from Home; The Words We Speak at Home
 - `chinese-reading-heritage-1-weekends` My Weekends: Saturdays at the Restaurant; Sunday Chinese School; A Letter from Grandpa
+- `chinese-reading-heritage-1-days` School Days and Work Days: The School Bus; Dad Works at Night; The First Day at Work; Homework with Grandpa; The Old Man in the Shop; The Day Mum Was Ill
+- `chinese-reading-heritage-1-food` Eating In, Eating Out: Making Buns with Grandma; The Menu without Pictures; A Peach at the Market; Cooking for My Parents; Birthday Noodles; Tea with My Father
+- `chinese-reading-heritage-1-seasons` The Four Seasons: The First Snow; Spring in the North; A Rainy Sunday; Summer at Grandma's; Red Leaves for Grandma; New Year on the Phone
 
 ## Simulated Students
 
