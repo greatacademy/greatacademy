@@ -33,4 +33,8 @@ describe("listening", () => {
     expect(ssml).toContain(`<voice name="${voice.name}"><prosody rate="${voice.rate}"><phoneme alphabet="sapi" ph="nv 3">女</phoneme>`);
     expect(recordingName(ssml)).toMatch(/^[0-9a-f]{16}$/u);
   });
+
+  it("writes üe as ue, as Azure does after j, q and x", () => {
+    expect(syllableSsml("略", "lüe", 4)).toContain('ph="lue 4"');
+  });
 });

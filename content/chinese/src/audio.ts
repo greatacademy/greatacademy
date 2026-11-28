@@ -90,7 +90,7 @@ export function dialogueSsml(lines: readonly Line[]): string {
 
 /**
  * syllableSsml is the SSML that says one syllable in a tone, written in the SAPI phone set of Azure AI Speech, where ü
- * is v: a character with that reading carries it, and the phoneme makes sure of the reading of one with several.
+ * is v, and üe is ue as after j, q and x: a character with that reading carries it, and the phoneme makes sure of the reading of one with several.
  */
 export function syllableSsml(char: string, plain: string, tone: number): string {
   return speak(saidSsml(char, plain, tone));
@@ -102,7 +102,7 @@ export function syllableSsml(char: string, plain: string, tone: number): string 
  */
 export function saidSsml(char: string, plain: string, tone: number): string {
   if (plain === "eng") return "鞥";
-  return `<phoneme alphabet="sapi" ph="${plain.replaceAll("ü", "v")} ${tone}">${escapeXml(char)}</phoneme>`;
+  return `<phoneme alphabet="sapi" ph="${plain.replaceAll("üe", "ue").replaceAll("ü", "v")} ${tone}">${escapeXml(char)}</phoneme>`;
 }
 
 /** bytes is where a string is encoded to be hashed, grown as needed, so that hashing does not allocate. */
