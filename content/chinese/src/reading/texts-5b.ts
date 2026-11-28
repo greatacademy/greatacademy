@@ -348,6 +348,330 @@ D209　15:00　16:55　35元
 = 剪纸课 | 限20人 | 星期六下午2:00—4:00：少儿剪纸课
 - 旧书交换 ~figure
 - 捡垃圾 ~figure
+
+# 少年图书馆开放时间
+星期一：闭馆
+星期二到星期五：下午2:00到晚上8:00
+星期六、星期日：上午9:00到下午5:00
+说明：节日开放时间另行通知。每人每次最多借5本书，借期两个星期。
+?1 星期一图书馆开放吗？ | Is the library open on Monday?
+= 不开放，闭馆 | 星期一：闭馆
+- 上午9:00开门 ~figure
+- 下午2:00开门 ~figure
+?1 每人每次最多能借几本书？ | How many books may one borrow?
+= 5本 | 每人每次最多借5本书
+- 2本 ~figure
+- 9本 ~figure
+?1 节日的开放时间怎么知道？ | How will holiday hours be known?
+= 另行通知 | 节日开放时间另行通知
+- 和星期六一样 ~unsaid
+- 节日不开放 ~unsaid
+?2 小明星期三上午10点去图书馆，能进去吗？为什么？ | Can Xiaoming get in at ten on Wednesday morning?
+≈ 不能，星期三下午2:00才开门 | 星期二到星期五：下午2:00到晚上8:00
+% 星期三在“星期二到星期五”里面，这几天是下午2:00才开门，上午10点还没有开门，所以进不去。 | Wednesday falls within Tuesday to Friday, which open at two in the afternoon, so at ten in the morning it is still shut.
+- 能，上午9:00就开门了 ~part
+- 不能，星期三闭馆 ~figure
+?2 星期六图书馆一天开放几个小时？ | How many hours is it open on Saturday?
+≈ 8个小时 | 星期六、星期日：上午9:00到下午5:00
+% 从上午9点到中午12点是3个小时，从中午12点到下午5点是5个小时，一共8个小时。 | Nine to noon is three hours and noon to five is five more: eight in all.
+- 5个小时 ~figure
+- 6个小时 ~figure
+?2 10月1日借的书，最晚应该什么时候还？ | A book borrowed on 1 October is due back by when?
+≈ 10月15日左右，借期两个星期 | 借期两个星期
+% 借期是两个星期，也就是14天，从10月1日往后数14天，是10月15日。 | The loan is two weeks, fourteen days; fourteen days after 1 October is 15 October.
+- 10月5日 ~figure
+- 什么时候还都可以 ~unsaid
+
+# 公园门票价格
+成人票：每张20元
+儿童票（身高1.2米到1.5米）：每张10元
+身高1.2米以下的儿童：免票
+70岁以上老人：凭身份证免票
+说明：每张门票当天有效。
+?1 成人票每张多少钱？ | How much is an adult ticket?
+= 20元 | 成人票：每张20元
+- 10元 ~figure
+- 免票 ~figure
+?1 70岁以上的老人进公园要买票吗？ | Must those over seventy pay?
+= 不要，凭身份证免票 | 70岁以上老人：凭身份证免票
+- 要买成人票 ~unsaid
+- 要买儿童票 ~unsaid
+?1 门票的有效时间是多久？ | How long is a ticket good for?
+= 当天 | 每张门票当天有效
+- 一个星期 ~changed
+- 一个月 ~changed
+?2 身高1.3米的小红要买什么票？ | What ticket does 1.3-metre Xiaohong need?
+≈ 儿童票，10元 | 儿童票（身高1.2米到1.5米）：每张10元
+% 1.3米在1.2米和1.5米之间，所以要买每张10元的儿童票。 | 1.3 metres lies between 1.2 and 1.5, so she needs a ten-yuan child ticket.
+- 免票 ~figure
+- 成人票，20元 ~figure
+?2 爸爸、妈妈和身高1.1米的弟弟一起去公园，要花多少钱？ | What do Dad, Mum and a 1.1-metre brother pay?
+≈ 40元 | 成人票：每张20元 | 身高1.2米以下的儿童：免票
+- 50元 ~figure
+- 60元 ~figure
+?2 根据这张价格表，下面哪种说法是对的？ | Which statement does the list bear out?
+≈ 小孩子不一定都要买票 | 身高1.2米以下的儿童：免票 | 儿童票（身高1.2米到1.5米）：每张10元
+- 所有的儿童都免票 ~part
+- 所有的老人都要买票 ~figure
+
+# 五年级同学视力调查
+五年级共有200名同学参加了视力检查。结果如下：
+视力正常：120人
+轻度近视：60人
+中度近视：16人
+高度近视：4人
+医生建议：每天到户外活动两个小时；看书写字时，眼睛离书本要有一尺远。
+?1 一共有多少名同学参加了检查？ | How many pupils were tested?
+= 200名 | 五年级共有200名同学参加了视力检查
+- 120名 ~figure
+- 80名 ~figure
+?1 轻度近视的有多少人？ | How many are mildly short-sighted?
+= 60人 | 轻度近视：60人
+- 16人 ~figure
+- 4人 ~figure
+?1 医生建议每天到户外活动多长时间？ | How long outdoors does the doctor advise?
+= 两个小时 | 每天到户外活动两个小时
+- 一个小时 ~figure
+- 一尺 ~figure
+?2 一共有多少名同学近视？ | How many are short-sighted in all?
+≈ 80名 | 轻度近视：60人 | 中度近视：16人 | 高度近视：4人
+- 60名 ~part
+- 120名 ~figure
+?2 视力正常的同学占了几分之几？ | What fraction have normal sight?
+≈ 五分之三 | 视力正常：120人 | 五年级共有200名同学参加了视力检查
+- 一半 ~figure
+- 五分之二 ~figure
+?2 根据医生的建议，下面哪种做法是对的？ | Which habit follows the advice?
+≈ 课间多到操场上活动，看书时眼睛离书本远一些 | 每天到户外活动两个小时 | 眼睛离书本要有一尺远
+- 趴在桌子上看书 ~unsaid
+- 放学后一直在家里看电视 ~unsaid
+
+# 一周零花钱记录
+小亮这个星期的零花钱是30元。下面是他的记录：
+星期一：买铅笔 2元
+星期二：买饮料 4元
+星期三：没有花
+星期四：买故事书 15元
+星期五：买饮料 4元
+星期六：没有花
+星期日：没有花
+?1 小亮这个星期的零花钱是多少？ | What is his weekly pocket money?
+= 30元 | 小亮这个星期的零花钱是30元
+- 15元 ~figure
+- 25元 ~figure
+?1 小亮哪一天花的钱最多？ | On which day did he spend most?
+= 星期四 | 星期四：买故事书 15元
+- 星期二 ~figure
+- 星期一 ~figure
+?1 小亮有几天没有花钱？ | On how many days did he spend nothing?
+≈ 三天 | 星期三：没有花 | 星期六：没有花 | 星期日：没有花
+- 两天 ~figure
+- 四天 ~figure
+?2 小亮这个星期一共花了多少钱？ | What did he spend in all?
+≈ 25元 | 星期一：买铅笔 2元 | 星期二：买饮料 4元 | 星期四：买故事书 15元 | 星期五：买饮料 4元
+- 21元 ~part
+- 30元 ~figure
+?2 这个星期小亮还剩多少钱？ | What is left this week?
+≈ 5元 | 小亮这个星期的零花钱是30元 | 星期四：买故事书 15元 | 星期五：买饮料 4元
+- 15元 ~figure
+- 没有剩 ~figure
+?2 小亮买饮料一共花了多少钱？ | What did drinks cost in all?
+≈ 8元 | 星期二：买饮料 4元 | 星期五：买饮料 4元
+- 4元 ~part
+- 15元 ~figure
+
+# 植树节各班种树情况
+五（1）班：种杨树 12棵
+五（2）班：种柳树 15棵
+五（3）班：种松树 8棵
+五（4）班：种杨树 10棵
+说明：每棵树都挂上了写着班级名字的小牌子，由这个班的同学浇水。
+?1 五（2）班种了什么树？ | What did Class 2 plant?
+= 柳树 | 五（2）班：种柳树 15棵
+- 杨树 ~figure
+- 松树 ~figure
+?1 种树最少的是哪个班？ | Which class planted fewest?
+= 五（3）班 | 五（3）班：种松树 8棵
+- 五（4）班 ~figure
+- 五（1）班 ~figure
+?1 种下的树由谁来浇水？ | Who waters the trees?
+= 种树的这个班的同学 | 由这个班的同学浇水
+- 学校的工人 ~unsaid
+- 老师 ~unsaid
+?2 四个班一共种了多少棵树？ | How many were planted in all?
+≈ 45棵 | 五（1）班：种杨树 12棵 | 五（2）班：种柳树 15棵 | 五（3）班：种松树 8棵 | 五（4）班：种杨树 10棵
+- 35棵 ~part
+- 40棵 ~figure
+?2 一共种了多少棵杨树？ | How many poplars in all?
+≈ 22棵 | 五（1）班：种杨树 12棵 | 五（4）班：种杨树 10棵
+- 12棵 ~part
+- 10棵 ~part
+?2 每棵树上挂小牌子有什么用？ | What are the little signs for?
+≈ 让人知道这棵树归哪个班照顾 | 每棵树都挂上了写着班级名字的小牌子，由这个班的同学浇水
+% 牌子上写着班级的名字，树又由这个班的同学浇水，看了牌子就知道这棵树该谁来照顾。 | The sign names the class and that class waters the tree, so the sign tells who looks after it.
+- 让树长得更快 ~unsaid
+- 为了好看 ~unsaid
+
+# 小华家上半年的用电量
+一月：320度
+二月：300度
+三月：210度
+四月：180度
+五月：200度
+六月：350度
+说明：冬天开电暖气，夏天开空调，用电比较多。
+?1 哪个月用电最多？ | Which month used most?
+= 六月 | 六月：350度
+- 一月 ~figure
+- 二月 ~figure
+?1 哪个月用电最少？ | Which month used least?
+= 四月 | 四月：180度
+- 三月 ~figure
+- 五月 ~figure
+?1 这张表记录的是哪几个月的用电？ | Which months does the table cover?
+= 一月到六月 | 一月：320度 | 六月：350度
+- 七月到十二月 ~changed
+- 一整年 ~changed
+?2 为什么一月和六月用电比较多？ | Why are January and June high?
+≈ 一月冬天开电暖气，六月夏天开空调 | 冬天开电暖气，夏天开空调，用电比较多 | 一月：320度 | 六月：350度
+- 家里来了客人 ~unsaid
+- 电费变便宜了 ~unsaid
+?2 六月比四月多用了多少度电？ | How much more in June than April?
+≈ 170度 | 六月：350度 | 四月：180度
+- 150度 ~figure
+- 350度 ~part
+?2 根据这张表，下面哪种说法是对的？ | Which statement does the table bear out?
+≈ 春天用电比冬天和夏天少 | 三月：210度 | 四月：180度 | 一月：320度 | 六月：350度
+- 每个月用电都一样多 ~figure
+- 二月用电最多 ~figure
+
+# 游泳班报名表
+游泳班招收8到12岁的少年儿童。
+初级班：不会游泳的，每周二、四下午4:00上课，共10次，学费300元。
+中级班：能游25米以上的，每周六上午9:00上课，共8次，学费320元。
+报名时间：7月1日到7月5日。
+报名地点：体育馆一楼服务台。
+?1 游泳班招收多大的孩子？ | What ages are taken?
+= 8到12岁 | 游泳班招收8到12岁的少年儿童
+- 6到10岁 ~figure
+- 12岁以上 ~figure
+?1 到哪里报名？ | Where does one sign up?
+= 体育馆一楼服务台 | 报名地点：体育馆一楼服务台
+- 学校门口 ~unsaid
+- 体育馆二楼 ~changed
+?1 初级班什么时候上课？ | When does the beginners' class meet?
+= 每周二、四下午4:00 | 每周二、四下午4:00上课
+- 每周六上午9:00 ~figure
+- 每天下午 ~unsaid
+?2 10岁的小军会游30米，他应该报哪个班？ | Which class suits ten-year-old Xiaojun who can swim 30 metres?
+≈ 中级班 | 中级班：能游25米以上的 | 游泳班招收8到12岁的少年儿童
+- 初级班 ~figure
+- 两个班都不能报 ~figure
+?2 初级班每次课大约多少钱？ | Roughly what does each beginners' lesson cost?
+≈ 30元 | 共10次，学费300元
+% 初级班一共10次课，学费300元，300除以10，每次是30元。 | Ten lessons for 300 yuan: 300 divided by 10 is 30 a lesson.
+- 300元 ~part
+- 40元 ~figure
+?2 7月8日去报名，还能报上吗？ | Can one still sign up on 8 July?
+≈ 不能，报名时间已经过了 | 报名时间：7月1日到7月5日
+% 报名是7月1日到7月5日，7月8日已经在7月5日以后了，所以报不上。 | Sign-up runs 1 to 5 July; 8 July is after the 5th, so it is too late.
+- 能，什么时候都能报 ~unsaid
+- 能，7月8日正好开始报名 ~figure
+
+# 班级图书角借书登记
+书名：《草房子》 借书人：李明 借出：3月2日 还书：3月10日
+书名：《小王子》 借书人：张丽 借出：3月5日 还书：未还
+书名：《昆虫记》 借书人：王强 借出：3月6日 还书：3月9日
+书名：《草房子》 借书人：陈红 借出：3月11日 还书：未还
+说明：每本书最多借两个星期。
+?1 《小王子》是谁借的？ | Who borrowed The Little Prince?
+= 张丽 | 书名：《小王子》 借书人：张丽
+- 李明 ~figure
+- 王强 ~figure
+?1 王强哪一天还的书？ | When did Wang Qiang return his book?
+= 3月9日 | 借书人：王强 借出：3月6日 还书：3月9日
+- 3月6日 ~figure
+- 3月10日 ~figure
+?1 每本书最多能借多久？ | How long may a book be kept?
+= 两个星期 | 每本书最多借两个星期
+- 一个月 ~changed
+- 三天 ~changed
+?2 哪本书被借过两次？ | Which book was lent twice?
+≈ 《草房子》 | 书名：《草房子》 借书人：李明 | 书名：《草房子》 借书人：陈红
+- 《小王子》 ~figure
+- 《昆虫记》 ~figure
+?2 现在还有几本书没有还？ | How many are still out?
+≈ 两本 | 还书：未还
+% 表上写着“未还”的有张丽借的《小王子》和陈红借的《草房子》，一共两本。 | Two lines say not returned: Zhang Li's Little Prince and Chen Hong's Straw House.
+- 一本 ~part
+- 四本 ~figure
+?2 王强借《昆虫记》借了几天？ | How many days did Wang Qiang keep it?
+≈ 3天 | 借出：3月6日 还书：3月9日
+% 从3月6日借出，到3月9日还书，9减6，是3天。 | Out on 6 March, back on 9 March: nine less six is three days.
+- 6天 ~figure
+- 两个星期 ~unsaid
+
+# 家庭一周垃圾分类记录
+可回收物（纸、塑料瓶）：5千克
+厨余垃圾（菜叶、果皮）：8千克
+有害垃圾（电池、过期药）：0.2千克
+其他垃圾：3千克
+说明：有害垃圾要放进红色的桶里，不能和其他垃圾混在一起。
+?1 哪一类垃圾最多？ | Which kind is heaviest?
+= 厨余垃圾 | 厨余垃圾（菜叶、果皮）：8千克
+- 可回收物 ~figure
+- 其他垃圾 ~figure
+?1 电池属于哪一类垃圾？ | What kind is a battery?
+= 有害垃圾 | 有害垃圾（电池、过期药）
+- 可回收物 ~figure
+- 厨余垃圾 ~figure
+?1 有害垃圾要放进什么颜色的桶里？ | What colour bin takes harmful waste?
+= 红色 | 有害垃圾要放进红色的桶里
+- 绿色 ~changed
+- 蓝色 ~changed
+?2 果皮应该放进哪一类？ | Where do fruit peels go?
+= 厨余垃圾 | 厨余垃圾（菜叶、果皮）
+- 有害垃圾 ~figure
+- 可回收物 ~figure
+?2 这一周可回收物比其他垃圾多多少？ | How much more recyclable than other waste?
+≈ 2千克 | 可回收物（纸、塑料瓶）：5千克 | 其他垃圾：3千克
+- 5千克 ~part
+- 8千克 ~figure
+?2 为什么有害垃圾不能和其他垃圾混在一起？ | Why keep harmful waste apart?
+≈ 电池、过期药有害，要单独处理 | 有害垃圾（电池、过期药） | 不能和其他垃圾混在一起
+- 有害垃圾最重 ~figure
+- 红色的桶最好看 ~unsaid
+
+# 五年级兴趣小组报名人数
+美术小组：28人 活动地点：美术教室
+合唱小组：35人 活动地点：音乐教室
+足球小组：40人 活动地点：大操场
+科技小组：22人 活动地点：科学教室
+说明：每个小组最多收30人，人数多的小组要分成两个班。每人只能报一个小组。
+?1 科技小组在哪里活动？ | Where does the science club meet?
+= 科学教室 | 科技小组：22人 活动地点：科学教室
+- 美术教室 ~figure
+- 大操场 ~figure
+?1 报名人数最多的是哪个小组？ | Which club has most sign-ups?
+= 足球小组 | 足球小组：40人
+- 合唱小组 ~figure
+- 美术小组 ~figure
+?1 每人最多能报几个小组？ | How many clubs may one join?
+= 一个 | 每人只能报一个小组
+- 两个 ~figure
+- 随便报几个 ~unsaid
+?2 哪几个小组要分成两个班？ | Which clubs must split in two?
+≈ 合唱小组和足球小组 | 每个小组最多收30人 | 合唱小组：35人 | 足球小组：40人
+- 只有足球小组 ~part
+- 美术小组和科技小组 ~figure
+?2 五年级一共有多少人报了兴趣小组？ | How many signed up in all?
+≈ 125人 | 美术小组：28人 | 合唱小组：35人 | 足球小组：40人 | 科技小组：22人
+- 103人 ~part
+- 120人 ~figure
+?2 科技小组还能再收几个人？ | How many more can the science club take?
+≈ 8人 | 每个小组最多收30人 | 科技小组：22人
+- 22人 ~part
+- 30人 ~figure
 `;
 
 /** WORDS_5 are the passages of reading-5-word-colour: words read by their context, and the colour they carry. */
@@ -634,6 +958,306 @@ export const WORDS_5 = `
 ?2 “淡淡的清香”带有什么感情色彩？ | What colour has 淡淡的清香?
 ≈ 褒义，带着喜爱 | 满屋都是它淡淡的清香 | 做人也要像桂花
 - 贬义，嫌香味太淡 ~pejorative
+- 中性 ~neutral
+
+# 菜市场的早晨
+天刚亮，菜市场就热闹起来了。卖菜的大爷把青菜摆得整整齐齐，叶子上还挂着水珠。卖鱼的阿姨嗓门特别大，一边大声叫卖，一边麻利地给客人杀鱼。有个人想趁大家不注意，偷偷往自己的袋子里多装几个土豆，被卖菜的大爷看见了。大爷没有骂他，只是笑着说：“想吃就说一声，我送你两个。”那人红着脸，把土豆放了回去。
+?1 “叶子上还挂着水珠”说明了什么？ | What do the drops on the leaves show?
+= 青菜很新鲜 | 叶子上还挂着水珠
+- 刚下过大雨 ~unsaid
+- 菜没有洗干净 ~opposite
+?1 “那人红着脸”说明他心里怎么样？ | What does his red face show?
+= 感到很不好意思 | 那人红着脸，把土豆放了回去
+- 他太热了 ~literal
+- 他很生气 ~opposite
+?1 大爷说“我送你两个”，说明大爷是一个怎样的人？ | What does Grandpa's offer show of him?
+= 宽厚，给人留面子 | 大爷没有骂他，只是笑着说
+- 很有钱，不在乎西红柿 ~unsaid
+- 怕那个人 ~unsaid
+?2 “麻利”带有什么感情色彩？ | What colour has 麻利?
+≈ 褒义 | 一边大声叫卖，一边麻利地给客人杀鱼
+% 在“一边大声叫卖，一边麻利地给客人杀鱼”里，“麻利”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “一边大声叫卖，一边麻利地给客人杀鱼”, “麻利” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “偷偷”带有什么感情色彩？ | What colour has 偷偷?
+≈ 贬义 | 偷偷往自己的袋子里多装几个土豆
+% 在“偷偷往自己的袋子里多装几个土豆”里，“偷偷”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “偷偷往自己的袋子里多装几个土豆”, “偷偷” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “摆”带有什么感情色彩？ | What colour has 摆?
+≈ 中性 | 卖菜的大爷把青菜摆得整整齐齐
+% 在“卖菜的大爷把青菜摆得整整齐齐”里，“摆”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “卖菜的大爷把青菜摆得整整齐齐”, “摆” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 隔壁的小胖
+隔壁的小胖今年八岁，长得圆滚滚的，大家都叫他“小胖墩”。他爱吃零食，书包里总装着饼干和糖。可是小胖心眼特别好。有一次，楼下的王奶奶提着一袋米上楼，累得直喘气，小胖看见了，二话不说，抢过袋子就往楼上跑，跑到五楼，脸红得像个苹果。王奶奶逢人就夸：“这孩子，热心肠！”
+?1 “二话不说”是什么意思？ | What does 二话不说 mean?
+= 一点也不犹豫，马上就做 | 二话不说，抢过袋子就往楼上跑
+- 小胖只会说一句话 ~literal
+- 小胖不爱说话 ~sense
+?1 “脸红得像个苹果”说明了什么？ | What does a face red as an apple show?
+= 小胖跑得很累，用了很大力气 | 跑到五楼，脸红得像个苹果
+- 小胖不好意思了 ~unsaid
+- 小胖吃了苹果 ~literal
+?1 王奶奶“逢人就夸”是什么意思？ | What does 逢人就夸 mean?
+= 见到人就夸小胖 | 王奶奶逢人就夸
+- 只夸了一次 ~opposite
+- 王奶奶很爱说话 ~unsaid
+?2 “热心肠”带有什么感情色彩？ | What colour has 热心肠?
+≈ 褒义 | 这孩子，热心肠
+% 在“这孩子，热心肠”里，“热心肠”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “这孩子，热心肠”, “热心肠” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “喘气”带有什么感情色彩？ | What colour has 喘气?
+≈ 中性 | 累得直喘气
+% 在“累得直喘气”里，“喘气”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “累得直喘气”, “喘气” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+?2 “装”带有什么感情色彩？ | What colour has 装?
+≈ 中性 | 书包里总装着饼干和糖
+% 在“书包里总装着饼干和糖”里，“装”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “书包里总装着饼干和糖”, “装” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 雨后的小路
+一场大雨过后，通往学校的小路变得坑坑洼洼的，到处是泥水。一辆小汽车飞快地开过去，甩了路边的同学一身泥，连停也不停。大家气得直叫。第二天，我们发现路上的坑已经被填平了。原来，是看门的张爷爷一大早拉着小车，一车一车地运来沙土，默默地把坑填好了。
+?1 “坑坑洼洼”写出了小路的什么样子？ | What does 坑坑洼洼 show of the path?
+= 路上有很多坑，高低不平 | 小路变得坑坑洼洼的，到处是泥水
+- 路很平 ~opposite
+- 路边种着很多花 ~unsaid
+?1 “气得直叫”说明了同学们怎样的心情？ | What does crying out show?
+= 非常生气 | 大家气得直叫
+- 嗓子疼了 ~literal
+- 很高兴 ~opposite
+?1 是谁把路上的坑填平的？ | Who filled the holes?
+= 看门的张爷爷 | 是看门的张爷爷一大早拉着小车
+- 开车的人 ~unsaid
+- 同学们 ~unsaid
+?2 “默默”带有什么感情色彩？ | What colour has 默默?
+≈ 褒义 | 默默地把坑填好了
+% 在“默默地把坑填好了”里，“默默”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “默默地把坑填好了”, “默默” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “连停也不停”带有什么感情色彩？ | What colour has 连停也不停?
+≈ 贬义 | 甩了路边的同学一身泥，连停也不停
+% 在“甩了路边的同学一身泥，连停也不停”里，“连停也不停”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “甩了路边的同学一身泥，连停也不停”, “连停也不停” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “运”带有什么感情色彩？ | What colour has 运?
+≈ 中性 | 一车一车地运来沙土
+% 在“一车一车地运来沙土”里，“运”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “一车一车地运来沙土”, “运” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 我的小书架
+我的书架不大，只有三层，却是我最喜欢的地方。最上面一层放着故事书，中间一层是科学书，最下面一层摆着我小时候的图画书。每天写完作业，我都要从书架上拿一本书，津津有味地读起来。妹妹常常趁我不在，把书翻得乱七八糟。我虽然有点生气，但还是一本一本地把书放好，再给她讲一个故事。
+?1 “津津有味”是什么意思？ | What does 津津有味 mean?
+= 读得很有兴趣 | 津津有味地读起来
+- 书的味道很好 ~literal
+- 读得很快 ~sense
+?1 书架最上面一层放的是什么书？ | What is on the top shelf?
+= 故事书 | 最上面一层放着故事书
+- 科学书 ~mismatch
+- 图画书 ~mismatch
+?1 “我”为什么还给妹妹讲故事？ | Why does "I" still tell my sister a story?
+= “我”虽然生气，还是爱护妹妹 | 我虽然有点生气，但还是一本一本地把书放好，再给她讲一个故事
+- 妹妹把书放好了 ~unsaid
+- 妈妈让“我”讲的 ~unsaid
+?2 “乱七八糟”带有什么感情色彩？ | What colour has 乱七八糟?
+≈ 贬义 | 把书翻得乱七八糟
+% 在“把书翻得乱七八糟”里，“乱七八糟”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “把书翻得乱七八糟”, “乱七八糟” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “放”带有什么感情色彩？ | What colour has 放?
+≈ 中性 | 最上面一层放着故事书
+% 在“最上面一层放着故事书”里，“放”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “最上面一层放着故事书”, “放” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+?2 “最喜欢”带有什么感情色彩？ | What colour has 最喜欢?
+≈ 褒义 | 却是我最喜欢的地方
+% 在“却是我最喜欢的地方”里，“最喜欢”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “却是我最喜欢的地方”, “最喜欢” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+
+# 卖气球的老人
+公园门口有一位卖气球的老人。他的气球五颜六色，红的像火，黄的像金子，在风里一晃一晃的，像一群想飞的小鸟。一个小女孩站在旁边看了很久，可是她没有钱。老人看出来了，挑了一个最大的红气球，系在她的手上。小女孩高兴得又蹦又跳，老人也乐呵呵地笑了。旁边有个人小声说：“这老头真傻，白送钱。”
+?1 “像一群想飞的小鸟”写出了气球的什么样子？ | What does "like birds wanting to fly" show?
+= 气球在风里一晃一晃，好像要飞起来 | 在风里一晃一晃的，像一群想飞的小鸟
+- 气球是用鸟毛做的 ~literal
+- 气球一动也不动 ~opposite
+?1 老人为什么送小女孩气球？ | Why does the old man give her one?
+= 看出她很想要，可是没有钱 | 可是她没有钱。老人看出来了
+- 小女孩是他的孙女 ~unsaid
+- 气球卖不出去了 ~unsaid
+?1 “又蹦又跳”说明了小女孩怎样的心情？ | What does 又蹦又跳 show?
+= 非常高兴 | 小女孩高兴得又蹦又跳
+- 她在跳舞 ~literal
+- 她很着急 ~mismatch
+?2 “傻”带有什么感情色彩？ | What colour has 傻?
+≈ 贬义 | 这老头真傻，白送钱
+% 在“这老头真傻，白送钱”里，“傻”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “这老头真傻，白送钱”, “傻” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “乐呵呵”带有什么感情色彩？ | What colour has 乐呵呵?
+≈ 褒义 | 老人也乐呵呵地笑了
+% 在“老人也乐呵呵地笑了”里，“乐呵呵”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “老人也乐呵呵地笑了”, “乐呵呵” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “挑”带有什么感情色彩？ | What colour has 挑?
+≈ 中性 | 挑了一个最大的红气球
+% 在“挑了一个最大的红气球”里，“挑”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “挑了一个最大的红气球”, “挑” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 学跳绳
+我以前一点也不会跳绳，一跳就被绳子挂住脚，同学们都笑我笨手笨脚。我心里很不服气，每天放学都在院子里练。一开始，一分钟只能跳十几下，腿也摔破了。妈妈说：“别着急，慢慢来。”一个月以后，我一分钟能跳一百多下了。上课的时候，我跳完以后，同学们都给我鼓起掌来，老师夸我有毅力。
+?1 “很不服气”是什么意思？ | What does 很不服气 mean?
+= 不甘心被人笑，想要证明自己 | 我心里很不服气，每天放学都在院子里练
+- 心里很佩服同学 ~opposite
+- 不想再跳绳了 ~opposite
+?1 一个月后“我”一分钟能跳多少下？ | How many skips a minute after a month?
+= 一百多下 | 一个月以后，我一分钟能跳一百多下了
+- 十几下 ~mismatch
+- 一百下整 ~mismatch
+?1 同学们为什么给“我”鼓掌？ | Why do classmates clap?
+= “我”跳绳进步很大 | 同学们都给我鼓起掌来 | 我一分钟能跳一百多下了
+- “我”摔倒了 ~unsaid
+- 老师让大家鼓掌 ~unsaid
+?2 “毅力”带有什么感情色彩？ | What colour has 毅力?
+≈ 褒义 | 老师夸我有毅力
+% 在“老师夸我有毅力”里，“毅力”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “老师夸我有毅力”, “毅力” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “笨手笨脚”带有什么感情色彩？ | What colour has 笨手笨脚?
+≈ 贬义 | 同学们都笑我笨手笨脚
+% 在“同学们都笑我笨手笨脚”里，“笨手笨脚”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “同学们都笑我笨手笨脚”, “笨手笨脚” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “练”带有什么感情色彩？ | What colour has 练?
+≈ 中性 | 每天放学都在院子里练
+% 在“每天放学都在院子里练”里，“练”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “每天放学都在院子里练”, “练” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 楼道里的那盏灯
+我们楼的楼道灯坏了好几天，晚上上下楼黑乎乎的，大家都抱怨，可谁也没去修。住在三楼的李叔叔是电工，他下班回来，看到黑黑的楼道，就自己买了灯泡，搬来梯子，把灯装好了。楼道又亮了。可是没过多久，有人嫌麻烦，把垃圾随手扔在灯下面，弄得臭烘烘的。李叔叔看见了，又拿起扫把扫干净了。
+?1 “谁也没去修”说明了什么？ | What does "nobody went to fix it" show?
+= 大家只会抱怨，没有人动手 | 大家都抱怨，可谁也没去修
+- 灯修不好 ~unsaid
+- 大家都去修了 ~opposite
+?1 李叔叔为什么能修好灯？ | Why could Uncle Li fix the lamp?
+= 他是电工 | 住在三楼的李叔叔是电工
+- 他力气大 ~unsaid
+- 他家住一楼 ~mismatch
+?1 “楼道又亮了”中的“又”说明了什么？ | What does 又 in "lit again" show?
+= 楼道以前亮过，坏了以后重新亮了 | 楼道又亮了 | 我们楼的楼道灯坏了好几天
+- 楼道一直很亮 ~opposite
+- 楼道亮了两次 ~literal
+?2 “随手扔”带有什么感情色彩？ | What colour has 随手扔?
+≈ 贬义 | 有人嫌麻烦，把垃圾随手扔在灯下面
+% 在“有人嫌麻烦，把垃圾随手扔在灯下面”里，“随手扔”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “有人嫌麻烦，把垃圾随手扔在灯下面”, “随手扔” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “臭烘烘”带有什么感情色彩？ | What colour has 臭烘烘?
+≈ 贬义 | 弄得臭烘烘的
+% 在“弄得臭烘烘的”里，“臭烘烘”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “弄得臭烘烘的”, “臭烘烘” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “搬”带有什么感情色彩？ | What colour has 搬?
+≈ 中性 | 搬来梯子
+% 在“搬来梯子”里，“搬”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “搬来梯子”, “搬” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 小狗旺旺
+奶奶家养了一只小狗，叫旺旺。它浑身雪白，只有耳朵是黑的，跑起来像一团滚动的棉花。旺旺很聪明，听到奶奶叫它的名字，就摇着尾巴跑过来。可它也很调皮，常常把奶奶的拖鞋叼走，藏在床底下。奶奶一边找鞋，一边假装生气地说：“你这个小坏蛋！”说完，自己先笑了。
+?1 “像一团滚动的棉花”写出了旺旺的什么特点？ | What does "like a rolling ball of cotton" show?
+= 又白又软，跑得圆滚滚的 | 它浑身雪白 | 跑起来像一团滚动的棉花
+- 旺旺是用棉花做的 ~literal
+- 旺旺跑得很慢 ~unsaid
+?1 奶奶为什么“假装生气”？ | Why does Grandma pretend to be cross?
+= 她其实很喜欢旺旺，并不真的生气 | 一边假装生气地说 | 说完，自己先笑了
+- 她真的很生气 ~opposite
+- 她不喜欢狗 ~opposite
+?1 旺旺把拖鞋藏在哪里？ | Where does Wangwang hide the slippers?
+= 床底下 | 藏在床底下
+- 门后面 ~unsaid
+- 院子里 ~unsaid
+?2 “聪明”带有什么感情色彩？ | What colour has 聪明?
+≈ 褒义 | 旺旺很聪明
+% 在“旺旺很聪明”里，“聪明”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “旺旺很聪明”, “聪明” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “叼”带有什么感情色彩？ | What colour has 叼?
+≈ 中性 | 常常把奶奶的拖鞋叼走
+% 在“常常把奶奶的拖鞋叼走”里，“叼”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “常常把奶奶的拖鞋叼走”, “叼” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+?2 “小坏蛋”带有什么感情色彩？ | What colour has 小坏蛋?
+≈ 褒义 | 你这个小坏蛋
+% 在“你这个小坏蛋”里，“小坏蛋”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “你这个小坏蛋”, “小坏蛋” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+
+# 两个卖瓜的
+街口有两个卖西瓜的。一个总是说：“我的瓜最甜，不甜不要钱！”可他把秤做了手脚，十斤的瓜只有九斤，没过多久，买他瓜的人就越来越少了。另一个卖瓜的不爱说话，每个瓜都切开一个小口给人看，秤也给得足足的。大家都说他实在，宁可多走几步，也要去他那里买。
+?1 “把秤做了手脚”是什么意思？ | What does 做了手脚 mean?
+= 偷偷改了秤，让瓜看起来更重 | 可他把秤做了手脚，十斤的瓜只有九斤
+- 用手和脚做秤 ~literal
+- 秤坏了 ~sense
+?1 为什么买第一个人瓜的人越来越少？ | Why did fewer buy from the first?
+= 他的秤不准，骗人 | 十斤的瓜只有九斤，没过多久，买他瓜的人就越来越少了
+- 他的瓜不甜 ~unsaid
+- 他不爱说话 ~mismatch
+?1 “宁可多走几步”说明了什么？ | What does "would rather walk a few more steps" show?
+= 大家信任第二个卖瓜的人 | 大家都说他实在，宁可多走几步，也要去他那里买
+- 大家喜欢走路 ~literal
+- 第二个人的瓜最便宜 ~unsaid
+?2 “实在”带有什么感情色彩？ | What colour has 实在?
+≈ 褒义 | 大家都说他实在
+% 在“大家都说他实在”里，“实在”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “大家都说他实在”, “实在” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
+- 中性 ~neutral
+?2 “做了手脚”带有什么感情色彩？ | What colour has 做了手脚?
+≈ 贬义 | 可他把秤做了手脚
+% 在“可他把秤做了手脚”里，“做了手脚”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “可他把秤做了手脚”, “做了手脚” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “切开”带有什么感情色彩？ | What colour has 切开?
+≈ 中性 | 每个瓜都切开一个小口给人看
+% 在“每个瓜都切开一个小口给人看”里，“切开”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “每个瓜都切开一个小口给人看”, “切开” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+
+# 秋天的稻田
+秋天到了，田野里的稻子熟了。金黄的稻穗重重地低着头，风一吹，稻田就像一片金色的海洋，一起一伏。农民伯伯拿着刀，弯着腰割稻子，脸上的汗水一滴一滴往下掉，可他们笑得合不拢嘴。几只麻雀偷偷飞下来，想偷吃稻谷，被稻草人吓得一下子飞走了。
+?1 “重重地低着头”说明了什么？ | What does "heavy and bowing" show?
+= 稻穗结满了稻谷，很重 | 金黄的稻穗重重地低着头
+- 稻子很难过 ~literal
+- 稻子长得很矮 ~sense
+?1 “笑得合不拢嘴”说明农民伯伯心情怎样？ | What does an unclosing grin show?
+= 丰收了，非常高兴 | 可他们笑得合不拢嘴 | 田野里的稻子熟了
+- 嘴巴累了 ~literal
+- 很辛苦，很难过 ~opposite
+?1 麻雀为什么飞走了？ | Why did the sparrows fly off?
+= 被稻草人吓走了 | 被稻草人吓得一下子飞走了
+- 吃饱了 ~unsaid
+- 被农民赶走了 ~unsaid
+?2 “偷吃”带有什么感情色彩？ | What colour has 偷吃?
+≈ 贬义 | 想偷吃稻谷
+% 在“想偷吃稻谷”里，“偷吃”是批评、厌恶的说法，用它的人对所说的人或事是否定的，所以带有贬义色彩。 | In “想偷吃稻谷”, “偷吃” is a word of blame and dislike: whoever uses it disapproves, so it is derogatory.
+- 褒义 ~praise
+- 中性 ~neutral
+?2 “割”带有什么感情色彩？ | What colour has 割?
+≈ 中性 | 弯着腰割稻子
+% 在“弯着腰割稻子”里，“割”只是说出一件事，既不夸，也不贬，所以是中性的。 | In “弯着腰割稻子”, “割” only states a fact, neither praising nor blaming, so it is neutral.
+- 褒义 ~praise
+- 贬义 ~pejorative
+?2 “金色的海洋”带有什么感情色彩？ | What colour has 金色的海洋?
+≈ 褒义 | 稻田就像一片金色的海洋
+% 在“稻田就像一片金色的海洋”里，“金色的海洋”是称赞、喜爱的说法，用它的人对所说的人或事是肯定的，所以带有褒义色彩。 | In “稻田就像一片金色的海洋”, “金色的海洋” is a word of praise and liking: whoever uses it approves, so it is commendatory.
+- 贬义 ~pejorative
 - 中性 ~neutral
 `;
 
@@ -932,4 +1556,294 @@ export const STRUCTURE_5 = `
 ≈ 看到的和闻到的 | 香味飘得老远 | 门口的早点铺冒着热气，油条在锅里翻滚着
 - 听到的和摸到的 ~unsaid
 - 只有看到的 ~part
+
+# 我们的校园
+我们的校园很美。走进大门，是一条长长的路，路两边种着高高的大树，夏天走在下面，一点也不热。路的尽头是教学楼，一共有五层，红色的墙，白色的窗，看起来很漂亮。教学楼后面是大操场，下课的时候，同学们在这里跑步、跳绳、踢球，热闹极了。操场的西边，是一个小花园，里面开满了花。我爱我们美丽的校园！
+?1 文章是按什么顺序介绍校园的？ | In what order is the school shown?
+≈ 按地点的变换 | 走进大门 | 路的尽头是教学楼 | 教学楼后面是大操场 | 操场的西边
+- 按时间的先后 ~wrongorder
+- 按事情的发展 ~wrongorder
+?1 第一句“我们的校园很美”和后面的内容是什么关系？ | How does the first sentence relate to the rest?
+≈ 先总的说，后面再分开写 | 我们的校园很美 | 走进大门，是一条长长的路
+- 后面写的是另外一件事 ~sense
+- 第一句只写了大门 ~narrow
+?1 作者介绍的第三个地方是哪里？ | What is the third place?
+= 大操场 | 教学楼后面是大操场
+- 小花园 ~figure
+- 教学楼 ~figure
+?2 “红色的墙，白色的窗”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 红色的墙，白色的窗
+% “红色的墙，白色的窗”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “红色的墙，白色的窗” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “我爱我们美丽的校园！”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 抒情 | 我爱我们美丽的校园！
+% “我爱我们美丽的校园！”直接说出了作者心里的感情，这种表达方法叫抒情。 | “我爱我们美丽的校园！” speaks the writer's feeling outright: that way of writing is expressing feeling.
+- 描写 ~notdescribe
+- 议论 ~notargue
+?2 最后一句和开头一句有什么关系？ | How does the last sentence answer the first?
+≈ 首尾呼应，都写校园美 | 我们的校园很美 | 我爱我们美丽的校园
+- 两句话说的意思相反 ~sense
+- 最后一句开始写新的地方 ~sense
+
+# 一次拔河比赛
+下午第二节课，我们五年级举行了拔河比赛。比赛开始前，老师说：“只要大家一条心，就一定能赢！”哨声一响，两边的同学都用力往后拉，绳子中间的红布一会儿往左，一会儿往右。我咬紧牙，脸都憋红了。场外的同学大声喊：“加油！加油！”最后，我们班终于赢了。大家抱在一起，又叫又跳。我明白了，一个人的力气小，大家的力气合在一起就大了。
+?1 文章是按什么顺序写拔河比赛的？ | In what order is the tug-of-war told?
+≈ 按事情的先后：比赛前、比赛中、比赛后 | 比赛开始前 | 哨声一响 | 最后，我们班终于赢了
+- 按地点的变换 ~wrongorder
+- 先写结果，再写经过 ~wrongorder
+?1 下面哪组词最能看出事情的先后？ | Which words best mark the sequence?
+= 比赛开始前、哨声一响、最后 | 比赛开始前 | 哨声一响 | 最后，我们班终于赢了
+- 往左、往右 ~sense
+- 加油、加油 ~sense
+?1 比赛的结果怎样？ | How did it end?
+= 我们班赢了 | 最后，我们班终于赢了
+- 我们班输了 ~changed
+- 两个班打平了 ~unsaid
+?2 “我咬紧牙，脸都憋红了”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 我咬紧牙，脸都憋红了
+% “我咬紧牙，脸都憋红了”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “我咬紧牙，脸都憋红了” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “一个人的力气小，大家的力气合在一起就大了”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 议论 | 一个人的力气小，大家的力气合在一起就大了
+% “一个人的力气小，大家的力气合在一起就大了”说出了作者对事情的看法和道理，这种表达方法叫议论。 | “一个人的力气小，大家的力气合在一起就大了” states the writer's view and the lesson drawn: that way of writing is argument.
+- 描写 ~notdescribe
+- 叙述经过 ~notnarrate
+?2 开头写老师的话，和结尾有什么关系？ | How does the teacher's remark tie to the end?
+≈ 前后照应，比赛的结果说明了老师的话 | 只要大家一条心，就一定能赢 | 大家的力气合在一起就大了
+- 老师的话和比赛没有关系 ~sense
+- 结尾说老师说错了 ~sense
+
+# 家乡的小河
+我的家乡有一条小河。春天，河边的柳树发芽了，长长的柳枝垂到水面上，小鱼在水里游来游去。夏天，孩子们在河里游泳、捉虾，笑声传得很远。秋天，河水变得很清，可以看见水底的小石子。冬天，河面结了冰，我们在冰上滑来滑去。一年四季，小河都那么美。我爱家乡的小河。
+?1 文章是按什么顺序写小河的？ | In what order is the river shown?
+≈ 按季节的变换 | 春天 | 夏天，孩子们在河里游泳 | 秋天，河水变得很清 | 冬天，河面结了冰
+- 按地点的变换 ~wrongorder
+- 按事情的发展 ~wrongorder
+?1 “一年四季，小河都那么美”在文中有什么作用？ | What does the sentence on all four seasons do?
+≈ 总结前面写的四个季节 | 一年四季，小河都那么美 | 春天 | 冬天，河面结了冰
+- 开始写一个新的季节 ~sense
+- 只说了冬天的小河 ~narrow
+?1 秋天的小河有什么特点？ | What is the river like in autumn?
+= 河水很清，能看见水底的小石子 | 秋天，河水变得很清，可以看见水底的小石子
+- 河面结了冰 ~elsewhere
+- 柳枝垂到水面上 ~elsewhere
+?2 “长长的柳枝垂到水面上”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 长长的柳枝垂到水面上
+% “长长的柳枝垂到水面上”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “长长的柳枝垂到水面上” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “我爱家乡的小河。”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 抒情 | 我爱家乡的小河。
+% “我爱家乡的小河。”直接说出了作者心里的感情，这种表达方法叫抒情。 | “我爱家乡的小河。” speaks the writer's feeling outright: that way of writing is expressing feeling.
+- 描写 ~notdescribe
+- 议论 ~notargue
+?2 这篇文章主要用了哪种表达方法？ | What way of writing is used most?
+≈ 描写 | 长长的柳枝垂到水面上 | 可以看见水底的小石子 | 河面结了冰
+- 议论 ~notargue
+- 说明道理 ~notargue
+
+# 那一次我哭了
+直到现在，我还记得那一次哭的事。那是二年级的时候，我把妈妈最喜欢的花瓶打碎了。我很害怕，把碎片藏在床底下，说是小猫打碎的。晚上，妈妈找到了碎片，她没有骂我，只是看着我说：“妈妈不在乎花瓶，妈妈在乎的是你说真话。”我一下子哭了出来。从那以后，我再也没有说过谎。
+?1 文章开头一句起什么作用？ | What does the opening sentence do?
+≈ 先写现在还记得，再回头讲过去的事 | 直到现在，我还记得那一次哭的事 | 那是二年级的时候
+- 写的是现在发生的事 ~sense
+- 和下文没有关系 ~sense
+?1 “我”为什么哭了？ | Why did "I" cry?
+≈ 妈妈没有骂“我”，“我”为自己说谎感到难过 | 她没有骂我 | 妈妈在乎的是你说真话 | 我一下子哭了出来
+- 花瓶打碎了，“我”很心疼 ~unsaid
+- 妈妈打了“我” ~unsaid
+?1 “我”把碎片藏在哪里？ | Where did "I" hide the pieces?
+= 床底下 | 把碎片藏在床底下
+- 门后面 ~unsaid
+- 书包里 ~unsaid
+?2 “我把妈妈最喜欢的花瓶打碎了”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 叙述 | 我把妈妈最喜欢的花瓶打碎了
+% “我把妈妈最喜欢的花瓶打碎了”交代了发生了什么事，这种表达方法叫叙述。 | “我把妈妈最喜欢的花瓶打碎了” tells what happened: that way of writing is narration.
+- 抒情 ~notlyric
+- 议论 ~notargue
+?2 “她没有骂我，只是看着我说”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 她没有骂我，只是看着我说
+% “她没有骂我，只是看着我说”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “她没有骂我，只是看着我说” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 最后一句“从那以后，我再也没有说过谎”有什么作用？ | What does the last sentence do?
+≈ 写出这件事对“我”的影响 | 从那以后，我再也没有说过谎 | 妈妈在乎的是你说真话
+- 开始写另一件事 ~sense
+- 说明妈妈不在乎花瓶 ~unsaid
+
+# 我的好朋友小林
+小林是我的好朋友。她个子不高，圆圆的脸上有一双大眼睛。小林学习很认真，上课的时候，她总是坐得直直的，眼睛看着黑板，一句话也不说。小林还很爱帮助别人。有一次我生病了，她每天放学都来我家，给我讲老师上课讲的内容。我觉得，有这样一个朋友，真好！
+?1 文章先写了小林的什么，后写了什么？ | What does the text give first, then next?
+≈ 先写样子，再写学习认真，最后写爱帮助别人 | 她个子不高，圆圆的脸上有一双大眼睛 | 小林学习很认真 | 小林还很爱帮助别人
+- 先写爱帮助别人，后写样子 ~wrongorder
+- 只写了小林的样子 ~part
+?1 作者用哪件事来说明小林爱帮助别人？ | What instance shows she is helpful?
+= “我”生病时，她每天来给“我”讲课 | 有一次我生病了，她每天放学都来我家，给我讲老师上课讲的内容
+- 她上课坐得很直 ~elsewhere
+- 她有一双大眼睛 ~elsewhere
+?1 第一句“小林是我的好朋友”在文中有什么作用？ | What does the first sentence do?
+≈ 开门见山，点明要写的人 | 小林是我的好朋友 | 她个子不高
+- 写小林学习认真 ~elsewhere
+- 写“我”生病了 ~elsewhere
+?2 “圆圆的脸上有一双大眼睛”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 圆圆的脸上有一双大眼睛
+% “圆圆的脸上有一双大眼睛”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “圆圆的脸上有一双大眼睛” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “有这样一个朋友，真好！”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 抒情 | 有这样一个朋友，真好！
+% “有这样一个朋友，真好！”直接说出了作者心里的感情，这种表达方法叫抒情。 | “有这样一个朋友，真好！” speaks the writer's feeling outright: that way of writing is expressing feeling.
+- 描写 ~notdescribe
+- 议论 ~notargue
+?2 “她总是坐得直直的，眼睛看着黑板，一句话也不说”是对小林哪方面的描写？ | What does this sentence picture of her?
+≈ 描写人物的动作和样子 | 她总是坐得直直的，眼睛看着黑板，一句话也不说
+% “坐得直直的”“眼睛看着黑板”写的是小林上课时的动作和样子，具体写出了她学习认真，这是描写。 | Sitting straight and eyes on the board are her actions and bearing in class: a description showing her diligence.
+- 议论 ~notargue
+- 抒情 ~notlyric
+
+# 一天的天空
+早上，太阳从东边升起来，天空变成了红色，一朵朵白云也被染红了。中午，太阳高高地挂在天上，天空蓝得发亮，一点云也没有。傍晚，太阳慢慢地落下去，西边的天空一会儿红，一会儿黄，一会儿紫，美极了。到了晚上，天空黑了下来，星星一颗一颗地亮了，月亮也出来了。
+?1 文章是按什么顺序写天空的？ | In what order is the sky shown?
+≈ 按一天的时间先后 | 早上，太阳从东边升起来 | 中午，太阳高高地挂在天上 | 傍晚，太阳慢慢地落下去 | 到了晚上
+- 按地点的变换 ~wrongorder
+- 按一年的季节 ~wrongorder
+?1 中午的天空是什么样子？ | What is the noon sky like?
+= 蓝得发亮，一点云也没有 | 天空蓝得发亮，一点云也没有
+- 一会儿红，一会儿黄 ~elsewhere
+- 星星一颗一颗地亮了 ~elsewhere
+?1 文中写了几个时候的天空？ | How many times of day are shown?
+≈ 四个 | 早上 | 中午 | 傍晚 | 到了晚上
+- 三个 ~figure
+- 两个 ~figure
+?2 “西边的天空一会儿红，一会儿黄，一会儿紫”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 西边的天空一会儿红，一会儿黄，一会儿紫
+% “西边的天空一会儿红，一会儿黄，一会儿紫”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “西边的天空一会儿红，一会儿黄，一会儿紫” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 这篇文章主要用了哪种表达方法？ | What way of writing is used most?
+≈ 描写 | 天空蓝得发亮 | 星星一颗一颗地亮了 | 一朵朵白云也被染红了
+- 议论 ~notargue
+- 叙述一件事的经过 ~notnarrate
+?2 “美极了”在文中表达了什么？ | What does 美极了 express?
+≈ 作者对傍晚天空的喜爱 | 美极了 | 一会儿红，一会儿黄，一会儿紫
+- 天空的颜色太多，看不清 ~sense
+- 作者不喜欢傍晚 ~sense
+
+# 学包饺子
+过年的时候，奶奶教我包饺子。先拿一张饺子皮放在手上，再用筷子把馅放在皮的中间。然后，把皮对折起来，用两只手的大拇指和食指一捏，一个饺子就包好了。我包的第一个饺子，一下锅就破了，馅都跑了出来。奶奶笑着说：“馅不要放太多，边要捏紧。”我又包了一个，这一回没有破。我高兴地想：做什么事都要有耐心。
+?1 文章是按什么顺序写包饺子的？ | In what order is the dumpling-making told?
+≈ 按做事的先后 | 先拿一张饺子皮放在手上 | 再用筷子把馅放在皮的中间 | 然后，把皮对折起来
+- 按地点的变换 ~wrongorder
+- 按从整体到部分 ~wrongorder
+?1 “我”包的第一个饺子为什么破了？ | Why did the first one burst?
+≈ 馅放得太多，边没有捏紧 | 馅不要放太多，边要捏紧 | 一下锅就破了
+- 锅里的水太少 ~unsaid
+- 饺子皮太厚 ~unsaid
+?1 放馅以前要做什么？ | What comes before the filling?
+= 拿一张饺子皮放在手上 | 先拿一张饺子皮放在手上，再用筷子把馅放在皮的中间
+- 把皮对折起来 ~wrongorder
+- 把饺子下锅 ~wrongorder
+?2 “做什么事都要有耐心”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 议论 | 做什么事都要有耐心
+% “做什么事都要有耐心”说出了作者对事情的看法和道理，这种表达方法叫议论。 | “做什么事都要有耐心” states the writer's view and the lesson drawn: that way of writing is argument.
+- 描写 ~notdescribe
+- 叙述经过 ~notnarrate
+?2 “我包的第一个饺子，一下锅就破了”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 叙述 | 我包的第一个饺子，一下锅就破了
+% “我包的第一个饺子，一下锅就破了”交代了发生了什么事，这种表达方法叫叙述。 | “我包的第一个饺子，一下锅就破了” tells what happened: that way of writing is narration.
+- 抒情 ~notlyric
+- 议论 ~notargue
+?2 写第一个饺子破了，在文中有什么作用？ | What does the burst dumpling add?
+≈ 和后面包好的饺子对比，引出最后的道理 | 我包的第一个饺子，一下锅就破了 | 这一回没有破 | 做什么事都要有耐心
+- 说明奶奶包得不好 ~unsaid
+- 和全文没有关系 ~sense
+
+# 雨中的公交站
+放学的时候，下起了大雨。我站在公交站等车，看见一个小男孩没有带伞，站在站牌下，身上淋得湿湿的。一位阿姨走过来，把自己的伞举到小男孩头上，自己的半个身子都在雨里。车来了，阿姨把小男孩送上了车，自己却还站在雨里等下一辆。雨还在下，可我觉得心里暖暖的。
+?1 文章是按什么顺序写的？ | In what order is the text told?
+≈ 按事情的发展顺序 | 放学的时候，下起了大雨 | 一位阿姨走过来 | 车来了，阿姨把小男孩送上了车
+- 按地点的变换 ~wrongorder
+- 先写结果，后写经过 ~wrongorder
+?1 阿姨为什么还站在雨里？ | Why is the woman still in the rain?
+= 她把小男孩送上车，自己等下一辆 | 自己却还站在雨里等下一辆
+- 她不想上车 ~unsaid
+- 她喜欢淋雨 ~unsaid
+?1 文中主要写了谁？ | Who is the text mainly about?
+= 给小男孩打伞的阿姨 | 一位阿姨走过来，把自己的伞举到小男孩头上
+- 司机 ~unsaid
+- “我” ~narrow
+?2 “自己的半个身子都在雨里”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 自己的半个身子都在雨里
+% “自己的半个身子都在雨里”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “自己的半个身子都在雨里” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “雨还在下，可我觉得心里暖暖的”用的是什么表达方法？ | What way of writing is the last sentence?
+≈ 抒情 | 可我觉得心里暖暖的
+% “可我觉得心里暖暖的”直接说出了作者心里的感情，这种表达方法叫抒情。 | “可我觉得心里暖暖的” speaks the writer's feeling outright: that way of writing is expressing feeling.
+- 描写 ~notdescribe
+- 议论 ~notargue
+?2 “雨还在下”和“心里暖暖的”放在一起，有什么作用？ | What does setting the rain beside the warmth do?
+≈ 外面冷，心里暖，更显出阿姨的好 | 雨还在下，可我觉得心里暖暖的 | 自己的半个身子都在雨里
+- 说明雨停了 ~sense
+- 说明天气很热 ~sense
+
+# 我家的小菜园
+我家的小菜园不大，却种着很多菜。东边是一排西红柿，红红的果子挂在枝上，像一个个小灯笼。西边是黄瓜架，长长的黄瓜从叶子下面垂下来。中间种着白菜，一棵棵又大又绿。爸爸每天早上都去菜园浇水、拔草。我觉得，自己种的菜，吃起来特别香。
+?1 文章是按什么顺序介绍菜园的？ | In what order is the garden shown?
+≈ 按方位：东边、西边、中间 | 东边是一排西红柿 | 西边是黄瓜架 | 中间种着白菜
+- 按时间的先后 ~wrongorder
+- 按事情的发展 ~wrongorder
+?1 菜园的西边种着什么？ | What grows on the west side?
+= 黄瓜 | 西边是黄瓜架
+- 西红柿 ~figure
+- 白菜 ~figure
+?1 第一句在文中有什么作用？ | What does the first sentence do?
+≈ 总的说菜园不大却种着很多菜，后面再分开写 | 我家的小菜园不大，却种着很多菜 | 东边是一排西红柿
+- 写的是爸爸浇水 ~elsewhere
+- 只写了西红柿 ~narrow
+?2 “长长的黄瓜从叶子下面垂下来”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 长长的黄瓜从叶子下面垂下来
+% “长长的黄瓜从叶子下面垂下来”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “长长的黄瓜从叶子下面垂下来” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “自己种的菜，吃起来特别香”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 抒情 | 自己种的菜，吃起来特别香
+% “自己种的菜，吃起来特别香”直接说出了作者心里的感情，这种表达方法叫抒情。 | “自己种的菜，吃起来特别香” speaks the writer's feeling outright: that way of writing is expressing feeling.
+- 描写 ~notdescribe
+- 议论 ~notargue
+?2 写爸爸每天浇水、拔草，有什么作用？ | What does Dad's daily work add?
+≈ 说明菜长得好是因为有人用心照顾 | 爸爸每天早上都去菜园浇水、拔草 | 一棵棵又大又绿
+- 说明爸爸不爱上班 ~unsaid
+- 和菜园没有关系 ~sense
+
+# 第一次登台
+学校要开文艺会，老师让我上台讲故事。我一听就害怕了，心里像揣着一只小兔子。回家以后，我对着镜子一遍一遍地讲，妈妈当我的观众。到了那天，我走上台，看到下面那么多人，腿都在发抖。可是一开口，我想起了在家里练的样子，就越讲越好了。讲完以后，台下响起了热烈的掌声。我明白了，只要多练，就不用怕。
+?1 文章是按什么顺序写的？ | In what order is the text told?
+≈ 按事情的先后：上台前、上台时、讲完后 | 回家以后，我对着镜子一遍一遍地讲 | 到了那天，我走上台 | 讲完以后，台下响起了热烈的掌声
+- 按地点的变换 ~wrongorder
+- 先写讲完，再写练习 ~wrongorder
+?1 “我”在家里是怎样准备的？ | How did "I" prepare at home?
+= 对着镜子一遍一遍地讲，妈妈当观众 | 我对着镜子一遍一遍地讲，妈妈当我的观众
+- 请老师来家里听 ~unsaid
+- 一点也没有准备 ~unsaid
+?1 “我”后来为什么越讲越好？ | Why did "I" get better as I went?
+= 想起了在家里练的样子 | 我想起了在家里练的样子，就越讲越好了
+- 台下的人都走了 ~unsaid
+- 老师在旁边帮“我” ~unsaid
+?2 “心里像揣着一只小兔子”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 描写 | 心里像揣着一只小兔子
+% “心里像揣着一只小兔子”把看到、听到的样子具体地写了出来，让人像亲眼看见一样，这种表达方法叫描写。 | “心里像揣着一只小兔子” sets down in detail what is seen and heard, as if before our eyes: that way of writing is description.
+- 议论 ~notargue
+- 抒情 ~notlyric
+?2 “只要多练，就不用怕”用的是什么表达方法？ | What way of writing is this sentence?
+≈ 议论 | 只要多练，就不用怕
+% “只要多练，就不用怕”说出了作者对事情的看法和道理，这种表达方法叫议论。 | “只要多练，就不用怕” states the writer's view and the lesson drawn: that way of writing is argument.
+- 描写 ~notdescribe
+- 叙述经过 ~notnarrate
+?2 写“腿都在发抖”，在文中有什么作用？ | What does trembling legs add?
+≈ 写出上台时的紧张，和后面越讲越好形成对比 | 腿都在发抖 | 就越讲越好了
+- 说明“我”生病了 ~unsaid
+- 说明台上很冷 ~unsaid
 `;
