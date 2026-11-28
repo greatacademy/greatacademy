@@ -8,7 +8,7 @@ import { fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv2";
  * Describes the file ga/common/v1/text.proto.
  */
 export const file_ga_common_v1_text = /*@__PURE__*/
-  fileDesc("ChdnYS9jb21tb24vdjEvdGV4dC5wcm90bxIMZ2EuY29tbW9uLnYxImUKBFRleHQSLgoGdmFsdWVzGAEgAygLMh4uZ2EuY29tbW9uLnYxLlRleHQuVmFsdWVzRW50cnkaLQoLVmFsdWVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4AWIGcHJvdG8z");
+  fileDesc("ChdnYS9jb21tb24vdjEvdGV4dC5wcm90bxIMZ2EuY29tbW9uLnYxItcBCgRUZXh0Ei4KBnZhbHVlcxgBIAMoCzIeLmdhLmNvbW1vbi52MS5UZXh0LlZhbHVlc0VudHJ5EiwKBWF1ZGlvGAIgAygLMh0uZ2EuY29tbW9uLnYxLlRleHQuQXVkaW9FbnRyeRotCgtWYWx1ZXNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGkIKCkF1ZGlvRW50cnkSCwoDa2V5GAEgASgJEiMKBXZhbHVlGAIgASgLMhQuZ2EuY29tbW9uLnYxLlNwb2tlbjoCOAEiFwoGU3Bva2VuEg0KBXBhdGhzGAEgAygJYgZwcm90bzM");
 
 /**
  * Describes the message ga.common.v1.Text.
@@ -16,4 +16,11 @@ export const file_ga_common_v1_text = /*@__PURE__*/
  */
 export const TextSchema = /*@__PURE__*/
   messageDesc(file_ga_common_v1_text, 0);
+
+/**
+ * Describes the message ga.common.v1.Spoken.
+ * Use `create(SpokenSchema)` to create a new message.
+ */
+export const SpokenSchema = /*@__PURE__*/
+  messageDesc(file_ga_common_v1_text, 1);
 

@@ -2276,6 +2276,9 @@ export declare const SpeechInputSchema: GenMessage<SpeechInput>;
 /**
  * WritingInput: a long text field. The response is the learner's text, judged
  * by a model once it has at least min_words words and at most max_chars characters.
+ * spoken, a language tag such as "zh-CN", lets a learner who cannot write yet say
+ * the text instead: a learner who speaks sends a recording as audio, as for a
+ * SpeechInput, and what the speech service heard is judged as written.
  *
  * @generated from message ga.learning.v1.WritingInput
  */
@@ -2289,6 +2292,18 @@ export declare type WritingInput = Message<"ga.learning.v1.WritingInput"> & {
    * @generated from field: int32 max_chars = 2;
    */
   maxChars: number;
+
+  /**
+   * @generated from field: string spoken = 3;
+   */
+  spoken: string;
+
+  /**
+   * max_seconds is the longest recording taken when the text is said.
+   *
+   * @generated from field: int32 max_seconds = 4;
+   */
+  maxSeconds: number;
 };
 
 /**

@@ -23,6 +23,13 @@ export declare type Text = Message<"ga.common.v1.Text"> & {
    * @generated from field: map<string, string> values = 1;
    */
   values: { [key: string]: string };
+
+  /**
+   * audio maps a locale to the recordings of the text in that locale read aloud, which a client offers beside it.
+   *
+   * @generated from field: map<string, ga.common.v1.Spoken> audio = 2;
+   */
+  audio: { [key: string]: Spoken };
 };
 
 /**
@@ -30,4 +37,23 @@ export declare type Text = Message<"ga.common.v1.Text"> & {
  * Use `create(TextSchema)` to create a new message.
  */
 export declare const TextSchema: GenMessage<Text>;
+
+/**
+ * Spoken is a text read aloud: the recordings of its paragraphs, played in turn, each by its path from the site's
+ * root without an extension: the recording is <path>.mp3.
+ *
+ * @generated from message ga.common.v1.Spoken
+ */
+export declare type Spoken = Message<"ga.common.v1.Spoken"> & {
+  /**
+   * @generated from field: repeated string paths = 1;
+   */
+  paths: string[];
+};
+
+/**
+ * Describes the message ga.common.v1.Spoken.
+ * Use `create(SpokenSchema)` to create a new message.
+ */
+export declare const SpokenSchema: GenMessage<Spoken>;
 

@@ -7,4 +7,12 @@ package ga.common.v1;
 message Text {
   // values maps a locale ("en", "zh-CN") to the string in that locale.
   map<string, string> values = 1;
+  // audio maps a locale to the recordings of the text in that locale read aloud, which a client offers beside it.
+  map<string, Spoken> audio = 2;
+}
+
+// Spoken is a text read aloud: the recordings of its paragraphs, played in turn, each by its path from the site's
+// root without an extension: the recording is <path>.mp3.
+message Spoken {
+  repeated string paths = 1;
 }
