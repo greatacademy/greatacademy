@@ -40,13 +40,14 @@ describe("the reading of modern texts", () => {
     expect(answers.criteria?.map((c) => c.id)).toEqual(["zhgk-info-points", "zhgk-info-grounded", "zhgk-info-concise"]);
   });
 
-  it("asks each question with every pair of its wrong options, and judges answers against the passage", () => {
+  it("asks each question with four options, and judges answers against the passage", () => {
     const [reading, answers] = modernTopics(informationalSpec([], twenty));
     const generate = reading.knowledgePoints[0]!.generate;
     const offered = new Set<string>();
     for (let seed = 0; seed < 36; seed++) {
       const p = generate(createRng(seed));
       if (p.answer.input.kind !== "choice") throw new Error("not a choice");
+      expect(p.answer.input.options).toHaveLength(4);
       offered.add(
         p.answer.input.options
           .map((o) => o.en)
@@ -89,7 +90,7 @@ describe("the reading of modern texts", () => {
   it("gives each wrong option shown its own reason and works the question from its ground", () => {
     const [reading] = modernTopics(informationalSpec([], twenty));
     const p = reading.knowledgePoints[0]!.generate(createRng(0));
-    expect(p.mistakes).toHaveLength(2);
+    expect(p.mistakes).toHaveLength(3);
     for (const m of p.mistakes ?? []) expect(m.feedback["zh-CN"]).toMatch(/的理由$/u);
     expect(p.solution["zh-CN"]).toContain("依据的是原文“文文”");
     expect(p.solution["zh-CN"]).toContain("**检验。** 用别处再对。");

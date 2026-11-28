@@ -79,12 +79,8 @@ export interface ModernSpec {
 /** MIN_PASSAGES is how many passages a kind needs, so that each of its knowledge points draws on twenty texts. */
 const MIN_PASSAGES = 20;
 
-/** PAIRS are the pairs of wrong options a question is asked with, one a round. */
-const PAIRS = [
-  [0, 1],
-  [1, 2],
-  [0, 2],
-] as const;
+/** SHOWN are the wrong options a question is asked with: all three, beside the right one, as the paper asks four. */
+const SHOWN = [0, 1, 2] as const;
 
 /** ANSWER_LIMITS are the length of an answer in characters: a few sentences, as the paper asks. */
 const ANSWER_LIMITS = { minWords: 30, maxChars: 600 };
@@ -159,7 +155,7 @@ const answerSolution = (spec: ModernAnswersSpec, model: string): Text =>
     `**第一步：想清楚答什么。**${spec.plan["zh-CN"]}\n\n**第二步：写下来。**一个好的答案：\n\n${quote(model)}\n\n**检验。** ${spec.check["zh-CN"]}`,
   );
 
-/** choicePoint builds a knowledge point of choice questions, each asked with two of its wrong options in three rounds. */
+/** choicePoint builds a knowledge point of choice questions, each asked with its four options. */
 function choicePoint(
   id: string,
   spec: ModernPointSpec,
@@ -171,7 +167,7 @@ function choicePoint(
     if (new Set([q.right, ...q.wrong]).size !== 4) throw new Error(`${id}: the options of ${q.ask}`);
     explainedChoice(id, p, q);
   }
-  const bank = PAIRS.flatMap(([a, b]) => items.map(({ p, q }) => ({ p, q, shown: [a, b] as const })));
+  const bank = items.map(({ p, q }) => ({ p, q, shown: SHOWN }));
   const generate = (rng: Rng): Problem => {
     const { p, q, shown } = rng.cycle(bank);
     const options = rng.shuffle([q.right, ...shown.map((i) => q.wrong[i])]);

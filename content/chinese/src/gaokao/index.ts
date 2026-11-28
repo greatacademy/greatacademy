@@ -3,25 +3,21 @@
 // that mix what grades 7 to 11 teach, as the paper does: idioms in context, lines of recited texts from a description of
 // their meaning, the words of classical Chinese, the use of language, with sentences written and judged by a model, and the reading of modern texts, informational and literary, and of classical poems.
 
-import { type CourseDef, same, type Text, type TopicDef, t } from "@ga/content";
-import { type ChoiceItem, choiceGenerator, point, type TypedItem, typed, typedGenerator, zhQuote } from "@ga/subject-chinese";
-import { classicalDrills } from "../classical/drills.ts";
+import { type CourseDef, type Text, type TopicDef, t } from "@ga/content";
+import { type ChoiceItem, choiceGenerator, point, type TypedItem, typed, typedGenerator } from "@ga/subject-chinese";
 import { seniorClassicalDrills } from "../classical/senior-drills.ts";
-import type { DrillItem } from "../grammar/drill.ts";
 import { drillData } from "../grammar/drill-data.ts";
-import { type FaultyItem, type FaultyNote, parseFaultyNotes } from "../grammar/faulty.ts";
-import { type FaultyData, faultyData } from "../grammar/faulty-data.ts";
-import { faultyNotes } from "../grammar/faulty-notes.ts";
-import { type Ask, examChoice, examGroup } from "../hsk/exam.ts";
-import { idiomClues } from "../idioms/clue-data.ts";
-import type { Idiom } from "../idioms/idioms.ts";
+import { faultyData } from "../grammar/faulty-data.ts";
+import { examChoice, examGroup } from "../hsk/exam.ts";
 import { idiomsByGrade } from "../idioms/index.ts";
 import { recitedPoems } from "../recitation/index.ts";
 import type { Line, Poem } from "../recitation/poems.ts";
-import { clueOf } from "../words/clues.ts";
 import { gaokaoEssayTopic } from "../writing/later.ts";
+import { juniorClassical, seniorClassical } from "./classical.ts";
+import { idiomTopic } from "./idioms.ts";
 import { informationalPassages } from "./informational-data.ts";
 import { languageWritingTopic } from "./language.ts";
+import { languageChoiceTopic } from "./language-choice.ts";
 import { literaryPassages } from "./literary-data.ts";
 import { informationalSpec, literarySpec, modernTopics, poetrySpec } from "./modern.ts";
 import { poetryPassages } from "./poetry-data.ts";
@@ -36,85 +32,6 @@ function interleave<T>(lists: readonly (readonly T[])[]): readonly T[] {
   for (let i = 0; i < longest; i++) for (const b of lists) if (i < b.length) out.push(b[i]!);
   return out;
 }
-
-/** others are three of the other idioms of a batch, starting after the ith, leaving out those that would also fit the gap. */
-function others(batch: readonly Idiom[], i: number, fits: readonly string[]): readonly Idiom[] {
-  const rest = batch.filter((x, j) => j !== i && !fits.includes(x.text));
-  return [0, 2, 4].map((d) => rest[(i + d) % rest.length]!);
-}
-
-const idiomBatches = idiomsByGrade.filter((g) => g.grade >= FROM).flatMap((g) => g.batches.map((b) => b.idioms));
-
-/** idiomItems are the idioms of grades 7 to 11, each with three others of its batch, by meaning or in its second sentence. */
-function idiomItems(inSentence: boolean): readonly ChoiceItem[] {
-  return interleave(
-    idiomBatches.map((batch) =>
-      batch.map((idiom, i): ChoiceItem => {
-        const fits = inSentence ? clueOf(idiomClues, idiom.text, 2, "gaokao-idioms").fits : [];
-        const wrong = others(batch, i, fits).map((x) => x.text);
-        if (new Set(wrong).size !== 3) throw new Error(`gaokao: the idioms offered against ${idiom.text}`);
-        return [inSentence ? idiom.sentences[1] : idiom.meaning["zh-CN"], idiom.text, wrong];
-      }),
-    ),
-  );
-}
-
-const idiomMeaning = new Map(idiomBatches.flat().map((i) => [i.text, i]));
-
-/** idiomOf is the idiom of grades 7 to 11 written `text`. */
-function idiomOf(text: string): Idiom {
-  const idiom = idiomMeaning.get(text);
-  if (!idiom) throw new Error(`gaokao: no idiom ${text}`);
-  return idiom;
-}
-
-/** put writes an idiom into the gap of a sentence. */
-const put = (sentence: string, text: string): string => sentence.replace("＿＿", text);
-
-/** idiomWhy explains the idiom of a meaning, then checks it in its second sentence. */
-const idiomWhy = (right: string): Text => {
-  const idiom = idiomOf(right);
-  return t(
-    `**${right}** (${idiom.pinyin}) means ${idiom.meaning.en}.\n\nIn use: ${put(idiom.sentences[0], right)}\n\n**Check.** Try it in another sentence: ${put(idiom.sentences[1], right)} The same meaning reads well there too.`,
-    `“**${right}**”（${idiom.pinyin}）的意思是：${idiom.meaning["zh-CN"]}。\n\n用在句子里：${put(idiom.sentences[0], right)}\n\n**检验。** 换一个句子再试：${put(idiom.sentences[1], right)}按同样的意思也读得通。`,
-  );
-};
-
-/** idiomWhyNot says what a wrong idiom means instead. */
-const idiomWhyNot = (wrong: string, right: string): Text =>
-  t(
-    `${wrong} means "${idiomOf(wrong).meaning.en}", not "${idiomOf(right).meaning.en}".`,
-    `“${wrong}”的意思是${idiomOf(wrong).meaning["zh-CN"]}，不是“${idiomOf(right).meaning["zh-CN"]}”。`,
-  );
-
-/** gapClue is the clue of the second sentence of the idiom that fills `shown`. */
-const gapClue = (right: string): Text => clueOf(idiomClues, right, 2, "gaokao-idioms").why;
-
-/** gapWhy explains the idiom a sentence needs by its clue, then reads the gap as its meaning. */
-const gapWhy = (right: string, shown: string): Text => {
-  const idiom = idiomOf(right);
-  const c = gapClue(right);
-  return t(
-    `**${right}** fits: ${put(shown, right)}\n\n${c.en} ${right} (${idiom.pinyin}) means ${idiom.meaning.en}.\n\n**Check.** Read the sentence whole with ${right} in the gap: ${put(shown, `**${right}**`)} It reads as one sentence, and the clue asks for just that meaning.`,
-    `填“**${right}**”：${put(shown, right)}\n\n${c["zh-CN"]}，“${right}”（${idiom.pinyin}）的意思正是${idiom.meaning["zh-CN"]}。\n\n**检验。** 把“${right}”放进横线，完整读一遍：${zhQuote(put(shown, `**${right}**`))}句子通顺，线索要的正是这个意思。`,
-  );
-};
-
-/** gapWhyNot joins the sentence's clue to a wrong idiom's own meaning. */
-const gapWhyNot = (wrong: string, right: string): Text => {
-  const c = gapClue(right);
-  return t(
-    `${c.en} ${wrong} means "${idiomOf(wrong).meaning.en}", which the sentence does not say.`,
-    `${c["zh-CN"]}，而“${wrong}”的意思是${idiomOf(wrong).meaning["zh-CN"]}。`,
-  );
-};
-
-/** firstIdiom is the idiom the gaokao idiom topic takes as its instance, and lateIdiom one whose characters mislead. */
-const firstIdiom = idiomBatches[0]![0]!;
-const lateIdiom = idiomOf("差强人意");
-const firstMisfit = idiomBatches[0]!.find(
-  (x) => x !== firstIdiom && !clueOf(idiomClues, firstIdiom.text, 2, "gaokao-idioms").fits.includes(x.text),
-)!;
 
 const poems: readonly (readonly Poem[])[] = [...new Set(recitedPoems.filter((p) => p.grade >= FROM).map((p) => p.grade))].map((g) =>
   recitedPoems.filter((p) => p.grade === g).map((p) => p.poem),
@@ -242,37 +159,6 @@ const writeWhy = (right: string): Text => {
   );
 };
 
-/** BRACKETED is a shown sentence with the character asked about in brackets after it. */
-const BRACKETED = /^.*（.）$/u;
-
-/** classicalItems are the drill items on a character in brackets of the given grades, each solved as its drill solves it. */
-function classicalItems(from: number, to: number): readonly Ask[] {
-  const drills = [...classicalDrills, ...seniorClassicalDrills].filter((d) => d.grade >= from && d.grade <= to);
-  return interleave(
-    drills.map((d) =>
-      d.points.flatMap((p) =>
-        p.items.flatMap((item: DrillItem): Ask[] => {
-          if (!BRACKETED.test(item.shown)) return [];
-          const solution = p.why(item.right, item.shown);
-          const reasons = p.whyNot ? item.wrong.map((w) => p.whyNot!(w, item.right, item.shown)) : [];
-          const list = (l: "en" | "zh-CN") => reasons.map((r) => `- ${r[l]}`).join("\n");
-          return [
-            {
-              shown: same(item.shown),
-              right: same(item.right),
-              wrong: item.wrong.map(same),
-              solution:
-                reasons.length > 0
-                  ? t(`${solution.en}\n\nThe other options:\n\n${list("en")}`, `${solution["zh-CN"]}\n\n其他选项：\n\n${list("zh-CN")}`)
-                  : solution,
-            },
-          ];
-        }),
-      ),
-    ),
-  );
-}
-
 const lastOf = (ids: readonly string[]): string => {
   const id = ids.at(-1);
   if (!id) throw new Error("gaokao: nothing to follow");
@@ -283,120 +169,11 @@ const lastIdioms = lastOf(idiomsByGrade.flatMap((g) => g.batches.map((b) => b.to
 const lastPoem = lastOf(recitedPoems.map((p) => p.topic.id));
 const lastDrill = lastOf(seniorClassicalDrills.map((d) => d.id));
 
-const junior = classicalItems(5, 9);
-const senior = classicalItems(10, 11);
-
-/** Sentence is a sentence of a faulty-sentence topic, faulty or corrected, with its item, its note and its topic. */
-interface Sentence {
-  readonly item: FaultyItem;
-  readonly note: FaultyNote;
-  readonly topic: FaultyData;
-}
-
-/** sentences finds each faulty and corrected sentence of every faulty-sentence topic. */
-const sentences: ReadonlyMap<string, Sentence> = new Map(
-  faultyData.flatMap((topic) => {
-    const notes = parseFaultyNotes(topic.id, faultyNotes[topic.id]!.notes, topic.items.length);
-    return topic.items.flatMap((item, i) => {
-      const s: Sentence = { item, note: notes[i]!, topic };
-      return [[item.faulty, s] as const, [item.corrected, s] as const];
-    });
-  }),
-);
-const sentence = (s: string): Sentence => {
-  const found = sentences.get(s);
-  if (!found) throw new Error(`gaokao: no faulty-sentence item for ${s}`);
-  return found;
-};
-
-/** soundItems are the corrected sentences of every faulty-sentence topic, each among three faulty sentences of its topic. */
-function soundItems(): readonly ChoiceItem[] {
-  return interleave(
-    faultyData.map((topic) =>
-      topic.items.map((item, i): ChoiceItem => {
-        const wrong = [1, 3, 5].map((d) => topic.items[(i + d) % topic.items.length]!.faulty);
-        if (new Set([item.corrected, ...wrong]).size !== 4) throw new Error(`gaokao: the sentences offered against ${item.corrected}`);
-        return ["", item.corrected, wrong];
-      }),
-    ),
-  );
-}
-
-/** deviceItems are the sentences of every rhetoric topic, each with its device among three others of its topic. */
-function deviceItems(): readonly ChoiceItem[] {
-  return interleave(
-    drillData.rhetoric.map((topic) => topic.points[0].items.map((item): ChoiceItem => [item.shown, item.right, [...item.wrong]])),
-  );
-}
-
-/** naming is the knowledge point of each rhetoric topic that names a sentence's device, by the sentences it asks about. */
-const naming = new Map(drillData.rhetoric.flatMap((topic) => topic.points[0].items.map((item) => [item.shown, topic.points[0]] as const)));
-const namingOf = (shown: string) => {
-  const p = naming.get(shown);
-  if (!p) throw new Error(`gaokao: no rhetoric item for ${shown}`);
-  return p;
-};
-
 const lastFaulty = lastOf(faultyData.map((d) => d.id));
 const lastRhetoric = lastOf(drillData.rhetoric.map((d) => d.id));
 
-/** languageTopic is the use of language of the paper beyond idioms: faulty sentences and rhetoric, every kind mixed. */
-const languageTopic: TopicDef = {
-  id: "gaokao-language",
-  title: t("Gaokao: Use of Language", "高考：语言文字运用"),
-  summary: t(
-    "Faulty sentences and rhetorical devices of every grade mixed, as the paper asks them: the one sentence without a fault among four, then the device a sentence uses.",
-    "各年级的病句和修辞手法混在一起，按试卷的问法：先在四个句子中选出没有语病的一项，再判断句子用了什么修辞手法。",
-  ),
-  intro: t(
-    "The use of language on the paper asks two things here. First, among four sentences, the one without a fault: 通过这次活动，我们懂得了团结的重要。 is sound, while 通过这次活动，使我们懂得了团结的重要。 has lost its subject, since 通过 … 使 … make 我们 the object of 使. Second, the device a sentence uses: 小溪一路唱着歌 lets a stream sing as a person does, which is 拟人.\n\nThe first knowledge point finds the sentence without a fault, the second names a sentence's device.",
-    "试卷的语言文字运用在这里考两件事。一是在四个句子中选出没有语病的一项：“通过这次活动，我们懂得了团结的重要。”没有语病；“通过这次活动，使我们懂得了团结的重要。”用了“通过……使……”，“我们”成了“使”的宾语，句子缺了主语。二是判断句子用了什么修辞手法：“小溪一路唱着歌”让小溪像人一样唱歌，是拟人。\n\n第一个知识点选出没有语病的句子，第二个判断句子的修辞手法。",
-  ),
-  prerequisites: [lastFaulty, lastRhetoric],
-  encompasses: [],
-  xp: 12,
-  strand: "grammar",
-  practiceOnly: true,
-  knowledgePoints: [
-    point(
-      "gaokao-language-sound",
-      t("The Sentence Without a Fault", "没有语病的一项"),
-      t(
-        "Check each sentence in turn for the six kinds of fault: a wrong word order, a mismatch of parts, a part missing or extra, a mixed structure, a meaning unclear, or a lapse of logic. Find the main parts first, subject, verb and object, and see whether they fit together.\n\nFor example, 秋天的香山是一个观赏红叶的好季节。 Its main parts are 香山是季节, and a hill is not a season: the words do not go together. 秋天是到香山观赏红叶的好季节。 has 秋天是季节, which fits, so it is the sound one.\n\n> **Watch out.** A sentence that sounds smooth can still be faulty. 为了防止今后不再发生类似的事故 reads easily, but 防止 and 不再 are two negatives and wish the accident back: count the negatives, do not trust the ear.",
-        "逐句检查六类语病：语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明、不合逻辑。先找出主干，即主语、谓语和宾语，看它们能不能搭配。\n\n例如：秋天的香山是一个观赏红叶的好季节。主干是“香山是季节”，香山不是季节，搭配不当。“秋天是到香山观赏红叶的好季节。”主干是“秋天是季节”，搭配得当，没有语病。\n\n> **注意。** 读起来顺口的句子也可能有语病。“为了防止今后不再发生类似的事故”很通顺，可“防止”和“不再”两重否定，意思成了希望事故再发生：要数清否定，不能只凭语感。",
-      ),
-      choiceGenerator(
-        t("Which sentence has no fault?", "下列句子中，没有语病的一项是"),
-        soundItems(),
-        (right) => {
-          const { item, note, topic } = sentence(right);
-          return t(
-            `**Step 1: test each sentence for the six kinds of fault.** Find its main parts, then ask whether the parts fit, nothing is missing or extra, the order and logic hold, and it means one thing.\n\n**Step 2: find the one that passes.** ${right} passes: ${note.sound.en}.\n\n**Check.** It is the correction of ${item.faulty} In that sentence ${note.fault.en}. The sound sentence mends just that, and adds no fault of its own.`,
-            `**第一步：逐句检查六类语病。**先找主干，再看搭配是否得当、成分是否残缺或多余、语序和逻辑是否正确、意思是否明确。\n\n**第二步：找出没有语病的句子。**“${right}”没有语病：${note.sound["zh-CN"]}。\n\n**检验。** 它是“${item.faulty}”的正确改法：原句${note.fault["zh-CN"]}，属于${topic.fault["zh-CN"]}。这个句子正好改掉了这个毛病，也没有带来新的毛病。`,
-          );
-        },
-        (wrong) => {
-          const { note, topic } = sentence(wrong);
-          return t(`${wrong} is faulty: ${note.fault.en}.`, `“${wrong}”有语病：${note.fault["zh-CN"]}，属于${topic.fault["zh-CN"]}。`);
-        },
-      ),
-    ),
-    point(
-      "gaokao-language-rhetoric",
-      t("Rhetorical Devices", "修辞手法"),
-      t(
-        "Name a device by what the sentence does, not by a word it contains: a 像 may compare without being a simile, and a question may be asked for its answer or for effect.\n\nFor example, 什么是幸福？幸福就是和家人在一起的每一天。 asks a question and answers it at once: that is 设问. 这么好的机会，我们怎么能错过呢？ asks and gives no answer, because it means 不能错过: that is 反问.\n\n> **Watch out.** 拟人 and 比喻 can both speak of a thing as something else. 小溪一路唱着歌 makes the stream act as a person, so it is 拟人; 荷叶圆圆的，像一把把绿色的小伞 likens the leaves to another kind of thing, so it is 比喻.",
-        "按句子实际的作用判断修辞手法，而不是只看某个词：有“像”字不一定是比喻，问句可能是设问，也可能是反问。\n\n例如：“什么是幸福？幸福就是和家人在一起的每一天。”先问后答，是设问；“这么好的机会，我们怎么能错过呢？”问而不答，意思是“不能错过”，是反问。\n\n> **注意。** 拟人和比喻都会把事物说成别的样子。“小溪一路唱着歌”让小溪像人一样做事，是拟人；“荷叶圆圆的，像一把把绿色的小伞”把荷叶比作另一种事物，是比喻。",
-      ),
-      choiceGenerator(
-        t("Which rhetorical device does this sentence use?", "这个句子用了什么修辞手法？"),
-        deviceItems(),
-        (right, shown) => namingOf(shown).why(right, shown),
-        (wrong, right, shown) => namingOf(shown).whyNot!(wrong, right, shown),
-      ),
-    ),
-  ],
-};
+/** languageTopic is the use of language of the paper beyond idioms, after the last faulty-sentence and rhetoric topics. */
+const languageTopic = languageChoiceTopic([lastFaulty, lastRhetoric]);
 
 /** modernReading are the topics of the reading of modern texts and classical poems: informational, literary, then poems, each with its short answers. */
 const modernReading = [
@@ -407,43 +184,7 @@ const modernReading = [
 
 /** gaokaoTopics are the exam topics of the Gaokao course, all practice-only. */
 export const gaokaoTopics: readonly TopicDef[] = [
-  {
-    id: "gaokao-idioms",
-    title: t("Gaokao: Idioms in Context", "高考：成语辨析"),
-    summary: t(
-      "The idioms of grades 7 to 11 mixed, as the paper asks them: the idiom of a meaning, then the idiom a sentence needs, each among four of its set.",
-      "七至十一年级的成语混在一起，按试卷的问法：先按意思选成语，再选句子需要的成语，每次在同一组的四个成语中选。",
-    ),
-    intro: t(
-      `The paper asks about idioms two ways: by meaning, and in a sentence. Take **${firstIdiom.text}** (${firstIdiom.pinyin}): it means ${firstIdiom.meaning.en}, and it fills ${firstIdiom.sentences[1]} ${gapClue(firstIdiom.text).en}\n\nThe first knowledge point names the idiom of a meaning, the second the idiom a sentence needs, among four of the same set; these are the idioms of grades 7 to 11.`,
-      `试卷考成语有两种问法：按意思选，在句子里选。比如“**${firstIdiom.text}**”（${firstIdiom.pinyin}）：意思是${firstIdiom.meaning["zh-CN"]}；${zhQuote(firstIdiom.sentences[1])}要填它，因为${gapClue(firstIdiom.text)["zh-CN"]}。\n\n第一个知识点按意思选成语，第二个选句子需要的成语，都在同一组的四个成语中选；成语来自七至十一年级。`,
-    ),
-    prerequisites: [lastIdioms],
-    encompasses: [],
-    xp: 12,
-    strand: "words",
-    practiceOnly: true,
-    knowledgePoints: [
-      point(
-        "gaokao-idioms-meaning",
-        t("By Meaning", "按意思选成语"),
-        t(
-          `Many idioms the paper asks about do not mean what their characters suggest. Recall the story or the sense behind each one, not its characters alone. Take ${firstIdiom.text}: it means ${firstIdiom.meaning.en}, as in ${put(firstIdiom.sentences[0], firstIdiom.text)}\n\n> **Watch out.** ${lateIdiom.text} looks as if it said "hardly satisfying", but it means ${lateIdiom.meaning.en}: ${put(lateIdiom.sentences[1], lateIdiom.text)} Go by the meaning you have learned, not by the characters.`,
-          `试卷考的很多成语，意思并不是字面上的意思。要想起每个成语背后的出处或含义，而不只看字面。比如“${firstIdiom.text}”，意思是${firstIdiom.meaning["zh-CN"]}：${put(firstIdiom.sentences[0], firstIdiom.text)}\n\n> **注意。** “${lateIdiom.text}”看上去像“很难让人满意”，意思却是${lateIdiom.meaning["zh-CN"]}：${put(lateIdiom.sentences[1], lateIdiom.text)}要按学过的意思选，不能望文生义。`,
-        ),
-        choiceGenerator(t("Which idiom has this meaning?", "哪个成语是这个意思？"), idiomItems(false), idiomWhy, idiomWhyNot),
-      ),
-      point(
-        "gaokao-idioms-sentence",
-        t("In a Sentence", "在句子里选成语"),
-        t(
-          `Find the clue in the sentence, then check three things in turn: whether the idiom's meaning fits, whether its feeling, praise or blame, fits, and whether it fits the thing it describes. Take ${firstIdiom.sentences[1]} ${gapClue(firstIdiom.text).en} So it needs ${firstIdiom.text}: ${put(firstIdiom.sentences[1], firstIdiom.text)}\n\n> **Watch out.** ${firstMisfit.text} may sound fine there, but it means "${firstMisfit.meaning.en}". ${gapClue(firstIdiom.text).en} Match the clue, not the sound.`,
-          `先找出句子里的线索，再依次检查三点：意思是否对得上，感情色彩（褒义还是贬义）是否对得上，适用的对象是否对得上。比如${zhQuote(firstIdiom.sentences[1])}：${gapClue(firstIdiom.text)["zh-CN"]}，所以填“${firstIdiom.text}”：${put(firstIdiom.sentences[1], firstIdiom.text)}\n\n> **注意。** 填“${firstMisfit.text}”读起来也许顺口，可是${gapClue(firstIdiom.text)["zh-CN"]}，而“${firstMisfit.text}”的意思是${firstMisfit.meaning["zh-CN"]}，对不上。要对线索，不能只凭语感。`,
-        ),
-        choiceGenerator(t("Which idiom fills the gap?", "横线处填哪个成语？"), idiomItems(true), gapWhy, gapWhyNot),
-      ),
-    ],
-  },
+  idiomTopic(lastIdioms),
   {
     id: "gaokao-recitation",
     title: t("Gaokao: Lines from Their Meaning", "高考：情景式默写"),
@@ -476,12 +217,12 @@ export const gaokaoTopics: readonly TopicDef[] = [
     id: "gaokao-classical-words",
     title: t("Gaokao: Words of Classical Chinese", "高考：文言字词"),
     summary: t(
-      "The content and function words of classical Chinese from grade 5 to senior school mixed: the meaning or use of a character in a sentence, first of texts before senior school, then of senior ones.",
-      "从五年级到高中的文言实词和虚词混在一起：一个字在句中的意思或用法，先是高中以前的篇目，再是高中的篇目。",
+      "Content and function words of classical Chinese in sentences not met before: the meaning or use of a character among four options, first in fables and anecdotes, then in the histories the paper draws its passage from.",
+      "前面没有读过的句子里的文言实词和虚词：在四个选项中选出一个字在句中的意思或用法，先是寓言和轶事，再是试卷选文常出自的史书。",
     ),
     intro: t(
-      "The paper asks about classical words in its passage of classical prose, and the passage may be any text: what it tests is whether the work of the drills has become a habit. In this topic the drills of grades 5 to 11 come back mixed, content words and function words together, and nothing marks which drill a sentence is from.\n\nTake 冀复得兔 (复). Nothing says whether 复 is a content word or a function word; the sentence decides. 复 stands before the verb 得, so it says how the getting happens: again, 再. Put back, 希望再得到兔子 reads smoothly. Each item asks the same two questions: what the character does in its sentence, and whether the whole sentence, put back into modern Chinese, then says something sensible.",
-      "高考在文言文阅读里考文言字词，选文可以是任何一篇：考的是练习中的方法有没有变成习惯。这个主题把五到十一年级的练习混在一起出现，实词和虚词放在一起，也不标明句子来自哪个练习。\n\n比如“冀复得兔”（复）。题目不会告诉你“复”是实词还是虚词，要由句子来定。“复”在动词“得”前面，说的是怎样得到：再一次。代回去，“希望再得到兔子”，句子通顺。每道题都问同样两个问题：这个字在句中起什么作用；把整句译回现代汉语，意思讲不讲得通。",
+      "The paper asks about classical words in its passage of classical prose, a passage the learner has not read: what it tests is whether the method of the drills has become a habit. The sentences here are new, from fables, anecdotes and the histories, and nothing marks whether a character is a content word or a function word.\n\nTake 有一人欲依附，歆辄难之 (辄). 辄 stands before the verb 难, so it says how Hua Xin objects: at once, 就、立即. Put back, 华歆立即表示为难 reads smoothly, while 总是, the meaning the word has in most texts, does not fit one man's single request. Each item asks the same two questions: what the character does in its sentence, and whether the whole sentence, put back into modern Chinese, then says something sensible.",
+      "高考在文言文阅读里考文言字词，选文是没有读过的：考的是练习中的方法有没有变成习惯。这里的句子都是新的，出自寓言、轶事和史书，也不标明一个字是实词还是虚词。\n\n比如“有一人欲依附，歆辄难之”（辄）。“辄”在动词“难”前面，说的是华歆怎样表示为难：立即，就。代回去，“华歆立即表示为难”，句子通顺；“辄”在许多文章里是“总是”，可这里只是一个人一次请求，“总是”讲不通。每道题都问同样两个问题：这个字在句中起什么作用；把整句译回现代汉语，意思讲不讲得通。",
     ),
     prerequisites: [lastDrill],
     encompasses: [],
@@ -491,21 +232,21 @@ export const gaokaoTopics: readonly TopicDef[] = [
     knowledgePoints: [
       point(
         "gaokao-classical-words-junior",
-        t("Before Senior School", "高中以前的篇目"),
+        t("Fables and Anecdotes", "寓言和轶事"),
         t(
-          "These are the sentences of the drills of grades 5 to 9, now mixed: a content word's meaning and a function word's usage come in any order, so first ask which the question wants, then work it as the drill did. Take 孔君平诣其父 (诣): it is a content word, and the sentence needs what a guest does at a house, so 诣 is 拜访; put back, 孔君平去拜访孩子的父亲 reads smoothly.\n\n> **Watch out.** The options mix meanings and usages, and one of them is usually the character's meaning in a word of today. Choose by putting each back into the whole sentence, not by which looks familiar.",
-          "这里是五到九年级练习过的句子，混在一起出现：实词的意思和虚词的用法顺序不定，所以先看题目问的是哪一种，再像练习时那样去做。比如“孔君平诣其父”（诣）：这是实词，句子需要的是客人登门做的事，所以“诣”是拜访；代回去，“孔君平去拜访孩子的父亲”，句子通顺。\n\n> **注意。** 选项里有意思也有用法，其中往往有一个是这个字在今天的词语里的意思。要把每个选项代回整句来选，不能看哪个眼熟。",
+          "These sentences come from fables and anecdotes, at the level of the texts before senior school, but none of them has been read before: a content word's meaning and a function word's usage come in any order, so first ask which the question wants, then work it as the drills did. Take 人有卖骏马者，比三旦立市 (比): it stands before 三旦, three mornings, so it says how the mornings come: one after another, 接连; put back, 接连三个早晨站在集市上 reads smoothly.\n\n> **Watch out.** The options mix meanings and usages, and one of them is usually the character's meaning in a word of today, as 比较 for 比. Choose by putting each back into the whole sentence, not by which looks familiar.",
+          "这些句子出自寓言和轶事，程度和高中以前的篇目相当，但都没有读过：实词的意思和虚词的用法顺序不定，所以先看题目问的是哪一种，再像练习时那样去做。比如“人有卖骏马者，比三旦立市”（比）：“比”在“三旦”前面，说的是三个早晨怎样到来：一个接一个，是接连；代回去，“接连三个早晨站在集市上”，句子通顺。\n\n> **注意。** 选项里有意思也有用法，其中往往有一个是这个字在今天的词语里的意思，比如把“比”当作“比较”。要把每个选项代回整句来选，不能看哪个眼熟。",
         ),
-        examChoice(t("What is the character in brackets here?", "括号里的字在句中是什么意思或用法？"), junior),
+        examChoice(t("What is the character in brackets here?", "括号里的字在句中是什么意思或用法？"), juniorClassical),
       ),
       point(
         "gaokao-classical-words-senior",
-        t("Senior Texts", "高中篇目"),
+        t("The Histories", "史书"),
         t(
-          "A character of the senior texts often has several meanings and uses. Check each against its place in the sentence: what comes before and after it, and whether it acts as a noun, a verb or a function word. Take 因宾客至蔺相如门谢罪 (因): after 因 comes a person, 宾客, and then the action 至, so Lian Po goes through the guests, and 因 is 凭借、通过.\n\n> **Watch out.** A function word of the senior texts is seldom what it is in modern Chinese: 因 is not 因为 here, nor 所以 a word of result. Decide by where the word stands, never by the modern word it resembles.",
-          "高中篇目里的一个字常有好几个意思和用法。拿每一个放回句子里检查：看它前后是什么，它在句中作名词、动词还是虚词。比如“因宾客至蔺相如门谢罪”（因）：“因”后面是人“宾客”，再接动作“至”，廉颇是经由宾客引领去的，所以“因”是凭借、通过。\n\n> **注意。** 高中篇目里的虚词，很少是它在现代汉语里的意思：这里的“因”不是“因为”，“所以”也不表示结果。要看这个字在句中的位置来判断，不能看它像今天的哪个词。",
+          "The paper's passage is a life from the histories, and a character there often has several meanings and uses. Check each against its place in the sentence: what comes before and after it, and whether it acts as a noun, a verb or a function word. Take 泣而辞母，去之应天府 (去): after 去 comes 之应天府, going to Yingtian, so 去 is what he does to his home, 离开, and the going is said by 之.\n\n> **Watch out.** A word of the histories is seldom what it is in modern Chinese: 去 is not 前往 here, nor 谢 always 感谢. Decide by where the word stands, never by the modern word it resembles.",
+          "试卷的选文是史书里的人物传记，其中一个字常有好几个意思和用法。拿每一个放回句子里检查：看它前后是什么，它在句中作名词、动词还是虚词。比如“泣而辞母，去之应天府”（去）：“去”后面是“之应天府”，到应天府去，前往已经由“之”说出，所以“去”是离开家，是离开。\n\n> **注意。** 史书里的字，很少是它在现代汉语里的意思：这里的“去”不是“前往”，“谢”也不都是“感谢”。要看这个字在句中的位置来判断，不能看它像今天的哪个词。",
         ),
-        examChoice(t("What is the character in brackets here?", "括号里的字在句中是什么意思或用法？"), senior),
+        examChoice(t("What is the character in brackets here?", "括号里的字在句中是什么意思或用法？"), seniorClassical),
       ),
     ],
   },
@@ -521,8 +262,8 @@ export function gaokaoCourse(required: CourseDef, selective: CourseDef): CourseD
     id: "chinese-gaokao",
     title: t("Gaokao Chinese", "高考语文"),
     description: t(
-      "Practice for the Chinese paper of China's university entrance examination, whose basis is level 4 of the senior standard's academic quality: the units of the required and selective required courses, then idioms in context, lines of recited texts from their meaning, the words of classical Chinese, faulty sentences and rhetorical devices, gaps filled and sentences rewritten, judged by a model, with grades 7 to 11 mixed as the paper mixes them, the reading of informational and literary texts and of classical poems, with short answers judged by a model, and the essay, also judged. It teaches nothing new: its own topics start with practice. In Chinese.",
-      "高考语文的练习，依据高中课标学业质量水平 4：必修和选择性必修课程的单元，然后是成语辨析、情景式默写、文言字词、病句和修辞手法、由 AI 评判的语段补写和句子改写，七至十一年级的内容像试卷一样混在一起，信息类和文学类文本阅读以及古代诗歌阅读（简答由 AI 评判），以及同样由 AI 评判的作文。本课程不教新知识：它自己的主题一开始就是练习。用中文讲解。",
+      "Practice for the Chinese paper of China's university entrance examination, whose basis is level 4 of the senior standard's academic quality: the units of the required and selective required courses, then idioms in context, lines of recited texts from their meaning, the words of classical Chinese, faulty sentences and rhetorical devices, gaps filled and sentences rewritten, judged by a model, at the level of the paper and on items no lower course asks, the reading of informational and literary texts and of classical poems, with short answers judged by a model, and the essay, also judged. It teaches nothing new: its own topics start with practice. In Chinese.",
+      "高考语文的练习，依据高中课标学业质量水平 4：必修和选择性必修课程的单元，然后是成语辨析、情景式默写、文言字词、病句和修辞手法、由 AI 评判的语段补写和句子改写，达到试卷水平，题目都没有在更低的课程中出现过，信息类和文学类文本阅读以及古代诗歌阅读（简答由 AI 评判），以及同样由 AI 评判的作文。本课程不教新知识：它自己的主题一开始就是练习。用中文讲解。",
     ),
     group: examGroup,
     explanationLocale: "zh-CN",
