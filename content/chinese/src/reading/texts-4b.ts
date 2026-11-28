@@ -273,6 +273,280 @@ export const FEELINGS_4 = `
 ≈ 大家都喜欢桂花的香 | 同学们都爱到桂花树下站一站，深深地吸一口气 | 一走进校门，就闻到一阵阵香味
 - 大家刚刚跑步跑累了，喘不过气 ~unsaid
 - 树下的空气不好 ~opposite
+
+# 搬家那天
+搬家那天，屋子里的东西都装进了纸箱，墙上空空的，只剩下我小时候画的一道道身高线。我用手摸着那些线，最下面的一道还不到桌子高。邻居张奶奶站在门口，往我手里塞了一包糖，说：“到了新家，常回来看看。”车开动了，我趴在车窗上往后看，张奶奶一直在挥手，越来越小，最后看不见了。我的眼睛湿了。
+?1 搬家时，作者的心情怎样？ | How did the writer feel on moving day?
+≈ 舍不得离开老房子和邻居 | 我用手摸着那些线 | 我趴在车窗上往后看 | 我的眼睛湿了
+- 很高兴，盼着快点走 ~opposite
+- 一点儿也不在乎 ~opposite
+?1 “我用手摸着那些线”，表现了作者怎样的心情？ | What does touching the height marks show?
+≈ 怀念在老房子里长大的日子 | 我用手摸着那些线，最下面的一道还不到桌子高 | 只剩下我小时候画的一道道身高线
+- 想把线擦掉 ~unsaid
+- 想量一量自己现在多高 ~literal
+?1 张奶奶对作者怎么样？ | How did Granny Zhang treat the writer?
+≈ 很疼爱，舍不得作者走 | 往我手里塞了一包糖 | 到了新家，常回来看看 | 张奶奶一直在挥手
+- 不喜欢作者 ~opposite
+- 很生作者的气 ~unsaid
+?2 哪句话最能表现作者离开时的心情？ | Which words best show the writer's feeling at parting?
+= 我的眼睛湿了 | 我的眼睛湿了
+- 屋子里的东西都装进了纸箱 ~plain
+- 车开动了 ~plain
+?2 哪句话写出了张奶奶的不舍？ | Which words show Granny Zhang's reluctance?
+= 张奶奶一直在挥手 | 张奶奶一直在挥手
+- 邻居张奶奶站在门口 ~plain
+- 往我手里塞了一包糖 ~plain
+?2 “越来越小，最后看不见了”写出了什么？ | What does "smaller and smaller till gone" convey?
+≈ 车越开越远，作者一直望着，心里很不舍 | 我趴在车窗上往后看 | 越来越小，最后看不见了
+- 张奶奶的身子变小了 ~literal
+- 作者不想再看了 ~opposite
+
+# 等我的那盏灯
+我上补习班，每天回家都很晚。走到楼下，我总会抬头看一看，五楼的窗户总亮着一盏灯。那是妈妈在等我。有一天，我回家时那盏灯没亮，我的心一下子提了起来，三步并作两步跑上楼。推开门，原来是灯泡坏了，妈妈坐在黑暗里，手边放着一碗还热着的汤。我端起汤，喝着喝着，眼泪就掉了下来。
+?1 看到五楼的灯亮着，作者心里怎么样？ | How does the lit window make the writer feel?
+≈ 很温暖，知道妈妈在等自己 | 五楼的窗户总亮着一盏灯 | 那是妈妈在等我
+- 很害怕 ~opposite
+- 很生气 ~unsaid
+?1 灯没亮的时候，作者心情怎样？ | How did the writer feel when the light was out?
+= 很紧张，很担心 | 我的心一下子提了起来
+- 很高兴 ~opposite
+- 一点儿也不在意 ~opposite
+?1 喝汤的时候作者为什么掉眼泪？ | Why did the writer cry over the soup?
+≈ 被妈妈的爱感动了 | 妈妈坐在黑暗里，手边放着一碗还热着的汤 | 喝着喝着，眼泪就掉了下来
+- 汤太烫了 ~literal
+- 汤不好喝 ~unsaid
+?2 哪句话最能表现作者看到灯没亮时的心情？ | Which words best show the writer's alarm?
+= 我的心一下子提了起来 | 我的心一下子提了起来
+- 我上补习班，每天回家都很晚 ~plain
+- 原来是灯泡坏了 ~plain
+?2 “三步并作两步跑上楼”表现了作者怎样的心情？ | What does taking the stairs two at a time show?
+= 着急，担心妈妈 | 三步并作两步跑上楼
+- 想快点吃饭 ~unsaid
+- 在跟妈妈比赛 ~literal
+?2 哪句话写出了妈妈对作者的关心？ | Which words show Mother's care?
+= 手边放着一碗还热着的汤 | 手边放着一碗还热着的汤
+- 推开门 ~plain
+- 走到楼下 ~plain
+
+# 我的小鸟飞走了
+我养了一只小鸟，它每天早上在笼子里唱歌，叫我起床。一天，我给它喂水的时候忘了关笼门，它一下子飞了出去，停在窗外的树上。我站在窗口叫它，它看了我一眼，扑扑翅膀，飞向了蓝蓝的天空。我难过了好几天。后来，爸爸说：“小鸟本来就是属于天空的。”我想了想，又觉得它现在一定很快乐。
+?1 小鸟飞走以后，作者的心情怎样？ | How did the writer feel when the bird flew off?
+= 很难过 | 我难过了好几天
+- 很高兴 ~opposite
+- 很生气 ~unsaid
+?1 听了爸爸的话，作者的心情有什么变化？ | How did Father's words change the writer's feelings?
+≈ 从难过变得想开了，为小鸟高兴 | 我难过了好几天 | 又觉得它现在一定很快乐
+- 从高兴变得难过 ~opposite
+- 一直很难过 ~opposite
+?1 作者为什么那么喜欢这只小鸟？ | Why did the writer love the bird so?
+≈ 它每天唱歌叫作者起床，陪着作者 | 它每天早上在笼子里唱歌，叫我起床
+% 文中写小鸟每天早上唱歌叫作者起床，说明它天天陪着作者，作者和它有了感情。 | The bird sang every morning to wake the writer, so it kept the writer company and the two grew close.
+- 它很贵 ~unsaid
+- 它会说话 ~unsaid
+?2 哪句话最能表现作者想通了以后的心情？ | Which words best show the writer at peace?
+= 又觉得它现在一定很快乐 | 又觉得它现在一定很快乐
+- 我养了一只小鸟 ~plain
+- 停在窗外的树上 ~plain
+?2 “它看了我一眼”写出了作者怎样的感受？ | What does "it glanced at me" convey?
+≈ 作者觉得小鸟也舍不得自己 | 它看了我一眼 | 我站在窗口叫它
+- 小鸟眼睛不好 ~literal
+- 小鸟很讨厌作者 ~opposite
+?2 哪句话写出了小鸟飞走时作者的急切？ | Which words show the writer's urgency?
+= 我站在窗口叫它 | 我站在窗口叫它
+- 它一下子飞了出去 ~plain
+- 我给它喂水的时候忘了关笼门 ~plain
+
+# 拿到奖状的那天
+期末，我第一次拿到了“三好学生”的奖状。放学的路上，我把奖状抱在怀里，走得飞快，好像脚下踩着风。路过小卖部，我都忘了停下来买冰棍。一进门，我就大喊：“妈妈，你看！”妈妈接过奖状，看了又看，把它贴在了墙上最显眼的地方。那天晚上，我躺在床上，一次又一次地转过头去看那张奖状，好久才睡着。
+?1 拿到奖状，作者的心情怎样？ | How did the writer feel with the certificate?
+= 非常高兴、激动 | 好像脚下踩着风 | 一进门，我就大喊
+- 很难过 ~opposite
+- 很平静，一点儿也不激动 ~opposite
+?1 “都忘了停下来买冰棍”说明了什么？ | What does forgetting the ice lolly show?
+≈ 作者急着回家报喜，心思全在奖状上 | 路过小卖部，我都忘了停下来买冰棍 | 走得飞快
+- 作者没有钱 ~unsaid
+- 小卖部关门了 ~unsaid
+?1 妈妈看到奖状时的心情怎样？ | How did Mother feel seeing it?
+≈ 很高兴，为作者骄傲 | 妈妈接过奖状，看了又看 | 把它贴在了墙上最显眼的地方
+- 很失望 ~opposite
+- 一点儿也不在意 ~opposite
+?2 哪句话最能表现作者走在路上时的心情？ | Which words best show the writer's mood on the way?
+= 好像脚下踩着风 | 好像脚下踩着风
+- 期末，我第一次拿到了“三好学生”的奖状 ~plain
+- 路过小卖部 ~plain
+?2 “一次又一次地转过头去看那张奖状”表现了什么？ | What does turning to look again and again show?
+≈ 作者兴奋得睡不着，心里一直想着奖状 | 一次又一次地转过头去看那张奖状 | 好久才睡着
+- 奖状掉下来了 ~unsaid
+- 作者看不清楚奖状 ~literal
+?2 哪句话写出了妈妈的骄傲？ | Which words show Mother's pride?
+= 把它贴在了墙上最显眼的地方 | 把它贴在了墙上最显眼的地方
+- 我躺在床上 ~plain
+- 放学的路上 ~plain
+
+# 雨中的等候
+那天下大雨，我站在教学楼门口，看着同学们一个一个被家长接走。天越来越黑，门口只剩下我一个人。我的心像外面的天一样，阴沉沉的。忽然，雨里跑来一个熟悉的身影，是爸爸！他浑身湿透了，手里的伞却紧紧地举在我的头顶上。我拉着爸爸的手，觉得雨声都变得好听了。
+?1 门口只剩下作者一个人时，作者心情怎样？ | How did the writer feel left alone?
+≈ 很着急，很失落 | 门口只剩下我一个人 | 我的心像外面的天一样，阴沉沉的
+- 很开心 ~opposite
+- 很得意 ~unsaid
+?1 看到爸爸时，作者的心情有什么变化？ | How did the writer's mood change seeing Father?
+≈ 从失落变得高兴、温暖 | 阴沉沉的 | 觉得雨声都变得好听了
+- 从高兴变得难过 ~opposite
+- 一直很难过 ~opposite
+?1 爸爸“浑身湿透了”，伞却举在作者头顶上，说明了什么？ | What does soaked Father holding the umbrella over the writer show?
+≈ 爸爸宁可自己淋雨，也要护着孩子 | 他浑身湿透了，手里的伞却紧紧地举在我的头顶上
+% 爸爸自己全身湿透，伞却一直举在孩子头上，说明他只顾着孩子，不顾自己。 | Father is soaked through yet keeps the umbrella over the child: he minds only the child.
+- 爸爸的伞太小 ~unsaid
+- 爸爸喜欢淋雨 ~unsaid
+?2 哪句话最能表现作者等候时的心情？ | Which words best show the writer's mood waiting?
+= 我的心像外面的天一样，阴沉沉的 | 我的心像外面的天一样，阴沉沉的
+- 那天下大雨 ~plain
+- 看着同学们一个一个被家长接走 ~plain
+?2 “觉得雨声都变得好听了”表达了作者怎样的心情？ | What does "even the rain sounded sweet" express?
+= 见到爸爸以后很高兴 | 觉得雨声都变得好听了
+- 雨下小了 ~literal
+- 作者喜欢听音乐 ~unsaid
+?2 哪句话写出了爸爸对作者的爱？ | Which words show Father's love?
+= 手里的伞却紧紧地举在我的头顶上 | 手里的伞却紧紧地举在我的头顶上
+- 天越来越黑 ~plain
+- 忽然，雨里跑来一个熟悉的身影 ~plain
+
+# 打碎的花瓶
+我在客厅里踢球，一不小心把妈妈最喜欢的花瓶打碎了。我呆呆地站着，心怦怦直跳，手心里全是汗。我想把碎片藏起来，可是手伸出去又缩了回来。妈妈下班回家，我低着头，小声说：“妈妈，花瓶是我打碎的。”妈妈愣了一下，摸摸我的头：“你能说真话，比花瓶重要多了。”我抬起头，心里的石头一下子落了地。
+?1 打碎花瓶以后，作者的心情怎样？ | How did the writer feel after breaking the vase?
+= 很害怕，很紧张 | 心怦怦直跳，手心里全是汗
+- 很高兴 ~opposite
+- 一点儿也不在乎 ~opposite
+?1 “手伸出去又缩了回来”说明作者心里怎么样？ | What does the hand reaching out and drawing back show?
+≈ 作者心里很矛盾，想藏又觉得不该藏 | 我想把碎片藏起来，可是手伸出去又缩了回来
+% 作者想藏碎片，手却缩了回来，说明他心里想着藏，又觉得这样做不对，拿不定主意。 | The writer wants to hide the pieces but pulls back: torn between hiding them and knowing it is wrong.
+- 碎片太烫了 ~literal
+- 作者的手受伤了 ~unsaid
+?1 听了妈妈的话，作者的心情怎样？ | How did the writer feel at Mother's words?
+= 一下子轻松了 | 心里的石头一下子落了地
+- 更害怕了 ~opposite
+- 很生气 ~unsaid
+?2 哪句话最能表现作者打碎花瓶后的紧张？ | Which words best show the writer's fright?
+= 心怦怦直跳，手心里全是汗 | 心怦怦直跳，手心里全是汗
+- 我在客厅里踢球 ~plain
+- 妈妈下班回家 ~plain
+?2 “心里的石头一下子落了地”是什么意思？ | What does "the stone in my heart dropped" mean?
+= 心里不再担心，放松了 | 心里的石头一下子落了地
+- 作者吃了一块石头 ~literal
+- 作者心里很重 ~opposite
+?2 哪句话写出了作者说真话时的不安？ | Which words show the writer uneasy owning up?
+= 我低着头，小声说 | 我低着头，小声说
+- 我抬起头 ~plain
+- 把妈妈最喜欢的花瓶打碎了 ~plain
+
+# 冬夜的烤红薯
+冬天的晚上，北风呼呼地刮。放学路过街口，一股香味飘了过来，是卖烤红薯的老爷爷。我用零花钱买了一个，捧在手里，热乎乎的。剥开皮，金黄的红薯冒着热气，咬一口，又软又甜。我想起了奶奶，她最爱吃烤红薯了，就又买了一个，揣进怀里，一路小跑回家。奶奶接过红薯，笑得满脸都是皱纹。
+?1 捧着烤红薯，作者感觉怎么样？ | How did holding the potato feel?
+= 热乎乎的，很温暖 | 捧在手里，热乎乎的
+- 冰冰的 ~opposite
+- 很难受 ~unsaid
+?1 作者为什么又买了一个红薯？ | Why buy a second one?
+= 想起奶奶爱吃，要带给奶奶 | 我想起了奶奶，她最爱吃烤红薯了，就又买了一个
+- 自己没吃饱 ~unsaid
+- 老爷爷送的 ~unsaid
+?1 奶奶接过红薯时，心情怎样？ | How did Grandma feel taking it?
+= 非常高兴 | 奶奶接过红薯，笑得满脸都是皱纹
+- 很难过 ~opposite
+- 很生气 ~opposite
+?2 哪句话最能表现作者对奶奶的关心？ | Which words best show the writer's care for Grandma?
+= 揣进怀里，一路小跑回家 | 揣进怀里，一路小跑回家
+- 冬天的晚上，北风呼呼地刮 ~plain
+- 我用零花钱买了一个 ~plain
+?2 “揣进怀里”是为了什么？ | Why tuck it inside the coat?
+≈ 让红薯保持热乎，给奶奶吃热的 | 揣进怀里，一路小跑回家 | 北风呼呼地刮
+- 怕别人看见 ~unsaid
+- 想自己偷偷吃 ~opposite
+?2 哪句话写出了奶奶的高兴？ | Which words show Grandma's delight?
+= 笑得满脸都是皱纹 | 笑得满脸都是皱纹
+- 是卖烤红薯的老爷爷 ~plain
+- 剥开皮 ~plain
+
+# 一个人在家
+爸爸妈妈有事出门了，我第一次一个人在家过夜。天黑了，屋子里静悄悄的，连钟的滴答声都听得清清楚楚。窗外的树影在墙上晃来晃去，我把被子拉过了头顶。忽然，门响了一下，我吓得一动也不敢动。原来是风吹动了门。我打开所有的灯，抱着小熊，给自己唱起了歌，唱着唱着，就睡着了。
+?1 一个人在家过夜，作者的心情怎样？ | How did the writer feel alone overnight?
+= 很害怕 | 我吓得一动也不敢动
+- 很开心 ~opposite
+- 很得意 ~unsaid
+?1 “连钟的滴答声都听得清清楚楚”说明了什么？ | What does hearing the clock tick show?
+≈ 屋子里特别安静，作者很紧张 | 屋子里静悄悄的，连钟的滴答声都听得清清楚楚
+% 连小小的钟声都听得清清楚楚，说明屋子里静极了，作者也正竖着耳朵听，心里很紧张。 | Even the tick is clear: the house is utterly still and the writer is straining to listen, tense.
+- 钟坏了 ~unsaid
+- 作者的耳朵很好 ~literal
+?1 作者是怎样让自己不害怕的？ | How did the writer calm down?
+= 打开所有的灯，抱着小熊唱歌 | 我打开所有的灯，抱着小熊，给自己唱起了歌
+- 给爸爸妈妈打电话 ~unsaid
+- 跑到邻居家去 ~unsaid
+?2 哪句话最能表现作者听到门响时的害怕？ | Which words best show the writer's fright at the door?
+= 我吓得一动也不敢动 | 我吓得一动也不敢动
+- 爸爸妈妈有事出门了 ~plain
+- 原来是风吹动了门 ~plain
+?2 “我把被子拉过了头顶”表现了作者怎样的心情？ | What does pulling the quilt over the head show?
+= 害怕，想躲起来 | 我把被子拉过了头顶
+- 太冷了 ~literal
+- 想睡觉了 ~unsaid
+?2 哪句话写出了作者后来不再那么害怕？ | Which words show the fear easing?
+= 唱着唱着，就睡着了 | 唱着唱着，就睡着了
+- 天黑了 ~plain
+- 窗外的树影在墙上晃来晃去 ~plain
+
+# 输了的棋
+我和爷爷下棋，一连输了三盘。我气得把棋子一推，说：“不下了！”爷爷没有生气，把棋子一个一个摆好，笑着说：“输了不要紧，你看看是哪一步走错了。”我红着脸坐回来，爷爷陪着我一步一步地往回走。第四盘，我赢了。我知道是爷爷让着我，可是心里还是很高兴，因为我学会了怎么走那一步。
+?1 一连输了三盘，作者的心情怎样？ | How did the writer feel after three losses?
+= 很生气 | 我气得把棋子一推
+- 很高兴 ~opposite
+- 很平静 ~opposite
+?1 作者为什么“红着脸坐回来”？ | Why did the writer sit back down, red-faced?
+≈ 为自己发脾气感到不好意思 | 我气得把棋子一推 | 我红着脸坐回来
+- 天气太热了 ~literal
+- 爷爷骂了作者 ~opposite
+?1 赢了第四盘，作者为什么还是很高兴？ | Why was the writer glad though Grandpa let him win?
+= 学会了怎么走那一步 | 因为我学会了怎么走那一步
+- 赢了爷爷很得意 ~unsaid
+- 爷爷给了奖励 ~unsaid
+?2 哪句话最能表现作者输棋时的心情？ | Which words best show the writer's mood in defeat?
+= 我气得把棋子一推，说：“不下了！” | 我气得把棋子一推，说：“不下了！”
+- 我和爷爷下棋 ~plain
+- 第四盘，我赢了 ~plain
+?2 哪句话写出了爷爷的耐心？ | Which words show Grandpa's patience?
+= 把棋子一个一个摆好，笑着说 | 把棋子一个一个摆好，笑着说
+- 一连输了三盘 ~plain
+- 我知道是爷爷让着我 ~plain
+?2 “我知道是爷爷让着我”说明作者怎么样？ | What does "I knew Grandpa let me win" show?
+≈ 作者明白爷爷的用心，心里很感激 | 我知道是爷爷让着我 | 可是心里还是很高兴
+- 作者很生爷爷的气 ~opposite
+- 作者觉得自己下得最好 ~opposite
+
+# 运动会上的掌声
+运动会上，我参加八百米跑。跑到第二圈，我的腿像灌了铅一样重，别的同学一个个超过了我。我想停下来，可是看台上传来了同学们的喊声：“加油！加油！”我咬着牙，一步一步往前跑。我是最后一个到终点的，可是全班同学都站起来为我鼓掌。那一刻，我觉得自己像得了第一名。
+?1 跑到第二圈时，作者感觉怎样？ | How did the writer feel on the second lap?
+= 很累，腿很重 | 我的腿像灌了铅一样重
+- 很轻松 ~opposite
+- 跑得最快 ~opposite
+?1 听到同学们的喊声，作者是怎么做的？ | What did the writer do hearing the cheers?
+= 咬着牙，一步一步往前跑 | 我咬着牙，一步一步往前跑
+- 停了下来 ~opposite
+- 走回了看台 ~unsaid
+?1 最后到终点时，作者的心情怎样？ | How did the writer feel at the finish?
+≈ 很感动，很自豪 | 全班同学都站起来为我鼓掌 | 我觉得自己像得了第一名
+- 很难过，觉得丢脸 ~opposite
+- 很生气 ~unsaid
+?2 哪句话最能表现作者跑步时的累？ | Which words best show the writer's exhaustion?
+= 我的腿像灌了铅一样重 | 我的腿像灌了铅一样重
+- 运动会上，我参加八百米跑 ~plain
+- 我是最后一个到终点的 ~plain
+?2 “我觉得自己像得了第一名”是什么意思？ | What does "I felt I had won" mean?
+≈ 作者坚持跑完，又得到大家的鼓励，心里特别高兴 | 全班同学都站起来为我鼓掌 | 那一刻，我觉得自己像得了第一名
+- 作者真的得了第一名 ~literal
+- 作者看错了名次 ~unsaid
+?2 哪句话写出了同学们对作者的支持？ | Which words show the class's support?
+= 全班同学都站起来为我鼓掌 | 全班同学都站起来为我鼓掌
+- 别的同学一个个超过了我 ~plain
+- 跑到第二圈 ~plain
 `;
 
 /** EVERYDAY_4 are the notices, instructions and other everyday texts of reading-4-everyday. */
@@ -589,6 +863,313 @@ export const EVERYDAY_4 = `
 = 擦黑板 | 擦黑板 李华
 - 扫地 ~other
 - 不值日 ~opposite
+
+# 游泳馆须知
+一、身高不到一米四的儿童，要有大人陪同才能下水。
+二、下水前要先洗澡，戴好泳帽。
+三、饭后半小时内不要游泳。
+四、深水区只对会游泳的人开放。
+开放时间：每天上午九点到晚上八点，星期一下午清洁，不开放。
+?1 身高不到一米四的儿童，怎样才能下水？ | When may a child under 1.4 m swim?
+= 要有大人陪同 | 身高不到一米四的儿童，要有大人陪同才能下水
+- 自己就可以下水 ~opposite
+- 只能在深水区游 ~other
+?1 下水前要做什么？ | What must be done before swimming?
+= 先洗澡，戴好泳帽 | 下水前要先洗澡，戴好泳帽
+- 先吃饭 ~unsaid
+- 先买零食 ~unsaid
+?1 深水区对谁开放？ | Who may use the deep end?
+= 会游泳的人 | 深水区只对会游泳的人开放
+- 所有的人 ~opposite
+- 一米四以下的儿童 ~other
+?2 吃完饭马上去游泳，可以吗？ | May one swim straight after a meal?
+= 不可以，饭后半小时内不要游泳 | 饭后半小时内不要游泳
+- 可以，吃饱了游得快 ~opposite
+- 可以，只要戴好泳帽 ~other
+?2 星期一下午能去游泳吗？ | Can one swim on Monday afternoon?
+≈ 不能，星期一下午要清洁，不开放 | 星期一下午清洁，不开放
+% 须知写着星期一下午要清洁，不开放，所以那时去不能游泳。 | The notice says Monday afternoons are for cleaning and closed, so there is no swimming then.
+- 能，每天都开放 ~part
+- 能，只要有大人陪同 ~other
+?2 游泳馆每天几点关门？ | When does it close each day?
+= 晚上八点 | 每天上午九点到晚上八点
+- 上午九点 ~other
+- 下午四点 ~unsaid
+
+# 失物招领
+本人于3月5日下午，在学校操场捡到一个蓝色的水杯，杯子上贴着一只小熊。请失主到三年级二班找王小明认领。
+王小明
+3月6日
+?1 捡到了什么东西？ | What was found?
+= 一个蓝色的水杯 | 在学校操场捡到一个蓝色的水杯
+- 一个红色的书包 ~changed
+- 一只小熊 ~part
+?1 东西是在哪里捡到的？ | Where was it found?
+= 学校操场 | 在学校操场捡到一个蓝色的水杯
+- 教室里 ~unsaid
+- 校门口 ~unsaid
+?1 东西是什么时候捡到的？ | When was it found?
+= 3月5日下午 | 本人于3月5日下午
+- 3月6日 ~other
+- 3月5日上午 ~changed
+?2 丢了水杯的人应该去哪里认领？ | Where should the owner go?
+= 三年级二班，找王小明 | 请失主到三年级二班找王小明认领
+- 学校门口找老师 ~unsaid
+- 操场上找王小明 ~changed
+?2 这张失物招领是谁写的？ | Who wrote the notice?
+= 王小明 | 王小明
+- 丢水杯的人 ~who
+- 三年级二班的老师 ~who
+?2 怎样确认水杯是不是自己的？ | How can the owner tell it is theirs?
+≈ 看杯子是不是蓝色的、上面有没有贴着一只小熊 | 一个蓝色的水杯 | 杯子上贴着一只小熊
+- 看杯子里有没有水 ~unsaid
+- 看杯子是不是新的 ~unsaid
+
+# 做番茄炒蛋
+用料：番茄两个，鸡蛋三个，盐和油少许。
+第一步：把番茄洗干净，切成小块；把鸡蛋打进碗里，搅匀。
+第二步：锅里放油，油热后倒入蛋液，炒好盛出来。
+第三步：锅里再放一点油，放入番茄，炒出汤汁。
+第四步：倒入炒好的鸡蛋，加盐，翻炒几下就可以出锅了。
+?1 做这道菜要用几个鸡蛋？ | How many eggs are needed?
+= 三个 | 鸡蛋三个
+- 两个 ~other
+- 四个 ~changed
+?1 第一步要做什么？ | What is the first step?
+= 洗番茄、切块，打鸡蛋、搅匀 | 把番茄洗干净，切成小块；把鸡蛋打进碗里，搅匀
+- 锅里放油 ~order
+- 加盐 ~order
+?1 什么时候加盐？ | When does the salt go in?
+= 最后倒入鸡蛋的时候 | 倒入炒好的鸡蛋，加盐
+- 第一步打鸡蛋的时候 ~changed
+- 炒番茄之前 ~changed
+?2 鸡蛋要炒几次？ | How many times are the eggs cooked?
+≈ 两次，先单独炒好，最后再和番茄一起炒 | 油热后倒入蛋液，炒好盛出来 | 倒入炒好的鸡蛋，加盐，翻炒几下
+- 一次 ~part
+- 不用炒 ~opposite
+?2 番茄要放在锅里炒到什么样子？ | How long are the tomatoes cooked?
+= 炒出汤汁 | 放入番茄，炒出汤汁
+- 炒焦 ~unsaid
+- 不用炒 ~opposite
+?2 一共要放几次油？ | How many times is oil added?
+≈ 两次 | 锅里放油，油热后倒入蛋液 | 锅里再放一点油
+- 一次 ~part
+- 四次 ~unsaid
+
+# 运动会报名通知
+各班同学：
+学校将在4月20日举行春季运动会。比赛项目有六十米跑、跳远、跳绳和拔河。每人最多报两项，拔河以班为单位参加。
+请想参加的同学在4月10日前把名字交给体育委员。
+体育组
+4月1日
+?1 运动会在哪一天举行？ | When is the sports day?
+= 4月20日 | 学校将在4月20日举行春季运动会
+- 4月10日 ~other
+- 4月1日 ~other
+?1 每人最多能报几项？ | How many events may each enter?
+= 两项 | 每人最多报两项
+- 一项 ~changed
+- 四项 ~changed
+?1 报名要交给谁？ | To whom do entries go?
+= 体育委员 | 请想参加的同学在4月10日前把名字交给体育委员
+- 班主任 ~unsaid
+- 体育组 ~who
+?2 拔河怎样参加？ | How is the tug-of-war entered?
+= 以班为单位参加 | 拔河以班为单位参加
+- 每个人自己报名 ~opposite
+- 只有老师参加 ~unsaid
+?2 4月15日去报名，还来得及吗？ | Is 15 April in time to enter?
+≈ 来不及了，要在4月10日前报名 | 请想参加的同学在4月10日前把名字交给体育委员
+% 通知写着要在4月10日前交名字，4月15日已经过了这个日子，所以来不及了。 | The notice asks for names before 10 April; 15 April is past that, so it is too late.
+- 来得及，运动会还没开 ~changed
+- 来得及，4月20日前都可以 ~changed
+?2 这份通知是谁发的？ | Who issued the notice?
+= 体育组 | 体育组
+- 体育委员 ~who
+- 校长 ~unsaid
+
+# 牛奶盒上的字
+名称：纯牛奶
+净含量：250毫升
+保存方法：放在阴凉地方，打开后请放进冰箱，当天喝完。
+保质期：六个月
+生产日期：见盒子顶部
+?1 一盒牛奶有多少？ | How much milk is in a carton?
+= 250毫升 | 净含量：250毫升
+- 六个月 ~other
+- 500毫升 ~changed
+?1 没打开的牛奶应该放在哪里？ | Where should unopened milk be kept?
+= 阴凉地方 | 放在阴凉地方
+- 太阳下面 ~opposite
+- 一定要放冰箱 ~changed
+?1 牛奶的保质期是多长？ | What is the shelf life?
+= 六个月 | 保质期：六个月
+- 当天 ~other
+- 一年 ~changed
+?2 牛奶打开以后要怎样？ | What should be done once opened?
+= 放进冰箱，当天喝完 | 打开后请放进冰箱，当天喝完
+- 放在阴凉地方，过几天再喝 ~changed
+- 放在太阳下 ~opposite
+?2 生产日期写在哪里？ | Where is the date of production?
+= 盒子顶部 | 生产日期：见盒子顶部
+- 盒子底部 ~changed
+- 没有写 ~opposite
+?2 怎样知道这盒牛奶还能不能喝？ | How to tell if the milk is still good?
+≈ 看盒子顶部的生产日期，再算一算有没有超过六个月 | 生产日期：见盒子顶部 | 保质期：六个月
+- 看盒子是什么颜色 ~unsaid
+- 看盒子上写了多少毫升 ~other
+
+# 明天的天气
+明天白天，晴转多云，气温十二到二十度，东风三级。晚上有小雨，气温会降到八度左右。早晚天气凉，请大家注意多穿衣服；晚上出门，记得带上雨伞。
+?1 明天白天的天气怎样？ | What will the day be like?
+= 晴转多云 | 明天白天，晴转多云
+- 小雨 ~other
+- 大雪 ~unsaid
+?1 明天白天最高气温是多少度？ | What is the day's high?
+= 二十度 | 气温十二到二十度
+- 十二度 ~other
+- 八度 ~other
+?1 明天晚上的天气怎样？ | What will the night be like?
+= 有小雨 | 晚上有小雨
+- 晴天 ~opposite
+- 刮大风 ~unsaid
+?2 天气预报提醒大家做什么？ | What does the forecast advise?
+= 多穿衣服，晚上出门带雨伞 | 请大家注意多穿衣服；晚上出门，记得带上雨伞
+- 早上带雨伞 ~changed
+- 穿短袖 ~opposite
+?2 明天晚上要出门散步，应该带什么？ | What should one take for an evening walk?
+≈ 雨伞，还要多穿件衣服 | 晚上出门，记得带上雨伞 | 气温会降到八度左右
+- 扇子 ~opposite
+- 什么也不用带 ~opposite
+?2 明天刮什么风？ | What wind will blow?
+= 东风三级 | 东风三级
+- 西风三级 ~changed
+- 东风五级 ~changed
+
+# 给妈妈的留言条
+妈妈：
+我放学后去小华家一起做手工，六点以前回家。作业已经写完了，放在书桌上。晚饭我想吃饺子。
+小明
+星期三下午四点半
+?1 这张留言条是谁写给谁的？ | Who wrote to whom?
+= 小明写给妈妈的 | 妈妈 | 小明
+- 妈妈写给小明的 ~who
+- 小华写给小明的 ~who
+?1 小明去哪里了？ | Where has Xiaoming gone?
+= 小华家 | 我放学后去小华家一起做手工
+- 学校 ~unsaid
+- 公园 ~unsaid
+?1 小明几点以前回家？ | By when will he be home?
+= 六点以前 | 六点以前回家
+- 四点半 ~other
+- 八点以前 ~changed
+?2 小明为什么要写留言条？ | Why did Xiaoming leave a note?
+≈ 妈妈不在家，怕妈妈不知道他去了哪里着急 | 我放学后去小华家一起做手工，六点以前回家
+% 留言条把他去了哪里、什么时候回来写清楚了，这是为了让不在家的妈妈放心。 | The note says where he went and when he will be back, so his absent mother need not worry.
+- 他要和妈妈吵架 ~unsaid
+- 老师让他写的 ~unsaid
+?2 小明的作业放在哪里？ | Where is his homework?
+= 书桌上 | 作业已经写完了，放在书桌上
+- 书包里 ~unsaid
+- 小华家 ~other
+?2 留言条是什么时候写的？ | When was the note written?
+= 星期三下午四点半 | 星期三下午四点半
+- 六点 ~other
+- 星期三早上 ~changed
+
+# 一张电影票
+星光电影院
+片名：《小熊回家》
+日期：7月15日（星期六）
+时间：下午两点
+地点：三号厅，第五排八号
+票价：三十元
+请提前十分钟入场。
+?1 电影叫什么名字？ | What is the film?
+= 《小熊回家》 | 片名：《小熊回家》
+- 《星光电影院》 ~other
+- 《小熊过河》 ~changed
+?1 电影几点开始？ | When does it start?
+= 下午两点 | 时间：下午两点
+- 上午十点 ~unsaid
+- 下午两点十分 ~changed
+?1 座位在哪里？ | Where is the seat?
+= 三号厅，第五排八号 | 地点：三号厅，第五排八号
+- 五号厅，第三排八号 ~changed
+- 三号厅，第八排五号 ~changed
+?2 最晚几点要到电影院入场？ | By when must one go in?
+≈ 下午一点五十分 | 时间：下午两点 | 请提前十分钟入场
+% 电影两点开始，要提前十分钟入场，两点往前推十分钟，就是一点五十分。 | The film starts at two and entry is ten minutes early: ten minutes before two is 1:50.
+- 下午两点十分 ~opposite
+- 下午两点 ~part
+?2 这张票多少钱？ | How much is the ticket?
+= 三十元 | 票价：三十元
+- 十五元 ~changed
+- 八元 ~other
+?2 电影在星期几放映？ | On what weekday is the showing?
+= 星期六 | 日期：7月15日（星期六）
+- 星期天 ~changed
+- 星期五 ~changed
+
+# 动物园游览图说明
+从大门进去，往左走是熊猫馆，往右走是猴山。沿着大路一直往前走，可以看到大象馆和长颈鹿馆。鸟园在湖的东边，湖边有休息的地方。上午十点和下午三点，海狮馆有表演。
+请不要给动物喂食。
+?1 从大门进去往右走是哪里？ | What is to the right of the gate?
+= 猴山 | 往右走是猴山
+- 熊猫馆 ~opposite
+- 鸟园 ~unsaid
+?1 鸟园在哪里？ | Where is the aviary?
+= 湖的东边 | 鸟园在湖的东边
+- 湖的西边 ~changed
+- 大门左边 ~unsaid
+?1 海狮馆什么时候有表演？ | When are the sea lion shows?
+= 上午十点和下午三点 | 上午十点和下午三点，海狮馆有表演
+- 只有上午十点 ~part
+- 中午十二点 ~unsaid
+?2 想先看熊猫，进门后该往哪边走？ | Which way to the pandas first?
+= 往左走 | 往左走是熊猫馆
+- 往右走 ~opposite
+- 一直往前走 ~other
+?2 走累了，可以去哪里休息？ | Where can one rest?
+= 湖边 | 湖边有休息的地方
+- 猴山 ~unsaid
+- 海狮馆 ~unsaid
+?2 带了面包，能喂给猴子吃吗？ | May bread be fed to the monkeys?
+= 不能，请不要给动物喂食 | 请不要给动物喂食
+- 能，猴子喜欢吃面包 ~opposite
+- 能，只要不喂大象 ~unsaid
+
+# 体检通知
+三年级各班：
+下星期二（5月14日）上午，学校请医生来给大家体检。
+体检前一天晚上要早点睡觉，当天早上不要吃早饭，可以带一个面包，体检完再吃。
+请穿方便脱的衣服。
+校医室
+5月8日
+?1 体检在哪一天？ | When is the check-up?
+= 5月14日上午 | 下星期二（5月14日）上午
+- 5月8日 ~other
+- 5月14日下午 ~changed
+?1 体检当天早上要注意什么？ | What about the morning of the check-up?
+= 不要吃早饭 | 当天早上不要吃早饭
+- 要多吃早饭 ~opposite
+- 要早点起床跑步 ~unsaid
+?1 面包什么时候吃？ | When may the bread be eaten?
+= 体检完再吃 | 体检完再吃
+- 体检前吃 ~opposite
+- 前一天晚上吃 ~changed
+?2 这份通知是谁发的？ | Who sent the notice?
+= 校医室 | 校医室
+- 三年级各班 ~who
+- 来体检的医生 ~who
+?2 为什么要穿方便脱的衣服？ | Why wear clothes easy to remove?
+≈ 体检时要脱衣服检查，方便医生 | 学校请医生来给大家体检 | 请穿方便脱的衣服
+- 天气很热 ~unsaid
+- 好看 ~unsaid
+?2 体检前一天要怎样做？ | What should be done the night before?
+= 早点睡觉 | 体检前一天晚上要早点睡觉
+- 晚点睡觉 ~opposite
+- 不吃晚饭 ~changed
 `;
 
 /** SKIMMING_4 are the texts of several paragraphs of reading-4-skimming, read for the gist and for where an answer lies. */
@@ -887,4 +1468,294 @@ export const SKIMMING_4 = `
 = 第二段 | 红灯停，绿灯行，黄灯亮了等一等
 - 第三段 ~elsewhere
 - 第四段 ~elsewhere
+
+# 国宝大熊猫
+大熊猫是中国特有的动物，身体胖胖的，毛是黑白两色，眼睛周围有两个黑圈，像戴了一副黑眼镜。
+大熊猫最爱吃竹子，一天要吃很多。它们用前爪抓住竹子，坐在地上慢慢地吃，一吃就是大半天。
+现在野外的大熊猫不多了。人们建起了保护区，种上竹子，让大熊猫有一个安全的家。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 大熊猫的样子、爱吃的东西和人们怎样保护它 | 大熊猫是中国特有的动物
+- 大熊猫最爱吃竹子 ~narrow
+- 大熊猫的毛是黑白两色，很好看 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 大熊猫吃什么 | 大熊猫最爱吃竹子
+- 大熊猫的样子 ~elsewhere
+- 人们怎样保护大熊猫 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 人们怎样保护大熊猫 | 人们建起了保护区
+- 大熊猫的样子 ~elsewhere
+- 大熊猫吃什么 ~elsewhere
+?2 想知道大熊猫的样子，要看哪一段？ | Which paragraph tells what the giant panda looks like?
+= 第一段 | 毛是黑白两色
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道大熊猫吃什么，要看哪一段？ | Which paragraph tells what the panda eats?
+= 第二段 | 最爱吃竹子
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道人们怎样保护大熊猫，要看哪一段？ | Which paragraph tells how people protect pandas?
+= 第三段 | 人们建起了保护区
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 筷子
+筷子是中国人吃饭用的东西，已经有三千多年了。最早的筷子是用树枝做的。
+筷子有很多种，有竹子做的，有木头做的，也有用骨头和金属做的。竹筷和木筷用得最多。
+用筷子吃饭，手指要一起用力，很多人说，常用筷子能让手变得更灵活。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 筷子的历史、种类和用筷子的好处 | 筷子是中国人吃饭用的东西
+- 筷子有很多种 ~narrow
+- 最早的筷子是用树枝做的 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 筷子是用什么做的 | 筷子有很多种
+- 筷子有多少年了 ~elsewhere
+- 用筷子有什么好处 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 用筷子有什么好处 | 常用筷子能让手变得更灵活
+- 筷子有多少年了 ~elsewhere
+- 筷子是用什么做的 ~elsewhere
+?2 想知道筷子有多少年了，要看哪一段？ | Which paragraph tells how old chopsticks are?
+= 第一段 | 已经有三千多年了
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道筷子是用什么做的，要看哪一段？ | Which paragraph tells what chopsticks are made of?
+= 第二段 | 有竹子做的，有木头做的
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道用筷子有什么好处，要看哪一段？ | Which paragraph tells what chopsticks are good for?
+= 第三段 | 常用筷子能让手变得更灵活
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 风筝的来历
+风筝是中国人发明的，已经有两千多年了。最早的风筝是用木头做的，后来人们用竹子和纸来做。
+风筝的样子很多，有燕子、蝴蝶、金鱼，还有长长的龙，飞在天上，五颜六色，真好看。
+春天是放风筝的好时候。风不大也不小，找一片空地，拉着线跑几步，风筝就飞起来了。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 风筝的来历、样子和怎样放风筝 | 风筝是中国人发明的
+- 风筝的样子很多 ~narrow
+- 春天是放风筝的好时候 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 风筝有哪些样子 | 风筝的样子很多
+- 最早的风筝是用什么做的 ~elsewhere
+- 什么时候放风筝最好 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 什么时候放风筝最好 | 春天是放风筝的好时候
+- 最早的风筝是用什么做的 ~elsewhere
+- 风筝有哪些样子 ~elsewhere
+?2 想知道最早的风筝是用什么做的，要看哪一段？ | Which paragraph tells what the first kites were made of?
+= 第一段 | 最早的风筝是用木头做的
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道风筝有哪些样子，要看哪一段？ | Which paragraph tells what shapes kites take?
+= 第二段 | 有燕子、蝴蝶、金鱼
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道什么时候放风筝最好，要看哪一段？ | Which paragraph tells when kites fly best?
+= 第三段 | 春天是放风筝的好时候
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 会指方向的针
+指南针是中国古代的四大发明之一。古时候的人发现，有一种石头能吸铁，用它做成的小勺，放在光滑的盘子上，勺柄总是指着南方。
+后来，人们把指南针用在船上。在大海上，看不见山，也看不见路，船员靠着指南针就能分清方向。
+今天，指南针还在用。爬山、走进森林的时候，带上一个指南针，就不怕迷路了。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 指南针的来历、在航海上的用处和今天的用处 | 指南针是中国古代的四大发明之一
+- 在大海上靠指南针分清方向 ~narrow
+- 指南针能吸铁 ~changed
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 船员在海上怎样分清方向 | 船员靠着指南针就能分清方向
+- 最早的指南针是什么样子 ~elsewhere
+- 今天什么时候用指南针 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 今天什么时候用指南针 | 爬山、走进森林的时候
+- 最早的指南针是什么样子 ~elsewhere
+- 船员在海上怎样分清方向 ~elsewhere
+?2 想知道最早的指南针是什么样子，要看哪一段？ | Which paragraph tells what the first compass looked like?
+= 第一段 | 勺柄总是指着南方
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道船员在海上怎样分清方向，要看哪一段？ | Which paragraph tells how sailors kept their bearings?
+= 第二段 | 船员靠着指南针就能分清方向
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道今天什么时候用指南针，要看哪一段？ | Which paragraph tells when a compass is used today?
+= 第三段 | 带上一个指南针，就不怕迷路了
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 黄豆变豆腐
+豆腐是用黄豆做的。先把黄豆泡软，磨成豆浆，再煮开，加上一点点特别的水，豆浆就慢慢变成了豆腐。
+豆腐里有很多对身体好的东西，又软又嫩，老人和孩子都爱吃。
+豆腐的吃法很多，可以做红烧豆腐，可以做豆腐汤，还可以做成豆腐干和豆腐皮。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 豆腐的做法、好处和吃法 | 豆腐是用黄豆做的
+- 豆腐又软又嫩 ~narrow
+- 豆腐可以做成豆腐汤 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 为什么老人和孩子都爱吃豆腐 | 老人和孩子都爱吃
+- 豆腐是怎样做出来的 ~elsewhere
+- 豆腐有哪些吃法 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 豆腐有哪些吃法 | 豆腐的吃法很多
+- 豆腐是怎样做出来的 ~elsewhere
+- 为什么老人和孩子都爱吃豆腐 ~elsewhere
+?2 想知道豆腐是怎样做出来的，要看哪一段？ | Which paragraph tells how tofu is made?
+= 第一段 | 豆浆就慢慢变成了豆腐
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道为什么老人和孩子都爱吃豆腐，要看哪一段？ | Which paragraph tells why old and young like tofu?
+= 第二段 | 又软又嫩
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道豆腐有哪些吃法，要看哪一段？ | Which paragraph tells the ways tofu is eaten?
+= 第三段 | 可以做豆腐汤
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 海豚
+海豚生活在大海里，样子像鱼，可它不是鱼。海豚用肺呼吸，每过一会儿就要游到水面上来换气。
+海豚很聪明，能听懂人的手势，还能学会跳圈、顶球。人们常说，海豚是海里最聪明的动物之一。
+海豚还会救人。有人在海上遇到危险，海豚会把他推到岸边。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 海豚的特点：用肺呼吸、很聪明、还会救人 | 海豚生活在大海里
+- 海豚很聪明 ~narrow
+- 海豚是一种生活在大海里的鱼 ~changed
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 海豚能学会什么 | 还能学会跳圈、顶球
+- 海豚用什么呼吸 ~elsewhere
+- 海豚怎样救人 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 海豚怎样救人 | 海豚会把他推到岸边
+- 海豚用什么呼吸 ~elsewhere
+- 海豚能学会什么 ~elsewhere
+?2 想知道海豚用什么呼吸，要看哪一段？ | Which paragraph tells what dolphins breathe with?
+= 第一段 | 海豚用肺呼吸
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道海豚能学会什么，要看哪一段？ | Which paragraph tells what dolphins can learn?
+= 第二段 | 还能学会跳圈、顶球
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道海豚怎样救人，要看哪一段？ | Which paragraph tells how dolphins save people?
+= 第三段 | 海豚会把他推到岸边
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 茶
+中国是茶的故乡，人们喝茶已经有几千年了。传说神农尝百草的时候，就发现了茶叶。
+茶有很多种，有绿茶、红茶、白茶，还有花茶。不同的茶，做法不同，味道也不同。
+家里来了客人，主人常常先泡一杯茶。喝茶不光能解渴，还是待客的礼节。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 茶的来历、种类和喝茶的习俗 | 中国是茶的故乡
+- 茶有很多种 ~narrow
+- 神农尝百草 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 茶有哪些种类 | 茶有很多种
+- 人们是怎样发现茶叶的 ~elsewhere
+- 客人来了为什么要泡茶 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 客人来了为什么要泡茶 | 喝茶不光能解渴，还是待客的礼节
+- 人们是怎样发现茶叶的 ~elsewhere
+- 茶有哪些种类 ~elsewhere
+?2 想知道人们是怎样发现茶叶的，要看哪一段？ | Which paragraph tells how tea was found?
+= 第一段 | 就发现了茶叶
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道茶有哪些种类，要看哪一段？ | Which paragraph tells the kinds of tea?
+= 第二段 | 有绿茶、红茶、白茶
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道客人来了为什么要泡茶，要看哪一段？ | Which paragraph tells why tea is made for guests?
+= 第三段 | 还是待客的礼节
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 雨伞
+雨伞已经有很长的历史了。传说是鲁班的妻子发明的，她看见孩子们顶着荷叶躲雨，就想出了做伞的办法。
+最早的伞是用竹子做骨架，用纸或者布做伞面，再刷上油，雨就淋不透了。
+今天的伞样子越来越多，有长柄伞、折叠伞，还有能挡太阳的遮阳伞。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 雨伞的来历、早期的做法和今天的样子 | 雨伞已经有很长的历史了
+- 最早的伞是用竹子做骨架 ~narrow
+- 今天有折叠伞 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 最早的伞是怎样做的 | 最早的伞是用竹子做骨架
+- 雨伞是谁发明的 ~elsewhere
+- 今天的伞有哪些样子 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 今天的伞有哪些样子 | 今天的伞样子越来越多
+- 雨伞是谁发明的 ~elsewhere
+- 最早的伞是怎样做的 ~elsewhere
+?2 想知道雨伞是谁发明的，要看哪一段？ | Which paragraph tells who invented the umbrella?
+= 第一段 | 传说是鲁班的妻子发明的
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道最早的伞是怎样做的，要看哪一段？ | Which paragraph tells how the first umbrellas were made?
+= 第二段 | 用纸或者布做伞面
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道今天的伞有哪些样子，要看哪一段？ | Which paragraph tells what umbrellas look like today?
+= 第三段 | 有长柄伞、折叠伞
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 蝴蝶
+蝴蝶的一生要变好几次样子。先是一颗小小的卵，卵里钻出一条毛毛虫，毛毛虫吃很多叶子，慢慢长大。
+长大的毛毛虫会吐丝，把自己包起来，变成一个蛹。过了一些日子，蝴蝶就从蛹里钻了出来。
+蝴蝶的翅膀上有很多细小的鳞片，五颜六色，在阳光下闪闪发光。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 蝴蝶从卵到毛毛虫、蛹再到蝴蝶的变化和翅膀的样子 | 蝴蝶的一生要变好几次样子
+- 蝴蝶的翅膀很好看 ~narrow
+- 毛毛虫吃很多叶子 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 蝴蝶是怎样从蛹里出来的 | 蝴蝶就从蛹里钻了出来
+- 毛毛虫是从哪里来的 ~elsewhere
+- 蝴蝶的翅膀上有什么 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 蝴蝶的翅膀上有什么 | 蝴蝶的翅膀上有很多细小的鳞片
+- 毛毛虫是从哪里来的 ~elsewhere
+- 蝴蝶是怎样从蛹里出来的 ~elsewhere
+?2 想知道毛毛虫是从哪里来的，要看哪一段？ | Which paragraph tells where the caterpillar comes from?
+= 第一段 | 卵里钻出一条毛毛虫
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道蝴蝶是怎样从蛹里出来的，要看哪一段？ | Which paragraph tells how the butterfly leaves the chrysalis?
+= 第二段 | 蝴蝶就从蛹里钻了出来
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道蝴蝶的翅膀上有什么，要看哪一段？ | Which paragraph tells what is on a butterfly's wings?
+= 第三段 | 有很多细小的鳞片
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
+
+# 自行车
+自行车是两百多年前在外国发明的。最早的自行车没有脚踏板，人坐在上面，要用脚蹬地才能往前走。
+后来，人们给自行车装上了脚踏板和链条，骑起来又快又省力。
+今天，很多城市里都有共享单车。骑自行车不烧油，也不冒烟，对身体好，对城市的空气也好。
+?1 这篇短文主要讲了什么？ | What is the text mainly about?
+= 自行车的发明、改进和今天的好处 | 自行车是两百多年前在外国发明的
+- 骑自行车对身体好 ~narrow
+- 最早的自行车没有脚踏板 ~narrow
+?1 第二段主要讲了什么？ | What is paragraph 2 about?
+= 自行车为什么后来骑起来省力了 | 人们给自行车装上了脚踏板和链条
+- 最早的自行车是怎样往前走的 ~elsewhere
+- 骑自行车有什么好处 ~elsewhere
+?1 第三段主要讲了什么？ | What is paragraph 3 about?
+= 骑自行车有什么好处 | 骑自行车不烧油，也不冒烟
+- 最早的自行车是怎样往前走的 ~elsewhere
+- 自行车为什么后来骑起来省力了 ~elsewhere
+?2 想知道最早的自行车是怎样往前走的，要看哪一段？ | Which paragraph tells how the first bicycles moved?
+= 第一段 | 要用脚蹬地才能往前走
+- 第二段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道自行车为什么后来骑起来省力了，要看哪一段？ | Which paragraph tells why bicycles grew easier to ride?
+= 第二段 | 装上了脚踏板和链条
+- 第一段 ~elsewhere
+- 第三段 ~elsewhere
+?2 想知道骑自行车有什么好处，要看哪一段？ | Which paragraph tells what is good about cycling?
+= 第三段 | 对城市的空气也好
+- 第一段 ~elsewhere
+- 第二段 ~elsewhere
 `;

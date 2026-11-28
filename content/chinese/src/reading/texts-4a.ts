@@ -286,6 +286,287 @@ export const MYTHS_4 = `
 ≈ 不让坏人得逞，很勇敢 | 嫦娥知道仙药不能落到坏人手里，就一口把它吞了下去 | 逢蒙拿着剑闯进家里，逼嫦娥交出仙药
 - 一心想长生不老 ~unsaid
 - 胆子很小，什么也不敢做 ~opposite
+
+# 女娲造人
+传说天地分开以后，山川草木、鸟兽虫鱼都有了，可是还没有人，大地上冷冷清清的。她走在大河边，看见水里自己的影子，就想：照着自己的样子造一些小东西，让他们陪着我吧。她捧起河边的黄泥，捏成一个个小泥人。小泥人一放到地上，就活了，围着她又跳又叫，喊她“妈妈”。她捏了很久，累得手都酸了，就拿起一根藤条，在泥水里一甩，泥点落到地上，也都变成了人。从此，大地上到处都有了人，热热闹闹的。
+?1 女娲为什么要造人？ | Why did Nüwa make people?
+= 大地上没有人，冷冷清清的，她想有人陪着 | 可是还没有人，大地上冷冷清清的 | 让他们陪着我吧
+- 她想让人替她种地 ~unsaid
+- 天神让她造人 ~unsaid
+?1 女娲最先用什么造人？ | What did Nüwa first make people from?
+= 河边的黄泥 | 她捧起河边的黄泥，捏成一个个小泥人
+- 山上的石头 ~unsaid
+- 树上的木头 ~unsaid
+?1 女娲累了以后，用了什么办法造人？ | How did Nüwa make people once she was tired?
+= 用藤条在泥水里一甩，泥点变成了人 | 就拿起一根藤条，在泥水里一甩，泥点落到地上，也都变成了人
+- 停下来不造了 ~opposite
+- 请别的神来帮忙 ~unsaid
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 泥捏的小人一放到地上就活了 | 小泥人一放到地上，就活了
+% 判断是不是想象，要问一问：生活中真的会这样吗？泥捏的东西不会自己活过来，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? Things shaped of clay do not come alive, so this the myth imagines.
+- 河边有黄泥 ~real
+- 在水里能看见自己的影子 ~real
+?2 古人借这个神话想说明什么？ | What did people of old use this myth to explain?
+≈ 人是怎样来的 | 从此，大地上到处都有了人 | 照着自己的样子造一些小东西
+% 神话开头说大地上还没有人，结尾说到处都有了人，中间讲的就是人是怎么来的。 | The myth begins with no people and ends with people everywhere; what lies between is how people came to be.
+- 黄泥是怎样来的 ~never
+- 藤条为什么长在河边 ~never
+?2 小泥人喊女娲“妈妈”，想象的是什么？ | What does the myth imagine when the clay figures call her "Mother"?
+= 女娲是人类的母亲 | 喊她“妈妈”
+- 女娲有很多孩子在家里等她 ~unsaid
+- 小泥人认错了人 ~opposite
+
+# 共工撞山
+传说很久以前，水神共工和火神祝融打了起来，从天上一直打到地上。共工打不过祝融，又气又急，一头撞向西方的不周山。不周山是撑着天的柱子，被共工这么一碰，“轰隆”一声断了。天向西北方倒了下去，所以太阳、月亮和星星都往西北方移动；地向东南方陷了下去，所以江河的水都往东南方流。
+?1 共工和谁打了起来？ | Whom did Gonggong fight?
+= 火神祝融 | 水神共工和火神祝融打了起来
+- 女娲 ~unsaid
+- 盘古 ~unsaid
+?1 共工打不过祝融，做了什么？ | What did Gonggong do when he lost?
+= 一头撞向不周山 | 一头撞向西方的不周山
+- 跑回了家 ~unsaid
+- 向祝融认错 ~unsaid
+?1 不周山被撞以后怎么样了？ | What happened to Mount Buzhou?
+= 断了 | “轰隆”一声断了
+- 变得更高了 ~opposite
+- 一点儿也没动 ~opposite
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 一座山是撑着天的柱子 | 不周山是撑着天的柱子
+% 判断是不是想象，要问一问：生活中真的会这样吗？天不是靠柱子撑着的，山也撑不住天，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? The sky rests on no pillar, and no mountain holds it up, so this the myth imagines.
+- 中国的大河多半往东流 ~real
+- 太阳每天从东边升起，往西边落下 ~real
+?2 古人借这个神话想说明什么？ | What did people of old use this myth to explain?
+≈ 日月星辰为什么往西北移动，江河为什么往东南流 | 所以太阳、月亮和星星都往西北方移动 | 所以江河的水都往东南方流
+- 火为什么能烧东西 ~never
+- 山为什么那么高 ~never
+?2 按神话的说法，江河的水为什么都往东南方流？ | By the myth, why do the rivers flow southeast?
+= 地向东南方陷了下去 | 地向东南方陷了下去，所以江河的水都往东南方流
+- 天向西北方倒了下去 ~other
+- 祝融让水往东南流 ~unsaid
+
+# 刑天舞干戚
+传说刑天是一位巨人，他和天帝争神位，两个人打了很久。天帝砍下了他的头，把它埋在了常羊山里。可是他没有倒下，他把胸前的两个乳头当作眼睛，把肚脐当作嘴巴，左手拿着盾牌，右手挥着大斧，还在不停地舞动，好像要和天帝再打下去。
+?1 刑天和谁争神位？ | With whom did Xingtian contend?
+= 天帝 | 他和天帝争神位
+- 共工 ~unsaid
+- 女娲 ~unsaid
+?1 刑天的头被埋在了哪里？ | Where was Xingtian's head buried?
+= 常羊山里 | 把它埋在了常羊山里
+- 大海里 ~unsaid
+- 不周山里 ~unsaid
+?1 没有了头，刑天手里拿着什么？ | What did the headless Xingtian hold?
+= 左手盾牌，右手大斧 | 左手拿着盾牌，右手挥着大斧
+- 一把弓箭 ~unsaid
+- 什么也没拿 ~opposite
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 没有头的人还能看、能舞动大斧 | 可是他没有倒下 | 还在不停地舞动
+% 判断是不是想象，要问一问：生活中真的会这样吗？人没有了头就不能活，更不能拿着斧头舞动，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? No one lives without a head, let alone swings an axe, so this the myth imagines.
+- 古时候打仗要用盾牌 ~real
+- 人的左手和右手可以拿不同的东西 ~real
+?2 这个神话想表现刑天怎样的精神？ | What spirit does the myth show in Xingtian?
+≈ 永不服输，战斗到底 | 可是他没有倒下 | 好像要和天帝再打下去
+- 胆小怕事 ~opposite
+- 爱和人开玩笑 ~never
+?2 “还在不停地舞动”说明了什么？ | What does "still dancing on" show?
+= 刑天被砍了头也不停止战斗 | 还在不停地舞动，好像要和天帝再打下去
+- 刑天在跳舞庆祝 ~literal
+- 刑天已经打赢了 ~opposite
+
+# 黄帝战蚩尤
+传说古时候，黄帝和蚩尤在一个叫涿鹿的地方打仗。对方会作法，一下子放出漫天大雾，黄帝的兵在雾里分不清东南西北，怎么也走不出来。黄帝想了很久，造出了一辆指南车，车上的小木人不管车往哪里转，手总是指着南方。黄帝的兵跟着指南车，终于走出了大雾，打败了对手。
+?1 黄帝和蚩尤在哪里打仗？ | Where did the Yellow Emperor fight Chiyou?
+= 涿鹿 | 在一个叫涿鹿的地方打仗
+- 不周山 ~unsaid
+- 常羊山 ~unsaid
+?1 蚩尤放出了什么？ | What did Chiyou send out?
+= 漫天大雾 | 一下子放出漫天大雾
+- 大火 ~unsaid
+- 大雨 ~unsaid
+?1 黄帝的兵是怎样走出大雾的？ | How did the army get out of the fog?
+= 跟着指南车 | 黄帝的兵跟着指南车，终于走出了大雾
+- 等大雾自己散了 ~unsaid
+- 蚩尤放他们出来 ~unsaid
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 一个人能一下子放出漫天大雾 | 对方会作法，一下子放出漫天大雾
+% 判断是不是想象，要问一问：生活中真的会这样吗？雾是天气变化形成的，人不能一下子放出漫天大雾，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? Fog comes with the weather; no one can loose it across the sky, so this the myth imagines.
+- 在大雾里人会分不清方向 ~real
+- 古时候人们会造车 ~real
+?2 指南车上的小木人有什么特别？ | What is special about the figure on the cart?
+= 不管车往哪里转，手总是指着南方 | 车上的小木人不管车往哪里转，手总是指着南方
+- 它会说话 ~unsaid
+- 它能把雾吹散 ~unsaid
+?2 黄帝为什么能打败蚩尤？ | Why could the Yellow Emperor win?
+≈ 他动脑筋造出指南车，让兵分清了方向 | 黄帝想了很久，造出了一辆指南车 | 终于走出了大雾，打败了对手
+- 他的兵比蚩尤多 ~unsaid
+- 蚩尤自己认输了 ~unsaid
+
+# 伏羲教人打鱼
+传说很早很早以前，人们只会在树林里摘果子、追野兽，常常吃不饱。伏羲看见蜘蛛在树间织网，飞来的小虫子都被网住了。他想：要是也结成一张网，不就能捕鱼了吗？他用树皮和草结成一张大网，到河里一撒，捞上来满满一网鱼。他把结网的办法教给大家，从此人们会打鱼了，吃的东西多了起来。
+?1 伏羲以前，人们靠什么吃饭？ | How did people eat before Fuxi?
+= 摘果子、追野兽 | 人们只会在树林里摘果子、追野兽
+- 种地 ~unsaid
+- 打鱼 ~opposite
+?1 伏羲是从哪里想到结网的？ | What gave Fuxi the idea of a net?
+= 看见蜘蛛在树间织网 | 伏羲看见蜘蛛在树间织网
+- 天神告诉他的 ~unsaid
+- 看见鱼在水里游 ~unsaid
+?1 伏羲用什么结网？ | What did Fuxi make the net of?
+= 树皮和草 | 他用树皮和草结成一张大网
+- 蜘蛛丝 ~unsaid
+- 铁丝 ~unsaid
+?2 古人借这个神话想说明什么？ | What did people of old use this myth to explain?
+≈ 人们是怎样学会结网打鱼的 | 从此人们会打鱼了 | 他把结网的办法教给大家
+- 蜘蛛为什么会织网 ~never
+- 河里为什么有鱼 ~never
+?2 下面哪一件事是生活中真的有的？ | Which of these really happens in life?
+≈ 蜘蛛织网能网住小虫子 | 飞来的小虫子都被网住了
+% 判断是不是真的，要问一问：生活中真的会这样吗？蜘蛛织网捕虫，我们在生活里常常能看到，所以这是真的。 | To tell what is real, ask: does it really happen? Spiders catching insects in webs is seen every day, so this is real.
+- 伏羲是一位能教会所有人本领的神 ~imagined
+- 一网下去就能捞上满满一网鱼，从来不落空 ~imagined
+?2 从这个神话里，可以看出伏羲是一个怎样的人？ | What does the myth show Fuxi to be?
+≈ 爱观察、肯动脑、愿意帮助大家 | 伏羲看见蜘蛛在树间织网 | 他想 | 他把结网的办法教给大家
+- 只想自己吃饱 ~opposite
+- 很懒，什么也不做 ~opposite
+
+# 有巢氏
+传说远古的时候，人们住在山洞里，或者睡在地上。到了晚上，野兽常常跑出来伤人，下雨时地上又湿又冷。有个聪明人看见鸟儿在树上搭窝，野兽爬不上去，雨水也淋不着。他就教大家在大树上用树枝搭起小屋，住在上面。从此，人们晚上睡得安心了。大家感谢他，叫他“有巢氏”。
+?1 有巢氏以前，人们住在哪里？ | Where did people live before Youchao?
+= 山洞里，或者睡在地上 | 人们住在山洞里，或者睡在地上
+- 树上的小屋里 ~opposite
+- 高楼里 ~unsaid
+?1 有巢氏是看见什么想到办法的？ | What gave Youchao the idea?
+= 鸟儿在树上搭窝 | 有个聪明人看见鸟儿在树上搭窝
+- 蜘蛛织网 ~unsaid
+- 野兽在山洞里睡觉 ~unsaid
+?1 大家为什么叫他“有巢氏”？ | Why was he called Youchao, "having nests"?
+≈ 他教大家在树上搭起像鸟窝一样的小屋 | 他就教大家在大树上用树枝搭起小屋 | 大家感谢他，叫他“有巢氏”
+- 他家里养了很多鸟 ~unsaid
+- 他是鸟变的 ~unsaid
+?2 住在树上有什么好处？ | What was good about living in trees?
+= 野兽爬不上去，雨水也淋不着 | 野兽爬不上去，雨水也淋不着
+- 树上的果子随便吃 ~unsaid
+- 离太阳近，很暖和 ~unsaid
+?2 古人借这个传说想说明什么？ | What did people of old use this legend to explain?
+≈ 人们是怎样开始盖房子住的 | 他就教大家在大树上用树枝搭起小屋 | 从此，人们晚上睡得安心了
+- 鸟为什么在树上搭窝 ~never
+- 野兽为什么晚上出来 ~never
+?2 下面哪一件事是生活中真的有的？ | Which of these really happens in life?
+≈ 鸟儿在树上搭窝 | 看见鸟儿在树上搭窝
+% 判断是不是真的，要问一问：生活中真的会这样吗？鸟儿在树上搭窝，我们常常能看到，所以这是真的。 | To tell what is real, ask: does it really happen? Birds nesting in trees is seen every day, so this is real.
+- 有一个人一下子教会了天下所有的人盖房子 ~imagined
+- 树上的小屋能自己长出来 ~imagined
+
+# 后稷种五谷
+传说后稷小时候就喜欢种东西。他把豆子、麦子种在地里，长出来的豆子、麦子又高又大。长大以后，他专心研究什么样的土适合种什么，什么时候下种，什么时候收割。他把这些办法教给大家，人们不再只靠打猎和摘果子过日子，家家都有了粮食。后来的人尊敬他，把他当作农业的神。
+?1 后稷小时候喜欢做什么？ | What did Houji love as a child?
+= 种东西 | 传说后稷小时候就喜欢种东西
+- 打猎 ~unsaid
+- 打鱼 ~unsaid
+?1 长大以后，后稷研究什么？ | What did Houji study as a man?
+= 什么样的土适合种什么，什么时候下种、收割 | 他专心研究什么样的土适合种什么，什么时候下种，什么时候收割
+- 怎样造车 ~unsaid
+- 怎样打鱼 ~unsaid
+?1 后来的人把后稷当作什么？ | What did later people take Houji for?
+= 农业的神 | 把他当作农业的神
+- 打猎的神 ~unsaid
+- 水神 ~unsaid
+?2 古人借这个传说想说明什么？ | What did people of old use this legend to explain?
+≈ 人们是怎样学会种庄稼的 | 他把这些办法教给大家 | 家家都有了粮食
+- 豆子为什么是圆的 ~never
+- 人为什么要打猎 ~never
+?2 人们为什么尊敬后稷？ | Why did people honour Houji?
+≈ 他教会大家种庄稼，让家家有了粮食 | 他把这些办法教给大家 | 家家都有了粮食 | 后来的人尊敬他
+- 他力气最大 ~unsaid
+- 他是天帝的儿子 ~unsaid
+?2 下面哪一件事是生活中真的有的？ | Which of these really happens in life?
+≈ 种庄稼要看土，还要看时节 | 什么样的土适合种什么，什么时候下种，什么时候收割
+% 判断是不是真的，要问一问：生活中真的会这样吗？种地的人都知道，不同的土适合种不同的庄稼，下种、收割也要看时节，所以这是真的。 | To tell what is real, ask: does it really happen? Every farmer knows soils suit different crops and sowing and reaping keep their seasons, so this is real.
+- 一个人能成为管庄稼的神 ~imagined
+- 后稷种的庄稼一夜就能长高 ~imagined
+
+# 望帝化鸟
+传说古时候，蜀国有一位国王，叫望帝。他很爱自己的百姓，教大家按时节种地。后来他老了，把王位让给了治水有功的人，自己到山里住了下来。望帝死后，化成了一只小鸟，叫杜鹃。每到春天，杜鹃就一声声地叫，好像在提醒人们：“快快种地，快快种地！”蜀国的百姓听见了，就说：“这是我们的望帝啊。”
+?1 望帝是哪里的国王？ | Where was Wangdi king?
+= 蜀国 | 蜀国有一位国王，叫望帝
+- 燕国 ~unsaid
+- 楚国 ~unsaid
+?1 望帝把王位让给了谁？ | To whom did Wangdi give his throne?
+= 治水有功的人 | 把王位让给了治水有功的人
+- 他的儿子 ~unsaid
+- 天帝 ~unsaid
+?1 望帝死后化成了什么？ | What did Wangdi become after death?
+= 一只叫杜鹃的小鸟 | 化成了一只小鸟，叫杜鹃
+- 一棵大树 ~unsaid
+- 一座高山 ~unsaid
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the legend?
+≈ 人死后变成了一只鸟 | 望帝死后，化成了一只小鸟
+% 判断是不是想象，要问一问：生活中真的会这样吗？人死了不会变成鸟，所以这是传说想象出来的。 | To tell what is imagined, ask: could this really happen? The dead do not become birds, so this the legend imagines.
+- 春天杜鹃常常叫 ~real
+- 春天是种地的时候 ~real
+?2 杜鹃的叫声在传说里是什么意思？ | What does the cuckoo's call mean in the legend?
+= 提醒人们快快种地 | 好像在提醒人们：“快快种地，快快种地！”
+- 它在找妈妈 ~unsaid
+- 它在唱歌玩 ~unsaid
+?2 这个传说表达了百姓对望帝怎样的感情？ | How do the people feel toward Wangdi?
+≈ 怀念和敬爱 | 这是我们的望帝啊 | 他很爱自己的百姓
+- 讨厌他 ~opposite
+- 害怕他 ~opposite
+
+# 烛龙
+古书里说，在北方极远的地方，有一座太阳照不到的大山，山上住着一条神龙，叫烛龙。烛龙的身子有一千里长，脸像人，身子是红色的。它睁开眼睛，天下就是白天；闭上眼睛，天下就是黑夜。它呼一口气，就是冬天；吸一口气，就是夏天。它不吃东西，不睡觉，也不呼吸，一呼吸就会刮起大风。
+?1 烛龙住在什么地方？ | Where does the Torch Dragon live?
+= 北方极远处太阳照不到的大山上 | 在北方极远的地方，有一座太阳照不到的大山
+- 大海里 ~unsaid
+- 南方的大河里 ~unsaid
+?1 烛龙睁开眼睛会怎么样？ | What happens when it opens its eyes?
+= 天下就是白天 | 它睁开眼睛，天下就是白天
+- 天下就是黑夜 ~other
+- 天下就是冬天 ~changed
+?1 烛龙的身子是什么颜色？ | What colour is its body?
+= 红色 | 身子是红色的
+- 白色 ~unsaid
+- 黑色 ~unsaid
+?2 古人借烛龙想说明什么？ | What did people of old use the Torch Dragon to explain?
+≈ 白天黑夜、冬天夏天是怎样来的 | 它睁开眼睛，天下就是白天；闭上眼睛，天下就是黑夜 | 它呼一口气，就是冬天；吸一口气，就是夏天
+- 龙为什么不吃东西 ~never
+- 山为什么那么高 ~never
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 一条龙的眼睛一睁一闭，天下就有了白天和黑夜 | 它睁开眼睛，天下就是白天；闭上眼睛，天下就是黑夜
+% 判断是不是想象，要问一问：生活中真的会这样吗？白天和黑夜是地球转动带来的，和龙的眼睛没有关系，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? Day and night come from the earth turning, not a dragon's eyes, so this the myth imagines.
+- 北方的冬天很冷 ~real
+- 一年里有冬天也有夏天 ~real
+?2 烛龙为什么叫“烛龙”？ | Why is it called the Torch Dragon?
+≈ 它像蜡烛一样能给天下带来光亮 | 它睁开眼睛，天下就是白天 | 有一座太阳照不到的大山
+- 它是用蜡烛做的 ~literal
+- 它喜欢吃蜡烛 ~never
+
+# 鲧偷息壤
+传说尧的时候，天下发大水，老百姓无家可归。有一位叫鲧的神，看到百姓受苦，心里很难过。他听说天帝有一种宝贝叫息壤，只要一小块，就能自己不停地长，变成大山大堤。他没有得到天帝的同意，就偷偷拿了这宝贝去堵洪水。洪水被挡住了，可是天帝知道后大怒，派火神杀死了他，收回了宝贝，洪水又来了。后来，他的儿子禹接着治水。
+?1 鲧为什么要偷息壤？ | Why did Gun steal the swelling soil?
+= 他看到百姓受苦，想用息壤挡住洪水 | 看到百姓受苦，心里很难过 | 就偷偷拿了这宝贝去堵洪水
+- 他想自己当天帝 ~unsaid
+- 他想用息壤盖房子 ~unsaid
+?1 息壤有什么神奇的地方？ | What was marvellous about it?
+= 一小块就能自己不停地长，变成大山大堤 | 只要一小块，就能自己不停地长，变成大山大堤
+- 能让水变成冰 ~unsaid
+- 能让人飞起来 ~unsaid
+?1 天帝知道后做了什么？ | What did the High God do?
+= 派火神杀死了他，收回了宝贝 | 派火神杀死了他，收回了宝贝
+- 夸奖了鲧 ~opposite
+- 把息壤送给了百姓 ~opposite
+?2 下面哪一件事是神话里想象出来的？ | Which of these is imagined by the myth?
+≈ 一小块土能自己长成大山 | 只要一小块，就能自己不停地长，变成大山大堤
+% 判断是不是想象，要问一问：生活中真的会这样吗？土不会自己长大，更不会长成大山，所以这是神话想象出来的。 | To tell what is imagined, ask: could this really happen? Soil does not grow of itself, much less into mountains, so this the myth imagines.
+- 古时候常发大水 ~real
+- 人们用堤挡水 ~real
+?2 鲧是一个怎样的神？ | What kind of god is Gun?
+≈ 心里装着百姓，敢为百姓冒险 | 看到百姓受苦，心里很难过 | 就偷偷拿了这宝贝去堵洪水
+- 只想着自己 ~opposite
+- 胆小怕事 ~opposite
+?2 这个神话和哪个故事连在了一起？ | Which story does this myth lead into?
+= 禹治水的故事 | 后来，他的儿子禹接着治水
+- 女娲补天的故事 ~never
+- 夸父追日的故事 ~never
 `;
 
 /** FOLK_TALES_4 are the folk tales of reading-4-folk-tales, retold from tales in the public domain. */
@@ -562,6 +843,276 @@ export const FOLK_TALES_4 = `
 ≈ 对丈夫情深，不怕千难万险 | 一个人上了路 | 她连夜缝好了一身棉衣 | 翻过一座座大山，脚都磨破了 | 伤心得大哭起来，哭了三天三夜
 - 胆子很小，一个人不敢出门 ~opposite
 - 不关心丈夫 ~opposite
+
+# 马头琴的传说
+从前，草原上有个放羊的少年叫苏和。一天傍晚，他在路边捡到一匹刚出生的小白马，就抱回家细心地喂养。小白马长大了，跑得像风一样快。王爷举行赛马大会，苏和骑着白马得了第一名。王爷看中了白马，不但不给奖，还把白马抢走了。白马想逃回苏和身边，被王爷的人用箭射伤了。白马跑回苏和身边，就死了。苏和伤心极了，夜里梦见白马对他说：“用我的骨头和尾巴做一把琴吧，这样我就能天天陪着你。”苏和醒来，照着做了一把琴，琴头刻成马头的样子，这就是马头琴。
+?1 苏和是怎样得到小白马的？ | How did Suhe come by the white foal?
+= 在路边捡到刚出生的小白马 | 他在路边捡到一匹刚出生的小白马
+- 在集市上买来的 ~unsaid
+- 王爷送给他的 ~unsaid
+?1 王爷看中白马以后做了什么？ | What did the prince do once he wanted the horse?
+= 不给奖，还把白马抢走了 | 不但不给奖，还把白马抢走了
+- 给了苏和很多钱 ~opposite
+- 让苏和留在王府养马 ~unsaid
+?1 马头琴是怎样来的？ | How did the horsehead fiddle come about?
+= 苏和用白马的骨头和尾巴做成了琴 | 用我的骨头和尾巴做一把琴吧 | 照着做了一把琴
+- 王爷让人做的 ~unsaid
+- 苏和在草原上捡到的 ~unsaid
+?2 白马死了以后，苏和的心情怎么样？ | How did Suhe feel when the horse died?
+= 伤心极了 | 苏和伤心极了
+- 很高兴 ~opposite
+- 一点儿也不在意 ~opposite
+?2 白马在梦里说“这样我就能天天陪着你”，说明了什么？ | What do the horse's words in the dream show?
+≈ 白马和苏和感情很深，舍不得离开他 | 这样我就能天天陪着你 | 白马跑回苏和身边，就死了
+- 白马很恨苏和 ~opposite
+- 白马想回到王爷那里 ~unsaid
+?2 王爷是一个怎样的人？ | What kind of man is the prince?
+≈ 贪心、蛮横 | 不但不给奖，还把白马抢走了 | 被王爷的人用箭射伤了
+- 公平、善良 ~opposite
+- 很喜欢帮助穷人 ~unsaid
+
+# 吴刚伐桂
+传说月亮上有一棵高高的桂花树，树下有一个人，叫吴刚。吴刚学仙的时候不专心，学一样丢一样。天帝罚他到月亮上去砍这棵桂花树，说：“什么时候把树砍倒了，什么时候才能回去。”吴刚举起斧子，一斧子砍下去，树上就多了一道口子。可是斧子一拿起来，口子马上就合上了。就这样，吴刚一直砍，桂花树一直不倒。人们说，中秋节的晚上抬头看月亮，还能看见吴刚在砍树的影子呢。
+?1 吴刚为什么被罚去砍树？ | Why was Wu Gang punished?
+= 学仙不专心，学一样丢一样 | 吴刚学仙的时候不专心，学一样丢一样
+- 他偷了天帝的东西 ~unsaid
+- 他砍坏了月亮 ~unsaid
+?1 天帝说什么时候吴刚才能回去？ | When might Wu Gang go back, the High God said?
+= 把桂花树砍倒了的时候 | 什么时候把树砍倒了，什么时候才能回去
+- 中秋节的时候 ~unsaid
+- 砍满一百天的时候 ~unsaid
+?1 桂花树为什么一直砍不倒？ | Why does the tree never fall?
+= 斧子一拿起来，口子马上就合上了 | 可是斧子一拿起来，口子马上就合上了
+- 吴刚不想砍 ~unsaid
+- 斧子太小了 ~unsaid
+?2 这个故事想告诉人们什么？ | What does the tale tell people?
+≈ 做事不专心、半途而废，就会一事无成 | 吴刚学仙的时候不专心，学一样丢一样 | 吴刚一直砍，桂花树一直不倒
+- 桂花树很好看 ~unsaid
+- 砍树是一件很容易的事 ~opposite
+?2 人们为什么说中秋节能看见吴刚的影子？ | Why say Wu Gang's shadow shows at Mid-Autumn?
+≈ 人们用这个故事解释月亮上的影子 | 还能看见吴刚在砍树的影子呢 | 传说月亮上有一棵高高的桂花树
+- 吴刚中秋节会回到地上来 ~unsaid
+- 月亮上的影子是人们画上去的 ~unsaid
+?2 吴刚学仙时是一个怎样的人？ | What was Wu Gang like as a student?
+= 不专心，学一样丢一样 | 学一样丢一样
+- 很用心，学什么都学得好 ~opposite
+- 很聪明，一学就会 ~opposite
+
+# 哪吒闹海
+传说陈塘关有个小英雄叫哪吒，他一生下来就有一身好本领。那时候，东海龙王的三太子常常兴风作浪，还要百姓送童男童女给他吃。有一天，哪吒在海边洗澡，三太子跑出来要抓他。哪吒一点儿也不怕，拿出乾坤圈和混天绫，和三太子打了起来，最后打败了三太子。龙王大怒，发大水淹了陈塘关。哪吒为了不连累百姓和父母，挺身而出，一个人去承担。后来，他的师父用莲花和莲藕给了他新的身体，他又活了过来。
+?1 东海龙王的三太子做了什么坏事？ | What evil did the dragon king's son do?
+= 兴风作浪，要百姓送童男童女给他吃 | 常常兴风作浪，还要百姓送童男童女给他吃
+- 偷走了百姓的粮食 ~unsaid
+- 打伤了哪吒的父亲 ~unsaid
+?1 哪吒用什么打败了三太子？ | What did Nezha beat the prince with?
+= 乾坤圈和混天绫 | 拿出乾坤圈和混天绫
+- 一把大刀 ~unsaid
+- 一根木棍 ~unsaid
+?1 哪吒的新身体是用什么做成的？ | What was Nezha's new body made of?
+= 莲花和莲藕 | 他的师父用莲花和莲藕给了他新的身体
+- 泥土 ~unsaid
+- 木头 ~unsaid
+?2 哪吒是一个怎样的人？ | What kind of person is Nezha?
+≈ 勇敢、不怕坏人、愿意为别人承担 | 哪吒一点儿也不怕 | 哪吒为了不连累百姓和父母，挺身而出
+- 胆小怕事 ~opposite
+- 只想着自己 ~opposite
+?2 哪吒为什么要一个人去承担？ | Why did Nezha take it all on himself?
+= 不想连累百姓和父母 | 哪吒为了不连累百姓和父母
+- 他想当龙王 ~unsaid
+- 他打不过龙王 ~unsaid
+?2 三太子跑出来要抓哪吒时，哪吒的表现怎么样？ | How did Nezha behave when the prince came for him?
+= 一点儿也不怕 | 哪吒一点儿也不怕
+- 吓得跑回了家 ~opposite
+- 跪下来求饶 ~opposite
+
+# 八仙过海
+传说有八位神仙，有一天他们一起去参加宴会，回来的路上来到了东海边。海上波浪滚滚，没有船，也没有桥。吕洞宾说：“我们各自拿出自己的宝贝，看谁能过海。”铁拐李把拐杖扔进海里，站在上面漂了过去；汉钟离把芭蕉扇放到水上，坐着扇子过了海；何仙姑踩着一朵荷花，轻轻地漂过了海。其他几位神仙也都用自己的宝贝过了海。后来，人们就用“八仙过海，各显神通”来比喻各人拿出自己的本领。
+?1 八位神仙为什么要想办法过海？ | Why did the Eight Immortals need a way across?
+= 海上没有船，也没有桥 | 海上波浪滚滚，没有船，也没有桥
+- 海里有妖怪 ~unsaid
+- 他们想比谁游得快 ~unsaid
+?1 何仙姑是怎样过海的？ | How did He Xiangu cross?
+= 踩着一朵荷花漂过了海 | 何仙姑踩着一朵荷花，轻轻地漂过了海
+- 站在拐杖上漂过去 ~other
+- 坐着芭蕉扇过了海 ~other
+?1 是谁提议各自拿出宝贝过海的？ | Who proposed each using a treasure?
+= 吕洞宾 | 吕洞宾说：“我们各自拿出自己的宝贝，看谁能过海。”
+- 铁拐李 ~other
+- 何仙姑 ~other
+?2 “八仙过海，各显神通”现在用来比喻什么？ | What does the saying now describe?
+= 各人拿出自己的本领 | 来比喻各人拿出自己的本领
+- 大家都坐船过海 ~unsaid
+- 只有一个人有本领 ~opposite
+?2 八位神仙过海的办法有什么特点？ | What marks the immortals' ways of crossing?
+≈ 每人用自己的宝贝，办法各不相同 | 铁拐李把拐杖扔进海里 | 汉钟离把芭蕉扇放到水上 | 何仙姑踩着一朵荷花
+- 大家用的是同一个办法 ~opposite
+- 他们都没能过海 ~opposite
+?2 从这个故事可以看出八位神仙怎么样？ | What does the tale show of the Eight?
+≈ 各有本领，遇到困难不害怕 | 我们各自拿出自己的宝贝 | 其他几位神仙也都用自己的宝贝过了海
+- 遇到大海就害怕了 ~opposite
+- 互相不帮忙、互相吵架 ~unsaid
+
+# 门神的来历
+传说很久以前，东海的度朔山上有一棵大桃树，树下住着两兄弟，哥哥叫神荼，弟弟叫郁垒。他们专门管着夜里出来害人的鬼怪，一看见坏鬼，就用草绳把它捆起来，扔去喂老虎。从那以后，鬼怪都怕他们。人们为了不让鬼怪进家门，就在桃木板上画上这两兄弟的像，过年时挂在大门两边。后来，这就成了门神。
+?1 两兄弟住在哪里？ | Where did the two brothers live?
+= 度朔山上的大桃树下 | 东海的度朔山上有一棵大桃树，树下住着两兄弟
+- 天上的宫殿里 ~unsaid
+- 东海龙宫里 ~unsaid
+?1 两兄弟看见坏鬼会怎么做？ | What did the brothers do to evil spirits?
+= 用草绳捆起来，扔去喂老虎 | 就用草绳把它捆起来，扔去喂老虎
+- 把它们放走 ~opposite
+- 请它们吃饭 ~unsaid
+?1 人们把两兄弟的像画在什么上？ | On what were the brothers painted?
+= 桃木板 | 就在桃木板上画上这两兄弟的像
+- 纸上 ~unsaid
+- 墙上 ~unsaid
+?2 人们为什么要在门上挂两兄弟的像？ | Why hang their pictures on the doors?
+= 不让鬼怪进家门 | 人们为了不让鬼怪进家门
+- 为了好看 ~unsaid
+- 为了记住他们的名字 ~unsaid
+?2 这个故事解释了什么习俗？ | What custom does the tale explain?
+= 过年在大门上贴门神 | 过年时挂在大门两边。后来，这就成了门神
+- 过年吃饺子 ~unsaid
+- 过年放鞭炮 ~unsaid
+?2 鬼怪为什么都怕两兄弟？ | Why did spirits fear the brothers?
+≈ 两兄弟专门惩治害人的鬼怪 | 他们专门管着夜里出来害人的鬼怪 | 就用草绳把它捆起来，扔去喂老虎
+- 两兄弟长得很凶 ~unsaid
+- 两兄弟会放火 ~unsaid
+
+# 长发妹
+从前，有一座高山，山下的村子缺水，人们要走很远的路去挑水。有个姑娘叫长发妹，有一天上山砍柴，拔起一个萝卜，下面竟冒出了一股清泉。这时，山神出现了，说：“你要是把泉水的事告诉别人，你就会死。”长发妹看着村里的人受苦，心里很难过。她想了又想，还是把泉水的事告诉了大家，带着大家开出了泉水。后来，一位老爷爷用自己的身体换下了长发妹，山神再也害不了她了。村子里有了水，大家都过上了好日子。
+?1 村子里遇到了什么困难？ | What trouble did the village have?
+= 缺水，要走很远的路去挑水 | 山下的村子缺水，人们要走很远的路去挑水
+- 缺粮 ~unsaid
+- 常常发大水 ~opposite
+?1 长发妹是怎样发现泉水的？ | How did Long-hair find the spring?
+= 拔起一个萝卜，下面冒出了泉水 | 拔起一个萝卜，下面竟冒出了一股清泉
+- 山神告诉她的 ~unsaid
+- 跟着小鸟找到的 ~unsaid
+?1 山神对长发妹说了什么？ | What did the mountain god say?
+= 把泉水的事告诉别人，她就会死 | 你要是把泉水的事告诉别人，你就会死
+- 要她把泉水带回家 ~unsaid
+- 要她每天来挑水 ~unsaid
+?2 长发妹是一个怎样的人？ | What kind of person is Long-hair?
+≈ 心里装着大家，为了别人不怕危险 | 长发妹看着村里的人受苦，心里很难过 | 还是把泉水的事告诉了大家
+- 胆小，只想着自己 ~opposite
+- 很懒，不爱干活 ~unsaid
+?2 长发妹知道说出秘密会死，为什么还要说？ | Why speak though it meant death?
+≈ 她不忍心看村里的人受苦 | 长发妹看着村里的人受苦，心里很难过 | 她想了又想，还是把泉水的事告诉了大家
+- 她不相信山神的话 ~unsaid
+- 她想让大家夸她 ~unsaid
+?2 知道了秘密以后，长发妹心里怎么样？ | How did she feel holding the secret?
+≈ 很为难，也很难过 | 心里很难过 | 她想了又想
+- 很得意 ~opposite
+- 一点儿也不在乎 ~opposite
+
+# 灶王爷上天
+传说每家每户的灶台上，都住着一位灶王爷。他一年到头看着这家人做的好事和坏事。到了腊月二十三，灶王爷要上天去向玉帝报告。人们怕灶王爷说坏话，就在这一天给他供上又甜又粘的糖瓜，想让他的嘴变甜，只说好话；也有人说，糖瓜把他的嘴粘住了，坏话就说不出来了。这一天就叫“小年”。
+?1 灶王爷住在哪里？ | Where does the Kitchen God live?
+= 每家每户的灶台上 | 每家每户的灶台上，都住着一位灶王爷
+- 天上的宫殿里 ~unsaid
+- 庙里 ~unsaid
+?1 灶王爷什么时候上天？ | When does he go up to heaven?
+= 腊月二十三 | 到了腊月二十三，灶王爷要上天去向玉帝报告
+- 正月初一 ~unsaid
+- 八月十五 ~unsaid
+?1 人们给灶王爷供上什么？ | What do people offer him?
+= 又甜又粘的糖瓜 | 就在这一天给他供上又甜又粘的糖瓜
+- 饺子 ~unsaid
+- 月饼 ~unsaid
+?2 人们为什么给灶王爷吃糖瓜？ | Why give him sweet melons?
+≈ 想让他上天只说好话，不说坏话 | 想让他的嘴变甜，只说好话 | 坏话就说不出来了
+- 灶王爷最爱吃甜的 ~unsaid
+- 怕灶王爷饿着 ~unsaid
+?2 这个故事解释了什么习俗？ | What custom does the tale explain?
+= 小年祭灶吃糖瓜 | 这一天就叫“小年”
+- 中秋节吃月饼 ~unsaid
+- 端午节划龙舟 ~unsaid
+?2 人们为什么怕灶王爷说坏话？ | Why fear his bad report?
+≈ 灶王爷看着全家一年做的事，要向玉帝报告 | 他一年到头看着这家人做的好事和坏事 | 要上天去向玉帝报告
+- 灶王爷会把灶台弄坏 ~unsaid
+- 灶王爷不让人做饭 ~unsaid
+
+# 聚宝盆
+从前，有个穷人叫沈万三，他心地善良。有一天，他看见几个人要杀一群青蛙，就拿出身上所有的钱，把青蛙买下来，放回了池塘。夜里，青蛙们叫个不停。第二天早上，他在池塘边捡到一个瓦盆，就拿回家洗手。他不小心把一个铜钱掉进盆里，盆里一下子变出了满满一盆铜钱。原来这是一个聚宝盆。沈万三用这些钱帮助了很多穷苦的人。
+?1 沈万三把钱用来做了什么？ | What did Shen Wansan spend his money on first?
+= 买下青蛙，放回了池塘 | 把青蛙买下来，放回了池塘
+- 买了一个瓦盆 ~unsaid
+- 买了很多吃的 ~unsaid
+?1 沈万三在哪里捡到了瓦盆？ | Where did he find the basin?
+= 池塘边 | 他在池塘边捡到一个瓦盆
+- 山上 ~unsaid
+- 集市上 ~unsaid
+?1 铜钱掉进盆里以后发生了什么？ | What happened when a coin fell in?
+= 变出了满满一盆铜钱 | 盆里一下子变出了满满一盆铜钱
+- 铜钱不见了 ~opposite
+- 盆破了 ~unsaid
+?2 沈万三为什么能得到聚宝盆？ | Why did Shen come by the treasure basin?
+≈ 他心地善良，救了青蛙，好人有好报 | 他心地善良 | 把青蛙买下来，放回了池塘 | 他在池塘边捡到一个瓦盆
+- 他在集市上买到的 ~unsaid
+- 他偷来的 ~opposite
+?2 沈万三是一个怎样的人？ | What kind of man is Shen?
+≈ 心地善良，乐于助人 | 他心地善良 | 沈万三用这些钱帮助了很多穷苦的人
+- 贪心，只想自己发财 ~opposite
+- 很凶，爱欺负人 ~opposite
+?2 这个故事想告诉人们什么？ | What does the tale tell people?
+≈ 善良的人会有好的回报 | 他心地善良 | 原来这是一个聚宝盆
+- 有了钱就不用干活了 ~unsaid
+- 青蛙很可怕 ~unsaid
+
+# 沉香救母
+传说华山上有一位三圣母，她嫁给了一个读书人，生下一个儿子叫沉香。三圣母的哥哥二郎神很生气，把她压在了华山下面。沉香长大以后，知道了这件事，下定决心要救出妈妈。他离开家，四处拜师学本领，吃了很多苦。学成以后，他拿着一把神斧来到华山，打败了舅舅，举起神斧，用力一劈，华山裂开了，三圣母终于被救了出来。
+?1 三圣母为什么被压在华山下面？ | Why was the Third Holy Mother pinned under Mount Hua?
+= 她嫁给读书人，她的哥哥很生气 | 她嫁给了一个读书人 | 三圣母的哥哥二郎神很生气
+- 她偷了天上的宝贝 ~unsaid
+- 她打伤了沉香 ~unsaid
+?1 沉香为了救妈妈，做了什么？ | What did Chenxiang do to save his mother?
+= 四处拜师学本领，吃了很多苦 | 四处拜师学本领，吃了很多苦
+- 一直在家里等着 ~opposite
+- 去求舅舅放了妈妈 ~unsaid
+?1 沉香是怎样救出妈妈的？ | How did he free her?
+= 用神斧劈开了华山 | 举起神斧，用力一劈，华山裂开了
+- 把华山搬走了 ~unsaid
+- 舅舅放了妈妈 ~unsaid
+?2 沉香是一个怎样的孩子？ | What kind of child is Chenxiang?
+≈ 爱妈妈，有决心，不怕吃苦 | 下定决心要救出妈妈 | 四处拜师学本领，吃了很多苦
+- 胆小，遇到困难就放弃 ~opposite
+- 很懒，不肯学本领 ~opposite
+?2 “下定决心”说明沉香怎么样？ | What does 下定决心 show?
+= 一定要救出妈妈 | 下定决心要救出妈妈
+- 他还没想好要不要救 ~opposite
+- 他不想救妈妈 ~opposite
+?2 妈妈被救出来时，沉香心里会怎么样？ | How would Chenxiang feel when she is freed?
+≈ 非常高兴，觉得吃的苦都值得 | 三圣母终于被救了出来 | 吃了很多苦
+- 很难过 ~opposite
+- 很后悔 ~opposite
+
+# 端午节的传说
+传说两千多年前，楚国有一位大诗人叫屈原。他很爱自己的国家，可是国王不听他的话，还把他赶出了都城。后来，楚国被打败了，屈原很伤心，在五月初五这一天跳进了汨罗江。百姓们知道了，划着船在江上找他，又把粽子扔进江里，想让鱼虾吃饱了，不去伤害屈原的身体。从那以后，每年五月初五，人们就划龙舟、吃粽子，来纪念屈原。
+?1 屈原是一个什么人？ | Who was Qu Yuan?
+= 楚国的大诗人 | 楚国有一位大诗人叫屈原
+- 楚国的国王 ~unsaid
+- 一个渔夫 ~unsaid
+?1 屈原是在哪一天跳江的？ | On what day did Qu Yuan leap into the river?
+= 五月初五 | 在五月初五这一天跳进了汨罗江
+- 八月十五 ~unsaid
+- 正月初一 ~unsaid
+?1 百姓为什么把粽子扔进江里？ | Why did people throw zongzi into the river?
+= 让鱼虾吃饱了，不去伤害屈原的身体 | 想让鱼虾吃饱了，不去伤害屈原的身体
+- 给屈原送吃的 ~unsaid
+- 让江水变甜 ~unsaid
+?2 这个故事解释了什么习俗？ | What custom does the tale explain?
+= 端午节划龙舟、吃粽子 | 每年五月初五，人们就划龙舟、吃粽子
+- 中秋节赏月 ~unsaid
+- 春节贴对联 ~unsaid
+?2 楚国被打败后，屈原心里怎么样？ | How did Qu Yuan feel when Chu was beaten?
+= 很伤心 | 屈原很伤心
+- 很高兴 ~opposite
+- 一点儿也不在乎 ~opposite
+?2 百姓为什么要纪念屈原？ | Why do people remember Qu Yuan?
+≈ 他很爱自己的国家，百姓敬爱他 | 他很爱自己的国家 | 来纪念屈原
+- 他是国王 ~unsaid
+- 他会划龙舟 ~unsaid
 `;
 
 /** NARRATIVES_4 are the narratives of reading-4-narrative, written for the subject. */
@@ -835,4 +1386,274 @@ export const NARRATIVES_4 = `
 ≈ 重视友谊，有担当 | 这是我自己做的，赔给你 | 小军拿着一只新风筝等在我家门口 | 虽然画得不太像
 - 小气，一点也不讲道理 ~opposite
 - 爱发脾气 ~who
+
+# 一碗面条
+那天放学下着大雨，我没带伞，在校门口等了很久，爸爸妈妈都没来。门口卖面的李叔叔看见了，招手让我进店里坐。他给我煮了一碗热面条，上面还放了一个鸡蛋。我说我没带钱，李叔叔笑着说：“不要钱，吃吧，别冻着。”我吃着面，身上一下子暖和起来。后来妈妈来了，要给李叔叔钱，他怎么也不收。从那以后，我每次路过面店，都要大声地喊一声：“李叔叔好！”
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 下雨天“我”没人接，卖面的李叔叔请“我”吃了一碗热面条 | 他给我煮了一碗热面条
+- 李叔叔的面店生意很好，每天都有很多人去吃面 ~unsaid
+- 那天放学下着大雨 ~detail
+?1 李叔叔为什么不收钱？ | Why would Uncle Li take no money?
+≈ 他是好心帮“我”，不是为了钱 | 不要钱，吃吧，别冻着 | 他怎么也不收
+- “我”付过钱了 ~opposite
+- 那碗面不好吃 ~unsaid
+?1 妈妈来了以后做了什么？ | What did Mother do when she came?
+= 要给李叔叔钱 | 要给李叔叔钱
+- 带“我”去吃别的东西 ~unsaid
+- 批评了“我” ~unsaid
+?2 “我吃着面，身上一下子暖和起来”，“我”心里感到怎么样？ | How did "I" feel, warming up over the noodles?
+≈ 很温暖，很感动 | 我吃着面，身上一下子暖和起来 | 不要钱，吃吧，别冻着
+- 很害怕 ~unsaid
+- 很生气 ~opposite
+?2 李叔叔是一个怎样的人？ | What kind of man is Uncle Li?
+≈ 热心、善良，关心别人 | 招手让我进店里坐 | 不要钱，吃吧，别冻着 | 他怎么也不收
+- 很小气 ~opposite
+- 只想着赚钱 ~opposite
+?2 “我”每次路过面店都大声问好，表达了什么？ | What does "I" greeting him loudly show?
+≈ “我”一直记着、感谢李叔叔 | 我每次路过面店，都要大声地喊一声 | 李叔叔好
+- “我”想再吃一碗面 ~unsaid
+- “我”怕李叔叔 ~opposite
+
+# 补好的书包
+我的书包用了三年，带子断了。我跟妈妈说要买一个新的，妈妈说：“我先帮你补一补。”我很不高兴，觉得旧书包太难看了。第二天早上，我看见书包放在桌上，带子已经缝好了，上面还绣了一朵小小的红花。妈妈的眼睛红红的，我才知道她昨晚缝到了半夜。我背起书包，觉得它一点儿也不难看了。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 妈妈连夜帮“我”补好了书包，“我”不再嫌它难看了 | 我背起书包，觉得它一点儿也不难看了
+- 妈妈给“我”买了一个漂亮的新书包 ~opposite
+- 书包的带子断了 ~detail
+?1 书包补好以后是什么样子？ | What did the bag look like mended?
+= 带子缝好了，上面绣了一朵小红花 | 带子已经缝好了，上面还绣了一朵小小的红花
+- 换了一条新带子 ~unsaid
+- 还是断着 ~opposite
+?1 “我”是怎么知道妈妈缝到半夜的？ | How did "I" learn she sewed till midnight?
+= 看见妈妈的眼睛红红的 | 妈妈的眼睛红红的，我才知道她昨晚缝到了半夜
+- 爸爸告诉“我”的 ~unsaid
+- “我”半夜醒来看见的 ~unsaid
+?2 一开始，“我”为什么不高兴？ | Why was "I" unhappy at first?
+= 觉得旧书包太难看了 | 我很不高兴，觉得旧书包太难看了
+- 书包太重了 ~unsaid
+- 妈妈骂了“我” ~unsaid
+?2 “我”的心情前后有什么变化？ | How do "my" feelings change?
+= 从不高兴变得感动、喜欢 | 我很不高兴 | 觉得它一点儿也不难看了
+- 从高兴变得不高兴 ~opposite
+- 一直不高兴 ~opposite
+?2 “觉得它一点儿也不难看了”，是因为什么？ | Why does the bag no longer seem ugly?
+≈ 书包里有妈妈的爱 | 我才知道她昨晚缝到了半夜 | 上面还绣了一朵小小的红花
+- 书包变成了新的 ~unsaid
+- 同学们都说好看 ~unsaid
+
+# 老师的红笔
+王老师有一支红笔，用了很多年。每次改作业，她都用这支红笔，在写得好的字旁边画一个小红圈，在错的地方轻轻画一条线。有一次，我的作文写得很糟，我以为老师会批评我。可是作业本发下来，上面只有一行红字：“你写的小狗真可爱，下次写得再长一点，好吗？”我看了好几遍，那天晚上，我把作文重新写了一遍。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 王老师用红笔鼓励“我”，让“我”愿意重写作文 | 我把作文重新写了一遍
+- 王老师有一支用了很多年的红笔 ~detail
+- 王老师狠狠批评了“我”的作文 ~opposite
+?1 王老师在写得好的字旁边画什么？ | What does she mark beside good characters?
+= 一个小红圈 | 在写得好的字旁边画一个小红圈
+- 一条线 ~changed
+- 一颗星星 ~unsaid
+?1 作文本上写了什么？ | What was written on the essay?
+= 你写的小狗真可爱，下次写得再长一点，好吗？ | 你写的小狗真可爱，下次写得再长一点，好吗
+- 写得太差了，重写 ~opposite
+- 什么也没写 ~opposite
+?2 作文本发下来以前，“我”心里怎么想？ | What did "I" think before the book came back?
+= 以为老师会批评“我” | 我以为老师会批评我
+- 以为老师会表扬“我” ~opposite
+- 一点儿也不担心 ~opposite
+?2 “我看了好几遍”说明“我”的心情怎么样？ | What does reading it many times show?
+≈ 没想到，很高兴，也很感动 | 我看了好几遍 | 你写的小狗真可爱
+- 看不懂老师的字 ~unsaid
+- 很生气 ~opposite
+?2 王老师是一个怎样的老师？ | What kind of teacher is Ms Wang?
+≈ 细心，会鼓励学生 | 在写得好的字旁边画一个小红圈 | 在错的地方轻轻画一条线 | 你写的小狗真可爱
+- 很凶，爱批评人 ~opposite
+- 不认真改作业 ~opposite
+
+# 楼下的修车摊
+我家楼下有个修车摊，修车的是一位老爷爷。他的手又黑又粗，可修起车来又快又好。有一天我的车坏了，推到他那里，他修好了，只收了一块钱。我问他为什么这么便宜，他说：“你们小孩子上学要用车，我收个本钱就行了。”冬天，他的手冻裂了，还是每天坐在路边。有一天，修车摊不见了，我心里空空的。后来听说，老爷爷回老家去了。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 楼下修车的老爷爷手艺好、收钱少，后来回了老家 | 后来听说，老爷爷回老家去了
+- 修车的老爷爷手又黑又粗 ~detail
+- 老爷爷修车收很多钱，大家都不喜欢他 ~opposite
+?1 老爷爷修好“我”的车，收了多少钱？ | How much did he charge?
+= 一块钱 | 只收了一块钱
+- 十块钱 ~changed
+- 没收钱 ~changed
+?1 修车摊后来怎么样了？ | What became of the stall?
+= 不见了，老爷爷回了老家 | 有一天，修车摊不见了 | 后来听说，老爷爷回老家去了
+- 开成了一家大店 ~unsaid
+- 搬到了学校门口 ~unsaid
+?2 老爷爷为什么收得这么少？ | Why did he charge so little?
+= 孩子们上学要用车，他只收个本钱 | 你们小孩子上学要用车，我收个本钱就行了
+- 他的手艺不好 ~opposite
+- 他不想修车了 ~unsaid
+?2 修车摊不见了，“我”心里怎么样？ | How did "I" feel when the stall was gone?
+= 空空的 | 我心里空空的
+- 很高兴 ~opposite
+- 一点儿也不在意 ~opposite
+?2 “冬天，他的手冻裂了，还是每天坐在路边”，表现了老爷爷怎样的品质？ | What does working on with chapped hands show?
+≈ 勤劳，不怕吃苦 | 冬天，他的手冻裂了，还是每天坐在路边 | 他的手又黑又粗
+- 他很懒 ~opposite
+- 他不怕冷，冬天不冷 ~literal
+
+# 我和弟弟
+弟弟比我小三岁，总爱跟着我。我写作业，他在旁边问东问西；我和同学玩，他也要跟着去。我常常嫌他烦，有一次还冲他喊：“你别跟着我了！”弟弟愣了一下，没有说话，慢慢地走开了。晚上我回家，看见桌上放着一张画，画上是两个手拉手的小人，旁边歪歪扭扭地写着：“哥哥和我。”我拿着画，心里很难受，跑过去抱住了弟弟。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= “我”嫌弟弟烦冲他喊，看到弟弟的画后后悔了 | 我拿着画，心里很难受，跑过去抱住了弟弟
+- 弟弟比“我”小三岁 ~detail
+- 弟弟冲“我”喊，“我”很生气 ~unsaid
+?1 弟弟画了什么？ | What did the little brother draw?
+= 两个手拉手的小人 | 画上是两个手拉手的小人
+- 一只小狗 ~unsaid
+- 一座房子 ~unsaid
+?1 被“我”喊了以后，弟弟怎么做的？ | What did he do after "I" shouted?
+= 愣了一下，没说话，慢慢走开了 | 弟弟愣了一下，没有说话，慢慢地走开了
+- 大哭着去找妈妈 ~unsaid
+- 也冲“我”大喊 ~opposite
+?2 “我”为什么冲弟弟喊？ | Why did "I" shout at him?
+= 嫌他总跟着，很烦 | 我常常嫌他烦
+- 弟弟弄坏了“我”的东西 ~unsaid
+- 弟弟打了“我” ~unsaid
+?2 看到画以后，“我”的心情怎么样？ | How did "I" feel seeing the picture?
+= 很难受，后悔了 | 我拿着画，心里很难受
+- 很高兴 ~opposite
+- 很生气 ~opposite
+?2 弟弟为什么总爱跟着“我”？ | Why does he always follow "me"?
+≈ 他喜欢哥哥，想和哥哥在一起 | 总爱跟着我 | 哥哥和我
+- 他想抢“我”的东西 ~unsaid
+- 妈妈让他看着“我” ~unsaid
+
+# 第一次去菜市场
+星期天，妈妈给了我二十块钱，让我自己去菜市场买菜。我拿着单子，又高兴又紧张。卖菜的阿姨说青菜三块一斤，我买了两斤，她找给我十四块。我又买了一斤西红柿和一块豆腐。走到门口一算，钱好像不对，我又跑回去。原来阿姨多找了我五块钱，我把钱还给了她。阿姨笑着夸我是个诚实的孩子，还送了我一根葱。回家的路上，我走得特别轻快。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= “我”第一次自己买菜，发现阿姨多找了钱，还了回去 | 原来阿姨多找了我五块钱，我把钱还给了她
+- “我”买了一斤西红柿 ~detail
+- “我”买菜时丢了钱，很着急 ~unsaid
+?1 妈妈给了“我”多少钱？ | How much did Mother give?
+= 二十块 | 妈妈给了我二十块钱
+- 十四块 ~changed
+- 五块 ~changed
+?1 阿姨多找了“我”多少钱？ | How much too much change?
+= 五块 | 原来阿姨多找了我五块钱
+- 十四块 ~changed
+- 三块 ~changed
+?2 拿着单子去买菜时，“我”的心情怎么样？ | How did "I" feel setting out?
+= 又高兴又紧张 | 我拿着单子，又高兴又紧张
+- 很害怕，不想去 ~opposite
+- 很生气 ~unsaid
+?2 “我走得特别轻快”说明“我”心里怎么样？ | What does walking lightly home show?
+≈ 做了对的事，心里很高兴 | 阿姨笑着夸我是个诚实的孩子 | 回家的路上，我走得特别轻快
+- 怕妈妈等急了 ~unsaid
+- 东西很轻 ~literal
+?2 从这件事可以看出“我”是一个怎样的孩子？ | What does the episode show "me" to be?
+≈ 诚实、细心 | 走到门口一算，钱好像不对 | 我把钱还给了她 | 诚实的孩子
+- 粗心，不会算账 ~opposite
+- 爱占便宜 ~opposite
+
+# 爷爷的老花镜
+爷爷有一副老花镜，戴了很多年，镜腿用线缠了一圈又一圈。我说：“爷爷，换一副新的吧。”爷爷摇摇头：“还能用。”我知道爷爷舍不得花钱。爷爷生日那天，我用自己存的零花钱，给爷爷买了一副新眼镜。爷爷戴上新眼镜，拿起报纸看了又看，笑得眼睛都眯成了一条线。可是我发现，那副旧眼镜，爷爷还是好好地放在抽屉里。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= “我”用零花钱给爷爷买了新眼镜，爷爷很高兴，还留着旧的 | 给爷爷买了一副新眼镜
+- 爷爷的眼镜腿用线缠着 ~detail
+- 爷爷自己去买了一副新眼镜 ~unsaid
+?1 旧眼镜是什么样子？ | What was the old pair like?
+= 镜腿用线缠了一圈又一圈 | 镜腿用线缠了一圈又一圈
+- 和新的一样 ~opposite
+- 镜片碎了 ~unsaid
+?1 新眼镜是用什么钱买的？ | What paid for the new glasses?
+= “我”自己存的零花钱 | 我用自己存的零花钱
+- 爸爸给的钱 ~unsaid
+- 爷爷的钱 ~unsaid
+?2 爷爷为什么不换新眼镜？ | Why would Grandpa not get new ones?
+= 舍不得花钱 | 我知道爷爷舍不得花钱
+- 新眼镜不好看 ~unsaid
+- 他看得很清楚 ~unsaid
+?2 爷爷戴上新眼镜时，心情怎么样？ | How did Grandpa feel in his new glasses?
+= 很高兴 | 笑得眼睛都眯成了一条线
+- 很生气 ~opposite
+- 很难过 ~opposite
+?2 爷爷为什么还留着旧眼镜？ | Why does Grandpa keep the old pair?
+≈ 他节俭，也舍不得陪了自己很多年的东西 | 戴了很多年 | 爷爷还是好好地放在抽屉里 | 我知道爷爷舍不得花钱
+- 新眼镜坏了 ~unsaid
+- 他想把旧眼镜送人 ~unsaid
+
+# 一棵小树苗
+春天，我和爸爸在院子里种了一棵小树苗。我每天给它浇水，还在本子上记它长了多高。夏天的一个夜里，刮起了大风，我担心得睡不着。第二天一早，我跑到院子里，小树苗被吹弯了腰，可是没有断。我和爸爸用木棍和布条把它绑直。过了几天，小树苗又长出了新叶子。我摸着它的叶子说：“你真勇敢。”
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= “我”种的小树苗被大风吹弯，“我”和爸爸把它扶直，它又长出了新叶 | 小树苗又长出了新叶子
+- 春天“我”和爸爸种了一棵树苗 ~onepart
+- 小树苗被大风吹断了 ~opposite
+?1 “我”每天为小树苗做什么？ | What did "I" do for it every day?
+= 浇水，记它长了多高 | 我每天给它浇水，还在本子上记它长了多高
+- 给它施肥 ~unsaid
+- 给它唱歌 ~unsaid
+?1 “我们”用什么把小树苗绑直？ | What did "we" tie it straight with?
+= 木棍和布条 | 我和爸爸用木棍和布条把它绑直
+- 绳子和铁丝 ~unsaid
+- 胶带 ~unsaid
+?2 刮大风的夜里，“我”为什么睡不着？ | Why could "I" not sleep in the storm?
+= 担心小树苗 | 我担心得睡不着
+- 风声太吵 ~unsaid
+- “我”很冷 ~unsaid
+?2 看到小树苗长出新叶，“我”心里怎么样？ | How did "I" feel seeing the new leaves?
+≈ 很高兴，很佩服小树苗 | 你真勇敢 | 我摸着它的叶子说
+- 很难过 ~opposite
+- 一点儿也不在意 ~opposite
+?2 从文中可以看出“我”对小树苗怎么样？ | How does "I" feel about the sapling?
+≈ 很爱护它 | 我每天给它浇水 | 我担心得睡不着 | 我和爸爸用木棍和布条把它绑直
+- 一点儿也不关心 ~opposite
+- 讨厌它 ~opposite
+
+# 借橡皮
+考试的时候，我发现自己的橡皮不见了，急得满头大汗。同桌小芳看见了，把她的橡皮掰成两半，递给我一半。可是我们前几天刚吵过架，好几天没说话了。我愣了一下，接过橡皮，小声说了句“谢谢”。考完试，我把一块新橡皮放在她桌上，她笑了，我也笑了。从那天起，我们又成了好朋友。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 吵过架的同桌把橡皮分给“我”，两个人又和好了 | 从那天起，我们又成了好朋友
+- 考试时“我”的橡皮不见了 ~onepart
+- 同桌不肯借橡皮，“我们”吵了一架 ~opposite
+?1 小芳是怎样借橡皮给“我”的？ | How did Xiaofang lend it?
+= 把她的橡皮掰成两半，递给“我”一半 | 把她的橡皮掰成两半，递给我一半
+- 把整块橡皮都给了“我” ~unsaid
+- 让老师拿给“我” ~unsaid
+?1 考完试，“我”做了什么？ | What did "I" do after the test?
+= 把一块新橡皮放在她桌上 | 我把一块新橡皮放在她桌上
+- 把半块橡皮扔了 ~unsaid
+- 又和她吵了一架 ~opposite
+?2 发现橡皮不见了，“我”心里怎么样？ | How did "I" feel missing the eraser?
+= 很着急 | 急得满头大汗
+- 很高兴 ~opposite
+- 一点儿也不在乎 ~opposite
+?2 “我愣了一下”，为什么会愣？ | Why did "I" freeze for a moment?
+≈ 没想到刚吵过架的同桌会帮“我” | 我们前几天刚吵过架 | 我愣了一下
+- 橡皮太小了 ~unsaid
+- 没听清她说什么 ~unsaid
+?2 小芳是一个怎样的同学？ | What kind of classmate is Xiaofang?
+≈ 大方，不记仇，愿意帮助别人 | 把她的橡皮掰成两半，递给我一半 | 我们前几天刚吵过架
+- 小气，爱记仇 ~opposite
+- 爱和别人吵架 ~unsaid
+
+# 车站的等待
+每年过年，爸爸都从很远的城市回来。今年，我和妈妈一早就到车站去接他。火车晚点了，我们在寒风里等了两个多小时。我冻得直跺脚，一次次问妈妈：“爸爸怎么还不来？”终于，火车进站了，我一眼就看见了背着大包的爸爸，冲过去扑进了他的怀里。爸爸的脸冰冰的，可是他的怀里好暖和。
+?1 这篇短文主要讲了什么？ | What is the narrative mainly about?
+= 过年时“我”和妈妈在车站等了很久，终于接到了爸爸 | 我一眼就看见了背着大包的爸爸
+- 火车晚点了两个多小时 ~detail
+- 爸爸来车站接“我”和妈妈 ~unsaid
+?1 “我们”在车站等了多久？ | How long did "we" wait?
+= 两个多小时 | 我们在寒风里等了两个多小时
+- 半个小时 ~changed
+- 一整天 ~changed
+?1 看见爸爸，“我”做了什么？ | What did "I" do on seeing Father?
+= 冲过去扑进了他的怀里 | 冲过去扑进了他的怀里
+- 站着不动 ~opposite
+- 哭着跑开了 ~unsaid
+?2 “一次次问妈妈”说明“我”心里怎么样？ | What does asking again and again show?
+= 很着急，盼着爸爸快来 | 一次次问妈妈：“爸爸怎么还不来？”
+- 很害怕爸爸 ~opposite
+- 很想回家 ~unsaid
+?2 “他的怀里好暖和”，表达了“我”怎样的感受？ | What does "his arms were so warm" express?
+≈ 见到爸爸的幸福和温暖 | 可是他的怀里好暖和 | 冲过去扑进了他的怀里
+- 爸爸穿得很厚 ~literal
+- 爸爸生病发烧了 ~unsaid
+?2 为什么“我”冻得直跺脚还要等？ | Why wait on though freezing?
+≈ “我”很想念爸爸，盼着见到他 | 每年过年，爸爸都从很远的城市回来 | 爸爸怎么还不来
+- 妈妈不让“我”走 ~unsaid
+- 车站里很好玩 ~unsaid
 `;
