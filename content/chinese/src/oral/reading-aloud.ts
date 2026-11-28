@@ -117,7 +117,7 @@ function readingAloudTopic(grade: number): TopicDef {
         t("Reading Aloud", "朗读课文"),
         t(
           `Read in standard Mandarin, clearly and at an even speed, as if reading to a listener. Keep the characters of a word together, pause a little at a comma and longer at a full stop, and let a question rise and an exclamation sound like one. Take “${shown}”. ${pauseStep(shown).en} An accent of your region does not count against you.\n\n> **Watch out.** Read every character as written, without adding, leaving out or repeating any, even a small one such as 的 or 了: the reading is checked character by character.`,
-          `用普通话朗读，声音响亮，速度均匀，像读给别人听。一个词语里的字连起来读，逗号处稍停，句号处停得长一些，问句和感叹句读出相应的语气。比如“${shown}”：${pauseStep(shown)["zh-CN"]}带一点地方口音不要紧。\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
+          `用普通话朗读，声音响亮，速度均匀，像读给别人听。一个词语里的字连起来读，逗号处稍停，句号处停得长一些，问话和表示惊叹的句子读出相应的语气。比如“${shown}”：${pauseStep(shown)["zh-CN"]}带一点地方口音不要紧。\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
         ),
         fromBank(bank),
       ),

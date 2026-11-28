@@ -1,6 +1,7 @@
 import { createRng, type Problem, type Text } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
+import { childTopicIds } from "./child.ts";
 import { chinese } from "./index.ts";
 import { glossCourses, reachCourses, taughtBy } from "./reach.ts";
 
@@ -59,6 +60,7 @@ describe("within the learner's reach", () => {
 
   it("glosses words of the questions of levels 1 to 3, never a word among the options or the answer", () => {
     const glossed = topicsOf(glossCourses(chinese.courses).map((c) => c.id));
+    const children = childTopicIds(chinese.courses);
     let glosses = 0;
     const leaks: string[] = [];
     for (const id of glossed) {
@@ -71,7 +73,9 @@ describe("within the learner's reach", () => {
             const word = m[1]!.replace(/<rt>[^<]*<\/rt>/gu, "").replace(/<[^>]*>/gu, "");
             if (shown.some((s) => s.includes(word))) leaks.push(`${id} ${kp.id}: ${word}`);
           }
-          expect(problem.prompt["zh-CN"], `${id} keeps its Chinese text as it is`).not.toMatch(/<ruby>|class="gloss"/u);
+          // The topics of grades 1 and 2 write pinyin over their Chinese for a child.
+          if (!children.has(id))
+            expect(problem.prompt["zh-CN"], `${id} keeps its Chinese text as it is`).not.toMatch(/<ruby>|class="gloss"/u);
         }
       }
     }

@@ -47,28 +47,31 @@ export function toneConfusion(a: number, b: number): Text {
 
 /** SAID says how each initial is said, in English and in Chinese. */
 export const SAID: Readonly<Record<string, readonly [string, string]>> = {
-  b: ["said with both lips, without a puff of air", "双唇音，不送气"],
-  p: ["said with both lips and a puff of air", "双唇音，送气"],
-  m: ["said with both lips, through the nose", "双唇鼻音"],
-  f: ["said with the upper teeth on the lower lip", "唇齿音，上齿碰下唇"],
-  d: ["said with the tongue tip behind the upper teeth, without a puff of air", "舌尖中音，不送气"],
-  t: ["said with the tongue tip behind the upper teeth and a puff of air", "舌尖中音，送气"],
-  n: ["said with the tongue tip behind the upper teeth, through the nose", "舌尖中音，鼻音"],
-  l: ["said with the tongue tip behind the upper teeth, the air passing over the sides of the tongue", "舌尖中音，边音"],
-  g: ["said with the back of the tongue, without a puff of air", "舌根音，不送气"],
-  k: ["said with the back of the tongue and a puff of air", "舌根音，送气"],
-  h: ["breathed out past the back of the tongue", "舌根音，擦音"],
-  j: ["said with the flat of the tongue on the palate, without a puff of air", "舌面音，不送气"],
-  q: ["said with the flat of the tongue on the palate and a puff of air", "舌面音，送气"],
-  x: ["hissed with the flat of the tongue near the palate", "舌面音，擦音"],
-  zh: ["said with the tongue tip curled back, without a puff of air", "翘舌音，不送气"],
-  ch: ["said with the tongue tip curled back and a puff of air", "翘舌音，送气"],
-  sh: ["hissed with the tongue tip curled back", "翘舌音，擦音"],
-  r: ["said with the tongue tip curled back and the voice on", "翘舌音，浊音"],
-  z: ["said with the tongue tip behind the front teeth, without a puff of air", "平舌音，不送气"],
-  c: ["said with the tongue tip behind the front teeth and a puff of air", "平舌音，送气"],
-  s: ["hissed with the tongue tip behind the front teeth", "平舌音，擦音"],
-  "": ["begun with the final, with no initial", "零声母，直接从韵母开始"],
+  b: ["said with both lips, without a puff of air", "两片嘴唇合上再张开、不吐气的音"],
+  p: ["said with both lips and a puff of air", "两片嘴唇合上再张开、吐出一股气的音"],
+  m: ["said with both lips, through the nose", "两片嘴唇合上、声音从鼻子出来的音"],
+  f: ["said with the upper teeth on the lower lip", "上牙碰着下嘴唇的音"],
+  d: ["said with the tongue tip behind the upper teeth, without a puff of air", "舌尖顶住上牙床、不吐气的音"],
+  t: ["said with the tongue tip behind the upper teeth and a puff of air", "舌尖顶住上牙床、吐出一股气的音"],
+  n: ["said with the tongue tip behind the upper teeth, through the nose", "舌尖顶住上牙床、声音从鼻子出来的音"],
+  l: [
+    "said with the tongue tip behind the upper teeth, the air passing over the sides of the tongue",
+    "舌尖顶住上牙床、气从舌头两边出来的音",
+  ],
+  g: ["said with the back of the tongue, without a puff of air", "舌头后部抬起、不吐气的音"],
+  k: ["said with the back of the tongue and a puff of air", "舌头后部抬起、吐出一股气的音"],
+  h: ["breathed out past the back of the tongue", "气从舌头后部擦出来的音"],
+  j: ["said with the flat of the tongue on the palate, without a puff of air", "舌面贴住上腭、不吐气的音"],
+  q: ["said with the flat of the tongue on the palate and a puff of air", "舌面贴住上腭、吐出一股气的音"],
+  x: ["hissed with the flat of the tongue near the palate", "舌面靠近上腭、气擦出来的音"],
+  zh: ["said with the tongue tip curled back, without a puff of air", "翘舌音，舌尖翘起、不吐气"],
+  ch: ["said with the tongue tip curled back and a puff of air", "翘舌音，舌尖翘起、吐出一股气"],
+  sh: ["hissed with the tongue tip curled back", "翘舌音，舌尖翘起、气擦出来"],
+  r: ["said with the tongue tip curled back and the voice on", "翘舌音，舌尖翘起、嗓子出声"],
+  z: ["said with the tongue tip behind the front teeth, without a puff of air", "平舌音，舌尖抵住上牙背、不吐气"],
+  c: ["said with the tongue tip behind the front teeth and a puff of air", "平舌音，舌尖抵住上牙背、吐出一股气"],
+  s: ["hissed with the tongue tip behind the front teeth", "平舌音，舌尖靠近上牙背、气擦出来"],
+  "": ["begun with the final, with no initial", "没有声母、直接从韵母读起的音"],
 };
 
 /** said is how an initial is said, in English and in Chinese. */
@@ -76,8 +79,8 @@ export const said = (initial: string): readonly [string, string] => SAID[initial
 
 /** nasal says how a final ending in n or ng ends, or undefined for another final. */
 export function nasal(final: string): readonly [string, string] | undefined {
-  if (final.endsWith("ng")) return ["a back nasal, ending with the back of the tongue raised", "后鼻韵母，收音时舌根抬起"];
-  if (final.endsWith("n")) return ["a front nasal, ending with the tongue tip behind the upper teeth", "前鼻韵母，收音时舌尖抵住上齿龈"];
+  if (final.endsWith("ng")) return ["a back nasal, ending with the back of the tongue raised", "后鼻韵母，收音时舌头后部抬起"];
+  if (final.endsWith("n")) return ["a front nasal, ending with the tongue tip behind the upper teeth", "前鼻韵母，收音时舌尖抵住上牙床"];
   return undefined;
 }
 

@@ -1,11 +1,12 @@
 // Recognition topics (docs/chinese-curriculum.md §5.1): a batch of 12 characters, each linked to its sound and to words
-// the learner already speaks. One knowledge point reads a character in a word, typing its pinyin; the other writes a
-// word heard as pinyin, choosing its character among two a reader might take for it.
+// the learner already speaks. One knowledge point reads a character in a word, typing its pinyin, or in grades 1 and 2,
+// where a child does not type yet, choosing it among readings a child may take for it; the other writes a word heard
+// as pinyin, choosing its character among two a reader might take for it.
 
 import { type Text, type TopicDef, t } from "@ga/content";
 import { type ChoiceItem, choiceGenerator, point, type TypedItem, toneless, typedGenerator, withMarks } from "@ga/subject-chinese";
 
-import { notThis, toneName, typedAs } from "./teach.ts";
+import { notThis, toneName, toneOf, typedAs } from "./teach.ts";
 
 /** CharacterWord is a word that uses a character, with the character's reading in it. */
 export interface CharacterWord {
@@ -56,6 +57,26 @@ export interface RecognitionSpec {
   readonly entries: readonly CharacterEntry[];
   /** known are the characters of every grade, by character: what the reasons say of a confusable character. */
   readonly known: ReadonlyMap<string, CharacterEntry>;
+  /** byChoice has a reading chosen among others instead of typed, for a child who does not type yet. */
+  readonly byChoice?: boolean;
+}
+
+/** MISTAKEN are, for each tone from the light tone, 0, to the fourth, the two tones a child most often hears for it. */
+const MISTAKEN: readonly (readonly [number, number])[] = [
+  [1, 4],
+  [4, 2],
+  [3, 1],
+  [2, 4],
+  [1, 3],
+];
+
+/** mistakenReadings are two readings a child may give a character in a word: its usual one where the word reads it otherwise, else other tones. */
+function mistakenReadings(entry: CharacterEntry, word: CharacterWord): readonly [string, string] {
+  const nfc = (s: string) => s.normalize("NFC");
+  const bare = toneless(word.reading);
+  const tones = MISTAKEN[toneOf(word.reading)]!.map((tone) => withMarks(`${bare}${tone === 0 ? 5 : tone}`));
+  const out = nfc(word.reading) === nfc(entry.reading) ? tones : [entry.reading, ...tones.filter((r) => nfc(r) !== nfc(entry.reading))];
+  return [out[0]!, out[1]!];
 }
 
 const bold = (word: string, char: string): string => word.replaceAll(char, `**${char}**`);
@@ -117,10 +138,15 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
         `The tone is part of the answer: ${toneless(shown.reading)} without its tone, or with another tone, is not ${shown.char}. Say the word aloud and listen for the tone.`,
         `声调也是答案的一部分：不带声调的 ${toneless(shown.reading)}，或者换了声调，都不是“${shown.char}”。把词语读出声，听准声调。`,
       );
-  const readingInstance = t(
-    `Take **${shown.char}** in ${own.text}. Say the word, and the character has its sound in it: ${own.reading}, with ${toneName(own.reading).en}. Type it as ${own.reading}, or as ${typedAs(own.reading)}.`,
-    `比如“${own.text}”里的“**${shown.char}**”。把词说出来，字音就在词里：${own.reading}，${toneName(own.reading)["zh-CN"]}。输入 ${own.reading}，或者 ${typedAs(own.reading)}。`,
-  );
+  const readingInstance = spec.byChoice
+    ? t(
+        `Take **${shown.char}** in ${own.text}. Say the word, and the character has its sound in it: ${own.reading}, with ${toneName(own.reading).en}.`,
+        `比如“${own.text}”里的“**${shown.char}**”。把词说出来，字音就在词里：${own.reading}，${toneName(own.reading)["zh-CN"]}。`,
+      )
+    : t(
+        `Take **${shown.char}** in ${own.text}. Say the word, and the character has its sound in it: ${own.reading}, with ${toneName(own.reading).en}. Type it as ${own.reading}, or as ${typedAs(own.reading)}.`,
+        `比如“${own.text}”里的“**${shown.char}**”。把词说出来，字音就在词里：${own.reading}，${toneName(own.reading)["zh-CN"]}。输入 ${own.reading}，或者 ${typedAs(own.reading)}。`,
+      );
 
   // The instance of telling apart: the first character in its first word, against its two confusable characters.
   const firstFound: Found = { entry: first, word: first.words[0] };
@@ -142,6 +168,45 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
         `A character that looks alike is not the same: ${c1} looks like ${first.char} but is read ${known.get(c1)?.reading}. Look at the whole character, then read the word back with it.`,
         `长得像不等于是同一个字：“${c1}”和“${first.char}”很像，可它读 ${known.get(c1)?.reading}。要看清整个字，再把它放回词语里读一读。`,
       );
+
+  const foundBold = (shown: string): Found => {
+    const found = byBold.get(shown);
+    if (!found) throw new Error(`${spec.id}: no item ${shown}`);
+    return found;
+  };
+  /** readingWhy is the solution of reading a character in a word: its sound there, checked in another word. */
+  const readingWhy = (right: string, shown: string): Text => {
+    const { entry, word } = foundBold(shown);
+    const elsewhere = entry.words.filter((w) => w.text !== word.text);
+    const same = elsewhere.find((w) => w.reading === word.reading);
+    const differs = elsewhere.find((w) => w.reading !== word.reading);
+    const step2 =
+      word.reading === entry.reading
+        ? t(
+            `In ${word.text}, ${entry.char} is read **${right}**, with ${toneName(right).en}.`,
+            `在“${word.text}”里，“${entry.char}”读 **${right}**，${toneName(right)["zh-CN"]}。`,
+          )
+        : t(
+            `${entry.char} is mostly read ${entry.reading}, but in ${word.text} it is read **${right}**, with ${toneName(right).en}.`,
+            `“${entry.char}”一般读 ${entry.reading}，在“${word.text}”里读 **${right}**，${toneName(right)["zh-CN"]}。`,
+          );
+    const check = same
+      ? t(
+          `**Check.** Say another word with it: in ${same.text}, ${entry.char} is ${same.reading} too.`,
+          `**检验。** 换一个词读一读：在“${same.text}”里，“${entry.char}”也读 ${same.reading}。`,
+        )
+      : t(
+          `**Check.** In ${differs?.text} it is read ${differs?.reading}, but in ${word.text} it is ${right}: the word decides the sound.`,
+          `**检验。** 在“${differs?.text}”里它读 ${differs?.reading}，在“${word.text}”里读 ${right}：读音要看词语。`,
+        );
+    return t(
+      `The word is ${word.text}, and the character in bold is ${entry.char}.\n\n${step2.en}\n\n${check.en}`,
+      `这个词是“${word.text}”，加粗的字是“${entry.char}”。\n\n${step2["zh-CN"]}\n\n${check["zh-CN"]}`,
+    );
+  };
+  const readingChoices: readonly ChoiceItem[] = rounds.flatMap((r) =>
+    entries.map((e): ChoiceItem => [bold(e.words[r].text, e.char), e.words[r].reading, [...mistakenReadings(e, e.words[r])]]),
+  );
 
   return {
     id: spec.id,
@@ -166,45 +231,34 @@ export function recognitionTopic(spec: RecognitionSpec): TopicDef {
           `Read each character in a word you know: the word tells you its sound. A character read differently in a word is marked.\n\n${readingInstance.en}\n\n> **Watch out.** ${readingWatch.en}\n\n${readingList}`,
           `在熟悉的词语里认字：词语能帮你想起字音。在某个词里读音不同的字，后面注明了读音。\n\n${readingInstance["zh-CN"]}\n\n> **注意。** ${readingWatch["zh-CN"]}\n\n${readingList}`,
         ),
-        typedGenerator(
-          "pinyin",
-          t(
-            "Type the pinyin of the character in bold as it is read in this word, with its tone. A tone may be typed as a number, as hao3.",
-            "输入加粗的字在这个词里的拼音，要带声调。声调可以用数字表示，如 hao3。",
-          ),
-          readingBank,
-          (right, shown) => {
-            const found = byBold.get(shown);
-            if (!found) throw new Error(`${spec.id}: no item ${shown}`);
-            const { entry, word } = found;
-            const elsewhere = entry.words.filter((w) => w.text !== word.text);
-            const same = elsewhere.find((w) => w.reading === word.reading);
-            const differs = elsewhere.find((w) => w.reading !== word.reading);
-            const step2 =
-              word.reading === entry.reading
-                ? t(
-                    `In ${word.text}, ${entry.char} is read **${right}**, with ${toneName(right).en}.`,
-                    `在“${word.text}”里，“${entry.char}”读 **${right}**，${toneName(right)["zh-CN"]}。`,
-                  )
-                : t(
-                    `${entry.char} is mostly read ${entry.reading}, but in ${word.text} it is read **${right}**, with ${toneName(right).en}.`,
-                    `“${entry.char}”一般读 ${entry.reading}，在“${word.text}”里读 **${right}**，${toneName(right)["zh-CN"]}。`,
-                  );
-            const check = same
-              ? t(
-                  `**Check.** Say another word with it: in ${same.text}, ${entry.char} is ${same.reading} too.`,
-                  `**检验。** 换一个词读一读：在“${same.text}”里，“${entry.char}”也读 ${same.reading}。`,
-                )
-              : t(
-                  `**Check.** In ${differs?.text} it is read ${differs?.reading}, but in ${word.text} it is ${right}: the word decides the sound.`,
-                  `**检验。** 在“${differs?.text}”里它读 ${differs?.reading}，在“${word.text}”里读 ${right}：读音要看词语。`,
-                );
-            return t(
-              `The word is ${word.text}, and the character in bold is ${entry.char}.\n\n${step2.en}\n\n${check.en}`,
-              `这个词是“${word.text}”，加粗的字是“${entry.char}”。\n\n${step2["zh-CN"]}\n\n${check["zh-CN"]}`,
-            );
-          },
-        ),
+        spec.byChoice
+          ? choiceGenerator(
+              t("How is the character in bold read in this word?", "加粗的字在这个词里读什么？"),
+              readingChoices,
+              readingWhy,
+              (wrong, _right, shown) => {
+                const { entry, word } = foundBold(shown);
+                const other = entry.words.find((w) => w.reading.normalize("NFC") === wrong.normalize("NFC"));
+                return other
+                  ? t(
+                      `${wrong} is how ${entry.char} is read in ${other.text}; in ${word.text} it is read otherwise.`,
+                      `${wrong} 是“${entry.char}”在“${other.text}”里的读音，在“${word.text}”里不这样读。`,
+                    )
+                  : t(
+                      `${wrong} has ${toneName(wrong).en}. Say ${word.text} aloud and listen to the tone of ${entry.char}.`,
+                      `${wrong} 是${toneName(wrong)["zh-CN"]}。把“${word.text}”读出声，听一听“${entry.char}”是不是这个声调。`,
+                    );
+              },
+            )
+          : typedGenerator(
+              "pinyin",
+              t(
+                "Type the pinyin of the character in bold as it is read in this word, with its tone. A tone may be typed as a number, as hao3.",
+                "输入加粗的字在这个词里的拼音，要带声调。声调可以用数字表示，如 hao3。",
+              ),
+              readingBank,
+              readingWhy,
+            ),
       ),
       point(
         `${spec.id}-writing`,

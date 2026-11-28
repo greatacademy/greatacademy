@@ -1,10 +1,12 @@
 // The pinyin topics of the Chinese subject (docs/chinese-curriculum.md §5 and §8): tones and their marks, initials,
 // finals, the spelling rules of the Scheme of the Chinese Phonetic Alphabet, and the tones that change in speech while
-// the written tone stays (GB/T 16159-2012); hearing syllables plays recordings (listening.ts).
+// the written tone stays (GB/T 16159-2012); hearing syllables plays recordings (listening.ts). A question on the sound of
+// a syllable plays it, unless hearing it is the answer, as for the tone a syllable is said in.
 
 import { type Text, type TopicDef, t } from "@ga/content";
 import { type ChoiceItem, choiceGenerator, point } from "@ga/subject-chinese";
-
+import { heardPinyin } from "../aloud.ts";
+import { heard } from "../audio.ts";
 import { gradesFiveAndSixEntries, gradesThreeAndFourEntries } from "../characters/index.ts";
 import { pinyinHearing } from "./listening.ts";
 import { type SaidWord, sayingTopic } from "./saying.ts";
@@ -212,6 +214,8 @@ const pinyinTones: TopicDef = {
         rounds(spread(placed)),
         placingWhy,
         placingWhyNot,
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
   ],
@@ -326,6 +330,8 @@ const pinyinInitials: TopicDef = {
           );
         },
         (wrong, _right, shown) => initialWhyNot(wrong, syllableOf(shown)),
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
     point(
@@ -369,6 +375,8 @@ const pinyinInitials: TopicDef = {
             `${wrong} 的声母是 ${w.initial}，${said(w.initial)[1]}；${shown} 是${said(shown)[1]}。`,
           );
         },
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
   ],
@@ -444,6 +452,8 @@ const pinyinFinals: TopicDef = {
           );
         },
         (wrong, _right, shown) => finalDifference(wrong, syllableOf(shown)),
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
     point(
@@ -488,6 +498,8 @@ const pinyinFinals: TopicDef = {
             `${wrong} 去掉 ${w.initial} 剩下 ${rest(w)}，韵母是 ${w.final}，不是 ${shown}。${g["zh-CN"]}`,
           );
         },
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
   ],
@@ -615,6 +627,8 @@ const pinyinSpelling: TopicDef = {
           );
         },
         (wrong, _right, shown) => spellingWhyNot(wrong, bySpelledShown.get(shown)!),
+        undefined,
+        (_shown, right) => [heardPinyin(right)],
       ),
     ),
     point(
@@ -641,6 +655,8 @@ const pinyinSpelling: TopicDef = {
           );
         },
         (wrong, _right, shown) => readingWhyNot(wrong, syllableOf(shown)),
+        undefined,
+        (shown) => [heardPinyin(shown)],
       ),
     ),
   ],
@@ -1029,6 +1045,7 @@ const pinyinThirdTones: TopicDef = {
         },
         (wrong, _right, shown) => thirdWhyNot(wrong, byWrittenShown.get(shown)!, true),
         saidInBrackets,
+        (shown) => [heard(byWrittenShown.get(shown)!.word)],
       ),
     ),
   ],

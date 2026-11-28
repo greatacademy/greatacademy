@@ -35,7 +35,8 @@ describe("gaps", () => {
           const expected = problem.answer.expected;
           if (!options || typeof expected !== "number") continue;
           const right = options[expected] ?? "";
-          const prompt = problem.prompt["zh-CN"];
+          // The pinyin written over a child's characters is left out, so that a gap is read with the characters around it.
+          const prompt = problem.prompt["zh-CN"].replace(/<rt>[^<]*<\/rt>/gu, "").replace(/<\/?ruby>/gu, "");
           answers.set(prompt, (answers.get(prompt) ?? new Set()).add(right));
           asked.push({ prompt, right, options });
           const gap = READING.exec(prompt);

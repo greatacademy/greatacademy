@@ -44,6 +44,7 @@ function grade(n: number, poems: readonly Poem[]): readonly GradePoem[] {
       i === 0 ? [] : [poems[i - 1]!.id],
       poems.filter((p) => p !== poem),
       sharedLines,
+      n <= 2,
     ),
   }));
 }

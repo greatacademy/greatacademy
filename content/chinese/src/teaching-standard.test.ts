@@ -7,6 +7,8 @@ import { taughtStrands, taughtTopics } from "./teaching-standard.ts";
 const callout = { en: /^> \*\*Watch out\.\*\*/m, "zh-CN": /^> \*\*注意。\*\*/m } as const;
 const check = { en: /\*\*Check[.:]?\*\*/, "zh-CN": /\*\*检验[。：]?\*\*/ } as const;
 const seeds = 12;
+/** plain is a text without the pinyin written over its characters for a child. */
+const plain = (s: string): string => s.replace(/<rt>[^<]*<\/rt>/gu, "").replace(/<\/?ruby>/gu, "");
 
 describe("topics written to the teaching standard", () => {
   const defs = new Map(chinese.topics.map((topic) => [topic.id, topic]));
@@ -27,15 +29,17 @@ describe("topics written to the teaching standard", () => {
       let checked = 0;
       for (const kp of topic.knowledgePoints) {
         for (const locale of locales) {
-          expect(kp.explanation[locale], `${kp.id} explains with a callout in ${locale}`).toMatch(callout[locale]);
+          expect(plain(kp.explanation[locale]), `${kp.id} explains with a callout in ${locale}`).toMatch(callout[locale]);
         }
         for (let seed = 1; seed <= seeds; seed++) {
           const problem = kp.generate(createRng(seed));
           for (const locale of locales) {
-            const paragraphs = problem.solution[locale].split(/\n\s*\n/).filter((p) => p.trim()).length;
+            const paragraphs = plain(problem.solution[locale])
+              .split(/\n\s*\n/)
+              .filter((p) => p.trim()).length;
             expect(paragraphs, `${kp.id} seed ${seed} works its solution in steps in ${locale}`).toBeGreaterThanOrEqual(2);
           }
-          if (locales.every((locale) => check[locale].test(problem.solution[locale]))) checked++;
+          if (locales.every((locale) => check[locale].test(plain(problem.solution[locale])))) checked++;
         }
       }
       expect(checked, "checks the answer in its solutions").toBeGreaterThan(0);

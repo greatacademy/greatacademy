@@ -56,9 +56,9 @@ const CHECKS_OF: Readonly<Record<string, Text>> = {
 export const marks: Readonly<Record<string, Mark>> = Object.fromEntries(
   (
     [
-      ["。", t("full stop", "句号"), t("ends a statement", "用在陈述句的末尾")],
-      ["？", t("question mark", "问号"), t("ends a question", "用在疑问句的末尾")],
-      ["！", t("exclamation mark", "叹号"), t("ends an exclamation or a forceful command", "用在感叹句或语气强烈的祈使句的末尾")],
+      ["。", t("full stop", "句号"), t("ends a statement", "用在说一件事的句子末尾")],
+      ["？", t("question mark", "问号"), t("ends a question", "用在问问题的句子末尾")],
+      ["！", t("exclamation mark", "叹号"), t("ends an exclamation or a forceful command", "用在感情强烈、语气很重的句子末尾")],
       ["，", t("comma", "逗号"), t("marks a pause within a sentence", "用在句子内部一般性的停顿处")],
       ["、", t("enumeration comma", "顿号"), t("separates the words of a list", "用在并列的词语之间")],
       [

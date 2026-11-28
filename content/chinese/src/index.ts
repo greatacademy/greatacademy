@@ -4,6 +4,7 @@ import { chineseCheckers, segmenter } from "@ga/subject-chinese";
 
 import { withComponents } from "./characters/components.ts";
 import { characterLexicon } from "./characters/index.ts";
+import { askChildRecordings, forChildren } from "./child.ts";
 import { chineseConversations } from "./conversations.ts";
 import { chineseCourses } from "./courses.ts";
 import { idiomLexicon } from "./idioms/index.ts";
@@ -22,8 +23,8 @@ export const chinese: SubjectDef = {
   title: t("Chinese", "语文"),
   mark: "文",
   hue: 25,
-  topics: withinReach(
-    withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+  topics: forChildren(
+    withinReach(withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf), chineseCourses),
     chineseCourses,
   ),
   courses: chineseCourses,
@@ -46,6 +47,9 @@ export const chinese: SubjectDef = {
     { id: "speaking", title: t("Speaking", "口语") },
   ],
 };
+
+/** askChineseRecordings samples the generators that read aloud, so that tools/audio is asked for every recording they may play. */
+export const askChineseRecordings = (): void => askChildRecordings(chinese.topics, chinese.courses);
 
 /** compileChinese compiles the Chinese subject; it throws a CompileError if the content is invalid. */
 export const compileChinese = () => compileSubject(chinese);

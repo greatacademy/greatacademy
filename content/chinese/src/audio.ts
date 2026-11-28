@@ -20,7 +20,7 @@ export const voice: Voice = { name: "zh-CN-XiaoxiaoNeural", lang: "zh-CN", rate:
 const escapeXml = (s: string) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
 /** speak wraps the inside of an SSML document in the voice and its speed. */
-const speak = (inner: string) =>
+export const speak = (inner: string) =>
   `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${voice.lang}">` +
   `<voice name="${voice.name}"><prosody rate="${voice.rate}">${inner}</prosody></voice></speak>`;
 
@@ -49,8 +49,8 @@ const READ_AS: ReadonlyMap<string, { readonly ph: string; readonly anywhere: boo
   ["强词夺理", { ph: "qiang 3 ci 2 duo 2 li 3", anywhere: true }],
 ]);
 
-/** readAs marks the words of a line the voice would misread with the reading to say. */
-function readAs(line: string): string {
+/** readAs marks the words of a line the voice would misread with the reading to say, escaped for SSML. */
+export function readAs(line: string): string {
   const alone = READ_AS.get(line);
   if (alone) return `<phoneme alphabet="sapi" ph="${alone.ph}">${escapeXml(line)}</phoneme>`;
   let out = escapeXml(line);
@@ -93,7 +93,16 @@ export function dialogueSsml(lines: readonly Line[]): string {
  * is v: a character with that reading carries it, and the phoneme makes sure of the reading of one with several.
  */
 export function syllableSsml(char: string, plain: string, tone: number): string {
-  return speak(`<phoneme alphabet="sapi" ph="${plain.replaceAll("ü", "v")} ${tone}">${escapeXml(char)}</phoneme>`);
+  return speak(saidSsml(char, plain, tone));
+}
+
+/**
+ * saidSsml is the SSML that says one syllable in a tone, carried by a character with that reading. The phone set has no
+ * syllable eng, a final no common character is read as, so it is said by 鞥, the one character read so.
+ */
+export function saidSsml(char: string, plain: string, tone: number): string {
+  if (plain === "eng") return "鞥";
+  return `<phoneme alphabet="sapi" ph="${plain.replaceAll("ü", "v")} ${tone}">${escapeXml(char)}</phoneme>`;
 }
 
 /** bytes is where a string is encoded to be hashed, grown as needed, so that hashing does not allocate. */
@@ -202,6 +211,35 @@ export const heardDialogue = (lines: readonly Line[]): string => {
   const ssml = dialogueSsml(lines);
   return want("dialogue", `dialogue ${ssml}`, () => dialogueSsml(lines));
 };
+
+/** asking tells whether the recordings of texts read aloud that problems make as they are generated are asked for. */
+let asking = false;
+
+/**
+ * askAloud turns asking for the recordings of generated texts read aloud on or off: tools/audio turns it on while it
+ * samples the generators, and a server leaves it off, so that it does not remember every text it generates.
+ */
+export function askAloud(on: boolean): void {
+  asking = on;
+}
+
+/**
+ * heardAloud gives the path of the recording of a paragraph read aloud, its SSML made by `make`; it asks for it when
+ * `always` says so, as for an explanation, or while askAloud has turned asking on.
+ */
+export function heardAloud(paragraph: string, make: () => string, always: boolean): string {
+  if (always || asking) return want("talk", `aloud ${paragraph}`, make);
+  return `audio/chinese/${recordingName(make())}`;
+}
+
+/** made are the names of the recordings listed in recordings.ts, made when first asked. */
+let made: ReadonlySet<string> | undefined;
+
+/** isRecorded tells whether the recording at a path was made and listed. */
+export function isRecorded(path: string): boolean {
+  made ??= new Set(recordings.map((f) => f.replace(/\.[a-z0-9]+$/u, "")));
+  return made.has(path.slice(path.lastIndexOf("/") + 1));
+}
 
 /** heardTalk asks for the recording of a talk by one speaker, its sentences read in turn, and gives its path. */
 export const heardTalk = (text: string): string => want("talk", `text ${text}`, () => textSsml(text));

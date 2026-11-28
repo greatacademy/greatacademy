@@ -1,5 +1,6 @@
 // The readings of the rarer characters the levels offer as look-alikes, outside the 3,500 common characters: a learner
-// shown one, in the feedback on a wrong answer, sees how it is read (docs/chinese-curriculum.md §8.3).
+// shown one, in the feedback on a wrong answer, sees how it is read (docs/chinese-curriculum.md §8.3). The last lines
+// read the rarer characters that grades 1 and 2 show, in poems and in the words of look-alikes, to a child.
 
 const DATA = `
 荼 tú 韦 wéi 炳 bǐng 戍 shù 凋 diāo 彦 yàn 罔 wǎng 妾 qiè 憧 chōng 爿 pán 廿 niàn 刍 chú 嬴 yíng 羸 léi 耶 yē 苯 běn
@@ -13,6 +14,8 @@ const DATA = `
 磬 qìng 酶 méi 濯 zhuó 亟 jí 幹 gàn 翟 dí 杳 yǎo 襄 xiāng 肄 yì 阜 fù 埔 pǔ 拈 niān 糜 mí 揖 yī 柞 zuò 瓮 wèng 盂 yú
 郝 hǎo 靳 jìn 谗 chán 眇 miǎo 黍 shǔ 讫 qì 蝦 xiā 谛 dì 浜 bāng 湛 zhàn 溴 xiù 隼 sǔn 丕 pī 砺 lì 札 zhá 锨 xiān
 剀 kǎi 竽 yú 腑 fǔ 伫 zhù 剁 duò 蚱 zhà 胱 guāng
+邸 dǐ 磺 huáng 砣 tuó 黏 nián 囿 yòu 噜 lū 仟 qiān 穑 sè 霆 tíng 仃 dīng 喔 wō 瑶 yáo 峤 qiáo 鸢 yuān 鹂 lí 绦 tāo
+穹 qióng 鹭 lù 蓑 suō 笠 lì 鹳 guàn 纶 lún 莓 méi 喵 miāo 腭 è 咎 jiù
 `;
 
 /** rareReadings are the readings of the rarer look-alikes, by character. */

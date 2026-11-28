@@ -5,7 +5,7 @@
 // a character not yet taught, and so not the answer.
 
 import type { CourseDef, Problem, Text, TopicDef } from "@ga/content";
-import { type Glossed, longestWords, withGlosses, withPinyin } from "@ga/subject-chinese";
+import { type Glossed, longestWords, pinyinKey, withGlosses, withPinyin } from "@ga/subject-chinese";
 
 import { componentReadings } from "./characters/components.ts";
 import { knownCharacters, recognitionByGrade } from "./characters/index.ts";
@@ -227,3 +227,34 @@ export function withinReach(topics: readonly TopicDef[], courses: readonly Cours
     return reachTopic(topic, { known: (c) => own.has(c), ...(gloss && { gloss }) });
   });
 }
+
+/** toneLast writes a syllable of pinyin with its tone as a number after it, as hao3; pinyinKey puts it after the vowel. */
+export function toneLast(syllable: string): string {
+  const key = pinyinKey(syllable);
+  return `${key.replace(/\d/gu, "")}${key.match(/[1-5]/u)?.[0] ?? ""}`;
+}
+
+/** carriers are, for each syllable of a character's usual reading without its tone and with it, as hao3, a character so read; built when first needed. */
+let carriers: ReadonlyMap<string, string> | undefined;
+
+/** syllableCarriers builds carriers once. */
+function syllableCarriers(): ReadonlyMap<string, string> {
+  if (carriers) return carriers;
+  const out = new Map<string, string>();
+  for (const [char, reading] of charReadings) {
+    if (/\s/u.test(reading)) continue;
+    const key = toneLast(reading);
+    const plain = key.replace(/\d/gu, "");
+    if (!out.has(plain)) out.set(plain, char);
+    if (!out.has(key)) out.set(key, char);
+  }
+  carriers = out;
+  return out;
+}
+
+/** isSyllable tells whether a syllable without its tone, as hao, is the reading of a character. */
+export const isSyllable = (plain: string): boolean => syllableCarriers().has(plain);
+
+/** carrierOf is a character read as a syllable in a tone, else one read as the syllable in any, else 啊. */
+export const carrierOf = (plain: string, tone: number): string =>
+  syllableCarriers().get(`${plain}${tone}`) ?? syllableCarriers().get(plain) ?? "啊";

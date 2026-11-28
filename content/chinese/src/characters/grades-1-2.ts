@@ -1145,7 +1145,7 @@ export const gradesOneAndTwoData = `
 视 shì 电视 视力 近视 现规
 试 shì 考试 试卷 尝试 式诚
 室 shì 教室 室内 卧室 至屋
-是 shì 是的 不是 是非 足题
+是 shì 是的 不是 还是 足题
 适 shì 合适 适合 舒适 话活
 收 shōu 收到 收获 秋收 牧改
 手 shǒu 手指 小手 拍手 毛千

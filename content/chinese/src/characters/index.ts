@@ -67,6 +67,7 @@ function stage(first: number, entries: readonly CharacterEntry[], grades = 2, ru
           prerequisites: i === 0 ? [] : [recognitionId(grade, i)],
           entries: batch,
           known: knownCharacters,
+          byChoice: grade <= 2,
         }),
       })),
   }));

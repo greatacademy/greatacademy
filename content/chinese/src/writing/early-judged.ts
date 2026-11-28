@@ -1,7 +1,8 @@
 // The judged writing of native grades 1 and 2 (docs/chinese-curriculum.md §18.9): writing what one wants to say in
 // grade 1, writing about a picture and writing what one imagines in grade 2. Each task has one model written for this
 // subject. Until the pictures are drawn, a task says in words what its picture shows. A Chinese character counts as a word
-// in every length.
+// in every length. A child of these grades says the text rather than writes it (src/child.ts), so the tasks are said
+// aloud; the speech service writes down what was said, and the judge reads that.
 
 import { type CriterionSpec, type Text, t } from "@ga/content";
 import { criterionById, point, type WritingItem, writingGenerator } from "@ga/subject-chinese";
@@ -237,8 +238,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
         "用中文写自己想说的话：写一两句关于自己的话，再用几句话写自己喜欢的东西。",
       ),
       intro: t(
-        "Writing starts with what you want to say. Say it to yourself first, then write it down one sentence at a time, each ending with a full stop. “我叫王小明，今年七岁了。” is a sentence about yourself; “我喜欢小白兔。它的耳朵长长的，跑起来一跳一跳的。” tells about something you like, and says what it is like.\n\nWhat you write is read by a judge who checks it against two questions, shown with your result. The first knowledge point writes about yourself, the second about something you like.",
-        "写话，就是把自己想说的话写下来。先在心里说一说，再一句一句地写，每句话末尾画上句号。“我叫王小明，今年七岁了。”是写自己的一句话；“我喜欢小白兔。它的耳朵长长的，跑起来一跳一跳的。”写了自己喜欢的东西，还说出了它是什么样子。\n\n写好以后，会按两个问题来看你写得怎么样，结果会告诉你。第一个知识点写自己，第二个写自己喜欢的东西。",
+        "Writing starts with what you want to say. Think it through first, then say it one sentence at a time, pausing after each. “我叫王小明，今年七岁了。” is a sentence about yourself; “我喜欢小白兔。它的耳朵长长的，跑起来一跳一跳的。” tells about something you like, and says what it is like.\n\nWhat you say is written down and read by a judge who checks it against two questions, shown with your result. The first knowledge point writes about yourself, the second about something you like.",
+        "写话，就是把自己想说的话说清楚。先在心里想一想，再一句一句地说出来，说完一句停一停。“我叫王小明，今年七岁了。”是写自己的一句话；“我喜欢小白兔。它的耳朵长长的，跑起来一跳一跳的。”写了自己喜欢的东西，还说出了它是什么样子。\n\n说完以后，你说的话会被记下来，按两个问题来看你说得怎么样，结果会告诉你。第一个知识点写自己，第二个写自己喜欢的东西。",
       ),
       prerequisites: [earlySentenceId(1, 4)],
       xp: 18,
@@ -250,13 +251,13 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           "writing-1-want-to-say-self",
           t("A Sentence about Myself", "写一写自己"),
           t(
-            "A sentence about yourself says one true thing about you: your name, your age, your family, what you do. Start with 我, say the thing, and end with a full stop.\n\nFor “写一写你每天早上做什么”: “我每天早上六点半起床，先洗脸刷牙，再吃早饭。”\n\n> **Watch out.** Each sentence ends with a full stop. “我叫小明我七岁我上一年级” runs three sentences together; write “我叫小明。我七岁了。”",
-            "写自己的一句话，要说出自己的一件真实的事：名字、年纪、家里人、每天做什么。用“我”开头，把事情说出来，末尾画上句号。\n\n比如“写一写你每天早上做什么”：“我每天早上六点半起床，先洗脸刷牙，再吃早饭。”\n\n> **注意。** 一句话说完要画句号。“我叫小明我七岁我上一年级”把三句话连在了一起，要写成“我叫小明。我七岁了。”",
+            "A sentence about yourself says one true thing about you: your name, your age, your family, what you do. Start with 我, say the thing, and stop when it is said.\n\nFor “写一写你每天早上做什么”: “我每天早上六点半起床，先洗脸刷牙，再吃早饭。”\n\n> **Watch out.** Say one thing, then pause. “我叫小明我七岁我上一年级” runs three sentences together; say “我叫小明。” then “我七岁了。”",
+            "写自己的一句话，要说出自己的一件真实的事：名字、年纪、家里人、每天做什么。用“我”开头，把事情说出来，说完就停一停。\n\n比如“写一写你每天早上做什么”：“我每天早上六点半起床，先洗脸刷牙，再吃早饭。”\n\n> **注意。** 说完一件事，停一停再说下一句。“我叫小明我七岁我上一年级”把三句话连在了一起，要说成“我叫小明。”“我七岁了。”",
           ),
           writingGenerator(
             t(
-              "Write a sentence or two in Chinese about yourself, as the task asks. End each sentence with a full stop.",
-              "按要求，用中文写一两句关于自己的话。每句话末尾都要有句号。",
+              "Say a sentence or two in Chinese about yourself, as the task asks. Pause after each sentence.",
+              "按要求，说一两句关于自己的话。说完一句，停一停。",
             ),
             selfBank,
             ["zh1-say-self", "zh1-say-ends"],
@@ -267,8 +268,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
                 "在心里说一说题目问的那件关于自己的事，一件一件地说。",
               ),
               t(
-                "Read your sentences aloud: each says something true about you that the task asks, and ends with a full stop.",
-                "把写的话读一遍：每句都说了题目要的关于自己的事，末尾都有句号。",
+                "Listen back to what you said: each sentence says something true about you that the task asks, and stops when it is said.",
+                "把说的话再听一遍：每句都说了题目要的关于自己的事，说完一件事就停了。",
               ),
             ),
           ),
@@ -282,8 +283,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           ),
           writingGenerator(
             t(
-              "Write a few sentences in Chinese about the thing the task asks for: name it, and say at least two things about it.",
-              "按要求，用中文写几句话：说出你喜欢的是什么，再至少写两点关于它的话。",
+              "Say a few sentences in Chinese about the thing the task asks for: name it, and say at least two things about it.",
+              "按要求，说几句话：说出你喜欢的是什么，再至少说两点关于它的话。",
             ),
             likeBank,
             ["zh1-say-like", "zh1-say-ends"],
@@ -294,8 +295,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
                 "先想好喜欢的是什么，再想两点要说的：它的样子，它会做什么，或者你为什么喜欢它。",
               ),
               t(
-                "Read it aloud: it names the thing, says at least two things about it, and every sentence ends with a full stop.",
-                "读一遍：说出了喜欢的是什么，至少写了两点，每句话末尾都有句号。",
+                "Listen back: it names the thing, says at least two things about it, and each sentence says one whole thing.",
+                "再听一遍：说出了喜欢的是什么，至少说了两点，每句话都说完了一件事。",
               ),
             ),
           ),
@@ -331,8 +332,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           ),
           writingGenerator(
             t(
-              "Look at the picture and write a few sentences in Chinese: when and where it is, who is in it and what they are doing.",
-              "看图，用中文写几句话：写清楚什么时候、在哪里、图上有谁、在做什么。",
+              "Look at the picture and say a few sentences in Chinese: when and where it is, who is in it and what they are doing.",
+              "看图，说几句话：说清楚什么时候、在哪里、图上有谁、在做什么。",
             ),
             pictureBank,
             ["zh2-picture-who", "zh2-picture-what"],
@@ -358,8 +359,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           ),
           writingGenerator(
             t(
-              "Look at the picture and write a few sentences in Chinese, in order: when and where, what happens, and how it ends.",
-              "看图，用中文按顺序写几句话：什么时候、在哪里，发生了什么，结果怎么样。",
+              "Look at the picture and say a few sentences in Chinese, in order: when and where, what happens, and how it ends.",
+              "看图，按顺序说几句话：什么时候、在哪里，发生了什么，结果怎么样。",
             ),
             pictureBank,
             ["zh2-picture-order", "zh2-picture-what"],
@@ -407,8 +408,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           ),
           writingGenerator(
             t(
-              "Write a few sentences in Chinese about the imagined thing of the task: say what it is like, with at least two details.",
-              "用中文写几句话，写题目里想象的事物：写出它是什么样子的，至少写两点。",
+              "Say a few sentences in Chinese about the imagined thing of the task: say what it is like, with at least two details.",
+              "说几句话，说一说题目里想象的事物：说出它是什么样子的，至少说两点。",
             ),
             imaginationBank,
             ["zh2-imagine-like", "zh2-imagine-stays"],
@@ -434,8 +435,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
           ),
           writingGenerator(
             t(
-              "Write a few sentences in Chinese about the imagined thing of the task: tell what happens, one event after another.",
-              "用中文写几句话，写题目里想象的事物：写出发生了什么事，一件接一件地写。",
+              "Say a few sentences in Chinese about the imagined thing of the task: tell what happens, one event after another.",
+              "说几句话，说一说题目里想象的事物：说出发生了什么事，一件接一件地说。",
             ),
             imaginationBank,
             ["zh2-imagine-happens", "zh2-imagine-stays"],

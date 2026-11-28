@@ -110,9 +110,9 @@ const isTime = (part: string): boolean => TIME_WORDS.some((w) => part.startsWith
 function roleOf(part: string, last: boolean): Text | undefined {
   if (last) return t(`“${part}” carries the closing mark, so it ends the sentence`, `“${part}”带着句末的标点，放在最后`);
   if (part.startsWith("在") && part.length > 1 && PLACE_ENDS.includes(part.at(-1) ?? ""))
-    return t(`“${part}” is a place with 在, so it stands before the verb`, `“${part}”是“在＋地点”，放在动词前面`);
+    return t(`“${part}” is a place with 在, so it stands before the verb`, `“${part}”是“在＋地点”，放在动作前面`);
   if (isTime(part))
-    return t(`“${part}” tells when, so it comes right after who or opens the sentence`, `“${part}”表示时间，紧跟在主语后面或放在句子开头`);
+    return t(`“${part}” tells when, so it comes right after who or opens the sentence`, `“${part}”表示时间，紧跟在“谁”后面或放在句子开头`);
   return undefined;
 }
 
@@ -272,6 +272,8 @@ export interface SentenceSpec {
   readonly previous?: string;
   /** summary replaces the summary that names the units of a level. */
   readonly summary?: Text;
+  /** explanations replace the explanations of short and long sentences, as for a child, in words without grammar terms. */
+  readonly explanations?: { readonly short: Text; readonly long: Text };
 }
 
 /** sentenceTopic builds a sentence-building topic, which needs the unit's last topic and the sentence topic before it. */
@@ -299,13 +301,13 @@ export function sentenceTopic(spec: SentenceSpec): TopicDef {
       point(
         `${id}-short`,
         t(`Building Sentences ${spec.n}: Short Sentences`, `连词成句 ${spec.n}：短句`),
-        SHORT_EXPLANATION,
+        spec.explanations?.short ?? SHORT_EXPLANATION,
         sentenceGenerator(short),
       ),
       point(
         `${id}-long`,
         t(`Building Sentences ${spec.n}: Longer Sentences`, `连词成句 ${spec.n}：长句`),
-        LONG_EXPLANATION,
+        spec.explanations?.long ?? LONG_EXPLANATION,
         sentenceGenerator(long),
       ),
     ],

@@ -1,9 +1,10 @@
 // Recited poems and classical passages (docs/chinese-curriculum.md §7): one topic a text. One knowledge point asks for
-// a line from the one before or after it, from the title, or from its first characters; one chooses the line a
+// a line from the one before or after it, from the title, or from its first characters, typed, or in grades 1 and 2,
+// where a child does not type yet, put together from its characters shuffled as tiles; one chooses the line a
 // description of its meaning gives; one tells a correctly written line from lines with a usual wrong character. The
 // texts are classical and in the public domain; the descriptions of their meaning are written for this subject.
 
-import { type Text, type TopicDef, t } from "@ga/content";
+import { type Generator, type Problem, type Rng, same, type Text, type TopicDef, t } from "@ga/content";
 import { type ChoiceItem, choiceGenerator, point, type TypedItem, typed, typedGenerator } from "@ga/subject-chinese";
 
 /** Line is a line of a poem: its characters, the mark after it, what it means and the characters it is miswritten with. */
@@ -162,6 +163,7 @@ export function poemTopic(
   prerequisites: readonly string[],
   neighbours: readonly Poem[],
   shared: ReadonlySet<string> = new Set(),
+  byTiles = false,
 ): TopicDef {
   const { lines } = poem;
   const n = lines.length;
@@ -218,6 +220,24 @@ export function poemTopic(
     };
   };
 
+  /** linesWhy is the solution of a line asked for: recalled by its meaning, then written or put together. */
+  const linesWhy = (right: string, shown: string, tiles: boolean): Text => {
+    const i = indexOf.get(right) ?? 0;
+    const l = lines[i]!;
+    const j = partner(lines, i);
+    const step = recall(i, shown);
+    const doing = tiles
+      ? t(`**Step 2: put the ${w.line} together.** ${right}.`, `**第二步：排出这一句。**“${right}”。`)
+      : t(
+          `**Step 2: write the ${w.line}.** ${right}. Mind the characters: ${carefulEn(l)}.`,
+          `**第二步：写出这一句。**“${right}”。书写时，${careful(l)}。`,
+        );
+    return t(
+      `**Step 1: recall it by its meaning.** ${step.en}\n\n${doing.en}\n\n${text}\n\n**Check.** Read it with the ${w.line} it goes with: ${pair(lines, i, j)} The two run on in meaning, and every character is the one in the ${w.text}.`,
+      `**第一步：从意思想起。**${step.zh}\n\n${doing["zh-CN"]}\n\n${text}\n\n**检验。** 和相连的一句合起来读：“${pair(lines, i, j)}”前后意思接得上，每个字也都和原文一样。`,
+    );
+  };
+
   const foreign = neighbours.length > 0 ? neighbours : [poem];
   const sources = new Map<string, { poem: Poem; line: Line }>();
   for (const p of [poem, ...foreign]) for (const l of p.lines) sources.set(l.text, { poem: p, line: l });
@@ -259,8 +279,8 @@ export function poemTopic(
   const a = lines[1]!;
   const b = lines[2]!;
   const linesExplanation = t(
-    `Read the ${w.text} aloud a few times until you understand it, then say it without looking, ${w.line} by ${w.line}. Hold on to the order of what it says: each ${w.line} goes on from the one before, so recalling what one says brings the next.\n\nFor example, ${a.text} means: ${a.meaning}. The next ${w.line}, ${b.text}, goes on: ${b.meaning}. Keep that order in mind, and when asked for the ${w.line} after ${a.text}, ${b.text} comes to mind.\n\n${headEn}\n\n> **Watch out.** Write the ${w.line} the question asks for, not the one it gives; and mind the characters that are easy to miswrite: ${carefulEn(b)}.`,
-    `先把${w.whole}多读几遍，读懂了，再不看书，一句一句地背下来。背的时候抓住意思的先后：每一句都接着上一句往下写，想起这一句写了什么，下一句也就跟着出来了。\n\n比如“${a.text}”，意思是：${a.meaning}。接下去的“${b.text}”写的是：${b.meaning}。记住这个先后，问到“${a.text}”的下一句，就能想起“${b.text}”。\n\n${head}\n\n> **注意。** 要写的是问到的那一句，不是题目里给出的那一句；还要留心容易写错的字，比如${careful(b)}。`,
+    `Read the ${w.text} aloud a few times until you understand it, then say it without looking, ${w.line} by ${w.line}. Hold on to the order of what it says: each ${w.line} goes on from the one before, so recalling what one says brings the next.\n\nFor example, ${a.text} means: ${a.meaning}. The next ${w.line}, ${b.text}, goes on: ${b.meaning}. Keep that order in mind, and when asked for the ${w.line} after ${a.text}, ${b.text} comes to mind.\n\n${headEn}\n\n> **Watch out.** ${byTiles ? `Put together the ${w.line} the question asks for, not the one it gives, and read it back once it is done.` : `Write the ${w.line} the question asks for, not the one it gives; and mind the characters that are easy to miswrite: ${carefulEn(b)}.`}`,
+    `先把${w.whole}多读几遍，读懂了，再不看书，一句一句地背下来。背的时候抓住意思的先后：每一句都接着上一句往下写，想起这一句写了什么，下一句也就跟着出来了。\n\n比如“${a.text}”，意思是：${a.meaning}。接下去的“${b.text}”写的是：${b.meaning}。记住这个先后，问到“${a.text}”的下一句，就能想起“${b.text}”。\n\n${head}\n\n> **注意。** ${byTiles ? "要排的是问到的那一句，不是题目里给出的那一句；排好以后，再从头读一遍。" : `要写的是问到的那一句，不是题目里给出的那一句；还要留心容易写错的字，比如${careful(b)}。`}`,
   );
 
   // The example of a meaning is the last line but one, or the nearest before it that no other poem has.
@@ -292,16 +312,15 @@ export function poemTopic(
         `${poem.id}-lines`,
         t(`Reciting the ${w.Lines}`, `背诵${w.recite}`),
         linesExplanation,
-        typedGenerator("hanzi", t(`Write the ${w.line} of the ${w.text}.`, `写出${w.lines}。`), cues, (right, shown) => {
-          const i = indexOf.get(right) ?? 0;
-          const l = lines[i]!;
-          const j = partner(lines, i);
-          const step = recall(i, shown);
-          return t(
-            `**Step 1: recall it by its meaning.** ${step.en}\n\n**Step 2: write the ${w.line}.** ${right}. Mind the characters: ${carefulEn(l)}.\n\n${text}\n\n**Check.** Read it with the ${w.line} it goes with: ${pair(lines, i, j)} The two run on in meaning, and every character is the one in the ${w.text}.`,
-            `**第一步：从意思想起。**${step.zh}\n\n**第二步：写出这一句。**“${right}”。书写时，${careful(l)}。\n\n${text}\n\n**检验。** 和相连的一句合起来读：“${pair(lines, i, j)}”前后意思接得上，每个字也都和原文一样。`,
-          );
-        }),
+        byTiles
+          ? tilesGenerator(
+              t(`Put the ${w.line} together from the characters below.`, `用下面的字排出这一句。`),
+              cues.map((c) => ({ shown: c.shown, line: c.accepted[0]! })),
+              (right, shown) => linesWhy(right, shown, true),
+            )
+          : typedGenerator("hanzi", t(`Write the ${w.line} of the ${w.text}.`, `写出${w.lines}。`), cues, (right, shown) =>
+              linesWhy(right, shown, false),
+            ),
       ),
       point(
         `${poem.id}-meaning`,
@@ -350,5 +369,66 @@ export function poemTopic(
         ),
       ),
     ],
+  };
+}
+
+/** Tiled is a line asked for by a cue: the question, and the line to put together. */
+interface Tiled {
+  readonly shown: string;
+  readonly line: string;
+}
+
+/** ordersOf are the orders of tiles that spell a text, each an array of tile indexes: tiles of one character may swap. */
+function ordersOf(tiles: readonly string[], text: readonly string[]): readonly (readonly number[])[] {
+  const out: number[][] = [];
+  const walk = (at: number, used: readonly number[]) => {
+    if (at === text.length) {
+      out.push([...used]);
+      return;
+    }
+    tiles.forEach((tile, i) => {
+      if (tile === text[at] && !used.includes(i)) walk(at + 1, [...used, i]);
+    });
+  };
+  walk(0, []);
+  return out;
+}
+
+/**
+ * tilesGenerator picks a cue by seed and shows the characters of its line shuffled as tiles, the characters the cue
+ * already gives left out, never in an order that spells the line; the order shown is the mistake it explains.
+ */
+function tilesGenerator(question: Text, cues: readonly Tiled[], why: (right: string, shown: string) => Text): Generator {
+  // A cue that gives the line's first characters, as 补全, asks only for the rest, which must be two tiles or more.
+  const givenOf = (shown: string) => /：(.+?)＿/u.exec(shown)?.[1] ?? "";
+  const usable = cues.filter((c) => [...c.line].length - [...givenOf(c.shown)].length >= 2);
+  return (rng: Rng): Problem => {
+    const { shown, line } = rng.cycle(usable);
+    const chars = [...line];
+    const given = givenOf(shown);
+    const rest = chars.slice([...given].length);
+    let tiles = rng.shuffle(rest);
+    for (let tries = 0; tiles.join("") === rest.join("") && tries < rest.length; tries++) tiles = [...tiles.slice(1), tiles[0]!];
+    const expected = ordersOf(tiles, rest);
+    const asShown = tiles.map((_, i) => i);
+    const spelled = expected.some((o) => o.join() === asShown.join());
+    return {
+      prompt: t(`${shown}\n\n${question.en}`, `${shown}\n\n${question["zh-CN"]}`),
+      answer: { checker: "order", expected: expected.map((o) => [...o]), input: { kind: "order", items: tiles.map((c) => same(c)) } },
+      solution: why(line, shown),
+      canonical: expected[0]!.join(","),
+      wrong: [],
+      ...(!spelled && {
+        mistakes: [
+          {
+            response: asShown.join(","),
+            feedback: t(
+              `That is the order the characters were shown in: ${given}${tiles.join("")} is not the line. Recall what the line says, then put its characters in that order.`,
+              `这是题目给出的顺序，“${given}${tiles.join("")}”不是原句。先想一想这一句写了什么，再按这个意思把字排好。`,
+            ),
+          },
+        ],
+      }),
+    };
   };
 }

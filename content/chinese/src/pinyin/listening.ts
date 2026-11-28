@@ -250,7 +250,7 @@ export const pinyinHearing: TopicDef = {
       t("Hearing Initials and Finals", "听声母和韵母"),
       t(
         "Some initials and finals sound alike. zh ch sh curl the tongue back, z c s keep it behind the teeth; n is said through the nose, l over the sides of the tongue; f touches the lower lip, h comes from the throat. A final with ng ends at the back of the mouth, one with n at the front: an and ang, en and eng, in and ing.\n\nThe recording of 南 begins through the nose and ends at the front: n and an, nán, not lán or náng.\n\n> **Watch out.** Listen to the end of the syllable as well as its start. A syllable that begins right can still end wrong: nán and náng share their initial.",
-        "有些声母和韵母读音相近。zh ch sh 要翘舌，z c s 舌尖抵住上齿背；n 是鼻音，l 是边音；f 上齿碰下唇，h 从喉咙发出。后鼻韵母带 ng，收音在口腔后部；前鼻韵母带 n，收音在前部：an 和 ang、en 和 eng、in 和 ing。\n\n比如“南”的录音，开头气流从鼻子出来，收尾在前部：n 加 an，是 nán，不是 lán，也不是 náng。\n\n> **注意。** 既要听开头，也要听收尾。开头对了，结尾还可能错：nán 和 náng 的声母是一样的。",
+        "有些声母和韵母读音相近。zh ch sh 要翘舌，z c s 舌尖抵住上牙背；n 的声音从鼻子出来，l 的气从舌头两边出来；f 上牙碰下嘴唇，h 从喉咙发出。后鼻韵母带 ng，收音在口腔后部；前鼻韵母带 n，收音在前部：an 和 ang、en 和 eng、in 和 ing。\n\n比如“南”的录音，开头气流从鼻子出来，收尾在前部：n 加 an，是 nán，不是 lán，也不是 náng。\n\n> **注意。** 既要听开头，也要听收尾。开头对了，结尾还可能错：nán 和 náng 的声母是一样的。",
       ),
       hearing(syllableItems, soundsWhy, soundsWhyNot),
     ),
