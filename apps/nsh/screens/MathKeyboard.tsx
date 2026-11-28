@@ -66,8 +66,16 @@ f.executeCommand(d.command)}
 });
 })();</script>`;
 
-// The keyboard's page: MathLive's keyboard on its own, speaking to the field through the app. It slides down as it
-// hides, as on the web (apps/web/src/lib/keyboard.ts). Its height is its backdrop's, toolbar and bottom inset included:
+/** SLIDE_MS is how long the keyboard takes to slide up or away, as MathLive's does on the web. */
+const SLIDE_MS = 280;
+
+/** HIDE_MS is how long the keyboard's keys stay after it starts to slide away, the slide with a little to spare. */
+const HIDE_MS = 320;
+
+// The keyboard's page: MathLive's keyboard on its own, speaking to the field through the app. Its keys come at once and
+// stay until the app's view, told as the keyboard starts to hide, has slid away with them: the view slides, shadow and
+// all, as the keyboard does on the web (apps/web/src/lib/keyboard.ts), since a web view is opaque on some platforms and
+// a slide inside it would show an empty block first. Its height is its backdrop's, toolbar and bottom inset included:
 // MathLive's bounding rect is only the keys' plate, and a web view that short cuts the toolbar off above the keys. The
 // field's state (undo, redo, a selection) draws the edit toolbar, and may come before the keyboard is built, as it does
 // on Android, so the last one is drawn again each time the keyboard shows.
@@ -81,11 +89,9 @@ new MutationObserver(untip).observe(document.body,{subtree:true,childList:true,a
 var hide=k.hide.bind(k),show=k.show.bind(k);
 function sliding(){return !!(k._element&&k._element.classList.contains("ga-hiding"))}
 Object.defineProperty(k,"visible",{configurable:true,get:function(){return !!k._visible&&!sliding()},set:function(on){on?k.show():k.hide()}});
-k.hide=function(o){var el=k._element;if(!el||!k._visible)return hide(o);if(sliding())return;el.classList.add("ga-hiding");
-var timer=0;function done(){clearTimeout(timer);el.removeEventListener("transitionend",ended);if(el.classList.contains("ga-hiding")){el.classList.remove("ga-hiding");hide(o)}}
-function ended(e){if(e.target.classList.contains("MLK__backdrop")&&e.propertyName==="transform")done()}
-el.addEventListener("transitionend",ended);timer=setTimeout(done,400)};
-k.show=function(o){if(sliding())k._element.classList.remove("ga-hiding");else show(o)};
+k.hide=function(){var el=k._element;if(!el||!k._visible)return hide();if(sliding())return;el.classList.add("ga-hiding");post({open:false});
+setTimeout(function(){if(el.classList.contains("ga-hiding")){el.classList.remove("ga-hiding");hide()}},${HIDE_MS})};
+k.show=function(){if(sliding()){k._element.classList.remove("ga-hiding");post({open:true})}else show()};
 addEventListener("message",function(e){
 if(typeof e.data!=="string")return;var d;try{d=JSON.parse(e.data)}catch(_){return}
 if(!d||d.type!=="${MESSAGE}"||d.action==="disconnect")return;
@@ -98,7 +104,7 @@ k.addEventListener("virtual-keyboard-toggle",function(){if(k.visible&&bar)k.upda
 }`;
 
 // The keyboard's look: the app's colors, as the web gives them (apps/web/src/styles.css), since MathLive's own follow
-// only the device's scheme; room for the screen's bottom inset; the slide back down as it hides; and on a touch screen
+// only the device's scheme; room for the screen's bottom inset; and on a touch screen
 // no hover, which Android's web view leaves on whatever key comes under the last touch once a taller layer moves the
 // keys, as abc does.
 function keyboardStyle(c: Record<string, string>, bottom: number): string {
@@ -108,7 +114,6 @@ function keyboardStyle(c: Record<string, string>, bottom: number): string {
 --keycap-secondary-background:${c.line};--keycap-secondary-background-hover:${c["accent-soft"]};--keycap-secondary-text:${c.ink};\
 --variant-panel-background:${c.surface};--variant-keycap-text-active:${c["on-accent"]}}\
 .ML__keyboard{--keyboard-padding-bottom:${bottom}px}\
-body>.ML__keyboard.is-visible.ga-hiding>.MLK__backdrop{transform:translate(0,0);transition:transform .28s cubic-bezier(.4,0,1,1)}\
 @media (hover:none){html{--keycap-background-hover:${c.surface};--keycap-secondary-background-hover:${c.line};\
 --keyboard-toolbar-background-hover:transparent}}`;
 }
@@ -131,9 +136,6 @@ let hiding: ReturnType<typeof setTimeout> | undefined;
  * It is the app's own view's: the web view cannot cast it beyond its bounds, nor be clear above the keyboard.
  */
 const SHADOW = [{ x: 0, y: -5, blur: 6, color: "#00000014" }];
-
-/** HIDE_MS is how long the keyboard takes to slide away, as its style says, with a little to spare. */
-const HIDE_MS = 320;
 
 function setOpen(on: boolean) {
   open.set(on);
@@ -201,14 +203,18 @@ export function MathKeyboard() {
     <View
       style={{
         bottom: 0,
-        // Gone as the keyboard starts to slide away, which happens inside its web view.
-        boxShadow: open() ? SHADOW : [],
+        boxShadow: SHADOW,
         height: tall(),
         left: 0,
         opacity: seen() ? 1 : 0,
         pointerEvents: open() ? "auto" : "none",
         position: "absolute",
         right: 0,
+        // Below the screen, shadow included, while the keyboard is down.
+        translate: [0, open() ? 0 : tall() + 12],
+        transitionDuration: SLIDE_MS,
+        transitionProperty: "transform",
+        transitionTimingFunction: open() ? "cubic-bezier(0, 0, 0.2, 1)" : "cubic-bezier(0.4, 0, 1, 1)",
       }}
     >
       <WebView
