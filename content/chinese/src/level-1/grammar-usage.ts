@@ -230,7 +230,7 @@ const USAGE = `
   然而 | conj | turns to something unexpected, in formal writing | 书面语，表示转折
   既 | conj | joins two qualities, with 又 or 也 | 和“又、也”配合，连接两种情况
   当 | prep | marks the time when something happens | 说事情发生的时候
-  不是 | conj | says that something is not so, often before 而是 | 否定一种说法，后面常有“而是”
+  不是 | conj | says that something is not so, before what is | 否定一种说法，后面再说真实的情况
   而是 | conj | gives what is so, after 不是 | 用在“不是”后面，说出真实的情况
   就是 | conj | says it is exactly so, or even if | 表示正是，或者表示假设让步
   使 | verb | says something causes a result | 说引起某种结果

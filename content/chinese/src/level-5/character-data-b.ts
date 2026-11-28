@@ -12,7 +12,7 @@ export const characterBatchesB: readonly string[] = [
 欧 ōu | Europe | 指法国、德国等国家所在的大洲 | 区殴
 俄 é | Russia | 指世界上国土最大的国家 | 饿娥
 罗 luó | net; to gather | 捕鸟的网；收集 | 岁萝
-斯 sī | this (literary); used to write foreign names | 这，这个（古文里用）；常用来写外国的名字 | 期欺
+斯 sī | used to write foreign names, as in Russia's | 常用来写外国的名字，如俄国在中文里的另一个名字 | 期欺
 韩 hán | Korea | 指朝鲜半岛南部的国家 | 朝乾
 澳 ào | inlet; Australia; Macao | 海边船能停的地方；用来写大洋洲最大的国家的名字 | 奥懊
 巴 bā | to cling to; to long for | 贴着，靠着；盼望 | 把爸
@@ -95,13 +95,13 @@ export const characterBatchesB: readonly string[] = [
 鲁 lǔ | rash; a surname | 粗，不细心；姓 | 鱼鲜
 孔 kǒng | hole; a surname | 小洞；姓 | 子孙
 杜 dù | to stop; a surname | 堵住；姓 | 社材
-甫 fǔ | just now; added to a man's name | 刚刚；古代男子名字后面加的美称 | 用捕
+甫 fǔ | used in names, as in that of the Tang poet Du Fu | 用在人名里，如唐代一位大诗人的名字 | 用捕
 曹 cáo | a class of people; a surname | 一类人；姓 | 槽遭
 芹 qín | celery | 一种蔬菜，长长的茎可以吃 | 斤近
 莎 shā | used in names | 用在人名和地名里 | 沙纱
 诺 nuò | to promise | 答应 | 话若
 贝 bèi | shell | 水里一些动物的硬壳 | 见页
-尔 ěr | you (literary); so | 你（古文里用）；这样 | 你小
+尔 ěr | used to write foreign names, as in that of the Swede who founded the Nobel Prize | 常用来写外国人的名字，如那位设立大奖的瑞典人 | 你小
 `,
   `
 烹 pēng | to cook | 做饭菜 | 享亨 | 饪
