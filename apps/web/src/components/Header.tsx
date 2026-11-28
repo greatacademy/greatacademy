@@ -20,13 +20,14 @@ import {
 } from "@phosphor-icons/react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { type ReactNode, useState } from "react";
 import { hasInbox, useAccess } from "../lib/access.ts";
 import { setAppearance, useAppearance } from "../lib/appearance.ts";
 import { authClient, useSession } from "../lib/auth.ts";
 import { type Messages, useI18n } from "../lib/i18n.tsx";
 import { LOCALES, type Locale } from "../lib/locale.ts";
 import { account, timeZone } from "../lib/rpc.ts";
+import { SIDEBAR_WIDTH, SIDEBAR_WIDTHS, setSidebarWidth, sidebarWidth } from "../lib/sidebar.ts";
 import { SubjectChip, SubjectMark, useCatalog, useProfile, useShownSubject, useSubjects } from "../lib/subject.tsx";
 import { Logo } from "./Logo.tsx";
 import { buttonClass, menuItem, menuPopup } from "./ui.tsx";
@@ -251,9 +252,65 @@ function AccountMenu({ children, up }: { children: ReactNode; up?: boolean }) {
 }
 
 /**
+ * SidebarResizer is the sidebar's right edge, dragged or moved with the arrow keys to widen or narrow it within
+ * SIDEBAR_WIDTHS, and double-clicked to return it to its first width. The width is remembered in this browser.
+ */
+function SidebarResizer() {
+  const { m } = useI18n();
+  const [dragging, setDragging] = useState(false);
+  const [width, setWidth] = useState<number>();
+  const resize = (next?: number) => {
+    setSidebarWidth(next);
+    setWidth(sidebarWidth());
+  };
+  return (
+    // biome-ignore lint/a11y/useSemanticElements: a focusable, draggable splitter, which an <hr> cannot be
+    <div
+      role="separator"
+      aria-orientation="vertical"
+      aria-label={m.resizeSidebar}
+      aria-valuemin={SIDEBAR_WIDTHS.min}
+      aria-valuemax={SIDEBAR_WIDTHS.max}
+      aria-valuenow={width}
+      tabIndex={0}
+      className={`absolute inset-y-0 -right-1 z-10 w-2 cursor-col-resize outline-none after:absolute after:inset-y-0 after:left-[3px] after:w-0.5 after:transition-colors hover:after:bg-accent focus-visible:after:bg-accent ${
+        dragging ? "after:bg-accent" : ""
+      }`}
+      onFocus={() => setWidth(sidebarWidth())}
+      onPointerDown={(e) => {
+        if (e.button !== 0) return;
+        e.preventDefault();
+        const el = e.currentTarget;
+        el.setPointerCapture(e.pointerId);
+        const from = e.clientX - sidebarWidth();
+        setDragging(true);
+        const move = (p: PointerEvent) => resize(p.clientX - from);
+        const up = () => {
+          setDragging(false);
+          el.removeEventListener("pointermove", move);
+          el.removeEventListener("pointerup", up);
+          el.removeEventListener("pointercancel", up);
+        };
+        el.addEventListener("pointermove", move);
+        el.addEventListener("pointerup", up);
+        el.addEventListener("pointercancel", up);
+      }}
+      onDoubleClick={() => resize()}
+      onKeyDown={(e) => {
+        const step = e.key === "ArrowLeft" ? -10 : e.key === "ArrowRight" ? 10 : 0;
+        if (step === 0) return;
+        e.preventDefault();
+        resize(sidebarWidth() + step);
+      }}
+    />
+  );
+}
+
+/**
  * Sidebar is the site's navigation on a wide screen for a signed-in learner, as in the desktop apps (docs/experience.md
  * §4): the logo, the subject chip with its switcher and the subject's three pages, then the league, the learners
- * followed and the catalog, and at the foot the language and the account.
+ * followed and the catalog, and at the foot the account. Its right edge resizes it; the language sits at the page's top
+ * right instead.
  */
 function Sidebar({ guards }: { guards: boolean }) {
   const { m } = useI18n();
@@ -281,13 +338,16 @@ function Sidebar({ guards }: { guards: boolean }) {
   const onCourse = inSubject && pathname.startsWith(`${base}/course`);
   const weight = (active: boolean) => (active ? "fill" : "regular");
   return (
-    <aside className="fixed inset-y-0 left-0 z-20 flex w-64 flex-col gap-6 border-r border-line bg-surface/85 px-3 py-4 backdrop-blur max-lg:hidden">
+    <aside
+      className="fixed inset-y-0 left-0 z-20 flex flex-col gap-6 border-r border-line bg-surface/85 px-3 py-4 backdrop-blur max-lg:hidden"
+      style={{ width: SIDEBAR_WIDTH }}
+    >
       <Link to="/" className="flex items-center gap-2.5 px-2 font-semibold tracking-tight" aria-label="Great Academy">
         <Logo size={28} />
         <span>Great Academy</span>
       </Link>
       {subject && (
-        <div data-subject={subject.id} className="space-y-2">
+        <div data-subject={subject.id} className="space-y-4">
           <SubjectSwitcher subject={subject} wide />
           <nav aria-label={m.subjects} className="space-y-0.5">
             <Link to="/$subject" params={{ subject: subject.id }} className={item(onLearn)}>
@@ -316,10 +376,7 @@ function Sidebar({ guards }: { guards: boolean }) {
           <Books size={20} weight={weight(pathname.startsWith("/courses"))} /> {m.courses}
         </Link>
       </nav>
-      <div className="mt-auto space-y-2 border-t border-line pt-3">
-        <div className="px-1">
-          <LanguageSelect />
-        </div>
+      <div className="mt-auto border-t border-line pt-3">
         <AccountMenu up>
           <Menu.Trigger
             aria-label={m.settings}
@@ -331,6 +388,7 @@ function Sidebar({ guards }: { guards: boolean }) {
           </Menu.Trigger>
         </AccountMenu>
       </div>
+      <SidebarResizer />
     </aside>
   );
 }
@@ -368,7 +426,15 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
 
   return (
     <>
-      {sidebar && session && <Sidebar guards={guards} />}
+      {sidebar && session && (
+        <>
+          <Sidebar guards={guards} />
+          {/* The language, at the page's top right as in the header; the page leaves room for it. */}
+          <div className="absolute top-3 right-4 z-10 max-lg:hidden">
+            <LanguageSelect />
+          </div>
+        </>
+      )}
       <header className={`sticky top-0 z-20 border-b border-line bg-page/85 backdrop-blur ${sidebar && session ? "lg:hidden" : ""}`}>
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-4">
           <div className="flex min-w-0 items-center gap-1 sm:gap-3">

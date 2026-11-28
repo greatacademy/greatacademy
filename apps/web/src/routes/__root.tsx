@@ -13,6 +13,7 @@ import { I18nProvider } from "../lib/i18n.tsx";
 import { getLocale } from "../lib/locale.ts";
 import { shouldRetry } from "../lib/rpc.ts";
 import { sessionHint } from "../lib/session-cookie.ts";
+import { sidebarScript } from "../lib/sidebar.ts";
 import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
@@ -39,7 +40,7 @@ export const Route = createRootRoute({
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
-    scripts: [{ children: appearanceScript() }],
+    scripts: [{ children: appearanceScript() }, { children: sidebarScript() }],
   }),
   shellComponent: Shell,
   component: Root,
@@ -101,8 +102,10 @@ function Root() {
         <AccessGate />
         <SubjectStyles />
         {!task && <Header sidebar={sidebar} />}
-        <div className={sidebar ? "lg:pl-64" : ""}>
-          <main className={task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : "mx-auto max-w-5xl px-4 pt-8 pb-24"}>
+        <div className={sidebar ? "lg:pl-[var(--sidebar-width,256px)]" : ""}>
+          <main
+            className={task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`}
+          >
             <Outlet />
           </main>
         </div>
