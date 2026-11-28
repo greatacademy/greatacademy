@@ -171,15 +171,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
-name = "chrono"
-version = "0.4.45"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
-dependencies = [
- "num-traits",
-]
-
-[[package]]
 name = "core_detect"
 version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -686,11 +677,10 @@ dependencies = [
 
 [[package]]
 name = "nsh-core"
-version = "0.6.0"
-source = "git+https://github.com/greatacademy/nsh?rev=1b4da17c82ad36647af80c4f88806e695421add2#1b4da17c82ad36647af80c4f88806e695421add2"
+version = "0.7.2"
+source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
 dependencies = [
  "cap-std",
- "chrono",
  "crc32fast",
  "httpdate",
  "imagesize",
@@ -698,6 +688,7 @@ dependencies = [
  "log",
  "nsh-macros",
  "ordered-float",
+ "percent-encoding",
  "rust-i18n",
  "rustc-hash",
  "serde",
@@ -716,8 +707,8 @@ dependencies = [
 
 [[package]]
 name = "nsh-macros"
-version = "0.6.0"
-source = "git+https://github.com/greatacademy/nsh?rev=1b4da17c82ad36647af80c4f88806e695421add2#1b4da17c82ad36647af80c4f88806e695421add2"
+version = "0.7.2"
+source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
 dependencies = [
  "imagesize",
  "proc-macro2",
@@ -1112,9 +1103,9 @@ dependencies = [
 
 [[package]]
 name = "taffy"
-version = "0.15.1"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "31f7bd2d97198df05186f93a3a3c306845f40e8b3c22bf9279cdd7e5cf5fea7d"
+checksum = "cae92eb1b204bfd239b5c463e1bd2c3ce4913d2d3abfb5c64f5cfee9d65e5c68"
 dependencies = [
  "serde",
  "slotmap",
