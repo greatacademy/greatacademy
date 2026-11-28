@@ -504,6 +504,20 @@ export function quizRun(run: Extract<RunState, { kind: "quiz" }>): QuizRun {
   return { ...run, slots, at: Math.min(run.asked.length, run.topics.length - 1) };
 }
 
+/** RESUME_AFTER_MS is how long a question can stay open before opening its task again starts its clock anew. */
+export const RESUME_AFTER_MS = 10 * 60_000;
+
+/**
+ * resumeRun starts the clock of the question a task is on anew when the task is opened again after
+ * RESUME_AFTER_MS: the time the learner was away is not time spent on the question. A quiz keeps its clock, which
+ * runs to its deadline, and so does a question whose answer is being judged. Returns undefined when nothing changes.
+ */
+export function resumeRun(run: RunState, now: number): RunState | undefined {
+  if (run.kind === "quiz" || !run.current || run.pending || run.servedAt === undefined) return undefined;
+  if (now - run.servedAt < RESUME_AFTER_MS) return undefined;
+  return { ...run, servedAt: now };
+}
+
 /** quizTimeUp tells whether a quiz's time has run out. */
 export function quizTimeUp(run: Extract<RunState, { kind: "quiz" }>, now: number): boolean {
   return run.deadline !== undefined && now >= run.deadline;

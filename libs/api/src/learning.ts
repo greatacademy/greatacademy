@@ -72,6 +72,7 @@ import {
   quizRun,
   quizTimeUp,
   type RunState,
+  resumeRun,
   runTask,
   startRun,
 } from "./runner.ts";
@@ -751,8 +752,13 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const { db, userId } = auth(ctx);
       const learnerId = await learnerFor(db, userId);
       await requireStudy(db, learnerId, deps.now());
-      const row = await getSession(db, learnerId, req.id);
-      if (!row) throw new ConnectError("no such session", Code.NotFound);
+      const found = await getSession(db, learnerId, req.id);
+      if (!found) throw new ConnectError("no such session", Code.NotFound);
+      // A task opened again after a while starts its question's clock anew. The time of the last change stays, so the
+      // time away does not count as time studied.
+      const resumed = found.status === "active" ? resumeRun(found.state as RunState, deps.now()) : undefined;
+      if (resumed) await updateSession(db, found.id, resumed, "active", found.updatedAt);
+      const row = resumed ? { ...found, state: resumed } : found;
       // A submitted essay whose judgment has ended is settled when it is looked at.
       const settled =
         row.status === "submitted"

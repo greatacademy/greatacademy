@@ -3,7 +3,18 @@ import { defaultParams } from "@ga/engine";
 import { describe, expect, it } from "vitest";
 
 import type { CourseEntry } from "./registry.ts";
-import { answerRun, finishQuiz, type Given, openQuizQuestion, questionIndex, quizRun, type RunState, startRun } from "./runner.ts";
+import {
+  answerRun,
+  finishQuiz,
+  type Given,
+  openQuizQuestion,
+  questionIndex,
+  quizRun,
+  RESUME_AFTER_MS,
+  type RunState,
+  resumeRun,
+  startRun,
+} from "./runner.ts";
 
 const course = {
   ctx: { params: defaultParams, graph: { graph: { topics: new Map([["t", { knowledgePoints: [{}, {}] }]]) } } },
@@ -253,5 +264,23 @@ describe("a review run", () => {
     const third = await answerRun(reviewing, second.run, state, "1", false, 30_000, rng);
     expect(second.run.asked[1]).not.toHaveProperty("referenced");
     expect(third.event).toMatchObject({ type: "review", correct: 3, total: 3, referenced: 1 });
+  });
+});
+
+describe("a task opened again", () => {
+  it("starts its question's clock anew after a while away, and counts only the time since", async () => {
+    const rng = createRng(1);
+    const run = startRun(course, lesson, state, 0, rng);
+    expect(resumeRun(run, RESUME_AFTER_MS - 1)).toBeUndefined();
+    const opened = RESUME_AFTER_MS * 100;
+    const resumed = resumeRun(run, opened);
+    expect(resumed?.servedAt).toBe(opened);
+    const answered = await answerRun(course, resumed!, state, "", false, opened + 5000, rng);
+    expect(answered.run.asked.at(-1)?.elapsedMs).toBe(5000);
+  });
+
+  it("leaves a quiz's clock alone", () => {
+    const quiz = { kind: "quiz", topics: ["t"], asked: [], servedAt: 0, current: { topic: "t", kp: 0, seed: 1 } } as unknown as RunState;
+    expect(resumeRun(quiz, RESUME_AFTER_MS * 100)).toBeUndefined();
   });
 });
