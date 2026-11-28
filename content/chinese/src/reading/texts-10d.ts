@@ -324,4 +324,326 @@ export const CLASSICAL_10 = `
 ≈ 正反对照，前句说以不会为耻是毛病，后句说不以此为耻才是最好的，使观点更鲜明 | 丑不能，恶不知，病矣 | 不丑不能，不恶不知，尚矣
 - 两句话意思完全相同 ~misread
 - 后一句推翻了全文的观点 ~misread
+
+# 献鸠放生（《列子》）
+邯郸之民，以正月之旦献鸠于简子，简子大悦，厚赏之。客问其故。简子曰：“正旦放生，示有恩也。”客曰：“民知君之欲放之，故竞而捕之，死者众矣。君如欲生之，不若禁民勿捕。捕而放之，恩过不相补矣。”简子曰：“然。”
+注：正月之旦，正月初一。鸠，一种鸟。简子，赵简子，赵国的大夫。放生，把捉来的动物放走。
+?1 “客问其故”中的“故”是什么意思？ | What does 故 mean?
+≈ 原因，缘故 | 客问其故 | 正旦放生，示有恩也
+% 客人问了之后，简子回答的是自己这样做的理由：正月初一放生，表示有恩德。可见客人问的是原因，“故”就是缘故。 | His reply is a reason, so 故 is "cause".
+- 故事 ~modern
+- 从前的 ~otheruse
+?1 “故竞而捕之”中的“竞”是什么意思？ | What does 竞 mean?
+≈ 争着，抢着 | 民知君之欲放之，故竞而捕之，死者众矣
+% 百姓知道简子要放鸠，会重重赏人，就“竞而捕之”，争着去捉，结果死了很多鸠。“竞”是争先，讲成今天的“竞赛”就太窄了。 | Knowing the reward, people 竞 to catch them: "vie", not today's "contest".
+- 竞赛 ~modern
+- 竟然 ~misread
+?1 “恩过不相补矣”的意思是什么？ | What does this sentence mean?
+≈ 放生的恩德补不上捕鸠的过错 | 捕而放之，恩过不相补矣 | 死者众矣
+% 为了放生而让百姓去捉，捉的时候死了很多。放掉活着的是“恩”，捉死了的是“过”，客人说两者“不相补”，恩德抵不过过错。 | Freeing is the kindness, the dead the fault: the kindness cannot make up for it.
+- 恩人和过路人互相帮助 ~literal
+- 放生的好处比坏处多 ~opposite
+?2 客人认为简子的做法错在哪里？ | Where does the guest find fault?
+≈ 他的赏赐让百姓争着捕鸠，死了很多，放生反而害了鸠 | 民知君之欲放之，故竞而捕之，死者众矣
+% 简子只看到正月初一放走了几只鸠，没想到百姓为了得赏，事先抓了很多，抓的时候死了不少。他想表示恩德，结果反而造成了伤害。 | He sees the few birds freed, not the many killed to supply them.
+- 他放生的鸠太少 ~misread
+- 他赏给百姓的钱太多 ~onepart
+?2 客人提出了什么办法？ | What does the guest propose?
+= 不如禁止百姓捕鸠 | 君如欲生之，不若禁民勿捕
+- 多赏给献鸠的人 ~opposite
+- 每天都放生 ~unsaid
+?2 这个故事告诉我们什么道理？ | What does the story teach?
+≈ 做好事要看实际效果，不能只图好名声 | 正旦放生，示有恩也 | 恩过不相补矣
+% 简子放生是为了“示有恩”，让人看到自己有恩德，可实际效果是害死了很多鸠。可见做事要看真正的结果，不能只图表面上的名声。 | He freed birds to display kindness; the real effect was harm.
+- 不能在正月初一放生 ~face
+- 斑鸠是一种很珍贵的鸟 ~unsaid
+
+# 孙叔敖埋蛇（《新序》）
+孙叔敖为婴儿之时，出游，见两头蛇，杀而埋之。归而泣。其母问其故，叔敖对曰：“闻见两头之蛇者死，向者吾见之，恐去母而死也。”其母曰：“蛇今安在？”曰：“恐他人又见，杀而埋之矣。”其母曰：“吾闻有阴德者天报以福，汝不死也。”及长，为楚令尹，未治而国人信其仁也。
+注：孙叔敖，春秋时楚国人。婴儿，这里指小孩子。阴德，暗中做的好事。令尹，楚国的最高官职。
+?1 “向者吾见之”中的“向者”是什么意思？ | What does 向者 mean?
+≈ 刚才，先前 | 向者吾见之 | 出游，见两头蛇
+% 孙叔敖出去玩时看见了两头蛇，回家后对母亲说“向者吾见之”。这件事就发生在不久之前，所以“向者”是刚才、先前，不是“方向”。 | He saw it out at play, just before: 向者 is "a while ago", not "direction".
+- 朝着的方向 ~modern
+- 向别人 ~literal
+?1 “恐去母而死也”中的“去”是什么意思？ | What does 去 mean?
+≈ 离开 | 恐去母而死也
+% 他听说看见两头蛇的人会死，担心自己要“去母而死”，离开母亲死去。“去”是离开，不是今天“到某处去”的意思。 | He fears dying and so 去 his mother: "leave", not "go to".
+- 到……去 ~modern
+- 除去 ~sense
+?1 “未治而国人信其仁也”中的“信”是什么意思？ | What does 信 mean?
+≈ 相信 | 未治而国人信其仁也
+% 孙叔敖还没有开始治理国家，“国人信其仁”，人们就已经相信他是仁爱的人。“信”是相信，讲成书信就不通了。 | Before he governed, people 信 his kindness: "trust", not "letter".
+- 书信 ~modern
+- 守信用 ~sense
+?2 孙叔敖为什么哭？ | Why does he weep?
+≈ 他听说看见两头蛇的人会死，怕自己死了离开母亲 | 闻见两头之蛇者死 | 恐去母而死也
+- 他被蛇咬伤了 ~unsaid
+- 他怕母亲责怪他出去玩 ~misread
+?2 孙叔敖为什么要把蛇杀死埋掉？ | Why kill and bury the snake?
+= 怕别人再看见它 | 恐他人又见，杀而埋之矣
+- 怕蛇咬他的母亲 ~unsaid
+- 想把蛇带回家 ~opposite
+?2 文章最后写孙叔敖长大后的事，有什么作用？ | What does the ending do?
+≈ 照应前文，说明他从小就有仁爱之心，所以后来人们都相信他 | 及长，为楚令尹，未治而国人信其仁也 | 恐他人又见
+% 小时候他自己害怕会死，还想着别人，把蛇埋了，这就是仁爱之心。结尾写他做了令尹，还没治理国家，人们就相信他仁爱，正是前面那件事的结果。 | The boy who buried the snake for others' sake became the minister trusted for kindness.
+- 说明孙叔敖小时候不爱读书 ~unsaid
+- 说明两头蛇的传说是真的 ~opposite
+
+# 孔子马逸（《吕氏春秋》）
+孔子行道而息，马逸，食人之稼，野人取其马。子贡请往说之，毕辞，野人不听。有鄙人始事孔子者，曰：“请往说之。”因谓野人曰：“子不耕于东海，吾不耕于西海也，吾马何得不食子之禾？”其野人大说，相谓曰：“说亦皆如此其辩也，独如向之人？”解马而与之。
+注：逸，跑掉。稼，庄稼。野人，住在乡下种地的人。子贡，孔子的学生，很会说话。鄙人，见识不多的乡下人。
+?1 “子贡请往说之”中的“说”是什么意思？ | What does 说 mean in 子贡请往说之?
+≈ 劝说，说服 | 子贡请往说之，毕辞，野人不听
+% 子贡去找农夫，是想让他把马还回来。他把话说完了，“野人不听”，没有被说动。可见“说”是劝人听从自己，读作 shuì，不是一般的“说话”。 | He goes to win the horse back and the farmer will not listen: 说 is "persuade".
+- 说话 ~modern
+- 解说 ~sense
+?1 “其野人大说”中的“说”是什么意思？ | What does 说 mean in 其野人大说?
+≈ 同“悦”，高兴 | 其野人大说 | 解马而与之
+% 农夫听了这番话，“大说”，接着就解开马还给了他们。能让他把马还回来的，是心里高兴。这个“说”通“悦”，和前面“往说之”的“说”不一样。 | Pleased, he unties the horse: here 说 stands for 悦, "delight", unlike the 说 before.
+- 大声说话 ~literal
+- 劝说 ~otheruse
+?1 “独如向之人”的意思是什么？ | What does this sentence mean?
+≈ 哪里像刚才那个人呢 | 说亦皆如此其辩也，独如向之人
+% 农夫们互相说：说话都该像这样明白，哪里像刚才那个人！“向之人”指先去的子贡，“独”在这里表示反问，是“哪里”“难道”。 | 向之人 is the man before, Zigong; 独 asks "how could it be like".
+- 只有刚才那个人说得好 ~opposite
+- 独自一个人向前走 ~literal
+?2 子贡为什么说不动农夫，而刚跟随孔子的乡下人却成功了？ | Why does Zigong fail and the newcomer succeed?
+≈ 乡下人用农夫听得懂的家常话，从农夫的处境说起，让人觉得马吃庄稼是难免的 | 子不耕于东海，吾不耕于西海也 | 吾马何得不食子之禾
+% 乡下人说：你又不是在东海边种地，我们也不是在西海边种地，地挨着地，马怎么能不吃你的庄稼？说的都是农夫熟悉的事，道理一听就懂，所以农夫高兴了。子贡说了些什么书上没写，但结果是“野人不听”。 | The newcomer talks the farmer's own language: fields side by side, how could a horse not graze? Zigong's words do not reach him.
+- 乡下人给了农夫很多钱 ~unsaid
+- 子贡说话的声音太小 ~unsaid
+?2 农夫为什么一开始要扣下孔子的马？ | Why did the farmer seize the horse?
+= 马跑掉了，吃了他的庄稼 | 马逸，食人之稼，野人取其马
+- 他想把马卖掉 ~unsaid
+- 孔子在他的地里休息 ~detail
+?2 这个故事说明了什么道理？ | What does the story teach?
+≈ 说服别人要看对象，用对方听得懂、愿意听的话 | 有鄙人始事孔子者 | 其野人大说
+% 子贡是孔子学生里最会说话的，却说不动农夫；刚来的乡下人说的是家常话，反而成功了。说服的关键不在说得多漂亮，而在于对什么人说什么话。 | Zigong the eloquent fails, the plain newcomer succeeds: suit the words to the listener.
+- 读书人都不会说话 ~noexaggerate
+- 马要拴好，不能乱跑 ~face
+
+# 画荻（《欧阳公事迹》）
+先公四岁而孤，家贫无资，太夫人以荻画地，教以书字。多诵古人篇章。及其稍长，而家无书读，就闾里士人家借而读之，或因而抄录。以至昼夜忘寝食，惟读书是务。自幼所作诗赋文字，下笔已如成人。
+注：先公，指欧阳修，这是他的儿子写他的话。太夫人，欧阳修的母亲。荻，一种长在水边的草，茎可以用来写字。闾里，乡里。抄录，抄写。
+?1 “先公四岁而孤”中的“孤”是什么意思？ | What does 孤 mean?
+≈ 幼年失去父亲 | 先公四岁而孤，家贫无资，太夫人以荻画地
+% 欧阳修四岁就“孤”，家里穷，教他写字的是母亲。“孤”在古文里常指小时候父亲去世，所以后文只写母亲教他。讲成今天的“孤独”，就和后面的事接不上了。 | At four he is 孤 and his mother teaches him: 孤 is "fatherless", not today's "lonely".
+- 孤独 ~modern
+- 孤零零一个人住 ~sense
+?1 “就闾里士人家借而读之”中的“就”是什么意思？ | What does 就 mean?
+≈ 到，前往 | 而家无书读，就闾里士人家借而读之
+% 家里没有书，他就“就闾里士人家”，到乡里读书人的家里去借。“就”后面跟着去的地方，是到、前往。讲成“就是”“马上”都不通。 | No books at home, he 就 a scholar's house to borrow: "go to".
+- 就是 ~modern
+- 马上 ~modern
+?1 “惟读书是务”的意思是什么？ | What does this phrase mean?
+≈ 只把读书当作要做的事 | 以至昼夜忘寝食，惟读书是务
+% 他白天黑夜连吃饭睡觉都忘了，“惟读书是务”，一心只做读书这一件事。“是”在这里把“读书”提到“务”的前面，是“只致力于读书”的意思。 | Forgetting food and sleep, he devotes himself to books alone: 是 fronts the object of 务.
+- 读书是一种任务 ~literal
+- 只有读书才是对的 ~sense
+?2 母亲为什么用荻画地教他写字？ | Why did she write with reeds on the ground?
+≈ 家里穷，买不起纸笔 | 家贫无资，太夫人以荻画地
+% 前面一句说“家贫无资”，家里很穷，没有钱。用荻在地上写字，不用花钱买纸和笔，这是穷人家想出来的办法。 | Too poor for brush and paper, she used a reed in the dirt.
+- 用荻写字比用笔写得好看 ~unsaid
+- 欧阳修喜欢在地上玩 ~unsaid
+?2 欧阳修没有书读的时候是怎样做的？ | What did he do with no books?
+= 到乡里读书人家去借来读，有的就抄下来 | 就闾里士人家借而读之，或因而抄录
+- 让母亲去买书 ~unsaid
+- 不再读书了 ~opposite
+?2 文章最后一句“自幼所作诗赋文字，下笔已如成人”有什么作用？ | What does the last sentence do?
+≈ 写出他勤学的结果，说明从小刻苦读书使他很早就有了成就 | 以至昼夜忘寝食，惟读书是务 | 下笔已如成人
+- 说明欧阳修长得比别人快 ~misread
+- 夸张地说他小时候就是大文学家 ~noexaggerate
+
+# 季札挂剑（《新序》）
+延陵季子将西聘晋，带宝剑以过徐君。徐君观剑，不言而色欲之。延陵季子为有上国之使，未献也，然其心许之矣。致使于晋，顾反，则徐君死于楚。于是脱剑致之嗣君。从者止之曰：“此吴国之宝，非所以赠也。”延陵季子曰：“吾非赠之也。先日吾来，徐君观吾剑，不言而其色欲之；吾为有上国之使，未献也。虽然，吾心许之矣。今死而不进，是欺心也。爱剑伪心，廉者不为也。”遂脱剑致之嗣君。嗣君曰：“先君无命，孤不敢受剑。”于是季子以剑带徐君墓即去。
+注：延陵季子，吴国的公子季札。聘，出使访问。徐君，徐国的国君。上国，指晋国。嗣君，接位的新国君。廉者，品行端正、不贪的人。
+?1 “不言而色欲之”中的“色”是什么意思？ | What does 色 mean?
+≈ 脸色，神情 | 徐君观剑，不言而色欲之
+% 徐君看着宝剑，嘴上“不言”，什么也没说，可“色欲之”，脸上的神情露出想要的意思。“不言”和“色”相对，一个是嘴上，一个是脸上。讲成“颜色”，就看不出这层对比。 | He says nothing, yet his face shows desire: 色 is "look", set against 不言.
+- 颜色 ~modern
+- 美色 ~sense
+?1 “然其心许之矣”中的“许”是什么意思？ | What does 许 mean?
+≈ 答应，应允 | 然其心许之矣 | 吾心许之矣
+% 季札那时要出使晋国，宝剑不能送，可他心里已经“许之”，答应要把剑给徐君。后来他说“今死而不进，是欺心也”，正因为心里答应过，不送就是欺骗自己。“许”是答应，不是“也许”。 | He had promised the sword in his heart; not to give it now would cheat that heart. 许 is "grant", not "perhaps".
+- 也许 ~modern
+- 许多 ~modern
+?1 “爱剑伪心，廉者不为也”的意思是什么？ | What does this sentence mean?
+≈ 因为舍不得宝剑而违背自己的心意，品行端正的人是不会这样做的 | 爱剑伪心，廉者不为也 | 今死而不进，是欺心也
+% “爱剑”是舍不得剑，“伪心”是让自己的心作假，前面说的“欺心”就是这个意思。季札认为，为了一把剑欺骗自己的心，正直的人不做。 | Clinging to the sword and falsifying his heart is what an upright man will not do.
+- 爱护宝剑的人都是虚伪的 ~misread
+- 廉者不喜欢宝剑 ~literal
+?2 季札为什么当初没有把剑送给徐君？ | Why did he not give it at first?
+= 他还要出使晋国，宝剑是出使时要带的 | 延陵季子为有上国之使，未献也
+- 他舍不得这把宝剑 ~opposite
+- 徐君没有说想要 ~detail
+?2 随从劝阻季札时，季札说“吾非赠之也”，这句话表现了他怎样的想法？ | What does 吾非赠之也 show?
+≈ 他认为这不是送礼，而是兑现自己心里许下的诺言 | 吾非赠之也 | 吾心许之矣
+% 随从说这是吴国的宝物，不该送人。季札却说这不是“赠”：他心里早就答应了，现在把剑给徐君，是在履行承诺，所以不能用送不送礼来衡量。 | To him it is no gift but a promise kept.
+- 他说这把剑本来就是徐君的 ~misread
+- 他其实不想把剑给徐君 ~opposite
+?2 文章最后写季札“以剑带徐君墓即去”，有什么作用？ | What does the ending do?
+≈ 新君不敢收，他仍把剑挂在徐君墓前才离开，写出他守信到底 | 先君无命，孤不敢受剑 | 于是季子以剑带徐君墓即去
+- 说明徐君的墓很难找 ~unsaid
+- 说明季札不想再要这把剑了 ~onepart
+
+# 渔者献鱼（《说苑》）
+孔子之楚，有渔者献鱼甚强，孔子不受。献鱼者曰：“天暑远市，卖之不售，思欲弃之，不若献之君子。”孔子再拜受，使弟子扫除，将祭之。弟子曰：“夫人将弃之，今吾子将祭之，何也？”孔子曰：“吾闻之，务施而不腐余财者，圣人也。今受圣人之赐，可无祭乎？”
+注：渔者，打鱼的人。暑，天气热。祭，祭祀，表示敬重。施，给别人东西。
+?1 “孔子之楚”中的“之”是什么意思？ | What does 之 mean in 孔子之楚?
+≈ 到，往 | 孔子之楚，有渔者献鱼甚强
+% “之”后面跟的是国名“楚”，说的是孔子到楚国去的路上遇到了打鱼的人。这个“之”是动词，到、往，不是“的”。 | Followed by a state's name, 之 is the verb "go to", not the particle.
+- 的 ~literal
+- 他 ~sense
+?1 “卖之不售”中的“售”是什么意思？ | What does 售 mean?
+≈ 卖出去 | 天暑远市，卖之不售，思欲弃之
+% 天热，离集市又远，鱼“卖之不售”，卖不出去，打鱼的人就想扔掉。正因为卖不掉，才会想到扔，所以“售”是卖出去。 | Hot day, market far: unsold, he means to throw them away. 售 is "sell".
+- 售货员 ~sense
+- 买 ~opposite
+?1 “务施而不腐余财者，圣人也”的意思是什么？ | What does this sentence mean?
+≈ 致力于把东西给别人，不让多余的财物腐坏掉的人，就是圣人 | 务施而不腐余财者，圣人也 | 思欲弃之，不若献之君子
+% 打鱼的人宁可把卖不掉的鱼送人，也不让它烂掉、扔掉。孔子说，努力施舍、不让多余的东西坏掉的人，是圣人。“务”是致力于，“施”是给别人东西。 | The fisherman gives rather than lets spare goods rot: such a giver, says Confucius, is a sage.
+- 做事情不要浪费钱财 ~sense
+- 圣人不喜欢多余的财物 ~misread
+?2 孔子为什么要用祭祀的礼节对待这些鱼？ | Why does Confucius sacrifice the fish?
+≈ 他认为打鱼的人送鱼是圣人的行为，接受了圣人的赐予，应当表示敬重 | 今受圣人之赐，可无祭乎 | 务施而不腐余财者，圣人也
+% 弟子觉得奇怪：人家要扔掉的鱼，老师却要拿来祭祀。孔子说，不让多余的东西烂掉而送给别人，这是圣人的做法；受了圣人的赐予，怎么能不郑重对待呢？他敬重的是送鱼人的心意。 | He honours the giver's spirit: a gift from a sage deserves a rite.
+- 这些鱼是楚国最好的鱼 ~unsaid
+- 孔子平时每天都祭祀 ~unsaid
+?2 弟子的问话在文中有什么作用？ | What does the disciple's question do?
+≈ 提出疑问，引出孔子说明自己这样做的道理 | 夫人将弃之，今吾子将祭之，何也 | 吾闻之，务施而不腐余财者
+- 说明弟子不愿意打扫 ~misread
+- 批评孔子收下了鱼 ~opposite
+?2 孔子一开始为什么不接受鱼？ | Why does he first refuse?
+≈ 他不愿意随便接受别人的东西，打鱼的人说明了原因后他才收下 | 有渔者献鱼甚强，孔子不受 | 天暑远市，卖之不售，思欲弃之，不若献之君子
+% 打鱼的人一再要送，孔子不收；等对方说鱼卖不出去、本来要扔掉，他才“再拜受”。可见孔子不是嫌鱼不好，而是不肯随便收人东西，弄清了原因才郑重地收下。 | He refuses until he learns the fish would be thrown away, then accepts with a double bow.
+- 他不喜欢吃鱼 ~unsaid
+- 鱼已经坏了 ~misread
+
+# 曾子辞邑（《说苑》）
+曾子衣弊衣以耕，鲁君使人往致邑焉，曰：“请以此修衣。”曾子不受，反，复往，又不受。使者曰：“先生非求于人，人则献之，奚为不受？”曾子曰：“臣闻之，受人者畏人，予人者骄人。纵子有赐，不我骄也，我能勿畏乎？”终不受。孔子闻之曰：“参之言足以全其节也。”
+注：曾子，名参，孔子的学生。弊衣，破旧的衣服。邑，城镇，这里指一块封地。修衣，置办衣服。奚为，为什么。节，节操。
+?1 “曾子衣弊衣以耕”中的第一个“衣”是什么意思？ | What does the first 衣 mean?
+≈ 穿 | 曾子衣弊衣以耕
+% 一句里有两个“衣”：后一个和“弊”连在一起，是破旧的衣服；前一个放在“曾子”和“弊衣”之间，是动作，穿着。整句是曾子穿着破旧的衣服种地。 | Of the two 衣, the second is the ragged clothes; the first, between subject and object, is "wear".
+- 衣服 ~otheruse
+- 缝补 ~sense
+?1 “纵子有赐，不我骄也”中的“纵”是什么意思？ | What does 纵 mean?
+≈ 即使 | 纵子有赐，不我骄也，我能勿畏乎
+% 曾子说：“纵”您赏赐我而不对我骄傲，我能不怕您吗？前半是让一步的假设，后半是转折，“纵”就是即使、纵然。讲成今天“放纵”的意思，就不通了。 | A concession then a turn: "even if you gift me and are not proud". 纵 is "even if", not "indulge".
+- 放纵 ~modern
+- 纵向 ~modern
+?1 “受人者畏人，予人者骄人”的意思是什么？ | What does this sentence mean?
+≈ 接受别人东西的人会害怕别人，给别人东西的人会对别人骄傲 | 受人者畏人，予人者骄人
+% 两句相对：“受人”和“予人”，一个接受，一个给予；“畏人”和“骄人”，一个是怕对方，一个是对对方傲慢。曾子用这两句说明受了赐就会受制于人。 | Paired lines: who takes fears, who gives looks down.
+- 别人都害怕骄傲的人 ~sense
+- 接受东西的人会让别人骄傲 ~misread
+?2 鲁君为什么要给曾子封地？ | Why did the duke offer land?
+≈ 看到曾子穿着破衣服种地，生活贫苦，想让他改善生活 | 曾子衣弊衣以耕 | 请以此修衣
+- 曾子向鲁君要求的 ~opposite @ 先生非求于人
+- 曾子为鲁国立了大功 ~unsaid
+?2 曾子为什么坚持不接受封地？ | Why does he keep refusing?
+≈ 他认为接受了别人的东西就会怕别人，失去自己的独立和节操 | 受人者畏人 | 我能勿畏乎
+- 他嫌封地太小 ~unsaid
+- 他不喜欢鲁君 ~unsaid
+?2 文章最后引孔子的话有什么作用？ | What does Confucius' remark do?
+≈ 借孔子之口肯定曾子的做法，点明他保全了自己的节操 | 参之言足以全其节也
+% 曾子一再推辞，说出“受人者畏人”的道理。文章最后让孔子来评价：曾子的话足以保全他的节操。借有威望的人来下结论，就把曾子不受封地的意义点明了。 | Ending on the master's verdict seals the meaning: his refusal kept his integrity whole.
+- 批评曾子不懂礼貌 ~opposite
+- 说明孔子也想要封地 ~unsaid
+
+# 谢公围棋（《世说新语》）
+谢公与人围棋，俄而谢玄淮上信至，看书竟，默然无言，徐向局。客问淮上利害，答曰：“小儿辈大破贼。”意色举止，不异于常。
+注：谢公，谢安，东晋的宰相。谢玄，谢安的侄子，这时正带兵在淮河边和前秦的大军作战。俄而，不久。小儿辈，孩子们，指谢玄等人。
+?1 “谢玄淮上信至”中的“信”是什么意思？ | What does 信 mean?
+≈ 送信的人 | 俄而谢玄淮上信至，看书竟
+% 这里说“信至”，信使到了；接着说“看书竟”，看完了信。古文里“书”常指信件，“信”常指送信的人。讲成今天的“信件”也说得通一半，但后面已经用“书”说信了。 | 信 arrives, then he reads the 书: in old usage 书 is the letter, 信 the messenger.
+- 相信 ~modern
+- 诚信 ~modern
+?1 “看书竟”中的“书”是什么意思？ | What does 书 mean?
+≈ 信 | 俄而谢玄淮上信至，看书竟
+% 前线送来了消息，谢安看的是前线来的信，不是书本。“书”在古文里常常是书信的意思。 | News from the front: 书 is the letter, not a book.
+- 书本 ~modern
+- 写字 ~otheruse
+?1 “徐向局”的意思是什么？ | What does 徐向局 mean?
+≈ 慢慢地转向棋盘，接着下棋 | 默然无言，徐向局
+% 谢安看完信，一句话不说，“徐向局”，慢慢地回过头去对着棋盘。“徐”是慢慢地，“局”是棋盘。这个动作写出他的镇定。 | Silent, he turns slowly back to the board: 徐 "slowly", 局 "board".
+- 慢慢地走向邮局 ~modern
+- 向客人询问局势 ~misread
+?2 谢安看完信后的表现说明了什么？ | What does his behaviour show?
+≈ 他遇到大事十分镇定，喜怒不形于色 | 默然无言，徐向局 | 意色举止，不异于常
+% 淮上的仗关系到国家的存亡，打了胜仗是天大的喜事。谢安却“默然无言”，接着下棋，客人问了才淡淡说一句，神情举动和平常一样。这正写出他的沉着镇定。 | A victory that saved the state, and he goes on with his game, unchanged: utter composure.
+- 他对打仗的结果一点也不关心 ~misread
+- 战事失败了，他很伤心 ~opposite @ 小儿辈大破贼
+?2 谢安回答客人时说“小儿辈大破贼”，为什么用“小儿辈”这样的说法？ | Why does he say 小儿辈?
+≈ 用轻描淡写的口气说一场大胜，显得从容不迫 | 小儿辈大破贼 | 意色举止，不异于常
+- 因为打仗的真的都是小孩子 ~face
+- 因为他看不起谢玄 ~unsaid
+?2 本文主要用什么方法表现人物？ | How does the piece show its man?
+≈ 通过动作、语言和神态的细节来表现人物 | 默然无言，徐向局 | 意色举止，不异于常
+- 通过大段的外貌描写 ~nolooks
+- 通过引用别人的评价 ~nocite
+
+# 岳飞治军（《宋史》）
+岳飞事亲至孝。卒夜宿，民开门愿纳，无敢入者。军号“冻死不拆屋，饿死不掳掠”。卒有疾，躬为调药；诸将远戍，遣妻问劳其家；死事者哭之而育其孤。凡有颁犒，均给军吏，秋毫无私。或问：“天下何时太平？”飞曰：“文臣不爱钱，武臣不惜死，天下太平矣。”
+注：这几句节选自《宋史·岳飞传》。纳，接纳，让士兵进屋。掳掠，抢夺百姓的东西。躬，亲自。戍，守卫边地。死事者，为国战死的人。颁犒，朝廷赏给军队的财物。秋毫，比喻极细小的东西。
+?1 “遣妻问劳其家”中的“劳”是什么意思？ | What does 劳 mean?
+≈ 慰问 | 诸将远戍，遣妻问劳其家
+% 将领们远在边地守卫，岳飞就派自己的妻子去他们家里“问劳”。“问”和“劳”连用，是去看望、慰问家属，不是“劳动”“辛劳”。 | With the officers far away, he sends his wife to call on their families: 劳 is "comfort", not "labour".
+- 劳动 ~modern
+- 辛苦 ~sense
+?1 “死事者哭之而育其孤”中的“孤”是什么意思？ | What does 孤 mean?
+≈ 失去父亲的孩子 | 死事者哭之而育其孤
+% 为国战死的将士，岳飞为他们痛哭，还“育其孤”，抚养他们留下的孩子。这些孩子的父亲战死了，所以叫“孤”。讲成“孤独”，就不能“育”了。 | He raises the children of the fallen: 孤 is "orphan", something one can rear.
+- 孤独 ~modern
+- 古代君王自称 ~otheruse
+?1 “文臣不爱钱，武臣不惜死”中的“爱”是什么意思？ | What does 爱 mean?
+≈ 贪图，看重 | 文臣不爱钱，武臣不惜死
+% 两句相对：“不爱钱”对“不惜死”。“惜”是舍不得，“爱”也是舍不得、贪图。文官不贪钱，武官不怕死，天下就太平了。讲成“喜爱”太轻，意思不够。 | Paired with 不惜死, 爱 is "covet", stronger than "like".
+- 喜欢、爱好 ~modern
+- 爱护 ~sense
+?2 “卒夜宿，民开门愿纳，无敢入者”说明了什么？ | What does the night-lodging line show?
+≈ 岳飞的军纪非常严明，士兵不敢打扰百姓 | 民开门愿纳，无敢入者 | 冻死不拆屋，饿死不掳掠
+- 百姓不愿意让士兵进屋 ~opposite @ 民开门愿纳
+- 士兵们不怕冷 ~face
+?2 文中写岳飞关心士兵的事有哪些？ | How does he care for his men?
+≈ 士兵生病亲自调药，派妻子慰问将领家属，抚养战死者的孩子，赏赐分给大家 | 躬为调药 | 遣妻问劳其家 | 凡有颁犒，均给军吏
+- 只写了他为士兵调药 ~onepart
+- 他给每个士兵都盖了房子 ~unsaid
+?2 文章最后引岳飞的话，有什么作用？ | What does the closing saying do?
+≈ 用他自己的话表明他的志向和对国事的看法，和前面写的为人相照应 | 文臣不爱钱，武臣不惜死，天下太平矣 | 秋毫无私
+- 说明岳飞不喜欢文臣 ~misread
+- 夸张地说天下马上就会太平 ~noexaggerate
+
+# 范宣不受绢（《世说新语》）
+范宣年八岁，后园挑菜，误伤指，大啼。人问：“痛邪？”答曰：“非为痛，身体发肤，不敢毁伤，是以啼耳。”宣洁行廉约，韩豫章遗绢百匹，不受；减五十匹，复不受；如是减半，遂至一匹，既终不受。韩后与范同载，就车中裂二丈与范，云：“人宁可使妇无裈邪？”范笑而受之。
+注：范宣，东晋人。啼，哭。身体发肤，不敢毁伤，这是古书里的话，意思是身体是父母给的，不能随便损伤。洁行廉约，品行清白，生活节俭。韩豫章，韩伯，做过豫章太守。绢，丝织品。裈，裤子。
+?1 “韩豫章遗绢百匹”中的“遗”是什么意思？ | What does 遗 mean?
+≈ 赠送 | 韩豫章遗绢百匹，不受
+% 韩伯拿出一百匹绢，范宣“不受”，后来又一次次减少，范宣都不接受。可见“遗”是送给他，读作 wèi，不是“遗失”“遗留”。 | He offers a hundred bolts and is refused: 遗 is "give", not "lose".
+- 遗失 ~modern
+- 遗留下来 ~modern
+?1 “是以啼耳”中的“是以”是什么意思？ | What does 是以 mean?
+≈ 因此，所以 | 身体发肤，不敢毁伤，是以啼耳
+% 范宣说他哭不是因为痛，而是因为身体不敢损伤，“是以”哭了。前面是原因，后面是结果，“是以”就是“因此”。 | Reason first, then the weeping: 是以 is "therefore".
+- 是用来 ~literal
+- 这样就可以 ~sense
+?1 “人宁可使妇无裈邪”的意思是什么？ | What does this question mean?
+≈ 一个人难道能让妻子连裤子都没有吗 | 人宁可使妇无裈邪 | 范笑而受之
+% “宁可”在这里是“难道可以”，句末“邪”表示反问。韩伯撕下一块绢，用这个反问说：你总不能让妻子连裤子都穿不上吧。范宣听了笑着收下了。 | 宁可 is "can one really", 邪 marks the question: surely your wife needs trousers.
+- 人宁愿让妻子没有裤子 ~modern
+- 妻子不愿意穿裤子 ~misread
+?2 范宣八岁时伤了手指为什么大哭？ | Why does the boy weep?
+= 因为身体是父母给的，不敢损伤 | 非为痛，身体发肤，不敢毁伤，是以啼耳
+- 因为手指太痛了 ~opposite @ 非为痛
+- 因为菜没有挑完 ~unsaid
+?2 韩伯送绢，从一百匹一直减到一匹，这样写有什么作用？ | What does the shrinking gift do?
+≈ 层层减少而范宣始终不受，突出他的清廉 | 减五十匹，复不受 | 遂至一匹，既终不受
+- 说明韩伯越来越小气 ~misread
+- 说明绢的价钱越来越高 ~unsaid
+?2 范宣最后为什么“笑而受之”？ | Why does he finally accept, smiling?
+≈ 韩伯只撕了一小块，又是为家人生活所需，说得合情合理，收下并不违背廉洁 | 就车中裂二丈与范 | 人宁可使妇无裈邪
+% 一百匹是厚礼，范宣不收；最后韩伯在车上撕下二丈，说是给他妻子做裤子用。东西很少，又是日常必需，话说得风趣，收下并不是贪财，范宣也就笑着接受了。 | Two yards for his wife's trousers, wittily put: so small and needful a gift does not breach his integrity.
+- 他其实一直想要绢 ~opposite
+- 韩伯生气了，他不敢不收 ~unsaid
 `;
