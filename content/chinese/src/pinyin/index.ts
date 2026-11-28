@@ -26,6 +26,7 @@ import {
   toneConfusion,
   untone,
 } from "./teach.ts";
+import { pinyinNeutralTone, pinyinTonePairs } from "./words.ts";
 
 /** syllables are the distinct readings of the characters this subject teaches, in the order of the tables. */
 const syllables: readonly Syllable[] = [
@@ -1052,6 +1053,8 @@ export const pinyinTopics: readonly TopicDef[] = [
   pinyinHearing,
   pinyinYiBu,
   pinyinThirdTones,
+  pinyinNeutralTone,
+  pinyinTonePairs,
   pinyinSaying,
 ];
 

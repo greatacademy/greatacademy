@@ -549,8 +549,8 @@ const baseCourses: readonly CourseDef[] = [
     id: "chinese-pinyin",
     title: t("Pinyin", "拼音"),
     description: t(
-      "Pinyin for learners of Chinese as a foreign language: the four tones and their marks, initials, finals, the spelling rules, and the tones that change in speech. Explanations are in the learner's language.",
-      "面向把中文作为外语学习的人的拼音课：四个声调和调号、声母、韵母、拼写规则，以及说话时的变调。用学习者的语言讲解。",
+      "Pinyin for learners of Chinese as a foreign language: the four tones and their marks, initials, finals, the spelling rules, the tones that change in speech, the neutral tone and the tones of two-syllable words, heard and typed. Explanations are in the learner's language.",
+      "面向把中文作为外语学习的人的拼音课：四个声调和调号、声母、韵母、拼写规则、说话时的变调、轻声和双音节词的声调，既要听也要写。用学习者的语言讲解。",
     ),
     group: t("Chinese", "语文"),
     units: [
@@ -563,6 +563,10 @@ const baseCourses: readonly CourseDef[] = [
       {
         title: t("Tones in Speech", "语流变调"),
         modules: [{ title: t("Tones in Speech", "语流变调"), topics: ["pinyin-yi-and-bu", "pinyin-third-tones"] }],
+      },
+      {
+        title: t("Tones in Words", "词语的声调"),
+        modules: [{ title: t("Tones in Words", "词语的声调"), topics: ["pinyin-neutral-tone", "pinyin-tone-pairs"] }],
       },
       { title: t("Speaking", "开口说"), modules: [{ title: t("Saying Words", "说词语"), topics: ["pinyin-saying"] }] },
     ],
