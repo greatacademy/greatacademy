@@ -1,5 +1,5 @@
 import { type Mark, type Step, type StepGroup, type StepTarget, sameTarget } from "@ga/design";
-import { Text, View } from "nsh";
+import { View } from "nsh";
 
 import { m } from "../lib/i18n.ts";
 import { colors } from "../lib/ui.tsx";
@@ -35,8 +35,11 @@ function labeled(groups: readonly StepGroup[]): { knowledgePoint?: number; steps
   }));
 }
 
-/** StepArrow moves one step back or on through the steps bar. */
-export function StepArrow(props: { glyph: string; label: string; onPress?: () => void }) {
+/**
+ * StepArrow moves one step back or on through the steps bar. Its chevron is drawn, not a character: a font sets ‹ and
+ * › below the middle of their line, which leaves them lower than the bar beside them.
+ */
+export function StepArrow(props: { back?: boolean; label: string; onPress?: () => void }) {
   return (
     <View
       role="button"
@@ -53,7 +56,17 @@ export function StepArrow(props: { glyph: string; label: string; onPress?: () =>
         width: 32,
       }}
     >
-      <Text style={{ color: colors().muted, fontSize: 22, fontWeight: "600" }}>{props.glyph}</Text>
+      <View
+        style={{
+          borderBottomWidth: 2.5,
+          borderColor: colors().muted,
+          borderLeftWidth: 2.5,
+          height: 9,
+          rotate: props.back ? "45deg" : "-135deg",
+          translate: [props.back ? 2 : -2, 0],
+          width: 9,
+        }}
+      />
     </View>
   );
 }
@@ -61,6 +74,7 @@ export function StepArrow(props: { glyph: string; label: string; onPress?: () =>
 /**
  * StepsBar is a session's steps as a row of segments, as on the web: a group per knowledge point in a lesson, each
  * step gone through opening to look back at, the step looked at ringed, and the arrows moving one step back or on.
+ * Its segments are thin, as the web's are, so that a short one still reads as a bar.
  */
 export function StepsBar(props: {
   groups: readonly StepGroup[];
@@ -71,7 +85,7 @@ export function StepsBar(props: {
 }) {
   return (
     <View role="navigation" accessibilityLabel={m().stepsBar} style={{ alignItems: "center", flexDirection: "row", gap: 2 }}>
-      <StepArrow glyph="‹" label={m().previousStep} onPress={props.onPrevious} />
+      <StepArrow back label={m().previousStep} onPress={props.onPrevious} />
       <View style={{ alignItems: "center", flex: 1, flexDirection: "row", gap: 8 }}>
         <Each of={labeled(props.groups)}>
           {(group) => (
@@ -94,16 +108,16 @@ export function StepsBar(props: {
                       accessibilityLabel={open ? name : `${name} · ${m().stepFuture}`}
                       accessibilityState={{ current: ringed ? "step" : false, disabled: !open }}
                       onPress={() => open && props.onOpen(open)}
-                      style={{ flexBasis: 0, flexGrow: 1, height: 28, justifyContent: "center", minWidth: 6 }}
+                      style={{ flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: 6 }}
                     >
                       <View
                         style={{
                           borderColor: colors().ink,
-                          borderRadius: 7,
+                          borderRadius: 5,
                           borderWidth: ringed ? 2 : 0,
                           flexDirection: "row",
                           gap: 1,
-                          height: ringed ? 14 : now ? 12 : 8,
+                          height: ringed ? 10 : now ? 8 : 6,
                           opacity: step.kind === "question" ? 1 : 0.8,
                           overflow: "hidden",
                         }}
@@ -120,7 +134,7 @@ export function StepsBar(props: {
           )}
         </Each>
       </View>
-      <StepArrow glyph="›" label={m().nextStep} onPress={props.onNext} />
+      <StepArrow label={m().nextStep} onPress={props.onNext} />
     </View>
   );
 }

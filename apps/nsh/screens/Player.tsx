@@ -117,7 +117,8 @@ function FocusBar(props: { label?: string; onClose: () => void; children?: JSX.E
             : { flex: 1, gap: 0, justifyContent: "center" }
         }
       >
-        <View style={{ flex: platform.desktop ? 1 : 0 }}>{props.children}</View>
+        {/* Not flex 0 on a phone, which is a basis of 0 as in CSS: the steps would hang below the middle, under the way out. */}
+        <View style={platform.desktop ? { flex: 1 } : {}}>{props.children}</View>
         <If when={props.label}>
           {(label) => (
             <Text style={{ color: colors().muted, fontSize: 12, textAlign: platform.desktop ? "right" : "center" }}>{label()}</Text>
@@ -986,7 +987,7 @@ function QuizFlow(props: {
           </If>
         </View>
         <View role="navigation" accessibilityLabel={m().quizNavigator} style={{ alignItems: "center", flexDirection: "row", gap: 4 }}>
-          <StepArrow glyph="‹" label={m().previousStep} onPress={busy() ? undefined : previous} />
+          <StepArrow back label={m().previousStep} onPress={busy() ? undefined : previous} />
           <View style={{ flex: 1, flexDirection: "row", flexWrap: "wrap", gap: 8, justifyContent: "center" }}>
             <Each of={[...slots.entries()]}>
               {(entry) => {
@@ -1024,7 +1025,7 @@ function QuizFlow(props: {
               }}
             </Each>
           </View>
-          <StepArrow glyph="›" label={m().nextStep} onPress={busy() ? undefined : next} />
+          <StepArrow label={m().nextStep} onPress={busy() ? undefined : next} />
         </View>
         <Text style={{ color: colors().muted, fontSize: 13, textAlign: "center" }}>{m().quizNoFeedback}</Text>
         <EarlierParts parts={question.earlier} />
