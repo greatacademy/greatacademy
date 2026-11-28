@@ -1,4 +1,4 @@
-// The literary texts of the Gaokao's reading of modern texts: four short stories and two literary essays, written for
+// The literary texts of the Gaokao's reading of modern texts: twelve short stories and eight literary essays, written for
 // the subject, each with two questions of understanding, two of craft and two to answer in a few sentences.
 
 import { t } from "@ga/content";
@@ -985,6 +985,2195 @@ export const literaryPassages: readonly ModernPassage[] = [
         ask: "文章开头写“我”在桥下躲雨的经历，有什么作用？请简要分析。",
         model:
           "①交代作者与书摊结缘的缘由，引出下文常去书摊的经历。②写老人挪马扎让地方、拉蓝布护书，初步表现他的善意和爱书。③雨中偶得旧诗集，生出“被选中的感觉”，为后文“书是会找人的”作铺垫，结尾“那一场雨”又与之照应。",
+      },
+    ],
+  },
+  {
+    title: "渡口",
+    body: `青河上原先没有桥，两岸的人来往，全靠老周的一条渡船。
+
+渡口在下游一处河湾，水面宽，水流缓。老周的船是木头的，船帮上的漆一年刷一回，刷了几十年，一层叠一层，摸上去厚厚的。船头挂着一只铁皮喇叭，对岸有人要过河，就扯着嗓子喊一声“船——”，老周便解开缆绳，撑着竹篙把船荡过去。他撑船不慌不忙，一篙下去，船身轻轻一晃，就滑出去老远。
+
+我小时候在对岸的镇上读书，每天早晚各坐一趟他的船。冬天天亮得晚，我到渡口时，河面上还罩着一层白雾，只看得见船头那盏马灯一点昏黄的光。老周总是先到，蹲在船尾抽烟，见我来了，把烟掐了，说：“上来吧，坐稳。”我问过他，为什么天天来这么早。他说：“万一有人赶早集呢？让人在岸上等，冻得慌。”
+
+过河的钱很少，大人一毛，孩子不要钱。有一回我把书包落在了船上，晚上想起来，急得直哭。第二天一早，老周把书包递给我，书包外面套了一只塑料袋。他说：“夜里落了露水，怕把你的书打湿了。”
+
+镇上的人都说，老周的船稳。有一年发大水，河面涨宽了一倍，别处的渡口都停了船，只有老周还在撑。他让过河的人都蹲下，抓紧船帮，自己站在船尾，一篙一篙地点着水底，硬是把一船赶着去卫生院的人送到了对岸。
+
+后来，上游要修桥了。消息传来的时候，大家都很高兴，说以后过河再也不用等船了，下雨下雪也不怕了。有人跟老周开玩笑：“桥一修好，你就能享清福了。”老周笑笑，没说话，低头往船帮上又刷了一层漆。
+
+桥修了两年。那两年里，坐船的人照旧，老周也照旧，天不亮就到渡口，天黑了才收船。只是他撑船的时候，常常往上游望一望，那里的桥墩一天比一天高了。
+
+桥通车那天，镇上放了鞭炮，人们都涌到桥上去看热闹。我也去了。从桥上往下游望，河湾里那条渡船静静地泊着，船头的马灯没有点。那天傍晚，我鬼使神差地没有走桥，绕了一大段路，走到渡口。老周坐在船尾，烟头一明一灭。
+
+“周伯，今天还过河吗？”
+
+他抬起头，看了我一会儿，把烟掐了，说：“上来吧，坐稳。”
+
+那是我最后一次坐他的船。船到河心，他忽然停了篙，让船顺着水慢慢漂。夕阳落在水面上，碎成一片一片的金子。他说：“这条河，我撑了四十年，哪里有暗沙，哪里水急，闭着眼睛都知道。往后用不着了。”说完，他又把篙插进水里，船稳稳地靠了岸。
+
+后来听说，老周把船卖给了下游一个打鱼的人。那只铁皮喇叭，他留了下来，挂在自家的门框上。有时候风大，喇叭被吹得呜呜地响，像有人在对岸喊：“船——”`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "老周每天很早到渡口，是怕赶早集的人在岸上等着受冻，可见他体贴他人。",
+        wrong: [
+          "过河的人都要付一毛钱，老周对孩子也不例外。",
+          "老周听说要修桥，心里十分高兴，盼着早点享清福。",
+          "桥修好以后，老周把渡船和铁皮喇叭一起卖给了打鱼的人。",
+        ],
+        ground: "他说：“万一有人赶早集呢？让人在岸上等，冻得慌。”",
+        reasons: [
+          t("The reverse of the text: adults paid ten fen and children nothing.", "与原文相反：小说写“大人一毛，孩子不要钱”。"),
+          t(
+            "Gives him a feeling the text does not show: he only smiled, said nothing and painted the boat again.",
+            "情感说错：别人说他能享清福，他“笑笑，没说话”，又往船帮上刷漆，看不出高兴，倒有不舍。",
+          ),
+          t(
+            "The reverse of the text: he sold the boat but kept the horn and hung it on his door.",
+            "与原文相反：船卖了，铁皮喇叭“他留了下来，挂在自家的门框上”。",
+          ),
+        ],
+        check: t(
+          "Check by the satchel: he slips a plastic bag over it lest the dew wet the books, as he comes early lest people wait in the cold; he thinks of others throughout.",
+          "用书包一事再对：他怕夜里的露水打湿“我”的书，给书包套上塑料袋，和他怕人在岸上挨冻一样，处处替别人着想。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "听人说他能享清福时，老周笑而不语，又往船帮上刷了一层漆，流露出对渡船的不舍。",
+        wrong: [
+          "桥通车那天，“我”绕路去渡口，是因为桥上人太多，走不过去。",
+          "老周在河心停篙，是因为河心有暗沙，船无法再往前走。",
+          "老周对修桥十分不满，常常往上游望，盼着桥修不成。",
+        ],
+        ground: "老周笑笑，没说话，低头往船帮上又刷了一层漆。",
+        reasons: [
+          t(
+            "Gives a motive the text does not show: 鬼使神差 says he went without thinking, drawn by feeling, not by the crowd.",
+            "动机说错：“鬼使神差”写“我”不由自主地去了渡口，是心里放不下老周和渡船，不是因为桥上人多。",
+          ),
+          t(
+            "Misreads: he knows every sandbank blind; he stops to let the boat drift as a farewell.",
+            "曲解情节：老周说哪里有暗沙“闭着眼睛都知道”，他停篙让船慢慢漂，是在和这条河告别。",
+          ),
+          t(
+            "Invents a feeling: his looking upstream shows he knows the end is coming, not that he wishes the bridge to fail.",
+            "无中生有：他往上游望，是看着桥墩一天天升高、心里明白渡船将用不着了，文中没有写他不满或盼桥修不成。",
+          ),
+        ],
+        check: t(
+          "Check by what follows: in the two years he keeps looking at the rising piers, and on the opening day the lamp is unlit; he knows the boat will not be needed.",
+          "用后文再对：修桥的两年里他撑船时常常望着越来越高的桥墩，通车那天马灯没有点，都写出了他明知渡船将用不着的心情。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说两次写老周说“上来吧，坐稳”，前后照应，使结尾的最后一渡更显深情。",
+        wrong: [
+          "小说采用第三人称，以老周的视角叙述了修桥的全过程。",
+          "小说写船帮上的漆“一层叠一层”，运用夸张，表现渡船已经破旧不堪。",
+          "小说结尾写喇叭被风吹响，是全文的高潮，表现老周重新开始摆渡。",
+        ],
+        ground: "他抬起头，看了我一会儿，把烟掐了，说：“上来吧，坐稳。”",
+        reasons: [
+          t(
+            "Wrong viewpoint: the story is told by “I”, who rode the boat as a child.",
+            "视角说错：小说用第一人称，由小时候坐船的“我”来讲述，不是老周的视角。",
+          ),
+          t(
+            "Wrong device and meaning: the layers of paint are plain fact and show long years of care, not decay.",
+            "手法和含义都错：漆一年刷一回、刷了几十年，是如实描写，表现岁月之久和老周对船的爱惜，不是破旧。",
+          ),
+          t(
+            "Misreads: the wind in the horn only sounds like a call; the ending lingers, it is not a climax and he does not row again.",
+            "曲解情节：喇叭被风吹响只是“像有人在对岸喊”，是余韵悠长的结尾，不是高潮，老周也没有重新摆渡。",
+          ),
+        ],
+        check: t(
+          "Check by the two scenes: first a winter dawn on the way to school, then the evening the bridge opens; the same words, once ordinary, once a farewell.",
+          "用两处的情境再对：第一次是冬天清晨“我”上学，第二次是桥通车那天傍晚，同一句话，一次寻常，一次告别，前后对照。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "“夕阳落在水面上，碎成一片一片的金子”运用比喻，以美好的景色反衬告别时的惆怅。",
+        wrong: [
+          "“一篙下去，船身轻轻一晃，就滑出去老远”运用夸张，说明老周撑船很吃力。",
+          "“船头的马灯没有点”是环境描写，交代桥通车那天下着大雨。",
+          "“鬼使神差”一词，表明“我”是被老周叫到渡口去的。",
+        ],
+        ground: "夕阳落在水面上，碎成一片一片的金子。",
+        reasons: [
+          t(
+            "The reverse of the text: the boat glides far with one push, which shows his ease.",
+            "与原文相反：一篙下去就滑出去老远，写的是老周撑船娴熟轻松，不是吃力。",
+          ),
+          t(
+            "Invents a fact: nothing is said of rain; the unlit lamp shows the ferry has stopped.",
+            "无中生有：文中没有写下雨；马灯没有点，暗示渡船已经停了。",
+          ),
+          t(
+            "Misreads the word: it means he went without meaning to; no one called him.",
+            "曲解词义：“鬼使神差”指不由自主地这样做了，没有人叫“我”去。",
+          ),
+        ],
+        check: t(
+          "Check by what Zhou says on the river: forty years of poling, and “no use from now on”; the lovelier the view, the sadder the words.",
+          "用老周在河心说的话再对：他说这条河撑了四十年，“往后用不着了”，景色越美，这句话越显得惆怅。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说结尾写铁皮喇叭“像有人在对岸喊：‘船——’”，有什么作用？请简要分析。",
+        model:
+          "①照应开头对岸有人喊“船——”、老周便撑船过去的情节，首尾呼应。②以声写情，喇叭的呜呜声像在唤船，暗示老周对渡船和摆渡生活的怀念，也寄托了“我”的怀念。③以虚写收束，余味悠长，引人思考时代变迁中逝去的东西。",
+      },
+      {
+        ask: "结合文本，分析老周这一人物形象。",
+        model:
+          "①勤恳守时：天不亮就到渡口，天黑才收船，修桥的两年也照旧。②体贴他人：怕人在岸上挨冻而早到，孩子过河不收钱，给“我”落下的书包套上塑料袋。③技艺娴熟、重情念旧：熟悉河里的暗沙急流，桥通后仍为“我”撑了最后一渡，还把喇叭挂在门框上。",
+      },
+    ],
+  },
+  {
+    title: "借伞",
+    body: `那场雨来得突然。下午五点多，天还亮着，转眼间乌云压下来，豆大的雨点砸在公交站的棚顶上，噼里啪啦响成一片。
+
+站台上挤满了躲雨的人。林晓抱着一摞刚复印好的材料，缩在棚子最里面，心里暗暗叫苦：这些材料明天一早要交，淋湿了就全完了。可是公交车迟迟不来，雨却越下越大，棚檐上的水连成了线。
+
+一个穿灰色夹克的老人站在她旁边，手里攥着一把黑布伞。伞很旧了，伞骨有一根是用铁丝绑过的。老人看了看天，又看了看林晓怀里的纸，忽然把伞递过来：“姑娘，你拿着吧。”
+
+林晓吓了一跳，连连摆手：“不用不用，您自己用。”
+
+“我家就在前面，跑两步就到了。”老人说着，把伞塞进她手里，“你这一摞纸，湿了可惜。”
+
+“那我怎么还您？”
+
+老人想了想，说：“我每天早上七点在这儿等车，送孙子上学。你哪天方便，放在这儿就行。”话没说完，他已经把夹克往头上一拉，冲进了雨里。林晓只看见一个灰色的背影，一拐弯就不见了。
+
+那天晚上，林晓把材料一页一页摊开检查，一张也没湿。她把伞撑开晾在阳台上，这才发现伞面上有好几处细密的针脚，是有人一针一针缝补过的。
+
+第二天早上七点，林晓特意提前出门，拿着伞赶到公交站。站台上人来人往，却不见那个穿灰夹克的老人。她等了二十分钟，眼看要迟到了，只好先走。第三天，第四天，她都去了，还是没有见到他。
+
+她向站台旁卖早点的大姐打听。大姐想了半天，说：“你说的是老陈吧？他孙子这学期转学了，转到城东去了，他好几天没来了。”
+
+“那他住在哪儿？”
+
+大姐摇摇头：“只知道住前面，具体哪栋楼就不清楚了。”
+
+林晓拿着伞，站在站台上，不知如何是好。伞很轻，她却觉得手里沉甸甸的。
+
+后来，她在伞柄上系了一张卡片，写上：“陈大爷，谢谢您的伞。我每天早上七点十分在这儿等车，您来了，我把伞还给您。”她把伞挂在站牌旁边的栏杆上，每天上班路过，都看一眼。
+
+伞在那里挂了很久，一直没有人来取。有一个下雨天，她远远看见一个没带伞的中学生站在站台上发愁，再看栏杆，伞却不见了。她心里一紧，走近一看，那个中学生正撑着那把黑布伞走进雨里，伞柄上的卡片在风里一飘一飘的。
+
+第二天，伞又挂回了栏杆上。卡片下面多了一行歪歪扭扭的字：“谢谢，用完了，还回来。”
+
+从那以后，那把伞就一直挂在那里。下雨的时候，它常常不见；雨停了，它又会回来。卡片上的字越来越多，写字的人，林晓一个也不认识。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "老人把伞借给林晓，是看她抱着一摞纸，怕纸被雨淋湿。",
+        wrong: [
+          "林晓第二天没有见到老人，是因为她没有按时赶到公交站。",
+          "卖早点的大姐知道老陈住在哪栋楼，却不肯告诉林晓。",
+          "林晓把伞挂在栏杆上，是因为她不想再为还伞的事操心。",
+        ],
+        ground: "“你这一摞纸，湿了可惜。”",
+        reasons: [
+          t(
+            "The reverse of the text: she set out early on purpose; he had stopped coming because his grandson changed schools.",
+            "与原文相反：林晓是“特意提前出门”的；没见到老人，是因为他孙子转学了，好几天没来。",
+          ),
+          t(
+            "The reverse of the text: she shook her head; she knew only that he lived up ahead.",
+            "与原文相反：大姐摇摇头说“具体哪栋楼就不清楚了”，并不是不肯说。",
+          ),
+          t(
+            "Gives a motive the text does not show: she left a card asking him to come and looked at the umbrella every day.",
+            "动机说错：她在卡片上写明每天几点在这里等他，每天路过都看一眼，是一心想把伞还给老人。",
+          ),
+        ],
+        check: t(
+          "Check by what he does: he looks at the papers in her arms before he holds out the umbrella, and says he can run home, giving her the easier part.",
+          "用老人递伞时的举动再对：他先“看了看林晓怀里的纸”才递伞，又说自己“跑两步就到了”，把方便让给了她。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "伞被陌生人借用、归还，卡片上的字越来越多，老人的善意在陌生人之间传递下去。",
+        wrong: [
+          "林晓发现伞被中学生拿走，十分生气，想要把伞追回来。",
+          "伞面上的针脚是林晓连夜缝补的，表现了她的细心。",
+          "老陈后来回到站台，取走了伞，还向林晓道了谢。",
+        ],
+        ground: "卡片上的字越来越多，写字的人，林晓一个也不认识。",
+        reasons: [
+          t(
+            "Gives a feeling the text does not show: her heart tightened, then she saw him walk off under it, and nothing says she was angry.",
+            "情感说错：她只是“心里一紧”，走近看见中学生撑伞走进雨里，文中没有写她生气，更没有追。",
+          ),
+          t(
+            "Wrong person: she found the stitches when she opened it; someone had mended it before.",
+            "张冠李戴：针脚是她晾伞时“才发现”的，是早就有人缝补过的，不是她缝的。",
+          ),
+          t(
+            "Invents an event: the umbrella hung there long and was never fetched.",
+            "无中生有：小说写伞“挂了很久，一直没有人来取”，老陈没有再出现。",
+          ),
+        ],
+        check: t(
+          "Check by the line the boy leaves: “thanks, used it, brought it back”; each borrower returns it as the old man trusted, and the kindness is passed on.",
+          "用中学生留下的那行字再对：“谢谢，用完了，还回来。”借伞的人照着老人的信任把伞还回原处，善意就这样接力下去。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说写伞骨用铁丝绑过、伞面有细密的针脚，表现出主人的节俭爱惜，也使借伞之举更显可贵。",
+        wrong: [
+          "小说开头写暴雨，主要是为了渲染悲伤的气氛，暗示老人的不幸。",
+          "小说以大段的心理描写为主，细致刻画了林晓的内心独白。",
+          "小说结尾交代了老陈的下落，使故事的结局完整清楚。",
+        ],
+        ground: "这才发现伞面上有好几处细密的针脚，是有人一针一针缝补过的。",
+        reasons: [
+          t(
+            "Wrong purpose: the sudden rain sets the story going; nothing tells of the old man's misfortune.",
+            "作用说错：突来的暴雨引出借伞的情节，文中没有写老人有什么不幸。",
+          ),
+          t(
+            "Wrong method: the story moves by action and speech; her thoughts are given in a line or two.",
+            "手法说错：小说多用动作和对话推动情节，林晓的心理只有“暗暗叫苦”“心里一紧”等寥寥几笔。",
+          ),
+          t(
+            "The reverse of the text: he never comes back, and the ending is left open.",
+            "与原文相反：老陈一直没有再出现，结尾并没有交代他的下落，留下了空白。",
+          ),
+        ],
+        check: t(
+          "Check by the umbrella's past: wired and stitched again and again, still kept in use, yet lent at once to a stranger; the older it is, the more the loan means.",
+          "用伞的来历再对：一把伞绑了又绑、缝了又缝，主人仍然珍惜着用，老人却毫不犹豫地借给陌生人，伞越旧，情意越重。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "“伞很轻，她却觉得手里沉甸甸的”，以轻写重，写出林晓无法归还伞时心里的牵挂。",
+        wrong: [
+          "“棚檐上的水连成了线”运用夸张，说明公交站的棚子已经漏雨。",
+          "“一拐弯就不见了”写老人跑得快，暗示他身体十分强壮。",
+          "中学生留下的字“歪歪扭扭”，说明他写字时态度很不认真。",
+        ],
+        ground: "伞很轻，她却觉得手里沉甸甸的。",
+        reasons: [
+          t(
+            "Misreads: the water runs off the eaves in lines because the rain is heavy; the roof does not leak.",
+            "曲解内容：水从棚檐流下连成线，写雨越下越大，并不是棚子漏雨。",
+          ),
+          t(
+            "Reads too much: the line shows how fast he left her the umbrella, not his strength.",
+            "过度解读：这句写老人把伞塞给她就冲进雨里，转眼不见，表现他的干脆，并不暗示身体强壮。",
+          ),
+          t(
+            "Reads too much: the crooked hand is a child's and the words are sincere thanks.",
+            "过度解读：“歪歪扭扭”是孩子的笔迹，字里是真诚的感谢，不能说态度不认真。",
+          ),
+        ],
+        check: t(
+          "Check by what comes before: the grandson has moved and no one knows the building; a kindness borrowed cannot be returned, so the light umbrella weighs on her.",
+          "用前面的情节再对：老人的孙子转学了，大姐也不知道他住哪栋楼，一份借来的情意还不回去，手里的轻伞才变得沉甸甸。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说以“借伞”为标题，有什么好处？请简要分析。",
+        model:
+          "①线索作用：借伞、还伞、挂伞、伞被陌生人借用又归还，情节都围绕这把伞展开。②点明主旨：老人把伞借给陌生人，林晓又把伞留给需要的人，善意在借与还之间传递。③“借”字意味深长：伞是借的，善意也像借来的，要还，更要传下去。",
+      },
+      {
+        ask: "小说结尾写“写字的人，林晓一个也不认识”，有什么作用？请结合全文分析。",
+        model:
+          "①照应前文：林晓本不认识老人，老人也不认识她，结尾写字的人同样是陌生人，前后呼应。②深化主题：素不相识的人借伞、还伞、留言，说明善意可以在陌生人之间不断传递。③余味悠长：以平淡的叙述作结，留给读者想象的空间。",
+      },
+    ],
+  },
+  {
+    title: "窗外的槐树",
+    body: `我住的那栋旧楼，北窗外有一棵槐树。
+
+搬来的那年是冬天，槐树光秃秃的，枝条横七竖八地伸着，像一张没有织完的网。我站在窗前看了一会儿，觉得它实在不好看，甚至有点碍事：它挡住了远处的一片天，也挡住了午后本该照进来的一点阳光。我甚至想过，要是物业能把它砍了就好了。
+
+春天来得很慢。有一天早上拉开窗帘，我忽然发现那些枝条上冒出了一层极细的绿，细得像谁用毛笔轻轻点过。过了几天，绿点变成了嫩叶，一簇一簇，挤在枝头，把那张“网”一点一点地补满了。我这才知道，冬天看到的，只是它没有说完的话。
+
+五月，槐花开了。一串一串白色的花垂下来，香气顺着窗缝钻进屋里，不浓，却怎么也散不去。楼下常有老人拿着长竹竿，在竿头绑一只铁钩，够那些低处的花枝。他们把槐花捋下来，装进布袋，说是回去拌上面粉蒸着吃。有一个老太太见我在窗口看，仰起头冲我笑：“这棵树，比这楼还老呢。”
+
+我后来打听过，这棵槐树确实比楼老。这里原先是一片平房，平房拆了，盖起了楼房，只有这棵树被留了下来。据说当年盖楼的时候，有人主张把它砍掉，图个省事；也有人不同意，说住在这里的人，祖祖辈辈都在这棵树下乘凉，砍了心疼。最后，楼往旁边让了几米，树留下了。
+
+夏天，槐树的浓荫遮住了大半面墙。别的人家开着空调还嫌热，我这屋却总有一点凉意。傍晚，树下摆出几张小板凳，邻居们摇着扇子聊天，孩子们在树影里追来追去。我常常坐在窗前，听着树下的说话声，觉得这栋旧楼因为这棵树，有了一点烟火气。有时一阵风过，满树的叶子沙沙地响，像在应和着楼下的笑声。
+
+秋天，叶子一片片黄了，落了，在楼下铺了薄薄的一层。清洁工扫了又落，落了又扫，倒也不急不恼。到了冬天，槐树又变回那张没有织完的网。可是这一回，我不再觉得它碍事了。我知道，那些看上去干枯的枝条里，正藏着明年春天的绿，藏着五月的花香和夏天的阴凉。
+
+在这里住了好几年，我渐渐明白，一棵树对一个地方意味着什么。它不说话，却记得这里的一切：记得平房里的炊烟，记得拆迁时的争执，记得每一个在它下面乘过凉的人。楼可以拆了再盖，人可以搬来又搬走，只有它一直站在原地，把根扎得更深。
+
+有时候我想，人对一样东西的看法，常常要经过一年四季才能变得公道。我当初只看见了它冬天的样子，就急着下了判断，差一点错过了它所有的好。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "这棵槐树比楼还老，当年盖楼时楼往旁边让了几米，它才被留了下来。",
+        wrong: [
+          "“我”刚搬来时就很喜欢这棵槐树，觉得它为屋子挡住了阳光。",
+          "楼下的老人用竹竿够槐花，是为了把花插在瓶里观赏。",
+          "盖楼时大家一致主张保留槐树，没有人提出过反对。",
+        ],
+        ground: "最后，楼往旁边让了几米，树留下了。",
+        reasons: [
+          t(
+            "The reverse of the text: at first he found it ugly and in the way, and wished it cut down.",
+            "与原文相反：刚搬来时“我”觉得它“实在不好看，甚至有点碍事”，还想过让物业砍掉。",
+          ),
+          t(
+            "The reverse of the text: they take the blossoms home to steam with flour and eat.",
+            "与原文相反：老人们说是回去“拌上面粉蒸着吃”。",
+          ),
+          t("The reverse of the text: some wanted it cut to save trouble.", "与原文相反：当年“有人主张把它砍掉，图个省事”，并非大家一致。"),
+        ],
+        check: t(
+          "Check by the old woman and what he learned: she says the tree is older than the building, and he finds the place was once low houses, of which only the tree was kept.",
+          "用老太太的话和后文的打听再对：老太太说“这棵树，比这楼还老呢”，作者打听后知道这里原是平房，平房拆了盖楼，只有这棵树留了下来。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "作者对槐树的感情由嫌它碍事变为喜爱、珍惜，体现出认识的变化。",
+        wrong: [
+          "作者对清洁工反复扫落叶感到不满，认为槐树给人添了麻烦。",
+          "作者认为楼可以拆了再盖，所以旧楼没有什么值得留恋的。",
+          "作者后悔搬进这栋旧楼，觉得这里缺少烟火气。",
+        ],
+        ground: "可是这一回，我不再觉得它碍事了。",
+        reasons: [
+          t(
+            "Wrong feeling: it is the sweeper who is calm, and nothing shows the writer annoyed.",
+            "情感说错：“不急不恼”写的是清洁工，作者对落叶并无不满。",
+          ),
+          t(
+            "Misreads: the line sets the passing buildings and people against the tree that stays.",
+            "曲解语意：“楼可以拆了再盖”是用变动的楼和人反衬槐树的长久，并不是说旧楼不值得留恋。",
+          ),
+          t(
+            "The reverse of the text: he says the old building has some warmth of life because of the tree.",
+            "与原文相反：第六段说“这栋旧楼因为这棵树，有了一点烟火气”。",
+          ),
+        ],
+        check: t(
+          "Check against the opening: at first it was “ugly and in the way”; after the four seasons he sees the bare boughs hold next spring's green.",
+          "用开头对照再对：初来时觉得它“实在不好看，甚至有点碍事”；经过一年四季，再看冬天的枯枝，却知道里面“藏着明年春天的绿”。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章按冬、春、夏、秋再到冬的顺序写槐树，以作者对它看法的变化为线索。",
+        wrong: [
+          "文章开头和结尾都写槐树冬天的样子，表达了作者始终不变的厌恶。",
+          "文章第五段插叙盖楼时的争执，主要是为了批评主张砍树的人。",
+          "文章运用大量对话，通过老太太和作者的争论来表现主题。",
+        ],
+        ground: "春天来得很慢。",
+        reasons: [
+          t(
+            "Misreads: the two winters are set against each other to show his view changed.",
+            "曲解内容：开头的冬天和第七段的冬天相对照，表现的是作者看法的改变，不是始终厌恶。",
+          ),
+          t(
+            "Wrong purpose: the story tells where the tree came from and how much people cared for it.",
+            "作用说错：第五段交代槐树的来历，表现人们对它的感情，并不是批评谁。",
+          ),
+          t(
+            "Invents a device: the old woman speaks one line, and there is no argument.",
+            "无中生有：文中只有老太太的一句话，作者和她并没有争论。",
+          ),
+        ],
+        check: t(
+          "Check by the words of time: “the winter I moved”, “spring came slowly”, “in May”, “summer”, “autumn”, “by winter”; the seasons come in turn and his view changes with them.",
+          "看各段的时间词：“搬来的那年是冬天”“春天来得很慢”“五月”“夏天”“秋天”“到了冬天”，四季依次写来，作者的看法也随之改变。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "把冬天的槐树比作“没有织完的网”，既写出枝条交错的形态，又暗含它尚未展现全部的意味。",
+        wrong: [
+          "“细得像谁用毛笔轻轻点过”运用夸张，写出嫩芽长得很快。",
+          "“香气顺着窗缝钻进屋里”运用拟人，表现槐花的香气浓烈刺鼻。",
+          "“把根扎得更深”是写实，说明槐树的根已经破坏了楼房的地基。",
+        ],
+        ground: "枝条横七竖八地伸着，像一张没有织完的网。",
+        reasons: [
+          t(
+            "Wrong device and meaning: it is a simile for how faint and fine the first green is.",
+            "手法和含义都错：这是比喻，写新绿极细极淡，不是夸张，也不是说长得快。",
+          ),
+          t(
+            "Wrong feeling: the text says the scent is not strong, only lasting.",
+            "理解错误：原文说香气“不浓，却怎么也散不去”，并非浓烈刺鼻。",
+          ),
+          t(
+            "Misreads: the roots stand for the tree staying put while all else changes.",
+            "曲解含义：“把根扎得更深”是象征，写槐树在变迁中坚守原地，与地基无关。",
+          ),
+        ],
+        check: t(
+          "Check against the end of paragraph 3: new leaves fill the net bit by bit, and he says winter showed only what it had not finished saying.",
+          "用第三段末句再对：嫩叶把那张“网”一点一点补满，作者说冬天看到的只是“它没有说完的话”，可见“没有织完”正暗示它还有未展现的样子。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "文章最后一段说“人对一样东西的看法，常常要经过一年四季才能变得公道”，如何理解？请简要分析。",
+        model:
+          "①从文中看：作者初来时只看见槐树冬天光秃难看，嫌它碍事；经过春天的新绿、五月的花香、夏天的浓荫，才认识到它的好。②“一年四季”指完整的时间和全面的了解，“公道”指不片面、不武断。③这句话告诉人们，不要凭一时一面的印象下判断，要全面、耐心地认识事物。",
+      },
+      {
+        ask: "文中写盖楼时“楼往旁边让了几米，树留下了”，有什么作用？请结合全文分析。",
+        model:
+          "①交代槐树的来历，照应老太太“比这楼还老”的话。②表现人们对槐树的深厚感情，祖辈在树下乘凉，舍不得砍。③为后文议论作铺垫，槐树见证了平房、拆迁和住户的变迁，是这个地方的记忆，由此深化主题。",
+      },
+    ],
+  },
+  {
+    title: "蓝皮本子",
+    body: `那年我读初二，数学老师姓吴，五十多岁，头发白了一半，说话慢，写字快。他在黑板上写的数字，一个是一个，像用尺子比着刻出来的。
+
+吴老师有个规矩：每周五发一张练习卷，周一讲评。卷子是他自己出的，答案也是他自己算的，抄在一个蓝皮本子上。讲评的时候，他把蓝皮本子摊在讲台上，一道一道往下讲，很少出错。班里的同学都说，吴老师的蓝皮本子，比课本还准。
+
+那一回，卷子的最后一道题是一道应用题，讲的是两个水管往水池里注水。我在草稿纸上算了三遍，得数都是十二分钟，可是周一对答案时，吴老师在黑板上写的是十五分钟。
+
+我愣住了。同桌捅捅我：“你又算错了吧？”我低头看自己的草稿，一步一步，怎么看都没有错。可那是吴老师的蓝皮本子啊。我把草稿纸揉成一团，塞进了抽屉。
+
+下课以后，我在走廊里磨蹭了半天，终于还是敲开了办公室的门。吴老师正在批作业，抬头看了看我：“有事？”
+
+我把那团草稿纸展开，抹平，放在他桌上，声音小得自己都快听不见：“吴老师，最后一道题，我算出来是十二分钟……”
+
+他没说话，拿起草稿纸看了一会儿，又翻开蓝皮本子，用红笔在旁边一行一行地重算。办公室里很静，我听得见窗外的蝉叫，也听得见自己的心跳。过了好一阵，他放下笔，摘下眼镜，揉了揉眼睛。
+
+“是我错了。”他说，“第二个水管的数，我抄题的时候抄错了。”
+
+我站在那里，不知道该说什么。他却笑了，把草稿纸叠好，还给我：“你算了三遍？”
+
+“三遍。”
+
+“那你为什么不在课上说？”
+
+我答不上来。他也没有再问，只是从抽屉里拿出一个新的本子，在扉页上写了我的名字，递给我：“以后算题，就用这个。”
+
+第二天上课，吴老师一进教室，没有打开课本，先在黑板上写下了那道题。他说：“这道题，上周的答案是错的，错在我。昨天有个同学来找我，他算了三遍，算对了。”全班的目光一下子都落到了我身上，我的脸烫得厉害。
+
+吴老师把正确的解法一步一步写在黑板上，写完了，转过身，又说了一句：“书上的、本子上的、老师说的，都可能错。你们自己算出来的东西，要是有道理，就要敢说出来。”
+
+那天放学，同桌追上我，有点不好意思地说：“那道题，你给我讲讲吧。”我们在操场边的台阶上坐下，我把草稿一页一页摊开，讲到太阳落山。
+
+后来，我考上了大学，读的是数学。吴老师给我的那个本子，我一直留着，扉页上的名字已经有些褪色。我自己也站上了讲台，备课的时候，常常会想起那个蝉叫的下午，想起他摘下眼镜、揉着眼睛说的那句话：“是我错了。”
+
+有学生在课上指出我的错误时，我总是先说一声谢谢。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "“我”把草稿纸塞进抽屉，是因为不敢相信吴老师的蓝皮本子会出错。",
+        wrong: [
+          "吴老师的答案出错，是因为他在计算的时候粗心算错了。",
+          "“我”在讲评课上当场指出了吴老师答案中的错误。",
+          "吴老师送“我”新本子，是批评“我”的草稿纸用得太乱。",
+        ],
+        ground: "可那是吴老师的蓝皮本子啊。",
+        reasons: [
+          t(
+            "Wrong cause: he copied a number of the question wrongly, not a slip in the working.",
+            "原因说错：吴老师说是“第二个水管的数，我抄题的时候抄错了”，不是计算粗心。",
+          ),
+          t(
+            "The reverse of the text: he said nothing in class and went to the office afterwards.",
+            "与原文相反：“我”在课上没有说，是下课后才去办公室找老师的，老师还问“那你为什么不在课上说”。",
+          ),
+          t(
+            "Gives a motive the text does not show: the notebook, with his name in it, is for working problems, a sign of trust.",
+            "动机说错：老师在扉页写上“我”的名字，说“以后算题，就用这个”，是鼓励和信任，不是批评。",
+          ),
+        ],
+        check: t(
+          "Check against paragraph 2: the class held the blue notebook truer than the textbook, so though he checked three times he still doubted himself.",
+          "用第二段再对：同学们都说蓝皮本子“比课本还准”，所以“我”算了三遍都对，仍然怀疑是自己错了。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "吴老师在全班面前承认答案错在自己，表现出他正直坦诚、尊重学生。",
+        wrong: [
+          "吴老师发现自己出错后十分恼怒，责怪“我”没有早点说出来。",
+          "“我”当上老师以后，从不承认自己在课上出的错误。",
+          "全班同学看着“我”，是因为大家都认为“我”的答案是错的。",
+        ],
+        ground: "这道题，上周的答案是错的，错在我。",
+        reasons: [
+          t(
+            "Wrong feeling: he smiled, and his question carried no blame.",
+            "情感说错：老师“却笑了”，问“你为什么不在课上说”也没有责怪的意思，问完便不再追问。",
+          ),
+          t(
+            "The reverse of the text: he thanks students who point out his errors.",
+            "与原文相反：结尾说有学生指出“我”的错误时，“我总是先说一声谢谢”。",
+          ),
+          t(
+            "Misreads: they look at him because the teacher has just said a classmate got it right.",
+            "曲解情节：全班看“我”，是因为老师刚说有个同学“算对了”，不是认为“我”错了。",
+          ),
+        ],
+        check: t(
+          "Check by what he does in the office: he works it again himself, says “I was wrong”, asks “three times?”, and next day tells the class; he is the same throughout.",
+          "用他在办公室的表现再对：他先自己重算，确认后说“是我错了”，又问“你算了三遍？”，第二天还当着全班讲明，前后一致。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说用第一人称回忆往事，结尾写“我”当上老师后的做法，照应吴老师的话，深化了主题。",
+        wrong: [
+          "小说开头写吴老师写字“像用尺子比着刻出来的”，暗示他为人古板、不近人情。",
+          "小说以“蓝皮本子”为线索，按空间的转换展开情节。",
+          "小说多用环境描写渲染紧张气氛，蝉叫声贯穿全文始终。",
+        ],
+        ground: "有学生在课上指出我的错误时，我总是先说一声谢谢。",
+        reasons: [
+          t(
+            "Reads too much: neat figures show his care and precision; he smiles and encourages later.",
+            "过度解读：数字写得工整，表现他认真严谨；后文他笑着鼓励“我”，并非不近人情。",
+          ),
+          t(
+            "Wrong order: the story follows time, from that week to years later.",
+            "顺序说错：小说按时间顺序，从那一周写到多年以后，不是空间转换。",
+          ),
+          t(
+            "Widens the scope: the cicadas are heard in the office scene, and once recalled at the end.",
+            "以偏概全：蝉叫只在办公室一处写到，结尾回忆时提了一次，并没有贯穿全文，小说也不以环境描写为主。",
+          ),
+        ],
+        check: t(
+          "Check against his words: anyone may be wrong, so dare to speak if you have reason; years later “I” thank students who correct me, passing the attitude on.",
+          "用吴老师的那句话再对：他说老师说的“都可能错”，有道理就“要敢说出来”；多年后“我”被学生指出错误时先说谢谢，正是把这份态度传了下去。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "办公室里“我”听得见蝉叫和自己的心跳，以静衬动，写出“我”等待时的紧张。",
+        wrong: [
+          "吴老师“摘下眼镜，揉了揉眼睛”，只是表明他批作业太久，十分疲惫。",
+          "吴老师在扉页上写“我”的名字，是怕“我”把本子弄丢。",
+          "“我”把草稿纸“抹平”，说明“我”对自己的答案毫无把握。",
+        ],
+        ground: "办公室里很静，我听得见窗外的蝉叫，也听得见自己的心跳。",
+        reasons: [
+          t(
+            "Reads too little: the gesture comes as he finds his own mistake, and shows what he feels then.",
+            "理解片面：这个动作出现在他重算后发现自己出错的时候，写的是他认错前的复杂心情，不只是疲惫。",
+          ),
+          t(
+            "Gives a motive the text does not show: the name marks the notebook as a gift and a trust.",
+            "动机说错：在扉页写上名字，表示郑重地送给“我”，含着鼓励和信任，文中没有怕弄丢的意思。",
+          ),
+          t(
+            "The reverse of the text: smoothing out the crumpled sheet shows he has found the nerve to speak.",
+            "与原文相反：把揉成一团的草稿“展开，抹平”，说明“我”终于鼓起勇气，相信自己的推算。",
+          ),
+        ],
+        check: t(
+          "Check by how he acts before knocking: he dawdles in the corridor and speaks almost too low to hear; the clearer the cicadas, the tenser he is.",
+          "用“我”敲门前后的表现再对：在走廊里“磨蹭了半天”，说话“声音小得自己都快听不见”，蝉声越清楚，越显出心里的紧张。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "吴老师说“是我错了”这一情节在小说中有什么作用？请简要分析。",
+        model:
+          "①情节上，这是小说的转折和关键，由“我”的犹豫转向老师认错，引出后文当众更正和送本子。②人物上，表现吴老师正直坦诚、实事求是、尊重学生的品格。③主题上，这句话影响了“我”的一生，结尾“我”先向指出错误的学生道谢，突出敢于认错、敢于质疑的主旨。",
+      },
+      {
+        ask: "结合全文，分析“我”这一人物形象。",
+        model:
+          "①认真执着：一道题算了三遍，相信自己的推算。②起初胆怯：不敢相信老师会错，把草稿揉了，在走廊磨蹭，说话声音很小。③终于勇敢：还是敲门找老师说明。④知恩传承：多年保留老师给的本子，当上老师后也虚心接受学生指错。",
+      },
+    ],
+  },
+  {
+    title: "走夜路",
+    body: `小时候，我最怕走夜路。
+
+我家在村子的最东头，到镇上的学校要走五里地。冬天放学晚，走到半路，天就黑透了。那条路两边是田，田埂上长着一人高的芦苇，风一吹，哗啦啦地响，我总觉得里面藏着什么东西。路上没有灯，只有远处村子里零星的几点光，看上去很近，走起来却总也走不到。
+
+每到这时候，父亲就会来接我。他拿着一把手电筒，远远地站在路口。手电筒的光不亮，黄黄的一团，照在地上只有一小片。可是只要看见那团光，我心里就踏实了，撒开腿朝它跑过去。父亲接过我的书包，背在自己身上，一路问我今天学了什么，我便一五一十地讲给他听，讲着讲着，芦苇的声音就听不见了。
+
+有一回，手电筒的电池用完了，父亲没来得及买。我们俩摸黑往家走。我紧紧拽着他的衣角，眼睛死死盯着脚下，生怕一脚踩空。走了一段，父亲忽然停下来，说：“你抬头看看。”
+
+我抬起头。天上满是星星，密密麻麻，亮得出奇，像谁把一大把碎银子撒在了黑布上。我从来没有见过那么多星星。父亲说：“有手电的时候，眼睛光顾着看那一小片地，天上有什么，就看不见了。”
+
+那天晚上，我们走得很慢。父亲教我认北斗七星，告诉我顺着那个“勺子”口往外数五倍的距离，就能找到北极星。“夜里迷了路，就找它，”他说，“它一直在北边，不会动。”我仰着头，跟着他的手指一颗一颗地数。等回过神来，家门口的灯已经在眼前了。那段路，好像比平时短了许多。
+
+后来，我不那么怕走夜路了。不是因为路上的芦苇不响了，而是我知道，黑暗里也有可看的东西，只要你肯抬起头。
+
+再后来，我到城里读书、工作，再也没有走过那样黑的夜路。城市的夜晚永远是亮的，路灯一盏接着一盏，霓虹灯把半边天都映红了。走在这样的路上，用不着手电，也用不着谁来接。可是我抬起头，却很少能看见星星了，偶尔看见一两颗，也是淡淡的，像隔着一层纱。
+
+去年冬天，我回老家。村里已经修了水泥路，路边装上了太阳能路灯。父亲老了，腿脚不如从前，晚饭后却还是要拉着我出去走走。走到村口，他说：“把灯关了吧。”原来，那一段的路灯有个开关，是他跟村里商量着装的。
+
+灯一灭，四周一下子暗下来。我抬起头，星星一颗一颗地亮起来，北斗七星还挂在老地方，北极星也还在北边，一动不动。父亲站在我身边，没有说话。我忽然明白，这么多年，他一直记得那个没有手电的晚上。
+
+人这一辈子，要走很多路。有些路有灯，有些路没有。没有灯的时候，也许正是该抬头看看的时候。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "电池用完的那晚，父亲让“我”抬头看星星，教“我”认北斗七星和北极星。",
+        wrong: [
+          "“我”小时候怕走夜路，是因为路上来往的车辆很多。",
+          "城市里路灯明亮，所以“我”在城里能看见比老家更多的星星。",
+          "村口那段路灯的开关是村里统一装的，父亲并不知情。",
+        ],
+        ground: "父亲教我认北斗七星，告诉我顺着那个“勺子”口往外数五倍的距离，就能找到北极星。",
+        reasons: [
+          t(
+            "Invents a cause: he feared the dark road and the rustling reeds; there is no traffic.",
+            "无中生有：“我”怕的是路上没有灯、芦苇哗啦啦地响，文中没有写来往的车辆。",
+          ),
+          t(
+            "The reverse of the text: in the city he seldom sees stars, and those faintly.",
+            "与原文相反：在城里“很少能看见星星了”，偶尔看见也是淡淡的。",
+          ),
+          t("The reverse of the text: the father arranged the switch with the village.", "与原文相反：那个开关“是他跟村里商量着装的”。"),
+        ],
+        check: t(
+          "Check by the father's words: with a torch the eyes see only a patch of ground; without it that night he has the boy look up, then names the stars one by one.",
+          "用父亲的话再对：他说有手电时“眼睛光顾着看那一小片地”，这晚没了手电，他才让“我”抬头，接着一颗一颗地教“我”认星。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "父亲在村口关灯，让“我”重温当年看星的情景，“我”由此体会到父亲深沉的爱。",
+        wrong: [
+          "作者认为城市的夜晚太亮，应当拆掉所有的路灯。",
+          "作者对父亲没有及时买电池感到不满，一路上抱怨不停。",
+          "“我”长大后仍然十分害怕走夜路，所以很少回老家。",
+        ],
+        ground: "我忽然明白，这么多年，他一直记得那个没有手电的晚上。",
+        reasons: [
+          t(
+            "Goes too far: he only regrets the stars lost; he asks for no lights to be removed.",
+            "说得过头：作者只是感慨城里看不见星星，并没有主张拆掉路灯。",
+          ),
+          t(
+            "Wrong feeling: he clung to his father's coat and soon was counting stars; nothing shows complaint.",
+            "情感说错：“我”紧紧拽着父亲的衣角，后来跟着数星星，文中没有抱怨。",
+          ),
+          t("The reverse of the text: he says he grew less afraid of the dark road.", "与原文相反：文中说“后来，我不那么怕走夜路了”。"),
+        ],
+        check: t(
+          "Check by where the switch came from: he had it put in himself, keeping one stretch dark so they could see the stars again.",
+          "用开关的来历再对：那段路灯的开关是父亲跟村里商量着装的，他特意留下一段能关灯的路，正是为了再和“我”看一次星星。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章写童年的夜路和如今回乡的夜路，前后照应，北斗七星和北极星贯穿其中。",
+        wrong: [
+          "文章按空间顺序，从村子写到镇上，再写到城市。",
+          "文章写城市的夜景，是为了赞美城市生活比乡村更加美好。",
+          "文章结尾以议论收束，否定了前文所写的父爱。",
+        ],
+        ground: "北斗七星还挂在老地方，北极星也还在北边，一动不动。",
+        reasons: [
+          t(
+            "Wrong order: the essay follows time, from childhood to last winter.",
+            "顺序说错：文章按时间顺序，从小时候写到工作以后，再写到去年冬天。",
+          ),
+          t(
+            "Misreads the purpose: the bright city is set against the lost stars, not praised.",
+            "作用说错：写城市的明亮，是为了反衬星星难见，引出对童年夜路的怀念，不是赞美城市。",
+          ),
+          t(
+            "Misreads: the closing lines draw a lesson from the father's care; they deny nothing.",
+            "曲解内容：结尾的议论是从父亲那里得到的人生感悟，是对全文的升华，不是否定。",
+          ),
+        ],
+        check: t(
+          "Check by the two nights: as a child he is told the Pole Star “stays in the north”, and years later it is “still in the north, not moving”.",
+          "看两次看星：童年那晚父亲说北极星“一直在北边，不会动”，多年后回乡，它“也还在北边，一动不动”，前后照应，也暗含父爱的不变。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "“像谁把一大把碎银子撒在了黑布上”运用比喻，写出星星的繁密和明亮。",
+        wrong: [
+          "“看上去很近，走起来却总也走不到”运用夸张，说明村子的灯光又远又亮。",
+          "“像隔着一层纱”写城市的空气清新，星星显得朦胧美丽。",
+          "“那段路，好像比平时短了许多”说明父亲带“我”抄了近路。",
+        ],
+        ground: "像谁把一大把碎银子撒在了黑布上。",
+        reasons: [
+          t(
+            "Misreads: the line gives a frightened child's sense of a road that never ends.",
+            "曲解含义：这句写的是孩子在黑夜里心怯、觉得路怎么也走不完的感受，灯光只是“零星的几点”。",
+          ),
+          t(
+            "The reverse of the text: the stars are dim behind the city's lights, a loss, not a beauty.",
+            "理解错误：城里灯火通明，星星淡得像隔着纱，写的是看不清的遗憾，不是空气清新。",
+          ),
+          t(
+            "Misreads: the road felt shorter because he was absorbed in the stars.",
+            "曲解含义：路好像变短了，是因为“我”跟着父亲数星星，忘了害怕，并不是抄了近路。",
+          ),
+        ],
+        check: t(
+          "Check by the sentence before: “stars everywhere, thick and strangely bright”, more than he had ever seen; the figure gives that thickness and brightness.",
+          "用前一句再对：天上“满是星星，密密麻麻，亮得出奇”，“我从来没有见过那么多星星”，比喻正写出这份繁密和明亮。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "文章结尾说“没有灯的时候，也许正是该抬头看看的时候”，如何理解？请简要分析。",
+        model:
+          "①字面上，没有手电和路灯时，抬起头才能看见满天星星。②深层上，“没有灯”比喻人生中没有依靠、陷入困境的时候，“抬头看看”指换一个角度，发现困境中也有美好和方向。③这句话总结全文，表达了作者从父亲那里得到的人生启示。",
+      },
+      {
+        ask: "文中写父亲在村口说“把灯关了吧”，有什么作用？请结合全文分析。",
+        model:
+          "①情节上，照应童年没有手电的夜晚，使前后两次看星连成一体。②人物上，表现父亲细腻深沉的爱，他一直记得那个晚上，还特意跟村里商量装了开关。③主题上，引出“我”的感悟，深化黑暗中也有可看之物、只要肯抬头的主旨。",
+      },
+    ],
+  },
+  {
+    title: "瞭望塔",
+    body: `护林员老郑在山顶的瞭望塔上住了十一年。
+
+塔是铁架子搭的，四层楼那么高，顶上一间小屋，四面都是玻璃窗。从窗口望出去，四周是望不到边的林子，一层一层的山脊，像凝固了的浪头。每年春秋两季防火期，老郑就住在这间小屋里，每隔一个小时，拿着望远镜把四面的山看一遍，有没有烟，有没有火，用对讲机报给山下的林场。
+
+今年春天，林场派来一个年轻人，叫小何，刚从学校毕业，说是来跟老郑学。小何背着一个大包上了山，包里装着笔记本电脑、充电宝，还有一架小小的无人机。
+
+头几天，小何很新鲜，跟着老郑看山，问这问那。老郑话不多，问一句答一句。哪道山梁后面是哪个村子，哪片林子是松树，哪片是杉树，他张口就来。小何问他：“郑师傅，您怎么记得这么清楚？”老郑说：“天天看，就记住了。”
+
+可是没过多久，小何就有些坐不住了。山上没有信号，手机成了一块砖头。一天到晚，除了看山，还是看山。晚上，风从玻璃窗的缝里钻进来，呜呜地响，小何裹着被子，翻来覆去睡不着。他问老郑：“您一个人在这儿，不闷吗？”
+
+老郑正在灯下补一只旧手套，头也没抬：“闷。头一年闷得慌，天天数日子。”
+
+“后来呢？”
+
+“后来就不数了。”老郑把线头咬断，“山每天都不一样。今天哪片林子绿得深了，哪条沟里起了雾，什么时候来了一群鸟，你看进去了，就不闷了。”
+
+小何没吭声。他心里想，这些事，无人机飞一圈就全看清楚了，哪用得着人天天守着。
+
+有一天下午，天阴着，起了风。小何放飞了无人机，绕着附近的山头转了一大圈，屏幕上的画面清清楚楚，什么也没有。他收回无人机，得意地对老郑说：“郑师傅，您看，一切正常。”
+
+老郑却一直站在北面的窗前，举着望远镜，半天没动。过了一会儿，他放下望远镜，皱着眉头说：“北边那道沟，颜色不对。”
+
+小何凑过去看，只看见灰蒙蒙的一片，跟平时没什么两样。“那是雾吧？”
+
+“不是雾。”老郑说，“雾是往上飘的，那个是贴着林子往这边走的。”他拿起对讲机，一字一句地报了位置。
+
+半个小时后，山下传来消息：北沟里有人上坟烧纸，火星溅进了枯草，刚刚冒起烟，就被赶去的扑火队扑灭了。要是再晚一个小时，风一大，后果不堪设想。
+
+那天晚上，小何很久没有说话。他翻出白天无人机拍的视频，一帧一帧地看，在北沟的方向，果然有一缕淡淡的灰色，混在阴天里，几乎分辨不出来。
+
+第二天一早，老郑醒来，发现小何已经站在窗前了，手里举着那架旧望远镜。见老郑醒了，小何回过头，有点不好意思地问：“郑师傅，雾和烟，到底怎么分？”
+
+老郑笑了。他走过去，站在小何身边，指着东边的山谷说：“你先看那边。太阳出来以后，雾会一点一点地散开……”
+
+窗外，晨光正一层一层地漫过山脊。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "老郑能认出北沟里的烟，是因为他注意到那片灰色贴着林子移动，而雾是往上飘的。",
+        wrong: [
+          "小何的无人机发生了故障，所以没有拍到北沟里的烟。",
+          "北沟的火是雷电引起的，扑火队赶到时已经烧了很大一片。",
+          "老郑刚上塔时一点也不觉得闷，因为他喜欢一个人生活。",
+        ],
+        ground: "雾是往上飘的，那个是贴着林子往这边走的。",
+        reasons: [
+          t(
+            "The reverse of the text: the film did catch a faint grey wisp; it was hard to make out.",
+            "与原文相反：视频里北沟方向“果然有一缕淡淡的灰色”，只是几乎分辨不出来，无人机并没有故障。",
+          ),
+          t(
+            "The reverse of the text: sparks from burning paper caught dry grass, and it was put out as soon as it smoked.",
+            "与原文相反：火是上坟烧纸的火星溅进枯草引起的，刚冒烟就被扑灭了。",
+          ),
+          t("The reverse of the text: the first year he was bored and counted the days.", "与原文相反：老郑说“头一年闷得慌，天天数日子”。"),
+        ],
+        check: t(
+          "Check by the film He watches that night: a faint grey wisp lies toward the north gully, nearly lost in the overcast; Zheng knew it by how it moved.",
+          "用小何事后看视频的情节再对：北沟方向“果然有一缕淡淡的灰色”，混在阴天里几乎分辨不出，老郑却凭它移动的样子认出了烟。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "小何起初认为无人机能代替人守山，北沟起火一事后，他开始虚心向老郑请教。",
+        wrong: [
+          "老郑看不起年轻人，所以对小何的问题总是爱答不理。",
+          "小何上山以后一直安心工作，从来没有觉得山上闷。",
+          "老郑认为无人机毫无用处，劝小何把它扔掉。",
+        ],
+        ground: "小何回过头，有点不好意思地问：“郑师傅，雾和烟，到底怎么分？”",
+        reasons: [
+          t(
+            "Gives a motive the text does not show: he is a man of few words, yet answers every question at once.",
+            "动机说错：老郑只是“话不多”，问一句答一句，哪里是什么林子“张口就来”，并非看不起小何。",
+          ),
+          t(
+            "The reverse of the text: soon He could not sit still and lay awake at night.",
+            "与原文相反：没过多久小何就“有些坐不住了”，晚上翻来覆去睡不着。",
+          ),
+          t("Invents an event: Zheng says nothing at all about the drone.", "无中生有：老郑对无人机一句评价也没有，更没有劝他扔掉。"),
+        ],
+        check: t(
+          "Check by the change: at first He thinks one drone flight sees it all; that night he is long silent, and next morning holds the old binoculars.",
+          "用前后对照再对：起初他心里想“无人机飞一圈就全看清楚了”，那晚他“很久没有说话”，第二天一早就举起了旧望远镜。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说把小何的无人机与老郑的望远镜相对照，突出了老郑长年积累的经验的可贵。",
+        wrong: [
+          "小说以小何的口吻用第一人称叙述，显得真实可信。",
+          "小说开头写瞭望塔的高度，主要是为了说明老郑身体强壮。",
+          "小说结尾写晨光漫过山脊，暗示山林将要发生新的火灾。",
+        ],
+        ground: "老郑却一直站在北面的窗前，举着望远镜，半天没动。",
+        reasons: [
+          t(
+            "Wrong viewpoint: the story is told in the third person.",
+            "视角说错：小说用第三人称叙述，称“老郑”“小何”，不是小何的第一人称。",
+          ),
+          t(
+            "Wrong purpose: the tower and its windows set the scene of the watch.",
+            "作用说错：开头写塔的样子和四面玻璃窗，交代守山的环境，与身体强壮无关。",
+          ),
+          t(
+            "Misreads: the morning light closes on hope, not on danger.",
+            "曲解含义：晨光漫过山脊，烘托的是师徒相处的融洽和希望，并不暗示火灾。",
+          ),
+        ],
+        check: t(
+          "Check by the two that afternoon: He flies the drone and says all is well; Zheng holds the binoculars a long while and sees the colour is wrong.",
+          "用两人那天下午的表现再对：小何放飞无人机，看屏幕说“一切正常”；老郑举着望远镜“半天没动”，看出了“颜色不对”，一新一旧、一快一慢，高下立见。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "老郑说“后来就不数了”，平淡的话语里含着他对守山生活由苦闷到热爱的变化。",
+        wrong: [
+          "“像凝固了的浪头”运用拟人，表现山林的凶险可怕。",
+          "老郑“正在灯下补一只旧手套”，说明他生活贫困，买不起新手套。",
+          "“手机成了一块砖头”运用夸张，说明小何的手机已经摔坏了。",
+        ],
+        ground: "“后来就不数了。”老郑把线头咬断",
+        reasons: [
+          t(
+            "Wrong device and meaning: it is a simile for ridge after ridge, not personification or danger.",
+            "手法和含义都错：这是比喻，写山脊层层起伏、连绵不绝，不是拟人，也不表现凶险。",
+          ),
+          t(
+            "Reads too much: mending an old glove shows his thrift and calm, nothing of poverty.",
+            "过度解读：灯下补旧手套，表现他的节俭和沉静，文中没有写他生活贫困。",
+          ),
+          t(
+            "Misreads: with no signal the phone is useless as a brick; it is not broken.",
+            "曲解含义：山上没有信号，手机像砖头一样没用，这是比喻，并不是摔坏了。",
+          ),
+        ],
+        check: t(
+          "Check by what Zheng says next: the hills differ every day, and once you look into them you are not bored; he has given his heart to them.",
+          "用老郑接下来的话再对：“山每天都不一样”，“你看进去了，就不闷了”，可见不再数日子，是因为他已经把心放进了这片山里。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说结尾写“窗外，晨光正一层一层地漫过山脊”，有什么作用？请简要分析。",
+        model:
+          "①环境描写，照应开头“一层一层的山脊”，展现山林清晨的美好。②烘托人物心情，暗示小何转变态度后师徒关系融洽，充满希望。③象征守山的经验和精神将像晨光一样传承下去，以景结情，余味悠长。",
+      },
+      {
+        ask: "结合全文，分析老郑这一人物形象。",
+        model:
+          "①经验丰富：熟悉每道山梁和林子，能凭移动的方向分辨烟和雾。②尽职尽责：十一年守在塔上，每小时看一遍山，发现异常立即上报。③热爱山林、乐观坚韧：由苦闷数日子到“看进去了，就不闷了”。④朴实宽厚：话不多，耐心地向小何传授经验。",
+      },
+    ],
+  },
+  {
+    title: "巷口的面馆",
+    body: `我家楼下的巷口，有一家面馆，开了二十多年。
+
+店面很小，只摆得下五张桌子。门口支着一口大锅，锅里的骨头汤从早到晚咕嘟咕嘟地翻滚着，白汽一团一团地往上冒，隔着半条巷子就能闻见香味。老板姓宋，矮矮胖胖，系一条洗得发白的围裙，站在锅前下面，手里一双长筷子，在锅里一挑一拨，面就听话地散开了。
+
+宋老板的面只有三种：清汤面、牛肉面、杂酱面。墙上的价目表用毛笔写在一块木板上，二十多年来，价钱改过几回，木板却没换过，改价钱的地方贴着白纸条，一层盖着一层。有人劝他多添几样花样，说现在的年轻人图新鲜。他摇摇头：“三样都做好，就不容易了。”
+
+我上中学的时候，几乎每天早上都在这里吃一碗面。冬天天冷，起得晚，我常常是一路小跑进门，喊一声“宋叔，清汤面，快点”。他不用回头，手上的筷子一挑，就把一碗面端了上来，上面卧着一只荷包蛋。我说我没要蛋，他说：“长身体，吃。”蛋钱，他从来不收。
+
+高考那天早上，我照旧去吃面。宋老板把面端上来，碗底压着一张红纸，上面歪歪扭扭写着四个字：“旗开得胜”。我愣了一下，抬头看他，他已经转过身去，又在锅里挑起了面，只留给我一个宽宽的后背。
+
+后来我去外地读大学，又在外地工作，一年回不了几次家。每次回来，放下行李的第一件事，就是下楼去吃一碗面。宋老板的头发一年比一年白，腰也有点弯了，可是那口锅还在，那块木板还在，那碗面的味道，也一点没变。他见了我，总是那一句：“回来了？还是清汤？”好像我昨天才来过。
+
+前年，巷子要改造了。消息传来，街坊们都很担心面馆的去处。有人说，宋老板年纪大了，正好借这个机会歇一歇；也有人说，城东新开的商场里有店面，换个地方照样能开。我回家的时候，特意去问他。他正在擦那块木板，擦得很仔细，连木纹里的油垢都抠了出来。
+
+“不开了。”他说，“换了地方，就不是这碗面了。”
+
+我不太明白。他放下抹布，看着门外的巷子：“这汤，是对着这条巷子熬的。谁家孩子几点上学，谁家老人爱吃软一点的面，我都知道。搬到商场里，来的都是生人，我熬给谁吃呢？”
+
+面馆最后一天营业，巷子里排起了长队。宋老板一碗一碗地下面，没有一点慌乱，筷子在锅里一挑一拨，跟二十多年前一模一样。轮到我的时候，他照旧问：“还是清汤？”我点点头。面端上来，上面卧着一只荷包蛋。
+
+如今，巷口已经变成了一片整齐的绿地。我每次回家路过那里，都会站一会儿。风从巷子里吹过来，我总觉得还能闻见那锅骨头汤的香味。其实我知道，我怀念的不只是一碗面，而是那个记得你爱吃什么、在你要远行时悄悄压一张红纸的人，是那一份只属于一条巷子的人情。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "宋老板给“我”加荷包蛋却从不收钱，体现了他对街坊孩子的关心。",
+        wrong: [
+          "宋老板只做三种面，是因为他不会做别的面。",
+          "巷子改造以后，宋老板把面馆搬进了城东的新商场。",
+          "面馆最后一天，宋老板因为人多而手忙脚乱，面的味道也变了。",
+        ],
+        ground: "蛋钱，他从来不收。",
+        reasons: [
+          t(
+            "Gives a motive the text does not show: he says doing three well is hard enough.",
+            "动机说错：他说“三样都做好，就不容易了”，是专心做好，不是不会做别的。",
+          ),
+          t("The reverse of the text: he closed the shop rather than move.", "与原文相反：宋老板说“不开了”，并没有搬进商场。"),
+          t(
+            "The reverse of the text: he worked without the least haste, just as twenty years before.",
+            "与原文相反：最后一天他“没有一点慌乱”，跟二十多年前“一模一样”。",
+          ),
+        ],
+        check: t(
+          "Check by what he says: “you're growing, eat”; he adds the egg for the boy's growing, so of course he takes no money.",
+          "用他的话再对：“我说我没要蛋，他说：‘长身体，吃。’”他加蛋是为了孩子长身体，自然不收钱。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "作者怀念的不只是一碗面，更是一条巷子里人与人之间的温情。",
+        wrong: [
+          "作者对巷子改造十分愤怒，认为绿地破坏了城市的面貌。",
+          "作者认为宋老板固执守旧，不肯添新花样是面馆关门的原因。",
+          "作者后悔去外地工作，觉得自己辜负了宋老板的期望。",
+        ],
+        ground: "其实我知道，我怀念的不只是一碗面",
+        reasons: [
+          t(
+            "Wrong feeling: he stands and remembers by the green; nothing shows anger.",
+            "情感说错：作者路过绿地时站一会儿、怀念面香，文中没有写他愤怒。",
+          ),
+          t(
+            "Misreads: the shop closed because of the rebuilding, and his three dishes show care, not stubbornness.",
+            "曲解内容：面馆关门是因为巷子改造，宋老板只做三样是用心做好，作者并没有批评他守旧。",
+          ),
+          t(
+            "Invents a feeling: nothing tells of regret or of the owner's hopes for him.",
+            "无中生有：文中没有写作者后悔，也没有提到辜负期望。",
+          ),
+        ],
+        check: t(
+          "Check by why he would not move: the soup is boiled for this lane; he knows when each child goes to school and who likes soft noodles. That knowing is what the writer misses.",
+          "用宋老板不肯搬的理由再对：他说这汤是“对着这条巷子熬的”，谁家孩子几点上学、谁家老人爱吃软面他都知道，作者怀念的正是这份熟悉的人情。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章多次写宋老板问“还是清汤？”，前后照应，表现出他对“我”的熟悉和面馆的不变。",
+        wrong: [
+          "文章按空间顺序，由巷口写到城东商场，再写到绿地。",
+          "文章第三段写价目表上的白纸条，意在批评宋老板经常涨价。",
+          "文章以宋老板的心理描写为主，大段刻画了他内心的矛盾。",
+        ],
+        ground: "他见了我，总是那一句：“回来了？还是清汤？”好像我昨天才来过。",
+        reasons: [
+          t(
+            "Wrong order: the essay follows time, from school days to the shop's last day and after.",
+            "顺序说错：文章按时间顺序，从中学写到工作后，再写到面馆关门以后；城东商场只是街坊的议论。",
+          ),
+          t(
+            "Misreads the purpose: the layered slips show the years and that he never changed the board.",
+            "作用说错：纸条一层盖一层，写的是二十多年的岁月和他舍不得换木板，不是批评涨价。",
+          ),
+          t(
+            "Wrong method: he is drawn through action and speech, not long passages of thought.",
+            "手法说错：文章通过动作和语言写宋老板，没有大段的心理描写。",
+          ),
+        ],
+        check: t(
+          "Check by the two scenes: each visit home and the shop's last day bring the same question; twenty years of knowing are in it.",
+          "用两处情境再对：一次是“我”工作后每回回家，一次是面馆最后一天营业，他问的都是同一句话，二十多年的熟悉和不变都在这一问里。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "“只留给我一个宽宽的后背”，写出宋老板不善表达，把关心藏在不言之中。",
+        wrong: [
+          "“面就听话地散开了”运用夸张，说明宋老板下面的动作十分粗鲁。",
+          "宋老板擦木板“连木纹里的油垢都抠了出来”，说明他嫌木板太脏，准备扔掉。",
+          "“好像我昨天才来过”说明“我”其实每天都回家吃面。",
+        ],
+        ground: "他已经转过身去，又在锅里挑起了面，只留给我一个宽宽的后背。",
+        reasons: [
+          t(
+            "Wrong device and meaning: the noodles “obey”, a personification of his deft hands.",
+            "手法和含义都错：“听话地散开”是拟人，写他下面手法娴熟，不是夸张，更不是粗鲁。",
+          ),
+          t(
+            "Gives a motive the text does not show: careful cleaning on the eve of closing shows reluctance to part.",
+            "动机说错：面馆将要关门时仔细擦木板，表现的是不舍，不是嫌脏要扔。",
+          ),
+          t(
+            "Misreads: he comes home a few times a year; the line shows how naturally he is greeted.",
+            "曲解含义：“我”一年回不了几次家，这句写宋老板招呼得自然亲切，仿佛从未分别。",
+          ),
+        ],
+        check: t(
+          "Check by what comes before: under the bowl lies a red slip wishing him luck, yet when he looks up the owner has turned away; the wish goes unspoken.",
+          "用前文再对：碗底压着写有“旗开得胜”的红纸，“我”抬头看他时，他却已转身挑面，祝福不说出口，转身正是不善言辞的朴实。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "宋老板说“换了地方，就不是这碗面了”，如何理解这句话？请结合全文分析。",
+        model:
+          "①这碗面的味道离不开这条巷子，汤是“对着这条巷子熬的”。②面里有他对街坊的了解：谁家孩子几点上学，谁家老人爱吃软面，他都知道。③搬进商场，面对的是生人，这份人情就没有了，面也就失去了意义。这句话表现了他重情、看重邻里关系的品格。",
+      },
+      {
+        ask: "文中两次写到荷包蛋，有什么作用？请简要分析。",
+        model:
+          "①第一次写中学时宋老板给“我”加蛋不收钱，表现他对孩子的关心。②第二次写面馆最后一天，面上照旧卧着荷包蛋，照应前文，表现他二十多年的情意不变。③前后照应，使文章结构紧凑，也深化了怀念巷子人情的主题。",
+      },
+    ],
+  },
+  {
+    title: "调音师",
+    body: `琴行的老板说，今天来调琴的是一位盲人师傅，姓梁。
+
+林薇听了，心里咯噔一下。这架旧钢琴是外婆留下的，三十多年了，她舍不得卖，又好几年没人弹，音早就跑得不成样子。她本想找个有名气的调音师，琴行却说，这一带的老琴，十有八九是梁师傅调的。
+
+梁师傅是坐公交车来的，一个年轻的徒弟扶着他，手里提着一只磨得发亮的工具箱。他个子不高，穿一件灰色的夹克，进门的时候，在门槛前停了一下，用脚尖轻轻探了探，才迈过去。林薇赶紧去扶，他摆摆手：“不用，你告诉我琴在哪边就行。”
+
+林薇说在窗户下面。梁师傅点点头，一步一步走过去，伸手摸到琴盖，又顺着琴身摸了一圈，从琴脚摸到琴顶，像是在跟一个老朋友打招呼。他掀开琴盖，随手按了几个键，侧着耳朵听了一会儿，说：“这琴好些年没人弹了吧？”
+
+“五六年了。”
+
+“琴是好琴，就是闷坏了。”他说，“木头跟人一样，没人搭理，就不爱出声了。”
+
+徒弟打开工具箱，把扳手、音叉、毛毡条一样一样递到他手里。梁师傅先敲了一下音叉，贴在耳边听，然后按下一个键，手里的扳手轻轻一拧，再按，再拧。那声音一开始是浑的，像隔着一层棉被，慢慢地，就清亮起来了。
+
+林薇坐在一旁，看得出了神。梁师傅调得很慢，有时候一个音要来回拧十几次。徒弟在旁边小声说：“师傅，这个已经准了。”他摇摇头：“准是准了，还不够稳，过两天就要跑。”又把扳手往回退了一丝，重新来。
+
+调到中午，徒弟出去买饭。屋里只剩下林薇和梁师傅。林薇忍不住问：“梁师傅，您看不见，怎么知道哪根弦在哪儿？”
+
+梁师傅笑了：“一架琴有两百多根弦，我年轻的时候也是一根一根摸着记的。记熟了，手就认得路了。”他顿了顿，又说，“其实看得见的人，调琴也不靠眼睛，靠的是耳朵。我只是比他们少了一样分心的东西。”
+
+下午三点多，最后一个音调完了。梁师傅合上工具箱，却没有起身，而是在琴凳上坐了下来，双手放在琴键上，弹了一支曲子。
+
+那是一支很老的曲子，林薇小时候听外婆弹过。琴声在屋子里流淌，干干净净，一个音也没有走样。林薇站在那里，眼眶一下子热了。她好像又看见外婆坐在窗下，阳光照着她花白的头发。
+
+一曲弹完，梁师傅把手从琴键上拿下来，说：“这琴的声音，原来是这样的。”
+
+林薇问他怎么会弹这支曲子。他说：“三十多年前，我刚学调琴，给一位老太太调过一架新琴。调完了，她就弹了这支曲子给我听。我记了这么多年，今天一摸这琴，就觉得是它。”
+
+林薇愣住了，半天说不出话来。
+
+送梁师傅出门的时候，他照旧在门槛前停了一下，用脚尖探了探。林薇想说点什么，又不知从何说起，最后只说了一句：“梁师傅，以后这琴，每年都请您来调。”
+
+梁师傅点点头：“那你得常弹。琴是越弹越好听的。”
+
+那天晚上，林薇在窗下坐了很久，第一次掀开琴盖，按下了一个键。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "梁师傅三十多年前给这架琴调过音，弹的曲子正是当年那位老太太弹给他听的。",
+        wrong: [
+          "林薇请梁师傅来调琴，是因为他是这一带最有名气的调音师。",
+          "梁师傅调琴很快，一个上午就把所有的音都调好了。",
+          "梁师傅进门时停下来，是因为他不愿意让林薇扶他。",
+        ],
+        ground: "给一位老太太调过一架新琴。调完了，她就弹了这支曲子给我听。",
+        reasons: [
+          t(
+            "The reverse of the text: she wanted a famous tuner; the shop sent Liang because he had tuned most old pianos here.",
+            "与原文相反：林薇本想找“有名气的调音师”，是琴行说这一带的老琴十有八九是梁师傅调的。",
+          ),
+          t(
+            "The reverse of the text: he worked slowly, retuning one note a dozen times, and finished after three in the afternoon.",
+            "与原文相反：他“调得很慢”，一个音来回拧十几次，到下午三点多才调完。",
+          ),
+          t(
+            "Wrong cause: he stops to feel the threshold with his toe, because he cannot see it.",
+            "原因说错：他停下来是为了“用脚尖轻轻探了探”门槛，因为看不见，不是不愿让人扶。",
+          ),
+        ],
+        check: t(
+          "Check by what Lin Wei knows: the piano was her grandmother's, over thirty years old, and she heard her grandmother play that tune as a child.",
+          "用林薇知道的再对：这架琴是外婆留下的，三十多年了，那支曲子林薇小时候听外婆弹过，可见当年那位老太太正是外婆。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "梁师傅调琴不满足于“准”，还要“稳”，表现出他精益求精的态度。",
+        wrong: [
+          "林薇得知来的是盲人师傅后很高兴，认为盲人的耳朵一定更灵。",
+          "梁师傅认为看得见的人不适合调琴，所以只收盲人做徒弟。",
+          "林薇最后答应每年请梁师傅调琴，只是出于对他的同情。",
+        ],
+        ground: "准是准了，还不够稳，过两天就要跑。",
+        reasons: [
+          t(
+            "Wrong feeling: her heart sank when she heard he was blind.",
+            "情感说错：听说是盲人师傅，林薇“心里咯噔一下”，是担心，不是高兴。",
+          ),
+          t(
+            "Invents a claim: he says the sighted also tune by ear, and nothing tells of whom he takes as apprentices.",
+            "无中生有：他说看得见的人调琴“也不靠眼睛，靠的是耳朵”，文中没有说他只收盲人做徒弟。",
+          ),
+          t(
+            "Gives a motive the text does not show: she is moved by his skill and by the tune that brought back her grandmother.",
+            "动机说错：林薇被他的手艺和那支让她想起外婆的曲子打动，是敬重和感激，不是同情。",
+          ),
+        ],
+        check: t(
+          "Check by the apprentice's words: when told the note is already true, he shakes his head and backs the wrench off a hair to start again.",
+          "用徒弟的话再对：徒弟说“这个已经准了”，他却摇摇头，“把扳手往回退了一丝，重新来”。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说前文写林薇小时候听外婆弹过那支曲子，后文由梁师傅道出来历，设置悬念，结局出人意料又合情合理。",
+        wrong: [
+          "小说以梁师傅的口吻用第一人称叙述，便于直接表现他的内心。",
+          "小说按空间顺序，从琴行写到林薇家，再写到公交车上。",
+          "小说大量运用环境描写，渲染了压抑悲伤的气氛。",
+        ],
+        ground: "那是一支很老的曲子，林薇小时候听外婆弹过。",
+        reasons: [
+          t(
+            "Wrong viewpoint: the story is told in the third person, following Lin Wei.",
+            "视角说错：小说用第三人称叙述，称“林薇”“梁师傅”，不是梁师傅的第一人称。",
+          ),
+          t(
+            "Wrong order: the story follows one day in time, almost all in her home.",
+            "顺序说错：小说按时间顺序写一天的事，从上午写到晚上，情节几乎都在林薇家中。",
+          ),
+          t(
+            "Wrong feeling: there is little setting, and the mood is warm, not oppressive.",
+            "说法不当：小说环境描写很少，气氛温暖动人，并不压抑悲伤。",
+          ),
+        ],
+        check: t(
+          "Check by the ending: Liang says that thirty years ago an old lady played him this tune; the reader joins it to the grandmother's tune and sees the link.",
+          "用结尾再对：梁师傅说三十多年前一位老太太弹这支曲子给他听，读者把它和外婆弹过的曲子连起来，才恍然大悟。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "梁师傅摸琴“像是在跟一个老朋友打招呼”，既写出他熟悉钢琴，又暗示他与这架琴早有缘分。",
+        wrong: [
+          "“像隔着一层棉被”运用夸张，说明钢琴的声音非常响亮。",
+          "梁师傅两次在门槛前停下，说明他对林薇家不满意，不愿进门。",
+          "“琴是越弹越好听的”说明梁师傅想让林薇多付调琴的钱。",
+        ],
+        ground: "像是在跟一个老朋友打招呼。",
+        reasons: [
+          t(
+            "Wrong device and meaning: it is a simile for a muffled, dull sound.",
+            "手法和含义都错：这是比喻，写琴声浑浊发闷，不是夸张，更不是响亮。",
+          ),
+          t(
+            "Misreads: feeling the threshold each time shows his blindness and care, at coming and going alike.",
+            "曲解细节：两次用脚尖探门槛，写的是他看不见、行动小心，前后照应，与满意与否无关。",
+          ),
+          t(
+            "Gives a motive the text does not show: he wants the piano played, as he said wood needs company.",
+            "动机说错：他希望琴常有人弹，照应前文“没人搭理，就不爱出声了”，与钱无关。",
+          ),
+        ],
+        check: t(
+          "Check by the ending: he tuned this very piano thirty years ago, so stroking it was meeting an old friend again.",
+          "用结尾再对：他三十多年前给这架琴调过音，“今天一摸这琴，就觉得是它”，可见摸琴真像是和老朋友重逢。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说结尾写林薇“第一次掀开琴盖，按下了一个键”，有什么作用？请简要分析。",
+        model:
+          "①照应梁师傅“那你得常弹”的叮嘱和“没人搭理，就不爱出声了”的话。②表现林薇心理的变化，她从舍不得卖却不弹，到愿意亲手弹琴，接续外婆的琴声。③以动作收束，含蓄蕴藉，留下想象空间，深化了情感传承的主题。",
+      },
+      {
+        ask: "结合全文，分析梁师傅这一人物形象。",
+        model:
+          "①技艺精湛：凭耳朵和手调准两百多根弦，弹琴“一个音也没有走样”。②精益求精：准了还要稳，一个音来回调十几次。③自立自强：不要人扶，探着门槛自己走。④重情念旧：记得三十多年前的曲子和那架琴，叮嘱林薇常弹。",
+      },
+    ],
+  },
+  {
+    title: "一沓旧车票",
+    body: `收拾母亲的抽屉时，我翻出一只铁皮饼干盒。盒盖上的花纹已经磨掉了大半，打开来，里面整整齐齐地码着一沓车票，用一根橡皮筋扎着。
+
+那是些很旧的火车票，硬纸板做的，比现在的车票小一圈，颜色有浅红的，有淡绿的，边角都起了毛。票面上印着站名、车次和日期，有的字已经褪得看不清了。我一张一张地翻，越翻心里越沉：每一张，都是从县城到省城，或者从省城回县城。日期从我上大学那年开始，一直到我毕业。
+
+我这才想起来，那四年里，母亲常常来看我。
+
+那时候家里不宽裕。我考上省城的大学，学费是父亲借了一圈亲戚才凑齐的。开学那天，母亲送我去学校，坐的是一趟慢车，晃了七个多小时。她一路上几乎没合眼，怀里抱着一个蛇皮袋，里面是给我缝的被子。到了学校，她帮我铺好床，又把带来的咸菜一瓶一瓶摆在柜子里，天一黑就要走。我留她住一晚，她说住旅店要花钱，夜里还有一趟车，回去正好赶上早上上工。
+
+后来，她每隔一两个月就来一趟。有时候是给我送冬天的棉衣，有时候是送一罐炒好的肉酱，有时候什么也不送，只是来看看。她总是坐最早的那班车，到学校的时候，刚好是中午。我们在食堂吃一顿饭，她看着我吃，自己却吃得很少，说在车上吃过了。吃完饭，她在校园里转一圈，问问我的功课，摸摸我的衣服厚不厚，下午就坐车回去。
+
+我那时候年轻，并不觉得这有什么。有一回，同宿舍的同学笑我：“你妈又来了？你都多大了。”我脸上挂不住，回头就跟母亲说：“妈，你别老来了，同学都笑话我。”母亲愣了一下，没说什么，只是点点头。
+
+那以后，她来得少了。
+
+现在，我一张一张地数那些车票，一共一百一十二张。也就是说，四年里，她来了五十六趟。我毕业以后又数了一遍日期，发现在我说了那句话以后，车票并没有少多少，只是她不再进校门了。好几张车票的背面，用圆珠笔写着很小的字：“远远看见了，胖了。”“在操场上，跟同学说笑，挺好。”“没见着，看见晾的衣服了。”
+
+我捏着那几张车票，手抖得厉害。原来那些日子，她照旧坐七个多小时的车来，在校门外站一会儿，远远地看我一眼，再坐七个多小时的车回去。她怕我难堪，就连一句话也不跟我说。
+
+我想起那时候自己有多么不懂事。我以为长大就是离家远一点，离母亲远一点，却不知道，有一个人一直在我身后，隔着一道校门，隔着一段我看不见的距离，默默地看着我长大。
+
+如今，坐火车早已不用这样的硬纸板车票了，刷一下证件就能进站，省城到县城也通了高铁，一个多小时就到。可是母亲已经不在了。我把那沓车票重新扎好，放回铁皮盒里，好像把那四年也一起收了起来。
+
+有些路，是一个人替你走的。等你明白过来，她已经走完了。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "“我”说了那句话以后，母亲仍然常来，只是不再进校门，在外面远远地看“我”。",
+        wrong: [
+          "母亲开学送“我”那天，在学校附近的旅店住了一晚才走。",
+          "“我”让母亲别再来以后，母亲就再也没有到过省城。",
+          "车票背面的字是“我”毕业以后替母亲补写上去的。",
+        ],
+        ground: "车票并没有少多少，只是她不再进校门了。",
+        reasons: [
+          t(
+            "The reverse of the text: she would not pay for a hotel and took the night train home.",
+            "与原文相反：母亲说住旅店要花钱，当天夜里就坐车回去了。",
+          ),
+          t(
+            "The reverse of the text: the tickets show she kept coming, only stayed outside the gate.",
+            "与原文相反：车票“并没有少多少”，母亲照旧来，只是不进校门。",
+          ),
+          t(
+            "Invents a fact: the notes are in her small ballpoint hand, recording what she saw.",
+            "无中生有：背面的字是母亲用圆珠笔写的，记的是她远远看到的情形。",
+          ),
+        ],
+        check: t(
+          "Check by the notes on the backs: “saw from afar, put on weight”, “didn't see him, saw his washing”; she came and watched without being seen.",
+          "用车票背面的字再对：“远远看见了，胖了”“没见着，看见晾的衣服了”，可见她来了，却只在远处看。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "作者为当年的不懂事深感愧疚，也体会到母亲深沉而含蓄的爱。",
+        wrong: [
+          "作者至今仍认为母亲常来学校让自己难堪，是不对的。",
+          "作者埋怨母亲把车票藏起来，一直不肯告诉自己真相。",
+          "作者感慨高铁太快，认为过去坐慢车的日子更加美好。",
+        ],
+        ground: "我想起那时候自己有多么不懂事。",
+        reasons: [
+          t(
+            "The reverse of the text: he now calls himself thoughtless and his hands shake.",
+            "与原文相反：作者说自己当时“有多么不懂事”，捏着车票“手抖得厉害”，是悔恨，不是认为母亲不对。",
+          ),
+          t(
+            "Wrong feeling: there is no blame; he only grieves that he understood too late.",
+            "情感说错：文中没有埋怨母亲，只有明白得太晚的痛惜。",
+          ),
+          t(
+            "Misreads: the high-speed train is set against the past and her absence; he praises no slow train.",
+            "曲解内容：写高铁一个多小时就到，是反衬当年母亲路途的辛苦和如今母亲不在的遗憾，并非赞美慢车。",
+          ),
+        ],
+        check: t(
+          "Check by the paragraph on growing up: he thought growing up meant going farther from her, not knowing someone stood behind him watching.",
+          "用“长大”那段再对：“我以为长大就是离家远一点”，“却不知道，有一个人一直在我身后”，悔恨和感激都在这两句里。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章以“一沓旧车票”为线索，由发现车票引出回忆，再由车票背面的字揭开真相。",
+        wrong: [
+          "文章按时间顺序，从“我”上大学一直写到母亲去世，中间没有插叙。",
+          "文章开头写铁皮饼干盒的花纹，是为了说明母亲爱收藏旧物。",
+          "文章大量使用对话描写，通过母子争吵表现矛盾冲突。",
+        ],
+        ground: "打开来，里面整整齐齐地码着一沓车票，用一根橡皮筋扎着。",
+        reasons: [
+          t(
+            "Wrong order: it opens in the present at the drawer and turns back to the four years.",
+            "顺序说错：文章从现在收拾抽屉写起，再回忆大学四年，用的是倒叙和插叙。",
+          ),
+          t(
+            "Wrong purpose: the worn lid shows how long and how carefully she kept the tickets.",
+            "作用说错：花纹磨掉大半，写的是车票保存之久、之珍重，引出下文，与爱收藏无关。",
+          ),
+          t(
+            "Wrong method: there is little dialogue and no quarrel; she only nodded.",
+            "手法说错：文中对话很少，母子也没有争吵，母亲只是“点点头”。",
+          ),
+        ],
+        check: t(
+          "Check by the order of the essay: the tickets are found, counted, their backs read, then put back in the tin; every turn rests on them.",
+          "看全文的推进：发现车票、翻看车票、数车票、读车票背面的字、把车票放回盒里，每一步都扣着车票。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "“母亲愣了一下，没说什么，只是点点头”，以细微的神态和动作，写出母亲的失落和体谅。",
+        wrong: [
+          "“她看着我吃，自己却吃得很少”，说明母亲不喜欢食堂的饭菜。",
+          "“好像把那四年也一起收了起来”运用夸张，表现作者想忘掉大学生活。",
+          "“有些路，是一个人替你走的”是写实，说明母亲替“我”去上学。",
+        ],
+        ground: "母亲愣了一下，没说什么，只是点点头。",
+        reasons: [
+          t(
+            "Gives a motive the text does not show: she ate little to save money and to watch him eat.",
+            "动机说错：家里不宽裕，母亲看着“我”吃、自己少吃，是节省和疼爱，并非不喜欢饭菜。",
+          ),
+          t(
+            "Wrong device and meaning: it is a figure of treasuring the years, not of forgetting them.",
+            "手法和含义都错：这句写作者珍藏这段记忆，不是想忘掉，也不是夸张。",
+          ),
+          t(
+            "Misreads: the road stands for her silent going to and fro for him.",
+            "曲解含义：“路”指母亲为“我”默默往返的五十六趟，是比喻，不是写实。",
+          ),
+        ],
+        check: t(
+          "Check by what follows: she kept coming but stayed outside the gate, afraid to embarrass him; the nod held both hurt and understanding.",
+          "用后文再对：她照旧来，却“怕我难堪”，只在校门外远远地看，可见那一下点头里既有失落，也有体谅。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "文中引用车票背面的三句话，有什么作用？请简要分析。",
+        model:
+          "①揭开真相：母亲在“我”说那句话后仍常来，只在校门外远远看“我”。②表现母亲：字很小，话很短，写出她细心、含蓄、深沉的爱。③推动情感：这是全文情感的转折点，引出作者的愧疚和醒悟，深化主题。",
+      },
+      {
+        ask: "文章结尾说“有些路，是一个人替你走的。等你明白过来，她已经走完了”，如何理解？请结合全文分析。",
+        model:
+          "①“路”既指母亲四年往返五十六趟的火车路，也比喻她为“我”付出的辛劳和牵挂。②“替你走”指母亲默默承担，“我”却浑然不觉。③“她已经走完了”指母亲已经去世，表达了作者明白太晚的悔恨与怀念，引人深思。",
+      },
+    ],
+  },
+  {
+    title: "割麦",
+    body: `六月初，麦子黄了。
+
+天还没亮，爷爷就在院子里磨镰刀。刀刃在磨石上一下一下地蹭，嚓，嚓，声音不大，却把整个院子都磨醒了。磨好了，他用大拇指在刃口上轻轻一刮，听那细细的一声响，才满意地点点头。
+
+十二岁的小满蹲在旁边看。他是放了暑假从城里回来的，头一回赶上麦收。“爷爷，现在不是有收割机吗？”他问，“前天我看见村东头那家，一台机器开过去，一大片麦子一会儿就没了。”
+
+“收割机明天才轮到咱家。”爷爷说，“地头那一溜，机器进不去，得用手割。”
+
+到了地里，天边刚泛白。麦子齐腰深，一眼望不到头，风一吹，麦浪一层推着一层，沙沙地响，空气里全是麦子的香味。爷爷弯下腰，左手一拢，右手的镰刀贴着地皮一拉，一把麦子就齐刷刷地倒在他臂弯里。他的动作不快，却一刻也不停，身后很快就躺下了一排整整齐齐的麦铺。
+
+小满也要试试。爷爷给了他一把小镰刀，教他：“左手抓稳，刀口朝下，往怀里拉，别往外推。”小满学着爷爷的样子，一刀下去，麦秆没断，倒把麦子连根拔了起来，带出一大块泥。他涨红了脸，又割了几把，不是割高了，就是割歪了，手心被镰刀柄磨得火辣辣的疼。
+
+太阳升起来了，越来越毒。小满的汗顺着脖子往下淌，麦芒扎在胳膊上，又痒又疼。他直起腰，看看身后，自己割的那一小片，东倒西歪，跟爷爷那一溜比起来，像狗啃过一样。再看看前面，麦子还是一眼望不到头。
+
+“爷爷，这么多，什么时候才割得完？”
+
+爷爷没有抬头：“不看前头，看手底下。割一把，就少一把。”
+
+小满不说话了，弯下腰，接着割。
+
+快到中午，他们坐在地头的树荫下歇息。奶奶送来了绿豆汤和馒头。小满捧着碗，一口气喝了大半碗，觉得从来没喝过这么甜的东西。爷爷却没急着吃，他从地上捡起几个掉落的麦穗，放在手心里搓了搓，吹掉麦壳，把麦粒倒进嘴里，慢慢地嚼。
+
+“爷爷，掉在地上的，不要了吧？”
+
+“要。”爷爷把剩下的麦粒递给他，“你尝尝。”
+
+小满学着嚼了几颗，起先只觉得硬，嚼着嚼着，嘴里有了一股淡淡的甜味。
+
+“一颗麦子，从种下去到收回来，要大半年。”爷爷说，“它在地里过了一个冬天，挨过冻，淋过雨，好不容易熟了，你不能让它就这么烂在地里。”
+
+下午，小满割得慢了，却割得整齐了。他学会了先把麦子拢住再下刀，学会了割一把就顺手放好。割完一垄，他回头去捡地上散落的麦穗，捡了满满一把，小心地放在麦铺上。爷爷看见了，没说什么，只是嘴角往上翘了翘。
+
+第二天，收割机来了，轰隆隆地开进地里，不到一个钟头，一大片麦子就收完了。小满站在地头，看着金黄的麦粒从机器里哗哗地流进车斗，觉得真快，真痛快。
+
+可是回城以后，他常常会想起那个毒太阳底下的上午，想起手心里火辣辣的疼，想起爷爷嚼着麦粒的样子。每回吃饭，碗里剩下一粒米，他都会拨进嘴里。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "地头有一溜收割机进不去的地方，所以爷爷要带小满用镰刀割。",
+        wrong: [
+          "爷爷不相信收割机，坚持要全部用手割麦子。",
+          "小满第一次割麦就割得又快又整齐，得到了爷爷的夸奖。",
+          "爷爷捡地上的麦穗，是因为奶奶送来的饭不够吃。",
+        ],
+        ground: "地头那一溜，机器进不去，得用手割。",
+        reasons: [
+          t(
+            "The reverse of the text: the harvester came the next day and he used it.",
+            "与原文相反：第二天收割机就开进了地里，爷爷并没有拒绝机器。",
+          ),
+          t(
+            "The reverse of the text: at first he pulled the wheat up by the roots and cut it crooked.",
+            "与原文相反：小满起初把麦子连根拔起，不是割高了就是割歪了。",
+          ),
+          t(
+            "Wrong cause: he picks them up because grain must not rot in the field.",
+            "原因说错：爷爷捡麦穗，是因为“不能让它就这么烂在地里”，与饭够不够无关。",
+          ),
+        ],
+        check: t(
+          "Check by what follows: the harvester's turn is tomorrow; only the strip at the field's edge is cut by hand.",
+          "用前后文再对：爷爷说“收割机明天才轮到咱家”，第二天收割机果然来了，手割的只是地头那一溜。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "下午小满主动捡起散落的麦穗，说明他已经懂得了粮食来之不易。",
+        wrong: [
+          "小满割麦时一直抱怨，最后丢下镰刀跑回了家。",
+          "爷爷看见小满割得乱七八糟，大声地批评了他。",
+          "小满回城后再也不愿意想起割麦的事，觉得太辛苦。",
+        ],
+        ground: "割完一垄，他回头去捡地上散落的麦穗，捡了满满一把，小心地放在麦铺上。",
+        reasons: [
+          t(
+            "The reverse of the text: after one question he fell silent and kept cutting through the afternoon.",
+            "与原文相反：小满只问了一句，便“不说话了，弯下腰，接着割”，下午还割得整齐了。",
+          ),
+          t(
+            "Invents an event: the grandfather only teaches and answers; he never scolds.",
+            "无中生有：爷爷只是教他、回答他，文中没有写他批评小满。",
+          ),
+          t(
+            "The reverse of the text: he often thinks of that morning and eats every last grain.",
+            "与原文相反：回城后他“常常会想起”那个上午，连碗里剩下的一粒米都拨进嘴里。",
+          ),
+        ],
+        check: t(
+          "Check by the midday talk: he asks whether fallen grain is wanted; after tasting it and hearing of its long winter, he picks it up himself.",
+          "用中午的对话再对：他先问“掉在地上的，不要了吧”，尝了麦粒、听了爷爷的话以后，下午就自己去捡了。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说把手割麦与收割机收麦相对照，突出了亲手劳动给小满带来的成长。",
+        wrong: [
+          "小说以小满的口吻用第一人称叙述，直接抒发他的感受。",
+          "小说开头写爷爷磨镰刀，主要是为了说明家里的镰刀很旧。",
+          "小说以环境描写为主，几乎没有人物的语言和动作。",
+        ],
+        ground: "小满站在地头，看着金黄的麦粒从机器里哗哗地流进车斗，觉得真快，真痛快。",
+        reasons: [
+          t("Wrong viewpoint: the story is told in the third person.", "视角说错：小说用第三人称叙述，称“小满”“爷爷”，不是第一人称。"),
+          t(
+            "Wrong purpose: the careful whetting shows his skill and his respect for the harvest.",
+            "作用说错：开头写爷爷仔细磨刀、试刃，表现他对麦收的郑重和熟练，交代时间，与镰刀新旧无关。",
+          ),
+          t(
+            "Wrong method: the story is full of speech and action, such as the lesson in holding the sickle.",
+            "手法说错：小说有大量语言和动作描写，如爷爷教小满“左手抓稳，刀口朝下”。",
+          ),
+        ],
+        check: t(
+          "Check by the ending: the machine is fast and thrilling, yet back in town he remembers the morning in the sun, not the machine.",
+          "用结尾再对：机器“真快，真痛快”，可回城后他常想起的，却是毒太阳底下割麦的上午和爷爷嚼麦粒的样子。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "爷爷说“不看前头，看手底下。割一把，就少一把”，朴素的话语中蕴含着踏实做事的道理。",
+        wrong: [
+          "“像狗啃过一样”运用拟人，表现小满割的麦子非常整齐。",
+          "爷爷“嘴角往上翘了翘”，说明他在嘲笑小满动作太慢。",
+          "“嚓，嚓”运用拟声，写出磨刀声震耳欲聋，把全家都吵醒了。",
+        ],
+        ground: "不看前头，看手底下。割一把，就少一把。",
+        reasons: [
+          t(
+            "Wrong device and meaning: it is a simile for a ragged, uneven patch.",
+            "手法和含义都错：这是比喻，写小满割的麦子参差不齐，不是拟人，更不是整齐。",
+          ),
+          t(
+            "Wrong feeling: the smile comes as the boy gathers fallen grain; it shows the grandfather pleased.",
+            "情感说错：爷爷看见小满捡麦穗才笑，是欣慰和满意，不是嘲笑。",
+          ),
+          t(
+            "Misreads: the text says the sound was not loud; it “woke the yard” as a figure.",
+            "理解错误：原文说“声音不大”，“把整个院子都磨醒了”是夸张的写法，并非震耳欲聋。",
+          ),
+        ],
+        check: t(
+          "Check by how the boy changes: he stops asking when it will end and bends to his work; by afternoon he cuts slower but neater.",
+          "用小满的变化再对：听了这话，他“不说话了，弯下腰，接着割”，下午“割得慢了，却割得整齐了”。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说结尾写小满“碗里剩下一粒米，他都会拨进嘴里”，有什么作用？请简要分析。",
+        model:
+          "①照应前文爷爷捡麦穗、嚼麦粒和“不能让它就这么烂在地里”的话。②表现小满的成长，他从不在乎掉在地上的麦穗，到懂得珍惜每一粒粮食。③以细节收束，含蓄地点明珍惜粮食、尊重劳动的主题，余味悠长。",
+      },
+      {
+        ask: "结合全文，分析爷爷这一人物形象。",
+        model:
+          "①勤劳能干：割麦动作熟练，一刻不停。②珍惜粮食：捡起掉落的麦穗，知道一颗麦子得来不易。③教导有方：耐心教小满握刀，用朴素的话讲道理，不责备。④务实开明：机器进不去的地方才用手割，并不排斥收割机。",
+      },
+    ],
+  },
+  {
+    title: "四十岁学游泳",
+    body: `四十岁那年夏天，我报了一个游泳班。
+
+说来惭愧，我是在北方的山区长大的，村里没有河，只有一口井。小时候大人们总说，水里有东西，会把小孩拽下去。这句话在我心里扎了根，长大以后，我连海边都很少去，偶尔去了，也只站在沙滩上，看别人在浪里扑腾。
+
+报名那天，前台的姑娘看了我的表格，又抬头看了我一眼，笑着说：“叔叔，我们这个班，大多是小学生。”我说没关系。她就把我分进了一个周六上午的班，同班的有十一个孩子，最大的十岁，最小的才六岁。
+
+第一节课，教练让大家先在浅水区站着，把脸埋进水里憋气。孩子们嘻嘻哈哈地一个接一个扎下去，又一个接一个冒出来，抹一把脸上的水，比谁憋得久。轮到我，我深吸一口气，弯下腰，脸刚碰到水面，心就怦怦乱跳，还没等数到三，就猛地抬起了头。
+
+旁边一个扎着小辫的女孩看着我，认真地说：“叔叔，你要把眼睛睁开，水里什么也没有。”
+
+我照她说的，又试了一次。这回我睁开了眼睛。水是淡蓝色的，池底的瓷砖一格一格，清清楚楚，阳光从水面照下来，在池底晃动着一张张金色的网。真的什么也没有。我在水里待了五秒钟，抬起头来，那个女孩冲我竖起了大拇指。
+
+后来的几节课，我学得比孩子们慢得多。他们学蹬腿，几下就会了，我的腿却像不是自己的，一蹬就往下沉。他们敢松开池边往前漂，我的手却死死地抓着池沿，指节都发了白。教练说：“你太紧张了。人在水里，越使劲越沉，放松了，水自己会托着你。”
+
+道理我都懂，可身体就是不听。那段时间，我每天晚上躺在床上，都会想起白天在水里手忙脚乱的样子，觉得自己真是可笑：一个四十岁的人，在一群孩子中间，连漂都漂不起来。有好几次，我站在游泳馆门口，差一点就转身回家了。
+
+转机是在第六节课。那天教练让大家练仰漂，我照旧绷得紧紧的，刚躺下去就往下沉。那个扎小辫的女孩游过来，站在我旁边，伸出一只小手托住我的后背：“叔叔，你看天花板，数上面的灯。”我盯着天花板，一盏，两盏，三盏……数到第七盏的时候，我忽然发现，她的手已经拿开了，而我还浮在水面上。
+
+那一刻，我差点笑出声来。水轻轻地托着我，耳朵泡在水里，四周的喧闹一下子远了，只听得见自己的呼吸。原来，水并不想把人拽下去，是人自己先往下沉的。
+
+两个月后，我终于能从泳池的这头游到那头了，姿势难看，速度也慢，可是一口气也没有停。游到池边，我扶着池沿喘气，回头看那二十五米的水面，觉得它比我走过的任何一段路都长。
+
+现在，我每个周末都去游泳。有时候在泳池里，看见有大人站在浅水区，紧紧地抓着池沿，我就会想起那个扎小辫的女孩，想起她那句话：“把眼睛睁开，水里什么也没有。”
+
+人这一辈子，心里总有几口这样的井。走近了，睁开眼睛看一看，也许什么也没有。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "“我”怕水，与小时候大人说“水里有东西，会把小孩拽下去”有关。",
+        wrong: [
+          "“我”从小在海边长大，因为一次落水才开始怕水。",
+          "游泳班里都是成年人，“我”是其中年龄最大的一个。",
+          "“我”学游泳一直很顺利，第一节课就能把脸埋进水里很久。",
+        ],
+        ground: "小时候大人们总说，水里有东西，会把小孩拽下去。",
+        reasons: [
+          t(
+            "The reverse of the text: he grew up in northern hills with only a well, and seldom went to the sea.",
+            "与原文相反：“我”在北方山区长大，村里只有一口井，长大后也很少去海边，文中没有写落水。",
+          ),
+          t(
+            "The reverse of the text: the others were eleven children, the eldest ten.",
+            "与原文相反：同班的是十一个孩子，最大的十岁，最小的六岁。",
+          ),
+          t(
+            "The reverse of the text: he lifted his head before counting three and learned far slower than the children.",
+            "与原文相反：第一节课他“还没等数到三，就猛地抬起了头”，后来也学得比孩子们慢得多。",
+          ),
+        ],
+        check: t(
+          "Check by the sentence that follows: the warning took root in him, so as a grown man he stood on the sand watching others.",
+          "用下一句再对：“这句话在我心里扎了根”，所以长大以后他偶尔到海边，也只站在沙滩上看别人。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "作者在学游泳中有过难堪和动摇，最终战胜了心中的恐惧，感到喜悦。",
+        wrong: [
+          "作者觉得和孩子们一起上课很丢脸，学了几节课就退出了。",
+          "作者认为教练讲的道理毫无用处，学会游泳全凭运气。",
+          "作者对那个女孩指点自己很反感，认为孩子不该教大人。",
+        ],
+        ground: "那一刻，我差点笑出声来。",
+        reasons: [
+          t(
+            "The reverse of the text: he nearly turned back several times but did not, and learned to swim the length.",
+            "与原文相反：他“差一点就转身回家”，终究没有走，两个月后学会了游完全程。",
+          ),
+          t(
+            "Misreads: he says he understood the advice; his body was slow to follow, and at last he found it true.",
+            "曲解内容：他说“道理我都懂”，只是身体不听；后来他发现水真的托着自己，正印证了教练的话。",
+          ),
+          t(
+            "Wrong feeling: he follows her advice and still remembers her words with gratitude.",
+            "情感说错：他照女孩说的做，至今还常想起她的话，是感激，不是反感。",
+          ),
+        ],
+        check: t(
+          "Check by what comes before and after: he nearly went home, then floated for the first time and nearly laughed aloud.",
+          "用前后对照再对：之前他觉得自己“真是可笑”，几次想转身回家；第一次浮起来时，他“差点笑出声来”。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章开头写村里的井，结尾以“心里总有几口这样的井”收束，首尾呼应，由事入理。",
+        wrong: [
+          "文章按空间顺序，从山村写到海边，再写到游泳馆。",
+          "文章写孩子们学得快，是为了批评作者懒惰。",
+          "文章结尾以抒情收束，表达了作者对童年山村的思念。",
+        ],
+        ground: "人这一辈子，心里总有几口这样的井。",
+        reasons: [
+          t(
+            "Wrong order: the essay follows his learning in time, from signing up to two months later.",
+            "顺序说错：文章按时间顺序写学游泳的过程，从报名、第一节课写到两个月以后。",
+          ),
+          t(
+            "Wrong purpose: the quick children are set against his fear to show how hard it was to overcome.",
+            "作用说错：写孩子们学得快，是反衬“我”的紧张和恐惧，突出克服的不易，并非批评懒惰。",
+          ),
+          t(
+            "Misreads: the close draws a lesson about fear, not longing for the village.",
+            "曲解内容：结尾是由学游泳引出的人生道理，谈的是心中的恐惧，不是思念山村。",
+          ),
+        ],
+        check: t(
+          "Check by the opening: the village has only a well, and the warning about water starts there; the last lines turn that well into the fears in every heart.",
+          "用开头再对：村里“只有一口井”，对水的恐惧从这里开始；结尾把这口井引申为每个人心里的恐惧。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "“觉得它比我走过的任何一段路都长”，写出这二十五米对作者战胜恐惧的特殊意义。",
+        wrong: [
+          "“在池底晃动着一张张金色的网”，表现水下环境危险，像网一样困住人。",
+          "“指节都发了白”运用夸张，说明作者的手受了伤。",
+          "“水自己会托着你”是作者的亲身体会，与教练无关。",
+        ],
+        ground: "回头看那二十五米的水面，觉得它比我走过的任何一段路都长。",
+        reasons: [
+          t(
+            "Wrong feeling: the light on the floor shows a calm, clear, lovely pool, nothing to fear.",
+            "情感说错：池底金色的光网写水下清澈美丽，正说明“什么也没有”，并不危险。",
+          ),
+          t(
+            "Misreads: white knuckles show how tightly and fearfully he gripped; there is no injury.",
+            "曲解含义：指节发白写他抓得极紧、心里害怕，并不是受伤。",
+          ),
+          t("The reverse of the text: it is the coach who says the water will hold you up.", "与原文相反：“水自己会托着你”是教练说的话。"),
+        ],
+        check: t(
+          "Check by how far he came: at forty he went from fear of the water to swimming the length without a stop; the short distance carries the long road behind it.",
+          "用全文的经历再对：从不敢把脸埋进水里到“一口气也没有停”地游完，二十五米很短，背后却是四十年的恐惧和两个月的坚持。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "文中扎小辫的女孩起了什么作用？请简要分析。",
+        model:
+          "①情节上，她两次帮“我”：教“我”睁眼看水，托着“我”练仰漂，推动“我”战胜恐惧。②人物上，用孩子的天真无畏反衬“我”的紧张。③主题上，她的话“水里什么也没有”贯穿全文，结尾再次出现，点明睁眼面对恐惧的主旨。",
+      },
+      {
+        ask: "如何理解“原来，水并不想把人拽下去，是人自己先往下沉的”这句话？请结合全文分析。",
+        model:
+          "①字面上，人越紧张越使劲，就越往下沉，放松了水会托着人，照应教练的话。②深层上，“水”代表让人害怕的事物，“自己先往下沉”指恐惧多半来自自己的内心。③这句话照应开头大人的吓唬，否定了童年的恐惧，也为结尾的人生感悟作铺垫。",
+      },
+    ],
+  },
+  {
+    title: "配钥匙",
+    body: `老街拐角有个配钥匙的摊子，摊主姓孙，大家都叫他孙师傅。
+
+摊子很简单：一张小木桌，一台老式的配钥匙机，墙上钉着一块木板，木板上挂满了各式各样的钥匙坯子，铜的、铁的、长的、短的，风一吹，叮叮当当地响。孙师傅在这儿摆了快三十年，街坊们谁家丢了钥匙、锁坏了，第一个想到的就是他。
+
+那天傍晚，一个穿校服的男孩站在摊子前，犹犹豫豫地，半天没开口。孙师傅抬头看了他一眼：“配钥匙？”
+
+男孩点点头，从书包里掏出一把钥匙，又掏出一张皱巴巴的五块钱：“配一把，够吗？”
+
+“够。”孙师傅接过钥匙，在机器上一夹，开关一按，砂轮嗡嗡地转起来，铜屑像细雨一样往下落。不到两分钟，一把新钥匙就配好了。他用砂纸把边上的毛刺磨干净，又在自己的旧锁上试了试，才递给男孩：“你家是哪个门的？下回打不开，拿来我再给你修。”
+
+男孩接过钥匙，没有走，低着头说：“孙师傅，能不能……能不能帮我再配一把，配一把开不了门的？”
+
+孙师傅愣住了：“开不了门的钥匙，要它干什么？”
+
+男孩的脸一下子红了，声音也小了下去。原来，他爸妈在外地打工，他跟奶奶住。奶奶年纪大了，记性越来越差，上个月出门忘了带钥匙，在楼道里坐了一下午，等他放学回来才进了家。从那以后，奶奶每天出门前都要把钥匙攥在手里，攥了又放，放了又攥，生怕再忘了。前几天，奶奶的钥匙不知丢在了哪儿，急得一夜没睡好。
+
+“我想给她配一把，挂在她脖子上。”男孩说，“可是奶奶有时候会把钥匙送给楼下的小孩玩……我怕家里的钥匙被人捡去了。”
+
+孙师傅听明白了。他没说话，转身在墙上那块木板上找了半天，取下一把老式的铜钥匙坯子。那坯子比一般的钥匙大一圈，上面还带着一个圆圆的环。他没有把它放进机器，而是拿出一把小锉刀，一点一点地锉，锉出几道齿，又用砂纸磨得光光的，亮得能照见人影。
+
+“这把开不了你家的门，”他说，“可是你奶奶拿在手里，跟真的一样沉。”
+
+他又从抽屉里找出一根红绳，穿过钥匙上的圆环，打了一个结实的结。
+
+男孩把五块钱递过去，孙师傅摆摆手：“刚才那把收了，这把不收。”
+
+“那怎么行？”
+
+“这把不是钥匙，”孙师傅说，“是给你奶奶的一颗定心丸。我不卖药。”
+
+男孩攥着那把挂着红绳的铜钥匙，朝孙师傅鞠了一躬，跑远了。
+
+过了些日子，孙师傅在菜市场门口看见一位老太太，脖子上挂着一根红绳，红绳上坠着一把亮晶晶的铜钥匙。老太太跟卖菜的人说话的时候，时不时地伸手摸一摸那把钥匙，脸上的神情很安稳。
+
+孙师傅远远地看着，没有上前打招呼。他回到摊子上，把那块挂满钥匙坯子的木板擦了一遍，木板上的钥匙又叮叮当当地响了起来。
+
+后来，街坊们发现，孙师傅的摊子上多了一块小纸牌，上面用毛笔写着一行字：“给老人配的安心钥匙，不收钱。”`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "男孩要一把开不了门的钥匙，是怕奶奶把钥匙送给别人，又想让奶奶安心。",
+        wrong: [
+          "男孩配钥匙，是因为奶奶故意把家里的钥匙藏了起来。",
+          "孙师傅用配钥匙机很快就配好了第二把钥匙。",
+          "男孩的爸妈在家照顾奶奶，男孩只是来帮忙跑腿。",
+        ],
+        ground: "我怕家里的钥匙被人捡去了。",
+        reasons: [
+          t(
+            "Wrong cause: her memory is failing and she lost her key; nothing says she hid it.",
+            "原因说错：奶奶是记性越来越差，钥匙“不知丢在了哪儿”，并不是故意藏起来。",
+          ),
+          t(
+            "The reverse of the text: he filed the second key by hand, not in the machine.",
+            "与原文相反：第二把他“没有把它放进机器”，而是用小锉刀一点一点锉出来的。",
+          ),
+          t(
+            "The reverse of the text: his parents work away from home; he lives with his grandmother.",
+            "与原文相反：男孩的爸妈“在外地打工”，他跟奶奶住。",
+          ),
+        ],
+        check: t(
+          "Check by what he says: he wants a key on her neck, but she sometimes gives keys to children downstairs; the dummy keeps her calm and the house safe.",
+          "用男孩的话再对：他想给奶奶挂一把在脖子上，可奶奶“有时候会把钥匙送给楼下的小孩玩”，开不了门的钥匙既让她安心，家里也安全。",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "孙师傅不收第二把钥匙的钱，还挂出“安心钥匙”的纸牌，表现出他的善良和体贴。",
+        wrong: [
+          "孙师傅起初不愿意帮男孩，是男孩苦苦哀求他才答应的。",
+          "男孩配钥匙时理直气壮，一点也不觉得难为情。",
+          "孙师傅在菜市场看见老太太后，上前向她说明了钥匙的来历。",
+        ],
+        ground: "给老人配的安心钥匙，不收钱。",
+        reasons: [
+          t(
+            "Invents an event: once he understood, he set to work at once without being begged.",
+            "无中生有：孙师傅听明白后“没说话”，转身就去找坯子，男孩并没有苦苦哀求。",
+          ),
+          t(
+            "The reverse of the text: he hesitated, flushed and spoke lower and lower.",
+            "与原文相反：男孩“犹犹豫豫”，说话时“脸一下子红了，声音也小了下去”。",
+          ),
+          t("The reverse of the text: he watched from afar and did not greet her.", "与原文相反：孙师傅“远远地看着，没有上前打招呼”。"),
+        ],
+        check: t(
+          "Check by what he said earlier: this one is no key but a comfort for the grandmother, and he does not sell medicine; the card makes that a rule for all old people.",
+          "用他前面的话再对：“这把不是钥匙，是给你奶奶的一颗定心丸。我不卖药。”后来的纸牌把这份心意推及所有老人。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说开头写木板上的钥匙“叮叮当当地响”，后文又写到这声音，前后照应，烘托出孙师傅的心情。",
+        wrong: [
+          "小说以男孩的口吻用第一人称叙述，便于表现他的内心。",
+          "小说以孙师傅的心理描写为主，大段刻画了他的犹豫和矛盾。",
+          "小说按空间顺序，从老街写到男孩家，再写到学校。",
+        ],
+        ground: "木板上的钥匙又叮叮当当地响了起来。",
+        reasons: [
+          t("Wrong viewpoint: the story is told in the third person.", "视角说错：小说用第三人称叙述，称“孙师傅”“男孩”，不是第一人称。"),
+          t(
+            "Wrong method: he is drawn through action and speech; there is little inner thought.",
+            "手法说错：小说通过动作和语言刻画孙师傅，几乎没有心理描写，他也没有犹豫。",
+          ),
+          t(
+            "Wrong order: the story follows time, and the scenes are at the stall and the market.",
+            "顺序说错：小说按时间顺序，场景在摊子和菜市场门口，没有写男孩家和学校。",
+          ),
+        ],
+        check: t(
+          "Check by when the sound returns: after he sees the grandmother at ease he wipes the board, and the jingle sounds his quiet gladness.",
+          "看声音再次出现的时机：他看见老太太神情安稳，回到摊子擦木板，钥匙“又叮叮当当地响了起来”，衬出他心里的欣慰。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "孙师傅把第二把钥匙“磨得光光的，亮得能照见人影”，可见他做得用心，并不因为它开不了门而马虎。",
+        wrong: [
+          "“铜屑像细雨一样往下落”运用夸张，说明配钥匙机已经坏了。",
+          "男孩“朝孙师傅鞠了一躬”，说明他是被老师要求这样做的。",
+          "老太太“时不时地伸手摸一摸那把钥匙”，表现她对钥匙很不满意。",
+        ],
+        ground: "又用砂纸磨得光光的，亮得能照见人影。",
+        reasons: [
+          t(
+            "Wrong device and meaning: it is a simile for fine falling filings, not a fault.",
+            "手法和含义都错：这是比喻，写铜屑细密纷落，不是夸张，也与机器坏没关系。",
+          ),
+          t("Invents a cause: the bow is his own thanks; no teacher appears.", "无中生有：鞠躬是男孩发自内心的感激，文中没有老师的要求。"),
+          t(
+            "Wrong feeling: her calm face shows that touching it reassures her.",
+            "情感说错：她摸钥匙时“脸上的神情很安稳”，说明钥匙让她安心，不是不满意。",
+          ),
+        ],
+        check: t(
+          "Check by what he says on handing it over: it will not open the door, yet it weighs as true in her hand; he took care with what she would feel.",
+          "用他交钥匙时的话再对：“这把开不了你家的门，可是你奶奶拿在手里，跟真的一样沉”，他在意的正是老人拿在手里的感受。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "小说结尾写摊子上多了一块小纸牌，有什么作用？请简要分析。",
+        model:
+          "①情节上，是故事的余波，交代孙师傅把帮一个老人变成了长久的做法。②人物上，进一步表现他善良、体贴、乐于助人的品格。③主题上，深化了关爱老人、邻里温情的主题，结尾含蓄，耐人寻味。",
+      },
+      {
+        ask: "小说以“配钥匙”为题，有什么好处？请结合全文分析。",
+        model:
+          "①“配钥匙”是贯穿全文的线索，两次配钥匙构成主要情节。②设置悬念，开不了门的钥匙引发读者好奇。③“钥匙”有双重含义，既指实物，也指让老人安心的“定心丸”，点明主题。④题目朴素，贴合孙师傅平凡的职业。",
+      },
+    ],
+  },
+  {
+    title: "早市",
+    body: `我住的小区后面，有一条窄窄的巷子，每天清晨五点多，那里就变成了一个早市。
+
+我是在一个失眠的早上发现它的。那段时间工作不顺，夜里总睡不着，天不亮就醒。有一天，我索性起床下楼，想随便走走，一拐进那条巷子，就被眼前的热闹吓了一跳。
+
+天还是灰蓝色的，路灯还亮着，巷子两边已经摆满了摊子。有的摊主支起一块木板，有的干脆在地上铺一张塑料布，上面堆着刚从地里拔来的青菜，叶子上还挂着露水；有的推着三轮车，车斗里是一筐筐的鸡蛋、一捆捆的葱；还有卖豆腐的，一板豆腐冒着热气，白白嫩嫩的，用纱布盖着。吆喝声、讨价还价声、自行车的铃铛声混在一起，嘈嘈杂杂，却一点也不叫人心烦。
+
+我慢慢往里走。一个卖菜的大姐正往塑料布上洒水，见我站着看，笑着说：“小伙子，起得早啊！来把菠菜，今早刚拔的。”我说我不会做饭，她也不恼，顺手掰下一根黄瓜塞给我：“那尝尝这个，不要钱。”
+
+我咬了一口，脆生生的，带着一股清甜。我已经很久没有吃过这样的黄瓜了。
+
+从那以后，我常常早起去逛早市。去得多了，就认得了一些人。卖豆腐的老两口，每天凌晨三点起来磨豆子，老头推磨，老太太点卤，几十年了，从来没有误过一个早市。卖鸡蛋的小伙子，从乡下骑一个多小时三轮车来，他说自家的鸡是散养的，下的蛋黄是橙红色的，城里人喜欢，他就天天来。还有一个修鞋的老人，每天都在巷口坐着，摊子上摆着一排鞋，他戴着老花镜，一针一线地缝，谁的鞋坏了，放下就走，下回来取，从不记名字，也从不出错。
+
+我渐渐发现，这些人身上有一种我缺少的东西。他们的日子并不轻松，起得比谁都早，挣的都是一块两块的辛苦钱，可是他们脸上很少有愁容。卖菜的大姐说，菜卖不完，就带回去喂鸡；卖鸡蛋的小伙子说，下雨天人少，正好歇一歇。他们好像从来不跟日子较劲，日子来了什么，就接着什么。
+
+有一回下大雨，我以为早市不会开了，撑着伞去看，没想到巷子里照样摆着摊，只是每个摊子上都多了一块塑料布，雨水顺着布边哗哗地往下淌。卖豆腐的老太太见我来了，一边往豆腐上盖布，一边说：“下雨也得吃饭不是？人家要来买，我们就得在。”
+
+那一刻，我心里忽然亮了一下。我想起自己那些睡不着的夜晚，想起那些让我烦心的事，跟这一场雨比起来，好像也没什么大不了的。日子总要过下去，该做的事，做好就是了。
+
+后来，我的工作慢慢顺了，也不再失眠了。可我还是喜欢早起，去那条巷子里走一走，买一块热豆腐，跟卖菜的大姐说几句话，看修鞋的老人一针一线地缝。早市散得很快，七点多，摊子就收得差不多了，巷子又变回了那条安安静静的窄巷。
+
+我常想，一座城市真正的样子，也许不在高楼大厦里，而在这样一条小巷的清晨。那里有最真实的烟火，也有最朴素的活法。`,
+    understanding: [
+      {
+        ask: "下列对文本相关内容的理解，正确的一项是",
+        right: "作者是在一个失眠的早上偶然走进巷子，才发现了这个早市。",
+        wrong: [
+          "作者为了买便宜的菜，专门打听到了这个早市。",
+          "卖鸡蛋的小伙子就住在小区里，下楼就能摆摊。",
+          "下大雨那天，早市上的摊子都没有开，巷子里空空荡荡。",
+        ],
+        ground: "我是在一个失眠的早上发现它的。",
+        reasons: [
+          t(
+            "Invents a purpose: he went down to walk off a sleepless night and says he cannot cook.",
+            "无中生有：作者是失眠了下楼随便走走，还说自己“不会做饭”，并非专门来买菜。",
+          ),
+          t("The reverse of the text: he rides over an hour from the countryside.", "与原文相反：小伙子“从乡下骑一个多小时三轮车来”。"),
+          t(
+            "The reverse of the text: the stalls were out as usual, each under an extra sheet.",
+            "与原文相反：下大雨那天巷子里“照样摆着摊”，只是多了一块塑料布。",
+          ),
+        ],
+        check: t(
+          "Check by the next paragraph: work went badly, he woke before light, went down meaning only to walk, and was startled by the bustle.",
+          "用下一段再对：工作不顺，天不亮就醒，“索性起床下楼，想随便走走”，一拐进巷子才“被眼前的热闹吓了一跳”。",
+        ),
+      },
+      {
+        ask: "下列对文中作者情感的理解，正确的一项是",
+        right: "作者从摊主们不跟日子较劲的态度中得到启发，心境渐渐开朗起来。",
+        wrong: [
+          "作者同情摊主们生活艰苦，认为他们整天愁眉苦脸。",
+          "作者厌烦早市的嘈杂，只是因为睡不着才勉强去逛。",
+          "作者认为城市里的高楼大厦毫无价值，应该全部拆掉。",
+        ],
+        ground: "那一刻，我心里忽然亮了一下。",
+        reasons: [
+          t(
+            "The reverse of the text: he says there is seldom worry on their faces.",
+            "与原文相反：作者说他们的日子不轻松，“可是他们脸上很少有愁容”。",
+          ),
+          t(
+            "The reverse of the text: the noise did not trouble him, and he still goes after his sleep returns.",
+            "与原文相反：早市嘈杂“却一点也不叫人心烦”，不失眠以后他仍然喜欢去。",
+          ),
+          t(
+            "Goes too far: he only says a city's true face may lie in the lane, not that towers are worthless.",
+            "说得过头：作者只是说城市真正的样子“也许不在高楼大厦里”，并没有否定高楼大厦，更没有主张拆掉。",
+          ),
+        ],
+        check: t(
+          "Check by what follows: set against the rain, his troubles seem small; afterwards his work goes well and he sleeps again.",
+          "用后文再对：他觉得那些烦心事“跟这一场雨比起来，好像也没什么大不了的”，后来工作顺了，也不再失眠。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对文章结构和写法的分析，正确的一项是",
+        right: "文章先写早市的热闹，再写几位摊主，最后由雨天的见闻引出感悟，层层深入。",
+        wrong: [
+          "文章按空间顺序，从小区写到巷口，再写到城市中心。",
+          "文章写修鞋的老人，主要是为了说明他记性不好。",
+          "文章通篇只有议论，没有记叙和描写。",
+        ],
+        ground: "下雨也得吃饭不是？人家要来买，我们就得在。",
+        reasons: [
+          t(
+            "Wrong order: the essay moves from the scene to the people to the lesson, in time and in thought.",
+            "顺序说错：文章按时间和认识的深入展开，并没有写到城市中心。",
+          ),
+          t(
+            "The reverse of the text: he never takes names and never makes a mistake.",
+            "与原文相反：修鞋老人“从不记名字，也从不出错”，写的是他手艺熟、记得清、待人信任。",
+          ),
+          t(
+            "Wrong method: most of the essay narrates and describes; the comment comes near the end.",
+            "手法说错：文章大部分是记叙和描写，议论只在后面几段。",
+          ),
+        ],
+        check: t(
+          "Check by the old woman's words in the rain: right after them his heart brightens; the scene and the people lead to the insight.",
+          "用雨天老太太的话再对：紧接着作者说“我心里忽然亮了一下”，前面的景和人，都是为这一下感悟作铺垫。",
+        ),
+      },
+      {
+        ask: "下列对文中语句的分析，正确的一项是",
+        right: "“日子来了什么，就接着什么”，写出摊主们坦然接受生活、不抱怨的态度。",
+        wrong: [
+          "“叶子上还挂着露水”运用夸张，说明青菜放了很久。",
+          "“嘈嘈杂杂，却一点也不叫人心烦”前后矛盾，说明作者语言不严谨。",
+          "“巷子又变回了那条安安静静的窄巷”，表现作者对早市散场十分高兴。",
+        ],
+        ground: "他们好像从来不跟日子较劲，日子来了什么，就接着什么。",
+        reasons: [
+          t(
+            "Wrong device and meaning: dew on the leaves is plain description showing they were just picked.",
+            "手法和含义都错：这是白描，露水说明青菜刚从地里拔来，十分新鲜，不是放了很久。",
+          ),
+          t(
+            "Misreads: the turn shows the noise is the warm stir of life, not a flaw in writing.",
+            "曲解语意：先说嘈杂，再说不叫人心烦，写的是早市充满生气的烟火味，并不矛盾。",
+          ),
+          t(
+            "Wrong feeling: the quiet lane after seven sets off how lively and brief the market is.",
+            "情感说错：散场后的安静反衬早市的热闹短暂，作者流露的是留恋，不是高兴。",
+          ),
+        ],
+        check: t(
+          "Check by the two examples before it: unsold greens go to the hens, and a rainy day is a chance to rest; they take what comes.",
+          "用前面的两个例子再对：菜卖不完“就带回去喂鸡”，下雨天人少“正好歇一歇”，正是来了什么就接着什么。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "文中写卖豆腐的老两口、卖鸡蛋的小伙子和修鞋的老人，有什么作用？请简要分析。",
+        model:
+          "①具体展现早市上普通劳动者的勤劳、朴实和诚信。②为下文作者的感悟作铺垫，他们日子不轻松却很少有愁容，与作者的失眠烦恼形成对比。③使文章内容充实，人物鲜活，突出“最朴素的活法”这一主题。",
+      },
+      {
+        ask: "结尾说“一座城市真正的样子，也许不在高楼大厦里，而在这样一条小巷的清晨”，如何理解？请结合全文分析。",
+        model:
+          "①小巷清晨的早市充满烟火气，是城市普通人真实生活的写照。②摊主们勤劳、坦然、不较劲的活法，体现了城市朴素的精神。③作者从中得到慰藉和启发，因而认为这比高楼大厦更能代表城市的灵魂，表达了对平凡生活的热爱。",
+      },
+    ],
+  },
+  {
+    title: "不算数的进球",
+    body: `那是全市中学生足球赛的半决赛，比赛只剩下最后五分钟，比分是零比零。
+
+看台上坐满了人，两所学校的同学扯着嗓子喊，喊得嗓子都哑了。阿杰站在禁区外，汗水顺着额头往下淌，球衣贴在背上。他是校队的前锋，这一场，他已经射了四脚门，一脚也没进。
+
+方教练在场边来回踱步，双手叉着腰，一句话也不说。他带这支队伍三年了，三年里，他们从来没有进过前四。今天这一场要是赢了，就能进决赛。
+
+就在这时，队友小胖在右路一个突破，把球传了过来。球在半空中划了一道弧线，阿杰跳起来去顶，没顶到，球擦着他的手臂落了下来，正好落在他脚下。他想也没想，抬脚就射。球进了。
+
+整个球场一下子炸开了。看台上的同学跳起来，抱在一起；队友们从四面八方冲过来，把阿杰压在了草地上。裁判吹响了哨子，指向中圈：进球有效。
+
+阿杰被压在最底下，脸贴着草皮，心却一点一点地凉了下去。他知道，球是碰了手臂才落到脚下的。裁判站的位置被人挡住了，没有看见。
+
+队友们爬起来，拍着他的背，喊着他的名字。小胖搂着他的脖子：“阿杰，你是英雄！”阿杰站在那里，看着欢呼的人群，看着场边的方教练——方教练没有欢呼，只是远远地看着他。
+
+那一刻，阿杰想起了三年前。那时他刚进校队，第一次训练，方教练把大家叫到一起，只说了一句话：“在我这儿，球可以踢得不好，人不能踢歪。”
+
+阿杰转过身，朝裁判跑了过去。
+
+他跑得很快，生怕自己一犹豫就会停下来。跑到裁判面前，他喘着气说：“裁判，刚才那个球，碰了我的手。”
+
+裁判愣了一下，看着他：“你确定？”
+
+“确定。”
+
+裁判想了想，走到场边，跟边裁商量了几句，又走回来，吹了一声哨子，做了一个手势：进球无效。
+
+看台上一片哗然。有人在喊“傻子”，有人在吹口哨。队友们围过来，小胖瞪着眼睛：“你疯了？没人看见！”阿杰低着头，一句话也说不出来。
+
+比赛重新开始。最后五分钟，谁也没有再进球。点球大战，他们输了。
+
+比赛结束，队员们垂头丧气地往场边走。阿杰走在最后面，他不敢抬头，怕看见方教练的脸。走到场边，一只大手搭在了他的肩上。他抬起头，方教练正看着他，眼睛有点红。
+
+“今天，你是我带过的最好的前锋。”方教练说。
+
+阿杰的眼泪一下子涌了出来。
+
+那天晚上，更衣室里很安静。过了很久，小胖走过来，在阿杰身边坐下，憋了半天，说：“阿杰，换了是我，我不一定敢。”他顿了顿，又说，“明年，咱们堂堂正正地进决赛。”
+
+第二年，他们真的进了决赛。决赛的最后一球，是阿杰踢进的，干干净净。
+
+很多年以后，阿杰早已不踢球了。可是每当有人问起他踢球最难忘的一场，他总是说起那个不算数的进球。他说，那是他这辈子进过的最重要的一个球。`,
+    understanding: [
+      {
+        ask: "下列对小说相关内容的理解，正确的一项是",
+        right: "裁判因为视线被挡住，没有看见球碰到了阿杰的手臂。",
+        wrong: [
+          "阿杰的进球被判无效，是因为边裁看见了手球。",
+          "阿杰说出真相以后，他们队最后五分钟又进了一个球。",
+          "方教练对阿杰的做法很失望，比赛结束后没有理他。",
+        ],
+        ground: "裁判站的位置被人挡住了，没有看见。",
+        reasons: [
+          t(
+            "Wrong cause: the goal was ruled out because A Jie told the referee himself.",
+            "原因说错：进球无效是因为阿杰主动向裁判说明，裁判与边裁商量后才改判。",
+          ),
+          t(
+            "The reverse of the text: no one scored again, and they lost on penalties.",
+            "与原文相反：最后五分钟“谁也没有再进球”，点球大战他们输了。",
+          ),
+          t(
+            "The reverse of the text: the coach laid a hand on his shoulder and praised him.",
+            "与原文相反：方教练把手搭在他肩上，说他是“我带过的最好的前锋”。",
+          ),
+        ],
+        check: t(
+          "Check by what the referee does: he first signals a good goal, and only after A Jie speaks does he ask “are you sure?” and change it.",
+          "用裁判的反应再对：他起先吹哨“指向中圈”判进球有效，阿杰说明后，他才“愣了一下”问“你确定？”",
+        ),
+      },
+      {
+        ask: "下列对小说人物和情感的理解，正确的一项是",
+        right: "小胖起初责怪阿杰，后来理解并敬佩他，还和他约定明年堂堂正正地进决赛。",
+        wrong: [
+          "阿杰进球后十分得意，过了很久才想起手球的事。",
+          "阿杰去找裁判时犹豫不决，走走停停。",
+          "看台上的同学都理解阿杰，为他的诚实鼓掌。",
+        ],
+        ground: "换了是我，我不一定敢。",
+        reasons: [
+          t(
+            "The reverse of the text: lying under his teammates, his heart already sank; he knew at once.",
+            "与原文相反：被压在最底下时，他的心就“一点一点地凉了下去”，他一直知道。",
+          ),
+          t(
+            "The reverse of the text: he ran fast, afraid that if he hesitated he would stop.",
+            "与原文相反：他“跑得很快，生怕自己一犹豫就会停下来”。",
+          ),
+          t("The reverse of the text: some shouted “fool” and some whistled.", "与原文相反：看台上“一片哗然”，有人喊“傻子”，有人吹口哨。"),
+        ],
+        check: t(
+          "Check by the change in Xiaopang: on the pitch he glares “are you mad?”; that night he sits by him and says he might not have dared.",
+          "看小胖的前后变化：场上他瞪着眼说“你疯了？没人看见！”，晚上却坐到阿杰身边说“换了是我，我不一定敢”。",
+        ),
+      },
+    ],
+    analysis: [
+      {
+        ask: "下列对小说艺术特色的分析，正确的一项是",
+        right: "小说插入方教练三年前说的话，交代了阿杰选择说出真相的原因，使情节合情合理。",
+        wrong: [
+          "小说以阿杰的口吻用第一人称叙述，直接抒发他的感受。",
+          "小说开头写看台上的喊声，主要是为了说明两所学校关系不好。",
+          "小说结尾写阿杰第二年在决赛中进球，与前文毫无关联。",
+        ],
+        ground: "在我这儿，球可以踢得不好，人不能踢歪。",
+        reasons: [
+          t("Wrong viewpoint: the story is told in the third person.", "视角说错：小说用第三人称叙述，称“阿杰”“方教练”，不是第一人称。"),
+          t(
+            "Wrong purpose: the shouting builds the tension of a close semi-final.",
+            "作用说错：开头写看台上的喊声，渲染半决赛紧张激烈的气氛，与两校关系无关。",
+          ),
+          t(
+            "Misreads: the clean goal answers “next year we go to the final fairly”.",
+            "曲解内容：第二年“干干净净”的进球，照应小胖“堂堂正正地进决赛”的约定，与前文紧密相连。",
+          ),
+        ],
+        check: t(
+          "Check by where the memory falls: it comes as he looks at the coach, and the next line is that he turned and ran to the referee.",
+          "看回忆出现的位置：阿杰看着场边的方教练时想起这句话，紧接着就是“阿杰转过身，朝裁判跑了过去”。",
+        ),
+      },
+      {
+        ask: "下列对小说语言和细节的分析，正确的一项是",
+        right: "方教练“没有欢呼，只是远远地看着他”，这一细节暗示他可能看出了问题，也给阿杰无声的压力和期待。",
+        wrong: [
+          "“整个球场一下子炸开了”运用比喻，说明球场发生了爆炸。",
+          "方教练“眼睛有点红”，是因为他对比赛的失利非常生气。",
+          "阿杰“脸贴着草皮”，说明他被队友压伤了。",
+        ],
+        ground: "方教练没有欢呼，只是远远地看着他。",
+        reasons: [
+          t(
+            "Misreads: it is a figure for a sudden roar of joy, not an explosion.",
+            "曲解含义：这是夸张的说法，写进球后欢呼声骤然爆发，并非真的爆炸。",
+          ),
+          t(
+            "Wrong feeling: red eyes come with his praise; he is moved, not angry.",
+            "情感说错：方教练红着眼睛称赞阿杰，是感动和欣慰，不是生气。",
+          ),
+          t(
+            "Reads too much: the cheek on the grass sets off the cold sinking in his heart, not an injury.",
+            "过度解读：“脸贴着草皮”是为了写他在欢闹中心却凉了下去，文中没有写受伤。",
+          ),
+        ],
+        check: t(
+          "Check against the crowd: all around him cheer while the coach alone stands still; the very next thing A Jie recalls is the coach's rule.",
+          "用周围的对照再对：同学跳、队友喊，唯独方教练不动；阿杰看着他，随即想起了“人不能踢歪”那句话。",
+        ),
+      },
+    ],
+    answers: [
+      {
+        ask: "阿杰说那个不算数的进球是“这辈子进过的最重要的一个球”，如何理解？请结合全文分析。",
+        model:
+          "①这个球虽然被判无效，让球队输了比赛，却让阿杰守住了诚实，没有把“人踢歪”。②他由此赢得了教练的称赞和队友的敬佩，也换来了第二年干干净净的胜利。③它影响了阿杰的一生，比任何胜利都珍贵，表达了诚实比输赢更重要的主题。",
+      },
+      {
+        ask: "结合全文，分析方教练这一人物形象。",
+        model:
+          "①重视品德：常对队员说“球可以踢得不好，人不能踢歪”。②求胜心切：比赛紧张时来回踱步，盼着球队进决赛。③明辨是非：进球后不欢呼，输球后却称赞阿杰是最好的前锋。④重情：说话时眼睛发红，对队员充满关爱。",
       },
     ],
   },
