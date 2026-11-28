@@ -221,6 +221,8 @@ function judgedIssue(topic: TopicDef, problem: Problem): string | undefined {
     return `maxChars must be a whole number from 1 to ${MAX_WRITING_CHARS}`;
   const e = expected as { minWords?: unknown; maxChars?: unknown };
   if (e.minWords !== input.minWords || e.maxChars !== input.maxChars) return "the writing checker must expect the input's limits";
+  if (input.spoken !== undefined && !/^[a-z]{2,3}-[A-Z]{2}$/u.test(input.spoken))
+    return "a spoken writing input names a language such as zh-CN";
   return undefined;
 }
 

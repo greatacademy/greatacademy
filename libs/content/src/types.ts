@@ -21,8 +21,13 @@ export type InputSpec =
    * all of them are marked.
    */
   | { readonly kind: "plot"; readonly grid: PlotGrid; readonly points: number }
-  /** A long text field for writing judged by a model; the response is the learner's text, of at least minWords words and at most maxChars characters. */
-  | { readonly kind: "writing"; readonly minWords: number; readonly maxChars: number }
+  /**
+   * A long text field for writing judged by a model; the response is the learner's text, of at least minWords words and
+   * at most maxChars characters. spoken, a language such as "zh-CN", lets a learner who cannot write yet say the text
+   * instead: a recording of at most MAX_SPEECH_SECONDS is heard by a speech service in that language and what was heard
+   * is the response, judged as written. A learner who does not speak has it typed for them.
+   */
+  | { readonly kind: "writing"; readonly minWords: number; readonly maxChars: number; readonly spoken?: string }
   /**
    * A character written by hand on a square pad, stroke by stroke; the response is the strokes drawn (parseStrokes),
    * sent once the learner has drawn as many as the character has. trace is a character shown faintly under the pad to

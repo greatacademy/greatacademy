@@ -5,10 +5,24 @@ export const locales = ["en", "zh-CN"] as const;
 export type Locale = (typeof locales)[number];
 
 /**
+ * Spoken are the recordings of a text read aloud, by locale, for a reader who cannot read it yet, such as a child of
+ * six: the recordings of its paragraphs, played in turn, each by its path from the site's root without an extension,
+ * as in Sound.
+ */
+export type Spoken = Readonly<Partial<Record<Locale, readonly string[]>>>;
+
+/**
  * Text is a user-visible string in every locale. Its format is Markdown with
  * TeX between `$…$` (inline) and `$$…$$` (display), rendered by the clients.
+ * audio, when present, holds recordings of it read aloud, which the clients
+ * offer beside it.
  */
-export type Text = Readonly<Record<Locale, string>>;
+export type Text = Readonly<Record<Locale, string>> & { readonly audio?: Spoken };
+
+/** withAudio gives a text with the recordings of its form in a locale read aloud, by path. */
+export function withAudio(text: Text, locale: Locale, paths: readonly string[]): Text {
+  return { ...text, audio: { ...text.audio, [locale]: paths } };
+}
 
 /** t builds a Text from its English and Chinese forms. */
 export function t(en: string, zh: string): Text {
@@ -29,7 +43,14 @@ export function joinText(parts: readonly Text[], separator = "\n\n"): Text {
 export function inLocale<T>(value: T, locale: Locale): T {
   if (Array.isArray(value)) return value.map((v) => inLocale(v, locale)) as T;
   if (typeof value !== "object" || value === null) return value;
-  if (isText(value)) return Object.fromEntries(locales.map((l) => [l, (value as Text)[locale]])) as T;
+  if (isText(value)) {
+    const text = value as Text;
+    const audio = text.audio?.[locale];
+    return {
+      ...Object.fromEntries(locales.map((l) => [l, text[locale]])),
+      ...(audio && { audio: Object.fromEntries(locales.map((l) => [l, audio])) }),
+    } as T;
+  }
   return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, inLocale(v, locale)])) as T;
 }
 
