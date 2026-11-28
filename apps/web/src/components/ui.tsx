@@ -1,4 +1,4 @@
-import { type ButtonHTMLAttributes, type CSSProperties, type ReactNode, useEffect, useState } from "react";
+import { type ButtonHTMLAttributes, type CSSProperties, type ReactNode, useEffect, useState, useSyncExternalStore } from "react";
 
 type Variant = "primary" | "secondary" | "ghost";
 
@@ -67,6 +67,22 @@ export function Bar({ value, className = "bg-accent" }: { value: number; classNa
     >
       <div className={`h-full rounded-full transition-all ${className}`} style={{ width: `${Math.max(0, Math.min(1, value)) * 100}%` }} />
     </div>
+  );
+}
+
+/** PHONE is the media query of a phone's width, below Tailwind's `sm`. */
+const PHONE = "(max-width: 639px)";
+
+/** usePhone tells whether the window is as narrow as a phone's, and follows it as the window changes. */
+export function usePhone(): boolean {
+  return useSyncExternalStore(
+    (changed) => {
+      const query = window.matchMedia(PHONE);
+      query.addEventListener("change", changed);
+      return () => query.removeEventListener("change", changed);
+    },
+    () => window.matchMedia(PHONE).matches,
+    () => false,
   );
 }
 
