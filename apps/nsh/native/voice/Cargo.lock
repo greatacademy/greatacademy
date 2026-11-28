@@ -949,7 +949,7 @@ dependencies = [
 [[package]]
 name = "nsh-base"
 version = "0.7.2"
-source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
+source = "git+https://github.com/greatacademy/nsh?rev=3f0e705bf5695780fa971283e6ea7af6070cb05a#3f0e705bf5695780fa971283e6ea7af6070cb05a"
 dependencies = [
  "chrono",
  "html5ever",
@@ -968,7 +968,7 @@ dependencies = [
 [[package]]
 name = "nsh-core"
 version = "0.7.2"
-source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
+source = "git+https://github.com/greatacademy/nsh?rev=3f0e705bf5695780fa971283e6ea7af6070cb05a#3f0e705bf5695780fa971283e6ea7af6070cb05a"
 dependencies = [
  "cap-std",
  "crc32fast",
@@ -998,7 +998,7 @@ dependencies = [
 [[package]]
 name = "nsh-engine"
 version = "0.7.2"
-source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
+source = "git+https://github.com/greatacademy/nsh?rev=3f0e705bf5695780fa971283e6ea7af6070cb05a#3f0e705bf5695780fa971283e6ea7af6070cb05a"
 dependencies = [
  "crossbeam-channel",
  "env_filter",
@@ -1015,7 +1015,7 @@ dependencies = [
 [[package]]
 name = "nsh-macros"
 version = "0.7.2"
-source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
+source = "git+https://github.com/greatacademy/nsh?rev=3f0e705bf5695780fa971283e6ea7af6070cb05a#3f0e705bf5695780fa971283e6ea7af6070cb05a"
 dependencies = [
  "imagesize",
  "proc-macro2",
@@ -1028,7 +1028,7 @@ dependencies = [
 [[package]]
 name = "nsh-platform-android"
 version = "0.7.2"
-source = "git+https://github.com/greatacademy/nsh?rev=68b69c43def931f214ee2922550ff64cf6feda90#68b69c43def931f214ee2922550ff64cf6feda90"
+source = "git+https://github.com/greatacademy/nsh?rev=3f0e705bf5695780fa971283e6ea7af6070cb05a#3f0e705bf5695780fa971283e6ea7af6070cb05a"
 dependencies = [
  "jni",
  "libc",

@@ -8,6 +8,8 @@
 mod ios;
 
 use nsh_core::prelude::*;
+// The share sheet's module rides along with the store's (Cargo.toml).
+use nsh_extra as _;
 
 /// A subscription the App Store sells, as the store shows it to this person.
 #[derive(Debug, Clone, Default, PartialEq, JsObject)]

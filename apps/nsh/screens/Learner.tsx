@@ -1,5 +1,6 @@
 import { computed, signal, Text, View } from "nsh";
 import { NavPage } from "nsh/base";
+import { shareData } from "../lib/export.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { dateOf, p } from "../lib/privacy-text.ts";
@@ -233,7 +234,14 @@ function Controls(props: { learnerId: string }) {
               </Section>
               <Section title={p().yourData}>
                 <Row title={p().guardianDeleteText} detail={p().deleteTextBody} tone="bad" onPress={() => void clearText()} />
-                <Row title={p().export} onPress={() => void openWeb(`/guardian/${props.learnerId}`)} />
+                <Row
+                  title={p().export}
+                  onPress={() =>
+                    void act(async () => {
+                      if (!(await shareData(props.learnerId))) await openWeb(`/guardian/${props.learnerId}`);
+                    })
+                  }
+                />
                 <If when={consents().managed}>
                   <Field
                     label={p().resetPassword}

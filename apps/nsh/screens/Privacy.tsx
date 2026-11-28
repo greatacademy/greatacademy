@@ -2,6 +2,7 @@ import { Band, type Consent, type ScopeState } from "@ga/proto/privacy/v1/privac
 import { signal, Text, View } from "nsh";
 import { AlertDialog, NavPage } from "nsh/base";
 import { access } from "../lib/auth.ts";
+import { shareData } from "../lib/export.ts";
 import { errorText, m } from "../lib/i18n.ts";
 import { dateOf, p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
@@ -139,7 +140,14 @@ export function Privacy() {
                 </Card>
                 <Section title={p().yourData}>
                   <Row title={p().deleteText} detail={p().deleteTextBody} tone="bad" onPress={() => void clearText()} />
-                  <Row title={p().export} onPress={() => void openWeb("/settings")} />
+                  <Row
+                    title={p().export}
+                    onPress={() =>
+                      void act(async () => {
+                        if (!(await shareData())) await openWeb("/settings");
+                      })
+                    }
+                  />
                 </Section>
                 <If when={note()}>
                   <Text android={{ accessibilityLiveRegion: "polite" }} style={{ color: colors().good, fontSize: 14 }}>
