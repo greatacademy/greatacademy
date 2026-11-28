@@ -48,7 +48,7 @@ import { Burst, Button, buttonClass, Card, ErrorNote, Ring, Spinner, useCountUp 
 import { JudgedFeedback, WritingFlow } from "../../components/WritingFlow.tsx";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
-import { learning } from "../../lib/rpc.ts";
+import { isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/session/$sessionId")({ component: Player });
@@ -148,7 +148,10 @@ function Player() {
   if (!auth || loaded.isPending || !session || !subject) {
     return loaded.isError ? <LoadError error={loaded.error} onRetry={() => loaded.refetch()} /> : <Spinner label={m.preparingTask} />;
   }
+  // The cached session follows the answers, so that coming back to the page shows where the session is, not where it began.
+  const keep = (next: Session) => qc.setQueryData(["session", sessionId], (old: typeof loaded.data) => old && { ...old, session: next });
   const moveTo = (next: Session) => {
+    keep(next);
     if (next.step.case === "result") {
       void qc.invalidateQueries({ queryKey: ["dashboard", session.courseId] });
       void qc.invalidateQueries({ queryKey: ["progress", session.courseId] });
@@ -184,6 +187,7 @@ function Player() {
           question={question}
           pending={pending}
           onAnswered={(feedback, next, response) => {
+            keep(next);
             if (feedback) setPending({ feedback, next, response });
             else moveTo(next);
           }}
@@ -688,8 +692,16 @@ function QuestionFlow({
     },
   });
   const submit = useMutation({
-    mutationFn: (skip: boolean) =>
-      learning.submitAnswer({ sessionId: session.id, index: question.index, response: skip ? "" : response, skip }),
+    mutationFn: async (skip: boolean) => {
+      try {
+        return await learning.submitAnswer({ sessionId: session.id, index: question.index, response: skip ? "" : response, skip });
+      } catch (e) {
+        // The question was answered, or the session ended, elsewhere (another device or tab): what the session is now
+        // is shown instead of an error.
+        if (!isMovedOn(e)) throw e;
+        return { feedback: undefined, session: (await learning.getSession({ id: session.id })).session };
+      }
+    },
     onSuccess: (res, skip) => onAnswered(res.feedback, res.session!, skip ? "" : response),
   });
   const answered = !!pending;

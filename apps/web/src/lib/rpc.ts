@@ -26,6 +26,9 @@ export const isNotFound = (error: unknown) => ConnectError.from(error).code === 
 /** isNotCurrent reports whether a call failed because the course it names is not the learner's current course. */
 export const isNotCurrent = (error: unknown) => ConnectError.from(error).code === Code.FailedPrecondition;
 
+/** isMovedOn reports whether a call failed because what it acts on has moved on: a question answered, a session ended. */
+export const isMovedOn = (error: unknown) => ConnectError.from(error).code === Code.FailedPrecondition;
+
 /** shouldRetry lets a query try once more, unless asking again cannot help: what it asked for does not exist, or is not the current course. */
 export const shouldRetry = (failures: number, error: unknown) => failures < 1 && !isNotFound(error) && !isNotCurrent(error);
 
