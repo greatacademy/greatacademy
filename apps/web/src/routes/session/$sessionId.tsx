@@ -1087,15 +1087,13 @@ function EarnedTile({ result }: { result: Result }) {
   const shown = useCountUp(Math.max(0, result.xp));
   return (
     <div className="flex min-w-40 flex-1 flex-col justify-center rounded-xl border border-line bg-page px-4 py-3 text-left">
-      {result.xp > 0 ? (
-        <>
-          <span className="text-2xl font-semibold text-accent tabular-nums">{m.earned(shown)}</span>
-          {result.fullXp > 0 && (
-            <span className="text-xs text-muted">{result.xp > result.fullXp ? m.perfectBonus : m.earnedOf(result.xp, result.fullXp)}</span>
-          )}
-        </>
-      ) : (
-        <span className="text-2xl font-semibold text-bad tabular-nums">{m.lostXp(result.xp)}</span>
+      <span className={`text-2xl font-semibold tabular-nums ${result.xp > 0 ? "text-accent" : "text-bad"}`}>
+        {result.xp > 0 ? m.earned(shown) : m.lostXp(result.xp)}
+      </span>
+      {result.fullXp > 0 && (
+        <span className="text-xs text-muted">
+          {result.xp > result.fullXp ? m.perfectBonus(result.fullXp, result.xp - result.fullXp) : m.earnedOf(result.xp, result.fullXp)}
+        </span>
       )}
     </div>
   );

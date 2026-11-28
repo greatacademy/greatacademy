@@ -403,7 +403,7 @@ const messages = {
     forecastCompare: "Compare paces",
     // XP results.
     earnedOf: (xp: number, full: number) => `${xp}/${full} XP`,
-    perfectBonus: "All correct: bonus XP",
+    perfectBonus: (full: number, bonus: number) => `Full ${full} XP, +${bonus} for all correct`,
     lostXp: (xp: number) => `${xp} XP`,
     blownOffTitle: "This looked rushed",
     blownOffWarn:
@@ -1063,7 +1063,7 @@ const messages = {
     forecastCompare: "比较不同速度",
     // XP 结果。
     earnedOf: (xp: number, full: number) => `${xp}/${full} XP`,
-    perfectBonus: "全部答对：额外 XP",
+    perfectBonus: (full: number, bonus: number) => `满分 ${full} XP，全对额外 +${bonus}`,
     lostXp: (xp: number) => `${xp} XP`,
     blownOffTitle: "这次做得太匆忙了",
     blownOffWarn:
