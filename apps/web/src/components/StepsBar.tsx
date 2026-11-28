@@ -14,7 +14,8 @@ const tone: Record<Mark, string> = {
 /**
  * StepsBar is a session's steps as a row of segments, a group per knowledge point in a lesson: each step gone through
  * opens to look back at, the step looked at is ringed, and the arrows move one step back or on. The segments are thin,
- * so that a short one, as in a session of many steps, still reads as a bar.
+ * so that a short one, as in a session of many steps, still reads as a bar; the ring of the step looked at is inside
+ * its segment, with no gap, as in the app.
  */
 export function StepsBar({
   groups,
@@ -72,7 +73,7 @@ export function StepsBar({
                 >
                   <span
                     className={`flex h-1.5 w-full gap-px overflow-hidden rounded-full transition-[height] ${open ? "group-hover:h-2" : ""} ${
-                      ringed ? "h-2 ring-2 ring-ink/70 ring-offset-2 ring-offset-page" : now ? "h-2" : ""
+                      ringed ? "h-2.5 border-2 border-ink" : now ? "h-2" : ""
                     } ${step.kind === "question" ? "" : "opacity-80"}`}
                   >
                     {step.marks.map((mark, k) => (
