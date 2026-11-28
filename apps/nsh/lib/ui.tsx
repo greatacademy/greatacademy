@@ -230,8 +230,9 @@ export function Card(props: { children: JSX.Element; tone?: "good" | "bad" | "ac
   return (
     <View
       style={{
-        backgroundColor: props.tone === "accent" ? colors()["accent-soft"] : colors().surface,
-        borderColor: props.tone ? colors()[props.tone] : colors().line,
+        // The accent tone is the web's `border-accent/25 bg-accent-soft/40`: a tint of the page, not a block of color.
+        backgroundColor: props.tone === "accent" ? `${colors()["accent-soft"].slice(0, 7)}66` : colors().surface,
+        borderColor: props.tone === "accent" ? `${colors().accent.slice(0, 7)}40` : props.tone ? colors()[props.tone] : colors().line,
         borderRadius: 12,
         borderWidth: 1,
         gap: 10,
