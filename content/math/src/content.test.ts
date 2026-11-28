@@ -1,4 +1,4 @@
-import { CompileError, createRng, figureIssue, formatIssue } from "@ga/content";
+import { CompileError, createRng, figureIssue, formatIssue, locales, type Text } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { inferredEncompassings } from "./encompassings.ts";
@@ -50,8 +50,9 @@ describe("math content", () => {
 
   it("writes the math of topic summaries and explanations in $…$", () => {
     const issues: string[] = [];
-    const check = (where: string, text: Record<string, string>) => {
-      for (const [locale, value] of Object.entries(text)) {
+    const check = (where: string, text: Text) => {
+      for (const locale of locales) {
+        const value = text[locale];
         const issue =
           mathTextIssue(value, locale as "en" | "zh-CN") ??
           (rawMath.test(value.replace(/\\\$|`[^`]*`/g, "").replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$/g, " ")) ? "math outside $…$" : undefined);
@@ -73,7 +74,8 @@ describe("math content", () => {
           ["title", kp.title],
           ["explanation", kp.explanation],
         ] as const) {
-          for (const [locale, value] of Object.entries(text)) {
+          for (const locale of locales) {
+            const value = text[locale];
             const prose = value.replace(/\\\$|`[^`]*`/g, "").replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$/g, " ");
             if (unicodeMath.test(prose)) issues.push(`${topic.id}#${kp.id} ${where} (${locale})`);
           }
