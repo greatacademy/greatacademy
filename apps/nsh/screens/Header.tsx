@@ -1,16 +1,90 @@
-import { Image, type JSX, Text, View } from "nsh";
+import { Image, type JSX, signal, Text, View } from "nsh";
+import { Popover } from "nsh/base";
 
 import back from "../assets/caret-left.svg";
+import caretDown from "../assets/icons/caret-down.svg";
+import check from "../assets/icons/check.svg";
 
-import { HEADER_HEIGHT, headerInset } from "../lib/chrome.ts";
-import { m } from "../lib/i18n.ts";
+import { HEADER_HEIGHT, headerInset, sidebarShown } from "../lib/chrome.ts";
+import { language, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
+import { chooseLanguage, type LanguageChoice, languageChoice } from "../lib/prefs.ts";
 import { colors } from "../lib/ui.tsx";
+
+/** LANGUAGE_ROOM is the room a page's header leaves at its right end for the language over it, in points. */
+const LANGUAGE_ROOM = 112;
+
+/** LANGUAGE_NAMES are the languages' names, each in itself. */
+const LANGUAGE_NAMES = { en: "English", "zh-CN": "简体中文" } as const;
+
+/**
+ * LanguageMenu picks the app's language at the window's top right beside the sidebar, as the web does: the trigger
+ * names the language shown, and the menu offers the system's and each language. It stands over the pages' headers,
+ * as the sidebar's collapse button does, which leave room for it.
+ */
+export function LanguageMenu() {
+  const shown = signal(false);
+  const choices = (): { value: LanguageChoice; title: string }[] => [
+    { value: "system", title: m().languageSystem },
+    { value: "en", title: LANGUAGE_NAMES.en },
+    { value: "zh-CN", title: LANGUAGE_NAMES["zh-CN"] },
+  ];
+  return (
+    <Popover
+      open={shown()}
+      onOpenChange={({ open }) => shown.set(open)}
+      placement="bottom"
+      align="end"
+      offset={6}
+      margin={8}
+      popupStyle={{
+        backgroundColor: colors().surface,
+        borderColor: colors().line,
+        borderRadius: 12,
+        borderWidth: 1,
+        gap: 2,
+        padding: 6,
+        width: 180,
+      }}
+      trigger={
+        <View
+          role="button"
+          accessibilityLabel={m().language}
+          hoverStyle={{ backgroundColor: colors().line }}
+          style={{ alignItems: "center", borderRadius: 8, flexDirection: "row", gap: 6, height: 32, paddingHorizontal: 10 }}
+        >
+          <Text style={{ color: colors().ink, fontSize: 13, fontWeight: "500" }}>{LANGUAGE_NAMES[language()]}</Text>
+          <Image src={caretDown} style={{ height: 12, tintColor: colors().muted, width: 12 }} />
+        </View>
+      }
+    >
+      <Each of={choices()} key={(c) => c.value}>
+        {(c) => (
+          <View
+            role="menuitemradio"
+            accessibilityState={{ checked: languageChoice() === c().value }}
+            onPress={() => {
+              shown.set(false);
+              chooseLanguage(c().value);
+            }}
+            hoverStyle={{ backgroundColor: colors().line }}
+            style={{ alignItems: "center", borderRadius: 8, flexDirection: "row", gap: 8, paddingHorizontal: 10, paddingVertical: 8 }}
+          >
+            <Text style={{ color: colors().ink, flex: 1, fontSize: 14 }}>{c().title}</Text>
+            <If when={languageChoice() === c().value}>
+              <Image src={check} style={{ height: 14, tintColor: colors().accent, width: 14 }} />
+            </If>
+          </View>
+        )}
+      </Each>
+    </Popover>
+  );
+}
 
 /**
  * Header is a page's header on the desktops and the web; iOS and Android draw their own from the page's title. On
  * macOS it is the window's title bar too: it drags the window, and its content keeps clear of the traffic lights and
- * the sidebar's collapse button over its left end.
+ * the sidebar's collapse button over its left end. Beside the sidebar it leaves room at its right end for the language.
  */
 export function Header(props: { title: string; right?: JSX.Element }) {
   return (
@@ -22,7 +96,7 @@ export function Header(props: { title: string; right?: JSX.Element }) {
         flexDirection: "row",
         alignItems: "center",
         gap: 12,
-        paddingRight: 16,
+        paddingRight: 16 + (sidebarShown() ? LANGUAGE_ROOM : 0),
         borderBottomWidth: 1,
         borderColor: colors().line,
         backgroundColor: colors().surface,

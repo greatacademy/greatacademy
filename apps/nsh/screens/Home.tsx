@@ -1,20 +1,19 @@
 import { Band } from "@ga/proto/privacy/v1/privacy_pb";
-import { Image, type JSX, keymap, platform, safeAreaInsets, signal, Text, View } from "nsh";
+import { Image, keymap, platform, safeAreaInsets, signal, Text, View } from "nsh";
 import { NavPage, Popover } from "nsh/base";
 import { TabBar } from "nsh/mobile";
 
 import caretDown from "../assets/icons/caret-down.svg";
-import panel from "../assets/sidebar.svg";
 import course from "../assets/tabs/courses.svg";
 import learn from "../assets/tabs/learn.svg";
 import me from "../assets/tabs/me.svg";
 import progress from "../assets/tabs/progress.svg";
 import gear from "../assets/tabs/settings.svg";
 import { access, sessionUser } from "../lib/auth.ts";
-import { HEADER_HEIGHT, SIDEBAR_NARROW, SIDEBAR_WIDE, sidebarToggleLeft, sidebarWide, sidebarWidth } from "../lib/chrome.ts";
+import { HEADER_HEIGHT, sidebarWidth } from "../lib/chrome.ts";
 import { m } from "../lib/i18n.ts";
 import { nav, openTab, TABS, type TabId, tab } from "../lib/nav.ts";
-import { collapseSidebar, sidebarCollapsed } from "../lib/prefs.ts";
+import { resizeSidebar, SIDEBAR_WIDTHS, sidebarSpan } from "../lib/prefs.ts";
 import { p } from "../lib/privacy-text.ts";
 import { SubjectSwitcher, usePlace } from "../lib/subject.tsx";
 import { barStyle, colors, glass, headerStyle, isDark, TopBar } from "../lib/ui.tsx";
@@ -206,20 +205,59 @@ function SidebarButton(props: { icon: typeof gear; label: string; tooltip?: stri
   );
 }
 
-/** SIDEBAR_ROW is the width of a row's content in full, which a narrower sidebar clips rather than lays out again. */
-const SIDEBAR_ROW = SIDEBAR_WIDE - 24;
+/** sidebarRow is the width of a row's content in full, which a narrower sidebar clips rather than lays out again. */
+const sidebarRow = () => sidebarSpan() - 24;
 
 /**
- * SidebarToggle collapses the sidebar to its icons and expands it again. It stands over the window's top row, which
- * on macOS is the title bar: at the sidebar's right end in full, and right of the traffic lights when collapsed.
+ * SidebarResizer is the sidebar's edge below the title bar's row while it shows in full, as on the web: dragging it
+ * widens or narrows the sidebar within SIDEBAR_WIDTHS, a double click returns it to the narrowest, and the width is
+ * kept on the device.
  */
-export function SidebarToggle() {
+export function SidebarResizer() {
+  let from = 0;
+  const hovered = signal(false);
+  const dragging = signal(false);
   return (
-    <View style={{ left: sidebarToggleLeft(), position: "absolute", top: (HEADER_HEIGHT - 32) / 2 }}>
-      <SidebarButton
-        icon={panel}
-        label={sidebarCollapsed() ? m().expandSidebar : m().collapseSidebar}
-        onPress={() => collapseSidebar(!sidebarCollapsed())}
+    // biome-ignore lint/a11y/useValidAriaRole: nsh's role for a value moved up and down, as React Native's; it has no splitter
+    <View
+      role="adjustable"
+      accessibilityLabel={m().resizeSidebar}
+      accessibilityValue={{ min: SIDEBAR_WIDTHS.min, max: SIDEBAR_WIDTHS.max, now: sidebarSpan() }}
+      accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
+      onAccessibilityAction={(e) => resizeSidebar(sidebarSpan() + (e.actionName === "increment" ? 10 : -10))}
+      onStartShouldSetResponder={() => true}
+      onResponderTerminationRequest={() => false}
+      onResponderGrant={(e) => {
+        from = e.nativeEvent.pageX - sidebarSpan();
+      }}
+      onPress={(e) => {
+        if (e.clickCount === 2) resizeSidebar();
+      }}
+      onResponderStart={() => dragging.set(true)}
+      onResponderMove={(e) => resizeSidebar(e.nativeEvent.pageX - from)}
+      onResponderRelease={() => dragging.set(false)}
+      onResponderTerminate={() => dragging.set(false)}
+      onMouseEnter={() => hovered.set(true)}
+      onMouseLeave={() => hovered.set(false)}
+      style={{
+        bottom: 0,
+        cursor: "col-resize",
+        left: sidebarWidth() - 4,
+        position: "absolute",
+        top: HEADER_HEIGHT,
+        width: 8,
+      }}
+    >
+      {/* The line over the sidebar's edge, in the accent while the mouse is over it or it is dragged. */}
+      <View
+        style={{
+          backgroundColor: hovered() || dragging() ? colors().accent : "transparent",
+          bottom: 0,
+          left: 3,
+          position: "absolute",
+          top: 0,
+          width: 2,
+        }}
       />
     </View>
   );
@@ -373,31 +411,20 @@ function AccountMenu(props: { name: string; width: number }) {
  * Sidebar holds the tabs on a desktop, where a bottom bar does not belong: first the subject shown, which opens the
  * switch to another, then the subject's tabs, each with its icon, ⌘1 to ⌘3 (Ctrl on
  * Windows and Linux) switch them, and a tab shows its key while the mouse is over it or ⌘ is held. Its top row is
- * the window's title bar, with the window controls and `SidebarToggle` over it, which collapses it to its icons (as a
- * narrow window does); at its foot who is signed in and the settings button, which ⌘, opens too, and only the settings
- * button while collapsed. Collapsing and expanding move its width, the rows keeping their places and the sidebar's
- * edge clipping them.
+ * the window's title bar, with the window controls over it; at its foot who is signed in and the settings button,
+ * which ⌘, opens too. It always shows in full, as on the web, as wide as the learner dragged its edge.
  */
 export function Sidebar() {
   SIDEBAR.forEach((id, index) => {
     keymap.bind(`mod+${index + 1}`, () => openTab(id));
   });
   keymap.bind("mod+,", () => openTab("me"));
-  const wide = sidebarWide;
   const width = sidebarWidth;
-  // The labels and the name are there while the sidebar is wider than its icons, the edge clipping them.
-  const open = () => width() > SIDEBAR_NARROW;
   const home = () => nav.routes().length === 1;
   const name = () => sessionUser()?.name ?? "";
   const hovered = signal<TabId | null>(null);
   const settings = () => tab() === "me" && home();
   const { place } = usePlace(() => true);
-  /** Clip holds what a narrower sidebar cuts off at its edge, at the width it has in full. */
-  const Clip = (props: { width: number; children: JSX.Element }) => (
-    <View style={{ flex: 1, minWidth: 0, overflow: "hidden" }}>
-      <View style={{ alignItems: "center", flexDirection: "row", gap: 8, width: props.width }}>{props.children}</View>
-    </View>
-  );
   return (
     <View
       role="navigation"
@@ -412,10 +439,10 @@ export function Sidebar() {
     >
       {/* The edge beside the pages, below the title bar's row, which runs on into the header without a line. */}
       <View style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: HEADER_HEIGHT, width: 1 }} />
-      {/* The title bar's row: it drags the window, under the window controls and the collapse button. */}
+      {/* The title bar's row: it drags the window, under the window controls. */}
       <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT + 8, marginHorizontal: -12 }} />
-      <View style={{ marginBottom: 8, paddingHorizontal: 8, width: SIDEBAR_ROW }}>
-        <SubjectSwitcher place={place()} size={16} compact={!open()} />
+      <View style={{ marginBottom: 16, paddingHorizontal: 8, width: sidebarRow() }}>
+        <SubjectSwitcher place={place()} size={16} />
       </View>
       <Each of={[...SIDEBAR]}>
         {(id, index) => {
@@ -425,7 +452,6 @@ export function Sidebar() {
               role="tab"
               accessibilityLabel={tabTitle(id())}
               accessibilityState={{ selected: chosen() }}
-              tooltip={wide() ? undefined : `${tabTitle(id())} ${keymap.label(`mod+${index() + 1}`)}`}
               onPress={() => openTab(id())}
               onMouseEnter={() => hovered.set(id())}
               onMouseLeave={() => hovered.set(null)}
@@ -444,23 +470,21 @@ export function Sidebar() {
                   gap: 10,
                   height: 36,
                   paddingHorizontal: 10,
-                  width: SIDEBAR_ROW,
+                  width: sidebarRow(),
                 }}
               >
                 <Image src={drawn[id()]} style={{ height: 20, tintColor: chosen() ? colors().accent : colors().muted, width: 20 }} />
-                <If when={open()}>
-                  <Text
-                    style={{
-                      color: chosen() ? colors().accent : colors().ink,
-                      flex: 1,
-                      fontSize: 15,
-                      fontWeight: chosen() ? "600" : "400",
-                    }}
-                  >
-                    {tabTitle(id())}
-                  </Text>
-                  <Hint index={index()} hovered={hovered() === id()} />
-                </If>
+                <Text
+                  style={{
+                    color: chosen() ? colors().accent : colors().ink,
+                    flex: 1,
+                    fontSize: 15,
+                    fontWeight: chosen() ? "600" : "400",
+                  }}
+                >
+                  {tabTitle(id())}
+                </Text>
+                <Hint index={index()} hovered={hovered() === id()} />
               </View>
             </View>
           );
@@ -477,9 +501,9 @@ export function Sidebar() {
           paddingTop: 12,
         }}
       >
-        <Clip width={SIDEBAR_ROW - 8 - 32}>
-          <AccountMenu name={name()} width={SIDEBAR_ROW - 8 - 32} />
-        </Clip>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <AccountMenu name={name()} width={sidebarRow() - 8 - 32} />
+        </View>
         <SidebarButton
           icon={gear}
           label={m().settingsTab}

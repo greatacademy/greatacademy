@@ -185,10 +185,10 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
 
 /**
  * SubjectSwitcher names the subject shown, with its mark, and opens the list to switch to another: a popup under it
- * on the desktops, a sheet from the bottom on phones. `compact` shows the mark alone, as a narrow sidebar does; `size`
- * is the name's size.
+ * on the desktops, a sheet from the bottom on phones. `size` is the name's
+ * size.
  */
-export function SubjectSwitcher(props: { place: Place | undefined; size: number; compact?: boolean }) {
+export function SubjectSwitcher(props: { place: Place | undefined; size: number }) {
   const open = signal(false);
   const insets = safeAreaInsets();
   const title = () => tx(props.place?.subject?.title);
@@ -196,7 +196,6 @@ export function SubjectSwitcher(props: { place: Place | undefined; size: number;
     <View
       role="button"
       accessibilityLabel={m().subjectSwitch(title())}
-      tooltip={props.compact ? title() : undefined}
       onPress={platform.desktop ? undefined : () => open.set(true)}
       hoverStyle={{ backgroundColor: colors().line }}
       style={{
@@ -211,10 +210,8 @@ export function SubjectSwitcher(props: { place: Place | undefined; size: number;
       }}
     >
       <SubjectMark subject={props.place?.subject} size={props.size + 8} />
-      <If when={!props.compact}>
-        <Text style={{ color: colors().ink, flexShrink: 1, fontSize: props.size, fontWeight: "700", numberOfLines: 1 }}>{title()}</Text>
-        <Image src={caretDown} style={{ height: 12, tintColor: colors().muted, width: 12 }} />
-      </If>
+      <Text style={{ color: colors().ink, flexShrink: 1, fontSize: props.size, fontWeight: "700", numberOfLines: 1 }}>{title()}</Text>
+      <Image src={caretDown} style={{ height: 12, tintColor: colors().muted, width: 12 }} />
     </View>
   );
   const choices = () => <If when={props.place}>{(place) => <SubjectChoices place={place()} onChosen={() => open.set(false)} />}</If>;

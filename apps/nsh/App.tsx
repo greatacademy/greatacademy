@@ -3,7 +3,7 @@ import { computed, effect, mount, platform, untracked, View } from "nsh";
 import { NavPage, NavStack } from "nsh/base";
 
 import { access } from "./lib/auth.ts";
-import { sidebarRoomy, sidebarShown } from "./lib/chrome.ts";
+import { HEADER_HEIGHT, sidebarShown } from "./lib/chrome.ts";
 import { ACCESS, AGE, afterSignUp, ENTRY, HOME, nav, OPEN, tab, WELCOME } from "./lib/nav.ts";
 import { comeBack, watchForeground } from "./lib/net.ts";
 import { restorePrefs } from "./lib/prefs.ts";
@@ -22,8 +22,9 @@ import { CourseOutline } from "./screens/CourseOutline.tsx";
 import { Courses } from "./screens/Courses.tsx";
 import { DeleteAccount } from "./screens/DeleteAccount.tsx";
 import { ForgotPassword } from "./screens/ForgotPassword.tsx";
+import { LanguageMenu } from "./screens/Header.tsx";
 import { History } from "./screens/History.tsx";
-import { ContentCorner, commandHeld, Home, heldCommand, PhoneTabs, Sidebar, SidebarToggle } from "./screens/Home.tsx";
+import { ContentCorner, commandHeld, Home, heldCommand, PhoneTabs, Sidebar, SidebarResizer } from "./screens/Home.tsx";
 import { Launch, launchLeaving } from "./screens/Launch.tsx";
 import { Learner } from "./screens/Learner.tsx";
 import { Learners } from "./screens/Learners.tsx";
@@ -181,8 +182,13 @@ function App() {
       <If when={sidebar()}>
         <ContentCorner />
       </If>
-      <If when={sidebar() && sidebarRoomy()}>
-        <SidebarToggle />
+      <If when={sidebar()}>
+        <SidebarResizer />
+      </If>
+      <If when={sidebar()}>
+        <View style={{ position: "absolute", right: 16, top: (HEADER_HEIGHT - 32) / 2 }}>
+          <LanguageMenu />
+        </View>
       </If>
       {/* Android's tab bar stays on screen while hidden, so it is only there while the tabs show. */}
       <If when={tabsShown()}>

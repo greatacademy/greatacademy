@@ -744,7 +744,7 @@ test("switches tabs and opens the settings from the sidebar and its shortcuts on
   expect(app.texts()).not.toContain("Weekly goals");
 });
 
-test("shows a tab's key on hover and collapses the sidebar to its icons on a desktop", async () => {
+test("shows a tab's key on hover and resizes the sidebar by its edge on a desktop", async () => {
   const app = await open("./App.tsx", {
     ...signedIn({ [`POST ${learningUrl}/GetDashboard`]: json({ courseId: "algebra", stats: {}, xp: {} }) }),
     platform: "macos",
@@ -756,14 +756,13 @@ test("shows a tab's key on hover and collapses the sidebar to its icons on a des
   await app.hover("label:Progress");
   await app.waitFor("text:⌘2");
   expect(app.texts()).not.toContain("⌘1");
-  await app.press("label:Collapse the sidebar");
-  await app.waitFor("label:Expand the sidebar");
-  // The labels and the logo go once the sidebar has narrowed to its icons (the launch screen's logo has gone by then).
-  await app.waitUntil(() => !app.texts().includes("Progress") && app.count("label:Great Academy") === 0);
-  // The header names the tab beside the collapse button.
-  expect(app.texts()).toContain("Learn");
-  expect(app.shows("label:Settings")).toBe(true);
-  expect(app.storage()["ga.sidebar"]).toBe("collapsed");
+  // The sidebar starts at its narrowest; dragging its edge widens it, no further than its widest, and the width is kept.
+  expect(app.storage()["ga.sidebar-width"]).toBeUndefined();
+  await app.drag("label:Resize the sidebar", { x: 60, y: 0 });
+  await app.waitUntil(() => app.storage()["ga.sidebar-width"] === "260");
+  await app.drag("label:Resize the sidebar", { x: 300, y: 0 });
+  await app.waitUntil(() => app.storage()["ga.sidebar-width"] === "320");
+  expect(app.count("label:Collapse the sidebar")).toBe(0);
 });
 
 test("shows the progress map and the history of a course from Progress", async () => {
@@ -782,6 +781,8 @@ test("shows the progress map and the history of a course from Progress", async (
       }),
     }),
     platform: "macos",
+    width: 1200,
+    height: 800,
   });
   await app.press("label:Progress");
   await app.waitFor("text:Learned 1");
