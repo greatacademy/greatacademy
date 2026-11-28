@@ -5,6 +5,22 @@
   "build": 1,
   "icon": "assets/icon.png",
   "rust": ["native/store", "native/voice"],
+  "capabilities": {
+    "network": { "hosts": ["*"] },
+    "webview": { "hosts": ["*"] },
+    "statusBar": true,
+    "clipboard": true,
+    "picker": true,
+    "share": true,
+    "speech": true,
+    "notifications": true,
+    "audio": true,
+    "application": true,
+    "homeDir": true,
+    "openUrl": true,
+    "windows": true,
+    "fs": { "read": ["${dataDir}"], "write": ["${dataDir}"] }
+  },
   "window": {
     "minSize": { "width": 420, "height": 600 },
     "titleBar": { "style": "hidden", "height": 52 }

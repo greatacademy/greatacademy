@@ -1,4 +1,4 @@
-import { unlink, writeFile } from "fs/promises";
+import { mkdir, unlink, writeFile } from "fs/promises";
 import type { ViewRef } from "nsh";
 import { Share } from "nsh-extra";
 import process from "process";
@@ -21,6 +21,7 @@ export async function shareData(learnerId = "", anchor?: ViewRef): Promise<boole
   if (!dir || !(await Share.available().catch(() => false))) return false;
   const { json } = await privacy.exportData({ learnerId });
   const path = `${dir}/${FILE}`;
+  await mkdir(dir, { recursive: true });
   await writeFile(path, json);
   try {
     await Share.show({ title: p().export, files: [path], anchor });
