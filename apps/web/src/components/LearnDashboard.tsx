@@ -318,9 +318,7 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                 </li>
               )}
             </ol>
-            {(d.active ? upcoming.length > 0 : upcoming.length > 1) && (
-              <p className="pl-12 text-sm text-muted">{d.active ? m.afterActive : m.tasksHint}</p>
-            )}
+            {!d.active && upcoming.length > 1 && <p className="pl-12 text-sm text-muted">{m.tasksHint}</p>}
             <RecentSteps courseId={courseId} subject={subjectId} />
           </section>
           <EssaysCard essays={d.essays} />

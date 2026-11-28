@@ -348,9 +348,9 @@ function Today(props: {
                   </View>
                 </If>
               </Path>
-              <If when={d().active ? upcoming(d()).length > 0 : upcoming(d()).length > 1}>
+              <If when={!d().active && upcoming(d()).length > 1}>
                 <View style={{ paddingLeft: NODE + 12 }}>
-                  <Muted>{d().active ? m().afterActive : m().tasksHint}</Muted>
+                  <Muted>{m().tasksHint}</Muted>
                 </View>
               </If>
               <View style={{ marginTop: 12 }}>
