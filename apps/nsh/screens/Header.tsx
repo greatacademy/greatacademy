@@ -83,8 +83,9 @@ export function LanguageMenu() {
 
 /**
  * Header is a page's header on the desktops and the web; iOS and Android draw their own from the page's title. On
- * macOS it is the window's title bar too: it drags the window, and its content keeps clear of the traffic lights and
- * the sidebar's collapse button over its left end. Beside the sidebar it leaves room at its right end for the language.
+ * macOS it is the window's title bar too: it drags the window, and its content keeps clear of the traffic lights over
+ * its left end. Beside the sidebar it is the top of the page rather than a bar across it, as the web has none, and it
+ * leaves room at its right end for the language.
  */
 export function Header(props: { title: string; right?: JSX.Element }) {
   return (
@@ -99,9 +100,10 @@ export function Header(props: { title: string; right?: JSX.Element }) {
         alignItems: "center",
         gap: 12,
         paddingRight: 16 + windowControlsRight() + (sidebarShown() ? LANGUAGE_ROOM : 0),
-        borderBottomWidth: 1,
+        // Beside the sidebar it is the top of the page, on the page's own background, as the web's pages are; alone it is a bar.
+        borderBottomWidth: sidebarShown() ? 0 : 1,
         borderColor: colors().line,
-        backgroundColor: colors().surface,
+        backgroundColor: sidebarShown() ? colors().page : colors().surface,
       }}
     >
       <If when={nav.routes().length > 1}>

@@ -26,7 +26,7 @@ import me from "../assets/tabs/me.svg";
 import progress from "../assets/tabs/progress.svg";
 import gear from "../assets/tabs/settings.svg";
 import { sessionUser } from "../lib/auth.ts";
-import { bareHome, HEADER_HEIGHT, sidebarShown, sidebarWidth } from "../lib/chrome.ts";
+import { HEADER_HEIGHT, sidebarShown, sidebarWidth } from "../lib/chrome.ts";
 import { m } from "../lib/i18n.ts";
 import { HOME, nav, openTab, type Route, TABS, type TabId, tab } from "../lib/nav.ts";
 import { appearance, chooseAppearance, resizeSidebar, SIDEBAR_WIDTHS, sidebarSpan } from "../lib/prefs.ts";
@@ -204,7 +204,7 @@ function Hint(props: { index: number; hovered: boolean }) {
 }
 
 /**
- * SidebarResizer is the sidebar's edge below the title bar's row while it shows in full, as on the web: dragging it
+ * SidebarResizer is the sidebar's edge, from the window's top to its foot, as on the web: dragging it
  * widens or narrows the sidebar within SIDEBAR_WIDTHS, a double click returns it to the narrowest, and the width is
  * kept on the device.
  */
@@ -239,7 +239,7 @@ export function SidebarResizer() {
         cursor: "col-resize",
         left: sidebarWidth() - 4,
         position: "absolute",
-        top: bareHome() ? 0 : HEADER_HEIGHT,
+        top: 0,
         width: 8,
       }}
     >
@@ -252,40 +252,6 @@ export function SidebarResizer() {
           position: "absolute",
           top: 0,
           width: 2,
-        }}
-      />
-    </View>
-  );
-}
-
-/** CORNER is the radius of the pages' top left corner beside the sidebar, in points. */
-const CORNER = 10;
-
-/**
- * ContentCorner rounds the pages' top left corner, where the sidebar's edge meets the header's line under the title
- * bar's row: it stands over that corner, taking no presses, and moves with the sidebar.
- */
-export function ContentCorner() {
-  return (
-    <View
-      style={{
-        backgroundColor: colors().surface,
-        height: CORNER + 1,
-        left: sidebarWidth() - 1,
-        pointerEvents: "none",
-        position: "absolute",
-        top: HEADER_HEIGHT - 1,
-        width: CORNER + 1,
-      }}
-    >
-      <View
-        style={{
-          backgroundColor: colors().page,
-          borderColor: colors().line,
-          borderLeftWidth: 1,
-          borderTopLeftRadius: CORNER,
-          borderTopWidth: 1,
-          flex: 1,
         }}
       />
     </View>
@@ -525,10 +491,8 @@ export function Sidebar() {
         width: sidebarWidth(),
       }}
     >
-      {/* The edge beside the pages: from the window's top beside the tabs, as on the web; else below the title bar's row, which runs on into a page's header. */}
-      <View
-        style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: bareHome() ? 0 : HEADER_HEIGHT, width: 1 }}
-      />
+      {/* The edge beside the pages, from the window's top to its foot, as on the web. */}
+      <View style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: 0, width: 1 }} />
       {/* The title bar's row, which the traffic lights take in place of the web's logo: it drags the window. */}
       <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT, marginBottom: -24, marginHorizontal: -12 }} />
       <View style={{ gap: 16 }}>

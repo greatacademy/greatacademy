@@ -23,7 +23,7 @@ import { DeleteAccount } from "./screens/DeleteAccount.tsx";
 import { ForgotPassword } from "./screens/ForgotPassword.tsx";
 import { LanguageMenu } from "./screens/Header.tsx";
 import { History } from "./screens/History.tsx";
-import { ContentCorner, commandHeld, Home, heldCommand, PhoneTabs, Sidebar, SidebarResizer } from "./screens/Home.tsx";
+import { commandHeld, Home, heldCommand, PhoneTabs, Sidebar, SidebarResizer } from "./screens/Home.tsx";
 import { Launch, launchLeaving } from "./screens/Launch.tsx";
 import { Learner } from "./screens/Learner.tsx";
 import { Learners } from "./screens/Learners.tsx";
@@ -178,9 +178,6 @@ function App() {
           }
         }}
       </NavStack>
-      <If when={sidebar() && !bareHome()}>
-        <ContentCorner />
-      </If>
       <If when={sidebar()}>
         <SidebarResizer />
       </If>
