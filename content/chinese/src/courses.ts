@@ -438,11 +438,16 @@ const heritageCourses: readonly CourseDef[] = [
   ),
 ];
 
+/** STROKE_TOPICS are the topics of strokes, before the first writing of level 1. */
+const STROKE_TOPICS = ["strokes-basic", "strokes-turning", "strokes-order"];
+
 /** levelHandUnit is the unit of writing characters of the given levels, its batches in modules of six. */
 function levelHandUnit(levels: readonly number[]): CourseDef["units"][number] {
   const ids = levelHandwritingByLevel.filter((l) => levels.includes(l.level)).flatMap((l) => l.batches.map((b) => b.topic.id));
   if (ids.length === 0) throw new Error(`no writing batches of levels ${levels.join(", ")}`);
-  return { title: t("Writing Characters", "写汉字"), modules: setModules(ids) };
+  // Level 1 first teaches the strokes its writing names.
+  const strokes = levels.includes(1) ? [{ title: t("Strokes", "笔画"), topics: STROKE_TOPICS }] : [];
+  return { title: t("Writing Characters", "写汉字"), modules: [...strokes, ...setModules(ids)] };
 }
 
 /** withLevelHand ends a level course with the unit of writing its characters. */

@@ -201,7 +201,8 @@ export const levelHandwritingByLevel: readonly { readonly level: number; readonl
         chars.map((c) => c.char),
         tasks,
         listed(chars),
-        [...(previous ? [previous] : []), ...reading],
+        // The first writing of level 1 follows the topics of strokes, whose names its explanations use.
+        [...(previous ? [previous] : ["strokes-order"]), ...reading],
         // The native writing courses write many of these characters too; this course takes other examples.
         nativeHandExamples,
       );
