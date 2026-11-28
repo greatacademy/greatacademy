@@ -348,6 +348,336 @@ export const EXPOSITORY_6 = `
 % 第一段说向日葵因为花盘“随着太阳转动”而得名，一般人也就以为它一直跟着太阳转。第二段用“其实”一转，说只有开花以前才转。“其实”表示下面说的是真实情况，纠正了一般人的看法。 | The first paragraph says the sunflower is named for turning with the sun, so most people think it always does. The second turns on “in fact”: only before flowering. “In fact” brings in the true state of things and corrects the common view.
 - 表示前面说的都是错的，向日葵从来都不跟着太阳转 ~broad
 - 没有什么作用 ~sense
+
+# 会搬家的沙丘
+沙丘是风把沙子堆积起来形成的小山。在沙漠里，沙丘不是一动不动的，它会慢慢地“搬家”。
+风吹过沙丘，迎风的一面，沙子被一粒一粒地吹起来，越过沙丘的顶，落到背风的一面。时间长了，迎风面的沙子越来越少，背风面的沙子越来越多，整个沙丘就向前移动了。有的沙丘一年能移动几十米，像一群慢慢爬行的骆驼。
+沙丘移动，会埋掉农田、道路和房屋。为了挡住沙丘，人们在沙漠边上种了很多树和草，还用草编成一个个方格铺在沙上，叫作“草方格”，让沙子不容易被风吹走。
+?1 “沙丘是风把沙子堆积起来形成的小山”用了什么说明方法？ | What method is “沙丘是风把沙子堆积起来形成的小山”?
+≈ 下定义 | 沙丘是风把沙子堆积起来形成的小山
+% “沙丘是风把沙子堆积起来形成的小山”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “沙丘是风把沙子堆积起来形成的小山” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?1 “有的沙丘一年能移动几十米”用了什么说明方法？有什么作用？ | What method is “有的沙丘一年能移动几十米”?
+≈ 列数字，说明沙丘移动得很快 | 有的沙丘一年能移动几十米
+% “有的沙丘一年能移动几十米”用确切的数字来说明，这种说明方法叫列数字。这样写，说明沙丘移动得很快。 | “有的沙丘一年能移动几十米” gives exact figures: that method is giving figures. Its effect: “说明沙丘移动得很快”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “像一群慢慢爬行的骆驼”用了什么说明方法？有什么作用？ | What method is “像一群慢慢爬行的骆驼”?
+≈ 打比方，写出沙丘移动缓慢、连成一片的样子 | 像一群慢慢爬行的骆驼
+% “像一群慢慢爬行的骆驼”把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，写出沙丘移动缓慢、连成一片的样子。 | “像一群慢慢爬行的骆驼” likens the thing explained to something familiar: that method is analogy. Its effect: “写出沙丘移动缓慢、连成一片的样子”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?2 “它会慢慢地‘搬家’”中的“搬家”为什么加引号？ | Why is 搬家 in quotation marks?
+≈ 沙丘不是真的搬家，指的是它在风的作用下向前移动 | 它会慢慢地“搬家” | 整个沙丘就向前移动了
+- 表示这是别人说的话 ~sense
+- 沙丘真的像人一样搬家 ~literal
+?2 第二段是按什么顺序说明沙丘移动的？ | In what order does paragraph two explain?
+≈ 按事情的前因后果，一步一步说明 | 风吹过沙丘，迎风的一面，沙子被一粒一粒地吹起来 | 时间长了 | 整个沙丘就向前移动了
+% 先写风把迎风面的沙子吹到背风面，再写时间长了两面沙子一少一多，最后说沙丘向前移动。前一步是后一步的原因，是逻辑顺序。 | First the wind carries sand over the crest, then over time one side thins and the other grows, and at last the dune moves: each step causes the next, a logical order.
+- 按空间的顺序，从上到下 ~sense
+- 按季节的顺序 ~sense
+?2 人们为什么要铺“草方格”？ | Why lay straw squares?
+= 让沙子不容易被风吹走，挡住沙丘 | 让沙子不容易被风吹走 | 为了挡住沙丘
+- 让沙漠里长出草来吃 ~unsaid
+- 为了好看 ~unsaid
+
+# 地球上的水
+地球上的水看起来很多，地球表面大约有十分之七被水覆盖着。可是，这些水里，海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右。
+淡水又分成几种：一大部分冻在南极、北极和高山上，变成了冰川；一部分藏在地下，叫作地下水；剩下的才是河流、湖泊里的水。真正方便人们取用的淡水，还不到全部水量的百分之一。
+如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺。所以，我们一定要节约用水。
+?1 “海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右”用了什么说明方法？有什么作用？ | What method is “海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右”?
+≈ 列数字，说明淡水非常少 | 海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右
+% “海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右”用确切的数字来说明，这种说明方法叫列数字。这样写，说明淡水非常少。 | “海水大约占了百分之九十七，我们能喝的淡水只有百分之三左右” gives exact figures: that method is giving figures. Its effect: “说明淡水非常少”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “淡水又分成几种”用了什么说明方法？ | What method is “淡水又分成几种”?
+≈ 分类别 | 淡水又分成几种
+% “淡水又分成几种”把事物分成几类，一类一类地说明，这种说明方法叫分类别。 | “淡水又分成几种” sorts things into kinds and explains them kind by kind: that method is classifying.
+- 列数字 ~nonumber
+- 打比方 ~nolikening
+?1 “如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺”用了什么说明方法？有什么作用？ | What method is “如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺”?
+≈ 打比方，让人一下子明白能用的淡水少得可怜 | 如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺
+% “如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺”把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，让人一下子明白能用的淡水少得可怜。 | “如果把地球上的水比作一大桶水，那么我们能用的淡水，只有一小勺” likens the thing explained to something familiar: that method is analogy. Its effect: “让人一下子明白能用的淡水少得可怜”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?2 “大约有十分之七”中的“大约”能不能去掉？为什么？ | Can 大约 be dropped?
+≈ 不能，水的面积只能算出个大概，“大约”说得更准确 | 地球表面大约有十分之七被水覆盖着
+% 地球上的水有多少，不可能量得一点不差，“大约”说明这是个大概的数。去掉了，就成了确定的数，反而说得不准确。 | No one can measure the water exactly; "about" marks a rough figure. Without it the figure would be fixed and less accurate.
+- 能，去掉以后句子更短 ~sense
+- 能，“大约”没有意思 ~sense
+?2 作者最后说“我们一定要节约用水”，是根据什么得出的？ | On what does the closing call rest?
+≈ 地球上能用的淡水非常少 | 真正方便人们取用的淡水，还不到全部水量的百分之一 | 只有一小勺
+- 海水不能喝 ~unsaid
+- 水费太贵了 ~unsaid
+?2 “还不到全部水量的百分之一”中的“还不到”有什么作用？ | What does 还不到 do?
+≈ 强调能用的淡水比百分之一还少，说得准确又有分量 | 还不到全部水量的百分之一
+% “还不到”说明能方便取用的淡水比百分之一还要少。有了这三个字，既说得准确，又让人更觉得淡水少。 | 还不到 says the usable fresh water is less even than one per cent: exact, and it makes the shortage felt.
+- 说明淡水正好是百分之一 ~opposite
+- 说明淡水很多 ~opposite
+
+# 蝙蝠的耳朵
+蝙蝠白天躲在山洞里睡觉，晚上才出来捉虫子吃。夜里那么黑，蝙蝠是怎样看清东西的呢？
+原来，蝙蝠不是用眼睛“看”，而是用耳朵“听”。它飞的时候，嘴里会发出一种声音，这种声音人的耳朵是听不见的，叫作超声波。超声波碰到前面的东西，就会弹回来，被蝙蝠的耳朵接住。蝙蝠根据弹回来的声音，就能知道前面有没有东西、离得有多远。
+科学家照着蝙蝠的这个本领，发明了雷达。飞机在夜里飞行，有了雷达，就像有了一双“千里眼”，能看清前面很远的地方。
+?1 “这种声音人的耳朵是听不见的，叫作超声波”用了什么说明方法？ | What method is “这种声音人的耳朵是听不见的，叫作超声波”?
+≈ 下定义 | 这种声音人的耳朵是听不见的，叫作超声波
+% “这种声音人的耳朵是听不见的，叫作超声波”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “这种声音人的耳朵是听不见的，叫作超声波” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?1 “就像有了一双“千里眼””用了什么说明方法？有什么作用？ | What method is “就像有了一双“千里眼””?
+≈ 打比方，写出雷达能发现很远处的东西 | 就像有了一双“千里眼”
+% “就像有了一双“千里眼””把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，写出雷达能发现很远处的东西。 | “就像有了一双“千里眼”” likens the thing explained to something familiar: that method is analogy. Its effect: “写出雷达能发现很远处的东西”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?1 文中讲雷达的发明，用了什么说明方法？有什么作用？ | What method is the radar passage, and to what end?
+≈ 举例子，说明人们向动物学习、发明了有用的东西 | 科学家照着蝙蝠的这个本领，发明了雷达
+% “科学家照着蝙蝠的这个本领，发明了雷达”举出具体的事例来说明，这种说明方法叫举例子。这样写，说明人们向动物学习、发明了有用的东西。 | “科学家照着蝙蝠的这个本领，发明了雷达” gives a concrete instance: that method is giving examples. Its effect: “说明人们向动物学习、发明了有用的东西”.
+- 打比方 ~nolikening
+- 列数字 ~nonumber
+?2 第一段最后用了一个问句，有什么作用？ | What does the question ending paragraph one do?
+≈ 提出问题，引起读者的兴趣，引出下文 | 蝙蝠是怎样看清东西的呢 | 原来，蝙蝠不是用眼睛“看”
+- 作者自己也不知道答案 ~sense
+- 说明蝙蝠的眼睛很好 ~opposite
+?2 “不是用眼睛‘看’，而是用耳朵‘听’”中的“看”“听”为什么加引号？ | Why are 看 and 听 in quotation marks?
+≈ 强调蝙蝠认路靠的是听声音，不是平常说的用眼睛看 | 不是用眼睛“看”，而是用耳朵“听” | 蝙蝠根据弹回来的声音
+- 表示蝙蝠会说话 ~literal
+- 表示引用别人的话 ~sense
+?2 雷达和蝙蝠有什么相同的地方？ | What do radar and bats share?
+≈ 都是靠发出去又弹回来的信号知道前面的东西 | 超声波碰到前面的东西，就会弹回来 | 科学家照着蝙蝠的这个本领，发明了雷达
+- 都是白天睡觉 ~unsaid
+- 都有翅膀 ~literal
+
+# 万里长城
+长城是古代中国为了防御外敌修筑的一道又高又长的城墙。它东起山海关，西到嘉峪关，弯弯曲曲有一万多里，所以又叫“万里长城”。
+长城大多修在高高的山上，城墙一般有七八米高，顶上很宽，能让五六匹马并排走。城墙上每隔一段就有一座方形的城台，叫作烽火台。古时候，敌人来了，守城的士兵就在烽火台上点起烟火，一座传一座，很快就能把消息传得很远。
+修长城的砖和石头，都是人用肩膀扛、用手抬上山的。长城凝结着古代劳动人民的血汗和智慧。
+?1 “它东起山海关，西到嘉峪关，弯弯曲曲有一万多里”用了什么说明方法？有什么作用？ | What method is “它东起山海关，西到嘉峪关，弯弯曲曲有一万多里”?
+≈ 列数字，说明长城非常长 | 它东起山海关，西到嘉峪关，弯弯曲曲有一万多里
+% “它东起山海关，西到嘉峪关，弯弯曲曲有一万多里”用确切的数字来说明，这种说明方法叫列数字。这样写，说明长城非常长。 | “它东起山海关，西到嘉峪关，弯弯曲曲有一万多里” gives exact figures: that method is giving figures. Its effect: “说明长城非常长”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “顶上很宽，能让五六匹马并排走”用了什么说明方法？有什么作用？ | What method is “顶上很宽，能让五六匹马并排走”?
+≈ 列数字，具体写出城墙顶上很宽 | 顶上很宽，能让五六匹马并排走
+% “顶上很宽，能让五六匹马并排走”用确切的数字来说明，这种说明方法叫列数字。这样写，具体写出城墙顶上很宽。 | “顶上很宽，能让五六匹马并排走” gives exact figures: that method is giving figures. Its effect: “具体写出城墙顶上很宽”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “长城是古代中国为了防御外敌修筑的一道又高又长的城墙”用了什么说明方法？ | What method is “长城是古代中国为了防御外敌修筑的一道又高又长的城墙”?
+≈ 下定义 | 长城是古代中国为了防御外敌修筑的一道又高又长的城墙
+% “长城是古代中国为了防御外敌修筑的一道又高又长的城墙”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “长城是古代中国为了防御外敌修筑的一道又高又长的城墙” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?2 烽火台有什么用？ | What were the beacon towers for?
+= 敌人来了，点起烟火，一座传一座，把消息传得很远 | 守城的士兵就在烽火台上点起烟火，一座传一座，很快就能把消息传得很远
+- 给士兵住的 ~unsaid
+- 用来看风景 ~unsaid
+?2 “一般有七八米高”中的“一般”能不能去掉？ | Can 一般 be dropped?
+≈ 不能，长城各段高低不同，“一般”说明大多数是这样，更准确 | 城墙一般有七八米高 | 长城大多修在高高的山上
+% 长城很长，各处城墙不会一样高。“一般”说的是大多数的情况，去掉了，就好像每一段都正好七八米高，说得不准确。 | So long a wall cannot be the same height everywhere; "generally" speaks of most of it. Without it every stretch would seem exactly seven or eight metres.
+- 能，去掉以后意思一样 ~sense
+- 能，长城都是七八米高 ~opposite
+?2 最后一段表达了作者怎样的感情？ | What feeling does the last paragraph carry?
+≈ 对古代劳动人民的敬佩 | 长城凝结着古代劳动人民的血汗和智慧 | 都是人用肩膀扛、用手抬上山的
+- 对修长城的不满 ~opposite
+- 觉得长城没有用 ~opposite
+
+# 潮汐
+到过海边的人都知道，海水每天都会涨上来，又退下去。白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐。
+潮汐是怎样产生的呢？主要是月亮的引力。月亮像一块大磁铁，吸引着地球上的海水，对着月亮的那一边，海水就被拉得鼓了起来，形成涨潮。地球在不停地转，海水也就一会儿涨、一会儿落，一天大约涨落两次。
+潮汐对人们的生活很有用。渔民根据潮汐出海打鱼；有的地方还利用潮水涨落的力量来发电。不过，在海边玩耍时，一定要了解潮汐的时间，免得被涨上来的海水困住。
+?1 “白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐”用了什么说明方法？ | What method is “白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐”?
+≈ 下定义 | 白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐
+% “白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “白天海水的涨落叫潮，晚上的叫汐，合起来叫潮汐” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?1 “月亮像一块大磁铁，吸引着地球上的海水”用了什么说明方法？有什么作用？ | What method is “月亮像一块大磁铁，吸引着地球上的海水”?
+≈ 打比方，把看不见的引力说得形象易懂 | 月亮像一块大磁铁，吸引着地球上的海水
+% “月亮像一块大磁铁，吸引着地球上的海水”把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，把看不见的引力说得形象易懂。 | “月亮像一块大磁铁，吸引着地球上的海水” likens the thing explained to something familiar: that method is analogy. Its effect: “把看不见的引力说得形象易懂”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?1 “一天大约涨落两次”用了什么说明方法？有什么作用？ | What method is “一天大约涨落两次”?
+≈ 列数字，准确说明潮汐涨落的次数 | 一天大约涨落两次
+% “一天大约涨落两次”用确切的数字来说明，这种说明方法叫列数字。这样写，准确说明潮汐涨落的次数。 | “一天大约涨落两次” gives exact figures: that method is giving figures. Its effect: “准确说明潮汐涨落的次数”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?2 第二段开头的问句有什么作用？ | What does the question opening paragraph two do?
+≈ 提出问题，引出下面对潮汐成因的说明 | 潮汐是怎样产生的呢 | 主要是月亮的引力
+- 作者不知道答案 ~sense
+- 说明潮汐很危险 ~unsaid
+?2 “主要是月亮的引力”中的“主要”能不能去掉？为什么？ | Can 主要 be dropped?
+≈ 不能，潮汐还有别的原因，“主要”说明月亮的引力是最重要的原因 | 主要是月亮的引力
+% “主要”说明月亮的引力是最重要的原因，但不是唯一的原因。去掉“主要”，就成了潮汐只是月亮引起的，说得不准确。 | "Mainly" marks the moon as the chief cause, not the only one; without it the sentence would claim too much.
+- 能，去掉以后意思不变 ~sense
+- 能，潮汐只和月亮有关 ~opposite
+?2 最后一段从哪几个方面说明潮汐和人们生活的关系？ | On what sides does the last paragraph touch?
+≈ 打鱼、发电，还要注意安全 | 渔民根据潮汐出海打鱼 | 有的地方还利用潮水涨落的力量来发电 | 一定要了解潮汐的时间
+- 只说了打鱼 ~unsaid
+- 说了潮汐怎样产生 ~sense
+
+# 骆驼为什么不怕渴
+骆驼被人们叫作“沙漠之舟”，它能在没有水的沙漠里走好几天。骆驼为什么这么耐渴呢？
+首先，骆驼一次能喝很多水，十几分钟就能喝下一百多升，差不多是一个人一个月喝的水。其次，骆驼很会省水，它不容易出汗，尿也很少，身体里的水不会白白跑掉。再次，骆驼的驼峰里存着很多脂肪，没有吃的时候，脂肪能变成身体需要的力气和一部分水。
+正是靠着这些本领，骆驼才能在又干又热的沙漠里生活，成为人们穿过沙漠的好帮手。
+?1 “十几分钟就能喝下一百多升”用了什么说明方法？有什么作用？ | What method is “十几分钟就能喝下一百多升”?
+≈ 列数字，说明骆驼一次能喝很多水 | 十几分钟就能喝下一百多升
+% “十几分钟就能喝下一百多升”用确切的数字来说明，这种说明方法叫列数字。这样写，说明骆驼一次能喝很多水。 | “十几分钟就能喝下一百多升” gives exact figures: that method is giving figures. Its effect: “说明骆驼一次能喝很多水”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “差不多是一个人一个月喝的水”用了什么说明方法？有什么作用？ | What method is “差不多是一个人一个月喝的水”?
+≈ 作比较，让人更清楚骆驼喝的水有多少 | 差不多是一个人一个月喝的水
+% “差不多是一个人一个月喝的水”拿两样东西放在一起比，这种说明方法叫作比较。这样写，让人更清楚骆驼喝的水有多少。 | “差不多是一个人一个月喝的水” sets two things side by side: that method is comparison. Its effect: “让人更清楚骆驼喝的水有多少”.
+- 下定义 ~nodefine
+- 举例子 ~noexample
+?1 “骆驼被人们叫作“沙漠之舟””用了什么说明方法？有什么作用？ | What method is “骆驼被人们叫作“沙漠之舟””?
+≈ 打比方，写出骆驼像船一样载人穿过沙漠 | 骆驼被人们叫作“沙漠之舟”
+% “骆驼被人们叫作“沙漠之舟””把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，写出骆驼像船一样载人穿过沙漠。 | “骆驼被人们叫作“沙漠之舟”” likens the thing explained to something familiar: that method is analogy. Its effect: “写出骆驼像船一样载人穿过沙漠”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?2 第二段用“首先”“其次”“再次”，有什么作用？ | What do 首先, 其次, 再次 do?
+≈ 把骆驼不怕渴的原因一条一条说清楚，条理清楚 | 首先，骆驼一次能喝很多水 | 其次，骆驼很会省水 | 再次，骆驼的驼峰里存着很多脂肪
+- 说明骆驼先喝水后吃饭 ~sense
+- 表示时间的先后 ~sense
+?2 驼峰里存的是什么？ | What is stored in the hump?
+= 脂肪 | 骆驼的驼峰里存着很多脂肪
+- 水 ~opposite
+- 沙子 ~unsaid
+?2 “差不多是一个人一个月喝的水”中的“差不多”能不能去掉？ | Can 差不多 be dropped?
+≈ 不能，这是估计的，“差不多”说得更准确 | 差不多是一个人一个月喝的水
+% 每个人一个月喝的水多少不一样，骆驼一次喝的也不会正好那么多。“差不多”说明这是大概的比较，去掉就说得太死了。 | People drink different amounts, and a camel's draught is not exact; "about" marks a rough comparison, and without it the claim is too exact.
+- 能，去掉更简单 ~sense
+- 能，意思一点没变 ~sense
+
+# 雨后的彩虹
+雨过天晴的时候，天空中有时会出现一道弯弯的彩虹，红、橙、黄、绿、青、蓝、紫七种颜色排得整整齐齐，像一座彩色的桥。
+彩虹是怎样形成的呢？太阳光看起来是白色的，其实是由七种颜色的光合在一起的。雨后，空气中飘着很多小水珠，阳光照进小水珠里，就被分开成七种颜色，再从水珠里射出来，我们就看到了彩虹。
+彩虹总是出现在太阳对面的天空。早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边。如果你想看彩虹，可以背对着太阳喷一口水雾，也许就能看到一道小小的彩虹。
+?1 “像一座彩色的桥”用了什么说明方法？有什么作用？ | What method is “像一座彩色的桥”?
+≈ 打比方，写出彩虹弯弯的、颜色多的样子 | 像一座彩色的桥
+% “像一座彩色的桥”把要说明的东西比作另一样常见的东西，说得形象，这种说明方法叫打比方。这样写，写出彩虹弯弯的、颜色多的样子。 | “像一座彩色的桥” likens the thing explained to something familiar: that method is analogy. Its effect: “写出彩虹弯弯的、颜色多的样子”.
+- 列数字 ~nonumber
+- 下定义 ~nodefine
+?1 “早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边”用了什么说明方法？有什么作用？ | What method is “早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边”?
+≈ 举例子，具体说明彩虹总在太阳对面 | 早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边
+% “早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边”举出具体的事例来说明，这种说明方法叫举例子。这样写，具体说明彩虹总在太阳对面。 | “早上太阳在东边，彩虹就在西边；傍晚太阳在西边，彩虹就在东边” gives a concrete instance: that method is giving examples. Its effect: “具体说明彩虹总在太阳对面”.
+- 打比方 ~nolikening
+- 列数字 ~nonumber
+?1 “红、橙、黄、绿、青、蓝、紫七种颜色”用了什么说明方法？有什么作用？ | What method is “红、橙、黄、绿、青、蓝、紫七种颜色”?
+≈ 列数字，准确说明彩虹的颜色 | 红、橙、黄、绿、青、蓝、紫七种颜色
+% “红、橙、黄、绿、青、蓝、紫七种颜色”用确切的数字来说明，这种说明方法叫列数字。这样写，准确说明彩虹的颜色。 | “红、橙、黄、绿、青、蓝、紫七种颜色” gives exact figures: that method is giving figures. Its effect: “准确说明彩虹的颜色”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?2 彩虹为什么常常在雨后出现？ | Why does a rainbow follow rain?
+≈ 雨后空气中有很多小水珠，阳光照进去被分成七种颜色 | 雨后，空气中飘着很多小水珠 | 就被分开成七种颜色
+- 下雨时天上会挂起彩色的桥 ~literal
+- 雨水是彩色的 ~unsaid
+?2 “有时会出现”中的“有时”能不能去掉？ | Can 有时 be dropped?
+≈ 不能，不是每次雨后都有彩虹，“有时”说得更准确 | 天空中有时会出现一道弯弯的彩虹
+% 雨后天晴不一定都能看到彩虹，要看太阳和水珠的位置。“有时”说明这种情况只是有时候才有，去掉了，就好像每次都会出现，说得不准确。 | Not every clearing shows a rainbow; "sometimes" says it happens only at times. Without it the sentence would claim it always does.
+- 能，雨后都有彩虹 ~opposite
+- 能，去掉意思一样 ~sense
+?2 第二段是按什么顺序说明的？ | In what order is paragraph two set out?
+≈ 按从原因到结果的逻辑顺序 | 太阳光看起来是白色的，其实是由七种颜色的光合在一起的 | 阳光照进小水珠里，就被分开成七种颜色 | 我们就看到了彩虹
+- 按空间顺序 ~sense
+- 按时间顺序，从早到晚 ~sense
+
+# 树叶为什么会变黄
+到了秋天，很多树的叶子会从绿色变成黄色，然后一片片落下来。这是为什么呢？
+树叶里有好几种颜色的东西，最多的是叶绿素，它是绿色的，所以春天和夏天的叶子是绿油油的。叶子里还有一种黄色的东西，叫叶黄素，因为叶绿素太多，把它“盖住”了，我们就看不出来。
+秋天，天气变冷，阳光变弱，叶绿素慢慢被破坏了，越来越少，叶黄素就露了出来，叶子也就变黄了。有的树叶里还有一种红色的东西，比如枫叶，所以到了秋天，枫树就变得一片火红。
+?1 “比如枫叶，所以到了秋天，枫树就变得一片火红”用了什么说明方法？有什么作用？ | What method is “比如枫叶，所以到了秋天，枫树就变得一片火红”?
+≈ 举例子，具体说明有的树叶会变红 | 比如枫叶，所以到了秋天，枫树就变得一片火红
+% “比如枫叶，所以到了秋天，枫树就变得一片火红”举出具体的事例来说明，这种说明方法叫举例子。这样写，具体说明有的树叶会变红。 | “比如枫叶，所以到了秋天，枫树就变得一片火红” gives a concrete instance: that method is giving examples. Its effect: “具体说明有的树叶会变红”.
+- 打比方 ~nolikening
+- 列数字 ~nonumber
+?1 “叶子里还有一种黄色的东西，叫叶黄素”用了什么说明方法？ | What method is “叶子里还有一种黄色的东西，叫叶黄素”?
+≈ 下定义 | 叶子里还有一种黄色的东西，叫叶黄素
+% “叶子里还有一种黄色的东西，叫叶黄素”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “叶子里还有一种黄色的东西，叫叶黄素” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?1 第二、三段分别讲叶绿素、叶黄素和红色的东西，用了什么说明方法？ | What method takes the colours one by one?
+≈ 分类别 | 树叶里有好几种颜色的东西
+% “树叶里有好几种颜色的东西”把事物分成几类，一类一类地说明，这种说明方法叫分类别。 | “树叶里有好几种颜色的东西” sorts things into kinds and explains them kind by kind: that method is classifying.
+- 列数字 ~nonumber
+- 打比方 ~nolikening
+?2 “把它‘盖住’了”中的“盖住”为什么加引号？ | Why is 盖住 in quotation marks?
+≈ 不是真的用东西盖住，是说叶绿素太多，让人看不出黄色 | 因为叶绿素太多，把它“盖住”了，我们就看不出来
+% 叶子里并没有真的东西盖在上面，是绿色的叶绿素太多，黄色显不出来，好像被盖住了一样，所以“盖住”加了引号。 | Nothing really covers the leaf; the green is so plentiful the yellow cannot show, as if covered, so the word is quoted.
+- 叶子上盖着一块布 ~literal
+- 表示引用别人的话 ~sense
+?2 秋天叶子为什么变黄？ | Why do leaves yellow in autumn?
+= 叶绿素被破坏，越来越少，叶黄素露了出来 | 叶绿素慢慢被破坏了，越来越少，叶黄素就露了出来
+- 秋天的阳光是黄色的 ~unsaid
+- 叶子被冻坏了 ~unsaid
+?2 春天和夏天的叶子为什么是绿的？ | Why are leaves green in spring and summer?
+= 叶子里最多的是绿色的叶绿素 | 最多的是叶绿素，它是绿色的，所以春天和夏天的叶子是绿油油的
+- 叶子里只有叶绿素 ~opposite
+- 雨水把叶子染绿了 ~unsaid
+
+# 蚕丝和丝绸
+丝绸是用蚕丝织成的布，又轻又软，又有光泽。中国是世界上最早养蚕、织丝绸的国家，已经有五千多年的历史了。
+一个蚕茧上的丝，是一根连着的长丝，拉开来有一千多米长，比十个足球场连起来还长。人们把蚕茧放在热水里煮一煮，找到丝头，就能把丝一圈一圈地抽出来。几根丝合在一起，才能织成布。
+很早以前，中国的丝绸就被商人用骆驼运到很远的西方，那条路被后人叫作“丝绸之路”。直到今天，丝绸还是中国很有名的东西。
+?1 “丝绸是用蚕丝织成的布”用了什么说明方法？ | What method is “丝绸是用蚕丝织成的布”?
+≈ 下定义 | 丝绸是用蚕丝织成的布
+% “丝绸是用蚕丝织成的布”用简明的话说清楚它是什么，这种说明方法叫下定义。 | “丝绸是用蚕丝织成的布” says plainly what the thing is: that method is defining.
+- 举例子 ~noexample
+- 作比较 ~nocompare
+?1 “拉开来有一千多米长”用了什么说明方法？有什么作用？ | What method is “拉开来有一千多米长”?
+≈ 列数字，说明一个茧上的丝非常长 | 拉开来有一千多米长
+% “拉开来有一千多米长”用确切的数字来说明，这种说明方法叫列数字。这样写，说明一个茧上的丝非常长。 | “拉开来有一千多米长” gives exact figures: that method is giving figures. Its effect: “说明一个茧上的丝非常长”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?1 “比十个足球场连起来还长”用了什么说明方法？有什么作用？ | What method is “比十个足球场连起来还长”?
+≈ 作比较，让人更具体地感受到丝有多长 | 比十个足球场连起来还长
+% “比十个足球场连起来还长”拿两样东西放在一起比，这种说明方法叫作比较。这样写，让人更具体地感受到丝有多长。 | “比十个足球场连起来还长” sets two things side by side: that method is comparison. Its effect: “让人更具体地感受到丝有多长”.
+- 下定义 ~nodefine
+- 举例子 ~noexample
+?2 第二段是按什么顺序说明怎样抽丝的？ | In what order is the reeling told?
+≈ 按做事的先后顺序 | 人们把蚕茧放在热水里煮一煮，找到丝头，就能把丝一圈一圈地抽出来 | 几根丝合在一起，才能织成布
+% 先把茧放在热水里煮，再找到丝头抽丝，最后几根丝合在一起织布，一步接一步，是按做事的先后来写的。 | First boil the cocoon, then find the end and reel, then twist strands to weave: step by step, the order of doing.
+- 按空间的顺序 ~sense
+- 按从结果到原因的顺序 ~sense
+?2 “丝绸之路”这个名字是怎样来的？ | Where does the name Silk Road come from?
+= 中国的丝绸被商人运到很远的西方，那条路就这样被叫了 | 中国的丝绸就被商人用骆驼运到很远的西方，那条路被后人叫作“丝绸之路”
+- 那条路是用丝绸铺的 ~literal
+- 路上种满了桑树 ~unsaid
+?2 “已经有五千多年的历史了”说明了什么？ | What does "over five thousand years" show?
+≈ 中国养蚕织丝的历史非常长 | 中国是世界上最早养蚕、织丝绸的国家，已经有五千多年的历史了
+% 五千多年是很长很长的时间，又说中国是最早养蚕、织丝绸的国家，可见这门手艺在中国历史非常长。 | Five thousand years is a very long time, and China was first: the craft is very old there.
+- 丝绸很容易坏 ~unsaid
+- 中国人五千年前才开始养蚕 ~sense
+
+# 会过冬的动物
+冬天到了，天气很冷，吃的东西也少了。动物们各有各的过冬办法。
+有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方，第二年春天再飞回来。有的动物冬眠。青蛙、蛇钻进土里，熊躲进树洞，一睡就是好几个月，不吃也不动。有的动物储存食物。松鼠秋天把松子一颗一颗藏起来，冬天就靠这些过日子；蚂蚁也会把吃的搬进洞里。还有的动物换上厚厚的“冬衣”，像北方的兔子，冬天会长出又密又白的毛，既暖和，又能和雪地的颜色一样，不容易被发现。
+你看，动物们过冬的本领真大呀！
+?1 “有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方”用了什么说明方法？有什么作用？ | What method is “有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方”?
+≈ 举例子，具体说明搬家这种过冬办法 | 有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方
+% “有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方”举出具体的事例来说明，这种说明方法叫举例子。这样写，具体说明搬家这种过冬办法。 | “有的动物搬家。燕子、大雁每年秋天都飞到温暖的南方” gives a concrete instance: that method is giving examples. Its effect: “具体说明搬家这种过冬办法”.
+- 打比方 ~nolikening
+- 列数字 ~nonumber
+?1 第二段把动物过冬的办法分成搬家、冬眠、储存食物、换毛几种来说，用了什么说明方法？ | What method takes the ways in turn?
+≈ 分类别 | 动物们各有各的过冬办法
+% “动物们各有各的过冬办法”把事物分成几类，一类一类地说明，这种说明方法叫分类别。 | “动物们各有各的过冬办法” sorts things into kinds and explains them kind by kind: that method is classifying.
+- 列数字 ~nonumber
+- 打比方 ~nolikening
+?1 “一睡就是好几个月”用了什么说明方法？有什么作用？ | What method is “一睡就是好几个月”?
+≈ 列数字，说明冬眠的时间很长 | 一睡就是好几个月
+% “一睡就是好几个月”用确切的数字来说明，这种说明方法叫列数字。这样写，说明冬眠的时间很长。 | “一睡就是好几个月” gives exact figures: that method is giving figures. Its effect: “说明冬眠的时间很长”.
+- 打比方 ~nolikening
+- 分类别 ~nokinds
+?2 “冬衣”为什么加引号？ | Why is 冬衣 in quotation marks?
+≈ 不是真的衣服，是指冬天长出来的厚毛 | 还有的动物换上厚厚的“冬衣” | 冬天会长出又密又白的毛
+- 动物真的穿衣服 ~literal
+- 表示引用别人的话 ~sense
+?2 北方的兔子冬天长白毛，有什么好处？ | What does white winter fur do for the hare?
+= 既暖和，又和雪地一样的颜色，不容易被发现 | 既暖和，又能和雪地的颜色一样，不容易被发现
+- 让兔子更好看 ~unsaid
+- 让兔子跑得更快 ~unsaid
+?2 最后一句在文中有什么作用？ | What does the last sentence do?
+≈ 总结全文，表达对动物本领的赞叹 | 你看，动物们过冬的本领真大呀 | 动物们各有各的过冬办法
+- 开始介绍新的动物 ~sense
+- 说明冬天很冷 ~narrow
 `;
 
 /** NON_CONTINUOUS_6 are the texts of reading-6-non-continuous: instructions, charts and maps, read and put to use. */
@@ -677,6 +1007,343 @@ export const NON_CONTINUOUS_6 = `
 = 暂停借书一个月 | 超过期限不还，暂停借书一个月
 - 照价赔偿 ~other
 - 没有什么关系，以后注意就行了 ~opposite
+
+# 游泳馆开放须知
+【开放时间】周二至周日 下午2:00—晚上8:00，周一闭馆清洁。
+【票价】成人每次30元；1.4米以下儿童每次15元；1.2米以下儿童必须由大人陪同。
+【注意事项】1. 下水前先洗澡。2. 必须戴泳帽。3. 吃饱饭后一小时内不要下水。4. 不会游泳的人只能在浅水区活动。
+?1 游泳馆哪一天不开放？ | Which day is it shut?
+= 周一 | 周一闭馆清洁
+- 周日 ~changed
+- 周二 ~changed
+?1 游泳馆每天几点开门？ | When does it open?
+= 下午2:00 | 周二至周日 下午2:00—晚上8:00
+- 晚上8:00 ~changed
+- 早上8:00 ~changed
+?1 下水以前要先做什么？ | What comes before going in?
+= 先洗澡 | 下水前先洗澡
+- 先吃饱饭 ~opposite
+- 先摘下泳帽 ~opposite
+?2 爸爸带着身高1.3米的小东去游泳，一共要花多少钱？ | Dad and a 1.3 m child: how much?
+≈ 45元 | 成人每次30元 | 1.4米以下儿童每次15元
+% 爸爸是成人，每次30元；小东1.3米，在1.4米以下，每次15元。30+15=45元。 | Dad pays 30 as an adult; the child, under 1.4 m, pays 15. 30 + 15 = 45.
+- 60元 ~figure
+- 30元 ~figure
+?2 小红中午十二点刚吃完饭，她最早几点可以下水？ | Lunch ends at noon. When can she swim?
+≈ 下午2:00 | 吃饱饭后一小时内不要下水 | 下午2:00—晚上8:00
+% 吃饱饭后一小时内不要下水，十二点吃完，下午一点以后才可以下水；可游泳馆下午2:00才开门，所以她最早下午2:00下水。 | No swimming within an hour of a meal makes it after one o'clock, but the pool opens only at two, so two is the earliest.
+- 中午十二点 ~opposite
+- 下午1:00 ~part
+?2 小明不会游泳，他应该在哪里活动？ | Xiaoming cannot swim. Where may he go?
+= 浅水区 | 不会游泳的人只能在浅水区活动
+- 深水区 ~opposite
+- 哪里都可以 ~opposite
+
+# 六年级一班同学每天睡觉时间
+班里调查了40名同学每天晚上睡觉的时间，结果如下：
+不到8小时：6人
+8到9小时：14人
+9到10小时：16人
+10小时以上：4人
+医生说：小学生每天最好睡9到10小时。
+?1 睡9到10小时的有多少人？ | How many sleep nine to ten hours?
+= 16人 | 9到10小时：16人
+- 14人 ~figure
+- 4人 ~figure
+?1 一共调查了多少名同学？ | How many were asked?
+= 40名 | 班里调查了40名同学
+- 16名 ~figure
+- 30名 ~figure
+?1 医生说小学生每天最好睡多久？ | How long should a pupil sleep?
+= 9到10小时 | 小学生每天最好睡9到10小时
+- 8小时以下 ~opposite
+- 10小时以上 ~changed
+?2 睡不到9小时的同学一共有多少人？ | How many sleep under nine hours?
+≈ 20人 | 不到8小时：6人 | 8到9小时：14人
+% 睡不到9小时的包括“不到8小时”的6人和“8到9小时”的14人，6+14=20人。 | Under nine hours takes in the 6 below eight and the 14 at eight to nine: 6 + 14 = 20.
+- 6人 ~part
+- 14人 ~part
+?2 下面哪种说法是对的？ | Which is right?
+≈ 有一半同学睡得不够 | 不到8小时：6人 | 8到9小时：14人 | 班里调查了40名同学
+% 睡不够9小时的有6+14=20人，40人的一半正好是20人，所以有一半同学睡得不够。 | Those short of nine hours number 6 + 14 = 20, exactly half of 40.
+- 大多数同学都睡够了 ~figure
+- 没有人睡10小时以上 ~figure
+?2 根据这份调查，老师最应该提醒同学们什么？ | What should the teacher urge?
+≈ 早点睡觉，保证睡够9到10小时 | 小学生每天最好睡9到10小时 | 不到8小时：6人 | 8到9小时：14人
+% 医生说最好睡9到10小时，可班里有20人睡不到9小时，所以老师最应该提醒大家早点睡，睡够时间。 | The doctor's figure is nine to ten hours, yet 20 fall short, so the teacher should urge earlier bedtimes.
+- 少睡一点，多做作业 ~opposite
+- 每天睡12小时以上 ~figure
+
+# 电动车充电注意事项
+1. 不要把电动车推进楼道或家里充电。
+2. 充电时间一般为6到8小时，充满后要及时拔下插头。
+3. 不要在雨天把车停在外面充电。
+4. 充电时如果闻到焦味，要马上断电，离开车子。
+5. 要使用原装的充电器。
+?1 充电一般要多长时间？ | How long does charging take?
+= 6到8小时 | 充电时间一般为6到8小时
+- 1到2小时 ~figure
+- 10小时以上 ~figure
+?1 充电要用什么充电器？ | Which charger?
+= 原装的充电器 | 要使用原装的充电器
+- 什么充电器都行 ~opposite
+- 别人家的充电器 ~opposite
+?1 充满电以后应该怎么做？ | What when it is full?
+= 及时拔下插头 | 充满后要及时拔下插头
+- 一直插着，第二天再拔 ~opposite
+- 再多充几个小时 ~opposite
+?2 王叔叔想晚上把电动车推进客厅充电，这样做对吗？ | May it charge in the living room?
+= 不对，不要把电动车推进家里充电 | 不要把电动车推进楼道或家里充电
+- 对，客厅里更安全 ~opposite
+- 对，只要关上门就行 ~unsaid
+?2 充电时闻到了焦味，应该怎么做？ | A burning smell while charging?
+= 马上断电，离开车子 | 要马上断电，离开车子
+- 用水去浇 ~unsaid
+- 不用管它，继续充 ~opposite
+?2 下雨天，哪种做法是对的？ | Which is right on a rainy day?
+≈ 不在外面充电 | 不要在雨天把车停在外面充电
+% 须知说不要在雨天把车停在外面充电。雨天在外面充电不安全，所以应该不在外面充电。 | The notice forbids charging outside in the rain, so do not.
+- 把车停在雨里充电 ~opposite
+- 把车推进楼道充电 ~opposite
+
+# 少年宫课程表
+【周六上午】书法班 8:30—10:00，二楼201教室；舞蹈班 9:00—10:30，三楼排练厅。
+【周六下午】绘画班 2:00—3:30，二楼202教室；围棋班 2:30—4:00，一楼活动室。
+【周日上午】合唱班 9:00—10:30，三楼排练厅。
+每班每学期学费500元，同时报两个班的，每个班少收50元。
+?1 围棋班在哪里上课？ | Where is chess taught?
+= 一楼活动室 | 围棋班 2:30—4:00，一楼活动室
+- 二楼202教室 ~changed
+- 三楼排练厅 ~changed
+?1 合唱班什么时候上课？ | When is choir?
+= 周日上午9:00—10:30 | 合唱班 9:00—10:30
+- 周六上午 ~changed
+- 周日下午 ~changed
+?1 一个班一学期学费多少钱？ | What does one class cost?
+= 500元 | 每班每学期学费500元
+- 450元 ~figure
+- 50元 ~figure
+?2 小美想同时报书法班和舞蹈班，行不行？为什么？ | Calligraphy and dance together?
+≈ 不行，两个班上课时间有重叠 | 书法班 8:30—10:00 | 舞蹈班 9:00—10:30
+% 书法班到10:00才下课，舞蹈班9:00就开始了，9:00到10:00两个班同时在上，所以不能都报。 | Calligraphy runs to ten and dance starts at nine; the hour overlaps.
+- 行，都在周六上午 ~sense
+- 行，都在二楼 ~changed
+?2 小亮报了绘画班和合唱班，一共要交多少学费？ | Painting and choir: what fee?
+≈ 900元 | 每班每学期学费500元 | 同时报两个班的，每个班少收50元
+% 报两个班，每个班少收50元，每班是500-50=450元，两个班是450×2=900元。 | Two classes take 50 off each: 450 a class, 900 in all.
+- 1000元 ~figure
+- 950元 ~part
+?2 哪两个班在同一个地方上课？ | Which two share a room?
+≈ 舞蹈班和合唱班 | 舞蹈班 9:00—10:30，三楼排练厅 | 合唱班 9:00—10:30，三楼排练厅
+% 舞蹈班在三楼排练厅，合唱班也在三楼排练厅，所以这两个班在同一个地方。 | Dance and choir are both in the third-floor hall.
+- 书法班和绘画班 ~changed
+- 围棋班和书法班 ~changed
+
+# 小区垃圾分类指南
+【可回收物】蓝色桶：废纸、塑料瓶、旧衣服、易拉罐。
+【有害垃圾】红色桶：废电池、过期药品、用完的灯管。
+【厨余垃圾】绿色桶：剩饭剩菜、果皮、菜叶。
+【其他垃圾】灰色桶：用过的纸巾、烟头、陶瓷碎片。
+投放时间：每天早上7:00—9:00，晚上6:00—8:00。
+?1 废电池应该放进什么颜色的桶？ | Which bin for old batteries?
+= 红色桶 | 红色桶：废电池
+- 蓝色桶 ~changed
+- 绿色桶 ~changed
+?1 晚上几点可以投放垃圾？ | When in the evening?
+= 6:00—8:00 | 晚上6:00—8:00
+- 9:00—10:00 ~changed
+- 7:00—9:00 ~changed
+?1 果皮属于哪一类垃圾？ | What kind is fruit peel?
+= 厨余垃圾 | 绿色桶：剩饭剩菜、果皮、菜叶
+- 可回收物 ~changed
+- 有害垃圾 ~changed
+?2 奶奶吃完药，药盒里还剩几片过期的药，应该放进哪个桶？ | Expired pills: which bin?
+= 红色桶 | 红色桶：废电池、过期药品
+- 绿色桶 ~changed
+- 灰色桶 ~changed
+?2 妈妈中午十二点想去倒垃圾，可以吗？ | May Mother take it out at noon?
+≈ 不可以，中午不在投放时间里 | 每天早上7:00—9:00，晚上6:00—8:00
+% 投放时间只有早上7:00到9:00、晚上6:00到8:00，中午十二点不在这两段时间里，所以不可以。 | Bins open only seven to nine and six to eight; noon is neither.
+- 可以，什么时间都行 ~opposite
+- 可以，只要放对桶 ~unsaid
+?2 喝完的塑料瓶和用过的纸巾，应该怎样放？ | A bottle and a used tissue?
+≈ 塑料瓶放蓝色桶，纸巾放灰色桶 | 蓝色桶：废纸、塑料瓶 | 灰色桶：用过的纸巾
+% 塑料瓶是可回收物，放蓝色桶；用过的纸巾是其他垃圾，放灰色桶。两样东西要分开放。 | The bottle is recyclable, blue; the used tissue is other waste, grey.
+- 都放蓝色桶 ~part
+- 都放绿色桶 ~changed
+
+# 某地一周天气预报
+星期一：晴，15到25度，南风2级
+星期二：多云，14到23度，南风3级
+星期三：小雨，12到18度，北风3级
+星期四：中雨，10到15度，北风4级
+星期五：阴，11到17度，北风2级
+星期六：晴，13到22度，南风2级
+星期日：晴，15到24度，南风1级
+?1 星期三的天气怎样？ | What is Wednesday's weather?
+= 小雨，12到18度 | 星期三：小雨，12到18度
+- 晴，15到25度 ~changed
+- 中雨，10到15度 ~changed
+?1 这一周哪一天最冷？ | Which day is coldest?
+≈ 星期四 | 星期四：中雨，10到15度
+% 比一比每天的最低温度：星期四是10度，比其他几天都低，最高也只有15度，所以星期四最冷。 | Thursday's low of 10 is the lowest of the week, its high only 15.
+- 星期一 ~figure
+- 星期日 ~figure
+?1 星期日刮什么风？ | What wind on Sunday?
+= 南风1级 | 南风1级
+- 北风4级 ~changed
+- 北风2级 ~changed
+?2 学校想选一天去春游，最好选哪天？ | Which day for an outing?
+≈ 星期六或星期日 | 星期六：晴，13到22度 | 星期日：晴，15到24度 | 星期一：晴，15到25度
+% 春游要选晴天，又不能耽误上课。星期一也是晴天，但要上课；星期六、星期日是晴天，风也小，最适合。 | An outing needs a fine day off school: Monday is fine but a school day; the weekend is fine and calm.
+- 星期四 ~opposite
+- 星期三 ~opposite
+?2 下面哪种说法是对的？ | Which is right?
+≈ 星期三和星期四都要带伞 | 星期三：小雨 | 星期四：中雨
+% 星期三有小雨，星期四有中雨，两天都下雨，出门都要带伞。 | Wednesday has light and Thursday moderate rain: both need umbrellas.
+- 一周都是晴天 ~figure
+- 星期五要下大雨 ~changed
+?2 从星期二到星期四，天气有什么变化？ | How does the weather change, Tuesday to Thursday?
+≈ 由多云变成下雨，雨越来越大，温度越来越低 | 星期二：多云，14到23度 | 星期三：小雨，12到18度 | 星期四：中雨，10到15度
+% 星期二多云，星期三小雨，星期四中雨，雨越下越大；最高温度从23度降到18度、15度，越来越冷。 | Cloud gives way to light, then moderate rain; the high falls from 23 to 18 to 15.
+- 越来越热 ~opposite
+- 天气一直没变 ~opposite
+
+# 自行车租用说明
+1. 扫码开锁，每次骑行前半小时1元，以后每半小时加收1元。
+2. 一天之内骑行超过6小时，按10元收费。
+3. 还车时要停在白线框里，否则加收5元。
+4. 12岁以下的儿童不能租用。
+?1 骑行半小时要多少钱？ | What for half an hour?
+= 1元 | 每次骑行前半小时1元
+- 2元 ~figure
+- 5元 ~figure
+?1 还车时要停在哪里？ | Where must it be left?
+= 白线框里 | 还车时要停在白线框里
+- 路边哪里都行 ~opposite
+- 家门口 ~unsaid
+?1 多少岁以下的儿童不能租用？ | Under what age may one not hire?
+= 12岁 | 12岁以下的儿童不能租用
+- 10岁 ~figure
+- 6岁 ~figure
+?2 李阿姨骑了一个半小时，停在白线框里，要付多少钱？ | An hour and a half, parked right?
+≈ 3元 | 每次骑行前半小时1元，以后每半小时加收1元
+% 一个半小时是三个半小时。前半小时1元，后面两个半小时各加收1元，1+1+1=3元。 | Ninety minutes is three halves: 1 for the first and 1 each for two more, 3 in all.
+- 1元 ~part
+- 10元 ~figure
+?2 张叔叔一天骑了8小时，要付多少钱？ | Eight hours in a day?
+≈ 10元 | 一天之内骑行超过6小时，按10元收费
+% 一天骑行超过6小时，按10元收费。张叔叔骑了8小时，超过了6小时，所以付10元。 | Over six hours in a day is charged 10; eight hours is over six.
+- 16元 ~figure
+- 8元 ~figure
+?2 十岁的小军想自己租一辆车骑，可以吗？ | May ten-year-old Xiaojun hire one?
+≈ 不可以，12岁以下的儿童不能租用 | 12岁以下的儿童不能租用
+% 说明里写着12岁以下的儿童不能租用，小军十岁，不到12岁，所以不能租。 | Under twelve may not hire, and ten is under twelve.
+- 可以，扫码就行 ~opposite
+- 可以，只要停在白线框里 ~unsaid
+
+# 学校图书角一周借书情况
+星期一：故事书12本，科普书5本
+星期二：故事书10本，科普书8本
+星期三：故事书8本，科普书12本
+星期四：故事书15本，科普书6本
+星期五：故事书9本，科普书9本
+?1 星期四借出的故事书有多少本？ | How many story books on Thursday?
+= 15本 | 星期四：故事书15本
+- 6本 ~figure
+- 12本 ~figure
+?1 哪一天借出的科普书最多？ | Which day lent most science books?
+≈ 星期三 | 星期三：故事书8本，科普书12本
+% 比一比每天借出的科普书：星期一5本，星期二8本，星期三12本，星期四6本，星期五9本，星期三最多。 | Science books: 5, 8, 12, 6, 9; Wednesday's 12 is most.
+- 星期五 ~figure
+- 星期一 ~figure
+?1 星期五借出的两种书一样多吗？ | Were Friday's two kinds equal?
+= 一样多，都是9本 | 星期五：故事书9本，科普书9本
+- 故事书多 ~figure
+- 科普书多 ~figure
+?2 星期二一共借出了多少本书？ | How many books on Tuesday?
+≈ 18本 | 星期二：故事书10本，科普书8本
+% 星期二借出故事书10本、科普书8本，10+8=18本。 | Ten story and eight science books: 18.
+- 10本 ~part
+- 8本 ~part
+?2 这一周借出的故事书一共多少本？ | Story books for the week?
+≈ 54本 | 星期一：故事书12本 | 星期二：故事书10本 | 星期三：故事书8本 | 星期四：故事书15本 | 星期五：故事书9本
+% 把五天的故事书加起来：12+10+8+15+9=54本。 | Add the five days: 12 + 10 + 8 + 15 + 9 = 54.
+- 40本 ~figure
+- 15本 ~part
+?2 图书角要多买一些书，根据这一周的情况，应该多买哪种书？ | Which kind to buy more of?
+≈ 故事书，这一周借出的故事书比科普书多 | 星期一：故事书12本，科普书5本 | 星期四：故事书15本，科普书6本
+% 一周借出故事书54本，科普书5+8+12+6+9=40本，故事书借得更多，说明大家更爱看，所以应该多买故事书。 | Story books 54 against science 40: story books are borrowed more.
+- 科普书，每天都借得比故事书多 ~figure
+- 两种都不用买 ~unsaid
+
+# 火车时刻表
+车次 出发 到达 时长 票价
+G101 7:00 9:30 2小时30分 150元
+G105 9:20 12:10 2小时50分 150元
+K211 8:00 15:00 7小时 60元
+G109 13:00 15:20 2小时20分 150元
+?1 K211几点到达？ | When does the K211 arrive?
+= 15:00 | K211 8:00 15:00
+- 8:00 ~changed
+- 12:10 ~changed
+?1 哪一趟车的票价最便宜？ | Which is cheapest?
+= K211 | K211 8:00 15:00 7小时 60元
+- G101 ~figure
+- G109 ~figure
+?1 G105路上要多长时间？ | How long is the G105?
+= 2小时50分 | G105 9:20 12:10 2小时50分
+- 2小时30分 ~figure
+- 7小时 ~figure
+?2 王叔叔要在中午12点以前赶到，又想尽量晚一点出发，应该坐哪一趟？ | Arrive by noon but leave late?
+≈ G101 | G101 7:00 9:30 | G105 9:20 12:10
+% 中午12点以前到达的只有G101，9:30就到了；G105要12:10才到，晚了；K211要15:00才到。所以只能坐G101。 | Only the G101 is in before noon; the G105 arrives at 12:10 and the K211 at 15:00.
+- G105 ~figure
+- K211 ~figure
+?2 一家三口坐K211，比坐G101一共能省多少钱？ | Three on the K211 instead of the G101?
+≈ 270元 | G101 7:00 9:30 2小时30分 150元 | K211 8:00 15:00 7小时 60元
+% 每张票省150-60=90元，三个人省90×3=270元。 | Each ticket saves 150 − 60 = 90; three save 270.
+- 90元 ~part
+- 450元 ~figure
+?2 哪一趟车路上用的时间最短？ | Which is quickest?
+≈ G109 | G109 13:00 15:20 2小时20分 | G101 7:00 9:30 2小时30分
+% 比一比时长：G101 2小时30分，G105 2小时50分，K211 7小时，G109 2小时20分，G109最短。 | Times: 2:30, 2:50, 7:00, 2:20; the G109 is quickest.
+- G101 ~figure
+- K211 ~opposite
+
+# 洗衣机使用方法
+1. 把衣服放进洗衣机，不要超过5公斤。
+2. 加入适量洗衣粉。
+3. 选择洗衣方式：“标准”约60分钟，“快洗”约20分钟，“轻柔”适合毛衣和丝绸衣服，约40分钟。
+4. 按下“开始”键。
+5. 洗完以后，及时把衣服拿出来晾干。
+注意：深色和浅色的衣服最好分开洗。
+?1 衣服最多可以放多少？ | What is the most clothing?
+= 5公斤 | 不要超过5公斤
+- 10公斤 ~figure
+- 2公斤 ~figure
+?1 “快洗”大约要多长时间？ | How long is a quick wash?
+= 约20分钟 | “快洗”约20分钟
+- 约60分钟 ~figure
+- 约40分钟 ~figure
+?1 加了洗衣粉以后，下一步做什么？ | After the powder, what next?
+≈ 选择洗衣方式 | 2. 加入适量洗衣粉。 | 3. 选择洗衣方式
+% 第2步是加洗衣粉，第3步是选择洗衣方式，所以加了洗衣粉以后，接着要选择洗衣方式。 | Step 2 adds powder; step 3 chooses the setting.
+- 按下“开始”键 ~changed
+- 把衣服拿出来晾干 ~changed
+?2 妈妈要洗一件毛衣，应该选哪种方式？ | Which setting for a jumper?
+= 轻柔 | “轻柔”适合毛衣和丝绸衣服
+- 标准 ~changed
+- 快洗 ~changed
+?2 小华把白衬衫和黑裤子放在一起洗，这样做好不好？ | A white shirt and black trousers together?
+≈ 不好，深色和浅色的衣服最好分开洗 | 深色和浅色的衣服最好分开洗
+% 说明书提醒深色和浅色的衣服最好分开洗。白衬衫是浅色，黑裤子是深色，放在一起洗不好。 | The leaflet says to wash dark and light apart; white is light, black dark.
+- 好，一起洗更省事 ~opposite
+- 好，只要选“快洗” ~unsaid
+?2 洗完衣服以后应该怎么做？ | What after washing?
+= 及时把衣服拿出来晾干 | 洗完以后，及时把衣服拿出来晾干
+- 让衣服在洗衣机里放一夜 ~opposite
+- 再洗一遍 ~unsaid
 `;
 
 /** BROWSING_6 are the sets of short sources of reading-6-browsing: what to gather from them for a purpose, and which of them serves it. */
@@ -1033,4 +1700,355 @@ export const BROWSING_6 = `
 % 资料五是真的，海豚表演也很吸引人，可海洋馆门票八十元，超过了每人三十元的要求。海豚再好看，也改变不了票价太贵，所以对这次选择帮助不大。 | Source 5 is true and the dolphin is appealing, but the aquarium's eighty-yuan ticket breaks the thirty-yuan rule. However good the dolphin, it does not change the price, so it does little for the choice.
 - 海豚其实不会表演，资料五说的不是真的 ~opposite
 - 资料五是错的 ~opposite
+
+# 为“爱护眼睛”准备发言
+任务：小亮要在班会上发言，题目是“爱护我们的眼睛”。
+资料一：看书写字时，眼睛离书本要有一尺远。
+资料二：连续看屏幕半小时，最好休息一下，向远处看一看。
+资料三：我国近视的中小学生越来越多，有的班里一半以上的同学戴上了眼镜。
+资料四：眼镜最早是在七百多年前出现的。
+资料五：做眼保健操，可以让眼睛放松。
+?1 哪条资料说明了近视问题很严重？ | Which shows how serious it is?
+≈ 资料三 | 我国近视的中小学生越来越多，有的班里一半以上的同学戴上了眼镜
+% 资料三说近视的中小学生越来越多，有的班一半以上的人戴眼镜，人数多、还在增加，说明问题很严重。 | Source 3 gives rising numbers, over half a class in glasses: the problem is serious.
+- 资料一 ~other
+- 资料四 ~other
+?1 资料二说看屏幕多久要休息一下？ | After how long at a screen?
+= 半小时 | 连续看屏幕半小时，最好休息一下
+- 一小时 ~figure
+- 一尺 ~figure
+?1 哪条资料讲的是怎样让眼睛放松？ | Which tells how to rest the eyes?
+= 资料五 | 做眼保健操，可以让眼睛放松
+- 资料三 ~other
+- 资料四 ~other
+?2 哪条资料和发言的题目关系最小？ | Which matters least?
+≈ 资料四，讲的是眼镜的历史 | 眼镜最早是在七百多年前出现的 | 题目是“爱护我们的眼睛”
+% 发言的题目是爱护眼睛。资料四讲眼镜什么时候出现，既不说近视的害处，也不说保护的办法，关系最小。 | The talk is on caring for the eyes; Source 4, on when glasses appeared, gives neither harm nor remedy.
+- 资料一 ~sense
+- 资料五 ~sense
+?2 小亮想告诉同学们具体怎样做，应该用哪几条资料？ | Which give things to do?
+≈ 资料一、资料二和资料五 | 眼睛离书本要有一尺远 | 向远处看一看 | 做眼保健操
+% 资料一讲看书的距离，资料二讲看屏幕要休息，资料五讲做眼保健操，都是同学们能照着做的办法。 | Sources 1, 2 and 5 each give something pupils can do.
+- 资料三和资料四 ~irrelevant
+- 只用资料四 ~irrelevant
+?2 发言开头先用资料三，有什么好处？ | Why open with Source 3?
+≈ 先让大家知道近视问题很严重，引起重视，再讲办法 | 有的班里一半以上的同学戴上了眼镜 | 题目是“爱护我们的眼睛”
+% 资料三讲的是近视的同学越来越多。开头先说问题有多严重，大家才会重视，接着讲怎样做，就更有说服力。 | Opening with how many are short-sighted makes listeners care before the remedies come.
+- 因为资料三最短 ~unsaid
+- 因为资料三讲了眼镜的历史 ~sense
+
+# 选择一种班级植物
+任务：六年级二班要在教室窗台上养一盆植物，大家查了资料。
+资料一：绿萝很好养，不怕阴，几天浇一次水就行。
+资料二：仙人掌很少浇水，但身上有刺，容易扎手。
+资料三：向日葵要种在地里，需要很多阳光。
+资料四：吊兰能让屋里的空气更好，也不用天天浇水。
+资料五：玫瑰花很香，但要经常修剪，还容易生虫。
+?1 哪种植物身上有刺？ | Which has thorns?
+= 仙人掌 | 仙人掌很少浇水，但身上有刺
+- 绿萝 ~other
+- 吊兰 ~other
+?1 资料四说吊兰有什么好处？ | What good does the spider plant do?
+= 能让屋里的空气更好，也不用天天浇水 | 吊兰能让屋里的空气更好，也不用天天浇水
+- 很香 ~other
+- 不怕扎手 ~unsaid
+?1 哪种植物需要种在地里？ | Which must grow in the ground?
+= 向日葵 | 向日葵要种在地里
+- 玫瑰花 ~other
+- 绿萝 ~other
+?2 教室窗台上放一盆植物，同学们放假时没人照顾。哪两种最合适？ | Which two suit a sill left over holidays?
+≈ 绿萝和吊兰 | 绿萝很好养，不怕阴，几天浇一次水就行 | 吊兰能让屋里的空气更好，也不用天天浇水
+% 放在教室里，要好养、不用天天浇水。绿萝几天浇一次就行，吊兰也不用天天浇，还能让空气更好，最合适。 | A classroom plant must be easy and need little water: pothos and spider plant both are.
+- 向日葵和玫瑰花 ~irrelevant
+- 只有玫瑰花 ~irrelevant
+?2 为什么不选仙人掌？ | Why not the cactus?
+≈ 它身上有刺，教室里同学多，容易扎手 | 但身上有刺，容易扎手
+% 仙人掌虽然好养，但身上有刺，容易扎手，教室里同学们走来走去，放它不安全。 | Easy as it is, its thorns would prick pupils moving about.
+- 它要天天浇水 ~opposite
+- 它要种在地里 ~sense
+?2 为什么向日葵不适合？ | Why not the sunflower?
+≈ 它要种在地里，需要很多阳光，不能种在窗台的盆里 | 向日葵要种在地里，需要很多阳光
+% 任务是在窗台上养一盆植物。向日葵要种在地里，还要很多阳光，不适合放在窗台的盆里。 | The task is a pot on a sill; sunflowers need ground and much sun.
+- 它身上有刺 ~sense
+- 它容易生虫 ~sense
+
+# 写一写家乡的河
+任务：小雨要写一篇作文，介绍家乡的清水河。
+资料一：清水河从西往东流过县城，长三十多公里。
+资料二：过去河里有很多鱼，孩子们夏天常在河边玩。
+资料三：前些年工厂往河里排脏水，河水变黑发臭。
+资料四：这几年治理以后，河水又清了，河边修了公园。
+资料五：县城的西瓜很甜，每年夏天都卖到外地。
+?1 清水河有多长？ | How long is the river?
+= 三十多公里 | 长三十多公里
+- 三公里 ~figure
+- 一百多公里 ~figure
+?1 哪条资料说明了河水变脏的原因？ | Which tells why it was dirty?
+= 资料三 | 工厂往河里排脏水
+- 资料一 ~other
+- 资料四 ~other
+?1 治理以后，河边修了什么？ | What was built after the clean-up?
+= 公园 | 河边修了公园
+- 工厂 ~opposite
+- 西瓜地 ~unsaid
+?2 哪条资料可以不用？ | Which can be left out?
+≈ 资料五，讲的是西瓜，不是河 | 县城的西瓜很甜 | 介绍家乡的清水河
+% 作文介绍的是清水河。资料五讲县城的西瓜，和河没有关系，可以不用。 | The essay is about the river; Source 5 is about melons.
+- 资料一 ~sense
+- 资料四 ~sense
+?2 要写出清水河的变化，应该按什么顺序用资料？ | In what order to show the change?
+≈ 资料二、资料三、资料四 | 过去河里有很多鱼 | 前些年工厂往河里排脏水 | 这几年治理以后，河水又清了
+% 资料二讲过去，资料三讲前些年，资料四讲这几年，按时间先后排，就能写出河水由清变脏、又由脏变清的过程。 | Past, some years ago, these last years: in time order the change shows.
+- 资料四、资料二、资料五 ~irrelevant
+- 资料五、资料一 ~irrelevant
+?2 从这些资料看，小雨的作文最适合表达什么意思？ | What should the essay say?
+≈ 保护环境，河水才能变清 | 前些年工厂往河里排脏水，河水变黑发臭 | 这几年治理以后，河水又清了
+% 工厂排脏水，河就变黑；治理以后，河又清了。前后一比，最适合说明保护环境的重要。 | Fouled by factories, clean after treatment: the contrast shows why care matters.
+- 西瓜很甜 ~irrelevant
+- 河越长越好 ~unsaid
+
+# 准备一次登山
+任务：周末，小军一家要去爬城外的青山，他上网查了资料。
+资料一：青山高八百多米，从山脚爬到山顶大约要三小时。
+资料二：山顶早晚很冷，要多带一件衣服。
+资料三：山上没有商店，要自己带够水和吃的。
+资料四：青山上有一座古庙，已经有三百多年了。
+资料五：下雨天山路很滑，最好不要上山。
+?1 从山脚爬到山顶大约要多长时间？ | How long to the top?
+= 大约三小时 | 从山脚爬到山顶大约要三小时
+- 三十分钟 ~figure
+- 八小时 ~figure
+?1 山上能不能买到吃的？ | Can food be bought up there?
+= 不能，山上没有商店 | 山上没有商店
+- 能，山顶有商店 ~opposite
+- 能，古庙里卖 ~unsaid
+?1 哪条资料提醒要多带衣服？ | Which says take another layer?
+= 资料二 | 山顶早晚很冷，要多带一件衣服
+- 资料三 ~other
+- 资料五 ~other
+?2 出发前，小军应该准备哪些东西？ | What should he pack?
+≈ 水、吃的和一件厚衣服 | 要多带一件衣服 | 要自己带够水和吃的
+% 资料二说山顶冷，要多带一件衣服；资料三说山上没有商店，要带够水和吃的。合起来要准备这几样。 | Source 2 asks for a layer, Source 3 for water and food.
+- 钱，到山上买 ~opposite
+- 雨伞，下雨天上山 ~opposite
+?2 星期六早上下起了大雨，小军一家应该怎么办？ | Heavy rain on Saturday morning?
+≈ 改天再去，下雨天山路很滑 | 下雨天山路很滑，最好不要上山
+% 资料五说下雨天山路很滑，最好不要上山。下了大雨，为了安全，应该改天再去。 | Source 5 warns against rainy climbs: go another day.
+- 照样上山 ~opposite
+- 跑着上山，快点到山顶 ~opposite
+?2 对准备登山来说，哪条资料用处最小？ | Which helps the planning least?
+≈ 资料四，古庙的历史和准备什么关系不大 | 青山上有一座古庙，已经有三百多年了
+% 资料一讲要爬多久，资料二、三讲带什么，资料五讲天气，都和准备有关；资料四讲古庙有多老，对准备登山用处最小。 | The others tell time, gear and weather; the temple's age does not help the planning.
+- 资料三 ~sense
+- 资料一 ~sense
+
+# 了解一种传统节日
+任务：小芳要向外国朋友介绍端午节。
+资料一：端午节在农历五月初五。
+资料二：端午节人们吃粽子、赛龙舟。
+资料三：传说端午节是为了纪念古代诗人屈原。
+资料四：中秋节人们吃月饼、赏月亮。
+资料五：粽子是用竹叶包着糯米做成的。
+?1 端午节在哪一天？ | When is the festival?
+= 农历五月初五 | 端午节在农历五月初五
+- 农历八月十五 ~changed
+- 正月初一 ~changed
+?1 端午节人们有什么活动？ | What do people do?
+= 吃粽子、赛龙舟 | 端午节人们吃粽子、赛龙舟
+- 吃月饼、赏月亮 ~other
+- 放鞭炮 ~unsaid
+?1 传说端午节是为了纪念谁？ | Whom does it remember?
+= 屈原 | 纪念古代诗人屈原
+- 李白 ~unsaid
+- 杜甫 ~unsaid
+?2 哪条资料不能用来介绍端午节？ | Which cannot be used?
+≈ 资料四，讲的是中秋节 | 中秋节人们吃月饼、赏月亮 | 介绍端午节
+% 任务是介绍端午节，资料四讲的是中秋节吃月饼、赏月亮，说的是另一个节日，不能用。 | The task is the Dragon Boat Festival; Source 4 is about Mid-Autumn.
+- 资料五 ~sense
+- 资料三 ~sense
+?2 外国朋友问“粽子是什么”，小芳应该用哪条资料回答？ | "What is zongzi?" Which source?
+= 资料五 | 粽子是用竹叶包着糯米做成的
+- 资料一 ~irrelevant
+- 资料四 ~irrelevant
+?2 要讲清楚端午节的来历，应该用哪条资料？ | Which explains its origin?
+≈ 资料三 | 传说端午节是为了纪念古代诗人屈原
+% “来历”是一件事是怎样来的。资料三讲端午节是为了纪念屈原，说的正是端午节的来历。 | An origin is how a thing came to be; Source 3 tells that.
+- 资料二 ~irrelevant
+- 资料四 ~irrelevant
+
+# 给小狗找一个新家
+任务：小区里有一只走丢的小狗，小青想帮它找到主人，或者给它找个新家。
+资料一：小区门口的告示栏可以免费贴通知。
+资料二：附近有一家动物救助站，可以先把小狗送去照顾。
+资料三：小狗的脖子上挂着一个小牌子，写着“豆豆”和一个电话号码。
+资料四：狗是人类最早养的动物之一。
+资料五：小区有一个业主群，有事可以在群里说。
+?1 小狗脖子上的牌子写着什么？ | What does the tag say?
+= “豆豆”和一个电话号码 | 写着“豆豆”和一个电话号码
+- 小狗的家庭住址 ~unsaid
+- 主人的名字 ~unsaid
+?1 小区门口的告示栏有什么用？ | What is the notice board for?
+= 可以免费贴通知 | 小区门口的告示栏可以免费贴通知
+- 可以养小狗 ~unsaid
+- 可以卖东西 ~unsaid
+?1 哪条资料说可以先找地方照顾小狗？ | Which offers care meanwhile?
+= 资料二 | 附近有一家动物救助站，可以先把小狗送去照顾
+- 资料四 ~other
+- 资料五 ~other
+?2 要最快找到小狗的主人，小青应该先怎么做？ | The quickest way to the owner?
+≈ 打牌子上的电话 | 写着“豆豆”和一个电话号码
+% 牌子上的电话很可能就是主人的。直接打过去，比贴通知、在群里说都快。 | The number is likely the owner's; calling is faster than notices.
+- 先把小狗送去救助站 ~sense
+- 先查狗的历史 ~irrelevant
+?2 如果电话打不通，小青还可以用哪两条资料？ | If no one answers, which two?
+≈ 资料一和资料五 | 小区门口的告示栏可以免费贴通知 | 小区有一个业主群，有事可以在群里说
+% 电话打不通，可以在告示栏贴通知，也可以在业主群里说，让更多人知道，帮小狗找主人。 | Post a notice or tell the residents' group so more people know.
+- 资料四 ~irrelevant
+- 资料三和资料四 ~irrelevant
+?2 哪条资料对这件事没有帮助？ | Which does not help?
+≈ 资料四 | 狗是人类最早养的动物之一
+% 资料四讲狗是人类最早养的动物之一，是一条知识，对找主人、找新家都没有帮助。 | Source 4 is a fact about dogs, of no help in the search.
+- 资料三 ~sense
+- 资料二 ~sense
+
+# 设计一次班级义卖
+任务：六年级三班要办一次义卖，把卖东西的钱捐给山区的学校。
+资料一：义卖可以卖同学们自己做的手工，也可以卖旧书和旧玩具。
+资料二：去年五年级义卖，一共卖了八百多元。
+资料三：东西的价钱最好定得低一点，大家才愿意买。
+资料四：山区的学校缺少图书和体育用品。
+资料五：超市每周末都有打折活动。
+?1 义卖可以卖哪些东西？ | What may be sold?
+= 自己做的手工、旧书和旧玩具 | 义卖可以卖同学们自己做的手工，也可以卖旧书和旧玩具
+- 超市里的新东西 ~unsaid
+- 只能卖新书 ~opposite
+?1 去年五年级义卖卖了多少钱？ | What did last year's raise?
+= 八百多元 | 一共卖了八百多元
+- 八十多元 ~figure
+- 八千多元 ~figure
+?1 山区的学校缺少什么？ | What do the schools lack?
+= 图书和体育用品 | 山区的学校缺少图书和体育用品
+- 衣服和鞋子 ~unsaid
+- 老师 ~unsaid
+?2 东西的价钱应该怎样定？为什么？ | How to price, and why?
+= 定得低一点，大家才愿意买 | 东西的价钱最好定得低一点，大家才愿意买
+- 定得越高越好 ~opposite
+- 和超市一样 ~irrelevant
+?2 义卖的钱最好用来给山区学校买什么？ | What should the money buy?
+≈ 图书和体育用品 | 山区的学校缺少图书和体育用品 | 把卖东西的钱捐给山区的学校
+% 钱是捐给山区学校的，资料四说那里缺少图书和体育用品，用钱买他们缺的东西最有用。 | The schools lack books and sports kit; buy what they lack.
+- 买打折的零食 ~irrelevant
+- 买旧玩具 ~sense
+?2 哪条资料和这次义卖关系最小？ | Which matters least?
+≈ 资料五 | 超市每周末都有打折活动
+% 资料五讲超市打折，和班里义卖卖什么、怎样定价、钱给谁都没有关系，关系最小。 | Supermarket sales have nothing to do with the class sale.
+- 资料三 ~sense
+- 资料一 ~sense
+
+# 为“节约用电”出主意
+任务：老师请大家想一想，怎样在学校里节约用电。
+资料一：一盏灯一小时用电不多，可是全校几百盏灯一起开，就很多了。
+资料二：白天光线好的时候，可以不开灯。
+资料三：电脑不用时要关掉，不要一直开着。
+资料四：电是十九世纪才被人们广泛使用的。
+资料五：夏天空调温度调高一度，就能省不少电。
+?1 白天光线好的时候应该怎么做？ | What on a bright day?
+= 可以不开灯 | 白天光线好的时候，可以不开灯
+- 把灯全打开 ~opposite
+- 关掉电脑 ~other
+?1 哪条资料说明了浪费电的数量很大？ | Which shows the waste adds up?
+≈ 资料一 | 全校几百盏灯一起开，就很多了
+% 资料一说一盏灯用电不多，可全校几百盏灯一起开就很多，说明大家都浪费一点，加起来就很大。 | One lamp uses little, hundreds together a lot.
+- 资料四 ~other
+- 资料三 ~other
+?1 夏天空调怎样调能省电？ | How should air conditioning be set?
+= 温度调高一度 | 夏天空调温度调高一度，就能省不少电
+- 温度调低一度 ~opposite
+- 一直开着 ~opposite
+?2 哪条资料对出主意没有帮助？ | Which gives no idea?
+≈ 资料四 | 电是十九世纪才被人们广泛使用的
+% 资料四讲电是什么时候开始广泛使用的，是历史知识，没有说怎样节约用电。 | Source 4 is history, no way to save.
+- 资料二 ~sense
+- 资料三 ~sense
+?2 下课后最后离开教室的同学，可以用哪两条资料提醒自己？ | Which two remind the last to leave?
+≈ 资料二和资料三 | 可以不开灯 | 电脑不用时要关掉
+% 离开教室时要关灯、关电脑。资料二讲灯，资料三讲电脑，正好用来提醒自己。 | Lights and computers off: Sources 2 and 3.
+- 资料四和资料五 ~irrelevant
+- 只用资料四 ~irrelevant
+?2 要说服全校同学一起节约用电，开头最好用哪条资料？ | Which opens a school-wide appeal best?
+≈ 资料一，它说明每人浪费一点，全校加起来就很多 | 全校几百盏灯一起开，就很多了
+% 要说服全校，先要让大家明白，每个人浪费一点，合起来就很多。资料一正好说明了这一点。 | It shows small waste adding up across the school.
+- 资料四，它讲了电的历史 ~irrelevant
+- 资料五，它讲了夏天 ~part
+
+# 写一份动物观察报告
+任务：小林观察了一个月家里的乌龟，要写一份观察报告。
+资料一：乌龟天冷时吃得很少，几乎不动。
+资料二：乌龟喜欢晒太阳，常常爬到石头上。
+资料三：乌龟遇到危险，会把头和脚缩进壳里。
+资料四：书上说，有的乌龟能活一百多年。
+资料五：小林家楼下新开了一家水果店。
+?1 乌龟遇到危险会怎样？ | What does a tortoise do in danger?
+= 把头和脚缩进壳里 | 会把头和脚缩进壳里
+- 跑得很快 ~unsaid
+- 爬到石头上 ~other
+?1 乌龟天冷时有什么表现？ | How is it in the cold?
+= 吃得很少，几乎不动 | 乌龟天冷时吃得很少，几乎不动
+- 吃得很多 ~opposite
+- 到处爬 ~opposite
+?1 哪条资料不是小林自己看到的？ | Which did he not see himself?
+≈ 资料四，是书上说的 | 书上说，有的乌龟能活一百多年
+% 资料四开头说“书上说”，是从书里读到的，不是小林这一个月自己观察到的。 | Source 4 begins "books say": read, not observed.
+- 资料二 ~other
+- 资料三 ~other
+?2 观察报告要写自己看到的，哪三条资料最合适？ | Which three suit an observation report?
+≈ 资料一、资料二和资料三 | 乌龟天冷时吃得很少 | 乌龟喜欢晒太阳 | 会把头和脚缩进壳里
+% 观察报告写的是自己看到的情况。资料一、二、三写乌龟吃东西、晒太阳、遇到危险的样子，都能亲眼看到。 | Eating, basking and hiding can all be seen.
+- 资料四和资料五 ~irrelevant
+- 只有资料四 ~irrelevant
+?2 资料四可以怎样用在报告里？ | How might Source 4 be used?
+≈ 作为补充，说明是书上看来的 | 书上说，有的乌龟能活一百多年
+% 资料四不是观察到的，可它和乌龟有关。可以写进报告作为补充，但要说明是书上看来的。 | Not observed but on topic: add it, saying it comes from a book.
+- 写成自己看到乌龟活了一百年 ~opposite
+- 和资料五放在一起 ~irrelevant
+?2 哪条资料完全不能用？ | Which cannot be used at all?
+≈ 资料五 | 小林家楼下新开了一家水果店
+% 报告写的是乌龟，资料五讲楼下的水果店，和乌龟一点关系也没有，完全不能用。 | A fruit shop has nothing to do with the tortoise.
+- 资料四 ~sense
+- 资料一 ~sense
+
+# 推荐一本好书
+任务：图书角要选一本书推荐给全班，大家找来几本书的介绍。
+资料一：《小英雄雨来》写的是一个少年勇敢斗敌人的故事。
+资料二：《昆虫记》写了很多昆虫的生活，有趣又能长知识。
+资料三：《新华字典》是查字用的工具书。
+资料四：班里调查，大多数同学最想读有趣的、能长知识的书。
+资料五：图书角的书架是去年新买的。
+?1 《昆虫记》写的是什么？ | What is the insect book about?
+= 很多昆虫的生活 | 《昆虫记》写了很多昆虫的生活
+- 一个少年斗敌人 ~other
+- 怎样查字 ~other
+?1 哪本是工具书？ | Which is a reference book?
+= 《新华字典》 | 《新华字典》是查字用的工具书
+- 《昆虫记》 ~other
+- 《小英雄雨来》 ~other
+?1 大多数同学最想读什么样的书？ | What do most want to read?
+= 有趣的、能长知识的书 | 大多数同学最想读有趣的、能长知识的书
+- 很难的书 ~unsaid
+- 工具书 ~other
+?2 根据调查，最适合推荐哪本书？ | Which suits best, by the survey?
+≈ 《昆虫记》 | 有趣又能长知识 | 大多数同学最想读有趣的、能长知识的书
+% 大多数同学想读有趣又能长知识的书，资料二说《昆虫记》正是有趣又能长知识的，最合适。 | Most want fun and knowledge, and the insect book gives both.
+- 《新华字典》 ~irrelevant
+- 《小英雄雨来》，因为它最长 ~unsaid
+?2 为什么不推荐《新华字典》？ | Why not the dictionary?
+≈ 它是查字用的工具书，不是用来读的 | 《新华字典》是查字用的工具书
+% 推荐的书是给大家读的。《新华字典》是查字用的工具书，平时用来查，不是拿来一页页读的。 | Recommendations are for reading; a dictionary is for looking up.
+- 它不好看 ~unsaid
+- 它太新了 ~unsaid
+?2 哪条资料和选书没有关系？ | Which has nothing to do with choosing?
+≈ 资料五 | 图书角的书架是去年新买的
+% 资料五讲书架是什么时候买的，和选哪本书推荐没有关系。 | When the shelf was bought does not bear on the choice.
+- 资料四 ~sense
+- 资料一 ~sense
 `;
