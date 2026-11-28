@@ -1172,43 +1172,40 @@ export const NON_CONTINUOUS_6 = `
 - 都放蓝色桶 ~part
 - 都放绿色桶 ~changed
 
-# 某地一周天气预报
-星期一：晴，15到25度，南风2级
-星期二：多云，14到23度，南风3级
-星期三：小雨，12到18度，北风3级
-星期四：中雨，10到15度，北风4级
-星期五：阴，11到17度，北风2级
-星期六：晴，13到22度，南风2级
-星期日：晴，15到24度，南风1级
-?1 星期三的天气怎样？ | What is Wednesday's weather?
-= 小雨，12到18度 | 星期三：小雨，12到18度
-- 晴，15到25度 ~changed
-- 中雨，10到15度 ~changed
-?1 这一周哪一天最冷？ | Which day is coldest?
-≈ 星期四 | 星期四：中雨，10到15度
-% 比一比每天的最低温度：星期四是10度，比其他几天都低，最高也只有15度，所以星期四最冷。 | Thursday's low of 10 is the lowest of the week, its high only 15.
-- 星期一 ~figure
-- 星期日 ~figure
-?1 星期日刮什么风？ | What wind on Sunday?
-= 南风1级 | 南风1级
-- 北风4级 ~changed
-- 北风2级 ~changed
-?2 学校想选一天去春游，最好选哪天？ | Which day for an outing?
-≈ 星期六或星期日 | 星期六：晴，13到22度 | 星期日：晴，15到24度 | 星期一：晴，15到25度
-% 春游要选晴天，又不能耽误上课。星期一也是晴天，但要上课；星期六、星期日是晴天，风也小，最适合。 | An outing needs a fine day off school: Monday is fine but a school day; the weekend is fine and calm.
-- 星期四 ~opposite
-- 星期三 ~opposite
-?2 下面哪种说法是对的？ | Which is right?
-≈ 星期三和星期四都要带伞 | 星期三：小雨 | 星期四：中雨
-% 星期三有小雨，星期四有中雨，两天都下雨，出门都要带伞。 | Wednesday has light and Thursday moderate rain: both need umbrellas.
-- 一周都是晴天 ~figure
-- 星期五要下大雨 ~changed
-?2 从星期二到星期四，天气有什么变化？ | How does the weather change, Tuesday to Thursday?
-≈ 由多云变成下雨，雨越来越大，温度越来越低 | 星期二：多云，14到23度 | 星期三：小雨，12到18度 | 星期四：中雨，10到15度
-% 星期二多云，星期三小雨，星期四中雨，雨越下越大；最高温度从23度降到18度、15度，越来越冷。 | Cloud gives way to light, then moderate rain; the high falls from 23 to 18 to 15.
-- 越来越热 ~opposite
-- 天气一直没变 ~opposite
-
+# 公园游船租用须知
+船型和价格：
+脚踏船（限坐4人）：每小时60元
+电动船（限坐6人）：每小时100元
+手划船（限坐2人）：每小时40元
+租船时间：8:30—17:00，16:00以后不再出租。
+注意事项：1. 租船要交押金200元，还船时退还。2. 身高1.4米以下的儿童要由大人陪同。3. 上船必须穿好救生衣。4. 遇到大风、雷雨，停止出租。
+?1 电动船每小时多少钱？ | What does an electric boat cost an hour?
+= 100元 | 电动船（限坐6人）：每小时100元
+- 60元 ~changed
+- 40元 ~changed
+?1 手划船最多能坐几个人？ | How many in a rowing boat?
+= 2人 | 手划船（限坐2人）
+- 4人 ~changed
+- 6人 ~changed
+?1 租船要交多少押金？ | What deposit is asked?
+= 200元 | 租船要交押金200元
+- 100元 ~figure
+- 不用交押金 ~opposite
+?2 一家五口想坐同一条船，应该租哪种船？ | Which boat for a family of five?
+≈ 电动船 | 脚踏船（限坐4人） | 电动船（限坐6人）
+% 五个人要坐一条船。脚踏船最多坐4人，手划船最多坐2人，都坐不下；只有电动船能坐6人。 | Only the electric boat seats more than four.
+- 脚踏船 ~figure
+- 手划船 ~figure
+?2 小林和爸爸租脚踏船玩了两个小时，还船时一共要付多少租金？ | Two hours in a pedal boat: the hire?
+≈ 120元 | 脚踏船（限坐4人）：每小时60元
+% 脚踏船每小时60元，两个小时是60乘2，等于120元。押金还船时会退还，不算在租金里。 | Sixty an hour for two hours; the deposit comes back.
+- 60元 ~figure
+- 320元 ~changed
+?2 下面哪种做法是对的？ | Which is right?
+≈ 下午三点去租船，上船先穿好救生衣 | 16:00以后不再出租 | 上船必须穿好救生衣
+% 16:00以后不再出租，下午三点还能租；上船必须穿救生衣，所以这样做是对的。 | Three o'clock is before the cut-off, and life jackets are required.
+- 下午四点半去租船 ~opposite
+- 打雷的时候去租船 ~opposite
 # 自行车租用说明
 1. 扫码开锁，每次骑行前半小时1元，以后每半小时加收1元。
 2. 一天之内骑行超过6小时，按10元收费。
