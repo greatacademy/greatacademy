@@ -100,13 +100,14 @@ export function StepsBar(props: {
                 {(entry) => {
                   const { step, name } = entry();
                   const open = step.target;
-                  const ringed = !!open && sameTarget(open, props.looking);
+                  // A function, so that the ring follows the step looked at as the arrows move it.
+                  const ringed = () => !!open && sameTarget(open, props.looking);
                   const now = step.marks.includes("current");
                   return (
                     <View
                       role={open ? "button" : "none"}
                       accessibilityLabel={open ? name : `${name} · ${m().stepFuture}`}
-                      accessibilityState={{ current: ringed ? "step" : false, disabled: !open }}
+                      accessibilityState={{ current: ringed() ? "step" : false, disabled: !open }}
                       onPress={() => open && props.onOpen(open)}
                       style={{ flexBasis: 0, flexGrow: 1, height: 24, justifyContent: "center", minWidth: 6 }}
                     >
@@ -114,10 +115,10 @@ export function StepsBar(props: {
                         style={{
                           borderColor: colors().ink,
                           borderRadius: 5,
-                          borderWidth: ringed ? 2 : 0,
+                          borderWidth: ringed() ? 2 : 0,
                           flexDirection: "row",
                           gap: 1,
-                          height: ringed ? 10 : now ? 8 : 6,
+                          height: ringed() ? 10 : now ? 8 : 6,
                           opacity: step.kind === "question" ? 1 : 0.8,
                           overflow: "hidden",
                         }}
