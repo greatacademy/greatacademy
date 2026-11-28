@@ -344,8 +344,8 @@ const marks = topic("grammar", {
       "the-end-mark",
       ["The End Mark", "句末标点"],
       [
-        "Every sentence ends with a mark. A telling sentence ends with a **period** (.): *The cat is wet**.*** An asking sentence ends with a **question mark** (?): *Is the cat wet**?***\n\n> **Watch out.** A comma (,) pauses inside a sentence; it can never end a sentence.",
-        "每个句子末尾都有标点。陈述句用**句号**（.）：*The cat is wet**.*** 疑问句用**问号**（?）：*Is the cat wet**?***\n\n> **注意。** 逗号（,）只能用在句子中间停顿，不能用来结束句子。",
+        "Every sentence ends with a mark. A telling sentence ends with a **period** (.): _The cat is wet**.**_ An asking sentence ends with a **question mark** (?): _Is the cat wet**?**_\n\n> **Watch out.** A comma (,) pauses inside a sentence; it can never end a sentence.",
+        "每个句子末尾都有标点。陈述句用**句号**（.）：_The cat is wet**.**_ 疑问句用**问号**（?）：_Is the cat wet**?**_\n\n> **注意。** 逗号（,）只能用在句子中间停顿，不能用来结束句子。",
       ],
       ["Which mark ends this sentence?", "这个句子末尾该用哪个标点？"],
       `

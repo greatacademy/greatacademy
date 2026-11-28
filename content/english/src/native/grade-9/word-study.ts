@@ -56,7 +56,7 @@ const greek6 = parts({
   list: partLines(`
     chron|time|时间|chronic|lasting for a long time|synchronize|to make things happen at the same time|chronicle|a record of events in the order of time
     hydr|water|水|dehydrated|having lost too much water|hydrant|a pipe in the street from which water can be drawn|hydroelectric|making electricity from the power of moving water
-    astr|star|星|asterisk|a small star-shaped mark (*)|astronomy|the study of the stars and planets|disaster|a great misfortune, once blamed on unlucky stars
+    astr|star|星|asterisk|a small star-shaped mark (\\*)|astronomy|the study of the stars and planets|disaster|a great misfortune, once blamed on unlucky stars
     dyn|power|力量|dynamic|full of energy and power|dynasty|a line of rulers from one family who hold power|dynamite|a powerful explosive
     ethn|people or nation|民族|ethnic|having to do with a people who share a culture|ethnography|the study and description of a people's way of life|ethnocentric|judging other peoples by the standards of your own
     gloss|tongue or word|舌，词语|glossary|a list of difficult words with their meanings|polyglot|a person who speaks many languages|glossolalia|speech in sounds that seem to be an unknown language

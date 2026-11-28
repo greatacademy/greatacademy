@@ -501,8 +501,8 @@ const comparing = topic("grammar", {
       "er-or-est",
       ["-er or -est", "-er 还是 -est"],
       [
-        "To compare **two** things, add **-er**: *A dog is big**ger** than a cat.* To compare **three or more**, add **-est**: *The elephant is the big**gest** of all.* Look for *than* (two) or *the … of all* (three or more).\n\n> **Watch out.** Do not use *-est* when you are only comparing two things with *than*.",
-        "比较**两样**东西加 **-er**：*A dog is big**ger** than a cat.* 比较**三样或更多**加 **-est**：*The elephant is the big**gest** of all.* 留意线索词 *than*（比两个）或 *the … of all*（三个及以上）。\n\n> **注意。** 句子里有 *than* 只比较两样东西时，不要用 *-est*。",
+        "To compare **two** things, add **-er**: _A dog is big**ger** than a cat._ To compare **three or more**, add **-est**: _The elephant is the big**gest** of all._ Look for *than* (two) or *the … of all* (three or more).\n\n> **Watch out.** Do not use *-est* when you are only comparing two things with *than*.",
+        "比较**两样**东西加 **-er**：_A dog is big**ger** than a cat._ 比较**三样或更多**加 **-est**：_The elephant is the big**gest** of all._ 留意线索词 *than*（比两个）或 *the … of all*（三个及以上）。\n\n> **注意。** 句子里有 *than* 只比较两样东西时，不要用 *-est*。",
       ],
       ["Which word fits?", "哪个词合适？"],
       `
@@ -743,8 +743,8 @@ const contractions = topic("grammar", {
     "两个词可以合在一起，用撇号代替省去的字母：*do not*、*don't*。",
   ],
   intro: [
-    "When we talk, we often squeeze two short words into one: instead of *I am ready*, we say ***I'm** ready!* The little apostrophe mark (**'**) sits right where the squeezed-out letters used to be.",
-    "说话时，我们常把两个短词挤成一个：不说 *I am ready*，而是说 ***I'm** ready!* 那个小小的撇号（**'**）正好放在被省掉的字母原来待的位置。",
+    "When we talk, we often squeeze two short words into one: instead of *I am ready*, we say _**I'm** ready!_ The little apostrophe mark (**'**) sits right where the squeezed-out letters used to be.",
+    "说话时，我们常把两个短词挤成一个：不说 *I am ready*，而是说 _**I'm** ready!_ 那个小小的撇号（**'**）正好放在被省掉的字母原来待的位置。",
   ],
   after: ["owning-with-apostrophe-s"],
   xp: 10,
@@ -753,8 +753,8 @@ const contractions = topic("grammar", {
       "two-words-into-one",
       ["Two Words into One", "两个词变一个"],
       [
-        "A **contraction** squeezes two words into one and puts an **apostrophe (')** where the missing letters were: *do not* → *don**'**t* (missing *o*), *I am* → *I**'**m* (missing *a*), *it is* → *it**'**s* (missing *i*).\n\n> **Watch out.** Put the apostrophe right where the letters vanished—in *n't* words, it always replaces the *o* in *not*.",
-        "**缩写形式**把两个词合在一起，并用**撇号（'）**标出省掉的字母：*do not* → *don**'**t*（省了 *o*）、*I am* → *I**'**m*（省了 *a*）、*it is* → *it**'**s*（省了 *i*）。\n\n> **注意。** 撇号一定要放在字母消失的原位置——以 *n't* 结尾的词，撇号总是代替 *not* 里的 *o*。",
+        "A **contraction** squeezes two words into one and puts an **apostrophe (')** where the missing letters were: *do not* → _don**'**t_ (missing *o*), *I am* → _I**'**m_ (missing *a*), *it is* → _it**'**s_ (missing *i*).\n\n> **Watch out.** Put the apostrophe right where the letters vanished—in *n't* words, it always replaces the *o* in *not*.",
+        "**缩写形式**把两个词合在一起，并用**撇号（'）**标出省掉的字母：*do not* → _don**'**t_（省了 *o*）、*I am* → _I**'**m_（省了 *a*）、*it is* → _it**'**s_（省了 *i*）。\n\n> **注意。** 撇号一定要放在字母消失的原位置——以 *n't* 结尾的词，撇号总是代替 *not* 里的 *o*。",
       ],
       ["Which is the contraction?", "哪个是缩写形式？"],
       `
@@ -929,8 +929,8 @@ const andButOr = topic("grammar", {
       "the-comma-before-the-joining-word",
       ["The Comma Before the Joining Word", "连接词前的逗号"],
       [
-        "When *and*, *but*, or *or* joins two whole sentences, put a **comma** right **before** the joining word: *I was hungry**,** and I ate.*\n\n> **Watch out.** Never join two whole sentences with only a comma—and never put the comma *after* the joining word.",
-        "用 *and*、*but* 或 *or* 连接两个完整句子时，在连接词**前面**加一个**逗号**：*I was hungry**,** and I ate.*\n\n> **注意。** 不要只用逗号硬连两个完整句子，也不要把逗号放到连接词*后面*。",
+        "When *and*, *but*, or *or* joins two whole sentences, put a **comma** right **before** the joining word: _I was hungry**,** and I ate._\n\n> **Watch out.** Never join two whole sentences with only a comma—and never put the comma *after* the joining word.",
+        "用 *and*、*but* 或 *or* 连接两个完整句子时，在连接词**前面**加一个**逗号**：_I was hungry**,** and I ate._\n\n> **注意。** 不要只用逗号硬连两个完整句子，也不要把逗号放到连接词*后面*。",
       ],
       ["Which sentence is joined the right way?", "哪个句子连接得对？"],
       `
@@ -998,8 +998,8 @@ const letters = topic("grammar", {
       "greeting-and-closing",
       ["Greeting and Closing", "称呼和结束语"],
       [
-        "A letter begins with a **greeting** (*Dear Gran**,***) and ends with a **closing** (*Love**,*** *Sam*). Start the first word with a capital letter and put a **comma** after the greeting or closing.\n\n> **Watch out.** Use a comma—never a period—after *Dear Gran* or *Love*.",
-        "书信以**称呼**（*Dear Gran**,***）开头，以**结束语**（*Love**,*** *Sam*）结尾。第一个词要大写，称呼或结束语后面用**逗号**。\n\n> **注意。** 在 *Dear Gran* 或 *Love* 后面要用逗号，不要用句号。",
+        "A letter begins with a **greeting** (_Dear Gran**,**_) and ends with a **closing** (_Love**,**_ _Sam_). Start the first word with a capital letter and put a **comma** after the greeting or closing.\n\n> **Watch out.** Use a comma—never a period—after *Dear Gran* or *Love*.",
+        "书信以**称呼**（_Dear Gran**,**_）开头，以**结束语**（_Love**,**_ _Sam_）结尾。第一个词要大写，称呼或结束语后面用**逗号**。\n\n> **注意。** 在 *Dear Gran* 或 *Love* 后面要用逗号，不要用句号。",
       ],
       ["Which is written the right way?", "哪个写对了？"],
       `
@@ -1047,8 +1047,8 @@ const letters = topic("grammar", {
       "commas-in-dates",
       ["Commas in Dates", "日期中的逗号"],
       [
-        "In a full date (month, day, year), capitalize the month and put a **comma** between the **day** and the **year**: *May 4**,** 2026*.\n\n> **Watch out.** Do not put the comma between the month and the day—it separates the two numbers.",
-        "写完整日期（月、日、年）时，月份首字母大写，在**日**和**年**之间加**逗号**：*May 4**,** 2026*。\n\n> **注意。** 不要把逗号放在月和日之间——逗号是用来隔开日和年这两个数字的。",
+        "In a full date (month, day, year), capitalize the month and put a **comma** between the **day** and the **year**: _May 4**,** 2026_.\n\n> **Watch out.** Do not put the comma between the month and the day—it separates the two numbers.",
+        "写完整日期（月、日、年）时，月份首字母大写，在**日**和**年**之间加**逗号**：_May 4**,** 2026_。\n\n> **注意。** 不要把逗号放在月和日之间——逗号是用来隔开日和年这两个数字的。",
       ],
       ["Which date is written the right way?", "哪个日期写对了？"],
       `
