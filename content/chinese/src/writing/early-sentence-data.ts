@@ -485,7 +485,7 @@ export const earlySentenceData: readonly EarlySentences[] = [
       爷爷 / 累了，/ 想 / 休息一会儿。
       小猫 / 喜欢 / 晒太阳。
       雪花 / 落在 / 我的 / 脸上。
-      你 / 别 / 哭了。
+      弟弟 / 不 / 哭了。
       我们 / 来 / 下 / 一盘棋吧。
       我 / 轻轻地 / 敲了敲 / 门。
       弟弟 / 抢走了 / 我的 / 苹果。
