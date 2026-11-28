@@ -1315,11 +1315,11 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
               }
               value={result.xp > 0 ? m().earned(xp()) : m().lostXp(xp())}
               label={
-                result.xp > 0 && result.fullXp > 0
-                  ? result.xp > result.fullXp
-                    ? m().perfectBonus
+                result.fullXp <= 0
+                  ? ""
+                  : result.xp > result.fullXp
+                    ? m().perfectBonus(result.fullXp, result.xp - result.fullXp)
                     : m().earnedOf(result.xp, result.fullXp)
-                  : ""
               }
               color={result.xp > 0 ? colors().accent : colors().bad}
             />
