@@ -127,10 +127,10 @@ const seen = signal(false);
 let hiding: ReturnType<typeof setTimeout> | undefined;
 
 /**
- * SHADOW is the room above the keyboard in its web view for the shadow MathLive casts up from its top edge, as on the
- * web; the keyboard counts it in the height it covers, so that nothing to be tapped lies under it.
+ * SHADOW is the shadow the keyboard casts up over the page, as MathLive's does on the web (0 -5px 6px at 8% black).
+ * It is the app's own view's: the web view cannot cast it beyond its bounds, nor be clear above the keyboard.
  */
-const SHADOW = 12;
+const SHADOW = [{ x: 0, y: -5, blur: 6, color: "#00000014" }];
 
 /** HIDE_MS is how long the keyboard takes to slide away, as its style says, with a little to spare. */
 const HIDE_MS = 320;
@@ -201,6 +201,8 @@ export function MathKeyboard() {
     <View
       style={{
         bottom: 0,
+        // Gone as the keyboard starts to slide away, which happens inside its web view.
+        boxShadow: open() ? SHADOW : [],
         height: tall(),
         left: 0,
         opacity: seen() ? 1 : 0,
@@ -222,10 +224,9 @@ export function MathKeyboard() {
           if (message.kb) fieldView?.postMessage(JSON.stringify(message.kb));
           if (message.open !== undefined) setOpen(message.open);
           if (message.keypad !== undefined) {
-            const covered = message.keypad > 0 ? message.keypad + SHADOW : 0;
-            if (covered > 0) tall.set(covered);
-            height.set(covered);
-            onMove?.(covered);
+            if (message.keypad > 0) tall.set(message.keypad);
+            height.set(message.keypad);
+            onMove?.(message.keypad);
           }
         }}
       />
