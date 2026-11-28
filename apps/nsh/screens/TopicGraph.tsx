@@ -9,7 +9,7 @@ import plus from "../assets/icons/plus.svg";
 import { m, tx } from "../lib/i18n.ts";
 import { query } from "../lib/query.ts";
 import { colors, headerStyle, Icon, Loaded, Muted, Skeleton } from "../lib/ui.tsx";
-import { edgeColor, loadMap, type MapData, type StatusKey, shadeOf, statusKeys } from "./CourseMap.tsx";
+import { edgeColor, loadMap, type MapData, mapKey, type StatusKey, shadeOf, statusKeys } from "./CourseMap.tsx";
 import { Header } from "./Header.tsx";
 
 /** GRAPH_SIZE is the size of a topic's box on the knowledge graph and the space between boxes and rows, as on the web. */
@@ -35,8 +35,8 @@ interface Shown {
  * it builds on, shaded as on the progress map, to drag and pinch. Tapping a topic, or pointing at it on a desktop,
  * lights up the topics it builds on.
  */
-export function TopicGraph(props: { courseId: string }) {
-  const data = query(["map", props.courseId], ({ signal }) => loadMap(props.courseId, signal));
+export function TopicGraph(props: { courseId: string; learnerId?: string }) {
+  const data = query(mapKey(props.courseId, props.learnerId), ({ signal }) => loadMap(props.courseId, signal, props.learnerId));
   const title = computed(() => {
     const course = data()?.course.course;
     return course ? m().graph.title(tx(course.title)) : m().graph.open;

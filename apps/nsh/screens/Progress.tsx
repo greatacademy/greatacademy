@@ -3,9 +3,9 @@ import { computed, signal, Text, View, windowSize } from "nsh";
 import { m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
-import { courseTitle, type Place, usePlace } from "../lib/subject.tsx";
+import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
 import { colors, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
-import { CourseSequence, loadMap, MapBody, useCourseSequence } from "./CourseMap.tsx";
+import { CourseSequence, loadMap, MapBody, mapKey, useCourseSequence } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { ForecastCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 
@@ -28,21 +28,23 @@ function Cards(props: { place: Place; dash: GetDashboardResponse; onChanged: () 
  * the way to its history, the course sequence to look at the courses taken before and those that follow, the progress map, and beside it the weekly goals and when the course may be finished; a
  * narrow window shows the goals first.
  */
-export function Progress(props: { visible: () => boolean }) {
-  const { rpc, place } = usePlace(props.visible);
+export function Progress(props: { visible: () => boolean; source?: PlaceSource }) {
+  const { rpc, place, learnerId } = props.source ?? usePlace(props.visible);
+  // A followed learner's, as their guardian sees it (docs/experience.md §5).
+  const also = learnerId ? { learnerId } : {};
   const dash = useDashboard(props.visible, place);
   const course = computed(() => (props.visible() && place()?.enrollment?.courseId) || undefined);
   // The map shows the current course, or another of the course sequence the learner picks.
   const picked = signal<string | undefined>(undefined);
-  const sequence = useCourseSequence(course);
+  const sequence = useCourseSequence(course, learnerId);
   const viewed = computed(() => {
     const id = picked();
     return id && sequence()?.courses.some((c) => c.courseId === id) ? id : course();
   });
   const map = query(
     viewed,
-    (courseId) => ["map", courseId],
-    (courseId, { signal }) => loadMap(courseId, signal),
+    (courseId) => mapKey(courseId, learnerId),
+    (courseId, { signal }) => loadMap(courseId, signal, learnerId),
   );
   const wide = () => windowSize().width >= ASIDE_FROM;
   const changed = () => {
@@ -66,7 +68,7 @@ export function Progress(props: { visible: () => boolean }) {
               >
                 <Loaded rpc={dash} skeleton={<Skeleton rows={3} />}>
                   {(d) => (
-                    <PullScroll onRefresh={refresh} refreshing={dash.state() === "refreshing"} underBar>
+                    <PullScroll onRefresh={refresh} refreshing={dash.state() === "refreshing"} underBar={!learnerId}>
                       <View style={{ gap: 16 }}>
                         <View style={{ alignItems: "center", flexDirection: "row", gap: 12 }}>
                           <Text style={{ color: colors().ink, flex: 1, fontSize: 24, fontWeight: "700" }}>
@@ -74,7 +76,7 @@ export function Progress(props: { visible: () => boolean }) {
                           </Text>
                           <Text
                             role="button"
-                            onPress={() => nav.push({ name: "history", courseId: d().courseId })}
+                            onPress={() => nav.push({ name: "history", courseId: d().courseId, ...also })}
                             style={{ color: colors().accent, fontSize: 15 }}
                           >
                             {m().history}
@@ -100,7 +102,7 @@ export function Progress(props: { visible: () => boolean }) {
                               <Text style={{ color: colors().ink, flex: 1, fontSize: 18, fontWeight: "600" }}>{m().progressMap}</Text>
                               <Quiet
                                 label={m().graph.open}
-                                onPress={() => nav.push({ name: "graph", courseId: viewed() ?? d().courseId })}
+                                onPress={() => nav.push({ name: "graph", courseId: viewed() ?? d().courseId, ...also })}
                               />
                             </View>
                             <Loaded rpc={map} skeleton={<Skeleton rows={4} />}>

@@ -138,11 +138,14 @@ export interface MapData {
   readonly progress: GetCourseProgressResponse;
 }
 
-/** loadMap reads a course's outline and the learner's progress in it together. */
-export async function loadMap(courseId: string, signal: AbortSignal): Promise<MapData> {
+/** mapKey is the query key of a course's map, the learner's or, with learnerId, a followed learner's. */
+export const mapKey = (courseId: string, learnerId = ""): string[] => (learnerId ? ["map", courseId, learnerId] : ["map", courseId]);
+
+/** loadMap reads a course's outline and the progress in it together, the learner's or, with learnerId, a followed learner's. */
+export async function loadMap(courseId: string, signal: AbortSignal, learnerId = ""): Promise<MapData> {
   const [course, progress] = await Promise.all([
     catalog.getCourse({ courseId }, { signal }),
-    learning.getCourseProgress({ courseId }, { signal }),
+    learning.getCourseProgress({ courseId, learnerId }, { signal }),
   ]);
   return { course, progress };
 }
@@ -248,8 +251,8 @@ export function MapBody(props: { map: MapData }) {
 }
 
 /** CourseMap shows every topic of a course with the learner's status on it and the memory the engine estimates. */
-export function CourseMap(props: { courseId: string }) {
-  const data = query(["map", props.courseId], ({ signal }) => loadMap(props.courseId, signal));
+export function CourseMap(props: { courseId: string; learnerId?: string }) {
+  const data = query(mapKey(props.courseId, props.learnerId), ({ signal }) => loadMap(props.courseId, signal, props.learnerId));
   const title = computed(() => m().progressMap);
   return (
     <NavPage headerStyle={headerStyle()} title={title()} header={<Header title={title()} />}>
@@ -428,12 +431,15 @@ function UnitList(props: { course: CourseUnits }) {
   );
 }
 
-/** useCourseSequence reads the course sequence of the current course, unit by unit, while on() holds. */
-export function useCourseSequence(courseId: () => string | undefined) {
+/**
+ * useCourseSequence reads the course sequence of the current course, unit by unit, while courseId() names one: the
+ * learner's or, with learnerId, a followed learner's.
+ */
+export function useCourseSequence(courseId: () => string | undefined, learnerId = "") {
   return query(
     courseId,
-    (id) => ["sequence", id],
-    (id, { signal }) => learning.listCourseProgress({ courseId: id }, { signal }),
+    (id) => (learnerId ? ["sequence", id, learnerId] : ["sequence", id]),
+    (id, { signal }) => learning.listCourseProgress({ courseId: id, learnerId }, { signal }),
   );
 }
 
@@ -444,11 +450,11 @@ export function useCourseSequence(courseId: () => string | undefined) {
  * the course sequence as tabs, and for the course picked, how many topics have each shade and its units numbered with
  * their own bars.
  */
-export function CourseBar(props: { stats: CourseStats | undefined; courseId: string; maxWidth?: number }) {
+export function CourseBar(props: { stats: CourseStats | undefined; courseId: string; learnerId?: string; maxWidth?: number }) {
   const open = signal(false);
   const picked = signal<string | undefined>(undefined);
   const insets = safeAreaInsets();
-  const sequence = useCourseSequence(() => (open() ? props.courseId : undefined));
+  const sequence = useCourseSequence(() => (open() ? props.courseId : undefined), props.learnerId);
   const summary = () => m().shades.summary(props.stats?.learned ?? 0, props.stats?.total ?? 0);
   const shown = (courses: readonly CourseUnits[]) =>
     courses.find((c) => c.courseId === (picked() ?? props.courseId)) ?? courses.find((c) => c.courseId === props.courseId);
@@ -496,7 +502,7 @@ export function CourseBar(props: { stats: CourseStats | undefined; courseId: str
                     label={m().graph.open}
                     onPress={() => {
                       open.set(false);
-                      nav.push({ name: "graph", courseId: c().courseId });
+                      nav.push({ name: "graph", courseId: c().courseId, ...(props.learnerId && { learnerId: props.learnerId }) });
                     }}
                   />
                 </View>

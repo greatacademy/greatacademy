@@ -9,9 +9,9 @@ export type Route =
   | { name: "courses" }
   | { name: "course"; courseId: string }
   | { name: "choose"; subjectId?: string; learnerId?: string; learnerName?: string; current?: string }
-  | { name: "map"; courseId: string }
-  | { name: "graph"; courseId: string }
-  | { name: "history"; courseId: string }
+  | { name: "map"; courseId: string; learnerId?: string }
+  | { name: "graph"; courseId: string; learnerId?: string }
+  | { name: "history"; courseId: string; learnerId?: string }
   | { name: "session"; sessionId: string }
   | { name: "talk"; courseId: string; conversationId: string }
   | { name: "sign-in" }

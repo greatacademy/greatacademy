@@ -16,14 +16,17 @@ import { Card, colors, ErrorNote, Icon, MonthField, Muted, Quiet, Ring } from ".
 
 const DAY = 86_400_000;
 
-/** useDashboard reads the dashboard of the course shown in a subject's tab, while the tab shows. */
+/** useDashboard reads the dashboard of the course shown in a subject's tab, the learner's or a followed learner's, while the tab shows. */
 export function useDashboard(visible: () => boolean, place: () => Place | undefined): Resource<GetDashboardResponse> {
-  const course = computed(() => (visible() && place()?.enrollment?.courseId) || undefined);
+  const course = computed(() => {
+    const here = place();
+    return (visible() && here?.enrollment?.courseId && { courseId: here.enrollment.courseId, learnerId: here.learnerId }) || undefined;
+  });
   return query(
     course,
-    (courseId) => ["dashboard", courseId],
-    async (courseId, { signal: abort }) => {
-      const dash = await learning.getDashboard({ courseId, timeZone: timeZone() }, { signal: abort });
+    ({ courseId, learnerId }) => (learnerId ? ["dashboard", courseId, learnerId] : ["dashboard", courseId]),
+    async ({ courseId, learnerId }, { signal: abort }) => {
+      const dash = await learning.getDashboard({ courseId, timeZone: timeZone(), learnerId }, { signal: abort });
       // A learner who finished the course was promoted: what names the current course is read again.
       if (dash.courseId !== courseId) markMoved();
       return dash;
@@ -170,7 +173,16 @@ export function WeeklyGoals(props: { dash: GetDashboardResponse; place: Place })
         icon={flag}
         title={m().goals}
         action={m().setGoals}
-        onAction={props.dash.canDecide ? () => nav.push({ name: "goals", subjectId: props.dash.subjectId }) : undefined}
+        onAction={
+          props.dash.canDecide
+            ? () =>
+                nav.push({
+                  name: "goals",
+                  subjectId: props.dash.subjectId,
+                  ...(props.place.learnerId && { learnerId: props.place.learnerId }),
+                })
+            : undefined
+        }
       />
       <If
         when={!paused() && goalWeek() > 0}
@@ -273,7 +285,7 @@ export function ForecastCard(props: { place: Place; dash: GetDashboardResponse; 
     busy.set(true);
     error.set("");
     try {
-      await learning.setEndDate({ subjectId: d().subjectId, endDate, learnerId: "" });
+      await learning.setEndDate({ subjectId: d().subjectId, endDate, learnerId: props.place.learnerId });
       editing.set(false);
       props.onChanged();
     } catch (e) {

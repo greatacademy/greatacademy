@@ -999,7 +999,7 @@ test("makes an invitation code while a guardian has to agree", async () => {
   await app.waitFor("text:ABCD1234");
 });
 
-test("follows a learner with a code and sets their daily limit", async () => {
+test("follows a learner with a code, opens on their Learn page and sets their daily limit", async () => {
   const limits: number[] = [];
   const app = await open("./App.tsx", {
     storage: { "ga.session": "tok.sig" },
@@ -1023,6 +1023,9 @@ test("follows a learner with a code and sets their daily limit", async () => {
   await app.waitFor("text:You are not following anyone yet.");
   await app.type("label:Invitation code", "ABCD1234");
   await app.press("role:button[Follow]");
+  // The learner's page opens on their Learn page, where a guardian chooses the course of a subject not started.
+  await app.waitFor("text:Choose a course in Mathematics");
+  await app.press("text:Permissions and data");
   await app.waitFor("text:Child account");
   await app.scroll("text:Child account", 600);
   await app.press("text:30");

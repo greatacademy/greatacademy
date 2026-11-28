@@ -37,14 +37,17 @@ function byDay(sessions: readonly FinishedSession[]): { day: string; sessions: F
   return days;
 }
 
-/** HistoryLine is one finished task: what it was, when (only the time under its day), its XP against the full XP and its score; it opens the task's result. */
-export function HistoryLine(props: { session: FinishedSession; timeOnly?: boolean }) {
+/**
+ * HistoryLine is one finished task: what it was, when (only the time under its day), its XP against the full XP and its
+ * score; it opens the task's result, unless `closed`, as a followed learner's, whose answers stay theirs.
+ */
+export function HistoryLine(props: { session: FinishedSession; timeOnly?: boolean; closed?: boolean }) {
   const about = () => (props.session.task ? describeTask(props.session.task) : undefined);
   const tone = () => (props.session.blownOff ? colors().warn : props.session.passed ? colors().good : colors().bad);
   return (
     <View
-      role="button"
-      onPress={() => nav.push({ name: "session", sessionId: props.session.id })}
+      role={props.closed ? undefined : "button"}
+      onPress={props.closed ? undefined : () => nav.push({ name: "session", sessionId: props.session.id })}
       style={{ alignItems: "center", borderColor: colors().line, borderTopWidth: 1, flexDirection: "row", gap: 12, paddingVertical: 10 }}
     >
       <View style={{ backgroundColor: tone(), borderRadius: 4, height: 32, width: 4 }} />
@@ -74,9 +77,14 @@ export function HistoryLine(props: { session: FinishedSession; timeOnly?: boolea
   );
 }
 
-/** History lists the tasks a learner finished in a course, newest first; each opens its result. */
-export function History(props: { courseId: string }) {
-  const rpc = query(["sessions", props.courseId], ({ signal }) => learning.listSessions({ courseId: props.courseId }, { signal }));
+/**
+ * History lists the tasks a learner finished in a course, newest first; each opens its result. A followed learner's,
+ * with learnerId, opens none: their answers stay theirs.
+ */
+export function History(props: { courseId: string; learnerId?: string }) {
+  const rpc = query(props.learnerId ? ["sessions", props.courseId, props.learnerId] : ["sessions", props.courseId], ({ signal }) =>
+    learning.listSessions({ courseId: props.courseId, learnerId: props.learnerId ?? "" }, { signal }),
+  );
   return (
     <NavPage headerStyle={headerStyle()} title={m().history} header={<Header title={m().history} />}>
       <View style={{ backgroundColor: colors().page, flex: 1 }}>
@@ -100,7 +108,7 @@ export function History(props: { courseId: string }) {
                           <Text style={{ color: d().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${d().xp} XP`}</Text>
                         </View>
                         <Each of={d().sessions} key={(session) => session.id}>
-                          {(session) => <HistoryLine session={session()} timeOnly />}
+                          {(session) => <HistoryLine session={session()} timeOnly closed={!!props.learnerId} />}
                         </Each>
                       </Card>
                     )}

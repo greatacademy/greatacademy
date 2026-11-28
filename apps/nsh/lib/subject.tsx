@@ -1,6 +1,7 @@
+import { create } from "@bufbuild/protobuf";
 import { resolveColorScheme, type SubjectColors, subjectColors } from "@ga/design";
 import type { ListCoursesResponse, Subject } from "@ga/proto/catalog/v1/catalog_pb";
-import type { Enrollment, GetProfileResponse } from "@ga/proto/learning/v1/learning_pb";
+import { type Enrollment, type GetProfileResponse, GetProfileResponseSchema } from "@ga/proto/learning/v1/learning_pb";
 import { colorScheme, computed, Image, platform, type Resource, Scroll, safeAreaInsets, signal, Text, View } from "nsh";
 import { Popover, Sheet } from "nsh/base";
 
@@ -11,13 +12,15 @@ import { m, tx } from "./i18n.ts";
 import { nav } from "./nav.ts";
 import { appearance, chooseSubject, subjectChoice } from "./prefs.ts";
 import { query } from "./query.ts";
-import { catalog, learning, timeZone } from "./rpc.ts";
+import { account, catalog, learning, timeZone } from "./rpc.ts";
 import { colors } from "./ui.tsx";
 
 /** PlaceData is what the subject pages read: the learner's profile and the catalog. */
 export interface PlaceData {
   readonly profile: GetProfileResponse;
   readonly list: ListCoursesResponse;
+  /** name is the followed learner's, when the place is theirs. */
+  readonly name?: string;
 }
 
 /**
@@ -30,6 +33,21 @@ export interface Place {
   readonly subject: Subject | undefined;
   readonly enrollment: Enrollment | undefined;
   readonly canDecide: boolean;
+  /**
+   * learnerId is the followed learner whose place it is, as their guardian sees it (docs/experience.md §5), or empty
+   * for the learner signed in.
+   */
+  readonly learnerId: string;
+  /** learnerName is the followed learner's name, or empty for the learner signed in. */
+  readonly learnerName: string;
+}
+
+/** PlaceSource is what a subject's page reads its place from: the learner's own, or a followed learner's. */
+export interface PlaceSource {
+  readonly rpc: Resource<PlaceData>;
+  readonly place: () => Place | undefined;
+  /** learnerId is the followed learner whose place it is, or empty for the learner signed in. */
+  readonly learnerId: string;
 }
 
 /** loadPlace reads the profile and the catalog together. */
@@ -58,7 +76,7 @@ export function subjectsOf(list: ListCoursesResponse): readonly Subject[] {
  * placeOf finds the subject to show: the one chosen on this device while it is in the catalog, else the subject of
  * the course most recently worked in, else the catalog's first.
  */
-export function placeOf(data: PlaceData, chosen: string): Place {
+export function placeOf(data: PlaceData, chosen: string, learnerId = "", learnerName = ""): Place {
   const subjects = subjectsOf(data.list);
   const enrollments = data.profile.enrollments;
   const subject =
@@ -69,11 +87,13 @@ export function placeOf(data: PlaceData, chosen: string): Place {
     subject,
     enrollment: enrollments.find((e) => e.subjectId === subject?.id),
     canDecide: data.profile.canDecide,
+    learnerId,
+    learnerName,
   };
 }
 
 /** usePlace reads the place while `source` holds, again each time it starts holding, as when a tab is shown again. */
-export function usePlace(source: () => boolean): { rpc: Resource<PlaceData>; place: () => Place | undefined } {
+export function usePlace(source: () => boolean): PlaceSource {
   const shown = computed(() => source() || undefined);
   const rpc = query(
     shown,
@@ -84,7 +104,28 @@ export function usePlace(source: () => boolean): { rpc: Resource<PlaceData>; pla
     const data = rpc();
     return data ? placeOf(data, subjectChoice()) : undefined;
   });
-  return { rpc, place };
+  return { rpc, place, learnerId: "" };
+}
+
+/**
+ * useLearnerPlace reads a followed learner's place, as their guardian sees it (docs/experience.md §5): their current
+ * courses, with the decisions the guardian's to make, in the subject `chosen` names, else the one they most recently
+ * worked in (§6).
+ */
+export function useLearnerPlace(learnerId: string, chosen: () => string): PlaceSource {
+  const rpc = query(["learner-place", learnerId], async ({ signal: abort }) => {
+    const [guarded, list] = await Promise.all([
+      account.getGuardedLearner({ learnerId, timeZone: timeZone() }, { signal: abort }),
+      catalog.listCourses({}, { signal: abort }),
+    ]);
+    const profile = create(GetProfileResponseSchema, { enrollments: guarded.learner?.enrollments ?? [], canDecide: true });
+    return { profile, list, name: guarded.learner?.name ?? "" };
+  });
+  const place = computed(() => {
+    const data = rpc();
+    return data ? placeOf(data, chosen(), learnerId, data.name) : undefined;
+  });
+  return { rpc, place, learnerId };
 }
 
 /** courseTitle names a course of the catalog by its id. */

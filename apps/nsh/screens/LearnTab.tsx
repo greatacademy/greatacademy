@@ -8,7 +8,7 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav, openTab } from "../lib/nav.ts";
 import { markChanged, query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
-import { courseTitle, type Place, usePlace } from "../lib/subject.tsx";
+import { courseTitle, type Place, type PlaceSource, usePlace } from "../lib/subject.tsx";
 import { colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Ring, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
@@ -25,7 +25,10 @@ const ASIDE_WIDTH = 320;
 /** RING_COLUMN is the width of the column of today's ring and its caption beside the course, in points. */
 const RING_COLUMN = 76;
 
-/** CourseHead heads the Learn tab, as on the web: the course, which opens the Progress tab, how far it is and what is due. */
+/**
+ * CourseHead heads the Learn tab, as on the web: the course, which opens the Progress tab (a followed learner's shows it
+ * beside), how far it is and what is due.
+ */
 function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boolean }) {
   const stats = () => props.dash.stats;
   const today = () => props.dash.xp?.today ?? 0;
@@ -41,8 +44,8 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
     <View style={{ gap: 6 }}>
       <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
         <Text
-          role="button"
-          onPress={() => openTab("progress")}
+          role={props.place.learnerId ? undefined : "button"}
+          onPress={props.place.learnerId ? undefined : () => openTab("progress")}
           style={{
             color: colors().ink,
             flexShrink: 1,
@@ -66,7 +69,7 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
       </View>
       <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
         <View style={{ flex: 1, maxWidth: 576 }}>
-          <CourseBar stats={stats()} courseId={props.dash.courseId} />
+          <CourseBar stats={stats()} courseId={props.dash.courseId} learnerId={props.place.learnerId} />
         </View>
         {side(<Text style={{ color: colors().muted, fontSize: 12, numberOfLines: 1 }}>{m().xpToday(today())}</Text>)}
       </View>
@@ -159,13 +162,16 @@ function Path(props: { label: JSX.Element; children: JSX.Element }) {
   );
 }
 
-/** RecentSteps ends the path with the learner's last three tasks in the course, the latest first, and opens the whole history. */
-function RecentSteps(props: { courseId: string; visible: () => boolean }) {
+/**
+ * RecentSteps ends the path with the learner's last three tasks in the course, the latest first, and opens the whole
+ * history. A followed learner's, with learnerId, open nothing: their answers stay theirs.
+ */
+function RecentSteps(props: { courseId: string; learnerId: string; visible: () => boolean }) {
   const shown = computed(() => (props.visible() && props.courseId) || undefined);
   const rpc = query(
     shown,
-    (courseId) => ["sessions", courseId],
-    (courseId, { signal: abort }) => learning.listSessions({ courseId }, { signal: abort }),
+    (courseId) => (props.learnerId ? ["sessions", courseId, props.learnerId] : ["sessions", courseId]),
+    (courseId, { signal: abort }) => learning.listSessions({ courseId, learnerId: props.learnerId }, { signal: abort }),
   );
   const recent = () => rpc()?.sessions.slice(0, 3) ?? [];
   // A path of its own, apart from what comes next: the order runs back in time here.
@@ -175,13 +181,15 @@ function RecentSteps(props: { courseId: string; visible: () => boolean }) {
         label={
           <PathLabel
             action={
-              <Text
-                role="button"
-                onPress={() => nav.push({ name: "history", courseId: props.courseId })}
-                style={{ color: colors().accent, fontSize: 13 }}
-              >
-                {m().seeAll}
-              </Text>
+              props.learnerId ? undefined : (
+                <Text
+                  role="button"
+                  onPress={() => nav.push({ name: "history", courseId: props.courseId })}
+                  style={{ color: colors().accent, fontSize: 13 }}
+                >
+                  {m().seeAll}
+                </Text>
+              )
             }
           >
             {m().recentTasks}
@@ -192,7 +200,10 @@ function RecentSteps(props: { courseId: string; visible: () => boolean }) {
           {(session) => {
             const about = () => (session().task ? describeTask(session().task as Task) : undefined);
             return (
-              <View role="button" onPress={() => nav.push({ name: "session", sessionId: session().id })}>
+              <View
+                role={props.learnerId ? undefined : "button"}
+                onPress={props.learnerId ? undefined : () => nav.push({ name: "session", sessionId: session().id })}
+              >
                 <PathRow node={<PathNode state="done" passed={session().passed} />}>
                   <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
                     <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
@@ -270,7 +281,10 @@ function Aside(props: { place: Place; dash: GetDashboardResponse; visible: () =>
       <EarnedCard xp={props.dash.xp} />
       <WeeklyGoals dash={props.dash} place={props.place} />
       <ForecastCard place={props.place} dash={props.dash} onChanged={props.onChanged} />
-      <LeagueCard visible={props.visible} />
+      {/* The league is the learner's own, apart from what a guardian follows. */}
+      <If when={!props.place.learnerId}>
+        <LeagueCard visible={props.visible} />
+      </If>
     </>
   );
 }
@@ -311,10 +325,12 @@ function Today(props: {
     });
   // A wide window keeps the goals in a column beside the tasks, as the web's learn page does.
   const wide = () => windowSize().width >= ASIDE_FROM;
+  // A followed learner's page shows their tasks without starting any: only the learner studies.
+  const guarded = () => !!props.place.learnerId;
   return (
     <Loaded rpc={props.dash} skeleton={<Skeleton rows={3} />}>
       {(d) => (
-        <PullScroll onRefresh={props.dash.refetch} refreshing={props.dash.state() === "refreshing"} underBar>
+        <PullScroll onRefresh={props.dash.refetch} refreshing={props.dash.state() === "refreshing"} underBar={!props.place.learnerId}>
           {/* The course heads the page across it, as on the web; the column of cards starts beside the path below it. */}
           <CourseHead place={props.place} dash={d()} ring={!wide()} />
           <View
@@ -327,8 +343,8 @@ function Today(props: {
           >
             <View style={{ flexBasis: wide() ? 0 : "auto", flexGrow: 1, flexShrink: 1, gap: 12, minWidth: 0 }}>
               <Promoted dash={d()} />
-              <PlacementReport dash={d()} onAnswered={props.onAnswered} />
-              <StartEarlier dash={d()} onChosen={props.onAnswered} />
+              <PlacementReport dash={d()} learnerId={props.place.learnerId} onAnswered={props.onAnswered} />
+              <StartEarlier dash={d()} learnerId={props.place.learnerId} onChosen={props.onAnswered} />
               <CourseDone dash={d()} />
               <View style={{ alignItems: "baseline", flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 4 }}>
                 <Text style={{ color: colors().ink, flex: 1, fontSize: 18, fontWeight: "600" }}>{m().learningPath}</Text>
@@ -353,7 +369,7 @@ function Today(props: {
                         task={task()}
                         action={m().resume}
                         primary
-                        onStart={() => nav.push({ name: "session", sessionId: d().active?.id ?? "" })}
+                        onStart={guarded() ? undefined : () => nav.push({ name: "session", sessionId: d().active?.id ?? "" })}
                       />
                     </PathRow>
                   )}
@@ -371,8 +387,8 @@ function Today(props: {
                           action={m().start}
                           busy={busy()}
                           primary={first()}
-                          onStart={d().active ? undefined : () => void start(d().courseId, task())}
-                          extra={!d().active && task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
+                          onStart={d().active || guarded() ? undefined : () => void start(d().courseId, task())}
+                          extra={!d().active && !guarded() && task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
                         />
                       </PathRow>
                     );
@@ -385,10 +401,13 @@ function Today(props: {
                 </If>
               </Path>
               <View style={{ marginTop: 44 }}>
-                <RecentSteps courseId={d().courseId} visible={props.visible} />
+                <RecentSteps courseId={d().courseId} learnerId={props.place.learnerId} visible={props.visible} />
               </View>
-              <Essays essays={d().essays} />
-              <Conversations courseId={d().courseId} visible={props.visible} />
+              {/* Essays and conversations are the learner's own words, not opened to a guardian. */}
+              <If when={!guarded()}>
+                <Essays essays={d().essays} />
+                <Conversations courseId={d().courseId} visible={props.visible} />
+              </If>
               <If when={!wide()}>
                 <Aside place={props.place} dash={d()} visible={props.visible} onChanged={props.onChanged} />
               </If>
@@ -409,8 +428,8 @@ function Today(props: {
  * LearnTab is the first tab, the Learn page of the subject shown (docs/experience.md §3): the task in progress, the
  * course's next tasks and the subject's weekly goals; a subject with no course yet starts with choosing one.
  */
-export function LearnTab(props: { visible: () => boolean }) {
-  const { rpc, place } = usePlace(props.visible);
+export function LearnTab(props: { visible: () => boolean; source?: PlaceSource }) {
+  const { rpc, place } = props.source ?? usePlace(props.visible);
   const dash = useDashboard(props.visible, place);
   // The launch's mark leaves once this first page has its answer, or its error.
   effect(() => {

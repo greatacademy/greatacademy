@@ -10,10 +10,13 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { markChanged } from "../lib/query.ts";
 import { learning } from "../lib/rpc.ts";
-import { courseTitle, type Place, SubjectMark, tint, usePlace } from "../lib/subject.tsx";
+import { courseTitle, type Place, type PlaceSource, SubjectMark, tint, usePlace } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, Icon, Loaded, Muted, PullScroll, Quiet, Skeleton } from "../lib/ui.tsx";
 import { CourseBar } from "./CourseMap.tsx";
 import { CardTitle, useDashboard } from "./SubjectCards.tsx";
+
+/** forLearner names a followed learner's place for choosing a course for them, and nothing for the learner's own. */
+const forLearner = (place: Place) => (place.learnerId ? { learnerId: place.learnerId, learnerName: place.learnerName } : {});
 
 /**
  * SubjectStart is a subject the learner has no course in yet: the way to choose one, or, for the learner of a
@@ -22,12 +25,15 @@ import { CardTitle, useDashboard } from "./SubjectCards.tsx";
 export function SubjectStart(props: { place: Place; onRefresh: () => void; refreshing: boolean }) {
   const subject = () => tx(props.place.subject?.title);
   return (
-    <PullScroll onRefresh={props.onRefresh} refreshing={props.refreshing} underBar>
+    <PullScroll onRefresh={props.onRefresh} refreshing={props.refreshing} underBar={!props.place.learnerId}>
       <Card>
         <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>{m().chooseIn(subject())}</Text>
         <Muted>{props.place.canDecide ? m().chooseBody : m().guardianChoosesWait}</Muted>
         <If when={props.place.canDecide}>
-          <Action label={m().chooseCourse} onPress={() => nav.push({ name: "choose", subjectId: props.place.subject?.id ?? "" })} />
+          <Action
+            label={m().chooseCourse}
+            onPress={() => nav.push({ name: "choose", subjectId: props.place.subject?.id ?? "", ...forLearner(props.place) })}
+          />
         </If>
       </Card>
     </PullScroll>
@@ -60,7 +66,7 @@ function CurrentCourse(props: { place: Place; courseId: string }) {
       <If when={tx(course()?.description)}>
         <Text style={{ color: colors().muted, fontSize: 14, lineHeight: 20 }}>{tx(course()?.description)}</Text>
       </If>
-      <CourseBar stats={stats()} courseId={props.courseId} maxWidth={448} />
+      <CourseBar stats={stats()} courseId={props.courseId} learnerId={props.place.learnerId} maxWidth={448} />
       <View style={{ alignSelf: "flex-start" }}>
         <Quiet label={m().courseOutline} onPress={() => nav.push({ name: "course", courseId: props.courseId })} />
       </View>
@@ -78,7 +84,9 @@ function ChangeCourse(props: { place: Place; courseId: string }) {
         <View style={{ alignSelf: "flex-start" }}>
           <Quiet
             label={m().changeCourse}
-            onPress={() => nav.push({ name: "choose", subjectId: props.place.subject?.id ?? "", current: props.courseId })}
+            onPress={() =>
+              nav.push({ name: "choose", subjectId: props.place.subject?.id ?? "", current: props.courseId, ...forLearner(props.place) })
+            }
           />
         </View>
       </If>
@@ -90,7 +98,7 @@ function ChangeCourse(props: { place: Place; courseId: string }) {
  * StartOver lets whoever decides for the learner start the subject over (docs/experience.md §3): retake the course's
  * diagnostic, or reset the subject's knowledge profile. Each asks first; XP and history stay.
  */
-function StartOver(props: { dash: GetDashboardResponse; onDone: () => void }) {
+function StartOver(props: { dash: GetDashboardResponse; learnerId: string; onDone: () => void }) {
   const busy = signal(false);
   const error = signal("");
   const run = async (what: "retake" | "reset") => {
@@ -106,8 +114,8 @@ function StartOver(props: { dash: GetDashboardResponse; onDone: () => void }) {
     busy.set(true);
     error.set("");
     try {
-      if (what === "retake") await learning.retakeDiagnostic({ courseId: props.dash.courseId, learnerId: "" });
-      else await learning.resetKnowledge({ subjectId: props.dash.subjectId, learnerId: "" });
+      if (what === "retake") await learning.retakeDiagnostic({ courseId: props.dash.courseId, learnerId: props.learnerId });
+      else await learning.resetKnowledge({ subjectId: props.dash.subjectId, learnerId: props.learnerId });
       props.onDone();
     } catch (e) {
       error.set(errorText(e));
@@ -163,8 +171,8 @@ function StartOver(props: { dash: GetDashboardResponse; onDone: () => void }) {
  * CourseTab is the Course page of the subject shown (docs/experience.md §3): the current course and the decisions to
  * change it or start the subject over, which only whoever decides for the learner makes.
  */
-export function CourseTab(props: { visible: () => boolean }) {
-  const { rpc, place } = usePlace(props.visible);
+export function CourseTab(props: { visible: () => boolean; source?: PlaceSource }) {
+  const { rpc, place } = props.source ?? usePlace(props.visible);
   const dash = useDashboard(props.visible, place);
   const startedOver = () => {
     markChanged();
@@ -182,12 +190,12 @@ export function CourseTab(props: { visible: () => boolean }) {
                 else={<SubjectStart place={here()} onRefresh={rpc.refetch} refreshing={rpc.state() === "refreshing"} />}
               >
                 {(enrollment) => (
-                  <PullScroll onRefresh={rpc.refetch} refreshing={rpc.state() === "refreshing"} underBar>
+                  <PullScroll onRefresh={rpc.refetch} refreshing={rpc.state() === "refreshing"} underBar={!here().learnerId}>
                     <View style={{ gap: 16 }}>
                       <CurrentCourse place={here()} courseId={enrollment().courseId} />
                       <ChangeCourse place={here()} courseId={enrollment().courseId} />
                       <If when={here().canDecide}>
-                        <If when={dash()}>{(d) => <StartOver dash={d()} onDone={startedOver} />}</If>
+                        <If when={dash()}>{(d) => <StartOver dash={d()} learnerId={here().learnerId} onDone={startedOver} />}</If>
                       </If>
                     </View>
                   </PullScroll>

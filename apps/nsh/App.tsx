@@ -136,11 +136,11 @@ function App() {
                 />
               );
             case "map":
-              return <CourseMap courseId={route.courseId} />;
+              return <CourseMap courseId={route.courseId} learnerId={route.learnerId} />;
             case "graph":
-              return <TopicGraph courseId={route.courseId} />;
+              return <TopicGraph courseId={route.courseId} learnerId={route.learnerId} />;
             case "history":
-              return <History courseId={route.courseId} />;
+              return <History courseId={route.courseId} learnerId={route.learnerId} />;
             case "session":
               return <Player sessionId={route.sessionId} />;
             case "talk":

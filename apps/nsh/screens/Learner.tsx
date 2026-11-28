@@ -4,8 +4,9 @@ import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { dateOf, p } from "../lib/privacy-text.ts";
 import { query } from "../lib/query.ts";
-import { account, catalog, learning, privacy, timeZone } from "../lib/rpc.ts";
-import { courseTitle, SubjectMark, subjectsOf, tint } from "../lib/subject.tsx";
+import { account, privacy, timeZone } from "../lib/rpc.ts";
+import type { Place } from "../lib/subject.tsx";
+import { SubjectMark, tint, useLearnerPlace } from "../lib/subject.tsx";
 import {
   Card,
   ConfirmField,
@@ -22,29 +23,107 @@ import {
   Segmented,
   Skeleton,
 } from "../lib/ui.tsx";
+import { CourseTab } from "./CourseTab.tsx";
 import { Header } from "./Header.tsx";
-import { CourseDone, PlacementReport, StartEarlier } from "./PlacementReport.tsx";
+import { LearnTab } from "./LearnTab.tsx";
 import { bandName, confirm, ScopeRow } from "./Privacy.tsx";
-import { openWeb } from "./Settings.tsx";
-import { Bar } from "./SubjectCards.tsx";
+import { Progress } from "./Progress.tsx";
 
 const LIMITS = ["0", "15", "30", "45", "60", "90"] as const;
 
-/** Learner is how a followed learner is doing, with what their guardian may agree to, limit and delete. */
+/** LearnerPage is a page of a followed learner's: their Learn, Progress and Course pages, or what their guardian controls. */
+type LearnerPage = "learn" | "progress" | "course" | "controls";
+
+/** SubjectChips switch between the subjects of a followed learner's page, as the web's tabs of subjects do. */
+function SubjectChips(props: { place: Place; onPick: (id: string) => void }) {
+  return (
+    <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
+      <Each of={[...props.place.subjects]} key={(subject) => subject.id}>
+        {(subject) => {
+          const on = () => subject().id === props.place.subject?.id;
+          return (
+            <View
+              role="button"
+              accessibilityState={{ selected: on() }}
+              onPress={() => props.onPick(subject().id)}
+              style={{
+                alignItems: "center",
+                backgroundColor: on() ? tint(subject()).soft : "transparent",
+                borderColor: on() ? tint(subject()).strong : colors().line,
+                borderRadius: 999,
+                borderWidth: 1,
+                flexDirection: "row",
+                gap: 6,
+                paddingHorizontal: 12,
+                paddingVertical: 6,
+              }}
+            >
+              <SubjectMark subject={subject()} size={20} />
+              <Text style={{ color: colors().ink, fontSize: 14, fontWeight: on() ? "600" : "400" }}>{tx(subject().title)}</Text>
+            </View>
+          );
+        }}
+      </Each>
+    </View>
+  );
+}
+
+/**
+ * Learner is a followed learner's page (docs/experience.md §5): the same switcher of subjects, opening on the one they
+ * most recently worked in, and their Learn, Progress and Course pages, read-only but for the decisions the guardian's to
+ * make; beside them what the guardian may agree to, limit and delete.
+ */
 export function Learner(props: { learnerId: string }) {
+  const subject = signal("");
+  const page = signal<LearnerPage>("learn");
+  const source = useLearnerPlace(props.learnerId, subject);
+  const shown = (which: LearnerPage) => () => page() === which;
+  const name = computed(() => source.rpc()?.name ?? "");
+  return (
+    <NavPage headerStyle={headerStyle()} title={name()} header={<Header title={name()} />}>
+      <View style={{ backgroundColor: colors().page, flex: 1 }}>
+        <View style={{ alignSelf: "center", gap: 12, maxWidth: 1024, paddingHorizontal: 16, paddingTop: 12, width: "100%" }}>
+          <If when={source.place()}>{(here) => <SubjectChips place={here()} onPick={(id) => subject.set(id)} />}</If>
+          <Segmented
+            label={name()}
+            labelHidden
+            items={[
+              { value: "learn", title: m().tabLearn },
+              { value: "progress", title: m().tabProgress },
+              { value: "course", title: m().tabCourse },
+              { value: "controls", title: p().guardianControls },
+            ]}
+            value={page()}
+            onChange={(value) => page.set(value)}
+          />
+        </View>
+        <View style={{ flex: 1 }}>
+          <If when={page() === "learn"}>
+            <LearnTab visible={shown("learn")} source={source} />
+          </If>
+          <If when={page() === "progress"}>
+            <Progress visible={shown("progress")} source={source} />
+          </If>
+          <If when={page() === "course"}>
+            <CourseTab visible={shown("course")} source={source} />
+          </If>
+          <If when={page() === "controls"}>
+            <Controls learnerId={props.learnerId} />
+          </If>
+        </View>
+      </View>
+    </NavPage>
+  );
+}
+
+/** Controls are what a guardian may agree to, limit and delete for a followed learner, and the way to stop following. */
+function Controls(props: { learnerId: string }) {
   const data = query(["learner", props.learnerId], async ({ signal: abort }) => {
-    const [learner, consents, list] = await Promise.all([
+    const [learner, consents] = await Promise.all([
       account.getGuardedLearner({ learnerId: props.learnerId, timeZone: timeZone() }, { signal: abort }),
       privacy.listConsents({ learnerId: props.learnerId }, { signal: abort }),
-      catalog.listCourses({}, { signal: abort }),
     ]);
-    // Each course's dashboard carries its diagnostic report, for the guardian to answer.
-    const dashboards = await Promise.all(
-      (learner.learner?.enrollments ?? []).map((e) =>
-        learning.getDashboard({ courseId: e.courseId, timeZone: timeZone(), learnerId: props.learnerId }, { signal: abort }),
-      ),
-    );
-    return { learner, consents, list, dashboards };
+    return { learner, consents };
   });
   const name = computed(() => data()?.learner.learner?.name ?? "");
   const busy = signal(false);
@@ -74,183 +153,115 @@ export function Learner(props: { learnerId: string }) {
     });
   };
   const limitValue = (minutes: number): (typeof LIMITS)[number] => LIMITS.find((value) => Number(value) === minutes) ?? "0";
+  const stopFollowing = async () => {
+    if (!(await confirm(m().stopFollowing, m().stopFollowingConfirm(name()), m().stopFollowing))) return;
+    await act(async () => {
+      await account.removeGuardedLearner({ learnerId: props.learnerId });
+      nav.pop();
+    });
+  };
 
   return (
-    <NavPage headerStyle={headerStyle()} title={name()} header={<Header title={name()} />}>
-      <View style={{ backgroundColor: colors().page, flex: 1 }}>
-        <Loaded rpc={data} skeleton={<Skeleton rows={4} />}>
-          {(loaded) => {
-            const learner = () => loaded().learner.learner;
-            const consents = () => loaded().consents;
-            const shown = () => consents().scopes.filter((s) => s.scope !== "research");
-            return (
-              <PullScroll onRefresh={data.refetch} refreshing={data.state() === "refreshing"}>
-                <View style={{ gap: 20 }}>
-                  <Card>
-                    <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
-                      <Text style={{ color: colors().ink, flex: 1, fontSize: 17, fontWeight: "600" }}>{bandName(consents().band)}</Text>
-                      <If when={learner()?.studying}>
-                        <Text style={{ color: colors().good, fontSize: 13 }}>{p().studyingNow}</Text>
-                      </If>
-                    </View>
-                    <Muted>{`${m().xpToday(learner()?.xp?.today ?? 0)} · ${m().xpWeek(learner()?.xp?.week ?? 0)}`}</Muted>
-                    <Muted>
-                      {(learner()?.lastActiveAt ?? 0n) > 0n ? p().lastActive(dateOf(learner()?.lastActiveAt ?? 0n)) : p().notStartedYet}
-                    </Muted>
-                    <If when={learner()?.recent}>
-                      {(recent) => (
-                        <Muted>
-                          {[
-                            `${p().recentWork}: ${p().recentLessons(recent().lessons, recent().failedLessons)}`,
-                            recent().blownOff > 0 ? p().recentBlownOff(recent().blownOff) : "",
-                          ]
-                            .filter(Boolean)
-                            .join(" · ")}
-                        </Muted>
-                      )}
-                    </If>
-                  </Card>
-                  <Each of={[...subjectsOf(loaded().list)]} key={(subject) => subject.id}>
-                    {(subject) => {
-                      const enrollment = () => loaded().learner.learner?.enrollments.find((e) => e.subjectId === subject().id);
-                      const dash = () => loaded().dashboards.find((d) => d.courseId === enrollment()?.courseId);
-                      return (
-                        <View style={{ gap: 8 }}>
-                          <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
-                            <SubjectMark subject={subject()} size={22} />
-                            <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "600" }}>{tx(subject().title)}</Text>
-                          </View>
-                          <Card>
-                            <If
-                              when={enrollment()}
-                              else={
-                                <Row
-                                  title={m().chooseForChild(name())}
-                                  detail={m().subjectNotStarted}
-                                  onPress={() =>
-                                    nav.push({ name: "choose", subjectId: subject().id, learnerId: props.learnerId, learnerName: name() })
-                                  }
-                                />
-                              }
-                            >
-                              {(e) => (
-                                <>
-                                  <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>
-                                    {courseTitle(loaded().list, e().courseId)}
-                                  </Text>
-                                  <Bar
-                                    share={(e().stats?.learned ?? 0) / Math.max(1, e().stats?.total ?? 0)}
-                                    color={tint(subject()).strong}
-                                  />
-                                  <Muted>
-                                    {[
-                                      m().topicsLearned(e().stats?.learned ?? 0, e().stats?.total ?? 0),
-                                      (e().stats?.due ?? 0) > 0 ? m().dueReviews(e().stats?.due ?? 0) : "",
-                                      m().subjectToday(e().xp?.today ?? 0, e().xp?.goalToday ?? 0),
-                                    ]
-                                      .filter(Boolean)
-                                      .join(" · ")}
-                                  </Muted>
-                                  <If when={dash()}>
-                                    {(d) => (
-                                      <>
-                                        <PlacementReport dash={d()} learnerId={props.learnerId} onAnswered={() => data.refetch()} />
-                                        <StartEarlier dash={d()} learnerId={props.learnerId} onChosen={() => data.refetch()} />
-                                        <CourseDone dash={d()} />
-                                      </>
-                                    )}
-                                  </If>
-                                  <Row
-                                    title={m().goals}
-                                    onPress={() => nav.push({ name: "goals", subjectId: subject().id, learnerId: props.learnerId })}
-                                  />
-                                  <Row
-                                    title={m().changeCourse}
-                                    onPress={() =>
-                                      nav.push({
-                                        name: "choose",
-                                        subjectId: subject().id,
-                                        learnerId: props.learnerId,
-                                        learnerName: name(),
-                                        current: e().courseId,
-                                      })
-                                    }
-                                  />
-                                </>
-                              )}
-                            </If>
-                          </Card>
-                        </View>
-                      );
-                    }}
-                  </Each>
-                  <Card>
-                    <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>{p().guardianControls}</Text>
-                    <If when={!shown().some((s) => s.canGrant || s.inForce)}>
-                      <Muted>{p().needVerification}</Muted>
-                    </If>
-                    <Each of={shown()} key={(s) => s.scope}>
-                      {(state) => (
-                        <ScopeRow
-                          state={state()}
-                          consents={consents().consents}
-                          busy={busy()}
-                          onGrant={() => void act(() => privacy.grantConsent({ learnerId: props.learnerId, scope: state().scope }))}
-                          onWithdraw={() => void act(() => privacy.withdrawConsent({ learnerId: props.learnerId, scope: state().scope }))}
-                        />
-                      )}
-                    </Each>
-                  </Card>
-                  <Section title={p().timeLimit}>
-                    <Segmented
-                      label={p().timeLimit}
-                      items={LIMITS.map((value) => ({ value, title: value === "0" ? p().noLimit : value }))}
-                      value={limitValue(consents().dailyMinutes)}
-                      onChange={(value) =>
-                        void act(() => privacy.setTimeLimit({ learnerId: props.learnerId, minutes: Number(value) }), p().saved)
-                      }
-                    />
-                    <Muted>{p().limitBody}</Muted>
-                  </Section>
-                  <Section title={p().yourData}>
-                    <Row title={p().guardianDeleteText} detail={p().deleteTextBody} tone="bad" onPress={() => void clearText()} />
-                    <If when={consents().managed}>
-                      <Field
-                        label={p().resetPassword}
-                        value={password()}
-                        onChange={(v) => password.set(v)}
-                        masked
-                        autoComplete="new-password"
-                      />
-                      <ConfirmField value={again()} password={password()} onChange={(v) => again.set(v)} />
-                      <Quiet
-                        label={p().save}
-                        disabled={busy() || password().length < 8 || again() !== password()}
-                        onPress={() =>
-                          void act(async () => {
-                            await privacy.resetChildPassword({ learnerId: props.learnerId, password: password() });
-                            password.set("");
-                            again.set("");
-                          }, p().saved)
-                        }
-                      />
-                    </If>
-                    <Row title={p().onTheWeb} onPress={() => void openWeb(`/guardian/${props.learnerId}`)} />
-                  </Section>
-                  <If when={note()}>
-                    <Text android={{ accessibilityLiveRegion: "polite" }} style={{ color: colors().good, fontSize: 14 }}>
-                      {note()}
-                    </Text>
-                  </If>
-                  <If when={error()}>
-                    <ErrorNote message={error()} />
+    <Loaded rpc={data} skeleton={<Skeleton rows={4} />}>
+      {(loaded) => {
+        const learner = () => loaded().learner.learner;
+        const consents = () => loaded().consents;
+        const shown = () => consents().scopes.filter((s) => s.scope !== "research");
+        return (
+          <PullScroll onRefresh={data.refetch} refreshing={data.state() === "refreshing"}>
+            <View style={{ gap: 20 }}>
+              <Card>
+                <View style={{ alignItems: "center", flexDirection: "row", gap: 8 }}>
+                  <Text style={{ color: colors().ink, flex: 1, fontSize: 17, fontWeight: "600" }}>{bandName(consents().band)}</Text>
+                  <If when={learner()?.studying}>
+                    <Text style={{ color: colors().good, fontSize: 13 }}>{p().studyingNow}</Text>
                   </If>
                 </View>
-              </PullScroll>
-            );
-          }}
-        </Loaded>
-      </View>
-    </NavPage>
+                <Muted>{`${m().xpToday(learner()?.xp?.today ?? 0)} · ${m().xpWeek(learner()?.xp?.week ?? 0)}`}</Muted>
+                <Muted>
+                  {(learner()?.lastActiveAt ?? 0n) > 0n ? p().lastActive(dateOf(learner()?.lastActiveAt ?? 0n)) : p().notStartedYet}
+                </Muted>
+                <If when={learner()?.recent}>
+                  {(recent) => (
+                    <Muted>
+                      {[
+                        `${p().recentWork}: ${p().recentLessons(recent().lessons, recent().failedLessons)}`,
+                        recent().blownOff > 0 ? p().recentBlownOff(recent().blownOff) : "",
+                      ]
+                        .filter(Boolean)
+                        .join(" · ")}
+                    </Muted>
+                  )}
+                </If>
+              </Card>
+              <Card>
+                <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>{p().guardianControls}</Text>
+                <If when={!shown().some((s) => s.canGrant || s.inForce)}>
+                  <Muted>{p().needVerification}</Muted>
+                </If>
+                <Each of={shown()} key={(s) => s.scope}>
+                  {(state) => (
+                    <ScopeRow
+                      state={state()}
+                      consents={consents().consents}
+                      busy={busy()}
+                      onGrant={() => void act(() => privacy.grantConsent({ learnerId: props.learnerId, scope: state().scope }))}
+                      onWithdraw={() => void act(() => privacy.withdrawConsent({ learnerId: props.learnerId, scope: state().scope }))}
+                    />
+                  )}
+                </Each>
+              </Card>
+              <Section title={p().timeLimit}>
+                <Segmented
+                  label={p().timeLimit}
+                  items={LIMITS.map((value) => ({ value, title: value === "0" ? p().noLimit : value }))}
+                  value={limitValue(consents().dailyMinutes)}
+                  onChange={(value) =>
+                    void act(() => privacy.setTimeLimit({ learnerId: props.learnerId, minutes: Number(value) }), p().saved)
+                  }
+                />
+                <Muted>{p().limitBody}</Muted>
+              </Section>
+              <Section title={p().yourData}>
+                <Row title={p().guardianDeleteText} detail={p().deleteTextBody} tone="bad" onPress={() => void clearText()} />
+                <If when={consents().managed}>
+                  <Field
+                    label={p().resetPassword}
+                    value={password()}
+                    onChange={(v) => password.set(v)}
+                    masked
+                    autoComplete="new-password"
+                  />
+                  <ConfirmField value={again()} password={password()} onChange={(v) => again.set(v)} />
+                  <Quiet
+                    label={p().save}
+                    disabled={busy() || password().length < 8 || again() !== password()}
+                    onPress={() =>
+                      void act(async () => {
+                        await privacy.resetChildPassword({ learnerId: props.learnerId, password: password() });
+                        password.set("");
+                        again.set("");
+                      }, p().saved)
+                    }
+                  />
+                </If>
+              </Section>
+              {/* A managed account is the guardian's own, which they delete rather than stop following. */}
+              <If when={!consents().managed}>
+                <Row title={m().stopFollowing} tone="bad" onPress={() => void stopFollowing()} />
+              </If>
+              <If when={note()}>
+                <Text android={{ accessibilityLiveRegion: "polite" }} style={{ color: colors().good, fontSize: 14 }}>
+                  {note()}
+                </Text>
+              </If>
+              <If when={error()}>
+                <ErrorNote message={error()} />
+              </If>
+            </View>
+          </PullScroll>
+        );
+      }}
+    </Loaded>
   );
 }
