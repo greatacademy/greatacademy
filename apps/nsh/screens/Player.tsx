@@ -185,16 +185,20 @@ function PlayerHeader(props: { session: Session; subject: Subject | undefined; a
   );
 }
 
-/** AnswerActions are the actions under an answer, as on the web: as wide as their labels, the main one first. */
+/**
+ * AnswerActions are the actions under an answer, as on the web: as wide as their labels, the main one first, which
+ * `mainDisabled` turns off (as the check is until there is an answer).
+ */
 function AnswerActions(props: {
   main: { label: string; onPress: () => void };
   quiet?: { label: string; onPress: () => void } | undefined;
   disabled?: boolean;
+  mainDisabled?: boolean;
 }) {
   return (
     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 12 }}>
       <View style={{ minWidth: 96 }}>
-        <Action label={props.main.label} disabled={props.disabled} onPress={props.main.onPress} />
+        <Action label={props.main.label} disabled={props.disabled || props.mainDisabled} onPress={props.main.onPress} />
       </View>
       <If when={props.quiet}>{(quiet) => <Quiet label={quiet().label} disabled={props.disabled} onPress={quiet().onPress} />}</If>
     </View>
@@ -827,6 +831,7 @@ function QuestionFlow(props: {
               main={{ label: m().submit, onPress: () => void send(false) }}
               quiet={question.canSkip ? { label: m().dontKnow, onPress: () => void send(true) } : undefined}
               disabled={busy()}
+              mainDisabled={response().trim() === ""}
             />
           </If>
           <If when={props.answered()}>
