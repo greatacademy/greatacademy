@@ -5,7 +5,7 @@ const LANGUAGE_KEY = "ga.language";
 const SIDEBAR_WIDTH_KEY = "ga.sidebar-width";
 
 /** SIDEBAR_WIDTHS are the narrowest and the widest a desktop's sidebar is in full, in points; it starts at the narrowest. */
-export const SIDEBAR_WIDTHS = { min: 200, max: 320 };
+export const SIDEBAR_WIDTHS = { min: 160, max: 320 };
 
 /** LanguageChoice is the app's language: the device's, or one the learner chose. */
 export type LanguageChoice = "system" | "en" | "zh-CN";

@@ -4,7 +4,6 @@ import { THEMES, type Theme } from "@ga/design";
 import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   BookOpen,
-  Books,
   CaretDown,
   CaretUpDown,
   ChartLineUp,
@@ -308,8 +307,8 @@ function SidebarResizer() {
 
 /**
  * Sidebar is the site's navigation on a wide screen for a signed-in learner, as in the desktop apps (docs/experience.md
- * §4): the logo, the subject chip with its switcher and the subject's three pages, then the league, the learners
- * followed and the catalog, and at the foot the account. Its right edge resizes it; the language sits at the page's top
+ * §4): the logo, the subject chip with its switcher and the subject's three pages, then the league and the learners
+ * followed, and at the foot the account. Its right edge resizes it; the language sits at the page's top
  * right instead.
  */
 function Sidebar({ guards }: { guards: boolean }) {
@@ -339,12 +338,13 @@ function Sidebar({ guards }: { guards: boolean }) {
   const weight = (active: boolean) => (active ? "fill" : "regular");
   return (
     <aside
-      className="fixed inset-y-0 left-0 z-20 flex flex-col gap-6 border-r border-line bg-surface/85 px-3 py-4 backdrop-blur max-lg:hidden"
+      className="fixed inset-y-0 left-0 z-20 flex flex-col gap-6 border-r border-line bg-surface/85 px-3 py-4 backdrop-blur @container max-lg:hidden"
       style={{ width: SIDEBAR_WIDTH }}
     >
       <Link to="/" className="flex items-center gap-2.5 px-2 font-semibold tracking-tight" aria-label="Great Academy">
         <Logo size={28} />
-        <span>Great Academy</span>
+        {/* The name on one line where it fits; a narrow sidebar keeps the logo alone. */}
+        <span className="whitespace-nowrap @max-[166px]:hidden">Great Academy</span>
       </Link>
       {subject && (
         <div data-subject={subject.id} className="space-y-4">
@@ -372,9 +372,6 @@ function Sidebar({ guards }: { guards: boolean }) {
             <UsersThree size={20} weight={weight(pathname.startsWith("/guardian"))} /> {m.navLearners}
           </Link>
         )}
-        <Link to="/courses" className={other(pathname.startsWith("/courses"))}>
-          <Books size={20} weight={weight(pathname.startsWith("/courses"))} /> {m.courses}
-        </Link>
       </nav>
       <div className="mt-auto border-t border-line pt-3">
         <AccountMenu up>

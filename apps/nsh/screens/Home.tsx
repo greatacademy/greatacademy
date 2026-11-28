@@ -5,8 +5,6 @@ import { TabBar } from "nsh/mobile";
 
 import bookOpen from "../assets/icons/book-open.svg";
 import bookOpenFill from "../assets/icons/book-open-fill.svg";
-import books from "../assets/icons/books.svg";
-import booksFill from "../assets/icons/books-fill.svg";
 import caretUpDown from "../assets/icons/caret-up-down.svg";
 import chartLineUp from "../assets/icons/chart-line-up.svg";
 import chartLineUpFill from "../assets/icons/chart-line-up-fill.svg";
@@ -457,7 +455,7 @@ const SIDEBAR_ICONS: Record<TabId, [typeof sun, typeof sun]> = {
  * Sidebar is a desktop's navigation, laid out as the web's (docs/experience.md §4) without its logo, whose place the
  * title bar's row takes, with the window controls in it: the subject chip, which opens the switch to another, then the subject's three
  * pages, ⌘1 to ⌘3 (Ctrl on Windows and Linux) switching them, a page showing its key while the mouse is over it or ⌘
- * is held; then More: the league, the learners followed when there are any, and the course catalog; at its foot who is
+ * is held; then More: the league and the learners followed when there are any; at its foot who is
  * signed in, which opens the account menu, ⌘, opening the settings. It always shows in full, as wide as the learner
  * dragged its edge.
  */
@@ -538,14 +536,6 @@ export function Sidebar() {
             onPress={() => openPage("learners")}
           />
         </If>
-        <SidebarItem
-          label={m().courses}
-          icon={books}
-          iconChosen={booksFill}
-          chosen={top() === "courses" || top() === "course"}
-          tone={otherTone()}
-          onPress={() => openPage("courses")}
-        />
       </View>
       <View style={{ flex: 1, marginTop: -24 }} />
       <View style={{ borderColor: colors().line, borderTopWidth: 1, paddingTop: 12 }}>

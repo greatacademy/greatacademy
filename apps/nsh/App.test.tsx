@@ -778,7 +778,7 @@ test("shows a tab's key on hover and resizes the sidebar by its edge on a deskto
   // The sidebar starts at its narrowest; dragging its edge widens it, no further than its widest, and the width is kept.
   expect(app.storage()["ga.sidebar-width"]).toBeUndefined();
   await app.drag("label:Resize the sidebar", { x: 60, y: 0 });
-  await app.waitUntil(() => app.storage()["ga.sidebar-width"] === "260");
+  await app.waitUntil(() => app.storage()["ga.sidebar-width"] === "220");
   await app.drag("label:Resize the sidebar", { x: 300, y: 0 });
   await app.waitUntil(() => app.storage()["ga.sidebar-width"] === "320");
   expect(app.count("label:Collapse the sidebar")).toBe(0);
@@ -841,8 +841,7 @@ test("lists the courses by shelf as the web does, the learner's with how far the
     platform: "macos",
   });
   await app.press("label:Mathematics, switch subject");
-  // The switcher's link, after the sidebar's own.
-  await app.press("text:Course catalog >> nth=1");
+  await app.press("text:Course catalog");
   await app.waitFor("text:Learned 1 / 2");
   // The shelves come first; the roadmap of the subject's courses follows them.
   const all = app.texts();
