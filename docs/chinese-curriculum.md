@@ -160,6 +160,10 @@ The pinyin topics teach each rule with a syllable or word of their own: each ope
 
 The word batches of every level are taught as §6 describes. Each gap sentence has a clue in Chinese and English naming what decides the answer, and words of a batch that could fill each other's sentences, such as 大调 and 小调 or 涨停 and 跌停, are recorded as near and never offered in each other's place. Levels 1 to 9 hold 11,090 such clues.
 
+The levels and the HSK courses stay within the learner's reach (`content/chinese/src/reach.ts`). In the English text, the one a learner of Chinese as a foreign language reads, a character that neither the topic nor any topic before it in the graph teaches has its pinyin written over it, with the reading of the word it stands in; the topics of strokes teach the names of strokes and of the rules of stroke order, and come before the first writing of level 1. The questions of levels 1 to 3 also gloss their words: a word with a dotted line shows its pinyin and meaning when tapped, except a word of the topic's own set or one among the options or the answer, which would give it away. Options in Chinese are left as they are, since pinyin over one would mark it as not yet taught; only a character offered for its shape may be one. The Chinese text is for readers of Chinese and is left as it is. A test holds every course to this.
+
+Every character topic, native or of the levels, ends its first explanation with the components of its characters (`content/chinese/src/characters/components.ts`): each character as a single component, or the components it is made of, the one that points to its meaning and the one that gives, hints at or once gave its sound, or that the components together make its meaning, and whether it began as a picture. The components come from the decompositions of Make Me a Hanzi (`content/chinese/SOURCES.md`); the notes are written here, with the names of the common components of grade 2. A test checks that every character of every character topic is named with its components, in both languages.
+
 ### 8.4 Units
 
 | Part | In a unit on the market | Judged by |
