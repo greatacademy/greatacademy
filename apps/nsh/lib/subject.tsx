@@ -6,6 +6,7 @@ import { Popover, Sheet } from "nsh/base";
 
 import caretDown from "../assets/caret-down.svg";
 import check from "../assets/check.svg";
+import caretUpDown from "../assets/icons/caret-up-down.svg";
 import { m, tx } from "./i18n.ts";
 import { nav } from "./nav.ts";
 import { appearance, chooseSubject, subjectChoice } from "./prefs.ts";
@@ -188,7 +189,7 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
  * on the desktops, a sheet from the bottom on phones. `size` is the name's
  * size.
  */
-export function SubjectSwitcher(props: { place: Place | undefined; size: number }) {
+export function SubjectSwitcher(props: { place: Place | undefined; size: number; wide?: boolean }) {
   const open = signal(false);
   const insets = safeAreaInsets();
   const title = () => tx(props.place?.subject?.title);
@@ -197,21 +198,51 @@ export function SubjectSwitcher(props: { place: Place | undefined; size: number 
       role="button"
       accessibilityLabel={m().subjectSwitch(title())}
       onPress={platform.desktop ? undefined : () => open.set(true)}
-      hoverStyle={{ backgroundColor: colors().line }}
-      style={{
-        alignItems: "center",
-        alignSelf: "flex-start",
-        borderRadius: 10,
-        flexDirection: "row",
-        gap: 8,
-        marginHorizontal: -4,
-        maxWidth: "100%",
-        padding: 4,
-      }}
+      hoverStyle={props.wide ? { borderColor: colors().accent } : { backgroundColor: colors().line }}
+      style={
+        props.wide
+          ? {
+              // A card across the sidebar, as the web's: the mark, the name, and the arrows of a list that opens.
+              alignItems: "center",
+              backgroundColor: colors().surface,
+              borderColor: colors().line,
+              borderRadius: 12,
+              borderWidth: 1,
+              flexDirection: "row",
+              gap: 8,
+              padding: 8,
+              boxShadow: [{ x: 0, y: 1, blur: 3, color: "#0000000d" }],
+              width: "100%",
+            }
+          : {
+              alignItems: "center",
+              alignSelf: "flex-start",
+              borderRadius: 10,
+              flexDirection: "row",
+              gap: 8,
+              marginHorizontal: -4,
+              maxWidth: "100%",
+              padding: 4,
+            }
+      }
     >
-      <SubjectMark subject={props.place?.subject} size={props.size + 8} />
-      <Text style={{ color: colors().ink, flexShrink: 1, fontSize: props.size, fontWeight: "700", numberOfLines: 1 }}>{title()}</Text>
-      <Image src={caretDown} style={{ height: 12, tintColor: colors().muted, width: 12 }} />
+      <SubjectMark subject={props.place?.subject} size={props.wide ? 32 : props.size + 8} />
+      <Text
+        style={{
+          color: colors().ink,
+          flex: props.wide ? 1 : undefined,
+          flexShrink: 1,
+          fontSize: props.size,
+          fontWeight: props.wide ? "600" : "700",
+          numberOfLines: 1,
+        }}
+      >
+        {title()}
+      </Text>
+      <Image
+        src={props.wide ? caretUpDown : caretDown}
+        style={{ height: props.wide ? 16 : 12, tintColor: colors().muted, width: props.wide ? 16 : 12 }}
+      />
     </View>
   );
   const choices = () => <If when={props.place}>{(place) => <SubjectChoices place={place()} onChosen={() => open.set(false)} />}</If>;

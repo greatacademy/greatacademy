@@ -5,6 +5,10 @@
   "build": 1,
   "icon": "assets/icon.png",
   "rust": ["native/store", "native/voice"],
+  "window": {
+    "minSize": { "width": 420, "height": 600 },
+    "titleBar": { "style": "hidden", "height": 52 }
+  },
   "android": {
     "permissions": ["RECORD_AUDIO", "MODIFY_AUDIO_SETTINGS"]
   },

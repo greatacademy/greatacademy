@@ -129,7 +129,7 @@ pnpm nx run nsh:android               # 模拟器或真机；需要 Android SDK 
 - 页面位于 `apps/nsh/screens`。`nsh:test` 以无头方式运行应用，不需要模拟器；`nsh:typecheck` 运行 `nsh check`，它也会生成 `.nsh/types`。
 - 应用用 bearer token 登录，并把它保存在 `Storage` 中。
 - 应用启动时显示标志（`screens/Launch.tsx`），直到第一页能完整画出（已登录时是「学习」标签页的第一次应答），最多两秒，然后标志放大并淡出到页面；系统标签栏在它离开时出现。
-- 登录后的账号看到四个标签页：学习、进度、课程和我的（`screens/Home.tsx`）。「学习」像网页的学习页一样显示每周目标，窗口宽 1024 点及以上时放在任务旁边的一栏；「我的」打开账号自己的页面（`screens/Account.tsx`：个人资料和邮箱验证、每周目标、联赛用户名和是否参加、修改密码），列出监护人并可移除，也能删除账号，不需要网页。手机上它们在标签栏里，标签栏只在标签页显示时出现：iOS 上是系统标签栏（iOS 26 及以后是 Liquid Glass），Android 上是应用自己绘制的玻璃胶囊（`screens/Home.tsx` 的 `GlassTabs`）；桌面上它们在侧边栏里：学习、进度和课程带图标，用 ⌘1 到 ⌘3（其他系统用 Ctrl）切换，鼠标悬停时显示快捷键，按住 ⌘ 时只显示数字；有一个把侧边栏收起成图标的按钮，收起和展开时宽度带动画，应用会记住收起状态；底部是登录的名字和设置按钮，收起后只有设置按钮，它把「我的」作为「设置」打开，⌘, 也一样。macOS 上窗口没有系统标题栏（`lib/window.ts`）：侧边栏的顶行和各页面的页头代替它，可以拖动窗口；左上角是红黄绿按钮，收起按钮在侧边栏右端，收起后紧挨红黄绿按钮右侧，后面是页面标题（`lib/chrome.ts`）；内容区域挨着侧边栏的左上角是圆角，做题页面的顶栏也在这一行，进度在红黄绿按钮右侧，关闭按钮在最右端（手机上在左侧）。做任务时，1 到 9 或 a 到 i 选择选项，Enter 提交，Escape 离开。
+- 登录后的账号看到四个标签页：学习、进度、课程和我的（`screens/Home.tsx`）。「学习」像网页的学习页一样显示每周目标，窗口宽 1024 点及以上时放在任务旁边的一栏；「我的」打开账号自己的页面（`screens/Account.tsx`：个人资料和邮箱验证、每周目标、联赛用户名和是否参加、修改密码），列出监护人并可移除，也能删除账号，不需要网页。手机上它们在标签栏里，标签栏只在标签页显示时出现：iOS 上是系统标签栏（iOS 26 及以后是 Liquid Glass），Android 上是应用自己绘制的玻璃胶囊（`screens/Home.tsx` 的 `GlassTabs`）；桌面上它们在侧边栏里，布局与网页的相同，只是没有标志：学科标签，接着是学习、进度和课程带图标，用 ⌘1 到 ⌘3（其他系统用 Ctrl）切换，鼠标悬停时显示快捷键，按住 ⌘ 时只显示数字；「更多」里是联赛、你关注的学习者和课程目录；底部是登录的名字，点击打开账号菜单，其中的「设置」把「我的」作为「设置」打开，⌘, 也一样。侧边栏总是完整显示，拖动边缘可在 200 到 320 点之间调整宽度。窗口没有系统标题栏（`nsh.json` 的 `window`）：这一行是侧边栏的顶部，窗口按钮在其中，也是标签页的顶部，标签页像网页一样没有页头，从 56 点处开始；这一行可以拖动窗口，语言选择在它右端（`lib/chrome.ts`）。在标签页之上打开的页面在这一行有带返回按钮和标题的页头，内容区域挨着侧边栏的左上角是圆角；做题页面的顶栏也在这一行，进度在红黄绿按钮右侧，关闭按钮在最右端（手机上在左侧）。做任务时，1 到 9 或 a 到 i 选择选项，Enter 提交，Escape 离开。
 - 设备上选择的配色也会成为 nsh 的 `primary`（`lib/ui.tsx` 的 `followPalette`，通过 `setTheme`），因此系统自带的控件，即 iOS 的标签栏和 Android 对话框的按钮，也会用它的强调色。
 - 在手机上，页面向下滚动时标签栏滑出屏幕，向上滚动、回到顶部或打开新页面时重新出现（`lib/ui.tsx` 的 `followScroll` 和 `barStyle`）。
 - 在手机上，标签页没有系统标题栏，而是用自己的顶栏（`lib/ui.tsx` 的 `TopBar`），带标志和标签页名称，向上延伸到状态栏下方；页面从它下面滚过，透过一层玻璃（`glass`）：iOS 上是系统的 Liquid Glass，与标签栏一样；Android 上是轻微模糊加一层淡淡的页面底色，顶栏下方有一条细线。Android 的标签栏也是同样的玻璃，不带阴影，因为 Android 会把阴影透过玻璃画出来。顶栏下方底色渐隐，与 iOS 26 的滚动边缘效果一样。从标签页打开的页面保留系统标题栏。
@@ -142,7 +142,7 @@ pnpm nx run nsh:android               # 模拟器或真机；需要 Android SDK 
 - 在本机生成的录音位于 `content/<subject>/audio/files`。开发时 `apps/web/vite.config.ts` 把它们链接到 `public/audio/<subject>`（被 git 忽略），由 Vite 按范围提供；构建时不包含它们，因为 Worker 从 R2 存储桶 `greatacademy` 提供录音。
 - `nsh test` 不运行 Web 视图，所以作图题和数学输入框没有无头测试。
 - Web 视图中的页面如果加载不到 KaTeX 样式表，就改为显示每个公式的 MathML。在 `--target web` 下，页面是没有来源的沙箱框架，所以 `/embed` 允许任意来源。有些内嵌浏览器（例如 Claude 桌面应用的浏览器面板）会拒绝沙箱框架的所有请求，所以要在普通浏览器或原生目标上检查公式。
-- 桌面窗口不能缩小到 420×600 点以下（`lib/window.ts`）。
+- 桌面窗口不能缩小到 420×600 点以下（`nsh.json` 的 `window`）。
 - `pnpm nx run nsh:package -- --target <target>` 构建安装包，应用标识符是 `dev.greatacademy.app`，图标来自 `assets/`。它默认使用网站 `https://greatacademy.dev`，网站也在 `/api` 下提供 API，可用 `--site-url` 指定其他网站；其他参数（如 `--sign` 和 `--profile`）会传给 `nsh package`。Nx 通过 shell 传递参数，所以当参数值含有括号时（签名身份就是这样），请在 `apps/nsh` 下通过 `mise exec` 用同样的参数运行 `node scripts/package.ts`。
 - 图标跟随系统的浅色或深色外观：背景是白色或深色的 surface 令牌。`nsh package` 只接受一个图标，所以脚本随后用 `actool` 为 iOS 和 macOS 编译 `assets/AppIcon.icon`（macOS 保留 `.icns` 给旧系统），把 `assets/icon-dark.png` 作为 Android 夜间模式的启动器图标，然后重新签名。Windows 和 Linux 仍用浅色图标。如果 iOS 宿主链接的 SDK 早于 iOS 26（Native Shell 0.4.0 发布版就是这样），脚本会在签名前让它报告 iOS 26，因为 UIKit 只给这样的应用绘制 Liquid Glass。
 

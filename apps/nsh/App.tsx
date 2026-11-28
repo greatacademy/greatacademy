@@ -3,7 +3,7 @@ import { computed, effect, mount, platform, untracked, View } from "nsh";
 import { NavPage, NavStack } from "nsh/base";
 
 import { access } from "./lib/auth.ts";
-import { HEADER_HEIGHT, sidebarShown, sidebarWidth } from "./lib/chrome.ts";
+import { bareHome, HEADER_HEIGHT, sidebarShown, sidebarWidth, windowControlsRight } from "./lib/chrome.ts";
 import { ACCESS, AGE, afterSignUp, ENTRY, HOME, nav, OPEN, tab, WELCOME } from "./lib/nav.ts";
 import { comeBack, watchForeground } from "./lib/net.ts";
 import { restorePrefs } from "./lib/prefs.ts";
@@ -12,7 +12,6 @@ import { restoreToken, token } from "./lib/session.ts";
 import { settleUnfinished } from "./lib/store.ts";
 import { showTray } from "./lib/tray.ts";
 import { barSpace, barsAway, colors, followPalette, OfflineNote, tabsShown } from "./lib/ui.tsx";
-import { keepWindowLarge } from "./lib/window.ts";
 import { Access } from "./screens/Access.tsx";
 import { Goals, League, Password, Profile } from "./screens/Account.tsx";
 import { Age } from "./screens/Age.tsx";
@@ -40,7 +39,6 @@ import { Welcome } from "./screens/Welcome.tsx";
 
 void restorePrefs();
 void restoreToken();
-keepWindowLarge();
 watchForeground();
 watchQueries();
 followPalette();
@@ -101,6 +99,7 @@ effect(() => {
 function App() {
   const sidebar = () => platform.desktop && inTabs() && !focused();
   effect(() => sidebarShown.set(sidebar()));
+  effect(() => bareHome.set(sidebar() && nav.routes().length === 1));
   return (
     <View
       style={{ backgroundColor: colors().page, flex: 1, flexDirection: "row" }}
@@ -179,14 +178,14 @@ function App() {
           }
         }}
       </NavStack>
-      <If when={sidebar()}>
+      <If when={sidebar() && !bareHome()}>
         <ContentCorner />
       </If>
       <If when={sidebar()}>
         <SidebarResizer />
       </If>
       <If when={sidebar()}>
-        <View style={{ position: "absolute", right: 16, top: (HEADER_HEIGHT - 32) / 2 }}>
+        <View style={{ position: "absolute", right: 16 + windowControlsRight(), top: (HEADER_HEIGHT - 32) / 2 }}>
           <LanguageMenu />
         </View>
       </If>

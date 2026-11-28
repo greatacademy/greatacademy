@@ -1,5 +1,5 @@
 import type { Essay, GetDashboardResponse, Task } from "@ga/proto/learning/v1/learning_pb";
-import { computed, effect, type JSX, type Resource, signal, Text, View, windowSize } from "nsh";
+import { computed, effect, type JSX, platform, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
 import lightning from "../assets/icons/lightning.svg";
 import play from "../assets/icons/play.svg";
@@ -43,7 +43,13 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
         <Text
           role="button"
           onPress={() => openTab("progress")}
-          style={{ color: colors().ink, flexShrink: 1, fontSize: 24, fontWeight: "700", maxWidth: 560 }}
+          style={{
+            color: colors().ink,
+            flexShrink: 1,
+            fontSize: platform.desktop ? 30 : 24,
+            fontWeight: platform.desktop ? "600" : "700",
+            maxWidth: 576,
+          }}
         >
           {courseTitle(props.place.data.list, props.dash.courseId)}
         </Text>
@@ -59,7 +65,7 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
         )}
       </View>
       <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
-        <View style={{ flex: 1, maxWidth: 560 }}>
+        <View style={{ flex: 1, maxWidth: 576 }}>
           <CourseBar stats={stats()} courseId={props.dash.courseId} />
         </View>
         {side(<Text style={{ color: colors().muted, fontSize: 12, numberOfLines: 1 }}>{m().xpToday(today())}</Text>)}
@@ -309,9 +315,17 @@ function Today(props: {
     <Loaded rpc={props.dash} skeleton={<Skeleton rows={3} />}>
       {(d) => (
         <PullScroll onRefresh={props.dash.refetch} refreshing={props.dash.state() === "refreshing"} underBar>
-          <View style={{ alignItems: wide() ? "flex-start" : "stretch", flexDirection: wide() ? "row" : "column", gap: wide() ? 24 : 12 }}>
+          {/* The course heads the page across it, as on the web; the column of cards starts beside the path below it. */}
+          <CourseHead place={props.place} dash={d()} ring={!wide()} />
+          <View
+            style={{
+              alignItems: wide() ? "flex-start" : "stretch",
+              flexDirection: wide() ? "row" : "column",
+              gap: wide() ? 24 : 12,
+              marginTop: wide() ? 12 : 0,
+            }}
+          >
             <View style={{ flexBasis: wide() ? 0 : "auto", flexGrow: 1, flexShrink: 1, gap: 12, minWidth: 0 }}>
-              <CourseHead place={props.place} dash={d()} ring={!wide()} />
               <Promoted dash={d()} />
               <PlacementReport dash={d()} onAnswered={props.onAnswered} />
               <StartEarlier dash={d()} onChosen={props.onAnswered} />

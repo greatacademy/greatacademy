@@ -20,14 +20,13 @@ import trophyFill from "../assets/icons/trophy-fill.svg";
 import userCircle from "../assets/icons/user-circle.svg";
 import usersThree from "../assets/icons/users-three.svg";
 import usersThreeFill from "../assets/icons/users-three-fill.svg";
-import logo from "../assets/logo.svg";
 import course from "../assets/tabs/courses.svg";
 import learn from "../assets/tabs/learn.svg";
 import me from "../assets/tabs/me.svg";
 import progress from "../assets/tabs/progress.svg";
 import gear from "../assets/tabs/settings.svg";
 import { sessionUser } from "../lib/auth.ts";
-import { HEADER_HEIGHT, sidebarWidth } from "../lib/chrome.ts";
+import { bareHome, HEADER_HEIGHT, sidebarShown, sidebarWidth } from "../lib/chrome.ts";
 import { m } from "../lib/i18n.ts";
 import { HOME, nav, openTab, type Route, TABS, type TabId, tab } from "../lib/nav.ts";
 import { appearance, chooseAppearance, resizeSidebar, SIDEBAR_WIDTHS, sidebarSpan } from "../lib/prefs.ts";
@@ -88,6 +87,10 @@ export function Home() {
         </If>
         <If when={tab() === "me"}>
           <Me />
+        </If>
+        {/* Beside the sidebar the title bar's row is the page's top, as on the web; it still drags the window. */}
+        <If when={sidebarShown()}>
+          <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT, left: 0, position: "absolute", right: 0, top: 0 }} />
         </If>
         {/* The phones draw their own head, which the pages scroll under. */}
         <If when={!platform.desktop}>
@@ -236,7 +239,7 @@ export function SidebarResizer() {
         cursor: "col-resize",
         left: sidebarWidth() - 4,
         position: "absolute",
-        top: HEADER_HEIGHT,
+        top: bareHome() ? 0 : HEADER_HEIGHT,
         width: 8,
       }}
     >
@@ -485,8 +488,8 @@ const SIDEBAR_ICONS: Record<TabId, [typeof sun, typeof sun]> = {
 };
 
 /**
- * Sidebar is a desktop's navigation, laid out as the web's (docs/experience.md §4): below the title bar's row, with
- * the window controls over it, the logo; the subject chip, which opens the switch to another, then the subject's three
+ * Sidebar is a desktop's navigation, laid out as the web's (docs/experience.md §4) without its logo, whose place the
+ * title bar's row takes, with the window controls in it: the subject chip, which opens the switch to another, then the subject's three
  * pages, ⌘1 to ⌘3 (Ctrl on Windows and Linux) switching them, a page showing its key while the mouse is over it or ⌘
  * is held; then More: the league, the learners followed when there are any, and the course catalog; at its foot who is
  * signed in, which opens the account menu, ⌘, opening the settings. It always shows in full, as wide as the learner
@@ -522,23 +525,14 @@ export function Sidebar() {
         width: sidebarWidth(),
       }}
     >
-      {/* The edge beside the pages, below the title bar's row, which runs on into the header without a line. */}
-      <View style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: HEADER_HEIGHT, width: 1 }} />
-      {/* The title bar's row: it drags the window, under the window controls. */}
-      <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT - 8, marginBottom: -24, marginHorizontal: -12 }} />
+      {/* The edge beside the pages: from the window's top beside the tabs, as on the web; else below the title bar's row, which runs on into a page's header. */}
       <View
-        role="link"
-        accessibilityLabel="Great Academy"
-        onPress={() => openTab("learn")}
-        style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 10, paddingHorizontal: 8 }}
-      >
-        <Image src={logo} style={{ height: 28, width: 28 }} />
-        <Text style={{ color: colors().ink, fontSize: 16, fontWeight: "600" }}>Great Academy</Text>
-      </View>
+        style={{ backgroundColor: colors().line, bottom: 0, position: "absolute", right: 0, top: bareHome() ? 0 : HEADER_HEIGHT, width: 1 }}
+      />
+      {/* The title bar's row, which the traffic lights take in place of the web's logo: it drags the window. */}
+      <View desktop={{ windowDrag: true }} style={{ height: HEADER_HEIGHT, marginBottom: -24, marginHorizontal: -12 }} />
       <View style={{ gap: 16 }}>
-        <View style={{ paddingHorizontal: 4 }}>
-          <SubjectSwitcher place={place()} size={16} />
-        </View>
+        <SubjectSwitcher place={place()} size={16} wide />
         <View role="tablist" style={{ gap: 2 }}>
           <Each of={[...SIDEBAR]}>
             {(id, index) => (

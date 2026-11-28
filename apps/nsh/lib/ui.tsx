@@ -33,6 +33,7 @@ import eye from "../assets/eye.svg";
 import eyeSlash from "../assets/eye-slash.svg";
 import logo from "../assets/logo.svg";
 import { b } from "./billing-text.ts";
+import { bareHome } from "./chrome.ts";
 import { monthOfYear, monthName as nameMonth } from "./dates.ts";
 import { language, m } from "./i18n.ts";
 import { nav, WELCOME } from "./nav.ts";
@@ -796,8 +797,14 @@ export function Loaded<T extends object>(props: { rpc: Resource<T>; skeleton?: J
 /** TOP_BAR is the height of the phones' top bar under the status bar. */
 export const TOP_BAR = 52;
 
-/** topSpace is how much of a tab's page the top bar covers, the status bar with it: none on the desktops, which show the page's `header`. */
-export const topSpace = computed(() => (platform.desktop ? 0 : insets().top + TOP_BAR));
+/**
+ * topSpace is how much of a tab's page the top bar covers, the status bar with it; on a desktop the room above a tab
+ * beside the sidebar, which has no header as on the web, and none where the page shows its `header`.
+ */
+export const topSpace = computed(() => (platform.desktop ? (bareHome() ? HOME_TOP : 0) : insets().top + TOP_BAR));
+
+/** HOME_TOP is the room above a desktop's tab with no header, past the page's padding: it starts 56 points below the window's top, as on the web. */
+const HOME_TOP = 40;
 
 /** isDark tells whether the page's color is dark, for the status bar's content over it. */
 export const isDark = computed(() => {
@@ -1025,7 +1032,7 @@ export function PullScroll(props: {
           style={{
             alignSelf: "center",
             gap: 12,
-            maxWidth: 960,
+            maxWidth: platform.desktop ? 1024 : 960,
             padding: 16,
             paddingBottom: props.bottom ?? 16 + barSpace(),
             paddingTop: 16 + top(),

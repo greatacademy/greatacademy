@@ -31,7 +31,7 @@ import {
 } from "nsh";
 import { AlertDialog, NavPage } from "nsh/base";
 import lightning from "../assets/icons/lightning.svg";
-import { HEADER_HEIGHT, headerInset } from "../lib/chrome.ts";
+import { HEADER_HEIGHT, headerInset, windowControlsRight } from "../lib/chrome.ts";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
@@ -102,7 +102,7 @@ function FocusBar(props: { label?: string; onClose: () => void; children?: JSX.E
         gap: 8,
         paddingHorizontal: 12,
         ...(platform.desktop
-          ? { height: HEADER_HEIGHT, paddingLeft: 12 + headerInset() }
+          ? { height: HEADER_HEIGHT, paddingLeft: 12 + headerInset(), paddingRight: 12 + windowControlsRight() }
           : { paddingBottom: 6, paddingTop: "calc(env(safe-area-inset-top) + 6)" }),
       }}
     >

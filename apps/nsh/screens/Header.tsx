@@ -5,7 +5,7 @@ import back from "../assets/caret-left.svg";
 import caretDown from "../assets/icons/caret-down.svg";
 import check from "../assets/icons/check.svg";
 
-import { HEADER_HEIGHT, headerInset, sidebarShown } from "../lib/chrome.ts";
+import { bareHome, HEADER_HEIGHT, headerInset, sidebarShown, windowControlsRight } from "../lib/chrome.ts";
 import { language, m } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
 import { chooseLanguage, type LanguageChoice, languageChoice } from "../lib/prefs.ts";
@@ -91,12 +91,14 @@ export function Header(props: { title: string; right?: JSX.Element }) {
     <View
       desktop={{ windowDrag: true }}
       style={{
+        // Over the tabs beside the sidebar there is none, as on the web, and the title bar's row is the page's top.
+        display: bareHome() && nav.routes().length === 1 ? "none" : "flex",
         height: HEADER_HEIGHT,
         paddingLeft: 16 + headerInset(),
         flexDirection: "row",
         alignItems: "center",
         gap: 12,
-        paddingRight: 16 + (sidebarShown() ? LANGUAGE_ROOM : 0),
+        paddingRight: 16 + windowControlsRight() + (sidebarShown() ? LANGUAGE_ROOM : 0),
         borderBottomWidth: 1,
         borderColor: colors().line,
         backgroundColor: colors().surface,
