@@ -226,7 +226,12 @@ describe("LearningService", () => {
     expect(ids.length).toBeGreaterThan(2);
     expect(ids.length).toBeLessThanOrEqual(5);
     // Another course of the subject reads from the same state.
-    expect((await learning.getCourseProgress({ courseId: "prealgebra" })).topics.length).toBeGreaterThan(0);
+    const before = await learning.getCourseProgress({ courseId: "prealgebra" });
+    expect(before.topics.length).toBeGreaterThan(0);
+    // Its forecast is what it still takes, as the dashboard's is for the current course.
+    expect((await learning.getCourseProgress({ courseId: COURSE })).remainingXp).toBe(
+      (await learning.getDashboard({ courseId: COURSE })).remainingXp,
+    );
     const units = courses[1]?.units ?? [];
     expect(units.length).toBe((await registry.course(COURSE))!.course.def.units.length);
     expect(units.reduce((n, u) => n + u.total, 0)).toBe(courses[1]?.stats?.total);

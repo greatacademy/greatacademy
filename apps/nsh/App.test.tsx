@@ -859,7 +859,7 @@ test("lists the courses by shelf as the web does, the learner's with how far the
   expect(shelved()).not.toContain("Logic");
 });
 
-test("switches subject, keeps the choice, and asks before changing course", async () => {
+test("switches subject, opens a new one's catalog, keeps the choice, and asks before changing course with a preview", async () => {
   const course = (id: string, title: string, subjectId: string) => ({
     id,
     subjectId,
@@ -876,7 +876,15 @@ test("switches subject, keeps the choice, and asks before changing course", asyn
         ],
         courses: [course("algebra", "Algebra", "math"), course("geometry", "Geometry", "math"), course("reading", "Reading", "english")],
       }),
-      [`POST ${learningUrl}/GetDashboard`]: json({ courseId: "algebra", subjectId: "math", stats: {}, xp: {}, canDecide: true }),
+      [`POST ${learningUrl}/GetDashboard`]: json({ courseId: "algebra", subjectId: "math", stats: {}, xp: {}, canDecide: true, pace: 0 }),
+      [`POST ${learningUrl}/GetCourseProgress`]: json({
+        topics: [
+          { topicId: "a", status: "TOPIC_STATUS_LEARNED" },
+          { topicId: "b", status: "TOPIC_STATUS_AVAILABLE" },
+          { topicId: "c", status: "TOPIC_STATUS_LEARNED", foundation: true },
+        ],
+        remainingXp: 40,
+      }),
       [`POST ${learningUrl}/ChooseCourse`]: json({}),
     }),
     platform: "macos",
@@ -884,7 +892,11 @@ test("switches subject, keeps the choice, and asks before changing course", asyn
   await app.waitFor("text:Algebra");
   await app.press("label:Mathematics, switch subject");
   await app.waitFor("text:Not started");
+  // A subject not started leads to its catalog, and is the one shown after.
   await app.press("label:English");
+  await app.waitFor("text:Start this course");
+  expect(app.texts()).not.toContain("Geometry");
+  await app.back();
   await app.waitFor("text:Choose a course in English");
   await app.press("label:English, switch subject");
   await app.press("label:Mathematics");
@@ -895,11 +907,16 @@ test("switches subject, keeps the choice, and asks before changing course", asyn
   expect(app.texts()).not.toContain("Reading");
   const asked: string[] = [];
   app.onDialog((dialog) => {
-    asked.push(dialog.title ?? "");
+    asked.push(dialog.title ?? "", dialog.message ?? "");
     return "Cancel";
   });
   await app.press("role:button[Switch to this course]");
-  expect(asked).toEqual(["Switch to Geometry?"]);
+  // The preview is read before the question is asked.
+  for (let i = 0; i < 100 && asked.length === 0; i++) await new Promise((done) => setTimeout(done, 20));
+  expect(asked[0]).toBe("Switch to Geometry?");
+  // The new course's topics already known, without those it builds on from before, and what it still takes.
+  expect(asked[1]).toContain("You already know 1 of its 2 topics.");
+  expect(asked[1]).toContain("About 40 XP to go");
   expect(app.requests().some((r) => r.url.endsWith("/ChooseCourse"))).toBe(false);
 });
 

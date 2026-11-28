@@ -655,6 +655,8 @@ const messages = {
     guardianDecides: "Your guardian decides.",
     guardianChoosesWait: "Your guardian chooses the first course of this subject. It shows here once they have.",
     close: "Close",
+    switchKnown: (known: number, total: number) => `You already know ${known} of its ${total} topics.`,
+    switchTheirKnown: (known: number, total: number) => `They already know ${known} of its ${total} topics.`,
     switchConfirmTitle: (title: string) => `Switch to ${title}?`,
     switchConfirmBody: (current: string) =>
       `Progress is kept: what was learned in ${current} counts in every course that has it, and ${current} can be chosen again later.`,
@@ -1307,6 +1309,8 @@ const messages = {
     guardianDecides: "由你的监护人决定。",
     guardianChoosesWait: "这个学科的第一门课程由你的监护人选择，选好后会显示在这里。",
     close: "收起",
+    switchKnown: (known: number, total: number) => `这门课的 ${total} 个知识点中，你已经会了 ${known} 个。`,
+    switchTheirKnown: (known: number, total: number) => `这门课的 ${total} 个知识点中，已经会了 ${known} 个。`,
     switchConfirmTitle: (title: string) => `换到「${title}」？`,
     switchConfirmBody: (current: string) =>
       `进度会保留：在「${current}」中学会的知识点，在所有包含它的课程里都算数，以后也可以再换回「${current}」。`,

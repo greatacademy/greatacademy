@@ -317,6 +317,10 @@ message GetCourseProgressRequest {
 
 message GetCourseProgressResponse {
   repeated TopicProgress topics = 1;
+  // remaining_xp estimates the XP the course still takes from the learner's
+  // state, as GetDashboardResponse.remaining_xp does for the current course;
+  // changing course shows it before asking.
+  int32 remaining_xp = 2;
 }
 
 message ListCourseProgressRequest {

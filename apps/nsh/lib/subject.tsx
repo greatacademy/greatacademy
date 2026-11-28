@@ -160,20 +160,26 @@ export function SubjectMark(props: { subject: Subject | undefined; size: number 
   );
 }
 
-/** SubjectChoices lists the subjects to switch to, each with its course and today's XP, and the way to every course. */
+/**
+ * SubjectChoices lists the subjects to switch to, each with its course and today's XP, then the subjects not yet
+ * started, which lead to their catalog, and the way to every course (docs/experience.md §3).
+ */
 function SubjectChoices(props: { place: Place; onChosen: () => void }) {
   const enrollment = (id: string) => props.place.data.profile.enrollments.find((e) => e.subjectId === id);
+  const started = () => props.place.subjects.filter((s) => enrollment(s.id));
+  const fresh = () => props.place.subjects.filter((s) => !enrollment(s.id));
+  const heading = (text: string) => (
+    <Text style={{ color: colors().muted, fontSize: 13, fontWeight: "600", paddingHorizontal: 8, paddingVertical: 4 }}>{text}</Text>
+  );
   return (
     <View style={{ gap: 2 }}>
-      <Text style={{ color: colors().muted, fontSize: 13, fontWeight: "600", paddingHorizontal: 8, paddingVertical: 4 }}>
-        {m().subjects}
-      </Text>
-      <Each of={[...props.place.subjects]} key={(s) => s.id}>
+      {heading(m().subjects)}
+      <Each of={started()} key={(s) => s.id}>
         {(subject) => {
           const chosen = () => subject().id === props.place.subject?.id;
           const detail = () => {
             const e = enrollment(subject().id);
-            if (!e) return m().subjectNotStarted;
+            if (!e) return "";
             return `${courseTitle(props.place.data.list, e.courseId)} · ${m().subjectToday(e.xp?.today ?? 0, e.xp?.goalToday ?? 0)}`;
           };
           return (
@@ -209,6 +215,29 @@ function SubjectChoices(props: { place: Place; onChosen: () => void }) {
           );
         }}
       </Each>
+      <If when={fresh().length > 0}>
+        <View style={{ backgroundColor: colors().line, height: 1, marginVertical: 4 }} />
+        {heading(m().subjectNotStarted)}
+        <Each of={fresh()} key={(s) => s.id}>
+          {(subject) => (
+            <View
+              role="button"
+              accessibilityLabel={tx(subject().title)}
+              onPress={() => {
+                // The subject's catalog, to choose its first course from; whoever may not decide waits on its page.
+                chooseSubject(subject().id);
+                props.onChosen();
+                if (props.place.canDecide) nav.push({ name: "choose", subjectId: subject().id });
+              }}
+              hoverStyle={{ backgroundColor: colors().line }}
+              style={{ alignItems: "center", borderRadius: 10, flexDirection: "row", gap: 12, minHeight: 44, paddingHorizontal: 8 }}
+            >
+              <SubjectMark subject={subject()} size={24} />
+              <Text style={{ color: colors().ink, fontSize: 15 }}>{tx(subject().title)}</Text>
+            </View>
+          )}
+        </Each>
+      </If>
       <View style={{ backgroundColor: colors().line, height: 1, marginVertical: 4 }} />
       <Text
         role="button"

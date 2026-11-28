@@ -951,6 +951,15 @@ export declare type GetCourseProgressResponse = Message<"ga.learning.v1.GetCours
    * @generated from field: repeated ga.learning.v1.TopicProgress topics = 1;
    */
   topics: TopicProgress[];
+
+  /**
+   * remaining_xp estimates the XP the course still takes from the learner's
+   * state, as GetDashboardResponse.remaining_xp does for the current course;
+   * changing course shows it before asking.
+   *
+   * @generated from field: int32 remaining_xp = 2;
+   */
+  remainingXp: number;
 };
 
 /**

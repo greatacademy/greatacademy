@@ -1,4 +1,5 @@
 import type { Course } from "@ga/proto/catalog/v1/catalog_pb";
+import { TopicStatus } from "@ga/proto/learning/v1/learning_pb";
 import { computed, Image, List, signal, Text, View } from "nsh";
 import { AlertDialog, Input, NavPage } from "nsh/base";
 import caretRight from "../assets/icons/caret-right.svg";
@@ -13,6 +14,7 @@ import { subjectsOf, tint } from "../lib/subject.tsx";
 import { Action, cellStyle, colors, ErrorNote, fieldStyle, Grid, headerStyle, Loaded, Muted, PullScroll, Segmented } from "../lib/ui.tsx";
 import { CourseRoadmap } from "./CourseRoadmap.tsx";
 import { Header } from "./Header.tsx";
+import { finishAt } from "./SubjectCards.tsx";
 
 function SignInButton() {
   return (
@@ -139,9 +141,18 @@ export function CourseList(props: { visible: () => boolean; choose?: Choosing; i
   const choose = async (choosing: Choosing, courseId: string, subjectId: string) => {
     if (choosing.current) {
       const title = (id: string) => tx(rpc()?.courses.find((course) => course.id === id)?.title) || id;
+      let preview = "";
+      busy.set(true);
+      try {
+        preview = await switchPreview(courseId, choosing.current, choosing.learnerId ?? "");
+      } catch {
+        // The question stands without the preview, which only informs it.
+      } finally {
+        busy.set(false);
+      }
       const { action } = await AlertDialog.show({
         title: m().switchConfirmTitle(title(courseId)),
-        description: m().switchConfirmBody(title(choosing.current)),
+        description: [m().switchConfirmBody(title(choosing.current)), preview].filter(Boolean).join("\n\n"),
         actions: [
           { id: "cancel", label: m().cancel, role: "cancel" },
           { id: "switch", label: m().switchConfirm },
@@ -309,6 +320,35 @@ export function CourseList(props: { visible: () => boolean; choose?: Choosing; i
       </Loaded>
     </View>
   );
+}
+
+/** KNOWN are the statuses of a topic the learner knows: learned, due for review, or assumed below the course's floor. */
+const KNOWN: ReadonlySet<TopicStatus> = new Set([TopicStatus.LEARNED, TopicStatus.DUE, TopicStatus.ASSUMED]);
+
+/**
+ * switchPreview words what changing to `courseId` brings (docs/experience.md §5): which of its topics are already
+ * known, and when it may be finished at the pace of the subject's recent days, read from the course it is on now.
+ */
+async function switchPreview(courseId: string, current: string, learnerId: string): Promise<string> {
+  const [progress, dash] = await Promise.all([
+    learning.getCourseProgress({ courseId, learnerId }),
+    learning.getDashboard({ courseId: current, timeZone: timeZone(), learnerId }),
+  ]);
+  const own = progress.topics.filter((t) => !t.foundation);
+  const known = own.filter((t) => KNOWN.has(t.status)).length;
+  const pace = Math.round(dash.pace);
+  const remaining = progress.remainingXp;
+  return [
+    (learnerId ? m().switchTheirKnown : m().switchKnown)(known, own.length),
+    remaining <= 0
+      ? m().forecastDone
+      : pace > 0
+        ? (learnerId ? m().forecastTheirPace : m().forecastAtPace)(pace, finishAt(remaining, dash.pace))
+        : "",
+    remaining > 0 ? m().forecastRemaining(remaining) : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
 }
 
 /** titleMatches tells whether a course's title, in any language, contains the search words, so "IELTS" finds 雅思学术类. */

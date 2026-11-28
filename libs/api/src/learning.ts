@@ -599,6 +599,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
             strength: t?.learned ? strengthOf(t.repNum) : 0,
           };
         }),
+        remainingXp: remainingXp(c.planner, s),
       };
     },
 

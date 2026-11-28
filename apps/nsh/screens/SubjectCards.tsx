@@ -211,7 +211,7 @@ function dateText(at: Date): string {
 }
 
 /** finishAt is the day `remaining` XP is done at `xpPerDay`, from today, in the app's language. */
-function finishAt(remaining: number, xpPerDay: number): string {
+export function finishAt(remaining: number, xpPerDay: number): string {
   return dateText(new Date(Date.now() + Math.ceil(remaining / xpPerDay) * DAY));
 }
 
