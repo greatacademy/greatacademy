@@ -106,6 +106,8 @@ export interface Palette {
   readonly accent: string;
   readonly warn: string;
   readonly good: string;
+  /** surface is the color of a raised panel, such as an opened gloss. */
+  readonly surface?: string;
 }
 
 /**
@@ -127,6 +129,8 @@ blockquote{margin:.75em 0 0;padding-left:.75em;border-left:3px solid ${palette.m
 figure{margin:.75em 0 0}figcaption{margin-top:.5em;color:${palette.muted};font-size:.875em}
 .figure-ga{display:flex;justify-content:center}.figure-ga svg{width:100%;max-width:28rem;height:auto;max-height:18rem;overflow:visible}
 .figure-ga svg text{fill:currentColor;stroke:none;font-family:inherit}
+rt{font-size:.6em;font-weight:400}.gloss{position:relative;border-bottom:1px dotted currentColor}.gloss:focus{outline:none}
+.gloss:hover::after,.gloss:focus::after{content:attr(data-gloss);position:absolute;top:100%;left:0;z-index:10;width:max-content;max-width:16rem;margin-top:.25em;padding:.25em .5em;border:1px solid ${palette.muted};border-radius:6px;background:${palette.surface ?? "Canvas"};color:${palette.ink};font-size:.875em;font-weight:400;line-height:1.4;white-space:normal}
 .figure-ga .accent{color:${palette.accent}}.figure-ga .action{color:${palette.warn}}.figure-ga .result{color:${palette.good}}
 </style>${options.head ?? ""}</head><body>${body}<script>
 function post(m){if(window.nsh)window.nsh.postMessage(JSON.stringify(m))}
