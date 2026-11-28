@@ -1,7 +1,8 @@
-import type { Essay, Task } from "@ga/proto/learning/v1/learning_pb";
-import { CheckCircle, HourglassMedium, Lightning, Trophy, XCircle } from "@phosphor-icons/react";
+import type { Essay, Task, XpSummary } from "@ga/proto/learning/v1/learning_pb";
+import { Check, CheckCircle, HourglassMedium, Lightning, Trophy, X, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 
 import { useRequireSession } from "../lib/hooks.ts";
 import { useI18n } from "../lib/i18n.tsx";
@@ -12,21 +13,38 @@ import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } from "./PlacementReport.tsx";
 import { ForecastCard, GoalsCard } from "./SubjectDecisions.tsx";
-import { TaskCard } from "./TaskCard.tsx";
-import { Button, Card, ErrorNote, Spinner } from "./ui.tsx";
+import { TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
+import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
 
 const DAY = 86_400_000;
 
-/** EarnedCard shows all the XP earned in the subject, and today's. */
-function EarnedCard({ total, today }: { total: number; today: number }) {
+/** TodayRing is today's XP as a ring filling toward today's goal, green once it is met. */
+function TodayRing({ xp, size = 64, stroke = 7 }: { xp: XpSummary; size?: number; stroke?: number }) {
+  const { m } = useI18n();
+  const goal = xp.goalToday;
+  const met = goal > 0 && xp.today >= goal;
+  const label = goal <= 0 ? m.xpToday(xp.today) : met ? m.goalMetToday : m.goalLeftToday(goal - xp.today);
+  return (
+    <Ring value={goal > 0 ? xp.today / goal : 0} size={size} stroke={stroke} label={label}>
+      <Lightning size={size * 0.36} weight="fill" className={met ? "text-good" : "text-accent"} />
+    </Ring>
+  );
+}
+
+/** EarnedCard shows all the XP earned in the subject, and today's against today's goal. */
+function EarnedCard({ xp }: { xp: XpSummary }) {
   const { m } = useI18n();
   return (
-    <Card className="space-y-1 p-5">
-      <div className="flex items-center gap-2 text-sm text-muted">
-        <Lightning size={18} /> {m.totalEarned}
+    <Card className="flex items-center gap-4 p-5">
+      <TodayRing xp={xp} />
+      <div className="min-w-0 space-y-0.5">
+        <div className="text-sm text-muted">{m.totalEarned}</div>
+        <div className="text-2xl font-semibold tabular-nums tracking-tight">{xp.total.toLocaleString()} XP</div>
+        <div className="text-sm text-muted tabular-nums">
+          {m.xpToday(xp.today)}
+          {xp.goalToday > 0 && ` / ${xp.goalToday}`}
+        </div>
       </div>
-      <div className="text-3xl font-semibold tabular-nums tracking-tight">{total.toLocaleString()} XP</div>
-      <div className="text-sm text-muted">{m.xpToday(today)}</div>
     </Card>
   );
 }
@@ -106,59 +124,87 @@ function EssaysCard({ essays }: { essays: readonly Essay[] }) {
   );
 }
 
-/** RecentWork lists the learner's last tasks in the course and links to the whole history. */
-function RecentWork({ courseId, subject }: { courseId: string; subject: string }) {
+/** PathNode is a task's mark on the path: a check or a cross once finished, the lit icon of the task to do now, the icon of one to come. */
+function PathNode({ kind, state, passed }: { kind: TaskKind; state: "done" | "now" | "later"; passed?: boolean }) {
+  const Glyph = taskIcon[kind];
+  const look =
+    state === "done"
+      ? `top-1/2 size-8 -translate-y-1/2 left-0.5 ${passed ? "bg-good-soft text-good" : "bg-bad-soft text-bad"}`
+      : state === "now"
+        ? "top-5 -left-1 size-11 bg-accent text-on-accent shadow-md motion-safe:animate-glow sm:top-6"
+        : `top-1/2 left-0 size-9 -translate-y-1/2 ${taskTone[kind]}`;
+  return (
+    <span aria-hidden className={`absolute z-10 flex items-center justify-center rounded-full ring-4 ring-page ${look}`}>
+      {state === "done" ? (
+        passed ? (
+          <Check size={16} weight="bold" />
+        ) : (
+          <X size={16} weight="bold" />
+        )
+      ) : (
+        <Glyph size={state === "now" ? 24 : 18} weight={state === "now" ? "fill" : "duotone"} />
+      )}
+    </span>
+  );
+}
+
+/** PathLabel heads a stretch of the path, such as what was done lately or what comes next. */
+function PathLabel({ children }: { children: ReactNode }) {
+  return (
+    <li className="relative flex items-baseline justify-between gap-3 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
+      {children}
+    </li>
+  );
+}
+
+/** RecentSteps is the start of the path: the learner's last finished tasks in the course, oldest first, each opening its result. */
+function RecentSteps({ courseId, subject }: { courseId: string; subject: string }) {
   const { m, tx } = useI18n();
   const history = useQuery({ queryKey: ["history", courseId], queryFn: () => learning.listSessions({ courseId }), staleTime: 0 });
-  const recent = history.data?.sessions.slice(0, 3) ?? [];
+  const recent = (history.data?.sessions.slice(0, 3) ?? []).reverse();
   if (recent.length === 0) return null;
   return (
-    <section className="space-y-3">
-      <div className="flex items-baseline justify-between gap-3">
-        <h2 className="text-sm font-medium text-muted">{m.recentTasks}</h2>
-        <Link to="/$subject/history" params={{ subject }} className="text-sm text-accent">
+    <>
+      <PathLabel>
+        <span>{m.recentTasks}</span>
+        <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
           {m.seeAll}
         </Link>
-      </div>
-      <ul className="divide-y divide-line rounded-2xl border border-line bg-surface">
-        {recent.map((s) => {
-          const task = s.task?.kind;
-          const label =
-            task?.case === "lesson"
-              ? m.lesson
-              : task?.case === "review"
-                ? m.review
-                : task?.case === "quiz"
-                  ? m.quiz
-                  : task?.case === "reading"
-                    ? m.reading
-                    : m.diagnostic;
-          return (
-            <li key={s.id}>
-              <Link
-                to="/session/$sessionId"
-                params={{ sessionId: s.id }}
-                className="flex items-center gap-3 px-4 py-3 text-sm hover:bg-page"
-              >
-                {s.passed ? (
-                  <CheckCircle size={20} weight="fill" className="shrink-0 text-good" />
+      </PathLabel>
+      {recent.map((s) => {
+        const task = s.task?.kind;
+        const kind: TaskKind = task?.case ?? "diagnostic";
+        const label =
+          task?.case === "lesson"
+            ? m.lesson
+            : task?.case === "review"
+              ? m.review
+              : task?.case === "quiz"
+                ? m.quiz
+                : task?.case === "reading"
+                  ? m.reading
+                  : m.diagnostic;
+        return (
+          <li key={s.id} className="relative pl-12">
+            <PathNode kind={kind} state="done" passed={s.passed} />
+            <Link
+              to="/session/$sessionId"
+              params={{ sessionId: s.id }}
+              className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
+            >
+              <span className="min-w-0 flex-1 truncate">
+                {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
+                  <Markdown source={tx(task.value.title)} inline />
                 ) : (
-                  <XCircle size={20} weight="fill" className="shrink-0 text-bad" />
+                  label
                 )}
-                <span className="min-w-0 flex-1 truncate">
-                  {task?.case === "lesson" || task?.case === "review" || task?.case === "reading" ? (
-                    <Markdown source={tx(task.value.title)} inline />
-                  ) : (
-                    label
-                  )}
-                </span>
-                {task?.case !== "diagnostic" && <span className={`shrink-0 ${s.xp < 0 ? "text-bad" : "text-muted"}`}>{s.xp} XP</span>}
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
+              </span>
+              {task?.case !== "diagnostic" && <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>{s.xp} XP</span>}
+            </Link>
+          </li>
+        );
+      })}
+    </>
   );
 }
 
@@ -198,15 +244,21 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
 
   return (
     <div className="space-y-6">
-      <div className="max-w-xl space-y-2">
-        <Link
-          to="/$subject/progress"
-          params={{ subject: subjectId }}
-          className="block text-2xl font-semibold tracking-tight hover:text-accent"
-        >
-          {tx(course.data?.course?.title)}
-        </Link>
-        <CourseBar stats={stats} courseId={d.courseId} />
+      <div className="flex items-center gap-4">
+        <div className="min-w-0 max-w-xl flex-1 space-y-2">
+          <Link
+            to="/$subject/progress"
+            params={{ subject: subjectId }}
+            className="block text-2xl font-semibold tracking-tight hover:text-accent sm:text-3xl"
+          >
+            {tx(course.data?.course?.title)}
+          </Link>
+          <CourseBar stats={stats} courseId={d.courseId} />
+        </div>
+        <div className="ml-auto flex shrink-0 flex-col items-center gap-1 lg:hidden">
+          <TodayRing xp={xp} size={52} stroke={6} />
+          <span className="text-xs text-muted tabular-nums">{m.xpToday(xp.today)}</span>
+        </div>
       </div>
 
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
@@ -217,47 +269,59 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
           <CourseDone d={d} />
           <section className="space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-              <h2 className="text-lg font-semibold">{m.nextUp}</h2>
+              <h2 className="text-lg font-semibold">{m.learningPath}</h2>
               {goalNote && <p className="text-sm text-muted">{goalNote}</p>}
             </div>
             {start.isError && <ErrorNote message={m.error} />}
-            {d.active?.task && (
-              <TaskCard
-                task={d.active.task}
-                primary
-                action={m.resume}
-                onStart={() => navigate({ to: "/session/$sessionId", params: { sessionId: d.active!.id } })}
-              />
-            )}
-            {!d.active &&
-              d.tasks.map((task, i) => (
-                <TaskCard
+            <ol className="relative space-y-3 before:absolute before:top-3 before:bottom-6 before:left-[17px] before:w-0.5 before:rounded-full before:bg-line">
+              <RecentSteps courseId={courseId} subject={subjectId} />
+              <PathLabel>{m.nextUp}</PathLabel>
+              {d.active?.task && (
+                <li className="relative pl-12">
+                  <PathNode kind={d.active.task.kind.case ?? "diagnostic"} state="now" />
+                  <TaskCard
+                    task={d.active.task}
+                    primary
+                    action={m.resume}
+                    onStart={() => navigate({ to: "/session/$sessionId", params: { sessionId: d.active!.id } })}
+                  />
+                </li>
+              )}
+              {!d.active &&
+                d.tasks.map((task, i) => (
                   // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
-                  key={i}
-                  task={task}
-                  primary={i === 0}
-                  action={m.start}
-                  busy={start.isPending}
-                  onStart={() => start.mutate(task)}
-                  extra={
-                    task.kind.case === "diagnostic" ? (
-                      <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
-                        {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
-                      </Button>
-                    ) : undefined
-                  }
-                />
-              ))}
-            {!d.active && d.tasks.length > 1 && <p className="text-sm text-muted">{m.tasksHint}</p>}
-            {!d.active && d.tasks.length === 0 && <Card className="text-muted">{m.nothingToDo}</Card>}
+                  <li key={i} className="relative pl-12">
+                    <PathNode kind={task.kind.case ?? "diagnostic"} state={i === 0 ? "now" : "later"} />
+                    <TaskCard
+                      task={task}
+                      primary={i === 0}
+                      action={m.start}
+                      busy={start.isPending}
+                      onStart={() => start.mutate(task)}
+                      extra={
+                        task.kind.case === "diagnostic" ? (
+                          <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
+                            {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
+                          </Button>
+                        ) : undefined
+                      }
+                    />
+                  </li>
+                ))}
+              {!d.active && d.tasks.length === 0 && (
+                <li className="relative pl-12">
+                  <Card className="text-muted">{m.nothingToDo}</Card>
+                </li>
+              )}
+            </ol>
+            {!d.active && d.tasks.length > 1 && <p className="pl-12 text-sm text-muted">{m.tasksHint}</p>}
           </section>
           <EssaysCard essays={d.essays} />
           <ConversationsCard courseId={courseId} subjectId={subjectId} />
-          <RecentWork courseId={courseId} subject={subjectId} />
         </div>
 
         <aside className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-1">
-          <EarnedCard total={xp.total} today={xp.today} />
+          <EarnedCard xp={xp} />
           <GoalsCard d={d} />
           <ForecastCard d={d} />
           <LeagueSummary />

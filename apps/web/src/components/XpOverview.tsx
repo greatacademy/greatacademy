@@ -1,4 +1,5 @@
 import type { XpSummary } from "@ga/proto/learning/v1/learning_pb";
+import { Flag } from "@phosphor-icons/react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { Bar } from "./ui.tsx";
@@ -36,7 +37,12 @@ export function XpOverview({ xp }: { xp: XpSummary }) {
           <GoalBar label={m.goalWeek} value={xp.week} goal={xp.goalWeek} done={m.goalDone} />
         </div>
       ) : (
-        <p className="text-sm text-muted">{m.goalNone}</p>
+        <div className="flex items-center gap-3 rounded-xl border border-dashed border-line px-3 py-2.5 text-sm text-muted">
+          <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent">
+            <Flag size={16} weight="fill" />
+          </span>
+          {m.goalNoneBody}
+        </div>
       )}
       <div className="space-y-1.5">
         <div className="flex justify-between text-xs text-muted">
@@ -51,7 +57,7 @@ export function XpOverview({ xp }: { xp: XpSummary }) {
               // biome-ignore lint/suspicious/noArrayIndexKey: fixed 14-day window
               key={i}
               title={`${dayLabel(i)}: ${v} XP`}
-              className={`flex-1 rounded-sm ${v < 0 ? "bg-bad" : i === xp.days.length - 1 ? "bg-accent" : "bg-accent/35"}`}
+              className={`flex-1 rounded-sm ${v < 0 ? "bg-bad" : v === 0 ? "bg-line" : i === xp.days.length - 1 ? "bg-accent" : "bg-accent/40"}`}
               style={{ height: `${Math.max(4, (Math.abs(v) / maxDay) * 100)}%` }}
             />
           ))}

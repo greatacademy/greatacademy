@@ -4,7 +4,9 @@ import { THEMES, type Theme } from "@ga/design";
 import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   BookOpen,
+  Books,
   CaretDown,
+  CaretUpDown,
   ChartLineUp,
   Check,
   type Icon,
@@ -18,6 +20,7 @@ import {
 } from "@phosphor-icons/react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { hasInbox, useAccess } from "../lib/access.ts";
 import { setAppearance, useAppearance } from "../lib/appearance.ts";
 import { authClient, useSession } from "../lib/auth.ts";
@@ -94,7 +97,7 @@ function ThemeButtons() {
 }
 
 /** SubjectSwitcher is the subject chip of the header, which opens the list of subjects (docs/experience.md §3). */
-function SubjectSwitcher({ subject }: { subject: Subject }) {
+function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }) {
   const { m, tx } = useI18n();
   const navigate = useNavigate();
   const subjects = useSubjects();
@@ -108,10 +111,18 @@ function SubjectSwitcher({ subject }: { subject: Subject }) {
     <Menu.Root>
       <Menu.Trigger
         aria-label={`${m.subjects}: ${tx(subject.title)}`}
-        className="flex min-w-0 shrink-0 items-center gap-1.5 rounded-lg py-1 pr-1.5 pl-1 outline-none transition hover:bg-line/50 focus-visible:ring-2 focus-visible:ring-accent/25"
+        className={
+          wide
+            ? "flex w-full min-w-0 items-center justify-between gap-2 rounded-xl border border-line bg-surface p-2 text-left shadow-card outline-none transition hover:border-subject/50 focus-visible:ring-2 focus-visible:ring-accent/25"
+            : "flex min-w-0 shrink-0 items-center gap-1.5 rounded-lg py-1 pr-1.5 pl-1 outline-none transition hover:bg-line/50 focus-visible:ring-2 focus-visible:ring-accent/25"
+        }
       >
-        <SubjectChip subject={subject} size={28} className="[&>span:last-child]:max-sm:hidden" />
-        <CaretDown size={12} weight="bold" className="shrink-0 text-muted" />
+        <SubjectChip subject={subject} size={wide ? 32 : 28} className={wide ? "" : "[&>span:last-child]:max-sm:hidden"} />
+        {wide ? (
+          <CaretUpDown size={16} className="shrink-0 text-muted" />
+        ) : (
+          <CaretDown size={12} weight="bold" className="shrink-0 text-muted" />
+        )}
       </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner sideOffset={6} align="start" className="z-30">
@@ -170,12 +181,167 @@ function placeName(pathname: string, m: Messages): string {
   return "";
 }
 
-/** Header is the bar atop every page: the logo, the subject chip and its pages, and the account (docs/experience.md §4). */
-export function Header() {
+/**
+ * AccountMenu is the account's menu under the trigger given: the name, the theme, the catalog, the learners followed,
+ * the settings, the console for administrators, the about page and signing out.
+ */
+function AccountMenu({ children, up }: { children: ReactNode; up?: boolean }) {
   const { m } = useI18n();
   const { data: session } = useSession();
   const navigate = useNavigate();
   const qc = useQueryClient();
+  const access = useAccess();
+  if (!session) return null;
+  return (
+    <Menu.Root>
+      {children}
+      <Menu.Portal>
+        <Menu.Positioner sideOffset={4} side={up ? "top" : "bottom"} align={up ? "start" : "end"} className="z-30">
+          <Menu.Popup className={`${menuPopup} w-72 max-w-[calc(100vw-2rem)]`}>
+            <div className="mb-1 flex items-center justify-between gap-3 border-b border-line px-3 pt-1.5 pb-2.5">
+              <div className="min-w-0">
+                <div className="truncate font-medium" title={session.user.name}>
+                  {session.user.name}
+                </div>
+                {hasInbox(session.user.email) && (
+                  <div className="truncate text-xs text-muted" title={session.user.email}>
+                    {session.user.email}
+                  </div>
+                )}
+              </div>
+              <ThemeButtons />
+            </div>
+            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses" })}>
+              {m.courses}
+            </Menu.Item>
+            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/guardian" })}>
+              {m.guardedTitle}
+            </Menu.Item>
+            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/settings" })}>
+              {m.settings}
+            </Menu.Item>
+            {access?.admin && (
+              <Menu.Item className={menuItem} onClick={() => navigate({ to: "/admin" })}>
+                {m.navAdmin}
+              </Menu.Item>
+            )}
+            <Menu.Item className={menuItem} onClick={() => navigate({ to: "/landing" })}>
+              {m.navAbout}
+            </Menu.Item>
+            <Menu.Item
+              className={menuItem}
+              onClick={async () => {
+                // A refused sign-out leaves the session; saying so beats a page that only looks signed out.
+                const { error } = await authClient.signOut();
+                if (error) {
+                  window.alert(m.signOutFailed);
+                  return;
+                }
+                qc.clear();
+                await navigate({ to: "/" });
+              }}
+            >
+              {m.signOut}
+            </Menu.Item>
+          </Menu.Popup>
+        </Menu.Positioner>
+      </Menu.Portal>
+    </Menu.Root>
+  );
+}
+
+/**
+ * Sidebar is the site's navigation on a wide screen for a signed-in learner, as in the desktop apps (docs/experience.md
+ * §4): the logo, the subject chip with its switcher and the subject's three pages, then the league, the learners
+ * followed and the catalog, and at the foot the language and the account.
+ */
+function Sidebar({ guards }: { guards: boolean }) {
+  const { m } = useI18n();
+  const { data: session } = useSession();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const routeSubject = useRouterState({
+    select: (s) => s.matches.find((r) => r.routeId === "/$subject")?.params as { subject?: string } | undefined,
+  })?.subject;
+  const shown = useShownSubject();
+  const subjects = useSubjects();
+  const profile = useProfile();
+  // Outside a subject the sidebar keeps to the subject last shown, so its pages stay a click away.
+  const subjectId = routeSubject ?? (shown || profile.data?.enrollments[0]?.subjectId);
+  const subject = subjects.find((s) => s.id === subjectId);
+  const base = subject ? `/${subject.id}` : "";
+  const inSubject = !!routeSubject;
+  const item = (active: boolean) =>
+    `flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition ${active ? "bg-subject-soft text-on-subject-soft" : "text-muted hover:bg-line/50 hover:text-ink"}`;
+  const other = (active: boolean) =>
+    `flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition ${active ? "bg-accent-soft text-accent" : "text-muted hover:bg-line/50 hover:text-ink"}`;
+  const onLearn = inSubject && pathname.replace(/\/$/, "") === base;
+  const onProgress =
+    inSubject &&
+    (pathname.startsWith(`${base}/progress`) || pathname.startsWith(`${base}/history`) || pathname.startsWith(`${base}/topics`));
+  const onCourse = inSubject && pathname.startsWith(`${base}/course`);
+  const weight = (active: boolean) => (active ? "fill" : "regular");
+  return (
+    <aside className="fixed inset-y-0 left-0 z-20 flex w-64 flex-col gap-6 border-r border-line bg-surface/85 px-3 py-4 backdrop-blur max-lg:hidden">
+      <Link to="/" className="flex items-center gap-2.5 px-2 font-semibold tracking-tight" aria-label="Great Academy">
+        <Logo size={28} />
+        <span>Great Academy</span>
+      </Link>
+      {subject && (
+        <div data-subject={subject.id} className="space-y-2">
+          <SubjectSwitcher subject={subject} wide />
+          <nav aria-label={m.subjects} className="space-y-0.5">
+            <Link to="/$subject" params={{ subject: subject.id }} className={item(onLearn)}>
+              <PlayCircle size={20} weight={weight(onLearn)} /> {m.navLearn}
+            </Link>
+            <Link to="/$subject/progress" params={{ subject: subject.id }} className={item(onProgress)}>
+              <ChartLineUp size={20} weight={weight(onProgress)} /> {m.navProgress}
+            </Link>
+            <Link to="/$subject/course" params={{ subject: subject.id }} className={item(onCourse)}>
+              <BookOpen size={20} weight={weight(onCourse)} /> {m.navCourse}
+            </Link>
+          </nav>
+        </div>
+      )}
+      <nav className="space-y-0.5">
+        <div className="px-3 pb-1 text-xs font-medium text-muted">{m.navMore}</div>
+        <Link to="/league" className={other(pathname.startsWith("/league"))}>
+          <Trophy size={20} weight={weight(pathname.startsWith("/league"))} /> {m.league}
+        </Link>
+        {guards && (
+          <Link to="/guardian" className={other(pathname.startsWith("/guardian"))}>
+            <UsersThree size={20} weight={weight(pathname.startsWith("/guardian"))} /> {m.navLearners}
+          </Link>
+        )}
+        <Link to="/courses" className={other(pathname.startsWith("/courses"))}>
+          <Books size={20} weight={weight(pathname.startsWith("/courses"))} /> {m.courses}
+        </Link>
+      </nav>
+      <div className="mt-auto space-y-2 border-t border-line pt-3">
+        <div className="px-1">
+          <LanguageSelect />
+        </div>
+        <AccountMenu up>
+          <Menu.Trigger
+            aria-label={m.settings}
+            className="flex w-full min-w-0 items-center gap-2.5 rounded-lg px-2 py-2 text-left text-sm outline-none transition hover:bg-line/50 focus-visible:ring-2 focus-visible:ring-accent/25"
+          >
+            <UserCircle size={26} className="shrink-0 text-muted" />
+            <span className="min-w-0 flex-1 truncate font-medium">{session?.user.name}</span>
+            <CaretUpDown size={16} className="shrink-0 text-muted" />
+          </Menu.Trigger>
+        </AccountMenu>
+      </div>
+    </aside>
+  );
+}
+
+/**
+ * Header is the bar atop every page: the logo, the subject chip and its pages, and the account (docs/experience.md §4).
+ * With sidebar, a wide screen shows the Sidebar in its place.
+ */
+export function Header({ sidebar }: { sidebar?: boolean }) {
+  const { m } = useI18n();
+  const { data: session } = useSession();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const routeSubject = useRouterState({
     select: (s) => s.matches.find((r) => r.routeId === "/$subject")?.params as { subject?: string } | undefined,
@@ -187,7 +353,6 @@ export function Header() {
     enabled: !!session,
   });
   const subjects = useSubjects();
-  const access = useAccess();
   const guards = (guarded.data?.learners.length ?? 0) > 0;
   // A page of a subject, or a task, which belongs to the subject last shown.
   const subjectId = routeSubject ?? (pathname.startsWith("/session") ? shownSubject : undefined);
@@ -202,127 +367,79 @@ export function Header() {
   const onCourse = pathname.startsWith(`${base}/course`);
 
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-page/85 backdrop-blur">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-4">
-        <div className="flex min-w-0 items-center gap-1 sm:gap-3">
-          <Link
-            to="/"
-            className="flex shrink-0 items-center gap-2 font-semibold tracking-tight whitespace-nowrap"
-            aria-label="Great Academy"
-          >
-            <Logo size={26} />
-            <span className={session ? "hidden lg:inline" : ""}>Great Academy</span>
-          </Link>
-          {subject && (
-            <div data-subject={subject.id} className="flex min-w-0 items-center gap-1 sm:gap-2">
-              <span className="h-5 w-px shrink-0 bg-line max-sm:hidden" aria-hidden />
-              <SubjectSwitcher subject={subject} />
-              <nav className="flex min-w-0 items-center gap-0.5 overflow-x-auto [scrollbar-width:none]">
-                <Link to="/$subject" params={{ subject: subject.id }} className={navLink(onLearn)} aria-label={m.navLearn}>
-                  <PlayCircle size={18} className="sm:hidden" />
-                  <span className="max-sm:hidden">{m.navLearn}</span>
-                </Link>
-                <Link to="/$subject/progress" params={{ subject: subject.id }} className={navLink(onProgress)} aria-label={m.navProgress}>
-                  <ChartLineUp size={18} className="sm:hidden" />
-                  <span className="max-sm:hidden">{m.navProgress}</span>
-                </Link>
-                <Link to="/$subject/course" params={{ subject: subject.id }} className={navLink(onCourse)} aria-label={m.navCourse}>
-                  <BookOpen size={18} className="sm:hidden" />
-                  <span className="max-sm:hidden">{m.navCourse}</span>
-                </Link>
-              </nav>
-            </div>
-          )}
-          {place && (
-            <>
-              <span className="h-5 w-px shrink-0 bg-line" aria-hidden />
-              <span className="truncate text-sm font-semibold">{place}</span>
-            </>
-          )}
+    <>
+      {sidebar && session && <Sidebar guards={guards} />}
+      <header className={`sticky top-0 z-20 border-b border-line bg-page/85 backdrop-blur ${sidebar && session ? "lg:hidden" : ""}`}>
+        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-4">
+          <div className="flex min-w-0 items-center gap-1 sm:gap-3">
+            <Link
+              to="/"
+              className="flex shrink-0 items-center gap-2 font-semibold tracking-tight whitespace-nowrap"
+              aria-label="Great Academy"
+            >
+              <Logo size={26} />
+              <span className={session ? "hidden lg:inline" : ""}>Great Academy</span>
+            </Link>
+            {subject && (
+              <div data-subject={subject.id} className="flex min-w-0 items-center gap-1 sm:gap-2">
+                <span className="h-5 w-px shrink-0 bg-line max-sm:hidden" aria-hidden />
+                <SubjectSwitcher subject={subject} />
+                <nav className="flex min-w-0 items-center gap-0.5 overflow-x-auto [scrollbar-width:none]">
+                  <Link to="/$subject" params={{ subject: subject.id }} className={navLink(onLearn)} aria-label={m.navLearn}>
+                    <PlayCircle size={18} className="sm:hidden" />
+                    <span className="max-sm:hidden">{m.navLearn}</span>
+                  </Link>
+                  <Link to="/$subject/progress" params={{ subject: subject.id }} className={navLink(onProgress)} aria-label={m.navProgress}>
+                    <ChartLineUp size={18} className="sm:hidden" />
+                    <span className="max-sm:hidden">{m.navProgress}</span>
+                  </Link>
+                  <Link to="/$subject/course" params={{ subject: subject.id }} className={navLink(onCourse)} aria-label={m.navCourse}>
+                    <BookOpen size={18} className="sm:hidden" />
+                    <span className="max-sm:hidden">{m.navCourse}</span>
+                  </Link>
+                </nav>
+              </div>
+            )}
+            {place && (
+              <>
+                <span className="h-5 w-px shrink-0 bg-line" aria-hidden />
+                <span className="truncate text-sm font-semibold">{place}</span>
+              </>
+            )}
+          </div>
+          <nav className="flex shrink-0 items-center gap-1">
+            {!session && (
+              <Link to="/courses" className={buttonClass("ghost", "max-sm:hidden")}>
+                {m.courses}
+              </Link>
+            )}
+            {session && guards && (
+              <Link to="/guardian" className={buttonClass("ghost", "!p-2")} aria-label={m.navLearners} title={m.navLearners}>
+                <UsersThree size={20} />
+              </Link>
+            )}
+            {session && (
+              <Link to="/league" className={buttonClass("ghost", "!p-2")} aria-label={m.league} title={m.league}>
+                <Trophy size={20} />
+              </Link>
+            )}
+            <span className={session ? "max-md:hidden" : ""}>
+              <LanguageSelect />
+            </span>
+            {session ? (
+              <AccountMenu>
+                <Menu.Trigger className={buttonClass("ghost", "!p-2")} aria-label={m.settings}>
+                  <UserCircle size={20} />
+                </Menu.Trigger>
+              </AccountMenu>
+            ) : (
+              <Link to="/sign-in" className={buttonClass("ghost")}>
+                {m.signIn}
+              </Link>
+            )}
+          </nav>
         </div>
-        <nav className="flex shrink-0 items-center gap-1">
-          {!session && (
-            <Link to="/courses" className={buttonClass("ghost", "max-sm:hidden")}>
-              {m.courses}
-            </Link>
-          )}
-          {session && guards && (
-            <Link to="/guardian" className={buttonClass("ghost", "!p-2")} aria-label={m.navLearners} title={m.navLearners}>
-              <UsersThree size={20} />
-            </Link>
-          )}
-          {session && (
-            <Link to="/league" className={buttonClass("ghost", "!p-2")} aria-label={m.league} title={m.league}>
-              <Trophy size={20} />
-            </Link>
-          )}
-          <span className={session ? "max-md:hidden" : ""}>
-            <LanguageSelect />
-          </span>
-          {session ? (
-            <Menu.Root>
-              <Menu.Trigger className={buttonClass("ghost", "!p-2")} aria-label={m.settings}>
-                <UserCircle size={20} />
-              </Menu.Trigger>
-              <Menu.Portal>
-                <Menu.Positioner sideOffset={4} align="end" className="z-30">
-                  <Menu.Popup className={`${menuPopup} w-72 max-w-[calc(100vw-2rem)]`}>
-                    <div className="mb-1 flex items-center justify-between gap-3 border-b border-line px-3 pt-1.5 pb-2.5">
-                      <div className="min-w-0">
-                        <div className="truncate font-medium" title={session.user.name}>
-                          {session.user.name}
-                        </div>
-                        {hasInbox(session.user.email) && (
-                          <div className="truncate text-xs text-muted" title={session.user.email}>
-                            {session.user.email}
-                          </div>
-                        )}
-                      </div>
-                      <ThemeButtons />
-                    </div>
-                    <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses" })}>
-                      {m.courses}
-                    </Menu.Item>
-                    <Menu.Item className={menuItem} onClick={() => navigate({ to: "/guardian" })}>
-                      {m.guardedTitle}
-                    </Menu.Item>
-                    <Menu.Item className={menuItem} onClick={() => navigate({ to: "/settings" })}>
-                      {m.settings}
-                    </Menu.Item>
-                    {access?.admin && (
-                      <Menu.Item className={menuItem} onClick={() => navigate({ to: "/admin" })}>
-                        {m.navAdmin}
-                      </Menu.Item>
-                    )}
-                    <Menu.Item className={menuItem} onClick={() => navigate({ to: "/landing" })}>
-                      {m.navAbout}
-                    </Menu.Item>
-                    <Menu.Item
-                      className={menuItem}
-                      onClick={async () => {
-                        // A refused sign-out leaves the session; saying so beats a page that only looks signed out.
-                        const { error } = await authClient.signOut();
-                        if (error) {
-                          window.alert(m.signOutFailed);
-                          return;
-                        }
-                        qc.clear();
-                        await navigate({ to: "/" });
-                      }}
-                    >
-                      {m.signOut}
-                    </Menu.Item>
-                  </Menu.Popup>
-                </Menu.Positioner>
-              </Menu.Portal>
-            </Menu.Root>
-          ) : (
-            <Link to="/sign-in" className={buttonClass("ghost")}>
-              {m.signIn}
-            </Link>
-          )}
-        </nav>
-      </div>
-    </header>
+      </header>
+    </>
   );
 }

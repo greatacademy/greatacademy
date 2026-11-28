@@ -15,7 +15,6 @@ import {
 } from "@ga/proto/learning/v1/learning_pb";
 import {
   ArrowArcLeft,
-  ArrowLeft,
   ArrowRight,
   BookOpen,
   CaretLeft,
@@ -27,6 +26,7 @@ import {
   Lock,
   PaperPlaneTilt,
   Question as QuestionMark,
+  X,
   XCircle,
 } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -43,12 +43,13 @@ import { AnswerText, ProblemPrompt } from "../../components/Problem.tsx";
 import { ReadAloud, Sounds } from "../../components/Sounds.tsx";
 import { SpeechFlow } from "../../components/SpeechFlow.tsx";
 import { StepsBar } from "../../components/StepsBar.tsx";
-import { Button, buttonClass, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
+import { TaskKindChip } from "../../components/TaskCard.tsx";
+import { Burst, Button, buttonClass, Card, ErrorNote, Ring, Spinner, useCountUp } from "../../components/ui.tsx";
 import { JudgedFeedback, WritingFlow } from "../../components/WritingFlow.tsx";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { learning } from "../../lib/rpc.ts";
-import { SubjectChip, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
+import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/session/$sessionId")({ component: Player });
 
@@ -138,9 +139,14 @@ function Player() {
   }, [loaded.data, session]);
   const subject = useSubjectOfCourse(session?.courseId);
   useShowSubject(subject?.id);
+  // A finished task's result, or an essay handed in, opens at its top, its headline in view.
+  const ending = session?.step.case === "result" || session?.step.case === "submitted";
+  useEffect(() => {
+    if (ending) window.scrollTo({ top: 0 });
+  }, [ending]);
 
   if (!auth || loaded.isPending || !session || !subject) {
-    return loaded.isError ? <LoadError error={loaded.error} onRetry={() => loaded.refetch()} /> : <Spinner label={m.loading} />;
+    return loaded.isError ? <LoadError error={loaded.error} onRetry={() => loaded.refetch()} /> : <Spinner label={m.preparingTask} />;
   }
   const moveTo = (next: Session) => {
     if (next.step.case === "result") {
@@ -152,19 +158,29 @@ function Player() {
   };
   const question = session.step.case === "question" ? session.step.value : undefined;
   const key = question ? `${session.id}:${question.index}:${question.problem?.part ?? 0}` : session.id;
+  const header = <PlayerHeader session={session} subject={subject} />;
   return (
-    <div data-subject={subject.id} className="mx-auto max-w-3xl space-y-6">
-      <PlayerHeader session={session} subject={subject} />
+    <div data-subject={subject.id} className="mx-auto max-w-3xl">
       {session.step.case === "result" ? (
-        <ResultView session={session} result={session.step.value} />
+        <div className="space-y-6">
+          <SessionBar subject={subject} />
+          {header}
+          <ResultView session={session} result={session.step.value} />
+        </div>
       ) : session.step.case === "submitted" ? (
-        <SubmittedView session={session} submitted={session.step.value} onJudged={moveTo} />
+        <div className="space-y-6">
+          <SessionBar subject={subject} />
+          {header}
+          <SubmittedView session={session} submitted={session.step.value} onJudged={moveTo} />
+        </div>
       ) : question?.sheet ? (
-        <QuizFlow key={key} session={session} question={question} onSession={moveTo} />
+        <QuizFlow key={key} session={session} subject={subject} header={header} question={question} onSession={moveTo} />
       ) : question ? (
         <StepsFlow
           key={key}
           session={session}
+          subject={subject}
+          header={header}
           question={question}
           pending={pending}
           onAnswered={(feedback, next, response) => {
@@ -202,31 +218,49 @@ function taskTitle(
   }
 }
 
+/**
+ * SessionBar is the bar a session keeps at the top of the screen in place of the site's header, so that nothing else
+ * calls while a task is under way: the way out to the subject, and the session's progress, which stays in view.
+ */
+function SessionBar({ subject, children }: { subject: Subject; children?: ReactNode }) {
+  const { m, tx } = useI18n();
+  return (
+    <div className="sticky top-0 z-20 -mx-4 flex min-h-14 items-center gap-2 border-b border-line/70 bg-page/90 px-4 py-2 backdrop-blur sm:gap-3">
+      <Link
+        to="/$subject"
+        params={{ subject: subject.id }}
+        aria-label={m.leaveTask(tx(subject.title))}
+        title={m.leaveTask(tx(subject.title))}
+        className="flex size-9 shrink-0 items-center justify-center rounded-full text-muted transition hover:bg-line/60 hover:text-ink"
+      >
+        <X size={20} weight="bold" />
+      </Link>
+      <div className="min-w-0 flex-1">{children}</div>
+    </div>
+  );
+}
+
 function PlayerHeader({ session, subject }: { session: Session; subject: Subject }) {
   const { m, tx } = useI18n();
   const { label, title } = taskTitle(session, m, tx);
   const q = session.step.case === "question" ? session.step.value : undefined;
   const lesson = q?.lesson;
   return (
-    <div className="space-y-3">
-      <Link to="/$subject" params={{ subject: subject.id }} className={buttonClass("ghost", "-ml-4")}>
-        <ArrowLeft size={16} /> <SubjectChip subject={subject} size={22} />
-      </Link>
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <div className="text-xs font-medium tracking-wide text-on-subject-soft uppercase">{label}</div>
-          <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
-        </div>
+    <div className="space-y-2 pt-2">
+      <div className="flex flex-wrap items-center gap-2 text-sm text-muted">
+        <SubjectMark subject={subject} size={22} />
+        <TaskKindChip kind={session.task?.kind.case ?? "diagnostic"} label={label} />
         {q && !q.sheet && (
-          <div className="text-sm text-muted">
+          <span className="tabular-nums">
             {lesson
               ? m.step(lesson.knowledgePoint + 1, lesson.knowledgePoints)
               : session.task?.kind.case === "diagnostic"
                 ? m.questionUpTo(q.index + 1, session.task.kind.value.maxQuestions)
                 : m.question(q.index + 1, q.total)}
-          </div>
+          </span>
         )}
       </div>
+      <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{title}</h1>
     </div>
   );
 }
@@ -251,12 +285,16 @@ function introOf(session: Session, question: Question, knowledgePoint: number): 
  */
 function StepsFlow({
   session,
+  subject,
+  header,
   question,
   pending,
   onAnswered,
   onContinue,
 }: {
   session: Session;
+  subject: Subject;
+  header: ReactNode;
   question: Question;
   pending?: Pending;
   onAnswered(feedback: Feedback | undefined, next: Session, response: string): void;
@@ -345,8 +383,11 @@ function StepsFlow({
     body = <QuestionFlow session={session} question={question} pending={pending} onAnswered={onAnswered} onContinue={onContinue} />;
   }
   return (
-    <div className="space-y-4">
-      <StepsBar groups={groups} looking={looking} onOpen={open} onPrevious={previous} onNext={next} />
+    <div className="space-y-5">
+      <SessionBar subject={subject}>
+        <StepsBar groups={groups} looking={looking} onOpen={open} onPrevious={previous} onNext={next} />
+      </SessionBar>
+      {header}
       {viewing && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-surface px-4 py-2 text-sm">
           <span className="text-muted">
@@ -366,7 +407,7 @@ function StepsFlow({
 function IntroCard({ intro }: { intro: KnowledgePointIntro }) {
   const { tx } = useI18n();
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 motion-safe:animate-rise">
       <TopicIntro step={intro} />
       <Card className="space-y-4">
         <h2 className="text-lg font-semibold">
@@ -386,7 +427,7 @@ function ExampleCard({ intro }: { intro: KnowledgePointIntro }) {
   const ex = intro.example;
   if (!ex) return null;
   return (
-    <Card className="space-y-4 border-accent/25 bg-accent-soft/40">
+    <Card className="space-y-4 border-accent/25 bg-accent-soft/40 motion-safe:animate-rise">
       <div className="flex items-center gap-2 text-sm font-semibold text-accent">
         <Lightbulb size={18} weight="duotone" /> {m.workedExample}
       </div>
@@ -458,12 +499,17 @@ function EarlierParts({ parts }: { parts: readonly AnsweredPart[] }) {
 }
 
 /** VerdictBody is the verdict on an answer: right or wrong, the message, the right answer and the solution. */
-function VerdictBody({ feedback, problem }: { feedback: Feedback; problem?: ProblemView }) {
+function VerdictBody({ feedback, problem, live }: { feedback: Feedback; problem?: ProblemView; live?: boolean }) {
   const { m, tx } = useI18n();
+  const motion = !live ? "" : feedback.correct ? "motion-safe:animate-pop" : "motion-safe:animate-nudge";
   return (
     <div className="space-y-3">
-      <div className={`flex items-center gap-2 text-lg font-semibold ${feedback.correct ? "text-good" : "text-bad"}`}>
-        {feedback.correct ? <CheckCircle size={24} weight="fill" /> : <XCircle size={24} weight="fill" />}
+      <div className={`flex items-center gap-3 text-lg font-semibold ${feedback.correct ? "text-good" : "text-bad"}`}>
+        <span
+          className={`flex size-10 shrink-0 items-center justify-center rounded-full ${feedback.correct ? "bg-good-soft" : "bg-bad-soft"} ${motion}`}
+        >
+          {feedback.correct ? <CheckCircle size={26} weight="fill" /> : <XCircle size={26} weight="fill" />}
+        </span>
         {feedback.correct ? m.correct : m.incorrect}
       </div>
       {feedback.message && <Markdown source={tx(feedback.message)} className="text-sm" />}
@@ -489,11 +535,12 @@ function VerdictBody({ feedback, problem }: { feedback: Feedback; problem?: Prob
   );
 }
 
-const verdictTone = (feedback?: Feedback) => (!feedback ? "" : feedback.correct ? "border-good/50" : "border-bad/50");
+const verdictTone = (feedback?: Feedback) =>
+  !feedback ? "" : feedback.correct ? "border-good/60 ring-4 ring-good/10" : "border-bad/60 ring-4 ring-bad/10";
 
 /**
- * LiveVerdict is the verdict on the answer just given, inside its question's card, with the way on: Continue, or
- * Enter, and after a wrong answer the lesson to reread. On a small screen Continue stays at the bottom of the view.
+ * LiveVerdict is the verdict on the answer just given, inside its question's card, with the way on right after it:
+ * Continue, or Enter, and after a wrong answer the lesson to reread.
  */
 function LiveVerdict({
   feedback,
@@ -527,8 +574,11 @@ function LiveVerdict({
     };
   }, [onContinue]);
   return (
-    <div ref={here} className={`space-y-4 border-t pt-5 max-sm:pb-16 ${feedback.correct ? "border-good/30" : "border-bad/30"}`}>
-      <VerdictBody feedback={feedback} problem={problem} />
+    <div
+      ref={here}
+      className={`scroll-mb-6 space-y-4 border-t pt-5 motion-safe:animate-rise ${feedback.correct ? "border-good/30" : "border-bad/30"}`}
+    >
+      <VerdictBody feedback={feedback} problem={problem} live />
       <div className={`flex items-center gap-3 ${topicId && !feedback.correct ? "justify-between" : "justify-end"}`}>
         {topicId && !feedback.correct && (
           <Link
@@ -540,11 +590,9 @@ function LiveVerdict({
             {m.rereadLesson}
           </Link>
         )}
-        <div className="max-sm:fixed max-sm:inset-x-4 max-sm:bottom-4 max-sm:z-20 sm:contents">
-          <Button onClick={onContinue} className="px-6 max-sm:w-full max-sm:shadow-lg">
-            {m.next} <ArrowRight size={16} />
-          </Button>
-        </div>
+        <Button onClick={onContinue} className="px-6">
+          {m.next} <ArrowRight size={16} />
+        </Button>
       </div>
     </div>
   );
@@ -760,7 +808,19 @@ function ReferenceCard({ reference }: { reference: NonNullable<Question["referen
  * QuizFlow is a quiz as an exam: a numbered sheet of its questions, any of which may be opened and answered or its
  * answer changed, the time left and the count answered; nothing is judged until it is handed in, or the time runs out.
  */
-function QuizFlow({ session, question, onSession }: { session: Session; question: Question; onSession(next: Session): void }) {
+function QuizFlow({
+  session,
+  subject,
+  header,
+  question,
+  onSession,
+}: {
+  session: Session;
+  subject: Subject;
+  header: ReactNode;
+  question: Question;
+  onSession(next: Session): void;
+}) {
   const { m } = useI18n();
   const slots = question.sheet?.slots ?? [];
   const here = slots[question.index];
@@ -811,10 +871,14 @@ function QuizFlow({ session, question, onSession }: { session: Session; question
   const arrow = "flex size-9 shrink-0 items-center justify-center rounded-full text-muted hover:bg-line/50 disabled:opacity-30";
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
-        <span className="font-medium">{m.quizAnswered(answeredCount, count)}</span>
-        {deadline > 0 && <Countdown deadline={deadline} />}
-      </div>
+      <SessionBar subject={subject}>
+        <div className="flex items-center gap-3 text-sm">
+          <Ring value={count > 0 ? answeredCount / count : 0} size={30} stroke={4} label={m.quizAnswered(answeredCount, count)} />
+          <span className="min-w-0 flex-1 truncate font-medium">{m.quizAnswered(answeredCount, count)}</span>
+          {deadline > 0 && <Countdown deadline={deadline} />}
+        </div>
+      </SessionBar>
+      {header}
       <nav aria-label={m.quizNavigator} className="flex items-center gap-1">
         <button type="button" className={arrow} onClick={previous} disabled={!previous || move.isPending} aria-label={m.previousStep}>
           <CaretLeft size={18} weight="bold" />
@@ -1017,6 +1081,26 @@ function EssayVerdict({ feedback, text, problem }: { feedback: Feedback; text: s
   );
 }
 
+/** EarnedTile counts up the XP a task earned, or shows what it lost, with how it stands against the task's full XP. */
+function EarnedTile({ result }: { result: Result }) {
+  const { m } = useI18n();
+  const shown = useCountUp(Math.max(0, result.xp));
+  return (
+    <div className="flex min-w-40 flex-1 flex-col justify-center rounded-xl border border-line bg-page px-4 py-3 text-left">
+      {result.xp > 0 ? (
+        <>
+          <span className="text-2xl font-semibold text-accent tabular-nums">{m.earned(shown)}</span>
+          {result.fullXp > 0 && (
+            <span className="text-xs text-muted">{result.xp > result.fullXp ? m.perfectBonus : m.earnedOf(result.xp, result.fullXp)}</span>
+          )}
+        </>
+      ) : (
+        <span className="text-2xl font-semibold text-bad tabular-nums">{m.lostXp(result.xp)}</span>
+      )}
+    </div>
+  );
+}
+
 function ResultView({ session, result }: { session: Session; result: Result }) {
   const { m, tx } = useI18n();
   const subjectId = useSubjectOfCourse(session.courseId)?.id ?? "";
@@ -1031,25 +1115,32 @@ function ResultView({ session, result }: { session: Session; result: Result }) {
         : result.passed
           ? m.passed
           : m.failed;
+  const total = result.asked + result.unanswered;
   return (
     <div className="space-y-4">
-      <Card className="space-y-3 text-center">
-        <div
-          className={`mx-auto flex size-14 items-center justify-center rounded-full ${result.passed ? "bg-good-soft text-good" : "bg-warn-soft text-warn"}`}
-        >
-          {result.passed ? <CheckCircle size={32} weight="fill" /> : <Lightbulb size={32} weight="fill" />}
+      <Card className="space-y-5 py-8 text-center">
+        <div className="relative mx-auto flex size-20 items-center justify-center">
+          {result.passed && <Burst />}
+          <div
+            className={`flex size-20 items-center justify-center rounded-full motion-safe:animate-pop ${result.passed ? "bg-good-soft text-good" : "bg-warn-soft text-warn"}`}
+          >
+            {result.passed ? <CheckCircle size={46} weight="fill" /> : <Lightbulb size={46} weight="fill" />}
+          </div>
         </div>
-        <h2 className="text-xl font-semibold">{headline}</h2>
-        {kind !== "diagnostic" && <p className="text-muted">{m.score(result.correct, result.asked + result.unanswered)}</p>}
-        {result.xp > 0 && (
-          <div>
-            <p className="text-2xl font-semibold text-accent">{m.earned(result.xp)}</p>
-            {result.fullXp > 0 && (
-              <p className="text-sm text-muted">{result.xp > result.fullXp ? m.perfectBonus : m.earnedOf(result.xp, result.fullXp)}</p>
+        <h2 className="text-2xl font-semibold tracking-tight">{headline}</h2>
+        {(kind !== "diagnostic" || result.xp !== 0) && (
+          <div className="mx-auto flex max-w-md flex-wrap justify-center gap-3">
+            {kind !== "diagnostic" && total > 0 && (
+              <div className="flex min-w-40 flex-1 items-center gap-3 rounded-xl border border-line bg-page px-4 py-3 text-left">
+                <Ring value={result.correct / total} label={m.score(result.correct, total)}>
+                  <span className="text-xs font-semibold tabular-nums">{Math.round((result.correct / total) * 100)}%</span>
+                </Ring>
+                <span className="text-sm font-medium">{m.score(result.correct, total)}</span>
+              </div>
             )}
+            {result.xp !== 0 && <EarnedTile result={result} />}
           </div>
         )}
-        {result.xp < 0 && <p className="text-2xl font-semibold text-bad">{m.lostXp(result.xp)}</p>}
         {result.blownOff && (
           <div role="alert" className="mx-auto max-w-lg rounded-xl border border-warn/40 bg-warn-soft px-4 py-3 text-left text-sm">
             <p className="font-medium">{m.blownOffTitle}</p>
@@ -1059,13 +1150,12 @@ function ResultView({ session, result }: { session: Session; result: Result }) {
         {kind === "lesson" && !result.passed && !result.blownOff && <p className="mx-auto max-w-lg text-sm text-muted">{m.lessonFailed}</p>}
         {kind === "review" && !result.passed && !result.blownOff && <p className="mx-auto max-w-lg text-sm text-muted">{m.reviewFailed}</p>}
         {result.unanswered > 0 && <p className="mx-auto max-w-lg text-sm text-muted">{m.unanswered(result.unanswered)}</p>}
-        {kind === "quiz" &&
-          session.task?.kind.case === "quiz" &&
-          !session.task.kind.value.retake &&
-          result.correct < result.asked + result.unanswered && <p className="mx-auto max-w-lg text-sm text-muted">{m.quizFollowUps}</p>}
-        <div className="pt-2">
-          <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-6")}>
-            {m.backToDashboard} <ArrowRight size={16} />
+        {kind === "quiz" && session.task?.kind.case === "quiz" && !session.task.kind.value.retake && result.correct < total && (
+          <p className="mx-auto max-w-lg text-sm text-muted">{m.quizFollowUps}</p>
+        )}
+        <div className="pt-1">
+          <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-8 py-2.5 text-base")}>
+            {m.continueLearning} <ArrowRight size={18} />
           </Link>
         </div>
       </Card>

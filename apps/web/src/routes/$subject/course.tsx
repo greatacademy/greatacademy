@@ -11,7 +11,7 @@ import { DecidedBy, StartOverCard } from "../../components/SubjectDecisions.tsx"
 import { Button, buttonClass, Card } from "../../components/ui.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
 import { learning, timeZone } from "../../lib/rpc.ts";
-import { useCatalog, useProfile, useSubjectPlace } from "../../lib/subject.tsx";
+import { SubjectMark, useCatalog, useProfile, useSubjectPlace } from "../../lib/subject.tsx";
 
 export const Route = createFileRoute("/$subject/course")({ component: CoursePage });
 
@@ -42,12 +42,15 @@ function CoursePage() {
 
   return (
     <div className="space-y-6">
-      <Card className="space-y-4">
-        <div className="space-y-1">
-          <div className="flex items-center gap-2 text-sm text-muted">
-            <BookOpen size={18} /> {m.currentCourse}
+      <Card className="space-y-4 bg-linear-to-br from-subject-soft/70 via-surface to-surface sm:p-8">
+        <div className="flex items-start gap-4">
+          {place && <SubjectMark subject={place.subject} size={48} />}
+          <div className="min-w-0 space-y-1">
+            <div className="flex items-center gap-2 text-sm text-muted">
+              <BookOpen size={18} /> {m.currentCourse}
+            </div>
+            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{tx(course.title)}</h1>
           </div>
-          <h1 className="text-2xl font-semibold tracking-tight">{tx(course.title)}</h1>
         </div>
         <Markdown source={tx(course.description)} className="text-sm text-muted" />
         {stats && <CourseBar stats={stats} courseId={course.id} className="max-w-md" />}

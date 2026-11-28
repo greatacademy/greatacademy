@@ -1,5 +1,5 @@
 import type { GetDashboardResponse } from "@ga/proto/learning/v1/learning_pb";
-import { ArrowCounterClockwise, CalendarCheck, Flag } from "@phosphor-icons/react";
+import { ArrowCounterClockwise, CalendarCheck, CaretDown, Flag } from "@phosphor-icons/react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 
@@ -155,8 +155,8 @@ export function ForecastCard({ d, learnerId }: { d: GetDashboardResponse; learne
 
 /**
  * StartOverCard lets the supervisor start a subject over (docs/experience.md §3): retake the course's diagnostic,
- * which asks again what it placed, or reset the subject's knowledge profile, which forgets every topic. Each asks
- * first; XP and history stay either way.
+ * which asks again what it placed, or reset the subject's knowledge profile, which forgets every topic. It stays folded
+ * until opened, since both are rarely right; each asks first, and XP and history stay either way.
  */
 export function StartOverCard({ d, learnerId }: { d: GetDashboardResponse; learnerId?: string }) {
   const { m } = useI18n();
@@ -174,42 +174,47 @@ export function StartOverCard({ d, learnerId }: { d: GetDashboardResponse; learn
   });
   if (!d.canDecide) return null;
   return (
-    <Card className="space-y-4 p-5">
-      <div className="flex items-center gap-2 text-sm text-muted">
-        <ArrowCounterClockwise size={18} /> {m.startOver}
-      </div>
-      {run.isError && <ErrorNote message={m.error} />}
-      {asked ? (
-        <div className="space-y-3">
-          <h3 className="font-semibold">{asked === "retake" ? m.retakeConfirmTitle : m.resetConfirmTitle}</h3>
-          <p className="text-sm text-muted">{asked === "retake" ? m.retakeConfirmBody : m.resetConfirmBody}</p>
-          <div className="flex flex-wrap gap-2">
-            <Button onClick={() => run.mutate(asked)} disabled={run.isPending}>
-              {asked === "retake" ? m.retakeDiagnostic : m.resetKnowledge}
-            </Button>
-            <Button variant="ghost" onClick={() => setAsked(undefined)}>
-              {m.cancel}
-            </Button>
-          </div>
-        </div>
-      ) : (
-        <div className="space-y-4">
-          {d.diagnosed && (
-            <div className="space-y-2">
-              <p className="text-sm text-muted">{m.retakeBody}</p>
-              <Button variant="secondary" onClick={() => setAsked("retake")}>
-                {m.retakeDiagnostic}
+    <details className="group rounded-2xl border border-dashed border-line bg-surface/60 p-5 open:border-solid open:bg-surface open:shadow-card">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-sm text-muted select-none [&::-webkit-details-marker]:hidden">
+        <span className="flex items-center gap-2">
+          <ArrowCounterClockwise size={18} /> {m.startOver}
+        </span>
+        <CaretDown size={14} weight="bold" className="transition group-open:rotate-180" />
+      </summary>
+      <div className="mt-4 space-y-4">
+        {run.isError && <ErrorNote message={m.error} />}
+        {asked ? (
+          <div className="space-y-3">
+            <h3 className="font-semibold">{asked === "retake" ? m.retakeConfirmTitle : m.resetConfirmTitle}</h3>
+            <p className="text-sm text-muted">{asked === "retake" ? m.retakeConfirmBody : m.resetConfirmBody}</p>
+            <div className="flex flex-wrap gap-2">
+              <Button onClick={() => run.mutate(asked)} disabled={run.isPending}>
+                {asked === "retake" ? m.retakeDiagnostic : m.resetKnowledge}
+              </Button>
+              <Button variant="ghost" onClick={() => setAsked(undefined)}>
+                {m.cancel}
               </Button>
             </div>
-          )}
-          <div className="space-y-2">
-            <p className="text-sm text-muted">{m.resetBody}</p>
-            <Button variant="secondary" onClick={() => setAsked("reset")}>
-              {m.resetKnowledge}
-            </Button>
           </div>
-        </div>
-      )}
-    </Card>
+        ) : (
+          <div className="space-y-4">
+            {d.diagnosed && (
+              <div className="space-y-2">
+                <p className="text-sm text-muted">{m.retakeBody}</p>
+                <Button variant="secondary" onClick={() => setAsked("retake")}>
+                  {m.retakeDiagnostic}
+                </Button>
+              </div>
+            )}
+            <div className="space-y-2">
+              <p className="text-sm text-muted">{m.resetBody}</p>
+              <Button variant="secondary" onClick={() => setAsked("reset")}>
+                {m.resetKnowledge}
+              </Button>
+            </div>
+          </div>
+        )}
+      </div>
+    </details>
   );
 }
