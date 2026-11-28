@@ -29,7 +29,7 @@ The pedagogical background is in [The Math Academy Way](the-math-academy-way.md)
 
 ## 2. Texts and Locales
 
-Every user-visible string is a `Text`: a record with one Markdown string per locale. The locales are `en` and `zh-CN`; mathematics is written in TeX between `$…$` (inline) or `$$…$$` (display).
+Every user-visible string is a `Text`: a record with one Markdown string per locale. The locales are `en` and `zh-CN`; mathematics is written in TeX between `$…$` (inline) or `$$…$$` (display). Chinese puts no space around emphasis, so the web and the apps read `*…*` and `**…**` that hold or touch Chinese, as in `**第二步：列式。**由`, and `**…**` around a lone punctuation mark, as in `noon**.**`, wherever they stand, which CommonMark alone would not (`cjkEmphasis` in `libs/design`). Bold inside an italic English sentence is written with underscores for the italic, as in `_I was hungry**,** and I ate._`.
 
 ```ts
 import { t, same } from "@ga/content";
