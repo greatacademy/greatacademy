@@ -2,10 +2,12 @@ import type { SubjectDef } from "@ga/content";
 import { compileSubject, t } from "@ga/content";
 import { chineseCheckers, segmenter } from "@ga/subject-chinese";
 
+import { withComponents } from "./characters/components.ts";
 import { characterLexicon } from "./characters/index.ts";
 import { chineseConversations } from "./conversations.ts";
 import { chineseCourses } from "./courses.ts";
 import { idiomLexicon } from "./idioms/index.ts";
+import { ownCharacters, readingOf, withinReach } from "./reach.ts";
 import { chineseSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
 import { hskShardTopics } from "./shards/hsk.ts";
@@ -20,7 +22,10 @@ export const chinese: SubjectDef = {
   title: t("Chinese", "语文"),
   mark: "文",
   hue: 25,
-  topics: [...coreShardTopics, ...levelsShardTopics, ...hskShardTopics],
+  topics: withinReach(
+    withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+    chineseCourses,
+  ),
   courses: chineseCourses,
   sequences: chineseSequences,
   checkers: chineseCheckers,

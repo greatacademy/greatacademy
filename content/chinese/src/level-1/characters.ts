@@ -3,8 +3,8 @@
 
 import { same, slimmed, type Text, type TopicDef, t } from "@ga/content";
 import { point, toneless } from "@ga/subject-chinese";
-
 import { knownCharacters } from "../characters/index.ts";
+import { rareReadings } from "../characters/rare.ts";
 import { toneName } from "../characters/teach.ts";
 
 import { type Asked, askedGenerator, dataLines, fields, nearOf, spread, three, threeOf, toneOf, withTone } from "./kit.ts";
@@ -142,14 +142,22 @@ export function notTheCharacter(
     const apartWords = o.words.filter((w) => !w.includes(c.char));
     const two = [...new Set(apartWords.length > 0 ? apartWords : o.words)].slice(0, 2);
     return t(
-      `${char} only looks like ${c.char}: it is read ${o.reading}, the character of ${two.join(" and ")}, and "${c.meaning.en}" is written ${c.char}.`,
+      // The words it is taught with in school are above the level, so the English names only its reading.
+      `${char} only looks like ${c.char}: it is read ${o.reading}, and "${c.meaning.en}" is written ${c.char}.`,
       `“${char}”只是和“${c.char}”长得像，它读 ${o.reading}，是${two.map((w) => `“${w}”`).join("")}的“${char}”；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
     );
   }
-  return t(
-    `${char} only looks like ${c.char}: it is another, rarer character, and "${c.meaning.en}" is written ${c.char}.`,
-    `“${char}”只是和“${c.char}”长得像，是另一个不常用的字；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
-  );
+  // A character of a later level is not yet known here; a rarer one is named with its reading.
+  const rare = rareReadings.get(char);
+  return rare
+    ? t(
+        `${char} only looks like ${c.char}: it is another, rarer character, read ${rare}, and "${c.meaning.en}" is written ${c.char}.`,
+        `“${char}”只是和“${c.char}”长得像，是另一个不常用的字，读 ${rare}；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
+      )
+    : t(
+        `${char} only looks like ${c.char}: it is another character, and "${c.meaning.en}" is written ${c.char}.`,
+        `“${char}”只是和“${c.char}”长得像，是另一个字；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
+      );
 }
 
 /** checkApart checks a character against one it looks like, or against its reading and meaning when none has a meaning to tell. */

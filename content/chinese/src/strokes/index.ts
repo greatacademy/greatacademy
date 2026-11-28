@@ -8,7 +8,7 @@ import { type Text, type TopicDef, t } from "@ga/content";
 import { type DrillItem, drillItem, drillTopic, lines } from "../grammar/drill.ts";
 
 /** STROKES are the names of the strokes these topics teach. */
-const STROKES = [
+export const STROKES = [
   "横",
   "竖",
   "撇",
@@ -247,7 +247,7 @@ const placeWhyNot = (wrong: string, right: string, shown: string): Text => {
 };
 
 /** PLACES name what in a character each rule of stroke order is about. */
-const PLACES: Readonly<Record<string, Text>> = {
+export const PLACES: Readonly<Record<string, Text>> = {
   先横后竖: t("a 横 and a 竖 that cross", "相交的横和竖"),
   先撇后捺: t("a 撇 paired with a 捺", "成对的撇和捺"),
   从上到下: t("parts one above another", "上下排列的部分"),
@@ -443,6 +443,10 @@ const COMPONENTS: readonly Component[] = lines(
 });
 
 const byForm = new Map(COMPONENTS.map((c) => [c.form, c]));
+
+/** namedComponent is a common component of grades 1 and 2: its name and what it means, in Chinese and in English. */
+export const namedComponent = (form: string): { readonly name: string; readonly meaning: string; readonly en: string } | undefined =>
+  byForm.get(form);
 
 /** NAMES are the names of components that are not among those taught, as wrong answers. */
 const NAMES: Readonly<Record<string, string>> = {
