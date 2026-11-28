@@ -1,9 +1,12 @@
 import { type Task, TopicStatus } from "@ga/proto/learning/v1/learning_pb";
-import { type ImageAsset, Text, View } from "nsh";
+import { type ImageAsset, signal, Text, View } from "nsh";
 
 import arrowCounterClockwise from "../assets/icons/arrow-counter-clockwise.svg";
 import bookOpen from "../assets/icons/book-open.svg";
 import calendarCheck from "../assets/icons/calendar-check.svg";
+import caretDown from "../assets/icons/caret-down.svg";
+import caretRight from "../assets/icons/caret-right.svg";
+import checkCircle from "../assets/icons/check-circle.svg";
 import listBullets from "../assets/icons/list-bullets.svg";
 import magnifyingGlass from "../assets/icons/magnifying-glass.svg";
 import { m, tx } from "../lib/i18n.ts";
@@ -87,12 +90,63 @@ export function describeTask(task: Task): { label: string; title: string; detail
   }
 }
 
-/** buildsOn lists the topics a lesson builds on, each known one checked, or nothing for another task. */
-export function buildsOn(task: Task): string {
-  const k = task.kind;
-  if (k.case !== "lesson" || k.value.prerequisites.length === 0) return "";
-  const known = (s: TopicStatus) => s === TopicStatus.LEARNED || s === TopicStatus.DUE || s === TopicStatus.ASSUMED;
-  return `${m().buildsOn}: ${k.value.prerequisites.map((p) => `${known(p.status) ? "✓" : "○"} ${tx(p.title)}`).join(" · ")}`;
+/** sameTask is whether two tasks are the same task: of one kind, on one topic or passage. */
+export function sameTask(a: Task, b: Task): boolean {
+  if (a.kind.case !== b.kind.case) return false;
+  switch (a.kind.case) {
+    case "lesson":
+    case "review":
+      return a.kind.value.topicId === (b.kind.value as { topicId: string }).topicId;
+    case "reading":
+      return a.kind.value.passageId === (b.kind.value as { passageId: string }).passageId;
+    default:
+      return true;
+  }
+}
+
+/** knownStatus is whether a topic a lesson builds on is held: learned, due for review or assumed from a placement. */
+const knownStatus = (s: TopicStatus) => s === TopicStatus.LEARNED || s === TopicStatus.DUE || s === TopicStatus.ASSUMED;
+
+/** Prerequisites folds the topics a lesson builds on behind a line that counts the known ones, as on the web. */
+function Prerequisites(props: { task: Task }) {
+  const open = signal(false);
+  const builds = () => (props.task.kind.case === "lesson" ? props.task.kind.value.prerequisites : []);
+  const known = () => builds().filter((p) => knownStatus(p.status)).length;
+  return (
+    <If when={builds().length > 0}>
+      <View style={{ gap: 6 }}>
+        <View
+          role="button"
+          accessibilityState={{ expanded: open() }}
+          onPress={() => open.set(!open())}
+          style={{ alignItems: "center", alignSelf: "flex-start", flexDirection: "row", gap: 4, paddingVertical: 2 }}
+        >
+          <Icon src={open() ? caretDown : caretRight} size={12} color={colors().muted} />
+          <Text style={{ color: colors().muted, fontSize: 13, fontWeight: "500" }}>{m().buildsOn}</Text>
+          <Text style={{ color: colors().muted, fontSize: 13 }}>{`· ${m().buildsOnKnown(known(), builds().length)}`}</Text>
+        </View>
+        <If when={open()}>
+          <View style={{ gap: 4, paddingLeft: 16 }}>
+            <Each of={builds()} key={(p) => p.topicId}>
+              {(p) => (
+                <View style={{ alignItems: "center", flexDirection: "row", gap: 6 }}>
+                  <If
+                    when={knownStatus(p().status)}
+                    else={<Text style={{ color: colors().muted, fontSize: 13, textAlign: "center", width: 14 }}>○</Text>}
+                  >
+                    <Icon src={checkCircle} size={14} color={colors().good} />
+                  </If>
+                  <View style={{ flex: 1, minWidth: 0 }}>
+                    <Rich source={tx(p().title)} inline fontSize={13} />
+                  </View>
+                </View>
+              )}
+            </Each>
+          </View>
+        </If>
+      </View>
+    </If>
+  );
 }
 
 /** fromCourse names the earlier course a foundation task comes from, as Math Academy labels such tasks. */
@@ -104,13 +158,14 @@ export function fromCourse(task: Task): string {
 /**
  * TaskCard offers a task: its kind on a chip, its course if a foundation, its XP, and a button to start it (and, for
  * the diagnostic, to skip it). The task to do now is `primary`, as on the web: framed in the accent, its title larger
- * and its button full; the later ones keep a small button beside them.
+ * and its button full; the later ones keep a small button beside them. A task that cannot start yet, as those after a
+ * task in progress, has no `onStart` and no button.
  */
 export function TaskCard(props: {
   task: Task;
-  action: string;
+  action?: string;
   busy?: boolean;
-  onStart: () => void;
+  onStart?: () => void;
   extra?: () => void;
   primary?: boolean;
 }) {
@@ -141,14 +196,14 @@ export function TaskCard(props: {
               <If when={a().detail}>
                 <Muted>{a().detail}</Muted>
               </If>
-              <If when={buildsOn(props.task)}>{(line) => <Rich source={line()} inline fontSize={13} />}</If>
+              <Prerequisites task={props.task} />
             </View>
-            <If when={!props.primary}>
-              <Quiet label={props.action} disabled={props.busy} onPress={props.onStart} />
+            <If when={props.primary ? undefined : props.onStart}>
+              {(start) => <Quiet label={props.action ?? ""} disabled={props.busy} onPress={start()} />}
             </If>
           </View>
-          <If when={props.primary}>
-            <Action label={props.action} disabled={props.busy} onPress={props.onStart} />
+          <If when={props.primary ? props.onStart : undefined}>
+            {(start) => <Action label={props.action ?? ""} disabled={props.busy} onPress={start()} />}
           </If>
           <If when={props.extra}>
             <Quiet

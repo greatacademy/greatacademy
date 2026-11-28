@@ -154,6 +154,7 @@ const messages = {
     remedialTitle: "Review these first",
     remedialBody: "Each comes first among your next tasks, as a review; after them this lesson comes back.",
     buildsOn: "Builds on",
+    buildsOnKnown: (known: number, total: number) => `${known} of ${total} known`,
     elapsed: (ms: number) => {
       const s = Math.round(ms / 1000);
       return s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${s % 60} s`;
@@ -180,6 +181,7 @@ const messages = {
     streak: (s: number, n: number) => `${s} / ${n} correct`,
     submit: "Check",
     tasksHint: "Do them in order: the first is what helps most now.",
+    afterActive: "These come once the task in progress is done.",
     topicsLearned: (learned: number, total: number) => `${learned} / ${total} topics`,
     workedExample: "Worked example",
     yourAnswer: "Your answer",
@@ -716,6 +718,7 @@ const messages = {
     remedialTitle: "先复习这些",
     remedialBody: "它们会作为复习排在接下来任务的最前面，复习之后这节课会再出现。",
     buildsOn: "先修知识点",
+    buildsOnKnown: (known: number, total: number) => `已掌握 ${known}/${total}`,
     elapsed: (ms: number) => {
       const s = Math.round(ms / 1000);
       return s < 60 ? `${s} 秒` : `${Math.floor(s / 60)} 分 ${s % 60} 秒`;
@@ -741,6 +744,7 @@ const messages = {
     streak: (s: number, n: number) => `答对 ${s} / ${n}`,
     submit: "检查",
     tasksHint: "按顺序完成：排在最前的此刻最有帮助。",
+    afterActive: "完成进行中的任务后，接着做这些。",
     topicsLearned: (learned: number, total: number) => `${learned} / ${total} 个知识点`,
     workedExample: "例题",
     yourAnswer: "你的答案",

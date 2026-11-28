@@ -15,38 +15,54 @@ import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 import { Conversations } from "./Talk.tsx";
-import { describeTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
+import { describeTask, sameTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
 
 /** ASIDE_FROM is the window width, in points, from which the cards sit in a column of ASIDE_WIDTH beside the tasks. */
 const ASIDE_FROM = 1024;
 const ASIDE_WIDTH = 320;
+
+/** RING_COLUMN is the width of the column of today's ring and its caption beside the course, in points. */
+const RING_COLUMN = 76;
 
 /** CourseHead heads the Learn tab, as on the web: the course, which opens the Progress tab, how far it is and what is due. */
 function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boolean }) {
   const stats = () => props.dash.stats;
   const today = () => props.dash.xp?.today ?? 0;
   const goal = () => props.dash.xp?.goalToday ?? 0;
+  // Two rows, as on the web: the title beside the ring, the bar beside the ring's caption, so the caption sits on the
+  // bar's line. The ring's column is as wide in both rows, so the ring stays over its caption.
+  const side = (child: JSX.Element) => (
+    <If when={props.ring}>
+      <View style={{ alignItems: "center", width: RING_COLUMN }}>{child}</View>
+    </If>
+  );
   return (
-    <View style={{ alignItems: "center", flexDirection: "row", gap: 16 }}>
-      <View style={{ flex: 1, gap: 8, maxWidth: 560 }}>
-        <Text role="button" onPress={() => openTab("progress")} style={{ color: colors().ink, fontSize: 24, fontWeight: "700" }}>
+    <View style={{ gap: 6 }}>
+      <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
+        <Text
+          role="button"
+          onPress={() => openTab("progress")}
+          style={{ color: colors().ink, flexShrink: 1, fontSize: 24, fontWeight: "700", maxWidth: 560 }}
+        >
           {courseTitle(props.place.data.list, props.dash.courseId)}
         </Text>
-        <CourseBar stats={stats()} courseId={props.dash.courseId} />
-      </View>
-      {/* Where the XP card is far below, today's XP against the day's goal stays in sight beside the course, as on the web. */}
-      <If when={props.ring}>
-        <View style={{ alignItems: "center", gap: 4 }}>
+        {/* Where the XP card is far below, today's XP against the day's goal stays in sight beside the course, as on the web. */}
+        {side(
           <Ring
             share={goal() > 0 ? today() / goal() : today() > 0 ? 1 : 0}
-            size={52}
+            size={44}
             color={goal() > 0 && today() >= goal() ? colors().good : colors().accent}
           >
-            <Icon src={lightning} size={20} color={colors().accent} />
-          </Ring>
-          <Text style={{ color: colors().muted, fontSize: 12 }}>{m().xpToday(today())}</Text>
+            <Icon src={lightning} size={18} color={colors().accent} />
+          </Ring>,
+        )}
+      </View>
+      <View style={{ alignItems: "center", flexDirection: "row", gap: 12, justifyContent: "space-between" }}>
+        <View style={{ flex: 1, maxWidth: 560 }}>
+          <CourseBar stats={stats()} courseId={props.dash.courseId} />
         </View>
-      </If>
+        {side(<Text style={{ color: colors().muted, fontSize: 12, numberOfLines: 1 }}>{m().xpToday(today())}</Text>)}
+      </View>
     </View>
   );
 }
@@ -108,7 +124,17 @@ function PathRow(props: { node: JSX.Element; children: JSX.Element }) {
   );
 }
 
-/** RecentSteps starts the path with the learner's last three tasks in the course, the oldest first, and opens the whole history. */
+/** Path is a stretch of the path: its places on one line through the middles of their nodes. */
+function Path(props: { children: JSX.Element }) {
+  return (
+    <View style={{ gap: 12 }}>
+      <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
+      {props.children}
+    </View>
+  );
+}
+
+/** RecentSteps ends the path with the learner's last three tasks in the course, the latest first, and opens the whole history. */
 function RecentSteps(props: { courseId: string; visible: () => boolean }) {
   const shown = computed(() => (props.visible() && props.courseId) || undefined);
   const rpc = query(
@@ -116,42 +142,51 @@ function RecentSteps(props: { courseId: string; visible: () => boolean }) {
     (courseId) => ["sessions", courseId],
     (courseId, { signal: abort }) => learning.listSessions({ courseId }, { signal: abort }),
   );
-  const recent = () => (rpc()?.sessions.slice(0, 3) ?? []).reverse();
+  const recent = () => rpc()?.sessions.slice(0, 3) ?? [];
+  // A path of its own, apart from what comes next: the order runs back in time here.
   return (
     <If when={recent().length > 0}>
-      <PathLabel
-        action={
-          <Text
-            role="button"
-            onPress={() => nav.push({ name: "history", courseId: props.courseId })}
-            style={{ color: colors().accent, fontSize: 13 }}
-          >
-            {m().seeAll}
-          </Text>
-        }
-      >
-        {m().recentTasks}
-      </PathLabel>
-      <Each of={recent()} key={(session) => session.id}>
-        {(session) => {
-          const about = () => (session().task ? describeTask(session().task as Task) : undefined);
-          return (
-            <View role="button" onPress={() => nav.push({ name: "session", sessionId: session().id })}>
-              <PathRow node={<PathNode state="done" passed={session().passed} />}>
-                <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
-                  <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
-                  <If when={session().task?.kind.case !== "diagnostic"}>
-                    <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${session().xp} XP`}</Text>
-                  </If>
-                </View>
-              </PathRow>
-            </View>
-          );
-        }}
-      </Each>
+      <Path>
+        <PathLabel
+          action={
+            <Text
+              role="button"
+              onPress={() => nav.push({ name: "history", courseId: props.courseId })}
+              style={{ color: colors().accent, fontSize: 13 }}
+            >
+              {m().seeAll}
+            </Text>
+          }
+        >
+          {m().recentTasks}
+        </PathLabel>
+        <Each of={recent()} key={(session) => session.id}>
+          {(session) => {
+            const about = () => (session().task ? describeTask(session().task as Task) : undefined);
+            return (
+              <View role="button" onPress={() => nav.push({ name: "session", sessionId: session().id })}>
+                <PathRow node={<PathNode state="done" passed={session().passed} />}>
+                  <View style={{ alignItems: "center", flexDirection: "row", gap: 8, paddingHorizontal: 4 }}>
+                    <Text style={{ color: colors().ink, flex: 1, fontSize: 14, numberOfLines: 1 }}>{about()?.title ?? ""}</Text>
+                    <If when={session().task?.kind.case !== "diagnostic"}>
+                      <Text style={{ color: session().xp < 0 ? colors().bad : colors().muted, fontSize: 13 }}>{`${session().xp} XP`}</Text>
+                    </If>
+                  </View>
+                </PathRow>
+              </View>
+            );
+          }}
+        </Each>
+      </Path>
     </If>
   );
 }
+
+/** upcoming is what comes next on the path, in order: after a task in progress, the tasks offered besides it. */
+const upcoming = (d: GetDashboardResponse): readonly Task[] => {
+  const active = d.active?.task;
+  return active ? d.tasks.filter((t) => !sameTask(t, active)) : d.tasks;
+};
 
 /** kindOf is a task's kind, the diagnostic for one the app does not know. */
 const kindOf = (task: Task): TaskKind => (task.kind.case ?? "diagnostic") as TaskKind;
@@ -273,10 +308,9 @@ function Today(props: {
               <If when={error()}>
                 <ErrorNote message={error()} />
               </If>
-              {/* The path, as on the web: the last tasks done, then the task to do now, lit, and those after it, on one line. */}
-              <View style={{ gap: 12 }}>
-                <View style={{ backgroundColor: colors().line, bottom: 24, left: NODE / 2 - 1, position: "absolute", top: 12, width: 2 }} />
-                <RecentSteps courseId={d().courseId} visible={props.visible} />
+              {/* The path, as on the web: the task to do now, lit, and those after it in order, then the last tasks done,
+                  the latest first, on one line. */}
+              <Path>
                 <PathLabel>{m().nextUp}</PathLabel>
                 <If when={d().active?.task}>
                   {(task) => (
@@ -290,31 +324,38 @@ function Today(props: {
                     </PathRow>
                   )}
                 </If>
-                <If when={!d().active}>
-                  <Each of={d().tasks}>
-                    {(task, index) => (
-                      <PathRow node={<PathNode kind={kindOf(task())} state={index() === 0 ? "now" : "later"} />}>
+                <Each of={upcoming(d())}>
+                  {(task, index) => {
+                    // After a task in progress, the next ones wait for it: starting one would resume it.
+                    const first = () => !d().active && index() === 0;
+                    return (
+                      <PathRow node={<PathNode kind={kindOf(task())} state={first() ? "now" : "later"} />}>
                         <TaskCard
                           task={task()}
                           action={m().start}
                           busy={busy()}
-                          primary={index() === 0}
-                          onStart={() => void start(d().courseId, task())}
-                          extra={task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
+                          primary={first()}
+                          onStart={d().active ? undefined : () => void start(d().courseId, task())}
+                          extra={!d().active && task().kind.case === "diagnostic" ? () => void skip(d().courseId) : undefined}
                         />
                       </PathRow>
-                    )}
-                  </Each>
+                    );
+                  }}
+                </Each>
+                <If when={!d().active && d().tasks.length === 0}>
+                  <View style={{ paddingLeft: NODE + 12 }}>
+                    <Muted>{m().nothingToDo}</Muted>
+                  </View>
                 </If>
-              </View>
-              <If when={!d().active && d().tasks.length > 1}>
+              </Path>
+              <If when={d().active ? upcoming(d()).length > 0 : upcoming(d()).length > 1}>
                 <View style={{ paddingLeft: NODE + 12 }}>
-                  <Muted>{m().tasksHint}</Muted>
+                  <Muted>{d().active ? m().afterActive : m().tasksHint}</Muted>
                 </View>
               </If>
-              <If when={!d().active && d().tasks.length === 0}>
-                <Muted>{m().nothingToDo}</Muted>
-              </If>
+              <View style={{ marginTop: 12 }}>
+                <RecentSteps courseId={d().courseId} visible={props.visible} />
+              </View>
               <Essays essays={d().essays} />
               <Conversations courseId={d().courseId} visible={props.visible} />
               <If when={!wide()}>
