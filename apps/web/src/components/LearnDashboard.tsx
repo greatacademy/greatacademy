@@ -13,7 +13,7 @@ import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } from "./PlacementReport.tsx";
 import { ForecastCard, GoalsCard } from "./SubjectDecisions.tsx";
-import { TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
+import { sameTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
 import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
 
 const DAY = 86_400_000;
@@ -157,14 +157,18 @@ function PathLabel({ children }: { children: ReactNode }) {
   );
 }
 
-/** RecentSteps is the start of the path: the learner's last finished tasks in the course, oldest first, each opening its result. */
+/** PATH_LINE draws a path's line through the middles of its nodes. */
+const PATH_LINE = "before:absolute before:top-3 before:bottom-6 before:left-[17px] before:w-0.5 before:rounded-full before:bg-line";
+
+/** RecentSteps ends the path: the learner's last finished tasks in the course, the latest first, each opening its result. */
 function RecentSteps({ courseId, subject }: { courseId: string; subject: string }) {
   const { m, tx } = useI18n();
   const history = useQuery({ queryKey: ["history", courseId], queryFn: () => learning.listSessions({ courseId }), staleTime: 0 });
-  const recent = (history.data?.sessions.slice(0, 3) ?? []).reverse();
+  const recent = history.data?.sessions.slice(0, 3) ?? [];
   if (recent.length === 0) return null;
+  // A path of its own, apart from what comes next: the order runs back in time here.
   return (
-    <>
+    <ol className={`relative space-y-3 pt-3 ${PATH_LINE}`}>
       <PathLabel>
         <span>{m.recentTasks}</span>
         <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
@@ -204,7 +208,7 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
           </li>
         );
       })}
-    </>
+    </ol>
   );
 }
 
@@ -240,25 +244,27 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
   const d = dash.data;
   const stats = d.stats!;
   const xp = d.xp!;
+  // What comes next, in order: after a task in progress, the tasks offered besides it.
+  const active = d.active?.task;
+  const upcoming = active ? d.tasks.filter((t) => !sameTask(t, active)) : d.tasks;
   const goalNote = xp.goalToday <= 0 ? "" : xp.today >= xp.goalToday ? m.goalMetToday : m.goalLeftToday(xp.goalToday - xp.today);
 
   return (
     <div className="space-y-6">
-      <div className="flex items-center gap-4">
-        <div className="min-w-0 max-w-xl flex-1 space-y-2">
-          <Link
-            to="/$subject/progress"
-            params={{ subject: subjectId }}
-            className="block text-2xl font-semibold tracking-tight hover:text-accent sm:text-3xl"
-          >
-            {tx(course.data?.course?.title)}
-          </Link>
-          <CourseBar stats={stats} courseId={d.courseId} />
+      {/* Two rows: the title beside the ring, the bar beside the ring's caption, so the caption sits on the bar's line. */}
+      <div className="grid grid-cols-[minmax(0,36rem)_auto] items-center justify-between gap-x-4 gap-y-1.5 lg:grid-cols-[minmax(0,36rem)]">
+        <Link
+          to="/$subject/progress"
+          params={{ subject: subjectId }}
+          className="block min-w-0 text-2xl font-semibold tracking-tight hover:text-accent sm:text-3xl"
+        >
+          {tx(course.data?.course?.title)}
+        </Link>
+        <div className="justify-self-center lg:hidden">
+          <TodayRing xp={xp} size={44} stroke={5} />
         </div>
-        <div className="ml-auto flex shrink-0 flex-col items-center gap-1 lg:hidden">
-          <TodayRing xp={xp} size={52} stroke={6} />
-          <span className="text-xs text-muted tabular-nums">{m.xpToday(xp.today)}</span>
-        </div>
+        <CourseBar stats={stats} courseId={d.courseId} />
+        <span className="justify-self-center text-xs text-muted tabular-nums lg:hidden">{m.xpToday(xp.today)}</span>
       </div>
 
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
@@ -273,8 +279,7 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
               {goalNote && <p className="text-sm text-muted">{goalNote}</p>}
             </div>
             {start.isError && <ErrorNote message={m.error} />}
-            <ol className="relative space-y-3 before:absolute before:top-3 before:bottom-6 before:left-[17px] before:w-0.5 before:rounded-full before:bg-line">
-              <RecentSteps courseId={courseId} subject={subjectId} />
+            <ol className={`relative space-y-3 ${PATH_LINE}`}>
               <PathLabel>{m.nextUp}</PathLabel>
               {d.active?.task && (
                 <li className="relative pl-12">
@@ -287,34 +292,36 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
                   />
                 </li>
               )}
-              {!d.active &&
-                d.tasks.map((task, i) => (
-                  // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
-                  <li key={i} className="relative pl-12">
-                    <PathNode kind={task.kind.case ?? "diagnostic"} state={i === 0 ? "now" : "later"} />
-                    <TaskCard
-                      task={task}
-                      primary={i === 0}
-                      action={m.start}
-                      busy={start.isPending}
-                      onStart={() => start.mutate(task)}
-                      extra={
-                        task.kind.case === "diagnostic" ? (
-                          <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
-                            {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
-                          </Button>
-                        ) : undefined
-                      }
-                    />
-                  </li>
-                ))}
+              {upcoming.map((task, i) => (
+                // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
+                <li key={i} className="relative pl-12">
+                  <PathNode kind={task.kind.case ?? "diagnostic"} state={!d.active && i === 0 ? "now" : "later"} />
+                  <TaskCard
+                    task={task}
+                    primary={!d.active && i === 0}
+                    // After a task in progress, the next ones wait for it: starting one would resume it.
+                    {...(!d.active && { action: m.start, onStart: () => start.mutate(task) })}
+                    busy={start.isPending}
+                    extra={
+                      !d.active && task.kind.case === "diagnostic" ? (
+                        <Button variant="ghost" className="-ml-4 mt-1" onClick={() => skip.mutate()} disabled={skip.isPending}>
+                          {task.kind.value.supplemental ? m.skipSupplemental : m.skipDiagnostic}
+                        </Button>
+                      ) : undefined
+                    }
+                  />
+                </li>
+              ))}
               {!d.active && d.tasks.length === 0 && (
                 <li className="relative pl-12">
                   <Card className="text-muted">{m.nothingToDo}</Card>
                 </li>
               )}
             </ol>
-            {!d.active && d.tasks.length > 1 && <p className="pl-12 text-sm text-muted">{m.tasksHint}</p>}
+            {(d.active ? upcoming.length > 0 : upcoming.length > 1) && (
+              <p className="pl-12 text-sm text-muted">{d.active ? m.afterActive : m.tasksHint}</p>
+            )}
+            <RecentSteps courseId={courseId} subject={subjectId} />
           </section>
           <EssaysCard essays={d.essays} />
           <ConversationsCard courseId={courseId} subjectId={subjectId} />

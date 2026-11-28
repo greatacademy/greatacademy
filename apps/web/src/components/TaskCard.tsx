@@ -1,6 +1,17 @@
 import { type Task, type TopicLink, TopicStatus } from "@ga/proto/learning/v1/learning_pb";
-import { ArrowRight, ArrowsClockwise, Article, BookOpen, CheckCircle, Circle, Compass, Exam, type Icon } from "@phosphor-icons/react";
-import type { ReactNode } from "react";
+import {
+  ArrowRight,
+  ArrowsClockwise,
+  Article,
+  BookOpen,
+  CaretRight,
+  CheckCircle,
+  Circle,
+  Compass,
+  Exam,
+  type Icon,
+} from "@phosphor-icons/react";
+import { type ReactNode, useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { Markdown } from "./Markdown.tsx";
@@ -37,9 +48,62 @@ export function TaskKindChip({ kind, label }: { kind: TaskKind; label: string })
   );
 }
 
+/** sameTask is whether two tasks are the same task: of one kind, on one topic or passage. */
+export function sameTask(a: Task, b: Task): boolean {
+  if (a.kind.case !== b.kind.case) return false;
+  switch (a.kind.case) {
+    case "lesson":
+    case "review":
+      return a.kind.value.topicId === (b.kind.value as { topicId: string }).topicId;
+    case "reading":
+      return a.kind.value.passageId === (b.kind.value as { passageId: string }).passageId;
+    default:
+      return true;
+  }
+}
+
+/** knownStatus is whether a topic a lesson builds on is held: learned, due for review or assumed from a placement. */
+const knownStatus = (status: TopicStatus) => status === TopicStatus.LEARNED || status === TopicStatus.DUE || status === TopicStatus.ASSUMED;
+
+/** Prerequisites folds the topics a lesson builds on behind a line that counts the known ones, as Math Academy does. */
+function Prerequisites({ builds }: { builds: readonly TopicLink[] }) {
+  const { m, tx } = useI18n();
+  const [open, setOpen] = useState(false);
+  const known = builds.filter((b) => knownStatus(b.status)).length;
+  return (
+    <div className="text-xs text-muted">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+        className="-mx-1 inline-flex items-center gap-1 rounded px-1 py-0.5 hover:text-ink focus-visible:ring-2 focus-visible:ring-accent/25 focus-visible:outline-none"
+      >
+        <CaretRight size={12} weight="bold" className={`transition-transform ${open ? "rotate-90" : ""}`} />
+        <span className="font-medium">{m.buildsOn}</span>
+        <span className="tabular-nums">· {m.buildsOnKnown(known, builds.length)}</span>
+      </button>
+      {open && (
+        <ul className="mt-1.5 space-y-1 pl-4">
+          {builds.map((b) => (
+            <li key={b.topicId} className="flex min-w-0 items-center gap-1.5">
+              {knownStatus(b.status) ? (
+                <CheckCircle size={14} weight="fill" className="shrink-0 text-good" />
+              ) : (
+                <Circle size={14} className="shrink-0" />
+              )}
+              <Markdown source={tx(b.title)} inline />
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 /**
  * TaskCard shows a task offered on the dashboard, on its path: the one to do now large, with its own button, and the
- * others after it as quieter rows. The path's node beside it carries the task's icon.
+ * others after it as quieter rows. The path's node beside it carries the task's icon. A task that cannot start yet, as
+ * those after a task in progress, has no `onStart` and no button.
  */
 export function TaskCard({
   task,
@@ -51,8 +115,8 @@ export function TaskCard({
 }: {
   task: Task;
   primary?: boolean;
-  action: string;
-  onStart(): void;
+  action?: string;
+  onStart?(): void;
   busy?: boolean;
   extra?: ReactNode;
 }) {
@@ -106,7 +170,7 @@ export function TaskCard({
       className={`flex flex-wrap items-center gap-x-3 gap-y-3 rounded-2xl border transition sm:flex-nowrap sm:gap-x-4 ${
         primary
           ? "border-accent/35 bg-linear-to-br from-subject-soft/70 via-surface to-surface p-5 shadow-card sm:p-6"
-          : "border-line bg-surface p-4 hover:-translate-y-px hover:shadow-lift"
+          : `border-line bg-surface p-4 ${onStart ? "hover:-translate-y-px hover:shadow-lift" : ""}`
       }`}
     >
       <div className="min-w-0 flex-1 space-y-1.5">
@@ -117,35 +181,20 @@ export function TaskCard({
         </div>
         <div className={primary ? "text-xl font-semibold tracking-tight" : "font-semibold"}>{title}</div>
         {detail && <p className="text-sm text-muted">{detail}</p>}
-        {builds.length > 0 && (
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
-            <span>{m.buildsOn}:</span>
-            {builds.map((b) => {
-              const known = b.status === TopicStatus.LEARNED || b.status === TopicStatus.DUE || b.status === TopicStatus.ASSUMED;
-              return (
-                <span key={b.topicId} className="inline-flex min-w-0 items-center gap-1">
-                  {known ? (
-                    <CheckCircle size={14} weight="fill" className="shrink-0 text-good" />
-                  ) : (
-                    <Circle size={14} className="shrink-0" />
-                  )}
-                  <Markdown source={tx(b.title)} inline />
-                </span>
-              );
-            })}
-          </div>
-        )}
+        {builds.length > 0 && <Prerequisites builds={builds} />}
         {extra}
       </div>
-      <Button
-        variant={primary ? "primary" : "secondary"}
-        onClick={onStart}
-        disabled={busy}
-        className={`shrink-0 ${primary ? "px-6 py-2.5 text-base max-sm:w-full" : ""}`}
-      >
-        {action}
-        {primary && <ArrowRight size={18} />}
-      </Button>
+      {onStart && (
+        <Button
+          variant={primary ? "primary" : "secondary"}
+          onClick={onStart}
+          disabled={busy}
+          className={`shrink-0 ${primary ? "px-6 py-2.5 text-base max-sm:w-full" : ""}`}
+        >
+          {action}
+          {primary && <ArrowRight size={18} />}
+        </Button>
+      )}
     </div>
   );
 }
