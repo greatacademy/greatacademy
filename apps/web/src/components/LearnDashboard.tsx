@@ -206,7 +206,11 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
                   label
                 )}
               </span>
-              {task?.case !== "diagnostic" && <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>{s.xp} XP</span>}
+              {task?.case !== "diagnostic" && (
+                <span className={`shrink-0 tabular-nums ${s.xp < 0 ? "text-bad" : ""}`}>
+                  {s.fullXp > 0 ? m.earnedOf(s.xp, s.fullXp) : `${s.xp} XP`}
+                </span>
+              )}
             </Link>
           </li>
         );
