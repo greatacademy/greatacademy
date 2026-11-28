@@ -76,8 +76,8 @@ export interface ModernSpec {
   readonly length?: readonly [min: number, max: number];
 }
 
-/** MIN_PASSAGES is how many passages a kind needs: 12 items a choice point, and 12 tasks to answer. */
-const MIN_PASSAGES = 6;
+/** MIN_PASSAGES is how many passages a kind needs, so that each of its knowledge points draws on twenty texts. */
+const MIN_PASSAGES = 20;
 
 /** PAIRS are the pairs of wrong options a question is asked with, one a round. */
 const PAIRS = [

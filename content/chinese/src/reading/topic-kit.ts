@@ -791,7 +791,7 @@ export interface ReadingSpec {
  */
 export function readingTopicOf(spec: ReadingSpec, known: readonly TopicDef[] = []): GradeTopic {
   const pieces = parsePieces(spec.data, spec.points.length);
-  if (pieces.length < 10) throw new Error(`${spec.id}: ${pieces.length} texts, at least 10 needed`);
+  if (pieces.length < 20) throw new Error(`${spec.id}: ${pieces.length} texts, at least 20 needed`);
   for (let k = 0; k < spec.points.length; k++) {
     const n = pieces.flatMap((p) => p.questions[k] ?? []).length;
     if (n < 30) throw new Error(`${spec.id}: knowledge point ${k + 1} has ${n} questions, at least 30 needed`);

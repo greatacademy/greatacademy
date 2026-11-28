@@ -42,9 +42,9 @@ export const wordItems: readonly WritingItem[] = [...wordBatchesA, ...wordBatche
   .map((w) => ({ task: `用“${w.word}”写一个句子。`, model: w.sentence.replace(GAP, w.word) }))
   .filter((item) => han(item.model) >= PAPER_MINIMUMS.sentence + 2);
 
-/** checked fails unless a set has at least twelve tasks and every model meets its minimum. */
+/** checked fails unless a set has at least twenty tasks and every model meets its minimum. */
 function checked(name: string, items: readonly PaperItem[], least: number): readonly PaperItem[] {
-  if (items.length < 12) throw new Error(`${name}: needs twelve tasks, has ${items.length}`);
+  if (items.length < 20) throw new Error(`${name}: needs twenty tasks, has ${items.length}`);
   for (const item of items) if (han(item.model) < least) throw new Error(`${name}: a model of ${han(item.model)} characters`);
   if (new Set(items.map((x) => x.task)).size !== items.length) throw new Error(`${name}: a task appears twice`);
   return items;

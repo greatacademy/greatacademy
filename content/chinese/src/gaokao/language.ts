@@ -6,8 +6,8 @@ import { criterionById, point, quote } from "@ga/subject-chinese";
 
 import { type FillItem, fillData, type RewriteItem, rewriteData } from "./language-data.ts";
 
-/** MIN_ITEMS is the fewest items each knowledge point needs, more than the twelve distinct tasks a judged one must have. */
-const MIN_ITEMS = 12;
+/** MIN_ITEMS is the fewest items each knowledge point needs, twenty distinct tasks. */
+const MIN_ITEMS = 20;
 
 /** FILL_LIMITS bound an answer of filled gaps: a few short sentences. */
 const FILL_LIMITS = { minWords: 8, maxChars: 160 };

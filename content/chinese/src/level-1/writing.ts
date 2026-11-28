@@ -9,8 +9,8 @@ import { criterionById, point, type WritingItem, writingGenerator } from "@ga/su
 /** PUNCTUATION may appear in a task or a model besides taught characters. */
 const PUNCTUATION = new Set([..."，。？！：；“”‘’、…—（）《》·"]);
 
-/** MIN_TASKS is how many tasks a topic's bank needs, so that each knowledge point has 12 distinct problems. */
-const MIN_TASKS = 12;
+/** MIN_TASKS is how many tasks a topic's bank needs, so that each knowledge point has 20 distinct problems. */
+const MIN_TASKS = 20;
 
 /** LevelWritingPoint is a knowledge point of a writing topic: what it teaches and the two criteria that judge it. */
 export interface LevelWritingPoint {

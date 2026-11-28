@@ -25,11 +25,11 @@ const passage = (k: number, length = 900): ModernPassage => {
   };
 };
 
-const six = Array.from({ length: 6 }, (_, k) => passage(k));
+const twenty = Array.from({ length: 20 }, (_, k) => passage(k));
 
 describe("the reading of modern texts", () => {
   it("builds a topic checked by rules and a judged one that needs it", () => {
-    const [reading, answers] = modernTopics(informationalSpec(["before"], six));
+    const [reading, answers] = modernTopics(informationalSpec(["before"], twenty));
     expect(reading.id).toBe("gaokao-informational-reading");
     expect(reading.criteria).toBeUndefined();
     expect(reading.knowledgePoints.map((p) => p.id)).toEqual([
@@ -41,7 +41,7 @@ describe("the reading of modern texts", () => {
   });
 
   it("asks each question with every pair of its wrong options, and judges answers against the passage", () => {
-    const [reading, answers] = modernTopics(informationalSpec([], six));
+    const [reading, answers] = modernTopics(informationalSpec([], twenty));
     const generate = reading.knowledgePoints[0]!.generate;
     const offered = new Set<string>();
     for (let seed = 0; seed < 36; seed++) {
@@ -61,33 +61,33 @@ describe("the reading of modern texts", () => {
   });
 
   it("rejects too few passages, passages of the wrong length and repeated options", () => {
-    expect(() => modernTopics(informationalSpec([], six.slice(1)))).toThrow(/6 passages/);
-    expect(() => modernTopics(informationalSpec([], [...six.slice(1), passage(9, 500)]))).toThrow(/not 800 to 2000/);
+    expect(() => modernTopics(informationalSpec([], twenty.slice(1)))).toThrow(/20 passages/);
+    expect(() => modernTopics(informationalSpec([], [...twenty.slice(1), passage(0, 500)]))).toThrow(/not 800 to 2000/);
     const twice = {
-      ...passage(7),
-      analysis: [{ ...passage(7).analysis[0], wrong: [passage(7).analysis[0].right, "乙", "丙"] }, passage(7).analysis[1]],
+      ...passage(0),
+      analysis: [{ ...passage(0).analysis[0], wrong: [passage(0).analysis[0].right, "乙", "丙"] }, passage(0).analysis[1]],
     } as const;
-    expect(() => modernTopics(informationalSpec([], [...six.slice(1), twice]))).toThrow(/options/);
+    expect(() => modernTopics(informationalSpec([], [...twenty.slice(1), twice]))).toThrow(/options/);
   });
 
   it("rejects a ground not in the passage, a reason given twice and a check that only repeats the ground", () => {
-    const astray = { ...passage(7), analysis: [{ ...passage(7).analysis[0], ground: "不在文中" }, passage(7).analysis[1]] } as const;
-    expect(() => modernTopics(informationalSpec([], [...six.slice(1), astray]))).toThrow(/not in the passage/);
+    const astray = { ...passage(0), analysis: [{ ...passage(0).analysis[0], ground: "不在文中" }, passage(0).analysis[1]] } as const;
+    expect(() => modernTopics(informationalSpec([], [...twenty.slice(1), astray]))).toThrow(/not in the passage/);
     const same = t("same", "同一个理由");
     const repeated = {
-      ...passage(7),
-      analysis: [{ ...passage(7).analysis[0], reasons: [same, same, same] }, passage(7).analysis[1]],
+      ...passage(0),
+      analysis: [{ ...passage(0).analysis[0], reasons: [same, same, same] }, passage(0).analysis[1]],
     } as const;
-    expect(() => modernTopics(informationalSpec([], [...six.slice(1), repeated]))).toThrow(/one reason twice/);
+    expect(() => modernTopics(informationalSpec([], [...twenty.slice(1), repeated]))).toThrow(/one reason twice/);
     const echo = {
-      ...passage(7),
-      analysis: [{ ...passage(7).analysis[0], check: t("again", "文 文") }, passage(7).analysis[1]],
+      ...passage(0),
+      analysis: [{ ...passage(0).analysis[0], check: t("again", "文 文") }, passage(0).analysis[1]],
     } as const;
-    expect(() => modernTopics(informationalSpec([], [...six.slice(1), echo]))).toThrow(/a check of its own/);
+    expect(() => modernTopics(informationalSpec([], [...twenty.slice(1), echo]))).toThrow(/a check of its own/);
   });
 
   it("gives each wrong option shown its own reason and works the question from its ground", () => {
-    const [reading] = modernTopics(informationalSpec([], six));
+    const [reading] = modernTopics(informationalSpec([], twenty));
     const p = reading.knowledgePoints[0]!.generate(createRng(0));
     expect(p.mistakes).toHaveLength(2);
     for (const m of p.mistakes ?? []) expect(m.feedback["zh-CN"]).toMatch(/的理由$/u);
