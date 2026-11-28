@@ -11,7 +11,7 @@ import { Explanation, FigureView } from "./Figure.tsx";
 import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { AnswerText, ProblemPrompt } from "./Problem.tsx";
-import { Sounds } from "./Sounds.tsx";
+import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { Button, Card, ErrorNote, Spinner } from "./ui.tsx";
 
 /** Solution shows an answer with its worked solution, as the feedback on an answer shows them. */
@@ -24,6 +24,7 @@ function Solution({ feedback, problem }: { feedback: Feedback; problem: Paramete
         <AnswerText problem={problem} answer={feedback.answer} />
       </div>
       <Explanation text={tx(feedback.solution)} figures={feedback.solutionFigures} />
+      <ReadAloud text={feedback.solution} />
       <FigureView figure={feedback.solutionFigure} />
       <Sounds sounds={feedback.solutionSounds} />
     </div>
@@ -99,6 +100,7 @@ export function TryProblem({ courseId, topicId, kp, title }: { courseId: string;
                 {feedback.correct ? m.correct : m.incorrect}
               </div>
               {feedback.message && <Markdown source={tx(feedback.message)} className="text-sm" />}
+              <ReadAloud text={feedback.message} />
               <Solution feedback={feedback} problem={problem} />
             </div>
           )}

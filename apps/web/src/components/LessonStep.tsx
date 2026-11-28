@@ -6,7 +6,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "./Figure.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { AnswerText, ProblemPrompt } from "./Problem.tsx";
-import { Sounds } from "./Sounds.tsx";
+import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { Button, Card } from "./ui.tsx";
 
 /** TopicIntro shows the introduction of a topic, which comes before its first knowledge point, or nothing. */
@@ -19,6 +19,7 @@ export function TopicIntro({ step }: { step: KnowledgePointIntro }) {
         <BookOpen size={18} weight="duotone" /> {m.topicIntro}
       </div>
       <Explanation text={tx(step.topicIntro)} figures={step.topicIntroFigures} />
+      <ReadAloud text={step.topicIntro} />
     </Card>
   );
 }
@@ -36,6 +37,7 @@ export function LessonStep({ step }: { step: KnowledgePointIntro }) {
           <Markdown source={tx(step.title)} inline />
         </h2>
         <Explanation text={tx(step.explanation)} figures={step.figures} />
+        <ReadAloud text={step.explanation} />
         <CaptionedFigure figure={step.figure} />
       </Card>
       {ex && (
@@ -47,6 +49,7 @@ export function LessonStep({ step }: { step: KnowledgePointIntro }) {
           {shown ? (
             <div className="space-y-3 border-t border-accent/20 pt-4">
               <Explanation text={tx(ex.solution)} figures={ex.solutionFigures} />
+              <ReadAloud text={ex.solution} />
               <FigureView figure={ex.solutionFigure} />
               <Sounds sounds={ex.solutionSounds} />
               <div className="text-sm">

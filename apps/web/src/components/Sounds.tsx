@@ -2,7 +2,63 @@ import type { Sound } from "@ga/proto/learning/v1/learning_pb";
 import { SpeakerHigh } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 
-import { useI18n } from "../lib/i18n.tsx";
+import { type Localized, useI18n } from "../lib/i18n.tsx";
+
+/**
+ * ReadAloud offers the recordings of a text read aloud, when it has them in the locale shown, as a button that plays
+ * its paragraphs in turn; pressed while playing, it stops.
+ */
+export function ReadAloud({ text, className = "" }: { text?: Localized; className?: string }) {
+  const { ax, m } = useI18n();
+  const player = useRef<HTMLAudioElement | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => () => player.current?.pause(), []);
+  const paths = ax(text);
+  if (paths.length === 0) return null;
+  const stop = () => {
+    player.current?.pause();
+    player.current = null;
+    setPlaying(false);
+  };
+  const play = (i: number) => {
+    const path = paths[i];
+    if (path === undefined) return stop();
+    const audio = new Audio(`/${path}.mp3`);
+    player.current = audio;
+    audio.onended = () => {
+      if (player.current === audio) play(i + 1);
+    };
+    audio.play().catch(() => {
+      if (player.current !== audio) return;
+      stop();
+      setFailed(true);
+    });
+  };
+  const toggle = () => {
+    if (playing) return stop();
+    player.current?.pause();
+    setFailed(false);
+    setPlaying(true);
+    play(0);
+  };
+  return (
+    <div className={className}>
+      <button
+        type="button"
+        onClick={toggle}
+        aria-pressed={playing}
+        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm transition-colors ${
+          playing ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
+        }`}
+      >
+        <SpeakerHigh size={16} weight={playing ? "fill" : "regular"} aria-hidden />
+        <span>{m.readToMe}</span>
+      </button>
+      {failed && <p className="mt-1 text-sm text-bad">{m.listenFailed}</p>}
+    </div>
+  );
+}
 
 /**
  * Sounds shows the recordings of a solution as buttons, each with what it says: a word, a sentence or the sounds of a

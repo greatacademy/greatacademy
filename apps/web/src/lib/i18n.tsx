@@ -2,9 +2,10 @@ import { createContext, type ReactNode, useCallback, useContext, useMemo, useSta
 
 import { LOCALE_COOKIE, type Locale } from "./locale.ts";
 
-/** Localized is a content text as it comes over the wire: one string per locale. */
+/** Localized is a content text as it comes over the wire: one string per locale, and recordings of some read aloud. */
 export interface Localized {
   readonly values: { readonly [locale: string]: string };
+  readonly audio?: { readonly [locale: string]: { readonly paths: readonly string[] } };
 }
 
 const messages = {
@@ -162,6 +163,7 @@ const messages = {
     essayFailed: "Your essay could not be judged this time. The lesson will come again, and this attempt leaves no result.",
     essayVerdict: "The verdict on your essay",
     listen: "Listen",
+    readToMe: "Read it to me",
     pause: "Pause",
     listenFailed: "The recording could not be played.",
     record: "Record",
@@ -175,6 +177,7 @@ const messages = {
     micInsecure: "Recording needs a secure page (https).",
     micDenied: "The microphone is blocked or missing. Allow it for this site in the browser's settings, or choose “Can't speak now”.",
     cantSpeak: "Can't speak now",
+    typeWhatIsSaid: "Say it aloud, and have a grown-up type what you say.",
     cantSpeakNote: "Speaking questions are left out until tomorrow, and this lesson ends without counting.",
     weHeard: "We heard",
     speakingSetting: "Speaking questions",
@@ -821,6 +824,7 @@ const messages = {
     essayFailed: "这次没能评判你的文章。这节课以后还会再来，这次不留下结果。",
     essayVerdict: "对你文章的评判",
     listen: "听",
+    readToMe: "读给我听",
     pause: "暂停",
     listenFailed: "录音无法播放。",
     record: "录音",
@@ -834,6 +838,7 @@ const messages = {
     micInsecure: "录音需要安全连接（https）的页面。",
     micDenied: "麦克风被禁用或未找到。请在浏览器设置中允许本网站使用麦克风，或选择“现在不方便说话”。",
     cantSpeak: "现在不方便说话",
+    typeWhatIsSaid: "把要说的话说出来，请大人帮你打下来。",
     cantSpeakNote: "今天先跳过口语题，明天恢复；这节课直接结束，不计结果。",
     weHeard: "我们听到",
     speakingSetting: "口语题",
@@ -1327,6 +1332,8 @@ interface I18n {
   readonly m: Messages;
   /** tx picks a content text in the current locale, falling back to English. */
   tx(t: Localized | undefined): string;
+  /** ax are the recordings of the text tx picks read aloud, played in turn; none when it has none. */
+  ax(t: Localized | undefined): readonly string[];
   setLocale(l: Locale): void;
 }
 
@@ -1345,6 +1352,7 @@ export function I18nProvider({ initial, children }: { initial: Locale; children:
       locale,
       m: messages[locale] as Messages,
       tx: (t) => t?.values[locale] ?? t?.values.en ?? "",
+      ax: (t) => (t?.values[locale] !== undefined ? t.audio?.[locale] : t?.audio?.en)?.paths ?? [],
       setLocale,
     }),
     [locale, setLocale],

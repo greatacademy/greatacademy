@@ -40,7 +40,7 @@ import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { PassageCard } from "../../components/PassageCard.tsx";
 import { AnswerText, ProblemPrompt } from "../../components/Problem.tsx";
-import { Sounds } from "../../components/Sounds.tsx";
+import { ReadAloud, Sounds } from "../../components/Sounds.tsx";
 import { SpeechFlow } from "../../components/SpeechFlow.tsx";
 import { StepsBar } from "../../components/StepsBar.tsx";
 import { Button, buttonClass, Card, ErrorNote, Spinner } from "../../components/ui.tsx";
@@ -373,6 +373,7 @@ function IntroCard({ intro }: { intro: KnowledgePointIntro }) {
           <Markdown source={tx(intro.title)} inline />
         </h2>
         <Explanation text={tx(intro.explanation)} figures={intro.figures} />
+        <ReadAloud text={intro.explanation} />
         <CaptionedFigure figure={intro.figure} />
       </Card>
     </div>
@@ -398,6 +399,7 @@ function ExampleCard({ intro }: { intro: KnowledgePointIntro }) {
       <div className="space-y-3 border-t border-accent/20 pt-4">
         <div className="text-sm font-semibold text-muted">{m.solution}</div>
         <Explanation text={tx(ex.solution)} figures={ex.solutionFigures} />
+        <ReadAloud text={ex.solution} />
         <FigureView figure={ex.solutionFigure} />
         <Sounds sounds={ex.solutionSounds} />
         <div className="text-sm">
@@ -465,6 +467,7 @@ function VerdictBody({ feedback, problem }: { feedback: Feedback; problem?: Prob
         {feedback.correct ? m.correct : m.incorrect}
       </div>
       {feedback.message && <Markdown source={tx(feedback.message)} className="text-sm" />}
+      <ReadAloud text={feedback.message} />
       {!feedback.correct && feedback.answer && (
         <div className="text-sm">
           <span className="mr-2 text-muted">{problem?.input?.kind.case === "writing" ? m.modelAnswer : m.correctAnswer}:</span>
@@ -476,6 +479,7 @@ function VerdictBody({ feedback, problem }: { feedback: Feedback; problem?: Prob
           <summary className="cursor-pointer text-sm font-medium text-muted select-none">{m.solution}</summary>
           <div className="mt-2 space-y-3">
             <Explanation text={tx(feedback.solution)} figures={feedback.solutionFigures} />
+            <ReadAloud text={feedback.solution} />
           </div>
           <FigureView figure={feedback.solutionFigure} className="mt-3" />
           <Sounds sounds={feedback.solutionSounds} className="mt-3" />
@@ -745,6 +749,7 @@ function ReferenceCard({ reference }: { reference: NonNullable<Question["referen
       </summary>
       <div className="mt-4 space-y-4">
         <Explanation text={tx(reference.explanation)} figures={reference.figures} />
+        <ReadAloud text={reference.explanation} />
         <CaptionedFigure figure={reference.figure} />
       </div>
     </details>
@@ -1139,6 +1144,7 @@ function ResultView({ session, result }: { session: Session; result: Result }) {
                   <summary className="cursor-pointer text-sm font-medium text-muted select-none">{m.solution}</summary>
                   <div className="mt-2 space-y-3">
                     <Explanation text={tx(item.solution)} figures={item.solutionFigures} />
+                    <ReadAloud text={item.solution} />
                   </div>
                   <FigureView figure={item.solutionFigure} className="mt-3" />
                   <Sounds sounds={item.solutionSounds} className="mt-3" />

@@ -6,7 +6,9 @@ import { type ReactNode, useEffect, useState } from "react";
 import { useI18n } from "../lib/i18n.tsx";
 import { errorText } from "../lib/privacy-text.ts";
 import { learning } from "../lib/rpc.ts";
+import { useProfile } from "../lib/subject.tsx";
 import { Markdown } from "./Markdown.tsx";
+import { Recorder } from "./Recorder.tsx";
 import { Button, Card, ErrorNote, Spinner } from "./ui.tsx";
 
 /** countWords counts words as the server does (wordCount in @ga/content): runs without spaces holding a letter or a digit, and each Chinese character. */
@@ -124,7 +126,9 @@ export function JudgedFeedback({ feedback, text }: { feedback: Feedback; text: s
  * WritingFlow is the player of a question judged by a model: a long text field
  * whose draft is kept in the browser, a wait while the text is judged, and a
  * rewrite when the feedback sends it back. A verdict that counts goes to
- * onAnswered, like any other answer.
+ * onAnswered, like any other answer. A text a learner may say (spoken) is
+ * recorded, when they speak, and what the speech service heard is judged; one
+ * who does not speak has it typed for them.
  */
 export function WritingFlow({
   session,
@@ -137,7 +141,11 @@ export function WritingFlow({
 }) {
   const { m, tx, locale } = useI18n();
   const input = question.problem?.input?.kind;
-  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000 };
+  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0 };
+  const profile = useProfile();
+  const speaking = !!limits.spoken && !!profile.data?.speaking;
+  const [again, setAgain] = useState<string>();
+  const [tries, setTries] = useState(0);
   const key = draftKey(session, question);
   const [text, setText] = useState(() => question.judging?.response || loadDraft(key));
   const [waiting, setWaiting] = useState(!!question.judging);
@@ -164,6 +172,30 @@ export function WritingFlow({
         setWaiting(true);
       } else if (skip || next.step.case !== "question" || next.step.value.index !== question.index) finish(res.feedback, next, text);
       else setRevise(res.feedback);
+    },
+  });
+  const say = useMutation({
+    mutationFn: (audio: Uint8Array<ArrayBuffer>) => learning.submitAnswer({ sessionId: session.id, index: question.index, audio }),
+    onSuccess: (res) => {
+      if (res.recordAgain) {
+        setAgain(tx(res.recordAgain));
+        setTries((n) => n + 1);
+        return;
+      }
+      const next = res.session!;
+      const step = next.step.case === "question" && next.step.value.index === question.index ? next.step.value : undefined;
+      if (res.pending) {
+        const heard = step?.judging?.response ?? "";
+        setText(heard);
+        setSent(heard);
+        setRevise(undefined);
+        setJudging(step?.judging);
+        setWaiting(true);
+      } else if (!step) finish(res.feedback, next, text);
+      else {
+        setTries((n) => n + 1);
+        setRevise(res.feedback);
+      }
     },
   });
   const poll = useQuery({
@@ -231,25 +263,40 @@ export function WritingFlow({
           {revise.criteria.length > 0 && <JudgedFeedback feedback={revise} text={sent} />}
         </Card>
       )}
-      <Card className="space-y-3">
-        <textarea
-          aria-label={m.yourAnswer}
-          value={text}
-          maxLength={limits.maxChars}
-          rows={question.essay ? 18 : 8}
-          onChange={(e) => setText(e.target.value)}
-          className="w-full resize-y rounded-lg border border-line bg-surface px-3 py-2 text-lg leading-relaxed outline-none focus:border-accent focus:ring-2 focus:ring-accent/25"
-        />
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className={`text-sm ${words >= limits.minWords ? "text-muted" : "text-warn"}`}>
-            {m.writingWords(words, limits.minWords, inCharacters(text))}
-          </span>
-          <Button onClick={() => canSend && submit.mutate(false)} disabled={!canSend} className="px-6">
-            {revise ? m.rewrite : question.essay ? m.submitEssay : m.sendWriting}
-          </Button>
-        </div>
-        {submit.isError && <ErrorNote message={errorText(submit.error, locale, m.error)} />}
-      </Card>
+      {speaking ? (
+        <Card className="space-y-3">
+          <Recorder
+            max={limits.maxSeconds}
+            busy={say.isPending}
+            reset={tries}
+            onStart={() => setAgain(undefined)}
+            onSend={(wav) => say.mutate(wav)}
+          />
+          {again && <p className="text-sm text-bad">{again}</p>}
+          {say.isError && <ErrorNote message={errorText(say.error, locale, m.error)} />}
+        </Card>
+      ) : (
+        <Card className="space-y-3">
+          {limits.spoken && <p className="text-sm text-muted">{m.typeWhatIsSaid}</p>}
+          <textarea
+            aria-label={m.yourAnswer}
+            value={text}
+            maxLength={limits.maxChars}
+            rows={question.essay ? 18 : 8}
+            onChange={(e) => setText(e.target.value)}
+            className="w-full resize-y rounded-lg border border-line bg-surface px-3 py-2 text-lg leading-relaxed outline-none focus:border-accent focus:ring-2 focus:ring-accent/25"
+          />
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <span className={`text-sm ${words >= limits.minWords ? "text-muted" : "text-warn"}`}>
+              {m.writingWords(words, limits.minWords, inCharacters(text))}
+            </span>
+            <Button onClick={() => canSend && submit.mutate(false)} disabled={!canSend} className="px-6">
+              {revise ? m.rewrite : question.essay ? m.submitEssay : m.sendWriting}
+            </Button>
+          </div>
+          {submit.isError && <ErrorNote message={errorText(submit.error, locale, m.error)} />}
+        </Card>
+      )}
     </div>
   );
 }
