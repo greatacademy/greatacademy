@@ -200,7 +200,9 @@ function ChoiceField(props: {
                 padding: 12,
               }}
             >
-              <Text style={{ color: colors().muted, fontWeight: "600" }}>{String.fromCharCode(65 + i())}</Text>
+              <Text onPress={press} style={{ color: colors().muted, fontWeight: "600" }}>
+                {String.fromCharCode(65 + i())}
+              </Text>
               <View style={{ flex: 1 }}>
                 <If when={drawn} else={<Rich source={tx(option())} inline onPress={press} />}>
                   {(figure) => <FigureView figure={figure()} onPress={press} />}

@@ -22,6 +22,8 @@ function Page(props: { label: string; body: () => string; fontSize?: number; onP
   const html = computed(() =>
     pageHtml(props.body(), colors(), {
       fontSize: props.fontSize,
+      // iOS's WebKit sends a tap on to a listener only from an element that looks pressable, so the page says it is.
+      head: props.onPress ? "<style>html{cursor:pointer;-webkit-tap-highlight-color:transparent}</style>" : "",
       script: props.onPress ? `addEventListener("click",function(){post({press:true})});` : "",
     }),
   );
