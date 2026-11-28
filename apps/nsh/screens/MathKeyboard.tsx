@@ -20,14 +20,17 @@ const MESSAGE = "mathlive#virtual-keyboard-message";
  * keyboard's web view, while the keyboard is open, is one MathLive's field does not take (as while it moves the focus
  * itself). The toggle's tooltip is the system's (`title`): MathLive draws its own inside the page, which the small web
  * view cuts; the keyboard's tabs do the same. MathLive's keyboard draws its edit toolbar (undo, redo, cut, copy,
- * paste) only from a field in its own page, so the field's state is passed on to it; and since a page reaches the
+ * paste) only from a field in its own page, so the field's state is passed on to it, as the keyboard shows too (MathLive's
+ * field sends it only while the keyboard is up); and since a page reaches the
  * clipboard only on its own user's press, cut, copy and paste go through the app's clipboard.
  */
 export const KEYBOARD_STAND_IN = `<script>(function(){
 var rect={x:0,y:0,width:0,height:0,top:0,right:0,bottom:0,left:0},shifted=false,listeners={};
 function send(action,data){if(window.nsh)window.nsh.postMessage(JSON.stringify({kb:Object.assign({type:"${MESSAGE}",action:action},data||{})}))}
 function emit(e){var set=listeners[e.type];if(set)set.forEach(function(l){typeof l==="function"?l(e):l.handleEvent(e)});return !e.defaultPrevented}
-function toggle(on,options){if(emit(new CustomEvent("before-virtual-keyboard-toggle",{detail:{visible:on},bubbles:true,cancelable:true,composed:true}))){send(on?"show":"hide",options);emit(new Event("virtual-keyboard-toggle"))}}
+function state(){var f=document.querySelector("math-field"),mf=f&&f._mathfield;if(!mf)return;
+send("update-toolbar",{value:mf.model.getValue(),selectionIsCollapsed:mf.model.selectionIsCollapsed,canUndo:mf.canUndo(),canRedo:mf.canRedo(),mode:mf.model.mode})}
+function toggle(on,options){if(emit(new CustomEvent("before-virtual-keyboard-toggle",{detail:{visible:on},bubbles:true,cancelable:true,composed:true}))){send(on?"show":"hide",options);if(on)state();emit(new Event("virtual-keyboard-toggle"))}}
 var keyboard={
 getKeycap:function(){},setKeycap:function(keycap,value){send("update-setting",{setKeycap:{keycap:keycap,value:value}})},
 set alphabeticLayout(v){send("update-setting",{alphabeticLayout:v})},set layouts(v){send("update-setting",{layouts:v})},
@@ -64,12 +67,14 @@ f.executeCommand(d.command)}
 })();</script>`;
 
 // The keyboard's page: MathLive's keyboard on its own, speaking to the field through the app. It slides down as it
-// hides, as on the web (apps/web/src/lib/keyboard.ts). Its height is its backdrop's, toolbar and bottom inset included: MathLive's
-// bounding rect is only the keys' plate, and a web view that short cuts the toolbar off above the keys.
+// hides, as on the web (apps/web/src/lib/keyboard.ts). Its height is its backdrop's, toolbar and bottom inset included:
+// MathLive's bounding rect is only the keys' plate, and a web view that short cuts the toolbar off above the keys. The
+// field's state (undo, redo, a selection) draws the edit toolbar, and may come before the keyboard is built, as it does
+// on Android, so the last one is drawn again each time the keyboard shows.
 const keyboardScript = `
 if(typeof MathfieldElement==="undefined"){post({failed:true})}else{
 MathfieldElement.fontsDirectory=null;MathfieldElement.soundsDirectory=null;
-var k=window.mathVirtualKeyboard,field={postMessage:function(d){post({kb:d})}};
+var bar=null,k=window.mathVirtualKeyboard,field={postMessage:function(d){post({kb:d})}};
 k.targetOrigin="*";
 function untip(){document.querySelectorAll(".ML__keyboard [data-tooltip]").forEach(function(el){el.title=el.getAttribute("data-tooltip");el.removeAttribute("data-tooltip")})}
 new MutationObserver(untip).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["data-tooltip"]});k.container=document.body;k.connectedMathfieldWindow=field;
@@ -84,16 +89,18 @@ k.show=function(o){if(sliding())k._element.classList.remove("ga-hiding");else sh
 addEventListener("message",function(e){
 if(typeof e.data!=="string")return;var d;try{d=JSON.parse(e.data)}catch(_){return}
 if(!d||d.type!=="${MESSAGE}"||d.action==="disconnect")return;
-if(d.action==="update-toolbar"){k.update(d);return}
+if(d.action==="update-toolbar"){bar=d;k.update(d);return}
 k.connectedMathfieldWindow=field;k.handleMessage(d,d.action==="execute-command"?window:field);
 });
 function tallness(){var b=k._element&&k._element.querySelector(".MLK__backdrop");return k.visible&&b?b.offsetHeight:k.boundingRect.height}
 k.addEventListener("geometrychange",function(){post({keypad:tallness()})});
-k.addEventListener("virtual-keyboard-toggle",function(){post({open:k.visible})});
+k.addEventListener("virtual-keyboard-toggle",function(){if(k.visible&&bar)k.update(bar);post({open:k.visible})});
 }`;
 
 // The keyboard's look: the app's colors, as the web gives them (apps/web/src/styles.css), since MathLive's own follow
-// only the device's scheme; room for the screen's bottom inset; and the slide back down as it hides.
+// only the device's scheme; room for the screen's bottom inset; the slide back down as it hides; and on a touch screen
+// no hover, which Android's web view leaves on whatever key comes under the last touch once a taller layer moves the
+// keys, as abc does.
 function keyboardStyle(c: Record<string, string>, bottom: number): string {
   return `html{--keyboard-accent-color:${c.accent};--keyboard-background:${c.page};--keyboard-border:${c.line};\
 --keyboard-toolbar-text:${c.ink};--keyboard-horizontal-rule:1px solid ${c.line};--keycap-background:${c.surface};\
@@ -101,7 +108,9 @@ function keyboardStyle(c: Record<string, string>, bottom: number): string {
 --keycap-secondary-background:${c.line};--keycap-secondary-background-hover:${c["accent-soft"]};--keycap-secondary-text:${c.ink};\
 --variant-panel-background:${c.surface};--variant-keycap-text-active:${c["on-accent"]}}\
 .ML__keyboard{--keyboard-padding-bottom:${bottom}px}\
-body>.ML__keyboard.is-visible.ga-hiding>.MLK__backdrop{transform:translate(0,0);transition:transform .28s cubic-bezier(.4,0,1,1)}`;
+body>.ML__keyboard.is-visible.ga-hiding>.MLK__backdrop{transform:translate(0,0);transition:transform .28s cubic-bezier(.4,0,1,1)}\
+@media (hover:none){html{--keycap-background-hover:${c.surface};--keycap-secondary-background-hover:${c.line};\
+--keyboard-toolbar-background-hover:transparent}}`;
 }
 
 // The web view of the keyboard, the field that last used it, and what a field is told when the keyboard moves.
@@ -116,6 +125,12 @@ const tall = signal(300);
 // platforms, and would otherwise hide the step's actions under it while the keyboard is down.
 const seen = signal(false);
 let hiding: ReturnType<typeof setTimeout> | undefined;
+
+/**
+ * SHADOW is the room above the keyboard in its web view for the shadow MathLive casts up from its top edge, as on the
+ * web; the keyboard counts it in the height it covers, so that nothing to be tapped lies under it.
+ */
+const SHADOW = 12;
 
 /** HIDE_MS is how long the keyboard takes to slide away, as its style says, with a little to spare. */
 const HIDE_MS = 320;
@@ -207,9 +222,10 @@ export function MathKeyboard() {
           if (message.kb) fieldView?.postMessage(JSON.stringify(message.kb));
           if (message.open !== undefined) setOpen(message.open);
           if (message.keypad !== undefined) {
-            if (message.keypad > 0) tall.set(message.keypad);
-            height.set(message.keypad);
-            onMove?.(message.keypad);
+            const covered = message.keypad > 0 ? message.keypad + SHADOW : 0;
+            if (covered > 0) tall.set(covered);
+            height.set(covered);
+            onMove?.(covered);
           }
         }}
       />
