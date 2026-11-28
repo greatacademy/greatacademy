@@ -126,43 +126,60 @@ function EssaysCard({ essays }: { essays: readonly Essay[] }) {
 
 /**
  * PathNode is a task's mark on the path, which tells where the task stands and leaves its kind to the card's chip: a
- * check or a cross once finished, a lit play mark on the task to do now, and the place in line of one to come.
+ * check or a cross once finished, a lit play mark on the task to do now, and the place in line of one to come. It draws
+ * its piece of the path's line too, up to the node before it; the line runs on by the same length past the first
+ * row and the last, since what the page shows is a stretch of a much longer path.
  */
-function PathNode({ state, passed, step }: { state: "done" | "now" | "later"; passed?: boolean; step?: number }) {
+function PathNode({
+  state,
+  passed,
+  step,
+  first,
+  last,
+}: {
+  state: "done" | "now" | "later";
+  passed?: boolean;
+  step?: number;
+  first?: boolean;
+  last?: boolean;
+}) {
   const look =
     state === "done"
       ? `top-1/2 size-8 -translate-y-1/2 left-0.5 ${passed ? "bg-good-soft text-good" : "bg-bad-soft text-bad"}`
       : state === "now"
         ? "top-5 -left-1 size-11 bg-accent text-on-accent shadow-md motion-safe:animate-glow sm:top-6"
         : "top-1/2 left-0.5 size-8 -translate-y-1/2 border border-line bg-surface text-sm font-semibold text-muted tabular-nums";
+  // Rows are space-y-3 apart; the line reaches 1.25rem beyond the first row and the last.
+  const line = `${first ? "-top-5" : "-top-3"} ${last ? "-bottom-5" : "bottom-0"}`;
   return (
-    <span aria-hidden className={`absolute z-10 flex items-center justify-center rounded-full ring-4 ring-page ${look}`}>
-      {state === "done" ? (
-        passed ? (
-          <Check size={16} weight="bold" />
+    <>
+      <span aria-hidden className={`absolute left-[17px] w-0.5 rounded-full bg-line ${line}`} />
+      <span aria-hidden className={`absolute z-10 flex items-center justify-center rounded-full ring-4 ring-page ${look}`}>
+        {state === "done" ? (
+          passed ? (
+            <Check size={16} weight="bold" />
+          ) : (
+            <X size={16} weight="bold" />
+          )
+        ) : state === "now" ? (
+          <Play size={20} weight="fill" className="translate-x-px" />
         ) : (
-          <X size={16} weight="bold" />
-        )
-      ) : state === "now" ? (
-        <Play size={20} weight="fill" className="translate-x-px" />
-      ) : (
-        step
-      )}
-    </span>
+          step
+        )}
+      </span>
+    </>
   );
 }
 
 /** PathLabel heads a stretch of the path, such as what was done lately or what comes next. */
 function PathLabel({ children }: { children: ReactNode }) {
+  // Kept clear of the line, which reaches above the first row.
   return (
-    <div className="flex items-baseline justify-between gap-3 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
+    <div className="flex items-baseline justify-between gap-3 pb-4 pl-12 text-xs font-semibold tracking-wide text-muted uppercase">
       {children}
     </div>
   );
 }
-
-/** PATH_LINE draws a path's line through the middles of its nodes. */
-const PATH_LINE = "before:absolute before:top-3 before:bottom-6 before:left-[17px] before:w-0.5 before:rounded-full before:bg-line";
 
 /** RecentSteps ends the path: the learner's last finished tasks in the course, the latest first, each opening its result. */
 function RecentSteps({ courseId, subject }: { courseId: string; subject: string }) {
@@ -172,15 +189,15 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
   if (recent.length === 0) return null;
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
-    <div className="space-y-3 pt-3">
+    <div className="space-y-3 pt-12">
       <PathLabel>
         <span>{m.recentTasks}</span>
         <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
           {m.seeAll}
         </Link>
       </PathLabel>
-      <ol className={`relative space-y-3 ${PATH_LINE}`}>
-        {recent.map((s) => {
+      <ol className="space-y-3">
+        {recent.map((s, i) => {
           const task = s.task?.kind;
           const label =
             task?.case === "lesson"
@@ -194,7 +211,7 @@ function RecentSteps({ courseId, subject }: { courseId: string; subject: string 
                     : m.diagnostic;
           return (
             <li key={s.id} className="relative pl-12">
-              <PathNode state="done" passed={s.passed} />
+              <PathNode state="done" passed={s.passed} first={i === 0} last={i === recent.length - 1} />
               <Link
                 to="/session/$sessionId"
                 params={{ sessionId: s.id }}
@@ -290,10 +307,10 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
             </div>
             {start.isError && <ErrorNote message={m.error} />}
             <PathLabel>{m.nextUp}</PathLabel>
-            <ol className={`relative space-y-3 ${PATH_LINE}`}>
+            <ol className="space-y-3">
               {d.active?.task && (
                 <li className="relative pl-12">
-                  <PathNode state="now" />
+                  <PathNode state="now" first last={upcoming.length === 0} />
                   <TaskCard
                     task={d.active.task}
                     primary
@@ -305,7 +322,12 @@ export function LearnDashboard({ courseId, subjectId }: { courseId: string; subj
               {upcoming.map((task, i) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: tasks have no id; the list is replaced as a whole
                 <li key={i} className="relative pl-12">
-                  <PathNode state={!d.active && i === 0 ? "now" : "later"} step={(d.active ? 1 : 0) + i + 1} />
+                  <PathNode
+                    state={!d.active && i === 0 ? "now" : "later"}
+                    step={(d.active ? 1 : 0) + i + 1}
+                    first={!d.active && i === 0}
+                    last={i === upcoming.length - 1}
+                  />
                   <TaskCard
                     task={task}
                     primary={!d.active && i === 0}
