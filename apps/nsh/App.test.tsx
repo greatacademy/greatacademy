@@ -1016,6 +1016,63 @@ test("makes an invitation code while a guardian has to agree", async () => {
   await app.waitFor("text:ABCD1234");
 });
 
+test("verifies a guardian with a signed form, then adds a child", async () => {
+  let verification = "none";
+  const forms: { contentType: string }[] = [];
+  const children: { username: string; country: string }[] = [];
+  const options = {
+    storage: { "ga.session": "tok.sig" },
+    platform: "macos" as const,
+    network: {
+      ...settingsNetwork,
+      ...countries,
+      [`POST ${privacyUrl}/GetAccess`]: json({ status: "ACCESS_STATUS_OK", band: "BAND_ADULT" }),
+      [`POST ${accountUrl}/ListGuardedLearners`]: json({ learners: [] }),
+      [`POST ${privacyUrl}/GetVerification`]: () => json({ status: verification }),
+      [`POST ${privacyUrl}/SubmitVerification`]: (request: { body?: string | null }) => {
+        forms.push(JSON.parse(request.body ?? "{}") as { contentType: string });
+        verification = "pending";
+        return json({});
+      },
+      [`POST ${privacyUrl}/AddChild`]: (request: { body?: string | null }) => {
+        children.push(JSON.parse(request.body ?? "{}") as { username: string; country: string });
+        return json({ learnerId: "kid2" });
+      },
+    },
+  };
+  const app = await open("./App.tsx", options);
+  app.onPick((pick) =>
+    pick.kind === "files" ? [{ name: "form.pdf", type: "application/pdf", data: new Uint8Array([37, 80, 68, 70]) }] : null,
+  );
+  await openSettings(app);
+  await app.scroll("text:Contrast", 1500);
+  await app.press("text:Learners you follow");
+  await app.waitFor("text:Verify that you're a guardian");
+  await app.press("text:Choose the signed form (PDF, PNG or JPEG)");
+  await app.waitFor("text:Your form is waiting for a person to check it.");
+  expect(forms.map((f) => f.contentType)).toEqual(["application/pdf"]);
+
+  // Once a person approves the form, the page offers to add a child.
+  verification = "approved";
+  const later = await open("./App.tsx", options);
+  await openSettings(later);
+  await later.scroll("text:Contrast", 1500);
+  await later.press("text:Learners you follow");
+  await later.waitFor("text:Add a child");
+  await later.type("label:Name", "Kid");
+  await later.type("label:Username", "kid-2");
+  await later.type("label:Password", "correct horse");
+  await later.type("label:Confirm password", "correct horse");
+  await later.press("label:Country or region");
+  await later.press("text:United States");
+  await later.press("label:Month and year of birth");
+  await later.press("text:2016");
+  await later.press("label:March");
+  await later.press("role:button[Add child]");
+  await later.waitFor("text:Added. Open the child's card to agree to lessons.");
+  expect(children.map((c) => c.username)).toEqual(["kid-2"]);
+});
+
 test("follows a learner with a code, opens on their Learn page and sets their daily limit", async () => {
   const limits: number[] = [];
   const app = await open("./App.tsx", {

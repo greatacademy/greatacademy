@@ -8,6 +8,7 @@ import { query } from "../lib/query.ts";
 import { account, catalog, timeZone } from "../lib/rpc.ts";
 import { courseTitle, SubjectMark, subjectsOf, tint } from "../lib/subject.tsx";
 import { Action, Card, colors, ErrorNote, Field, headerStyle, Loaded, Muted, PullScroll, Skeleton } from "../lib/ui.tsx";
+import { GuardianTools } from "./GuardianTools.tsx";
 import { Header } from "./Header.tsx";
 import { Bar } from "./SubjectCards.tsx";
 
@@ -101,6 +102,7 @@ export function Learners() {
                     )}
                   </Each>
                 </If>
+                <GuardianTools onAdded={() => rpc.refetch()} />
                 <Card>
                   <Muted>{p().guardedBody}</Muted>
                   <Field label={p().enterCode} value={code()} onChange={(v) => code.set(v)} autoComplete="off" />

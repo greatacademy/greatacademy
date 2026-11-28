@@ -28,6 +28,7 @@ import { Header } from "./Header.tsx";
 import { LearnTab } from "./LearnTab.tsx";
 import { bandName, confirm, ScopeRow } from "./Privacy.tsx";
 import { Progress } from "./Progress.tsx";
+import { openWeb } from "./Settings.tsx";
 
 const LIMITS = ["0", "15", "30", "45", "60", "90"] as const;
 
@@ -131,6 +132,7 @@ function Controls(props: { learnerId: string }) {
   const error = signal("");
   const password = signal("");
   const again = signal("");
+  const typed = signal("");
   const act = async (run: () => Promise<unknown>, done?: string) => {
     busy.set(true);
     error.set("");
@@ -153,6 +155,13 @@ function Controls(props: { learnerId: string }) {
     });
   };
   const limitValue = (minutes: number): (typeof LIMITS)[number] => LIMITS.find((value) => Number(value) === minutes) ?? "0";
+  const deleteChild = async () => {
+    if (!(await confirm(p().deleteChild, p().deleteChildBody, p().deleteChild))) return;
+    await act(async () => {
+      await privacy.deleteChild({ learnerId: props.learnerId });
+      nav.pop();
+    });
+  };
   const stopFollowing = async () => {
     if (!(await confirm(m().stopFollowing, m().stopFollowingConfirm(name()), m().stopFollowing))) return;
     await act(async () => {
@@ -224,6 +233,7 @@ function Controls(props: { learnerId: string }) {
               </Section>
               <Section title={p().yourData}>
                 <Row title={p().guardianDeleteText} detail={p().deleteTextBody} tone="bad" onPress={() => void clearText()} />
+                <Row title={p().export} onPress={() => void openWeb(`/guardian/${props.learnerId}`)} />
                 <If when={consents().managed}>
                   <Field
                     label={p().resetPassword}
@@ -246,6 +256,14 @@ function Controls(props: { learnerId: string }) {
                   />
                 </If>
               </Section>
+              {/* Only the guardian who made a child's account deletes it, after typing the child's name. */}
+              <If when={consents().managed}>
+                <Section title={p().deleteChild}>
+                  <Muted>{p().deleteChildBody}</Muted>
+                  <Field label={p().confirmName} value={typed()} onChange={(v) => typed.set(v)} autoComplete="off" />
+                  <Quiet label={p().deleteChild} disabled={busy() || typed().trim() !== name()} onPress={() => void deleteChild()} />
+                </Section>
+              </If>
               {/* A managed account is the guardian's own, which they delete rather than stop following. */}
               <If when={!consents().managed}>
                 <Row title={m().stopFollowing} tone="bad" onPress={() => void stopFollowing()} />
