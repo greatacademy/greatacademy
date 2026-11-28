@@ -1433,7 +1433,6 @@ export function Player(props: { sessionId: string }) {
       headerStyle={headerStyle()}
       title={title()}
       headerVisible={false}
-      hidesBottomBarWhenPushed
       popOnBack={false}
       onBackPress={() => void leave()}
       statusBar={{ foreground: "auto" }}
