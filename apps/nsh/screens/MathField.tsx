@@ -9,7 +9,9 @@ import { connectMathKeyboard, KEYBOARD_STAND_IN } from "./MathKeyboard.tsx";
 
 // MathLive's own fonts and sounds are off: KaTeX's stylesheet already provides the fonts. Without MathLive, which the
 // page loads from the site before this runs, the page says so and the learner types plain text instead. The keyboard
-// is not in this page but at the bottom of the screen (MathKeyboard).
+// is not in this page but at the bottom of the screen (MathKeyboard), and the app blurs the field when its own views
+// are tapped (blurMathField); MathLive's own blur is not heard while the page's window has lost the focus to the app, as
+// on Android, so the field is told it is blurred as well.
 const script = (value: string, disabled: boolean) => `
 if(typeof MathfieldElement==="undefined"){post({failed:true})}else{
 MathfieldElement.fontsDirectory=null;MathfieldElement.soundsDirectory=null;
@@ -20,12 +22,15 @@ customElements.whenDefined("math-field").then(function(){
   f.inlineShortcuts=Object.assign({},f.inlineShortcuts,{">=":"\\\\ge","<=":"\\\\le"});
 });
 f.addEventListener("input",function(){post({value:f.value})});
+addEventListener("message",function(e){if(typeof e.data!=="string"||e.data.indexOf('"blur":true')<0)return;var mf=f._mathfield;f.blur();
+if(mf&&!mf.blurred){mf.focusBlurInProgress=false;mf.onBlur()}});
 f.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();post({submit:true})}},{capture:true});
 }`;
 
 /**
  * MathField asks for math as LaTeX through MathLive, in a web view, with MathLive's keyboard docked at the bottom of
- * the screen (MathKeyboard). A learner can also type plain text, such as 3/4.
+ * the screen (MathKeyboard). A learner can also type plain text, such as 3/4. On a touch screen its keyboard button
+ * keeps no hover once the finger lifts, which would leave it looking pressed.
  */
 export function MathField(props: {
   value: string;
@@ -50,7 +55,7 @@ export function MathField(props: {
       `<math-field id="f" aria-label="${m().yourAnswer}" math-virtual-keyboard-policy="manual" smart-fence="on" style="display:block;box-sizing:border-box;width:100%;min-height:48px;padding:8px 12px;font-size:20px;border:1px solid ${palette.ink}33;border-radius:8px;background:transparent;color:inherit"></math-field>`,
       palette,
       {
-        head: `${KEYBOARD_STAND_IN}<style>math-field{--caret-color:${palette.accent};--primary-color:${palette.accent}}math-field:focus,math-field:focus-visible{outline:none}math-field::part(menu-toggle){display:none}math-field::part(virtual-keyboard-toggle){min-width:44px;min-height:44px}</style><script src="${SITE_URL}/embed/mathlive.min.js"></script>`,
+        head: `${KEYBOARD_STAND_IN}<style>math-field{--caret-color:${palette.accent};--primary-color:${palette.accent}}math-field:focus,math-field:focus-visible{outline:none}math-field::part(menu-toggle){display:none}math-field::part(virtual-keyboard-toggle){min-width:44px;min-height:44px}@media (hover:none){math-field::part(virtual-keyboard-toggle):hover{background:transparent}}</style><script src="${SITE_URL}/embed/mathlive.min.js"></script>`,
         script: script(
           untracked(() => props.value),
           disabled,

@@ -40,7 +40,7 @@ import { Action, Card, colors, ErrorNote, headerStyle, Icon, Loaded, Muted, Quie
 import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Listen } from "./Listen.tsx";
-import { MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
+import { blurMathField, MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
 import { FigureView, Rich } from "./Rich.tsx";
 import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
@@ -224,11 +224,19 @@ function Buttons(props: {
   );
 }
 
-/** Body is the scrolling content of a step, as wide as reads well. */
+/**
+ * Body is the scrolling content of a step, as wide as reads well. A tap on its empty space takes the focus from a math
+ * field and hides its keyboard, as a click outside the field does on the web.
+ */
 function Body(props: { children: JSX.Element; ref?: (scroll: ScrollRef) => void }) {
   return (
     <Scroll ref={props.ref} style={{ flex: 1 }} keyboardDismissMode="on-drag" keyboardShouldPersistTaps="handled">
-      <View style={{ alignSelf: "center", gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}>{props.children}</View>
+      <View
+        onPress={blurMathField}
+        style={{ alignSelf: "center", flexGrow: 1, gap: 16, maxWidth: 720, padding: 16, paddingBottom: 48, width: "100%" }}
+      >
+        {props.children}
+      </View>
     </Scroll>
   );
 }

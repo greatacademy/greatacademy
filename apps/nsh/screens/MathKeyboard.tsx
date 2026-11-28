@@ -187,6 +187,16 @@ export function connectMathKeyboard(moved?: (height: number) => void) {
 }
 
 /**
+ * blurMathField takes the focus from the math field that has the keyboard, and hides the keyboard, as a click outside
+ * the field does on the web: a tap on the app's own views does not reach the field's web view.
+ */
+export function blurMathField() {
+  if (!fieldView) return;
+  fieldView.postMessage(JSON.stringify({ blur: true }));
+  keyboardView?.postMessage(JSON.stringify({ type: MESSAGE, action: "hide" }));
+}
+
+/**
  * MathKeyboard is MathLive's keyboard docked at the bottom of the screen, over what is there, as on the web: math
  * fields (MathField) open and close it, and its keys type into the field that opened it. It sits in its own web view,
  * so that it stays put while the page scrolls.
