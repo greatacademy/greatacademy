@@ -2,6 +2,7 @@ import type { Essay, GetDashboardResponse, Task } from "@ga/proto/learning/v1/le
 import { computed, effect, type JSX, type Resource, signal, Text, View, windowSize } from "nsh";
 import checkCircle from "../assets/icons/check-circle.svg";
 import lightning from "../assets/icons/lightning.svg";
+import play from "../assets/icons/play.svg";
 import xCircle from "../assets/icons/x-circle.svg";
 import { errorText, m, tx } from "../lib/i18n.ts";
 import { nav, openTab } from "../lib/nav.ts";
@@ -15,7 +16,7 @@ import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 import { Conversations } from "./Talk.tsx";
-import { describeTask, sameTask, TaskCard, type TaskKind, taskIcon, taskTone } from "./TaskCard.tsx";
+import { describeTask, sameTask, TaskCard } from "./TaskCard.tsx";
 
 /** ASIDE_FROM is the window width, in points, from which the cards sit in a column of ASIDE_WIDTH beside the tasks. */
 const ASIDE_FROM = 1024;
@@ -70,35 +71,36 @@ function CourseHead(props: { place: Place; dash: GetDashboardResponse; ring: boo
 /** NODE is the size of a place on the path, in points; the path's line runs through their middles. */
 const NODE = 36;
 
-/** PathNode is a task's place on the Learn page's path, as on the web: done (passed or not), the one to do now, or later. */
-function PathNode(props: { kind: TaskKind; state: "now" | "later" } | { state: "done"; passed: boolean }) {
+/**
+ * PathNode is a task's place on the Learn page's path, as on the web: it tells where the task stands and leaves its kind
+ * to the card's chip, with a check or a cross once done, a lit play mark on the task to do now, and the place in line of
+ * one to come.
+ */
+function PathNode(props: { state: "now" } | { state: "later"; step: number } | { state: "done"; passed: boolean }) {
   const look = () => {
     const c = colors();
-    if (props.state === "done") return { bg: props.passed ? c["good-soft"] : c["bad-soft"], fg: props.passed ? c.good : c.bad };
-    if (props.state === "now") return { bg: c.accent, fg: c["on-accent"] };
-    return { bg: c.surface, fg: taskTone(props.kind).fg };
+    if (props.state === "done")
+      return { bg: props.passed ? c["good-soft"] : c["bad-soft"], fg: props.passed ? c.good : c.bad, ring: c.page };
+    if (props.state === "now") return { bg: c.accent, fg: c["on-accent"], ring: c.page };
+    return { bg: c.surface, fg: c.muted, ring: c.line };
   };
+  const mark = () => (props.state === "done" ? (props.passed ? "✓" : "✕") : props.state === "later" ? String(props.step) : "");
   return (
     <View
       accessibilityElementsHidden
       style={{
         alignItems: "center",
         backgroundColor: look().bg,
-        borderColor: colors().page,
+        borderColor: look().ring,
         borderRadius: NODE / 2,
-        borderWidth: 3,
+        borderWidth: props.state === "later" ? 1 : 3,
         height: NODE,
         justifyContent: "center",
         width: NODE,
       }}
     >
-      <If
-        when={props.state !== "done" ? props.kind : undefined}
-        else={
-          <Text style={{ color: look().fg, fontSize: 15, fontWeight: "700" }}>{props.state === "done" && props.passed ? "✓" : "✕"}</Text>
-        }
-      >
-        {(kind) => <Icon src={taskIcon(kind())} size={props.state === "now" ? 18 : 16} color={look().fg} />}
+      <If when={props.state !== "now"} else={<Icon src={play} size={16} color={look().fg} />}>
+        <Text style={{ color: look().fg, fontSize: props.state === "later" ? 14 : 15, fontWeight: "700" }}>{mark()}</Text>
       </If>
     </View>
   );
@@ -187,9 +189,6 @@ const upcoming = (d: GetDashboardResponse): readonly Task[] => {
   const active = d.active?.task;
   return active ? d.tasks.filter((t) => !sameTask(t, active)) : d.tasks;
 };
-
-/** kindOf is a task's kind, the diagnostic for one the app does not know. */
-const kindOf = (task: Task): TaskKind => (task.kind.case ?? "diagnostic") as TaskKind;
 
 /** EssayLine is one essay as on the web: being judged, passed or not; it opens the essay's page. */
 function EssayLine(props: { essay: Essay; first: boolean }) {
@@ -314,7 +313,7 @@ function Today(props: {
                 <PathLabel>{m().nextUp}</PathLabel>
                 <If when={d().active?.task}>
                   {(task) => (
-                    <PathRow node={<PathNode kind={kindOf(task())} state="now" />}>
+                    <PathRow node={<PathNode state="now" />}>
                       <TaskCard
                         task={task()}
                         action={m().resume}
@@ -329,7 +328,9 @@ function Today(props: {
                     // After a task in progress, the next ones wait for it: starting one would resume it.
                     const first = () => !d().active && index() === 0;
                     return (
-                      <PathRow node={<PathNode kind={kindOf(task())} state={first() ? "now" : "later"} />}>
+                      <PathRow
+                        node={first() ? <PathNode state="now" /> : <PathNode state="later" step={(d().active ? 1 : 0) + index() + 1} />}
+                      >
                         <TaskCard
                           task={task()}
                           action={m().start}
@@ -348,11 +349,6 @@ function Today(props: {
                   </View>
                 </If>
               </Path>
-              <If when={!d().active && upcoming(d()).length > 1}>
-                <View style={{ paddingLeft: NODE + 12 }}>
-                  <Muted>{m().tasksHint}</Muted>
-                </View>
-              </If>
               <View style={{ marginTop: 12 }}>
                 <RecentSteps courseId={d().courseId} visible={props.visible} />
               </View>
