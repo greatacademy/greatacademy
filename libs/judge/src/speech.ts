@@ -90,6 +90,11 @@ export interface HearRequest {
   readonly seconds: number;
   /** reference is the text to assess pronunciation against; without it the recording is only transcribed. */
   readonly reference?: string;
+  /**
+   * phrases are words and phrases the recording is expected to hold, such as the text to repeat or read and its names,
+   * which the service favors when it transcribes; they are ignored when pronunciation is assessed against a reference.
+   */
+  readonly phrases?: readonly string[];
 }
 
 /** SpeechProvider hears a recording: a speech service, or a fake in tests. */
@@ -188,6 +193,30 @@ export function heardFromAzure(r: AzureResult, seconds: number): Heard {
   };
 }
 
+/** AzureTranscription is the part of Azure's fast transcription answer that is read. */
+export interface AzureTranscription {
+  readonly durationMilliseconds?: number;
+  readonly combinedPhrases?: readonly { readonly text?: string }[];
+  readonly phrases?: readonly { readonly text?: string; readonly durationMilliseconds?: number; readonly confidence?: number }[];
+}
+
+/**
+ * heardFromTranscription turns Azure's fast transcription into what was heard: its phrases joined, with their
+ * confidence weighted by how long each lasts. It has no lexical form, so numbers are as the service wrote them.
+ */
+export function heardFromTranscription(r: AzureTranscription, seconds: number): Heard {
+  const phrases = (r.phrases ?? []).filter((p) => (p.text ?? "").trim() !== "");
+  const text = (r.combinedPhrases?.map((p) => p.text ?? "").join(" ") ?? phrases.map((p) => p.text).join(" ")).trim();
+  if (!text || phrases.length === 0) return { text: "", confidence: 0, seconds };
+  const weight = (p: (typeof phrases)[number]) => Math.max(1, p.durationMilliseconds ?? 0);
+  const total = phrases.reduce((n, p) => n + weight(p), 0);
+  const confidence = phrases.reduce((n, p) => n + weight(p) * (p.confidence ?? 0), 0) / total;
+  return { text, confidence, seconds: r.durationMilliseconds ? Math.min(seconds, r.durationMilliseconds / 1000) : seconds };
+}
+
+/** TRANSCRIPTION_VERSION is the version of Azure's speech-to-text REST API whose fast transcription takes a phrase list. */
+export const TRANSCRIPTION_VERSION = "2025-10-15";
+
 /** SPEECH_TIMEOUT_MS is how long a speech service has to answer. */
 export const SPEECH_TIMEOUT_MS = 15_000;
 
@@ -196,12 +225,37 @@ const base64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().enco
 /**
  * azureSpeech hears recordings with Azure AI Speech's short-audio REST API,
  * which takes up to 60 s of audio and keeps none of it. With a reference it
- * also assesses pronunciation, word by word, on a scale of 100.
+ * also assesses pronunciation, word by word, on a scale of 100. With phrases and
+ * no reference it uses fast transcription instead, the REST API that takes a
+ * phrase list, so that a name such as Tomas is written as the text spells it.
  */
 export function azureSpeech(config: SpeechConfig, fetcher: typeof fetch = fetch): SpeechProvider {
   const region = azureRegion(config.baseUrl);
+  const send = async (url: URL, init: RequestInit): Promise<unknown> => {
+    let res: Response;
+    try {
+      res = await fetcher(url, { ...init, signal: AbortSignal.timeout(SPEECH_TIMEOUT_MS) });
+    } catch {
+      throw new SpeechFailed("unreachable");
+    }
+    if (!res.ok) throw new SpeechFailed(`status-${res.status}`);
+    try {
+      return await res.json();
+    } catch {
+      throw new SpeechFailed("bad-answer");
+    }
+  };
   return {
     async hear(request) {
+      if (request.phrases?.length && !request.reference) {
+        const url = new URL(`https://${region}.api.cognitive.microsoft.com/speechtotext/transcriptions:transcribe`);
+        url.searchParams.set("api-version", TRANSCRIPTION_VERSION);
+        const form = new FormData();
+        form.set("audio", new Blob([new Uint8Array(request.wav)], { type: "audio/wav" }), "answer.wav");
+        form.set("definition", JSON.stringify({ locales: [request.language], phraseList: { phrases: request.phrases } }));
+        const body = await send(url, { method: "POST", headers: { "Ocp-Apim-Subscription-Key": config.apiKey }, body: form });
+        return heardFromTranscription(body as AzureTranscription, request.seconds);
+      }
       const url = new URL(`https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1`);
       url.searchParams.set("language", request.language);
       url.searchParams.set("format", "detailed");
@@ -221,25 +275,8 @@ export function azureSpeech(config: SpeechConfig, fetcher: typeof fetch = fetch)
           }),
         );
       }
-      let res: Response;
-      try {
-        res = await fetcher(url, {
-          method: "POST",
-          headers,
-          body: new Uint8Array(request.wav),
-          signal: AbortSignal.timeout(SPEECH_TIMEOUT_MS),
-        });
-      } catch {
-        throw new SpeechFailed("unreachable");
-      }
-      if (!res.ok) throw new SpeechFailed(`status-${res.status}`);
-      let body: AzureResult;
-      try {
-        body = (await res.json()) as AzureResult;
-      } catch {
-        throw new SpeechFailed("bad-answer");
-      }
-      return heardFromAzure(body, request.seconds);
+      const body = await send(url, { method: "POST", headers, body: new Uint8Array(request.wav) });
+      return heardFromAzure(body as AzureResult, request.seconds);
     },
   };
 }

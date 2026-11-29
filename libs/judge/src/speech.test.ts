@@ -1,6 +1,16 @@
 import { describe, expect, it } from "vitest";
 
-import { azureSpeech, heardFromAzure, readWav, SpeechFailed, speechProtocol, WavRejected, writeWav } from "./speech.ts";
+import {
+  azureSpeech,
+  heardFromAzure,
+  heardFromTranscription,
+  readWav,
+  SpeechFailed,
+  speechProtocol,
+  TRANSCRIPTION_VERSION,
+  WavRejected,
+  writeWav,
+} from "./speech.ts";
 
 const second = new Uint8Array(32_000);
 
@@ -70,5 +80,29 @@ describe("Azure", () => {
       async () => new Response("secret", { status: 401 }),
     );
     await expect(down.hear({ wav: writeWav(second), language: "en-US", seconds: 1 })).rejects.toEqual(new SpeechFailed("status-401"));
+  });
+
+  it("hears with a phrase list through fast transcription, weighing each phrase's confidence by its length", async () => {
+    let sent: Request | undefined;
+    const azure = azureSpeech({ baseUrl: "https://eastus.api.cognitive.microsoft.com", apiKey: "k" }, async (url, init) => {
+      sent = new Request(url, init);
+      return Response.json({
+        durationMilliseconds: 2000,
+        combinedPhrases: [{ text: "Tomas opened it. He smiled." }],
+        phrases: [
+          { text: "Tomas opened it.", durationMilliseconds: 1500, confidence: 0.9 },
+          { text: "He smiled.", durationMilliseconds: 500, confidence: 0.5 },
+        ],
+      });
+    });
+    const heard = await azure.hear({ wav: writeWav(second), language: "en-US", seconds: 3, phrases: ["Tomas"] });
+    expect(heard).toEqual({ text: "Tomas opened it. He smiled.", confidence: 0.8, seconds: 2 });
+    expect(sent?.url).toBe(
+      `https://eastus.api.cognitive.microsoft.com/speechtotext/transcriptions:transcribe?api-version=${TRANSCRIPTION_VERSION}`,
+    );
+    const form = await sent!.formData();
+    expect(JSON.parse(form.get("definition") as string)).toEqual({ locales: ["en-US"], phraseList: { phrases: ["Tomas"] } });
+    expect(form.get("audio")).toBeInstanceOf(Blob);
+    expect(heardFromTranscription({ phrases: [] }, 1)).toEqual({ text: "", confidence: 0, seconds: 1 });
   });
 });
