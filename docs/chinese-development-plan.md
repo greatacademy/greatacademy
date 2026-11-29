@@ -350,6 +350,7 @@ C7.1 to C7.15 are done; a walk of every course, at least one lesson and ten ques
 - A reading question offered as wrong a real reading of the character, such as lěi for 累: 30 characters now list their other readings, kept out of the options.
 - Quotation marks inside quotation marks, and doubled stops such as `？。`: inner marks are now single throughout the subject (`nestQuotes`), and a meaning ends with one stop.
 - Templates that said the wrong thing: a gap said to come last when a comma follows it; a clue that was a fragment of its sentence; 给 in a 把 sentence read as marking who receives; 它书面语; a single-syllable word to be "read together"; a typing question that spoke of options; an author named twice for traditional tales; wrong options of reading said to be "imagined" when they mistake the form, a dream or a figure; reading aloud pausing at quotation marks or starting with a stray closing mark.
+- Smaller ones: a short first stroke, a 点 or a short 撇 the medians do not tell apart, was not described at all and now is said to be short and which way it goes; and a grammar word of two characters, such as 省得 or 不免, was cut in two, so a wrong option that took it apart was explained by the place of one character; it is now held together, and an extra 们 says what 们 does.
 
 The sample for teachers waits for them.
 
