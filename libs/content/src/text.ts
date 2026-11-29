@@ -24,6 +24,30 @@ export function withAudio(text: Text, locale: Locale, paths: readonly string[]):
   return { ...text, audio: { ...text.audio, [locale]: paths } };
 }
 
+/** escapeAttribute makes a text safe inside a double-quoted HTML attribute. */
+const escapeAttribute = (text: string): string =>
+  text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+
+/**
+ * sayHtml is a play button for a recording, placed inside a text's Markdown beside what it says, such as a word of a
+ * list: the web app and the apps play the recording at `audio`, a path as in Sound, when it is pressed. `label` names
+ * it for a screen reader, in the text's locale.
+ */
+export function sayHtml(audio: string, label: string): string {
+  return `<button type="button" class="say" data-audio="${escapeAttribute(audio)}" aria-label="${escapeAttribute(label)}"></button>`;
+}
+
+/** SAY finds the play buttons sayHtml writes in a text, with the path of each recording. */
+export const SAY = /<button type="button" class="say" data-audio="([^"]*)"[^>]*><\/button>/gu;
+
+/** sayIssue says what is wrong with the play buttons of a text, if anything: each must play a recording's path. */
+export function sayIssue(text: Text): string | undefined {
+  for (const locale of locales)
+    for (const m of text[locale].matchAll(SAY))
+      if (!/^audio\/[a-z][a-z0-9-]*\/[0-9a-f]{16}$/u.test(m[1]!)) return `a play button has no recording's path: ${m[1]}`;
+  return undefined;
+}
+
 /** t builds a Text from its English and Chinese forms. */
 export function t(en: string, zh: string): Text {
   return { en, "zh-CN": zh };

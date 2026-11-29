@@ -133,10 +133,15 @@ rt{font-size:.6em;font-weight:400}.gloss{position:relative;border-bottom:1px dot
 .gloss:hover::after,.gloss:focus::after{content:attr(data-gloss);position:absolute;top:100%;left:0;z-index:10;width:max-content;max-width:16rem;margin-top:.25em;padding:.25em .5em;border:1px solid ${palette.muted};border-radius:6px;background:${palette.surface ?? "Canvas"};color:${palette.ink};font-size:.875em;font-weight:400;line-height:1.4;white-space:normal}
 .whole-text{margin:.5em 0 1.25em;font-size:1.25em;line-height:2.1;letter-spacing:.05em}.whole-text p+p{margin-top:.25em}.whole-text.poem{text-align:center}
 .whole-text.prose p:not(.whole-title,.whole-by){text-indent:2em}.whole-text .whole-title{text-align:center;font-weight:600}.whole-text .whole-by{text-align:center;margin-bottom:.5em;color:${palette.muted};font-size:.8em}
+button.say{display:inline-flex;align-items:center;justify-content:center;width:1.6em;height:1.6em;margin:0 .25em;padding:0;border:1px solid ${palette.muted};border-radius:999px;background:transparent;color:inherit;vertical-align:-.3em;font-size:.8em;line-height:1}button.say::before{content:"▶";font-size:.75em}button.say.playing{border-color:${palette.accent};color:${palette.accent}}button.say.playing::before{content:"■"}
 .figure-ga .accent{color:${palette.accent}}.figure-ga .action{color:${palette.warn}}.figure-ga .result{color:${palette.good}}
 </style>${options.head ?? ""}</head><body>${body}<script>
 function post(m){if(window.nsh)window.nsh.postMessage(JSON.stringify(m))}
 function report(){post({height:Math.ceil(document.body.getBoundingClientRect().bottom)})}
+var saying;
+function said(b){if(saying)saying.classList.remove("playing");saying=b;if(b)b.classList.add("playing")}
+document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest("button.say[data-audio]");if(!b)return;e.stopPropagation();e.preventDefault();var again=saying===b;said(again?undefined:b);post({say:again?"":b.getAttribute("data-audio")})});
+window.saidEnd=function(a){if(saying&&saying.getAttribute("data-audio")===a)said(undefined)};
 addEventListener("load",report);
 if(window.ResizeObserver)new ResizeObserver(report).observe(document.body);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(report);

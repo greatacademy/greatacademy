@@ -1,7 +1,7 @@
 import katex from "katex";
 import { Marked, type TokenizerAndRendererExtension } from "marked";
 import markedKatex from "marked-katex-extension";
-import { memo } from "react";
+import { memo, useEffect, useRef } from "react";
 
 // An inline formula of about this many TeX characters may not fit a phone's line:
 // it may then wrap at its commas, and scrolls if it still is too wide.
@@ -89,7 +89,40 @@ export function renderMarkdown(source: string, inline = false): string {
   return (inline ? marked.parseInline(source) : marked.parse(source)) as string;
 }
 
-/** Markdown shows a content text (or a TeX answer, with tex) as rendered HTML. */
+/** saying is the recording a play button of a text is playing, with its button, so that one plays at a time. */
+let saying: { readonly audio: HTMLAudioElement; readonly button: Element } | undefined;
+
+/** stopSaying stops the recording a play button is playing, if any. */
+function stopSaying(): void {
+  if (!saying) return;
+  saying.audio.pause();
+  saying.button.classList.remove("playing");
+  saying = undefined;
+}
+
+/**
+ * playSay plays the recording of a play button of a text (sayHtml of @ga/content), when a press lands on one: pressed
+ * while it plays, it stops; another button stops it and plays its own.
+ */
+export function playSay(target: EventTarget | null): boolean {
+  const button = target && "closest" in target ? (target as Element).closest("button.say[data-audio]") : null;
+  if (!button) return false;
+  const again = saying?.button === button;
+  stopSaying();
+  if (again) return true;
+  const audio = new Audio(`/${button.getAttribute("data-audio")}.mp3`);
+  const playing = { audio, button };
+  saying = playing;
+  button.classList.add("playing");
+  const end = () => {
+    if (saying === playing) stopSaying();
+  };
+  audio.onended = end;
+  audio.play().catch(end);
+  return true;
+}
+
+/** Markdown shows a content text (or a TeX answer, with tex) as rendered HTML; its play buttons play their recordings. */
 export const Markdown = memo(function Markdown({
   source,
   inline = false,
@@ -100,12 +133,29 @@ export const Markdown = memo(function Markdown({
   className?: string;
 }) {
   const html = renderMarkdown(source, inline);
+  const ref = useRef<HTMLElement | null>(null);
+  const says = html.includes('class="say"');
+  useEffect(() => {
+    const node = ref.current;
+    if (!node || !says) return;
+    const press = (event: Event) => {
+      if (playSay(event.target)) event.stopPropagation();
+    };
+    node.addEventListener("click", press);
+    return () => {
+      node.removeEventListener("click", press);
+      if (saying && node.contains(saying.button)) stopSaying();
+    };
+  }, [says]);
+  const attach = (node: HTMLElement | null) => {
+    ref.current = node;
+  };
   return inline ? (
     // biome-ignore lint/security/noDangerouslySetInnerHtml: authored content rendered by marked and KaTeX
-    <span className={className} dangerouslySetInnerHTML={{ __html: html }} />
+    <span ref={attach} className={className} dangerouslySetInnerHTML={{ __html: html }} />
   ) : (
     // biome-ignore lint/security/noDangerouslySetInnerHtml: authored content rendered by marked and KaTeX
-    <div className={`prose-ga ${className ?? ""}`} dangerouslySetInnerHTML={{ __html: html }} />
+    <div ref={attach} className={`prose-ga ${className ?? ""}`} dangerouslySetInnerHTML={{ __html: html }} />
   );
 });
 

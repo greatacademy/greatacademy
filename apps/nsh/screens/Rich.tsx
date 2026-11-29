@@ -1,14 +1,24 @@
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
-import { computed, signal, Text, View, WebView } from "nsh";
+import { cleanup, computed, signal, Text, View, WebView, type WebViewRef } from "nsh";
 
 import { contentHtml, figureHtml, isPlain, pageHtml, texHtml } from "../lib/content.ts";
 import { tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
 import { colors } from "../lib/ui.tsx";
+import { saySound, stopSaying } from "./Sounds.tsx";
 
-/** Page shows HTML in a web view as tall as its content; a press anywhere on it calls onPress. */
+/**
+ * Page shows HTML in a web view as tall as its content; a press anywhere on it calls onPress, except on a play button,
+ * which plays its recording.
+ */
 function Page(props: { label: string; body: () => string; fontSize?: number; onPress?: () => void }) {
   const height = signal(props.fontSize ? props.fontSize * 1.6 : 26);
+  let view: WebViewRef | undefined;
+  let mine = false;
+  cleanup(() => {
+    view = undefined;
+    if (mine) stopSaying();
+  });
   const html = computed(() =>
     pageHtml(props.body(), colors(), {
       fontSize: props.fontSize,
@@ -18,14 +28,24 @@ function Page(props: { label: string; body: () => string; fontSize?: number; onP
   return (
     <View accessibilityLabel={props.label} onPress={props.onPress} style={{ alignSelf: "stretch" }}>
       <WebView
+        ref={(node) => {
+          view = node;
+        }}
         html={html()}
         baseUrl={`${SITE_URL}/`}
         scrollable={false}
         style={{ backgroundColor: "transparent", height: height() }}
         onMessage={({ data }) => {
-          const message = JSON.parse(data) as { height?: number; press?: boolean };
+          const message = JSON.parse(data) as { height?: number; press?: boolean; say?: string };
           if (message.height) height.set(message.height);
           if (message.press) props.onPress?.();
+          if (message.say !== undefined) {
+            mine = message.say !== "";
+            saySound(message.say, (path) => {
+              mine = false;
+              view?.injectJavaScript(`saidEnd(${JSON.stringify(path)})`);
+            });
+          }
         }}
       />
     </View>

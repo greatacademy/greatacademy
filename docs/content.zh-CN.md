@@ -40,7 +40,7 @@ same("$3 + 4$");   // 各语言相同
 
 编译器和生成器抽样都会拒绝在任一语言中为空的文字。
 
-Markdown 里可以有 HTML，网页和应用照原样显示。各学科共用两种：字上的拼音，写作 `<ruby>字<rt>zì</rt></ruby>`；诗文的全文，是一个 `<div class="whole-text poem">` 或 `<div class="whole-text prose">` 块，块内没有空行，题目（`whole-title`）、作者和朝代（`whole-by`）以及每一行或每一段各占一个 `<p>`，网页和应用都用比题目更大的字号和更宽的行距显示，诗居中，文首行缩进。
+Markdown 里可以有 HTML，网页和应用照原样显示。各学科共用三种：字上的拼音，写作 `<ruby>字<rt>zì</rt></ruby>`；播放按钮，`<button type="button" class="say" data-audio="audio/<subject>/<hash>" aria-label="…"></button>`，由 `sayHtml` 写出，编译器检查它指向一条录音，按下就在原处播放；诗文的全文，是一个 `<div class="whole-text poem">` 或 `<div class="whole-text prose">` 块，块内没有空行，题目（`whole-title`）、作者和朝代（`whole-by`）以及每一行或每一段各占一个 `<p>`，网页和应用都用比题目更大的字号和更宽的行距显示，诗居中，文首行缩进。
 
 ## 3. 知识点
 

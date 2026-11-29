@@ -2,7 +2,7 @@ import { CheckerRegistry } from "./checkers.ts";
 import { figureIssue, placementIssue } from "./figure.ts";
 import { bodyWords, lexiconIndex } from "./passages.ts";
 import type { Text } from "./text.ts";
-import { isText, locales } from "./text.ts";
+import { isText, locales, sayIssue } from "./text.ts";
 import type { CourseDef, CriterionSpec, KnowledgePointDef, SequenceDef, SubjectDef, TopicDef } from "./types.ts";
 
 /** Issue is a problem the compiler found in a subject's content. */
@@ -125,7 +125,12 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
   const error = (path: string, message: string) => issues.push({ severity: "error", path, message });
   const warn = (path: string, message: string) => issues.push({ severity: "warning", path, message });
   const text = (path: string, value: Text | undefined) => {
-    if (!isText(value)) error(path, "text must be non-empty in every locale");
+    if (!isText(value)) {
+      error(path, "text must be non-empty in every locale");
+      return;
+    }
+    const say = sayIssue(value);
+    if (say) error(path, say);
   };
 
   if (!idPattern.test(def.id)) error(`subject ${def.id}`, "id must be kebab case");

@@ -112,3 +112,32 @@ export function Sounds(props: { sounds: readonly Pick<Sound, "text" | "audio">[]
     </If>
   );
 }
+
+/** saying is the recording a play button of a text is playing, and what to do when it stops, so that one plays at a time. */
+let saying: { readonly player: AudioPlayer; readonly path: string; readonly ended: (path: string) => void } | undefined;
+
+/** stopSaying stops the recording a play button of a text is playing, if any, and tells its page it stopped. */
+export function stopSaying(): void {
+  const was = saying;
+  saying = undefined;
+  was?.player.pause();
+  was?.ended(was.path);
+}
+
+/**
+ * saySound plays the recording of a play button pressed in a text (sayHtml of @ga/content), stopping the one before;
+ * an empty path only stops it. `ended` is told the path when it stops, by itself, by an error or for another.
+ */
+export function saySound(path: string, ended: (path: string) => void): void {
+  stopSaying();
+  if (path === "") return;
+  const player = new AudioPlayer(`${SITE_URL}/${path}.mp3`);
+  const now = { player, path, ended };
+  saying = now;
+  const done = () => {
+    if (saying === now) stopSaying();
+  };
+  player.on("end", done);
+  player.on("error", done);
+  player.play().catch(done);
+}

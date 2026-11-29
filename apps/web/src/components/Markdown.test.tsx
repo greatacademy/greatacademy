@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
-import { breakableTex, renderMarkdown, Tex } from "./Markdown.tsx";
+import { breakableTex, playSay, renderMarkdown, Tex } from "./Markdown.tsx";
 
 describe("breakableTex", () => {
   it("breaks only after top-level commas", () => {
@@ -66,5 +66,13 @@ describe("Tex", () => {
   it("escapes a learner's response instead of rendering it as HTML", () => {
     const html = renderToStaticMarkup(<Tex tex={"$<img src=x onerror=alert(1)>$"} />);
     expect(html).not.toContain("<img");
+  });
+});
+
+describe("play buttons", () => {
+  it("renders a play button of a list as written, and plays nothing for a press elsewhere", () => {
+    const button = '<button type="button" class="say" data-audio="audio/chinese/0123456789abcdef" aria-label="听：你好"></button>';
+    expect(renderMarkdown(`- **你好**${button} nǐhǎo：见面时打招呼的话`)).toContain(button);
+    expect(playSay(null)).toBe(false);
   });
 });
