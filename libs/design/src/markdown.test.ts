@@ -59,7 +59,6 @@ describe("cjkEmphasis", () => {
   });
 
   it("leaves runs with spaces at the edges or line breaks to CommonMark", () => {
-    for (const source of ["** 注意。**速度", "**注意\n。**速度"])
-      expect(inline(source)).toBe(plain.parseInline(source));
+    for (const source of ["** 注意。**速度", "**注意\n。**速度"]) expect(inline(source)).toBe(plain.parseInline(source));
   });
 });
