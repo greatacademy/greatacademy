@@ -15,6 +15,13 @@ export const MIN_CLIPS = 200;
  */
 export const MIN_KEPT = 0.95;
 
+/**
+ * MIN_CAUGHT is the share of clips read with one sound changed that a pronunciation route, at the checker's low bar,
+ * must mark wrong (*starting*): below MIN_KEPT, since rejecting an accented learner who was right matters more than
+ * missing one changed sound.
+ */
+export const MIN_CAUGHT = 0.8;
+
 /** MAX_WER is the share of words a speech-to-text route may get wrong in recordings said correctly (*starting*). */
 export const MAX_WER = 0.05;
 
@@ -27,7 +34,8 @@ const MAX_CLIP_SECONDS = 60;
 /**
  * SpeechClip is one recording of a speech set: what was said in it, word for
  * word with its errors, and for pronunciation, the text the speaker meant to
- * say and two people's judgment of whether they said it well enough.
+ * say and whether it was said well enough: by how the clip was made, or by two
+ * people's judgment.
  */
 export interface SpeechClip {
   readonly id: string;
@@ -38,6 +46,8 @@ export interface SpeechClip {
   readonly source: "person" | "synthetic";
   readonly reference?: string;
   readonly ratings?: readonly [boolean, boolean];
+  /** label tells, for pronunciation, how a synthetic clip was made: read right (true), or with one sound changed (false). */
+  readonly label?: boolean;
 }
 
 /** parseSpeechSet reads a speech set in JSON Lines, one SpeechClip per line, and throws naming the first bad line. */
@@ -62,6 +72,7 @@ export function parseSpeechSet(jsonl: string): SpeechClip[] {
     const r = v.ratings;
     if (r !== undefined && (!Array.isArray(r) || r.length !== 2 || r.some((x) => typeof x !== "boolean")))
       throw bad("ratings are two booleans");
+    if (v.label !== undefined && typeof v.label !== "boolean") throw bad("label is true or false");
     seen.add(v.id);
     out.push({
       id: v.id,
@@ -70,6 +81,7 @@ export function parseSpeechSet(jsonl: string): SpeechClip[] {
       source: v.source,
       ...(typeof v.reference === "string" && { reference: v.reference }),
       ...(r !== undefined && { ratings: r as [boolean, boolean] }),
+      ...(typeof v.label === "boolean" && { label: v.label }),
     });
   });
   return out;
@@ -119,7 +131,10 @@ export interface SpeechReport {
    * the sentence meant as phrases and read against it, that are still marked wrong: what the phrases hide.
    */
   readonly kept?: number;
+  /** accepted is, for stt-verbatim, the share of correct clips marked right; for pronunciation labeled by construction, the share of clips read right that pass. */
   readonly accepted?: number;
+  /** caught is, for pronunciation labeled by construction, the share of clips read with one sound changed that fail. */
+  readonly caught?: number;
   /** corrected are the ids of clips whose errors were heard as the correct sentence: the silent correction E4.5 looks for. */
   readonly corrected: readonly string[];
   /** agreement compares, for pronunciation, the checker's verdicts on what was heard with the people's ratings. */
@@ -158,13 +173,14 @@ const judgedRight = (heard: Heard, sentence: string) =>
  * MIN_KEPT of those with an error are still marked wrong and MIN_KEPT of the
  * correct ones right. An error heard as another error ("She go" as "She
  * goes") keeps the verdict and counts as kept; word for word is reported too. Pronunciation (`pronunciation:<language>`) needs
- * two people's ratings of each clip and passes when the speech checker's
- * verdicts agree with them as the people agree with each other. A clip the
+ * clips labeled by how they were made, and passes when the speech checker, at its low bar, passes MIN_KEPT of those read
+ * right and fails MIN_CAUGHT of those read with one sound changed; on clips rated by two people instead, it passes when
+ * the checker's verdicts agree with them as the people agree with each other. A clip the
  * route could not hear counts against it. Every call is recorded as a
  * calibration call with its cost.
  */
 export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Promise<SpeechReport[]> {
-  const clips = run.use === "pronunciation" ? run.clips.filter((c) => c.reference && c.ratings) : run.clips;
+  const clips = run.use === "pronunciation" ? run.clips.filter((c) => c.reference && (c.ratings || c.label !== undefined)) : run.clips;
   if (clips.length === 0) throw new Error(`no clip of the set serves ${run.use}:${run.language}`);
   const p = (await providers(db)).find((x) => x.id === run.providerId);
   if (!p) throw new Error(`no provider ${run.providerId}`);
@@ -290,8 +306,15 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
     const keptShare = errorClips ? kept / errorClips : 0;
     const acceptedShare = rightClips ? accepted / rightClips : 0;
     const wer = words ? errors / words : 0;
+    // Pronunciation labeled by construction: what is read right must pass, and what has a sound changed must fail.
+    const labeled = run.use === "pronunciation" && part.every((c) => c.label !== undefined);
+    const verdictOf = (c: SpeechClip) => verdicts[index.get(c.id)!];
+    const made = part.filter((c) => c.label === true);
+    const changed = part.filter((c) => c.label === false);
+    const madeShare = made.length ? made.filter((c) => verdictOf(c) === true).length / made.length : 0;
+    const caughtShare = changed.length ? changed.filter((c) => verdictOf(c) === false).length / changed.length : 0;
     const agreed =
-      run.use === "pronunciation"
+      run.use === "pronunciation" && !labeled
         ? agreement(
             part.map((c) => c.id),
             part.map((c) => c.ratings!),
@@ -301,20 +324,23 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
         : undefined;
     const verbatimRun = judged(criterion);
     // With phrases, a set that holds errors must also show that the phrases do not hide them.
-    const passed = agreed
-      ? agreed.passed
-      : verbatimRun
-        ? errorClips >= minClips && rightClips >= minClips && keptShare >= MIN_KEPT && acceptedShare >= MIN_KEPT
-        : rightClips >= minClips && wer <= MAX_WER && (errorClips === 0 || keptShare >= MIN_KEPT);
+    const passed = labeled
+      ? part.length >= minClips && madeShare >= MIN_KEPT && caughtShare >= MIN_CAUGHT
+      : agreed
+        ? agreed.passed
+        : verbatimRun
+          ? errorClips >= minClips && rightClips >= minClips && keptShare >= MIN_KEPT && acceptedShare >= MIN_KEPT
+          : rightClips >= minClips && wer <= MAX_WER && (errorClips === 0 || keptShare >= MIN_KEPT);
     // A speech calibration stores, as kappa, what it measured on a scale where more is better (the checker's agreement
-    // with people, the lesser of the shares kept and accepted, or one less the word error rate), and as humanKappa the bar.
+    // with people, the lesser of the shares kept and accepted, the share of right clips passed, or one less the word error
+    // rate), and as humanKappa the bar.
     await recordCalibration(db, {
       criterion,
       providerId: p.id,
       model: run.model,
       promptVersion: "",
-      kappa: agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
-      humanKappa: agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
+      kappa: labeled ? madeShare : agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
+      humanKappa: labeled ? MIN_KEPT : agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
       passed,
       at,
     });
@@ -325,6 +351,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       verbatim: share,
       wordErrorRate: wer,
       ...(verbatimRun && { kept: keptShare, accepted: acceptedShare }),
+      ...(labeled && { accepted: madeShare, caught: caughtShare }),
       ...(withPhrases && errorClips > 0 && { kept: keptShare }),
       corrected,
       ...(agreed && { agreement: agreed }),
@@ -354,12 +381,17 @@ export function renderSpeechReport(r: SpeechReport, route: { providerName: strin
       ? `Clips with an error and correct clips, checked as heard against the sentence meant; passed when at least ${(MIN_KEPT * 100).toFixed(0)}% of those with an error are still marked wrong and ${(MIN_KEPT * 100).toFixed(0)}% of the correct ones right.`
       : r.criterion.startsWith("stt:")
         ? `Clips heard with the sentence meant as phrases, as repeating and reading aloud hear them; passed when at most ${(MAX_WER * 100).toFixed(0)}% of the words of the correct ones are heard wrong and, when the set holds errors, at least ${(MIN_KEPT * 100).toFixed(0)}% of those, read against the sentence meant, are still marked wrong.`
-        : "Clips rated by two people, passed when the checker agrees with them as they agree with each other.",
+        : r.caught !== undefined
+          ? `Clips read right and with one sound changed, labeled by how they were made; passed when the checker passes at least ${(MIN_KEPT * 100).toFixed(0)}% of those read right and fails ${(MIN_CAUGHT * 100).toFixed(0)}% of those changed.`
+          : "Clips rated by two people, passed when the checker agrees with them as they agree with each other.",
     "",
     "| Clips | By people | Word for word | Word error rate | Passed |",
     "| ---: | ---: | ---: | ---: | :--- |",
     `| ${r.clips} | ${r.people} | ${(r.verbatim * 100).toFixed(1)}% | ${(r.wordErrorRate * 100).toFixed(1)}% | ${r.passed ? "yes" : "no"} |`,
     "",
+    ...(r.caught !== undefined && r.accepted !== undefined
+      ? [`Read right and passed: ${(r.accepted * 100).toFixed(1)}%. One sound changed and failed: ${(r.caught * 100).toFixed(1)}%.`, ""]
+      : []),
     ...(r.kept !== undefined && r.accepted !== undefined
       ? [`Errors still marked wrong: ${(r.kept * 100).toFixed(1)}%. Correct sentences marked right: ${(r.accepted * 100).toFixed(1)}%.`, ""]
       : r.kept !== undefined

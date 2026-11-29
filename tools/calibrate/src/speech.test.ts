@@ -149,6 +149,37 @@ describe("runSpeechCalibration", () => {
     expect(plain!.wordErrorRate).toBeCloseTo(1 / 6);
   });
 
+  it("passes pronunciation that passes clips read right and fails those with one sound changed, labeled by how they were made", async () => {
+    const clips = Array.from({ length: 20 }, (_, i) =>
+      clip(i, { said: "ship", reference: "ship", label: i % 2 === 0, source: "synthetic" }),
+    );
+    const run = (accuracy: (i: number) => number) => {
+      let at = 0;
+      return runSpeechCalibration(
+        db,
+        {
+          use: "pronunciation",
+          language: "en-US",
+          providerId,
+          model: "default",
+          clips,
+          aiKeysSecret: SECRET,
+          read: () => second,
+          minClips: 20,
+          concurrency: 1,
+          hear: () => fakeSpeech(() => ({ text: "ship", confidence: 0.9, seconds: 1, accuracy: accuracy(at++) })),
+        },
+        AT,
+      );
+    };
+    const [good] = await run((i) => (i % 2 === 0 ? 85 : 40));
+    expect(good).toMatchObject({ criterion: "pronunciation:en-US", accepted: 1, caught: 1, passed: true });
+    expect(renderSpeechReport(good!, { providerName: "Speech", model: "default" })).toContain("One sound changed and failed: 100.0%.");
+    // A route that rejects accented speech that was right fails, however many changed sounds it catches.
+    const [strict] = await run((i) => (i % 4 === 0 ? 50 : i % 2 === 0 ? 85 : 40));
+    expect(strict).toMatchObject({ accepted: 0.5, caught: 1, passed: false });
+  });
+
   it("compares pronunciation verdicts with people's ratings", async () => {
     const clips = Array.from({ length: 10 }, (_, i) =>
       clip(i, { said: "sheep", reference: "sheep", ratings: i < 5 ? [true, true] : [false, false], source: "person" }),

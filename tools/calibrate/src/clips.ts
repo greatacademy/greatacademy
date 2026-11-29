@@ -2,8 +2,10 @@
 // Speech, once with its error and once corrected, as WAVs of 16 kHz mono 16-bit PCM, and clips.jsonl listing them for
 // `calibrate --speech stt:<language>`: the corrected sentences test how well a route hears (stt), the sentences with
 // errors whether it keeps them (stt-verbatim). Synthetic voices test the route; recordings of learners remain.
+// With --sounds it makes E4.6's set for `calibrate --speech pronunciation:<language>` instead: each word of sounds.ts
+// read right and with one sound changed through SSML phonemes, by two of several voices, each labeled by how it was made.
 //
-//   pnpm nx run calibrate:clips -- --out <folder>
+//   pnpm nx run calibrate:clips -- --out <folder> [--sounds]
 //
 // The key and region come from AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in .env.local at the repository's root; the
 // key is never printed.
@@ -13,6 +15,7 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 
 import { errorSentences } from "./errors.ts";
+import { SOUND_CHANGES } from "./sounds.ts";
 
 /** VOICES are the voices the sentences are said in, in turn: American, British, Australian and Indian English. */
 const VOICES = [
@@ -24,7 +27,20 @@ const VOICES = [
   ["en-IN", "en-IN-PrabhatNeural"],
 ] as const;
 
-const { values } = parseArgs({ options: { out: { type: "string" } } });
+/**
+ * SOUND_VOICES read the words of sounds.ts: neural voices, which follow phonemes written in IPA, of American, British,
+ * Australian and Indian English, and a multilingual Chinese voice speaking English.
+ */
+const SOUND_VOICES = [
+  ["en-US", "en-US-AvaNeural"],
+  ["en-US", "en-US-AndrewNeural"],
+  ["en-GB", "en-GB-SoniaNeural"],
+  ["en-AU", "en-AU-WilliamNeural"],
+  ["en-IN", "en-IN-NeerjaNeural"],
+  ["zh-CN", "zh-CN-XiaoxiaoMultilingualNeural"],
+] as const;
+
+const { values } = parseArgs({ options: { out: { type: "string" }, sounds: { type: "boolean" } } });
 if (!values.out) throw new Error("name --out <folder>");
 const env = Object.fromEntries(
   readFileSync(new URL("../../../.env.local", import.meta.url), "utf8")
@@ -40,12 +56,12 @@ if (!key || !region) throw new Error("AZURE_SPEECH_KEY and AZURE_SPEECH_REGION a
 const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 mkdirSync(values.out, { recursive: true });
 const lines: string[] = [];
-const say = async (id: string, text: string, n: number) => {
-  const [lang, voice] = VOICES[n % VOICES.length]!;
+/** speak writes the WAV of one clip from the inside of its voice element, unless it is there already. */
+const speak = async (id: string, lang: string, voice: string, inner: string) => {
   const file = `${id}.wav`;
   const path = join(values.out!, file);
   if (existsSync(path)) return file;
-  const ssml = `<speak version="1.0" xml:lang="${lang}"><voice name="${voice}">${xml(text)}</voice></speak>`;
+  const ssml = `<speak version="1.0" xml:lang="${lang}"><voice name="${voice}">${inner}</voice></speak>`;
   for (let k = 1; ; k++) {
     const res = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
       method: "POST",
@@ -66,6 +82,35 @@ const say = async (id: string, text: string, n: number) => {
     return file;
   }
 };
+const say = (id: string, text: string, n: number) => {
+  const [lang, voice] = VOICES[n % VOICES.length]!;
+  return speak(id, lang, voice, xml(text));
+};
+
+if (values.sounds) {
+  // Each word read right and changed, each by two voices, so that every voice reads both kinds.
+  for (const [i, s] of SOUND_CHANGES.entries()) {
+    const takes: readonly (readonly [string, boolean])[] = [
+      [s.right, true],
+      [s.changed, false],
+      [s.right, true],
+      [s.changed, false],
+    ];
+    for (const [k, [ipa, label]] of takes.entries()) {
+      const [lang, voice] = SOUND_VOICES[(i + k + (k >= 2 ? 1 : 0)) % SOUND_VOICES.length]!;
+      const phoneme = `<phoneme alphabet="ipa" ph="${xml(ipa)}">${xml(s.word)}</phoneme>`;
+      // A voice of another language speaks the word as English.
+      const inner = lang.startsWith("en") ? phoneme : `<lang xml:lang="en-US">${phoneme}</lang>`;
+      const id = `sound-${s.word}-${label ? "right" : "changed"}-${k < 2 ? 1 : 2}`;
+      const file = await speak(id, lang, voice, inner);
+      lines.push(JSON.stringify({ id, audio: file, said: s.word, reference: s.word, label, source: "synthetic" }));
+    }
+  }
+  writeFileSync(join(values.out, "sounds.jsonl"), `${lines.join("\n")}\n`);
+  console.log(`${lines.length} clips in ${values.out}`);
+  process.exit(0);
+}
+
 const sentences = errorSentences();
 for (const [i, s] of sentences.entries()) {
   const file = await say(s.id, s.said, i);
