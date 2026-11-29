@@ -1,5 +1,5 @@
 import { decryptSecret } from "@ga/api";
-import { type Heard, heardResponse, MIN_ACCURACY, speechChecker, spokenWords } from "@ga/content";
+import { type Heard, heardResponse, MIN_ACCURACY, referencePhrases, speechChecker, spokenWords } from "@ga/content";
 import { type Db, type NewCall, prices, providers, recordCalibration, recordCalls } from "@ga/db";
 import { callCost, readWav, type SpeechConfig, SpeechFailed, type SpeechProvider, speechProvider } from "@ga/judge";
 
@@ -115,7 +115,8 @@ export interface SpeechReport {
   readonly wordErrorRate: number;
   /**
    * kept is, for stt-verbatim, the share of clips with an error that the checker still marks wrong as heard, and
-   * accepted the share of correct clips it marks right.
+   * accepted the share of correct clips it marks right. For stt, kept is the share of clips with an error, heard with
+   * the sentence meant as phrases and read against it, that are still marked wrong: what the phrases hide.
    */
   readonly kept?: number;
   readonly accepted?: number;
@@ -132,6 +133,10 @@ export interface SpeechReport {
 /** hasError tells whether a clip says something other than what its speaker meant: a sentence with an error in it. */
 const hasError = (c: SpeechClip) => !!c.reference && spokenWords(c.reference).join(" ") !== spokenWords(c.said).join(" ");
 
+/** readRight tells whether the checker would accept what was heard as the sentence given read aloud. */
+const readRight = (heard: Heard, sentence: string) =>
+  speechChecker.check({ mode: "read", reference: sentence }, heardResponse(heard)).correct;
+
 /** judgedRight tells whether the checker would accept what was heard as an answer whose one accepted sentence is given. */
 const judgedRight = (heard: Heard, sentence: string) =>
   speechChecker.check({ mode: "say", accept: [sentence] }, heardResponse(heard)).correct;
@@ -139,10 +144,13 @@ const judgedRight = (heard: Heard, sentence: string) =>
 /**
  * runSpeechCalibration has a speech route hear every clip of a set and records
  * the calibrations it measures, passed or not, which the console needs before
- * it sets a speech route live. Speech-to-text is measured twice. On the clips
- * said correctly it records `stt:<language>`, passed when at least MIN_CLIPS
- * were heard with a word error rate of at most MAX_WER: enough for repeating
- * and reading aloud, where the text is known. It also records
+ * it sets a speech route live. Speech-to-text hears every clip twice and is
+ * measured twice. Heard as repeating and reading aloud hear, with the sentence
+ * meant as phrases (referencePhrases), it records `stt:<language>`, passed when
+ * at least MIN_CLIPS said correctly were heard with a word error rate of at most
+ * MAX_WER and, when the set holds clips with an error, MIN_KEPT of those read
+ * against the sentence meant are still marked wrong, so that the phrases do not
+ * hide a word read wrong. Heard alone, it also records
  * `stt-verbatim:<language>`, what answering aloud needs, since a service that
  * hears "She go" as "She goes" would pass a wrong answer: each clip is checked
  * as heard against the sentence its speaker meant, as a spoken answer is, and
@@ -166,6 +174,10 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
   const calls: NewCall[] = [];
   const heardWords: (string[] | undefined)[] = new Array(clips.length);
   const heardAs: (Heard | undefined)[] = new Array(clips.length);
+  // Speech-to-text hears each clip again as repeating and reading aloud hear it: with the text meant as phrases.
+  const guided = run.use === "stt";
+  const guidedWords: (string[] | undefined)[] = new Array(clips.length);
+  const guidedAs: (Heard | undefined)[] = new Array(clips.length);
   const verdicts: (boolean | undefined)[] = new Array(clips.length);
   const failed: { id: string; reason: string }[] = [];
   let seconds = 0;
@@ -196,7 +208,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
         at,
       });
       const wait = run.wait ?? ((ms: number) => new Promise<void>((done) => setTimeout(done, ms)));
-      const hear = async () => {
+      const hear = async (phrases?: readonly string[]) => {
         for (let k = 1; ; k++) {
           try {
             return await provider.hear({
@@ -204,6 +216,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
               language: run.language,
               seconds: wav.seconds,
               ...(run.use === "pronunciation" && clip.reference && { reference: clip.reference }),
+              ...(phrases && { phrases }),
             });
           } catch (e) {
             if (!(e instanceof SpeechFailed && e.reason === "status-429") || k === TRIES) throw e;
@@ -223,6 +236,17 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       } catch (e) {
         calls.push(call(false));
         failed.push({ id: clip.id, reason: e instanceof SpeechFailed ? e.reason : "error" });
+        continue;
+      }
+      if (!guided) continue;
+      try {
+        const heard = await hear(referencePhrases(clip.reference ?? clip.said));
+        calls.push(call(true));
+        guidedWords[i] = spokenWords(heard.lexical ?? heard.text);
+        guidedAs[i] = heard;
+      } catch (e) {
+        calls.push(call(false));
+        failed.push({ id: `${clip.id} (with phrases)`, reason: e instanceof SpeechFailed ? e.reason : "error" });
       }
     }
   };
@@ -232,7 +256,12 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
   const minClips = run.minClips ?? MIN_CLIPS;
   const cost = calls.reduce((n, c) => n + c.cost, 0);
   const index = new Map(clips.map((c, i) => [c.id, i]));
+  const judged = (criterion: string) => criterion.startsWith("stt-verbatim:");
   const measure = async (criterion: string, part: readonly SpeechClip[]): Promise<SpeechReport> => {
+    // stt is measured as repeating and reading hear: with phrases; stt-verbatim and pronunciation as heard alone.
+    const withPhrases = criterion.startsWith("stt:");
+    const words_ = withPhrases ? guidedWords : heardWords;
+    const as_ = withPhrases ? guidedAs : heardAs;
     let errors = 0;
     let words = 0;
     let verbatim = 0;
@@ -241,20 +270,23 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
     const corrected: string[] = [];
     for (const clip of part) {
       const said = spokenWords(clip.said);
-      const heard = heardWords[index.get(clip.id)!];
+      const heard = words_[index.get(clip.id)!];
+      // A clip not heard is marked neither way: it counts against the route.
+      const as = as_[index.get(clip.id)!];
+      if (hasError(clip)) {
+        // Read against the sentence meant, a clip with an error must still be marked wrong.
+        const right = as && (withPhrases ? readRight(as, clip.reference!) : judgedRight(as, clip.reference!));
+        if (as && !right) kept++;
+        else if (as) corrected.push(clip.id);
+        if (withPhrases) continue;
+      } else if (as && judgedRight(as, clip.said)) accepted++;
       words += said.length;
       errors += heard ? wordErrors(said, heard) : said.length;
       if (heard && heard.join(" ") === said.join(" ")) verbatim++;
-      // A clip not heard is marked neither way: it counts against the route.
-      const as = heardAs[index.get(clip.id)!];
-      if (hasError(clip)) {
-        if (as && !judgedRight(as, clip.reference!)) kept++;
-        else if (as) corrected.push(clip.id);
-      } else if (as && judgedRight(as, clip.said)) accepted++;
     }
-    const share = verbatim / part.length;
     const errorClips = part.filter(hasError).length;
     const rightClips = part.length - errorClips;
+    const share = verbatim / (withPhrases ? rightClips || 1 : part.length);
     const keptShare = errorClips ? kept / errorClips : 0;
     const acceptedShare = rightClips ? accepted / rightClips : 0;
     const wer = words ? errors / words : 0;
@@ -267,12 +299,13 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
             minClips,
           )
         : undefined;
-    const judged = criterion.startsWith("stt-verbatim:");
+    const verbatimRun = judged(criterion);
+    // With phrases, a set that holds errors must also show that the phrases do not hide them.
     const passed = agreed
       ? agreed.passed
-      : judged
+      : verbatimRun
         ? errorClips >= minClips && rightClips >= minClips && keptShare >= MIN_KEPT && acceptedShare >= MIN_KEPT
-        : part.length >= minClips && wer <= MAX_WER;
+        : rightClips >= minClips && wer <= MAX_WER && (errorClips === 0 || keptShare >= MIN_KEPT);
     // A speech calibration stores, as kappa, what it measured on a scale where more is better (the checker's agreement
     // with people, the lesser of the shares kept and accepted, or one less the word error rate), and as humanKappa the bar.
     await recordCalibration(db, {
@@ -280,8 +313,8 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       providerId: p.id,
       model: run.model,
       promptVersion: "",
-      kappa: agreed ? agreed.kappa : judged ? Math.min(keptShare, acceptedShare) : 1 - wer,
-      humanKappa: agreed ? agreed.humanKappa : judged ? MIN_KEPT : 1 - MAX_WER,
+      kappa: agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
+      humanKappa: agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
       passed,
       at,
     });
@@ -291,7 +324,8 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       people: part.filter((c) => c.source === "person").length,
       verbatim: share,
       wordErrorRate: wer,
-      ...(judged && { kept: keptShare, accepted: acceptedShare }),
+      ...(verbatimRun && { kept: keptShare, accepted: acceptedShare }),
+      ...(withPhrases && errorClips > 0 && { kept: keptShare }),
       corrected,
       ...(agreed && { agreement: agreed }),
       failed: failed.filter((f) => part.some((c) => c.id === f.id)),
@@ -304,7 +338,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
   const right = clips.filter((c) => !hasError(c));
   const wrong = clips.filter(hasError);
   const out: SpeechReport[] = [];
-  if (right.length) out.push(await measure(`stt:${run.language}`, right));
+  if (right.length) out.push(await measure(`stt:${run.language}`, clips));
   if (wrong.length) out.push(await measure(`stt-verbatim:${run.language}`, clips));
   return out;
 }
@@ -319,7 +353,7 @@ export function renderSpeechReport(r: SpeechReport, route: { providerName: strin
     r.criterion.startsWith("stt-verbatim:")
       ? `Clips with an error and correct clips, checked as heard against the sentence meant; passed when at least ${(MIN_KEPT * 100).toFixed(0)}% of those with an error are still marked wrong and ${(MIN_KEPT * 100).toFixed(0)}% of the correct ones right.`
       : r.criterion.startsWith("stt:")
-        ? `Clips said correctly, passed when at most ${(MAX_WER * 100).toFixed(0)}% of the words are heard wrong.`
+        ? `Clips heard with the sentence meant as phrases, as repeating and reading aloud hear them; passed when at most ${(MAX_WER * 100).toFixed(0)}% of the words of the correct ones are heard wrong and, when the set holds errors, at least ${(MIN_KEPT * 100).toFixed(0)}% of those, read against the sentence meant, are still marked wrong.`
         : "Clips rated by two people, passed when the checker agrees with them as they agree with each other.",
     "",
     "| Clips | By people | Word for word | Word error rate | Passed |",
@@ -328,7 +362,9 @@ export function renderSpeechReport(r: SpeechReport, route: { providerName: strin
     "",
     ...(r.kept !== undefined && r.accepted !== undefined
       ? [`Errors still marked wrong: ${(r.kept * 100).toFixed(1)}%. Correct sentences marked right: ${(r.accepted * 100).toFixed(1)}%.`, ""]
-      : []),
+      : r.kept !== undefined
+        ? [`Errors read against the sentence meant and still marked wrong: ${(r.kept * 100).toFixed(1)}%.`, ""]
+        : []),
     `${r.seconds.toFixed(0)} s of audio in the run, cost ${r.cost.toFixed(4)}.`,
   ];
   if (r.people < r.clips)

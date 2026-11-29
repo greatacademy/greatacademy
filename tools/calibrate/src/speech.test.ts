@@ -55,7 +55,8 @@ describe("speech sets", () => {
 });
 
 describe("runSpeechCalibration", () => {
-  const stt = (clips: SpeechClip[], text: (said: string) => string) =>
+  // text is what the fake hears in a clip, alone or, guided, with the sentence meant as phrases, as reading hears it.
+  const stt = (clips: SpeechClip[], text: (said: string, guided: boolean) => string) =>
     runSpeechCalibration(
       db,
       {
@@ -73,8 +74,14 @@ describe("runSpeechCalibration", () => {
         concurrency: 1,
         hear: (config) => {
           expect(config.apiKey).toBe("key");
+          // Each clip is heard alone, then with phrases.
           let i = 0;
-          return fakeSpeech(() => ({ text: text(clips[i++]!.said), confidence: 0.9, seconds: 1 }));
+          let last = clips[0]!;
+          return fakeSpeech((request) => {
+            if (!request.phrases) last = clips[i++]!;
+            else expect(request.phrases[0]).toBe(last.reference ?? last.said);
+            return { text: text(last.said, !!request.phrases), confidence: 0.9, seconds: 1 };
+          });
         },
       },
       AT,
@@ -92,19 +99,19 @@ describe("runSpeechCalibration", () => {
     const clips = [...Array.from({ length: 10 }, (_, i) => clip(i)), ...Array.from({ length: 10 }, (_, i) => right(i))];
     const reports = await stt(clips, (said) => said);
     expect(reports.map((r) => r.criterion)).toEqual(["stt:en-US", "stt-verbatim:en-US"]);
-    expect(reports[0]).toMatchObject({ clips: 10, wordErrorRate: 0, passed: true });
+    expect(reports[0]).toMatchObject({ clips: 20, wordErrorRate: 0, kept: 1, passed: true });
     expect(reports[1]).toMatchObject({ clips: 20, verbatim: 1, kept: 1, accepted: 1, passed: true, corrected: [] });
     expect(await passed("stt:en-US")).toBe(true);
     expect(await passed("stt-verbatim:en-US")).toBe(true);
     const calls = await db.select().from(schema.aiCall);
-    expect(calls).toHaveLength(20);
+    expect(calls).toHaveLength(40);
     expect(calls[0]).toMatchObject({ use: "calibration", inputTokens: 1, ok: true });
     expect(renderSpeechReport(reports[1]!, { providerName: "Speech", model: "default" })).toContain("20 clips are synthetic");
   });
 
-  it("passes for repeating and reading, not for answering, speech-to-text that corrects errors", async () => {
+  it("passes for repeating and reading, not for answering, speech-to-text that corrects errors heard alone", async () => {
     const clips = [...Array.from({ length: 10 }, (_, i) => clip(i)), ...Array.from({ length: 10 }, (_, i) => right(i))];
-    const [plain, verbatim] = await stt(clips, correct);
+    const [plain, verbatim] = await stt(clips, (said, guided) => (guided ? said : correct(said)));
     expect(plain).toMatchObject({ passed: true, wordErrorRate: 0 });
     expect(verbatim!.passed).toBe(false);
     expect(verbatim!.corrected).toHaveLength(10);
@@ -112,6 +119,18 @@ describe("runSpeechCalibration", () => {
     expect(verbatim!.wordErrorRate).toBeCloseTo(1 / 12);
     expect(await passed("stt:en-US")).toBe(true);
     expect(await passed("stt-verbatim:en-US")).toBe(false);
+  });
+
+  it("fails for repeating and reading speech-to-text whose phrases hide a word read wrong", async () => {
+    const clips = [...Array.from({ length: 10 }, (_, i) => clip(i)), ...Array.from({ length: 10 }, (_, i) => right(i))];
+    const [plain, verbatim] = await stt(clips, (said, guided) => (guided ? correct(said) : said));
+    expect(plain).toMatchObject({ criterion: "stt:en-US", wordErrorRate: 0, kept: 0, passed: false });
+    expect(plain!.corrected).toHaveLength(10);
+    expect(verbatim!.passed).toBe(true);
+    expect(await passed("stt:en-US")).toBe(false);
+    expect(renderSpeechReport(plain!, { providerName: "Speech", model: "default" })).toContain(
+      "Errors read against the sentence meant and still marked wrong: 0.0%.",
+    );
   });
 
   it("counts an error heard as another error as kept: the answer is still marked wrong", async () => {
