@@ -1,4 +1,5 @@
 import { encryptSecret } from "@ga/api";
+import { referencePhrases } from "@ga/content";
 import { calibrationPassed, createProvider, type Db, schema, setPrice } from "@ga/db";
 import { createTestDb } from "@ga/db/testing";
 import { fakeSpeech, writeWav } from "@ga/judge";
@@ -78,9 +79,9 @@ describe("runSpeechCalibration", () => {
           let i = 0;
           let last = clips[0]!;
           return fakeSpeech((request) => {
-            if (!request.phrases) last = clips[i++]!;
-            else expect(request.phrases[0]).toBe(last.reference ?? last.said);
-            return { text: text(last.said, !!request.phrases), confidence: 0.9, seconds: 1 };
+            if (request.phrases === undefined) last = clips[i++]!;
+            else expect(request.phrases).toEqual(referencePhrases(last.reference ?? last.said));
+            return { text: text(last.said, request.phrases !== undefined), confidence: 0.9, seconds: 1 };
           });
         },
       },

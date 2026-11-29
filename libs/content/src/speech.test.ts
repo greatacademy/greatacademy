@@ -1,6 +1,15 @@
 import { describe, expect, it } from "vitest";
 
-import { type Heard, heardInOrder, heardResponse, parseHeard, speechChecker, spokenWords, wordsPerMinute } from "./speech.ts";
+import {
+  type Heard,
+  heardInOrder,
+  heardResponse,
+  parseHeard,
+  referencePhrases,
+  speechChecker,
+  spokenWords,
+  wordsPerMinute,
+} from "./speech.ts";
 
 const heard = (text: string, more: Partial<Heard> = {}) => heardResponse({ text, confidence: 0.9, seconds: 2, ...more });
 
@@ -140,5 +149,15 @@ describe("speechChecker", () => {
 
   it("measures words per minute of the reference", () => {
     expect(wordsPerMinute("one two three four", { text: "one two three four", confidence: 1, seconds: 2 })).toBe(120);
+  });
+});
+
+describe("referencePhrases", () => {
+  it("gives only names and compounds, never the text or its other words", () => {
+    expect(referencePhrases("“Tomas met Ms. Lee at the ice-cream shop,” I said.")).toEqual(["Ms", "Lee", "ice-cream"]);
+    expect(referencePhrases("I bought a new hat.")).toEqual([]);
+    // A sentence's first word is a name only where the text also capitalizes it elsewhere.
+    expect(referencePhrases("He saw Tom. Tom waved.")).toEqual(["Tom"]);
+    expect(referencePhrases("Tom goes to school.")).toEqual([]);
   });
 });

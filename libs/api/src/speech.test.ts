@@ -193,9 +193,10 @@ describe("speaking", () => {
     const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio: second });
     expect(res.feedback).toMatchObject({ correct: true, heard: "Sheep." });
     expect(sent[0]).toMatchObject({ language: "en-US", seconds: 1 });
-    // Only transcribed, the text to repeat is given as phrases to expect, so that it is written as the text spells it.
+    // Only transcribed, a text to repeat with no names or compounds is heard with no phrases, which would hide a word
+    // said wrong.
     expect(sent[0]?.reference).toBeUndefined();
-    expect(sent[0]?.phrases).toEqual(["sheep"]);
+    expect(sent[0]?.phrases).toBeUndefined();
     const [call] = await db.select().from(schema.aiCall);
     expect(call).toMatchObject({ use: "speech", inputTokens: 1, ok: true, outcome: "right" });
     expect(call?.cost).toBeCloseTo(277.78 / 1e6);

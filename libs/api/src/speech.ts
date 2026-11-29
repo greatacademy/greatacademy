@@ -74,7 +74,8 @@ const RECORD_FAILED = t("We could not hear that just now. Please try again.", "å
  * goes to the route allowed to hear this learner (one that assesses
  * pronunciation when there is a text to repeat or read and such a route
  * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; a text to repeat or read
- * that is not assessed goes with it as phrases, so that the service hears its words as written; writing said aloud is
+ * that is not assessed sends its names and compounds with it as phrases, so that the service writes them as the text
+ * does; writing said aloud is
  * heard the same way, and what was heard is the text to judge. The call is recorded with its seconds and
  * cost. A recording too short, not understood, or not heard by the service asks
  * for another and counts nothing, as does one heard with low confidence that would be wrong: below MIN_CONFIDENCE always,
@@ -133,13 +134,15 @@ export async function hearRecording(
   let heard: Heard;
   try {
     const provider = (deps.hear ?? speechProvider)(config);
-    // A text to repeat or read is assessed against, or else given as phrases to expect, so that its names and
-    // spellings are written as it writes them; a sentence of the learner's own is heard as said.
+    // A text to repeat or read is assessed against, or else its names and compounds are given as phrases to expect,
+    // so that they are written as it writes them; a sentence of the learner's own is heard as said.
+    const phrases = reference && !assessing ? referencePhrases(reference) : [];
     heard = await provider.hear({
       wav: audio,
       language: spec.language,
       seconds,
-      ...(reference && (assessing ? { reference } : { phrases: referencePhrases(reference) })),
+      ...(reference && assessing && { reference }),
+      ...(phrases.length > 0 && { phrases }),
     });
   } catch (e) {
     if (!(e instanceof SpeechFailed)) throw e;

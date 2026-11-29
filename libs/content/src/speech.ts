@@ -201,22 +201,25 @@ export function spokenWords(text: string): string[] {
 const MAX_PHRASES = 200;
 
 /**
- * referencePhrases are what a speech service is told to expect in a recording of a text repeated or read: the text
- * itself, without quotation marks, and each of its words as written, names with their capitals, so that the service
- * writes a word as the text spells it, Tomas and not Thomas.
+ * referencePhrases are what a speech service is told to expect in a recording of a text repeated or read: only the
+ * words it might spell another way, names with their capitals and compounds with their hyphens, so that it writes
+ * Tomas and not Thomas. Never the text itself or its other words: given those, a service hears a word read wrong as the
+ * word meant ("I buyed" as "I bought"), which calibration measured on a third of sentences with an error. A word that
+ * opens a sentence counts as a name only where the text capitalizes it elsewhere too, since phrases also send a
+ * recording to a service that smooths grammar more.
  */
 export function referencePhrases(reference: string): string[] {
-  const whole = reference
+  const tokens = reference
     .normalize("NFKC")
     .replace(/[‘’]/gu, "'")
-    .replace(/["“”«»()[\]{}]/gu, " ")
-    .replace(/\s+/gu, " ")
-    .trim();
-  const words = whole
-    .split(/[\s—–]+/u)
-    .map((w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""))
-    .filter((w) => /\p{L}/u.test(w));
-  return [...new Set([whole, ...words])].filter(Boolean).slice(0, MAX_PHRASES);
+    .split(/[\s—–"“”«»()[\]{}]+/u)
+    .filter(Boolean);
+  const bare = (w: string) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+  // Words capitalized where no sentence opens: names, whatever the text writes at a sentence's start.
+  const ends = (w: string) => /[.!?:]$/u.test(w) && !/^(Mr|Mrs|Ms|Dr|St|Mt)\.$/u.test(w);
+  const inside = new Set(tokens.filter((_, i) => i > 0 && !ends(tokens[i - 1]!)).map(bare));
+  const words = tokens.map(bare).filter((w) => /\p{L}/u.test(w) && w !== "I" && (w.includes("-") || (/\p{Lu}/u.test(w) && inside.has(w))));
+  return [...new Set(words)].slice(0, MAX_PHRASES);
 }
 
 /** heardInOrder is how many words of a reference were heard, in order: the longest common subsequence. */

@@ -15,6 +15,9 @@ export const MIN_CLIPS = 200;
  */
 export const MIN_KEPT = 0.95;
 
+/** RETRIED are the failures of a speech service that a calibration tries again, after a wait. */
+const RETRIED = new Set(["status-429", "status-401"]);
+
 /**
  * MIN_CAUGHT is the share of clips read with one sound changed that a pronunciation route, at the checker's low bar,
  * must mark wrong (*starting*): below MIN_KEPT, since rejecting an accented learner who was right matters more than
@@ -235,7 +238,8 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
               ...(phrases && { phrases }),
             });
           } catch (e) {
-            if (!(e instanceof SpeechFailed && e.reason === "status-429") || k === TRIES) throw e;
+            // Azure answers a busy key with 429 and, now and then, 401; both pass, and a wrong key fails every try.
+            if (!(e instanceof SpeechFailed && RETRIED.has(e.reason)) || k === TRIES) throw e;
             await wait(1000 * 2 ** k);
           }
         }
