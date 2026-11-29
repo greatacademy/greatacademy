@@ -48,7 +48,8 @@ describe("speechChecker", () => {
     expect(speechChecker.check(repeat, heard("Sheep.")).correct).toBe(true);
     const wrong = speechChecker.check(repeat, heard("Ship."));
     expect(wrong.correct).toBe(false);
-    expect(wrong.feedback?.en).toBe("Listen again for: sheep.");
+    expect(wrong.feedback?.en).toBe("We heard “Ship”. Listen again for: sheep.");
+    expect(wrong.feedback?.["zh-CN"]).toBe("我们听到的是“Ship”。再听一听这些词：sheep。");
   });
 
   it("asks an accent only to be understood: accuracy at the bar passes", () => {
@@ -96,6 +97,33 @@ describe("speechChecker", () => {
     const read = { mode: "read", reference: "On Monday morning I walk to school with my little sister." };
     expect(speechChecker.check(read, heard("on monday morning i walk to school with my little sister")).correct).toBe(true);
     expect(speechChecker.check(read, heard("on monday morning i walk to school with my sister")).correct).toBe(false);
+  });
+
+  it("compares words read aloud by how they sound, not how a service spells them", () => {
+    const read = (reference: string, said: string) => speechChecker.check({ mode: "read", reference }, heard(said)).correct;
+    // A compound written whole or apart.
+    expect(read("Tomas opened his lunch box and stared.", "Tomas opened his lunchbox and stared.")).toBe(true);
+    expect(read("Everyone sat on the grass.", "every one sat on the grass")).toBe(true);
+    // A name spelled another way.
+    expect(read("At noon on Monday, Tomas opened his lunch box.", "At noon on Monday, Thomas opened his lunch box.")).toBe(true);
+    // A final t run into a next word that begins with t.
+    expect(read("Pepper got to your sandwich first.", "Pepper go to your sandwich first.")).toBe(true);
+    // British and American spellings of the same word.
+    expect(read("The colour of the sky changed at the centre of town.", "the color of the sky changed at the center of town")).toBe(true);
+    expect(read("They travelled far.", "they traveled far")).toBe(true);
+  });
+
+  it("still marks a word read wrong as wrong", () => {
+    const read = (reference: string, said: string) => speechChecker.check({ mode: "read", reference }, heard(said)).correct;
+    expect(read("Pepper got to your sandwich first.", "Pepper got your sandwich first.")).toBe(false);
+    expect(read("She goes to school.", "She go to school.")).toBe(false);
+    expect(read("Tomas opened his lunch box and stared.", "Tomas opened his lunch box and stored.")).toBe(false);
+    expect(read("The ship sailed.", "The sheep sailed.")).toBe(false);
+    // A word that is not a name is not matched by its sound.
+    expect(read("The cat sat.", "The cut sat.")).toBe(false);
+    // A word heard that the text has is never rewritten.
+    expect(read("I want to go and got to go.", "I want to go and go to go.")).toBe(false);
+    expect(speechChecker.check({ mode: "repeat", reference: "sheep" }, heard("Ship.")).correct).toBe(false);
   });
 
   it("takes a sentence to say word for word, in either form of a contraction", () => {

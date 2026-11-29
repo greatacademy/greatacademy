@@ -55,6 +55,15 @@ export interface SpeechExpected {
 /** MIN_CONFIDENCE is the confidence below which a recording that would be wrong is asked again and counts nothing (*starting*). */
 export const MIN_CONFIDENCE = 0.5;
 
+/**
+ * RECHECK_CONFIDENCE is the confidence below which a recording that would be wrong is asked again, up to MAX_UNCLEAR
+ * times for a question, before it counts (*starting*): a service unsure of what it heard is often wrong about it.
+ */
+export const RECHECK_CONFIDENCE = 0.75;
+
+/** MAX_UNCLEAR is how many times a question asks again for a recording heard with less than RECHECK_CONFIDENCE (*starting*). */
+export const MAX_UNCLEAR = 2;
+
 /** MIN_ACCURACY is the pronunciation accuracy a word or text needs when assessed (*starting*): low enough that an accent that is understood passes. */
 export const MIN_ACCURACY = 60;
 
@@ -188,6 +197,28 @@ export function spokenWords(text: string): string[] {
     .flatMap((w) => numberWords(w).split(" "));
 }
 
+/** MAX_PHRASES is the most phrases a recording is heard with. */
+const MAX_PHRASES = 200;
+
+/**
+ * referencePhrases are what a speech service is told to expect in a recording of a text repeated or read: the text
+ * itself, without quotation marks, and each of its words as written, names with their capitals, so that the service
+ * writes a word as the text spells it, Tomas and not Thomas.
+ */
+export function referencePhrases(reference: string): string[] {
+  const whole = reference
+    .normalize("NFKC")
+    .replace(/[‘’]/gu, "'")
+    .replace(/["“”«»()[\]{}]/gu, " ")
+    .replace(/\s+/gu, " ")
+    .trim();
+  const words = whole
+    .split(/[\s—–]+/u)
+    .map((w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""))
+    .filter((w) => /\p{L}/u.test(w));
+  return [...new Set([whole, ...words])].filter(Boolean).slice(0, MAX_PHRASES);
+}
+
 /** heardInOrder is how many words of a reference were heard, in order: the longest common subsequence. */
 export function heardInOrder(reference: readonly string[], heard: readonly string[]): number {
   let row = new Array<number>(heard.length + 1).fill(0);
@@ -197,6 +228,84 @@ export function heardInOrder(reference: readonly string[], heard: readonly strin
     row = next;
   }
   return row[heard.length]!;
+}
+
+/** BRITISH are endings spelled two ways that sound the same, British first, as a speech service may write either. */
+const BRITISH: readonly (readonly [RegExp, string])[] = [
+  [/our(s|ed|ing|ite|ites|able)?$/u, "or$1"],
+  [/tre(s|d)?$/u, "ter$1"],
+  [/is(e|es|ed|ing|ation|ations)$/u, "iz$1"],
+  [/ys(e|es|ed|ing)$/u, "yz$1"],
+  [/ogue(s)?$/u, "og$1"],
+  [/ll(ed|ing|er|ers)$/u, "l$1"],
+];
+
+/** spelling is a word with the endings that sound the same written one way: colour and color, travelled and traveled. */
+function spelling(word: string): string {
+  let w = word;
+  for (const [re, by] of BRITISH) w = w.replace(re, by);
+  return w;
+}
+
+/** nameSound is a loose key of a name by its sound, so that Tomas and Thomas, or Katherine and Catherine, are one. */
+const nameSound = (name: string) =>
+  name
+    .replace(/ph/gu, "f")
+    .replace(/c(?=[aou])|ck|q/gu, "k")
+    .replace(/(?<=.)h/gu, "")
+    .replace(/(.)\1+/gu, "$1")
+    .replace(/[aeiouy]+/gu, "a");
+
+/** namesOf are the names of a text: its words with a capital that do not begin a sentence, in lower case. */
+function namesOf(text: string): Set<string> {
+  const names = new Set<string>();
+  const tokens = text.normalize("NFKC").split(/\s+/u);
+  tokens.forEach((raw, i) => {
+    const word = raw.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, "");
+    const begins = i === 0 || /[.!?:]["”’)]*$/u.test(tokens[i - 1]!);
+    if (!begins && word !== "I" && /^\p{Lu}\p{Ll}+$/u.test(word)) names.add(word.toLowerCase());
+  });
+  return names;
+}
+
+/**
+ * asWritten rewrites what was heard where it sounds the same as the text but is written another way, so that the words
+ * are compared by how they sound: a compound written whole or apart (lunchbox, lunch box), an ending spelled the British
+ * or the American way, a name spelled another way (Thomas for Tomas), and a final t or d run into a next word that
+ * begins with t or d, as in "got to" heard as "go to". A word heard that the text has is kept as it is, so a word read
+ * wrong is never turned into a right one.
+ */
+export function asWritten(reference: string, heard: readonly string[]): string[] {
+  const ref = spokenWords(reference);
+  const has = new Set(ref);
+  const names = namesOf(reference);
+  const out: string[] = [];
+  for (let j = 0; j < heard.length; j++) {
+    const h = heard[j]!;
+    if (has.has(h)) {
+      out.push(h);
+      continue;
+    }
+    const next = heard[j + 1];
+    const split = ref.findIndex((r, i) => i + 1 < ref.length && r + ref[i + 1] === h);
+    if (split >= 0) {
+      out.push(ref[split]!, ref[split + 1]!);
+      continue;
+    }
+    if (next !== undefined && !has.has(next) && has.has(h + next)) {
+      out.push(h + next);
+      j++;
+      continue;
+    }
+    const same = ref.find(
+      (r, i) =>
+        spelling(r) === spelling(h) ||
+        (names.has(r) && nameSound(r) === nameSound(h)) ||
+        ((r === `${h}t` || r === `${h}d`) && /^(?:t|d)/u.test(ref[i + 1] ?? "")),
+    );
+    out.push(same ?? h);
+  }
+  return out;
 }
 
 /** missedWords lists the words of a reference that were not heard in order, at most a few. */
@@ -235,7 +344,8 @@ function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
 /**
  * speechChecker judges what was heard in a recording; expected is
  * SpeechExpected. Repeating and reading aloud need the reference's words heard
- * in order (all of a short one, READ_SHARE of a longer one) and, when
+ * in order (all of a short one, READ_SHARE of a longer one), compared by how
+ * they sound where a service spells them otherwise (asWritten), and, when
  * pronunciation was assessed, an accuracy that an understood accent reaches;
  * saying a sentence needs one of the accepted sentences, word for word.
  */
@@ -247,18 +357,22 @@ export const speechChecker: Checker = {
     const heard = parseHeard(response);
     if (!heard) return { correct: false };
     const said = spokenWords(heard.lexical ?? heard.text);
+    // What was heard is said back, so that a learner can tell a word read wrong from a word not heard.
+    const quoted = heard.text.trim().replace(/[.!?。！？]+$/u, "");
+    const we = { en: `We heard “${quoted}”.`, zh: `我们听到的是“${quoted}”。` };
     if (e.mode === "say") {
       const ok = (e.accept ?? []).some((a) => spokenWords(a).join(" ") === said.join(" "));
-      return { correct: ok };
+      return ok ? { correct: true } : { correct: false, feedback: t(we.en, we.zh) };
     }
     const reference = spokenWords(e.reference ?? "");
-    const got = heardInOrder(reference, said);
+    const as = asWritten(e.reference ?? "", said);
+    const got = heardInOrder(reference, as);
     const need = reference.length <= 4 ? reference.length : Math.ceil(reference.length * READ_SHARE - 1e-9);
     if (got < need) {
-      const missed = missedWords(reference, said).join(", ");
+      const missed = missedWords(reference, as).join(", ");
       return {
         correct: false,
-        feedback: t(`Listen again for: ${missed}.`, `再听一听这些词：${missed}。`),
+        feedback: t(`${we.en} Listen again for: ${missed}.`, `${we.zh}再听一听这些词：${missed}。`),
       };
     }
     const bar = e.minAccuracy ?? MIN_ACCURACY;
@@ -278,7 +392,8 @@ export const speechChecker: Checker = {
 /** wordsPerMinute is how fast a text was read: the reference's words heard in order, per minute of speech. */
 export function wordsPerMinute(reference: string, heard: Heard): number {
   if (heard.seconds <= 0) return 0;
-  return Math.round((heardInOrder(spokenWords(reference), spokenWords(heard.lexical ?? heard.text)) * 60) / heard.seconds);
+  const said = asWritten(reference, spokenWords(heard.lexical ?? heard.text));
+  return Math.round((heardInOrder(spokenWords(reference), said) * 60) / heard.seconds);
 }
 
 /** speechExpected checks that a checker's data is a SpeechExpected, for the compiler. */
