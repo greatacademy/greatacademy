@@ -1,9 +1,12 @@
 import { createRng, type Problem, type Text } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
+import { knownCharacters, recognitionByGrade } from "./characters/index.ts";
+import { readingsOf } from "./characters/readings.ts";
 import { childTopicIds } from "./child.ts";
+import { levelData } from "./hsk/data.ts";
 import { chinese } from "./index.ts";
-import { glossCourses, reachCourses, taughtBy } from "./reach.ts";
+import { glossCourses, reachCourses, readRun, spokenReadings, taughtBy } from "./reach.ts";
 
 const HAN = /\p{Script=Han}/gu;
 const SEEDS = 3;
@@ -21,6 +24,12 @@ describe("within the learner's reach", () => {
   const defs = new Map(chinese.topics.map((t) => [t.id, t]));
   const taught = taughtBy(chinese.topics);
   const reached = topicsOf(reachCourses(chinese.courses).map((c) => c.id));
+
+  it("counts the characters of the grades before as taught from a grade's first set on", () => {
+    const first = recognitionByGrade.find((g) => g.grade === 1)?.batches[0]?.entries[0]?.char ?? "";
+    expect(taught("recognizing-characters-2-01").has(first)).toBe(true);
+    expect(taught("recognizing-characters-2-17").has("是")).toBe(true);
+  });
 
   it("covers the levels and the HSK courses", () => {
     expect(reachCourses(chinese.courses).map((c) => c.id)).toContain("chinese-level-1");
@@ -82,4 +91,36 @@ describe("within the learner's reach", () => {
     expect(glosses).toBeGreaterThan(1000);
     expect(leaks).toEqual([]);
   }, 900_000);
+
+  it("reads each word of the subject's own sentences as written, every syllable one its character has", () => {
+    const toneless = (r: string) => r.normalize("NFD").replace(/\p{M}/gu, "").replace(/ü/gu, "v");
+    const readings = new Map<string, Set<string>>();
+    const add = (c: string, r: string | undefined) => {
+      if (r) readings.set(c, (readings.get(c) ?? new Set()).add(r.normalize("NFC")));
+    };
+    for (const l of levelData) {
+      for (const c of l.characters.flat()) add(c.char, c.reading);
+      for (const w of l.words.flat())
+        [...w.word].forEach((c, i) => {
+          add(c, w.syllables[i]);
+        });
+    }
+    for (const [char, e] of knownCharacters) {
+      add(char, e.reading);
+      for (const w of e.words) add(char, w.reading);
+    }
+    for (const [char, rs] of readingsOf) for (const r of rs) add(char, r);
+    const unknown: string[] = [];
+    for (const [word, syllables] of spokenReadings) {
+      expect(readRun(word)).toEqual(syllables);
+      [...word].forEach((c, i) => {
+        const s = syllables[i]!.normalize("NFC");
+        const has = readings.get(c) ?? new Set();
+        // A syllable in the neutral tone is one of the character's readings without its tone mark.
+        if (!has.has(s) && ![...has].some((r) => toneless(r) === s)) unknown.push(`${word}: ${c} ${s}`);
+      });
+    }
+    expect(unknown).toEqual([]);
+    expect(readRun("去掉调号")).toEqual(["qù", "diào", "diào", "hào"]);
+  });
 });

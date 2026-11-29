@@ -55,6 +55,13 @@ const ownWords: ReadonlyMap<string, ReadonlySet<string>> = (() => {
   return out;
 })();
 
+/** earlierGrades are the characters of the native grades before the one whose recognition topic an id names. */
+function earlierGrades(id: string): readonly string[] {
+  const grade = Number(/^recognizing-characters-(\d+)-/u.exec(id)?.[1]);
+  if (!grade) return [];
+  return recognitionByGrade.filter((g) => g.grade < grade).flatMap((g) => g.batches.flatMap((b) => b.entries.map((e) => e.char)));
+}
+
 /** taughtBy gives the characters taught by a topic and every topic before it in the graph. */
 export function taughtBy(topics: readonly TopicDef[]): (id: string) => ReadonlySet<string> {
   const defs = new Map(topics.map((t) => [t.id, t]));
@@ -65,6 +72,8 @@ export function taughtBy(topics: readonly TopicDef[]): (id: string) => ReadonlyS
     const out = new Set(ownCharacters.get(id) ?? []);
     memo.set(id, out);
     for (const p of defs.get(id)?.prerequisites ?? []) for (const c of of(p)) out.add(c);
+    // A grade's first set of characters builds on every set of the grades before it, which a child has learned.
+    for (const c of earlierGrades(id)) out.add(c);
     return out;
   };
   return of;
@@ -100,13 +109,113 @@ const inWords: ReadonlyMap<string, ReadonlyMap<string, string>> = (() => {
   return out;
 })();
 
+/**
+ * SPOKEN are the readings of words and phrases of this subject's own sentences in which a character is read otherwise
+ * than alone, where neither the levels nor the native grades teach the word: 调号 is diào hào, not tiáo hào.
+ */
+const SPOKEN: readonly (readonly [words: string, syllables: string])[] = [
+  ["调号", "diào hào"],
+  ["调子", "diào zi"],
+  ["原调", "yuán diào"],
+  ["标调", "biāo diào"],
+  ["带调", "dài diào"],
+  ["什么调", "shén me diào"],
+  ["数一数", "shǔ yi shǔ"],
+  ["边数", "biān shǔ"],
+  ["数笔画", "shǔ bǐ huà"],
+  ["漏数", "lòu shǔ"],
+  ["数到", "shǔ dào"],
+  ["数出", "shǔ chū"],
+  ["数清", "shǔ qīng"],
+  ["自己数", "zì jǐ shǔ"],
+  ["数除去", "shǔ chú qù"],
+  ["还原", "huán yuán"],
+  ["还回来", "huán huí lái"],
+  ["还给他", "huán gěi tā"],
+  ["还给您", "huán gěi nín"],
+  ["应人", "yìng rén"],
+  ["对应", "duì yìng"],
+  ["回应", "huí yìng"],
+  ["相应", "xiāng yìng"],
+  ["两只", "liǎng zhī"],
+  ["只小猫", "zhī xiǎo māo"],
+  ["只小羊", "zhī xiǎo yáng"],
+  ["只小鸟", "zhī xiǎo niǎo"],
+  ["只黄鹂", "zhī huáng lí"],
+  ["长得", "zhǎng de"],
+  ["长出", "zhǎng chū"],
+  ["长高", "zhǎng gāo"],
+  ["长满", "zhǎng mǎn"],
+  ["草长", "cǎo zhǎng"],
+  ["一行", "yì háng"],
+  ["每一行", "měi yì háng"],
+  ["春种", "chūn zhòng"],
+  ["种出", "zhòng chū"],
+  ["种下", "zhòng xià"],
+  ["种了", "zhòng le"],
+  ["种的", "zhòng de"],
+  ["种在", "zhòng zài"],
+  ["种一棵", "zhòng yì kē"],
+  ["种好", "zhòng hǎo"],
+  ["种小树", "zhòng xiǎo shù"],
+  ["得当", "dé dàng"],
+  ["当成", "dàng chéng"],
+  ["当天", "dàng tiān"],
+  ["当鼻子", "dàng bí zi"],
+  ["不尽", "bú jìn"],
+  ["山尽", "shān jìn"],
+  ["拼尽", "pīn jìn"],
+  ["背着", "bēi zhe"],
+  ["背起", "bēi qǐ"],
+  ["背书包", "bēi shū bāo"],
+  ["别扭", "biè niu"],
+  ["不觉", "bù jué"],
+  ["不知不觉", "bù zhī bù jué"],
+  ["相间", "xiāng jiàn"],
+  ["干什么", "gàn shén me"],
+  ["抢着干", "qiǎng zhe gàn"],
+  ["不干了", "bú gàn le"],
+  ["干了一天", "gàn le yì tiān"],
+  ["树干", "shù gàn"],
+  ["红冠", "hóng guān"],
+  ["空着", "kòng zhe"],
+  ["曲项", "qū xiàng"],
+  ["笼盖", "lǒng gài"],
+  ["倒映", "dào yìng"],
+  ["倒了", "dào le"],
+  ["倒的", "dào de"],
+  ["碰倒", "pèng dǎo"],
+  ["滑倒", "huá dǎo"],
+  ["斗笠", "dǒu lì"],
+  ["结满", "jiē mǎn"],
+  ["结出", "jiē chū"],
+  ["撒白纸", "sǎ bái zhǐ"],
+  ["教它", "jiāo tā"],
+  ["教你", "jiāo nǐ"],
+  ["教我", "jiāo wǒ"],
+  ["教小朋友", "jiāo xiǎo péng yǒu"],
+  ["太阳转", "tài yáng zhuàn"],
+  ["团团转", "tuán tuán zhuàn"],
+  ["不再转", "bú zài zhuàn"],
+  ["转了一圈", "zhuàn le yì quān"],
+  ["吹转", "chuī zhuàn"],
+  ["划了船", "huá le chuán"],
+  ["吐出", "tǔ chū"],
+  ["羊圈", "yáng juàn"],
+  ["慢咽", "màn yàn"],
+  ["贾岛", "jiǎ dǎo"],
+];
+
+/** spokenReadings are SPOKEN's syllables by word. */
+export const spokenReadings: ReadonlyMap<string, readonly string[]> = new Map(SPOKEN.map(([w, s]) => [w, s.split(" ")]));
+
 const MOST = 8;
-const isWord = (w: string): boolean => wordReadings.has(w) || inWords.has(w);
+const isWord = (w: string): boolean => spokenReadings.has(w) || wordReadings.has(w) || inWords.has(w);
 
 /** readRun gives the reading of each character of a run of characters: a word's where it stands in one, else its own. */
 export function readRun(run: string): readonly (string | undefined)[] {
   return longestWords(run, isWord, MOST).flatMap((w) => {
-    const syllables = wordReadings.get(w);
+    const syllables = spokenReadings.get(w) ?? wordReadings.get(w);
     if (syllables && syllables.length === [...w].length) return [...syllables];
     const within = inWords.get(w);
     return [...w].map((c) => within?.get(c) ?? charReadings.get(c));
