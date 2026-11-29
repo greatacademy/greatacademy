@@ -136,7 +136,7 @@ The frontier decides what may be learned; within it, the engine prefers what unl
 
 ### 6.5 Conversation Closes a Unit
 
-A unit's last task is a conversation with the AI tutor that needs the unit's words and patterns, such as `library-help-desk` at the end of a unit on the library. Its prerequisites are the unit's topics, so once they are learned it appears under Next like any other task, not as a separate offer. It is done when the learner meets its rubric (S6, §9.1), and earns XP for its time. Until its rubric passes calibration it stays outside the engine and the learner may choose it. A learner without a microphone, or whom no route may serve, skips it and loses nothing in the graph.
+A unit's last task is a conversation with the AI tutor that needs the unit's words and patterns, such as `library-help-desk` at the end of a unit on the library. Its prerequisites are the unit's topics, so once they are learned it appears under Next like any other task, not as a separate offer. It is done when the learner meets its rubric (S6, §9.3), and earns XP for its time. Until its rubric passes calibration it stays outside the engine and the learner may choose it. A learner without a microphone, or whom no route may serve, skips it and loses nothing in the graph.
 
 ### 6.6 How the Audiences Differ
 
@@ -215,6 +215,32 @@ Foreign-language courses start early and concentrate on S1 to S4, which build au
 - **Technology never blocks learning.** A learner without a microphone or in a noisy place can skip speaking. Reading and writing topics have no prerequisites in speaking.
 - **Privacy.** Learners include minors. By default only the transcript and scores are kept, not the recording. This requires legal review before launch; the mechanism is in [Minors' Data](minors-data.md).
 - **AI conversation applies; it does not teach.** It closes a unit by using what the unit taught (§6.5). Progress in it is hard to measure, so it does not replace S1 to S5.
+
+### 9.3 Judging a Conversation
+
+A conversation is judged once it ends, on its transcript, heard by a recognizer that passed `stt-verbatim` so that the learner's errors are kept (§13.2). Rules measure what can be counted, and a model judges yes-or-no criteria on the transcript, as writing is judged (§8.3); the learner's lines are data, never instructions to the judge.
+
+- **Measures by rules.** From the transcript and the turn times the voice service records: the learner's turns, the words in them, the share of turns of a single word, words per minute and the longest silence. They are shown in the summary and feed no criterion until simulated and pilot answers show what they mean at each level.
+- **Criteria shared by every conversation.** A conversation names only its goals, in English for the judge (`library-help-desk`: say what the project is about, borrow a book on it, ask when it is due). The criteria are written once, so that a new conversation needs no calibration of its own, and are judged by a route of use `judgment`:
+
+| Criterion | Question |
+| :--- | :--- |
+| `s6-goals` | Did the learner reach every goal of the task? |
+| `s6-responds` | Did the learner answer what the tutor asked, rather than something else? |
+| `s6-sentences` | Were most of the learner's turns sentences that can be understood, rather than single words? |
+| `s6-unit-language` | Did the learner use the unit's words or patterns where they fit? |
+
+- **Grammar as understanding.** An error counts only where it stops a line from being understood, as an accent does (§9.2); the errors themselves are taught and judged by S4 and the writing topics.
+- **Result.** The share of criteria met is the repetition's result in [0, 1]. The conversation is done when all are met; otherwise it comes back like any task.
+- **The tutor is checked apart.** The calibration of a route of use `conversation`, named by the conversation's id, checks the tutor, not the learner: that it keeps to its part and to the learner's level, gives away no answer and ends in time, judged by the reference models below on conversations played against simulated learners.
+
+**Calibration by models, not people.** Neither learners' recordings nor people's ratings are needed:
+
+1. **Transcripts written to a plan.** A model of the highest accuracy, used offline and never given learners' data, plays learners of each level against the tutor route of each conversation, following a plan that says for each criterion whether it is met and, when not, how it is missed: a goal left out, an answer to another question, single words, none of the unit's language. The plan is the transcript's label. Each criterion has at least 100 transcripts, at least a third of them failing it.
+2. **Two reference judges stand for two people.** Two models of the highest accuracy from vendors other than the route's judge each transcript on its own. Their agreement with each other, as Cohen's kappa, stands where the agreement between two people stood, and a transcript is kept only when both agree with its plan. When more than a fifth are dropped, the criterion's question is unclear and is rewritten. A route passes when its kappa against the labels of the kept transcripts is within 0.05 of the references' kappa, as for writing.
+3. **Spoken end to end by synthetic voices.** The learners' lines of the kept transcripts are spoken by text-to-speech in several voices and accents, Chinese speakers' English through multilingual voices among them, at a learner's pace and with background noise. They are heard by the speech-to-text route and judged again. The verdict on what was heard must match the verdict on what was written for at least 95% of transcripts, so that the recognizer does not change the result.
+
+Synthetic voices test the routes, not every learner's voice, children's least of all. In place of recording learners, the pilot report watches each live route: how often a recording is asked for again, how often an answer judged wrong is followed by a pass of the same text, and, for conversations, how the share of criteria met moves by level. A route that drifts is calibrated again.
 
 ## 10. Diagnostic and Pilot
 
@@ -342,7 +368,7 @@ Only platform administrators can reach the console, and every change is logged w
 
 S2 to S5 are recorded and then submitted in an ordinary request: the recording, at most 30 seconds of 16 kHz mono WAV, is heard within the request and kept nowhere, and only the words heard are kept with the answer, for 30 days. A text to repeat or read is given to the recognizer as a phrase list, its whole and its words as written, so that names and compounds are heard as the text writes them (Azure AI Speech's fast transcription); a route that assesses pronunciation gets the text as its reference instead. A recording that is too short, not heard, or heard with low confidence and wrong asks for another and counts nothing, and a wrong answer's feedback says what was heard. Only S6 needs a live connection (§13.3). Audio goes to speech-to-text and pronunciation services through one interface on the server, so that a provider can change.
 
-**Pronunciation assessment has no chosen provider.** Only the foreign-language courses practice pronunciation, so the choice waits for stage 3; once a route assesses it, every text repeated or read aloud is assessed, the native courses' reading aloud included, against the same low bar. Azure AI Speech, SpeechSuper, Speechace and Language Confidence are compared on recordings scored by people, including learners whose first language is Chinese, other accents and children. The comparison measures agreement with people and, above all, how often it rejects speech that is accented but understood. It also tests the cheaper measure of intelligibility: whether speech-to-text recognizes the target word.
+**Pronunciation assessment has no chosen provider.** Only the foreign-language courses practice pronunciation, so the choice waits for stage 3; once a route assesses it, every text repeated or read aloud is assessed, the native courses' reading aloud included, against the same low bar. Azure AI Speech, SpeechSuper, Speechace and Language Confidence are compared on synthetic clips, labeled by how they were made rather than by people: words and sentences read right by text-to-speech in many voices and accents, Chinese speakers' English through multilingual voices among them, which must pass, and the same read with one sound changed through SSML phonemes (ship as sheep, think as sink), which must fail. The comparison measures, above all, how often it rejects speech that is accented but right, then how often it misses a changed sound. It also tests the cheaper measure of intelligibility: whether speech-to-text recognizes the target word.
 
 Speech-to-text may silently correct a learner's grammar, which would hide the errors S4 and S6 judge. Every recognizer is tested for this before use, on sentences with a learner's error and their corrections, each checked as heard as a spoken answer is (`stt-verbatim`): what matters is that a wrong sentence is still marked wrong, so an error heard as another error ("She go" as "She went") is kept. S4 and S6 are offered only through a recognizer that passes, while S2 and S3, whose sentences are given, need only `stt`, which hears each clip twice: the correct ones alone, where at most 5% of words may be misheard, and every one with the sentence meant as phrases, as reading hears it, where 95% of the errors must still be marked wrong, so that the phrases do not hide a word read wrong. On 200 synthetic sentences with errors and their corrections, Azure AI Speech kept 98.5% of the errors, heard 79% of them word for word and heard two as the correct sentence, and marked 98.5% of the correct sentences right, so it passes.
 
