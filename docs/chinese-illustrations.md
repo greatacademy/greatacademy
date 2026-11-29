@@ -1,6 +1,6 @@
 # Chinese Illustrations
 
-> Instructions for the coding agent that generates the color illustrations of Chinese with its image tool: the four pictures of each story that the HSK 5 writing paper asks for, how to write each prompt, how to check each image and make its web file. [简体中文](chinese-illustrations.zh-CN.md).
+> Instructions for the coding agent that generates the color illustrations of Chinese with its image tool: the four pictures of each story that the HSK 5 writing paper asks for, and the pictures that help understanding (§8): one above each recited text, one beside each concrete word of the lower lists and one cover for each reading unit; how to write each prompt, how to check each image and make its web file. [简体中文](chinese-illustrations.zh-CN.md).
 
 ## 1. The Task
 
@@ -14,6 +14,8 @@ Work in this order:
 
 1. For each image of §7 that is not done, in the order listed: write its prompt (§2), generate it, review it (§5), and save it and make its web file (§6).
 2. When a batch is done, commit it (§6) and report to the user: the files made, the size of each, and any image you gave up on, with why.
+
+The sixteen stories are done. The rest of the work is the pictures that help understanding, which §8 to §12 describe: start at §8, using the style block of §3 and the review of §5 as those sections say. §4, §6 and §7 are for the stories only.
 
 ## 2. Writing a Prompt
 
@@ -263,3 +265,159 @@ Top right: dark clouds have come; rain begins to fall on the picnic and the fami
 Bottom left: the family runs through the rain towards the farmhouse, where the old couple wave them in from the doorway.
 Bottom right: inside the farmhouse, everyone sits around a wooden table drinking tea and laughing, rain still falling outside the window.
 ```
+
+## 8. Pictures That Help Understanding
+
+A learner alone has no teacher to show what a 柳 or a 驿站 is, or where a poem takes place. The courses therefore show three more kinds of picture, listed in `content/chinese/src/pictures.ts`:
+
+| Kind | Name | Shown |
+| :--- | :--- | :--- |
+| A recited poem or passage | `text-<topic>` | At the top of its whole text, as a textbook shows it (§9) |
+| A concrete word or character of a list in grades 1 and 2, the levels and the HSK | `word-<code points>`, such as `word-9c7c` for 鱼 | At the end of its line in every list of its topic (§10) |
+| A reading unit | `cover-<unit>` | Above each of its passages (§11) |
+
+The pictures are drawn in batches, in the order of the learners who most need them: grades 1 and 2, level 1 and HSK 1 come first (`PICTURE_BATCHES`). A picture belongs to the first batch that teaches its text or word, and a word shared by several courses has one picture. Content is shown without its picture until the picture exists, so a batch can be committed in parts.
+
+Work in this order:
+
+1. From the root of the repository, print the next twenty pictures to draw:
+
+   ```bash
+   mise exec -- node content/chinese/scripts/pictures.ts --limit 20
+   ```
+
+   The command prints each picture with its name, its kind and what its content says:
+   - for a text, its title, its lines and the meaning of each line;
+   - for a word, the word and its meaning;
+   - for a unit, its title and the beginning of each passage.
+
+   Add `--kind text`, `--kind word` or `--kind cover` to print one kind only.
+2. For each picture:
+   - write its prompt (§9, §10 or §11);
+   - generate it;
+   - review it against §5, leaving out its points on panels, and against the points of its kind;
+   - make its web files (§12).
+
+   A word that names nothing to draw goes into `notDrawn` instead (§10).
+3. When twenty are done:
+   - add their names to `illustrations` (§12);
+   - format and run the tests of `content/chinese` from the root of the repository, and fix anything they report:
+
+     ```bash
+     mise exec -- pnpm biome check --write content/chinese/src
+     VITEST_MAX_WORKERS=2 mise exec -- pnpm nx run content-chinese:test
+     ```
+
+   - commit;
+   - print the next twenty.
+
+   When the command prints that none are left in a batch, raise `finishedBatches` in `content/chinese/src/pictures-data.ts` by one. A test then checks that every picture of that batch exists.
+4. After each batch, report to the user:
+   - the files made;
+   - the words not drawn;
+   - any picture you gave up on, and why.
+
+The image tool keeps no memory between calls, so every prompt is complete in itself. As §2 says, pass the first picture of each kind that passed review as a reference image with every later one.
+
+## 9. Texts and Poems
+
+A prompt joins three parts, in this order:
+
+1. The style block of §3, with its first sentence replaced by one of these:
+   - for a classical text, any written before 1912: *Picture-book illustration of a classical Chinese poem or passage, set in the dynasty its author lived in.*
+   - for a modern text: *Picture-book illustration of a modern Chinese text.*
+2. The block below.
+3. The scene you write from what the command prints.
+
+```text
+One landscape image, 3:2, of one scene that the text describes, as the illustration above it in a textbook. Show only what the text says: its place, its season and time of day, its weather and the people, animals and things it names, doing what it says. Where the text is classical, every building, boat, piece of clothing and object belongs to its dynasty, and nothing of today appears. Leave out anything the text does not mention.
+```
+
+Write the scene in English, in two to four sentences, from the lines and their meanings:
+
+- Choose the moment that holds most of the text. For 古朗月行, that is the moon, taken for a white jade plate, in the night sky above a child.
+- Name only what the lines name. Where the lines only suggest something, such as a mood, show it through the light and the colors, not by adding people or things.
+- When a poet speaks of himself, draw a man of his dynasty seen from behind or from afar, never a portrait.
+
+Review the picture against §5, and also check:
+
+- It shows nothing the text does not say: no extra people, animals, buildings or boats.
+- A classical scene has nothing of today. Its clothes and buildings belong to the right dynasty, not to another or to a costume drama.
+- It has the text's season, time of day and weather.
+
+## 10. Words
+
+A picture of a word shows the thing the word names, so that a learner knows a 柳 at a glance.
+
+Draw a word only if a picture can show it plainly:
+
+- an animal, a plant, a thing, a food or a place;
+- a part of the body;
+- a person by role or by family, such as 妈妈 or 医生;
+- weather and nature;
+- an action anyone can see, such as 跑 or 洗.
+
+Do not draw a word that names nothing to see:
+
+- a particle, a measure word, a pronoun, a number or a time;
+- a quality, such as 好 or 重要;
+- a feeling seen only in a face;
+- an idea.
+
+Put such a word in `notDrawn` in `content/chinese/src/pictures-data.ts`, in the order the command prints it. When unsure, do not draw the word: a picture that could mean several words teaches the wrong one.
+
+A prompt joins three parts:
+
+1. The style block of §3, unchanged.
+2. The block below.
+3. *Draw:* followed by the word's meaning in English, as the command prints it. Where a word has several meanings, use the one its list teaches.
+
+```text
+One square image, 1:1, of a single subject in the middle on a plain warm cream background, as in a picture dictionary for children: the thing the word names, whole and easy to recognize, or for an action one person doing it. No other things, no scene behind it, no frame.
+```
+
+Review the picture against §5, and also check that it shows the word's meaning and no other: a 鸡 that is plainly a chicken, not any bird; a 跑 that is plainly running, not walking.
+
+## 11. Reading Covers
+
+A reading unit has one cover, shown above each of its passages, as in English. A prompt joins three parts:
+
+1. The style block of §3, unchanged.
+2. The block below.
+3. A scene you write from the unit's title and passages, in two or three sentences, showing what the passages share, such as a home, the animals of a farm or the seasons.
+
+```text
+One landscape image, 3:2, the cover of a unit of reading for children: one warm, simple scene with the place and the things its stories share, and people or animals large enough to read their faces. Nothing from a single story that the others do not share.
+```
+
+## 12. Files of These Pictures
+
+Save each image as generated to `content/chinese/illustrations/originals/<name>.png`. Then, from the root of the repository, make its web files, with `<name>` replaced by the image's name:
+
+```bash
+mise exec -- uv run --no-project --with pillow==11.3.0 python - <name> <<'EOF'
+import os, sys
+from PIL import Image
+folder, name = "content/chinese/illustrations", sys.argv[1]
+original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))}
+for width, height, limit, suffix in sizes[name.split("-")[0]]:
+    path = f"{folder}/{name}{suffix}"
+    image = original.resize((width, height), Image.Resampling.LANCZOS)
+    for quality in (80, 75, 70, 65, 60):
+        image.save(path, "WEBP", quality=quality, method=6)
+        if os.path.getsize(path) <= limit:
+            break
+    print(f"{path}: {width} × {height}, quality {quality}, {os.path.getsize(path) // 1000} KB")
+EOF
+```
+
+| Kind | Files | Shown |
+| :--- | :--- | :--- |
+| `word-…` | `<name>.webp`, 320 × 320, 24 KB | Small, at the end of the word's line |
+| `text-…` | `<name>.webp`, 960 × 640, 80 KB | Above the text, as wide as it |
+| `cover-…` | `<name>.webp`, 960 × 640, 80 KB; `<name>.thumb.webp`, 480 × 320, 30 KB | Above each passage; small in lists |
+
+Add each name to `illustrations` in `content/chinese/src/illustrations.ts`. Its tests check the list against the files and against the pictures the content shows.
+
+Commit each part of a batch in one commit: its web files, the list and `notDrawn`. Follow [AGENTS.md](../AGENTS.md), as in `feat(content-chinese): pictures of batch 1, words of level 1`. Do not commit the originals.

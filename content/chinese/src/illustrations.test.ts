@@ -12,12 +12,11 @@ const folder = new URL("../illustrations/", import.meta.url);
 describe("illustrations", () => {
   it("lists every illustration whose web file exists, and no other", () => {
     const files = existsSync(folder) ? readdirSync(folder).filter((f) => f.endsWith(".webp")) : [];
-    expect(files.map((f) => f.replace(/\.webp$/u, "")).sort()).toEqual([...illustrations].sort());
-  });
-
-  it("names only pictures of the HSK 5 stories that exist", () => {
-    const names = new Set(sceneStories.map((_, i) => storyPicture(i)));
-    for (const name of illustrations) expect(names).toContain(name);
+    const images = files.filter((f) => !f.endsWith(".thumb.webp"));
+    expect(images.map((f) => f.replace(/\.webp$/u, "")).sort()).toEqual([...illustrations].sort());
+    // A cover is also shown small in lists, from its thumbnail; no other picture has one.
+    const thumbs = files.filter((f) => f.endsWith(".thumb.webp")).map((f) => f.replace(/\.thumb\.webp$/u, ""));
+    expect(thumbs.sort()).toEqual(illustrations.filter((n) => n.startsWith("cover-")).sort());
   });
 
   it("gives a story its picture by its place, and the problem shows it", () => {

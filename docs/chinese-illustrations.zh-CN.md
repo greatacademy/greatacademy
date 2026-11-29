@@ -1,6 +1,6 @@
 # 语文插图
 
-> 给用图像工具生成语文彩色插图的编码智能体的说明：HSK 5 写作试卷要求的每个故事的四幅图、每条提示词怎么写、每张图怎么检查并做出网页文件。[English](chinese-illustrations.md)。
+> 给用图像工具生成语文彩色插图的编码智能体的说明：HSK 5 写作试卷要求的每个故事的四幅图，以及帮助理解的插图（§8）：每篇背诵诗文上方一张、低段词表每个具体词旁一张、每个阅读单元一张封面；每条提示词怎么写、每张图怎么检查并做出网页文件。[English](chinese-illustrations.md)。
 
 ## 1. 任务
 
@@ -14,6 +14,8 @@ HSK 5 写作第一部分给出四幅图，要求写一个把它们连起来的�
 
 1. §7 里每张还没做的图，按列出的顺序：写提示词（§2），生成，审核（§5），保存并做出网页文件（§6）。
 2. 一批做完后提交（§6），并向用户报告：做了哪些文件、各自多大，以及放弃了哪张图、为什么。
+
+十六个故事已经画完。剩下的工作是帮助理解的插图，见 §8 至 §12：从 §8 开始，按那几节的说法使用 §3 的风格块和 §5 的审核。§4、§6 和 §7 只用于故事。
 
 ## 2. 写提示词
 
@@ -263,3 +265,159 @@ Top right: dark clouds have come; rain begins to fall on the picnic and the fami
 Bottom left: the family runs through the rain towards the farmhouse, where the old couple wave them in from the doorway.
 Bottom right: inside the farmhouse, everyone sits around a wooden table drinking tea and laughing, rain still falling outside the window.
 ```
+
+## 8. 帮助理解的插图
+
+独自学习的人没有老师指给他看“柳”“驿站”是什么，一首诗写的是什么地方。所以课程里还有三种插图，列在 `content/chinese/src/pictures.ts` 里：
+
+| 种类 | 名称 | 显示位置 |
+| :--- | :--- | :--- |
+| 背诵的诗文 | `text-<topic>` | 全文的顶部，像课本那样（§9） |
+| 一二年级、分级课和 HSK 词表里的具体词或字 | `word-<码位>`，比如“鱼”是 `word-9c7c` | 这个主题每个词表里这个词那一行的末尾（§10） |
+| 阅读单元 | `cover-<unit>` | 单元里每篇短文的上方（§11） |
+
+插图分批画，按最需要的学习者排序：一二年级、Level 1 和 HSK 1 在最前（`PICTURE_BATCHES`）。插图归入最早教到这篇诗文或这个词的那一批；几门课共有的词只画一张。插图做好之前，内容照常显示、不带图，所以一批可以分几次提交。
+
+按这个顺序工作：
+
+1. 在仓库根目录打印接下来要画的二十张：
+
+   ```bash
+   mise exec -- node content/chinese/scripts/pictures.ts --limit 20
+   ```
+
+   命令打印每张图的名称、种类和内容讲了什么：
+   - 诗文：题目、各行和每行的意思；
+   - 词：这个词和它的意思；
+   - 单元：标题和每篇短文的开头。
+
+   加上 `--kind text`、`--kind word` 或 `--kind cover` 只打印一种。
+2. 每一张：
+   - 写提示词（§9、§10 或 §11）；
+   - 生成；
+   - 按 §5（关于分格的几条除外）和这一种的要点审核；
+   - 做出网页文件（§12）。
+
+   没有东西可画的词，改为放进 `notDrawn`（§10）。
+3. 每做完二十张：
+   - 把名称加进 `illustrations`（§12）；
+   - 在仓库根目录格式化并运行 `content/chinese` 的测试，修正报告的问题：
+
+     ```bash
+     mise exec -- pnpm biome check --write content/chinese/src
+     VITEST_MAX_WORKERS=2 mise exec -- pnpm nx run content-chinese:test
+     ```
+
+   - 提交；
+   - 打印下二十张。
+
+   命令打印出一批已经没有剩下的，就把 `content/chinese/src/pictures-data.ts` 里的 `finishedBatches` 加一。之后有测试检查这一批的每张图都在。
+4. 每批做完向用户报告：
+   - 做了哪些文件；
+   - 哪些词没画；
+   - 放弃了哪张图，原因是什么。
+
+图像工具在两次调用之间不记事，所以每条提示词都要自成一体。按 §2 的说法，每种图第一张通过审核的，作为参考图随以后每一张一起传入。
+
+## 9. 诗文
+
+提示词由三部分依次连成：
+
+1. §3 的风格块，把第一句换成下面一句：
+   - 古代诗文（1912 年以前写的）：*Picture-book illustration of a classical Chinese poem or passage, set in the dynasty its author lived in.*
+   - 现代文：*Picture-book illustration of a modern Chinese text.*
+2. 下面的块。
+3. 你根据命令打印的内容写的场景。
+
+```text
+One landscape image, 3:2, of one scene that the text describes, as the illustration above it in a textbook. Show only what the text says: its place, its season and time of day, its weather and the people, animals and things it names, doing what it says. Where the text is classical, every building, boat, piece of clothing and object belongs to its dynasty, and nothing of today appears. Leave out anything the text does not mention.
+```
+
+场景用英文写，两到四句，依据各行和它们的意思：
+
+- 选最能概括全篇的那一刻。比如《古朗月行》，画夜空里被当作白玉盘的月亮和下面的孩子。
+- 只画诗句写到的东西。诗句只是暗示的，比如一种情绪，用光线和颜色表现，不要添人添物。
+- 诗人写自己的，画成他那个朝代的人，画背影或远景，不画肖像。
+
+按 §5 审核，另外检查：
+
+- 没有诗文没写的东西：不多出人、动物、房屋或船。
+- 古代的场景里没有今天的东西；衣服和房屋属于对的朝代，不是别的朝代，也不是古装剧的样子。
+- 季节、时辰和天气与诗文相符。
+
+## 10. 词
+
+词的插图画出这个词指的东西，让学习者一眼认出“柳”。
+
+只画图能清楚表现的词：
+
+- 动物、植物、物品、食物、地方；
+- 身体部位；
+- 按职业或亲属称呼的人，比如妈妈、医生；
+- 天气和自然；
+- 谁都看得见的动作，比如跑、洗。
+
+指的东西看不见的词不画：
+
+- 助词、量词、代词、数词和时间；
+- 性质，比如好、重要；
+- 只能从脸上看出的情绪；
+- 观念。
+
+这样的词放进 `content/chinese/src/pictures-data.ts` 的 `notDrawn`，按命令打印的顺序。拿不准就不画：一张图能当成好几个词，就会教错。
+
+提示词由三部分连成：
+
+1. §3 的风格块，不改。
+2. 下面的块。
+3. *Draw:* 后面接命令打印的这个词的英文意思。词有几个意思的，用词表教的那个。
+
+```text
+One square image, 1:1, of a single subject in the middle on a plain warm cream background, as in a picture dictionary for children: the thing the word names, whole and easy to recognize, or for an action one person doing it. No other things, no scene behind it, no frame.
+```
+
+按 §5 审核，另外检查它表现的正是这个词的意思，不是别的：“鸡”一看就是鸡，不是随便一只鸟；“跑”一看就是在跑，不是在走。
+
+## 11. 阅读单元封面
+
+每个阅读单元一张封面，显示在单元每篇短文的上方，和英语一样。提示词由三部分连成：
+
+1. §3 的风格块，不改。
+2. 下面的块。
+3. 你根据单元标题和短文写的场景，两三句，画出几篇短文共有的东西，比如一个家、农场的动物、四季。
+
+```text
+One landscape image, 3:2, the cover of a unit of reading for children: one warm, simple scene with the place and the things its stories share, and people or animals large enough to read their faces. Nothing from a single story that the others do not share.
+```
+
+## 12. 这些插图的文件
+
+每张图按生成的样子存为 `content/chinese/illustrations/originals/<name>.png`。然后在仓库根目录做出网页文件，把 `<name>` 换成图的名称：
+
+```bash
+mise exec -- uv run --no-project --with pillow==11.3.0 python - <name> <<'EOF'
+import os, sys
+from PIL import Image
+folder, name = "content/chinese/illustrations", sys.argv[1]
+original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))}
+for width, height, limit, suffix in sizes[name.split("-")[0]]:
+    path = f"{folder}/{name}{suffix}"
+    image = original.resize((width, height), Image.Resampling.LANCZOS)
+    for quality in (80, 75, 70, 65, 60):
+        image.save(path, "WEBP", quality=quality, method=6)
+        if os.path.getsize(path) <= limit:
+            break
+    print(f"{path}: {width} × {height}, quality {quality}, {os.path.getsize(path) // 1000} KB")
+EOF
+```
+
+| 种类 | 文件 | 显示 |
+| :--- | :--- | :--- |
+| `word-…` | `<name>.webp`，320 × 320，24 KB | 小图，在词那一行的末尾 |
+| `text-…` | `<name>.webp`，960 × 640，80 KB | 在诗文上方，和诗文一样宽 |
+| `cover-…` | `<name>.webp`，960 × 640，80 KB；`<name>.thumb.webp`，480 × 320，30 KB | 在每篇短文上方；列表里显示小图 |
+
+把每个名称加进 `content/chinese/src/illustrations.ts` 的 `illustrations`。它的测试会把这份清单和文件对照，也和内容要显示的插图对照。
+
+一批中的每一部分作一次提交：网页文件、清单和 `notDrawn`。按 [AGENTS.md](../AGENTS.md)，比如 `feat(content-chinese): pictures of batch 1, words of level 1`。原图不提交。
