@@ -343,6 +343,16 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 C7.1 to C7.15 are done; a walk of every course, at least one lesson and ten questions each, finds none of the problems above; and teachers of Chinese as a native and as a foreign language (§10.3) read a sample of each course for self-study.
 
+**Walk.** The 32 courses were walked, a lesson and ten questions of each. What it found, each now fixed and held by a test:
+
+- Pinyin over a polyphone read wrongly in the sentences of grades 1 and 2 and of pinyin, such as 调 in 调号 and 数 in 数一数: the subject's own words now carry their readings (`spokenReadings` in `reach.ts`), and a grade's first set of characters counts every earlier grade's as taught, so grade 2 no longer annotates 是 or 的.
+- Writing about a picture in grade 2 said its pictures were still to come: each of its 20 tasks now has a scene in batch 1 of C7.15.
+- A reading question offered as wrong a real reading of the character, such as lěi for 累: 30 characters now list their other readings, kept out of the options.
+- Quotation marks inside quotation marks, and doubled stops such as `？。`: inner marks are now single throughout the subject (`nestQuotes`), and a meaning ends with one stop.
+- Templates that said the wrong thing: a gap said to come last when a comma follows it; a clue that was a fragment of its sentence; 给 in a 把 sentence read as marking who receives; 它书面语; a single-syllable word to be "read together"; a typing question that spoke of options; an author named twice for traditional tales; wrong options of reading said to be "imagined" when they mistake the form, a dream or a figure; reading aloud pausing at quotation marks or starting with a stray closing mark.
+
+The sample for teachers waits for them.
+
 ## 10. Across All Stages
 
 ### 10.1 Testing
