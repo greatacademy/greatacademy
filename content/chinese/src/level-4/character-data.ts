@@ -13,11 +13,11 @@ export const characterBatches: readonly string[] = [
 患 huàn | to suffer from; trouble | 得了（病）；灾难 | 串思
 痛 tòng | pain; to ache | 疼 | 通桶
 血 xuè/xiě | blood | 身体里流着的红色液体 | 皿而
-压 yā | to press; pressure | 从上面用力；向下的力 | 庄厌
+压 yā/~yà | to press; pressure | 从上面用力；向下的力 | 庄厌
 呼 hū | to breathe out; to call | 往外出气；喊 | 乎呀
 吸 xī | to breathe in; to absorb | 往里进气；把东西收进来 | 级极
 胃 wèi | stomach | 消化食物的器官 | 胆冒
-骨 gǔ | bone | 身体里支撑的硬东西 | 滑育
+骨 gǔ/~gū | bone | 身体里支撑的硬东西 | 滑育
 `,
   `
 针 zhēn | needle; injection | 缝衣服的细长工具；打进身体的药 | 计钟

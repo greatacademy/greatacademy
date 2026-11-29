@@ -161,7 +161,7 @@ export const characterBatchesA: readonly string[] = [
 夕 xī | evening | 太阳落山的时候 | 多歹
 圆 yuán | round | 像球或者月亮那样的形状 | 园员
 鞭 biān | whip | 赶马用的长条 | 便鞍
-炮 pào | firecracker; cannon | 点着以后会响的东西 | 抱泡
+炮 pào/~páo | firecracker; cannon | 点着以后会响的东西 | 抱泡
 宵 xiāo | night | 夜 | 消霄
 笼 lóng/lǒng | cage; lantern | 关鸟的东西；灯的罩子 | 聋龙
 粽 zòng | zongzi | 用叶子包着米煮熟的食品 | 棕综
@@ -201,7 +201,7 @@ export const characterBatchesA: readonly string[] = [
 章 zhāng | seal; chapter | 印；一本书里的一个部分 | 竟意
 督 dū | to supervise | 看着别人做事，让人做好 | 叔替
 贴 tiē | to stick; subsidy | 把薄的东西粘在别的东西上；补助的钱 | 站帖
-委 wěi | to entrust; committee | 交给别人去办；一群负责某事的人 | 季秀
+委 wěi/~wēi | to entrust; committee | 交给别人去办；一群负责某事的人 | 季秀
 施 shī | to carry out | 实行 | 旋放 | 措
 措 cuò | to arrange | 安排，处理 | 借错 | 施
 `,

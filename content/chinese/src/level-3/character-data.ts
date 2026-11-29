@@ -17,7 +17,7 @@ export const characterBatches: readonly string[] = [
 无 wú | not have; without | 没有 | 天元
 必 bì | must, surely | 一定 | 心比 | 须
 须 xū | must; beard | 一定要；胡子 | 顺颈 | 必
-甚 shèn | very; even more | 很，非常；超过 | 其基
+甚 shèn/~shén | very; even more | 很，非常；超过 | 其基
 `,
   `
 至 zhì | to, until; most | 到；最 | 到室
@@ -32,7 +32,7 @@ export const characterBatches: readonly string[] = [
 即 jí | that is; at once | 就是；立刻 | 既却
 `,
   `
-观 guān | to watch; view | 看；对事物的看法 | 现规
+观 guān/~guàn | to watch; view | 看；对事物的看法 | 现规
 反 fǎn | opposite; against | 颠倒的，对着的；不同意 | 友及
 支 zhī | to support; (measure word for pens and teams) | 撑住；用于笔和队伍 | 枝技
 选 xuǎn | to choose | 挑出合适的 | 先送 | 择
@@ -69,7 +69,7 @@ export const characterBatches: readonly string[] = [
 `,
   `
 责 zé | duty; to blame | 应该做的事；批评 | 债贵 | 任
-任 rèn | to appoint; post | 担当；职务 | 住仁 | 责
+任 rèn/~rén | to appoint; post | 担当；职务 | 住仁 | 责
 优 yōu | excellent | 很好 | 忧代
 缺 quē | to lack | 不够；不完全 | 块决
 特 tè | special | 不一般的 | 持待
@@ -83,7 +83,7 @@ export const characterBatches: readonly string[] = [
 交 jiāo | to hand over; to make (friends) | 给；互相往来 | 文校
 流 liú | to flow | 水移动 | 硫琉
 互 hù | mutual | 彼此，你对我我对你 | 五瓦
-解 jiě | to untie; to explain | 分开，打开；讲明白 | 触角
+解 jiě/~jiè | to untie; to explain | 分开，打开；讲明白 | 触角
 尊 zūn | to respect | 敬重 | 遵酋
 原 yuán | original; plain | 最初的；宽广平坦的地方 | 源愿
 谅 liàng | to forgive | 宽容，不责怪 | 凉晾
@@ -267,7 +267,7 @@ export const characterBatches: readonly string[] = [
 键 jiàn | key (on a keyboard) | 按下去的部分 | 健建
 屏 píng | screen | 挡的东西；显示的面 | 并屋 | 幕
 幕 mù | curtain | 挂着的大布 | 墓暮 | 屏
-载 zài | to carry; (in 下载) to download | 运送 | 栽裁
+载 zài/~zǎi | to carry; (in 下载) to download | 运送 | 栽裁
 智 zhì | wise | 聪明 | 知晋
 删 shān | to delete | 去掉 | 册刷
 `,
@@ -323,7 +323,7 @@ export const characterBatches: readonly string[] = [
 银 yín | silver | 白色的金属 | 很根
 付 fù | to pay | 交钱 | 什村
 款 kuǎn | sum of money | 一笔钱；条文 | 软欺
-折 zhé | to fold; discount | 弯过来；价钱减少 | 拆析 | 扣
+折 zhé/~zhē | to fold; discount | 弯过来；价钱减少 | 拆析 | 扣
 扣 kòu | to button; to deduct | 系上；减去 | 和扛 | 折
 币 bì | currency | 国家发行的钱 | 市巾
 免 miǎn | to exempt; free of | 不用 | 兔晚

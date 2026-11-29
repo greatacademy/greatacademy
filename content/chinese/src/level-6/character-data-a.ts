@@ -153,7 +153,7 @@ export const characterBatchesA: readonly string[] = [
 摩 mó | to rub | 两样东西互相碰着移动 | 磨魔
 扭 niǔ | to twist | 转动；受伤时转错了方向 | 扣纽
 尿 niào | urine | 身体排出的带有废物的水 | 尾层
-汗 hàn | sweat | 天热或运动时从皮肤里出来的水 | 汉肝
+汗 hàn/~hán | sweat | 天热或运动时从皮肤里出来的水 | 汉肝
 `,
   // Unit 5: Science and Discovery.
   `

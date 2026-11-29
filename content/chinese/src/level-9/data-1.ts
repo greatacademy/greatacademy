@@ -16,13 +16,13 @@ export const characterBatches1: readonly string[] = [
   // Unit 1: Language and Rhetoric.
   `
 哎 āi | hey; oh (surprise or regret) | 表示惊讶、不满或提醒 | 艾哀
-唉 āi | alas (a sigh); yes (in reply) | 表示叹气；答应别人的声音 | 埃挨
+唉 āi/~ài | alas (a sigh); yes (in reply) | 表示叹气；答应别人的声音 | 埃挨
 哇 wā | wow; the sound of crying | 表示惊讶赞叹；小孩哭的声音 | 娃洼
 哦 ò/ó | oh (I see); oh? (in doubt) | 表示明白了；表示半信半疑 | 俄蛾
 嘿 hēi | hey; heh | 招呼别人；表示得意 | 黑默
 啦 la | a particle (了 and 啊 run together) | 句末语气词，带有感叹的语气 | 拉垃
 嘛 ma | a particle of the obvious | 句末语气词，表示道理很明显 | 麻吗
-哟 yō | oh (mild surprise) | 表示轻微的惊讶 | 约钓
+哟 yō/~yo | oh (mild surprise) | 表示轻微的惊讶 | 约钓
 呵 hē | to breathe out; ha (laughter) | 张口出气；笑的声音 | 可阿
 咕 gū | a murmuring or cooing sound | 鸟叫或肚子响的声音 | 估姑
 `,
@@ -35,7 +35,7 @@ export const characterBatches1: readonly string[] = [
 糊 hú/hū/hù | paste; muddled | 用黏的东西粘住；不清楚 | 湖蝴
 溜 liū/liù | to slip away; to glide | 偷偷走开；滑行 | 留榴
 傻 shǎ | foolish, silly | 头脑不清楚，不聪明 | 像橡
-啥 shá | what (in dialect) | 什么 | 哈舍
+啥 shá/~shà | what (in dialect) | 什么 | 哈舍
 咱 zán | we, you and I | 包括听话人在内的我们 | 咽响
 `,
   `

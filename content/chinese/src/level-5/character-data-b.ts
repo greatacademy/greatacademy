@@ -11,13 +11,13 @@ export const characterBatchesB: readonly string[] = [
 洲 zhōu | continent | 地球上很大的一块陆地 | 州训
 欧 ōu | Europe | 指法国、德国等国家所在的大洲 | 区殴
 俄 é | Russia | 指世界上国土最大的国家 | 饿娥
-罗 luó | net; to gather | 捕鸟的网；收集 | 岁萝
+罗 luó/~luō | net; to gather | 捕鸟的网；收集 | 岁萝
 斯 sī | used to write foreign names, as in Russia's | 常用来写外国的名字，如俄国在中文里的另一个名字 | 期欺
 韩 hán | Korea | 指朝鲜半岛南部的国家 | 朝乾
 澳 ào | inlet; Australia; Macao | 海边船能停的地方；用来写大洋洲最大的国家的名字 | 奥懊
 巴 bā | to cling to; to long for | 贴着，靠着；盼望 | 把爸
 越 yuè | to cross; the more | 跨过；表示程度增加 | 趁超
-华 huá | splendid; China | 美丽有光彩；指中国 | 毕货
+华 huá/~huā/~huà | splendid; China | 美丽有光彩；指中国 | 毕货
 `,
   `
 异 yì | different; strange | 不同；奇怪 | 导弃 | 奇
@@ -111,7 +111,7 @@ export const characterBatchesB: readonly string[] = [
 蒸 zhēng | to steam | 用水开时冒出的热气把东西做熟 | 素丞
 炸 zhá/zhà | to deep-fry; to explode | 放在热油里做熟；突然破开 | 昨作
 烤 kǎo | to roast; to bake | 靠近火让东西变熟或变干 | 考烧
-切 qiē | to cut | 用刀把东西分开 | 功初
+切 qiē/~qiè | to cut | 用刀把东西分开 | 功初
 锅 guō | pot; wok | 做饭做菜的器具 | 祸蜗
 尝 cháng | to taste | 吃一点试试味道 | 常赏
 `,

@@ -119,7 +119,7 @@ export const characterBatches4: readonly string[] = [
 兜 dōu | pocket; to go around | 衣服上的口袋；绕圈 | 兑党
 敛 liǎn | to collect; to restrain | 收集；约束 | 检脸
 缉 jī | to seize (smugglers or criminals) | 搜查，捉拿 | 辑揖
-揣 chuǎi | to estimate, to guess | 估计，猜想 | 喘端
+揣 chuǎi/~chuāi | to estimate, to guess | 估计，猜想 | 喘端
 鳄 è | crocodile | 一种生活在水边、嘴很大的爬行动物 | 鄂愕
 榨 zhà | to press, to squeeze | 用力压出汁；剥削 | 窄柞
 捞 lāo | to fish out; to gain improperly | 从水里取东西；用不正当的方法得到 | 劳涝

@@ -134,7 +134,7 @@ export const characterBatches1: readonly string[] = [
 畜 chù/xù | livestock; to raise (animals) | 人养的动物；喂养 | 蓄富
 饲 sì | to raise (animals); feed | 喂养；喂动物的东西 | 词祠 | 喂
 粪 fèn | dung, manure | 动物排出的废物 | 粉类
-喂 wèi | to feed; hello | 给动物或人东西吃；打招呼的声音 | 畏偎 | 饲
+喂 wèi/~wéi | to feed; hello | 给动物或人东西吃；打招呼的声音 | 畏偎 | 饲
 `,
   `
 葡 pú | grape (the first character of 葡萄) | 和“萄”一起指一种小而圆、很多颗长在一起的水果 | 匍蒲 | 萄

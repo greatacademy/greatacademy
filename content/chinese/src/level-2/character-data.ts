@@ -95,7 +95,7 @@ export const characterBatches: readonly string[] = [
 颜 yán | face; (in 颜色) colour | 脸；和“色”组成指红、黄、蓝等的词 | 彦须
 色 sè/shǎi | colour | 光波使眼睛产生的感觉，如红、绿 | 包巴 | 颜
 蓝 lán | blue | 像晴天天空的颜色 | 篮监
-绿 lǜ | green | 像草和树叶的颜色 | 缘录
+绿 lǜ/~lù | green | 像草和树叶的颜色 | 缘录
 黄 huáng | yellow | 像香蕉皮的颜色 | 寅典
 裤 kù | trousers | 穿在腰下、包住两条腿的衣服 | 库裙
 裙 qún | skirt | 围在腰下、不分两腿的衣服 | 群裤
@@ -143,7 +143,7 @@ export const characterBatches: readonly string[] = [
 啡 fēi | (in 咖啡) coffee bean | 和“咖”组成指一种热饮 | 非排
 苹 píng | (in 苹果) apple | 和“果”组成指一种水果 | 平萍
 瓜 guā | melon | 一种长在地上的蔓生植物的果实 | 爪孤
-鲜 xiān | fresh | 新的，没有变坏的 | 鱼解
+鲜 xiān/~xiǎn | fresh | 新的，没有变坏的 | 鱼解
 羊 yáng | sheep, goat | 一种家畜，毛可以做衣服 | 洋美
 猪 zhū | pig | 一种家畜，肉可以吃 | 诸猎
 刀 dāo | knife | 切东西的工具 | 力刃
@@ -267,7 +267,7 @@ export const characterBatches: readonly string[] = [
 讨 tǎo | to ask for; (in 讨厌) to dislike | 要；和“厌”组成表示不喜欢的词 | 计付 | 厌
 厌 yàn | to be fed up with | 嫌弃，不喜欢 | 压厉
 怪 guài | strange; to blame | 少见的，不平常的；怨 | 径圣
-哈 hā | (sound of laughter) ha | 笑的声音 | 合恰
+哈 hā/~hà/~hǎ | (sound of laughter) ha | 笑的声音 | 合恰
 啊 a/ā/á/ǎ/à | (particle of feeling) ah | 用在句子末尾，表示感叹 | 阿呵
 它 tā | it | 指人以外的东西 | 宅也
 `,
@@ -325,7 +325,7 @@ export const characterBatches: readonly string[] = [
 赢 yíng | to win | 胜，得胜 | 嬴羸
 锻 duàn | (in 锻炼) to work out; to forge | 打铁 | 段缎 | 炼
 炼 liàn | to refine; (in 锻炼) to train | 用火把物质烧好 | 练炸
-拉 lā | to pull | 用力使朝自己方向移动 | 垃位
+拉 lā/~lá | to pull | 用力使朝自己方向移动 | 垃位
 推 tuī | to push | 用力使朝外移动 | 谁堆
 参 cān | to join (in 参加) | 加入 | 惨渗
 坚 jiān | firm | 结实，牢固 | 竖紧

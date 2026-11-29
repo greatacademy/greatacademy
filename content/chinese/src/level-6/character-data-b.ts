@@ -88,7 +88,7 @@ export const characterBatchesB: readonly string[] = [
 魔 mó | demon; magic | 神话里害人的鬼怪；神奇的 | 磨麻
 巡 xún | to patrol; to tour | 到各处走走看看 | 迅巢
 妆 zhuāng | make-up | 在脸上涂的颜色和粉 | 状装
-旋 xuán | to revolve | 转圈 | 施族
+旋 xuán/~xuàn | to revolve | 转圈 | 施族
 符 fú | symbol; to accord with | 代表某种意思的记号；相合 | 付府
 木 mù | wood; tree | 树；树干做成的材料 | 本术
 偶 ǒu | figure; by chance | 用木头、泥土做成的人像；不常发生的 | 隅遇

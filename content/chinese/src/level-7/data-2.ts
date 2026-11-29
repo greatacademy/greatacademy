@@ -16,7 +16,7 @@ export const characterBatches2: readonly string[] = [
 喉 hóu | throat, larynx | 脖子前面通向气管的部分 | 候猴 | 咽
 咽 yān/yàn/yè | pharynx; to swallow | 嘴后面通向食道的部分；把东西吞下去 | 烟因 | 喉
 颈 jǐng | neck | 头和身体连接的部分 | 劲经
-脊 jǐ | spine; ridge | 背中间的一条骨头；东西中间高起的部分 | 背春 | 椎
+脊 jǐ/~jí | spine; ridge | 背中间的一条骨头；东西中间高起的部分 | 背春 | 椎
 椎 zhuī | vertebra | 背中间那条骨头里一节一节的小骨头 | 推谁 | 脊
 腕 wàn | wrist | 手和胳膊连接的地方 | 碗婉
 肢 zhī | limb | 人的胳膊和腿 | 枝肤

@@ -39,7 +39,7 @@ export const characterBatches4: readonly string[] = [
 佳 jiā | good, fine | 好，美 | 住往
 魅 mèi | charm; demon | 吸引人的力量；古代传说中的鬼怪 | 魁味
 锐 ruì | sharp; keen | 刀口薄，容易切开；感觉灵敏 | 税悦
-卓 zhuó | outstanding | 高超，不平常 | 桌草
+卓 zhuó/~zhuō | outstanding | 高超，不平常 | 桌草
 匀 yún | even, uniform | 平均，各部分相同 | 勾句
 糙 cāo | rough, coarse | 不光滑，不细致 | 造粗
 廊 láng | corridor, gallery | 有顶的走道 | 郎廓
@@ -86,7 +86,7 @@ export const characterBatches4: readonly string[] = [
   // Unit 12: The Economy and Trade.
   `
 缩 suō | to shrink | 由大变小，由长变短 | 宿编 | 萎
-萎 wěi | to wither | 植物干枯；衰落 | 委菱 | 缩
+萎 wěi/~wēi | to wither | 植物干枯；衰落 | 委菱 | 缩
 泡 pào/pāo | bubble; to soak | 液体里的气形成的小球；放在液体里 | 抱炮 | 沫
 沫 mò | foam, froth | 液体上的许多小泡 | 末抹 | 泡
 崩 bēng | to collapse | 倒塌；破裂 | 朋绷 | 溃

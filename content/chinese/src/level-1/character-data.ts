@@ -17,7 +17,7 @@ export const characterBatches: readonly string[] = [
 不 bù/~bú | not, no | 表示否定 | 下木
 人 rén | person | 能说话、会劳动的高级动物 | 入八
 们 men | plural suffix for people | 用在指人的词后面，表示多数 | 门你
-吗 ma | yes-no question particle | 用在句子末尾，表示疑问 | 妈马
+吗 ma/~mǎ/~má | yes-no question particle | 用在句子末尾，表示疑问 | 妈马
 `,
   `
 的 de/dí/dì | possessive particle | 用在词语和名词之间，表示领属 | 白约
@@ -263,7 +263,7 @@ export const characterBatches: readonly string[] = [
 京 jīng | capital (in 北京) | 国家的首都 | 就凉
 门 mén | door, gate | 房屋或院子的出入口 | 们问
 房 fáng | house; room | 住人的建筑 | 方旁 | 间
-间 jiān | room; between | 两者之中；屋子 | 问闻
+间 jiān/~jiàn | room; between | 两者之中；屋子 | 问闻
 楼 lóu | building; floor | 两层或两层以上的房子 | 搂数
 公 gōng | public | 属于大家的 | 分么
 园 yuán | garden, park | 种植花草树木的地方 | 圆国
@@ -359,7 +359,7 @@ export const characterBatches: readonly string[] = [
 病 bìng | illness | 身体不舒服、不健康 | 痛炳
 药 yào | medicine | 用来治病的东西 | 约若
 疼 téng | to ache | 有病或受伤时的难受感觉 | 痛冬
-累 lèi | tired | 身体或心里感到疲乏 | 果系
+累 lèi/~lěi/~léi | tired | 身体或心里感到疲乏 | 果系
 洗 xǐ | to wash | 用水去掉脏东西 | 先选
 帮 bāng | to help | 替别人做事或出力 | 邦带
 因 yīn | (in 因为) because | 理由，事情发生的缘故 | 困囚 | 为
