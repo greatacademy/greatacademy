@@ -100,6 +100,34 @@ body > .ML__keyboard.is-visible.ga-hiding > .MLK__backdrop {
   overflow-y: hidden;
   padding: 0.25em 0;
 }
+/* The whole text that opens a recited poem or passage (content/chinese opening.ts), laid out as in a textbook: larger
+   and more widely spaced than a question, a poem centered in its lines, prose in indented paragraphs; the apps show it
+   the same way (apps/nsh/lib/content.ts). */
+.whole-text {
+  margin: 0.5em 0 1.25em;
+  font-size: 1.25em;
+  line-height: 2.1;
+  letter-spacing: 0.05em;
+}
+.whole-text p + p {
+  margin-top: 0.25em;
+}
+.whole-text.poem {
+  text-align: center;
+}
+.whole-text.prose p:not(.whole-title, .whole-by) {
+  text-indent: 2em;
+}
+.whole-text .whole-title {
+  text-align: center;
+  font-weight: 600;
+}
+.whole-text .whole-by {
+  text-align: center;
+  margin-bottom: 0.5em;
+  color: var(--color-muted);
+  font-size: 0.8em;
+}
 /* Pinyin over a character not yet taught, and a word whose pinyin and meaning a learner may open (libs/subject-chinese
    annotate.ts); the apps show them the same way (apps/nsh/lib/content.ts). */
 ruby rt {

@@ -158,3 +158,17 @@ export function pinyinSpellings(word: string, syllables: readonly string[]): rea
   const own = joinPinyin(ownSyllables(word, syllables));
   return said === own ? [said] : [said, own];
 }
+
+/** SANDHI are the characters whose tone changes before another syllable, and the tones they may be written in then. */
+const SANDHI: Readonly<Record<string, readonly string[]>> = { 一: ["yí", "yì"], 不: ["bú"] };
+
+/**
+ * readingFits tells whether a reading written over a character is one a dictionary gives it: one of its readings, the
+ * same syllable in the neutral tone, which a word may give it, or, for 一 and 不, the tone they change to in speech.
+ */
+export function readingFits(char: string, reading: string, readings: readonly string[]): boolean {
+  const key = pinyinKey(reading);
+  if (readings.some((r) => pinyinKey(r) === key)) return true;
+  if (!/\d/u.test(key) && readings.some((r) => toneless(r) === key)) return true;
+  return (SANDHI[char] ?? []).some((r) => pinyinKey(r) === key);
+}

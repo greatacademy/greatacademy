@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { pinyinKey, pinyinSpellings, spokenSyllables, toneless, withMarks } from "./pinyin.ts";
+import { pinyinKey, pinyinSpellings, readingFits, spokenSyllables, toneless, withMarks } from "./pinyin.ts";
 
 describe("pinyin", () => {
   it("writes tone numbers as marks on the vowel that carries them", () => {
@@ -48,5 +48,15 @@ describe("pinyin", () => {
     expect(pinyinSpellings("一样", ["yī", "yàng"])).toEqual(["yíyàng", "yīyàng"]);
     expect(pinyinSpellings("一样", ["yí", "yàng"])).toEqual(["yíyàng", "yīyàng"]);
     expect(pinyinSpellings("中国", ["zhōng", "guó"])).toEqual(["zhōngguó"]);
+  });
+
+  it("fits a reading to a character's readings, in the neutral tone or the tone 一 and 不 change to", () => {
+    expect(readingFits("乐", "yuè", ["lè", "yuè"])).toBe(true);
+    expect(readingFits("琶", "pa", ["pá"])).toBe(true);
+    expect(readingFits("不", "bú", ["bù"])).toBe(true);
+    expect(readingFits("一", "yì", ["yī"])).toBe(true);
+    expect(readingFits("乐", "lèi", ["lè", "yuè"])).toBe(false);
+    expect(readingFits("好", "hāo", ["hǎo", "hào"])).toBe(false);
+    expect(readingFits("好", "hú", ["hǎo", "hào"])).toBe(false);
   });
 });

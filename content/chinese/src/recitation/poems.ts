@@ -138,6 +138,26 @@ function body(poem: Poem): string {
   return rows.join("\n");
 }
 
+/** WHOLE_TEXT finds the whole text that opens the introduction of a recited text, as wholeText writes it. */
+export const WHOLE_TEXT = /<div class="whole-text (?:poem|prose)">[\s\S]*?<\/div>/u;
+
+/**
+ * wholeText is the whole of a poem or passage as a textbook sets it out before working through it, as a block of HTML,
+ * which Markdown passes through: its title, its author and dynasty, then a poem a sentence a line, or a passage as one
+ * paragraph. The web app and the apps set it in larger type with wider lines, a poem centred.
+ */
+export function wholeText(poem: Poem): string {
+  return [
+    `<div class="whole-text ${poem.kind}">`,
+    `<p class="whole-title">${poem.title["zh-CN"]}</p>`,
+    `<p class="whole-by">${poem.author["zh-CN"]}〔${poem.dynasty["zh-CN"]}〕</p>`,
+    ...body(poem)
+      .split("\n")
+      .map((row) => `<p>${row}</p>`),
+    "</div>",
+  ].join("\n");
+}
+
 /** partner is the line read together with line i in a check: the one it runs on into, or else the one before it. */
 const partner = (lines: readonly Line[], i: number): number =>
   (i + 1 < lines.length && !ENDS.includes(lines[i]!.mark)) || i === 0 ? i + 1 : i - 1;
@@ -271,9 +291,10 @@ export function poemTopic(
 
   const first = lines[0]!;
   const last = lines[n - 1]!;
+  const whole = wholeText(poem);
   const intro = t(
-    `"${poem.title.en}" (${title}) is a work by ${poem.author.en} of the ${poem.dynasty.en} dynasty, ${n} ${w.line}s long, which opens with ${first.text} (${first.meaning}) and ends with ${last.text} (${last.meaning}).\n\nReciting is not repeating characters until they stick. Understand first what each ${w.line} says: when one picture leads to the next, the order of the ${w.line}s follows. Then mind the few characters that are easy to miswrite. The three knowledge points practise these in turn: saying the ${w.line}s in order, knowing what they mean, and writing them correctly.`,
-    `《${title}》是${era(poem.dynasty["zh-CN"])}${poem.author["zh-CN"]}的作品，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${last.meaning}。\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
+    `${whole}\n\n"${poem.title.en}" (${title}) is a work by ${poem.author.en} of the ${poem.dynasty.en} dynasty, ${n} ${w.line}s long, which opens with ${first.text} (${first.meaning}) and ends with ${last.text} (${last.meaning}).\n\nReciting is not repeating characters until they stick. Understand first what each ${w.line} says: when one picture leads to the next, the order of the ${w.line}s follows. Then mind the few characters that are easy to miswrite. The three knowledge points practise these in turn: saying the ${w.line}s in order, knowing what they mean, and writing them correctly.`,
+    `${whole}\n\n《${title}》是${era(poem.dynasty["zh-CN"])}${poem.author["zh-CN"]}的作品，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${last.meaning}。\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
   );
 
   const a = lines[1]!;

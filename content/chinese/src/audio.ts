@@ -256,6 +256,9 @@ export function isRecorded(path: string): boolean {
 /** heardTalk asks for the recording of a talk by one speaker, its sentences read in turn, and gives its path. */
 export const heardTalk = (text: string): string => want("talk", `text ${text}`, () => textSsml(text));
 
+/** heardSsml asks for the recording an SSML document makes, read by one speaker, and gives its path. */
+export const heardSsml = (ssml: string): string => want("talk", `ssml ${ssml}`, () => ssml);
+
 /** heardPassage asks for the recording of a reading passage read aloud and gives its name, which a passage's audio holds. */
 export const heardPassage = (body: string): string =>
   want("talk", `passage ${body}`, () => passageSsml(body)).slice("audio/chinese/".length);

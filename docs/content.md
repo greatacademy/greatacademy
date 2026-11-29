@@ -40,6 +40,8 @@ same("$3 + 4$");   // identical in every locale
 
 The compiler and the generator sampler reject texts that are empty in any locale.
 
+Markdown may hold HTML, which the web app and the apps render as written. Two kinds are shared by every subject: pinyin over characters, as `<ruby>字<rt>zì</rt></ruby>`, and the whole text of a poem or passage, a block `<div class="whole-text poem">` or `<div class="whole-text prose">` with no blank line inside, holding one `<p>` each for the title (`whole-title`), the author and dynasty (`whole-by`) and every line or paragraph, which both apps set in larger type with wider lines than a question, a poem centred and prose indented.
+
 ## 3. Topics
 
 ```ts

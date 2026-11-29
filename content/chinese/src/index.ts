@@ -8,6 +8,7 @@ import { askChildRecordings, forChildren } from "./child.ts";
 import { chineseConversations } from "./conversations.ts";
 import { chineseCourses } from "./courses.ts";
 import { idiomLexicon } from "./idioms/index.ts";
+import { withOpenings } from "./opening.ts";
 import { ownCharacters, readingOf, withinReach } from "./reach.ts";
 import { chineseSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
@@ -24,7 +25,10 @@ export const chinese: SubjectDef = {
   mark: "文",
   hue: 25,
   topics: forChildren(
-    withinReach(withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf), chineseCourses),
+    withOpenings(
+      withinReach(withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf), chineseCourses),
+      chineseCourses,
+    ),
     chineseCourses,
   ),
   courses: chineseCourses,

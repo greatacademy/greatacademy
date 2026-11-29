@@ -7,7 +7,9 @@ import { type Text, withAudio } from "@ga/content";
 import { plainOf } from "@ga/subject-chinese";
 
 import { heardAloud, heardSyllable, isRecorded, readAs, saidSsml, speak } from "./audio.ts";
+import { wholeSsml } from "./opening.ts";
 import { carrierOf, isSyllable, toneLast } from "./reach.ts";
+import { WHOLE_TEXT } from "./recitation/poems.ts";
 
 /** INITIAL_SAID are the syllables the initials, and y and w, are said by when read alone. */
 const INITIAL_SAID: Readonly<Record<string, string>> = {
@@ -142,6 +144,7 @@ export const paragraphsOf = (markdown: string): readonly string[] =>
  * made; `always` asks for them even when tools/audio is not sampling, as for a text built once, such as an explanation.
  */
 export function readAloud(text: Text, always: boolean): Text {
-  const paths = paragraphsOf(text["zh-CN"]).map((p) => heardAloud(p, () => aloudSsml(p), always));
+  // A whole text that opens an introduction is read as a text, a pause between its rows, in the readings over it.
+  const paths = paragraphsOf(text["zh-CN"]).map((p) => heardAloud(p, () => (WHOLE_TEXT.test(p) ? wholeSsml(p) : aloudSsml(p)), always));
   return paths.length > 0 && paths.every(isRecorded) ? withAudio(text, "zh-CN", paths) : text;
 }

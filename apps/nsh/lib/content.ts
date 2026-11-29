@@ -131,6 +131,8 @@ figure{margin:.75em 0 0}figcaption{margin-top:.5em;color:${palette.muted};font-s
 .figure-ga svg text{fill:currentColor;stroke:none;font-family:inherit}
 rt{font-size:.6em;font-weight:400}.gloss{position:relative;border-bottom:1px dotted currentColor}.gloss:focus{outline:none}
 .gloss:hover::after,.gloss:focus::after{content:attr(data-gloss);position:absolute;top:100%;left:0;z-index:10;width:max-content;max-width:16rem;margin-top:.25em;padding:.25em .5em;border:1px solid ${palette.muted};border-radius:6px;background:${palette.surface ?? "Canvas"};color:${palette.ink};font-size:.875em;font-weight:400;line-height:1.4;white-space:normal}
+.whole-text{margin:.5em 0 1.25em;font-size:1.25em;line-height:2.1;letter-spacing:.05em}.whole-text p+p{margin-top:.25em}.whole-text.poem{text-align:center}
+.whole-text.prose p:not(.whole-title,.whole-by){text-indent:2em}.whole-text .whole-title{text-align:center;font-weight:600}.whole-text .whole-by{text-align:center;margin-bottom:.5em;color:${palette.muted};font-size:.8em}
 .figure-ga .accent{color:${palette.accent}}.figure-ga .action{color:${palette.warn}}.figure-ga .result{color:${palette.good}}
 </style>${options.head ?? ""}</head><body>${body}<script>
 function post(m){if(window.nsh)window.nsh.postMessage(JSON.stringify(m))}

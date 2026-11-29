@@ -40,7 +40,12 @@ export function asked(problem: Problem): ReadonlySet<string> {
 type Known = (char: string) => boolean;
 
 /** annotated writes pinyin over a text's untaught Chinese. */
-const annotated = (text: Text, known: Known): Text => ({ en: text.en, "zh-CN": withPinyin(text["zh-CN"], known, readRun) });
+const annotated = (text: Text, known: Known): Text => ({
+  en: text.en,
+  "zh-CN": withPinyin(text["zh-CN"], known, readRun),
+  // A recording of the English form, as of a whole text that opens the introduction, still reads it.
+  ...(text.audio?.en && { audio: { en: text.audio.en } }),
+});
 
 /** forChild writes pinyin over a text's untaught Chinese and has it read aloud. */
 const forChild = (text: Text, known: Known, always: boolean): Text => readAloud(annotated(text, known), always);
