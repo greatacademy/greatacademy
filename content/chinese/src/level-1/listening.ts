@@ -463,11 +463,11 @@ export interface ReadItem {
   readonly word: LevelOneWord;
 }
 
-/** phrasesOf are the parts of a text between its punctuation, where a reader pauses. */
+/** phrasesOf are the parts of a text between the punctuation where a reader pauses; quotation and title marks are no pause. */
 export const phrasesOf = (text: string): readonly string[] =>
   text
-    .split(/[，、；：。！？…—“”‘’（）《》\s]+/u)
-    .map((p) => p.trim())
+    .split(/[，、；：。！？…—（）\s]+/u)
+    .map((p) => p.replace(/[“”‘’《》]/gu, "").trim())
     .filter((p) => p !== "");
 
 /** hanCount is the number of characters of a text, punctuation left out. */
@@ -616,8 +616,8 @@ export function speakingBanks(spec: UnitSpeechSpec): {
         prompt: t(`Read the sentence aloud:\n\n> ${s}`, `大声朗读这个句子：\n\n> ${s}`),
         listen: [readAudio[i]!],
         solution: t(
-          `**Step 1: find the unit's word.** ${boldIn(s, w.word)} Keep **${w.word}** ${w.written} together.\n\n**Step 2: read it in its parts.** ${pauseStep(s).en}\n\n**Check.** Read it once more with the recording: ${n} characters, none added or left out, and **${w.word}** said in one go.`,
-          `**第一步：找出本单元的词。** ${boldIn(s, w.word)}“${w.word}”${w.written}要连起来读。\n\n**第二步：按段落读。** ${pauseStep(s)["zh-CN"]}\n\n**检验。** 跟着录音再读一遍：${n}个字，不加字、不漏字，“${w.word}”一口气读出来。`,
+          `**Step 1: find the unit's word.** ${boldIn(s, w.word)} ${w.syllables.length > 1 ? `Keep **${w.word}** ${w.written} together.` : `Say **${w.word}** ${w.written} clearly.`}\n\n**Step 2: read it in its parts.** ${pauseStep(s).en}\n\n**Check.** Read it once more with the recording: ${n} characters, none added or left out, and **${w.word}** said ${w.syllables.length > 1 ? "in one go" : "clearly"}.`,
+          `**第一步：找出本单元的词。** ${boldIn(s, w.word)}“${w.word}”${w.written}${w.syllables.length > 1 ? "要连起来读" : "要读清楚"}。\n\n**第二步：按段落读。** ${pauseStep(s)["zh-CN"]}\n\n**检验。** 跟着录音再读一遍：${n}个字，不加字、不漏字，“${w.word}”${w.syllables.length > 1 ? "一口气读出来" : "读得清清楚楚"}。`,
         ),
       },
       "read",

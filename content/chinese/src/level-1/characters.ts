@@ -2,7 +2,7 @@
 // meaning, read in pinyin and given its meaning, the meaning in the learner's language.
 
 import { same, slimmed, type Text, type TopicDef, t } from "@ga/content";
-import { point, toneless, typed, typedGenerator } from "@ga/subject-chinese";
+import { point, toneless, typed, typedGenerator, zhQuote } from "@ga/subject-chinese";
 import { knownCharacters } from "../characters/index.ts";
 import { rareReadings } from "../characters/rare.ts";
 import { toneName, typedAs } from "../characters/teach.ts";
@@ -131,11 +131,11 @@ export function notTheCharacter(
     return looks || !batch.has(d.char)
       ? t(
           `${d.char} only looks like ${c.char}: it is read ${d.reading} and means "${d.meaning.en}", not "${c.meaning.en}".`,
-          `“${d.char}”只是和“${c.char}”长得像，它读 ${d.reading}，意思是“${d.meaning["zh-CN"]}”，不是“${c.meaning["zh-CN"]}”。`,
+          `“${d.char}”只是和“${c.char}”长得像，它读 ${d.reading}，意思是${zhQuote(d.meaning["zh-CN"])}，不是${zhQuote(c.meaning["zh-CN"])}。`,
         )
       : t(
           `${d.char}, another character of this set, is read ${d.reading} and means "${d.meaning.en}", not "${c.meaning.en}".`,
-          `“${d.char}”是这一组的另一个字，读 ${d.reading}，意思是“${d.meaning["zh-CN"]}”，不是“${c.meaning["zh-CN"]}”。`,
+          `“${d.char}”是这一组的另一个字，读 ${d.reading}，意思是${zhQuote(d.meaning["zh-CN"])}，不是${zhQuote(c.meaning["zh-CN"])}。`,
         );
   }
   if (o.kind === "native") {
@@ -144,7 +144,7 @@ export function notTheCharacter(
     return t(
       // The words it is taught with in school are above the level, so the English names only its reading.
       `${char} only looks like ${c.char}: it is read ${o.reading}, and "${c.meaning.en}" is written ${c.char}.`,
-      `“${char}”只是和“${c.char}”长得像，它读 ${o.reading}，是${two.map((w) => `“${w}”`).join("")}的“${char}”；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
+      `“${char}”只是和“${c.char}”长得像，它读 ${o.reading}，是${two.map((w) => `“${w}”`).join("")}的“${char}”；${zhQuote(c.meaning["zh-CN"])}要写“${c.char}”。`,
     );
   }
   // A character of a later level is not yet known here; a rarer one is named with its reading.
@@ -152,11 +152,11 @@ export function notTheCharacter(
   return rare
     ? t(
         `${char} only looks like ${c.char}: it is another, rarer character, read ${rare}, and "${c.meaning.en}" is written ${c.char}.`,
-        `“${char}”只是和“${c.char}”长得像，是另一个不常用的字，读 ${rare}；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
+        `“${char}”只是和“${c.char}”长得像，是另一个不常用的字，读 ${rare}；${zhQuote(c.meaning["zh-CN"])}要写“${c.char}”。`,
       )
     : t(
         `${char} only looks like ${c.char}: it is another character, and "${c.meaning.en}" is written ${c.char}.`,
-        `“${char}”只是和“${c.char}”长得像，是另一个字；“${c.meaning["zh-CN"]}”要写“${c.char}”。`,
+        `“${char}”只是和“${c.char}”长得像，是另一个字；${zhQuote(c.meaning["zh-CN"])}要写“${c.char}”。`,
       );
 }
 
@@ -170,11 +170,11 @@ export function checkApart(
   if (l)
     return t(
       `**Check.** ${c.char} is not ${l.char}, which looks like it: ${l.char} is read ${l.reading} and means "${l.meaning.en}".`,
-      `**检验。** “${c.char}”不是和它长得像的“${l.char}”：“${l.char}”读 ${l.reading}，意思是“${l.meaning["zh-CN"]}”。`,
+      `**检验。** “${c.char}”不是和它长得像的“${l.char}”：“${l.char}”读 ${l.reading}，意思是${zhQuote(l.meaning["zh-CN"])}。`,
     );
   return t(
     `**Check.** Go the other way: the character read ${c.reading} that means "${c.meaning.en}" is ${c.char}, and its shape is the one asked.`,
-    `**检验。** 反过来想：读 ${c.reading}、意思是“${c.meaning["zh-CN"]}”的字是“${c.char}”，字形和题目对得上。`,
+    `**检验。** 反过来想：读 ${c.reading}、意思是${zhQuote(c.meaning["zh-CN"])}的字是“${c.char}”，字形和题目对得上。`,
   );
 }
 
@@ -213,7 +213,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
       wrong,
       solution: t(
         `The meaning "${c.meaning.en}" is written **${c.char}**, read ${c.reading}.\n\n${apartCheck(c).en}`,
-        `“${c.meaning["zh-CN"]}”这个意思写作 **${c.char}**，读 ${c.reading}。\n\n${apartCheck(c)["zh-CN"]}`,
+        `${zhQuote(c.meaning["zh-CN"])}这个意思写作 **${c.char}**，读 ${c.reading}。\n\n${apartCheck(c)["zh-CN"]}`,
       ),
       reasons: [looks(c, wrong[0].en), looks(c, wrong[1].en), looks(c, wrong[2].en)],
     };
@@ -237,7 +237,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
       if (d) {
         return t(
           `${w} is the reading of ${d.char}, which means "${d.meaning.en}"; ${c.char} is read ${c.reading}.`,
-          `${w} 是“${d.char}”的读音，“${d.char}”的意思是“${d.meaning["zh-CN"]}”；“${c.char}”读 ${c.reading}。`,
+          `${w} 是“${d.char}”的读音，“${d.char}”的意思是${zhQuote(d.meaning["zh-CN"])}；“${c.char}”读 ${c.reading}。`,
         );
       }
       return t(`${w} is another syllable; ${c.char} is read ${c.reading}.`, `${w} 是另一个音节；“${c.char}”读 ${c.reading}。`);
@@ -245,8 +245,8 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     const also =
       c.shownOthers.length > 0
         ? t(
-            ` In some words it is read ${c.shownOthers.join(", ")}, but that reading is never among the options.`,
-            `在有些词里它读 ${c.shownOthers.join("、")}，但这个读音不会出现在选项里。`,
+            ` In some words it is read ${c.shownOthers.join(", ")}; what is asked here is its reading on its own.`,
+            `在有些词里它读 ${c.shownOthers.join("、")}；这里问的是它单独的读音。`,
           )
         : t("", "");
     const mark =
@@ -265,7 +265,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
       wrong,
       solution: t(
         `**${c.char}** means "${c.meaning.en}" and is one syllable: **${c.reading}**, with ${tone.name.en}.${also.en}\n\n${mark.en}`,
-        `**${c.char}**的意思是“${c.meaning["zh-CN"]}”，读一个音节：**${c.reading}**，${tone.name["zh-CN"]}。${also["zh-CN"]}\n\n${mark["zh-CN"]}`,
+        `**${c.char}**的意思是${zhQuote(c.meaning["zh-CN"])}，读一个音节：**${c.reading}**，${tone.name["zh-CN"]}。${also["zh-CN"]}\n\n${mark["zh-CN"]}`,
       ),
       reasons: [notThe(wrong[0].en), notThe(wrong[1].en), notThe(wrong[2].en)],
     };
@@ -286,11 +286,11 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
       inBatch.has(d.char) && !c.looks.includes(d.char)
         ? t(
             `"${d.meaning.en}" is the meaning of ${d.char} (${d.reading}), another character of this set.`,
-            `“${d.meaning["zh-CN"]}”是这一组另一个字“${d.char}”（${d.reading}）的意思。`,
+            `${zhQuote(d.meaning["zh-CN"])}是这一组另一个字“${d.char}”（${d.reading}）的意思。`,
           )
         : t(
             `"${d.meaning.en}" is the meaning of ${d.char} (${d.reading}), which only looks like ${c.char}.`,
-            `“${d.meaning["zh-CN"]}”是“${d.char}”（${d.reading}）的意思，“${d.char}”只是和“${c.char}”长得像。`,
+            `${zhQuote(d.meaning["zh-CN"])}是“${d.char}”（${d.reading}）的意思，“${d.char}”只是和“${c.char}”长得像。`,
           );
     return {
       shown: same(c.char),
@@ -298,7 +298,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
       wrong: [picked[0]!.meaning, picked[1]!.meaning, picked[2]!.meaning],
       solution: t(
         `**${c.char}** is read ${c.reading}.\n\nIt means "${c.meaning.en}".\n\n${apartCheck(c).en}`,
-        `**${c.char}**读 ${c.reading}。\n\n它的意思是“${c.meaning["zh-CN"]}”。\n\n${apartCheck(c)["zh-CN"]}`,
+        `**${c.char}**读 ${c.reading}。\n\n它的意思是${zhQuote(c.meaning["zh-CN"])}。\n\n${apartCheck(c)["zh-CN"]}`,
       ),
       reasons: [notThe(picked[0]!), notThe(picked[1]!), notThe(picked[2]!)],
     };
@@ -332,10 +332,10 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     seenLike
       ? locale === "en"
         ? `> **Watch out.** ${seen.char} and ${seenLike.char} look alike but mean different things: ${seenLike.char} means "${seenLike.meaning.en}". Check each part of the shape before you choose.`
-        : `> **注意。** “${seen.char}”和“${seenLike.char}”长得像，意思却不同：“${seenLike.char}”的意思是“${seenLike.meaning["zh-CN"]}”。选之前要把字形的每一部分看清楚。`
+        : `> **注意。** “${seen.char}”和“${seenLike.char}”长得像，意思却不同：“${seenLike.char}”的意思是${zhQuote(seenLike.meaning["zh-CN"])}。选之前要把字形的每一部分看清楚。`
       : locale === "en"
         ? `> **Watch out.** Characters of one set are easy to swap: ${seen.char} means "${seen.meaning.en}", and ${mate.char} means "${mate.meaning.en}". Tie each shape to its own meaning.`
-        : `> **注意。** 同一组的字容易记混：“${seen.char}”的意思是“${seen.meaning["zh-CN"]}”，“${mate.char}”的意思是“${mate.meaning["zh-CN"]}”。每个字形要对上它自己的意思。`;
+        : `> **注意。** 同一组的字容易记混：“${seen.char}”的意思是${zhQuote(seen.meaning["zh-CN"])}，“${mate.char}”的意思是${zhQuote(mate.meaning["zh-CN"])}。每个字形要对上它自己的意思。`;
   return {
     id,
     title: spec.title,
@@ -345,7 +345,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
     ),
     intro: t(
       `These ${batch.length} characters each write one syllable and one meaning. Take **${first.char}**: it is read **${first.reading}** and means "${first.meaning.en}". You will go from the meaning to the character, from the character to its pinyin, and from the character to its meaning.\n\n${list("en")}`,
-      `这${batch.length}个字，每个字读一个音节、表示一个意思。比如 **${first.char}**：读 **${first.reading}**，意思是“${first.meaning["zh-CN"]}”。下面要从意思找字，从字读出拼音，再从字说出意思。\n\n${list("zh-CN")}`,
+      `这${batch.length}个字，每个字读一个音节、表示一个意思。比如 **${first.char}**：读 **${first.reading}**，意思是${zhQuote(first.meaning["zh-CN"])}。下面要从意思找字，从字读出拼音，再从字说出意思。\n\n${list("zh-CN")}`,
     ),
     prerequisites: [...spec.prerequisites],
     encompasses: [],
@@ -357,7 +357,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
         t("Finding the Character", "按意思找字"),
         t(
           `Each character writes a meaning, and it is found by its whole shape. Take "${seen.meaning.en}": it is written **${seen.char}**, read ${seen.reading}.\n\n${likeWatch("en")}`,
-          `每个字表示一个意思，要靠整个字形找到它。比如“${seen.meaning["zh-CN"]}”，写作 **${seen.char}**，读 ${seen.reading}。\n\n${likeWatch("zh-CN")}`,
+          `每个字表示一个意思，要靠整个字形找到它。比如${zhQuote(seen.meaning["zh-CN"])}，写作 **${seen.char}**，读 ${seen.reading}。\n\n${likeWatch("zh-CN")}`,
         ),
         askedGenerator(t("Which character has this meaning?", "哪个汉字是这个意思？"), form),
       ),
@@ -375,7 +375,7 @@ function buildLevelOneCharacterTopic(spec: LevelOneCharacterSpec): TopicDef {
         t("Knowing the Meaning", "说出字义"),
         t(
           `Say what a character means before you look at the choices. Take **${seen.char}** (${seen.reading}): it means "${seen.meaning.en}".\n\n${likeWatch("en")}`,
-          `先想一想字的意思，再看选项。比如 **${seen.char}**（${seen.reading}）：意思是“${seen.meaning["zh-CN"]}”。\n\n${likeWatch("zh-CN")}`,
+          `先想一想字的意思，再看选项。比如 **${seen.char}**（${seen.reading}）：意思是${zhQuote(seen.meaning["zh-CN"])}。\n\n${likeWatch("zh-CN")}`,
         ),
         askedGenerator(t("What does this character mean?", "这个汉字是什么意思？"), meaning),
       ),

@@ -800,7 +800,7 @@ export const POETRY_10 = `
 ≈ 以“一粒”和“整片”对比，以颜色代替幼苗，用“顶开”写出力量，形象有力 | 一粒绿，顶开了整片大地
 % “一粒”极小，“整片大地”极大，小与大的对比突出了生命的力量；“绿”字用颜色代替嫩芽，鲜明；“顶开”是一个用力的动作，好像种子真的把大地推开了。 | “One speck” against “the whole earth” sets small against vast and stresses life's force; “green” names the shoot by colour; “push open” is a forceful act, as if the seed truly shoved the earth aside.
 - 用了大量的形容词，辞藻华丽 ~misread
-- 写的是真实发生的事，没有夸张 ~imagined
+- 写的是真实发生的事，没有夸张 ~figurative
 ?2 这首诗的结构有什么特点？ | How is the poem built?
 ≈ 按种子埋下、等待、破土的过程来写，层层推进，结尾达到高潮 | 把自己埋进土里 | 雨来过，又走了 | 直到某个早晨
 - 先写结果，再倒回去写经过 ~wrongorder
@@ -1234,7 +1234,7 @@ export const POETRY_10 = `
 ?2 “一下的什么”故意不说完，有什么效果？ | What does leaving 一下的什么 unfinished do?
 ≈ 留下空白，让读者自己体会少了的是奶奶摇扇的那份爱，含蓄有余味 | 一下的什么 | 总觉得少了一下
 - 诗人忘了要写什么，所以没有写完 ~misread
-- 说明“我”在说梦话 ~imagined
+- 说明“我”在说梦话 ~unsaid
 ?2 诗中的“蒲扇”有什么作用？ | What part does the fan play?
 ≈ 是贯穿全诗的线索，寄托了“我”对奶奶的思念 | 只有奶奶手里的一把蒲扇 | 扇子还搭在我的肚子上
 - 介绍一种夏天用的工具，说明蒲扇比空调好用 ~role
@@ -1415,7 +1415,7 @@ export const POETRY_10 = `
 ?2 “一根竹篙/在水里，一下，又一下/把我往前推”是真实的情景吗？ | Is the pole pushing “me” on a real scene?
 ≈ 不是，是“我”的感受，用想象的画面写出父亲的爱一直在推“我”前进 | 我都觉得身后有一条河 | 把我往前推
 - 是真实的，父亲一直跟在“我”身后撑着船送“我” ~real
-- 是“我”做的一个梦 ~imagined
+- 是“我”做的一个梦 ~figurative
 ?2 这首诗是按什么顺序写的？ | In what order is the poem written?
 ≈ 由父亲撑船写到“我”坐船读书，再写到“我”远行，最后写心里的感受 | 父亲是撑船的 | 我坐过他的船 | 后来我坐过很大的船
 - 先写“我”远行，再回忆小时候 ~wrongorder
@@ -1590,7 +1590,7 @@ export const POETRY_10 = `
 ?2 “镜子里的人笑了/今天就是好日子”是什么意思？ | What does this saying mean?
 ≈ 心情好，日子就好；快乐要靠自己去创造 | 镜子里的人笑了 | 今天就是好日子
 - 镜子能看出今天的天气好不好 ~real
-- 镜子里住着另一个人 ~imagined
+- 镜子里住着另一个人 ~figurative
 ?2 诗中两次写到“笑一笑”，有什么作用？ | What do the two 笑一笑 do?
 ≈ 前后照应，写出“我”学着外婆的样子生活，把外婆的乐观传了下来 | 然后对着镜子，笑一笑 | 有时候我也对着它笑一笑
 - 说明“我”和外婆都很爱笑，是一家人里最开心的两个人 ~onepart

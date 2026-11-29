@@ -1,7 +1,7 @@
 import { t } from "@ga/content";
 import { describe, expect, it } from "vitest";
-
-import { type Glossary, noteOf, reasonOf } from "./grammar-reasons.ts";
+import { besideGap } from "./grammar.ts";
+import { type Glossary, itIs, noteOf, reasonOf } from "./grammar-reasons.ts";
 
 /** glossary is a few taught words: 只好, an adverb whose English gloss starts “to …”, and 白, an adverb read as a noun. */
 const glossary: Glossary = {
@@ -43,5 +43,34 @@ describe("noteOf", () => {
   it("reads 呢 at the end of a statement as no question", () => {
     expect(noteOf("呢", glossary, "他在写字呢。")?.en).toMatch(/not a question/);
     expect(noteOf("呢", glossary, "你呢？")?.en).toMatch(/question/);
+  });
+});
+
+describe("besideGap", () => {
+  const words: Glossary = {
+    ...glossary,
+    meanings: new Map([
+      ["垃圾", t("rubbish", "垃圾")],
+      ["收", t("to collect", "收")],
+    ]),
+  };
+
+  it("says a gap comes last only where the sentence ends after it, and names a comma that follows it", () => {
+    expect(besideGap("大家把垃圾收＿＿，放进袋子里。", words)["zh-CN"]).toBe("空白处在“垃圾收”后面，紧挨着“，”。");
+    expect(besideGap("大家把垃圾收＿＿。", words)["zh-CN"]).toBe("空白处在最后，前面是“垃圾收”。");
+  });
+});
+
+describe("itIs", () => {
+  it("says what a word does as a sentence, a register named with 是 or 在", () => {
+    expect(itIs("书面语，说凭借的手段或方式")).toBe("它是书面语，说凭借的手段或方式");
+    expect(itIs("口语里用在“被”字句的动词前面，加强语气")).toBe("它在口语里用在“被”字句的动词前面，加强语气");
+    expect(itIs("引出接受东西的人")).toBe("它引出接受东西的人");
+  });
+});
+
+describe("noteOf in a 把 sentence", () => {
+  it("reads 给 before the verb as adding weight, not as marking who receives", () => {
+    expect(noteOf("给", glossary, "他把这件事给忘了。")?.["zh-CN"]).toBe("“给”口语里用在“把”字句的动词前面，加强语气");
   });
 });

@@ -392,6 +392,10 @@ function movedOf(d: Difference): Moved | undefined {
   return undefined;
 }
 
+/** itIs puts 它 before what a word does, with 是 before a register (书面语，…) and 在 before 口语里 or 书面语里. */
+export const itIs = (note: string): string =>
+  /^(书面语|口语)，/u.test(note) ? `它是${note}` : /^(书面语|口语)里/u.test(note) ? `它在${note}` : `它${note}`;
+
 /** reorder says what a wrong order breaks: a word whose characters come apart, or the place of a word. */
 function reorder(d: Difference, glossary: Glossary): Text {
   const wrong = joined(d.wrong);
@@ -409,10 +413,10 @@ function reorder(d: Difference, glossary: Glossary): Text {
   if (broken) {
     const i = d.whole.indexOf(broken, d.at);
     const next = d.whole[i + 1];
-    const where = isMark(next) ? t("", "") : t(`, and here it stands before ${next}`, `，这里放在${q(next ?? "")}前面`);
+    const where = isMark(next) ? t("", "") : t(`, and here it stands before ${next}`, `，放在${q(next ?? "")}前面`);
     return t(
       `${broken} is not split here: its characters stand together${where.en}.`,
-      `这里的“${broken}”不能拆开，字要连在一起${where["zh-CN"]}。`,
+      `“${broken}”不能拆开，字要连在一起${where["zh-CN"]}。`,
     );
   }
   const moved = movedOf(d);
@@ -713,6 +717,11 @@ const IN_CONTEXT: readonly { readonly word: string; readonly cue: RegExp; readon
     word: "给",
     cue: /被[^，。]*给/,
     note: t("goes before the verb in a 被 sentence, in speech, and adds weight", "口语里用在“被”字句的动词前面，加强语气"),
+  },
+  {
+    word: "给",
+    cue: /把[^，。]*给/,
+    note: t("goes before the verb in a 把 sentence, in speech, and adds weight", "口语里用在“把”字句的动词前面，加强语气"),
   },
   {
     word: "个",
@@ -1044,9 +1053,9 @@ function replaced(d: Difference, glossary: Glossary, whole = true): Text {
   const sentence = joined(d.whole);
   const named = (x: string): Text | undefined => {
     const c = inContext(x, sentence);
-    if (c) return t(`${x}, which${c.en.startsWith(",") ? "" : " "}${c.en}`, `${q(x)}，它${c["zh-CN"]}`);
+    if (c) return t(`${x}, which${c.en.startsWith(",") ? "" : " "}${c.en}`, `${q(x)}，${itIs(c["zh-CN"])}`);
     const u = usage.get(x);
-    if (u) return t(`${x}, which ${u.note.en}`, `${q(x)}，它${u.note["zh-CN"]}`);
+    if (u) return t(`${x}, which ${u.note.en}`, `${q(x)}，${itIs(u.note["zh-CN"])}`);
     const m = glossary.meanings.get(x);
     return m && t(`${x}, “${m.en}”`, `${q(x)}（${m["zh-CN"]}）`);
   };

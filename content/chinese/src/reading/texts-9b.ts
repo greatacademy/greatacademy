@@ -813,8 +813,8 @@ export const FORMS_9 = `
 - 说明，介绍书包的用法 ~notargue
 ?1 这篇短文属于什么文学样式？ | What literary form is it?
 ≈ 童话，书包会说话，是想象出来的故事 | 小明的书包会说话 | 书包就叫起来
-- 新闻，报道了一件真实发生的事，小明真的丢了书包 ~imagined
-- 说明文，介绍书包 ~imagined
+- 新闻，报道了一件真实发生的事，小明真的丢了书包 ~notform
+- 说明文，介绍书包 ~notform
 ?1 短文中书包的话，用了什么修辞？ | What figure are the satchel's words?
 = 拟人 | 书包就叫起来：“哎哟，轻点儿！我肚子里装着你的课本呢。”
 - 比喻 ~nolikening
@@ -826,11 +826,11 @@ export const FORMS_9 = `
 ?2 作者为什么要虚构“书包会说话”？ | Why make the satchel talk?
 ≈ 借书包的话，生动有趣地告诉读者要爱护自己的东西 | 我也要休息，可你不能把我扔在泥里呀 | 从那以后，他每天都把书包轻轻地放好
 % 一个人随手扔书包，生活里很常见，直接说“要爱护书包”，读者未必听得进去。让书包自己叫疼、自己抱怨，读者就像听见了它的感受，道理就变得有趣、好懂。虚构是为了把道理讲得更动人。 | Tossing a satchel is common, and “take care of your things” might go unheard. Let the satchel cry out and complain, and the reader seems to hear it feel; the lesson becomes lively and clear. The invention serves the lesson.
-- 因为书包真的会说话，作者是照着自己亲眼看到的真事写的 ~imagined
+- 因为书包真的会说话，作者是照着自己亲眼看到的真事写的 ~figurative
 - 为了介绍书包的结构 ~misread
 ?2 结尾“它在笑”是写实还是想象？有什么作用？ | Is “it was smiling” real or imagined, and why?
 ≈ 是小明的想象，写出小明改正了坏习惯后心里的愉快 | 不过，小明总觉得，它在笑 | 书包再也没叫过
-- 是写实，书包真的笑了，小明在房间里听到了书包的笑声 ~imagined
+- 是写实，书包真的笑了，小明在房间里听到了书包的笑声 ~figurative
 - 是写实，有人在旁边笑 ~unsaid
 
 # 校园里的银杏
@@ -884,7 +884,7 @@ export const FORMS_9 = `
 ?2 结尾“我好像还能闻到那股淡淡的烟味”是写实还是想象？ | Is the smell at the end real or imagined?
 ≈ 是“我”的感觉和想象，“好像”说明不是真的闻到，表达对爷爷的怀念 | 我好像还能闻到那股淡淡的烟味 | 爷爷去世那年
 % 爷爷去世已经有些年了，烟袋也早就没人用，按理说不会还有烟味。“好像”两个字说明这是“我”的感觉：一拉开抽屉，就想起爷爷抽烟的样子。这是由真实的物件引起的想象，写出了“我”的怀念。 | Grandfather has been dead for years and the pipe long unused, so no smell should remain. 好像, “as if”, marks it as feeling: opening the drawer, he recalls the old man smoking. A real object stirs an imagined smell, and shows his longing.
-- 是写实，抽屉里放着烟袋，真的还有烟味，“我”一打开就闻到了，味道很浓 ~imagined
+- 是写实，抽屉里放着烟袋，真的还有烟味，“我”一打开就闻到了，味道很浓 ~figurative
 - 是写实，“我”也开始抽烟了 ~unsaid
 ?2 这篇文章是叙事散文，它的内容来自哪里？ | Where does this narrative prose come from?
 ≈ 来自作者真实的生活和对爷爷的回忆 | 爷爷有一杆烟袋 | 爷爷去世那年，我把烟袋收进了自己的抽屉
@@ -902,8 +902,8 @@ export const FORMS_9 = `
 从那以后，人们每到中秋，都要抬头看看月亮，说是在看那只捣药的兔子。
 ?1 这篇短文属于什么文学样式？ | What form is this piece?
 ≈ 神话传说，讲的是月亮上的白兔捣药救人的故事 | 很久以前，月亮上住着一只白兔 | 捣出来的药，能治好人间的病
-- 科学小品，介绍月亮上的知识和月亮的样子，告诉读者月亮离地球有多远 ~imagined
-- 新闻报道，报道一次瘟疫 ~imagined
+- 科学小品，介绍月亮上的知识和月亮的样子，告诉读者月亮离地球有多远 ~notform
+- 新闻报道，报道一次瘟疫 ~notform
 ?1 全文主要用了什么表达方式？ | What mode does it mainly use?
 ≈ 记叙，按时间顺序讲了白兔捣药、送药的经过 | 有一年，人间闹瘟疫 | 药捣好了 | 从那以后
 - 说明，介绍白兔捣药的方法和步骤，先放药再慢慢捣 ~notargue
@@ -919,11 +919,11 @@ export const FORMS_9 = `
 ?2 这个传说为什么要虚构白兔救人的故事？ | Why invent the tale of the rescuing hare?
 ≈ 寄托人们战胜疾病的愿望，也解释了中秋看月亮的习俗 | 照到哪里，哪里的病人就好了起来 | 人们每到中秋，都要抬头看看月亮
 % 瘟疫让很多人病倒，人们盼着有药能治好所有人，这个愿望在现实里很难实现，就放进了故事里。故事最后落到中秋看月亮的习俗上，又给这个真实的习俗一个美丽的来历。虚构的故事寄托着真实的愿望。 | Plague struck many, and people longed for a cure for all, a wish hard to meet in life, so it went into a tale. The tale ends with the real custom of moon-gazing at mid-autumn and gives it a lovely origin. The invented story holds a real wish.
-- 因为月亮上真的有兔子，古代的人早就用眼睛看到了，所以写下来 ~imagined
+- 因为月亮上真的有兔子，古代的人早就用眼睛看到了，所以写下来 ~figurative
 - 为了介绍治病的药方 ~misread
 ?2 读神话传说，应该怎样看待其中虚构的内容？ | How should one read what such a tale invents?
 ≈ 知道它不是真事，体会其中寄托的愿望和感情 | 很久以前，月亮上住着一只白兔 | 人们每到中秋，都要抬头看看月亮
-- 把它当成真实的历史来读，相信里面写的都是真事 ~imagined
+- 把它当成真实的历史来读，相信里面写的都是真事 ~figurative
 - 认为它是假的，没有价值 ~misread
 
 # 一张照片
@@ -981,11 +981,11 @@ export const FORMS_9 = `
 ?2 作者借梦虚构这些情节，想表达什么？ | What does the invented dream serve?
 ≈ 借梦写出“我”心里对考试的担心，提醒自己不能贪玩 | 主人在打游戏，根本不理我们 | 我一骨碌爬起来，翻开数学书
 % 梦里的“主人”在打游戏不复习，其实就是“我”自己；书本着急，其实是“我”心里着急。醒来后“我”马上翻开数学书，说明梦把心里的担心说了出来。虚构的梦，写的是真实的心情。 | The owner gaming instead of revising is the narrator himself; the books' worry is his own. Waking, he opens the maths book at once: the dream spoke his worry. An invented dream tells a real feeling.
-- 说明书本真的会说话，作者是照着自己经历过的真事写的 ~imagined
+- 说明书本真的会说话，作者是照着自己经历过的真事写的 ~figurative
 - 说明数学书比语文书好 ~misread
 ?2 这篇短文的虚构和童话里的虚构有什么不同？ | How does this invention differ from a fairy tale's?
 ≈ 它借“做梦”来虚构，梦醒后回到真实的生活，虚构是为了写真实的心理 | 我做了一个梦 | 我急得大叫一声，醒了。窗外天已经亮了
-- 没有不同，写的都是真事，都是作者亲身经历的，没有一点虚构的地方，童话也是真事 ~imagined
+- 没有不同，写的都是真事，都是作者亲身经历的，没有一点虚构的地方，童话也是真事 ~figurative
 - 它比童话更长 ~misread
 
 # 戏台
@@ -1028,8 +1028,8 @@ export const FORMS_9 = `
 路过的人看见了，都停下脚步：“这么硬的石头，它都钻出来了！”
 ?1 这篇短文属于什么文学样式？ | What form is it?
 ≈ 童话，种子会想、会说话，是想象出来的故事 | 种子想 | 一粒小草的种子离开了妈妈
-- 说明文，介绍草的种子是怎样飞行、怎样生长的 ~imagined
-- 新闻，报道一棵草 ~imagined
+- 说明文，介绍草的种子是怎样飞行、怎样生长的 ~notform
+- 新闻，报道一棵草 ~notform
 ?1 “把根一点一点地往下扎，把芽一点一点地往上顶”用了什么修辞？ | What figure is this sentence?
 = 对偶 | 把根一点一点地往下扎，把芽一点一点地往上顶
 - 比喻 ~nolikening
@@ -1045,12 +1045,12 @@ export const FORMS_9 = `
 ?2 作者把种子写得会想事情，有什么用意？ | Why give the seed thoughts?
 ≈ 借种子的想法，写出它面对困难不灰心的精神，让读者受到鼓舞 | 种子想：“这里这么挤，我能长大吗？” | 它没有灰心
 % 种子当然不会想事情，作者让它在石缝里问“我能长大吗”，又写它“没有灰心”，就把种子写成了一个遇到困难的人。读者看到它最后钻出了石缝，就像看到一个人战胜了困难。虚构让道理变得生动。 | A seed cannot think; given a question, can I grow?, and no despair, it becomes a person meeting hardship. Seeing it break from the rock, the reader sees a person overcome. The invention makes the lesson live.
-- 因为种子真的会想事情，作者用放大镜仔细观察过，发现种子真的在想 ~imagined
+- 因为种子真的会想事情，作者用放大镜仔细观察过，发现种子真的在想 ~figurative
 - 为了说明石头很硬 ~misread
 ?2 这篇童话和《会说话的书包》有什么相同的地方？ | What does it share with the talking satchel?
 ≈ 都把物写得像人一样，用虚构的故事讲道理 | 种子想 | 它没有灰心
-- 都是写真人真事，没有一点虚构，都是写实的散文 ~imagined
-- 都是新闻报道 ~imagined
+- 都是写真人真事，没有一点虚构，都是写实的散文 ~figurative
+- 都是新闻报道 ~notform
 
 # 外婆的菜园
 外婆家的后院有一个菜园，不大，却种了十几样菜。
@@ -1125,8 +1125,8 @@ export const FORMS_9 = `
 我很难过。我从春天走到秋天，走了那么远的路，就是想被人吃掉啊。
 ?1 这篇短文属于什么文学样式？ | What literary form is it?
 ≈ 童话，用一粒米的口气讲自己的经历，米会想、会说话 | 我是一粒米 | 我想对他说“谢谢”，可他听不见
-- 说明文，介绍水稻从播种到收割的过程，告诉读者大米是怎样来的 ~imagined
-- 新闻 ~imagined
+- 说明文，介绍水稻从播种到收割的过程，告诉读者大米是怎样来的 ~notform
+- 新闻 ~notform
 ?1 文章是按什么顺序写的？ | In what order is it told?
 ≈ 时间顺序，从春天写到夏天、秋天，再写到今天 | 春天，我还是一颗种子 | 夏天，太阳很毒 | 秋天，我变成了金黄的稻谷 | 今天，我躺在一个小朋友的碗里
 - 倒叙，先写米被倒进垃圾桶，再回忆春天种下去的事 ~wrongorder
@@ -1142,7 +1142,7 @@ export const FORMS_9 = `
 ?2 作者为什么要让一粒米来讲故事？ | Why let a grain of rice tell the story?
 ≈ 借米的经历和感受，让读者体会粮食来之不易，懂得珍惜粮食 | 我从春天走到秋天，走了那么远的路，就是想被人吃掉啊 | 我被倒进了垃圾桶
 % 如果直接说“要珍惜粮食”，读者听得多了，未必在意。让米自己讲从种子到饭碗的路，讲农民的汗水，再讲自己被倒掉时的难过，读者就像站在米的位置上，自然会心疼，也就懂得要珍惜。 | Told to save food, readers may shrug from habit. Let the rice tell its road from seed to bowl, the farmer's sweat, and its sorrow at being thrown away, and the reader stands in its place, feels for it, and learns.
-- 因为米真的会说话，作者把米说的话一句一句记了下来 ~imagined
+- 因为米真的会说话，作者把米说的话一句一句记了下来 ~figurative
 - 为了介绍城里的生活 ~misread
 ?2 文中写的种稻、收稻的过程是真实的吗？ | Is the growing and harvesting real?
 ≈ 是真实的，虚构的故事里写的是现实中水稻生长和收获的真实过程 | 被割下来，晒干，磨掉外衣 | 春天，我还是一颗种子
@@ -1157,8 +1157,8 @@ export const FORMS_9 = `
 后来，村里的人说，那是白鹤来报恩的。直到现在，桥栏上那只白鹤还在。
 ?1 这篇短文属于什么文学样式？ | What literary form is it?
 ≈ 民间传说，讲的是村里流传下来的一座桥的来历，带有神奇的色彩 | 村里的老人都说，这座桥是一只白鹤搭起来的 | 河上多了一座石桥
-- 新闻报道，报道了村里新修了一座石桥，方便了孩子们上学和大人赶集 ~imagined
-- 说明文，介绍石桥的结构 ~imagined
+- 新闻报道，报道了村里新修了一座石桥，方便了孩子们上学和大人赶集 ~notform
+- 说明文，介绍石桥的结构 ~notform
 ?1 第二段写“河水又宽又急”“一到涨水的时候，船就不敢开了”，在文中起什么作用？ | What does paragraph two do?
 ≈ 交代没有桥时村里人过河的困难，为后面白鹤搭桥作铺垫 | 河水又宽又急 | 一到涨水的时候，船就不敢开了
 - 介绍这条河里鱼很多，村里的人都靠打鱼过日子 ~role
@@ -1169,11 +1169,11 @@ export const FORMS_9 = `
 - 说明 ~notnarrate
 ?2 文中哪些是真实的，哪些是虚构的？ | What in it is real, and what invented?
 ≈ 村口的石桥和桥栏上的白鹤是真实的，白鹤一夜搭起石桥是虚构的 | 我们村口有一座石桥 | 直到现在，桥栏上那只白鹤还在 | 第二天早上，人们走到河边一看，河上多了一座石桥
-- 全都是真实的，白鹤真的在一夜之间搭起了一座石桥，村里的老人都亲眼看见了 ~imagined
+- 全都是真实的，白鹤真的在一夜之间搭起了一座石桥，村里的老人都亲眼看见了 ~figurative
 - 全都是虚构的，村里根本没有桥 ~real
 ?2 这个传说为什么要虚构“白鹤报恩”？ | Why invent the crane's repayment?
 ≈ 借神奇的故事，赞美善良的人会得到好报，也寄托了人们对石桥的感激 | 那是白鹤来报恩的 | 一个放牛的孩子把它抱回家
-- 为了告诉大家白鹤会搭桥，以后修桥可以请白鹤来帮忙 ~imagined
+- 为了告诉大家白鹤会搭桥，以后修桥可以请白鹤来帮忙 ~figurative
 - 为了介绍白鹤的样子 ~misread
 ?2 第四段写“叮叮当当的声音”，是真实还是想象？ | Is the clinking sound real or imagined?
 ≈ 是传说中的想象，写出白鹤连夜搭桥的神奇 | 河上传来叮叮当当的声音，一直响到天亮
@@ -1199,15 +1199,15 @@ export const FORMS_9 = `
 - 环境描写 ~nosetting
 ?1 这篇短文的写法有什么特点？ | What marks the way it is written?
 ≈ 用“如果”展开想象，想象中的事写得很具体，像真的一样 | 如果我是一只鸟 | 我要轻轻地敲敲窗户
-- 按时间顺序记录了作者一天里真实发生的事情，从早上一直写到晚上 ~imagined
+- 按时间顺序记录了作者一天里真实发生的事情，从早上一直写到晚上 ~figurative
 - 用对比的方法写鸟和人 ~nocompare
 ?2 文中哪些是想象，哪些是真实的？ | What in it is imagined, and what real?
 ≈ 变成鸟飞去看奶奶是想象，奶奶住在很远的山里、“我”想念奶奶是真实的 | 如果我是一只鸟 | 奶奶住在很远的山里 | 可惜，我不是一只鸟
-- 全都是真的，作者真的变成了一只鸟，飞到奶奶家去，还给奶奶唱了歌 ~imagined
+- 全都是真的，作者真的变成了一只鸟，飞到奶奶家去，还给奶奶唱了歌 ~figurative
 - 全都是想象，作者没有奶奶 ~real
 ?2 最后一段在文中起什么作用？ | What does the last paragraph do?
 ≈ 从想象回到现实，点明想象背后是对奶奶真实的思念 | 可惜，我不是一只鸟 | 我只能把这些写下来，寄给奶奶
-- 说明作者以后真的要变成一只鸟，现在先把计划写下来 ~imagined
+- 说明作者以后真的要变成一只鸟，现在先把计划写下来 ~figurative
 - 说明作者要去山里 ~unsaid
 ?2 作者为什么想象自己变成一只“鸟”，而不是别的东西？ | Why a bird, of all things?
 ≈ 鸟能飞，越过远远的山很快就能到奶奶家，正合作者想马上见到奶奶的心情 | 只要扇扇翅膀，越过几座山，就能落在她的窗台上 | 坐车要坐一整天
@@ -1255,8 +1255,8 @@ export const FORMS_9 = `
 第二天，老奶奶找到它，叹了口气：“可惜了，泡烂了一半。”
 ?1 这篇短文属于什么文学样式？ | What literary form is it?
 ≈ 寓言，借南瓜的故事讲一个道理 | 南瓜得意极了：“看，我最大，奶奶都舍不得摘我。” | 可惜了，泡烂了一半
-- 说明文，介绍南瓜怎样种、什么时候摘，告诉读者种南瓜的方法 ~imagined
-- 新闻 ~imagined
+- 说明文，介绍南瓜怎样种、什么时候摘，告诉读者种南瓜的方法 ~notform
+- 新闻 ~notform
 ?1 第二段南瓜说的话，用了什么描写？ | What kind of description are the pumpkin's words?
 ≈ 语言描写，写出南瓜骄傲、看不起别人的样子 | 你怎么这么小 | 你怎么这么细
 - 外貌描写，写出南瓜长得又大又圆，颜色金灿灿的，很好看 ~nospeech
@@ -1300,7 +1300,7 @@ export const FORMS_9 = `
 - 说明孩子们不爱上课 ~nocompare
 ?2 这篇短文写的是真实的事，还是想象的事？ | Is it real or imagined?
 ≈ 是想象的，写的是作者想象中二十年后回到教室的情景 | 二十年后的今天，我又走进了这间教室 | 屏幕上就出现了一座古代的城市
-- 是真实的，作者真的过了二十年，回到了自己以前读书的教室 ~imagined
+- 是真实的，作者真的过了二十年，回到了自己以前读书的教室 ~figurative
 - 是真实的，作者是老师 ~unsaid
 ?2 想象中的教室里，哪些东西是从现实中来的？ | What in the imagined room comes from life?
 ≈ 窗外的老槐树、夏天的蝉和孩子们下课追跑，这些都是作者现在就熟悉的 | 窗外那棵老槐树还在 | 和我们当年一模一样
@@ -1341,7 +1341,7 @@ export const FORMS_9 = `
 - 小林说的话 ~who
 ?2 文章最后一段写“我觉得这句话说得真对”，这一句写的是什么？ | What does the last sentence give?
 ≈ “我”从实验中得到的真实体会 | 我看着那瓶清水，觉得这句话说得真对 | 这一次，流出来的水清亮多了
-- “我”在想象以后长大了当一名科学家，每天都在实验室里做实验 ~imagined
+- “我”在想象以后长大了当一名科学家，每天都在实验室里做实验 ~real
 - 介绍净水器的用法 ~misread
 
 # 老街的早晨

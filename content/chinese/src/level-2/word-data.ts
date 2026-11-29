@@ -1064,7 +1064,7 @@ export const wordBatches: readonly LevelWordBatch[] = [
     data: `
 谈话 | tán huà | to have a talk | 两个人或几个人说话 | 老师找我＿＿，问我为什么迟到。
 微笑 | wēi xiào | to smile | 不出声地笑 | 她见到人都会＿＿。
-句 | jù | (measure word for sentences) | 用于话 | 他只说了一＿＿话就走了。
+句 | jù | (measure word for sentences) | 用来数话和诗文 | 他只说了一＿＿话就走了。
 复杂 | fù zá | complicated | 不简单 | 这个问题太＿＿了，我想不明白。
 重复 | chóng fù | to repeat | 再说一次或再做一次 | 我没听清楚，请你再＿＿一遍。
 以内 | yǐ nèi | within | 在一定的范围里 | 请在十分钟＿＿做完。

@@ -72,7 +72,7 @@ const NEAR = 2;
 const NUMERAL = /^[零一二两三四五六七八九十百千万亿几]+$/u;
 
 /** besideGap says where a gap is: after which words and before which, never cutting a word. */
-function besideGap(shown: string, glossary: Glossary): Text {
+export function besideGap(shown: string, glossary: Glossary): Text {
   const [left = "", right = ""] = shown.split(GAP);
   const before = wordsOf(left.split(BREAK).at(-1) ?? "", glossary, WHOLE);
   const after = wordsOf(right.split(BREAK)[0] ?? "", glossary, WHOLE);
@@ -83,8 +83,15 @@ function besideGap(shown: string, glossary: Glossary): Text {
   while (j < after.length && ([...after.slice(0, j).join("")].length < NEAR || (numeral(after[j - 1]) && numeral(after[j])))) j++;
   const l = before.slice(i).join("");
   const r = after.slice(0, j).join("");
+  // A mark beside the gap, where words go on past it, is named instead of saying the gap comes first or last.
+  const markBefore = /[，、：；]$/u.test(left) ? [...left].at(-1) : undefined;
+  const markAfter = /^[，、：；]/u.test(right) ? [...right][0] : undefined;
   if (l === "" && r === "") return t("The gap stands alone between the marks.", "空白处单独在标点之间。");
+  if (l === "" && markBefore)
+    return t(`The gap comes just after “${markBefore}” and before ${r}.`, `空白处紧跟在“${markBefore}”后面，后面是“${r}”。`);
   if (l === "") return t(`The gap comes first, before ${r}.`, `空白处在前面，后面是“${r}”。`);
+  if (r === "" && markAfter)
+    return t(`The gap comes after ${l}, just before “${markAfter}”.`, `空白处在“${l}”后面，紧挨着“${markAfter}”。`);
   if (r === "") return t(`The gap comes last, after ${l}.`, `空白处在最后，前面是“${l}”。`);
   return t(`The gap comes after ${l} and before ${r}.`, `空白处在“${l}”后面、“${r}”前面。`);
 }

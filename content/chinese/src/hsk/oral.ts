@@ -215,7 +215,7 @@ function answeringTopic(spec: OralSpec, data: string): TopicDef {
 
 /** parts splits a passage into parts of whole sentences, each at most PART_CHARS characters, or one long sentence alone. */
 export function parts(text: string): readonly string[] {
-  const sentences = text.match(/[^。！？]+[。！？]?/gu) ?? [];
+  const sentences = text.match(/[^。！？]+[。！？]*[”’]?/gu) ?? [];
   const out: string[] = [];
   let part = "";
   for (const s of sentences) {
@@ -263,8 +263,8 @@ function readingTopic(spec: OralSpec, data: string): TopicDef {
       `朗读用 HSK ${spec.name} 所考等级的词语写的短文，每次几句，像口语考试那样。`,
     ),
     intro: t(
-      `Take “${shown}”: you read it aloud as it is written. ${pauseStep(shown).en} The texts use the words of the levels HSK ${spec.name} tests, a few sentences at a time, as the advanced speaking test reads a passage aloud; a speech service hears every character.`,
-      `比如“${shown}”：照着原文大声读。${pauseStep(shown)["zh-CN"]}短文用的是 HSK ${spec.name} 所考等级的词语，每次读几句，像高级口语考试的朗读那样；语音服务会听你读的每个字。`,
+      `Take ${zhQuote(shown)}: you read it aloud as it is written. ${pauseStep(shown).en} The texts use the words of the levels HSK ${spec.name} tests, a few sentences at a time, as the advanced speaking test reads a passage aloud; a speech service hears every character.`,
+      `比如${zhQuote(shown)}：照着原文大声读。${pauseStep(shown)["zh-CN"]}短文用的是 HSK ${spec.name} 所考等级的词语，每次读几句，像高级口语考试的朗读那样；语音服务会听你读的每个字。`,
     ),
     prerequisites: [spec.after],
     encompasses: [],
@@ -277,8 +277,8 @@ function readingTopic(spec: OralSpec, data: string): TopicDef {
         `${id}-texts`,
         t("Reading a Text Aloud", "朗读短文"),
         t(
-          `Look through the text once before you start, so that no word surprises you. Read at a calm, even speed, keeping the words of a phrase together, pausing a little at commas and more at full stops. Take “${shown}”. ${pauseStep(shown).en}\n\n> **Watch out.** Read what is written, without adding, leaving out or repeating a character, even a small one such as 的 or 了: the reading is checked character by character.`,
-          `开始之前先看一遍，免得读到哪个词时卡住。用平稳、均匀的速度读，一个词组里的字连起来读，逗号处稍停，句号处多停一会儿。比如“${shown}”：${pauseStep(shown)["zh-CN"]}\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
+          `Look through the text once before you start, so that no word surprises you. Read at a calm, even speed, keeping the words of a phrase together, pausing a little at commas and more at full stops. Take ${zhQuote(shown)}. ${pauseStep(shown).en}\n\n> **Watch out.** Read what is written, without adding, leaving out or repeating a character, even a small one such as 的 or 了: the reading is checked character by character.`,
+          `开始之前先看一遍，免得读到哪个词时卡住。用平稳、均匀的速度读，一个词组里的字连起来读，逗号处稍停，句号处多停一会儿。比如${zhQuote(shown)}：${pauseStep(shown)["zh-CN"]}\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
         ),
         fromBank(bank),
       ),

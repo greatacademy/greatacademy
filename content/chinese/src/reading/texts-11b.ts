@@ -1067,7 +1067,7 @@ export const FOREIGN_11 = `
 - 打喷嚏病死了 ~misread
 ?2 小说结尾写一个人因为打喷嚏而死，用了什么手法？ | A man dies of a sneeze. What device is this?
 ≈ 夸张，用荒诞的结局写出小人物在等级制度下的恐惧和卑微 | 往沙发上一躺，就……死了 | 我把唾沫溅到他身上了
-- 写实，生活中常有这样的事 ~imagined
+- 写实，生活中常有这样的事 ~figurative
 - 象征，喷嚏象征疾病 ~misread
 ?2 “他没脱制服”这个细节有什么作用？ | What does the uniform do?
 ≈ 制服代表官阶和身份，他到死都被这种等级观念压着 | 他没脱制服 | 他穿上新制服，到将军那里去道歉
@@ -1166,7 +1166,7 @@ export const FOREIGN_11 = `
 ?2 小说的结尾有什么特点？ | What marks the ending?
 ≈ 出人意料，两个人说的身份正好颠倒，却又在情理之中 | 我很普通，在一家饭馆里当服务员 | 去俱乐部
 - 结尾在开头就已经告诉读者了 ~opposite
-- 结尾写姑娘和年轻人结了婚 ~imagined
+- 结尾写姑娘和年轻人结了婚 ~unsaid
 ?2 姑娘为什么要说自己很有钱？ | Why does she pretend to be rich?
 ≈ 她想在别人面前显得高贵，让人看重自己 | 我家很有钱，每天有人围着我转 | 那是我的车，司机在等我
 % 她其实在饭馆收钱，却说自己有钱、有车、有司机，还说烦透了富贵生活。这是想让对方看重她。小说没有说出她的心思，但从她的话和真实身份的对比可以读出来。 | A cashier claiming car and chauffeur: she wants to be thought grand.
@@ -1407,7 +1407,7 @@ export const FOREIGN_11 = `
 ?2 第二首诗写出了怎样的画面？ | What picture does the second make?
 ≈ 傍晚，一大片油菜花地，东边月亮升起，西边太阳落下，开阔明亮 | 油菜花开了 | 月亮在东边 | 太阳在西边
 - 深夜里漆黑一片 ~opposite
-- 一个人在油菜田里干活 ~imagined
+- 一个人在油菜田里干活 ~unsaid
 ?2 第三首诗表现了诗人怎样的感情？ | What feeling does the third show?
 ≈ 同情弱小，风趣幽默 | 瘦青蛙 | 别输掉 | 一茶在这里
 - 诗人很讨厌青蛙 ~opposite

@@ -656,7 +656,7 @@ export const POEMS_8 = `
 ?1 “即从巴峡穿巫峡，便下襄阳向洛阳”用了什么写法？ | How are the last two lines written?
 ≈ 连用四个地名，用“穿”“下”“向”写出想象中回乡的路程飞快 | 即从巴峡穿巫峡，便下襄阳向洛阳
 % 两句里接连出现巴峡、巫峡、襄阳、洛阳四个地名，中间只用“穿”“下”“向”几个动词连起来，一句之间就越过千里。诗人这时还在剑外，这是他想象中的回乡路线，“即”“便”写出了他恨不得马上动身的急切。 | Four places follow one another, Ba Gorge, Wu Gorge, Xiangyang, Luoyang, joined only by the verbs 穿, 下 and 向, so a line spans a thousand li. The poet is still beyond Jianmen: this is the way home as he imagines it, and 即 and 便 show his longing to set out at once.
-- 记录诗人已经走过的路线，他真的从巴峡穿过巫峡，又到了襄阳和洛阳 ~imagined
+- 记录诗人已经走过的路线，他真的从巴峡穿过巫峡，又到了襄阳和洛阳 ~supposed
 - 写沿途的山水很美 ~unsaid
 ?2 这首诗表达了诗人怎样的感情？ | What feeling does the poem carry?
 ≈ 听到失地收复的狂喜，和急于回到家乡的心情 | 喜欲狂 | 青春作伴好还乡 | 初闻涕泪满衣裳
@@ -713,7 +713,7 @@ export const POEMS_8 = `
 ?1 “散入春风满洛城”用了什么手法？ | What method is this line?
 ≈ 夸张和想象，写笛声随春风传遍全城 | 散入春风满洛城 | 谁家玉笛暗飞声
 - 拟人，写春风会吹笛子 ~unsaid
-- 写实，洛城里真的到处都有人在吹笛子，满城都是笛声 ~imagined
+- 写实，洛城里真的到处都有人在吹笛子，满城都是笛声 ~figurative
 ?1 “何人不起故园情”是什么句式？有什么作用？ | What kind of sentence is the last line, and to what end?
 ≈ 反问句，强调人人都会想起家乡，思乡之情更强烈 | 何人不起故园情
 % “何人不起”是用问的形式说出肯定的意思：哪个人能不想家呢？就是人人都想家。用反问比直接说“人人都想家”语气更强，也把诗人自己的思乡之情推广到所有听笛的人身上。 | 何人不起 asks in order to affirm: who would not think of home? Everyone does. Asking says it more strongly than a plain statement, and widens the poet's homesickness to all who hear the flute.

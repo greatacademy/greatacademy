@@ -717,8 +717,8 @@ export const POEMS_9 = `
 - 交代作者喝醉的原因 ~role
 ?2 结合作者的经历，“沙场秋点兵”写的是现实还是梦境？ | Is the review of troops real or a dream?
 ≈ 梦境，作者南归后长期被闲置，不能上前线，只能在梦中带兵 | 梦回吹角连营 | 沙场秋点兵 | 可怜白发生
-- 现实，作者正在前线带兵打仗，秋天在沙场上检阅自己的军队 ~imagined
-- 现实，作者在看别人练兵 ~imagined
+- 现实，作者正在前线带兵打仗，秋天在沙场上检阅自己的军队 ~dreamt
+- 现实，作者在看别人练兵 ~dreamt
 ?2 这首词表达了作者怎样的感情？ | What feeling does the poem carry?
 ≈ 渴望杀敌报国、收复失地的壮志，和壮志难酬的悲愤 | 了却君王天下事 | 可怜白发生 | 醉里挑灯看剑
 - 对朋友陈同甫的思念，盼着和他早日相见，一起喝酒 ~nomood
@@ -1033,7 +1033,7 @@ export const POEMS_9 = `
 ?2 诗人是在什么地方写泰山的？ | From where does the poet see the mountain?
 ≈ 在山下远望 | 会当凌绝顶
 % 最后两句说“会当凌绝顶”，将来一定要登上山顶，可见诗人这时还没有登上去。前面写的齐鲁青色、阴阳昏晓，都是从远处望去看到的泰山。 | 会当凌绝顶 says he will one day climb the top, so he is not yet there; the green over Qi and Lu and the light and shade are the mountain seen from afar.
-- 已经站在泰山最高的山顶上，往下看着周围一座座小山 ~imagined
+- 已经站在泰山最高的山顶上，往下看着周围一座座小山 ~supposed
 - 在家里看画 ~unsaid
 ?2 “荡胸生曾云，决眦入归鸟”写了什么？ | What do these lines describe?
 ≈ 层层云气让心胸激荡，睁大眼睛看飞回山林的鸟 | 荡胸生曾云，决眦入归鸟 | 曾，同“层”
@@ -1155,10 +1155,10 @@ export const POEMS_9 = `
 ?2 诗人是由什么想到赤壁之战的？ | What makes the poet think of the battle?
 = 一支埋在沙里的断戟 | 折戟沉沙铁未销
 - 诗人读了一本三国的历史书 ~unsaid
-- 看到了铜雀台 ~imagined
+- 看到了铜雀台 ~unsaid
 ?2 “铜雀春深锁二乔”是在假设什么？ | What does the last line suppose?
 ≈ 如果没有东风，吴国就会打败，二乔会被曹操关进铜雀台 | 东风不与周郎便 | 铜雀春深锁二乔
-- 说的是二乔真的被关在铜雀台里，过着孤单的日子 ~imagined
+- 说的是二乔真的被关在铜雀台里，过着孤单的日子 ~figurative
 - 二乔住在铜雀台 ~literal
 ?2 这首诗表达了诗人怎样的看法？ | What view does the poet give?
 ≈ 赤壁之战的胜利有偶然的机会，靠了东风的帮助 | 东风不与周郎便
@@ -1221,7 +1221,7 @@ export const POEMS_9 = `
 - 跟着鹤群飞 ~literal
 ?2 “便引诗情到碧霄”表达了什么？ | What does the last line express?
 ≈ 看到鹤高飞，诗人的诗兴也跟着飞上蓝天 | 晴空一鹤排云上 | 便引诗情到碧霄
-- 诗人想骑着鹤飞到天上去，再也不回来 ~imagined
+- 诗人想骑着鹤飞到天上去，再也不回来 ~figurative
 - 诗人在写云 ~onepart
 ?2 这首诗表现了诗人怎样的精神？ | What spirit does the poem show?
 ≈ 身处逆境也乐观向上，不随大家悲秋 | 我言秋日胜春朝 | 刘禹锡当时被贬到外地做官

@@ -366,7 +366,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
       if (clue)
         return t(
           `${clue.why.en} ${v.word} means "${v.meaning.en}", so it does not fit.`,
-          `${clue.why["zh-CN"]}，而“${v.word}”的意思是${zhQuote(v.meaning["zh-CN"])}，填不进去。`,
+          `线索是${zhQuote(clue.why["zh-CN"])}，而“${v.word}”的意思是${zhQuote(v.meaning["zh-CN"])}，填不进去。`,
         );
       return t(
         `With ${v.word}, "${v.meaning.en}", the sentence would read ${whole(w, v.word)} That is wrong or makes no sense.`,
@@ -383,7 +383,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
           ? `The sentence is ${whole(w)}\n\n${clue.why.en} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${whole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`
           : `The sentence is ${whole(w)} **${w.word}** (${pinyin(w)}) means "${w.meaning.en}".\n\n**Check.** Read the sentence whole with ${w.word} in the gap: ${whole(w, `**${w.word}**`)} It reads as one sentence, and "${w.meaning.en}" is what the words around the gap ask for.`,
         clue
-          ? `完整的句子是：${whole(w)}\n\n${clue.why["zh-CN"]}，“**${w.word}**”（${pinyin(w)}）的意思正是${zhQuote(w.meaning["zh-CN"])}。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${whole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`
+          ? `完整的句子是：${whole(w)}\n\n线索是${zhQuote(clue.why["zh-CN"])}，“**${w.word}**”（${pinyin(w)}）的意思正是${zhQuote(w.meaning["zh-CN"])}。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${whole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`
           : `完整的句子是：${whole(w)}“**${w.word}**”（${pinyin(w)}）的意思是：${w.meaning["zh-CN"]}。\n\n**检验。** 把“${w.word}”放进横线，完整读一遍：${whole(w, `**${w.word}**`)}句子通顺，横线前后的词要的正是${zhQuote(w.meaning["zh-CN"])}这个意思。`,
       ),
       reasons: [notThe(wrong[0]), notThe(wrong[1]), notThe(wrong[2])],
@@ -500,7 +500,7 @@ function buildLevelOneWordTopic(spec: LevelOneWordSpec): TopicDef {
         t("Using the Word", "选词填空"),
         t(
           `Read the whole sentence first, then try each word in the gap: only one makes the sentence say something true and complete. Take ${first.sentence}${first.clue ? ` ${first.clue.why.en}` : ""} With **${first.word}** it reads ${whole(first)}\n\n> **Watch out.** A word of the same theme can look right at a glance: with ${firstMate.word} the sentence would read ${whole(first, firstMate.word)}${first.clue ? ` ${firstMate.word} means "${firstMate.meaning.en}", which is not what the sentence needs.` : ""} Read the words just before and after the gap with the word in place.`,
-          `先读完整个句子，再把每个词放进横线处试一试：只有一个词能让句子通顺、意思完整。比如${zhQuote(first.sentence)}，${first.clue ? `${first.clue.why["zh-CN"]}，` : ""}填 **${first.word}**，就是：${whole(first)}\n\n> **注意。** 同一类的词乍一看也像能填：填“${firstMate.word}”，句子成了${zhQuote(whole(first, firstMate.word))}，${first.clue ? `而“${firstMate.word}”的意思是${zhQuote(firstMate.meaning["zh-CN"])}，不是句子需要的。` : "意思不对或说不通。"}要把词放进去，连着横线前后的词一起读。`,
+          `先读完整个句子，再把每个词放进横线处试一试：只有一个词能让句子通顺、意思完整。比如${zhQuote(first.sentence)}，${first.clue ? `线索是${zhQuote(first.clue.why["zh-CN"])}，` : ""}填 **${first.word}**，就是：${whole(first)}\n\n> **注意。** 同一类的词乍一看也像能填：填“${firstMate.word}”，句子成了${zhQuote(whole(first, firstMate.word))}，${first.clue ? `而“${firstMate.word}”的意思是${zhQuote(firstMate.meaning["zh-CN"])}，不是句子需要的。` : "意思不对或说不通。"}要把词放进去，连着横线前后的词一起读。`,
         ),
         askedGenerator(t("Which word fills the gap?", "横线处填哪个词语？"), use),
       ),

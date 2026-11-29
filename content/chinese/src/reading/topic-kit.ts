@@ -41,6 +41,13 @@ export const REASONS = {
   // What is imagined.
   real: ["this really happens; it is not imagined.", "这在生活中真的有，不是想象出来的。"],
   imagined: ["this is imagined; it does not happen in real life.", "这是想象出来的，生活中不会真的有。"],
+  figurative: ["this takes for fact what the writer made up or overstated: “{s}”", "这是把作者虚构、夸张的写法当成了真事：“{s}”"],
+  notform: [
+    "this is not its form: it reports and explains nothing, but tells a story it makes up: “{s}”",
+    "这不是它的文学样式：它不是在报道或介绍什么，讲的是一个虚构的故事：“{s}”",
+  ],
+  dreamt: ["this was dreamt, not seen awake: “{s}”", "这是梦里的情景，不是醒着时眼前的事：“{s}”"],
+  supposed: ["this the poet only imagines; it has not happened yet: “{s}”", "这是诗人想象中的，还没有真的发生：“{s}”"],
   // The lesson or the main idea of a whole text.
   detail: [
     "this repeats something that happens in the text; it is not what the whole text shows or teaches.",

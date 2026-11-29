@@ -44,6 +44,13 @@ interface Question {
   readonly check: Text;
 }
 
+/** TRADITIONAL is the author of a book of tales handed down, which has no one to name. */
+const TRADITIONAL = "Traditional";
+
+/** byOf names who wrote a book, as it goes after its title in English and before it in Chinese; tales handed down name none. */
+const byOf = (book: BookData): { readonly en: string; readonly zh: string } =>
+  book.author.en === TRADITIONAL ? { en: "", zh: "" } : { en: ` by ${book.author.en}`, zh: `${book.author.zh}的` };
+
 /** bilingual splits a line of Chinese || English into a text, failing when either half is missing. */
 function bilingual(where: string, body: string): Text {
   const [zh, en, ...rest] = body.split("||").map((x) => x.trim());
@@ -130,12 +137,12 @@ function bookTopic(book: BookData, after: string): TopicDef {
     id,
     title: t(`Whole Book: ${book.title.en}`, `整本书阅读：${name}`),
     summary: t(
-      `${book.title.en} by ${book.author.en}, read in print, then questions on its story, its people and what it means.`,
-      `阅读${book.author.zh}的${name}纸质书，再回答关于它的情节、人物和意义的问题。`,
+      `${book.title.en}${byOf(book).en}, read in print, then questions on its story, its people and what it means.`,
+      `阅读${byOf(book).zh}${name}纸质书，再回答关于它的情节、人物和意义的问题。`,
     ),
     intro: t(
-      `${book.title.en}, by ${book.author.en}, is read in print, outside the app; here come questions on its story, its people and what it means. Asked ${zhQuote(first.ask)}, you answer ${zhQuote(first.right)}.\n\nThe one knowledge point is the reading of ${book.title.en}: every question is answered from the book, not from what sounds likely.`,
-      `${book.author.zh}的${name}要读纸质书，在应用外读完；这里回答关于它的情节、人物和意义的问题。比如问${zhQuote(first.ask)}，答案是${zhQuote(first.right)}。\n\n本主题只有一个知识点：读${name}。每道题都要按书里的内容回答，而不是凭感觉。`,
+      `${book.title.en}${byOf(book).en && `,${byOf(book).en},`} is read in print, outside the app; here come questions on its story, its people and what it means. Asked ${zhQuote(first.ask)}, you answer ${zhQuote(first.right)}.\n\nThe one knowledge point is the reading of ${book.title.en}: every question is answered from the book, not from what sounds likely.`,
+      `${byOf(book).zh}${name}要读纸质书，在应用外读完；这里回答关于它的情节、人物和意义的问题。比如问${zhQuote(first.ask)}，答案是${zhQuote(first.right)}。\n\n本主题只有一个知识点：读${name}。每道题都要按书里的内容回答，而不是凭感觉。`,
     ),
     prerequisites: [after],
     encompasses: [],

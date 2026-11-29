@@ -4,7 +4,7 @@
 // not asked for. Each part has a model reading, played once it is read. Speeches, judged by what they say, would need a model, and a spoken topic is checked by rules.
 
 import { heardResponse, type Problem, type TopicDef, t } from "@ga/content";
-import { point } from "@ga/subject-chinese";
+import { point, zhQuote } from "@ga/subject-chinese";
 
 import { heard } from "../audio.ts";
 import { otherPassage, parts, passageSolution } from "../hsk/oral.ts";
@@ -40,6 +40,16 @@ export const readingAloudId = (grade: number): string => `reading-aloud-${grade}
 /** heardAs is the response of a text heard clearly. */
 const heardAs = (text: string) => heardResponse({ text, confidence: 0.95, seconds: [...text].length * 0.3 + 0.5 });
 
+/** balanced says whether every quotation a part opens it also closes, and it closes none it did not open. */
+const balanced = (s: string): boolean => {
+  let open = 0;
+  for (const c of s) {
+    if (c === "“") open++;
+    else if (c === "”" && --open < 0) return false;
+  }
+  return open === 0;
+};
+
 /** gradeParts are the parts of a grade's passages, every paragraph in parts of whole sentences. */
 function gradeParts(grade: number): { readonly parts: readonly string[]; readonly after: string } {
   const units = chineseReading.filter((r) => r.grade === grade).map((r) => r.unit);
@@ -65,7 +75,8 @@ function gradeParts(grade: number): { readonly parts: readonly string[]; readonl
       if (part !== "") out.push(part);
       return out;
     })
-    .filter((s) => [...s].length >= least && [...s].length <= chars);
+    // A part cut inside a quotation would open or close a quotation it does not finish, so it is left out.
+    .filter((s) => [...s].length >= least && [...s].length <= chars && balanced(s));
   return { parts: [...new Set(all)], after };
 }
 
@@ -107,8 +118,8 @@ function readingAloudTopic(grade: number): TopicDef {
       `朗读本年级的文章，每次几句，正确、流利，不加字、不漏字。`,
     ),
     intro: t(
-      `Take “${shown}”, from a passage of the grade: you read it aloud as it is written. ${pauseStep(shown).en} Every passage of the grade is read like this, a few sentences at a time. A speech service hears that every character is read, in order; an accent of your region costs nothing.`,
-      `比如课文里的“${shown}”：照着原文大声读。${pauseStep(shown)["zh-CN"]}本年级的每篇课文都这样读，每次几句。语音服务听你是不是按顺序读出了每一个字；带一点地方口音不要紧。`,
+      `Take ${zhQuote(shown)}, from a passage of the grade: you read it aloud as it is written. ${pauseStep(shown).en} Every passage of the grade is read like this, a few sentences at a time. A speech service hears that every character is read, in order; an accent of your region costs nothing.`,
+      `比如课文里的${zhQuote(shown)}：照着原文大声读。${pauseStep(shown)["zh-CN"]}本年级的每篇课文都这样读，每次几句。语音服务听你是不是按顺序读出了每一个字；带一点地方口音不要紧。`,
     ),
     prerequisites: [after],
     encompasses: [],
@@ -120,8 +131,8 @@ function readingAloudTopic(grade: number): TopicDef {
         `${id}-texts`,
         t("Reading Aloud", "朗读课文"),
         t(
-          `Read in standard Mandarin, clearly and at an even speed, as if reading to a listener. Keep the characters of a word together, pause a little at a comma and longer at a full stop, and let a question rise and an exclamation sound like one. Take “${shown}”. ${pauseStep(shown).en} An accent of your region does not count against you.\n\n> **Watch out.** Read every character as written, without adding, leaving out or repeating any, even a small one such as 的 or 了: the reading is checked character by character.`,
-          `用普通话朗读，声音响亮，速度均匀，像读给别人听。一个词语里的字连起来读，逗号处稍停，句号处停得长一些，问话和表示惊叹的句子读出相应的语气。比如“${shown}”：${pauseStep(shown)["zh-CN"]}带一点地方口音不要紧。\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
+          `Read in standard Mandarin, clearly and at an even speed, as if reading to a listener. Keep the characters of a word together, pause a little at a comma and longer at a full stop, and let a question rise and an exclamation sound like one. Take ${zhQuote(shown)}. ${pauseStep(shown).en} An accent of your region does not count against you.\n\n> **Watch out.** Read every character as written, without adding, leaving out or repeating any, even a small one such as 的 or 了: the reading is checked character by character.`,
+          `用普通话朗读，声音响亮，速度均匀，像读给别人听。一个词语里的字连起来读，逗号处稍停，句号处停得长一些，问话和表示惊叹的句子读出相应的语气。比如${zhQuote(shown)}：${pauseStep(shown)["zh-CN"]}带一点地方口音不要紧。\n\n> **注意。** 照着原文读，不加字、不漏字、不重复，“的”“了”这样的小字也一样：朗读是一个字一个字核对的。`,
         ),
         fromBank(bank),
       ),
