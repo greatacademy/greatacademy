@@ -14,7 +14,16 @@ import {
   type Text,
   t,
 } from "@ga/content";
-import { callsSince, type Db, type NewCall, providers, recordCalls, setSpeakingOffUntil, speakingOffUntil } from "@ga/db";
+import {
+  callsSince,
+  type Db,
+  type NewCall,
+  providers,
+  recordCalls,
+  type SpeechOutcome,
+  setSpeakingOffUntil,
+  speakingOffUntil,
+} from "@ga/db";
 import { callCost, readWav, type SpeechConfig, SpeechFailed, type SpeechProvider, speechProvider, WavRejected } from "@ga/judge";
 
 import { SPEECH_LANGUAGES } from "./admin.ts";
@@ -109,7 +118,7 @@ export async function hearRecording(
   const vendor = (await providers(db)).find((p) => p.id === route.providerId);
   if (!vendor?.keyCipher) throw new ConnectError("speaking is not available", Code.FailedPrecondition);
   const config = { baseUrl: vendor.baseUrl, apiKey: await decryptSecret(deps.aiKeysSecret, vendor.keyCipher) };
-  const call = (route: QualifiedRoute, ok: boolean): NewCall => ({
+  const call = (route: QualifiedRoute, ok: boolean, outcome?: SpeechOutcome): NewCall => ({
     providerId: route.providerId,
     model: route.model,
     use: "speech",
@@ -118,6 +127,7 @@ export async function hearRecording(
     outputTokens: 0,
     cost: callCost({ input: seconds, output: 0 }, route.price),
     ok,
+    ...(outcome && { outcome }),
     at: new Date(now),
   });
   let heard: Heard;
@@ -138,18 +148,28 @@ export async function hearRecording(
     await recordCalls(db, [call(route, false)]);
     return { again: RECORD_FAILED };
   }
-  await recordCalls(db, [call(route, true)]);
-  if (spokenWords(heard.text).length === 0) return { again: RECORD_UNCLEAR };
+  const hearing = outcomeOf(problem, heard, writing, unclear);
+  // The call keeps what came of the recording, never what was said, so that the pilot report can watch the route.
+  await recordCalls(db, [call(route, true, hearing.outcome)]);
+  return hearing.result;
+}
+
+/** outcomeOf decides what a recording heard comes to: the response to check, or a request for another. */
+function outcomeOf(problem: Problem, heard: Heard, writing: boolean, unclear: number): { result: Hearing; outcome: SpeechOutcome } {
+  if (spokenWords(heard.text).length === 0) return { result: { again: RECORD_UNCLEAR }, outcome: "again" };
   // What a judge reads must be what was said: writing heard with low confidence is said again.
-  if (writing) return heard.confidence < MIN_CONFIDENCE ? { again: RECORD_UNCLEAR } : { response: heard.text, heard };
+  if (writing)
+    return heard.confidence < MIN_CONFIDENCE
+      ? { result: { again: RECORD_UNCLEAR }, outcome: "again" }
+      : { result: { response: heard.text, heard }, outcome: "heard" };
   const response = heardResponse(heard);
+  const right = speechChecker.check(problem.answer.expected, response).correct;
   // Low confidence only keeps a recording from counting against the learner: a service is often unsure of a single
   // word said clearly, so what it heard still counts when it is what was asked. Heard with little confidence, it is
   // always asked again; with some, up to MAX_UNCLEAR times, saying what was heard, and then it counts.
   const unsure = heard.confidence < MIN_CONFIDENCE || (heard.confidence < RECHECK_CONFIDENCE && unclear < MAX_UNCLEAR);
-  if (unsure && !speechChecker.check(problem.answer.expected, response).correct)
-    return { again: heardUnclearly(heard.text), unclear: true };
-  return { response, heard };
+  if (unsure && !right) return { result: { again: heardUnclearly(heard.text), unclear: true }, outcome: "again" };
+  return { result: { response, heard }, outcome: right ? "right" : "wrong" };
 }
 
 /** speakingAvailable tells whether some speech route may hear a learner in any language spoken problems use. */

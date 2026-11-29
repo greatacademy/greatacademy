@@ -137,6 +137,12 @@ export const aiPrice = pgTable(
 export type AiUse = "judgment" | "conversation" | "calibration" | "speech";
 
 /**
+ * SpeechOutcome is what came of a recording heard: asked for again, writing heard as said, or a spoken answer checked
+ * right or wrong. It lets the pilot report watch each speech route without keeping what was said.
+ */
+export type SpeechOutcome = "again" | "heard" | "right" | "wrong";
+
+/**
  * aiCall is one call to a vendor, failed ones included, with its tokens and
  * cost. It holds no text; learnerId is cleared when the learner is deleted, so
  * the spending stays counted.
@@ -155,6 +161,8 @@ export const aiCall = pgTable(
     outputTokens: integer("output_tokens").notNull(),
     cost: doublePrecision("cost").notNull(),
     ok: boolean("ok").notNull(),
+    /** outcome is, for a recording heard, what came of it; empty for other calls and failed ones. */
+    outcome: text("outcome").$type<SpeechOutcome>(),
     at: at("at").notNull(),
   },
   (t) => [index("ai_call_at").on(t.at), index("ai_call_learner").on(t.learnerId, t.at)],

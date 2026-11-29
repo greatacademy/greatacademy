@@ -121,7 +121,25 @@ describe("summarize", () => {
 
   it("has no rate to divide by zero on no data", () => {
     const report = summarize({ answers: [], sessions: [], lessons: [], activity: [] }, options);
-    expect(report).toMatchObject({ learners: 0, lessonsEnded: 0, kps: [], topics: [], tooFew: 0 });
+    expect(report).toMatchObject({ learners: 0, lessonsEnded: 0, kps: [], topics: [], tooFew: 0, speech: [] });
+    expect(report.spoken).toEqual({ answers: 0, wrong: 0, rightNext: 0 });
+  });
+
+  it("watches each speech route by what came of what it heard, and spoken answers right at the next try", () => {
+    const route = "Azure AI Speech default";
+    const hearings = [
+      { route, ok: true, outcome: "right" as const },
+      { route, ok: true, outcome: "wrong" as const },
+      { route, ok: true, outcome: "again" as const },
+      { route, ok: false, outcome: null },
+    ];
+    const answers = [row("p", false, "x", 0, "say"), row("p", true, "y", 0, "say"), row("q", false, "x", 0, "say"), row("q", false, "1")];
+    const report = summarize({ answers, sessions: [], lessons: [], activity: [], hearings }, { ...options, spoken: (id) => id === "say" });
+    expect(report.speech).toEqual([{ route, hearings: 4, failRate: 0.25, againRate: 0.25, wrongRate: 0.5 }]);
+    expect(report.spoken).toEqual({ answers: 3, wrong: 2, rightNext: 0.5 });
+    const md = renderPilotReport("c", report, { topic: (id) => id, kp: (_, kp) => String(kp) });
+    expect(md).toContain("| Azure AI Speech default | 4 | 25% | 25% | 50% |");
+    expect(md).toContain("Answers given aloud: 3, wrong: 2, right at the next try of the same knowledge point: 50%.");
   });
 });
 

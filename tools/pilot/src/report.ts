@@ -1,5 +1,5 @@
-import { answer, type Db, event, schema } from "@ga/db";
-import { and, asc, eq, gte } from "drizzle-orm";
+import { aiCall, aiProvider, answer, type Db, event, type SpeechOutcome, schema } from "@ga/db";
+import { and, asc, eq, gte, inArray } from "drizzle-orm";
 
 /** AnswerRow is one logged response of a course's learners. */
 export interface AnswerRow {
@@ -36,12 +36,43 @@ export interface ActivityRow {
   readonly blownOff?: boolean;
 }
 
+/** HearingRow is one recording a course's learners sent, heard by a speech route: what came of it, never what was said. */
+export interface HearingRow {
+  /** route names the provider and model that heard it. */
+  readonly route: string;
+  readonly ok: boolean;
+  readonly outcome: SpeechOutcome | null;
+}
+
 /** PilotData is what a report is computed from. */
 export interface PilotData {
   readonly answers: readonly AnswerRow[];
   readonly sessions: readonly SessionRow[];
   readonly lessons: readonly LessonRow[];
   readonly activity: readonly ActivityRow[];
+  /** hearings are the recordings heard; a pilot without speaking has none. */
+  readonly hearings?: readonly HearingRow[];
+}
+
+/**
+ * SpeechRouteStats watches one speech route without recordings of learners: how often it failed, asked for a
+ * recording again, and heard an answer wrong (curriculum §9.3). A route that drifts is calibrated again.
+ */
+export interface SpeechRouteStats {
+  readonly route: string;
+  readonly hearings: number;
+  readonly failRate: number;
+  readonly againRate: number;
+  /** wrongRate is the share of answers checked that were heard wrong. */
+  readonly wrongRate: number;
+}
+
+/** SpokenStats sums up the answers given aloud. */
+export interface SpokenStats {
+  readonly answers: number;
+  readonly wrong: number;
+  /** rightNext is the share of wrong answers whose learner's next answer to the same knowledge point was right: a sign of mishearing when high. */
+  readonly rightNext: number;
 }
 
 /** PaceStats compares how learners work with the simulated students of tools/simulate. */
@@ -116,6 +147,9 @@ export interface PilotReport {
   readonly topics: readonly TopicStats[];
   /** tooFew counts the knowledge points left out for having too few learners. */
   readonly tooFew: number;
+  /** speech are the speech routes that heard the course's learners, most hearings first. */
+  readonly speech: readonly SpeechRouteStats[];
+  readonly spoken: SpokenStats;
 }
 
 /** ReportOptions are the thresholds of a report. */
@@ -124,6 +158,8 @@ export interface ReportOptions {
   readonly minLearners: number;
   /** wrongPerKp is how many wrong responses to list per knowledge point. */
   readonly wrongPerKp: number;
+  /** spoken tells whether a topic is answered aloud; without it no answer counts as spoken. */
+  readonly spoken?: (topicId: string) => boolean;
 }
 
 /** defaultReportOptions are the thresholds of a report unless given otherwise. */
@@ -217,7 +253,37 @@ export function summarize(data: PilotData, options: ReportOptions = defaultRepor
     kps,
     topics,
     tooFew: allKps.length - kps.length,
+    speech: speechOf(data.hearings ?? []),
+    spoken: spokenOf(data.answers, options.spoken ?? (() => false)),
   };
+}
+
+function speechOf(hearings: readonly HearingRow[]): SpeechRouteStats[] {
+  return groupBy(hearings, (h) => h.route)
+    .map((rows): SpeechRouteStats => {
+      const checked = rows.filter((h) => h.outcome === "right" || h.outcome === "wrong");
+      return {
+        route: rows[0]!.route,
+        hearings: rows.length,
+        failRate: share(rows.filter((h) => !h.ok).length, rows.length),
+        againRate: share(rows.filter((h) => h.outcome === "again").length, rows.length),
+        wrongRate: share(checked.filter((h) => h.outcome === "wrong").length, checked.length),
+      };
+    })
+    .sort((a, b) => b.hearings - a.hearings || a.route.localeCompare(b.route));
+}
+
+function spokenOf(answers: readonly AnswerRow[], spoken: (topicId: string) => boolean): SpokenStats {
+  const given = answers.filter((a) => !a.skipped && spoken(a.topicId));
+  let wrong = 0;
+  let rightNext = 0;
+  for (const rows of groupBy(given, (a) => `${a.learnerId}#${a.topicId}#${a.kp}`))
+    rows.forEach((a, i) => {
+      if (a.correct) return;
+      wrong++;
+      if (rows[i + 1]?.correct) rightNext++;
+    });
+  return { answers: given.length, wrong, rightNext: share(rightNext, wrong) };
 }
 
 function median(values: readonly number[]): number {
@@ -290,7 +356,16 @@ export async function loadPilotData(db: Db, courseId: string, since: Date = new 
     day: at.toISOString().slice(0, 10),
     ...("blownOff" in data && data.blownOff && { blownOff: true }),
   }));
-  return { answers, sessions, lessons, activity };
+  const learners = [...new Set(sessions.map((s) => s.learnerId))];
+  const heard = learners.length
+    ? await db
+        .select({ name: aiProvider.name, model: aiCall.model, ok: aiCall.ok, outcome: aiCall.outcome })
+        .from(aiCall)
+        .innerJoin(aiProvider, eq(aiCall.providerId, aiProvider.id))
+        .where(and(eq(aiCall.use, "speech"), inArray(aiCall.learnerId, learners), gte(aiCall.at, since)))
+    : [];
+  const hearings = heard.map((h) => ({ route: `${h.name} ${h.model}`, ok: h.ok, outcome: h.outcome }));
+  return { answers, sessions, lessons, activity, hearings };
 }
 
 const percent = (rate: number) => `${Math.round(rate * 100)}%`;
@@ -314,6 +389,24 @@ export function renderPilotReport(course: string, report: PilotReport, names: Pi
     `- Pace, median per learner: ${report.pace.xpPerActiveDay.toFixed(1)} XP on each of ${report.pace.activeDays} days studied`,
     `- Reviews per learned topic: ${report.pace.reviewsPerLearnedTopic.toFixed(2)}`,
     `- Blown-off tasks: ${report.blowOffs.tasks} (${percent(report.blowOffs.share)} of tasks), by ${report.blowOffs.learners} learners, ${report.blowOffs.repeated} of them three times or more; XP lost: ${report.blowOffs.xpLost}`,
+    "",
+    "## Speech routes",
+    "",
+    report.speech.length
+      ? "Recordings are kept nowhere, so a route is watched by what came of what it heard. A rise in any rate calls for calibrating it again."
+      : "No recording was heard.",
+    "",
+    ...(report.speech.length
+      ? [
+          "| Route | Recordings | Failed | Asked again | Heard wrong |",
+          "| :--- | ---: | ---: | ---: | ---: |",
+          ...report.speech.map(
+            (r) => `| ${cell(r.route)} | ${r.hearings} | ${percent(r.failRate)} | ${percent(r.againRate)} | ${percent(r.wrongRate)} |`,
+          ),
+          "",
+        ]
+      : []),
+    `Answers given aloud: ${report.spoken.answers}, wrong: ${report.spoken.wrong}, right at the next try of the same knowledge point: ${percent(report.spoken.rightNext)}.`,
     "",
     "## Sessions",
     "",

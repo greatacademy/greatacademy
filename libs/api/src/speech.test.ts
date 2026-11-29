@@ -197,7 +197,7 @@ describe("speaking", () => {
     expect(sent[0]?.reference).toBeUndefined();
     expect(sent[0]?.phrases).toEqual(["sheep"]);
     const [call] = await db.select().from(schema.aiCall);
-    expect(call).toMatchObject({ use: "speech", inputTokens: 1, ok: true });
+    expect(call).toMatchObject({ use: "speech", inputTokens: 1, ok: true, outcome: "right" });
     expect(call?.cost).toBeCloseTo(277.78 / 1e6);
   });
 
@@ -212,6 +212,7 @@ describe("speaking", () => {
     expect(res.feedback?.correct).toBe(false);
     expect(res.feedback).toMatchObject({ heard: "Ship." });
     expect(res.feedback?.message?.values.en).toBe("We heard “Ship”. Listen again for: sheep.");
+    expect((await db.select().from(schema.aiCall)).map((c) => c.outcome)).toEqual(["wrong"]);
   });
 
   it("keeps the words heard for 30 days, then empties them, keeping whether they were right", async () => {

@@ -30,6 +30,7 @@ try {
   const report = summarize(data, {
     ...defaultReportOptions,
     ...(values["min-learners"] && { minLearners: Number(values["min-learners"]) }),
+    spoken: (id) => subject.topics.get(id)?.spoken !== undefined,
   });
   const markdown = renderPilotReport(values.course, report, {
     topic: (id) => subject.topics.get(id)?.title.en ?? id,
