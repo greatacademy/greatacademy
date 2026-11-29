@@ -10,3 +10,4 @@ export * from "./provider.ts";
 export * from "./redact.ts";
 export * from "./respond.ts";
 export * from "./speech.ts";
+export * from "./transcript.ts";

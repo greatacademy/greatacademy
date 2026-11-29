@@ -397,6 +397,15 @@ export interface ConversationDef {
   readonly minutes: number;
   /** illustration names the conversation's scene in the subject's illustrations. */
   readonly illustration?: string;
+  /** goals are what the learner must do in the conversation, in English for the judge, one by one. */
+  readonly goals?: readonly string[];
+  /**
+   * criteria are the questions a model answers about the learner's lines once the conversation ends, against its goals;
+   * the result is the share met, and the conversation is done when every one is. Without them it is not judged.
+   */
+  readonly criteria?: readonly CriterionSpec[];
+  /** language are the words and patterns of the unit the conversation closes, which a criterion may ask the learner to use. */
+  readonly language?: readonly string[];
 }
 
 /** LexiconEntry is a word of the language a subject teaches. */

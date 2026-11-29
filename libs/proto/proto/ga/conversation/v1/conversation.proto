@@ -42,6 +42,23 @@ message Session {
   int64 started_at = 6;
   // learner_lines counts what the learner said.
   uint32 learner_lines = 7;
+  // judgment is "judged" once the conversation's criteria were judged, "failed" when they could not be, and empty
+  // before then or for a conversation that is not judged.
+  string judgment = 8;
+  // score is the share of the criteria met, in [0, 1]; the conversation is done when every one is.
+  double score = 9;
+  repeated CriterionResult criteria = 10;
+  // feedback is at most two things to do in the next conversation, kept only with the transcript.
+  repeated string feedback = 11;
+}
+
+// CriterionResult is the verdict on one criterion of a conversation, such as "s6-goals".
+message CriterionResult {
+  string id = 1;
+  bool met = 2;
+  // note and quotation are the judge's, kept only with the transcript, and empty without it.
+  string note = 3;
+  string quotation = 4;
 }
 
 // Line is one line of a conversation.

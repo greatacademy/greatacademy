@@ -134,6 +134,20 @@ export function qualifyingRoute(
   return routeOf(db, useForScope(scope), criterion, learnerId, scope, at, avoid, budget);
 }
 
+/**
+ * conversationJudgmentRoute finds the route of use judgment that may judge the transcript of a learner's conversation on
+ * a criterion, under the conversation scope the learner talked under and the same conditions as qualifyingRoute.
+ */
+export function conversationJudgmentRoute(
+  db: Db,
+  criterion: string,
+  learnerId: string,
+  at: number,
+  avoid?: RoutePosition,
+): Promise<QualifiedRoute | undefined> {
+  return routeOf(db, "judgment", criterion, learnerId, "conversation", at, avoid, false);
+}
+
 /** SpeechUse is a use of route for speech: transcription, the assessment of pronunciation as well, or speaking a text. */
 export type SpeechUse = "stt" | "pronunciation" | "tts";
 

@@ -35,6 +35,7 @@ import type { ConversationService, Session } from "@ga/proto/conversation/v1/con
 import { requirePlan } from "./billing.ts";
 import { type QualifiedRoute, qualifyingRoute, requireStudy, speechRoute } from "./capabilities.ts";
 import { dbKey, userIdKey } from "./context.ts";
+import { judgeEndedConversation } from "./conversation-judging.ts";
 import { illustrationPath, text } from "./convert.ts";
 import type { JudgingDeps } from "./judging.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
@@ -71,8 +72,13 @@ export interface ConversationDeps {
   readonly billing?: boolean;
   /** voice is the voice service; without it no conversation is offered. */
   readonly voice?: VoiceConfig;
-  /** judging reaches the models; the tutor's turns use its key and its connect. */
+  /** judging reaches the models; the tutor's turns and the judgment of a conversation use its key and its connect. */
   readonly judging?: JudgingDeps;
+  /**
+   * background is handed the judgment of an ended conversation, which runs after the result is answered so that the
+   * voice service does not wait on a model; tests pass one that keeps it to wait for. Without it, it runs on its own.
+   */
+  readonly background?: (work: Promise<void>) => void;
 }
 
 const b64url = (bytes: Uint8Array) =>
@@ -142,6 +148,19 @@ function sessionMessage(row: ConversationRow): Omit<Session, "$typeName"> {
     durationSecs: row.durationSecs ?? 0,
     startedAt: BigInt(row.startedAt.getTime()),
     learnerLines: row.learnerLines ?? 0,
+    judgment: row.judgment ?? "",
+    score: row.score ?? 0,
+    criteria: Object.entries(row.met ?? {}).map(([key, met]) => {
+      const v = row.verdict?.criteria.find((c) => `${c.id}@${c.version}` === key);
+      return {
+        $typeName: "ga.conversation.v1.CriterionResult" as const,
+        id: key.split("@")[0]!,
+        met,
+        note: v?.note ?? "",
+        quotation: v?.quotation ?? "",
+      };
+    }),
+    feedback: (row.verdict?.feedback ?? []).map((f) => f.point),
   };
 }
 
@@ -340,13 +359,20 @@ export async function handleVoice(request: Request, db: Db, deps: ConversationDe
     // A child's transcript is never kept (docs/minors-data.md §10).
     const kept = (await learnerAge(db, row.learnerId)).band !== "child";
     if (row.status === "active") await recordSpeech(db, deps, row, lines, duration);
-    await endConversation(db, row.id, {
+    const ended = await endConversation(db, row.id, {
       reason: reason as string,
       durationSecs: duration,
       learnerLines: lines.filter((l) => l.speaker === "learner").length,
       lines: kept ? lines.map((l): StoredLine => ({ speaker: l.speaker, text: l.text })) : null,
       at: new Date(deps.now()),
     });
+    const def = ended ? (await deps.registry.course(row.courseId))?.subject.conversations.get(row.conversationId) : undefined;
+    if (def?.criteria) {
+      // The transcript is judged from memory, the first time the result is written.
+      const work = judgeEndedConversation(db, deps.judging, { ...row, status: "ended" }, def, lines, kept, deps.now());
+      if (deps.background) deps.background(work);
+      else void work;
+    }
     return new Response(null, { status: 204 });
   }
   return json({ error: "not-found" }, 404);

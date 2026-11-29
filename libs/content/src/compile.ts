@@ -379,6 +379,25 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     if (c.opening.trim() === "") error(path, "a conversation needs an opening line");
     if (!(Number.isInteger(c.minutes) && c.minutes >= 1 && c.minutes <= MAX_CONVERSATION_MINUTES))
       error(path, `minutes must be a whole number from 1 to ${MAX_CONVERSATION_MINUTES}, got ${c.minutes}`);
+    if (c.criteria) {
+      if (c.criteria.length === 0) error(path, "a judged conversation needs at least one criterion");
+      if (!c.goals?.length || c.goals.some((g) => g.trim() === "")) error(path, "a judged conversation needs its goals");
+      const own = new Set<string>();
+      for (const x of c.criteria) {
+        const cPath = `${path} › criterion ${x.id}`;
+        if (!idPattern.test(x.id)) error(cPath, "id must be kebab case");
+        if (own.has(x.id)) error(cPath, "duplicate criterion");
+        own.add(x.id);
+        if (!/^[a-z0-9.-]{1,16}$/.test(x.version)) error(cPath, "version must be a short token");
+        if (!x.question.trim().endsWith("?")) error(cPath, "the question must be a yes-or-no question");
+        const before = criteria.get(x.id);
+        if (before && (before.version !== x.version || before.question !== x.question || before.quoteWhenMet !== x.quoteWhenMet))
+          error(cPath, "a criterion shared by topics or conversations must be the same in each; change its id or version");
+        criteria.set(x.id, x);
+      }
+    }
+    if (c.language && (c.language.length === 0 || c.language.some((w) => w.trim() === "")))
+      error(path, "language lists the unit's words and patterns, none of them empty");
   }
 
   // Courses.

@@ -1,9 +1,19 @@
 import { generateKeyPairSync, verify } from "node:crypto";
 
 import { Code, ConnectError, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
-import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall } from "@earendil-works/pi-ai";
+import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall, type JsonObject } from "@earendil-works/pi-ai";
 import { compileSubject, type SubjectDef, same, t } from "@ga/content";
-import { createProvider, type Db, recordCalibration, schema, setMarketLaunch, setPrice, setRoute } from "@ga/db";
+import {
+  createProvider,
+  type Db,
+  endConversation,
+  getConversation,
+  recordCalibration,
+  schema,
+  setMarketLaunch,
+  setPrice,
+  setRoute,
+} from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
 import { ConversationService } from "@ga/proto/conversation/v1/conversation_pb";
 import { LearningService } from "@ga/proto/learning/v1/learning_pb";
@@ -12,6 +22,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { dbKey, userIdKey } from "./context.ts";
 import { type ConversationDeps, conversationService, DAILY_CONVERSATIONS, handleVoice, MAX_TURNS, signTicket } from "./conversation.ts";
+import { judgeEndedConversation } from "./conversation-judging.ts";
 import { learningService } from "./learning.ts";
 import { localGateway, Registry } from "./registry.ts";
 import { encryptSecret } from "./secrets.ts";
@@ -60,6 +71,17 @@ const def: SubjectDef = {
       opening: "Hello! How can I help?",
       spoken: "en-US",
       minutes: 3,
+      goals: ["Ask for a book.", "Find out when it is due."],
+      language: ["due"],
+      criteria: [
+        { id: "s6-goals", version: "1", question: "Did the learner reach every goal of the task?", quoteWhenMet: false },
+        {
+          id: "s6-unit-language",
+          version: "1",
+          question: "Did the learner use the unit's words or patterns where they fit?",
+          quoteWhenMet: true,
+        },
+      ],
     },
   ],
   courses: [
@@ -79,6 +101,8 @@ let db: Db & { close(): Promise<void> };
 let now: number;
 let faux: ReturnType<typeof fauxProvider>;
 let deps: ConversationDeps;
+/** work is the judgments of ended conversations, run after the result is answered. */
+let work: Promise<void>[];
 let client: ReturnType<typeof createClient<typeof ConversationService>>;
 
 const reply = (text: string, end = false) => fauxAssistantMessage([fauxToolCall("reply", { text, end })], { stopReason: "toolUse" });
@@ -118,6 +142,44 @@ async function addRoute(calibrated = true): Promise<string> {
   return providerId;
 }
 
+const verdict = (id: string, met: boolean, quotation = "") =>
+  fauxAssistantMessage(
+    [
+      fauxToolCall("respond", {
+        criteria: [{ id, met, quotation, note: `A note on ${id}.` }],
+        feedback: [{ point: `Work on ${id}.`, quotation: "" }],
+      } as JsonObject),
+    ],
+    { stopReason: "toolUse" },
+  );
+
+/** addJudge sets a calibrated route of use judgment, on the transcript prompt, for each criterion of the conversation. */
+async function addJudge(providerId: string): Promise<void> {
+  const at = new Date(now);
+  for (const criterion of ["s6-goals@1", "s6-unit-language@1"]) {
+    await recordCalibration(db, {
+      criterion,
+      providerId,
+      model: "m1",
+      promptVersion: "transcript-1",
+      kappa: 0.8,
+      humanKappa: 0.8,
+      passed: true,
+      at,
+    });
+    await setRoute(db, {
+      use: "judgment",
+      target: criterion,
+      position: "primary",
+      providerId,
+      model: "m1",
+      promptVersion: "transcript-1",
+      live: true,
+      updatedAt: at,
+    });
+  }
+}
+
 const voice = (path: string, method: string, body: unknown, credential = CREDENTIAL) =>
   handleVoice(
     new Request(`https://greatacademy.dev/voice/v1/${path}`, {
@@ -134,9 +196,11 @@ beforeEach(async () => {
   await createUser(db, "u1");
   now = Date.UTC(2026, 10, 10, 8);
   faux = fauxProvider();
+  work = [];
   deps = {
     registry,
     now: () => now,
+    background: (w) => work.push(w),
     voice: { url: "wss://voice.test/v1/conversation", privateKey: PRIVATE, credential: CREDENTIAL },
     judging: {
       aiKeysSecret: SECRET,
@@ -164,6 +228,7 @@ beforeEach(async () => {
 });
 
 afterEach(async () => {
+  await Promise.all(work);
   await db.close();
 });
 
@@ -237,6 +302,71 @@ describe("conversations", () => {
     expect(got.session).toMatchObject({ status: "ended", reason: "tutor_ended", durationSecs: 250, learnerLines: 1 });
     expect(got.lines.map((l) => l.text)).toEqual(["Hello! How can I help?", "A book about volcanoes, please."]);
     expect((await voice("turn", "POST", { ...base, lines })).status).toBe(409);
+  });
+
+  it("judges an ended conversation once, from its transcript, and shows the share of criteria met", async () => {
+    await addJudge(await addRoute());
+    const started = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    const learner = JSON.parse(Buffer.from(started.ticket.split(".")[0]!, "base64url").toString()).learner as string;
+    const lines = [
+      { speaker: "tutor", text: "Hello! How can I help?" },
+      { speaker: "learner", text: "I want a book about volcanoes. When is it due?" },
+    ];
+    faux.setResponses([verdict("s6-goals", true), verdict("s6-unit-language", true, "When is it due?")]);
+    const result = { session: started.sessionId, learner, course: COURSE, lines, reason: "tutor_ended", duration_secs: 120 };
+    await voice(`sessions/${started.sessionId}/result`, "PUT", result);
+    await voice(`sessions/${started.sessionId}/result`, "PUT", result);
+    await Promise.all(work);
+    expect(work).toHaveLength(1);
+    const got = await client.getConversation({ sessionId: started.sessionId });
+    expect(got.session).toMatchObject({ judgment: "judged", score: 1 });
+    expect(got.session!.criteria.map((c) => [c.id, c.met, c.quotation])).toEqual([
+      ["s6-goals", true, ""],
+      ["s6-unit-language", true, "When is it due?"],
+    ]);
+    expect(got.session!.feedback).toEqual(["Work on s6-goals.", "Work on s6-unit-language."]);
+    const calls = await db.select().from(schema.aiCall);
+    expect(calls.filter((c) => c.use === "judgment").map((c) => c.ok)).toEqual([true, true]);
+  });
+
+  it("keeps no notes or quotations where the transcript is not kept, and records a judgment that could not be made", async () => {
+    await addJudge(await addRoute());
+    const play = async (lines: { speaker: string; text: string }[]) => {
+      const started = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+      const learner = JSON.parse(Buffer.from(started.ticket.split(".")[0]!, "base64url").toString()).learner as string;
+      const result = { session: started.sessionId, learner, course: COURSE, lines, reason: "learner_ended", duration_secs: 30 };
+      await voice(`sessions/${started.sessionId}/result`, "PUT", result);
+      await Promise.all(work.splice(0));
+      return started.sessionId;
+    };
+    const said = [{ speaker: "learner" as const, text: "Book. Due?" }];
+
+    // A child's transcript is judged from memory, as the result path does, and only what was met is kept.
+    const started = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    const ended = { reason: "learner_ended", durationSecs: 30, learnerLines: 1, lines: null, at: new Date(now) };
+    await endConversation(db, started.sessionId, ended);
+    const row = (await getConversation(db, started.sessionId))!;
+    const conversation = (await registry.course(COURSE))!.subject.conversations.get("at-the-desk")!;
+    faux.setResponses([verdict("s6-goals", false), verdict("s6-unit-language", true, "Due?")]);
+    await judgeEndedConversation(db, deps.judging, row, conversation, said, false, now);
+    const child = (await getConversation(db, started.sessionId))!;
+    expect(child).toMatchObject({
+      judgment: "judged",
+      score: 0.5,
+      met: { "s6-goals@1": false, "s6-unit-language@1": true },
+      verdict: null,
+    });
+
+    // A model that never answers with the respond tool leaves the conversation not judged.
+    faux.setResponses([reply("Hi"), reply("Hi")]);
+    const failed = await client.getConversation({ sessionId: await play(said) });
+    expect(failed.session).toMatchObject({ judgment: "failed", score: 0, criteria: [] });
+
+    // A learner who said nothing has met nothing, with no call to a model.
+    const calls = faux.state.callCount;
+    const silent = await client.getConversation({ sessionId: await play([{ speaker: "tutor", text: "Hello?" }]) });
+    expect(silent.session).toMatchObject({ judgment: "judged", score: 0 });
+    expect(faux.state.callCount).toBe(calls);
   });
 
   it("names a session's speech services only through routes that keep errors, and records their use", async () => {

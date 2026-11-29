@@ -318,6 +318,9 @@ export const guardianInvite = pgTable("guardian_invite", {
 /** ConversationStatus is where a spoken conversation is: active from its ticket until the voice service writes its result. */
 export type ConversationStatus = "active" | "ended";
 
+/** ConversationJudgment is how judging an ended conversation went. */
+export type ConversationJudgment = "judged" | "failed";
+
 /** StoredLine is one line of a spoken conversation. */
 export interface StoredLine {
   readonly speaker: "learner" | "tutor";
@@ -349,6 +352,14 @@ export const conversationSession = pgTable(
     lines: jsonb("lines").$type<readonly StoredLine[]>(),
     startedAt: at("started_at").notNull(),
     endedAt: at("ended_at"),
+    /** judgment is how judging the ended conversation went: judged, failed, or empty when it was not judged. */
+    judgment: text("judgment").$type<ConversationJudgment>(),
+    /** score is the share of the conversation's criteria met, its result in [0, 1]. */
+    score: doublePrecision("score"),
+    /** met tells for each criterion, by its key (id@version), whether it was met; it is kept with the result. */
+    met: jsonb("met").$type<Readonly<Record<string, boolean>>>(),
+    /** verdict is the judge's notes, quotations and feedback, kept only with the transcript and cleared with it. */
+    verdict: jsonb("verdict").$type<StoredVerdict>(),
   },
   (t) => [index("conversation_learner").on(t.learnerId, t.startedAt), index("conversation_ended").on(t.endedAt)],
 );

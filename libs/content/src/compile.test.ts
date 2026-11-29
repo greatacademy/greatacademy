@@ -590,12 +590,38 @@ describe("conversations", () => {
     expect(readManifest(subjectManifest(s)).conversations.get("at-the-desk")?.opening).toBe("Hello!");
   });
 
+  it("compiles a judged conversation with the words of its unit", () => {
+    const criteria = [{ id: "goals", version: "1", question: "Did the learner reach every goal?", quoteWhenMet: false }];
+    expect(errors(withConversations([{ ...conversation, goals: ["Borrow a book."], criteria, language: ["due back"] }], []))).toEqual([]);
+  });
+
   it.each([
     ["an unknown conversation", withConversations([conversation], ["nope"]), "conversation nope does not exist"],
     ["a duplicate id", withConversations([conversation, conversation], []), "duplicate conversation id"],
     ["no scenario", withConversations([{ ...conversation, scenario: " " }], []), "needs a scenario"],
     ["a missing locale", withConversations([{ ...conversation, task: t("Ask.", "") }], []), "non-empty"],
     ["too many minutes", withConversations([{ ...conversation, minutes: 60 }], []), "minutes must be"],
+    ["no criteria", withConversations([{ ...conversation, criteria: [] }], []), "at least one criterion"],
+    [
+      "criteria without goals",
+      withConversations([{ ...conversation, criteria: [{ id: "goals", version: "1", question: "Done?", quoteWhenMet: false }] }], []),
+      "needs its goals",
+    ],
+    [
+      "a criterion that is not a question",
+      withConversations(
+        [
+          {
+            ...conversation,
+            goals: ["Borrow a book."],
+            criteria: [{ id: "goals", version: "1", question: "Goals.", quoteWhenMet: false }],
+          },
+        ],
+        [],
+      ),
+      "yes-or-no question",
+    ],
+    ["an empty word of the unit", withConversations([{ ...conversation, language: [" "] }], []), "none of them empty"],
   ])("rejects %s", (_, def, message) => {
     expect(errors(def).join()).toContain(message);
   });

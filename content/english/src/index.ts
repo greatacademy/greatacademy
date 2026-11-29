@@ -5,6 +5,7 @@ import { englishCheckers } from "@ga/subject-english";
 import { withOpenings } from "./audio.ts";
 import { englishConversations } from "./conversations.ts";
 import { withScenes } from "./illustrations.ts";
+import { withJudging } from "./judging.ts";
 import { englishPacks, packLexicon } from "./packs.ts";
 import { englishLexicon } from "./reading/lexicon.ts";
 import { englishSequences } from "./sequences.ts";
@@ -24,7 +25,9 @@ export const english: SubjectDef = {
   reading: coreShardReading,
   lexicon: withBritishForms(packLexicon(englishLexicon)),
   // Every conversation is spoken in American English, the accent of its opening's recording.
-  conversations: withOpenings(withScenes([...englishConversations, ...englishPacks.flatMap((pack) => pack.conversations)])).map((c) => ({
+  conversations: withJudging(
+    withOpenings(withScenes([...englishConversations, ...englishPacks.flatMap((pack) => pack.conversations)])),
+  ).map((c) => ({
     ...c,
     spoken: "en-US",
   })),

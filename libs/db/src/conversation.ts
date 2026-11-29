@@ -1,7 +1,7 @@
-import { and, count, desc, eq, gte, isNotNull, lt, sql } from "drizzle-orm";
+import { and, count, desc, eq, gte, isNotNull, isNull, lt, sql } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
-import { conversationSession, type StoredLine } from "./schema/learning.ts";
+import { conversationSession, type StoredLine, type StoredVerdict } from "./schema/learning.ts";
 
 /** ConversationRow is a stored spoken conversation. */
 export type ConversationRow = typeof conversationSession.$inferSelect;
@@ -74,21 +74,42 @@ export async function endConversation(db: Db, id: string, r: ConversationResult)
   return rows.length > 0;
 }
 
-/** clearOldConversationLines deletes the transcripts of conversations that ended before a time; their results remain. */
+/** ConversationVerdict is what judging an ended conversation found. */
+export interface ConversationVerdict {
+  readonly score: number;
+  readonly met: Readonly<Record<string, boolean>>;
+  /** verdict is the judge's notes, quotations and feedback, or null when the transcript is not kept. */
+  readonly verdict: StoredVerdict | null;
+}
+
+/**
+ * judgeConversation records the verdict on an ended conversation, or that judging it failed, once: a conversation
+ * already judged, or not yet ended, is left as it is.
+ */
+export async function judgeConversation(db: Db, id: string, v: ConversationVerdict | "failed"): Promise<boolean> {
+  const rows = await db
+    .update(conversationSession)
+    .set(v === "failed" ? { judgment: "failed" } : { judgment: "judged", score: v.score, met: v.met, verdict: v.verdict })
+    .where(and(eq(conversationSession.id, id), eq(conversationSession.status, "ended"), isNull(conversationSession.judgment)))
+    .returning({ id: conversationSession.id });
+  return rows.length > 0;
+}
+
+/** clearOldConversationLines deletes the transcripts, and the verdicts that quote them, of conversations that ended before a time; their results remain. */
 export async function clearOldConversationLines(db: Db, before: Date): Promise<number> {
   const rows = await db
     .update(conversationSession)
-    .set({ lines: null })
+    .set({ lines: null, verdict: null })
     .where(and(lt(conversationSession.endedAt, before), isNotNull(conversationSession.lines)))
     .returning({ id: conversationSession.id });
   return rows.length;
 }
 
-/** clearConversationLines deletes the transcripts of a learner's conversations; their results remain. */
+/** clearConversationLines deletes the transcripts, and the verdicts that quote them, of a learner's conversations; their results remain. */
 export async function clearConversationLines(db: Db, learnerId: string): Promise<number> {
   const rows = await db
     .update(conversationSession)
-    .set({ lines: null })
+    .set({ lines: null, verdict: null })
     .where(and(eq(conversationSession.learnerId, learnerId), isNotNull(conversationSession.lines)))
     .returning({ id: conversationSession.id });
   return rows.length;

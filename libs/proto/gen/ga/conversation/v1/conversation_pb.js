@@ -9,7 +9,7 @@ import { file_ga_common_v1_text } from "../../common/v1/text_pb.js";
  * Describes the file ga/conversation/v1/conversation.proto.
  */
 export const file_ga_conversation_v1_conversation = /*@__PURE__*/
-  fileDesc("CiVnYS9jb252ZXJzYXRpb24vdjEvY29udmVyc2F0aW9uLnByb3RvEhJnYS5jb252ZXJzYXRpb24udjEimQEKDENvbnZlcnNhdGlvbhIKCgJpZBgBIAEoCRIhCgV0aXRsZRgCIAEoCzISLmdhLmNvbW1vbi52MS5UZXh0EiAKBHRhc2sYAyABKAsyEi5nYS5jb21tb24udjEuVGV4dBIPCgdtaW51dGVzGAQgASgNEhEKCWF2YWlsYWJsZRgFIAEoCBIUCgxpbGx1c3RyYXRpb24YBiABKAkikAEKB1Nlc3Npb24SCgoCaWQYASABKAkSFwoPY29udmVyc2F0aW9uX2lkGAIgASgJEg4KBnN0YXR1cxgDIAEoCRIOCgZyZWFzb24YBCABKAkSFQoNZHVyYXRpb25fc2VjcxgFIAEoARISCgpzdGFydGVkX2F0GAYgASgDEhUKDWxlYXJuZXJfbGluZXMYByABKA0iJQoETGluZRIPCgdzcGVha2VyGAEgASgJEgwKBHRleHQYAiABKAkiLQoYTGlzdENvbnZlcnNhdGlvbnNSZXF1ZXN0EhEKCWNvdXJzZV9pZBgBIAEoCSKWAQoZTGlzdENvbnZlcnNhdGlvbnNSZXNwb25zZRI3Cg1jb252ZXJzYXRpb25zGAEgAygLMiAuZ2EuY29udmVyc2F0aW9uLnYxLkNvbnZlcnNhdGlvbhITCgt1bmF2YWlsYWJsZRgCIAEoCRIrCgZyZWNlbnQYAyADKAsyGy5nYS5jb252ZXJzYXRpb24udjEuU2Vzc2lvbiJGChhTdGFydENvbnZlcnNhdGlvblJlcXVlc3QSEQoJY291cnNlX2lkGAEgASgJEhcKD2NvbnZlcnNhdGlvbl9pZBgCIAEoCSKEAQoZU3RhcnRDb252ZXJzYXRpb25SZXNwb25zZRISCgpzZXNzaW9uX2lkGAEgASgJEg4KBnRpY2tldBgCIAEoCRILCgN1cmwYAyABKAkSNgoMY29udmVyc2F0aW9uGAQgASgLMiAuZ2EuY29udmVyc2F0aW9uLnYxLkNvbnZlcnNhdGlvbiIsChZHZXRDb252ZXJzYXRpb25SZXF1ZXN0EhIKCnNlc3Npb25faWQYASABKAkicAoXR2V0Q29udmVyc2F0aW9uUmVzcG9uc2USLAoHc2Vzc2lvbhgBIAEoCzIbLmdhLmNvbnZlcnNhdGlvbi52MS5TZXNzaW9uEicKBWxpbmVzGAIgAygLMhguZ2EuY29udmVyc2F0aW9uLnYxLkxpbmUy5QIKE0NvbnZlcnNhdGlvblNlcnZpY2UScAoRTGlzdENvbnZlcnNhdGlvbnMSLC5nYS5jb252ZXJzYXRpb24udjEuTGlzdENvbnZlcnNhdGlvbnNSZXF1ZXN0Gi0uZ2EuY29udmVyc2F0aW9uLnYxLkxpc3RDb252ZXJzYXRpb25zUmVzcG9uc2UScAoRU3RhcnRDb252ZXJzYXRpb24SLC5nYS5jb252ZXJzYXRpb24udjEuU3RhcnRDb252ZXJzYXRpb25SZXF1ZXN0Gi0uZ2EuY29udmVyc2F0aW9uLnYxLlN0YXJ0Q29udmVyc2F0aW9uUmVzcG9uc2USagoPR2V0Q29udmVyc2F0aW9uEiouZ2EuY29udmVyc2F0aW9uLnYxLkdldENvbnZlcnNhdGlvblJlcXVlc3QaKy5nYS5jb252ZXJzYXRpb24udjEuR2V0Q29udmVyc2F0aW9uUmVzcG9uc2ViBnByb3RvMw", [file_ga_common_v1_text]);
+  fileDesc("CiVnYS9jb252ZXJzYXRpb24vdjEvY29udmVyc2F0aW9uLnByb3RvEhJnYS5jb252ZXJzYXRpb24udjEimQEKDENvbnZlcnNhdGlvbhIKCgJpZBgBIAEoCRIhCgV0aXRsZRgCIAEoCzISLmdhLmNvbW1vbi52MS5UZXh0EiAKBHRhc2sYAyABKAsyEi5nYS5jb21tb24udjEuVGV4dBIPCgdtaW51dGVzGAQgASgNEhEKCWF2YWlsYWJsZRgFIAEoCBIUCgxpbGx1c3RyYXRpb24YBiABKAki+gEKB1Nlc3Npb24SCgoCaWQYASABKAkSFwoPY29udmVyc2F0aW9uX2lkGAIgASgJEg4KBnN0YXR1cxgDIAEoCRIOCgZyZWFzb24YBCABKAkSFQoNZHVyYXRpb25fc2VjcxgFIAEoARISCgpzdGFydGVkX2F0GAYgASgDEhUKDWxlYXJuZXJfbGluZXMYByABKA0SEAoIanVkZ21lbnQYCCABKAkSDQoFc2NvcmUYCSABKAESNQoIY3JpdGVyaWEYCiADKAsyIy5nYS5jb252ZXJzYXRpb24udjEuQ3JpdGVyaW9uUmVzdWx0EhAKCGZlZWRiYWNrGAsgAygJIksKD0NyaXRlcmlvblJlc3VsdBIKCgJpZBgBIAEoCRILCgNtZXQYAiABKAgSDAoEbm90ZRgDIAEoCRIRCglxdW90YXRpb24YBCABKAkiJQoETGluZRIPCgdzcGVha2VyGAEgASgJEgwKBHRleHQYAiABKAkiLQoYTGlzdENvbnZlcnNhdGlvbnNSZXF1ZXN0EhEKCWNvdXJzZV9pZBgBIAEoCSKWAQoZTGlzdENvbnZlcnNhdGlvbnNSZXNwb25zZRI3Cg1jb252ZXJzYXRpb25zGAEgAygLMiAuZ2EuY29udmVyc2F0aW9uLnYxLkNvbnZlcnNhdGlvbhITCgt1bmF2YWlsYWJsZRgCIAEoCRIrCgZyZWNlbnQYAyADKAsyGy5nYS5jb252ZXJzYXRpb24udjEuU2Vzc2lvbiJGChhTdGFydENvbnZlcnNhdGlvblJlcXVlc3QSEQoJY291cnNlX2lkGAEgASgJEhcKD2NvbnZlcnNhdGlvbl9pZBgCIAEoCSKEAQoZU3RhcnRDb252ZXJzYXRpb25SZXNwb25zZRISCgpzZXNzaW9uX2lkGAEgASgJEg4KBnRpY2tldBgCIAEoCRILCgN1cmwYAyABKAkSNgoMY29udmVyc2F0aW9uGAQgASgLMiAuZ2EuY29udmVyc2F0aW9uLnYxLkNvbnZlcnNhdGlvbiIsChZHZXRDb252ZXJzYXRpb25SZXF1ZXN0EhIKCnNlc3Npb25faWQYASABKAkicAoXR2V0Q29udmVyc2F0aW9uUmVzcG9uc2USLAoHc2Vzc2lvbhgBIAEoCzIbLmdhLmNvbnZlcnNhdGlvbi52MS5TZXNzaW9uEicKBWxpbmVzGAIgAygLMhguZ2EuY29udmVyc2F0aW9uLnYxLkxpbmUy5QIKE0NvbnZlcnNhdGlvblNlcnZpY2UScAoRTGlzdENvbnZlcnNhdGlvbnMSLC5nYS5jb252ZXJzYXRpb24udjEuTGlzdENvbnZlcnNhdGlvbnNSZXF1ZXN0Gi0uZ2EuY29udmVyc2F0aW9uLnYxLkxpc3RDb252ZXJzYXRpb25zUmVzcG9uc2UScAoRU3RhcnRDb252ZXJzYXRpb24SLC5nYS5jb252ZXJzYXRpb24udjEuU3RhcnRDb252ZXJzYXRpb25SZXF1ZXN0Gi0uZ2EuY29udmVyc2F0aW9uLnYxLlN0YXJ0Q29udmVyc2F0aW9uUmVzcG9uc2USagoPR2V0Q29udmVyc2F0aW9uEiouZ2EuY29udmVyc2F0aW9uLnYxLkdldENvbnZlcnNhdGlvblJlcXVlc3QaKy5nYS5jb252ZXJzYXRpb24udjEuR2V0Q29udmVyc2F0aW9uUmVzcG9uc2ViBnByb3RvMw", [file_ga_common_v1_text]);
 
 /**
  * Describes the message ga.conversation.v1.Conversation.
@@ -26,53 +26,60 @@ export const SessionSchema = /*@__PURE__*/
   messageDesc(file_ga_conversation_v1_conversation, 1);
 
 /**
+ * Describes the message ga.conversation.v1.CriterionResult.
+ * Use `create(CriterionResultSchema)` to create a new message.
+ */
+export const CriterionResultSchema = /*@__PURE__*/
+  messageDesc(file_ga_conversation_v1_conversation, 2);
+
+/**
  * Describes the message ga.conversation.v1.Line.
  * Use `create(LineSchema)` to create a new message.
  */
 export const LineSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 2);
+  messageDesc(file_ga_conversation_v1_conversation, 3);
 
 /**
  * Describes the message ga.conversation.v1.ListConversationsRequest.
  * Use `create(ListConversationsRequestSchema)` to create a new message.
  */
 export const ListConversationsRequestSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 3);
+  messageDesc(file_ga_conversation_v1_conversation, 4);
 
 /**
  * Describes the message ga.conversation.v1.ListConversationsResponse.
  * Use `create(ListConversationsResponseSchema)` to create a new message.
  */
 export const ListConversationsResponseSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 4);
+  messageDesc(file_ga_conversation_v1_conversation, 5);
 
 /**
  * Describes the message ga.conversation.v1.StartConversationRequest.
  * Use `create(StartConversationRequestSchema)` to create a new message.
  */
 export const StartConversationRequestSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 5);
+  messageDesc(file_ga_conversation_v1_conversation, 6);
 
 /**
  * Describes the message ga.conversation.v1.StartConversationResponse.
  * Use `create(StartConversationResponseSchema)` to create a new message.
  */
 export const StartConversationResponseSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 6);
+  messageDesc(file_ga_conversation_v1_conversation, 7);
 
 /**
  * Describes the message ga.conversation.v1.GetConversationRequest.
  * Use `create(GetConversationRequestSchema)` to create a new message.
  */
 export const GetConversationRequestSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 7);
+  messageDesc(file_ga_conversation_v1_conversation, 8);
 
 /**
  * Describes the message ga.conversation.v1.GetConversationResponse.
  * Use `create(GetConversationResponseSchema)` to create a new message.
  */
 export const GetConversationResponseSchema = /*@__PURE__*/
-  messageDesc(file_ga_conversation_v1_conversation, 8);
+  messageDesc(file_ga_conversation_v1_conversation, 9);
 
 /**
  * ConversationService starts the spoken conversations of S6 with the AI tutor

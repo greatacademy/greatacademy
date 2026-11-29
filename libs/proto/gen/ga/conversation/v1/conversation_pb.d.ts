@@ -109,6 +109,33 @@ export declare type Session = Message<"ga.conversation.v1.Session"> & {
    * @generated from field: uint32 learner_lines = 7;
    */
   learnerLines: number;
+
+  /**
+   * judgment is "judged" once the conversation's criteria were judged, "failed" when they could not be, and empty
+   * before then or for a conversation that is not judged.
+   *
+   * @generated from field: string judgment = 8;
+   */
+  judgment: string;
+
+  /**
+   * score is the share of the criteria met, in [0, 1]; the conversation is done when every one is.
+   *
+   * @generated from field: double score = 9;
+   */
+  score: number;
+
+  /**
+   * @generated from field: repeated ga.conversation.v1.CriterionResult criteria = 10;
+   */
+  criteria: CriterionResult[];
+
+  /**
+   * feedback is at most two things to do in the next conversation, kept only with the transcript.
+   *
+   * @generated from field: repeated string feedback = 11;
+   */
+  feedback: string[];
 };
 
 /**
@@ -116,6 +143,41 @@ export declare type Session = Message<"ga.conversation.v1.Session"> & {
  * Use `create(SessionSchema)` to create a new message.
  */
 export declare const SessionSchema: GenMessage<Session>;
+
+/**
+ * CriterionResult is the verdict on one criterion of a conversation, such as "s6-goals".
+ *
+ * @generated from message ga.conversation.v1.CriterionResult
+ */
+export declare type CriterionResult = Message<"ga.conversation.v1.CriterionResult"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: bool met = 2;
+   */
+  met: boolean;
+
+  /**
+   * note and quotation are the judge's, kept only with the transcript, and empty without it.
+   *
+   * @generated from field: string note = 3;
+   */
+  note: string;
+
+  /**
+   * @generated from field: string quotation = 4;
+   */
+  quotation: string;
+};
+
+/**
+ * Describes the message ga.conversation.v1.CriterionResult.
+ * Use `create(CriterionResultSchema)` to create a new message.
+ */
+export declare const CriterionResultSchema: GenMessage<CriterionResult>;
 
 /**
  * Line is one line of a conversation.
