@@ -1,5 +1,5 @@
 import { Code, ConnectError, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
-import { compileSubject, type Heard, heardResponse, type SubjectDef, same, type TopicDef, t } from "@ga/content";
+import { compileSubject, type Heard, heardResponse, MAX_UNCLEAR, type SubjectDef, same, type TopicDef, t } from "@ga/content";
 import { createProvider, type Db, recordCalibration, schema, setPrice, setRoute } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
 import { type HearRequest, writeWav } from "@ga/judge";
@@ -193,7 +193,9 @@ describe("speaking", () => {
     const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio: second });
     expect(res.feedback).toMatchObject({ correct: true, heard: "Sheep." });
     expect(sent[0]).toMatchObject({ language: "en-US", seconds: 1 });
+    // Only transcribed, the text to repeat is given as phrases to expect, so that it is written as the text spells it.
     expect(sent[0]?.reference).toBeUndefined();
+    expect(sent[0]?.phrases).toEqual(["sheep"]);
     const [call] = await db.select().from(schema.aiCall);
     expect(call).toMatchObject({ use: "speech", inputTokens: 1, ok: true });
     expect(call?.cost).toBeCloseTo(277.78 / 1e6);
@@ -206,9 +208,10 @@ describe("speaking", () => {
     const session = await startSpeaking();
     const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio: second });
     expect(sent[0]?.reference).toBe("sheep");
+    expect(sent[0]?.phrases).toBeUndefined();
     expect(res.feedback?.correct).toBe(false);
     expect(res.feedback).toMatchObject({ heard: "Ship." });
-    expect(res.feedback?.message?.values.en).toBe("Listen again for: sheep.");
+    expect(res.feedback?.message?.values.en).toBe("We heard “Ship”. Listen again for: sheep.");
   });
 
   it("keeps the words heard for 30 days, then empties them, keeping whether they were right", async () => {
@@ -233,10 +236,24 @@ describe("speaking", () => {
     expect(again.recordAgain?.values.en).toMatch(/could not hear/);
     heard = () => ({ text: "Ship.", confidence: 0.3, seconds: 1 });
     expect((await learning.submitAnswer({ sessionId: session.id, index: 0, audio: second })).recordAgain?.values.en).toMatch(
-      /could not make out/,
+      /We heard “Ship”, but not clearly/,
     );
     heard = () => ({ text: "Sheep.", confidence: 0.3, seconds: 1 });
     expect((await learning.submitAnswer({ sessionId: session.id, index: 0, audio: second })).feedback?.correct).toBe(true);
+  });
+
+  it("asks again, saying what was heard, for wrong words heard with some confidence, twice a question and then counts them", async () => {
+    await addSpeech();
+    heard = () => ({ text: "Ship.", confidence: 0.6, seconds: 1 });
+    const session = await startSpeaking();
+    const submit = () => learning.submitAnswer({ sessionId: session.id, index: 0, audio: second });
+    for (let i = 0; i < MAX_UNCLEAR; i++)
+      expect((await submit()).recordAgain?.values["zh-CN"]).toBe(
+        "我们听到的是“Ship”，但没听清。请到安静的地方，把设备靠近一些，再试一次。",
+      );
+    const counted = await submit();
+    expect(counted.recordAgain).toBeUndefined();
+    expect(counted.feedback?.correct).toBe(false);
   });
 
   it("takes no typed answer to a spoken question, and no recording that is not a WAV", async () => {

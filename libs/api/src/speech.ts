@@ -3,8 +3,11 @@ import {
   type Heard,
   heardResponse,
   MAX_SPEECH_SECONDS,
+  MAX_UNCLEAR,
   MIN_CONFIDENCE,
   type Problem,
+  RECHECK_CONFIDENCE,
+  referencePhrases,
   type SpeechExpected,
   speechChecker,
   spokenWords,
@@ -36,7 +39,10 @@ export interface SpeechDeps {
 }
 
 /** Hearing is a recording heard: the response to check, and what was heard; or a request to record again, saying why. */
-export type Hearing = { readonly response: string; readonly heard: Heard } | { readonly again: Text };
+export type Hearing =
+  | { readonly response: string; readonly heard: Heard }
+  /** unclear marks a recording asked again because it was heard without confidence, which counts towards MAX_UNCLEAR. */
+  | { readonly again: Text; readonly unclear?: true };
 
 const DAY = 24 * 3600_000;
 
@@ -45,6 +51,12 @@ const RECORD_UNCLEAR = t(
   "We could not make out the words. Find a quiet place, hold the device close, and try again.",
   "我们没听清。请到安静的地方，把设备靠近一些，再试一次。",
 );
+/** heardUnclearly asks for another recording, saying what was heard so that the learner can tell what went wrong. */
+const heardUnclearly = (text: string): Text =>
+  t(
+    `We heard “${text.trim().replace(/[.!?。！？]+$/u, "")}”, but not clearly. Find a quiet place, hold the device close, and try again.`,
+    `我们听到的是“${text.trim().replace(/[.!?。！？]+$/u, "")}”，但没听清。请到安静的地方，把设备靠近一些，再试一次。`,
+  );
 const RECORD_FAILED = t("We could not hear that just now. Please try again.", "刚才没能听取录音，请再试一次。");
 
 /**
@@ -52,10 +64,12 @@ const RECORD_FAILED = t("We could not hear that just now. Please try again.", "�
  * problem, and returns what was heard as the response to check. The recording
  * goes to the route allowed to hear this learner (one that assesses
  * pronunciation when there is a text to repeat or read and such a route
- * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; writing said aloud is
+ * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; a text to repeat or read
+ * that is not assessed goes with it as phrases, so that the service hears its words as written; writing said aloud is
  * heard the same way, and what was heard is the text to judge. The call is recorded with its seconds and
  * cost. A recording too short, not understood, or not heard by the service asks
- * for another and counts nothing, as does one heard with low confidence that would be wrong.
+ * for another and counts nothing, as does one heard with low confidence that would be wrong: below MIN_CONFIDENCE always,
+ * below RECHECK_CONFIDENCE up to MAX_UNCLEAR times for a question, counted in `unclear`.
  */
 export async function hearRecording(
   db: Db,
@@ -65,6 +79,7 @@ export async function hearRecording(
   audio: Uint8Array,
   now: number,
   verbatim = false,
+  unclear = 0,
 ): Promise<Hearing> {
   const input = problem.answer.input;
   // Writing said aloud by a learner who cannot write yet is heard as a sentence of their own, and what was heard is
@@ -108,7 +123,14 @@ export async function hearRecording(
   let heard: Heard;
   try {
     const provider = (deps.hear ?? speechProvider)(config);
-    heard = await provider.hear({ wav: audio, language: spec.language, seconds, ...(assessing && reference && { reference }) });
+    // A text to repeat or read is assessed against, or else given as phrases to expect, so that its names and
+    // spellings are written as it writes them; a sentence of the learner's own is heard as said.
+    heard = await provider.hear({
+      wav: audio,
+      language: spec.language,
+      seconds,
+      ...(reference && (assessing ? { reference } : { phrases: referencePhrases(reference) })),
+    });
   } catch (e) {
     if (!(e instanceof SpeechFailed)) throw e;
     // The reason, such as unreachable or status-401, is what tells a passing failure from a broken route.
@@ -122,9 +144,11 @@ export async function hearRecording(
   if (writing) return heard.confidence < MIN_CONFIDENCE ? { again: RECORD_UNCLEAR } : { response: heard.text, heard };
   const response = heardResponse(heard);
   // Low confidence only keeps a recording from counting against the learner: a service is often unsure of a single
-  // word said clearly, so what it heard still counts when it is what was asked.
-  if (heard.confidence < MIN_CONFIDENCE && !speechChecker.check(problem.answer.expected, response).correct)
-    return { again: RECORD_UNCLEAR };
+  // word said clearly, so what it heard still counts when it is what was asked. Heard with little confidence, it is
+  // always asked again; with some, up to MAX_UNCLEAR times, saying what was heard, and then it counts.
+  const unsure = heard.confidence < MIN_CONFIDENCE || (heard.confidence < RECHECK_CONFIDENCE && unclear < MAX_UNCLEAR);
+  if (unsure && !speechChecker.check(problem.answer.expected, response).correct)
+    return { again: heardUnclearly(heard.text), unclear: true };
   return { response, heard };
 }
 

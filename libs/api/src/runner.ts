@@ -102,6 +102,8 @@ interface RunBase {
   readonly result?: RunResult;
   /** attempt counts the judged tries at the current question that were sent back for a rewrite. */
   readonly attempt?: number;
+  /** unclear counts the recordings of the current question asked again because they were heard without confidence. */
+  readonly unclear?: number;
   /** pending is the answer to the current question a model is judging; the run waits for its verdict. */
   readonly pending?: { readonly judgment: string; readonly response: string };
   /** partial are the answers to the parts of the current multistep problem before the part asked now. */
@@ -255,6 +257,7 @@ export async function answerRun(
   const answered = await advance(c, run, state, response, skip, now, rng, given);
   const next: Record<string, unknown> = { ...answered.run };
   delete next.attempt;
+  delete next.unclear;
   delete next.pending;
   // The answers to earlier parts are kept only while a further part of the same problem is asked.
   if (!answered.run.current?.part) {

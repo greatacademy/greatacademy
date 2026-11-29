@@ -786,8 +786,18 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         const entry = await course(row.courseId);
         const [problem] = await entry.source.problems([run.current]);
         const verbatim = !!entry.subject.topics.get(run.current.topic)?.verbatim;
-        const hearing = await hearRecording(db, deps.judging, learnerId, problem!, req.audio, now, verbatim);
-        if ("again" in hearing) return { recordAgain: text(hearing.again), session: await view(db, learnerId, row) };
+        const hearing = await hearRecording(db, deps.judging, learnerId, problem!, req.audio, now, verbatim, run.unclear ?? 0);
+        if ("again" in hearing) {
+          // A recording heard without confidence counts towards the times the question asks again.
+          if (hearing.unclear)
+            await db.transaction(async (tx) => {
+              const fresh = await getSession(tx, learnerId, req.sessionId, true);
+              const state = fresh?.state as RunState | undefined;
+              if (!fresh || !state || fresh.status !== "active" || req.index !== questionIndex(state)) return;
+              await updateSession(tx, fresh.id, { ...state, unclear: (state.unclear ?? 0) + 1 }, "active", new Date(now));
+            });
+          return { recordAgain: text(hearing.again), session: await view(db, learnerId, row) };
+        }
         ({ response, heard } = hearing);
       }
       const out = await db.transaction(async (tx) => {
