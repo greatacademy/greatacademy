@@ -51,7 +51,10 @@ const slug = (title: string) =>
     .replace(/[^a-z0-9]+/gu, "-")
     .replace(/^-|-$/gu, "");
 
-/** sentencesOf are the sentences of a passage, in order; a poem's lines run on into its sentences. */
+/**
+ * sentencesOf are the sentences of a passage, in order; a poem's lines run on into its sentences, and a quotation of
+ * several sentences stays whole in the sentence that quotes it.
+ */
 export function sentencesOf(body: string): readonly string[] {
   return body
     .split(/\n\s*\n/u)
@@ -59,10 +62,20 @@ export function sentencesOf(body: string): readonly string[] {
       paragraph
         .replace(/\s*\n\s*/gu, " ")
         .split(/(?<=[.!?][”"’)]?)\s+(?=[“"(]?[A-Z])/u)
+        .reduce<string[]>((sentences, piece) => {
+          const last = sentences.at(-1);
+          if (last !== undefined && quoting(last)) sentences[sentences.length - 1] = `${last} ${piece}`;
+          else sentences.push(piece);
+          return sentences;
+        }, [])
         .map((s) => s.trim()),
     )
     .filter((s) => s.length > 0);
 }
+
+/** quoting tells whether a quotation opened in text is still open at its end. */
+const quoting = (text: string): boolean =>
+  (text.match(/“/gu)?.length ?? 0) > (text.match(/”/gu)?.length ?? 0) || (text.match(/"/gu)?.length ?? 0) % 2 === 1;
 
 /**
  * spokenOf is the text of a passage as it is spoken: a play's list of characters, its setting and its stage directions

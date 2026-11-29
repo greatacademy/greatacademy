@@ -11,6 +11,11 @@ describe("listening and reading aloud in the grades", () => {
       "It was late.",
     ]);
     expect(sentencesOf("The wind blew\nacross the hill.")).toEqual(["The wind blew across the hill."]);
+    expect(sentencesOf('A note said: "Sorry! Pepper got to your sandwich first." Tomas laughed.')).toEqual([
+      'A note said: "Sorry! Pepper got to your sandwich first."',
+      "Tomas laughed.",
+    ]);
+    expect(sentencesOf("“Wait. Stop!” she said. We ran.")).toEqual(["“Wait. Stop!” she said.", "We ran."]);
   });
 
   it("reads a play's lines with the names of who says them, without its characters, setting and stage directions", () => {
