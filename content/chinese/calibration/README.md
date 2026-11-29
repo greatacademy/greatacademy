@@ -2,18 +2,18 @@
 
 > English | [简体中文](README.zh-CN.md)
 
-Before a model route may judge a criterion of Chinese writing, it must agree with two teachers on at least 100 scored texts ([docs/development.md](../../../docs/development.md), `tools/calibrate`). These files are the seed sets teachers score first. There is one file per judged topic, and each line is a learner's text against one of the topic's tasks.
+Before a model route may judge a criterion of Chinese writing, it must agree with two reference models on at least 100 scored texts ([docs/development.md](../../../docs/development.md), `tools/calibrate`). These files are the sets they score. There is one file per judged topic, and each line is a learner's text against one of the topic's tasks.
 
 The texts are written for this package by a model as a learner would write them: a Chinese pupil of the grade for the native courses and the Gaokao, and a foreign learner of the level for the levels and the HSK. None is a real learner's text, and none is copied from a textbook, a test or a published work. Each text was written to meet or miss each of its criteria on purpose. About a third are good, a third middling and a third poor, with hard cases: a fluent text that narrowly misses one criterion, and a clumsy text that still meets one.
 
-Each line carries the fields `tools/calibrate` reads, `id`, `task`, `text` and `scores`, and three more that it ignores:
+Each line carries the fields `tools/calibrate` reads, `id`, `task`, `text`, `intended` and `scores`, and three that it ignores, `quality`, `ai` and `note`:
 
 - `quality`: good, middling or poor.
 - `intended`: for each criterion `id@version`, whether the text was written to meet it.
 - `ai`: the answers of a second model that judged the texts blind, from the task and the criteria's questions alone.
 - `note`: what the text does, and why each missed criterion is missed.
 
-`scores` is empty: each of two teachers adds a yes or no for each criterion, as `{"<id@version>": [first, second]}`. The labels `intended` and `ai` are AI-scored and are not scores: they tell teachers where to look, never stand in for them.
+`scores` is empty until `calibrate --score` has two reference models, from different vendors, add a yes or no for each criterion, as `{"<id@version>": [first, second]}`, with their providers in `raters`. `intended` is the plan they are checked against; `ai` was a first blind check and is not a score.
 
 ## Size and First Agreement
 
@@ -35,7 +35,7 @@ The criteria of language at the lower levels ("uses 了 often enough", "places t
 
 ## What Is Left
 
-- Two teachers score every line: a teacher of Chinese for the native and Gaokao topics, and a teacher of Chinese as a foreign language for the levels and the HSK.
-- More texts, ideally real learners' texts collected with consent ([docs/minors-data.md](../../../docs/minors-data.md)), until each criterion has 100. Long topics have six texts here and some criteria under ten labels.
+- Two reference models score every line with `calibrate --score`.
+- More texts written to a plan, until each criterion has 100. Long topics have six texts here and some criteria under ten labels.
 - `hsk-7-9-writing` has two tasks per criterion, so each criterion is met once and missed once.
 - The nine criteria of the HSK 7–9 chart, essay and translation have no seed set yet.

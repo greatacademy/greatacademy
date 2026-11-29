@@ -169,7 +169,7 @@ The core stays subject-agnostic. `libs/subject-english` holds the checkers and `
 | W2 Sentences | Combining sentences, expanding with because, but and so, rewriting into a given form | Rules for structure, AI for meaning |
 | W3 Revision and judgment | Fixing errors, ordering sentences, choosing the best topic sentence, finding an unsupported claim | Mostly rules |
 | W4 Paragraphs | One move at a time: a topic sentence, evidence, a conclusion | AI, against a few yes-or-no criteria |
-| W5 Essays | Outline, draft, revision | AI, against a rubric, with samples checked by people |
+| W5 Essays | Outline, draft, revision | AI, against a rubric, with samples checked by a reference model |
 | W6 Long works | Research papers, professional writing | AI feedback, with optional human review |
 
 Most practice sits in W1 to W3, where judgment is cheap and reliable. Graham and Perin (2007) found strong effects for teaching strategies of planning, revising and editing, and also support summarizing and sentence combining. *The Writing Revolution* (Hochman & Wexler) is the model for building from explicit sentence instruction up to compositions.
@@ -185,7 +185,7 @@ Lengths and time follow the standards. A grade's pieces are as long as CCSS asks
 
 ### 8.3 AI Judgment
 
-- **Calibration comes first.** A set of texts scored by people is the test. An AI criterion goes live only when its agreement with people approaches the agreement between two people.
+- **Calibration comes first, by models.** The test is a set of texts a model writes to a plan, meeting or missing each criterion on purpose, with hard cases among them: a fluent text that narrowly misses, a clumsy one that still meets. Two reference models of the highest accuracy, from different vendors and neither the route's, score every text on their own. An AI criterion goes live on a route only when the route's agreement with them approaches their agreement with each other. When both agree with the plan on fewer than 80% of a criterion's texts, its question is unclear and is rewritten, as a new version, first. Neither learners' texts nor people's scores are needed.
 - **Fits the engine.** The fraction of criteria met is the repetition's result in [0, 1]. The verdict and the model version are stored in the event, so replay never calls the AI again.
 - **Outside the pure libraries.** AI judgment is an asynchronous service (§13.1). `libs/content`, `libs/engine` and the checkers in `libs/subject-english` stay pure.
 - **Learner text is data.** Text in an essay is never treated as an instruction to the judge.
@@ -237,8 +237,8 @@ A conversation is judged once it ends, on its transcript, heard by a recognizer 
 **Calibration by models, not people.** Neither learners' recordings nor people's ratings are needed:
 
 1. **Transcripts written to a plan.** A model of the highest accuracy, used offline and never given learners' data, plays learners of each level against the tutor route of each conversation, following a plan that says for each criterion whether it is met and, when not, how it is missed: a goal left out, an answer to another question, single words, none of the unit's language. The plan is the transcript's label. Each criterion has at least 100 transcripts, at least a third of them failing it.
-2. **Two reference judges stand for two people.** Two models of the highest accuracy from vendors other than the route's judge each transcript on its own. Their agreement with each other, as Cohen's kappa, stands where the agreement between two people stood, and a transcript is kept only when both agree with its plan. When more than a fifth are dropped, the criterion's question is unclear and is rewritten. A route passes when its kappa against the labels of the kept transcripts is within 0.05 of the references' kappa, as for writing.
-3. **Spoken end to end by synthetic voices.** The learners' lines of the kept transcripts are spoken by text-to-speech in several voices and accents, Chinese speakers' English through multilingual voices among them, at a learner's pace and with background noise. They are heard by the speech-to-text route and judged again. The verdict on what was heard must match the verdict on what was written for at least 95% of transcripts, so that the recognizer does not change the result.
+2. **Two reference judges stand for two people.** Two models of the highest accuracy, from different vendors and neither the route's, each judge every transcript on its own, as for writing (§8.3). Their agreement with each other, as Cohen's kappa, stands where the agreement between two people stood, and a route passes when its kappa with them is within 0.05 of it. When both agree with the plan on fewer than 80% of a criterion's transcripts, its question is unclear and is rewritten.
+3. **Spoken end to end by synthetic voices.** The learners' lines of the transcripts are spoken by text-to-speech in several voices and accents, Chinese speakers' English through multilingual voices among them, at a learner's pace and with background noise. They are heard by the speech-to-text route and judged again. The verdict on what was heard must match the verdict on what was written for at least 95% of transcripts, so that the recognizer does not change the result.
 
 Synthetic voices test the routes, not every learner's voice, children's least of all. In place of recording learners, the pilot report watches each live route: how often a recording is asked for again, how often an answer judged wrong is followed by a pass of the same text, and, for conversations, how the share of criteria met moves by level. A route that drifts is calibrated again.
 

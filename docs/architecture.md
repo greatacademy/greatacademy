@@ -83,7 +83,7 @@ content/chinese/      Authored Chinese content: topics, courses
 tools/simulate/       Simulated students for tuning and checking the engine
 tools/audit/          Content audit: outline coverage and heuristic quality checks
 tools/pilot/          Pilot report: where real learners fail, from the answer and event logs
-tools/calibrate/      Calibration: runs a route on texts scored by two people and records its agreement
+tools/calibrate/      Calibration: runs a route on texts scored by two reference models and records its agreement
 tools/audio/          Recordings: reads passages, words, sentences, sounds, syllables and openings aloud ahead of time, lists what it made and uploads it
 deploy/k8s/           The cluster's manifests: the API server, its jobs, the voice service, ingress and network policies, with mise tasks to push and check
 docs/                 Documents (English + Simplified Chinese)

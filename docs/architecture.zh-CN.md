@@ -83,7 +83,7 @@ content/chinese/      编写的语文内容：知识点、课程
 tools/simulate/       模拟学生，用于调参和检验引擎
 tools/audit/          内容审计：大纲覆盖和启发式质量检查
 tools/pilot/          试点报告：根据作答和事件日志，找出真实学习者卡住的地方
-tools/calibrate/      校准：在两人评分的文本上运行一条路由，并记录它的一致性
+tools/calibrate/      校准：在两个参考模型评分的文本上运行一条路由，并记录它的一致性
 tools/audio/          录音：提前朗读文章、单词、句子、发音、音节和开场白，列出已生成的录音并上传
 deploy/k8s/           集群的清单：API 服务器、其定时任务、语音服务、ingress 和网络策略，以及推送和校验的 mise 任务
 docs/                 文档（英文 + 简体中文）

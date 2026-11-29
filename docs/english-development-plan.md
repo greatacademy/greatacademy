@@ -12,7 +12,7 @@ This document turns the design in [English Curriculum](english-curriculum.md) in
 | :--- | :--- | :--- | :--- |
 | 0 Preparation | Decisions, reviewers and a deployed platform | Reviewers, legal advice | Gate G0 |
 | 1 First slice | Grammar, sentence writing and words for grades 3 to 8, judged by rules | Pilot learners | Gate G1 |
-| 2 Reading and writing | Graded reading, knowledge units, paragraphs and essays judged by AI | Human raters, model keys | Gate G2 |
+| 2 Reading and writing | Graded reading, knowledge units, paragraphs and essays judged by AI | Reference models, model keys | Gate G2 |
 | 3 Level courses | A1 and A2 by themes with all four skills, then B1; audio, recording, S1 to S4 | Speech vendors, synthetic calibration sets | Gate G3 |
 | 4 Conversation and both ends | S5 and S6 on the voice service, phonics, college writing, exam courses | The Kubernetes cluster | Each course meets its criteria |
 
@@ -155,7 +155,7 @@ E2 and E3 are independent and can run at once. First, a short spike settles what
 | E3.5 | Item type without a `canonical` answer but with a model answer; length limits per level instead of the 2,000 characters in `CheckerRegistry` | `libs/content` |
 | E3.6 | Attempts on one item: feedback with at most two points, rewriting, and passing on the revision | `libs/api`, `apps/web` |
 | E3.7 | Writing player: a long text field, draft saving, waiting state, marked quotations | `apps/web` |
-| E3.8 | `tools/calibrate`: runs a route on a scored set, reports agreement per criterion and writes the allowed routes | New `tools/calibrate` |
+| E3.8 | `tools/calibrate`: has two reference models score a set written to a plan, runs a route on it, reports agreement per criterion and writes the allowed routes | New `tools/calibrate` |
 | E3.9 | Limits per learner, AI Gateway logs with no learner text, a cost alarm; learner text kept in clearly delimited data, with prompt injection tests | `libs/judge`, `libs/api`, Cloudflare |
 | E3.10 | Sampled human checks of live verdicts, tracking drift per route | `tools/calibrate` |
 | E3.11 | Tables and checks for providers, routes and the [vendor register](minors-data.md#12-vendors), with no provider in the code. `tools/calibrate` writes them at first; then a platform administrator role and an [admin console](english-curriculum.md#131-ai-models) with write-only keys and a change log | `libs/db`, `libs/api`, `apps/web` |
@@ -174,7 +174,7 @@ E2 and E3 are independent and can run at once. First, a short spike settles what
 
 W6 belongs to E7.
 
-**Calibration.** Each criterion needs about 100 texts (*starting*) scored independently by two people. A route goes live when its Cohen's kappa with people is within 0.05 of the kappa between people (*starting*). A change of model, prompt or criterion version repeats this.
+**Calibration.** Each criterion needs about 100 texts (*starting*) written by a model to meet or miss it, scored independently by two reference models from different vendors (`calibrate --score`). A route of another vendor goes live when its Cohen's kappa with them is within 0.05 of the kappa between them (*starting*); a criterion on which both agree with the plan for fewer than 80% of its texts is rewritten first (*starting*). A change of model, prompt or criterion version repeats this.
 
 **Gate G2.** Stage 3 begins when:
 
@@ -308,7 +308,6 @@ E9 is complete for a course when its map in curriculum §16 shows no gap that ru
 | Content review by teachers and Chinese-speaking reviewers | 1 onward |
 | Outside tests, and recruiting learners and guardians | 1 onward |
 | Legal review for minors' text and recordings | 0, and again before 3 |
-| Human scoring of writing and speech for calibration | 2 and 3 |
 | Vendor accounts, keys and contracts | 2 and 3 |
 | Cluster details and access | 4 |
 
