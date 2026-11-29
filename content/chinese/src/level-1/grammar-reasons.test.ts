@@ -74,3 +74,18 @@ describe("noteOf in a 把 sentence", () => {
     expect(noteOf("给", glossary, "他把这件事给忘了。")?.["zh-CN"]).toBe("“给”口语里用在“把”字句的动词前面，加强语气");
   });
 });
+
+describe("reasonOf with a grammar word of two characters", () => {
+  it("says 省得 and 不免 stay together, and what an extra 们 does", () => {
+    const road = { ...glossary, meanings: new Map([...glossary.meanings, ["路上", t("on the road", "路上")]]) };
+    expect(reasonOf("早点儿出发，省得路上堵车。", "早点儿出发，得省路上堵车。", road)["zh-CN"]).toBe(
+      "“省得”不能拆开，字要连在一起，放在“路上”前面。",
+    );
+    const mian = reasonOf("好几天没运动，身体不免有点儿不舒服。", "好几天没运动，身体免了不有点儿不舒服。", glossary)["zh-CN"];
+    expect(mian).toContain("“不免”不能拆开");
+    expect(mian).not.toContain("免有点儿");
+    expect(reasonOf("两个碗不够，还要一个。", "两个碗不够，还要一个们。", glossary)["zh-CN"]).toBe(
+      "多了“们”。“们”用在指人的名词或代词后面，表示不止一个，这个句子用不上它。",
+    );
+  });
+});

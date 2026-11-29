@@ -41,12 +41,15 @@ const USAGE = `
   结果 | conj | opens the part that tells how things turned out | 引出事情最后的结果
   早点儿 | adv | says a bit earlier | 表示早一些
   以免 | conj | opens a part that says what is to be avoided, “so as not to” | 引出要避免的结果，意思是“免得”
+  免得 | conj | opens the second part and says what the first action helps to avoid | 用在后一部分的开头，说明前面的做法可以避免什么
+  省得 | conj | opens the second part and says what trouble the first action saves | 用在后一部分的开头，说明前面的做法可以省去什么麻烦
   尚且 | adv | says even this one is so, before 何况 adds a stronger case | 说这一种情况都如此，后面常用“何况”引出更进一步的情况
   况且 | conj | adds a further reason | 再补充一个理由
   此外 | conj | adds something else, “besides this” | 表示除此以外还有别的
   总之 | conj | sums up what was said, “in short” | 总括上面说的话
   固然 | adv | grants a point before 但是 turns to another | 承认一个事实，后面用“但是”转到另一层意思
   难免 | adv | says something is hard to avoid | 说某事不容易避免
+  不免 | adv | says a feeling or result follows naturally from what came before | 说由于前面的情况，自然会有某种感受或结果
   未必 | adv | says “not necessarily” | 表示“不一定”
   不见得 | adv | says “not necessarily”, in speech | 口语，表示“不一定”
   何必 | adv | asks why one needs to, meaning there is no need | 用反问说没有必要
@@ -176,6 +179,7 @@ const USAGE = `
   一 | number | is the number one | 表示数目一
   一下 | other | goes after a verb and says doing it briefly, or trying it | 用在动词后面，表示做一次、试一试
   个 | measure | counts people and most things | 是量词，用于人和大多数事物
+  们 | other | goes after a word for people and says there are more than one | 用在指人的名词或代词后面，表示不止一个
   张 | measure | counts flat things, such as paper, tables and beds | 是量词，用于纸、桌子、床等平面的东西
   件 | measure | counts clothes on the upper body and matters | 是量词，用于上衣和事情
   条 | measure | counts long, narrow things, such as roads, rivers and fish | 是量词，用于路、河、鱼等长条的东西

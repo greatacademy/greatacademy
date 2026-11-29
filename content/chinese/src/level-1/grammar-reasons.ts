@@ -403,7 +403,13 @@ function reorder(d: Difference, glossary: Glossary): Text {
   const [head1 = "", ...tail1] = broken ? [...broken] : [];
   const lead = classOf(head1);
   const rest = tail1.join("");
-  if (broken && (lead === "neg" || lead === "adv") && isWord(rest, glossary) && !GLUE.has(classOf(rest) ?? "")) {
+  if (
+    broken &&
+    usage.get(broken)?.kind !== "adv" &&
+    (lead === "neg" || lead === "adv") &&
+    isWord(rest, glossary) &&
+    !GLUE.has(classOf(rest) ?? "")
+  ) {
     const name = CLASS_NAMES[lead];
     return t(
       `${head1} is ${name.en}: it goes before the part of the sentence it goes with, here right before ${rest}: ${broken}.`,
@@ -1218,7 +1224,25 @@ function freshReason(right: string, wrong: string, glossary: Glossary): Text {
   if (w === "") return dropped(d.right, glossary);
   if (r === "") return added(d.wrong, glossary);
   const shared = d.right.some((x) => d.wrong.includes(x));
-  return (shared && mixed(d, glossary)) || replaced(d, glossary);
+  return (shared && mixed(d, glossary)) || (covers(r, w) && mixed(spelled(d), glossary)) || replaced(d, glossary);
+}
+
+/** covers says whether a wrong text holds every character of a right one of several, and more: 免了不 holds 不免. */
+function covers(r: string, w: string): boolean {
+  const left = [...w];
+  for (const c of r) {
+    const i = left.indexOf(c);
+    if (i < 0) return false;
+    left.splice(i, 1);
+  }
+  return [...r].length > 1 && left.length > 0;
+}
+
+/** spelled is a difference with its right words cut into characters, so that a wrong text that takes a word apart and
+ * adds to it is read as what it adds and how it breaks the word. */
+function spelled(d: Difference): Difference {
+  const chars = d.right.flatMap((x) => [...x]);
+  return { ...d, right: chars, whole: [...d.whole.slice(0, d.at), ...chars, ...d.whole.slice(d.at + d.right.length)] };
 }
 
 /** pointOf names what a wrong sentence changes, for step 1 of a solution: where a word stands, which word, or what is added. */
