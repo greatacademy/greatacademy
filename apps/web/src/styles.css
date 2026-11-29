@@ -160,6 +160,27 @@ button.say.playing {
 button.say.playing::before {
   content: "■";
 }
+/* A picture inside a text (pictureHtml of libs/content): above a poem as wide as it, or small beside a word of a list;
+   the apps show it the same way (apps/nsh/lib/content.ts). */
+img.picture {
+  border-radius: 0.75rem;
+  background: var(--color-line);
+}
+img.picture.text {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+  aspect-ratio: 3 / 2;
+  margin: 0 auto 0.75em;
+}
+img.picture.word {
+  display: inline-block;
+  width: 3.5em;
+  height: 3.5em;
+  margin-left: 0.5em;
+  border-radius: 0.5rem;
+  vertical-align: middle;
+}
 /* Pinyin over a character not yet taught, and a word whose pinyin and meaning a learner may open (libs/subject-chinese
    annotate.ts); the apps show them the same way (apps/nsh/lib/content.ts). */
 ruby rt {

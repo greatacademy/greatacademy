@@ -37,14 +37,29 @@ export function sayHtml(audio: string, label: string): string {
   return `<button type="button" class="say" data-audio="${escapeAttribute(audio)}" aria-label="${escapeAttribute(label)}"></button>`;
 }
 
+/**
+ * pictureHtml is an illustration placed inside a text's Markdown beside what it shows, such as a word of a list or the
+ * whole text of a poem: `path` is its path from the site's root without an extension, as "illustrations/<subject>/<name>",
+ * whose file is `<path>.webp`; `kind` is a class that sets its size. `alt` is empty where the text beside it says all it shows.
+ */
+export function pictureHtml(path: string, alt: string, kind: string): string {
+  return `<img class="picture ${escapeAttribute(kind)}" src="/${escapeAttribute(path)}.webp" alt="${escapeAttribute(alt)}" loading="lazy" decoding="async">`;
+}
+
+/** PICTURE finds the illustrations pictureHtml writes in a text, with the path of each file. */
+export const PICTURE = /<img class="picture[^"]*" src="([^"]*)"[^>]*>/gu;
+
 /** SAY finds the play buttons sayHtml writes in a text, with the path of each recording. */
 export const SAY = /<button type="button" class="say" data-audio="([^"]*)"[^>]*><\/button>/gu;
 
-/** sayIssue says what is wrong with the play buttons of a text, if anything: each must play a recording's path. */
+/** sayIssue says what is wrong with the play buttons and pictures of a text, if anything: each must name a recording or an illustration. */
 export function sayIssue(text: Text): string | undefined {
   for (const locale of locales)
     for (const m of text[locale].matchAll(SAY))
       if (!/^audio\/[a-z][a-z0-9-]*\/[0-9a-f]{16}$/u.test(m[1]!)) return `a play button has no recording's path: ${m[1]}`;
+  for (const locale of locales)
+    for (const m of text[locale].matchAll(PICTURE))
+      if (!/^\/illustrations\/[a-z][a-z0-9-]*\/[a-z0-9-]+\.webp$/u.test(m[1]!)) return `a picture has no illustration's path: ${m[1]}`;
   return undefined;
 }
 

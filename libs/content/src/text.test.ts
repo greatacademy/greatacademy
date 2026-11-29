@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { SAY, sayHtml, sayIssue, t } from "./text.ts";
+import { PICTURE, pictureHtml, SAY, sayHtml, sayIssue, t } from "./text.ts";
 
 describe("sayHtml", () => {
   it("writes a play button that SAY finds, its label escaped", () => {
@@ -16,5 +16,16 @@ describe("sayHtml", () => {
     expect(sayIssue(t(good, good))).toBeUndefined();
     const bad = sayHtml("audio/chinese/xyz", "听");
     expect(sayIssue(t(good, bad))).toMatch(/xyz/u);
+  });
+});
+
+describe("pictureHtml", () => {
+  it("writes a picture that PICTURE finds, and reports one whose path is not an illustration's", () => {
+    const html = pictureHtml("illustrations/chinese/word-9c7c", "", "word");
+    expect(html).toBe('<img class="picture word" src="/illustrations/chinese/word-9c7c.webp" alt="" loading="lazy" decoding="async">');
+    expect([...`- **鱼** ${html}`.matchAll(PICTURE)].map((m) => m[1])).toEqual(["/illustrations/chinese/word-9c7c.webp"]);
+    expect(sayIssue(t(html, html))).toBeUndefined();
+    const bad = pictureHtml("https://example.com/x", "", "word");
+    expect(sayIssue(t(html, bad))).toMatch(/example/u);
   });
 });
