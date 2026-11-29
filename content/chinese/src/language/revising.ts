@@ -6,7 +6,7 @@
 // options are ways to revise it, and the wrong ones either change what was right or revise it the wrong way.
 
 import { type Text, t } from "@ga/content";
-import { point } from "@ga/subject-chinese";
+import { point, zhQuote } from "@ga/subject-chinese";
 
 import type { GradeTopic } from "../grammar/index.ts";
 import { bilingual, type Choice, choice, choiceTopicGenerator, type Heads, type ListedSteps, listedChoices, rows } from "./choice-kit.ts";
@@ -59,7 +59,7 @@ function characterChoices(data: string): readonly Choice[] {
           change(x, miss!),
           t(
             `${x} is indeed wrong, but ${miss} is no better: the word is written ${good}.`,
-            `“${x}”确实写错了，可改成“${miss}”还是不对，这个词要写成“${good}”。`,
+            `${zhQuote(x)}确实写错了，可改成“${miss}”还是不对，这个词要写成“${good}”。`,
           ),
         ],
       ],
@@ -67,7 +67,7 @@ function characterChoices(data: string): readonly Choice[] {
         `Read the sentence word by word and ask of each whether it is written as it should be. ${bad} is not: the word is ${good}.`,
         `一个词一个词地读，看每个词是不是写对了。“${bad}”写错了，这个词是“${good}”。`,
       ),
-      choose: t(`${y}: ${n.en}. So ${x} is changed into ${y}.`, `“${y}”：${n["zh-CN"]}。所以要把“${x}”改成“${y}”。`),
+      choose: t(`${y}: ${n.en}. So ${x} is changed into ${y}.`, `${zhQuote(y)}：${n["zh-CN"]}。所以要把${zhQuote(x)}改成${zhQuote(y)}。`),
       check: t(`Read it corrected: ${fixed} Every word is now written right.`, `改好后读一遍：${fixed}每个词都写对了。`),
     });
   });
@@ -132,12 +132,12 @@ function sentenceChoices(data: string): readonly Choice[] {
       ],
       find: t(`Read the sentence and ask what is wrong with it: ${w.en}.`, `读一读句子，想想它病在哪里：${w["zh-CN"]}。`),
       choose: t(
-        `The right correction mends just that, and keeps what the sentence meant: “${fixed}”`,
-        `对的改法正好改掉这个毛病，句子原来的意思也没有变：“${fixed}”`,
+        `The right correction mends just that, and keeps what the sentence meant: ${zhQuote(fixed!)}`,
+        `对的改法正好改掉这个毛病，句子原来的意思也没有变：${zhQuote(fixed!)}`,
       ),
       check: t(
-        `Read the corrected sentence aloud: “${fixed}” It is whole, its words go together, and it does not say a thing twice or contradict itself.`,
-        `把改好的句子读一遍：“${fixed}”句子完整，词语搭配得当，没有重复，也没有前后矛盾。`,
+        `Read the corrected sentence aloud: ${zhQuote(fixed!)} It is whole, its words go together, and it does not say a thing twice or contradict itself.`,
+        `把改好的句子读一遍：${zhQuote(fixed!)}句子完整，词语搭配得当，没有重复，也没有前后矛盾。`,
       ),
     });
   });
@@ -166,7 +166,7 @@ function betterWordChoices(data: string): readonly Choice[] {
         "The words are close in sound or meaning; ask which goes with the words around the gap and says what is meant.",
         "这几个词读音或者意思相近，要看哪一个和横线前后的词搭配，意思也正好。",
       ),
-      choose: t(`${right}: ${w.en}.`, `“${right}”：${w["zh-CN"]}。`),
+      choose: t(`${right}: ${w.en}.`, `${zhQuote(right!)}：${w["zh-CN"]}。`),
       check: t(`Read it filled in: ${filled} The word goes with the words around it.`, `填好后读一遍：${filled}词语和前后搭配得当。`),
     });
   });
@@ -290,12 +290,12 @@ function punctuationChoices(data: string): readonly Choice[] {
         `读一读句子的停顿和语气，看看每个标点：${w["zh-CN"]}。`,
       ),
       choose: t(
-        `The right correction changes just that mark and keeps the words: “${fixed}”`,
-        `对的改法只改这一处标点，字词都不变：“${fixed}”`,
+        `The right correction changes just that mark and keeps the words: ${zhQuote(fixed!)}`,
+        `对的改法只改这一处标点，字词都不变：${zhQuote(fixed!)}`,
       ),
       check: t(
-        `Read “${fixed}” aloud: each pause and the tone at the end match its marks.`,
-        `把“${fixed}”读一遍：每处停顿和句末的语气，都和标点对得上。`,
+        `Read ${zhQuote(fixed!)} aloud: each pause and the tone at the end match its marks.`,
+        `把${zhQuote(fixed!)}读一遍：每处停顿和句末的语气，都和标点对得上。`,
       ),
     });
   });
@@ -576,8 +576,8 @@ const WHOLE_STEPS: ListedSteps = {
   ),
   check: (right) =>
     t(
-      `Read the draft again with “${right}”: it keeps to its centre, its parts follow, and nothing is lost that it needed.`,
-      `按“${right}”改好以后再读一遍：文章扣住了中心，前后连贯，该有的也没有丢。`,
+      `Read the draft again with ${zhQuote(right)}: it keeps to its centre, its parts follow, and nothing is lost that it needed.`,
+      `按${zhQuote(right)}改好以后再读一遍：文章扣住了中心，前后连贯，该有的也没有丢。`,
     ),
 };
 
@@ -739,8 +739,8 @@ export const revisingTopics: readonly GradeTopic[] = [
               ),
               check: (right) =>
                 t(
-                  `Picture the page written so, “${right}”: it looks as the form asks, and nothing is out of place.`,
-                  `想象一下按“${right}”写出来的样子：符合格式，没有哪里放错了地方。`,
+                  `Picture the page written so, ${zhQuote(right)}: it looks as the form asks, and nothing is out of place.`,
+                  `想象一下按${zhQuote(right)}写出来的样子：符合格式，没有哪里放错了地方。`,
                 ),
             }),
             FORM_HEADS,

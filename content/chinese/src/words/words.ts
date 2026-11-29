@@ -176,7 +176,7 @@ export function wordTopic(spec: WordSpec): TopicDef {
         t("What They Mean", "理解词义"),
         t(
           `Know each word by what it means, not only by how it sounds. Take "${first.meaning.en}": that is **${first.text}**, as in ${put(first.sentences[0], first.text)}\n\n> **Watch out.** Words of one theme are close: ${first.text} means "${first.meaning.en}", but ${mate.text} means "${mate.meaning.en}". Match the whole meaning before you choose.`,
-          `理解词语的意思，才能用好词语。比如“${first.meaning["zh-CN"]}”，说的就是 **${first.text}**：${put(first.sentences[0], first.text)}\n\n> **注意。** 同一主题的词意思挨得近：“${first.text}”是${first.meaning["zh-CN"]}，“${mate.text}”却是${mate.meaning["zh-CN"]}。要把整个意思对上再选。`,
+          `理解词语的意思，才能用好词语。比如${zhQuote(first.meaning["zh-CN"])}，说的就是 **${first.text}**：${put(first.sentences[0], first.text)}\n\n> **注意。** 同一主题的词意思挨得近：“${first.text}”是${first.meaning["zh-CN"]}，“${mate.text}”却是${mate.meaning["zh-CN"]}。要把整个意思对上再选。`,
         ),
         choiceGenerator(
           t("Which word has this meaning?", "哪个词语是这个意思？"),

@@ -5,7 +5,20 @@
 // texts are classical and in the public domain; the descriptions of their meaning are written for this subject.
 
 import { type Generator, type Problem, type Rng, same, type Text, type TopicDef, t } from "@ga/content";
-import { type ChoiceItem, choiceGenerator, point, type TypedItem, typed, typedGenerator } from "@ga/subject-chinese";
+import { type ChoiceItem, choiceGenerator, point, type TypedItem, typed, typedGenerator, zhQuote } from "@ga/subject-chinese";
+
+/**
+ * closedQuotes closes the quotation marks of a line's meaning: the meaning of a line within a speech opens or closes
+ * the speech alone, and shown by itself it needs both marks.
+ */
+export function closedQuotes(meaning: string): string {
+  const opens = [...meaning].filter((c) => c === "“").length;
+  const closes = [...meaning].filter((c) => c === "”").length;
+  return `${"“".repeat(Math.max(0, closes - opens))}${meaning}${"”".repeat(Math.max(0, opens - closes))}`;
+}
+
+/** stop ends a meaning as a sentence: with a full stop, unless it already ends with a mark of its own. */
+export const stop = (meaning: string): string => (/[。！？…”]$/u.test(meaning) ? meaning : `${meaning}。`);
 
 /** Line is a line of a poem: its characters, the mark after it, what it means and the characters it is miswritten with. */
 export interface Line {
@@ -70,7 +83,7 @@ export function parsePoems(data: string, kind: Kind = "poem"): readonly Poem[] {
           return [right, by];
         });
         if (miswritten.length < 2) throw new Error(`poem data: ${text} needs two miswritings`);
-        return { text, mark, shown: withMark, meaning, miswritten };
+        return { text, mark, shown: withMark, meaning: closedQuotes(meaning), miswritten };
       });
       if (lines.length < 4 || new Set(lines.map((l) => l.text)).size !== lines.length) throw new Error(`poem data: the lines of ${zh}`);
       return { id, kind, title: t(en, zh), author: t(authorEn, author), dynasty: t(dynastyEn, dynasty), lines };
@@ -222,21 +235,22 @@ export function poemTopic(
       const g = lines[i - 1]!;
       return {
         en: `The given ${w.line}, ${g.text}, means: ${g.meaning}. The ${w.line} after it goes on: ${l.meaning}.`,
-        zh: `给出的“${g.text}”，意思是：${g.meaning}。接下去的一句写的是：${l.meaning}。`,
+        zh: `给出的“${g.text}”，意思是：${stop(g.meaning)}接下去的一句写的是：${stop(l.meaning)}`,
       };
     }
     if (shown.includes("的上一句")) {
       const g = lines[i + 1]!;
       return {
         en: `The given ${w.line}, ${g.text}, means: ${g.meaning}. The ${w.line} before it says: ${l.meaning}.`,
-        zh: `给出的“${g.text}”，意思是：${g.meaning}。它前面的一句写的是：${l.meaning}。`,
+        zh: `给出的“${g.text}”，意思是：${stop(g.meaning)}它前面的一句写的是：${stop(l.meaning)}`,
       };
     }
-    if (shown.includes("第一句")) return { en: `The ${w.text} opens with: ${l.meaning}.`, zh: `${w.this}从这里写起：${l.meaning}。` };
-    if (shown.includes("最后一句")) return { en: `The ${w.text} closes with: ${l.meaning}.`, zh: `${w.this}在这里收尾：${l.meaning}。` };
+    if (shown.includes("第一句")) return { en: `The ${w.text} opens with: ${l.meaning}.`, zh: `${w.this}从这里写起：${stop(l.meaning)}` };
+    if (shown.includes("最后一句"))
+      return { en: `The ${w.text} closes with: ${l.meaning}.`, zh: `${w.this}在这里收尾：${stop(l.meaning)}` };
     return {
       en: `The ${w.line} that begins so is ${w.line} ${i + 1} of the ${w.text}; it means: ${l.meaning}.`,
-      zh: `这样开头的是全${w.whole}第 ${i + 1} 句，意思是：${l.meaning}。`,
+      zh: `这样开头的是全${w.whole}第 ${i + 1} 句，意思是：${stop(l.meaning)}`,
     };
   };
 
@@ -254,7 +268,7 @@ export function poemTopic(
         );
     return t(
       `**Step 1: recall it by its meaning.** ${step.en}\n\n${doing.en}\n\n${text}\n\n**Check.** Read it with the ${w.line} it goes with: ${pair(lines, i, j)} The two run on in meaning, and every character is the one in the ${w.text}.`,
-      `**第一步：从意思想起。**${step.zh}\n\n${doing["zh-CN"]}\n\n${text}\n\n**检验。** 和相连的一句合起来读：“${pair(lines, i, j)}”前后意思接得上，每个字也都和原文一样。`,
+      `**第一步：从意思想起。**${step.zh}\n\n${doing["zh-CN"]}\n\n${text}\n\n**检验。** 和相连的一句合起来读：${zhQuote(pair(lines, i, j))}前后意思接得上，每个字也都和原文一样。`,
     );
   };
 
@@ -294,14 +308,14 @@ export function poemTopic(
   const whole = wholeText(poem);
   const intro = t(
     `${whole}\n\n"${poem.title.en}" (${title}) is a work by ${poem.author.en} of the ${poem.dynasty.en} dynasty, ${n} ${w.line}s long, which opens with ${first.text} (${first.meaning}) and ends with ${last.text} (${last.meaning}).\n\nReciting is not repeating characters until they stick. Understand first what each ${w.line} says: when one picture leads to the next, the order of the ${w.line}s follows. Then mind the few characters that are easy to miswrite. The three knowledge points practise these in turn: saying the ${w.line}s in order, knowing what they mean, and writing them correctly.`,
-    `${whole}\n\n《${title}》是${era(poem.dynasty["zh-CN"])}${poem.author["zh-CN"]}的作品，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${last.meaning}。\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
+    `${whole}\n\n《${title}》是${era(poem.dynasty["zh-CN"])}${poem.author["zh-CN"]}的作品，共 ${n} 句：开头一句“${first.text}”，意思是${first.meaning}；结尾一句“${last.text}”，意思是${stop(last.meaning)}\n\n背诵不是把字硬记下来。先弄懂每一句写了什么：意思一句接着一句，句子的先后也就记住了；再留心几个容易写错的字。下面三个知识点依次练这三件事：按顺序背出${w.lines}、理解${w.sense}、正确书写。`,
   );
 
   const a = lines[1]!;
   const b = lines[2]!;
   const linesExplanation = t(
     `Read the ${w.text} aloud a few times until you understand it, then say it without looking, ${w.line} by ${w.line}. Hold on to the order of what it says: each ${w.line} goes on from the one before, so recalling what one says brings the next.\n\nFor example, ${a.text} means: ${a.meaning}. The next ${w.line}, ${b.text}, goes on: ${b.meaning}. Keep that order in mind, and when asked for the ${w.line} after ${a.text}, ${b.text} comes to mind.\n\n${headEn}\n\n> **Watch out.** ${byTiles ? `Put together the ${w.line} the question asks for, not the one it gives, and read it back once it is done.` : `Write the ${w.line} the question asks for, not the one it gives; and mind the characters that are easy to miswrite: ${carefulEn(b)}.`}`,
-    `先把${w.whole}多读几遍，读懂了，再不看书，一句一句地背下来。背的时候抓住意思的先后：每一句都接着上一句往下写，想起这一句写了什么，下一句也就跟着出来了。\n\n比如“${a.text}”，意思是：${a.meaning}。接下去的“${b.text}”写的是：${b.meaning}。记住这个先后，问到“${a.text}”的下一句，就能想起“${b.text}”。\n\n${head}\n\n> **注意。** ${byTiles ? "要排的是问到的那一句，不是题目里给出的那一句；排好以后，再从头读一遍。" : `要写的是问到的那一句，不是题目里给出的那一句；还要留心容易写错的字，比如${careful(b)}。`}`,
+    `先把${w.whole}多读几遍，读懂了，再不看书，一句一句地背下来。背的时候抓住意思的先后：每一句都接着上一句往下写，想起这一句写了什么，下一句也就跟着出来了。\n\n比如“${a.text}”，意思是：${stop(a.meaning)}接下去的“${b.text}”写的是：${stop(b.meaning)}记住这个先后，问到“${a.text}”的下一句，就能想起“${b.text}”。\n\n${head}\n\n> **注意。** ${byTiles ? "要排的是问到的那一句，不是题目里给出的那一句；排好以后，再从头读一遍。" : `要写的是问到的那一句，不是题目里给出的那一句；还要留心容易写错的字，比如${careful(b)}。`}`,
   );
 
   // The example of a meaning is the last line but one, or the nearest before it that no other poem has.
@@ -309,7 +323,7 @@ export function poemTopic(
   const meaningList = lines.map((l) => `- ${l.text}：${l.meaning}`).join("\n");
   const meaningExplanation = t(
     `${w.meaningEn} To match a meaning with its ${w.line}, look for the ${w.line} that tells the same thing as a whole.\n\nFor example, the meaning "${c.meaning}" belongs to ${c.text}: that ${w.line} says exactly this. Another ${w.line} may share a word or a picture with it, but as a whole it says something else.\n\n${headEn}\n\n${meaningList}\n\n> **Watch out.** The options include other ${w.line}s of this ${w.text} and ${w.line}s of other ${w.text}s, close in meaning. Match the whole ${w.line}, not one word of it.`,
-    `${w.meaningZh}给意思找${w.lines}，要找整句说的正是这件事的那一句。\n\n比如意思“${c.meaning}”，写的就是“${c.text}”这一句。别的句子也许有一两个词、一个景物和它相同，整句说的却是别的事。\n\n${head}\n\n${meaningList}\n\n> **注意。** 选项里有本${w.one === "诗" ? "诗" : "文"}的其他句子，也有别的${w.one === "诗" ? "诗" : "文章"}里的句子，意思只差一点。要整句对上，不能只对上一个词。`,
+    `${w.meaningZh}给意思找${w.lines}，要找整句说的正是这件事的那一句。\n\n比如意思${zhQuote(c.meaning)}，写的就是“${c.text}”这一句。别的句子也许有一两个词、一个景物和它相同，整句说的却是别的事。\n\n${head}\n\n${meaningList}\n\n> **注意。** 选项里有本${w.one === "诗" ? "诗" : "文"}的其他句子，也有别的${w.one === "诗" ? "诗" : "文章"}里的句子，意思只差一点。要整句对上，不能只对上一个词。`,
   );
 
   const writingList = lines.map((l) => `- ${l.text}：${careful(l)}`).join("\n");
@@ -356,7 +370,7 @@ export function poemTopic(
             const o = lines[partner(lines, i)]!;
             return t(
               `**Step 1: read the meaning.** It says: ${l.meaning}.\n\n**Step 2: find the ${w.line} that says this.** ${w.Lines.slice(0, -1)} ${i + 1} of the ${w.text}, ${right}, tells exactly this.\n\n**Check.** Put it back in the ${w.text}: the ${w.line} next to it, ${o.text}, says something else (${o.meaning}), so the meaning belongs to ${right} alone.`,
-              `**第一步：读懂意思。**它说的是：${l.meaning}。\n\n**第二步：找写这件事的一句。**全${w.whole}第 ${i + 1} 句“${right}”写的正是这件事。\n\n**检验。** 放回原文看：和它相连的“${o.text}”写的是另一件事（${o.meaning}），所以这个意思只属于“${right}”。`,
+              `**第一步：读懂意思。**它说的是：${stop(l.meaning)}\n\n**第二步：找写这件事的一句。**全${w.whole}第 ${i + 1} 句“${right}”写的正是这件事。\n\n**检验。** 放回原文看：和它相连的“${o.text}”写的是另一件事（${o.meaning}），所以这个意思只属于“${right}”。`,
             );
           },
           (wrong) => {
@@ -364,7 +378,7 @@ export function poemTopic(
             if (!source) return t(`${wrong} says something else.`, `“${wrong}”说的是别的意思。`);
             const where = source.poem === poem ? "" : `（出自《${source.poem.title["zh-CN"]}》）`;
             const whereEn = source.poem === poem ? "" : ` (from "${source.poem.title.en}")`;
-            return t(`${wrong}${whereEn} means: ${source.line.meaning}.`, `“${wrong}”${where}的意思是：${source.line.meaning}。`);
+            return t(`${wrong}${whereEn} means: ${source.line.meaning}.`, `“${wrong}”${where}的意思是：${stop(source.line.meaning)}`);
           },
         ),
       ),
@@ -379,7 +393,7 @@ export function poemTopic(
             const l = lines[indexOf.get(right) ?? 0]!;
             return t(
               `**Step 1: compare each option with the ${w.text}, character by character.** Only ${right} matches it in every character; each of the others has one wrong character, shown below.\n\n**Check.** ${right} means: ${l.meaning}. Every character fits that meaning, ${carefulEn(l)}.`,
-              `**第一步：拿每个选项和原文逐字对照。**只有“${right}”和原文一字不差，其余几句各有一个错字，见下面。\n\n**检验。** “${right}”的意思是：${l.meaning}。每个字都合这个意思，其中${careful(l)}。`,
+              `**第一步：拿每个选项和原文逐字对照。**只有“${right}”和原文一字不差，其余几句各有一个错字，见下面。\n\n**检验。** “${right}”的意思是：${stop(l.meaning)}每个字都合这个意思，其中${careful(l)}。`,
             );
           },
           (wrong) => {

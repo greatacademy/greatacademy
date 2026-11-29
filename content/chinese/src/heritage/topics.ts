@@ -381,7 +381,7 @@ const spokenWhyNot = (wrong: string, right: string): Text => {
   const g = glossOf(MISWRITTEN, w[at]!, right);
   return t(
     `${wrong} writes ${w[at]} (${g.en}) in place of ${r[at]}; it has nothing to do with "${item.meaning.en}".`,
-    `“${wrong}”把“${r[at]}”写成了“${w[at]}”：“${w[at]}”是${g.zh}，和“${item.meaning["zh-CN"]}”的意思不相干。`,
+    `“${wrong}”把“${r[at]}”写成了“${w[at]}”：“${w[at]}”是${g.zh}，和${zhQuote(item.meaning["zh-CN"])}的意思不相干。`,
   );
 };
 

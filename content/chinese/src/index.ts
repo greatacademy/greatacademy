@@ -10,6 +10,7 @@ import { chineseCourses } from "./courses.ts";
 import { idiomLexicon } from "./idioms/index.ts";
 import { withOpenings } from "./opening.ts";
 import { withCovers, withTopicPictures } from "./pictures.ts";
+import { withNestedQuotes } from "./quotes.ts";
 import { ownCharacters, readingOf, withinReach } from "./reach.ts";
 import { chineseSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
@@ -26,19 +27,21 @@ export const chinese: SubjectDef = {
   title: t("Chinese", "语文"),
   mark: "文",
   hue: 25,
-  topics: withTopicPictures(
-    forChildren(
-      withSounds(
-        withOpenings(
-          withinReach(
-            withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+  topics: withNestedQuotes(
+    withTopicPictures(
+      forChildren(
+        withSounds(
+          withOpenings(
+            withinReach(
+              withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+              chineseCourses,
+            ),
             chineseCourses,
           ),
           chineseCourses,
         ),
         chineseCourses,
       ),
-      chineseCourses,
     ),
   ),
   courses: chineseCourses,

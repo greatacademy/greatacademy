@@ -214,7 +214,7 @@ export function idiomTopic(spec: IdiomSpec): TopicDef {
         t("Using Them", "恰当运用"),
         t(
           `Choose an idiom by the clue in the sentence, not by how the idiom sounds. Take ${first.sentences[0]} ${firstClue.why.en} So it takes ${first.text}: ${put(first.sentences[0], first.text)}\n\n${useList}\n\n> **Watch out.** An idiom that sounds fine can still say the wrong thing: with ${misfit.text} the sentence would read ${put(first.sentences[0], misfit.text)} ${firstClue.why.en} ${misfit.text} means "${misfit.meaning.en}", so it does not fit. Check that the idiom's meaning is what the sentence describes.`,
-          `选用成语要找出句子里决定用哪个成语的线索。比如${zhQuote(first.sentences[0])}：${firstClue.why["zh-CN"]}，要的是“${first.meaning["zh-CN"]}”的意思：${put(first.sentences[0], first.text)}\n\n${useList}\n\n> **注意。** 读起来顺口的成语，意思不一定对：填“${misfit.text}”，句子成了${zhQuote(put(first.sentences[0], misfit.text))}，可是${firstClue.why["zh-CN"]}，而“${misfit.text}”的意思是${misfit.meaning["zh-CN"]}，对不上。要看成语的意思是不是句子描写的情形。`,
+          `选用成语要找出句子里决定用哪个成语的线索。比如${zhQuote(first.sentences[0])}：${firstClue.why["zh-CN"]}，要的是${zhQuote(first.meaning["zh-CN"])}的意思：${put(first.sentences[0], first.text)}\n\n${useList}\n\n> **注意。** 读起来顺口的成语，意思不一定对：填“${misfit.text}”，句子成了${zhQuote(put(first.sentences[0], misfit.text))}，可是${firstClue.why["zh-CN"]}，而“${misfit.text}”的意思是${misfit.meaning["zh-CN"]}，对不上。要看成语的意思是不是句子描写的情形。`,
         ),
         choiceGenerator(
           t("Which idiom fits the gap?", "横线处填哪个成语最恰当？"),

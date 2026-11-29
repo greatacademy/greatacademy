@@ -13,6 +13,31 @@ const quoted = (text: Text): Text => t(quote(text.en), quote(text["zh-CN"]));
 /** zhQuote sets a text in Chinese quotation marks, its own double marks turned into single ones. */
 export const zhQuote = (s: string): string => `“${s.replaceAll("“", "‘").replaceAll("”", "’")}”`;
 
+/**
+ * nestQuotes turns quotation marks inside quotation marks into single ones, as Chinese writes them: line by line, a
+ * pair opened inside an open pair becomes ‘’, and one inside that “” again. A closing mark with nothing open stays.
+ */
+export function nestQuotes(s: string): string {
+  if (!s.includes("“")) return s;
+  return s
+    .split("\n")
+    .map((line) => {
+      let depth = 0;
+      let out = "";
+      for (const c of line) {
+        if (c === "“") {
+          out += depth % 2 === 0 ? "“" : "‘";
+          depth++;
+        } else if (c === "”" && depth > 0) {
+          depth--;
+          out += depth % 2 === 0 ? "”" : "’";
+        } else out += c;
+      }
+      return out;
+    })
+    .join("\n");
+}
+
 /** Why builds the solution of an item from its right answer, what was shown and the wrong options shown, in every locale. */
 export type Why = (right: string, shown: string, wrong?: readonly string[]) => Text;
 

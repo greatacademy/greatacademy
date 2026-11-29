@@ -3,7 +3,7 @@
 // the common ones of the dictionaries, worded for this subject; the questions of inquiry are written for it.
 
 import { type Text, t } from "@ga/content";
-import { point } from "@ga/subject-chinese";
+import { point, zhQuote } from "@ga/subject-chinese";
 
 import type { GradeTopic } from "../grammar/index.ts";
 import { bilingual, type Choice, choice, choiceTopicGenerator, listedChoices, rows } from "./choice-kit.ts";
@@ -311,7 +311,7 @@ export const gradeFiveLanguage: readonly GradeTopic[] = [
               check: (right) =>
                 t(
                   `Imagine opening ${right}: what you need is there, set out to be found.`,
-                  `想象一下打开“${right}”：要找的内容就在里面，而且很好找。`,
+                  `想象一下打开${zhQuote(right)}：要找的内容就在里面，而且很好找。`,
                 ),
             }),
             {
@@ -335,8 +335,8 @@ export const gradeFiveLanguage: readonly GradeTopic[] = [
               ),
               check: (right) =>
                 t(
-                  `Put the question and “${right}” together: it answers just what was asked.`,
-                  `把问题和“${right}”连起来读：正好回答了问的内容。`,
+                  `Put the question and ${zhQuote(right)} together: it answers just what was asked.`,
+                  `把问题和${zhQuote(right)}连起来读：正好回答了问的内容。`,
                 ),
             }),
             {

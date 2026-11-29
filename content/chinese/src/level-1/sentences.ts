@@ -138,7 +138,7 @@ function sentenceSolution(parts: readonly string[], others: readonly string[]): 
     : t("", "");
   return t(
     `**Step 1: find the start.** ${start.en}\n\n**Step 2: add the parts in order.** ${notes.map((n) => n.en).join("; ")}. In order: ${chain}\n\n**Check.** Read it whole: “${whole}”. All ${parts.length} parts are used once, and it reads as one sentence.${also.en}`,
-    `**第一步：找出开头。**${start["zh-CN"]}\n\n**第二步：按顺序接上各部分。**${notes.map((n) => n["zh-CN"]).join("；")}。依次是：${chain}\n\n**检验。** 连起来读一遍：“${whole}”。${parts.length}个部分都用上了，各用一次，读起来是一个通顺的句子。${also["zh-CN"]}`,
+    `**第一步：找出开头。**${start["zh-CN"]}\n\n**第二步：按顺序接上各部分。**${notes.map((n) => n["zh-CN"]).join("；")}。依次是：${chain}\n\n**检验。** 连起来读一遍：“${whole}”${/[。！？…]$/u.test(whole) ? "" : "。"}${parts.length}个部分都用上了，各用一次，读起来是一个通顺的句子。${also["zh-CN"]}`,
   );
 }
 

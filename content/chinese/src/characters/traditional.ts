@@ -4,6 +4,7 @@
 // those Hong Kong and Taiwan share; a word the two write differently, such as 復習 and 複習, is left out.
 
 import { type Text, t } from "@ga/content";
+import { zhQuote } from "@ga/subject-chinese";
 
 import { type DrillItem, drillItem, drillTopic, lines } from "../grammar/drill.ts";
 import { knownCharacters } from "./index.ts";
@@ -451,7 +452,7 @@ const sharedWhyNot = (wrong: string, right: string, shown: string): Text => {
     const example = exampleOf(wrong);
     return t(
       `${wrong} is ${char} meaning "${meaningOf(wrong).en}"${example ? `, as in ${example}` : ""}; in ${word} it means "${meaningOf(right).en}".`,
-      `“${wrong}”是“${char}”表示“${meaningOf(wrong)["zh-CN"]}”时的写法${example ? `，如“${example}”` : ""}；在“${word}”里，“${char}”表示“${meaningOf(right)["zh-CN"]}”。`,
+      `“${wrong}”是“${char}”表示${zhQuote(meaningOf(wrong)["zh-CN"])}时的写法${example ? `，如“${example}”` : ""}；在“${word}”里，“${char}”表示${zhQuote(meaningOf(right)["zh-CN"])}。`,
     );
   }
   return t(
@@ -469,7 +470,7 @@ const phraseWhy = (right: string, shown: string): Text => {
       .map((k) =>
         locale === "en"
           ? `${s[k]} means "${meaningOf(r[k]!).en}", so it is ${r[k]}`
-          : `“${s[k]}”表示“${meaningOf(r[k]!)["zh-CN"]}”，写作“${r[k]}”`,
+          : `“${s[k]}”表示${zhQuote(meaningOf(r[k]!)["zh-CN"])}，写作“${r[k]}”`,
       )
       .join(locale === "en" ? "; " : "；");
   return t(
@@ -486,7 +487,7 @@ const phraseWhyNot = (wrong: string, right: string, shown: string): Text => {
     FORMS[w[k]!]
       ? t(
           `${w[k]} means "${meaningOf(w[k]!).en}", but here ${s[k]} means "${meaningOf(r[k]!).en}", so it is ${r[k]}.`,
-          `“${w[k]}”表示“${meaningOf(w[k]!)["zh-CN"]}”，这里的“${s[k]}”表示“${meaningOf(r[k]!)["zh-CN"]}”，要写“${r[k]}”。`,
+          `“${w[k]}”表示${zhQuote(meaningOf(w[k]!)["zh-CN"])}，这里的“${s[k]}”表示${zhQuote(meaningOf(r[k]!)["zh-CN"])}，要写“${r[k]}”。`,
         )
       : t(`${w[k]} is not a traditional form of ${s[k]}, which is ${r[k]} here.`, `“${w[k]}”不是“${s[k]}”的繁体，这里要写“${r[k]}”。`),
   );

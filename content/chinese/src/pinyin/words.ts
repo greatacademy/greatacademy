@@ -3,7 +3,7 @@
 // type the pinyin of a word heard, as pinyinChecker accepts it.
 
 import { type Generator, type Problem, type Rng, same, type Text, type TopicDef, t } from "@ga/content";
-import { joinPinyin, PINYIN_HINT, point } from "@ga/subject-chinese";
+import { joinPinyin, PINYIN_HINT, point, zhQuote } from "@ga/subject-chinese";
 
 import { heard } from "../audio.ts";
 import { mark, parseSyllable } from "./syllables.ts";
@@ -194,7 +194,7 @@ function typing(list: readonly Word[]): Generator {
     return {
       prompt: t(
         `Listen, then type the pinyin of the word you hear, every syllable with its tone. It means "${w.meaning.en}".`,
-        `听录音，写出你听到的词语的拼音，每个音节都要带声调。它的意思是“${w.meaning["zh-CN"]}”。`,
+        `听录音，写出你听到的词语的拼音，每个音节都要带声调。它的意思是${zhQuote(w.meaning["zh-CN"])}。`,
       ),
       listen: [heard(w.word)],
       answer: { checker: "pinyin", expected: [right], input: { kind: "text", hint: PINYIN_HINT } },
