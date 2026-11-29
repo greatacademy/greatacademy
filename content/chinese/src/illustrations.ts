@@ -6,6 +6,23 @@ import type { WritingItem } from "@ga/subject-chinese";
 
 /** illustrations are the names of the illustrations in content/chinese/illustrations; a test checks them against the files. */
 export const illustrations: readonly string[] = [
+  "cover-chinese-reading-6-history",
+  "cover-chinese-reading-6-thinking",
+  "cover-chinese-reading-7-home",
+  "cover-chinese-reading-7-small-wonders",
+  "cover-chinese-reading-7-habits",
+  "cover-chinese-reading-8-remembered",
+  "cover-chinese-reading-8-things",
+  "cover-chinese-reading-8-reasoning",
+  "cover-chinese-reading-9-choices",
+  "cover-chinese-reading-9-science",
+  "cover-chinese-reading-9-debate",
+  "cover-chinese-reading-10-ideas",
+  "cover-chinese-reading-10-knowledge",
+  "cover-chinese-reading-10-lives",
+  "cover-chinese-reading-11-debates",
+  "cover-chinese-reading-11-disciplines",
+  "cover-chinese-reading-11-fiction",
   "cover-chinese-reading-3-nature",
   "cover-chinese-reading-3-friends",
   "cover-chinese-reading-3-curious",
