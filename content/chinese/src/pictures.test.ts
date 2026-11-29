@@ -6,6 +6,8 @@ import { chinese } from "./index.ts";
 import { isRecited } from "./opening.ts";
 import { coverPicture, PICTURE_BATCHES, textPicture, wantedPictures, withCovers, withTopicPictures, wordPicture } from "./pictures.ts";
 import { finishedBatches, notDrawn } from "./pictures-data.ts";
+import { pictureBank } from "./writing/early-judged.ts";
+import { scenePicture, withScenes } from "./writing/scenes.ts";
 
 const reading = chinese.reading ?? [];
 const all = wantedPictures(chinese.topics, chinese.courses, reading, new Set());
@@ -27,6 +29,16 @@ describe("the pictures that help understanding", () => {
     expect(moon).toMatch(/白玉盘/u);
     expect(moon).toMatch(/把它叫作白玉做的盘子/u);
     expect(moon).not.toMatch(/写成/u);
+  });
+
+  it("wants a scene for each task of writing about a picture, in the first batch, and the task shows it once drawn", () => {
+    const scenes = all.filter((p) => p.kind === "scene");
+    expect(scenes.map((p) => p.name)).toEqual(pictureBank.map((_, i) => scenePicture(i)));
+    for (const p of scenes) expect(p.batch, p.name).toBe(0);
+    expect(scenes[0]?.about).toBe(pictureBank[0]?.task);
+    const tasks = withScenes(pictureBank, [scenePicture(1)]);
+    expect(tasks[0]?.picture).toBeUndefined();
+    expect(tasks[1]?.picture).toBe("illustrations/chinese/scene-grade-2-02");
   });
 
   it("lists as not drawn only words of the lists, once each", () => {

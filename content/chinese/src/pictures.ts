@@ -1,7 +1,7 @@
 // The pictures that help a learner understand (docs/chinese-development-plan.md C7.15), drawn by the agent of
 // docs/chinese-illustrations.md: one above each recited poem and passage, as a textbook shows it; one beside each
-// concrete word or character of the lists of grades 1 and 2, the levels and the HSK; and one cover for each reading
-// unit. Each has a name from what it shows, so that it is matched without a list; until its file exists, its text is
+// concrete word or character of the lists of grades 1 and 2, the levels and the HSK; one cover for each reading
+// unit; and one scene for each task of writing about a picture in grade 2. Each has a name from what it shows, so that it is matched without a list; until its file exists, its text is
 // shown alone.
 
 import { type CourseDef, pictureHtml, type ReadingUnitDef, type Text, type TopicDef } from "@ga/content";
@@ -11,6 +11,8 @@ import { illustrations } from "./illustrations.ts";
 import { isRecited } from "./opening.ts";
 import { notDrawn } from "./pictures-data.ts";
 import { WHOLE_TEXT } from "./recitation/poems.ts";
+import { pictureBank } from "./writing/early-judged.ts";
+import { scenePicture } from "./writing/scenes.ts";
 
 /**
  * PICTURE_BATCHES are the courses whose pictures are drawn together, in the order of the learners who most need them:
@@ -40,19 +42,22 @@ const WORD_COURSES = /^chinese-(?:grade-[12]|level-\d|hsk-[\d-]+)$/u;
 /** WORD_STRANDS are the strands whose lists teach words and characters. */
 const WORD_STRANDS = new Set(["characters", "words"]);
 
-/** PictureKind is what a picture illustrates: a recited text, a word or character of a list, or a reading unit. */
-export type PictureKind = "text" | "word" | "cover";
+/** PictureKind is what a picture illustrates: a recited text, a word or character of a list, a reading unit, or a task of writing about a picture. */
+export type PictureKind = "text" | "word" | "cover" | "scene";
+
+/** PICTURE_WRITING is the topic whose tasks each show a scene to write about. */
+const PICTURE_WRITING = "writing-2-picture";
 
 /** WantedPicture is a picture the content shows once its file exists. */
 export interface WantedPicture {
-  /** name is the file's name: `text-<topic>`, `word-<code points>` or `cover-<unit>`. */
+  /** name is the file's name: `text-<topic>`, `word-<code points>`, `cover-<unit>` or `scene-grade-2-<place>`. */
   readonly name: string;
   readonly kind: PictureKind;
   /** batch is the place of its batch in PICTURE_BATCHES, from 0. */
   readonly batch: number;
   /** word is the word or character a word's picture shows. */
   readonly word?: string;
-  /** about is what the text says that the picture shows, for the agent's prompt: the text and its meaning, the word and its gloss, or the unit and its passages. */
+  /** about is what the text says that the picture shows, for the agent's prompt: the text and its meaning, the word and its gloss, the unit and its passages, or the task's words. */
   readonly about: string;
 }
 
@@ -112,7 +117,8 @@ function aboutText(topic: TopicDef): string {
 
 /**
  * wantedPictures are the pictures the content shows once their files exist, by batch and in course order: each recited
- * text, each word and character of the lists of WORD_COURSES not in notDrawn, and each reading unit's cover.
+ * text, each word and character of the lists of WORD_COURSES not in notDrawn, each reading unit's cover, and each scene of
+ * writing about a picture.
  */
 export function wantedPictures(
   topics: readonly TopicDef[],
@@ -144,6 +150,10 @@ export function wantedPictures(
         const topic = byId.get(id);
         if (!topic) continue;
         if (isRecited(topic)) want({ name: textPicture(id), kind: "text", batch: place, about: aboutText(topic) });
+        if (id === PICTURE_WRITING)
+          pictureBank.forEach((task, i) => {
+            want({ name: scenePicture(i), kind: "scene", batch: place, about: task.task });
+          });
         if (!WORD_COURSES.test(course.id) || !WORD_STRANDS.has(topic.strand ?? "")) continue;
         for (const text of [topic.intro, ...topic.knowledgePoints.map((kp) => kp.explanation)])
           for (const [term, rest] of listTerms(text?.["zh-CN"] ?? "")) {

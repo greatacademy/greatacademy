@@ -15,7 +15,7 @@ Work in this order:
 1. For each image of §7 that is not done, in the order listed: write its prompt (§2), generate it, review it (§5), and save it and make its web file (§6).
 2. When a batch is done, commit it (§6) and report to the user: the files made, the size of each, and any image you gave up on, with why.
 
-The sixteen stories are done. The rest of the work is the pictures that help understanding, which §8 to §12 describe: start at §8, using the style block of §3 and the review of §5 as those sections say. §4, §6 and §7 are for the stories only.
+The sixteen stories are done. The rest of the work is the pictures that help understanding, which §8 to §13 describe: start at §8, using the style block of §3 and the review of §5 as those sections say. §4, §6 and §7 are for the stories only.
 
 ## 2. Writing a Prompt
 
@@ -268,13 +268,14 @@ Bottom right: inside the farmhouse, everyone sits around a wooden table drinking
 
 ## 8. Pictures That Help Understanding
 
-A learner alone has no teacher to show what a 柳 or a 驿站 is, or where a poem takes place. The courses therefore show three more kinds of picture, listed in `content/chinese/src/pictures.ts`:
+A learner alone has no teacher to show what a 柳 or a 驿站 is, or where a poem takes place. The courses therefore show four more kinds of picture, listed in `content/chinese/src/pictures.ts`:
 
 | Kind | Name | Shown |
 | :--- | :--- | :--- |
 | A recited poem or passage | `text-<topic>` | At the top of its whole text, as a textbook shows it (§9) |
 | A concrete word or character of a list in grades 1 and 2, the levels and the HSK | `word-<code points>`, such as `word-9c7c` for 鱼 | At the end of its line in every list of its topic (§10) |
 | A reading unit | `cover-<unit>` | Above each of its passages (§11) |
+| A task of writing about a picture in grade 2 | `scene-grade-2-<place>`, such as `scene-grade-2-01` | With its task (§12) |
 
 The pictures are drawn in batches, in the order of the learners who most need them: grades 1 and 2, level 1 and HSK 1 come first (`PICTURE_BATCHES`). A picture belongs to the first batch that teaches its text or word, and a word shared by several courses has one picture. Content is shown without its picture until the picture exists, so a batch can be committed in parts.
 
@@ -289,18 +290,19 @@ Work in this order:
    The command prints each picture with its name, its kind and what its content says:
    - for a text, its title, its lines and the meaning of each line;
    - for a word, the word and its meaning;
-   - for a unit, its title and the beginning of each passage.
+   - for a unit, its title and the beginning of each passage;
+   - for a scene, the words of its task.
 
-   Add `--kind text`, `--kind word` or `--kind cover` to print one kind only.
+   Add `--kind text`, `--kind word`, `--kind cover` or `--kind scene` to print one kind only.
 2. For each picture:
-   - write its prompt (§9, §10 or §11);
+   - write its prompt (§9, §10, §11 or §12);
    - generate it;
    - review it against §5, leaving out its points on panels, and against the points of its kind;
-   - make its web files (§12).
+   - make its web files (§13).
 
    A word that names nothing to draw goes into `notDrawn` instead (§10).
 3. When twenty are done:
-   - add their names to `illustrations` (§12);
+   - add their names to `illustrations` (§13);
    - format and run the tests of `content/chinese` from the root of the repository, and fix anything they report:
 
      ```bash
@@ -390,7 +392,21 @@ A reading unit has one cover, shown above each of its passages, as in English. A
 One landscape image, 3:2, the cover of a unit of reading for children: one warm, simple scene with the place and the things its stories share, and people or animals large enough to read their faces. Nothing from a single story that the others do not share.
 ```
 
-## 12. Files of These Pictures
+## 12. Scenes of Writing About a Picture
+
+Each task of writing about a picture in grade 2 (`writing-2-picture`) has one scene, the picture the child writes about; the task's words say what it shows. Like the stories, the picture carries the task: every person, animal and thing the words name is in it, doing what they say. A prompt joins three parts:
+
+1. The style block of §3, unchanged.
+2. The block below.
+3. The scene in English, from the words of the task, in two to four sentences: the time and place, each person, animal and thing it names, and what each one does. Where the words tell what happens after, as *later the two walk home under one umbrella*, show that last moment, with what came before clear from it.
+
+```text
+One landscape image, 3:2, of one scene for a child of seven to write about: a simple, clear moment with large figures, their actions and feelings easy to read. Show only what the scene below describes, every person, animal and thing it names, and nothing else.
+```
+
+Review it against §5, leaving out its points on panels, and check also that a child who reads the task finds each thing it names in the picture, and that nothing in the picture is not in the task.
+
+## 13. Files of These Pictures
 
 Save each image as generated to `content/chinese/illustrations/originals/<name>.png`. Then, from the root of the repository, make its web files, with `<name>` replaced by the image's name:
 
@@ -400,7 +416,7 @@ import os, sys
 from PIL import Image
 folder, name = "content/chinese/illustrations", sys.argv[1]
 original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
-sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))}
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp")), "scene": ((960, 640, 80_000, ".webp"),)}
 for width, height, limit, suffix in sizes[name.split("-")[0]]:
     path = f"{folder}/{name}{suffix}"
     image = original.resize((width, height), Image.Resampling.LANCZOS)
@@ -417,6 +433,7 @@ EOF
 | `word-…` | `<name>.webp`, 320 × 320, 24 KB | Small, at the end of the word's line |
 | `text-…` | `<name>.webp`, 960 × 640, 80 KB | Above the text, as wide as it |
 | `cover-…` | `<name>.webp`, 960 × 640, 80 KB; `<name>.thumb.webp`, 480 × 320, 30 KB | Above each passage; small in lists |
+| `scene-…` | `<name>.webp`, 960 × 640, 80 KB | With its task |
 
 Add each name to `illustrations` in `content/chinese/src/illustrations.ts`. Its tests check the list against the files and against the pictures the content shows.
 

@@ -1,7 +1,7 @@
 // Prints the pictures still to draw, for the agent of docs/chinese-illustrations.md (§8): the next of the first batch
 // with any left, each with its name, its kind and what its text says, from the root of the repository:
 //
-//   mise exec -- node content/chinese/scripts/pictures.ts --limit 20 [--kind text|word|cover]
+//   mise exec -- node content/chinese/scripts/pictures.ts --limit 20 [--kind text|word|cover|scene]
 
 import { parseArgs } from "node:util";
 import { illustrations } from "../src/illustrations.ts";

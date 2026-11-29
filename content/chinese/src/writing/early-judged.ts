@@ -1,6 +1,6 @@
 // The judged writing of native grades 1 and 2 (docs/chinese-curriculum.md §18.9): writing what one wants to say in
 // grade 1, writing about a picture and writing what one imagines in grade 2. Each task has one model written for this
-// subject. Until the pictures are drawn, a task says in words what its picture shows. A Chinese character counts as a word
+// subject. A task of writing about a picture shows its picture (./scenes.ts) and says in words what it shows. A Chinese character counts as a word
 // in every length. A child of these grades says the text rather than writes it (src/child.ts), so the tasks are said
 // aloud; the speech service writes down what was said, and the judge reads that.
 
@@ -9,6 +9,7 @@ import { criterionById, point, type WritingItem, writingGenerator } from "@ga/su
 
 import type { GradeTopic } from "../grammar/index.ts";
 import { earlySentenceId } from "./early-sentences.ts";
+import { withScenes } from "./scenes.ts";
 
 /** criterion finds a criterion by its id, failing when there is none. */
 const criterion = (id: string): CriterionSpec => {
@@ -196,7 +197,7 @@ const likeBank: readonly WritingItem[] = [
 ];
 
 /** pictureBank are the tasks of writing-2-picture: each says in words what its picture shows. */
-const pictureBank: readonly WritingItem[] = [
+export const pictureBank: readonly WritingItem[] = [
   {
     task: "图上画的是：放学时下着大雨，学校门口，小明没有带伞，站在门口；小红撑着一把红伞走过来，后来两个人撑着一把伞回家。",
     model:
@@ -491,8 +492,8 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
         "用中文看图写话：写清楚图上有谁、在做什么，用几句话按顺序写下来。",
       ),
       intro: t(
-        "To write about a picture, look first: when and where is it, who is in it, what are they doing? Then say it in sentences, in an order that makes sense. A picture of two children sharing an umbrella at the school gate in the rain becomes: “放学了，天下起了大雨。小明没有带伞，站在学校门口。小红撑着一把红伞走过来，两个人一起走回家。”\n\nUntil the pictures are drawn, each task says in words what its picture shows. The first knowledge point writes who is in the picture and what they do, the second puts a few sentences in order.",
-        "看图写话，先看清楚：什么时候，在哪里，图上有谁，他们在做什么。再用几句话按顺序写出来。比如一幅画上，下雨天两个孩子在学校门口合撑一把伞，可以写成：“放学了，天下起了大雨。小明没有带伞，站在学校门口。小红撑着一把红伞走过来，两个人一起走回家。”\n\n图画好以前，每道题先用文字说出图上画的是什么。第一个知识点写图上有谁、在做什么，第二个把几句话按顺序写好。",
+        "To write about a picture, look first: when and where is it, who is in it, what are they doing? Then say it in sentences, in an order that makes sense. A picture of two children sharing an umbrella at the school gate in the rain becomes: “放学了，天下起了大雨。小明没有带伞，站在学校门口。小红撑着一把红伞走过来，两个人一起走回家。”\n\nEach task shows its picture and also says in words what it shows. The first knowledge point writes who is in the picture and what they do, the second puts a few sentences in order.",
+        "看图写话，先看清楚：什么时候，在哪里，图上有谁，他们在做什么。再用几句话按顺序写出来。比如一幅画上，下雨天两个孩子在学校门口合撑一把伞，可以写成：“放学了，天下起了大雨。小明没有带伞，站在学校门口。小红撑着一把红伞走过来，两个人一起走回家。”\n\n每道题给出一幅图，也用文字说出图上画的是什么。第一个知识点写图上有谁、在做什么，第二个把几句话按顺序写好。",
       ),
       prerequisites: [earlySentenceId(2, 2), "writing-1-want-to-say"],
       xp: 18,
@@ -512,7 +513,7 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
               "Look at the picture and say a few sentences in Chinese: when and where it is, who is in it and what they are doing.",
               "看图，说几句话：说清楚什么时候、在哪里、图上有谁、在做什么。",
             ),
-            pictureBank,
+            withScenes(pictureBank),
             ["zh2-picture-who", "zh2-picture-what"],
             { minWords: 40, maxChars: 500 },
             worked(
@@ -539,7 +540,7 @@ export const earlyJudgedTopics: readonly GradeTopic[] = [
               "Look at the picture and say a few sentences in Chinese, in order: when and where, what happens, and how it ends.",
               "看图，按顺序说几句话：什么时候、在哪里，发生了什么，结果怎么样。",
             ),
-            pictureBank,
+            withScenes(pictureBank),
             ["zh2-picture-order", "zh2-picture-what"],
             { minWords: 50, maxChars: 500 },
             worked(

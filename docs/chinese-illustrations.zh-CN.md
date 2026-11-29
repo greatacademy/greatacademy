@@ -15,7 +15,7 @@ HSK 5 写作第一部分给出四幅图，要求写一个把它们连起来的�
 1. §7 里每张还没做的图，按列出的顺序：写提示词（§2），生成，审核（§5），保存并做出网页文件（§6）。
 2. 一批做完后提交（§6），并向用户报告：做了哪些文件、各自多大，以及放弃了哪张图、为什么。
 
-十六个故事已经画完。剩下的工作是帮助理解的插图，见 §8 至 §12：从 §8 开始，按那几节的说法使用 §3 的风格块和 §5 的审核。§4、§6 和 §7 只用于故事。
+十六个故事已经画完。剩下的工作是帮助理解的插图，见 §8 至 §13：从 §8 开始，按那几节的说法使用 §3 的风格块和 §5 的审核。§4、§6 和 §7 只用于故事。
 
 ## 2. 写提示词
 
@@ -268,13 +268,14 @@ Bottom right: inside the farmhouse, everyone sits around a wooden table drinking
 
 ## 8. 帮助理解的插图
 
-独自学习的人没有老师指给他看“柳”“驿站”是什么，一首诗写的是什么地方。所以课程里还有三种插图，列在 `content/chinese/src/pictures.ts` 里：
+独自学习的人没有老师指给他看“柳”“驿站”是什么，一首诗写的是什么地方。所以课程里还有四种插图，列在 `content/chinese/src/pictures.ts` 里：
 
 | 种类 | 名称 | 显示位置 |
 | :--- | :--- | :--- |
 | 背诵的诗文 | `text-<topic>` | 全文的顶部，像课本那样（§9） |
 | 一二年级、分级课和 HSK 词表里的具体词或字 | `word-<码位>`，比如“鱼”是 `word-9c7c` | 这个主题每个词表里这个词那一行的末尾（§10） |
 | 阅读单元 | `cover-<unit>` | 单元里每篇短文的上方（§11） |
+| 二年级看图写话的题 | `scene-grade-2-<序号>`，比如 `scene-grade-2-01` | 和题目一起（§12） |
 
 插图分批画，按最需要的学习者排序：一二年级、Level 1 和 HSK 1 在最前（`PICTURE_BATCHES`）。插图归入最早教到这篇诗文或这个词的那一批；几门课共有的词只画一张。插图做好之前，内容照常显示、不带图，所以一批可以分几次提交。
 
@@ -289,18 +290,19 @@ Bottom right: inside the farmhouse, everyone sits around a wooden table drinking
    命令打印每张图的名称、种类和内容讲了什么：
    - 诗文：题目、各行和每行的意思；
    - 词：这个词和它的意思；
-   - 单元：标题和每篇短文的开头。
+   - 单元：标题和每篇短文的开头；
+   - 场景：这道题的文字。
 
-   加上 `--kind text`、`--kind word` 或 `--kind cover` 只打印一种。
+   加上 `--kind text`、`--kind word`、`--kind cover` 或 `--kind scene` 只打印一种。
 2. 每一张：
-   - 写提示词（§9、§10 或 §11）；
+   - 写提示词（§9、§10、§11 或 §12）；
    - 生成；
    - 按 §5（关于分格的几条除外）和这一种的要点审核；
-   - 做出网页文件（§12）。
+   - 做出网页文件（§13）。
 
    没有东西可画的词，改为放进 `notDrawn`（§10）。
 3. 每做完二十张：
-   - 把名称加进 `illustrations`（§12）；
+   - 把名称加进 `illustrations`（§13）；
    - 在仓库根目录格式化并运行 `content/chinese` 的测试，修正报告的问题：
 
      ```bash
@@ -390,7 +392,21 @@ One square image, 1:1, of a single subject in the middle on a plain warm cream b
 One landscape image, 3:2, the cover of a unit of reading for children: one warm, simple scene with the place and the things its stories share, and people or animals large enough to read their faces. Nothing from a single story that the others do not share.
 ```
 
-## 12. 这些插图的文件
+## 12. 看图写话的场景
+
+二年级看图写话（`writing-2-picture`）的每道题有一幅场景，就是孩子要写的那幅图；题目的文字说出图上画了什么。和故事一样，图承载着题目：文字说到的每个人、动物和东西都在图里，做着文字说的事。提示词由三部分连成：
+
+1. §3 的风格块，不改。
+2. 下面的块。
+3. 你根据题目的文字用英文写的场景，两到四句：时间和地点，文字说到的每个人、动物和东西，各自在做什么。文字说到后来发生的事的，比如“后来两个人撑着一把伞回家”，画最后那一刻，让人从图上看得出前面发生了什么。
+
+```text
+One landscape image, 3:2, of one scene for a child of seven to write about: a simple, clear moment with large figures, their actions and feelings easy to read. Show only what the scene below describes, every person, animal and thing it names, and nothing else.
+```
+
+按 §5 审核，不看其中关于分格的几点，另外检查：读了题目的孩子在图里找得到文字说到的每样东西，图里也没有题目没说的东西。
+
+## 13. 这些插图的文件
 
 每张图按生成的样子存为 `content/chinese/illustrations/originals/<name>.png`。然后在仓库根目录做出网页文件，把 `<name>` 换成图的名称：
 
@@ -400,7 +416,7 @@ import os, sys
 from PIL import Image
 folder, name = "content/chinese/illustrations", sys.argv[1]
 original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
-sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))}
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "text": ((960, 640, 80_000, ".webp"),), "cover": ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp")), "scene": ((960, 640, 80_000, ".webp"),)}
 for width, height, limit, suffix in sizes[name.split("-")[0]]:
     path = f"{folder}/{name}{suffix}"
     image = original.resize((width, height), Image.Resampling.LANCZOS)
@@ -417,6 +433,7 @@ EOF
 | `word-…` | `<name>.webp`，320 × 320，24 KB | 小图，在词那一行的末尾 |
 | `text-…` | `<name>.webp`，960 × 640，80 KB | 在诗文上方，和诗文一样宽 |
 | `cover-…` | `<name>.webp`，960 × 640，80 KB；`<name>.thumb.webp`，480 × 320，30 KB | 在每篇短文上方；列表里显示小图 |
+| `scene-…` | `<name>.webp`，960 × 640，80 KB | 和题目一起 |
 
 把每个名称加进 `content/chinese/src/illustrations.ts` 的 `illustrations`。它的测试会把这份清单和文件对照，也和内容要显示的插图对照。
 

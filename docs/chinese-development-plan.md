@@ -335,9 +335,9 @@ The milestones close what was found, in the order of the harm to a learner alone
 
 **Found.** Only the sixteen HSK 5 story tasks have pictures. A textbook illustrates nearly every text, poem and new word, and a learner alone has no teacher to show what a 柳 or a 驿站 is or where a poem takes place; English already illustrates its reading units.
 
-**Build.** Pictures, generated with codex's image tool by the agent of [chinese-illustrations.md](chinese-illustrations.md), extended with a section for each kind: one per text and poem, shown above it as a textbook shows it; one per concrete new word of the lower grades, the foreign-language levels and the HSK, shown with the word in its lesson; and one per reading unit cover. The style, review and files follow that document and [english-illustrations.md](english-illustrations.md): no writing in a picture, nothing a picture shows that the text does not say, a classical poem drawn in its own period, the cast kept the same within a course. Batches go in the order of the learners who most need them, grades 1 and 2, level 1 and HSK 1 first.
+**Build.** Pictures, generated with codex's image tool by the agent of [chinese-illustrations.md](chinese-illustrations.md), extended with a section for each kind: one per text and poem, shown above it as a textbook shows it; one per concrete new word of the lower grades, the foreign-language levels and the HSK, shown with the word in its lesson; one per reading unit cover; and one scene per task of writing about a picture in grade 2, which until then said in words what its picture shows. The style, review and files follow that document and [english-illustrations.md](english-illustrations.md): no writing in a picture, nothing a picture shows that the text does not say, a classical poem drawn in its own period, the cast kept the same within a course. Batches go in the order of the learners who most need them, grades 1 and 2, level 1 and HSK 1 first.
 
-**Done when.** Every text and poem, and every concrete new word of those courses, has a picture that passed review; a test checks the list against the files.
+**Done when.** Every text and poem, every concrete new word of those courses and every task of writing about a picture has a picture that passed review; a test checks the list against the files.
 
 ### C7.16 Gate CG7
 
