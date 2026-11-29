@@ -1,7 +1,6 @@
 // The speaking topics of grades 5 and 6 (docs/chinese-curriculum.md §18.9): discussing, catching key points, tone and
 // stress, and civil language in grade 5; brief prepared remarks, presenting a topic, interviewing and responding to a
-// view in grade 6. The scenes and the words said are written for this subject. Until their recordings are made, what
-// is said is shown as text to be read as if heard.
+// view in grade 6. The scenes and the words said are written for this subject. In the topics of listening, what is said is heard and shown only with the solution.
 
 import { t } from "@ga/content";
 
@@ -964,6 +963,7 @@ const SPECS_5: readonly Spec[] = [
               "把每一点和原话对一对：都说到了，要做的事一样也没少。",
             ),
           ),
+          true,
         ),
       ],
       [
@@ -983,6 +983,7 @@ const SPECS_5: readonly Spec[] = [
               "想一想听的人：知道是谁带的话，也确切知道该做什么。",
             ),
           ),
+          true,
         ),
       ],
     ],

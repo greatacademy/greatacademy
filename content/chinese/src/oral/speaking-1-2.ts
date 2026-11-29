@@ -1,7 +1,6 @@
 // The speaking topics of grades 1 and 2 (docs/chinese-curriculum.md §18.9): listening, talking politely and telling
 // things clearly in grade 1, asking, passing on a message and talking things over in grade 2. The scenes and the words
-// said are written for this subject. Until their recordings are made, what is said is shown as text to be read as if
-// heard; the choice of the fitting reply is the same either way.
+// said are written for this subject. In the topics of listening, what is said is heard and shown only with the solution.
 
 import { type Generator, type Text, type TopicDef, t } from "@ga/content";
 import { point } from "@ga/subject-chinese";
@@ -754,8 +753,8 @@ const SPECS: readonly Spec[] = [
       "认真听老师、家长或同学说的一段话：讲了什么事，说话的人请你做什么。",
     ),
     intro: t(
-      "Listening carefully means catching two things: what the talk is about, and what the speaker wants you to do. A teacher says: “下星期一我们去看画展。上午九点在教室门口排队，请带上本子和笔。” It is about next Monday's visit to the art show; and the teacher asks you to bring a notebook and a pen.\n\nWhat is said is written out here for you to read, just as you would hear it. The first knowledge point asks what a talk is about, the second what the speaker asked for.",
-      "认真听，要听清两件事：这段话讲的是什么事，说话的人请你做什么。比如老师说：“下星期一我们去看画展。上午九点在教室门口排队，请带上本子和笔。”讲的是下星期一去看画展；老师请大家带上本子和笔。\n\n这里把说的话写了出来，读的时候就像在听一样。第一个知识点问一段话讲了什么事，第二个问说话的人请你做什么。",
+      "Listening carefully means catching two things: what the talk is about, and what the speaker wants you to do. A teacher says: “下星期一我们去看画展。上午九点在教室门口排队，请带上本子和笔。” It is about next Monday's visit to the art show; and the teacher asks you to bring a notebook and a pen.\n\nEach question plays what is said: listen to it, as many times as you need, and the words appear with the answer. The first knowledge point asks what a talk is about, the second what the speaker asked for.",
+      "认真听，要听清两件事：这段话讲的是什么事，说话的人请你做什么。比如老师说：“下星期一我们去看画展。上午九点在教室门口排队，请带上本子和笔。”讲的是下星期一去看画展；老师请大家带上本子和笔。\n\n每道题都播放说的话：认真听，可以多听几遍，答完题才会看到原话。第一个知识点问一段话讲了什么事，第二个问说话的人请你做什么。",
     ),
     texts: pieceTexts(TALKS),
     after: ["reading-1-stories"],

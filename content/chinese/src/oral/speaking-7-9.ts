@@ -2,8 +2,7 @@
 // retelling and relaying, speaking fittingly to the listener and the occasion, and speaking off the cuff; for grade 8,
 // a prepared speech, interviewing, keeping to the focus of a discussion, and speaking persuasively; for grade 9,
 // debating, hearing a view and its grounds, reporting an inquiry, and hosting and giving remarks. The scenes and the
-// words said are written for this subject. Until their recordings are made, what is said is shown as text to be read as
-// if heard.
+// words said are written for this subject. In the topics of listening, what is said is heard and shown only with the solution.
 
 import { t } from "@ga/content";
 
@@ -569,6 +568,7 @@ const SPECS_7: readonly Spec[] = [
               choose: t("Step 2: choose what is really meant.", "第二步：选出真正的意思。"),
             },
           ),
+          true,
         ),
       ],
       [
@@ -591,6 +591,7 @@ const SPECS_7: readonly Spec[] = [
               "想象说话人听了你的回答：他不用再把话说明白，谁也没有不高兴。",
             ),
           ),
+          true,
         ),
       ],
     ],
@@ -630,6 +631,7 @@ const SPECS_7: readonly Spec[] = [
               "把复述和原来讲的对一对：主要的事一件不少，顺序一样，也没有改变。",
             ),
           ),
+          true,
         ),
       ],
       [
@@ -652,6 +654,7 @@ const SPECS_7: readonly Spec[] = [
               "把自己当成听的人：知道是谁带的话，也确切知道要做什么，而且没有多出原话里没有的内容。",
             ),
           ),
+          true,
         ),
       ],
     ],
@@ -2146,6 +2149,7 @@ const SPECS_9: readonly Spec[] = [
               "拿这个观点去对照说话人的话：他举的每个例子都在支持它，他听了会说“对，我就是这个意思”。",
             ),
           ),
+          true,
         ),
       ],
       [
@@ -2172,6 +2176,7 @@ const SPECS_9: readonly Spec[] = [
               choose: t("Step 2: choose the response that finds the gap.", "第二步：选出说中漏洞的那一句。"),
             },
           ),
+          true,
         ),
       ],
     ],

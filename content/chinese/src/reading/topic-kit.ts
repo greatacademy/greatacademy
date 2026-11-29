@@ -7,6 +7,7 @@
 import { type Generator, joinText, type Problem, type Rng, same, type Text, type TopicDef, t } from "@ga/content";
 import { point, quote } from "@ga/subject-chinese";
 
+import { heardTalk } from "../audio.ts";
 import { recognitionByGrade } from "../characters/index.ts";
 import type { GradeTopic } from "../grammar/index.ts";
 
@@ -523,7 +524,7 @@ export const VERSE: Kind = { text: ["the verse", "儿歌"] };
 export const POEM: Kind = { text: ["the poem", "诗"] };
 /** WORK is a work of several forms read together: poems, letters and stories in one topic. */
 export const WORK: Kind = { text: ["the text", "作品"] };
-/** TALK is what someone says, which the learner reads until it is recorded. */
+/** TALK is what someone says, which the learner hears and does not see until the question is answered. */
 export const TALK: Kind = { text: ["what is said", "说的话"] };
 
 /** shownOf is a text as a problem shows it with a question: its title on a line of its own, then the text and the notes that do not give the answer away. */
@@ -639,6 +640,35 @@ const byInference =
     };
   };
 
+/** Heard is a scene of listening as a question gives it: what is shown, and what is said, which is played instead. */
+export interface Heard {
+  readonly shown: string;
+  readonly speech: string;
+}
+
+/** LISTEN marks in a scene where the words heard are played. */
+export const LISTEN = "（听录音）";
+
+/**
+ * heardScene splits a scene of listening into what is shown and what is heard: the one quotation after a colon, as in
+ * 王老师对你说：“……”你去告诉李明。, or, without quotation marks, all after a short lead such as 老师讲了一个故事：; a
+ * scene of neither kind is not heard.
+ */
+export function heardScene(scene: string): Heard | undefined {
+  const quoted = /^([^“”]*?[：:])“([^“”]+)”([^“”]*)$/u.exec(scene);
+  if (quoted) return { shown: `${quoted[1]}${LISTEN}${quoted[3]}`, speech: quoted[2]! };
+  const told = /^([^“”：:]{2,24}[：:])([^“”]+)$/u.exec(scene);
+  if (told) return { shown: `${told[1]}${LISTEN}`, speech: told[2]! };
+  return undefined;
+}
+
+/** HEARD_HEADING heads what was said, which a solution of a question on something heard gives first. */
+export const HEARD_HEADING = t("**What was said.**", "**听到的话。**");
+
+/** heardSolution gives first in a solution what was said, now that the question is answered. */
+const heardSolution = (solution: Text, speech: string): Text =>
+  t(`${HEARD_HEADING.en} “${nested(speech)}”\n\n${solution.en}`, `${HEARD_HEADING["zh-CN"]}“${nested(speech)}”\n\n${solution["zh-CN"]}`);
+
 /**
  * pieceGenerator asks the questions of a knowledge point in turn, with the text and the options shuffled. The solution
  * finds the clue, chooses by it and checks the choice against the question, or, for an inferred answer, reasons from
@@ -652,6 +682,9 @@ export function pieceGenerator(
   wording: Wording = (q, piece) => (q.inferred ? byInference(kind) : byClue(kind))(q, piece),
 ): Generator {
   const bank = asked(pieces, k);
+  // What someone says is heard, its recording asked for as the content builds.
+  const talk = kind === TALK;
+  if (talk) for (const [piece, q] of bank) heardTalk(bodyFor(piece.body, q));
   return (rng: Rng): Problem => {
     const [piece, q] = rng.cycle(bank);
     const options = rng.shuffle([q.right, ...q.wrong.map((w) => w[0])]);
@@ -667,10 +700,12 @@ export function pieceGenerator(
       `${heads.find.en} ${steps.find.en}\n\n${heads.choose.en} ${steps.choose.en}\n\n**Check.** ${steps.check.en}\n\nThe other options:\n\n${list("en")}`,
       `${heads.find["zh-CN"]}${steps.find["zh-CN"]}\n\n${heads.choose["zh-CN"]}${steps.choose["zh-CN"]}\n\n**检验。** ${steps.check["zh-CN"]}\n\n其他选项：\n\n${list("zh-CN")}`,
     );
+    const speech = bodyFor(piece.body, q);
     return {
-      prompt: joinText([q.ask, same(quote(shownOf(piece, q)))]),
+      prompt: joinText([q.ask, same(quote(talk ? `${piece.title}：${LISTEN}` : shownOf(piece, q)))]),
+      ...(talk && { listen: [heardTalk(speech)] }),
       answer: { checker: "choice", expected: answer, input: { kind: "choice", options: options.map((o) => same(o)) } },
-      solution,
+      solution: talk ? heardSolution(solution, speech) : solution,
       canonical: String(answer),
       wrong: options.map((_, i) => String(i)).filter((i) => i !== String(answer)),
       mistakes: q.wrong.map((w) => ({ response: String(options.indexOf(w[0])), feedback: reasonFor(w) })),
@@ -745,12 +780,17 @@ export interface Rule {
 
 /**
  * ruleGenerator asks the situations of a knowledge point in turn: which reply suits the scene. The solution states the
- * rule, finds the reply that keeps it and checks it as if said aloud; then each other reply is answered.
+ * rule, finds the reply that keeps it and checks it as if said aloud; then each other reply is answered. In a topic of
+ * listening, `heard`, what is said in a scene is played instead of shown, and the solution gives it first.
  */
-export function ruleGenerator(question: Text, items: readonly RuleItem[], rule: Rule): Generator {
+export function ruleGenerator(question: Text, items: readonly RuleItem[], rule: Rule, heard = false): Generator {
   const heads = rule.heads ?? RULE_HEADINGS;
+  // In a topic of listening, what is said in a scene is heard, its recording asked for as the content builds.
+  const scenes = new Map(items.map((i) => [i, heard ? heardScene(i.scene) : undefined]));
+  for (const h of scenes.values()) if (h) heardTalk(h.speech);
   return (rng: Rng): Problem => {
     const item = rng.cycle(items);
+    const said = scenes.get(item);
     const options = rng.shuffle([item.right, ...item.wrong.map((w) => w[0])]);
     const answer = options.indexOf(item.right);
     const context = { sentence: item.scene, ending: item.scene };
@@ -762,9 +802,10 @@ export function ruleGenerator(question: Text, items: readonly RuleItem[], rule: 
       `**${heads.find["zh-CN"]}**${rule.step["zh-CN"]}\n\n**${heads.choose["zh-CN"]}**“${nested(item.right)}”\n\n**检验。** ${check["zh-CN"]}\n\n其他选项：\n\n${list("zh-CN")}`,
     );
     return {
-      prompt: joinText([question, same(quote(item.scene))]),
+      prompt: joinText([question, same(quote(said ? said.shown : item.scene))]),
+      ...(said && { listen: [heardTalk(said.speech)] }),
       answer: { checker: "choice", expected: answer, input: { kind: "choice", options: options.map((o) => same(o)) } },
-      solution,
+      solution: said ? heardSolution(solution, said.speech) : solution,
       canonical: String(answer),
       wrong: options.map((_, i) => String(i)).filter((i) => i !== String(answer)),
       mistakes: item.wrong.map(([o, r]) => ({ response: String(options.indexOf(o)), feedback: reasonOf(o, r, context) })),

@@ -57,8 +57,15 @@ const ids = childTopicIds(chinese.courses);
 const topics = chinese.topics.filter((t) => ids.has(t.id));
 const taught = taughtBy(chinese.topics);
 
-/** shownHan are the Chinese characters of a text a child reads without help: those with no pinyin over them. */
-const shownHan = (zh: string): readonly string[] => zh.replace(/<ruby>[\s\S]*?<\/ruby>/gu, "").match(/\p{Script=Han}/gu) ?? [];
+/**
+ * shownHan are the Chinese characters of a text a child reads without help: those with no pinyin over them, outside
+ * the tags, whose labels are for a screen reader, not for the eye.
+ */
+const shownHan = (zh: string): readonly string[] =>
+  zh
+    .replace(/<ruby>[\s\S]*?<\/ruby>/gu, "")
+    .replace(/<[^>]*>/gu, "")
+    .match(/\p{Script=Han}/gu) ?? [];
 
 /** problems samples each knowledge point of a topic. */
 function* problems(kp: (typeof topics)[number]["knowledgePoints"][number]): Generator<Problem> {

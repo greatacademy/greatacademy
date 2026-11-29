@@ -1,11 +1,12 @@
 // The reading aloud of the native grades (docs/chinese-curriculum.md §11): a learner whose first language is Chinese
 // reads the grade's own passages aloud, a few sentences at a time, heard by a speech service. It practises reading
 // aloud fluently, whole and in order, not pronunciation: a regional accent costs nothing, so the pronunciation score is
-// not asked for. Speeches, judged by what they say, would need a model, and a spoken topic is checked by rules.
+// not asked for. Each part has a model reading, played once it is read. Speeches, judged by what they say, would need a model, and a spoken topic is checked by rules.
 
 import { heardResponse, type Problem, type TopicDef, t } from "@ga/content";
 import { point } from "@ga/subject-chinese";
 
+import { heard } from "../audio.ts";
 import { otherPassage, parts, passageSolution } from "../hsk/oral.ts";
 import { fromBank, pauseStep, phrasesOf } from "../level-1/listening.ts";
 import { chineseReading } from "../reading/index.ts";
@@ -75,8 +76,10 @@ function readingAloudTopic(grade: number): TopicDef {
   if (all.length < MIN_ITEMS) throw new Error(`${id}: ${all.length} parts, needs ${MIN_ITEMS}`);
   const { secondsPerChar } = paceOf(grade);
   const other = (i: number): string => all[(i + Math.floor(all.length / 2)) % all.length]!;
-  const bank = all.map(
-    (p, i) => (): Problem => ({
+  // Each part has a model reading, played with the solution once it is read, never before.
+  const bank = all.map((p, i) => {
+    const model = heard(p);
+    return (): Problem => ({
       prompt: t(`Read aloud:\n\n> ${p}`, `朗读：\n\n> ${p}`),
       answer: {
         checker: "speech",
@@ -90,10 +93,11 @@ function readingAloudTopic(grade: number): TopicDef {
         },
       },
       solution: passageSolution(p, false),
+      solutionSounds: [{ text: p, audio: model }],
       canonical: heardAs(p),
       mistakes: [{ response: heardAs(other(i)), feedback: otherPassage(other(i)) }],
-    }),
-  );
+    });
+  });
   const shown = all.find((p) => phrasesOf(p).length > 1) ?? all[0]!;
   return {
     id,

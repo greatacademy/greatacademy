@@ -1,7 +1,6 @@
 // The speaking topics of grades 3 and 4 (docs/chinese-curriculum.md §18.9): listening and asking, relaying, telling
 // what one saw and talking over different views in grade 3; telling a story, introducing, the phone and the visit, and
-// persuading in grade 4. The scenes and the words said are written for this subject. Until their recordings are made,
-// what is said is shown as text to be read as if heard.
+// persuading in grade 4. The scenes and the words said are written for this subject. In the topics of listening, what is said is heard and shown only with the solution.
 
 import { t } from "@ga/content";
 
@@ -540,6 +539,7 @@ const SPECS_3: readonly Spec[] = [
               "想一想对方回答了这个问题，你是不是就知道了原来不知道的事。",
             ),
           ),
+          true,
         ),
       ],
     ],

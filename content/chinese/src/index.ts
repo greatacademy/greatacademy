@@ -15,6 +15,7 @@ import { chineseSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
 import { hskShardTopics } from "./shards/hsk.ts";
 import { levelsShardTopics } from "./shards/levels.ts";
+import { withSounds } from "./sounds.ts";
 import { wordLexicon } from "./words/index.ts";
 
 const lexicon = [...characterLexicon(), ...wordLexicon(), ...idiomLexicon()];
@@ -27,9 +28,12 @@ export const chinese: SubjectDef = {
   hue: 25,
   topics: withTopicPictures(
     forChildren(
-      withOpenings(
-        withinReach(
-          withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+      withSounds(
+        withOpenings(
+          withinReach(
+            withComponents([...coreShardTopics, ...levelsShardTopics, ...hskShardTopics], ownCharacters, readingOf),
+            chineseCourses,
+          ),
           chineseCourses,
         ),
         chineseCourses,

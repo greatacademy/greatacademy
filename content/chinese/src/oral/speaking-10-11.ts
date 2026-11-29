@@ -2,8 +2,8 @@
 // listeners and argues its view, a debate that names the other side's fault in logic and sums up the clash, and an
 // interview that follows up an answer and reports what was said faithfully; and, in the selective required course, a
 // seminar that builds on what was said and answers a challenge, and a research presentation that reports a finding
-// within its reach and answers questions on it. The scenes and the words said are written for this subject. Until
-// their recordings are made, what is said is shown as text to be read as if heard.
+// within its reach and answers questions on it. The scenes and the words said are written for this subject; they are
+// shown as text, since these topics practise speaking, not listening.
 
 import { t } from "@ga/content";
 
