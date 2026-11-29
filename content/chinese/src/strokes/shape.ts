@@ -2,7 +2,7 @@
 // each stroke, not its type, so a stroke is read from its shape: a straight stroke is named by the way it goes (横 to the
 // right, 竖 down, 撇 down to the left, 捺 down to the right, 提 up to the right, 点 a short one); a stroke that changes
 // direction or ends in a hook is only said to turn, since the turning strokes (横折, 横撇, 横钩, 横撇弯钩…) cannot be
-// told apart reliably from the line alone. A short stroke that may be a 点 or a short 撇 is not named.
+// told apart reliably from the line alone. A short stroke that may be a 点 or a short 撇 is not named, only said to be short and which way it goes.
 
 import type { Stroke } from "@ga/content";
 
@@ -90,4 +90,11 @@ export function shapeOf(stroke: Stroke): StrokeShape {
     case "P":
       return size < 250 ? "unknown" : "撇";
   }
+}
+
+/** shortWayOf is the way a short stroke not named goes, from where it lands to where it ends: down, or down to the left. */
+export function shortWayOf(stroke: Stroke): "down" | "down-left" {
+  const a = stroke[0]!;
+  const b = stroke.at(-1)!;
+  return wayOf([b[0] - a[0], b[1] - a[1]]) === "P" ? "down-left" : "down";
 }

@@ -7,7 +7,7 @@ import { point } from "@ga/subject-chinese";
 
 import type { CharacterWord } from "../characters/recognition.ts";
 import { mediansData } from "./medians-data.ts";
-import { type StrokeShape, shapeOf } from "./shape.ts";
+import { type StrokeShape, shapeOf, shortWayOf } from "./shape.ts";
 
 /** HAND_BATCH is the number of characters of a writing batch. */
 export const HAND_BATCH = 10;
@@ -95,6 +95,12 @@ const STRAIGHT: Readonly<Record<Exclude<StrokeShape, "turning" | "unknown">, Tex
   提: t("is a 提, rising up to the right", "是提，向右上方写"),
 };
 
+/** SHORT says how a short first stroke goes that the medians do not name, a 点 or a short 撇. */
+const SHORT: Readonly<Record<"down" | "down-left", Text>> = {
+  down: t("is a short stroke, written downwards", "是短短的一笔，向下写"),
+  "down-left": t("is a short stroke, falling down to the left", "是短短的一笔，向左下方写"),
+};
+
 /** firstShape is what the medians tell of a character's first stroke. */
 export function firstShape(char: string): StrokeShape {
   const first = medians.get(char)?.[0];
@@ -104,7 +110,8 @@ export function firstShape(char: string): StrokeShape {
 
 /**
  * firstStroke says where a character's first stroke starts and what it is: a straight stroke by name and the way it goes;
- * a stroke that turns only as turning, since the medians do not tell 横折 from 横撇 or 横钩; any other only by where it starts.
+ * a stroke that turns only as turning, since the medians do not tell 横折 from 横撇 or 横钩; a short one, 点 or short 撇, by
+ * the way it goes.
  */
 export function firstStroke(char: string): Text {
   const where = whereIs(medians.get(char)![0]![0]!);
@@ -115,7 +122,10 @@ export function firstStroke(char: string): Text {
       `第一笔从${where["zh-CN"]}起笔，中途转折，写到转折处不要提笔`,
     );
   }
-  if (shape === "unknown") return t(`its first stroke starts at ${where.en}`, `第一笔从${where["zh-CN"]}起笔`);
+  if (shape === "unknown") {
+    const way = SHORT[shortWayOf(medians.get(char)![0]!)];
+    return t(`its first stroke starts at ${where.en} and ${way.en}`, `第一笔从${where["zh-CN"]}起笔，${way["zh-CN"]}`);
+  }
   const way = STRAIGHT[shape];
   return t(`its first stroke starts at ${where.en} and ${way.en}`, `第一笔从${where["zh-CN"]}起笔，${way["zh-CN"]}`);
 }
