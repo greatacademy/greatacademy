@@ -245,7 +245,7 @@ E4.4 到 E4.7 和 E4.11 的口语部分：口语题的答案是一段录音，�
 
 E5.5 和 E5.7：内容模型有了对话（`ConversationDef`），英语在 A1 中提供一段测试对话 `library-help-desk`。`ConversationService` 列出课程的对话以及每段当前能否进行，用 API 服务器的 Ed25519 密钥签发票据（原始 32 字节，即 `ga_voice.devkeys` 打印的格式，或 PKCS #8），并展示会话结果；语音服务带着凭据调用 `POST /voice/v1/turn` 和 `PUT /voice/v1/sessions/{id}/result`。导师的台词来自 `libs/judge` 的 `converse`，提示词为 `conversation-1`，学习者的话经过脱敏并作为数据围起来。只有成年人能使用对话，并且需要用途为 `conversation` 的、已上线、已校准、有价格的路由；未成年人不会被询问 `conversation` 授权。Web 播放器在 `/$subject/talk/$conversationId`，用音量条检查麦克风，实时显示字幕，结束时显示原因、学习者说话的次数和对话记录。一次对话已在本地端到端跑通：无头 Chrome 播放录好的麦克风声音，compose 中的语音服务使用脚本化语音，开发环境中的 API 服务器和网站，以及一个替身模型。应用中有同样的播放器（`apps/nsh/screens/Talk.tsx`），麦克风和扬声器在应用自己的 crate `apps/nsh/native/voice` 中：iOS 用开启语音处理的 AVAudioEngine，Android 用同一会话上的 AudioRecord 和 AudioTrack 并开启回声消除。
 
-E5.12 学习者一侧：每段对话有了目标和 S6 的四条标准（`CONVERSATION_CRITERIA`），列出本单元词语的对话还有 `s6-unit-language`。结果写入后，API 服务器在内存中评判对话记录，每条标准单独用提示词 `transcript-1`、走它在对话授权下用途为 `judgment` 的路由，并把达成的比例随结果保存（`Session.score`、`Session.criteria`）；评语、引文和反馈只随对话记录保存。目前还没有校准过的路由，所以生产环境中尚不评判任何对话，下一步是按计划写出的对话记录。
+E5.12 学习者一侧：每段对话有了目标和 S6 的四条标准（`CONVERSATION_CRITERIA`），列出本单元词语的对话还有 `s6-unit-language`。结果写入后，API 服务器在内存中评判对话记录，每条标准单独用提示词 `transcript-1`、走它在对话授权下用途为 `judgment` 的路由，并把达成的比例随结果保存（`Session.score`、`Session.criteria`）；评语、引文和反馈只随对话记录保存。目前还没有校准过的路由，所以生产环境中尚不评判任何对话。`calibrate --transcripts` 按计划写出对话记录：由一个模型扮演四类学习者，与导师路由对话，计划依次为全部达成、单独错过每一条标准、错过每两条标准，使每条标准都有超过三分之一的记录不达成；随后由 `--score` 让两个参考评判模型评分。实际写出并评分这些数据集，以及用合成语音读出它们，仍待完成。
 
 ### E6. 自然拼读（L）
 

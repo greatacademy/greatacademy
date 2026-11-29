@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { parseArgs } from "node:util";
 
+import { english } from "@ga/content-english";
 import { connect, providers } from "@ga/db";
 import { criterionById as chineseCriterion } from "@ga/subject-chinese";
 import { criterionById as englishCriterion } from "@ga/subject-english";
@@ -10,13 +11,20 @@ import { parseScoredSet } from "./agreement.ts";
 import { renderReport, runCalibration } from "./calibrate.ts";
 import { renderReferenceReport, scoreByReferences } from "./references.ts";
 import { parseSpeechSet, renderSpeechReport, runSpeechCalibration } from "./speech.ts";
+import { writeTranscripts } from "./transcripts.ts";
 
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --criterion w4-topic-sentence@1 --provider <id> --model <model> --prompt writing-1 --set scored.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --score --reference <provider id>/<model>/<prompt> --reference … --set planned.jsonl --out scored.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out planned.jsonl`
 const { values } = parseArgs({
   options: {
     speech: { type: "string" },
+    transcripts: { type: "boolean" },
+    writer: { type: "string" },
+    tutor: { type: "string" },
+    per: { type: "string" },
+    conversation: { type: "string", multiple: true },
     score: { type: "boolean" },
     reference: { type: "string", multiple: true },
     criterion: { type: "string" },
@@ -61,6 +69,54 @@ if (values.speech) {
     const markdown = reports.map((r) => renderSpeechReport(r, { providerName: name, model })).join("\n");
     if (values.out) writeFileSync(values.out, markdown);
     else process.stdout.write(markdown);
+  } finally {
+    await close();
+  }
+  process.exit(0);
+}
+if (values.transcripts) {
+  const writer = values.writer?.split("/") ?? [];
+  const tutor = values.tutor?.split("/") ?? [];
+  const per = Number(values.per ?? "0");
+  if (!url || !secret || writer.length !== 2 || tutor.length !== 3 || [...writer, ...tutor].some((x) => !x) || !(per >= 1) || !values.out) {
+    console.error(
+      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> --out <planned.jsonl> [--conversation <id>]… [--concurrency <n>]",
+    );
+    process.exit(1);
+  }
+  const all = english.conversations ?? [];
+  const chosen = values.conversation?.length ? all.filter((c) => values.conversation!.includes(c.id)) : all;
+  const unknown = (values.conversation ?? []).filter((id) => !all.some((c) => c.id === id));
+  if (unknown.length) {
+    console.error(`no conversation ${unknown.join(", ")}`);
+    process.exit(1);
+  }
+  // A conversation's learner is described by the first course that offers it.
+  const levels = Object.fromEntries(
+    chosen.map((c) => {
+      const course = english.courses.find((x) => x.conversations?.includes(c.id));
+      return [c.id, course ? `a learner in the course "${course.title.en}"` : "a learner of English"];
+    }),
+  );
+  const { db, close } = connect(url);
+  try {
+    const report = await writeTranscripts(
+      db,
+      {
+        conversations: chosen,
+        levels,
+        perConversation: per,
+        writer: { providerId: writer[0]!, model: writer[1]! },
+        tutor: { providerId: tutor[0]!, model: tutor[1]!, promptVersion: tutor[2]! },
+        aiKeysSecret: secret,
+        ...(values.concurrency && { concurrency: Number(values.concurrency) }),
+      },
+      new Date(),
+    );
+    writeFileSync(values.out, `${report.set.map((t) => JSON.stringify(t)).join("\n")}\n`);
+    const cost = report.priced ? `$${(report.usage[0].cost + report.usage[1].cost).toFixed(4)}` : "unknown";
+    process.stdout.write(`Wrote ${report.set.length} transcripts of ${chosen.length} conversations; cost ${cost}.\n`);
+    if (report.failed.length) process.stdout.write(`Not written: ${report.failed.map((f) => `${f.id} (${f.reason})`).join(", ")}\n`);
   } finally {
     await close();
   }

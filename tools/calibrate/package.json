@@ -15,15 +15,17 @@
     "name": "calibrate"
   },
   "dependencies": {
+    "@earendil-works/pi-ai": "1.5.0",
+    "@earendil-works/pi-schema": "1.5.0",
     "@ga/api": "workspace:*",
     "@ga/content": "workspace:*",
+    "@ga/content-english": "workspace:*",
     "@ga/db": "workspace:*",
     "@ga/judge": "workspace:*",
     "@ga/subject-chinese": "workspace:*",
     "@ga/subject-english": "workspace:*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "1.5.0",
     "@types/node": "26.6.3",
     "typescript": "7.0.2",
     "vitest": "5.0.3"

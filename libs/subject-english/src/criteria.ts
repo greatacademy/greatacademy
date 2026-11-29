@@ -1,4 +1,5 @@
 import type { CriterionSpec } from "@ga/content";
+import { CONVERSATION_CRITERIA } from "./criteria-conversation.ts";
 import { EXAM_CRITERIA } from "./criteria-exams.ts";
 import { GRADE_3_CRITERIA } from "./criteria-grade-3.ts";
 import { GRADE_4_CRITERIA } from "./criteria-grade-4.ts";
@@ -270,7 +271,7 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = [
   ...EXAM_CRITERIA,
 ];
 
-/** criterionById finds a criterion of WRITING_CRITERIA, or undefined. */
+/** criterionById finds a criterion of WRITING_CRITERIA or CONVERSATION_CRITERIA, or undefined. */
 export function criterionById(id: string): CriterionSpec | undefined {
-  return WRITING_CRITERIA.find((c) => c.id === id);
+  return WRITING_CRITERIA.find((c) => c.id === id) ?? CONVERSATION_CRITERIA.find((c) => c.id === id);
 }

@@ -48,16 +48,29 @@ export interface OpenRoute {
 
 const reasonOf = (e: unknown) => (e instanceof Error && "reason" in e ? String(e.reason) : "error");
 
-/** openRoute opens a judgment route with the provider's key, as the API server does. */
-export async function openRoute(
+/** OpenModel is one model of a provider in the console, opened with its key, whose calls are kept until they are recorded. */
+export interface OpenModel {
+  readonly name: string;
+  readonly configured: Configured;
+  readonly priced: boolean;
+  readonly usage: Usage;
+  /** call keeps one call as a calibration call, with its cost at the model's price. */
+  call(tokens: { input: number; output: number } | undefined, ok: boolean): void;
+  /** record writes the calls kept so far, so that the run counts against the vendor's budget. */
+  record(): Promise<void>;
+}
+
+/** openModel opens a model of a provider with the provider's key, as the API server does. */
+export async function openModel(
   db: Db,
-  ref: RouteRef,
+  providerId: string,
+  modelId: string,
   aiKeysSecret: string,
   at: Date,
   connect: (config: ProviderConfig, model: string) => Configured = configure,
-): Promise<OpenRoute> {
-  const p = (await providers(db)).find((x) => x.id === ref.providerId);
-  if (!p) throw new Error(`no provider ${ref.providerId}`);
+): Promise<OpenModel> {
+  const p = (await providers(db)).find((x) => x.id === providerId);
+  if (!p) throw new Error(`no provider ${providerId}`);
   if (!p.keyCipher) throw new Error(`provider ${p.name} has no key`);
   const config: ProviderConfig = {
     id: p.id,
@@ -66,33 +79,55 @@ export async function openRoute(
     baseUrl: p.baseUrl,
     apiKey: await decryptSecret(aiKeysSecret, p.keyCipher),
   };
-  const { models, model, gateway } = connect(config, ref.model);
-  const price = (await prices(db)).find((x) => x.providerId === p.id && x.model === ref.model);
+  const configured = connect(config, modelId);
+  const price = (await prices(db)).find((x) => x.providerId === p.id && x.model === modelId);
   const calls: NewCall[] = [];
   const usage: Usage = { input: 0, output: 0, cost: 0 };
-  const call = (tokens: { input: number; output: number } | undefined, ok: boolean) => {
-    const cost = tokens && price ? callCost(tokens, price) : 0;
-    calls.push({
-      providerId: p.id,
-      model: ref.model,
-      use: "calibration",
-      learnerId: null,
-      inputTokens: tokens?.input ?? 0,
-      outputTokens: tokens?.output ?? 0,
-      cost,
-      ok,
-      at,
-    });
-    if (tokens) {
-      usage.input += tokens.input;
-      usage.output += tokens.output;
-      usage.cost += cost;
-    }
-  };
   return {
     name: p.name,
+    configured,
     priced: price !== undefined,
     usage,
+    call(tokens, ok) {
+      const cost = tokens && price ? callCost(tokens, price) : 0;
+      calls.push({
+        providerId: p.id,
+        model: modelId,
+        use: "calibration",
+        learnerId: null,
+        inputTokens: tokens?.input ?? 0,
+        outputTokens: tokens?.output ?? 0,
+        cost,
+        ok,
+        at,
+      });
+      if (tokens) {
+        usage.input += tokens.input;
+        usage.output += tokens.output;
+        usage.cost += cost;
+      }
+    },
+    async record() {
+      await recordCalls(db, calls.splice(0));
+    },
+  };
+}
+
+/** openRoute opens a judgment route with the provider's key, as the API server does. */
+export async function openRoute(
+  db: Db,
+  ref: RouteRef,
+  aiKeysSecret: string,
+  at: Date,
+  connect: (config: ProviderConfig, model: string) => Configured = configure,
+): Promise<OpenRoute> {
+  const opened = await openModel(db, ref.providerId, ref.model, aiKeysSecret, at, connect);
+  const { models, model, gateway } = opened.configured;
+  const call = opened.call;
+  return {
+    name: opened.name,
+    priced: opened.priced,
+    usage: opened.usage,
     async label(task, criterion, text, meta = {}) {
       let reason = "";
       for (let k = 0; k < TRIES; k++) {
@@ -121,9 +156,7 @@ export async function openRoute(
       }
       return { reason };
     },
-    async record() {
-      await recordCalls(db, calls.splice(0));
-    },
+    record: opened.record,
   };
 }
 
