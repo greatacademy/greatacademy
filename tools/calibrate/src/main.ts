@@ -8,13 +8,17 @@ import { criterionById as englishCriterion } from "@ga/subject-english";
 
 import { parseScoredSet } from "./agreement.ts";
 import { renderReport, runCalibration } from "./calibrate.ts";
+import { renderReferenceReport, scoreByReferences } from "./references.ts";
 import { parseSpeechSet, renderSpeechReport, runSpeechCalibration } from "./speech.ts";
 
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --criterion w4-topic-sentence@1 --provider <id> --model <model> --prompt writing-1 --set scored.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --score --reference <provider id>/<model>/<prompt> --reference … --set planned.jsonl --out scored.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
 const { values } = parseArgs({
   options: {
     speech: { type: "string" },
+    score: { type: "boolean" },
+    reference: { type: "string", multiple: true },
     criterion: { type: "string" },
     provider: { type: "string" },
     model: { type: "string" },
@@ -62,6 +66,54 @@ if (values.speech) {
   }
   process.exit(0);
 }
+const criterionOf = (key: string) => {
+  const [id, version] = key.split("@");
+  const c = id ? (englishCriterion(id) ?? chineseCriterion(id)) : undefined;
+  return c && c.version === version ? c : undefined;
+};
+if (values.score) {
+  const refs = (values.reference ?? []).map((r) => r.split("/"));
+  if (!url || !secret || refs.length !== 2 || refs.some((r) => r.length !== 3 || r.some((x) => !x)) || !values.set || !values.out) {
+    console.error(
+      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --score --reference <provider id>/<model>/<prompt> --reference <provider id>/<model>/<prompt> --set <planned.jsonl> --out <scored.jsonl> [--concurrency <n>]",
+    );
+    process.exit(1);
+  }
+  const set = parseScoredSet(readFileSync(values.set, "utf8"));
+  const keys = [...new Set(set.flatMap((t) => Object.keys(t.intended ?? {})))];
+  const unknown = keys.filter((k) => !criterionOf(k));
+  if (unknown.length) {
+    console.error(`no criterion ${unknown.join(", ")}`);
+    process.exit(1);
+  }
+  const [a, b] = refs.map(([providerId, model, promptVersion]) => ({
+    providerId: providerId!,
+    model: model!,
+    promptVersion: promptVersion!,
+  }));
+  const { db, close } = connect(url);
+  try {
+    const report = await scoreByReferences(
+      db,
+      {
+        set,
+        criteria: keys.map((k) => criterionOf(k)!),
+        references: [a!, b!],
+        aiKeysSecret: secret,
+        ...(values.concurrency && { concurrency: Number(values.concurrency) }),
+      },
+      new Date(),
+    );
+    writeFileSync(values.out, `${report.set.map((t) => JSON.stringify(t)).join("\n")}\n`);
+    const names = await providers(db);
+    const name = (r: { providerId: string; model: string }) =>
+      `${names.find((p) => p.id === r.providerId)?.name ?? r.providerId} ${r.model}`;
+    process.stdout.write(renderReferenceReport(report, [name(a!), name(b!)]));
+  } finally {
+    await close();
+  }
+  process.exit(0);
+}
 const [id, version] = (values.criterion ?? "").split("@");
 if (!url || !secret || !id || !version || !values.provider || !values.model || !values.prompt || !values.set) {
   console.error(
@@ -69,8 +121,8 @@ if (!url || !secret || !id || !version || !values.provider || !values.model || !
   );
   process.exit(1);
 }
-const criterion = englishCriterion(id) ?? chineseCriterion(id);
-if (!criterion || criterion.version !== version) {
+const criterion = criterionOf(`${id}@${version}`);
+if (!criterion) {
   console.error(`no criterion ${values.criterion}`);
   process.exit(1);
 }
