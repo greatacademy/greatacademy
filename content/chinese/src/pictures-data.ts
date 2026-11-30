@@ -855,6 +855,17 @@ export const notDrawn: readonly string[] = [
   "寂",
   "佳",
   "甲",
+  "嫁",
+  "尖",
+  "艰",
+  "兼",
+  "监",
+  "渐",
+  "将",
+  "浆",
+  "郊",
+  "娇",
+  "焦",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
