@@ -669,8 +669,8 @@ describe("the admin console", () => {
       ["judgment", "writing-zh", ["writing-zh-1"]],
       ["judgment", "writing-zh-l2", ["writing-zh-l2-1"]],
       ["judgment", "transcript", ["transcript-1"]],
-      ["conversation", "conversation", ["conversation-1"]],
-      ["conversation", "conversation-zh", ["conversation-zh-1"]],
+      ["conversation", "conversation", ["conversation-1", "conversation-2"]],
+      ["conversation", "conversation-zh", ["conversation-zh-1", "conversation-zh-2"]],
     ]);
     expect(choices.languages).toContain("en-US");
     const { id } = await admin("root").saveProvider({ provider: { name: "Vendor", api: "openai-completions", enabled: true } });

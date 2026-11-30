@@ -77,6 +77,16 @@ describe("converse", () => {
     expect(zh).toContain("plain spoken Mandarin, written in simplified Chinese characters");
   });
 
+  it("adds to version 2 the rules that leave the task to the learner, keeping version 1 as calibrated", () => {
+    const one = CONVERSATION_PROMPTS["conversation-1"]!(scene, lines, false);
+    const two = CONVERSATION_PROMPTS["conversation-2"]!(scene, lines, false);
+    expect(one.system).not.toContain("The learner's task is theirs to do");
+    expect(two.system).toContain("The learner's task is theirs to do, never yours.");
+    expect(two.system.startsWith(one.system.split("\nAnswer only")[0]!)).toBe(true);
+    expect(two.system.endsWith("Answer only by calling the reply tool once.")).toBe(true);
+    expect(two.user).toBe(one.user);
+  });
+
   it("sends the learner's words with personal data replaced", async () => {
     const { faux, models, model } = setup();
     let seen = "";

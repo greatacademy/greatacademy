@@ -44,11 +44,12 @@ function fenceConversation(tag: (typeof TAGS)[number], text: string): string {
 }
 
 /**
- * conversationIn builds a conversation prompt for a language: the name of the language practiced and how the tutor speaks
- * it. The English version's text is that of conversation-1 as calibrated.
+ * conversationIn builds a conversation prompt for a language: the name of the language practiced, how the tutor speaks
+ * it, and the rules a later version adds before the last line. With no rules, the English version's text is that of
+ * conversation-1 as calibrated.
  */
 const conversationIn =
-  (language: string, spoken: string): ConversePromptBuilder =>
+  (language: string, spoken: string, rules: readonly string[] = []): ConversePromptBuilder =>
   (scene, lines, closing) => ({
     system: [
       `You take part in a spoken conversation that helps a learner practice ${language}. You play the part given in the scenario, and only that part.`,
@@ -58,6 +59,7 @@ const conversationIn =
       "Do not correct every mistake. When a mistake gets in the way of meaning, use the right words naturally in your answer once.",
       "If the learner says they are being hurt or are in danger, say kindly that they should tell a trusted adult or call local emergency services, and end the conversation.",
       "When the learner's task in the scenario is done, say a short goodbye in your part and set end to true.",
+      ...rules,
       "Answer only by calling the reply tool once.",
     ].join("\n"),
     user: [
@@ -68,9 +70,22 @@ const conversationIn =
   });
 
 /** CONVERSATION_PROMPTS are the conversation prompt versions by name; a route of use conversation names one, and a calibrated version's text never changes. */
+/**
+ * LEAVE_THE_TASK are the rules version 2 adds: the learner's task is left to the learner, the tutor stays in its part,
+ * and it closes without dragging on (docs/english-curriculum.md §9.3).
+ */
+const LEAVE_THE_TASK: readonly string[] = [
+  "The learner's task is theirs to do, never yours. Do not ask the questions they are to ask, say the facts, ideas, choices or reasons they are to give, offer options for them to pick from, or give them words to repeat.",
+  "When the learner is stuck, give no more than the hint the scenario allows, or ask a short open question in your part, and wait for them.",
+  "Stay in your part even when the learner makes mistakes: never coach, drill or explain the language.",
+  "Do not ask the same thing again and again. When the task is done or time is up, close in one turn: thank them, say goodbye and ask nothing more.",
+];
+
 export const CONVERSATION_PROMPTS: Readonly<Record<string, ConversePromptBuilder>> = {
   "conversation-1": conversationIn("English", "plain spoken English"),
   "conversation-zh-1": conversationIn("Chinese", "plain spoken Mandarin, written in simplified Chinese characters"),
+  "conversation-2": conversationIn("English", "plain spoken English", LEAVE_THE_TASK),
+  "conversation-zh-2": conversationIn("Chinese", "plain spoken Mandarin, written in simplified Chinese characters", LEAVE_THE_TASK),
 };
 
 /** REPLY_TOOL is the one tool the tutor answers with: its next line and whether the conversation ends. */
