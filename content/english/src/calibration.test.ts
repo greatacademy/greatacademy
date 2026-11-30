@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 
 import { english } from "./index.ts";
 
-// The calibration sets are texts written to a plan, which two reference models score before a route is calibrated (English §8.3).
+// The calibration sets are texts written to a plan, read blind by a second model into the gold set of the judge (English §8.3).
 describe("calibration sets", () => {
   const dir = new URL("../calibration/", import.meta.url);
   const files = readdirSync(dir).filter((f) => f.endsWith(".jsonl"));
@@ -29,7 +29,8 @@ describe("calibration sets", () => {
           text: string;
           intended: Record<string, boolean>;
           quality: string;
-          scores: Record<string, unknown>;
+          blind?: Record<string, boolean>;
+          settled?: Record<string, boolean | null>;
         };
         expect(ids.has(r.id), `${r.id} repeats`).toBe(false);
         ids.add(r.id);
@@ -39,7 +40,7 @@ describe("calibration sets", () => {
         expect(Object.keys(r.intended).length, r.id).toBeGreaterThan(0);
         for (const k of Object.keys(r.intended)) expect(keys.has(k), `${r.id}: ${k}`).toBe(true);
         expect(wordCount(r.text), r.id).toBeGreaterThanOrEqual(6);
-        expect(r.scores, r.id).toBeTypeOf("object");
+        for (const k of Object.keys({ ...r.blind, ...r.settled })) expect(k in r.intended, `${r.id}: ${k}`).toBe(true);
       }
     }
   });

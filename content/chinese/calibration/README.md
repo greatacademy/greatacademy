@@ -2,18 +2,19 @@
 
 > English | [简体中文](README.zh-CN.md)
 
-Before a model route may judge a criterion of Chinese writing, it must agree with two reference models on at least 100 scored texts ([docs/development.md](../../../docs/development.md), `tools/calibrate`). These files are the sets they score. There is one file per judged topic, and each line is a learner's text against one of the topic's tasks.
+These files are the gold sets of the judges `writing-zh` and `writing-zh-l2`: a model route may judge criteria of Chinese writing only once it agrees with them ([English curriculum](../../../docs/english-curriculum.md) §8.3, `tools/calibrate`). There is one file per judged topic, and each line is a learner's text against one of the topic's tasks.
 
 The texts are written for this package by a model as a learner would write them: a Chinese pupil of the grade for the native courses and the Gaokao, and a foreign learner of the level for the levels and the HSK. None is a real learner's text, and none is copied from a textbook, a test or a published work. Each text was written to meet or miss each of its criteria on purpose. About a third are good, a third middling and a third poor, with hard cases: a fluent text that narrowly misses one criterion, and a clumsy text that still meets one.
 
-Each line carries the fields `tools/calibrate` reads, `id`, `task`, `text`, `intended` and `scores`, and three that it ignores, `quality`, `ai` and `note`:
+Each line carries the fields `tools/calibrate` reads, `id`, `task`, `text`, `intended`, `blind`, `blindBy` and `settled`, and two that it ignores, `quality` and `note`:
 
 - `quality`: good, middling or poor.
 - `intended`: for each criterion `id@version`, whether the text was written to meet it.
-- `ai`: the answers of a second model that judged the texts blind, from the task and the criteria's questions alone.
 - `note`: what the text does, and why each missed criterion is missed.
+- `blind`, `blindBy`: for each criterion, whether a second model found it met reading the text blind, from the task and the criterion's question alone, never the plan, and who read it.
+- `settled`: for each criterion where `blind` and `intended` differ, the label decided on review, or `null` when the text is ambiguous on it and left out.
 
-`scores` is empty until `calibrate --score` has two reference models, from different vendors, add a yes or no for each criterion, as `{"<id@version>": [first, second]}`, with their providers in `raters`. `intended` is the plan they are checked against; `ai` was a first blind check and is not a score.
+A text's gold label on a criterion is the plan's where the blind reading agrees with it, and the settled label where they differ; `tools/calibrate` refuses to run a route while a disagreement is unsettled. `calibrate --sheet` writes what the blind judge reads and `calibrate --merge` puts its answers back, listing per criterion its agreement with the plan and the disagreements to settle: a criterion where they agree on fewer than 80% of its texts is reviewed first for an unclear question.
 
 ## Size and First Agreement
 
@@ -33,9 +34,10 @@ The 47 files hold 432 texts and 1,008 labels on 126 criteria. The blind model ag
 
 The criteria of language at the lower levels ("uses 了 often enough", "places the place after the verb") have no stated threshold. Criteria that join two tests in one question are hard to miss by one test alone: `zhl4-trip-order@1`, `zhl5-letter-language@1`, `zhl7-review-work@1` and `zhl8-problem-proposals@1`. `hsk-word-use@1` overlaps `hsk-word-grammar@1`, and `zhgk-fill-content@1` overlaps `zhgk-fill-fit@1`. Such a question may need rewording, as a new version, before a route is calibrated on it.
 
+Review settled the 34 disagreements: 22 as the blind judge read them, 3 as planned, and 9 as ambiguous, most of them criteria of language with no stated threshold. That leaves 999 gold labels, 405 for `writing-zh` and 594 for `writing-zh-l2`.
+
 ## What Is Left
 
-- Two reference models score every line with `calibrate --score`.
-- More texts written to a plan, until each criterion has 100. Long topics have six texts here and some criteria under ten labels.
+- More texts written to a plan, so that every criterion has at least 5 gold labels of both kinds. Long topics have six texts here and 32 criteria only three labels.
 - `hsk-7-9-writing` has two tasks per criterion, so each criterion is met once and missed once.
 - The nine criteria of the HSK 7–9 chart, essay and translation have no seed set yet.
