@@ -127,7 +127,7 @@ describe("routes by judge", () => {
     await admin.saveRoute({ route });
     expect((await admin.listRoutes({})).routes[0]).toMatchObject({ items: 2, uncalibrated: ["detail@1", "point@1"], calibrated: false });
     const at = new Date(0);
-    const calibration = { providerId: id, model: "m1", promptVersion: "writing-1", kappa: 0.8, humanKappa: 0.8, at };
+    const calibration = { providerId: id, model: "m1", promptVersion: "writing-1", measured: 0.8, bar: 0.8, at };
     await recordCalibration(db, { ...calibration, criterion: "point@1", passed: true });
     await recordCalibration(db, { ...calibration, criterion: "detail@1", passed: false });
     expect((await admin.listRoutes({})).routes[0]).toMatchObject({ items: 2, uncalibrated: ["detail@1"], calibrated: true });

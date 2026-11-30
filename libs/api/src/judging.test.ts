@@ -3,6 +3,7 @@ import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall, type Js
 import { compileSubject, type Heard, type Problem, type SubjectDef, same, type TopicDef, t } from "@ga/content";
 import {
   addChecks,
+  addTallies,
   createProvider,
   type Db,
   grantAdmin,
@@ -20,7 +21,7 @@ import { LearningService, type Session } from "@ga/proto/learning/v1/learning_pb
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { adminService } from "./admin.ts";
-import { MIN_DRIFT_CHECKS } from "./checks.ts";
+import { MIN_CROSSED, MIN_DRIFT_CHECKS } from "./checks.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { type Alarm, DAILY_JUDGMENTS, JUDGING_DAILY_REFUSAL, JUDGING_RATE_REFUSAL, MAX_TRIES, runCostCheck } from "./costs.ts";
 import { JUDGE_LIMIT_MS, retryDelay } from "./judging.ts";
@@ -151,8 +152,8 @@ async function addRoutes(): Promise<string> {
       providerId,
       model: "m1",
       promptVersion: "writing-1",
-      kappa: 0.8,
-      humanKappa: 0.8,
+      measured: 0.8,
+      bar: 0.8,
       passed: true,
       at,
     });
@@ -197,6 +198,8 @@ beforeEach(async () => {
             aiKeysSecret: SECRET,
             // Every finished judgment is sampled, so the checks can be tested.
             checkShare: 1,
+            // and judged again by the other route, where there is one.
+            crossShare: 1,
             hear: () => ({ hear: async () => heard }),
             connect: () => {
               const models = createModels();
@@ -310,8 +313,8 @@ describe("judged writing", () => {
       providerId: speech,
       model: "default",
       promptVersion: "",
-      kappa: 0.98,
-      humanKappa: 0.95,
+      measured: 0.98,
+      bar: 0.95,
       passed: true,
       at,
     });
@@ -513,7 +516,7 @@ describe("sampled checks", () => {
     const providerId = await judged();
     const [j] = await db.select().from(schema.judgment);
     const task = { prompt: "Write." };
-    // The route and the people disagree on every check: kappa far below the calibration's 0.8.
+    // The route and the people disagree on every check: agreement far below the calibration's 0.8.
     await addChecks(
       db,
       Array.from({ length: MIN_DRIFT_CHECKS }, (_, i) => ({
@@ -533,7 +536,7 @@ describe("sampled checks", () => {
     );
     const drift = await adminClient().listDrift({});
     expect(drift.minChecks).toBe(MIN_DRIFT_CHECKS);
-    expect(drift.routes.map((r) => [r.criterion, r.checks, r.agreement, r.calibrationKappa, r.drifting])).toEqual([
+    expect(drift.routes.map((r) => [r.criterion, r.checks, r.agreement, r.calibrationAgreement, r.drifting])).toEqual([
       ["states-point@1", MIN_DRIFT_CHECKS, 0, 0.8, true],
     ]);
     expect(drift.routes[0]!.kappa).toBeLessThan(0);
@@ -541,6 +544,84 @@ describe("sampled checks", () => {
     const raised = await runCostCheck(db, now, async (to, alarm) => void mails.push([to, alarm]));
     expect(raised.map((a) => [a.target, a.detail])).toEqual([["Vendor/m1/states-point@1", "drift 2026-10"]]);
     expect(mails).toHaveLength(1);
+    expect(await runCostCheck(db, now + 3600_000, async () => {})).toEqual([]);
+  });
+});
+
+describe("watching routes", () => {
+  async function addBackup(): Promise<string> {
+    const at = new Date(now);
+    const providerId = await createProvider(db, {
+      name: "Other",
+      api: "openai-completions",
+      keyCipher: await encryptSecret(SECRET, "other-key"),
+      enabled: true,
+      createdAt: at,
+      updatedAt: at,
+    });
+    await setPrice(db, { providerId, model: "m2", ...PRICE, updatedAt: at });
+    for (const c of ["states-point@1", "gives-detail@1"])
+      await recordCalibration(db, {
+        criterion: c,
+        providerId,
+        model: "m2",
+        promptVersion: "writing-1",
+        measured: 0.9,
+        bar: 0.85,
+        passed: true,
+        at,
+      });
+    await setRoute(db, {
+      use: "judgment",
+      target: "writing",
+      position: "backup",
+      providerId,
+      model: "m2",
+      promptVersion: "writing-1",
+      live: true,
+      updatedAt: at,
+    });
+    return providerId;
+  }
+
+  it("counts each criterion judged, and has the backup judge a sampled text again without changing the verdict", async () => {
+    const primary = await addRoutes();
+    const backup = await addBackup();
+    const session = await startParagraphs();
+    faux.setResponses([respond([true, false]), respond([false, false])]);
+    await learning.submitAnswer({ sessionId: session.id, index: 0, response: TEXT });
+    await settled();
+    const [j] = await db.select().from(schema.judgment);
+    expect(j).toMatchObject({ status: "done", score: 0.5, providerId: primary });
+    const tallies = await db.select().from(schema.routeTally);
+    expect(tallies.map((r) => [r.day, r.criterion, r.providerId, r.judged, r.met, r.crossed, r.split]).sort()).toEqual([
+      ["2026-10-01", "gives-detail@1", primary, 1, 0, 1, 0],
+      ["2026-10-01", "states-point@1", primary, 1, 1, 1, 1],
+    ]);
+    const calls = await db.select().from(schema.aiCall);
+    expect(calls.map((c) => [c.providerId, c.ok]).sort()).toEqual(
+      [
+        [backup, true],
+        [primary, true],
+      ].sort(),
+    );
+  });
+
+  it("raises one alarm a month for a route that splits from the other too often", async () => {
+    const primary = await addRoutes();
+    await addTallies(db, [
+      {
+        day: "2026-10-01",
+        criterion: "states-point@1",
+        providerId: primary,
+        model: "m1",
+        promptVersion: "writing-1",
+        crossed: MIN_CROSSED,
+        split: MIN_CROSSED,
+      },
+    ]);
+    const raised = await runCostCheck(db, now, async () => {});
+    expect(raised.map((a) => [a.target, a.detail])).toEqual([["Vendor/m1/states-point@1", "split 2026-10"]]);
     expect(await runCostCheck(db, now + 3600_000, async () => {})).toEqual([]);
   });
 });

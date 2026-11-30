@@ -106,8 +106,8 @@ async function addSpeech(use: "stt" | "pronunciation" = "stt", target = "en"): P
     providerId,
     model: "default",
     promptVersion: "",
-    kappa: 0.98,
-    humanKappa: 0.95,
+    measured: 0.98,
+    bar: 0.95,
     passed: true,
     at,
   });
@@ -319,10 +319,10 @@ describe("verbatim speech routes", () => {
     expect(await speechRoute(db, "stt", "en-US", id, now)).toBeDefined();
     expect(await speechRoute(db, "stt", "en-US", id, now, true)).toBeUndefined();
     const at = new Date(now);
-    const verbatim = { criterion: "stt-verbatim:en", providerId, model: "default", promptVersion: "", humanKappa: 0.9, at };
-    await recordCalibration(db, { ...verbatim, kappa: 0.77, passed: false });
+    const verbatim = { criterion: "stt-verbatim:en", providerId, model: "default", promptVersion: "", bar: 0.9, at };
+    await recordCalibration(db, { ...verbatim, measured: 0.77, passed: false });
     expect(await speechRoute(db, "stt", "en-US", id, now, true)).toBeUndefined();
-    await recordCalibration(db, { ...verbatim, kappa: 0.95, passed: true, at: new Date(now + 1) });
+    await recordCalibration(db, { ...verbatim, measured: 0.95, passed: true, at: new Date(now + 1) });
     expect(await speechRoute(db, "stt", "en-US", id, now + 2, true)).toMatchObject({ providerId });
   });
 });

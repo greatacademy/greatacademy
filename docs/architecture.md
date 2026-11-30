@@ -83,7 +83,7 @@ content/chinese/      Authored Chinese content: topics, courses
 tools/simulate/       Simulated students for tuning and checking the engine
 tools/audit/          Content audit: outline coverage and heuristic quality checks
 tools/pilot/          Pilot report: where real learners fail, from the answer and event logs
-tools/calibrate/      Calibration: runs a route on texts scored by two reference models and records its agreement
+tools/calibrate/      Calibration: gold sets read blind, a route run on its judge's gold set, and the calibrations it records
 tools/audio/          Recordings: reads passages, words, sentences, sounds, syllables and openings aloud ahead of time, lists what it made and uploads it
 deploy/k8s/           The cluster's manifests: the API server, its jobs, the voice service, ingress and network policies, with mise tasks to push and check
 docs/                 Documents (English + Simplified Chinese)
@@ -220,6 +220,7 @@ Each content package groups its topics in `content/<id>/src/shards/`, and `index
 | `ai_provider`, `ai_route`, `calibration`, `vendor_check`, `notice` | AI vendors with encrypted keys and budgets, routes per use and target, passing calibrations, the vendor register, and notice versions |
 | `ai_price`, `ai_call` | The price of each model per million tokens, and every call to a model with its tokens, cost and learner, and for a recording heard what came of it (asked again, right or wrong), never what was said |
 | `verdict_check` | Criteria of live judgments sampled for people to check: the route, its verdict and the person's; the text stays in `judgment` |
+| `route_tally` | Per UTC day, criterion and route: texts judged, found met, judged again by the judge's other route, and split from it; counts only, no text |
 
 **Consistency.**
 - Completing a session appends the event, replaces the snapshot and closes the session in one transaction.

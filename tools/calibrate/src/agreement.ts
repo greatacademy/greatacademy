@@ -1,78 +1,8 @@
-/** MIN_TEXTS is how many texts scored by two raters a criterion needs before a route on it can pass (*starting*). */
+/** MIN_TEXTS is how many items rated by two people a checker needs before it can pass against them (*starting*). */
 export const MIN_TEXTS = 100;
 
 /** MAX_KAPPA_GAP is how far below the raters' agreement with each other a route's agreement with them may fall and still pass (*starting*). */
 export const MAX_KAPPA_GAP = 0.05;
-
-/**
- * ScoredText is one text of a calibration set: the task it answers, what it was written to do, and what two raters said
- * of each criterion. The texts are written by a model to a plan, and the raters are two reference models.
- */
-export interface ScoredText {
-  readonly id: string;
-  readonly task: { readonly prompt: string; readonly modelAnswer: string; readonly source?: string };
-  readonly text: string;
-  /** intended holds, for each criterion key (id@version), whether the text was written to meet it: its plan. */
-  readonly intended?: Readonly<Record<string, boolean>>;
-  /** scores holds, for each criterion key (id@version), whether the first and the second rater found it met. */
-  readonly scores: Readonly<Record<string, readonly [boolean, boolean]>>;
-  /** raters are the providers of the first and the second rater, so that neither is calibrated against itself. */
-  readonly raters?: readonly [string, string];
-}
-
-const isTask = (v: unknown): v is ScoredText["task"] => {
-  const t = v as Record<string, unknown> | null;
-  return (
-    typeof t === "object" &&
-    t !== null &&
-    typeof t.prompt === "string" &&
-    typeof t.modelAnswer === "string" &&
-    (t.source === undefined || typeof t.source === "string")
-  );
-};
-
-/** parseScoredSet reads a calibration set in JSON Lines, one ScoredText per line, and throws naming the first bad line. */
-export function parseScoredSet(jsonl: string): ScoredText[] {
-  const out: ScoredText[] = [];
-  const seen = new Set<string>();
-  jsonl.split("\n").forEach((line, i) => {
-    if (!line.trim()) return;
-    const bad = (why: string) => new Error(`line ${i + 1}: ${why}`);
-    let v: Record<string, unknown>;
-    try {
-      v = JSON.parse(line) as Record<string, unknown>;
-    } catch {
-      throw bad("not JSON");
-    }
-    if (typeof v.id !== "string" || !v.id) throw bad("no id");
-    if (seen.has(v.id)) throw bad(`id ${v.id} repeats`);
-    if (!isTask(v.task)) throw bad("task needs a prompt and a modelAnswer");
-    if (typeof v.text !== "string" || !v.text.trim()) throw bad("no text");
-    const scores = v.scores as Record<string, unknown> | undefined;
-    if (typeof scores !== "object" || scores === null) throw bad("no scores");
-    for (const [key, s] of Object.entries(scores))
-      if (!Array.isArray(s) || s.length !== 2 || s.some((x) => typeof x !== "boolean")) throw bad(`scores of ${key} are not two booleans`);
-    const intended = v.intended as Record<string, unknown> | undefined;
-    if (
-      intended !== undefined &&
-      (typeof intended !== "object" || intended === null || Object.values(intended).some((x) => typeof x !== "boolean"))
-    )
-      throw bad("intended is not a map of booleans");
-    const raters = v.raters;
-    if (raters !== undefined && (!Array.isArray(raters) || raters.length !== 2 || raters.some((x) => typeof x !== "string" || !x)))
-      throw bad("raters are not two providers");
-    seen.add(v.id);
-    out.push({
-      id: v.id,
-      task: v.task,
-      text: v.text,
-      ...(intended && { intended: intended as Record<string, boolean> }),
-      scores: scores as ScoredText["scores"],
-      ...(raters && { raters: raters as [string, string] }),
-    });
-  });
-  return out;
-}
 
 /**
  * cohensKappa is the agreement of two raters on yes-or-no labels beyond what
@@ -90,7 +20,7 @@ export function cohensKappa(a: readonly boolean[], b: readonly boolean[]): numbe
   return (agree - chance) / (1 - chance);
 }
 
-/** Agreement is how a route's labels compare with two raters' on one criterion. */
+/** Agreement is how a checker's labels compare with two people's, as for pronunciation rated by people. */
 export interface Agreement {
   readonly texts: number;
   /** kappa is the mean of the route's kappa with each rater. */

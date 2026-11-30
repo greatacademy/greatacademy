@@ -1,6 +1,7 @@
+import type { TallyRow } from "@ga/db";
 import { describe, expect, it } from "vitest";
 
-import { cohenKappa, sampled } from "./checks.ts";
+import { cohenKappa, MAX_SPLIT, MIN_CROSSED, MIN_SHIFT_TEXTS, routeWatch, sampled, utcDay } from "./checks.ts";
 
 describe("sampled", () => {
   it("picks about the share asked, the same way every time", () => {

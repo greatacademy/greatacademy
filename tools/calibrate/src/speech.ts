@@ -335,16 +335,16 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
         : verbatimRun
           ? errorClips >= minClips && rightClips >= minClips && keptShare >= MIN_KEPT && acceptedShare >= MIN_KEPT
           : rightClips >= minClips && wer <= MAX_WER && (errorClips === 0 || keptShare >= MIN_KEPT);
-    // A speech calibration stores, as kappa, what it measured on a scale where more is better (the checker's agreement
+    // A speech calibration stores, as measured, what it measured on a scale where more is better (the checker's kappa
     // with people, the lesser of the shares kept and accepted, the share of right clips passed, or one less the word error
-    // rate), and as humanKappa the bar.
+    // rate), and as bar what it was held to.
     await recordCalibration(db, {
       criterion,
       providerId: p.id,
       model: run.model,
       promptVersion: "",
-      kappa: labeled ? madeShare : agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
-      humanKappa: labeled ? MIN_KEPT : agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
+      measured: labeled ? madeShare : agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
+      bar: labeled ? MIN_KEPT : agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
       passed,
       at,
     });

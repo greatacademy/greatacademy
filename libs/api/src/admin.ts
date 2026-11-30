@@ -712,7 +712,7 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
           checks: d.checks,
           agreement: d.agreement,
           kappa: d.kappa,
-          ...(d.calibrationKappa !== undefined && { calibrationKappa: d.calibrationKappa }),
+          ...(d.calibrationAgreement !== undefined && { calibrationAgreement: d.calibrationAgreement }),
           drifting: d.drifting,
         })),
       };

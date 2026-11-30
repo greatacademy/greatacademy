@@ -11,7 +11,7 @@ import {
   spendByProvider,
 } from "@ga/db";
 
-import { driftAlarms } from "./checks.ts";
+import { driftAlarms, watchAlarms } from "./checks.ts";
 
 /** DAILY_JUDGMENTS is how many texts a learner may send to be judged in 24 hours, rewrites included (*starting*). */
 export const DAILY_JUDGMENTS = 30;
@@ -179,6 +179,7 @@ export async function runCostCheck(db: Db, at: number, mail: AlarmMail): Promise
     ...budgetAlarms(list, await providerSpend(db, at), at),
     ...(await modelAlarms(db, list, at)),
     ...(await driftAlarms(db, list, at)),
+    ...(await watchAlarms(db, list, at)),
   ];
   const raised: Alarm[] = [];
   for (const alarm of candidates) {

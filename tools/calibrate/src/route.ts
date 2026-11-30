@@ -11,7 +11,7 @@ import {
   type ProviderConfig,
 } from "@ga/judge";
 
-import type { ScoredText } from "./agreement.ts";
+import type { Task } from "./gold.ts";
 
 /** TRIES is how many times a text is sent to a route before it counts as not judged. */
 export const TRIES = 2;
@@ -36,12 +36,7 @@ export interface OpenRoute {
   readonly priced: boolean;
   readonly usage: Usage;
   /** label is whether the route finds the criterion met in the text, tried TRIES times, with the reason when it never judged it. */
-  label(
-    task: ScoredText["task"],
-    criterion: CriterionDef,
-    text: string,
-    meta?: Record<string, string>,
-  ): Promise<{ met: boolean } | { reason: string }>;
+  label(task: Task, criterion: CriterionDef, text: string, meta?: Record<string, string>): Promise<{ met: boolean } | { reason: string }>;
   /** record writes the calls made so far as calibration calls, so that the run counts against the vendor's budget. */
   record(): Promise<void>;
 }

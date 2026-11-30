@@ -31,6 +31,7 @@ import { MAX_TRIES } from "./costs.ts";
 import type { CourseEntry } from "./registry.ts";
 import { decryptSecret } from "./secrets.ts";
 import { speakingOff, spokenTopics } from "./speech.ts";
+import { watchJudgment } from "./watch.ts";
 
 /** JUDGED_PASS is the score at which a judged answer counts as correct (*starting*). */
 export const JUDGED_PASS = 0.75;
@@ -58,6 +59,8 @@ export interface JudgingDeps {
   readonly hear?: (config: SpeechConfig) => SpeechProvider;
   /** checkShare is the share of finished judgments sampled for people to check; the default is CHECK_SHARE. */
   readonly checkShare?: number;
+  /** crossShare is the share of finished judgments judged again by the other route, to watch it; the default is CROSS_SHARE. */
+  readonly crossShare?: number;
 }
 
 /** judgedCriteria are the criteria a judged problem is judged on, as its topic defines them. */
@@ -202,6 +205,28 @@ export async function runJudgment(
         cost: calls.reduce((t, c) => t + c.cost, 0),
       },
       new Date(now),
+    );
+    await watchJudgment(
+      db,
+      deps,
+      {
+        id: row.id,
+        learnerId: row.learnerId,
+        scope: "writing",
+        task: {
+          prompt: problem!.prompt.en,
+          modelAnswer: problem!.canonical,
+          ...(problem!.answer.judged?.source && { source: problem!.answer.judged.source }),
+        },
+        text: row.response,
+        served: [...groups.values()].map(({ route, criteria: held }) => ({
+          route,
+          criteria: held,
+          met: new Map(held.map((x) => [criterionKey(x), byId.get(x.id)!.met])),
+        })),
+        list,
+      },
+      now,
     );
   } catch (e) {
     if (current) call(current, e instanceof JudgeRejected ? e.usage : undefined, false);

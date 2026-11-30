@@ -1815,9 +1815,9 @@ export declare type RouteDrift = Message<"ga.admin.v1.RouteDrift"> & {
   kappa: number;
 
   /**
-   * @generated from field: optional double calibration_kappa = 8;
+   * @generated from field: optional double calibration_agreement = 8;
    */
-  calibrationKappa?: number | undefined;
+  calibrationAgreement?: number | undefined;
 
   /**
    * @generated from field: bool drifting = 9;

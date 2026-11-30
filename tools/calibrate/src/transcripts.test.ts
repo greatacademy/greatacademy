@@ -6,7 +6,7 @@ import { createTestDb } from "@ga/db/testing";
 import { CONVERSATION_CRITERIA } from "@ga/subject-english";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
-import { parseScoredSet } from "./agreement.ts";
+import { parseGoldSet } from "./gold.ts";
 import { learnerPrompt, MAX_LEARNER_TURNS, planFor, writeTranscripts } from "./transcripts.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
@@ -97,10 +97,15 @@ describe("writeTranscripts", () => {
       AT,
     );
     expect(report.failed).toEqual([]);
-    const [written] = parseScoredSet(report.set.map((x) => JSON.stringify(x)).join("\n"));
-    expect(written).toMatchObject({ id: "at-the-desk-001", intended: planFor(KEYS, 0), scores: {} });
-    expect(written!.task.prompt).toBe("- Ask for a book.\n- Find out when it is due.");
-    expect(written!.text.split("\n")).toEqual([
+    const [written] = parseGoldSet(report.set.map((x) => JSON.stringify(x)).join("\n"));
+    expect(written!.gold).toMatchObject({
+      id: "at-the-desk-001",
+      intended: planFor(KEYS, 0),
+      conversation: "at-the-desk",
+      tutor: { model: report.set[0]!.tutor!.model },
+    });
+    expect(written!.gold.task.prompt).toBe("- Ask for a book.\n- Find out when it is due.");
+    expect(written!.gold.text.split("\n")).toEqual([
       "Tutor: Hello! How can I help?",
       "Learner: I need a book about volcanoes.",
       "Tutor: Try Fire Mountains.",

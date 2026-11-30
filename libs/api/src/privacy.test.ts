@@ -725,8 +725,8 @@ describe("the admin console", () => {
       providerId: id,
       model: "m1",
       promptVersion: "writing-1",
-      kappa: 0.8,
-      humanKappa: 0.82,
+      measured: 0.8,
+      bar: 0.82,
       passed: true,
       at: new Date(now),
     });
@@ -753,8 +753,8 @@ describe("the admin console", () => {
       providerId: id,
       model: "m1",
       promptVersion: "writing-1",
-      kappa: 0.8,
-      humanKappa: 0.82,
+      measured: 0.8,
+      bar: 0.82,
       passed: true,
       at: new Date(now),
     });
@@ -828,8 +828,8 @@ describe("the admin console", () => {
       providerId: id,
       model: "m1",
       promptVersion: "writing-1",
-      kappa: 0.8,
-      humanKappa: 0.82,
+      measured: 0.8,
+      bar: 0.82,
       passed: true,
       at: new Date(now),
     });

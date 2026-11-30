@@ -15,7 +15,7 @@ import {
   transcriptText,
 } from "@ga/judge";
 
-import type { ScoredText } from "./agreement.ts";
+import type { GoldText } from "./gold.ts";
 import { openModel, pool, type RouteRef, type Usage } from "./route.ts";
 
 /** MAX_LEARNER_TURNS is how many times the learner speaks in a written transcript before the tutor is asked to close. */
@@ -109,9 +109,9 @@ export interface TranscriptRun {
   readonly connect?: (config: ProviderConfig, model: string) => Configured;
 }
 
-/** TranscriptReport is the written set, ready for scoreByReferences, and what writing it took. */
+/** TranscriptReport is the written set, ready to be read blind into a gold set, and what writing it took. */
 export interface TranscriptReport {
-  readonly set: readonly ScoredText[];
+  readonly set: readonly GoldText[];
   /** failed are the transcripts that could not be written, with the reason. */
   readonly failed: readonly { readonly id: string; readonly reason: string }[];
   readonly usage: readonly [Usage, Usage];
@@ -143,7 +143,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
       plan: planFor(keys, n),
     }));
   });
-  const set: (ScoredText | undefined)[] = new Array(jobs.length);
+  const set: (GoldText | undefined)[] = new Array(jobs.length);
   const failed: { id: string; reason: string }[] = [];
 
   const learnerLine = async (job: (typeof jobs)[number], lines: readonly ConversationLine[]): Promise<string> => {
@@ -194,7 +194,8 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
         task: conversationTask(job.def.goals!, job.def.language),
         text: transcriptText(lines),
         intended: job.plan,
-        scores: {},
+        conversation: job.def.id,
+        tutor: { providerId: run.tutor.providerId, model: run.tutor.model, promptVersion: run.tutor.promptVersion },
       };
     } catch (e) {
       failed.push({ id: job.id, reason: e instanceof Error ? e.message : "error" });
@@ -202,7 +203,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
   });
   await Promise.all([writer.record(), tutor.record()]);
   return {
-    set: set.filter((t): t is ScoredText => t !== undefined),
+    set: set.filter((t): t is GoldText => t !== undefined),
     failed,
     usage: [writer.usage, tutor.usage],
     priced: writer.priced && tutor.priced,

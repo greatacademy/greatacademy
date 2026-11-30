@@ -227,7 +227,7 @@ export const aiRoute = pgTable(
 );
 
 /**
- * calibration is a measured agreement with the reference raters, written by tools/calibrate and read-only in the
+ * calibration is what a route measured against a gold set or synthetic clips, written by tools/calibrate and read-only in the
  * console: of one item (a criterion key, a conversation's id, or a speech use and language such as stt:en-US) on one
  * provider, model and prompt version.
  */
@@ -241,12 +241,36 @@ export const calibration = pgTable(
       .references(() => aiProvider.id, { onDelete: "cascade" }),
     model: text("model").notNull(),
     promptVersion: text("prompt_version").notNull(),
-    kappa: real("kappa").notNull(),
-    humanKappa: real("human_kappa").notNull(),
+    /** measured is what the calibration measured, on a scale where more is better: an agreement, a share or 1 less an error rate. */
+    measured: real("measured").notNull(),
+    /** bar is what measured was held to. */
+    bar: real("bar").notNull(),
     passed: boolean("passed").notNull(),
     at: at("at").notNull(),
   },
   (t) => [index("calibration_route").on(t.criterion, t.providerId, t.model, t.promptVersion)],
+);
+
+/**
+ * routeTally counts, for each route and criterion and UTC day, the live judgments it gave and how many found the criterion
+ * met, and of those judged again by the judge's other route, how many the two split on. It holds no text and no learner.
+ */
+export const routeTally = pgTable(
+  "route_tally",
+  {
+    day: text("day").notNull(),
+    criterion: text("criterion").notNull(),
+    providerId: uuid("provider_id")
+      .notNull()
+      .references(() => aiProvider.id, { onDelete: "cascade" }),
+    model: text("model").notNull(),
+    promptVersion: text("prompt_version").notNull(),
+    judged: integer("judged").notNull().default(0),
+    met: integer("met").notNull().default(0),
+    crossed: integer("crossed").notNull().default(0),
+    split: integer("split").notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.day, t.criterion, t.providerId, t.model, t.promptVersion] })],
 );
 
 /** notice is a version of the notices and the vendors it names; the newest is current. */

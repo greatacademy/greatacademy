@@ -204,10 +204,10 @@ const en = {
   nextCheck: "Next",
   drift: "Routes against people",
   driftNote: (n: number) =>
-    `Agreement of each route's live verdicts with people's checks over the last 90 days. A route drifts when it has at least ${n} checks and its kappa falls more than 0.1 below its calibration's; an alarm is then mailed.`,
+    `Agreement of each route's live verdicts with people's checks over the last 90 days. A route drifts when it has at least ${n} checks and its agreement falls more than 10 points below its calibration's; an alarm is then mailed.`,
   noDrift: "No checks yet.",
   driftRow: (checks: number, agreement: string, kappa: string, calibration: string) =>
-    `${checks} checks · agreement ${agreement} · κ ${kappa} · calibration κ ${calibration}`,
+    `${checks} checks · agreement ${agreement} · κ ${kappa} · calibration ${calibration}`,
   drifting: "Drifting",
   // Register
   country: "Market",
@@ -470,10 +470,10 @@ const zh: typeof en = {
   nextCheck: "下一条",
   drift: "路由与人工的对比",
   driftNote: (n: number) =>
-    `最近 90 天各路由的线上判定与人工抽查的一致程度。路由至少有 ${n} 条抽查、且 κ 比校准时低 0.1 以上，即视为偏离，并发送告警邮件。`,
+    `最近 90 天各路由的线上判定与人工抽查的一致程度。路由至少有 ${n} 条抽查、且一致率比校准时低 10 个百分点以上，即视为偏离，并发送告警邮件。`,
   noDrift: "还没有抽查。",
   driftRow: (checks: number, agreement: string, kappa: string, calibration: string) =>
-    `${checks} 条抽查 · 一致率 ${agreement} · κ ${kappa} · 校准 κ ${calibration}`,
+    `${checks} 条抽查 · 一致率 ${agreement} · κ ${kappa} · 校准时 ${calibration}`,
   drifting: "已偏离",
   country: "市场",
   conditions: {

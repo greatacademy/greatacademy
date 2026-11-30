@@ -518,7 +518,7 @@ message RouteDrift {
   int32 checks = 5;
   double agreement = 6;
   double kappa = 7;
-  optional double calibration_kappa = 8;
+  optional double calibration_agreement = 8;
   bool drifting = 9;
 }
 

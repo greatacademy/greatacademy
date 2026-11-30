@@ -2,7 +2,7 @@ import { and, asc, count, desc, eq, gte, isNotNull, isNull, sql } from "drizzle-
 
 import type { Db } from "./db.ts";
 import { judgment } from "./schema/learning.ts";
-import { calibration, verdictCheck } from "./schema/privacy.ts";
+import { calibration, routeTally, verdictCheck } from "./schema/privacy.ts";
 
 /** NewCheck is a sampled criterion of a live judgment. */
 export type NewCheck = typeof verdictCheck.$inferInsert;
@@ -63,24 +63,24 @@ export async function checkedSince(db: Db, since: Date): Promise<CheckRow[]> {
     .where(and(isNotNull(verdictCheck.checkedAt), gte(verdictCheck.checkedAt, since)));
 }
 
-/** CalibrationKappa is a route's kappa in its newest passing calibration. */
-export interface CalibrationKappa {
+/** CalibrationAgreement is what a route measured in its newest passing calibration of an item. */
+export interface CalibrationAgreement {
   readonly criterion: string;
   readonly providerId: string;
   readonly model: string;
   readonly promptVersion: string;
-  readonly kappa: number;
+  readonly measured: number;
 }
 
-/** passingKappas lists, for each route with a passing calibration, the kappa of its newest one. */
-export async function passingKappas(db: Db): Promise<CalibrationKappa[]> {
+/** passingAgreements lists, for each route and item with a passing calibration, what its newest one measured. */
+export async function passingAgreements(db: Db): Promise<CalibrationAgreement[]> {
   const rows = await db
     .select({
       criterion: calibration.criterion,
       providerId: calibration.providerId,
       model: calibration.model,
       promptVersion: calibration.promptVersion,
-      kappa: calibration.kappa,
+      measured: calibration.measured,
     })
     .from(calibration)
     .where(eq(calibration.passed, true))
@@ -92,4 +92,35 @@ export async function passingKappas(db: Db): Promise<CalibrationKappa[]> {
     seen.add(key);
     return true;
   });
+}
+
+/** TallyRow is what one route gave on one criterion in one UTC day (YYYY-MM-DD). */
+export type TallyRow = typeof routeTally.$inferSelect;
+
+/** NewTally is what to add to a route's tally of a criterion and day; the counts are added to those already there. */
+export type NewTally = Pick<TallyRow, "day" | "criterion" | "providerId" | "model" | "promptVersion"> &
+  Partial<Pick<TallyRow, "judged" | "met" | "crossed" | "split">>;
+
+/** addTallies adds counts to routes' tallies, creating a day's row the first time. */
+export async function addTallies(db: Db, rows: readonly NewTally[]): Promise<void> {
+  for (const r of rows) {
+    const add = { judged: r.judged ?? 0, met: r.met ?? 0, crossed: r.crossed ?? 0, split: r.split ?? 0 };
+    await db
+      .insert(routeTally)
+      .values({ ...r, ...add })
+      .onConflictDoUpdate({
+        target: [routeTally.day, routeTally.criterion, routeTally.providerId, routeTally.model, routeTally.promptVersion],
+        set: {
+          judged: sql`${routeTally.judged} + ${add.judged}`,
+          met: sql`${routeTally.met} + ${add.met}`,
+          crossed: sql`${routeTally.crossed} + ${add.crossed}`,
+          split: sql`${routeTally.split} + ${add.split}`,
+        },
+      });
+  }
+}
+
+/** talliesSince lists the tallies of every route from a UTC day (YYYY-MM-DD) on. */
+export async function talliesSince(db: Db, day: string): Promise<TallyRow[]> {
+  return db.select().from(routeTally).where(gte(routeTally.day, day));
 }

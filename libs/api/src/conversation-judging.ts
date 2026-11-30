@@ -1,4 +1,4 @@
-import type { ConversationDef } from "@ga/content";
+import type { ConversationDef, CriterionSpec } from "@ga/content";
 import { type ConversationRow, type Db, judgeConversation, type NewCall, providers, recordCalls, type StoredVerdict } from "@ga/db";
 import {
   type ConversationLine,
@@ -16,6 +16,7 @@ import {
 import { conversationJudgmentRoute, type QualifiedRoute } from "./capabilities.ts";
 import type { JudgingDeps } from "./judging.ts";
 import { decryptSecret } from "./secrets.ts";
+import { type Served, watchJudgment } from "./watch.ts";
 
 /**
  * judgeEndedConversation judges an ended conversation once, on the transcript the voice service sent, held in memory
@@ -64,6 +65,8 @@ export async function judgeEndedConversation(
     const text = transcriptText(lines);
     const verdicts: StoredVerdict["criteria"][number][] = [];
     const feedback: StoredVerdict["feedback"][number][] = [];
+    type Held = { route: QualifiedRoute; criteria: CriterionSpec[]; met: Map<string, boolean> };
+    const served = new Map<string, Held>();
     for (const criterion of criteria) {
       const key = criterionKey(criterion);
       let found: StoredVerdict["criteria"][number] | undefined;
@@ -90,6 +93,11 @@ export async function judgeEndedConversation(
           );
           call(route, verdict.usage, true);
           found = verdict.criteria[0];
+          const id = `${route.providerId}|${route.model}|${route.promptVersion}`;
+          const s: Held = served.get(id) ?? { route, criteria: [], met: new Map() };
+          s.criteria.push(criterion);
+          if (found) s.met.set(key, found.met);
+          served.set(id, s);
           feedback.push(...verdict.feedback);
           break;
         } catch (e) {
@@ -106,6 +114,8 @@ export async function judgeEndedConversation(
       met,
       verdict: kept ? { criteria: verdicts, feedback: feedback.slice(0, 2) } : null,
     });
+    const watched: Served[] = [...served.values()];
+    await watchJudgment(db, deps, { id: row.id, learnerId: row.learnerId, scope: "conversation", task, text, served: watched, list }, now);
   } catch {
     await judgeConversation(db, row.id, "failed");
   } finally {

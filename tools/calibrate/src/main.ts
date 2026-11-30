@@ -1,22 +1,24 @@
-import { readFileSync, writeFileSync } from "node:fs";
-import { dirname, resolve } from "node:path";
+import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 
 import { english } from "@ga/content-english";
 import { connect, providers } from "@ga/db";
-import { criterionById as chineseCriterion, WRITING_CRITERIA as chineseWriting, LEVEL_WRITING_CRITERIA } from "@ga/subject-chinese";
-import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria, criterionById as englishCriterion } from "@ga/subject-english";
+import { WRITING_CRITERIA as chineseWriting, LEVEL_WRITING_CRITERIA } from "@ga/subject-chinese";
+import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria } from "@ga/subject-english";
 
-import { parseScoredSet } from "./agreement.ts";
-import { renderReport, renderRouteReport, runCalibration, runRouteCalibration } from "./calibrate.ts";
-import { renderReferenceReport, scoreByReferences } from "./references.ts";
+import { renderJudgeReport, runJudgeCalibration } from "./calibrate.ts";
+import { blindAgreement, type GoldLine, goldLabels, mergeAnswers, parseAnswers, parseGoldSet, sheetOf } from "./gold.ts";
 import { parseSpeechSet, renderSpeechReport, runSpeechCalibration } from "./speech.ts";
 import { writeTranscripts } from "./transcripts.ts";
+import { recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS } from "./tutor.ts";
 
-// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --provider <id> --model <model> --prompt writing-1 --set scored.jsonl [--criterion w4-topic-sentence@1]`
-// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --score --reference <provider id>/<model>/<prompt> --reference … --set planned.jsonl --out scored.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --provider <id> --model <model> --prompt writing-1 --set content/english/calibration`
+// `pnpm nx run calibrate:calibrate -- --sheet --set content/english/calibration --out sheet.jsonl`
+// `pnpm nx run calibrate:calibrate -- --merge answers.jsonl --by <blind judge> --set content/english/calibration`
+// `DATABASE_URL=… pnpm nx run calibrate:calibrate -- --tutor --set transcripts.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
-// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out planned.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out transcripts.jsonl`
 const { values } = parseArgs({
   options: {
     speech: { type: "string" },
@@ -25,49 +27,78 @@ const { values } = parseArgs({
     tutor: { type: "string" },
     per: { type: "string" },
     conversation: { type: "string", multiple: true },
-    score: { type: "boolean" },
-    reference: { type: "string", multiple: true },
-    criterion: { type: "string" },
-    again: { type: "boolean" },
+    sheet: { type: "boolean" },
+    merge: { type: "string" },
+    by: { type: "string" },
     provider: { type: "string" },
     model: { type: "string" },
     prompt: { type: "string" },
-    set: { type: "string" },
+    set: { type: "string", multiple: true },
     concurrency: { type: "string" },
     out: { type: "string" },
   },
 });
 const url = process.env.DATABASE_URL;
 const secret = process.env.AI_KEYS_SECRET;
+const fail = (usage: string): never => {
+  console.error(usage);
+  process.exit(1);
+};
+
+/** CRITERIA are the criteria a gold set may be planned on, by key. */
+const CRITERIA = new Map(
+  [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA].map((c) => [`${c.id}@${c.version}`, c]),
+);
+
+/** readSets reads the gold sets named by --set, each a JSON Lines file or a folder of them, keeping each file's lines apart. */
+function readSets(paths: readonly string[]): { file: string; lines: GoldLine[] }[] {
+  const files = paths.flatMap((p) =>
+    statSync(p).isDirectory()
+      ? readdirSync(p)
+          .filter((f) => f.endsWith(".jsonl"))
+          .sort()
+          .map((f) => join(p, f))
+      : [p],
+  );
+  const seen = new Set<string>();
+  return files.map((file) => {
+    try {
+      return { file, lines: parseGoldSet(readFileSync(file, "utf8"), seen) };
+    } catch (e) {
+      throw new Error(`${file}: ${(e as Error).message}`);
+    }
+  });
+}
+
+const writeLines = (file: string, lines: readonly object[]) => writeFileSync(file, `${lines.map((l) => JSON.stringify(l)).join("\n")}\n`);
+
 if (values.speech) {
   const [use, language] = values.speech.split(":");
-  if (!url || !secret || (use !== "stt" && use !== "pronunciation") || !language || !values.provider || !values.model || !values.set) {
-    console.error(
+  const set = values.set?.[0];
+  if (!url || !secret || (use !== "stt" && use !== "pronunciation") || !language || !values.provider || !values.model || !set)
+    fail(
       "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --speech <stt|pronunciation>:<language> --provider <provider id> --model <model> --set <clips.jsonl> [--concurrency <n>] [--out <file>]",
     );
-    process.exit(1);
-  }
-  const folder = dirname(resolve(values.set));
-  const clips = parseSpeechSet(readFileSync(values.set, "utf8"));
-  const { db, close } = connect(url);
+  const folder = dirname(resolve(set!));
+  const clips = parseSpeechSet(readFileSync(set!, "utf8"));
+  const { db, close } = connect(url!);
   try {
     const reports = await runSpeechCalibration(
       db,
       {
-        use,
-        language,
-        providerId: values.provider,
-        model: values.model,
+        use: use as "stt" | "pronunciation",
+        language: language!,
+        providerId: values.provider!,
+        model: values.model!,
         clips,
-        aiKeysSecret: secret,
+        aiKeysSecret: secret!,
         read: (path) => new Uint8Array(readFileSync(resolve(folder, path))),
         ...(values.concurrency && { concurrency: Number(values.concurrency) }),
       },
       new Date(),
     );
-    const name = (await providers(db)).find((p) => p.id === values.provider)?.name ?? values.provider;
-    const model = values.model;
-    const markdown = reports.map((r) => renderSpeechReport(r, { providerName: name, model })).join("\n");
+    const name = (await providers(db)).find((p) => p.id === values.provider)?.name ?? values.provider!;
+    const markdown = reports.map((r) => renderSpeechReport(r, { providerName: name, model: values.model! })).join("\n");
     if (values.out) writeFileSync(values.out, markdown);
     else process.stdout.write(markdown);
   } finally {
@@ -75,23 +106,19 @@ if (values.speech) {
   }
   process.exit(0);
 }
+
 if (values.transcripts) {
   const writer = values.writer?.split("/") ?? [];
   const tutor = values.tutor?.split("/") ?? [];
   const per = Number(values.per ?? "0");
-  if (!url || !secret || writer.length !== 2 || tutor.length !== 3 || [...writer, ...tutor].some((x) => !x) || !(per >= 1) || !values.out) {
-    console.error(
-      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> --out <planned.jsonl> [--conversation <id>]… [--concurrency <n>]",
+  if (!url || !secret || writer.length !== 2 || tutor.length !== 3 || [...writer, ...tutor].some((x) => !x) || !(per >= 1) || !values.out)
+    fail(
+      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> --out <transcripts.jsonl> [--conversation <id>]… [--concurrency <n>]",
     );
-    process.exit(1);
-  }
   const all = english.conversations ?? [];
   const chosen = values.conversation?.length ? all.filter((c) => values.conversation!.includes(c.id)) : all;
   const unknown = (values.conversation ?? []).filter((id) => !all.some((c) => c.id === id));
-  if (unknown.length) {
-    console.error(`no conversation ${unknown.join(", ")}`);
-    process.exit(1);
-  }
+  if (unknown.length) fail(`no conversation ${unknown.join(", ")}`);
   // A conversation's learner is described by the first course that offers it.
   const levels = Object.fromEntries(
     chosen.map((c) => {
@@ -99,7 +126,7 @@ if (values.transcripts) {
       return [c.id, course ? `a learner in the course "${course.title.en}"` : "a learner of English"];
     }),
   );
-  const { db, close } = connect(url);
+  const { db, close } = connect(url!);
   try {
     const report = await writeTranscripts(
       db,
@@ -109,12 +136,12 @@ if (values.transcripts) {
         perConversation: per,
         writer: { providerId: writer[0]!, model: writer[1]! },
         tutor: { providerId: tutor[0]!, model: tutor[1]!, promptVersion: tutor[2]! },
-        aiKeysSecret: secret,
+        aiKeysSecret: secret!,
         ...(values.concurrency && { concurrency: Number(values.concurrency) }),
       },
       new Date(),
     );
-    writeFileSync(values.out, `${report.set.map((t) => JSON.stringify(t)).join("\n")}\n`);
+    writeLines(values.out!, report.set);
     const cost = report.priced ? `$${(report.usage[0].cost + report.usage[1].cost).toFixed(4)}` : "unknown";
     process.stdout.write(`Wrote ${report.set.length} transcripts of ${chosen.length} conversations; cost ${cost}.\n`);
     if (report.failed.length) process.stdout.write(`Not written: ${report.failed.map((f) => `${f.id} (${f.reason})`).join(", ")}\n`);
@@ -123,95 +150,93 @@ if (values.transcripts) {
   }
   process.exit(0);
 }
-const criterionOf = (key: string) => {
-  const [id, version] = key.split("@");
-  const c = id ? (englishCriterion(id) ?? chineseCriterion(id)) : undefined;
-  return c && c.version === version ? c : undefined;
-};
-if (values.score) {
-  const refs = (values.reference ?? []).map((r) => r.split("/"));
-  if (!url || !secret || refs.length !== 2 || refs.some((r) => r.length !== 3 || r.some((x) => !x)) || !values.set || !values.out) {
-    console.error(
-      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --score --reference <provider id>/<model>/<prompt> --reference <provider id>/<model>/<prompt> --set <planned.jsonl> --out <scored.jsonl> [--concurrency <n>]",
-    );
-    process.exit(1);
+
+if (!values.set?.length)
+  fail(
+    "usage: calibrate --set <file or folder>… with --sheet --out <sheet.jsonl>, --merge <answers.jsonl> --by <blind judge>, --tutor, or --provider <id> --model <model> --prompt <prompt version>",
+  );
+const sets = readSets(values.set!);
+const set = sets.flatMap((s) => s.lines.map((l) => l.gold));
+
+if (values.sheet) {
+  if (!values.out) fail("usage: calibrate --sheet --set <file or folder>… --out <sheet.jsonl>");
+  const sheet = sheetOf(set, (key) => CRITERIA.get(key)?.question, TUTOR_CHECKS);
+  writeLines(values.out!, sheet);
+  process.stdout.write(`Wrote ${sheet.length} texts to read blind, without their plans.\n`);
+  process.exit(0);
+}
+
+if (values.merge) {
+  if (!values.by) fail("usage: calibrate --merge <answers.jsonl> --by <blind judge> --set <file or folder>…");
+  const answers = parseAnswers(readFileSync(values.merge, "utf8"));
+  const known = new Set(set.map((t) => t.id));
+  const stray = answers.filter((a) => !known.has(a.id)).map((a) => a.id);
+  if (stray.length) fail(`answers to texts not in the set: ${stray.slice(0, 10).join(", ")}`);
+  let changed = 0;
+  for (const s of sets) {
+    const n = mergeAnswers(s.lines, answers, values.by!, TUTOR_CHECKS);
+    if (n > 0)
+      writeLines(
+        s.file,
+        s.lines.map((l) => l.raw),
+      );
+    changed += n;
   }
-  const set = parseScoredSet(readFileSync(values.set, "utf8"));
-  const keys = [...new Set(set.flatMap((t) => Object.keys(t.intended ?? {})))];
-  const unknown = keys.filter((k) => !criterionOf(k));
-  if (unknown.length) {
-    console.error(`no criterion ${unknown.join(", ")}`);
-    process.exit(1);
-  }
-  const [a, b] = refs.map(([providerId, model, promptVersion]) => ({
-    providerId: providerId!,
-    model: model!,
-    promptVersion: promptVersion!,
-  }));
-  const { db, close } = connect(url);
+  const merged = sets.flatMap((s) => s.lines.map((l) => l.gold));
+  const agreement = blindAgreement(merged);
+  const gold = goldLabels(merged, new Set(CRITERIA.keys()));
+  const lines = [
+    `Merged answers into ${changed} texts.`,
+    "",
+    "| Criterion | Read blind | Agree with the plan | Unclear |",
+    "| :--- | ---: | ---: | :--- |",
+    ...agreement.map(
+      (a) => `| ${a.key} | ${a.read} | ${Math.round((a.agreed / a.read) * 100)}% | ${a.unclear ? "review the question" : ""} |`,
+    ),
+    "",
+    gold.open.length ? `To settle (${gold.open.length}): ${gold.open.map((o) => `${o.id} on ${o.key}`).join(", ")}` : "Nothing to settle.",
+  ];
+  process.stdout.write(`${lines.join("\n")}\n`);
+  process.exit(0);
+}
+
+if (values.tutor) {
+  if (!url) fail("usage: DATABASE_URL=… calibrate --tutor --set <transcripts.jsonl>…");
+  const { db, close } = connect(url!);
   try {
-    const report = await scoreByReferences(
-      db,
-      {
-        set,
-        criteria: keys.map((k) => criterionOf(k)!),
-        references: [a!, b!],
-        aiKeysSecret: secret,
-        ...(values.concurrency && { concurrency: Number(values.concurrency) }),
-      },
-      new Date(),
-    );
-    writeFileSync(values.out, `${report.set.map((t) => JSON.stringify(t)).join("\n")}\n`);
+    const results = await recordTutorCalibrations(db, set, new Date());
+    if (results.length === 0) fail("no transcript of the set has its tutor checks read");
     const names = await providers(db);
-    const name = (r: { providerId: string; model: string }) =>
-      `${names.find((p) => p.id === r.providerId)?.name ?? r.providerId} ${r.model}`;
-    process.stdout.write(renderReferenceReport(report, [name(a!), name(b!)]));
+    process.stdout.write(renderTutorReport(results, (id) => names.find((p) => p.id === id)?.name ?? id));
   } finally {
     await close();
   }
   process.exit(0);
 }
-// Without --criterion, every criterion of the prompt's judge that the set scores is run, less those that passed on the
-// route already (--again runs them too), so that one run covers the route.
-if (!url || !secret || !values.provider || !values.model || !values.prompt || !values.set) {
-  console.error(
-    "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --provider <provider id> --model <model> --prompt <prompt version> --set <file.jsonl> [--criterion <id@version>] [--again] [--concurrency <n>] [--out <file>]",
-  );
-  process.exit(1);
-}
-const criterion = values.criterion ? criterionOf(values.criterion) : undefined;
-if (values.criterion && !criterion) {
-  console.error(`no criterion ${values.criterion}`);
-  process.exit(1);
-}
 
-const set = parseScoredSet(readFileSync(values.set, "utf8"));
-const { db, close } = connect(url);
+if (!url || !secret || !values.provider || !values.model || !values.prompt)
+  fail(
+    "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --provider <provider id> --model <model> --prompt <prompt version> --set <file or folder>… [--concurrency <n>] [--out <file>]",
+  );
+const unknown = [...new Set(set.flatMap((t) => Object.keys(t.intended)))].filter((k) => !CRITERIA.has(k));
+if (unknown.length) fail(`no criterion ${unknown.join(", ")}`);
+const { db, close } = connect(url!);
 try {
-  const route = {
-    providerId: values.provider,
-    model: values.model,
-    promptVersion: values.prompt,
-    set,
-    aiKeysSecret: secret,
-    ...(values.concurrency && { concurrency: Number(values.concurrency) }),
-  };
-  const name = (await providers(db)).find((p) => p.id === values.provider)?.name ?? values.provider;
-  const named = { providerName: name, model: values.model, promptVersion: values.prompt };
-  const markdown = criterion
-    ? renderReport(await runCalibration(db, { ...route, criterion }, new Date()), named)
-    : renderRouteReport(
-        await runRouteCalibration(
-          db,
-          {
-            ...route,
-            criteria: [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA],
-            again: values.again ?? false,
-          },
-          new Date(),
-        ),
-        named,
-      );
+  const report = await runJudgeCalibration(
+    db,
+    {
+      providerId: values.provider!,
+      model: values.model!,
+      promptVersion: values.prompt!,
+      set,
+      criteria: [...CRITERIA.values()],
+      aiKeysSecret: secret!,
+      ...(values.concurrency && { concurrency: Number(values.concurrency) }),
+    },
+    new Date(),
+  );
+  const name = (await providers(db)).find((p) => p.id === values.provider)?.name ?? values.provider!;
+  const markdown = renderJudgeReport(report, { providerName: name, model: values.model!, promptVersion: values.prompt! });
   if (values.out) writeFileSync(values.out, markdown);
   else process.stdout.write(markdown);
 } finally {

@@ -132,8 +132,8 @@ async function addRoute(calibrated = true): Promise<string> {
       providerId,
       model: "m1",
       promptVersion: "conversation-1",
-      kappa: 0.8,
-      humanKappa: 0.8,
+      measured: 0.8,
+      bar: 0.8,
       passed: true,
       at,
     });
@@ -170,8 +170,8 @@ async function addJudge(providerId: string): Promise<void> {
       providerId,
       model: "m1",
       promptVersion: "transcript-1",
-      kappa: 0.8,
-      humanKappa: 0.8,
+      measured: 0.8,
+      bar: 0.8,
       passed: true,
       at,
     });
@@ -335,6 +335,11 @@ describe("conversations", () => {
     expect(got.session!.feedback).toEqual(["Work on s6-goals.", "Work on s6-unit-language."]);
     const calls = await db.select().from(schema.aiCall);
     expect(calls.filter((c) => c.use === "judgment").map((c) => c.ok)).toEqual([true, true]);
+    const tallies = await db.select().from(schema.routeTally);
+    expect(tallies.map((r) => [r.criterion, r.judged, r.met]).sort()).toEqual([
+      ["s6-goals@1", 1, 1],
+      ["s6-unit-language@1", 1, 1],
+    ]);
   });
 
   it("keeps no notes or quotations where the transcript is not kept, and records a judgment that could not be made", async () => {
@@ -396,7 +401,7 @@ describe("conversations", () => {
     });
     await setPrice(db, { providerId, model: "default", inputPerMillion: 277.78, outputPerMillion: 0, updatedAt: at });
     await setPrice(db, { providerId, model: "neural", inputPerMillion: 15, outputPerMillion: 0, updatedAt: at });
-    const calibration = { providerId, model: "default", promptVersion: "", kappa: 0.95, humanKappa: 0.9, passed: true, at };
+    const calibration = { providerId, model: "default", promptVersion: "", measured: 0.95, bar: 0.9, passed: true, at };
     await recordCalibration(db, { ...calibration, criterion: "stt:en" });
     const route = { position: "primary" as const, providerId, promptVersion: "", live: true, updatedAt: at };
     await setRoute(db, { ...route, use: "stt", target: "en", model: "default" });

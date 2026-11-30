@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { agreement, cohensKappa, parseScoredSet } from "./agreement.ts";
+import { agreement, cohensKappa } from "./agreement.ts";
 
 const T = true;
 const F = false;
@@ -39,21 +39,5 @@ describe("agreement", () => {
     const r = agreement(ids, people, [undefined, T, T, F], 4);
     expect(r.disagreements).toEqual(["a", "c"]);
     expect(r.passed).toBe(false);
-  });
-});
-
-describe("parseScoredSet", () => {
-  const line = (x: object) => JSON.stringify({ id: "t1", task: { prompt: "P", modelAnswer: "M" }, text: "A text.", ...x });
-
-  it("reads one text per line", () => {
-    const set = parseScoredSet(`${line({ scores: { "c@1": [T, F] } })}\n\n`);
-    expect(set).toEqual([{ id: "t1", task: { prompt: "P", modelAnswer: "M" }, text: "A text.", scores: { "c@1": [T, F] } }]);
-  });
-
-  it("names the first bad line", () => {
-    expect(() => parseScoredSet("{")).toThrow("line 1: not JSON");
-    expect(() => parseScoredSet(line({ scores: { "c@1": [T] } }))).toThrow("line 1: scores of c@1 are not two booleans");
-    const ok = line({ scores: {} });
-    expect(() => parseScoredSet(`${ok}\n${ok}`)).toThrow("line 2: id t1 repeats");
   });
 });

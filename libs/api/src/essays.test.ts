@@ -138,8 +138,8 @@ async function addRoutes(): Promise<void> {
       providerId,
       model: "m1",
       promptVersion: "writing-1",
-      kappa: 0.8,
-      humanKappa: 0.8,
+      measured: 0.8,
+      bar: 0.8,
       passed: true,
       at,
     });

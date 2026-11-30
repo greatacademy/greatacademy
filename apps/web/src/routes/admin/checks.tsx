@@ -82,7 +82,7 @@ function DriftRow({ route, name }: { route: RouteDrift; name: string }) {
           route.checks,
           `${Math.round(route.agreement * 100)}%`,
           n(route.kappa),
-          route.calibrationKappa === undefined ? "—" : n(route.calibrationKappa),
+          route.calibrationAgreement === undefined ? "—" : `${Math.round(route.calibrationAgreement * 100)}%`,
         )}
       </span>
     </div>
