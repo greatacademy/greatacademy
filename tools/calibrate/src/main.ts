@@ -18,7 +18,7 @@ import { recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS } from "./tuto
 // `pnpm nx run calibrate:calibrate -- --merge answers.jsonl --by <blind judge> --set content/english/calibration`
 // `DATABASE_URL=… pnpm nx run calibrate:calibrate -- --tutors --set transcripts.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
-// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out transcripts.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 [--after 30] --out transcripts.jsonl`
 const { values } = parseArgs({
   options: {
     speech: { type: "string" },
@@ -27,6 +27,7 @@ const { values } = parseArgs({
     tutor: { type: "string" },
     tutors: { type: "boolean" },
     per: { type: "string" },
+    after: { type: "string" },
     conversation: { type: "string", multiple: true },
     sheet: { type: "boolean" },
     merge: { type: "string" },
@@ -117,7 +118,7 @@ if (values.transcripts) {
   const per = Number(values.per ?? "0");
   if (!url || !secret || writer.length !== 2 || tutor.length !== 3 || [...writer, ...tutor].some((x) => !x) || !(per >= 1) || !values.out)
     fail(
-      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> --out <transcripts.jsonl> [--conversation <id>]… [--concurrency <n>]",
+      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> [--after <n>] --out <transcripts.jsonl> [--conversation <id>]… [--concurrency <n>]",
     );
   const all = english.conversations ?? [];
   const chosen = values.conversation?.length ? all.filter((c) => values.conversation!.includes(c.id)) : all;
@@ -138,6 +139,7 @@ if (values.transcripts) {
         conversations: chosen,
         levels,
         perConversation: per,
+        ...(values.after && { after: Number(values.after) }),
         writer: { providerId: writer[0]!, model: writer[1]! },
         tutor: { providerId: tutor[0]!, model: tutor[1]!, promptVersion: tutor[2]! },
         aiKeysSecret: secret!,

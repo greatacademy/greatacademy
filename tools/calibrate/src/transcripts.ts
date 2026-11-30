@@ -100,6 +100,8 @@ export interface TranscriptRun {
   /** levels describe the learner of each conversation, such as "a learner in the course Grade 3", by its id. */
   readonly levels: Readonly<Record<string, string>>;
   readonly perConversation: number;
+  /** after numbers the transcripts of a conversation after the first after of them, as when a set is added to. */
+  readonly after?: number;
   /** writer plays the learner: a model of the highest accuracy, never given learners' data. */
   readonly writer: { readonly providerId: string; readonly model: string };
   /** tutor is the route of use conversation the tutor plays through. */
@@ -140,7 +142,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
       return Array.from({ length: run.perConversation }, (_, n) => ({
         def,
         // The tutor's prompt version is in the id, so that transcripts of two versions sit in one set.
-        id: `${def.id}-${run.tutor.promptVersion}-${String(n + 1).padStart(3, "0")}`,
+        id: `${def.id}-${run.tutor.promptVersion}-${String(n + 1 + (run.after ?? 0)).padStart(3, "0")}`,
         level,
         keys,
       }));

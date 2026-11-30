@@ -122,7 +122,7 @@ describe("writeTranscripts", () => {
     ]);
   });
 
-  it("asks the tutor to close after the last turn, and keeps a transcript that could not be written out of the set", async () => {
+  it("asks the tutor to close after the last turn, numbers after those a set has, and keeps a transcript that could not be written out of the set", async () => {
     const turns = Array.from({ length: MAX_LEARNER_TURNS }, (_, i) => [say(`Line ${i}.`), reply(`Answer ${i}.`)]).flat();
     faux.setResponses([...turns, fauxAssistantMessage([{ type: "text", text: "No tool." }], { stopReason: "stop" })]);
     const report = await writeTranscripts(
@@ -131,6 +131,7 @@ describe("writeTranscripts", () => {
         conversations: [desk],
         levels: { "at-the-desk": "a learner in grade 3" },
         perConversation: 2,
+        after: 4,
         writer: { providerId: vendor, model: "w" },
         tutor: { providerId: vendor, model: "t", promptVersion: "conversation-1" },
         aiKeysSecret: SECRET,
@@ -139,8 +140,8 @@ describe("writeTranscripts", () => {
       },
       AT,
     );
-    expect(report.set.map((x) => x.id)).toEqual(["at-the-desk-conversation-1-001"]);
+    expect(report.set.map((x) => x.id)).toEqual(["at-the-desk-conversation-1-005"]);
     expect(report.set[0]!.text.split("\n")).toHaveLength(1 + 2 * MAX_LEARNER_TURNS);
-    expect(report.failed).toEqual([{ id: "at-the-desk-conversation-1-002", reason: "the writer did not say a line" }]);
+    expect(report.failed).toEqual([{ id: "at-the-desk-conversation-1-006", reason: "the writer did not say a line" }]);
   });
 });
