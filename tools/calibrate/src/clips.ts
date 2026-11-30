@@ -2,10 +2,11 @@
 // Speech, once with its error and once corrected, as WAVs of 16 kHz mono 16-bit PCM, and clips.jsonl listing them for
 // `calibrate --speech stt:<language>`: the corrected sentences test how well a route hears (stt), the sentences with
 // errors whether it keeps them (stt-verbatim). Synthetic voices test the route; recordings of learners remain.
+// With --language zh-CN it makes the same set in Chinese from errors-zh.ts, said by Chinese voices.
 // With --sounds it makes E4.6's set for `calibrate --speech pronunciation:<language>` instead: each word of sounds.ts
 // read right and with one sound changed through SSML phonemes, by two of several voices, each labeled by how it was made.
 //
-//   pnpm nx run calibrate:clips -- --out <folder> [--sounds]
+//   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN]
 //
 // The key and region come from AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in .env.local at the repository's root; the
 // key is never printed.
@@ -15,6 +16,7 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 
 import { errorSentences } from "./errors.ts";
+import { zhErrorSentences } from "./errors-zh.ts";
 import { SOUND_CHANGES } from "./sounds.ts";
 
 /** VOICES are the voices the sentences are said in, in turn: American, British, Australian and Indian English. */
@@ -25,6 +27,16 @@ const VOICES = [
   ["en-GB", "en-GB-RyanNeural"],
   ["en-AU", "en-AU-NatashaNeural"],
   ["en-IN", "en-IN-PrabhatNeural"],
+] as const;
+
+/** ZH_VOICES are the voices the Chinese sentences are said in, in turn: women's and men's voices of Mandarin. */
+const ZH_VOICES = [
+  ["zh-CN", "zh-CN-XiaoxiaoNeural"],
+  ["zh-CN", "zh-CN-YunxiNeural"],
+  ["zh-CN", "zh-CN-XiaoyiNeural"],
+  ["zh-CN", "zh-CN-YunjianNeural"],
+  ["zh-CN", "zh-CN-XiaochenNeural"],
+  ["zh-CN", "zh-CN-YunyangNeural"],
 ] as const;
 
 /**
@@ -40,7 +52,7 @@ const SOUND_VOICES = [
   ["zh-CN", "zh-CN-XiaoxiaoMultilingualNeural"],
 ] as const;
 
-const { values } = parseArgs({ options: { out: { type: "string" }, sounds: { type: "boolean" } } });
+const { values } = parseArgs({ options: { out: { type: "string" }, sounds: { type: "boolean" }, language: { type: "string" } } });
 if (!values.out) throw new Error("name --out <folder>");
 const env = Object.fromEntries(
   readFileSync(new URL("../../../.env.local", import.meta.url), "utf8")
@@ -82,8 +94,11 @@ const speak = async (id: string, lang: string, voice: string, inner: string) => 
     return file;
   }
 };
+if (values.language && values.language !== "en-US" && values.language !== "zh-CN") throw new Error("--language is en-US or zh-CN");
+const zh = values.language === "zh-CN";
+const voices = zh ? ZH_VOICES : VOICES;
 const say = (id: string, text: string, n: number) => {
-  const [lang, voice] = VOICES[n % VOICES.length]!;
+  const [lang, voice] = voices[n % voices.length]!;
   return speak(id, lang, voice, xml(text));
 };
 
@@ -111,7 +126,7 @@ if (values.sounds) {
   process.exit(0);
 }
 
-const sentences = errorSentences();
+const sentences = zh ? zhErrorSentences() : errorSentences();
 for (const [i, s] of sentences.entries()) {
   const file = await say(s.id, s.said, i);
   lines.push(JSON.stringify({ id: s.id, audio: file, said: s.said, reference: s.correct, source: "synthetic" }));
