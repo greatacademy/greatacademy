@@ -1,7 +1,7 @@
 import { createModels, fauxAssistantMessage, fauxProvider, fauxText, fauxToolCall } from "@earendil-works/pi-ai";
 import { describe, expect, it } from "vitest";
 
-import { CONVERSATION_PROMPTS, converse, ReplyRejected } from "./converse.ts";
+import { CONVERSATION_PROMPTS, converse, ReplyRejected, withoutLeakedArguments } from "./converse.ts";
 import { forcedToolChoice } from "./provider.ts";
 
 function setup() {
@@ -46,6 +46,15 @@ describe("converse", () => {
     const { faux, models, model } = setup();
     faux.setResponses([fauxAssistantMessage([fauxToolCall("reply", { text: "Which one?" })], { stopReason: "toolUse" })]);
     expect(await converse(models, model, request)).toMatchObject({ text: "Which one?", end: false });
+  });
+
+  it("never speaks the rest of the arguments written into the text", async () => {
+    const { faux, models, model } = setup();
+    faux.setResponses([reply('Which one do you want?","end":true}', false)]);
+    expect(await converse(models, model, request)).toMatchObject({ text: "Which one do you want?", end: true });
+    expect(withoutLeakedArguments('Stop or stay?", "end"')).toEqual({ text: "Stop or stay?", end: false });
+    expect(withoutLeakedArguments('Is it "the end"?')).toEqual({ text: 'Is it "the end"?', end: false });
+    expect(withoutLeakedArguments("We stop at the end.")).toEqual({ text: "We stop at the end.", end: false });
   });
 
   it("puts the learner's lines, redacted, in a JSON list that cannot close its fence", () => {

@@ -164,11 +164,23 @@ export async function converse(
       // The validation message repeats the arguments, which may repeat the learner, so it is not kept.
       throw new ReplyRejected("invalid-arguments", "the reply arguments do not fit the schema");
     }
-    const text = args.text.replace(/\s+/gu, " ").trim();
+    const { text, end } = withoutLeakedArguments(args.text.replace(/\s+/gu, " ").trim());
     if (text === "" || text.length > MAX_REPLY_CHARS) throw new ReplyRejected("invalid-arguments", "the reply is empty or too long");
-    return { text, end: args.end || request.closing, usage };
+    return { text, end: args.end || end || request.closing, usage };
   } catch (e) {
     if (e instanceof ReplyRejected) e.usage = usage;
     throw e;
   }
+}
+
+const LEAKED_END = /\s*["\u201d]\s*,\s*["\u201c]?end["\u201d]?\s*(?::\s*(true|false))?\s*\}?\s*$/u;
+
+/**
+ * withoutLeakedArguments removes the rest of the reply's arguments where a model wrote them into its text, as in
+ * `…?","end":false}`, so that they are never spoken; an end written there counts.
+ */
+export function withoutLeakedArguments(text: string): { text: string; end: boolean } {
+  const m = LEAKED_END.exec(text);
+  if (!m) return { text, end: false };
+  return { text: text.slice(0, m.index).trim(), end: m[1] === "true" };
 }
