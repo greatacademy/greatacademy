@@ -203,6 +203,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
         text: transcriptText(lines),
         intended: job.plan,
         conversation: job.def.id,
+        scenario: job.def.scenario,
         tutor: { providerId: run.tutor.providerId, model: run.tutor.model, promptVersion: run.tutor.promptVersion },
       };
     } catch (e) {

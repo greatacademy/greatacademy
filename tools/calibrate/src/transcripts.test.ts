@@ -102,6 +102,7 @@ describe("writeTranscripts", () => {
       id: "at-the-desk-conversation-1-001",
       intended: planFor(KEYS, 0),
       conversation: "at-the-desk",
+      scenario: "You are a librarian.",
       tutor: { model: report.set[0]!.tutor!.model },
     });
     expect(written!.gold.task.prompt).toBe("- Ask for a book.\n- Find out when it is due.");

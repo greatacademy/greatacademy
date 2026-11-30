@@ -46,6 +46,8 @@ export interface GoldText {
   readonly settled?: Readonly<Record<string, boolean | null>>;
   /** conversation is the id of the conversation a transcript was played in. */
   readonly conversation?: string;
+  /** scenario is what the tutor of a transcript was told to play, as it was then. */
+  readonly scenario?: string;
   /** tutor is the route the tutor of a transcript played through. */
   readonly tutor?: TutorRef;
   /** tutorChecks holds, for each check of TUTOR_CHECKS, whether the blind reading found the tutor met it. */
@@ -81,6 +83,7 @@ export function parseGoldLine(v: Record<string, unknown>): GoldText {
   if (v.settled !== undefined && !isMap(v.settled, (x) => x === null || isBool(x)))
     throw new Error("settled is not a map of booleans or null");
   if (v.conversation !== undefined && (typeof v.conversation !== "string" || !v.conversation)) throw new Error("conversation is not an id");
+  if (v.scenario !== undefined && (typeof v.scenario !== "string" || !v.scenario.trim())) throw new Error("scenario is not a text");
   const tutor = v.tutor as Record<string, unknown> | undefined;
   if (tutor !== undefined && !["providerId", "model", "promptVersion"].every((k) => typeof tutor?.[k] === "string" && tutor[k]))
     throw new Error("tutor is not a route");
@@ -210,11 +213,13 @@ export interface SheetLine {
   readonly questions: Readonly<Record<string, string>>;
   /** checks are the checks of the tutor to answer, by key, for a transcript played through a tutor route. */
   readonly checks?: Readonly<Record<string, string>>;
+  /** scenario is what the tutor was told to play, given with its checks: a hint it prescribes is the tutor's to give. */
+  readonly scenario?: string;
 }
 
 /**
  * sheetOf writes what the blind judge reads: each text not yet read blind on every criterion of its plan, with the
- * questions of those criteria, and, for a transcript, the checks of the tutor not yet answered.
+ * questions of those criteria, and, for a transcript, the checks of the tutor not yet answered with its scenario.
  */
 export function sheetOf(
   set: readonly GoldText[],
@@ -233,7 +238,8 @@ export function sheetOf(
     );
     const checks = t.tutor ? Object.fromEntries(Object.entries(tutorChecks).filter(([k]) => t.tutorChecks?.[k] === undefined)) : {};
     if (keys.length === 0 && Object.keys(checks).length === 0) continue;
-    out.push({ id: t.id, task: t.task, text: t.text, questions, ...(Object.keys(checks).length > 0 && { checks }) });
+    const tutor = Object.keys(checks).length > 0 && { checks, ...(t.scenario && { scenario: t.scenario }) };
+    out.push({ id: t.id, task: t.task, text: t.text, questions, ...tutor });
   }
   return out;
 }

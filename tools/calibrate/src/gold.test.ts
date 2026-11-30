@@ -18,6 +18,7 @@ describe("parseGoldSet", () => {
     expect(() => parseGoldSet(line({ intended: {} }))).toThrow("line 1: intended is not a map of booleans");
     expect(() => parseGoldSet(line({ settled: { "c@1": "yes" } }))).toThrow("line 1: settled is not a map of booleans or null");
     expect(() => parseGoldSet(line({ tutor: { providerId: "p" } }))).toThrow("line 1: tutor is not a route");
+    expect(() => parseGoldSet(line({ scenario: " " }))).toThrow("line 1: scenario is not a text");
     expect(() => parseGoldSet(`${line({})}\n${line({})}`)).toThrow("line 2: id t1 repeats");
   });
 });
@@ -66,6 +67,7 @@ describe("blind reading", () => {
         id: "b",
         intended: { "c@1": false },
         conversation: "desk",
+        scenario: "You are a librarian.",
         tutor: { providerId: "p", model: "m", promptVersion: "conversation-1" },
       }),
     ].join("\n"),
@@ -79,7 +81,7 @@ describe("blind reading", () => {
     );
     expect(sheet).toEqual([
       { id: "a", task, text: "A text.", questions: { "c@1": "Is it c@1?", "d@1": "Is it d@1?" } },
-      { id: "b", task, text: "A text.", questions: { "c@1": "Is it c@1?" }, checks: CHECKS },
+      { id: "b", task, text: "A text.", questions: { "c@1": "Is it c@1?" }, checks: CHECKS, scenario: "You are a librarian." },
     ]);
     expect(JSON.stringify(sheet)).not.toContain("intended");
     expect(() => sheetOf([set[0]!.gold], () => undefined, CHECKS)).toThrow("a: no criterion c@1");
