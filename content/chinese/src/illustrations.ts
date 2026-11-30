@@ -6,6 +6,22 @@ import type { WritingItem } from "@ga/subject-chinese";
 
 /** illustrations are the names of the illustrations in content/chinese/illustrations; a test checks them against the files. */
 export const illustrations: readonly string[] = [
+  "text-recite-ling-guan-zhuan-xu",
+  "text-recite-chen-qing-biao",
+  "text-recite-xiang-ji-xuan-zhi",
+  "text-recite-lan-ting-ji-xu",
+  "text-recite-gui-qu-lai-xi-ci",
+  "text-recite-zhong-shu-guo-tuo-tuo",
+  "text-recite-shi-zhong-shan-ji",
+  "text-recite-teng-wang-ge-xu",
+  "text-recite-bao-ren-an-shu",
+  "text-recite-ji-shi-jiang-fa-zhuan-yu",
+  "text-recite-zhong-yong",
+  "text-recite-gan-wen-fu-zi",
+  "text-recite-huang-gang-zhu-lou-ji",
+  "text-recite-shang-shu-mi-han-tai-wei-shu",
+  "text-recite-gu-dai-wen-lun",
+  "text-recite-lao-zi-liu-zhang",
   "text-recite-meng",
   "text-recite-li-sao",
   "text-recite-shu-dao-nan",
