@@ -115,7 +115,7 @@ function PriceForm({ providers, price, onDone }: { providers: readonly Provider[
       <ModelField
         key={`${providerId}/${models.length}`}
         label={t.model}
-        otherLabel={t.otherModel}
+        emptyLabel={t.modelNotListed}
         placeholder={t.chooseModel}
         models={models}
         value={model}
