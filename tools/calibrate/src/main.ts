@@ -16,7 +16,7 @@ import { recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS } from "./tuto
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --provider <id> --model <model> --prompt writing-1 --set content/english/calibration`
 // `pnpm nx run calibrate:calibrate -- --sheet --set content/english/calibration --out sheet.jsonl`
 // `pnpm nx run calibrate:calibrate -- --merge answers.jsonl --by <blind judge> --set content/english/calibration`
-// `DATABASE_URL=… pnpm nx run calibrate:calibrate -- --tutor --set transcripts.jsonl`
+// `DATABASE_URL=… pnpm nx run calibrate:calibrate -- --tutors --set transcripts.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out transcripts.jsonl`
 const { values } = parseArgs({
@@ -25,6 +25,7 @@ const { values } = parseArgs({
     transcripts: { type: "boolean" },
     writer: { type: "string" },
     tutor: { type: "string" },
+    tutors: { type: "boolean" },
     per: { type: "string" },
     conversation: { type: "string", multiple: true },
     sheet: { type: "boolean" },
@@ -203,8 +204,8 @@ if (values.merge) {
   process.exit(0);
 }
 
-if (values.tutor) {
-  if (!url) fail("usage: DATABASE_URL=… calibrate --tutor --set <transcripts.jsonl>…");
+if (values.tutors) {
+  if (!url) fail("usage: DATABASE_URL=… calibrate --tutors --set <transcripts.jsonl>…");
   const { db, close } = connect(url!);
   try {
     const results = await recordTutorCalibrations(db, set, new Date());
