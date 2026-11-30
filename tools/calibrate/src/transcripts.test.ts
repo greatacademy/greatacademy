@@ -99,7 +99,7 @@ describe("writeTranscripts", () => {
     expect(report.failed).toEqual([]);
     const [written] = parseGoldSet(report.set.map((x) => JSON.stringify(x)).join("\n"));
     expect(written!.gold).toMatchObject({
-      id: "at-the-desk-001",
+      id: "at-the-desk-conversation-1-001",
       intended: planFor(KEYS, 0),
       conversation: "at-the-desk",
       tutor: { model: report.set[0]!.tutor!.model },
@@ -138,8 +138,8 @@ describe("writeTranscripts", () => {
       },
       AT,
     );
-    expect(report.set.map((x) => x.id)).toEqual(["at-the-desk-001"]);
+    expect(report.set.map((x) => x.id)).toEqual(["at-the-desk-conversation-1-001"]);
     expect(report.set[0]!.text.split("\n")).toHaveLength(1 + 2 * MAX_LEARNER_TURNS);
-    expect(report.failed).toEqual([{ id: "at-the-desk-002", reason: "the writer did not say a line" }]);
+    expect(report.failed).toEqual([{ id: "at-the-desk-conversation-1-002", reason: "the writer did not say a line" }]);
   });
 });

@@ -139,7 +139,8 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
       const keys = def.criteria.map(criterionKey);
       return Array.from({ length: run.perConversation }, (_, n) => ({
         def,
-        id: `${def.id}-${String(n + 1).padStart(3, "0")}`,
+        // The tutor's prompt version is in the id, so that transcripts of two versions sit in one set.
+        id: `${def.id}-${run.tutor.promptVersion}-${String(n + 1).padStart(3, "0")}`,
         level,
         keys,
       }));

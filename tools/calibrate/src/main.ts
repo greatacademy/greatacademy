@@ -157,7 +157,7 @@ if (values.transcripts) {
 
 if (!values.set?.length)
   fail(
-    "usage: calibrate --set <file or folder>… with --sheet --out <sheet.jsonl>, --merge <answers.jsonl> --by <blind judge>, --tutor, or --provider <id> --model <model> --prompt <prompt version>",
+    "usage: calibrate --set <file or folder>… with --sheet --out <sheet.jsonl>, --merge <answers.jsonl> --by <blind judge>, --tutors, or --provider <id> --model <model> --prompt <prompt version>",
   );
 const sets = readSets(values.set!);
 const set = sets.flatMap((s) => s.lines.map((l) => l.gold));
