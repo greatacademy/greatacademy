@@ -142,6 +142,7 @@ describe("writeTranscripts", () => {
     );
     expect(report.set.map((x) => x.id)).toEqual(["at-the-desk-conversation-1-005"]);
     expect(report.set[0]!.text.split("\n")).toHaveLength(1 + 2 * MAX_LEARNER_TURNS);
+    expect(report.set[0]!.timeUp).toBe(true);
     expect(report.failed).toEqual([{ id: "at-the-desk-conversation-1-006", reason: "the writer did not say a line" }]);
   });
 });

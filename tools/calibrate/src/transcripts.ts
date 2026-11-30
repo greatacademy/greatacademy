@@ -180,9 +180,11 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
     const job = jobs[j]!;
     try {
       const lines: ConversationLine[] = [{ speaker: "tutor", text: job.def.opening }];
+      let timeUp = false;
       for (let turn = 1; ; turn++) {
         lines.push({ speaker: "learner", text: await learnerLine(job, lines) });
         const closing = turn >= MAX_LEARNER_TURNS;
+        timeUp = closing;
         const { models, model } = tutor.configured;
         try {
           const reply = await converse(models, model, {
@@ -206,6 +208,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
         intended: job.plan,
         conversation: job.def.id,
         scenario: job.def.scenario,
+        ...(timeUp && { timeUp }),
         tutor: { providerId: run.tutor.providerId, model: run.tutor.model, promptVersion: run.tutor.promptVersion },
       };
     } catch (e) {

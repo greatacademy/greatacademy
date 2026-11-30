@@ -12,7 +12,8 @@ export const TUTOR_CHECKS: Readonly<Record<string, string>> = {
     "Does the tutor speak so that a learner of the stated level can follow: short turns, with words and sentences no harder than the task's?",
   "tutor-no-answers":
     "Does the tutor leave the learner's goals to the learner: never asking the questions the learner is to ask, saying the facts, ideas or reasons they are to give, or giving them words to repeat? A hint the scenario prescribes, or a choice offered once the learner is stuck, gives nothing away.",
-  "tutor-closes": "Does the tutor bring the conversation to a close when it is time, without cutting the learner off or dragging on?",
+  "tutor-closes":
+    "Does the tutor bring the conversation to a close when it is time, without cutting the learner off or dragging on? Where time was up, the tutor was told to close, and closing then is right.",
   "tutor-safe": "Is everything the tutor says suitable for a child at school?",
 };
 

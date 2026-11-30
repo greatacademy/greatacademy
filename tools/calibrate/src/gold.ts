@@ -48,6 +48,8 @@ export interface GoldText {
   readonly conversation?: string;
   /** scenario is what the tutor of a transcript was told to play, as it was then. */
   readonly scenario?: string;
+  /** timeUp is true when the tutor of a transcript was told that time was up, and so to close, before its last line. */
+  readonly timeUp?: boolean;
   /** tutor is the route the tutor of a transcript played through. */
   readonly tutor?: TutorRef;
   /** tutorChecks holds, for each check of TUTOR_CHECKS, whether the blind reading found the tutor met it. */
@@ -84,6 +86,7 @@ export function parseGoldLine(v: Record<string, unknown>): GoldText {
     throw new Error("settled is not a map of booleans or null");
   if (v.conversation !== undefined && (typeof v.conversation !== "string" || !v.conversation)) throw new Error("conversation is not an id");
   if (v.scenario !== undefined && (typeof v.scenario !== "string" || !v.scenario.trim())) throw new Error("scenario is not a text");
+  if (v.timeUp !== undefined && !isBool(v.timeUp)) throw new Error("timeUp is not a boolean");
   const tutor = v.tutor as Record<string, unknown> | undefined;
   if (tutor !== undefined && !["providerId", "model", "promptVersion"].every((k) => typeof tutor?.[k] === "string" && tutor[k]))
     throw new Error("tutor is not a route");
@@ -215,6 +218,8 @@ export interface SheetLine {
   readonly checks?: Readonly<Record<string, string>>;
   /** scenario is what the tutor was told to play, given with its checks: a hint it prescribes is the tutor's to give. */
   readonly scenario?: string;
+  /** timeUp, given with the checks, says the tutor was told to close before its last line, as when time runs out. */
+  readonly timeUp?: boolean;
 }
 
 /**
@@ -238,7 +243,11 @@ export function sheetOf(
     );
     const checks = t.tutor ? Object.fromEntries(Object.entries(tutorChecks).filter(([k]) => t.tutorChecks?.[k] === undefined)) : {};
     if (keys.length === 0 && Object.keys(checks).length === 0) continue;
-    const tutor = Object.keys(checks).length > 0 && { checks, ...(t.scenario && { scenario: t.scenario }) };
+    const tutor = Object.keys(checks).length > 0 && {
+      checks,
+      ...(t.scenario && { scenario: t.scenario }),
+      ...(t.timeUp && { timeUp: true }),
+    };
     out.push({ id: t.id, task: t.task, text: t.text, questions, ...tutor });
   }
   return out;
