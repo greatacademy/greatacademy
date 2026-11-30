@@ -32,7 +32,7 @@ export const MARKETS: readonly Market[] = [
   { country: "TW", adultAge: 18, status: "open", guardianBelow: 18, languages: ["zh-TW"] },
   { country: "HK", adultAge: 18, status: "open-no-ai", guardianBelow: 18, languages: ["zh-TW"] },
   { country: "BR", adultAge: 18, status: "open", guardianBelow: 16, languages: ["pt-BR"] },
-  { country: "CN", adultAge: 18, status: "closed", guardianBelow: 14, languages: ["zh-CN"] },
+  { country: "CN", adultAge: 18, status: "open", guardianBelow: 14, languages: ["zh-CN"] },
 ];
 
 /** NOTICE_LANGUAGES are the languages the published notices exist in. */

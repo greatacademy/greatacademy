@@ -45,7 +45,7 @@ The rules of a market (guardian age, scopes, languages) are code in `libs/api/sr
 
 - **Every market starts closed to minors.** Adults are not affected.
 - **Opening needs a record:** who signed off, and when. The console also shows which required notice languages are missing, and refuses to open until they exist or the administrator records that counsel accepted the gap.
-- **Mainland China cannot be opened here.** Its rule in the code is closed, so there is no switch. Reopening it is a [separate decision and project](minors-data.md#5-mainland-china).
+- **Mainland China opens like any market,** by the owner's decision against the unresolved blocks of [minors' data §5](minors-data.md#5-mainland-china).
 - **Closing a market** stops new minors at once. Minors already studying keep their account and data, and lose access to study until it reopens, so closing is a serious act and asks for confirmation.
 
 ## 5. AI Services

@@ -14,7 +14,7 @@ This is the data protection impact assessment of Great Academy for learners unde
 | Assessed by | [name], with the help of an AI agent working in the repository |
 | Approved by | [the operator's highest authority, and the privacy officer] |
 | Covers | Accounts, consent, study, AI-judged writing (`writing`), recorded speech (`speech`), conversation (`conversation`), research recordings (`research`), billing and the admin console, for children and teens in the markets of [Minors' Data](minors-data.md) §4 |
-| Does not cover | Mainland China, closed to minors (§5 there); schools and classes, not offered to minors; adults, except as payers and guardians |
+| Does not cover | Mainland China, openable by the owner's decision but with no annex yet (§5 there); schools and classes, not offered to minors; adults, except as payers and guardians |
 | Reviewed again | Before a new scope, purpose, vendor or market; after a breach; and at least every 12 months |
 
 ## 2. What Is Processed

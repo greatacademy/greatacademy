@@ -602,7 +602,7 @@ describe("the admin console", () => {
     await expect(code(admin("parent").addAdmin({ email: "parent@example.com" }))).resolves.toBe(Code.NotFound);
   });
 
-  it("opens markets only with a sign-off and languages, and never mainland China", async () => {
+  it("opens markets only with a sign-off and languages, mainland China included", async () => {
     expect(await code(admin("root").setMarketOpen({ country: "US", open: true }))).toBe(Code.InvalidArgument);
     await admin("root").setMarketOpen({ country: "US", open: true, signedOffBy: "Counsel", signedOffOn: "2026-11-01" });
     expect(await code(admin("root").setMarketOpen({ country: "JP", open: true, signedOffBy: "Counsel", signedOffOn: "2026-11-01" }))).toBe(
@@ -615,24 +615,18 @@ describe("the admin console", () => {
       signedOffOn: "2026-11-01",
       languageGapAccepted: true,
     });
-    expect(
-      await code(
-        admin("root").setMarketOpen({
-          country: "CN",
-          open: true,
-          signedOffBy: "Counsel",
-          signedOffOn: "2026-11-01",
-          languageGapAccepted: true,
-        }),
-      ),
-    ).toBe(Code.FailedPrecondition);
+    await admin("root").setMarketOpen({ country: "CN", open: true, signedOffBy: "Owner", signedOffOn: "2026-11-29" });
     expect(await code(admin("root").setMarketOpen({ country: "FR", open: true, signedOffBy: "Counsel", signedOffOn: "2026-11-01" }))).toBe(
       Code.NotFound,
     );
     const { markets } = await admin("root").listMarkets({});
     expect(markets.find((m) => m.country === "US")?.minorsOpen).toBe(true);
-    expect(markets.find((m) => m.country === "CN")?.minorsOpen).toBe(false);
-    expect((await admin("root").listLog({ kind: "market" })).entries.map((e) => e.action)).toEqual(["market.open", "market.open"]);
+    expect(markets.find((m) => m.country === "CN")?.minorsOpen).toBe(true);
+    expect((await admin("root").listLog({ kind: "market" })).entries.map((e) => e.action)).toEqual([
+      "market.open",
+      "market.open",
+      "market.open",
+    ]);
   });
 
   it("stores keys encrypted and never returns them or logs them", async () => {

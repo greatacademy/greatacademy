@@ -61,8 +61,9 @@ describe("bands over time", () => {
 });
 
 describe("the table", () => {
-  it("keeps mainland China closed and names missing languages", () => {
-    expect(marketOf("CN")?.status).toBe("closed");
+  it("lets mainland China open and names missing languages", () => {
+    expect(marketOf("CN")?.status).toBe("open");
+    expect(missingLanguages(marketOf("CN")!)).toEqual([]);
     expect(marketOf("HK")?.status).toBe("open-no-ai");
     expect(marketOf("FR")).toBeUndefined();
     expect(missingLanguages(marketOf("JP")!)).toEqual(["ja"]);

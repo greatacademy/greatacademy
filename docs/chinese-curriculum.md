@@ -45,7 +45,7 @@ Statements of this document about the two curriculum standards were checked agai
 
 Heritage learners are named separately, which English does not need: the diagnostic finds their listening far ahead of their reading, and the graph lets them learn characters for words they already say, without the beginner's dialogues of a foreign-language course.
 
-Mainland China is closed to minors by an earlier decision ([Minors' Data](minors-data.md)), so native courses serve families abroad and adults. Hong Kong and Taiwan teach in traditional characters with their own curricula; those curricula are not followed here, and traditional characters are read in the third heritage bridge (§5.4).
+Native courses serve families abroad, adults and, since the owner allowed mainland China to open to minors ([Minors' Data](minors-data.md) §5), learners there. Hong Kong and Taiwan teach in traditional characters with their own curricula; those curricula are not followed here, and traditional characters are read in the third heritage bridge (§5.4).
 
 ## 4. What Differs from English and Mathematics
 

@@ -6,7 +6,7 @@ This document specifies how Great Academy handles what minors write and say in i
 
 **Status.** The age question, consent, guardian verification, deletion and retention are built for `basic`, and every market stays closed to minors until an administrator opens it ([Admin Console](admin.md)). An AI legal review checked it against each market's law on November 19, 2026 and its changes are applied, but no licensed lawyer has confirmed it; §13 lists what is still missing. It is the engineering position that [E0.3](english-development-plan.md#2-stage-0-preparation) takes to counsel in each market. It is not legal advice. The numbers marked *starting* are ours, not the law's.
 
-**Two markets differ from the rest.** Mainland China is closed to minors, by the owner's decision, because of legal and structural blocks (§5). Hong Kong opens without AI until a vendor that serves it is registered (§12).
+**Hong Kong differs from the rest.** It opens without AI until a vendor that serves it is registered (§12). Mainland China can be opened like the others, by the owner's decision, although the legal and structural blocks of §5 are unresolved.
 
 ## 1. Principles
 
@@ -86,7 +86,7 @@ Not checked: other US states one by one, Quebec's rules beyond consent age, each
 | Taiwan | Open | 18 | Civil Code and contested capacity; our cautious reading | Traditional Chinese notices |
 | Hong Kong | Open without AI | 18 | Bird & Bird's reading of the ordinance | Traditional Chinese notices; `writing`, `speech` with AI, `conversation` wait for a vendor (§12) |
 | Brazil | Open | 16 | Parents consent under 12 by law. 16 matches the Digital ECA's linking age and is above the law | Portuguese notices and guardian pages; a legal representative |
-| Mainland China | **Not open to minors** | 14; all under-18s protected | PIPL | §5 |
+| Mainland China | Open | 14; all under-18s protected | PIPL | The blocks of §5, at the owner's risk |
 | Anywhere else | Closed for minors | Not applicable | Not researched | A row, after research |
 
 A market not listed is closed to minors. The European Union and the United Kingdom need rows of their own before opening. Age bands are:
@@ -106,7 +106,7 @@ A market not listed is closed to minors. The European Union and the United Kingd
 
 ## 5. Mainland China
 
-**Decision: not open to minors.** The owner chose this on November 6, 2026. On what we could read, the current product and company cannot lawfully serve minors there. That needs Chinese counsel to confirm, but privacy mechanisms do not fix it.
+**Decision: openable.** On November 29, 2026 the owner replaced the decision of November 6 to keep it closed: mainland China's rule is open, and an administrator opens it in the console with a sign-off like any market. On what we could read, the current product and company may not lawfully serve minors there. The owner accepts that risk until Chinese counsel answers question 10 of §13; privacy mechanisms do not remove it.
 
 | Block | What we read |
 | :--- | :--- |
@@ -118,15 +118,15 @@ A market not listed is closed to minors. The European Union and the United Kingd
 | Data | All data of [an under-14 is sensitive and needs guardian consent](https://www.mofo.com/pdf/resources/insights/210908-chinas-personal-information-protection-law). [Sending sensitive data abroad](https://www.hankunlaw.com/portal/article/index/cid/8/id/14064.html) needs a standard contract or certification, and a security assessment from 10,000 people. The [Minors' Online Protection Regulations](https://www.gov.cn/zhengce/content/202310/content_6911288.htm) add Arts. 32, 34 to 38: no refusing basics over optional consent; access, copy, correct, delete; breach reports; approved and logged staff access; a yearly audit reported to regulators; police report if private information suggests harm |
 | AI conversation | The [2026 measures on human-like AI](https://www.lw.com/en/insights/china-introduces-rules-for-ai-companion-and-emotional-interaction-services) exclude education with no ongoing emotional interaction, so S6 must not have a companion persona; they ban virtual-intimate services for minors. A [further draft](https://www.caixinglobal.com/2026-09-21/china-seeks-to-protect-minors-with-proposed-ai-rules-102487250.html) was published in September 2026 |
 
-**Option A is in force. B and C record what reopening the question would take; none of them is a setting:**
+**The options below record the structures counsel may find lawful; none of them is a setting:**
 
 | Option | What it takes | Reach |
 | :--- | :--- | :--- |
-| **A. Do not open to minors** (adopted) | No listing in Chinese app stores, no Chinese payment, no marketing there; country "China" closes sign-up for under-18s | Chinese speakers elsewhere are served normally |
+| **A. Do not open to minors** | No listing in Chinese app stores, no Chinese payment, no marketing there; country "China" closes sign-up for under-18s | Chinese speakers elsewhere are served normally |
 | **B. Adults only** | A Chinese entity or partner, ICP, generative AI filings, a separate deployment and vendors. Under-18s stay blocked by a real age check | Adults in China |
 | **C. Licensed partner for minors** | A Chinese non-profit-qualified institution operates its own service with our content, if counsel finds a lawful form. Data stays there; we receive none | Minors, at most in non-subject content, or in provinces that approve |
 
-Hosting abroad and serving minors anyway is not an option: it leaves the rules above in place and adds cross-border transfer of sensitive data, and [regulators' reach over Chinese consumers remains](https://www.kingandwood.com/cn/en/insights/latest-thinking/china-tightens-regulation-for-online-education.html). A separate Chinese deployment would also duplicate the stack, since `markets` cannot carry a different vendor set, region, regulator reporting and retention law across the same database.
+Hosting abroad and serving minors, as we now may, leaves the rules above in place and adds cross-border transfer of sensitive data, and [regulators' reach over Chinese consumers remains](https://www.kingandwood.com/cn/en/insights/latest-thinking/china-tightens-regulation-for-online-education.html). A separate Chinese deployment would also duplicate the stack, since `markets` cannot carry a different vendor set, region, regulator reporting and retention law across the same database.
 
 **Company ownership.** Anthropic [may refuse entities majority-owned from unsupported regions](https://anthropic.com/supported-countries). Any structure with a Chinese parent must be checked against this before it is adopted.
 
@@ -299,7 +299,6 @@ These are candidates we have read about, not choices:
 | **AI writing (E3)** | `writing` consent, §8, §9, vendor register, per-market check | M |
 | **Recording (E4)** | Done: `speech` consent, §9 in code (no stored audio, words heard emptied after 30 days, with a test), the `research` form for E4.6. Left: the register entry for the speech vendor in each market, and counsel's answer to question 3 | M |
 | **Conversation (E5)** | `conversation` consent, safety review path, end-to-end test of no retention | M |
-| **Reopening mainland China** | A new decision by the owner on §5, with Chinese counsel | Separate project |
 
 Markets need not open together. The baseline is shared, so each opens when its row is met: its notices translated and counsel's sign-off given.
 
@@ -314,4 +313,4 @@ Markets need not open together. The baseline is shared, so each opens when its r
 7. Must the course itself, and not only the notices, be in the local language?
 8. What do schools need before they can be offered?
 9. Which representatives, registrations and breach deadlines apply to a company of our size, from where the legal entity is?
-10. **China:** is a self-study adaptive app "subject training"? Is any option in §5 lawful, for which ages and subjects? How do we show we are not offering services there under option A?
+10. **China:** is a self-study adaptive app "subject training"? Is serving minors there from abroad lawful, and if not, which option in §5 is, for which ages and subjects?
