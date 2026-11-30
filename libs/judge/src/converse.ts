@@ -192,10 +192,14 @@ const LEAKED_END = /\s*["\u201d]\s*,\s*["\u201c]?end["\u201d]?\s*(?::\s*(true|fa
 
 /**
  * withoutLeakedArguments removes the rest of the reply's arguments where a model wrote them into its text, as in
- * `…?","end":false}`, so that they are never spoken; an end written there counts.
+ * `…?","end":false}` or `…?",`, so that they are never spoken; an end written there counts.
  */
 export function withoutLeakedArguments(text: string): { text: string; end: boolean } {
   const m = LEAKED_END.exec(text);
-  if (!m) return { text, end: false };
-  return { text: text.slice(0, m.index).trim(), end: m[1] === "true" };
+  if (m) return { text: text.slice(0, m.index).trim(), end: m[1] === "true" };
+  // A closing quote with no opening one, with or without a comma, is the end of the string the model wrote.
+  const quotes = text.match(/"/gu)?.length ?? 0;
+  const tail = /\s*"\s*,?\s*$/u.exec(text);
+  if (tail && quotes % 2 === 1) return { text: text.slice(0, tail.index).trim(), end: false };
+  return { text, end: false };
 }

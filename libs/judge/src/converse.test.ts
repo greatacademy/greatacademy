@@ -55,6 +55,10 @@ describe("converse", () => {
     expect(withoutLeakedArguments('Stop or stay?", "end"')).toEqual({ text: "Stop or stay?", end: false });
     expect(withoutLeakedArguments('Is it "the end"?')).toEqual({ text: 'Is it "the end"?', end: false });
     expect(withoutLeakedArguments("We stop at the end.")).toEqual({ text: "We stop at the end.", end: false });
+    expect(withoutLeakedArguments('Give me one event that shows it.",')).toEqual({ text: "Give me one event that shows it.", end: false });
+    expect(withoutLeakedArguments('Why should we pay for it?"')).toEqual({ text: "Why should we pay for it?", end: false });
+    expect(withoutLeakedArguments('Say "please" first.')).toEqual({ text: 'Say "please" first.', end: false });
+    expect(withoutLeakedArguments('Here is your line: "I agree."')).toEqual({ text: 'Here is your line: "I agree."', end: false });
   });
 
   it("puts the learner's lines, redacted, in a JSON list that cannot close its fence", () => {
