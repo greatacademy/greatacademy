@@ -7,7 +7,7 @@ import { CONVERSATION_CRITERIA } from "@ga/subject-english";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { parseGoldSet } from "./gold.ts";
-import { learnerPrompt, MAX_LEARNER_TURNS, planFor, writeTranscripts } from "./transcripts.ts";
+import { learnerPrompt, learnersOf, MAX_LEARNER_TURNS, planFor, writeTranscripts } from "./transcripts.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
 const AT = new Date(Date.UTC(2026, 10, 1));
@@ -72,6 +72,18 @@ describe("learnerPrompt", () => {
     expect(built.user).toContain("Reach every goal");
     expect(built.user).toContain("The unit's words and patterns: due");
     expect(built.user).toContain("Tutor: Hello! How can I help?");
+    expect(built.system).not.toContain("Speak only");
+  });
+
+  it("plans a Chinese conversation's criteria by their role, and has the learner speak Mandarin", () => {
+    const zh = { ...desk, spoken: "zh-CN" };
+    const plan = { "zh-talk-goals@1": true, "zh-talk-responds@1": true, "zh-talk-sentences@1": false };
+    const built = learnerPrompt(zh, "a learner in HSK 4", learnersOf(zh).styles[2]!, plan, [], learnersOf(zh).speech);
+    expect(built.user).toContain("Reach every goal");
+    expect(built.user).toContain("one or two words");
+    expect(built.user).not.toContain("zh-talk");
+    expect(built.system).toContain("Speak only Mandarin, written in simplified Chinese characters");
+    expect(built.system).toContain("嗯");
   });
 });
 

@@ -2,9 +2,15 @@ import { readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 
+import { chinese } from "@ga/content-chinese";
 import { english } from "@ga/content-english";
 import { connect, providers } from "@ga/db";
-import { WRITING_CRITERIA as chineseWriting, LEVEL_WRITING_CRITERIA } from "@ga/subject-chinese";
+import { familyOf } from "@ga/judge";
+import {
+  CONVERSATION_CRITERIA as chineseConversation,
+  WRITING_CRITERIA as chineseWriting,
+  LEVEL_WRITING_CRITERIA,
+} from "@ga/subject-chinese";
 import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria } from "@ga/subject-english";
 
 import { renderJudgeReport, runJudgeCalibration } from "./calibrate.ts";
@@ -49,7 +55,10 @@ const fail = (usage: string): never => {
 
 /** CRITERIA are the criteria a gold set may be planned on, by key. */
 const CRITERIA = new Map(
-  [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA].map((c) => [`${c.id}@${c.version}`, c]),
+  [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA, ...chineseConversation].map((c) => [
+    `${c.id}@${c.version}`,
+    c,
+  ]),
 );
 
 /** readSets reads the gold sets named by --set, each a JSON Lines file or a folder of them, keeping each file's lines apart. */
@@ -120,15 +129,18 @@ if (values.transcripts) {
     fail(
       "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per <n> [--after <n>] --out <transcripts.jsonl> [--conversation <id>]… [--concurrency <n>]",
     );
-  const all = english.conversations ?? [];
+  // A tutor's prompt plays the conversations of its own subject: conversation-zh-3 plays the Chinese ones.
+  const family = familyOf(tutor[2]!);
+  const subjects = [english, chinese];
+  const all = subjects.flatMap((s) => s.conversations ?? []).filter((c) => c.tutor === family);
   const chosen = values.conversation?.length ? all.filter((c) => values.conversation!.includes(c.id)) : all;
   const unknown = (values.conversation ?? []).filter((id) => !all.some((c) => c.id === id));
   if (unknown.length) fail(`no conversation ${unknown.join(", ")}`);
   // A conversation's learner is described by the first course that offers it.
   const levels = Object.fromEntries(
     chosen.map((c) => {
-      const course = english.courses.find((x) => x.conversations?.includes(c.id));
-      return [c.id, course ? `a learner in the course "${course.title.en}"` : "a learner of English"];
+      const course = subjects.flatMap((s) => s.courses).find((x) => x.conversations?.includes(c.id));
+      return [c.id, course ? `a learner in the course "${course.title.en}"` : "a school learner"];
     }),
   );
   const { db, close } = connect(url!);

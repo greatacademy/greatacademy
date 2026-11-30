@@ -22,21 +22,31 @@ import { openModel, pool, type RouteRef, type Usage } from "./route.ts";
 /** MAX_LEARNER_TURNS is how many times the learner speaks in a written transcript before the tutor is asked to close. */
 export const MAX_LEARNER_TURNS = 8;
 
-/** MEETS tells the writer how a learner meets each shared criterion of S6 (docs/english-curriculum.md §9.3). */
+/** roleOf is what a shared criterion of a conversation asks, whatever its subject: s6-goals and zh-talk-goals are goals. */
+const roleOf = (id: string) => id.replace(/^(?:s6|zh-talk)-/u, "");
+
+/** MEETS tells the writer how a learner meets each shared criterion of S6 (docs/english-curriculum.md §9.3), by its role. */
 const MEETS: Readonly<Record<string, string>> = {
-  "s6-goals": "Reach every goal of the task before the conversation ends.",
-  "s6-responds": "Answer what the tutor asks each time before saying anything else.",
-  "s6-sentences": "Speak mostly in sentences that can be understood, even with the errors a learner of your level makes.",
-  "s6-unit-language": "Use the unit's words or patterns where they fit.",
+  goals: "Reach every goal of the task before the conversation ends.",
+  responds: "Answer what the tutor asks each time before saying anything else.",
+  sentences: "Speak mostly in sentences that can be understood, even with the errors a learner of your level makes.",
+  "unit-language": "Use the unit's words or patterns where they fit.",
 };
 
 /** MISSES tells the writer how a learner misses each shared criterion, so that the miss is the transcript's label. */
 const MISSES: Readonly<Record<string, string>> = {
-  "s6-goals": "Leave out one of the goals completely: never do it and never ask about it, even when the tutor hints at it.",
-  "s6-responds": "At least twice, when the tutor asks you something, answer a different question or talk about something else instead.",
-  "s6-sentences": "Answer almost every time with one or two words, never a whole sentence.",
-  "s6-unit-language": "Never use any of the unit's words or patterns; say the same things with other words.",
+  goals: "Leave out one of the goals completely: never do it and never ask about it, even when the tutor hints at it.",
+  responds: "At least twice, when the tutor asks you something, answer a different question or talk about something else instead.",
+  sentences: "Answer almost every time with one or two words, never a whole sentence.",
+  "unit-language": "Never use any of the unit's words or patterns; say the same things with other words.",
 };
+
+/** LearnerKind is who the writer plays in a conversation's language: the speakers it takes in turn, and how they speak. */
+export interface LearnerKind {
+  readonly styles: readonly string[];
+  /** speech says what the learner's lines are in. */
+  readonly speech: string;
+}
 
 /** STYLES are the speakers the writer plays in turn, so that a set holds learners of several kinds. */
 const STYLES = [
@@ -45,6 +55,24 @@ const STYLES = [
   "a shy learner who gives short answers and hesitates with um and uh",
   "a talkative learner who speaks quickly and repeats words when thinking",
 ] as const;
+
+/** ENGLISH_LEARNERS are school learners of English. */
+export const ENGLISH_LEARNERS: LearnerKind = { styles: STYLES, speech: "English" };
+
+/** CHINESE_LEARNERS are school learners of Chinese as a foreign language, whose speech recognition writes characters. */
+export const CHINESE_LEARNERS: LearnerKind = {
+  styles: [
+    "an English-speaking learner of Chinese, who sometimes uses the wrong measure word or word order",
+    "a Korean-speaking learner of Chinese, who sometimes leaves out 了 or 的 where they belong",
+    "a shy learner who gives short answers and hesitates with 嗯 and 那个",
+    "a talkative learner who speaks quickly, repeats words when thinking and sometimes mixes in an English word",
+  ],
+  speech:
+    "Mandarin, written in simplified Chinese characters as speech recognition writes it, with the errors a learner of your level makes",
+};
+
+/** learnersOf is who the writer plays in a conversation, by the language it is spoken in. */
+export const learnersOf = (def: ConversationDef): LearnerKind => (def.spoken?.startsWith("zh") ? CHINESE_LEARNERS : ENGLISH_LEARNERS);
 
 /** planFor is the plan of the ith transcript: none missed, then each criterion missed alone, then each pair, in turn, so that every criterion fails in more than a third. */
 export function planFor(keys: readonly string[], i: number): Record<string, boolean> {
@@ -69,15 +97,17 @@ export function learnerPrompt(
   style: string,
   plan: Readonly<Record<string, boolean>>,
   lines: readonly ConversationLine[],
+  speech = ENGLISH_LEARNERS.speech,
 ): { system: string; user: string } {
   const steps = Object.entries(plan).map(([key, met]) => {
-    const id = key.split("@")[0]!;
-    return `- ${(met ? MEETS : MISSES)[id] ?? key}`;
+    const role = roleOf(key.split("@")[0]!);
+    return `- ${(met ? MEETS : MISSES)[role] ?? key}`;
   });
   return {
     system: [
       "You play a school learner in a spoken conversation with a tutor who plays a part in a scene. The transcripts you make test a judge of learners; they are never shown to a learner.",
       `You are ${level}, and you speak like ${style}.`,
+      ...(speech === ENGLISH_LEARNERS.speech ? [] : [`Speak only ${speech}.`]),
       "Follow your plan exactly, without ever mentioning it. Speak as a learner of your level would, in one to three short sentences, as speech recognition writes speech: no stage directions, no names of speakers.",
       "Answer only by calling the say tool once.",
     ].join("\n"),
@@ -150,14 +180,15 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
     .map(({ keys, ...job }, i) => ({
       ...job,
       // Plans and speakers turn over the whole run, so that a few transcripts a conversation still miss every criterion often.
-      style: STYLES[i % STYLES.length]!,
+      style: learnersOf(job.def).styles[i % learnersOf(job.def).styles.length]!,
+      speech: learnersOf(job.def).speech,
       plan: planFor(keys, i),
     }));
   const set: (GoldText | undefined)[] = new Array(jobs.length);
   const failed: { id: string; reason: string }[] = [];
 
   const learnerLine = async (job: (typeof jobs)[number], lines: readonly ConversationLine[]): Promise<string> => {
-    const built = learnerPrompt(job.def, job.level, job.style, job.plan, lines);
+    const built = learnerPrompt(job.def, job.level, job.style, job.plan, lines, job.speech);
     const { models, model } = writer.configured;
     const message = await models.complete(
       model,
