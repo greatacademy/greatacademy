@@ -108,8 +108,11 @@ if (values.speech) {
 }
 
 if (values.transcripts) {
-  const writer = values.writer?.split("/") ?? [];
-  const tutor = values.tutor?.split("/") ?? [];
+  // A model's id may hold slashes, such as deepseek/deepseek-v4.1-flash: the provider id comes first and the prompt last.
+  const w = values.writer?.split("/") ?? [];
+  const writer = w.length >= 2 ? [w[0]!, w.slice(1).join("/")] : w;
+  const t = values.tutor?.split("/") ?? [];
+  const tutor = t.length >= 3 ? [t[0]!, t.slice(1, -1).join("/"), t.at(-1)!] : t;
   const per = Number(values.per ?? "0");
   if (!url || !secret || writer.length !== 2 || tutor.length !== 3 || [...writer, ...tutor].some((x) => !x) || !(per >= 1) || !values.out)
     fail(

@@ -8,6 +8,7 @@ import {
   conversationTask,
   converse,
   criterionKey,
+  forcedToolChoice,
   MAX_LINE_CHARS,
   type ProviderConfig,
   ReplyRejected,
@@ -158,7 +159,7 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
     const message = await models.complete(
       model,
       { systemPrompt: built.system, messages: [{ role: "user", content: built.user, timestamp: 0 }], tools: [SAY_TOOL] },
-      { temperature: 0.9, maxTokens: 300 },
+      { temperature: 0.9, maxTokens: 300, ...(forcedToolChoice(model.api) && { toolChoice: forcedToolChoice(model.api) }) },
     );
     const usage = { input: message.usage.input, output: message.usage.output };
     const call = message.content.find((b) => b.type === "toolCall" && b.name === SAY_TOOL.name);
