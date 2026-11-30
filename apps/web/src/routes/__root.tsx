@@ -12,7 +12,6 @@ import { useSession } from "../lib/auth.ts";
 import { I18nProvider } from "../lib/i18n.tsx";
 import { getLocale } from "../lib/locale.ts";
 import { shouldRetry } from "../lib/rpc.ts";
-import { sessionHint } from "../lib/session-cookie.ts";
 import { sidebarScript } from "../lib/sidebar.ts";
 import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
@@ -23,8 +22,7 @@ const descriptions = {
 };
 
 export const Route = createRootRoute({
-  // The session cookie tells the server's first render whether the sidebar is there, so that the page does not shift.
-  loader: async () => ({ locale: await getLocale(), signedIn: await sessionHint() }),
+  loader: async () => ({ locale: await getLocale() }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => ({
     meta: [
@@ -83,15 +81,17 @@ function AccessGate() {
 }
 
 function Root() {
-  const { locale, signedIn } = Route.useLoaderData();
-  const { data: session, isPending } = useSession();
+  const { locale } = Route.useLoaderData();
+  const { data: session } = useSession();
   // The landing page runs edge to edge, and / lays out its own width since it may be the landing page.
   // Matches, not the location: the location changes before the next page is ready, and would move the page still shown.
   const bare = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/" || r.routeId === "/landing") });
   const landing = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/landing") });
   // A task fills the screen: no header and no sidebar, only its own bar with the way out (docs/experience.md §3).
   const task = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/session/$sessionId") });
-  const sidebar = (isPending ? signedIn : !!session) && !landing && !task;
+  // The page leaves room for the sidebar only once it is drawn, which waits for the session: room left empty would push
+  // the page, and its "Loading…", off center.
+  const sidebar = !!session && !landing && !task;
   const [queryClient] = useState(
     () => new QueryClient({ defaultOptions: { queries: { staleTime: 10_000, retry: shouldRetry, refetchOnWindowFocus: false } } }),
   );
