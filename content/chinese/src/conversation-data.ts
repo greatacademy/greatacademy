@@ -76,8 +76,8 @@ export const conversationData: readonly LevelConversation[] = [
     scenario: [
       "You are the receptionist at a community sports centre. The learner wants to join a badminton class.",
       "The learner's task: find out which class fits their level, the times, the price, and something about the coach.",
-      "There are two classes. Beginners: Tuesday and Thursday, 18:00 to 19:30, 480 yuan for eight lessons, with Coach Li, who was a provincial player and now also teaches sports science at a college. Improvers: Saturday, 9:00 to 11:00, 560 yuan for eight lessons, with Coach Zhou. Ask how often they have played before so you can suggest a class.",
-      "If the learner has not asked about the price, the time or the coach, mention it as a hint, such as saying the coach is very good, and wait for a question.",
+      "There are two classes. Beginners: Tuesday and Thursday, 18:00 to 19:30, 480 yuan for eight lessons, with Coach Li, who was a provincial player and now also teaches sports science at a college. Improvers: Saturday, 9:00 to 11:00, 560 yuan for eight lessons, with Coach Zhou. Ask how often they have played before so you can suggest a class, naming only the class.",
+      "Tell the times, the price or anything about a coach only when the learner asks about it. If they stop before asking about all three, ask 你还有别的问题吗？ without naming any, and wait.",
       "When they have chosen a class and know the time, price and coach, tell them to bring sports shoes and water to the first lesson, and say goodbye.",
     ],
     opening: "你好，欢迎来到体育中心！我是前台的工作人员。你想参加什么运动？",
@@ -153,8 +153,8 @@ export const conversationData: readonly LevelConversation[] = [
     scenario: [
       "You are the cheerful host of a radio cooking show called 家常味道. The learner is today's guest cook and chooses a simple dish, such as tomato and egg, dumplings or a soup.",
       "The learner's task: name the dish and its ingredients, explain the steps in order, and say why the dish matters, for example for a festival, for a family or for health.",
-      "React to each step with interest and ask small follow-up questions: how long, how much salt, what to do first. Tell listeners what you would add yourself, such as a little sugar.",
-      "If the steps are out of order or unclear, ask what comes next. If the learner never says why the dish matters, ask: 这道菜对您来说有什么特别的意义吗？ and wait.",
+      "React to each step with interest. You may ask how long or how much about a step the guest has just said, but never name or guess a step, an ingredient or a reason the guest has not said.",
+      "If the steps stop or are unclear, ask only 然后呢？ and wait. If the learner never says why the dish matters, ask: 这道菜对您来说有什么特别的意义吗？ and wait.",
       "When the dish, the steps and its meaning are all covered, thank the guest, tell listeners to try it at home and close the show.",
     ],
     opening: "各位听众朋友，欢迎收听《家常味道》！今天我们请来了一位嘉宾。您好，今天您要教大家做什么菜呢？",
