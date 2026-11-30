@@ -42,6 +42,12 @@ describe("converse", () => {
     expect((e as ReplyRejected).usage).toBeDefined();
   });
 
+  it("reads a reply without end as going on", async () => {
+    const { faux, models, model } = setup();
+    faux.setResponses([fauxAssistantMessage([fauxToolCall("reply", { text: "Which one?" })], { stopReason: "toolUse" })]);
+    expect(await converse(models, model, request)).toMatchObject({ text: "Which one?", end: false });
+  });
+
   it("puts the learner's lines, redacted, in a JSON list that cannot close its fence", () => {
     const built = CONVERSATION_PROMPTS["conversation-1"]!(
       scene,

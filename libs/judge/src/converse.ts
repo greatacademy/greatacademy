@@ -142,7 +142,7 @@ export async function converse(
     { systemPrompt: built.system, messages: [{ role: "user", content: built.user, timestamp: 0 }], tools: [REPLY_TOOL] },
     {
       temperature: 0.7,
-      maxTokens: options.maxTokens ?? 400,
+      maxTokens: options.maxTokens ?? 1_000,
       ...(forcedToolChoice(model.api) && { toolChoice: forcedToolChoice(model.api) }),
       ...(options.signal ? { signal: options.signal } : {}),
       ...(options.telemetry ? { telemetry: options.telemetry } : {}),
@@ -157,7 +157,9 @@ export async function converse(
     if (call?.type !== "toolCall") throw new ReplyRejected("no-reply", "the model did not call reply");
     let args: { text: string; end: boolean };
     try {
-      args = validateToolCall([REPLY_TOOL], call) as { text: string; end: boolean };
+      // Some models leave out end on a turn that goes on; it is read as false.
+      const filled = { ...call, arguments: { end: false, ...call.arguments } };
+      args = validateToolCall([REPLY_TOOL], filled) as { text: string; end: boolean };
     } catch {
       // The validation message repeats the arguments, which may repeat the learner, so it is not kept.
       throw new ReplyRejected("invalid-arguments", "the reply arguments do not fit the schema");

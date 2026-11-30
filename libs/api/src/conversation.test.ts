@@ -1,7 +1,7 @@
 import { generateKeyPairSync, verify } from "node:crypto";
 
 import { Code, ConnectError, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
-import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall, type JsonObject } from "@earendil-works/pi-ai";
+import { createModels, fauxAssistantMessage, fauxProvider, fauxText, fauxToolCall, type JsonObject } from "@earendil-works/pi-ai";
 import { compileSubject, type SubjectDef, same, t } from "@ga/content";
 import {
   createProvider,
@@ -294,11 +294,17 @@ describe("conversations", () => {
     ];
     expect(await (await voice("turn", "POST", { ...base, lines })).json()).toEqual({ text: "Here is a book on volcanoes.", end: false });
 
+    // A turn the model fumbles is asked of it once more.
+    faux.setResponses([fauxAssistantMessage([fauxText("Sure!")]), reply("Which one would you like?")]);
+    expect(await (await voice("turn", "POST", { ...base, lines })).json()).toEqual({ text: "Which one would you like?", end: false });
+
     now += 4 * 60_000;
     faux.setResponses([reply("Good luck!")]);
     expect(await (await voice("turn", "POST", { ...base, lines })).json()).toEqual({ text: "Good luck!", end: true });
     const calls = await db.select().from(schema.aiCall);
     expect(calls.map((c) => [c.use, c.ok])).toEqual([
+      ["conversation", true],
+      ["conversation", false],
       ["conversation", true],
       ["conversation", true],
     ]);

@@ -491,7 +491,8 @@ async function tutorTurn(
     });
   const list = await providers(db);
   try {
-    for (const avoid of [undefined, "primary"] as const) {
+    // The primary is tried twice, since a model may fumble one turn, and then the backup.
+    for (const avoid of [undefined, undefined, "primary"] as const) {
       const route = await conversationRoute(db, def, row.learnerId, now, avoid, first);
       if (!route || (avoid && route.position === "primary")) continue;
       const p = list.find((x) => x.id === route.providerId);
