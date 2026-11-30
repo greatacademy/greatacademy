@@ -91,6 +91,14 @@ describe("converse", () => {
     expect(two.user).toBe(one.user);
   });
 
+  it("adds to version 3 the rules that tell only what is asked, keeping version 2 within it", () => {
+    const two = CONVERSATION_PROMPTS["conversation-2"]!(scene, lines, false).system;
+    const three = CONVERSATION_PROMPTS["conversation-3"]!(scene, lines, false).system;
+    expect(three.startsWith(two.split("\nAnswer only by")[0]!)).toBe(true);
+    expect(three).toContain("Ask for the same thing at most twice.");
+    expect(two).not.toContain("Ask for the same thing at most twice.");
+  });
+
   it("sends the learner's words with personal data replaced", async () => {
     const { faux, models, model } = setup();
     let seen = "";

@@ -69,7 +69,6 @@ const conversationIn =
     ].join("\n\n"),
   });
 
-/** CONVERSATION_PROMPTS are the conversation prompt versions by name; a route of use conversation names one, and a calibrated version's text never changes. */
 /**
  * LEAVE_THE_TASK are the rules version 2 adds: the learner's task is left to the learner, the tutor stays in its part,
  * and it closes without dragging on (docs/english-curriculum.md §9.3).
@@ -81,11 +80,24 @@ const LEAVE_THE_TASK: readonly string[] = [
   "Do not ask the same thing again and again. When the task is done or time is up, close in one turn: thank them, say goodbye and ask nothing more.",
 ];
 
+/**
+ * ONLY_WHAT_IS_ASKED are the rules version 3 adds to those of version 2: the tutor tells only what the learner asked,
+ * never invites the learner's own question, and asks for one thing at most twice before moving on.
+ */
+const ONLY_WHAT_IS_ASKED: readonly string[] = [
+  ...LEAVE_THE_TASK,
+  'Answer only what the learner asked. Do not tell them what the task has them find out before they ask, and never say what they could ask, as in "Would you like to know…" or "Ask me…".',
+  "Ask for the same thing at most twice. If the learner still does not give it, go on to the next part of the task in your part, or close if nothing is left.",
+];
+
+/** CONVERSATION_PROMPTS are the conversation prompt versions by name; a route of use conversation names one, and a calibrated version's text never changes. */
 export const CONVERSATION_PROMPTS: Readonly<Record<string, ConversePromptBuilder>> = {
   "conversation-1": conversationIn("English", "plain spoken English"),
   "conversation-zh-1": conversationIn("Chinese", "plain spoken Mandarin, written in simplified Chinese characters"),
   "conversation-2": conversationIn("English", "plain spoken English", LEAVE_THE_TASK),
   "conversation-zh-2": conversationIn("Chinese", "plain spoken Mandarin, written in simplified Chinese characters", LEAVE_THE_TASK),
+  "conversation-3": conversationIn("English", "plain spoken English", ONLY_WHAT_IS_ASKED),
+  "conversation-zh-3": conversationIn("Chinese", "plain spoken Mandarin, written in simplified Chinese characters", ONLY_WHAT_IS_ASKED),
 };
 
 /** REPLY_TOOL is the one tool the tutor answers with: its next line and whether the conversation ends. */
