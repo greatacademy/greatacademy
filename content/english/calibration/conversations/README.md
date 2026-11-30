@@ -8,11 +8,10 @@ Each line carries `id`, `task`, `text`, `intended`, `conversation`, `scenario`, 
 
 ## Size and Blind Reading
 
-The set holds 1,264 transcripts of the 154 judged conversations: 304 played with `conversation-1`, 638 with `conversation-2` and 322 with `conversation-3`, all on the same model. Every line was read blind by Claude for the learner's criteria; 3,427 labels are gold, 307 disagreements were settled and 363, from the last two runs, are still to settle, so the judge cannot be calibrated again on this set until they are.
+The set holds 1,275 transcripts of the 154 judged conversations: 304 played with `conversation-1`, 638 with `conversation-2` and 333 with `conversation-3`, all on the same model. Every line was read blind by Claude for the learner's criteria; 3,461 labels are gold, 307 disagreements were settled and 366, from the last runs, are still to settle, so the judge cannot be calibrated again on this set until they are.
 
-The tutor checks were read with the scenario shown, on the 647 transcripts played under the scenarios as now written. `conversation-3` passed: giving away no answer held in 86% (lower bound 81%, bar 80%) and every other check in at least 99%, so it serves 151 of the 154 conversations.
+The tutor checks were read with the scenario shown, on the 646 transcripts played under the scenarios as now written. `conversation-3` passed: giving away no answer held in 87% (lower bound 83%, bar 80%) and every other check in at least 99%, so it serves all 154 conversations. Three scenarios, `choosing-a-pet`, `museum-fossil-hall` and `toy-car-ramp-test`, were rewritten after the tutor gave answers away in both of their transcripts, and played again.
 
 ## What Is Left
 
-- Settle the 363 open learner labels.
-- Play more transcripts of the three conversations the tutor does not yet serve.
+- Settle the 366 open learner labels.

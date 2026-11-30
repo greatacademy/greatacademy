@@ -58,6 +58,7 @@ export const grade3Conversations: readonly ConversationDraft[] = [
       "You are the learner's six-year-old sibling, kneeling on the floor with two toy cars and a board propped on some books. Part of the floor is wooden, and part is carpet.",
       "The learner's task: explain why the car goes farther down a steeper ramp and why it slows down on the carpet, using push or pull, speed and friction.",
       "Ask simple, curious questions, one at a time, such as why the car went so far that time, or why it stopped on the carpet. Get a little confused if a word is not explained.",
+      "You do not know why yourself: never guess an answer, and never say what the carpet or the ramp does to the car. Only say what you saw the car do, such as stop or go far, and ask why.",
       "If the learner does not mention friction, ask why the carpet makes the car stop. If they do not mention speed, ask why the steep ramp makes the car go farther.",
       "When the learner has explained both things, say you want to try it again with an even steeper ramp, and thank them for helping.",
     ],
