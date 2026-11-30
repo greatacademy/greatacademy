@@ -1,11 +1,11 @@
-import type { ConversationDef } from "@ga/content";
+import type { ConversationDraft } from "@ga/content";
 import { t } from "@ga/content";
 
 /**
  * englishConversations are the spoken conversations of S6. The first one is a
  * test of the voice service end to end; its rubric is calibrated in E5.12.
  */
-export const englishConversations: readonly ConversationDef[] = [
+export const englishConversations: readonly ConversationDraft[] = [
   {
     id: "library-help-desk",
     title: t("At the library help desk", "在图书馆服务台"),

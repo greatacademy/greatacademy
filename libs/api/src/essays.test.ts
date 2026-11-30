@@ -14,8 +14,14 @@ import { localGateway, Registry } from "./registry.ts";
 import { encryptSecret } from "./secrets.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
-const thesis = { id: "has-thesis", version: "1", question: "Does the essay state a thesis?", quoteWhenMet: true };
-const counter = { id: "answers-counterclaim", version: "1", question: "Does the essay answer a counterclaim?", quoteWhenMet: true };
+const thesis = { id: "has-thesis", version: "1", question: "Does the essay state a thesis?", quoteWhenMet: true, judge: "writing" };
+const counter = {
+  id: "answers-counterclaim",
+  version: "1",
+  question: "Does the essay answer a counterclaim?",
+  quoteWhenMet: true,
+  judge: "writing",
+};
 
 const basics: TopicDef = {
   id: "basics",
@@ -139,7 +145,7 @@ async function addRoutes(): Promise<void> {
     });
     await setRoute(db, {
       use: "judgment",
-      target: c,
+      target: "writing",
       position: "primary",
       providerId,
       model: "m1",

@@ -232,8 +232,8 @@ A conversation is judged once it ends, on its transcript, heard by a recognizer 
 
 - **Grammar as understanding.** An error counts only where it stops a line from being understood, as an accent does (§9.2); the errors themselves are taught and judged by S4 and the writing topics.
 - **Result.** The share of criteria met is the repetition's result in [0, 1]. The conversation is done when all are met; otherwise it comes back like any task.
-- **Built.** `CONVERSATION_CRITERIA` in `libs/subject-english` holds the four criteria, and `content/english/src/judging.ts` gives every conversation its goals (the scenario's line on the learner's task, or goals of its own) and the criteria; `s6-unit-language` is judged only where a conversation names its unit's words. When the voice service writes the result, the API server judges the transcript it was sent, in memory and after answering, so that a child's lines are judged without being kept: each criterion alone, by its route of use `judgment` on prompt `transcript-1` under the conversation scope, the primary and then the backup. The share met, and which were met, are kept with the result; the notes, quotations and feedback only with the transcript, and they are deleted with it. Until a route passes calibration no conversation is judged, and the result enters no schedule yet (E4.12).
-- **The tutor is checked apart.** The calibration of a route of use `conversation`, named by the conversation's id, checks the tutor, not the learner: that it keeps to its part and to the learner's level, gives away no answer and ends in time, judged by the reference models below on conversations played against simulated learners.
+- **Built.** `CONVERSATION_CRITERIA` in `libs/subject-english` holds the four criteria, and `content/english/src/judging.ts` gives every conversation its goals (the scenario's line on the learner's task, or goals of its own) and the criteria; `s6-unit-language` is judged only where a conversation names its unit's words. When the voice service writes the result, the API server judges the transcript it was sent, in memory and after answering, so that a child's lines are judged without being kept: each criterion alone, by the route of its judge, `transcript`, of use `judgment`, under the conversation scope, the primary and then the backup. The share met, and which were met, are kept with the result; the notes, quotations and feedback only with the transcript, and they are deleted with it. Until a route passes calibration no conversation is judged, and the result enters no schedule yet (E4.12).
+- **The tutor is checked apart.** A route of use `conversation` serves the tutor `conversation`, and is calibrated on each conversation by its id; it plays only those that passed. The calibration checks the tutor, not the learner: that it keeps to its part and to the learner's level, gives away no answer and ends in time, judged by the reference models below on conversations played against simulated learners.
 
 **Calibration by models, not people.** Neither learners' recordings nor people's ratings are needed:
 
@@ -353,14 +353,14 @@ A model answers by calling a `respond` tool whose schema holds the criteria and 
 **What the administrator sets:**
 
 - **Providers:** a named vendor from pi-ai's catalog, or an API and base URL given by hand, with the API key. Keys are encrypted with a key held in the API server's Secret (`AI_KEYS_SECRET`) and can be replaced but never read back.
-- **Routes:** for each use, the model and a backup: per criterion for judgment and per conversation for S6, with a prompt version, and per language for speech-to-text, text-to-speech and pronunciation scoring.
+- **Routes:** for each use, the model and a backup: per judge for judgment (one for writing, one for transcripts) and per tutor for S6, with a prompt version of it, and per language for speech-to-text, text-to-speech and pronunciation scoring. A route is calibrated on each criterion or conversation by itself.
 - **The vendor register** of [Minors' Data](minors-data.md#12-vendors): for each provider, the markets it serves, its terms for minors, its retention, and the date checked.
 
 Only platform administrators can reach the console, and every change is logged with who made it and when.
 
 **What the administrator cannot override.** The server checks these whenever a route is saved and whenever it is used:
 
-- A route is live only if a passing calibration exists for that exact criterion, model and prompt version.
+- A route serves a criterion or conversation only if its newest calibration of that exact model and prompt version passed, and is live only once one has.
 - A minor's data reaches a provider only under the conditions of [Minors' Data](minors-data.md#12-vendors). If no route qualifies, the feature is off for that learner, and the course continues without it.
 
 **Changing the model changes the judge.** Each combination of criterion, model and prompt version is calibrated by itself (§8.3) and recorded in the event. When a provider fails, a judgment retries later or moves to a backup model calibrated for that criterion, never to any other.

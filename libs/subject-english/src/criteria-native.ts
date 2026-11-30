@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** NATIVE_CRITERIA are the criteria of the writing topics added for the native courses by grade band, with starting questions to be calibrated. */
-export const NATIVE_CRITERIA: readonly CriterionSpec[] = [
+export const NATIVE_CRITERIA: readonly CriterionDraft[] = [
   // Grades 3 to 5: a story.
   {
     id: "g35-narrative-situation",

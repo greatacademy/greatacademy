@@ -19,6 +19,7 @@ const desk: ConversationDef = {
   task: t("Ask for a book and when it is due.", "借一本书，问清楚什么时候还。"),
   scenario: "You are a librarian.",
   opening: "Hello! How can I help?",
+  tutor: "conversation",
   minutes: 3,
   goals: ["Ask for a book.", "Find out when it is due."],
   language: ["due"],

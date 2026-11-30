@@ -55,6 +55,7 @@ export const chineseConversations: readonly ConversationDef[] = conversationData
   scenario: [...levelPreamble(c.level), ...c.scenario].join("\n"),
   opening: c.opening,
   spoken: "zh-CN",
+  tutor: "conversation-zh",
   minutes: 5,
 }));
 

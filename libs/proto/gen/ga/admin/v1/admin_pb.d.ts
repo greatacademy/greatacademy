@@ -487,53 +487,50 @@ export declare type ListRouteChoicesRequest = Message<"ga.admin.v1.ListRouteChoi
 export declare const ListRouteChoicesRequestSchema: GenMessage<ListRouteChoicesRequest>;
 
 /**
- * Criterion is a criterion a judgment route can serve.
+ * Family is a judge a judgment route serves, or a tutor a conversation route serves: a family of prompts.
  *
- * @generated from message ga.admin.v1.Criterion
+ * @generated from message ga.admin.v1.Family
  */
-export declare type Criterion = Message<"ga.admin.v1.Criterion"> & {
+export declare type Family = Message<"ga.admin.v1.Family"> & {
   /**
-   * key is its id and version, such as w4-topic-sentence@1.
+   * use is "judgment" or "conversation".
    *
-   * @generated from field: string key = 1;
+   * @generated from field: string use = 1;
    */
-  key: string;
+  use: string;
 
   /**
-   * @generated from field: string subject_id = 2;
+   * id names it, such as writing or conversation-zh.
+   *
+   * @generated from field: string id = 2;
    */
-  subjectId: string;
+  id: string;
 
   /**
-   * question is what the judge asks of the text, in English.
+   * prompt_versions are its versions, such as writing-1, the newest last.
    *
-   * @generated from field: string question = 3;
+   * @generated from field: repeated string prompt_versions = 3;
    */
-  question: string;
+  promptVersions: string[];
+
+  /**
+   * items is how many criteria it judges, or conversations it plays, in the subjects served.
+   *
+   * @generated from field: int32 items = 4;
+   */
+  items: number;
 };
 
 /**
- * Describes the message ga.admin.v1.Criterion.
- * Use `create(CriterionSchema)` to create a new message.
+ * Describes the message ga.admin.v1.Family.
+ * Use `create(FamilySchema)` to create a new message.
  */
-export declare const CriterionSchema: GenMessage<Criterion>;
+export declare const FamilySchema: GenMessage<Family>;
 
 /**
  * @generated from message ga.admin.v1.ListRouteChoicesResponse
  */
 export declare type ListRouteChoicesResponse = Message<"ga.admin.v1.ListRouteChoicesResponse"> & {
-  /**
-   * @generated from field: repeated ga.admin.v1.Criterion criteria = 1;
-   */
-  criteria: Criterion[];
-
-  /**
-   * prompt_versions are the prompts a judgment or conversation route can use.
-   *
-   * @generated from field: repeated string prompt_versions = 2;
-   */
-  promptVersions: string[];
-
   /**
    * languages are the language tags a speech route can serve, such as en-US.
    *
@@ -542,11 +539,11 @@ export declare type ListRouteChoicesResponse = Message<"ga.admin.v1.ListRouteCho
   languages: string[];
 
   /**
-   * conversations are the ids of the conversations a conversation route can serve.
+   * families are the judges and tutors a text route can serve.
    *
-   * @generated from field: repeated string conversations = 4;
+   * @generated from field: repeated ga.admin.v1.Family families = 5;
    */
-  conversations: string[];
+  families: Family[];
 };
 
 /**
@@ -757,9 +754,9 @@ export declare const ListRoutesRequestSchema: GenMessage<ListRoutesRequest>;
  */
 export declare type Route = Message<"ga.admin.v1.Route"> & {
   /**
-   * target is what the route serves within its use: a criterion key such as
-   * w4-topic-sentence@1 for judgment, a conversation's id, or a language such
-   * as en for speech.
+   * target is what the route serves within its use: a judge such as writing
+   * for judgment, a tutor such as conversation for conversations, or a
+   * language such as en for speech.
    *
    * @generated from field: string target = 1;
    */
@@ -793,7 +790,8 @@ export declare type Route = Message<"ga.admin.v1.Route"> & {
   live: boolean;
 
   /**
-   * calibrated says whether a passing calibration exists; it is read-only.
+   * calibrated says whether a passing calibration exists: for a judge's or a
+   * tutor's route, of at least one of its items; it is read-only.
    *
    * @generated from field: bool calibrated = 7;
    */
@@ -826,6 +824,22 @@ export declare type Route = Message<"ga.admin.v1.Route"> & {
    * @generated from field: string voice = 11;
    */
   voice: string;
+
+  /**
+   * items is how many criteria or conversations a judge's or tutor's route
+   * covers in the subjects served, and zero for speech; it is read-only.
+   *
+   * @generated from field: int32 items = 12;
+   */
+  items: number;
+
+  /**
+   * uncalibrated are those of its items that have not passed a calibration on
+   * this route, so it does not serve them; it is read-only.
+   *
+   * @generated from field: repeated string uncalibrated = 13;
+   */
+  uncalibrated: string[];
 };
 
 /**

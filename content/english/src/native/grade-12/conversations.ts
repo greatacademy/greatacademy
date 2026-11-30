@@ -1,10 +1,10 @@
 // Grade 12: the spoken conversations new to the course, one closing each new unit. They wait for the voice service;
 // until it is configured, a course lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDef => ({
+const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDraft => ({
   id,
   title,
   task,
@@ -14,7 +14,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations12 are the conversations new to grade 12, in the order of the units they close. */
-export const conversations12: readonly ConversationDef[] = [
+export const conversations12: readonly ConversationDraft[] = [
   conversation(
     "reporting-wrongdoing",
     t("Should you report it?", "该不该举报？"),

@@ -1,14 +1,14 @@
-import type { CriterionSpec } from "@ga/content";
+import { type CriterionDraft, type CriterionSpec, judgedBy } from "@ga/content";
 
 import { LEVEL_CRITERIA_A } from "./criteria-levels-a.ts";
 import { LEVEL_CRITERIA_B } from "./criteria-levels-b.ts";
 
 /**
- * WRITING_CRITERIA are the criteria of the judged writing of native grades 1 to 11, the essay of the Gaokao, its short answers on modern texts and its judged use of language (docs/chinese-curriculum.md §11 and §18.9): the
+ * NATIVE_CRITERIA are the criteria of the judged writing of native grades 1 to 11, the essay of the Gaokao, its short answers on modern texts and its judged use of language (docs/chinese-curriculum.md §11 and §18.9): the
  * first written sentences of grades 1 and 2, W4 paragraphs and W5 compositions, with starting questions to be calibrated against texts scored by teachers of Chinese.
  * Their questions are in English, as the core asks; the texts they are asked of are in Chinese.
  */
-export const WRITING_CRITERIA: readonly CriterionSpec[] = [
+const NATIVE_CRITERIA: readonly CriterionDraft[] = [
   // Grade 1: writing what one wants to say.
   {
     id: "zh1-say-self",
@@ -1175,6 +1175,10 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = [
     question: "Does the rewriting read as correct, natural Chinese, without faults of grammar, word order or wording?",
     quoteWhenMet: false,
   },
+];
+
+/** HSK_CRITERIA are the criteria of the new HSK's writing paper, written by learners of Chinese as a foreign language. */
+const HSK_CRITERIA: readonly CriterionDraft[] = [
   // The tasks of the new HSK's writing paper that the levels' paragraph writing lacks.
   {
     id: "hsk-word-use",
@@ -1300,8 +1304,17 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = [
   },
 ];
 
+/**
+ * WRITING_CRITERIA are the criteria of the native grades and the Gaokao, judged as native writing (writing-zh), and those of
+ * the HSK's writing paper, judged as a foreign learner's (writing-zh-l2).
+ */
+export const WRITING_CRITERIA: readonly CriterionSpec[] = [
+  ...judgedBy("writing-zh", NATIVE_CRITERIA),
+  ...judgedBy("writing-zh-l2", HSK_CRITERIA),
+];
+
 /** LEVEL_WRITING_CRITERIA are the criteria of the paragraph writing of foreign-language levels 2 to 9. */
-export const LEVEL_WRITING_CRITERIA: readonly CriterionSpec[] = [...LEVEL_CRITERIA_A, ...LEVEL_CRITERIA_B];
+export const LEVEL_WRITING_CRITERIA: readonly CriterionSpec[] = judgedBy("writing-zh-l2", [...LEVEL_CRITERIA_A, ...LEVEL_CRITERIA_B]);
 
 /** criterionById finds a criterion of WRITING_CRITERIA or LEVEL_WRITING_CRITERIA, or undefined. */
 export function criterionById(id: string): CriterionSpec | undefined {

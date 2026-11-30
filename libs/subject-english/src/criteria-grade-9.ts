@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** GRADE_9_CRITERIA are the criteria new to the writing topics of the grade 9 course, with starting questions to be calibrated. */
-export const GRADE_9_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_9_CRITERIA: readonly CriterionDraft[] = [
   // A hero's trial.
   {
     id: "g9-trial-stakes",

@@ -1,7 +1,7 @@
 // A pack is what one directory of English content contributes to the subject, so that several authors can each
 // work in a directory of their own while the subject gathers them in `packs.ts`.
 
-import type { ConversationDef, CourseDef, LexiconEntry, ReadingUnitDef, TopicDef } from "@ga/content";
+import type { ConversationDraft, CourseDef, LexiconEntry, ReadingUnitDef, TopicDef } from "@ga/content";
 
 /** Strand is the id of one of the strands English declares in `index.ts`. */
 export type Strand = "vocabulary" | "grammar" | "listening" | "speaking" | "reading" | "writing";
@@ -17,7 +17,7 @@ export interface Pack {
   readonly topics: readonly TopicDef[];
   readonly courses: readonly CourseDef[];
   readonly reading: readonly ReadingUnitDef[];
-  readonly conversations: readonly ConversationDef[];
+  readonly conversations: readonly ConversationDraft[];
   /** lexicon are the words its passages use that no other pack's lexicon lists. */
   readonly lexicon: readonly LexiconEntry[];
   /**

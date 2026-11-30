@@ -74,8 +74,8 @@ const routeKey = (r: QualifiedRoute) => `${r.providerId}|${r.model}|${r.promptVe
 
 /**
  * runJudgment tries once to judge a pending judgment, if it is due: it finds a
- * qualifying route for each criterion, named by its key (id@version) as routes
- * and calibrations name it, calls the model of each route once for
+ * qualifying route for each criterion, a route of the criterion's judge on which
+ * its key (id@version) passed a calibration, calls the model of each route once for
  * the criteria it holds, and stores the checked verdict. A failure waits and is
  * tried again, on the backup after the first two tries, until limitMs (JUDGE_LIMIT_MS)
  * has passed or MAX_TRIES were made. Every call is recorded with its cost at
@@ -118,8 +118,8 @@ export async function runJudgment(
     const groups = new Map<string, { route: QualifiedRoute; criteria: CriterionSpec[] }>();
     for (const criterion of criteria) {
       const route =
-        (await qualifyingRoute(db, criterionKey(criterion), row.learnerId, "writing", now, avoid, false)) ??
-        (avoid && (await qualifyingRoute(db, criterionKey(criterion), row.learnerId, "writing", now, undefined, false)));
+        (await qualifyingRoute(db, criterion.judge, criterionKey(criterion), row.learnerId, "writing", now, avoid, false)) ??
+        (avoid && (await qualifyingRoute(db, criterion.judge, criterionKey(criterion), row.learnerId, "writing", now, undefined, false)));
       if (!route) return await fail("no-route");
       const key = routeKey(route);
       const group = groups.get(key) ?? { route, criteria: [] };
@@ -238,8 +238,9 @@ export async function forLearner(db: Db, c: CourseEntry, learnerId: string, now:
   const routed = new Map<string, boolean>();
   for (const id of judged) {
     for (const criterion of c.subject.topics.get(id)!.criteria!) {
-      const key = criterionKey(criterion);
-      if (!routed.has(key)) routed.set(key, (await qualifyingRoute(db, key, learnerId, "writing", now)) !== undefined);
+      const key = `${criterion.judge}/${criterionKey(criterion)}`;
+      if (!routed.has(key))
+        routed.set(key, (await qualifyingRoute(db, criterion.judge, criterionKey(criterion), learnerId, "writing", now)) !== undefined);
       if (!routed.get(key)) off.add(id);
     }
   }

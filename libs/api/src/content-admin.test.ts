@@ -1,6 +1,6 @@
 import { Code, createClient, createRouterTransport, type Interceptor } from "@connectrpc/connect";
 import { compileSubject, generateProblem, type SubjectDef, same, type TopicDef, t } from "@ga/content";
-import { type Db, grantAdmin, schema } from "@ga/db";
+import { type Db, grantAdmin, recordCalibration, schema } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
 import { AdminService } from "@ga/proto/admin/v1/admin_pb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -46,7 +46,10 @@ const def: SubjectDef = {
     topic("first"),
     topic("second", ["first"]),
     topic("essay", ["second"], {
-      criteria: [{ id: "point", version: "1", question: "Does it state a point?", quoteWhenMet: true }],
+      criteria: [
+        { id: "point", version: "1", question: "Does it state a point?", quoteWhenMet: true, judge: "writing" },
+        { id: "detail", version: "1", question: "Does it give a detail?", quoteWhenMet: true, judge: "writing" },
+      ],
       knowledgePoints: [
         {
           id: "write",
@@ -58,7 +61,7 @@ const def: SubjectDef = {
               checker: "writing",
               expected: { minWords: 3, maxChars: 200 },
               input: { kind: "writing", minWords: 3, maxChars: 200 },
-              judged: { criteria: ["point"] },
+              judged: { criteria: ["point", "detail"] },
             },
             solution: same("Cats are easy pets."),
             canonical: "Cats are easy pets.",
@@ -112,6 +115,28 @@ const client = (userId: string) => {
     ),
   );
 };
+
+describe("routes by judge", () => {
+  it("counts a judge's criteria and shows which its route has not calibrated", async () => {
+    const admin = client("admin");
+    const choices = await admin.listRouteChoices({});
+    expect(choices.families.find((f) => f.id === "writing")?.items).toBe(2);
+    expect(choices.families.find((f) => f.id === "transcript")?.items).toBe(0);
+    const { id } = await admin.saveProvider({ provider: { name: "Vendor", api: "openai-completions", enabled: true } });
+    const route = { use: "judgment", target: "writing", position: "primary", providerId: id, model: "m1", promptVersion: "writing-1" };
+    await admin.saveRoute({ route });
+    expect((await admin.listRoutes({})).routes[0]).toMatchObject({ items: 2, uncalibrated: ["detail@1", "point@1"], calibrated: false });
+    const at = new Date(0);
+    const calibration = { providerId: id, model: "m1", promptVersion: "writing-1", kappa: 0.8, humanKappa: 0.8, at };
+    await recordCalibration(db, { ...calibration, criterion: "point@1", passed: true });
+    await recordCalibration(db, { ...calibration, criterion: "detail@1", passed: false });
+    expect((await admin.listRoutes({})).routes[0]).toMatchObject({ items: 2, uncalibrated: ["detail@1"], calibrated: true });
+    expect((await admin.saveRoute({ route: { ...route, live: true } })).live).toBe(true);
+    // A newer failing run takes a criterion off the route.
+    await recordCalibration(db, { ...calibration, criterion: "point@1", passed: false, at: new Date(1) });
+    expect((await admin.listRoutes({})).routes[0]).toMatchObject({ uncalibrated: ["detail@1", "point@1"], calibrated: false });
+  });
+});
 
 describe("content in the admin console", () => {
   it("shows a whole course, with the foundations it relies on", async () => {

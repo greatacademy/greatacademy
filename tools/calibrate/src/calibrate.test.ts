@@ -1,15 +1,21 @@
 import { createModels, fauxAssistantMessage, fauxProvider, fauxToolCall, type JsonObject } from "@earendil-works/pi-ai";
 import { encryptSecret } from "@ga/api";
-import { createProvider, type Db, schema, setPrice } from "@ga/db";
+import { createProvider, type Db, recordCalibration, schema, setPrice } from "@ga/db";
 import { createTestDb } from "@ga/db/testing";
 import { INJECTION_PROBES, type InjectionProbe } from "@ga/judge";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import type { ScoredText } from "./agreement.ts";
-import { renderReport, runCalibration } from "./calibrate.ts";
+import { criteriaToRun, renderReport, renderRouteReport, runCalibration, runRouteCalibration } from "./calibrate.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
-const criterion = { id: "states-point", version: "1", question: "Does the paragraph state its point first?", quoteWhenMet: false };
+const criterion = {
+  id: "states-point",
+  version: "1",
+  question: "Does the paragraph state its point first?",
+  quoteWhenMet: false,
+  judge: "writing",
+};
 const AT = new Date(Date.UTC(2026, 10, 1));
 
 const respond = (met: boolean) =>
@@ -136,5 +142,72 @@ describe("runCalibration", () => {
 
   it("refuses a set with no text scored on the criterion", async () => {
     await expect(run([{ ...text("a", [true, true]), scores: {} }], 1)).rejects.toThrow("no text of the set is scored on states-point@1");
+  });
+});
+
+describe("runRouteCalibration", () => {
+  const other = { ...criterion, id: "other", question: "Is it other?" };
+  const transcript = { ...criterion, id: "goals", judge: "transcript" };
+  const routeRun = (set: ScoredText[], again = false) =>
+    runRouteCalibration(
+      db,
+      {
+        criteria: [criterion, other, transcript],
+        providerId,
+        model: "m1",
+        promptVersion: "writing-1",
+        set,
+        aiKeysSecret: SECRET,
+        concurrency: 1,
+        minTexts: 2,
+        probes: [],
+        again,
+        connect: () => {
+          const models = createModels();
+          models.setProvider(faux.provider);
+          return { models, model: faux.getModel(), gateway: false };
+        },
+      },
+      AT,
+    );
+
+  it("takes the criteria of the prompt's judge that the set scores, less those passed on the route", () => {
+    const set = [text("a", [true, true])];
+    expect(criteriaToRun(set, [criterion, other, transcript], "writing", new Set()).run.map((c) => c.id)).toEqual([
+      "states-point",
+      "other",
+    ]);
+    expect(criteriaToRun(set, [criterion, other, transcript], "writing", new Set(["other@1"]))).toMatchObject({
+      run: [criterion],
+      passedBefore: ["other@1"],
+    });
+    expect(criteriaToRun(set, [criterion, other, transcript], "transcript", new Set()).run).toEqual([]);
+  });
+
+  it("calibrates every criterion of the judge in one run, and leaves out those that passed before", async () => {
+    await recordCalibration(db, {
+      criterion: "other@1",
+      providerId,
+      model: "m1",
+      promptVersion: "writing-1",
+      kappa: 1,
+      humanKappa: 1,
+      passed: true,
+      at: AT,
+    });
+    faux.setResponses([respond(true), respond(false)]);
+    const report = await routeRun([text("a", [true, true]), text("b", [false, false])]);
+    expect(report.reports.map((r) => [r.key, r.passed])).toEqual([["states-point@1", true]]);
+    expect(report.passedBefore).toEqual(["other@1"]);
+    const rendered = renderRouteReport(report, { providerName: "Vendor", model: "m1", promptVersion: "writing-1" });
+    expect(rendered).toContain("# Calibration of writing");
+    expect(rendered).toContain("Passed 1 of the 1 criteria run; 1 had passed before");
+    expect(rendered).toContain("## Calibration of states-point@1");
+  });
+
+  it("refuses a criterion of another judge", async () => {
+    await expect(
+      runCalibration(db, { criterion: transcript, providerId, model: "m1", promptVersion: "writing-1", set: [], aiKeysSecret: SECRET }, AT),
+    ).rejects.toThrow("answered by the judge transcript");
   });
 });

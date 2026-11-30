@@ -219,8 +219,15 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
         own.add(c.id);
         if (!/^[a-z0-9.-]{1,16}$/.test(c.version)) error(cPath, "version must be a short token");
         if (!c.question.trim().endsWith("?")) error(cPath, "the question must be a yes-or-no question");
+        if (!idPattern.test(c.judge)) error(cPath, "judge must be kebab case");
         const before = criteria.get(c.id);
-        if (before && (before.version !== c.version || before.question !== c.question || before.quoteWhenMet !== c.quoteWhenMet))
+        if (
+          before &&
+          (before.version !== c.version ||
+            before.question !== c.question ||
+            before.quoteWhenMet !== c.quoteWhenMet ||
+            before.judge !== c.judge)
+        )
           error(cPath, "a criterion shared by topics must be the same in each; change its id or version");
         criteria.set(c.id, c);
       }
@@ -373,6 +380,7 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
     if (conversations.has(c.id)) error(path, "duplicate conversation id");
     if (c.spoken !== undefined && !/^[a-z]{2}(-[A-Z]{2})?$/.test(c.spoken)) error(path, "spoken must be a language tag such as en-US");
     conversations.add(c.id);
+    if (!idPattern.test(c.tutor)) error(path, "tutor must be kebab case");
     text(`${path} › title`, c.title);
     text(`${path} › task`, c.task);
     if (c.scenario.trim() === "") error(path, "a conversation needs a scenario");
@@ -390,8 +398,15 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
         own.add(x.id);
         if (!/^[a-z0-9.-]{1,16}$/.test(x.version)) error(cPath, "version must be a short token");
         if (!x.question.trim().endsWith("?")) error(cPath, "the question must be a yes-or-no question");
+        if (!idPattern.test(x.judge)) error(cPath, "judge must be kebab case");
         const before = criteria.get(x.id);
-        if (before && (before.version !== x.version || before.question !== x.question || before.quoteWhenMet !== x.quoteWhenMet))
+        if (
+          before &&
+          (before.version !== x.version ||
+            before.question !== x.question ||
+            before.quoteWhenMet !== x.quoteWhenMet ||
+            before.judge !== x.judge)
+        )
           error(cPath, "a criterion shared by topics or conversations must be the same in each; change its id or version");
         criteria.set(x.id, x);
       }

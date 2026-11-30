@@ -493,7 +493,7 @@ describe("passages", () => {
 });
 
 describe("judged topics", () => {
-  const criterion = { id: "states-point", version: "1", question: "Does the text state its point?", quoteWhenMet: true };
+  const criterion = { id: "states-point", version: "1", question: "Does the text state its point?", quoteWhenMet: true, judge: "writing" };
   const writing = (n: number, criteria: readonly string[] = ["states-point"]): Problem => ({
     prompt: t(`Write ${n} words about pets.`, `用英语写 ${n} 个词谈宠物。`),
     answer: {
@@ -577,6 +577,7 @@ describe("conversations", () => {
     task: t("Ask for a book.", "借一本书。"),
     scenario: "You are a librarian.",
     opening: "Hello!",
+    tutor: "conversation",
     minutes: 3,
   };
   const withConversations = (conversations: SubjectDef["conversations"], offered: string[]) => ({
@@ -586,12 +587,14 @@ describe("conversations", () => {
 
   it("compiles a course that offers a conversation, and carries it in the manifest", () => {
     const s = compileSubject(withConversations([conversation], ["at-the-desk"]));
-    expect(subjectListing(subjectManifest(s)).conversations).toEqual([{ id: "at-the-desk", title: conversation.title }]);
+    expect(subjectListing(subjectManifest(s)).conversations).toEqual([
+      { id: "at-the-desk", title: conversation.title, tutor: "conversation" },
+    ]);
     expect(readManifest(subjectManifest(s)).conversations.get("at-the-desk")?.opening).toBe("Hello!");
   });
 
   it("compiles a judged conversation with the words of its unit", () => {
-    const criteria = [{ id: "goals", version: "1", question: "Did the learner reach every goal?", quoteWhenMet: false }];
+    const criteria = [{ id: "goals", version: "1", question: "Did the learner reach every goal?", quoteWhenMet: false, judge: "writing" }];
     expect(errors(withConversations([{ ...conversation, goals: ["Borrow a book."], criteria, language: ["due back"] }], []))).toEqual([]);
   });
 
@@ -604,7 +607,10 @@ describe("conversations", () => {
     ["no criteria", withConversations([{ ...conversation, criteria: [] }], []), "at least one criterion"],
     [
       "criteria without goals",
-      withConversations([{ ...conversation, criteria: [{ id: "goals", version: "1", question: "Done?", quoteWhenMet: false }] }], []),
+      withConversations(
+        [{ ...conversation, criteria: [{ id: "goals", version: "1", question: "Done?", quoteWhenMet: false, judge: "writing" }] }],
+        [],
+      ),
       "needs its goals",
     ],
     [
@@ -614,7 +620,7 @@ describe("conversations", () => {
           {
             ...conversation,
             goals: ["Borrow a book."],
-            criteria: [{ id: "goals", version: "1", question: "Goals.", quoteWhenMet: false }],
+            criteria: [{ id: "goals", version: "1", question: "Goals.", quoteWhenMet: false, judge: "writing" }],
           },
         ],
         [],
@@ -635,6 +641,7 @@ describe("strands and themed units", () => {
     task: t("Ask for a book.", "借一本书。"),
     scenario: "You are a librarian.",
     opening: "Hello!",
+    tutor: "conversation",
     minutes: 3,
   };
   const withUnit = (unit: Partial<UnitDef>, offered: string[] = []): SubjectDef => {

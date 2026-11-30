@@ -9,7 +9,7 @@ import { initialState, newTopicState } from "./state.ts";
 import { compressReviews, diagnosticCandidates, dueTopics, frontier, type Planner, quizPlan } from "./tasks.ts";
 
 const T0 = Date.UTC(2026, 0, 1);
-const criterion = { id: "argues", version: "1", question: "Does the essay argue for its thesis?", quoteWhenMet: true };
+const criterion = { id: "argues", version: "1", question: "Does the essay argue for its thesis?", quoteWhenMet: true, judge: "writing" };
 
 function topic(id: string, prerequisites: string[], extra: Partial<TopicDef> = {}): TopicDef {
   return {

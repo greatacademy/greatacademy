@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** GRADE_7_CRITERIA are the criteria new to the writing topics of the grade 7 course, with starting questions to be calibrated. */
-export const GRADE_7_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_7_CRITERIA: readonly CriterionDraft[] = [
   // An informative essay organized by category.
   {
     id: "g7-inform-preview",

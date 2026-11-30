@@ -65,10 +65,10 @@ export interface SubjectListing {
   readonly mark: string;
   readonly hue: number;
   readonly courses: readonly CourseListing[];
-  /** criteria are the criteria the subject's judged topics are judged on, each once, so that a route can name one. */
+  /** criteria are the criteria the subject's judged topics and conversations are judged on, each once, so that the console can count a judge's. */
   readonly criteria: readonly CriterionSpec[];
-  /** conversations name the subject's conversations, so that a route can name one. */
-  readonly conversations: readonly { readonly id: string; readonly title: Text }[];
+  /** conversations name the subject's conversations and their tutors, so that the console can count a tutor's. */
+  readonly conversations: readonly { readonly id: string; readonly title: Text; readonly tutor: string }[];
 }
 
 /** SubjectCatalog is a manifest read into the indexes the services and the engine use. */
@@ -132,8 +132,14 @@ export function subjectListing(manifest: SubjectManifest): SubjectListing {
       topicCount: c.topics.length,
       xp: c.topics.reduce((sum, id) => sum + xp.get(id)!, 0),
     })),
-    criteria: [...new Map(manifest.topics.flatMap((t) => t.criteria ?? []).map((c) => [`${c.id}@${c.version}`, c])).values()],
-    conversations: (manifest.conversations ?? []).map((c) => ({ id: c.id, title: c.title })),
+    criteria: [
+      ...new Map(
+        [...manifest.topics.flatMap((t) => t.criteria ?? []), ...(manifest.conversations ?? []).flatMap((c) => c.criteria ?? [])].map(
+          (c) => [`${c.id}@${c.version}`, c],
+        ),
+      ).values(),
+    ],
+    conversations: (manifest.conversations ?? []).map((c) => ({ id: c.id, title: c.title, tutor: c.tutor })),
   };
 }
 

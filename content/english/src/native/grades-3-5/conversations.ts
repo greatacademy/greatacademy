@@ -1,7 +1,7 @@
 // Grades 3 to 5: the spoken conversation that closes each unit of the course. They wait for the voice service; until
 // it is configured, a course lists them and offers none.
 
-import { type ConversationDef, t } from "@ga/content";
+import { type ConversationDraft, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
 const conversation = (
@@ -10,10 +10,10 @@ const conversation = (
   task: ReturnType<typeof t>,
   scenario: readonly string[],
   opening: string,
-): ConversationDef => ({ id, title, task, scenario: scenario.join("\n"), opening, minutes: 5 });
+): ConversationDraft => ({ id, title, task, scenario: scenario.join("\n"), opening, minutes: 5 });
 
 /** conversations35 are the conversations of grades 3 to 5, one for each unit, in the order of the units. */
-export const conversations35: readonly ConversationDef[] = [
+export const conversations35: readonly ConversationDraft[] = [
   conversation(
     "fable-for-a-younger-cousin",
     t("Telling a fable to a younger cousin", "给小表弟讲寓言"),

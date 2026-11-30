@@ -10,7 +10,9 @@ const lines: ConversationLine[] = [
   { speaker: "tutor", text: "Try Fire Mountains." },
   { speaker: "learner", text: "When is it due?" },
 ];
-const criteria = [{ id: "s6-goals", version: "1", question: "Did the learner reach every goal of the task?", quoteWhenMet: false }];
+const criteria = [
+  { id: "s6-goals", version: "1", question: "Did the learner reach every goal of the task?", quoteWhenMet: false, judge: "transcript" },
+];
 
 describe("transcriptText", () => {
   it("labels each turn with its speaker, on one line", () => {

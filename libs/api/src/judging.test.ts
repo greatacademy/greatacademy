@@ -29,8 +29,14 @@ import { localGateway, Registry } from "./registry.ts";
 import { encryptSecret } from "./secrets.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
-const states = { id: "states-point", version: "1", question: "Does the paragraph state its point first?", quoteWhenMet: true };
-const details = { id: "gives-detail", version: "1", question: "Does the paragraph give a detail?", quoteWhenMet: true };
+const states = {
+  id: "states-point",
+  version: "1",
+  question: "Does the paragraph state its point first?",
+  quoteWhenMet: true,
+  judge: "writing",
+};
+const details = { id: "gives-detail", version: "1", question: "Does the paragraph give a detail?", quoteWhenMet: true, judge: "writing" };
 
 /** spoken makes the writing of the next problems said rather than typed, as by a child who cannot write yet. */
 let spoken = false;
@@ -152,7 +158,7 @@ async function addRoutes(): Promise<string> {
     });
     await setRoute(db, {
       use: "judgment",
-      target: c,
+      target: "writing",
       position: "primary",
       providerId,
       model: "m1",

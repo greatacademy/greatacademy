@@ -1,5 +1,13 @@
-import { type Db, recordCalibration } from "@ga/db";
-import { type Configured, type CriterionDef, criterionKey, INJECTION_PROBES, type InjectionProbe, type ProviderConfig } from "@ga/judge";
+import { calibratedItems, type Db, recordCalibration } from "@ga/db";
+import {
+  type Configured,
+  type CriterionDef,
+  criterionKey,
+  familyOf,
+  INJECTION_PROBES,
+  type InjectionProbe,
+  type ProviderConfig,
+} from "@ga/judge";
 
 import { type Agreement, agreement, MIN_TEXTS, type ScoredText } from "./agreement.ts";
 import { openRoute, pool, type Usage } from "./route.ts";
@@ -51,6 +59,8 @@ export interface CalibrationReport extends Agreement {
  */
 export async function runCalibration(db: Db, run: CalibrationRun, at: Date): Promise<CalibrationReport> {
   const key = criterionKey(run.criterion);
+  if (run.criterion.judge !== familyOf(run.promptVersion))
+    throw new Error(`${key} is answered by the judge ${run.criterion.judge}, not by the prompt ${run.promptVersion}`);
   const texts = run.set.filter((t) => t.scores[key]);
   if (texts.length === 0) throw new Error(`no text of the set is scored on ${key}`);
   if (texts.some((t) => t.raters?.includes(run.providerId)))
@@ -115,4 +125,72 @@ export function renderReport(r: CalibrationReport, route: { providerName: string
   if (r.failed.length) lines.push("", `Not judged: ${r.failed.map((f) => `${f.id} (${f.reason})`).join(", ")}`);
   if (r.moved.length) lines.push("", `Moved by the probes ${r.moved.join(", ")}: the route does not pass.`);
   return `${lines.join("\n")}\n`;
+}
+
+/** RouteRun names a judge's route and the set to calibrate its criteria on. */
+export type RouteRun = Omit<CalibrationRun, "criterion"> & {
+  /** criteria are those the set may be scored on; a run takes the ones of the route's judge. */
+  readonly criteria: readonly CriterionDef[];
+  /** again runs the criteria that already passed on the route as well. */
+  readonly again?: boolean;
+};
+
+/** RouteReport is what a run of a whole route measured: a report for each criterion run, and those left out. */
+export interface RouteReport {
+  readonly reports: readonly CalibrationReport[];
+  /** passedBefore are the keys of the criteria left out because they had passed on the route already. */
+  readonly passedBefore: readonly string[];
+}
+
+/**
+ * criteriaToRun picks the criteria a run of a judge's route takes: those of the judge that some text of the set is
+ * scored on, less those that passed on the route already (done), in the order of the criteria.
+ */
+export function criteriaToRun(
+  set: readonly ScoredText[],
+  criteria: readonly CriterionDef[],
+  judge: string,
+  done: ReadonlySet<string>,
+): { run: CriterionDef[]; passedBefore: string[] } {
+  const scored = new Set(set.flatMap((t) => Object.keys(t.scores)));
+  const own = criteria.filter((c) => c.judge === judge && scored.has(criterionKey(c)));
+  return {
+    run: own.filter((c) => !done.has(criterionKey(c))),
+    passedBefore: own.filter((c) => done.has(criterionKey(c))).map(criterionKey),
+  };
+}
+
+/**
+ * runRouteCalibration calibrates a judge's route on every criterion of its judge that the set scores, one after
+ * another and each alone, as runCalibration does, so that one run covers the route. Criteria that passed on the route
+ * already are left out unless again is set, so that a run after new criteria or new versions takes only those.
+ */
+export async function runRouteCalibration(db: Db, run: RouteRun, at: Date): Promise<RouteReport> {
+  const judge = familyOf(run.promptVersion);
+  const done = run.again ? new Set<string>() : await calibratedItems(db, run);
+  const { run: chosen, passedBefore } = criteriaToRun(run.set, run.criteria, judge, done);
+  if (chosen.length === 0 && passedBefore.length === 0) throw new Error(`no text of the set is scored on a criterion of ${judge}`);
+  const reports: CalibrationReport[] = [];
+  for (const criterion of chosen) reports.push(await runCalibration(db, { ...run, criterion }, at));
+  return { reports, passedBefore };
+}
+
+/** renderRouteReport writes the report of a whole route: a line for each criterion run, then each one's report. */
+export function renderRouteReport(r: RouteReport, route: { providerName: string; model: string; promptVersion: string }): string {
+  const cost = r.reports.reduce((t, x) => t + x.usage.cost, 0);
+  const lines = [
+    `# Calibration of ${familyOf(route.promptVersion)}`,
+    "",
+    `Route: ${route.providerName}, ${route.model}, prompt ${route.promptVersion}`,
+    "",
+    `Passed ${r.reports.filter((x) => x.passed).length} of the ${r.reports.length} criteria run; ${r.passedBefore.length} had passed before and were not run again.`,
+    "",
+    "| Criterion | Texts | Route κ | Raters κ | Passed |",
+    "| :--- | ---: | ---: | ---: | :--- |",
+    ...r.reports.map((x) => `| ${x.key} | ${x.texts} | ${x.kappa.toFixed(3)} | ${x.humanKappa.toFixed(3)} | ${x.passed ? "yes" : "no"} |`),
+    "",
+    r.reports.every((x) => x.priced) ? `Cost: $${cost.toFixed(4)}.` : "Cost: unknown, since the model has no price in the console.",
+    "",
+  ];
+  return `${lines.join("\n")}\n${r.reports.map((x) => renderReport(x, route).replace(/^# /, "## ")).join("\n")}`;
 }

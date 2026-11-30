@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** GRADE_5_CRITERIA are the criteria new to the writing topics of the grade 5 course, with starting questions to be calibrated. */
-export const GRADE_5_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_5_CRITERIA: readonly CriterionDraft[] = [
   // Writing up an experiment.
   {
     id: "g5-lab-question",

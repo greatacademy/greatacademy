@@ -200,9 +200,11 @@ export type RoutePosition = "primary" | "backup";
 export type RouteUse = "judgment" | "conversation" | "stt" | "tts" | "pronunciation";
 
 /**
- * aiRoute says which vendor's model serves one target of a use: a criterion
- * key such as w4-topic-sentence@1 for judgment, a conversation's id, or a
- * language such as en for speech.
+ * aiRoute says which vendor's model serves one target of a use: a judge such
+ * as writing for judgment, a tutor such as conversation for conversations, or
+ * a language such as en for speech. A judge's route serves each of its
+ * criteria, and a tutor's each of its conversations, once that item has
+ * passed a calibration on it.
  */
 export const aiRoute = pgTable(
   "ai_route",
@@ -224,7 +226,11 @@ export const aiRoute = pgTable(
   (t) => [primaryKey({ columns: [t.use, t.target, t.position] })],
 );
 
-/** calibration is a measured agreement with people, written by tools/calibrate and read-only in the console. */
+/**
+ * calibration is a measured agreement with the reference raters, written by tools/calibrate and read-only in the
+ * console: of one item (a criterion key, a conversation's id, or a speech use and language such as stt:en-US) on one
+ * provider, model and prompt version.
+ */
 export const calibration = pgTable(
   "calibration",
   {

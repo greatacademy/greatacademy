@@ -164,9 +164,9 @@ function sessionMessage(row: ConversationRow): Omit<Session, "$typeName"> {
   };
 }
 
-/** conversationRoute finds the route the tutor of a conversation may use for a learner, if any. */
-function conversationRoute(db: Db, id: string, learnerId: string, at: number, avoid?: "primary", budget = true) {
-  return qualifyingRoute(db, id, learnerId, "conversation", at, avoid, budget);
+/** conversationRoute finds the route of a conversation's tutor that may play it for a learner, if any: one on which the conversation passed a calibration. */
+function conversationRoute(db: Db, def: ConversationDef, learnerId: string, at: number, avoid?: "primary", budget = true) {
+  return qualifyingRoute(db, def.tutor, def.id, learnerId, "conversation", at, avoid, budget);
 }
 
 /**
@@ -215,7 +215,7 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
           ? "daily-limit"
           : "";
       const conversations = await Promise.all(
-        offered(c).map(async (def) => message(c, def, !unavailable && (await conversationRoute(db, def.id, learnerId, now)) !== undefined)),
+        offered(c).map(async (def) => message(c, def, !unavailable && (await conversationRoute(db, def, learnerId, now)) !== undefined)),
       );
       const recent = await recentConversations(db, learnerId, c.id, 10);
       return { conversations, unavailable, recent: recent.map(sessionMessage) };
@@ -230,7 +230,7 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
       const now = deps.now();
       if ((await conversationsSince(db, learnerId, new Date(now - DAY))) >= DAILY_CONVERSATIONS)
         throw new ConnectError("conversations are not available: daily-limit", Code.ResourceExhausted);
-      if (!(await conversationRoute(db, def.id, learnerId, now)))
+      if (!(await conversationRoute(db, def, learnerId, now)))
         throw new ConnectError("conversations are not available: no-route", Code.FailedPrecondition);
       const row = await createConversation(db, {
         learnerId,
@@ -492,7 +492,7 @@ async function tutorTurn(
   const list = await providers(db);
   try {
     for (const avoid of [undefined, "primary"] as const) {
-      const route = await conversationRoute(db, def.id, row.learnerId, now, avoid, first);
+      const route = await conversationRoute(db, def, row.learnerId, now, avoid, first);
       if (!route || (avoid && route.position === "primary")) continue;
       const p = list.find((x) => x.id === route.providerId);
       if (!p?.keyCipher) continue;

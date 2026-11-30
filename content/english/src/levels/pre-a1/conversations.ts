@@ -1,14 +1,21 @@
 // The conversations of Pre-A1, each closing a unit. They wait for the voice service; until it is configured, the
 // course lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** preA1Tutor is what every tutor of Pre-A1 is told about its own language. */
 const preA1Tutor =
   "The learner is a beginner who knows about 160 English words. Speak very slowly, in short sentences of three to six words, with only the words of the level. Never correct the learner aloud; if they make a mistake, say the right sentence back once in your answer. If they answer in Chinese, ask the question again in simpler English. Praise every try.";
 
 /** conversation builds a conversation of Pre-A1 from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string, minutes = 3): ConversationDef => ({
+const conversation = (
+  id: string,
+  title: Text,
+  task: Text,
+  scenario: readonly string[],
+  opening: string,
+  minutes = 3,
+): ConversationDraft => ({
   id,
   title,
   task,
@@ -18,7 +25,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations are the conversations of Pre-A1, one for each unit, in the order of the units. */
-export const conversations: readonly ConversationDef[] = [
+export const conversations: readonly ConversationDraft[] = [
   conversation(
     "meeting-a-new-classmate",
     t("Meeting a new classmate", "认识新同学"),

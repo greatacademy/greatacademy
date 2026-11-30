@@ -1,4 +1,4 @@
-import type { CriterionSpec } from "@ga/content";
+import { type CriterionSpec, judgedBy } from "@ga/content";
 import { CONVERSATION_CRITERIA } from "./criteria-conversation.ts";
 import { EXAM_CRITERIA } from "./criteria-exams.ts";
 import { GRADE_3_CRITERIA } from "./criteria-grade-3.ts";
@@ -15,7 +15,7 @@ import { LEVEL_CRITERIA } from "./criteria-levels.ts";
 import { NATIVE_CRITERIA } from "./criteria-native.ts";
 
 /** WRITING_CRITERIA are the criteria of the first writing levels of docs/english-curriculum.md §8.1: W2 meaning checks, W4 paragraphs and the moves of W5 essays, with starting questions to be calibrated. */
-export const WRITING_CRITERIA: readonly CriterionSpec[] = [
+export const WRITING_CRITERIA: readonly CriterionSpec[] = judgedBy("writing", [
   {
     id: "w2-keeps-meaning",
     version: "1",
@@ -269,7 +269,7 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = [
   ...GRADE_11_CRITERIA,
   ...GRADE_12_CRITERIA,
   ...EXAM_CRITERIA,
-];
+]);
 
 /** criterionById finds a criterion of WRITING_CRITERIA or CONVERSATION_CRITERIA, or undefined. */
 export function criterionById(id: string): CriterionSpec | undefined {

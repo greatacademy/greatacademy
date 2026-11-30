@@ -1,7 +1,7 @@
 // Grade 4: the spoken conversations new to the grade 4 course. They wait for the voice service; until it is
 // configured, a course lists them and offers none.
 
-import { type ConversationDef, t } from "@ga/content";
+import { type ConversationDraft, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
 const conversation = (
@@ -10,10 +10,10 @@ const conversation = (
   task: ReturnType<typeof t>,
   scenario: readonly string[],
   opening: string,
-): ConversationDef => ({ id, title, task, scenario: scenario.join("\n"), opening, minutes: 5 });
+): ConversationDraft => ({ id, title, task, scenario: scenario.join("\n"), opening, minutes: 5 });
 
 /** conversations4 are the conversations new to grade 4, in the order of the units. */
-export const conversations4: readonly ConversationDef[] = [
+export const conversations4: readonly ConversationDraft[] = [
   conversation(
     "polar-research-station-call",
     t("A call to a polar research station", "给极地科考站打电话"),

@@ -83,8 +83,8 @@ export interface JudgedSpec {
 
 /**
  * CriterionSpec is one yes-or-no question a model answers about a learner's
- * text. Its id and version name it in routes and calibrations: changing the
- * question changes the version, and a new version needs its own calibration.
+ * text. Its id and version name it in calibrations: changing the question
+ * changes the version, and a new version needs its own calibration.
  */
 export interface CriterionSpec {
   /** id is unique within its subject, in kebab case. */
@@ -94,6 +94,19 @@ export interface CriterionSpec {
   readonly question: string;
   /** quoteWhenMet asks the judge to quote the words that meet the criterion. */
   readonly quoteWhenMet: boolean;
+  /**
+   * judge names the judge that answers it, in kebab case, such as writing or transcript: a family of prompts, all of
+   * whose criteria one route serves, each calibrated on that route by itself.
+   */
+  readonly judge: string;
+}
+
+/** CriterionDraft is a criterion before its subject names its judge. */
+export type CriterionDraft = Omit<CriterionSpec, "judge">;
+
+/** judgedBy names the judge of a list of criteria. */
+export function judgedBy(judge: string, drafts: readonly CriterionDraft[]): CriterionSpec[] {
+  return drafts.map((c) => ({ ...c, judge }));
 }
 
 /** Mistake is a wrong response that shows a known misunderstanding, with what to say about it. */
@@ -377,8 +390,10 @@ export interface ReadingUnitDef {
  * is never a companion: it plays a role in the scenario and stays in it.
  */
 export interface ConversationDef {
-  /** id is unique among the subject's conversations, in kebab case, and never changes once published: routes and sessions name it. */
+  /** id is unique among the subject's conversations, in kebab case, and never changes once published: calibrations and sessions name it. */
   readonly id: string;
+  /** tutor names the tutor that plays it, in kebab case, such as conversation: a family of prompts, all of whose conversations one route serves. */
+  readonly tutor: string;
   readonly title: Text;
   /** task tells the learner what to do in the conversation. */
   readonly task: Text;
@@ -407,6 +422,9 @@ export interface ConversationDef {
   /** language are the words and patterns of the unit the conversation closes, which a criterion may ask the learner to use. */
   readonly language?: readonly string[];
 }
+
+/** ConversationDraft is a conversation before its subject names its tutor. */
+export type ConversationDraft = Omit<ConversationDef, "tutor">;
 
 /** LexiconEntry is a word of the language a subject teaches. */
 export interface LexiconEntry {

@@ -10,7 +10,6 @@ import {
   JudgeRejected,
   judge,
   learnerSpoke,
-  TRANSCRIPT_PROMPT,
   transcriptText,
 } from "@ga/judge";
 
@@ -69,8 +68,8 @@ export async function judgeEndedConversation(
       const key = criterionKey(criterion);
       let found: StoredVerdict["criteria"][number] | undefined;
       for (const avoid of [undefined, "primary"] as const) {
-        const route = await conversationJudgmentRoute(db, key, row.learnerId, now, avoid);
-        if (!route || (avoid && route.position === "primary") || route.promptVersion !== TRANSCRIPT_PROMPT) continue;
+        const route = await conversationJudgmentRoute(db, criterion.judge, key, row.learnerId, now, avoid);
+        if (!route || (avoid && route.position === "primary")) continue;
         const p = list.find((x) => x.id === route.providerId);
         if (!p?.keyCipher) continue;
         const config = {

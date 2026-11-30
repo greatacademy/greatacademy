@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** EXAM_CRITERIA are the criteria of the writing topics of the exam courses (IELTS, TOEFL, Cambridge First, Gaokao), with starting questions to be calibrated. */
-export const EXAM_CRITERIA: readonly CriterionSpec[] = [
+export const EXAM_CRITERIA: readonly CriterionDraft[] = [
   // IELTS Writing Task 1: a report on a table or chart.
   {
     id: "ielts-t1-overview",

@@ -1,10 +1,10 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** c builds a criterion of grade 12 at version 1 that quotes the writing when met. */
-const c = (id: string, question: string): CriterionSpec => ({ id, version: "1", question, quoteWhenMet: true });
+const c = (id: string, question: string): CriterionDraft => ({ id, version: "1", question, quoteWhenMet: true });
 
 /** GRADE_12_CRITERIA are the criteria new to the writing topics of the grade 12 course, with starting questions to be calibrated. */
-export const GRADE_12_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_12_CRITERIA: readonly CriterionDraft[] = [
   // A profile of a person of conscience.
   c(
     "g12-profile-choice",

@@ -1,14 +1,21 @@
 // The conversations of B2, each closing a unit. They wait for the voice service; until it is configured, the course
 // lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** b2Tutor is what every tutor of B2 is told about its own language. */
 const b2Tutor =
   "The learner is at level B2: they know about 3,500 English words, use all the main tenses and conditionals, and can argue a point with reasons, examples and linking words. Speak naturally, at a normal speed, as you would to a fluent non-native speaker; you may use common idioms, but explain any rare word. Ask one question at a time, and push the learner to develop their answers: ask for evidence, an example, a consequence or the other side. Do not correct mistakes directly; when a mistake makes the meaning unclear, ask what they mean, or repeat their idea back once in a correct sentence and go on. If they answer in Chinese or say very little, ask again in simpler words or offer two choices.";
 
 /** conversation builds a conversation of B2 from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string, minutes = 6): ConversationDef => ({
+const conversation = (
+  id: string,
+  title: Text,
+  task: Text,
+  scenario: readonly string[],
+  opening: string,
+  minutes = 6,
+): ConversationDraft => ({
   id,
   title,
   task,
@@ -18,7 +25,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations are the conversations of B2, one for each unit, in the order of the units. */
-export const conversations: readonly ConversationDef[] = [
+export const conversations: readonly ConversationDraft[] = [
   conversation(
     "debating-a-social-change",
     t("Debating a social change", "辩论一项社会变化"),

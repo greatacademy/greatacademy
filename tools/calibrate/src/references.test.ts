@@ -10,7 +10,13 @@ import { renderReferenceReport, scoreByReferences } from "./references.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
 const AT = new Date(Date.UTC(2026, 10, 1));
-const criterion = { id: "states-point", version: "1", question: "Does the paragraph state its point first?", quoteWhenMet: false };
+const criterion = {
+  id: "states-point",
+  version: "1",
+  question: "Does the paragraph state its point first?",
+  quoteWhenMet: false,
+  judge: "writing",
+};
 
 const respond = (met: boolean) =>
   fauxAssistantMessage(

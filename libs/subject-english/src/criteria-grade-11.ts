@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** GRADE_11_CRITERIA are the criteria new to the writing topics of the grade 11 course, with starting questions to be calibrated. */
-export const GRADE_11_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_11_CRITERIA: readonly CriterionDraft[] = [
   // A motif analysis.
   {
     id: "g11-motif-claim",

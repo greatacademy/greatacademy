@@ -1,14 +1,21 @@
 // The conversations of B1, each closing a unit. They wait for the voice service; until it is configured, the course
 // lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** b1Tutor is what every tutor of B1 is told about its own language. */
 const b1Tutor =
   "The learner is at level B1: they know about 2,200 English words, use the main tenses including the present perfect, and can give reasons and opinions in connected sentences. Speak at a natural speed in clear standard English, in sentences of up to eighteen words, and avoid idioms and rare words; when you must use one, explain it in other words. Ask one question at a time, and ask follow-up questions that make the learner explain, compare or give an example. Do not correct mistakes directly; repeat the learner's idea back once in a correct sentence and go on. If they answer in Chinese or say very little, ask again in simpler words or offer two choices.";
 
 /** conversation builds a conversation of B1 from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string, minutes = 5): ConversationDef => ({
+const conversation = (
+  id: string,
+  title: Text,
+  task: Text,
+  scenario: readonly string[],
+  opening: string,
+  minutes = 5,
+): ConversationDraft => ({
   id,
   title,
   task,
@@ -18,7 +25,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations are the conversations of B1, one for each unit, in the order of the units. */
-export const conversations: readonly ConversationDef[] = [
+export const conversations: readonly ConversationDraft[] = [
   conversation(
     "choosing-a-course",
     t("Choosing a course with a counselor", "和升学顾问一起选课"),

@@ -662,20 +662,25 @@ describe("the admin console", () => {
     );
   });
 
-  it("offers the prompt versions and speech languages a route can name, and refuses others", async () => {
+  it("offers the judges, tutors and speech languages a route can name, and refuses others", async () => {
     const choices = await admin("root").listRouteChoices({});
-    expect(choices.promptVersions).toEqual([
-      "writing-1",
-      "writing-zh-1",
-      "writing-zh-l2-1",
-      "transcript-1",
-      "conversation-1",
-      "conversation-zh-1",
+    expect(choices.families.map((f) => [f.use, f.id, f.promptVersions])).toEqual([
+      ["judgment", "writing", ["writing-1"]],
+      ["judgment", "writing-zh", ["writing-zh-1"]],
+      ["judgment", "writing-zh-l2", ["writing-zh-l2-1"]],
+      ["judgment", "transcript", ["transcript-1"]],
+      ["conversation", "conversation", ["conversation-1"]],
+      ["conversation", "conversation-zh", ["conversation-zh-1"]],
     ]);
     expect(choices.languages).toContain("en-US");
     const { id } = await admin("root").saveProvider({ provider: { name: "Vendor", api: "openai-completions", enabled: true } });
-    const route = { use: "judgment", target: "w1", position: "primary", providerId: id, model: "m1", promptVersion: "x" };
+    const route = { use: "judgment", target: "writing", position: "primary", providerId: id, model: "m1", promptVersion: "x" };
     expect(await code(admin("root").saveRoute({ route }))).toBe(Code.InvalidArgument);
+    // A criterion is no route's target, and a judge takes only its own prompts.
+    expect(await code(admin("root").saveRoute({ route: { ...route, target: "w1@1", promptVersion: "writing-1" } }))).toBe(
+      Code.InvalidArgument,
+    );
+    expect(await code(admin("root").saveRoute({ route: { ...route, promptVersion: "transcript-1" } }))).toBe(Code.InvalidArgument);
     const stt = { ...route, use: "stt", target: "fr", promptVersion: "" };
     expect(await code(admin("root").saveRoute({ route: stt }))).toBe(Code.InvalidArgument);
   });
@@ -685,7 +690,7 @@ describe("the admin console", () => {
     const { id } = await admin("root").saveProvider({
       provider: { name: "Voice", baseUrl: "https://eastus.api.cognitive.microsoft.com", enabled: false },
     });
-    const route = { use: "judgment", target: "w1", position: "primary", providerId: id, model: "m1", promptVersion: "writing-1" };
+    const route = { use: "judgment", target: "writing", position: "primary", providerId: id, model: "m1", promptVersion: "writing-1" };
     expect(await code(admin("root").saveRoute({ route }))).toBe(Code.InvalidArgument);
     const stt = { use: "stt", target: "en", position: "primary", providerId: id, model: "s1", promptVersion: "writing-1", voice: "v" };
     const other = await admin("root").saveProvider({ provider: { name: "Other", baseUrl: "https://speech.example.com", enabled: false } });
@@ -706,7 +711,7 @@ describe("the admin console", () => {
     });
     const route = {
       use: "judgment",
-      target: "w1",
+      target: "writing",
       position: "primary",
       providerId: id,
       model: "m1",
@@ -731,7 +736,7 @@ describe("the admin console", () => {
     expect(await code(admin("root").deleteProvider({ id }))).toBe(Code.FailedPrecondition);
     await admin("root").saveRoute({ route: { ...route, live: true } });
     await admin("root").saveProvider({ provider: { id, name: "Vendor", api: "openai-completions", enabled: false } });
-    expect((await admin("root").getOverview({})).brokenRoutes).toEqual(["judgment:w1/primary"]);
+    expect((await admin("root").getOverview({})).brokenRoutes).toEqual(["judgment:writing/primary"]);
   });
 
   it("lets a minor's data go out only when all five conditions hold", async () => {
@@ -754,9 +759,17 @@ describe("the admin console", () => {
       at: new Date(now),
     });
     await admin("root").saveRoute({
-      route: { use: "judgment", target: "w1", position: "primary", providerId: id, model: "m1", promptVersion: "writing-1", live: true },
+      route: {
+        use: "judgment",
+        target: "writing",
+        position: "primary",
+        providerId: id,
+        model: "m1",
+        promptVersion: "writing-1",
+        live: true,
+      },
     });
-    const route = () => qualifyingRoute(db, "w1", learnerId, "writing", now);
+    const route = () => qualifyingRoute(db, "writing", "w1", learnerId, "writing", now);
     expect(await route()).toBeUndefined();
     expect(await code(privacy("teen").grantConsent({ scope: "writing" }))).toBe(Code.FailedPrecondition);
     const entry = {
@@ -774,9 +787,12 @@ describe("the admin console", () => {
     await admin("root").publishNotice({ version: "2026-12", vendors: [id] });
     await privacy("teen").grantConsent({ scope: "writing" });
     expect(await route()).toMatchObject({ providerId: id, model: "m1" });
+    // The judge's route serves only the criteria calibrated on it, and no other judge's.
+    expect(await qualifyingRoute(db, "writing", "w2", learnerId, "writing", now)).toBeUndefined();
+    expect(await qualifyingRoute(db, "transcript", "w1", learnerId, "writing", now)).toBeUndefined();
     // A stale check stops it.
     const later = now + 366 * DAY;
-    expect(await qualifyingRoute(db, "w1", learnerId, "writing", later)).toBeUndefined();
+    expect(await qualifyingRoute(db, "writing", "w1", learnerId, "writing", later)).toBeUndefined();
     // A notice that does not name the vendor stops new consents, not those under the older version.
     now += 60_000;
     await admin("root").publishNotice({ version: "2027-01", vendors: [] });
@@ -818,7 +834,15 @@ describe("the admin console", () => {
       at: new Date(now),
     });
     await admin("root").saveRoute({
-      route: { use: "judgment", target: "w1", position: "primary", providerId: id, model: "m1", promptVersion: "writing-1", live: true },
+      route: {
+        use: "judgment",
+        target: "writing",
+        position: "primary",
+        providerId: id,
+        model: "m1",
+        promptVersion: "writing-1",
+        live: true,
+      },
     });
     expect(await offered()).toEqual(["writing"]);
   });

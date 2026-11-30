@@ -222,18 +222,29 @@ export async function calibrationPassed(
 }
 
 /**
- * routeCalibrated tells whether a route has a passing calibration: judgment
- * against its criterion, conversation against its conversation's id, and a
- * speech route against its use and language (stt:en-US). A route that hears
- * answers given aloud, errors kept, needs stt-verbatim:<language> as well,
- * which the route that serves those topics checks. A text-to-speech route
- * needs none.
+ * calibratedItems lists the items whose newest calibration on a text route passed: the criteria (id@version) a judge's
+ * route may judge, or the conversations a tutor's route may play. An item calibrated on another route is not counted.
+ */
+export async function calibratedItems(db: Db, r: { providerId: string; model: string; promptVersion: string }): Promise<Set<string>> {
+  const rows = await db
+    .selectDistinctOn([calibration.criterion], { criterion: calibration.criterion, passed: calibration.passed })
+    .from(calibration)
+    .where(and(eq(calibration.providerId, r.providerId), eq(calibration.model, r.model), eq(calibration.promptVersion, r.promptVersion)))
+    .orderBy(asc(calibration.criterion), desc(calibration.at));
+  return new Set(rows.filter((x) => x.passed).map((x) => x.criterion));
+}
+
+/**
+ * routeCalibrated tells whether a route may go live: a judge's or a tutor's route once at least one of its items passed
+ * on it, each item serving only once it has, and a speech route once its use and language passed (stt:en-US). A route
+ * that hears answers given aloud, errors kept, needs stt-verbatim:<language> as well, which the route that serves those
+ * topics checks. A text-to-speech route needs none.
  */
 export async function routeCalibrated(
   db: Db,
   r: { use: RouteUse; target: string; providerId: string; model: string; promptVersion: string },
 ): Promise<boolean> {
-  if (r.use === "judgment" || r.use === "conversation") return calibrationPassed(db, { ...r, criterion: r.target });
+  if (r.use === "judgment" || r.use === "conversation") return (await calibratedItems(db, r)).size > 0;
   // A speech route is calibrated per use and language, such as stt:en-US: what a speech service hears is tested, not a prompt.
   if (r.use === "stt" || r.use === "pronunciation") return calibrationPassed(db, { ...r, criterion: `${r.use}:${r.target}` });
   // Text-to-speech judges nothing and hears no one: it speaks the tutor's lines, which an administrator listens to.

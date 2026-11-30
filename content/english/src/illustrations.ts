@@ -2,7 +2,7 @@
 // scenes of conversations, matched to their content by name. The web app serves the files of
 // content/english/illustrations at /illustrations/english/.
 
-import type { ConversationDef, ReadingUnitDef } from "@ga/content";
+import type { ConversationDraft, ReadingUnitDef } from "@ga/content";
 
 /** illustrations are the names of the illustrations in content/english/illustrations; a test checks them against the files. */
 export const illustrations: readonly string[] = [
@@ -36,5 +36,5 @@ export const withCovers = (units: readonly ReadingUnitDef[]): ReadingUnitDef[] =
   units.map((u) => (known.has(`reading-${u.id}`) ? { ...u, illustration: `reading-${u.id}` } : u));
 
 /** withScenes gives each conversation that has a scene, `conversation-<id>`, its illustration. */
-export const withScenes = (conversations: readonly ConversationDef[]): ConversationDef[] =>
+export const withScenes = (conversations: readonly ConversationDraft[]): ConversationDraft[] =>
   conversations.map((c) => (known.has(`conversation-${c.id}`) ? { ...c, illustration: `conversation-${c.id}` } : c));

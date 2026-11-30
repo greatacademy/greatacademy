@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** LEVEL_CRITERIA are the criteria of the writing topics of the foreign-language courses, Pre-A1 to B2, with starting questions to be calibrated. */
-export const LEVEL_CRITERIA: readonly CriterionSpec[] = [
+export const LEVEL_CRITERIA: readonly CriterionDraft[] = [
   // A1: what every short text needs.
   {
     id: "a1-sentences",

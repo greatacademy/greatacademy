@@ -1,10 +1,10 @@
 // Grade 3: the spoken conversations that close the new units of the course. They wait for the voice service; until it
 // is configured, a course lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDef => ({
+const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDraft => ({
   id,
   title,
   task,
@@ -14,7 +14,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** grade3Conversations are the conversations new to the grade 3 course, in the order of their units. */
-export const grade3Conversations: readonly ConversationDef[] = [
+export const grade3Conversations: readonly ConversationDraft[] = [
   conversation(
     "lost-visitor-directions",
     t("Giving directions to a lost visitor", "给迷路的游客指路"),

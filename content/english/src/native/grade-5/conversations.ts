@@ -1,10 +1,10 @@
 // Grade 5: the spoken conversations new to the course, one closing each new unit. They wait for the voice service;
 // until it is configured, a course lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDef => ({
+const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDraft => ({
   id,
   title,
   task,
@@ -14,7 +14,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations5 are the conversations new to grade 5, in the order of the units they close. */
-export const conversations5: readonly ConversationDef[] = [
+export const conversations5: readonly ConversationDraft[] = [
   conversation(
     "kitchen-science-helper",
     t("A science experiment in the kitchen", "厨房里的科学实验"),

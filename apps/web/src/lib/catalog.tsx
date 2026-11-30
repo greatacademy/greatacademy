@@ -22,7 +22,7 @@ export function catalogModels(
   return (id && catalog?.find((c) => c.id === id)?.models) || [];
 }
 
-/** useRouteChoices reads what a route may name: the criteria of the subjects, the prompt versions and the speech languages. */
+/** useRouteChoices reads what a route may name: the judges and tutors with their prompt versions and items, and the speech languages. */
 export function useRouteChoices() {
   return useQuery({ queryKey: ["admin", "route-choices"], queryFn: () => admin.listRouteChoices({}), staleTime: 0 });
 }

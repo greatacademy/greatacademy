@@ -1,10 +1,10 @@
 // College writing: the spoken conversation that closes each unit of the course. They wait for the voice service;
 // until it is configured, a course lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** conversation builds a conversation from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDef => ({
+const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string): ConversationDraft => ({
   id,
   title,
   task,
@@ -14,7 +14,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversationsCollege are the conversations of the college writing course, one for each unit, in the order of the units. */
-export const conversationsCollege: readonly ConversationDef[] = [
+export const conversationsCollege: readonly ConversationDraft[] = [
   conversation(
     "professor-office-hours",
     t("Office hours with a professor", "教授的答疑时间"),

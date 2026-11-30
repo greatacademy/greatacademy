@@ -70,16 +70,24 @@ const def: SubjectDef = {
       scenario: "You are a librarian.",
       opening: "Hello! How can I help?",
       spoken: "en-US",
+      tutor: "conversation",
       minutes: 3,
       goals: ["Ask for a book.", "Find out when it is due."],
       language: ["due"],
       criteria: [
-        { id: "s6-goals", version: "1", question: "Did the learner reach every goal of the task?", quoteWhenMet: false },
+        {
+          id: "s6-goals",
+          version: "1",
+          question: "Did the learner reach every goal of the task?",
+          quoteWhenMet: false,
+          judge: "transcript",
+        },
         {
           id: "s6-unit-language",
           version: "1",
           question: "Did the learner use the unit's words or patterns where they fit?",
           quoteWhenMet: true,
+          judge: "transcript",
         },
       ],
     },
@@ -131,7 +139,7 @@ async function addRoute(calibrated = true): Promise<string> {
     });
   await setRoute(db, {
     use: "conversation",
-    target: "at-the-desk",
+    target: "conversation",
     position: "primary",
     providerId,
     model: "m1",
@@ -169,7 +177,7 @@ async function addJudge(providerId: string): Promise<void> {
     });
     await setRoute(db, {
       use: "judgment",
-      target: criterion,
+      target: "transcript",
       position: "primary",
       providerId,
       model: "m1",

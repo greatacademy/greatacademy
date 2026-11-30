@@ -4,7 +4,7 @@
 // uploads them to the R2 bucket greatacademy under audio/english/, and the web app serves them at the same path; in
 // development, from content/english/audio/files.
 
-import { type ConversationDef, type PassageDef, type ReadingUnitDef, type Sound, type Text, t } from "@ga/content";
+import { type ConversationDraft, type PassageDef, type ReadingUnitDef, type Sound, type Text, t } from "@ga/content";
 
 import { type Accent, accents } from "./accents.ts";
 
@@ -214,7 +214,7 @@ export const withRecordings = (units: readonly ReadingUnitDef[]): ReadingUnitDef
   }));
 
 /** withOpenings gives each conversation whose opening has been recorded, for the voice service to play, its openingAudio. */
-export const withOpenings = (conversations: readonly ConversationDef[]): ConversationDef[] =>
+export const withOpenings = (conversations: readonly ConversationDraft[]): ConversationDraft[] =>
   conversations.map((c) => {
     const name = want({ kind: "opening", ssml: textSsml(c.opening), format: WAV });
     return name ? { ...c, openingAudio: name } : c;

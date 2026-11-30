@@ -1,11 +1,11 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /**
  * LEVEL_CRITERIA_B are the criteria of the paragraph writing of foreign-language levels 6 to 9 (docs/chinese-curriculum.md
  * §8.4), with starting questions to be calibrated against texts scored by teachers of Chinese. Their questions are in
  * English, as the core asks; the texts they are asked of are in Chinese, by learners of Chinese as a foreign language.
  */
-export const LEVEL_CRITERIA_B: readonly CriterionSpec[] = [
+export const LEVEL_CRITERIA_B: readonly CriterionDraft[] = [
   // Level 6: comparing two things.
   {
     id: "zhl6-compare-points",

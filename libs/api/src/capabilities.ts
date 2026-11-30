@@ -2,6 +2,7 @@ import { Code, ConnectError } from "@connectrpc/connect";
 import {
   type ConsentRow,
   type ConsentScope,
+  calibratedItems,
   calibrationPassed,
   currentConsents,
   type Db,
@@ -115,8 +116,10 @@ export interface QualifiedRoute {
 
 /**
  * qualifyingRoute finds the route that may judge a learner's work, or answer
- * them in a conversation, by the use the scope needs and its target (a
- * criterion key, or a conversation's id): the live primary, or else the calibrated backup. For a minor all five conditions of
+ * them in a conversation, by the use the scope needs, its target (the
+ * criterion's judge, or the conversation's tutor) and the item it serves (the
+ * criterion key, or the conversation's id), which must have passed a
+ * calibration on that route: the live primary, or else the calibrated backup. For a minor all five conditions of
  * docs/admin.md §6 must hold, and with none it returns undefined and judgment waits.
  * avoid passes over a position, so that a judgment the primary keeps failing moves to the backup.
  * Its model must have a price, and no budget its vendor has may be spent;
@@ -124,28 +127,30 @@ export interface QualifiedRoute {
  */
 export function qualifyingRoute(
   db: Db,
-  criterion: string,
+  target: string,
+  item: string,
   learnerId: string,
   scope: ConsentScope,
   at: number,
   avoid?: RoutePosition,
   budget = true,
 ): Promise<QualifiedRoute | undefined> {
-  return routeOf(db, useForScope(scope), criterion, learnerId, scope, at, avoid, budget);
+  return routeOf(db, useForScope(scope), target, item, learnerId, scope, at, avoid, budget);
 }
 
 /**
  * conversationJudgmentRoute finds the route of use judgment that may judge the transcript of a learner's conversation on
- * a criterion, under the conversation scope the learner talked under and the same conditions as qualifyingRoute.
+ * a criterion, by its judge and key, under the conversation scope the learner talked under and the same conditions as qualifyingRoute.
  */
 export function conversationJudgmentRoute(
   db: Db,
+  judge: string,
   criterion: string,
   learnerId: string,
   at: number,
   avoid?: RoutePosition,
 ): Promise<QualifiedRoute | undefined> {
-  return routeOf(db, "judgment", criterion, learnerId, "conversation", at, avoid, false);
+  return routeOf(db, "judgment", judge, criterion, learnerId, "conversation", at, avoid, false);
 }
 
 /** SpeechUse is a use of route for speech: transcription, the assessment of pronunciation as well, or speaking a text. */
@@ -171,18 +176,20 @@ export async function speechRoute(
   const keeps = (r: QualifiedRoute, target: string) =>
     calibrationPassed(db, { criterion: `stt-verbatim:${target}`, providerId: r.providerId, model: r.model, promptVersion: "" });
   const of = async (target: string) => {
-    const first = await routeOf(db, use, target, learnerId, "speech", at);
+    const first = await routeOf(db, use, target, undefined, learnerId, "speech", at);
     if (!first || !verbatim || (await keeps(first, target))) return first;
-    const second = await routeOf(db, use, target, learnerId, "speech", at, first.position);
+    const second = await routeOf(db, use, target, undefined, learnerId, "speech", at, first.position);
     return second && (await keeps(second, target)) ? second : undefined;
   };
   return (await of(language)) ?? (base !== language ? await of(base) : undefined);
 }
 
+/** routeOf finds a qualifying route of a use and target; with an item, the route must have passed that item's calibration. */
 async function routeOf(
   db: Db,
   use: RouteUse,
-  criterion: string,
+  target: string,
+  item: string | undefined,
   learnerId: string,
   scope: ConsentScope,
   at: number,
@@ -205,7 +212,7 @@ async function routeOf(
     budget ? providerSpend(db, at) : undefined,
   ]);
   const candidates = all
-    .filter((r) => r.use === use && r.target === criterion && r.position !== avoid)
+    .filter((r) => r.use === use && r.target === target && r.position !== avoid)
     .sort((a, b) => a.position.localeCompare(b.position))
     .reverse();
   for (const r of candidates) {
@@ -213,7 +220,7 @@ async function routeOf(
     const price = priced.find((x) => x.providerId === r.providerId && x.model === r.model);
     if (!vendor || !price) continue;
     if (spend && !withinBudget(vendor, spend.get(vendor.id))) continue;
-    const calibrated = await routeCalibrated(db, r);
+    const calibrated = item === undefined ? await routeCalibrated(db, r) : (await calibratedItems(db, r)).has(item);
     if (!calibrated || (r.position === "primary" && !r.live)) continue;
     if (minor) {
       const registered = checks.some((c) => c.providerId === r.providerId && c.country === age.country && checkValid(c, at));

@@ -1,7 +1,7 @@
 // What every conversation is judged on once it ends (S6, docs/english-curriculum.md §9.3): the criteria shared by all,
 // its goals and, where a task names them, the words of its unit.
 
-import type { ConversationDef } from "@ga/content";
+import type { ConversationDraft } from "@ga/content";
 import { conversationCriteria } from "@ga/subject-english";
 
 /** TASK_LINE begins the line of a scenario that says what the learner must do. */
@@ -20,7 +20,7 @@ const LANGUAGE: Readonly<Record<string, readonly string[]>> = {
 };
 
 /** goalsOf are a conversation's goals: its own, or the scenario's line on the learner's task. */
-export function goalsOf(c: ConversationDef): readonly string[] {
+export function goalsOf(c: ConversationDraft): readonly string[] {
   const own = GOALS[c.id];
   if (own) return own;
   const line = c.scenario.split("\n").find((l) => l.startsWith(TASK_LINE));
@@ -30,7 +30,7 @@ export function goalsOf(c: ConversationDef): readonly string[] {
 }
 
 /** withJudging gives each conversation its goals, the words of its unit and the criteria it is judged on. */
-export const withJudging = (conversations: readonly ConversationDef[]): ConversationDef[] =>
+export const withJudging = (conversations: readonly ConversationDraft[]): ConversationDraft[] =>
   conversations.map((c) => {
     const language = LANGUAGE[c.id];
     return { ...c, goals: goalsOf(c), ...(language && { language }), criteria: conversationCriteria(language) };

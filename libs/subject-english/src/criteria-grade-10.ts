@@ -1,7 +1,7 @@
-import type { CriterionSpec } from "@ga/content";
+import type { CriterionDraft } from "@ga/content";
 
 /** GRADE_10_CRITERIA are the criteria new to the writing topics of the grade 10 course, with starting questions to be calibrated. */
-export const GRADE_10_CRITERIA: readonly CriterionSpec[] = [
+export const GRADE_10_CRITERIA: readonly CriterionDraft[] = [
   // A thematic analysis.
   {
     id: "g10-theme-statement",

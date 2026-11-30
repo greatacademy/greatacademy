@@ -200,23 +200,25 @@ message ListProvidersResponse {
 
 message ListRouteChoicesRequest {}
 
-// Criterion is a criterion a judgment route can serve.
-message Criterion {
-  // key is its id and version, such as w4-topic-sentence@1.
-  string key = 1;
-  string subject_id = 2;
-  // question is what the judge asks of the text, in English.
-  string question = 3;
+// Family is a judge a judgment route serves, or a tutor a conversation route serves: a family of prompts.
+message Family {
+  // use is "judgment" or "conversation".
+  string use = 1;
+  // id names it, such as writing or conversation-zh.
+  string id = 2;
+  // prompt_versions are its versions, such as writing-1, the newest last.
+  repeated string prompt_versions = 3;
+  // items is how many criteria it judges, or conversations it plays, in the subjects served.
+  int32 items = 4;
 }
 
 message ListRouteChoicesResponse {
-  repeated Criterion criteria = 1;
-  // prompt_versions are the prompts a judgment or conversation route can use.
-  repeated string prompt_versions = 2;
+  reserved 1, 2, 4;
+  reserved "criteria", "prompt_versions", "conversations";
   // languages are the language tags a speech route can serve, such as en-US.
   repeated string languages = 3;
-  // conversations are the ids of the conversations a conversation route can serve.
-  repeated string conversations = 4;
+  // families are the judges and tutors a text route can serve.
+  repeated Family families = 5;
 }
 
 message ListCatalogRequest {}
@@ -266,9 +268,9 @@ message ListRoutesRequest {}
 
 // Route is what serves a criterion.
 message Route {
-  // target is what the route serves within its use: a criterion key such as
-  // w4-topic-sentence@1 for judgment, a conversation's id, or a language such
-  // as en for speech.
+  // target is what the route serves within its use: a judge such as writing
+  // for judgment, a tutor such as conversation for conversations, or a
+  // language such as en for speech.
   string target = 1;
   // position is "primary" or "backup".
   string position = 2;
@@ -276,7 +278,8 @@ message Route {
   string model = 4;
   string prompt_version = 5;
   bool live = 6;
-  // calibrated says whether a passing calibration exists; it is read-only.
+  // calibrated says whether a passing calibration exists: for a judge's or a
+  // tutor's route, of at least one of its items; it is read-only.
   bool calibrated = 7;
   // qualifies says whether the route can serve now.
   bool qualifies = 8;
@@ -286,6 +289,12 @@ message Route {
   string use = 10;
   // voice is the voice of a text-to-speech route, and empty for any other use.
   string voice = 11;
+  // items is how many criteria or conversations a judge's or tutor's route
+  // covers in the subjects served, and zero for speech; it is read-only.
+  int32 items = 12;
+  // uncalibrated are those of its items that have not passed a calibration on
+  // this route, so it does not serve them; it is read-only.
+  repeated string uncalibrated = 13;
 }
 
 message ListRoutesResponse {

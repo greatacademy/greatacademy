@@ -2,6 +2,7 @@ import { Code, ConnectError, type HandlerContext, type ServiceImpl } from "@conn
 import {
   addPlan,
   bandCounts,
+  calibratedItems,
   changeLog,
   createProvider,
   type Db,
@@ -52,6 +53,7 @@ import {
   redact,
   SUPPORTED_APIS,
   speechProtocol,
+  versionsOf,
 } from "@ga/judge";
 import type { AdminService } from "@ga/proto/admin/v1/admin_pb";
 import { CHECK_VALID_MS, checkValid, scopeOffered } from "./capabilities.ts";
@@ -88,11 +90,30 @@ const TEXT_USES: readonly RouteUse[] = ["judgment", "conversation"];
 /** SPEECH_LANGUAGES are the language tags a speech route can serve: a language alone, or with the accent heard and scored. */
 export const SPEECH_LANGUAGES: readonly string[] = ["en", "en-US", "en-GB", "en-AU", "en-CA", "zh-CN"];
 
-/** targetValid checks a route's target by use: a criterion key, a conversation's id, or one of the speech languages. */
+/** JUDGES are the judges a judgment route can serve and TUTORS the tutors a conversation route can, each with its prompt versions. */
+const JUDGES = versionsOf(PROMPTS);
+const TUTORS = versionsOf(CONVERSATION_PROMPTS);
+
+/** familiesOf are the families a text use's routes serve. */
+const familiesOf = (use: RouteUse) => (use === "judgment" ? JUDGES : use === "conversation" ? TUTORS : new Map<string, string[]>());
+
+/** targetValid checks a route's target by use: a judge, a tutor, or one of the speech languages. */
 function targetValid(use: RouteUse, target: string): boolean {
-  if (use === "judgment") return /^[a-z0-9-]{1,64}(@[a-z0-9.-]{1,16})?$/.test(target);
-  if (use === "conversation") return /^[a-z0-9-]{1,64}$/.test(target);
+  if (TEXT_USES.includes(use)) return familiesOf(use).has(target);
   return SPEECH_LANGUAGES.includes(target);
+}
+
+/**
+ * itemsOf lists what a judge's or a tutor's route serves in the subjects of a registry: the keys of the criteria the
+ * judge answers, or the ids of the conversations the tutor plays; a speech route has none.
+ */
+function itemsOf(registry: Registry | undefined, use: RouteUse, family: string): string[] {
+  const listings = registry?.listings ?? [];
+  if (use === "judgment")
+    return [...new Set(listings.flatMap((s) => s.criteria.filter((c) => c.judge === family).map(criterionKey)))].sort();
+  if (use === "conversation")
+    return [...new Set(listings.flatMap((s) => s.conversations.filter((c) => c.tutor === family).map((c) => c.id)))].sort();
+  return [];
 }
 
 /** routeName names a route in the log and the overview: its use, target and position. */
@@ -137,6 +158,13 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
     const userId = ctx.values.get(userIdKey);
     if (!userId || !(await isPlatformAdmin(db, userId))) throw new ConnectError("not found", Code.NotFound);
     return { db, userId, at: new Date(deps.now()) };
+  };
+  /** coverage counts what a judge's or a tutor's route covers, and which of those have not passed a calibration on it. */
+  const coverage = async (db: Db, r: RouteRow) => {
+    const items = itemsOf(deps.registry, r.use, r.target);
+    if (items.length === 0) return { items: 0, uncalibrated: [] };
+    const passed = await calibratedItems(db, r);
+    return { items: items.length, uncalibrated: items.filter((k) => !passed.has(k)) };
   };
 
   return {
@@ -294,12 +322,11 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
 
     async listRouteChoices(_req, ctx) {
       await admin(ctx);
-      const listings = deps.registry?.listings ?? [];
       return {
-        criteria: listings.flatMap((s) => s.criteria.map((c) => ({ key: criterionKey(c), subjectId: s.id, question: c.question }))),
-        promptVersions: [...Object.keys(PROMPTS), ...Object.keys(CONVERSATION_PROMPTS)],
         languages: [...SPEECH_LANGUAGES],
-        conversations: listings.flatMap((s) => s.conversations.map((c) => c.id)),
+        families: TEXT_USES.flatMap((use) =>
+          [...familiesOf(use)].map(([id, promptVersions]) => ({ use, id, promptVersions, items: itemsOf(deps.registry, use, id).length })),
+        ),
       };
     },
 
@@ -364,6 +391,7 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
             voice: r.voice,
             live: r.live,
             ...(await routeQualifies(db, r, list, priceList)),
+            ...(await coverage(db, r)),
           })),
         ),
       };
@@ -374,7 +402,10 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
       const r = req.route;
       const use = ROUTE_USES.find((u) => u === r?.use);
       need(r && use, "a route needs a use");
-      need(targetValid(use, r.target), use === "judgment" ? "a route needs a criterion (id@version)" : "a route needs a valid target");
+      need(
+        targetValid(use, r.target),
+        use === "judgment" ? "a route needs a judge" : use === "conversation" ? "a route needs a tutor" : "a route needs a valid target",
+      );
       need(r.position === "primary" || r.position === "backup", "a route is primary or backup");
       const position: RoutePosition = r.position;
       const text = TEXT_USES.includes(use);
@@ -388,7 +419,7 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
         voice: use === "tts" ? r.voice.trim() : "",
       };
       need(fields.model && (!text || fields.promptVersion), text ? "a route needs a model and a prompt version" : "a route needs a model");
-      need(!text || (use === "conversation" ? CONVERSATION_PROMPTS : PROMPTS)[fields.promptVersion], "no such prompt version");
+      need(!text || familiesOf(use).get(r.target)?.includes(fields.promptVersion), "no such prompt version of this judge or tutor");
       const vendor = (await providers(db)).find((p) => p.id === r.providerId);
       need(vendor, "no such vendor");
       need(!text || vendor.api, "this vendor has no text API");

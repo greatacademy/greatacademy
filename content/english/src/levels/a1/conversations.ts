@@ -2,14 +2,21 @@
 // with the first conversations of English. They wait for the voice service; until it is configured, the course
 // lists them and offers none.
 
-import { type ConversationDef, type Text, t } from "@ga/content";
+import { type ConversationDraft, type Text, t } from "@ga/content";
 
 /** a1Tutor is what every tutor of A1 is told about its own language. */
 const a1Tutor =
   "The learner is at level A1: they know about 600 everyday English words and use short sentences in the present, with some past forms. Speak slowly and clearly, in short sentences of up to eight words, and ask one question at a time. Do not correct mistakes directly; repeat the learner's idea back once in a correct sentence and go on. If they answer in Chinese or say nothing, ask again in simpler words or offer two choices.";
 
 /** conversation builds a conversation of A1 from its parts, the scenario given as lines. */
-const conversation = (id: string, title: Text, task: Text, scenario: readonly string[], opening: string, minutes = 4): ConversationDef => ({
+const conversation = (
+  id: string,
+  title: Text,
+  task: Text,
+  scenario: readonly string[],
+  opening: string,
+  minutes = 4,
+): ConversationDraft => ({
   id,
   title,
   task,
@@ -19,7 +26,7 @@ const conversation = (id: string, title: Text, task: Text, scenario: readonly st
 });
 
 /** conversations are the conversations of A1, one for each unit but the library, in the order of the units. */
-export const conversations: readonly ConversationDef[] = [
+export const conversations: readonly ConversationDraft[] = [
   conversation(
     "introducing-yourself",
     t("Introducing yourself in an online class", "在网课上自我介绍"),

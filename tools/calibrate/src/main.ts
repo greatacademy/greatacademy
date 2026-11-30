@@ -4,16 +4,16 @@ import { parseArgs } from "node:util";
 
 import { english } from "@ga/content-english";
 import { connect, providers } from "@ga/db";
-import { criterionById as chineseCriterion } from "@ga/subject-chinese";
-import { criterionById as englishCriterion } from "@ga/subject-english";
+import { criterionById as chineseCriterion, WRITING_CRITERIA as chineseWriting, LEVEL_WRITING_CRITERIA } from "@ga/subject-chinese";
+import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria, criterionById as englishCriterion } from "@ga/subject-english";
 
 import { parseScoredSet } from "./agreement.ts";
-import { renderReport, runCalibration } from "./calibrate.ts";
+import { renderReport, renderRouteReport, runCalibration, runRouteCalibration } from "./calibrate.ts";
 import { renderReferenceReport, scoreByReferences } from "./references.ts";
 import { parseSpeechSet, renderSpeechReport, runSpeechCalibration } from "./speech.ts";
 import { writeTranscripts } from "./transcripts.ts";
 
-// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --criterion w4-topic-sentence@1 --provider <id> --model <model> --prompt writing-1 --set scored.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --provider <id> --model <model> --prompt writing-1 --set scored.jsonl [--criterion w4-topic-sentence@1]`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --score --reference <provider id>/<model>/<prompt> --reference … --set planned.jsonl --out scored.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 --out planned.jsonl`
@@ -28,6 +28,7 @@ const { values } = parseArgs({
     score: { type: "boolean" },
     reference: { type: "string", multiple: true },
     criterion: { type: "string" },
+    again: { type: "boolean" },
     provider: { type: "string" },
     model: { type: "string" },
     prompt: { type: "string" },
@@ -170,15 +171,16 @@ if (values.score) {
   }
   process.exit(0);
 }
-const [id, version] = (values.criterion ?? "").split("@");
-if (!url || !secret || !id || !version || !values.provider || !values.model || !values.prompt || !values.set) {
+// Without --criterion, every criterion of the prompt's judge that the set scores is run, less those that passed on the
+// route already (--again runs them too), so that one run covers the route.
+if (!url || !secret || !values.provider || !values.model || !values.prompt || !values.set) {
   console.error(
-    "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --criterion <id@version> --provider <provider id> --model <model> --prompt <prompt version> --set <file.jsonl> [--concurrency <n>] [--out <file>]",
+    "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --provider <provider id> --model <model> --prompt <prompt version> --set <file.jsonl> [--criterion <id@version>] [--again] [--concurrency <n>] [--out <file>]",
   );
   process.exit(1);
 }
-const criterion = criterionOf(`${id}@${version}`);
-if (!criterion) {
+const criterion = values.criterion ? criterionOf(values.criterion) : undefined;
+if (values.criterion && !criterion) {
   console.error(`no criterion ${values.criterion}`);
   process.exit(1);
 }
@@ -186,21 +188,30 @@ if (!criterion) {
 const set = parseScoredSet(readFileSync(values.set, "utf8"));
 const { db, close } = connect(url);
 try {
-  const report = await runCalibration(
-    db,
-    {
-      criterion,
-      providerId: values.provider,
-      model: values.model,
-      promptVersion: values.prompt,
-      set,
-      aiKeysSecret: secret,
-      ...(values.concurrency && { concurrency: Number(values.concurrency) }),
-    },
-    new Date(),
-  );
+  const route = {
+    providerId: values.provider,
+    model: values.model,
+    promptVersion: values.prompt,
+    set,
+    aiKeysSecret: secret,
+    ...(values.concurrency && { concurrency: Number(values.concurrency) }),
+  };
   const name = (await providers(db)).find((p) => p.id === values.provider)?.name ?? values.provider;
-  const markdown = renderReport(report, { providerName: name, model: values.model, promptVersion: values.prompt });
+  const named = { providerName: name, model: values.model, promptVersion: values.prompt };
+  const markdown = criterion
+    ? renderReport(await runCalibration(db, { ...route, criterion }, new Date()), named)
+    : renderRouteReport(
+        await runRouteCalibration(
+          db,
+          {
+            ...route,
+            criteria: [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA],
+            again: values.again ?? false,
+          },
+          new Date(),
+        ),
+        named,
+      );
   if (values.out) writeFileSync(values.out, markdown);
   else process.stdout.write(markdown);
 } finally {

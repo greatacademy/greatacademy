@@ -201,20 +201,23 @@ function ProviderCard({ provider, uses }: { provider: Provider; uses: readonly s
   );
 }
 
-/** targetOptions are what a route of a use may serve: a criterion, a conversation or a speech language, with the route's own kept. */
+/**
+ * targetOptions are what a route of a use may serve: a judge, a tutor or a speech language, with the route's own kept. A
+ * judge or tutor is a family of prompts; its route serves all its criteria or conversations.
+ */
 function targetOptions(
   use: string,
   choices: ListRouteChoicesResponse | undefined,
   locale: string,
   current: string | undefined,
+  t: ReturnType<typeof useAdminText>,
 ): SelectOption[] {
   const languages = new Intl.DisplayNames(locale, { type: "language" });
-  const options: SelectOption[] =
-    use === "judgment"
-      ? (choices?.criteria ?? []).map((c) => ({ value: c.key, label: `${c.key} · ${c.question}` }))
-      : use === "conversation"
-        ? (choices?.conversations ?? []).map((value) => ({ value, label: value }))
-        : (choices?.languages ?? []).map((value) => ({ value, label: `${languages.of(value) ?? value} · ${value}` }));
+  const options: SelectOption[] = TEXT_USES.includes(use)
+    ? (choices?.families ?? [])
+        .filter((f) => f.use === use)
+        .map((f) => ({ value: f.id, label: `${t.families[f.id] ?? f.id} · ${t.itemCount(use, f.items)}` }))
+    : (choices?.languages ?? []).map((value) => ({ value, label: `${languages.of(value) ?? value} · ${value}` }));
   if (current && !options.some((o) => o.value === current)) options.push({ value: current, label: current });
   return options;
 }
@@ -232,7 +235,9 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
   const [modelId, setModelId] = useState(route?.model ?? "");
   const known = models.find((x) => x.id === modelId);
   const choices = useRouteChoices();
-  const targets = targetOptions(use, choices.data, locale, route?.target);
+  const targets = targetOptions(use, choices.data, locale, route?.target, t);
+  const [target, setTarget] = useState(route?.target ?? "");
+  const versions = choices.data?.families.find((f) => f.use === use && f.id === target)?.promptVersions ?? [];
   const save = useMutation({
     mutationFn: (form: FormData) => {
       const live = form.get("live") === "on";
@@ -272,7 +277,10 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
           defaultValue={use}
           disabled={!!route}
           options={USES.map((value) => ({ value, label: t.uses[value] ?? value }))}
-          onValueChange={setUse}
+          onValueChange={(value) => {
+            setUse(value);
+            setTarget("");
+          }}
         />
         <div>
           <SelectField
@@ -295,6 +303,7 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
           defaultValue={route?.target}
           disabled={!!route || targets.length === 0}
           options={targets}
+          onValueChange={setTarget}
         />
         {route && <input type="hidden" name="target" value={route.target} />}
       </div>
@@ -324,13 +333,14 @@ function RouteForm({ providers, route, onDone }: { providers: readonly Provider[
         </div>
         {text && (
           <SelectField
-            key={choices.data ? "ready" : "loading"}
+            key={`${choices.data ? "ready" : "loading"}/${use}/${target}`}
             label={t.promptVersion}
             name="prompt"
             required
-            placeholder={t.choosePrompt}
-            defaultValue={route?.promptVersion || (choices.data?.promptVersions.length === 1 ? choices.data.promptVersions[0] : undefined)}
-            options={(choices.data?.promptVersions ?? []).map((value) => ({ value, label: value }))}
+            placeholder={target ? t.choosePrompt : t.chooseTargetFirst}
+            disabled={versions.length === 0}
+            defaultValue={route?.promptVersion || versions.at(-1)}
+            options={versions.map((value) => ({ value, label: value }))}
           />
         )}
         {use === "tts" && (
@@ -376,7 +386,7 @@ function RouteCard({ route, providers }: { route: AiRoute; providers: readonly P
     <Card className="space-y-2 p-5">
       <div className="flex items-baseline justify-between gap-3">
         <h3 className="min-w-0 truncate font-semibold">
-          {route.target} · {t.positions[route.position] ?? route.position}
+          {t.families[route.target] ?? route.target} · {t.positions[route.position] ?? route.position}
         </h3>
         <span className={`text-sm ${route.live ? "text-good" : "text-muted"}`}>{route.live ? t.live : t.draft}</span>
       </div>
@@ -392,6 +402,18 @@ function RouteCard({ route, providers }: { route: AiRoute; providers: readonly P
         {" · "}
         <span className={route.qualifies ? "text-good" : "text-warn"}>{route.qualifies ? t.qualifies : t.notQualifies}</span>
       </p>
+      {route.items > 0 && (
+        <details className="text-sm">
+          <summary className={`cursor-pointer ${route.uncalibrated.length === 0 ? "text-good" : "text-muted"}`}>
+            {t.coverage(route.use, route.items - route.uncalibrated.length, route.items)}
+          </summary>
+          {route.uncalibrated.length > 0 && (
+            <p className="mt-1 break-words text-xs text-muted">
+              {t.notYetCalibrated}: {route.uncalibrated.join(", ")}
+            </p>
+          )}
+        </details>
+      )}
       <div className="flex gap-2">
         <Button variant="secondary" onClick={() => setEditing(true)}>
           {t.edit}
