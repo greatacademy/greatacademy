@@ -73,7 +73,7 @@ export const conversations4: readonly ConversationDraft[] = [
       "You are the steward of a castle in the Middle Ages, a busy but polite person who runs the household. The learner is a visitor.",
       "The learner's task: find out who lives in the castle, what each person does in a day and how the castle is defended.",
       "Answer with details of the time: the lord and lady, knights and squires, cooks, servants, the moat, the walls and the archers. Keep each answer to two or three sentences.",
-      "If the learner asks only about one person, ask whether they would like to hear about the others. If they never ask about defense, mention the guards at the gate.",
+      "If the learner asks only about one person, mention that the others are busy too, such as the cook in the kitchen, and wait for a question. If they never ask about defense, mention the guards at the gate.",
       "When all three parts are covered, say you must see to the feast tonight and bid them farewell.",
     ],
     "Welcome to the castle, traveler. I am the steward. I have a few minutes before the feast. What would you like to know?",
