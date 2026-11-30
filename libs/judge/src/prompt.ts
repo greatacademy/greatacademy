@@ -122,12 +122,29 @@ const transcript1: PromptBuilder = (task, criteria, text) => ({
     .join("\n\n"),
 });
 
+/**
+ * transcriptZh1 is transcript1 for a conversation in Chinese by a learner of Chinese as a foreign language: the
+ * transcript is in Chinese characters, and the feedback is in plain English quoting the learner's Chinese, as zhL2's.
+ */
+const transcriptZh1: PromptBuilder = (task, criteria, text) => {
+  const base = transcript1(task, criteria, text);
+  return {
+    system: [
+      base.system.replace("a school learner of English", "a school learner of Chinese as a foreign language"),
+      "The conversation is in Mandarin, written in Chinese characters. Judge the learner's lines as the speech of a learner at the level the task is set for, and copy quotations character for character.",
+      "Write every point of feedback in plain English, quoting the learner's Chinese words where they help.",
+    ].join("\n"),
+    user: base.user,
+  };
+};
+
 /** PROMPTS are the prompt versions by name; a route names one, and changing a version's text is forbidden once calibrated. */
 export const PROMPTS: Readonly<Record<string, PromptBuilder>> = {
   "writing-1": v1,
   "writing-zh-1": zh1,
   "writing-zh-l2-1": zhL2,
   "transcript-1": transcript1,
+  "transcript-zh-1": transcriptZh1,
 };
 
 /** promptFor finds a prompt version, throwing on an unknown name. */
