@@ -89,7 +89,7 @@ pnpm nx run web:dev                   # http://localhost:4700
 - `EMAIL_PROVIDER` 取 `resend`、`cloudflare` 或 `cloudflare,resend`；它和 `RESEND_API_KEY` 都留空时，密码重置和验证邮件不会发出，而是写到服务器输出中，可以从那里打开其中的链接。取 `cloudflare` 时本地服务器会通过 Cloudflare Email Service 的 REST API 真实发信；发信子域 `mail.greatacademy.dev` 已用 `cf email-sending subdomains create` 接入，它写入了退信 MX、SPF、DKIM 和 DMARC 记录，可用 `cf email-sending subdomains dns status` 检查。`EMAIL_FROM` 用该域名下已被 `EMAIL_PROVIDER` 所列每个服务验证的地址：用 `cloudflare` 时把域名接入 Cloudflare Email Service，用 `resend` 时在 Resend 验证域名；两者都用时，保留一条同时包含两家服务的 SPF 记录。
 - `apps/web/cloudflare.config.ts` 声明 Web Worker：唯一的绑定是公开文件的 R2 存储桶 `BUCKET`，开发时在本地；没有 secret。`pnpm nx run web:typecheck` 会先运行 `cf workers types`，把 `Env` 类型声明写入 `.cloudflare/types`。
 - `pnpm nx run web:build` 把 Worker 构建到 `.cloudflare/output`；`cf deploy` 负责部署。Worker 对外提供 `greatacademy.dev`，同样声明在这个文件里。首次部署前需把该域名作为 zone 加入 Cloudflare 账号，并创建 R2 存储桶 `ga-guardian-forms` 和 `greatacademy`。
-- `pnpm nx run server:build` 用 rolldown 把 API 服务器打包成 `apps/server/dist/server.mjs`，旁边附一份迁移。服务器从 `deploy/k8s` 部署到集群（[架构](architecture.zh-CN.md) §6、[它的 README](../deploy/k8s/README.zh-CN.md)）：`mise run k8s:push` 构建并推送镜像，`kubectl apply -k deploy/k8s` 应用清单，由 CronJob `migrate` 创建的 Job 执行迁移。
+- `pnpm nx run server:build` 用 rolldown 把 API 服务器打包成 `apps/server/dist/server.mjs`，旁边附一份迁移。服务器从 `deploy/k8s` 部署到集群（[架构](architecture.zh-CN.md) §6、[它的 README](../deploy/k8s/README.zh-CN.md)）：`mise run k8s:push` 构建并推送镜像，`kubectl apply -k deploy/k8s` 应用清单，每个 API pod 在服务器启动前于 init 容器中执行迁移。
 
 管理后台位于 `/admin`。先在账号上以成年人身份回答年龄问题，再用 `pnpm nx run db:grant-admin -- <email>` 授予角色；在集群中用 `kubectl -n greatacademy exec deploy/api -- node server.mjs grant-admin <email>`。每个市场一开始都不向未成年人开放，所以试用儿童账号之前要先在后台开放一个市场。要运行一次每日的保存期限规则，或每刻钟一次的费用检查和文章判定：
 
