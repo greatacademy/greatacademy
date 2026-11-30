@@ -53,6 +53,29 @@ describe("speechChecker", () => {
     expect(speechChecker.check({ mode: "repeat", reference: "我去商店买书" }, heard("我去书店")).correct).toBe(false);
   });
 
+  it("counts a word added to a text as one missed, but not a filler or a word said again", () => {
+    const read = { mode: "read", reference: "My bike is better than yours." };
+    const more = speechChecker.check(read, heard("My bike is more better than yours."));
+    expect(more.correct).toBe(false);
+    expect(more.feedback?.en).toBe("We heard “My bike is more better than yours”. Say only the words of the text, without: more.");
+    expect(more.feedback?.["zh-CN"]).toBe("我们听到的是“My bike is more better than yours”。只说原文中的词，不要加：more。");
+    expect(speechChecker.check({ mode: "repeat", reference: "He can ride a bike." }, heard("He can to ride a bike.")).correct).toBe(false);
+    expect(speechChecker.check(read, heard("My bike, um, my bike is better than yours.")).correct).toBe(true);
+    expect(speechChecker.check(read, heard("My my bike is better than than yours.")).correct).toBe(true);
+    // In a long text a word read in place of another is one slip, and so is a word added; two are too many.
+    const passage = {
+      mode: "read",
+      reference:
+        "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty",
+    };
+    const words = passage.reference.split(" ");
+    const swap = [...words];
+    swap[3] = "door";
+    expect(speechChecker.check(passage, heard(swap.join(" "))).correct).toBe(true);
+    expect(speechChecker.check(passage, heard([...words.slice(0, 5), "and", ...words.slice(5)].join(" "))).correct).toBe(true);
+    expect(speechChecker.check(passage, heard([...swap.slice(0, 5), "and", ...swap.slice(5)].join(" "))).correct).toBe(false);
+  });
+
   it("accepts a word heard, and rejects another word naming the word to listen for", () => {
     expect(speechChecker.check(repeat, heard("Sheep.")).correct).toBe(true);
     const wrong = speechChecker.check(repeat, heard("Ship."));

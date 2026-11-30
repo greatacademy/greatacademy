@@ -311,6 +311,21 @@ export function asWritten(reference: string, heard: readonly string[]): string[]
   return out;
 }
 
+/** FILLERS are the sounds a reader makes while thinking, which are never words added to a text. */
+const FILLERS: ReadonlySet<string> = new Set(["um", "umm", "uh", "uhm", "er", "erm", "ah", "eh", "hmm", "mm"]);
+
+/**
+ * addedWords are the words heard that a reference does not have, beyond those read in place of one of its words, which
+ * count once as missed: "more" in "more better". A filler is not one, nor a word of the text said again, as when a
+ * reader goes back to the start of a phrase.
+ */
+export function addedWords(reference: readonly string[], heard: readonly string[]): string[] {
+  const words = new Set(reference);
+  const extra = heard.filter((w) => !words.has(w) && !FILLERS.has(w));
+  const missed = reference.length - heardInOrder(reference, heard);
+  return extra.slice(Math.min(missed, extra.length));
+}
+
 /** missedWords lists the words of a reference that were not heard in order, at most a few. */
 function missedWords(reference: readonly string[], heard: readonly string[]): string[] {
   const missed: string[] = [];
@@ -347,7 +362,8 @@ function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
 /**
  * speechChecker judges what was heard in a recording; expected is
  * SpeechExpected. Repeating and reading aloud need the reference's words heard
- * in order (all of a short one, READ_SHARE of a longer one), compared by how
+ * in order (all of a short one, READ_SHARE of a longer one), each word added
+ * counting as one missed (addedWords), compared by how
  * they sound where a service spells them otherwise (asWritten), and, when
  * pronunciation was assessed, an accuracy that an understood accent reaches;
  * saying a sentence needs one of the accepted sentences, word for word.
@@ -371,11 +387,25 @@ export const speechChecker: Checker = {
     const as = asWritten(e.reference ?? "", said);
     const got = heardInOrder(reference, as);
     const need = reference.length <= 4 ? reference.length : Math.ceil(reference.length * READ_SHARE - 1e-9);
-    if (got < need) {
+    const added = addedWords(reference, as);
+    if (got < need && added.length === 0) {
       const missed = missedWords(reference, as).join(", ");
       return {
         correct: false,
         feedback: t(`${we.en} Listen again for: ${missed}.`, `${we.zh}再听一听这些词：${missed}。`),
+      };
+    }
+    if (got - added.length < need) {
+      const extra = added.slice(0, 5).join(", ");
+      const missed = missedWords(reference, as).join(", ");
+      return {
+        correct: false,
+        feedback: missed
+          ? t(
+              `${we.en} Listen again for: ${missed}. Say only the words of the text, without: ${extra}.`,
+              `${we.zh}再听一听这些词：${missed}。只说原文中的词，不要加：${extra}。`,
+            )
+          : t(`${we.en} Say only the words of the text, without: ${extra}.`, `${we.zh}只说原文中的词，不要加：${extra}。`),
       };
     }
     const bar = e.minAccuracy ?? MIN_ACCURACY;
