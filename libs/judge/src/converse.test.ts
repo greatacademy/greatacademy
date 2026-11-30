@@ -2,6 +2,7 @@ import { createModels, fauxAssistantMessage, fauxProvider, fauxText, fauxToolCal
 import { describe, expect, it } from "vitest";
 
 import { CONVERSATION_PROMPTS, converse, ReplyRejected } from "./converse.ts";
+import { forcedToolChoice } from "./provider.ts";
 
 function setup() {
   const faux = fauxProvider();
@@ -73,5 +74,14 @@ describe("converse", () => {
     await converse(models, model, request);
     expect(seen).not.toContain("kid@example.com");
     expect(seen).toContain("[email]");
+  });
+});
+
+describe("forcedToolChoice", () => {
+  it("asks each API for a tool call in its own terms, and leaves an unknown API to choose", () => {
+    expect(forcedToolChoice("openai-completions")).toBe("required");
+    expect(forcedToolChoice("anthropic-messages")).toBe("any");
+    expect(forcedToolChoice("google-generative-ai")).toBe("any");
+    expect(forcedToolChoice("something-else")).toBeUndefined();
   });
 });

@@ -2,6 +2,7 @@ import { type Api, type Model, type Models, type Tool, validateToolCall } from "
 import { bool, obj, str } from "@earendil-works/pi-schema";
 
 import type { JudgeOptions, Usage } from "./judge.ts";
+import { forcedToolChoice } from "./provider.ts";
 import { redact } from "./redact.ts";
 
 /** MAX_LINE_CHARS is the longest line of a conversation sent to a model; a longer one is refused before any call. */
@@ -142,6 +143,7 @@ export async function converse(
     {
       temperature: 0.7,
       maxTokens: options.maxTokens ?? 400,
+      ...(forcedToolChoice(model.api) && { toolChoice: forcedToolChoice(model.api) }),
       ...(options.signal ? { signal: options.signal } : {}),
       ...(options.telemetry ? { telemetry: options.telemetry } : {}),
       ...(options.headers ? { headers: { ...options.headers } } : {}),

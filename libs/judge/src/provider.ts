@@ -109,3 +109,15 @@ export function configure(config: ProviderConfig, modelId: string): Configured {
   models.setProvider(provider);
   return { models, model, gateway };
 }
+
+/**
+ * forcedToolChoice is the tool choice that makes a model answer by calling one of its tools, in the terms of its API:
+ * some models, such as DeepSeek's, otherwise answer a turn in plain text. An API that names none is left to choose.
+ */
+export function forcedToolChoice(api: string): "required" | "any" | undefined {
+  if (["openai-completions", "openai-responses", "azure-openai-responses", "openai-codex-responses", "pi-messages"].includes(api))
+    return "required";
+  if (["anthropic-messages", "bedrock-converse-stream", "google-generative-ai", "google-vertex", "mistral-conversations"].includes(api))
+    return "any";
+  return undefined;
+}
