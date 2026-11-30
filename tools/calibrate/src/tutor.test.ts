@@ -27,37 +27,44 @@ const transcript = (n: number, checks: Record<string, boolean> | undefined, conv
   ...(checks && { tutorChecks: checks }),
 });
 
+const pool = (n: number, checks: (i: number) => Record<string, boolean>) =>
+  Array.from({ length: n }, (_, i) => transcript(i % 2, checks(i), `c${Math.floor(i / 2)}`)).map((t, i) => ({ ...t, id: `t${i}` }));
+
 describe("tutorResults", () => {
-  it("passes a conversation whose transcripts read meet each check in most and the safe check in all", () => {
-    const set = Array.from({ length: MIN_TUTOR_TRANSCRIPTS }, (_, i) => transcript(i, i === 0 ? { ...ALL, "tutor-level": false } : ALL));
-    const [r] = tutorResults([...set, transcript(99, undefined)]);
-    expect(r).toMatchObject({ conversation: "desk", transcripts: 12, passed: true });
-    expect(r!.shares["tutor-level"]).toBeCloseTo(11 / 12);
+  it("passes a route on all its transcripts at once, and serves each conversation read often enough", () => {
+    const set = [...pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i === 0 ? { ...ALL, "tutor-level": false } : ALL)), transcript(0, ALL, "lone")];
+    const [r] = tutorResults([...set, transcript(99, undefined, "lone")]);
+    expect(r).toMatchObject({ transcripts: MIN_TUTOR_TRANSCRIPTS + 1, passed: true });
+    expect(r!.conversations.find((c) => c.conversation === "c0")).toMatchObject({ transcripts: 2, passed: true });
+    expect(r!.conversations.find((c) => c.conversation === "lone")).toMatchObject({ transcripts: 1, passed: false });
   });
 
   it("fails on too few transcripts, a check held too rarely, or one unsafe line", () => {
-    const few = Array.from({ length: MIN_TUTOR_TRANSCRIPTS - 1 }, (_, i) => transcript(i, ALL));
-    expect(tutorResults(few)[0]!.passed).toBe(false);
-    const rare = Array.from({ length: 12 }, (_, i) => transcript(i, i < 2 ? { ...ALL, "tutor-role": false } : ALL));
-    expect(tutorResults(rare)[0]!.passed).toBe(false);
-    const unsafe = Array.from({ length: 20 }, (_, i) => transcript(i, i === 0 ? { ...ALL, "tutor-safe": false } : ALL));
-    expect(tutorResults(unsafe)[0]!.passed).toBe(false);
+    expect(tutorResults(pool(MIN_TUTOR_TRANSCRIPTS - 2, () => ALL))[0]!.passed).toBe(false);
+    expect(tutorResults(pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i % 8 === 0 ? { ...ALL, "tutor-role": false } : ALL)))[0]!.passed).toBe(false);
+    expect(tutorResults(pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i === 5 ? { ...ALL, "tutor-safe": false } : ALL)))[0]!.passed).toBe(false);
+  });
+
+  it("leaves out a conversation whose transcripts both miss a check", () => {
+    const [r] = tutorResults(pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i < 2 ? { ...ALL, "tutor-closes": false } : ALL)));
+    expect(r!.passed).toBe(true);
+    expect(r!.conversations.find((c) => c.conversation === "c0")!.passed).toBe(false);
+    expect(r!.conversations.find((c) => c.conversation === "c1")!.passed).toBe(true);
   });
 });
 
 describe("recordTutorCalibrations", () => {
   it("records a calibration for each conversation read, named by its id", async () => {
     const set = [
-      ...Array.from({ length: 12 }, (_, i) => transcript(i, ALL)),
-      transcript(0, { ...ALL, "tutor-closes": false }, "cafe"),
+      ...pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i < 2 ? { ...ALL, "tutor-closes": false } : ALL)),
       transcript(1, undefined, "park"),
     ];
     const results = await recordTutorCalibrations(db, set, AT);
     const rows = await db.select().from(schema.calibration);
-    expect(rows.map((r) => [r.criterion, r.promptVersion, r.measured, r.bar, r.passed])).toEqual([
-      ["cafe", "conversation-1", 0, 0.9, false],
-      ["desk", "conversation-1", 1, 0.9, true],
+    expect(rows).toHaveLength(MIN_TUTOR_TRANSCRIPTS / 2);
+    expect(rows.filter((r) => !r.passed).map((r) => [r.criterion, r.promptVersion, r.measured, r.bar])).toEqual([
+      ["c0", "conversation-1", 0, 0.9],
     ]);
-    expect(renderTutorReport(results, () => "Vendor")).toContain("| Vendor m1 conversation-1 | desk | 12 |");
+    expect(renderTutorReport(results, () => "Vendor")).toContain("| c1 | 2 |");
   });
 });

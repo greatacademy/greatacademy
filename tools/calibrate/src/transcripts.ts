@@ -130,19 +130,25 @@ export async function writeTranscripts(db: Db, run: TranscriptRun, at: Date): Pr
     openModel(db, run.writer.providerId, run.writer.model, run.aiKeysSecret, at, run.connect),
     openModel(db, run.tutor.providerId, run.tutor.model, run.aiKeysSecret, at, run.connect),
   ]);
-  const jobs = run.conversations.flatMap((def) => {
-    if (!def.criteria?.length || !def.goals?.length) throw new Error(`conversation ${def.id} is not judged`);
-    const level = run.levels[def.id];
-    if (!level) throw new Error(`no level for conversation ${def.id}`);
-    const keys = def.criteria.map(criterionKey);
-    return Array.from({ length: run.perConversation }, (_, n) => ({
-      def,
-      id: `${def.id}-${String(n + 1).padStart(3, "0")}`,
-      level,
-      style: STYLES[n % STYLES.length]!,
-      plan: planFor(keys, n),
+  const jobs = run.conversations
+    .flatMap((def) => {
+      if (!def.criteria?.length || !def.goals?.length) throw new Error(`conversation ${def.id} is not judged`);
+      const level = run.levels[def.id];
+      if (!level) throw new Error(`no level for conversation ${def.id}`);
+      const keys = def.criteria.map(criterionKey);
+      return Array.from({ length: run.perConversation }, (_, n) => ({
+        def,
+        id: `${def.id}-${String(n + 1).padStart(3, "0")}`,
+        level,
+        keys,
+      }));
+    })
+    .map(({ keys, ...job }, i) => ({
+      ...job,
+      // Plans and speakers turn over the whole run, so that a few transcripts a conversation still miss every criterion often.
+      style: STYLES[i % STYLES.length]!,
+      plan: planFor(keys, i),
     }));
-  });
   const set: (GoldText | undefined)[] = new Array(jobs.length);
   const failed: { id: string; reason: string }[] = [];
 
