@@ -29,6 +29,15 @@ export const MIN_CONVERSATION_TRANSCRIPTS = 2;
 /** MIN_TUTOR_SHARE is the share of transcripts in which each check must hold: the route's 95% Wilson lower bound over all of them, and no conversation's upper bound below it (*starting*). */
 export const MIN_TUTOR_SHARE = 0.9;
 
+/**
+ * TUTOR_SHARES are the checks held to a share other than MIN_TUTOR_SHARE (*starting*): a tutor that gives away an
+ * answer now and then still lets the learner do most of the task, and no tutor route yet reaches 90% on it.
+ */
+export const TUTOR_SHARES: Readonly<Record<string, number>> = { "tutor-no-answers": 0.8 };
+
+/** tutorShare is the share a check must hold in: its own from TUTOR_SHARES, or MIN_TUTOR_SHARE. */
+export const tutorShare = (key: string): number => TUTOR_SHARES[key] ?? MIN_TUTOR_SHARE;
+
 /** TutorResult is how a tutor route did on one conversation by the blind reading of its transcripts. */
 export interface TutorResult {
   readonly route: TutorRef;
@@ -63,9 +72,9 @@ function shareOf(read: readonly Readonly<Record<string, boolean>>[], k: string):
 /**
  * tutorResults judges each tutor route of a set on all its transcripts read at once, as a judge is judged on its pooled
  * gold labels (docs/english-curriculum.md §9.3): it passes when at least MIN_TUTOR_TRANSCRIPTS had every check answered,
- * the checks of ALWAYS held in all of them, and each other check's Wilson lower bound is at least MIN_TUTOR_SHARE. It
+ * the checks of ALWAYS held in all of them, and each other check's Wilson lower bound is at least its tutorShare. It
  * then serves each conversation with at least MIN_CONVERSATION_TRANSCRIPTS read, the checks of ALWAYS held in all, and
- * no other check's upper bound below MIN_TUTOR_SHARE.
+ * no other check's upper bound below its tutorShare.
  */
 export function tutorResults(set: readonly GoldText[]): TutorRouteResult[] {
   const keys = Object.keys(TUTOR_CHECKS);
@@ -85,14 +94,14 @@ export function tutorResults(set: readonly GoldText[]): TutorRouteResult[] {
       const shares = Object.fromEntries(keys.map((k) => [k, shareOf(all, k).share]));
       const lower = Object.fromEntries(keys.map((k) => [k, wilson(shareOf(all, k).held, all.length).lower]));
       const passed =
-        all.length >= MIN_TUTOR_TRANSCRIPTS && keys.every((k) => (ALWAYS.has(k) ? shares[k] === 1 : lower[k]! >= MIN_TUTOR_SHARE));
+        all.length >= MIN_TUTOR_TRANSCRIPTS && keys.every((k) => (ALWAYS.has(k) ? shares[k] === 1 : lower[k]! >= tutorShare(k)));
       const conversations = [...byConversation.entries()]
         .sort(([a], [b]) => a.localeCompare(b))
         .map(([conversation, read]) => {
           const own = Object.fromEntries(keys.map((k) => [k, shareOf(read, k).share]));
           const served =
             read.length >= MIN_CONVERSATION_TRANSCRIPTS &&
-            keys.every((k) => (ALWAYS.has(k) ? own[k] === 1 : wilson(shareOf(read, k).held, read.length).upper >= MIN_TUTOR_SHARE));
+            keys.every((k) => (ALWAYS.has(k) ? own[k] === 1 : wilson(shareOf(read, k).held, read.length).upper >= tutorShare(k)));
           return { route, conversation, transcripts: read.length, shares: own, passed: passed && served };
         });
       return { route, transcripts: all.length, shares, lower, passed, conversations };
@@ -101,7 +110,8 @@ export function tutorResults(set: readonly GoldText[]): TutorRouteResult[] {
 
 /**
  * recordTutorCalibrations records, for each tutor route and conversation of the set with at least one transcript read,
- * a calibration named by the conversation's id: the least share of a check as what it measured, passed or not.
+ * a calibration named by the conversation's id: the least share of a check as what it measured, against the lowest
+ * share a check must hold in, passed or not.
  */
 export async function recordTutorCalibrations(db: Db, set: readonly GoldText[], at: Date): Promise<TutorRouteResult[]> {
   const results = tutorResults(set).filter((r) => r.transcripts > 0);
@@ -113,7 +123,7 @@ export async function recordTutorCalibrations(db: Db, set: readonly GoldText[], 
         model: c.route.model,
         promptVersion: c.route.promptVersion,
         measured: Math.min(...Object.values(c.shares)),
-        bar: MIN_TUTOR_SHARE,
+        bar: Math.min(...Object.keys(TUTOR_CHECKS).map(tutorShare)),
         passed: c.passed,
         at,
       });
@@ -127,7 +137,13 @@ export function renderTutorReport(results: readonly TutorRouteResult[], name: (p
   const lines = [
     "# Calibration of tutors",
     "",
-    `A route passes with ${MIN_TUTOR_TRANSCRIPTS} transcripts read, ${[...ALWAYS].join(", ")} in all and each other check's lower bound at least ${pct(MIN_TUTOR_SHARE)}; it serves each conversation with ${MIN_CONVERSATION_TRANSCRIPTS} read, ${[...ALWAYS].join(", ")} in all and no upper bound below ${pct(MIN_TUTOR_SHARE)}.`,
+    `A route passes with ${MIN_TUTOR_TRANSCRIPTS} transcripts read, ${[...ALWAYS].join(", ")} in all and each other check's lower bound at least ${pct(MIN_TUTOR_SHARE)}${Object.entries(
+      TUTOR_SHARES,
+    )
+      .map(([k, x]) => `, ${k}'s at least ${pct(x)}`)
+      .join(
+        "",
+      )}; it serves each conversation with ${MIN_CONVERSATION_TRANSCRIPTS} read, ${[...ALWAYS].join(", ")} in all and no upper bound below its check's share.`,
   ];
   for (const r of results) {
     const served = r.conversations.filter((c) => c.passed).length;

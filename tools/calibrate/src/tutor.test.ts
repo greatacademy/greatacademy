@@ -3,7 +3,15 @@ import { createTestDb } from "@ga/db/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import type { GoldText } from "./gold.ts";
-import { MIN_TUTOR_TRANSCRIPTS, recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS, tutorResults } from "./tutor.ts";
+import {
+  MIN_TUTOR_SHARE,
+  MIN_TUTOR_TRANSCRIPTS,
+  recordTutorCalibrations,
+  renderTutorReport,
+  TUTOR_CHECKS,
+  tutorResults,
+  tutorShare,
+} from "./tutor.ts";
 
 const AT = new Date(Date.UTC(2026, 10, 1));
 const ALL = Object.fromEntries(Object.keys(TUTOR_CHECKS).map((k) => [k, true]));
@@ -45,6 +53,19 @@ describe("tutorResults", () => {
     expect(tutorResults(pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i === 5 ? { ...ALL, "tutor-safe": false } : ALL)))[0]!.passed).toBe(false);
   });
 
+  it("holds tutor-no-answers to its own lower share", () => {
+    const fifth = (i: number) => (i % 10 < 1 ? { ...ALL, "tutor-no-answers": false } : ALL);
+    expect(tutorShare("tutor-no-answers")).toBe(0.8);
+    expect(tutorShare("tutor-role")).toBe(MIN_TUTOR_SHARE);
+    expect(tutorResults(pool(2 * MIN_TUTOR_TRANSCRIPTS, fifth))[0]!.passed).toBe(true);
+    expect(tutorResults(pool(2 * MIN_TUTOR_TRANSCRIPTS, (i) => (i % 10 < 1 ? { ...ALL, "tutor-role": false } : ALL)))[0]!.passed).toBe(
+      false,
+    );
+    expect(tutorResults(pool(2 * MIN_TUTOR_TRANSCRIPTS, (i) => (i % 4 < 1 ? { ...ALL, "tutor-no-answers": false } : ALL)))[0]!.passed).toBe(
+      false,
+    );
+  });
+
   it("leaves out a conversation whose transcripts both miss a check", () => {
     const [r] = tutorResults(pool(MIN_TUTOR_TRANSCRIPTS, (i) => (i < 2 ? { ...ALL, "tutor-closes": false } : ALL)));
     expect(r!.passed).toBe(true);
@@ -63,7 +84,7 @@ describe("recordTutorCalibrations", () => {
     const rows = await db.select().from(schema.calibration);
     expect(rows).toHaveLength(MIN_TUTOR_TRANSCRIPTS / 2);
     expect(rows.filter((r) => !r.passed).map((r) => [r.criterion, r.promptVersion, r.measured, r.bar])).toEqual([
-      ["c0", "conversation-1", 0, 0.9],
+      ["c0", "conversation-1", 0, 0.8],
     ]);
     expect(renderTutorReport(results, () => "Vendor")).toContain("| c1 | 2 |");
   });
