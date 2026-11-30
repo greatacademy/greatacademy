@@ -3,6 +3,7 @@
 // the voice service and the conversation prompt `conversation-zh-1`; an admin gives each a route before it is offered.
 
 import type { ConversationDef, CourseDef, Text, UnitDef } from "@ga/content";
+import { CONVERSATION_CRITERIA } from "@ga/subject-chinese";
 
 import { conversationData } from "./conversation-data.ts";
 
@@ -47,6 +48,17 @@ export function checkConversations(data: readonly LevelConversation[]): void {
 
 checkConversations(conversationData);
 
+/** TASK_LINE begins the line of a scenario that says what the learner must do. */
+const TASK_LINE = "The learner's task: ";
+
+/** goalsOf are a conversation's goals, for the judge: the scenario's line on the learner's task. */
+export function goalsOf(c: LevelConversation): readonly string[] {
+  const line = c.scenario.find((l) => l.startsWith(TASK_LINE));
+  if (!line) throw new Error(`conversation ${c.id} has no line on the learner's task`);
+  const goal = line.slice(TASK_LINE.length).trim();
+  return [goal.charAt(0).toUpperCase() + goal.slice(1)];
+}
+
 /** chineseConversations are the subject's conversations, spoken in Mandarin. */
 export const chineseConversations: readonly ConversationDef[] = conversationData.map((c) => ({
   id: c.id,
@@ -57,6 +69,8 @@ export const chineseConversations: readonly ConversationDef[] = conversationData
   spoken: "zh-CN",
   tutor: "conversation-zh",
   minutes: 5,
+  goals: goalsOf(c),
+  criteria: CONVERSATION_CRITERIA,
 }));
 
 /** withConversations closes a level's units with its conversations and lists them as the course's. */
