@@ -1473,7 +1473,7 @@ export const clauseTopics: readonly TopicDef[] = [
       "Compare *a quiet room* with *She closed the door quietly*: *quiet* describes the noun *room*, whereas *quietly* describes the action *closed*. Choosing between an adjective and an adverb depends on what the word describes.",
       "对比 *a quiet room* 和 *She closed the door quietly*：*quiet* 修饰名词 *room*，而 *quietly* 修饰动作 *closed*。该用形容词还是副词，取决于它修饰的对象。",
     ),
-    prerequisites: ["nouns-and-pronouns"],
+    prerequisites: ["adjectives-that-compare"],
     encompasses: [],
     xp: 10,
     knowledgePoints: [

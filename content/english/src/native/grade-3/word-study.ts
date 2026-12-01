@@ -666,7 +666,7 @@ export const wordStudyTopics: readonly TopicDef[] = [
       "Two words joined into one whose meaning comes from both, like sun and flower, or earth and worm.",
       "由两个词合成一个词，意思来自这两个词，比如 sun 和 flower，earth 和 worm。",
     ),
-    ["base-words-and-affixes"],
+    ["naming-words"],
     [
       point(
         "splitting-a-compound",

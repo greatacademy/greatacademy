@@ -532,6 +532,7 @@ topic capital-and-small-letters matching-capital-and-small-letters words-in-capi
 topic capitalizing-names-and-titles proper-nouns titles-of-works
 topic capitals-and-end-punctuation capitals end-marks
 topic capitals-for-events-and-eras fixing-a-capital which-words-need-capitals
+topic capitals-for-holidays-and-places the-names-that-get-capitals
 topic capitals-for-names days-and-places names-of-people-and-pets
 topic capitals-in-titles-and-headings after-a-colon-in-a-title capitalizing-a-title the-word-that-stays-small
 topic causative-have-and-get get order write
@@ -544,6 +545,7 @@ topic character-change from-beginning-to-end the-event-that-changes-them
 topic character-foils the-trait-the-foil-highlights what-the-pairing-does
 topic characterization reading-the-trait telling-or-showing
 topic characters character-feelings character-traits
+topic characters-see-it-differently each-ones-view
 topic checking-a-claim-against-the-evidence claims-that-go-too-far what-the-data-say
 topic choosing-a-closing-sentence choosing-a-closing-that-fits finding-the-closing-sentence
 topic choosing-a-hook the-hook-that-fits-the-topic the-kind-of-a-hook
@@ -694,6 +696,7 @@ topic finding-scholarly-sources telling-sources-apart the-source-for-the-need
 topic first-and-last-letters the-first-letter the-last-letter
 topic first-conditional if-part result write
 topic firsthand-and-secondhand-accounts what-each-account-shows which-kind-of-account
+topic fixing-my-sentences fix-a-missing-ending fix-the-pronoun fix-the-word-in-bold
 topic fixing-run-ons fixing-with-a-conjunction fixing-with-a-period
 topic following-a-thought-experiment what-the-case-is-meant-to-show which-step-is-this
 topic foreshadowing-and-flashback hints-and-memories where-the-hint-points
@@ -1197,6 +1200,7 @@ topic quote-paraphrase-or-summary quotation-paraphrase-or-summary which-to-use-f
 topic quoting-a-primary-source changing-a-quotation-fairly how-is-the-quotation-used
 topic quoting-accurately an-exact-quotation the-quotation-that-supports-an-inference
 topic quoting-and-paraphrasing choosing-a-paraphrase quotation-paraphrase-or-plagiarism
+topic reading-a-diagram what-the-labels-tell
 topic reading-a-founding-document the-plain-meaning what-the-passage-does
 topic reading-a-letter who-wrote-it-to-whom-and-when why-it-was-written
 topic reading-a-news-article the-five-ws-in-a-lead why-the-facts-come-in-that-order
@@ -1237,8 +1241,10 @@ topic reading-words-with-silent-e choosing-the-picture-for-a-silent-e-word choos
 topic reading-words-with-suffixes the-word-for-a-meaning what-the-word-means
 topic reading-words-with-vowel-teams choosing-the-picture-for-a-vowel-team-word choosing-the-word-with-a-vowel-team
 topic reading-workplace-documents what-a-document-asks-of-you what-you-must-do
+topic rearranging-a-sentence same-meaning-new-order
 topic reasoning conclusions-that-fit connecting-evidence-to-claim
 topic reasons-an-author-gives the-reason-for-the-point
+topic reasons-that-support-a-point which-reason-goes-with-it
 topic recognizing-gothic-elements how-the-writer-builds-dread the-gothic-element
 topic reducing-nominalizations the-verb-set-free what-weakens-the-sentence
 topic reflexive-pronouns choosing-reflexive-pronouns telling-correct-reflexive-forms
@@ -1298,6 +1304,7 @@ topic some-and-any change choose type
 topic some-of-whom-and-whose a-quantity-and-a-relative-pronoun whose-for-people-and-things
 topic sorting-and-defining-words group-and-what-is-special the-group
 topic sorting-words-into-groups which-group
+topic sound-and-rhythm-in-poems what-makes-the-beat
 topic sound-devices alliteration-onomatopoeia-rhyme rhyme-scheme
 topic spelling-able-and-ible choosing-able-or-ible typing-able-and-ible-words
 topic spelling-ant-and-ent ending-from-a-related-word typing-ant-and-ent-words
@@ -1357,6 +1364,7 @@ topic text-features-in-science the-feature-to-use what-a-heading-promises
 topic text-structures naming-the-structure problem-and-solution
 topic the-article-the choose type
 topic the-cumulative-impact-of-word-choice the-tone-the-words-build what-the-pattern-of-words-does
+topic the-focus-of-each-paragraph the-second-paragraph
 topic the-heros-journey how-the-journey-changes-the-hero the-stage-of-the-journey
 topic the-literary-present text-or-history the-tense-for-a-text
 topic the-main-topic-of-a-text the-best-title what-is-it-mostly-about
@@ -1427,6 +1435,7 @@ topic who-is-telling-the-story a-character-or-someone-outside who-says-it
 topic who-which-and-that which-after-a-comma who-which-or-that whose-or-whos
 topic who-whoever-whom-whomever the-clause-not-the-preposition the-job-in-the-clause the-right-form
 topic why-characters-act the-detail-that-shows-a-motive the-motive-behind-an-action
+topic why-the-author-wrote-it the-authors-purpose
 topic will-for-the-future form plan-or-now write
 topic wish-and-if-only past present write
 topic word-analogies completing-an-analogy how-two-words-relate
@@ -1927,6 +1936,7 @@ topic writing-a-gothic-tale a-setting-full-of-dread the-secret-and-the-revelatio
 topic writing-a-headline-and-lead the-best-headline the-best-lead
 topic writing-a-heros-trial showing-the-change stakes-and-a-choice
 topic writing-a-history-explanation explaining-how-it-worked from-notes-to-an-explanation
+topic writing-a-how-to-or-report facts-or-steps-that-build
 topic writing-a-how-to-paragraph steps-in-order
 topic writing-a-lab-conclusion a-conclusion-the-data-support the-part-of-the-conclusion
 topic writing-a-letter-of-advice advice
@@ -1979,6 +1989,7 @@ topic writing-a-short-note asking-and-thanking telling
 topic writing-a-short-script a-scene-with-a-problem dialogue-and-directions
 topic writing-a-sports-column a-position-and-examples answering-the-other-side
 topic writing-a-story story
+topic writing-a-story-with-an-ending details-and-an-ending
 topic writing-a-summary in-your-own-words main-idea-and-key-points
 topic writing-a-suspense-story building-the-tension pacing-the-climax
 topic writing-a-tall-tale a-hero-and-an-ending-that-explains exaggeration-that-grows
@@ -2028,6 +2039,7 @@ topic writing-an-opinion-essay opinion-essay
 topic writing-an-opinion-paragraph closing-an-opinion opinion-and-reasons
 topic writing-an-opinion-piece a-paragraph-for-each-reason facts-for-every-reason
 topic writing-an-opinion-sentence an-opinion-with-a-reason
+topic writing-an-opinion-with-reasons two-reasons-linked
 topic writing-capital-letters-for-names choose write
 topic writing-capitals-and-periods choose write
 topic writing-comparisons choose most write

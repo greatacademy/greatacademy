@@ -872,8 +872,8 @@ export const thinkingReadingTopics: readonly TopicDef[] = [
       "Two friends argue over a melon until a crow flies off with it—the story is about a melon, yet the lesson is that fighting over something can make everyone lose it. A story's lesson reaches beyond the characters to life itself.",
       "两个朋友为抢一个瓜吵个不停，结果乌鸦把瓜叼走了——故事讲的是抢瓜，道理却是争抢可能让双方两手空空。故事的寓意超越具体情节，指向每个人都能用上的生活道理。",
     ),
-    prerequisites: ["characters"],
-    encompasses: [{ topic: "characters", weight: 0.2 }],
+    prerequisites: ["how-characters-feel"],
+    encompasses: [{ topic: "how-characters-feel", weight: 0.2 }],
     xp: 12,
     knowledgePoints: [
       point(

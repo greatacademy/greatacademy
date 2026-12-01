@@ -1591,7 +1591,7 @@ export const grammarTopics: readonly TopicDef[] = [
       "A noun that names a group as one thing, such as a herd of goats, a team or a class, and takes a singular verb when the group acts as one.",
       "把一个群体当作一个整体来称呼的名词，比如 a herd of goats、a team、a class；当群体作为整体行动时，用单数动词。",
     ),
-    ["plural-nouns", "simple-verb-tenses"],
+    ["irregular-plurals"],
     [
       point(
         "finding-the-collective-noun",

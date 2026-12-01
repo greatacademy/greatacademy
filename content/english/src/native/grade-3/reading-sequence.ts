@@ -517,7 +517,7 @@ export const sequenceTopics: readonly TopicDef[] = [
       "A procedure, such as an experiment, gives steps that must be done in order, with what to use and what to look for.",
       "操作步骤（比如一个实验）给出必须按顺序完成的步骤，以及要用什么、要观察什么。",
     ),
-    ["sequence-in-texts"],
+    ["writing-steps-with-first-and-next"],
     [
       point(
         "ordering-the-steps",
@@ -551,7 +551,7 @@ export const sequenceTopics: readonly TopicDef[] = [
       "Two texts about the same topic share some key points, and each adds others.",
       "关于同一话题的两篇文章有一些相同的要点，每篇又补充了别的要点。",
     ),
-    ["supporting-details"],
+    ["the-main-topic-of-a-text"],
     [
       point(
         "a-point-both-make",

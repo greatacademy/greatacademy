@@ -102,6 +102,73 @@ export const NATIVE_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the writing end with a sentence that closes the events, such as how it turned out or how the child felt at the end?",
     quoteWhenMet: true,
   },
+  // Grade 2: a paragraph the child writes, or dictates, on their own. Spelling is not judged.
+  {
+    id: "g2-opinion-states",
+    version: "1",
+    question: "Does the writing introduce the topic or book it is about and state an opinion about it?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-opinion-reasons",
+    version: "1",
+    question: "Does the writing give at least two reasons that support the opinion?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-opinion-linking",
+    version: "1",
+    question: "Does the writing join an opinion and its reasons with linking words such as because, and or also?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-opinion-closing",
+    version: "1",
+    question: "Does the writing end with a concluding sentence, such as the opinion said again in other words?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-info-topic",
+    version: "1",
+    question: "Does the writing introduce the topic, or what is being made or done, in its first sentence or two?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-info-facts",
+    version: "1",
+    question: "Does the writing develop the topic with at least three facts, definitions or steps?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "g2-info-closing",
+    version: "1",
+    question: "Does the writing end with a concluding sentence that sums up the topic or the result?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-story-sequence",
+    version: "1",
+    question: "Does the writing tell an event, or a short sequence of events, in the order it happened?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "g2-story-details",
+    version: "1",
+    question: "Does the writing include details of actions, thoughts or feelings that show what the event was like?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-story-time-words",
+    version: "1",
+    question: "Does the writing use words that signal the order of events, such as first, then, after that or finally?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g2-story-closing",
+    version: "1",
+    question: "Does the writing end with a sense of closure, such as how it turned out or what the child felt or learned?",
+    quoteWhenMet: true,
+  },
   // Grades 3 to 5: a story.
   {
     id: "g35-narrative-situation",

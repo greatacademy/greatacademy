@@ -32,7 +32,6 @@ const units: readonly UnitDef[] = [
     {
       words: [
         "reading-multisyllable-words",
-        "context-clues",
         "words-for-character-traits",
         "words-of-folk-tales",
         "words-for-feelings",
@@ -45,7 +44,7 @@ const units: readonly UnitDef[] = [
         "capitals-and-end-punctuation",
         "abstract-nouns",
       ],
-      reading: ["making-inferences", "characters", "lesson-of-a-story", "setting-problem-and-solution"],
+      reading: ["making-inferences", "characters", "setting-problem-and-solution"],
       writing: ["adding-details-to-a-sentence"],
     },
     "stories-and-fables",
@@ -60,9 +59,8 @@ const units: readonly UnitDef[] = [
         "words-of-plant-life",
         "words-of-farms-and-gardens",
         "words-for-growth-and-change",
-        "compound-words",
       ],
-      grammar: ["plural-nouns", "adjectives-and-adverbs", "coordinating-conjunctions"],
+      grammar: ["plural-nouns", "coordinating-conjunctions"],
       reading: ["main-idea", "sequence-in-texts"],
       writing: ["expanding-with-because-but-so", "expanding-ideas-in-your-own-words"],
     },
@@ -79,7 +77,7 @@ const units: readonly UnitDef[] = [
         "words-for-danger-and-safety",
         "homophones",
       ],
-      grammar: ["simple-verb-tenses", "subordinating-conjunctions", "collective-nouns"],
+      grammar: ["simple-verb-tenses", "subordinating-conjunctions"],
       reading: ["supporting-details", "answering-questions-from-the-text"],
       writing: ["combining-with-conjunctions", "identifying-topic-sentences", "grouping-related-facts"],
     },
@@ -106,7 +104,7 @@ const units: readonly UnitDef[] = [
   unit(
     t("Our World on a Map", "地图上的世界"),
     {
-      words: ["words-of-maps", "words-of-land-and-water", "words-for-places-and-directions", "using-a-dictionary-and-glossary"],
+      words: ["words-of-maps", "words-of-land-and-water", "words-for-places-and-directions"],
       grammar: ["capitalizing-names-and-titles", "commas-in-dates-addresses-and-letters"],
       reading: ["reading-a-letter"],
       writing: ["parts-of-a-friendly-letter", "writing-a-friendly-letter"],
@@ -130,7 +128,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-ancient-china", "words-of-walls-and-watchtowers", "words-for-thinking-and-wondering"],
       grammar: ["action-and-linking-verbs", "punctuating-dialogue"],
-      reading: ["point-of-view", "comparing-two-stories", "character-change"],
+      reading: ["point-of-view", "character-change"],
       writing: ["choosing-a-story-opening", "ending-a-story", "writing-a-fable"],
     },
     "along-the-yellow-river",
@@ -141,7 +139,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["multiple-meaning-words", "words-of-forces-and-motion", "words-of-magnets", "words-for-explaining-how"],
       grammar: ["pronoun-antecedent-agreement"],
-      reading: ["steps-in-a-procedure", "two-texts-on-one-topic"],
+      reading: [],
       writing: ["writing-a-how-to-paragraph", "answering-a-question-in-sentences"],
     },
     "pushes-pulls-and-magnets",

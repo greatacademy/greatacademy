@@ -67,7 +67,7 @@ const units: readonly UnitDef[] = [
         "words-for-systems-and-functions",
         "words-of-the-senses-and-nerves",
       ],
-      grammar: ["compound-subjects-and-predicates", "reflexive-pronouns"],
+      grammar: ["compound-subjects-and-predicates"],
       reading: ["skimming-and-scanning", "how-authors-support-points"],
       writing: ["paraphrasing-a-sentence", "writing-a-summary"],
     },
@@ -139,7 +139,7 @@ const units: readonly UnitDef[] = [
     t("Plays for the Stage", "舞台上的戏剧"),
     {
       words: ["words-of-plays-and-theater", "words-of-comedy-and-drama", "words-for-speaking", "using-a-thesaurus"],
-      grammar: ["choosing-punctuation-for-effect", "formal-and-informal-english"],
+      grammar: ["choosing-punctuation-for-effect"],
       reading: ["parts-of-a-play", "poem-play-or-story", "story-and-script", "what-characters-say-and-think"],
       writing: ["script-format", "writing-a-short-script"],
     },

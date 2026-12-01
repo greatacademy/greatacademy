@@ -777,7 +777,7 @@ export const infoTopics4: readonly TopicDef[] = [
       "A geyser does not just shoot water into the sky by magic—rainwater seeps down, hot rock heats it, pressure builds in a narrow tube, and steam blasts upward. Reading an explanation means tracking both the steps and the reasons behind each one.",
       "间歇泉并不是凭空把水喷向天空——雨水渗入地下，滚烫的岩石将其加热，狭窄管道里压力积聚，最后蒸汽和水柱冲天而出。读懂说明文，既要理清步骤，也要抓住每一步背后的原因。",
     ),
-    prerequisites: after("steps-in-a-procedure"),
+    prerequisites: after("steps-in-a-procedure", "sequence-in-texts"),
     encompasses: [{ topic: "sequence-in-texts", weight: 0.2 }],
     xp: 14,
     strand: "reading",
