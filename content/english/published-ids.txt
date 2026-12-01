@@ -257,6 +257,7 @@ topic an-analytical-thesis is-it-an-analytical-thesis the-sharper-thesis
 topic analogies-and-allusions-in-word-choice what-the-comparison-adds
 topic analysis-not-summary summary-or-analysis turning-summary-into-analysis
 topic analyzing-historical-documents how-far-to-trust-it questioning-a-document
+topic analyzing-long-sentences finding-the-core naming-the-part
 topic analyzing-prose-style choosing-a-style naming-a-style
 topic and-but-and-or the-comma-before-the-joining-word the-joining-word
 topic answering-a-question-in-sentences backing-the-answer-with-a-detail turning-the-question-around
@@ -678,6 +679,7 @@ topic elliptical-clauses the-pronoun-in-a-comparison what-the-clause-leaves-out
 topic ending-a-narrative the-ending-that-follows the-ending-that-looks-back
 topic ending-a-story an-ending-that-fits an-ending-that-solves-the-problem
 topic endings-that-change-a-word the-base-word what-the-ending-tells
+topic english-and-chinese-grammar-compared the-english-way where-chinese-shows-through
 topic epic-conventions naming-the-convention what-the-convention-does
 topic euphemisms euphemism-for-a-plain-word what-a-euphemism-means
 topic evaluating-a-review the-best-supported-judgment what-the-sentence-does
@@ -1408,6 +1410,7 @@ topic text-structures naming-the-structure problem-and-solution
 topic the-article-the choose type
 topic the-cumulative-impact-of-word-choice the-tone-the-words-build what-the-pattern-of-words-does
 topic the-focus-of-each-paragraph the-second-paragraph
+topic the-future-in-the-past looking-forward-from-the-past moving-the-future-into-the-past
 topic the-heros-journey how-the-journey-changes-the-hero the-stage-of-the-journey
 topic the-literary-present text-or-history the-tense-for-a-text
 topic the-main-topic-of-a-text the-best-title what-is-it-mostly-about

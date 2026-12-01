@@ -2137,4 +2137,7 @@ export const taughtTopics: readonly string[] = [
   "pictures-and-media-in-a-story",
   "dialects-and-registers-in-stories",
   "a-research-project-from-several-sources",
+  "english-and-chinese-grammar-compared",
+  "the-future-in-the-past",
+  "analyzing-long-sentences",
 ];

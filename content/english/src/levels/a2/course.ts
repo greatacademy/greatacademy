@@ -168,7 +168,7 @@ const units: readonly UnitDef[] = [
     t("Jobs and Dreams", "工作和梦想"),
     {
       words: ["a2-words-jobs-2", "a2-words-work-life", "a2-words-ambitions", "a2-words-everyday-ideas"],
-      grammar: ["subject-and-object-questions"],
+      grammar: ["subject-and-object-questions", "english-and-chinese-grammar-compared"],
       writing: ["writing-about-your-dream-job"],
       listening: ["a2-listening-jobs-and-dreams"],
       speaking: ["a2-speaking-jobs-and-dreams", "a2-answering-jobs-and-dreams"],
