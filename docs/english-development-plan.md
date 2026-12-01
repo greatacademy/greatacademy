@@ -15,6 +15,7 @@ This document turns the design in [English Curriculum](english-curriculum.md) in
 | 2 Reading and writing | Graded reading, knowledge units, paragraphs and essays judged by AI | Gold sets, model keys | Gate G2 |
 | 3 Level courses | A1 and A2 by themes with all four skills, then B1; audio, recording, S1 to S4 | Speech vendors, synthetic calibration sets | Gate G3 |
 | 4 Conversation and both ends | S5 and S6 on the voice service, phonics, college writing, exam courses | The Kubernetes cluster | Each course meets its criteria |
+| 5 Fit for self-study | Every course taught to a learner alone: words heard, a child's courses read aloud, options and pools of Chinese's standard, pictures | Teachers to read samples | Gate EG10 |
 
 ```text
 G0 ─► E1 first slice ─► G1 ─┬─► E2 reading ──────────┐
@@ -282,9 +283,73 @@ Curriculum §16 maps the native courses against CCSS ELA and the levels against 
 
 E9 is complete for a course when its map in curriculum §16 shows no gap that rules or available judgment can close, every topic is in `teaching-standard.ts`, and it passes sampling and review.
 
-## 7. Across All Stages
+## 7. Stage 5: Fit for Self-Study
 
-### 7.1 Testing
+Stages 1 to 4 built every course and E9.1 holds every topic to the teaching standard; this stage makes the courses teach a learner who works alone, as Stage 7 of the [Chinese plan](chinese-development-plan.md#9-stage-7-fit-for-self-study) did for Chinese. On 1 December 2026 the 23 courses were read offline at seeds 1 to 3, and the options, the kinds of answer, the recordings, the pictures and the pools of every course were counted. The milestones close what was found, in the order of the harm to a learner alone; E10.1 to E10.5 come before E9.2 to E9.4, and E10.6 and E10.7 after them, since E9 adds passages, prompts and topics. Each is checked by a test or the audit over every course.
+
+### E10.1 Hearing Every Word (M)
+
+**Found.** About 24,000 recordings exist, words among them, but problems play them only with their solutions: no word of a word topic's list has a play button beside it, so a learner, most of whom speak Chinese, reads a word on its lesson page without hearing it.
+
+**Build.** A play button beside every word of the lists of the level, grade, college and exam word topics and of the phonics picture words, as Chinese places them (`sayHtml` of `@ga/content`); a question plays, with its solution, the listed words its solution names, never before it is answered; recordings from `tools/audio`.
+
+**Done when.** A test: every word of a list in these topics has a recording and a button, and no question plays a word of its answer before it is answered.
+
+### E10.2 Grades 1 and 2 and Phonics for a Child (M)
+
+**Found.** Grades 1 and 2 and `english-phonics` are for children of five to eight who are learning to read, but their introductions, explanations, prompts and feedback are written text with no recording; only the words and sentences a problem plays are heard. A child cannot work through them without an adult reading aloud.
+
+**Build.** Every paragraph of an introduction, explanation, prompt and feedback in these courses in a child's words and with a recording of its own (`Text.audio`), played by the web app and the apps; each knowledge point draws its problems from fixed seeds, all recorded ahead of time by `tools/audio`; typing kept to the spelling the topic teaches.
+
+**Done when.** A test: every text of these courses has a recording, no grammar term appears that the course has not taught, and no question asks for typing other than the spelling it teaches.
+
+### E10.3 Options That Give the Answer Away (S)
+
+**Found.** Among the choice items whose options differ in length, the right option is the unique longest in 50 percent of grade 2 and 42 percent of TOEFL; the other courses lie between 26 and 38.
+
+**Build.** Wrong options as long and as specific as the right one, written as the misreadings a learner makes; clues that do not contain their answer.
+
+**Done when.** A test over every course at seeds 1 to 3: no course is above 40 percent, and no clue of a word question contains the word it asks for.
+
+### E10.4 Producing, Not Only Recognizing (M)
+
+**Found.** Twelve courses answer more than 70 percent of their knowledge points by a choice: grades 1, 2 and 4 to 9 (71 to 75), IELTS (77), and others lie at 55 to 70.
+
+**Build.** In the topics answered by choice alone, a knowledge point that produces: the word typed from its meaning or recording, the sentence rewritten, the form written, with the checkers the subject has.
+
+**Done when.** A test: no course answers more than 70 percent of its knowledge points by a choice, and every word topic holds a knowledge point answered by typing.
+
+### E10.5 Within Reach and One Right Answer (M)
+
+**Found.** Not yet measured: whether the example sentences, prompts, options and feedback of Pre-A1 to A2 use words above the learner's level, and whether a gap admits a second right word among its options or outside the answers its checker accepts.
+
+**Build.** A count over the levels of the words each text uses against the words taught before it, and over the gaps of the second answers their options or common words give; text and items rewritten where they fall short.
+
+**Done when.** A test: every text of Pre-A1 to A2 uses only words taught by that point or the subject's lexicon of basic words, and no wrong option of a gap is accepted by its checker.
+
+### E10.6 Enough Texts and Prompts (L)
+
+**Found.** Reading units hold 3 to 10 passages (163 units, 1,240 passages) and a judged knowledge point at least 12 tasks; Chinese brought both to twenty.
+
+**Build.** At least 20 passages for each reading skill's knowledge point and 20 tasks for each judged knowledge point, written for the subject; no prompt shared between knowledge points; the passages added by E9 counted first.
+
+**Done when.** The audit counts passages and prompts per knowledge point and finds none below twenty and no prompt shared.
+
+### E10.7 Pictures That Help Understanding (L)
+
+**Found.** English has 22 pictures: 10 covers of its 163 reading units, 11 conversation scenes and the cast. No concrete word of phonics, grades 1 to 3 or Pre-A1 and A1 is illustrated, though a child or a beginner alone has no one to show what a word names.
+
+**Build.** Pictures by the agent of [english-illustrations.md](english-illustrations.md), extended with a section for each kind: a cover for every reading unit, one per concrete new word of phonics, grades 1 to 3, Pre-A1 and A1, and a scene for every conversation.
+
+**Done when.** Every reading unit, every concrete word of those courses and every conversation has a picture that passed review; a test checks the list against the files.
+
+### E10.8 Gate EG10
+
+E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten questions each, in a lesson and in the admin preview, finds none of the problems above; and teachers of English as a native and as a foreign language (§8.3) read a sample of each course for self-study.
+
+## 8. Across All Stages
+
+### 8.1 Testing
 
 | Layer | How |
 | :--- | :--- |
@@ -296,7 +361,7 @@ E9 is complete for a course when its map in curriculum §16 shows no gap that ru
 | Deployment | Compose locally; manifests are rendered locally and first run in a test namespace |
 | Learning | Outside tests, not the platform's own questions |
 
-### 7.2 Dependencies on Other Phases
+### 8.2 Dependencies on Other Phases
 
 | Phase | Needed by | Why |
 | :--- | :--- | :--- |
@@ -305,7 +370,7 @@ E9 is complete for a course when its map in curriculum §16 shows no gap that ru
 | P9 Billing | Before opening E3, E4.7 and E5 widely | AI and speech cost money per use, unlike mathematics, so pricing must cover them |
 | P10 Calibration | After E1.6 | Weights and engine parameters are fitted per subject |
 
-### 7.3 What Only People Can Do
+### 8.3 What Only People Can Do
 
 | Item | Stage |
 | :--- | :--- |
@@ -315,11 +380,11 @@ E9 is complete for a course when its map in curriculum §16 shows no gap that ru
 | Vendor accounts, keys and contracts | 2 and 3 |
 | Cluster details and access | 4 |
 
-### 7.4 Cost Tracking
+### 8.4 Cost Tracking
 
 Every AI and speech call records its tokens or seconds and cost, grouped by use and course. Each gate reviews the cost per active learner per month; the total for content has not been estimated and is tracked per topic from E1.4.
 
-### 7.5 What Stops the Plan
+### 8.5 What Stops the Plan
 
 - **G1 fails:** no more content until the method is understood.
 - **AI cannot reach calibration on a criterion:** that criterion is removed or split, and the item becomes rule-judged or a human-reviewed option. The bar is not lowered to pass the check.
