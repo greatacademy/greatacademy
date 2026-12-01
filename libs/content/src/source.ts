@@ -67,6 +67,17 @@ export function topicSource(
       return cover ? u.passages.map((p) => [p.id, cover] as const) : [];
     }),
   );
+  const works = new Map(
+    reading.flatMap((u) => {
+      const work = u.work;
+      return work
+        ? u.passages.map(
+            (p, i) =>
+              [p.id, { title: u.title, author: work.author, published: work.published, part: i + 1, parts: u.passages.length }] as const,
+          )
+        : [];
+    }),
+  );
   const generate = (ref: ProblemRef) => {
     const passage = passages.get(ref.topic);
     if (passage) return passageProblem(passage, ref.kp, createRng(ref.seed));
@@ -94,12 +105,14 @@ export function topicSource(
       const passage = passages.get(id);
       if (!passage) throw new Error(`unknown passage ${id}`);
       const illustration = covers.get(id);
+      const work = works.get(id);
       return {
         title: passage.title,
         body: passage.body,
         ...(illustration && { illustration }),
         ...(passage.audio && { audio: passage.audio }),
         ...(passage.audio && passage.accent && { accent: passage.accent }),
+        ...(work && { work }),
       };
     },
   };

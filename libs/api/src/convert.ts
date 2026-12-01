@@ -53,6 +53,15 @@ export function passageMessage(subject: string, passage: PassageView): MessageIn
     illustration: illustrationPath(subject, passage.illustration),
     audio: audioPath(subject, passage.audio),
     ...(passage.accent && { accent: text(passage.accent) }),
+    ...(passage.work && {
+      work: {
+        title: text(passage.work.title),
+        author: text(passage.work.author),
+        published: text(passage.work.published),
+        part: passage.work.part,
+        parts: passage.work.parts,
+      },
+    }),
   };
 }
 

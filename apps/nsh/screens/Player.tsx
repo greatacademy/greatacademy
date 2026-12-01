@@ -5,6 +5,7 @@ import {
   type AnsweredQuestion,
   type Feedback,
   type KnowledgePointIntro,
+  type Passage,
   type ProblemView,
   type Question,
   type Result,
@@ -774,6 +775,7 @@ function QuestionFlow(props: {
         <If when={question.passage}>
           {(passage) => (
             <Card>
+              <WorkLine passage={passage()} />
               <Illustration path={passage().illustration} />
               <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
               <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
@@ -1375,6 +1377,7 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
       <If when={result.passage}>
         {(passage) => (
           <Card>
+            <WorkLine passage={passage()} />
             <Illustration path={passage().illustration} />
             <If when={passage().audio}>{(path) => <Listen path={path()} accent={tx(passage().accent)} />}</If>
             <Text style={{ color: colors().ink, fontSize: 18, lineHeight: 28 }}>{passage().body}</Text>
@@ -1406,6 +1409,15 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
  * feedback per answer; the diagnostic gives none until the end, and a quiz is
  * answered as an exam, in any order, and judged once handed in.
  */
+/** WorkLine names the whole work a passage is a part of, with its author, when it appeared and which part this is. */
+function WorkLine(props: { passage: Passage }) {
+  return (
+    <If when={props.passage.work}>
+      {(work) => <Muted>{m().workPart(tx(work().title), tx(work().author), tx(work().published), work().part, work().parts)}</Muted>}
+    </If>
+  );
+}
+
 export function Player(props: { sessionId: string }) {
   const loaded = resource(({ signal: abort }) => learning.getSession({ id: props.sessionId }, { signal: abort }));
   // The session as of the last answer; feedback is shown before moving on to it.

@@ -1867,6 +1867,13 @@ export declare type Passage = Message<"ga.learning.v1.Passage"> & {
    * @generated from field: ga.common.v1.Text accent = 5;
    */
   accent?: Text | undefined;
+
+  /**
+   * work is set when the passage is a part of a whole work read in order.
+   *
+   * @generated from field: optional ga.learning.v1.WorkPart work = 6;
+   */
+  work?: WorkPart | undefined;
 };
 
 /**
@@ -1874,6 +1881,48 @@ export declare type Passage = Message<"ga.learning.v1.Passage"> & {
  * Use `create(PassageSchema)` to create a new message.
  */
 export declare const PassageSchema: GenMessage<Passage>;
+
+/**
+ * WorkPart places a passage in the whole work it is a part of, such as a novel, a play or a speech.
+ *
+ * @generated from message ga.learning.v1.WorkPart
+ */
+export declare type WorkPart = Message<"ga.learning.v1.WorkPart"> & {
+  /**
+   * @generated from field: ga.common.v1.Text title = 1;
+   */
+  title?: Text | undefined;
+
+  /**
+   * @generated from field: ga.common.v1.Text author = 2;
+   */
+  author?: Text | undefined;
+
+  /**
+   * published is when the work first appeared, such as 1843 or about 1600.
+   *
+   * @generated from field: ga.common.v1.Text published = 3;
+   */
+  published?: Text | undefined;
+
+  /**
+   * part numbers the passage among the work's parts from 1; parts counts them.
+   *
+   * @generated from field: int32 part = 4;
+   */
+  part: number;
+
+  /**
+   * @generated from field: int32 parts = 5;
+   */
+  parts: number;
+};
+
+/**
+ * Describes the message ga.learning.v1.WorkPart.
+ * Use `create(WorkPartSchema)` to create a new message.
+ */
+export declare const WorkPartSchema: GenMessage<WorkPart>;
 
 /**
  * Sound is a recording shown with a solution: a word, a sentence or the sounds of a word, read aloud.

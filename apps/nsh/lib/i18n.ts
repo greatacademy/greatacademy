@@ -295,6 +295,8 @@ const messages = {
     essayFailed: "Your essay could not be judged this time. The lesson will come again, and this attempt leaves no result.",
     essayVerdict: "The verdict on your essay",
     listen: "Listen",
+    workPart: (title: string, author: string, published: string, part: number, parts: number) =>
+      `From ${title} by ${author} (${published}) · Part ${part} of ${parts}`,
     readToMe: "Read it to me",
     pause: "Pause",
     listenFailed: "The recording could not be played.",
@@ -856,6 +858,8 @@ const messages = {
     essayFailed: "这次没能评判你的文章。这节课以后还会再来，这次不留下结果。",
     essayVerdict: "对你文章的评判",
     listen: "听",
+    workPart: (title: string, author: string, published: string, part: number, parts: number) =>
+      `选自${author}的《${title}》（${published}）· 第 ${part} 部分，共 ${parts} 部分`,
     readToMe: "读给我听",
     pause: "暂停",
     listenFailed: "录音无法播放。",

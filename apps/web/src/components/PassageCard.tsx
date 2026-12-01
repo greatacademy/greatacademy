@@ -4,11 +4,16 @@ import { useI18n } from "../lib/i18n.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Card } from "./ui.tsx";
 
-/** PassageCard shows a passage to read: its cover, its recording and its paragraphs. */
+/** PassageCard shows a passage to read: the whole work it is a part of, its cover, its recording and its paragraphs. */
 export function PassageCard({ passage }: { passage: Passage }) {
   const { m, tx } = useI18n();
   return (
     <Card className="space-y-4">
+      {passage.work && (
+        <p className="text-sm text-muted">
+          {m.workPart(tx(passage.work.title), tx(passage.work.author), tx(passage.work.published), passage.work.part, passage.work.parts)}
+        </p>
+      )}
       <Illustration path={passage.illustration} className="mx-auto w-full max-w-md" />
       {passage.audio && (
         <div className="space-y-1">

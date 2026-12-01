@@ -588,6 +588,19 @@ message Passage {
   string audio = 4;
   // accent names the accent the recording is read in when it is not the subject's usual one; unset otherwise.
   ga.common.v1.Text accent = 5;
+  // work is set when the passage is a part of a whole work read in order.
+  optional WorkPart work = 6;
+}
+
+// WorkPart places a passage in the whole work it is a part of, such as a novel, a play or a speech.
+message WorkPart {
+  ga.common.v1.Text title = 1;
+  ga.common.v1.Text author = 2;
+  // published is when the work first appeared, such as 1843 or about 1600.
+  ga.common.v1.Text published = 3;
+  // part numbers the passage among the work's parts from 1; parts counts them.
+  int32 part = 4;
+  int32 parts = 5;
 }
 
 // Sound is a recording shown with a solution: a word, a sentence or the sounds of a word, read aloud.

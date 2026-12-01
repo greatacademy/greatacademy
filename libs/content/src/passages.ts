@@ -12,6 +12,18 @@ export interface PassageView {
   readonly audio?: string;
   /** accent names the accent of the recording when it is not the subject's usual one. */
   readonly accent?: Text;
+  /** work is set when the passage is a part of a whole work: the work, who wrote it and when, and which part this is. */
+  readonly work?: WorkPart;
+}
+
+/** WorkPart places a passage in the whole work it is a part of. */
+export interface WorkPart {
+  readonly title: Text;
+  readonly author: Text;
+  readonly published: Text;
+  /** part numbers the passage among the work's parts from 1; parts counts them. */
+  readonly part: number;
+  readonly parts: number;
 }
 
 /** bodyWords lists the running words of a passage body, lowercased; a word with an apostrophe or a hyphen counts once. */

@@ -38,6 +38,17 @@ describe("topicSource", () => {
     const covered = topicSource([], [], [{ id: "u", title: t("U", "单元"), passages: [passage], illustration: "reading-u" }]);
     await expect(covered.passage("p")).resolves.toEqual({ title: passage.title, body: passage.body, illustration: "reading-u" });
   });
+
+  it("serves each passage of a whole work with its place in the work", async () => {
+    const second = { ...passage, id: "q", body: "Bees dance." };
+    const work = { author: t("A. Writer", "某作者"), published: t("1843", "1843 年") };
+    const whole = topicSource([], [], [{ id: "u", title: t("Bees", "蜜蜂"), passages: [passage, second], work }]);
+    await expect(whole.passage("q")).resolves.toEqual({
+      title: passage.title,
+      body: second.body,
+      work: { title: t("Bees", "蜜蜂"), author: work.author, published: work.published, part: 2, parts: 2 },
+    });
+  });
 });
 
 describe("tiers", () => {

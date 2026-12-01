@@ -380,11 +380,24 @@ export interface PassageDef {
   readonly readability?: number;
 }
 
+/**
+ * WorkDef tells that a reading unit is one whole work, such as a novel, a play or a speech: the unit's title is the
+ * work's, and its passages are the work's parts in order, with nothing left out.
+ */
+export interface WorkDef {
+  /** author is who wrote the work, as readers know them. */
+  readonly author: Text;
+  /** published is when the work first appeared, such as 1843 or about 1600. */
+  readonly published: Text;
+}
+
 /** ReadingUnitDef is a sequence of passages on one domain: each is offered after the one before it, which makes it easier to read. */
 export interface ReadingUnitDef {
   readonly id: string;
   readonly title: Text;
   readonly passages: readonly PassageDef[];
+  /** work is set when the unit is one whole work read in order. */
+  readonly work?: WorkDef;
   /** illustration names the unit's cover in the subject's illustrations, shown above each of its passages. */
   readonly illustration?: string;
 }
