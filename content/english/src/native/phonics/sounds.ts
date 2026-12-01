@@ -190,3 +190,10 @@ export function wordSounds(word: string): readonly (Sound | undefined)[] {
 
 /** pictureWordsWithSounds are the words whose sounds are listed. */
 export const pictureWordsWithSounds: ReadonlySet<string> = new Set(soundsOf.keys());
+
+/** phonemesOf are the sounds of a picture word, in order, a silent e with no sound; it fails loudly for a word not listed. */
+export function phonemesOf(word: string): readonly Phoneme[] {
+  const sounds = soundsOf.get(word);
+  if (!sounds) throw new Error(`no sounds of ${word}`);
+  return sounds;
+}

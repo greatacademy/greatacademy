@@ -10,6 +10,17 @@ export const taughtStrands: readonly string[] = [];
  * strand is listed in taughtStrands, its topics leave this list.
  */
 export const taughtTopics: readonly string[] = [
+  "hearing-rhymes",
+  "hearing-syllables",
+  "onset-and-rime",
+  "isolating-sounds-in-words",
+  "changing-a-sound-to-make-a-word",
+  "concepts-of-print",
+  "parts-of-a-book",
+  "storybook-or-poem",
+  "question-words",
+  "common-prepositions",
+  "sorting-words-into-groups",
   "capital-and-small-letters",
   "alphabetical-order",
   "first-and-last-letters",

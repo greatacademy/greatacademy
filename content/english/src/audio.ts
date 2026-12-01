@@ -196,6 +196,21 @@ export function heard(said: string | readonly Line[]): string {
   return `audio/english/${recordingName(ssml)}`;
 }
 
+/**
+ * heardParts asks for the recording of the parts of a word said apart, without the word itself, such as its first sound
+ * and the rest, "k … æt", that a problem plays for a child to put together; it gives its path whether it is made or not.
+ */
+export function heardParts(parts: readonly Phoneme[]): string {
+  const ssml = speak(
+    soundVoice,
+    parts
+      .map((p) => `<phoneme alphabet="ipa" ph="${escapeXml(p.ipa)}">${escapeXml(p.letters)}</phoneme>`)
+      .join(`<break time="${SOUND_BREAK}"/>`),
+  );
+  want({ kind: "sounds", ssml, format: MP3 });
+  return `audio/english/${recordingName(ssml)}`;
+}
+
 /** withSounds gives a problem the sounds that are recorded among those given, when there are any. */
 export const withSounds = (...sounds: readonly (Sound | undefined)[]): { solutionSounds?: readonly Sound[] } => {
   const given = sounds.filter((s): s is Sound => s !== undefined);

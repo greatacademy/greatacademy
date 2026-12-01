@@ -1,11 +1,11 @@
-// Grades 1 and 2 and phonics for a child who is learning to read (docs/english-development-plan.md E10.2): the
+// Kindergarten, grades 1 and 2 and phonics for a child who is learning to read (docs/english-development-plan.md E10.2): the
 // introduction, explanations, questions and feedback are read aloud by the device's own voice, in the language each is
 // shown in. A solution, longer, is for the adult beside the child and is not read.
 
 import { type CourseDef, type Mistake, type Problem, spokenByDevice, type TopicDef } from "@ga/content";
 
 /** CHILD_COURSES are the courses of a child learning to read. */
-export const CHILD_COURSES: readonly string[] = ["english-phonics", "english-grade-1", "english-grade-2"];
+export const CHILD_COURSES: readonly string[] = ["english-kindergarten", "english-phonics", "english-grade-1", "english-grade-2"];
 
 /** childTopicIds are the ids of the topics of the courses of a child learning to read. */
 export const childTopicIds = (courses: readonly CourseDef[]): ReadonlySet<string> =>

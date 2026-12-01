@@ -18,6 +18,7 @@ course english-grade-7
 course english-grade-8
 course english-grade-9
 course english-ielts
+course english-kindergarten
 course english-phonics
 course english-pre-a1
 course english-toefl
@@ -536,6 +537,7 @@ topic causative-have-and-get get order write
 topic cause-and-effect-chains finding-the-missing-link ordering-a-chain
 topic cause-and-effect-in-history cause-effect-or-just-together finding-the-cause
 topic cause-and-effect-in-texts finding-the-cause finding-the-effect
+topic changing-a-sound-to-make-a-word change-the-first-sound write-the-new-word
 topic character-change from-beginning-to-end the-event-that-changes-them
 topic character-foils the-trait-the-foil-highlights what-the-pairing-does
 topic characterization reading-the-trait telling-or-showing
@@ -581,6 +583,7 @@ topic commas-in-letters commas-in-dates greeting-and-closing
 topic commas-with-interrupters commas-around-interrupters commas-before-a-tag-question commas-with-names-and-yes-or-no
 topic commas-with-nonessential-elements essential-or-nonessential the-second-comma where-the-commas-go
 topic common-prefixes prefix-meanings words-with-prefixes writing-with-prefixes
+topic common-prepositions the-word-for-where
 topic common-suffixes spelling-with-suffixes suffix-meanings words-with-suffixes
 topic commonly-confused-words then-than-affect-effect there-their-theyre your-to-too-two
 topic commonly-confused-words-2 choosing-the-word-that-fits finding-and-fixing-the-wrong-word
@@ -611,6 +614,7 @@ topic complete-sentences-and-fragments clause-fragment fixing-fragments missing-
 topic complex-characters-and-motives mixed-motives what-drives-the-character
 topic compound-subjects-and-predicates combining-with-compound-parts finding-compound-parts
 topic compound-words building-a-compound splitting-a-compound
+topic concepts-of-print count-the-words the-word-we-read-first which-one-is-a-sentence
 topic conclusions-that-widen-the-view the-ending-that-matters what-the-ending-does
 topic conditional-sentences matching-the-condition naming-the-condition
 topic conflicting-accounts-of-one-event where-they-disagree why-the-accounts-differ
@@ -918,7 +922,9 @@ topic have-and-has choose fix
 topic have-to meaning write
 topic he-she-and-it choose replace
 topic he-she-it-and-they i-or-me-and-we-or-us the-word-that-takes-its-place
+topic hearing-rhymes which-picture-rhymes
 topic hearing-short-vowel-words pictures vowel
+topic hearing-syllables how-many-syllables type-the-number-of-syllables
 topic hearing-words-with-blends blend pictures
 topic hearing-words-with-digraphs digraph pictures
 topic hearing-words-with-silent-e pictures same which
@@ -988,6 +994,7 @@ topic irregular-past-verbs fixing-the-past the-past-that-changes
 topic irregular-plurals one-or-more the-plural-that-changes
 topic irrelevant-evidence relevant-or-not what-is-wrong-with-it
 topic is-are-was-were is-or-are was-or-were
+topic isolating-sounds-in-words same-first-sound same-last-sound write-the-first-letter write-the-last-letter
 topic it-for-weather choose fix
 topic jargon-and-plain-language the-plain-version what-gets-in-the-way
 topic joining-with-and is-or-are-after-and two-into-one
@@ -1059,6 +1066,7 @@ topic object-pronouns choose replace
 topic one-and-more-than-one adding-es adding-s
 topic one-and-ones one-or-ones write
 topic one-paragraph-per-reason moving-a-fact-to-its-paragraph the-topic-sentence-of-a-reason-paragraph
+topic onset-and-rime put-the-parts-together write-the-word-you-put-together
 topic order-of-adjectives color-origin-material-purpose opinion-size-age
 topic ordering-paragraphs putting-paragraphs-in-order where-a-new-paragraph-belongs
 topic ordering-reasons-logically putting-reasons-in-order the-strongest-reason
@@ -1078,6 +1086,7 @@ topic parallelism-and-antithesis naming-the-balance the-balanced-contrast
 topic paraphrasing-a-sentence copying-or-changing-the-facts the-paraphrase-that-keeps-the-meaning
 topic paraphrasing-a-source the-paraphrase-that-keeps-the-meaning what-is-wrong-with-it
 topic participial-phrases choosing-participles finding-participles ing-or-ed-participles
+topic parts-of-a-book who-made-the-book
 topic parts-of-a-friendly-letter naming-the-part-of-a-letter putting-a-letter-in-order
 topic parts-of-a-play naming-a-part-of-a-script what-a-stage-direction-tells
 topic parts-of-stories-and-poems naming-the-part what-a-part-adds
@@ -1164,6 +1173,7 @@ topic punctuating-dialogue questions-and-exclamations speaker-after speaker-befo
 topic qualifying-a-claim fitting-the-claim-to-the-evidence how-strong-is-the-claim
 topic quantifiers-a-few-and-a-little choose fix many-much
 topic question-tags negative positive write
+topic question-words choose-the-question-word
 topic questions-with-be choose short-answers write
 topic quotation-marks-for-quotations marking-a-quotation quotation-or-paraphrase
 topic quote-paraphrase-or-summary quotation-paraphrase-or-summary which-to-use-for-a-purpose
@@ -1256,6 +1266,7 @@ topic so-and-such so-or-such-a such that
 topic soliloquy-and-aside soliloquy-aside-or-monologue what-the-private-speech-reveals
 topic some-and-any change choose type
 topic some-of-whom-and-whose a-quantity-and-a-relative-pronoun whose-for-people-and-things
+topic sorting-words-into-groups which-group
 topic sound-devices alliteration-onomatopoeia-rhyme rhyme-scheme
 topic spelling-able-and-ible choosing-able-or-ible typing-able-and-ible-words
 topic spelling-ant-and-ent ending-from-a-related-word typing-ant-and-ent-words
@@ -1279,6 +1290,7 @@ topic starting-a-sentence-with-a-capital the-first-letter the-word-i
 topic stating-a-theme is-it-a-theme-statement the-stronger-theme-statement
 topic steps-in-a-procedure ordering-the-steps skipping-a-step
 topic story-and-script narration-into-stage-directions reported-words-into-dialogue
+topic storybook-or-poem what-kind-of-text
 topic strong-verbs replacing-a-weak-verb the-verb-that-fits-the-meaning
 topic stronger-and-weaker-words the-strongest-word the-word-that-fits-best
 topic subject-and-object-questions which-question write

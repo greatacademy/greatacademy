@@ -63,6 +63,7 @@ import { readingSkillTopics912 } from "./grades-9-12/reading-skills.ts";
 import { tragedyOnTheStage } from "./grades-9-12/reading-stage.ts";
 import { vocabulary912, wordTopics912 } from "./grades-9-12/words.ts";
 import { writingTopics912 } from "./grades-9-12/writing.ts";
+import { kindergarten } from "./kindergarten/index.ts";
 import { phonics } from "./phonics/index.ts";
 
 /** grades35 is the content of grades 3 to 5 that the courses of those grades share, with passages of 140 to 260 words. */
@@ -155,6 +156,7 @@ const graded = (grade: string): Pack => aural.get(grade)!;
 
 /** nativePacks are the packs of the native courses and of the grade bands they share, so that each has its own passage lengths. */
 export const nativePacks: readonly Pack[] = [
+  kindergarten,
   phonics,
   graded("grade-1"),
   graded("grade-2"),
