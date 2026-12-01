@@ -60,6 +60,10 @@ export const taughtTopics: readonly string[] = [
   "spelling-words-with-endings",
   "soft-c-and-g",
   "reading-two-syllable-words",
+  "reading-r-controlled-vowels",
+  "spelling-r-controlled-vowels",
+  "reading-more-vowel-teams",
+  "spelling-more-vowel-teams",
   "reading-words-with-suffixes",
   // Grade 1
   "starting-a-sentence-with-a-capital",

@@ -3,6 +3,7 @@
 // must read the word to match it; only the numbers 6 and 10 are written.
 
 import { type Figure, type Text, t } from "@ga/content";
+import { illustrations, wordPicture } from "../../illustrations.ts";
 
 const svg = (body: string) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
@@ -842,6 +843,267 @@ const vowelTeamDrawings: Record<string, readonly [body: string, en: string, zh: 
   ],
 };
 
+/** star5 draws a star of five points around a center. */
+const star5 = (cx: number, cy: number, outer: number, inner: number, extra = "") =>
+  `<polygon ${extra} points="${Array.from({ length: 10 }, (_, i) => {
+    const a = -Math.PI / 2 + (Math.PI * i) / 5;
+    const r = i % 2 === 0 ? outer : inner;
+    return `${round(cx + r * Math.cos(a))},${round(cy + r * Math.sin(a))}`;
+  }).join(" ")}"/>`;
+
+/** cowBody is a cow facing right, filling the view box, for the cow and, made small, the herd. */
+const cowBody = `<rect x="18" y="36" width="58" height="30" rx="10"/><path d="M76 42 L88 36 Q96 40 94 52 L84 56 L76 50"/><path d="M84 37 L82 28 M90 36 L94 28"/><path d="M26 66 L26 88 M38 66 L38 88 M58 66 L58 88 M70 66 L70 88 M18 42 Q8 50 10 64"/><circle ${accent} cx="38" cy="48" r="6"/><circle ${accent} cx="60" cy="54" r="5"/>${dot(88, 43, 2)}`;
+
+const rControlledDrawings: Record<string, readonly [body: string, en: string, zh: string]> = {
+  car: [
+    `<path d="M8 66 L8 52 Q8 46 16 45 L28 44 L38 30 Q40 28 46 28 L66 28 Q70 28 74 32 L84 44 Q92 46 92 54 L92 66 Z"/><path ${accent} d="M34 44 L42 33 L54 33 L54 44 Z M60 33 L68 33 L76 44 L60 44 Z"/><circle cx="28" cy="68" r="9" fill="currentColor"/><circle cx="72" cy="68" r="9" fill="currentColor"/>`,
+    "A car.",
+    "一辆小汽车。",
+  ],
+  star: [star5(50, 52, 42, 17, accent), "A star.", "一颗星星。"],
+  jar: [
+    `<rect x="28" y="12" width="44" height="12" rx="3"/><path d="M30 24 Q22 30 22 42 L22 82 Q22 90 30 90 L70 90 Q78 90 78 82 L78 42 Q78 30 70 24"/><path ${accent} d="M30 50 L70 50 L70 72 L30 72 Z"/>`,
+    "A jar with a lid.",
+    "一个带盖的罐子。",
+  ],
+  barn: [
+    `<path d="M14 90 L14 44 L50 16 L86 44 L86 90 Z"/><path ${accent} d="M34 90 L34 56 L66 56 L66 90 M34 56 L66 90 M66 56 L34 90"/><path d="M43 34 L57 34 L57 44 L43 44 Z"/>`,
+    "A barn on a farm.",
+    "农场上的一座谷仓。",
+  ],
+  shark: [
+    `<path d="M16 58 Q36 42 62 44 L70 24 L76 46 Q88 50 94 58 Q70 70 42 66 L34 76 L32 64 Q22 62 16 58 Z"/><path ${accent} d="M16 58 L4 42 L8 58 L4 74 Z"/>${dot(82, 54, 2)}<path d="M84 61 L90 61"/>`,
+    "A shark.",
+    "一条鲨鱼。",
+  ],
+  arm: [
+    `<path d="M8 84 L50 84 Q64 84 66 70 L72 38 L56 34 L50 64 L8 64"/><circle ${accent} cx="64" cy="26" r="12"/>`,
+    "An arm, bent up at the elbow.",
+    "一只在肘部弯起的胳膊。",
+  ],
+  scarf: [
+    `<path d="M20 28 Q50 42 80 28 L80 40 Q50 54 20 40 Z"/><path d="M60 44 L56 84 L72 84 L72 42"/><path ${accent} d="M57 72 L72 72 M58 60 L72 60"/><path d="M58 84 L58 94 M64 84 L64 94 M70 84 L70 94"/>`,
+    "A striped scarf.",
+    "一条有条纹的围巾。",
+  ],
+  harp: [
+    `<path d="M24 92 L24 14 Q60 14 70 40 Q80 64 84 92 Z"/><path ${accent} d="M34 20 L34 92 M44 22 L44 92 M54 26 L54 92 M64 34 L64 92 M74 54 L74 92"/>`,
+    "A harp.",
+    "一把竖琴。",
+  ],
+  corn: [
+    `<path ${accent} d="M50 10 Q66 30 62 70 L38 70 Q34 30 50 10 Z"/><path d="M42 30 L58 30 M40 42 L60 42 M39 54 L61 54 M50 12 L50 70"/><path d="M38 70 Q20 60 22 30 Q34 50 44 72 M62 70 Q80 60 78 30 Q66 50 56 72 M44 72 L50 92 L56 72"/>`,
+    "An ear of corn.",
+    "一根玉米。",
+  ],
+  fork: [
+    `<path d="M50 50 L50 92" stroke-width="5"/><path ${accent} d="M36 12 L36 38 Q36 50 50 50 Q64 50 64 38 L64 12 M45 12 L45 40 M55 12 L55 40"/>`,
+    "A fork.",
+    "一把叉子。",
+  ],
+  horn: [
+    `<path d="M10 46 L22 46 L22 58 L10 58 Z"/><path d="M22 48 L52 44 Q72 30 90 14 L90 90 Q72 74 52 60 L22 56"/><path ${accent} d="M90 14 Q98 52 90 90"/>`,
+    "A horn that you blow.",
+    "一支可以吹响的号角。",
+  ],
+  horse: [
+    `<path d="M24 44 Q24 34 40 34 L64 34 L72 16 Q74 10 80 12 L92 22 L88 28 L80 26 L76 44 Q76 56 66 58 L34 58 Q24 56 24 44 Z"/><path d="M32 58 L30 88 M42 58 L42 88 M62 58 L62 88 M70 56 L72 88 M72 16 L66 30"/><path ${accent} d="M24 40 Q10 44 12 66"/>${dot(82, 18, 2)}`,
+    "A horse.",
+    "一匹马。",
+  ],
+  storm: [
+    `<path d="M22 50 Q8 50 10 38 Q12 26 26 28 Q30 12 48 14 Q62 10 68 24 Q86 22 88 38 Q90 50 76 50 Z"/><path ${accent} d="M52 50 L42 70 L54 70 L44 92"/><path d="M24 58 L20 70 M32 60 L28 72 M70 58 L66 70 M78 60 L74 72"/>`,
+    "A storm: a dark cloud with lightning and rain.",
+    "一场暴风雨：乌云、闪电和雨。",
+  ],
+  torch: [
+    `<path d="M42 50 L58 50 L54 92 L46 92 Z"/><path ${accent} d="M50 46 Q34 36 42 20 Q44 30 50 28 Q48 16 56 8 Q58 22 64 26 Q68 40 50 46 Z"/>`,
+    "A burning torch.",
+    "一支燃烧的火把。",
+  ],
+  bird: [
+    `<ellipse cx="50" cy="56" rx="26" ry="16"/><circle cx="26" cy="40" r="11"/><path d="M15 39 L6 43 L15 46"/>${dot(24, 38, 2)}<path ${accent} d="M44 52 Q58 38 70 52 Q58 58 44 52 Z"/><path d="M74 52 L92 44 L88 60 Z M46 72 L44 86 M56 72 L58 86"/>`,
+    "A small bird.",
+    "一只小鸟。",
+  ],
+  girl: [
+    `<circle cx="50" cy="30" r="14"/>${dot(45, 29, 2)}${dot(55, 29, 2)}<path d="M45 35 Q50 39 55 35"/><path ${accent} d="M36 26 L24 34 L30 20 Z M64 26 L76 34 L70 20 Z"/><path d="M42 46 L28 82 L72 82 L58 46 Z M42 82 L42 94 M58 82 L58 94 M38 54 L24 66 M62 54 L76 66"/>`,
+    "A girl in a dress.",
+    "一个穿裙子的女孩。",
+  ],
+  shirt: [
+    `<path d="M36 16 L22 22 L8 40 L22 48 L28 40 L28 90 L72 90 L72 40 L78 48 L92 40 L78 22 L64 16 Q50 28 36 16 Z"/><path d="M50 26 L50 90"/><g ${accent}>${dot(50, 40, 2.5)}${dot(50, 56, 2.5)}${dot(50, 72, 2.5)}</g>`,
+    "A shirt with buttons.",
+    "一件有纽扣的衬衫。",
+  ],
+  skirt: [
+    `<path d="M34 18 L66 18 L66 28 L34 28 Z"/><path d="M34 28 L14 86 L86 86 L66 28 Z"/><path ${accent} d="M42 28 L32 86 M58 28 L68 86 M50 28 L50 86"/>`,
+    "A skirt.",
+    "一条半身裙。",
+  ],
+  nurse: [
+    `<circle cx="50" cy="42" r="14"/><path d="M36 30 Q50 14 64 30 L64 22 Q50 8 36 22 Z"/><path ${accent} d="M50 13 L50 25 M44 19 L56 19 M50 66 L50 80 M43 73 L57 73"/>${dot(45, 41, 2)}${dot(55, 41, 2)}<path d="M45 47 Q50 51 55 47 M36 58 L28 94 L72 94 L64 58 Q50 64 36 58"/>`,
+    "A nurse.",
+    "一位护士。",
+  ],
+  purse: [
+    `<rect x="14" y="40" width="72" height="44" rx="8"/><path d="M14 52 Q50 74 86 52 M30 40 Q50 18 70 40"/><circle ${accent} cx="50" cy="64" r="5"/>`,
+    "A small purse with a clasp.",
+    "一个带搭扣的小钱包。",
+  ],
+  church: [
+    `<path d="M20 92 L20 54 L50 34 L80 54 L80 92 Z"/><path d="M40 41 L40 24 L50 14 L60 24 L60 41"/><path ${accent} d="M50 2 L50 12 M45 6 L55 6"/><path d="M44 92 L44 74 Q50 66 56 74 L56 92"/>`,
+    "A church with a steeple.",
+    "一座有尖塔的教堂。",
+  ],
+  fern: [
+    `<path d="M50 94 Q46 60 54 12"/><path ${accent} d="${Array.from({ length: 7 }, (_, i) => {
+      const y = 84 - i * 10;
+      const w = 30 - i * 3;
+      return `M50 ${y} Q${50 - w / 2} ${y - 8} ${50 - w} ${y - 4} M51 ${y - 2} Q${51 + w / 2} ${y - 10} ${51 + w} ${y - 6}`;
+    }).join(" ")}"/>`,
+    "A fern.",
+    "一株蕨类植物。",
+  ],
+  herd: [
+    `<g transform="translate(0 4) scale(0.5)">${cowBody}</g><g transform="translate(48 12) scale(0.5)">${cowBody}</g><g transform="translate(22 48) scale(0.5)">${cowBody}</g>`,
+    "A herd of cows.",
+    "一群牛。",
+  ],
+};
+
+const moreTeamDrawings: Record<string, readonly [body: string, en: string, zh: string]> = {
+  moon: [
+    `<path ${accent} d="M62 12 Q30 20 30 50 Q30 80 62 88 Q22 92 14 56 Q10 18 62 12 Z" fill="currentColor"/>`,
+    "A crescent moon.",
+    "一弯月亮。",
+  ],
+  spoon: [`<ellipse ${accent} cx="50" cy="28" rx="14" ry="20"/><path d="M50 48 L50 92" stroke-width="6"/>`, "A spoon.", "一把勺子。"],
+  broom: [
+    `<path d="M80 8 L46 58" stroke-width="5"/><path d="M40 54 L54 64 L44 92 L14 76 Z"/><path ${accent} d="M22 80 L36 62 M30 84 L42 64 M38 88 L48 66"/>`,
+    "A broom.",
+    "一把扫帚。",
+  ],
+  boot: [
+    `<path d="M30 10 L58 10 L58 62 L84 70 Q92 74 90 86 L30 86 Z"/><path d="M28 86 L92 86 L92 92 L28 92 Z" fill="currentColor"/><path ${accent} d="M30 22 L58 22"/>`,
+    "A boot.",
+    "一只靴子。",
+  ],
+  stool: [
+    `<ellipse ${accent} cx="50" cy="30" rx="30" ry="8"/><path d="M26 34 L18 90 M74 34 L82 90 M50 38 L50 90 M24 66 L76 66"/>`,
+    "A stool.",
+    "一张凳子。",
+  ],
+  tooth: [
+    `<path ${accent} d="M28 20 Q40 12 50 20 Q60 12 72 20 Q84 30 76 50 L70 86 Q66 92 62 86 L56 60 Q50 54 44 60 L38 86 Q34 92 30 86 L24 50 Q16 30 28 20 Z"/>`,
+    "A tooth.",
+    "一颗牙齿。",
+  ],
+  book: [
+    `<path d="M50 30 Q30 18 8 24 L8 80 Q30 74 50 86 Q70 74 92 80 L92 24 Q70 18 50 30 Z M50 30 L50 86"/><path ${accent} d="M16 38 Q30 34 42 40 M16 50 Q30 46 42 52 M58 40 Q70 34 84 38 M58 52 Q70 46 84 50"/>`,
+    "An open book.",
+    "一本打开的书。",
+  ],
+  hook: [
+    `<circle cx="50" cy="12" r="5"/><path ${accent} d="M50 17 L50 62 Q50 84 34 84 Q20 84 20 68 L28 62" stroke-width="5"/>`,
+    "A hook.",
+    "一个钩子。",
+  ],
+  foot: [
+    `<path d="M38 90 Q32 64 40 42 Q44 30 56 32 Q68 36 66 54 Q64 72 68 88 Q58 96 38 90 Z"/><g ${accent}><circle cx="42" cy="27" r="4.5"/><circle cx="52" cy="23" r="4"/><circle cx="61" cy="25" r="3.5"/><circle cx="68" cy="30" r="3"/></g>`,
+    "One bare foot.",
+    "一只光脚。",
+  ],
+  wood: [
+    `<circle cx="30" cy="70" r="15"/><circle cx="62" cy="70" r="15"/><circle cx="46" cy="44" r="15"/><g ${accent}><circle cx="30" cy="70" r="6"/><circle cx="62" cy="70" r="6"/><circle cx="46" cy="44" r="6"/></g>`,
+    "A stack of chopped wood.",
+    "一堆劈好的木柴。",
+  ],
+  house: [
+    `<path d="M14 50 L50 18 L86 50 M24 42 L24 90 L76 90 L76 42"/><path ${accent} d="M42 90 L42 66 L58 66 L58 90"/><rect x="30" y="52" width="10" height="10"/><rect x="60" y="52" width="10" height="10"/>`,
+    "A house.",
+    "一座房子。",
+  ],
+  mouse: [
+    `<path d="M80 66 Q80 46 56 46 Q36 46 28 60 L16 66 Q30 76 56 76 Q80 76 80 66 Z"/><circle ${accent} cx="38" cy="44" r="10"/>${dot(26, 62, 2.5)}<path d="M80 68 Q94 70 92 84"/>`,
+    "A little mouse with round ears.",
+    "一只圆耳朵的小老鼠。",
+  ],
+  cloud: [
+    `<path ${accent} d="M22 70 Q6 70 8 56 Q10 42 26 44 Q30 24 50 26 Q66 20 74 38 Q92 38 92 54 Q92 70 76 70 Z"/>`,
+    "A white cloud.",
+    "一朵白云。",
+  ],
+  mouth: [
+    `<path d="M14 50 Q50 28 86 50 Q50 86 14 50 Z"/><path ${accent} d="M20 52 Q50 46 80 52 Q50 70 20 52 Z"/>`,
+    "A smiling mouth.",
+    "一张微笑的嘴。",
+  ],
+  couch: [
+    `<path d="M14 46 L14 34 Q14 26 22 26 L78 26 Q86 26 86 34 L86 46"/><path d="M8 48 Q8 42 14 42 Q20 42 20 48 L20 56 L80 56 L80 48 Q80 42 86 42 Q92 42 92 48 L92 74 L8 74 Z"/><path ${accent} d="M20 56 L20 46 L80 46 L80 56 M50 46 L50 56"/><path d="M14 74 L14 84 M86 74 L86 84"/>`,
+    "A couch.",
+    "一张沙发。",
+  ],
+  cow: [cowBody, "A cow.", "一头奶牛。"],
+  owl: [
+    `<ellipse cx="50" cy="56" rx="26" ry="32"/><circle cx="40" cy="44" r="9"/><circle cx="60" cy="44" r="9"/>${dot(40, 44, 3)}${dot(60, 44, 3)}<path d="M46 54 L50 60 L54 54 M26 30 L32 22 L38 28 M74 30 L68 22 L62 28 M42 88 L42 94 M58 88 L58 94"/><path ${accent} d="M30 70 Q40 62 46 76 M70 70 Q60 62 54 76"/>`,
+    "An owl.",
+    "一只猫头鹰。",
+  ],
+  crown: [
+    `<path ${accent} d="M14 74 L10 30 L32 50 L50 20 L68 50 L90 30 L86 74 Z"/><path d="M14 74 L86 74 L86 86 L14 86 Z"/>${dot(10, 28, 4)}${dot(50, 18, 4)}${dot(90, 28, 4)}`,
+    "A king's crown.",
+    "一顶国王的王冠。",
+  ],
+  clown: [
+    `<circle cx="50" cy="54" r="24"/><circle ${accent} cx="50" cy="58" r="6" fill="currentColor"/>${dot(41, 48)}${dot(59, 48)}<path d="M38 66 Q50 78 62 66 M26 46 Q12 38 18 28 Q24 38 30 36 M74 46 Q88 38 82 28 Q76 38 70 36 M38 32 L50 8 L62 32 Z"/>`,
+    "A clown with a round nose.",
+    "一个圆鼻子的小丑。",
+  ],
+  coin: [`<circle cx="50" cy="50" r="34"/><circle ${accent} cx="50" cy="50" r="25"/>${star5(50, 50, 12, 5)}`, "A coin.", "一枚硬币。"],
+  oil: [
+    `<path d="M16 50 L56 50 L56 88 L16 88 Z M26 50 L30 40 L42 40 L46 50 M56 58 L88 40 L91 45 L60 68"/><path ${accent} d="M90 52 Q87 60 90 64 Q93 60 90 52 Z" fill="currentColor"/>`,
+    "An oil can with a drop of oil.",
+    "一个油壶，滴出一滴油。",
+  ],
+  boy: [
+    `<circle cx="50" cy="30" r="14"/><path ${accent} d="M36 26 Q38 14 50 14 Q62 14 64 26 Q56 20 50 22 Q44 20 36 26 Z" fill="currentColor"/>${dot(45, 30, 2)}${dot(55, 30, 2)}<path d="M45 36 Q50 40 55 36 M38 46 L62 46 L66 74 L34 74 Z M42 74 L40 94 M58 74 L60 94 M38 50 L26 68 M62 50 L74 68"/>`,
+    "A boy.",
+    "一个男孩。",
+  ],
+  toy: [
+    `<circle cx="50" cy="34" r="16"/><circle cx="36" cy="20" r="6"/><circle cx="64" cy="20" r="6"/>${dot(44, 32, 2)}${dot(56, 32, 2)}<ellipse cx="50" cy="40" rx="4" ry="3" fill="currentColor"/><circle ${accent} cx="50" cy="70" r="19"/><circle cx="27" cy="62" r="7"/><circle cx="73" cy="62" r="7"/><circle cx="37" cy="89" r="7"/><circle cx="63" cy="89" r="7"/>`,
+    "A toy bear.",
+    "一只玩具熊。",
+  ],
+  saw: [
+    `<path d="M10 40 L72 40 L72 60 L10 60 Z"/><path ${accent} d="M10 60 ${Array.from({ length: 8 }, (_, i) => `L${14 + i * 8} 67 L${18 + i * 8} 60`).join(" ")}"/><rect x="72" y="34" width="20" height="32" rx="7"/><rect x="78" y="42" width="8" height="16" rx="3"/>`,
+    "A saw for cutting wood.",
+    "一把锯木头的锯子。",
+  ],
+  paw: [
+    `<ellipse cx="50" cy="66" rx="20" ry="16" fill="currentColor"/><g ${accent} fill="currentColor"><ellipse cx="24" cy="44" rx="7" ry="9"/><ellipse cx="40" cy="30" rx="7" ry="9"/><ellipse cx="60" cy="30" rx="7" ry="9"/><ellipse cx="76" cy="44" rx="7" ry="9"/></g>`,
+    "An animal's paw.",
+    "一只动物的爪子。",
+  ],
+  straw: [
+    `<path d="M30 36 L36 90 L64 90 L70 36 Z M32 52 L68 52"/><path ${accent} d="M56 74 L64 14 L80 8" stroke-width="5"/>`,
+    "A straw in a glass.",
+    "杯子里的一根吸管。",
+  ],
+  claw: [
+    `<path d="M50 8 L50 48" stroke-width="6"/><path ${accent} d="M50 48 Q30 56 26 80 Q34 72 38 74 M50 48 Q50 70 46 92 Q52 84 56 86 M50 48 Q70 56 74 80 Q66 72 62 74" stroke-width="4"/>`,
+    "A bird's claw.",
+    "一只鸟的爪子。",
+  ],
+  pie: [
+    `<path d="M10 54 Q50 76 90 54 L84 70 Q50 86 16 70 Z"/><path d="M10 54 Q14 34 50 32 Q86 34 90 54 Q50 66 10 54 Z"/><path ${accent} d="M34 44 L40 50 M50 40 L50 48 M60 44 L66 50"/>`,
+    "A pie.",
+    "一个馅饼。",
+  ],
+  tie: [`<path d="M42 10 L58 10 L54 22 L46 22 Z"/><path ${accent} d="M46 22 L54 22 L66 76 L50 92 L34 76 Z"/>`, "A necktie.", "一条领带。"],
+};
+
 /** pictureWords are the words that have a picture, grouped by their short vowel. */
 export const pictureWords: Record<"a" | "e" | "i" | "o" | "u", readonly string[]> = {
   a: ["cat", "hat", "cap", "map", "fan", "van", "pan", "bag", "can", "rat"],
@@ -894,16 +1156,67 @@ export const vowelTeamPictureWords: Record<"ee" | "ea" | "ai" | "ay" | "oa", rea
 /** allVowelTeamPictureWords are the words with a vowel team that have a picture, in the order of the teams. */
 export const allVowelTeamPictureWords: readonly string[] = Object.values(vowelTeamPictureWords).flat();
 
+/** rControlledPictureWords are the words with an r-controlled vowel that have a picture, grouped by its spelling. */
+export const rControlledPictureWords: Record<"ar" | "or" | "ir" | "ur" | "er", readonly string[]> = {
+  ar: ["car", "star", "jar", "barn", "shark", "arm", "scarf", "harp"],
+  or: ["corn", "fork", "horn", "horse", "storm", "torch"],
+  ir: ["bird", "girl", "shirt", "skirt"],
+  ur: ["nurse", "purse", "church"],
+  er: ["fern", "herd"],
+};
+
+/** allRControlledPictureWords are the words with an r-controlled vowel that have a picture, in the order of the spellings. */
+export const allRControlledPictureWords: readonly string[] = Object.values(rControlledPictureWords).flat();
+
+/** moreTeamPictureWords are the words with the vowel teams of the unit More Vowel Teams that have a picture, by sound. */
+export const moreTeamPictureWords: Record<"oo-long" | "oo-short" | "ou" | "ow" | "oi" | "oy" | "aw" | "ie", readonly string[]> = {
+  "oo-long": ["moon", "spoon", "broom", "boot", "stool", "tooth"],
+  "oo-short": ["book", "hook", "foot", "wood"],
+  ou: ["house", "mouse", "cloud", "mouth", "couch"],
+  ow: ["cow", "owl", "crown", "clown"],
+  oi: ["coin", "oil"],
+  oy: ["boy", "toy"],
+  aw: ["saw", "paw", "straw", "claw"],
+  ie: ["pie", "tie"],
+};
+
+/** allMoreTeamPictureWords are the words of moreTeamPictureWords, in their order. */
+export const allMoreTeamPictureWords: readonly string[] = Object.values(moreTeamPictureWords).flat();
+
 /** allDigraphPictureWords are the words with a digraph that have a picture, in the order of the digraphs. */
 export const allDigraphPictureWords: readonly string[] = Object.values(digraphPictureWords).flat();
 
-/** picture is the drawing of a word, with what it shows for screen readers. */
+/**
+ * picture is the drawing of a word, with what it shows for screen readers, and its color picture once the agent of
+ * docs/english-illustrations.md has made it: a client shows the color picture and keeps the drawing for when it cannot load.
+ */
 export function picture(word: string): Figure {
-  const drawn = drawings[word] ?? digraphDrawings[word] ?? blendDrawings[word] ?? silentEDrawings[word] ?? vowelTeamDrawings[word];
+  const drawn =
+    drawings[word] ??
+    digraphDrawings[word] ??
+    blendDrawings[word] ??
+    silentEDrawings[word] ??
+    vowelTeamDrawings[word] ??
+    rControlledDrawings[word] ??
+    moreTeamDrawings[word];
   if (!drawn) throw new Error(`no picture of ${word}`);
   const [body, en, zh] = drawn;
-  return { svg: svg(body), alt: t(en, zh) };
+  const name = wordPicture(word);
+  return { svg: svg(body), alt: t(en, zh), ...(drawnIllustrations.has(name) && { picture: `illustrations/english/${name}` }) };
 }
+
+const drawnIllustrations: ReadonlySet<string> = new Set(illustrations);
+
+/** phonicsPictureWords are every word that has a drawing, in the order of the course's units. */
+export const phonicsPictureWords = (): readonly string[] => [
+  ...allPictureWords,
+  ...allDigraphPictureWords,
+  ...allBlendPictureWords,
+  ...allSilentEPictureWords,
+  ...allVowelTeamPictureWords,
+  ...allRControlledPictureWords,
+  ...allMoreTeamPictureWords,
+];
 
 /** pictureName is what the picture of a word shows, as words in every locale. */
 export function pictureName(word: string): Text {
@@ -916,6 +1229,8 @@ for (const word of [
   ...allBlendPictureWords,
   ...allSilentEPictureWords,
   ...allVowelTeamPictureWords,
+  ...allRControlledPictureWords,
+  ...allMoreTeamPictureWords,
 ]) {
   picture(word);
 }
@@ -931,4 +1246,10 @@ for (const word of Object.keys(blendDrawings)) {
 }
 for (const word of Object.keys(digraphDrawings)) {
   if (!allDigraphPictureWords.includes(word)) throw new Error(`picture of ${word} is in no list`);
+}
+for (const word of Object.keys(rControlledDrawings)) {
+  if (!allRControlledPictureWords.includes(word)) throw new Error(`picture of ${word} is in no list`);
+}
+for (const word of Object.keys(moreTeamDrawings)) {
+  if (!allMoreTeamPictureWords.includes(word)) throw new Error(`picture of ${word} is in no list`);
 }

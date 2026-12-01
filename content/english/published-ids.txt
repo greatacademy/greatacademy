@@ -1204,7 +1204,9 @@ topic reading-diaries-and-letters what-a-detail-tells-about-life-then what-the-w
 topic reading-graphs-in-science reading-a-trend which-graph-fits
 topic reading-historical-maps parts-of-a-map which-kind-of-map
 topic reading-inverted-sentences agreeing-in-an-inverted-sentence finding-the-subject putting-the-line-in-plain-order
+topic reading-more-vowel-teams the-picture-for-a-word-with-a-vowel-team the-word-for-a-picture-with-a-vowel-team
 topic reading-personal-essays story-scene-and-meaning writing-the-reflection
+topic reading-r-controlled-vowels the-picture-for-an-r-controlled-word the-word-for-an-r-controlled-picture
 topic reading-requests-for-proposals checking-the-plan the-parts-of-a-request
 topic reading-risk-and-probability how-the-risk-is-stated what-the-number-really-means
 topic reading-rules-and-instructions applying-a-rule-and-its-exception must-may-or-must-not
@@ -1285,7 +1287,9 @@ topic spelling-ck-tch-and-dge choosing-the-ending-spelling typing-the-word
 topic spelling-commonly-misspelled-words find-the-misspelled-word the-correct-spelling
 topic spelling-doubling-final-consonants doubling-in-longer-words doubling-in-short-words when-not-to-double
 topic spelling-ie-and-ei choosing-ie-or-ei typing-ie-and-ei-words
+topic spelling-more-vowel-teams spelling-the-whole-word-with-a-team the-missing-team
 topic spelling-ph-ch-and-y choosing-the-greek-spelling typing-greek-spellings
+topic spelling-r-controlled-vowels spelling-the-whole-r-controlled-word the-missing-vowel-and-r
 topic spelling-short-vowel-words spelling-the-whole-word the-missing-vowel
 topic spelling-sight-words spelling-the-whole-sight-word the-tricky-part-of-a-sight-word
 topic spelling-silent-letters finding-silent-letters spelling-words-with-silent-letters

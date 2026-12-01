@@ -165,6 +165,58 @@ road r-oa-d ɹ oʊ d
 toad t-oa-d t oʊ d
 soap s-oa-p s oʊ p
 loaf l-oa-f l oʊ f
+car c-ar k ɑɹ
+star s-t-ar s t ɑɹ
+jar j-ar dʒ ɑɹ
+barn b-ar-n b ɑɹ n
+shark sh-ar-k ʃ ɑɹ k
+arm ar-m ɑɹ m
+scarf s-c-ar-f s k ɑɹ f
+harp h-ar-p h ɑɹ p
+corn c-or-n k ɔɹ n
+fork f-or-k f ɔɹ k
+horn h-or-n h ɔɹ n
+horse h-or-s-e h ɔɹ s
+storm s-t-or-m s t ɔɹ m
+torch t-or-ch t ɔɹ tʃ
+bird b-ir-d b ɝ d
+girl g-ir-l ɡ ɝ l
+shirt sh-ir-t ʃ ɝ t
+skirt s-k-ir-t s k ɝ t
+nurse n-ur-s-e n ɝ s
+purse p-ur-s-e p ɝ s
+church ch-ur-ch tʃ ɝ tʃ
+fern f-er-n f ɝ n
+herd h-er-d h ɝ d
+moon m-oo-n m u n
+spoon s-p-oo-n s p u n
+broom b-r-oo-m b ɹ u m
+boot b-oo-t b u t
+stool s-t-oo-l s t u l
+tooth t-oo-th t u θ
+book b-oo-k b ʊ k
+hook h-oo-k h ʊ k
+foot f-oo-t f ʊ t
+wood w-oo-d w ʊ d
+house h-ou-s-e h aʊ s
+mouse m-ou-s-e m aʊ s
+cloud c-l-ou-d k l aʊ d
+mouth m-ou-th m aʊ θ
+couch c-ou-ch k aʊ tʃ
+cow c-ow k aʊ
+owl ow-l aʊ l
+crown c-r-ow-n k ɹ aʊ n
+clown c-l-ow-n k l aʊ n
+coin c-oi-n k ɔɪ n
+oil oi-l ɔɪ l
+boy b-oy b ɔɪ
+toy t-oy t ɔɪ
+saw s-aw s ɔ
+paw p-aw p ɔ
+straw s-t-r-aw s t ɹ ɔ
+claw c-l-aw k l ɔ
+pie p-ie p aɪ
+tie t-ie t aɪ
 `;
 
 /** soundsOf maps each picture word to its sounds. */

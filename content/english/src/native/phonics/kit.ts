@@ -133,6 +133,9 @@ const bareNouns = new Set([
   "hay",
   "soap",
   "cloth",
+  "corn",
+  "wood",
+  "oil",
 ]);
 
 /** pictureNoun formats a picture word with the right English article (or none for plurals, mass nouns, and numbers). */

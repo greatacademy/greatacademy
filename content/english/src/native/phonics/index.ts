@@ -9,6 +9,8 @@ import { endingTopics } from "./endings.ts";
 import { letterTopics } from "./letters.ts";
 import { listeningTopics } from "./listening.ts";
 import { longerWordTopics } from "./longer-words.ts";
+import { moreVowelTeamTopics } from "./more-vowel-teams.ts";
+import { rControlledTopics } from "./r-controlled.ts";
 import { sentenceTopics } from "./sentences.ts";
 import { shortVowelTopics } from "./short-vowels.ts";
 import { sightWordTopics } from "./sight-words.ts";
@@ -22,6 +24,8 @@ const reading = [
   ...blendTopics.slice(0, 1),
   ...silentETopics.slice(0, 1),
   ...vowelTeamTopics.slice(0, 1),
+  ...rControlledTopics.slice(0, 1),
+  ...moreVowelTeamTopics.slice(0, 1),
   ...sightWordTopics.slice(0, 1),
   ...sentenceTopics.slice(0, 1),
 ];
@@ -31,6 +35,8 @@ const spelling = [
   ...blendTopics.slice(1),
   ...silentETopics.slice(1),
   ...vowelTeamTopics.slice(1),
+  ...rControlledTopics.slice(1),
+  ...moreVowelTeamTopics.slice(1),
   ...sightWordTopics.slice(1),
   ...sentenceTopics.slice(1),
 ];

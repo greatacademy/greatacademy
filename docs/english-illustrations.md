@@ -4,7 +4,7 @@
 
 ## 1. The Task
 
-You are a coding agent working in this repository, with a tool that generates images. Your task is to make every image listed in §7 whose files do not exist yet in `content/english/illustrations/`, check it, make its web files and commit them. An image whose two WebP files of §6 exist is done; skip it. An image whose original exists in `originals/` but whose WebP files do not needs only step 2 of §6, not a new generation.
+You are a coding agent working in this repository, with a tool that generates images. Your task is to make every image listed in §7 whose files do not exist yet in `content/english/illustrations/`, check it, make its web files and commit them. After §7, make the pictures of §8, which the content asks for itself: words, the covers of every other reading unit and the scenes of every other conversation. An image whose two WebP files of §6 exist is done; skip it. An image whose original exists in `originals/` but whose WebP files do not needs only step 2 of §6, not a new generation.
 
 The images are the covers of reading units and the scenes of conversations. An illustration sets a scene and never carries an answer, so it never has to show a detail precisely; but it must not show anything wrong.
 
@@ -245,3 +245,178 @@ a cozy music shop with guitars and ukuleles hanging on the wall, a cello in the 
 ```text
 Mia at a desk in her bedroom on a video call on a tablet. On the screen, Grandpa Wei smiles and waves from his own room. Through Mia's window, autumn leaves are falling, and she holds a sheet of paper with blank lines, reading aloud. No text anywhere, including on the screen.
 ```
+
+## 8. Pictures That Help Understanding
+
+A child learning to read has no teacher beside them to point at a *cap* or a *kite*. A learner of English as a foreign language meets words for things they have never seen. So, beyond the covers and scenes of §7, the courses show a color picture wherever one helps. The pictures are listed in `content/english/src/pictures.ts`:
+
+| Kind | Name | Shown |
+| :--- | :--- | :--- |
+| A word of the phonics and kindergarten courses | `word-<word>`, such as `word-cat` | In its problems, in place of its current line drawing (§9) |
+| A concrete word of a list in grades 1 to 3, Pre-A1 and A1 | `word-<word>`, such as `word-apple` | At the end of its line in every list of its topic (§9) |
+| A reading unit | `reading-<unit>` | As its cover (§10) |
+| A conversation | `conversation-<id>` | With its task (§11) |
+
+A word's name is built from the word itself:
+
+- lowercase;
+- apostrophes removed;
+- every other character that is not a letter or a digit replaced by `-`.
+
+So `ice cream` is `word-ice-cream`. A word shared by several courses has one picture.
+
+The pictures are drawn in batches, in the order of the learners who most need them (`PICTURE_BATCHES`). The first batch is phonics, kindergarten, grades 1 and 2, and Pre-A1. A picture belongs to the first batch whose courses show it. Until its picture exists, content is shown as it is now, so a batch can be committed in parts.
+
+Work in this order:
+
+1. From the root of the repository, print the next twenty pictures to draw:
+
+   ```bash
+   mise exec -- node content/english/scripts/pictures.ts --limit 20
+   ```
+
+   The command prints each picture with its name, its kind and what its content says:
+   - for a word, the word and what its drawing or its list line says it is, such as *hat: A tall hat.*;
+   - for a unit, its title and the beginning of each passage;
+   - for a conversation, its title, its task and its scenario.
+
+   Add `--kind word`, `--kind cover` or `--kind scene` to print one kind only.
+2. For each picture:
+   - write its prompt (§9, §10 or §11);
+   - generate it;
+   - review it against §5 and against the points of its kind;
+   - make its web files (§12).
+
+   A word of a list that names nothing to draw goes into `notDrawn` instead (§9).
+3. When twenty are done:
+   - add their names to `illustrations` (§12);
+   - format and run the tests of `content/english` from the root of the repository, and fix anything they report:
+
+     ```bash
+     mise exec -- pnpm biome check --write content/english/src
+     VITEST_MAX_WORKERS=2 mise exec -- pnpm nx run content-english:test
+     ```
+
+   - commit;
+   - print the next twenty.
+
+   When the command prints that none are left in a batch, raise `finishedBatches` in `content/english/src/pictures-data.ts` by one. A test then checks that every picture of that batch exists.
+4. After each batch, report to the user:
+   - the files made;
+   - the words not drawn;
+   - any picture you gave up on, and why.
+
+The image tool keeps no memory between calls, so every prompt must be complete in itself. As §2 says, pass the first picture of each kind that passed review as a reference image with every later one. The pictures of a batch then look like one set.
+
+## 9. Words
+
+A picture of a word shows the thing the word names, so that a child knows a *cap* at a glance.
+
+**The words of phonics and kindergarten** each have a line drawing now, in `content/english/src/native/phonics/pictures.ts`. Redraw every one of them in color. A problem may show the picture and ask which word it is. Or it may show a word and ask which of three pictures it names, often beside words that differ by one sound, such as *hat*, *cap* and *cat*. So each picture must:
+
+- show what the printed line says, such as *A tall hat.* or *A cap with a peak.*;
+- show nothing a child could take for a word that sounds alike.
+
+Draw every one of these words; none goes into `notDrawn`.
+
+**The words of the lists** are drawn only if a picture can show them plainly:
+
+- an animal, a plant, a thing, a food or a place;
+- a part of the body;
+- a person by role or by family, such as *mother* or *doctor*;
+- weather and nature;
+- an action anyone can see, such as *run* or *wash*.
+
+Do not draw a word of a list that names nothing to see:
+
+- a function word, a pronoun, a number or a time;
+- a quality, such as *good* or *important*;
+- a feeling seen only in a face;
+- an idea.
+
+Put such a word in `notDrawn` in `content/english/src/pictures-data.ts`, in lowercase, in the order the command prints it. When unsure, do not draw the word: a picture that could mean several words teaches the wrong one.
+
+A prompt joins three parts:
+
+1. The style block of §3, with its last line replaced by *Square format, 1:1.*
+2. The block below.
+3. *Draw:* followed by the word and what the command prints after it. Where a word has several meanings, use the one its line gives.
+
+```text
+One square image, 1:1, of a single subject in the middle on a plain warm cream background, as in a picture dictionary for young children: the thing the word names, whole, large and easy to recognize, or for an action one person doing it. No other things, no scene behind it, no frame, no text.
+```
+
+Review the picture against §5, leaving out its point on shape. Also check:
+
+- It shows the word's meaning and no other: a *cap* is plainly a cap with a peak, not a hat; *run* is plainly running, not walking.
+- A child of five would name it with that word and not a near one: a *pan*, not a pot.
+- It is large enough to recognize at the size of a thumbnail.
+
+## 10. Reading Covers
+
+Each reading unit has one cover, as the units of grade 3 in §7 do. A prompt joins three parts:
+
+1. The style block of §3, unchanged.
+2. The block below.
+3. A scene you write from the unit's title and passages, in two or three sentences, showing what the passages share:
+   - for passages of facts, their shared subject, such as the animals of a farm or the weather;
+   - for stories, the place and the kind of characters they share.
+
+   Name a character of §4 only if the passages tell of them.
+
+```text
+One landscape image, 3:2, the cover of a unit of reading: one warm, simple scene with the place and the things its passages share, and people or animals large enough to read their faces. Nothing from a single passage that the others do not share.
+```
+
+For the units of older learners, from grade 6 and B1 on, the scene may be calmer and more detailed, with teenagers and adults in natural proportions.
+
+## 11. Conversation Scenes
+
+Each conversation has one scene, as those of grade 3 in §7 do. It shows the place where the conversation happens and the people who talk, so that the learner knows where they are before they speak. A prompt joins three parts:
+
+1. The style block of §3, unchanged.
+2. The block below.
+3. A scene you write from the title, the task and the scenario, in two or three sentences:
+   - the place and the time of day;
+   - each person who takes part, by role, doing what they do as the talk begins.
+
+   Draw the learner's own part from behind or from the side, so that any learner can take it.
+
+```text
+One landscape image, 3:2, of the moment a conversation begins: the place and the people in it, their faces friendly and easy to read, nothing that tells what they will say.
+```
+
+Review it against §5. Also check that it has the place and the people the task names, and no one it does not.
+
+## 12. Files of These Pictures
+
+Save each image as generated to `content/english/illustrations/originals/<name>.png`. Then, from the root of the repository, make its web files, with `<name>` replaced by the image's name:
+
+```bash
+mise exec -- uv run --no-project --with pillow==11.3.0 python - <name> <<'EOF'
+import os, sys
+from PIL import Image
+folder, name = "content/english/illustrations", sys.argv[1]
+original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
+wide = ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "reading": wide, "conversation": wide}
+for width, height, limit, suffix in sizes[name.split("-")[0]]:
+    path = f"{folder}/{name}{suffix}"
+    image = original.resize((width, height), Image.Resampling.LANCZOS)
+    for quality in (80, 75, 70, 65, 60):
+        image.save(path, "WEBP", quality=quality, method=6)
+        if os.path.getsize(path) <= limit:
+            break
+    print(f"{path}: {width} × {height}, quality {quality}, {os.path.getsize(path) // 1000} KB")
+EOF
+```
+
+| Kind | Files | Shown |
+| :--- | :--- | :--- |
+| `word-…` | `<name>.webp`, 320 × 320, 24 KB | In a problem, about as large as the drawing it replaces; small, at the end of the word's line |
+| `reading-…` | `<name>.webp`, 960 × 640, 80 KB; `<name>.thumb.webp`, 480 × 320, 30 KB | On the unit's page; small in lists |
+| `conversation-…` | `<name>.webp`, 960 × 640, 80 KB; `<name>.thumb.webp`, 480 × 320, 30 KB | On the conversation's page; small in lists |
+
+Add each name to `illustrations` in `content/english/src/illustrations.ts`. Its tests check the list against the files and against the pictures the content shows. Once a word's name is in the list, its problems and its lines show the color picture. Wherever the file cannot be loaded, they fall back to the line drawing.
+
+Commit each part of a batch in one commit: its web files, the list and `notDrawn`. Follow [AGENTS.md](../AGENTS.md), as in `feat(content-english): pictures of batch 1, phonics words`. Do not commit the originals.

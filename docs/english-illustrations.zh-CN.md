@@ -4,7 +4,7 @@
 
 ## 1. 任务
 
-你是在本仓库中工作的编码智能体，有一个能生成图片的工具。你的任务是：§7 中列出、而 `content/english/illustrations/` 中还没有其文件的每张图片，都生成出来，检查、做出网页文件并提交。§6 的两个 WebP 文件都已存在的图片就是做完了，跳过。原图已在 `originals/` 中、但还没有 WebP 文件的图片，只需执行 §6 的第 2 步，不要重新生成。
+你是在本仓库中工作的编码智能体，有一个能生成图片的工具。你的任务是：§7 中列出、而 `content/english/illustrations/` 中还没有其文件的每张图片，都生成出来，检查、做出网页文件并提交。§7 做完之后，再做 §8 的图片，它们由内容自己列出：单词、其余每个阅读单元的封面和其余每段对话的场景。§6 的两个 WebP 文件都已存在的图片就是做完了，跳过。原图已在 `originals/` 中、但还没有 WebP 文件的图片，只需执行 §6 的第 2 步，不要重新生成。
 
 这些图片是阅读单元的封面和对话的场景。插图只用来营造场景，从不承载答案，所以不必精确表现细节；但不能画错。
 
@@ -245,3 +245,178 @@ a cozy music shop with guitars and ukuleles hanging on the wall, a cello in the 
 ```text
 Mia at a desk in her bedroom on a video call on a tablet. On the screen, Grandpa Wei smiles and waves from his own room. Through Mia's window, autumn leaves are falling, and she holds a sheet of paper with blank lines, reading aloud. No text anywhere, including on the screen.
 ```
+
+## 8. 帮助理解的图
+
+正在学认字的孩子身边没有老师，没人能指着图告诉他什么是 *cap*、什么是 *kite*；把英语当外语学的人，也会碰到一些从没见过的东西的名称。所以除了 §7 的封面和场景，课程在有图会更好懂的地方都配彩色图片，这些图列在 `content/english/src/pictures.ts` 中：
+
+| 种类 | 名称 | 显示位置 |
+| :--- | :--- | :--- |
+| 拼读和幼儿园课程的单词 | `word-<单词>`，如 `word-cat` | 在它的题目中，代替现在的线条图（§9） |
+| 一至三年级、Pre-A1 和 A1 词表中的具体单词 | `word-<单词>`，如 `word-apple` | 在所属 topic 的每个词表中，放在该词那一行的末尾（§9） |
+| 阅读单元 | `reading-<单元>` | 作为单元的封面（§10） |
+| 对话 | `conversation-<id>` | 和对话任务一起显示（§11） |
+
+单词图片的名称由单词本身转换而来：
+
+- 全部小写；
+- 去掉撇号；
+- 其余不是字母或数字的字符都换成 `-`。
+
+所以 `ice cream` 的名称是 `word-ice-cream`。多门课程共用的单词只画一张。
+
+图片分批绘制，按最需要它们的学习者排先后（`PICTURE_BATCHES`）。第一批是拼读、幼儿园、一二年级和 Pre-A1。一张图归入第一个显示它的课程所在的批次。图片做好之前，内容照现在的样子显示，所以一批可以分几次提交。
+
+按以下顺序工作：
+
+1. 在仓库根目录打印接下来要画的二十张：
+
+   ```bash
+   mise exec -- node content/english/scripts/pictures.ts --limit 20
+   ```
+
+   命令打印每张图的名称、种类和内容里关于它的文字：
+   - 单词：单词本身，以及它的线条图或词表那一行说它是什么，如 *hat: A tall hat.*；
+   - 阅读单元：标题和每篇文章的开头；
+   - 对话：标题、任务和情景。
+
+   加 `--kind word`、`--kind cover` 或 `--kind scene` 只打印一种。
+2. 对每张图：
+   - 写提示词（§9、§10 或 §11）；
+   - 生成；
+   - 按 §5 和它那一种的要点检查；
+   - 生成网页文件（§12）。
+
+   词表中画不出东西的单词改放进 `notDrawn`（§9）。
+3. 完成二十张后：
+   - 把它们的名称加进 `illustrations`（§12）；
+   - 在仓库根目录格式化并运行 `content/english` 的测试，修好报告的问题：
+
+     ```bash
+     mise exec -- pnpm biome check --write content/english/src
+     VITEST_MAX_WORKERS=2 mise exec -- pnpm nx run content-english:test
+     ```
+
+   - 提交；
+   - 打印下二十张。
+
+   命令显示某一批已经画完时，把 `content/english/src/pictures-data.ts` 中的 `finishedBatches` 加一，之后由测试检查这一批的每张图都已存在。
+4. 每批完成后向用户报告：
+   - 生成的文件；
+   - 没画的单词；
+   - 放弃的图片及原因。
+
+图像工具在两次调用之间不保留记忆，所以每条提示词都必须完整独立。按 §2 的做法，每种图第一张通过检查的，作为参考图随后面每一张一起传入，这样同一批的图看起来是一套。
+
+## 9. 单词
+
+单词的图片画出这个词所指的东西，让孩子一眼就认出什么是 *cap*。
+
+**拼读和幼儿园的单词**现在各有一张线条图，在 `content/english/src/native/phonics/pictures.ts` 中，每一张都要重画成彩色。题目可能给出图片，问是哪个词；也可能给出一个词，问三张图中哪张是它，而另外两张常常是只差一个音的词，如 *hat*、*cap* 和 *cat*。所以每张图都必须：
+
+- 画出打印出来那一行所说的东西，如 *A tall hat.* 或 *A cap with a peak.*；
+- 不画任何会被孩子当成发音相近的另一个词的东西。
+
+这些词每一个都要画，不放进 `notDrawn`。
+
+**词表中的单词**只在图片能清楚表现时才画：
+
+- 动物、植物、物品、食物或地点；
+- 身体部位；
+- 按职业或亲属关系称呼的人，如 *mother*、*doctor*；
+- 天气和自然；
+- 人人都看得到的动作，如 *run*、*wash*。
+
+词表中画不出东西的单词不画：
+
+- 功能词、代词、数字或时间；
+- 性质，如 *good*、*important*；
+- 只能从脸上看出的感受；
+- 抽象概念。
+
+把这样的单词按命令打印的顺序、用小写放进 `content/english/src/pictures-data.ts` 的 `notDrawn`。拿不准时不画：一张可能指好几个词的图会教错词。
+
+提示词由三部分组成：
+
+1. §3 的风格块，最后一行换成 *Square format, 1:1.*
+2. 下面这一块。
+3. *Draw:* 后接单词和命令在它后面打印的文字。单词有几个意思时，用那一行给出的意思。
+
+```text
+One square image, 1:1, of a single subject in the middle on a plain warm cream background, as in a picture dictionary for young children: the thing the word names, whole, large and easy to recognize, or for an action one person doing it. No other things, no scene behind it, no frame, no text.
+```
+
+按 §5 检查图片，其中关于画幅形状的一条不适用。另外检查：
+
+- 它只表现这个词的意思：*cap* 明显是带帽檐的便帽而不是礼帽；*run* 明显是在跑而不是在走。
+- 五岁的孩子会用这个词而不是相近的词来称呼它：是 *pan* 而不是 pot。
+- 缩到缩略图那么小也认得出。
+
+## 10. 阅读封面
+
+每个阅读单元有一张封面，和 §7 中三年级的单元一样。提示词由三部分组成：
+
+1. §3 的风格块，不改。
+2. 下面这一块。
+3. 根据单元标题和文章写的两三句场景，画出这些文章共有的东西：
+   - 知识类文章画共同的主题，如农场的动物、天气；
+   - 故事画共同的地点和人物类型。
+
+   只有文章讲到 §4 中的角色时才写出他们的名字。
+
+```text
+One landscape image, 3:2, the cover of a unit of reading: one warm, simple scene with the place and the things its passages share, and people or animals large enough to read their faces. Nothing from a single passage that the others do not share.
+```
+
+六年级和 B1 起面向年龄较大学习者的单元，场景可以更沉静、细节更多，青少年和成人按自然比例画。
+
+## 11. 对话场景
+
+每段对话有一张场景，和 §7 中三年级的对话一样。它画出对话发生的地方和说话的人，让学习者开口之前就知道自己身在何处。提示词由三部分组成：
+
+1. §3 的风格块，不改。
+2. 下面这一块。
+3. 根据标题、任务和情景写的两三句场景：
+   - 地点和时间；
+   - 参与的每个人（按身份称呼）在对话开始时正在做的事。
+
+   学习者自己那个角色画成背影或侧影，让任何学习者都能代入。
+
+```text
+One landscape image, 3:2, of the moment a conversation begins: the place and the people in it, their faces friendly and easy to read, nothing that tells what they will say.
+```
+
+按 §5 检查，另外检查任务提到的地点和人都在图中，没有任务没提到的人。
+
+## 12. 这些图片的文件
+
+把生成的图片原样保存为 `content/english/illustrations/originals/<名称>.png`。然后在仓库根目录生成网页文件，把 `<name>` 换成图片名称：
+
+```bash
+mise exec -- uv run --no-project --with pillow==11.3.0 python - <name> <<'EOF'
+import os, sys
+from PIL import Image
+folder, name = "content/english/illustrations", sys.argv[1]
+original = Image.open(f"{folder}/originals/{name}.png").convert("RGB")
+wide = ((960, 640, 80_000, ".webp"), (480, 320, 30_000, ".thumb.webp"))
+sizes = {"word": ((320, 320, 24_000, ".webp"),), "reading": wide, "conversation": wide}
+for width, height, limit, suffix in sizes[name.split("-")[0]]:
+    path = f"{folder}/{name}{suffix}"
+    image = original.resize((width, height), Image.Resampling.LANCZOS)
+    for quality in (80, 75, 70, 65, 60):
+        image.save(path, "WEBP", quality=quality, method=6)
+        if os.path.getsize(path) <= limit:
+            break
+    print(f"{path}: {width} × {height}, quality {quality}, {os.path.getsize(path) // 1000} KB")
+EOF
+```
+
+| 种类 | 文件 | 显示位置 |
+| :--- | :--- | :--- |
+| `word-…` | `<name>.webp`，320 × 320，24 KB | 在题目中，和它替换的线条图差不多大；在词表那一行末尾小图显示 |
+| `reading-…` | `<name>.webp`，960 × 640，80 KB；`<name>.thumb.webp`，480 × 320，30 KB | 在单元页面上；列表中显示小图 |
+| `conversation-…` | `<name>.webp`，960 × 640，80 KB；`<name>.thumb.webp`，480 × 320，30 KB | 在对话页面上；列表中显示小图 |
+
+把每个名称加进 `content/english/src/illustrations.ts` 的 `illustrations`，它的测试会把这个列表与文件、与内容显示的图片相核对。单词的名称加进列表后，它的题目和词表行就显示彩色图片；文件加载不了的地方退回线条图。
+
+一批中的每一部分一次提交：网页文件、列表和 `notDrawn`。按 [AGENTS.md](../AGENTS.md) 的约定，如 `feat(content-english): pictures of batch 1, phonics words`。不要提交原图。

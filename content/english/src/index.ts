@@ -8,6 +8,7 @@ import { englishConversations } from "./conversations.ts";
 import { withScenes } from "./illustrations.ts";
 import { withJudging } from "./judging.ts";
 import { englishPacks, packLexicon } from "./packs.ts";
+import { withListPictures } from "./pictures.ts";
 import { englishLexicon } from "./reading/lexicon.ts";
 import { englishSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
@@ -21,7 +22,10 @@ export const english: SubjectDef = {
   mark: "Aa",
   hue: 335,
   topics: forChildren(
-    withWordSounds(coreShardTopics),
+    withListPictures(
+      withWordSounds(coreShardTopics),
+      englishPacks.flatMap((pack) => pack.courses),
+    ),
     englishPacks.flatMap((pack) => pack.courses),
   ),
   courses: englishPacks.flatMap((pack) => pack.courses),

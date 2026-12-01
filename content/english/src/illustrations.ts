@@ -31,6 +31,13 @@ export const illustrations: readonly string[] = [
 
 const known = new Set(illustrations);
 
+/** wordPicture is the name of the color picture of a word: `word-` and the word in small letters, its spaces as hyphens. */
+export const wordPicture = (word: string): string =>
+  `word-${word
+    .toLowerCase()
+    .replace(/'/gu, "")
+    .replace(/[^a-z0-9]+/gu, "-")}`;
+
 /** withCovers gives each reading unit that has a cover, `reading-<id>`, its illustration. */
 export const withCovers = (units: readonly ReadingUnitDef[]): ReadingUnitDef[] =>
   units.map((u) => (known.has(`reading-${u.id}`) ? { ...u, illustration: `reading-${u.id}` } : u));
