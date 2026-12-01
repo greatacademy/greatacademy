@@ -2319,6 +2319,18 @@ export const notDrawn: readonly string[] = [
   "野生",
   "野外",
   "地震",
+  "汽油",
+  "石油",
+  "暴力",
+  "灾难",
+  "震动",
+  "饮食",
+  "伤心",
+  "伤口",
+  "洁白",
+  "保温",
+  "能源",
+  "水源",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
