@@ -295,6 +295,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** A test: every word of a list in these topics has a recording and a button, and no question plays a word of its answer before it is answered.
 
+**Built.** Each word topic lists its words once, in its introduction, with their meanings, and every word and phrase of the list has a play button; 3,539 recordings of words and phrases were made for them. A heteronym such as *row* has none, since one recording could say the wrong word. A solution plays the listed words it names once the question is answered. The phonics picture words are read by the device's voice with the rest of the phonics pages (E10.2). `content/english/src/sounds.ts` adds the buttons and `sounds.test.ts` checks both conditions.
+
 ### E10.2 Grades 1 and 2 and Phonics for a Child (M)
 
 **Found.** Grades 1 and 2 and `english-phonics` are for children of five to eight who are learning to read, but their introductions, explanations, prompts and feedback are written text with no recording; only the words and sentences a problem plays are heard. A child cannot work through them without an adult reading aloud.

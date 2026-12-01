@@ -493,7 +493,11 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
     };
   };
 
-  const list = heads.map((h) => `*${h}*`).join(", ");
+  // The words are listed once, in the introduction, each with its meaning; sounds.ts gives each its play button.
+  const listOf = (locale: "en" | "zh-CN") =>
+    words.map((w) => `- **${w.head}**${locale === "en" ? ": " : "："}${cleanMeaning(w.meaning[locale])}`).join("\n");
+  const withList = (intro: Text): Text =>
+    t(`${intro.en}\n\n**The words of this topic**\n\n${listOf("en")}`, `${intro["zh-CN"]}\n\n**本主题的词**\n\n${listOf("zh-CN")}`);
   const watch = (key: "complete" | "meaning" | "spell", fallback: Text): Text =>
     spec.teaching
       ? t(`> **Watch out.** ${spec.teaching.watchOut[key].en}`, `> **注意。** ${spec.teaching.watchOut[key]["zh-CN"]}`)
@@ -510,7 +514,7 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
     id,
     title: spec.title,
     summary: spec.summary,
-    intro: spec.intro ?? defaultIntro,
+    intro: withList(spec.intro ?? defaultIntro),
     prerequisites: spec.prerequisites,
     encompasses: spec.encompasses ?? [],
     xp: Math.max(10, Math.round(words.length * 1.5)),
@@ -521,8 +525,8 @@ export function vocabularyTopic(spec: VocabularySpec): VocabularyTopic {
         t("Words in sentences", "句子中的词"),
         joinText([
           t(
-            `The words of this topic: ${list}. Read the whole sentence before you choose: the words around the gap tell you which word fits, as in *${w1.sentences[0]?.full ?? ""}* (*${w1.head}*, “${cleanMeaning(w1.meaning.en)}”).`,
-            `本主题的词：${list}。先读完整个句子再选择：空白前后的词会告诉你哪个词合适，例如 *${w1.sentences[0]?.full ?? ""}*（*${w1.head}*，“${cleanMeaning(w1.meaning["zh-CN"])}”）。`,
+            `Read the whole sentence before you choose: the words around the gap tell you which word fits, as in *${w1.sentences[0]?.full ?? ""}* (*${w1.head}*, “${cleanMeaning(w1.meaning.en)}”).`,
+            `先读完整个句子再选择：空白前后的词会告诉你哪个词合适，例如 *${w1.sentences[0]?.full ?? ""}*（*${w1.head}*，“${cleanMeaning(w1.meaning["zh-CN"])}”）。`,
           ),
           watch(
             "complete",

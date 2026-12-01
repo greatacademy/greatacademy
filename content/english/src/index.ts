@@ -11,6 +11,7 @@ import { englishPacks, packLexicon } from "./packs.ts";
 import { englishLexicon } from "./reading/lexicon.ts";
 import { englishSequences } from "./sequences.ts";
 import { coreShardReading, coreShardTopics } from "./shards/core.ts";
+import { withWordSounds } from "./sounds.ts";
 import { withBritishForms } from "./spelling.ts";
 
 /** english is the definition of the English subject. */
@@ -20,7 +21,7 @@ export const english: SubjectDef = {
   mark: "Aa",
   hue: 335,
   topics: forChildren(
-    coreShardTopics,
+    withWordSounds(coreShardTopics),
     englishPacks.flatMap((pack) => pack.courses),
   ),
   courses: englishPacks.flatMap((pack) => pack.courses),
