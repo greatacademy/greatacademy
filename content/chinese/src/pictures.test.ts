@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { sceneStories } from "./hsk/paper-data.ts";
 import { illustrations, storyPicture } from "./illustrations.ts";
 import { chinese } from "./index.ts";
+import { levelOneTopics } from "./level-1/index.ts";
 import { isRecited } from "./opening.ts";
 import { coverPicture, PICTURE_BATCHES, textPicture, wantedPictures, withCovers, withTopicPictures, wordPicture } from "./pictures.ts";
 import { finishedBatches, notDrawn } from "./pictures-data.ts";
@@ -62,7 +63,7 @@ describe("the pictures that help understanding", () => {
 
   it("shows a text's picture at the top of its whole text and a word's at the end of its line", () => {
     const poem = chinese.topics.find((t) => t.id === "recite-gu-lang-yue-xing")!;
-    const words = chinese.topics.find((t) => t.id === "level-1-words-06")!;
+    const words = levelOneTopics.find((t) => t.id === "level-1-words-06")!;
     const [shown, listed] = withTopicPictures([poem, words], [textPicture(poem.id), wordPicture("妈妈")]);
     expect(shown!.intro!["zh-CN"]).toMatch(
       /^<div class="whole-text poem">\n<img class="picture text" src="\/illustrations\/chinese\/text-recite-gu-lang-yue-xing\.webp"/u,
