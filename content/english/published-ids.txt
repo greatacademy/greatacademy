@@ -25,6 +25,7 @@ course english-toefl
 topic a-and-an choose do-not-leave-out
 topic a-basic-citation the-in-text-citation the-works-cited-entry
 topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
+topic a-research-project-grade-8 weighing-the-sources
 topic a-research-project-with-follow-up-questions answering-and-asking-further
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
 topic a-short-research-project-grade-6 answering-a-research-question
@@ -246,6 +247,7 @@ topic alphabetical-order the-next-letter words-in-abc-order
 topic ambiguity-and-interpretation a-reading-the-text-allows the-detail-that-opens-the-question
 topic ambiguous-pronoun-reference is-the-reference-clear the-revision-that-is-clear
 topic an-analytical-thesis is-it-an-analytical-thesis the-sharper-thesis
+topic analogies-and-allusions-in-word-choice what-the-comparison-adds
 topic analysis-not-summary summary-or-analysis turning-summary-into-analysis
 topic analyzing-historical-documents how-far-to-trust-it questioning-a-document
 topic analyzing-prose-style choosing-a-style naming-a-style
@@ -616,6 +618,7 @@ topic comparing-fiction-and-history which-kind-of-text why-the-author-changed-it
 topic comparing-stories-of-one-genre how-two-mysteries-differ the-features-of-a-mystery
 topic comparing-structures-of-two-texts naming-the-structure-of-a-text what-a-structure-helps-you-understand
 topic comparing-texts-on-a-topic agree-or-conflict what-each-author-stresses
+topic comparing-the-structure-of-two-texts naming-the-order what-each-structure-does
 topic comparing-translations what-differs what-the-difference-does
 topic comparing-two-characters how-they-differ-and-the-detail-that-shows-it how-two-characters-are-alike
 topic comparing-two-characters-experiences the-same-or-different
@@ -632,6 +635,7 @@ topic conclusions-that-widen-the-view the-ending-that-matters what-the-ending-do
 topic conditional-sentences matching-the-condition naming-the-condition
 topic conflicting-accounts-of-one-event where-they-disagree why-the-accounts-differ
 topic connecting-events-in-history how-two-events-connect the-event-that-led-to-another
+topic connotation-and-denotation the-favorable-word the-feeling-the-word-carries
 topic connotation-and-precise-words connotation precise-words
 topic context-clues contrast-clues definition-clues example-clues
 topic contractions contraction-or-possessive forming-contractions
@@ -1194,6 +1198,7 @@ topic present-simple-negatives choose fix make
 topic present-simple-questions answer choose write
 topic previewing-the-topic the-preview-in-the-order-of-the-sections the-preview-that-matches-the-sections
 topic primary-and-secondary-sources primary-or-secondary the-best-source
+topic print-or-video-or-audio advantage-and-drawback
 topic progressive-verb-tenses forming-progressive progressive-or-simple
 topic pronoun-antecedent-agreement clear-reference matching-antecedent
 topic pronoun-case pronouns-after-than-and-as pronouns-in-pairs who-or-whom
@@ -1341,6 +1346,7 @@ topic stacks-of-nouns finding-the-head stacked-or-clear unpacking-a-stack
 topic starting-a-sentence-with-a-capital the-first-letter the-word-i
 topic stating-a-theme is-it-a-theme-statement the-stronger-theme-statement
 topic steps-in-a-procedure ordering-the-steps skipping-a-step
+topic stories-of-the-bible-made-new the-person-behind-the-story what-is-kept-and-what-is-new
 topic story-and-script narration-into-stage-directions reported-words-into-dialogue
 topic storybook-or-poem what-kind-of-text
 topic strong-verbs replacing-a-weak-verb the-verb-that-fits-the-meaning
@@ -1386,6 +1392,7 @@ topic the-subjunctive-in-demands-and-proposals it-is-essential-that subjunctive-
 topic the-subjunctive-in-wishes-and-conditions real-or-unreal were-for-the-unreal wishes-about-the-past
 topic the-verb-be choose do-not-leave-out short-forms
 topic theme evidence-for-a-theme theme-topic-or-plot
+topic theme-in-plot-and-character how-the-theme-grows
 topic there-is-and-there-are ask choose fix
 topic third-conditional if-part result write
 topic third-person-s choose fix spell

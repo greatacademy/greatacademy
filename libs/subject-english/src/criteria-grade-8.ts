@@ -133,4 +133,12 @@ export const GRADE_8_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the essay explain what the change does to the meaning of the story, rather than only listing the differences?",
     quoteWhenMet: true,
   },
+  // A research project that weighs its sources.
+  {
+    id: "g8-research-credibility",
+    version: "1",
+    question:
+      "Does the report judge how credible and accurate its sources are, naming for at least one source its author, publisher, date, evidence or agreement with the others, and does it say why it relies less on a weaker source rather than using it as evidence?",
+    quoteWhenMet: true,
+  },
 ];

@@ -2097,4 +2097,11 @@ export const taughtTopics: readonly string[] = [
   "a-story-and-its-film",
   "a-basic-citation",
   "a-research-project-with-follow-up-questions",
+  "comparing-the-structure-of-two-texts",
+  "theme-in-plot-and-character",
+  "analogies-and-allusions-in-word-choice",
+  "print-or-video-or-audio",
+  "connotation-and-denotation",
+  "stories-of-the-bible-made-new",
+  "a-research-project-grade-8",
 ];

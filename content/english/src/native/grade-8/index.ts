@@ -12,6 +12,8 @@ import { smokeAndSteam } from "./reading-industry.ts";
 import { journeysToANewHome } from "./reading-journeys.ts";
 import { theStoryOfLife } from "./reading-life.ts";
 import { theAgeOfRevolutions } from "./reading-revolutions.ts";
+import { researchTopics8 } from "./research.ts";
+import { standards8 } from "./standards.ts";
 import { wordStudyTopics8 } from "./word-study.ts";
 import { batchTopics8, vocabulary8 } from "./words.ts";
 import { writingTopics8a } from "./writing-a.ts";
@@ -33,6 +35,8 @@ export const grade8: Pack = {
     ...writingTopics8b,
     ...writingJudgedTopics8a,
     ...writingJudgedTopics8b,
+    ...standards8,
+    ...researchTopics8,
   ],
   reading: [theAgeOfRevolutions, smokeAndSteam, theStoryOfLife, talesOfDread, theGlobeAndItsPlays, journeysToANewHome],
   lexicon: lexicon8,
