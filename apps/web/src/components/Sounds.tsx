@@ -12,9 +12,10 @@ const deviceVoice = (): SpeechSynthesis | undefined =>
 /**
  * ReadAloud offers a text read aloud, as a button that reads its paragraphs in turn; pressed while reading, it stops.
  * It plays the text's recordings in the locale shown, or, where the text is to be read by the device and has none,
- * says its paragraphs with the browser's own voice in the text's language.
+ * says its paragraphs with the browser's own voice in the text's language. Compact, it shows only its icon, as beside an
+ * option of a choice.
  */
-export function ReadAloud({ text, className = "" }: { text?: Localized; className?: string }) {
+export function ReadAloud({ text, className = "", compact = false }: { text?: Localized; className?: string; compact?: boolean }) {
   const { ax, sx, tx, m } = useI18n();
   const player = useRef<HTMLAudioElement | null>(null);
   const reading = useRef(0);
@@ -92,12 +93,12 @@ export function ReadAloud({ text, className = "" }: { text?: Localized; classNam
         type="button"
         onClick={toggle}
         aria-pressed={playing}
-        className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm transition-colors ${
+        className={`inline-flex items-center gap-1.5 rounded-full border ${compact ? "p-2" : "px-3 py-1"} text-sm transition-colors ${
           playing ? "border-accent bg-accent-soft text-accent" : "border-line hover:border-accent/50"
         }`}
       >
         <SpeakerHigh size={16} weight={playing ? "fill" : "regular"} aria-hidden />
-        <span>{m.readToMe}</span>
+        {compact ? <span className="sr-only">{m.readToMe}</span> : <span>{m.readToMe}</span>}
       </button>
       {failed && <p className="mt-1 text-sm text-bad">{m.listenFailed}</p>}
     </div>

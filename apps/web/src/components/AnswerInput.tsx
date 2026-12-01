@@ -7,6 +7,7 @@ import { Markdown, Tex } from "./Markdown.tsx";
 import { MathField } from "./MathField.tsx";
 import { OrderField } from "./OrderField.tsx";
 import { PlotField } from "./PlotField.tsx";
+import { ReadAloud } from "./Sounds.tsx";
 import { StrokesField } from "./StrokesField.tsx";
 
 /**
@@ -71,30 +72,32 @@ export function AnswerInput({
                       ? "border-accent bg-accent-soft"
                       : "border-line hover:border-accent/50";
               return (
-                // biome-ignore lint/a11y/useSemanticElements: a styled option card with radio semantics; the keyboard handler above selects
-                <button
-                  // biome-ignore lint/suspicious/noArrayIndexKey: options are positional
-                  key={i}
-                  type="button"
-                  role="radio"
-                  aria-checked={selected}
-                  disabled={disabled}
-                  onClick={() => onChange(String(i))}
-                  onDoubleClick={() => {
-                    onChange(String(i));
-                    onSubmit();
-                  }}
-                  className={`flex gap-3 rounded-xl border-2 px-4 py-3 text-left transition disabled:cursor-default ${input.value.figures[i] ? "items-start" : "items-center"} ${tone}`}
-                >
-                  <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-sm font-medium">
-                    {String.fromCharCode(65 + i)}
-                  </span>
-                  {input.value.figures[i] ? (
-                    <FigureView figure={input.value.figures[i]} className="min-w-0 flex-1" />
-                  ) : (
-                    <Markdown source={tx(o)} inline />
-                  )}
-                </button>
+                // biome-ignore lint/suspicious/noArrayIndexKey: options are positional
+                <div key={i} className="flex items-center gap-2">
+                  {/* biome-ignore lint/a11y/useSemanticElements: a styled option card with radio semantics; the keyboard handler above selects */}
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked={selected}
+                    disabled={disabled}
+                    onClick={() => onChange(String(i))}
+                    onDoubleClick={() => {
+                      onChange(String(i));
+                      onSubmit();
+                    }}
+                    className={`flex min-w-0 flex-1 gap-3 rounded-xl border-2 px-4 py-3 text-left transition disabled:cursor-default ${input.value.figures[i] ? "items-start" : "items-center"} ${tone}`}
+                  >
+                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-sm font-medium">
+                      {String.fromCharCode(65 + i)}
+                    </span>
+                    {input.value.figures[i] ? (
+                      <FigureView figure={input.value.figures[i]} className="min-w-0 flex-1" />
+                    ) : (
+                      <Markdown source={tx(o)} inline />
+                    )}
+                  </button>
+                  {!input.value.figures[i] && <ReadAloud text={o} compact />}
+                </div>
               );
             })}
           </div>

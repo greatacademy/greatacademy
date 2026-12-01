@@ -14,11 +14,19 @@ export const childTopicIds = (courses: readonly CourseDef[]): ReadonlySet<string
 /** spokenMistakes has the feedback on each wrong response read aloud. */
 const spokenMistakes = (mistakes: readonly Mistake[] | undefined) => mistakes?.map((m) => ({ ...m, feedback: spokenByDevice(m.feedback) }));
 
-/** childProblem has a problem's prompt, the questions of its parts and its feedback read aloud. */
+/** spokenOptions has the options of a choice read aloud, each by its own button, unless they are pictures: a picture's
+ * description could name what the child is asked to recognize. */
+const spokenOptions = (answer: Problem["answer"]): Problem["answer"] =>
+  answer.input.kind === "choice" && !answer.input.figures
+    ? { ...answer, input: { ...answer.input, options: answer.input.options.map((o) => spokenByDevice(o)) } }
+    : answer;
+
+/** childProblem has a problem's prompt, its options, the questions of its parts and its feedback read aloud. */
 function childProblem(problem: Problem): Problem {
   return {
     ...problem,
     prompt: spokenByDevice(problem.prompt),
+    answer: spokenOptions(problem.answer),
     ...(problem.mistakes && { mistakes: spokenMistakes(problem.mistakes) }),
     ...(problem.part?.ask && { part: { ...problem.part, ask: spokenByDevice(problem.part.ask) } }),
     ...(problem.parts && {

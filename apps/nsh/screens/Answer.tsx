@@ -208,6 +208,9 @@ function ChoiceField(props: {
                   {(figure) => <FigureView figure={figure()} onPress={press} />}
                 </If>
               </View>
+              <If when={!drawn}>
+                <ReadAloud text={option()} compact />
+              </If>
             </View>
           );
         }}

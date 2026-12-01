@@ -21,7 +21,7 @@ describe("the courses of a child learning to read (E10.2)", () => {
     expect(topics.length).toBeGreaterThan(50);
   });
 
-  it("have the device read the introduction, explanations, questions and feedback in both languages, and not the solutions", () => {
+  it("have the device read the introduction, explanations, questions, options in words and feedback in both languages, and not the solutions", () => {
     for (const topic of topics) {
       if (topic.intro) expect(marked(topic.intro), `${topic.id} intro`).toBe(true);
       for (const kp of topic.knowledgePoints) {
@@ -33,6 +33,9 @@ describe("the courses of a child learning to read (E10.2)", () => {
           expect(problem.solution.speak, `${at} solution`).toBeUndefined();
           for (const mistake of problem.mistakes ?? []) expect(marked(mistake.feedback), `${at} feedback`).toBe(true);
           if (problem.part?.ask) expect(marked(problem.part.ask), `${at} question`).toBe(true);
+          const input = problem.answer.input;
+          if (input.kind === "choice" && !input.figures)
+            for (const option of input.options) expect(marked(option), `${at} option`).toBe(true);
         }
       }
     }
