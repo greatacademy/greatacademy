@@ -76,4 +76,19 @@ export const GRADE_3_CRITERIA: readonly CriterionDraft[] = [
     question: "Is the poem written in lines, six to ten of them, with a pattern of repeated words or of rhyme?",
     quoteWhenMet: false,
   },
+  // A short research project.
+  {
+    id: "g3-research-answers",
+    version: "1",
+    question:
+      "Does the report open by saying what question it answers, stay on that question, and end with a sentence or two that sums up the answer?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g3-research-groups",
+    version: "1",
+    question:
+      "Are the facts grouped, with each paragraph about one part of the answer, and does the report say which source at least two of its facts come from?",
+    quoteWhenMet: true,
+  },
 ];

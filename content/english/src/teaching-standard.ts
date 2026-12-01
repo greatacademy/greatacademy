@@ -2122,4 +2122,10 @@ export const taughtTopics: readonly string[] = [
   "themes-that-interact",
   "figures-of-speech-and-their-role",
   "a-sustained-research-paper-grade-12",
+  "my-view-and-the-narrators",
+  "my-view-and-the-authors",
+  "stories-in-a-series",
+  "what-the-pictures-add",
+  "spoken-and-written-english",
+  "a-short-research-project-grade-3",
 ];

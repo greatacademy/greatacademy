@@ -29,6 +29,7 @@ topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
 topic a-research-project-grade-8 weighing-the-sources
 topic a-research-project-with-follow-up-questions answering-and-asking-further
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
+topic a-short-research-project-grade-3 answering-a-question-from-sources
 topic a-short-research-project-grade-6 answering-a-research-question
 topic a-story-and-its-film what-the-camera-does
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
@@ -1095,6 +1096,8 @@ topic motifs-in-a-story what-kind-of-motif what-the-motif-builds
 topic moving-between-concrete-and-abstract concrete-or-abstract the-detail-for-the-idea
 topic multiple-accounts-of-one-event what-two-accounts-agree-on why-accounts-differ
 topic multiple-meaning-words meaning-in-the-sentence same-word-different-sentences
+topic my-view-and-the-authors agree-or-disagree what-the-author-thinks
+topic my-view-and-the-narrators a-view-of-my-own what-the-narrator-thinks
 topic my-your-his-her choose type
 topic naming-words finding-the-naming-word is-it-a-naming-word
 topic narrative-point-of-view limited-or-omniscient what-the-narrator-changes
@@ -1356,10 +1359,12 @@ topic spelling-words-with-prefixes double-letters-at-the-seam keeping-the-base-w
 topic spelling-words-with-silent-e spelling-the-whole-silent-e-word the-missing-long-vowel
 topic spelling-words-with-suffixes changing-y-to-i dropping-or-keeping-e keeping-e-after-c-and-g
 topic spelling-words-with-vowel-teams spelling-the-whole-vowel-team-word the-missing-vowel-team
+topic spoken-and-written-english fine-for-talking-or-for-writing writing-it-down
 topic stacks-of-nouns finding-the-head stacked-or-clear unpacking-a-stack
 topic starting-a-sentence-with-a-capital the-first-letter the-word-i
 topic stating-a-theme is-it-a-theme-statement the-stronger-theme-statement
 topic steps-in-a-procedure ordering-the-steps skipping-a-step
+topic stories-in-a-series what-changes what-the-books-share
 topic stories-of-the-bible-made-new the-person-behind-the-story what-is-kept-and-what-is-new
 topic story-and-script narration-into-stage-directions reported-words-into-dialogue
 topic storybook-or-poem what-kind-of-text
@@ -1463,6 +1468,7 @@ topic wh-questions ask choose
 topic what-a-poem-is-about lines-that-show-the-feeling the-subject-of-a-poem
 topic what-characters-say-and-think the-line-that-shows-a-trait the-trait-a-line-shows
 topic what-happens-first-next-and-last what-happens-first what-happens-next
+topic what-the-pictures-add mood-character-or-setting what-the-words-leave-out
 topic when-to-shift-tense fixing-a-wrong-shift needed-or-wrong-shift
 topic who-and-where-in-a-story where-it-happens who-is-in-the-story
 topic who-and-whom who-or-whom-in-clauses who-or-whom-in-questions whom-after-a-preposition

@@ -44,7 +44,7 @@ const units: readonly UnitDef[] = [
         "capitals-and-end-punctuation",
         "abstract-nouns",
       ],
-      reading: ["making-inferences", "characters", "setting-problem-and-solution"],
+      reading: ["making-inferences", "characters", "setting-problem-and-solution", "what-the-pictures-add"],
       writing: ["adding-details-to-a-sentence"],
     },
     "stories-and-fables",
@@ -128,7 +128,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-ancient-china", "words-of-walls-and-watchtowers", "words-for-thinking-and-wondering"],
       grammar: ["action-and-linking-verbs", "punctuating-dialogue"],
-      reading: ["point-of-view", "character-change"],
+      reading: ["point-of-view", "character-change", "my-view-and-the-narrators"],
       writing: ["choosing-a-story-opening", "ending-a-story", "writing-a-fable"],
     },
     "along-the-yellow-river",
@@ -139,8 +139,8 @@ const units: readonly UnitDef[] = [
     {
       words: ["multiple-meaning-words", "words-of-forces-and-motion", "words-of-magnets", "words-for-explaining-how"],
       grammar: ["pronoun-antecedent-agreement"],
-      reading: [],
-      writing: ["writing-a-how-to-paragraph", "answering-a-question-in-sentences"],
+      reading: ["my-view-and-the-authors"],
+      writing: ["writing-a-how-to-paragraph", "answering-a-question-in-sentences", "a-short-research-project-grade-3"],
     },
     "pushes-pulls-and-magnets",
     "toy-car-ramp-test",
@@ -150,7 +150,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-music", "words-of-instrument-families", "words-for-describing-music", "words-for-performing"],
       grammar: ["four-kinds-of-sentences"],
-      reading: ["retelling-key-events", "how-actions-move-the-plot"],
+      reading: ["retelling-key-events", "how-actions-move-the-plot", "stories-in-a-series"],
       writing: ["linking-reasons-to-an-opinion", "writing-an-opinion-paragraph"],
     },
     "the-world-of-music",
@@ -160,7 +160,7 @@ const units: readonly UnitDef[] = [
     t("Poems for All Seasons", "四季的诗"),
     {
       words: ["words-of-poetry", "words-for-seasons-and-senses", "sensory-words", "literal-and-nonliteral-phrases"],
-      grammar: ["spelling-ck-tch-and-dge"],
+      grammar: ["spelling-ck-tch-and-dge", "spoken-and-written-english"],
       reading: ["parts-of-stories-and-poems", "what-a-poem-is-about"],
       writing: ["strong-verbs", "writing-a-seasons-poem"],
     },

@@ -16,6 +16,8 @@ import { sequenceTopics } from "./reading-sequence.ts";
 import { storyTopics } from "./reading-stories.ts";
 import { taleTopics } from "./reading-tales.ts";
 import { alongTheYellowRiver } from "./reading-yellow-river.ts";
+import { researchTopics3 } from "./research.ts";
+import { standards3 } from "./standards.ts";
 import { wordStudyTopics } from "./word-study.ts";
 import { batchesA } from "./words.ts";
 import { batchesB } from "./words-2.ts";
@@ -31,7 +33,8 @@ export const grade3: Pack = {
     ...inStrand("vocabulary", [...batches.topics, ...wordStudyTopics]),
     ...inStrand("grammar", grammarTopics),
     ...inStrand("reading", [...storyTopics, ...taleTopics, ...poemTopics, ...factTopics, ...sequenceTopics]),
-    ...inStrand("writing", [...writingRuleTopics, ...writingStoryTopics, ...writingJudgedTopics]),
+    ...inStrand("writing", [...writingRuleTopics, ...writingStoryTopics, ...writingJudgedTopics, ...researchTopics3]),
+    ...standards3,
   ],
   courses: [courseGrade3],
   reading: [ourWorldOnAMap, alongTheYellowRiver, pushesPullsAndMagnets, theWorldOfMusic, poemsForAllSeasons],
