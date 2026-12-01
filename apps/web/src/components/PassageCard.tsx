@@ -23,7 +23,7 @@ export function PassageCard({ passage }: { passage: Passage }) {
         </div>
       )}
       {passage.body.split(/\n\s*\n/).map((paragraph) => (
-        <p key={paragraph} className="text-lg leading-relaxed">
+        <p key={paragraph} className="whitespace-pre-line text-lg leading-relaxed">
           {paragraph}
         </p>
       ))}
