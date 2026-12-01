@@ -2437,6 +2437,19 @@ export const notDrawn: readonly string[] = [
   "古诗",
   "传说",
   "古人",
+  "诗人",
+  "展出",
+  "流传",
+  "俗话",
+  "艺人",
+  "剧本",
+  "博客",
+  "古画",
+  "琴声",
+  "节奏",
+  "动画",
+  "庙会",
+  "纪念",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
