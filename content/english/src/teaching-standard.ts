@@ -2085,4 +2085,11 @@ export const taughtTopics: readonly string[] = [
   "b2-answering-law-rights-and-justice",
   "b2-speaking-mind-and-behavior",
   "b2-answering-mind-and-behavior",
+  "how-a-scene-or-stanza-fits",
+  "reading-and-hearing-a-story",
+  "information-in-several-media",
+  "nonstandard-and-standard-english",
+  "checking-a-word-in-a-dictionary",
+  "word-relationships",
+  "a-short-research-project-grade-6",
 ];

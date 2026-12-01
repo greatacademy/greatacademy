@@ -33,7 +33,6 @@ export const SHORT_OF_LENGTH: ReadonlySet<string> = new Set([
   "english-grade-3",
   "english-grade-4",
   "english-grade-5",
-  "english-grade-6",
   "english-grade-7",
   "english-grade-8",
   "english-grade-9",

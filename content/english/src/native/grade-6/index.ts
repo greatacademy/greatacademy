@@ -12,6 +12,8 @@ import { theRestlessEarth } from "./reading-earth.ts";
 import { feedingTheWorld } from "./reading-food.ts";
 import { growingUp } from "./reading-growing.ts";
 import { fairPlay } from "./reading-sport.ts";
+import { researchTopics6 } from "./research.ts";
+import { standards6 } from "./standards.ts";
 import { wordStudyTopics6 } from "./word-study.ts";
 import { batchTopics6, vocabulary6 } from "./words.ts";
 import { writingTopics6a } from "./writing-a.ts";
@@ -33,6 +35,8 @@ export const grade6: Pack = {
     ...writingTopics6b,
     ...writingJudgedTopics6a,
     ...writingJudgedTopics6b,
+    ...standards6,
+    ...researchTopics6,
   ],
   reading: [theFirstCities, theRestlessEarth, insideLivingThings, growingUp, feedingTheWorld, fairPlay],
   lexicon: lexicon6,

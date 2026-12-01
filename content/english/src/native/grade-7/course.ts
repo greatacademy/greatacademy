@@ -44,8 +44,8 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-ecosystems", "words-of-the-deep-sea", "words-of-tides-and-currents", "words-of-conservation"],
       grammar: ["parallel-structure", "plurals-from-latin-and-greek"],
-      reading: ["citing-textual-evidence"],
-      writing: ["cutting-wordiness", "writing-an-objective-summary", "keeping-a-summary-objective"],
+      reading: [],
+      writing: ["cutting-wordiness"],
     },
     "life-in-the-ocean",
     "marine-biologist-interview",

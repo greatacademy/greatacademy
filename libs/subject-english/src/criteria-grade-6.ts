@@ -124,4 +124,26 @@ export const GRADE_6_CRITERIA: readonly CriterionDraft[] = [
       "Does the paragraph explain how the word's meaning or form changed over time and give the reason for the change, ending with what the word means now?",
     quoteWhenMet: true,
   },
+  // A short research project.
+  {
+    id: "g6-research-answers",
+    version: "1",
+    question:
+      "Does the report state the research question near its start and answer it, so that a reader who finishes it can say what the answer is and what it rests on?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g6-research-sources",
+    version: "1",
+    question:
+      "Does the report draw on at least three of the sources given in the task, or on sources the writer names, saying which source a fact comes from at least three times, and putting the facts in the writer's own words?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g6-research-sections",
+    version: "1",
+    question:
+      "Is the report organized into an introduction, several body paragraphs that each take one part of the answer, and a conclusion that sums up what the research found?",
+    quoteWhenMet: false,
+  },
 ];

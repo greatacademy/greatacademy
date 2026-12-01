@@ -25,6 +25,7 @@ course english-toefl
 topic a-and-an choose do-not-leave-out
 topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
+topic a-short-research-project-grade-6 answering-a-research-question
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
 topic a1-answering-all-about-me say
 topic a1-answering-clothes-and-shopping say
@@ -547,6 +548,7 @@ topic characterization reading-the-trait telling-or-showing
 topic characters character-feelings character-traits
 topic characters-see-it-differently each-ones-view
 topic checking-a-claim-against-the-evidence claims-that-go-too-far what-the-data-say
+topic checking-a-word-in-a-dictionary the-sense-that-fits was-the-guess-right
 topic choosing-a-closing-sentence choosing-a-closing-that-fits finding-the-closing-sentence
 topic choosing-a-hook the-hook-that-fits-the-topic the-kind-of-a-hook
 topic choosing-a-story-opening an-opening-that-sets-up-the-problem who-where-and-when
@@ -949,6 +951,7 @@ topic homographs meaning-of-a-homograph saying-a-homograph
 topic homophones choosing-the-homophone fixing-the-homophone
 topic hooks-for-an-opening the-hook-that-fits the-kind-of-hook
 topic how-a-paragraph-is-built how-the-idea-is-developed the-job-of-the-sentence
+topic how-a-scene-or-stanza-fits the-job-of-the-part
 topic how-a-sentence-fits-the-whole the-job-of-a-sentence the-sentence-that-fits
 topic how-a-speaker-builds-an-argument the-move-the-speaker-makes where-the-line-belongs
 topic how-a-theme-develops stating-the-theme where-the-theme-grows
@@ -992,6 +995,7 @@ topic in-on-and-under choose order
 topic indefinite-pronouns-and-agreement singular-or-plural-pronoun verbs-and-pronouns-that-agree
 topic indirect-questions if wh write
 topic inferring-an-authors-point-of-view the-authors-point-of-view the-clue-to-the-view
+topic information-in-several-media putting-them-together what-each-shows-best
 topic integrating-quotations fixing-the-lead-in working-a-quotation-in
 topic integrating-text-and-diagrams text-or-visual which-visual-helps
 topic intensive-pronouns forms-of-self-pronouns intensive-or-reflexive self-pronoun-or-object-pronoun
@@ -1076,6 +1080,7 @@ topic multiple-meaning-words meaning-in-the-sentence same-word-different-sentenc
 topic my-your-his-her choose type
 topic naming-words finding-the-naming-word is-it-a-naming-word
 topic narrative-point-of-view limited-or-omniscient what-the-narrator-changes
+topic nonstandard-and-standard-english the-standard-form typing-the-standard-word
 topic noun-adjective-and-adverb-clauses naming-the-dependent-clause what-the-noun-clause-does
 topic noun-clauses noun-relative-or-adverb the-job-of-a-noun-clause
 topic nouns-and-pronouns nouns pronoun-forms pronouns
@@ -1217,6 +1222,7 @@ topic reading-about-an-experiment parts-of-an-experiment-report the-conclusion-t
 topic reading-academic-arguments finding-the-move the-moves-of-an-article
 topic reading-an-investigative-report what-kind-of-evidence what-would-confirm-the-claim
 topic reading-an-oral-history how-far-to-trust-it whose-words-are-these
+topic reading-and-hearing-a-story what-the-performance-shows
 topic reading-charts-and-statistics judging-a-conclusion-from-data what-the-data-support
 topic reading-decodable-sentences choosing-the-picture-for-a-sentence choosing-the-sentence-for-a-picture
 topic reading-diaries-and-letters what-a-detail-tells-about-life-then what-the-writer-felt-and-how-we-know
@@ -1445,6 +1451,7 @@ topic word-order-in-a-sentence asking-order who-then-what
 topic word-parts-that-form-adjectives meaning-of-the-part word-from-the-part
 topic word-parts-that-form-nouns meaning-of-the-part word-from-the-part
 topic word-parts-that-form-verbs meaning-of-the-part word-from-the-part
+topic word-relationships what-the-relationship-shows
 topic wordplay-and-puns the-two-meanings-of-a-pun the-word-a-joke-turns-on
 topic words-about-language words-about-language-meanings words-about-language-spelling words-about-language-use
 topic words-for-amounts-and-distribution words-for-amounts-and-distribution-meanings words-for-amounts-and-distribution-spelling words-for-amounts-and-distribution-use
