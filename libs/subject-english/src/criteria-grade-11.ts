@@ -109,4 +109,26 @@ export const GRADE_11_CRITERIA: readonly CriterionDraft[] = [
       "Does the narrative end with a small but clear change in how the character sees one of the two worlds, shown through an action or a detail rather than explained?",
     quoteWhenMet: true,
   },
+  // An essay on American literature.
+  {
+    id: "g11-amlit-claim",
+    version: "1",
+    question:
+      "Does the essay state an arguable claim about how the American work treats a theme, and follow that claim through the work from its beginning through its turning point to its end?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g11-amlit-context",
+    version: "1",
+    question:
+      "Does the essay place the work in its period or literary movement and show, at least once, how that period or movement shapes the way the work treats its theme, rather than only stating background facts?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g11-amlit-quotes",
+    version: "1",
+    question:
+      "Does the essay quote the work's own words exactly, at least four times, and explain what each quotation shows about the claim?",
+    quoteWhenMet: true,
+  },
 ];

@@ -132,7 +132,7 @@ const units: readonly UnitDef[] = [
     t("The Life of Words", "词语的生命"),
     {
       words: ["words-of-language-and-its-history", "word-parts-that-form-verbs", "academic-words-4", "academic-words-5"],
-      grammar: ["usage-rules-and-myths", "spelling-commonly-misspelled-words"],
+      grammar: ["spelling-commonly-misspelled-words"],
       reading: [],
       writing: ["numbers-in-writing"],
     },

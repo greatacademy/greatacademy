@@ -716,6 +716,7 @@ topic foreshadowing-and-flashback hints-and-memories where-the-hint-points
 topic formal-and-informal-english choosing-the-right-register telling-formal-from-informal
 topic formal-style rewriting-a-sentence-formally the-sentence-in-a-formal-style
 topic forming-a-research-question narrowing-a-topic-to-a-question
+topic foundational-american-literature how-works-of-one-period-treat-a-theme naming-the-movement
 topic four-kinds-of-sentences changing-the-kind naming-the-kind
 topic fragments-and-questions-for-effect deliberate-or-accidental questions-that-do-not-ask
 topic free-indirect-discourse the-narrator-or-the-character whose-voice
@@ -987,6 +988,7 @@ topic how-story-elements-interact how-the-setting-works what-drives-the-event
 topic how-two-things-are-connected the-link
 topic however-and-therefore correct-or-comma-splice fixing-the-splice
 topic hyphenating-compound-modifiers does-it-need-a-hyphen joining-the-modifier no-hyphen-after-ly
+topic hyphenation-conventions choosing-the-hyphenated-sentence writing-the-hyphen
 topic hyphens before-a-noun-or-after-a-verb where-a-hyphen-goes
 topic identifying-bias-in-the-news how-the-report-leans the-neutral-version
 topic identifying-topic-sentences choosing-a-topic-sentence finding-the-topic-sentence
@@ -1221,6 +1223,7 @@ topic quoting-accurately an-exact-quotation the-quotation-that-supports-an-infer
 topic quoting-and-paraphrasing choosing-a-paraphrase quotation-paraphrase-or-plagiarism
 topic reading-a-diagram what-the-labels-tell
 topic reading-a-founding-document the-plain-meaning what-the-passage-does
+topic reading-a-founding-document-in-full what-this-part-does which-amendment
 topic reading-a-letter who-wrote-it-to-whom-and-when why-it-was-written
 topic reading-a-news-article the-five-ws-in-a-lead why-the-facts-come-in-that-order
 topic reading-a-passage-fluently-grade-1 reading-at-pace
@@ -1255,6 +1258,7 @@ topic reading-rules-and-instructions applying-a-rule-and-its-exception must-may-
 topic reading-short-vowel-words choosing-the-picture-for-a-word choosing-the-word-for-a-picture
 topic reading-sight-words choosing-the-sight-word-for-a-sentence choosing-the-spelling-of-a-sight-word
 topic reading-speculative-fiction the-kind-of-speculative-story what-the-imagined-world-says
+topic reading-the-federalist naming-the-author the-problem-and-the-remedy
 topic reading-two-syllable-words break-the-word join-the-parts
 topic reading-words-with-blends choosing-the-picture-for-a-blend-word choosing-the-word-with-a-blend
 topic reading-words-with-digraphs choosing-the-picture-for-a-digraph-word choosing-the-word-with-a-digraph
@@ -1265,6 +1269,7 @@ topic reading-words-with-vowel-teams choosing-the-picture-for-a-vowel-team-word 
 topic reading-workplace-documents what-a-document-asks-of-you what-you-must-do
 topic rearranging-a-sentence same-meaning-new-order
 topic reasoning conclusions-that-fit connecting-evidence-to-claim
+topic reasoning-in-a-supreme-court-opinion majority-or-dissent the-step-of-the-reasoning
 topic reasons-an-author-gives the-reason-for-the-point
 topic reasons-that-support-a-point which-reason-goes-with-it
 topic recognizing-gothic-elements how-the-writer-builds-dread the-gothic-element
@@ -1428,6 +1433,7 @@ topic two-main-ideas choosing-the-main-ideas matching-details-to-main-ideas
 topic two-texts-on-one-topic a-point-both-make a-point-only-one-makes
 topic two-texts-same-or-different what-both-say
 topic understanding-satire the-target-of-the-satire the-tool-of-the-satirist
+topic understatement-and-sarcasm naming-the-device what-is-really-meant
 topic unreliable-narrators the-clue-to-the-truth why-not-trust-the-narrator
 topic unstated-assumptions is-the-assumption-sound the-missing-link
 topic usage-rules-and-myths acceptable-or-an-error rule-myth-or-choice
@@ -2027,6 +2033,7 @@ topic writing-a-word-history how-the-meaning-changed where-the-word-began
 topic writing-about-a-past-event event
 topic writing-about-a-person person
 topic writing-about-a-room choose write
+topic writing-about-american-literature a-work-in-its-time
 topic writing-about-an-experience experience
 topic writing-about-data reporting-a-table-or-chart
 topic writing-about-future-plans plans
@@ -2938,6 +2945,9 @@ passage the-crown-he-took
 passage the-day-of-the-dead
 passage the-day-the-women-stopped
 passage the-decade-that-stood-still
+passage the-declaration-of-independence-free-and-independent-states
+passage the-declaration-of-independence-he-has-refused
+passage the-declaration-of-independence-self-evident-truths
 passage the-desert-detour
 passage the-dictator-on-the-screen
 passage the-diplomat-who-wrote-visas

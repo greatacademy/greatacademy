@@ -9,11 +9,11 @@ const grammar = t("Grammar", "语法");
 const reading = t("Reading", "阅读");
 const writing = t("Writing", "写作");
 
-/** unit builds a unit of four modules on a theme, leaving out a module with no topics, a missing reading unit and a missing conversation. */
+/** unit builds a unit of four modules on a theme, with one reading unit or several, leaving out a module with no topics, a missing reading unit and a missing conversation. */
 const unit = (
   title: Text,
   parts: { words: string[]; grammar: string[]; reading: string[]; writing: string[] },
-  readingUnit: string | undefined,
+  readingUnit: string | readonly string[] | undefined,
   conversation?: string,
 ): UnitDef => ({
   title,
@@ -23,7 +23,7 @@ const unit = (
     { title: reading, topics: parts.reading },
     { title: writing, topics: parts.writing },
   ].filter((m) => m.topics.length > 0),
-  ...(readingUnit === undefined ? {} : { reading: [readingUnit] }),
+  ...(readingUnit === undefined ? {} : { reading: typeof readingUnit === "string" ? [readingUnit] : [...readingUnit] }),
   ...(conversation === undefined ? {} : { conversation }),
 });
 
@@ -44,10 +44,10 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-modern-history"],
       grammar: [],
-      reading: ["analyzing-historical-documents"],
+      reading: ["analyzing-historical-documents", "reading-a-founding-document-in-full", "reading-the-federalist"],
       writing: [],
     },
-    "a-century-of-change",
+    ["a-century-of-change", "the-declaration-of-independence"],
     "oral-history-interview",
   ),
   unit(
@@ -66,8 +66,8 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-wealth-and-class", "words-of-hope-and-disillusion"],
       grammar: ["reducing-nominalizations"],
-      reading: ["unstated-assumptions"],
-      writing: ["summarizing-an-opposing-view-fairly", "writing-a-critique-of-an-argument"],
+      reading: ["unstated-assumptions", "foundational-american-literature"],
+      writing: ["summarizing-an-opposing-view-fairly", "writing-a-critique-of-an-argument", "writing-about-american-literature"],
     },
     "dreams-and-promises",
     "american-dream-panel",
@@ -88,7 +88,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-justice-and-protest", "words-of-equality-and-freedom"],
       grammar: ["restrictive-and-nonrestrictive-elements"],
-      reading: ["comparing-arguments-on-one-issue"],
+      reading: ["comparing-arguments-on-one-issue", "reasoning-in-a-supreme-court-opinion"],
       writing: ["conclusions-that-widen-the-view", "writing-an-open-letter"],
     },
     "justice-and-protest",
@@ -110,7 +110,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-industry-and-labor", "words-of-machines-and-ethics"],
       grammar: ["the-passive-and-agency"],
-      reading: [],
+      reading: ["understatement-and-sarcasm"],
       writing: ["writing-an-analysis-of-a-motif"],
     },
     "machines-and-makers",
@@ -120,7 +120,7 @@ const units: readonly UnitDef[] = [
     t("Roots and Parts", "词根与词缀"),
     {
       words: ["latin-roots-9", "greek-roots-8", "word-parts-that-form-nouns", "academic-words-8", "academic-words-9"],
-      grammar: ["commonly-confused-words-7"],
+      grammar: ["commonly-confused-words-7", "usage-rules-and-myths", "hyphenation-conventions"],
       reading: [],
       writing: ["quoting-and-paraphrasing", "verbs-for-citing-sources"],
     },

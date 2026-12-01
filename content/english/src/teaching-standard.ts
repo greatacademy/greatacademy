@@ -2110,4 +2110,11 @@ export const taughtTopics: readonly string[] = [
   "reading-a-seminal-us-speech",
   "a-text-in-two-mediums",
   "a-sustained-research-paper-grade-10",
+  "reading-a-founding-document-in-full",
+  "reading-the-federalist",
+  "reasoning-in-a-supreme-court-opinion",
+  "foundational-american-literature",
+  "understatement-and-sarcasm",
+  "hyphenation-conventions",
+  "writing-about-american-literature",
 ];
