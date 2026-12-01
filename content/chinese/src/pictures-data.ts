@@ -2023,6 +2023,19 @@ export const notDrawn: readonly string[] = [
   "约会",
   "邀请",
   "熟悉",
+  "夫人",
+  "伙伴",
+  "吵架",
+  "道歉",
+  "安慰",
+  "顾客",
+  "打架",
+  "交给",
+  "交换",
+  "互联网",
+  "解决",
+  "原来",
+  "原因",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
