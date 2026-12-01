@@ -1727,6 +1727,17 @@ export const notDrawn: readonly string[] = [
   "温度",
   "凉快",
   "变化",
+  "节日",
+  "花钱",
+  "马上",
+  "生物",
+  "四季",
+  "温暖",
+  "气温",
+  "变成",
+  "文化",
+  "动人",
+  "高度",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
