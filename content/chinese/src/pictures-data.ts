@@ -2245,6 +2245,20 @@ export const notDrawn: readonly string[] = [
   "排队",
   "安排",
   "广场",
+  "广告",
+  "公共",
+  "共同",
+  "堵车",
+  "速度",
+  "快速",
+  "警告",
+  "报警",
+  "减速",
+  "农业",
+  "家乡",
+  "经济",
+  "增加",
+  "减少",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
