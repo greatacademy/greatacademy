@@ -488,7 +488,7 @@ const onlyOnes: readonly string[] = [
   "We are in ___ same class.",
   "What is ___ name of your school?",
   "What's ___ date today?",
-  "Z is ___ last letter of the alphabet.",
+  "Z is ___ last letter, after Y.",
   "I do my homework in ___ afternoon.",
   "He plays ___ guitar in a band.",
   "Who is ___ tallest boy in the class?",

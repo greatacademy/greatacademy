@@ -33,7 +33,7 @@ const clothes = vocabularyTopic({
       "shirt shirts",
       "a piece of clothing for the top of your body, often with buttons",
       "衬衫",
-      "Dad wears a white {shirt} and a tie to work. | My {shirt} has long arms and six buttons. | Do up the buttons of your {shirt}, right up to your neck.",
+      "Dad wears a white {shirt} with long arms to work. | My {shirt} has long arms and six buttons. | Do up the buttons of your {shirt}, right up to your neck.",
       "skirt T-shirt",
     ),
     word(

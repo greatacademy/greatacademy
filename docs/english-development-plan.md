@@ -335,6 +335,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** A test: every text of Pre-A1 to A2 uses only words taught by that point or the subject's lexicon of basic words, and no wrong option of a gap is accepted by its checker.
 
+**Built.** `content/english/src/levels/basic.ts` lists the basic words: the words that hold a sentence together, numbers, titles and sounds, and the everyday words of a beginner's first year. `reach.test.ts` reads every item of Pre-A1, A1 and A2 that is not heard, at seeds 1 to 3: the quoted lines and the right option must use only basic words, the words of the batches of that level or a lower one, the terms the course's topics teach in bold, and names, with their endings. Some forty example sentences of the word topics and the grammar, usage and writing topics were rewritten in words the learner knows, the *telephone* of Edison, the *trumpet*, *heron* and *violinist* of the grammar items among them. A wrong option its checker accepts was already rejected for every course by `sampleGenerators`.
+
 ### E10.6 Enough Texts and Prompts (L)
 
 **Found.** Reading units hold 3 to 10 passages (163 units, 1,240 passages) and a judged knowledge point at least 12 tasks; Chinese brought both to twenty.

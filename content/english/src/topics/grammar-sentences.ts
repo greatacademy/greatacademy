@@ -7,9 +7,9 @@ import { simpleVerbTensesIrregularPastNot } from "./mistakes.ts";
 
 const subjectBank: readonly ChoiceItem[] = [
   ["The tired farmer fed the horses.", "The tired farmer", ["fed the horses", "the horses"]],
-  ["My older sister plays the trumpet.", "My older sister", ["plays the trumpet", "the trumpet"]],
-  ["A cold wind blew across the lake.", "A cold wind", ["blew across the lake", "the lake"]],
-  ["Three small boats drifted past the dock.", "Three small boats", ["drifted past the dock", "the dock"]],
+  ["My older sister plays the piano.", "My older sister", ["plays the piano", "the piano"]],
+  ["A cold wind came across the lake.", "A cold wind", ["came across the lake", "the lake"]],
+  ["Three small boats moved slowly down the river.", "Three small boats", ["moved slowly down the river", "the river"]],
   ["Our new neighbor baked bread for everyone.", "Our new neighbor", ["baked bread for everyone", "bread"]],
   ["The red kite tangled in the branches.", "The red kite", ["tangled in the branches", "the branches"]],
   ["Dr. Patel checked the patient's chart.", "Dr. Patel", ["checked the patient's chart", "the patient's chart"]],
@@ -20,9 +20,9 @@ const subjectBank: readonly ChoiceItem[] = [
 
 const predicateBank: readonly ChoiceItem[] = [
   ["The hungry puppy chewed my shoe.", "chewed my shoe", ["The hungry puppy", "my shoe"]],
-  ["Lena painted a mural on the wall.", "painted a mural on the wall", ["Lena", "a mural"]],
+  ["Lena painted a picture on the wall.", "painted a picture on the wall", ["Lena", "a picture"]],
   ["The old clock stopped at noon.", "stopped at noon", ["The old clock", "noon"]],
-  ["Two geese from the north landed on the pond.", "landed on the pond", ["Two geese from the north", "the pond"]],
+  ["Two birds from the north landed on the lake.", "landed on the lake", ["Two birds from the north", "the lake"]],
   ["My uncle fixes bicycles in his garage.", "fixes bicycles in his garage", ["My uncle", "bicycles"]],
   ["The bright stars appeared after sunset.", "appeared after sunset", ["The bright stars", "sunset"]],
   ["The baker on our corner sold the last loaf.", "sold the last loaf", ["The baker on our corner", "the last loaf"]],
@@ -37,8 +37,8 @@ const predicateBank: readonly ChoiceItem[] = [
 
 const movedSubjectBank: readonly ChoiceItem[] = [
   ["After the long assembly, the students returned to class.", "the students", ["the long assembly", "class"]],
-  ["Under the bridge, a heron waited for fish.", "a heron", ["the bridge", "fish"]],
-  ["During the violent storm, the lights went out.", "the lights", ["the violent storm", "out"]],
+  ["Under the bridge, a big bird waited for fish.", "a big bird", ["the bridge", "fish"]],
+  ["During the big storm, the lights went out.", "the lights", ["the big storm", "out"]],
   ["In the morning, my brother walks the dog.", "my brother", ["the morning", "the dog"]],
   ["Behind the barn, the children built a fort.", "the children", ["the barn", "a fort"]],
   ["Across the street, a new shop opened.", "a new shop", ["the street", "opened"]],
@@ -52,7 +52,7 @@ const nounBank: readonly ChoiceItem[] = [
   ["The quiet library opened late.", "library", ["quiet", "opened", "late"]],
   ["She carefully wrapped the gift.", "gift", ["She", "carefully", "wrapped"]],
   ["We quickly crossed the bridge.", "bridge", ["We", "quickly", "crossed"]],
-  ["The brave firefighter climbed down.", "firefighter", ["brave", "climbed", "down"]],
+  ["The tall firefighter climbed down.", "firefighter", ["tall", "climbed", "down"]],
   ["They sang loudly at the concert.", "concert", ["They", "sang", "loudly"]],
   ["His honesty surprised me.", "honesty", ["His", "surprised", "me"]],
   ["The sleepy kitten purred softly.", "kitten", ["sleepy", "purred", "softly"]],
@@ -65,7 +65,7 @@ const pronounBank: readonly ChoiceItem[] = [
   ["Sam lost the keys, but he found them later.", "them", ["keys", "lost", "later"]],
   ["The girls waved when they saw the bus.", "they", ["girls", "waved", "bus"]],
   ["Nina called us from the station.", "us", ["Nina", "called", "station"]],
-  ["The cat licked its paw.", "its", ["cat", "licked", "paw"]],
+  ["The cat washed its face.", "its", ["cat", "washed", "face"]],
   ["Our teacher gave me a new book.", "me", ["teacher", "gave", "book"]],
   ["The boys said the idea was theirs.", "theirs", ["boys", "said", "idea"]],
   ["Mara thanked her coach.", "her", ["Mara", "thanked", "coach"]],
@@ -78,7 +78,7 @@ const pronounFormBank: readonly ChoiceItem[] = [
   ["Marcus is late, so ___ will miss the bus.", "he", ["him", "his"]],
   ["Please give the letter to ___. (Ana)", "her", ["she", "hers"]],
   ["My friends and ___ went to the park.", "I", ["me", "my"]],
-  ["The coach praised Theo and ___.", "me", ["I", "mine"]],
+  ["The coach thanked Theo and ___.", "me", ["I", "mine"]],
   ["The dogs wagged ___ tails.", "their", ["them", "they"]],
   ["___ are going to the museum on Friday. (my class and I)", "We", ["Us", "Our"]],
   ["Aunt Rosa invited ___ to dinner. (my family and me)", "us", ["we", "our"]],
@@ -100,7 +100,7 @@ const unfinished = (s: string, complete: boolean): ChoiceItem => {
 
 const missingPartBank: readonly ChoiceItem[] = [
   missing("The small boat near the shore.", 2),
-  missing("The small boat rocked near the shore.", 0),
+  missing("The small boat moved near the beach.", 0),
   missing("Ran all the way to school.", 1),
   missing("Tess ran all the way to school.", 0),
   missing("My favorite song on the radio.", 2),
@@ -316,6 +316,8 @@ const wordClass: Readonly<Record<string, WordClass>> = {
   cat: "noun",
   licked: "verb",
   paw: "noun",
+  washed: "verb",
+  face: "noun",
   teacher: "noun",
   gave: "verb",
   book: "noun",

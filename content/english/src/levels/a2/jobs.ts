@@ -32,7 +32,7 @@ const jobs2 = vocabularyTopic({
       "scientist scientists",
       "a person who studies how nature and the world work",
       "科学家",
-      "The {scientist} did an experiment in her lab. | {Scientists} are looking for a cure for the disease.|Engineers Artists | Marie Curie was a famous {scientist}: she studied chemistry and physics.",
+      "The {scientist} studies how plants grow. | {Scientists} are looking for a cure for the disease.|Engineers Artists | Marie Curie was a famous {scientist}: she studied chemistry and physics.",
       "engineer artist",
     ),
     word(
@@ -46,7 +46,7 @@ const jobs2 = vocabularyTopic({
       "singer singers",
       "a person who sings, often as a job",
       "歌手",
-      "She's a famous pop {singer}. | The {singer} sang three songs at the concert. | My brother is the {singer} in a rock band: he has a great voice.",
+      "She's a famous {singer}: everyone knows her songs. | The {singer} sang three songs at the concert. | My brother is the {singer} in a rock band: he has a great voice.",
       "actor writer",
     ),
     word(

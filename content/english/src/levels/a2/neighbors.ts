@@ -178,7 +178,7 @@ const helping = vocabularyTopic({
       "collect collects collected collecting",
       "to bring things together from different places; to go and get someone",
       "收集；接（人）",
-      "My brother {collects} stamps.|raises plants | We {collected} old bottles on the beach.|raised planted | Mom {collects} me from school at four.|raises plants",
+      "My brother {collects} old coins.|raises plants | We {collected} old bottles on the beach.|raised planted | Mom {collects} me from school at four.|raises plants",
       "raise plant",
     ),
     word(
@@ -817,7 +817,7 @@ const placePairs: readonly (readonly [a: string, b: string])[] = [
   ["the new playground", "the old one"],
   ["the bakery", "the cafe"],
   ["this beach", "that one"],
-  ["the library", "the bookshop"],
+  ["the library", "the museum"],
   ["the city center", "our area"],
 ];
 

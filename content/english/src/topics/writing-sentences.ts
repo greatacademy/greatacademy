@@ -76,12 +76,7 @@ const capitalBank: readonly TypedItem[] = [
     "My friend lena moved to texas.",
     "my friend Lena moved to Texas.",
   ),
-  fixed(
-    "we visited dr. shah on monday.",
-    "We visited Dr. Shah on Monday.",
-    "We visited Dr. Shah on monday.",
-    "We visited dr. shah on Monday.",
-  ),
+  fixed("we visited dr. lee on monday.", "We visited Dr. Lee on Monday.", "We visited Dr. Lee on monday.", "We visited dr. lee on Monday."),
   fixed("school starts in september.", "School starts in September.", "School starts in september.", "school starts in September."),
   fixed(
     "ana and i saw the pacific ocean.",
@@ -176,7 +171,7 @@ const seriesOrNotBank: readonly ChoiceItem[] = [
 
 const finishBank: readonly ChoiceItem[] = [
   ["The plants died because ___", "nobody watered them.", ["they looked healthy.", "so we bought more."]],
-  ["The plants died, but ___", "the seeds survived in the soil.", ["nobody watered them.", "because of the heat."]],
+  ["The plants died, but ___", "the seeds were fine in the ground.", ["nobody watered them.", "because of the heat."]],
   ["The plants died, so ___", "we planted new ones.", ["nobody watered them.", "the seeds were alive."]],
   ["Maya stayed home because ___", "she had a fever.", ["she went to school.", "so she rested."]],
   ["Maya stayed home, but ___", "she still finished her work.", ["she had a fever.", "because she was sick."]],
@@ -190,8 +185,8 @@ const finishBank: readonly ChoiceItem[] = [
 ];
 
 const expandBank: readonly TypedItem[] = [
-  joined("so", "The road was icy", "we drove slowly"),
-  joined("but", "The hill was steep", "she kept running"),
+  joined("so", "The road was wet", "we drove slowly"),
+  joined("but", "The hill was high", "she kept running"),
   joined("so", "The shop was closed", "we went home"),
   joined("but", "I studied all night", "the test was still hard"),
   joined("so", "It started to rain", "the game ended early"),
@@ -262,7 +257,7 @@ const becauseBank: readonly TypedItem[] = [
 ];
 
 const conjunctionBank: readonly TypedItem[] = [
-  subordinated("although", "she kept running", "the hill was steep"),
+  subordinated("although", "she kept running", "the hill was high"),
   subordinated("when", "we will eat", "the guests arrive"),
   subordinated("if", "the game will move inside", "it rains"),
   subordinated("because", "the school closed", "the snow was deep"),
@@ -1099,8 +1094,8 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
     title: t("Capitals and End Punctuation", "大写和句末标点"),
     summary: t("Begin with a capital, end with the right mark, and capitalize names.", "句首大写，句末用对标点，专有名称大写。"),
     intro: t(
-      "Look at *we visited dr. shah on monday.*—fixing it to *We visited Dr. Shah on Monday.* marks the sentence start and every proper name. Ending each sentence with `.`, `?`, or `!` tells the reader how to read it.",
-      "看这句话：*we visited dr. shah on monday.* 改成 *We visited Dr. Shah on Monday.*，句首和专有名称就一目了然；再配上恰当的句号、问号或感叹号，读者就知道该用什么语气读。",
+      "Look at *we visited dr. lee on monday.*—fixing it to *We visited Dr. Lee on Monday.* marks the sentence start and every proper name. Ending each sentence with `.`, `?`, or `!` tells the reader how to read it.",
+      "看这句话：*we visited dr. lee on monday.* 改成 *We visited Dr. Lee on Monday.*，句首和专有名称就一目了然；再配上恰当的句号、问号或感叹号，读者就知道该用什么语气读。",
     ),
     prerequisites: ["complete-sentences-and-fragments"],
     encompasses: [{ topic: "complete-sentences-and-fragments", weight: 0.3 }],
@@ -1110,8 +1105,8 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
         "capitals",
         t("Capital Letters", "大写字母"),
         t(
-          "Every sentence begins with a capital letter. So do the names of people, places, days, months and languages, and titles such as *Dr.* before a name. The pronoun *I* is always a capital.\n\nCommon nouns are not capitalized: *a street*, but *Oak Street*.\n\n> **Watch out.** Do not forget the standalone pronoun *I*, days of the week (*Monday*), months (*July*), or titles before a name (*Dr. Shah*, *Ms. Reed*).",
-          "每个句子都以大写字母开头。人名、地名、星期、月份、语言，以及姓名前的 *Dr.* 这类称谓也要大写。代词 *I* 永远大写。\n\n普通名词不大写：*a street*，但 *Oak Street*。\n\n> **注意。**别漏掉单独的代词 *I*、星期（*Monday*）、月份（*July*）和姓名前的称谓（*Dr. Shah*、*Ms. Reed*）。",
+          "Every sentence begins with a capital letter. So do the names of people, places, days, months and languages, and titles such as *Dr.* before a name. The pronoun *I* is always a capital.\n\nCommon nouns are not capitalized: *a street*, but *Oak Street*.\n\n> **Watch out.** Do not forget the standalone pronoun *I*, days of the week (*Monday*), months (*July*), or titles before a name (*Dr. Lee*, *Ms. Reed*).",
+          "每个句子都以大写字母开头。人名、地名、星期、月份、语言，以及姓名前的 *Dr.* 这类称谓也要大写。代词 *I* 永远大写。\n\n普通名词不大写：*a street*，但 *Oak Street*。\n\n> **注意。**别漏掉单独的代词 *I*、星期（*Monday*）、月份（*July*）和姓名前的称谓（*Dr. Lee*、*Ms. Reed*）。",
         ),
         typedGenerator(
           "sentence",
@@ -1239,8 +1234,8 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
         "joining-with-but-so",
         t("Joining with But and So", "用 but 和 so 连接"),
         t(
-          "To join two complete sentences with *but* or *so*, drop the first period, add a comma and the word, and lower the capital of the second sentence unless it is a name: *The road was icy, so we drove slowly.*\n\n> **Watch out.** Remember both the comma before *but* or *so* and changing the second sentence's opening capital to lower case (except *I* or a proper name).",
-          "用 *but* 或 *so* 连接两个完整句子时，去掉第一个句号，加上逗号和连词，并把第二句的首字母改成小写（名字除外）：*The road was icy, so we drove slowly.*\n\n> **注意。**别忘了 *but* 或 *so* 前面的逗号，也要把第二句开头的字母改成小写（*I* 和专有名词除外）。",
+          "To join two complete sentences with *but* or *so*, drop the first period, add a comma and the word, and lower the capital of the second sentence unless it is a name: *The road was wet, so we drove slowly.*\n\n> **Watch out.** Remember both the comma before *but* or *so* and changing the second sentence's opening capital to lower case (except *I* or a proper name).",
+          "用 *but* 或 *so* 连接两个完整句子时，去掉第一个句号，加上逗号和连词，并把第二句的首字母改成小写（名字除外）：*The road was wet, so we drove slowly.*\n\n> **注意。**别忘了 *but* 或 *so* 前面的逗号，也要把第二句开头的字母改成小写（*I* 和专有名词除外）。",
         ),
         typedGenerator(
           "sentence",
@@ -1313,8 +1308,8 @@ export const sentenceWritingTopics: readonly TopicDef[] = [
         "combining-subordinating",
         t("With a Subordinating Conjunction", "用从属连词"),
         t(
-          "A subordinating conjunction makes one idea depend on the other. Put the word before the idea it belongs to, and choose either order: *She kept running although the hill was steep*, or *Although the hill was steep, she kept running.*\n\nOnly the second order takes a comma.\n\n> **Watch out.** Attach the conjunction to the *second* sentence's idea, and add a comma only when that dependent clause comes first.",
-          "从属连词让一个意思依赖另一个。把这个词放在它所属的意思之前，两种顺序都可以：*She kept running although the hill was steep*，或 *Although the hill was steep, she kept running.*\n\n只有第二种顺序要加逗号。\n\n> **注意。**连词要放在*第二句*的意思前面；只有当这个从句移到句首时，才在它后面加逗号。",
+          "A subordinating conjunction makes one idea depend on the other. Put the word before the idea it belongs to, and choose either order: *She kept running although the hill was high*, or *Although the hill was high, she kept running.*\n\nOnly the second order takes a comma.\n\n> **Watch out.** Attach the conjunction to the *second* sentence's idea, and add a comma only when that dependent clause comes first.",
+          "从属连词让一个意思依赖另一个。把这个词放在它所属的意思之前，两种顺序都可以：*She kept running although the hill was high*，或 *Although the hill was high, she kept running.*\n\n只有第二种顺序要加逗号。\n\n> **注意。**连词要放在*第二句*的意思前面；只有当这个从句移到句首时，才在它后面加逗号。",
         ),
         typedGenerator(
           "sentence-pattern",

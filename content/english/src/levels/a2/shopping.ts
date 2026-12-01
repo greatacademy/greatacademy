@@ -300,7 +300,7 @@ const thingsWeBuy = vocabularyTopic({
       "necklace necklaces",
       "jewelry that you wear around your neck",
       "项链",
-      "She wore a silver {necklace} of tiny chains around her neck. | This {necklace}, made of small white stones, hangs around my neck. | Grandma gave me her old pearl {necklace} to wear around my neck.",
+      "She wore a gold {necklace} around her neck. | This {necklace}, made of small white stones, hangs around my neck. | Grandma gave me her old pearl {necklace} to wear around my neck.",
       "ring scarf",
     ),
     word(

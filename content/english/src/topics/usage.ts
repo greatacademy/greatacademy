@@ -34,8 +34,8 @@ const erEstBank: readonly TypedItem[] = [
 
 const moreMostBank: readonly ChoiceItem[] = [
   ["This puzzle is ___ than the last one.", "more difficult", ["difficulter", "most difficult"]],
-  ["She is the ___ singer in the choir.", "most careful", ["carefullest", "more careful"]],
-  ["Of the two paintings, this one is ___.", "more colorful", ["colorfuller", "most colorful"]],
+  ["She is the ___ singer in the class.", "most careful", ["carefullest", "more careful"]],
+  ["Of the two pictures, this one is ___.", "more colorful", ["colorfuller", "most colorful"]],
   ["That was the ___ movie I have ever seen.", "most exciting", ["excitingest", "more exciting"]],
   ["The new park is ___ than the old one.", "more beautiful", ["beautifuler", "most beautiful"]],
   ["He gave the ___ answer in the whole class.", "most interesting", ["interestinger", "more interesting"]],

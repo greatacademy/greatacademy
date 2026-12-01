@@ -422,14 +422,14 @@ const machines = vocabularyTopic({
       "invent invents invented inventing",
       "to make something new that did not exist before",
       "发明",
-      "Who {invented} the telephone, a machine that didn't exist before?|discovered built | I want to {invent} a new kind of robot that nobody has ever made. | The Chinese {invented} paper, which did not exist before, a long time ago.|discovered built",
+      "Who {invented} the telephone? Nobody had one before that.|discovered built | I want to {invent} a new kind of robot that nobody has ever made. | The Chinese {invented} paper, which did not exist before, a long time ago.|discovered built",
       "discover build",
     ),
     word(
       "inventor inventors",
       "a person who invents things",
       "发明家",
-      "Edison was a famous American {inventor} who made the first light bulbs. | My brother wants to be an {inventor} and make new machines. | The {inventor} of the bicycle was German.",
+      "The {inventor} Edison made some of the first electric lights for homes. | My brother wants to be an {inventor} and make new machines. | The {inventor} of the bicycle was German.",
       "invent explorer",
     ),
     word(
@@ -513,8 +513,8 @@ const machines = vocabularyTopic({
     },
     notes: `
       machine|a washing one at home;something with moving parts making coffee for an office;factory work with no person holding anything|a machine has moving parts and does a job; a tool is held in your hand|machine 有会动的部件，自己干活；tool 拿在手里用|tool/Tools=tool is a thing you hold in your hand, like a hammer, not something with moving parts that works by itself=tool 是拿在手里用的东西，如锤子，不是有活动部件、自己干活的东西;wheel/Wheels=wheel is one round part that turns, not a whole thing that does a job=wheel 只是转动的圆形部件，不是能完成工作的整台东西|ma · chine|ch said like *sh*, and -ine said like *een*|ch 读作 *sh*，-ine 读作 *een*
-      invent|a telephone that didn't exist before;a new kind of robot no one has made;paper that did not exist before|invent means making something new that did not exist before; discover means finding something that was already there|invent 是发明前所未有的东西；discover 是发现本来就有的东西|discover/discovered=discover means finding something that was already there, not making something new=discover 是发现本来就有的东西，不是创造新东西;build/built=build means making something by putting parts together, and it does not mean the idea is new=build 是把部件组装起来，不表示这个东西是新发明的|in · vent|in + vent|in + vent
-      inventor|Edison and the first light bulbs;a brother wanting to make new machines;the bicycle's maker|an inventor is a person who invents; invent is the verb|inventor 是发明家；invent 是动词|invent=invent is the verb, so it cannot follow *an* or *the* as a person=invent 是动词，不能放在 *an* 或 *the* 后面当人用;explorer=explorer travels to places nobody knows, not a person who makes new machines or bicycles=explorer 是去未知地方探险的人，不是造新机器或自行车的人|in · ven · tor|-or at the end, not -er|结尾是 -or，不是 -er
+      invent|a telephone nobody had before;a new kind of robot no one has made;paper that did not exist before|invent means making something new that did not exist before; discover means finding something that was already there|invent 是发明前所未有的东西；discover 是发现本来就有的东西|discover/discovered=discover means finding something that was already there, not making something new=discover 是发现本来就有的东西，不是创造新东西;build/built=build means making something by putting parts together, and it does not mean the idea is new=build 是把部件组装起来，不表示这个东西是新发明的|in · vent|in + vent|in + vent
+      inventor|Edison and the first electric lights;a brother wanting to make new machines;the bicycle's maker|an inventor is a person who invents; invent is the verb|inventor 是发明家；invent 是动词|invent=invent is the verb, so it cannot follow *an* or *the* as a person=invent 是动词，不能放在 *an* 或 *the* 后面当人用;explorer=explorer travels to places nobody knows, not a person who makes new machines or bicycles=explorer 是去未知地方探险的人，不是造新机器或自行车的人|in · ven · tor|-or at the end, not -er|结尾是 -or，不是 -er
       wheel|two on a bike;one of the oldest inventions;small ones that make a suitcase easy to pull|a wheel is a round thing that turns; a motor makes a machine move|wheel 是转动的圆东西；motor 让机器动起来|motor/motors=motor is the part that makes a machine move, not the round things a bike or suitcase rolls on=motor 是让机器动起来的部件，不是自行车或箱子底下滚动的圆东西;tool/tools=tool is a thing you hold to do a job, not a round thing that turns=tool 是拿着干活的东西，不是转动的圆东西|wheel|wh at the start, and a double e|开头是 wh，有两个 e
       power|no lights on;the wind and machines;the sun|power is energy that makes machines work; a tool is a thing you hold|power 是让机器运转的能量；tool 是拿在手里的工具|tool/tools=tool is a thing you hold in your hand, not energy that makes lights or machines work=tool 是拿在手里的东西，不是让灯或机器运转的能量;wheel/wheels=wheel is a round thing that turns, not energy from the wind or the sun=wheel 是转动的圆东西，不是来自风或太阳的能量|pow · er|ow, as in *now*|ow 和 *now* 里的一样
       electric|a car plugged in every night;a fence that gives a shock;a stove plugged into the wall|electric means working with electricity; wooden means made of wood|electric 是用电的；wooden 是木制的|wooden=wooden means made of wood, and wood cannot be plugged in or give a shock=wooden 是木制的，木头不能插电，也不会电人;plastic=plastic is a material, and a plastic thing does not need a plug or give a shock=plastic 是一种材料，塑料东西不用插电，也不会电人|e · lec · tric|-ic at the end|结尾是 -ic

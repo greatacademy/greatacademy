@@ -170,7 +170,7 @@ const describingPeople = vocabularyTopic({
       "tall taller tallest",
       "high from the feet to the head",
       "高的",
-      "My dad is very {tall}. He can touch the ceiling. | Ben is {taller} than me. His head is above mine.|younger shorter | Giraffes are {tall} animals with long necks.",
+      "My dad is very {tall}. His head is near the top of the door. | Ben is {taller} than me. His head is above mine.|younger shorter | Giraffes are {tall} animals with long necks.",
       "short young",
     ),
     word(
@@ -261,7 +261,7 @@ const describingPeople = vocabularyTopic({
     },
     notes: `
       young|only twenty-five;born last in the family;a five-year-old brother|young means having lived a short time; old means having lived a long time|young 是年轻、年幼；old 是年纪大|old/oldest/older=old means having lived a long time, but twenty-five, being born last and being five are not old=old 是年纪大，可二十五岁、最后出生、五岁都不老;tall/tallest/taller=tall is about height, not about age or who was born last=tall 说的是身高，不是年龄或谁最后出生|young|ou said like the u in *up*|ou 读作 *up* 里的 u
-      tall|touching the ceiling;a head above mine;long necks|tall means high from feet to head; short means not tall|tall 是高；short 是矮|short/shorter=short means not tall, but touching the ceiling, a head above mine and long necks are tall=short 是矮，可摸到天花板、头比我高、长脖子都说明很高;young/younger=young is about age, not about height=young 说的是年龄，不是身高|tall|a double l, and a said like *all*|双写 l，a 读作 *all* 里的音
+      tall|a head near the top of a door;a head above mine;long necks|tall means high from feet to head; short means not tall|tall 是高；short 是矮|short/shorter=short means not tall, but touching the ceiling, a head above mine and long necks are tall=short 是矮，可摸到天花板、头比我高、长脖子都说明很高;young/younger=young is about age, not about height=young 说的是年龄，不是身高|tall|a double l, and a said like *all*|双写 l，a 读作 *all* 里的音
       short|a grandma smaller than me;hair that is not long;a pencil that is too small|short means not tall or not long; tall means high|short 是矮或短；tall 是高|tall=tall means high, but the grandma is smaller than me, and hair and a pencil are not tall=tall 是高，可奶奶比我矮，头发和铅笔也不说高;young=young is about age, and hair or a pencil is not young=young 说的是年龄，头发和铅笔不说年轻|short|or said like *for*|or 读作 *for*
       beautiful|a flower;long hair;a pink and orange evening sky|beautiful means very nice to look at; busy means with a lot to do|beautiful 是好看；busy 是忙|busy=busy means with a lot to do, but a flower, hair and a sky have nothing to do=busy 是事情多，可花、头发和天空都没有事要做;friendly=friendly means happy to talk to people, but a flower, hair or a sky cannot talk=friendly 是乐意和人交谈，可花、头发和天空不会说话|beau · ti · ful|eau after the b, and one l at the end|b 后面是 eau，结尾只有一个 l
       kind|a teacher who always helps;helping me;how to treat animals|kind means good to other people; funny means making people laugh|kind 是善良；funny 是好笑|funny=funny means making people laugh, but here the point is helping and being good to others=funny 是让人发笑，可这里说的是帮助别人、善待别人;busy=busy means with a lot to do, not being good to others=busy 是事情多，不是善待别人|kind|i said like *eye*|i 读作 *eye*

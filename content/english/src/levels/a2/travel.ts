@@ -163,7 +163,7 @@ const placesToVisit = vocabularyTopic({
       "palace palaces",
       "a very big, beautiful house where a king or queen lives",
       "宫殿",
-      "The Forbidden City was the {palace} of the emperors. | The queen lives in Buckingham {Palace}.|Castle Temple | The {palace}, where the king lives, has more than nine hundred beautiful rooms.",
+      "The Forbidden City was the {palace} of China's kings. | The queen lives in Buckingham {Palace}.|Castle Temple | The {palace}, where the king lives, has more than nine hundred beautiful rooms.",
       "castle temple",
     ),
     word(

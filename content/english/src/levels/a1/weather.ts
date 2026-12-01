@@ -416,7 +416,7 @@ const wildAnimals = vocabularyTopic({
       "tiger tigers",
       "a big wild cat, orange with black stripes",
       "老虎",
-      "A {tiger} is orange with black stripes. | {Tigers} hunt deer in the forests of Asia. | The {tiger} is a big cat that can swim.",
+      "A {tiger} is a big orange and black cat. | {Tigers} hunt deer in the forests of Asia. | The {tiger} is a big cat that can swim.",
       "lion panda",
     ),
     word(
@@ -507,7 +507,7 @@ const wildAnimals = vocabularyTopic({
     },
     notes: `
       lion|king of the animals;Africa;long hair around the head|a lion has long hair around its head; a tiger has stripes|lion 头上一圈长毛；tiger 身上有条纹|tiger/tigers=tiger has stripes and lives in Asia, not long hair around its head or the name king of the animals=tiger 有条纹，生活在亚洲，头上没有一圈长毛，也不叫百兽之王;bear/bears=bear has thick fur all over and does not live in Africa or have a mane around its head=bear 全身厚毛，不生活在非洲，头上也没有鬃毛|li · on|i said like *eye*|i 读作 *eye*
-      tiger|orange with black stripes;hunting in Asian forests;a swimming big cat|a tiger has stripes; a lion has long hair around its head|tiger 有条纹；lion 头上有长毛|lion/lions=lion has no stripes and lives in Africa, not the forests of Asia, and it does not like to swim=lion 没有条纹，生活在非洲而不是亚洲森林，也不爱游泳;panda/pandas=panda is black and white and eats bamboo, so it has no orange stripes, does not hunt deer and is not a cat=panda 是黑白的、吃竹子，没有橙色条纹，不捕鹿，也不是猫科动物|ti · ger|i said like *eye*, and -er at the end|i 读作 *eye*，结尾是 -er
+      tiger|a big orange and black cat;hunting in Asian forests;a swimming big cat|a tiger has stripes; a lion has long hair around its head|tiger 有条纹；lion 头上有长毛|lion/lions=lion has no stripes and lives in Africa, not the forests of Asia, and it does not like to swim=lion 没有条纹，生活在非洲而不是亚洲森林，也不爱游泳;panda/pandas=panda is black and white and eats bamboo, so it has no orange stripes, does not hunt deer and is not a cat=panda 是黑白的、吃竹子，没有橙色条纹，不捕鹿，也不是猫科动物|ti · ger|i said like *eye*, and -er at the end|i 读作 *eye*，结尾是 -er
       elephant|a very long nose;biggest on land;a trunk to drink with|an elephant has a long trunk; a giraffe has a long neck|elephant 有长鼻子；giraffe 有长脖子|giraffe/giraffes=giraffe has a long neck, not a long nose or trunk, and it is not the biggest animal on land=giraffe 有长脖子，没有长鼻子，也不是陆地上最大的动物;insect/insects=insect is very small with six legs, not big and has no trunk=insect 很小，有六条腿，不大，也没有象鼻|el · e · phant|ph said like f|ph 读作 f
       monkey|a banana in a tree;swinging from tree to tree;hands like ours|a monkey climbs and has hands like ours; a bear is big and heavy|monkey 会爬树，手像人；bear 又大又重|bear/bears=bear is big and heavy, so it does not swing from tree to tree, eat bananas up there or have hands like ours=bear 又大又重，不在树间荡来荡去，不在树上吃香蕉，也没有像人的手;snake/snakes=snake has no arms or legs, so it has no hands and cannot swing or hold a banana=snake 没有手脚，不能荡秋千，也不能拿香蕉|mon · key|o said like the u in *up*, and ey at the end|o 读作 *up* 里的 u，结尾是 ey
       bear|sleeping all winter;polar and white;catching fish|a bear is big with thick fur; a panda is a black and white bear that eats bamboo|bear 大而毛厚；panda 是吃竹子的黑白熊|panda/pandas=panda is black and white and eats bamboo, so it is not a polar bear, it does not sleep all winter and it does not catch fish=panda 是黑白的、吃竹子，不是北极熊，不冬眠，也不抓鱼;lion/lions=lion is a big cat in hot Africa, not white, and it does not sleep all winter or catch fish=lion 是炎热非洲的大猫，不是白色的，不冬眠，也不抓鱼|bear|ear said like *air*|ear 读作 *air*

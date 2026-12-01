@@ -23,7 +23,7 @@ const modifierKindBank: readonly ChoiceItem[] = [
   ["The nervous actor forgot a line.", "nervous", ["actor", "forgot", "line"]],
   ["A heavy rain fell overnight.", "heavy", ["rain", "fell", "overnight"]],
   ["The kind nurse smiled.", "kind", ["nurse", "smiled", "The"]],
-  ["We climbed the steep hill.", "steep", ["climbed", "hill", "We"]],
+  ["We climbed the high hill.", "high", ["climbed", "hill", "We"]],
   ["She wore a bright scarf.", "bright", ["wore", "scarf", "She"]],
   ["The empty bus turned around.", "empty", ["bus", "turned", "around"]],
   ["He told a funny story.", "funny", ["told", "story", "He"]],
@@ -44,8 +44,8 @@ const adverbBank: readonly ChoiceItem[] = [
 const adjOrAdvBank: readonly ChoiceItem[] = [
   ["The turtle moved ___.", "slowly", ["slow", "slowness"]],
   ["The turtle is ___.", "slow", ["slowly", "slowness"]],
-  ["She plays the violin ___.", "well", ["good", "goodness"]],
-  ["She is a ___ violinist.", "good", ["well", "goodness"]],
+  ["She plays the piano ___.", "well", ["good", "goodness"]],
+  ["She is a ___ singer.", "good", ["well", "goodness"]],
   ["He closed the door ___.", "quietly", ["quiet", "quietness"]],
   ["The room was ___.", "quiet", ["quietly", "quietness"]],
   ["The soup smells ___.", "delicious", ["deliciously", "deliciousness"]],
@@ -80,9 +80,9 @@ const phraseJobBank: readonly ChoiceItem[] = [
 
 const fanboysBank: readonly ChoiceItem[] = [
   ["I wanted the blue one, ___ the store only had red.", "but", ["so", "and"]],
-  ["The road was icy, ___ we drove slowly.", "so", ["but", "or"]],
+  ["The road was wet, ___ we drove slowly.", "so", ["but", "or"]],
   ["You can walk, ___ you can take the bus.", "or", ["so", "but"]],
-  ["She plays the flute, ___ her brother plays drums.", "and", ["or", "so"]],
+  ["She plays the piano, ___ her brother plays the guitar.", "and", ["or", "so"]],
   ["He studied all week, ___ he still felt nervous.", "but", ["or", "so"]],
   ["The lamp broke, ___ we fixed it with glue.", "so", ["or", "nor"]],
   ["We can leave now, ___ we can wait for Sam.", "or", ["and", "so"]],
@@ -139,7 +139,7 @@ const firstSentenceBank: readonly ChoiceItem[] = [
 
 const subordinatorBank: readonly ChoiceItem[] = [
   ["We stayed home because it was snowing.", "because", ["stayed", "home", "snowing"]],
-  ["Although the hill was steep, she kept running.", "Although", ["steep", "kept", "running"]],
+  ["Although the hill was high, she kept running.", "Although", ["high", "kept", "running"]],
   ["Call me when you arrive.", "when", ["Call", "me", "arrive"]],
   ["If it rains, the game will move inside.", "If", ["rains", "game", "inside"]],
   ["He waited until the bus came.", "until", ["waited", "bus", "came"]],
@@ -470,6 +470,7 @@ const wordClass: Readonly<Record<string, WordClass>> = {
   stayed: "verb",
   snowing: "verb",
   steep: "adjective",
+  high: "adjective",
   kept: "verb",
   running: "verb",
   Call: "verb",
@@ -1089,7 +1090,7 @@ const subordinatorMeaningMore: readonly ChoiceItem[] = [
 /** clausePairs are a subordinating conjunction, its clause, and the main clause. */
 const clausePairs: readonly (readonly [subordinator: string, clause: string, main: string])[] = [
   ["When", "the movie ended", "we clapped"],
-  ["Because", "the road was icy", "the bus moved slowly"],
+  ["Because", "the road was wet", "the bus moved slowly"],
   ["If", "you see Ana", "give her this note"],
   ["Although", "the water was cold", "we swam anyway"],
   ["After", "the rain stopped", "the birds sang"],
@@ -1593,8 +1594,8 @@ export const clauseTopics: readonly TopicDef[] = [
     title: t("Coordinating Conjunctions", "并列连词"),
     summary: t("And, but, or and so join equal ideas, each with its own meaning.", "and、but、or、so 连接地位相等的内容，各有含义。"),
     intro: t(
-      "*The road was icy, so we drove slowly* shows a result, while *You can walk, or you can take the bus* offers a choice. Coordinating conjunctions join equal parts and signal how they connect.",
-      "*The road was icy, so we drove slowly* 表示结果，而 *You can walk, or you can take the bus* 表示选择。并列连词把地位相等的两部分连起来，并标明它们之间的关系。",
+      "*The road was wet, so we drove slowly* shows a result, while *You can walk, or you can take the bus* offers a choice. Coordinating conjunctions join equal parts and signal how they connect.",
+      "*The road was wet, so we drove slowly* 表示结果，而 *You can walk, or you can take the bus* 表示选择。并列连词把地位相等的两部分连起来，并标明它们之间的关系。",
     ),
     prerequisites: ["complete-sentences-and-fragments"],
     encompasses: [],
@@ -1693,8 +1694,8 @@ export const clauseTopics: readonly TopicDef[] = [
     title: t("Subordinating Conjunctions", "从属连词"),
     summary: t("Because, although, when and if make one idea depend on another.", "because、although、when、if 让一个意思依赖另一个。"),
     intro: t(
-      "*Although the hill was steep, she kept running* links two clauses by showing contrast, and puts a comma right after the opening dependent clause. Subordinating conjunctions tell how one idea depends on another.",
-      "*Although the hill was steep, she kept running* 用从属连词标出转折，并在句首从句后面加上逗号。从属连词用来表明一个意思如何依赖另一个意思。",
+      "*Although the hill was high, she kept running* links two clauses by showing contrast, and puts a comma right after the opening dependent clause. Subordinating conjunctions tell how one idea depends on another.",
+      "*Although the hill was high, she kept running* 用从属连词标出转折，并在句首从句后面加上逗号。从属连词用来表明一个意思如何依赖另一个意思。",
     ),
     prerequisites: ["coordinating-conjunctions"],
     encompasses: [],

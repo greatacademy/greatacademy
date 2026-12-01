@@ -34,7 +34,7 @@ const body = vocabularyTopic({
       "face faces",
       "the front of the head",
       "脸",
-      "She has a happy {face}. She is smiling. | Draw a {face} with two eyes, a nose and a mouth. | He covers his {face} with his hands, so we can't see his eyes.",
+      "She has a happy {face}. Look at her eyes and mouth. | Draw a {face} with two eyes, a nose and a mouth. | He covers his {face} with his hands, so we can't see his eyes.",
       "foot arm",
     ),
     word(

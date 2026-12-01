@@ -32,7 +32,7 @@ const landscape = vocabularyTopic({
       "land lands",
       "the part of the world that is not sea",
       "陆地；土地",
-      "After ten days at sea, the sailors finally saw {land}: an island with trees. | My grandparents have a small piece of {land} with a garden. | Frogs live on {land} and in water.",
+      "After ten days on the boat, we finally saw {land}: an island with trees. | My grandparents have a small piece of {land} with a garden. | Frogs live on {land} and in water.",
       "sea sand",
       "ground",
     ),
@@ -48,7 +48,7 @@ const landscape = vocabularyTopic({
       "stone stones",
       "a small hard piece of rock",
       "石头",
-      "He threw a heavy {stone} into the river, and it sank with a big splash. | The old house has thick grey {stone} walls. | There's a hard little {stone} from the path in my shoe!",
+      "He threw a heavy {stone} into the river, and it went down to the bottom. | The old house has thick grey {stone} walls. | There's a hard little {stone} from the path in my shoe!",
       "leaf seed",
       "rock",
     ),
@@ -127,9 +127,9 @@ const landscape = vocabularyTopic({
     },
     notes: `
       earth|going around the sun;seeds in a garden;the moon being smaller|the earth is our world, or the soil in a garden; land is the part that is not sea|earth 是地球或园子里的泥土；land 是不是海的陆地|land=land is the part of the world that is not sea, not the whole planet or soft soil for seeds=land 是不是海的陆地，不是整个地球，也不是种子种进去的软土;sand=sand is very small pieces of rock on a beach, not the planet or garden soil=sand 是海滩上的细沙，不是地球，也不是园子里的泥土|the earth · in the earth|ear said like *er*, and -th at the end|ear 读作 *er*，结尾是 -th
-      land|sailors seeing an island;a piece with a garden;frogs out of water|land is the part of the world that is not sea; the sea is the salt water|land 是陆地；sea 是海|sea=sea is the salt water that covers much of the world, the opposite of land=sea 是覆盖大片地球的咸水，和陆地正相反;sand=sand is very small pieces of rock on a beach, not all the dry part of the world=sand 是海滩上的细沙，不是世界上所有的陆地|on land · a piece of land|-nd at the end|结尾是 -nd
+      land|an island seen from a boat;a piece with a garden;frogs out of water|land is the part of the world that is not sea; the sea is the salt water|land 是陆地；sea 是海|sea=sea is the salt water that covers much of the world, the opposite of land=sea 是覆盖大片地球的咸水，和陆地正相反;sand=sand is very small pieces of rock on a beach, not all the dry part of the world=sand 是海滩上的细沙，不是世界上所有的陆地|on land · a piece of land|-nd at the end|结尾是 -nd
       ground|an apple falling from a tree;sitting under trees in a park;a wet garden|the ground is the earth outside that you walk on; the floor is inside a room|ground 是户外的地面；floor 是屋里的地板|floor=floor is the flat part you walk on inside a room, not the earth outside under trees=floor 是屋里的地板，不是树下户外的地面;sky=sky is high above you, not the earth you walk on=sky 是头顶上的天空，不是脚下走的地面|on the ground · fall to the ground|ou said like *ow*, as in *round*|ou 和 *round* 里的一样
-      stone|a heavy splash in a river;thick grey walls;something hard from the path in a shoe|a stone is a small hard piece of rock; a leaf is soft and grows on a tree|stone 是小块硬石头；leaf 是长在树上的软叶子|leaf=leaf is a soft, light, green part of a tree, not a hard heavy piece of rock=leaf 是树上又软又轻的绿叶，不是又硬又重的石块;seed=seed is the small thing a plant grows from, not a piece of rock to build walls with=seed 是植物从中长出来的种子，不是可以砌墙的石块|stone walls · a stone in my shoe|o that says its name before the silent e|不发音的 e 前面，o 读字母本音
+      stone|something heavy going down in a river;thick grey walls;something hard from the path in a shoe|a stone is a small hard piece of rock; a leaf is soft and grows on a tree|stone 是小块硬石头；leaf 是长在树上的软叶子|leaf=leaf is a soft, light, green part of a tree, not a hard heavy piece of rock=leaf 是树上又软又轻的绿叶，不是又硬又重的石块;seed=seed is the small thing a plant grows from, not a piece of rock to build walls with=seed 是植物从中长出来的种子，不是可以砌墙的石块|stone walls · a stone in my shoe|o that says its name before the silent e|不发音的 e 前面，o 读字母本音
       rock|a castle high above the sea;mountains;a road through a mountain|rock is the hard material of mountains; sand is very small soft pieces of it|rock 是构成山的坚硬岩石；sand 是细小松软的沙|sand=sand is very small soft pieces of rock on a beach, too soft to build a castle on or cut a road through=sand 是海滩上细小松软的沙，太软，不能在上面建城堡，也不用凿开修路;wood=wood is what trees are made of, not the hard material of mountains=wood 是树木的材料，不是构成山的坚硬岩石|made of rock · hard rock|ck at the end|结尾是 ck
       wood|a table from an old tree;a walk near a village;a fire|wood is what trees are made of, and *woods* is a small forest; a jungle is a thick hot wet forest|wood 是木头，*woods* 是小树林；jungle 是又热又湿的茂密丛林|jungle/jungles=jungle is a thick hot wet forest far from towns, not a table, a small forest near a village or something for a fire=jungle 是远离城镇、又热又湿的茂密丛林，不是桌子的材料、村边的小树林或烧火的柴;stone/stones=stone is a hard piece of rock, which does not grow on trees or burn on a fire=stone 是硬石块，不长在树上，也不能烧火|made of wood · in the woods|oo said like short u, as in *good*|oo 读短元音，和 *good* 一样
       jungle|tigers and monkeys;rain almost every day;cutting through thick plants|a jungle is a thick hot wet forest; a desert is very dry with few plants|jungle 是茂密湿热的丛林；desert 是干燥少植物的沙漠|wood=wood is what trees are made of, or a small cool forest, not a hot wet place full of tigers=wood 是木头或凉爽的小树林，不是满是老虎的湿热之地;desert=desert is a very dry place with almost no rain or plants, the opposite of a jungle=desert 是几乎没有雨水和植物的干燥地方，和丛林正相反|in the jungle|-gle at the end, said like *gl*|结尾是 -gle，读作 *gl*
@@ -173,7 +173,7 @@ const weather2 = vocabularyTopic({
       "lightning",
       "the bright flash of light in the sky during a storm",
       "闪电",
-      "The tree was hit by a flash of {lightning} and burned. | A flash of {lightning} lit up the sky. | Don't stand under a tree when there is {lightning}: it can hit tall things.",
+      "The tree was hit by {lightning} in the storm and fell down. | A flash of {lightning} lit up the sky. | Don't stand under a tree when there is {lightning}: it can hit tall things.",
       "thunder storm",
     ),
     word(
@@ -251,7 +251,7 @@ const weather2 = vocabularyTopic({
     notes: `
       storm|strong winds and windows;strong wind and waves;heavy rain and wind|a storm is very bad weather with wind and rain; fog is thick cloud near the ground|storm 是狂风暴雨；fog 是贴近地面的浓雾|fog=fog is thick quiet cloud near the ground, with no strong wind or heavy rain=fog 是贴近地面的安静浓雾，没有大风，也没有大雨;thunder=thunder is only the noise in the sky, not the wind and rain=thunder 只是天上的雷声，不是风和雨|a big storm · after the storm|or said like *aw*, and -m at the end|or 读作 *aw*，结尾是 -m
       thunder|a loud noise that scares a dog;a sound far away;hearing after seeing lightning|thunder is the noise you hear; lightning is the flash you see|thunder 是听到的雷声；lightning 是看到的闪电|lightning=lightning is the bright flash you see, not a noise you hear=lightning 是看到的亮光，不是听到的声音;storm=storm is the whole bad weather with wind and rain, not only the noise in the sky=storm 是整场风雨，不只是天上的响声|hear thunder|th at the start, and -er at the end|开头是 th，结尾是 -er
-      lightning|a burned tree;a flash in the sky;hitting tall things|lightning is the bright flash in a storm; thunder is the noise after it|lightning 是闪电；thunder 是随后的雷声|thunder=thunder is the noise in the sky, and a noise cannot flash, burn or hit a tree=thunder 是天上的响声，声音不会闪光，也不会烧着或击中树;storm=storm is the whole bad weather, not the one bright flash that hits things=storm 是整场坏天气，不是击中东西的那一道闪光|a flash of lightning · hit by lightning|no e: light · ning|没有 e：light · ning
+      lightning|a tree hit in a storm;a flash in the sky;hitting tall things|lightning is the bright flash in a storm; thunder is the noise after it|lightning 是闪电；thunder 是随后的雷声|thunder=thunder is the noise in the sky, and a noise cannot flash, burn or hit a tree=thunder 是天上的响声，声音不会闪光，也不会烧着或击中树;storm=storm is the whole bad weather, not the one bright flash that hits things=storm 是整场坏天气，不是击中东西的那一道闪光|a flash of lightning · hit by lightning|no e: light · ning|没有 e：light · ning
       fog|thick white air hiding a road;quiet grey cloud from the sea;a plane that couldn't land|fog is thick cloud near the ground; a storm has strong wind and rain|fog 是浓雾；storm 是狂风暴雨|storm=storm is bad weather with strong wind and heavy rain, not quiet white or grey cloud=storm 是狂风暴雨，不是安静的白色或灰色的雾;thunder=thunder is a noise in the sky, and you cannot see it or fail to see through it=thunder 是天上的响声，看不见，也谈不上挡住视线|thick fog|one g, and -og at the end|只有一个 g，结尾是 -og
       foggy|not seeing the end of the street;not seeing far in London;ships that can't see|foggy means with a lot of fog; wet means covered with water|foggy 是有雾的；wet 是湿的|wet=wet means covered with water, and it does not stop you from seeing far=wet 是被水打湿，不会让你看不远;dry=dry means with no water, and it does not stop you from seeing far=dry 是干的，不会让你看不远|a foggy morning|the g doubles: fog + g + -y|g 要双写：fog + g + -y
       freeze|water at zero degrees;a lake for skating;a hat for very cold weather|freeze means to become ice; melt means to change from ice to water|freeze 是结冰；melt 是融化|melt=melt means changing from ice to water when it gets warm, the opposite of freeze=melt 是变暖时冰化成水，和 freeze 意思相反;shine=shine means giving out bright light, not becoming ice=shine 是发出亮光，不是结冰|freeze at zero · It's freezing!|ee, and the past *froze*|拼作 ee，过去式是 *froze*
