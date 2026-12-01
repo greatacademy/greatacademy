@@ -7,12 +7,25 @@ import { type Text, t } from "@ga/content";
 export interface AuralIntro {
   /** listening introduces the listening topic. */
   readonly listening: Text;
-  /** aloud introduces the reading-aloud topic. */
-  readonly aloud: Text;
+  /** aloud introduces the reading-aloud topic, which kindergarten does not have. */
+  readonly aloud?: Text;
 }
 
 /** auralIntros are the introductions of the native units' listening and reading-aloud topics, keyed `grade-N-slug`. */
 export const auralIntros: Readonly<Record<string, AuralIntro>> = {
+  // Kindergarten
+  "kindergarten-sounds-in-words": {
+    listening: t(
+      "Pip the pig kicks his red ball, and it rolls away. *Where does the ball go?* Listen, and you will hear: *into the pond. Splash!* Here a grown-up's voice reads you short stories, and you answer one question at a time about who is in them, where they are and what happens.",
+      "小猪皮普踢了一脚红球，球滚走了。*球滚到哪里去了？* 仔细听，你会听到：*滚进了池塘，扑通！* 本主题由声音给你讲小故事，你一题一题回答：故事里有谁，在哪里，发生了什么。",
+    ),
+  },
+  "kindergarten-books-and-words": {
+    listening: t(
+      "Bees have six legs and four wings. *How many legs does a bee have?* The answer is in what you hear: *six*. Here you hear short texts of facts about bees, fire trucks and snow read to you, and answer questions about what they tell.",
+      "蜜蜂有六条腿和四只翅膀。*蜜蜂有几条腿？* 答案就在你听到的话里：*六条*。本主题听讲蜜蜂、消防车和雪的知识短文，回答它们讲了什么。",
+    ),
+  },
   // Grade 1
   "grade-1-all-about-me": {
     listening: t(

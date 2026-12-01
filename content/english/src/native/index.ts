@@ -147,7 +147,7 @@ const grades: readonly (readonly [grade: string, pack: Pack])[] = [
 /** readingUnits are all the reading units a grade's unit may read, by which its listening and reading aloud are built. */
 const readingUnits = [
   ...baseReading,
-  ...[phonics, grades35, grades68, grades912, college, ...grades.map(([, pack]) => pack)].flatMap((pack) => pack.reading),
+  ...[kindergarten, phonics, grades35, grades68, grades912, college, ...grades.map(([, pack]) => pack)].flatMap((pack) => pack.reading),
 ];
 
 /** aural are the packs of the grades, each unit with its listening and reading aloud. */
@@ -156,7 +156,7 @@ const graded = (grade: string): Pack => aural.get(grade)!;
 
 /** nativePacks are the packs of the native courses and of the grade bands they share, so that each has its own passage lengths. */
 export const nativePacks: readonly Pack[] = [
-  kindergarten,
+  withAural(kindergarten, "kindergarten", readingUnits, false),
   phonics,
   graded("grade-1"),
   graded("grade-2"),

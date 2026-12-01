@@ -641,6 +641,9 @@ topic distinguishing-observation-and-inference a-fair-inference observation-infe
 topic double-negatives finding-double-negatives fixing-double-negatives
 topic dramatic-irony what-the-irony-creates who-knows-more
 topic dramatic-structure-and-dialogue reading-a-script the-stage-of-the-plot
+topic drawing-and-telling-an-opinion what-you-like
+topic drawing-and-telling-facts facts-about-a-thing
+topic drawing-and-telling-what-happened what-happened-and-how-you-felt
 topic drawing-conclusions the-clue-that-rules-it-out the-conclusion-every-clue-supports
 topic dynamic-and-static-characters dynamic-or-static what-changed-the-character
 topic early-modern-english-words the-older-word-for-a-modern-one what-the-older-word-means
@@ -1003,6 +1006,8 @@ topic judging-research-questions naming-the-kind-of-question narrowing-a-broad-q
 topic keeping-a-consistent-style the-revision-that-keeps-it the-sentence-that-breaks-the-style
 topic keeping-a-summary-objective objective-or-not rewriting-it-objectively
 topic keeping-an-objective-tone fact-attributed-claim-or-opinion the-objective-sentence
+topic kindergarten-listening-books-and-words passages
+topic kindergarten-listening-sounds-in-words passages
 topic kinds-of-phrases naming-the-phrase what-job-the-phrase-does
 topic latin-roots-1 latin-1-meanings latin-1-words
 topic latin-roots-10 meaning-of-the-part word-from-the-part
@@ -2487,6 +2492,7 @@ passage building-a-castle
 passage building-upward
 passage built-for-the-cold
 passage built-to-keep-you-scrolling
+passage busy-bees
 passage can-machines-think
 passage can-vitamin-c-stop-a-cold
 passage caravans-across-the-desert
@@ -2628,6 +2634,7 @@ passage living-with-a-restless-planet
 passage lords-knights-and-peasants
 passage lost-on-the-ridge
 passage louis-brailles-dots
+passage lucy-and-the-rain
 passage machines-that-translate
 passage machu-picchu
 passage made-of-cells
@@ -2678,6 +2685,7 @@ passage perfect-places-and-dark-mirrors
 passage persephone-and-the-seasons
 passage phones-in-class
 passage pictures-in-the-stars
+passage pip-and-the-red-ball
 passage plain-language-in-law
 passage plankton
 passage plant-cells-and-animal-cells
@@ -2750,6 +2758,7 @@ passage rites-of-passage
 passage rivers
 passage roads-of-the-empire
 passage roots
+passage sams-seed
 passage saving-energy-at-home
 passage saving-fresh-water
 passage saving-the-manuscripts
@@ -2766,6 +2775,7 @@ passage should-video-replay-decide
 passage should-we-bring-back-the-mammoth
 passage should-we-edit-genes
 passage silk-the-secret-of-china
+passage snow
 passage snow-day
 passage soil
 passage solid-liquid-and-gas
@@ -2876,6 +2886,7 @@ passage the-fear-of-flying
 passage the-fight-with-my-brother
 passage the-finches-of-the-galapagos
 passage the-fire-on-the-ninth-floor
+passage the-fire-truck
 passage the-first-invoice
 passage the-first-job
 passage the-first-marathon

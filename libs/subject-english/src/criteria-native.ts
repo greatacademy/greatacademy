@@ -2,6 +2,43 @@ import type { CriterionDraft } from "@ga/content";
 
 /** NATIVE_CRITERIA are the criteria of the writing topics added for the native courses by grade band, with starting questions to be calibrated. */
 export const NATIVE_CRITERIA: readonly CriterionDraft[] = [
+  // Kindergarten: a few sentences a child tells, or dictates to an adult, about a picture they drew. Spelling is not judged.
+  {
+    id: "gk-opinion-topic",
+    version: "1",
+    question: "Does the answer name the thing, book, place or activity it is about?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "gk-opinion-says",
+    version: "1",
+    question: "Does the answer say what the child likes, prefers or thinks about it, such as which one is their favorite?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "gk-facts-topic",
+    version: "1",
+    question: "Does the answer name what it tells about?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "gk-facts-information",
+    version: "1",
+    question: "Does the answer give at least one true fact about it, such as what it looks like, what it does or where it is found?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "gk-event-order",
+    version: "1",
+    question: "Does the answer tell about one event, or a few events, in the order they happened?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "gk-event-reaction",
+    version: "1",
+    question: "Does the answer say how the child felt about what happened, or what they thought of it?",
+    quoteWhenMet: true,
+  },
   // Grades 3 to 5: a story.
   {
     id: "g35-narrative-situation",

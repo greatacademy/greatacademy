@@ -144,8 +144,9 @@ function choiceOf(
 /** Band groups the twelve native grades by tone: early primary, upper primary, middle school, and high school. */
 type Band = "early" | "upper" | "middle" | "high";
 
-/** bandOf maps a grade key like "grade-1" or "grade-10" to its tone band. */
+/** bandOf maps a grade key like "kindergarten", "grade-1" or "grade-10" to its tone band. */
 function bandOf(grade: string): Band {
+  if (grade === "kindergarten") return "early";
   const n = Number(grade.replace(/^grade-/u, ""));
   if (n <= 2) return "early";
   if (n <= 5) return "upper";
@@ -332,7 +333,7 @@ function readingAloudTopic(
   listening: string,
   band: Band,
   watch: AuralWatch | undefined,
-  intro: AuralIntro,
+  intro: Required<AuralIntro>,
 ): TopicDef {
   const all = reading.passages.map((p) => sentencesOf(spokenOf(p.body)));
   const within = (least: number) => [
@@ -396,9 +397,10 @@ function prerequisiteOf(unit: UnitDef): readonly string[] {
 /**
  * withAural gives each unit of a grade's courses that has a reading unit a listening module and a speaking module,
  * whose topics are named for the grade and the unit: grade-3-listening-how-plants-live and
- * grade-3-reading-aloud-how-plants-live.
+ * grade-3-reading-aloud-how-plants-live. With aloud false, as in kindergarten, where a child does not read yet, a unit
+ * gets the listening module only.
  */
-export function withAural(pack: Pack, grade: string, readingUnits: readonly ReadingUnitDef[]): Pack {
+export function withAural(pack: Pack, grade: string, readingUnits: readonly ReadingUnitDef[], aloud = true): Pack {
   const band = bandOf(grade);
   const byId = new Map(withRecordings(readingUnits).map((u) => [u.id, u]));
   const topics: TopicDef[] = [];
@@ -413,19 +415,17 @@ export function withAural(pack: Pack, grade: string, readingUnits: readonly Read
         if (seen.has(s)) throw new Error(`${grade}: two units are named ${s}`);
         seen.add(s);
         const listening = `${grade}-listening-${s}`;
-        const aloud = `${grade}-reading-aloud-${s}`;
         const watch = auralWatchOuts[`${grade}-${s}`];
         const intro = auralIntro(`${grade}-${s}`);
         topics.push(listeningTopic(listening, unit.title, reading, prerequisiteOf(unit), band, watch, intro));
-        topics.push(readingAloudTopic(aloud, unit.title, reading, listening, band, watch, intro));
-        return {
-          ...unit,
-          modules: [
-            ...unit.modules,
-            { title: t("Listening", "听力"), topics: [listening] },
-            { title: t("Speaking", "口语"), topics: [aloud] },
-          ],
-        };
+        const modules = [...unit.modules, { title: t("Listening", "听力"), topics: [listening] }];
+        if (aloud) {
+          const id = `${grade}-reading-aloud-${s}`;
+          if (!intro.aloud) throw new Error(`${grade}-${s}: no introduction of reading aloud in native/aural-intros.ts`);
+          topics.push(readingAloudTopic(id, unit.title, reading, listening, band, watch, { ...intro, aloud: intro.aloud }));
+          modules.push({ title: t("Speaking", "口语"), topics: [id] });
+        }
+        return { ...unit, modules };
       }),
     }),
   );
