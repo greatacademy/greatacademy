@@ -306,7 +306,7 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** A test: every such text of these courses is marked to be read in both locales, no grammar term appears that the course has not taught, and no question asks for typing other than the spelling it teaches; the web app and the apps on a phone read a lesson and a question aloud.
 
-**Built.** `forChildren` in `content/english/src/child.ts` marks the introductions, explanations, questions, options in words and feedback of the 88 topics of these courses, each option read by a button of its own, and `child.test.ts` checks the marks, the grammar terms and the typing; the web app reads a lesson, a question and its feedback in both languages. The apps read through `apps/nsh/native/speech`, built for iOS and Android and still to be heard on a phone.
+**Built.** `forChildren` in `content/english/src/child.ts` marks the introductions, explanations, questions, options in words and feedback of the 88 topics of these courses, each option read by a button of its own. In the reading and reading-aloud topics of `english-phonics`, which ask the child to read letters, words and sentences, the question and its options are not read, since hearing them would give the answer; their introduction, explanations and feedback are. `child.test.ts` checks the marks, the grammar terms and the typing; the web app reads a lesson, a question and its feedback in both languages. The apps read through `apps/nsh/native/speech`, built for iOS and Android and still to be heard on a phone.
 
 ### E10.3 Options That Give the Answer Away (S)
 
