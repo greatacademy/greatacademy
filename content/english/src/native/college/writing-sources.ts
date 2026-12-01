@@ -89,6 +89,63 @@ export const criticalSummaryBank: readonly WritingItem[] = [
     model:
       "Petrov (2022) asks whether free school breakfasts raise attendance. In a trial of 300 randomly chosen schools, half served free breakfast for a year; attendance rose by 3 percentage points in those schools and did not change in the others, with the largest rise among low-income students. Petrov argues that free breakfast is an inexpensive way to get more students into school. The study's strength is its design: because schools were assigned at random, the rise can be credited to the breakfasts rather than to differences between schools that chose to offer them. Its limitation is that it measures only attendance over one year. It cannot say whether the effect lasts once the program is no longer new, or whether students who attend more also learn more, which is the outcome schools ultimately care about.",
   },
+
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Lambert, S. (2019). Carrots and sticks at the coffee counter. Lambert asked whether customers respond more to a reward for bringing a reusable cup or to a charge for taking a disposable one. At one university café, she tried a 25-cent discount for reusable cups for ten weeks, then a 25-cent charge on disposable cups for ten weeks. Reusable cups made up 4% of sales before either policy, 6% with the discount and 17% with the charge. She argues that cafés and governments should prefer small charges to discounts. The study took place in one café, and the charge period came second, when customers may already have grown used to thinking about cups.",
+    model:
+      "Lambert (2019) asks whether café customers respond more to a reward for bringing a reusable cup or to a charge for taking a disposable one. At one university café, she found that a 25-cent discount raised reusable cups from 4% to 6% of sales, while a 25-cent charge of the same size raised them to 17%. She concludes that cafés and governments should prefer small charges to discounts. The study's main strength is its direct comparison: by testing two policies of the same size in the same place, it isolates the difference between gaining and losing money. Its main limitation is its design. Because the charge always came after the discount, customers may have been more aware of cups by then, and a single café cannot show whether the effect holds elsewhere.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Vance, H. (2018). Reading with lyrics: an experiment on adult comprehension. Vance asked whether background music affects how well adults understand what they read. She randomly assigned 150 adults to read passages in silence, with instrumental music, or with songs with lyrics, then answer comprehension questions. Those hearing instrumental music scored about the same as those in silence, while those hearing lyrics scored 12% lower. She argues that words in music compete with words on the page, and that readers who need to understand a text should avoid songs with lyrics. All participants were adults, and the songs were unfamiliar to them.",
+    model:
+      "Vance (2018) asks whether background music affects adults' reading comprehension. In an experiment with 150 adults randomly assigned to read in silence, with instrumental music or with songs with lyrics, she found that instrumental music made no difference but lyrics lowered comprehension scores by 12%. She argues that words in the music compete with the words on the page, so readers should avoid songs with lyrics when understanding matters. The study's strength is its design: random assignment means that the groups differed only in what they heard, so the lower scores can fairly be attributed to the lyrics. Its limitation is that all participants were adults hearing unfamiliar songs, so the results may not apply to students who habitually study with music they know well.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Holm, E. (2017). Play first, learn second: outdoor breaks in 20 schools. Holm asked whether a break outdoors before lessons makes primary pupils more attentive. In 20 primary schools, observers rated the attention of classes that had a 15-minute outdoor break before a lesson and classes that went straight into the lesson. Classes with a break were rated more attentive in 17 of the 20 schools. Holm argues that schools should protect breaks rather than cut them to make time for lessons. The observers knew which classes had had a break, and the study compared breaks with no breaks rather than different kinds of break.",
+    model:
+      "Holm (2017) asks whether an outdoor break before lessons makes primary pupils more attentive. Comparing classes in 20 primary schools that did or did not have a 15-minute outdoor break before a lesson, she found that classes with a break were rated more attentive in 17 of the 20 schools. She argues that schools should protect breaks instead of cutting them to make time for teaching. The study's strength is its breadth: a consistent result across 20 schools is much harder to dismiss than a finding from one. Its limitations, however, are important. The observers knew which classes had had a break, which may have influenced their ratings, and because it compared breaks with no breaks, the study cannot say whether being outdoors matters or simply having a break.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Carver, J. (2016). Opening the doors: visits after free entry. Carver asked how removing entry fees affected visits to national museums. Using ticket and door counts from eight museums for five years before and five years after their fees were dropped, he found that visits rose by about 50%. He argues that free entry is one of the most effective ways to bring people to museums. Carver counted visits rather than visitors, so the study cannot show whether new people came or whether the same people came more often; it also did not record where visitors lived.",
+    model:
+      "Carver (2016) asks how removing entry fees affected visits to national museums. Comparing visits to eight museums over the five years before and five years after their fees were dropped, he found that visits rose by about 50%. He concludes that free entry is one of the most effective ways to bring people into museums. The study's main strength is its length: ten years of counts across eight museums show a lasting change rather than a brief rise in curiosity. Its main limitation is what it counted. Because Carver measured visits rather than visitors, the study cannot tell whether free entry attracted new audiences or simply brought existing visitors back more often, and without knowing where visitors lived, it cannot say whether museums reached people who had stayed away.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Grady, P. (2018). Flowers by the road: bumblebees on sown verges. Grady asked whether sowing roadside verges with wildflowers increases the number of bumblebees. Over two summers in one county, he counted bumblebees on 30 verges sown with wildflowers and 30 mown grass verges, ten minutes at a time. The sown verges held about three times as many bumblebees. He argues that councils should sow verges instead of mowing them. Grady did not record traffic or count bees killed on the road, and all the verges were in one county.",
+    model:
+      "Grady (2018) asks whether sowing roadside verges with wildflowers increases the number of bumblebees. Counting bees over two summers on 30 sown verges and 30 mown ones in one county, he found about three times as many bumblebees on the verges sown with wildflowers. He argues that councils should sow verges rather than mow them. The study's strength lies in its careful comparison: equal numbers of sown and mown verges, counted in the same way over two summers, make the difference convincing. Its limitation is that it counts only one side of the balance. Grady recorded neither traffic nor bees killed on the road, so the study cannot show whether drawing bees to roadsides helps their populations overall, and one county may not represent others.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Dube, S. (2020). The mere presence of a phone and memory. Dube asked whether a phone distracts people even when they do not use it. She asked 120 university students to complete a memory task with their phones switched off and placed either face down on the desk, in a bag, or in another room. Students whose phones were in another room remembered the most, and those whose phones were on the desk the least. She argues that a visible phone draws attention simply by being there, and that students should keep phones out of sight while studying. The task took place in a laboratory and lasted twenty minutes.",
+    model:
+      "Dube (2020) asks whether a phone distracts people even when they are not using it. In an experiment with 120 university students, whose switched-off phones were placed on the desk, in a bag or in another room, she found that students remembered most when their phones were in another room and least when they were on the desk. She argues that a visible phone draws attention simply by being present, so students should keep phones out of sight while studying. The study's strength is its control: because the phones were switched off, the differences cannot be explained by notifications or use. Its limitation is its setting. A twenty-minute task in a laboratory is far from a school day, so the effect may be different in real classrooms over longer periods.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Whitmore, G. (1998). The parish and the plague years. Whitmore asked how severe the cholera outbreaks of the nineteenth century were in a market town. Using the parish burial register from 1830 to 1870, he compared the number of burials each month with the average for that month. In August and September 1849, burials rose to three times the usual number, the highest of any months in the period. He argues that the 1849 outbreak was the town's worst public health disaster of the century. The register recorded the cause of death only occasionally, and it did not include people buried outside the parish.",
+    model:
+      "Whitmore (1998) asks how severe the nineteenth-century cholera outbreaks were in a market town. Using the parish burial register from 1830 to 1870, he compared each month's burials with the usual number for that month and found that in August and September 1849, burials rose to three times the normal level, the highest of the period. He concludes that the 1849 outbreak was the town's worst public health disaster of the century. The study's strength is its long view: by comparing forty years of burials, it shows how exceptional 1849 was rather than simply that many people died. Its limitation is its source. The register rarely recorded causes of death and missed people buried outside the parish, so it cannot prove that cholera caused all the extra deaths, or count every victim.",
+  },
+  {
+    task: "Write a critical summary of the article: state its question, claim and evidence in a few sentences, then name one strength and one limitation.",
+    source:
+      "Becker, J., & Yusuf, A. (2022). Paws for reading: a trial in 300 pupils. Becker and Yusuf asked whether reading aloud to dogs improves children's reading. In 15 primary schools, they randomly assigned 300 pupils aged 7 to 9 either to read to a trained dog for twenty minutes a week for a term or to continue with ordinary lessons. Reading scores did not differ between the groups at the end of the term, but pupils who read to dogs reported more positive attitudes to reading. The authors argue that reading to dogs should be valued for motivation rather than skill. The trial lasted one term, and attitudes were measured by children's own reports.",
+    model:
+      "Becker and Yusuf (2022) ask whether reading aloud to dogs improves children's reading. In a trial in 15 primary schools, they randomly assigned 300 pupils aged 7 to 9 to read to a trained dog weekly for a term or to continue with ordinary lessons. At the end of the term, reading scores did not differ, but pupils who read to dogs reported more positive attitudes to reading. The authors conclude that such programs should be valued for motivation rather than skill. The study's main strength is its design: with random assignment and 300 pupils, it gives far stronger evidence than the small studies that came before it. Its limitations are its length and its measure of attitudes. A single term may be too short for better attitudes to raise skills, and children's own reports may reflect what they thought adults wanted to hear.",
+  },
 ];
 
 /** researchQuestionBank asks for a research question narrow enough to answer and open enough to argue, with a sentence on why it matters. */
@@ -164,6 +221,55 @@ export const researchQuestionBank: readonly WritingItem[] = [
     source: "Topic: online shopping.",
     model:
       "Question: How have the shops on our town's high street responded to online shopping since 2010, and which kinds of shop have survived?\n\nThe question is answerable from the town's business directories for each year and from interviews with shop owners who stayed and those who left. It is arguable because some blame online shopping for every empty shop, while rents and parking may matter as much. It matters because the town council is planning how to help the high street, and it needs to know what has actually worked.",
+  },
+
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: museums.",
+    model:
+      "Question: Since our city museum dropped its entry fee, has the share of visitors from the city's three lowest-income neighborhoods increased?\n\nThis question is answerable because the museum records the postcode of visitors at its desk, so I can compare the year before free entry with the year after. It is arguable because research disagrees about whether free entry brings new people or just brings back old ones. It matters because the museum is deciding where to spend its outreach budget, and the answer would show whether free entry alone is enough.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: pollinators.",
+    model:
+      "Question: Do the wildflower strips sown along our town's roads attract more bumblebees than the mown verges beside them, and do more bees die on the road nearby?\n\nThe question is answerable in one summer by counting bees on matched strips and verges and searching the road edges. It is arguable because wildflowers may help bees while traffic harms them, and no one knows which effect is larger here. It is worth asking because the council plans to sow more strips next year and needs to know where they will do the most good.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: disease in history.",
+    model:
+      "Question: Were the cholera deaths in our town in 1849 concentrated in the streets nearest the river wells?\n\nThis question is answerable because the parish burial register records the street of most people buried that year, and the census shows how many households lived on each street. It is arguable because a newspaper of the time blamed bad air from the marshes, not water. It matters because it tests, in one town, whether people at the time misunderstood the cause of a deadly epidemic.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: pets.",
+    model:
+      "Question: Does reading aloud to a library dog for one term make struggling readers aged 8 to 10 more confident about reading aloud in class?\n\nThe question is answerable because I can measure confidence with a short questionnaire before and after the program and compare children who take part with similar children who do not. It is arguable because studies disagree about what reading to dogs achieves. It is worth asking because schools spend time on these programs, and knowing whether the confidence lasts would help them decide.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: coffee and waste.",
+    model:
+      "Question: Did replacing a discount for reusable cups with a charge on disposable cups change how many customers at our campus café brought their own cups?\n\nThis question is answerable because I can count cups during the same hours before and after the change. It is arguable because some people expect rewards to work better than charges, while some research suggests the opposite. It matters because the university is considering charges at all its cafés, and the result would show whether the policy is worth the complaints it might cause.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: school breaks.",
+    model:
+      "Question: Are pupils in our primary school more attentive in the lesson after an outdoor break than after an indoor break on a dry day?\n\nThe question is answerable because observers can record how often pupils are on task after each kind of break. It is arguable because some research links time outdoors to better attention, while others argue that any break helps. It is worth asking because the school is deciding whether to keep its outdoor breaks or shorten them to add teaching time.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: smartphones.",
+    model:
+      "Question: Do students in our school score higher on weekly quizzes in lessons when their phones are kept in lockers rather than in their bags?\n\nThis question is answerable because I can compare quiz scores in the same classes and with the same teachers across two terms, one with lockers and one without. It is arguable because research on phone bans is mixed. It matters because our school is debating a locker rule, and evidence from its own classrooms would be more convincing than studies from elsewhere.",
+  },
+  {
+    task: "Turn this broad topic into a focused research question. Write the question, then two or three sentences explaining why it is answerable, arguable and worth asking.",
+    source: "Topic: tourism.",
+    model:
+      "Question: Since our town began holding its summer food festival in 2019, have the town-center restaurants that do not take part lost or gained business on festival weekends?\n\nThe question is answerable because several restaurants have agreed to share their weekend sales for the past five years. It is arguable because a festival may bring new customers into the center or draw them away to the festival's stalls. It is worth asking because restaurant owners are divided about whether to support the festival, and they need evidence rather than impressions.",
   },
 ];
 
@@ -253,6 +359,63 @@ export const annotatedBibliographyBank: readonly WritingItem[] = [
     model:
       'Petrov, Ivan. "Free Breakfast and School Attendance." *Journal of Education Policy*, vol. 37, no. 6, 2022, pp. 812-30.\n\nPetrov ran a trial in 300 randomly chosen schools and found that attendance rose by 3 percentage points where free breakfast was served for a year, most of all among low-income students. Random assignment makes the result trustworthy, but the trial lasted one year and did not measure learning. I will use it as my central evidence that breakfast raises attendance.\n\nBello, Aisha. "What We Learned From Five Years of Free Breakfast." *Food in Schools*, 20 Jan. 2023.\n\nBello describes five years of breakfast clubs in 40 schools, with teachers reporting calmer mornings and better concentration. As a charity reporting on its own work, it may emphasize success, and its evidence is teachers\' impressions rather than data. Still, it covers a longer period than Petrov\'s trial, so I will use it to suggest that the benefits may last, while noting that this needs testing.',
   },
+
+  {
+    task: "Write two entries of an annotated bibliography in APA style for a paper on charges on disposable cups. For each source, give the reference, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Lambert, Sarah. 2019. "Carrots and Sticks at the Coffee Counter." Journal of Environmental Economics and Behavior, volume 11, issue 2, pages 45-60. A comparison of a discount and a charge at one university café.\nSource 2: Green Campus Network. 2021. Website article: "Ten Ways to Cut Cup Waste." Published 3 May, at greencampus.org/cups. A student group\'s list of tips for cafés, with photographs of cup displays.',
+    model:
+      "Lambert, S. (2019). Carrots and sticks at the coffee counter. *Journal of Environmental Economics and Behavior, 11*(2), 45-60.\n\nLambert compared a 25-cent discount for reusable cups with a 25-cent charge on disposable cups at one university café and found that the charge raised reusable cup use to 17% of sales, while the discount raised it only to 6%. As a peer-reviewed study that tests both policies in the same place, it is my strongest evidence, though it comes from a single café. I will use it as the central evidence that charges work better than discounts.\n\nGreen Campus Network. (2021, May 3). *Ten ways to cut cup waste*. https://greencampus.org/cups\n\nThis student group's article lists tips for cafés, such as displaying reusable cups at the till. It offers practical ideas but no evidence that they work, and the group campaigns for change. I will use it to show what campaigners recommend and then compare those ideas with the research.",
+  },
+  {
+    task: "Write two entries of an annotated bibliography in MLA style for a paper on music and studying. For each source, give the works-cited entry, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Helen Vance. 2018. "Reading with Lyrics: An Experiment on Adult Comprehension." Applied Cognitive Studies, volume 22, issue 3, pages 310-322. An experiment with 150 adults.\nSource 2: Farid Iqbal. 2020. "Study Habits and Music: A Survey of Secondary Students." Journal of Learning and Behavior, volume 15, issue 4, pages 201-214. A survey of 600 students about how they study.',
+    model:
+      'Vance, Helen. "Reading with Lyrics: An Experiment on Adult Comprehension." *Applied Cognitive Studies*, vol. 22, no. 3, 2018, pp. 310-22.\n\nVance randomly assigned 150 adults to read in silence, with instrumental music or with songs, and found that lyrics lowered comprehension by 12% while instrumental music made no difference. The random assignment makes the result convincing, but the participants were adults hearing unfamiliar songs. I will use it as the main evidence that lyrics interfere with reading, and note that students may differ.\n\nIqbal, Farid. "Study Habits and Music: A Survey of Secondary Students." *Journal of Learning and Behavior*, vol. 15, no. 4, 2020, pp. 201-14.\n\nIqbal surveyed 600 students and found that 70% studied with music, mostly songs with lyrics, and believed it helped them focus. The survey is large but records beliefs, not performance. I will use it in my introduction to show how common the habit is and why the question matters to students.',
+  },
+  {
+    task: "Write two entries of an annotated bibliography in APA style for a paper on outdoor breaks in primary school. For each source, give the reference, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Holm, Erika. 2017. "Play First, Learn Second: Outdoor Breaks in 20 Schools." Child Development and Schooling, volume 25, issue 3, pages 145-160. A comparison of classes with and without breaks before lessons.\nSource 2: Byers, Linda. 2019. "Shrinking Breaks: A Survey of Teachers." Primary Education Today, volume 13, issue 1, pages 20-34. A survey of 500 teachers about breaks.',
+    model:
+      "Holm, E. (2017). Play first, learn second: Outdoor breaks in 20 schools. *Child Development and Schooling, 25*(3), 145-160.\n\nHolm compared classes that had a 15-minute outdoor break before lessons with classes that did not, in 20 primary schools, and found that classes with a break were rated more attentive in 17 of them. The study is broad and peer reviewed, but its observers knew which classes had had a break. I will use it as my main evidence that breaks help attention, while noting that it does not separate being outdoors from having a break.\n\nByers, L. (2019). Shrinking breaks: A survey of teachers. *Primary Education Today, 13*(1), 20-34.\n\nByers surveyed 500 teachers and found that most believed breaks improved behavior, even though their schools had shortened breaks. It records opinions rather than effects, but it shows the gap between teachers' views and school policy. I will use it to explain why the question is urgent.",
+  },
+  {
+    task: "Write two entries of an annotated bibliography in MLA style for a paper on free entry to museums. For each source, give the works-cited entry, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: James Carver. 2016. "Opening the Doors: Visits after Free Entry." Museum Studies Quarterly, volume 30, issue 2, pages 101-118. A study of visits to eight museums over ten years.\nSource 2: Nomvula Mbeki. 2019. "Who Comes When It Is Free? Museum Audiences and Income." Cultural Policy Review, volume 12, issue 1, pages 55-70. A study of visitors\' backgrounds before and after free entry.',
+    model:
+      'Carver, James. "Opening the Doors: Visits after Free Entry." *Museum Studies Quarterly*, vol. 30, no. 2, 2016, pp. 101-18.\n\nCarver compared visits to eight national museums over five years before and five years after they dropped their fees and found that visits rose by about 50%. The long period makes the result persuasive, but the study counts visits, not visitors, so it cannot say who came. I will use it to establish that free entry raises visits overall.\n\nMbeki, Nomvula. "Who Comes When It Is Free? Museum Audiences and Income." *Cultural Policy Review*, vol. 12, no. 1, 2019, pp. 55-70.\n\nMbeki found that most visits after free entry came from people who had visited before, and that the share from low-income areas barely changed. Because it looks at who visits, it answers the question Carver leaves open, though it studied national museums rather than city ones. I will use it as the main challenge to the claim that free entry widens access.',
+  },
+  {
+    task: "Write two entries of an annotated bibliography in APA style for a paper on bumblebees and roadside verges. For each source, give the reference, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Grady, Patrick. 2018. "Flowers by the Road: Bumblebees on Sown Verges." Ecology of Farmland and Roads, volume 9, issue 1, pages 23-38. Counts of bumblebees on 60 verges over two summers.\nSource 2: Fontaine, Claire. 2020. "Pollinators and Traffic: Deaths on Roadside Verges." Journal of Insect Conservation Studies, volume 14, issue 2, pages 77-90. A study of bees killed by traffic near roads.',
+    model:
+      "Grady, P. (2018). Flowers by the road: Bumblebees on sown verges. *Ecology of Farmland and Roads, 9*(1), 23-38.\n\nGrady counted bumblebees on 30 verges sown with wildflowers and 30 mown verges over two summers in one county and found about three times as many bees on the sown verges. The careful matching of verges makes the comparison convincing, though it covers one county and ignores traffic. I will use it as the main evidence that wildflower verges attract bees.\n\nFontaine, C. (2020). Pollinators and traffic: Deaths on roadside verges. *Journal of Insect Conservation Studies, 14*(2), 77-90.\n\nFontaine found that bees feeding near busy roads were sometimes killed by traffic, and warns that verges may draw bees into danger. The study is peer reviewed and raises a cost that Grady does not measure, though it does not compare deaths with the number of bees a verge supports. I will use it to present the strongest objection to sowing verges and to explain why my study counts dead bees.",
+  },
+  {
+    task: "Write two entries of an annotated bibliography in MLA style for a paper on phones in the classroom. For each source, give the works-cited entry, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Sipho Dube. 2020. "The Mere Presence of a Phone and Memory." Journal of Cognitive Psychology Today, volume 32, issue 4, pages 412-425. An experiment with 120 university students.\nSource 2: Anna Kessler. 2022. "A Ban without Effect? Phones in National Classrooms." Comparative Education Research, volume 19, issue 2, pages 98-113. A study of test scores after a national ban on phones in schools.',
+    model:
+      'Dube, Sipho. "The Mere Presence of a Phone and Memory." *Journal of Cognitive Psychology Today*, vol. 32, no. 4, 2020, pp. 412-25.\n\nDube found that students remembered most when their switched-off phones were in another room and least when they lay on the desk. Because the phones were off, the study shows that a phone can distract simply by being visible, though a laboratory task is not a school day. I will use it to explain why I test where phones are kept rather than whether they are banned.\n\nKessler, Anna. "A Ban without Effect? Phones in National Classrooms." *Comparative Education Research*, vol. 19, no. 2, 2022, pp. 98-113.\n\nKessler found that a national ban on phones in schools had no measurable effect on test scores, and explains that phones were already rarely used in class. The study is large and peer reviewed, and its explanation is plausible but not tested directly. I will use it to show that bans do not always help and to argue that the effect depends on how phones were used before.',
+  },
+  {
+    task: "Write two entries of an annotated bibliography in APA style for a paper on cholera in a nineteenth-century town. For each source, give the reference, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      'Source 1: Whitmore, George. 1998. "The Parish and the Plague Years." Regional History Studies, volume 10, issue 2, pages 75-92. A study of the parish burial register from 1830 to 1870.\nSource 2: Pell, Robert. 2005. "Bad Air and Good Trade: A Newspaper and the Epidemic of 1849." Local History Review, volume 22, issue 1, pages 44-58. A study of how the local newspaper reported the outbreak.',
+    model:
+      "Whitmore, G. (1998). The parish and the plague years. *Regional History Studies, 10*(2), 75-92.\n\nWhitmore compared monthly burials in the parish register from 1830 to 1870 and found that in August and September 1849 burials rose to three times the usual number, the highest of the period. Its long view shows how exceptional 1849 was, though the register rarely gives causes of death. I will use it to establish the scale of the outbreak and as the source of my burial figures.\n\nPell, R. (2005). Bad air and good trade: A newspaper and the epidemic of 1849. *Local History Review, 22*(1), 44-58.\n\nPell shows that the local newspaper blamed the outbreak on bad air from the marshes and reported few deaths, possibly to protect the market's trade. The argument about motive is reasonable but rests on indirect evidence. I will use it to show what people at the time were told and to contrast the newspaper with the register.",
+  },
+  {
+    task: "Write two entries of an annotated bibliography in MLA style for a paper on reading programs with dogs. For each source, give the works-cited entry, then a short annotation that summarizes it, evaluates it and says how you will use it.",
+    source:
+      "Source 1: Julia Becker and Amina Yusuf. 2022. \"Paws for Reading: A Trial in 300 Pupils.\" Journal of Reading Research in Schools, volume 45, issue 2, pages 180-197. A randomized trial in 15 schools.\nSource 2: Pilar Navarro. 2020. \"'It Doesn't Laugh': Children's Views of Reading to Dogs.\" Childhood and Literacy, volume 8, issue 4, pages 300-311. Interviews with children in a reading program.",
+    model:
+      "Becker, Julia, and Amina Yusuf. \"Paws for Reading: A Trial in 300 Pupils.\" *Journal of Reading Research in Schools*, vol. 45, no. 2, 2022, pp. 180-97.\n\nBecker and Yusuf randomly assigned 300 pupils to read to dogs for a term or continue ordinary lessons, and found no difference in reading scores but better attitudes to reading among those who read to dogs. As a large randomized trial, it is the strongest study available, though it lasted only one term. I will use it as my main evidence that the programs affect feelings more than skills.\n\nNavarro, Pilar. \"'It Doesn't Laugh': Children's Views of Reading to Dogs.\" *Childhood and Literacy*, vol. 8, no. 4, 2020, pp. 300-11.\n\nNavarro interviewed children in a reading program, who said they felt less nervous reading to a dog because it does not laugh at mistakes. The interviews give vivid insight into children's feelings but measure nothing over time. I will use it to explain why reading to dogs may build confidence.",
+  },
 ];
 
 /** paraphraseBank asks for a passage restated faithfully in new words and structure, with its citation. */
@@ -340,5 +503,61 @@ export const paraphraseBank: readonly WritingItem[] = [
       '"The rise in attendance was concentrated among students from low-income families, for whom the breakfast may have been the most reliable meal of the morning." (Petrov 821)',
     model:
       "Students from poorer families accounted for most of the increase in attendance. Petrov suggests that for these children, the free breakfast may have been the one meal they could count on before school (821).",
+  },
+
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an APA in-text citation.",
+    source:
+      '"Customers who would not cross the street to save twenty-five cents changed their habits at once when the same twenty-five cents was added to their bill." (Lambert, 2019, p. 52)',
+    model:
+      "Adding a quarter to customers' bills changed their behavior immediately, even though the chance to save the same amount had not been enough to make them go to any trouble (Lambert, 2019, p. 52).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an MLA in-text citation.",
+    source:
+      '"Instrumental music seemed to settle into the background, but a sung word, however familiar, pulled the reader\'s attention away from the sentence on the page." (Vance 316)',
+    model:
+      "According to Vance, readers could ignore music without words, but whenever they heard words being sung, even ones they knew well, those words drew their attention from what they were reading (316).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an APA in-text citation.",
+    source:
+      '"The children who had run, climbed and shouted for fifteen minutes returned to their desks noticeably quieter and more ready to listen than those who had remained indoors." (Holm, 2017, p. 151)',
+    model:
+      "Holm (2017) observed that pupils who had spent a quarter of an hour playing energetically outside came back to class calmer and more prepared to pay attention than pupils who had stayed inside (p. 151).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an MLA in-text citation.",
+    source: '"The doors opened wider, but those who walked through them were, for the most part, the same people as before." (Mbeki 63)',
+    model:
+      "Free entry increased the number of visits, Mbeki argues, yet most of the people now coming through the doors were the same visitors who had already come when the museums still charged for entry (63).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an APA in-text citation.",
+    source:
+      '"A strip of wildflowers beside a busy road may feed a bee in the morning and kill it in the afternoon." (Fontaine, 2020, p. 84)',
+    model:
+      "Fontaine (2020) warns that the same flowers planted along a road with heavy traffic can give a bee the food it needs early in the day and then lead to its death only a few hours later (p. 84).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an MLA in-text citation.",
+    source:
+      '"Even when it was switched off and lying face down, the phone appeared to occupy a small part of the student\'s mind." (Dube 419)',
+    model:
+      "Dube found that a phone could still take up a small share of a student's attention while they worked, even if it had been turned off and placed on the desk with its screen hidden (419).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an APA in-text citation.",
+    source:
+      '"The newspaper spoke of foul vapors from the marshes, while the burial register, week after week, recorded the deaths it chose not to print." (Pell, 2005, p. 49)',
+    model:
+      "While the newspaper blamed unpleasant air rising from the marshes, the parish register kept a weekly record of the deaths that the paper decided to leave out (Pell, 2005, p. 49).",
+  },
+  {
+    task: "Paraphrase this passage: keep all its meaning, change both its words and its sentence structure, and end with an MLA in-text citation.",
+    source:
+      '"Pupils who read to the dogs did not read better by the end of term, but they were far more likely to say that they enjoyed it." (Becker and Yusuf 191)',
+    model:
+      "At the end of the term, the children who had read aloud to dogs had not improved their reading, but many more of them reported liking it (Becker and Yusuf 191).",
   },
 ];

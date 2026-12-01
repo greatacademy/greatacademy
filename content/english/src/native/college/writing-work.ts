@@ -89,6 +89,63 @@ export const emailBank: readonly WritingItem[] = [
     model:
       "Subject: Request for a letter of recommendation for a summer internship\n\nDear Professor Grant,\n\nI took your course in economics last spring and enjoyed it very much, especially the research project on local housing prices. I am now applying for a summer internship at the Institute for Policy Research, and I wondered whether you would be willing to write a letter of recommendation for me.\n\nThe deadline is 1 March. I have attached the internship description, my résumé and the project I wrote for your course, in case they are useful.\n\nI understand that you are busy, and I would be grateful for your help either way.\n\nBest regards,\nLiam Chen",
   },
+
+  {
+    task: "Write an email to a supplier asking about a late delivery. Give a subject line, give the order details, explain why the delay matters, and ask for a firm delivery date.",
+    source:
+      "You are Omar Haidari at Hillside Bakery. Order 4471 of 200 kg of flour was due on Monday and has not arrived. You have enough flour for three more days. The supplier's contact is Ms. Grace Pullman.",
+    model:
+      "Subject: Order 4471 overdue: please confirm a delivery date\n\nDear Ms. Pullman,\n\nI am writing about our order 4471 for 200 kg of flour, which was due to arrive on Monday but has not yet been delivered.\n\nWe have enough flour for only three more days of baking, so if the order does not reach us by Thursday, we will have to reduce what we bake and may let down our customers.\n\nCould you please let me know today when the flour will arrive? If you cannot deliver by Thursday, please tell me so that I can make other arrangements.\n\nThank you for your help.\n\nKind regards,\nOmar Haidari\nHillside Bakery",
+  },
+  {
+    task: "Write an email to your team announcing that a meeting has moved. Give a subject line, give the new time and place, explain the change briefly, and say what people should do if they cannot attend.",
+    source:
+      "You lead the design team. Thursday's planning meeting at 10 a.m. in Room 3 moves to Friday at 2 p.m. in Room 5, because the client presentation was moved to Thursday morning. Anyone who cannot attend should send you their updates by Friday at noon.",
+    model:
+      "Subject: Planning meeting moved to Friday at 2 p.m., Room 5\n\nHello everyone,\n\nThis week's planning meeting will now take place on Friday at 2 p.m. in Room 5, instead of Thursday at 10 a.m. in Room 3.\n\nWe have had to move it because the client presentation has been rescheduled for Thursday morning, and several of us need to be there.\n\nIf you cannot come on Friday, please send me a short update on your work by noon that day so that I can share it with the group.\n\nThank you, and sorry for the change.\n\nBest wishes,\nNadia",
+  },
+  {
+    task: "Write an email thanking a colleague for their help. Give a subject line, say exactly what they did, explain the difference it made, and offer to return the favor.",
+    source:
+      "Your colleague Tomás stayed late on Tuesday to help you fix the formulas in the budget spreadsheet before it went to the directors. The directors approved the budget without questions. You are good at preparing presentations.",
+    model:
+      "Subject: Thank you for your help with the budget\n\nHi Tomás,\n\nI wanted to thank you properly for staying late on Tuesday to help me fix the formulas in the budget spreadsheet. I had been stuck on them for hours, and you found the problem in minutes.\n\nThanks to you, the budget went to the directors on time and without errors, and they approved it without a single question. I could not have managed it alone.\n\nIf you ever need help preparing a presentation, please let me know. I would be glad to return the favor.\n\nWith thanks,\nHelen",
+  },
+  {
+    task: "Write an email asking a landlord to make a repair. Give a subject line, describe the problem and when it began, explain why it is urgent, and propose times when the repair could be made.",
+    source:
+      "You rent flat 4B at 12 Mill Road. The heating has not worked since Saturday, and nights are below freezing. You have a young child. You are at home every morning this week until 11 a.m. The landlord is Mr. Ashby.",
+    model:
+      "Subject: Urgent repair needed: no heating in flat 4B\n\nDear Mr. Ashby,\n\nI am writing to report that the heating in flat 4B at 12 Mill Road has not worked since Saturday. I have checked the thermostat and the switches, but the radiators stay cold.\n\nThis is urgent because temperatures at night are now below freezing, and I live in the flat with a young child.\n\nI am at home every morning this week until 11 a.m., so a repair person could come at any time before then. Please let me know as soon as possible when someone can visit.\n\nThank you,\nSara Nyberg",
+  },
+  {
+    task: "Write an email to a professor explaining that you will miss a class. Give a subject line, give the reason briefly, say how you will catch up, and ask about anything you need to do.",
+    source:
+      "You will miss Professor Delgado's Tuesday seminar on European history because you have a hospital appointment that cannot be moved. You will read the assigned chapter and get notes from a classmate. You are not sure whether the short response paper is due that day.",
+    model:
+      "Subject: Absence from Tuesday's seminar\n\nDear Professor Delgado,\n\nI am writing to let you know that I will not be able to attend Tuesday's seminar on European history, because I have a hospital appointment that cannot be moved.\n\nI will read the assigned chapter before the next class and ask a classmate to share their notes with me, so that I can follow the discussion when I return.\n\nCould you tell me whether the short response paper is due on Tuesday? If it is, I will submit it by email before the seminar begins.\n\nThank you for your understanding.\n\nBest regards,\nLiam Park",
+  },
+  {
+    task: "Write an email to a new client welcoming them and explaining the next steps. Give a subject line, thank them for choosing your firm, list what will happen next, and say how to reach you.",
+    source:
+      "You are Maya Fernandes, an account manager at Clearview Accounting. Riverside Florists has just signed up. Next steps: you will call on Monday to set up their accounts; they should send last year's records by the 15th; their first report will arrive at the end of the month. Your phone number is 555-0142.",
+    model:
+      "Subject: Welcome to Clearview Accounting\n\nDear Riverside Florists team,\n\nThank you for choosing Clearview Accounting. I will be your account manager, and I look forward to working with you.\n\nHere is what will happen next:\n\n- On Monday, I will call you to set up your accounts with us.\n- By the 15th, please send us last year's financial records.\n- At the end of the month, you will receive your first report.\n\nIf you have any questions in the meantime, you can reach me at 555-0142 or by replying to this email.\n\nBest regards,\nMaya Fernandes\nAccount Manager, Clearview Accounting",
+  },
+  {
+    task: "Write an email asking your manager for a day off. Give a subject line, give the date and reason, explain how your work will be covered, and ask for approval.",
+    source:
+      "You would like Friday, 9 May, off to attend your sister's graduation. Your report is due on the 12th, and you will finish it by the 8th. Your colleague Ben has agreed to answer your phone calls. Your manager is Mr. Kaur.",
+    model:
+      "Subject: Request for a day off on Friday, 9 May\n\nDear Mr. Kaur,\n\nI would like to ask for a day off on Friday, 9 May, so that I can attend my sister's graduation.\n\nI have planned my work so that nothing will be delayed. My report is due on the 12th, and I will finish it by Thursday, the 8th. Ben has also agreed to answer my phone calls while I am away.\n\nPlease let me know whether you can approve this request. If that day is difficult for the team, I would be happy to discuss other arrangements.\n\nThank you,\nRosa Mendes",
+  },
+  {
+    task: "Write an email giving a colleague difficult news about their proposal. Give a subject line, state the decision clearly, give the reasons, and suggest a way forward.",
+    source:
+      "You chair the events committee. Your colleague Ahmed proposed a staff trip to the coast. The committee decided not to fund it this year, because the budget is already committed and only 30% of staff said they would go. The committee would consider a smaller local event in spring.",
+    model:
+      "Subject: Your proposal for a staff trip\n\nDear Ahmed,\n\nThank you for your proposal for a staff trip to the coast. I am sorry to tell you that the committee has decided not to fund it this year.\n\nThere were two reasons. First, the events budget for this year is already committed. Second, only 30% of staff said they would take part, which made it hard to justify the cost.\n\nThe committee liked the idea of bringing staff together, however, and would welcome a proposal for a smaller local event in the spring. I would be glad to help you plan it if you are interested.\n\nBest wishes,\nIrene Walsh",
+  },
 ];
 
 /** memoBank asks for a memo with its heading, a purpose stated at once, organized content and the action it asks for. */
@@ -177,6 +234,63 @@ export const memoBank: readonly WritingItem[] = [
     model:
       "To: Neighborhood clean-up volunteers\nFrom: Lucy Adams, Organizer\nDate: 1 April\nSubject: Plan for the clean-up on Saturday, 18 April\n\nThank you for volunteering for our neighborhood clean-up on Saturday, 18 April, from 9 a.m. to 1 p.m.\n\nWe will meet at the park gate at 9 a.m., where I will divide everyone into three groups:\n\n- Group 1 will clean the river path.\n- Group 2 will clean the park.\n- Group 3 will clean the market square.\n\nWe will provide gloves, bags and water; please wear sturdy shoes and clothes that can get dirty. We will finish together at the park gate at 1 p.m.\n\nPlease confirm that you are coming by replying to this memo by 15 April, so that we have enough supplies.",
   },
+
+  {
+    task: "Write a memo to all staff announcing a fire drill. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the safety officer, Daniel Brooks. A fire drill will take place on Wednesday, 6 November, at 10:30 a.m. Everyone must leave the building by the nearest exit and gather in the car park. Staff must not use the lifts. The drill should take about fifteen minutes.",
+    model:
+      "To: All staff\nFrom: Daniel Brooks, Safety Officer\nDate: 30 October\nSubject: Fire drill on Wednesday, 6 November, at 10:30 a.m.\n\nWe will hold a fire drill on Wednesday, 6 November, at 10:30 a.m. Please read the steps below so that you know what to do.\n\nWhen the alarm sounds:\n\n- Stop what you are doing and leave the building by the nearest exit.\n- Do not use the lifts.\n- Go to the meeting point in the car park and wait until you are told you may return.\n\nThe drill should take about fifteen minutes. Please plan your meetings and calls around it, and help any visitors with you to leave the building.\n\nThank you for your cooperation. Questions can be sent to me directly.",
+  },
+  {
+    task: "Write a memo to your manager reporting the progress of a project. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From Leila Ahmadi, project lead. The new booking website is 70% complete. The design and payment system are finished. Testing has found problems with the mobile version, which will take two extra weeks. The new launch date would be 15 May instead of 1 May. You need the manager to approve the new date.",
+    model:
+      "To: Jonas Weber, Operations Manager\nFrom: Leila Ahmadi, Project Lead\nDate: 10 April\nSubject: Booking website progress and a request to move the launch to 15 May\n\nThis memo reports progress on the new booking website and asks you to approve a new launch date of 15 May.\n\nThe project is about 70% complete. The design and the payment system are finished and working well.\n\nTesting, however, has found problems with the mobile version of the site, which many of our customers use. Fixing them properly will take two extra weeks, which would move the launch from 1 May to 15 May.\n\nI recommend that we take the extra time rather than launch a site that does not work on phones. Please let me know by Friday whether you approve the new date.",
+  },
+  {
+    task: "Write a memo to all staff about a change in the expenses procedure. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the finance manager, Rachel Okonkwo. From 1 July, expense claims must be submitted online through the finance portal, not on paper forms. Receipts must be photographed and attached. Claims will be paid within ten days instead of thirty. Training sessions will be held on 24 and 26 June.",
+    model:
+      "To: All staff\nFrom: Rachel Okonkwo, Finance Manager\nDate: 10 June\nSubject: Expense claims move online from 1 July\n\nFrom 1 July, all expense claims must be submitted online through the finance portal. We will no longer accept paper forms.\n\nWhat changes:\n\n- Submit each claim through the portal instead of on paper.\n- Photograph your receipts and attach them to the claim.\n- Claims will be paid within ten days, instead of the current thirty.\n\nTo help you get started, we will run short training sessions on 24 and 26 June. Please sign up for one of them through the staff calendar.\n\nPlease submit any paper claims you still have before 30 June. Questions can be sent to the finance office.",
+  },
+  {
+    task: "Write a memo to the head of your department proposing a mentoring scheme for new staff. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From Carlos Rivera, senior engineer. Five of the twelve engineers who joined last year have left. In exit interviews, most said they felt unsupported. You propose pairing each new engineer with an experienced one for their first six months, with one hour a week together. You ask to discuss it at the next team meeting.",
+    model:
+      "To: Dr. Hannah Lowe, Head of Engineering\nFrom: Carlos Rivera, Senior Engineer\nDate: 3 March\nSubject: Proposal for a mentoring scheme for new engineers\n\nI propose that we pair each new engineer with an experienced colleague for their first six months.\n\nThe problem: five of the twelve engineers who joined us last year have already left. In their exit interviews, most said they had felt unsupported in their first months.\n\nThe proposal: each new engineer would meet an experienced mentor for one hour a week to discuss their work and any difficulties. This would cost about one hour a week of each mentor's time, far less than the cost of hiring replacements.\n\nI would like to discuss this idea at the next team meeting. Could you add it to the agenda?",
+  },
+  {
+    task: "Write a memo to all residents of a student hall about noise complaints. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the hall manager, Mr. Ian Foster. There have been eleven complaints about noise after midnight in the past month. Quiet hours are 11 p.m. to 7 a.m. during exam period, starting 1 May. Residents who break the rule twice may lose their place in the hall.",
+    model:
+      "To: All residents\nFrom: Ian Foster, Hall Manager\nDate: 25 April\nSubject: Quiet hours during the exam period\n\nDuring the exam period, which begins on 1 May, quiet hours in the hall will run from 11 p.m. to 7 a.m. every night.\n\nIn the past month, we have received eleven complaints about noise after midnight. Many residents need to sleep and study at this time of year, and noise late at night makes that very difficult.\n\nDuring quiet hours, please:\n\n- keep music and conversations at a level that cannot be heard outside your room;\n- avoid gatherings in corridors and kitchens.\n\nResidents who break this rule twice may lose their place in the hall. Thank you for helping everyone get through exams.",
+  },
+  {
+    task: "Write a memo to the managers of a company summarizing the results of a customer survey. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the customer insights team, Yuki Tanaka. 1,200 customers answered. 81% were satisfied with the product. 58% were satisfied with delivery times; the most common complaint was late delivery. 45% had contacted customer service, and 70% of those were satisfied. You recommend reviewing the delivery contract.",
+    model:
+      "To: All managers\nFrom: Yuki Tanaka, Customer Insights\nDate: 18 September\nSubject: Customer survey results and a recommendation on delivery\n\nThis memo summarizes our customer survey, which 1,200 customers answered, and recommends that we review our delivery contract.\n\nMain findings:\n\n- Product: 81% of customers were satisfied with the product itself.\n- Delivery: only 58% were satisfied with delivery times, and late delivery was the most common complaint.\n- Customer service: 45% of customers had contacted us, and 70% of them were satisfied.\n\nCustomers clearly like what we sell but are let down by how long it takes to arrive. I recommend that we review our contract with the delivery company before it renews in December. Please send me your comments by 30 September.",
+  },
+  {
+    task: "Write a memo to volunteers at a food bank about a new schedule. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the volunteer coordinator, Grace Mwangi. Because demand has grown, the food bank will open on Saturdays from 9 a.m. to 1 p.m. as well as on weekdays, starting 4 October. Eight volunteers are needed each Saturday. Volunteers should sign up on the sheet by the door by 27 September.",
+    model:
+      "To: All volunteers\nFrom: Grace Mwangi, Volunteer Coordinator\nDate: 15 September\nSubject: Saturday opening from 4 October: volunteers needed\n\nFrom 4 October, the food bank will open on Saturdays from 9 a.m. to 1 p.m., as well as on weekdays.\n\nWe are adding Saturday hours because demand has grown, and many of the families we serve work during the week and cannot reach us on weekdays.\n\nTo run each Saturday session safely, we need eight volunteers. If you can help, even once a month, please add your name to the sign-up sheet by the door by 27 September.\n\nThank you for everything you already do. Your time makes a real difference to the families who rely on us.",
+  },
+  {
+    task: "Write a memo to all staff explaining the results of an energy audit. Use the heading To, From, Date and Subject; state the purpose at once; organize the content clearly; and say what action you need.",
+    source:
+      "From the facilities manager, Peter Lindgren. An energy audit found that the building uses 30% more electricity than similar offices. The main causes are lights left on at night and computers left on over weekends. Switching them off would save about 15,000 a year. Staff should switch off lights and computers when they leave.",
+    model:
+      "To: All staff\nFrom: Peter Lindgren, Facilities Manager\nDate: 2 February\nSubject: Energy audit results: please switch off lights and computers\n\nA recent energy audit found that our building uses 30% more electricity than similar offices. I am writing to explain why and to ask for your help.\n\nThe audit found two main causes:\n\n- lights left on overnight in offices and meeting rooms;\n- computers left on over weekends.\n\nSwitching these off would save about 15,000 a year, money that could be spent on things that matter to us, and it would reduce our impact on the environment.\n\nFrom now on, please switch off the lights and your computer when you leave at the end of each day. Thank you for your help.",
+  },
 ];
 
 /** coverLetterBank asks for a cover letter that names the position, matches experience to its requirements, and closes with a request. */
@@ -264,5 +378,62 @@ export const coverLetterBank: readonly WritingItem[] = [
       "Job posting: Volunteer Coordinator at Harbor Animal Shelter. Requirements: experience organizing people; good record keeping; love of animals. Your experience: you organized volunteers for a school charity event; you kept the membership records of your sports club for two years; you have fostered three dogs.",
     model:
       "Dear Shelter Director,\n\nI would like to apply for the position of Volunteer Coordinator at Harbor Animal Shelter. I have fostered three dogs over the past two years, and I would love to help the shelter find and support the volunteers it depends on.\n\nYour posting asks for experience organizing people. Last spring, I organized forty volunteers for my school's charity fun run, assigning roles, preparing a schedule and briefing everyone on the day. The event ran smoothly and raised more than any previous year.\n\nYou also need good record keeping. For two years I kept the membership records of my sports club, tracking more than 150 members, their payments and their contact details. I moved the records from paper to a spreadsheet, which made it much easier for the club to contact members and follow up on fees.\n\nI would be delighted to discuss how I could help the shelter. Thank you for considering my application.\n\nSincerely,\nLaura Kim",
+  },
+
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Laboratory Technician at Meadow Hill Water Testing. Requirements: careful, accurate record keeping; experience with laboratory equipment; ability to work to deadlines. Your experience: a chemistry degree; a summer placement in a university laboratory, where you ran 300 water samples; you kept the lab's sample log for three months without errors.",
+    model:
+      "Dear Hiring Manager,\n\nI am writing to apply for the position of Laboratory Technician at Meadow Hill Water Testing, which I saw advertised on your website. I have recently completed a degree in chemistry and would welcome the chance to apply my training to work that protects public health.\n\nYour posting asks for experience with laboratory equipment. During a summer placement in a university laboratory, I prepared and tested about 300 water samples, using spectrometers and pH meters every day. I learned to follow procedures exactly and to check my results before reporting them.\n\nYou also need someone who keeps careful, accurate records. For three months of that placement, I was responsible for the laboratory's sample log, recording the source, date and results of every sample. In that time, the log was audited twice and no errors were found.\n\nI would be glad to discuss how I could contribute to your team. Thank you for considering my application; I look forward to the opportunity of an interview.\n\nSincerely,\nAnita Rao",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Museum Guide at the Harbor History Museum. Requirements: confidence speaking to groups; interest in local history; ability to adapt to different audiences, including children. Your experience: a history degree; you led tours of your university campus for two years; you volunteered at a children's summer reading program.",
+    model:
+      "Dear Ms. Grant,\n\nI am writing to apply for the position of Museum Guide at the Harbor History Museum. As a history graduate who grew up in this city, I would love the chance to share its story with visitors.\n\nYour posting asks for confidence speaking to groups. For two years, I led tours of my university campus for visiting students and their families, often to groups of thirty or more. I learned to speak clearly, to keep a group together, and to answer unexpected questions calmly.\n\nYou also seek someone who can adapt to different audiences, including children. As a volunteer in a children's summer reading program, I worked with readers aged six to ten, and I learned that young people stay interested when they can ask questions and handle objects. I would bring the same approach to school groups at the museum.\n\nI would welcome the opportunity to discuss the role with you. Thank you for your time and consideration.\n\nYours sincerely,\nSamuel Oduya",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Office Assistant at Crestline Architects. Requirements: excellent organization; confident use of spreadsheets and email; a friendly manner with clients. Your experience: one year as a receptionist at a dental clinic, where you managed appointments for four dentists; you created a spreadsheet that tracked patient reminders.",
+    model:
+      "Dear Hiring Committee,\n\nI am writing to apply for the position of Office Assistant at Crestline Architects. I am an organized and friendly administrator, and I would enjoy supporting a creative team.\n\nYour posting asks for excellent organization. For the past year, I have worked as a receptionist at a busy dental clinic, where I manage the appointments of four dentists. Each day I schedule about sixty patients, handle changes and cancellations, and make sure that each dentist's day runs smoothly.\n\nYou also require confident use of spreadsheets and email. At the clinic, I noticed that reminders to patients were often forgotten, so I created a spreadsheet that tracks every appointment and shows which patients need a reminder each day. Since we began using it, missed appointments have fallen noticeably.\n\nI am also used to welcoming visitors. Patients at the clinic are often nervous, and I make a point of greeting each one by name and explaining any wait, a habit I would bring to your clients.\n\nI would be pleased to tell you more about my experience in an interview. Thank you for considering my application.\n\nSincerely,\nPriya Sandhu",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Youth Sports Coach at Eastside Community Center. Requirements: experience coaching or teaching young people; a first aid certificate; good communication with parents. Your experience: you played basketball at university; you coached an under-12 team for two seasons; you hold a current first aid certificate; you sent weekly updates to parents.",
+    model:
+      "Dear Mr. Lowell,\n\nI am writing to apply for the position of Youth Sports Coach at Eastside Community Center. Basketball has been a large part of my life, and I would love to help young people enjoy sport as much as I do.\n\nYour posting asks for experience coaching young people. For two seasons, I coached an under-12 basketball team of fourteen players. I planned weekly practices that built skills step by step, and I made sure every player had time on the court, whatever their ability. In our second season, the team reached the league semi-finals.\n\nYou also need good communication with parents. Each week, I sent parents a short update on what we had practiced, upcoming games and any changes to the schedule. Several parents told me that these updates helped them support their children at home. I also hold a current first aid certificate.\n\nI would welcome the chance to discuss the role in an interview. Thank you for your consideration.\n\nBest regards,\nDaniel Mbatha",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Editorial Assistant at Willow Lane Press, a publisher of children's books. Requirements: excellent written English; attention to detail; knowledge of children's books. Your experience: an English degree; you edited the student newspaper for a year; you worked in a bookshop's children's section for two summers.",
+    model:
+      "Dear Editorial Director,\n\nI am writing to apply for the position of Editorial Assistant at Willow Lane Press. I have admired your books since I was a child, and I would be delighted to help bring new ones to readers.\n\nYour posting asks for excellent written English and attention to detail. As editor of my university's student newspaper for a year, I checked every article before publication, correcting grammar, cutting long pieces to fit and checking facts with writers. The paper won a regional student journalism award during my year as editor.\n\nYou also seek knowledge of children's books. For two summers, I worked in the children's section of a busy bookshop, where I helped parents and teachers choose books for readers of every age. I learned which books children return to again and again, and why, and I organized weekly story readings for younger children.\n\nI would be glad to discuss how I could contribute to your editorial team. Thank you for considering my application.\n\nSincerely,\nElena Moretti",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Hotel Receptionist at the Seaview Hotel. Requirements: experience in customer service; ability to stay calm under pressure; a second language. Your experience: two years in a busy restaurant, where you handled bookings and complaints; you speak English and Spanish fluently.",
+    model:
+      "Dear Hiring Manager,\n\nI am writing to apply for the position of Hotel Receptionist at the Seaview Hotel. I enjoy helping people and would be proud to be the first person guests meet when they arrive.\n\nYour posting asks for experience in customer service and the ability to stay calm under pressure. For two years, I worked at a busy city restaurant, where I took bookings, greeted guests and handled complaints. On Saturday evenings we often served more than 200 guests, and when tables were delayed, I kept waiting customers informed and offered them drinks while they waited. I learned that a calm, honest explanation can turn an unhappy guest into a returning one.\n\nYou also seek a second language. I speak English and Spanish fluently, and at the restaurant I often helped Spanish-speaking visitors read the menu and make bookings. I would be glad to do the same for your guests.\n\nThank you for considering my application. I would welcome the chance to discuss the role in an interview.\n\nYours sincerely,\nLucía Ferrer",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Junior Graphic Designer at Northlight Agency. Requirements: skill with design software; a portfolio of work; ability to take feedback and meet deadlines. Your experience: a design diploma; you designed posters and a logo for a local theater; you designed the yearbook for your college, working with a team of six.",
+    model:
+      "Dear Ms. Avery,\n\nI am writing to apply for the position of Junior Graphic Designer at Northlight Agency. I have recently completed a diploma in graphic design, and I would be excited to bring my skills to your creative team.\n\nYour posting asks for skill with design software and a portfolio of work. My portfolio, linked below, includes a set of posters and a new logo that I designed for a local theater. The theater still uses the logo on its signs and tickets, and its manager told me that the posters helped sell out two of its shows.\n\nYou also seek someone who can take feedback and meet deadlines. As lead designer of my college's yearbook, I worked with a team of six to produce 120 pages in four months. I revised layouts many times in response to comments from editors and students, and we sent the book to the printer two days early.\n\nI would welcome the chance to show you more of my work in an interview. Thank you for your time.\n\nSincerely,\nJordan Ellis",
+  },
+  {
+    task: "Write a cover letter for this job. Name the position, show how your experience matches two of its requirements with specific examples, and close by asking for an interview.",
+    source:
+      "Job posting: Care Assistant at Rosewood Care Home. Requirements: patience and kindness with older people; reliability; willingness to work shifts. Your experience: you visited and helped care for your grandmother for three years; you volunteered at a day center for older people every Saturday for a year; you have never missed a shift at your part-time job.",
+    model:
+      "Dear Ms. Clarke,\n\nI am writing to apply for the position of Care Assistant at Rosewood Care Home. Caring for older people is work that I find deeply rewarding, and I would be honored to join your team.\n\nYour posting asks for patience and kindness with older people. For three years, I helped care for my grandmother, preparing her meals, helping her move around the house and keeping her company. For a year, I also volunteered every Saturday at a day center for older people, where I served lunch, led card games and simply listened to the people who came. I learned that small kindnesses matter a great deal.\n\nYou also need someone reliable and willing to work shifts. In my part-time job at a supermarket, I have worked early, late and weekend shifts for two years and have never missed one.\n\nI would be grateful for the opportunity to discuss the role in an interview. Thank you for considering my application.\n\nYours sincerely,\nAisha Rahman",
   },
 ];

@@ -88,6 +88,63 @@ export const clarityBank: readonly WritingItem[] = [
     model:
       "When the factory closed, it hurt the town badly: in nearly a third of households, someone lost a job. The town council has tried to attract new businesses, but it has not yet achieved much.",
   },
+
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "The provision of feedback on drafts by the instructor within two days of submission is an expectation of the department. A failure to meet this standard has been noted in a number of courses, and an investigation of the reasons for the delay is being undertaken by the dean.",
+    model:
+      "The department expects instructors to give students feedback on their drafts within two days of submission. In a number of courses, instructors have not met this standard, so the dean is now investigating why their feedback has been late.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "The completion of the bridge repairs by the contractor was delayed by the discovery of corrosion in the supports. An extension of the deadline was requested by the contractor, and approval of the request was given by the council after a consideration of the safety risks.",
+    model:
+      "The contractor finished the bridge repairs late because workers discovered corrosion in the supports. The contractor asked for more time, and the council, after considering the safety risks, agreed to extend the deadline.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "A decline in the number of members attending meetings was observed by the club's officers over the course of the year. The introduction of an online option for attendance was suggested by one officer, but concern was expressed by others about a loss of the club's social character.",
+    model:
+      "Over the year, the club's officers noticed that fewer members were coming to meetings. One officer suggested that members be allowed to attend online, but others worried that the club would lose its social character.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "The approval of the new housing development by the planning board took place in spite of the submission of more than three hundred objections by residents. Traffic congestion and the loss of green space were the main concerns cited in the objections.",
+    model:
+      "The planning board approved the new housing development even though residents had sent more than three hundred objections. In those objections, residents argued mainly that the development would congest traffic and destroy green space.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "Following the introduction of the four-day week at the company, an increase in productivity was reported by managers, while a reduction in sick days was recorded by the human resources office. A decision regarding the permanent adoption of the schedule will be made by the directors in June.",
+    model:
+      "After the company introduced a four-day week, managers reported that employees were more productive, and the human resources office recorded that they took fewer sick days. In June, the directors will decide whether to keep the schedule permanently.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "There has been a significant rise in the price of rent in the city center, and a movement of many young families to the suburbs has been the consequence. A loss of pupils has been experienced by several central schools as a result of this shift.",
+    model:
+      "Rents in the city center have risen sharply, so many young families have moved to the suburbs. Because these families have left, several central schools have lost pupils.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "An examination of the museum's records by a researcher led to the identification of a painting as a forgery. The removal of the painting from display was ordered by the director, and an inquiry into the circumstances of its purchase has been launched by the trustees.",
+    model:
+      "A researcher examined the museum's records and identified a painting as a forgery. The director ordered staff to take the painting off display, and the trustees have begun an inquiry into how the museum came to buy it.",
+  },
+  {
+    task: "Revise this paragraph for clarity. Keep all of its meaning, but make the people and groups the subjects of your sentences and their actions the verbs.",
+    source:
+      "Concern about the safety of children crossing the road outside the school was raised by parents at the meeting. In response, a commitment was made by the city to the installation of a crossing light and to the reduction of the speed limit before the start of the next school year.",
+    model:
+      "At the meeting, parents said they were worried that children crossing the road outside the school were in danger. In response, the city promised to install a crossing light and lower the speed limit before the next school year begins.",
+  },
 ];
 
 /** dataBank asks for a paragraph that reports a table or chart accurately and draws only the conclusion it supports. */
@@ -175,5 +232,62 @@ export const dataBank: readonly WritingItem[] = [
       "Reported burglaries in two towns, 2018 and 2022: Town A, 400 and 320; Town B, 90 and 81. Population: Town A, 80,000 in both years; Town B, 15,000 in 2018 and 18,000 in 2022.",
     model:
       "Reported burglaries fell in both towns between 2018 and 2022. In Town A, the number dropped from 400 to 320, a fall of 20%, while its population stayed at 80,000, so the rate fell from 5 to 4 burglaries per 1,000 people. In Town B, the number fell only from 90 to 81, but its population grew from 15,000 to 18,000, so its rate fell more steeply, from 6 to 4.5 per 1,000. Comparing raw numbers would suggest that Town B is far safer, but per person, the two towns now have similar rates. The data show fewer reported burglaries in both towns, though reports may not capture every crime.",
+  },
+
+  {
+    task: "Write a paragraph that reports what this table shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "Share of households that recycle food waste in four towns, 2016 and 2022: Town A, 12% and 41%; Town B, 18% and 44%; Town C, 15% and 19%; Town D, 10% and 38%. Towns A, B and D began collecting food waste from homes in 2018; Town C did not.",
+    model:
+      "Between 2016 and 2022, the share of households recycling food waste rose in all four towns, but by very different amounts. In Towns A, B and D, it roughly tripled or more, rising from 12% to 41%, from 18% to 44% and from 10% to 38%. Town C is the exception: its share rose only from 15% to 19%. Town C is also the only town that did not begin collecting food waste from homes in 2018. The data show that recycling rose far more where collection was introduced, which is consistent with collection encouraging recycling, but because the towns may differ in other ways, the figures alone cannot prove that collection caused the rise.",
+  },
+  {
+    task: "Write a paragraph that reports what this chart shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "A line chart of the number of visitors to a national park each year, 2014 to 2022, in thousands: 2014, 410; 2016, 450; 2018, 520; 2019, 560; 2020, 230; 2021, 480; 2022, 590. The park was closed for four months in 2020.",
+    model:
+      "The chart shows that visits to the national park grew steadily from 2014 to 2019, rising from 410,000 to 560,000, an increase of about 37%. The clear exception is 2020, when visits fell to 230,000, less than half the previous year's figure; the park was closed for four months that year. Visits recovered quickly, reaching 480,000 in 2021 and a new high of 590,000 in 2022. The data support the conclusion that demand for the park kept growing over the period and that the drop in 2020 was temporary, but they do not show why visitors returned in larger numbers afterward.",
+  },
+  {
+    task: "Write a paragraph that reports what this table shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "Percentage of students passing a first-year chemistry course, by attendance at optional review sessions: attended none, 58%; attended 1 to 3, 71%; attended 4 or more, 86%. Students who attended 4 or more sessions had higher grades in high school chemistry on average.",
+    model:
+      "The table shows that pass rates in first-year chemistry rose with attendance at optional review sessions. Only 58% of students who attended none passed, compared with 71% of those who attended one to three sessions and 86% of those who attended four or more. However, the students who attended most also had higher grades in high school chemistry on average, so they may have been stronger students from the start. The data therefore show that attendance and passing go together, but they cannot show how much of the difference the review sessions themselves made, since the students chose whether to attend.",
+  },
+  {
+    task: "Write a paragraph that reports what this table shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "Average weekly hours of paid work by students during the academic year, by year of study, at one university: first year, 6 hours; second year, 9; third year, 12; fourth year, 11. Among fourth-year students, 30% worked no paid hours at all, compared with 52% of first-year students.",
+    model:
+      "At this university, students work more paid hours as they move through their studies, rising from an average of 6 hours a week in the first year to 12 in the third. The pattern levels off in the fourth year, when the average falls slightly to 11 hours. The share of students with no paid work also falls sharply, from 52% of first-year students to 30% of fourth-year students, so the rise in the average reflects both more students working and, probably, longer hours among those who do. The data show how paid work changes by year at one university, but they do not explain why students work more or how it affects their studies.",
+  },
+  {
+    task: "Write a paragraph that reports what this chart shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "A bar chart of the average price of a liter of milk in a country, in cents, 2017 to 2023: 2017, 92; 2018, 94; 2019, 95; 2020, 97; 2021, 99; 2022, 118; 2023, 121.",
+    model:
+      "The chart shows that the price of milk rose throughout the period, from 92 cents a liter in 2017 to 121 cents in 2023, an increase of about 32%. For most of that time, the rise was slow and steady: the price grew by only 7 cents in the four years from 2017 to 2021, about 2 cents a year. The exception is 2022, when the price jumped by 19 cents in a single year, more than in the previous five years together, before rising a further 3 cents in 2023. The data show that a sharp increase in 2022 accounts for most of the overall rise, but they do not explain what caused it.",
+  },
+  {
+    task: "Write a paragraph that reports what this table shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "Number of reported cases of a childhood illness in a region, and vaccination rates, 2015 to 2023: 2015, 95% vaccinated, 12 cases; 2017, 94%, 15 cases; 2019, 90%, 48 cases; 2021, 88%, 130 cases; 2023, 93%, 40 cases.",
+    model:
+      "The table shows that cases of the illness rose as vaccination rates fell. In 2015, when 95% of children were vaccinated, there were only 12 cases; by 2021, with the rate down to 88%, cases had risen more than tenfold to 130. The figures for 2023 point the same way in reverse: when vaccination recovered to 93%, cases fell to 40. A small change in the rate went with a large change in cases, since a drop of seven percentage points accompanied a tenfold increase. The data show a strong link between vaccination and the number of cases in this region, though other factors, such as outbreaks brought from elsewhere, could also have affected the figures.",
+  },
+  {
+    task: "Write a paragraph that reports what this table shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "Average commuting time in minutes, one way, for workers in a city, by mode of transport, 2012 and 2022: car, 24 and 31; bus, 38 and 36; train, 29 and 28; bicycle, 19 and 18. The number of cars registered in the city rose by 35% over the period.",
+    model:
+      "Between 2012 and 2022, commuting times in the city changed little for most modes of transport but rose sharply for drivers. The average car commute grew from 24 to 31 minutes, an increase of about 29%. By contrast, times by bus, train and bicycle stayed almost the same or fell slightly: bus commutes dropped from 38 to 36 minutes, train commutes from 29 to 28, and bicycle commutes from 19 to 18. Over the same period, the number of registered cars rose by 35%. The data are consistent with more cars causing more congestion for drivers, but they do not prove it, and the bus remained the slowest way to commute even though it alone grew noticeably faster.",
+  },
+  {
+    task: "Write a paragraph that reports what this chart shows. Give the main pattern with exact figures, point out one exception or detail, and draw only the conclusion the data support.",
+    source:
+      "A pie chart of how a city spent its budget of 400 million in 2023: education, 34%; police and fire, 22%; roads and transport, 15%; health and social care, 14%; parks and culture, 5%; administration, 10%.",
+    model:
+      "The chart shows that education took the largest share of the city's 400 million budget in 2023, at 34%, or about 136 million. Police and fire services came second with 22%, followed by roads and transport at 15% and health and social care at 14%. Together, these four areas accounted for 85% of all spending. Parks and culture received the smallest share, only 5%, or about 20 million, which is half of the 10% spent on administration. The chart shows how the city divided its money in one year, but it cannot show whether each area received enough, or how spending has changed over time.",
   },
 ];
