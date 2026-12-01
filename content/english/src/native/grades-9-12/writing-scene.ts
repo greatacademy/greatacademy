@@ -89,4 +89,61 @@ export const sceneBank: readonly WritingItem[] = [
     model:
       "*A council room. A long table. The MAYOR sits at the center with a gavel. GRACE stands at a microphone, holding a sheet of paper that shakes.*\n\nMAYOR: You have two minutes, young lady. We're running late.\n\nGRACE: Thank you. My name is Grace Ortiz. I'm sixteen. I'm here about the oak.\n\nMAYOR: The tree has been discussed.\n\nGRACE: Not by anyone under forty. *(A few people in the audience laugh. The MAYOR does not.)* That tree is three hundred years old. It was there before this building. Before this town had a name.\n\nMAYOR: And it is in the way of forty parking spaces that the shops on Main Street badly need.\n\nGRACE: Then put the spaces behind the shops. There's an empty lot. I measured it. *(She holds up her paper.)* It fits forty-two.\n\nMAYOR: *(pausing, gavel raised)* You measured it.\n\nGRACE: With my dad's tape measure. Twice.\n\n*The MAYOR slowly lowers the gavel. He holds out his hand. GRACE walks forward and gives him the paper. He reads it.*\n\nMAYOR: *(to the council)* I move that we table the vote until the engineers check this.\n\n*GRACE returns to her seat. Her hands have stopped shaking.*",
   },
+
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A school hallway after the results of a science fair are posted. Maya won first place with a project her partner, Leo, did most of the work on. Leo was listed only as an assistant. Maya meets Leo by the notice board.",
+    model:
+      "*A school hallway. A notice board with a list of winners. MAYA stands holding a small trophy. LEO enters with his backpack, stops and reads the list.*\n\nLEO: \"Assistant.\" *(He taps the paper.)* That's a new word for it.\n\nMAYA: Leo, I didn't write that. Mr. Ortiz filled in the form.\n\nLEO: From what you told him.\n\nMAYA: I said I was the lead. I was the one presenting.\n\nLEO: I built the sensor. I ran the tests for six weeks. You made the poster.\n\nMAYA: *(quietly)* The poster was good.\n\nLEO: *(almost laughing)* It was a very good poster.\n\n*Pause. MAYA looks down at the trophy.*\n\nMAYA: If I go to Mr. Ortiz now, they'll think I cheated.\n\nLEO: You didn't cheat. You just forgot I was there.\n\n*MAYA holds out the trophy. LEO does not take it.*\n\nLEO: I don't want it. I want my name.\n\nMAYA: *(after a long moment)* Come with me. Now, before I lose my nerve.\n\n*She walks toward the office. LEO hesitates, then follows. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A small apartment. Grace, seventeen, has secretly quit the swim team that her mother, a former champion swimmer, has paid for and driven her to for ten years. Her mother finds Grace's unused swim bag in the closet.",
+    model:
+      "*A small apartment living room. MOTHER stands holding a dry, folded swim bag. GRACE enters, still in her school uniform, and freezes.*\n\nMOTHER: It's dry.\n\nGRACE: Mom—\n\nMOTHER: It's been dry for three weeks. I checked the calendar. *(She sets the bag on the sofa very carefully.)* Where have you been at six in the morning?\n\nGRACE: The library. Mostly.\n\nMOTHER: Mostly.\n\nGRACE: I quit. I told Coach in October.\n\nMOTHER: *(sitting down slowly)* Ten years, Grace. Ten years of driving you in the dark.\n\nGRACE: I know. That's why I couldn't tell you.\n\nMOTHER: You could have been—\n\nGRACE: You. I could have been you. *(Pause.)* I don't love the water, Mom. I never did. I loved that you were proud of me.\n\n*MOTHER looks at the swim bag for a long time.*\n\nMOTHER: What do you love?\n\nGRACE: *(surprised)* Nobody's asked me that.\n\nMOTHER: I'm asking.\n\n*GRACE sits beside her. Neither speaks. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A hospital waiting room at night. Two brothers who have not spoken in five years, after an argument over their father's business, both arrive after their father has a heart attack. There is only one empty seat.",
+    model:
+      "*A hospital waiting room, harsh lights. One empty plastic chair. DAVID sits in the next chair, a paper cup of coffee in his hands. MARK enters in a wet coat and stops.*\n\nMARK: Is he—\n\nDAVID: In surgery. They said two hours. That was an hour ago.\n\n*MARK looks at the empty chair. He stays standing.*\n\nDAVID: You can sit. I don't bite.\n\nMARK: You did last time.\n\nDAVID: *(tightly)* You sold the shop.\n\nMARK: Dad sold the shop. I just told him it was time.\n\nDAVID: It was his life.\n\nMARK: It was killing him. *(He gestures at the doors.)* Look where we are.\n\n*Silence. DAVID holds out the coffee. MARK hesitates, then takes it and sits.*\n\nDAVID: He kept the sign. From the shop. It's in his garage.\n\nMARK: *(softly)* I know. I put it there.\n\n*DAVID turns to look at him. A NURSE appears at the door.*\n\nNURSE: The Harper family?\n\n*Both brothers stand at the same time. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A park bench. Ms. Alvarez, a retired teacher, sits feeding birds. Jordan, a nineteen-year-old who was her most difficult student and once caused her to be formally reprimanded, recognizes her and wants to apologize, but struggles to.",
+    model:
+      "*A park bench in autumn. MS. ALVAREZ throws crumbs to pigeons. JORDAN approaches, stops, walks past, then comes back.*\n\nJORDAN: Ms. Alvarez?\n\nMS. ALVAREZ: *(looking up, squinting)* Jordan Price. Fourth row, by the window. You threw a chair.\n\nJORDAN: Two chairs.\n\nMS. ALVAREZ: I was being generous.\n\n*JORDAN sits at the far end of the bench.*\n\nJORDAN: I heard you got in trouble. Because of me. The complaint my mom made.\n\nMS. ALVAREZ: I survived.\n\nJORDAN: It wasn't true. What she said you did. I told her you yelled. You never yelled.\n\nMS. ALVAREZ: *(throwing more crumbs)* No. I didn't.\n\nJORDAN: I'm— *(He stops. Tries again.)* I'm training to be a nurse now.\n\nMS. ALVAREZ: *(turning to him at last)* Are you.\n\nJORDAN: You said I'd be good at helping people if I ever stopped fighting them.\n\nMS. ALVAREZ: I said a lot of things. You remember that one?\n\nJORDAN: It's the only one I remember.\n\n*She holds out the bag of crumbs. He takes a handful. They feed the birds together. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A newsroom at a student newspaper, an hour before the print deadline. The editor, Rina, wants to publish a story revealing that the school's star athlete failed a drug test. The reporter, Sam, who wrote it, now wants to pull the story because the athlete is a friend.",
+    model:
+      "*A cramped student newsroom. Computers, coffee cups, a clock reading 9:00. RINA sits at a desk with a printed page. SAM paces.*\n\nSAM: Pull it.\n\nRINA: The page goes to print at ten.\n\nSAM: Then put something else there. The cafeteria menu. Anything.\n\nRINA: You spent three weeks on this. You checked every source twice.\n\nSAM: I didn't think it would be real.\n\nRINA: *(standing)* That's what reporting is, Sam. Finding out what's real.\n\nSAM: He's my friend. He's going to lose his scholarship.\n\nRINA: He failed the test. We didn't make him fail it.\n\n*SAM stops pacing. He picks up the printed page and stares at it.*\n\nSAM: If it were your friend?\n\nRINA: *(after a pause)* I'd want someone else to write it. *(She holds out her hand.)* I'll put my name on it. Not yours.\n\nSAM: That doesn't make it better.\n\nRINA: No. It makes it fair.\n\n*SAM slowly hands her the page. The clock ticks. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A garage. Two friends, Ade and Kofi, have formed a small business repairing bicycles. Ade has been offered a summer internship at a large company and must leave the business for three months just as it starts to make money.",
+    model:
+      "*A garage full of bicycle parts. KOFI is fixing a wheel. ADE enters holding a letter.*\n\nKOFI: *(without looking up)* We made two hundred this week. Two hundred, Ade.\n\nADE: I got the internship.\n\n*KOFI stops spinning the wheel.*\n\nKOFI: The bank one?\n\nADE: Three months. Starting June.\n\nKOFI: June is when everyone gets their bikes out.\n\nADE: I know.\n\nKOFI: *(standing, wiping his hands)* So I do it alone. Forty bikes a week, alone.\n\nADE: My cousin could help. He's good with chains.\n\nKOFI: Your cousin is twelve.\n\nADE: *(sitting on an upturned crate)* Kofi, this is the best company in the city. My parents cried when they read the letter.\n\nKOFI: *(after a pause)* Mine would too. *(He picks up a wrench, turns it over.)* Go.\n\nADE: Really?\n\nKOFI: On one condition. When you're rich, you buy the shop next door.\n\n*ADE laughs. KOFI tosses him the wrench. ADE catches it and kneels beside the wheel. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A village meeting hall. A company wants to build a wind farm on the hills above a farming village. A young engineer, Nadia, who grew up in the village and works for the company, must present the plan to the villagers, including her own grandfather.",
+    model:
+      "*A village hall. Rows of folding chairs. NADIA stands at the front beside a map of the hills. GRANDFATHER sits in the front row with his arms crossed. Other VILLAGERS murmur.*\n\nNADIA: Twelve turbines. Here, along the ridge. They'll power four thousand homes.\n\nVILLAGER: And what do we get? Noise?\n\nNADIA: The village gets a share of the income. Enough to rebuild the school.\n\nGRANDFATHER: *(standing slowly)* That ridge is where your grandmother is buried.\n\n*The room falls silent.*\n\nNADIA: Not on the ridge, Grandpa. Below it. I checked. The nearest turbine is half a kilometer away.\n\nGRANDFATHER: You checked. *(He looks at the map.)* You went up there?\n\nNADIA: Last month. I sat by her stone for an hour. *(Pause.)* I wouldn't bring anything here that she would hate.\n\nGRANDFATHER: She hated cold. She always said this village was too cold to stay warm.\n\nNADIA: *(smiling slightly)* Then maybe she'd like the heating in the new school.\n\n*GRANDFATHER sits down. He uncrosses his arms. Murmurs in the room. Lights fade.*",
+  },
+  {
+    task: "Write a short scene in script form from this situation. Carry the conflict through dialogue and at least one stage direction.",
+    source:
+      "A ship's deck during a storm in 1850. Captain Hale wants to keep sailing toward port to deliver medicine to a town with an epidemic. The first mate, Moreno, insists the ship must turn back or it will sink.",
+    model:
+      "*The deck of a sailing ship at night. Wind howls. Waves crash. CAPTAIN HALE grips the wheel. MORENO stumbles toward him, soaked.*\n\nMORENO: Captain! The mainmast is cracking!\n\nHALE: I heard it.\n\nMORENO: We have to turn back. We can reach the bay by dawn.\n\nHALE: And Port Grace? Four hundred sick, Moreno. The medicine is in our hold.\n\nMORENO: The medicine will be at the bottom of the sea if this mast goes!\n\n*A huge wave hits. Both men grab the rail.*\n\nHALE: *(shouting over the wind)* My sister is in Port Grace.\n\nMORENO: *(stunned)* You never said.\n\nHALE: A captain doesn't sail for his sister. He sails for the cargo.\n\nMORENO: Then sail for the crew! Thirty men, sir. Thirty families.\n\n*HALE looks up at the mast. A long creak. He closes his eyes.*\n\nHALE: Turn us to the bay. *(Quietly.)* And Moreno, we leave again the moment the wind drops.\n\nMORENO: Aye, Captain. The very moment.\n\n*MORENO runs off. HALE stays at the wheel, staring ahead. Lights fade.*",
+  },
 ];
