@@ -66,6 +66,47 @@ const scriptBank: readonly WritingItem[] = [
     model:
       "(A park. A tall oak tree.)\nHANA: (looking up) Dad, I want to climb to the top branch.\nDAD: (shaking his head) That's too high. What if you fall?\nHANA: (pointing) I'll use the thick branches only, and I'll go slowly.\nDAD: (rubbing his chin) Hmm. How about the middle branch first?\nHANA: (sighing, then nodding) Okay. The middle today, the top next summer.\nDAD: (smiling and holding out his hands) I'll be right here to catch you.",
   },
+
+  {
+    task: "Write a short script of one scene in which two friends disagree about which film to watch at a sleepover.",
+    model:
+      "ANA: (holding up a box) Let's watch the space movie. It has robots!\nJAY: (shaking his head) We watched robots last time. I want the funny one about the dog.\nANA: (frowning) Dog movies always make me cry at the end.\nJAY: (thinking) What if we watch the dog movie first and the robots after?\nANA: (sighing, then smiling) Only if you share the popcorn.\nJAY: (handing her the bowl) Deal. But I get the last handful.",
+  },
+  {
+    task: "Write a short script of one scene in which a girl and her grandfather disagree about planting the garden.",
+    model:
+      "LILY: (holding a packet of seeds) Grandpa, let's plant sunflowers right here by the gate!\nGRANDPA: (leaning on his spade) Sunflowers grow too tall. They'll block the sun from my tomatoes.\nLILY: (pouting) But tomatoes are boring. Sunflowers are like giants.\nGRANDPA: (rubbing his chin) What if the giants stand at the back, by the fence?\nLILY: (jumping up) Then they can guard the tomatoes!\nGRANDPA: (laughing) A garden with guards. Now that I'd like to see.",
+  },
+  {
+    task: "Write a short script of one scene in which two pirates argue about how to share a treasure chest.",
+    model:
+      "CAPTAIN RED: (opening the chest) Gold! It's all mine. I read the map.\nSALTY SAM: (crossing his arms) You read it upside down! I found the X.\nCAPTAIN RED: (stamping) Captains always get the most.\nSALTY SAM: (pointing at the ship) Then the captain can row home alone.\nCAPTAIN RED: (looking at the oars, then at Sam) Half and half?\nSALTY SAM: (grinning) Half and half. And you carry the chest.",
+  },
+  {
+    task: "Write a short script of one scene in which a boy wants to keep playing football but his mother says it is time for homework.",
+    model:
+      "OMAR: (kicking the ball) Just ten more minutes, Mom. Please!\nMOM: (standing at the door) You said that ten minutes ago.\nOMAR: (stopping the ball) But I almost scored the perfect goal.\nMOM: (smiling a little) And you almost finished your math, too. Almost isn't finished.\nOMAR: (picking up the ball) If I finish my math, can I come back out?\nMOM: (nodding) If it's done before dinner, the goal is waiting.",
+  },
+  {
+    task: "Write a short script of one scene in which two classmates both want to be team captain.",
+    model:
+      "ZOE: (raising her hand) I should be captain. I'm the fastest runner.\nMARCUS: (stepping forward) But I know all the rules. Captains need to know the rules.\nZOE: (frowning) Fast is more important.\nMARCUS: (thinking) What if you lead the warm-ups and I explain the plays?\nZOE: (slowly smiling) Two captains?\nMARCUS: (holding out his hand) Co-captains. Shake on it?",
+  },
+  {
+    task: "Write a short script of one scene in which a cat and a dog argue about who gets the sunny spot on the rug.",
+    model:
+      "DOG: (lying down with a thump) Ah, the warm spot. Perfect.\nCAT: (flicking her tail) Excuse me. I had that spot first this morning.\nDOG: (opening one eye) You left it to eat breakfast.\nCAT: (sitting very straight) Cats never leave. We only pause.\nDOG: (sighing and shifting over) There's room for two if you don't scratch.\nCAT: (curling up beside him) Fine. But I'm not purring.",
+  },
+  {
+    task: "Write a short script of one scene in which a child wants to bring a pet frog to school but the teacher says no.",
+    model:
+      "NOAH: (holding a jar) Ms. Bell, this is Hopper. He wants to learn too.\nMS. BELL: (stepping back) Noah, frogs belong in ponds, not classrooms.\nNOAH: (holding the jar higher) But he's very quiet. Mostly.\nMS. BELL: (looking closer, smiling) What if you tell the class about Hopper today, and then take him home?\nNOAH: (excited) Like a show-and-tell?\nMS. BELL: (nodding) A frog-and-tell. Then back to his pond.",
+  },
+  {
+    task: "Write a short script of one scene in which two neighbors disagree about a tree that drops leaves into one yard.",
+    model:
+      "MR. HILL: (holding a rake) Your tree drops leaves all over my yard every autumn.\nMRS. PARK: (looking up at the tree) But it gives your porch shade all summer.\nMR. HILL: (leaning on the rake) Shade doesn't rake itself.\nMRS. PARK: (smiling) Then I'll help you rake. And my grandchildren love jumping in leaf piles.\nMR. HILL: (chuckling) Jumping? Then the piles will need raking twice.\nMRS. PARK: (picking up a second rake) Twice the fun.",
+  },
 ];
 
 /** sceneBank asks for a scene whose dialogue shows who its characters are, with stage directions for the actors. */
@@ -129,6 +170,47 @@ const sceneBank: readonly WritingItem[] = [
     task: "Write a short script of one scene in which a giant and a tiny mouse become unlikely friends. Use stage directions to help the actors.",
     model:
       "(A huge kitchen. The GIANT sits at the table, crying.)\nMOUSE: (climbing onto the table) Why are you crying, Giant?\nGIANT: (sniffing loudly) Everyone runs away from me. I have no friends.\nMOUSE: (crossing his tiny arms) I'm not running.\nGIANT: (leaning down, surprised) You're not afraid of me?\nMOUSE: (shrugging) Everyone is big to me. You're just a little bigger.\nGIANT: (laughing so hard the table shakes) Then will you be my friend?\nMOUSE: (holding on to a cup) Yes, if you stop shaking the table!",
+  },
+
+  {
+    task: "Write a short script of one scene in which a girl finds a lost puppy and tries to find its owner. Use stage directions to help the actors.",
+    model:
+      "(A park bench. RUBY kneels beside a small puppy with a red collar.)\nRUBY: (gently) Hello, little one. Where's your family?\n(She reads the tag on the collar.)\nRUBY: \"Biscuit.\" That's a good name.\n(MR. GRAY runs in, out of breath, holding an empty leash.)\nMR. GRAY: (calling) Biscuit! Biscuit!\n(The puppy barks and runs to him.)\nMR. GRAY: (hugging the puppy) Thank you! I've been looking everywhere.\nRUBY: (smiling and standing up) He was waiting right here for you.",
+  },
+  {
+    task: "Write a short script of one scene in which a brother and sister get lost in a museum. Use stage directions to help the actors.",
+    model:
+      "(A huge museum hall full of dinosaur bones. TOM and BELLA look around nervously.)\nBELLA: (whispering) Where did Mom go?\nTOM: (pointing) She was by the big T. rex a minute ago.\n(They walk slowly toward the skeleton and look behind it.)\nBELLA: (worried) She's not here.\nTOM: (taking her hand) Remember what she said? If we get lost, find a guard.\n(A GUARD in a blue uniform walks past.)\nTOM: (bravely) Excuse me, we lost our mom.\nGUARD: (kneeling down kindly) Don't worry. Let's find her together.",
+  },
+  {
+    task: "Write a short script of one scene in which a baker's oven breaks on the morning of a big order. Use stage directions to help the actors.",
+    model:
+      "(A small bakery, early morning. MRS. ROSSI stares at a cold oven. Her helper, KAI, carries in a tray of dough.)\nMRS. ROSSI: (tapping the oven door) It won't heat up. Not today of all days!\nKAI: (setting down the tray) The wedding cake is due at noon.\n(MRS. ROSSI sits down heavily and puts her head in her hands.)\nKAI: (snapping his fingers) Mr. Chen's restaurant next door has two ovens!\nMRS. ROSSI: (looking up) Would he let us use one?\nKAI: (grabbing the tray) Only one way to find out.\n(They hurry out the door together.)",
+  },
+  {
+    task: "Write a short script of one scene in which a young wizard's spell goes wrong in class. Use stage directions to help the actors.",
+    model:
+      '(A classroom of wizards. PIP waves a wand at a teacup. Suddenly the cup grows legs and runs across the desk.)\nPIP: (gasping) Oh no! It was supposed to turn into a flower!\n(The other students laugh as the cup jumps onto the floor.)\nPROFESSOR OWL: (calmly raising her wand) Pip, what did you say?\nPIP: (embarrassed) "Flutter, flower."\nPROFESSOR OWL: (smiling) You said "flutter, FOOTER." Try again, slowly.\n(PIP takes a deep breath and points the wand. The cup turns into a red rose.)\nPIP: (beaming) I did it!',
+  },
+  {
+    task: "Write a short script of one scene in which two friends build a sandcastle before the tide comes in. Use stage directions to help the actors.",
+    model:
+      "(A sunny beach. LENA and RAJ dig quickly with plastic spades. Waves roll closer.)\nLENA: (piling sand) Faster! The water is coming!\nRAJ: (looking at the waves) We need a wall to protect it.\n(He digs a long ditch in front of the castle.)\nLENA: (patting a tower) Now the moat!\n(A wave splashes into the ditch and stops.)\nRAJ: (jumping up) It worked!\n(A bigger wave rushes in and knocks down one tower.)\nLENA: (laughing) Well, three towers are still a castle.",
+  },
+  {
+    task: "Write a short script of one scene in which a girl practices her lines for the school play with her little brother. Use stage directions to help the actors.",
+    model:
+      '(A living room. MIA holds a script. Her little brother, SAM, sits on the sofa holding a cardboard crown.)\nMIA: (reading dramatically) "Who dares to enter the queen\'s garden?"\nSAM: (standing up and bowing) It is I, the brave frog prince!\nMIA: (laughing) Sam, the line is "It is I, the gardener."\nSAM: (putting on the crown) Frogs are better than gardeners.\nMIA: (shaking her head, smiling) Fine. Just this once. From the top.\n(She lifts the script again.)',
+  },
+  {
+    task: "Write a short script of one scene in which a boy tries to fix his broken bicycle with help from a neighbor. Use stage directions to help the actors.",
+    model:
+      "(A driveway. ETHAN kneels beside a bike with a flat tire. MS. DIAZ walks over carrying a toolbox.)\nMS. DIAZ: (kindly) Looks like you've got a flat.\nETHAN: (sighing) I don't know how to fix it.\nMS. DIAZ: (opening the toolbox) I'll show you. First, we take the wheel off.\n(ETHAN loosens the bolts carefully while MS. DIAZ watches.)\nETHAN: (holding up the tube) There's a tiny hole!\nMS. DIAZ: (handing him a patch) Then you're the doctor. Put this on it.\n(ETHAN presses the patch down and grins.)",
+  },
+  {
+    task: "Write a short script of one scene in which a polar bear cub sees snow for the first time. Use stage directions to help the actors.",
+    model:
+      "(A snowy den. A POLAR BEAR CUB peeks outside. MOTHER BEAR stands behind her.)\nCUB: (amazed) Mama, the whole world is white!\nMOTHER BEAR: (nudging her gently) That's snow, little one. Go on.\n(The CUB steps out, slips, and tumbles into a snowdrift.)\nCUB: (popping up, covered in snow) It's cold! And soft!\n(She rolls around and laughs.)\nMOTHER BEAR: (chuckling) Now you know why we have thick fur.\nCUB: (running back) Can we stay out all day?",
   },
 ];
 
@@ -218,6 +300,63 @@ const bioBank: readonly WritingItem[] = [
     model:
       "Frida Kahlo was a Mexican painter known for her bold self-portraits. She was born in Mexico City in 1907 and had polio as a child. At eighteen, she was badly hurt in a bus accident, and while she was stuck in bed, she began to paint. She painted many portraits of herself in bright colors, often wearing traditional Mexican clothes. Today her paintings hang in museums around the world. Her art still matters, because it shows how pain and pride can become something beautiful.",
   },
+
+  {
+    task: "Use these notes to write a paragraph about George Washington Carver.",
+    source:
+      "born about 1864 in Missouri, USA, into slavery; loved plants as a boy; studied farming science at college; taught farmers to grow peanuts and sweet potatoes to make soil healthy; found hundreds of uses for peanuts",
+    model:
+      "George Washington Carver was a scientist who helped farmers grow better crops. He was born into slavery in Missouri around 1864. As a boy, he loved plants so much that people called him the plant doctor. He studied farming science at college and became a teacher. He showed farmers that planting peanuts and sweet potatoes could make tired soil healthy again. He also found hundreds of uses for peanuts. His work still matters today, because farmers around the world still use his ideas to protect their soil.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Sacagawea.",
+    source:
+      "born about 1788, a Shoshone woman; joined the Lewis and Clark journey across North America in 1805; spoke several languages and helped the explorers talk with Native peoples; carried her baby son on the trip; helped find food and horses",
+    model:
+      "Sacagawea was a Shoshone woman who helped explorers cross North America. She was born around 1788. In 1805, she joined the journey of Lewis and Clark, carrying her baby son with her the whole way. Because she spoke several languages, she helped the explorers talk with the Native peoples they met. She also knew which plants were safe to eat and helped the group get horses. Her help still matters today, because the journey could not have succeeded without her.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Isaac Newton.",
+    source:
+      "born 1643 in England; studied at Cambridge University; explained gravity, the force that pulls things toward Earth; worked out laws of how things move; studied light and showed that white light is made of colors",
+    model:
+      "Isaac Newton was a scientist who explained how the world moves. He was born in England in 1643 and studied at Cambridge University. He explained gravity, the force that pulls things toward the Earth and keeps the Moon in its path. He also wrote laws that describe how objects move when they are pushed or pulled. In addition, he showed that white light is made of all the colors of the rainbow. His ideas still matter today, because engineers use his laws to build bridges and send rockets into space.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Mary Seacole.",
+    source:
+      "born 1805 in Jamaica; learned healing from her mother; traveled to the Crimean War in 1854 to help wounded soldiers; built the British Hotel to care for them; called Mother Seacole by soldiers",
+    model:
+      "Mary Seacole was a nurse who cared for soldiers during war. She was born in Jamaica in 1805 and learned how to heal people from her mother. In 1854, she traveled to the Crimean War to help wounded soldiers. She paid for a building she called the British Hotel, where she gave soldiers food, medicine and comfort. The soldiers loved her and called her Mother Seacole. Her story still matters today, because she shows how one brave person can help many others.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Hua Mulan.",
+    source:
+      "heroine of an old Chinese poem; took her father's place in the army; dressed as a man; fought for twelve years; refused a reward and went home to her family",
+    model:
+      "Hua Mulan is the heroine of a famous old Chinese poem. In the story, the emperor called one man from each family to join the army, but Mulan's father was too old to fight. So Mulan dressed as a man and took his place. She fought bravely for twelve years. When the war ended, the emperor offered her a high reward, but she asked only to go home to her family. Her story still matters today, because it teaches about courage and love for family.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Steve Irwin.",
+    source:
+      "born 1962 in Australia; grew up at his parents' reptile park; became a famous wildlife expert on television; known as the Crocodile Hunter; taught people to protect animals and their homes",
+    model:
+      "Steve Irwin was a wildlife expert who taught the world to love animals. He was born in Australia in 1962 and grew up at his parents' reptile park, where he learned to handle snakes and crocodiles. He became famous on television as the Crocodile Hunter. On his shows, he shared his excitement about animals that many people feared. He also bought land to protect wild animals and their homes. His work still matters today, because his zoo and his family continue to protect wildlife.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Zheng He.",
+    source:
+      "born 1371 in China; became an admiral; led seven great voyages between 1405 and 1433; sailed huge ships to Southeast Asia, India, Arabia and Africa; brought back gifts such as a giraffe",
+    model:
+      "Zheng He was a Chinese admiral who led some of the greatest voyages in history. He was born in China in 1371. Between 1405 and 1433, he led seven voyages with fleets of enormous wooden ships. His ships sailed to Southeast Asia, India, Arabia and the coast of Africa. On these journeys, he traded goods and brought back gifts for the emperor, including a giraffe. His voyages still matter today, because they show how far Chinese sailors traveled long ago.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Katherine Johnson.",
+    source:
+      "born 1918 in West Virginia, USA; very good at math from a young age; worked for NASA as a mathematician; calculated the paths of spacecraft; helped send astronauts to the Moon",
+    model:
+      "Katherine Johnson was a mathematician who helped send astronauts into space. She was born in West Virginia in 1918 and was so good at math that she started high school at only ten years old. Later, she worked for NASA. She calculated the paths spacecraft needed to fly, and astronauts trusted her numbers with their lives. Her work helped send the first Americans to the Moon. Her story still matters today, because she broke barriers for women and Black scientists.",
+  },
 ];
 
 /** bioOrderBank asks for a paragraph of biography that tells the key events of a life in order and keeps to the notes. */
@@ -305,6 +444,63 @@ const bioOrderBank: readonly WritingItem[] = [
       "made a light bulb that lasted many hours in 1879; born 1847 in Ohio, USA; sold newspapers on trains as a boy; invented the phonograph in 1877; held over a thousand patents",
     model:
       "Thomas Edison was an American inventor of many useful machines. He was born in Ohio in 1847, and as a boy he sold newspapers on trains. In 1877, he invented the phonograph, which could record and play sound. Two years later, in 1879, he made a light bulb that lasted many hours. Over his life he held more than a thousand patents. His work still matters, because electric light and recorded sound are part of everyday life.",
+  },
+
+  {
+    task: "Use these notes to write a paragraph about Albert Einstein. Tell the events in the order they happened.",
+    source:
+      "won the Nobel Prize in 1921; born 1879 in Germany; worked in a patent office while studying physics; published famous ideas about time and light in 1905; moved to the United States in 1933",
+    model:
+      "Albert Einstein was a scientist whose ideas changed how we understand the universe. He was born in Germany in 1879. As a young man, he worked in a patent office while he studied physics in his free time. In 1905, he published his famous ideas about time and light. In 1921, he won the Nobel Prize. Then, in 1933, he moved to the United States. His work still matters today, because it helps scientists understand space, time and energy.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Harriet Tubman. Tell the events in the order they happened.",
+    source:
+      "led about seventy people to freedom; born about 1822 in Maryland, enslaved; escaped to freedom in 1849; returned south about thirteen times; later worked as a nurse and spy in the Civil War",
+    model:
+      "Harriet Tubman was a brave woman who led people out of slavery. She was born enslaved in Maryland around 1822. In 1849, she escaped to freedom in the North. Instead of staying safe, she returned to the South about thirteen times and led about seventy people to freedom. Later, during the Civil War, she worked as a nurse and a spy. Her courage still matters today, because she showed how one person can fight for the freedom of others.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Roald Amundsen. Tell the events in the order they happened.",
+    source:
+      "reached the South Pole first in 1911; born 1872 in Norway; sailed through the Northwest Passage in 1906; learned survival skills from Inuit people; used sled dogs on his polar trip",
+    model:
+      "Roald Amundsen was an explorer who reached places no one had reached before. He was born in Norway in 1872. During a journey in the Arctic, he learned survival skills from the Inuit people. In 1906, he became the first to sail through the Northwest Passage. Then, using sled dogs, he raced to the South Pole and reached it first in 1911. His journeys still matter today, because they showed how careful planning helps explorers survive.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Simone Biles. Tell the events in the order they happened.",
+    source:
+      "won four gold medals at the 2016 Olympics; born 1997 in Ohio, USA; started gymnastics at age six on a daycare trip; became world champion in 2013; spoke openly about mental health in 2021",
+    model:
+      "Simone Biles is one of the greatest gymnasts of all time. She was born in Ohio in 1997. At six years old, she tried gymnastics for the first time on a daycare trip. In 2013, she became world champion. Three years later, at the 2016 Olympics, she won four gold medals. In 2021, she spoke openly about her mental health. Her story still matters today, because it shows that taking care of your mind is as important as winning.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Pablo Picasso. Tell the events in the order they happened.",
+    source:
+      "painted Guernica in 1937; born 1881 in Spain; showed talent for drawing as a child; moved to Paris in 1904; helped invent a new style called cubism",
+    model:
+      "Pablo Picasso was one of the most famous artists of all time. He was born in Spain in 1881. As a child, he showed great talent for drawing. In 1904, he moved to Paris, where he met many artists. There he helped invent a new style called cubism, which shows objects from many sides at once. In 1937, he painted Guernica, a large painting about the horror of war. His art still matters today, because it changed how people think about painting.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Lin Huiyin. Tell the events in the order they happened.",
+    source:
+      "studied architecture in the United States in the 1920s; born 1904 in China; returned to China and studied old temples and buildings; helped design the Monument to the People's Heroes; also wrote poems",
+    model:
+      "Lin Huiyin was an architect and poet who helped protect China's old buildings. She was born in China in 1904. In the 1920s, she traveled to the United States to study architecture. After she returned to China, she traveled to many villages to study and record old temples and buildings. Later, she helped design the Monument to the People's Heroes in Beijing. She also wrote poems. Her work still matters today, because her records help people care for historic buildings.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Ernest Shackleton. Tell the events in the order they happened.",
+    source:
+      "ship Endurance was crushed by ice in 1915; born 1874 in Ireland; set out to cross Antarctica in 1914; sailed a small boat 1,300 kilometers to find help; every member of his crew survived",
+    model:
+      "Ernest Shackleton was an explorer famous for saving his crew. He was born in Ireland in 1874. In 1914, he set out to cross Antarctica on foot. In 1915, his ship, the Endurance, was trapped and crushed by sea ice. To find help, he sailed a small boat about 1,300 kilometers across stormy seas. In the end, every member of his crew survived. His story still matters today, because it shows the power of leadership and hope.",
+  },
+  {
+    task: "Use these notes to write a paragraph about Jackie Robinson. Tell the events in the order they happened.",
+    source:
+      "won Rookie of the Year in 1947; born 1919 in Georgia, USA; was a star athlete at university; joined the Brooklyn Dodgers in 1947 as the first Black player in modern Major League Baseball; faced unfair treatment but kept playing",
+    model:
+      "Jackie Robinson was a baseball player who broke a barrier in sport. He was born in Georgia in 1919. At university, he was a star in several sports. In 1947, he joined the Brooklyn Dodgers and became the first Black player in modern Major League Baseball. Many people treated him unfairly, but he kept playing with skill and calm. That same year, he won the Rookie of the Year award. His courage still matters today, because he opened the door for many athletes who came after him.",
   },
 ];
 

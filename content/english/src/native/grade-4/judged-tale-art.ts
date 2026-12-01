@@ -66,6 +66,47 @@ const taleBank: readonly WritingItem[] = [
     model:
       "Green-Thumb Gus could plant a seed at dinner and pick a tomato by breakfast. Soon his pumpkins grew so big that children used them as houses. His sunflowers grew so tall that they tickled the bottom of the clouds. One year, he planted a single bean, and by morning its stalk reached right up to the moon. Gus climbed it to see the view and sprinkled leftover seeds as he went. The seeds landed on the moon and grew into gray dust plants. That is why the moon is covered with dust to this day.",
   },
+
+  {
+    task: "Write a tall tale about a boy who could whistle louder than a train.",
+    model:
+      "Whistling Will could whistle before he could talk. When he was a baby, his whistle woke up every rooster in the county an hour early. By the time he was eight, trains stopped at the station whenever he whistled, because the drivers thought another train was coming. One foggy night, a ship was lost at sea, heading straight for the rocks. Will stood on the cliff and whistled so loud that the ship heard him from fifty miles away and turned to safety. That is why lighthouses have foghorns today: they are trying to sound like Will.",
+  },
+  {
+    task: "Write a tall tale about a woman who could knit faster than the wind.",
+    model:
+      "Granny Nell could knit faster than the wind could blow. Her needles moved so quickly that they hummed like bees. In one morning, she knitted sweaters for every sheep in the valley so they would not be cold after shearing. One winter, a blizzard roared down from the north, freezing everything in its path. Granny Nell knitted a scarf so long that it wrapped all the way around the town and kept the storm out. When spring came, she unraveled it, and the loose yarn blew away into the sky. That is why some clouds look soft and woolly.",
+  },
+  {
+    task: "Write a tall tale about a girl who could stretch as tall as she liked.",
+    model:
+      "Lanky Lou could stretch herself as tall as she pleased. When her kite got stuck in an oak tree, she just stretched up and plucked it out. When the town clock stopped, she stretched up and wound it with her pinky finger. One night, the moon got caught on the top of a mountain and could not move across the sky. Lou stretched higher than the clouds, lifted the moon free and gave it a gentle push. She stretched so far that night that she bumped her head on a star, and that is why some stars still wobble and twinkle.",
+  },
+  {
+    task: "Write a tall tale about a boy who could ride any animal.",
+    model:
+      "Rodeo Ray could ride anything with legs, wings or fins. At five, he rode the meanest bull in Texas and taught it to dance. At nine, he rode an eagle over the Rocky Mountains and back before breakfast. When a giant whale got stuck in a bay, Ray swam out, climbed on its back and steered it out to sea, holding on to its spout like a saddle horn. He rode it so fast that it splashed water halfway up the coast. That is why the tide still comes in twice a day, trying to catch up with Ray.",
+  },
+  {
+    task: "Write a tall tale about a fisherman whose net was as big as a lake.",
+    model:
+      "Big Net Bo made his fishing net from a thousand ropes and the hair of a thousand horses. It was so big he needed three villages to help him carry it. When he threw it into the river, it caught every fish for ten miles, and then he gently let them all go except one for dinner. One year, a flood came rushing toward the town. Bo cast his net across the valley and caught the whole flood before it reached a single house. He wrung it out over the dry desert, and that is how the desert got its first oasis.",
+  },
+  {
+    task: "Write a tall tale about a girl who could make the sun rise early.",
+    model:
+      'Sunny Sue could get the sun up whenever she wanted. She just stood on the hill and called, "Rise and shine!" and up it came. Farmers loved her, because their crops grew twice as fast. But one day, Sue got so excited about her birthday that she called the sun up at midnight. The roosters were confused, the owls were angry, and the whole town wandered around in their pajamas. From then on, Sue promised to let the sun sleep until morning. That is why, on the longest day of summer, the sun still rises very early: it remembers Sue.',
+  },
+  {
+    task: "Write a tall tale about a cook who made pancakes as big as fields.",
+    model:
+      "Flapjack Fran cooked pancakes on a griddle as big as a farm. She greased it by tying slabs of butter to her boots and skating across it. Each pancake was so huge that it took a hundred hungry lumberjacks a whole week to finish it. One spring, she flipped a pancake so high that it flew over the mountains and landed in the next state, where folks used it as a roof for their barn. When it rained, the syrup dripped down, and that is how maple trees learned to make syrup of their own.",
+  },
+  {
+    task: "Write a tall tale about a boy who never stopped growing.",
+    model:
+      "Tall Tom grew an inch every hour, even while he slept. By his first birthday, he had to sleep in the barn. By ten, he could see over the mountains and tell his mother when it would rain. When a bridge washed away, Tom lay down across the river so everyone could walk across his back. He grew so tall that he could reach up and polish the stars, which is why they shine so brightly on clear nights. Some people say he is still growing, and that thunder is just Tom bumping his head on the sky.",
+  },
 ];
 
 /** taleGrowsBank asks for a tall tale whose exaggeration grows from event to event, in order. */
@@ -129,6 +170,47 @@ const taleGrowsBank: readonly WritingItem[] = [
     task: "Write a tall tale about a girl who could hear sounds from anywhere in the world. Make each sound she heard farther away than the last.",
     model:
       "Listening Lila could hear a mouse sneeze from the bottom of the garden. Soon she could hear the fish talking at the bottom of the lake. Next she could hear people laughing on the other side of the world. One night, she listened so hard that she heard the stars humming to each other. She hummed back, and the stars were so delighted that they began to twinkle. That is why stars have twinkled ever since.",
+  },
+
+  {
+    task: "Write a tall tale about a boy who could blow the biggest bubbles. Make each bubble bigger than the one before.",
+    model:
+      "Bubble Ben could blow the biggest bubbles anyone had ever seen. First, he blew a bubble as big as a beach ball, and his little sister rode in it around the yard. Next, he blew one as big as a house, and the whole family floated to the picnic in it. Then he blew a bubble as big as a town and carried everyone across the river when the bridge was closed. Finally, he blew a bubble so huge that it lifted into the sky and wrapped around the whole Earth. That is why the sky looks round and shiny blue.",
+  },
+  {
+    task: "Write a tall tale about a girl who could find anything that was lost. Make each thing she found bigger than the one before.",
+    model:
+      "Finder Faye could find anything. First, she found her father's glasses, which were on top of his head. Then she found a lost puppy hiding in a haystack three towns away. Next, she found a ship that had been missing for a hundred years at the bottom of the sea, and she pulled it up with a fishing line. Finally, when the Moon went missing one dark night, Faye climbed the tallest hill and found it hiding behind a cloud. She pulled it out by its corner, and that is why we sometimes see only part of the Moon.",
+  },
+  {
+    task: "Write a tall tale about a man who could build anything in a day. Make each thing he built bigger than the one before.",
+    model:
+      "Hammer Hank could build anything in a day. On Monday, he built a doghouse before breakfast. On Tuesday, he built a whole farmhouse with a red barn. On Wednesday, he built a bridge across the widest river in the land, and he still had time for a nap. On Thursday, he built a staircase all the way up to the clouds so children could pick raindrops. On Friday, he was so tired that he lay down to rest, and his body became the Rocky Mountains. On Saturday, the children used his staircase to bring him a pillow.",
+  },
+  {
+    task: "Write a tall tale about a girl whose giggle made things float. Make each giggle lift something bigger than the last.",
+    model:
+      "Giggling Grace had a laugh that made things float. When she giggled at breakfast, her cereal floated out of the bowl. When she laughed at a joke in class, every desk rose up to the ceiling. At the county fair, she laughed so hard at a clown that the Ferris wheel floated away like a balloon. One day, a heavy storm cloud sat over town and would not move. Grace told herself her funniest joke, laughed louder than ever, and the cloud floated right off to the sea. Ever since, people say laughter lightens any load.",
+  },
+  {
+    task: "Write a tall tale about a boy who could run in his sleep. Make each sleepwalk longer than the last.",
+    model:
+      "Sleepy Sam ran whenever he slept. On his first night in a big bed, he ran to the kitchen and back without waking up. A week later, he ran to the next town and was home before his mother woke. By the end of summer, he was running across the whole country every night and leaving footprints that became roads. One night, he ran so far that he went around the world and came back from the other side. Now, when people see a long, straight road, they say Sam must have dreamed it.",
+  },
+  {
+    task: "Write a tall tale about a girl who could talk to plants. Make each conversation do more than the last.",
+    model:
+      "Leafy Lena could talk to plants. First, she told her mother's tomato plant a joke, and it laughed so hard it grew ten tomatoes overnight. Then she sang to an old apple tree, and it bloomed in the middle of winter. Next, she asked a field of corn to grow taller, and it grew so high that birds built nests on top. Finally, she told the bare desert a story so beautiful that the sand cried with joy, and green grass sprang up everywhere. That is why some deserts bloom with flowers after a rain.",
+  },
+  {
+    task: "Write a tall tale about a cowboy whose lasso was the longest in the West. Make each throw catch something bigger than the last.",
+    model:
+      "Lasso Larry had a rope longer than any river. First, he roped a runaway calf from the other side of the ranch. Next, he roped a tornado and tied it to a fence post until it calmed down. Then he roped a whole herd of wild horses from a mile away, all at once. Finally, when a comet came speeding toward Earth, Larry swung his lasso, caught its tail and whirled it right back into space. The comet's tail is still a bit crooked from that rope, and you can see it once every seventy-six years.",
+  },
+  {
+    task: "Write a tall tale about a girl who could hold her breath forever. Make each dive deeper than the last.",
+    model:
+      "Deep-Sea Dora could hold her breath as long as she liked. First, she dove to the bottom of the town pond and brought back a lost ring. Next, she swam to the bottom of the lake and had lunch with a family of turtles. Then she dove to the bottom of the ocean, where she taught an octopus to juggle shells. Finally, she dove so deep that she reached the center of the Earth and warmed her hands by its fire. When she came back up, she was so warm that she heated the whole sea, and that is how warm ocean currents began.",
   },
 ];
 
@@ -218,6 +300,62 @@ const artBank: readonly WritingItem[] = [
     model:
       "This painting shows a snowy village at night, with little houses along a winding road and yellow light glowing from every window. Smoke curls from the chimneys, and a family walks up the road with a lantern. I think the painting feels warm, even though it shows snow. The glowing windows and curling smoke tell me that every house has a fire inside. The family with the lantern seems to be walking home, which makes the scene feel safe and happy. The tiny stars above add a quiet sparkle. It is a peaceful winter evening.",
   },
+
+  {
+    task: "Write a paragraph that responds to this painting: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A painting of a busy train station. Steam rises from a black engine, and people hug each other on the platform. In the front, a small girl holds a suitcase almost as big as she is and looks up at a tall clock.",
+    model:
+      "This painting shows a busy train station full of steam, travelers and people hugging goodbye. In the front, a small girl holds a huge suitcase and looks up at a tall clock. I think this painting is about the excitement and worry of starting a journey. The suitcase is almost as big as she is, which makes me think she is going somewhere important, maybe alone for the first time. The clock makes me feel that time is running out before the train leaves. The painting reminds me of how big and new the world can feel.",
+  },
+  {
+    task: "Write a paragraph that responds to this sculpture: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A wooden sculpture of an elephant mother and her calf walking side by side. The calf's trunk is curled around the mother's tail. The wood is smooth and warm brown.",
+    model:
+      "This sculpture shows a mother elephant and her calf walking together. The little calf holds on to its mother's tail with its curled trunk. I think this sculpture is gentle and loving. The way the calf holds on shows how much it trusts its mother to lead the way. The smooth, warm brown wood makes the elephants look soft and safe, not big and scary. The sculpture makes me think about the people who look after me and how I hold on to them when I am unsure.",
+  },
+  {
+    task: "Write a paragraph that responds to this painting: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A painting of a quiet pond at sunset. A heron stands on one leg in the shallow water. The sky and the water are both orange and purple, and it is hard to tell where one ends and the other begins.",
+    model:
+      "This painting shows a calm pond at sunset with a heron standing on one leg in the water. The orange and purple sky is reflected so perfectly that the sky and pond seem to blend together. I think this is a very peaceful painting. The heron stands perfectly still, as if it is waiting for the day to end. Because the sky and water mix together, the whole picture feels like a dream. Looking at it makes me want to slow down and be quiet for a moment.",
+  },
+  {
+    task: "Write a paragraph that responds to this painting: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A painting of a family eating dinner around a round table. Steam rises from bowls of noodles. A grandmother laughs with her head thrown back, and a baby reaches for a spoon.",
+    model:
+      "This painting shows a family sharing a meal of noodles around a round table. The grandmother is laughing with her head thrown back, and a baby reaches for a spoon. I think this painting is full of happiness. The steam rising from the bowls makes the meal look warm and delicious. The grandmother's big laugh makes me feel like someone just told a funny story. The round table lets everyone see each other's faces. The painting shows that sharing food is about sharing time with the people you love.",
+  },
+  {
+    task: "Write a paragraph that responds to this sculpture: describe what it shows, say what you think of it and explain why.",
+    source: "A sculpture made of hundreds of old keys welded together into the shape of a bird spreading its wings.",
+    model:
+      "This sculpture shows a bird spreading its wings, but it is made entirely of hundreds of old keys. I think it is a clever and meaningful sculpture. Keys usually lock and unlock doors, so a bird made of keys makes me think of freedom, as if the bird has unlocked a cage and is about to fly away. The old keys might once have opened many different homes, so the bird could also be carrying lots of memories. I like how the artist turned ordinary objects into something that seems ready to soar.",
+  },
+  {
+    task: "Write a paragraph that responds to this painting: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A painting of a girl standing alone at the edge of a playground while other children play together in the background. She holds one end of a jump rope, and the other end lies on the ground.",
+    model:
+      "This painting shows a girl standing by herself at the edge of a playground while other children play behind her. She holds one end of a jump rope, but the other end lies on the ground. I think this painting is sad but also hopeful. The rope lying on the ground shows that she needs someone to play with, because you cannot jump rope alone. But she is still holding her end, as if she is waiting for someone to pick up the other one. The painting makes me want to be the person who picks it up.",
+  },
+  {
+    task: "Write a paragraph that responds to this painting: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A painting of a busy beehive. Golden honeycomb fills the picture, and dozens of bees crawl over it. One bee in the center carries a tiny drop of nectar.",
+    model:
+      "This painting shows a close view of a beehive, with golden honeycomb and many busy bees. In the center, one bee carries a tiny drop of nectar. I think this painting is about teamwork. All the bees are working at the same time, and each one has a job. The bee with the nectar shows that even the smallest effort adds to something bigger, like the honey filling the comb. The warm golden colors make the hive look cozy and rich. It makes me admire how much tiny creatures can build together.",
+  },
+  {
+    task: "Write a paragraph that responds to this sculpture: describe what it shows, say what you think of it and explain why.",
+    source:
+      "A sculpture of a boy sitting on a rock, reading a book. The book is open, and paper birds seem to fly out of its pages into the air above him.",
+    model:
+      "This sculpture shows a boy reading on a rock while paper birds fly out of his open book. I think this is a magical sculpture about the power of reading. The birds flying out of the pages show how stories can carry your imagination far away. The boy is sitting still, but his mind seems to be flying with the birds. I love that the birds are made of paper, just like the pages of a book. The sculpture reminds me of how I feel when a good story takes me somewhere new.",
+  },
 ];
 
 /** artDetailsBank asks for a response to a work of art whose opinion rests on details of the work. */
@@ -305,6 +443,63 @@ const artDetailsBank: readonly WritingItem[] = [
       "A painting of a girl standing at the top of a high diving board. Below her, the pool is bright blue. Her toes curl over the edge, and her arms are held out to the sides. In the stands, a small crowd watches.",
     model:
       "This painting shows a girl at the top of a high diving board, with a bright blue pool far below. I think the painting is full of suspense. Her toes curling over the edge show that she is nervous and holding on. Her arms held out to the sides make it look as though she is about to jump or is trying to keep her balance. The watching crowd adds to the pressure. I wanted to know whether she jumped.",
+  },
+
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of an old fisherman mending a net on a dock at dawn. His hands are rough and wrinkled. Beside him, a young boy watches closely, holding a piece of the net.",
+    model:
+      "This painting shows an old fisherman mending his net at dawn while a young boy watches. I think the painting is about passing knowledge from one generation to the next. First, the fisherman's rough, wrinkled hands show that he has done this work for many years. Second, the boy is holding a piece of the net, which tells me he is learning to do it himself. The early morning light also makes it feel like a new beginning. Together, these details show how skills are handed down.",
+  },
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of a garden after a storm. Broken branches lie on the ground, but one red tulip stands straight up. Drops of water shine on its petals in the sunlight.",
+    model:
+      "This painting shows a garden that has just been hit by a storm. I think it is a painting about strength. First, broken branches lie all over the ground, which shows how fierce the storm was. Second, in the middle of the damage, one red tulip still stands straight up. The water drops shining on its petals in the sunlight make it look proud, as if it survived the storm. These details show that even something small and delicate can be strong.",
+  },
+  {
+    task: "Write a paragraph about this sculpture. Say what you think of it, and point to at least two details of the sculpture that show why.",
+    source:
+      "A metal sculpture of a dancer frozen in the middle of a spin. Her skirt flares out, and thin wires curl around her like ribbons of wind.",
+    model:
+      "This sculpture shows a dancer caught in the middle of a spin. I think the sculpture is full of energy, even though it cannot move. First, her skirt flares out wide, just as a real skirt does when someone turns quickly. Second, thin wires curl around her like ribbons of wind, which makes it look as if the air is moving with her. These details make the hard metal seem light and alive, and I can almost hear the music she is dancing to.",
+  },
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of a classroom at the end of the day. The chairs are on the desks, and the board still has math problems on it. A single lunchbox has been left behind under a desk.",
+    model:
+      "This painting shows an empty classroom at the end of the school day. I think it feels quiet and a little lonely. First, the chairs are already turned up on the desks, which shows that everyone has gone home. Second, a single lunchbox has been left behind under one desk, which makes me wonder about the child who forgot it. The math problems still on the board remind me of the noisy day that just ended. These details make the silence of the room feel even bigger.",
+  },
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of two old friends playing chess in a park. One man is smiling, with his hand over a piece. The other leans forward with his chin on his fist, thinking hard. Autumn leaves fall around them.",
+    model:
+      "This painting shows two old friends playing chess in a park. I think the painting is about friendship and enjoying time together. First, one man is smiling with his hand over a chess piece, as if he has just thought of a clever move. Second, his friend leans forward with his chin on his fist, thinking hard, so I can tell the game is close. The falling autumn leaves suggest that they have been friends for many years. These details make the scene feel warm and peaceful.",
+  },
+  {
+    task: "Write a paragraph about this sculpture. Say what you think of it, and point to at least two details of the sculpture that show why.",
+    source:
+      "A stone sculpture of a mother holding a baby high above her head. The mother's face is turned up, smiling, and the baby's arms are stretched wide.",
+    model:
+      "This sculpture shows a mother lifting her baby high above her head. I think it is a joyful sculpture about love. First, the mother's face is turned up toward the baby, and she is smiling, which shows how proud and happy she is. Second, the baby's arms are stretched wide, as if the baby is flying or reaching for the sky. Even though the sculpture is made of heavy stone, these details make it feel light and full of happiness.",
+  },
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of a narrow street in the rain at night. Shop windows glow yellow, and their light reflects in puddles on the street. A person with a red umbrella walks away from the viewer.",
+    model:
+      "This painting shows a narrow street on a rainy night. I think the painting is calm and a little mysterious. First, the glowing yellow shop windows reflect in the puddles, so the whole street shines even in the dark. Second, a person with a red umbrella is walking away, and I cannot see their face, which makes me wonder where they are going. The red umbrella stands out against the dark colors. These details make an ordinary rainy night feel beautiful.",
+  },
+  {
+    task: "Write a paragraph about this painting. Say what you think of it, and point to at least two details of the painting that show why.",
+    source:
+      "A painting of a tiny boat with a white sail on a huge, calm blue sea. There is no land in sight, and a few seagulls fly overhead.",
+    model:
+      "This painting shows a tiny sailboat alone on a huge, calm sea. I think it is a painting about adventure and freedom. First, there is no land anywhere in sight, which makes me feel that the sailor has gone far away to explore. Second, the sea is calm and blue, so the journey looks peaceful rather than scary. The seagulls flying overhead make me think land might be closer than it seems. These details make me want to set sail and discover something new.",
   },
 ];
 

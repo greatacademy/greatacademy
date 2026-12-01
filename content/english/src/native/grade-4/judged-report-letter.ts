@@ -67,6 +67,47 @@ const reportBank: readonly WritingItem[] = [
     model:
       "A Sea of Grass\nGrasslands are wide, flat lands where grass grows instead of trees. They get more rain than deserts but not enough for forests. The prairies of North America and the steppes of Asia are both grasslands, and in summer their grass can grow taller than a child.\n\nAnimals of the Grasslands\nMany animals live among the grass. Prairie dogs dig long tunnels under the ground, and hawks circle above, watching for them. Long ago, millions of bison grazed the prairies. Grasslands may look empty, but they are full of life.",
   },
+
+  {
+    task: "Write a report of two paragraphs about the ocean shore. Give the first paragraph the heading Tides and the second the heading Tide Pools.",
+    model:
+      "Tides\nThe ocean shore changes twice every day because of tides. A tide is the rise and fall of the sea. At high tide, waves cover the sand and rocks. At low tide, the water pulls back and leaves wet beaches behind.\n\nTide Pools\nWhen the tide goes out, small pools of seawater stay trapped between the rocks. These tide pools are home to crabs, sea stars and tiny fish. Sea anemones close up like flowers to keep from drying out. A tide pool is like a little ocean that waits for the sea to return.",
+  },
+  {
+    task: "Write a report of two paragraphs about caves. Give the first paragraph the heading How Caves Form and the second the heading Life in the Dark.",
+    model:
+      "How Caves Form\nMany caves form when rainwater slowly dissolves rock called limestone. Over thousands of years, the water carves tunnels and rooms under the ground. Drips of water leave behind minerals that grow into icicle shapes called stalactites.\n\nLife in the Dark\nDeep inside a cave, there is no sunlight at all. Some cave fish have no eyes because they do not need them. Bats sleep in caves during the day and fly out at night to hunt insects. Even in total darkness, caves are full of life.",
+  },
+  {
+    task: "Write a report of two paragraphs about rivers. Give the first paragraph the heading Where Rivers Begin and the second the heading Where Rivers End.",
+    model:
+      "Where Rivers Begin\nMost rivers begin high in the mountains. Melting snow and rain trickle down the slopes and join together into small streams. As more streams meet, the water grows into a river that flows downhill.\n\nWhere Rivers End\nAt the end of its journey, a river reaches a lake or the sea. This place is called the mouth of the river. There, the river drops the sand and mud it has carried, which can build new land called a delta. A river is always moving from its start to its end.",
+  },
+  {
+    task: "Write a report of two paragraphs about the Arctic tundra in summer. Give the first paragraph the heading Long Days and the second the heading Summer Visitors.",
+    model:
+      "Long Days\nIn the Arctic summer, the sun shines almost all day and night. The top layer of frozen ground melts, and small flowers and mosses grow quickly. The tundra turns green for only a few short weeks.\n\nSummer Visitors\nMany animals travel to the tundra in summer. Caribou walk hundreds of miles to eat the fresh plants. Birds such as geese fly in to build nests and raise their chicks. When the cold returns, most of these visitors leave again.",
+  },
+  {
+    task: "Write a report of two paragraphs about volcanic islands. Give the first paragraph the heading How the Islands Grew and the second the heading Plants Arrive.",
+    model:
+      "How the Islands Grew\nSome islands are the tops of volcanoes that rose from the ocean floor. Hot melted rock, called lava, poured out again and again. It cooled and hardened until it built a mountain tall enough to rise above the waves. Hawaii was made this way.\n\nPlants Arrive\nAt first, a volcanic island is bare black rock. Then seeds arrive, carried by wind, waves and birds. Ferns and grasses grow in the cracks, and slowly soil forms. After many years, the island becomes green and full of life.",
+  },
+  {
+    task: "Write a report of two paragraphs about ponds. Give the first paragraph the heading Plants of the Pond and the second the heading Animals of the Pond.",
+    model:
+      "Plants of the Pond\nA pond is a small body of still water. Water lilies float on top with their wide, flat leaves. Tall reeds and cattails grow along the edges, and tiny green plants called algae drift in the water.\n\nAnimals of the Pond\nMany animals make their home in or near a pond. Frogs lay eggs that hatch into tadpoles. Dragonflies zoom above the water, and ducks paddle on the surface. A pond is a busy place for plants and animals alike.",
+  },
+  {
+    task: "Write a report of two paragraphs about the African rainforest. Give the first paragraph the heading Layers of Trees and the second the heading Gorillas of the Forest.",
+    model:
+      "Layers of Trees\nThe rainforest of central Africa grows in layers. Giant trees reach high above the rest, and below them the thick canopy blocks most of the sunlight. On the dark forest floor, only plants that need little light can grow.\n\nGorillas of the Forest\nMountain and lowland gorillas live in this forest. They eat leaves, stems and fruit, and they build new nests to sleep in every night. Gorillas live in family groups led by a large male called a silverback. The forest gives them all the food and shelter they need.",
+  },
+  {
+    task: "Write a report of two paragraphs about glaciers. Give the first paragraph the heading What a Glacier Is and the second the heading Glaciers Shape the Land.",
+    model:
+      "What a Glacier Is\nA glacier is a huge, slow river of ice. It forms when snow piles up year after year and presses down into ice. Glaciers are found on high mountains and near the North and South Poles.\n\nGlaciers Shape the Land\nAs a glacier moves, it scrapes the ground beneath it. It carries rocks and pushes soil along. Over thousands of years, glaciers carved deep valleys and left behind lakes when they melted. Many lakes we see today were made by glaciers.",
+  },
 ];
 
 /** reportFactsBank asks for a report of two paragraphs that develops its points with facts and a definition or an example. */
@@ -130,6 +171,47 @@ const reportFactsBank: readonly WritingItem[] = [
     task: "Write a report of two paragraphs about how plants of the tundra survive, each under a heading. Use at least one definition or example.",
     model:
       "Staying Small\nThe tundra is cold and windy, so its plants stay small. Most grow close to the ground, out of the strongest wind. Lichens, which are made of a fungus and a tiny plant living together, cover the rocks like crusts of paint.\n\nA Short Summer\nTundra plants must grow quickly in the short summer. For about two months, the sun shines almost all day and night. Flowers such as the arctic poppy bloom fast and turn to follow the sun. By the time the snow returns, their seeds are ready for the next year.",
+  },
+
+  {
+    task: "Write a report of two paragraphs about how bears get ready for winter, each under a heading. Use at least one definition or example.",
+    model:
+      "Eating a Lot\nIn autumn, bears eat as much food as they can. They munch on berries, nuts and fish. A brown bear can gain more than a kilogram of weight a day. This extra fat will keep the bear alive during the winter.\n\nSleeping Through the Cold\nWhen the snow comes, bears crawl into a den, such as a cave or a hollow log. They go into a deep sleep called hibernation, which means resting for a long time while the body slows down. Their hearts beat more slowly, and they do not eat for months.",
+  },
+  {
+    task: "Write a report of two paragraphs about how ocean animals hide, each under a heading. Use at least one definition or example.",
+    model:
+      "Changing Colors\nMany ocean animals hide by blending in. This is called camouflage, which means having colors or shapes that match the surroundings. For example, an octopus can change the color of its skin in less than a second to look like rock or sand.\n\nHiding in Plain Sight\nOther animals use their shape to stay safe. A leafy sea dragon looks like floating seaweed. Flatfish lie on the sea floor and cover themselves with sand. Hiding helps these animals escape hungry predators.",
+  },
+  {
+    task: "Write a report of two paragraphs about how volcanoes affect people, each under a heading. Use at least one definition or example.",
+    model:
+      "Danger From Volcanoes\nWhen a volcano erupts, it can be very dangerous. Lava can burn homes, and clouds of ash can cover whole towns. For example, in the year 79, the volcano Vesuvius buried the Roman city of Pompeii under ash.\n\nGifts From Volcanoes\nVolcanoes also help people. Volcanic ash makes soil rich, so farmers can grow good crops nearby. Some countries, such as Iceland, use the heat underground to warm homes. This kind of energy is called geothermal energy, which means heat from inside the Earth.",
+  },
+  {
+    task: "Write a report of two paragraphs about why bees are important, each under a heading. Use at least one definition or example.",
+    model:
+      "Making Food Grow\nBees are important because they pollinate plants. To pollinate means to carry pollen from one flower to another so the plant can make fruit and seeds. Apples, almonds and strawberries all need bees to grow.\n\nBees in Danger\nToday, many bees are in trouble. Some chemicals used on farms can harm them, and there are fewer wild flowers for them to visit. People can help by planting flowers and not using sprays in their gardens. Without bees, many of our favorite foods would disappear.",
+  },
+  {
+    task: "Write a report of two paragraphs about how penguins live in Antarctica, each under a heading. Use at least one definition or example.",
+    model:
+      "Built for the Cold\nAntarctica is the coldest place on Earth, but emperor penguins live there all year. They have thick feathers and a layer of fat to keep warm. In fierce storms, they stand close together in a big group called a huddle and take turns in the warm middle.\n\nRaising Chicks\nEmperor penguin fathers keep the egg warm on their feet for about two months while the mothers hunt at sea. When the mothers return, they feed the chicks with fish. Working together helps the penguins survive the freezing winter.",
+  },
+  {
+    task: "Write a report of two paragraphs about how a desert oasis supports life, each under a heading. Use at least one definition or example.",
+    model:
+      "What an Oasis Is\nAn oasis is a green place in the desert where there is water. The water usually comes from under the ground and bubbles up as a spring. Date palms and other plants grow around it.\n\nA Place to Stop\nFor thousands of years, oases have been important to travelers. Camel caravans crossing the Sahara stopped at oases to drink and rest. Birds and animals visit them too. In a land of sand, an oasis is a place where life gathers.",
+  },
+  {
+    task: "Write a report of two paragraphs about how earthworms help the soil, each under a heading. Use at least one definition or example.",
+    model:
+      "Moving Through Soil\nEarthworms spend their lives tunneling through the soil. Their tunnels let air and water reach the roots of plants. A single field can hold more than a million earthworms. They are like tiny farmers working underground.\n\nMaking Soil Rich\nEarthworms eat dead leaves and bits of plants. What comes out of their bodies is called castings, which are full of nutrients that help plants grow. For example, gardeners often add worms to compost to turn kitchen scraps into rich soil.",
+  },
+  {
+    task: "Write a report of two paragraphs about how mangrove forests protect coasts, each under a heading. Use at least one definition or example.",
+    model:
+      "Trees in Salt Water\nMangroves are trees that grow along tropical coasts in salty water. Their roots stick up out of the mud like stilts. These roots hold the trees steady when the tide comes in and goes out.\n\nShields for the Shore\nMangrove forests protect the coast from storms. Their thick roots slow down big waves and stop the land from washing away. This is called preventing erosion, which means stopping land from being worn away. Fish and crabs also shelter among the roots.",
   },
 ];
 
@@ -195,6 +277,47 @@ const letterBank: readonly WritingItem[] = [
     model:
       "Dear Members of the Town Council,\n\nI am asking you to add insulation to the walls and roof of the community center. In winter, the building is always cold, even with the heaters on all day. Insulation keeps heat inside a building, so the heaters would not have to work so hard. A house with good insulation can use about half as much energy for heating. This change would save money and make the center warmer for everyone.\n\nThank you for your time.\n\nSincerely,\nRosa Lindqvist",
   },
+
+  {
+    task: "Write a letter to your principal asking for a school vegetable garden that uses rainwater.",
+    model:
+      "Dear Principal Ortiz,\n\nI am writing to ask that our school build a small vegetable garden watered with rainwater. First, we could collect rain from the roof in barrels instead of using tap water, which saves water and the energy used to pump it. Second, students would learn how food grows and could eat fresh vegetables at lunch. My class would be glad to plant the seeds and look after the garden.\n\nThank you for considering my idea.\n\nYours sincerely,\nLeo Park",
+  },
+  {
+    task: "Write a letter to your town council asking it to switch off the lights in empty office buildings at night.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to make sure the lights in empty office buildings are switched off at night. When I walk home with my family in the evening, many offices are lit up with no one inside. This wastes a lot of electricity. Turning the lights off would save money and make the night sky darker, which also helps birds that fly at night. Please think about asking building owners to use timers.\n\nThank you for considering my idea.\n\nYours sincerely,\nAisha Rahman",
+  },
+  {
+    task: "Write a letter to your principal asking the school to use reusable water bottles instead of plastic ones.",
+    model:
+      "Dear Principal Novak,\n\nI am writing to ask that our school stop selling plastic water bottles and give every student a reusable one. Making plastic bottles uses a lot of energy and oil, and most of them are thrown away after one drink. If we fill reusable bottles at water fountains, we would make much less rubbish. Our class could design a school logo to print on the new bottles.\n\nThank you for considering my idea.\n\nYours sincerely,\nSam Okafor",
+  },
+  {
+    task: "Write a letter to your town council asking it to add more bike racks in the town center.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to put more bike racks in the town center. Many families would cycle to the shops, but there is nowhere safe to lock a bike. More bike racks would encourage people to leave their cars at home. This would save fuel and make the air cleaner. I think the square by the library would be a perfect place to start.\n\nThank you for considering my idea.\n\nYours sincerely,\nHana Sato",
+  },
+  {
+    task: "Write a letter to your principal asking the school to close the curtains on hot afternoons instead of turning on the air conditioning.",
+    model:
+      "Dear Principal Adams,\n\nI am writing to ask that teachers close the curtains on hot afternoons before turning on the air conditioning. The sun shines straight into our classrooms after lunch and makes them very warm. Closed curtains keep out much of that heat, so the air conditioners would not need to work so hard. This would save a lot of electricity in summer. Students could take turns being the class curtain helper.\n\nThank you for considering my idea.\n\nYours sincerely,\nDiego Ramos",
+  },
+  {
+    task: "Write a letter to your town council asking it to start a used clothes swap day.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to hold a clothes swap day in the town hall once a month. Making new clothes uses a lot of water and energy. At a swap day, families could bring clothes that no longer fit and take home ones they need. This would save money and keep clothes out of the rubbish. My family would be happy to help set up the tables.\n\nThank you for considering my idea.\n\nYours sincerely,\nNora Kim",
+  },
+  {
+    task: "Write a letter to your principal asking the school to print on both sides of the paper.",
+    model:
+      "Dear Principal Fischer,\n\nI am writing to ask that our school print on both sides of every sheet of paper. Our school uses many boxes of paper each month. Printing on both sides would cut the paper we use almost in half. Making paper takes trees, water and energy, so using less helps the planet and saves the school money. Our class could put reminder notes beside every printer.\n\nThank you for considering my idea.\n\nYours sincerely,\nBen Walker",
+  },
+  {
+    task: "Write a letter to your town council asking it to replace the old school buses with electric buses.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to replace our old school buses with electric buses when they need to be changed. The old buses are noisy and blow out dark smoke at the bus stop. Electric buses make no smoke and are much quieter. They are also cheaper to run because electricity costs less than diesel fuel. Cleaner buses would mean healthier air for every student who waits at the stop.\n\nThank you for considering my idea.\n\nYours sincerely,\nPriya Nair",
+  },
 ];
 
 /** letterFactsBank asks for a persuasive letter whose reasons are backed by facts, written for its reader. */
@@ -258,6 +381,47 @@ const letterFactsBank: readonly WritingItem[] = [
     task: "Write a letter to your town council asking it to hold a yearly Energy Saving Week in town. Back your reasons with facts.",
     model:
       "Dear Members of the Council,\n\nI am writing to ask you to hold an Energy Saving Week in our town every spring. During the week, families could try to turn off lights, walk instead of drive and unplug machines. In another town, an event like this helped families cut their energy use by about a tenth that week, and many kept the habits afterward. It would also bring the town together.\n\nThank you for considering my idea.\n\nSincerely,\nNoah Bennett",
+  },
+
+  {
+    task: "Write a letter to your principal asking the school to switch to LED lights in the gym. Back your reasons with facts.",
+    model:
+      "Dear Principal Morris,\n\nI am writing to ask that our school replace the old lights in the gym with LED lights. LED lights use about three quarters less electricity than old bulbs, and they can last more than ten times longer. Our gym has sixty lights that are on for most of the day, so the savings would be large. The money saved could buy new sports equipment.\n\nThank you for considering my idea.\n\nYours sincerely,\nOliver Grant",
+  },
+  {
+    task: "Write a letter to your town council asking it to plant a row of trees along Main Street. Back your reasons with facts.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to plant a row of trees along Main Street. Trees give shade, and shady streets can be several degrees cooler in summer. Cooler streets mean that shops and homes need less air conditioning. One large tree can also soak up a lot of carbon dioxide every year.\n\nThank you for considering my idea.\n\nYours sincerely,\nLucia Fernandez",
+  },
+  {
+    task: "Write a letter to your principal asking the school to start a walking school bus. Back your reasons with facts.",
+    model:
+      "Dear Principal Hughes,\n\nI am writing to ask that our school start a walking school bus, where a group of children walks to school together with a parent. In our class survey, more than half of us live less than one kilometer from school, yet most of us arrive by car. Every car trip burns fuel and adds smoke to the air. Walking together is safe, healthy and free.\n\nThank you for considering my idea.\n\nYours sincerely,\nKai Thompson",
+  },
+  {
+    task: "Write a letter to your town council asking it to put recycling bins in every park. Back your reasons with facts.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to put recycling bins in every park. Last Saturday, my family counted thirty cans and bottles in the rubbish bins at River Park. Recycling one aluminum can saves enough energy to run a television for about three hours. With recycling bins, all those cans could be used again.\n\nThank you for considering my idea.\n\nYours sincerely,\nMei Lin",
+  },
+  {
+    task: "Write a letter to your principal asking the school to turn the computer screens off during lunch. Back your reasons with facts.",
+    model:
+      "Dear Principal Evans,\n\nI am writing to ask that every class turn off its computer screens during the lunch break. A computer screen left on uses energy even when no one is looking at it. Our school has more than one hundred screens, and lunch lasts an hour. Switching them off every day would save hundreds of hours of electricity in a single school year.\n\nThank you for considering my idea.\n\nYours sincerely,\nJacob Silva",
+  },
+  {
+    task: "Write a letter to your town council asking it to light the sports field with solar lights. Back your reasons with facts.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to use solar-powered lights at the town sports field. Solar lights collect energy from the sun during the day and shine at night without using electricity from the grid. They need no cables, so they are cheaper to put in. Many towns already use them in parks and on paths.\n\nThank you for considering my idea.\n\nYours sincerely,\nAmara Osei",
+  },
+  {
+    task: "Write a letter to your principal asking the school to collect rainwater for the toilets. Back your reasons with facts.",
+    model:
+      "Dear Principal Wright,\n\nI am writing to ask that our school collect rainwater from the roof and use it to flush the toilets. Flushing toilets uses a large part of the water a school needs every day. Our town gets plenty of rain, and a big roof can collect thousands of liters in a single storm. Using rainwater would save clean drinking water and lower the school's water bill.\n\nThank you for considering my idea.\n\nYours sincerely,\nFelix Wagner",
+  },
+  {
+    task: "Write a letter to your town council asking it to start a shared bicycle program. Back your reasons with facts.",
+    model:
+      "Dear Members of the Town Council,\n\nI am writing to ask the council to start a shared bicycle program in our town. In cities that have shared bikes, many short trips are made by bike instead of by car. A car trip of three kilometers burns fuel and makes air pollution, but a bike trip makes none. Shared bikes would also help people who cannot afford their own.\n\nThank you for considering my idea.\n\nYours sincerely,\nZara Ahmed",
   },
 ];
 
