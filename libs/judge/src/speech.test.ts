@@ -1,3 +1,4 @@
+import { heardResponse, MAX_HEARD_CHARS } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import {
@@ -64,6 +65,82 @@ describe("Azure", () => {
     expect(heardFromAzure({ RecognitionStatus: "NoMatch" }, 2)).toEqual({ text: "", confidence: 0, seconds: 2 });
   });
 
+  it("keeps the sounds of a word heard less than certainly, with the sound heard most likely", () => {
+    const sound = (Phoneme: string, best: [string, number][]) => ({
+      Phoneme,
+      PronunciationAssessment: { NBestPhonemes: best.map(([p, Score]) => ({ Phoneme: p, Score })) },
+    });
+    const heard = heardFromAzure(
+      {
+        RecognitionStatus: "Success",
+        NBest: [
+          {
+            Confidence: 0.9,
+            Display: "Ship.",
+            Words: [
+              {
+                Word: "ship",
+                AccuracyScore: 62,
+                Phonemes: [
+                  sound("ʃ", [
+                    ["ʃ", 100],
+                    ["tʃ", 84],
+                  ]),
+                  sound("ɪ", [
+                    ["i", 100],
+                    ["eɪ", 2],
+                    ["ɪ", 1],
+                  ]),
+                  sound("p", [
+                    ["p", 100],
+                    ["i", 65],
+                  ]),
+                  sound("x", [["p", 100]]),
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      1,
+    );
+    expect(heard.words).toEqual([
+      {
+        word: "ship",
+        accuracy: 62,
+        sounds: [
+          { sound: "x", score: 0, heard: "p" },
+          { sound: "ɪ", score: 1, heard: "i" },
+        ],
+      },
+    ]);
+  });
+
+  it("keeps what was heard in a long text read with every sound unsure within what a spoken answer takes", () => {
+    const unsure = (p: string) => ({
+      Phoneme: p,
+      NBestPhonemes: [
+        { Phoneme: "ə", Score: 100 },
+        { Phoneme: p, Score: 40 },
+      ],
+    });
+    const word = {
+      Word: "understanding",
+      AccuracyScore: 40,
+      Phonemes: ["ʌ", "n", "d", "ɚ", "s", "t", "æ", "n", "d", "ɪ", "ŋ"].map(unsure),
+    };
+    const display = Array.from({ length: 45 }, () => "understanding").join(" ");
+    const heard = heardFromAzure(
+      {
+        RecognitionStatus: "Success",
+        NBest: [{ Confidence: 0.9, Display: display, Lexical: display, AccuracyScore: 40, Words: Array(45).fill(word) }],
+      },
+      30,
+    );
+    expect(heard.words?.every((w) => w.sounds?.length === 2)).toBe(true);
+    expect(heardResponse(heard).length).toBeLessThan(MAX_HEARD_CHARS);
+  });
+
   it("sends the reference for assessment, and keeps only a reason when it fails", async () => {
     let sent: Request | undefined;
     const ok = azureSpeech({ baseUrl: "https://eastus.api.cognitive.microsoft.com", apiKey: "k" }, async (url, init) => {
@@ -74,7 +151,16 @@ describe("Azure", () => {
     expect(heard.text).toBe("Hi.");
     expect(sent?.url).toContain("eastus.stt.speech.microsoft.com");
     expect(sent?.url).toContain("language=en-US");
-    expect(JSON.parse(atob(sent!.headers.get("Pronunciation-Assessment")!)).ReferenceText).toBe("Hi.");
+    // atob gives bytes as Latin-1; IPA in the header would need decoding, but the request carries none.
+    expect(JSON.parse(atob(sent!.headers.get("Pronunciation-Assessment")!))).toMatchObject({
+      ReferenceText: "Hi.",
+      Granularity: "Phoneme",
+      PhonemeAlphabet: "IPA",
+      NBestPhonemeCount: 5,
+    });
+    await ok.hear({ wav: writeWav(second), language: "en-GB", seconds: 1, reference: "Hi." });
+    expect(JSON.parse(atob(sent!.headers.get("Pronunciation-Assessment")!))).toMatchObject({ Granularity: "Word" });
+    expect(JSON.parse(atob(sent!.headers.get("Pronunciation-Assessment")!)).NBestPhonemeCount).toBeUndefined();
     const down = azureSpeech(
       { baseUrl: "https://eastus.api.cognitive.microsoft.com", apiKey: "k" },
       async () => new Response("secret", { status: 401 }),

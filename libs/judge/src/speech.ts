@@ -1,4 +1,4 @@
-import type { Heard, HeardWord } from "@ga/content";
+import type { Heard, HeardSound, HeardWord } from "@ga/content";
 
 import { iflytekSpeech, isIflytek } from "./iflytek.ts";
 
@@ -130,12 +130,45 @@ export function azureRegion(baseUrl: string): string {
   return new URL(baseUrl).hostname.split(".")[0]!;
 }
 
+/** AzurePhoneme is a sound of a word in Azure's detailed result, with the sounds it heard there when asked for them. */
+interface AzurePhoneme {
+  readonly Phoneme?: string;
+  readonly NBestPhonemes?: readonly { readonly Phoneme?: string; readonly Score?: number }[];
+  readonly PronunciationAssessment?: { readonly NBestPhonemes?: readonly { readonly Phoneme?: string; readonly Score?: number }[] };
+}
+
 /** AzureWord is a word of Azure's detailed result, in the older flat form or the newer nested one. */
 interface AzureWord {
   readonly Word?: string;
   readonly AccuracyScore?: number;
   readonly ErrorType?: string;
   readonly PronunciationAssessment?: { readonly AccuracyScore?: number; readonly ErrorType?: string };
+  readonly Phonemes?: readonly AzurePhoneme[];
+}
+
+/** SOUND_CANDIDATES is how many sounds Azure names for each sound of a word, most likely first. */
+const SOUND_CANDIDATES = 5;
+
+/**
+ * MAX_WORD_SOUNDS and KEPT_BELOW bound the sounds of a word that are kept, the weakest two scored below 90, so that what
+ * was heard in a text of 45 words read aloud stays well within MAX_HEARD_CHARS.
+ */
+const MAX_WORD_SOUNDS = 2;
+const KEPT_BELOW = 90;
+
+/** soundsOf are the sounds of a word Azure heard less likely than KEPT_BELOW, weakest first, with the sound heard most likely. */
+function soundsOf(w: AzureWord): HeardSound[] {
+  return (w.Phonemes ?? [])
+    .flatMap((p): HeardSound[] => {
+      const best = p.PronunciationAssessment?.NBestPhonemes ?? p.NBestPhonemes;
+      if (!p.Phoneme || !best?.length) return [];
+      const score = best.find((n) => n.Phoneme === p.Phoneme)?.Score ?? 0;
+      if (score >= KEPT_BELOW) return [];
+      const top = best[0]?.Phoneme;
+      return [{ sound: p.Phoneme, score, ...(top && top !== p.Phoneme && { heard: top }) }];
+    })
+    .sort((a, b) => a.score - b.score)
+    .slice(0, MAX_WORD_SOUNDS);
 }
 
 interface AzureBest {
@@ -179,7 +212,8 @@ export function heardFromAzure(r: AzureResult, seconds: number): Heard {
     if (!w.Word) return [];
     const a = w.PronunciationAssessment?.AccuracyScore ?? w.AccuracyScore;
     const e = ERRORS[w.PronunciationAssessment?.ErrorType ?? w.ErrorType ?? ""];
-    return [{ word: w.Word, ...(a !== undefined && { accuracy: a }), ...(e && { error: e }) }];
+    const sounds = soundsOf(w);
+    return [{ word: w.Word, ...(a !== undefined && { accuracy: a }), ...(e && { error: e }), ...(sounds.length > 0 && { sounds }) }];
   });
   return {
     text: best.Display ?? r.DisplayText ?? best.Lexical ?? "",
@@ -269,9 +303,12 @@ export function azureSpeech(config: SpeechConfig, fetcher: typeof fetch = fetch)
           JSON.stringify({
             ReferenceText: request.reference,
             GradingSystem: "HundredMark",
-            Granularity: "Word",
             Dimension: "Comprehensive",
             EnableMiscue: true,
+            // Only en-US names the sounds heard: each sound with the sounds most likely said there, in IPA.
+            ...(request.language === "en-US"
+              ? { Granularity: "Phoneme", PhonemeAlphabet: "IPA", NBestPhonemeCount: SOUND_CANDIDATES }
+              : { Granularity: "Word" }),
           }),
         );
       }
