@@ -61,6 +61,11 @@ export interface SpeechExpected {
   readonly accept?: readonly string[];
   /** minAccuracy is the pronunciation accuracy needed when pronunciation was assessed (*starting* 60). */
   readonly minAccuracy?: number;
+  /**
+   * minWordsPerMinute is the pace a text read aloud needs, in words heard in order per minute of speech
+   * (wordsPerMinute), for a timed reading.
+   */
+  readonly minWordsPerMinute?: number;
 }
 
 /** MIN_CONFIDENCE is the confidence below which a recording that would be wrong is asked again and counts nothing (*starting*). */
@@ -412,7 +417,7 @@ function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
  * they sound where a service spells them otherwise (asWritten), and, when
  * pronunciation was assessed, an accuracy that an understood accent reaches and, where the assessment names the sounds
  * heard, each sound expected heard as likely as MIN_SOUND_SCORE, and no part of a Chinese syllable said wrong;
- * saying a sentence needs one of the accepted sentences, word for word.
+ * a timed reading also needs minWordsPerMinute; saying a sentence needs one of the accepted sentences, word for word.
  */
 export const speechChecker: Checker = {
   id: "speech",
@@ -464,6 +469,18 @@ export const speechChecker: Checker = {
           : t("Listen again and copy the sounds closely.", "再听一遍，仔细模仿其中的音。"),
       };
     }
+    const pace = e.minWordsPerMinute;
+    if (pace !== undefined && heard.seconds > 0) {
+      const read = wordsPerMinute(e.reference ?? "", heard);
+      if (read < pace)
+        return {
+          correct: false,
+          feedback: t(
+            `You read every word, at ${read} words a minute; the aim is ${pace}. Read it again in phrases, without stopping at each word.`,
+            `每个词都读到了，速度是每分钟 ${read} 个词；目标是 ${pace} 个。再读一遍，按意群连着读，不要每个词都停一下。`,
+          ),
+        };
+    }
     return { correct: true };
   },
 };
@@ -480,5 +497,6 @@ export function speechExpected(v: Json): v is Json & SpeechExpected {
   if (!v || typeof v !== "object" || Array.isArray(v)) return false;
   const o = v as Record<string, Json>;
   if (o.mode === "say") return Array.isArray(o.accept) && o.accept.length > 0 && o.accept.every((a) => typeof a === "string");
+  if (o.minWordsPerMinute !== undefined && !(typeof o.minWordsPerMinute === "number" && o.minWordsPerMinute > 0)) return false;
   return (o.mode === "repeat" || o.mode === "read") && typeof o.reference === "string" && spokenWords(o.reference).length > 0;
 }

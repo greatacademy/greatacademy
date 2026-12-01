@@ -7,6 +7,7 @@ import {
   parseHeard,
   referencePhrases,
   speechChecker,
+  speechExpected,
   spokenWords,
   wordsPerMinute,
 } from "./speech.ts";
@@ -220,6 +221,16 @@ describe("speechChecker", () => {
 
   it("measures words per minute of the reference", () => {
     expect(wordsPerMinute("one two three four", { text: "one two three four", confidence: 1, seconds: 2 })).toBe(120);
+  });
+
+  it("needs a timed reading at its pace, and says how fast it was read", () => {
+    const timed = { mode: "read", reference: "one two three four", minWordsPerMinute: 100 };
+    const at = (seconds: number) => heardResponse({ text: "one two three four", confidence: 1, seconds });
+    expect(speechChecker.check(timed, at(2)).correct).toBe(true);
+    const slow = speechChecker.check(timed, at(4));
+    expect(slow.correct).toBe(false);
+    expect(slow.feedback?.en).toContain("60 words a minute");
+    expect(speechExpected({ ...timed, minWordsPerMinute: 0 })).toBe(false);
   });
 });
 
