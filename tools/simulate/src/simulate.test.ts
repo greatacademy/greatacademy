@@ -15,10 +15,11 @@ describe("simulated students of English", () => {
   const course = (ability: number, xpPerDay: number) =>
     Array.from({ length: 5 }, (_, i) => simulate(english, "english-grade-1", { ability, xpPerDay }, i + 1));
 
-  it("finish the broad course with fewer explicit reviews than a math course of its breadth", { timeout: 120_000 }, () => {
+  it("finish the broad course with fewer explicit reviews than a math course of its breadth", { timeout: 240_000 }, () => {
     const typical = course(0.85, 30);
     expect(typical.every((r) => r.finished)).toBe(true);
-    expect(mean(typical.map((r) => r.reviewsPerTopic))).toBeLessThan(3);
+    const math = Array.from({ length: 5 }, (_, i) => simulate(subject, "3rd-grade-math", { ability: 0.85, xpPerDay: 30 }, i + 1));
+    expect(mean(typical.map((r) => r.reviewsPerTopic))).toBeLessThan(mean(math.map((r) => r.reviewsPerTopic)));
   });
 
   it("let struggling students finish", { timeout: 120_000 }, () => {
