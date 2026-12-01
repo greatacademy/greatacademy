@@ -319,6 +319,13 @@ ruby rt {
   max-height: 18rem;
   overflow: visible;
 }
+.figure-ga .figure-picture {
+  width: 100%;
+  max-width: 12rem;
+  aspect-ratio: 1;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
 .figure-ga svg text {
   fill: currentColor;
   stroke: none;

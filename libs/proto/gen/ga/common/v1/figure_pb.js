@@ -9,7 +9,7 @@ import { file_ga_common_v1_text } from "./text_pb.js";
  * Describes the file ga/common/v1/figure.proto.
  */
 export const file_ga_common_v1_figure = /*@__PURE__*/
-  fileDesc("ChlnYS9jb21tb24vdjEvZmlndXJlLnByb3RvEgxnYS5jb21tb24udjEiNgoGRmlndXJlEgsKA3N2ZxgBIAEoCRIfCgNhbHQYAiABKAsyEi5nYS5jb21tb24udjEuVGV4dGIGcHJvdG8z", [file_ga_common_v1_text]);
+  fileDesc("ChlnYS9jb21tb24vdjEvZmlndXJlLnByb3RvEgxnYS5jb21tb24udjEiRwoGRmlndXJlEgsKA3N2ZxgBIAEoCRIfCgNhbHQYAiABKAsyEi5nYS5jb21tb24udjEuVGV4dBIPCgdwaWN0dXJlGAMgASgJYgZwcm90bzM", [file_ga_common_v1_text]);
 
 /**
  * Describes the message ga.common.v1.Figure.

@@ -73,7 +73,7 @@ export function text(t: Text): MessageInitShape<typeof TextSchema> {
 
 /** figure converts a content figure to its message. */
 export function figure(f: Figure): MessageInitShape<typeof FigureSchema> {
-  return { svg: f.svg, alt: text(f.alt) };
+  return { svg: f.svg, alt: text(f.alt), picture: f.picture ?? "" };
 }
 
 function input(spec: InputSpec): MessageInitShape<typeof InputSchema> {

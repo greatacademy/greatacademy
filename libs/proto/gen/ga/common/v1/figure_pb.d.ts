@@ -15,7 +15,10 @@ export declare const file_ga_common_v1_figure: GenFile;
  * Figure is a static drawing. svg is a self-contained SVG document limited to
  * drawing elements and drawn in currentColor; a client colors elements with
  * class "accent" (the subject of the figure), "action" (what is done to it) and
- * "result" (what comes out). alt describes it for screen readers.
+ * "result" (what comes out). alt describes it for screen readers. picture, when
+ * set, is a color illustration of the same thing by its path from the site's
+ * root without an extension; a client shows the square file picture + ".webp"
+ * in place of the drawing, and the drawing if it cannot load.
  *
  * @generated from message ga.common.v1.Figure
  */
@@ -29,6 +32,11 @@ export declare type Figure = Message<"ga.common.v1.Figure"> & {
    * @generated from field: ga.common.v1.Text alt = 2;
    */
   alt?: Text | undefined;
+
+  /**
+   * @generated from field: string picture = 3;
+   */
+  picture: string;
 };
 
 /**

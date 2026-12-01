@@ -419,6 +419,12 @@ describe("figureIssue", () => {
   it("requires alt text in every locale", () => {
     expect(figureIssue({ svg: '<svg viewBox="0 0 1 1"></svg>', alt: { en: "x", "zh-CN": "" } })).toContain("alt");
   });
+  it("accepts a color picture by an illustration's path, and nothing else", () => {
+    const svg = '<svg viewBox="0 0 1 1"></svg>';
+    expect(figureIssue({ svg, alt, picture: "illustrations/english/word-cat" })).toBeUndefined();
+    expect(figureIssue({ svg, alt, picture: "https://example.com/cat" })).toContain("picture");
+    expect(figureIssue({ svg, alt, picture: "illustrations/english/word-cat.webp" })).toContain("picture");
+  });
 });
 
 describe("passages", () => {

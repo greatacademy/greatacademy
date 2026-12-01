@@ -1,4 +1,5 @@
 import type { Figure } from "@ga/proto/common/v1/figure_pb";
+import { useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { Markdown } from "./Markdown.tsx";
@@ -7,10 +8,26 @@ import { Markdown } from "./Markdown.tsx";
  * FigureView shows a content figure. The SVG is authored content, checked by
  * the compiler to hold only drawing elements, so it is inlined: drawn in
  * currentColor, it follows the text color, and its "accent" parts the accent.
+ * A figure with a color picture shows the picture instead, and the drawing if
+ * the picture cannot load.
  */
 export function FigureView({ figure, className }: { figure?: Figure; className?: string }) {
   const { tx } = useI18n();
+  const [failed, setFailed] = useState(false);
   if (!figure) return null;
+  if (figure.picture && !failed)
+    return (
+      <div className={`figure-ga ${className ?? ""}`}>
+        <img
+          className="figure-picture"
+          src={`/${figure.picture}.webp`}
+          alt={tx(figure.alt)}
+          loading="lazy"
+          decoding="async"
+          onError={() => setFailed(true)}
+        />
+      </div>
+    );
   return (
     <div
       role="img"

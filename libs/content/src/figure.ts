@@ -29,6 +29,12 @@ export function plottedPoints(response: string): readonly (readonly [number, num
 export interface Figure {
   readonly svg: string;
   readonly alt: Text;
+  /**
+   * picture is a color illustration that shows the same thing, by its path from the site's root without an extension,
+   * such as "illustrations/english/word-cat": a client shows the square file <picture>.webp in place of the drawing,
+   * and the drawing where the picture cannot load.
+   */
+  readonly picture?: string;
 }
 
 const elements = new Set([
@@ -79,6 +85,8 @@ export function figureIssue(f: Figure): string | undefined {
     }
   }
   if (/url\(|<!|<\?/.test(svg)) return "figure must not contain url(), comments, CDATA or processing instructions";
+  if (f.picture !== undefined && !/^illustrations\/[a-z][a-z0-9-]*\/[a-z0-9-]+$/u.test(f.picture))
+    return `figure picture must be an illustration's path: ${f.picture}`;
   return undefined;
 }
 

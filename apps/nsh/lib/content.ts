@@ -21,7 +21,11 @@ export function isPlain(source: string): boolean {
 export function figureHtml(figure: Figure, caption = false): string {
   const text = tx(figure.alt);
   const below = caption ? `<figcaption>${escapeHtml(text)}</figcaption>` : "";
-  return `<figure role="img" aria-label="${escapeHtml(text)}"><div class="figure-ga">${figure.svg}</div>${below}</figure>`;
+  // A color picture shows in place of the drawing; if it cannot load, it gives way to the drawing.
+  const body = figure.picture
+    ? `<img class="figure-picture" src="${escapeHtml(`${SITE_URL}/${figure.picture}.webp`)}" alt="" onerror="this.nextElementSibling.hidden=false;this.remove()"><span hidden>${figure.svg}</span>`
+    : figure.svg;
+  return `<figure role="img" aria-label="${escapeHtml(text)}"><div class="figure-ga">${body}</div>${below}</figure>`;
 }
 
 /**
@@ -83,7 +87,7 @@ p{margin:0}*+p,ul,ol{margin-top:.75em}ul,ol{margin-bottom:0;padding-left:1.25em}
 blockquote{margin:.75em 0 0;padding-left:.75em;border-left:3px solid ${palette.muted}}blockquote:first-child{margin-top:0}
 .katex-display{margin:.75em 0;overflow-x:auto;overflow-y:hidden}.katex{white-space:normal}
 figure{margin:.75em 0 0}figcaption{margin-top:.5em;color:${palette.muted};font-size:.875em}
-.figure-ga{display:flex;justify-content:center}.figure-ga svg{width:100%;max-width:28rem;height:auto;max-height:18rem;overflow:visible}
+.figure-ga{display:flex;justify-content:center}.figure-picture{width:100%;max-width:12rem;aspect-ratio:1;border-radius:.75rem;object-fit:cover}.figure-ga svg{width:100%;max-width:28rem;height:auto;max-height:18rem;overflow:visible}
 .figure-ga svg text{fill:currentColor;stroke:none;font-family:inherit}
 rt{font-size:.6em;font-weight:400}.gloss{position:relative;border-bottom:1px dotted currentColor}.gloss:focus{outline:none}
 .gloss:hover::after,.gloss:focus::after{content:attr(data-gloss);position:absolute;top:100%;left:0;z-index:10;width:max-content;max-width:16rem;margin-top:.25em;padding:.25em .5em;border:1px solid ${palette.muted};border-radius:6px;background:${palette.surface ?? "Canvas"};color:${palette.ink};font-size:.875em;font-weight:400;line-height:1.4;white-space:normal}
