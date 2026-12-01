@@ -71,6 +71,47 @@ const opinionBank: readonly WritingItem[] = [
     model:
       "It is more fun to play outside. There is lots of room to run, so you can play big games like tag. Also, you can find bugs, leaves and rocks to look at. Outside is the best place to play.",
   },
+
+  {
+    task: "Should kids be allowed to pick their own bedtime? Give your opinion and at least two reasons.",
+    model:
+      "I think kids should not pick their own bedtime. Kids need lots of sleep to grow, and they might stay up too late. Also, tired kids cannot listen well at school. For these reasons, parents should choose bedtime.",
+  },
+  {
+    task: "Is it better to have a big family or a small family? Give your opinion and at least two reasons.",
+    model:
+      "I think a big family is better. There is always someone to play with, so you are never bored. Also, big families have lots of people to help when you need it. That is why I like big families.",
+  },
+  {
+    task: "Should our school have a garden? Give your opinion and at least two reasons.",
+    model:
+      "I think our school should have a garden. We could learn how plants grow by taking care of them. Also, we could eat the vegetables we grow at lunch. A garden would be good for everyone.",
+  },
+  {
+    task: "What is the best place to go on a class trip? Give your opinion and at least two reasons.",
+    model:
+      "I think the zoo is the best place for a class trip. We could see animals from all over the world, like lions and giraffes. Also, we could learn what each animal eats. The zoo would be a fun and smart trip.",
+  },
+  {
+    task: "Should kids learn to cook? Give your opinion and at least two reasons.",
+    model:
+      "I think kids should learn to cook. Cooking helps you make healthy food for yourself. Also, it is fun to make something your family can share. Every kid should learn to cook.",
+  },
+  {
+    task: "Is summer or winter vacation better? Give your opinion and at least two reasons.",
+    model:
+      "I think summer vacation is better. It is longer, so there is more time to play. Also, the weather is warm enough to swim and ride bikes. Summer vacation is the best.",
+  },
+  {
+    task: "Should every class have a library corner? Give your opinion and at least two reasons.",
+    model:
+      "I think every class should have a library corner. Kids could read whenever they finish their work. Also, a cozy corner makes reading more fun. A library corner would help us all read more.",
+  },
+  {
+    task: "Is it better to play a sport or learn an instrument? Give your opinion and at least two reasons.",
+    model:
+      "I think it is better to learn an instrument. Music makes people happy, and you can play it for your family. Also, you can play music even when it rains. That is why I would choose an instrument.",
+  },
 ];
 
 const reportBank: readonly WritingItem[] = [
@@ -134,6 +175,47 @@ const reportBank: readonly WritingItem[] = [
     model:
       "Rain is water that falls from clouds. The sun warms water in lakes and seas, and it rises into the air. High up, the water makes tiny drops that join into clouds. When the drops get heavy, they fall as rain. Rain gives plants and animals the water they need.",
   },
+
+  {
+    task: "Write how to feed a pet dog.",
+    model:
+      "Feeding a dog is easy. First, find the dog's bowl and wash it. Next, scoop the right amount of dog food into it. Then fill another bowl with fresh water. Finally, set both bowls down and call your dog. Now your dog has a good meal.",
+  },
+  {
+    task: "Write a short report about frogs.",
+    model:
+      "Frogs are animals that live on land and in water. They hatch from eggs as tadpoles with tails. Later they grow legs and lose their tails. Frogs catch bugs with their long, sticky tongues. Frogs are great jumpers.",
+  },
+  {
+    task: "Write how to make a bed.",
+    model:
+      "Making a bed is a good habit. First, pull the sheet flat across the bed. Next, pull up the blanket and smooth it out. Then fluff the pillow and put it at the top. Finally, place your stuffed animals on top. Now your bed looks neat.",
+  },
+  {
+    task: "Write a short report about the moon.",
+    model:
+      "The moon is a big ball of rock that goes around the Earth. It has no air, so nothing lives there. The moon looks bright because the sun shines on it. Its shape seems to change during the month. People first walked on the moon in 1969.",
+  },
+  {
+    task: "Write how to get ready for school in the morning.",
+    model:
+      "Getting ready for school takes a few steps. First, wake up and get dressed. Next, eat a healthy breakfast. Then brush your teeth and comb your hair. Finally, pack your backpack and put on your shoes. Now you are ready to go.",
+  },
+  {
+    task: "Write a short report about whales.",
+    model:
+      "Whales are the biggest animals in the ocean. They are mammals, so they breathe air and feed their babies milk. Whales come up to breathe through a blowhole. Some whales sing long songs to each other. The blue whale is the largest animal that has ever lived.",
+  },
+  {
+    task: "Write how to wrap a present.",
+    model:
+      "Wrapping a present is fun. First, put the gift in a box. Next, cut paper big enough to cover the box. Then fold the paper around it and tape it down. Finally, add a bow and a card. Now the present is ready to give.",
+  },
+  {
+    task: "Write a short report about snow.",
+    model:
+      "Snow is made of tiny ice crystals that fall from clouds. It falls when the air is very cold. Every snowflake has six sides, and no two look exactly alike. Snow covers the ground like a white blanket. Kids love to sled and build snowmen in it.",
+  },
 ];
 
 const storyBank: readonly WritingItem[] = [
@@ -196,6 +278,47 @@ const storyBank: readonly WritingItem[] = [
     task: "Write about a time you played a game with your family.",
     model:
       "Last night, my family played a board game. First, Dad rolled a six and moved far ahead. I was sure I would lose. Then I rolled two sixes in a row! At the end, I won by one space. Everyone cheered, and we played again.",
+  },
+
+  {
+    task: "Write about a time you were scared and what happened.",
+    model:
+      "One night, I heard a loud bang outside my window. I hid under my blanket and felt very scared. Then Dad turned on the light and looked outside. It was only the wind knocking over the trash can! After that, I laughed and fell asleep.",
+  },
+  {
+    task: "Write about a time you made a new friend.",
+    model:
+      "On the first day of school, I sat alone at lunch. Then a girl named Ana sat next to me. She shared her grapes with me, and we talked about dogs. After that, we played on the swings together. Now Ana is my best friend.",
+  },
+  {
+    task: "Write about a time you visited a family member.",
+    model:
+      "Last spring, we drove to Grandma's house. First, she gave me a big hug and a cookie. Then we planted flowers in her garden. At night she told me stories about when Mom was little. I did not want to go home.",
+  },
+  {
+    task: "Write about a time you won or lost a game.",
+    model:
+      "Last week, my team played soccer against the Tigers. First, they scored a goal, and I felt sad. Then I kicked the ball past their goalie! In the end, we tied the game. I learned that trying hard is what matters.",
+  },
+  {
+    task: "Write about a time you went camping or slept somewhere new.",
+    model:
+      "Last summer, my family went camping by a lake. First, we set up a green tent. Then we roasted marshmallows over the fire. At night I heard owls hooting in the trees. In the morning, I saw a deer drinking at the lake.",
+  },
+  {
+    task: "Write about a time you took care of an animal.",
+    model:
+      "When my neighbor went away, I fed her cat, Milo. Every morning, I filled his bowl with food and water. Then I brushed his soft gray fur. On the last day, he sat on my lap and purred. I felt proud that I took good care of him.",
+  },
+  {
+    task: "Write about a time you got a special present.",
+    model:
+      "On my birthday, Dad handed me a big box. I shook it, but it did not make a sound. Then I tore off the paper and found a red bike! I rode it around the block right away. It was the best present ever.",
+  },
+  {
+    task: "Write about a time you went to a show or a parade.",
+    model:
+      "Last July, we went to a parade on Main Street. First, a band marched by playing drums and horns. Then I saw a giant balloon shaped like a dragon. A clown gave me a candy and waved. At the end, everyone cheered and clapped.",
   },
 ];
 

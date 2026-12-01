@@ -623,6 +623,47 @@ const personBank: readonly WritingItem[] = [
     model:
       "My grandma is sixty-eight. She is short and has gray hair and glasses. She lives with us. Every morning she walks in the park, and in the afternoon she reads. She is kind and funny.",
   },
+
+  {
+    task: "Write about a coach or a sports teacher.",
+    model:
+      "My football coach is Mr. Brown. He is tall and strong, and he has short gray hair. He works at our school. He teaches us to run and kick the ball. He is kind but strict.",
+  },
+  {
+    task: "Write about an uncle or an aunt.",
+    model:
+      "My aunt is Maria. She is thirty-five years old. She has curly brown hair and big glasses. She is a cook in a restaurant. She makes the best soup in the world.",
+  },
+  {
+    task: "Write about a shop worker you know.",
+    model:
+      "Mr. Park works in the shop near my house. He is old and he has a white beard. He sells fruit, bread and milk. He always smiles and says hello. He is very friendly.",
+  },
+  {
+    task: "Write about a baby in your family.",
+    model:
+      "My baby cousin is Leo. He is one year old. He has big blue eyes and no hair! He likes milk and his yellow duck. He laughs a lot.",
+  },
+  {
+    task: "Write about someone who helps you at school.",
+    model:
+      "Mrs. Lee is the librarian at my school. She is short and she has black hair. She helps us find good books. She reads stories to the little children. I like her a lot.",
+  },
+  {
+    task: "Write about a friend from another country.",
+    model:
+      "My friend Yuki is from Japan. She is eleven years old. She has long black hair and brown eyes. She likes music and plays the violin. She is quiet but very kind.",
+  },
+  {
+    task: "Write about a bus driver or a taxi driver.",
+    model:
+      "Mr. Jones drives my school bus. He is fat and he wears a blue hat. He starts work at seven o'clock. He says good morning to every child. He is never late.",
+  },
+  {
+    task: "Write about someone who is good at music or art.",
+    model:
+      "My sister Emma is good at art. She is fourteen. She has short red hair. She paints pictures of flowers and animals. Her pictures are on our kitchen wall.",
+  },
 ];
 
 const personCriteria = ["a1-person-who", "a1-person-looks", "a1-person-does", "a1-person-verb-s", "a1-sentences"];

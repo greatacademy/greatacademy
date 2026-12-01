@@ -731,6 +731,47 @@ const postcardBank: readonly WritingItem[] = [
     model:
       "Dear Dad,\nI'm in London with Mom. It's raining again! We have umbrellas, so we are walking by the river. Tomorrow we are visiting a big museum.\nLove, Mia",
   },
+
+  {
+    task: "You are visiting your grandparents in the countryside in spring. Write a postcard to your friend.",
+    model:
+      "Dear Tom,\nI'm at my grandparents' farm. It's warm and sunny, but it rains in the afternoon. There are baby sheep in the field! I help Grandpa feed them.\nSee you soon, Ben",
+  },
+  {
+    task: "You are on holiday in the mountains in summer. Write a postcard to your aunt.",
+    model:
+      "Dear Aunt Rose,\nI'm in the mountains with Mom and Dad. It's sunny in the day and cold at night. We walk a lot and the views are beautiful.\nLove, Mia",
+  },
+  {
+    task: "You are on a school trip to the seaside in spring. Write a postcard to your parents.",
+    model:
+      "Dear Mom and Dad,\nI'm at the seaside with my class. It's windy and cool today. We are looking for shells and crabs on the beach. I'm happy!\nLove, Leo",
+  },
+  {
+    task: "You are on a snowy holiday in the north. Write a postcard to your grandpa.",
+    model:
+      "Dear Grandpa,\nI'm in the north with my family. It's very cold and there is snow everywhere. We go on a sled every day. It's great fun!\nLove, Anna",
+  },
+  {
+    task: "You are visiting a big city in fall. Write a postcard to your best friend.",
+    model:
+      "Dear Lily,\nI'm in Paris with my mom. It's cloudy and a little cold. We see old buildings and eat lots of bread. Tomorrow we go up the Eiffel Tower!\nLove, Kate",
+  },
+  {
+    task: "You are on a boat trip on a river in summer. Write a postcard to your brother.",
+    model:
+      "Dear Jack,\nI'm on a boat on the river with Dad. It's hot and sunny. We see ducks and fish in the water. At night we sleep on the boat!\nFrom Sam",
+  },
+  {
+    task: "You are at a summer camp by a lake. Write a postcard to your mom.",
+    model:
+      "Dear Mom,\nI'm at summer camp by the lake. It's warm, but it rained yesterday. I swim and play games with my new friends. The food is good!\nLove, Nora",
+  },
+  {
+    task: "You are visiting your cousin in a hot country. Write a postcard to your teacher.",
+    model:
+      "Dear Mr. Smith,\nI'm in Spain with my cousin. It's very hot and sunny every day. We go to the beach in the morning and sleep in the afternoon.\nFrom Ella",
+  },
 ];
 
 const postcardCriteria = ["a1-postcard-place", "a1-postcard-weather", "a1-postcard-doing", "a1-reader-and-name", "a1-sentences"];

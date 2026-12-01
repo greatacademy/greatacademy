@@ -687,6 +687,39 @@ const tellBank: readonly WritingItem[] = [
     task: "You are at a friend's birthday party. Write a note to your parents. Say where you are and how you will get home.",
     model: "Dear Mom and Dad,\nI'm at Lily's birthday party. It's a lot of fun! Lily's dad will drive me home at seven.\nLove, Anna",
   },
+
+  {
+    task: "You are at the dentist with your mom. Write a note to your brother. Say where you are and when you will be back.",
+    model: "Hi Jack,\nI'm at the dentist with Mom. My tooth hurts. We will be back at four o'clock.\nSee you, Ella",
+  },
+  {
+    task: "You went to the cinema with your cousin. Write a note to your mom. Say where you are and what you are watching.",
+    model: "Dear Mom,\nI'm at the cinema with Ben. We are watching a film about dogs. I'll be home at eight.\nLove, Sara",
+  },
+  {
+    task: "You are at football practice. Write a note to your grandpa. Say where you are and ask him to pick you up.",
+    model: "Dear Grandpa,\nI'm at football practice at school. It ends at six. Can you pick me up, please?\nLove, Tom",
+  },
+  {
+    task: "You went to the market with your dad. Write a note to your sister. Say where you are and what you are buying.",
+    model: "Hi Rosa,\nI'm at the market with Dad. We are buying fish and vegetables for dinner. We'll be back soon.\nMaria",
+  },
+  {
+    task: "You are at the bookshop. Write a note to your friend. Say where you are and ask him to meet you there.",
+    model: "Hi Sam,\nI'm at the bookshop on Green Street. Can you meet me here at three? Then we can go to the park.\nLeo",
+  },
+  {
+    task: "You are at a dance class. Write a note to your dad. Say where you are and when the class ends.",
+    model: "Dear Dad,\nI'm at my dance class. It ends at seven o'clock. Please don't make dinner without me!\nLove, Nina",
+  },
+  {
+    task: "You took your little brother to the park. Write a note to your mom. Say where you are and when you will be home.",
+    model: "Dear Mom,\nI'm at the park with Danny. He is on the swings. We will be home at five.\nLove, Kate",
+  },
+  {
+    task: "You are at the sports center. Write a note to your friend. Say where you are and what you are doing.",
+    model: "Hi Lily,\nI'm at the sports center with my brother. We are playing tennis. Let's meet tomorrow!\nAnna",
+  },
 ];
 
 /** askBank asks for a note that asks for something or thanks someone. */
@@ -747,6 +780,39 @@ const askBank: readonly WritingItem[] = [
     task: "You want your dad to buy milk on his way home. Write a note to ask him.",
     model:
       "Dear Dad,\nCan you buy some milk on your way home, please? There isn't any milk in the kitchen. We need it for breakfast.\nLove, Kate",
+  },
+
+  {
+    task: "Your aunt sent you a card for your birthday. Write a note to thank her.",
+    model: "Dear Aunt Lucy,\nThank you for the birthday card. I love the picture of the cat on it! I had a great party.\nLove, Mia",
+  },
+  {
+    task: "You want to borrow your friend's bike on Saturday. Write a note to ask him.",
+    model: "Hi Tom,\nCan I borrow your bike on Saturday, please? My bike is broken. I will be careful with it.\nThanks, Sam",
+  },
+  {
+    task: "Your mom made your favorite dinner. Write a note to thank her.",
+    model: "Dear Mom,\nThank you for the pizza tonight! It was delicious. You are the best cook.\nLove, Leo",
+  },
+  {
+    task: "You want your sister to help you with your English homework. Write a note to ask her.",
+    model: "Hi Emma,\nCan you help me with my English homework tonight, please? I don't understand the new words.\nThanks, Nora",
+  },
+  {
+    task: "Your friend helped you when you were sick. Write a note to thank her.",
+    model: "Hi Lily,\nThank you for bringing my homework when I was sick. You are a very good friend. See you at school!\nAnna",
+  },
+  {
+    task: "You want your teacher to give you an extra worksheet. Write a note to ask her.",
+    model: "Dear Ms. Brown,\nCan I have an extra worksheet, please? I want to practice my spelling at home.\nThank you, Ben",
+  },
+  {
+    task: "Your grandpa gave you a book about animals. Write a note to thank him.",
+    model: "Dear Grandpa,\nThank you for the book about animals. My favorite page is about lions. I read it every night.\nLove, Kate",
+  },
+  {
+    task: "You want your neighbor to water your plants next week. Write a note to ask her.",
+    model: "Dear Mrs. Green,\nWe are on holiday next week. Can you water our plants, please? The key is under the mat.\nThank you, Max",
   },
 ];
 

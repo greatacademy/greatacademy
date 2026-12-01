@@ -23,6 +23,39 @@ const opinionBank: readonly WritingItem[] = [
   { task: "Which do you like better, apples or bananas? Tell why.", model: "I like apples better. They are sweet and crunchy." },
   { task: "What is your favorite toy? Tell why.", model: "My favorite toy is my red car. It goes very fast." },
   { task: "What is your favorite time of the year? Tell why.", model: "I like winter best. I can make a snowman." },
+
+  {
+    task: "What is your favorite drink? Tell why.",
+    model: "My favorite drink is milk. It is cold and good.",
+  },
+  {
+    task: "Do you like to draw or to sing better? Tell why.",
+    model: "I like to draw better. I can draw my cat.",
+  },
+  {
+    task: "What is your favorite place to play? Tell why.",
+    model: "My favorite place is the sandbox. I can dig big holes.",
+  },
+  {
+    task: "Which do you like better, the day or the night? Tell why.",
+    model: "I like the night better. I can see the moon and stars.",
+  },
+  {
+    task: "What is your favorite song? Tell why.",
+    model: "My favorite song is about a bus. It makes me dance.",
+  },
+  {
+    task: "Which do you like better, a bike or a scooter? Tell why.",
+    model: "I like a bike better. It has a bell I can ring.",
+  },
+  {
+    task: "What is your favorite snack? Tell why.",
+    model: "My favorite snack is grapes. They are sweet and small.",
+  },
+  {
+    task: "What is your favorite bug? Tell why.",
+    model: "My favorite bug is a ladybug. It is red with black dots.",
+  },
 ];
 
 /** factsBank asks for facts about something a child knows. */
@@ -39,6 +72,39 @@ const factsBank: readonly WritingItem[] = [
   { task: "Tell some facts about a frog.", model: "A frog is green. It can jump far and it lives near a pond." },
   { task: "Tell some facts about your teeth.", model: "I have teeth in my mouth. I use them to bite and chew." },
   { task: "Tell some facts about a duck.", model: "A duck can swim in a pond. It says quack and it has a bill." },
+
+  {
+    task: "Tell some facts about a dog.",
+    model: "A dog has four legs and a tail. It barks and likes to play.",
+  },
+  {
+    task: "Tell some facts about snow.",
+    model: "Snow is cold and white. It falls in the winter.",
+  },
+  {
+    task: "Tell some facts about a car.",
+    model: "A car has four wheels. It takes people where they want to go.",
+  },
+  {
+    task: "Tell some facts about a bee.",
+    model: "A bee can fly. It makes honey and it can sting.",
+  },
+  {
+    task: "Tell some facts about a flower.",
+    model: "A flower grows in the dirt. It needs sun and water.",
+  },
+  {
+    task: "Tell some facts about a horse.",
+    model: "A horse is big and strong. It can run fast and people ride it.",
+  },
+  {
+    task: "Tell some facts about an egg.",
+    model: "An egg has a shell. A baby chick can come out of it.",
+  },
+  {
+    task: "Tell some facts about your hands.",
+    model: "I have two hands. I use them to hold, clap and wave.",
+  },
 ];
 
 /** eventBank asks the child to tell something that happened, in order, and how they felt. */
@@ -61,6 +127,39 @@ const eventBank: readonly WritingItem[] = [
     model: "I got up and ate my breakfast. Then I brushed my teeth. I was ready for school.",
   },
   { task: "Tell about a time you were very happy.", model: "I got a new puppy. I gave him a hug. I was very happy." },
+
+  {
+    task: "Tell about a time you went to a farm.",
+    model: "I went to a farm. I saw a pig and a cow. The pig was muddy and I laughed.",
+  },
+  {
+    task: "Tell about a time you played in the snow.",
+    model: "It snowed. I made a snowman with my sister. My hands got cold but I was happy.",
+  },
+  {
+    task: "Tell about a time you read a book with someone.",
+    model: "Gran read me a book about a fox. Then I read a page to her. I felt big.",
+  },
+  {
+    task: "Tell about a time you went on a trip.",
+    model: "We went on a train to see my aunt. I looked out the window. It was fun.",
+  },
+  {
+    task: "Tell about a time you lost something.",
+    model: "I lost my teddy. I looked under my bed. Then I found him and hugged him.",
+  },
+  {
+    task: "Tell about a time you planted a seed.",
+    model: "I put a seed in a pot. I gave it water. Then a little green plant came up.",
+  },
+  {
+    task: "Tell about a time you painted a picture.",
+    model: "I painted a big yellow sun. Then I added a blue sky. Mom put it on the wall.",
+  },
+  {
+    task: "Tell about a time you had a picnic.",
+    model: "We had a picnic in the park. I ate a sandwich on a blanket. An ant came too.",
+  },
 ];
 
 /** tellingTopicsK are the drawing and telling topics of kindergarten. */

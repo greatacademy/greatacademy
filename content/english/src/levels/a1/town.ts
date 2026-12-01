@@ -876,6 +876,47 @@ const directionsBank: readonly WritingItem[] = [
     model:
       "Dear Paul,\nStart at the big clock in the town square. Walk down Station Road towards the river. Turn left after the museum. Our house is the third on the right. It has a green gate.\nSee you soon, Mia",
   },
+
+  {
+    task: "Your friend is coming to your house by bike. Write directions from the swimming pool.",
+    model:
+      "Hi Ben,\nFrom the swimming pool, go straight along River Street. Turn right at the post office. My house is the second house on the left. It has a red door.\nSee you, Tom",
+  },
+  {
+    task: "Your grandpa is walking to your new flat. Write directions from the bakery.",
+    model:
+      "Dear Grandpa,\nFrom the bakery, cross the road and turn left. Walk past the café and the park. My flat is in the tall white building. I'm on the third floor.\nLove, Anna",
+  },
+  {
+    task: "A classmate is coming to do homework with you. Write directions from the post office.",
+    model:
+      "Hi Lucy,\nFrom the post office, turn right and walk to the traffic lights. Turn left on Hill Road. My house is next to the green shop. It has a big tree in front.\nMia",
+  },
+  {
+    task: "Your cousin is coming to your house for dinner. Write directions from the cinema.",
+    model:
+      "Hi Leo,\nFrom the cinema, go straight on and turn left at the bank. Walk along Lake Road for five minutes. My house is opposite the school. It's yellow.\nSam",
+  },
+  {
+    task: "Your friend's mom is bringing your friend to play. Write directions from the church.",
+    model:
+      "Dear Mrs. Hill,\nFrom the church, turn right onto Oak Street. Go past the supermarket. Turn left at the corner. Our house is number 12, with a white fence.\nThank you, Nora",
+  },
+  {
+    task: "Your uncle is coming by car. Write directions from the gas station on the main road.",
+    model:
+      "Dear Uncle Tim,\nFrom the gas station, drive straight on to the second traffic lights. Turn right. Then take the first street on the left. Our house is at the end of the street.\nLove, Kate",
+  },
+  {
+    task: "A friend is coming to your house after school. Write directions from the sports center.",
+    model:
+      "Hi Max,\nFrom the sports center, walk to the bridge and cross the river. Turn left and go past the library. My house is the blue one on the corner.\nSee you, Ella",
+  },
+  {
+    task: "Your new friend is coming to your party. Write directions from the hotel in the town center.",
+    model:
+      "Hi Yuki,\nFrom the hotel, go out and turn right. Walk past the museum and the park. Turn left at the flower shop. My house is the third one. There are balloons on the door!\nLily",
+  },
 ];
 
 const directionsCriteria = ["a1-directions-start", "a1-directions-steps", "a1-directions-arrive", "a1-reader-and-name"];

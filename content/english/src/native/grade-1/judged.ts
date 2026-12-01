@@ -59,6 +59,39 @@ const opinionBank: readonly WritingItem[] = [
     model:
       "Hide and seek is the best game to play with a friend. It is exciting because you never know where they are. We play it every week.",
   },
+
+  {
+    task: "Which is more fun, the beach or the snow? Tell why.",
+    model: "The snow is more fun. I can build a snowman because the snow is soft and sticky. Snow days are the best.",
+  },
+  {
+    task: "What is the best color? Tell why.",
+    model: "Blue is the best color. It is the color of the sky and the sea, and it makes me feel calm. I love blue.",
+  },
+  {
+    task: "Should kids have a pet fish or a pet bird? Tell why.",
+    model: "Kids should have a pet bird. A bird can sing to you because it is happy. A bird is a fun pet.",
+  },
+  {
+    task: "What is the best food for lunch? Tell why.",
+    model: "Pizza is the best food for lunch. It is warm and cheesy, and I can eat it with my hands. Pizza makes lunch great.",
+  },
+  {
+    task: "Is it better to play in the sun or in the rain? Tell why.",
+    model: "It is better to play in the rain. I can jump in puddles because I have red boots. Rainy days are so much fun.",
+  },
+  {
+    task: "What is the best toy? Tell why.",
+    model: "Blocks are the best toy. I can build tall towers because there are so many blocks. Blocks never get boring.",
+  },
+  {
+    task: "Should our class plant a garden? Tell why.",
+    model: "Our class should plant a garden. We could grow carrots because they are easy to grow. A garden would make our school pretty.",
+  },
+  {
+    task: "Tell which holiday you like best and why.",
+    model: "I like my birthday best. My family sings to me because it is my special day. My birthday is the best holiday.",
+  },
 ];
 
 const factsBank: readonly WritingItem[] = [
@@ -112,6 +145,43 @@ const factsBank: readonly WritingItem[] = [
   {
     task: "Write some facts about the sun.",
     model: "The sun is a star. It gives us light and keeps us warm. Plants need the sun to grow. The sun is very far away.",
+  },
+
+  {
+    task: "Write some facts about dogs.",
+    model:
+      "Dogs are animals that live with people. They can smell very well. Dogs wag their tails when they are happy. Dogs are good friends.",
+  },
+  {
+    task: "Write some facts about fish.",
+    model: "Fish live in water. They breathe with gills. Fish use their fins to swim. Some fish are big, and some are tiny.",
+  },
+  {
+    task: "Write some facts about the wind.",
+    model:
+      "Wind is air that moves. We cannot see it, but we can feel it. Wind makes kites fly and trees sway. Strong wind can blow hats away.",
+  },
+  {
+    task: "Write some facts about apples.",
+    model: "Apples grow on trees. They can be red, green or yellow. Apples have seeds inside. Apples are a healthy snack.",
+  },
+  {
+    task: "Write some facts about birds.",
+    model: "Birds have feathers and wings. Most birds can fly. Birds lay eggs in nests. Many birds sing in the morning.",
+  },
+  {
+    task: "Write some facts about the ocean.",
+    model: "The ocean is a very big body of salt water. Whales and fish live in it. The ocean has waves. It covers most of the Earth.",
+  },
+  {
+    task: "Write some facts about buses.",
+    model:
+      "A bus is a big car that carries many people. It has lots of seats and big windows. Buses stop at bus stops. A school bus is yellow.",
+  },
+  {
+    task: "Write some facts about eggs.",
+    model:
+      "Birds, snakes and turtles come from eggs. An egg has a hard shell. Inside a hen's egg is a yellow yolk. People cook eggs for breakfast.",
   },
 ];
 
@@ -174,6 +244,46 @@ const eventBank: readonly WritingItem[] = [
     task: "Write about a game you played with a friend.",
     model:
       "First, Kim and I built a fort with blankets. Then we brought in our toys. Next, we read books inside. At the end, Mom brought us snacks.",
+  },
+
+  {
+    task: "Write about a time you went to the beach.",
+    model:
+      "First, we drove to the beach. Next, I dug a big hole in the sand. Then a wave filled it with water. Last, we ate ice cream, and I was happy.",
+  },
+  {
+    task: "Write about a time you baked something.",
+    model:
+      "First, Mom and I got flour and eggs. Next, we mixed them in a bowl. Then we put the cookies in the oven. Last, we ate them warm, and they were yummy.",
+  },
+  {
+    task: "Write about a snowy day.",
+    model:
+      "First, I put on my boots and mittens. Next, I ran outside into the snow. Then my sister and I made a snowman. Last, we drank hot cocoa inside.",
+  },
+  {
+    task: "Write about a visit to a farm.",
+    model:
+      "First, we saw the cows in the barn. Next, I fed a goat some hay. Then we picked red apples. Last, we rode a wagon, and I waved to the horses.",
+  },
+  {
+    task: "Write about a time you were sick.",
+    model:
+      "First, I woke up with a cold. Next, Mom gave me warm soup. Then I slept all afternoon. Last, I felt better and played with my cat.",
+  },
+  {
+    task: "Write about a time you went to the library.",
+    model:
+      "First, we walked to the library. Next, I found a book about sharks. Then the librarian read us a story. Last, I took my book home.",
+  },
+  {
+    task: "Write about a time you rode a bike.",
+    model:
+      "First, I put on my helmet. Next, Dad held my bike. Then he let go, and I rode by myself. Last, I rang my bell, and I felt proud.",
+  },
+  {
+    task: "Write about a time you cleaned your room.",
+    model: "First, I picked up my toys. Next, I put my books on the shelf. Then I made my bed. Last, Mom said my room looked great.",
   },
 ];
 

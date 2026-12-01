@@ -85,6 +85,47 @@ const letterBank: readonly WritingItem[] = [
     model:
       "August 30, 2026\n\nDear Uncle Ray,\n\nThis summer we went camping in the Green Mountains, and I want to tell you all about it. Our tent was in a forest of tall pines next to a rushing stream. Every morning we heard woodpeckers tapping on the trees. On the third day we climbed to the top of Eagle Peak, and the clouds were below us like a white sea. At night the stars were so bright that we could see the Milky Way. I can't wait to go back.\n\nYour nephew,\nJamal",
   },
+
+  {
+    task: "Write a friendly letter to a friend about a swimming pool or a sports field where you like to spend time.",
+    model:
+      "July 22, 2026\n\nDear Ollie,\n\nThis summer I spend almost every afternoon at the Maple Street pool. It has a long blue pool for laps and a small round one for little kids. At one end there is a slide shaped like a green snake, and it splashes you right into the deep water. A lifeguard in a red hat sits on a tall white chair and blows her whistle if anyone runs. My favorite thing is jumping off the low diving board and touching the bottom. Come swimming with me in August!\n\nYour friend,\nRuby",
+  },
+  {
+    task: "Write a friendly letter to a grandparent about a bakery, a café or a restaurant your family likes.",
+    model:
+      "February 9, 2026\n\nDear Nana,\n\nOn Sunday mornings Mom takes us to the Sunrise Bakery on the corner. It is a tiny shop with a striped yellow awning and a bell that rings when you open the door. Inside it smells of warm butter and cinnamon. Behind the glass there are rows of cookies, sticky buns and loaves shaped like braids. I always choose a cinnamon roll, and the baker, Mr. Bruno, gives me extra icing. I will save you a roll when you visit.\n\nLove,\nTheo",
+  },
+  {
+    task: "Write a friendly letter to a pen pal about your town's playground. Tell what it has and what you play there.",
+    model:
+      "May 14, 2026\n\nDear Amara,\n\nI want to tell you about the playground behind my school. It has a wooden castle with two towers and a bridge that wobbles when you cross it. There are four swings, a sandpit and a climbing wall with colored rocks. At recess my friends and I play pirates on the castle, and the sandpit is the sea. Last week I climbed the wall all the way to the top for the first time. What do children play at your school?\n\nYour pen pal,\nFinn",
+  },
+  {
+    task: "Write a friendly letter to a cousin about a farm or a stable you have visited.",
+    model:
+      "October 3, 2026\n\nDear Lucas,\n\nLast weekend we visited Sunny Hill Farm, and I wish you had been there. The farm has a big red barn with a weather vane shaped like a rooster on the roof. Inside there were three brown horses, a cow named Daisy and a pen full of noisy piglets. The farmer let me brush a pony called Pepper, and her mane was soft and tangled. Then we picked pumpkins from the field and rode back on a hay wagon. Let's go together next fall!\n\nYour cousin,\nGrace",
+  },
+  {
+    task: "Write a friendly letter to an aunt or uncle about a train station, a bus stop or an airport you have been to.",
+    model:
+      "March 27, 2026\n\nDear Uncle Sam,\n\nYesterday we went to the big train station downtown to pick up Grandma. It has a ceiling of glass so high that pigeons fly around inside. A huge clock with gold hands hangs over the hall, and every few minutes a voice calls out the trains. People hurry everywhere with suitcases on wheels. I watched a silver train glide in without a sound. Grandma waved from the window, and I ran to hug her.\n\nLove,\nIsla",
+  },
+  {
+    task: "Write a friendly letter to a friend about a hiding place or a secret spot you love.",
+    model:
+      "June 1, 2026\n\nDear Ravi,\n\nI have to tell you about my secret spot. At the back of our yard there is a willow tree whose branches hang all the way to the ground. When you crawl under them, it is like being inside a green tent. The light is soft and the leaves whisper in the wind. I keep a box there with a flashlight, a notebook and some marbles. Nobody else knows about it except my dog, Biscuit. When you visit, I will show you the way in.\n\nYour friend,\nWill",
+  },
+  {
+    task: "Write a friendly letter to a grandparent about your school's lunchroom or playground at lunchtime.",
+    model:
+      "November 19, 2026\n\nDear Grandpa Joe,\n\nYou asked what lunch is like at my school, so here it is. The lunchroom is a long hall with blue tables and a big window that looks at the soccer field. It is very noisy, with trays clattering and everyone talking at once. On Tuesdays we have tacos, and they are my favorite. After we eat, we go outside and play tag until the bell rings. My friend Jade always saves me a seat by the window.\n\nLove,\nCarlos",
+  },
+  {
+    task: "Write a friendly letter to a friend about a festival or a fair you went to in your town.",
+    model:
+      "September 12, 2026\n\nDear Lily,\n\nLast Saturday was the Harvest Fair in our town, and it was amazing. The whole main street was closed to cars and filled with tents and music. There was a Ferris wheel so tall that from the top you could see the river. I ate a candy apple that was so sticky it glued my teeth together. My brother won a stuffed giraffe by throwing rings onto bottles. At night there were fireworks over the park. I hope you can come next year!\n\nYour friend,\nNoah",
+  },
 ];
 
 const notesBank: readonly WritingItem[] = [
@@ -171,6 +212,62 @@ const notesBank: readonly WritingItem[] = [
     model:
       "Silk is a soft, shiny cloth that comes from a caterpillar. Silkworms eat nothing but mulberry leaves. When a silkworm is ready to change, it spins a cocoon from one very long thread. People in ancient China learned to unwind these threads and weave them into cloth. For a long time, only China knew how to make silk, and traders carried it far to the west along the Silk Road.",
   },
+
+  {
+    task: "Write a paragraph of facts about owls, using these notes.",
+    source:
+      "- hunt at night\n- big eyes see in dim light\n- can turn heads very far\n- soft feathers make flight silent\n- eat mice and insects",
+    model:
+      "Owls are birds that hunt at night. Their big eyes help them see when there is very little light. An owl cannot move its eyes, but it can turn its head very far to look around. Its soft feathers let it fly without a sound, so mice and insects do not hear it coming. These features make the owl a skilled night hunter.",
+  },
+  {
+    task: "Write a paragraph of facts about volcanoes, using these notes.",
+    source:
+      "- mountains with an opening\n- melted rock called magma underground\n- lava when it comes out\n- ash and gas can shoot up\n- some are asleep for many years",
+    model:
+      "A volcano is a mountain with an opening that goes deep inside the earth. Underground there is hot melted rock called magma. When the magma comes out of the volcano, it is called lava. A volcano can also shoot ash and gas high into the sky. Some volcanoes are asleep for many years before they erupt again.",
+  },
+  {
+    task: "Write a paragraph of facts about sunflowers, using these notes.",
+    source:
+      "- can grow taller than a grown-up\n- young flowers turn to follow the sun\n- big yellow petals\n- center full of seeds\n- seeds eaten by birds and people",
+    model:
+      "Sunflowers are tall plants that can grow higher than a grown-up. When they are young, their flower heads turn to follow the sun across the sky. Each flower has big yellow petals around a center full of seeds. Birds love to eat the seeds, and people eat them too. Sunflowers are both pretty and useful.",
+  },
+  {
+    task: "Write a paragraph of facts about the moon, using these notes.",
+    source:
+      "- moves around Earth\n- takes about a month\n- has no air or water\n- covered with dust and craters\n- reflects light from the sun",
+    model:
+      "The moon moves around Earth, and it takes about a month to go all the way around. There is no air or water on the moon. Its ground is covered with gray dust and round holes called craters. The moon does not make its own light. It shines because it reflects light from the sun.",
+  },
+  {
+    task: "Write a paragraph of facts about dolphins, using these notes.",
+    source:
+      "- mammals that live in the sea\n- breathe air through a blowhole\n- live in groups called pods\n- talk with clicks and whistles\n- very smart",
+    model:
+      "Dolphins are mammals that live in the sea. Even though they swim all day, they must come up to breathe air through a blowhole on top of their heads. Dolphins live together in groups called pods. They talk to each other with clicks and whistles. Scientists think dolphins are among the smartest animals on Earth.",
+  },
+  {
+    task: "Write a paragraph of facts about rainbows, using these notes.",
+    source:
+      "- appear when sun shines through rain\n- light bends in raindrops\n- seven colors\n- red on the outside, violet inside\n- sun must be behind you",
+    model:
+      "A rainbow appears when the sun shines through drops of rain. The light bends inside each raindrop and splits into colors. A rainbow has seven colors, with red on the outside and violet on the inside. To see a rainbow, you must stand with the sun behind you. That is why rainbows often show up after a storm in the late afternoon.",
+  },
+  {
+    task: "Write a paragraph of facts about the piano, using these notes.",
+    source: "- has 88 keys\n- black keys and white keys\n- keys move small hammers\n- hammers hit strings inside\n- can play soft and loud",
+    model:
+      "The piano is a musical instrument with 88 keys. Some of the keys are white and some are black. When you press a key, it moves a small hammer inside the piano. The hammer hits a string, and the string makes a sound. A piano can play very softly or very loudly, which is how it got its name.",
+  },
+  {
+    task: "Write a paragraph of facts about ants, using these notes.",
+    source:
+      "- live in large groups called colonies\n- one queen lays eggs\n- workers find food and build\n- can lift many times their weight\n- leave scent trails",
+    model:
+      "Ants live together in large groups called colonies. Each colony has a queen whose job is to lay eggs. Worker ants find food, build tunnels and take care of the young. An ant can lift many times its own weight. When an ant finds food, it leaves a scent trail so other ants can follow it.",
+  },
 ];
 
 const fableBank: readonly WritingItem[] = [
@@ -233,6 +330,47 @@ const fableBank: readonly WritingItem[] = [
     task: "Write a fable about a boastful animal who is tricked because of its pride. End with the moral in one sentence.",
     model:
       'A rooster stood on a fence and crowed that his voice was the finest on the farm. A fox heard him and called up, "Your voice is lovely, but can you sing with your eyes closed, like your father did?" The proud rooster shut his eyes and crowed his loudest. At once the fox grabbed him by the wing. "Sing for me as you run," the rooster gasped, and when the fox opened his mouth to laugh, the rooster flew to the barn roof. Moral: Do not let praise make you careless.',
+  },
+
+  {
+    task: "Write a fable about an animal who is always in a hurry and makes mistakes. End with the moral in one sentence.",
+    model:
+      'A young goat was always in a hurry. "Wait for the bridge to be fixed," said the old owl, but the goat would not wait. He jumped onto the broken planks, and one cracked under his hooves. He fell into the cold stream and had to swim to shore, soaked and shivering. The next day the beaver finished the bridge, and the other goats crossed safely. From then on the young goat took his time. Moral: Haste makes waste.',
+  },
+  {
+    task: "Write a fable about an animal who wants what another animal has. End with the moral in one sentence.",
+    model:
+      "A crow saw a peacock spreading its shining tail and felt ashamed of her plain black feathers. She gathered fallen peacock feathers and stuck them among her own. Then she strutted among the peacocks, but they saw the trick and pulled the feathers out. When she went back to the crows, they would not let her in, because she had looked down on them. Moral: Be happy with who you are instead of pretending to be someone else.",
+  },
+  {
+    task: "Write a fable about an animal who brags about what it will do and never does it. End with the moral in one sentence.",
+    model:
+      'A frog sat on a lily pad and told everyone, "Tomorrow I will jump all the way across the pond." The next day he said it again, and the day after that. Meanwhile a small turtle paddled a little farther every morning. By the end of summer the turtle reached the far shore, while the frog was still sitting on his lily pad, talking. Moral: Doing is better than boasting.',
+  },
+  {
+    task: "Write a fable about an animal who is afraid of something that turns out to be harmless. End with the moral in one sentence.",
+    model:
+      "A little mouse saw a huge shadow on the wall of the barn, with long arms and a big round head. She hid in a crack for a whole day, too frightened to look for food. At last, hungry, she peeked out and saw that the shadow came from an old coat hanging on a hook. She laughed at herself and ran to find some grain. Moral: Many of the things we fear are not as dangerous as they seem.",
+  },
+  {
+    task: "Write a fable about an animal who saves for winter and an animal who does not. End with the moral in one sentence.",
+    model:
+      'All summer a mole dug tunnels and stored seeds and roots for the winter. A cricket sang in the sun and laughed at him. "Why work when the days are warm?" When the snow came, the cricket had nothing to eat and knocked at the mole\'s door. The mole let him in and shared his food, and the cricket promised to gather food the next summer. Moral: Prepare today for the needs of tomorrow.',
+  },
+  {
+    task: "Write a fable about a group of animals who learn that they are stronger together. End with the moral in one sentence.",
+    model:
+      "Four young deer each wanted to drink first at the river, so they always went alone. One evening a wolf crept toward the youngest one. The other three saw it and ran to stand beside her, their antlers lowered. The wolf saw four deer instead of one and slunk back into the woods. After that the deer always went to the river together. Moral: Together we are stronger than we are alone.",
+  },
+  {
+    task: "Write a fable about an animal who judges another by its looks. End with the moral in one sentence.",
+    model:
+      "A butterfly would not speak to a caterpillar because it was fat and slow. \"You are too ugly to be my friend,\" she said. When a spider's web caught the butterfly's wing, the caterpillar was the only one nearby, and it chewed through the threads to set her free. The butterfly was ashamed. Later the caterpillar became a butterfly too, and they flew together. Moral: Do not judge others by how they look.",
+  },
+  {
+    task: "Write a fable about an animal who keeps a promise even when it is hard. End with the moral in one sentence.",
+    model:
+      'A small bird promised to bring water to a thirsty tortoise every day while the pond was dry. The days grew hot, and the river was far away, but the bird never stopped. She carried one drop at a time in her beak. When the rains came, the tortoise said, "You kept your word when it was hardest." Ever after, the tortoise shared the shade of his shell with her. Moral: A promise kept is worth more than gold.',
   },
 ];
 
@@ -321,6 +459,63 @@ const answerBank: readonly WritingItem[] = [
     model:
       "People use maps to find their way and to plan trips. A map shows a place as it looks from above. Its key explains the symbols, such as a blue line for a river, so people know what they will find.",
   },
+
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: Why do leaves change color in autumn?",
+    source:
+      "Leaves are green because they are full of a material called chlorophyll, which helps the tree make food from sunlight. In autumn the days get shorter and cooler, and the tree stops making chlorophyll. As the green fades, yellow and orange colors that were hidden in the leaf begin to show.",
+    model:
+      "Leaves change color in autumn because the tree stops making chlorophyll. When the days get shorter and cooler, the green fades away. Then the yellow and orange colors that were hidden in the leaf can show.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: How do penguins keep their eggs warm?",
+    source:
+      "Emperor penguins live in Antarctica, one of the coldest places on Earth. After the mother lays an egg, the father holds it on top of his feet. A warm fold of skin covers the egg like a blanket. The father stands this way for about two months, through storms, until the chick hatches.",
+    model:
+      "Penguin fathers keep the eggs warm by holding them on top of their feet. A warm fold of skin covers the egg like a blanket. The father stays like this for about two months until the chick hatches.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: Why did people build lighthouses?",
+    source:
+      "Long ago, ships sailing at night could crash into rocks they could not see. People built tall towers called lighthouses on rocky coasts. At the top of each tower, a bright light shone out over the water. Sailors who saw the light knew that danger was near and steered away.",
+    model:
+      "People built lighthouses to keep ships from crashing into rocks at night. The bright light at the top showed sailors that danger was near. Then they could steer their ships away.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: How does a seed become a plant?",
+    source:
+      "A seed has a tiny baby plant inside it, along with food to help it start growing. When the seed is planted in wet soil, it soaks up water and swells. Its coat splits open, and a root grows down into the soil. Then a small shoot pushes up toward the light and opens its first leaves.",
+    model:
+      "A seed becomes a plant when it soaks up water in wet soil and its coat splits open. First a root grows down into the soil. Then a shoot pushes up toward the light and opens its first leaves.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: Why do some birds fly south in the fall?",
+    source:
+      "In the fall, the weather in the north grows cold, and the insects and seeds that many birds eat become hard to find. Some birds fly thousands of miles south to warmer places where there is plenty of food. In the spring they fly back north to build their nests.",
+    model:
+      "Some birds fly south in the fall because food becomes hard to find in the cold north. In warmer places there is plenty to eat. They fly back north in the spring to build their nests.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: How do firefighters stay safe in a fire?",
+    source:
+      "Firefighters wear special coats and pants that do not burn easily. They wear helmets to protect their heads from falling objects and boots to protect their feet. On their backs they carry tanks of clean air, and they breathe through masks so that smoke does not hurt their lungs.",
+    model:
+      "Firefighters stay safe by wearing special coats, pants, helmets and boots that protect them. They also carry tanks of clean air on their backs. They breathe through masks so the smoke does not hurt their lungs.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: Why are the polar bear's fur and skin good for the Arctic?",
+    source:
+      "Polar bears live in the Arctic, where it is icy and cold. Under its thick white fur, a polar bear has black skin. The black skin soaks up the warmth of the sun, and the thick fur holds the warmth in. A layer of fat under the skin keeps the bear warm even when it swims in freezing water.",
+    model:
+      "A polar bear's black skin soaks up the warmth of the sun. Its thick white fur holds that warmth in. Together with a layer of fat, they keep the bear warm even in freezing water.",
+  },
+  {
+    task: "Read the passage and answer this question in two or three complete sentences: Why do we have day and night?",
+    source:
+      "Earth is always spinning, like a top. It takes one day for Earth to turn all the way around. When your side of Earth faces the sun, it is daytime. As Earth keeps turning, your side moves away from the sun, and it becomes night.",
+    model:
+      "We have day and night because Earth is always spinning. When our side faces the sun, it is daytime. When our side turns away from the sun, it becomes night.",
+  },
 ];
 
 const poemBank: readonly WritingItem[] = [
@@ -383,6 +578,47 @@ const poemBank: readonly WritingItem[] = [
     task: "Write a poem of six to ten lines about apple picking in autumn. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
     model:
       "Up the ladder, reach and pick,\nred apples, round and bright.\nI bite one and the juice runs out,\nsweet and cold, a crunchy bite.\nUp the ladder, reach and pick,\nthe basket fills up high.\nThe orchard smells of apples\nunder the autumn sky.",
+  },
+
+  {
+    task: "Write a poem of six to ten lines about a snowman in winter. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "Two coal eyes and a carrot nose,\na scarf of red, wherever he goes.\nHe hears the crunch of boots nearby,\nhe sees the gray and silver sky.\nHe smells the smoke from chimneys high,\nand waves his twiggy arm goodbye.\nWhen spring sun comes, he'll melt away,\nbut he was king of winter's day.",
+  },
+  {
+    task: "Write a poem of six to ten lines about a spring garden. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "Listen, the bees are humming,\nlisten, the rain is drumming,\nlisten, the robin sings.\nLook, the tulips are waking,\nlook, the green buds are breaking,\nlook at the butterfly's wings.\nSmell the wet earth turning,\nspring in the garden is learning\nto open all its things.",
+  },
+  {
+    task: "Write a poem of six to ten lines about a summer thunderstorm. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "The sky turns dark as purple plums,\nand far away the thunder drums.\nThe hot air smells of dust and rain,\nbig drops go tapping on the pane.\nA flash of white, a crack, a boom,\nthe dog hides shaking in my room.\nThen sun comes out, the puddles gleam,\nand all the steaming streets are clean.",
+  },
+  {
+    task: "Write a poem of six to ten lines about falling leaves in autumn. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "Down they come, red and gold,\ndown they come as the days grow cold,\nspinning, twirling, light as air,\ndropping softly everywhere.\nCrunch, crunch, under my feet,\nleaves are scattered on the street.\nThey smell of smoke and apple pie.\nDown they come. Autumn, goodbye.",
+  },
+  {
+    task: "Write a poem of six to ten lines about ice skating in winter. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "Swish and glide across the pond,\nwhite trees glitter just beyond.\nMy breath puffs out like little clouds,\nmy blades sing sharp above the crowds.\nCold air stings my rosy cheek,\nthe ice below me starts to creak.\nSwish and glide, and round I spin,\nthen hot cocoa warms me in.",
+  },
+  {
+    task: "Write a poem of six to ten lines about baby animals in spring. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "In spring the lambs leap in the sun,\nthe ducklings paddle, one by one,\nthe calf stands up on wobbly knees,\nnew nests are tucked in budding trees.\nI hear the chicks go peep, peep, peep,\nI feel the puppy's fur, so deep.\nIn spring the world is newly born,\nfrom sleepy dusk to dewy morn.",
+  },
+  {
+    task: "Write a poem of six to ten lines about a summer picnic. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "A checkered blanket on the grass,\nwe wave at clouds that slowly pass.\nCold lemonade, so sweet and sour,\nwe sit beneath the shade for an hour.\nThe ants march in to steal our bread,\nthe sun is warm upon my head.\nA summer picnic, sweet and slow,\nI never, ever want to go.",
+  },
+  {
+    task: "Write a poem of six to ten lines about pumpkins in autumn. Use pictures for at least two senses, and repeat a word or a line, or use rhyme.",
+    model:
+      "Round and orange in the patch,\npumpkins wait for us to catch.\nTheir skin is cool and bumpy, too,\nthe vines are wet with morning dew.\nWe carve a face with a crooked grin,\nand smell the seeds and pulp within.\nAt night a candle makes it glow,\na grinning lantern in a row.",
   },
 ];
 

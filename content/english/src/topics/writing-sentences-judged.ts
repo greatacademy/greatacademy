@@ -81,6 +81,42 @@ const becauseBank: readonly WritingItem[] = [
     source: "Sofia packed an extra sandwich.",
     model: "Sofia packed an extra sandwich because her friend often forgets his lunch.",
   },
+
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "The library was very quiet.",
+    model: "The library was very quiet because everyone was studying for exams.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "Grandpa fixed the old fence.",
+    model: "Grandpa fixed the old fence because the goats kept getting into the garden.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "The cat hid under the bed.",
+    model: "The cat hid under the bed because the vacuum cleaner was so loud.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "We moved our picnic indoors.",
+    model: "We moved our picnic indoors because a cold wind started to blow.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "Ava put on her glasses.",
+    model: "Ava put on her glasses because she could not read the sign across the room.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "The farmer woke up early.",
+    model: "The farmer woke up early because the cows needed milking before sunrise.",
+  },
+  {
+    task: "Expand this sentence with because and a reason of your own.",
+    source: "Our class cheered loudly.",
+    model: "Our class cheered loudly because we had won the reading contest.",
+  },
 ];
 
 /** butBank asks for a contrast or a limit that follows a short sentence. */
@@ -149,6 +185,43 @@ const butBank: readonly WritingItem[] = [
     task: "Expand this sentence with but and a contrast of your own.",
     source: "The old bike was rusty.",
     model: "The old bike was rusty, but it still rode smoothly down the hill.",
+  },
+
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "The puppy was small.",
+    model: "The puppy was small, but it could run faster than any of us.",
+  },
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "Sam wanted to go swimming.",
+    model: "Sam wanted to go swimming, but the pool was closed for repairs.",
+  },
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "The mountain path was steep.",
+    model: "The mountain path was steep, but the view from the top was worth it.",
+  },
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "Lena studied hard for the quiz.",
+    model: "Lena studied hard for the quiz, but she still missed two questions.",
+  },
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "The old car was rusty.",
+    model: "The old car was rusty, but its engine still ran smoothly.",
+  },
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "We waited for the bus.",
+    model: "We waited for the bus, but it never came.",
+  },
+
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "The gift box was very big.",
+    model: "The gift box was very big, but there was only a tiny ring inside.",
   },
 ];
 
@@ -219,6 +292,42 @@ const soBank: readonly WritingItem[] = [
     source: "Our team practiced every afternoon.",
     model: "Our team practiced every afternoon, so we were ready for the final game.",
   },
+
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "The river flooded the bridge.",
+    model: "The river flooded the bridge, so we had to take the long road around.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "Omar lost his house key.",
+    model: "Omar lost his house key, so he waited on the porch until his mother came home.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "The movie was sold out.",
+    model: "The movie was sold out, so we went to the park instead.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "The plants did not get any water.",
+    model: "The plants did not get any water, so their leaves turned brown.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "The baby was sleeping.",
+    model: "The baby was sleeping, so we whispered in the kitchen.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "Our teacher was sick today.",
+    model: "Our teacher was sick today, so a substitute read us a story.",
+  },
+  {
+    task: "Expand this sentence with so and a result of your own.",
+    source: "The batteries in the flashlight died.",
+    model: "The batteries in the flashlight died, so we lit a candle.",
+  },
 ];
 
 /** pairBank asks for two sentences joined into one in any way that keeps their meaning. */
@@ -288,6 +397,42 @@ const pairBank: readonly WritingItem[] = [
     source: "The test was hard. Most of the class passed it.",
     model: "Although the test was hard, most of the class passed it.",
   },
+
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "The snow was deep. We walked to school anyway.",
+    model: "Although the snow was deep, we walked to school anyway.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "Ella found a shell. It was shaped like a fan.",
+    model: "Ella found a shell shaped like a fan.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "The bell rang. The students lined up.",
+    model: "When the bell rang, the students lined up.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "My uncle is a pilot. He flies to Japan every month.",
+    model: "My uncle, a pilot, flies to Japan every month.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "The bread was stale. We fed it to the ducks.",
+    model: "The bread was stale, so we fed it to the ducks.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "Ben likes soccer. His sister likes basketball.",
+    model: "Ben likes soccer, but his sister likes basketball.",
+  },
+  {
+    task: "Combine these sentences into one sentence. Use any way you have learned, and keep their meaning.",
+    source: "The lamp went out. A storm cut the power.",
+    model: "The lamp went out because a storm cut the power.",
+  },
 ];
 
 /** setBank asks for three or more short sentences folded into one. */
@@ -356,6 +501,42 @@ const setBank: readonly WritingItem[] = [
     task: "Combine these sentences into one sentence that keeps all of their meaning.",
     source: "The turtle crawled onto the rock. The turtle was old. It warmed itself in the sun.",
     model: "The old turtle crawled onto the rock and warmed itself in the sun.",
+  },
+
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "The bird sang. The bird was tiny. It sang from the top of the fence.",
+    model: "The tiny bird sang from the top of the fence.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "Mr. Lee is our coach. He blew his whistle. He blew it twice.",
+    model: "Mr. Lee, our coach, blew his whistle twice.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "The children ran. They ran to the beach. They were excited.",
+    model: "The excited children ran to the beach.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "Rosa baked a cake. It was a chocolate cake. She baked it for her brother's birthday.",
+    model: "Rosa baked a chocolate cake for her brother's birthday.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "The bus was crowded. It was late. It arrived at noon.",
+    model: "The crowded bus arrived late, at noon.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "A fox crept into the yard. The fox was red. It crept in at night.",
+    model: "A red fox crept into the yard at night.",
+  },
+  {
+    task: "Combine these sentences into one sentence that keeps all of their meaning.",
+    source: "The museum opened a new room. The room is full of dinosaur bones. It opened last week.",
+    model: "Last week the museum opened a new room full of dinosaur bones.",
   },
 ];
 
