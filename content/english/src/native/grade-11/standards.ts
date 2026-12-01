@@ -20,6 +20,18 @@ const amendmentLines = rows(`
   "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury..."|6|7|5
   "Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted."|8|6|5
   "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people."|10|9|1
+  "...or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances."|1|9|4
+  "...nor in time of war, but in a manner to be prescribed by law."|3|2|7
+  "...and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized."|4|6|8
+  "No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury..."|5|6|7
+  "...nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb..."|5|8|6
+  "...nor be deprived of life, liberty, or property, without due process of law..."|5|4|10
+  "...nor shall private property be taken for public use, without just compensation."|5|4|10
+  "...to be confronted with the witnesses against him; to have compulsory process for obtaining witnesses in his favor, and to have the Assistance of Counsel for his defence."|6|5|7
+  "...and to be informed of the nature and cause of the accusation..."|6|7|5
+  "In Suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved..."|7|6|5
+  "...and no fact tried by a jury, shall be otherwise re-examined in any Court of the United States, than according to the rules of the common law."|7|6|4
+  "The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people."|9|10|1
 `);
 
 const founding = topic("reading", {
@@ -54,6 +66,16 @@ const founding = topic("reading", {
       The Constitution: "All legislative Powers herein granted shall be vested in a Congress of the United States..." then later articles give the executive power to a President and the judicial power to courts.|It divides the powers of government among three branches so that no one holds them all.|It gives all power to Congress alone.|It protects the rights of individuals against the government.
       The First Amendment: "Congress shall make no law respecting an establishment of religion... or abridging the freedom of speech, or of the press..."|It limits the new government, naming freedoms it may not take away.|It grants Congress the power to make laws about religion and the press.|It sets out the purposes of the Constitution.
       The Tenth Amendment: "The powers not delegated to the United States by the Constitution... are reserved to the States respectively, or to the people."|It says the national government has only the powers it was given, leaving the rest to the states or the people.|It gives the national government every power not denied to it.|It describes how a President is elected.
+      The Declaration: "Prudence, indeed, will dictate that Governments long established should not be changed for light and transient causes..."|It answers an objection in advance, showing that the colonies do not break away lightly.|It argues that governments should be changed often.|It declares the colonies independent.
+      The Declaration: "He has refused his Assent to Laws, the most wholesome and necessary for the public good."|It gives one of the facts in the list of grievances, part of the evidence that the king seeks tyranny.|It states the principle that all men are created equal.|It draws the conclusion that the colonies are free.
+      The Declaration: "He has kept among us, in times of peace, Standing Armies without the Consent of our legislatures."|It adds another grievance to the evidence, showing the king ruling by force rather than consent.|It thanks the king for protecting the colonies.|It explains why the colonies owe the world their reasons.
+      The Declaration: "Nor have We been wanting in attentions to our Brittish brethren..."|It shows that appeals to the British people, too, were tried and ignored.|It praises the British people for supporting independence.|It lists the rights that governments must secure.
+      The Declaration's last line: "...we mutually pledge to each other our Lives, our Fortunes and our sacred Honor."|It closes by binding the signers to the cause at the cost of everything they have.|It promises the king that the colonies will stay loyal.|It states the principle that government rests on consent.
+      The Constitution, Article III: "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may ... establish."|It creates the third branch, the courts, completing the division of power.|It gives the President the power to make laws.|It limits what the government may do to the press.
+      The Constitution, Article I: Congress may "make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers..."|It gives Congress the means to carry out the powers listed before it.|It forbids Congress from making any new laws.|It declares the purposes of the Constitution.
+      The Constitution, Article I: "Every Bill ... shall, before it become a Law, be presented to the President..." who may sign it or return it with objections.|It sets a check of one branch on another, letting the President veto what Congress passes.|It gives Congress all the power to make laws alone.|It lists the rights of people accused of crimes.
+      The Constitution, Article V: two thirds of both Houses may "propose Amendments to this Constitution," to be ratified by three fourths of the states.|It provides a way to change the Constitution, hard enough that changes need wide agreement.|It forbids any change to the Constitution forever.|It lets the President change the Constitution alone.
+      The Constitution, Article VI: "This Constitution, and the Laws of the United States ... shall be the supreme Law of the Land..."|It makes the Constitution and federal law higher than any state law that conflicts with them.|It makes each state's law higher than the Constitution.|It describes how judges are chosen.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Ask where *${shown.slice(0, 50)}…* stands in the whole document, and what the document would lack without it.`,
@@ -96,6 +118,18 @@ const federalistLines = rows(`
   No. 78: the judiciary "will always be the least dangerous" branch, having "neither FORCE nor WILL, but merely judgment."|Hamilton|Madison|Jay
   No. 1: whether societies can establish "good government from reflection and choice, or whether they are forever destined to depend ... on accident and force."|Hamilton|Jay|Madison
   No. 2: "Providence has been pleased to give this one connected country to one united people..."|Jay|Madison|Hamilton
+  No. 3: "...that of providing for their SAFETY seems to be the first."|Jay|Hamilton|Madison
+  No. 4: "...nations in general will make war whenever they have a prospect of getting anything by it..."|Jay|Madison|Hamilton
+  No. 64: "The power of making treaties is an important one, especially as it relates to war, peace, and commerce..."|Jay|Hamilton|Madison
+  No. 9: "A FIRM Union will be of the utmost moment to the peace and liberty of the States, as a barrier against domestic faction and insurrection."|Hamilton|Madison|Jay
+  No. 15: "Why has government been instituted at all? Because the passions of men will not conform to the dictates of reason and justice, without constraint."|Hamilton|Madison|Jay
+  No. 22: "The fabric of American empire ought to rest on the solid basis of THE CONSENT OF THE PEOPLE."|Hamilton|Jay|Madison
+  No. 68: the office of President "will never fall to the lot of any man who is not in an eminent degree endowed with the requisite qualifications."|Hamilton|Madison|Jay
+  No. 84: "...the Constitution is itself, in every rational sense, and to every useful purpose, A BILL OF RIGHTS."|Hamilton|Madison|Jay
+  No. 37: "...no skill in the science of government has yet been able to discriminate and define, with sufficient certainty, its three great provinces the legislative, executive, and judiciary..."|Madison|Hamilton|Jay
+  No. 39: a republic is "a government which derives all its powers directly or indirectly from the great body of the people..."|Madison|Jay|Hamilton
+  No. 45: "The powers delegated by the proposed Constitution to the federal government are few and defined."|Madison|Hamilton|Jay
+  No. 48: "...a mere demarcation on parchment of the constitutional limits of the several departments, is not a sufficient guard..."|Madison|Hamilton|Jay
 `);
 
 const federalist = topic("reading", {
@@ -130,6 +164,16 @@ const federalist = topic("reading", {
       No. 84: a bill of rights is "not only unnecessary in the proposed Constitution, but would even be dangerous."|Listing rights might suggest the government has powers it was never given.|The Constitution should have a long list of rights.|Rights are not important in a republic.
       No. 1: whether societies can establish "good government from reflection and choice, or whether they are forever destined to depend ... on accident and force."|Ratifying the Constitution will test whether people can choose their government by reason.|Good government has always come from accident and force.|The Constitution was written by accident.
       No. 2: "Providence has been pleased to give this one connected country to one united people..."|The people already share one land and one heritage, so they should share one strong union.|The states are too different to unite.|Each state should have its own army.
+      No. 3: of all the objects of a free people, "that of providing for their SAFETY seems to be the first."|A union is needed first of all to keep the people safe from foreign danger.|Each state is safest standing alone.|Safety matters less than trade.
+      No. 4: "...nations in general will make war whenever they have a prospect of getting anything by it..."|A strong union deters other nations, who would prey on weak, divided states.|Other nations never go to war for gain.|The states should each make their own treaties.
+      No. 9: "A FIRM Union will be of the utmost moment to the peace and liberty of the States, as a barrier against domestic faction and insurrection."|A firm union guards the states against factions and uprisings within.|Uprisings are best handled by each state alone.|A union would cause more factions.
+      No. 15: "Why has government been instituted at all? Because the passions of men will not conform to the dictates of reason and justice, without constraint."|The Confederation fails because it cannot compel; government must have real power to restrain.|People obey reason without any government.|The Confederation is strong enough as it is.
+      No. 22: "The fabric of American empire ought to rest on the solid basis of THE CONSENT OF THE PEOPLE."|The new government must draw its authority from the people themselves, not only from the state governments.|The government should rest on the will of the states alone.|The people should not ratify the Constitution.
+      No. 37: no skill in government has yet been able "to discriminate and define, with sufficient certainty, its three great provinces..."|Dividing powers exactly is hard, so the Convention's compromises deserve a fair hearing.|The Convention divided the powers perfectly.|The three branches should be merged.
+      No. 39: a republic is "a government which derives all its powers directly or indirectly from the great body of the people..."|The Constitution is truly republican, since every power traces back to the people.|The Constitution sets up a monarchy.|Only property owners should hold power.
+      No. 45: "The powers delegated by the proposed Constitution to the federal government are few and defined. Those which are to remain in the State governments are numerous and indefinite."|The states need not fear the new government, whose powers are limited.|The federal government will absorb all state power.|The states will keep only a few defined powers.
+      No. 48: "...a mere demarcation on parchment of the constitutional limits of the several departments, is not a sufficient guard against those encroachments..."|Written limits alone cannot stop one branch from seizing power; each branch needs means to resist.|Written limits are enough to keep the branches apart.|The legislature should hold all three powers.
+      No. 68: the office of President "will never fall to the lot of any man who is not in an eminent degree endowed with the requisite qualifications."|The way of choosing the President guards against unfit men gaining the office.|Any man may become President by chance.|The President should be chosen by lot.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Name the problem in *${shown.slice(0, 50)}…*, then the remedy the essay argues for.`,
@@ -144,8 +188,8 @@ const federalist = topic("reading", {
       "naming-the-author",
       ["Naming the Author", "说出作者"],
       [
-        "Of the 85 essays, **Hamilton** wrote most, including No. 1, the essays on the executive (No. 70) and the courts (No. 78), and No. 84 against a bill of rights. **Madison** wrote the great essays on faction (No. 10) and on the structure of government (Nos. 47 and 51). **Jay** wrote only five, among them No. 2 on the union of one people.\n\n> **Watch out.** The essays on power checking power, Nos. 47 and 51, are Madison's, not Hamilton's.",
-        "85 篇文章中，**汉密尔顿**写得最多，包括第 1 篇、论行政部门的第 70 篇、论法院的第 78 篇，以及反对权利法案的第 84 篇。**麦迪逊**写了论派系的名篇第 10 篇，以及论政府结构的第 47 篇和第 51 篇。**杰伊**只写了五篇，其中有论同一民族联合的第 2 篇。\n\n> **注意。** 论权力制衡的第 47 篇和第 51 篇出自麦迪逊，而不是汉密尔顿。",
+        "Of the 85 essays, **Hamilton** wrote most, including No. 1, the essays on the executive (No. 70) and the courts (No. 78), and No. 84 against a bill of rights. **Madison** wrote the great essays on faction (No. 10) and on the structure of government (Nos. 47 and 51). **Jay** wrote only five, Nos. 2 to 5 on the union and its safety and No. 64 on treaties. Madison also wrote No. 37 on the difficulty of dividing powers, No. 39 on what a republic is, No. 45 on the few powers of the federal government and No. 48 on why parchment barriers are not enough; Hamilton wrote Nos. 9, 15 and 22 on the weakness of the old Confederation and No. 68 on electing the President.\n\n> **Watch out.** The essays on power checking power, Nos. 47 and 51, are Madison's, not Hamilton's.",
+        "85 篇文章中，**汉密尔顿**写得最多，包括第 1 篇、论行政部门的第 70 篇、论法院的第 78 篇，以及反对权利法案的第 84 篇。**麦迪逊**写了论派系的名篇第 10 篇，以及论政府结构的第 47 篇和第 51 篇。**杰伊**只写了五篇：论联合及其安全的第 2 至 5 篇，以及论条约的第 64 篇。麦迪逊还写了论划分权力之难的第 37 篇、论什么是共和国的第 39 篇、论联邦政府权力有限的第 45 篇，以及论纸面界限不足以防范越权的第 48 篇；汉密尔顿写了论旧邦联软弱的第 9、15、22 篇，以及论选举总统的第 68 篇。\n\n> **注意。** 论权力制衡的第 47 篇和第 51 篇出自麦迪逊，而不是汉密尔顿。",
       ],
       [
         "Type the surname of the author of this Federalist essay: Hamilton, Madison or Jay.",
@@ -171,6 +215,18 @@ const opinionLines = rows(`
   Lochner v. New York (1905), Justice Holmes: "The Fourteenth Amendment does not enact Mr. Herbert Spencer's Social Statics."|dissent|majority|concurrence
   Olmstead v. United States (1928), Justice Brandeis: the makers of the Constitution conferred "the right to be let alone—the most comprehensive of rights."|dissent|majority|concurrence
   Gideon v. Wainwright (1963): a person "too poor to hire a lawyer, cannot be assured a fair trial unless counsel is provided for him."|majority|dissent|concurrence
+  Dred Scott v. Sandford (1857), Chief Justice Taney: Black people "had no rights which the white man was bound to respect."|majority|dissent|concurrence
+  Schenck v. United States (1919), Justice Holmes: "The most stringent protection of free speech would not protect a man in falsely shouting fire in a theatre and causing a panic."|majority|dissent|concurrence
+  Schenck v. United States (1919): "The question in every case is whether the words used are used in such circumstances and are of such a nature as to create a clear and present danger..."|majority|dissent|concurrence
+  Olmstead v. United States (1928), Justice Brandeis: "Our Government is the potent, the omnipresent teacher. For good or for ill, it teaches the whole people by its example."|dissent|majority|concurrence
+  Olmstead v. United States (1928), Justice Holmes: "I think it a less evil that some criminals should escape than that the Government should play an ignoble part."|dissent|majority|concurrence
+  Plessy v. Ferguson (1896), Justice Brown: "If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane."|majority|dissent|concurrence
+  Plessy v. Ferguson (1896), Justice Harlan: "The thin disguise of 'equal' accommodations for passengers in railroad coaches will not mislead any one, nor atone for the wrong this day done."|dissent|majority|concurrence
+  Abrams v. United States (1919), Justice Holmes: "...we should be eternally vigilant against attempts to check the expression of opinions that we loathe..."|dissent|majority|concurrence
+  Marbury v. Madison (1803): "The government of the United States has been emphatically termed a government of laws, and not of men."|majority|dissent|concurrence
+  McCulloch v. Maryland (1819): "Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate ... are constitutional."|majority|dissent|concurrence
+  West Virginia v. Barnette (1943): "If there is any fixed star in our constitutional constellation, it is that no official, high or petty, can prescribe what shall be orthodox..."|majority|dissent|concurrence
+  Korematsu v. United States (1944), Justice Murphy: the exclusion "falls into the ugly abyss of racism."|dissent|majority|concurrence
 `);
 
 const opinion = topic("reading", {
@@ -205,6 +261,16 @@ const opinion = topic("reading", {
       Gideon v. Wainwright (1963): a person "too poor to hire a lawyer, cannot be assured a fair trial unless counsel is provided for him."|It reasons that a fair trial requires a lawyer, so the state must provide one to the poor.|It holds that only the rich have a right to a lawyer.|It says that trials are fair without lawyers.
       Abrams v. United States (1919), Justice Holmes dissenting: "...the best test of truth is the power of the thought to get itself accepted in the competition of the market..."|It argues against punishing the defendants' speech, since truth is best found by letting ideas compete.|It agrees that the defendants' pamphlets should be punished.|It argues that the government should decide which ideas are true.
       West Virginia v. Barnette (1943): "...no official, high or petty, can prescribe what shall be orthodox in politics, nationalism, religion, or other matters of opinion..."|It states the principle that the government may not force students to salute the flag or profess a belief.|It holds that schools may require every student to salute the flag.|It says that officials decide what is orthodox.
+      Marbury v. Madison (1803): "The government of the United States has been emphatically termed a government of laws, and not of men."|It states the principle on which the Court rests: even officials are bound by law, so a wrong must have a remedy.|It says that officials are above the law.|It holds that the Court cannot hear any case.
+      McCulloch v. Maryland (1819): "Let the end be legitimate, let it be within the scope of the constitution, and all means which are appropriate ... are constitutional."|It states the rule for implied powers: Congress may use any fitting means toward an end the Constitution allows.|It says Congress may use only the means the Constitution names.|It allows Congress to pursue any end at all.
+      Schenck v. United States (1919): "The most stringent protection of free speech would not protect a man in falsely shouting fire in a theatre and causing a panic."|It uses an example to show that the right of free speech has limits.|It holds that all speech is protected without limit.|It says that theaters must ban speech.
+      Schenck v. United States (1919): the question is whether words "create a clear and present danger" of evils Congress may prevent.|It states the test the Court applies to decide when speech may be punished.|It says speech may never be punished.|It sentences the defendants without a reason.
+      Lochner v. New York (1905), Justice Holmes dissenting: "The Fourteenth Amendment does not enact Mr. Herbert Spencer's Social Statics."|It attacks the majority for reading its own economic theory into the Constitution.|It agrees that the bakers' hours law is void.|It praises Spencer's book as the law of the land.
+      Olmstead v. United States (1928), Justice Brandeis dissenting: "If the Government becomes a lawbreaker, it breeds contempt for law..."|It argues from consequences that the government must not break the law to catch lawbreakers.|It agrees that wiretapping without a warrant is lawful.|It says that contempt for law is healthy.
+      Plessy v. Ferguson (1896), Justice Brown: "If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane."|It reasons that law cannot change social feeling, to uphold the separate cars.|It strikes down the law that separated the cars.|It argues that the Constitution is color-blind.
+      Dred Scott v. Sandford (1857): Black people were not meant to be included as "citizens" in the Constitution.|It holds that Dred Scott cannot sue, since it denies that he can be a citizen.|It holds that Dred Scott is free and a citizen.|It argues that all men are created equal under the law.
+      Korematsu v. United States (1944), Justice Murphy dissenting: the exclusion "falls into the ugly abyss of racism."|It attacks the majority by naming the order's real basis as race, not military need.|It agrees that the order was a military necessity.|It praises the order as fair to all citizens.
+      Abrams v. United States (1919), Justice Holmes dissenting: "...we should be eternally vigilant against attempts to check the expression of opinions that we loathe..."|It argues that even hated opinions must be protected unless they pose an immediate danger.|It argues that hated opinions should be silenced.|It agrees with the defendants' opinions.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Ask which step *${shown.slice(0, 50)}…* is: a rule, an application, a holding or an attack on the majority.`,
@@ -219,8 +285,8 @@ const opinion = topic("reading", {
       "majority-or-dissent",
       ["Majority or Dissent", "多数意见还是反对意见"],
       [
-        "The **majority** opinion is the Court's decision and becomes law. A **dissent** is written by a justice who disagrees; it has no force of law but may persuade a later Court. A **concurrence** agrees with the result for different reasons. Some famous lines come from dissents: Harlan's *color-blind* in *Plessy*, Holmes's *competition of the market* in *Abrams*, Brandeis's *right to be let alone* in *Olmstead*.\n\n> **Watch out.** A line that later became law may still have been a dissent when it was written.",
-        "**多数意见**是最高法院的判决，具有法律效力。**反对意见**由持不同看法的大法官撰写，没有法律效力，但可能说服后来的法院。**协同意见**同意判决结果，但理由不同。有些名句出自反对意见：哈伦在 *Plessy* 案中的 *color-blind*（不分肤色），霍姆斯在 *Abrams* 案中的 *competition of the market*（思想市场的竞争），布兰代斯在 *Olmstead* 案中的 *right to be let alone*（独处的权利）。\n\n> **注意。** 一句后来成了法律的话，在写下时也可能只是反对意见。",
+        "The **majority** opinion is the Court's decision and becomes law. A **dissent** is written by a justice who disagrees; it has no force of law but may persuade a later Court. A **concurrence** agrees with the result for different reasons. Some famous lines come from dissents: Harlan's *color-blind* in *Plessy*, Holmes's *competition of the market* in *Abrams*, Brandeis's *right to be let alone* and Holmes's *ignoble part* in *Olmstead*, Murphy's *abyss of racism* in *Korematsu*. Others are the Court's own: Taney's ruling in *Dred Scott*, Holmes's *shouting fire* in *Schenck*, Marshall's opinions in *Marbury* and *McCulloch*.\n\n> **Watch out.** A line that later became law may still have been a dissent when it was written.",
+        "**多数意见**是最高法院的判决，具有法律效力。**反对意见**由持不同看法的大法官撰写，没有法律效力，但可能说服后来的法院。**协同意见**同意判决结果，但理由不同。有些名句出自反对意见：哈伦在 *Plessy* 案中的 *color-blind*（不分肤色），霍姆斯在 *Abrams* 案中的 *competition of the market*（思想市场的竞争），布兰代斯在 *Olmstead* 案中的 *right to be let alone*（独处的权利）和霍姆斯在同案中的 *ignoble part*（卑劣的角色），墨菲在 *Korematsu* 案中的 *abyss of racism*（种族主义的深渊）。另一些则出自法院本身：坦尼在 *Dred Scott* 案中的裁决，霍姆斯在 *Schenck* 案中的 *shouting fire*（在剧院里谎称失火），马歇尔在 *Marbury* 案和 *McCulloch* 案中的判决意见。\n\n> **注意。** 一句后来成了法律的话，在写下时也可能只是反对意见。",
       ],
       [
         "Type whether these words come from the majority opinion or a dissent: majority or dissent.",
@@ -246,6 +312,18 @@ const movementLines = rows(`
   Mark Twain, 1884: a boy tells his story in his own dialect as he floats down the Mississippi on a raft.|Realist|Romantic|Transcendentalist
   Kate Chopin, 1894: a wife learns of her husband's death and feels, in plain everyday detail, the freedom ahead of her.|Realist|Puritan|Romantic
   Edgar Allan Poe, 1843: a narrator insists he is sane as he tells how he killed an old man for his "vulture eye."|Romantic|Realist|Transcendentalist
+  Anne Bradstreet, 1666, on her burned house: "Adieu, adieu, all's vanity."|Puritan|Romantic|Realist
+  William Bradford, about 1650: the Pilgrims, landed after the long voyage, "fell upon their knees and blessed the God of Heaven."|Puritan|Transcendentalist|Realist
+  Edward Taylor, about 1685: a poet asks God to make him a spinning wheel, so that his whole life is God's work.|Puritan|Romantic|Transcendentalist
+  Ralph Waldo Emerson, 1836: "I become a transparent eye-ball; I am nothing; I see all."|Transcendentalist|Puritan|Realist
+  Henry David Thoreau, 1854: "Our life is frittered away by detail ... Simplify, simplify."|Transcendentalist|Realist|Romantic
+  Margaret Fuller, 1845: she argues that every woman, like every man, must be free to grow as a soul.|Transcendentalist|Puritan|Realist
+  Herman Melville, 1851: a captain hunts the white whale that took his leg, at the cost of his ship and crew.|Romantic|Realist|Puritan
+  Nathaniel Hawthorne, 1850: a woman is made to wear a scarlet letter A for her sin, while her lover hides his guilt.|Romantic|Puritan|Realist
+  Edgar Allan Poe, 1845: a grieving student hears a bird repeat "Nevermore" in the dark of midnight.|Romantic|Transcendentalist|Realist
+  Washington Irving, 1820: a nervous schoolmaster is chased at night by a headless horseman.|Romantic|Realist|Puritan
+  Stephen Crane, 1895: a young soldier runs from his first battle and finds no glory in war, only fear and confusion.|Realist|Romantic|Transcendentalist
+  William Dean Howells, 1885: a self-made paint businessman struggles to fit into Boston society, told in ordinary detail.|Realist|Puritan|Romantic
 `);
 
 const americanLit = topic("reading", {
@@ -278,6 +356,18 @@ const americanLit = topic("reading", {
       Franklin's Autobiography (1791) and Douglass's Narrative (1845).|Both tell how a man made himself through learning; Franklin rises by industry, Douglass escapes slavery by learning to read.|Both tell of men born to wealth and ease.|Franklin escapes slavery, while Douglass rises as a printer.
       Poe's "The Fall of the House of Usher" (1839) and Hawthorne's "The Minister's Black Veil" (1836).|Both explore a dark inner life; Poe through terror and decay, Hawthorne through a veil that stands for hidden sin.|Both are cheerful stories of village life.|Hawthorne uses a decaying mansion, while Poe uses a black veil.
       Thoreau's "Civil Disobedience" (1849) and Douglass's "What to the Slave Is the Fourth of July?" (1852).|Both refuse to accept an unjust nation quietly; Thoreau by refusing to pay a tax, Douglass by exposing the hypocrisy of a holiday.|Both urge citizens to obey every law of their government.|Thoreau gives a holiday speech, while Douglass refuses to pay a tax.
+      Bradford's Of Plymouth Plantation (about 1650) and Bradstreet's "Upon the Burning of Our House" (1666).|Both see God's hand in hardship; Bradford records a community's trials as Providence, Bradstreet accepts the loss of her home as a lesson that earthly things pass.|Both reject the idea that God guides events.|Bradford writes of a burned house, while Bradstreet records a colony's voyage.
+      Emerson's "Nature" (1836) and Thoreau's Walden (1854).|Both find truth in nature; Emerson in a mystical moment of seeing all, Thoreau in daily, practical life in the woods.|Both argue that nature should be conquered by industry.|Thoreau describes a mystical moment, while Emerson builds a cabin by a pond.
+      Melville's Moby-Dick (1851) and Hawthorne's The Scarlet Letter (1850).|Both show an obsession destroying the one who pursues it; Melville through a captain hunting a whale, Hawthorne through a husband's secret revenge.|Both celebrate ambition as the path to happiness.|Hawthorne writes of a whale hunt, while Melville writes of a scarlet letter.
+      Poe's "The Raven" (1845) and Irving's "The Legend of Sleepy Hollow" (1820).|Both use the supernatural; Poe to express grief and despair, Irving to tell a comic local legend.|Both are cheerful stories with no hint of the supernatural.|Irving writes of grief for a lost love, while Poe tells a comic legend.
+      Crane's The Red Badge of Courage (1895) and Bierce's "An Occurrence at Owl Creek Bridge" (1890).|Both strip war of glory; Crane through a frightened young soldier's mind, Bierce through a hanged man's imagined escape.|Both present war as noble and glorious.|Bierce follows a young soldier's first battle, while Crane writes of a hanging.
+      James's Daisy Miller (1878) and Chopin's The Awakening (1899).|Both show women pressing against society's rules; Daisy's free manner is condemned, and Edna seeks a life of her own.|Both show women content with every rule of society.|Chopin's heroine is a young American traveler, while James's leaves her family to paint.
+      Fuller's Woman in the Nineteenth Century (1845) and Emerson's "Self-Reliance" (1841).|Both urge the individual to grow free of custom; Fuller insists that this freedom belongs equally to women.|Both argue that people should follow custom.|Emerson writes about women's freedom, while Fuller writes only about men.
+      Edwards's "Sinners in the Hands of an Angry God" (1741) and Taylor's "Huswifery" (about 1685).|Both center life on God; Edwards frightens sinners with God's wrath, Taylor humbly prays to be made God's tool.|Both doubt that God exists.|Taylor preaches of God's wrath, while Edwards prays to be a spinning wheel.
+      Twain's "The Celebrated Jumping Frog of Calaveras County" (1865) and Harte's "The Outcasts of Poker Flat" (1869).|Both show the people of the Western mining camps; Twain through a comic tall tale in dialect, Harte with sympathy for outcasts driven from town.|Both are set in the cities of the East.|Harte tells a comic tale of a frog, while Twain writes of outcasts in a snowstorm.
+      Douglass's Narrative (1845) and Jacobs's Incidents in the Life of a Slave Girl (1861).|Both expose slavery from the inside; Douglass stresses learning to read and fighting back, Jacobs the dangers enslaved women faced and her years hidden in an attic.|Both defend slavery as kind.|Jacobs learns to read and fights an overseer, while Douglass hides in an attic.
+      Irving's "Rip Van Winkle" (1819) and Hawthorne's "Young Goodman Brown" (1835).|Both send a man from his village into the woods and back changed; Irving treats it as comedy, Hawthorne as a dark loss of faith.|Both men return to find nothing changed.|Hawthorne's man sleeps for twenty years, while Irving's loses his faith.
+      Dickinson's "Because I could not stop for Death" (about 1863) and Poe's "Annabel Lee" (1849).|Both face death; Dickinson as a calm carriage ride toward eternity, Poe as a passionate grief for a lost love.|Both treat death as a joke.|Poe imagines a calm carriage ride, while Dickinson mourns a lost love by the sea.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Name the theme the two works share, then say how each treats it in *${shown.slice(0, 40)}…*.`,
@@ -319,6 +409,18 @@ const deviceLines = rows(`
   "This backpack weighs a ton."|hyperbole|sarcasm|understatement
   Swift's narrator, in 1729, calmly proposes that the poor sell their babies as food to the rich.|satire|hyperbole|understatement
   Mercutio, mortally wounded, calls his wound "a scratch, a scratch."|understatement|hyperbole|satire
+  Asked how the long war had gone, the old general said, "Not entirely to our advantage."|understatement|sarcasm|hyperbole
+  When her friend showed up two hours late, she said, "Thanks for being so punctual."|sarcasm|hyperbole|understatement
+  "I'm so hungry I could eat a horse."|hyperbole|understatement|satire
+  Twain's narrator praises a dull Sunday-school book so much that the reader sees how silly and preachy it is.|satire|sarcasm|understatement
+  After climbing for three weeks through storms to the top of the mountain, the climber said, "It was a decent walk."|understatement|hyperbole|sarcasm
+  Seeing his brother's messy room, he said, "What a lovely, tidy place you keep."|sarcasm|understatement|satire
+  "I've been waiting here for a hundred years."|hyperbole|understatement|sarcasm
+  A novel pretends to admire a town whose people judge each other only by money, to expose their greed.|satire|hyperbole|understatement
+  After failing his driving test four times, he said, "Driving is not quite my strongest skill."|understatement|sarcasm|hyperbole
+  When the waiter dropped the whole tray, a customer said, "Smooth move."|sarcasm|hyperbole|satire
+  "This is the best day in the history of the universe!"|hyperbole|satire|understatement
+  Swift sends Gulliver to a land of tiny people who go to war over which end of an egg to break, mocking the quarrels of real nations.|satire|understatement|sarcasm
 `);
 
 const understatement = topic("reading", {
@@ -351,6 +453,18 @@ const understatement = topic("reading", {
       In Austen's Pride and Prejudice: "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."|It is really the families who want a rich husband for their daughters, and the narrator mocks them.|Every rich single man truly wants a wife.|The narrator believes that marriage is a universal truth.
       After a fire destroyed his life's work, the scientist Thomas Edison is said to have remarked, "There is great value in disaster. All our mistakes are burned up."|He bravely plays down the loss and turns it into hope.|He is pleased that the fire happened.|He blames his workers for the fire.
       A friend arrives two hours late, and you say, "Thanks for being so punctual."|You are annoyed that the friend was very late.|You are grateful that the friend was early.|You did not notice the time.
+      After the storm tore the roof off the barn, the farmer said, "Bit of a breeze last night."|The storm was very destructive, and he plays it down with dry humor.|There was only a light breeze.|He is pleased with the weather.
+      Seeing the burnt dinner, her brother said, "Wow, you should open a restaurant."|The dinner was bad, and he is mocking her cooking.|He truly thinks she should open a restaurant.|He is asking for the recipe.
+      In Gulliver's Travels, Swift describes two nations at war for years over which end of an egg to break.|Real nations go to war over trivial differences, and their pride is foolish.|Breaking eggs is a serious matter worth fighting over.|Swift wants readers to learn to cook eggs.
+      A soldier returning from a terrible battle writes home only, "We had a rough day."|The battle was horrific, and he holds back the full truth to spare his family.|The battle was easy and short.|He enjoyed the fighting.
+      When the team's star missed an easy shot, the coach said, "Nice work, Superman."|The coach is mocking the player for the miss.|The coach is praising the player's strength.|The coach thinks the player can fly.
+      In Twain's "The Story of the Good Little Boy," a perfectly obedient boy meets one disaster after another.|Preachy moral stories that promise rewards for goodness are false to life.|Good children always meet with disaster, so be bad.|Twain admires the stories he is copying.
+      A billionaire, asked about his fortune, says, "I get by."|He is extremely rich and modestly or slyly plays it down.|He barely has enough to live on.|He is complaining about his poverty.
+      After the long, boring lecture, a student whispered, "Well, that flew by."|The lecture felt very long, and she is being sarcastic.|The lecture was over very quickly.|She enjoyed every minute.
+      Dickens describes a workhouse board that feeds orphans three meals of thin gruel a day "and an onion twice a week."|The board is cruel and stingy, and Dickens mocks their idea of charity.|The orphans are well fed.|An onion twice a week is a feast.
+      Facing a mountain of paperwork, the clerk said, "Just a light morning's work."|There is a huge amount of work, and she is being ironic about it.|There is very little work to do.|She is looking forward to an easy morning.
+      Austen writes that Mr. Collins's proposal was made "with all the observances, which he supposed a regular part of the business."|Collins is pompous and his proposal is ridiculous and unromantic, and Austen mocks it.|Collins is a passionate and romantic lover.|Proposals must always follow strict rules.
+      After his rival won by a single vote, the candidate said, "A landslide, clearly."|The win was extremely narrow, and he mocks calling it a landslide.|His rival won by a huge margin.|He is congratulating his rival sincerely.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Set the words of *${shown.slice(0, 50)}…* against the situation: where do they not fit?`,

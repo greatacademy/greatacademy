@@ -159,6 +159,13 @@ farmer|one who farms|farm again|without a farm
 slowly|in a slow way|not slow|one who is slow
 quickly|in a quick way|not quick|quick again
 softly|in a soft way|not soft|soft again
+colorful|full of color|without color|color again
+painless|without pain|full of pain|pain again
+untie|undo the tie|tie again|one who ties
+unsafe|not safe|safe again|in a safe way
+rebuild|build again|not build|one who builds
+singer|one who sings|sing again|without singing
+loudly|in a loud way|not loud|loud again
 `;
 
 /** wordFor are the words to write for a meaning, with a misspelling or the word with the opposite part. */

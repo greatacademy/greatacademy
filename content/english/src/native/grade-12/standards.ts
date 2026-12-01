@@ -19,6 +19,20 @@ const elementLines = rows(`
   A lone violin plays whenever Ophelia enters.|music|set|cut
   The battle is only heard offstage, as guns and helicopters, never seen.|sound|costume|casting
   The palace becomes a glass office tower full of screens.|set|lighting|music
+  Hamlet is played by a woman in a man's black suit.|casting|costume|set
+  The porter's comic speech in Macbeth is left out entirely.|cut|sound|lighting
+  Romeo and Juliet are dressed in jeans and T-shirts.|costume|casting|set
+  The storm in King Lear is a roar of thunder and wind that drowns out the king's words.|sound|music|lighting
+  A slow piano melody returns each time Lear speaks of Cordelia.|music|sound|costume
+  Macbeth's banquet hall is a long table on an empty stage under a single bulb.|set|casting|cut
+  Lady Macbeth's sleepwalking scene is lit only by the candle she carries.|lighting|set|music
+  Prospero's island is a junkyard of broken machines.|set|costume|sound
+  The role of the ghost is given to the same actor who plays Claudius.|casting|cut|lighting
+  Fortinbras and the whole ending with the Norwegian army are cut.|cut|casting|music
+  Ophelia wears a white nightdress throughout her mad scene.|costume|lighting|cut
+  A red light floods the stage the moment Caesar is stabbed.|lighting|sound|costume
+  The witches' lines are sung to a drumbeat.|music|set|casting
+  The ringing of a church bell is heard far off as Juliet wakes in the tomb.|sound|lighting|cut
 `);
 
 const productions = topic("reading", {
@@ -53,6 +67,16 @@ const productions = topic("reading", {
       A Doll's House ends with the sound of Nora's door slamming, echoing in the dark long after she has gone.|It makes her leaving the loudest moment of the play, a break heard far beyond the house.|It shows that Nora will come back the next morning.|It shows Torvald following her out into the night.
       In one Tempest, Prospero is played by a woman, Prospera, the mother of Miranda.|It adds a mother's protectiveness to the ruler's power and changes how her control over others is read.|It removes the magic from the play.|It makes Miranda the ruler of the island.
       One Julius Caesar dresses Caesar and his guards in the uniforms of a modern dictator.|It makes the conspirators' fear of tyranny concrete, and their murder easier to understand.|It shows that Caesar was a kind and gentle ruler.|It cuts Mark Antony's speech to the crowd.
+      In one King Lear, the Fool and Cordelia are played by the same actress.|It links the two who tell Lear the truth, so that losing one echoes losing the other.|It shows that Cordelia is a fool.|It cuts the Fool out of the play.
+      A Hamlet cuts Fortinbras, ending with Horatio alone among the bodies.|It ends the play in private grief rather than in the order a new ruler brings.|It shows that Denmark is saved by Norway.|It makes the ending a comic one.
+      In one Merchant of Venice, Shylock is played with dignity and real pain at the loss of his daughter.|It draws sympathy to a figure the court mocks, sharpening the play's questions about prejudice.|It makes Shylock a simple comic villain.|It shows that the court treats Shylock fairly.
+      A Macbeth sets the play in a cold, gray military camp in a modern war.|It makes Macbeth's ambition the ambition of a soldier among soldiers, and the violence familiar.|It turns the play into a story of peace.|It removes the murders from the plot.
+      In one Twelfth Night, Malvolio's final line, "I'll be revenged on the whole pack of you," is spoken in tears, not rage.|It makes the comedy's cruelty to him painful, darkening the happy ending.|It shows that Malvolio enjoyed the joke.|It makes Malvolio the hero who marries Olivia.
+      One Othello casts a white actor as Othello among a company of Black actors.|It reverses the play's racial lines to make the audience see the prejudice from a new side.|It removes race from the play entirely.|It shows that Iago is Othello's brother.
+      A Tempest ends with Caliban alone on the island, watching the ships sail away.|It turns the ending toward the colonized islander, left with the land that was taken from him.|It shows that Caliban sails home with Prospero.|It makes Prospero stay forever on the island.
+      In one Death of a Salesman, the walls of Willy's house are see-through, so the past walks in through them.|It shows how Willy's memories break into his present, and how little shelter his home gives.|It shows that the house is new and solid.|It cuts every scene from the past.
+      A King Lear plays the storm scene in total silence, the actors miming wind and rain.|It moves the storm inside Lear, making it a storm of the mind.|It shows that the weather was calm that night.|It cuts the storm scene from the play.
+      In one Julius Caesar, Brutus delivers "Not that I loved Caesar less, but that I loved Rome more" while washing blood from his hands.|It undercuts his noble words with the image of the deed he must justify.|It shows that Brutus was not at the murder.|It makes Brutus the play's villain from the start.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** For *${shown.slice(0, 50)}…*, ask what the audience now believes about the play that the bare script left open.`,
@@ -96,6 +120,16 @@ const endingLines = rows(`
   The play ends with three weddings and a dance.|comic|circular|open
   The poem's last stanza repeats its first, word for word.|circular|twist|tragic
   The husband everyone believed dead walks through the door in the final paragraph.|twist|open|comic
+  Brutus and Cassius both die by their own hands as Antony's army wins.|tragic|comic|circular
+  The twins are reunited, the lovers paired, and the duke announces a feast.|comic|tragic|twist
+  We never learn whether the woman in the last scene says yes to the proposal.|open|comic|tragic
+  The kindly old guardian who has helped the hero all along is revealed as the villain.|twist|circular|comic
+  The film ends with the boy again standing at the gate, as he did in the first shot, now an old man.|circular|twist|open
+  Othello kills Desdemona, learns she was faithful, and kills himself.|tragic|twist|open
+  The last chapter ends just as the trial is about to begin, the verdict never given.|open|tragic|comic
+  The quarreling lords are made friends, the lost daughter found, and all go in to dinner.|comic|open|twist
+  The story's final sentence reveals that the narrator has been dead the whole time.|twist|tragic|circular
+  The novel ends with the family sitting down to the same Sunday dinner with which it began.|circular|comic|open
 `);
 
 const ending = topic("reading", {
@@ -130,6 +164,16 @@ const ending = topic("reading", {
       Twain, Huckleberry Finn: Huck plans to "light out for the Territory" rather than be "sivilized."|It rejects the society the novel has judged, leaving Huck free but outside it.|It shows Huck settling down happily with Aunt Sally.|It reveals that the journey was a dream.
       Shelley, Frankenstein: the creature drifts away on an ice raft, "lost in darkness and distance."|It ends without a clear resolution, leaving the creature's fate and the reader's sympathy unsettled.|It shows the creature captured and punished.|It brings Victor back to life.
       Fitzgerald, The Great Gatsby: "So we beat on, boats against the current, borne back ceaselessly into the past."|The closing image widens Gatsby's failure into everyone's struggle against time.|It shows Nick buying Gatsby's house.|It reveals that Gatsby is still alive.
+      Shakespeare, King Lear: Lear dies over the body of Cordelia, asking the others to look at her lips.|The tragic ending makes the cost of Lear's early blindness unbearable, since the daughter he wronged dies just as he knows her.|It shows Cordelia restored to life and crowned queen.|It leaves open whether Lear and Cordelia ever met again.
+      Shakespeare, Twelfth Night: the twins are reunited, the lovers paired, and only Malvolio storms off.|The comic ending restores order, but Malvolio's anger leaves a shadow over the happiness.|It ends with the deaths of the twins.|It leaves the twins forever apart.
+      Jackson, "The Lottery": the winner of the town's lottery is stoned by her neighbors.|The final twist turns an ordinary village custom into horror, exposing blind tradition.|It shows that the winner receives a prize of money.|It leaves the reader unsure whether the lottery was held.
+      Ibsen, A Doll's House: Nora walks out, and the door slams behind her.|It refuses the expected reconciliation and leaves the audience with the question of what she and marriage will become.|It shows Nora returning to Torvald at once.|It reveals that Nora has died.
+      Bierce, "An Occurrence at Owl Creek Bridge": the long escape turns out to have been imagined in the instant before the hanging.|The twist makes the whole escape the dying man's last dream, sharpening the cruelty of war.|It shows that the man truly escaped and reached home.|It leaves the reader unsure whether there was a war.
+      Sophocles, Oedipus the King: Oedipus blinds himself and leaves Thebes.|The tragic ending makes the man who sought the truth pay for finding it, so his blindness answers his earlier blindness to himself.|It shows Oedipus ruling happily ever after.|It reveals that the prophecy was false.
+      Shakespeare, A Midsummer Night's Dream: Puck asks the audience to think they have only dreamed the play.|It closes the comedy by blurring play and dream, sending the audience out gently.|It reveals that the lovers are dead.|It leaves the lovers unpaired and unhappy.
+      Hemingway, The Old Man and the Sea: Santiago drags home only the skeleton of the great fish, and sleeps dreaming of lions.|It makes his victory and loss the same, leaving him defeated but unbroken.|It shows Santiago selling the fish for a fortune.|It reveals that the fish was never caught.
+      Steinbeck, Of Mice and Men: George shoots Lennie to spare him a worse death, ending their dream of a farm.|The tragic ending shows the dream destroyed by the very weakness it was meant to shelter.|It shows the two friends buying their farm.|It leaves open whether Lennie survives.
+      Dickinson, "Because I could not stop for Death": the speaker, centuries later, still feels the day was shorter than a day.|It leaves the speaker in eternity, making the calm carriage ride a journey that never ends.|It returns the speaker safely home.|It reveals that the carriage ride was a dream.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Imagine *${shown.slice(0, 40)}…* ending a page earlier: what meaning would be lost?`,
@@ -190,6 +234,16 @@ const themes = topic("reading", {
       The Scarlet Letter: sin and hypocrisy|Hester's open sin is punished while Dimmesdale's hidden sin destroys him, so hypocrisy proves worse than confessed guilt.|Sin and hypocrisy are rewarded equally in the novel.|Dimmesdale confesses at once and is forgiven.
       Antigone: the law of the state and the law of the gods|Creon's law forbids the burial the gods' law demands, and the clash destroys Antigone and Creon's own family.|Creon and Antigone agree that the state's law comes first.|The two laws never come into conflict in the play.
       "The Story of an Hour": freedom and marriage|Her sense of freedom grows out of the end of her marriage, and the marriage's sudden return ends her life.|Her marriage is what gives her freedom.|Freedom and marriage never meet in the story.
+      King Lear: sight and blindness|Gloucester sees the truth about his sons only after he is blinded, as Lear sees Cordelia's love only after he has lost everything.|Blindness makes Lear and Gloucester even more foolish.|Sight and blindness never matter to the plot.
+      Hamlet: revenge and doubt|Hamlet's duty to avenge his father is checked again and again by his doubt, and the delay costs nearly everyone their lives.|Doubt makes Hamlet take revenge at once.|Revenge and doubt never touch each other.
+      The Great Gatsby: dreams and class|Gatsby's dream of Daisy is a dream of rising into her class, and the class he cannot enter destroys the dream.|Class makes Gatsby's dream come true.|Dreams and class never touch in the novel.
+      Othello: jealousy and trust|Iago turns Othello's trust in him into jealousy of Desdemona, so misplaced trust destroys true love.|Jealousy makes Othello trust Desdemona more.|Trust plays no part in the tragedy.
+      Death of a Salesman: success and self-deception|Willy's dream of success depends on lying to himself, and when the lies fail, so does he.|Self-deception makes Willy truly successful.|Willy never thinks about success.
+      Julius Caesar: honor and ambition|Brutus kills Caesar in the name of honor to stop Caesar's ambition, and is used by Cassius's ambition in turn.|Ambition and honor are the same in Brutus and Cassius.|Honor plays no part in Brutus's choices.
+      The Crucible: fear and power|Fear of witchcraft gives the accusers power, and the power keeps the fear alive.|Fear makes the accusers powerless.|Power and fear never meet in the play.
+      Jane Eyre: love and independence|Jane will not marry Rochester while it would cost her independence, and returns only when she can love him as an equal.|Independence makes Jane refuse love forever.|Love and independence never conflict in the novel.
+      The Old Man and the Sea: pride and endurance|Santiago's pride carries him out too far, and his endurance lets him bear the loss that pride brought.|Pride makes Santiago give up at once.|Endurance plays no part in the story.
+      Oedipus the King: knowledge and fate|Oedipus's search for knowledge reveals the fate he tried to escape, so knowing becomes his ruin.|Knowledge lets Oedipus escape his fate.|Fate and knowledge never meet in the play.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** In *${shown}*, say what the first theme does to the second.`,
@@ -219,6 +273,16 @@ const themes = topic("reading", {
       The Great Gatsby: dreams and class|The green light at the end of Daisy's dock, across the bay from Gatsby's new mansion|Gatsby's car is painted a bright cream color.|Nick works in the city selling bonds.
       Antigone: the state's law and the gods' law|Antigone tells Creon that his decree cannot override the unwritten, unfailing laws of the gods.|The chorus sings of the power of love.|Creon's son arrives to speak with his father.
       Douglass's Narrative: literacy and freedom|Mr. Auld forbids his wife to teach the boy, saying learning would unfit him to be a slave.|Douglass describes the songs sung on the way to the Great House Farm.|Douglass remembers his grandmother's cabin.
+      King Lear: sight and blindness|Blinded Gloucester says, "I stumbled when I saw."|Lear divides the map of his kingdom.|Edgar disguises himself as Poor Tom.
+      Hamlet: revenge and doubt|Hamlet finds Claudius praying and puts away his sword, unsure the moment is right.|The gravedigger tosses up Yorick's skull.|Polonius gives advice to his son Laertes.
+      Othello: jealousy and trust|Othello asks "honest Iago" for proof of Desdemona's guilt.|Othello tells the senate how he won Desdemona with his stories.|Cassio drinks too much at the celebration.
+      Death of a Salesman: success and self-deception|Willy tells Biff that being "well liked" is the secret of success, though no one buys from him.|Willy plants seeds in the backyard at night.|Linda mends her stockings.
+      Julius Caesar: honor and ambition|Brutus tells the crowd, "Not that I loved Caesar less, but that I loved Rome more."|Caesar refuses to stay home despite his wife's dream.|Brutus quarrels with Cassius about money.
+      The Crucible: fear and power|Abigail and the girls scream that they see a yellow bird, and the court believes them.|Proctor plows his field on a Sunday.|Rebecca Nurse calms a sick child.
+      Jane Eyre: love and independence|Jane tells Rochester she is not a bird but "a free human being with an independent will."|Jane is locked in the red room as a child.|Jane teaches Adèle her lessons.
+      The Old Man and the Sea: pride and endurance|Santiago says, "A man can be destroyed but not defeated."|The boy brings Santiago coffee in the morning.|Santiago reads about baseball in the newspaper.
+      Oedipus the King: knowledge and fate|Oedipus swears to find the murderer of Laius, not knowing it is himself.|The chorus prays to the gods for relief from the plague.|Creon returns from the oracle at Delphi.
+      Jane Eyre: love and conscience|Jane leaves Thornfield at dawn, though she loves Rochester, rather than live with him as his mistress.|Jane paints pictures for Rochester.|Jane meets Helen Burns at school.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** In this moment of *${shown.slice(0, 30)}…*, point to the first theme, then to the second.`,
@@ -244,6 +308,17 @@ const figureLines = rows(`
   "Ask not what your country can do for you; ask what you can do for your country."|chiasmus|antithesis|paradox
   "The White House announced a new policy this morning."|metonymy|synecdoche|apostrophe
   "I must be cruel only to be kind."|paradox|oxymoron|chiasmus
+  "O Death, where is thy sting?"|apostrophe|paradox|hyperbole
+  "I have a thousand reasons to stay home."|hyperbole|metonymy|antithesis
+  "a deafening silence"|oxymoron|paradox|chiasmus
+  "Less is more."|paradox|oxymoron|antithesis
+  "The farm hired three new hands for the harvest."|synecdoche|metonymy|apostrophe
+  "Washington and Moscow signed the treaty."|metonymy|synecdoche|hyperbole
+  "Fair is foul, and foul is fair."|chiasmus|oxymoron|apostrophe
+  "We must learn to live together as brothers or perish together as fools."|antithesis|chiasmus|paradox
+  "Busy old fool, unruly Sun, / Why dost thou thus ... call on us?"|apostrophe|metonymy|hyperbole
+  "Not a single sail was seen on the horizon."|synecdoche|hyperbole|oxymoron
+  "the living dead"|oxymoron|apostrophe|antithesis
 `);
 
 const figures = topic("reading", {
@@ -293,6 +368,16 @@ const figures = topic("reading", {
       Donne, ending a sonnet to Death: "Death, thou shalt die."|The paradox claims that eternal life will defeat death itself.|It threatens to kill a man named Death.|It shows that the speaker is terrified of dying.
       Emerson on the battle at Concord: "the shot heard round the world"|The hyperbole makes a small fight the start of a revolution felt everywhere.|It reports that the gunshot was truly very loud.|It mocks the farmers who fought there.
       "The pen is mightier than the sword."|The metonymy sets writing against force and claims that ideas outlast violence.|It compares two tools for drawing.|It says that soldiers should carry pens.
+      The witches in Macbeth: "Fair is foul, and foul is fair."|The chiasmus announces a world where values are turned upside down, where nothing is what it seems.|It describes the weather on the heath.|It says that the witches are kind.
+      Paul, of the dead rising: "O Death, where is thy sting?"|The apostrophe defies death as if it were a defeated enemy.|It asks a doctor about a bee sting.|It shows the speaker is afraid of death.
+      Donne to the morning: "Busy old fool, unruly Sun, / Why dost thou thus ... call on us?"|The apostrophe scolds the sun, making the lovers' world more important than the day's.|It complains that the room is too hot.|It praises the sun for its punctuality.
+      King, 1964: "We must learn to live together as brothers or perish together as fools."|The antithesis sets the two choices side by side, making the stakes stark.|It says that brothers are often fools.|It shows that he expects everyone to perish.
+      Romeo: "O brawling love! O loving hate!"|The oxymorons show his confusion, torn between love and the feud around him.|They show that he feels calm and settled.|They describe a fight he has just won.
+      Milton's Satan: "Better to reign in Hell, than serve in Heaven."|The antithesis reveals his pride, choosing power over goodness.|It shows Satan's wish to return to Heaven.|It describes the weather in Hell.
+      Shakespeare: "Cowards die many times before their deaths."|The paradox shows how fear makes a coward live through death again and again in his mind.|It says that cowards cannot really die.|It praises cowards for their caution.
+      Lincoln at Gettysburg: "government of the people, by the people, for the people"|The repeated phrases with changing prepositions stress that the people are the source, means and end of government.|It lists three separate governments.|It says that only some people may govern.
+      Marlowe's Faustus, of Helen: "Was this the face that launched a thousand ships?"|The synecdoche and hyperbole make her beauty the cause of a whole war.|It says that Helen built ships.|It describes a real count of a thousand ships.
+      Wordsworth to Milton: "Milton! thou shouldst be living at this hour."|The apostrophe calls on the dead poet to shame a present that needs his moral voice.|It reports that Milton is still alive.|It invites Milton to dinner.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Put *${shown.slice(0, 50)}…* in plain words, and see what is lost.`,

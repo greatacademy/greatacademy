@@ -45,6 +45,13 @@ const sceneFits = topic("reading", {
       A novel follows Ana, whose village is threatened by a flood. MARKED CHAPTER: In Chapter 9, Ana opens the old dam gate herself, though she knows the water may sweep her away. After it, the waters go down.|It is the climax, where Ana's choice decides what happens to the village.|It introduces the village and the danger at the start.|It says that Ana opens a dam gate.
       A story follows Leo, a new student who sits alone at lunch. MARKED SCENE: The first scene shows Leo eating alone on his first day while the others laugh at a joke he does not understand.|It sets up Leo's problem of feeling like an outsider.|It is the turning point where Leo makes a friend.|It shows Leo eating lunch alone.
       A poem has three stanzas about a girl's grandmother. MARKED STANZA: The middle stanza remembers the grandmother's hands kneading bread every Sunday, strong and floury.|It gives the memory that the last stanza's feeling of loss rests on.|It closes the poem with its main idea.|It describes hands kneading bread.
+      A novel follows Priya, who hides her talent for painting from her strict father. MARKED CHAPTER: In the last chapter, her father sees her painting in a show and quietly buys it.|It resolves the conflict by showing her father accepting her talent.|It sets up Priya's secret at the start.|It shows a father buying a painting.
+      A story follows two brothers stranded on a mountain. MARKED SCENE: The first scene shows them arguing at the trailhead about whether to take the short, dangerous path.|It sets up the brothers' conflict and the risky choice.|It is the climax, where they reach safety.|It shows two brothers at a trailhead.
+      A mystery follows a girl searching for her missing dog. MARKED CHAPTER: In Chapter 7, she finds a collar by the river and a set of strange footprints.|It builds the conflict with a new clue and a new worry.|It ends the story with the dog found.|It describes a collar and footprints.
+      A poem has three stanzas. The first two describe a city's noise, traffic and rush. MARKED STANZA: The third shows a child stopping to watch one snowflake land.|It turns from the city's rush to a moment of stillness that carries the poem's idea.|It sets the scene with the city's noise.|It describes a snowflake landing.
+      A story follows Omar, who has stolen a classmate's idea for the science fair. MARKED SCENE: A flashback shows Omar's older brother being praised for winning the same fair years before.|It reveals the pressure that explains why Omar cheated.|It is the ending, where Omar wins the fair.|It shows Omar's brother being praised.
+      A novel follows a crew trying to sail around the world. MARKED CHAPTER: Halfway through, the mast snaps in a storm and the radio goes silent.|It raises the stakes by making the crew's return uncertain.|It resolves the story with the crew home safely.|It describes a mast snapping.
+      A play follows a girl who wants to leave her small town for the city. MARKED SCENE: Near the end, she stands at the bus stop with her ticket, and her little sister runs up crying.|It is the climax, where she must decide whether to go.|It introduces the girl and her town.|It shows a girl at a bus stop.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Place the marked part in the order of events of *${shown.slice(0, shown.indexOf("MARKED") - 1)}*: what comes before and after it shows the job it does for the whole.`,
@@ -100,6 +107,12 @@ const hearing = topic("reading", {
       TEXT: Nadia walked through the empty school after everyone had gone home. FILM: Her footsteps echo loudly, and the long hallway seems to stretch on and on.|Nadia feels small and alone.|Nadia walks through an empty school.|Nadia is in a crowd of friends.
       TEXT: "We'll be fine," the captain told the crew. FILM: The captain smiles at the crew, but when he turns away, the camera shows his hands shaking.|The captain is hiding his fear from the crew.|The captain tells the crew they will be fine.|The captain feels completely confident.
       TEXT: The baby bird finally flew from the branch. AUDIO: Soft music rises as the reader's voice grows lighter and quicker.|The moment feels joyful and free.|A baby bird flies from a branch.|The moment feels sad and frightening.
+      TEXT: "I'm not scared," said Owen. AUDIO: Owen's voice rises to a squeak on "scared," and we hear his teeth chatter.|Owen is scared but will not admit it.|Owen says he is not scared.|Owen is brave and calm.
+      TEXT: The family sat down to dinner. FILM: No one speaks; we hear only forks scraping plates and a clock ticking.|There is tension or something unsaid at the table.|The family eats dinner.|The family is chatting happily.
+      TEXT: "Thank you for the gift," said Aunt Rose. AUDIO: She says it brightly, then mutters "another scarf" under her breath.|Aunt Rose does not really like the gift.|Aunt Rose thanks someone for a gift.|Aunt Rose loves the scarf.
+      TEXT: The soldier came home from the war. FILM: He stands at the door for a long time before knocking, and his hand trembles.|The soldier is nervous or troubled about coming home.|A soldier comes home.|The soldier is relaxed and cheerful.
+      TEXT: The runner crossed the finish line. AUDIO: The crowd roars, and the reader's voice breaks with joy.|The finish is a triumphant, emotional moment.|A runner finishes a race.|The finish is dull and quiet.
+      TEXT: "Of course I remember you," said the old woman. FILM: She smiles politely, but her eyes search the man's face with a puzzled look.|She does not really remember him.|The old woman says she remembers someone.|She recognizes him at once.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Read the TEXT part of *${shown.slice(0, shown.search(/ (AUDIO|FILM):/u))}* alone: it leaves this open. The voice, sound or picture of the performance is what settles it.`,
@@ -152,6 +165,13 @@ const media = topic("reading", {
       The route a famous explorer followed across Africa|a map|a pie chart|a photo of the explorer
       How the speed of a falling ball changes second by second|a line graph|a photo of the ball|a paragraph about gravity's history
       What a busy market sounded and looked like on a festival day|a video|a timeline|a pie chart
+      How the price of bread changed every year from 1990 to 2020|a line graph|a photo of a loaf|a map of bakeries
+      Where the world's largest deserts are|a map|a pie chart|a video of sand
+      How a glassblower shapes a vase from melted glass|a video|a bar chart|a timeline
+      Why the author believes cities should plant more trees|a written explanation|a photo of a tree|a pie chart
+      What share of a family's budget goes to food, rent and travel|a pie chart|a photo of a family|a map of the town
+      How the heights of the five tallest buildings compare|a bar chart|a video of a city|a written poem
+      The dates of the main voyages of Zheng He and how far apart they were|a timeline|a photo of a ship|a pie chart
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Name the kind of information in *${shown}*: where, how many, in what order, what it looks like, how it moves, or why. ${right[0]?.toUpperCase()}${right.slice(1)} is the medium made for that kind.`,
@@ -183,6 +203,14 @@ const media = topic("reading", {
       CHART: The village's well water has three times the safe level of salt. TEXT: Rising seas push salt water into wells near the coast.|The village is near the coast, where rising seas have made its wells salty.|The well water has too much salt.|Rising seas push salt water inland.
       PHOTO: A forest of dead, gray trees beside a lake. TEXT: Beavers built a dam that raised the lake and flooded the forest's roots.|The beaver dam flooded the trees and killed them.|Gray trees stand beside a lake.|Beavers build dams.
       TIMELINE: The printing press appeared in Europe in 1450; by 1500 there were millions of books. TEXT: Before printing, each book was copied by hand over many months.|Printing made books far faster to produce than copying by hand.|The printing press appeared in 1450.|Books were copied by hand.
+      TEXT: Monarch butterflies feed only on milkweed as caterpillars. GRAPH: Milkweed in Midwestern fields fell by more than half from 1999 to 2014.|Losing milkweed means less food for young monarchs.|Monarch caterpillars eat milkweed.|Milkweed fell by more than half.
+      MAP: The city's two hospitals are both on its east side. TEXT: Ambulances from the west side take twenty minutes longer to reach a hospital.|West-side patients wait longer because both hospitals are far to the east.|The hospitals are on the east side.|Ambulances take twenty minutes.
+      PHOTO: Rows of solar panels covering a school roof. CHART: The school's electricity bill fell by 40 percent last year.|The solar panels probably helped cut the school's electricity bill.|There are solar panels on a roof.|The bill fell by 40 percent.
+      TEXT: Salmon swim upriver to the streams where they were born to lay eggs. PHOTO: A tall concrete dam stretches across the river.|The dam may block salmon from reaching their home streams.|Salmon swim upriver.|A dam crosses the river.
+      GRAPH: Visits to the city's museums doubled after 2015. TEXT: In 2015 the city made museum entry free for everyone under eighteen.|Free entry for young people likely drew many more visitors.|Museum visits doubled.|Entry became free for young people.
+      VIDEO: A volcano erupts and gray ash falls on nearby fields. TEXT: Volcanic ash breaks down into soil rich in minerals over many years.|The same ash that harms the fields now may make them richer later.|A volcano erupts.|Ash breaks down into soil.
+      TIMELINE: The Great Wall was built and rebuilt over two thousand years. MAP: Its sections stretch along China's northern border.|China kept building walls along its northern border for many centuries.|The Great Wall took a long time to build.|The wall is in the north.
+      CHART: Most of the town's car accidents happen between 7 and 9 a.m. TEXT: The main road becomes crowded as people drive to work and school.|Accidents rise when the road is crowded in the morning rush.|Most accidents happen in the morning.|The road is crowded in the morning.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Cover one source of *${shown}* and see that the answer can no longer be reached: each source gives one half of it.`,

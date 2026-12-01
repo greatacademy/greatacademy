@@ -19,6 +19,16 @@ const speakerLines = rows(`
   "...ask not what your country can do for you—ask what you can do for your country." (1961, an inaugural address)|Kennedy|Roosevelt|Eisenhower
   "...we must guard against the acquisition of unwarranted influence ... by the military-industrial complex." (1961, a farewell address)|Eisenhower|Kennedy|Roosevelt
   "It was we, the people; not we, the white male citizens ... but we, the whole people, who formed the Union." (1873, after her arrest for voting)|Anthony|Douglass|Lincoln
+  "A house divided against itself cannot stand." (1858, accepting a nomination for the Senate in Illinois)|Lincoln|Douglass|Washington
+  "We are all Republicans, we are all Federalists." (1801, a first inaugural address after a bitter election)|Jefferson|Washington|Adams
+  "...we look forward to a world founded upon four essential human freedoms." (1941, an annual message to Congress)|Roosevelt|Kennedy|Lincoln
+  "...we shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe, to assure the survival and the success of liberty." (1961, an inaugural address)|Kennedy|Eisenhower|Roosevelt
+  "Mr. Gorbachev, tear down this wall!" (1987, at the Brandenburg Gate in Berlin)|Reagan|Kennedy|Eisenhower
+  "Let us have faith that right makes might..." (1860, at Cooper Union in New York before his nomination)|Lincoln|Douglass|Jefferson
+  "Fondly do we hope—fervently do we pray—that this mighty scourge of war may speedily pass away." (1865, a second inaugural address)|Lincoln|Roosevelt|Washington
+  "It is not the critic who counts ... The credit belongs to the man who is actually in the arena..." (1910, a speech at the Sorbonne in Paris)|Roosevelt|Wilson|Kennedy
+  "The world must be made safe for democracy." (1917, asking Congress to declare war)|Wilson|Roosevelt|Lincoln
+  "Ich bin ein Berliner." (1963, to a crowd in West Berlin)|Kennedy|Reagan|Eisenhower
 `);
 
 const speech = topic("reading", {
@@ -55,6 +65,14 @@ const speech = topic("reading", {
       Franklin Roosevelt, 1941, to Congress the day after Pearl Harbor: "Yesterday, December 7, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked..."|It frames the attack as a deliberate betrayal that history will condemn, preparing Congress to declare war.|It says that the attack was an accident that should be forgiven.|It asks Congress to stay out of the war.
       Kennedy, 1961, at his inauguration: "...ask not what your country can do for you—ask what you can do for your country."|Its reversal of the same words calls citizens to serve the nation rather than expect from it.|It promises citizens new services from the government.|It warns other nations not to ask the United States for help.
       Susan B. Anthony, 1873, after her arrest for voting: "It was we, the people; not we, the white male citizens ... but we, the whole people, who formed the Union."|It reads the Constitution's own words to argue that women are among the people it serves.|It argues that the Constitution should be thrown out.|It agrees that only male citizens formed the Union.
+      Lincoln, 1858, accepting his party's nomination for the Senate: "A house divided against itself cannot stand."|It warns that the nation cannot stay half slave and half free, but must become all one or all the other.|It praises the nation for being divided into free and slave states.|It describes a house in Illinois that has fallen down.
+      Jefferson, 1801, after a bitter election: "We are all Republicans, we are all Federalists."|It reaches out to the losing side, asking the parties to see what unites them.|It announces that the Federalist party has been banned.|It says that he belongs to neither party.
+      Washington, 1796, leaving office: "It is our true policy to steer clear of permanent alliances with any portion of the foreign world..."|It advises the young nation to stay free of lasting ties to foreign powers.|It urges the nation to join a permanent alliance with France.|It asks the people to declare war on Britain.
+      Theodore Roosevelt, 1910: "The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood..."|It honors those who act and risk failure above critics who only watch.|It praises the critics who point out others' mistakes.|It describes a real sporting contest he watched.
+      Wilson, 1917, asking Congress to declare war: "The world must be made safe for democracy."|It gives the war a higher purpose than revenge or gain: defending free government.|It says that America will conquer other nations.|It argues that the United States should stay out of the war.
+      Franklin Roosevelt, 1941, on the eve of war: freedom of speech and of worship, freedom from want and from fear, "everywhere in the world."|It widens America's purpose into four freedoms meant for every people, not only its own.|It promises these freedoms to Americans alone.|It lists four new taxes to pay for the war.
+      Kennedy, 1963, in divided Berlin: "All free men, wherever they may live, are citizens of Berlin, and therefore, as a free man, I take pride in the words 'Ich bin ein Berliner.'"|It stands with the people of a city walled in by a dictatorship, promising them America's support.|It announces that he is moving to Berlin.|It asks the people of Berlin to accept the wall.
+      Reagan, 1987, at the Brandenburg Gate: "Mr. Gorbachev, tear down this wall!"|It turns from description to a direct challenge to the Soviet leader to prove his openness.|It thanks the Soviet leader for building the wall.|It asks the people of Berlin to build a higher wall.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Put the passage back in its moment, *${shown.slice(0, 60)}…*: who was listening, and what did they expect to hear?`,
@@ -69,8 +87,8 @@ const speech = topic("reading", {
       "naming-the-speaker",
       ["Naming the Speaker", "说出演讲者"],
       [
-        "Some lines of American speeches are quoted so often that knowing their speakers is part of reading the country's arguments: **Washington** leaving office in 1796, **Henry** before the Revolution, **Douglass** on the Fourth of July in 1852, **Lincoln** at Gettysburg and in his second inaugural, **Anthony** on women's votes, **Franklin Roosevelt** in the Depression and in war, **Eisenhower** and **Kennedy** in 1961. The date and the occasion are the best clues.\n\n> **Watch out.** Two presidents gave famous speeches in 1961, Eisenhower's farewell and Kennedy's inaugural: the occasion tells them apart.",
-        "有些美国演讲的句子被引用得太多了，知道是谁说的，就成了读懂这个国家各种争论的一部分：1796 年离任的**华盛顿**，革命前夕的**亨利**，1852 年国庆日的**道格拉斯**，在葛底斯堡和第二次就职演说中的**林肯**，为妇女投票权发言的**安东尼**，大萧条和战争中的**富兰克林·罗斯福**，以及 1961 年的**艾森豪威尔**和**肯尼迪**。年份和场合是最好的线索。\n\n> **注意。** 1961 年有两位总统发表了著名演讲，艾森豪威尔的告别演说和肯尼迪的就职演说：场合能把它们区分开。",
+        "Some lines of American speeches are quoted so often that knowing their speakers is part of reading the country's arguments: **Washington** leaving office in 1796, **Henry** before the Revolution, **Jefferson** after the bitter election of 1800, **Douglass** on the Fourth of July in 1852, **Lincoln** at Gettysburg and in his second inaugural, **Anthony** on women's votes, **Theodore Roosevelt** on the man in the arena in 1910, **Wilson** asking for war in 1917, **Franklin Roosevelt** in the Depression and in war, **Eisenhower** and **Kennedy** in 1961, and **Reagan** in Berlin in 1987. The date and the occasion are the best clues.\n\n> **Watch out.** Two presidents gave famous speeches in 1961, Eisenhower's farewell and Kennedy's inaugural: the occasion tells them apart.",
+        "有些美国演讲的句子被引用得太多了，知道是谁说的，就成了读懂这个国家各种争论的一部分：1796 年离任的**华盛顿**，革命前夕的**亨利**，1800 年激烈选举之后的**杰斐逊**，1852 年国庆日的**道格拉斯**，在葛底斯堡和第二次就职演说中的**林肯**，为妇女投票权发言的**安东尼**，1910 年谈“竞技场中的人”的**西奥多·罗斯福**，1917 年请求宣战的**威尔逊**，大萧条和战争中的**富兰克林·罗斯福**，1961 年的**艾森豪威尔**和**肯尼迪**，以及 1987 年在柏林的**里根**。年份和场合是最好的线索。\n\n> **注意。** 1961 年有两位总统发表了著名演讲，艾森豪威尔的告别演说和肯尼迪的就职演说：场合能把它们区分开。",
       ],
       ["Type the surname of the person who spoke these words.", "键入说出这些话的人的姓。"],
       speakerLines.map((r) => typed(field(r, 0), field(r, 1), [field(r, 2), field(r, 3)])),
@@ -97,6 +115,18 @@ const mediumLines = rows(`
   The account plays the crowd's roar as the runner crosses the line, with no pictures at all.|audio|video|print
   The account shows the rocket lifting off in slow motion, then cuts to the faces in the control room.|video|audio|photograph
   The account is a single picture of a mother and her children, taken in a camp in the Depression.|photograph|video|print
+  The account reads aloud a pilot's last radio messages, with the static and his calm voice.|audio|photograph|print
+  The account prints the full text of a treaty with notes explaining each article.|print|audio|video
+  The account follows a family across a border in moving pictures, with their own voices.|video|print|photograph
+  The account is one picture of a sailor kissing a nurse in a crowded square on the day the war ended.|photograph|audio|video
+  The account gives a historian's long argument about the causes of a revolution, with sources listed.|print|photograph|audio
+  The account plays the sirens and the radio announcer describing the city as the bombs fall.|audio|photograph|print
+  The account shows a wall being torn down by a cheering crowd, filmed through the night.|video|audio|print
+  The account is a single picture of a firefighter carrying a child from a burning building.|photograph|print|audio
+  The account lets you hear a famous singer's first recording, scratches and all.|audio|video|print
+  The account sets out a city's budget line by line in tables you can study and compare.|print|video|photograph
+  The account shows a glacier collapsing into the sea, filmed from a boat, with the roar of the ice.|video|photograph|print
+  The account is one frozen moment: a man standing alone in front of a line of tanks.|photograph|audio|print
 `);
 
 const mediums = topic("reading", {
@@ -133,6 +163,14 @@ const mediums = topic("reading", {
       ACCOUNT A: A scientific report on a volcano's eruption. ACCOUNT B: An eyewitness's phone video of the eruption.|A gives measurements, causes and the danger zone; B gives the noise, the ash cloud and the panic of being there.|A gives the panic of being there; B gives measurements and causes.|Both dwell on the history of the town below the volcano.
       ACCOUNT A: A printed timeline of a city's history. ACCOUNT B: An audio walking tour of the old town.|A sets out events and dates in order; B ties stories to the places the listener is standing in.|A ties stories to places as you walk; B sets out the dates in order.|Both are made of photographs of the city today.
       ACCOUNT A: A long printed biography of Abraham Lincoln. ACCOUNT B: A short documentary built from old photographs and actors reading his words.|A can weigh his decisions with evidence and argument; B dwells on his face, his voice as an actor imagines it and the mood of the war.|A dwells on his face and the mood of the war; B weighs his decisions with evidence.|Both dwell only on his childhood in Kentucky.
+      ACCOUNT A: A printed history of the 1906 San Francisco earthquake. ACCOUNT B: A set of photographs taken in the burning city that week.|A explains causes, numbers of dead and the rebuilding; B shows the ruined streets and the faces of the homeless.|A shows ruined streets and faces; B explains causes and numbers.|Both dwell only on the history of the city's founding.
+      ACCOUNT A: Frederick Douglass's written autobiography. ACCOUNT B: An actor's audio recording of his speeches.|A gives his own account of slavery and escape in detail; B gives the power and rhythm of his voice as an orator.|A gives the rhythm of his voice; B gives his written account in detail.|Both dwell only on the cost of his travels.
+      ACCOUNT A: A newspaper report of a championship chess match. ACCOUNT B: A video of the final game with commentary.|A gives the moves, the result and the players' words afterward; B shows the tension at the board and the commentators' excitement.|A shows the tension at the board; B gives only the final score.|Both dwell only on the history of chess.
+      ACCOUNT A: A scientist's published paper on a new vaccine. ACCOUNT B: A television interview with a family whose child was saved by it.|A gives the trials, numbers and methods; B gives the human relief and gratitude.|A gives the family's feelings; B gives the methods and numbers.|Both dwell only on the price of the vaccine.
+      ACCOUNT A: A diary kept by a young girl during a war. ACCOUNT B: A museum exhibit with the room where she hid.|A gives her private thoughts, hopes and fears day by day; B lets visitors see how small and closed in the hiding place was.|A shows the size of the room; B gives her private thoughts.|Both dwell only on the battles of the war.
+      ACCOUNT A: A printed report on a famous mountain climb. ACCOUNT B: A helmet-camera video from the summit.|A gives the route, the dates and the planning; B gives the thin air, the wind and the climbers' gasps at the top.|A gives the wind and gasps; B gives the route and planning.|Both dwell only on the cost of the gear.
+      ACCOUNT A: A news article on the opening of a new bridge. ACCOUNT B: A drone video flying along it on opening day.|A gives its cost, length and the officials' speeches; B shows its scale and the crowds crossing it.|A shows the bridge from the air; B gives its cost and the speeches.|Both dwell only on the river's fish.
+      ACCOUNT A: A biography of Mozart in print. ACCOUNT B: A recording of his last symphony.|A tells his life, letters and struggles; B lets listeners hear the music itself.|A lets readers hear the music; B tells his life story.|Both dwell only on the history of Vienna's streets.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Ask what each medium in *${shown.slice(0, 60)}…* can do that the other cannot: hold facts to check, show movement, carry a voice or freeze a moment.`,

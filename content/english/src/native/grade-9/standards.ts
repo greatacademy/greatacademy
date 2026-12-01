@@ -18,6 +18,18 @@ const sourceLines = rows(`
   Margaret Atwood's The Penelopiad tells the story of Odysseus's wife from her side, after the epic of this poet.|Homer|Shakespeare|Ovid
   George Bernard Shaw's Pygmalion turns a sculptor who falls in love with his statue, from the poem of this Roman writer, into a professor who teaches a flower seller to speak.|Ovid|Homer|Holinshed
   Tom Stoppard's Rosencrantz and Guildenstern Are Dead makes heroes of two minor courtiers from a play by this writer.|Shakespeare|Homer|Plutarch
+  Shakespeare's Antony and Cleopatra takes its lovers and its battles from the Lives of this Greek writer.|Plutarch|Holinshed|Ovid
+  Shakespeare's Coriolanus tells of a proud Roman general, drawn from the Lives of this Greek writer.|Plutarch|Homer|Holinshed
+  Shakespeare's King Lear draws its old king and three daughters from the Chronicles of this English writer.|Holinshed|Plutarch|Ovid
+  Shakespeare's Richard II follows a king who loses his crown, as told in the Chronicles of this English writer.|Holinshed|Homer|Ovid
+  Shakespeare's Henry V takes the victory at Agincourt from the Chronicles of this English writer.|Holinshed|Plutarch|Homer
+  Shakespeare's poem Venus and Adonis expands a short tale of a goddess and a hunter from the Metamorphoses of this Roman poet.|Ovid|Plutarch|Homer
+  Mary Zimmerman's play Metamorphoses stages tales of change, Midas and Orpheus among them, in a pool of water, after this Roman poet.|Ovid|Holinshed|Shakespeare
+  Madeline Miller's Circe tells the life of the witch who turns Odysseus's men into pigs, from the epic of this Greek poet.|Homer|Ovid|Plutarch
+  Madeline Miller's The Song of Achilles retells the war at Troy through Patroclus, after the epic of this Greek poet.|Homer|Plutarch|Shakespeare
+  Derek Walcott's Omeros gives the names and quarrels of the Trojan War to fishermen on a Caribbean island, after this Greek poet.|Homer|Ovid|Holinshed
+  Jane Smiley's A Thousand Acres moves an old king and his three daughters to a farm in Iowa, after a play by this writer.|Shakespeare|Holinshed|Plutarch
+  The musical Kiss Me, Kate sets backstage quarrels around a production of The Taming of the Shrew by this writer.|Shakespeare|Ovid|Homer
 `);
 
 const transforms = topic("reading", {
@@ -54,6 +66,14 @@ const transforms = topic("reading", {
       SOURCE: Charlotte Brontë's Jane Eyre keeps Mr. Rochester's first wife locked in the attic as a madwoman who barely speaks. NEW WORK: Jean Rhys's Wide Sargasso Sea.|It tells the first wife's life from her own side, showing how she was driven to madness.|It retells Jane's story from Jane's side, as Brontë did.|It makes the first wife a minor character who never speaks.
       SOURCE: In Ovid, Icarus flies too near the sun on wax wings and falls into the sea, mourned by his father. NEW WORK: W. H. Auden's poem "Musée des Beaux Arts," on Bruegel's painting of the fall, in which a ploughman and a ship go on without noticing.|It turns the fall into an event nobody notices, so the poem is about how suffering happens while others go on with their lives.|It retells the flight and fall as a grand tragedy that the whole world mourns.|It makes Icarus a hero who reaches the sun safely.
       SOURCE: The Book of Genesis tells how Cain, jealous of his brother Abel, kills him and is marked and sent away. NEW WORK: John Steinbeck's East of Eden sets brothers in California and stresses that a man may choose to overcome evil.|It moves the brothers to a modern valley and turns the curse into a choice, so the novel is about freedom to choose good.|It keeps the story in the fields of Genesis, with Cain and Abel's names.|It makes the brothers loyal friends with no jealousy at all.
+      SOURCE: In Holinshed's Chronicles, King Leir's youngest daughter brings an army that restores him to his throne. NEW WORK: Shakespeare's King Lear.|It makes the rescue fail, so Lear and Cordelia both die and the play becomes a tragedy of a love found too late.|It keeps the happy ending in which the old king rules again.|It makes the youngest daughter the one who betrays her father.
+      SOURCE: Plutarch's Lives, in North's prose, describes Cleopatra on a golden barge with purple sails. NEW WORK: In Shakespeare's Antony and Cleopatra, the soldier Enobarbus describes the same scene.|It keeps North's details almost word for word but turns them into verse spoken by a hard soldier, so even he is shown to be dazzled.|It replaces the barge with a modern ship.|It leaves the scene out of the play entirely.
+      SOURCE: In Homer's Odyssey, the witch Circe turns Odysseus's men into pigs until he forces her to free them. NEW WORK: Madeline Miller's Circe.|It tells Circe's whole life from her side, so her magic becomes a lonely woman's defense against the men who come to her island.|It tells the episode from Odysseus's side, as Homer does.|It makes Circe a harmless servant with no magic.
+      SOURCE: Homer's Iliad tells of Achilles' rage at Troy, and of his grief when his companion Patroclus is killed. NEW WORK: Madeline Miller's The Song of Achilles.|It tells the story through Patroclus from childhood on, so the war becomes the background to a love between the two.|It tells the war from the side of the Trojan king.|It ends with Achilles and Patroclus returning home safely.
+      SOURCE: Shakespeare's King Lear shows two elder daughters turning cruelly on their father. NEW WORK: Jane Smiley's A Thousand Acres, set on an Iowa farm, is told by the eldest daughter.|It gives the eldest daughter a voice and reveals the father's past cruelty, so the daughters' anger has a cause.|It tells the story from the father's side, as Shakespeare does.|It makes the youngest daughter the narrator and the villain.
+      SOURCE: Shakespeare's The Taming of the Shrew. NEW WORK: The musical Kiss Me, Kate frames the play with the quarrels of a divorced pair of actors starring in it.|It sets the shrew's story inside a modern backstage romance, so the old play comments on the actors' own fights.|It cuts the play and keeps only the backstage story.|It sets the play in Padua with no frame at all.
+      SOURCE: In Shakespeare's The Tempest, Caliban is the island's native, enslaved by Prospero and called a monster. NEW WORK: Aimé Césaire's A Tempest.|It makes Caliban a rebel who rejects the name and language Prospero gave him, turning the play into a story of colonial resistance.|It makes Caliban a loyal servant who loves Prospero.|It leaves Caliban out of the play.
+      SOURCE: Homer's Odyssey follows a hero home from Troy past monsters, a witch and a one-eyed giant. NEW WORK: The film O Brother, Where Art Thou? follows three escaped convicts across Mississippi in the 1930s.|It moves the voyage to the American South, turning Homer's monsters into a one-eyed Bible salesman and singing women at a river.|It keeps Homer's ships, gods and Greek islands.|It ends the journey with the hero lost at sea.
       `,
       (right) => [
         `${right}\n\n**Check.** Name one thing the new work keeps from its source and one thing it changes, then say what the change lets it say.`,
@@ -92,6 +112,18 @@ const actLines = rows(`
   In Macbeth, Macduff kills Macbeth in battle.|5|4|3
   In Julius Caesar, the conspirators stab Caesar in the Senate.|3|2|4
   In Hamlet, the Ghost tells Hamlet that his father was murdered.|1|2|3
+  In Romeo and Juliet, Mercutio makes his speech about Queen Mab on the way to the feast.|1|3|5
+  In Romeo and Juliet, Juliet speaks to the night from her balcony, and Romeo answers.|2|1|4
+  In Romeo and Juliet, Friar Laurence secretly marries the lovers.|2|3|1
+  In Romeo and Juliet, Juliet drinks the Friar's potion the night before her wedding to Paris.|4|5|2
+  In Macbeth, the witches first greet Macbeth on the heath as Thane of Cawdor and future king.|1|2|3
+  In Macbeth, the witches show Macbeth apparitions, and Macduff's wife and children are killed.|4|3|5
+  In Macbeth, Lady Macbeth walks in her sleep, trying to wash away the blood.|5|4|2
+  In Julius Caesar, a soothsayer warns Caesar, "Beware the ides of March."|1|2|3
+  In Julius Caesar, Brutus and Cassius quarrel in their tent, and Caesar's ghost appears to Brutus.|4|3|5
+  In Julius Caesar, Brutus runs on his own sword at Philippi.|5|4|3
+  In Hamlet, Hamlet speaks "To be, or not to be" and the players perform the play within the play.|3|2|4
+  In Hamlet, Hamlet and Laertes duel with a poisoned sword, and the King, Queen, Laertes and Hamlet die.|5|4|3
 `);
 
 const wholePlay = topic("reading", {
@@ -128,6 +160,14 @@ const wholePlay = topic("reading", {
       In Act 1 of Julius Caesar, Cassius works on Brutus, hinting that Caesar has grown too powerful.|It is the exposition: it sets out the danger Caesar seems to pose and starts the conspiracy.|It is the turning point: the crowd turns against the conspirators.|It is the catastrophe: the conspirators are defeated at Philippi.
       In Act 1 of Hamlet, the Ghost of Hamlet's father tells him that Claudius murdered him and asks for revenge.|It is the exposition and the event that sets the action going: Hamlet now has a murder to avenge.|It is the catastrophe: Hamlet takes his revenge and dies.|It is the falling action: Hamlet's plans have already failed.
       In Act 3 of Hamlet, the play within the play shows Claudius's guilt, and Hamlet kills Polonius by mistake.|It is the turning point: Hamlet is sure of Claudius's guilt, but his rash killing sets his own fall in motion.|It is the exposition: Hamlet first hears of the murder.|It is the catastrophe: Hamlet and Claudius both die.
+      In Act 2 of Romeo and Juliet, the lovers declare their love at the balcony and are secretly married.|It is the rising action: their love grows and binds them, raising the stakes of the feud.|It is the catastrophe: the lovers die in the tomb.|It is the turning point: Romeo is banished from Verona.
+      In Act 4 of Romeo and Juliet, Juliet drinks the Friar's potion to escape her marriage to Paris.|It is the falling action: a desperate plan is set in motion that will lead to the tomb.|It is the exposition: the feud is first shown.|It is the turning point: Romeo kills Tybalt.
+      In Act 2 of Hamlet, Hamlet acts mad, and the arrival of the players gives him a plan to test the King.|It is the rising action: Hamlet's struggle with Claudius builds toward a test.|It is the catastrophe: the duel ends in death.|It is the exposition: the Ghost first appears.
+      In Act 4 of Hamlet, Hamlet is sent to England, Ophelia goes mad and drowns, and Laertes plots with Claudius.|It is the falling action: the forces that will bring Hamlet's death gather against him.|It is the turning point: Hamlet first learns of the murder.|It is the exposition: it introduces Hamlet's grief.
+      In Act 5 of Hamlet, a duel with a poisoned sword ends with Hamlet, Laertes, Gertrude and Claudius dead.|It is the catastrophe: the revenge is completed at the cost of nearly every life.|It is the rising action: Hamlet's plans are just beginning.|It is the turning point: after it, Hamlet can still be saved.
+      In Act 2 of Julius Caesar, Brutus joins the conspiracy, and Calpurnia dreams of Caesar's statue running with blood.|It is the rising action: the plot gathers strength as the murder draws near.|It is the catastrophe: Caesar's murder is avenged.|It is the falling action: the conspirators flee Rome.
+      In Act 4 of Julius Caesar, Brutus and Cassius quarrel in their tent, and Caesar's ghost appears to Brutus.|It is the falling action: the conspirators turn against each other as their defeat draws near.|It is the exposition: Caesar first returns to Rome.|It is the turning point: Caesar is killed in the Senate.
+      In Act 5 of Julius Caesar, Cassius and Brutus die by their own hands at Philippi, and Antony calls Brutus "the noblest Roman of them all."|It is the catastrophe: the conspiracy ends in the conspirators' deaths.|It is the rising action: the conspiracy is just forming.|It is the exposition: Cassius first works on Brutus.
       `,
       (right) => [
         `${right}\n\n**Check.** Ask what is different in the play after this part than before it: the answer shows its place in the arc.`,

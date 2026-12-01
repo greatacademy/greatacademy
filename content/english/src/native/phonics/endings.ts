@@ -326,6 +326,13 @@ const softC: readonly ChoiceItem[] = [
   ["place", "cat", "cup"],
   ["space", "cap", "cold"],
   ["pencil", "candy", "cot"],
+  ["circle", "corn", "cut"],
+  ["cycle", "coat", "cap"],
+  ["juice", "cart", "cub"],
+  ["price", "cave", "cot"],
+  ["slice", "cold", "cup"],
+  ["center", "cast", "cub"],
+  ["voice", "camp", "cone"],
 ].map(([right = "", a = "", b = ""]) => ["", right, [a, b]] as const);
 
 const softG: readonly ChoiceItem[] = [
@@ -343,6 +350,13 @@ const softG: readonly ChoiceItem[] = [
   ["giraffe", "game", "gum"],
   ["orange", "gate", "gull"],
   ["stage", "gas", "got"],
+  ["engine", "gate", "gum"],
+  ["bridge", "gap", "goat"],
+  ["badge", "gold", "gust"],
+  ["ginger", "game", "got"],
+  ["hedge", "gas", "gull"],
+  ["fudge", "gave", "good"],
+  ["change", "gap", "gum"],
 ].map(([right = "", a = "", b = ""]) => ["", right, [a, b]] as const);
 
 /** after says which letter follows the c or g of a word that has a soft one. */
