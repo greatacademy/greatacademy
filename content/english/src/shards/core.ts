@@ -7,6 +7,7 @@ import { deeperPoints } from "../native/deeper.ts";
 import { deepen } from "../native/grade-5/kit.ts";
 import { inStrand } from "../pack.ts";
 import { englishPacks } from "../packs.ts";
+import { produce, producedByPrefix, producedPoints } from "../produced.ts";
 import { baseReading } from "../reading/base.ts";
 import { argumentTopics } from "../topics/argument.ts";
 import { clauseTopics } from "../topics/grammar-clauses.ts";
@@ -57,7 +58,11 @@ const skillTopics: readonly TopicDef[] = [
 ];
 
 /** coreShardTopics are the topics held by the `core` shard: for now, all of English. */
-export const coreShardTopics: readonly TopicDef[] = deepen([...skillTopics, ...englishPacks.flatMap((pack) => pack.topics)], deeperPoints);
+export const coreShardTopics: readonly TopicDef[] = produce(
+  deepen([...skillTopics, ...englishPacks.flatMap((pack) => pack.topics)], deeperPoints),
+  producedPoints,
+  producedByPrefix,
+);
 
 /** coreShardReading are the reading units held by the `core` shard. */
 export const coreShardReading: readonly ReadingUnitDef[] = withRecordings(

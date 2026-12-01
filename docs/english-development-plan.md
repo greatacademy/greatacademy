@@ -323,6 +323,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** A test: no course answers more than 70 percent of its knowledge points by a choice, and every word topic holds a knowledge point answered by typing.
 
+**Built.** 175 knowledge points are typed instead of chosen: 65 in 50 grammar, spelling and word-part topics, where the learner writes the form of the word in brackets, the word the parts make, or the word that has a meaning or completes a sentence from its first letter and length; and the meaning of each of the 110 B2 word topics. The wrong options stay as the wrong responses and their feedback; where removing the options lets a second form be right (*had* for *has already measured*, *was* for *is* in agreement), it is accepted. Grades 4, 5 and 8 are now the highest at 70 percent, IELTS at 62. `content/english/src/produced.ts` makes them and `options.test.ts` checks both conditions.
+
 ### E10.5 Within Reach and One Right Answer (M)
 
 **Found.** Not yet measured: whether the example sentences, prompts, options and feedback of Pre-A1 to A2 use words above the learner's level, and whether a gap admits a second right word among its options or outside the answers its checker accepts.

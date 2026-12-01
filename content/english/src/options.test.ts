@@ -2,6 +2,7 @@ import { createRng, type Problem } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
 import { english } from "./index.ts";
+import { wordsOf } from "./levels/words.ts";
 
 const seeds = [1, 2, 3];
 const byId = new Map(english.topics.map((topic) => [topic.id, topic]));
@@ -22,7 +23,8 @@ const answerText = (p: Problem): string => {
 /** clueOf is the meaning a word question gives as its clue, if the problem is one. */
 const clueOf = (p: Problem): string | undefined => {
   const prompt = p.prompt.en;
-  if (prompt.startsWith("Which word has this meaning?")) return plain(prompt.split("\n").find((l) => l.startsWith(">")) ?? "");
+  if (prompt.startsWith("Which word has this meaning?") || prompt.startsWith("Type the word that has this meaning."))
+    return plain(prompt.split("\n").find((l) => l.startsWith(">")) ?? "");
   const means = /It means: (.*)\.$/mu.exec(prompt);
   return means?.[1];
 };
@@ -66,5 +68,32 @@ describe("options and clues that do not give the answer away (E10.3)", () => {
       }
     }
     expect(named).toEqual([]);
+  });
+});
+
+/** taughtWords is how many words a topic teaches, none for a topic that is not a word topic. */
+const taughtWords = (id: string): number => {
+  try {
+    return wordsOf(id).length;
+  } catch {
+    return 0;
+  }
+};
+
+describe("answers typed as well as chosen (E10.4)", () => {
+  /** kindsOf are the input kinds of a topic's knowledge points. */
+  const kindsOf = (id: string) => (byId.get(id)?.knowledgePoints ?? []).map((kp) => kp.generate(createRng(1), "medium").answer.input.kind);
+
+  it("has at most 70 percent of each course's knowledge points answered by choosing", () => {
+    for (const course of english.courses) {
+      const kinds = [...new Set(course.units.flatMap((u) => u.modules.flatMap((m) => m.topics)))].flatMap(kindsOf);
+      const chosen = kinds.filter((k) => k === "choice").length;
+      expect(chosen / kinds.length, `${course.id}: ${chosen} of ${kinds.length}`).toBeLessThanOrEqual(0.7);
+    }
+  });
+
+  it("has a typed knowledge point in every topic that teaches a list of words", () => {
+    const untyped = english.topics.filter((t) => taughtWords(t.id) > 0 && kindsOf(t.id).every((k) => k === "choice")).map((t) => t.id);
+    expect(untyped).toEqual([]);
   });
 });
