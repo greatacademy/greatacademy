@@ -403,6 +403,30 @@ const FLUENCY_PACE: Readonly<Record<string, number>> = {
   "grade-5": 120,
 };
 
+/** FLUENCY_WATCH is the warning each grade's timed reading ends its explanation with, in English and Chinese. */
+const FLUENCY_WATCH: Readonly<Record<string, readonly [en: string, zh: string]>> = {
+  "grade-1": [
+    "Rushing makes you skip small words such as *a*, *the* and *of*, and a skipped word counts as missed; read steadily rather than as fast as you can.",
+    "读得太急会漏掉 *a*、*the*、*of* 这样的小词，漏读的词算作没读到；要稳稳地读，不要拼命求快。",
+  ],
+  "grade-2": [
+    "Do not go back to start a sentence again after a small slip; going back costs time, so keep reading and fix the word as you go.",
+    "读错一个小地方时，不要回到句首重读；回头重读很费时间，要接着往下读，顺手把那个词读对。",
+  ],
+  "grade-3": [
+    "A long word you do not know can stop you cold; before you start, find any long word and break it into its syllables.",
+    "不认识的长词会让你一下子卡住；开始之前先找出长词，把它分成音节。",
+  ],
+  "grade-4": [
+    "Reading a name or number letter by letter slows you down; say a number as a whole, *ninety-seven*, and a name as you would hear it.",
+    "把人名或数字一个字母一个字母地读会拖慢速度；数字要整体读出，比如 *ninety-seven*，人名按听到的样子读。",
+  ],
+  "grade-5": [
+    "Pausing only at the end of each line, not at commas and full stops, runs ideas together; let the punctuation, not the line, set your pauses.",
+    "只在每行末尾停顿、不在逗号和句号处停顿，会把意思读混；要按标点停顿，而不是按行停顿。",
+  ],
+};
+
 /** FLUENCY_SECONDS is how long a reader at a grade's pace takes over a timed passage, which sets its length. */
 const FLUENCY_SECONDS = 20;
 
@@ -415,6 +439,7 @@ const MIN_TIMED = 12;
  */
 function fluencyTopic(grade: string, readingUnits: readonly ReadingUnitDef[], prerequisite: string, band: Band): TopicDef {
   const pace = FLUENCY_PACE[grade] ?? 0;
+  const watch = FLUENCY_WATCH[grade] ?? ["", ""];
   const most = Math.round((pace * FLUENCY_SECONDS) / 60);
   const range = [Math.round(most * 0.6), most] as const;
   const all = readingUnits.flatMap((u) => u.passages.map((p) => sentencesOf(spokenOf(p.body))));
@@ -464,8 +489,8 @@ function fluencyTopic(grade: string, readingUnits: readonly ReadingUnitDef[], pr
         "reading-at-pace",
         t("Reading a Passage at Pace", "按语速朗读一段文字"),
         t(
-          `Look over the passage first, so that no word surprises you. Then read it in phrases, as you would tell it: *The fox ran / across the field / and hid / behind the old barn.* Pause briefly at each end mark and keep going.\n\nYou pass when every word is read, in order, at ${pace} words a minute or faster.\n\n> **Watch out.** Rushing makes you skip small words such as *a*, *the* and *of*, and a skipped word counts as missed; read steadily rather than as fast as you can.`,
-          `先把这段文字看一遍，读的时候就不会被哪个词卡住。然后像讲述一样按意群读：*The fox ran / across the field / and hid / behind the old barn.* 在句末标点处稍停，再接着读。\n\n每个词都按顺序读到，并且每分钟达到 ${pace} 个词或更快，就算通过。\n\n> **注意。** 读得太急会漏掉 *a*、*the*、*of* 这样的小词，漏读的词算作没读到；要稳稳地读，不要拼命求快。`,
+          `Look over the passage first, so that no word surprises you. Then read it in phrases, as you would tell it: *The fox ran / across the field / and hid / behind the old barn.* Pause briefly at each end mark and keep going.\n\nYou pass when every word is read, in order, at ${pace} words a minute or faster.\n\n> **Watch out.** ${watch[0]}`,
+          `先把这段文字看一遍，读的时候就不会被哪个词卡住。然后像讲述一样按意群读：*The fox ran / across the field / and hid / behind the old barn.* 在句末标点处稍停，再接着读。\n\n每个词都按顺序读到，并且每分钟达到 ${pace} 个词或更快，就算通过。\n\n> **注意。** ${watch[1]}`,
         ),
         generator,
       ),
