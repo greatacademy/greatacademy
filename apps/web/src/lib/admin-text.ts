@@ -62,7 +62,7 @@ const en = {
   name: "Name",
   use: "Use",
   uses: {
-    judgment: "Writing judgment",
+    judgment: "Marking and scoring",
     conversation: "Conversation",
     stt: "Speech-to-text",
     tts: "Text-to-speech",
@@ -111,7 +111,7 @@ const en = {
     "mistral-conversations": "Mistral",
   } as Record<string, string>,
   apiHint:
-    "The protocol the vendor's endpoint speaks for writing judgment and conversation. Most other vendors and self-hosted servers, such as Ollama or vLLM, are OpenAI-compatible.",
+    "The protocol the vendor's endpoint speaks for marking, scoring and conversation. Most other vendors and self-hosted servers, such as Ollama or vLLM, are OpenAI-compatible.",
   regionHint: "Where the vendor processes and stores this market's data; the register needs one named.",
   vendor: "Vendor",
   customVendor: "Another vendor, set up by hand",
@@ -339,7 +339,7 @@ const zh: typeof en = {
   name: "名称",
   use: "用途",
   uses: {
-    judgment: "写作批改",
+    judgment: "批改与评分",
     conversation: "口语对话",
     stt: "语音转文字",
     tts: "文字转语音",
@@ -385,7 +385,7 @@ const zh: typeof en = {
     "google-generative-ai": "Google Gemini",
     "mistral-conversations": "Mistral",
   },
-  apiHint: "供应商的接口在写作批改和口语对话中遵循的协议。大多数其他供应商和自建服务（如 Ollama、vLLM）选「OpenAI 兼容」。",
+  apiHint: "供应商的接口在批改与评分和口语对话中遵循的协议。大多数其他供应商和自建服务（如 Ollama、vLLM）选「OpenAI 兼容」。",
   regionHint: "供应商处理和存储该市场数据的地区；登记表要求写明。",
   vendor: "供应商",
   customVendor: "其他供应商，手动设置",
