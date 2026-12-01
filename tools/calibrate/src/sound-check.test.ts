@@ -8,8 +8,11 @@ import {
   heardAsChanged,
   ipaKey,
   MIN_DIFFERENCE,
+  pinyinDistance,
+  pinyinHeardAsChanged,
   type SoundTake,
   samplesOf,
+  syllableKeys,
 } from "./sound-check.ts";
 
 const ship = { word: "ship", right: "ʃɪp", changed: "ʃiːp" };
@@ -51,6 +54,18 @@ describe("sound check", () => {
     expect(heardAsChanged("ʃ ɪ p", ship)).toBe(false);
     // Equally far from both is not heard as changed.
     expect(heardAsChanged("ʃ i p", ship)).toBe(false);
+  });
+
+  it("compares the characters heard with the syllables of a reading, tones and all", () => {
+    expect(syllableKeys("lv 4 se 4")).toEqual(["lü4", "se4"]);
+    const buy = { word: "买书", right: "mai 3 shu 1", changed: "mai 4 shu 1" };
+    expect(pinyinHeardAsChanged("卖 书", buy)).toBe(true);
+    expect(pinyinHeardAsChanged("买书。", buy)).toBe(false);
+    // A character is matched by any of its readings: 行 is háng in 银行.
+    expect(pinyinDistance("银行", syllableKeys("yin 2 hang 2"))).toBe(0);
+    expect(pinyinHeardAsChanged("赢行", { word: "银行", right: "yin 2 hang 2", changed: "ying 2 hang 2" })).toBe(true);
+    // Words in another script, or nothing heard, are no closer to either.
+    expect(pinyinHeardAsChanged("tree font", { word: "吃饭", right: "chi 1 fan 4", changed: "ci 1 fan 4" })).toBe(false);
   });
 
   it("reads phonemes from a recognizer's scores", () => {

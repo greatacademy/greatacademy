@@ -5,7 +5,8 @@
 // With --language zh-CN it makes the same set in Chinese from errors-zh.ts, said by Chinese voices.
 // With --sounds it makes E4.6's set for `calibrate --speech pronunciation:<language>` instead: each word of sounds.ts
 // read right and with one sound changed through SSML phonemes by each of several voices, each labeled by how it was
-// made, of which it keeps those sound-check.ts confirms, and the checks in sound-checks.json.
+// made, of which it keeps those sound-check.ts confirms, and the checks in sound-checks.json; with --language zh-CN
+// too, the words of sounds-zh.ts, read in SAPI pinyin by Mandarin voices and by multilingual voices of other languages.
 //
 //   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN]
 //
@@ -19,8 +20,9 @@ import { parseArgs } from "node:util";
 import { errorSentences } from "./errors.ts";
 import { zhErrorSentences } from "./errors-zh.ts";
 import { phonemeHearer } from "./phonemes.ts";
-import { checkSounds, type SoundTake, samplesOf } from "./sound-check.ts";
+import { checkSounds, pinyinHeardAsChanged, type SoundTake, samplesOf } from "./sound-check.ts";
 import { SOUND_CHANGES } from "./sounds.ts";
+import { ZH_SOUND_CHANGES } from "./sounds-zh.ts";
 
 /** VOICES are the voices the sentences are said in, in turn: American, British, Australian and Indian English. */
 const VOICES = [
@@ -53,6 +55,19 @@ const SOUND_VOICES = [
   ["en-AU", "en-AU-WilliamNeural"],
   ["en-IN", "en-IN-NeerjaNeural"],
   ["zh-CN", "zh-CN-XiaoxiaoMultilingualNeural"],
+] as const;
+
+/**
+ * ZH_SOUND_VOICES read the words of sounds-zh.ts: four Mandarin voices, and two multilingual American voices speaking
+ * Chinese with an accent, as learners whose first language is English do.
+ */
+const ZH_SOUND_VOICES = [
+  ["zh-CN", "zh-CN-XiaoxiaoNeural"],
+  ["zh-CN", "zh-CN-YunxiNeural"],
+  ["zh-CN", "zh-CN-XiaoyiNeural"],
+  ["zh-CN", "zh-CN-YunjianNeural"],
+  ["en-US", "en-US-AvaMultilingualNeural"],
+  ["en-US", "en-US-AndrewMultilingualNeural"],
 ] as const;
 
 const { values } = parseArgs({ options: { out: { type: "string" }, sounds: { type: "boolean" }, language: { type: "string" } } });
@@ -100,6 +115,45 @@ const speak = async (id: string, lang: string, voice: string, inner: string) => 
 if (values.language && values.language !== "en-US" && values.language !== "zh-CN") throw new Error("--language is en-US or zh-CN");
 const zh = values.language === "zh-CN";
 const voices = zh ? ZH_VOICES : VOICES;
+
+/** transcribe has Azure's speech-to-text write what it hears in a clip of Chinese, the independent check of sounds-zh.ts. */
+const transcribe = async (samples: Int16Array): Promise<string> => {
+  const wav = new Uint8Array(44 + samples.length * 2);
+  const v = new DataView(wav.buffer);
+  const text = (at: number, s: string) => {
+    for (const [i, c] of [...s].entries()) v.setUint8(at + i, c.charCodeAt(0));
+  };
+  text(0, "RIFF");
+  v.setUint32(4, wav.length - 8, true);
+  text(8, "WAVEfmt ");
+  v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true);
+  v.setUint16(22, 1, true);
+  v.setUint32(24, 16000, true);
+  v.setUint32(28, 32000, true);
+  v.setUint16(32, 2, true);
+  v.setUint16(34, 16, true);
+  text(36, "data");
+  v.setUint32(40, samples.length * 2, true);
+  for (const [i, x] of samples.entries()) v.setInt16(44 + 2 * i, x, true);
+  for (let k = 1; ; k++) {
+    const res = await fetch(
+      `https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=zh-CN&format=detailed`,
+      {
+        method: "POST",
+        headers: { "Ocp-Apim-Subscription-Key": key, "Content-Type": "audio/wav; codecs=audio/pcm; samplerate=16000" },
+        body: wav,
+      },
+    );
+    if (res.status === 429 && k < 6) {
+      await new Promise((done) => setTimeout(done, 1000 * 2 ** k));
+      continue;
+    }
+    if (!res.ok) throw new Error(`speech-to-text: ${res.status}`);
+    const heard = (await res.json()) as { NBest?: { Lexical?: string }[] };
+    return heard.NBest?.[0]?.Lexical ?? "";
+  }
+};
 const say = (id: string, text: string, n: number) => {
   const [lang, voice] = voices[n % voices.length]!;
   return speak(id, lang, voice, xml(text));
@@ -109,24 +163,27 @@ if (values.sounds) {
   // Each word read right and changed by every voice, so that each changed clip has the same voice's word read right
   // beside it, against which sound-check.ts tells whether the voice made the change.
   const takes: SoundTake[] = [];
-  for (const s of SOUND_CHANGES) {
-    for (const [v, [lang, voice]] of SOUND_VOICES.entries()) {
+  for (const s of zh ? ZH_SOUND_CHANGES : SOUND_CHANGES) {
+    for (const [v, [lang, voice]] of (zh ? ZH_SOUND_VOICES : SOUND_VOICES).entries()) {
       for (const [ipa, label] of [
         [s.right, true],
         [s.changed, false],
       ] as const) {
-        const phoneme = `<phoneme alphabet="ipa" ph="${xml(ipa)}">${xml(s.word)}</phoneme>`;
-        // A voice of another language speaks the word as English.
-        const inner = lang.startsWith("en") ? phoneme : `<lang xml:lang="en-US">${phoneme}</lang>`;
-        const id = `sound-${s.word}-${label ? "right" : "changed"}-v${v}`;
+        const phoneme = `<phoneme alphabet="${zh ? "sapi" : "ipa"}" ph="${xml(ipa)}">${xml(s.word)}</phoneme>`;
+        // A voice of another language speaks the word in the language of the set.
+        const own = zh ? "zh-CN" : "en";
+        const inner = lang.startsWith(own) ? phoneme : `<lang xml:lang="${zh ? "zh-CN" : "en-US"}">${phoneme}</lang>`;
+        // A Chinese word is named by its reading, so that file names stay in ASCII.
+        const name = zh ? `zh-${s.right.replace(/ /g, "")}` : s.word;
+        const id = `sound-${name}-${label ? "right" : "changed"}-v${v}`;
         const file = await speak(id, lang, voice, inner);
         const samples = samplesOf(readFileSync(join(values.out, file)));
-        takes.push({ id, change: s, label, twin: `sound-${s.word}-right-v${v}`, samples });
+        takes.push({ id, change: s, label, twin: `sound-${name}-right-v${v}`, samples });
         lines.push(JSON.stringify({ id, audio: file, said: s.word, reference: s.word, label, source: "synthetic" }));
       }
     }
   }
-  const checks = await checkSounds(takes, await phonemeHearer());
+  const checks = zh ? await checkSounds(takes, transcribe, pinyinHeardAsChanged) : await checkSounds(takes, await phonemeHearer());
   writeFileSync(join(values.out, "sound-checks.json"), `${JSON.stringify(checks, null, 1)}\n`);
   const kept = lines.filter((_, i) => checks[i]!.kept);
   writeFileSync(join(values.out, "sounds.jsonl"), `${kept.join("\n")}\n`);

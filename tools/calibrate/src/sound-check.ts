@@ -5,6 +5,8 @@
 // differs from the same voice's clip read right, and a phoneme recognizer that knows nothing of the route hears it
 // closer to the changed word than to the right one.
 
+import { pinyin } from "pinyin-pro";
+
 import type { SoundChange } from "./sounds.ts";
 
 /**
@@ -91,6 +93,44 @@ export function heardAsChanged(heard: string, change: SoundChange): boolean {
   return editDistance(h, ipaKey(change.changed)) < editDistance(h, ipaKey(change.right));
 }
 
+/** syllableKeys are the syllables of SAPI pinyin, "lv 4 se 4", each as its letters and tone, ["lü4", "se4"]. */
+export function syllableKeys(sapi: string): string[] {
+  const parts = sapi.trim().split(/\s+/);
+  const out: string[] = [];
+  for (let i = 0; i + 1 < parts.length; i += 2) out.push(`${parts[i]!.replace(/v/g, "ü")}${parts[i + 1]}`);
+  return out;
+}
+
+/** readingKeys are every reading of a character, as syllableKeys writes them, the neutral tone as 5. */
+function readingKeys(char: string): string[] {
+  return (pinyin(char, { toneType: "num", multiple: true, type: "array" }) as string[]).map((r) => r.replace(/0$/, "5"));
+}
+
+/**
+ * pinyinDistance is how many syllables must be added, dropped or changed between the characters heard and the
+ * syllables of a reading, a character matching a syllable when any of its readings is that syllable with its tone.
+ */
+export function pinyinDistance(heard: string, syllables: readonly string[]): number {
+  const chars = [...heard].filter((c) => /\p{Script=Han}/u.test(c));
+  const readings = chars.map(readingKeys);
+  const d = Array.from({ length: syllables.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= chars.length; i++) {
+    let diagonal = d[0]!;
+    d[0] = i;
+    for (let j = 1; j <= syllables.length; j++) {
+      const above = d[j]!;
+      d[j] = Math.min(above + 1, d[j - 1]! + 1, diagonal + (readings[i - 1]!.includes(syllables[j - 1]!) ? 0 : 1));
+      diagonal = above;
+    }
+  }
+  return d[syllables.length]!;
+}
+
+/** pinyinHeardAsChanged tells whether the characters a recognizer heard read closer to the word changed than to it read right. */
+export function pinyinHeardAsChanged(heard: string, change: SoundChange): boolean {
+  return pinyinDistance(heard, syllableKeys(change.changed)) < pinyinDistance(heard, syllableKeys(change.right));
+}
+
 /** SoundTake is one clip of the set, with what it was made from. */
 export interface SoundTake {
   readonly id: string;
@@ -110,8 +150,15 @@ export interface SoundCheck {
   readonly heard?: string;
 }
 
-/** checkSounds checks each clip of the set, hearing with hear only the clips changed that differ from their twin. */
-export async function checkSounds(takes: readonly SoundTake[], hear: (samples: Int16Array) => Promise<string>): Promise<SoundCheck[]> {
+/**
+ * checkSounds checks each clip of the set, hearing with hear only the clips changed that differ from their twin, and
+ * keeping those that asChanged finds heard as changed: phonemes in IPA by default, or characters by pinyinHeardAsChanged.
+ */
+export async function checkSounds(
+  takes: readonly SoundTake[],
+  hear: (samples: Int16Array) => Promise<string>,
+  asChanged: (heard: string, change: SoundChange) => boolean = heardAsChanged,
+): Promise<SoundCheck[]> {
   const byId = new Map(takes.map((t) => [t.id, t]));
   const out: SoundCheck[] = [];
   for (const t of takes) {
@@ -127,7 +174,7 @@ export async function checkSounds(takes: readonly SoundTake[], hear: (samples: I
       continue;
     }
     const heard = await hear(t.samples);
-    out.push({ id: t.id, kept: heardAsChanged(heard, t.change), difference: d, heard });
+    out.push({ id: t.id, kept: asChanged(heard, t.change), difference: d, heard });
   }
   return out;
 }
