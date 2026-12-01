@@ -2,7 +2,7 @@ import { and, desc, eq, gt, inArray, isNull, lt, lte, or, sql } from "drizzle-or
 
 import type { Db } from "./db.ts";
 import { session, user } from "./schema/auth.ts";
-import { type AgeBand, answer, enrollment, event, guardian, judgment, learner, taskSession } from "./schema/learning.ts";
+import { type AgeBand, answer, draft, enrollment, event, guardian, judgment, learner, taskSession } from "./schema/learning.ts";
 import { type ConsentScope, consent, guardianVerification } from "./schema/privacy.ts";
 
 /** LearnerAge is what the age question left on a learner. */
@@ -186,9 +186,10 @@ async function clearJudgments(db: Db, where: ReturnType<typeof and>): Promise<vo
     .where(and(where, sql`${judgment.response} <> ''`));
 }
 
-/** clearResponses empties a learner's free text in answers, judgments and finished runs, keeping whether each was right. */
+/** clearResponses empties a learner's free text in answers, judgments and finished runs, keeping whether each was right, and drops their drafts. */
 export async function clearResponses(db: Db, learnerId: string): Promise<number> {
   await clearJudgments(db, eq(judgment.learnerId, learnerId));
+  await db.delete(draft).where(eq(draft.learnerId, learnerId));
   const rows = await db
     .update(answer)
     .set({ response: "" })
@@ -201,10 +202,11 @@ export async function clearResponses(db: Db, learnerId: string): Promise<number>
   return rows.length;
 }
 
-/** clearOldResponses empties the free text of learners of a band older than a time, in answers, judgments and the runs that ended by then. */
+/** clearOldResponses empties the free text of learners of a band older than a time, in answers, judgments and the runs that ended by then, and drops drafts last written before it. */
 export async function clearOldResponses(db: Db, band: AgeBand, before: Date): Promise<number> {
   const ofBand = db.select({ id: learner.id }).from(learner).where(eq(learner.band, band));
   await clearJudgments(db, and(inArray(judgment.learnerId, ofBand), lt(judgment.createdAt, before)));
+  await db.delete(draft).where(and(inArray(draft.learnerId, ofBand), lt(draft.updatedAt, before)));
   const rows = await db
     .update(answer)
     .set({ response: "" })

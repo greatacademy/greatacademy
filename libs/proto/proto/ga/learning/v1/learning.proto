@@ -60,6 +60,9 @@ service LearningService {
   // SetSpeaking turns spoken topics on or off, or off for the rest of the day; turning them off leaves a session
   // waiting on a spoken question, with nothing counted.
   rpc SetSpeaking(SetSpeakingRequest) returns (SetSpeakingResponse);
+  // SaveDraft keeps the text of the essay of an active session, to be written on later, here or on another device;
+  // set_aside also ends the session with nothing counted, and the lesson is offered first until the essay is handed in.
+  rpc SaveDraft(SaveDraftRequest) returns (SaveDraftResponse);
   // GetJudgment asks after an answer a model is judging: still pending, or its
   // verdict as feedback, with the session moved on.
   rpc GetJudgment(GetJudgmentRequest) returns (GetJudgmentResponse);
@@ -520,7 +523,8 @@ message Question {
   repeated AnsweredPart earlier = 16;
   // sheet is set in a quiz: its questions, which may be answered in any order; index is the question open now.
   optional QuizSheet sheet = 17;
-  // saved is the response saved to the open question of a quiz, which may still be changed; empty when none was.
+  // saved is the response saved to the open question of a quiz, which may still be changed, or the kept draft of an
+  // essay; empty when none was.
   string saved = 18;
 }
 
@@ -955,3 +959,13 @@ message SetSpeakingRequest {
 }
 
 message SetSpeakingResponse {}
+
+message SaveDraftRequest {
+  string session_id = 1;
+  // text is the essay as written so far.
+  string text = 2;
+  // set_aside ends the session after keeping the text, to be taken up again later.
+  bool set_aside = 3;
+}
+
+message SaveDraftResponse {}

@@ -11,11 +11,15 @@ import {
   currentCourse,
   currentCourses,
   decidePlacement,
+  deleteDraft,
+  draftOf,
+  draftTopics,
   events,
   getSession,
   learnerFor,
   loadState,
   recordAnswer,
+  saveDraft,
   settlePromotion,
   subjectCourses,
   totalXp,
@@ -164,6 +168,25 @@ describe("event log", () => {
     // 15:30 UTC is 05:30 the next day at UTC+14.
     const kiritimati = await xpByDay(db, l, new Date(t0 - DAY), "Pacific/Kiritimati");
     expect(Object.fromEntries(kiritimati)).toEqual({ "2026-10-02": 16, "2026-10-03": 14 });
+  });
+});
+
+describe("drafts", () => {
+  it("keeps one draft per course and topic, the latest written first, until it is dropped", async () => {
+    const l = await learnerFor(db, "u1");
+    const at = (minutes: number) => new Date(t0 + minutes * 60_000);
+    const a = { learnerId: l, courseId: "c1", topicId: "a" };
+    const b = { learnerId: l, courseId: "c1", topicId: "b" };
+    expect(await draftOf(db, a)).toBeUndefined();
+    await saveDraft(db, a, "first words", at(1));
+    await saveDraft(db, b, "other piece", at(2));
+    await saveDraft(db, a, "first words, and more", at(3));
+    expect(await draftOf(db, a)).toBe("first words, and more");
+    expect(await draftTopics(db, l, "c1")).toEqual(["a", "b"]);
+    expect(await draftTopics(db, l, "c2")).toEqual([]);
+    await deleteDraft(db, a);
+    expect(await draftOf(db, a)).toBeUndefined();
+    expect(await draftTopics(db, l, "c1")).toEqual(["b"]);
   });
 });
 

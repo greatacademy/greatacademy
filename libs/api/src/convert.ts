@@ -494,8 +494,12 @@ async function result(
   };
 }
 
-/** EssayView is what a session's message shows of its essay: submitted and waiting, or the verdict on its result. */
+/**
+ * EssayView is what a session's message shows of its essay: the draft kept while it is written, submitted and
+ * waiting, or the verdict on its result.
+ */
 export interface EssayView {
+  readonly draft?: string;
   readonly submitted?: { readonly response: string; readonly failed: boolean };
   readonly feedback?: MessageInitShape<typeof FeedbackSchema>;
 }
@@ -514,5 +518,6 @@ export async function sessionMessage(
   if (essay?.submitted) return { ...base, step: { case: "submitted", value: essay.submitted } };
   if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback) } };
   const [q, behind] = await Promise.all([question(c, run, judging), trail(c, run)]);
-  return { ...base, step: { case: "question", value: q }, trail: behind };
+  const value = essay?.draft ? { ...q, saved: essay.draft } : q;
+  return { ...base, step: { case: "question", value }, trail: behind };
 }

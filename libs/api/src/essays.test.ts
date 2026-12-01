@@ -271,5 +271,43 @@ describe("essays", () => {
     expect((await dashboard()).essays).toEqual([]);
     expect(await offered()).toContain("essay");
     expect((await db.select().from(schema.event)).some((e) => (e.data as { topic?: string }).topic === "essay")).toBe(false);
+    // The lesson, when it comes again, starts from the essay that could not be judged.
+    const task = (await dashboard()).tasks[0]!;
+    expect(task.kind.case === "lesson" && task.kind.value.topicId).toBe("essay");
+    const again = (await learning.startTask({ courseId: COURSE, task })).session!;
+    expect(again.step).toMatchObject({ case: "question", value: { saved: TEXT } });
+  });
+
+  it("are written over several sessions from a draft kept on the server", async () => {
+    const task = (await dashboard()).tasks.find((x) => x.kind.case === "lesson" && x.kind.value.topicId === "essay")!;
+    const first = (await learning.startTask({ courseId: COURSE, task })).session!;
+    expect(first.step).toMatchObject({ case: "question", value: { saved: "" } });
+    await learning.saveDraft({ sessionId: first.id, text: "Schools should start later." });
+    expect((await learning.getSession({ id: first.id })).session?.step).toMatchObject({ value: { saved: "Schools should start later." } });
+
+    // Set aside: the session ends with nothing counted, and the essay's lesson is offered first.
+    await learning.saveDraft({ sessionId: first.id, text: "Schools should start later. Some say", setAside: true });
+    expect((await dashboard()).active).toBeUndefined();
+    expect(await offered()).toEqual(["essay", "basics"]);
+    expect(await db.select().from(schema.event)).toHaveLength(1);
+    await expect(learning.saveDraft({ sessionId: first.id, text: "more" })).rejects.toThrow(/only an essay being written/);
+
+    // Taken up again, here or on another device, from the draft; handing it in drops the draft.
+    const next = (await learning.startTask({ courseId: COURSE, task: (await dashboard()).tasks[0]! })).session!;
+    expect(next.id).not.toBe(first.id);
+    expect(next.step).toMatchObject({ case: "question", value: { saved: "Schools should start later. Some say" } });
+    faux.setResponses([respond([true, true])]);
+    expect((await learning.submitAnswer({ sessionId: next.id, index: 0, response: TEXT })).pending).toBe(true);
+    expect(await db.select().from(schema.draft)).toEqual([]);
+  });
+
+  it("keep no draft longer than an answer may be, nor outside an essay", async () => {
+    const task = (await dashboard()).tasks.find((x) => x.kind.case === "lesson" && x.kind.value.topicId === "essay")!;
+    const session = (await learning.startTask({ courseId: COURSE, task })).session!;
+    await expect(learning.saveDraft({ sessionId: session.id, text: "x".repeat(8001) })).rejects.toThrow(/too long/);
+    await learning.saveDraft({ sessionId: session.id, text: "A start.", setAside: true });
+    const basics = (await dashboard()).tasks.find((x) => x.kind.case === "lesson" && x.kind.value.topicId === "basics")!;
+    const other = (await learning.startTask({ courseId: COURSE, task: basics })).session!;
+    await expect(learning.saveDraft({ sessionId: other.id, text: "words" })).rejects.toThrow(/only an essay being written/);
   });
 });

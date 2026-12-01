@@ -1,5 +1,5 @@
 import { createRng } from "@ga/content";
-import { type Db, getSession, latestJudgment, type SessionRow, submittedSessions, updateSession } from "@ga/db";
+import { type Db, getSession, latestJudgment, type SessionRow, saveDraft, submittedSessions, updateSession } from "@ga/db";
 
 import { type JudgingDeps, runJudgment, viewJudgment } from "./judging.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
@@ -28,7 +28,7 @@ export function essayTopics(c: CourseEntry): string[] {
 /**
  * finishEssay settles a submitted essay once its judgment has ended, in a transaction of its own: a verdict passes or
  * fails the lesson, with no rewrite, since the learner has left; a judgment that failed for good abandons the session
- * with no event, so the lesson comes again. It returns the session as it is after, or undefined when the essay is
+ * with no event, so the lesson comes again, starting from the essay kept as a draft. It returns the session as it is after, or undefined when the essay is
  * still being judged or was settled already.
  */
 export async function finishEssay(
@@ -46,6 +46,8 @@ export async function finishEssay(
     const j = await latestJudgment(tx, row.id, run.asked.length);
     if (!j || run.pending?.judgment !== j.id) return undefined;
     if (j.status === "failed") {
+      // The essay is kept as a draft, so that the lesson, when it comes again, starts from it.
+      if (row.topicId) await saveDraft(tx, { learnerId, courseId: row.courseId, topicId: row.topicId }, j.response, new Date(now));
       await updateSession(tx, row.id, run, "abandoned", new Date(now));
       return { ...row, status: "abandoned" as const };
     }

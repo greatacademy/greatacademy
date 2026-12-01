@@ -263,6 +263,24 @@ export const judgment = pgTable(
   ],
 );
 
+/**
+ * draft is the text of an essay a learner is writing over several sessions, kept until it is handed in: one per
+ * learner, course and essay topic. It is the learner's own text, erased with their other free text.
+ */
+export const draft = pgTable(
+  "draft",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    courseId: text("course_id").notNull(),
+    topicId: text("topic_id").notNull(),
+    text: text("text").notNull(),
+    updatedAt: at("updated_at").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.courseId, t.topicId] })],
+);
+
 /** leagueGroup is a group of learners competing in a tier for a week, which starts at week. */
 export const leagueGroup = pgTable(
   "league_group",

@@ -2,7 +2,7 @@ import type { EngineEvent, LearnerState } from "@ga/engine";
 import { and, asc, desc, eq, gte, inArray, isNotNull, isNull, ne, or, sql, sum } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
-import { answer, enrollment, event, learner, learnerState, type SessionStatus, taskSession } from "./schema/learning.ts";
+import { answer, draft, enrollment, event, learner, learnerState, type SessionStatus, taskSession } from "./schema/learning.ts";
 
 /** learnerFor returns the learner of a user, creating it on first use. */
 export async function learnerFor(db: Db, userId: string): Promise<string> {
@@ -310,6 +310,44 @@ export async function essaySessions(
       ),
     )
     .orderBy(desc(taskSession.updatedAt));
+}
+
+/** DraftKey names an essay's draft: the learner, the course and the essay topic. */
+export interface DraftKey {
+  readonly learnerId: string;
+  readonly courseId: string;
+  readonly topicId: string;
+}
+
+const draftWhere = (k: DraftKey) => and(eq(draft.learnerId, k.learnerId), eq(draft.courseId, k.courseId), eq(draft.topicId, k.topicId));
+
+/** saveDraft keeps the text of an essay being written, replacing what was kept of it before. */
+export async function saveDraft(db: Db, k: DraftKey, text: string, at: Date): Promise<void> {
+  await db
+    .insert(draft)
+    .values({ ...k, text, updatedAt: at })
+    .onConflictDoUpdate({ target: [draft.learnerId, draft.courseId, draft.topicId], set: { text, updatedAt: at } });
+}
+
+/** draftOf returns the kept text of an essay, or undefined when none is kept. */
+export async function draftOf(db: Db, k: DraftKey): Promise<string | undefined> {
+  const [row] = await db.select({ text: draft.text }).from(draft).where(draftWhere(k));
+  return row?.text;
+}
+
+/** draftTopics returns the essay topics of a course whose drafts a learner keeps, the latest written first. */
+export async function draftTopics(db: Db, learnerId: string, courseId: string): Promise<string[]> {
+  const rows = await db
+    .select({ topicId: draft.topicId })
+    .from(draft)
+    .where(and(eq(draft.learnerId, learnerId), eq(draft.courseId, courseId)))
+    .orderBy(desc(draft.updatedAt));
+  return rows.map((r) => r.topicId);
+}
+
+/** deleteDraft drops the kept text of an essay, once it is handed in. */
+export async function deleteDraft(db: Db, k: DraftKey): Promise<void> {
+  await db.delete(draft).where(draftWhere(k));
 }
 
 /** NewSession is a session to create. */

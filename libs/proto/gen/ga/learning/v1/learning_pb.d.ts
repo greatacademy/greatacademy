@@ -1628,7 +1628,8 @@ export declare type Question = Message<"ga.learning.v1.Question"> & {
   sheet?: QuizSheet | undefined;
 
   /**
-   * saved is the response saved to the open question of a quiz, which may still be changed; empty when none was.
+   * saved is the response saved to the open question of a quiz, which may still be changed, or the kept draft of an
+   * essay; empty when none was.
    *
    * @generated from field: string saved = 18;
    */
@@ -3246,6 +3247,48 @@ export declare type SetSpeakingResponse = Message<"ga.learning.v1.SetSpeakingRes
 export declare const SetSpeakingResponseSchema: GenMessage<SetSpeakingResponse>;
 
 /**
+ * @generated from message ga.learning.v1.SaveDraftRequest
+ */
+export declare type SaveDraftRequest = Message<"ga.learning.v1.SaveDraftRequest"> & {
+  /**
+   * @generated from field: string session_id = 1;
+   */
+  sessionId: string;
+
+  /**
+   * text is the essay as written so far.
+   *
+   * @generated from field: string text = 2;
+   */
+  text: string;
+
+  /**
+   * set_aside ends the session after keeping the text, to be taken up again later.
+   *
+   * @generated from field: bool set_aside = 3;
+   */
+  setAside: boolean;
+};
+
+/**
+ * Describes the message ga.learning.v1.SaveDraftRequest.
+ * Use `create(SaveDraftRequestSchema)` to create a new message.
+ */
+export declare const SaveDraftRequestSchema: GenMessage<SaveDraftRequest>;
+
+/**
+ * @generated from message ga.learning.v1.SaveDraftResponse
+ */
+export declare type SaveDraftResponse = Message<"ga.learning.v1.SaveDraftResponse"> & {
+};
+
+/**
+ * Describes the message ga.learning.v1.SaveDraftResponse.
+ * Use `create(SaveDraftResponseSchema)` to create a new message.
+ */
+export declare const SaveDraftResponseSchema: GenMessage<SaveDraftResponse>;
+
+/**
  * TopicStatus is a learner's standing on a topic.
  *
  * @generated from enum ga.learning.v1.TopicStatus
@@ -3506,6 +3549,17 @@ export declare const LearningService: GenService<{
     methodKind: "unary";
     input: typeof SetSpeakingRequestSchema;
     output: typeof SetSpeakingResponseSchema;
+  },
+  /**
+   * SaveDraft keeps the text of the essay of an active session, to be written on later, here or on another device;
+   * set_aside also ends the session with nothing counted, and the lesson is offered first until the essay is handed in.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.SaveDraft
+   */
+  saveDraft: {
+    methodKind: "unary";
+    input: typeof SaveDraftRequestSchema;
+    output: typeof SaveDraftResponseSchema;
   },
   /**
    * GetJudgment asks after an answer a model is judging: still pending, or its

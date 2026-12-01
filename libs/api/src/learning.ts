@@ -1,5 +1,5 @@
 import { Code, ConnectError, type HandlerContext, type ServiceImpl } from "@connectrpc/connect";
-import { createRng, type Heard, type Judged, type Problem, type Rng, type SequenceDef, type Verdict } from "@ga/content";
+import { createRng, type Heard, type Judged, MAX_WRITING_CHARS, type Problem, type Rng, type SequenceDef, type Verdict } from "@ga/content";
 import {
   activeSession,
   chooseCourse,
@@ -11,6 +11,9 @@ import {
   currentCourses,
   type Db,
   decidePlacement,
+  deleteDraft,
+  draftOf,
+  draftTopics,
   essaySessions,
   getSession,
   guardiansOf,
@@ -21,6 +24,7 @@ import {
   placedEvent,
   reopenPlacement,
   type SessionRow,
+  saveDraft,
   settlePromotion,
   speakingOffUntil,
   subjectCourses,
@@ -336,6 +340,11 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         return sessionMessage(c, row.id, run, s, undefined, { feedback });
       }
     }
+    // An essay being written starts from its kept draft.
+    if (essayRun(run) && row.status === "active" && !run.pending && !run.result && row.topicId) {
+      const draft = await draftOf(db, { learnerId, courseId: c.id, topicId: row.topicId });
+      if (draft) return sessionMessage(c, row.id, run, s, undefined, { draft });
+    }
     const j = run.pending ? await latestJudgment(db, row.id, questionIndex(run)) : undefined;
     return sessionMessage(c, row.id, run, s, j && { delayed: j.status === "pending" && j.error !== null, failed: j.status === "failed" });
   };
@@ -358,9 +367,21 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     return waiting;
   };
 
-  /** offered are the tasks the planner offers, without the lesson of an essay still being judged. */
-  const offered = (c: CourseEntry, s: LearnerState, now: number, waiting: ReadonlySet<string>) =>
-    nextTasks(c.planner, s, now).filter((t) => !(t.kind === "lesson" && waiting.has(t.topic)));
+  /**
+   * offered are the tasks the planner offers, without the lesson of an essay still being judged, and with the lessons
+   * of essays set aside half written first, while they are still to be learned.
+   */
+  const offered = (c: CourseEntry, s: LearnerState, now: number, waiting: ReadonlySet<string>, drafted: readonly string[] = []) => {
+    const tasks = nextTasks(c.planner, s, now).filter((t) => !(t.kind === "lesson" && waiting.has(t.topic)));
+    if (drafted.length === 0 || tasks[0]?.kind === "diagnostic") return tasks;
+    const open = new Set(frontier(c.planner, s));
+    const resumed = drafted.filter((topic) => open.has(topic) && !waiting.has(topic));
+    const first = new Set(resumed);
+    return [
+      ...resumed.map((topic): Task => ({ kind: "lesson", topic })),
+      ...tasks.filter((t) => !(t.kind === "lesson" && first.has(t.topic))),
+    ];
+  };
 
   /** judgeLater runs a judgment after the response, where work can be deferred. */
   const judgeLater = (db: Db, c: CourseEntry, id: string) => {
@@ -455,7 +476,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       endDate: settings.endDate ?? "",
       foundations,
       startEarlier: startEarlier(c, diagnosed, foundations, route),
-      tasks: offered(c, s, now, waiting).map((t) => taskMessage(c, t, s)),
+      tasks: offered(c, s, now, waiting, await draftTopics(db, learnerId, c.id)).map((t) => taskMessage(c, t, s)),
       essays: essays.map((row) => ({
         sessionId: row.id,
         title: text(c.subject.topics.get(row.topicId ?? "")?.title ?? { en: "", "zh-CN": "" }),
@@ -676,7 +697,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
           ),
         );
         const { state: s } = await state(tx, learnerId, c, true);
-        const task = offered(c, s, now, waiting).find((t) => sameTask(req.task, t));
+        const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id)).find((t) => sameTask(req.task, t));
         if (!task) throw new ConnectError("that task is not offered now", Code.FailedPrecondition);
         const run = startRun(c, task, s, now, rng());
         return createSession(tx, {
@@ -839,8 +860,9 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
             nextAt: new Date(now),
           });
           const next = { ...run, pending: { judgment: j.id, response } } as RunState;
-          // An essay ends its session when it is submitted; it is judged after.
+          // An essay ends its session when it is submitted, its draft no longer kept; it is judged after.
           const status = essayRun(run) ? ("submitted" as const) : ("active" as const);
+          if (status === "submitted") await deleteDraft(tx, { learnerId, courseId: row.courseId, topicId: ref.topic });
           await updateSession(tx, row.id, next, status, new Date(now));
           return { kind: "pending" as const, row: { ...row, status, state: next }, c, judgment: j.id };
         }
@@ -869,6 +891,27 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         }),
         session,
       };
+    },
+
+    async saveDraft(req, ctx) {
+      const { db, userId } = auth(ctx);
+      const learnerId = await learnerFor(db, userId);
+      const now = deps.now();
+      await requireStudy(db, learnerId, now);
+      if (req.text.length > MAX_WRITING_CHARS) throw new ConnectError("the draft is too long", Code.InvalidArgument);
+      await db.transaction(async (tx) => {
+        const row = await getSession(tx, learnerId, req.sessionId, true);
+        if (!row) throw new ConnectError("no such session", Code.NotFound);
+        const run = row.state as RunState;
+        if (row.status !== "active" || !essayRun(run) || run.pending || run.result || !row.topicId)
+          throw new ConnectError("only an essay being written keeps a draft", Code.FailedPrecondition);
+        const key = { learnerId, courseId: row.courseId, topicId: row.topicId };
+        if (req.text.trim()) await saveDraft(tx, key, req.text, new Date(now));
+        else await deleteDraft(tx, key);
+        // Setting the essay aside ends the session with no event; its lesson is offered first until it is handed in.
+        if (req.setAside) await updateSession(tx, row.id, run, "abandoned", new Date(now));
+      });
+      return {};
     },
 
     async openReference(req, ctx) {

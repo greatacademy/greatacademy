@@ -1,12 +1,13 @@
 import type { Feedback, Question, Session } from "@ga/proto/learning/v1/learning_pb";
 import { CheckCircle, Circle, PencilSimple } from "@phosphor-icons/react";
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { type ReactNode, useEffect, useState } from "react";
+import { useNavigate } from "@tanstack/react-router";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 import { errorText } from "../lib/privacy-text.ts";
 import { learning } from "../lib/rpc.ts";
-import { useProfile } from "../lib/subject.tsx";
+import { useProfile, useSubjectOfCourse } from "../lib/subject.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Recorder } from "./Recorder.tsx";
 import { Button, Card, ErrorNote, Spinner } from "./ui.tsx";
@@ -122,10 +123,15 @@ export function JudgedFeedback({ feedback, text }: { feedback: Feedback; text: s
   );
 }
 
+/** DRAFT_SAVE_MS is how long the text of an essay rests unchanged before its draft is kept on the server. */
+const DRAFT_SAVE_MS = 3_000;
+
 /**
  * WritingFlow is the player of a question judged by a model: a long text field
  * whose draft is kept in the browser, a wait while the text is judged, and a
- * rewrite when the feedback sends it back. A verdict that counts goes to
+ * rewrite when the feedback sends it back. An essay's draft is also kept on the
+ * server, so that it may be set aside and written on over several sessions,
+ * here or on another device. A verdict that counts goes to
  * onAnswered, like any other answer. A text a learner may say (spoken) is
  * recorded, when they speak, and what the speech service heard is judged; one
  * who does not speak has it typed for them.
@@ -147,12 +153,33 @@ export function WritingFlow({
   const [again, setAgain] = useState<string>();
   const [tries, setTries] = useState(0);
   const key = draftKey(session, question);
-  const [text, setText] = useState(() => question.judging?.response || loadDraft(key));
+  const [text, setText] = useState(() => question.judging?.response || loadDraft(key) || (question.essay ? question.saved : ""));
   const [waiting, setWaiting] = useState(!!question.judging);
   const [judging, setJudging] = useState(question.judging);
   const [revise, setRevise] = useState<Feedback>();
   const [sent, setSent] = useState("");
   useEffect(() => saveDraft(key, text), [key, text]);
+  const navigate = useNavigate();
+  const subject = useSubjectOfCourse(session.courseId);
+  const kept = useRef(question.essay ? question.saved : "");
+  const keep = useMutation({
+    mutationFn: ({ draft, setAside }: { draft: string; setAside: boolean }) =>
+      learning.saveDraft({ sessionId: session.id, text: draft, setAside }),
+    onSuccess: (_, { draft, setAside }) => {
+      kept.current = draft;
+      if (setAside) {
+        saveDraft(key, "");
+        void navigate(subject ? { to: "/$subject", params: { subject: subject.id } } : { to: "/" });
+      }
+    },
+  });
+  // An essay's draft is kept on the server once the text rests for a moment.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: keep changes on every render; the text decides
+  useEffect(() => {
+    if (!question.essay || waiting || text === kept.current || text.length > limits.maxChars) return;
+    const timer = setTimeout(() => keep.mutate({ draft: text, setAside: false }), DRAFT_SAVE_MS);
+    return () => clearTimeout(timer);
+  }, [question.essay, waiting, text, limits.maxChars]);
 
   const finish = (feedback: Feedback | undefined, next: Session, response: string) => {
     saveDraft(key, "");
@@ -290,11 +317,26 @@ export function WritingFlow({
             <span className={`text-sm ${words >= limits.minWords ? "text-muted" : "text-warn"}`}>
               {m.writingWords(words, limits.minWords, inCharacters(text))}
             </span>
-            <Button onClick={() => canSend && submit.mutate(false)} disabled={!canSend} className="px-6">
-              {revise ? m.rewrite : question.essay ? m.submitEssay : m.sendWriting}
-            </Button>
+            <div className="flex flex-wrap items-center gap-3">
+              {question.essay && (
+                <>
+                  {text === kept.current && text !== "" && <span className="text-sm text-muted">{m.draftKept}</span>}
+                  <Button
+                    variant="secondary"
+                    onClick={() => keep.mutate({ draft: text, setAside: true })}
+                    disabled={keep.isPending || submit.isPending}
+                  >
+                    {m.setEssayAside}
+                  </Button>
+                </>
+              )}
+              <Button onClick={() => canSend && submit.mutate(false)} disabled={!canSend} className="px-6">
+                {revise ? m.rewrite : question.essay ? m.submitEssay : m.sendWriting}
+              </Button>
+            </div>
           </div>
           {submit.isError && <ErrorNote message={errorText(submit.error, locale, m.error)} />}
+          {keep.isError && <ErrorNote message={errorText(keep.error, locale, m.error)} />}
         </Card>
       )}
     </div>

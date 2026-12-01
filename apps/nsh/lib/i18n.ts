@@ -289,7 +289,9 @@ const messages = {
     modelAnswer: "A model answer",
     submitEssay: "Hand in the essay",
     essayNote:
-      "Handing in your essay ends this session. A model then judges it against the criteria, which can take a few minutes: you can leave, and the verdict will appear on Learn.",
+      "Handing in your essay ends this session. A model then judges it against the criteria, which can take a few minutes: you can leave, and the verdict will appear on Learn. Until then your draft is kept: set it aside to plan, write and revise it over several sessions, here or on another device.",
+    setEssayAside: "Set aside for now",
+    draftKept: "Draft kept",
     essaySubmittedTitle: "Essay handed in",
     essaySubmitted: "It is being judged now. Stay to see the verdict here, or come back later: it will appear on Learn.",
     essayFailed: "Your essay could not be judged this time. The lesson will come again, and this attempt leaves no result.",
@@ -852,7 +854,10 @@ const messages = {
     nextSteps: "下一步",
     modelAnswer: "参考范文",
     submitEssay: "交上文章",
-    essayNote: "交上文章后，这次学习就结束了。之后由模型按评判标准评判，可能需要几分钟：你可以离开，结果会显示在学习页上。",
+    essayNote:
+      "交上文章后，这次学习就结束了。之后由模型按评判标准评判，可能需要几分钟：你可以离开，结果会显示在学习页上。交稿前草稿会一直保存：可以先放一放，分几次构思、起草和修改，在这台或别的设备上接着写。",
+    setEssayAside: "先放一放",
+    draftKept: "草稿已保存",
     essaySubmittedTitle: "文章已交",
     essaySubmitted: "正在评判。你可以留在这里等结果，也可以稍后再来：结果会显示在学习页上。",
     essayFailed: "这次没能评判你的文章。这节课以后还会再来，这次不留下结果。",

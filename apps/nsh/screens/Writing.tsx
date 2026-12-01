@@ -3,6 +3,7 @@ import { cleanup, effect, Storage, signal, Text, View } from "nsh";
 import { Input } from "nsh/base";
 
 import { errorText, m, tx } from "../lib/i18n.ts";
+import { nav } from "../lib/nav.ts";
 import { query } from "../lib/query.ts";
 import { learning, timeZone } from "../lib/rpc.ts";
 import { Action, Card, colors, ErrorNote, fieldStyle, Muted, Quiet } from "../lib/ui.tsx";
@@ -11,6 +12,9 @@ import { Recorder } from "./Speech.tsx";
 
 /** POLL_MS is how often the app asks whether a text has been judged, as the web app does. */
 const POLL_MS = 2_000;
+
+/** DRAFT_SAVE_MS is how long the text of an essay rests unchanged before its draft is kept on the server, as on the web. */
+const DRAFT_SAVE_MS = 3_000;
 
 /** countWords counts words as the server does (wordCount in @ga/content): runs without spaces holding a letter or a digit, and each Chinese character. */
 export function countWords(text: string): number {
@@ -64,7 +68,8 @@ export function JudgedFeedback(props: { feedback: Feedback }) {
 /**
  * WritingFlow is the player of a question judged by a model: a long text field
  * whose draft is kept on the device, a wait while the text is judged, and a
- * rewrite when the feedback sends it back. A verdict that counts goes to
+ * rewrite when the feedback sends it back. An essay's draft is also kept on the
+ * server, so that it may be set aside and written on over several sessions. A verdict that counts goes to
  * onAnswered, like any other answer; a judgment that failed for good lets the
  * learner skip with no result. A text a learner may say (spoken) is recorded,
  * when they speak, and what the speech service heard is judged; one who does
@@ -86,7 +91,8 @@ export function WritingFlow(props: {
   const speaking = () => !!limits.spoken && !!profile()?.speaking;
   const again = signal("");
   const key = `ga.draft.${session.id}.${question.index}`;
-  const text = signal(question.judging?.response ?? "");
+  const text = signal(question.judging?.response || (question.essay ? question.saved : ""));
+  const kept = signal(question.essay ? question.saved : "");
   const sent = signal(question.judging?.response ?? "");
   const waiting = signal(!!question.judging);
   const judging = signal(question.judging);
@@ -95,7 +101,7 @@ export function WritingFlow(props: {
   const error = signal("");
   if (!question.judging)
     void Storage.getItem(key).then((draft) => {
-      if (draft && !text()) text.set(draft);
+      if (draft && (!text() || text() === kept())) text.set(draft);
     });
   effect(() => {
     const draft = text();
@@ -103,10 +109,31 @@ export function WritingFlow(props: {
   });
 
   let timer: ReturnType<typeof setTimeout> | undefined;
+  let keeping: ReturnType<typeof setTimeout> | undefined;
   let gone = false;
   cleanup(() => {
     gone = true;
     clearTimeout(timer);
+    clearTimeout(keeping);
+  });
+  const keep = async (draft: string, setAside: boolean) => {
+    try {
+      await learning.saveDraft({ sessionId: session.id, text: draft, setAside });
+      kept.set(draft);
+      if (setAside) {
+        void Storage.removeItem(key);
+        nav.pop();
+      }
+    } catch (e) {
+      error.set(errorText(e));
+    }
+  };
+  // An essay's draft is kept on the server once the text rests for a moment.
+  effect(() => {
+    const draft = text();
+    clearTimeout(keeping);
+    if (!question.essay || waiting() || draft === kept() || draft.length > limits.maxChars) return;
+    keeping = setTimeout(() => void keep(draft, false), DRAFT_SAVE_MS);
   });
   const finish = (feedback: Feedback | undefined, next: Session, response: string) => {
     void Storage.removeItem(key);
@@ -251,6 +278,19 @@ export function WritingFlow(props: {
                   disabled={!canSend()}
                   onPress={() => void submit(false)}
                 />
+                <If when={question.essay}>
+                  <If when={text() !== "" && text() === kept()}>
+                    <Muted>{m().draftKept}</Muted>
+                  </If>
+                  <Quiet
+                    label={m().setEssayAside}
+                    disabled={busy()}
+                    onPress={() => {
+                      clearTimeout(keeping);
+                      void keep(text(), true);
+                    }}
+                  />
+                </If>
               </Card>
             }
           >
