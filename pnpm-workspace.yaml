@@ -10,6 +10,7 @@ allowBuilds:
   nx: true
   workerd: true
   '@biomejs/biome': true
+  onnxruntime-node: false
 minimumReleaseAgeExclude:
   - '@cloudflare/build-output-utils@0.9.6'
   - '@cloudflare/config@0.29.0'

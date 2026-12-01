@@ -4,7 +4,8 @@
 // errors whether it keeps them (stt-verbatim). Synthetic voices test the route; recordings of learners remain.
 // With --language zh-CN it makes the same set in Chinese from errors-zh.ts, said by Chinese voices.
 // With --sounds it makes E4.6's set for `calibrate --speech pronunciation:<language>` instead: each word of sounds.ts
-// read right and with one sound changed through SSML phonemes, by two of several voices, each labeled by how it was made.
+// read right and with one sound changed through SSML phonemes by each of several voices, each labeled by how it was
+// made, of which it keeps those sound-check.ts confirms, and the checks in sound-checks.json.
 //
 //   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN]
 //
@@ -17,6 +18,8 @@ import { parseArgs } from "node:util";
 
 import { errorSentences } from "./errors.ts";
 import { zhErrorSentences } from "./errors-zh.ts";
+import { phonemeHearer } from "./phonemes.ts";
+import { checkSounds, type SoundTake, samplesOf } from "./sound-check.ts";
 import { SOUND_CHANGES } from "./sounds.ts";
 
 /** VOICES are the voices the sentences are said in, in turn: American, British, Australian and Indian English. */
@@ -103,26 +106,32 @@ const say = (id: string, text: string, n: number) => {
 };
 
 if (values.sounds) {
-  // Each word read right and changed, each by two voices, so that every voice reads both kinds.
-  for (const [i, s] of SOUND_CHANGES.entries()) {
-    const takes: readonly (readonly [string, boolean])[] = [
-      [s.right, true],
-      [s.changed, false],
-      [s.right, true],
-      [s.changed, false],
-    ];
-    for (const [k, [ipa, label]] of takes.entries()) {
-      const [lang, voice] = SOUND_VOICES[(i + k + (k >= 2 ? 1 : 0)) % SOUND_VOICES.length]!;
-      const phoneme = `<phoneme alphabet="ipa" ph="${xml(ipa)}">${xml(s.word)}</phoneme>`;
-      // A voice of another language speaks the word as English.
-      const inner = lang.startsWith("en") ? phoneme : `<lang xml:lang="en-US">${phoneme}</lang>`;
-      const id = `sound-${s.word}-${label ? "right" : "changed"}-${k < 2 ? 1 : 2}`;
-      const file = await speak(id, lang, voice, inner);
-      lines.push(JSON.stringify({ id, audio: file, said: s.word, reference: s.word, label, source: "synthetic" }));
+  // Each word read right and changed by every voice, so that each changed clip has the same voice's word read right
+  // beside it, against which sound-check.ts tells whether the voice made the change.
+  const takes: SoundTake[] = [];
+  for (const s of SOUND_CHANGES) {
+    for (const [v, [lang, voice]] of SOUND_VOICES.entries()) {
+      for (const [ipa, label] of [
+        [s.right, true],
+        [s.changed, false],
+      ] as const) {
+        const phoneme = `<phoneme alphabet="ipa" ph="${xml(ipa)}">${xml(s.word)}</phoneme>`;
+        // A voice of another language speaks the word as English.
+        const inner = lang.startsWith("en") ? phoneme : `<lang xml:lang="en-US">${phoneme}</lang>`;
+        const id = `sound-${s.word}-${label ? "right" : "changed"}-v${v}`;
+        const file = await speak(id, lang, voice, inner);
+        const samples = samplesOf(readFileSync(join(values.out, file)));
+        takes.push({ id, change: s, label, twin: `sound-${s.word}-right-v${v}`, samples });
+        lines.push(JSON.stringify({ id, audio: file, said: s.word, reference: s.word, label, source: "synthetic" }));
+      }
     }
   }
-  writeFileSync(join(values.out, "sounds.jsonl"), `${lines.join("\n")}\n`);
-  console.log(`${lines.length} clips in ${values.out}`);
+  const checks = await checkSounds(takes, await phonemeHearer());
+  writeFileSync(join(values.out, "sound-checks.json"), `${JSON.stringify(checks, null, 1)}\n`);
+  const kept = lines.filter((_, i) => checks[i]!.kept);
+  writeFileSync(join(values.out, "sounds.jsonl"), `${kept.join("\n")}\n`);
+  const changed = takes.filter((t, i) => !t.label && checks[i]!.kept).length;
+  console.log(`${kept.length} of ${lines.length} clips kept in ${values.out}: ${kept.length - changed} read right, ${changed} changed`);
   process.exit(0);
 }
 
