@@ -2422,6 +2422,21 @@ export const notDrawn: readonly string[] = [
   "艺",
   "览",
   "族",
+  "传统",
+  "艺术",
+  "京剧",
+  "博物馆",
+  "展览",
+  "民族",
+  "风俗",
+  "古老",
+  "电视剧",
+  "话剧",
+  "发展",
+  "游览",
+  "古诗",
+  "传说",
+  "古人",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
