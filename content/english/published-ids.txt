@@ -1190,6 +1190,11 @@ topic quoting-and-paraphrasing choosing-a-paraphrase quotation-paraphrase-or-pla
 topic reading-a-founding-document the-plain-meaning what-the-passage-does
 topic reading-a-letter who-wrote-it-to-whom-and-when why-it-was-written
 topic reading-a-news-article the-five-ws-in-a-lead why-the-facts-come-in-that-order
+topic reading-a-passage-fluently-grade-1 reading-at-pace
+topic reading-a-passage-fluently-grade-2 reading-at-pace
+topic reading-a-passage-fluently-grade-3 reading-at-pace
+topic reading-a-passage-fluently-grade-4 reading-at-pace
+topic reading-a-passage-fluently-grade-5 reading-at-pace
 topic reading-a-research-paper the-parts-of-a-paper where-to-look
 topic reading-a-scene-of-shakespeare the-line-in-plain-english who-is-the-speech-for
 topic reading-a-table comparing-values finding-a-value

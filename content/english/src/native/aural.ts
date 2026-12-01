@@ -103,19 +103,23 @@ const FEW_STRETCHES = 30;
  * stretchesOf are runs of consecutive sentences of a passage within STRETCH_WORDS, each starting a new run; when they
  * overlap, a run starts at every sentence and ends at every sentence that keeps it within STRETCH_WORDS.
  */
-function stretchesOf(sentences: readonly string[], overlap = false): readonly string[] {
+function stretchesOf(
+  sentences: readonly string[],
+  overlap = false,
+  words: readonly [least: number, most: number] = STRETCH_WORDS,
+): readonly string[] {
   const out: string[] = [];
   for (let i = 0; i < sentences.length; ) {
     const run: string[] = [];
     let n = 0;
     let j = i;
-    while (j < sentences.length && readable(sentences[j]!) && n + spokenWords(sentences[j]!).length <= STRETCH_WORDS[1]) {
+    while (j < sentences.length && readable(sentences[j]!) && n + spokenWords(sentences[j]!).length <= words[1]) {
       n += spokenWords(sentences[j]!).length;
       run.push(sentences[j]!);
       j++;
-      if (overlap && j < sentences.length && n >= STRETCH_WORDS[0] && run.length > 1) out.push(run.join(" "));
+      if (overlap && j < sentences.length && n >= words[0] && run.length > 1) out.push(run.join(" "));
     }
-    if (n >= STRETCH_WORDS[0] && run.length > 1 && !(overlap && out.at(-1) === run.join(" "))) out.push(run.join(" "));
+    if (n >= words[0] && run.length > 1 && !(overlap && out.at(-1) === run.join(" "))) out.push(run.join(" "));
     i = overlap ? i + 1 : Math.max(j, i + 1);
   }
   return out;
@@ -387,6 +391,88 @@ function readingAloudTopic(
   };
 }
 
+/**
+ * FLUENCY_PACE is the pace, in words read correctly per minute, that the timed reading of each grade from 1 to 5 needs
+ * (*starting*): near the 25th percentile of the spring norms of oral reading fluency, so that a reader on course passes.
+ */
+const FLUENCY_PACE: Readonly<Record<string, number>> = {
+  "grade-1": 40,
+  "grade-2": 70,
+  "grade-3": 90,
+  "grade-4": 105,
+  "grade-5": 120,
+};
+
+/** FLUENCY_SECONDS is how long a reader at a grade's pace takes over a timed passage, which sets its length. */
+const FLUENCY_SECONDS = 20;
+
+/** MIN_TIMED is the fewest timed passages a grade's reading units give. */
+const MIN_TIMED = 12;
+
+/**
+ * fluencyTopic is the timed reading of a grade from 1 to 5: a passage of its reading units read aloud at the grade's
+ * pace, with every word heard in order (CCSS RF.1.4 to RF.5.4).
+ */
+function fluencyTopic(grade: string, readingUnits: readonly ReadingUnitDef[], prerequisite: string, band: Band): TopicDef {
+  const pace = FLUENCY_PACE[grade] ?? 0;
+  const most = Math.round((pace * FLUENCY_SECONDS) / 60);
+  const range = [Math.round(most * 0.6), most] as const;
+  const all = readingUnits.flatMap((u) => u.passages.map((p) => sentencesOf(spokenOf(p.body))));
+  const apart = [...new Set(all.flatMap((p) => stretchesOf(p, false, range)))];
+  const timed = apart.length >= MIN_TIMED ? apart : [...new Set(all.flatMap((p) => stretchesOf(p, true, range)))];
+  if (timed.length < MIN_TIMED) throw new Error(`${grade}: ${timed.length} timed passages, fewer than ${MIN_TIMED}`);
+  const n = grade.replace(/^grade-/u, "");
+  const generator: Generator = (rng) => {
+    const text = rng.cycle(timed)!;
+    const problem = readProblem(
+      t(
+        `Read the passage aloud, smoothly and at a speaking pace: at least ${pace} words a minute, with every word read.`,
+        `流畅地、用说话的语速大声朗读这段文字：每分钟至少 ${pace} 个词，每个词都要读到。`,
+      ),
+      text,
+      band,
+      true,
+    );
+    const answer = problem.answer as { checker: string; expected: Record<string, unknown>; input: Record<string, unknown> };
+    return {
+      ...problem,
+      answer: {
+        ...answer,
+        expected: { ...answer.expected, minWordsPerMinute: pace },
+        input: { ...answer.input, maxSeconds: 30 },
+      },
+    } as unknown as Problem;
+  };
+  return {
+    id: `reading-a-passage-fluently-${grade}`,
+    title: t(`Reading Fluently, Grade ${n}`, `流利朗读：${n} 年级`),
+    summary: t(
+      `Read a passage of grade ${n} aloud, every word right, at ${pace} words a minute or faster.`,
+      `大声朗读一段 ${n} 年级的文字，每个词都读对，每分钟 ${pace} 个词或更快。`,
+    ),
+    intro: t(
+      `Amara reads her favorite part of a story to Grandpa Wei. She does not stop at each word; she reads in phrases, the way she talks, and Grandpa Wei can follow every sentence.\n\nReading **fluently** means reading the words right, at a speaking pace, with your voice showing where each sentence ends. In grade ${n}, a fluent reader reads about ${pace} words a minute or more. Here you read a short passage aloud, and the speech service counts the words you read right and how fast.`,
+      `阿玛拉给魏爷爷读故事里她最喜欢的一段。她不是一个词一个词地停，而是像说话一样按意群读，魏爷爷每句话都听得明白。\n\n**流利**地朗读，就是把词读对，用说话的语速读，并用语气表现出每句话在哪里结束。${n} 年级流利的读者每分钟大约读 ${pace} 个词或更多。在这里你大声朗读一小段文字，语音服务会数出你读对了多少词、读得多快。`,
+    ),
+    prerequisites: [prerequisite],
+    encompasses: [],
+    xp: 10,
+    strand: "speaking",
+    spoken: LANGUAGE,
+    knowledgePoints: [
+      point(
+        "reading-at-pace",
+        t("Reading a Passage at Pace", "按语速朗读一段文字"),
+        t(
+          `Look over the passage first, so that no word surprises you. Then read it in phrases, as you would tell it: *The fox ran / across the field / and hid / behind the old barn.* Pause briefly at each end mark and keep going.\n\nYou pass when every word is read, in order, at ${pace} words a minute or faster.\n\n> **Watch out.** Rushing makes you skip small words such as *a*, *the* and *of*, and a skipped word counts as missed; read steadily rather than as fast as you can.`,
+          `先把这段文字看一遍，读的时候就不会被哪个词卡住。然后像讲述一样按意群读：*The fox ran / across the field / and hid / behind the old barn.* 在句末标点处稍停，再接着读。\n\n每个词都按顺序读到，并且每分钟达到 ${pace} 个词或更快，就算通过。\n\n> **注意。** 读得太急会漏掉 *a*、*the*、*of* 这样的小词，漏读的词算作没读到；要稳稳地读，不要拼命求快。`,
+        ),
+        generator,
+      ),
+    ],
+  };
+}
+
 /** prerequisiteOf is what a unit's listening follows: the last topic of its reading module, or of its first module. */
 function prerequisiteOf(unit: UnitDef): readonly string[] {
   const reading = unit.modules.find((m) => m.title.en === "Reading") ?? unit.modules[0];
@@ -405,12 +491,14 @@ export function withAural(pack: Pack, grade: string, readingUnits: readonly Read
   const byId = new Map(withRecordings(readingUnits).map((u) => [u.id, u]));
   const topics: TopicDef[] = [];
   const seen = new Set<string>();
+  const read: ReadingUnitDef[] = [];
   const courses = pack.courses.map(
     (course): CourseDef => ({
       ...course,
       units: course.units.map((unit) => {
         const reading = byId.get(unit.reading?.[0] ?? "");
         if (!reading) return unit;
+        read.push(reading);
         const s = slug(unit.title.en);
         if (seen.has(s)) throw new Error(`${grade}: two units are named ${s}`);
         seen.add(s);
@@ -429,5 +517,20 @@ export function withAural(pack: Pack, grade: string, readingUnits: readonly Read
       }),
     }),
   );
-  return { ...pack, topics: [...pack.topics, ...topics], courses };
+  if (!aloud || FLUENCY_PACE[grade] === undefined) return { ...pack, topics: [...pack.topics, ...topics], courses };
+  // The timed reading closes the grade, after the reading aloud of its last unit.
+  const lastAloud = topics.filter((topic) => topic.id.startsWith(`${grade}-reading-aloud-`)).at(-1);
+  if (!lastAloud) throw new Error(`${grade}: no reading aloud to time`);
+  const fluency = fluencyTopic(grade, read, lastAloud.id, band);
+  const timed = courses.map(
+    (course): CourseDef => ({
+      ...course,
+      units: course.units.map((unit) =>
+        unit.modules.some((m) => m.topics.includes(lastAloud.id))
+          ? { ...unit, modules: [...unit.modules, { title: t("Reading Fluently", "流利朗读"), topics: [fluency.id] }] }
+          : unit,
+      ),
+    }),
+  );
+  return { ...pack, topics: [...pack.topics, ...topics, fluency], courses: timed };
 }
