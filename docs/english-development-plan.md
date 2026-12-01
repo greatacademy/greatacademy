@@ -367,6 +367,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** The audit counts passages and prompts per knowledge point and finds none below twenty and no prompt shared.
 
+**Built.** On 1 December 2026 every one of the 529 reading knowledge points draws on at least twenty passages and every one of the 239 judged knowledge points on at least twenty tasks and none shares a prompt with another. `content/english/src/pools.test.ts` generates 200 problems for each such knowledge point and fails when a pool falls below twenty or two knowledge points share a prompt.
+
 ### E10.7 Pictures That Help Understanding (L)
 
 **Found.** English has 22 pictures: 10 covers of its 163 reading units, 11 conversation scenes and the cast. No concrete word of phonics, grades 1 to 3 or Pre-A1 and A1 is illustrated, though a child or a beginner alone has no one to show what a word names.
