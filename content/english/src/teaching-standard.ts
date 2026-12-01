@@ -61,6 +61,7 @@ export const taughtTopics: readonly string[] = [
   "soft-c-and-g",
   "reading-two-syllable-words",
   "reading-r-controlled-vowels",
+  "reading-multisyllable-words",
   "spelling-r-controlled-vowels",
   "reading-more-vowel-teams",
   "spelling-more-vowel-teams",

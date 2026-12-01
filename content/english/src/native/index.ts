@@ -36,6 +36,7 @@ import { grade12 } from "./grade-12/index.ts";
 import { conversations35 } from "./grades-3-5/conversations.ts";
 import { grammarTopics35 } from "./grades-3-5/grammar.ts";
 import { lexicon35 } from "./grades-3-5/lexicon.ts";
+import { multisyllableTopics } from "./grades-3-5/multisyllable.ts";
 import { ourSolarSystem } from "./grades-3-5/reading.ts";
 import { vocabulary35, wordTopics35 } from "./grades-3-5/words.ts";
 import { writingTopics35 } from "./grades-3-5/writing.ts";
@@ -68,7 +69,7 @@ import { phonics } from "./phonics/index.ts";
 
 /** grades35 is the content of grades 3 to 5 that the courses of those grades share, with passages of 140 to 260 words. */
 const grades35: Pack = {
-  topics: [...wordTopics35, ...grammarTopics35, ...writingTopics35],
+  topics: [...wordTopics35, ...grammarTopics35, ...writingTopics35, ...multisyllableTopics],
   courses: [],
   reading: [ourSolarSystem],
   conversations: conversations35,

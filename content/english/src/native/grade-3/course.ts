@@ -30,7 +30,14 @@ const units: readonly UnitDef[] = [
   unit(
     t("Stories and Fables", "故事与寓言"),
     {
-      words: ["context-clues", "words-for-character-traits", "words-of-folk-tales", "words-for-feelings", "synonyms-and-antonyms"],
+      words: [
+        "reading-multisyllable-words",
+        "context-clues",
+        "words-for-character-traits",
+        "words-of-folk-tales",
+        "words-for-feelings",
+        "synonyms-and-antonyms",
+      ],
       grammar: [
         "nouns-and-pronouns",
         "subjects-and-predicates",

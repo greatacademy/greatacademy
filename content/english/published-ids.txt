@@ -1205,6 +1205,7 @@ topic reading-graphs-in-science reading-a-trend which-graph-fits
 topic reading-historical-maps parts-of-a-map which-kind-of-map
 topic reading-inverted-sentences agreeing-in-an-inverted-sentence finding-the-subject putting-the-line-in-plain-order
 topic reading-more-vowel-teams the-picture-for-a-word-with-a-vowel-team the-word-for-a-picture-with-a-vowel-team
+topic reading-multisyllable-words breaking-a-word-into-syllables open-and-closed-syllables reading-a-word-by-its-parts
 topic reading-personal-essays story-scene-and-meaning writing-the-reflection
 topic reading-r-controlled-vowels the-picture-for-an-r-controlled-word the-word-for-an-r-controlled-picture
 topic reading-requests-for-proposals checking-the-plan the-parts-of-a-request
