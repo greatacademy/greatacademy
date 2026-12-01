@@ -46,6 +46,18 @@ const theme = topic("reading", {
       The new boy speaks no English. Mia learns a few words of his language each day, and soon they are best friends.|Reaching out across differences can build friendship.|Mia learns words of another language.|It is hard to learn a new language.
       Ben breaks his leg before the big game. He spends the season helping the coach, and learns more about the game than ever.|A setback can open a new way to grow.|Ben breaks his leg and helps the coach.|Sports are too dangerous to play.
       Two villages fight over a well for years. When drought comes, they share the water, and both survive.|Working together is stronger than fighting.|Two villages share a well during a drought.|Wells often run dry in a drought.
+      Kenji is chosen captain but the team ignores him. Instead of shouting, he listens to each player, and by the end they follow him.|A true leader listens before giving orders.|Kenji is chosen as team captain.|Captains should shout to be heard.
+      Ana breaks her mother's vase and hides the pieces. That night she cannot sleep, so she tells the truth and feels lighter.|Telling the truth frees us from guilt.|Ana breaks a vase and hides it.|Vases are easy to break.
+      Omar's best friend moves away. At first he stays inside, but then he joins the chess club and makes new friends.|Change can open the door to new friendships.|Omar's best friend moves away.|Chess clubs meet after school.
+      Lucy is afraid of the deep end. Every day she swims one more meter, and by summer's end she dives in.|Small, steady steps can conquer fear.|Lucy swims a little more each day.|Deep water is always dangerous.
+      A rich boy laughs at a poor girl's lunch. When he forgets his own, she shares hers without a word.|Kindness can answer cruelty.|A girl shares her lunch with a boy.|Rich children always have lunch.
+      Felix fails his first baking contest. He studies what went wrong, practices for months, and wins the next year.|Failure can teach us how to succeed.|Felix enters baking contests.|Baking contests are hard to win.
+      Grandma loses her sight. Instead of giving up her garden, she learns each plant by its smell and touch.|People can adapt and keep doing what they love.|Grandma's garden has many plants.|Old people should stop gardening.
+      Two brothers both want the last ticket to the concert. The older one gives it to the younger, who has never been.|Generosity can matter more than getting what we want.|Two brothers want one ticket.|Concert tickets are expensive.
+      Maya is told girls cannot fix engines. She reads every manual in the library and fixes the town's broken pump.|Determination can prove others wrong.|Maya fixes a pump.|Engines need manuals.
+      Leo blames his friend for a broken window. Later he admits he threw the ball and apologizes.|Taking responsibility repairs trust.|A window is broken.|Friends should never play ball.
+      A shy girl hears a classmate being bullied. Her voice shakes, but she tells the bully to stop, and others join her.|One brave voice can give others courage.|A girl speaks to a bully.|Bullies are always bigger.
+      Sam's family has little money for the holidays. They make gifts by hand and laugh more than any other year.|Love and time matter more than money.|Sam's family makes gifts.|Holidays cost a lot of money.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Find what the character does in *${shown.slice(0, 40)}…*, then say what it teaches about life without using any names.`,
@@ -73,6 +85,18 @@ const theme = topic("reading", {
       The speaker counts the stars, gives up, and lies back laughing. *Some things,* he says, *are meant to be enjoyed, not counted.*|Some wonders are better enjoyed than measured.|There are many stars in the sky.|Counting is a useful skill.
       An empty swing moves in the wind. The speaker remembers the friend who moved away and smiles.|Memories keep the people we love close to us.|A swing moves in the wind.|Swings are fun to play on.
       The speaker watches a river cut through rock. *Not by force,* she writes, *but by never stopping.*|Patience and steady effort can overcome great obstacles.|A river runs through rock.|Rivers are strong and dangerous.
+      The speaker finds her baby shoes in a box. *How small I was,* she thinks, *and how far these feet have carried me.*|We grow and change more than we notice.|The speaker finds baby shoes.|Baby shoes are very small.
+      A soldier comes home to a quiet field. *The birds sing,* he says, *as if nothing ever happened here.*|Nature goes on and heals after human pain.|Birds sing in a field.|Soldiers like to listen to birds.
+      The speaker watches ants carry crumbs many times their size. *No one told them it was impossible,* she smiles.|Believing in ourselves lets us do hard things.|Ants carry crumbs.|Ants are very small insects.
+      A boy holds his newborn sister for the first time. *I promise,* he whispers, *you will never be alone.*|Love brings a sense of duty to protect others.|A boy holds his baby sister.|Babies sleep a lot.
+      The speaker sees an old wall covered in ivy. *Even the hardest stone,* she writes, *can learn to hold something green.*|Even harsh things can soften with time.|Ivy grows on a wall.|Stone walls are hard.
+      A girl watches the last train leave her village. *My grandmother rode the first one,* she thinks, *and now no one rides at all.*|Places and ways of life change across generations.|A train leaves a village.|Trains are a fast way to travel.
+      The speaker lights a candle in a storm. *It is small,* he says, *but it is enough to see by.*|A little hope can carry us through dark times.|The speaker lights a candle.|Storms can knock out the power.
+      An old fisherman mends his net each night. *Every hole,* he says, *is a story of a fish that got away.*|Our losses become part of the story of our lives.|A fisherman mends his net.|Fishing nets get holes.
+      The speaker climbs a hill and looks back at her town. *From here,* she writes, *all our quarrels look so small.*|Stepping back helps us see what really matters.|The speaker climbs a hill.|Towns look small from hills.
+      A child plants a tree for her grandfather who has died. *He will not see it grow,* she says, *but it will grow because of him.*|The people we lose live on in what they leave us.|A child plants a tree.|Trees take years to grow.
+      The speaker hears rain on the roof after a long, dry summer. *Every drop,* he says, *is a thank-you.*|Gratitude grows when we have waited for something.|Rain falls on a roof.|Summers can be long and dry.
+      A boy's kite string breaks, and he watches it fly away. *Go on,* he laughs, *see the world for me.*|Letting go can be a kind of freedom.|A kite flies away.|Kite strings can break.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Find what the speaker says in *${shown.slice(0, 40)}…*: the large idea behind it is the theme.`,
@@ -100,6 +124,15 @@ const figureLines = rows(`
   I have told you a million times!|hyperbole|metaphor|personification
   My backpack weighs a ton.|hyperbole|metaphor|simile
   I was so hungry I could eat a horse.|hyperbole|simile|personification
+  The baby's cheeks were as red as apples.|simile|metaphor|hyperbole
+  He ran like the wind to catch the bus.|simile|personification|metaphor
+  The snow fell like feathers from a torn pillow.|simile|metaphor|hyperbole
+  My little brother is a tornado in the kitchen.|metaphor|simile|personification
+  The library was a treasure chest of stories.|metaphor|simile|hyperbole
+  The sun smiled down on the picnic.|personification|simile|hyperbole
+  The leaves danced across the playground.|personification|metaphor|simile
+  This bag weighs a million pounds!|hyperbole|simile|personification
+  We waited in line forever.|hyperbole|metaphor|personification
 `);
 
 const figurative = topic("reading", {
@@ -132,6 +165,18 @@ const figurative = topic("reading", {
       The wind whispered through the pines as we fell asleep.|The wind made a soft, gentle sound.|The wind spoke secret words to us.|The wind roared and broke the trees.
       She was as busy as a bee all week, planning the party.|She was very busy and hard-working.|She was buzzing and flying around.|She was lazy and slow.
       My backpack weighs a ton after the library visit.|My backpack is very heavy.|My backpack weighs exactly a ton.|My backpack is empty and light.
+      When the lights went out, the hallway was as black as ink, and I could not see my hand.|The hallway was completely dark.|The hallway was painted with ink.|The hallway was bright and sunny.
+      After the long hike, my legs were made of jelly, and I sat down on the trail.|My legs were weak and wobbly.|My legs were sweet and soft to eat.|My legs were strong and ready to run.
+      The news spread like wildfire through the school, and by lunch everyone knew.|The news spread very quickly.|The news set the school on fire.|The news spread slowly and quietly.
+      My little sister is a chatterbox; she talks from breakfast to bedtime.|My sister talks a lot.|My sister is a box that makes noise.|My sister hardly ever speaks.
+      The thunder grumbled angrily across the valley before the rain came.|The thunder made a low, rumbling sound.|The thunder was mad at someone.|The thunder was soft and pleasant.
+      I have a mountain of homework to finish tonight before bed.|I have a very large amount of homework.|My homework is shaped like a mountain.|I have only a little homework.
+      The kitten's fur was as soft as a cloud when I picked it up.|The kitten's fur was very soft.|The kitten's fur was made of clouds.|The kitten's fur was rough and dirty.
+      When Dad saw the broken window, he was a volcano about to erupt.|Dad was very angry and about to shout.|Dad was hot and full of lava.|Dad was calm and happy.
+      The flowers nodded their heads in the morning breeze.|The flowers moved gently in the wind.|The flowers agreed with someone.|The flowers were cut down.
+      This suitcase is so heavy that it must be full of bricks.|The suitcase is very heavy.|The suitcase really holds bricks.|The suitcase is empty.
+      After the test, my brain was mush; I could not think of one more word.|I was very tired and could not think clearly.|My brain had turned to soft food.|I was full of fresh ideas.
+      The rain drummed on the roof all night, keeping me awake.|The rain made a loud, steady sound on the roof.|Someone was playing a drum on the roof.|The rain was silent.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Read the whole sentence, *${shown}*: the details around the figure point to this meaning.`,
@@ -196,6 +241,18 @@ const narrator = topic("reading", {
       I hid behind the tree while the stranger knocked on our neighbor's door.|What the stranger wanted.|That the stranger knocked on the door.|That the narrator hid behind a tree.
       Grandma read the letter and quickly folded it into her apron pocket.|What the letter said.|That Grandma read a letter.|That Grandma folded the letter into her pocket.
       In the final minute, our goalkeeper dropped to the ground and covered his face.|How the goalkeeper felt inside.|That the goalkeeper dropped to the ground.|That the goalkeeper covered his face.
+      The coach read the list, looked at me for a long moment, and then called another name.|Why the coach chose another player.|That the coach read a list.|That the coach called another name.
+      My sister came home, slammed her door and turned her music up loud.|What upset the sister.|That the sister slammed her door.|That the sister turned up her music.
+      The old man on the bench fed the pigeons every morning at seven.|Why the old man fed the pigeons.|That the old man fed pigeons.|That he came every morning at seven.
+      Mom hung up the phone and stared out the window for a long time.|Who Mom had been talking to.|That Mom hung up the phone.|That Mom stared out the window.
+      The new boy kept a small photograph in his pocket and looked at it during lunch.|Who was in the photograph.|That the new boy had a photograph.|That he looked at it during lunch.
+      Our neighbor packed boxes into his car late at night and drove away.|Where the neighbor was going.|That the neighbor packed boxes.|That he drove away at night.
+      The shopkeeper smiled at me but counted my coins twice.|Whether the shopkeeper trusted the narrator.|That the shopkeeper smiled.|That the shopkeeper counted the coins twice.
+      My uncle opened the old trunk, took out a medal and closed the lid again.|What the medal meant to the uncle.|That the uncle opened a trunk.|That he took out a medal.
+      The girl at the next table wrote something, crossed it out and tore up the page.|What the girl had written.|That the girl wrote something.|That she tore up the page.
+      Grandpa stopped telling the story halfway and changed the subject.|Why Grandpa stopped the story.|That Grandpa told part of a story.|That Grandpa changed the subject.
+      My friend said she was fine, but she did not touch her lunch.|Whether the friend was really fine.|That the friend said she was fine.|That she did not eat her lunch.
+      The teacher read the note from the office and left the room in a hurry.|What the note said.|That the teacher read a note.|That the teacher left in a hurry.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** The narrator of *${shown.slice(0, 40)}…* sees and hears what happens, but this happens inside someone else or somewhere else.`,
@@ -223,6 +280,18 @@ const narrator = topic("reading", {
       Told by the referee: "I made the right call; the ball was out." If the losing player told it instead:|We might feel how unfair the call seemed to her.|We would learn that the game was never played.|The story would say that there was no ball.
       Told by the tree: "The children carve their names into my bark." If a child told it instead:|We might learn the child wanted to be remembered.|We would learn that trees can write.|The story would say that no children came.
       Told by the king: "My people love me; they cheer whenever I pass." If a servant told it instead:|We might learn the people cheer because they are afraid.|We would learn that the servant is the king.|The story would say that the king never leaves the castle.
+      Told by the hare: "The tortoise only won because I took a nap." If the tortoise told it instead:|We might learn how hard he worked to keep going.|We would learn that the hare never ran.|The story would say that there was no race.
+      Told by the teacher: "Jamal never pays attention in class." If Jamal told it instead:|We might learn he cannot see the board from his seat.|We would learn that Jamal is the teacher.|The story would say that there was no class.
+      Told by the older sister: "My brother broke my toy on purpose." If the brother told it instead:|We might learn it fell when he tried to fix it.|We would learn that the sister broke the toy.|The story would say that there was no toy.
+      Told by the wolf: "The pigs built weak houses, so it is their fault." If the third pig told it instead:|We might feel how frightening the wolf's visit was.|We would learn that the pigs built no houses.|The story would say that the wolf was a pig.
+      Told by the bus driver: "The children are always noisy and rude." If a child told it instead:|We might learn they were excited about the school trip.|We would learn that the children drove the bus.|The story would say that there was no bus.
+      Told by the shopkeeper: "That boy stood by the candy too long; he must be a thief." If the boy told it instead:|We might learn he was counting his coins to see what he could buy.|We would learn that the shopkeeper took the candy.|The story would say that the shop sold no candy.
+      Told by the queen: "My stepdaughter is lazy and spoiled." If the stepdaughter told it instead:|We might learn how hard she works every day.|We would learn that the queen is the stepdaughter.|The story would say that there was no queen.
+      Told by the goalie: "I let the goal in because the sun was in my eyes." If the coach told it instead:|We might learn the goalie had stopped practicing.|We would learn that the coach scored the goal.|The story would say that the game had no goalie.
+      Told by Mom: "We are moving for a better job." If the youngest child told it instead:|We might feel how sad it is to leave friends behind.|We would learn that Mom stayed home.|The story would say that the family never moved.
+      Told by the old dog: "The new puppy steals my bed and my food." If the puppy told it instead:|We might learn the puppy only wants to be close to the old dog.|We would learn that the old dog is the puppy.|The story would say that there is no bed.
+      Told by the winner: "The race was easy." If the runner in last place told it instead:|We might learn how much courage it took just to finish.|We would learn that the winner came last.|The story would say that nobody ran.
+      Told by the landlord: "The family is late with the rent again." If the father told it instead:|We might learn he lost his job and is working nights to pay.|We would learn that the landlord pays the rent.|The story would say that the family owns the house.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** In *${shown.slice(0, 40)}…*, the other character knows things the narrator does not, so the same events feel different.`,
@@ -266,6 +335,18 @@ const media = topic("reading", {
       Words: Spring came to the valley. Film: the scene changes from grey snow to bright green fields as birds begin to sing.|It makes the change of season feel joyful and alive.|It tells us that spring came.|It makes spring feel cold and gloomy.
       Words: The two friends said goodbye at the station. Graphic novel: the last panel is wordless, showing only their two hands letting go.|The silence makes the parting feel sad and important.|It tells us the friends said goodbye.|It shows that the friends are angry.
       Words: The mouse tricked the lion. Picture book: the lion's face is drawn huge, with a tiny, grinning mouse on his nose.|It makes the trick feel funny by showing how small the mouse is.|It tells us the mouse tricked the lion.|It makes the lion look kind and gentle.
+      Words: The giant woke up. Picture book: the giant's eye fills a whole page, and the tiny boy is reflected in it.|It shows how huge the giant is and how small the boy feels.|It tells us the giant woke up.|It shows that the giant is small.
+      Words: The ghost spoke. Audiobook: the reader's voice becomes a thin, shaky whisper with an echo.|It makes the ghost sound eerie and far away.|It tells us the ghost spoke.|It makes the ghost sound cheerful and loud.
+      Words: The car raced through the city. Film: quick cuts from street to street, with the engine roaring louder each time.|It makes the chase feel fast and exciting.|It tells us a car raced through the city.|It makes the chase feel calm and slow.
+      Words: The family sat down to dinner after the war. Graphic novel: a wide panel shows one empty chair at the table.|It shows that someone did not come home, without saying it.|It tells us the family ate dinner.|It shows that the family was complete.
+      Words: The princess sang. Film: the camera circles her slowly as the music swells.|It makes the moment feel grand and magical.|It tells us the princess sang.|It makes the moment feel rushed and noisy.
+      Words: The boy was nervous before his speech. Graphic novel: sweat drops and shaky lines are drawn around him.|It shows how nervous he feels inside.|It tells us the boy gave a speech.|It shows that the boy was relaxed.
+      Words: The old clock struck midnight. Audiobook: twelve slow, deep chimes play before the reader goes on.|It builds suspense and makes the moment feel important.|It tells us the clock struck midnight.|It makes the moment feel unimportant.
+      Words: The bird flew free. Film: the camera follows the bird high over the hills as the music lifts.|It makes the freedom feel joyful and wide open.|It tells us the bird flew.|It makes the bird feel trapped.
+      Words: The town slept. Picture book: soft blue colors, glowing windows and a big round moon.|It makes the town feel peaceful and safe.|It tells us the town slept.|It makes the town feel dangerous.
+      Words: The twins argued. Graphic novel: their speech bubbles grow bigger and spikier as they shout.|It shows the argument getting louder and angrier.|It tells us the twins argued.|It shows the twins agreeing quietly.
+      Words: The dragon flew over the castle. Film: the screen goes dark as its shadow passes, and everyone looks up.|It shows how huge and frightening the dragon is.|It tells us a dragon flew over.|It makes the dragon seem tiny.
+      Words: Grandpa told a funny story. Audiobook: the reader laughs between the lines and changes voices for each person.|It makes the story feel warm, lively and funny.|It tells us Grandpa told a story.|It makes the story sound serious and sad.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Read only the words of *${shown.split(". ")[0]}.*: they do not give you this.`,
@@ -294,6 +375,18 @@ const media = topic("reading", {
       The camera slowly zooms in on the key in the boy's hand.|motion
       The scene speeds up as the horses race toward the cliff.|motion
       The camera rises high above the city, showing how tiny the car is.|motion
+      The giant's eye fills a whole page.|a picture
+      The happy ending is drawn in bright yellow and orange.|a picture
+      A tiny mouse is drawn sitting on the lion's nose.|a picture
+      The ghost's voice is read with a thin echo.|sound
+      Twelve slow chimes play before the next line.|sound
+      Thunder rumbles under the reader's voice as the storm begins.|sound
+      Quick cuts jump from street to street during the chase.|motion
+      The camera circles the dancer slowly.|motion
+      The scene slows down as the glass falls to the floor.|motion
+      The camera follows the bird high over the hills.|motion
+      A wide panel shows one empty chair at the table.|a picture
+      The music stops just as the door creaks open.|sound
       `,
       {
         "a picture": L(

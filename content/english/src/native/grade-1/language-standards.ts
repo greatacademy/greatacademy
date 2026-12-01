@@ -445,6 +445,13 @@ const sentenceClues = topic("vocabulary", {
       Grandpa Wei **chuckled** at the funny joke.|laughed softly|shouted|cried
       The box was **enormous**; it was bigger than our car.|very big|very small|very light
       The kitten was **timid** and hid when people came.|shy|brave|noisy
+      The puppy was **soaked** after running in the rain.|very wet|very dry|very small
+      The cave was **gloomy**, with hardly any light.|dark|sunny|noisy
+      Sam **dashed** to the bus so he would not miss it.|ran fast|walked slowly|sat down
+      The old bridge was **fragile**, so only one person crossed at a time.|easy to break|very strong|very new
+      The bread was **stale** and hard to chew.|old and dry|warm and fresh|sweet
+      Kim **whispered** so the baby would not wake up.|spoke very quietly|shouted|sang loudly
+      The mountain was **gigantic**; we could see it from far away.|very big|very small|very flat
       `,
       (right, shown) => [
         `It means **${right}**.\n\n**Check.** Put *${right}* in place of the word in bold: *${shown.replace(/\*\*[^*]+\*\*/u, right)}* The sentence still makes sense.`,

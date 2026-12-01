@@ -49,6 +49,11 @@ const centralMessage = topic("reading", {
       A boy cried "Wolf!" for fun. When a wolf really came, no one believed him.|If you tell lies, people stop believing you.|A wolf came.|Wolves howl at night.
       Pam wanted to win the game, so she cheated. Her friends would not play with her again.|Play fair if you want friends to play with you.|Pam played a game.|Games have rules.
       Grandpa Wei planted a tiny tree. "It will take years to grow," he said, "but your children will sit in its shade."|Good work today can help others later.|Grandpa Wei had a tree.|Trees give shade.
+      Ana saw a boy fall. She helped him up. Later, when Ana dropped her books, the boy helped her.|If you help others, they will help you.|Ana saw a boy.|Books are heavy.
+      Ken did not listen when Mom said, "Wear a coat." He got very cold at the park.|Listen to good advice.|Ken went to the park.|Coats have pockets.
+      A bird built her nest bit by bit. One stick at a time, it was done.|Big jobs get done one small step at a time.|The bird had a nest.|Birds have wings.
+      Rosa wanted the biggest cake. She took it, but it was too much to eat, and she felt sick.|Do not be greedy.|Rosa had cake.|Cake is sweet.
+      Jack was afraid the new boy would not like him. He said hello, and they had fun all day.|Be brave and make new friends.|Jack met a boy.|Boys like to play.
       `,
       (right) => [
         `The message is: **${right}**\n\n**Check.** Find what the character does and how it turns out. The ending shows why that is a good or bad way to act, and that lesson is **${right.toLowerCase()}**`,
@@ -107,6 +112,11 @@ const feelingsAndSenses = topic("reading", {
       Grandpa Wei was glad to see us at the door.|glad|door|see
       The puppy was lonely in the empty house.|lonely|puppy|house
       The soup tasted salty.|salty|soup|tasted
+      The bear was angry when the bees took its honey.|angry|bear|bees
+      The grass felt wet under my feet.|wet|grass|feet
+      Mia was happy at her birthday party.|happy|party|birthday
+      The fire was hot near my hands.|hot|fire|near
+      The owl made a scary hoot in the dark.|scary|owl|dark
       `,
       (right, shown) => [
         `**${right}** tells a feeling or a sense in *${shown}*\n\n**Check.** Ask *how did it feel, look, sound, smell or taste?* The answer is **${right}**.`,
@@ -179,6 +189,11 @@ const whoTells = topic("reading", {
       I lost my tooth at lunch. I put it in a napkin.|a character in the story
       "We won!" the team shouted. They ran around the field.|someone outside the story
       We won the game! My team ran around the field.|a character in the story
+      We went to the farm and fed the goats.|a character in the story
+      Mia and her dad went to the farm and fed the goats.|someone outside the story
+      I dropped my ice cream. I was so sad!|a character in the story
+      Sam dropped his ice cream. He was so sad!|someone outside the story
+      The cat hid under the bed. It did not want a bath.|someone outside the story
       `,
       tellers,
       (right, shown, entry) => [
@@ -209,6 +224,13 @@ const whoTells = topic("reading", {
       Max and Pam made a fort. "We need a flag," said Pam.|Pam|Max|the fort
       The frog sat on a log. "This is my log," croaked the frog.|the frog|the log|the fish
       Ann saw the rain. "Where are my boots?" asked Ann.|Ann|the rain|Dad
+      Mom smiled at Zoe. "You did a great job," said Mom.|Mom|Zoe|the job
+      The fox saw the grapes. "They look sweet," said the fox.|the fox|the grapes|the tree
+      Ben and Kim sat down. Kim said, "I like your hat."|Kim|Ben|the hat
+      The teacher held up a book. "Who wants to read?" she asked.|the teacher|the book|the class
+      Grandpa Wei opened the door. "Come in out of the rain!" he called to Amara.|Grandpa Wei|Amara|the rain
+      The little pig built a house. "Now the wolf cannot get in," said the pig.|the pig|the wolf|the house
+      Leo looked at the sky. "It is going to snow," Dad told him.|Dad|Leo|the sky
       `,
       (right, shown) => [
         `**${right}** says those words.\n\n**Check.** In *${shown}*, find *said*, *asked*, *cried* or the like next to the last quotation marks: the name beside it is **${right}**.`,
@@ -262,6 +284,13 @@ const twoCharacters = topic("reading", {
       Story 1: Zoe won a race at school. Story 2: A turtle won a race in the woods.|Both won a race.|Both were at school.|Both were turtles.
       Story 1: Ben missed the bus and walked. Story 2: Lily missed the train and took a taxi.|Both missed a ride.|Both walked.|Both took a taxi.
       Story 1: A dog dug up a bone. Story 2: A girl dug up a carrot.|Both dug something up.|Both found a bone.|Both were girls.
+      Story 1: A bear woke up hungry and found berries. Story 2: A fox woke up hungry and found a fish.|Both woke up hungry.|Both found berries.|Both were foxes.
+      Story 1: Leo lost his hat at the park. Story 2: Zoe lost her shoe at the beach.|Both lost something.|Both lost a hat.|Both were at the beach.
+      Story 1: A girl planted a seed and it grew tall. Story 2: A boy planted a bean and it grew tall.|Both planted something that grew.|Both planted a bean.|Both were boys.
+      Story 1: Sam was scared of the dark, then got a night light. Story 2: Amara was scared of dogs, then met a kind puppy.|Both stopped being scared.|Both were scared of the dark.|Both got a puppy.
+      Story 1: Two friends built a fort in the snow. Story 2: Two friends built a castle in the sand.|Both built something together.|Both built a fort.|Both were in the snow.
+      Story 1: A duck could not swim at first. Story 2: A bird could not fly at first.|Both learned to do something new.|Both learned to swim.|Both were ducks.
+      Story 1: A hen found a lost egg and kept it warm. Story 2: A dog found a lost kitten and kept it warm.|Both looked after someone lost.|Both found an egg.|Both were dogs.
       `,
       (right) => [
         `**${right}**\n\n**Check.** Hold the sentence up to each story in turn: it fits Story 1, and it fits Story 2. The other sentences fit only one story, or neither.`,
@@ -312,6 +341,13 @@ const connected = topic("reading", {
       It got very **cold**. The **pond** froze. How are the cold and the frozen pond connected?|The cold made the pond freeze.|The pond made it cold.|The pond is part of the cold.
       A **car** has an **engine**, wheels and seats. How are the engine and the car connected?|The engine is part of the car.|The engine comes out of the car's egg.|The engine makes the car rain.
       Bees visit **flowers**. They make **honey** from them. How are the flowers and the honey connected?|Bees make honey from the flowers.|Honey makes flowers.|Flowers are part of a bee.
+      The sun came out. The **snowman** got smaller and smaller. How are the **sun** and the **snowman** connected?|The sun made the snowman melt.|The snowman made the sun come out.|They are not connected.
+      A tree has a trunk, branches and **leaves**. How are the **leaves** and the **tree** connected?|The leaves are part of the tree.|The leaves come before the tree.|The leaves make the tree go away.
+      A seed is planted. After some weeks, a **flower** grows. How are the **seed** and the **flower** connected?|The flower grows from the seed.|The seed grows from the flower the same day.|They are both trees.
+      The wind blew hard. The **kite** flew up high. How are the **wind** and the **kite** connected?|The wind made the kite fly.|The kite made the wind blow.|They are not connected.
+      A car has a wheel, doors and an **engine**. How are the **engine** and the **car** connected?|The engine is part of the car.|The engine comes after the car.|The engine makes the car go away.
+      First a **caterpillar** eats leaves. Then it makes a case. Later a **butterfly** comes out. How are they connected?|The caterpillar turns into the butterfly.|The butterfly turns into the caterpillar.|They are both birds.
+      Mia did not water her plant. The **plant** got dry and brown. How are the **water** and the **plant** connected?|The plant needed water to stay green.|The plant made the water go away.|They are not connected.
       `,
       (right) => [
         `**${right}**\n\n**Check.** Read the facts again, before the question: they tell that ${right.charAt(0).toLowerCase()}${right.slice(1)}`,
@@ -362,6 +398,13 @@ const contents = topic("reading", {
       Contents: Fish That Swim Fast · Fish in Cold Water · Fish Food. You want to know: Which fish live in icy seas?|Fish in Cold Water|Fish That Swim Fast|Fish Food
       Contents: Trains Long Ago · Fast Trains · Train Stations. You want to know: How fast can a train go?|Fast Trains|Trains Long Ago|Train Stations
       Contents: Ant Hills · Ant Food · Ant Jobs. You want to know: What jobs do ants do?|Ant Jobs|Ant Hills|Ant Food
+      Contents: Big Cats · What Lions Eat · Lion Cubs. You want to know: What do baby lions do?|Lion Cubs|Big Cats|What Lions Eat
+      Contents: Seeds · Roots · Flowers. You want to know: What do roots do for a plant?|Roots|Seeds|Flowers
+      Contents: Kinds of Boats · How Boats Float · Boat Jobs. You want to know: Why does a boat not sink?|How Boats Float|Kinds of Boats|Boat Jobs
+      Contents: Dog Food · Dog Games · Dog Baths. You want to know: How do you wash a dog?|Dog Baths|Dog Food|Dog Games
+      Contents: Snow · Rain · Wind. You want to know: How does snow form?|Snow|Rain|Wind
+      Contents: Bee Homes · What Bees Do · Bee Babies. You want to know: Where do bees live?|Bee Homes|What Bees Do|Bee Babies
+      Contents: Planting · Watering · Picking. You want to know: When are tomatoes ready to eat?|Picking|Planting|Watering
       `,
       (right, shown) => [
         `Read the part called **${right}**.\n\n**Check.** Find the key words of the question *${shown.split("You want to know: ")[1] ?? ""}* and match them with a heading: **${right}** is the one that names what you want to know.`,
@@ -432,6 +475,13 @@ const picturesOrWords = topic("reading", {
       Words: *Penguins cannot fly, but they swim fast.* Picture: penguins on ice. Fact: these penguins stand on ice.|the picture
       Words: *Apples grow on trees.* Picture: a tree with red apples and a ladder by it. Fact: there is a ladder by the tree.|the picture
       Words: *Apples grow on trees.* Picture: a tree with red apples and a ladder by it. Fact: apples grow on trees.|the words
+      Words: *Ducks can swim.* Picture: a white duck with an orange beak on a pond. Fact: the duck has an orange beak.|the picture
+      Words: *Ducks can swim.* Picture: a white duck with an orange beak on a pond. Fact: ducks can swim.|the words
+      Words: *Bees make honey.* Picture: a bee on a purple flower. Fact: the flower is purple.|the picture
+      Words: *Bees make honey.* Picture: a bee on a purple flower. Fact: bees make honey.|the words
+      Words: *A tractor helps on the farm.* Picture: a red tractor in a field. Fact: the tractor is red.|the picture
+      Words: *A tractor helps on the farm.* Picture: a red tractor in a field. Fact: a tractor helps on the farm.|the words
+      Words: *Giraffes eat leaves.* Picture: a giraffe with brown spots by a tall tree. Fact: the giraffe has brown spots.|the picture
       `,
       sources,
       (right, shown, entry) => [
@@ -476,6 +526,13 @@ const reasons = topic("reading", {
       Point: Water is the best drink.|Your body needs water to work well.|Water is in the sea.|My cup is full.
       Point: Reading every day helps you.|You learn new words when you read.|Books have pages.|I read in bed.
       Point: Gardens are good for kids.|Kids learn how food grows in a garden.|Gardens have dirt.|Our garden has a gate.
+      Point: Children should eat fruit.|Fruit has things that help your body grow.|Apples can be red or green.|The fruit is on the table.
+      Point: Trees help us.|Trees give us shade on hot days.|Some trees are very tall.|There is a tree in my yard.
+      Point: We should sleep enough.|Sleep helps your body rest and grow.|My bed has a blue blanket.|Some people sleep with a teddy bear.
+      Point: Wearing a helmet is smart.|A helmet keeps your head safe if you fall.|Helmets come in many colors.|My helmet has a sticker.
+      Point: Cats make good pets.|Cats are easy to care for.|Cats have whiskers.|My cat sleeps on the chair.
+      Point: Walking to school is a good idea.|Walking keeps your body strong.|Some schools have a red door.|My school is near a shop.
+      Point: We should turn off the lights.|Turning them off saves energy.|Lights can be bright.|The lamp is in my room.
       `,
       (right, shown) => [
         `**${right}**\n\n**Check.** Put *because* between them: *${shown.replace("Point: ", "").replace(/\.$/u, "")} because ${right.charAt(0).toLowerCase()}${right.slice(1)}* It makes sense, so it is a reason.`,
@@ -532,6 +589,13 @@ const twoTexts = topic("reading", {
       A: Rain falls from clouds. Rain helps plants. B: Rain helps plants. Too much rain can flood a street.|Rain helps plants.|Rain falls from clouds.|Too much rain can flood a street.
       A: Teeth help us chew. We have baby teeth first. B: We have baby teeth first. Brushing keeps teeth clean.|We have baby teeth first.|Teeth help us chew.|Brushing keeps teeth clean.
       A: Butterflies have wings. They drink from flowers. B: Butterflies drink from flowers. They start as caterpillars.|Butterflies drink from flowers.|Butterflies have wings.|Butterflies start as caterpillars.
+      A: Frogs can jump far. They lay eggs in water. B: Frogs lay eggs in water. Some frogs are green.|Frogs lay eggs in water.|Frogs can jump far.|Some frogs are green.
+      A: Cows eat grass. They give milk. B: Cows give milk. They live on farms.|Cows give milk.|Cows eat grass.|Cows live on farms.
+      A: Ants live in groups. They carry food. B: Ants carry food. They are very strong for their size.|Ants carry food.|Ants live in groups.|Ants are very strong for their size.
+      A: Snakes have no legs. They smell with their tongues. B: Snakes smell with their tongues. Some snakes are very long.|Snakes smell with their tongues.|Snakes have no legs.|Some snakes are very long.
+      A: Rain comes from clouds. It helps plants grow. B: Rain helps plants grow. It fills rivers.|Rain helps plants grow.|Rain comes from clouds.|Rain fills rivers.
+      A: Whales live in the sea. They breathe air. B: Whales breathe air. They sing songs.|Whales breathe air.|Whales live in the sea.|Whales sing songs.
+      A: Apples grow on trees. They can be red. B: Apples can be red. People make pies with them.|Apples can be red.|Apples grow on trees.|People make pies with apples.
       `,
       (right) => [
         `Both texts say: **${right}**\n\n**Check.** Find *${right.replace(/\.$/u, "")}* in Text A, then find it again in Text B. It is in both, while each other fact is in only one text.`,

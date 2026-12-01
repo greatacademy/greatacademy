@@ -77,6 +77,9 @@ const soundAndRhythm = topic("reading", {
       Clap your hands with me. / Then we stamp our feet. / Clap your hands with me.|a line that repeats
       Up the hill we go. / We carry a basket of lunch. / Up the hill we go.|a line that repeats
       Sleep, little one, sleep. / The stars are out tonight. / Sleep, little one, sleep.|a line that repeats
+      The fish could wish for a dish. / It swam away with a swish.|rhyming words
+      Lucky Luke likes lemon lollipops.|words that start with the same sound
+      Row the boat, row. / The river is long and wide. / Row the boat, row.|a line that repeats
       `,
       sounds,
       (right, shown, entry) => [
@@ -124,6 +127,13 @@ const differently = topic("reading", {
       The bus was late. Leo stomped. "Now I will miss art!" Zoe sat on the bench. "Good, more time to finish my book." How does Zoe feel about the late bus?|She is glad to have time to read.|She is angry about missing art.|She wants to walk home.
       The wolf looked at the brick house. "This will be easy to blow down," he said. The third pig smiled inside. "My house is strong and safe." What does the third pig think of the house?|It is strong and safe.|It will be easy to blow down.|It needs a new door.
       The play was tonight. Amara hopped up and down. "I can't wait to be on the stage!" Max hid behind the curtain. "What if I forget my lines?" How does Max feel about the play?|He is worried he will forget his lines.|He can't wait to be on the stage.|He wants to go home to eat.
+      The class got a new fish. Ben pressed his nose to the tank. "It is so pretty!" Kim wrinkled her nose. "Fish are boring. They just swim." How does Kim feel about the fish?|She thinks it is boring.|She thinks it is pretty.|She is scared of the tank.
+      It was Sam's turn to sing alone. He shook. "Everyone will look at me!" Mia whispered, "You sound great when you practice." How does Sam feel about singing alone?|He is nervous.|He is sure he will sound great.|He is bored.
+      Dad held up a map. "Let's hike to the top today!" Leo flopped on the couch. "My legs are still tired from yesterday." How does Leo feel about the hike?|He is too tired to go.|He is excited to go.|He wants to read the map.
+      The pond froze over. Amara spun on her skates. "This is the best day!" Her little brother held the wall. "I keep falling down." How does her brother feel about skating?|He finds it hard.|He thinks it is the best.|He wants to swim.
+      The new teacher said, "No homework this week!" The class cheered. Lily frowned. "But I like homework. It helps me practice." How does Lily feel about homework?|She likes it.|She is glad to have none.|She wants recess.
+      The bear sniffed the honey. "Mmm, a treat!" The bees buzzed around the hive. "Go away! That honey is ours!" How do the bees feel about the bear?|They want it to go away.|They think it deserves a treat.|They are sleepy.
+      Rain fell all day. Pam stared out the window. "Now we can't go to the park." Her mom smiled. "The garden needed this rain." How does Mom feel about the rain?|She is glad the garden gets water.|She is sad they can't go out.|She is cold.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Find the character the question names in *${shown.replace(/ (How|What) [^?]*\?$/u, "")}*, and read only that character's words and actions: they show this view, while the other character sees it the other way.`,
@@ -177,6 +187,12 @@ const focus = topic("reading", {
       (1) Spiders have eight legs. (2) Many spiders spin webs. They use the sticky silk to catch insects to eat.|how spiders use webs|how many legs spiders have|insects
       (1) Desert days are hot and dry. (2) Camels can live in the desert. They can go a long time without water.|how camels live in the desert|desert weather|water
       (1) Teeth help us bite and chew. (2) To keep teeth healthy, brush them twice a day and visit the dentist.|how to keep teeth healthy|what teeth do|the dentist
+      (1) Turtles have hard shells on their backs. (2) Turtles lay eggs in the sand. The babies hatch and crawl to the water.|how baby turtles are born|turtles' shells|sand
+      (1) Horses are big and strong. (2) Horses eat grass and hay. They also like apples and carrots as treats.|what horses eat|how big horses are|carrots
+      (1) Snow forms in cold clouds. (2) People have fun in the snow. They build snowmen, ride sleds and throw snowballs.|what people do in the snow|how snow forms|sleds
+      (1) Ducks have feet like paddles. (2) Ducks keep dry in the water. Their feathers have oil that makes water roll off.|how ducks stay dry|ducks' feet|oil
+      (1) Doctors help sick people. (2) To become a doctor, a person studies for many years at school.|how people become doctors|what doctors do|school
+      (1) The sun is a star. (2) The sun gives Earth light and heat. Without it, nothing could grow.|what the sun gives Earth|that the sun is a star|plants
       `,
       (right) => [
         `Paragraph 2 is mostly about **${right}**.\n\n**Check.** Read each sentence of Paragraph 2 and ask what it tells about: every one of them is about ${right}, while Paragraph 1 is about something else.`,
@@ -230,6 +246,12 @@ const purpose = topic("reading", {
       How Plants Drink: A plant's roots take water from the soil. The water moves up the stem to the leaves.|to explain how plants get water|to tell that stems are green|to tell a story about a garden
       The Ice Cave: The walls are bright blue. Water drips from long icicles. Every sound echoes in the cold air.|to describe what the ice cave is like|to tell that icicles drip|to explain how ice is made
       How to Plant a Tree: Dig a deep hole. Set the young tree in it. Fill the hole with soil and water the tree well.|to explain how to plant a tree|to tell that holes are deep|to describe a forest
+      How to Brush a Dog's Teeth: Put a little dog toothpaste on a soft brush. Lift the dog's lip. Brush the teeth in small circles.|to explain how to brush a dog's teeth|to tell that dogs have lips|to tell a funny story about a dog
+      Why Do Cats Purr? Cats purr when they feel safe and happy. Some cats also purr when they are hurt, to help calm themselves.|to answer why cats purr|to tell that cats are pets|to describe a cat show
+      The Rain Forest at Dawn: Mist hangs in the tall trees. Monkeys call, and bright birds flash between the leaves.|to describe what the rain forest is like at dawn|to tell that monkeys call|to explain how to grow a tree
+      How to Make Lemonade: Squeeze three lemons into a jug. Add water and a little sugar. Stir well and add ice.|to explain how to make lemonade|to tell that lemons are yellow|to describe a picnic
+      Why Do We See Rainbows? When the sun shines through raindrops, the light splits into colors. That is why a rainbow often comes after rain.|to answer why we see rainbows|to tell that rain is wet|to tell a story about a rainbow
+      The Snowy Farm: White snow covers the barn roof. Cows stand close together, and their breath makes little clouds.|to describe what the farm is like in snow|to tell that cows breathe|to explain how to milk a cow
       `,
       (right) => [
         `The author wrote it **${right}**.\n\n**Check.** Read the title and every sentence: together they ${right.startsWith("to answer") ? "answer the question in the title" : right.startsWith("to explain") ? "explain how it works or how to do it, step by step" : "describe what the place is like, with what you would see and hear"}, so that is the purpose of the whole text.`,
@@ -283,6 +305,12 @@ const diagram = topic("reading", {
       Diagram of a volcano: crater (the opening at the top); magma (melted rock underground); lava (melted rock that flows out); ash (dust that rises into the sky). What is the melted rock that flows out called?|lava|magma|ash
       Diagram of a butterfly's life: egg (laid on a leaf); caterpillar (eats leaves and grows); chrysalis (a hard case where it changes); butterfly (flies and lays eggs). In which stage does it eat leaves and grow?|caterpillar|chrysalis|egg
       Diagram of the water cycle: evaporation (the sun warms water and it rises); clouds (tiny drops gather high up); rain (drops fall back down); river (carries water to the sea). What happens when the sun warms water?|evaporation|rain|clouds
+      Diagram of a tooth: crown (the part you can see); root (holds the tooth in the gum); enamel (hard outer coat). Which part is the hard outer coat?|enamel|root|crown
+      Diagram of an ant: head (has eyes and feelers); thorax (where the six legs join); abdomen (the large back part). Which part has the feelers?|head|thorax|abdomen
+      Diagram of a house: roof (keeps rain out); walls (hold up the roof); windows (let light in); door (lets people in and out). Which part keeps rain out?|roof|windows|door
+      Diagram of a volcano: crater (the opening at the top); magma (melted rock underground); lava (melted rock that flows out); ash (dust that rises into the sky). What is the opening at the top called?|crater|lava|magma
+      Diagram of a butterfly's life: egg (laid on a leaf); caterpillar (eats leaves and grows); chrysalis (a hard case where it changes); butterfly (flies and lays eggs). In which stage is it inside a hard case?|chrysalis|egg|butterfly
+      Diagram of the water cycle: evaporation (the sun warms water and it rises); clouds (tiny drops gather high up); rain (drops fall back down); river (carries water to the sea). What carries water to the sea?|river|clouds|evaporation
       `,
       (right, shown) => [
         `The answer is **${right}**.\n\n**Check.** Find **${right}** in *${shown.replace(/ [A-Z][^.;]*\?$/u, "")}* and read its label in brackets: it says just what the question asks.`,
@@ -336,6 +364,12 @@ const supportingReasons = topic("reading", {
       Kites are fun, because they dance in the wind. Kites teach us about weather, because they show which way the wind blows. Point: kites teach us about weather.|They show which way the wind blows.|They dance in the wind.|Kites have strings.
       Helping at home is fair, because everyone lives there. Helping at home teaches skills, because you learn to cook and clean. Point: helping at home teaches skills.|You learn to cook and clean.|Everyone lives there.|Homes have kitchens.
       Museums are fun, because you can touch some of the things. Museums teach history, because they keep old tools and clothes. Point: museums teach history.|They keep old tools and clothes.|You can touch some of the things.|Museums have gift shops.
+      Music class is fun, because we sing songs. Music class helps us learn, because we count the beats. Point: music class helps us learn.|We count the beats.|We sing songs.|The music room has a piano.
+      Snow days are fun, because we can build snowmen. Snow days are restful, because we sleep late. Point: snow days are restful.|We sleep late.|We can build snowmen.|Snow is white.
+      Buses help the town, because many people ride in one. Buses are safe, because the drivers are trained. Point: buses are safe.|The drivers are trained.|Many people ride in one.|Buses are yellow.
+      Board games are fun, because you can win. Board games teach you, because you count and plan. Point: board games teach you.|You count and plan.|You can win.|Games come in boxes.
+      Rain is good for farms, because crops need water. Rain is good for rivers, because it fills them up. Point: rain is good for rivers.|It fills them up.|Crops need water.|Rain falls from clouds.
+      Art helps kids share ideas, because they can draw what they think. Art is calming, because you can work slowly. Point: art is calming.|You can work slowly.|They can draw what they think.|Paint comes in jars.
       `,
       (right, shown) => [
         `The reason is: **${right}**\n\n**Check.** In *${shown.replace(/ Point: .*$/u, "")}*, find the sentence that names the point; the reason joined to it by *because* is **${right.replace(/\.$/u, "")}**.`,

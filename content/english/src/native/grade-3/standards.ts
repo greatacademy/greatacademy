@@ -44,6 +44,18 @@ const narrators = topic("reading", {
       Moving to the city is the worst thing that ever happened to me. There are no trees and no friends.|The narrator is unhappy about the move.|The narrator is excited about the city.|The narrator thinks the city has many trees.
       I lost the spelling bee on the very first word. I will never, ever enter a contest again.|The narrator feels the loss means she should give up.|The narrator thinks one loss is a chance to practice.|The narrator thinks spelling bees are easy.
       Our old dog sleeps all day. He is boring now. He used to chase balls and swim in the lake.|The narrator thinks the dog has become boring.|The narrator thinks the old dog needs rest and care.|The narrator thinks the dog is still young.
+      My piano teacher makes me play the same song over and over. Practice is a total waste of time.|The narrator thinks practice is pointless.|The narrator thinks practice will help her play well.|The narrator thinks the teacher is funny.
+      Vegetables are gross. I would rather eat nothing than eat one green bean.|The narrator dislikes vegetables.|The narrator thinks vegetables are tasty.|The narrator thinks green beans are healthy.
+      Camping is boring. There is no TV, no games and nothing to do but sit by a fire.|The narrator thinks camping is dull.|The narrator thinks camping is exciting.|The narrator thinks fires are scary.
+      My cousin always shows off his card tricks. He just wants everyone to look at him.|The narrator thinks the cousin wants attention.|The narrator thinks the cousin worked hard on the tricks.|The narrator thinks card tricks are easy.
+      Grandpa is too old to play with us. He just sits on the porch all day.|The narrator thinks Grandpa cannot have fun anymore.|The narrator thinks Grandpa is the most fun person.|The narrator thinks Grandpa is lonely.
+      If I share my toys, I will never get them back. It is better to keep them all to myself.|The narrator thinks sharing means losing.|The narrator thinks sharing is fun.|The narrator thinks toys are boring.
+      I'm terrible at drawing. My birds look like potatoes, so I'm quitting art.|The narrator thinks she is bad at drawing and should quit.|The narrator thinks her drawings are improving.|The narrator thinks potatoes are funny.
+      Snow is cold, wet and horrible. I wish winter would never come.|The narrator dislikes snow.|The narrator loves playing in snow.|The narrator thinks winter is too short.
+      Our new teacher is so strict. She makes us redo every messy page.|The narrator thinks the teacher is too hard on them.|The narrator thinks the teacher is helping them improve.|The narrator thinks the teacher is shy.
+      Helping at the bake sale is a boring chore. I would rather be at the park.|The narrator thinks helping is a chore.|The narrator thinks helping is a great way to spend the day.|The narrator thinks cakes are boring.
+      My sister always beats me at chess. The game is just not fair.|The narrator thinks chess is unfair.|The narrator thinks his sister is a good teacher.|The narrator thinks chess is easy.
+      The library is so quiet. Nothing exciting ever happens there.|The narrator thinks the library is boring.|The narrator thinks the library is full of adventure.|The narrator thinks libraries are noisy.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Find the words in *${shown.slice(0, 40)}…* that show how the narrator feels.`,
@@ -74,6 +86,18 @@ const narrators = topic("reading", {
       Jo says: "I lost the spelling bee, so I will never enter a contest again." Her teacher says she spelled twenty words right in practice.|I think Jo should try again, because she spelled twenty words right in practice.|I agree that Jo should never enter a contest again.|I think Jo's teacher is very tall.
       Kai says: "Sharing a room with my sister is so unfair." That night, his sister reads him a story when he cannot sleep.|I think sharing a room has good sides, because his sister helps him sleep.|I agree that sharing a room is unfair.|I think Kai's room should be painted blue.
       Lily says: "Rain again! The whole Saturday is wasted." That afternoon she and her dad build a blanket fort and laugh for hours.|I think the day was not wasted, because they had fun in the fort.|I agree that the rainy Saturday was wasted.|I think rain comes from clouds.
+      Rosa says: "Piano practice is a waste of time." At the end of the story she plays a whole song for her grandpa, and he cries with joy.|I think practice was worth it, because Rosa made her grandpa happy with a song.|I agree that piano practice is a waste of time.|I think Rosa's grandpa likes dogs.
+      Omar says: "Our new teacher is too strict. She makes us redo messy work." By spring his handwriting wins a prize.|I think the teacher's rules helped Omar, because his writing won a prize.|I agree that the teacher is too strict.|I think Omar should get a new pencil case.
+      Tess says: "Vegetables are gross. I will never eat them." Then she tastes the carrots she grew herself and asks for more.|I think Tess may like vegetables after all, because she asked for more carrots.|I agree that vegetables are gross.|I think carrots are orange.
+      Nico says: "Camping is boring. There is nothing to do." That night he sees hundreds of stars and cannot stop pointing at them.|I think camping was not boring, because Nico loved the stars.|I agree that camping is boring.|I think Nico should buy a tent.
+      Hana says: "My cousin is a show-off." Later Hana learns that her cousin practiced the trick every day for a year.|I think the cousin is proud of hard work, not just showing off, because he practiced for a year.|I agree that the cousin is a show-off.|I think Hana's cousin lives in a big house.
+      Eli says: "Grandpa is too old to have fun." Then Grandpa beats everyone at the sack race.|I think Grandpa can still have fun, because he won the sack race.|I agree that Grandpa is too old to have fun.|I think sack races are held in the summer.
+      Zara says: "Sharing my toys means I lose them." Her friend gives her a toy back and brings one of his own to share.|I think sharing can bring more fun, because her friend shared too.|I agree that sharing means losing toys.|I think Zara's toys are red.
+      Finn says: "The library is too quiet. It is boring." Then he finds a book about dinosaurs and reads it all afternoon.|I think the library has good things to find, because Finn loved the dinosaur book.|I agree that the library is boring.|I think dinosaurs lived long ago.
+      Ivy says: "I'm bad at drawing, so I quit." Her art teacher hangs Ivy's bird picture in the hall.|I think Ivy should keep drawing, because her teacher chose her picture.|I agree that Ivy is bad at drawing.|I think birds can fly.
+      Max says: "Snow is cold and wet. I hate it." That afternoon he builds his first snowman and gives it his own hat.|I think Max had fun in the snow, because he built a snowman.|I agree that snow is something to hate.|I think hats keep heads warm.
+      Pia says: "Helping at the bake sale is a chore." The money she raises buys new books for her class.|I think helping was worth it, because it bought new books.|I agree that helping is just a chore.|I think bake sales sell cakes.
+      Leo says: "My sister always wins at chess, so the game is unfair." Then she teaches him a new trick, and he wins one game.|I think chess is fair, because Leo can learn and win too.|I agree that chess is unfair.|I think chess pieces are black and white.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** The sentence disagrees with what the narrator says in *${shown.slice(0, 30)}…* and gives a reason the story supplies.`,
@@ -118,6 +142,18 @@ const authors = topic("reading", {
       Dogs need walks, food and care every day. A dog is a lot of work. Families should think carefully before getting a dog.|Families should think hard before getting a dog.|Dogs need food every day.|Every family should get a dog right away.
       Fruit has vitamins and gives you energy. Candy has a lot of sugar. Fruit is the best snack for children.|Fruit is the best snack for children.|Candy has a lot of sugar.|Candy is a better snack than fruit.
       Old trees give shade and homes to birds. They take many years to grow. Towns should protect their oldest trees.|Towns should protect their old trees.|Old trees give shade.|Old trees should be cut down to make room.
+      Cooking teaches children to measure, read steps and try new foods. It is a skill they will use all their lives. Children should learn to cook.|Children should learn to cook.|Cooking uses measuring cups.|Only grown-ups should cook.
+      Parks give children safe places to run. They have trees that clean the air. Every town needs a park.|Every town needs a park.|Parks have trees.|Towns should build shops instead of parks.
+      Small cages keep birds and rabbits from moving freely. Animals need room to stretch and play. Pets should not be kept in small cages.|Pets need more room than small cages give.|Rabbits like to play.|Small cages are best for pets.
+      Reading every day builds new words and new ideas. Even ten minutes helps. Kids should read every day.|Kids should read every day.|Reading can take ten minutes.|Kids only need to read at school.
+      Many children are sleepy early in the morning. Sleepy children find it hard to learn. Schools should start later.|Schools should start later in the morning.|Some children are sleepy.|Schools should start even earlier.
+      Water can be dangerous for people who cannot swim. Swimming is also good exercise. Everyone should learn to swim.|Everyone should learn to swim.|Swimming is exercise.|Swimming is too dangerous to learn.
+      Bikes do not make smoke, and riding them keeps you fit. Towns should build more bike lanes.|Towns should build more bike lanes.|Bikes do not make smoke.|Towns have too many bike lanes already.
+      Lights left on waste energy and money. Turning them off takes one second. Families should turn off lights when they leave a room.|Families should turn off lights they are not using.|Lights use energy.|Lights should stay on all the time.
+      Gardens give fresh food and teach children how plants grow. Every school should have a garden.|Every school should have a garden.|Plants grow in gardens.|Schools do not need gardens.
+      Thank-you notes show people we noticed their kindness. They take only a few minutes to write. Children should write thank-you notes.|Children should write thank-you notes.|Notes take a few minutes.|Thank-you notes are a waste of time.
+      Many birds cannot find enough food in winter. A simple feeder can help them. People should put out bird feeders in winter.|People should feed birds in winter.|Birds eat seeds.|Birds should find their own food in winter.
+      Board games bring families together and teach counting and taking turns. Families should play board games often.|Families should play board games often.|Board games use counting.|Board games are only for rainy days.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Find the sentence in *${shown.slice(0, 40)}…* with a word such as *should*, *best* or *I believe*.`,
@@ -145,6 +181,18 @@ const authors = topic("reading", {
       Author: Fruit is the best snack for children. Reader: I like nuts better, because they keep me full longer.|disagrees
       Author: Towns should protect their oldest trees. Reader: I agree, because birds need places to build nests.|agrees
       Author: Families should think hard before getting a dog. Reader: I am not sure that is true; our dog was easy, because he was already trained.|disagrees
+      Author: Children should learn to cook. Reader: Yes, because cooking teaches you to measure and follow steps.|agrees
+      Author: Every town needs a park. Reader: I agree, because kids need a safe place to play.|agrees
+      Author: Pets should not be kept in small cages. Reader: That is right, because animals need room to move.|agrees
+      Author: Kids should read every day. Reader: Yes, and reading before bed helps me sleep.|agrees
+      Author: Schools should start later in the morning. Reader: I think so too, because tired kids cannot learn well.|agrees
+      Author: Everyone should learn to swim. Reader: I agree, because it can keep you safe near water.|agrees
+      Author: Summer is the best season. Reader: I like fall better, because the leaves turn bright colors.|disagrees
+      Author: Homework should be banned. Reader: I do not think so, because homework helps me practice what I learned.|disagrees
+      Author: Cities should build more roads. Reader: I think more buses would be better, because roads bring more cars and smoke.|disagrees
+      Author: Video games are bad for children. Reader: That is not always true; some games teach math and teamwork.|disagrees
+      Author: Zoos should close. Reader: I disagree, because some zoos protect animals that are in danger.|disagrees
+      Author: Every child should play a team sport. Reader: Not everyone likes team sports; some kids are happier dancing or drawing.|disagrees
       `,
       {
         agrees: L(
@@ -201,6 +249,18 @@ const series = topic("reading", {
       Book 1: Grandpa Joe tells Lena about growing up on a farm in China. Book 2: Grandpa Joe tells Lena about his first job at a bakery.|Grandpa Joe tells Lena stories about his life.|Grandpa Joe works in a bakery.|Lena tells Grandpa Joe about her school.
       Book 1: Pip the puppy hides his owner's shoe and gets lost in the garden. Book 2: Pip the puppy chases a ball and gets lost in the park.|Pip wanders off and gets lost.|Pip hides a shoe.|Pip is a kitten.
       Book 1: Captain Rosa sails to an island and finds a map. Book 2: Captain Rosa sails through a storm and saves a whale.|Captain Rosa goes on an adventure at sea.|Captain Rosa finds a map.|Captain Rosa stays at home.
+      Book 1: Mrs. Plum's bakery runs out of flour, and the town helps her bake. Book 2: Mrs. Plum's oven breaks, and the town helps her fix it.|When Mrs. Plum has a problem, the town helps her.|The bakery runs out of flour.|Mrs. Plum closes her bakery.
+      Book 1: Zip the squirrel forgets where he hid his nuts. Book 2: Zip the squirrel forgets his best friend's birthday.|Zip forgets things and must make up for it.|Zip hides nuts.|Zip never forgets anything.
+      Book 1: Kiko and her kite visit the beach. Book 2: Kiko and her kite visit the mountains.|Kiko takes her kite to new places.|Kiko goes to the beach.|Kiko loses her kite forever.
+      Book 1: Sir Bumble tries to slay a dragon and makes friends with it. Book 2: Sir Bumble tries to catch a giant and ends up sharing his lunch.|Sir Bumble sets out to fight but ends up making friends.|Sir Bumble meets a dragon.|Sir Bumble is a great fighter.
+      Book 1: Bea the bus driver helps a lost boy get home. Book 2: Bea the bus driver helps an old man find his glasses.|Bea helps people on her bus.|A boy gets lost.|Bea drives a train.
+      Book 1: The Moon Mice build a rocket from cheese boxes. Book 2: The Moon Mice build a boat from bottle caps.|The Moon Mice build things from things others throw away.|The mice build a rocket.|The Moon Mice live on Earth.
+      Book 1: Ollie tells a fib about his drawing and feels bad. Book 2: Ollie tells a fib about his chores and feels bad.|Ollie learns that fibbing makes him feel bad.|Ollie draws a picture.|Ollie never tells fibs.
+      Book 1: Sunny the scarecrow scares away crows that steal corn. Book 2: Sunny the scarecrow scares away a fox that hunts the hens.|Sunny protects the farm from animals.|Crows steal corn.|Sunny is afraid of crows.
+      Book 1: Twins Ada and Ali find a lost cat. Book 2: Twins Ada and Ali find a lost wallet.|Ada and Ali find lost things and return them.|The twins find a cat.|Ada and Ali lose their own things.
+      Book 1: Granny Liu teaches Mei to make dumplings. Book 2: Granny Liu teaches Mei to fly a paper kite.|Granny Liu teaches Mei something new.|Mei makes dumplings.|Mei teaches Granny Liu.
+      Book 1: Bruno the bear wakes up too early from his winter sleep. Book 2: Bruno the bear falls asleep too late and misses the fall feast.|Bruno has trouble with his sleep and its timing.|Bruno wakes up early.|Bruno is a fox.
+      Book 1: Fern plants a magic bean that grows a tower. Book 2: Fern plants a magic seed that grows a bridge.|Fern plants magic seeds that grow surprising things.|Fern grows a tower.|Fern never plants anything.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Look for it in both books of *${shown.slice(0, 30)}…*: it must be in Book 1 and in Book 2.`,
@@ -229,6 +289,18 @@ const series = topic("reading", {
       Book 1: Max learns to ask friends for help. Book 2: Max learns to keep a promise.|the lesson
       Book 1: Little Owl learns to be patient. Book 2: Little Owl learns to tell the truth.|the lesson
       Book 1: The twins learn to work together. Book 2: The twins learn to say sorry.|the lesson
+      Book 1: Kiko flies her kite at the beach. Book 2: Kiko flies her kite in the mountains.|the setting
+      Book 1: Bruno the bear lives in a forest. Book 2: Bruno the bear visits a big zoo in the city.|the setting
+      Book 1: The Moon Mice live in a barn. Book 2: The Moon Mice move to a ship at sea.|the setting
+      Book 1: Ada and Ali's adventures happen in their small town. Book 2: Ada and Ali's adventures happen at their grandma's farm.|the setting
+      Book 1: Sir Bumble tries to fight a dragon. Book 2: Sir Bumble tries to win a horse race.|the plot
+      Book 1: Zip the squirrel loses his nuts. Book 2: Zip the squirrel gets stuck on a roof.|the plot
+      Book 1: Bea the bus driver finds a lost dog. Book 2: Bea's bus breaks down in the snow.|the plot
+      Book 1: Fern's magic bean grows a tower. Book 2: Fern's magic seed floods the garden.|the plot
+      Book 1: Ollie learns that fibbing hurts friends. Book 2: Ollie learns that practice beats talent.|the lesson
+      Book 1: Zip learns to keep a list. Book 2: Zip learns to say sorry.|the lesson
+      Book 1: Sir Bumble learns that kindness beats fighting. Book 2: Sir Bumble learns to listen before he acts.|the lesson
+      Book 1: Kiko learns to be brave. Book 2: Kiko learns to share.|the lesson
       `,
       {
         "the setting": L(
@@ -293,6 +365,18 @@ const pictures = topic("reading", {
       Words: The children set off on their trip. Picture: a snowy mountain road with pine trees and a frozen lake.|the setting
       Words: Ana opened her eyes. Picture: a busy market in a city, with stalls of fruit and tall old buildings.|the setting
       Words: The friends met after school. Picture: an old stone bridge over a river, with the sun going down behind it.|the setting
+      Words: The children walked home. Picture: a dark forest path, with glowing eyes between the trees.|the mood
+      Words: The party began. Picture: confetti, music notes and everyone dancing with big smiles.|the mood
+      Words: Lucy sat by the grave. Picture: grey sky, a single wilted flower and Lucy's tears.|the mood
+      Words: The sun came up. Picture: soft pink light, birds singing and a calm lake.|the mood
+      Words: Ben shared his lunch. Picture: Ben handing his only apple to a crying boy.|a character
+      Words: The queen gave orders. Picture: the queen pointing and frowning while servants hurry away.|a character
+      Words: Kim found a wallet. Picture: Kim walking straight to the police desk with the wallet held out.|a character
+      Words: Sam played the game. Picture: Sam peeking at the other player's cards.|a character
+      Words: The family arrived. Picture: a tiny cabin on a snowy hill, with mountains all around.|the setting
+      Words: The boat landed. Picture: a sandy beach with palm trees and blue water.|the setting
+      Words: Mia began her new life. Picture: tall glass buildings, yellow taxis and crowded sidewalks.|the setting
+      Words: The story begins. Picture: a castle on a cliff long ago, with knights on horses.|the setting
       `,
       {
         "the mood": L(
@@ -339,6 +423,18 @@ const pictures = topic("reading", {
       Words: Grandpa fixed the bike. Picture: Grandpa smiling as he shows the girl how to hold the wrench.|Grandpa is patient and enjoys teaching.|Grandpa fixed a bike.|Grandpa is angry about the broken bike.
       Words: Ana opened her eyes. Picture: a busy city market with stalls of fruit and tall old buildings.|Ana wakes up in a busy city.|Ana opened her eyes.|Ana is on a quiet farm.
       Words: The family ate dinner. Picture: everyone laughing, with bright light and balloons on the table.|The dinner is a happy party.|The family ate dinner.|The dinner is sad and quiet.
+      Words: Leo opened the present. Picture: Leo's mouth wide open and his eyes sparkling at a new bike.|Leo is thrilled with his present.|Leo opened a present.|Leo is disappointed by the present.
+      Words: The girl crossed the bridge. Picture: an old rope bridge swaying high above a rushing river.|Crossing the bridge is dangerous.|The girl crossed a bridge.|The bridge is low and safe.
+      Words: The boys finished the race. Picture: one boy helping the other limp across the line.|One boy helps his hurt friend finish.|The boys finished a race.|The boys are racing to beat each other.
+      Words: The cat sat on the wall. Picture: the cat staring hungrily at a bird on a branch.|The cat wants to catch the bird.|The cat sat on a wall.|The cat is asleep.
+      Words: Dad came home from work. Picture: Dad dropping his bag with heavy eyes and slumped shoulders.|Dad is very tired.|Dad came home.|Dad is full of energy.
+      Words: The town had a festival. Picture: lanterns glowing over a river at night, with dragon boats.|The festival is at night on a river with lanterns and boats.|The town had a festival.|The festival is in a snowy field.
+      Words: The puppy met the cat. Picture: the cat's back arched and its fur standing up.|The cat is scared or angry.|The puppy met a cat.|The cat is happy to see the puppy.
+      Words: Sara read her report card. Picture: Sara jumping in the air with a big grin.|Sara is happy with her grades.|Sara read a report card.|Sara is upset by her grades.
+      Words: The ship sailed on. Picture: huge grey waves and dark clouds with lightning.|The ship is sailing through a storm.|The ship sailed on.|The sea is calm and sunny.
+      Words: The old woman sat by the window. Picture: her smiling at a letter, with a photo of a young soldier beside her.|The letter makes her happy and reminds her of someone.|An old woman sat by a window.|The old woman is angry at the letter.
+      Words: The friends shared lunch. Picture: one friend giving half of his only sandwich to the other.|One friend is generous and shares his only sandwich.|The friends shared lunch.|Both friends had big lunches.
+      Words: The class went outside. Picture: autumn trees with red and gold leaves falling.|It is autumn.|The class went outside.|It is a hot summer day.
       `,
       (right, shown) => [
         `${right}\n\n**Check.** Read only the words of *${shown.split(" Picture")[0]}*: they do not tell you this.`,
