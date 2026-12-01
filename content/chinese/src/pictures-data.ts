@@ -1738,6 +1738,10 @@ export const notDrawn: readonly string[] = [
   "文化",
   "动人",
   "高度",
+  "长度",
+  "风光",
+  "气候",
+  "黄河",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
