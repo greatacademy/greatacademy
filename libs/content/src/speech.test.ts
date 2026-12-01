@@ -91,6 +91,43 @@ describe("speechChecker", () => {
     expect(low.feedback?.en).toContain("sheep");
   });
 
+  it("fails a sound heard as another, though the word's accuracy passes, and names it", () => {
+    const changed = heard("ship", {
+      accuracy: 62,
+      words: [{ word: "ship", accuracy: 62, sounds: [{ sound: "ɪ", score: 21, heard: "i" }] }],
+    });
+    const wrong = speechChecker.check({ mode: "repeat", reference: "ship" }, changed);
+    expect(wrong.correct).toBe(false);
+    expect(wrong.feedback?.en).toBe("Listen again and copy these words closely: ship (/ɪ/ heard as /i/).");
+    expect(wrong.feedback?.["zh-CN"]).toBe("再听一遍，仔细模仿这些词：ship（/ɪ/ 听起来像 /i/）。");
+    const accent = heard("ship", {
+      accuracy: 80,
+      words: [{ word: "ship", accuracy: 80, sounds: [{ sound: "ɪ", score: 50, heard: "ɛ" }] }],
+    });
+    expect(speechChecker.check({ mode: "repeat", reference: "ship" }, accent).correct).toBe(true);
+  });
+
+  it("keeps the sounds heard of a word, and drops what is not one", () => {
+    const parsed = parseHeard(
+      JSON.stringify({
+        text: "ship",
+        confidence: 0.9,
+        seconds: 1,
+        words: [
+          {
+            word: "ship",
+            sounds: [
+              { sound: "ɪ", score: 21, heard: "i" },
+              { sound: "p", score: 101 },
+              { sound: 3, score: 5 },
+            ],
+          },
+        ],
+      }),
+    );
+    expect(parsed?.words?.[0]?.sounds).toEqual([{ sound: "ɪ", score: 21, heard: "i" }]);
+  });
+
   it("lets a long text be read with one word in twenty missed, and no more", () => {
     const read = {
       mode: "read",

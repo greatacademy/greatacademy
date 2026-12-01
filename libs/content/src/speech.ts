@@ -12,6 +12,17 @@ export interface HeardWord {
   readonly pinyin?: string;
   /** wrong are the parts of a syllable of Chinese the assessment found wrong. */
   readonly wrong?: readonly SyllablePart[];
+  /** sounds are the sounds of the word the assessment did not hear as clearly as it could, when it names the sounds heard. */
+  readonly sounds?: readonly HeardSound[];
+}
+
+/** HeardSound is a sound of a word as an assessment heard it: the sound expected, in IPA, and how likely it was said. */
+export interface HeardSound {
+  readonly sound: string;
+  /** score is how likely the sound expected was said, from 0 to 100, among the sounds the assessment heard there. */
+  readonly score: number;
+  /** heard is the sound most likely said there, when it is another. */
+  readonly heard?: string;
 }
 
 /** SyllablePart is a part of a syllable of Chinese that can be said wrong: its initial, its final or its tone. */
@@ -68,6 +79,13 @@ export const MAX_UNCLEAR = 2;
 export const MIN_ACCURACY = 60;
 
 /**
+ * MIN_SOUND_SCORE is how likely each sound expected must be among the sounds an assessment heard, when it names them
+ * (*starting*): a word's accuracy averages its sounds, so one sound changed, ship said as sheep, leaves it high, while
+ * the sound's own score falls; 50 passes an understood accent and fails most sounds changed.
+ */
+export const MIN_SOUND_SCORE = 50;
+
+/**
  * READ_SHARE is the share of a reference's words that must be heard in order (*starting*): 95%, the accuracy at which a
  * text is read independently, so that a word read wrong fails a sentence of fewer than twenty words and a speech service's
  * slip in a longer text does not.
@@ -100,6 +118,15 @@ export function parseHeard(response: string): Heard | undefined {
         if (!w || typeof w !== "object" || typeof (w as { word?: unknown }).word !== "string") return [];
         const x = w as Record<string, unknown>;
         const error = x.error === "omission" || x.error === "insertion" || x.error === "mispronunciation" ? x.error : undefined;
+        const sounds = Array.isArray(x.sounds)
+          ? x.sounds.flatMap((d): HeardSound[] => {
+              if (!d || typeof d !== "object") return [];
+              const y = d as Record<string, unknown>;
+              const sc = score(y.score);
+              if (typeof y.sound !== "string" || y.sound.length > 8 || sc === undefined) return [];
+              return [{ sound: y.sound, score: sc, ...(typeof y.heard === "string" && y.heard.length <= 8 && { heard: y.heard }) }];
+            })
+          : [];
         const wrong = Array.isArray(x.wrong)
           ? x.wrong.filter((p): p is SyllablePart => p === "initial" || p === "final" || p === "tone")
           : [];
@@ -110,6 +137,7 @@ export function parseHeard(response: string): Heard | undefined {
             ...(error && { error }),
             ...(typeof x.pinyin === "string" && x.pinyin.length <= 8 && { pinyin: x.pinyin }),
             ...(wrong.length > 0 && { wrong: [...new Set(wrong)] }),
+            ...(sounds.length > 0 && { sounds }),
           },
         ];
       })
@@ -345,17 +373,31 @@ const PARTS: Readonly<Record<SyllablePart, { en: string; zh: string }>> = {
   tone: { en: "tone", zh: "声调" },
 };
 
-/** weakWords are the words an assessment scored below the bar, at most a few, in English and Chinese with the parts of a syllable said wrong. */
+/** weakSounds are the sounds of a word heard less likely than MIN_SOUND_SCORE. */
+const weakSounds = (w: HeardWord) => (w.sounds ?? []).filter((d) => d.score < MIN_SOUND_SCORE);
+
+/**
+ * weakWords are the words an assessment scored below the bar or heard with a sound changed, at most a few, in English
+ * and Chinese with the parts of a syllable said wrong or the sounds heard as others.
+ */
 function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
   const weak = (heard.words ?? [])
-    .filter((w) => w.error === "mispronunciation" || (w.accuracy !== undefined && w.accuracy < bar))
+    .filter((w) => w.error === "mispronunciation" || (w.accuracy !== undefined && w.accuracy < bar) || weakSounds(w).length > 0)
     .slice(0, 5);
-  const named = (w: HeardWord, lang: "en" | "zh") =>
-    !w.wrong?.length
+  const named = (w: HeardWord, lang: "en" | "zh") => {
+    const sounds = weakSounds(w);
+    if (sounds.length > 0) {
+      const each = sounds.map((d) =>
+        d.heard ? (lang === "en" ? `/${d.sound}/ heard as /${d.heard}/` : `/${d.sound}/ 听起来像 /${d.heard}/`) : `/${d.sound}/`,
+      );
+      return lang === "en" ? `${w.word} (${each.join(", ")})` : `${w.word}（${each.join("、")}）`;
+    }
+    return !w.wrong?.length
       ? w.word
       : lang === "en"
         ? `${w.word} (${w.wrong.map((p) => PARTS[p].en).join(", ")})`
         : `${w.word}（${w.wrong.map((p) => PARTS[p].zh).join("、")}）`;
+  };
   return { en: weak.map((w) => named(w, "en")).join(", "), zh: weak.map((w) => named(w, "zh")).join("、") };
 }
 
@@ -365,7 +407,8 @@ function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
  * in order (all of a short one, READ_SHARE of a longer one), each word added
  * counting as one missed (addedWords), compared by how
  * they sound where a service spells them otherwise (asWritten), and, when
- * pronunciation was assessed, an accuracy that an understood accent reaches;
+ * pronunciation was assessed, an accuracy that an understood accent reaches and, where the assessment names the sounds
+ * heard, each sound expected heard as likely as MIN_SOUND_SCORE;
  * saying a sentence needs one of the accepted sentences, word for word.
  */
 export const speechChecker: Checker = {
@@ -409,7 +452,7 @@ export const speechChecker: Checker = {
       };
     }
     const bar = e.minAccuracy ?? MIN_ACCURACY;
-    if (heard.accuracy !== undefined && heard.accuracy < bar) {
+    if ((heard.accuracy !== undefined && heard.accuracy < bar) || (heard.words ?? []).some((w) => weakSounds(w).length > 0)) {
       const weak = weakWords(heard, bar);
       return {
         correct: false,
