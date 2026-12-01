@@ -76,6 +76,41 @@ const thesisBank: readonly WritingItem[] = [
     model:
       "Libraries should stop charging late fees, because the fees keep poorer families from borrowing books and bring in very little money.",
   },
+
+  {
+    task: "Should schools teach first aid? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Every school should teach first aid, because students who know what to do in an emergency can save lives at home, at school and in the street.",
+  },
+  {
+    task: "Should cities make buses and trains free? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Cities should make buses and trains free, since free public transport would cut traffic, clean the air and help families who cannot afford a car.",
+  },
+  {
+    task: "Should children under thirteen have social media accounts? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Children under thirteen should not have social media accounts, because they are not ready to protect their privacy or to handle online bullying.",
+  },
+  {
+    task: "Should schools replace paper textbooks with tablets? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Schools should keep paper textbooks rather than replace them with tablets, since printed books are cheaper to maintain and free students from the distractions of a screen.",
+  },
+  {
+    task: "Should students help write their school's rules? Write a thesis statement for an essay that answers this question.",
+    model: "Students should help write their school's rules, because people follow rules they understand and helped to make.",
+  },
+  {
+    task: "Should towns close their main streets to cars one day a month? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Towns should close their main streets to cars one day a month, since a car-free day brings people together, helps local shops and shows how much cleaner and quieter a town can be.",
+  },
+  {
+    task: "Should schools give less homework? Write a thesis statement for an essay that answers this question.",
+    model:
+      "Primary schools should give less homework, because young children learn more from play, reading for pleasure and rest than from extra worksheets.",
+  },
 ];
 
 /** outlineBank asks for the plan of an argument: a thesis, reasons and the evidence for each. */
@@ -144,6 +179,42 @@ const outlineBank: readonly WritingItem[] = [
     task: "Write an outline for an essay on whether students should help choose the books they read in class. Give a thesis, two or three reasons, and evidence or an example for each.",
     model:
       "Thesis: Students should help choose some of the books they read in class.\n1. Choice makes students want to read. Example: a student who loves sports may finally finish a novel about a team.\n2. Students learn to judge books. Evidence: comparing several books before voting means reading descriptions and samples carefully.\n3. Teachers still guide the choice. Example: the class can vote from a list the teacher has approved.",
+  },
+
+  {
+    task: "Write an outline for an essay on whether schools should teach first aid. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Every school should teach first aid.\n1. Emergencies can happen anywhere. Example: a classmate might choke at lunch or faint during sport.\n2. Quick help saves lives. Evidence: a person whose heart stops has the best chance if someone starts CPR within minutes.\n3. The skills last a lifetime. Example: a student who learns first aid at twelve can still use it as a parent.",
+  },
+  {
+    task: "Write an outline for an essay on whether cities should make buses and trains free. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Cities should make buses and trains free.\n1. Free transport takes cars off the road. Example: drivers who no longer pay fares may leave their cars at home.\n2. Cleaner air improves health. Evidence: fewer cars mean less smoke and fewer breathing problems.\n3. It helps families with little money. Example: a worker could save the cost of a monthly ticket.",
+  },
+  {
+    task: "Write an outline for an essay on whether children under thirteen should have social media accounts. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Children under thirteen should not have social media accounts.\n1. Young children may share private information. Example: a child might post a photo that shows their school or home.\n2. Online bullying is hard to escape. Evidence: messages can arrive at any hour, even at night.\n3. Children need time for other activities. Example: hours spent scrolling could be spent playing outside or reading.",
+  },
+  {
+    task: "Write an outline for an essay on whether schools should replace paper textbooks with tablets. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Schools should not replace paper textbooks with tablets.\n1. Tablets are expensive to buy and repair. Example: a broken screen can cost more than a new book.\n2. Screens bring distractions. Evidence: students can switch to games or videos in a second.\n3. Many students read better on paper. Example: it is easier to flip back to an earlier page in a book.",
+  },
+  {
+    task: "Write an outline for an essay on whether students should help write their school's rules. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Students should help write their school's rules.\n1. Students follow rules they helped to make. Example: a class that agrees on a noise rule reminds itself to keep it.\n2. It teaches how democracy works. Evidence: students practice debating, voting and compromise.\n3. Students notice problems adults miss. Example: they know which corners of the playground need more supervision.",
+  },
+  {
+    task: "Write an outline for an essay on whether towns should close their main streets to cars one day a month. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Towns should close their main streets to cars one day a month.\n1. A car-free day brings people together. Example: families can walk, cycle and meet neighbors in the street.\n2. It helps local shops. Evidence: people on foot stop and browse more than people driving past.\n3. It shows how clean and quiet a town can be. Example: residents notice birds and fresh air instead of traffic.",
+  },
+  {
+    task: "Write an outline for an essay on whether primary schools should give less homework. Give a thesis, two or three reasons, and evidence or an example for each.",
+    model:
+      "Thesis: Primary schools should give less homework.\n1. Young children need time to play. Example: building, drawing and outdoor games teach skills too.\n2. Too much homework causes stress. Evidence: some children cry or argue with parents over long assignments.\n3. Reading for pleasure is more useful. Example: twenty minutes with a favorite book builds vocabulary better than a worksheet.",
   },
 ];
 
@@ -240,6 +311,56 @@ const evidenceBank: readonly WritingItem[] = [
     model:
       'Swimming lessons keep children safe near water. After a coastal town gave every eight-year-old ten free lessons, lifeguards reported that they had to rescue "far fewer children" from the water. A child who can swim can reach the shore or stay afloat until help arrives. In a town so close to the sea, a few lessons can be the difference between a scare and a tragedy.',
   },
+
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that schools should teach first aid. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "A secondary school added a one-hour first aid lesson to every class each term. Two years later, a fourteen-year-old student saw a man collapse at a bus stop. She called an ambulance and started chest compressions until help arrived. Doctors said her quick action probably saved his life.",
+    model:
+      'Teaching first aid at school gives students skills that can save lives. At one school that added a first aid lesson each term, a fourteen-year-old student "called an ambulance and started chest compressions" when a man collapsed at a bus stop, and doctors said she "probably saved his life." This shows that even short lessons stay with students and prepare them to act calmly. Without that training, she might have stood by, unsure what to do.',
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that cities should make public transport free. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "When one city made its buses free, the number of passengers rose by almost a third in the first year. Traffic counts on the main road into the city center fell, and shop owners reported that more people were coming into town on weekends. The city paid for the buses by charging more for parking.",
+    model:
+      'Free buses can take cars off the road. When one city stopped charging fares, the number of passengers "rose by almost a third in the first year," and traffic on the main road into the center fell. This suggests that many drivers will choose the bus when price is no longer a barrier. Fewer cars mean less congestion and cleaner air for everyone who lives in the city.',
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that children should spend more time reading for pleasure. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "A study followed thousands of children from age five to sixteen. Those who read for fun several times a week did better in tests of vocabulary, spelling and even mathematics than those who rarely read. The difference was larger than the difference made by their parents' education.",
+    model:
+      'Reading for pleasure helps children succeed at school. A study that followed thousands of children found that those who read for fun several times a week "did better in tests of vocabulary, spelling and even mathematics." Remarkably, this effect was larger than the effect of their parents\' education. This means that a habit any child can build, picking up a book for fun, can matter more than the advantages they are born with.',
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that schools should provide free breakfast. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "When a school district began serving free breakfast in classrooms, attendance rose and fewer students visited the school nurse with headaches or stomachaches in the morning. Teachers said students were calmer and more ready to work by the first lesson.",
+    model:
+      'Free breakfast helps students start the day ready to learn. After one district began serving breakfast in classrooms, "attendance rose" and fewer students went to the nurse with headaches or stomachaches. These results show that hunger was keeping some children out of class or making them feel unwell. A simple meal removed that barrier, so students could focus on their lessons instead of their empty stomachs.',
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that towns should hold car-free days. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "On the first car-free Sunday in a small town, the main street filled with families on bicycles and children drawing with chalk on the road. Air pollution on the street dropped by nearly half during the day. Cafes and shops along the street reported some of their busiest trading of the year.",
+    model:
+      "Car-free days make towns healthier and livelier places. During one town's first car-free Sunday, air pollution on the main street \"dropped by nearly half,\" and families filled the road on bicycles. This shows how much of a town's dirty air comes from traffic and how quickly it can improve. The busy cafes and shops also show that people are happy to spend time in a street when it belongs to them instead of to cars.",
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that students should have a voice in school rules. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "At one middle school, a student council was invited to rewrite the rules about phones and behavior in the corridors. The students held class meetings and wrote a shorter, clearer list. In the following term, teachers recorded forty percent fewer rule-breaking incidents than in the same term the year before.",
+    model:
+      'When students help write the rules, they are more likely to follow them. At one middle school where the student council rewrote the rules after class meetings, teachers recorded "forty percent fewer rule-breaking incidents" the next term. This suggests that students respect rules they understand and feel they own. Instead of seeing the rules as something forced on them, they saw them as their own agreement.',
+  },
+  {
+    task: "Using the passage, write a body paragraph for an essay arguing that schools should limit homework for young children. Make a point, use evidence from the passage, and explain how it supports your point.",
+    source:
+      "Researchers compared primary schools that gave daily homework with schools that gave almost none. After three years, there was no clear difference in the children's test results. However, parents at the schools with daily homework reported more arguments at home and more children who said they disliked school.",
+    model:
+      'Daily homework does little to help young children and can make them unhappy. Researchers comparing primary schools found "no clear difference" in test results between schools that gave daily homework and those that gave almost none. At the same time, families with daily homework reported "more arguments at home." This shows that the homework was not improving learning but was damaging children\'s feelings about school, so the cost outweighs the benefit.',
+  },
 ];
 
 /** counterclaimBank asks for a paragraph that states an opposing view fairly and answers it. */
@@ -308,6 +429,42 @@ const counterclaimBank: readonly WritingItem[] = [
     task: "Your essay argues that students should help choose the books they read in class. Write a paragraph that states a counterclaim fairly and then rebuts it.",
     model:
       "Some teachers worry that students would pick only easy or silly books. That could happen if students had no guidance at all. But students can choose from a list of strong books the teacher has already approved. This way, students feel ownership of their reading, and teachers still make sure every book is worth the class's time.",
+  },
+
+  {
+    task: "Your essay argues that schools should teach first aid. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Some people argue that first aid is too serious a subject for children and should be left to trained adults. It is true that children cannot replace doctors or paramedics. However, first aid is about the simple steps that keep someone alive until help arrives, such as calling for an ambulance or placing a person on their side. Children are often the first on the scene, so they need these skills as much as anyone.",
+  },
+  {
+    task: "Your essay argues that cities should make buses and trains free. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Opponents argue that free public transport would cost cities too much money. This is a fair concern, because fares pay for drivers, fuel and repairs. However, cities already spend large sums on roads, traffic police and the health problems caused by pollution. If free transport takes cars off the road, some of these costs will fall, and the money can come from parking charges paid by drivers who still choose to drive.",
+  },
+  {
+    task: "Your essay argues that children under thirteen should not have social media accounts. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Some say that social media helps children keep in touch with friends and family. That is true, especially for families who live far apart. Yet children can stay in contact through supervised messaging apps or video calls with their parents nearby. These offer the benefits of connection without exposing young children to strangers, advertising and public comments.",
+  },
+  {
+    task: "Your essay argues that schools should keep paper textbooks rather than switch to tablets. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Supporters of tablets point out that one device can hold hundreds of books and is lighter to carry. This is a real advantage for students with heavy bags. However, tablets break, need charging and must be replaced every few years, and they tempt students with games and messages. Schools could solve the weight problem more cheaply by keeping a second set of textbooks in classrooms.",
+  },
+  {
+    task: "Your essay argues that students should help write their school's rules. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Critics worry that students would make rules that are too easy on themselves. It is understandable that adults fear students would vote to abolish homework or detentions. In practice, though, schools that involve students usually find that they take the task seriously and often suggest stricter rules than teachers expect. Teachers can also keep the final decision, so student input improves the rules without removing adult responsibility.",
+  },
+  {
+    task: "Your essay argues that towns should close their main streets to cars one day a month. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Some shop owners argue that closing the street to cars will keep customers away. This is a reasonable fear, since many shoppers drive into town. However, towns that have tried car-free days often report busier shops, because people on foot walk slowly, look in windows and stop for coffee. Clear signs and extra parking at the edge of town can also help drivers reach the center easily.",
+  },
+  {
+    task: "Your essay argues that primary schools should give less homework. Write a paragraph that states a counterclaim fairly and then rebuts it.",
+    model:
+      "Many parents believe homework teaches young children discipline and good study habits. Discipline is certainly important. However, children can learn responsibility through other activities, such as looking after a pet, practicing a sport or reading a book of their choice each night. These habits build discipline without the stress and arguments that long homework often brings.",
   },
 ];
 
@@ -378,6 +535,42 @@ const introBank: readonly WritingItem[] = [
     model:
       "Reading about a river is one thing; standing in it and catching a tiny fish in a net is another. Some lessons only come alive outside the classroom. Every class should take at least one field trip a year, because seeing things in person makes learning memorable and sparks new interests.",
   },
+
+  {
+    task: "Write the introduction of an essay arguing that schools should teach first aid.",
+    model:
+      "A man collapses at a bus stop, and the only person nearby is a teenager on the way home from school. What happens next may depend on whether that student has ever learned first aid. Every school should teach first aid, because students who know what to do in an emergency can save lives.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that cities should make buses and trains free.",
+    model:
+      "Every morning, long lines of cars wait at traffic lights while half-empty buses pass by. For many people, the cost of a ticket is one reason to drive instead. Cities should make buses and trains free, because free public transport would cut traffic, clean the air and help families who struggle to pay.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that children under thirteen should not have social media accounts.",
+    model:
+      "Many ten-year-olds now carry a phone, and many of them want the same apps as their older brothers and sisters. Yet these apps were designed for adults. Children under thirteen should not have social media accounts, because they are not ready to protect their privacy or to deal with online bullying.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that schools should keep paper textbooks.",
+    model:
+      "In many classrooms, the rustle of turning pages has been replaced by the glow of screens. Tablets may seem modern, but they are not always better. Schools should keep paper textbooks, because printed books are cheaper, last longer and help students concentrate.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that students should help write their school's rules.",
+    model:
+      "Most school rules are written by adults and simply handed to students on the first day. It is no surprise that many students see them as unfair. Students should help write their school's rules, because people respect rules they understand and helped to create.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that towns should close their main streets to cars one day a month.",
+    model:
+      "Imagine walking down the middle of your town's main street, hearing birds instead of engines. For one day, the road belongs to people. Towns should close their main streets to cars one day a month, because car-free days bring neighbors together, help local shops and clean the air.",
+  },
+  {
+    task: "Write the introduction of an essay arguing that primary schools should give less homework.",
+    model:
+      "At eight o'clock in the evening, many seven-year-olds are still at the kitchen table, struggling with worksheets while their parents grow frustrated. Is this really how young children learn best? Primary schools should give less homework, because children benefit more from play, reading for pleasure and rest.",
+  },
 ];
 
 /** conclusionBank asks for a conclusion that restates a thesis in new words and leaves a final thought. */
@@ -446,6 +639,42 @@ const conclusionBank: readonly WritingItem[] = [
     task: "Write the conclusion of an essay whose thesis is: Every class should take a field trip each year, because seeing things in person makes learning memorable.",
     model:
       "Years after they leave school, many adults still remember the day they visited a farm or a science museum. A single trip can turn a page in a textbook into something real. One day out of the classroom each year is a small price for a lesson that lasts a lifetime.",
+  },
+
+  {
+    task: "Write the conclusion of an essay whose thesis is: Every school should teach first aid, because emergencies can happen anywhere and quick help saves lives.",
+    model:
+      "Emergencies rarely give warning, and they do not wait for an adult to arrive. A few hours of first aid lessons can turn a frightened bystander into someone who knows exactly what to do. If schools teach these skills, the next person who collapses at a bus stop may be saved by a student.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Cities should make buses and trains free, because free transport cuts traffic, cleans the air and helps families with little money.",
+    model:
+      "Free public transport is more than a gift to passengers; it is an investment in the whole city. Fewer cars mean cleaner air and quieter streets, and families can spend their money on other needs. A city that removes the price of a ticket opens its streets to everyone.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Children under thirteen should not have social media accounts, because they cannot yet protect their privacy or handle online bullying.",
+    model:
+      "Childhood is short, and the online world will still be there when children are older. Waiting a few years gives them time to grow up, learn about privacy and build confidence offline. Protecting young children from social media is not about saying no forever, but about saying not yet.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Schools should keep paper textbooks, because printed books are cheaper, last longer and help students concentrate.",
+    model:
+      "Technology has an important place in schools, but it does not need to replace everything. A paper textbook costs less, never runs out of battery and keeps a student's attention on the page. Sometimes the simplest tool is still the best one for learning.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Students should help write their school's rules, because people follow rules they understand and helped to make.",
+    model:
+      "Rules work best when the people who follow them believe in them. By giving students a voice, schools can create rules that are fairer, clearer and more widely respected. In doing so, they also teach students how to take part in a democracy.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Towns should close their main streets to cars one day a month, because car-free days bring people together, help shops and clean the air.",
+    model:
+      "One day a month is a small change, but it can show a whole town what its streets could be. Neighbors meet, shops fill and the air smells fresh. A car-free day may be the first step toward a town designed for people instead of traffic.",
+  },
+  {
+    task: "Write the conclusion of an essay whose thesis is: Primary schools should give less homework, because young children learn more from play, reading for pleasure and rest.",
+    model:
+      "Young children have their whole school careers ahead of them, and there will be plenty of time for homework later. In the early years, play, books and family time build the curiosity and energy they need to learn. Giving them back their evenings may be the best lesson of all.",
   },
 ];
 
@@ -539,6 +768,56 @@ const revisionBank: readonly WritingItem[] = [
     source: "The storm was really bad. Lots of things happened. Some stuff got broken. It was very scary.",
     model:
       "The storm that hit our town last spring was the worst in twenty years. Wind tore shingles off roofs and snapped a huge oak tree in front of the library. Rain flooded the basement of the bakery, and the power was out for two days. We spent the first night huddled in the hallway, listening to branches crash against the windows.",
+  },
+
+  {
+    task: "This body paragraph gives its ideas in a confusing order. Revise it so that the ideas follow a clear order with transitions.",
+    source:
+      "Then we mixed the flour and the eggs. The cake came out of the oven golden and tall. First we bought the ingredients at the shop. We put the tin in the oven for forty minutes. Baking a cake with my dad is my favorite weekend activity.",
+    model:
+      "Baking a cake with my dad is my favorite weekend activity. First, we walk to the shop to buy the ingredients. Back home, we mix the flour and the eggs in a big bowl. Next, we pour the batter into a tin and bake it for forty minutes. Finally, the cake comes out of the oven golden and tall, and the whole kitchen smells sweet.",
+  },
+  {
+    task: "This body paragraph has no closing sentence and stops suddenly. Revise it so that it ends by bringing the reader back to its point.",
+    source:
+      "Our school should plant more trees around the playground. In summer, there is almost no shade, and students sit inside at break to avoid the heat. Trees would give cool places to rest. They would also make the playground greener and attract birds.",
+    model:
+      "Our school should plant more trees around the playground. In summer, there is almost no shade, and students sit inside at break to avoid the heat. Trees would give cool places to rest. They would also make the playground greener and attract birds. A few trees planted now would make our playground a place students want to be on every hot day for years to come.",
+  },
+  {
+    task: "This body paragraph gives an opinion with no reasons. Revise it so that it supports the opinion with at least two reasons.",
+    source:
+      "I think every town should have a public swimming pool. A pool would be really great. Everyone would like it. Towns without pools are missing out.",
+    model:
+      "I think every town should have a public swimming pool. First, a pool gives children a safe place to learn to swim, a skill that can save their lives near rivers or the sea. Second, swimming is excellent exercise for people of every age, including older people with sore joints. A public pool would keep the whole town healthier and safer.",
+  },
+  {
+    task: "This body paragraph gives no evidence for its point. Revise it so that it supports the point with a specific example or fact.",
+    source:
+      "Walking to school is good for children. It is better than going by car. Children who walk benefit a lot. Everyone should try it.",
+    model:
+      "Walking to school is good for children. A twenty-minute walk each way gives a child forty minutes of exercise before the day is over, which is more than half of what doctors recommend. Children who walk also arrive more alert, because the fresh air and movement wake them up. Swapping the car for a walk is an easy way to build a healthy habit.",
+  },
+  {
+    task: "This body paragraph wanders off its point. Revise it so that every sentence supports the topic sentence.",
+    source:
+      "Libraries are important for every community. They lend books for free to anyone with a card. My favorite book is about a dragon who learns to fly. Libraries also offer computers for people who do not have one at home. Dragons appear in stories from many countries.",
+    model:
+      "Libraries are important for every community. They lend books for free to anyone with a card, so even families with little money can read. Libraries also offer computers for people who do not have one at home, which helps them apply for jobs or finish homework. In these ways, a library gives everyone the same chance to learn.",
+  },
+  {
+    task: "This body paragraph repeats its evidence without explaining it. Revise it so that it explains how the evidence supports the point.",
+    source:
+      "Schools should have longer lunch breaks. A survey found that half of students do not finish their lunch. Half of students leave food on their plates. Many students cannot eat all their lunch in time.",
+    model:
+      "Schools should have longer lunch breaks. A survey found that half of students do not finish their lunch because the break is too short. This matters because students who leave lunch hungry find it harder to concentrate in the afternoon. A few extra minutes would let them eat properly and return to class with the energy they need to learn.",
+  },
+  {
+    task: "This body paragraph uses only vague words. Revise it so that it uses specific, precise words and details.",
+    source:
+      "The concert was amazing. The music was nice and the people were great. There were lots of cool things to see. It was a really fun time.",
+    model:
+      "The school concert was the best evening of the year. The orchestra opened with a fast, joyful march, and the trumpets were so loud that the windows hummed. Parents filled every seat and clapped along to the final song. When the lights came up, my little sister was still dancing in the aisle.",
   },
 ];
 

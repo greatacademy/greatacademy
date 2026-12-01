@@ -83,6 +83,55 @@ const fromNotesBank: readonly WritingItem[] = [
     model:
       "A class pet can teach students many lessons. Students take turns feeding it, so everyone shares the job. They learn what an animal needs to stay healthy, such as fresh water and a clean cage. Caring for the pet also teaches them to be gentle and patient.",
   },
+
+  {
+    task: "Turn these notes into a paragraph about why bees are important.",
+    source: "carry pollen from flower to flower; help fruit and vegetables grow; make honey",
+    model:
+      "Bees are much more important than their small size suggests. As they fly from flower to flower, they carry pollen that plants need to make seeds. Without this help, many fruits and vegetables would not grow. On top of all that, bees make the honey we spread on our toast.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why a school bus is useful.",
+    source: "picks up many children at once; fewer cars near the school; driver knows the safe route",
+    model:
+      "A school bus is a useful way to get to school. It picks up many children at once, so families do not each need to drive. That means fewer cars crowd the road near the school. The driver also knows the safest route and drives it every day.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why playing a musical instrument is good for you.",
+    source: "practice builds patience; music trains memory; playing with others teaches teamwork",
+    model:
+      "Playing a musical instrument is good for you in several ways. Practicing a hard piece day after day builds patience. Remembering notes and rhythms trains your memory. When you play in a band or orchestra, you also learn to work as part of a team.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why snow days are exciting.",
+    source: "school is closed; build snowmen and have snowball fights; drink hot chocolate afterwards",
+    model:
+      "Snow days are some of the most exciting days of winter. When school is closed, the whole day is suddenly free. Children rush outside to build snowmen and have snowball fights. Afterwards, everyone comes in to warm up with a mug of hot chocolate.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why camels can live in the desert.",
+    source: "store fat in their humps; can go days without water; wide feet do not sink in sand",
+    model:
+      "Camels are well suited to life in the desert. They store fat in their humps, which gives them energy when food is hard to find. They can go for days without drinking water. Their wide, flat feet also keep them from sinking into the soft sand.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why sleep matters for students.",
+    source: "the brain stores what you learned; you feel less grumpy; your body grows and heals",
+    model:
+      "Getting enough sleep matters a great deal for students. While you sleep, your brain stores what you learned during the day. A good night's rest also makes you less grumpy in the morning. In addition, sleep is when your body grows and heals.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why a map is useful on a hike.",
+    source: "shows the trails; warns of steep hills and rivers; helps you find the way back",
+    model:
+      "A map is one of the most useful things to carry on a hike. It shows which trails lead where, so you can choose the right one. It also warns you about steep hills and rivers ahead. Most importantly, a map helps you find your way back if you get lost.",
+  },
+  {
+    task: "Turn these notes into a paragraph about why children should wear helmets when cycling.",
+    source: "protects the head in a fall; required by law in many places; bright colors help drivers see you",
+    model:
+      "Every child should wear a helmet when riding a bike. If you fall, a helmet protects your head from serious injury. In many places, wearing one is also the law. A brightly colored helmet has another advantage: it helps drivers see you on the road.",
+  },
 ];
 
 /** detailBank asks for a paragraph that backs its point with specific details, examples or facts. */
@@ -146,6 +195,47 @@ const detailBank: readonly WritingItem[] = [
     task: "Write a paragraph about a game you like to play. Give at least one specific example of a time you played it.",
     model:
       "I love playing tag with my friends at the park. Last Saturday, I hid behind the slide while Omar searched for me, then dashed to the big oak tree, which was our safe base. Everyone laughed when he tripped over his own shoelace trying to catch me.",
+  },
+
+  {
+    task: "Write a paragraph about a holiday you enjoy. Give at least one specific detail about how you celebrate it.",
+    model:
+      "My favorite holiday is New Year's Eve. My whole family gathers at my aunt's house, and we cook dumplings together at the kitchen table. At midnight we go out onto the balcony to watch the fireworks light up the sky over the river.",
+  },
+  {
+    task: "Write a paragraph about a sport you like. Give at least one specific example of a time you played it.",
+    model:
+      "I love playing basketball. Last Saturday my team was losing by one point with ten seconds left. I passed the ball to my friend Leo, and he scored just as the buzzer sounded. We cheered so loudly that the coach covered his ears.",
+  },
+  {
+    task: "Write a paragraph about something you are proud of. Give at least one specific detail about what you did.",
+    model:
+      "I am proud that I finished reading my first long book. It had over two hundred pages, and at first I read only five pages a night. By the end I was reading a whole chapter before bed. When I closed the last page, I ran to tell my mom.",
+  },
+  {
+    task: "Write a paragraph about a room in your home. Give at least one specific detail about what is in it.",
+    model:
+      "My favorite room at home is the kitchen. A big wooden table stands in the middle, and a blue bowl of oranges always sits on it. In the morning, sunlight comes through the window over the sink and makes the whole room feel warm.",
+  },
+  {
+    task: "Write a paragraph about an interesting trip. Give at least one specific detail about something you saw.",
+    model:
+      "Last summer we took a trip to the seaside. On the second day, we walked along the rocks when the tide was out. In a small pool, I saw a bright orange starfish holding onto a stone. I watched it for a long time before we went back.",
+  },
+  {
+    task: "Write a paragraph about a family member. Give at least one specific example of something you do together.",
+    model:
+      "My grandfather is one of my favorite people. Every Sunday we walk to the park together and feed the ducks with old bread. He tells me stories about when he was a boy, like the time he fell into the pond trying to catch a frog.",
+  },
+  {
+    task: "Write a paragraph about a toy or object you treasure. Give at least one specific detail about it.",
+    model:
+      "My most treasured object is a small wooden box my uncle made for me. It has my name carved on the lid and smells like pine. Inside, I keep shells from the beach and a ticket from my first concert.",
+  },
+  {
+    task: "Write a paragraph about a rainy day. Give at least one specific detail about what you did.",
+    model:
+      "Last Sunday it rained all day, so we stayed inside. My sister and I built a fort out of blankets and chairs in the living room. We took a flashlight inside and read comic books while the rain drummed on the windows.",
   },
 ];
 
@@ -211,6 +301,47 @@ const fullBank: readonly WritingItem[] = [
     model:
       "Recycling matters because it helps protect the planet. When we recycle bottles and cans, they can be made into new things instead of filling landfills. Recycling paper means fewer trees are cut down. Our school collects enough cans each month to fill three big bins. Small habits like these add up to a cleaner world.",
   },
+
+  {
+    task: "Write a paragraph that explains why it is important to be kind to others.",
+    model:
+      "Being kind to others is important for everyone. A kind word can cheer up someone who is having a bad day. Kindness also helps people trust each other, so friendships grow stronger. When we are kind, others are more likely to be kind back, and the whole class becomes a happier place.",
+  },
+  {
+    task: "Write a paragraph that explains why children should help with chores at home.",
+    model:
+      "Children should help with chores at home. Doing chores teaches them skills they will need as adults, such as cooking and cleaning. It also shares the work, so parents are not doing everything alone. Most of all, helping at home shows children that they are an important part of the family.",
+  },
+  {
+    task: "Write a paragraph that explains why it is good to learn a second language.",
+    model:
+      "Learning a second language is a good idea for many reasons. It lets you talk with people from other countries and make new friends. It also helps you understand other cultures, their stories and their food. In the future, knowing two languages can even help you find a good job.",
+  },
+  {
+    task: "Write a paragraph that explains why we should protect wild animals.",
+    model:
+      "We should protect wild animals for several reasons. Every animal plays a part in nature, so losing one can harm many others. Some animals, like bees, help us grow food. Wild animals are also amazing to learn about, and future children deserve the chance to see them too.",
+  },
+  {
+    task: "Write a paragraph that explains why exercise is good for children.",
+    model:
+      "Exercise is good for children in many ways. It makes their hearts and muscles stronger. Running and playing also help them sleep better at night. Exercise is good for the mind as well, because it helps children feel happy and ready to learn.",
+  },
+  {
+    task: "Write a paragraph that explains why it is important to listen carefully in class.",
+    model:
+      "Listening carefully in class is very important. When you listen, you understand the lesson the first time, so homework is easier. You also hear the teacher's instructions and know exactly what to do. Finally, listening to classmates shows respect and helps you learn from their ideas.",
+  },
+  {
+    task: "Write a paragraph that explains why turning off lights saves more than money.",
+    model:
+      "Turning off the lights when you leave a room does more than save money. It uses less electricity, so power plants burn less fuel and make less pollution. It also helps bulbs last longer. A small habit like this helps both your family and the planet.",
+  },
+  {
+    task: "Write a paragraph that explains why gardens are good for neighborhoods.",
+    model:
+      "Gardens make neighborhoods better places to live. They add color and beauty to the streets. Gardens give birds and insects a place to live and find food. They also bring neighbors together, because people stop to talk, share vegetables and help each other.",
+  },
 ];
 
 /** opinionBank asks for a paragraph that states an opinion and backs it with reasons. */
@@ -275,6 +406,57 @@ const opinionBank: readonly WritingItem[] = [
     model:
       "In my opinion, summer is the better season. The long, warm days give us more time to play outside. There is also no school, so families can travel and visit relatives. That is why summer beats winter every year.",
   },
+
+  {
+    task: "Should children have a bedtime on weekends? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I think children should have a bedtime on weekends too. Getting enough sleep every night keeps them healthy and in a good mood. A regular bedtime also makes Monday mornings much easier. For these reasons, bedtime should not disappear on Saturday and Sunday.",
+  },
+  {
+    task: "Is it better to travel by train or by plane? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "In my opinion, traveling by train is better than flying. On a train, you can watch the countryside go by and walk around whenever you like. Trains also produce much less pollution than planes. That is why I would choose the train whenever the trip is not too long.",
+  },
+  {
+    task: "Should students be allowed to bring phones to school? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I believe students should not bring phones into class. Phones distract students from their lessons, even when they are only buzzing in a bag. Without phones, students also talk and play with each other more at break. For these reasons, phones should stay at home or in a locker.",
+  },
+  {
+    task: "Is it better to play a team sport or an individual sport? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I think team sports are better than individual sports. In a team, you learn to work with others and share both wins and losses. Team sports are also more fun, because you make friends while you play. That is why I would always choose soccer over running alone.",
+  },
+  {
+    task: "Should every classroom have a class pet? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "In my opinion, every classroom should have a class pet. Caring for a pet teaches students to be responsible, since they must feed it and clean its home. A pet also makes the classroom feel calm and friendly. For these reasons, a hamster or fish would be a great addition to any class.",
+  },
+  {
+    task: "Is it better to read paper books or e-books? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I prefer paper books to e-books. Turning real pages feels more special, and you can see how far you have read. Paper books also do not need batteries or hurt your eyes like a bright screen. That is why paper books are my choice for reading.",
+  },
+  {
+    task: "Should school start later in the morning? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I think school should start later in the morning. Many students are still sleepy at eight o'clock and cannot concentrate well. An extra hour of sleep would help them feel healthier and learn more. For these reasons, a later start would make school better for everyone.",
+  },
+  {
+    task: "Is it better to have a big family or a small family? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "In my opinion, a big family is better than a small one. With many brothers and sisters, there is always someone to play with. Big families also help each other with chores and problems. That is why I think growing up in a big family is a lot of fun.",
+  },
+  {
+    task: "Should children be paid for doing chores? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I do not think children should be paid for doing chores. Chores are part of being in a family, and parents are not paid for cooking or cleaning. Paying children might also make them refuse to help unless they get money. For these reasons, chores should be done without pay.",
+  },
+  {
+    task: "Is it better to go to the beach or to the mountains on holiday? Write a paragraph that gives your opinion and at least two reasons.",
+    model:
+      "I would rather go to the mountains than to the beach. In the mountains, you can hike, see waterfalls and breathe fresh, cool air. It is also much quieter than a crowded beach in summer. That is why the mountains are my favorite place for a holiday.",
+  },
 ];
 
 /** stepsBank asks for a paragraph that explains how to do something, step by step. */
@@ -338,6 +520,62 @@ const stepsBank: readonly WritingItem[] = [
     task: "Write a paragraph that explains how to wash your hands.",
     model:
       "Washing your hands properly keeps germs away. First, wet your hands with clean, warm water. Next, rub soap over your palms, the backs of your hands and between your fingers. Then keep scrubbing for about twenty seconds. Finally, rinse off the soap and dry your hands with a clean towel.",
+  },
+
+  {
+    task: "Write a paragraph that explains how to set the table for dinner.",
+    model:
+      "Setting the table for dinner is simple if you go step by step. First, place a plate in front of each chair. Next, put a fork on the left side of each plate. Then put a knife and a spoon on the right side. Finally, set a glass above the knife and add a napkin beside the fork.",
+  },
+  {
+    task: "Write a paragraph that explains how to make a cup of hot chocolate.",
+    model:
+      "Making a cup of hot chocolate is easy. First, ask an adult to help you heat a cup of milk. Next, stir in two spoons of cocoa powder and one spoon of sugar. Then keep stirring until the powder has dissolved. Finally, let it cool a little and add a marshmallow on top.",
+  },
+  {
+    task: "Write a paragraph that explains how to feed a pet cat.",
+    model:
+      "Feeding a pet cat takes only a few steps. First, wash the cat's bowl with warm water. Next, measure out the right amount of food from the bag or tin. Then put the bowl in the same quiet place as always. Finally, fill a second bowl with fresh water so your cat can drink.",
+  },
+  {
+    task: "Write a paragraph that explains how to pack a school bag.",
+    model:
+      "Packing your school bag the night before saves time in the morning. First, check your timetable to see which lessons you have. Next, put in the books and notebooks for those lessons. Then add your pencil case, water bottle and any homework. Finally, zip up the bag and leave it by the door.",
+  },
+  {
+    task: "Write a paragraph that explains how to make your bed.",
+    model:
+      "Making your bed only takes a minute. First, pull the bottom sheet tight so there are no wrinkles. Next, pull the blanket or duvet up to the top of the bed. Then smooth it out with your hands. Finally, fluff up the pillow and place it neatly at the head of the bed.",
+  },
+  {
+    task: "Write a paragraph that explains how to draw a simple cat.",
+    model:
+      "Drawing a simple cat is fun and easy. First, draw a circle for the head. Next, add two triangles on top for the ears. Then draw a bigger oval below the head for the body. After that, add eyes, a nose and whiskers to the face. Finally, draw a long curved tail.",
+  },
+  {
+    task: "Write a paragraph that explains how to water a houseplant.",
+    model:
+      "Watering a houseplant the right way keeps it healthy. First, push your finger into the soil to check if it is dry. If it is, fill a watering can with room-temperature water. Next, pour the water slowly around the base of the plant. Finally, stop when water starts to drip from the bottom of the pot.",
+  },
+  {
+    task: "Write a paragraph that explains how to make a fruit salad.",
+    model:
+      "Making a fruit salad is quick and healthy. First, wash all the fruit carefully. Next, ask an adult to help you peel and cut it into small pieces. Then put all the pieces into a big bowl. Finally, squeeze a little orange juice over the top and stir gently.",
+  },
+  {
+    task: "Write a paragraph that explains how to tie your shoelaces.",
+    model:
+      "Tying your shoelaces takes practice, but the steps are simple. First, cross the two laces and pull one under the other to make a knot. Next, make a loop with one lace. Then wrap the other lace around the loop. Finally, push it through the hole and pull both loops tight.",
+  },
+  {
+    task: "Write a paragraph that explains how to clean up after painting.",
+    model:
+      "Cleaning up after painting is an important part of the job. First, put the lids back on all the paint pots. Next, rinse your brushes in water until it runs clear. Then wipe the table with a damp cloth. Finally, lay your painting somewhere flat to dry.",
+  },
+  {
+    task: "Write a paragraph that explains how to plant a tree.",
+    model:
+      "Planting a tree is hard work, but the steps are clear. First, choose a sunny spot with plenty of space. Next, dig a hole twice as wide as the tree's roots. Then place the tree in the hole and fill it back in with soil. Finally, press the soil down and water the tree well.",
   },
 ];
 

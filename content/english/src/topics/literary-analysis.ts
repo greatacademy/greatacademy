@@ -522,6 +522,56 @@ const analysisBank: readonly WritingItem[] = [
     model:
       'Aunt June\'s words reveal that she is warm and quick to turn a disaster into a happy memory. Instead of scolding, she sits on the floor and says, "it tastes the same from down here." Her joke tells the narrator that the mistake does not matter and that the cake is still worth enjoying. Because the "whole family was on the floor, laughing" within a minute, the reader sees that her kindness changes the mood of everyone around her.',
   },
+
+  {
+    task: "Write a paragraph that makes a claim about what the passage shows about Tomas, and support it with a quotation.",
+    source:
+      'Tomas found the wallet on the bus seat, thick with notes. He looked around; no one was watching. For a long moment he held it in both hands. Then he walked to the front and gave it to the driver. "Someone will be missing this," he said.',
+    model:
+      'The passage shows that Tomas is honest even when no one would know otherwise. The writer makes the temptation clear: the wallet is "thick with notes," and "no one was watching." Tomas\'s pause, holding it "for a long moment," shows that the choice is not easy for him. Yet his words, "Someone will be missing this," reveal that he thinks first about the owner\'s loss rather than his own gain.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about how the writer creates a peaceful mood in the passage, and support it with a quotation.",
+    source:
+      "The lake lay perfectly still in the early light. A heron stood on one leg in the shallows, and mist drifted slowly between the pines. Somewhere across the water, a single bird sang, and then the morning was quiet again.",
+    model:
+      'The writer creates a peaceful mood through stillness and soft, slow movement. The lake lies "perfectly still," and the mist "drifted slowly between the pines," so nothing in the scene hurries. The single bird that sings before "the morning was quiet again" makes the silence feel even deeper. Together, these details invite the reader to slow down and share the calm of the place.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about what the old bridge stands for in the passage, and support it with a quotation.",
+    source:
+      "The old bridge had joined the two villages for three hundred years. Grandfather said that his father had met his mother on it, and that every wedding party still crossed it. When the council announced it would be torn down, he walked across it one last time, very slowly.",
+    model:
+      'In the passage, the old bridge stands for the connection between people and generations. It has "joined the two villages for three hundred years," and Grandfather\'s parents met on it, so it carries family history as well as travelers. Because "every wedding party still crossed it," the bridge also represents new families being formed. Grandfather\'s slow last walk shows that losing the bridge feels like losing part of the community\'s memory.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about how the writer shows that Ana is disappointed, and support it with a quotation.",
+    source:
+      "Ana opened the letter at the kitchen table. She read it once, then again. Then she folded it carefully into a small square, put it in her pocket and went to wash the dishes, though they were already clean.",
+    model:
+      'The writer shows Ana\'s disappointment through her actions rather than her words. She reads the letter "once, then again," as if hoping it might say something different the second time. She then folds it "into a small square," hiding it away. The final detail, that she washes dishes "though they were already clean," suggests she needs something to do with her hands so she does not have to think about the news.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about how the writer builds tension in the passage, and support it with a quotation.",
+    source:
+      "The rope creaked. Leo looked down at the river, fifty meters below, and then at the far side of the gorge. Halfway across, a board in the bridge was missing. He took one step. The whole bridge swayed.",
+    model:
+      'The writer builds tension with short sentences and a growing sense of danger. Sentences such as "The rope creaked" and "He took one step" are brief, which makes the reader read in small, nervous bursts. The detail that the river is "fifty meters below" and that "a board in the bridge was missing" shows what could go wrong. When "The whole bridge swayed," the reader feels Leo\'s fear and wants to know whether he will make it across.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about how Mr. Grant's actions reveal his character, and support it with a quotation.",
+    source:
+      "Every morning, Mr. Grant swept the pavement outside his shop, and then he swept the pavement outside the empty shop next door too. When children dropped their ice creams, he handed them a new one without a word and waved away their coins.",
+    model:
+      'Mr. Grant\'s actions reveal a quiet generosity. He sweeps not only his own pavement but also the one "outside the empty shop next door," caring for a space that is not his responsibility. When children drop their ice creams, he gives them new ones "without a word" and waves away their coins. The writer suggests that Mr. Grant helps others not for praise or profit, but simply because he believes it is right.',
+  },
+  {
+    task: "Write a paragraph that makes a claim about what the passage shows about the relationship between the sisters, and support it with a quotation.",
+    source:
+      "Maya and Jo argued about everything: the radio, the bathroom, the last slice of toast. But when Jo fell off her bike and cut her knee, it was Maya who ran the whole way home with her, holding her hand and telling her silly jokes until she stopped crying.",
+    model:
+      'The passage shows that, beneath their arguments, the sisters care deeply for each other. The list of their fights, about "the radio, the bathroom, the last slice of toast," shows that they disagree over small, everyday things. However, when Jo is hurt, Maya "ran the whole way home with her, holding her hand." The writer contrasts these moments to suggest that their quarrels are only on the surface, while their love is what matters when it counts.',
+  },
 ];
 
 /** literaryAnalysisTopics are the topics of literary analysis for grades 6 to 8. */

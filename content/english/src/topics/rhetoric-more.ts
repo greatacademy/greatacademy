@@ -310,6 +310,63 @@ export const rhetoricalAnalysisMore: readonly WritingItem[] = [
     model:
       'The writer persuades by turning a daily habit into a shocking total and then letting rhetorical questions do the work. The calculation moves from "four hours a day" to "about ten years over a lifetime," and the short repetition "Ten years." forces the reader to pause on the number. The questions that follow, such as "Learn a language?" and "Visit your grandparents more often?", invite readers to imagine what they are losing, so they reach the writer\'s conclusion on their own.',
   },
+
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "I was ten when the factory closed. I watched my father sit at the kitchen table every evening, reading job advertisements that were never for him. Tonight, I am asking you to vote for the training center, so that no other child has to watch that.",
+    model:
+      'The speaker persuades through a personal story that appeals to the audience\'s emotions. By recalling being "ten when the factory closed," he lets listeners see the loss through a child\'s eyes. The image of his father "reading job advertisements that were never for him" makes unemployment feel painful and personal rather than abstract. His closing words, "so that no other child has to watch that," turn sympathy into a reason to vote.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "A single dripping tap wastes more than ten thousand liters of water a year. That is enough to fill a hundred bathtubs. Fixing it costs the price of a washer and five minutes of your time.",
+    model:
+      'The writer persuades through logos, using numbers that make a small problem look large. The figure "more than ten thousand liters" is hard to imagine, so the writer translates it into "a hundred bathtubs," an image every reader can picture. Ending with how cheap the solution is, "the price of a washer and five minutes of your time," makes inaction seem foolish. The reader is left feeling that fixing a tap is both important and easy.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "They told us girls could not play football. They told us there was no money for a team. They told us no one would come to watch. Look around you tonight: five hundred people came to watch.",
+    model:
+      'The speaker persuades through repetition and a powerful final contrast. The phrase "They told us" is repeated three times, building a list of doubts that the audience starts to resent. The final sentence breaks the pattern: "Look around you tonight: five hundred people came to watch." By pointing to the crowd itself as evidence, the speaker proves the doubters wrong in a way no one in the room can deny.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "Some say that a new library is a luxury we cannot afford. But what is the cost of a child who never learns to love reading? What is the cost of an adult who cannot find information about a job? A library is not a luxury; it is an investment.",
+    model:
+      'The writer persuades by answering an objection and then reframing the issue. He first admits the counterargument that a library is "a luxury we cannot afford." He then asks two rhetorical questions about the "cost" of not having one, forcing readers to think about hidden losses. The final antithesis, "A library is not a luxury; it is an investment," replaces the idea of spending with the idea of gaining, which makes the project sound sensible.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "As a firefighter for twenty-five years, I have carried children out of burning houses. In almost every case, the smoke alarm had no battery. A battery costs two dollars. Please check yours tonight.",
+    model:
+      'The speaker persuades by combining ethos with a stark, simple fact. Opening with "As a firefighter for twenty-five years" establishes her authority, so the audience trusts what follows. The detail that "the smoke alarm had no battery" in almost every case makes the danger real. Contrasting this with "A battery costs two dollars" shows how little effort could prevent disaster, and the direct request, "Please check yours tonight," gives the audience something to do immediately.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "Imagine a city where you can hear birdsong at rush hour, where children cycle safely to school and where the air smells of trees instead of exhaust. This is not a dream. Copenhagen and Amsterdam already live it.",
+    model:
+      'The writer persuades by inviting the reader to imagine a better city and then proving it is possible. The opening command "Imagine" draws the reader into vivid sensory images, such as "birdsong at rush hour" and air that "smells of trees instead of exhaust." The short sentence "This is not a dream" turns the vision into reality. Naming real cities, "Copenhagen and Amsterdam," adds evidence and makes the reader feel that their own city could do the same.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "Every one of you has a teacher you remember. Maybe she stayed late to help you with fractions. Maybe he lent you a book that changed your life. Those teachers are leaving the profession, and tonight we can give them a reason to stay.",
+    model:
+      'The speaker persuades by appealing to shared memories. By saying "Every one of you has a teacher you remember," she makes each listener think of a real person who helped them. The examples of a teacher who "stayed late to help you with fractions" or "lent you a book that changed your life" are specific enough to feel true for many people. This emotional connection makes the final call to action feel like a way to repay a personal debt.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "The company says the new road will create jobs. It will: about forty, for two years. It will also destroy a forest that has stood for four hundred years and that will never grow back in our lifetimes.",
+    model:
+      'The writer persuades through a sharp contrast in time and scale. He accepts the company\'s claim briefly, "It will: about forty, for two years," but the small numbers make the benefit seem minor and short-lived. He then sets this against a forest that "has stood for four hundred years." The phrase "will never grow back in our lifetimes" emphasizes that the loss is permanent, so the reader sees the trade as deeply unequal.',
+  },
 ];
 
 /** synthesisMore are more pairs of sources to bring together in support of one claim. */
@@ -341,5 +398,62 @@ export const synthesisMore: readonly WritingItem[] = [
       "Source A: The town library reports that half of its visitors use its free computers to apply for jobs. Source B: A national survey found that children who visit libraries regularly read more books each year.",
     model:
       'Towns should keep their libraries open, because libraries serve both adults and children in ways nothing else does. Source A reports that half of visitors use the free computers "to apply for jobs," so the library helps adults find work. Source B shows that children who visit regularly "read more books each year." Together, the sources show that the library supports a town at every age, from a child\'s first books to an adult\'s next job.',
+  },
+
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether schools should teach cooking. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: A health report found that teenagers who could cook ate twice as many vegetables as those who could not. Source B: A survey of young adults living alone found that most spent more on takeaway food than on groceries.",
+    model:
+      'Schools should teach cooking, because it shapes both health and money habits. Source A reports that teenagers who could cook "ate twice as many vegetables," showing that cooking skills lead to better diets. Source B reveals what happens without those skills: most young adults living alone "spent more on takeaway food than on groceries." Together, the sources suggest that learning to cook at school could make young people healthier and help them save money when they leave home.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether cities should make public transport cheaper. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: When one city cut bus fares in half, the number of passengers rose by forty percent. Source B: Traffic studies show that every full bus can take up to fifty cars off the road.",
+    model:
+      'Cities should make public transport cheaper, because lower fares can reduce traffic. Source A shows that halving fares made passenger numbers rise "by forty percent," so price clearly affects people\'s choices. Source B explains why this matters: a full bus "can take up to fifty cars off the road." Read together, the sources show a chain of effects in which cheaper fares fill buses, and full buses empty roads.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether students should take part in school sports. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: A study found that students who played a school sport were more likely to finish secondary school. Source B: Coaches report that team members learn to manage their time because they must balance practice and homework.",
+    model:
+      'Students should take part in school sports, because sport builds habits that help them succeed. Source A finds that students who played a school sport were "more likely to finish secondary school." Source B offers a reason for this: team members "learn to manage their time" as they balance practice and homework. Together, the sources suggest that the discipline learned on the field carries over into the classroom.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether towns should protect local farmland. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Local farms supply about a third of the vegetables sold in the town market. Source B: A planning report warns that housing developments have covered a fifth of the area's farmland in ten years.",
+    model:
+      'Towns should protect local farmland, because it feeds the community and is disappearing quickly. Source A shows how much the town depends on farms, which supply "about a third of the vegetables" sold at the market. Source B warns that development has covered "a fifth of the area\'s farmland in ten years." Taken together, the sources reveal a risk: if farmland continues to vanish, the town will lose much of its fresh, local food.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether schools should start each day with exercise. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Researchers found that ten minutes of exercise before class improved students' attention for the next hour. Source B: Teachers at a school with morning exercise reported fewer behavior problems in the first lesson.",
+    model:
+      'Schools should start each day with exercise, because it prepares students to learn. Source A reports that ten minutes of exercise "improved students\' attention for the next hour." Source B shows a related effect seen by teachers: "fewer behavior problems in the first lesson." The two sources support each other, as better attention, measured by researchers, appears in the classroom as calmer, more focused students.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether people should buy fewer new clothes. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Making one cotton T-shirt uses about 2,700 liters of water. Source B: A survey found that the average person wears a piece of clothing only seven times before throwing it away.",
+    model:
+      'People should buy fewer new clothes, because the resources used to make them are often wasted. Source A states that a single T-shirt uses "about 2,700 liters of water." Source B shows how briefly clothes are used, worn "only seven times before throwing it away." Combined, the sources show how wasteful this is: huge amounts of water are spent on clothes that are thrown away almost as soon as they are bought.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether children should learn to swim at school. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Health officials report that drowning is one of the leading causes of accidental death among children. Source B: In a town that gave free school swimming lessons, the number of children who could swim fifty meters doubled in five years.",
+    model:
+      'Children should learn to swim at school, because lessons save lives. Source A warns that drowning is "one of the leading causes of accidental death among children." Source B shows that school programs work, since the number of children able to swim fifty meters "doubled in five years." Together, the sources identify a serious danger and a proven way to reduce it.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether cities should plant rooftop gardens. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Rooftop gardens can lower the temperature inside a building by several degrees in summer. Source B: A city program found that rooftop gardens absorbed much of the rainwater that would otherwise flood the streets.",
+    model:
+      'Cities should plant rooftop gardens, because they protect buildings from both heat and floods. Source A explains that rooftop gardens can lower indoor temperatures "by several degrees in summer," reducing the need for air conditioning. Source B adds that they absorb "much of the rainwater that would otherwise flood the streets." Read together, the sources show that a single green roof can help a city cope with two effects of extreme weather.',
   },
 ];

@@ -223,6 +223,12 @@ const butBank: readonly WritingItem[] = [
     source: "The gift box was very big.",
     model: "The gift box was very big, but there was only a tiny ring inside.",
   },
+
+  {
+    task: "Expand this sentence with but and a contrast of your own.",
+    source: "My brother is very young.",
+    model: "My brother is very young, but he can already read short books.",
+  },
 ];
 
 /** soBank asks for a result that follows from a short sentence. */

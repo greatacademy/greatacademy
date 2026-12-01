@@ -592,6 +592,63 @@ const rhetoricalAnalysisBank: readonly WritingItem[] = [
       'The writer persuades through a simple cost comparison that any family can follow. Setting "forty dollars a month" against a tank of gas that "costs more than that in a week" makes the bus seem obviously cheaper. The plain, numerical style suggests the writer is reasoning rather than selling. By adding that passes would "take cars off the road at the busiest hour," the writer gives a second benefit for readers who are not parents.',
   },
   ...rhetoricalAnalysisMore,
+
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "Ten years ago, this park was a car park. People said it could never be green. Today, three hundred trees grow here, and on Sunday mornings you cannot find an empty bench. What we did once, we can do again on Mill Street.",
+    model:
+      'The speaker persuades by using a past success as proof of what is possible. The contrast between "a car park" and "three hundred trees" shows how complete the change was. Mentioning that "People said it could never be green" reminds the audience that doubters were wrong before. The final sentence, "What we did once, we can do again," turns pride in the past into confidence about the new project.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "Every day, the average family throws away food worth three dollars. That is more than a thousand dollars a year: a holiday, a new bicycle, a month of rent. All of it goes into the bin.",
+    model:
+      'The writer persuades by turning a small daily loss into a large, concrete one. The modest figure of "three dollars" a day becomes "more than a thousand dollars a year," which surprises the reader. The list "a holiday, a new bicycle, a month of rent" helps readers imagine exactly what they are losing. Ending with "All of it goes into the bin" makes the waste feel both foolish and painful.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "I am sixteen years old. I cannot vote. I cannot run for office. But I will live with the results of this decision for the next sixty years. Will you?",
+    model:
+      'The speaker persuades by emphasizing her age and the long-term stakes. Short, repeated sentences, "I cannot vote. I cannot run for office," stress how powerless young people are. She then contrasts this with living with the decision "for the next sixty years," reminding the older audience that they will not face its full consequences. The final question, "Will you?", challenges them to think about whose future they are deciding.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "Scientists at five universities, studying more than ten thousand children over twenty years, have reached the same conclusion: children who play outside every day are healthier, happier and do better at school.",
+    model:
+      'The writer persuades by building credibility through the size and range of the research. Phrases such as "five universities," "more than ten thousand children" and "twenty years" suggest that the evidence is broad and reliable, not the opinion of one person. The phrase "reached the same conclusion" implies that experts agree. The list "healthier, happier and do better at school" then shows that outdoor play benefits almost every part of a child\'s life.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "Some of you will say this is not our problem. The flood happened in another town. But rivers do not stop at town borders, and neither should our help.",
+    model:
+      'The speaker persuades by anticipating an objection and answering it with a vivid comparison. He first voices the audience\'s possible thought that "this is not our problem." He then uses the image that "rivers do not stop at town borders," which is both literally true and symbolically powerful. Linking this to "neither should our help" makes the audience see generosity as natural and as something that might one day be returned.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "The council calls it a small fee. For a family on the minimum wage, it is two hours of work. For a single parent with three children, it is a week of school lunches. Small to whom?",
+    model:
+      'The writer persuades by challenging the council\'s choice of words. She repeats the phrase "small fee" and then shows what it means for real people: "two hours of work" or "a week of school lunches." These concrete examples make the fee feel heavy. The final short question, "Small to whom?", suggests that the council is out of touch with ordinary families.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the speaker tries to persuade the audience. Name a choice the speaker makes, quote it, and explain its effect.",
+    source:
+      "We are the first generation to feel the effects of climate change and the last that can do something about it. Not our grandchildren. Us. Now.",
+    model:
+      'The speaker persuades through urgency and contrast. The parallel structure "the first generation" and "the last that can do something" makes the present moment feel unique and decisive. The fragments "Not our grandchildren. Us. Now." are short and forceful, removing any excuse to delay. By using "we" and "us," the speaker makes the audience share the responsibility.',
+  },
+  {
+    task: "Write a paragraph that analyzes how the writer tries to persuade the reader. Name a choice the writer makes, quote it, and explain its effect.",
+    source:
+      "Our school spends twelve thousand dollars a year on printer paper. Most of it ends up in recycling bins by Friday. Digital homework would save the money, the trees and the time spent at the photocopier.",
+    model:
+      'The writer persuades through logos, using a specific cost to show waste. The figure "twelve thousand dollars a year" grabs attention, and the detail that most paper "ends up in recycling bins by Friday" shows how quickly it becomes useless. The list "the money, the trees and the time" presents three different benefits in one sentence, making the proposal seem sensible from every angle.',
+  },
 ];
 
 /** synthesisBank asks for a paragraph that brings two sources together in support of one claim. */
@@ -653,6 +710,63 @@ const synthesisBank: readonly WritingItem[] = [
       'Community service helps students grow and opens doors for their future. Source A finds that teenage volunteers "felt more connected to their communities," a sense of belonging that supports their well-being. Source B shows that this service is also noticed, since admissions officers "value applicants who have served others." The sources together show that service rewards students in the present and later on.',
   },
   ...synthesisMore,
+
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether schools should ban sugary drinks. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Dentists report that children who drink sugary drinks every day have twice as many cavities. Source B: After one school removed sugary drinks from its vending machines, students drank more water at lunch.",
+    model:
+      'Schools should ban sugary drinks, because doing so protects students\' health and changes their habits. Source A reports that daily sugary drinks lead to "twice as many cavities." Source B shows that a ban can work: students "drank more water at lunch" once the drinks were gone. Together, the sources show both the harm of sugary drinks and a simple, effective way to reduce it.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether students should learn to code. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: A labor report predicts that most new jobs in the next decade will require basic digital skills. Source B: Teachers say that students who learn to code become better at breaking big problems into small steps.",
+    model:
+      'Students should learn to code, because it prepares them for future jobs and sharpens their thinking. Source A predicts that most new jobs "will require basic digital skills." Source B explains another benefit: coding helps students break "big problems into small steps." Read together, the sources suggest that coding teaches a way of thinking that will be valuable in many kinds of work, not just in technology.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether towns should add more street lighting. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Police in one town recorded a drop in street crime after new lights were installed. Source B: A survey found that older residents felt safer walking in the evening on well-lit streets.",
+    model:
+      'Towns should add more street lighting, because it makes streets both safer and more welcoming. Source A shows a measurable result, a "drop in street crime" after new lights went up. Source B adds the human side: older residents "felt safer walking in the evening." Together, the sources suggest that lighting reduces real danger and also the fear that keeps people at home.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether schools should offer music lessons. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: A study found that children who learned an instrument had stronger memories. Source B: Students in a school orchestra said playing together made them feel part of a team.",
+    model:
+      'Schools should offer music lessons, because music develops both the mind and friendships. Source A shows that learning an instrument gives children "stronger memories," which helps in every subject. Source B points to a social benefit, as orchestra members "feel part of a team." Together, the sources show that music lessons support students\' learning and their sense of belonging at the same time.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether cities should limit cars in the center. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Air quality tests showed pollution in a city center fell by a third after cars were limited. Source B: Shopkeepers reported more visitors after the main street became pedestrian-only.",
+    model:
+      'Cities should limit cars in the center, because it improves health without hurting business. Source A finds that pollution "fell by a third" after cars were limited. Source B answers a common worry by showing that shopkeepers saw "more visitors" once the street was pedestrian-only. Together, the sources show that cleaner air and busy shops can go hand in hand.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether students should get more sleep. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Doctors recommend that teenagers sleep eight to ten hours a night. Source B: A survey found that most teenagers sleep fewer than seven hours on school nights.",
+    model:
+      'Students should get more sleep, because most are not getting what their bodies need. Source A sets the standard: teenagers need "eight to ten hours a night." Source B shows the gap, since most teenagers sleep "fewer than seven hours on school nights." Read together, the sources reveal that the typical teenager loses at least an hour of necessary sleep every school night.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether people should repair things instead of replacing them. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: A report found that the world throws away about fifty million tons of electronic waste each year. Source B: Repair cafés, where volunteers fix broken items for free, report that they can mend about two thirds of what people bring.",
+    model:
+      'People should repair things instead of replacing them, because most broken items can be saved. Source A shows the size of the problem: about "fifty million tons of electronic waste each year." Source B shows a practical answer, as repair cafés can mend "about two thirds" of the items brought in. Together, the sources suggest that much of the world\'s waste comes from throwing away things that could still be fixed.',
+  },
+  {
+    task: "Using both sources, write a paragraph that supports a claim about whether schools should have longer breaks. Use evidence from each source and explain how they work together.",
+    source:
+      "Source A: Researchers found that students remembered more of a lesson when it was followed by a short break. Source B: Teachers at a school with longer breaks reported fewer fights in the classroom.",
+    model:
+      'Schools should have longer breaks, because rest improves both learning and behavior. Source A shows that students "remembered more of a lesson" when it was followed by a break. Source B reports a related benefit: teachers saw "fewer fights in the classroom." Together, the sources suggest that time to rest helps students\' minds and moods, making lessons more effective for everyone.',
+  },
 ];
 
 /** rhetoricTopics are the topics of rhetoric, literature and composition for grades 9 to 12. */
