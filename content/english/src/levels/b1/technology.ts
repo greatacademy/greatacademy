@@ -564,7 +564,7 @@ const machines = vocabularyTopic({
     ),
     word(
       "depend depends depended depending",
-      "to need someone or something (depend on); to change because of something (it depends)",
+      "to need someone or something; to change because of something else",
       "依靠；取决于",
       '"Are you coming?" "It {depends} on the weather: if it rains, I\'ll stay home."|operates focuses | Many old people {depend} on their families for food and money. | We humans {depend} on electricity for almost everything we do.',
       "operate focus",
@@ -572,7 +572,7 @@ const machines = vocabularyTopic({
     ),
     word(
       "rely relies relied relying",
-      "to need someone or something, or to trust that they will help you (rely on)",
+      "to need someone or something, or to trust that they will help you",
       "依赖；信赖",
       "You can {rely} on me: I'll be there to help, I promise. | Too many students {rely} on their phones to do sums. | Farmers {rely} on rain for their crops.",
       "operate focus",

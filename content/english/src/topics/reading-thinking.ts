@@ -19,12 +19,12 @@ const inferenceBank: readonly ChoiceItem[] = [
   [
     "Mia shook the water off her umbrella and left her muddy boots by the door.",
     "It was raining outside.",
-    ["Mia had been swimming.", "Mia bought new boots."],
+    ["Mia had been swimming in a lake.", "Mia had just bought new boots."],
   ],
   [
     "Carlos stared at the clock, tapped his foot and checked the door every few seconds.",
     "Carlos was waiting for someone and growing impatient.",
-    ["Carlos was asleep.", "Carlos was fixing the clock."],
+    ["Carlos was relaxed and in no hurry at all.", "Carlos was fixing the clock for his teacher."],
   ],
   [
     "The cookies were gone, the jar lid was on the floor, and the dog had crumbs on its nose.",
@@ -34,17 +34,17 @@ const inferenceBank: readonly ChoiceItem[] = [
   [
     "When the teacher handed back the tests, Priya smiled, hugged her paper and ran to show her friend.",
     "Priya did well on her test.",
-    ["Priya failed her test.", "Priya lost her test."],
+    ["Priya failed her test and felt upset.", "Priya lost her test on the way home."],
   ],
   [
     "The leaves had turned red and gold, and Grandpa pulled on his thick sweater before going out to rake.",
     "It was autumn and cool outside.",
-    ["It was the middle of summer.", "Grandpa was going swimming."],
+    ["It was the hottest part of the summer.", "Grandpa was going swimming in the lake."],
   ],
   [
     "The stadium lights were on, the crowd was roaring, and both teams ran onto the field.",
     "A game was about to begin.",
-    ["The stadium was closed.", "The game had already ended."],
+    ["The stadium was closed for the night.", "The game had already ended."],
   ],
   [
     "Leo yawned, rubbed his eyes and read the same page three times.",
@@ -54,12 +54,12 @@ const inferenceBank: readonly ChoiceItem[] = [
   [
     "The baby's face was red, she pushed the spoon away and cried for her bottle.",
     "The baby did not want the food on the spoon.",
-    ["The baby was hungry for the spoon's food.", "The baby was asleep."],
+    ["The baby wanted more of the food on the spoon.", "The baby was fast asleep in her crib."],
   ],
   [
     "Smoke rose from the kitchen, the alarm beeped, and Dad rushed to open the window.",
     "Something on the stove was burning.",
-    ["Dad was baking a perfect cake.", "The alarm was being tested."],
+    ["Dad was baking a perfect cake for dinner.", "The alarm was being tested by Dad."],
   ],
 ];
 
@@ -67,7 +67,7 @@ const evidenceBank: readonly ChoiceItem[] = [
   [
     "Inference: The family was going on a long trip.",
     "They loaded four suitcases into the car and filled the tank with gas.",
-    ["They ate breakfast at the table.", "The car was painted blue."],
+    ["They ate breakfast at the table.", "The car was painted blue and had a small dent in one door."],
   ],
   [
     "Inference: Ana was nervous about her speech.",
@@ -77,7 +77,7 @@ const evidenceBank: readonly ChoiceItem[] = [
   [
     "Inference: The garden had not been cared for in a long time.",
     "Weeds grew taller than the fence, and the flowers were brown and dry.",
-    ["The garden was behind the house.", "The garden had a stone path."],
+    ["The garden was behind the house, next to a small wooden shed.", "The garden had a stone path."],
   ],
   [
     "Inference: The puppy was new to the house.",
@@ -87,7 +87,7 @@ const evidenceBank: readonly ChoiceItem[] = [
   [
     "Inference: It was very cold that morning.",
     "Frost covered the car windows, and everyone's breath made clouds.",
-    ["The bus came at seven.", "The children walked to school."],
+    ["The bus came at seven, and the children walked to the corner to meet it.", "The children walked to school."],
   ],
   [
     "Inference: Sam had practiced the song many times.",
@@ -97,7 +97,7 @@ const evidenceBank: readonly ChoiceItem[] = [
   [
     "Inference: The store was about to close.",
     "Workers were turning off lights and stacking chairs in the cafe.",
-    ["The store sold shoes and shirts.", "The store had large windows."],
+    ["The store sold shoes, shirts and coats for the whole family.", "The store had large windows."],
   ],
   [
     "Inference: The river had flooded recently.",

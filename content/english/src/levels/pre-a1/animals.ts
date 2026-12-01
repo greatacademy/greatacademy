@@ -295,14 +295,14 @@ const littleWords = vocabularyTopic({
     ),
     word(
       "at",
-      "in or near a place; at a time",
+      "in or near a place; used with clock times",
       "在（某地或某时）",
       "I am {at} school. | Look {at} me! | We eat lunch {at} twelve.",
       "to of",
     ),
     word(
       "of",
-      "that belongs to; that is part of",
+      "belonging to; showing who has something or what it holds",
       "……的",
       "This is a picture {of} my family. | A cup {of} tea, please. | One {of} my friends is from China.",
       "at to",

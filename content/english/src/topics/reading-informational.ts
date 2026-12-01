@@ -19,7 +19,7 @@ const mainIdeaBank: readonly ChoiceItem[] = [
   [
     "Sea otters often float on their backs. They sleep this way, holding paws so they do not drift apart. They also eat on their backs, using their bellies as tables, and mothers carry their babies on their chests.",
     "Sea otters do many things while floating on their backs.",
-    ["Sea otters hold paws when they sleep.", "Sea otters live in the ocean."],
+    ["Sea otters hold paws when they sleep so they do not drift.", "Sea otters live in the ocean."],
   ],
   [
     "A city park is more than grass and trees. Families have picnics there on weekends. Runners and bikers use its paths every morning. In summer, the park holds free concerts at night.",
@@ -34,12 +34,12 @@ const mainIdeaBank: readonly ChoiceItem[] = [
   [
     "The first bicycles had no pedals. Riders pushed along with their feet. Later bicycles had a huge front wheel that was hard to climb onto. Over many years, bicycles became the safe, simple machines we ride today.",
     "Bicycles changed a great deal over time.",
-    ["The first bicycles had no pedals.", "Riding a bicycle is good exercise."],
+    ["The first bicycles had no pedals, so riders pushed with their feet.", "Riding a bicycle is good exercise."],
   ],
   [
     "Ants work together in a colony. Some ants gather food and carry it home. Others take care of the eggs and young. Soldier ants guard the nest from enemies.",
     "Each ant in a colony has a job that helps the group.",
-    ["Soldier ants guard the nest.", "Ants are very small insects."],
+    ["Soldier ants guard the nest from enemies day and night.", "Ants are very small insects."],
   ],
   [
     "Recycling paper helps the planet. Fewer trees have to be cut down to make new paper. Less trash ends up in landfills. Making paper from old paper also uses less water and energy.",
@@ -49,12 +49,12 @@ const mainIdeaBank: readonly ChoiceItem[] = [
   [
     "Octopuses are clever animals. They can open jars to reach food inside. Some have escaped from their tanks at night and crawled back before morning. In tests, they learn to solve puzzles quickly.",
     "Octopuses are very intelligent.",
-    ["Octopuses can open jars.", "Octopuses live in tanks."],
+    ["Octopuses can open jars to reach the food inside them.", "Octopuses live in tanks."],
   ],
   [
     "A good night's sleep matters for students. Rested students pay attention better in class. They remember more of what they learn. They are also less likely to get sick.",
     "Sleep helps students in many ways.",
-    ["Rested students remember more.", "Students go to school during the day."],
+    ["Rested students remember more of what they learn.", "Students go to school during the day."],
   ],
   [
     "Lighthouses kept sailors safe for hundreds of years. Their bright lamps warned ships away from rocks at night. In fog, many lighthouses sounded loud horns. Each one flashed its own pattern, so sailors could tell where they were.",
@@ -67,12 +67,12 @@ const titleBank: readonly ChoiceItem[] = [
   [
     "Honeybees fly from flower to flower to collect nectar. Back at the hive, they turn the nectar into honey and store it in wax cells for the winter.",
     "How Bees Make Honey",
-    ["Flowers of the Field", "Cold Winters"],
+    ["Flowers of the Summer Field", "Cold Winters"],
   ],
   [
     "Before a storm, gather a flashlight, water and food that does not need cooking. Charge your phone, and keep a radio with fresh batteries nearby.",
     "Getting Ready for a Storm",
-    ["The History of Radios", "Cooking Without a Stove"],
+    ["The Long History of Radios", "Cooking Without a Stove"],
   ],
   [
     "Penguins cannot fly, but they are fast swimmers. Their wings work like flippers, and their smooth bodies slip easily through the cold water.",
@@ -82,22 +82,22 @@ const titleBank: readonly ChoiceItem[] = [
   [
     "Long ago, people wrote on clay tablets, then on papyrus and later on paper made from rags. Today, many people write on screens.",
     "How Writing Materials Changed",
-    ["Making Clay Pots", "The Best Computer Screens"],
+    ["Making Clay Pots by Hand", "The Best Computer Screens to Buy"],
   ],
   [
     "To plant a seed, make a small hole in the soil, drop the seed in and cover it. Water it gently, and set the pot in a sunny window.",
     "How to Plant a Seed",
-    ["Why the Sun Is Hot", "Kinds of Pots"],
+    ["Why the Sun Is So Hot", "Kinds of Pots for a Garden"],
   ],
   [
     "Tigers are the largest cats in the world. Each tiger's stripes are different, like a fingerprint, and the stripes help it hide in tall grass.",
     "Facts About Tigers",
-    ["Pets That Purr", "Grasslands of Asia"],
+    ["Pets That Purr", "The Tall Grasslands of Asia"],
   ],
   [
     "Our school garden grows tomatoes, beans and squash. Every class takes a turn weeding and watering, and the food is served in the lunchroom.",
     "Our School Garden",
-    ["Healthy Lunches", "How Tomatoes Grow"],
+    ["Healthy Lunches for Every Day", "How Tomatoes Grow"],
   ],
   [
     "The Moon has no air, so there is no wind or rain to wear away footprints. The marks left by astronauts may last for millions of years.",
@@ -115,47 +115,47 @@ const supportBank: readonly ChoiceItem[] = [
   [
     "Main idea: Owls are skilled night hunters.",
     "Their large eyes let in a great deal of light.",
-    ["Some owls live in barns.", "Owls are a kind of bird."],
+    ["Some owls build their nests inside old barns.", "Owls are a kind of bird."],
   ],
   [
     "Main idea: Walking to school has real benefits.",
     "Walkers get exercise before class begins.",
-    ["The school opens at eight o'clock.", "Some students ride the bus."],
+    ["The school opens at eight o'clock.", "Some students ride the yellow bus to school."],
   ],
   [
     "Main idea: Spiders are useful to people.",
     "They eat insects that damage crops.",
-    ["Some people are afraid of spiders.", "Spiders have eight legs."],
+    ["Some people are afraid of spiders.", "Spiders have eight legs and many eyes."],
   ],
   [
     "Main idea: The library is a busy place on Saturdays.",
     "Story hour fills the children's room every week.",
-    ["The library was built long ago.", "Books are kept on shelves."],
+    ["The library was built more than a hundred years ago.", "Books are kept on shelves."],
   ],
   [
     "Main idea: Rain forests are home to many kinds of living things.",
     "Thousands of kinds of insects live in a single patch of forest.",
-    ["Rain forests are found near the equator.", "It is hot in the desert."],
+    ["Rain forests are found near the equator, where it rains often.", "It is hot in the desert."],
   ],
   [
     "Main idea: Dogs can be trained to help people.",
     "Some dogs guide people who cannot see.",
-    ["Dogs come in many sizes.", "Cats like to sleep in the sun."],
+    ["Dogs come in many sizes and colors.", "Cats like to sleep in the sun all day."],
   ],
   [
     "Main idea: Winter can be hard for wild animals.",
     "Food is difficult to find under the snow.",
-    ["Children like to build snowmen.", "Winter comes after autumn."],
+    ["Children like to build snowmen in the yard.", "Winter comes after autumn."],
   ],
   [
     "Main idea: The old bridge needs to be repaired.",
     "Large cracks run along its sides.",
-    ["The bridge crosses a river.", "Many people drive cars."],
+    ["The bridge crosses a wide, slow river.", "Many people drive cars."],
   ],
   [
     "Main idea: Coral reefs are in danger.",
     "Warmer ocean water is turning many reefs white.",
-    ["Coral reefs are very colorful.", "Fish swim in the ocean."],
+    ["Coral reefs are bright with many different colors.", "Fish swim in the ocean."],
   ],
 ];
 
@@ -181,7 +181,7 @@ const summaryBank: readonly ChoiceItem[] = [
   [
     "The Wright brothers built bicycles before they built airplanes. They studied how birds fly and tested gliders for years. In 1903, their airplane made the first powered flight.",
     "After years of study and testing, the Wright brothers made the first powered airplane flight.",
-    ["The Wright brothers built bicycles.", "Birds fly by flapping their wings."],
+    ["The Wright brothers built and sold bicycles in a shop before they ever flew.", "Birds fly by flapping their wings."],
   ],
   [
     "Many birds build nests to protect their eggs. Robins shape cups of mud and grass. Some swallows use mud alone. Eagles pile up sticks into huge nests high in trees.",
@@ -191,7 +191,7 @@ const summaryBank: readonly ChoiceItem[] = [
   [
     "Before refrigerators, people kept food cold with ice. Workers cut blocks of ice from frozen lakes in winter. They stored the ice in sawdust so it lasted into summer.",
     "Before refrigerators, people cut and stored lake ice to keep food cold.",
-    ["Lakes freeze in winter.", "Sawdust comes from wood."],
+    ["Lakes freeze in winter, and people skate on the ice in many towns.", "Sawdust comes from wood."],
   ],
   [
     "Volunteers cleaned up the beach on Saturday. They picked up bottles, bags and old fishing nets. By noon, they had filled forty bags of trash.",
@@ -201,7 +201,7 @@ const summaryBank: readonly ChoiceItem[] = [
   [
     "Hummingbirds are the smallest birds. Their wings beat so fast that they hum. They can fly backward and hover in place while they drink nectar from flowers.",
     "Hummingbirds are tiny birds with wings that let them hum, hover and fly backward.",
-    ["Hummingbirds drink nectar.", "Many birds visit flowers in gardens."],
+    ["Hummingbirds drink nectar from flowers, and some visit feeders that people hang.", "Many birds visit flowers in gardens."],
   ],
 ];
 

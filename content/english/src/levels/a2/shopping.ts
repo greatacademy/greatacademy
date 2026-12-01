@@ -51,7 +51,7 @@ const money = vocabularyTopic({
     ),
     word(
       "cent cents",
-      "a small coin; there are a hundred cents in a dollar or a euro",
+      "a small coin; a hundred of them make a dollar or a euro",
       "分（货币单位）",
       "This pen costs ninety-nine {cents}, just one cent less than a dollar.|dollars coins | There are a hundred {cents} in a dollar.|dollars coins | The apples are fifty {cents} each, so two apples cost one dollar.|dollars coins",
       "dollar coin",

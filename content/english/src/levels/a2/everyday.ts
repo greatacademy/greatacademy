@@ -291,7 +291,7 @@ const family = vocabularyTopic({
     ),
     word(
       "meter meters",
-      "a measure of length; there are 100 centimeters in a meter",
+      "a measure of length equal to 100 centimeters",
       "米",
       "The wall is two {meters} high.|kilometers liters | She swam a hundred {meters} in two minutes.|kilometers liters | This room is four {meters} long.|kilometers liters",
       "kilometer liter",

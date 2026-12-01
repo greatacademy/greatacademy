@@ -324,7 +324,7 @@ const green = vocabularyTopic({
     ),
     word(
       "carbon",
-      "a chemical found in coal and in all living things; carbon dioxide is a gas that warms the planet",
+      "a chemical found in coal and in all living things; with oxygen it makes a gas that warms the planet",
       "碳",
       "Planes produce a lot of {carbon} dioxide. | Trees take {carbon} out of the air and store it in their wood.|oxygen gases | The city wants to cut its {carbon} emissions by half.",
       "oxygen gas",
@@ -338,14 +338,14 @@ const green = vocabularyTopic({
     ),
     word(
       "gas gases",
-      "something like air that is not solid or liquid; gas burned for cooking and heating",
+      "something like air that is not solid or liquid; a fuel of this kind burned for cooking and heating",
       "气体；燃气",
       "Oxygen is a {gas} that we breathe in. | We cook on a stove that burns {gas} from a pipe. | Some {gases} in the air trap heat like a blanket.|liquids coals",
       "liquid coal",
     ),
     word(
       "footprint footprints",
-      "a mark left by a foot; (carbon footprint) the amount of carbon that a person's way of life sends into the air",
+      "a mark left by a foot; the amount of carbon that a person's way of life sends into the air",
       "脚印；（碳）足迹",
       "There were {footprints} in the snow where someone had walked.|emissions bins | Flying less is the best way to reduce your carbon {footprint}. | The thief left a muddy {footprint} on the floor.",
       "emission bin",
@@ -887,7 +887,7 @@ const materials = vocabularyTopic({
     ),
     word(
       "smoke smokes smoked smoking",
-      "the gray or black gas that rises from something burning; to breathe in smoke from a cigarette",
+      "the gray or black gas that rises from something burning; to breathe in the gas from a burning cigarette",
       "烟；吸烟",
       "Black {smoke} came out of the factory chimney. | Where there's {smoke}, there's fire. | My uncle {smokes} twenty cigarettes a day.|burns poisons",
       "poison fire",

@@ -73,7 +73,7 @@ const jobs = vocabularyTopic({
     ),
     word(
       "officer officers",
-      "a person in the police or the army; a police officer",
+      "a person in the police or the army, often one who gives orders",
       "警官；官员",
       "The police {officer} helps the children cross the road. | My mom is a police {officer}. | Two {officers} came to our school to talk about safety.|offices workers",
       "office worker",

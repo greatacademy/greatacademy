@@ -161,7 +161,7 @@ const myAndYour = vocabularyTopic({
     ),
     word(
       "her",
-      "of her; that a woman or girl has",
+      "of a woman or girl; that she has",
       "她的",
       "Anna has a cat. {Her} cat is gray.|His Its | This is my mom. {Her} name is Mary.|His Its | Lily is with {her} grandma.",
       "his its",

@@ -450,7 +450,7 @@ const employment = vocabularyTopic({
     ),
     word(
       "redundant",
-      "without a job because your job is no longer needed (made redundant); not needed",
+      "without a job because your job is no longer needed; not needed",
       "被裁员的；多余的",
       "Fifty workers were made {redundant} when the factory closed. | Machines have made many jobs {redundant}, so those workers are no longer needed. | If you are made {redundant}, you may get some money from the company when you leave.",
       "abundant permanent",
@@ -695,7 +695,7 @@ const conditions = vocabularyTopic({
     ),
     word(
       "condition conditions",
-      "the state that something is in; (conditions) the situation in which people work or live",
+      "the state that something is in; the situation in which people work or live",
       "状况；条件",
       "Working {conditions} in the factory were terrible: hot, dirty and dangerous.|additions traditions | The car is in good {condition}: it runs well and has no scratches. | You can go out on one {condition}: be home by ten.",
       "addition tradition",
@@ -1223,7 +1223,7 @@ const sequence = vocabularyTopic({
   words: [
     word(
       "regardless",
-      "without being affected by something (regardless of)",
+      "without being affected by something",
       "不管；不顾",
       "We'll go {regardless} of the weather, even if it rains. | She kept working, {regardless} of the danger, though the building was on fire. | Everyone is welcome, {regardless} of age, from babies to grandparents.",
       "because instead",

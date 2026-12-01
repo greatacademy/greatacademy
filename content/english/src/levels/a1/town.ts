@@ -182,7 +182,7 @@ const directions = vocabularyTopic({
     ),
     word(
       "stop stops stopped stopping",
-      "to not move any more; a place where a bus stops",
+      "to not move any more; a place where a bus waits for people",
       "停下；车站",
       "{Stop}! The light is red. | The bus {stops} outside our school, and we get off.|turns crosses | Get off at the next bus {stop}.",
       "turn cross",

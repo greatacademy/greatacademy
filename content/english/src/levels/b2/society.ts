@@ -1155,7 +1155,7 @@ const generations = vocabularyTopic({
     ),
     word(
       "expectancy",
-      "the number of years a person is expected to live (life expectancy)",
+      "the number of years a person can hope to live, on average",
       "预期（寿命）",
       "Life {expectancy} in Japan, the average number of years people live, is over 84. | Life {expectancy} has risen to 78 years because of better healthcare. | Women have a higher life {expectancy} than men: they live about five years longer.",
       "insurance cycle",

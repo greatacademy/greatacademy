@@ -478,7 +478,7 @@ const nutrition = vocabularyTopic({
     ),
     word(
       "junk",
-      "food that is bad for your health, such as chips and sweets (junk food); things of no use",
+      "food that is bad for your health, such as chips and sweets; things of no use",
       "垃圾食品；废品",
       "Too much {junk} food is bad for you. | The garage is full of old {junk}. | Stop eating {junk} like chips and have an apple.",
       "fiber nutrition",
@@ -573,7 +573,7 @@ const bodyAndMind = vocabularyTopic({
     ),
     word(
       "nerve nerves",
-      "one of the thin parts in the body that carry messages to and from the brain; (nerves) a nervous feeling",
+      "one of the thin parts in the body that carry messages to and from the brain; a worried feeling before something hard",
       "神经；紧张",
       "{Nerves} carry messages from the brain to the body.|muscles lungs | I had a bad case of {nerves} before my exam.|muscles lungs | The cut damaged a {nerve} in his finger, so he can't feel anything there.",
       "muscle lung",
@@ -727,7 +727,7 @@ const healthVerbs = vocabularyTopic({
     ),
     word(
       "suffer suffers suffered suffering",
-      "to feel pain or be ill (suffer from)",
+      "to feel pain or be ill",
       "受苦；患病",
       "She often {suffers} from bad headaches that hurt for hours.|recovers benefits | Many old people {suffered} terribly in the hot summer.|recovered benefited | He's {suffering} from a bad cold and feels awful.|recovering benefiting",
       "recover benefit",

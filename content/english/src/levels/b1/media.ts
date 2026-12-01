@@ -818,7 +818,7 @@ const opinions = vocabularyTopic({
     ),
     word(
       "favor favors",
-      "support for a plan or an idea (in favor of); something kind that you do for someone",
+      "support for a plan or an idea; something kind that you do for someone",
       "赞成；帮忙",
       "Are you in {favor} of school uniforms, or against them? | Can you do me a {favor} and carry this bag? | Most people voted in {favor} of the plan, so it was accepted.",
       "front place",

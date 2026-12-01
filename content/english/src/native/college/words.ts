@@ -1165,7 +1165,7 @@ const argument: BatchSpec = {
     },
     {
       word: "insofar",
-      meaning: ["to the degree that (used in the phrase insofar as)", "在……的范围内，就……而言（用于 insofar as）"],
+      meaning: ["to the degree that", "在……的范围内，就……而言"],
       sentences: [
         "The findings are useful ___ as they apply to schools like the ones studied.",
         "I agree with the author ___ as she describes the problem, but not with her solution.",

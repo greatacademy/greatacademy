@@ -244,7 +244,7 @@ const howMany = vocabularyTopic({
     ),
     word(
       "how",
-      "the word you use to ask in what way, or how much",
+      "the word you use to ask in what way, or what amount",
       "怎样；多么；多少",
       "{How} are you? I'm fine. | {How} old are you? I'm eight. | {How} many cats do you have?",
       "what where",
@@ -272,21 +272,21 @@ const howMany = vocabularyTopic({
     ),
     word(
       "a",
-      "one; used before a word that starts with a sound like b, c or d",
+      "one; used before words that start with sounds like b, c or d",
       "一（个）（用在辅音开头的词前）",
       "I have {a} dog. The dog is black. | My mom is {a} teacher, and my dad is a doctor. | There is {a} big egg in the box.",
       "an the",
     ),
     word(
       "an",
-      "one; used before a word that starts with a sound like a, e, i, o or u",
+      "one; used before words that start with sounds like a, e, i, o or u",
       "一（个）（用在元音开头的词前）",
       "There is {an} egg in the nest. | I eat {an} apple every day. | Grandpa is {an} old man now. | My friend has {an} orange cat.",
       "a the",
     ),
     word(
       "the",
-      "the word before a thing we both know about",
+      "a word before something we both know about",
       "这个；那个（特指）",
       "Open {the} door, please. | {The} sun is yellow. | Look at {the} moon!",
       "a an",

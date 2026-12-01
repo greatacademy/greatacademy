@@ -31,7 +31,7 @@ const climate = vocabularyTopic({
     ),
     word(
       "fossil fossils",
-      "the remains of a very old animal or plant kept in rock; fossil fuels are coal, oil and gas",
+      "the remains of a very old animal or plant kept in rock; also said of fuels such as coal, oil and gas",
       "化石",
       "Coal, oil and gas are {fossil} fuels. | Burning {fossil} fuels releases carbon dioxide. | The children found the {fossil} of a fish in the rock.",
       "ozone glacier",
@@ -87,7 +87,7 @@ const climate = vocabularyTopic({
     ),
     word(
       "ozone",
-      "a form of oxygen; the ozone layer high above the earth protects it from the sun's harmful rays",
+      "a form of oxygen; a layer of it high above the earth protects it from the sun's harmful rays",
       "臭氧",
       "The {ozone} layer protects us from the sun's rays. | Some chemicals made a hole in the {ozone} layer. | The {ozone} hole over Antarctica is slowly closing.",
       "oxygen methane",
@@ -1455,7 +1455,7 @@ const materials = vocabularyTopic({
     ),
     word(
       "crude",
-      "in its natural state, before being processed (crude oil); simple and rough",
+      "in its natural state, before being processed, like oil from the ground; simple and rough",
       "天然的；未加工的；粗糙的",
       "The price of {crude} oil, pumped straight from the ground, fell last month. | The tanker spilled thousands of tons of {crude} oil, still thick and black as it came from the well. | They built a {crude} shelter from branches in a few minutes, with gaps that let the rain in.",
       "refined synthetic",

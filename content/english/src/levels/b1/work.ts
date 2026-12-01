@@ -462,7 +462,7 @@ const workVerbs = vocabularyTopic({
     ),
     word(
       "deal deals dealt dealing",
-      "to do what is needed about a problem or a person (deal with)",
+      "to do what is needed about a problem or a person",
       "处理；应付",
       "I'll {deal} with the problem tomorrow and find a way to fix it. | She {dealt} with the angry customer very well.|agreed played | How do you {deal} with stress?",
       "agree play",
@@ -1031,7 +1031,7 @@ const linking = vocabularyTopic({
     ),
     word(
       "according",
-      "as said or shown by someone or something (according to)",
+      "as said or shown by someone or something",
       "根据；据……所说",
       "{According} to the weather forecast, it will rain tomorrow. | {According} to my teacher, who told us this morning, the test will be easy. | The students were put in groups {according} to their age.|next thanks",
       "Next Thanks",

@@ -227,7 +227,7 @@ const weather2 = vocabularyTopic({
     ),
     word(
       "dry dries dried drying drier driest",
-      "with no water; to make something dry",
+      "with no water; to take the water off something",
       "干的；弄干",
       "The ground is very {dry}. It hasn't rained for weeks. | Hang the wet clothes in the sun to {dry}.|melt freeze | {Dry} your hands on this towel.|Melt Freeze",
       "wet foggy",

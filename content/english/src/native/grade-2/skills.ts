@@ -107,17 +107,17 @@ const parts = topic("reading", {
       ["How is the problem solved?", "问题是怎样解决的？"],
       `
       Ella's cat was stuck up a tree. She called her dad, and he got a ladder.|Dad used a ladder to get the cat.|The cat jumped into a pond.|Ella went to bed.
-      Leo's bike had a flat tire. His mom showed him how to fix it with a patch.|Leo fixed the tire with a patch.|Leo got a new bike.|Leo walked to school.
-      The ants could not get over the stream. They made a bridge with a leaf.|The ants crossed on a leaf.|The ants swam across.|The ants went home.
-      Nora forgot her lunch. Her friend Jack gave her half of his sandwich.|Jack shared his sandwich.|Nora went home to eat.|Nora bought a cake.
+      Leo's bike had a flat tire. His mom showed him how to fix it with a patch.|Leo fixed the tire with a patch.|Leo got a new bike from the shop.|Leo walked to school that day.
+      The ants could not get over the stream. They made a bridge with a leaf.|The ants crossed on a leaf.|The ants swam across the water.|The ants went back to their hill.
+      Nora forgot her lunch. Her friend Jack gave her half of his sandwich.|Jack shared his sandwich.|Nora went home to eat lunch.|Nora bought a cake at the shop.
       The kids could not reach the ball on the roof. A tall girl used a long stick to knock it down.|A tall girl knocked it down with a stick.|The ball fell by itself.|The kids got a new ball.
       Pip the puppy was lost in the park. He followed the smell of his home and found the way back.|Pip followed the smell of his home.|A man took Pip home.|Pip stayed in the park.
       The bird's nest fell in the wind. The bird built a new one with twigs and mud.|The bird built a new nest.|The bird flew away for good.|The bird slept on the ground.
-      Ravi's tower of blocks kept falling. He made the bottom wider, and it stood up.|Ravi made the bottom wider.|Ravi gave up.|Ravi used glue.
+      Ravi's tower of blocks kept falling. He made the bottom wider, and it stood up.|Ravi made the bottom wider.|Ravi gave up and went outside.|Ravi stuck the blocks with glue.
       The farmer's field was too dry. He dug a ditch to bring water from the river.|The farmer brought water in a ditch.|It rained the next day.|The farmer sold the field.
-      Zoe could not open the jar. Her gran tapped the lid, and it came off.|Gran tapped the lid to open it.|Zoe broke the jar.|Zoe asked for a new jar.
-      Kim's kite was stuck in a bush. Her brother used a rake to pull it out.|Her brother pulled it out with a rake.|The kite flew away.|Kim got a new kite.
-      The dog was too hot. Sam filled a bowl with cold water and put it in the shade.|Sam gave the dog cold water in the shade.|The dog went to sleep.|Sam took the dog to the vet.
+      Zoe could not open the jar. Her gran tapped the lid, and it came off.|Gran tapped the lid to open it.|Zoe broke the jar on the floor.|Zoe asked her mom for a new jar.
+      Kim's kite was stuck in a bush. Her brother used a rake to pull it out.|Her brother pulled it out with a rake.|The kite flew away in the wind.|Kim got a new kite at the store.
+      The dog was too hot. Sam filled a bowl with cold water and put it in the shade.|Sam gave the dog cold water in the shade.|The dog went to sleep in the sun.|Sam took the dog to the vet.
       Ann could not reach the top shelf. She stood on a stool to get the book.|Ann stood on a stool.|Ann asked for a new book.|Ann read a different book.
       The class plant was dying. The kids moved it to a sunny window.|The kids put it in a sunny window.|The kids threw it away.|The plant got new leaves by itself.
       Ben spilled milk on the floor. He wiped it up with a towel.|Ben wiped it up with a towel.|The cat drank it.|Ben went outside.
@@ -333,21 +333,21 @@ const feelings = topic("reading", {
       ],
       ["Why does the character feel this way?", "这个人物为什么会有这种感受？"],
       `
-      Jack was sad. His best friend had moved to a new town.|His best friend moved away.|He got a new bike.|It was his birthday.
-      Mia was proud. She had read a whole book on her own.|She read a whole book by herself.|She lost her book.|She was late for school.
-      Ben was scared. The lights went out during the storm.|The lights went out in a storm.|He won a prize.|His friend came to play.
-      Lily was happy. Her gran came to visit from far away.|Her gran came to visit.|Her cat ran off.|She fell down.
-      Sam was angry. His little brother broke his toy truck.|His brother broke his toy.|He got a gift.|He went to the park.
-      Ella was excited. Tomorrow they were going to the beach.|They were going to the beach.|It was raining.|Her toy was lost.
+      Jack was sad. His best friend had moved to a new town.|His best friend moved away.|He got a new red bike.|It was his seventh birthday.
+      Mia was proud. She had read a whole book on her own.|She read a whole book by herself.|She lost her book on the bus.|She was late for school that day.
+      Ben was scared. The lights went out during the storm.|The lights went out in a storm.|He won a prize at school.|His friend came over to play.
+      Lily was happy. Her gran came to visit from far away.|Her gran came to visit.|Her cat ran off down the road.|She fell down in the park.
+      Sam was angry. His little brother broke his toy truck.|His brother broke his toy.|He got a gift from his aunt.|He went to the park after school.
+      Ella was excited. Tomorrow they were going to the beach.|They were going to the beach.|It was raining all day long.|Her favorite toy was lost.
       Leo was nervous. It was his first day at a new school.|It was his first day at a new school.|He was at home in bed.|He won a game.
       Kim was tired. She had run all the way home.|She ran all the way home.|She slept all day.|She sat and read.
-      Max was glad. He found the ring that Mom had lost.|He found Mom's lost ring.|He lost his shoe.|It was cold out.
+      Max was glad. He found the ring that Mom had lost.|He found Mom's lost ring.|He lost his shoe in the mud.|It was cold and windy out.
       Zoe was sorry. She had said something unkind to her friend.|She was unkind to her friend.|Her friend gave her a gift.|She won the race.
-      Ava was happy. She had found a lost kitten and brought it home.|She found a kitten.|She lost her bag.|It was raining.
-      Leo was sad. His goldfish had died.|His goldfish died.|He got a new game.|He went to a party.
-      Kim was scared. She heard a loud crash in the night.|She heard a loud crash.|She got a hug.|She ate a cookie.
-      Ben was proud. He had tied his own shoes for the first time.|He tied his shoes by himself.|He lost his shoes.|He fell down.
-      Mia was angry. Someone had knocked over her block tower.|Someone knocked over her tower.|She got a gift.|She won a race.
+      Ava was happy. She had found a lost kitten and brought it home.|She found a kitten.|She lost her bag at school.|It was raining hard outside.
+      Leo was sad. His goldfish had died.|His goldfish died.|He got a new game to play.|He went to a party with his friends.
+      Kim was scared. She heard a loud crash in the night.|She heard a loud crash.|She got a big hug from Dad.|She ate a cookie before bed.
+      Ben was proud. He had tied his own shoes for the first time.|He tied his shoes by himself.|He lost his shoes at the pool.|He fell down on the way home.
+      Mia was angry. Someone had knocked over her block tower.|Someone knocked over her tower.|She got a gift from her uncle.|She won a race at school.
       Tom was excited. His cousins were coming to stay for a week.|His cousins were coming to stay.|He had to clean his room.|He was sick.
       Nina was nervous. She had to sing alone in front of the school.|She had to sing alone.|She was at home.|She ate lunch.
       Sam was tired. He had played soccer all afternoon.|He played soccer all afternoon.|He slept all morning.|He sat on the couch.
@@ -969,20 +969,20 @@ const thanks = topic("writing", {
       ],
       ["Which sentence best says why?", "哪个句子最好地说明了原因？"],
       `
-      Thank you for the ball.|I play with it every day at recess.|I have a dog.|It is Monday.
-      Thank you for the books.|I read one every night before bed.|My room is blue.|I like pizza.
-      Thank you for helping me fix my bike.|Now I can ride to school again.|Bikes have wheels.|It was hot.
-      Thank you for the warm hat.|My ears stay warm in the snow.|Hats can be red.|I have a cat.
-      Thank you for the paints.|I painted a picture of our house.|Paint is wet.|I went to the shop.
-      Thank you for coming to my party.|It was more fun with you there.|Parties have cake.|I am seven.
-      Thank you for the seeds.|We planted them, and now we have beans.|Seeds are small.|I like the rain.
-      Thank you for teaching me to read.|Now I can read stories to my sister.|Books have pages.|School is big.
-      Thank you for the kite.|It flew so high at the beach.|Kites need wind.|I ate a plum.
-      Thank you for walking my dog.|He was so happy to go out.|Dogs have tails.|It is cold.
-      Thank you for the puzzle.|We finished it on a rainy day.|Puzzles have pieces.|I am six.
-      Thank you for the socks.|My feet are warm on cold mornings.|Socks come in pairs.|I like apples.
-      Thank you for reading to us.|Now our class loves stories.|Books are on shelves.|It was Tuesday.
-      Thank you for the crayons.|I drew a picture for you.|Crayons can break.|My bag is red.
+      Thank you for the ball.|I play with it every day at recess.|I have a dog and a big gray cat.|It is Monday, and it is sunny.
+      Thank you for the books.|I read one every night before bed.|My room is blue with a white door.|I like pizza with lots of cheese.
+      Thank you for helping me fix my bike.|Now I can ride to school again.|Bikes have two wheels and a seat.|It was very hot that day.
+      Thank you for the warm hat.|My ears stay warm in the snow.|Hats can be red, blue or green.|I have a cat named Tom.
+      Thank you for the paints.|I painted a picture of our house.|Paint is wet when you first use it.|I went to the shop with Dad.
+      Thank you for coming to my party.|It was more fun with you there.|Parties often have cake and games.|I am seven years old now.
+      Thank you for the seeds.|We planted them, and now we have beans.|Seeds are small and come in packs.|I like the rain on the window.
+      Thank you for teaching me to read.|Now I can read stories to my sister.|Books have pages and a cover.|Our school is big and has a gym.
+      Thank you for the kite.|It flew so high at the beach.|Kites need a lot of wind.|I ate a plum for a snack.
+      Thank you for walking my dog.|He was so happy to go out.|Dogs have tails and four legs.|It is cold out today.
+      Thank you for the puzzle.|We finished it on a rainy day.|Puzzles have lots of little pieces.|I am six, and my sister is four.
+      Thank you for the socks.|My feet are warm on cold mornings.|Socks always come in pairs.|I like red apples and green pears.
+      Thank you for reading to us.|Now our class loves stories.|Books sit on tall shelves.|It was Tuesday after lunch.
+      Thank you for the crayons.|I drew a picture for you.|Crayons can break if you press hard.|My bag is red with a zip.
       Thank you for fixing the swing.|Now we can swing at recess again.|Swings are fun.|I ate lunch.
       Thank you for the game.|We play it every night after dinner.|Games have rules.|It is sunny.
       Thank you for the cookies.|I shared them with my friends.|Cookies have sugar.|My shoe is new.

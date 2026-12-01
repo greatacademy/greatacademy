@@ -152,7 +152,7 @@ const iAndYou = vocabularyTopic({
     ),
     word(
       "you",
-      "the person or people you are talking to",
+      "the person or people I am talking to",
       "你；你们",
       "How are {you}? | Thank {you} for the gift! | Are {you} a student, Ben?",
       "I he",

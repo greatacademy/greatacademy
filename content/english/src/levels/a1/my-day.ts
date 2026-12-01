@@ -96,7 +96,7 @@ const myDay = vocabularyTopic({
     ),
     word(
       "brush brushes brushed brushing",
-      "to clean something with a brush",
+      "to clean something with a tool of many short hairs, as you do your teeth",
       "刷",
       "I {brush} my teeth every morning. | {Brush} your hair before school. | She is {brushing} the dog's long hair.|waking sleeping",
       "wake sleep",

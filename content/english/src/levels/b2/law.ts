@@ -668,7 +668,7 @@ const rights = vocabularyTopic({
     ),
     word(
       "rights",
-      "the things that the law or a fair society says every person may have or do (a right, rights)",
+      "the things that the law or a fair society says every person may have or do",
       "权利",
       "Everyone should have equal {rights}, such as free speech and a fair trial. | The law protects the {rights} of workers. | She has spent her life fighting for human {rights}.",
       "duties rites",

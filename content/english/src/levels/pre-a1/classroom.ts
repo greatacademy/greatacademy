@@ -173,8 +173,8 @@ const thisAndThat = vocabularyTopic({
     ),
     word(
       "there there's",
-      "in that place, not near me; also in *there is* and *there are*",
-      "那里；（用在 there is 中）有",
+      "in that place, not near me; also used to say that something is in a place",
+      "那里；（表示某处）有",
       "Your bag is not here. It is over {there}, by the door. | {There's} a cat on the bed.|Here's Where's | Look over {there}, far away! It's a big bird.",
       "here where",
     ),

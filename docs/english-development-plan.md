@@ -313,6 +313,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Done when.** A test over every course at seeds 1 to 3: no course is above 40 percent, and no clue of a word question contains the word it asks for.
 
+**Built.** The wrong options of the reading banks of grade 2 and TOEFL are as long and specific as the right ones, which brings grade 2 to 34 percent and TOEFL to 39, the highest; the meanings of 48 words no longer name their word, among them the people a word is named after. `content/english/src/options.test.ts` checks both.
+
 ### E10.4 Producing, Not Only Recognizing (M)
 
 **Found.** Twelve courses answer more than 70 percent of their knowledge points by a choice: grades 1, 2 and 4 to 9 (71 to 75), IELTS (77), and others lie at 55 to 70.

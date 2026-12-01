@@ -202,7 +202,7 @@ const drinks = vocabularyTopic({
     ),
     word(
       "drink drinks drank drunk drinking",
-      "to take water, milk or juice into your mouth; something you drink",
+      "to take water, milk or juice into your mouth; water, milk or juice in a glass",
       "喝；饮料",
       "I {drink} milk every morning. | What would you like to {drink}? — Juice, please. | The cat is {drinking} water.|eating cooking",
       "eat cook",

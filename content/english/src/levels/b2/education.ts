@@ -935,7 +935,7 @@ const abstracts = vocabularyTopic({
     ),
     word(
       "kinds",
-      "types or sorts of something; the plural of the noun kind, as in all kinds of",
+      "types or sorts of something; more than one type",
       "种类；各种",
       "The shop sells all {kinds} of tea, from green to black. | There are two {kinds} of people: those who plan and those who don't. | Scientists have found new {kinds} of bacteria, never seen before, in the ocean.",
       "kings kinsmen",
