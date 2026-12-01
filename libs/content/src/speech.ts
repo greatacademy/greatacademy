@@ -376,13 +376,16 @@ const PARTS: Readonly<Record<SyllablePart, { en: string; zh: string }>> = {
 /** weakSounds are the sounds of a word heard less likely than MIN_SOUND_SCORE. */
 const weakSounds = (w: HeardWord) => (w.sounds ?? []).filter((d) => d.score < MIN_SOUND_SCORE);
 
+/** saidWrong tells whether a word was heard with a sound changed: a sound expected heard unlikely, or a part of a Chinese syllable said wrong. */
+const saidWrong = (w: HeardWord) => weakSounds(w).length > 0 || (w.wrong?.length ?? 0) > 0;
+
 /**
  * weakWords are the words an assessment scored below the bar or heard with a sound changed, at most a few, in English
  * and Chinese with the parts of a syllable said wrong or the sounds heard as others.
  */
 function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
   const weak = (heard.words ?? [])
-    .filter((w) => w.error === "mispronunciation" || (w.accuracy !== undefined && w.accuracy < bar) || weakSounds(w).length > 0)
+    .filter((w) => w.error === "mispronunciation" || (w.accuracy !== undefined && w.accuracy < bar) || saidWrong(w))
     .slice(0, 5);
   const named = (w: HeardWord, lang: "en" | "zh") => {
     const sounds = weakSounds(w);
@@ -408,7 +411,7 @@ function weakWords(heard: Heard, bar: number): { en: string; zh: string } {
  * counting as one missed (addedWords), compared by how
  * they sound where a service spells them otherwise (asWritten), and, when
  * pronunciation was assessed, an accuracy that an understood accent reaches and, where the assessment names the sounds
- * heard, each sound expected heard as likely as MIN_SOUND_SCORE;
+ * heard, each sound expected heard as likely as MIN_SOUND_SCORE, and no part of a Chinese syllable said wrong;
  * saying a sentence needs one of the accepted sentences, word for word.
  */
 export const speechChecker: Checker = {
@@ -452,7 +455,7 @@ export const speechChecker: Checker = {
       };
     }
     const bar = e.minAccuracy ?? MIN_ACCURACY;
-    if ((heard.accuracy !== undefined && heard.accuracy < bar) || (heard.words ?? []).some((w) => weakSounds(w).length > 0)) {
+    if ((heard.accuracy !== undefined && heard.accuracy < bar) || (heard.words ?? []).some(saidWrong)) {
       const weak = weakWords(heard, bar);
       return {
         correct: false,

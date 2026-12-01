@@ -48,6 +48,17 @@ describe("speechChecker", () => {
     expect(wrong.feedback?.["zh-CN"]).toBe("再听一遍，仔细模仿这些词：好（声母、声调）。");
     expect(wrong.feedback?.en).toBe("Listen again and copy these words closely: 好 (initial, tone).");
     expect(speechChecker.check({ mode: "repeat", reference: "你好" }, heard("你好。", { accuracy: 85 })).correct).toBe(true);
+    // One syllable's tone said wrong fails the word, though the score of the whole passes.
+    const tone = heard("你好", {
+      accuracy: 82,
+      words: [
+        { word: "你", accuracy: 95 },
+        { word: "好", accuracy: 70, wrong: ["tone"] },
+      ],
+    });
+    const toneWrong = speechChecker.check({ mode: "repeat", reference: "你好" }, tone);
+    expect(toneWrong.correct).toBe(false);
+    expect(toneWrong.feedback?.["zh-CN"]).toBe("再听一遍，仔细模仿这些词：好（声调）。");
     // 买 heard as 卖 is a tone said wrong, and a short sentence needs every syllable.
     expect(speechChecker.check({ mode: "repeat", reference: "我去商店买书" }, heard("我去商店卖书")).correct).toBe(false);
     expect(speechChecker.check({ mode: "repeat", reference: "我去商店买书" }, heard("我去书店")).correct).toBe(false);
