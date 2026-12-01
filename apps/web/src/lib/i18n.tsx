@@ -2,10 +2,14 @@ import { createContext, type ReactNode, useCallback, useContext, useMemo, useSta
 
 import { LOCALE_COOKIE, type Locale } from "./locale.ts";
 
-/** Localized is a content text as it comes over the wire: one string per locale, and recordings of some read aloud. */
+/**
+ * Localized is a content text as it comes over the wire: one string per locale, recordings of some read aloud, and the
+ * language the device reads others aloud in.
+ */
 export interface Localized {
   readonly values: { readonly [locale: string]: string };
   readonly audio?: { readonly [locale: string]: { readonly paths: readonly string[] } };
+  readonly speak?: { readonly [locale: string]: string };
 }
 
 const messages = {
@@ -1348,6 +1352,8 @@ interface I18n {
   tx(t: Localized | undefined): string;
   /** ax are the recordings of the text tx picks read aloud, played in turn; none when it has none. */
   ax(t: Localized | undefined): readonly string[];
+  /** sx is the language the device reads the text tx picks aloud in, when it reads that text with its own voice. */
+  sx(t: Localized | undefined): string | undefined;
   setLocale(l: Locale): void;
 }
 
@@ -1367,6 +1373,7 @@ export function I18nProvider({ initial, children }: { initial: Locale; children:
       m: messages[locale] as Messages,
       tx: (t) => t?.values[locale] ?? t?.values.en ?? "",
       ax: (t) => (t?.values[locale] !== undefined ? t.audio?.[locale] : t?.audio?.en)?.paths ?? [],
+      sx: (t) => (t?.values[locale] !== undefined ? t.speak?.[locale] : t?.speak?.en) || undefined,
       setLocale,
     }),
     [locale, setLocale],

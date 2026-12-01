@@ -299,9 +299,11 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 **Found.** Grades 1 and 2 and `english-phonics` are for children of five to eight who are learning to read, but their introductions, explanations, prompts and feedback are written text with no recording; only the words and sentences a problem plays are heard. A child cannot work through them without an adult reading aloud.
 
-**Build.** Every paragraph of an introduction, explanation, prompt and feedback in these courses in a child's words and with a recording of its own (`Text.audio`), played by the web app and the apps; each knowledge point draws its problems from fixed seeds, all recorded ahead of time by `tools/audio`; typing kept to the spelling the topic teaches.
+**Build.** Every paragraph of an introduction, explanation, prompt and feedback in these courses in a child's words and read aloud by the device's own voice, in the language it is shown in: a text marks the locales the device reads (`Text.speak` in `@ga/content`), the web app reads it with the browser's speech synthesis and the apps with the system's, through a crate `ga/speech`, paragraph by paragraph, without the marks of Markdown. Recordings made ahead, as Chinese has them, may replace the device's voice later. Typing is kept to the spelling the topic teaches.
 
-**Done when.** A test: every text of these courses has a recording, no grammar term appears that the course has not taught, and no question asks for typing other than the spelling it teaches.
+**Done when.** A test: every such text of these courses is marked to be read in both locales, no grammar term appears that the course has not taught, and no question asks for typing other than the spelling it teaches; the web app and the apps on a phone read a lesson and a question aloud.
+
+**Built.** `forChildren` in `content/english/src/child.ts` marks the introductions, explanations, questions and feedback of the 88 topics of these courses, and `child.test.ts` checks the marks, the grammar terms and the typing; the web app reads a lesson, a question and its feedback in both languages. The apps read through `apps/nsh/native/speech`, built for iOS and Android and still to be heard on a phone.
 
 ### E10.3 Options That Give the Answer Away (S)
 

@@ -1,22 +1,41 @@
+import { spokenParagraphs } from "@ga/design";
 import type { Text as Localized } from "@ga/proto/common/v1/text_pb";
 import type { Sound } from "@ga/proto/learning/v1/learning_pb";
+import { Speaker } from "ga/speech";
 import { AudioPlayer, cleanup, signal, Text, View } from "nsh";
 
-import { ax, m } from "../lib/i18n.ts";
+import { ax, m, sx, tx } from "../lib/i18n.ts";
 import { SITE_URL } from "../lib/rpc.ts";
 import { colors, Quiet } from "../lib/ui.tsx";
 
+/** RATE is how fast the device's own voice reads to a child, against its usual rate. */
+const RATE = 0.9;
+
+/** START_MS is how long the device's voice may take to start reading before the reading counts as failed. */
+const START_MS = 4000;
+
 /**
- * ReadAloud offers the recordings of a text read aloud, when it has them in the language shown, as a button that plays
- * its paragraphs in turn; pressed while playing, it stops, and it stops when the view goes.
+ * ReadAloud offers a text read aloud as a button that reads its paragraphs in turn: its recordings when it has them in
+ * the language shown, else the device's own voice when the text asks for it (docs/content.md §2) and the device has one.
+ * Pressed while reading, it stops, and it stops when the view goes.
  */
 export function ReadAloud(props: { text: Localized | undefined }) {
   let player: AudioPlayer | undefined;
+  let poll: ReturnType<typeof setInterval> | undefined;
+  /** reading counts the readings started, so that a reading stopped does not end the one after it. */
+  let reading = 0;
   const playing = signal(false);
   const failed = signal(false);
+  const voiced = () => ax(props.text).length === 0 && sx(props.text) !== undefined && Speaker.available();
   const stop = () => {
+    reading += 1;
     player?.pause();
     player = undefined;
+    if (poll !== undefined) {
+      clearInterval(poll);
+      poll = undefined;
+      Speaker.stop();
+    }
     playing.set(false);
   };
   cleanup(stop);
@@ -36,15 +55,42 @@ export function ReadAloud(props: { text: Localized | undefined }) {
     p.on("error", fail);
     p.play().catch(fail);
   };
+  const say = async (lang: string) => {
+    const now = reading;
+    const fail = () => {
+      if (reading !== now) return;
+      stop();
+      failed.set(true);
+    };
+    Speaker.stop();
+    let started = false;
+    const since = Date.now();
+    poll = setInterval(() => {
+      if (reading !== now) return;
+      if (Speaker.speaking()) started = true;
+      else if (started) stop();
+      else if (Date.now() - since > START_MS) fail();
+    }, 250);
+    try {
+      for (const paragraph of spokenParagraphs(tx(props.text), lang)) {
+        if (reading !== now) return;
+        await Speaker.say(paragraph, lang, RATE);
+      }
+    } catch {
+      fail();
+    }
+  };
   const toggle = () => {
     if (playing()) return stop();
-    player?.pause();
+    stop();
     failed.set(false);
     playing.set(true);
-    play(ax(props.text), 0);
+    const lang = sx(props.text);
+    if (ax(props.text).length === 0 && lang !== undefined) void say(lang);
+    else play(ax(props.text), 0);
   };
   return (
-    <If when={ax(props.text).length > 0}>
+    <If when={ax(props.text).length > 0 || voiced()}>
       <View style={{ gap: 4 }}>
         <View style={{ flexDirection: "row" }}>
           <Quiet label={`${playing() ? "■" : "▶"} ${m().readToMe}`} onPress={toggle} />

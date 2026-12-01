@@ -63,8 +63,12 @@ export function sounds(list: readonly Sound[] | undefined): MessageInitShape<typ
 
 /** text converts a content text to its message. */
 export function text(t: Text): MessageInitShape<typeof TextSchema> {
-  const { audio, ...values } = t;
-  return { values, ...(audio && { audio: Object.fromEntries(Object.entries(audio).map(([l, paths]) => [l, { paths: [...paths] }])) }) };
+  const { audio, speak, ...values } = t;
+  return {
+    values,
+    ...(audio && { audio: Object.fromEntries(Object.entries(audio).map(([l, paths]) => [l, { paths: [...paths] }])) }),
+    ...(speak && { speak: { ...speak } }),
+  };
 }
 
 /** figure converts a content figure to its message. */

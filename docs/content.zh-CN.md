@@ -42,6 +42,8 @@ same("$3 + 4$");   // 各语言相同
 
 Markdown 里可以有 HTML，网页和应用照原样显示。各学科共用四种：字上的拼音，写作 `<ruby>字<rt>zì</rt></ruby>`；播放按钮，`<button type="button" class="say" data-audio="audio/<subject>/<hash>" aria-label="…"></button>`，由 `sayHtml` 写出，编译器检查它指向一条录音，按下就在原处播放；插图，`<img class="picture <kind>" src="/illustrations/<subject>/<name>.webp" alt="">`，由 `pictureHtml` 写出，编译器检查它指向一张插图，放在诗文上方（`text`）或以小图放在词表里词的旁边（`word`）；诗文的全文，是一个 `<div class="whole-text poem">` 或 `<div class="whole-text prose">` 块，块内没有空行，题目（`whole-title`）、作者和朝代（`whole-by`）以及每一行或每一段各占一个 `<p>`，网页和应用都用比题目更大的字号和更宽的行距显示，诗居中，文首行缩进。
 
+文本可以朗读：网页和应用在它上方放一个“读给我听”按钮，依次读它的各段。`withAudio` 给它某个语言的各段预先录好的录音（`audio`，录音的路径），有录音时先用录音。`spokenByDevice` 则标明它由设备自己的声音朗读（`speak`，各语言的文本所用的语言，如 `en-US`、`zh-CN`）：网页用浏览器的语音合成，应用通过自己的 crate `ga/speech` 用系统的（iOS 和 macOS 上是 AVSpeechSynthesizer，Android 上是 TextToSpeech）；两者读的都是 `libs/design` 的 `spokenParagraphs` 由它得出的内容，即去掉 Markdown 标记、播放按钮和注音的各段，空格读作“blank”或“空格”。设备没有语音合成时不显示按钮。
+
 ## 3. 知识点
 
 ```ts

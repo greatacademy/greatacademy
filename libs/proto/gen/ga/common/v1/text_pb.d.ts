@@ -30,6 +30,14 @@ export declare type Text = Message<"ga.common.v1.Text"> & {
    * @generated from field: map<string, ga.common.v1.Spoken> audio = 2;
    */
   audio: { [key: string]: Spoken };
+
+  /**
+   * speak maps a locale to the language its form is written in ("en-US", "zh-CN") when the device reads it aloud
+   * with its own voice, paragraph by paragraph and without the marks of Markdown; a recording in audio comes first.
+   *
+   * @generated from field: map<string, string> speak = 3;
+   */
+  speak: { [key: string]: string };
 };
 
 /**

@@ -1,24 +1,41 @@
+import { spokenParagraphs } from "@ga/design";
 import type { Sound } from "@ga/proto/learning/v1/learning_pb";
 import { SpeakerHigh } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 
 import { type Localized, useI18n } from "../lib/i18n.tsx";
 
+/** deviceVoice is the browser's speech synthesis, where it has one. */
+const deviceVoice = (): SpeechSynthesis | undefined =>
+  typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : undefined;
+
 /**
- * ReadAloud offers the recordings of a text read aloud, when it has them in the locale shown, as a button that plays
- * its paragraphs in turn; pressed while playing, it stops.
+ * ReadAloud offers a text read aloud, as a button that reads its paragraphs in turn; pressed while reading, it stops.
+ * It plays the text's recordings in the locale shown, or, where the text is to be read by the device and has none,
+ * says its paragraphs with the browser's own voice in the text's language.
  */
 export function ReadAloud({ text, className = "" }: { text?: Localized; className?: string }) {
-  const { ax, m } = useI18n();
+  const { ax, sx, tx, m } = useI18n();
   const player = useRef<HTMLAudioElement | null>(null);
+  const reading = useRef(0);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
-  useEffect(() => () => player.current?.pause(), []);
+  useEffect(
+    () => () => {
+      player.current?.pause();
+      if (reading.current) deviceVoice()?.cancel();
+    },
+    [],
+  );
   const paths = ax(text);
-  if (paths.length === 0) return null;
+  const lang = paths.length === 0 ? sx(text) : undefined;
+  const synth = lang ? deviceVoice() : undefined;
+  if (paths.length === 0 && !synth) return null;
   const stop = () => {
     player.current?.pause();
     player.current = null;
+    if (reading.current) synth?.cancel();
+    reading.current = 0;
     setPlaying(false);
   };
   const play = (i: number) => {
@@ -35,12 +52,39 @@ export function ReadAloud({ text, className = "" }: { text?: Localized; classNam
       setFailed(true);
     });
   };
+  /** say reads the paragraphs with the device's voice; a later press or a new reading ends this one. */
+  const say = (s: SpeechSynthesis, language: string) => {
+    s.cancel();
+    const id = Date.now();
+    reading.current = id;
+    const paragraphs = spokenParagraphs(tx(text), language);
+    const voice = s.getVoices().find((v) => v.lang.replace("_", "-").startsWith(language));
+    paragraphs.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = language;
+      if (voice) u.voice = voice;
+      // A child follows better a little slower than the usual speed.
+      u.rate = 0.9;
+      if (i === paragraphs.length - 1)
+        u.onend = () => {
+          if (reading.current === id) stop();
+        };
+      u.onerror = (e) => {
+        if (reading.current !== id || e.error === "interrupted" || e.error === "canceled") return;
+        stop();
+        setFailed(true);
+      };
+      s.speak(u);
+    });
+    if (paragraphs.length === 0) stop();
+  };
   const toggle = () => {
     if (playing) return stop();
     player.current?.pause();
     setFailed(false);
     setPlaying(true);
-    play(0);
+    if (synth && lang) say(synth, lang);
+    else play(0);
   };
   return (
     <div className={className}>

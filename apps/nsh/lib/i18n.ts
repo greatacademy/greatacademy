@@ -23,6 +23,11 @@ export function ax(text: Text | undefined): readonly string[] {
   return (text?.values[language()] !== undefined ? text.audio[language()] : text?.audio.en)?.paths ?? [];
 }
 
+/** sx is the language the device reads the text tx picks in, such as en-US, when the text is read by the device's own voice. */
+export function sx(text: Text | undefined): string | undefined {
+  return (text?.values[language()] !== undefined ? text.speak[language()] : text?.speak.en) || undefined;
+}
+
 const messages = {
   en: {
     account: "Account",

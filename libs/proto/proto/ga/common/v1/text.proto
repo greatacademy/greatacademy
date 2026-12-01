@@ -9,6 +9,9 @@ message Text {
   map<string, string> values = 1;
   // audio maps a locale to the recordings of the text in that locale read aloud, which a client offers beside it.
   map<string, Spoken> audio = 2;
+  // speak maps a locale to the language its form is written in ("en-US", "zh-CN") when the device reads it aloud
+  // with its own voice, paragraph by paragraph and without the marks of Markdown; a recording in audio comes first.
+  map<string, string> speak = 3;
 }
 
 // Spoken is a text read aloud: the recordings of its paragraphs, played in turn, each by its path from the site's

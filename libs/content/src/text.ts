@@ -17,7 +17,23 @@ export type Spoken = Readonly<Partial<Record<Locale, readonly string[]>>>;
  * audio, when present, holds recordings of it read aloud, which the clients
  * offer beside it.
  */
-export type Text = Readonly<Record<Locale, string>> & { readonly audio?: Spoken };
+export type Text = Readonly<Record<Locale, string>> & { readonly audio?: Spoken; readonly speak?: Voiced };
+
+/**
+ * Voiced are the locales of a text that the device reads aloud with its own voice, for a reader who cannot read it
+ * yet, where no recording is made: each maps to the language the text is written in there, a BCP 47 tag such as
+ * "en-US", which picks the voice. A client reads it paragraph by paragraph, without the marks of Markdown; a recording
+ * of the same locale, in audio, comes first.
+ */
+export type Voiced = Readonly<Partial<Record<Locale, string>>>;
+
+/** LANGUAGES are the languages the texts of each locale are written in, as the device reads them. */
+export const LANGUAGES: Readonly<Record<Locale, string>> = { en: "en-US", "zh-CN": "zh-CN" };
+
+/** spokenByDevice marks a text to be read aloud by the device in every locale, each in the language it is written in. */
+export function spokenByDevice(text: Text): Text {
+  return { ...text, speak: { ...LANGUAGES } };
+}
 
 /** withAudio gives a text with the recordings of its form in a locale read aloud, by path. */
 export function withAudio(text: Text, locale: Locale, paths: readonly string[]): Text {
@@ -85,9 +101,11 @@ export function inLocale<T>(value: T, locale: Locale): T {
   if (isText(value)) {
     const text = value as Text;
     const audio = text.audio?.[locale];
+    const speak = text.speak?.[locale];
     return {
       ...Object.fromEntries(locales.map((l) => [l, text[locale]])),
       ...(audio && { audio: Object.fromEntries(locales.map((l) => [l, audio])) }),
+      ...(speak && { speak: Object.fromEntries(locales.map((l) => [l, speak])) }),
     } as T;
   }
   return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, inLocale(v, locale)])) as T;

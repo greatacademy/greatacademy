@@ -3,6 +3,7 @@ import { compileSubject, t } from "@ga/content";
 import { englishCheckers } from "@ga/subject-english";
 
 import { withOpenings } from "./audio.ts";
+import { forChildren } from "./child.ts";
 import { englishConversations } from "./conversations.ts";
 import { withScenes } from "./illustrations.ts";
 import { withJudging } from "./judging.ts";
@@ -18,7 +19,10 @@ export const english: SubjectDef = {
   title: t("English", "英语"),
   mark: "Aa",
   hue: 335,
-  topics: coreShardTopics,
+  topics: forChildren(
+    coreShardTopics,
+    englishPacks.flatMap((pack) => pack.courses),
+  ),
   courses: englishPacks.flatMap((pack) => pack.courses),
   sequences: englishSequences,
   checkers: englishCheckers,
