@@ -88,6 +88,47 @@ const labBank: readonly WritingItem[] = [
     model:
       "Question: Does a candle burn longer under a big jar or a small jar?\n\nMethod: With an adult's help, we lit two candles of the same size. At the same moment, we covered one with a small jar and the other with a big jar. We timed how long each flame lasted.\n\nResults: The flame under the small jar went out after 8 seconds. The flame under the big jar lasted 21 seconds.\n\nConclusion: A candle burns longer under a big jar. The big jar holds more air, so the flame had more air to use.",
   },
+
+  {
+    task: "Write up this experiment from the notes. Notes: question, do plants grow better with light? Two bean plants, same pot and soil, same water. One by a window, one in a dark cupboard. Measured every 3 days for 2 weeks. Window plant 12 cm and green, cupboard plant 7 cm, pale and thin.",
+    model:
+      "Question: Do plants grow better with light?\n\nMethod: First, we planted two bean seeds in the same kind of pot with the same soil. Next, we put one pot by a sunny window and the other in a dark cupboard. We gave both plants the same amount of water and measured them every three days for two weeks.\n\nResults: After two weeks, the plant by the window was 12 centimeters tall and green. The plant in the cupboard was 7 centimeters tall, pale and thin.\n\nConclusion: Plants grow better with light, because the plant by the window grew taller and greener than the plant in the dark.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, which paper towel soaks up the most water? Three brands, A, B, C. Each sheet dipped in a cup of 100 ml water for 10 seconds, then squeezed into a measuring jug. A 30 ml, B 45 ml, C 25 ml.",
+    model:
+      "Question: Which paper towel soaks up the most water?\n\nMethod: First, we filled three cups with 100 milliliters of water each. Next, we dipped one sheet of each brand, A, B and C, into a cup for ten seconds. Then we squeezed each sheet into a measuring jug and recorded how much water came out.\n\nResults: Brand A held 30 milliliters, Brand B held 45 milliliters and Brand C held 25 milliliters.\n\nConclusion: Brand B soaks up the most water, because it held 15 milliliters more than Brand A and 20 milliliters more than Brand C.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, does a ball bounce higher on a hard floor or on carpet? Same tennis ball dropped from 1 m. Three drops on each surface. Wood floor bounces 55, 54, 56 cm. Carpet 30, 31, 29 cm.",
+    model:
+      "Question: Does a ball bounce higher on a hard floor or on carpet?\n\nMethod: First, we held a tennis ball one meter above a wooden floor and dropped it. We measured how high it bounced with a meter stick. We did this three times. Then we did the same three drops on a carpet.\n\nResults: On the wooden floor, the ball bounced 55, 54 and 56 centimeters, about 55 centimeters on average. On the carpet, it bounced 30, 31 and 29 centimeters, about 30 centimeters on average.\n\nConclusion: A ball bounces higher on a hard floor, because it bounced about 25 centimeters higher on wood than on carpet.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, does warm water dissolve sugar faster than cold water? One spoon of sugar in a glass of cold water and one in warm water. Stirred the same way. Timed until no sugar was left. Warm 40 seconds, cold 2 minutes 30 seconds.",
+    model:
+      "Question: Does warm water dissolve sugar faster than cold water?\n\nMethod: First, we filled one glass with cold water and another with warm water. Next, we added one spoonful of sugar to each glass. Then we stirred both glasses the same way and timed how long it took until no sugar could be seen.\n\nResults: The sugar in the warm water dissolved in 40 seconds. The sugar in the cold water took 2 minutes and 30 seconds.\n\nConclusion: Warm water dissolves sugar faster than cold water, because the sugar disappeared almost four times as quickly in the warm glass.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, which shape of paper boat holds the most coins before sinking? Same size sheet of foil folded into a square boat, a long thin boat and a round boat. Coins added one at a time in a tub of water. Square 24 coins, long 15, round 19.",
+    model:
+      "Question: Which shape of boat holds the most coins before sinking?\n\nMethod: First, we folded three sheets of foil of the same size into three boats: a square boat, a long thin boat and a round boat. Next, we floated each boat in a tub of water. Then we added coins one at a time until the boat sank.\n\nResults: The square boat held 24 coins, the round boat held 19 coins and the long thin boat held only 15 coins.\n\nConclusion: The square boat holds the most coins, because its wide, flat bottom spread the weight out and held 5 more coins than the next best boat.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, do dark colors heat up faster in the sun? Two jars of water, one wrapped in black paper, one in white paper. Thermometer in each. Left in the sun for 30 minutes. Start 20 degrees. Black jar 31 degrees, white jar 24 degrees.",
+    model:
+      "Question: Do dark colors heat up faster in the sun?\n\nMethod: First, we filled two jars with the same amount of water at 20 degrees Celsius. Next, we wrapped one jar in black paper and the other in white paper and put a thermometer in each. Then we left both jars in the sun for 30 minutes.\n\nResults: After 30 minutes, the water in the black jar was 31 degrees. The water in the white jar was 24 degrees.\n\nConclusion: Dark colors heat up faster in the sun, because the black jar warmed up 11 degrees while the white jar warmed up only 4 degrees.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, does a paper airplane fly farther with a paper clip on its nose? Same airplane thrown five times without a clip and five times with a clip. Measured distance. Without clip, average 4 m. With clip, average 6 m.",
+    model:
+      "Question: Does a paper airplane fly farther with a paper clip on its nose?\n\nMethod: First, we folded one paper airplane. Next, we threw it five times from the same line and measured how far it flew each time. Then we put a paper clip on its nose and threw it five more times in the same way.\n\nResults: Without the paper clip, the airplane flew 4 meters on average. With the paper clip, it flew 6 meters on average.\n\nConclusion: A paper airplane flies farther with a paper clip on its nose, because it flew 2 meters farther on average with the clip.",
+  },
+  {
+    task: "Write up this experiment from the notes. Notes: question, which keeps ice frozen longest: foil, newspaper or cloth? Three ice cubes, each wrapped in one material, one left unwrapped. Checked every 10 minutes. Unwrapped melted at 40 min, foil 60 min, cloth 70 min, newspaper 90 min.",
+    model:
+      "Question: Which material keeps ice frozen the longest: foil, newspaper or cloth?\n\nMethod: First, we wrapped three ice cubes of the same size, one in foil, one in newspaper and one in cloth. We left a fourth cube unwrapped to compare. Then we checked all four cubes every ten minutes.\n\nResults: The unwrapped cube melted after 40 minutes. The cube in foil melted after 60 minutes, the cube in cloth after 70 minutes and the cube in newspaper after 90 minutes.\n\nConclusion: Newspaper keeps ice frozen the longest, because the ice wrapped in newspaper lasted 20 minutes longer than in cloth and 50 minutes longer than unwrapped ice.",
+  },
 ];
 
 /** responseBank asks a question about a passage, to be answered with evidence from it. */
@@ -176,6 +217,63 @@ const responseBank: readonly WritingItem[] = [
     model:
       'Ida climbed the tower to warn a ship that was heading for the rocks. The storm "had blown out the great lamp," and her father was too ill to help, so "no one else was there." She knew the ship needed a light to see the danger. When she held up the lantern, "the ship\'s lights turned away from the rocks," which shows her climb saved it.',
   },
+
+  {
+    task: "Why did Leo give away his prize? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Leo held the gold trophy above his head while the crowd cheered. Then he saw Sam, who had finished second, sitting alone on the bench with his face in his hands. Sam had fallen at the last hurdle and still finished the race, limping. Leo walked over and set the trophy beside him. "You ran the hardest race today," Leo said. "I just ran the fastest."',
+    model:
+      'Leo gave away his prize because he thought Sam deserved it more. Sam had fallen at the last hurdle but "still finished the race, limping." Leo saw him sitting alone with "his face in his hands," so he knew Sam was upset. When Leo says, "You ran the hardest race today," he shows that he values courage more than speed.',
+  },
+  {
+    task: "How does Maria feel about moving to the city, and how do you know? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Maria pressed her face to the car window as the fields slid past. Every few minutes she checked the shoebox on her lap, where three snail shells from the farm rattled softly. When the first tall buildings appeared, her mother said, "Look, Maria, our new home!" Maria did not look up. She only held the shoebox tighter.',
+    model:
+      'Maria feels sad and unwilling to move to the city. She keeps checking a shoebox of "snail shells from the farm," which shows she wants to hold on to her old home. When her mother points out the city, "Maria did not look up." Instead, she "held the shoebox tighter," which shows she is clinging to what she is leaving behind.',
+  },
+  {
+    task: "What lesson does the fox learn in this fable? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'A fox boasted to a hedgehog that he knew a hundred ways to escape the hunters. "And you?" he laughed. "I know only one," said the hedgehog. Just then, the hunting dogs came. The hedgehog rolled into a tight, prickly ball, and the dogs left him alone. The fox ran this way and that, trying to choose among his hundred tricks, until the dogs caught his tail. Limping away, he muttered, "One good trick is better than a hundred I cannot decide between."',
+    model:
+      'The fox learns that one reliable skill is better than many choices you cannot use quickly. At first, he boasts that he knows "a hundred ways to escape," while the hedgehog knows only one. When the dogs come, the hedgehog uses his one trick and is safe. The fox, however, runs "this way and that, trying to choose," and is caught. In the end, he admits that "one good trick is better than a hundred."',
+  },
+  {
+    task: "Why does the old woman plant a tree she will never see grow tall? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Every spring, Mrs. Okoye planted one small oak in the park. "Why bother?" asked a boy watching her dig. "An oak takes a hundred years to grow tall. You will not be here." Mrs. Okoye patted the soil. "When I was your age, I climbed an oak that someone planted long before I was born," she said. "I never knew their name. This tree is my thank-you to them, and my gift to someone I will never meet."',
+    model:
+      'Mrs. Okoye plants the tree as a thank-you and a gift. She explains that as a child she "climbed an oak that someone planted long before I was born." She wants to repay that stranger by doing the same for others. She calls the tree "my gift to someone I will never meet," which shows she cares about people in the future, not only about herself.',
+  },
+  {
+    task: "What causes the conflict between the two brothers, and how is it solved? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Kofi and Kwame both wanted the top bunk. They argued every night until their mother took the ladder away. "Nobody gets the top until you decide together," she said. That night, Kofi lay on the floor and Kwame on the bottom bunk. Neither could sleep. Finally Kwame whispered, "Odd days for you, even days for me?" Kofi grinned in the dark. "Deal. And tonight is the thirty-first."',
+    model:
+      'The conflict happens because both brothers want the top bunk. They argue so much that their mother takes away the ladder and says nobody gets the top "until you decide together." The problem is solved when Kwame suggests they take turns: "Odd days for you, even days for me." Kofi agrees, and even jokes that tonight is the thirty-first, an odd day, so the brothers end up friends again.',
+  },
+  {
+    task: "How does the author show that the storm is dangerous? Answer in three to five sentences with evidence from the passage.",
+    source:
+      "The wind tore shingles from the roof and sent them spinning like playing cards. Rain hammered the windows so hard that the glass rattled in its frame. Somewhere outside, a tree cracked with a sound like a gunshot. Grandpa lit the lantern just as the lights went out, and the family huddled together in the hallway, the only room without windows.",
+    model:
+      'The author shows that the storm is dangerous through strong images and the family\'s actions. The wind "tore shingles from the roof" and threw them "like playing cards," which shows how powerful it is. A tree cracks "with a sound like a gunshot," a frightening comparison. Finally, the family hides in "the only room without windows," which shows they fear the glass might break.',
+  },
+  {
+    task: "What does the girl discover about her grandmother? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Rosa thought Grandma only knew how to knit and make soup. Then, in the attic, she found a dusty box of medals and a photograph of a young woman in a pilot\'s uniform, standing beside an airplane. On the back, in faded ink, were the words "First solo flight, 1958." Rosa ran downstairs, holding the photo. Grandma smiled. "I wondered when you would find that," she said.',
+    model:
+      'Rosa discovers that her grandmother was once a pilot. At first, Rosa thinks Grandma "only knew how to knit and make soup." Then she finds medals and a photograph of a young woman "in a pilot\'s uniform." The words "First solo flight, 1958" on the back prove it was Grandma. Grandma\'s reply, "I wondered when you would find that," shows she had been waiting for Rosa to learn her secret.',
+  },
+  {
+    task: "Why is Ben nervous at the beginning of the passage, and how does that change? Answer in three to five sentences with evidence from the passage.",
+    source:
+      'Ben stood behind the curtain, his hands sweaty around his violin. Through a gap, he could see rows and rows of faces. "What if I forget the notes?" he whispered. His teacher squeezed his shoulder. "Then play the ones you remember." Ben walked out, lifted his bow and began. By the second line, he had forgotten the audience. When the last note faded, the hall burst into applause, and Ben bowed with a grin he could not hide.',
+    model:
+      'At the beginning, Ben is nervous because he is afraid of forgetting the notes in front of a big audience. His hands are "sweaty around his violin," and he sees "rows and rows of faces." This changes once he starts playing. By the second line, "he had forgotten the audience." At the end, he bows "with a grin he could not hide," which shows his fear has turned into pride.',
+  },
 ];
 
 /** reportBank asks for a report of three paragraphs on a planet or a mission, from given notes. */
@@ -240,6 +338,47 @@ const reportBank: readonly WritingItem[] = [
     model:
       "On Mercury, the same ground can be hot enough to melt tin by day and colder than Antarctica by night. This report describes Mercury's wild temperatures and a surprising discovery about the planet.\n\nMercury is the smallest planet and the closest to the sun, and it races around the sun in only 88 Earth days. Because it has almost no air to hold heat, its temperature swings wildly. Days reach 430°C, while nights drop to minus 180°C.\n\nYou might expect no ice on a planet so close to the sun. But the MESSENGER spacecraft found ice hidden in deep craters at Mercury's poles, where sunlight never reaches.\n\nMercury is a small world of extreme heat and cold, and it even hides ice in its darkest craters.",
   },
+
+  {
+    task: "Write a report of three paragraphs on the octopus: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: an octopus has eight arms and three hearts; its blood is blue; it can change color and texture in less than a second to hide; it can squeeze through any hole bigger than its beak; octopuses can solve puzzles and open jars",
+    model:
+      "What animal has three hearts, blue blood and can open a jar? The octopus. This report explains the octopus's strange body and its clever mind.\n\nThe octopus has an amazing body. It has eight long arms and three hearts, and its blood is blue. It can change both the color and the texture of its skin in less than a second to blend in with rocks or coral. Because it has no bones, an octopus can squeeze through any hole bigger than its hard beak.\n\nThe octopus is also very smart. Scientists have watched octopuses solve puzzles to get food. Some have even learned to unscrew the lids of jars.\n\nThe octopus is a master of hiding and a clever problem solver, which makes it one of the most fascinating animals in the sea.",
+  },
+  {
+    task: "Write a report of three paragraphs on the Sahara Desert: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: the Sahara is the largest hot desert in the world, about the size of the United States; temperatures can pass 50 degrees in the day and fall near freezing at night; it gets less than 10 cm of rain a year; camels and fennec foxes live there; about 6,000 years ago it was green with lakes",
+    model:
+      "Imagine a desert so big that it could cover the whole United States. That is the Sahara, in northern Africa. This report explains what the Sahara is like today and how different it was long ago.\n\nToday, the Sahara is the largest hot desert in the world. It gets less than 10 centimeters of rain a year. In the day, temperatures can rise above 50 degrees Celsius, but at night they can drop close to freezing. Animals such as camels and fennec foxes have special ways to survive these extremes.\n\nThe Sahara was not always a desert. About 6,000 years ago, it was green, with grasslands and lakes where hippos and crocodiles lived.\n\nThe Sahara is a vast, harsh desert today, but its green past shows that even huge places can change.",
+  },
+  {
+    task: "Write a report of three paragraphs on the International Space Station: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: the ISS orbits about 400 km above Earth; it circles Earth about every 90 minutes, so astronauts see 16 sunrises a day; built by many countries starting in 1998; astronauts do science experiments; they exercise two hours a day because muscles weaken in space",
+    model:
+      "How would you like to see sixteen sunrises every day? Astronauts on the International Space Station do. This report explains what the station is and what life is like on board.\n\nThe International Space Station, or ISS, orbits about 400 kilometers above Earth. It travels so fast that it circles the planet about every 90 minutes. Many countries worked together to build it, starting in 1998. Astronauts on the station carry out science experiments that cannot be done on Earth.\n\nLife in space is not easy. Because there is almost no gravity, astronauts' muscles and bones grow weaker. To stay healthy, they must exercise for about two hours every day.\n\nThe ISS is a laboratory in the sky, built by many nations, where astronauts work hard to learn about space and keep their bodies strong.",
+  },
+  {
+    task: "Write a report of three paragraphs on the giant panda: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: giant pandas live in the mountain forests of central China; they eat bamboo for up to 14 hours a day; a panda eats 12 to 38 kg of bamboo daily; newborn cubs weigh about 100 grams; China created more than 60 reserves, and pandas are no longer listed as endangered",
+    model:
+      "Which animal spends up to fourteen hours a day eating? The giant panda. This report explains how pandas live and how people have helped them survive.\n\nGiant pandas live in the misty mountain forests of central China. Almost all of their food is bamboo. A panda can eat between 12 and 38 kilograms of bamboo every day, so it spends most of its waking hours eating. A newborn cub is tiny, weighing only about 100 grams, about the same as a stick of butter.\n\nFor many years, pandas were in danger. To protect them, China created more than 60 nature reserves. The number of wild pandas has grown, and they are no longer listed as endangered.\n\nGiant pandas are bamboo-loving animals whose story shows that protecting habitats can help a species recover.",
+  },
+  {
+    task: "Write a report of three paragraphs on the Mayan civilization: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: the Maya lived in Mexico and Central America; their cities had tall stone pyramids and temples; they made an accurate calendar of 365 days; they had a writing system of picture symbols; they were among the first to use the number zero",
+    model:
+      "Deep in the jungles of Central America stand giant stone pyramids built by the Maya. This report explains the Maya's great cities and their discoveries in science and writing.\n\nThe Maya lived in what is now Mexico and Central America. They built large cities with tall stone pyramids, temples and palaces. Some of these cities had tens of thousands of people.\n\nThe Maya were also great thinkers. They made a calendar of 365 days that was very accurate. They created a writing system of picture symbols called glyphs, and they were among the first people in the world to use the number zero.\n\nThe Maya were skilled builders and brilliant scientists, and their pyramids and ideas still amaze people today.",
+  },
+  {
+    task: "Write a report of three paragraphs on tornadoes: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: a tornado is a spinning column of air from a thunderstorm to the ground; winds can pass 300 km per hour; the United States has more tornadoes than any other country; scientists use radar to give warnings; people should go to a basement or an inside room without windows",
+    model:
+      "A tornado can lift a car into the air and drop it a block away. This report explains what tornadoes are and how people stay safe from them.\n\nA tornado is a spinning column of air that reaches from a thunderstorm down to the ground. Its winds can blow faster than 300 kilometers per hour, which is stronger than any hurricane. The United States has more tornadoes than any other country in the world, especially in the middle of the country.\n\nTo keep people safe, scientists use radar to spot storms that might form tornadoes and send out warnings. When a warning is given, people should go to a basement or a room in the middle of the house with no windows.\n\nTornadoes are powerful, dangerous storms, but warnings and safe places help protect people from them.",
+  },
+  {
+    task: "Write a report of three paragraphs on the Statue of Liberty: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: a gift from France to the United States in 1886; designed by Frédéric Auguste Bartholdi; the inner frame was built by Gustave Eiffel; it is made of copper and turned green over time; it stands for freedom and welcomed immigrants arriving in New York",
+    model:
+      "Why is one of the most famous statues in the world green? This report explains where the Statue of Liberty came from and what it means.\n\nThe Statue of Liberty was a gift from France to the United States in 1886. It was designed by the French artist Frédéric Auguste Bartholdi. Its strong inner frame was built by Gustave Eiffel, who later built the Eiffel Tower. The statue is covered in copper, which was once shiny brown but slowly turned green in the salty air.\n\nThe statue stands for freedom. For millions of immigrants arriving by ship in New York, it was the first thing they saw of their new home.\n\nThe Statue of Liberty is a gift of friendship and a symbol of welcome and freedom that still greets visitors today.",
+  },
+  {
+    task: "Write a report of three paragraphs on bats: an introduction that hooks and previews, a body paragraph for each main point, and a conclusion. Use these notes: there are more than 1,400 kinds of bats; they are the only mammals that can truly fly; many use echolocation, making sounds and listening for echoes; one bat can eat thousands of insects in a night; fruit bats spread seeds and pollinate plants such as bananas",
+    model:
+      "What is the only mammal that can truly fly? The bat. This report explains how bats find their way in the dark and why they are important to people.\n\nThere are more than 1,400 kinds of bats. Many of them hunt at night using echolocation. They make high sounds and listen for the echoes that bounce back from objects around them. This lets them find insects even in total darkness.\n\nBats help people in many ways. A single bat can eat thousands of insects in one night, including mosquitoes. Fruit bats spread seeds and pollinate plants such as bananas.\n\nBats are amazing flyers that use sound to see, and they help keep insects down and plants growing.",
+  },
 ];
 
 /** opinionBank asks for an opinion piece of three or four paragraphs on a question of civics. */
@@ -303,6 +442,47 @@ const opinionBank: readonly WritingItem[] = [
     task: "Should our school hold a mock election every time there is a real national election? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
     model:
       "Our school should hold a mock election whenever there is a real national election.\n\nTo begin with, a mock election is exciting. Students would make posters, give speeches and count ballots, which makes learning about elections fun.\n\nThe strongest reason is that it prepares students to vote for real. In Canada, a program called Student Vote has held mock elections in schools since 2003, and a study found that families of students who took part were more likely to vote too. A mock election teaches the steps of voting before students are old enough to do it.\n\nIn conclusion, mock elections would make learning about voting exciting and prepare students to vote as adults.",
+  },
+
+  {
+    task: "Should schools have longer recess? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe schools should have longer recess.\n\nOne reason is that children need exercise. Doctors say that children should be active for at least an hour every day, but many students sit at desks for most of the school day. A longer recess gives them time to run, jump and play.\n\nThe most important reason is that breaks help students learn. Studies have found that children pay better attention in class after they have had time to play outside. In Finland, students get a fifteen-minute break after every lesson, and their schools are some of the best in the world.\n\nIn conclusion, a longer recess would keep children healthy and help them focus, so schools should give students more time to play.",
+  },
+  {
+    task: "Should children be allowed to have pets at school? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe every classroom should be allowed to have a class pet.\n\nOne reason is that a pet teaches responsibility. When students take turns feeding a fish or cleaning a hamster's cage, they learn that animals depend on them every day.\n\nAnother reason is that pets help students learn about science. By watching a pet, students can learn what animals eat, how they grow and how they behave.\n\nThe most important reason is that pets can make students calmer. Many studies have found that stroking an animal can lower stress. A pet can make a classroom feel friendly and safe.\n\nIn conclusion, class pets teach responsibility and science and help students feel calm, so schools should allow them.",
+  },
+  {
+    task: "Should kids be paid for doing chores? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe kids should not be paid for doing everyday chores.\n\nOne reason is that chores are part of being in a family. Parents cook, clean and wash clothes without being paid, because everyone in a home should help. Making a bed or setting the table is simply sharing the work.\n\nThe most important reason is that paying for chores can teach the wrong lesson. If children are paid for every task, they may refuse to help unless there is money. Studies of families show that children who help without pay are often more willing to help others outside the home too.\n\nIn conclusion, kids should do chores because they are part of a family, not for money. Parents could pay for extra jobs, such as washing the car, but not for everyday help.",
+  },
+  {
+    task: "Should the school day start later? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe the school day should start later.\n\nOne reason is that children need more sleep. Doctors say that children aged six to twelve need nine to twelve hours of sleep every night, but many students wake up before seven to get to school on time.\n\nThe most important reason is that rested students learn better. When some schools in the United States moved their start time later, students had better grades and were late less often. Tired students find it hard to concentrate and remember what they learn.\n\nIn conclusion, starting school later would help students sleep enough and learn more, so schools should change their start times.",
+  },
+  {
+    task: "Should people be allowed to bring dogs into shops? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe dogs should not be allowed in most shops.\n\nOne reason is safety. Some people are afraid of dogs, and even friendly dogs can jump or bark when a shop is crowded. A child could easily be knocked over.\n\nAnother reason is health. Many people are allergic to dogs, and their hair can make them sneeze or have trouble breathing. In food shops, dogs could also bring in dirt and germs.\n\nOf course, guide dogs that help blind people should always be welcome, because their owners need them and they are carefully trained.\n\nIn conclusion, to keep shops safe and healthy for everyone, most dogs should wait outside, while guide dogs should be allowed in.",
+  },
+  {
+    task: "Should every student learn to play a musical instrument? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe every student should learn to play a musical instrument.\n\nOne reason is that music helps the brain. Scientists have found that children who learn an instrument often get better at remembering things and at solving math problems.\n\nAnother reason is that music teaches patience. Learning to play a song takes many weeks of practice, and students learn that hard work leads to improvement.\n\nThe most important reason is that music brings people together. When students play in a band or an orchestra, they must listen to each other and work as a team.\n\nIn conclusion, learning an instrument helps the brain, teaches patience and builds teamwork, so every student should have the chance to learn.",
+  },
+  {
+    task: "Should video games be considered a sport? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe video games should not be considered a sport.\n\nOne reason is that sports need physical activity. In football, swimming or tennis, players run, jump and use their whole bodies. Most video games are played sitting down, using only the hands and eyes.\n\nThe most important reason is health. Sports are meant to help people stay fit. Doctors warn that children who spend many hours playing video games may not get enough exercise. Calling games a sport might make people think they are as healthy as real sports.\n\nIn conclusion, video games can be fun and need skill, but they are not sports. They should be called games, and children should still play real sports to stay healthy.",
+  },
+  {
+    task: "Should libraries charge fines for late books? Write an opinion piece of three or four paragraphs: your opinion, a paragraph for each reason in a logical order with facts, and a conclusion.",
+    model:
+      "I believe libraries should not charge fines for late books.\n\nOne reason is that fines keep some children away from libraries. Families who cannot pay a fine may stop borrowing books altogether. Libraries are meant to be free for everyone.\n\nThe most important reason is that ending fines brings books back. When the public library in Chicago stopped charging fines in 2019, thousands of overdue books were returned within weeks, and many people came back to the library.\n\nIn conclusion, fines stop some people from reading and do not help libraries get their books back, so libraries should end late fines.",
   },
 ];
 
@@ -391,6 +571,63 @@ const twoTextsBank: readonly WritingItem[] = [
       "Text A: When a bee visits a flower, pollen sticks to its hairy body. At the next flower, some of the pollen rubs off, and the plant can make seeds and fruit.\n\nText B: Each spring, almond farmers in California rent more than a million beehives. Without bees, their trees would produce very few almonds.",
     model:
       'The two texts connect because Text A explains how bees pollinate, and Text B shows why farmers depend on it. Text A says pollen sticks to a bee\'s "hairy body" and rubs off at the next flower, so the plant can make fruit.\n\nText B gives a real example: almond farmers in California rent more than a million beehives every spring. Without the pollination described in Text A, their trees "would produce very few almonds."',
+  },
+
+  {
+    task: "Write a paragraph or two that joins what both texts say about wolves. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: Wolves live and hunt in family groups called packs. A pack usually has a mother and father wolf and their young. By working together, wolves can hunt animals much larger than themselves, such as elk and moose.\n\nText B: In 1995, wolves were brought back to Yellowstone National Park after being gone for seventy years. Elk had been eating young trees along rivers. With wolves back, the elk moved more often, the trees grew again, and beavers and birds returned.",
+    model:
+      'Both texts are about wolves, but they look at them in different ways. Text A explains how wolves live in packs, which are family groups that hunt together. It says that working together lets them hunt large animals "such as elk and moose."\n\nText B shows why that hunting matters. When wolves returned to Yellowstone in 1995, the elk had to keep moving, so young trees along the rivers grew again. Together, the texts show that the teamwork described in Text A can change a whole ecosystem, as Text B describes.',
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about the invention of paper. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: Paper was invented in China around the year 105. A court official named Cai Lun mixed tree bark, old rags and hemp with water, pressed the mixture flat and let it dry. Paper was lighter and cheaper than the bamboo and silk that people wrote on before.\n\nText B: For centuries, the Chinese kept papermaking a secret. In the year 751, Chinese papermakers were captured in a battle near Samarkand, in Central Asia. They taught their skill there, and from Samarkand it spread to Baghdad and then to Europe.",
+    model:
+      "Both texts tell the story of paper, but Text A explains how it was invented and Text B explains how it spread. According to Text A, Cai Lun made paper in China around 105 by mixing bark, rags and hemp with water.\n\nText B continues the story. It explains that papermaking stayed a secret until 751, when captured papermakers taught it in Samarkand. From there it traveled to Baghdad and Europe. Together, the texts show how an invention made in one country eventually changed the whole world.",
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about honeybees. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: Honeybees make honey from the nectar of flowers. Worker bees carry nectar to the hive, where they fan it with their wings until it becomes thick, sweet honey. One bee makes only about a twelfth of a teaspoon of honey in its whole life.\n\nText B: Many farmers rent beehives to put in their orchards. As bees fly from blossom to blossom, they carry pollen, which helps apple, almond and cherry trees make fruit. Without bees, many crops would produce much less food.",
+    model:
+      'Both texts describe the work of honeybees, but they focus on different jobs. Text A explains how bees make honey by fanning nectar with their wings. It points out that one bee makes only "a twelfth of a teaspoon" in its life, which shows how much teamwork a jar of honey takes.\n\nText B focuses on pollination instead. It explains that farmers rent hives so bees will carry pollen between blossoms and help trees make fruit. Together, the texts show that bees give us both honey and many of the fruits we eat.',
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about the Titanic. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: The Titanic was the largest ship in the world when it sailed in April 1912. Many people believed it could not sink. On its first voyage, it hit an iceberg in the North Atlantic and sank in less than three hours.\n\nText B: After the Titanic disaster, countries agreed on new rules for ships. Every ship had to carry enough lifeboats for everyone on board, and radios had to be watched day and night. An ice patrol was also created to warn ships about icebergs.",
+    model:
+      'Both texts are about the Titanic, but Text A describes the disaster and Text B describes what changed because of it. Text A explains that people thought the ship could not sink, yet it went down in less than three hours after hitting an iceberg.\n\nText B shows the lessons people learned. New rules required enough lifeboats for everyone and radios watched "day and night." An ice patrol began warning ships about icebergs. Together, the texts show how a terrible tragedy made sea travel safer.',
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about the Moon. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: The Moon does not make its own light. It reflects light from the Sun. As the Moon travels around the Earth, we see different amounts of its sunlit side, so it seems to change shape. These shapes are called phases.\n\nText B: In July 1969, the astronauts of Apollo 11 landed on the Moon. Neil Armstrong and Buzz Aldrin walked on its dusty surface and collected rocks. Their footprints are still there, because the Moon has no wind or rain to wipe them away.",
+    model:
+      'Both texts are about the Moon. Text A explains what we see from Earth: the Moon reflects sunlight, and its phases happen as it travels around us. Text B, on the other hand, describes what astronauts found when they actually went there in 1969.\n\nThe texts connect in an interesting way. Text A shows the Moon as a light in our sky, while Text B shows it as a real place with dust and rocks. Text B even explains that the astronauts\' footprints remain because the Moon "has no wind or rain," a detail we could never see from Earth.',
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about volcanoes. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: A volcano is an opening in the Earth where melted rock, called magma, comes out. When magma reaches the surface, it is called lava. Some eruptions are gentle, but others explode, throwing ash high into the sky.\n\nText B: In the year 79, the volcano Vesuvius erupted near the Roman town of Pompeii. Ash buried the town so quickly that houses, paintings and even loaves of bread were preserved. Today, visitors can walk through Pompeii's streets and see how Romans lived.",
+    model:
+      'Both texts are about volcanoes, but Text A explains how they work and Text B tells about one famous eruption. Text A says that some eruptions "explode, throwing ash high into the sky."\n\nText B shows what that ash can do. When Vesuvius erupted in 79, ash buried Pompeii so fast that even loaves of bread were preserved. Together, the texts show that the ash described in Text A can be both destructive and, surprisingly, a way of saving history.',
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about Antarctica. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: Antarctica is the coldest, windiest and driest continent on Earth. Almost all of it is covered by ice, which in some places is more than four kilometers thick. The lowest temperature ever recorded, minus 89 degrees Celsius, was measured there.\n\nText B: No country owns Antarctica. In 1959, twelve countries signed the Antarctic Treaty, agreeing to use the continent only for peace and science. Today, scientists from many countries live at research stations there and study ice, weather and penguins.",
+    model:
+      "Both texts are about Antarctica, but they look at different sides of it. Text A describes its harsh nature: it is the coldest continent, covered in ice more than four kilometers thick in places.\n\nText B explains how people share it. It says that no country owns Antarctica and that a 1959 treaty keeps it for peace and science. The texts connect because the extreme cold described in Text A is exactly what makes Antarctica such an important place for scientists in Text B to study.",
+  },
+  {
+    task: "Write a paragraph or two that joins what both texts say about the bicycle. Show how the texts connect or differ, and give a detail from each.",
+    source:
+      "Text A: The first bicycles, built in the early 1800s, had no pedals. Riders pushed along the ground with their feet. Later bicycles had a huge front wheel, which made them fast but dangerous. The safety bicycle, with two equal wheels and a chain, appeared in the 1880s.\n\nText B: Today, many cities are building bike lanes. Cycling causes no air pollution, takes up little space on roads and helps people stay healthy. In the Netherlands, there are more bicycles than people.",
+    model:
+      "Both texts are about bicycles, but Text A looks at their history and Text B at their role today. Text A explains how bicycles changed from early machines with no pedals to the safety bicycle of the 1880s.\n\nText B explains why bicycles matter now. Cities are building bike lanes because cycling causes no pollution and keeps people healthy, and in the Netherlands there are more bicycles than people. Together, the texts show that the simple invention described in Text A has become an important solution for modern cities.",
   },
 ];
 

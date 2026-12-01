@@ -68,6 +68,47 @@ const newsBank: readonly WritingItem[] = [
     model:
       'Repairs to the dam above Elm Valley were finished on Thursday, after cracks were found in the dam last winter.\n\nWorkers added 1,500 tonnes of new concrete to strengthen the dam, which holds back the lake that supplies water to 20,000 homes. "The dam is now stronger than the day it was built," said engineer Jun Park.\n\nThe lake, which was partly drained for the work, will be refilled over the summer.',
   },
+
+  {
+    task: 'Write a news article from these notes. Notes: a new skate park opened Saturday in Riverton; built on an old parking lot; designed with ideas from local teenagers; cost 1.2 million dollars; has ramps, rails and a bowl 3 m deep; skater Mia Santos, 14, said, "We drew it on paper two years ago, and now we can ride it."; about 400 people came',
+    model:
+      'RIVERTON — A new skate park opened on Saturday on the site of an old parking lot, and about 400 people came to see it.\n\nThe park was designed with ideas from local teenagers. It has ramps, rails and a bowl three meters deep. "We drew it on paper two years ago, and now we can ride it," said skater Mia Santos, 14.\n\nThe park cost 1.2 million dollars to build.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: a new pedestrian bridge made of recycled plastic opened Thursday in Lakeside; 25 m long; made from about 50,000 plastic bottles; will not rust or rot; engineer Tom Reed said, "It is as strong as steel for a footbridge, and it will last fifty years."; built in only six weeks',
+    model:
+      'LAKESIDE — A footbridge made of recycled plastic opened on Thursday, the first of its kind in the area.\n\nThe 25-meter bridge was made from about 50,000 plastic bottles. Unlike wood or steel, it will not rot or rust. "It is as strong as steel for a footbridge, and it will last fifty years," said engineer Tom Reed.\n\nWorkers built the bridge in only six weeks.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: the town of Hillcrest opened a new water tower on Monday; 40 m tall; holds 2 million liters; replaces a tower built in 1930; painted with a mural of local wildlife by students; Mayor Lisa Grant said, "Every family in town will have stronger water pressure starting today."',
+    model:
+      'HILLCREST — A new water tower began supplying the town on Monday, replacing a tower built in 1930.\n\nThe 40-meter tower holds 2 million liters of water. "Every family in town will have stronger water pressure starting today," said Mayor Lisa Grant.\n\nStudents from local schools painted a mural of local wildlife on the tower, so it can be seen from across the valley.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: an old train station in Dunmore was turned into a public market and reopened Sunday; station built in 1895 and closed in 1970; original brick walls and clock kept; 30 stalls selling food and crafts; architect Sara Kim said, "We wanted people to feel the history when they walk in."; more than 3,000 visitors on opening day',
+    model:
+      'DUNMORE — The town\'s old train station reopened on Sunday as a public market, welcoming more than 3,000 visitors on its first day.\n\nThe station was built in 1895 and closed in 1970. Workers kept its original brick walls and clock. "We wanted people to feel the history when they walk in," said architect Sara Kim.\n\nThe market has 30 stalls selling food and crafts.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: engineers in Port Allen finished a new sea wall on Friday; 2 km long, 5 m high; built to protect the town from storm waves; took eighteen months; cost 25 million dollars; engineer Raj Patel said, "Last winter the waves reached the main street. That will not happen again."',
+    model:
+      'PORT ALLEN — Engineers finished a new sea wall on Friday that will protect the town from storm waves.\n\nThe wall is two kilometers long and five meters high. "Last winter the waves reached the main street," said engineer Raj Patel. "That will not happen again."\n\nThe wall took eighteen months to build and cost 25 million dollars. Families who live near the beach say they will sleep better this winter.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: students at Maple School built a working windmill from scrap materials; finished Tuesday; 3 m tall; powers lights in the school garden shed; took the science club four months; club leader Ben Ortiz, 11, said, "The hardest part was getting the blades to balance."',
+    model:
+      'MAPLE SCHOOL — Students in the science club have built a working windmill from scrap materials, and on Tuesday it lit up the school garden shed for the first time.\n\nThe windmill is three meters tall and took the club four months to build. "The hardest part was getting the blades to balance," said club leader Ben Ortiz, 11.\n\nThe club hopes to build a second windmill next year.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: a historic covered bridge in Millbrook was reopened Saturday after a flood damaged it last spring; built in 1870; one of the oldest wooden bridges in the state; carpenters used old tools and methods; local historian Ann Walsh said, "It looks exactly as it did when my great-grandparents crossed it."',
+    model:
+      'MILLBROOK — A covered wooden bridge built in 1870 reopened on Saturday after flood damage closed it last spring.\n\nThe bridge is one of the oldest wooden bridges in the state. Carpenters repaired it using old tools and methods. "It looks exactly as it did when my great-grandparents crossed it," said local historian Ann Walsh.\n\nCars and walkers can now cross the river there again.',
+  },
+  {
+    task: 'Write a news article from these notes. Notes: a new greenhouse on the roof of Central Hospital opened Wednesday; 500 square meters; grows vegetables for patients\' meals; collects rainwater; head cook Maria Lopez said, "Our salads will now travel four floors, not four hundred kilometers."',
+    model:
+      'CENTRAL HOSPITAL — A new greenhouse on the hospital roof opened on Wednesday, and it will grow fresh vegetables for patients\' meals.\n\nThe greenhouse covers 500 square meters and waters its plants with collected rainwater. "Our salads will now travel four floors, not four hundred kilometers," said head cook Maria Lopez.\n\nThe hospital hopes to grow most of its salad vegetables on the roof by next year.',
+  },
 ];
 
 /** mysteryBank sets up a mystery to be written. */
@@ -131,6 +172,47 @@ const mysteryBank: readonly WritingItem[] = [
     task: "Write a short mystery of several paragraphs about a science fair project that is ruined overnight. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
     model:
       "On the morning of the science fair, Ana's bean plants lay flat and wilted, though they had been tall and green the night before.\n\nAna searched for clues. The soil was dry, but she had watered it. A puddle had spread under the table, and the window above it had been left open. And on the windowsill sat a fat gray pigeon, cooing.\n\nHer rival, Jake, had been jealous of her project, and some students said he had sneaked in early. But the gym doors were locked until eight.\n\nAna lifted the pot. Its bottom had a crack, and all the water had drained out. When she found the crack, she remembered the janitor had moved the tables, bumping her pot against the leg. With a new pot and water, her plants were standing again by noon.",
+  },
+
+  {
+    task: "Write a short mystery of several paragraphs about socks that keep disappearing from the washing line. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      'Every Saturday, Grandma hung the washing on the line, and every Saturday evening one sock was missing. By June, she had a drawer full of single socks.\n\n"It must be Mr. Kent next door," said my brother. "He\'s always looking over the fence." It was true that Mr. Kent stared at our garden, and he did wear very bright socks.\n\nBut I noticed something else. The missing sock was always one that had been hung near the old oak tree. Under the tree, I found a single blue thread caught on the bark, and high in the branches I heard a scratching sound.\n\nI borrowed Dad\'s binoculars. There, in a hole in the trunk, was a nest made of soft, colorful socks. A squirrel peeked out, tugging at a red one. Mr. Kent had only been watching the squirrel too. Grandma laughed and moved the washing line.',
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a cake that is found with a bite missing before a birthday party. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      "The chocolate cake sat on the kitchen table, ready for Lily's party. When Mom came back from the shop, there was a small bite missing from one corner.\n\nEveryone looked at Uncle Joe, who loved chocolate more than anyone. He had crumbs on his sweater. \"Those are from my cookie!\" he protested.\n\nLily looked carefully at the cake. The bite was tiny and neat, with two small tooth marks, far too small for Uncle Joe. Next to the cake were a few grains of hamster food. And the door of Biscuit's cage was not quite shut.\n\nThey found Biscuit asleep in the bread basket, his cheeks puffed out and his whiskers brown with chocolate. Uncle Joe was cleared, and Lily decided the hamster could have the corner piece.",
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a piano that plays a few notes by itself at night. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      'At midnight, Sam woke to the sound of the piano downstairs: plink, plonk, plink. When he crept down with a flashlight, the room was empty, and the lid was closed.\n\nHis sister Emma said it must be a ghost. "The old lady who lived here was a piano teacher," she whispered. Sam shivered.\n\nThe next morning, Sam opened the piano lid. Inside, among the strings, he found a few sunflower seeds and some bits of shredded paper. He also noticed that the notes always came from the same end, the high keys near the window. The window was open a crack.\n\nThat night, Sam waited in the dark. At midnight, a small mouse slipped through the window, ran along the inside of the piano and scampered across the strings, making them ring. It was building a nest. The "ghost" got a new home in the garden shed.',
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a missing class goldfish whose bowl is still full of water. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      'On Monday morning, the goldfish bowl in Room 5 was still full of water, but Goldie was gone. There was not a drop on the floor.\n\nMost of the class blamed Max, who had been the last to leave on Friday and had said Goldie looked bored. Max turned bright red.\n\nBut Ava noticed three things. The fish food beside the bowl had been moved to the teacher\'s desk. There was a note on the calendar for Saturday that said "vet." And Mr. Lee had a new, larger tank sitting under a sheet in the corner.\n\nAva lifted the sheet. There was Goldie, swimming happily in a big tank with green plants. Mr. Lee laughed. "I took her to get checked and bought her a bigger home. I wanted it to be a surprise." Max let out a huge sigh.',
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a snowman that turns to face a different way every morning. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      "Every morning, Jake's snowman faced a different way. On Monday it looked at the house. On Tuesday it looked at the road. On Wednesday it stared at the neighbor's window.\n\nJake suspected his older cousin, Tara, who loved playing tricks. She grinned whenever he mentioned the snowman, and her gloves were always wet.\n\nBut on Wednesday night, Jake looked closely. The snowman's carrot nose had tiny bite marks, and around its base were small hoofprints with two points. The snowman had been nudged, not lifted.\n\nAt dawn, Jake watched from his window. A young deer stepped out of the woods, nibbled the carrot nose and pushed the snowman's head as it pulled. Tara's gloves were wet from snowball fights. Jake put out a pile of carrots so the deer would leave his snowman alone.",
+  },
+  {
+    task: "Write a short mystery of several paragraphs about pages torn out of a diary in a locked drawer. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      "Mia kept her diary in a locked drawer, and only she had the key. Yet one morning, the last three pages were gone, torn out neatly along the edge.\n\nShe was sure her little brother Leo had done it. He had been asking what she wrote about him, and he was very good at finding things.\n\nThen Mia looked again. The pages had not been torn by hand; the edge was cut perfectly straight, like a ruler. On the floor beneath the desk was a small curl of paper, and the drawer's back panel was loose. Behind it, inside the wall, she found shredded paper and droppings.\n\nA mouse had been nibbling the pages from behind the drawer, where the panel had come loose. Leo was innocent, though Mia still did not tell him what she had written.",
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a lost wedding ring at a family picnic. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      "At the family picnic, Aunt Rosa's wedding ring vanished. She had taken it off to knead dough and set it on a napkin by the bread basket. An hour later, the napkin was there, but the ring was gone.\n\nCousin Pete was the first suspect. He had been sitting right beside the bread basket and had a pocket full of shiny bottle caps he had collected.\n\nNina noticed something else. A magpie had been hopping around the picnic all afternoon. Magpies are known for taking shiny things. Under the big elm tree, she found a bottle cap and a piece of foil.\n\nNina climbed the elm while everyone watched. In a messy nest near the top, among foil and buttons, the gold ring glinted. Pete's bottle caps were his own. Aunt Rosa hugged Nina and promised never to leave her ring on a napkin again.",
+  },
+  {
+    task: "Write a short mystery of several paragraphs about a mysterious light in the school after dark. Set up the puzzle early, plant clues and one red herring, and solve it with the clues.",
+    model:
+      "Every evening at nine o'clock, a light flickered in the window of the school science room. The school was locked, and the cleaners went home at seven.\n\nPeople in town began to talk. Mr. Grimm, the grumpy caretaker, had a key and lived next door. \"He's up to something,\" whispered Jamal's friends.\n\nJamal noticed that the light always appeared at exactly nine, never a minute early or late. It also flickered in the same pattern each time, like a slow blink. And he remembered that the science class had started a project on plant growth.\n\nJamal asked the science teacher. She laughed and took him to the science room. On a table stood the class plants under a special lamp connected to a timer, set to switch on at nine to give the plants extra light. The flicker came from a loose bulb. Mr. Grimm fixed it the next day.",
   },
 ];
 
@@ -196,6 +278,47 @@ const personalBank: readonly WritingItem[] = [
     model:
       'For my tenth birthday, I planned a picnic in the park with all my friends. I had made the invitations myself, and I had been looking forward to it for weeks.\n\nThat morning, rain poured down. I pressed my face to the window and watched the puddles grow. My eyes stung with tears; everything was ruined. Then my mom came in with a pile of blankets. "Who says a picnic has to be outside?" she asked. We spread the blankets on the living room floor and ate sandwiches while the rain drummed on the roof.\n\nIt turned out to be my favorite birthday ever.\n\nI learned that when plans fall apart, something even better can take their place.',
   },
+
+  {
+    task: "Write a true story of several paragraphs about a time you made a new friend. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      "On my first day at a new school, I sat alone at lunch and pretended to be very interested in my sandwich. Everyone else was laughing with friends they had known for years.\n\nThen a girl with a yellow lunchbox sat down across from me. She didn't say anything at first. She just pushed a bag of grapes toward me. I looked up, surprised. \"I'm Nia,\" she said. \"I was new last year. It's the worst.\" I laughed, and my shoulders, which had been up by my ears all morning, finally dropped.\n\nWe talked about dogs, books and the strict math teacher. By the end of lunch, I felt like I could breathe again.\n\nI learned that sometimes one small kind act can change someone's whole day. Now, when I see someone eating alone, I remember the grapes, and I sit down.",
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you were proud of yourself. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      "For weeks, I practiced tying knots for my sailing badge. My fingers ached, and my bowline kept falling apart. I was sure I would fail the test.\n\nOn test day, the instructor handed me a rope and said, \"Go.\" My hands were shaking. I made the loop, passed the end through and around, and pulled. I held my breath while she tugged hard on the knot. It held. Then she handed me another rope, and another. I tied all five knots, and every one held.\n\nWhen she pinned the badge on my life jacket, I felt warm all the way down to my toes. I didn't want to take that life jacket off for a week.\n\nI learned that being proud feels best when you have worked hard for something, especially when you were sure you couldn't do it.",
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you tried a food you thought you would hate. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'My grandmother made a dish of bitter melon every summer, and every summer I refused to eat it. It was green and wrinkled and looked like a cucumber with a bad skin problem.\n\nOne evening, she put a small piece on my plate and said, "Just one bite, for me." Everyone at the table was watching. I picked it up with my chopsticks and held it in front of my mouth for what felt like a whole minute. Then I closed my eyes and ate it.\n\nIt was bitter, but not terrible. The garlic and egg made it salty and warm. I took another piece, and my grandmother clapped her hands.\n\nI still don\'t love bitter melon, but I learned that I sometimes decide I hate things before I even try them. Now I try one bite first, and then I decide.',
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you lost a game or a contest. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'I had won the class spelling bee two years in a row, so I was sure I would win again. I barely studied.\n\nIn the final round, only Daniel and I were left. The teacher said, "Necessary." My mind went blank. Was it one c or two? One s or two? My heart pounded as everyone stared. I spelled it with two c\'s. The bell rang. Daniel spelled it correctly, and the room clapped for him.\n\nI went back to my seat with my face burning. I wanted to cry, but I clapped too.\n\nAt home, I was angry with myself, not Daniel. He had studied, and I had not. I learned that being good at something does not mean you can stop working at it. Next year, I practiced every night, even though the only person I had to prove anything to was me.',
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you took care of an animal. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'Last spring, I found a baby bird on the sidewalk, tiny and featherless, with its mouth wide open. Its nest had fallen from a tree in the storm.\n\nI ran home, and my mom helped me call a wildlife center. They told us to put the bird in a box with a soft towel and keep it warm until we could bring it in. I held the box on my lap in the car the whole way, whispering to the bird. Every time it stopped moving, my heart stopped too.\n\nAt the center, a woman in gloves took the box and smiled. "You did everything right," she said. Two weeks later, they sent us a photo of the bird, now covered in feathers, ready to fly.\n\nI learned that small creatures need help from people who notice them, and that I can be one of those people.',
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you were surprised. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'On my tenth birthday, my parents told me we were too busy for a party. I tried not to look disappointed, but I spent the afternoon sulking in my room.\n\nIn the evening, Dad asked me to help him carry something from the garage. I dragged my feet across the yard and opened the garage door. It was dark. Then the lights flicked on, and twenty people shouted, "Surprise!" My grandparents, my cousins and all my friends were there, under a banner I had never seen before.\n\nI froze with my mouth open. Then I started laughing and crying at the same time.\n\nI learned two things that day. First, my parents are much better at keeping secrets than I thought. Second, sometimes the things that disappoint us are just the beginning of something better, so it is worth waiting before I decide to be upset.',
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you helped your family. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'Last winter, my mom broke her wrist slipping on the ice. Suddenly, she could not cook, carry the laundry or even tie her shoes.\n\nThe first night, I decided to make dinner. I had only ever made toast. Mom sat on a kitchen stool and told me what to do: chop the onion, fry it slowly, add the rice and water. My eyes stung from the onion, and I burned my finger on the pan. When the rice was ready, it was a little sticky, but Mom took a bite and said, "This is better than mine." I knew she was lying, but I grinned anyway.\n\nFor six weeks, I cooked dinner three nights a week. By the end, I could make five meals without help.\n\nI learned that I can do much more than I think when someone needs me, and now I cook because I enjoy it.',
+  },
+  {
+    task: "Write a true story of several paragraphs about a time you were brave. Set the situation, slow down at the key moment, show your feelings and end with what you learned.",
+    model:
+      'When I was nine, I had to have a tooth pulled at the dentist. I had heard my cousin describe it as the worst pain of his life.\n\nIn the waiting room, my hands were sweaty, and I kept counting the fish in the tank to stop thinking. When the nurse called my name, I wanted to run. I walked in slowly and sat in the big chair. The dentist explained every step before he did it. I gripped the arms of the chair so tightly my knuckles turned white. There was a pinch, a strange pressure and then, "All done!"\n\nIt had taken less than a minute. My cousin had been exaggerating.\n\nI learned that being brave does not mean you are not scared. It means you walk into the room anyway. I also learned not to believe everything my cousin says.',
+  },
 ];
 
 /** diaryBank asks for diary entries by an invented person of a past time. */
@@ -259,6 +382,47 @@ const diaryBank: readonly WritingItem[] = [
     task: "Write two or three diary entries by an invented child whose town got its first telephone in 1880. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
     model:
       "March 1, 1880\nThe doctor has a telephone! It is a wooden box on his wall with a handle to turn. Today he let me hold the piece to my ear, and I heard a voice from the next town, all crackly and tiny. I could not believe it.\n\nMarch 15, 1880\nGrandfather says the telephone is a silly toy and that a good letter is better. But when Mrs. Hale's barn caught fire last night, the doctor used the telephone to call for help from the next town. They came within an hour.\n\nApril 2, 1880\nFather says that one day every house will have a telephone. I think he must be dreaming, but I hope he is right.",
+  },
+
+  {
+    task: "Write two or three diary entries by an invented child in Paris watching the Eiffel Tower being built in 1888. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "March 3, 1888\nFather took me to the Champ de Mars today to see the great tower. It is only half finished, a forest of iron legs reaching up. Men climb it like spiders and hammer red-hot rivets. Some people in the café say it is ugly. I think it is magnificent.\n\nSeptember 15, 1888\nThe tower has grown so tall that I must tip my head all the way back to see the top. A worker told me there will be more than eighteen thousand pieces of iron. I am afraid for the men up so high, but none of them seem afraid at all.\n\nMarch 31, 1889\nToday Monsieur Eiffel climbed to the top and raised the French flag. Cannons fired, and the crowd cheered. I cheered loudest of all. I am going to be an engineer.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child on a farm during the Dust Bowl in 1935. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "April 14, 1935\nToday a black wall of dust rolled across the plains. Mama shouted for us to get inside, and we stuffed wet rags under the doors. It turned dark as night at three in the afternoon. I could hardly breathe, even with a cloth over my face.\n\nApril 15, 1935\nThis morning, dust lay over everything like brown snow, even in the bread bin. Papa looked at the fields and said nothing. Our wheat is buried. Our cow, Daisy, coughs and coughs.\n\nMay 2, 1935\nPapa says we may go to California, where there is work picking fruit. I do not want to leave our house or my school. But I do not want to taste dust anymore, either. Tonight I will pack my marbles and my reading book, just in case.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child living in a castle during a siege in 1450. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "October 3, 1450\nThe enemy army arrived at dawn. From the wall, I counted their tents until I lost count. Father, who is the blacksmith, has been making arrowheads all day. The great gate is shut and barred.\n\nOctober 20, 1450\nWe have been trapped for seventeen days. Food is running low. Today we ate only thin soup and a crust of bread. The enemy threw rocks at the walls with a huge catapult, but our walls are thick. I am frightened at night when I hear the thuds.\n\nNovember 2, 1450\nThis morning the enemy packed up and left! Winter is coming, and they had no food either. Everyone rushed to the gate and cheered. Mother cried with happiness. Tonight we will have a feast of the last salted pork.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child on board Christopher Columbus's ship in 1492. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "August 3, 1492\nWe sailed from Palos at dawn. I am a ship's boy on the Santa María, and my job is to turn the sand glass every half hour and call out the time. The sea is wide and blue, and my stomach does not like it.\n\nSeptember 25, 1492\nWe have seen no land for many weeks. The sailors grumble that we will sail off the edge of the world or never find our way home. The admiral says we are close. Some men whisper that they want to turn back. I am afraid, but I keep turning my glass.\n\nOctober 12, 1492\nLand! A sailor on the Pinta shouted it in the night, and at dawn we saw a green island with white sand. I have never been so happy to see trees.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child living in Pompeii in the days before Mount Vesuvius erupted in 79. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "August 20, 79\nThe well in our courtyard has gone dry, and Mother says it is strange in summer. The ground shook a little tonight, but Father says the earth often trembles here and it means nothing.\n\nAugust 23, 79\nToday was the festival of Vulcan, god of fire. We watched the games and ate figs and honey cakes. The dogs in the street howl at night, and no one knows why.\n\nAugust 24, 79\nThis afternoon, the mountain exploded. A great cloud rose like a pine tree, and ash began to fall like gray snow. Father loaded our cart, and we are leaving for the coast. I am writing this on a wax tablet as we go. I can hear people screaming. I hope the gods protect us.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child on the first day of the railway in their town in 1830. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "September 14, 1830\nTomorrow the new railway opens between Liverpool and Manchester. Everyone in the village is talking about the iron horse that will pull carriages faster than any coach. Grandmother says it will scare the cows and stop them from giving milk.\n\nSeptember 15, 1830\nToday I saw the engine! It hissed and puffed and roared down the line, with smoke pouring from its chimney. People cheered and waved their hats. The noise was so loud I covered my ears. Our cows ran to the far end of the field.\n\nSeptember 30, 1830\nFather took me on the train to Manchester. We went faster than a galloping horse. My hat nearly blew away. The cows, Grandmother says, are still giving milk.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child in the Chinese capital Chang'an during the Tang dynasty, about 750. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "Third Month, first day\nToday Father took me to the West Market. There were merchants from Persia with silver plates, and camels carrying silk ready to travel west. I tasted a sweet melon from a faraway land.\n\nThird Month, fifteenth day\nThe Lantern Festival lit the whole city tonight. Every street glowed with red lanterns, and people sang and danced until morning. Mother bought me a lantern shaped like a rabbit. I kept it lit all the way home.\n\nFourth Month, second day\nMy tutor made me practice writing characters all afternoon. My hand ached, but he says that if I study hard, I may pass the examinations one day and serve the emperor. I wish I could spend my days at the market instead.",
+  },
+  {
+    task: "Write two or three diary entries by an invented child traveling to see the first airplane flight demonstration in their town in 1910. Use a first-person voice, details true to the period, your feelings and dated entries in order.",
+    model:
+      "June 1, 1910\nPosters all over town say that a flying machine will fly at the fairground on Saturday. My brother says it is a trick. I say people flew in America seven years ago, so why not here?\n\nJune 4, 1910\nToday I saw a man fly! The airplane looked like a giant kite made of wood and cloth, with a roaring engine. It bounced along the field and then rose into the air. The whole crowd gasped. It flew over the trees and came back down, bumping on its wheels. My brother's mouth hung open.\n\nJune 5, 1910\nI cannot stop thinking about the airplane. I drew it ten times in my school book. I am going to fly one day, no matter what anyone says.",
   },
 ];
 
