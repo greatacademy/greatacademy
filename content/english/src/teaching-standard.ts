@@ -2131,4 +2131,10 @@ export const taughtTopics: readonly string[] = [
   "relative-pronouns-and-adverbs",
   "writing-a-one-page-report",
   "a-short-research-project-grade-4",
+  "theme-of-a-story-or-poem",
+  "figurative-language-in-context",
+  "how-the-narrator-shapes-events",
+  "pictures-and-media-in-a-story",
+  "dialects-and-registers-in-stories",
+  "a-research-project-from-several-sources",
 ];

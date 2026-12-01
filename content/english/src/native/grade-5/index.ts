@@ -16,6 +16,8 @@ import { matterAndItsChanges } from "./reading-matter.ts";
 import { theWorldUnderAMicroscope } from "./reading-microscope.ts";
 import { mysteriesAndDetectives } from "./reading-mysteries.ts";
 import { storiesOfSurvival } from "./reading-survival.ts";
+import { researchTopics5 } from "./research.ts";
+import { standards5 } from "./standards.ts";
 import { wordStudyTopics5 } from "./word-study.ts";
 import { batchTopics5, vocabulary5 } from "./words.ts";
 import { writingTopics5 } from "./writing.ts";
@@ -35,6 +37,8 @@ export const grade5: Pack = {
     ...writingTopics5,
     ...judgedTopics5a,
     ...judgedTopics5b,
+    ...researchTopics5,
+    ...standards5,
   ],
   reading: [
     matterAndItsChanges,

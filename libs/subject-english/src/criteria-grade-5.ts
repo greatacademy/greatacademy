@@ -204,4 +204,12 @@ export const GRADE_5_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the diary have at least two dated entries, with the events in order of time?",
     quoteWhenMet: false,
   },
+  // A research project from several sources.
+  {
+    id: "g5-research-several-sources",
+    version: "1",
+    question:
+      "Does the report draw facts from at least three sources, naming the source where each fact is used, bring two sources together on at least one point, and end with a list of its sources?",
+    quoteWhenMet: true,
+  },
 ];

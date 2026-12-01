@@ -26,6 +26,7 @@ topic a-and-an choose do-not-leave-out
 topic a-basic-citation the-in-text-citation the-works-cited-entry
 topic a-literary-analysis-of-a-whole-work tracing-a-claim-through-the-whole
 topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
+topic a-research-project-from-several-sources bringing-sources-together
 topic a-research-project-grade-8 weighing-the-sources
 topic a-research-project-with-follow-up-questions answering-and-asking-further
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
@@ -660,6 +661,7 @@ topic dashes-parentheses-and-ellipses dashes-and-parentheses ellipses
 topic defining-a-term-in-a-sentence defining-it-in-the-explanation the-better-definition
 topic defining-a-term-in-an-argument the-definition-that-works what-kind-of-definition
 topic describing-words finding-the-describing-word naming-action-or-describing
+topic dialects-and-registers-in-stories dialect-or-register what-the-speech-shows
 topic distinguishing-observation-and-inference a-fair-inference observation-inference-or-prediction
 topic double-negatives finding-double-negatives fixing-double-negatives
 topic dramatic-irony what-the-irony-creates who-knows-more
@@ -705,6 +707,7 @@ topic fce-writing-an-essay essay
 topic fce-writing-part-2 part-2
 topic fewer-or-less choosing-fewer-or-less count-or-mass-noun
 topic fiction-and-nonfiction choosing-a-text-for-a-purpose telling-the-kind-of-text
+topic figurative-language-in-context naming-the-figure-in-context what-the-figure-means-here
 topic figurative-or-literal literal-or-which-figure what-the-figure-means
 topic figures-of-speech-and-their-role naming-the-figure the-role-of-the-figure
 topic finding-answers-in-several-sources an-answer-that-needs-two-sources the-source-that-answers
@@ -990,6 +993,7 @@ topic how-numbers-can-mislead the-question-to-ask the-trick-in-the-number
 topic how-sections-of-a-text-work-together the-job-of-a-section what-a-heading-promises
 topic how-setting-shapes-a-story how-a-setting-causes-a-problem the-story-in-another-setting
 topic how-story-elements-interact how-the-setting-works what-drives-the-event
+topic how-the-narrator-shapes-events the-same-events-another-way what-the-narrator-cannot-know
 topic how-two-things-are-connected the-link
 topic however-and-therefore correct-or-comma-splice fixing-the-splice
 topic hyphenating-compound-modifiers does-it-need-a-hyphen joining-the-modifier no-hyphen-after-ly
@@ -1161,6 +1165,7 @@ topic phrasal-verbs-of-solving-problems phrasal-verbs-of-solving-problems-meanin
 topic phrasal-verbs-of-starting-and-stopping phrasal-verbs-of-starting-and-stopping-meanings phrasal-verbs-of-starting-and-stopping-spelling phrasal-verbs-of-starting-and-stopping-use
 topic phrasal-verbs-of-work-and-choices phrasal-verbs-of-work-and-choices-meanings phrasal-verbs-of-work-and-choices-spelling phrasal-verbs-of-work-and-choices-use
 topic phrases-and-clauses fixing-a-fragment kinds-of-phrases phrase-or-clause
+topic pictures-and-media-in-a-story picture-sound-or-motion what-the-medium-adds
 topic pictures-or-words where-the-fact-comes-from
 topic placing-limiting-modifiers clear-or-squinting placing-almost-and-nearly what-only-limits
 topic planning-a-multi-paragraph-piece the-main-point-of-a-body-paragraph what-the-conclusion-says
@@ -1414,6 +1419,7 @@ topic the-subjunctive-in-wishes-and-conditions real-or-unreal were-for-the-unrea
 topic the-verb-be choose do-not-leave-out short-forms
 topic theme evidence-for-a-theme theme-topic-or-plot
 topic theme-in-plot-and-character how-the-theme-grows
+topic theme-of-a-story-or-poem theme-from-a-response theme-from-a-speakers-reflection
 topic themes-that-interact how-two-themes-interact where-the-themes-meet
 topic there-is-and-there-are ask choose fix
 topic third-conditional if-part result write
