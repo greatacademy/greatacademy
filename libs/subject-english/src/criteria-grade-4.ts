@@ -127,4 +127,34 @@ export const GRADE_4_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the paragraph end by explaining why the person's work or life still matters today?",
     quoteWhenMet: true,
   },
+  // A report of one page.
+  {
+    id: "g4-page-report-frame",
+    version: "1",
+    question:
+      "Does the report open with an introduction that names its topic, and end with a concluding paragraph that sums up what the report showed?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g4-page-report-sections",
+    version: "1",
+    question:
+      "Does the body have at least three sections, each under a heading that names its part of the topic, and does every section keep to its part?",
+    quoteWhenMet: false,
+  },
+  // A short research project.
+  {
+    id: "g4-research-aspects",
+    version: "1",
+    question:
+      "Does the report cover different sides of its topic, each in its own paragraph, bringing facts from more than one source into at least one paragraph?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g4-research-source-list",
+    version: "1",
+    question:
+      "Does the report end with a list of the sources it used, each entry giving the author, the title and the year, in alphabetical order?",
+    quoteWhenMet: false,
+  },
 ];

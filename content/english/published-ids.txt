@@ -30,6 +30,7 @@ topic a-research-project-grade-8 weighing-the-sources
 topic a-research-project-with-follow-up-questions answering-and-asking-further
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
 topic a-short-research-project-grade-3 answering-a-question-from-sources
+topic a-short-research-project-grade-4 sides-of-a-question
 topic a-short-research-project-grade-6 answering-a-research-question
 topic a-story-and-its-film what-the-camera-does
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
@@ -1282,6 +1283,7 @@ topic recognizing-gothic-elements how-the-writer-builds-dread the-gothic-element
 topic reducing-nominalizations the-verb-set-free what-weakens-the-sentence
 topic reflexive-pronouns choosing-reflexive-pronouns telling-correct-reflexive-forms
 topic relative-clauses choosing-relative-words finding-relative-clauses the-noun-the-clause-describes
+topic relative-pronouns-and-adverbs choosing-the-relative-pronoun where-when-or-why
 topic relevant-and-sufficient-evidence does-it-support-the-claim is-it-enough
 topic removing-off-topic-sentences on-the-subject-but-off-the-point plainly-off-topic
 topic replacing-cliches cliche-or-fresh the-fresh-revision what-a-cliche-says
@@ -1998,6 +2000,7 @@ topic writing-a-narrative-from-a-point-of-view one-characters-eyes
 topic writing-a-narrative-of-two-worlds the-two-worlds the-voice-within
 topic writing-a-narrative-paragraph beginning-middle-end showing-what-happens
 topic writing-a-news-article a-lead-with-the-five-ws quotations-and-no-opinion
+topic writing-a-one-page-report a-report-in-sections
 topic writing-a-paragraph closing-sentence from-notes specific-details
 topic writing-a-paraphrase restating-a-passage
 topic writing-a-personal-essay telling-and-reflecting

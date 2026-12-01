@@ -71,7 +71,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-the-solar-system", "words-of-stars-and-the-sky", "words-of-space-exploration", "latin-roots-of-earth-and-sky"],
       grammar: ["future-perfect-tense", "complete-comparisons"],
-      reading: ["text-structures", "comparing-structures-of-two-texts"],
+      reading: ["comparing-structures-of-two-texts"],
       writing: ["previewing-the-topic", "planning-a-multi-paragraph-piece", "writing-a-three-paragraph-report"],
     },
     "our-solar-system",
@@ -80,12 +80,7 @@ const units: readonly UnitDef[] = [
   unit(
     t("Ancient Greece", "古希腊"),
     {
-      words: [
-        "words-of-ancient-greece",
-        "words-of-greek-ideas-and-learning",
-        "words-for-government-and-choices",
-        "words-from-names-and-myths",
-      ],
+      words: ["words-of-ancient-greece", "words-of-greek-ideas-and-learning", "words-for-government-and-choices"],
       grammar: ["capitals-for-events-and-eras", "indefinite-pronouns-and-agreement"],
       reading: ["legend-or-history", "connecting-events-in-history"],
       writing: ["ordering-reasons-logically", "one-paragraph-per-reason", "writing-an-opinion-piece"],

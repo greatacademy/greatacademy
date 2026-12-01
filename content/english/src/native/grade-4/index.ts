@@ -3,6 +3,7 @@
 import { emptyPack, type Pack } from "../../pack.ts";
 import { conversations4 } from "./conversations.ts";
 import { courseGrade4 } from "./course.ts";
+import { essayTopics4 } from "./essays.ts";
 import { spellingTopics4 } from "./grammar-spelling.ts";
 import { usageTopics4 } from "./grammar-usage.ts";
 import { verbTopics4 } from "./grammar-verbs.ts";
@@ -17,6 +18,7 @@ import { playTopics4 } from "./reading-plays.ts";
 import { biomesUnit, energyUnit } from "./reading-science.ts";
 import { taleTopics4 } from "./reading-tales.ts";
 import { middleAgesUnit, silkRoadUnit, talesUnit } from "./reading-tales-history.ts";
+import { standards4 } from "./standards.ts";
 import { wordStudyTopics4 } from "./word-study.ts";
 import { batchTopics4, vocabulary4 } from "./words.ts";
 import { craftWritingTopics4 } from "./writing-craft.ts";
@@ -40,6 +42,8 @@ export const grade4: Pack = {
     ...reportLetterTopics4,
     ...taleArtTopics4,
     ...scriptBioTopics4,
+    ...essayTopics4,
+    ...standards4,
   ],
   reading: [biomesUnit, energyUnit, talesUnit, middleAgesUnit, silkRoadUnit, artUnit, playsUnit, livesUnit],
   vocabulary: vocabulary4,

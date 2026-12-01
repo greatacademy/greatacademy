@@ -29,4 +29,4 @@ export const ESSAY_GRADES: readonly string[] = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
  * essay yet, until their grades gain the essays written over several sessions. A test fails once one of them meets
  * both, so that it leaves this list.
  */
-export const SHORT_OF_LENGTH: ReadonlySet<string> = new Set(["english-grade-4", "english-grade-5"]);
+export const SHORT_OF_LENGTH: ReadonlySet<string> = new Set(["english-grade-5"]);

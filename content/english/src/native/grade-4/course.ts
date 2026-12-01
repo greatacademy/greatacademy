@@ -88,7 +88,13 @@ const units: readonly UnitDef[] = [
   unit(
     t("Tall Tales and Tricksters", "荒诞故事与机智的捣蛋鬼"),
     {
-      words: ["words-of-tall-tales", "words-for-tricks-and-tricksters", "words-for-retelling", "words-for-size-and-strength"],
+      words: [
+        "words-of-tall-tales",
+        "words-for-tricks-and-tricksters",
+        "words-for-retelling",
+        "words-for-size-and-strength",
+        "words-from-names-and-myths",
+      ],
       grammar: ["verb-tense-consistency", "double-negatives"],
       reading: [
         "similes-and-metaphors",
@@ -96,6 +102,7 @@ const units: readonly UnitDef[] = [
         "same-pattern-different-cultures",
         "why-characters-act",
         "summarizing-a-story",
+        "theme",
       ],
       writing: ["showing-not-telling", "writing-a-narrative-paragraph", "writing-a-tall-tale"],
     },
@@ -106,7 +113,7 @@ const units: readonly UnitDef[] = [
     t("Life in the Middle Ages", "中世纪的生活"),
     {
       words: ["words-of-castles-and-knights", "words-of-medieval-towns-and-villages", "words-for-rules-and-power"],
-      grammar: ["order-of-adjectives", "spelling-silent-letters"],
+      grammar: ["order-of-adjectives", "spelling-silent-letters", "relative-pronouns-and-adverbs"],
       reading: ["historical-fiction-facts-and-inventions", "how-setting-shapes-a-story"],
       writing: ["combining-with-phrases", "choosing-sensory-details", "writing-a-descriptive-paragraph"],
     },
@@ -118,8 +125,8 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-the-silk-road", "words-for-trade-and-travel", "words-for-sharing-ideas-and-beliefs", "prefixes-in-im-il-and-ir"],
       grammar: ["commonly-confused-words", "between-among-in-and-into"],
-      reading: ["idioms", "firsthand-and-secondhand-accounts"],
-      writing: ["choosing-a-hook", "outlining-a-report"],
+      reading: ["idioms", "firsthand-and-secondhand-accounts", "text-structures"],
+      writing: ["choosing-a-hook", "outlining-a-report", "writing-a-one-page-report"],
     },
     "the-silk-road",
     "silk-road-market-trade",
@@ -160,7 +167,7 @@ const units: readonly UnitDef[] = [
       ],
       grammar: ["quotation-marks-for-quotations", "abbreviations", "tricky-verb-pairs"],
       reading: ["biography-or-autobiography", "adages-and-proverbs"],
-      writing: ["listing-sources", "writing-a-biography-paragraph"],
+      writing: ["listing-sources", "writing-a-biography-paragraph", "a-short-research-project-grade-4"],
     },
     "lives-that-made-a-difference",
     "biography-interview",

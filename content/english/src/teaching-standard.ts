@@ -2128,4 +2128,7 @@ export const taughtTopics: readonly string[] = [
   "what-the-pictures-add",
   "spoken-and-written-english",
   "a-short-research-project-grade-3",
+  "relative-pronouns-and-adverbs",
+  "writing-a-one-page-report",
+  "a-short-research-project-grade-4",
 ];

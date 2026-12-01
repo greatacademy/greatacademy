@@ -41,7 +41,6 @@ const units: readonly UnitDef[] = [
       grammar: ["relative-clauses", "pronoun-case", "who-and-whom"],
       reading: [
         "plot-and-conflict",
-        "theme",
         "how-a-scene-or-stanza-fits",
         "citing-textual-evidence",
         "narrative-point-of-view",
