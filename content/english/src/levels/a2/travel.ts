@@ -1042,6 +1042,47 @@ const plansBank: readonly WritingItem[] = [
     model:
       "Someday I'm going to travel around the world. First I'm going to fly to Egypt to see the pyramids and the desert. Then I'm going to take a ship across the ocean to South America. In Peru, I'm going to climb to Machu Picchu. I will probably need a lot of money, so I'm going to save every month. I think it will be the best journey of my life.",
   },
+
+  {
+    task: "Write about a train journey you are going to take.",
+    model:
+      "Next week I'm going to take a train from Beijing to Shanghai with my mom. We're going to take the fast train, and it takes only four and a half hours. I'm going to sit by the window and look at the fields and the towns. We'll stay with my aunt for three days. I'm going to visit the Bund and eat lots of dumplings.",
+  },
+  {
+    task: "Write about a trip to a farm you are going to take.",
+    model:
+      "This weekend my class is going to visit a farm outside the city. We're going to leave at eight o'clock by bus. The farmer is going to show us the cows, the pigs and the chickens. We're also going to pick strawberries and take some home. I think it will be muddy, so I'm going to wear old shoes.",
+  },
+  {
+    task: "Write about a trip to a theme park you are going to take.",
+    model:
+      "Next Saturday I'm going to go to a theme park with my cousins. My uncle is going to drive us there early in the morning. I'm going to go on the biggest roller coaster, but my little cousin is too scared. We're going to have lunch in the park and stay until the fireworks at night. It will be a long day!",
+  },
+  {
+    task: "Write about a cycling trip you are going to take.",
+    model:
+      "In May my dad and I are going to cycle around a big lake. The trip is about sixty kilometers, so we're going to do it in two days. We're going to stay one night in a small hotel in a village. I'm going to carry water and some snacks in my bag. I hope it won't rain.",
+  },
+  {
+    task: "Write about a trip to a festival in another town.",
+    model:
+      "Next month I'm going to go to the lantern festival in a town near my city. My friends and I are going to take the bus there in the afternoon. In the evening, we're going to walk along the river and look at the lanterns. We will probably eat sweet rice balls. I'm going to take lots of photos.",
+  },
+  {
+    task: "Write about a trip to see a sports event.",
+    model:
+      "Next Sunday I'm going to watch a football match at the stadium with my brother. It's the first time I'm going to see a match live. We're going to take the subway, because there's no parking. I'm going to wear my team's red shirt and take a flag. I think our team will win 2 to 0.",
+  },
+  {
+    task: "Write about a trip to a museum in a big city.",
+    model:
+      "During the holidays I'm going to visit the science museum in the capital with my class. We're going to take the train early on Monday morning. At the museum, we're going to see robots and a big model of a rocket. Our teacher says we can try some experiments too. After that, we're going to have lunch in the park.",
+  },
+  {
+    task: "Write about a holiday you are going to take in winter.",
+    model:
+      "This winter my family is going to go to Harbin for the ice festival. We're going to fly there on January 3rd. It's going to be very cold, maybe minus twenty degrees, so I'm going to buy a thick coat. We're going to see buildings made of ice and go skating on the river. I'm really excited.",
+  },
 ];
 
 const writingAboutFuturePlans = judgedTopic({

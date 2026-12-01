@@ -769,6 +769,54 @@ const invitationBank: readonly WritingItem[] = [
     model:
       "Hi Ben,\n\nWow, tickets for the final! Thank you for thinking of me. I'm so sorry, but I can't come on Wednesday evening. It's my mom's birthday, and we are having dinner at a restaurant with the whole family. Why don't you ask Tom? He loves football too. Tell me all about the match on Thursday!\n\nSee you,\nLeo",
   },
+
+  {
+    task: "Write an invitation to a New Year party at your home.",
+    model:
+      "Dear Jack,\n\nWe are having a New Year party at our flat on December 31st, and we'd love you to come! It starts at eight o'clock in the evening. We are going to have dinner, play games and watch the fireworks from our balcony at midnight. Please bring some music if you like. Can you tell me by the 28th if you can come?\n\nHappy holidays,\nMaria",
+  },
+  {
+    task: "Write an invitation to a football match at your school.",
+    model:
+      "Hi Leo,\n\nOur school team is playing in the final next Friday, May 9th, and I'd like you to come and watch! The match starts at four o'clock on the big field behind our school. I'm playing in goal, so I'm a bit nervous. After the match, we can get ice cream in town. Let me know if you can come.\n\nSee you,\nDaniel",
+  },
+  {
+    task: "Write an invitation to a Spring Festival lunch with your family.",
+    model:
+      "Dear Mr. and Mrs. Wilson,\n\nMy family would like to invite you to a Spring Festival lunch at our home on Sunday, February 1st, at twelve o'clock. My grandmother is going to cook fish and dumplings, and we will show you how we celebrate the new year. Our address is 8 River Road, flat 3. Please tell us by Wednesday if you can come.\n\nBest wishes,\nWei Chen",
+  },
+  {
+    task: "Write an invitation to a party to say goodbye to a classmate.",
+    model:
+      "Dear everyone,\n\nOur friend Anna is moving to Canada next month, so we are having a goodbye party for her! It's on Saturday, July 5th, from two o'clock to five at the café on Park Street. Please bring a card or a photo for her memory book. Don't tell Anna, because it's a surprise! Reply to me by Wednesday.\n\nThanks,\nEmily",
+  },
+  {
+    task: "Reply to the invitation and say yes.",
+    source:
+      "Hi! It's my 12th birthday next Sunday. We are going bowling at Star Bowling at 2 p.m., and then we're having pizza at my house. Can you come? Tom",
+    model:
+      "Hi Tom,\n\nThank you for the invitation! I'd love to come to your birthday. I love bowling, but I'm not very good at it, so be nice to me! My dad can drive me to Star Bowling at two o'clock. What would you like for your birthday? See you on Sunday.\n\nYour friend,\nJake",
+  },
+  {
+    task: "Reply to the invitation and say no, with a reason.",
+    source:
+      "Hello! Our class is having a picnic by the lake on Saturday morning. We're meeting at the school gate at 9 a.m. Would you like to come? Please bring some food to share. Mia",
+    model:
+      "Dear Mia,\n\nThanks for inviting me to the picnic. It sounds like a lot of fun! Unfortunately, I can't come on Saturday morning, because I have a piano exam at ten o'clock. I've practiced for weeks, so I can't miss it. I hope the weather is good, and please take some photos for me.\n\nLove,\nGrace",
+  },
+  {
+    task: "Reply to the invitation and say yes.",
+    source:
+      "Dear neighbors, we are having a street party on Sunday, June 20th, from 4 p.m. There will be music, games for children and lots of food. Please come and bring a dish! The Garcia family",
+    model:
+      "Dear Garcia family,\n\nThank you for the kind invitation to the street party. We would be very happy to come! My mother is going to make her famous chocolate cake, and I can help with the children's games. We will be there at four o'clock on the 20th. See you then!\n\nBest wishes,\nOlivia and family",
+  },
+  {
+    task: "Reply to the invitation and say no, with a reason.",
+    source: "Hi! I'm having a sleepover at my house next Friday night. We're going to watch films and make popcorn. Can you come? Lucy",
+    model:
+      "Hi Lucy,\n\nThanks so much for the invitation. A sleepover sounds great! I'm really sorry, but I can't come next Friday. My family is driving to my grandparents' house that evening, because it's my grandpa's seventieth birthday on Saturday. Maybe we can have a film night another time?\n\nLove,\nHannah",
+  },
 ];
 
 const writingAnInvitationAndAReply = judgedTopic({

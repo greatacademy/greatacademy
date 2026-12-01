@@ -1330,6 +1330,47 @@ const storyBank: readonly WritingItem[] = [
     model:
       "I had only been in the city for an hour when I lost my bag. I had put it down on a bench while I was taking a photo of the river, and when I turned around, it was gone. My passport, my money and my phone were all inside.\n\nI felt sick. I didn't speak the language, and I didn't know anyone. I sat down on the bench and tried not to cry.\n\nAfter a few minutes, an old woman who was selling flowers nearby came over. She didn't speak English, but she could see that something was wrong. Using her hands, she asked me to follow her.\n\nShe took me to a small police station around the corner. To my surprise, a police officer was sitting at the desk with my bag in front of him. A boy had found it and brought it in only ten minutes earlier. Nothing was missing.\n\nI wanted to thank the old woman, but when I turned around, she had already gone back to her flowers. The next morning, I went to her stall and bought the biggest bunch she had.",
   },
+
+  {
+    task: 'Write a story that begins with this sentence: "The lights went out just as the film reached its most exciting moment."',
+    model:
+      "The lights went out just as the film reached its most exciting moment. The whole cinema went silent, and then someone screamed. For a few seconds nobody moved.\n\nI was sitting in the front row with my best friend, Jamal. \"It's just a power cut,\" he whispered, but his voice was shaking. Then we heard a strange scratching noise from behind the screen.\n\nA staff member appeared with a torch and asked everyone to stay calm. As she walked toward the screen, the scratching grew louder. She pulled back the curtain, and the beam of her torch fell on two shining eyes.\n\nIt was a cat. It had climbed onto the electricity box behind the screen and had pressed the main switch with its paw. The audience burst out laughing, and the cat, frightened by the noise, ran down the steps and straight into Jamal's popcorn.\n\nWhen the lights came back on ten minutes later, nobody could remember what the film was about. But we all remembered the cat.",
+  },
+  {
+    task: 'Write a story that begins with this sentence: "I had been waiting at the station for two hours when I finally saw her."',
+    model:
+      'I had been waiting at the station for two hours when I finally saw her. My grandmother, whom I had not seen for six years, was walking slowly along the platform with a small suitcase and a large basket.\n\nShe had flown from Mexico to visit us for the first time, but her flight had been delayed, and then she had taken the wrong train. My parents were working, so I had come alone. I was worried that I wouldn\'t recognize her.\n\nI didn\'t need to worry. She looked exactly like the old photos on our living-room wall, only a little smaller. When she saw me, she dropped her suitcase and held out her arms.\n\n"You were a little boy," she said in Spanish, "and now you are taller than me."\n\nOn the train home, she opened the basket. It was full of the sweet bread I had loved as a child. We ate it together and talked all the way home. It felt as if no time had passed at all.',
+  },
+  {
+    task: 'Write a story that begins with this sentence: "The message on my phone said only: "Don\'t go home.""',
+    model:
+      'The message on my phone said only: "Don\'t go home." It came from a number I didn\'t know. I was standing at the bus stop after a long day at work, and I read it three times.\n\nAt first I thought it was a mistake, or a joke. But then I started to feel nervous. Who would send me something like that? I decided to call my neighbor, Mrs. Park, and ask her to look at my apartment.\n\nShe answered immediately. "Oh, thank goodness," she said. "A pipe burst in the apartment above yours this afternoon. Your kitchen is full of water, and the electricity is off. I asked my grandson to text you, but I gave him the wrong number at first."\n\nI spent that night on my friend\'s sofa. The next morning, when I saw the damage, I was glad I hadn\'t walked in the night before in the dark. I also bought Mrs. Park a large box of chocolates.',
+  },
+  {
+    task: 'Write a story that begins with this sentence: "It was the first time I had ever been on a plane."',
+    model:
+      'It was the first time I had ever been on a plane. I was fifteen, and I was flying alone to spend the summer with my uncle in Canada. My mother had hugged me for so long at the airport that we nearly missed the check-in.\n\nAs the plane began to move, I held the arms of my seat so tightly that my hands hurt. The old man next to me noticed. "First flight?" he asked. I nodded.\n\nHe told me that he had been a pilot for thirty years, and he explained every noise the plane made: the wheels going up, the engines changing speed. Slowly I began to relax. When we flew above the clouds, he told me to look out of the window. The sun was shining on a white sea of clouds that seemed to go on forever.\n\nBy the time we landed, I was no longer afraid. In fact, I had decided that one day I wanted to be a pilot too.',
+  },
+  {
+    task: 'Write a story that begins with this sentence: "We had been walking for hours when we realized we were lost."',
+    model:
+      'We had been walking for hours when we realized we were lost. My brother and I had left the campsite after lunch to find a lake that we had seen on the map. Now the sun was going down, and every path looked the same.\n\n"We should have turned left at the big rock," my brother said. "There were three big rocks," I replied. We were both tired and hungry, and we started to argue.\n\nThen we heard something: the sound of a dog barking. We followed it through the trees and came out into a small field where a farmer was bringing his sheep home. He laughed when we told him where our campsite was. We had walked in a complete circle, and it was only twenty minutes away.\n\nHe walked with us to the road and gave us some apples. When we finally reached our tent, it was dark, and our parents were very worried. Since then, I always take a charged phone when I go walking.',
+  },
+  {
+    task: "Write a story that begins with this sentence: \"I knew I shouldn't open the box, but I couldn't stop myself.\"",
+    model:
+      "I knew I shouldn't open the box, but I couldn't stop myself. It was sitting on my father's desk, wrapped in brown paper, and it had my name on it. My birthday was still a week away.\n\nI looked at the door. Everyone was out. Very carefully, I lifted one corner of the paper. Inside was a wooden box, and inside the box was a camera, an old one, with a leather strap. I recognized it at once. It had belonged to my grandfather, who had died two years before.\n\nSuddenly I felt terrible. My father had kept the camera all this time to give to me at the right moment, and I had spoiled the surprise. I wrapped it up again as well as I could.\n\nOn my birthday, my father handed me the box and watched my face. I tried to look surprised. \"You opened it, didn't you?\" he said, smiling. Then he showed me how to load the film.",
+  },
+  {
+    task: 'Write a story that begins with this sentence: "The old man at the market said the ring would bring me luck."',
+    model:
+      "The old man at the market said the ring would bring me luck. It was a simple silver ring with a small green stone, and it cost only five euros. I didn't believe him, but I bought it anyway.\n\nThe next day, strange things started to happen. I found twenty euros on the pavement. My bus arrived just as I reached the stop. My teacher canceled a test that I hadn't studied for. By the end of the week, I was starting to wonder.\n\nThen, on Saturday, I lost the ring while I was playing football in the park. I looked everywhere, but I couldn't find it. That afternoon, I fell off my bike and hurt my arm.\n\nWhen I told my grandmother the story, she laughed. \"Luck doesn't come from rings,\" she said. \"You were happy, so you noticed the good things.\" I'm still not sure who was right, the old man or my grandmother.",
+  },
+  {
+    task: 'Write a story that begins with this sentence: "When the teacher called my name, the whole class went quiet."',
+    model:
+      'When the teacher called my name, the whole class went quiet. Mr. Evans was announcing the winner of the national writing competition, and I hadn\'t even known that he had sent in my story.\n\nI had written it in February, about my family\'s journey when we moved to this country. I had written it quickly, late at night, and I had almost thrown it away. Mr. Evans had asked if he could keep it.\n\nNow he held up a letter and smiled at me. "First prize," he said, "out of more than three thousand entries." My friends started clapping, and my face went hot.\n\nThe prize was a trip to the capital to read the story at a ceremony. When I stood on the stage and looked at the audience, I saw my parents in the front row. My mother was crying. It was then that I understood that the story wasn\'t only mine. It was theirs too.',
+  },
 ];
 
 const writingAStory = judgedTopic({

@@ -1393,6 +1393,47 @@ const reviewBank: readonly WritingItem[] = [
     model:
       "The City Marathon\n\nLast Sunday, more than twenty thousand runners took part in the City Marathon, and I was one of the thousands of spectators who watched along the river.\n\nThe event was very well organized. The route, which passes the main sights of the city, was clearly marked, and there were water stations every few kilometers. The atmosphere was fantastic: bands played music along the streets, and the crowd cheered every runner, from the professional athletes at the front to the people in funny costumes at the back. Seeing the winner cross the line in a new record time was a thrilling moment.\n\nThe main problem for spectators was transport. Many roads were closed and the buses were crowded, so it took me almost two hours to get home. There were also not enough toilets near the finish.\n\nOverall, I would recommend watching, or even running, the City Marathon next year. It is an inspiring event that brings the whole city together. Just remember to plan your journey home before you go.",
   },
+
+  {
+    task: "Write a review of an animated film you have seen for a family website.",
+    model:
+      "Paper Moon\n\nPaper Moon is an animated film about a shy boy called Kai who discovers that the drawings in his notebook come to life at night. Together with a paper fox, he travels across the city to find his missing father.\n\nThe animation is the film's greatest strength. Every scene looks as if it has been cut from colored paper, and the city at night is full of tiny details that I am still thinking about. The music, played mostly on piano and violin, is gentle and moving.\n\nOn the other hand, younger children may find the story confusing, because it jumps between dreams and real life without much warning. One or two scenes are also quite sad.\n\nOverall, Paper Moon is a beautiful and original film. I would recommend it to families with children over eight and to anyone who loves art. Four stars out of five.",
+  },
+  {
+    task: "Write a review of a graphic novel or a comic for your school library blog.",
+    model:
+      "The Silent Island\n\nThe Silent Island is a graphic novel about two sisters who are shipwrecked on an island where nobody can speak. To survive, they must learn to communicate in other ways.\n\nWhat I liked most is the way the story uses pictures instead of words. Some pages have no text at all, yet you understand exactly what the characters feel. The colors change too: bright yellow when the sisters are happy, dark blue when they are afraid.\n\nMy only criticism is that the ending is too quick. After such a long, careful story, the last few pages feel rushed, and some questions are never answered.\n\nStill, this is one of the most creative books in our library. I would recommend it to students who think they do not enjoy reading, because it might change their minds. Four stars.",
+  },
+  {
+    task: "Write a review of a dance show or a ballet you have seen for a culture website.",
+    model:
+      "Swan Lake at the City Theatre\n\nLast Friday I saw the National Ballet's new production of Swan Lake at the City Theatre. It tells the famous story of a princess who has been turned into a swan and the prince who falls in love with her.\n\nThe dancing was excellent. The lead dancer moved so lightly that she really seemed to float, and the scenes with all the swans together were breathtaking. The orchestra played Tchaikovsky's music with real energy.\n\nHowever, I was disappointed by the costumes and the stage. They were rather old-fashioned and dark, and in the second act it was difficult to see the dancers' faces.\n\nIn general, though, it was a wonderful evening. If you have never been to a ballet before, this would be a good place to start. Tickets are expensive, but students get half price on Thursdays.",
+  },
+  {
+    task: "Write a review of a board game or a card game for a games website.",
+    model:
+      "Island Builders\n\nIsland Builders is a board game for two to five players in which you build villages, farms and harbors on a group of islands. The player with the most points after ten rounds wins.\n\nThe best thing about the game is that it is different every time, because the islands are made of cards that you place in a new order each game. The rules are also simple enough to learn in ten minutes, so it is great for families.\n\nOn the negative side, a game can take more than an hour with five players, and players who are waiting for their turn can get bored. Some of the cards are also a bit easy to damage.\n\nOverall, I would recommend Island Builders to anyone who enjoys strategy games but does not want something too complicated. I have played it about twenty times and I still enjoy it. Four out of five.",
+  },
+  {
+    task: "Write a review of a documentary you have watched for a science blog.",
+    model:
+      'Deep Blue Cities\n\nDeep Blue Cities is a documentary series about coral reefs, the colorful underwater "cities" that are home to a quarter of all sea life. Each of its four episodes visits a different ocean.\n\nThe filming is amazing. Cameras follow tiny fish into caves and show creatures I had never seen before, such as a shrimp that punches its food. The presenter explains difficult science clearly without making it boring.\n\nThe final episode, about how warmer seas are killing reefs, is hard to watch. Some viewers may feel that it is too depressing, although it does end with stories of people who are working to save them.\n\nI would recommend this series to anyone interested in nature or the environment. It made me want to learn to dive, and it also made me think about how my own choices affect the ocean. Five stars.',
+  },
+  {
+    task: "Write a review of a school concert or talent show for your school website.",
+    model:
+      "The Spring Talent Show\n\nLast Thursday evening, more than thirty students performed at our school's spring talent show in the main hall. There were singers, dancers, magicians and even a student who played the piano with his feet.\n\nThe highlight for me was the Year 10 band, who played two songs they had written themselves. Their energy filled the hall, and by the end everyone was clapping along. Another favorite was Lily Chen's magic act, which was both funny and genuinely surprising.\n\nHowever, the show was too long. With a break, it lasted nearly three hours, and some younger children in the audience fell asleep. The sound system also failed twice, which was embarrassing for the performers.\n\nNext year, I think the organizers should choose fewer acts. But overall it was a fantastic evening, and the money raised will buy new instruments for the music department.",
+  },
+  {
+    task: "Write a review of a podcast you listen to for a student website.",
+    model:
+      "The History Hour\n\nThe History Hour is a weekly podcast in which two young historians tell the true story behind a famous event, from the building of the pyramids to the first moon landing. Each episode lasts about forty minutes.\n\nWhat makes it special is the way the hosts talk to each other. They joke, argue and ask the questions that listeners might ask, so it never feels like a lecture. They also use sound effects and short interviews with experts.\n\nMy only complaint is that the first five minutes of each episode are often a bit slow, because the hosts chat about their week before getting to the topic.\n\nI would strongly recommend The History Hour to students who find history lessons boring. I listen to it on the bus to school, and I have learned more from it than from some textbooks. Four and a half stars.",
+  },
+  {
+    task: "Write a review of a theme park or a water park you have visited for a travel website.",
+    model:
+      "Sunshine Water Park\n\nLast August I spent a day at Sunshine Water Park, which opened last year just outside the city. It has fifteen slides, a wave pool and a lazy river.\n\nThe slides are fantastic. The best one, the Black Hole, sends you down a dark tube at high speed before dropping you into a pool. There are also plenty of smaller slides for younger children, and the lifeguards are friendly and careful.\n\nUnfortunately, the park is very crowded at weekends. We waited more than forty minutes for some of the slides, and it was hard to find a free chair. The food is expensive and not very good, so I would take your own lunch.\n\nIn short, Sunshine Water Park is great fun if you go on a weekday. Arrive early, bring sun cream and sandwiches, and you will have a wonderful day. Three and a half stars.",
+  },
 ];
 
 const writingAReview = judgedTopic({

@@ -1060,6 +1060,47 @@ const placeBank: readonly WritingItem[] = [
     model:
       "My favorite quiet place is the library in my neighborhood. It is on the second floor of an old building next to the bank. There are thousands of books and big windows. There is a small garden behind it. It is more peaceful than my home. I go there to study after school.",
   },
+
+  {
+    task: "Describe a library or a bookshop you like.",
+    model:
+      "My favorite bookshop is on Lake Street, near the river. It is small and old, and it smells of paper and coffee. There are books everywhere, even on the floor. In the back there is a little café with three tables. The owner is very friendly, and she always tells me about new books. It is the best place in town on a rainy day.",
+  },
+  {
+    task: "Describe a hotel or a house where you have stayed on holiday.",
+    model:
+      "Last summer we stayed in a small wooden house in the mountains. It had two bedrooms and a big kitchen. From the windows we could see a lake and green hills. There was no television, but there were lots of games. In the evenings we sat outside and watched the stars. It was very peaceful.",
+  },
+  {
+    task: "Describe a restaurant your family likes.",
+    model:
+      "My family's favorite restaurant is a noodle shop near our flat. It isn't big or expensive, but the food is delicious. There are pictures of old Beijing on the walls. The cook makes the noodles by hand in front of you. It is always busy at lunchtime, so we usually go in the evening.",
+  },
+  {
+    task: "Describe a sports center or a swimming pool in your town.",
+    model:
+      "There is a new sports center near my school. It has a big swimming pool, a gym and two basketball courts. The pool is clean and warm, even in winter. On weekends it is very busy with families. I go swimming there every Tuesday with my friends. It is cheaper for students.",
+  },
+  {
+    task: "Describe a city you have visited.",
+    model:
+      "Last year I visited Xi'an with my parents. It is a very old city with a long, high wall around the center. We rode bikes on top of the wall. The streets are busy and full of small shops. The food is great, especially the noodles. I think it is more interesting than my city.",
+  },
+  {
+    task: "Describe a garden you know.",
+    model:
+      "My grandmother's garden is behind her house in the village. It isn't very big, but it is full of flowers and vegetables. There are tomatoes, beans and a big apple tree in the corner. In the summer, bees and butterflies fly everywhere. There is a small bench where she drinks tea every afternoon.",
+  },
+  {
+    task: "Describe a train station or an airport you know.",
+    model:
+      "The train station in my city is big and modern. It has a glass roof, so it is very bright inside. There are many shops and cafés, and there is always a lot of noise. Big screens show the times of the trains. It is very busy on holidays, so you need to arrive early.",
+  },
+  {
+    task: "Describe a mountain or a hill near your town.",
+    model:
+      "There is a green hill just outside my town. A path goes up to the top through a forest. It takes about an hour to walk up. At the top there is an old temple and a small café. From there you can see the whole town and the river. Many people go there on Sunday mornings.",
+  },
 ];
 
 const describingAPlace = judgedTopic({

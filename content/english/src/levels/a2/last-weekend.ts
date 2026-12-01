@@ -1283,6 +1283,47 @@ const weekendBank: readonly WritingItem[] = [
     model:
       "Last weekend I learned to ride a bike. On Saturday morning, my dad took me to the park. At first I fell a lot. Dad held the bike and ran next to me. On Sunday I tried again, and suddenly I could ride alone! I was so happy.",
   },
+
+  {
+    task: "Write about a weekend when you went to the beach.",
+    model:
+      "Last weekend my family went to the beach. We left early on Saturday morning and drove for two hours. The weather was hot and sunny. I swam in the sea with my brother, and we built a big sandcastle. For lunch we ate fish at a small restaurant. I got a bit sunburned, but it was a great day.",
+  },
+  {
+    task: "Write about a weekend when you cooked something.",
+    model:
+      "Last Sunday I cooked lunch for my family for the first time. I made noodles with tomatoes and eggs. First, I went to the market with my dad and bought the vegetables. Then I cooked everything in the kitchen. The noodles were a little salty, but everyone ate them all. I felt proud.",
+  },
+  {
+    task: "Write about a weekend when you went to a concert or a show.",
+    model:
+      "Last Saturday evening I went to a concert with my sister. It was in a big hall in the city center. We heard a famous band, and everyone danced and sang. The music was very loud. We got home at midnight, and I was very tired the next day.",
+  },
+  {
+    task: "Write about a weekend when you stayed at a friend's house.",
+    model:
+      "Last weekend I stayed at my friend Ken's house. On Saturday afternoon we played video games and made a pizza. In the evening we watched a scary film, so we didn't sleep much! On Sunday morning Ken's mom made pancakes for us. I went home after lunch.",
+  },
+  {
+    task: "Write about a weekend when you went to the countryside.",
+    model:
+      "Last weekend we visited the countryside near our city. We walked through green fields and saw cows and sheep. Then we had a picnic by a small river. In the afternoon it started to rain, so we ran back to the car. We were wet, but we laughed a lot.",
+  },
+  {
+    task: "Write about a weekend when you studied for a test.",
+    model:
+      "Last weekend I didn't go out, because I had a big math test on Monday. On Saturday I studied in my room all morning. In the afternoon my friend Amy came, and we did practice questions together. On Sunday I went to bed early. The test was hard, but I think I did well.",
+  },
+  {
+    task: "Write about a weekend when you went to a wedding.",
+    model:
+      "Last Saturday my cousin got married. The wedding was in a beautiful garden outside the city. I wore a new dress, and my brother wore a suit. After the ceremony, there was a big dinner, and then everybody danced. I danced with my grandpa! We got home very late.",
+  },
+  {
+    task: "Write about a weekend when you met an old friend.",
+    model:
+      "Last Sunday I met my old friend Lisa. She moved to another city two years ago, and she visited for the weekend. We met at a café and talked for three hours. Then we walked around our old school. She hasn't changed at all! We promised to write more often.",
+  },
 ];
 
 const writingAboutYourWeekend = judgedTopic({

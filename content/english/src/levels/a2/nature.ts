@@ -981,6 +981,47 @@ const experienceBank: readonly WritingItem[] = [
     model:
       "I have never seen a whale, but I really want to. I have read many books about them. They are the biggest animals in the world, and they sing to each other. My uncle has seen whales near Iceland, and he showed me his photos. Someday I'm going to take a boat into the ocean to see them. I hope I will hear them sing.",
   },
+
+  {
+    task: "Write about a time you have walked in a desert or on sand dunes.",
+    model:
+      "I have walked in a desert once. It was last summer in Inner Mongolia. The sand was very hot, so I wore shoes and a big hat. We climbed a huge sand dune, and then we slid down on a board. In the evening the sky turned orange and pink. It was the most beautiful sunset I have ever seen.",
+  },
+  {
+    task: "Write about a time you have picked fruit from a tree.",
+    model:
+      "I have picked fruit many times at my grandparents' house. They have an apple tree in their garden. Every autumn, I climb a ladder and pick the red apples. Last year we picked two big baskets. Then my grandma made apple cake. Fruit from the tree tastes much better than fruit from the shop.",
+  },
+  {
+    task: "Write about a time you have seen the sea in winter.",
+    model:
+      "I have seen the sea in winter only once. It was in January, when we visited my uncle in Qingdao. The beach was empty and the wind was very cold. The waves were big and gray. We walked along the beach in our warm coats, and then we drank hot tea in a café. It was very different from summer.",
+  },
+  {
+    task: "Write about a time you have ridden a bike through a park or the countryside.",
+    model:
+      "I have ridden a bike through the countryside many times. Last spring, my dad and I rode for thirty kilometers along a river. We saw yellow flowers in the fields and birds in the trees. We stopped for lunch in a small village. My legs hurt the next day, but I want to do it again.",
+  },
+  {
+    task: "Write about a time you have seen birds or animals in a nature reserve.",
+    model:
+      "I have visited a nature reserve two times. The last time, we went to a big lake to see birds. We stood very quietly and watched them through binoculars. I saw white cranes and lots of ducks. Our guide told us that some birds fly thousands of kilometers every winter. It was amazing.",
+  },
+  {
+    task: "Write about a time you have been on a boat on a lake or the sea.",
+    model:
+      "I have been on a boat on the sea once. It was on holiday last summer. We took a small boat to an island. The sea was blue and calm at first, but then the wind came and the boat moved up and down. I felt a little sick! On the island, we swam and ate fresh fish.",
+  },
+  {
+    task: "Write about a time you have walked in the rain without an umbrella.",
+    model:
+      "I have walked in the rain without an umbrella many times. Once, after school, a big storm came suddenly. I didn't have an umbrella, so I walked home in the rain. My clothes and my bag were very wet. My mom laughed when she saw me, and she made me a hot drink.",
+  },
+  {
+    task: "Write about a time you have collected shells, stones or leaves.",
+    model:
+      "I have collected shells for many years. Every time I go to the beach, I look for them on the sand. Some are white and small, and some are pink and big. I keep them in a glass box in my bedroom. My favorite shell is from a beach in Hainan. It looks like a little horn.",
+  },
 ];
 
 const writingAboutAnExperience = judgedTopic({

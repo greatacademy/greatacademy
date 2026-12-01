@@ -1572,6 +1572,59 @@ const formalBank: readonly WritingItem[] = [
     model:
       "Dear Professor Hill,\n\nI am writing to ask for some information about the engineering course at Lake University.\n\nI am in my last year of high school in Hangzhou, and I have been interested in engineering since I built my first model bridge at the age of twelve. My best subjects are math and physics.\n\nI would be grateful if you could tell me what grades I need to apply for the course. I would also like to know if students can do some work in a real company during the course.\n\nFinally, is it possible to visit the campus before I apply? I will be in the area in March.\n\nThank you for your help.\n\nYours sincerely,\nLeo Sun",
   },
+
+  {
+    task: "Write to the summer camp to apply for a job as a helper.",
+    source:
+      "Summer Camp Helpers Wanted: Sunny Lake Camp needs helpers aged 17 and over to look after children aged 8 to 12 in July. Write to the camp director, Mrs. Clark, saying why you would be good at the job.",
+    model:
+      "Dear Mrs. Clark,\n\nI am writing to apply for the position of summer camp helper that I saw advertised in the local newspaper.\n\nI am eighteen years old and have just finished high school. I have a lot of experience with children, because I have two younger brothers and I have babysat for neighbors for several years. Last year I also helped at my school's sports day for younger pupils.\n\nI am patient and energetic, and I love outdoor activities. I can swim well and I have a first aid certificate, which I think would be useful at a lake camp.\n\nI am available for the whole of July. Could you tell me whether helpers live at the camp, and whether any training is provided before the children arrive?\n\nI look forward to hearing from you.\n\nYours sincerely,\nEmma Wilson",
+  },
+  {
+    task: "Write to the cinema to ask about holding a birthday party there.",
+    source: "City Cinema: We now offer private screenings for parties and groups. Contact our events manager, Mr. Lewis, for details.",
+    model:
+      "Dear Mr. Lewis,\n\nI am writing to ask about holding a private birthday party at City Cinema.\n\nMy sister will be fourteen on 12 November, and our family would like to rent one of your screens for her and about twenty friends on Saturday 15 November, in the afternoon.\n\nI would be grateful if you could answer a few questions. Firstly, how much does a private screening cost, and how long can we use the room? Secondly, can we choose the film ourselves? Finally, would it be possible to bring our own birthday cake, or do you provide food and drinks?\n\nWe would like to book as soon as possible, so I would appreciate a reply by the end of next week.\n\nThank you for your help.\n\nYours sincerely,\nRyan Taylor",
+  },
+  {
+    task: "Write to the newspaper to apply for a job delivering papers.",
+    source:
+      "Paper Delivery: The Daily Post needs young people aged 14 and over to deliver newspapers before school, Monday to Saturday. Apply to Mr. Grant at our office.",
+    model:
+      "Dear Mr. Grant,\n\nI am writing to apply for the job of newspaper delivery that was advertised in your newspaper last Tuesday.\n\nI am fifteen years old and I live on Hill Road, so I know the streets in this area very well. I am an early riser and I already cycle to school every day, so I would have no difficulty starting before school.\n\nI am reliable and organized, and I would take care to deliver every paper on time and in good condition, even when the weather is bad. My parents are happy for me to take the job.\n\nCould you tell me how many houses are on each route and what time the newspapers need to be collected? I would also like to know how much the job pays.\n\nI hope you will consider my application.\n\nYours sincerely,\nJoshua Brown",
+  },
+  {
+    task: "Write to the tourist office to ask for information about your visit.",
+    source:
+      "You are planning a three-day visit to a town with your family. Write to the tourist office to ask about places to visit, hotels and transport.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to ask for some information about visiting your town.\n\nMy family and I are planning to spend three days there from 4 to 6 August. There will be four of us, including my two children, who are ten and thirteen.\n\nFirst, could you recommend some places to visit that would interest children? We are especially interested in museums, parks and boat trips. Second, I would be grateful if you could send me a list of family hotels in the town center at a reasonable price. Finally, I would like to know whether it is easy to travel around without a car. Is there a bus service from the train station?\n\nI would also appreciate any maps or brochures you could send.\n\nThank you in advance for your help.\n\nYours faithfully,\nMaria Santos",
+  },
+  {
+    task: "Write to the animal shelter to offer to help as a volunteer.",
+    source: "Happy Paws Animal Shelter is looking for volunteers to walk dogs and help with cleaning at weekends. Contact Ms. Rivera.",
+    model:
+      "Dear Ms. Rivera,\n\nI am writing in response to your advertisement for volunteers at Happy Paws Animal Shelter.\n\nI am sixteen years old and I have always loved animals. We have two dogs at home, and I am used to walking them, feeding them and taking them to the vet. I would very much like to help animals that do not have a home.\n\nI am free every Saturday and Sunday morning, and I would be happy to walk dogs, clean cages or do any other jobs that you need. I am hard-working and I do not mind getting dirty.\n\nCould you let me know whether volunteers need any training, and whether there is a minimum age? I would also like to know how many hours a week you need volunteers to give.\n\nI look forward to hearing from you.\n\nYours sincerely,\nLucy Adams",
+  },
+  {
+    task: "Write to the company to complain politely that you have not heard after your interview.",
+    source:
+      "Three weeks ago you had an interview for a job as a shop assistant. The manager, Mr. Fox, said you would hear within a week, but nobody has contacted you.",
+    model:
+      "Dear Mr. Fox,\n\nI am writing about the interview I had with you on 2 April for the position of shop assistant.\n\nAt the end of the interview, you told me that I would hear from the company within a week. However, three weeks have now passed and I have not received any news. I have also tried to telephone the shop twice, but I was not able to speak to you.\n\nI remain very interested in the position, as I enjoyed meeting you and learning more about the shop. I would be grateful if you could let me know whether a decision has been made.\n\nIf the position has already been filled, I would appreciate any feedback on my interview, as it would help me in future applications.\n\nThank you for your time.\n\nYours sincerely,\nOmar Haddad",
+  },
+  {
+    task: "Write to the music school to ask about guitar lessons.",
+    source: "Westside Music School: Lessons for all ages and levels in guitar, piano, violin and drums. Contact the director, Ms. Young.",
+    model:
+      "Dear Ms. Young,\n\nI am writing to ask for information about guitar lessons at Westside Music School.\n\nI am fourteen years old and I have taught myself to play a few chords from online videos, but I would now like to have proper lessons with a teacher. I am especially interested in rock and pop music.\n\nI would be grateful if you could answer some questions. How long is each lesson, and how much does it cost? Are lessons given individually or in groups? I am only free after five o'clock on weekdays or on Saturday mornings, so I would also like to know if there are lessons at these times.\n\nFinally, do I need to bring my own guitar, or can students borrow one?\n\nThank you for your help. I look forward to your reply.\n\nYours sincerely,\nAlex Kim",
+  },
+  {
+    task: "Write to your town council to suggest an improvement in your area.",
+    source: "The town council has asked young people to write with ideas for improving the town. Write to the councillor, Mrs. Hughes.",
+    model:
+      "Dear Mrs. Hughes,\n\nI am writing in response to the council's request for ideas from young people about how to improve our town.\n\nI would like to suggest building a safe cycle path from the town center to the two secondary schools on the east side of town. At the moment, many students would like to cycle to school, but the main road is very busy and dangerous, so most of us travel by car or bus.\n\nA cycle path would have several benefits. It would reduce traffic and pollution in the mornings, it would help young people to be more active, and it would save families money.\n\nI believe many students and parents would support this idea. Perhaps the council could ask schools to do a short survey to find out how many students would use the path.\n\nThank you for considering my suggestion.\n\nYours sincerely,\nHannah Lee",
+  },
 ];
 
 const writingAFormalEmail = judgedTopic({

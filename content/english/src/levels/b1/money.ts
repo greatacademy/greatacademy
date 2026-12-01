@@ -1021,6 +1021,47 @@ const complaintBank: readonly WritingItem[] = [
     model:
       "Dear Customer Service Team,\n\nI am writing to complain about my phone bill for April (account number 3305-118).\n\nI have a monthly plan that includes unlimited calls and 20 gigabytes of data for 30 dollars. However, my April bill was 95 dollars. It includes charges for international calls that I did not make and for extra data, although the app on my phone shows that I used only 12 gigabytes.\n\nI called your help line on 5 May, and the assistant agreed that there was a mistake. She promised that the bill would be corrected, but I have just received a reminder asking me to pay the full amount.\n\nI would like you to correct the bill and refund the extra 65 dollars, which has already been taken from my bank account. Please also confirm in writing that the problem has been solved.\n\nI look forward to hearing from you soon.\n\nYours faithfully,\nAhmed Hassan",
   },
+
+  {
+    task: "You took a guided bus tour of a city. The guide arrived late, the bus broke down, and you missed two of the places in the advertisement. Write a letter of complaint to the tour company.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about the city tour I took with your company on 14 May.\n\nYour advertisement promised a six-hour tour of the five most famous sights in the city with an experienced guide. Unfortunately, the tour was very different. The guide arrived forty minutes late, and then the bus broke down after two hours. We waited by the road for over an hour for another bus, and as a result we did not visit the castle or the old market at all.\n\nI paid 60 euros for this tour, and I feel that I received less than half of what was promised. I would therefore like a refund of at least half the price, or a free place on another tour.\n\nI look forward to your reply.\n\nYours faithfully,\nAnna Kowalska",
+  },
+  {
+    task: "You bought a new bicycle from a shop. After a week, the brakes stopped working and you nearly had an accident. Write a letter of complaint to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about a bicycle I bought from your shop on 2 June.\n\nAfter only one week, the back brake stopped working completely while I was riding down a hill. I could not stop in time at the crossing and very nearly had a serious accident. Luckily, I was not hurt, but I was very frightened.\n\nI took the bicycle back to your shop the next day, but the assistant told me that I must have damaged it myself. This is not true. I have always ridden carefully, and the bicycle is almost new.\n\nI believe the brakes were badly fitted. I would like you to repair them properly at no cost, or to give me a full refund. I have kept the receipt.\n\nI hope you will deal with this quickly, as I need the bicycle to get to school.\n\nYours faithfully,\nMarco Rossi",
+  },
+  {
+    task: "You ordered food from a delivery app. It arrived an hour late, cold, and part of the order was missing. Write a letter of complaint to the company.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about an order I placed through your app on Friday evening, 9 October.\n\nThe app said that the food would arrive in thirty minutes, but it took more than an hour and a half. When it finally came, the noodles and the soup were cold, and the dumplings I had ordered were missing completely. I was having dinner with three friends, so the evening was spoiled.\n\nI tried to contact your customer service through the app, but I only received an automatic message.\n\nI paid 85 yuan for this order, and I would like a full refund. I also think you should check why your deliveries in my area are so slow, because this is the second time it has happened this month.\n\nYours faithfully,\nZhang Wei",
+  },
+  {
+    task: "You bought a ticket for a music festival. When you arrived, many of the bands on the poster did not play, and there was not enough food or water. Write a letter of complaint to the organizers.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about the Summer Sound Festival, which I attended on 22 July.\n\nI bought my ticket mainly because of the bands on your poster. However, three of the five main bands did not appear, and nobody explained why. In addition, there were far too many people for the space, and by the afternoon most of the food stalls had nothing left. There were only two places to get water, and the queues were more than an hour long on a very hot day.\n\nI paid 90 euros for my ticket, and I feel that the festival was badly organized and not as advertised. I would like a partial refund of at least 50 euros.\n\nI would also suggest that next year you sell fewer tickets and provide free drinking water.\n\nYours faithfully,\nSophie Martin",
+  },
+  {
+    task: "You bought a pair of headphones, but one side stopped working after a month. When you asked for a repair, the shop said you must wait three months. Write a letter of complaint to the manufacturer.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about a pair of your SoundMax headphones that I bought on 5 January.\n\nAfter only one month, the left side stopped working completely. Since the headphones have a two-year guarantee, I took them back to the shop where I bought them. However, the shop told me that they would have to send them to you and that the repair would take at least three months.\n\nI use the headphones every day for my online English classes, so I cannot wait so long. I think three months is completely unreasonable for a product that is still under guarantee.\n\nI would therefore like you to send me a replacement pair immediately. I have attached a copy of the receipt and the guarantee.\n\nYours faithfully,\nAhmed Hassan",
+  },
+  {
+    task: "You booked a table at a restaurant for a birthday dinner, but when you arrived, the restaurant had no record of the booking. Write a letter of complaint to the manager.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about what happened when I came to your restaurant on Saturday 3 March.\n\nTwo weeks earlier, I had booked a table for eight people by phone for my mother's sixtieth birthday. When we arrived at seven o'clock, the waiter told us that there was no booking in my name and that the restaurant was full. He was not very polite, and he did not offer to help.\n\nAs a result, my whole family had to wait in the street while I looked for another restaurant. My mother was very disappointed, and the evening was spoiled.\n\nI would like an explanation of what went wrong, and I think an apology is the least you could offer. I would also expect you to check your booking system so that this does not happen to other customers.\n\nYours faithfully,\nLaura Garcia",
+  },
+  {
+    task: "The new school uniform you ordered from a supplier lost its color after the first wash. Write a letter of complaint to the supplier.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about the school uniform that I ordered from your company for my son in August (order number 7734).\n\nAfter the first wash, which I did exactly as the label said, the dark blue jacket and trousers became pale and patchy. The white shirt that was washed with them also turned light blue. My son now looks very untidy at school, and his teacher has commented on it.\n\nThe uniform cost 120 dollars, which is a lot of money for my family. I do not think it is acceptable for clothes to lose their color after one wash.\n\nI would like you to replace the jacket, the trousers and the shirt as soon as possible. I have kept the clothes and the receipt if you wish to see them.\n\nYours faithfully,\nGrace Okafor",
+  },
+  {
+    task: "You hired a car on holiday, and the company charged you for damage that was already there when you collected it. Write a letter of complaint to the car hire company.",
+    model:
+      "Dear Sir or Madam,\n\nI am writing to complain about a charge on my credit card after I hired a car from your airport office from 10 to 17 August.\n\nWhen I collected the car, I noticed a long scratch on the driver's door. I pointed it out to your staff member, who told me not to worry and that it was already in the system. However, two weeks after I returned the car, I found that you had charged me 300 euros for this damage.\n\nI did not cause the scratch, and I have a photo of it taken in your car park on the first day, with the date and time.\n\nI would like you to return the 300 euros to my card immediately. I have attached the photo and a copy of my rental agreement.\n\nYours faithfully,\nPeter Novak",
+  },
 ];
 
 const complaintLetter = judgedTopic({

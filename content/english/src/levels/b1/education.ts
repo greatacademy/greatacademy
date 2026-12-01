@@ -1469,6 +1469,63 @@ const informalBank: readonly WritingItem[] = [
     model:
       "Hi Nick,\n\nThat's great news! You'll love having a pet.\n\nI've had both, and they're very different. Cats are independent, so they're good if your family is busy. They don't need a walk, and they clean themselves. Rabbits are sweet, but they need a big space and a lot of attention. Our rabbit was always eating the wires behind the TV! I think a cat is better for you, because you're at school all day.\n\nMy weekend was quiet. I revised for my geography exam on Saturday, and on Sunday I went swimming with my dad.\n\nWhy don't you come and meet my cat this weekend? Then you can decide.\n\nSee you,\nChris",
   },
+
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I've joined the school drama club, and we're doing a play in December. I've got a small part, but I'm nervous! Have you ever acted on stage? What have you been doing since we last met? Rosa",
+    model:
+      "Hi Rosa,\n\nThat's fantastic news! A small part is the perfect way to start, so don't be nervous.\n\nI acted on stage once, in a school play when I was twelve. I had to play a tree and say only one line, and I still forgot it! Everyone laughed, but it was actually a lot of fun. My advice is to practice your lines with someone at home every evening.\n\nSince we last met, I've been really busy. I've started volunteering at an animal shelter on Saturdays, where I walk the dogs and clean the cages. It's hard work, but I love it.\n\nWhen is the play exactly? I'd love to come and watch you, if you can get me a ticket.\n\nLove,\nHelen",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I'm thinking about doing a summer course abroad, maybe in England or Australia. Have you ever studied in another country? Do you think it's worth it? Also, how is your little brother? Omar",
+    model:
+      "Hi Omar,\n\nGreat to hear from you! A summer course abroad sounds like an amazing idea.\n\nI did a three-week course in Brighton two years ago, and I think it was one of the best things I've ever done. My English improved a lot, because I had to speak it all day, even with my host family. I also made friends from Italy, Brazil and Japan, and we still chat online. It's expensive, though, so look for a school that offers student discounts.\n\nIf I had to choose, I'd pick England, because you can visit lots of different cities by train at the weekends.\n\nMy little brother is fine, thanks. He's just started school and he thinks he's very grown up now!\n\nLet me know what you decide.\n\nBest wishes,\nDaniel",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I've decided to save money for a new bike, so I'm looking for a part-time job. Do you have a job? Any ideas where I could work? And what did you do for the holiday? Tom",
+    model:
+      "Hi Tom,\n\nThanks for your email. Saving for a bike is a great goal!\n\nYes, I've had a job since September. I work at the supermarket near my house on Saturday mornings, putting things on the shelves. It isn't very exciting, but the people are friendly and the pay is fair. You could ask there, because I think they need more students. Another idea is to walk people's dogs or help neighbors with their gardens. Lots of people need help but don't have time.\n\nFor the holiday, I went to my grandparents' village in the mountains. It was very quiet, but I went hiking every day and read four books.\n\nGood luck with the job hunt, and send me a photo of the bike when you get it!\n\nYour friend,\nSam",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! Our school is organizing an exchange with a school in your country next spring. If I come, can I stay with your family for a week? What should I bring? Lucas",
+    model:
+      "Hi Lucas,\n\nWhat great news! Of course you can stay with us. My parents have already said yes, and you can have my brother's room, because he's at university now.\n\nIn spring the weather here is usually warm during the day but quite cool in the evenings, so bring a light jacket and a sweater. It also rains quite often, so an umbrella would be useful. You don't need to bring towels or sheets, because we've got plenty.\n\nIf you'd like to bring a small present for my parents, they love tea and chocolate. But it isn't necessary!\n\nWhile you're here, we could visit the old town and the lake, and I'd love you to come to my basketball match on Saturday.\n\nI can't wait to meet you in person.\n\nBest wishes,\nWei",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I've got a problem. My parents say I spend too much time on my phone, and they want me to stop using it after nine o'clock. What do you think? How much time do you spend on your phone? Ella",
+    model:
+      "Hi Ella,\n\nThanks for your email. I understand how you feel, because my parents said the same thing to me last year!\n\nTo be honest, I think your parents might be right. I used to look at my phone in bed until late, and I was always tired at school. Now I leave it in the kitchen at night, and I sleep much better. At first it was hard, but after a week I didn't miss it.\n\nI probably spend about two hours a day on my phone, mostly chatting with friends and watching videos. I try to switch it off when I'm doing homework.\n\nMaybe you could talk to your parents and agree on a compromise, like half past nine on weekdays and later at weekends?\n\nLet me know how it goes.\n\nLove,\nAmy",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I've just come back from a week of camping with my cousins. We had no internet at all! Have you ever been camping? Also, are you still playing in the school orchestra? Ben",
+    model:
+      "Hi Ben,\n\nA week with no internet? I'm impressed! Did you enjoy it?\n\nI've been camping a few times with my family. The best time was by a lake in the north, where we swam every morning and cooked fish over a fire. The worst time was when it rained for three days and our tent leaked. We had to sleep in the car!\n\nYes, I'm still in the orchestra, and I've just moved from second violin to first violin, which is exciting but also a bit scary. We're playing a concert at the town hall next month. You should come if you're free.\n\nWhat did you do all day without your phone? I want to hear everything.\n\nBest wishes,\nNina",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I want to become a vegetarian, but my family eats a lot of meat. Have you got any advice? What are your favorite vegetarian dishes? Hannah",
+    model:
+      "Hi Hannah,\n\nGood for you! I've been a vegetarian for two years, so I know it can be difficult at first.\n\nMy advice is to start slowly. You could stop eating meat on two or three days a week and then increase it. Also, offer to cook for your family sometimes. If they taste delicious vegetarian food, they might be happier about your decision. Make sure you eat enough beans, eggs and nuts to get protein.\n\nMy favorite dishes are vegetable curry with rice, spicy tofu and a big pasta salad with cheese and tomatoes. I'll send you my recipe for the curry, because it's really easy.\n\nGood luck, and tell me how your family reacts!\n\nLove,\nGrace",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I'm going to visit your city next month for three days with my parents. What should we see? Where's a good place to eat? Can we meet? Felix",
+    model:
+      "Hi Felix,\n\nThat's wonderful news! I'd love to meet you while you're here.\n\nYou should definitely visit the old city wall, because you can walk or cycle along the top and see the whole city. The history museum is also excellent, and it's free on Tuesdays. In the evening, go to the night market near the river. It's busy and noisy, but the street food is amazing.\n\nFor a proper meal, I'd recommend a small restaurant called Golden Bowl near the main square. It's not expensive, and the noodles are the best in town.\n\nI'm free on Saturday afternoon. How about meeting at the museum at two o'clock? Then I can show you around and take you for ice cream.\n\nSee you soon,\nLi Na",
+  },
 ];
 
 const writingAnInformalEmail = judgedTopic({

@@ -802,6 +802,63 @@ const emailBank: readonly WritingItem[] = [
     model:
       "Dear Rosa,\n\nI'm so sorry about Snow. She was a lovely cat, and I know how much you loved her. Fifteen years is a long and happy life for a cat. My month has been OK. I've had a lot of tests, but they're finished now. Would you like to come to my house this weekend? We could watch a film together.\n\nLots of love,\nHelen",
   },
+
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I've just come back from a trip to London with my parents. We saw Big Ben and went on the London Eye. Have you ever been to England? What did you do last weekend? Sophie",
+    model:
+      "Hi Sophie,\n\nThanks for your email. Your trip sounds amazing! I've never been to England, but I'd love to go one day. Did you take a lot of photos? Last weekend I went to my cousin's birthday party. We played games and ate a huge chocolate cake. On Sunday I just stayed at home and read. Write soon!\n\nLove,\nMia",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I've started learning the guitar. It's hard, and my fingers hurt! Do you play an instrument? What are you going to do in the summer holidays? Jack",
+    model:
+      "Hi Jack,\n\nGreat to hear from you! Learning the guitar is cool. Don't worry about your fingers, it gets easier. I play the piano, and I've played it for four years. In the summer holidays, I'm going to visit my grandparents by the sea. We'll swim and go fishing every day. What about you?\n\nBest,\nLeo",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! My family has got a new car, and it's electric. It's very quiet! Have you got a car? How do you usually go to school? Emma",
+    model:
+      "Hi Emma,\n\nThanks for your email. An electric car, how exciting! We haven't got a car, because we live in the city center. I usually go to school by bike. It takes about fifteen minutes. When it rains, I take the bus with my friend Ben. Have you been on a long trip in the new car yet?\n\nLove,\nGrace",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I've just finished a big school project about the ocean. I got the best mark in the class! What are you studying at the moment? Is your school very different from mine? Ken",
+    model:
+      "Hi Ken,\n\nWell done! The best mark in the class is great. At the moment we're studying the history of China, and it's really interesting. My school is probably a bit different from yours. We start at half past seven and finish at five, and we wear a uniform. Do you wear a uniform too?\n\nYour friend,\nWei",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! I was ill last week, so I stayed at home and watched lots of films. I'm better now. Have you seen any good films lately? What's your favorite? Ana",
+    model:
+      "Hi Ana,\n\nI'm sorry you were ill, but I'm happy you're better now! I saw a great film last Saturday. It was about a girl and a dragon, and it was very funny. My favorite film is still Coco, because I love the music. Have you seen it? Maybe we can watch it together when you visit.\n\nLove,\nRosa",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! My sister got married last month. It was a big party with lots of food and dancing. Have you ever been to a wedding? What was it like? Omar",
+    model:
+      "Hi Omar,\n\nThanks for your email, and congratulations to your sister! I've been to a wedding once. It was my uncle's wedding two years ago. It was in a big hotel, and there were more than two hundred people. The food was delicious, and I danced with my little cousin. Did you dance at your sister's wedding?\n\nBest wishes,\nDaniel",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hi! We've just got a new computer at home, and now I'm learning to make videos. Do you use a computer for school? What do you like doing online? Lucy",
+    model:
+      "Hi Lucy,\n\nThanks for your email. Making videos sounds fun! Can you send me one? Yes, I use a computer for school every day. We send our homework to our teachers online. In my free time I like watching videos about cooking and playing chess with my friends online. I've never made a video myself.\n\nLove,\nHannah",
+  },
+  {
+    task: "Answer your friend's email.",
+    source:
+      "Hello! I'm going to move to a new school next term. I'm a bit nervous. Have you ever changed schools? Have you got any advice? Ben",
+    model:
+      "Hi Ben,\n\nThanks for your email. Don't worry, I'm sure it will be fine! I changed schools when I was nine. At first I didn't know anybody, but after a week I made two friends. My advice is to join a club, because it's the easiest way to meet people. And smile a lot! Tell me about your new school.\n\nYour friend,\nTom",
+  },
 ];
 
 const writingAnEmailToAFriend = judgedTopic({

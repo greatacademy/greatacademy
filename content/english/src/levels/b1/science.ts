@@ -1414,6 +1414,63 @@ const summaryBank: readonly WritingItem[] = [
     model:
       "Earthquakes happen because the Earth's outer layer is made of slowly moving plates. Where plates meet, their edges get stuck and pressure builds up for years until the rocks suddenly break, sending out waves that shake the ground. Scientists can identify dangerous areas but cannot predict exactly when an earthquake will strike, so countries like Japan and Chile use strict building rules and teach children what to do.",
   },
+
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "Honeybees are famous for making honey, but their most important job is pollination. When a bee visits a flower to collect nectar, tiny grains of pollen stick to its hairy body. When it flies to the next flower, some of this pollen falls off, and this allows the plant to produce fruit and seeds. About one third of the food that people eat, including apples, strawberries and almonds, depends on pollination by bees and other insects. In recent years, however, the number of bees in many countries has fallen sharply. Scientists believe there are several reasons, including chemicals used on farms, diseases and the loss of wild flowers. If bees continue to disappear, food could become more expensive and less varied. Many people are now trying to help. Farmers are planting strips of wild flowers beside their fields, some cities have put beehives on rooftops, and gardeners are choosing plants that bees like.",
+    model:
+      "Bees are vital because they carry pollen from flower to flower, which allows plants to produce fruit and seeds; about a third of our food depends on this. However, bee numbers have fallen sharply because of farm chemicals, disease and the loss of wild flowers. This could make food more expensive. To help, farmers, cities and gardeners are planting flowers and keeping hives.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "The Great Barrier Reef, off the north-east coast of Australia, is the largest coral reef system in the world. It stretches for more than 2,300 kilometers and can even be seen from space. Although corals look like plants or rocks, they are actually tiny animals that live together in huge groups. They build hard skeletons that, over thousands of years, form reefs. The reef is home to thousands of kinds of fish, turtles, sharks and dolphins. However, it is in serious danger. When the sea becomes too warm, corals lose the tiny plants that live inside them and give them their color. They turn white, a process called bleaching, and if the water stays warm for too long, they die. Since 2016, there have been several major bleaching events. Scientists are working on ways to grow stronger corals, but they say the most important solution is to reduce the gases that are warming the planet.",
+    model:
+      "The Great Barrier Reef in Australia is the world's largest coral reef system and is home to thousands of sea animals. Corals are tiny animals that build reefs over thousands of years. Warmer seas cause them to lose their color and die, a process called bleaching, which has happened several times since 2016. Scientists are growing stronger corals, but say cutting the gases that warm the planet matters most.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "Most people know that sleep is important, but scientists are still discovering exactly why. One important job of sleep is to help us remember. During the day, the brain takes in huge amounts of information. At night, while we sleep, it sorts this information, keeps what is important and moves it into long-term memory. Experiments show that students who sleep well after learning remember more than those who stay awake. Sleep also helps the body to repair itself and fight illness. People who regularly sleep less than six hours a night are more likely to catch colds and to develop health problems later in life. Teenagers need between eight and ten hours of sleep, but many get much less, partly because of early school times and the use of phones late at night. Experts advise going to bed at the same time each night and switching off screens an hour before sleep.",
+    model:
+      "Sleep helps us remember, because at night the brain sorts the day's information and stores the important parts in long-term memory. It also helps the body repair itself and fight illness, while people who regularly sleep under six hours get ill more often. Teenagers need eight to ten hours but often get less, so experts advise a regular bedtime and no screens for an hour before sleep.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      'In 1969, the American astronauts Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon. Their spacecraft, Apollo 11, had left Earth four days earlier, carrying three astronauts. While Michael Collins stayed in orbit around the Moon, Armstrong and Aldrin landed in a small vehicle called the Eagle. The landing was very difficult. The computer gave several warnings, and Armstrong had to fly the Eagle by hand to avoid a field of large rocks. When they finally landed, they had only about thirty seconds of fuel left. A few hours later, Armstrong stepped onto the surface and said the famous words, "That\'s one small step for man, one giant leap for mankind." About 600 million people around the world watched on television. The astronauts collected rocks, took photographs and left a flag before returning safely to Earth.',
+    model:
+      "In 1969, Apollo 11 carried three astronauts to the Moon. While Michael Collins stayed in orbit, Neil Armstrong and Buzz Aldrin landed in the Eagle, which Armstrong had to fly by hand to avoid rocks, with very little fuel left. Armstrong then became the first person to walk on the Moon, watched by about 600 million people. The astronauts collected rocks and returned safely to Earth.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "For thousands of years, people have used the wind to do work. Sailing ships used it to cross oceans, and windmills used it to grind grain and pump water. Today, wind is an important source of electricity. Modern wind turbines are enormous: the blades of the biggest ones are longer than a football field. When the wind turns the blades, they spin a generator, which produces electricity. Wind power has many advantages. It does not produce pollution or the gases that cause climate change, and the wind will never run out. However, it also has disadvantages. The wind does not blow all the time, so other sources of power are needed on calm days. Some people also complain that turbines are noisy and spoil the view, and they can be dangerous for birds. To solve some of these problems, many new wind farms are now being built out at sea.",
+    model:
+      "People have used wind for thousands of years, and today giant turbines turn it into electricity by spinning a generator. Wind power is clean, does not cause climate change and will never run out. However, the wind does not always blow, and some people say turbines are noisy, ugly and harmful to birds. For these reasons, many new wind farms are being built at sea.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "Volcanoes form where hot liquid rock, called magma, rises from deep inside the Earth. Most volcanoes are found along the edges of the huge plates that make up the Earth's surface. When pressure builds up under the ground, the magma forces its way out through cracks. This is called an eruption. Some eruptions are gentle, with rivers of lava flowing slowly down the sides of the mountain. Others are violent explosions that throw ash and rock high into the sky. In AD 79, the eruption of Mount Vesuvius in Italy buried the Roman town of Pompeii under several meters of ash. Today, scientists watch active volcanoes closely. They measure small earthquakes, changes in the shape of the ground and the gases that escape. These signs can warn them that an eruption is coming, and people living nearby can be moved to safety in time.",
+    model:
+      "Volcanoes form where magma rises from inside the Earth, usually at the edges of its plates, and erupts when pressure builds up. Some eruptions are gentle lava flows, while others are violent explosions, like the one that buried Pompeii in AD 79. Today scientists watch volcanoes for small earthquakes, changes in the ground and escaping gases, which can warn people to leave in time.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "Every year, millions of tons of plastic end up in the world's oceans. Much of it comes from rivers that carry rubbish from cities to the sea. Plastic is very strong and can take hundreds of years to break down. Instead of disappearing, it slowly breaks into tiny pieces called microplastics, which are now found everywhere, from the deepest ocean to Arctic ice. Sea animals are badly affected. Turtles mistake plastic bags for jellyfish and eat them, and seabirds feed pieces of plastic to their chicks. Microplastics are also eaten by fish, and some scientists believe they may then enter the food that people eat. There are many ways to reduce the problem. Some countries have banned plastic bags and straws, and some companies now make packaging from materials that break down naturally. Individuals can help too, by carrying reusable bottles and bags and by recycling.",
+    model:
+      "Millions of tons of plastic reach the oceans every year, much of it carried by rivers. It takes centuries to break down and turns into tiny microplastics found everywhere. Turtles, seabirds and fish eat it, and it may enter human food. Solutions include bans on plastic bags and straws, packaging that breaks down naturally, and people using reusable bottles and bags and recycling.",
+  },
+  {
+    task: "Summarize the text in 50 to 80 words.",
+    source:
+      "The human heart is a muscle about the size of a fist, and it beats around 100,000 times a day. Its job is to pump blood around the body. Blood carries oxygen from the lungs and food from the stomach to every part of the body, and it takes away waste. The heart has four sections, called chambers. The right side receives blood that has delivered its oxygen and sends it to the lungs to collect more. The left side receives this fresh blood from the lungs and pumps it out to the rest of the body. Because the left side has to work harder, its walls are thicker. Like any muscle, the heart becomes stronger with exercise. Doctors say that regular activity, a healthy diet and not smoking are the best ways to keep the heart healthy and to avoid heart disease, which is one of the most common causes of death in the world.",
+    model:
+      "The heart is a fist-sized muscle that beats about 100,000 times a day, pumping blood that carries oxygen and food around the body and removes waste. Its right side sends used blood to the lungs, and its thicker left side pumps fresh blood to the body. Exercise, a healthy diet and not smoking keep the heart strong and help prevent heart disease.",
+  },
 ];
 
 const summarizingAText = judgedTopic({

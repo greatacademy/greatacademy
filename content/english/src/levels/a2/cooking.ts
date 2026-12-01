@@ -906,6 +906,47 @@ const recipeBank: readonly WritingItem[] = [
     model:
       "Lemon drink\nYou need: three lemons, a liter of cold water, a little sugar and some ice.\nFirst, cut the lemons in half. Then put their juice in a big bottle. Next, add the water and the sugar, and mix them well. Put the bottle in the fridge for an hour. Finally, pour the drink into glasses with some ice.",
   },
+
+  {
+    task: "Write a recipe for a vegetable omelet.",
+    model:
+      "Vegetable omelet\nYou need: two eggs, half an onion, a small tomato, a little cheese, a little oil and some salt.\nFirst, cut the onion and the tomato into small pieces. Then break the eggs into a bowl, add the salt and mix them well. Next, heat the oil in a pan and fry the onion for two minutes. After that, pour in the eggs and add the tomato and the cheese. Finally, fold the omelet in half and put it on a plate.",
+  },
+  {
+    task: "Write a recipe for a banana milkshake.",
+    model:
+      "Banana milkshake\nYou need: one banana, a glass of cold milk, a spoon of honey and two ice cubes.\nFirst, peel the banana and cut it into pieces. Then put the banana, the milk and the honey into a blender. Next, add the ice cubes. After that, blend everything for one minute until it is smooth. Finally, pour it into a tall glass and drink it at once.",
+  },
+  {
+    task: "Write a recipe for a potato salad.",
+    model:
+      "Potato salad\nYou need: four potatoes, two eggs, a small onion, three spoons of mayonnaise, salt and pepper.\nFirst, wash the potatoes and boil them for twenty minutes. Then boil the eggs for ten minutes. Next, let the potatoes and eggs get cold, and cut them into pieces. After that, cut the onion very small. Finally, mix everything with the mayonnaise, salt and pepper, and keep it in the fridge until lunch.",
+  },
+  {
+    task: "Write a recipe for dumplings.",
+    model:
+      "Pork dumplings\nYou need: dumpling wrappers, 300 grams of pork, a little cabbage, one green onion, soy sauce and salt.\nFirst, cut the cabbage and the green onion very small. Then mix them with the pork, a spoon of soy sauce and a little salt. Next, put a small spoon of the mix in the middle of each wrapper. After that, fold the wrapper and press the edges together. Finally, boil the dumplings for about eight minutes and eat them with vinegar.",
+  },
+  {
+    task: "Write a recipe for chicken soup.",
+    model:
+      "Chicken soup\nYou need: two pieces of chicken, two carrots, one onion, a little rice, water and salt.\nFirst, put the chicken in a big pot of water. Then cook it for thirty minutes. Next, cut the carrots and the onion and add them to the pot. After that, add the rice and the salt and cook it for twenty minutes more. Finally, take out the chicken, cut it into small pieces and put it back in the soup.",
+  },
+  {
+    task: "Write a recipe for toast with avocado.",
+    model:
+      "Avocado toast\nYou need: two slices of bread, one avocado, half a lemon, salt and a little pepper.\nFirst, toast the bread until it is brown. Then cut the avocado in half and take out the big seed. Next, put the avocado in a bowl and press it with a fork. After that, add a little lemon juice, salt and pepper. Finally, spread it on the toast and eat it for breakfast.",
+  },
+  {
+    task: "Write a recipe for cookies.",
+    model:
+      "Simple cookies\nYou need: 200 grams of flour, 100 grams of butter, 80 grams of sugar, one egg and a few pieces of chocolate.\nFirst, mix the butter and the sugar in a big bowl. Then add the egg and mix again. Next, add the flour and the chocolate, and make a soft dough. After that, make small balls and put them on a tray. Finally, bake them in the oven for twelve minutes and let them get cold.",
+  },
+  {
+    task: "Write a recipe for a salad with tomatoes and cucumbers.",
+    model:
+      "Tomato and cucumber salad\nYou need: three tomatoes, one cucumber, a little onion, two spoons of olive oil, a little vinegar and salt.\nFirst, wash the tomatoes and the cucumber. Then cut them into small pieces and put them in a bowl. Next, cut a little onion and add it. After that, mix the oil, the vinegar and the salt in a cup. Finally, pour it over the salad and mix it well.",
+  },
 ];
 
 const writingARecipe = judgedTopic({

@@ -1011,6 +1011,47 @@ const eventBank: readonly WritingItem[] = [
     model:
       "Last year my uncle took me to a baseball game at the stadium. There were thousands of fans, and they were very loud. We bought hot dogs and sat near the field. In the third inning, a player hit the ball out of the stadium. Everyone jumped up and cheered. In the end, our team won 5 to 3. On the way home, I held my new cap and smiled.",
   },
+
+  {
+    task: "Write about a volleyball game you played or watched.",
+    model:
+      "Last week I played volleyball on the beach with my cousins. There were four people on each team. The sun was hot, and the sand burned our feet. At first my team lost every point, because we didn't talk to each other. Then my cousin Lily started to call the ball. We won the last game 15 to 13. Afterwards we all jumped into the sea.",
+  },
+  {
+    task: "Write about a bike race you took part in or watched.",
+    model:
+      "Last month I took part in a bike race in the park near my home. There were about fifty children. The race was five kilometers long. At the start I was too fast, and soon I was very tired. But I didn't stop. In the end I finished twelfth. I didn't win a medal, but I was very proud.",
+  },
+  {
+    task: "Write about a day you went climbing or hiking.",
+    model:
+      "Last Sunday I went climbing at an indoor wall with my brother. The wall was ten meters high, and there were colorful holds on it. The teacher showed us how to use the rope. The first time, I was scared and came down quickly. The second time, I got all the way to the top! My arms were very tired, but I felt great.",
+  },
+  {
+    task: "Write about a running club or a sports lesson you went to.",
+    model:
+      "Every Wednesday I go to a running club after school. Last week we ran around the lake in the park. The coach told us to run slowly at first. After two kilometers it started to rain, but we didn't stop. When we got back, we were wet and muddy. Then we had hot chocolate together. It was fun.",
+  },
+  {
+    task: "Write about a chess game you played.",
+    model:
+      'Last Friday I played chess against my grandfather. He is very good, and he usually wins. This time I thought carefully before every move. After an hour, I took his queen! He was very surprised. In the end I won the game. He shook my hand and said, "Well done, champion."',
+  },
+  {
+    task: "Write about a match where you scored or won a point.",
+    model:
+      "Last month our basketball team played in the city cup. It was a close game, and with ten seconds left we were one point behind. My teammate passed me the ball. I jumped and threw it, and it went in! Everyone shouted and hugged me. We won by one point, and it was the best day of the year.",
+  },
+  {
+    task: "Write about a time you tried a new sport.",
+    model:
+      "Last summer I tried surfing for the first time. We had a lesson on the beach first. The teacher showed us how to stand up on the board. In the sea, I fell off again and again. The water went in my nose! But in the end I stood up for five seconds. I'd like to try again this year.",
+  },
+  {
+    task: "Write about a sports event you watched on television.",
+    model:
+      "Last night I watched the final of the world swimming championship on TV with my dad. The 100 meters race was very exciting. A Chinese swimmer was in the middle lane. At the start he was third, but in the last ten meters he swam faster than everyone. He won the gold medal, and my dad and I jumped up and shouted.",
+  },
 ];
 
 const writingAboutAPastEvent = judgedTopic({

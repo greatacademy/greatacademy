@@ -1055,6 +1055,47 @@ const shopBank: readonly WritingItem[] = [
     model:
       "Hello,\n\nLast Friday I bought some red leather gloves at your shop as a birthday present for my friend. But she already has the same gloves! I haven't used them, and they are still in the box. Can I change them for a scarf of the same price? I have the receipt with me.\n\nThank you very much,\nEmma Lin",
   },
+
+  {
+    task: "You ordered a T-shirt online, but it hasn't arrived after three weeks. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nThree weeks ago I ordered a green T-shirt from your website. The order number is 45821. The website said it would arrive in five days, but I still haven't received it. Can you tell me where it is, please? If you can't find it, I would like my money back.\n\nThank you,\nAnna Lee",
+  },
+  {
+    task: "You bought a phone case, but it doesn't fit your phone. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nLast Saturday I bought a black phone case in your shop. When I got home, I found that it doesn't fit my phone. It is too big, and the phone falls out. I still have the receipt. Can I change it for the right size, or can I have my money back?\n\nBest wishes,\nTom Brown",
+  },
+  {
+    task: "Your new umbrella broke the first time you used it. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nTwo days ago I bought a red umbrella from your shop. Yesterday it was windy, and the umbrella broke the first time I opened it. Two of the metal parts are broken now. I think this is not good quality. Please could you give me a new one or my money back?\n\nThank you,\nMaria Lopez",
+  },
+  {
+    task: "You ordered a book, but the shop sent a different book. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nLast week I ordered the book Treasure Island from your website. Today the parcel arrived, but there was a different book inside. You sent me a cookbook! I would like the book I ordered, please. Can you tell me how to send the cookbook back?\n\nThank you,\nJack Wilson",
+  },
+  {
+    task: "You bought a toy for your little brother, and a part is missing. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nLast Friday I bought a toy train set in your shop for my little brother. When he opened it, we found that one of the train cars is missing. The box says there are five cars, but there are only four. Could you send me the missing car, or can I change the set?\n\nKind regards,\nEmily Chen",
+  },
+  {
+    task: "You bought a pair of shoes, and the color came off in the rain. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nTwo weeks ago I bought a pair of white shoes from your shop. Last week I wore them in the rain, and the color came off. Now my socks are blue! I don't think this is right for new shoes. I would like a new pair or my money back, please.\n\nThank you,\nDavid Kim",
+  },
+  {
+    task: "You ordered a desk online, but it arrived late and scratched. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nI ordered a wooden desk from your website on March 3rd. It arrived ten days late, and there is a long scratch on the top. I am very disappointed. Could you send someone to take it back and bring me a new desk, please?\n\nBest wishes,\nSarah Green",
+  },
+  {
+    task: "You bought a bike light, but the batteries were missing. Write to the shop.",
+    model:
+      "Dear Sir or Madam,\n\nYesterday I bought a bike light in your shop. The box says that the batteries are included, but there were no batteries inside. Now I can't use the light. Could you send me the batteries, please, or can I bring the light back to the shop?\n\nThank you,\nPeter Wang",
+  },
 ];
 
 const writingAMessageToAShop = judgedTopic({

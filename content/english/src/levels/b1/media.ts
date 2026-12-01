@@ -1263,6 +1263,56 @@ const articleBank: readonly WritingItem[] = [
     model:
       "Working While You Study\n\nLast summer I got my first job, washing dishes in a café. It was hot, tiring and not very well paid, but it taught me more than any lesson at school.\n\nI think every teenager should try a part-time job if they can. Firstly, you learn the value of money. When you have worked four hours to earn something, you think carefully before you spend it.\n\nSecondly, a job teaches skills that you can't learn from books. I learned to be on time, to work in a team and to stay polite when customers were rude.\n\nOf course, school must come first. A job of more than ten hours a week can leave you too tired to study. That is why I only work on Saturdays.\n\nIf you are thinking about getting a job, start small. Ask at local shops, or offer to help neighbors with their gardens. You might enjoy it more than you expect.",
   },
+
+  {
+    task: "Write an article for the school magazine about a festival or celebration in your country.",
+    source: "Describe the festival, what people do, and what it means to you.",
+    model:
+      "Lanterns, Rice Balls and Family\n\nEvery year, on the fifteenth day of the first month of the lunar calendar, my city comes alive with light. It is the Lantern Festival, the last day of the Spring Festival celebrations.\n\nIn the evening, families walk through the streets and parks to see thousands of lanterns. Some are simple red ones, but others are huge and shaped like dragons, rabbits or even rockets. Many lanterns have riddles written on them, and if you guess the answer, you can win a small prize.\n\nThe most important part of the festival for me, however, is the food. We eat tangyuan, sweet rice balls filled with black sesame, which are round like the full moon. The round shape is a symbol of the family being together.\n\nSince my older sister started working in another city, she always comes home for this day. For me, that is what the festival really means.",
+  },
+  {
+    task: 'Write an article for a website for students: "How I organize my time".',
+    source: "Explain how you plan your week and give advice to other students who feel too busy.",
+    model:
+      "How I Organize My Time\n\nLast year I felt that I never had enough time. I was always late with homework, and I stopped seeing my friends. Then I changed a few habits, and now my life is much calmer.\n\nFirst, every Sunday evening I spend ten minutes planning my week in a notebook. I write down my lessons, tests and activities, and I choose when I will do each piece of homework. Seeing everything on one page stops me from panicking.\n\nSecond, I do the most difficult task first. When I come home from school, I start with math, because I find it hardest. After that, everything else feels easy.\n\nFinally, I put my phone in another room while I study. It is amazing how much time I used to waste on it.\n\nMy advice is simple: plan ahead, start with the hardest thing, and remove distractions. You will be surprised how much free time you find.",
+  },
+  {
+    task: "Write an article for the school magazine about a sport that more students should try.",
+    source: "Say what the sport is, how you started, and why it is good for young people.",
+    model:
+      "Why You Should Try Rock Climbing\n\nWhen most students think of sport, they think of football or basketball. But there is another sport that I think everyone should try: rock climbing.\n\nI started climbing two years ago, when a new indoor climbing center opened near my home. At first I was terrified of heights, and I could only climb halfway up the wall. Slowly, with help from the instructors, I became braver and stronger.\n\nClimbing is good for both the body and the mind. It makes your arms, legs and fingers strong, but it also makes you think, because every route is like a puzzle. You have to plan where to put your hands and feet.\n\nThe best thing is that you do not need to be good at team sports to enjoy it. You compete only against yourself.\n\nThe center offers a free first lesson to students every Wednesday. Why not give it a try?",
+  },
+  {
+    task: 'Write an article for a website: "The best day out in my area".',
+    source: "Describe a place or activity near where you live and explain why visitors would enjoy it.",
+    model:
+      "The Best Day Out Near Me\n\nIf you visit my town, most people will send you to the shopping center. Please ignore them and take the bus to Green Valley instead.\n\nGreen Valley is a nature park only twenty minutes from the town center. A river runs through the middle of it, and there are walking paths for every level, from short flat walks to a steep climb to the top of Eagle Hill.\n\nI recommend arriving early and renting a bike at the entrance. Follow the river path to the old mill, where a small café serves the best apple cake I have ever eaten. In summer you can swim in a quiet part of the river, and in autumn the trees turn red and gold.\n\nBest of all, the park is free. Bring a picnic, good shoes and a camera, and you will have a perfect day out without spending much money.",
+  },
+  {
+    task: "Write an article for the school magazine about someone in your family you admire.",
+    source: "Describe the person, what they have done, and what you have learned from them.",
+    model:
+      "My Grandmother, the Teacher\n\nThe person I admire most is my grandmother. She is seventy-eight years old, and she still gets up at six every morning.\n\nWhen she was young, she lived in a small village where many girls did not go to school. She walked ten kilometers every day to attend classes in the nearest town. Later she became a teacher herself and taught in the same village school for forty years.\n\nWhat I admire most is her patience. When I was small and found reading difficult, she sat with me every evening and never once made me feel stupid. She always says that everyone can learn if someone believes in them.\n\nToday, even though she has retired, she teaches older people in her neighborhood how to use smartphones.\n\nFrom her, I have learned that education can change a life, and that helping others is the best way to use what you know.",
+  },
+  {
+    task: "Write an article for the school magazine about a skill you learned outside school.",
+    source: "Explain what the skill is, how you learned it, and why it is useful.",
+    model:
+      'What My Grandfather Taught Me\n\nSome of the most useful things I know I did not learn at school. The best example is cooking, which my grandfather taught me when I was eleven.\n\nThat summer my parents were working long hours, so I spent every day at his apartment. One morning he gave me an apron and said, "Today you will make lunch." I burned the rice and put too much salt in the soup, but he ate it all and told me what to change.\n\nBy the end of the summer, I could make ten dishes on my own. More importantly, I had learned to plan, to be patient and to keep trying after a mistake.\n\nNow I cook dinner for my family twice a week, and my friends always ask me to make dumplings when they visit. I think every teenager should learn to cook. It is a skill you will use every day for the rest of your life.',
+  },
+  {
+    task: 'Write an article for a website: "Is it better to live in a city or in the countryside?"',
+    source: "Compare the two and say where you would prefer to live and why.",
+    model:
+      "City or Countryside?\n\nI grew up in a big city, but I spend every summer at my aunt's farm. So which is better?\n\nThe city has obvious advantages. There are good schools, hospitals and shops close by, and there is always something to do, from cinemas to concerts. Public transport means you do not need a car.\n\nHowever, city life can be stressful. The streets are crowded and noisy, the air is often polluted, and apartments are small and expensive.\n\nThe countryside, on the other hand, is peaceful and green. At my aunt's farm, I sleep better, eat fresh food and spend all day outside. The disadvantage is that it can be boring, and you have to drive a long way to see a doctor or a friend.\n\nFor now, I prefer the city, because I am young and want opportunities. But one day, when I am older, I would love to live in the countryside.",
+  },
+
+  {
+    task: 'Write an article for a website for teenagers: "Should schools start later in the morning?"',
+    source: "Give the arguments for and against a later start, and end with your own view.",
+    model:
+      "Should Schools Start Later?\n\nAt my school, lessons start at half past seven, which means I get up before six. Many students arrive tired, and some fall asleep in their first lesson. So should schools start later?\n\nThere are good reasons to say yes. Scientists say that teenagers' bodies naturally want to sleep and wake later than adults'. If school started at nine, students would sleep more, feel healthier and probably concentrate better.\n\nOn the other hand, a later start would mean a later finish. Students would have less time for sport, part-time jobs and homework in the afternoon. It could also be difficult for parents who need to drop their children off before work.\n\nIn my opinion, schools should start a little later, perhaps at half past eight. It would not change the timetable too much, but that extra hour of sleep could make a big difference to how we feel and learn.",
+  },
 ];
 
 const writingAnArticle = judgedTopic({

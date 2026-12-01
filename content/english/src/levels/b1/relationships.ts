@@ -1621,6 +1621,63 @@ const adviceBank: readonly WritingItem[] = [
     model:
       "Dear Paul,\n\nThanks for writing. I'm sorry your friends are making you feel this way. Jokes aren't funny when only one person is laughing, and it's not \"too sensitive\" to feel hurt.\n\nI think you should say something, but choose the right moment. Don't do it in front of everyone, because they may laugh again. Speak to one or two of them on their own, and tell them honestly that the jokes upset you. Real friends will want to know.\n\nYou could also try a quick, calm answer the next time it happens, such as \"That's not funny, guys.\" If you say it without getting angry, they'll probably stop.\n\nIf they still don't change, it might be time to spend more time with people who make you feel good.\n\nYou deserve friends who respect you. Good luck!\n\nBest wishes,\nSara",
   },
+
+  {
+    task: "Read the letter from Lily. Write a reply of 120 to 150 words giving her advice.",
+    source:
+      "I've been chosen to be captain of the school volleyball team, but some of the older players are angry and won't listen to me. I don't know how to make them respect me. Lily",
+    model:
+      "Dear Lily,\n\nCongratulations on becoming captain! It shows that your coach believes in you, so try to remember that.\n\nFirst, I think you should talk to the older players, but not as a group. Speak to each one alone and ask for their help. You could say, \"You have more experience than me, so I'd like your ideas.\" People usually respect someone who listens.\n\nSecond, lead by example. Arrive early to practice, work harder than anyone and stay positive, even when things go wrong.\n\nIf the problem continues, ask your coach for advice. That isn't weak; it's what good captains do.\n\nRespect takes time, so be patient. I'm sure they'll come round.\n\nGood luck!\nBest wishes,\nKate",
+  },
+  {
+    task: "Read the letter from Daniel. Write a reply of 120 to 150 words giving him advice.",
+    source:
+      "My parents want me to study medicine at university because it's a good job, but I really want to study art. I'm afraid of disappointing them. What should I do? Daniel",
+    model:
+      "Dear Daniel,\n\nThis is a difficult situation, and I can understand why you feel worried.\n\nFirst of all, I think you should be honest with your parents. Choose a calm moment and explain why art matters so much to you. Show them your best work and tell them about careers in art, such as design, animation or architecture. They may simply be worried that you won't find a job.\n\nIt might also help to find out more together. You could visit an art college on an open day, or talk to someone who works in design.\n\nRemember that your parents love you and want you to be happy. If you show them that you have thought carefully about your future, they may understand.\n\nIn the end, it's your life, and you'll study best if you love your subject.\n\nGood luck,\nAnna",
+  },
+  {
+    task: "Read the letter from Sara. Write a reply of 120 to 150 words giving her advice.",
+    source:
+      "I'm going to a new school in a different city in September. I'm very shy, and I'm scared that I won't make any friends. Do you have any advice? Sara",
+    model:
+      "Dear Sara,\n\nStarting a new school is scary for almost everyone, so you're not alone.\n\nMy first piece of advice is to join a club or a team in your first week. It's much easier to make friends when you're doing something together, because you already have something to talk about.\n\nSecond, try to smile and ask questions. Shy people often think they have to be interesting, but most people just like someone who listens. Ask your classmates where they're from or what they did in the holidays.\n\nAlso, don't worry if it takes a few weeks. Real friendships need time to grow.\n\nFinally, keep in touch with your old friends. Talking to them will make you feel less lonely while you settle in.\n\nI'm sure you'll be fine. Write and tell me how it goes!\n\nLove,\nEmma",
+  },
+  {
+    task: "Read the letter from Tom. Write a reply of 120 to 150 words giving him advice.",
+    source:
+      "My best friend copied my homework without asking and the teacher thinks I copied him. Now we're both in trouble. I'm angry with him, but I don't want to lose him as a friend. Tom",
+    model:
+      "Dear Tom,\n\nI'm sorry to hear about this. It's completely understandable that you feel angry, because your friend has put you in a very unfair position.\n\nFirst, I think you should talk to your friend as soon as possible. Tell him calmly how you feel and ask him to tell the teacher the truth. If he is a real friend, he will understand that he must take responsibility.\n\nIf he refuses, you should speak to the teacher yourself. Explain what happened honestly and show any notes or drafts that prove the work is yours.\n\nThis doesn't have to end your friendship. Everyone makes mistakes, and if he apologizes, you can forgive him. But in future, keep your homework to yourself!\n\nI hope it all gets sorted out soon.\n\nBest wishes,\nJames",
+  },
+  {
+    task: "Read the letter from Maya. Write a reply of 120 to 150 words giving her advice.",
+    source:
+      "My younger sister always takes my things without asking: my clothes, my make-up, even my phone charger. We argue every day, and my parents say I should be more patient. What can I do? Maya",
+    model:
+      "Dear Maya,\n\nI can understand why you're annoyed. It's frustrating when someone uses your things without asking.\n\nFirst, try having a calm conversation with your sister when you're not angry. Explain why it upsets you, and listen to her side too. She might borrow your things because she admires you and wants to be like you.\n\nNext, you could agree on some simple rules together. For example, she can borrow certain clothes if she asks first and gives them back clean. You could also keep the things that really matter to you in a drawer with a lock.\n\nIt might help to ask your parents to sit down with you both, so that everyone agrees on the rules.\n\nFinally, try to spend some fun time with her too. If you get on better, you'll argue less.\n\nGood luck!\nLove,\nRachel",
+  },
+  {
+    task: "Read the letter from Leo. Write a reply of 120 to 150 words giving him advice.",
+    source:
+      "I spend most evenings playing online games, and my grades are getting worse. I want to stop, but whenever I sit down to study, I end up playing again. How can I change? Leo",
+    model:
+      "Dear Leo,\n\nWell done for noticing the problem. That's the hardest step, and many people never take it.\n\nMy first suggestion is to make games harder to reach. Log out of your account, or ask someone in your family to keep your console or laptop while you study. If the game isn't right in front of you, it's much easier to resist.\n\nSecond, plan your evenings. Decide exactly when you'll study and for how long, for example from six to eight, and use games as a reward afterwards. That way, you won't feel that you've given them up completely.\n\nIt also helps to study with a friend or at the library, where you won't be tempted.\n\nChanging a habit takes a few weeks, so don't give up if you slip once or twice.\n\nYou can do it!\nBest wishes,\nOliver",
+  },
+  {
+    task: "Read the letter from Hannah. Write a reply of 120 to 150 words giving her advice.",
+    source:
+      "My friends all have expensive phones and clothes, and I feel embarrassed because my family can't afford them. Sometimes I don't want to go out with them. What should I do? Hannah",
+    model:
+      "Dear Hannah,\n\nThank you for writing. Many teenagers feel like this, even if they don't say it.\n\nFirst, remember that real friends like you for who you are, not for what you wear or which phone you have. If your friends are good people, they probably don't notice as much as you think.\n\nSecond, try not to stay at home. Instead, suggest activities that don't cost much, such as a picnic in the park, a bike ride or a film night at someone's house. Your friends might enjoy the change.\n\nIf you'd like to earn some money of your own, you could look for a small part-time job, like babysitting or tutoring younger children.\n\nFinally, be proud of your family. They work hard for you, and that is worth more than any expensive phone.\n\nTake care,\nSophie",
+  },
+  {
+    task: "Read the letter from Max. Write a reply of 120 to 150 words giving him advice.",
+    source:
+      "I've been offered a place in the national youth orchestra, but it means traveling every weekend and missing my football team's matches. I love both. How should I decide? Max",
+    model:
+      "Dear Max,\n\nCongratulations on your place in the orchestra! That's a huge achievement.\n\nThis is a hard decision, so take your time. First, I suggest writing two lists, one for each choice, with the good and bad points of each. Think about which one you would miss more in a year's time.\n\nSecond, think about the future. A place in the national orchestra is a rare opportunity that might not come again, while you could probably join a football team at any time.\n\nIt would also be a good idea to talk to both your coach and your music teacher. Perhaps you could play football on some weekends or join a training group during the week.\n\nIn the end, follow your heart. Whatever you choose, you're lucky to have two things you love so much.\n\nBest wishes,\nDavid",
+  },
 ];
 
 const writingALetterOfAdvice = judgedTopic({

@@ -663,6 +663,47 @@ const dreamJobBank: readonly WritingItem[] = [
     model:
       "I would like to become a game designer. I love playing computer games, and I always have ideas for new ones. Game designers are creative, and they work with artists and programmers. It's also a job with a good salary. I'm going to learn to write computer programs, and I will take an online course in game design this summer.",
   },
+
+  {
+    task: "Write about your dream job: a nurse.",
+    model:
+      "When I'm older, I'd like to be a nurse. I want to help people when they are sick or afraid. My aunt is a nurse, and she says it's a hard but wonderful job. Nurses work long hours, sometimes at night, so you need to be strong. I'm going to study biology at school, and I'm going to learn first aid this summer.",
+  },
+  {
+    task: "Write about your dream job: a musician.",
+    model:
+      "My dream job is to be a musician. I've played the guitar since I was eight, and I practice every day. I'd like to write my own songs and play them in concerts. It isn't an easy job, because many musicians don't earn much money. But music makes me happy. I'm going to join a band at school and take more lessons.",
+  },
+  {
+    task: "Write about your dream job: a police officer.",
+    model:
+      "I would like to be a police officer. I want to keep people safe and help them when they have problems. Police officers do something different every day, so the job is never boring. But it can be dangerous. I'm going to keep fit and do sports, and I'll study law at college.",
+  },
+  {
+    task: "Write about your dream job: a photographer.",
+    model:
+      "When I grow up, I want to be a photographer. I love taking pictures of animals and nature. Photographers travel to beautiful places, and their photos appear in magazines and on websites. It's a creative job. I'm going to save money for a good camera, and I'll practice taking photos every weekend.",
+  },
+  {
+    task: "Write about your dream job: an astronaut.",
+    model:
+      "My dream job is to be an astronaut. I've always loved the stars, and I want to see the Earth from space. Astronauts do experiments and fix machines on the space station. They need to be very fit and very clever. I'm going to study hard at science and math, and I'll learn to fly a plane one day.",
+  },
+  {
+    task: "Write about your dream job: a farmer.",
+    model:
+      "I'd like to be a farmer. My grandparents have a farm, and I love working outside with the animals. Farmers grow the food that everyone eats, so it's an important job. They get up very early, even in winter. I'm going to study agriculture and learn how to use new machines on the farm.",
+  },
+  {
+    task: "Write about your dream job: a fashion designer.",
+    model:
+      "When I'm older, I want to be a fashion designer. I love drawing clothes and choosing colors. Designers make new styles every season and show them at fashion shows. You need a lot of ideas. I'm going to learn to sew this year, and I'll go to art school after high school.",
+  },
+  {
+    task: "Write about your dream job: a translator.",
+    model:
+      "My dream job is to be a translator. I like learning languages, and I already speak Chinese and English. Translators help people from different countries understand each other. They can work at home or travel for their job. I'm going to study Spanish next year and read lots of books in English.",
+  },
 ];
 
 const writingAboutYourDreamJob = judgedTopic({
