@@ -8,10 +8,13 @@ import { grammarTopics12b } from "./grammar-b.ts";
 import { lexicon12 } from "./lexicon.ts";
 import { readingTopics12 } from "./reading.ts";
 import { artAndItsCritics } from "./reading-art.ts";
+import { theStoryOfAnHour } from "./reading-hour.ts";
 import { questionsOfPhilosophy } from "./reading-philosophy.ts";
 import { powerAndCorruption } from "./reading-power.ts";
 import { riskAndResponsibility } from "./reading-risk.ts";
 import { literatureAcrossLanguages } from "./reading-translation.ts";
+import { researchTopics12 } from "./research.ts";
+import { standards12 } from "./standards.ts";
 import { wordStudyTopics12 } from "./word-study.ts";
 import { batchTopics12, vocabulary12 } from "./words.ts";
 import { writingTopics12 } from "./writing.ts";
@@ -30,8 +33,17 @@ export const grade12: Pack = {
     ...writingTopics12,
     ...judgedTopics12a,
     ...judgedTopics12b,
+    ...standards12,
+    ...researchTopics12,
   ],
-  reading: [powerAndCorruption, questionsOfPhilosophy, artAndItsCritics, literatureAcrossLanguages, riskAndResponsibility],
+  reading: [
+    powerAndCorruption,
+    questionsOfPhilosophy,
+    artAndItsCritics,
+    literatureAcrossLanguages,
+    riskAndResponsibility,
+    theStoryOfAnHour,
+  ],
   lexicon: lexicon12,
   courses: [courseGrade12],
   conversations: conversations12,

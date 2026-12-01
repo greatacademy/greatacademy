@@ -33,6 +33,7 @@ topic a-short-research-project-grade-6 answering-a-research-question
 topic a-story-and-its-film what-the-camera-does
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
 topic a-sustained-research-paper-grade-10 synthesizing-the-sources
+topic a-sustained-research-paper-grade-12 weighing-the-sources
 topic a-text-in-two-mediums naming-the-medium what-each-account-emphasizes
 topic a1-answering-all-about-me say
 topic a1-answering-clothes-and-shopping say
@@ -703,6 +704,7 @@ topic fce-writing-part-2 part-2
 topic fewer-or-less choosing-fewer-or-less count-or-mass-noun
 topic fiction-and-nonfiction choosing-a-text-for-a-purpose telling-the-kind-of-text
 topic figurative-or-literal literal-or-which-figure what-the-figure-means
+topic figures-of-speech-and-their-role naming-the-figure the-role-of-the-figure
 topic finding-answers-in-several-sources an-answer-that-needs-two-sources the-source-that-answers
 topic finding-facts-in-a-text answers-in-the-text story-or-facts
 topic finding-scholarly-sources telling-sources-apart the-source-for-the-need
@@ -970,6 +972,7 @@ topic how-a-speaker-builds-an-argument the-move-the-speaker-makes where-the-line
 topic how-a-theme-develops stating-the-theme where-the-theme-grows
 topic how-actions-move-the-plot if-they-had-acted-differently what-an-action-causes
 topic how-an-author-transforms-a-source naming-the-source what-the-author-changed
+topic how-an-ending-shapes-a-work naming-the-kind-of-ending what-the-ending-does
 topic how-an-idea-is-developed how-the-writer-develops-it the-detail-that-develops-it
 topic how-authors-support-points evidence-for-a-point the-point-evidence-supports
 topic how-chapters-build-a-story putting-chapters-in-order the-job-of-a-chapter
@@ -1404,6 +1407,7 @@ topic the-subjunctive-in-wishes-and-conditions real-or-unreal were-for-the-unrea
 topic the-verb-be choose do-not-leave-out short-forms
 topic theme evidence-for-a-theme theme-topic-or-plot
 topic theme-in-plot-and-character how-the-theme-grows
+topic themes-that-interact how-two-themes-interact where-the-themes-meet
 topic there-is-and-there-are ask choose fix
 topic third-conditional if-part result write
 topic third-person-s choose fix spell
@@ -1430,6 +1434,7 @@ topic transitions-between-ideas how-the-ideas-relate the-transition-that-fits
 topic tricky-verb-pairs choosing-the-past-form choosing-the-verb-of-a-pair
 topic turning-notes-into-sentences adding-nothing-to-a-note keeping-every-fact-of-a-note
 topic two-main-ideas choosing-the-main-ideas matching-details-to-main-ideas
+topic two-productions-of-a-play naming-the-element what-a-production-makes-of-the-text
 topic two-texts-on-one-topic a-point-both-make a-point-only-one-makes
 topic two-texts-same-or-different what-both-say
 topic understanding-satire the-target-of-the-satire the-tool-of-the-satirist
@@ -3189,6 +3194,8 @@ passage the-spelling-bee
 passage the-spider-who-owned-the-stories
 passage the-stars-of-the-crowd
 passage the-steam-engine
+passage the-story-of-an-hour-joy-that-kills
+passage the-story-of-an-hour-the-open-window
 passage the-strength-of-an-arch
 passage the-sugar-papers
 passage the-sugar-pill

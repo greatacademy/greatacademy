@@ -70,4 +70,9 @@ export const GRADE_12_CRITERIA: readonly CriterionDraft[] = [
     "g12-proposal-objection",
     "Does the proposal state the objection in the task fairly, answer it with reasons or numbers, and end by asking for a specific action?",
   ),
+  // A sustained research paper.
+  c(
+    "g12-research-weighs-sources",
+    "Does the paper assess the strengths and limitations of its sources, saying for at least two of them who made the source, when and for what purpose or audience, and does it give more weight to the stronger sources and less to the weaker rather than treating them all alike?",
+  ),
 ];

@@ -2117,4 +2117,9 @@ export const taughtTopics: readonly string[] = [
   "understatement-and-sarcasm",
   "hyphenation-conventions",
   "writing-about-american-literature",
+  "two-productions-of-a-play",
+  "how-an-ending-shapes-a-work",
+  "themes-that-interact",
+  "figures-of-speech-and-their-role",
+  "a-sustained-research-paper-grade-12",
 ];

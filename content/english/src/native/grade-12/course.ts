@@ -13,7 +13,7 @@ const writing = t("Writing", "写作");
 const unit = (
   title: Text,
   parts: { words: string[]; grammar: string[]; reading: string[]; writing: string[] },
-  readingUnit: string | undefined,
+  readingUnit: string | readonly string[] | undefined,
   conversation?: string,
 ): UnitDef => ({
   title,
@@ -23,7 +23,7 @@ const unit = (
     { title: reading, topics: parts.reading },
     { title: writing, topics: parts.writing },
   ].filter((m) => m.topics.length > 0),
-  ...(readingUnit === undefined ? {} : { reading: [readingUnit] }),
+  ...(readingUnit === undefined ? {} : { reading: typeof readingUnit === "string" ? [readingUnit] : [...readingUnit] }),
   ...(conversation === undefined ? {} : { conversation }),
 });
 
@@ -66,7 +66,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-art-criticism", "words-of-taste-and-beauty", "words-of-architecture"],
       grammar: ["illogical-comparisons"],
-      reading: ["evaluating-a-review"],
+      reading: ["evaluating-a-review", "two-productions-of-a-play"],
       writing: ["writing-a-review-of-a-work-of-art"],
     },
     "art-and-its-critics",
@@ -77,10 +77,10 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-translation-and-meaning", "words-of-world-literature"],
       grammar: ["clauses-and-phrases-of-concession"],
-      reading: ["comparing-translations"],
+      reading: ["comparing-translations", "themes-that-interact", "how-an-ending-shapes-a-work"],
       writing: ["writing-a-comparison-of-translations"],
     },
-    "literature-across-languages",
+    ["literature-across-languages", "the-story-of-an-hour"],
     "translators-choice",
   ),
   unit(
@@ -131,7 +131,7 @@ const units: readonly UnitDef[] = [
       ],
       grammar: ["stacks-of-nouns"],
       reading: [],
-      writing: [],
+      writing: ["a-sustained-research-paper-grade-12"],
     },
     undefined,
   ),
@@ -156,7 +156,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-rhetoric-and-oratory", "words-of-logic-and-error"],
       grammar: ["faulty-predication"],
-      reading: [],
+      reading: ["figures-of-speech-and-their-role"],
       writing: ["revising-for-clarity"],
     },
     undefined,
