@@ -2104,4 +2104,7 @@ export const taughtTopics: readonly string[] = [
   "connotation-and-denotation",
   "stories-of-the-bible-made-new",
   "a-research-project-grade-8",
+  "how-an-author-transforms-a-source",
+  "reading-a-whole-play",
+  "a-literary-analysis-of-a-whole-work",
 ];

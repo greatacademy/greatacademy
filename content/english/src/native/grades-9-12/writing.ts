@@ -176,7 +176,7 @@ export const writingTopics912: readonly TopicDef[] = [
       "Explaining how a printing press spread literacy—or how an urban heat island forms—demands clear order and neutral facts rather than taking a side. In this topic, you write a four- or five-paragraph explanatory essay that organizes source notes logically in an objective voice.",
       "无论是解释印刷术如何推动识字率上升，还是说明城市热岛如何形成，都需要清晰的顺序与客观事实，而不是站队表态。本主题带你根据资料笔记，以客观语气写出一篇条理分明的说明文。",
     ),
-    prerequisites: ["writing-an-informative-paragraph", "introductions-and-conclusions", "analyzing-historical-documents"],
+    prerequisites: ["writing-an-informative-paragraph", "introductions-and-conclusions"],
     encompasses: [
       { topic: "writing-an-informative-paragraph", weight: 0.4 },
       { topic: "introductions-and-conclusions", weight: 0.3 },

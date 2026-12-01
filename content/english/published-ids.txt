@@ -24,6 +24,7 @@ course english-pre-a1
 course english-toefl
 topic a-and-an choose do-not-leave-out
 topic a-basic-citation the-in-text-citation the-works-cited-entry
+topic a-literary-analysis-of-a-whole-work tracing-a-claim-through-the-whole
 topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
 topic a-research-project-grade-8 weighing-the-sources
 topic a-research-project-with-follow-up-questions answering-and-asking-further
@@ -965,6 +966,7 @@ topic how-a-sonnet-or-soliloquy-works finding-the-turn what-the-form-does
 topic how-a-speaker-builds-an-argument the-move-the-speaker-makes where-the-line-belongs
 topic how-a-theme-develops stating-the-theme where-the-theme-grows
 topic how-actions-move-the-plot if-they-had-acted-differently what-an-action-causes
+topic how-an-author-transforms-a-source naming-the-source what-the-author-changed
 topic how-an-idea-is-developed how-the-writer-develops-it the-detail-that-develops-it
 topic how-authors-support-points evidence-for-a-point the-point-evidence-supports
 topic how-chapters-build-a-story putting-chapters-in-order the-job-of-a-chapter
@@ -1228,6 +1230,7 @@ topic reading-a-research-paper the-parts-of-a-paper where-to-look
 topic reading-a-scene-of-shakespeare the-line-in-plain-english who-is-the-speech-for
 topic reading-a-table comparing-values finding-a-value
 topic reading-a-timeline how-long-apart which-came-first
+topic reading-a-whole-play what-this-part-does which-act
 topic reading-about-an-experiment parts-of-an-experiment-report the-conclusion-the-results-support
 topic reading-academic-arguments finding-the-move the-moves-of-an-article
 topic reading-an-investigative-report what-kind-of-evidence what-would-confirm-the-claim
@@ -3127,6 +3130,9 @@ passage the-rabbits-that-ate-a-continent
 passage the-race-i-did-not-win
 passage the-race-to-the-south-pole
 passage the-race-up-the-hill
+passage the-raven-a-tapping-at-the-door
+passage the-raven-nevermore
+passage the-raven-the-bird-speaks
 passage the-recital
 passage the-red-flower
 passage the-reporter-and-the-oil-company

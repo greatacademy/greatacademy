@@ -45,7 +45,7 @@ const units: readonly UnitDef[] = [
       words: ["words-of-modern-history"],
       grammar: [],
       reading: ["analyzing-historical-documents"],
-      writing: ["writing-an-explanatory-essay"],
+      writing: [],
     },
     "a-century-of-change",
     "oral-history-interview",

@@ -132,4 +132,26 @@ export const GRADE_9_CRITERIA: readonly CriterionDraft[] = [
       "Does the essay present a counterclaim fairly, with its best evidence, and then answer it with reasons or evidence before the conclusion?",
     quoteWhenMet: true,
   },
+  // A literary analysis of a whole work.
+  {
+    id: "g9-whole-work-claim",
+    version: "1",
+    question:
+      "Does the introduction state a claim about what the whole work given in the task shows or means, one that could be argued, rather than a summary of what happens in it?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g9-whole-work-development",
+    version: "1",
+    question:
+      "Does the essay follow its claim through the whole work, with body paragraphs on its beginning, its turning point and its end, each saying what that part shows about the claim rather than only retelling it?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g9-whole-work-quotes",
+    version: "1",
+    question:
+      "Does the essay quote the work's own words from the source in the task, word for word and in quotation marks, introduce each quotation and explain how it supports the claim, in at least three places?",
+    quoteWhenMet: true,
+  },
 ];

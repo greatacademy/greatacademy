@@ -9,11 +9,11 @@ const grammar = t("Grammar", "语法");
 const reading = t("Reading", "阅读");
 const writing = t("Writing", "写作");
 
-/** unit builds a unit of four modules on a theme, leaving out a module with no topics, a missing reading unit and a missing conversation. */
+/** unit builds a unit of four modules on a theme, with one reading unit or several, leaving out a module with no topics, a missing reading unit and a missing conversation. */
 const unit = (
   title: Text,
   parts: { words: string[]; grammar: string[]; reading: string[]; writing: string[] },
-  readingUnit: string | undefined,
+  readingUnit: string | readonly string[] | undefined,
   conversation?: string,
 ): UnitDef => ({
   title,
@@ -23,7 +23,7 @@ const unit = (
     { title: reading, topics: parts.reading },
     { title: writing, topics: parts.writing },
   ].filter((m) => m.topics.length > 0),
-  ...(readingUnit === undefined ? {} : { reading: [readingUnit] }),
+  ...(readingUnit === undefined ? {} : { reading: typeof readingUnit === "string" ? [readingUnit] : [...readingUnit] }),
   ...(conversation === undefined ? {} : { conversation }),
 });
 
@@ -36,7 +36,7 @@ const units: readonly UnitDef[] = [
       reading: ["characterization", "the-cumulative-impact-of-word-choice"],
       writing: ["an-analytical-thesis", "analysis-not-summary", "writing-a-literary-analysis-essay"],
     },
-    "the-writers-craft",
+    ["the-writers-craft", "the-raven"],
     "seminar-on-a-short-story",
   ),
   unit(
@@ -44,7 +44,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-epic-and-myth", "words-of-trials-and-quests", "words-of-honor-and-hospitality"],
       grammar: ["noun-adjective-and-adverb-clauses"],
-      reading: ["epic-conventions", "the-heros-journey"],
+      reading: ["epic-conventions", "the-heros-journey", "how-an-author-transforms-a-source"],
       writing: ["writing-an-epic-simile", "writing-a-heros-trial"],
     },
     "heroes-and-epics",
@@ -55,12 +55,19 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-the-theater", "words-of-love-and-feuds", "words-of-fate-and-fortune"],
       grammar: ["conditional-sentences", "the-literary-present"],
-      reading: ["dramatic-structure-and-dialogue", "paradox-and-oxymoron", "soliloquy-and-aside", "tragic-heroes-and-flaws"],
+      reading: [
+        "dramatic-structure-and-dialogue",
+        "paradox-and-oxymoron",
+        "soliloquy-and-aside",
+        "tragic-heroes-and-flaws",
+        "reading-a-whole-play",
+      ],
       writing: [
         "citing-lines-of-plays-and-poems",
         "introducing-and-explaining-evidence",
         "writing-a-scene",
         "writing-an-analysis-of-a-soliloquy",
+        "a-literary-analysis-of-a-whole-work",
       ],
     },
     "tragedy-on-the-stage",
@@ -94,7 +101,7 @@ const units: readonly UnitDef[] = [
       words: ["words-of-diet-and-health", "words-of-the-hospital", "words-of-the-body-and-brain"],
       grammar: ["possessives-before-gerunds", "brackets-in-quotations"],
       reading: ["weighing-health-claims"],
-      writing: ["writing-an-argument-with-sources"],
+      writing: ["writing-an-argument-with-sources", "writing-an-explanatory-essay"],
     },
     "food-health-and-the-body",
     "cafeteria-menu-hearing",

@@ -1,6 +1,7 @@
 import { emptyPack, type Pack } from "../../pack.ts";
 import { conversations9 } from "./conversations.ts";
 import { courseGrade9 } from "./course.ts";
+import { essayTopics9 } from "./essay.ts";
 import { grammarTopics9a } from "./grammar-a.ts";
 import { grammarTopics9b } from "./grammar-b.ts";
 import { grammarTopics9c } from "./grammar-c.ts";
@@ -12,7 +13,9 @@ import { comingOfAge } from "./reading-coming.ts";
 import { storiesFromManyCultures } from "./reading-cultures.ts";
 import { foodHealthAndTheBody } from "./reading-health.ts";
 import { heroesAndEpics } from "./reading-heroes.ts";
+import { theRaven } from "./reading-raven.ts";
 import { worldsOfTomorrow } from "./reading-tomorrow.ts";
+import { standards9 } from "./standards.ts";
 import { wordStudyTopics9 } from "./word-study.ts";
 import { batchTopics9, vocabulary9 } from "./words.ts";
 import { writingTopics9a } from "./writing-a.ts";
@@ -35,8 +38,10 @@ export const grade9: Pack = {
     ...writingTopics9b,
     ...judgedTopics9a,
     ...judgedTopics9b,
+    ...standards9,
+    ...essayTopics9,
   ],
-  reading: [heroesAndEpics, comingOfAge, worldsOfTomorrow, foodHealthAndTheBody, storiesFromManyCultures, artAndItsSubjects],
+  reading: [heroesAndEpics, comingOfAge, worldsOfTomorrow, foodHealthAndTheBody, storiesFromManyCultures, artAndItsSubjects, theRaven],
   lexicon: lexicon9,
   courses: [courseGrade9],
   conversations: conversations9,
