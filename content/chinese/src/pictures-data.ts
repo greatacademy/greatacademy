@@ -1662,6 +1662,19 @@ export const notDrawn: readonly string[] = [
   "景点",
   "相同",
   "东部",
+  "部门",
+  "看清",
+  "订单",
+  "线上",
+  "假日",
+  "全年",
+  "门票",
+  "地点",
+  "起点",
+  "晚点",
+  "正点",
+  "公里",
+  "对面",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
