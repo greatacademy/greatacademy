@@ -90,6 +90,58 @@ const emailBank: readonly WritingItem[] = [
     ["Describe the new topic.", "Explain why you want to change.", "Ask whether she agrees to the change."],
     "Dear Dr. Nakamura,\n\nI am writing about my research paper for your sociology course. Two weeks ago I told you that I planned to write about social media and friendship, but I would now like to change my topic.\n\nMy new topic is how young people in cities use public libraries. I would like to look at why some libraries attract many teenagers while others do not, and I hope to interview staff at two local libraries.\n\nThe main reason for the change is that I found very little research on my first topic that I could use, while there is a lot of useful material on libraries. I also volunteer at a library on weekends, so I am very interested in the subject and can easily speak to the staff.\n\nWould you agree to this change? I can send you a short plan by Friday.\n\nThank you,\nKevin Brown",
   ),
+  email(
+    "Your neighbor in the apartment next to yours often plays loud music late at night.",
+    "your neighbor, Mr. Patel",
+    ["Explain the problem politely.", "Describe how it is affecting you.", "Suggest a solution that would work for both of you."],
+    "Dear Mr. Patel,\n\nI hope you are well. I live in the apartment next to yours, number 6B, and I wanted to speak to you about something that has been bothering me recently. On several nights over the past two weeks, I have heard loud music from your apartment until after midnight.\n\nI am a student, and I have early classes most days, so I usually go to bed around eleven. When the music is playing, I find it very hard to fall asleep, and I have been feeling tired in class. I also have important exams next month.\n\nI completely understand that you want to enjoy your music. Perhaps you could turn the volume down after ten-thirty on weeknights, or use headphones late in the evening? On weekends I don't mind if it is a little later.\n\nThank you very much for understanding. Please feel free to knock on my door if you would like to talk about it.\n\nBest wishes,\nSophie Martin",
+  ),
+  email(
+    "You ordered a textbook online for your history course, but the wrong book arrived.",
+    "the online bookstore's customer service team",
+    [
+      "Explain what you ordered and what you received.",
+      "Explain why you need the correct book quickly.",
+      "Ask how the problem can be solved.",
+    ],
+    "Dear Customer Service Team,\n\nI am writing about my order number 48213, which I placed on March 3. I ordered the second edition of A History of the Modern World by Peter Collins, but the book that arrived yesterday is a cookbook called Easy Meals for Students.\n\nI need the correct textbook quickly because my history course has already started, and our first reading assignment is due next Tuesday. Without the book, I will fall behind, and the library's copies are all checked out.\n\nCould you please send me the correct book as soon as possible, preferably by express delivery? I would also like to know how to return the cookbook. If you are unable to send the correct book this week, I would prefer a full refund so that I can buy it from a local shop.\n\nThank you for your help.\n\nSincerely,\nOmar Haddad",
+  ),
+  email(
+    "You are organizing a farewell party for your classmate Lisa, who is moving to another country.",
+    "your classmates",
+    ["Explain the reason for the party.", "Give the time and place.", "Ask everyone to help in some way."],
+    "Hi everyone,\n\nAs many of you already know, Lisa is moving to Canada at the end of this month to join her family. She has been such a kind and helpful classmate, so I thought it would be lovely to have a farewell party for her before she leaves.\n\nThe party will be on Friday, April 18, from six to nine in the evening in the common room on the second floor of the student center. I have already booked the room. Please keep it a secret from Lisa, as we want it to be a surprise!\n\nIt would be great if everyone could help in some way. Could you bring some food or drinks to share? We also need a few people to come early to decorate the room, and I would like to make a card that everyone can sign. Please reply and let me know how you can help.\n\nThanks so much,\nJenny",
+  ),
+  email(
+    "You have been offered a place in a summer internship, but you would like to start a week later than planned.",
+    "the internship coordinator, Ms. Rivera",
+    ["Thank her for the offer.", "Explain why you need to start later.", "Ask whether a later start date is possible."],
+    "Dear Ms. Rivera,\n\nThank you very much for offering me a place in your summer internship program. I am delighted to accept and very excited to join your marketing team.\n\nI am writing to ask about the start date. The program begins on June 2, but my final exam at the university has just been moved to June 5. Since this exam counts for a large part of my grade, I cannot miss it, and I would not be able to travel to your office until the weekend after.\n\nWould it be possible for me to start on June 9 instead? I would be happy to read any materials or complete any training online before I arrive, so that I can catch up quickly. If a later start is not possible, please let me know and I will try to find another solution.\n\nThank you for your understanding.\n\nKind regards,\nNoah Bennett",
+  ),
+  email(
+    "The university gym has reduced its opening hours, and many students are unhappy about it.",
+    "the director of the sports center",
+    ["Describe the change and its effect on students.", "Explain why the old hours were important.", "Suggest a solution."],
+    "Dear Director,\n\nI am writing on behalf of several students about the recent change to the gym's opening hours. Since the beginning of this month, the gym has opened at nine in the morning and closed at seven in the evening, instead of opening from six until ten.\n\nThis change has made it very difficult for many students to exercise. Most of us have classes from nine until five, and many also work part-time in the evenings. Early mornings and late evenings were the only times we could use the gym, and now it is either closed or very crowded.\n\nThe old hours were important because regular exercise helps students manage stress and stay healthy, especially during exam periods. If the change was made to save money, perhaps the gym could open early and late on weekdays but close during quieter hours in the middle of the day.\n\nThank you for considering our request.\n\nSincerely,\nGrace Liu",
+  ),
+  email(
+    "Your study group meets every week, but one member, Tom, has missed the last three meetings.",
+    "Tom",
+    ["Tell him that the group has missed him.", "Explain what the group has done recently.", "Ask whether he is still able to take part."],
+    "Hi Tom,\n\nI hope everything is okay with you. We have missed you at our last three study group meetings, and I wanted to check in and see how you are.\n\nIn the past few weeks, we have finished reviewing chapters five to seven, and last Thursday we made a set of practice questions for the midterm. I have attached a copy so that you can look through them. We also decided to meet twice a week, on Tuesdays and Thursdays, until the exam.\n\nCould you let us know whether you are still able to take part? If your schedule has changed, we could try to find a time that suits everyone better. If you are busy with other things right now, that's completely fine too, but we would love to have you back because your explanations always help us.\n\nTake care,\nPriya",
+  ),
+  email(
+    "You recently visited a museum on a class trip and left your jacket there by mistake.",
+    "the museum's lost property office",
+    ["Describe the jacket.", "Explain when and where you think you left it.", "Ask how you can get it back."],
+    "Dear Lost Property Office,\n\nI visited your museum with my university class last Wednesday, October 12, and I think I left my jacket there by mistake. I would be very grateful if you could check whether it has been found.\n\nThe jacket is dark green with a hood, and it has a small badge of a mountain on the left sleeve. In the inside pocket, there should be a blue notebook with my name, Lucas Moreau, written on the cover.\n\nI believe I left it in the cloakroom near the main entrance, or possibly on a bench in the dinosaur gallery, where we sat for about twenty minutes while our guide was speaking.\n\nIf you have found it, could you let me know how I can collect it? I live about an hour from the museum, so if it is possible to send it by post, I would be happy to pay the cost.\n\nThank you for your help.\n\nBest regards,\nLucas Moreau",
+  ),
+  email(
+    "You want to start a book club for international students at your university.",
+    "the student activities office",
+    ["Describe your idea.", "Explain why it would be useful for international students.", "Ask what help the office can offer."],
+    "Dear Student Activities Office,\n\nI am an international student in my second year, and I would like to start a book club for international students. My idea is that members would read one short novel or collection of stories in English each month and then meet to discuss it over coffee.\n\nI believe the club would be very useful. Many international students want to improve their English but feel shy about speaking in class. A relaxed book club would give them a chance to practice reading and conversation in a friendly setting. It would also help students make friends from other countries, which can be difficult in the first year.\n\nCould you tell me what help the office can offer? In particular, I would like to know whether we could book a room once a month and whether there is any money available to buy copies of the books. I would also be grateful for help advertising the club.\n\nThank you for your time.\n\nSincerely,\nYuki Tanaka",
+  ),
 ];
 
 /** discussion builds the source of an academic discussion from the professor's post and two classmates' posts. */
@@ -185,6 +237,62 @@ const discussionBank: readonly WritingItem[] = [
     "Aiden: We should spend the money on Earth. Millions of people do not have enough food or clean water, and these problems are more urgent than exploring other planets.",
     "Julia: Space exploration is worth it. It inspires young people to study science, and some day we may need to live on other planets.",
     "I think governments should continue to fund space exploration, because it helps solve problems on Earth too. Aiden is right that hunger and clean water are urgent, but space budgets are actually quite small compared with what governments spend on health or defense, so stopping them would not solve these problems. More importantly, many technologies developed for space are now used in daily life. Satellites help farmers to plan when to water their crops and warn people about storms, and systems that clean water for astronauts have been used in areas without safe drinking water. I would add to Julia's point that space research is a long-term investment. We cannot know today which discoveries will be useful tomorrow, so cutting this funding could cost us more in the future.",
+  ),
+  discussion(
+    "linguistics",
+    "Professor Silva: Machine translation tools have become very accurate in the last few years. Some people say that, because of these tools, learning a foreign language is becoming less important. Do you agree that learning a foreign language is less important today? Why or why not?",
+    "Emma: I agree. If an app can translate a menu, an email or even a conversation instantly, most people don't need to spend years learning another language.",
+    "Kenji: I disagree. Translation apps are useful for simple things, but they cannot help you understand jokes, emotions or culture. Real communication needs real language skills.",
+    "I side with Kenji, although I accept Emma's point that translation apps are now good enough for everyday tasks like reading a menu. The problem is that the most important conversations are rarely simple. When my family moved abroad, my mother used an app to talk to my teachers, and the translations were accurate, but she still felt like an outsider because she couldn't join in the small talk and laughter before meetings. Learning a language is not only about exchanging information; it is about building relationships and showing respect. In addition, learning a language changes the way you think, because you discover ideas that do not exist in your own language. For these reasons, I believe language learning is as important as ever, even if technology can help us along the way.",
+  ),
+  discussion(
+    "economics",
+    "Professor Brooks: Some cities have experimented with a four-day working week, in which employees work fewer hours for the same pay. Supporters say workers become happier and more productive, while critics worry about the cost to businesses. Do you think a four-day working week is a good idea? Why or why not?",
+    "Lily: I think it's a great idea. People who have more rest work harder when they are at work, so companies don't really lose anything.",
+    "Omar: It might work in offices, but what about hospitals, shops or factories? Those places need people every day, so a four-day week would just mean hiring more staff and spending more money.",
+    "I think the four-day week is a good idea, but Omar is right that it cannot work in the same way everywhere. In offices, the evidence seems to support Lily: several trials have found that employees finish the same amount of work in four days because they waste less time in long meetings and are less tired. However, in a hospital or a supermarket, someone must be there every day. In these places, the solution could be flexible scheduling, where each worker has a different day off, rather than closing for a day. This would cost more in some cases, but companies might save money in other ways, such as lower staff turnover and fewer sick days. So, rather than one rule for everyone, each industry should adapt the idea to its own needs.",
+  ),
+  discussion(
+    "urban studies",
+    "Professor Novak: In many large cities, housing prices have risen so high that young people cannot afford to live there. Some people believe the government should build more public housing, while others think it should let private companies solve the problem. What do you think is the best way to make housing more affordable? Why?",
+    "Sara: The government must build public housing. Private companies only build expensive apartments because that's where the profit is.",
+    "Jake: I think the government should make it easier for private companies to build, for example by changing rules about building height. More supply would bring prices down for everyone.",
+    "I believe both approaches are needed, but I lean toward Jake's view that the most important step is to increase the total supply of housing. Sara is right that private builders often focus on luxury apartments, but that happens partly because strict rules make building so slow and expensive that only high-priced projects are profitable. If cities allowed taller buildings near train stations, many more homes could be built, and prices would rise more slowly. At the same time, I think the government should require that a share of every new building be affordable for people on lower incomes. In my hometown, a rule like this created hundreds of affordable apartments without the city having to pay for all of them. Combining more supply with some protection seems to be the most realistic solution.",
+  ),
+  discussion(
+    "psychology",
+    "Professor Grey: Some people prefer to work on projects alone, while others prefer to work in teams. Which do you think leads to better results for university students: working alone or working in groups? Why?",
+    "Mia: Groups are better. When people share ideas, they come up with solutions that no one would think of alone.",
+    "Daniel: I prefer working alone. In groups, there is always someone who doesn't do their share, and the others have to do extra work.",
+    "In my view, group work leads to better results, but only if it is organized well. Daniel describes a real problem: I have also been in groups where one member did almost nothing. However, this is a problem of organization, not of teamwork itself. When each member has a clear role and the group agrees on deadlines, people are much more likely to contribute. I agree with Mia that the main advantage is the mix of ideas. Last semester, my group project on water use in our city was much stronger because one member knew statistics, another was good at interviews, and I was able to write the report. None of us could have produced such a complete project alone. Learning to work in teams is also an important skill for future jobs.",
+  ),
+  discussion(
+    "environmental policy",
+    "Professor Hall: Plastic waste is a growing problem around the world. Some governments have banned single-use plastic items such as straws and bags. Others prefer to focus on improving recycling. Which approach do you think is more effective? Why?",
+    "Chloe: Banning plastic items is the only way. Recycling sounds good, but most plastic is never actually recycled.",
+    "Ben: Bans can be inconvenient and sometimes the alternatives, like paper bags, have their own environmental costs. Better recycling would let us keep useful products while reducing waste.",
+    "I agree with Chloe that bans are more effective, at least for items we can easily live without. Ben makes a fair point that alternatives such as paper bags also have environmental costs, but this is a reason to encourage reusable bags, not to keep plastic ones. The main weakness of relying on recycling is that much plastic cannot be recycled economically, and a lot of it is sent abroad or ends up in landfill. In contrast, when my country introduced a charge on plastic bags, their use dropped by more than eighty percent within a year. That shows how quickly behavior can change. Recycling is still important for things like bottles, but bans on unnecessary single-use items deal with the problem at its source.",
+  ),
+  discussion(
+    "sports science",
+    "Professor Ward: Many schools have reduced the time spent on physical education to give more time to academic subjects. Some people argue that this is necessary to improve test results, while others believe physical education is just as important. What is your opinion? Why?",
+    "Ella: Physical education is essential. Students need exercise to stay healthy, and many don't get any outside school.",
+    "Max: I think academic subjects should come first. Students can exercise in their free time, but they can only learn math and science properly at school.",
+    "I agree with Ella that physical education should not be cut. Max assumes that students will exercise in their free time, but many do not. In my city, a lot of students spend their evenings doing homework or using screens, and some live in areas without safe parks. For them, PE lessons may be the only regular exercise they get. I would also argue that cutting PE does not necessarily improve test results. Research suggests that physical activity improves concentration and memory, so students who exercise may actually learn more in their other classes. At my high school, the days we had PE in the morning were the days I found it easiest to focus in math. Therefore, keeping PE is good for both health and learning.",
+  ),
+  discussion(
+    "art history",
+    "Professor Clark: Some museums display objects that were taken from other countries many years ago, often during wars or colonial rule. Many people now argue that these objects should be returned to their countries of origin. Do you think museums should return such objects? Why or why not?",
+    "Nina: Yes. These objects belong to the culture that made them, and keeping them is like continuing an old injustice.",
+    "Paul: I see the argument, but large museums can protect objects well and let millions of visitors from around the world see them. Some countries may not have the resources to care for them.",
+    "I agree with Nina that museums should generally return these objects, especially when there is clear evidence that they were taken by force. Paul's concern about protection was more convincing in the past, but today many countries have excellent museums of their own. For example, several African countries have recently built modern museums designed to receive returned objects. I also think the meaning of an object changes depending on where it is seen. A sacred statue displayed in a foreign capital is just an interesting item for tourists, but in its home country it can help people reconnect with their history. That said, museums could cooperate through loans and shared exhibitions, so that visitors around the world can still learn from these treasures.",
+  ),
+  discussion(
+    "computer science",
+    "Professor Young: Many apps and websites collect large amounts of personal data about their users, which they use for advertising. Some people think governments should strictly limit this, while others believe users should simply decide for themselves whether to use these services. What is your view? Why?",
+    "Ivy: Governments must set strict limits. Most people don't read privacy policies, and they have no idea how much data is collected.",
+    "Sam: People are adults and can make their own choices. If you don't like how a company uses your data, you can stop using its service.",
+    "I support Ivy's position that governments should set limits. Sam's argument would make sense if users truly had a free choice, but in reality, many services are almost impossible to avoid. Students, for example, often must use certain apps for their classes, and it is hard to keep in touch with friends without social media. Furthermore, privacy policies are so long and complicated that hardly anyone reads them, so agreeing to them is not a real decision. When the European Union introduced stricter data rules, companies had to explain more clearly what they collected and allow users to refuse tracking. These kinds of rules protect people without banning the services. Therefore, I believe some government regulation is necessary to protect users' privacy.",
   ),
 ];
 
