@@ -20,7 +20,7 @@ import { allPictureWords, picture } from "../phonics/pictures.ts";
 import { phonemesOf, pictureWordsWithSounds } from "../phonics/sounds.ts";
 
 /** VOWEL tells the sound that begins the rest of a word after its first sounds: a vowel. */
-const VOWEL = /[æɛɪɑʌeaoiu]/u;
+export const VOWEL = /[æɛɪɑʌeaoiu]/u;
 
 /** merged is several sounds said as one part, such as "at" for /æ/ and /t/. */
 const merged = (sounds: readonly Phoneme[]): Phoneme => ({
@@ -29,7 +29,7 @@ const merged = (sounds: readonly Phoneme[]): Phoneme => ({
 });
 
 /** Split is a word cut into its sounds before the vowel and the rest from the vowel on, its rime. */
-interface Split {
+export interface Split {
   readonly word: string;
   readonly sounds: readonly Phoneme[];
   readonly onset: Phoneme;
@@ -56,7 +56,7 @@ wheel leaf rain snail nail train boat goat coat soap`.split(/\s+/u),
 );
 
 /** words are the picture words split, those a child names at once and that start with a consonant, in a fixed order. */
-const words: readonly Split[] = [...pictureWordsWithSounds]
+export const words: readonly Split[] = [...pictureWordsWithSounds]
   .filter((w) => NAMED.has(w))
   .sort()
   .flatMap((w) => {
@@ -81,10 +81,10 @@ const last = (s: Split) => s.sounds.at(-1)?.ipa ?? "";
 const vowel = (s: Split) => s.rime.ipa.slice(0, 1);
 
 /** Wrong is a wrong picture with the feedback on choosing it. */
-type Wrong = readonly [word: string, feedback: Text];
+export type Wrong = readonly [word: string, feedback: Text];
 
 /** PictureItem is a picture question: what it plays, the right picture and two wrong ones. */
-interface PictureItem {
+export interface PictureItem {
   readonly listen: readonly string[];
   readonly right: string;
   readonly wrong: readonly [Wrong, Wrong];
@@ -92,7 +92,7 @@ interface PictureItem {
 }
 
 /** pictureChoice builds a problem that plays recordings and asks for one of three pictures. */
-function pictureChoice(rng: Rng, prompt: Text, item: PictureItem): Problem {
+export function pictureChoice(rng: Rng, prompt: Text, item: PictureItem): Problem {
   const options = rng.shuffle([item.right, ...item.wrong.map(([w]) => w)]);
   const figures: Figure[] = options.map(picture);
   const right = options.indexOf(item.right);
@@ -110,7 +110,7 @@ function pictureChoice(rng: Rng, prompt: Text, item: PictureItem): Problem {
 }
 
 /** TypedItem is a short answer the child types after hearing a word or its parts. */
-interface TypedItem {
+export interface TypedItem {
   readonly listen: readonly string[];
   readonly figure?: Figure;
   readonly accepted: readonly string[];
@@ -120,7 +120,7 @@ interface TypedItem {
 }
 
 /** typed builds a problem that plays recordings and takes a letter, a word or a number typed. */
-function typed(prompt: Text, item: TypedItem): Problem {
+export function typed(prompt: Text, item: TypedItem): Problem {
   return {
     prompt,
     listen: item.listen,
@@ -135,19 +135,19 @@ function typed(prompt: Text, item: TypedItem): Problem {
 }
 
 /** cycle makes a generator that takes the items in turn by seed. */
-const cycle =
+export const cycle =
   <T>(items: readonly T[], make: (rng: Rng, item: T) => Problem): Generator =>
   (rng: Rng) =>
     make(rng, rng.cycle(items)!);
 
 /** atLeast fails loudly when a list of items is too short to teach from. */
-function atLeast<T>(items: readonly T[], n: number, what: string): readonly T[] {
+export function atLeast<T>(items: readonly T[], n: number, what: string): readonly T[] {
   if (items.length < n) throw new Error(`${what} has ${items.length} items, needs ${n}`);
   return items;
 }
 
 /** pick is the first word of a list that passes a test and is not among those already taken. */
-const pick = (list: readonly Split[], taken: readonly string[], test: (s: Split) => boolean) =>
+export const pick = (list: readonly Split[], taken: readonly string[], test: (s: Split) => boolean) =>
   list.find((s) => !taken.includes(s.word) && test(s));
 
 // Rhymes.

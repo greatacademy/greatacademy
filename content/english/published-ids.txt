@@ -523,6 +523,7 @@ topic beginning-middle-and-end how-the-problem-is-solved which-part-is-it
 topic between-among-in-and-into choosing-between-or-among choosing-in-or-into
 topic biography-or-autobiography telling-which-life-story-it-is what-each-life-story-can-tell
 topic blended-and-shortened-words the-full-word-of-a-short-one the-two-words-of-a-blend
+topic blending-and-segmenting-sounds blend-and-write blend-the-sounds count-the-sounds
 topic brackets-in-quotations using-brackets-correctly why-the-brackets-are-there
 topic building-suspense how-the-writer-builds-it the-sentence-that-builds-suspense
 topic can-for-ability choose write
@@ -1039,6 +1040,7 @@ topic listing-sources sources-in-alphabetical-order what-a-source-entry-needs
 topic literal-and-nonliteral-phrases literal-or-not what-the-phrase-means
 topic loaded-language finding-the-neutral-word neutral-or-loaded
 topic logical-fallacies naming-the-fallacy repairing-the-argument
+topic long-or-short-vowel long-or-short the-same-vowel-sound
 topic main-idea choosing-a-title main-idea-of-a-paragraph
 topic making-contractions two-words-into-one what-the-contraction-means
 topic making-inferences finding-evidence inferring-from-clues
@@ -1209,9 +1211,12 @@ topic reading-rules-and-instructions applying-a-rule-and-its-exception must-may-
 topic reading-short-vowel-words choosing-the-picture-for-a-word choosing-the-word-for-a-picture
 topic reading-sight-words choosing-the-sight-word-for-a-sentence choosing-the-spelling-of-a-sight-word
 topic reading-speculative-fiction the-kind-of-speculative-story what-the-imagined-world-says
+topic reading-two-syllable-words break-the-word join-the-parts
 topic reading-words-with-blends choosing-the-picture-for-a-blend-word choosing-the-word-with-a-blend
 topic reading-words-with-digraphs choosing-the-picture-for-a-digraph-word choosing-the-word-with-a-digraph
+topic reading-words-with-endings find-the-base-word the-ending-that-fits
 topic reading-words-with-silent-e choosing-the-picture-for-a-silent-e-word choosing-the-word-with-a-silent-e
+topic reading-words-with-suffixes the-word-for-a-meaning what-the-word-means
 topic reading-words-with-vowel-teams choosing-the-picture-for-a-vowel-team-word choosing-the-word-with-a-vowel-team
 topic reading-workplace-documents what-a-document-asks-of-you what-you-must-do
 topic reasoning conclusions-that-fit connecting-evidence-to-claim
@@ -1268,6 +1273,7 @@ topic simple-compound-and-complex-sentences compound-complex-sentences naming-th
 topic simple-verb-tenses choosing-tense irregular-past
 topic skimming-and-scanning scanning-for-a-fact skimming-for-the-topic
 topic so-and-such so-or-such-a such that
+topic soft-c-and-g soft-c soft-g
 topic soliloquy-and-aside soliloquy-aside-or-monologue what-the-private-speech-reveals
 topic some-and-any change choose type
 topic some-of-whom-and-whose a-quantity-and-a-relative-pronoun whose-for-people-and-things
@@ -1286,6 +1292,7 @@ topic spelling-silent-letters finding-silent-letters spelling-words-with-silent-
 topic spelling-tion-and-sion choosing-tion-or-sion typing-tion-and-sion-nouns
 topic spelling-words-with-blends spelling-the-whole-blend-word the-missing-blend
 topic spelling-words-with-digraphs spelling-the-whole-digraph-word the-missing-digraph
+topic spelling-words-with-endings double-the-last-letter drop-e-and-change-y
 topic spelling-words-with-prefixes double-letters-at-the-seam keeping-the-base-word prefixes-that-take-a-hyphen
 topic spelling-words-with-silent-e spelling-the-whole-silent-e-word the-missing-long-vowel
 topic spelling-words-with-suffixes changing-y-to-i dropping-or-keeping-e keeping-e-after-c-and-g

@@ -54,6 +54,13 @@ export const taughtTopics: readonly string[] = [
   "saying-words-with-silent-e",
   "saying-words-with-vowel-teams",
   "saying-decodable-sentences",
+  "blending-and-segmenting-sounds",
+  "long-or-short-vowel",
+  "reading-words-with-endings",
+  "spelling-words-with-endings",
+  "soft-c-and-g",
+  "reading-two-syllable-words",
+  "reading-words-with-suffixes",
   // Grade 1
   "starting-a-sentence-with-a-capital",
   "capitals-for-names",
