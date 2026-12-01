@@ -102,6 +102,63 @@ const mythBank: readonly WritingItem[] = [
     model:
       'Sisyphus, king of Corinth, was the cleverest man alive, and he used his cleverness to cheat everyone around him, even the gods. When Death came to take him to the underworld, Sisyphus asked to see how his chains worked, then snapped them shut around Death himself. For days, no one on earth could die, until the angry gods freed Death and sent Sisyphus below.\n\nEven then, he tricked the queen of the underworld into letting him return to the living, and he lived on until he was very old. When he finally came down to stay, the gods were waiting. They gave him a huge boulder and a steep hill. "Roll it to the top," they said, "and you will be free." Each time Sisyphus pushed it almost to the peak, the stone slipped and thundered back to the bottom. He is pushing it still, a lesson that cleverness used to cheat others leads only to endless trouble for oneself.',
   },
+
+  {
+    task: "Retell the myth of Icarus in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Daedalus and his son Icarus are prisoners on the island of Crete. Daedalus makes wings of feathers and wax. He warns Icarus not to fly too close to the sun or too close to the sea. Icarus enjoys flying and climbs higher and higher. The sun melts the wax, and he falls into the sea. Daedalus mourns his son. The lesson is to listen to wise advice and not to be overconfident.",
+    model:
+      'Daedalus was the cleverest inventor in Greece, but King Minos had locked him and his young son, Icarus, in a tower on the island of Crete. Day after day, Daedalus watched the seabirds and gathered their feathers. At last he bound the feathers together with wax and made two pairs of wings.\n\nBefore they leapt from the tower, he took his son by the shoulders. "Fly in the middle path," he warned. "If you fly too low, the sea spray will soak your wings. If you fly too high, the sun will melt the wax." At first Icarus followed his father carefully. But the wind under his wings was thrilling, and he laughed and soared higher and higher, until the sun blazed on his back.\n\nDrop by drop, the wax softened. Feathers drifted away, and suddenly Icarus was beating his arms against empty air. He fell into the sea far below. Daedalus circled above the waves, calling his son\'s name, but only feathers floated on the water. He flew on alone, knowing that his son had died because he would not listen.',
+  },
+  {
+    task: "Retell the myth of Pandora's box in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Zeus wants to punish humans. He creates Pandora and gives her a sealed jar or box, telling her never to open it. Pandora is very curious. She opens it, and all the troubles of the world fly out: sickness, sorrow, greed. She closes it just in time to keep hope inside. The lesson is that curiosity can bring trouble, but hope remains.",
+    model:
+      'Long ago, Zeus, king of the gods, was angry with humans, who had received the gift of fire against his will. He decided to punish them in a clever way. He had the gods create a woman named Pandora, and he gave her a beautiful sealed box. "Never open it," he told her.\n\nPandora lived happily on earth, but she could not stop thinking about the box. What could be inside something so lovely? Every day her curiosity grew stronger, until one afternoon she lifted the lid just a little. At once, dark shapes rushed out: sickness, sorrow, greed, jealousy and every other trouble that has troubled people ever since. They scattered across the world before she could stop them.\n\nTrembling, Pandora slammed the lid down. Inside, one small thing remained: hope. Although the world was now full of pain, people still had hope to help them bear it. The story warns that curiosity can bring great trouble, but it also teaches that hope survives even the darkest times.',
+  },
+  {
+    task: "Retell the Chinese myth of Hou Yi shooting the suns in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Long ago, ten suns rise in the sky at once. Crops die and rivers dry up. The archer Hou Yi is asked to help. He shoots down nine suns with his arrows. He leaves one sun so that the earth stays warm and bright. The people are saved. The lesson is that courage and skill can save others, but balance is needed.",
+    model:
+      'Long ago, the sky held not one sun but ten. They were the sons of the god of the east, and each morning one of them was supposed to cross the sky. But one day, all ten rose at once. The heat was terrible. Crops withered in the fields, rivers dried into cracked mud, and people and animals lay dying in the shade.\n\nThe emperor called for Hou Yi, the greatest archer in the land. Hou Yi climbed the highest mountain, drew his red bow and took aim. With his first arrow, one sun burst into fire and fell to earth as a golden crow. Again and again he shot, until nine suns had fallen.\n\nAs he reached for his tenth arrow, the people cried out. "Stop! Without any sun, the world will freeze in darkness." Hou Yi lowered his bow. The last sun, frightened, rose and set as it was meant to, giving light and warmth without burning. The land turned green again, and people remembered that Hou Yi\'s courage had saved them, and that his wisdom had known when to stop.',
+  },
+  {
+    task: "Retell the myth of Arachne in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Arachne is a young woman who weaves beautifully. She boasts that she weaves better than the goddess Athena. Athena challenges her to a contest. Arachne's weaving is perfect but mocks the gods. Athena is angry and turns her into a spider. The lesson is not to be too proud or to insult the gods.",
+    model:
+      'In a small town in Greece lived a young woman named Arachne, whose weaving was so fine that people traveled for days to watch her work. Her cloth seemed alive, and her fame grew. But so did her pride. "I am a better weaver than Athena herself," she boasted. "Let the goddess come and prove otherwise."\n\nAthena heard. Disguised as an old woman, she warned Arachne to ask the goddess\'s forgiveness, but Arachne only laughed. So Athena threw off her disguise, and the contest began. Athena wove the gods in their glory. Arachne wove pictures of the gods behaving badly, tricking and hurting humans. Her work was flawless, but it was an insult.\n\nFurious, Athena tore the cloth apart. Then she touched Arachne with her staff, and the girl began to shrink. Her body grew small and round, and her fingers became long, thin legs. Arachne had become a spider, doomed to weave forever. The myth warns that even great talent does not excuse arrogance.',
+  },
+  {
+    task: "Retell the myth of Echo in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Echo is a nymph who talks too much. She distracts the goddess Hera with her chatter. Hera punishes her: Echo can only repeat the last words others say. Echo falls in love with Narcissus but cannot tell him. He rejects her. She fades away until only her voice remains. The lesson is about the cost of words used wrongly and of unreturned love.",
+    model:
+      'Echo was a mountain nymph who loved to talk. She chattered from morning until night, and her stories were so entertaining that even the goddess Hera would stop to listen. But Echo used her talk to distract Hera while Zeus slipped away, and when Hera discovered the trick, her anger was terrible. "You will never again speak your own words," she said. "You will only repeat the last words that others say."\n\nNot long after, Echo saw the handsome young hunter Narcissus and fell in love. She followed him through the woods, longing to speak to him, but she could not begin. At last he called out, "Is anyone here?" and she answered, "Here!" When she ran to embrace him, he pushed her away in disgust.\n\nHeartbroken, Echo hid in lonely caves. She grew thinner and thinner until her body faded away entirely, and only her voice remained. To this day, when you shout in the mountains, Echo repeats your last words, a reminder of how words can be lost and how painful unreturned love can be.',
+  },
+  {
+    task: "Retell the Chinese myth of Yu the Great taming the flood in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "A great flood covers China for years. Yu's father tries to block the water with dams and fails. Yu studies the land. He digs channels to lead the water to the sea. He works for thirteen years and passes his own home three times without going in. The flood is tamed. The lesson is that wisdom and dedication solve great problems.",
+    model:
+      "Long ago, a terrible flood covered the land of China. Rivers burst their banks, villages disappeared under water, and people fled to the hills. The emperor ordered Gun, a skilled official, to stop the flood. Gun built walls and dams to block the water, but every time the water rose higher, it broke through. After nine years of failure, Gun was punished, and the task passed to his son, Yu.\n\nYu did not repeat his father's mistake. He walked the land for months, studying how the rivers flowed and where the mountains stood. Instead of blocking the water, he decided to guide it. With thousands of workers, he dug channels and deepened riverbeds, leading the floodwaters away to the sea.\n\nThe work took thirteen years. Three times Yu passed the door of his own home, and three times he did not go inside, because there was still work to do. At last the waters drained away, and farmers returned to their fields. Yu became a hero and later an emperor, remembered for showing that wisdom and dedication can overcome even the greatest disaster.",
+  },
+  {
+    task: "Retell the Norse myth of Thor's lost hammer in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "The giant Thrym steals Thor's hammer. He will return it only if the goddess Freya marries him. Freya refuses. Loki suggests Thor dress as the bride. At the wedding feast, Thor eats and drinks hugely, and Loki makes excuses. When the hammer is placed in the bride's lap, Thor seizes it and defeats the giants. The lesson is that cleverness can win where strength alone cannot.",
+    model:
+      'One morning, Thor, the god of thunder, awoke to find his mighty hammer gone. The trickster Loki soon discovered the thief: the giant Thrym had buried it deep underground. Thrym would return it on one condition. "Bring me the goddess Freya as my bride," he said. When Loki told Freya, she was so angry that her necklace snapped. She would never marry a giant.\n\nThen Loki had an idea. Thor himself would dress as the bride. Grumbling, Thor put on a long dress and a veil, and Loki came along disguised as his maid. At the wedding feast, the "bride" ate an entire ox and eight salmon. Thrym stared, but Loki whispered that Freya had been too excited to eat for eight days.\n\nFinally, Thrym ordered the hammer to be placed in the bride\'s lap to bless the marriage. The moment Thor felt its handle, he tore off his veil, seized the hammer and struck down the giants. Thor had his hammer back, won not by strength alone but by a clever, if embarrassing, trick.',
+  },
+  {
+    task: "Retell the myth of the tortoise and the eagle from West Africa in two or three paragraphs. Keep its conflict and its lesson.",
+    source:
+      "Tortoise wants to attend a feast in the sky. The birds each lend him a feather. He calls himself All of You and takes the best food. The birds take back their feathers, and he must jump. He lands on rocks, and his shell cracks. The lesson is that greed and trickery lead to a fall.",
+    model:
+      'Long ago, the birds were invited to a great feast in the sky. Tortoise, who could not fly, longed to go. He flattered the birds until each one agreed to lend him a feather, and soon he had a fine pair of patched wings. Before they set off, Tortoise announced, "At feasts, guests take new names. Mine will be All of You."\n\nWhen they arrived, the sky people brought out the dishes and said, "This food is for all of you." Tortoise stepped forward. "That is my name," he said, "so it must be for me." He ate the best of everything while the hungry birds received only scraps. Furious, each bird took back its feather, leaving Tortoise stranded in the sky.\n\nTortoise begged Parrot to tell his wife to lay soft things on the ground so he could jump safely. But Parrot told her to bring out hard pots and stones. Tortoise jumped and landed with a crash, and his smooth shell broke into pieces. His wife glued them together, which is why a tortoise\'s shell is still cracked today, a reminder that greed and trickery end in a fall.',
+  },
 ];
 
 /** poemBank asks for a paragraph on what a short poem makes the reader feel, and how. */
@@ -189,6 +246,63 @@ const poemBank: readonly WritingItem[] = [
       "Market Morning\n\nMangoes stacked like little suns, / a radio crackling old songs, / the fish man singing prices, / and my grandmother haggling, / laughing, winning every time.",
     model:
       '"Market Morning" makes the reader feel the warm, lively energy of a busy market. The simile "Mangoes stacked like little suns" gives the scene bright color and heat right away. The poem then appeals to hearing, with "a radio crackling old songs" and "the fish man singing prices," so the market seems full of music. The lines are a long list without a full stop until the end, which makes the poem feel crowded and joyful, like the market itself. The final image of the grandmother "haggling, / laughing, winning every time" adds affection and humor, leaving the reader with a cheerful, exuberant picture of the morning.',
+  },
+
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "First Snow\n\nAll night the snow came down in whispers, / soft as flour from a sifting hand. / By morning the street had lost its edges; / the cars were sleeping animals, / and every sound wore woolen gloves.",
+    model:
+      '"First Snow" makes the reader feel a deep, hushed calm, as if the whole world has paused. The poem begins with sound, or the lack of it: the snow falls "in whispers," and the simile "soft as flour from a sifting hand" suggests something gentle and homely. The images then turn familiar things strange and peaceful. The street has "lost its edges," and the cars become "sleeping animals," so even machines seem at rest. The final metaphor, "every sound wore woolen gloves," is the most striking, because it makes the reader imagine noises muffled and softened. The repeated soft "s" and "w" sounds throughout add to the quiet, so the poem itself seems to whisper.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "The Kite\n\nIt pulls at my hand like a dog on a leash, / red diamond tugging at the blue. / I run, and the string sings, / and for one bright second / I am almost the one flying.",
+    model:
+      '"The Kite" fills the reader with a sense of joyful freedom and excitement. The simile "like a dog on a leash" shows the kite as eager and alive, straining to escape. The color contrast of the "red diamond" against the "blue" creates a bright, cheerful picture. Sound adds energy too: "the string sings," a phrase whose repeated "s" sounds hum like a taut line in the wind. The poem ends by blurring the boundary between child and kite, as the speaker feels "almost the one flying." The short final lines speed up like the run itself, so the reader shares that brief, thrilling moment of lifting off the ground.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "Grandfather's Coat\n\nIt still hangs by the door, / gray wool gone thin at the elbows, / pockets full of nothing now / but the smell of pipe smoke / and a ticket for a train long gone.",
+    model:
+      '"Grandfather\'s Coat" leaves the reader with a quiet, aching sadness about loss and memory. The poem never says that the grandfather has died, but the coat that "still hangs by the door" suggests someone who will not return. Small details make him present and absent at once: the wool "gone thin at the elbows" shows years of wear, and the pockets are "full of nothing now," a phrase that turns emptiness into something heavy. The senses keep him alive, through "the smell of pipe smoke," while the final image, "a ticket for a train long gone," hints that his own journey is over. The slow, plain lines feel like someone standing still in a hallway, remembering.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "Night Market\n\nLanterns swing like lit oranges / above the hiss of frying pans. / Voices bargain, laugh and call; / steam curls up from the noodle stalls / and the whole street smells of ginger and smoke.",
+    model:
+      '"Night Market" makes the reader feel the warmth and lively excitement of a busy evening. The poem fills every sense. The lanterns "swing like lit oranges," a simile that makes the light seem round, glowing and almost good enough to eat. Sound is everywhere: the "hiss of frying pans," and voices that "bargain, laugh and call," a list that captures the noise of many people at once. The steam that "curls up" and the street that "smells of ginger and smoke" let the reader almost taste the food. The busy rhythm of the lines, packed with verbs and noises, matches the crowded scene and draws the reader into it.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "After the Argument\n\nThe kitchen clock ticks too loudly. / Two cups of tea go cold on the table. / Neither of us reaches for the sugar. / Outside, the rain keeps saying / something we cannot.",
+    model:
+      '"After the Argument" makes the reader feel the tense, uncomfortable silence that follows a quarrel. The poem uses ordinary objects to show strong emotion. The clock "ticks too loudly," which suggests that no one is speaking, so the smallest sound feels huge. The "two cups of tea" that "go cold" show time passing while the two people avoid each other, and the fact that "neither of us reaches for the sugar" hints that they will not even share small things. The final image is the most powerful: the rain "keeps saying / something we cannot." The line break pauses on "saying," so the reader feels the words that are stuck, and the sadness of being unable to make peace.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "Lighthouse\n\nAll night it turns its single eye / across the black and heaving sea, / saying here, here, here / to ships it will never meet, / and never asking to be thanked.",
+    model:
+      '"Lighthouse" leaves the reader with a feeling of quiet admiration mixed with loneliness. The lighthouse is personified with "its single eye," so it seems like a patient watcher keeping guard through the night. The phrase "black and heaving sea" uses heavy, rolling sounds that suggest danger and darkness. The repetition of "here, here, here" imitates the steady flash of the light, and it sounds like a calm, reassuring voice. The poem then shifts to its lonely side: it helps ships "it will never meet" and is "never asking to be thanked." The reader is left thinking of people who help others faithfully and unnoticed.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "Summer Storm\n\nThe sky turns the color of a bruise. / Wind shakes the trees like rugs. / Then the first fat drops hit the dust, / and the whole hot world / lets out its breath.",
+    model:
+      '"Summer Storm" makes the reader feel the tension of a coming storm and then a wonderful sense of relief. The opening simile, a sky "the color of a bruise," is unsettling, suggesting something dark and painful. The wind "shakes the trees like rugs," an image of rough, violent movement. The mood changes when "the first fat drops hit the dust"; the plain, heavy words let the reader almost hear the drops land. The final line, in which "the whole hot world / lets out its breath," personifies the earth as if it had been holding its breath in the heat. The reader feels that release too, like a cool sigh after a long, hot day.',
+  },
+  {
+    task: "Write a paragraph on what this poem makes the reader feel, and how its images and sounds create that feeling. Quote the poem.",
+    source:
+      "The New Kid\n\nShe stands by the fence at recess, / holding her lunch bag like a shield. / The ball rolls past her twice. / The third time, she kicks it back, / and someone calls her name.",
+    model:
+      '"The New Kid" makes the reader feel first sympathy and then hope. At the start, the girl is alone, standing "by the fence," at the edge of the playground. The simile "holding her lunch bag like a shield" shows how nervous and defensive she feels, as if she needs protection. The poem then counts time with the ball, which "rolls past her twice," building suspense about whether she will join in. The turning point comes when she finally "kicks it back," and the last line, "someone calls her name," brings warmth and relief. The simple, short lines mirror a small moment that feels enormous to a child.',
   },
 ];
 
@@ -278,6 +392,63 @@ const informBank: readonly WritingItem[] = [
     model:
       "Being a Roman citizen meant belonging to the Roman state and having special rights. At first, only people from the city of Rome were citizens, but over time citizenship spread across the empire, until in 212 CE it was given to almost all free men. Citizens could vote, hold public office, own property and make legal contracts. A citizen accused of a crime had the right to a trial and could even appeal to the emperor, and he could not be whipped or crucified. Women who were citizens could own property but could not vote. In return for these rights, citizens had duties, such as paying taxes and serving in the army.",
   },
+
+  {
+    task: "Use the notes to write an informative paragraph that explains how the Great Wall of China was built.",
+    source:
+      "built over many dynasties, not all at once / earliest walls of packed earth, about 700 BCE / Qin Shi Huang joined walls about 220 BCE / Ming dynasty walls of brick and stone, 1300s-1600s / soldiers, farmers and prisoners did the work / watchtowers sent smoke and fire signals",
+    model:
+      "The Great Wall of China was not built all at once but over many centuries by different dynasties. The earliest walls, from around 700 BCE, were made of packed earth. In about 220 BCE, the first emperor, Qin Shi Huang, ordered that separate walls be joined to protect his new empire from northern raiders. The sections most visitors see today were built much later, during the Ming dynasty from the 1300s to the 1600s, when workers used brick and stone. The labor came from soldiers, farmers and prisoners, many of whom died during the work. Along the wall, watchtowers allowed guards to send warnings with smoke by day and fire by night, so news of an attack could travel quickly.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how the printing press changed Europe.",
+    source:
+      "Gutenberg's press, about 1450 / movable metal letters arranged and reused / books made far faster and cheaper than by hand / more people learned to read / ideas spread quickly across countries / helped the Reformation and science",
+    model:
+      "Johannes Gutenberg's printing press, invented around 1450, transformed life in Europe. Instead of copying books by hand, printers arranged small movable metal letters into pages and reused them again and again. As a result, books could be produced far faster and more cheaply than before. Because books became affordable, more people learned to read. New ideas could also spread quickly from one country to another, which helped movements such as the Reformation and the growth of modern science. In this way, a single invention changed how Europeans learned, worshipped and thought.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how the Nile shaped life in ancient Egypt.",
+    source:
+      "Egypt mostly desert / Nile flooded every summer / left black, fertile soil / farmers grew wheat, barley, flax / river used as a highway for boats / calendar based on the flood",
+    model:
+      "In ancient Egypt, almost everything depended on the Nile River. Most of the country was desert, but every summer the Nile flooded its banks and left behind a layer of black, fertile soil. Farmers used this rich land to grow wheat, barley and flax. The river also served as a highway, carrying boats loaded with stone, grain and people up and down the country. Even the Egyptian calendar was based on the river, with its seasons named after the flood, the growing time and the harvest. Without the Nile, Egyptian civilization could not have existed.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how the immune system fights germs.",
+    source:
+      "skin is the first barrier / white blood cells find invaders / some cells swallow germs / others make antibodies / body remembers germs it has fought / vaccines train the body safely",
+    model:
+      "The immune system is the body's defense against germs. Its first barrier is the skin, which keeps most invaders out. When germs do get inside, white blood cells travel through the blood to find them. Some of these cells surround and swallow the germs, while others make antibodies, special proteins that lock onto a particular germ and mark it for destruction. Afterwards, the body remembers the germ, so it can fight it faster if it returns. Vaccines work by training the immune system in this way without causing the illness itself.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how the Silk Road connected East and West.",
+    source:
+      "network of trade routes, not one road / linked China to the Mediterranean / silk, tea, paper traveled west / glass, gold, horses traveled east / merchants traded in stages at oasis towns / religions and ideas spread too",
+    model:
+      "The Silk Road was not a single road but a network of trade routes linking China with the lands around the Mediterranean Sea. Along these routes, silk, tea and paper traveled west, while glass, gold and horses traveled east. Few merchants made the whole journey. Instead, goods passed from trader to trader at oasis towns and markets along the way. The Silk Road carried more than goods, however: religions such as Buddhism, along with inventions and ideas, spread along the same routes, connecting the cultures of East and West.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains what a medieval castle was for.",
+    source:
+      "built by lords and kings, 1000s-1400s / thick stone walls and towers / moat and drawbridge kept attackers out / home for the lord's family and servants / center of local government and courts / stored food for long sieges",
+    model:
+      "Medieval castles, built by lords and kings between about 1000 and 1400, served several purposes. First, they were fortresses. Thick stone walls, tall towers, a water-filled moat and a drawbridge made them very hard to attack, and storerooms full of food allowed defenders to survive long sieges. Second, a castle was a home for the lord, his family and many servants. Finally, it was the center of local power, where taxes were collected and courts were held. A castle therefore showed everyone nearby who was in charge.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how photosynthesis works.",
+    source:
+      "plants make their own food / need sunlight, water, carbon dioxide / chlorophyll in leaves captures light / makes sugar for energy / gives off oxygen / almost all life depends on it",
+    model:
+      "Photosynthesis is the process plants use to make their own food. To do it, a plant needs three things: sunlight, water from its roots and carbon dioxide from the air. Inside the leaves, a green substance called chlorophyll captures the energy of sunlight. The plant uses this energy to turn water and carbon dioxide into sugar, which it uses for energy and growth. As it does so, it gives off oxygen. Because animals eat plants and breathe oxygen, almost all life on Earth depends on photosynthesis.",
+  },
+  {
+    task: "Use the notes to write an informative paragraph that explains how the Olympic Games began.",
+    source:
+      "started in ancient Greece, 776 BCE / held at Olympia every four years / honored the god Zeus / events: running, wrestling, chariot racing / only free Greek men competed / revived in 1896 in Athens",
+    model:
+      "The Olympic Games began in ancient Greece in 776 BCE. They were held every four years at Olympia, a sacred site, to honor the god Zeus. Athletes competed in events such as running, wrestling, boxing and chariot racing, and winners received a crown of olive leaves. Only free Greek men were allowed to compete. The ancient Games ended after more than a thousand years, but in 1896 they were revived in Athens as the modern Olympics, which now bring together athletes from almost every country in the world.",
+  },
 ];
 
 /** summaryBank asks for an objective summary of a longer text. */
@@ -366,6 +537,63 @@ const summaryBank: readonly WritingItem[] = [
     model:
       "The text explains why most sea turtle species are endangered and what people are doing to help. Turtles nest on the beaches where they hatched, but artificial lights can confuse hatchlings, and turtles also die in fishing nets or from eating plastic. In response, volunteers guard beaches, towns dim their lights during hatching season, and some nets have escape hatches. In several regions, turtle numbers have started to increase.",
   },
+
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "Honeybees live in colonies that can contain fifty thousand insects, yet each colony works almost like a single animal. At its center is the queen, whose only job is to lay eggs, sometimes two thousand a day. The male bees, called drones, exist mainly to mate with queens from other colonies. All the remaining work is done by female worker bees, and their jobs change as they age. Young workers clean the hive and feed the larvae. Older ones build wax combs, guard the entrance and finally fly out to collect nectar and pollen. Foragers share the location of good flowers through a 'waggle dance,' whose direction and length show other bees where to fly. In recent years, many colonies have collapsed because of disease, pesticides and the loss of wild flowers, which worries farmers who rely on bees to pollinate crops.",
+    model:
+      "The text explains how a honeybee colony is organized and why bees are under threat. A single queen lays eggs, drones mate with other queens, and female workers do all other tasks, which change with age from cleaning and feeding larvae to building, guarding and finally foraging. Foragers use a waggle dance to show others where to find flowers. The text adds that disease, pesticides and the loss of wild flowers have caused many colonies to collapse, which concerns farmers who depend on bees for pollination.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "For most of history, people had no way to keep food fresh for long. They dried fish in the sun, salted meat, pickled vegetables in vinegar and stored grain in cool, dry places. In the nineteenth century, wealthy families began to use iceboxes, wooden cabinets lined with metal and filled with blocks of ice cut from frozen lakes in winter. Ice was shipped around the world, even to hot countries. The first practical electric refrigerators appeared in the 1910s, but they were expensive and sometimes dangerous because they used toxic gases. Safer designs in the 1930s made them more common. Today, refrigerators are found in most homes in wealthy countries, and they have changed how people shop, cook and eat, allowing them to store fresh food for days or weeks.",
+    model:
+      "The text describes how methods of keeping food fresh developed over time. People once relied on drying, salting, pickling and cool storage, and in the nineteenth century, wealthier families used iceboxes filled with natural ice. Electric refrigerators appeared in the 1910s but were costly and sometimes dangerous until safer designs spread in the 1930s. The text concludes that refrigerators, now common in wealthy countries, have changed how people shop, cook and eat.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "Sleep is not simply a time when the body switches off. During the night, the brain cycles through several stages roughly every ninety minutes. In deep sleep, the body repairs muscles and releases hormones that help children grow. In REM sleep, named for the rapid eye movements that occur, most dreaming takes place, and the brain sorts and stores memories from the day. Scientists have found that students who sleep well after learning something new remember it better the next day. Teenagers need about eight to ten hours a night, but surveys show that most get far less, partly because their body clocks naturally shift later and partly because of screens and early school start times. Lack of sleep has been linked to poor concentration, low mood and a weaker immune system.",
+    model:
+      "The text explains that sleep is an active process in which the brain moves through stages about every ninety minutes. Deep sleep repairs the body and supports growth, while REM sleep, when most dreams occur, helps the brain store memories, so good sleep improves learning. Although teenagers need eight to ten hours, most sleep less because of later body clocks, screens and early school times. The text notes that too little sleep is linked to poor concentration, low mood and weaker immunity.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "In 1914, the explorer Ernest Shackleton set out to cross Antarctica on foot. Before his ship, the Endurance, could land, it became trapped in sea ice. For ten months the crew lived aboard as the ice slowly crushed the ship, until it finally sank. The twenty-eight men camped on floating ice, then rowed three small boats to Elephant Island, a bare, uninhabited rock. Knowing no one would find them there, Shackleton and five men sailed one boat eight hundred miles across some of the roughest seas on Earth to South Georgia. They then crossed the island's unmapped mountains on foot to reach a whaling station. Shackleton organized four rescue attempts before he finally reached Elephant Island. Every one of his men survived.",
+    model:
+      "The text tells how Ernest Shackleton's 1914 expedition to cross Antarctica turned into a struggle for survival. His ship, the Endurance, was trapped and crushed by sea ice, so the crew camped on the ice and then rowed to Elephant Island. Shackleton and five men sailed a small boat eight hundred miles to South Georgia and crossed its mountains to reach a whaling station. After four rescue attempts, he reached the stranded men, and all of them survived.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "Recycling is often presented as a simple solution to waste, but the process is more complicated than many people realize. When recycling bins are collected, the contents go to sorting centers, where machines and workers separate paper, metal, glass and plastic. Items that are dirty, such as greasy pizza boxes, or that mix materials, such as coffee cups lined with plastic, often cannot be recycled and may contaminate whole loads. Metals and glass can be recycled many times without losing quality, but paper fibers become shorter each time, and most plastics can be recycled only once or twice, if at all. For this reason, many experts say that reducing and reusing are more important than recycling. Still, recycling saves energy and raw materials when it is done correctly.",
+    model:
+      "The text explains that recycling is more complicated than it seems. Collected items are sorted at centers, but dirty or mixed-material items often cannot be recycled and can spoil entire loads. Metals and glass can be recycled repeatedly, while paper weakens each time and most plastics can be recycled once or twice at most. The text notes that experts therefore stress reducing and reusing, although correct recycling still saves energy and materials.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "The ancient city of Machu Picchu sits on a mountain ridge high in the Andes of Peru. It was built by the Inca in the fifteenth century, probably as an estate for the emperor Pachacuti. Its builders cut granite blocks so precisely that they fit together without mortar, and many walls have survived centuries of earthquakes. Farmers grew crops on terraces carved into the steep slopes, which also prevented landslides. The city was abandoned about a hundred years after it was built, possibly because of the Spanish conquest and the diseases it brought. Because the Spanish never found it, Machu Picchu remained largely unknown to the outside world until 1911, when local farmers led the American explorer Hiram Bingham there. Today it is one of the most visited sites in South America.",
+    model:
+      "The text describes Machu Picchu, an Inca city built in the fifteenth century on a mountain ridge in Peru, probably as an estate for the emperor Pachacuti. Its precisely cut stone walls have survived many earthquakes, and its terraces supported farming and prevented landslides. The city was abandoned about a century later, possibly because of the Spanish conquest and disease, and stayed largely unknown outside the region until local farmers guided Hiram Bingham there in 1911. The text notes that it is now a major tourist site.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "Animals that live in the Arctic have developed many ways to survive the extreme cold. Polar bears have a thick layer of fat under their skin and fur made of hollow hairs that trap warm air. Their black skin absorbs heat from the sun. Arctic foxes have short ears and legs, which lose less heat, and their fur changes from brown in summer to white in winter, helping them hide in the snow. Musk oxen have a woolly undercoat that is eight times warmer than sheep's wool. Some animals, such as the Arctic tern, avoid the winter entirely by migrating thousands of miles to the other end of the world. As the Arctic warms and sea ice melts, however, many of these animals are losing the habitat they are adapted to.",
+    model:
+      "The text explains how Arctic animals are adapted to extreme cold. Polar bears have thick fat, hollow insulating hairs and black skin that absorbs heat; Arctic foxes have small ears and legs and fur that turns white in winter; and musk oxen have an extremely warm undercoat. Some animals, such as the Arctic tern, migrate to avoid winter. The text adds that warming temperatures and melting ice are destroying the habitat these animals depend on.",
+  },
+  {
+    task: "Write an objective summary of the text.",
+    source:
+      "Many people believe that the Great Wall of China can be seen from space with the naked eye, but this is a myth. Although the wall is extremely long, it is mostly only a few meters wide and built from materials similar in color to the land around it. Astronauts who have orbited the Earth, including China's first astronaut, Yang Liwei, have reported that they could not see it. In fact, from low orbit, astronauts can more easily see highways, airports and large cities at night. The myth seems to have started long before space travel, appearing in books in the 1930s. It has been repeated so often in textbooks and quiz shows that many people still accept it as fact.",
+    model:
+      "The text explains that the popular belief that the Great Wall of China is visible from space with the naked eye is false. Because the wall is narrow and similar in color to its surroundings, astronauts, including China's Yang Liwei, have reported being unable to see it, although they can see highways, airports and lit cities. The text notes that the myth began in books in the 1930s, before space travel, and has persisted because it has been repeated so often.",
+  },
 ];
 
 /** viewBank asks for a narrative of an event told by one character, with what that character can know and feel. */
@@ -429,6 +657,47 @@ const viewBank: readonly WritingItem[] = [
     task: "Tell the return of an expedition after a year away from the point of view of an explorer seeing home again.",
     model:
       "As the train pulled into the station, I pressed my face against the window like a child. I had imagined this moment through every frozen night on the ice, but now that it was here, I felt strangely afraid. Would they know me, with my beard and my thin face? I stepped onto the platform, and the noise of the city hit me: horns, voices, music, the smell of roasting chestnuts. After a year of silence and wind, it was almost too much. Then I heard my name, and I turned to see my sister running toward me, older than I remembered. She threw her arms around me, and I laughed, and the laugh turned into tears, and I realized that I had finally reached the place I had been traveling toward all along.",
+  },
+
+  {
+    task: "Tell the moment the Wright brothers' plane first leaves the ground from the point of view of a boy from the nearby village who has come to watch.",
+    model:
+      "The wind on the dunes was so cold that my ears ached, and I almost went home before anything happened. The machine looked like a big kite made of sticks and cloth, and I was sure it would never move. Then the engine started with a clatter that made me jump, and the whole thing shook as it rolled along its wooden track. One of the brothers ran beside it, holding the wing. Suddenly, the wheels were not touching anything. It was flying, wobbling and low, no higher than our barn, but flying. I forgot to breathe. Twelve seconds later it bumped down onto the sand, and the men cheered. I ran all the way home to tell my mother, but I did not know how to explain what I had seen.",
+  },
+  {
+    task: "Tell the opening of the tomb of Tutankhamun from the point of view of one of the Egyptian workers holding a lamp.",
+    model:
+      'For days we had dug the stairs, step by step, while Mr. Carter paced and smoked and looked at the sealed door as if it might speak. Now I stood behind him with the lamp, my arms aching from holding it high. He made a small hole in the plaster and pushed a candle through. Hot air came out, smelling of dust and something old and sweet. For a long time he said nothing. I could see only his back, very still. Then Lord Carnarvon asked whether he could see anything, and Mr. Carter whispered, "Yes, wonderful things." I leaned forward, and the lamplight caught gold, so much gold that I thought my eyes were lying. I did not cheer like the others. I thought of the young king sleeping there for three thousand years, and I felt we were waking someone who had not asked to be woken.',
+  },
+  {
+    task: "Tell the first time Marco Polo meets Kublai Khan from the point of view of a young servant at the Khan's court.",
+    model:
+      "I had carried wine to many visitors, but never to men like these. They were dusty from years on the road, with pale faces and strange clothes, and the youngest kept staring at everything, at the painted columns, the golden dragons, even at me. When the Great Khan entered, everyone bowed to the floor, and so did the strangers, though clumsily. I knelt with my tray and watched from under my eyelashes. The Khan asked where they came from, and the young one answered in broken words of our language. The Khan laughed, not unkindly, and asked him more questions, about his city, his ships, his god. I could see that the Khan liked him. I filled their cups and wondered what this young foreigner would tell his people about us, and whether they would believe a word of it.",
+  },
+  {
+    task: "Tell the launch of the first Chinese astronaut, Yang Liwei, from the point of view of his young son watching at home.",
+    model:
+      "Mother would not sit down. She stood in front of the television with her hands pressed together, and every few seconds she whispered something I could not hear. On the screen, the rocket stood white and tall against the desert sky, and somewhere inside it was my father. I tried to imagine him in his helmet, the same helmet he had let me try on, which had come down over my nose. Then the voice on the television began to count. At zero, fire burst from the bottom of the rocket, and it rose so slowly at first that I thought something was wrong. Then it was gone into the clouds. Mother sat down at last and began to cry and laugh at the same time. I held her hand and looked up through the window, as if I might see him passing.",
+  },
+  {
+    task: "Tell the discovery of penicillin from the point of view of Alexander Fleming's lab assistant.",
+    model:
+      'Dr. Fleming had just come back from his holiday, and the lab was a mess of old dishes he had forgotten to clean. I was stacking them in the sink when he suddenly said, "That\'s funny." He was holding one dish up to the window. I looked over his shoulder. Most of it was covered in yellow spots of bacteria, but around a fuzzy patch of mold, there was a clear ring where nothing grew. I thought it was just spoiled work, something to throw away. But Dr. Fleming would not put it down. He kept turning it in the light, frowning and smiling at the same time. "The mold is killing them," he said quietly. I did not understand then how important that moment was. I only knew that I was not allowed to wash that dish.',
+  },
+  {
+    task: "Tell the first sighting of land by Christopher Columbus's crew from the point of view of a sailor who has been afraid for weeks.",
+    model:
+      "For thirty-three days we had seen nothing but water, and the men had begun to whisper that we would sail off the edge of the world or starve. I had stopped sleeping. Every night I lay on the deck listening to the creaking ship and thinking of my mother's kitchen. That night, the moon was bright, and I was on watch when a shout came from the Pinta. Land! At first I did not believe it. Then I saw it too: a pale line, low on the horizon, gleaming in the moonlight. My knees went weak. Men around me were crying, praying and laughing. I gripped the rail and stared at that thin white line, afraid that if I blinked it would vanish, like every other hope we had had.",
+  },
+  {
+    task: "Tell the first ascent of Mount Everest from the point of view of Tenzing Norgay as he and Hillary reach the summit.",
+    model:
+      "The last steps were the hardest. My lungs burned with each breath of thin air, and my legs felt as if they belonged to someone else. Ahead of me, Hillary moved slowly along the ridge, cutting steps in the snow. Then, suddenly, there was nothing above us. The sky was enormous and blue, and all around us the great mountains lay below, like waves frozen in a white sea. We shook hands, and then I threw my arms around him. I thought of my mother, who had told me that this mountain was the home of a goddess. I made a small hole in the snow and left some sweets and a pencil from my daughter as an offering. We could stay only fifteen minutes, but I knew I would carry that view with me for the rest of my life.",
+  },
+  {
+    task: "Tell a long journey by covered wagon on the Oregon Trail from the point of view of a twelve-year-old girl walking beside it.",
+    model:
+      "Father says we have walked more than a thousand miles, but my feet say it is a million. The wagon is so full of flour, tools and Mother's rocking chair that only baby Sam is allowed to ride. So I walk beside the oxen every day, from sunrise until we make camp, and the dust gets into my teeth and my hair. Yesterday we crossed a river so wide that I held my breath the whole time, and one of the Millers' oxen was swept away. Mother pretends she is not afraid, but at night I hear her praying. Still, some things are wonderful. Last week I saw a herd of buffalo so big that it took an hour to pass. I keep a list of everything I see in the little book Grandmother gave me, so that one day, in Oregon, I can remember how we got there.",
   },
 ];
 

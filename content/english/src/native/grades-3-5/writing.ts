@@ -78,6 +78,47 @@ const storyBank: readonly WritingItem[] = [
     model:
       'While playing catch in the yard, Oliver threw the ball too high, and it smashed Mrs. Grant\'s kitchen window. He wanted to run and hide. Instead, he walked to her door with his heart pounding and knocked. "I broke your window," he said quietly. Mrs. Grant frowned at first, but then she thanked him for telling the truth. Oliver spent the next three Saturdays raking her leaves to help pay for the glass, and by the end, they had become good friends.',
   },
+
+  {
+    task: "Write a short story in one paragraph about a lazy character who learns the value of hard work.",
+    model:
+      'All summer, the grasshopper sang and danced while the ant carried seeds to her nest. "Why work so hard on such a lovely day?" the grasshopper laughed. When winter came, snow covered the fields, and the grasshopper had nothing to eat. Shivering, he knocked on the ant\'s door. The ant shared a little of her food, and the grasshopper promised that next summer he would gather seeds too. He kept his word, and he never went hungry again.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who tells a lie and regrets it.",
+    model:
+      'When Mom asked who broke the blue vase, Ella pointed at the cat. Whiskers was sent outside for the whole evening, crying at the door. Ella lay in bed feeling sick. The cat had done nothing wrong, and she had blamed him to save herself. Finally, she crept downstairs. "Mom, it was me," she whispered. Her mom hugged her and said she was proud of her for telling the truth. Then Ella went out and carried Whiskers back inside.',
+  },
+  {
+    task: "Write a short story in one paragraph about a small character who outsmarts a big one.",
+    model:
+      'A hungry lion caught a tiny mouse and was about to eat it. "Please let me go," squeaked the mouse. "One day I will help you." The lion laughed but let it go. A week later, the lion was trapped in a hunter\'s net and roared for help. The mouse heard him and came running. It chewed through the ropes one by one until the lion was free. From then on, the lion never laughed at small creatures again.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who wishes for something and gets a surprise.",
+    model:
+      "Every night, Ben wished on a star for a little brother. One morning, his parents sat him down with big smiles. \"You're going to have a sister,\" they said. Ben's face fell. He had wanted someone to play football with. But when baby Rose came home and grabbed his finger with her tiny hand, he forgot all about it. Years later, Rose was the best goalkeeper in the neighborhood, and Ben was her biggest fan.",
+  },
+  {
+    task: "Write a short story in one paragraph about a team that wins because everyone helps.",
+    model:
+      "The class garden was a mess of weeds, and the flower show was only a week away. Nobody thought they could fix it in time. Then Priya made a plan. Some children pulled weeds, some carried water, and some painted signs. Even the shy boy at the back built a little fence. On the day of the show, their garden was bright with marigolds and sunflowers. When it won first prize, every child cheered, because every child had helped.",
+  },
+  {
+    task: "Write a short story in one paragraph about a character who learns that being different is a good thing.",
+    model:
+      'Zara the zebra was the only one in her herd with crooked stripes. The other zebras teased her, and she wished she could look like them. One day, a lion crept close to the herd. Everyone ran, but the lion could not tell the zebras apart, except for one. "Follow the crooked stripes!" Zara\'s mother shouted. Zara led the herd to safety across the river. After that, nobody teased her, and Zara was proud of her stripes.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who is jealous of a friend.",
+    model:
+      'When Leo\'s best friend, Sam, got a shiny new bike, Leo felt a hot, prickly feeling inside. He stopped calling Sam and played alone in his yard. One afternoon, Sam rode up and stopped at the gate. "I miss you," Sam said. "Want to take turns riding?" Leo felt ashamed. They spent the afternoon racing up and down the street, and Leo realized that having a good friend was much better than having a new bike.',
+  },
+  {
+    task: "Write a short story in one paragraph about an old toy that goes on an adventure.",
+    model:
+      "Teddy had sat on the shelf for years, watching dust settle on his ears. One windy day, he fell out of the open window and tumbled into the garden. A puppy picked him up and carried him across the park, past the pond and through a hole in the fence. Finally, the puppy dropped him at the feet of a little girl crying on a bench. She hugged Teddy tightly and smiled. For the first time in years, Teddy felt loved.",
+  },
 ];
 
 /** sceneBank asks for a story that shows what happens through dialogue and detail. */
@@ -141,6 +182,47 @@ const sceneBank: readonly WritingItem[] = [
     task: "Write a short story in one paragraph about a character who gets lost in a busy place. Show what the character sees and feels.",
     model:
       "At the crowded market, Leo let go of his mom's hand for just a moment to look at a cage of chirping birds. When he turned around, she was gone. Strangers pushed past him with baskets of fruit, and the smell of fried fish filled the air. His throat felt tight, and his eyes stung. Then he remembered what his mom had told him: stay where you are and find someone at a stall. He asked the fruit seller for help, and a few minutes later his mom came running, her arms open wide.",
+  },
+
+  {
+    task: "Write a short story in one paragraph about a character who finds a lost dog. Use at least one line of dialogue.",
+    model:
+      'On the way home from school, Nina heard a whimper behind a hedge. A small brown dog was shivering there, its collar caught on a branch. Nina gently freed it and read the tag. "Your name is Max, and you live on Pine Street," she said. Max wagged his tail as if he understood. When Nina knocked on the door, a little boy burst into tears of joy and hugged the dog so tightly that Max squeaked.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who builds something with a parent. Show what the character does and feels.",
+    model:
+      "Rosa and her mom spent all Saturday building a birdhouse. Rosa held the boards steady while her mom hammered, and her arms ached from holding so still. When they painted it blue, Rosa got more paint on her shirt than on the wood. Finally, they hung it on the apple tree. Rosa sat by the window for an hour, her nose pressed to the glass, until a little sparrow landed on the roof. She felt as if her heart might burst.",
+  },
+  {
+    task: "Write a short story in one paragraph about a character who is afraid of the dark. Use at least one line of dialogue.",
+    model:
+      'When the power went out, Theo froze in the middle of the hallway. The darkness seemed to press against him from every side. "Mom?" he whispered. A soft light appeared at the top of the stairs. His mom held a candle and smiled. "Come and see," she said. They sat on the floor and made shadow animals on the wall: a rabbit, a bird and a wobbly elephant. By the time the lights came back on, Theo was almost disappointed.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who loses a tooth at a funny time. Show what the character does and feels.",
+    model:
+      "In the middle of the school play, Ava's wobbly tooth finally fell out. She was a talking tree, and she had just opened her mouth to say her line. The tooth landed right on the stage in front of the audience. Ava's cheeks turned hot, and she wanted to hide behind her cardboard branches. Then she grinned a gappy grin and said her line anyway. The audience laughed and clapped louder than for anyone else.",
+  },
+  {
+    task: "Write a short story in one paragraph about a character who wants to join a game but is too shy. Use dialogue or details to show what happens.",
+    model:
+      'Every break, Omar watched the other children play tag, wishing he could join. He stood by the wall, kicking a stone and pretending not to care. One day, the ball from the game rolled to his feet. He picked it up, and a girl ran over. "Thanks! Do you want to play?" she asked. Omar nodded before he could change his mind. By the end of break, he was out of breath and laughing, and he had three new friends.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who has a very unlucky morning. Show what the character thinks and feels.",
+    model:
+      'Everything went wrong for Kai on Monday morning. His alarm did not ring, so he woke up late. He poured cereal and found there was no milk. Then he stepped in a puddle and soaked his sock. Could this day get any worse? he thought. When he finally reached school, his teacher smiled and said, "Good news, Kai. You won the poetry contest!" Kai laughed out loud. Maybe Monday was not so bad after all.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who gets a surprise visit. Use at least one line of dialogue.",
+    model:
+      'Lily was doing her homework when the doorbell rang. She opened the door and screamed. Her cousin Mia, who lived across the ocean, stood there with a huge suitcase. "Surprise!" Mia shouted. Lily threw her arms around her, and they hugged until they both fell into the hallway laughing. That night, they stayed up late under a blanket fort, whispering stories and giggling until Lily\'s dad told them for the third time to go to sleep.',
+  },
+  {
+    task: "Write a short story in one paragraph about a character who tries a new food for the first time. Show what the character does and feels.",
+    model:
+      "Jonah stared at the green slimy thing on his plate. His grandmother said it was seaweed and that it was delicious, but Jonah was not so sure. He poked it with his fork and wrinkled his nose. Finally, he closed his eyes and took a tiny bite. It was salty and crunchy, a bit like the sea. To his surprise, he liked it. He took another bite, then another, and his grandmother laughed and gave him more.",
   },
 ];
 
@@ -230,6 +312,63 @@ const summaryBank: readonly WritingItem[] = [
     model:
       "A hurricane is a spinning storm that grows over warm ocean water. It brings strong winds, heavy rain and high waves that can cause great damage on land, but it weakens once it leaves the warm water behind.",
   },
+
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Clouds are made of tiny drops of water or bits of ice floating in the air. They form when warm, damp air rises and cools. As the air cools, the water vapor in it turns into drops. When the drops join together and grow heavy, they fall as rain, snow or hail. That is why dark, heavy clouds often mean that rain is on the way.",
+    model:
+      "Clouds form when warm, damp air rises and cools, turning water vapor into tiny drops or bits of ice. When these drops join and become heavy, they fall as rain, snow or hail.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Volcanoes can be dangerous, but they also help the land. When a volcano erupts, lava and ash spread over the ground. Over many years, the ash breaks down and becomes very rich soil. Farmers in many countries grow crops on the slopes of old volcanoes because the soil is so good. Some islands, such as Hawaii, were made entirely by volcanoes.",
+    model:
+      "Although volcanoes can be dangerous, their ash slowly turns into very rich soil that farmers use to grow crops. Volcanoes can even build whole islands, such as Hawaii.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Cactus plants are well suited to life in the desert. Their thick stems store water for many months. Instead of wide leaves, they have sharp spines, which lose very little water and keep hungry animals away. Their roots spread out just under the ground, so they can quickly soak up rain when it falls. Some cactuses can live for more than a hundred years.",
+    model:
+      "Cactuses survive in the desert because their thick stems store water and their spines lose little water and protect them from animals. Their shallow, wide roots soak up rain quickly, and some cactuses live for over a hundred years.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "A compost heap turns kitchen and garden waste into food for plants. People add fruit peels, vegetable scraps, grass and dead leaves. Tiny living things such as worms and bacteria slowly break the waste down. After several months, it becomes dark, crumbly compost. Gardeners mix it into the soil to help their plants grow, and less rubbish goes to the dump.",
+    model:
+      "In a compost heap, worms and bacteria slowly break down kitchen and garden waste into dark, crumbly compost. Gardeners use it to feed their plants, and it also reduces the amount of rubbish sent to the dump.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Lightning is a giant spark of electricity in the sky. Inside a storm cloud, bits of ice bump into each other and build up an electric charge. When the charge becomes strong enough, it jumps to another cloud or to the ground as a flash of lightning. The lightning heats the air so quickly that the air bursts outward, making the loud sound we call thunder.",
+    model:
+      "Lightning is a huge spark that forms when bits of ice in a storm cloud build up an electric charge. It heats the air so fast that the air bursts outward, which causes thunder.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Coral reefs are sometimes called the rainforests of the sea. They are built by tiny animals called coral polyps, which make hard skeletons that pile up over thousands of years. Reefs are home to about a quarter of all the kinds of fish in the ocean. However, reefs are in danger because the sea is getting warmer and more polluted, which can make the coral turn white and die.",
+    model:
+      "Coral reefs are built over thousands of years by tiny animals and are home to about a quarter of all ocean fish. Warmer, more polluted seas now threaten reefs by making the coral turn white and die.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Glaciers are huge rivers of ice that move very slowly. They form in cold places where more snow falls each winter than melts each summer. Over many years, the snow is pressed down into thick ice. Because glaciers are so heavy, they slide downhill, scraping the land and carving out deep valleys. Many lakes and valleys we see today were shaped by glaciers long ago.",
+    model:
+      "Glaciers form when snow builds up over many years and is pressed into thick ice. As these heavy rivers of ice slowly slide downhill, they carve out valleys and lakes.",
+  },
+  {
+    task: "Summarize this passage in two or three sentences.",
+    source:
+      "Wind can be a useful source of energy. For hundreds of years, people used windmills to grind grain and pump water. Today, tall wind turbines turn the moving air into electricity. Wind energy does not pollute the air, and the wind will never run out. However, turbines only work well in windy places, and some people think they spoil the view.",
+    model:
+      "People have long used wind to grind grain and pump water, and today wind turbines turn it into clean electricity that will never run out. Turbines, however, need windy places, and some people dislike how they look.",
+  },
 ];
 
 /** compareBank asks for a paragraph comparing two things from notes, on the themes of the units. */
@@ -318,6 +457,78 @@ const compareBank: readonly WritingItem[] = [
     model:
       "Volcanoes and earthquakes are both caused by powerful forces deep inside the earth. Both happen most often near the edges of the earth's plates, and both can damage buildings and hurt people. However, a volcano lets melted rock escape through an opening, while an earthquake makes the ground shake when rocks underground suddenly slip. A volcano can build new mountains and land, but an earthquake usually lasts only seconds or minutes. Unlike some eruptions, earthquakes come with almost no warning.",
   },
+
+  {
+    task: "Use these notes to write a paragraph that compares a crocodile and an alligator.",
+    source:
+      "Crocodile: long, pointed snout; teeth show when mouth is closed; lives in salt water and fresh water. Alligator: wide, rounded snout; teeth hidden when mouth is closed; lives mostly in fresh water. Both: reptiles; strong jaws; lay eggs.",
+    model:
+      "Crocodiles and alligators look alike, but there are ways to tell them apart. Both are reptiles with powerful jaws, and both lay eggs. However, a crocodile has a long, pointed snout, while an alligator's snout is wide and rounded. When a crocodile closes its mouth, you can still see its teeth, but an alligator's teeth are hidden. Also, crocodiles can live in salt water, whereas alligators mostly stay in fresh water.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares a river and a lake.",
+    source:
+      "River: water flows in one direction; starts in hills or mountains; ends in the sea or a lake. Lake: water mostly stays still; surrounded by land; can be fed by rivers. Both: fresh water; homes for fish and birds.",
+    model:
+      "A river and a lake are both bodies of fresh water, but they behave differently. Both are home to fish, frogs and water birds. However, the water in a river is always moving in one direction, while the water in a lake mostly stays still. A river starts high in the hills and travels down to the sea or a lake. In contrast, a lake is surrounded by land, and rivers often flow into it.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares a mummy in ancient Egypt and a statue in a museum today.",
+    source:
+      "Mummy: body kept with salt and cloth; buried in a tomb; meant for the afterlife. Statue today: made of stone or metal; shown in a museum; meant for people to see. Both: help us remember people from the past.",
+    model:
+      "A mummy from ancient Egypt and a statue in a museum today are very different, but they share one purpose. Both help people remember someone from the past. However, a mummy was a real body, dried with salt and wrapped in cloth, while a statue is carved from stone or made of metal. Mummies were hidden away in tombs to help the dead in the afterlife. In contrast, statues are placed in museums so that many people can see them.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares a penguin and an eagle.",
+    source:
+      "Penguin: cannot fly; swims fast with flippers; lives near cold seas; eats fish. Eagle: flies high; sharp eyes see far; lives in mountains and forests; eats small animals. Both: birds with feathers; lay eggs.",
+    model:
+      "Penguins and eagles are both birds, but they live very different lives. Both have feathers and lay eggs. However, an eagle soars high in the sky, while a penguin cannot fly at all. Instead, the penguin uses its flippers to swim quickly through cold seas to catch fish. An eagle lives in mountains and forests and uses its sharp eyes to spot small animals from far away.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares summer and winter.",
+    source:
+      "Summer: long, warm days; trees full of leaves; people swim and play outside. Winter: short, cold days; many trees bare; people stay inside or play in snow. Both: seasons that come every year.",
+    model:
+      "Summer and winter are both seasons that come every year, but they feel very different. In summer, the days are long and warm, and the trees are full of green leaves. People like to swim and play outside until late in the evening. In winter, however, the days are short and cold, and many trees are bare. People spend more time inside, although some enjoy building snowmen and sledding.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares a spider and an insect.",
+    source:
+      "Spider: eight legs; two body parts; no wings; spins webs. Insect: six legs; three body parts; many have wings; some make nests. Both: small; have no backbone; many eat other bugs.",
+    model:
+      "Spiders and insects are both small creatures without backbones, but they are not the same kind of animal. A spider has eight legs and a body in two parts, while an insect has six legs and a body in three parts. Many insects have wings, but spiders never do. Spiders spin sticky webs to catch their food, whereas some insects, such as bees and ants, build nests.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares your eyes and your ears.",
+    source:
+      "Eyes: let you see; take in light; can close with eyelids. Ears: let you hear; take in sound; always open. Both: send messages to the brain; help keep you safe.",
+    model:
+      "Your eyes and your ears are both sense organs that send messages to your brain. Both help to keep you safe by warning you about danger. However, your eyes take in light so that you can see, while your ears take in sound so that you can hear. You can close your eyes with your eyelids when you want to sleep. Your ears, on the other hand, are always open, so a loud noise can wake you up.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares a castle long ago and a house today.",
+    source:
+      "Castle: thick stone walls; towers and a moat; built to keep enemies out; cold and dark inside. House today: brick or wood; windows and doors; built for comfort; heating and lights. Both: places where people live and feel safe.",
+    model:
+      "A castle from long ago and a house today were both built to give people a safe place to live. However, a castle had thick stone walls, tall towers and a moat to keep enemies out. Inside, it was often cold and dark. A house today, by contrast, is usually made of brick or wood and has big windows. Instead of protection from armies, it is built for comfort, with heating, lights and running water.",
+  },
+  {
+    task: "Use these notes to write a paragraph that compares rain and snow.",
+    source:
+      "Rain: drops of water; falls when air is warm enough; makes puddles; flows away quickly. Snow: ice crystals; falls when air is freezing; covers the ground in white; melts slowly. Both: come from clouds; give water to the land.",
+    model:
+      "Rain and snow both fall from clouds and give the land the water it needs. However, rain is made of drops of liquid water, while snow is made of tiny ice crystals. Rain falls when the air is warm enough, but snow falls only when the air is freezing. Rain makes puddles and flows away quickly. In contrast, snow covers the ground in a white blanket and melts slowly, sometimes over many weeks.",
+  },
+
+  {
+    task: "Use these notes to write a paragraph that compares a shark and a dolphin.",
+    source:
+      "Shark: a fish; breathes through gills; moves its tail side to side. Dolphin: a mammal; breathes air through a blowhole; moves its tail up and down; feeds milk to its babies. Both: live in the sea; fast swimmers; eat fish.",
+    model:
+      "Sharks and dolphins both live in the sea, swim fast and eat fish, but they are very different animals. A shark is a fish, so it breathes through gills under the water. A dolphin, however, is a mammal and must come to the surface to breathe air through the blowhole on its head. Sharks swing their tails from side to side, while dolphins move theirs up and down. Also, mother dolphins feed their babies milk, but sharks do not.",
+  },
 ];
 
 /** causeBank asks for a paragraph explaining causes and effects from notes, on the themes of the earth and the weather. */
@@ -403,6 +614,70 @@ const causeBank: readonly WritingItem[] = [
     model:
       "Many animals have camouflage because it helps them survive. Most predators find their food by looking for it. An animal whose colors match the leaves, sand or snow around it is hard to see, so it is less likely to be caught and eaten. Camouflage helps hunters too. Because a striped tiger blends into the tall grass, it can sneak close to its prey before the prey notices it.",
   },
+
+  {
+    task: "Use these notes to write a paragraph that explains how a rainbow forms.",
+    source:
+      "sun shines after rain; light passes through raindrops; drops bend the light; white light splits into colors; arc of seven colors",
+    model:
+      "A rainbow forms when sunlight and rain meet. After a shower, millions of raindrops still hang in the air. When the sun shines through them, each drop bends the light. Because white light is really made of many colors, the bending splits it apart. As a result, we see a bright arc of red, orange, yellow, green, blue, indigo and violet across the sky.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains why ice floats on water.",
+    source:
+      "water freezes into ice; ice takes up more space than water; ice is lighter for its size; ice stays on top; fish can live under frozen lakes",
+    model:
+      "Ice floats on water because of a surprising change that happens when water freezes. As water turns to ice, it spreads out and takes up more space. This makes ice lighter than the same amount of liquid water, so it rises to the top. Because of this, lakes freeze from the top down, and fish can keep swimming in the water underneath all winter.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains how plastic in the sea harms animals.",
+    source:
+      "plastic thrown away reaches rivers and the sea; turtles think bags are jellyfish; birds eat bits of plastic; animals get tangled in nets; many become sick or die",
+    model:
+      "Plastic that people throw away can do great harm to animals in the sea. Rivers carry bags, bottles and wrappers into the ocean. There, sea turtles mistake floating bags for jellyfish and swallow them. Seabirds eat small bits of plastic that look like food, and seals and fish get tangled in old nets. As a result, many sea animals become sick or die.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains why leaves change color in autumn.",
+    source:
+      "days get shorter and cooler; trees stop making green chlorophyll; green fades; yellow and orange colors show; leaves fall to save water",
+    model:
+      "Leaves change color in autumn because trees get ready for winter. As the days grow shorter and cooler, trees stop making chlorophyll, the green substance that helps them make food. When the green fades, yellow and orange colors that were hidden in the leaves begin to show. Soon after, the leaves fall, which helps the tree save water through the cold months.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains what happens when a tsunami reaches land.",
+    source:
+      "earthquake under the sea pushes water up; huge wave races across the ocean; water near the shore pulls back; giant wave rushes onto land; floods towns",
+    model:
+      "A tsunami can cause terrible damage when it reaches land. It begins when an earthquake under the sea suddenly pushes up a huge amount of water. The wave races across the ocean faster than a jet plane. As it nears the coast, the water first pulls back from the beach. Then a giant wall of water rushes onto the land, flooding towns and sweeping away buildings.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains how earthworms help the soil.",
+    source:
+      "earthworms dig tunnels; air and water reach the roots; they eat dead leaves; leave waste that feeds plants; healthier soil and stronger plants",
+    model:
+      "Earthworms are small, but they do important work for the soil. As they wriggle underground, they dig tunnels that let air and water reach plant roots. They also eat dead leaves and other rotting plants. The waste they leave behind is full of food for plants. Because of earthworms, the soil stays healthy and plants grow stronger.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains why we should wash our hands before eating.",
+    source:
+      "hands touch many things; germs too small to see stick to them; germs get into food and mouth; can make us sick; soap washes germs away",
+    model:
+      "Washing your hands before eating helps keep you healthy. During the day, your hands touch doors, desks, money and pets. Tiny germs, too small to see, stick to your skin. If you eat without washing, the germs can get onto your food and into your mouth, which can make you sick. Washing with soap and water removes the germs, so you can enjoy your meal safely.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains how a caterpillar becomes a butterfly.",
+    source:
+      "caterpillar hatches from an egg; eats leaves and grows; makes a chrysalis; body changes inside; butterfly comes out with wings",
+    model:
+      "A caterpillar goes through an amazing change to become a butterfly. First, it hatches from a tiny egg on a leaf. It eats and eats until it grows much bigger. Then it hangs upside down and makes a hard shell called a chrysalis. Inside, its body completely changes shape. Finally, the chrysalis cracks open, and a butterfly climbs out and spreads its wings.",
+  },
+  {
+    task: "Use these notes to write a paragraph that explains why the desert is hot by day and cold at night.",
+    source:
+      "few clouds in the desert; sun heats the sand strongly by day; dry air holds little heat; at night heat escapes into the sky; temperature drops quickly",
+    model:
+      "The desert is very hot in the day and cold at night for one main reason: there are few clouds. During the day, nothing blocks the sunshine, so the sand heats up quickly. However, the dry desert air cannot hold much heat. When the sun sets, the heat escapes straight up into the clear sky. As a result, the temperature drops quickly, and nights can be freezing.",
+  },
 ];
 
 /** describeBank asks for a description, on the themes of the night sky, nature and places. */
@@ -466,6 +741,47 @@ const describeBank: readonly WritingItem[] = [
     task: "Imagine you are standing beside a waterfall. Write a paragraph that describes what you see, hear and feel.",
     model:
       "Standing beside the waterfall, I can barely hear my own voice. The water roars as it tumbles over the cliff and crashes onto the rocks below. A cool, fine mist drifts up and dampens my face and arms. Where the sunlight hits the spray, a small rainbow glows in the air. The rocks under my feet are slippery and covered with soft green moss, as slick as soap.",
+  },
+
+  {
+    task: "Write a paragraph that describes a kitchen when a meal is being cooked.",
+    model:
+      "The kitchen is warm and full of noise when dinner is cooking. A big pot of soup bubbles on the stove, and steam fogs up the window. Onions sizzle in a pan, filling the air with a sweet, sharp smell that makes my stomach rumble. Knives tap on the cutting board as my dad chops carrots into orange coins. Everyone keeps peeking under the lids, hoping it is almost ready.",
+  },
+  {
+    task: "Write a paragraph that describes a snowy morning in your neighborhood.",
+    model:
+      "On a snowy morning, my street looks like a new place. A thick white blanket covers the cars, the fences and the roofs. Everything is quiet, as if the snow has swallowed all the sounds. The air is so cold that it stings my cheeks, and my breath puffs out in little clouds. The only marks in the snow are the tiny footprints of a bird hopping along the wall.",
+  },
+  {
+    task: "Write a paragraph that describes a classroom on the first day of school.",
+    model:
+      "On the first day of school, the classroom smells of new books and fresh paint. Bright posters cover the walls, and each desk has a name card waiting on it. Sunlight pours through the tall windows onto the shiny floor. Some children chat loudly with old friends, while others sit quietly, twisting their fingers. At the front, our teacher smiles and writes her name in big letters on the board.",
+  },
+  {
+    task: "Write a paragraph that describes a playground at the end of a busy day.",
+    model:
+      "At the end of the day, the playground is suddenly still. The swings sway gently in the breeze, as if someone has just jumped off. A forgotten red jumper hangs over the climbing frame. Candy wrappers and leaves skitter across the ground. The setting sun turns the slide gold, and the only sound is a dog barking somewhere far away.",
+  },
+  {
+    task: "Imagine you are exploring a cave. Write a paragraph that describes what you see, hear and feel.",
+    model:
+      "Inside the cave, it is so dark that I can only see what my flashlight shows. The walls are wet and shiny, and strange stone icicles hang from the ceiling. Somewhere deep inside, water drips slowly, plip, plip, plip, and each drop echoes. The air is cold and smells of damp earth. When I touch the rock, it feels smooth and slippery, and a shiver runs down my back.",
+  },
+  {
+    task: "Write a paragraph that describes a farm early in the morning.",
+    model:
+      "Early in the morning, the farm is just waking up. A rooster crows from the top of the fence, and the cows moo softly in the barn. Mist hangs low over the fields, and the grass is wet with dew that soaks my boots. The air smells of hay and fresh earth. In the distance, the farmer's tractor rumbles to life, ready for a long day of work.",
+  },
+  {
+    task: "Write a paragraph that describes a fireworks display at night.",
+    model:
+      "The fireworks begin with a loud bang that makes everyone jump. A golden flower bursts open in the black sky, and sparkles rain down slowly. Then come bright red stars, green spirals and white flashes that light up the faces in the crowd. The air smells of smoke, and every boom shakes my chest. When the last huge burst fades, everyone cheers and claps.",
+  },
+  {
+    task: "Write a paragraph that describes an old attic full of forgotten things.",
+    model:
+      "The attic is dusty and dim, lit only by one small round window. Old boxes are stacked high against the sloping walls, and a rocking chair sits in the corner with a torn blanket on it. Cobwebs stretch between the wooden beams. When I lift the lid of a trunk, the smell of old paper and mothballs drifts out. Inside lie faded photographs, a broken clock and a pair of tiny shoes.",
   },
 ];
 
