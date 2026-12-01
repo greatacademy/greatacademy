@@ -108,7 +108,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-maps", "words-of-land-and-water", "words-for-places-and-directions", "using-a-dictionary-and-glossary"],
       grammar: ["capitalizing-names-and-titles", "commas-in-dates-addresses-and-letters"],
-      reading: ["text-features", "fiction-and-nonfiction", "reading-a-letter"],
+      reading: ["reading-a-letter"],
       writing: ["parts-of-a-friendly-letter", "writing-a-friendly-letter"],
     },
     "our-world-on-a-map",

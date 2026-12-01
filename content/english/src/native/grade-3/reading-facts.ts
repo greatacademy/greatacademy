@@ -570,7 +570,7 @@ export const factTopics: readonly TopicDef[] = [
       "Fiction tells a made-up story; nonfiction gives facts about the real world.",
       "虚构作品讲编出来的故事；非虚构作品给出关于真实世界的事实。",
     ),
-    ["text-features"],
+    ["who-and-where-in-a-story"],
     [
       point(
         "telling-the-kind-of-text",

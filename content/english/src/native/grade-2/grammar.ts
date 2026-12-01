@@ -379,7 +379,7 @@ const owning = topic("grammar", {
     "You find a red mitten on the bench and ask, *Whose mitten is this?* Maya calls out, *That is **Maya's** mitten!* That tiny mark—an apostrophe plus *s* (**'s**)—shows who owns something.",
     "你在长椅上捡到一只红手套，问：*这是谁的手套？* 米娅喊道：*That is **Maya's** mitten!* 那个小小的撇号加 *s*（**'s**），用来说明东西属于谁。",
   ],
-  after: ["is-are-was-were"],
+  after: ["one-and-more-than-one"],
   xp: 10,
   points: [
     choose(

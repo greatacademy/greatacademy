@@ -39,6 +39,69 @@ export const NATIVE_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the answer say how the child felt about what happened, or what they thought of it?",
     quoteWhenMet: true,
   },
+  // Grade 1: a few sentences the child writes, or dictates, on their own. Spelling is not judged.
+  {
+    id: "g1-opinion-names",
+    version: "1",
+    question:
+      "Does the writing name the topic or the book it is about and state an opinion about it, such as what the child likes best or thinks?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-opinion-reason",
+    version: "1",
+    question: "Does the writing give at least one reason for the opinion, such as a sentence with because?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-opinion-closing",
+    version: "1",
+    question: "Does the writing end with a sentence that closes it, such as saying the opinion again or a last thought?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-facts-names",
+    version: "1",
+    question: "Does the writing name the topic it tells about?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-facts-some",
+    version: "1",
+    question: "Does the writing give at least two true facts about the topic?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "g1-facts-closing",
+    version: "1",
+    question:
+      "Does the writing end with a sentence that closes it, such as a last fact that sums up or what the child thinks of the topic?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-event-sequence",
+    version: "1",
+    question: "Does the writing tell two or more events in the order they happened?",
+    quoteWhenMet: false,
+  },
+  {
+    id: "g1-event-time-words",
+    version: "1",
+    question: "Does the writing use at least one word that signals the order of events, such as first, next, then, after or last?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-event-detail",
+    version: "1",
+    question: "Does the writing include at least one detail about what happened, such as what was seen or said or how the child felt?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g1-event-closing",
+    version: "1",
+    question: "Does the writing end with a sentence that closes the events, such as how it turned out or how the child felt at the end?",
+    quoteWhenMet: true,
+  },
   // Grades 3 to 5: a story.
   {
     id: "g35-narrative-situation",
