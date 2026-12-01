@@ -43,8 +43,8 @@ const units: readonly UnitDef[] = [
     t("Oceans and Ecosystems", "海洋与生态系统"),
     {
       words: ["words-of-ecosystems", "words-of-the-deep-sea", "words-of-tides-and-currents", "words-of-conservation"],
-      grammar: ["parallel-structure", "plurals-from-latin-and-greek"],
-      reading: [],
+      grammar: ["parallel-structure", "plurals-from-latin-and-greek", "simple-compound-and-complex-sentences"],
+      reading: ["citing-several-pieces-of-evidence", "comparing-texts-on-a-topic"],
       writing: ["cutting-wordiness"],
     },
     "life-in-the-ocean",
@@ -55,7 +55,12 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-the-renaissance", "words-of-science-in-the-renaissance", "words-of-artists-and-workshops", "latin-roots-4"],
       grammar: ["phrases-and-clauses", "adjective-and-adverb-clauses", "commas-with-interrupters"],
-      reading: ["how-individuals-and-events-interact", "tracing-a-scientific-idea-over-time"],
+      reading: [
+        "how-individuals-and-events-interact",
+        "tracing-a-scientific-idea-over-time",
+        "how-a-sonnet-or-soliloquy-works",
+        "allusion",
+      ],
       writing: ["organizing-by-category", "writing-an-informative-essay"],
     },
     "a-rebirth-of-ideas",
@@ -104,7 +109,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-science-fiction", "words-of-controlled-societies", "words-for-states-of-mind", "more-idioms"],
       grammar: ["shifts-in-verb-mood", "dangling-modifiers"],
-      reading: ["how-story-elements-interact", "contrasting-points-of-view", "how-dialogue-reveals-character"],
+      reading: ["how-story-elements-interact", "contrasting-points-of-view", "how-dialogue-reveals-character", "a-story-and-its-film"],
       writing: ["pacing-with-sentence-length", "writing-a-suspense-story"],
     },
     "tomorrows-worlds",
@@ -138,7 +143,7 @@ const units: readonly UnitDef[] = [
       words: ["words-of-news", "words-of-advertising", "words-of-the-internet", "euphemisms"],
       grammar: ["commonly-confused-words-3"],
       reading: ["advertising-techniques"],
-      writing: ["writing-a-headline-and-lead"],
+      writing: ["writing-a-headline-and-lead", "a-basic-citation", "avoiding-plagiarism", "a-research-project-with-follow-up-questions"],
     },
     undefined,
     "news-editor-headline",

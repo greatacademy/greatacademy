@@ -136,4 +136,26 @@ export const GRADE_7_CRITERIA: readonly CriterionDraft[] = [
     question: "Does the speech end with a call to action that tells listeners exactly what to do, and when or where?",
     quoteWhenMet: true,
   },
+  // A research project that raises further questions.
+  {
+    id: "g7-research-several-sources",
+    version: "1",
+    question:
+      "Does the report answer its research question from at least three sources, combining what they say instead of summarizing one after another, and credit each fact it takes with an in-text citation such as (Lee 42)?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g7-research-follow-up",
+    version: "1",
+    question:
+      "Does the report end with at least two focused questions for further research that grow out of what it found, each one specific enough that another short project could answer it?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g7-research-works-cited",
+    version: "1",
+    question:
+      "Does the report end with a list of works cited in which each source has its author, title, publisher or website and date in a consistent standard format?",
+    quoteWhenMet: false,
+  },
 ];

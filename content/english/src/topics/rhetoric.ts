@@ -904,7 +904,7 @@ export const rhetoricTopics: readonly TopicDef[] = [
       "Calling a seemingly generous rival's gift *'a Trojan horse'* packs a whole epic warning into three words. An **allusion** borrows the meaning of a well-known myth, book, or historical event without pausing to retell it.",
       "把对手看似慷慨的礼物称作“特洛伊木马”，短短几个字就装进了整部史诗的警示。**典故**正是借用广为人知的神话、典籍或历史事件来传递弦外之音，而不必从头讲起。",
     ),
-    prerequisites: ["symbolism"],
+    prerequisites: ["words-from-myths"],
     encompasses: [],
     xp: 14,
     knowledgePoints: [

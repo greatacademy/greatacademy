@@ -33,7 +33,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-for-literary-analysis", "words-of-tone-and-attitude", "words-of-narrative-craft"],
       grammar: ["semicolons-and-colons", "kinds-of-phrases"],
-      reading: ["characterization", "allusion", "the-cumulative-impact-of-word-choice"],
+      reading: ["characterization", "the-cumulative-impact-of-word-choice"],
       writing: ["an-analytical-thesis", "analysis-not-summary", "writing-a-literary-analysis-essay"],
     },
     "the-writers-craft",
@@ -94,7 +94,7 @@ const units: readonly UnitDef[] = [
       words: ["words-of-diet-and-health", "words-of-the-hospital", "words-of-the-body-and-brain"],
       grammar: ["possessives-before-gerunds", "brackets-in-quotations"],
       reading: ["weighing-health-claims"],
-      writing: ["writing-an-argument-with-sources", "avoiding-plagiarism"],
+      writing: ["writing-an-argument-with-sources"],
     },
     "food-health-and-the-body",
     "cafeteria-menu-hearing",

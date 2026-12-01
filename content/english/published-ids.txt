@@ -23,9 +23,12 @@ course english-phonics
 course english-pre-a1
 course english-toefl
 topic a-and-an choose do-not-leave-out
+topic a-basic-citation the-in-text-citation the-works-cited-entry
 topic a-or-an a-or-an-before-a-word a-or-an-with-a-describing-word
+topic a-research-project-with-follow-up-questions answering-and-asking-further
 topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
 topic a-short-research-project-grade-6 answering-a-research-question
+topic a-story-and-its-film what-the-camera-does
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
 topic a1-answering-all-about-me say
 topic a1-answering-clothes-and-shopping say
@@ -561,6 +564,7 @@ topic choosing-the-subordinating-conjunction fixing-the-wrong-conjunction the-co
 topic choosing-transitions transitions-of-meaning transitions-of-time
 topic citing-in-mla-and-apa in-text-citations reference-entries
 topic citing-lines-of-plays-and-poems the-correct-citation what-the-citation-tells
+topic citing-several-pieces-of-evidence evidence-that-points-the-same-way
 topic citing-textual-evidence explaining-the-quotation the-quotation-that-proves
 topic claims finding-the-claim precise-claims
 topic claims-in-topic-sentences the-topic-sentence-that-fits what-opens-the-paragraph
@@ -953,6 +957,7 @@ topic hooks-for-an-opening the-hook-that-fits the-kind-of-hook
 topic how-a-paragraph-is-built how-the-idea-is-developed the-job-of-the-sentence
 topic how-a-scene-or-stanza-fits the-job-of-the-part
 topic how-a-sentence-fits-the-whole the-job-of-a-sentence the-sentence-that-fits
+topic how-a-sonnet-or-soliloquy-works finding-the-turn what-the-form-does
 topic how-a-speaker-builds-an-argument the-move-the-speaker-makes where-the-line-belongs
 topic how-a-theme-develops stating-the-theme where-the-theme-grows
 topic how-actions-move-the-plot if-they-had-acted-differently what-an-action-causes

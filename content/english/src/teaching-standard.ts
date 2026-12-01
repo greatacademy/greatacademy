@@ -2092,4 +2092,9 @@ export const taughtTopics: readonly string[] = [
   "checking-a-word-in-a-dictionary",
   "word-relationships",
   "a-short-research-project-grade-6",
+  "citing-several-pieces-of-evidence",
+  "how-a-sonnet-or-soliloquy-works",
+  "a-story-and-its-film",
+  "a-basic-citation",
+  "a-research-project-with-follow-up-questions",
 ];

@@ -13,6 +13,8 @@ import { whatMoneyDoes } from "./reading-money.ts";
 import { aRebirthOfIdeas } from "./reading-renaissance.ts";
 import { voicesForChange } from "./reading-rights.ts";
 import { goldSaltAndBooks } from "./reading-sahel.ts";
+import { researchTopics7 } from "./research.ts";
+import { standards7 } from "./standards.ts";
 import { wordStudyTopics7 } from "./word-study.ts";
 import { batchTopics7, vocabulary7 } from "./words.ts";
 import { writingTopics7a } from "./writing-a.ts";
@@ -34,6 +36,8 @@ export const grade7: Pack = {
     ...writingTopics7b,
     ...writingJudgedTopics7a,
     ...writingJudgedTopics7b,
+    ...standards7,
+    ...researchTopics7,
   ],
   reading: [aRebirthOfIdeas, goldSaltAndBooks, theInvisibleEnemy, whatMoneyDoes, tomorrowsWorlds, voicesForChange, takingToTheAir],
   lexicon: lexicon7,

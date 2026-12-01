@@ -48,8 +48,8 @@ const units: readonly UnitDef[] = [
     t("Machines That Changed the World", "改变世界的机器"),
     {
       words: ["words-of-technology", "words-of-engines", "words-of-computers", "words-of-the-machine-age"],
-      grammar: ["simple-compound-and-complex-sentences", "commas-in-complex-sentences", "choosing-the-subordinating-conjunction"],
-      reading: ["comparing-texts-on-a-topic", "how-a-paragraph-is-built"],
+      grammar: ["commas-in-complex-sentences", "choosing-the-subordinating-conjunction"],
+      reading: ["how-a-paragraph-is-built"],
       writing: ["combining-sentences-in-your-own-words", "introductions-and-conclusions", "summarizing-a-technical-text"],
     },
     "machines-that-changed-the-world",
