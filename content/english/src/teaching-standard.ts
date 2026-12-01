@@ -2107,4 +2107,7 @@ export const taughtTopics: readonly string[] = [
   "how-an-author-transforms-a-source",
   "reading-a-whole-play",
   "a-literary-analysis-of-a-whole-work",
+  "reading-a-seminal-us-speech",
+  "a-text-in-two-mediums",
+  "a-sustained-research-paper-grade-10",
 ];

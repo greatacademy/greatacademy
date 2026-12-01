@@ -32,7 +32,7 @@ const units: readonly UnitDef[] = [
     t("Rights and Laws", "权利与法律"),
     {
       words: ["words-of-government-and-law"],
-      grammar: ["absolute-phrases"],
+      grammar: [],
       reading: [],
       writing: ["writing-an-argumentative-essay"],
     },

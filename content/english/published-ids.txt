@@ -32,6 +32,8 @@ topic a-sentence-tells-a-whole-idea finishing-a-sentence is-it-a-whole-sentence
 topic a-short-research-project-grade-6 answering-a-research-question
 topic a-story-and-its-film what-the-camera-does
 topic a-subject-in-two-mediums what-the-medium-can-do what-the-second-version-changes
+topic a-sustained-research-paper-grade-10 synthesizing-the-sources
+topic a-text-in-two-mediums naming-the-medium what-each-account-emphasizes
 topic a1-answering-all-about-me say
 topic a1-answering-clothes-and-shopping say
 topic a1-answering-food-and-drink say
@@ -1228,6 +1230,7 @@ topic reading-a-passage-fluently-grade-4 reading-at-pace
 topic reading-a-passage-fluently-grade-5 reading-at-pace
 topic reading-a-research-paper the-parts-of-a-paper where-to-look
 topic reading-a-scene-of-shakespeare the-line-in-plain-english who-is-the-speech-for
+topic reading-a-seminal-us-speech naming-the-speaker what-the-passage-does
 topic reading-a-table comparing-values finding-a-value
 topic reading-a-timeline how-long-apart which-came-first
 topic reading-a-whole-play what-this-part-does which-act
@@ -2701,6 +2704,8 @@ passage life-in-sparta
 passage life-in-the-sahara
 passage life-on-a-manor
 passage light-travels
+passage lincolns-second-inaugural-and-the-war-came
+passage lincolns-second-inaugural-with-malice-toward-none
 passage living-on-light
 passage living-on-the-ice
 passage living-with-a-restless-planet

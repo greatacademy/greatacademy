@@ -9,11 +9,11 @@ const grammar = t("Grammar", "语法");
 const reading = t("Reading", "阅读");
 const writing = t("Writing", "写作");
 
-/** unit builds a unit of four modules on a theme, leaving out a module with no topics, a missing reading unit and a missing conversation. */
+/** unit builds a unit of four modules on a theme, with one reading unit or several, leaving out a module with no topics, a missing reading unit and a missing conversation. */
 const unit = (
   title: Text,
   parts: { words: string[]; grammar: string[]; reading: string[]; writing: string[] },
-  readingUnit: string | undefined,
+  readingUnit: string | readonly string[] | undefined,
   conversation?: string,
 ): UnitDef => ({
   title,
@@ -23,7 +23,7 @@ const unit = (
     { title: reading, topics: parts.reading },
     { title: writing, topics: parts.writing },
   ].filter((m) => m.topics.length > 0),
-  ...(readingUnit === undefined ? {} : { reading: [readingUnit] }),
+  ...(readingUnit === undefined ? {} : { reading: typeof readingUnit === "string" ? [readingUnit] : [...readingUnit] }),
   ...(conversation === undefined ? {} : { conversation }),
 });
 
@@ -33,10 +33,17 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-rhetoric", "words-of-argument-and-reasoning"],
       grammar: ["parallelism-and-antithesis"],
-      reading: ["rhetorical-situation", "rhetorical-appeals", "rhetorical-devices", "logical-fallacies", "evaluating-sources"],
+      reading: [
+        "rhetorical-situation",
+        "rhetorical-appeals",
+        "rhetorical-devices",
+        "logical-fallacies",
+        "evaluating-sources",
+        "reading-a-seminal-us-speech",
+      ],
       writing: ["writing-a-rhetorical-analysis"],
     },
-    "voices-of-persuasion",
+    ["voices-of-persuasion", "lincolns-second-inaugural"],
     "speech-coaching-session",
   ),
   unit(
@@ -76,7 +83,7 @@ const units: readonly UnitDef[] = [
     t("The Natural World", "自然世界"),
     {
       words: ["words-of-ecology-and-climate", "words-of-landscapes-and-weather"],
-      grammar: ["subordination-for-emphasis"],
+      grammar: ["subordination-for-emphasis", "absolute-phrases"],
       reading: ["extended-metaphor"],
       writing: ["choosing-precise-diction", "writing-a-descriptive-essay-on-a-place", "replacing-cliches"],
     },
@@ -88,7 +95,7 @@ const units: readonly UnitDef[] = [
     {
       words: ["words-of-journalism-and-ethics", "words-of-media-and-attention"],
       grammar: ["cohesion-old-before-new"],
-      reading: ["identifying-bias-in-the-news", "how-numbers-can-mislead"],
+      reading: ["identifying-bias-in-the-news", "how-numbers-can-mislead", "a-text-in-two-mediums"],
       writing: ["keeping-an-objective-tone", "writing-an-editorial"],
     },
     "media-and-truth",
@@ -100,7 +107,12 @@ const units: readonly UnitDef[] = [
       words: ["words-of-economics", "words-of-careers-and-employment"],
       grammar: ["agreement-in-hard-cases"],
       reading: [],
-      writing: ["showing-qualifications-with-evidence", "writing-a-letter-of-application"],
+      writing: [
+        "showing-qualifications-with-evidence",
+        "writing-a-letter-of-application",
+        "citing-in-mla-and-apa",
+        "a-sustained-research-paper-grade-10",
+      ],
     },
     "money-and-work",
     "summer-job-interview",

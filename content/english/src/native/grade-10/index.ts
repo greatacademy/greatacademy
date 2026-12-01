@@ -10,11 +10,14 @@ import { lexicon10 } from "./lexicon.ts";
 import { readingTopics10a } from "./reading-a.ts";
 import { ambitionAndPower } from "./reading-ambition.ts";
 import { readingTopics10b } from "./reading-b.ts";
+import { lincolnsSecondInaugural } from "./reading-lincoln.ts";
 import { mediaAndTruth } from "./reading-media.ts";
 import { moneyAndWork } from "./reading-money.ts";
 import { theNaturalWorld } from "./reading-nature.ts";
 import { satireAndHumor } from "./reading-satire.ts";
 import { warAndMemory } from "./reading-war.ts";
+import { researchTopics10 } from "./research.ts";
+import { standards10 } from "./standards.ts";
 import { wordStudyTopics10 } from "./word-study.ts";
 import { batchTopics10, vocabulary10 } from "./words.ts";
 import { writingTopics10 } from "./writing.ts";
@@ -35,8 +38,10 @@ export const grade10: Pack = {
     ...writingTopics10,
     ...judgedTopics10a,
     ...judgedTopics10b,
+    ...standards10,
+    ...researchTopics10,
   ],
-  reading: [ambitionAndPower, warAndMemory, theNaturalWorld, mediaAndTruth, moneyAndWork, satireAndHumor],
+  reading: [ambitionAndPower, warAndMemory, theNaturalWorld, mediaAndTruth, moneyAndWork, satireAndHumor, lincolnsSecondInaugural],
   lexicon: lexicon10,
   courses: [courseGrade10],
   conversations: conversations10,

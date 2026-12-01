@@ -131,7 +131,7 @@ const units: readonly UnitDef[] = [
       ],
       grammar: ["stacks-of-nouns"],
       reading: [],
-      writing: ["citing-in-mla-and-apa"],
+      writing: [],
     },
     undefined,
   ),

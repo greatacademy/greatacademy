@@ -247,8 +247,8 @@ export const grammarTopicsCollege: readonly TopicDef[] = [
       "Compare *(Chen, 2021, p. 48)* with *(Chen 48)*: APA puts the publication year front and center because scientific evidence dates quickly, while MLA drops the year and comma to spotlight the page. In this topic, you format both in-text citations and full reference entries in APA and MLA.",
       "比较 *(Chen, 2021, p. 48)* 与 *(Chen 48)*：APA 把年份放在醒目位置，因为科研证据讲究时效；MLA 则省去逗号与年份，直指页码。本主题带你掌握 APA 和 MLA 的文内引注与参考文献条目格式。",
     ),
-    prerequisites: ["quoting-and-paraphrasing"],
-    encompasses: [{ topic: "quoting-and-paraphrasing", weight: 0.2 }],
+    prerequisites: ["a-basic-citation"],
+    encompasses: [{ topic: "a-basic-citation", weight: 0.2 }],
     xp: 14,
     strand: "writing",
     knowledgePoints: [

@@ -133,4 +133,19 @@ export const GRADE_10_CRITERIA: readonly CriterionDraft[] = [
       "Does the satire keep the form named in the task and a straight-faced voice in which the speaker treats the folly as sensible, without stepping out to explain the joke?",
     quoteWhenMet: true,
   },
+  // A sustained research paper.
+  {
+    id: "g10-research-narrowed",
+    version: "1",
+    question:
+      "Does the paper narrow the broad subject given in the task to a focused question of its own that the sources can answer, and state that question in its introduction?",
+    quoteWhenMet: true,
+  },
+  {
+    id: "g10-research-synthesis",
+    version: "1",
+    question:
+      "Does the paper bring its sources together, with body paragraphs built around points rather than sources, each citing at least two sources and saying where they agree, differ or fill each other's gaps, rather than reporting one source after another?",
+    quoteWhenMet: true,
+  },
 ];
