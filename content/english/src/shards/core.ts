@@ -8,6 +8,7 @@ import { deepen } from "../native/grade-5/kit.ts";
 import { inStrand } from "../pack.ts";
 import { englishPacks } from "../packs.ts";
 import { produce, producedByPrefix, producedPoints } from "../produced.ts";
+import { withReadability } from "../readability.ts";
 import { baseReading } from "../reading/base.ts";
 import { argumentTopics } from "../topics/argument.ts";
 import { clauseTopics } from "../topics/grammar-clauses.ts";
@@ -65,6 +66,6 @@ export const coreShardTopics: readonly TopicDef[] = produce(
 );
 
 /** coreShardReading are the reading units held by the `core` shard. */
-export const coreShardReading: readonly ReadingUnitDef[] = withRecordings(
-  withCovers([...baseReading, ...englishPacks.flatMap((pack) => pack.reading)]),
+export const coreShardReading: readonly ReadingUnitDef[] = withReadability(
+  withRecordings(withCovers([...baseReading, ...englishPacks.flatMap((pack) => pack.reading)])),
 );

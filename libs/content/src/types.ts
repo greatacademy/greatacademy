@@ -373,6 +373,11 @@ export interface PassageDef {
   readonly audio?: string;
   /** accent names the accent the recording is read in when it is not the subject's usual one, shown beside its player. */
   readonly accent?: Text;
+  /**
+   * readability is how hard the body is to read, as a school grade level computed by a published formula the subject
+   * chooses, set when the subject is built.
+   */
+  readonly readability?: number;
 }
 
 /** ReadingUnitDef is a sequence of passages on one domain: each is offered after the one before it, which makes it easier to read. */
