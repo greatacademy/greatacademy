@@ -165,10 +165,13 @@ topic a2-speaking-travel-and-holidays read repeat
 topic a2-words-adverbs complete meaning spell
 topic a2-words-ambitions complete meaning spell
 topic a2-words-animal-life complete meaning spell
+topic a2-words-around-the-house complete meaning spell
 topic a2-words-at-the-doctor complete meaning spell
 topic a2-words-body-2 complete meaning spell
+topic a2-words-body-and-health complete meaning spell
 topic a2-words-business-and-work complete meaning spell
 topic a2-words-causes-and-effects complete meaning spell
+topic a2-words-clothes-sizes-and-weights complete meaning spell
 topic a2-words-common-words complete meaning spell
 topic a2-words-communication complete meaning spell
 topic a2-words-community-actions complete meaning spell
@@ -185,6 +188,7 @@ topic a2-words-feelings-2 complete meaning spell
 topic a2-words-feelings-and-character complete meaning spell
 topic a2-words-festivals complete meaning spell
 topic a2-words-fit-and-brave complete meaning spell
+topic a2-words-fixing-and-making complete meaning spell
 topic a2-words-future complete meaning spell
 topic a2-words-games complete meaning spell
 topic a2-words-growing-up-and-community complete meaning spell
@@ -201,6 +205,7 @@ topic a2-words-living-together complete meaning spell
 topic a2-words-machines complete meaning spell
 topic a2-words-machines-and-messages complete meaning spell
 topic a2-words-materials complete meaning spell
+topic a2-words-meat-fruit-and-vegetables complete meaning spell
 topic a2-words-money complete meaning spell
 topic a2-words-money-and-numbers complete meaning spell
 topic a2-words-money-and-things-we-use complete meaning spell
@@ -212,6 +217,7 @@ topic a2-words-papers-and-forms complete meaning spell
 topic a2-words-past-time complete meaning spell
 topic a2-words-people-around complete meaning spell
 topic a2-words-people-together complete meaning spell
+topic a2-words-people-we-meet complete meaning spell
 topic a2-words-pets complete meaning spell
 topic a2-words-places-to-visit complete meaning spell
 topic a2-words-plants complete meaning spell
@@ -223,6 +229,7 @@ topic a2-words-rules-and-leaders complete meaning spell
 topic a2-words-school-and-work-tasks complete meaning spell
 topic a2-words-science-and-the-planet complete meaning spell
 topic a2-words-shops complete meaning spell
+topic a2-words-snacks-and-the-kitchen complete meaning spell
 topic a2-words-sounds-and-messages complete meaning spell
 topic a2-words-space complete meaning spell
 topic a2-words-sports complete meaning spell
@@ -232,6 +239,8 @@ topic a2-words-taste complete meaning spell
 topic a2-words-technology complete meaning spell
 topic a2-words-the-earth-and-science complete meaning spell
 topic a2-words-things-we-buy complete meaning spell
+topic a2-words-times-and-days complete meaning spell
+topic a2-words-town-and-country complete meaning spell
 topic a2-words-transport complete meaning spell
 topic a2-words-trips-and-history complete meaning spell
 topic a2-words-useful-words complete meaning spell

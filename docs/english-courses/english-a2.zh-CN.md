@@ -6,7 +6,7 @@
 - **级别：** CEFR A2，面向以英语为外语的学习者
 - **先修：** 初级，或掌握一般现在时、现在进行时、*was* 和 *were* 以及约 600 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 120 个知识点（词汇 83 个，语法 22 个，写作 15 个）· 905 个词条，本级结束时累计 1648 个
+- **规模：** 12 个单元 · 129 个知识点（词汇 92 个，语法 22 个，写作 15 个）· 1007 个词条，本级结束时累计 1750 个
 
 ## 目标
 
@@ -25,6 +25,7 @@
 **词汇**
 
 - `a2-words-past-time` 表示过去的词 (9): once, recently, soon, suddenly, finally, during, while, until, upon
+- `a2-words-times-and-days` 时间和日子 (12): a.m., p.m., noon, tonight, weekday (weekdays), daily, everyday, usual, period (periods), ahead, continue (continues, continued, continuing), remain (remains, remained, remaining)
 - `a2-words-relatives` 亲戚 (9): grandparent (grandparents), son (sons), daughter (daughters), husband (husbands), wife (wives), relative (relatives), married, born, marry (marries, marrying)
 - `a2-words-events` 发生的事 (9): happen (happens, happened, happening), event (events), plan (plans, planned, planning), decide (decides, decided, deciding), forget (forgets, forgot, forgotten, forgetting), remember (remembers, remembered, remembering), lose (loses, lost, losing), break (breaks, broke, broken, breaking), drop (drops, dropped, dropping)
 - `a2-words-weekend` 周末 (11): relax (relaxes, relaxed, relaxing), spend (spends, spent, spending), rest (rests, rested, resting), picnic (picnics), camp (camps, camped, camping), tent (tents), hike (hikes, hiked, hiking), gallery (galleries), crowd (crowds), bored, boring
@@ -59,6 +60,7 @@
 - `a2-words-at-the-doctor` 看医生 (11): appointment (appointments), problem (problems), temperature (temperatures), pill (pills), pharmacy (pharmacies), ambulance (ambulances), emergency (emergencies), patient (patients), check (checks, checked, checking), serious, terrible
 - `a2-words-illness-and-safety` 生病和安全 (12): illness (illnesses), disease (diseases), virus (viruses), sore (sorer, sorest), bleed (bleeds, bled, bleeding), x-ray (x-rays), medical, awake, normal, safety, fat (fatter, fattest, fats), snack (snacks)
 - `a2-words-causes-and-effects` 好处和坏处 (9): avoid (avoids, avoided, avoiding), benefit (benefits), cause (causes, caused, causing), effect (effects), harm (harms, harmed, harming), increase (increases, increased, increasing), reduce (reduces, reduced, reducing), risk (risks), suffer (suffers, suffered, suffering)
+- `a2-words-body-and-health` 身体和健康 (12): ache (aches, ached, aching), blind, deaf, cancer, wound (wounds, wounded), pale (paler, palest), slim (slimmer, slimmest), height (heights), weigh (weighs, weighed, weighing), asleep, aid, treat (treats, treated, treating)
 
 **语法**
 
@@ -84,9 +86,11 @@
 - `a2-words-neighborhood` 街坊 (11): neighbor (neighbors), neighborhood (neighborhoods), area (areas), village (villages), center (centers), local, square (squares), market (markets), fountain (fountains), church (churches), bakery (bakeries)
 - `a2-words-community-actions` 帮忙 (9): join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing), fill (fills, filled, filling)
 - `a2-words-people-around` 身边的人 (11): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, lonely
+- `a2-words-people-we-meet` 我们遇到的人 (11): sir, madam, gentleman (gentlemen), lady (ladies), elder (elders), junior, fireman (firemen), policeman (policemen, policewoman, policewomen), postman (postmen), fool (fools, fooled, fooling), nod (nods, nodded, nodding)
 - `a2-words-rules-and-leaders` 规则和领导者 (9): president (presidents), vote (votes, voted, voting), judge (judges, judged, judging), lawyer (lawyers), steal (steals, stole, stolen, stealing), punish (punishes, punished, punishing), state (states, stated, stating), society (societies), pressure (pressures)
 - `a2-words-growing-up-and-community` 成长和社区 (10): action (actions), community (communities), encourage (encourages, encouraged, encouraging), government (governments), public, adult (adults), birth (births), death (deaths), teenage, youth
 - `a2-words-describing-places` 描述地方 (10): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), danger (dangers)
+- `a2-words-around-the-house` 家里家外 (13): mirror (mirrors), bath (baths), tap (taps, tapped, tapping), housework, mess, rubbish, lock (locks, locked, locking), key (keys), knock (knocks, knocked, knocking), shut (shuts, shutting), yard (yards), alarm (alarms), separate (separates, separated, separating)
 - `a2-words-pronouns` mine、yours 和 myself (12): mine, yours, hers, ours, theirs, myself, yourself, himself, herself, itself, ourselves, themselves
 
 **语法**
@@ -114,6 +118,8 @@
 
 - `a2-words-cooking` 烹饪 (11): recipe (recipes), boil (boils, boiled, boiling), fry (fries, fried, frying), bake (bakes, baked, baking), mix (mixes, mixed, mixing), add (adds, added, adding), pour (pours, poured, pouring), heat (heats, heated, heating), slice (slices), oven (ovens), pan (pans)
 - `a2-words-ingredients` 食材 (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
+- `a2-words-meat-fruit-and-vegetables` 肉、水果和蔬菜 (10): beef, pork, mutton, cabbage (cabbages), cucumber (cucumbers), pear (pears), strawberry (strawberries), watermelon (watermelons), tofu, yogurt
+- `a2-words-snacks-and-the-kitchen` 点心和厨房 (11): biscuit (biscuits), pancake (pancakes), pie (pies), porridge, hamburger (hamburgers), chip (chips), fridge (fridges), pot (pots), packet (packets), basket (baskets), dining
 - `a2-words-taste` 味道 (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
 - `a2-words-quantities` 数量 (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra
 - `a2-words-eating-out-and-meeting-people` 外出吃饭和与人见面 (9): bill (bills), chopsticks, menu (menus), serve (serves, served, serving), accept (accepts, accepted, accepting), conversation (conversations), greet (greets, greeted, greeting), refuse (refuses, refused, refusing), situation (situations)
@@ -200,6 +206,7 @@
 - `a2-words-trips-and-history` 旅行和历史 (9): tour (tours), explore (explores, explored, exploring), ancient, cancel (cancels, canceled, canceling), line (lines), rush (rushes, rushed, rushing), era (eras), century (centuries), convenient
 - `a2-words-wars-and-disasters` 战争和灾难 (12): war (wars), peace, army (armies), soldier (soldiers), enemy (enemies), victory (victories), appear (appears, appeared, appearing), burn (burns, burned, burning), disaster (disasters), rise (rises, risen, rising), spread (spreads, spreading), survive (survives, survived, surviving)
 - `a2-words-countries-and-directions` 国家和方向 (10): capital (capitals), citizen (citizens), foreign, nation (nations), population (populations), block (blocks), east, north, south, west
+- `a2-words-town-and-country` 城市和乡村 (13): countryside, landscape (landscapes), soil, railway (railways), truck (trucks), underground, central, flat (flats, flatter, flattest), direct, reach (reaches, reached, reaching), enter (enters, entered, entering), anywhere, somewhere
 - `a2-words-transport` 交通 (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
 - `a2-words-future` 将来 (9): future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
 
@@ -255,7 +262,9 @@
 - `a2-words-money` 钱 (12): cash, coin (coins), credit, change (changes, changed, changing), cent (cents), wallet (wallets), save (saves, saved, saving), lend (lends, lent, lending), rich (richer, richest), poor (poorer, poorest), cost (costs, costing), thousand (thousands)
 - `a2-words-shops` 商店 (12): mall (malls), bookstore (bookstores), customer (customers), cashier (cashiers), receipt (receipts), discount (discounts), sale (sales), bargain (bargains), choose (chooses, chose, chosen, choosing), order (orders, ordered, ordering), deliver (delivers, delivered, delivering), choice (choices)
 - `a2-words-things-we-buy` 我们买的东西 (10): ring (rings), necklace (necklaces), glove (gloves), scarf (scarves), boot (boots), belt (belts), sunglasses, uniform (uniforms), jeans, pocket (pockets)
+- `a2-words-clothes-sizes-and-weights` 衣服、尺寸和重量 (9): blouse (blouses), silk, suit (suits, suited), smooth (smoother, smoothest), medium, pound (pounds), ton (tons), wide (wider, widest), narrow (narrower, narrowest)
 - `a2-words-materials` 材料 (10): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), thick (thicker, thickest)
+- `a2-words-fixing-and-making` 修修做做 (11): rope (ropes), glue (glues, glued, gluing), scissors, tape (tapes, taped), cover (covers, covered, covering), hang (hangs, hung, hanging), stick (sticks, sticking), tie (ties, tied, tying), hole (holes), set (sets), blow (blows, blew, blown, blowing)
 - `a2-words-money-and-things-we-use` 钱和我们用的东西 (10): account (accounts), afford (affords, afforded, affording), interest (interests), offer (offers, offered, offering), quality (qualities), produce (produces, produced, producing), digital, private, personal, program (programs)
 - `a2-words-business-and-work` 生意和工作 (13): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), loss (losses), budget (budgets), attend (attends, attended, attending), complete (completes, completed, completing), deal (deals, dealt, dealing), lead (leads, led, leading), manage (manages, managed, managing), prepare (prepares, prepared, preparing)
 - `a2-words-money-and-numbers` 金钱和数字 (13): charity (charities), count (counts, counted, counting), divide (divides, divided, dividing), donate (donates, donated, donating), spare (sparer, sparest), necessary, value (values), worth, wealth, average (averages), double (doubles, doubled, doubling), percent, total (totals)
@@ -380,6 +389,7 @@
 | 知识点 | 技能 | 单元 | 先修 |
 | :--- | :--- | :--- | :--- |
 | `a2-words-past-time` | 词汇 | 1 | `a1-words-time` |
+| `a2-words-times-and-days` | 词汇 | 1 | `a2-words-past-time` |
 | `a2-words-relatives` | 词汇 | 1 | `pre-a1-words-family` |
 | `a2-words-events` | 词汇 | 1 | `a2-words-past-time` |
 | `a2-words-weekend` | 词汇 | 1 | `a2-words-events` |
@@ -395,15 +405,18 @@
 | `a2-words-at-the-doctor` | 词汇 | 2 | `a2-words-staying-well` |
 | `a2-words-illness-and-safety` | 词汇 | 2 | `a2-words-health` |
 | `a2-words-causes-and-effects` | 词汇 | 2 | `a2-words-illness-and-safety` |
+| `a2-words-body-and-health` | 词汇 | 2 | `a2-words-causes-and-effects` |
 | `should-and-must` | 语法 | 2 | `can-for-ability`、`a2-words-staying-well` |
 | `have-to` | 语法 | 2 | `should-and-must`、`third-person-s` |
 | `writing-advice-with-should` | 写作 | 2 | `should-and-must`、`joining-with-and-but-or` |
 | `a2-words-neighborhood` | 词汇 | 3 | `a1-words-town` |
 | `a2-words-community-actions` | 词汇 | 3 | `a2-words-neighborhood` |
 | `a2-words-people-around` | 词汇 | 3 | `a2-words-community-actions` |
+| `a2-words-people-we-meet` | 词汇 | 3 | `a2-words-people-around` |
 | `a2-words-rules-and-leaders` | 词汇 | 3 | `a2-words-people-around` |
 | `a2-words-growing-up-and-community` | 词汇 | 3 | `a2-words-rules-and-leaders` |
 | `a2-words-describing-places` | 词汇 | 3 | `a2-words-people-around` |
+| `a2-words-around-the-house` | 词汇 | 3 | `a2-words-describing-places` |
 | `a2-words-pronouns` | 词汇 | 3 | `pre-a1-words-my-and-your` |
 | `comparatives-and-superlatives`（已有） | 语法 | 3 | `adjectives-and-adverbs` |
 | `possessive-pronouns` | 语法 | 3 | `my-your-his-her`、`a2-words-pronouns` |
@@ -412,6 +425,8 @@
 | `writing-a-description-of-a-place` | 写作 | 3 | `writing-comparisons`、`writing-about-a-room` |
 | `a2-words-cooking` | 词汇 | 4 | `a1-words-meals` |
 | `a2-words-ingredients` | 词汇 | 4 | `a2-words-cooking` |
+| `a2-words-meat-fruit-and-vegetables` | 词汇 | 4 | `a2-words-ingredients` |
+| `a2-words-snacks-and-the-kitchen` | 词汇 | 4 | `a2-words-meat-fruit-and-vegetables` |
 | `a2-words-taste` | 词汇 | 4 | `a2-words-ingredients` |
 | `a2-words-quantities` | 词汇 | 4 | `a2-words-taste` |
 | `a2-words-eating-out-and-meeting-people` | 词汇 | 4 | `a2-words-quantities` |
@@ -441,6 +456,7 @@
 | `a2-words-trips-and-history` | 词汇 | 7 | `a2-words-places-to-visit` |
 | `a2-words-wars-and-disasters` | 词汇 | 7 | `a2-words-trips-and-history` |
 | `a2-words-countries-and-directions` | 词汇 | 7 | `a2-words-wars-and-disasters` |
+| `a2-words-town-and-country` | 词汇 | 7 | `a2-words-countries-and-directions` |
 | `a2-words-transport` | 词汇 | 7 | `a2-words-places-to-visit` |
 | `a2-words-future` | 词汇 | 7 | `a2-words-transport` |
 | `be-going-to` | 语法 | 7 | `present-continuous`、`a2-words-holidays` |
@@ -458,7 +474,9 @@
 | `a2-words-money` | 词汇 | 9 | `a1-words-shopping` |
 | `a2-words-shops` | 词汇 | 9 | `a2-words-money` |
 | `a2-words-things-we-buy` | 词汇 | 9 | `a2-words-shops` |
+| `a2-words-clothes-sizes-and-weights` | 词汇 | 9 | `a2-words-things-we-buy` |
 | `a2-words-materials` | 词汇 | 9 | `a2-words-things-we-buy` |
+| `a2-words-fixing-and-making` | 词汇 | 9 | `a2-words-materials` |
 | `a2-words-money-and-things-we-use` | 词汇 | 9 | `a2-words-money` |
 | `a2-words-business-and-work` | 词汇 | 9 | `a2-words-money-and-things-we-use` |
 | `a2-words-money-and-numbers` | 词汇 | 9 | `a2-words-business-and-work` |

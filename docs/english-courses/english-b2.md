@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 139 topics (110 of vocabulary, 16 of grammar, 13 of writing) · 1298 headwords, 3764 by the end of the level
+- **Size:** 10 units · 139 topics (110 of vocabulary, 16 of grammar, 13 of writing) · 1298 headwords, 3866 by the end of the level
 
 ## Aim
 

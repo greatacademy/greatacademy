@@ -6,7 +6,7 @@
 - **Level:** CEFR A2, for learners of English as a foreign language
 - **Prerequisite(s):** A1, or the present simple and continuous, *was* and *were*, and about 600 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 120 topics (83 of vocabulary, 22 of grammar, 15 of writing) · 905 headwords, 1648 by the end of the level
+- **Size:** 12 units · 129 topics (92 of vocabulary, 22 of grammar, 15 of writing) · 1007 headwords, 1750 by the end of the level
 
 ## Aim
 
@@ -25,6 +25,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a2-words-past-time` Words for the Past (9): once, recently, soon, suddenly, finally, during, while, until, upon
+- `a2-words-times-and-days` Times and Days (12): a.m., p.m., noon, tonight, weekday (weekdays), daily, everyday, usual, period (periods), ahead, continue (continues, continued, continuing), remain (remains, remained, remaining)
 - `a2-words-relatives` Relatives (9): grandparent (grandparents), son (sons), daughter (daughters), husband (husbands), wife (wives), relative (relatives), married, born, marry (marries, marrying)
 - `a2-words-events` Things That Happen (9): happen (happens, happened, happening), event (events), plan (plans, planned, planning), decide (decides, decided, deciding), forget (forgets, forgot, forgotten, forgetting), remember (remembers, remembered, remembering), lose (loses, lost, losing), break (breaks, broke, broken, breaking), drop (drops, dropped, dropping)
 - `a2-words-weekend` The Weekend (11): relax (relaxes, relaxed, relaxing), spend (spends, spent, spending), rest (rests, rested, resting), picnic (picnics), camp (camps, camped, camping), tent (tents), hike (hikes, hiked, hiking), gallery (galleries), crowd (crowds), bored, boring
@@ -59,6 +60,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-at-the-doctor` At the Doctor (11): appointment (appointments), problem (problems), temperature (temperatures), pill (pills), pharmacy (pharmacies), ambulance (ambulances), emergency (emergencies), patient (patients), check (checks, checked, checking), serious, terrible
 - `a2-words-illness-and-safety` Illness and Safety (12): illness (illnesses), disease (diseases), virus (viruses), sore (sorer, sorest), bleed (bleeds, bled, bleeding), x-ray (x-rays), medical, awake, normal, safety, fat (fatter, fattest, fats), snack (snacks)
 - `a2-words-causes-and-effects` Good and Bad for You (9): avoid (avoids, avoided, avoiding), benefit (benefits), cause (causes, caused, causing), effect (effects), harm (harms, harmed, harming), increase (increases, increased, increasing), reduce (reduces, reduced, reducing), risk (risks), suffer (suffers, suffered, suffering)
+- `a2-words-body-and-health` Body and Health (12): ache (aches, ached, aching), blind, deaf, cancer, wound (wounds, wounded), pale (paler, palest), slim (slimmer, slimmest), height (heights), weigh (weighs, weighed, weighing), asleep, aid, treat (treats, treated, treating)
 
 **Grammar**
 
@@ -84,9 +86,11 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-neighborhood` The Neighborhood (11): neighbor (neighbors), neighborhood (neighborhoods), area (areas), village (villages), center (centers), local, square (squares), market (markets), fountain (fountains), church (churches), bakery (bakeries)
 - `a2-words-community-actions` Helping Out (9): join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing), fill (fills, filled, filling)
 - `a2-words-people-around` People Around Us (11): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, lonely
+- `a2-words-people-we-meet` People We Meet (11): sir, madam, gentleman (gentlemen), lady (ladies), elder (elders), junior, fireman (firemen), policeman (policemen, policewoman, policewomen), postman (postmen), fool (fools, fooled, fooling), nod (nods, nodded, nodding)
 - `a2-words-rules-and-leaders` Rules and Leaders (9): president (presidents), vote (votes, voted, voting), judge (judges, judged, judging), lawyer (lawyers), steal (steals, stole, stolen, stealing), punish (punishes, punished, punishing), state (states, stated, stating), society (societies), pressure (pressures)
 - `a2-words-growing-up-and-community` Growing Up and the Community (10): action (actions), community (communities), encourage (encourages, encouraged, encouraging), government (governments), public, adult (adults), birth (births), death (deaths), teenage, youth
 - `a2-words-describing-places` Describing Places (10): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), danger (dangers)
+- `a2-words-around-the-house` Around the House (13): mirror (mirrors), bath (baths), tap (taps, tapped, tapping), housework, mess, rubbish, lock (locks, locked, locking), key (keys), knock (knocks, knocked, knocking), shut (shuts, shutting), yard (yards), alarm (alarms), separate (separates, separated, separating)
 - `a2-words-pronouns` Mine, Yours and Myself (12): mine, yours, hers, ours, theirs, myself, yourself, himself, herself, itself, ourselves, themselves
 
 **Grammar**
@@ -114,6 +118,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `a2-words-cooking` Cooking (11): recipe (recipes), boil (boils, boiled, boiling), fry (fries, fried, frying), bake (bakes, baked, baking), mix (mixes, mixed, mixing), add (adds, added, adding), pour (pours, poured, pouring), heat (heats, heated, heating), slice (slices), oven (ovens), pan (pans)
 - `a2-words-ingredients` Ingredients (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
+- `a2-words-meat-fruit-and-vegetables` Meat, Fruit and Vegetables (10): beef, pork, mutton, cabbage (cabbages), cucumber (cucumbers), pear (pears), strawberry (strawberries), watermelon (watermelons), tofu, yogurt
+- `a2-words-snacks-and-the-kitchen` Snacks and the Kitchen (11): biscuit (biscuits), pancake (pancakes), pie (pies), porridge, hamburger (hamburgers), chip (chips), fridge (fridges), pot (pots), packet (packets), basket (baskets), dining
 - `a2-words-taste` Taste (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
 - `a2-words-quantities` Quantities (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra
 - `a2-words-eating-out-and-meeting-people` Eating Out and Meeting People (9): bill (bills), chopsticks, menu (menus), serve (serves, served, serving), accept (accepts, accepted, accepting), conversation (conversations), greet (greets, greeted, greeting), refuse (refuses, refused, refusing), situation (situations)
@@ -200,6 +206,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-trips-and-history` Trips and History (9): tour (tours), explore (explores, explored, exploring), ancient, cancel (cancels, canceled, canceling), line (lines), rush (rushes, rushed, rushing), era (eras), century (centuries), convenient
 - `a2-words-wars-and-disasters` Wars and Disasters (12): war (wars), peace, army (armies), soldier (soldiers), enemy (enemies), victory (victories), appear (appears, appeared, appearing), burn (burns, burned, burning), disaster (disasters), rise (rises, risen, rising), spread (spreads, spreading), survive (survives, survived, surviving)
 - `a2-words-countries-and-directions` Countries and Directions (10): capital (capitals), citizen (citizens), foreign, nation (nations), population (populations), block (blocks), east, north, south, west
+- `a2-words-town-and-country` Town and Country (13): countryside, landscape (landscapes), soil, railway (railways), truck (trucks), underground, central, flat (flats, flatter, flattest), direct, reach (reaches, reached, reaching), enter (enters, entered, entering), anywhere, somewhere
 - `a2-words-transport` Transport (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
 - `a2-words-future` The Future (9): future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
 
@@ -255,7 +262,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-money` Money (12): cash, coin (coins), credit, change (changes, changed, changing), cent (cents), wallet (wallets), save (saves, saved, saving), lend (lends, lent, lending), rich (richer, richest), poor (poorer, poorest), cost (costs, costing), thousand (thousands)
 - `a2-words-shops` Shops (12): mall (malls), bookstore (bookstores), customer (customers), cashier (cashiers), receipt (receipts), discount (discounts), sale (sales), bargain (bargains), choose (chooses, chose, chosen, choosing), order (orders, ordered, ordering), deliver (delivers, delivered, delivering), choice (choices)
 - `a2-words-things-we-buy` Things We Buy (10): ring (rings), necklace (necklaces), glove (gloves), scarf (scarves), boot (boots), belt (belts), sunglasses, uniform (uniforms), jeans, pocket (pockets)
+- `a2-words-clothes-sizes-and-weights` Clothes, Sizes and Weights (9): blouse (blouses), silk, suit (suits, suited), smooth (smoother, smoothest), medium, pound (pounds), ton (tons), wide (wider, widest), narrow (narrower, narrowest)
 - `a2-words-materials` Materials (10): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), thick (thicker, thickest)
+- `a2-words-fixing-and-making` Fixing and Making (11): rope (ropes), glue (glues, glued, gluing), scissors, tape (tapes, taped), cover (covers, covered, covering), hang (hangs, hung, hanging), stick (sticks, sticking), tie (ties, tied, tying), hole (holes), set (sets), blow (blows, blew, blown, blowing)
 - `a2-words-money-and-things-we-use` Money and the Things We Use (10): account (accounts), afford (affords, afforded, affording), interest (interests), offer (offers, offered, offering), quality (qualities), produce (produces, produced, producing), digital, private, personal, program (programs)
 - `a2-words-business-and-work` Business and Work (13): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), loss (losses), budget (budgets), attend (attends, attended, attending), complete (completes, completed, completing), deal (deals, dealt, dealing), lead (leads, led, leading), manage (manages, managed, managing), prepare (prepares, prepared, preparing)
 - `a2-words-money-and-numbers` Money and Numbers (13): charity (charities), count (counts, counted, counting), divide (divides, divided, dividing), donate (donates, donated, donating), spare (sparer, sparest), necessary, value (values), worth, wealth, average (averages), double (doubles, doubled, doubling), percent, total (totals)
@@ -380,6 +389,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | Topic | Strand | Unit | Prerequisites |
 | :--- | :--- | :--- | :--- |
 | `a2-words-past-time` | vocabulary | 1 | `a1-words-time` |
+| `a2-words-times-and-days` | vocabulary | 1 | `a2-words-past-time` |
 | `a2-words-relatives` | vocabulary | 1 | `pre-a1-words-family` |
 | `a2-words-events` | vocabulary | 1 | `a2-words-past-time` |
 | `a2-words-weekend` | vocabulary | 1 | `a2-words-events` |
@@ -395,15 +405,18 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-at-the-doctor` | vocabulary | 2 | `a2-words-staying-well` |
 | `a2-words-illness-and-safety` | vocabulary | 2 | `a2-words-health` |
 | `a2-words-causes-and-effects` | vocabulary | 2 | `a2-words-illness-and-safety` |
+| `a2-words-body-and-health` | vocabulary | 2 | `a2-words-causes-and-effects` |
 | `should-and-must` | grammar | 2 | `can-for-ability`, `a2-words-staying-well` |
 | `have-to` | grammar | 2 | `should-and-must`, `third-person-s` |
 | `writing-advice-with-should` | writing | 2 | `should-and-must`, `joining-with-and-but-or` |
 | `a2-words-neighborhood` | vocabulary | 3 | `a1-words-town` |
 | `a2-words-community-actions` | vocabulary | 3 | `a2-words-neighborhood` |
 | `a2-words-people-around` | vocabulary | 3 | `a2-words-community-actions` |
+| `a2-words-people-we-meet` | vocabulary | 3 | `a2-words-people-around` |
 | `a2-words-rules-and-leaders` | vocabulary | 3 | `a2-words-people-around` |
 | `a2-words-growing-up-and-community` | vocabulary | 3 | `a2-words-rules-and-leaders` |
 | `a2-words-describing-places` | vocabulary | 3 | `a2-words-people-around` |
+| `a2-words-around-the-house` | vocabulary | 3 | `a2-words-describing-places` |
 | `a2-words-pronouns` | vocabulary | 3 | `pre-a1-words-my-and-your` |
 | `comparatives-and-superlatives` (existing) | grammar | 3 | `adjectives-and-adverbs` |
 | `possessive-pronouns` | grammar | 3 | `my-your-his-her`, `a2-words-pronouns` |
@@ -412,6 +425,8 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `writing-a-description-of-a-place` | writing | 3 | `writing-comparisons`, `writing-about-a-room` |
 | `a2-words-cooking` | vocabulary | 4 | `a1-words-meals` |
 | `a2-words-ingredients` | vocabulary | 4 | `a2-words-cooking` |
+| `a2-words-meat-fruit-and-vegetables` | vocabulary | 4 | `a2-words-ingredients` |
+| `a2-words-snacks-and-the-kitchen` | vocabulary | 4 | `a2-words-meat-fruit-and-vegetables` |
 | `a2-words-taste` | vocabulary | 4 | `a2-words-ingredients` |
 | `a2-words-quantities` | vocabulary | 4 | `a2-words-taste` |
 | `a2-words-eating-out-and-meeting-people` | vocabulary | 4 | `a2-words-quantities` |
@@ -441,6 +456,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-trips-and-history` | vocabulary | 7 | `a2-words-places-to-visit` |
 | `a2-words-wars-and-disasters` | vocabulary | 7 | `a2-words-trips-and-history` |
 | `a2-words-countries-and-directions` | vocabulary | 7 | `a2-words-wars-and-disasters` |
+| `a2-words-town-and-country` | vocabulary | 7 | `a2-words-countries-and-directions` |
 | `a2-words-transport` | vocabulary | 7 | `a2-words-places-to-visit` |
 | `a2-words-future` | vocabulary | 7 | `a2-words-transport` |
 | `be-going-to` | grammar | 7 | `present-continuous`, `a2-words-holidays` |
@@ -458,7 +474,9 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-money` | vocabulary | 9 | `a1-words-shopping` |
 | `a2-words-shops` | vocabulary | 9 | `a2-words-money` |
 | `a2-words-things-we-buy` | vocabulary | 9 | `a2-words-shops` |
+| `a2-words-clothes-sizes-and-weights` | vocabulary | 9 | `a2-words-things-we-buy` |
 | `a2-words-materials` | vocabulary | 9 | `a2-words-things-we-buy` |
+| `a2-words-fixing-and-making` | vocabulary | 9 | `a2-words-materials` |
 | `a2-words-money-and-things-we-use` | vocabulary | 9 | `a2-words-money` |
 | `a2-words-business-and-work` | vocabulary | 9 | `a2-words-money-and-things-we-use` |
 | `a2-words-money-and-numbers` | vocabulary | 9 | `a2-words-business-and-work` |

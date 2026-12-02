@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 818 headwords, 2466 by the end of the level
+- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 818 headwords, 2568 by the end of the level
 
 ## Aim
 
