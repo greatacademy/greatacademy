@@ -1038,5 +1038,100 @@ After twenty minutes, we came up into the sun next to a big, old museum. "The Tu
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-holiday-on-hainan",
+      title: ["A Holiday on Hainan", "海南度假"],
+      body: `In February, when it was cold in Beijing, Yang Fan and his family flew south to Hainan for the winter holiday. Hainan is a big island in the far south of China. It is warm all year, so many people go there in winter.
+
+When they got off the plane in Sanya, it was twenty-eight degrees. Yang Fan took off his coat and laughed. "This morning I wore a hat and gloves!"
+
+Their hotel was next to a long beach with white sand and tall coconut trees. Every morning, Yang Fan swam in the warm sea. The water was so clear that he could see small fish around his feet. His father tried diving for the first time and saw bright fish and coral.
+
+Yang Fan tried coconut water, straight from a coconut with a straw in it.
+
+One day, they visited a village in the hills, where the Li people live. The Li people have lived on Hainan for thousands of years. They showed people how they make beautiful cloth by hand.
+
+His mother made him wear sun cream every day, but on the last day, he still got a red nose.
+
+When they flew home, it was snowing in Beijing. "Can we live in Hainan?" Yang Fan asked.`,
+      names: ["Beijing", "Yang", "Fan", "Hainan", "Sanya", "Li"],
+      glossed: ["coconut", "diving", "coral", "straw", "cloth"],
+      questions: [
+        [
+          ["Why do many people go to Hainan in winter?", "为什么很多人冬天去海南？"],
+          ["It is warm all year", "那里全年温暖"],
+          [
+            ["It has a lot of snow", "那里雪很多"],
+            ["It is close to Beijing", "那里离北京很近"],
+          ],
+          ['"It is warm all year, so many people go there in winter."', "那里全年温暖，所以很多人冬天去。"],
+        ],
+        [
+          ["What did Yang Fan drink from a coconut?", "杨帆用椰子喝了什么？"],
+          ["Coconut water", "椰子水"],
+          [
+            ["Hot tea", "热茶"],
+            ["Milk", "牛奶"],
+          ],
+          ['"Yang Fan tried coconut water, straight from a coconut with a straw in it."', "杨帆尝了椰子水，直接插根吸管从椰子里喝。"],
+        ],
+        [
+          ["What did the Li people show?", "黎族人展示了什么？"],
+          ["How they make cloth by hand", "他们怎样手工织布"],
+          [
+            ["How they catch fish", "他们怎样捕鱼"],
+            ["How they build boats", "他们怎样造船"],
+          ],
+          ['"They showed people how they make beautiful cloth by hand."', "他们向游客展示怎样手工织出漂亮的布。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-around-the-west-lake",
+      title: ["Around the West Lake", "环游西湖"],
+      body: `During the spring holiday, Xu Ting and her grandmother went to Hangzhou. Hangzhou is famous for the West Lake, one of the most beautiful lakes in China.
+
+On the first morning, they got up early to avoid the crowds. They rented two bikes and rode around the lake. The path is about fifteen kilometers long. On one side, there was the quiet water, with small boats and pink flowers. On the other, there were trees, old temples and tea houses.
+
+They crossed the Broken Bridge, which is not really broken. Grandma told Xu Ting an old story about it. A white snake turned into a beautiful woman and met a young man on this bridge on a rainy day. They fell in love.
+
+In the afternoon, they took a boat to a small island in the middle of the lake. Then they went into the hills to a village where people grow Longjing tea, one of the most famous green teas in China. They watched women pick the young leaves by hand. Grandma bought a small box of tea to take home.
+
+That evening, they sat by the lake and watched the sun go down. "I came here sixty years ago with my mother," Grandma said. "It is still as beautiful."`,
+      names: ["Xu", "Ting", "Hangzhou", "West", "Lake", "Broken", "Bridge", "Longjing"],
+      glossed: ["avoid", "crowds", "rented", "temples"],
+      questions: [
+        [
+          ["Why did they get up early on the first morning?", "第一天早上他们为什么起得很早？"],
+          ["To avoid the crowds", "为了避开人群"],
+          [
+            ["To catch a train", "为了赶火车"],
+            ["To see the sun come up", "为了看日出"],
+          ],
+          ['"On the first morning, they got up early to avoid the crowds."', "第一天早上，她们早早起床，以避开人群。"],
+        ],
+        [
+          ["What story did Grandma tell about the Broken Bridge?", "奶奶讲了关于断桥的什么故事？"],
+          ["A white snake became a woman and met a young man there", "一条白蛇变成女子，在那里遇见一位年轻人"],
+          [
+            ["A king broke the bridge in a war", "一个国王在战争中毁了这座桥"],
+            ["A fish jumped over the bridge", "一条鱼跳过了桥"],
+          ],
+          [
+            '"A white snake turned into a beautiful woman and met a young man on this bridge on a rainy day."',
+            "一条白蛇变成美丽的女子，在一个雨天于这座桥上遇见一位年轻人。",
+          ],
+        ],
+        [
+          ["What is grown in the village in the hills?", "山里的村子种什么？"],
+          ["Longjing tea", "龙井茶"],
+          [
+            ["Rice", "水稻"],
+            ["Pink flowers", "粉色的花"],
+          ],
+          ['"Then they went into the hills to a village where people grow Longjing tea."', "然后她们进山去了一个种龙井茶的村子。"],
+        ],
+      ],
+    }),
   ],
 };

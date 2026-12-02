@@ -1046,5 +1046,119 @@ Smart speakers are useful, especially for people who cannot see well or cannot u
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-school-on-a-screen",
+      title: ["School on a Screen", "屏幕上的学校"],
+      body: `Last winter, Liang Yu broke her leg while skating. The doctor said she could not walk for six weeks. Liang Yu was worried. "What about school? I will miss so much!"
+
+But her teacher had an idea. The school had a camera in the classroom, so Liang Yu could join her class online from home. Every morning at eight, she turned on her computer, and there was her classroom on the screen. She could see the teacher and the board, and her classmates waved at her.
+
+At first, it was strange. Sometimes the sound was bad, or the picture stopped. When she wanted to ask a question, she had to put up her hand on the camera and wait. It was also hard to concentrate at home.
+
+But there were good things too. Her teacher sent her all the homework online, and she could watch some lessons again if she did not understand. Her friends talked to her in video calls at lunch, so she did not feel alone. In art class, they even showed her their pictures through the camera.
+
+After six weeks, Liang Yu walked back into school. Everyone cheered. "Online school is useful," she said. "But nothing is better than school with real people."`,
+      names: ["Liang", "Yu"],
+      glossed: ["concentrate", "classmates"],
+      questions: [
+        [
+          ["Why could Liang Yu not go to school?", "梁雨为什么不能去上学？"],
+          ["She broke her leg while skating", "她滑冰时摔断了腿"],
+          [
+            ["She had a bad cold", "她得了重感冒"],
+            ["Her school was closed", "她的学校关了"],
+          ],
+          ['"Last winter, Liang Yu broke her leg while skating."', "去年冬天，梁雨滑冰时摔断了腿。"],
+        ],
+        [
+          ["What was one problem with online school?", "网课有什么问题？"],
+          ["Sometimes the sound was bad, or the picture stopped", "有时声音不好，或画面卡住"],
+          [
+            ["The teacher never spoke to her", "老师从不和她说话"],
+            ["She had no homework", "她没有作业"],
+          ],
+          ['"Sometimes the sound was bad, or the picture stopped."', "有时声音不好，或者画面卡住。"],
+        ],
+        [
+          ["How did her friends help her not feel alone?", "朋友们怎样让她不觉得孤单？"],
+          ["They talked to her in video calls at lunch", "午饭时和她视频通话"],
+          [
+            ["They visited her every evening", "每天晚上去看她"],
+            ["They sent her presents", "给她寄礼物"],
+          ],
+          [
+            '"Her friends talked to her in video calls at lunch, so she did not feel alone."',
+            "午饭时朋友们和她视频聊天，所以她不觉得孤单。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-what-happens-to-old-phones",
+      title: ["What Happens to Old Phones?", "旧手机去哪了？"],
+      body: `Do you have an old phone in a box at home? Many people buy a new phone every two or three years. Every year, the world throws away millions of tonnes of old electronics, like phones, computers and TVs. Much of it is never recycled.
+
+This is a big problem. Old phones contain small amounts of dangerous metals. If they are thrown away with normal rubbish, these metals can get into the soil and water and make people and animals ill.
+
+But old phones also contain valuable things. Inside every phone, there are tiny amounts of gold, silver and copper. In fact, a tonne of old phones has much more gold than a tonne of rock from a gold mine! When phones are recycled correctly, these metals can be used again. This means less digging in the ground.
+
+So what can you do with an old phone? First, if it still works, give it to someone who needs it, or sell it. Second, if it is broken, take it to a phone shop or a special place that collects electronics.
+
+Before you give away your phone, remember to delete your photos and messages, and take out the SIM card.
+
+Finally, before you buy a new phone, ask yourself: do I really need it?`,
+      glossed: [
+        "tonnes",
+        "tonne",
+        "electronics",
+        "recycled",
+        "contain",
+        "amounts",
+        "metals",
+        "valuable",
+        "silver",
+        "copper",
+        "mine",
+        "correctly",
+        "collects",
+        "delete",
+        "SIM",
+      ],
+      questions: [
+        [
+          ["Why is throwing old phones in normal rubbish a problem?", "把旧手机扔进普通垃圾为什么是个问题？"],
+          ["Dangerous metals can get into the soil and water", "有害金属会进入土壤和水"],
+          [
+            ["The phones can start to ring", "手机会开始响"],
+            ["Rubbish bins are too small", "垃圾桶太小"],
+          ],
+          [
+            '"If they are thrown away with normal rubbish, these metals can get into the soil and water."',
+            "如果和普通垃圾一起扔掉，这些金属会进入土壤和水中。",
+          ],
+        ],
+        [
+          ["What valuable things are inside every phone?", "每部手机里有什么贵重的东西？"],
+          ["Tiny amounts of gold, silver and copper", "微量的金、银和铜"],
+          [
+            ["Small diamonds", "小钻石"],
+            ["Old coins", "旧硬币"],
+          ],
+          ['"Inside every phone, there are tiny amounts of gold, silver and copper."', "每部手机里都有微量的金、银和铜。"],
+        ],
+        [
+          ["What should you do before you give away your phone?", "送掉手机前应该做什么？"],
+          ["Delete your photos and messages and take out the SIM card", "删除照片和信息，取出SIM卡"],
+          [
+            ["Break the screen", "把屏幕打碎"],
+            ["Charge it for a week", "给它充一周电"],
+          ],
+          [
+            '"Before you give away your phone, remember to delete your photos and messages, and take out the SIM card."',
+            "送掉手机前，记得删除照片和信息，并取出SIM卡。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -999,5 +999,100 @@ We got home at ten. My brother fell asleep in the car.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-visiting-sam-in-hospital",
+      title: ["Visiting Sam in Hospital", "去医院看萨姆"],
+      body: `Last Thursday, my best friend Sam had to go to hospital. He had a bad pain in his stomach, and the doctors said he needed a small operation. It went well, but he had to stay in hospital for five days.
+
+On Saturday, my mother and I went to visit him. Before we left, I thought about what to bring. Flowers are nice, but Sam is not really a flower person. So I brought a comic book, a puzzle and a card from everyone in our class.
+
+The hospital was big and very clean. We asked at the desk, and a nurse took us to his room. Sam was in bed, and he looked pale and tired. But when he saw us, he smiled.
+
+"It is so boring here," he said. "I cannot run, I cannot play football and the food is terrible!" I laughed and gave him the card. He read every message, and some of them made him laugh so much that his stomach hurt.
+
+We did the puzzle together for an hour. Then the nurse said that Sam needed to rest.
+
+On Tuesday, Sam came back to school. The first thing he did was give me back my comic book, with a note inside: "Thanks for coming."`,
+      names: ["Sam"],
+      glossed: ["operation", "comic", "puzzle", "pale"],
+      questions: [
+        [
+          ["Why did Sam have to stay in hospital?", "萨姆为什么必须住院？"],
+          ["He had a small operation", "他做了个小手术"],
+          [
+            ["He broke his leg playing football", "他踢足球摔断了腿"],
+            ["He had a bad cold", "他得了重感冒"],
+          ],
+          ['"The doctors said he needed a small operation."', "医生说他需要做个小手术。"],
+        ],
+        [
+          ["Why did the writer not bring flowers?", "作者为什么没带花？"],
+          ["Sam is not really a flower person", "萨姆不太喜欢花"],
+          [
+            ["The hospital did not allow flowers", "医院不让带花"],
+            ["Flowers were too expensive", "花太贵了"],
+          ],
+          ['"Flowers are nice, but Sam is not really a flower person."', "花很好，可萨姆不是喜欢花的人。"],
+        ],
+        [
+          ["Why did Sam laugh so much that his stomach hurt?", "萨姆为什么笑得肚子都疼了？"],
+          ["Some messages on the card were very funny", "卡片上的一些留言很好笑"],
+          [
+            ["The food was terrible", "饭菜太难吃"],
+            ["The nurse told a joke", "护士讲了个笑话"],
+          ],
+          [
+            '"He read every message, and some of them made him laugh so much that his stomach hurt."',
+            "他读了每一条留言，有些让他笑得肚子都疼了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-bike-ride-by-the-river",
+      title: ["A Bike Ride by the River", "沿河骑车"],
+      body: `Last Sunday, my dad and I went for a long bike ride along the river. There is a new bike path there, and it goes for thirty kilometers out of the city.
+
+We left home at nine o'clock with water, sandwiches and some apples in our bags. The weather was perfect: sunny but not too hot. At first, the path went past tall towers and busy bridges. Then the city got smaller behind us, and we rode past fields, small villages and old boats.
+
+After about twenty kilometers, we stopped under a tree to eat our lunch. Then, when we wanted to leave, I saw that my back wheel was flat.
+
+I was worried. We were far from home, and there was no bike shop nearby. But my dad smiled and took a small bag from under his seat. Inside, there were tools and a new tube for the wheel. "Always be ready," he said. He showed me how to take off the wheel, change the tube and put it back on. My hands got very dirty.
+
+We rode home slowly in the late afternoon. My legs were very tired, but I was proud. Now I know how to fix a flat wheel, and I always carry a tube too.`,
+      glossed: ["tube", "nearby"],
+      questions: [
+        [
+          ["How long is the new bike path?", "新自行车道有多长？"],
+          ["Thirty kilometers", "三十公里"],
+          [
+            ["Three kilometers", "三公里"],
+            ["Twenty kilometers", "二十公里"],
+          ],
+          [
+            '"There is a new bike path there, and it goes for thirty kilometers out of the city."',
+            "那里有一条新的自行车道，一直延伸到城外三十公里。",
+          ],
+        ],
+        [
+          ["What problem did they have after lunch?", "午饭后他们遇到了什么问题？"],
+          ["The back wheel was flat", "后轮瘪了"],
+          [
+            ["They lost their way", "他们迷路了"],
+            ["It started to rain", "开始下雨了"],
+          ],
+          ['"Then, when we wanted to leave, I saw that my back wheel was flat."', "然后，我们要走的时候，我发现后轮瘪了。"],
+        ],
+        [
+          ["What did the writer learn?", "作者学会了什么？"],
+          ["How to fix a flat wheel", "怎样修瘪了的车轮"],
+          [
+            ["How to catch fish", "怎样钓鱼"],
+            ["How to make sandwiches", "怎样做三明治"],
+          ],
+          ['"Now I know how to fix a flat wheel, and I always carry a tube too."', "现在我会修瘪了的车轮了，而且我也总带着一条内胎。"],
+        ],
+      ],
+    }),
   ],
 };

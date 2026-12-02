@@ -1028,5 +1028,99 @@ Today, football for women is growing fast all over the world. "One day," Lucy sa
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-learning-to-lose",
+      title: ["Learning to Lose", "学会输"],
+      body: `Max is twelve, and he loves tennis. He practices four times a week, and he usually wins against other boys at his club. But Max has one big problem: he hates losing.
+
+Last month, he played in a competition in another city. In the final, he played against a boy called Daniel. Max won the first set easily. But then Daniel started to play better. He hit the ball harder and ran faster. Max began to make mistakes. He got angry and shouted at himself. Once, he even threw his racket on the ground.
+
+Daniel won the match. At the end, Daniel walked to the net to shake hands. But Max did not want to. He walked away with his head down.
+
+On the way home, his coach, Mrs. Taylor, talked to him. "Everyone loses sometimes," she said. "Even the best players in the world lose many matches. What matters is how you lose. Daniel played well today. You should be the first to say so."
+
+Max thought about it all night. The next day, he sent Daniel a message: "Well played. Sorry I did not shake your hand. Can we play again?"
+
+Daniel wrote back at once: "Sure! Next Saturday?" Now they practice together every week, and they are good friends.`,
+      names: ["Max", "Daniel", "Taylor"],
+      glossed: ["competition", "final", "set", "racket", "net"],
+      questions: [
+        [
+          ["What is the big problem of Max?", "麦克斯的大问题是什么？"],
+          ["He hates losing", "他讨厌输"],
+          [
+            ["He cannot hit the ball", "他打不到球"],
+            ["He does not like practice", "他不喜欢训练"],
+          ],
+          ['"But Max has one big problem: he hates losing."', "但麦克斯有个大问题：他讨厌输。"],
+        ],
+        [
+          ["What did Max do when the match ended?", "比赛结束时麦克斯做了什么？"],
+          ["He walked away and did not shake hands", "他走开了，没有握手"],
+          [
+            ["He shook hands and smiled", "他握手并微笑"],
+            ["He asked Daniel to play again", "他请丹尼尔再比一场"],
+          ],
+          ['"But Max did not want to. He walked away with his head down."', "但麦克斯不愿意，他低着头走开了。"],
+        ],
+        [
+          ["What did Max write to Daniel the next day?", "第二天麦克斯给丹尼尔写了什么？"],
+          ["Well played, sorry, and can we play again", "打得好，对不起，能再比一场吗"],
+          [
+            ["You were lucky", "你只是运气好"],
+            ["I will never play you again", "我再也不和你比了"],
+          ],
+          ['"Well played. Sorry I did not shake your hand. Can we play again?"', "打得好。对不起，我没和你握手。我们能再打一场吗？"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-what-athletes-eat",
+      title: ["What Athletes Eat", "运动员吃什么"],
+      body: `Top athletes train for many hours every day. To do this, they need the right food. In fact, food is so important that many teams have their own doctors who only work on what the athletes eat.
+
+Athletes need a lot of energy. An athlete who swims for four or five hours a day can need more than five thousand calories a day. That is about twice as much as a normal adult.
+
+Most of their energy comes from food like rice, noodles, bread and potatoes. These foods give the body energy that lasts a long time. Athletes also eat lots of meat, fish, eggs, beans and milk. These help their muscles grow and repair after hard training.
+
+Water is very important too. During a long race or a hot game, an athlete can lose two or three liters of water as sweat. If they do not drink enough, they get tired quickly and cannot think clearly.
+
+Timing matters as well. Many athletes eat a big meal about three or four hours before a game, and a small snack, like a banana, an hour before.
+
+You do not need to eat like an Olympic athlete. But if you play sports, eat well, and always drink water before you feel thirsty.`,
+      glossed: ["athletes", "athlete", "calories", "adult", "pasta", "lasts", "muscles", "repair", "liters", "sweat", "clearly", "timing"],
+      questions: [
+        [
+          ["How much energy can a swimmer need every day?", "一个游泳运动员每天可能需要多少能量？"],
+          ["More than five thousand calories", "五千多卡路里"],
+          [
+            ["About five hundred calories", "大约五百卡路里"],
+            ["About fifty calories", "大约五十卡路里"],
+          ],
+          [
+            '"An athlete who swims for four or five hours a day can need more than five thousand calories a day."',
+            "每天训练四五个小时的游泳运动员一天可能需要五千多卡路里。",
+          ],
+        ],
+        [
+          ["What do meat, fish, eggs and beans help with?", "肉、鱼、蛋和豆类有什么帮助？"],
+          ["They help muscles grow and repair", "帮助肌肉生长和修复"],
+          [
+            ["They help athletes sleep", "帮助运动员睡觉"],
+            ["They make athletes lose water", "让运动员流失水分"],
+          ],
+          ['"These help their muscles grow and repair after hard training."', "它们帮助肌肉在艰苦训练后生长和修复。"],
+        ],
+        [
+          ["When do many athletes eat a big meal before a game?", "许多运动员比赛前什么时候吃大餐？"],
+          ["About three or four hours before", "大约提前三四个小时"],
+          [
+            ["Ten minutes before", "提前十分钟"],
+            ["The night before only", "只在前一天晚上"],
+          ],
+          ['"Many athletes eat a big meal about three or four hours before a game."', "许多运动员在比赛前大约三四个小时吃一顿大餐。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1017,5 +1017,105 @@ Finally, try to walk or ride a bike to school, and spend some of your free time 
         ],
       ],
     }),
+    passage({
+      id: "a2-health-smoke-hurts-everyone",
+      title: ["Smoke Hurts Everyone", "吸烟伤害每个人"],
+      body: `Smoking is one of the biggest causes of illness in the world. Every year, it kills about eight million people. Doctors have known this for more than seventy years, but many people still smoke.
+
+Why is smoking so bad? When people smoke, they take in smoke that has thousands of chemicals. Many of them are poisonous, and dozens of them can cause cancer. Smoke hurts the lungs, the heart and almost every part of the body. People who smoke are much more likely to have heart problems and cancer.
+
+Smoke also hurts people who do not smoke. When someone smokes in a room or a car, everyone there takes in the smoke too. This is especially bad for children, because their bodies are still growing. Children who live with smokers get ill more often.
+
+That is why many countries do not allow smoking in restaurants, schools, hospitals, trains and other public places.
+
+Why do people start? Many start when they are teenagers, because their friends smoke or because they think it looks cool. But smoking is very hard to stop. The body soon wants more and more.
+
+The best way to stay safe is simple: never start. And if someone in your family smokes, you can tell them that you worry about them.`,
+      glossed: ["chemicals", "poisonous", "dozens", "lungs", "likely", "smokers", "public", "teenagers"],
+      questions: [
+        [
+          ["How many people does smoking kill every year?", "吸烟每年导致多少人死亡？"],
+          ["About eight million", "大约八百万"],
+          [
+            ["About eight thousand", "大约八千"],
+            ["About eighty", "大约八十"],
+          ],
+          ['"Every year, it kills about eight million people."', "它每年导致大约八百万人死亡。"],
+        ],
+        [
+          ["Why is smoke especially bad for children?", "为什么烟对孩子特别有害？"],
+          ["Their bodies are still growing", "他们的身体还在发育"],
+          [
+            ["They breathe more slowly", "他们呼吸更慢"],
+            ["They do not like the smell", "他们不喜欢那味道"],
+          ],
+          ['"This is especially bad for children, because their bodies are still growing."', "这对孩子特别有害，因为他们的身体还在发育。"],
+        ],
+        [
+          ["What is the best way to stay safe from smoking?", "远离吸烟危害的最好方法是什么？"],
+          ["Never start", "从不开始"],
+          [
+            ["Smoke only outside", "只在外面吸"],
+            ["Smoke only a little", "只吸一点"],
+          ],
+          ['"The best way to stay safe is simple: never start."', "最好的方法很简单：永远不开始。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-eat-every-color",
+      title: ["Eat Every Color", "吃遍各种颜色"],
+      body: `Doctors often say, "Eat lots of fruit and vegetables." They also say: try to eat many colors every day. Why does color matter?
+
+Fruit and vegetables get their colors from natural things inside them. Different colors often mean different things that are good for your body.
+
+Red fruit and vegetables, like tomatoes, strawberries and red peppers, are good for your heart.
+
+Orange and yellow ones, like carrots, oranges and corn, help your eyes and your skin. Carrots really can help you see well, but they will not let you see in the dark!
+
+Green ones, like broccoli, spinach and green beans, help your bones and your blood.
+
+Blue and purple ones, like grapes, may help your brain.
+
+White and brown ones, like garlic, onions and mushrooms, can help your body fight illness.
+
+No single fruit or vegetable has everything you need. That is why color is a simple guide. Look at your plate at dinner. If it is all brown and white, like rice, bread and meat, try to add some colors. A good goal is about five portions of fruit and vegetables a day. One portion is about as much as you can hold in your hand.`,
+      glossed: ["natural", "broccoli", "spinach", "grapes", "mushrooms", "portions", "portion"],
+      questions: [
+        [
+          ["What are red fruit and vegetables good for?", "红色的水果和蔬菜对什么有好处？"],
+          ["Your heart", "心脏"],
+          [
+            ["Your hair", "头发"],
+            ["Your teeth", "牙齿"],
+          ],
+          [
+            '"Red fruit and vegetables, like tomatoes, strawberries and red peppers, are good for your heart."',
+            "红色的水果和蔬菜，比如番茄、草莓和红辣椒，对心脏有好处。",
+          ],
+        ],
+        [
+          ["Can carrots help you see in the dark?", "胡萝卜能让你在黑暗中看见东西吗？"],
+          ["No, but they help you see well", "不能，但它们有助于视力"],
+          [
+            ["Yes, if you eat a lot", "能，如果吃很多"],
+            ["Yes, but only at night", "能，但只在夜里"],
+          ],
+          [
+            '"Carrots really can help you see well, but they will not let you see in the dark!"',
+            "胡萝卜确实有助于视力，但不能让你在黑暗中看见东西！",
+          ],
+        ],
+        [
+          ["How much is one portion?", "一份大概是多少？"],
+          ["About as much as you can hold in your hand", "大约一手能拿住的量"],
+          [
+            ["A whole plate", "一整盘"],
+            ["One small seed", "一粒小种子"],
+          ],
+          ['"One portion is about as much as you can hold in your hand."', "一份大约是你一只手能拿住的量。"],
+        ],
+      ],
+    }),
   ],
 };

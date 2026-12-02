@@ -1038,5 +1038,112 @@ During Naadam, families travel from far away and stay in tents. They wear their 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-carnival-in-rio",
+      title: ["Carnival in Rio", "里约狂欢节"],
+      body: `Carnival is one of the biggest parties on Earth. It takes place in many countries, but the most famous one is in Rio de Janeiro, in Brazil. During Carnival, about two million people are on the streets of Rio each day.
+
+Carnival happens in February or early March. After it, many Christians eat less for forty days. So Carnival is a time to have fun, eat and dance.
+
+The heart of Carnival in Rio is samba. It is a fast, happy type of music and dance from Brazil. Samba schools spend the whole year getting ready. They are not real schools, but big groups from different parts of the city. Each one has thousands of people who dance or play music.
+
+The best samba schools take part in a huge parade in a special place called the Sambadrome. Each school has about an hour and a half. They dance past the crowd with giant floats. Their clothes have feathers and lights. Judges watch and give points, and one school wins.
+
+But Carnival is not only for the big schools. All over the city, there are free street parties called blocos, where anyone can join in, sing and dance.
+
+For five days, the whole city sings and dances, and very few people sleep!`,
+      names: ["Rio", "de", "Janeiro", "Brazil", "Christians", "Sambadrome", "Earth"],
+      glossed: ["carnival", "samba", "crowd", "giant", "floats", "feathers", "judges", "blocos"],
+      questions: [
+        [
+          ["When does Carnival happen?", "狂欢节在什么时候？"],
+          ["In February or early March", "二月或三月初"],
+          [
+            ["In July", "七月"],
+            ["In December", "十二月"],
+          ],
+          ['"Carnival happens in February or early March."', "狂欢节在二月或三月初。"],
+        ],
+        [
+          ["What is a samba school?", "桑巴学校是什么？"],
+          ["A big group from a part of the city", "来自城市某个地区的大团体"],
+          [
+            ["A real school for children", "一所真正的儿童学校"],
+            ["A music shop", "一家乐器店"],
+          ],
+          [
+            '"They are not real schools, but big groups from different parts of the city."',
+            "它们不是真正的学校，而是来自城市不同地区的大团体。",
+          ],
+        ],
+        [
+          ["What are blocos?", "什么是blocos？"],
+          ["Free street parties where anyone can join in", "人人都能参加的免费街头派对"],
+          [
+            ["Special clothes", "特别的服装"],
+            ["The judges of the parade", "游行的评委"],
+          ],
+          [
+            '"All over the city, there are free street parties called blocos, where anyone can join in."',
+            "全城到处都有叫作blocos的免费街头派对，谁都可以参加。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-new-year-around-the-world",
+      title: ["The New Year Around the World", "世界各地的跨年夜"],
+      body: `On the night of the thirty-first of December, people all over the world say goodbye to the old year and hello to the new one. But because of time zones, the new year does not start everywhere at the same time.
+
+The first place to see the new year is a group of small islands in the Pacific Ocean. They are part of Kiribati. Then it moves west, around the world, hour by hour. The last places are some small islands of America, about twenty-six hours later.
+
+Sydney is one of the first big cities to see it. Over a million people watch huge fireworks over the water and its famous bridge.
+
+In New York, about a million people stand in Times Square in the cold. In the last minute of the year, a big ball of lights comes down slowly from the top of a building. Everyone counts down from ten together. This has happened almost every year since 1907.
+
+In Spain, people eat twelve grapes at midnight for good luck. They eat one at each sound of the clock.
+
+In China, many cities have light shows and countdowns too. But for most Chinese families, the biggest New Year is still the Spring Festival.`,
+      names: ["Kiribati", "Sydney", "Australia", "New", "York", "Times", "Square", "Spain", "Brazil"],
+      glossed: ["zones", "celebrate", "harbor", "grapes", "midnight", "countdowns"],
+      questions: [
+        [
+          ["Why does the new year not start everywhere at the same time?", "为什么新年不是在各地同时开始？"],
+          ["Because of different time zones", "因为时区不同"],
+          [
+            ["Because some countries do not have clocks", "因为有些国家没有钟"],
+            ["Because of the weather", "因为天气"],
+          ],
+          [
+            '"Because of time zones, the new year does not start everywhere at the same time."',
+            "由于时区不同，新年并不是在各地同时开始的。",
+          ],
+        ],
+        [
+          ["What happens in Times Square in the last minute of the year?", "一年的最后一分钟时代广场上会发生什么？"],
+          ["A big ball with lights comes down slowly", "一个带灯的大球慢慢降下"],
+          [
+            ["People eat twelve grapes", "人们吃十二颗葡萄"],
+            ["Everyone goes to the beach", "大家都去海滩"],
+          ],
+          [
+            '"In the last minute of the year, a big ball of lights comes down slowly from the top of a building."',
+            "在一年的最后一分钟，一个装满灯的大球从楼顶慢慢降下。",
+          ],
+        ],
+        [
+          ["What do people in Spain eat at midnight?", "西班牙人午夜吃什么？"],
+          ["Twelve grapes", "十二颗葡萄"],
+          [
+            ["Twelve dumplings", "十二个饺子"],
+            ["A big cake", "一个大蛋糕"],
+          ],
+          [
+            '"In Spain, people eat twelve grapes at midnight for good luck."',
+            "在西班牙，人们在午夜钟声每响一下就吃一颗葡萄，一共十二颗，以求好运。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

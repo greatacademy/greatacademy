@@ -1026,5 +1026,100 @@ Spiders are very useful for people. They eat huge numbers of insects, like flies
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-birds-that-talk",
+      title: ["Birds That Talk", "会说话的鸟"],
+      body: `Most birds can sing, but some birds can do something even more surprising: they can copy human words. The most famous talking birds are parrots.
+
+There are more than three hundred and fifty types of parrot. Most of them live in warm forests in South America, Africa, Asia and Australia. They have strong, curved beaks that can break hard nuts.
+
+Why do parrots copy sounds? In the wild, parrots live in big groups. They copy the calls of other parrots in their group, so they all sound the same. This helps them to stay together. When a parrot lives with people, it thinks the people are its group. So it copies our words.
+
+Some parrots can learn hundreds of words. The African gray parrot is one of the best talkers. One famous African gray, Alex, lived with a scientist in America for thirty years. He learned more than one hundred words. He could also name colors and shapes and count to six.
+
+Parrots are clever, but they are not easy pets. They need a lot of attention, space and toys. Some large parrots can live for more than fifty years, so a parrot might live longer than its owner! Before you buy one, think very carefully.`,
+      names: ["Alex", "Africa", "Asia", "Australia", "African"],
+      glossed: ["human", "parrots", "parrot", "curved", "beaks", "nuts", "wild", "talkers", "attention", "surprising"],
+      questions: [
+        [
+          ["Why do parrots copy sounds in the wild?", "野生鹦鹉为什么模仿声音？"],
+          ["So they all sound the same and stay together", "让大家声音一样，好待在一起"],
+          [
+            ["To scare other birds", "吓唬别的鸟"],
+            ["To find food under the ground", "找地下的食物"],
+          ],
+          [
+            '"They copy the calls of other parrots in their group, so they all sound the same. This helps them to stay together."',
+            "它们模仿群里其他鹦鹉的叫声，让大家声音一样，这有助于它们待在一起。",
+          ],
+        ],
+        [
+          ["What could Alex do?", "亚历克斯会做什么？"],
+          ["Name colors and shapes and count to six", "说出颜色和形状，数到六"],
+          [
+            ["Read books", "读书"],
+            ["Sing more than fifty songs", "唱五十多首歌"],
+          ],
+          ['"He could also name colors and shapes and count to six."', "它还能说出颜色和形状，并能数到六。"],
+        ],
+        [
+          ["Why should you think carefully before you buy a parrot?", "买鹦鹉前为什么要仔细考虑？"],
+          ["It needs a lot of attention and can live for a very long time", "它需要很多照顾，而且寿命很长"],
+          [
+            ["It is very cheap", "它很便宜"],
+            ["It cannot learn any words", "它学不会任何词"],
+          ],
+          [
+            '"Some large parrots can live for more than fifty years, so a parrot might live longer than its owner!"',
+            "一些大型鹦鹉能活五十多年，所以鹦鹉可能比主人活得还久！",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-looking-after-a-rabbit",
+      title: ["Looking After a Rabbit", "照顾兔子"],
+      body: `Rabbits are soft, quiet and very cute, so many families want one as a pet. But rabbits need more care than many people think.
+
+First, rabbits need space. Many people keep them in small boxes, but this is not good for them. A rabbit needs a big home where it can stand up, jump and run. It also needs time outside its home every day to explore.
+
+Second, food is very important. The main food of a rabbit should be dry grass, called hay. A rabbit should eat a pile of hay as big as its body every day. It can also eat some fresh green vegetables. Carrots are fine sometimes, but they have a lot of sugar, so only give a little. Rabbits also need clean water all the time.
+
+Rabbit teeth never stop growing. Chewing hay keeps them short. Without enough hay, their teeth can get too long and hurt them.
+
+Third, rabbits like company. In the wild, they live in big groups. A rabbit that lives alone can get bored and sad. Many experts say it is better to keep two rabbits together.
+
+With good care, a pet rabbit can live for eight to twelve years. That is a long promise, so think carefully before you get one.`,
+      glossed: ["cute", "explore", "hay", "pile", "chewing", "company", "wild", "bored", "experts"],
+      questions: [
+        [
+          ["What should be the main food of a rabbit?", "兔子的主食应该是什么？"],
+          ["Dry grass, called hay", "干草"],
+          [
+            ["Carrots", "胡萝卜"],
+            ["Bread", "面包"],
+          ],
+          ['"The main food of a rabbit should be dry grass, called hay."', "兔子的主食应该是干草。"],
+        ],
+        [
+          ["Why is hay important for rabbit teeth?", "为什么干草对兔子的牙齿很重要？"],
+          ["Chewing hay keeps their teeth short", "嚼干草能让牙齿保持短"],
+          [
+            ["Hay makes their teeth white", "干草让牙齿变白"],
+            ["Hay stops their teeth from growing", "干草让牙齿不再生长"],
+          ],
+          ['"Rabbit teeth never stop growing. Chewing hay keeps them short."', "兔子的牙齿一直在长，嚼干草能让它们保持短。"],
+        ],
+        [
+          ["Why is it better to keep two rabbits together?", "为什么最好养两只兔子？"],
+          ["A rabbit alone can get bored and sad", "一只兔子会无聊难过"],
+          [
+            ["Two rabbits eat less food", "两只兔子吃得更少"],
+            ["One rabbit is too quiet", "一只兔子太安静"],
+          ],
+          ['"A rabbit that lives alone can get bored and sad."', "独自生活的兔子会无聊和难过。"],
+        ],
+      ],
+    }),
   ],
 };

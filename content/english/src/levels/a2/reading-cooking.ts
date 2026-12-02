@@ -1027,5 +1027,100 @@ Today, of course, you can find noodles in the south and rice in the north. But w
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-staying-safe-in-the-kitchen",
+      title: ["Staying Safe in the Kitchen", "厨房安全"],
+      body: `Cooking is fun, and it is a very useful skill. But the kitchen can also be a dangerous place. Every year, many people hurt themselves while they cook. Here are some simple rules to keep you safe.
+
+First, be careful with knives. Always cut away from your body, and keep your fingers away from the edge. Use a board when you cut, not your hand. A sharp knife is actually safer than an old one, because you do not need to push so hard. When you finish, wash the knife and put it away. Never leave it in a sink full of water, where someone cannot see it.
+
+Second, be careful with heat. Turn pan handles in, so nobody hits them and turns the pan over. Use a thick cloth to pick up hot things. Never leave hot oil on the fire, even for a minute. If oil catches fire, never put water on it. Turn off the gas and cover the pan with a lid.
+
+Third, keep the kitchen clean. Wipe up water and oil from the floor at once, so nobody falls. Wash your hands before you cook, and after you touch raw meat.
+
+Finally, if you are young, always cook with an adult nearby.`,
+      glossed: ["skill", "edge", "actually", "sink", "handles", "cloth", "gas", "lid", "wipe", "raw", "adult", "nearby"],
+      questions: [
+        [
+          ["Why is a sharp knife safer than an old one?", "为什么锋利的刀比旧刀更安全？"],
+          ["You do not need to push so hard", "不需要那么用力"],
+          [
+            ["It is smaller", "它更小"],
+            ["It is cheaper", "它更便宜"],
+          ],
+          [
+            '"A sharp knife is actually safer than an old one, because you do not need to push so hard."',
+            "锋利的刀其实比旧刀更安全，因为你不需要那么用力。",
+          ],
+        ],
+        [
+          ["What should you do if oil catches fire?", "油着火了应该怎么办？"],
+          ["Turn off the gas and cover the pan with a lid", "关掉燃气，用锅盖盖住锅"],
+          [
+            ["Put water on it", "往上面浇水"],
+            ["Carry the pan outside", "把锅端到外面"],
+          ],
+          [
+            '"If oil catches fire, never put water on it. Turn off the gas and cover the pan with a lid."',
+            "油着火时千万不要浇水，要关掉燃气，用锅盖盖住锅。",
+          ],
+        ],
+        [
+          ["When should you wash your hands?", "什么时候应该洗手？"],
+          ["Before you cook and after you touch raw meat", "做饭前和摸过生肉后"],
+          [
+            ["Only after you eat", "只在吃完饭后"],
+            ["Only in the morning", "只在早上"],
+          ],
+          ['"Wash your hands before you cook, and after you touch raw meat."', "做饭前和摸过生肉后要洗手。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-shopping-for-dinner",
+      title: ["Shopping for Dinner", "买菜做晚饭"],
+      body: `On Friday, Mom gave Chen Hao one hundred yuan and a list. "Tonight, you are the cook," she said. "Buy what you need at the market and make dinner for four people."
+
+Chen Hao was fourteen, and he had never planned a whole meal before. He decided to make tomato and egg, green vegetables with garlic, and fish with ginger. And rice, of course.
+
+At the market, everything was busy and noisy. He bought six eggs and four big tomatoes first. Then he looked at the green vegetables. There were so many! He asked an old woman which one was best today. "These are fresh this morning," she said, and she gave him a good price.
+
+The fish was the most expensive part. One fish cost fifty-five yuan. Chen Hao did some math. He had spent thirty yuan already, so he had seventy left. After the fish, he had only fifteen yuan for garlic and ginger. It was enough, and he had four yuan left.
+
+Cooking was harder than shopping. The rice was ready too early, and the fish took longer than he expected. But at seven o'clock, everything was on the table.
+
+His father ate two bowls of rice. And Mom just smiled. "Next Friday," she said, "you can cook again."`,
+      names: ["Chen", "Hao"],
+      glossed: ["yuan", "ginger"],
+      questions: [
+        [
+          ["How much money did Mom give Chen Hao?", "妈妈给了陈浩多少钱？"],
+          ["One hundred yuan", "一百元"],
+          [
+            ["Fifty-five yuan", "五十五元"],
+            ["Four yuan", "四元"],
+          ],
+          ['"On Friday, Mom gave Chen Hao one hundred yuan and a list."', "星期五，妈妈给了陈浩一百元和一张单子。"],
+        ],
+        [
+          ["Which part of the meal was the most expensive?", "哪部分食材最贵？"],
+          ["The fish", "鱼"],
+          [
+            ["The eggs", "鸡蛋"],
+            ["The green vegetables", "青菜"],
+          ],
+          ['"The fish was the most expensive part. One fish cost fifty-five yuan."', "鱼是最贵的，一条鱼五十五元。"],
+        ],
+        [
+          ["What was harder than shopping?", "什么比买菜更难？"],
+          ["Cooking", "做饭"],
+          [
+            ["Doing math", "算数"],
+            ["Finding the market", "找菜市场"],
+          ],
+          ['"Cooking was harder than shopping."', "做饭比买菜更难。"],
+        ],
+      ],
+    }),
   ],
 };

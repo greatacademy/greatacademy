@@ -1026,5 +1026,107 @@ The family made new rules. Now, the tablet asks for a password before anyone can
         ],
       ],
     }),
+    passage({
+      id: "a2-money-money-around-the-world",
+      title: ["Money Around the World", "世界各地的钱"],
+      body: `Every country needs money, but not every country uses the same money. There are about 180 types of money in the world today.
+
+In China, people use the yuan. In America, they use the dollar. Canada and Australia also use dollars. But each dollar is different. Japan uses the yen, and England uses the pound.
+
+In Europe, twenty countries share the same money, the euro. Before 2002, France had the franc, Germany had the mark and Italy had the lira. Now, if you travel from France to Germany, you do not need to change your money.
+
+In another country, you often need to change your money. The exchange rate tells you how much of one money you get for another. For example, one yuan may buy about twenty yen. But exchange rates change every day.
+
+The notes of each country show different pictures. They often show famous people, places or animals. Many notes now have special marks. People who cannot see well can feel them.
+
+Today, many people pay with bank cards or phones. But it is still good to have some cash in your pocket when you arrive. Then you can buy a drink or take a bus at once.`,
+      names: ["Canada", "Australia", "Japan", "Europe", "France", "Germany", "Italy"],
+      glossed: ["yuan", "yen", "euro", "franc", "lira", "exchange", "rate", "rates", "cash"],
+      questions: [
+        [
+          ["What money do twenty countries in Europe share?", "欧洲二十个国家共用什么货币？"],
+          ["The euro", "欧元"],
+          [
+            ["The dollar", "美元"],
+            ["The pound", "英镑"],
+          ],
+          ['"In Europe, twenty countries share the same money, the euro."', "在欧洲，二十个国家共用一种货币：欧元。"],
+        ],
+        [
+          ["What does the exchange rate tell you?", "汇率告诉你什么？"],
+          ["How much of one money you get for another", "一种货币能换多少另一种货币"],
+          [
+            ["How rich a country is", "一个国家有多富"],
+            ["The price of a plane ticket", "机票的价格"],
+          ],
+          ['"The exchange rate tells you how much of one money you get for another."', "汇率告诉你一种货币能换多少另一种货币。"],
+        ],
+        [
+          ["Why do many notes have special marks?", "为什么许多纸币上有特殊的记号？"],
+          ["People who cannot see well can feel them", "视力不好的人可以摸出来"],
+          [
+            ["They make the notes look old", "让纸币看起来旧"],
+            ["They show the date", "显示日期"],
+          ],
+          [
+            '"Many notes now have special marks. People who cannot see well can feel them."',
+            "现在许多纸币上有特殊的记号，视力不好的人可以摸出来。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-who-pays-for-dinner",
+      title: ["Who Pays for Dinner?", "晚饭谁买单？"],
+      body: `Last Saturday, five friends went out for dinner to celebrate the end of their exams: Amy, Ben, Chloe, David and Emma. They went to a pizza restaurant and had a great time.
+
+When the bill came, it was one hundred and twenty dollars. "Easy," said Ben. "Five people, so twenty-four dollars each."
+
+But Chloe was not happy. "I only had a small salad and water," she said. "That cost twelve dollars. Ben, you had a large pizza, two drinks and a dessert!"
+
+He went a little red. "OK," he said. "That is fair."
+
+So they looked at the bill carefully. Each person paid for what they ate and drank. Chloe paid twelve dollars. Ben paid thirty-five. The others paid between twenty and thirty. Then they shared the tip.
+
+There are different ways to pay a bill with friends. Some people like to share it equally, because it is quick and simple. Others prefer that everyone pays for their own food. In some countries, like China, one person often pays for everyone, and next time someone else pays.
+
+There is no right or wrong way. The important thing is to agree before you order, so nobody feels bad.
+
+Next month, the five friends plan to eat together again. This time, they will decide first!`,
+      names: ["Amy", "Ben", "Chloe", "David", "Emma"],
+      glossed: ["celebrate", "salad", "dessert", "fair", "tip", "equally", "prefer"],
+      questions: [
+        [
+          ["Why was Chloe not happy with the plan of Ben?", "克洛伊为什么不满意本的方案？"],
+          ["She ate much less than Ben", "她吃得比本少得多"],
+          [
+            ["She had no money", "她没带钱"],
+            ["She did not like pizza", "她不喜欢披萨"],
+          ],
+          [
+            '"I only had a small salad and water," she said. "That cost twelve dollars."',
+            "她说：“我只吃了一份小沙拉，喝了水，那只要十二美元。”",
+          ],
+        ],
+        [
+          ["How much did Ben pay in the end?", "本最后付了多少钱？"],
+          ["Thirty-five dollars", "三十五美元"],
+          [
+            ["Twelve dollars", "十二美元"],
+            ["Twenty-four dollars", "二十四美元"],
+          ],
+          ['"Chloe paid twelve dollars. Ben paid thirty-five."', "克洛伊付了十二美元，本付了三十五美元。"],
+        ],
+        [
+          ["What is the important thing when you pay a bill with friends?", "和朋友一起付账，什么最重要？"],
+          ["Agree before you order", "点菜前先商量好"],
+          [
+            ["Always share it equally", "总是平摊"],
+            ["Let the oldest person pay", "让年纪最大的付"],
+          ],
+          ['"The important thing is to agree before you order, so nobody feels bad."', "重要的是点菜前先商量好，这样谁都不会不开心。"],
+        ],
+      ],
+    }),
   ],
 };

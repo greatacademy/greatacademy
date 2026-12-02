@@ -1049,5 +1049,103 @@ He tried to give Zhou Yang one hundred yuan, but Zhou Yang said no. So the next 
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-old-tree-on-our-street",
+      title: ["The Old Tree on Our Street", "街上的老树"],
+      body: `At the end of our street, there is a very old tree. Nobody knows exactly how old it is, but Grandpa Lin says it was already big when his own grandfather was a boy. In summer, its leaves keep the street cool. Old people sit under it and play cards, and children climb its low branches.
+
+Last spring, a notice appeared on the tree. The city wanted to make the road wider, and the tree was in the way. It would be cut down in two months.
+
+The neighbors were very sad. "That tree is part of our street," Grandpa Lin said. "We cannot just let it go."
+
+So they made a plan. Mia, a student who lives at number twelve, wrote a letter to the city. More than two hundred neighbors signed it. A man who works for a newspaper wrote a story about it. Many people read it and agreed.
+
+After a month, people from the city came to meet the neighbors. They listened, and then they looked at the plans again. Finally, they decided to make the road go around the tree.
+
+Last week, the neighbors had a small party under the tree to say thank you. Grandpa Lin put a sign on it: "Please take care of me."`,
+      names: ["Lin", "Mia"],
+      glossed: ["branches", "notice", "signed"],
+      questions: [
+        [
+          ["Why did the city want to cut down the tree?", "市里为什么要砍掉那棵树？"],
+          ["They wanted to make the road wider", "他们想拓宽马路"],
+          [
+            ["The tree was ill", "树生病了"],
+            ["The tree was too noisy", "树太吵了"],
+          ],
+          ['"The city wanted to make the road wider, and the tree was in the way."', "市里想拓宽马路，而那棵树挡了路。"],
+        ],
+        [
+          ["What did Mia do?", "米娅做了什么？"],
+          ["She wrote a letter to the city", "她给市里写了一封信"],
+          [
+            ["She cut a branch of the tree", "她砍了一根树枝"],
+            ["She moved to another street", "她搬到了别的街"],
+          ],
+          ['"Mia, a student who lives at number twelve, wrote a letter to the city."', "住在十二号的学生米娅给市里写了一封信。"],
+        ],
+        [
+          ["What did the city decide in the end?", "市里最后决定怎么做？"],
+          ["To make the road go around the tree", "让马路绕开那棵树"],
+          [
+            ["To cut the tree down anyway", "还是把树砍掉"],
+            ["To close the street", "封闭这条街"],
+          ],
+          ['"Finally, they decided to make the road go around the tree."', "最后，他们决定让马路绕开那棵树。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-morning-of-the-big-snow",
+      title: ["The Morning of the Big Snow", "大雪后的早晨"],
+      body: `It snowed all night. When people in our small street woke up on Tuesday morning, the snow was almost half a meter deep. Cars were covered, and nobody could open their gates easily.
+
+My father looked outside and said, "We need to clear the path, or nobody can get to work." He found two old snow spades in the garden house, and we went out.
+
+We were not alone. Up and down the street, doors were opening. Mr. Brown from number four came out with a spade. Even little Lily, who is five, helped with her toy spade.
+
+Everyone worked together. We cleaned the snow from the path in front of every house, not just our own. Mrs. Green is eighty years old and lives alone, so we made a path to her door first. Then we put salt on the ground, so the ice would melt and nobody would fall.
+
+After an hour, the street was clear. Mrs. Green opened her door and invited everyone inside for hot tea and biscuits. Her small kitchen was full of cold, happy people with red noses.
+
+"I have lived on this street for fifty years," she said. "In all that time, the best days have always been the snowy days."`,
+      names: ["Brown", "Lily", "Green"],
+      glossed: ["gates", "spades", "spade", "biscuits"],
+      questions: [
+        [
+          ["How deep was the snow?", "雪有多深？"],
+          ["Almost half a meter", "将近半米"],
+          [
+            ["About one centimeter", "大约一厘米"],
+            ["Two meters", "两米"],
+          ],
+          ['"The snow was almost half a meter deep."', "雪将近半米深。"],
+        ],
+        [
+          ["Why did they make a path to Mrs. Green first?", "他们为什么先清扫通往格林太太家的路？"],
+          ["She is eighty years old and lives alone", "她八十岁了，一个人住"],
+          [
+            ["She asked them to", "她请他们这样做"],
+            ["Her house is the biggest", "她的房子最大"],
+          ],
+          [
+            '"Mrs. Green is eighty years old and lives alone, so we made a path to her door first."',
+            "格林太太八十岁了，一个人住，所以我们先清扫通往她家门口的路。",
+          ],
+        ],
+        [
+          ["Why did they put salt on the ground?", "他们为什么在地上撒盐？"],
+          ["So the ice would melt and nobody would fall", "让冰融化，免得有人摔倒"],
+          [
+            ["To make the snow taste better", "让雪的味道更好"],
+            ["To help the plants grow", "帮助植物生长"],
+          ],
+          [
+            '"Then we put salt on the ground, so the ice would melt and nobody would fall."',
+            "然后我们在地上撒了盐，让冰融化，免得有人摔倒。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

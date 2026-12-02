@@ -1036,5 +1036,100 @@ Near the middle of the Earth, the sun is always high, so it is hot all year. Ins
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-where-wind-comes-from",
+      title: ["Where Wind Comes From", "风从哪里来"],
+      body: `We cannot see the wind, but we can feel it and see what it does. It moves the leaves on trees, pushes clouds across the sky and makes waves on the sea. But where does wind come from?
+
+The answer is the sun. The sun does not warm the earth the same everywhere. Land gets warm faster than water, and places near the middle of the earth get more heat than places near the top and bottom.
+
+When air gets warm, it goes up. Then cooler air moves in to take its place. This moving air is wind.
+
+You can feel this at the beach. On a sunny day, the land gets hot faster than the sea. The warm air over the land goes up, and cool air from the sea moves in. So in the afternoon, there is often a cool wind from the sea. At night, the land gets cool faster, and the wind often changes direction.
+
+Wind can be gentle or very strong. The strongest winds are in typhoons. Their winds can be more than two hundred kilometers an hour, strong enough to break trees and houses.
+
+Wind is also useful. Today, huge wind turbines make clean electric power from it, without any smoke.`,
+      glossed: ["direction", "gentle", "typhoons", "turbines"],
+      questions: [
+        [
+          ["Where does wind come from?", "风从哪里来？"],
+          ["From the sun warming the earth in different ways", "来自太阳对地球的不均匀加热"],
+          [
+            ["From the trees moving", "来自树木摆动"],
+            ["From the moon", "来自月亮"],
+          ],
+          ['"The answer is the sun. The sun does not warm the earth the same everywhere."', "答案是太阳。太阳对地球各处的加热并不一样。"],
+        ],
+        [
+          ["Why is there often a cool wind from the sea in the afternoon?", "为什么下午常有凉风从海上吹来？"],
+          ["Warm air over the land goes up, and cool air from the sea moves in", "陆地上的暖空气上升，海上的凉空气流进来"],
+          [
+            ["The sea is warmer than the land", "海比陆地暖"],
+            ["Ships make the wind", "船造成了风"],
+          ],
+          ['"The warm air over the land goes up, and cool air from the sea moves in."', "陆地上的暖空气上升，海上的凉空气流进来。"],
+        ],
+        [
+          ["How are wind turbines useful?", "风力发电机有什么用？"],
+          ["They make clean electric power", "它们产生清洁电力"],
+          [
+            ["They stop typhoons", "它们阻止台风"],
+            ["They push ships", "它们推动船只"],
+          ],
+          [
+            '"Today, huge wind turbines make clean electric power from it, without any smoke."',
+            "如今，巨大的风力发电机用风产生清洁电力，没有任何烟。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-highest-mountain",
+      title: ["The Highest Mountain", "最高的山"],
+      body: `Mount Everest is the highest mountain in the world. It is on the border between China and Nepal. In Chinese, it is called Qomolangma. In 2020, China and Nepal measured it together. They found that it is 8,849 meters high.
+
+Everest is so high that the air at the top is very thin. There is only about one third as much oxygen as near the sea. Most climbers carry bottles of oxygen to help them breathe. The temperature at the top can be minus forty degrees, and the wind can be very strong.
+
+How did Everest become so high? About fifty million years ago, India began to push into Asia. It moved very slowly. The ground between them went up and made high mountains. Everest still grows a little every year.
+
+In 1953, Edmund Hillary and Tenzing Norgay were the first people to reach the top. In 1960, three Chinese climbers reached the top from the north side for the first time.
+
+Today, hundreds of people try to climb Everest every year. But it is still very dangerous. Climbers also leave a lot of rubbish there. Now many people are working to clean it up.`,
+      names: ["Mount", "Everest", "Nepal", "Qomolangma", "Asia", "Edmund", "Hillary", "Tenzing", "Norgay"],
+      glossed: ["border", "measured", "oxygen", "climbers", "breathe", "minus"],
+      questions: [
+        [
+          ["How high is Everest?", "珠穆朗玛峰有多高？"],
+          ["8,849 meters", "8849米"],
+          [
+            ["4,849 meters", "4849米"],
+            ["18,849 meters", "18849米"],
+          ],
+          ['"They found that it is 8,849 meters high."', "他们测得它高8849米。"],
+        ],
+        [
+          ["Why do most climbers carry bottles of oxygen?", "为什么大多数登山者带氧气瓶？"],
+          ["The air at the top is very thin", "山顶空气非常稀薄"],
+          [
+            ["The bottles keep them warm", "瓶子能给他们保暖"],
+            ["They need water", "他们需要水"],
+          ],
+          ['"Everest is so high that the air at the top is very thin."', "珠峰太高了，山顶的空气非常稀薄。"],
+        ],
+        [
+          ["Who first reached the top in 1953?", "1953年谁最先登顶？"],
+          ["Edmund Hillary and Tenzing Norgay", "埃德蒙·希拉里和丹增·诺尔盖"],
+          [
+            ["Three Chinese climbers", "三名中国登山者"],
+            ["A team from India", "一支印度队伍"],
+          ],
+          [
+            '"In 1953, Edmund Hillary and Tenzing Norgay were the first people to reach the top."',
+            "1953年，埃德蒙·希拉里和丹增·诺尔盖成为最先登顶的人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

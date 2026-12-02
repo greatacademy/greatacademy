@@ -1033,5 +1033,93 @@ There is no shop, no cinema and no family. Fresh fruit and vegetables come only 
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-making-cooking-videos",
+      title: ["Making Cooking Videos", "做美食视频"],
+      body: `Three years ago, Zhao Lei worked in an office. He was not happy. In his free time, he loved cooking food from his home town. One day, he filmed himself making noodles and put the video online. A few hundred people watched it.
+
+He made another video, and then another. He learned to use better light and a better camera. He learned to tell a story in each video, not just show the cooking. After one year, more than a hundred thousand people were watching his videos every week.
+
+Now, making videos is his full-time job. It is much harder than people think. To make one video of ten minutes, Zhao Lei spends about three days. First, he plans the dish and buys the food. Then he cooks it and films it many times, from different sides. After that, he spends a whole day choosing the best parts and putting them together on his computer.
+
+Companies now pay him to show their kitchen things in his videos. But he only shows things that he really likes. "If I lie, people will stop trusting me," he says.
+
+The best part of the job? "People write to me from all over the world," he says. "They tell me they cooked my noodles, and they were delicious."`,
+      names: ["Zhao", "Lei"],
+      glossed: ["filmed", "full-time", "trusting", "delicious"],
+      questions: [
+        [
+          ["What did Zhao Lei do before he made videos?", "赵磊做视频之前做什么工作？"],
+          ["He worked in an office", "他在办公室工作"],
+          [
+            ["He was a chef in a restaurant", "他是餐馆厨师"],
+            ["He was a teacher", "他是老师"],
+          ],
+          ['"Three years ago, Zhao Lei worked in an office."', "三年前，赵磊在一家办公室工作。"],
+        ],
+        [
+          ["How long does it take to make one video of ten minutes?", "做一个十分钟的视频要多久？"],
+          ["About three days", "大约三天"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About one hour", "大约一小时"],
+          ],
+          ['"To make one video of ten minutes, Zhao Lei spends about three days."', "做一个十分钟的视频，赵磊要花大约三天。"],
+        ],
+        [
+          ["Why does he only show things he really likes?", "他为什么只展示自己真正喜欢的东西？"],
+          ["If he lies, people will stop trusting him", "如果他说谎，人们就不再信任他"],
+          [
+            ["The companies tell him to", "公司让他这样做"],
+            ["He has no money", "他没有钱"],
+          ],
+          ['"If I lie, people will stop trusting me," he says.', "他说：“如果我说谎，大家就不会再信任我了。”"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-tour-guide-in-beijing",
+      title: ["A Tour Guide in Beijing", "北京的导游"],
+      body: `Liu Yang is a tour guide in Beijing. Every day, she takes groups of tourists to famous places like the Forbidden City, the Temple of Heaven and the Great Wall.
+
+Her day often starts at seven o'clock. She meets her group at their hotel and checks that everyone is there. Then they get on a bus.
+
+At the Forbidden City, she holds up a small flag so her group can find her in the crowd. She tells them stories about the emperors who lived there for almost five hundred years. She also answers lots of questions. "Some questions are very hard," she says. "Once, a child asked me how many rooms there are. I said about nine thousand. Then he asked which one was the bathroom!"
+
+A good guide needs to know a lot of history. But that is not enough. She must also be patient, friendly and good at solving problems. People sometimes get lost, feel ill or lose their passports.
+
+The job is tiring. She walks more than fifteen kilometers on some days, and she has to talk all day. But she loves it. "Every day I meet new people from all over the world," she says. "And I help them fall in love with my city."`,
+      names: ["Liu", "Yang", "Beijing", "Forbidden", "City", "Temple", "Heaven", "Great", "Wall"],
+      glossed: ["tour", "guide", "crowd", "emperors", "solving", "passports", "tiring"],
+      questions: [
+        [
+          ["Why does Liu Yang hold up a small flag?", "刘洋为什么举着一面小旗？"],
+          ["So her group can find her in the crowd", "让她的团在人群中找到她"],
+          [
+            ["To show which country she is from", "表明她来自哪个国家"],
+            ["Because it is a festival", "因为那天是节日"],
+          ],
+          ['"She holds up a small flag so her group can find her in the crowd."', "她举着一面小旗，好让团员在人群中找到她。"],
+        ],
+        [
+          ["What did a child ask her after the question about rooms?", "问完房间的问题后，一个孩子又问了什么？"],
+          ["Which room was the bathroom", "哪个房间是厕所"],
+          [
+            ["How old the emperors were", "皇帝们多大年纪"],
+            ["Where the bus was", "大巴在哪里"],
+          ],
+          ['"Then he asked which one was the bathroom!"', "然后他问哪一间是厕所！"],
+        ],
+        [
+          ["Besides history, what does a good guide need?", "除了历史知识，好导游还需要什么？"],
+          ["To be patient, friendly and good at solving problems", "耐心、友好、善于解决问题"],
+          [
+            ["A big car", "一辆大汽车"],
+            ["To speak ten languages", "会说十种语言"],
+          ],
+          ['"She must also be patient, friendly and good at solving problems."', "她还必须有耐心、友好，并善于解决问题。"],
+        ],
+      ],
+    }),
   ],
 };
