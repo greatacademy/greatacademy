@@ -2251,5 +2251,226 @@ Dad and his team came second. They were very happy, and that night we ate zongzi
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-game-of-cricket",
+      title: ["The Game of Cricket", "板球"],
+      body: `My new classmate, Arjun, comes from India. On his first day, I asked him about his favorite sport. "Cricket!" he said. I did not know anything about cricket, so he taught me.
+
+Cricket is played with a bat and a hard ball. There are two teams of eleven players. In the middle of a big grass field, there is a long, flat area called the pitch. At each end of the pitch, there are three small wooden sticks standing in the ground. These are called the wickets.
+
+One player, the bowler, throws the ball toward the wicket. A player from the other team, the batter, stands in front of the wicket and tries to hit the ball. After hitting, the batters run between the two wickets to score runs. If the ball goes over the edge of the field, the team gets four or six runs. If the bowler hits the wicket, the batter is out.
+
+Some cricket matches are short and last only three hours. But the longest kind of match, called a test match, can last five days!
+
+Cricket is very popular in India, Pakistan, England, Australia and South Africa. In India, it is almost like a religion. Arjun says that more than one billion people follow it.`,
+      names: ["Arjun", "India", "Pakistan", "England", "Australia", "South", "Africa"],
+      glossed: [
+        "cricket",
+        "bat",
+        "pitch",
+        "wickets",
+        "wicket",
+        "bowler",
+        "batter",
+        "batters",
+        "score",
+        "runs",
+        "edge",
+        "matches",
+        "religion",
+        "billion",
+      ],
+      questions: [
+        [
+          ["What are the wickets?", "三柱门是什么？"],
+          ["Three small wooden sticks at each end of the pitch", "球场两端的三根小木桩"],
+          [
+            ["The players", "球员"],
+            ["The ball", "球"],
+          ],
+          [
+            '"At each end of the pitch, there are three small wooden sticks standing in the ground. These are called the wickets."',
+            "球场两端各有三根插在地上的小木桩，叫做三柱门。",
+          ],
+        ],
+        [
+          ["When is the batter out?", "击球手什么时候出局？"],
+          ["If the bowler hits the wicket", "投球手击中三柱门时"],
+          [
+            ["When the batter runs", "击球手跑动时"],
+            ["After one hour", "一个小时后"],
+          ],
+          ['"If the bowler hits the wicket, the batter is out."', "如果投球手击中三柱门，击球手就出局了。"],
+        ],
+        [
+          ["How long can a test match last?", "一场测试赛能持续多久？"],
+          ["Five days", "五天"],
+          [
+            ["Three hours", "三个小时"],
+            ["One month", "一个月"],
+          ],
+          ['"The longest kind of match, called a test match, can last five days!"', "最长的比赛叫测试赛，可以持续五天！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-a-game-for-tired-workers",
+      title: ["A Game for Tired Workers", "给疲惫上班族的运动"],
+      body: `In 1895, William Morgan was a sports teacher at a club in the United States. Many of the men at his club were businessmen. They wanted to exercise after work, but basketball was too rough and tiring for them. So Morgan invented a new, gentler game. Today we call it volleyball.
+
+In volleyball, two teams of six players stand on two sides of a high net. They hit the ball over the net with their hands and arms. Each team can touch the ball three times before it must go back over. Usually the first touch stops the ball, the second sends it up, and the third hits it hard. If the ball touches the ground on your side, the other team gets a point.
+
+Players must work together, because nobody can play the ball alone. Tall players are useful near the net, but small, quick players are important too.
+
+Volleyball became an Olympic sport in 1964. The team of Chinese women is one of the best in the world. They have won the Olympic gold three times.
+
+There is also beach volleyball. It is played on sand, with only two players on each team, and it is very popular in summer.`,
+      names: ["William", "Morgan", "United", "States", "Olympic", "Chinese"],
+      glossed: ["club", "businessmen", "exercise", "rough", "tiring", "invented", "gentler", "volleyball", "net", "popular"],
+      questions: [
+        [
+          ["Who was volleyball made for at first?", "排球最初是为谁设计的？"],
+          ["Businessmen who wanted a gentler game", "想要更温和运动的商人"],
+          [
+            ["Young children", "小孩子"],
+            ["Olympic players", "奥运选手"],
+          ],
+          ['"So Morgan invented a new, gentler game."', "于是摩根发明了一种新的、更温和的运动。"],
+        ],
+        [
+          ["How many times can a team touch the ball?", "一个队可以触球几次？"],
+          ["Three times", "三次"],
+          [
+            ["Once", "一次"],
+            ["Six times", "六次"],
+          ],
+          ['"Each team can touch the ball three times before it must go back over."', "每个队在把球打回去之前可以触球三次。"],
+        ],
+        [
+          ["How many players are on a beach volleyball team?", "沙滩排球每队有几名队员？"],
+          ["Two", "两名"],
+          [
+            ["Six", "六名"],
+            ["Three", "三名"],
+          ],
+          [
+            '"It is played on sand, with only two players on each team, and it is very popular in summer."',
+            "它在沙子上进行，每队只有两名队员，在夏天很受欢迎。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-three-weeks-on-a-bike",
+      title: ["Three Weeks on a Bike", "骑车三周"],
+      body: `Every July, about one hundred and seventy riders start the most famous bike race in the world, the Tour de France. For three weeks, they ride around France. In all, they ride about three thousand five hundred kilometers.
+
+The race began in 1903. A newspaper started it to sell more papers. It was a huge success, and it has happened almost every year since then.
+
+The race has twenty-one stages, one for almost every day. There are only two rest days. Some stages are flat and fast. Others go up very high mountains, like the Alps. Riders climb for hours and then race down the other side at more than eighty kilometers an hour.
+
+The person with the lowest total time after all the stages wins. During the race, the leader wears a yellow shirt. Everyone can see him easily.
+
+Riders are part of teams. Most team members do not try to win. Instead, they help their leader. They ride in front of him so that he can rest behind them, out of the wind. They also bring him food and water.
+
+Millions of people stand by the roads to watch. The race ends in Paris, on its most famous street.`,
+      names: ["Tour", "de", "France", "Alps", "Paris"],
+      glossed: ["riders", "kilometers", "newspaper", "success", "stages", "total", "leader", "members"],
+      questions: [
+        [
+          ["How long is the Tour de France?", "环法自行车赛有多长？"],
+          ["About three thousand five hundred kilometers", "大约三千五百公里"],
+          [
+            ["About three hundred kilometers", "大约三百公里"],
+            ["About thirty-five kilometers", "大约三十五公里"],
+          ],
+          ['"In all, they ride about three thousand five hundred kilometers."', "他们一共要骑大约三千五百公里。"],
+        ],
+        [
+          ["Why did the race begin?", "比赛为什么开始？"],
+          ["A newspaper wanted to sell more papers", "一家报社想多卖报纸"],
+          [
+            ["The king wanted a race", "国王想看比赛"],
+            ["Riders wanted to see France", "车手想看看法国"],
+          ],
+          ['"A newspaper started it to sell more papers."', "一家报社创办了它，为了多卖报纸。"],
+        ],
+        [
+          ["What does the leader wear?", "领先者穿什么？"],
+          ["A yellow shirt", "黄色上衣"],
+          [
+            ["A red hat", "红帽子"],
+            ["A white shirt", "白色上衣"],
+          ],
+          ['"During the race, the leader wears a yellow shirt."', "比赛期间，领先者穿黄色上衣。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-eighteen-holes",
+      title: ["Eighteen Holes", "十八个洞"],
+      body: `In golf, players hit a small white ball with a long club. They try to hit it into a small hole in the ground, far away. The player who uses the fewest hits wins.
+
+Golf began in Scotland more than five hundred years ago. The town of St Andrews is often called the home of golf. People have played there since the fifteenth century.
+
+A golf course is a large area of grass. A normal course has eighteen holes. For each hole, a player starts in one place and hits the ball toward a flag. The flag shows where the hole is. The first hit can send the ball more than two hundred meters. The last hits are short and gentle, on very smooth grass called the green.
+
+The course is not easy. There are trees, lakes and areas of sand. If your ball goes into the sand or the water, it is much harder to play.
+
+Golf is unusual in one way: players often count their own hits, and they must be honest. Good players also stay quiet when others are hitting.
+
+People of all ages can play golf. It is not fast, and you walk a lot. A round of eighteen holes can take about four hours.`,
+      names: ["Scotland", "St", "Andrews"],
+      glossed: [
+        "golf",
+        "club",
+        "fewest",
+        "hits",
+        "fifteenth",
+        "century",
+        "course",
+        "area",
+        "areas",
+        "normal",
+        "toward",
+        "flag",
+        "meters",
+        "gentle",
+        "smooth",
+        "unusual",
+        "honest",
+        "ages",
+        "round",
+      ],
+      questions: [
+        [
+          ["How do you win at golf?", "高尔夫怎样才能赢？"],
+          ["Use the fewest hits", "用最少的杆数"],
+          [
+            ["Hit the ball the farthest", "把球打得最远"],
+            ["Finish first", "最先打完"],
+          ],
+          ['"The player who uses the fewest hits wins."', "用杆数最少的人赢。"],
+        ],
+        [
+          ["Where did golf begin?", "高尔夫起源于哪里？"],
+          ["In Scotland", "苏格兰"],
+          [
+            ["In China", "中国"],
+            ["In America", "美国"],
+          ],
+          ['"Golf began in Scotland more than five hundred years ago."', "高尔夫五百多年前起源于苏格兰。"],
+        ],
+        [
+          ["How long can a round of eighteen holes take?", "打一轮十八洞要多久？"],
+          ["About four hours", "大约四个小时"],
+          [
+            ["About forty minutes", "大约四十分钟"],
+            ["Two days", "两天"],
+          ],
+          ['"A round of eighteen holes can take about four hours."', "打一轮十八洞大约要四个小时。"],
+        ],
+      ],
+    }),
   ],
 };

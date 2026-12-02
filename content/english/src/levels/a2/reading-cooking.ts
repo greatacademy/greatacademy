@@ -2224,5 +2224,249 @@ Smoothies are a quick way to eat more fruit. But our doctor says it is still goo
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-the-hot-chili-pepper",
+      title: ["The Hot Chili Pepper", "火辣的辣椒"],
+      body: `Some people love spicy food. Others cannot eat even a little. The thing that makes food hot is usually the chili pepper.
+
+Chili peppers come from Central and South America. People there have eaten them for more than six thousand years. After Columbus went to America in 1492, traders took chili peppers to Europe, Africa and Asia. They grew easily in hot countries. Today, it is hard to imagine food in Sichuan, Hunan, Thailand or India without them. But five hundred years ago, nobody in China had ever tasted a chili!
+
+Why is a chili hot? It has a chemical called capsaicin. When you eat it, capsaicin tells your mouth that it is burning, even though it is not really hot. Your face may go red, your eyes may water, and your nose may run.
+
+If your mouth is on fire, do not drink water. Water does not help much. Milk or yogurt is better, because it washes the capsaicin away. Eating rice or bread also helps.
+
+Some chilies are much hotter than others. Small chilies are often hotter than big ones. Scientists use a special scale to measure how hot a chili is. Some of the hottest chilies in the world are hundreds of times hotter than a normal green chili.`,
+      names: ["Central", "South", "America", "Columbus", "Europe", "Africa", "Asia", "Sichuan", "Hunan", "Thailand", "India", "China"],
+      glossed: ["chili", "chilies", "pepper", "peppers", "spicy", "traders", "chemical", "capsaicin", "yogurt", "scale", "measure"],
+      questions: [
+        [
+          ["Where do chili peppers come from?", "辣椒原产于哪里？"],
+          ["Central and South America", "中美洲和南美洲"],
+          [
+            ["Sichuan", "四川"],
+            ["India", "印度"],
+          ],
+          ['"Chili peppers come from Central and South America."', "辣椒原产于中美洲和南美洲。"],
+        ],
+        [
+          ["What makes a chili hot?", "是什么让辣椒辣？"],
+          ["A chemical called capsaicin", "一种叫辣椒素的化学物质"],
+          [
+            ["The sun", "太阳"],
+            ["Salt", "盐"],
+          ],
+          ['"It has a chemical called capsaicin."', "它含有一种叫辣椒素的化学物质。"],
+        ],
+        [
+          ["What should you drink if your mouth is on fire?", "嘴里辣得冒火时应该喝什么？"],
+          ["Milk or yogurt", "牛奶或酸奶"],
+          [
+            ["Cold water", "冷水"],
+            ["Hot tea", "热茶"],
+          ],
+          ['"Milk or yogurt is better, because it washes the capsaicin away."', "牛奶或酸奶更好，因为能把辣椒素冲走。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-a-simple-tomato-sauce",
+      title: ["A Simple Tomato Sauce", "简单的番茄酱汁"],
+      body: `Pasta with tomato sauce is one of the most famous dishes from Italy. But tomatoes did not always grow in Italy. They first came from South America. Spanish sailors brought them to Europe about five hundred years ago. At first, many people thought tomatoes were dangerous to eat! Today, Italian cooking is not the same without them.
+
+You can make a simple tomato sauce at home in about thirty minutes.
+
+You need: one tin of tomatoes, or six fresh ones, two cloves of garlic, two spoons of olive oil, a little salt and some fresh basil leaves.
+
+First, cut the garlic into very thin pieces. Heat the oil in a pan over a low heat. Add the garlic and cook it for one minute. Do not let it go brown, or it will taste bitter.
+
+Next, add the tomatoes. If they are fresh, cut them into small pieces first. Add a little salt. Let the sauce cook slowly for twenty minutes. Stir it from time to time. It will become thick and red.
+
+While the sauce cooks, boil the pasta in a big pot of salty water.
+
+Finally, tear the basil leaves into the sauce, mix in the pasta and serve it hot.`,
+      names: ["Italy", "South", "America", "Spanish", "Europe", "Italian"],
+      glossed: [
+        "sauce",
+        "pasta",
+        "dishes",
+        "sailors",
+        "tin",
+        "cloves",
+        "garlic",
+        "olive",
+        "basil",
+        "bitter",
+        "stir",
+        "thick",
+        "boil",
+        "salty",
+        "tear",
+        "serve",
+      ],
+      questions: [
+        [
+          ["Where did tomatoes first come from?", "番茄最早来自哪里？"],
+          ["South America", "南美洲"],
+          [
+            ["Italy", "意大利"],
+            ["China", "中国"],
+          ],
+          ['"They first came from South America."', "它们最早来自南美洲。"],
+        ],
+        [
+          ["Why should you not let the garlic go brown?", "为什么不要让大蒜变成褐色？"],
+          ["It will taste bitter", "会变苦"],
+          [
+            ["It will smell sweet", "闻起来会发甜"],
+            ["It will be too soft", "会太软"],
+          ],
+          ['"Do not let it go brown, or it will taste bitter."', "不要让它变成褐色，否则会发苦。"],
+        ],
+        [
+          ["How long should the sauce cook slowly?", "酱汁要慢慢煮多久？"],
+          ["Twenty minutes", "二十分钟"],
+          [
+            ["One minute", "一分钟"],
+            ["Two hours", "两个小时"],
+          ],
+          ['"Let the sauce cook slowly for twenty minutes."', "让酱汁慢慢煮二十分钟。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-kimchi-for-the-winter",
+      title: ["Kimchi for the Winter", "过冬的泡菜"],
+      body: `In Korea, almost every meal comes with kimchi. Kimchi is a spicy, sour dish of vegetables, usually cabbage. Koreans eat it with rice, in soup, in fried rice and even on pizza. Every family makes it in its own way.
+
+Kimchi is not cooked. It is made by fermentation. This means good bacteria slowly change the vegetables. They make the kimchi sour, and they keep it from going bad. In the past, this was very important. Fresh vegetables did not grow in the cold Korean winter, so families needed food that could last for months.
+
+Every autumn, families and neighbors make a lot of kimchi together. This is called kimjang. Many people come to one house and work all day. First, they cut the cabbages in half and cover them with salt. The next day, they wash them and spread a red paste on every leaf. The paste is made of red pepper, garlic, ginger, fish sauce and other things. Then they press the cabbages into big jars.
+
+Kimjang is not only about food. It is a time to share and help each other. Families give kimchi to neighbors who cannot make their own. In 2013, kimjang was added to a world list of important traditions.`,
+      names: ["Korea", "Koreans", "Korean"],
+      glossed: [
+        "kimchi",
+        "spicy",
+        "sour",
+        "dish",
+        "cabbage",
+        "fermentation",
+        "bacteria",
+        "kimjang",
+        "cabbages",
+        "spread",
+        "paste",
+        "pepper",
+        "garlic",
+        "ginger",
+        "sauce",
+        "press",
+        "jars",
+        "traditions",
+      ],
+      questions: [
+        [
+          ["How is kimchi made?", "泡菜是怎么做的？"],
+          ["Good bacteria slowly change the vegetables", "有益细菌慢慢改变蔬菜"],
+          [
+            ["It is fried in oil", "用油炸"],
+            ["It is boiled for hours", "煮几个小时"],
+          ],
+          ['"This means good bacteria slowly change the vegetables."', "这意味着有益的细菌慢慢改变蔬菜。"],
+        ],
+        [
+          ["Why was kimchi important in the past?", "过去泡菜为什么很重要？"],
+          ["Fresh vegetables did not grow in winter", "冬天长不出新鲜蔬菜"],
+          [
+            ["It was very cheap to buy", "买起来很便宜"],
+            ["Children liked it more than rice", "孩子比起米饭更喜欢它"],
+          ],
+          [
+            '"Fresh vegetables did not grow in the cold Korean winter, so families needed food that could last for months."',
+            "寒冷的韩国冬天长不出新鲜蔬菜，所以家家户户需要能放几个月的食物。",
+          ],
+        ],
+        [
+          ["What is kimjang?", "“腌制越冬泡菜”是什么？"],
+          ["Making kimchi together in autumn", "秋天大家一起做泡菜"],
+          [
+            ["A kind of red pepper", "一种红辣椒"],
+            ["A big jar", "一个大罐子"],
+          ],
+          ['"Every autumn, families and neighbors make a lot of kimchi together."', "每年秋天，家人和邻居一起做很多泡菜。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-a-dip-made-of-chickpeas",
+      title: ["A Dip Made of Chickpeas", "鹰嘴豆泥"],
+      body: `Hummus is a thick, soft dip made from chickpeas. It is very popular in the Middle East, in countries like Lebanon, Syria, Israel and Jordan. Today, you can buy it in supermarkets all over the world. But it is easy and cheap to make at home.
+
+Chickpeas are round, pale beans with a nutty taste. They are full of protein, so hummus is a healthy food. People eat it with warm flat bread, with vegetables or in sandwiches.
+
+To make hummus, you need: one tin of chickpeas, three spoons of tahini, which is a paste made from sesame seeds, the juice of one lemon, one small clove of garlic, a little salt and some olive oil.
+
+First, open the tin and pour away the water. Keep a few spoons of the water. Put the chickpeas, tahini, lemon juice, garlic and salt in a blender. Blend everything for about two minutes. If it is too thick, add a little of the water from the tin. Taste it. Does it need more lemon or salt?
+
+Put the hummus in a bowl. Make a circle in the top with the back of a spoon. Pour a little olive oil into it.
+
+Your hummus can stay in the fridge for four days.`,
+      names: ["Middle", "East", "Lebanon", "Syria", "Israel", "Jordan"],
+      glossed: [
+        "dip",
+        "chickpeas",
+        "hummus",
+        "thick",
+        "popular",
+        "supermarkets",
+        "pale",
+        "beans",
+        "nutty",
+        "protein",
+        "tin",
+        "tahini",
+        "paste",
+        "sesame",
+        "seeds",
+        "juice",
+        "clove",
+        "garlic",
+        "olive",
+        "pour",
+        "blender",
+        "blend",
+        "circle",
+        "fridge",
+      ],
+      questions: [
+        [
+          ["What is hummus made from?", "鹰嘴豆泥是用什么做的？"],
+          ["Chickpeas", "鹰嘴豆"],
+          [
+            ["Potatoes", "土豆"],
+            ["Rice", "米"],
+          ],
+          ['"Hummus is a thick, soft dip made from chickpeas."', "鹰嘴豆泥是用鹰嘴豆做的又浓又软的蘸酱。"],
+        ],
+        [
+          ["What is tahini?", "芝麻酱是什么？"],
+          ["A paste made from sesame seeds", "用芝麻做的酱"],
+          [
+            ["A kind of bread", "一种面包"],
+            ["A green vegetable", "一种绿色蔬菜"],
+          ],
+          ['"three spoons of tahini, which is a paste made from sesame seeds"', "三勺用芝麻做的酱"],
+        ],
+        [
+          ["What should you do if the hummus is too thick?", "鹰嘴豆泥太稠怎么办？"],
+          ["Add a little water from the tin", "加一点罐头里的水"],
+          [
+            ["Add more chickpeas", "加更多鹰嘴豆"],
+            ["Put it in the fridge", "放进冰箱"],
+          ],
+          ['"If it is too thick, add a little of the water from the tin."', "如果太稠，就加一点罐头里的水。"],
+        ],
+      ],
+    }),
   ],
 };

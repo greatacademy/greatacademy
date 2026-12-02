@@ -2152,5 +2152,243 @@ Hotels, trains and concerts often work in the same way. Now my dad buys tickets 
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-first-coins",
+      title: ["The First Coins", "最早的硬币"],
+      body: `Today, we use coins every day, or we pay with our phones. But long ago, there were no coins at all. How did people buy things?
+
+At first, people traded. A farmer could give a bag of rice for a pair of shoes. But this was not always easy. What if the shoemaker did not want rice? Later, people used other things as money, such as shells, salt, cows and pieces of metal. In ancient China, people used small shells called cowries as money. That is why many Chinese characters about money have the shell character in them.
+
+The first coins in the world were probably made in Lydia, a small kingdom in what is now Turkey, more than two thousand six hundred years ago. They were made from a mix of gold and silver, and they had a picture of a lion on them. The picture showed that the king promised the coin was real and had the right weight.
+
+At around the same time, people in China began to use metal money too, but it did not look like round coins. Some pieces were shaped like small knives or spades. Later, Chinese coins were round with a square hole in the middle, so people could carry many of them on a string.`,
+      names: ["Lydia", "Turkey", "China", "Chinese"],
+      glossed: [
+        "coins",
+        "coin",
+        "traded",
+        "shoemaker",
+        "shells",
+        "shell",
+        "metal",
+        "ancient",
+        "cowries",
+        "characters",
+        "character",
+        "kingdom",
+        "silver",
+        "lion",
+        "weight",
+        "shaped",
+        "knives",
+        "spades",
+        "square",
+        "string",
+      ],
+      questions: [
+        [
+          ["What was a problem with trading?", "以物易物有什么问题？"],
+          ["The other person might not want what you had", "对方可能不想要你的东西"],
+          [
+            ["Rice was too cheap", "米太便宜"],
+            ["There were no farmers", "没有农民"],
+          ],
+          ['"What if the shoemaker did not want rice?"', "如果鞋匠不想要米怎么办？"],
+        ],
+        [
+          ["Where were the first coins probably made?", "最早的硬币可能是在哪里制造的？"],
+          ["In Lydia, in what is now Turkey", "在吕底亚，即今天的土耳其"],
+          [
+            ["In China", "在中国"],
+            ["In Spain", "在西班牙"],
+          ],
+          [
+            '"The first coins in the world were probably made in Lydia, a small kingdom in what is now Turkey."',
+            "世界上最早的硬币可能是在吕底亚制造的，那是今天土耳其境内的一个小王国。",
+          ],
+        ],
+        [
+          ["Why did later Chinese coins have a square hole?", "后来的中国硬币为什么有方孔？"],
+          ["So people could carry many of them on a string", "方便用绳子串起来携带"],
+          [
+            ["To make them lighter", "让它们更轻"],
+            ["Because the king liked squares", "因为国王喜欢方形"],
+          ],
+          [
+            '"Chinese coins were round with a square hole in the middle, so people could carry many of them on a string."',
+            "中国硬币是圆形的，中间有方孔，方便用绳子串起来携带。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-where-the-bank-puts-your-money",
+      title: ["Where the Bank Puts Your Money", "银行把你的钱放在哪里"],
+      body: `When you put money in a bank, many children imagine that it sits in a box with your name on it. But that is not true. Most of the money does not stay in the bank at all.
+
+A bank is a kind of shop for money. Many people put their savings in it. The bank keeps a small part of this money ready, in case people want to take some out. It lends the rest to other people.
+
+Who borrows it? A family that wants to buy a home. A young woman who wants to open a cafe. A farmer who needs a new machine. These people must pay the money back slowly, often over many years. They also pay the bank extra money for using it. This extra money is called interest.
+
+The bank uses part of the interest to pay its workers. It also gives a smaller part to the people who saved their money there. That is why your savings grow a little every year.
+
+So your money is not asleep. It is helping someone build a house or start a business. And when you want your money back, the bank gives it to you. It has the money ready.`,
+      glossed: ["imagine", "savings", "lends", "borrows", "cafe", "machine", "extra", "interest", "asleep", "business"],
+      questions: [
+        [
+          ["What does the bank do with most of the money?", "银行用大部分钱做什么？"],
+          ["It lends it to other people", "借给别人"],
+          [
+            ["It keeps it in a box", "放在一个盒子里"],
+            ["It gives it to its workers", "发给员工"],
+          ],
+          ['"It lends the rest to other people."', "它把其余的钱借给别人。"],
+        ],
+        [
+          ["What is interest?", "利息是什么？"],
+          ["Extra money paid for using money", "为使用钱多付的钱"],
+          [
+            ["The name of a bank", "一家银行的名字"],
+            ["Money that you find", "捡到的钱"],
+          ],
+          ['"This extra money is called interest."', "这笔多付的钱叫作利息。"],
+        ],
+        [
+          ["Why do savings grow a little every year?", "存款为什么每年会增加一点？"],
+          ["The bank gives savers part of the interest", "银行把一部分利息给存钱的人"],
+          [
+            ["The coins get bigger", "硬币变大了"],
+            ["The government adds money", "政府往里加钱"],
+          ],
+          ['"It also gives a smaller part to the people who saved their money there."', "它还把一小部分给在那里存钱的人。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-why-we-pay-taxes",
+      title: ["Why We Pay Taxes", "我们为什么纳税"],
+      body: `When adults get paid for their work, they do not keep all of their money. Part of it goes to the government. When people buy things in shops, part of the price often goes to the government too. This money is called tax.
+
+Nobody likes to give money away. So why do we pay taxes?
+
+Think about your day. You walk to school on a road with street lights. At school, a teacher helps you learn. In the afternoon, you play in a public park. If there is a fire, firefighters come. If you are badly hurt, an ambulance takes you to hospital. Who pays for all of these things? Mostly, taxes do.
+
+Taxes pay for roads, schools, hospitals, the police and much more. They also help people who are old, ill or without work. No family could pay for a road or a hospital alone. But when millions of people each pay a part, a country can build them together.
+
+People do not all pay the same amount. In many countries, people who earn more pay more.
+
+People often argue about taxes. How much should we pay? What should the money be spent on? These are big questions. Everyone can have an opinion, and in many countries people vote on them.`,
+      glossed: [
+        "adults",
+        "government",
+        "tax",
+        "taxes",
+        "public",
+        "firefighters",
+        "ambulance",
+        "mostly",
+        "amount",
+        "earn",
+        "argue",
+        "spent",
+        "opinion",
+        "vote",
+      ],
+      questions: [
+        [
+          ["What is tax?", "税是什么？"],
+          ["Money that goes to the government", "交给政府的钱"],
+          [
+            ["Money you find on the road", "路上捡的钱"],
+            ["Money for a birthday", "生日的钱"],
+          ],
+          ['"This money is called tax."', "这笔钱叫作税。"],
+        ],
+        [
+          ["What do taxes pay for?", "税用来支付什么？"],
+          ["Roads, schools and hospitals", "道路、学校和医院"],
+          [
+            ["Toys for children", "孩子的玩具"],
+            ["Holidays for families", "家庭度假"],
+          ],
+          ['"Taxes pay for roads, schools, hospitals, the police and much more."', "税用来支付道路、学校、医院、警察等等。"],
+        ],
+        [
+          ["Who pays more tax in many countries?", "在很多国家谁交的税更多？"],
+          ["People who earn more", "挣得多的人"],
+          [
+            ["Children", "孩子"],
+            ["People who are ill", "生病的人"],
+          ],
+          ['"In many countries, people who earn more pay more."', "在很多国家，挣得多的人交得多。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-which-box-is-cheaper",
+      title: ["Which Box Is Cheaper?", "哪一盒更便宜？"],
+      body: `In the supermarket, Lily wanted to buy rice. There were two bags of the same rice. The small bag cost twelve yuan for two kilos. The big bag cost twenty-five yuan for five kilos.
+
+"The small bag is cheaper," said her brother Sam.
+
+"Is it?" said Lily. "Let us check."
+
+She did a simple sum. The small bag cost twelve yuan for two kilos, so one kilo cost six yuan. The big bag cost twenty-five yuan for five kilos, so one kilo cost five yuan. The big bag was cheaper for each kilo!
+
+This is called the unit price. It is the price for one kilo, one liter or one piece. Many supermarkets show it on a small label on the shelf. It helps you compare products of different sizes.
+
+But a bigger pack is not always the best choice. Lily asked herself some questions. Will we use all of it before it goes bad? Do we have space to keep it? Do we have enough money today? Rice lasts a long time, so the big bag was a good choice. But a big bag of bread or fruit could go bad first, and then you waste money.
+
+They bought the big bag. Sam carried it home.`,
+      names: ["Lily", "Sam"],
+      glossed: [
+        "supermarket",
+        "yuan",
+        "kilos",
+        "kilo",
+        "sum",
+        "unit",
+        "liter",
+        "supermarkets",
+        "label",
+        "shelf",
+        "compare",
+        "products",
+        "pack",
+        "choice",
+        "space",
+        "lasts",
+        "waste",
+      ],
+      questions: [
+        [
+          ["How much did one kilo cost in the small bag?", "小袋米每公斤多少钱？"],
+          ["Six yuan", "六元"],
+          [
+            ["Five yuan", "五元"],
+            ["Twelve yuan", "十二元"],
+          ],
+          ['"The small bag cost twelve yuan for two kilos, so one kilo cost six yuan."', "小袋两公斤十二元，所以每公斤六元。"],
+        ],
+        [
+          ["What is the unit price?", "单价是什么？"],
+          ["The price for one kilo, one liter or one piece", "每公斤、每升或每件的价格"],
+          [
+            ["The price of the biggest bag", "最大一袋的价格"],
+            ["The price after a sale", "打折后的价格"],
+          ],
+          ['"It is the price for one kilo, one liter or one piece."', "它是一公斤、一升或一件的价格。"],
+        ],
+        [
+          ["Why was the big bag a good choice for rice?", "为什么大袋米是个好选择？"],
+          ["Rice lasts a long time", "米可以放很久"],
+          [
+            ["It was lighter", "它更轻"],
+            ["Sam liked the color", "萨姆喜欢它的颜色"],
+          ],
+          ['"Rice lasts a long time, so the big bag was a good choice."', "米能放很久，所以大袋是个好选择。"],
+        ],
+      ],
+    }),
   ],
 };

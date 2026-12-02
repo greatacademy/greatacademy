@@ -2344,5 +2344,259 @@ Some people say the washing machine changed the world as much as the internet. B
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-the-zipper",
+      title: ["The Zipper", "拉链"],
+      body: `Look at your clothes and bags. How many zippers can you find? Zippers are everywhere: on jackets, trousers, bags and tents. They are so common that we rarely think about them. But the zipper took many years to invent.
+
+Before zippers, people used buttons, hooks and laces to close their clothes and shoes. These took a long time to open and close. In 1893, an American man called Whitcomb Judson showed a "clasp locker" for shoes. It was a good idea, but it did not work well. It often opened by itself.
+
+In 1913, an engineer called Gideon Sundback made a much better design. His zipper had two rows of small metal teeth. A small slider moves up and down between the rows. When it goes up, it pushes the teeth together so they lock into each other. When it goes down, it pulls them away from each other.
+
+At first, people used zippers for boots and bags. The name "zipper" came from a company that made rubber boots around 1923. It came from the "zip" sound the slider made. Later, zippers were used on clothes too.
+
+Today, factories make billions of zippers every year. Many of them are made in one city in China, Qiaotou, which some people call "the zipper capital of the world".`,
+      names: ["American", "Whitcomb", "Judson", "Gideon", "Sundback", "China", "Qiaotou"],
+      glossed: [
+        "zipper",
+        "zippers",
+        "jackets",
+        "trousers",
+        "tents",
+        "rarely",
+        "hooks",
+        "laces",
+        "clasp",
+        "locker",
+        "design",
+        "rows",
+        "metal",
+        "slider",
+        "lock",
+        "boots",
+        "rubber",
+        "zip",
+        "billions",
+        "capital",
+      ],
+      questions: [
+        [
+          ['What was the problem with Judson\'s "clasp locker"?', '贾德森的"扣锁"有什么问题？'],
+          ["It often opened by itself", "它常常自己打开"],
+          [
+            ["It was too beautiful", "它太漂亮"],
+            ["It was made of wood", "它是木头做的"],
+          ],
+          ['"It was a good idea, but it did not work well. It often opened by itself."', "想法不错，但不好用，常常自己打开。"],
+        ],
+        [
+          ["What does the slider do when it goes up?", "拉头往上走时做什么？"],
+          ["Pushes the teeth together so they lock", "把链齿推到一起扣紧"],
+          [
+            ["Pulls the teeth apart", "把链齿拉开"],
+            ["Makes a light", "发出光"],
+          ],
+          ['"When it goes up, it pushes the teeth together so they lock into each other."', "往上走时，它把链齿推到一起互相扣紧。"],
+        ],
+        [
+          ['Where did the name "zipper" come from?', '"拉链"这个名字从哪里来？'],
+          ['The "zip" sound the slider made', '拉头发出的"zip"声'],
+          [
+            ["The name of the inventor", "发明者的名字"],
+            ["A city in China", "中国的一座城市"],
+          ],
+          ["\"It came from the 'zip' sound the slider made.\"", '它来自拉头发出的"zip"声。'],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-how-a-fridge-stays-cold",
+      title: ["How a Fridge Stays Cold", "冰箱怎样保持低温"],
+      body: `Before fridges, people kept food cold in cellars, in cold rivers or with blocks of ice. Today, almost every kitchen has a fridge. But how does it make cold?
+
+A fridge does not really make cold. It moves heat. It takes heat from inside the box and puts it outside.
+
+It works with a special liquid that goes around and around in thin pipes. This liquid turns into a gas at a very low temperature. When a liquid turns into a gas, it takes in heat. You can feel this on your own skin. When you get out of a swimming pool, the water dries on your skin and you feel cold.
+
+Inside the fridge, the liquid turns into gas and takes heat from the food. Then a pump called a compressor pushes the gas to the back of the fridge. There, the gas turns back into a liquid and gives out its heat. That is why the back of a fridge feels warm.
+
+To help your fridge, do not put hot food in it. Close the door quickly. Do not fill it too full, because cold air needs space to move.
+
+A good fridge keeps food fresh for many days.`,
+      glossed: [
+        "fridges",
+        "fridge",
+        "cellars",
+        "blocks",
+        "liquid",
+        "pipes",
+        "gas",
+        "temperature",
+        "pool",
+        "dries",
+        "pump",
+        "compressor",
+        "space",
+      ],
+      questions: [
+        [
+          ["What does a fridge really do?", "冰箱实际上做什么？"],
+          ["It moves heat from inside to outside", "把热量从里面搬到外面"],
+          [
+            ["It makes ice from air", "用空气造冰"],
+            ["It blows cold wind from outside", "从外面吹冷风进来"],
+          ],
+          ['"It takes heat from inside the box and puts it outside."', "它把箱子里面的热量拿出来放到外面。"],
+        ],
+        [
+          ["Why does the back of a fridge feel warm?", "冰箱后面为什么摸起来是热的？"],
+          ["The gas gives out its heat there", "气体在那里放出热量"],
+          [
+            ["The light is there", "灯在那里"],
+            ["The food is there", "食物在那里"],
+          ],
+          ['"There, the gas turns back into a liquid and gives out its heat."', "在那里，气体变回液体，放出热量。"],
+        ],
+        [
+          ["Why should you not fill a fridge too full?", "为什么冰箱不能装得太满？"],
+          ["Cold air needs space to move", "冷空气需要流动的空间"],
+          [
+            ["The door will break", "门会坏"],
+            ["The food will freeze", "食物会冻住"],
+          ],
+          ['"Do not fill it too full, because cold air needs space to move."', "不要装得太满，因为冷空气需要流动的空间。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-lines-on-every-box",
+      title: ["The Lines on Every Box", "每个盒子上的线条"],
+      body: `Look at almost anything you buy in a shop: a box of cereal, a book, a bottle of water. Somewhere on it, you will find a group of black and white lines with numbers under them. This is a barcode.
+
+A barcode is a way to write a number that a machine can read very fast. The lines have different widths, and the spaces between them are different too. Each pattern means a number.
+
+At the checkout, the cashier moves the product over a scanner. The scanner shines a red light on the barcode. The black lines take in the light, and the white spaces send it back. The machine reads the pattern and finds the number. Then the shop computer looks up that number and finds the name and price of the product. All this happens in less than a second.
+
+Barcodes made shopping much faster. Before, cashiers had to type every price by hand. Barcodes also help shops know what they have sold, so they know what to order.
+
+The first product with a barcode was scanned in a shop in the United States in 1974. It was a pack of chewing gum. Today, barcodes are scanned billions of times every day.`,
+      names: ["United", "States"],
+      glossed: [
+        "cereal",
+        "barcode",
+        "barcodes",
+        "machine",
+        "widths",
+        "spaces",
+        "pattern",
+        "checkout",
+        "cashier",
+        "cashiers",
+        "product",
+        "scanner",
+        "shines",
+        "type",
+        "scanned",
+        "pack",
+        "chewing",
+        "gum",
+        "billions",
+      ],
+      questions: [
+        [
+          ["What is a barcode?", "条形码是什么？"],
+          ["A way to write a number for a machine", "让机器读的一种写数字的方法"],
+          [
+            ["A kind of price", "一种价格"],
+            ["The name of a shop", "一家商店的名字"],
+          ],
+          ['"A barcode is a way to write a number that a machine can read very fast."', "条形码是一种机器能很快读懂的写数字的方法。"],
+        ],
+        [
+          ["What does the scanner shine on the barcode?", "扫描器往条形码上照什么？"],
+          ["A red light", "红光"],
+          [
+            ["A blue light", "蓝光"],
+            ["Hot air", "热风"],
+          ],
+          ['"The scanner shines a red light on the barcode."', "扫描器往条形码上照一束红光。"],
+        ],
+        [
+          ["What was the first product with a barcode?", "第一个带条形码的商品是什么？"],
+          ["A pack of chewing gum", "一包口香糖"],
+          [
+            ["A box of cereal", "一盒麦片"],
+            ["A bottle of water", "一瓶水"],
+          ],
+          ['"It was a pack of chewing gum."', "那是一包口香糖。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-how-a-touchscreen-feels-your-finger",
+      title: ["How a Touchscreen Feels Your Finger", "触摸屏怎样感觉到你的手指"],
+      body: `Every day, we touch the screens of our phones and tablets hundreds of times. We tap, swipe and zoom. But how does the screen know where your finger is?
+
+Most phones today use a kind of touchscreen that works with electricity. Under the glass, there is a very thin grid of lines that you cannot see. A tiny electric field covers the whole screen.
+
+Your body can carry electricity too. When your finger touches the glass, it changes the electric field at that point. The phone measures the change on the lines. It can tell exactly where the change is, so it knows where you touched. It checks the whole screen many times every second. That is how it can follow your finger when you swipe.
+
+This also explains some strange things. Have you tried to use your phone with winter gloves? Usually, it does not work, because the gloves stop the electricity. Some gloves have special fingertips with metal threads, so they work on screens. A pen made of plastic does not work either. But a special pen with a soft tip that carries electricity does.
+
+Water drops can confuse the screen too. That is why phones act strangely in the rain.`,
+      glossed: [
+        "touchscreen",
+        "screens",
+        "tablets",
+        "tap",
+        "swipe",
+        "zoom",
+        "electricity",
+        "grid",
+        "electric",
+        "field",
+        "measures",
+        "exactly",
+        "explains",
+        "gloves",
+        "fingertips",
+        "metal",
+        "threads",
+        "plastic",
+        "tip",
+        "drops",
+        "confuse",
+        "strangely",
+      ],
+      questions: [
+        [
+          ["What is under the glass of the screen?", "屏幕玻璃下面有什么？"],
+          ["A thin grid of lines", "一层很细的网格线"],
+          [
+            ["A small camera", "一个小摄像头"],
+            ["Water", "水"],
+          ],
+          ['"Under the glass, there is a very thin grid of lines that you cannot see."', "玻璃下面有一层看不见的很细的网格线。"],
+        ],
+        [
+          ["Why do winter gloves often not work?", "为什么冬天的手套常常不管用？"],
+          ["They stop the electricity", "它们挡住了电"],
+          [
+            ["They are too warm", "太暖和了"],
+            ["They are too big", "太大了"],
+          ],
+          ['"Usually, it does not work, because the gloves stop the electricity."', "通常不管用，因为手套挡住了电。"],
+        ],
+        [
+          ["Why do phones act strangely in the rain?", "为什么手机在雨中反应奇怪？"],
+          ["Water drops confuse the screen", "水滴让屏幕判断出错"],
+          [
+            ["The phone gets cold", "手机变冷了"],
+            ["The battery gets wet", "电池湿了"],
+          ],
+          ['"Water drops can confuse the screen too."', "水滴也会让屏幕判断出错。"],
+        ],
+      ],
+    }),
   ],
 };

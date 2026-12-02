@@ -2054,5 +2054,242 @@ Every day after school, I go to the house of Grandpa to water the garden. Yester
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-pottery-class",
+      title: ["The Pottery Class", "陶艺课"],
+      body: `Last Saturday, my mom and I went to a pottery class. We wanted to make our own cups.
+
+The class was in a small studio with big windows. There were shelves full of cups, bowls and plates that other students had made. Our teacher, Ms Fang, gave each of us a big piece of wet clay. It was cold and soft.
+
+First, we pushed the clay with our hands for a few minutes to take out the air. "If there is air in the clay, it can break in the oven," Ms Fang said.
+
+Then we sat at the wheels. The wheel turns round and round very fast. Ms Fang put her hands on the clay and pulled it up into a tall cup. It looked so easy! But when I tried, my clay went to one side and fell down. I tried again and again. On my fourth try, I made a small, short cup. It was not perfect, but I was very proud.
+
+My mom made a bowl, but it was a little crooked. We both laughed.
+
+Ms Fang said the cups need to dry for a week. Then she will put them in a very hot oven called a kiln. Next Saturday, we will go back and paint them. I want to paint my cup blue.`,
+      names: ["Ms", "Fang"],
+      glossed: ["pottery", "studio", "shelves", "clay", "oven", "potter", "wheels", "wheel", "crooked", "kiln"],
+      questions: [
+        [
+          ["Why did they push the clay at first?", "他们为什么一开始要揉泥？"],
+          ["To take out the air", "把空气排出去"],
+          [
+            ["To make it warm", "让它变暖"],
+            ["To make it dry", "让它变干"],
+          ],
+          ['"If there is air in the clay, it can break in the oven," Ms Fang said.', '方老师说："泥里如果有空气，在窑里会裂开。"'],
+        ],
+        [
+          ["What happened on the writer's fourth try?", "作者第四次尝试时发生了什么？"],
+          ["The writer made a small, short cup", "作者做出了一个又小又矮的杯子"],
+          [
+            ["The clay fell on the floor", "泥掉到了地上"],
+            ["The writer made a big plate", "作者做了一个大盘子"],
+          ],
+          ['"On my fourth try, I made a small, short cup."', "第四次尝试时，我做出了一个又小又矮的杯子。"],
+        ],
+        [
+          ["What will they do next Saturday?", "下周六他们要做什么？"],
+          ["Paint their cups", "给杯子上色"],
+          [
+            ["Buy new cups", "买新杯子"],
+            ["Make plates", "做盘子"],
+          ],
+          ['"Next Saturday, we will go back and paint them."', "下周六，我们会回去给它们上色。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-treasure-hunt",
+      title: ["The Treasure Hunt", "寻宝游戏"],
+      body: `Last Sunday, my little brother Tom turned seven. My mother asked me to plan a game for him and his friends. I decided to make a treasure hunt.
+
+On Saturday night, I wrote eight clues on small cards. Each clue led to the next one. The first clue said, "I am cold inside, and I keep the milk." That meant the fridge. On the fridge, there was the second clue. It led to the washing machine, then to the tree in the garden, and so on.
+
+The treasure was a box of chocolate coins and small toys. I hid it under the old blanket in the garden shed.
+
+On Sunday afternoon, six excited children ran around our house. Some clues were too easy, and one was too hard. Nobody could guess "I have four legs but I never walk." In the end, Tom shouted, "The table!" and everyone cheered.
+
+When they found the box in the shed, they all screamed with joy. They shared the coins and toys fairly, and nobody cried.
+
+After the party, Tom hugged me. "That was the best game ever," he said. "Can you make one for next year too?" I said yes. I am already thinking of new clues.`,
+      names: ["Tom"],
+      glossed: [
+        "treasure",
+        "hunt",
+        "clues",
+        "clue",
+        "led",
+        "fridge",
+        "washing",
+        "machine",
+        "blanket",
+        "shed",
+        "excited",
+        "guess",
+        "cheered",
+        "screamed",
+        "joy",
+        "fairly",
+        "hugged",
+      ],
+      questions: [
+        [
+          ["Why did the writer plan a game?", "作者为什么要设计一个游戏？"],
+          ["It was the birthday of her brother", "那天是她弟弟的生日"],
+          [
+            ["It was a school project", "那是学校的作业"],
+            ["It was raining", "那天在下雨"],
+          ],
+          ['"My mother asked me to plan a game for him and his friends."', "妈妈让我给他和他的朋友们设计一个游戏。"],
+        ],
+        [
+          ["Where was the treasure?", "宝藏在哪里？"],
+          ["Under a blanket in the garden shed", "花园小屋里的毯子下面"],
+          [
+            ["In the fridge", "冰箱里"],
+            ["Under the table", "桌子底下"],
+          ],
+          ['"I hid it under the old blanket in the garden shed."', "我把它藏在花园小屋里的旧毯子下面。"],
+        ],
+        [
+          ["What was the answer to the hard clue?", "那个难的谜语答案是什么？"],
+          ["The table", "桌子"],
+          [
+            ["The fridge", "冰箱"],
+            ["The tree", "那棵树"],
+          ],
+          ['"In the end, Tom shouted, "The table!" and everyone cheered."', "最后，汤姆喊道：“桌子！”大家都欢呼起来。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-tomatoes-on-the-balcony",
+      title: ["Tomatoes on the Balcony", "阳台上的番茄"],
+      body: `We live on the ninth floor, so we do not have a garden. But last weekend, my dad and I made a small one on our balcony.
+
+On Saturday morning, we went to a garden shop. We bought three big pots, a bag of soil and six small tomato plants. The man in the shop gave us some advice. "Tomatoes love the sun," he said. "Give them six hours of sunshine a day, and water them every morning."
+
+At home, we put newspaper on the floor of the balcony. Then we filled the pots with soil. We made a hole in each pot and put two plants in it. My job was to press the soil down gently around them. My hands got very dirty, but I did not mind.
+
+Next, we pushed a long stick into each pot. Dad said the plants will grow tall and heavy, so they need something to hold on to. We tied them to the sticks with soft string.
+
+On Sunday, I gave them water before breakfast. They already looked a little taller.
+
+Dad says we can pick the first red tomatoes in about two months. I have made a chart on the kitchen wall. Every day, I measure the plants and write down how tall they are.`,
+      glossed: [
+        "balcony",
+        "pots",
+        "soil",
+        "advice",
+        "sunshine",
+        "newspaper",
+        "press",
+        "gently",
+        "stick",
+        "tied",
+        "sticks",
+        "string",
+        "chart",
+        "measure",
+      ],
+      questions: [
+        [
+          ["Why did they make a garden on the balcony?", "他们为什么在阳台上弄花园？"],
+          ["They do not have a garden", "他们没有花园"],
+          [
+            ["The balcony is very big", "阳台很大"],
+            ["Their school asked them to", "学校要求的"],
+          ],
+          ['"We live on the ninth floor, so we do not have a garden."', "我们住在九楼，所以没有花园。"],
+        ],
+        [
+          ["How much sun do tomatoes need?", "番茄需要多少阳光？"],
+          ["Six hours a day", "每天六个小时"],
+          [
+            ["One hour a day", "每天一个小时"],
+            ["None at all", "完全不需要"],
+          ],
+          ['"Give them six hours of sunshine a day, and water them every morning."', "每天给它们六个小时的阳光，每天早上浇水。"],
+        ],
+        [
+          ["Why did they put a stick in each pot?", "他们为什么在每个盆里插一根棍子？"],
+          ["The plants will need something to hold on to", "植物需要可以依靠的东西"],
+          [
+            ["To keep birds away", "赶走鸟"],
+            ["To measure the soil", "测量土壤"],
+          ],
+          [
+            '"Dad said the plants will grow tall and heavy, so they need something to hold on to."',
+            "爸爸说植物会长得又高又重，所以需要有东西可以依靠。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-hot-spring-in-the-snow",
+      title: ["A Hot Spring in the Snow", "雪中温泉"],
+      body: `Last weekend, my family went to a hot spring in the mountains. It was my first time. The drive took three hours, and the last part of the road was white with snow.
+
+The hot spring was in a small hotel. Behind it, there were five outdoor pools made of stone, with steam rising into the cold air. The water comes from deep under the ground. It is naturally hot, about forty degrees.
+
+Before we got in, we had to take a shower and wash carefully. This is an important rule, because everyone shares the same water.
+
+Walking outside in my swimsuit was terrible. The air was below zero, and my feet were freezing on the stone path. But when I stepped into the water, I felt wonderful. It was like a warm bath, but much bigger. Snow was falling on my head, but my body was warm.
+
+My grandpa says hot spring water is good for your skin and your muscles. I do not know if that is true, but I felt very relaxed. We did not stay in too long, because very hot water can make you dizzy.
+
+That night, we ate hot noodles and slept very well. I already want to go back.`,
+      glossed: [
+        "spring",
+        "outdoor",
+        "pools",
+        "steam",
+        "rising",
+        "deep",
+        "naturally",
+        "degrees",
+        "shower",
+        "rule",
+        "swimsuit",
+        "terrible",
+        "freezing",
+        "stepped",
+        "bath",
+        "muscles",
+        "relaxed",
+        "dizzy",
+      ],
+      questions: [
+        [
+          ["Where does the water come from?", "水从哪里来？"],
+          ["From deep under the ground", "从地下深处"],
+          [
+            ["From a river", "从河里"],
+            ["From melted snow", "从融化的雪"],
+          ],
+          ['"The water comes from deep under the ground."', "水来自地下深处。"],
+        ],
+        [
+          ["What must you do before you get in?", "下水前必须做什么？"],
+          ["Take a shower and wash carefully", "洗个澡，仔细洗干净"],
+          [
+            ["Eat some noodles", "吃点面条"],
+            ["Run around the pool", "绕着池子跑"],
+          ],
+          ['"Before we got in, we had to take a shower and wash carefully."', "下水之前，我们必须淋浴，仔细洗干净。"],
+        ],
+        [
+          ["Why did they not stay in too long?", "他们为什么没泡太久？"],
+          ["Very hot water can make you dizzy", "太热的水会让人头晕"],
+          [
+            ["The hotel was closing", "酒店要关门了"],
+            ["The water got cold", "水变凉了"],
+          ],
+          ['"We did not stay in too long, because very hot water can make you dizzy."', "我们没有泡太久，因为太热的水会让人头晕。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2293,5 +2293,244 @@ Sadly, there are very few axolotls left in the wild. The water near Mexico City 
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-clever-crow",
+      title: ["The Clever Crow", "聪明的乌鸦"],
+      body: `Many people think crows are just noisy black birds. But scientists have found that crows are some of the cleverest animals in the world.
+
+On the island of New Caledonia, in the Pacific Ocean, crows make and use tools. They take a thin stick and use it to pull insects out of holes in trees. Some crows even cut leaves into special shapes to make hooks. Very few animals can make tools like this.
+
+In one famous experiment, scientists put a piece of meat at the bottom of a tall glass tube of water. The crow could not reach it. But the crow picked up small stones and dropped them into the water, one by one. The water came up, and so did the meat. Then the crow ate it. This is like a story by Aesop, written more than two thousand years ago.
+
+Crows can also remember human faces. In an experiment in the United States, scientists wore masks while they caught some crows. Years later, when someone wore the same mask, the crows shouted at them, and so did other crows that had never been caught!
+
+In some cities in Japan, crows put nuts on the road. Cars drive over the nuts and break them. When the traffic lights turn red, the crows fly down and eat them.`,
+      names: ["New", "Caledonia", "Pacific", "Ocean", "Aesop", "United", "States", "Japan"],
+      glossed: ["experiment", "crow", "crows", "cleverest", "tools", "insects", "hooks", "tube", "masks", "mask", "nuts"],
+      questions: [
+        [
+          ["How do the crows of New Caledonia get insects?", "新喀里多尼亚的乌鸦怎样获取昆虫？"],
+          ["They use thin sticks to pull them out of holes", "用细棍把它们从洞里勾出来"],
+          [
+            ["They wait for rain", "它们等下雨"],
+            ["They dig in the sand", "它们在沙里挖"],
+          ],
+          ['"They take a thin stick and use it to pull insects out of holes in trees."', "它们拿一根细棍把昆虫从树洞里勾出来。"],
+        ],
+        [
+          ["How did the crow get the meat in the tube?", "乌鸦怎样拿到管子里的肉？"],
+          ["It dropped stones in to make the water come up", "它扔石子让水面升高"],
+          [
+            ["It broke the glass", "它打破了玻璃"],
+            ["It asked another crow", "它求助另一只乌鸦"],
+          ],
+          [
+            '"The crow picked up small stones and dropped them into the water, one by one. The water came up, and so did the meat."',
+            "乌鸦捡起小石子一颗颗扔进水里，水面升高，肉也跟着升上来。",
+          ],
+        ],
+        [
+          ["Why do crows in Japan put nuts on the road?", "日本的乌鸦为什么把坚果放在路上？"],
+          ["So cars will break them", "让汽车把它们压碎"],
+          [
+            ["To hide them", "为了藏起来"],
+            ["To feed the cars", "给汽车喂食"],
+          ],
+          ['"Cars drive over the nuts and break them."', "汽车从坚果上开过，把它们压碎。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-old-teeth-and-new-teeth",
+      title: ["Old Teeth and New Teeth", "旧牙换新牙"],
+      body: `Crocodiles are some of the oldest animals on Earth. Animals very like them lived at the time of the dinosaurs. Today, crocodiles live in rivers, lakes and some seas in hot parts of the world.
+
+A crocodile has a long body, short legs and a strong tail. Its eyes and nose are on top of its head. So it can lie under the water with only its eyes and nose above it, and watch and wait.
+
+Crocodiles have very strong jaws. They can close them with great force. But they cannot chew. They tear their food into pieces, or swallow it whole. They also swallow small stones. Scientists think the stones help them break up food in their stomachs.
+
+Their teeth are special. When a crocodile loses a tooth, a new one grows in its place. A crocodile can do this many times in its life. So it always has sharp teeth.
+
+Crocodile mothers are careful parents. A mother lays her eggs in a nest and guards it for about three months. When the babies are ready, they call from inside the eggs. The mother opens the nest. Then she gently carries the babies to the water in her mouth.`,
+      names: ["Earth"],
+      glossed: [
+        "crocodiles",
+        "crocodile",
+        "dinosaurs",
+        "tail",
+        "jaws",
+        "force",
+        "chew",
+        "tear",
+        "swallow",
+        "scientists",
+        "stomachs",
+        "sharp",
+        "parents",
+        "nest",
+        "guards",
+        "gently",
+      ],
+      questions: [
+        [
+          ["Why are the eyes of a crocodile on top of its head?", "鳄鱼的眼睛为什么长在头顶？"],
+          ["So it can watch from under the water", "这样它可以躲在水下观察"],
+          [
+            ["So it can see in the dark", "这样它能在黑暗中看见"],
+            ["So it can sleep with open eyes", "这样它能睁着眼睛睡觉"],
+          ],
+          [
+            '"So it can lie under the water with only its eyes and nose above it, and watch and wait."',
+            "所以它可以躺在水下，只把眼睛和鼻子露出水面，观察和等待。",
+          ],
+        ],
+        [
+          ["What happens when a crocodile loses a tooth?", "鳄鱼掉了一颗牙会怎样？"],
+          ["A new one grows", "会长出新牙"],
+          [
+            ["It cannot eat", "它不能吃东西"],
+            ["It swallows stones", "它吞石头"],
+          ],
+          ['"When a crocodile loses a tooth, a new one grows in its place."', "鳄鱼掉了一颗牙，原来的地方会长出一颗新的。"],
+        ],
+        [
+          ["How does the mother carry her babies?", "鳄鱼妈妈怎样带孩子？"],
+          ["In her mouth", "用嘴叼着"],
+          [
+            ["On her back", "背在背上"],
+            ["In her tail", "用尾巴卷着"],
+          ],
+          ['"Then she gently carries the babies to the water in her mouth."', "然后她用嘴轻轻地把孩子们叼到水里。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-sleepy-koala",
+      title: ["The Sleepy Koala", "爱睡觉的考拉"],
+      body: `Koalas live in Australia, and they are famous for one thing: sleep. A koala can sleep for eighteen to twenty hours a day. Why do they sleep so much?
+
+The answer is their food. Koalas eat almost only the leaves of one kind of tree, the eucalyptus. These leaves are tough, and they are poisonous to most animals. They also give very little energy. A koala needs a lot of time to break them down in its stomach. So it saves energy by sleeping and moving very little.
+
+Many people call them koala bears, but koalas are not bears. They are marsupials, like kangaroos. A baby koala is born very small, about the size of a bean. It lives in a pocket on the stomach of its mother for about six months. Then it rides on her back.
+
+Koalas spend almost all their life in trees. They have strong arms and sharp claws for climbing. They rarely drink water. Most of the water they need comes from the leaves.
+
+Today, koalas are in danger in some areas. People cut down their forests, and big fires burn them. Many Australians help by planting eucalyptus trees and caring for hurt koalas.`,
+      names: ["Australia", "Australians"],
+      glossed: [
+        "koalas",
+        "koala",
+        "eucalyptus",
+        "tough",
+        "poisonous",
+        "energy",
+        "stomach",
+        "marsupials",
+        "kangaroos",
+        "bean",
+        "sharp",
+        "claws",
+        "rarely",
+        "areas",
+        "burn",
+      ],
+      questions: [
+        [
+          ["How long can a koala sleep each day?", "考拉每天能睡多久？"],
+          ["Eighteen to twenty hours", "十八到二十个小时"],
+          [
+            ["Eight hours", "八个小时"],
+            ["Two hours", "两个小时"],
+          ],
+          ['"A koala can sleep for eighteen to twenty hours a day."', "考拉每天能睡十八到二十个小时。"],
+        ],
+        [
+          ["Why does a koala sleep so much?", "考拉为什么睡这么多？"],
+          ["Its food gives very little energy", "它的食物提供的能量很少"],
+          [
+            ["It is afraid of other animals", "它怕其他动物"],
+            ["It is always ill", "它总是生病"],
+          ],
+          ['"They also give very little energy."', "它们提供的能量也很少。"],
+        ],
+        [
+          ["Where does a koala get most of its water?", "考拉的水大多从哪里来？"],
+          ["From leaves", "从树叶里"],
+          [
+            ["From rivers", "从河里"],
+            ["From rain on the ground", "从地上的雨水"],
+          ],
+          ['"Most of the water they need comes from the leaves."', "它们需要的水大多来自树叶。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-hedgehog-in-the-hedge",
+      title: ["The Hedgehog in the Hedge", "树篱里的刺猬"],
+      body: `A hedgehog is a small animal with a pointed nose and about five thousand to seven thousand sharp spines on its back. Hedgehogs live in Europe, Asia and Africa. They are often found in gardens, parks and hedges, which is where their name comes from.
+
+When a hedgehog is in danger, it does not run away. Instead, it rolls into a tight ball. Its soft face and legs are hidden inside. Only the sharp spines are outside. Few animals want to bite that!
+
+Hedgehogs sleep in the day and come out at night. They hunt for insects, worms, snails and slugs. Gardeners like them, because they eat animals that damage plants. A hedgehog can walk more than two kilometers in one night to find food.
+
+In cold countries, hedgehogs hibernate in winter. They make a nest of leaves and sleep for months. Their bodies get cold, and their hearts beat very slowly.
+
+You can help hedgehogs in your garden. Leave a pile of leaves in a corner. Make a small hole in your fence so they can move from garden to garden. Put out a dish of water. But never give them milk. It makes them ill.`,
+      names: ["Europe", "Asia", "Africa"],
+      glossed: [
+        "hedgehog",
+        "hedgehogs",
+        "hedge",
+        "hedges",
+        "pointed",
+        "sharp",
+        "spines",
+        "rolls",
+        "tight",
+        "bite",
+        "insects",
+        "worms",
+        "snails",
+        "slugs",
+        "gardeners",
+        "damage",
+        "kilometers",
+        "hibernate",
+        "nest",
+        "beat",
+        "pile",
+        "fence",
+        "dish",
+      ],
+      questions: [
+        [
+          ["What does a hedgehog do when it is in danger?", "刺猬遇到危险时怎么做？"],
+          ["It rolls into a tight ball", "缩成一个紧紧的球"],
+          [
+            ["It runs away fast", "快速跑开"],
+            ["It climbs a tree", "爬上树"],
+          ],
+          ['"Instead, it rolls into a tight ball."', "它会缩成一个紧紧的球。"],
+        ],
+        [
+          ["Why do gardeners like hedgehogs?", "园丁为什么喜欢刺猬？"],
+          ["They eat animals that damage plants", "它们吃破坏植物的动物"],
+          [
+            ["They plant seeds", "它们种种子"],
+            ["They sing at night", "它们晚上唱歌"],
+          ],
+          ['"Gardeners like them, because they eat animals that damage plants."', "园丁喜欢它们，因为它们吃破坏植物的动物。"],
+        ],
+        [
+          ["What should you never give a hedgehog?", "绝不应该给刺猬什么？"],
+          ["Milk", "牛奶"],
+          [
+            ["Water", "水"],
+            ["Leaves", "树叶"],
+          ],
+          ['"But never give them milk."', "但绝不要给它们牛奶。"],
+        ],
+      ],
+    }),
   ],
 };

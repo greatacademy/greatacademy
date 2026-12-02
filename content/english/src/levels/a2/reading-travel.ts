@@ -2195,5 +2195,260 @@ When I reached the other side, I felt proud. I was scared, but I did it. My sist
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-sunrise-on-huangshan",
+      title: ["Sunrise on Huangshan", "黄山日出"],
+      body: `Huangshan, or the Yellow Mountain, in Anhui is one of the most famous mountains in China. For more than a thousand years, poets and painters have come here. It is famous for four things: strange pine trees, oddly shaped rocks, hot springs and the sea of clouds.
+
+Last summer, my family climbed Huangshan. We took a cable car part of the way, and then we walked up thousands of stone steps. My legs hurt, but the views were amazing. Pine trees grew out of the rocks at strange angles. One famous tree, the Welcoming Guest Pine, has a long branch that looks like an arm saying hello.
+
+We stayed one night in a hotel near the top. At four thirty in the morning, my dad woke us up. "Sunrise!" he said. It was dark and cold, so we put on thick coats that the hotel lent us. Hundreds of people were already waiting on the rocks.
+
+Slowly, the sky turned orange and pink. Below us, there was a white sea of clouds, and the tops of the mountains looked like islands. Then the sun came up, round and red. Everyone was quiet for a moment, and then people began to take photos.
+
+It was the most beautiful thing I have ever seen.`,
+      names: ["Huangshan", "Yellow", "Mountain", "Anhui", "China", "Welcoming", "Guest", "Pine"],
+      glossed: [
+        "sunrise",
+        "poets",
+        "painters",
+        "pine",
+        "oddly",
+        "shaped",
+        "springs",
+        "cable",
+        "steps",
+        "views",
+        "amazing",
+        "angles",
+        "branch",
+      ],
+      questions: [
+        [
+          ["What is Huangshan famous for?", "黄山以什么闻名？"],
+          ["Pine trees, rocks, hot springs and the sea of clouds", "奇松、怪石、温泉和云海"],
+          [
+            ["Its beaches", "它的海滩"],
+            ["Its tall buildings", "它的高楼"],
+          ],
+          [
+            '"It is famous for four things: strange pine trees, oddly shaped rocks, hot springs and the sea of clouds."',
+            "它以四绝闻名：奇松、怪石、温泉和云海。",
+          ],
+        ],
+        [
+          ["What does the Welcoming Guest Pine look like?", "迎客松看起来像什么？"],
+          ["An arm saying hello", "一只打招呼的手臂"],
+          [
+            ["A big bird", "一只大鸟"],
+            ["A boat", "一条船"],
+          ],
+          [
+            '"One famous tree, the Welcoming Guest Pine, has a long branch that looks like an arm saying hello."',
+            "一棵著名的树叫迎客松，它有一根长枝，像一只打招呼的手臂。",
+          ],
+        ],
+        [
+          ["What did the tops of the mountains look like at sunrise?", "日出时山顶看起来像什么？"],
+          ["Islands in a sea of clouds", "云海中的岛屿"],
+          [
+            ["Big trees", "大树"],
+            ["Tall buildings", "高楼"],
+          ],
+          [
+            '"Below us, there was a white sea of clouds, and the tops of the mountains looked like islands."',
+            "我们下方是白色的云海，山顶看起来像一座座岛屿。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-river-that-cut-a-canyon",
+      title: ["The River That Cut a Canyon", "冲出峡谷的河"],
+      body: `The Grand Canyon in the United States is one of the most amazing sights on Earth. It is a huge valley with steep walls of red, orange and brown rock. It is about four hundred and fifty kilometers long. In some places it is more than one and a half kilometers deep.
+
+Who made it? A river did. For millions of years, the Colorado River has run through this land. Slowly, its water cut deeper and deeper into the rock. At the same time, the land around it was pushed up higher. Rain and wind also helped to make the walls wider.
+
+The walls are like a history book. Each layer of rock is from a different time. The rocks at the bottom are almost two billion years old.
+
+Every year, millions of people visit. Most people stand at the top and look down. The views at sunrise and sunset are wonderful, when the colors change from minute to minute. Some visitors walk down into the canyon on narrow paths. Others take a boat trip on the river.
+
+But be careful. It is very hot at the bottom in summer. And remember, walking down is easy, but walking back up is very hard!`,
+      names: ["Grand", "Canyon", "United", "States", "Earth", "Colorado", "River"],
+      glossed: [
+        "canyon",
+        "amazing",
+        "sights",
+        "valley",
+        "steep",
+        "orange",
+        "kilometers",
+        "layer",
+        "billion",
+        "views",
+        "sunrise",
+        "sunset",
+        "visitors",
+        "narrow",
+      ],
+      questions: [
+        [
+          ["What made the Grand Canyon?", "是什么形成了大峡谷？"],
+          ["The Colorado River", "科罗拉多河"],
+          [
+            ["People with machines", "用机器的人"],
+            ["A big earthquake", "一场大地震"],
+          ],
+          ['"For millions of years, the Colorado River has run through this land."', "几百万年来，科罗拉多河一直流过这片土地。"],
+        ],
+        [
+          ["How old are the rocks at the bottom?", "底部的岩石有多古老？"],
+          ["Almost two billion years old", "将近二十亿年"],
+          [
+            ["About two hundred years old", "大约两百年"],
+            ["About two thousand years old", "大约两千年"],
+          ],
+          ['"The rocks at the bottom are almost two billion years old."', "底部的岩石将近二十亿年了。"],
+        ],
+        [
+          ["What is hard for visitors?", "对游客来说什么很难？"],
+          ["Walking back up", "走回上面"],
+          [
+            ["Finding the canyon", "找到峡谷"],
+            ["Walking down", "走下去"],
+          ],
+          ['"And remember, walking down is easy, but walking back up is very hard!"', "记住，走下去容易，走回上来可就很难了！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-temple-in-the-jungle",
+      title: ["The Temple in the Jungle", "丛林里的寺庙"],
+      body: `In the north of Cambodia, near the city of Siem Reap, stands Angkor Wat. It is the biggest temple in the world. It is so important to the people of Cambodia that it is on their flag.
+
+Angkor Wat was built in the twelfth century by a king of the Khmer Empire. At that time, Angkor was one of the biggest cities in the world. The temple took about thirty years to build. Workers moved millions of heavy stone blocks from mountains far away, probably on rafts along rivers.
+
+The temple is surrounded by a wide moat of water. Its five towers look like the tops of lotus flowers. The long walls are covered with stone pictures. They show stories of gods, kings and great battles.
+
+Later, the city became empty, and the jungle grew over many of its temples. But Angkor Wat was never forgotten. Monks always lived and prayed there.
+
+Today, more than two million people visit Angkor every year. The most popular time is sunrise. Visitors get up very early and wait by the water in the dark. Then the sun rises slowly behind the five towers, and the whole temple turns gold.`,
+      names: ["Cambodia", "Siem", "Reap", "Angkor", "Wat", "Khmer", "Empire"],
+      glossed: [
+        "temples",
+        "temple",
+        "jungle",
+        "flag",
+        "century",
+        "blocks",
+        "probably",
+        "rafts",
+        "surrounded",
+        "moat",
+        "towers",
+        "lotus",
+        "gods",
+        "battles",
+        "monks",
+        "prayed",
+        "popular",
+        "sunrise",
+        "visitors",
+        "rises",
+      ],
+      questions: [
+        [
+          ["Why is Angkor Wat on the flag of Cambodia?", "为什么吴哥窟出现在柬埔寨国旗上？"],
+          ["It is very important to the people", "它对人民非常重要"],
+          [
+            ["It is the newest building", "它是最新的建筑"],
+            ["The king lives there", "国王住在那里"],
+          ],
+          ['"It is so important to the people of Cambodia that it is on their flag."', "它对柬埔寨人民非常重要，所以出现在他们的国旗上。"],
+        ],
+        [
+          ["How long did the temple take to build?", "建这座寺庙花了多久？"],
+          ["About thirty years", "大约三十年"],
+          [
+            ["About three years", "大约三年"],
+            ["About three hundred years", "大约三百年"],
+          ],
+          ['"The temple took about thirty years to build."', "这座寺庙大约花了三十年才建成。"],
+        ],
+        [
+          ["What do the five towers look like?", "五座塔看起来像什么？"],
+          ["The tops of lotus flowers", "荷花的花苞"],
+          [
+            ["Tall trees", "高高的树"],
+            ["Mountains", "山"],
+          ],
+          ['"Its five towers look like the tops of lotus flowers."', "它的五座塔看起来像荷花的花苞。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-tomb-of-white-stone",
+      title: ["A Tomb of White Stone", "白色大理石陵墓"],
+      body: `In the city of Agra in India stands one of the most beautiful places ever made, the Taj Mahal. Every year, millions of people come to see it.
+
+The Taj Mahal is not a palace. It is a tomb. In 1631, the wife of the emperor Shah Jahan died. Her name was Mumtaz Mahal. The emperor loved her very much, and he was very sad. He decided to build the most beautiful tomb in the world for her.
+
+The work started in 1632 and took more than twenty years. About twenty thousand workers built it. They used white marble, and they decorated it with flowers and words made of stones of many colors. Elephants carried heavy materials.
+
+The tomb stands on a high platform. It has a huge round dome in the middle and four tall towers at the corners. In front of it, there is a long garden with a narrow pool of water. On a calm day, you can see the whole Taj Mahal in the water.
+
+The white marble seems to change color during the day. It looks pink in the early morning, white at midday and gold in the evening. On nights with a full moon, it seems to shine.
+
+Shah Jahan is buried there too, next to his wife.`,
+      names: ["Agra", "India", "Taj", "Mahal", "Shah", "Jahan", "Mumtaz"],
+      glossed: [
+        "tomb",
+        "emperor",
+        "marble",
+        "decorated",
+        "materials",
+        "platform",
+        "dome",
+        "towers",
+        "narrow",
+        "pool",
+        "calm",
+        "pink",
+        "midday",
+        "buried",
+      ],
+      questions: [
+        [
+          ["Why did Shah Jahan build the Taj Mahal?", "沙贾汗为什么建泰姬陵？"],
+          ["For his wife who died", "为了去世的妻子"],
+          [
+            ["To live in it", "为了住在里面"],
+            ["To sell tickets", "为了卖门票"],
+          ],
+          ['"He decided to build the most beautiful tomb in the world for her."', "他决定为她建造世界上最美的陵墓。"],
+        ],
+        [
+          ["How many workers built it?", "有多少工人建造了它？"],
+          ["About twenty thousand", "大约两万人"],
+          [
+            ["About two hundred", "大约两百人"],
+            ["About two million", "大约两百万人"],
+          ],
+          ['"About twenty thousand workers built it."', "大约两万名工人建造了它。"],
+        ],
+        [
+          ["What color does the marble look in the early morning?", "大理石在清晨看起来是什么颜色？"],
+          ["Pink", "粉色"],
+          [
+            ["Gold", "金色"],
+            ["Blue", "蓝色"],
+          ],
+          [
+            '"It looks pink in the early morning, white at midday and gold in the evening."',
+            "它在清晨看起来是粉色的，中午是白色的，傍晚是金色的。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

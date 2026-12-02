@@ -2151,5 +2151,275 @@ Dr Lin grew up on the island. "When I was a child, we had no doctor here," she s
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-dog-trainer",
+      title: ["The Dog Trainer", "训狗师"],
+      body: `Liu Yang is a dog trainer. She teaches dogs to behave well, and she also teaches their owners.
+
+"Most people think I train dogs," she says. "But really, I train people. Dogs learn quickly. People are slower!"
+
+Many owners come to her because their dogs have problems. Some dogs pull hard on the lead during walks. Some bark all day or jump on visitors. Some are afraid of other dogs. Liu Yang watches the dog and the owner together. Often, the owner is doing something wrong without knowing it.
+
+She uses rewards, not punishment. When a dog does something good, it gets a small treat or a kind word. "Dogs want to please us," she says. "If we show them clearly what we want, they will do it."
+
+She also trains special dogs. Some of them help blind people cross roads. Others visit hospitals to make sick children happy. Training these dogs can take two years.
+
+To become a dog trainer, Liu Yang studied animal behavior and worked with an experienced trainer for three years. She has two dogs of her own, called Mango and Tofu.
+
+"The best part of my job," she says, "is when a family that was having a hard time with their dog finally feels happy together."`,
+      names: ["Liu", "Yang", "Mango", "Tofu"],
+      glossed: [
+        "visitors",
+        "trainer",
+        "behave",
+        "owners",
+        "lead",
+        "bark",
+        "rewards",
+        "punishment",
+        "treat",
+        "please",
+        "blind",
+        "behavior",
+        "experienced",
+      ],
+      questions: [
+        [
+          ["Who does Liu Yang say she really trains?", "刘洋说她其实在训练谁？"],
+          ["People", "人"],
+          [
+            ["Cats", "猫"],
+            ["Horses", "马"],
+          ],
+          ['"But really, I train people."', "但其实，我在训练人。"],
+        ],
+        [
+          ["What does she use to train dogs?", "她用什么训练狗？"],
+          ["Rewards, not punishment", "奖励而不是惩罚"],
+          [
+            ["Loud shouting", "大声喊叫"],
+            ["Long walks only", "只靠长距离散步"],
+          ],
+          ['"She uses rewards, not punishment."', "她用奖励，而不是惩罚。"],
+        ],
+        [
+          ["What is the best part of her job?", "她工作中最好的部分是什么？"],
+          ["When a family feels happy with their dog", "一家人和狗快乐相处的时候"],
+          [
+            ["When she gets a new dog", "她得到一只新狗时"],
+            ["When the dogs bark", "狗叫的时候"],
+          ],
+          [
+            '"When a family that was having a hard time with their dog finally feels happy together."',
+            "一个和狗相处困难的家庭终于其乐融融的时候。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-voice-in-the-tower",
+      title: ["The Voice in the Tower", "塔台里的声音"],
+      body: `At a big airport, a plane takes off or lands every minute or two. Who makes sure they do not hit each other? Air traffic controllers do. Maria is one of them.
+
+Maria works in the tall control tower at the airport. From the top, she can see the runways. She also has screens that show every plane in the sky near the airport.
+
+Pilots cannot see all the other planes around them. So they listen to Maria. She tells them when to take off, when to land, which way to fly and how high to go. She speaks clearly and quickly. Pilots answer and repeat her words, so everyone is sure.
+
+All over the world, pilots and controllers use English, even when they are not English speakers. This means a pilot from Brazil and a controller in Japan can understand each other.
+
+The job needs a calm mind. In bad weather, many planes may need to land at the same time. Maria must make quick decisions and keep everyone safe.
+
+Because the job is so stressful, controllers take regular breaks. They also train for many hours in a computer room that looks like a real tower.
+
+"When the last plane lands safely," Maria says, "I feel very proud."`,
+      names: ["Maria", "English", "Brazil", "Japan"],
+      glossed: [
+        "traffic",
+        "controllers",
+        "controller",
+        "tower",
+        "runways",
+        "screens",
+        "pilots",
+        "clearly",
+        "repeat",
+        "speakers",
+        "calm",
+        "decisions",
+        "stressful",
+        "regular",
+        "breaks",
+        "safely",
+        "proud",
+      ],
+      questions: [
+        [
+          ["What can Maria see from the tower?", "玛丽亚从塔台上能看到什么？"],
+          ["The runways", "跑道"],
+          [
+            ["The whole city", "整个城市"],
+            ["The sea", "大海"],
+          ],
+          ['"From the top, she can see the runways."', "从塔顶，她能看到跑道。"],
+        ],
+        [
+          ["Why do pilots repeat the words of Maria?", "飞行员为什么要重复玛丽亚的话？"],
+          ["So everyone is sure", "让大家都确定无误"],
+          [
+            ["Because they like her voice", "因为他们喜欢她的声音"],
+            ["Because they forget fast", "因为他们忘得快"],
+          ],
+          ['"Pilots answer and repeat her words, so everyone is sure."', "飞行员回答并重复她的话，这样大家都能确定。"],
+        ],
+        [
+          ["What language do pilots and controllers use?", "飞行员和管制员用什么语言？"],
+          ["English", "英语"],
+          [
+            ["The language of each country", "各国自己的语言"],
+            ["Japanese", "日语"],
+          ],
+          [
+            '"All over the world, pilots and controllers use English, even when they are not English speakers."',
+            "全世界的飞行员和管制员都用英语，即使他们的母语不是英语。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-doctor-for-old-paintings",
+      title: ["A Doctor for Old Paintings", "古画医生"],
+      body: `Elena works in a big art museum, but she does not sell tickets or guide visitors. She is a conservator. Her job is to look after old paintings and repair them.
+
+Paintings get old, just like people. After hundreds of years, the colors become dark and yellow because of dirt and old varnish. Varnish is a clear layer that painters put on top of their work. Paint can crack. Sometimes small pieces fall off.
+
+Before Elena touches a painting, she studies it carefully. She uses a microscope, and she takes pictures with special lights. These pictures can show things under the paint, like the first drawing of the artist.
+
+Then she starts to clean. She uses tiny cotton swabs and special liquids. She cleans a space as small as a coin, very slowly. It can take months to clean one large painting. When the dirt comes off, bright colors appear. "It is like opening a window," she says.
+
+If paint is missing, she fills the space. But there is an important rule: everything she adds must be easy to remove in the future. She never paints over the work of the artist.
+
+"I am not an artist," Elena says. "My job is to help the artist speak again."`,
+      names: ["Elena"],
+      glossed: [
+        "paintings",
+        "dirt",
+        "museum",
+        "guide",
+        "visitors",
+        "conservator",
+        "repair",
+        "varnish",
+        "layer",
+        "painters",
+        "crack",
+        "microscope",
+        "artist",
+        "cotton",
+        "swabs",
+        "liquids",
+        "space",
+        "appear",
+        "rule",
+        "remove",
+      ],
+      questions: [
+        [
+          ["What is the job of Elena?", "埃琳娜的工作是什么？"],
+          ["She looks after and repairs old paintings", "保护和修复古画"],
+          [
+            ["She sells tickets", "卖票"],
+            ["She paints new pictures", "画新画"],
+          ],
+          ['"Her job is to look after old paintings and repair them."', "她的工作是保护和修复古画。"],
+        ],
+        [
+          ["How long can it take to clean one large painting?", "清洁一幅大画要多久？"],
+          ["Months", "几个月"],
+          [
+            ["One hour", "一个小时"],
+            ["One day", "一天"],
+          ],
+          ['"It can take months to clean one large painting."', "清洁一幅大画可能要几个月。"],
+        ],
+        [
+          ["What is the important rule?", "重要的规则是什么？"],
+          ["Everything she adds must be easy to remove", "她加上去的东西都必须容易去掉"],
+          [
+            ["She must work very fast", "她必须做得很快"],
+            ["She must use new colors", "她必须用新颜色"],
+          ],
+          [
+            '"But there is an important rule: everything she adds must be easy to remove in the future."',
+            "但有一条重要的规则：她加上去的一切将来都必须容易去掉。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-tailor-on-the-corner",
+      title: ["The Tailor on the Corner", "街角的裁缝"],
+      body: `In a small shop on the corner of our street, there is a woman with a measuring tape around her neck. Her name is Mrs. Chen, and she is a tailor. She makes and fixes clothes.
+
+Most people buy clothes in big shops today. But Mrs. Chen is always busy. "Clothes from shops are made for an average body," she says. "But nobody has an average body. Everyone is a little different."
+
+Her most common job is to make clothes fit. She makes trousers shorter, and she makes dresses smaller at the waist. She also fixes broken zips, sews on buttons and repairs holes.
+
+Sometimes, people ask her to make something new, like a wedding dress or a suit. First, she takes many measurements: the neck, the shoulders, the arms, the waist and much more. Then she draws a pattern on paper and cuts the cloth. The customer comes back two or three times to try it on. A suit can take her forty hours.
+
+Mrs. Chen learned the job from her mother when she was fifteen. She has worked in the shop for thirty years.
+
+"A good shirt can last for ten years if you fix it," she says. "Throwing clothes away is a waste."`,
+      names: ["Mrs", "Chen"],
+      glossed: [
+        "tailor",
+        "measuring",
+        "tape",
+        "average",
+        "fit",
+        "trousers",
+        "waist",
+        "zips",
+        "sews",
+        "buttons",
+        "repairs",
+        "wedding",
+        "suit",
+        "measurements",
+        "shoulders",
+        "pattern",
+        "cloth",
+        "customer",
+        "waste",
+      ],
+      questions: [
+        [
+          ["Why is Mrs. Chen always busy?", "陈太太为什么总是很忙？"],
+          ["Shop clothes do not fit everyone", "商店的衣服并不适合每个人"],
+          [
+            ["Her shop is very big", "她的店很大"],
+            ["She sells cheap clothes", "她卖便宜衣服"],
+          ],
+          ['"Clothes from shops are made for an average body,"', "商店的衣服是按普通身材做的。"],
+        ],
+        [
+          ["How long can a suit take her?", "做一套西装要多久？"],
+          ["Forty hours", "四十个小时"],
+          [
+            ["Four hours", "四个小时"],
+            ["Fourteen days", "十四天"],
+          ],
+          ['"A suit can take her forty hours."', "一套西装要花她四十个小时。"],
+        ],
+        [
+          ["Who taught Mrs. Chen the job?", "谁教陈太太这门手艺？"],
+          ["Her mother", "她的妈妈"],
+          [
+            ["A teacher at school", "学校的老师"],
+            ["Her husband", "她的丈夫"],
+          ],
+          ['"Mrs. Chen learned the job from her mother when she was fifteen."', "陈太太十五岁时跟她妈妈学了这门手艺。"],
+        ],
+      ],
+    }),
   ],
 };

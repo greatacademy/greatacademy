@@ -2138,5 +2138,228 @@ The flower only lives for about a week. Then it turns black and dies. Because it
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-giant-trees",
+      title: ["The Giant Trees", "巨树"],
+      body: `In the forests of California, in the west of the United States, there are some of the biggest living things on Earth. They are giant trees called redwoods and giant sequoias.
+
+Coast redwoods are the tallest trees in the world. They grow near the Pacific Ocean, where there is a lot of fog. The tallest one is more than one hundred and fifteen meters tall. That is taller than a building with thirty floors! Scientists keep its exact place a secret, to protect it from too many visitors.
+
+Giant sequoias, which grow in the mountains, are not as tall, but they are much wider. The biggest one, called General Sherman, is about eleven meters wide at the bottom. It would take about twenty people holding hands to go around it. It is more than two thousand years old.
+
+How can these trees live so long? Their bark is very thick, sometimes more than half a meter. It protects them from fire and insects. In fact, giant sequoias need fire. The heat helps their cones open and drop their seeds.
+
+In the past, many of these trees were cut down for wood. Today, most of the old trees are protected in national parks. People come from all over the world to walk among them and feel very small.`,
+      names: ["California", "United", "States", "Earth", "Pacific", "Ocean", "General", "Sherman"],
+      glossed: ["visitors", "giant", "redwoods", "sequoias", "coast", "fog", "exact", "bark", "insects", "cones", "seeds", "national"],
+      questions: [
+        [
+          ["Why do scientists keep the tallest tree's place a secret?", "科学家为什么对最高的树的位置保密？"],
+          ["To protect it from too many visitors", "防止游客太多"],
+          [
+            ["Because it is dangerous", "因为那里危险"],
+            ["Because they forgot where it is", "因为他们忘了"],
+          ],
+          ['"Scientists keep its exact place a secret, to protect it from too many visitors."', "科学家对它的确切位置保密，以免游客太多。"],
+        ],
+        [
+          ["How wide is General Sherman?", "谢尔曼将军树有多宽？"],
+          ["About eleven meters at the bottom", "底部大约十一米"],
+          [
+            ["About one meter", "大约一米"],
+            ["About one hundred meters", "大约一百米"],
+          ],
+          [
+            '"The biggest one, called General Sherman, is about eleven meters wide at the bottom."',
+            "最大的那棵叫谢尔曼将军树，底部宽约十一米。",
+          ],
+        ],
+        [
+          ["Why do giant sequoias need fire?", "巨杉为什么需要火？"],
+          ["The heat helps their cones open", "热量帮助球果打开"],
+          [
+            ["Fire makes them taller", "火让它们长高"],
+            ["Fire kills their insects only", "火只会杀死虫子"],
+          ],
+          ['"The heat helps their cones open and drop their seeds."', "热量帮助它们的球果打开并掉落种子。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-why-we-have-day-and-night",
+      title: ["Why We Have Day and Night", "为什么有白天和黑夜"],
+      body: `Every morning, the sun comes up in the east. Every evening, it goes down in the west. For thousands of years, people believed that the sun moved around the Earth. It is easy to see why. The ground under our feet feels still, and the sun seems to move across the sky.
+
+But the truth is different. The Earth is spinning, like a ball on a finger. It turns around once every twenty-four hours. That is why one day has twenty-four hours.
+
+The sun lights only one side of the Earth at a time. The side that faces the sun has day. The side that faces away from the sun has night. As the Earth turns, your part of the world moves into the light, and then into the dark again.
+
+So when it is lunch time in Beijing, it is night in New York. When children in New York go to bed, children in Beijing are going to school.
+
+You can try this at home. In a dark room, turn on a lamp. Hold an orange in front of it. Put a small mark on the orange. Now turn the orange slowly. Watch the mark move from the light into the dark.`,
+      names: ["Earth", "Beijing", "New", "York"],
+      glossed: ["east", "west", "spinning", "lights", "faces", "lamp", "orange", "mark"],
+      questions: [
+        [
+          ["What did people believe for thousands of years?", "几千年来人们相信什么？"],
+          ["The sun moved around the Earth", "太阳绕着地球转"],
+          [
+            ["The Earth was flat", "地球是平的"],
+            ["The moon made the day", "月亮带来白天"],
+          ],
+          ['"For thousands of years, people believed that the sun moved around the Earth."', "几千年来，人们相信太阳绕着地球转。"],
+        ],
+        [
+          ["How long does the Earth take to turn around once?", "地球自转一圈要多久？"],
+          ["Twenty-four hours", "二十四小时"],
+          [
+            ["One year", "一年"],
+            ["Twelve hours", "十二小时"],
+          ],
+          ['"It turns around once every twenty-four hours."', "它每二十四小时转一圈。"],
+        ],
+        [
+          ["What can you use for the Earth in the test at home?", "在家做实验时用什么代表地球？"],
+          ["An orange", "一个橙子"],
+          [
+            ["A lamp", "一盏灯"],
+            ["A finger", "一根手指"],
+          ],
+          ['"Hold an orange in front of it."', "在灯前拿一个橙子。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-water-on-the-grass",
+      title: ["Water on the Grass", "草上的水珠"],
+      body: `Early on a summer morning, the grass is often wet, even when it did not rain at night. Small drops of water shine on leaves and on spider webs. This water is called dew. Where does it come from?
+
+The air around us always holds some water. We cannot see it, because it is a gas, called water vapor. Warm air can hold more water vapor than cold air.
+
+On a clear night, the ground and plants lose their heat into the sky. They become colder than the air. When the air touches the cold grass, it becomes cold too. Cold air cannot hold as much water vapor, so some of it turns back into liquid water. Tiny drops form on the grass, the leaves and cars.
+
+You can see the same thing at home. Take a cold drink out of the fridge on a hot day. Soon, the outside of the glass is wet. The water does not come from inside the glass. It comes from the air.
+
+Dew forms best on clear, still nights. Clouds keep the heat in, and wind mixes the air. If the night is very cold, the dew freezes and becomes frost.
+
+When the sun comes up, it heats the drops, and the dew disappears.`,
+      glossed: [
+        "drops",
+        "spider",
+        "webs",
+        "dew",
+        "gas",
+        "vapor",
+        "liquid",
+        "fridge",
+        "forms",
+        "form",
+        "still",
+        "freezes",
+        "frost",
+        "disappears",
+      ],
+      questions: [
+        [
+          ["What is dew?", "露水是什么？"],
+          ["Drops of water from the air", "来自空气中的水珠"],
+          [
+            ["Rain from the night", "夜里的雨"],
+            ["Water from the ground", "从地下来的水"],
+          ],
+          ['"It comes from the air."', "它来自空气。"],
+        ],
+        [
+          ["Why does some water vapor turn into liquid?", "为什么一些水蒸气会变成液体？"],
+          ["Cold air cannot hold as much water", "冷空气装不下那么多水"],
+          [
+            ["The sun is too hot", "太阳太热了"],
+            ["The wind blows it", "风吹的"],
+          ],
+          [
+            '"Cold air cannot hold as much water vapor, so some of it turns back into liquid water."',
+            "冷空气装不下那么多水蒸气，所以一部分变回液态水。",
+          ],
+        ],
+        [
+          ["What happens to dew on a very cold night?", "很冷的夜晚露水会怎样？"],
+          ["It freezes and becomes frost", "结冰变成霜"],
+          [
+            ["It goes back into the sky", "回到天上"],
+            ["It turns into snow", "变成雪"],
+          ],
+          ['"If the night is very cold, the dew freezes and becomes frost."', "如果夜里很冷，露水会结冰变成霜。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-ice-from-a-summer-sky",
+      title: ["Ice from a Summer Sky", "夏日天空落下的冰"],
+      body: `It is a hot summer afternoon. Suddenly, the sky goes dark, and balls of ice start to fall. They bounce on the ground and hit the cars. This is hail. But how can ice fall when it is so hot?
+
+Hail comes from big thunderclouds. These clouds can be more than ten kilometers tall. Near the ground it is warm, but high up inside the cloud it is far below zero.
+
+Inside a thundercloud, there are very strong winds that blow upward. They carry drops of rain high into the cold part of the cloud. There, the drops freeze and become tiny balls of ice. The balls fall a little, collect more water, and then the wind blows them up again. Each time, a new layer of ice freezes on the outside. If you cut a big hailstone in half, you can sometimes see the layers, like the rings of an onion.
+
+At last, the hailstones are too heavy for the wind to hold up, and they fall to the ground. They fall so fast that they do not melt.
+
+Most hailstones are as small as peas. But some are as big as eggs or even oranges. Big hail can break windows and destroy crops. If you hear hail, stay inside.`,
+      glossed: [
+        "suddenly",
+        "bounce",
+        "hail",
+        "thunderclouds",
+        "thundercloud",
+        "kilometers",
+        "upward",
+        "drops",
+        "freeze",
+        "collect",
+        "layer",
+        "freezes",
+        "hailstone",
+        "hailstones",
+        "layers",
+        "rings",
+        "onion",
+        "melt",
+        "peas",
+        "oranges",
+        "destroy",
+        "crops",
+      ],
+      questions: [
+        [
+          ["Where does hail come from?", "冰雹从哪里来？"],
+          ["Big thunderclouds", "巨大的雷雨云"],
+          [
+            ["Snow on the mountains", "山上的雪"],
+            ["The sea", "大海"],
+          ],
+          ['"Hail comes from big thunderclouds."', "冰雹来自巨大的雷雨云。"],
+        ],
+        [
+          ["What can you sometimes see inside a big hailstone?", "在大冰雹里面有时能看到什么？"],
+          ["Layers, like the rings of an onion", "一层一层的，像洋葱圈"],
+          [
+            ["A small stone", "一颗小石头"],
+            ["Water", "水"],
+          ],
+          [
+            '"If you cut a big hailstone in half, you can sometimes see the layers, like the rings of an onion."',
+            "如果把一个大冰雹切成两半，有时能看到一层一层的，像洋葱圈。",
+          ],
+        ],
+        [
+          ["Why do hailstones not melt before they land?", "冰雹为什么落地前不会融化？"],
+          ["They fall very fast", "它们落得很快"],
+          [
+            ["The ground is cold", "地面很冷"],
+            ["They are made of stone", "它们是石头做的"],
+          ],
+          ['"They fall so fast that they do not melt."', "它们落得太快，来不及融化。"],
+        ],
+      ],
+    }),
   ],
 };

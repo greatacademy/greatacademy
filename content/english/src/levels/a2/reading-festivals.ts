@@ -2167,5 +2167,254 @@ Then the parade arrived at Trafalgar Square, one of the most famous squares in L
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-world-book-day",
+      title: ["World Book Day", "世界读书日"],
+      body: `The twenty-third of April is World Book Day. The United Nations chose this date in 1995. It is a day to celebrate books and reading, and to help more children around the world enjoy them.
+
+Why this date? On the twenty-third of April, the Spanish city of Barcelona has an old festival for Saint George. On this day, people give each other roses and books. Also, two famous writers, William Shakespeare and Miguel de Cervantes, died in April 1616.
+
+At our school, World Book Day is one of the best days of the year. Students and teachers come to school as characters from books. This year, my teacher was a wizard, and my best friend was a girl from a famous story who goes down a rabbit hole. I was a detective with a big hat and a magnifying glass.
+
+In the morning, older students read stories to the younger ones. In the afternoon, we had a book swap. Everyone brought a book that they had finished, and took a new one home. I swapped my old adventure book for a book about space.
+
+In the UK and Ireland, children also get a special ticket. They can use it to get a small book for free at a bookshop.
+
+What book will you read this World Book Day?`,
+      names: [
+        "April",
+        "World",
+        "Book",
+        "Day",
+        "United",
+        "Nations",
+        "Spanish",
+        "Barcelona",
+        "Saint",
+        "George",
+        "William",
+        "Shakespeare",
+        "Miguel",
+        "de",
+        "Cervantes",
+        "UK",
+        "Ireland",
+      ],
+      glossed: ["roses", "characters", "wizard", "detective", "magnifying", "glass", "swap", "swapped", "adventure", "bookshop"],
+      questions: [
+        [
+          ["What do people give each other in Barcelona on this day?", "这一天巴塞罗那的人们互相送什么？"],
+          ["Roses and books", "玫瑰和书"],
+          [
+            ["Cakes and cards", "蛋糕和卡片"],
+            ["Money", "钱"],
+          ],
+          ['"On this day, people give each other roses and books."', "这一天，人们互相赠送玫瑰和书。"],
+        ],
+        [
+          ["How did students come to school?", "学生们怎样来上学？"],
+          ["As characters from books", "打扮成书中的人物"],
+          [
+            ["In their sports clothes", "穿运动服"],
+            ["In their pajamas", "穿睡衣"],
+          ],
+          ['"Students and teachers come to school as characters from books."', "学生和老师打扮成书中人物来上学。"],
+        ],
+        [
+          ["What happened at the book swap?", "换书活动上发生了什么？"],
+          ["Everyone brought a book and took a new one home", "每人带一本书，换一本新的回家"],
+          [
+            ["Everyone bought new books", "每人买新书"],
+            ["Teachers took all the books", "老师拿走了所有书"],
+          ],
+          ['"Everyone brought a book that they had finished, and took a new one home."', "每个人带来一本读完的书，再带一本新的回家。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-a-day-for-dolls",
+      title: ["A Day for Dolls", "女儿节的娃娃"],
+      body: `On the third of March, many families in Japan celebrate Hinamatsuri, the Doll Festival. It is also called the Day of Girls. On this day, families wish their daughters good health and a happy life.
+
+A few weeks before the festival, families take out a special set of dolls. The dolls wear beautiful old clothes from the old court of the emperor of Japan. They sit on steps covered with a red cloth. At the top sit the emperor and the empress. On the steps below are ladies, musicians and other people from the court. A full set can have seven steps and fifteen dolls.
+
+These dolls are often very old and very expensive. Some families keep the same set for many years and give it from mother to daughter.
+
+On the day, girls invite their friends and eat special food. There are diamond-shaped rice cakes in pink, white and green. There is a sweet rice drink and colorful rice crackers.
+
+There is also an old belief about the dolls. Families must put them away soon after the festival. If they leave them out too long, people say, the daughter will marry late!
+
+Japan also has a day for children in May. In the past, it was a day for boys.`,
+      names: ["Japan", "Hinamatsuri", "Doll", "Festival"],
+      glossed: [
+        "celebrate",
+        "dolls",
+        "daughters",
+        "emperor",
+        "court",
+        "cloth",
+        "empress",
+        "musicians",
+        "daughter",
+        "diamond-shaped",
+        "pink",
+        "colorful",
+        "crackers",
+        "belief",
+        "marry",
+      ],
+      questions: [
+        [
+          ["When is Hinamatsuri?", "女儿节在什么时候？"],
+          ["On the third of March", "三月三日"],
+          [
+            ["In May", "五月"],
+            ["On the first of January", "一月一日"],
+          ],
+          [
+            '"On the third of March, many families in Japan celebrate Hinamatsuri, the Doll Festival."',
+            "三月三日，日本很多家庭庆祝女儿节，也就是人偶节。",
+          ],
+        ],
+        [
+          ["Who sits at the top of the steps?", "谁坐在台阶的最上面？"],
+          ["The emperor and the empress", "天皇和皇后"],
+          [
+            ["The girls of the family", "家里的女孩"],
+            ["The musicians", "乐师"],
+          ],
+          ['"At the top sit the emperor and the empress."', "最上面坐着天皇和皇后。"],
+        ],
+        [
+          ["What happens if families leave the dolls out too long?", "如果娃娃摆太久会怎样？"],
+          ["People say the daughter will marry late", "人们说女儿会晚嫁"],
+          [
+            ["The dolls will break", "娃娃会坏"],
+            ["The family will get rich", "家里会发财"],
+          ],
+          ['"If they leave them out too long, people say, the daughter will marry late!"', "人们说，如果摆得太久，女儿会晚嫁！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-new-year-on-the-first-day-of-spring",
+      title: ["New Year on the First Day of Spring", "春天第一天的新年"],
+      body: `For many people in Iran, Afghanistan, Central Asia and other places, the new year does not start in January. It starts on the first day of spring, around the twentieth or twenty-first of March. This festival is called Nowruz, which means "new day". People have celebrated it for about three thousand years.
+
+Before Nowruz, families clean their homes from top to bottom. They buy new clothes. Many people grow green shoots of wheat or lentils in a dish. The green shoots mean new life.
+
+In Iran, families make a special table called the haft-seen. On it, they put seven things whose names start with the same sound in Persian. There are things like apples, garlic and the green shoots. Each one has a meaning, like health or a long life. Many families also add a mirror, painted eggs and goldfish in a bowl.
+
+On the last Wednesday evening of the old year, people light small fires outside. Some jump over them for good luck.
+
+During Nowruz, people visit their relatives, starting with the oldest. Children get gifts or money.
+
+On the thirteenth day, families go outside for a picnic. They throw the green shoots into a river. Then the new year can really begin.`,
+      names: ["Iran", "Afghanistan", "Central", "Asia", "Nowruz", "Persian"],
+      glossed: [
+        "celebrated",
+        "shoots",
+        "wheat",
+        "lentils",
+        "dish",
+        "haft-seen",
+        "garlic",
+        "meaning",
+        "mirror",
+        "goldfish",
+        "relatives",
+        "gifts",
+        "thirteenth",
+        "picnic",
+      ],
+      questions: [
+        [
+          ["When does Nowruz start?", "诺鲁孜节什么时候开始？"],
+          ["On the first day of spring", "春天的第一天"],
+          [
+            ["On the first of January", "一月一日"],
+            ["On the first day of winter", "冬天的第一天"],
+          ],
+          [
+            '"It starts on the first day of spring, around the twentieth or twenty-first of March."',
+            "它在春天的第一天开始，大约在三月二十日或二十一日。",
+          ],
+        ],
+        [
+          ["What do the green shoots mean?", "绿芽代表什么？"],
+          ["New life", "新生命"],
+          [
+            ["Money", "钱"],
+            ["Rain", "雨"],
+          ],
+          ['"The green shoots mean new life."', "绿芽代表新生命。"],
+        ],
+        [
+          ["What do families do on the thirteenth day?", "第十三天家人们做什么？"],
+          ["They go outside for a picnic", "去户外野餐"],
+          [
+            ["They clean the house", "打扫房子"],
+            ["They light fires", "点火"],
+          ],
+          ['"On the thirteenth day, families go outside for a picnic."', "第十三天，家人们去户外野餐。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-running-with-pancakes",
+      title: ["Running with Pancakes", "举着煎饼赛跑"],
+      body: `In Britain, there is a day called Shrove Tuesday. Most people call it Pancake Day. It comes in February or March, the day before the start of Lent.
+
+Lent is a time of forty days before Easter. In the past, many Christians did not eat rich foods like eggs, milk and butter during Lent. So on the day before, families used up all these foods. The easiest way was to make pancakes. The tradition stayed, and today many families still eat pancakes on that day. British pancakes are thin. People often eat them with lemon juice and sugar.
+
+The most famous part of Pancake Day happens in the small town of Olney. There, women have run a pancake race for hundreds of years. Some people say it started in 1445. The story says that a woman was making pancakes when she heard the church bell. She was late, so she ran to church with her pan in her hand!
+
+Today, the runners wear an apron and a scarf. They must run about four hundred meters while they hold a pan with a pancake in it. They must toss the pancake at the start and at the end. The winner gets a kiss from the bell ringer.`,
+      names: ["Britain", "Shrove", "Tuesday", "Pancake", "Day", "Lent", "Easter", "Christians", "British", "Olney"],
+      glossed: [
+        "pancake",
+        "pancakes",
+        "tradition",
+        "juice",
+        "church",
+        "bell",
+        "pan",
+        "runners",
+        "apron",
+        "scarf",
+        "meters",
+        "toss",
+        "ringer",
+      ],
+      questions: [
+        [
+          ["Why did families make pancakes on this day?", "家庭为什么在这天做煎饼？"],
+          ["To use up eggs, milk and butter before Lent", "在大斋期前用完鸡蛋、牛奶和黄油"],
+          [
+            ["Because it was a birthday", "因为是生日"],
+            ["Because pancakes were cheap in March", "因为三月煎饼便宜"],
+          ],
+          ['"So on the day before, families used up all these foods."', "所以在前一天，家庭把这些食物都用完。"],
+        ],
+        [
+          ["Why did the woman in the story run?", "故事里的女人为什么跑？"],
+          ["She was late for church", "她去教堂要迟到了"],
+          [
+            ["She was in a race", "她在比赛"],
+            ["Her house was on fire", "她家着火了"],
+          ],
+          ['"She was late, so she ran to church with her pan in her hand!"', "她迟到了，所以手里拿着锅就跑去了教堂！"],
+        ],
+        [
+          ["What must the runners do with the pancake?", "赛跑者必须对煎饼做什么？"],
+          ["Toss it at the start and the end", "在起点和终点把它抛起来翻面"],
+          [
+            ["Eat it while they run", "边跑边吃"],
+            ["Give it to the bell ringer", "交给敲钟人"],
+          ],
+          ['"They must toss the pancake at the start and at the end."', "他们必须在起点和终点把煎饼抛起来翻面。"],
+        ],
+      ],
+    }),
   ],
 };

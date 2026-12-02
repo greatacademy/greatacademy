@@ -2144,5 +2144,240 @@ My grades are better now. But the best thing is that I have a new friend.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-dog-that-visits-everyone",
+      title: ["The Dog That Visits Everyone", "串门的狗"],
+      body: `In our street, there is a dog called Biscuit. He is brown and white, with one ear that stands up and one that falls down. He belongs to Mrs Park at number twelve, but really, he belongs to the whole street.
+
+Every morning at eight o'clock, Biscuit goes out for his walk. He goes alone, because Mrs Park is old and cannot walk far. First, he visits the bakery at the corner. The baker gives him a small piece of bread. Then he goes to the school gate and waits for the children. They all stop to say hello. Next, he sits outside the flower shop for a while, and the owner gives him water.
+
+At lunchtime, Biscuit visits the old men who play cards in the park. He lies under their table and sleeps. In the afternoon, he goes home.
+
+Last winter, Biscuit did not come out for three days. Everyone was worried. The baker knocked on the door of Mrs Park. She said that Biscuit was ill and had to stay at home. The next day, the children made a big card for him, and the baker sent some special dog biscuits.
+
+When Biscuit came out again, everyone cheered. Mrs Park says, "He is not just my dog. He is our dog."`,
+      names: ["Biscuit", "Mrs", "Park"],
+      glossed: ["belongs", "bakery", "baker", "gate", "lunchtime", "cards", "knocked", "biscuits"],
+      questions: [
+        [
+          ["Why does Biscuit walk alone?", "饼干为什么独自散步？"],
+          ["Mrs Park is old and cannot walk far", "朴太太年纪大了，走不远"],
+          [
+            ["He does not like people", "他不喜欢人"],
+            ["He is lost", "他迷路了"],
+          ],
+          ['"He goes alone, because Mrs Park is old and cannot walk far."', "他独自去，因为朴太太年纪大了，走不远。"],
+        ],
+        [
+          ["What does Biscuit do at lunchtime?", "饼干午饭时做什么？"],
+          ["He sleeps under the card players' table", "他在打牌老人的桌下睡觉"],
+          [
+            ["He goes to school", "他去上学"],
+            ["He eats at the bakery", "他在面包店吃饭"],
+          ],
+          ['"He lies under their table and sleeps."', "他趴在他们的桌下睡觉。"],
+        ],
+        [
+          ["What did the children do when Biscuit was ill?", "饼干生病时孩子们做了什么？"],
+          ["They made a big card for him", "他们给他做了一张大卡片"],
+          [
+            ["They took him to the doctor", "他们带他去看医生"],
+            ["They found a new dog", "他们找了一只新狗"],
+          ],
+          ['"The next day, the children made a big card for him."', "第二天，孩子们给他做了一张大卡片。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-writing-with-water",
+      title: ["Writing with Water", "用水写字"],
+      body: `Every morning at seven, an old man comes to the square near my home. His name is Mr. Gao, and he is seventy-five. He carries a bucket of water and a very long brush made from a stick and a sponge.
+
+He dips the brush in the water and writes Chinese characters on the stone ground. His characters are big and beautiful. Some are poems, and some are old sayings. People stop to watch him. In a few minutes, the sun dries the water, and the words disappear.
+
+One day I asked him, "Why do you write with water? Nobody can keep your work."
+
+He smiled. "That is the point," he said. "I do not worry about mistakes. If one character is bad, it is gone in a minute. I just write the next one."
+
+He was a teacher for forty years. Now he teaches anyone who wants to learn. Last month, he gave me a brush of my own. My characters are still ugly, but they are getting better. Mr. Gao says I hold the brush too hard. "Relax your hand," he tells me. "Let the brush move."
+
+Now, on Saturday mornings, I write next to him. Our words appear and disappear together.`,
+      names: ["Mr", "Gao", "Chinese"],
+      glossed: [
+        "bucket",
+        "brush",
+        "stick",
+        "sponge",
+        "dips",
+        "characters",
+        "character",
+        "poems",
+        "sayings",
+        "dries",
+        "disappear",
+        "ugly",
+        "relax",
+        "appear",
+      ],
+      questions: [
+        [
+          ["What does Mr. Gao write with?", "高先生用什么写字？"],
+          ["Water and a long brush", "水和一支长刷子"],
+          [
+            ["Ink and paper", "墨和纸"],
+            ["A pen and a notebook", "钢笔和本子"],
+          ],
+          [
+            '"He carries a bucket of water and a very long brush made from a stick and a sponge."',
+            "他拿着一桶水和一支用棍子和海绵做的很长的刷子。",
+          ],
+        ],
+        [
+          ["Why does Mr. Gao like writing with water?", "高先生为什么喜欢用水写字？"],
+          ["He does not worry about mistakes", "他不用担心写错"],
+          [
+            ["Water is cheaper than ink", "水比墨便宜"],
+            ["He wants people to keep his work", "他想让人们保存他的作品"],
+          ],
+          ['"I do not worry about mistakes."', "我不用担心写错。"],
+        ],
+        [
+          ["What does Mr. Gao tell the writer to do?", "高先生让作者怎么做？"],
+          ["Relax his hand", "放松手"],
+          [
+            ["Write faster", "写快一点"],
+            ["Use more water", "多用水"],
+          ],
+          ['""Relax your hand," he tells me."', "“手放松，”他对我说。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-a-ramp-for-mr-wang",
+      title: ["A Ramp for Mr. Wang", "给王先生的坡道"],
+      body: `Mr. Wang lives on the ground floor of our building. Last year, he had a bad accident, and now he uses a wheelchair. But there was a big problem. There are four steps at the front door of our building. Mr. Wang could not go out alone. For months, he stayed at home most of the time.
+
+My mother noticed this. She talked to the other neighbors in our chat group. "We need a ramp," she wrote. Everyone agreed.
+
+First, they asked the building manager. He said there was no money for it this year. So the neighbors decided to collect the money themselves. Some gave fifty yuan, some gave a hundred. The children sold cakes and old toys on the street. In three weeks, we had enough.
+
+A builder came and made a smooth ramp next to the steps, with a strong rail on each side. It took two days.
+
+On the first morning, Mr. Wang rolled down the ramp by himself. He went to the park and sat by the lake for an hour. When he came back, he had tears in his eyes. "Thank you," he said. "Today I feel free again."
+
+Now mothers with baby buggies use the ramp too.`,
+      names: ["Mr", "Wang"],
+      glossed: [
+        "yuan",
+        "ramp",
+        "accident",
+        "wheelchair",
+        "noticed",
+        "chat",
+        "manager",
+        "collect",
+        "builder",
+        "smooth",
+        "rail",
+        "rolled",
+        "tears",
+        "buggies",
+      ],
+      questions: [
+        [
+          ["Why could Mr. Wang not go out alone?", "王先生为什么不能独自出门？"],
+          ["There were steps at the front door", "前门有台阶"],
+          [
+            ["He was too busy", "他太忙了"],
+            ["He did not like the park", "他不喜欢公园"],
+          ],
+          ['"There are four steps at the front door of our building."', "我们楼前门有四级台阶。"],
+        ],
+        [
+          ["How did the neighbors get the money?", "邻居们怎么筹到钱的？"],
+          ["They collected it themselves", "他们自己凑的"],
+          [
+            ["The building manager gave it", "楼管给的"],
+            ["Mr. Wang paid for it", "王先生自己付的"],
+          ],
+          ['"So the neighbors decided to collect the money themselves."', "于是邻居们决定自己凑钱。"],
+        ],
+        [
+          ["Who else uses the ramp now?", "现在还有谁用这个坡道？"],
+          ["Mothers with baby buggies", "推婴儿车的妈妈们"],
+          [
+            ["Delivery drivers", "送货司机"],
+            ["Nobody else", "没有别人"],
+          ],
+          ['"Now mothers with baby buggies use the ramp too."', "现在推婴儿车的妈妈们也用这个坡道。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-ladder-that-goes-around",
+      title: ["The Ladder That Goes Around", "轮流使用的梯子"],
+      body: `In our street, there is a tall green ladder. Nobody remembers who bought it. It moves from house to house, and everyone uses it.
+
+In March, Mr. Brown used it to clean the leaves out of his roof gutters. Then the Hassan family borrowed it to paint their kitchen. In May, my dad used it to fix a light in our hall. After that, it went to Mrs. Lopez, who wanted to pick cherries from her tree.
+
+One day, my dad had an idea. "Why only a ladder?" he said. Most families own tools that they use only once or twice a year. Why should every house buy its own drill, its own grass cutter and its own big tent?
+
+So he made a list on our street chat group. Everyone wrote what they could lend. In one week, the list was long: a drill, a sewing machine, two tents, a pressure washer, a big cooking pot and lots of garden tools.
+
+There are only two rules. Bring things back clean, and bring them back on time. If something breaks, say so and help to fix it.
+
+Our street saves money, and our houses have more space. And now, when people borrow something, they often stop and talk for a while.`,
+      names: ["Mr", "Brown", "Hassan", "Mrs", "Lopez"],
+      glossed: [
+        "ladder",
+        "gutters",
+        "borrowed",
+        "hall",
+        "cherries",
+        "tools",
+        "drill",
+        "cutter",
+        "tent",
+        "chat",
+        "lend",
+        "sewing",
+        "machine",
+        "tents",
+        "pressure",
+        "washer",
+        "rules",
+        "space",
+        "borrow",
+      ],
+      questions: [
+        [
+          ["Who owns the green ladder?", "绿梯子是谁的？"],
+          ["Nobody remembers who bought it", "没人记得是谁买的"],
+          [
+            ["Mr. Brown", "布朗先生"],
+            ["The dad of the writer", "作者的爸爸"],
+          ],
+          ['"Nobody remembers who bought it."', "没人记得是谁买的。"],
+        ],
+        [
+          ["Why did the dad make a list?", "爸爸为什么列了一张清单？"],
+          ["Families use many tools only once or twice a year", "很多家庭的工具一年只用一两次"],
+          [
+            ["He wanted to sell his tools", "他想卖工具"],
+            ["The ladder was broken", "梯子坏了"],
+          ],
+          ['"Most families own tools that they use only once or twice a year."', "大多数家庭都有一年只用一两次的工具。"],
+        ],
+        [
+          ["What should you do if something breaks?", "东西坏了应该怎么做？"],
+          ["Say so and help to fix it", "说出来并帮忙修"],
+          [
+            ["Hide it", "藏起来"],
+            ["Buy a new house", "买新房子"],
+          ],
+          ['"If something breaks, say so and help to fix it."', "如果东西坏了，要说出来，并帮忙修好。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2262,5 +2262,266 @@ Are you yawning now?`,
         ],
       ],
     }),
+    passage({
+      id: "a2-health-what-to-do-for-a-nosebleed",
+      title: ["What to Do for a Nosebleed", "流鼻血怎么办"],
+      body: `Last week, in the middle of a math lesson, my nose suddenly started to bleed. I was scared, and some of my classmates were too. But our teacher stayed calm. She knew exactly what to do.
+
+Nosebleeds are very common, especially in children. Inside your nose, there are many tiny blood vessels very close to the skin. They can break easily, for example when the air is dry, when you have a cold, when you pick your nose or when you hit it. Most nosebleeds are not serious.
+
+Here is what to do. First, sit down and stay calm. Lean your head forward a little, not back. Many people think you should put your head back, but this is wrong. The blood can go down your throat and make you feel sick.
+
+Next, pinch the soft part of your nose, just below the hard bone, with your thumb and finger. Breathe through your mouth. Keep pinching for ten minutes without stopping. A cold cloth on the back of the neck or the nose may also help.
+
+After the bleeding stops, do not blow your nose or play hard sports for a few hours.
+
+If the bleeding does not stop after twenty minutes, or if it happened after a bad hit on the head, see a doctor.`,
+      glossed: [
+        "bleed",
+        "bleeding",
+        "nosebleed",
+        "nosebleeds",
+        "scared",
+        "calm",
+        "exactly",
+        "blood",
+        "vessels",
+        "lean",
+        "forward",
+        "throat",
+        "pinch",
+        "pinching",
+        "bone",
+        "thumb",
+        "breathe",
+        "cloth",
+        "neck",
+        "blow",
+      ],
+      questions: [
+        [
+          ["Why can nosebleeds happen easily?", "为什么容易流鼻血？"],
+          ["Tiny blood vessels in the nose break easily", "鼻子里的微小血管容易破裂"],
+          [
+            ["The nose has no blood", "鼻子里没有血"],
+            ["Children eat too much", "孩子吃得太多"],
+          ],
+          [
+            '"Inside your nose, there are many tiny blood vessels very close to the skin. They can break easily."',
+            "鼻子里有很多靠近皮肤的微小血管，很容易破裂。",
+          ],
+        ],
+        [
+          ["Why should you not put your head back?", "为什么不应该把头往后仰？"],
+          ["Blood can go down your throat and make you feel sick", "血会流进喉咙，让你恶心"],
+          [
+            ["It makes the nose bigger", "会让鼻子变大"],
+            ["It hurts your back", "会伤到背"],
+          ],
+          ['"The blood can go down your throat and make you feel sick."', "血会流进喉咙，让你感到恶心。"],
+        ],
+        [
+          ["How long should you pinch your nose?", "应该捏住鼻子多久？"],
+          ["Ten minutes", "十分钟"],
+          [
+            ["Ten seconds", "十秒"],
+            ["Two hours", "两个小时"],
+          ],
+          ['"Keep pinching for ten minutes without stopping."', "不停地捏住十分钟。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-sneezing-in-spring",
+      title: ["Sneezing in Spring", "春天的喷嚏"],
+      body: `For many people, spring is a wonderful time. The weather gets warm, and flowers open. But for some people, spring brings red eyes, a runny nose and lots of sneezing. They have hay fever.
+
+Hay fever has nothing to do with hay, and it does not give you a fever. It is an allergy to pollen. Pollen is a fine yellow powder that comes from trees, grass and flowers. The wind carries it through the air. When people with hay fever breathe it in, their body thinks it is dangerous. It fights back, and that causes the sneezing, the itchy eyes and the blocked nose.
+
+Hay fever is very common. In some countries, about one person in four has it. It often starts in childhood.
+
+There is no cure, but you can feel better. Check the pollen level on a weather app. On high days, stay inside more and keep your windows closed. Wear sunglasses outside to protect your eyes. When you come home, wash your face and change your clothes, because pollen sticks to them. A doctor can also give you medicine to stop the sneezing.
+
+With a little care, you can still enjoy the spring.`,
+      glossed: [
+        "sneezing",
+        "runny",
+        "hay",
+        "fever",
+        "allergy",
+        "pollen",
+        "fine",
+        "powder",
+        "breathe",
+        "causes",
+        "itchy",
+        "blocked",
+        "childhood",
+        "cure",
+        "level",
+        "app",
+        "sunglasses",
+        "protect",
+        "sticks",
+      ],
+      questions: [
+        [
+          ["What is hay fever?", "花粉症是什么？"],
+          ["An allergy to pollen", "对花粉过敏"],
+          [
+            ["A fever from hot weather", "天热引起的发烧"],
+            ["An illness from eating hay", "吃干草得的病"],
+          ],
+          ['"It is an allergy to pollen."', "它是对花粉的过敏。"],
+        ],
+        [
+          ["How many people have hay fever in some countries?", "在一些国家，有多少人有花粉症？"],
+          ["About one person in four", "大约四个人中有一个"],
+          [
+            ["Almost everyone", "几乎每个人"],
+            ["One person in a hundred", "一百个人中有一个"],
+          ],
+          ['"In some countries, about one person in four has it."', "在一些国家，大约四个人中就有一个人有。"],
+        ],
+        [
+          ["Why should you change your clothes when you come home?", "为什么回家后要换衣服？"],
+          ["Pollen sticks to them", "花粉会粘在上面"],
+          [
+            ["They are wet", "衣服湿了"],
+            ["They are too warm", "衣服太热了"],
+          ],
+          [
+            '"When you come home, wash your face and change your clothes, because pollen sticks to them."',
+            "回家后要洗脸换衣服，因为花粉会粘在上面。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-slow-down-when-you-eat",
+      title: ["Slow Down When You Eat", "吃饭慢一点"],
+      body: `Do you finish your lunch in five minutes? Many people eat very fast, often while they look at a phone or a screen. But eating slowly is better for your body.
+
+When you eat, your stomach sends messages to your brain. These messages say, "I am getting full." But they are slow. It takes about twenty minutes for your brain to understand that you have had enough. If you eat very fast, you can eat too much before the message arrives. Later, you feel heavy and uncomfortable.
+
+Eating slowly also helps your stomach. When you chew your food well, it is easier for your body to break it down. Big pieces of food are harder work.
+
+There is another good reason. When you eat slowly, you enjoy your food more. You notice the taste, the smell and the colors.
+
+Here are some easy ideas. Put your spoon or chopsticks down between bites. Chew each bite many times. Turn off the TV and put your phone away. Talk with your family at the table. Drink some water during the meal.
+
+Try it at your next meal. Notice when you start to feel full, and stop there. You may be surprised how little food you really need.`,
+      glossed: [
+        "screen",
+        "stomach",
+        "brain",
+        "uncomfortable",
+        "chew",
+        "reason",
+        "notice",
+        "smell",
+        "chopsticks",
+        "bites",
+        "bite",
+        "surprised",
+      ],
+      questions: [
+        [
+          ["How long does the brain take to know you have had enough?", "大脑需要多久才知道你吃饱了？"],
+          ["About twenty minutes", "大约二十分钟"],
+          [
+            ["About two minutes", "大约两分钟"],
+            ["About two hours", "大约两个小时"],
+          ],
+          [
+            '"It takes about twenty minutes for your brain to understand that you have had enough."',
+            "大脑大约需要二十分钟才明白你已经吃够了。",
+          ],
+        ],
+        [
+          ["What can happen if you eat very fast?", "吃得很快会怎样？"],
+          ["You can eat too much", "你可能会吃太多"],
+          [
+            ["You will be hungry all day", "你会整天饿"],
+            ["Your food will get cold", "你的饭会变凉"],
+          ],
+          ['"If you eat very fast, you can eat too much before the message arrives."', "如果吃得很快，在消息到达之前你可能已经吃太多了。"],
+        ],
+        [
+          ["What should you do between bites?", "每吃一口之间应该做什么？"],
+          ["Put your spoon or chopsticks down", "把勺子或筷子放下"],
+          [
+            ["Look at your phone", "看手机"],
+            ["Stand up and walk", "站起来走走"],
+          ],
+          ['"Put your spoon or chopsticks down between bites."', "每吃一口之间把勺子或筷子放下。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-why-we-get-goosebumps",
+      title: ["Why We Get Goosebumps", "为什么会起鸡皮疙瘩"],
+      body: `Have you ever felt cold, and then seen small bumps all over your arms? These bumps are called goosebumps, because your skin looks like the skin of a goose with no feathers.
+
+Every hair on your body grows from a tiny hole in your skin. Next to each hair, there is a very small muscle. When you feel cold, these muscles get tight. They pull the hairs up so that they stand straight. The skin around each hair is pushed up into a little bump.
+
+Why does this happen? Scientists think it comes from long ago, when our animal relatives had thick hair. You can see the same thing in a cat or a dog today. When a cat is cold, its fur stands up. Air is caught between the hairs, and this keeps the animal warm. When a cat is scared, its fur stands up too. This makes it look bigger to an enemy.
+
+Humans have very little hair, so goosebumps do not keep us warm anymore. But our bodies still do it.
+
+You can also get goosebumps when you are very happy, sad or excited. Some people get them when they hear beautiful music, or when they watch an exciting film.`,
+      glossed: [
+        "goosebumps",
+        "bumps",
+        "bump",
+        "goose",
+        "feathers",
+        "muscle",
+        "muscles",
+        "tight",
+        "hairs",
+        "straight",
+        "scientists",
+        "relatives",
+        "fur",
+        "scared",
+        "enemy",
+        "humans",
+        "anymore",
+        "exciting",
+      ],
+      questions: [
+        [
+          ["What pulls the hairs up?", "是什么让汗毛竖起来？"],
+          ["Tiny muscles next to each hair", "每根汗毛旁边的小肌肉"],
+          [
+            ["The wind", "风"],
+            ["Cold water", "冷水"],
+          ],
+          ['"When you feel cold, these muscles get tight."', "你感到冷的时候，这些肌肉会收紧。"],
+        ],
+        [
+          ["How does standing fur help a cat in the cold?", "竖起的毛怎样帮猫御寒？"],
+          ["Air is caught between the hairs", "毛之间留住了空气"],
+          [
+            ["It makes the cat run faster", "让猫跑得更快"],
+            ["It makes the cat sleep", "让猫睡觉"],
+          ],
+          ['"Air is caught between the hairs, and this keeps the animal warm."', "毛之间留住了空气，让动物保暖。"],
+        ],
+        [
+          ["When else can people get goosebumps?", "人们在其他什么时候会起鸡皮疙瘩？"],
+          ["When they hear beautiful music", "听到美妙的音乐时"],
+          [
+            ["When they eat", "吃饭时"],
+            ["When they sleep", "睡觉时"],
+          ],
+          [
+            '"Some people get them when they hear beautiful music, or when they watch an exciting film."',
+            "有些人听到美妙的音乐或看激动人心的电影时会起鸡皮疙瘩。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
