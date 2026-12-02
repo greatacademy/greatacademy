@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 
-import { conversationsQuery } from "../../../components/Conversations.tsx";
+import { conversationsNote, conversationsQuery } from "../../../components/Conversations.tsx";
 import { Illustration } from "../../../components/Illustration.tsx";
 import { LoadError } from "../../../components/LoadError.tsx";
 import { Bar, Button, buttonClass, Card, ErrorNote, Spinner } from "../../../components/ui.tsx";
@@ -170,7 +170,8 @@ function Talk() {
               </Button>
               {!conv.available && (
                 <p className="text-sm text-muted">
-                  {list.data.unavailable === "daily-limit" ? m.conversationsDailyLimit : m.conversationNotOffered}
+                  {conversationsNote(m, list.data.unavailable) ||
+                    (list.data.speechMinutesLeft < conv.minutes ? m.speechTooShort : m.conversationNotOffered)}
                 </p>
               )}
             </>

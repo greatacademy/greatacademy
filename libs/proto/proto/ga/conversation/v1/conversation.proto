@@ -75,9 +75,13 @@ message ListConversationsRequest {
 message ListConversationsResponse {
   repeated Conversation conversations = 1;
   // unavailable says why no conversation can be had now, or is empty: "voice-off" when the voice service is not
-  // configured, "daily-limit" when the learner has had today's conversations.
+  // configured, "daily-limit" when the learner has had today's conversations, "speech-daily" or "speech-monthly" when
+  // the speaking time left of the last 24 hours or of the last 30 days covers none of them.
   string unavailable = 2;
   repeated Session recent = 3;
+  // speech_minutes_left is the speaking time the learner has left, in whole minutes: recordings and conversations
+  // share it, and a conversation is available only when it covers the conversation's minutes.
+  int32 speech_minutes_left = 4;
 }
 
 message StartConversationRequest {

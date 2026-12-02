@@ -213,6 +213,9 @@ export function SpeechFlow(props: {
         )}
       </If>
       <Recorder max={props.input.maxSeconds} disabled={busy} send={send} />
+      <If when={props.session.speechMinutesLeft !== undefined}>
+        <Muted>{m().speechMinutesLeft(props.session.speechMinutesLeft ?? 0)}</Muted>
+      </If>
       <If when={again()}>
         <Text style={{ color: colors().bad, fontSize: 15 }}>{again()}</Text>
       </If>

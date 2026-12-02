@@ -32,13 +32,17 @@ export function Conversations(props: { courseId: string; visible: () => boolean 
   const rpc = conversationsQuery(() => (props.visible() && props.courseId) || undefined);
   const note = () => {
     const u = rpc()?.unavailable;
-    return u === "voice-off" ? m().conversationsOff : u === "daily-limit" ? m().conversationsDailyLimit : "";
+    if (u === "voice-off") return m().conversationsOff;
+    if (u === "daily-limit") return m().conversationsDailyLimit;
+    if (u === "speech-daily") return m().speechDailyUsed;
+    return u === "speech-monthly" ? m().speechMonthlyUsed : "";
   };
+  const left = () => rpc()?.speechMinutesLeft ?? 0;
   return (
     <If when={(rpc()?.conversations.length ?? 0) > 0}>
       <View style={{ gap: 8 }}>
         <Text style={{ color: colors().ink, fontSize: 18, fontWeight: "600", marginTop: 4 }}>{m().conversations}</Text>
-        <Muted>{note() || m().conversationsHint}</Muted>
+        <Muted>{note() || `${m().conversationsHint} ${m().speechMinutesLeft(left())}`}</Muted>
         <Each of={rpc()?.conversations ?? []} key={(c) => c.id}>
           {(c) => (
             <Card>
@@ -46,7 +50,13 @@ export function Conversations(props: { courseId: string; visible: () => boolean 
                 <Illustration path={c().illustration} width={72} thumb />
                 <View style={{ flex: 1, gap: 2 }}>
                   <Text style={{ color: colors().ink, fontSize: 15, fontWeight: "500" }}>{tx(c().title)}</Text>
-                  <Muted>{c().available || note() ? m().aboutMinutes(c().minutes) : m().conversationNotOffered}</Muted>
+                  <Muted>
+                    {c().available || note()
+                      ? m().aboutMinutes(c().minutes)
+                      : left() < c().minutes
+                        ? m().speechTooShort
+                        : m().conversationNotOffered}
+                  </Muted>
                 </View>
                 <If when={c().available}>
                   <Quiet label={m().talk} onPress={() => nav.push({ name: "talk", courseId: props.courseId, conversationId: c().id })} />

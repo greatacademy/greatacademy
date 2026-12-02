@@ -83,6 +83,7 @@ export function SpeechFlow({
         onStart={() => setAgain(undefined)}
         onSend={(wav) => send.mutate(wav)}
       />
+      {session.speechMinutesLeft !== undefined && <p className="text-xs text-muted">{m.speechMinutesLeft(session.speechMinutesLeft)}</p>}
       {again && <p className="text-sm text-bad">{again}</p>}
       {send.isError && <ErrorNote message={errorText(send.error, locale, m.error)} />}
       <div className="border-t border-line pt-3">

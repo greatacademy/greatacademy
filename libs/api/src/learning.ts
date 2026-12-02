@@ -81,6 +81,7 @@ import {
   startRun,
 } from "./runner.ts";
 import { appendTo, learnerState, settleAnswer } from "./sessions.ts";
+import { speakingTime } from "./speaking-time.ts";
 import { hearRecording, SPEAKING_OFF_FOREVER, setSpeaking, speakingAvailable, speakingOff, speakingUntil, spokenTopics } from "./speech.ts";
 import { xpSummary } from "./summary.ts";
 
@@ -324,7 +325,16 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
   };
 
   /** view describes a session; an essay shows as submitted until it is judged, then its result carries the verdict. */
+  /** view describes a session for its learner; a question answered by speaking carries the speaking time left. */
   const view = async (db: Db, learnerId: string, row: SessionRow) => {
+    const session = await described(db, learnerId, row);
+    const step = session.step;
+    const kind = step?.case === "question" ? step.value.problem?.input?.kind : undefined;
+    const spoken = kind?.case === "speech" || (kind?.case === "writing" && !!kind.value.spoken);
+    return spoken ? { ...session, speechMinutesLeft: (await speakingTime(db, learnerId, deps.now())).minutes } : session;
+  };
+
+  const described = async (db: Db, learnerId: string, row: SessionRow) => {
     const c = await course(row.courseId);
     const { state: s } = await state(db, learnerId, c);
     const run = row.state as RunState;

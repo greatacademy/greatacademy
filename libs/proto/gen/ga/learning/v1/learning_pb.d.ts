@@ -1370,6 +1370,14 @@ export declare type Session = Message<"ga.learning.v1.Session"> & {
    * @generated from field: optional ga.learning.v1.Trail trail = 8;
    */
   trail?: Trail | undefined;
+
+  /**
+   * speech_minutes_left is the speaking time the learner has left, in whole minutes, when the question is answered by
+   * speaking; recordings and conversations share it.
+   *
+   * @generated from field: optional int32 speech_minutes_left = 9;
+   */
+  speechMinutesLeft?: number | undefined;
 };
 
 /**

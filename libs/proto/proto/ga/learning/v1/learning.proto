@@ -446,6 +446,9 @@ message Session {
   }
   // trail is what the session went through before its current question, for the steps bar and to look back at.
   optional Trail trail = 8;
+  // speech_minutes_left is the speaking time the learner has left, in whole minutes, when the question is answered by
+  // speaking; recordings and conversations share it.
+  optional int32 speech_minutes_left = 9;
 }
 
 // Trail is the part of a session behind its current question.

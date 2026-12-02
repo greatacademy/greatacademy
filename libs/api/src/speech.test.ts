@@ -12,6 +12,7 @@ import { learningService } from "./learning.ts";
 import { localGateway, Registry } from "./registry.ts";
 import { RETENTION, runRetention } from "./retention.ts";
 import { encryptSecret } from "./secrets.ts";
+import { DAILY_SPEECH_MINUTES, MONTHLY_SPEECH_MINUTES } from "./speaking-time.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
 
@@ -183,6 +184,58 @@ describe("speaking", () => {
     await addSpeech();
     expect(await topics()).toEqual(["basics", "say-sheep"]);
     expect(await learning.getProfile({ timeZone: "UTC" })).toMatchObject({ speaking: true, speakingAvailable: true });
+  });
+
+  it("refuses recordings once the speaking time of the day or of 30 days is used up, and shows what is left", async () => {
+    const providerId = await addSpeech();
+    const [me] = await db.select().from(schema.learner).where(eq(schema.learner.userId, "u1"));
+    const spoke = (minutes: number, at: number) =>
+      db.insert(schema.aiCall).values({
+        providerId,
+        model: "default",
+        use: "speech",
+        learnerId: me!.id,
+        inputTokens: minutes * 60,
+        outputTokens: 0,
+        cost: 0,
+        ok: true,
+        outcome: "right",
+        at: new Date(at),
+      });
+    const refused = async () => {
+      const session = await startSpeaking();
+      return learning.submitAnswer({ sessionId: session.id, index: 0, audio: second }).catch((e: unknown) => ConnectError.from(e));
+    };
+    // A call that failed records no outcome and costs the learner no time.
+    await db.insert(schema.aiCall).values({
+      providerId,
+      model: "default",
+      use: "speech",
+      learnerId: me!.id,
+      inputTokens: 1800,
+      outputTokens: 0,
+      cost: 0,
+      ok: false,
+      at: new Date(now),
+    });
+    await spoke(DAILY_SPEECH_MINUTES - 2, now - 3600_000);
+    const session = await startSpeaking();
+    expect(session.speechMinutesLeft).toBe(2);
+    await spoke(2, now - 60_000);
+    expect(await refused()).toMatchObject({
+      code: Code.ResourceExhausted,
+      rawMessage: "today's speaking time is used up; come back tomorrow",
+    });
+
+    // A day later the day's time is back, until the 30 days' is used up too.
+    now += 25 * 3600_000;
+    await spoke(MONTHLY_SPEECH_MINUTES - DAILY_SPEECH_MINUTES - 5, now - 10 * 24 * 3600_000);
+    expect((await startSpeaking()).speechMinutesLeft).toBe(5);
+    await spoke(5, now - 60_000);
+    expect(await refused()).toMatchObject({
+      code: Code.ResourceExhausted,
+      rawMessage: "this month's speaking time is used up; it comes back day by day",
+    });
   });
 
   it("hears a recording, checks what was heard, and records the call by its seconds", async () => {

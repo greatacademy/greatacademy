@@ -30,6 +30,7 @@ import { SPEECH_LANGUAGES } from "./admin.ts";
 import { type QualifiedRoute, speechRoute, startOfDay } from "./capabilities.ts";
 import type { CourseEntry } from "./registry.ts";
 import { decryptSecret } from "./secrets.ts";
+import { speakingTime } from "./speaking-time.ts";
 
 /** RECORDINGS_PER_MINUTE is how many recordings a learner may send in one minute, against scripts (*starting*). */
 export const RECORDINGS_PER_MINUTE = 12;
@@ -105,6 +106,13 @@ export async function hearRecording(
     throw refuse("too many recordings in a minute; wait a moment");
   if ((await callsSince(db, learnerId, "speech", new Date(now - DAY))) >= DAILY_RECORDINGS)
     throw refuse("today's recordings are used up; come back tomorrow");
+  const left = await speakingTime(db, learnerId, now);
+  if (left.seconds <= 0)
+    throw refuse(
+      left.limit === "daily"
+        ? "today's speaking time is used up; come back tomorrow"
+        : "this month's speaking time is used up; it comes back day by day",
+    );
   let seconds: number;
   try {
     seconds = readWav(audio, spec.maxSeconds).seconds;

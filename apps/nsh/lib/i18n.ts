@@ -193,6 +193,10 @@ const messages = {
     conversationsOff: "Conversations are not available yet.",
     conversationsDailyLimit: "That is all the conversations for today. Come back tomorrow.",
     conversationNotOffered: "Not available for your account yet.",
+    speechDailyUsed: "That is all the speaking time for today. Come back tomorrow; everything else goes on as usual.",
+    speechMonthlyUsed: "The speaking time of the last 30 days is used up. It comes back day by day; everything else goes on as usual.",
+    speechTooShort: "Not enough speaking time left for this conversation.",
+    speechMinutesLeft: (n: number) => `${n} min of speaking time left`,
     talk: "Talk",
     aboutMinutes: (n: number) => `About ${n} min`,
     minutes: (n: number) => `${n} min`,
@@ -767,6 +771,10 @@ const messages = {
     conversationsOff: "口语对话暂未开放。",
     conversationsDailyLimit: "今天的口语对话已经用完了，明天再来吧。",
     conversationNotOffered: "你的账户暂时不能使用。",
+    speechDailyUsed: "今天的口语时间用完了，明天再来吧；其他练习可以照常进行。",
+    speechMonthlyUsed: "近 30 天的口语时间用完了，会逐日恢复；其他练习可以照常进行。",
+    speechTooShort: "剩下的口语时间不够这次对话了。",
+    speechMinutesLeft: (n: number) => `口语时间还剩 ${n} 分钟`,
     talk: "开始对话",
     aboutMinutes: (n: number) => `约 ${n} 分钟`,
     minutes: (n: number) => `${n} 分钟`,
@@ -1214,5 +1222,7 @@ export function errorText(error: unknown): string {
   const raw = ConnectError.from(error).rawMessage;
   if (raw === "too many texts in a minute; wait a moment") return m().judgingRate;
   if (raw === "today's texts are used up; come back tomorrow") return m().judgingDaily;
+  if (raw === "today's speaking time is used up; come back tomorrow") return m().speechDailyUsed;
+  if (raw === "this month's speaking time is used up; it comes back day by day") return m().speechMonthlyUsed;
   return raw === "that date is not valid" ? m().invalidDate : m().error;
 }

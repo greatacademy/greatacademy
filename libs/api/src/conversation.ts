@@ -40,6 +40,7 @@ import { illustrationPath, text } from "./convert.ts";
 import type { JudgingDeps } from "./judging.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
 import { decryptSecret } from "./secrets.ts";
+import { speakingTime } from "./speaking-time.ts";
 
 /** TICKET_LIFETIME_SECS is how long a ticket for the voice service is valid. */
 export const TICKET_LIFETIME_SECS = 60;
@@ -173,8 +174,8 @@ function conversationRoute(db: Db, def: ConversationDef, learnerId: string, at: 
  * conversationService implements ConversationService. A learner may start a
  * conversation of a course they take when the voice service is configured, a
  * route for that conversation qualifies for them (so for a minor, only with the
- * conversation consent, which is not offered yet), and they have not reached
- * DAILY_CONVERSATIONS.
+ * conversation consent, which is not offered yet), they have not reached
+ * DAILY_CONVERSATIONS, and the speaking time they have left covers the conversation's minutes.
  */
 export function conversationService(deps: ConversationDeps): ServiceImpl<typeof ConversationService> {
   /** current resolves the learner and the course they take, refusing one who may not study it now. */
@@ -209,16 +210,23 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
     async listConversations(req, ctx) {
       const { db, learnerId, c } = await current(ctx, req.courseId);
       const now = deps.now();
+      const left = await speakingTime(db, learnerId, now);
+      const defs = offered(c);
+      const shortest = Math.min(...defs.map((d) => d.minutes));
       const unavailable = !deps.voice
         ? "voice-off"
         : (await conversationsSince(db, learnerId, new Date(now - DAY))) >= DAILY_CONVERSATIONS
           ? "daily-limit"
-          : "";
+          : defs.length > 0 && left.minutes < shortest
+            ? `speech-${left.limit}`
+            : "";
       const conversations = await Promise.all(
-        offered(c).map(async (def) => message(c, def, !unavailable && (await conversationRoute(db, def, learnerId, now)) !== undefined)),
+        defs.map(async (def) =>
+          message(c, def, !unavailable && left.minutes >= def.minutes && (await conversationRoute(db, def, learnerId, now)) !== undefined),
+        ),
       );
       const recent = await recentConversations(db, learnerId, c.id, 10);
-      return { conversations, unavailable, recent: recent.map(sessionMessage) };
+      return { conversations, unavailable, recent: recent.map(sessionMessage), speechMinutesLeft: left.minutes };
     },
 
     async startConversation(req, ctx) {
@@ -230,6 +238,10 @@ export function conversationService(deps: ConversationDeps): ServiceImpl<typeof 
       const now = deps.now();
       if ((await conversationsSince(db, learnerId, new Date(now - DAY))) >= DAILY_CONVERSATIONS)
         throw new ConnectError("conversations are not available: daily-limit", Code.ResourceExhausted);
+      // A conversation starts only when the speaking time left covers it, so that none is cut short.
+      const left = await speakingTime(db, learnerId, now);
+      if (left.minutes < def.minutes)
+        throw new ConnectError(`conversations are not available: speech-${left.limit}`, Code.ResourceExhausted);
       if (!(await conversationRoute(db, def, learnerId, now)))
         throw new ConnectError("conversations are not available: no-route", Code.FailedPrecondition);
       const row = await createConversation(db, {

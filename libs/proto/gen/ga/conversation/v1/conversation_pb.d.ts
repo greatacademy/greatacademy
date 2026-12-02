@@ -231,7 +231,8 @@ export declare type ListConversationsResponse = Message<"ga.conversation.v1.List
 
   /**
    * unavailable says why no conversation can be had now, or is empty: "voice-off" when the voice service is not
-   * configured, "daily-limit" when the learner has had today's conversations.
+   * configured, "daily-limit" when the learner has had today's conversations, "speech-daily" or "speech-monthly" when
+   * the speaking time left of the last 24 hours or of the last 30 days covers none of them.
    *
    * @generated from field: string unavailable = 2;
    */
@@ -241,6 +242,14 @@ export declare type ListConversationsResponse = Message<"ga.conversation.v1.List
    * @generated from field: repeated ga.conversation.v1.Session recent = 3;
    */
   recent: Session[];
+
+  /**
+   * speech_minutes_left is the speaking time the learner has left, in whole minutes: recordings and conversations
+   * share it, and a conversation is available only when it covers the conversation's minutes.
+   *
+   * @generated from field: int32 speech_minutes_left = 4;
+   */
+  speechMinutesLeft: number;
 };
 
 /**

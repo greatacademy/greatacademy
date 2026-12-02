@@ -19,4 +19,5 @@ export * from "./registry.ts";
 export * from "./retention.ts";
 export * from "./runner.ts";
 export * from "./secrets.ts";
+export * from "./speaking-time.ts";
 export * from "./summary.ts";

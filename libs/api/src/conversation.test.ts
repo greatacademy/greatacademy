@@ -26,6 +26,7 @@ import { judgeEndedConversation } from "./conversation-judging.ts";
 import { learningService } from "./learning.ts";
 import { localGateway, Registry } from "./registry.ts";
 import { encryptSecret } from "./secrets.ts";
+import { DAILY_SPEECH_MINUTES, MONTHLY_SPEECH_MINUTES } from "./speaking-time.ts";
 
 const SECRET = "test-secret-for-keys-0123456789";
 const CREDENTIAL = "voice-credential";
@@ -442,6 +443,47 @@ describe("conversations", () => {
     const base = { session: started.sessionId, learner: crypto.randomUUID(), course: COURSE, lines: [] };
     expect((await voice("turn", "POST", base, "wrong")).status).toBe(401);
     expect((await voice("turn", "POST", base)).status).toBe(404);
+  });
+
+  it("starts a conversation only when the speaking time left covers it, an open one counting the time so far", async () => {
+    await addRoute();
+    const first = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" });
+    const learner = JSON.parse(Buffer.from(first.ticket.split(".")[0]!, "base64url").toString()).learner as string;
+    expect((await client.listConversations({ courseId: COURSE })).speechMinutesLeft).toBe(DAILY_SPEECH_MINUTES);
+    // Still open ten minutes on, the conversation counts those ten minutes.
+    now += 10 * 60_000;
+    expect((await client.listConversations({ courseId: COURSE })).speechMinutesLeft).toBe(DAILY_SPEECH_MINUTES - 10);
+    await endConversation(db, first.sessionId, {
+      reason: "learner_ended",
+      durationSecs: (DAILY_SPEECH_MINUTES - 2) * 60,
+      learnerLines: 1,
+      lines: null,
+      at: new Date(now),
+    });
+    const list = await client.listConversations({ courseId: COURSE });
+    expect(list).toMatchObject({ unavailable: "speech-daily", speechMinutesLeft: 2 });
+    expect(list.conversations[0]?.available).toBe(false);
+    const e = await client.startConversation({ courseId: COURSE, conversationId: "at-the-desk" }).catch((x: unknown) => x);
+    expect(ConnectError.from(e)).toMatchObject({
+      code: Code.ResourceExhausted,
+      rawMessage: "conversations are not available: speech-daily",
+    });
+
+    // A day later the day's time is back, until the 30 days' is used up too.
+    now += 25 * 3600_000;
+    expect((await client.listConversations({ courseId: COURSE })).unavailable).toBe("");
+    const left = MONTHLY_SPEECH_MINUTES - (DAILY_SPEECH_MINUTES - 2) - 2;
+    await db.insert(schema.conversationSession).values({
+      learnerId: learner,
+      subjectId: "talk",
+      courseId: COURSE,
+      conversationId: "at-the-desk",
+      status: "ended",
+      durationSecs: left * 60,
+      startedAt: new Date(now - 5 * 24 * 3600_000),
+      endedAt: new Date(now - 5 * 24 * 3600_000),
+    });
+    expect(await client.listConversations({ courseId: COURSE })).toMatchObject({ unavailable: "speech-monthly", speechMinutesLeft: 2 });
   });
 
   it("closes a conversation at MAX_TURNS and limits starts per day", async () => {

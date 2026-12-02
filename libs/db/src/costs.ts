@@ -2,7 +2,7 @@ import { and, asc, count, desc, eq, gte, isNotNull, lt, sql, sum } from "drizzle
 
 import type { Db } from "./db.ts";
 import { user } from "./schema/auth.ts";
-import { judgment, learner } from "./schema/learning.ts";
+import { conversationSession, judgment, learner } from "./schema/learning.ts";
 import { type AiUse, adminLog, aiCall, aiPrice } from "./schema/privacy.ts";
 
 /** PriceRow is what a vendor charges for a model. */
@@ -85,6 +85,24 @@ export async function callsSince(db: Db, learnerId: string, use: AiUse, since: D
     .from(aiCall)
     .where(and(eq(aiCall.learnerId, learnerId), eq(aiCall.use, use), gte(aiCall.at, since)));
   return row?.n ?? 0;
+}
+
+/**
+ * speechSecondsSince sums the seconds a learner spoke since a time: the recordings heard, by the seconds their calls
+ * record, and the conversations started, by their duration. A conversation not yet ended counts the time since it
+ * started, at most openCapSecs. Failed recordings, which record no outcome, are not counted.
+ */
+export async function speechSecondsSince(db: Db, learnerId: string, since: Date, now: Date, openCapSecs: number): Promise<number> {
+  const [recorded] = await db
+    .select({ n: sum(aiCall.inputTokens) })
+    .from(aiCall)
+    .where(and(eq(aiCall.learnerId, learnerId), eq(aiCall.use, "speech"), isNotNull(aiCall.outcome), gte(aiCall.at, since)));
+  const open = sql<number>`least(greatest(extract(epoch from (${now.toISOString()}::timestamptz - ${conversationSession.startedAt})), 0), ${openCapSecs})`;
+  const [talked] = await db
+    .select({ n: sql<string | null>`sum(coalesce(${conversationSession.durationSecs}, ${open}))` })
+    .from(conversationSession)
+    .where(and(eq(conversationSession.learnerId, learnerId), gte(conversationSession.startedAt, since)));
+  return Number(recorded?.n ?? 0) + Number(talked?.n ?? 0);
 }
 
 /** LearnerSpend is what one learner's calls cost since a time. */
