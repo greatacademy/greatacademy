@@ -9,8 +9,10 @@
 // read right and with one sound changed through SSML phonemes by each of several voices, each labeled by how it was
 // made, of which it keeps those sound-check.ts confirms, and the checks in sound-checks.json; with --language zh-CN
 // too, the words of sounds-zh.ts, read in SAPI pinyin by Mandarin voices and by multilingual voices of other languages.
+// With --sentences it makes the same set from the sentences of sentences-zh.ts, read by the four Mandarin voices with
+// only their word read through phonemes, and writes sentences.jsonl.
 //
-//   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN | --talks <gold set>… [--per <n>]]
+//   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --sentences | --language zh-CN | --talks <gold set>… [--per <n>]]
 //
 // The key and region come from AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in .env.local at the repository's root; the
 // key is never printed.
@@ -25,6 +27,7 @@ import { errorSentences } from "./errors.ts";
 import { zhErrorSentences } from "./errors-zh.ts";
 import { parseGoldSet } from "./gold.ts";
 import { phonemeHearer } from "./phonemes.ts";
+import { sentenceChanges } from "./sentences-zh.ts";
 import { checkSounds, pinyinHeardAsChanged, type SoundTake, samplesOf } from "./sound-check.ts";
 import { SOUND_CHANGES } from "./sounds.ts";
 import { ZH_SOUND_CHANGES } from "./sounds-zh.ts";
@@ -97,6 +100,7 @@ const { values } = parseArgs({
   options: {
     out: { type: "string" },
     sounds: { type: "boolean" },
+    sentences: { type: "boolean" },
     language: { type: "string" },
     talks: { type: "string", multiple: true },
     per: { type: "string" },
@@ -246,6 +250,39 @@ if (values.sounds) {
   writeFileSync(join(values.out, "sound-checks.json"), `${JSON.stringify(checks, null, 1)}\n`);
   const kept = lines.filter((_, i) => checks[i]!.kept);
   writeFileSync(join(values.out, "sounds.jsonl"), `${kept.join("\n")}\n`);
+  const changed = takes.filter((t, i) => !t.label && checks[i]!.kept).length;
+  console.log(`${kept.length} of ${lines.length} clips kept in ${values.out}: ${kept.length - changed} read right, ${changed} changed`);
+  process.exit(0);
+}
+
+if (values.sentences) {
+  // Each sentence read right and with its word changed by each Mandarin voice, only the word through phonemes, so that
+  // the two clips of a voice differ in that word alone.
+  const takes: SoundTake[] = [];
+  const counts = new Map<string, number>();
+  for (const { change, word } of sentenceChanges()) {
+    const name = word.right.replace(/ /g, "");
+    const k = counts.get(name) ?? 0;
+    counts.set(name, k + 1);
+    for (const [v, [lang, voice]] of ZH_SOUND_VOICES.slice(0, 4).entries()) {
+      for (const [sapi, label] of [
+        [word.right, true],
+        [word.changed, false],
+      ] as const) {
+        const at = change.word.indexOf(word.word);
+        const inner = `${xml(change.word.slice(0, at))}<phoneme alphabet="sapi" ph="${xml(sapi)}">${xml(word.word)}</phoneme>${xml(change.word.slice(at + word.word.length))}`;
+        const id = `sentence-zh-${name}-${k}-${label ? "right" : "changed"}-v${v}`;
+        const file = await speak(id, lang, voice, inner);
+        const samples = samplesOf(readFileSync(join(values.out, file)));
+        takes.push({ id, change, label, twin: `sentence-zh-${name}-${k}-right-v${v}`, samples });
+        lines.push(JSON.stringify({ id, audio: file, said: change.word, reference: change.word, label, source: "synthetic" }));
+      }
+    }
+  }
+  const checks = await checkSounds(takes, transcribe, pinyinHeardAsChanged);
+  writeFileSync(join(values.out, "sentence-checks.json"), `${JSON.stringify(checks, null, 1)}\n`);
+  const kept = lines.filter((_, i) => checks[i]!.kept);
+  writeFileSync(join(values.out, "sentences.jsonl"), `${kept.join("\n")}\n`);
   const changed = takes.filter((t, i) => !t.label && checks[i]!.kept).length;
   console.log(`${kept.length} of ${lines.length} clips kept in ${values.out}: ${kept.length - changed} read right, ${changed} changed`);
   process.exit(0);
