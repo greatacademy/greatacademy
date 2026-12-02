@@ -238,12 +238,14 @@ function RecentSteps({ courseId, subject, learnerId = "" }: { courseId: string; 
           return (
             <li key={s.id} className="relative pl-12">
               <PathNode state="done" passed={s.passed} first={i === 0} last={i === recent.length - 1} />
-              {learnerId ? (
+              {learnerId && task?.case !== "diagnostic" ? (
                 <div className="flex items-center gap-3 px-3 py-2 text-sm text-muted">{row}</div>
               ) : (
+                // A guardian opens only a diagnostic, which says where the learner was placed.
                 <Link
                   to="/session/$sessionId"
                   params={{ sessionId: s.id }}
+                  search={learnerId ? { learner: learnerId } : {}}
                   className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-muted transition hover:bg-surface hover:text-ink hover:shadow-card"
                 >
                   {row}
