@@ -6,12 +6,15 @@ import type { CourseEntry } from "./registry.ts";
 import {
   answerRun,
   finishQuiz,
+  freshen,
   type Given,
   openQuizQuestion,
+  problemKey,
   questionIndex,
   quizRun,
   RESUME_AFTER_MS,
   type RunState,
+  recentKeys,
   resumeRun,
   startRun,
 } from "./runner.ts";
@@ -48,6 +51,52 @@ describe("the seeds of a run", () => {
       }
     }
     expect(kp).toBe(1);
+  });
+});
+
+describe("a new run on a topic", () => {
+  // A bank of five items that consecutive seeds walk through, as rng.cycle does.
+  const BANK = 5;
+  const problemAt = (seed: number) => ({ prompt: { en: `item ${seed % BANK}` }, canonical: "1" });
+  const banked = {
+    ...course,
+    source: {
+      judge: async (ref: { seed: number }) => ({ problem: problemAt(ref.seed), verdict: { correct: true } }),
+      problems: async (refs: readonly { seed: number }[]) => refs.map((r) => problemAt(r.seed)),
+    },
+  } as unknown as CourseEntry;
+  const review = { kind: "review", topic: "t", covers: [] } as never;
+  const item = (run: RunState) => (run.current?.seed ?? 0) % BANK;
+
+  it("does not ask again what the latest runs on the topic asked", async () => {
+    const rng = createRng(3);
+    const first = startRun(banked, review, state, 0, rng);
+    const earlier: RunState = {
+      ...first,
+      asked: [0, 1, 2].map((i) => ({ ...first.current!, seed: 10 + i, response: "", correct: true, skipped: false, elapsedMs: 0 })),
+    };
+    const avoid = await recentKeys(banked, "t", [earlier]);
+    expect(avoid).toEqual([10, 11, 12].map((seed) => problemKey(problemAt(seed) as never)));
+
+    const started = startRun(banked, review, state, 0, rng);
+    let run = await freshen(banked, { ...started, current: { ...started.current!, seed: 20 }, avoid });
+    const items = [item(run)];
+    for (let i = 0; i < 2; i++) {
+      run = (await answerRun(banked, run, state, "", false, 0, rng)).run;
+      if (run.current) items.push(item(run));
+    }
+    // Items 0, 1 and 2 were asked last time; the review asks 3 and 4, then the bank has nothing new and wraps.
+    expect(items.slice(0, 2)).toEqual([3, 4]);
+  });
+
+  it("keeps a lesson's worked example just before its first question", async () => {
+    const started = startRun(banked, lesson, state, 0, createRng(4));
+    if (started.kind !== "lesson") throw new Error("not a lesson");
+    const at = { ...started, example: 19, current: { ...started.current!, seed: 20 }, avoid: [problemKey(problemAt(20) as never)] };
+    const run = await freshen(banked, at);
+    if (run.kind !== "lesson") throw new Error("not a lesson");
+    expect(run.current?.seed).toBe(21);
+    expect(run.example).toBe(20);
   });
 });
 

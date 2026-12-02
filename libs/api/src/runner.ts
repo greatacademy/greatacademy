@@ -1,4 +1,4 @@
-import type { Judged, Problem, ProblemRef, Rng, Verdict } from "@ga/content";
+import { hashSeed, type Judged, type Problem, type ProblemRef, type Rng, type Verdict } from "@ga/content";
 import {
   answerDiagnostic,
   answerLesson,
@@ -110,6 +110,8 @@ interface RunBase {
   readonly partial?: readonly PartAnswer[];
   /** referenced marks that the reference was looked at for the current question. */
   readonly referenced?: boolean;
+  /** avoid are the keys (problemKey) of the problems asked in the learner's latest runs on the topic, not to be asked again. */
+  readonly avoid?: readonly number[];
 }
 
 /**
@@ -157,6 +159,47 @@ export type RunState =
  */
 export function newSeed(rng: Rng): number {
   return rng.int(0, 0x7fffffff);
+}
+
+/** RECENT_RUNS is how many of a learner's latest lessons and reviews of a topic a new one avoids repeating the problems of. */
+export const RECENT_RUNS = 3;
+
+/** FRESH_TRIES is how many seeds from a question's own are tried for a problem not asked recently. */
+const FRESH_TRIES = 24;
+
+/** problemKey tells problems apart by what the learner is shown and the answer expected. */
+export function problemKey(p: Problem): number {
+  return hashSeed(JSON.stringify([p.prompt, p.canonical]));
+}
+
+/** recentKeys are the keys of the problems of topic asked in the given runs, the learner's latest on it. */
+export async function recentKeys(c: CourseEntry, topic: string, runs: readonly RunState[]): Promise<number[]> {
+  const refs = runs.flatMap((r) =>
+    (r.asked ?? [])
+      .filter((a) => a.topic === topic)
+      .map((a): ProblemRef => ({ topic, kp: a.kp, seed: a.seed, ...(a.difficulty && { difficulty: a.difficulty }) })),
+  );
+  if (refs.length === 0) return [];
+  return [...new Set((await c.source.problems(refs)).map(problemKey))];
+}
+
+/**
+ * freshen moves the current question of a lesson or review onto the first seed from its own whose problem the
+ * learner's latest runs on the topic did not ask (avoid). A bank of items that a generator cycles through is walked in
+ * order, so consecutive questions still differ; a lesson's worked example keeps the seed before its first question.
+ * Without such a seed in FRESH_TRIES, the question stays as it was.
+ */
+export async function freshen(c: CourseEntry, run: RunState): Promise<RunState> {
+  const current = run.current;
+  if ((run.kind !== "lesson" && run.kind !== "review") || !current || current.part !== undefined || !run.avoid?.length) return run;
+  const avoid = new Set(run.avoid);
+  const refs = Array.from({ length: FRESH_TRIES }, (_, i): ProblemRef => ({ ...current, seed: current.seed + i }));
+  const problems = await c.source.problems(refs);
+  const i = problems.findIndex((p) => !avoid.has(problemKey(p)));
+  if (i <= 0) return run;
+  const moved = { ...current, seed: current.seed + i };
+  if (run.kind === "lesson" && run.example === current.seed - 1) return { ...run, example: moved.seed - 1, current: moved };
+  return { ...run, current: moved };
 }
 
 function kpCount(c: CourseEntry, topic: string): number {
@@ -264,7 +307,12 @@ export async function answerRun(
     delete next.partial;
     delete next.referenced;
   }
-  return { ...answered, run: next as unknown as RunState };
+  const after = next as unknown as RunState;
+  // A new question is drawn afresh: not one the learner's latest runs on the topic asked.
+  const a = after.current;
+  const b = run.current;
+  const fresh = a && (a.kp !== b?.kp || a.seed !== b?.seed || a.part !== b?.part);
+  return { ...answered, run: fresh ? await freshen(c, after) : after };
 }
 
 async function advance(

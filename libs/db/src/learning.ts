@@ -281,6 +281,24 @@ export async function completedSessions(db: Db, learnerId: string, courseId: str
     .limit(limit);
 }
 
+/** topicSessions returns a learner's finished lessons and reviews of a topic in a subject, newest first. */
+export async function topicSessions(db: Db, learnerId: string, subjectId: string, topicId: string, limit: number): Promise<SessionRow[]> {
+  return db
+    .select()
+    .from(taskSession)
+    .where(
+      and(
+        eq(taskSession.learnerId, learnerId),
+        eq(taskSession.subjectId, subjectId),
+        eq(taskSession.topicId, topicId),
+        inArray(taskSession.kind, ["lesson", "review"]),
+        eq(taskSession.status, "completed"),
+      ),
+    )
+    .orderBy(desc(taskSession.completedAt))
+    .limit(limit);
+}
+
 /** submittedSessions returns up to limit submitted sessions of every learner, the longest waiting first. */
 export async function submittedSessions(db: Db, limit: number): Promise<SessionRow[]> {
   return db.select().from(taskSession).where(eq(taskSession.status, "submitted")).orderBy(asc(taskSession.updatedAt)).limit(limit);

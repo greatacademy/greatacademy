@@ -29,6 +29,7 @@ import {
   speakingOffUntil,
   subjectCourses,
   subjectSettings,
+  topicSessions,
   updateSession,
   updateSubjectSettings,
 } from "@ga/db";
@@ -70,12 +71,15 @@ import {
   answerRun,
   canSkip,
   finishQuiz,
+  freshen,
   type Given,
   openQuizQuestion,
   questionIndex,
   quizRun,
   quizTimeUp,
+  RECENT_RUNS,
   type RunState,
+  recentKeys,
   resumeRun,
   runTask,
   startRun,
@@ -709,7 +713,17 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         const { state: s } = await state(tx, learnerId, c, true);
         const task = offered(c, s, now, waiting, await draftTopics(tx, learnerId, c.id)).find((t) => sameTask(req.task, t));
         if (!task) throw new ConnectError("that task is not offered now", Code.FailedPrecondition);
-        const run = startRun(c, task, s, now, rng());
+        const started = startRun(c, task, s, now, rng());
+        // A lesson or review does not ask again what the learner's latest ones on the topic asked.
+        const recent =
+          task.kind === "lesson" || task.kind === "review"
+            ? await recentKeys(
+                c,
+                task.topic,
+                (await topicSessions(tx, learnerId, c.subject.def.id, task.topic, RECENT_RUNS)).map((r) => r.state as RunState),
+              )
+            : [];
+        const run = recent.length > 0 ? await freshen(c, { ...started, avoid: recent }) : started;
         return createSession(tx, {
           learnerId,
           subjectId: c.subject.def.id,
