@@ -2843,5 +2843,199 @@ The festival does not stop there. People go to parties in halls all over town, a
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-lion-dance",
+      title: ["The Lion Dance", "舞狮"],
+      body: `At the Spring Festival, at the opening of a new shop or at a big wedding, you may hear loud drums. Then a lion appears, jumping and shaking its big head. It is the lion dance!
+
+The lion is not a real lion, of course. Two dancers are inside a colorful lion costume. One dancer holds the big head and makes the eyes and mouth move. The other dancer is the back and the tail. They must work together perfectly, so they practice for many months.
+
+The music is very important. A drum, a gong and cymbals play together. The lion moves with the music: when the drum is fast, the lion jumps and runs; when it is slow, the lion looks around, sleeps or scratches itself.
+
+People believe the lion brings good luck and frightens away bad luck. Before a new lion dances for the first time, someone paints dots on its eyes to "wake it up".
+
+One favorite part of the dance is called "picking the green". Green leaves and a red envelope with money are hung high above the door. The lion climbs up on the shoulders of a dancer, or on tall poles, and takes them with its mouth. Then it "eats" the leaves and throws them out to the crowd.`,
+      names: ["Spring", "Festival"],
+      glossed: [
+        "lion",
+        "dancers",
+        "dancer",
+        "wedding",
+        "drums",
+        "appears",
+        "colorful",
+        "costume",
+        "perfectly",
+        "gong",
+        "cymbals",
+        "scratches",
+        "luck",
+        "frightens",
+        "dots",
+        "envelope",
+        "hung",
+        "shoulders",
+        "poles",
+        "crowd",
+      ],
+      questions: [
+        [
+          ["How many dancers are inside one lion?", "一只狮子里面有几个舞者？"],
+          ["Two", "两个"],
+          [
+            ["One", "一个"],
+            ["Four", "四个"],
+          ],
+          ['"Two dancers are inside a colorful lion costume."', "两名舞者在一套色彩鲜艳的狮子服里。"],
+        ],
+        [
+          ["What does the lion do when the drum is fast?", "鼓点快时狮子做什么？"],
+          ["It jumps and runs", "跳跃奔跑"],
+          [
+            ["It sleeps", "睡觉"],
+            ["It looks around", "四处张望"],
+          ],
+          ['"When the drum is fast, the lion jumps and runs."', "鼓点快时，狮子跳跃奔跑。"],
+        ],
+        [
+          ['What is hung above the door in "picking the green"?', '"采青"时门上挂着什么？'],
+          ["Green leaves and a red envelope with money", "绿叶和装着钱的红包"],
+          [
+            ["A big drum", "一面大鼓"],
+            ["A lantern", "一盏灯笼"],
+          ],
+          ['"Green leaves and a red envelope with money are hung high above the door."', "绿叶和装着钱的红包高高挂在门上。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-fourteenth-of-july",
+      title: ["The Fourteenth of July", "七月十四日"],
+      body: `In France, the fourteenth of July is a big day. People in other countries often call it Bastille Day. Nobody works, and the whole country has a party.
+
+The day remembers an important event in French history. On the fourteenth of July, 1789, angry people in Paris attacked the Bastille. It was an old prison in the city. For many people, it showed the power of the king. The attack was the start of the French Revolution. A few years later, France had no king.
+
+Today, the celebrations start in the morning with a big parade in Paris. Soldiers march down the Champs-Élysées, the most famous street in the city. Planes fly over and leave lines of blue, white and red smoke in the sky. These are the colors of the French flag.
+
+In towns and villages all over France, there are parties, music and dancing in the streets. Some fire stations even hold dances. Families have picnics and big meals.
+
+When it gets dark, there are fireworks everywhere. The biggest show is at the Eiffel Tower in Paris. Hundreds of thousands of people come to watch the tower light up the sky.`,
+      names: ["France", "Bastille", "Day", "French", "Paris", "Revolution", "Champs-Élysées", "Eiffel", "Tower"],
+      glossed: [
+        "event",
+        "attacked",
+        "prison",
+        "attack",
+        "celebrations",
+        "parade",
+        "soldiers",
+        "march",
+        "smoke",
+        "flag",
+        "picnics",
+        "fireworks",
+      ],
+      questions: [
+        [
+          ["What did people attack in 1789?", "1789年人们攻打了什么？"],
+          ["The Bastille, an old prison", "巴士底狱，一座旧监狱"],
+          [
+            ["The Eiffel Tower", "埃菲尔铁塔"],
+            ["A big ship", "一艘大船"],
+          ],
+          [
+            '"On the fourteenth of July, 1789, angry people in Paris attacked the Bastille."',
+            "1789年7月14日，巴黎愤怒的民众攻打了巴士底狱。",
+          ],
+        ],
+        [
+          ["What colors do the planes leave in the sky?", "飞机在天空留下什么颜色？"],
+          ["Blue, white and red", "蓝、白、红"],
+          [
+            ["Green and yellow", "绿和黄"],
+            ["Black and gold", "黑和金"],
+          ],
+          ['"Planes fly over and leave lines of blue, white and red smoke in the sky."', "飞机飞过，在天空留下蓝、白、红三色烟带。"],
+        ],
+        [
+          ["Where is the biggest fireworks show?", "最大的烟花表演在哪里？"],
+          ["At the Eiffel Tower", "在埃菲尔铁塔"],
+          [
+            ["At the Bastille", "在巴士底狱"],
+            ["At a fire station", "在消防站"],
+          ],
+          ['"The biggest show is at the Eiffel Tower in Paris."', "最大的表演在巴黎的埃菲尔铁塔。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-tet-in-vietnam",
+      title: ["Tet in Vietnam", "越南的春节"],
+      body: `The biggest festival in Vietnam is Tet, the Lunar New Year. It is at the same time as the Spring Festival in China. Like Chinese people, Vietnamese people travel home to be with their families.
+
+Before Tet, families clean and decorate their homes. In the north, people buy branches of pink peach blossom. In the south, they choose yellow apricot blossom. Many homes also have a small kumquat tree with bright orange fruit. These mean luck and a good year.
+
+The most important food is banh chung. It is a square cake of sticky rice, with green beans and pork inside. It is wrapped in green leaves and boiled for about ten hours. Families often stay up all night together to watch the pot.
+
+Vietnamese people believe that the first visitor of the new year brings luck for the whole year. So families choose this person carefully. It should be someone kind and happy.
+
+Children get lucky money in small red envelopes. They say good wishes to the older people in the family first.
+
+Tet is also a time to remember the dead. Families put food and flowers in front of photos of their grandparents and ancestors, and they burn incense.`,
+      names: ["Vietnam", "Tet", "Lunar", "New", "Year", "Spring", "Festival", "China", "Chinese", "Vietnamese", "banh", "chung"],
+      glossed: [
+        "decorate",
+        "branches",
+        "pink",
+        "peach",
+        "blossom",
+        "apricot",
+        "kumquat",
+        "orange",
+        "sticky",
+        "beans",
+        "pork",
+        "wrapped",
+        "boiled",
+        "visitor",
+        "envelopes",
+        "wishes",
+        "ancestors",
+        "burn",
+        "incense",
+      ],
+      questions: [
+        [
+          ["What flowers do people in the north buy?", "北方人买什么花？"],
+          ["Pink peach blossom", "粉色桃花"],
+          [
+            ["Yellow apricot blossom", "黄色杏花"],
+            ["White roses", "白玫瑰"],
+          ],
+          ['"In the north, people buy branches of pink peach blossom."', "在北方，人们买粉色的桃花枝。"],
+        ],
+        [
+          ["How long is banh chung boiled?", "粽子形的方糕要煮多久？"],
+          ["About ten hours", "大约十个小时"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About one hour", "大约一个小时"],
+          ],
+          ['"It is wrapped in green leaves and boiled for about ten hours."', "它用绿叶包着，煮大约十个小时。"],
+        ],
+        [
+          ["Why do families choose the first visitor carefully?", "家人为什么仔细挑选第一位客人？"],
+          ["The first visitor brings luck for the year", "第一位客人带来一年的运气"],
+          [
+            ["The first visitor brings food", "第一位客人带来食物"],
+            ["The first visitor cleans the house", "第一位客人打扫房子"],
+          ],
+          [
+            '"Vietnamese people believe that the first visitor of the new year brings luck for the whole year."',
+            "越南人相信新年的第一位客人会带来一整年的运气。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

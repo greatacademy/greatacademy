@@ -2960,5 +2960,202 @@ Vitamin C is in many fruits and vegetables: oranges, kiwis, strawberries, pepper
         ],
       ],
     }),
+    passage({
+      id: "a2-health-trying-yoga",
+      title: ["Trying Yoga", "尝试瑜伽"],
+      body: `My aunt does yoga every morning. Last month, she invited me to try a class with her. I thought it would be easy. I was wrong!
+
+Yoga comes from India, and people there have practiced it for thousands of years. In yoga, you hold your body in different positions, called poses, and you breathe slowly and deeply. Many poses have the names of animals or things in nature.
+
+The class was in a quiet room with soft music. Everyone had a mat. The teacher said, "Listen to your body. Do not push too hard." First, we did the tree pose. You stand on one leg and put the other foot on the inside of your leg. Then you put your hands together above your head. I wobbled and nearly fell over! The teacher said, "Look at one spot on the wall. It helps." She was right.
+
+Then we did the cat pose. You are on your hands and knees, and you make your back round like an angry cat, and then flat again. It felt good for my back.
+
+At the end, we lay down with our eyes closed and just breathed for five minutes. I felt calm and relaxed.
+
+Doctors say yoga can help your balance, make your body less stiff and help you feel calm.`,
+      names: ["India"],
+      glossed: [
+        "yoga",
+        "positions",
+        "poses",
+        "pose",
+        "breathe",
+        "deeply",
+        "mat",
+        "wobbled",
+        "nearly",
+        "spot",
+        "knees",
+        "breathed",
+        "calm",
+        "relaxed",
+        "balance",
+        "stiff",
+      ],
+      questions: [
+        [
+          ["Where does yoga come from?", "瑜伽来自哪里？"],
+          ["India", "印度"],
+          [
+            ["China", "中国"],
+            ["Japan", "日本"],
+          ],
+          ['"Yoga comes from India, and people there have practiced it for thousands of years."', "瑜伽来自印度，那里的人练了几千年。"],
+        ],
+        [
+          ["What helped the writer stand on one leg?", "什么帮助作者单腿站立？"],
+          ["Looking at one spot on the wall", "盯着墙上的一个点"],
+          [
+            ["Holding the teacher's hand", "拉着老师的手"],
+            ["Closing the eyes", "闭上眼睛"],
+          ],
+          ['"Look at one spot on the wall. It helps."', "看着墙上的一个点，这有帮助。"],
+        ],
+        [
+          ["What did they do at the end of the class?", "课程结束时他们做了什么？"],
+          ["Lay down and breathed for five minutes", "仰面躺下呼吸了五分钟"],
+          [
+            ["Ran around the room", "绕着房间跑"],
+            ["Did the tree pose again", "又做了一次树式"],
+          ],
+          [
+            '"At the end, we lay down with our eyes closed and just breathed for five minutes."',
+            "最后，我们闭眼仰面躺下，只是呼吸了五分钟。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-how-fast-hair-and-nails-grow",
+      title: ["How Fast Hair and Nails Grow", "头发和指甲长得多快"],
+      body: `Your hair and your nails never stop growing. You cut them, and they come back. But how fast do they grow?
+
+The hair on your head grows about one centimeter a month. That is about twelve centimeters a year. Each hair grows for a few years. Then it stops, rests and falls out, and a new hair starts to grow in the same place. That is why we lose about fifty to one hundred hairs every day. It is completely normal.
+
+Your fingernails grow about three millimeters a month. Your toenails are much slower. They grow about one millimeter a month. Nails on your writing hand often grow a little faster. And nails grow faster in summer than in winter.
+
+Hair and nails are made of the same material, called keratin. The part that you can see is not alive. That is why it does not hurt when you cut it. But the root, under the skin, is alive.
+
+Your hair and nails can tell a doctor about your health. Very weak nails or a lot of hair loss can be a sign that the body needs better food or more rest.
+
+So keep them healthy. Eat well, sleep well and cut your nails straight across.`,
+      glossed: [
+        "nails",
+        "centimeter",
+        "centimeters",
+        "rests",
+        "hairs",
+        "completely",
+        "normal",
+        "fingernails",
+        "millimeters",
+        "toenails",
+        "millimeter",
+        "material",
+        "keratin",
+        "root",
+        "weak",
+        "loss",
+        "sign",
+        "straight",
+      ],
+      questions: [
+        [
+          ["How fast does the hair on your head grow?", "头发长得多快？"],
+          ["About one centimeter a month", "每月大约一厘米"],
+          [
+            ["About one centimeter a day", "每天大约一厘米"],
+            ["About one centimeter a year", "每年大约一厘米"],
+          ],
+          ['"The hair on your head grows about one centimeter a month."', "头发每月大约长一厘米。"],
+        ],
+        [
+          ["Why does it not hurt when you cut your nails?", "剪指甲为什么不疼？"],
+          ["The part you can see is not alive", "你能看到的部分不是活的"],
+          [
+            ["Nails are very soft", "指甲很软"],
+            ["You cut them quickly", "你剪得很快"],
+          ],
+          ['"The part that you can see is not alive."', "你能看到的部分不是活的。"],
+        ],
+        [
+          ["When do nails grow faster?", "指甲什么时候长得更快？"],
+          ["In summer", "夏天"],
+          [
+            ["In winter", "冬天"],
+            ["At night", "晚上"],
+          ],
+          ['"And nails grow faster in summer than in winter."', "指甲夏天比冬天长得快。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-cool-water-for-burns",
+      title: ["Cool Water for Burns", "烫伤用凉水冲"],
+      body: `Burns are one of the most common accidents at home. A child touches a hot pan. Someone spills a cup of hot tea. Hot water from a kettle splashes on an arm. Knowing what to do in the first few minutes can make a big difference.
+
+The most important thing is cool running water. Put the burn under a cool tap at once. Keep it there for twenty minutes. This may feel like a long time, but it is important. The water takes the heat out of the skin and stops the burn from getting deeper. It also helps with the pain.
+
+While the water is running, take off rings, watches and tight clothes near the burn, because the skin may swell. But if clothes are stuck to the skin, do not pull them off.
+
+There are also some things you must not do. Do not use ice. It can hurt the skin even more. Do not put butter, oil or toothpaste on a burn. These old ideas are wrong, and they keep the heat in. Do not break any blisters.
+
+After cooling, cover the burn loosely with clean plastic food wrap.
+
+If a burn is bigger than your hand, or if it is on the face, call for help or see a doctor.`,
+      glossed: [
+        "burns",
+        "burn",
+        "accidents",
+        "pan",
+        "spills",
+        "kettle",
+        "splashes",
+        "difference",
+        "tap",
+        "deeper",
+        "pain",
+        "rings",
+        "tight",
+        "swell",
+        "stuck",
+        "toothpaste",
+        "blisters",
+        "cooling",
+        "loosely",
+        "plastic",
+        "wrap",
+      ],
+      questions: [
+        [
+          ["How long should you keep a burn under cool water?", "烫伤要在凉水下冲多久？"],
+          ["Twenty minutes", "二十分钟"],
+          [
+            ["Two minutes", "两分钟"],
+            ["Two hours", "两个小时"],
+          ],
+          ['"Keep it there for twenty minutes."', "要冲二十分钟。"],
+        ],
+        [
+          ["Why should you not use ice?", "为什么不能用冰？"],
+          ["It can hurt the skin even more", "会更伤皮肤"],
+          [
+            ["It is too expensive", "太贵了"],
+            ["It melts too fast", "化得太快"],
+          ],
+          ['"It can hurt the skin even more."', "它会更伤皮肤。"],
+        ],
+        [
+          ["What can you cover a burn with?", "可以用什么盖住烫伤处？"],
+          ["Clean plastic food wrap", "干净的保鲜膜"],
+          [
+            ["Butter", "黄油"],
+            ["Toothpaste", "牙膏"],
+          ],
+          ['"After cooling, cover the burn loosely with clean plastic food wrap."', "冷却以后，用干净的保鲜膜松松地盖住烫伤处。"],
+        ],
+      ],
+    }),
   ],
 };

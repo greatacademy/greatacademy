@@ -2947,5 +2947,204 @@ Many children start when they are five or six years old. It makes them stronger,
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-ultimate-frisbee",
+      title: ["Ultimate Frisbee", "极限飞盘"],
+      body: `When people hear "frisbee", they often think of a dog catching a plastic disc in the park. But there is also a team sport with a frisbee. It is called Ultimate, and it is becoming popular in schools around the world.
+
+Two teams of seven players play on a long field with an end zone at each end. To score a point, you must catch the disc in the end zone of the other team. There is one big rule: you cannot run with the disc. When you catch it, you must stop and throw it to a teammate within ten seconds. The other team tries to catch it or knock it down.
+
+Ultimate has another special thing. In most games, there is no referee! The players decide on fouls themselves. If you think someone pushed you, you call "Foul!" and the two players talk about it. Players must be honest and fair. This is called the "spirit of the game". At the end of a game, teams often stand in a circle and talk about the game together.
+
+Our PE teacher started an Ultimate club last year. At first, I could not throw the disc straight. Now I can throw it thirty meters. I love it because everyone must work together, and nobody can win alone.`,
+      names: ["Ultimate", "PE"],
+      glossed: [
+        "frisbee",
+        "plastic",
+        "disc",
+        "zone",
+        "score",
+        "teammate",
+        "knock",
+        "referee",
+        "fouls",
+        "foul",
+        "honest",
+        "spirit",
+        "straight",
+      ],
+      questions: [
+        [
+          ["How do you score a point in Ultimate?", "极限飞盘怎样得分？"],
+          ["Catch the disc in the end zone of the other team", "在对方的得分区接住飞盘"],
+          [
+            ["Kick the disc into a goal", "把飞盘踢进球门"],
+            ["Run with the disc to the line", "拿着飞盘跑到线上"],
+          ],
+          ['"To score a point, you must catch the disc in the end zone of the other team."', "要得分，你必须在对方的得分区接住飞盘。"],
+        ],
+        [
+          ["What must you do when you catch the disc?", "接住飞盘后必须怎么做？"],
+          ["Stop and throw it to a teammate within ten seconds", "停下并在十秒内传给队友"],
+          [
+            ["Run as fast as you can", "尽快跑"],
+            ["Give it to the referee", "交给裁判"],
+          ],
+          ['"When you catch it, you must stop and throw it to a teammate within ten seconds."', "接住后你必须停下，并在十秒内传给队友。"],
+        ],
+        [
+          ["Who decides on fouls in most games?", "大多数比赛中谁来判犯规？"],
+          ["The players themselves", "球员自己"],
+          [
+            ["The referee", "裁判"],
+            ["The teachers", "老师"],
+          ],
+          ['"In most games, there is no referee! The players decide on fouls themselves."', "大多数比赛没有裁判！球员自己判定犯规。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-one-breath-in-kabaddi",
+      title: ["One Breath in Kabaddi", "卡巴迪的一口气"],
+      body: `Kabaddi is a very old sport from India. It does not need a ball, a net or any special equipment. You only need a flat field and two teams of seven players. It is very popular in India, Bangladesh, Pakistan and Iran.
+
+The game is a mix of tag and wrestling. The field is divided into two halves. One player, called the raider, runs into the half of the other team. While he is there, he must keep saying "kabaddi, kabaddi, kabaddi" without stopping to breathe. This shows that he is holding his breath.
+
+The raider tries to touch one or more players of the other team, and then run back to his own half. For each player he touches, his team gets a point. The other team tries to catch him and hold him down, so that he cannot get back. If they stop him, they get a point.
+
+The raider must get back before he runs out of breath. In modern games, there is also a time limit of thirty seconds for each raid.
+
+Kabaddi needs speed, strength and teamwork. The players must be very fit.
+
+Today, kabaddi has professional leagues, and big games are shown on TV to millions of people.`,
+      names: ["India", "Bangladesh", "Pakistan", "Iran"],
+      glossed: [
+        "kabaddi",
+        "breath",
+        "net",
+        "equipment",
+        "field",
+        "popular",
+        "tag",
+        "wrestling",
+        "divided",
+        "halves",
+        "raider",
+        "breathe",
+        "modern",
+        "limit",
+        "raid",
+        "strength",
+        "teamwork",
+        "fit",
+        "professional",
+        "leagues",
+      ],
+      questions: [
+        [
+          ["How many players are on a kabaddi team?", "卡巴迪每队有几名队员？"],
+          ["Seven", "七名"],
+          [
+            ["Eleven", "十一名"],
+            ["Five", "五名"],
+          ],
+          ['"You only need a flat field and two teams of seven players."', "你只需要一块平地和两支各七人的队伍。"],
+        ],
+        [
+          ['Why does the raider keep saying "kabaddi"?', "进攻者为什么一直说“卡巴迪”？"],
+          ["It shows he is holding his breath", "表明他在屏住呼吸"],
+          [
+            ["It is the name of his team", "那是他队伍的名字"],
+            ["To make people laugh", "为了逗人笑"],
+          ],
+          ['"This shows that he is holding his breath."', "这表明他在屏住呼吸。"],
+        ],
+        [
+          ["How long can each raid last in modern games?", "现代比赛中每次进攻能持续多久？"],
+          ["Thirty seconds", "三十秒"],
+          [
+            ["Three minutes", "三分钟"],
+            ["Ten seconds", "十秒"],
+          ],
+          ['"In modern games, there is also a time limit of thirty seconds for each raid."', "现代比赛中，每次进攻还有三十秒的时间限制。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-passing-backwards",
+      title: ["Passing Backwards", "向后传球"],
+      body: `Rugby is a team game that started in England almost two hundred years ago. It is now popular in many countries, like New Zealand, South Africa, Wales, France and Fiji.
+
+Rugby is played with a ball like an egg. There are fifteen players on each team. Players can run with the ball in their hands, and they can kick it. To score, a player must carry the ball over the line at the end of the field and touch it down on the ground. This is called a try, and it gets five points. Teams can also score by kicking the ball between two tall posts.
+
+The strangest rule is about passing. You can throw the ball to a teammate, but only backwards or to the side, never forwards. So the team must move forward as a line, together.
+
+Players stop each other with tackles. They grab the player with the ball and pull him to the ground. Players must learn to tackle safely.
+
+But rugby has a strong tradition of respect. Players must not argue with the referee. After the game, the two teams often shake hands, and sometimes they eat together.
+
+New Zealand players are famous for the haka, a Maori dance they do before games.`,
+      names: ["England", "New", "Zealand", "South", "Africa", "Wales", "France", "Fiji", "Maori"],
+      glossed: [
+        "rugby",
+        "popular",
+        "kick",
+        "score",
+        "field",
+        "try",
+        "posts",
+        "strangest",
+        "rule",
+        "passing",
+        "teammate",
+        "backwards",
+        "forwards",
+        "forward",
+        "tackles",
+        "grab",
+        "tackle",
+        "safely",
+        "tradition",
+        "respect",
+        "argue",
+        "referee",
+        "haka",
+      ],
+      questions: [
+        [
+          ["How many players are on a rugby team?", "橄榄球队有多少名队员？"],
+          ["Fifteen", "十五名"],
+          [
+            ["Eleven", "十一名"],
+            ["Seven", "七名"],
+          ],
+          ['"There are fifteen players on each team."', "每队有十五名队员。"],
+        ],
+        [
+          ["Which way can you throw the ball?", "球可以往哪个方向传？"],
+          ["Only backwards or to the side", "只能向后或向旁边"],
+          [
+            ["Only forwards", "只能向前"],
+            ["Any way", "任何方向"],
+          ],
+          [
+            '"You can throw the ball to a teammate, but only backwards or to the side, never forwards."',
+            "你可以把球传给队友，但只能向后或向旁边，绝不能向前。",
+          ],
+        ],
+        [
+          ["What is the haka?", "哈卡舞是什么？"],
+          ["A Maori dance before games", "赛前跳的毛利舞蹈"],
+          [
+            ["A kind of kick", "一种踢法"],
+            ["The name of the ball", "球的名字"],
+          ],
+          [
+            '"New Zealand players are famous for the haka, a Maori dance they do before games."',
+            "新西兰队员以哈卡舞闻名，这是他们赛前跳的一种毛利舞蹈。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

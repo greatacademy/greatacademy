@@ -2722,5 +2722,204 @@ When we left, Mr. Xu held my hand and said, "Come back soon." I want to. Next mo
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-magnet-experiment",
+      title: ["The Magnet Experiment", "磁铁实验"],
+      body: `On Saturday, it was too cold to go out, so my dad brought out an old box. Inside, there were some magnets, a few nails, a needle, a cork and a bowl. "Let's do some experiments," he said.
+
+First, we tried different things around the house. Which things does a magnet pull? We tried a spoon, a coin, a pencil, paper clips, a plastic ruler, a key and a glass. The magnet pulled the paper clips and the key, and one of the spoons. But it did not pull the pencil, the ruler or the glass. "Magnets pull iron and steel," said my dad, "and a few other metals."
+
+Next, we took two long magnets. When we put the ends close together, sometimes they jumped together. But when I turned one around, they pushed each other away! Each magnet has two ends, called north and south. North and south pull together, but two north ends push away.
+
+Then we made a compass. My dad rubbed the needle with a magnet about thirty times, always in the same direction. We put the needle on a piece of cork and put the cork in a bowl of water. Slowly, the needle turned and stopped. It showed the north! The Earth is like a giant magnet.`,
+      names: ["Earth"],
+      glossed: [
+        "magnet",
+        "magnets",
+        "experiment",
+        "experiments",
+        "nails",
+        "needle",
+        "cork",
+        "clips",
+        "plastic",
+        "ruler",
+        "glass",
+        "iron",
+        "steel",
+        "metals",
+        "compass",
+        "rubbed",
+        "direction",
+        "giant",
+      ],
+      questions: [
+        [
+          ["Which things did the magnet pull?", "磁铁吸住了哪些东西？"],
+          ["The paper clips, the key and one of the spoons", "回形针、钥匙和其中一把勺子"],
+          [
+            ["The pencil and the ruler", "铅笔和尺子"],
+            ["The glass", "玻璃杯"],
+          ],
+          ['"The magnet pulled the paper clips and the key, and one of the spoons."', "磁铁吸住了回形针、钥匙和其中一把勺子。"],
+        ],
+        [
+          ["What happens when you put two north ends together?", "两个北极放在一起会怎样？"],
+          ["They push each other away", "互相推开"],
+          [
+            ["They pull together", "吸在一起"],
+            ["Nothing happens", "什么也不发生"],
+          ],
+          ['"North and south pull together, but two north ends push away."', "南北极相吸，两个北极相斥。"],
+        ],
+        [
+          ["Which way did the needle point?", "针指向哪个方向？"],
+          ["North", "北"],
+          [
+            ["East", "东"],
+            ["Down", "下"],
+          ],
+          ['"Slowly, the needle turned and stopped. It showed the north!"', "慢慢地，针转动后停下，指向北方！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-blanket-fort",
+      title: ["The Blanket Fort", "毯子城堡"],
+      body: `Last Saturday, we wanted to go to the beach. But when we woke up, it was raining hard, and the wind was very strong. My little sister was sad. "Now the whole weekend is ruined," she said.
+
+Then I had an idea. "Let us build a fort," I said.
+
+We took all the chairs from the kitchen and put them in a circle in the living room. Then we collected every blanket and sheet in the house. We put the biggest blanket over the chairs to make a roof. We held it down with heavy books. We used the sofa cushions to make the walls stronger. My sister put a big towel at the front for a door.
+
+Inside, we made the floor soft with pillows. I brought a torch, because it was dark in there. My sister brought her toy animals. She said they were the guards.
+
+Our mother looked in and laughed. A few minutes later, she brought us a plate of biscuits and two cups of hot chocolate. "Room service," she said.
+
+We stayed in the fort all afternoon. We read comics, played cards and told scary stories with the torch under our chins.
+
+By evening, the rain had stopped, but we did not care.`,
+      glossed: [
+        "blanket",
+        "fort",
+        "ruined",
+        "circle",
+        "collected",
+        "sheet",
+        "biggest",
+        "sofa",
+        "cushions",
+        "towel",
+        "pillows",
+        "torch",
+        "guards",
+        "plate",
+        "biscuits",
+        "service",
+        "comics",
+        "scary",
+        "chins",
+      ],
+      questions: [
+        [
+          ["Why could they not go to the beach?", "他们为什么不能去海边？"],
+          ["It was raining hard", "雨下得很大"],
+          [
+            ["The car was broken", "车坏了"],
+            ["Their mother was ill", "妈妈病了"],
+          ],
+          ['"But when we woke up, it was raining hard, and the wind was very strong."', "但我们醒来时，雨下得很大，风也很大。"],
+        ],
+        [
+          ["What did they use to make the roof?", "他们用什么做屋顶？"],
+          ["The biggest blanket", "最大的毯子"],
+          [
+            ["A big towel", "一条大浴巾"],
+            ["The sofa cushions", "沙发垫"],
+          ],
+          ['"We put the biggest blanket over the chairs to make a roof."', "我们把最大的毯子盖在椅子上做屋顶。"],
+        ],
+        [
+          ["What did their mother bring them?", "妈妈给他们带来了什么？"],
+          ["Biscuits and hot chocolate", "饼干和热巧克力"],
+          [
+            ["Soup and bread", "汤和面包"],
+            ["A new torch", "一个新手电筒"],
+          ],
+          [
+            '"A few minutes later, she brought us a plate of biscuits and two cups of hot chocolate."',
+            "几分钟后，她给我们端来一盘饼干和两杯热巧克力。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-washing-the-car-with-dad",
+      title: ["Washing the Car with Dad", "和爸爸洗车"],
+      body: `Our car was very dirty. After a long trip to the countryside, it was covered in mud, dust and dead insects. Last Sunday, my dad said, "Let us wash it ourselves. It is cheaper, and it is fun."
+
+We filled two buckets with warm water. Dad put special car soap in one of them. The other one had clean water only. "This is the secret," Dad said. "Wash with the soapy water, then clean the sponge in the clean water. That way, you do not rub the dirt back onto the car."
+
+First, we sprayed the whole car with the hose to take off the loose mud. Then we washed it from the top down, starting with the roof. My little brother washed the wheels. He got more water on himself than on the car.
+
+The hardest part was the insects on the front. We had to rub them for a long time.
+
+When the car was clean, we sprayed it again. Then we dried it with soft cloths, so there were no marks from the water.
+
+At the end, the car was shining in the sun. Dad gave us both five yuan. "That is cheaper than the car wash," he said, and he laughed.
+
+Then it started to rain.`,
+      glossed: [
+        "countryside",
+        "mud",
+        "dust",
+        "insects",
+        "buckets",
+        "soap",
+        "secret",
+        "soapy",
+        "sponge",
+        "rub",
+        "dirt",
+        "sprayed",
+        "hose",
+        "loose",
+        "wheels",
+        "dried",
+        "cloths",
+        "marks",
+        "shining",
+        "yuan",
+      ],
+      questions: [
+        [
+          ["Why did they use two buckets?", "他们为什么用两个水桶？"],
+          ["So they did not rub the dirt back onto the car", "这样就不会把脏东西又擦回车上"],
+          [
+            ["Because one bucket was broken", "因为一个桶坏了"],
+            ["Because they had two cars", "因为他们有两辆车"],
+          ],
+          ['"That way, you do not rub the dirt back onto the car."', "这样，你就不会把脏东西又擦回车上。"],
+        ],
+        [
+          ["What was the hardest part?", "最难的部分是什么？"],
+          ["The insects on the front", "车头上的虫子"],
+          [
+            ["The wheels", "车轮"],
+            ["The roof", "车顶"],
+          ],
+          ['"The hardest part was the insects on the front."', "最难的是车头上的虫子。"],
+        ],
+        [
+          ["What happened at the end?", "最后发生了什么？"],
+          ["It started to rain", "开始下雨了"],
+          [
+            ["The car got dirty again from mud", "车又被泥弄脏了"],
+            ["Dad bought a new car", "爸爸买了一辆新车"],
+          ],
+          ['"Then it started to rain."', "然后开始下雨了。"],
+        ],
+      ],
+    }),
   ],
 };

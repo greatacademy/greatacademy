@@ -2880,5 +2880,201 @@ Don't miss the Grand Bazaar. It is one of the oldest and largest covered markets
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-the-old-city-of-pingyao",
+      title: ["The Old City of Pingyao", "平遥古城"],
+      body: `Last spring, we visited Pingyao, a small city in Shanxi, in the north of China. Walking through Pingyao is like walking back in time.
+
+Pingyao is famous for its city walls. They are about twelve meters high and more than six kilometers long, and they go all the way around the old city. They were built more than six hundred years ago. Today, you can walk or ride a bike along the top of the walls. From there, you can see the gray roofs of thousands of old houses.
+
+Inside the walls, the streets are narrow and made of stone. There are old shops, temples and courtyards. Many families still live in the old houses. There are almost no tall buildings, and cars cannot drive in some of the streets.
+
+About two hundred years ago, Pingyao was a center of business. Some people say one of the first banks in China opened here. Before banks, merchants had to carry heavy silver when they traveled. The bank in Pingyao gave them a piece of paper instead. They could take it to another city and get their silver there. We visited the old bank and saw the rooms where the money was kept.
+
+In the evening, the red lanterns in the streets came on. We ate noodles made from oats.`,
+      names: ["Pingyao", "Shanxi", "China"],
+      glossed: ["narrow", "temples", "courtyards", "buildings", "merchants", "silver", "instead", "lanterns", "noodles", "oats"],
+      questions: [
+        [
+          ["What can you do on the top of the walls?", "在城墙上可以做什么？"],
+          ["Walk or ride a bike", "散步或骑自行车"],
+          [
+            ["Swim", "游泳"],
+            ["Drive a car", "开车"],
+          ],
+          ['"Today, you can walk or ride a bike along the top of the walls."', "今天，你可以在城墙上散步或骑自行车。"],
+        ],
+        [
+          ["How old are the city walls?", "城墙有多少年历史？"],
+          ["More than six hundred years", "六百多年"],
+          [
+            ["About twelve years", "大约十二年"],
+            ["About two hundred years", "大约两百年"],
+          ],
+          ['"They were built more than six hundred years ago."', "它们建于六百多年前。"],
+        ],
+        [
+          ["How did the bank in Pingyao help merchants?", "平遥的票号怎样帮助商人？"],
+          ["They did not have to carry heavy silver", "他们不用带沉重的银子"],
+          [
+            ["It gave them free food", "给他们免费食物"],
+            ["It sold them horses", "卖给他们马"],
+          ],
+          [
+            '"Before banks, merchants had to carry heavy silver when they traveled. The bank in Pingyao gave them a piece of paper instead."',
+            "有银行之前，商人出行要带沉重的银子。平遥的票号给他们一张纸代替。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-mystery-of-the-stones",
+      title: ["The Mystery of the Stones", "巨石之谜"],
+      body: `On a wide, green plain in the south of England, there is a circle of huge stones. Some of them stand alone, and some have other stones lying on top of them. This is Stonehenge. It is about five thousand years old, older than the Great Pyramid in Egypt.
+
+The biggest stones are about seven meters tall and weigh more than twenty tonnes. The smaller ones, called bluestones, came from the mountains of Wales, more than two hundred kilometers away. Nobody knows exactly how people moved them, without wheels or machines. They probably used wooden rollers, ropes and the strength of many people.
+
+Why did people build it? This is still a mystery. But we know that the sun was important. On the longest day of the year, in June, the sun rises in a special place, in line with the stones. On the shortest day, in December, it sets in line with them. So Stonehenge was probably a kind of calendar, or a place for ceremonies.
+
+Today, visitors cannot walk among the stones on most days. They walk on a path around them. But on the longest day of the year, thousands of people come to watch the sunrise inside the circle.`,
+      names: ["England", "Stonehenge", "Great", "Pyramid", "Egypt", "Wales"],
+      glossed: [
+        "mystery",
+        "plain",
+        "circle",
+        "meters",
+        "weigh",
+        "tonnes",
+        "bluestones",
+        "kilometers",
+        "exactly",
+        "wheels",
+        "machines",
+        "probably",
+        "wooden",
+        "rollers",
+        "ropes",
+        "strength",
+        "rises",
+        "calendar",
+        "ceremonies",
+        "visitors",
+        "among",
+        "sunrise",
+      ],
+      questions: [
+        [
+          ["How old is Stonehenge?", "巨石阵有多古老？"],
+          ["About five thousand years old", "大约五千年"],
+          [
+            ["About five hundred years old", "大约五百年"],
+            ["About fifty years old", "大约五十年"],
+          ],
+          ['"It is about five thousand years old, older than the Great Pyramid in Egypt."', "它大约有五千年历史，比埃及的大金字塔还古老。"],
+        ],
+        [
+          ["Where did the bluestones come from?", "青石来自哪里？"],
+          ["The mountains of Wales", "威尔士的山区"],
+          [
+            ["Egypt", "埃及"],
+            ["The sea", "大海"],
+          ],
+          [
+            '"The smaller ones, called bluestones, came from the mountains of Wales, more than two hundred kilometers away."',
+            "小一些的石头叫青石，来自两百多公里外的威尔士山区。",
+          ],
+        ],
+        [
+          ["What happens on the longest day of the year?", "一年中最长的那天会发生什么？"],
+          ["The sun rises in line with the stones", "太阳在和石头对齐的地方升起"],
+          [
+            ["The stones move", "石头会移动"],
+            ["It always rains", "总是下雨"],
+          ],
+          [
+            '"On the longest day of the year, in June, the sun rises in a special place, in line with the stones."',
+            "在一年中最长的那天，六月里，太阳在一个特别的地方升起，正好和石头对齐。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-reef-you-can-see-from-space",
+      title: ["The Reef You Can See from Space", "从太空能看到的珊瑚礁"],
+      body: `Off the northeast coast of Australia lies the Great Barrier Reef. It is the largest coral reef in the world. It is more than two thousand three hundred kilometers long. It is so big that astronauts can see it from space.
+
+The reef is not one long wall. It is made of about three thousand smaller reefs and hundreds of islands. And it was built by tiny animals. Coral looks like a plant or a rock, but it is made of millions of very small animals called polyps. Each polyp makes a hard shell around itself. Over thousands of years, these shells build up and make the reef.
+
+The reef is full of life. About one thousand five hundred types of fish live there, along with sea turtles, sharks, dolphins and whales. The colors are amazing: blue, yellow, orange, purple and pink.
+
+Visitors come from all over the world to snorkel and dive. Others look at the reef from boats with glass bottoms.
+
+But the reef is in danger. When the sea gets too warm, the coral loses its color and turns white. This is called bleaching. If the water does not cool down, the coral can die. Scientists and the government are working hard to protect it.`,
+      names: ["Great", "Barrier", "Reef", "Australia"],
+      glossed: [
+        "reef",
+        "northeast",
+        "coast",
+        "largest",
+        "coral",
+        "kilometers",
+        "astronauts",
+        "space",
+        "reefs",
+        "islands",
+        "polyps",
+        "polyp",
+        "shell",
+        "shells",
+        "turtles",
+        "sharks",
+        "dolphins",
+        "whales",
+        "amazing",
+        "orange",
+        "purple",
+        "pink",
+        "visitors",
+        "snorkel",
+        "dive",
+        "bottoms",
+        "bleaching",
+        "scientists",
+        "government",
+        "protect",
+      ],
+      questions: [
+        [
+          ["How long is the Great Barrier Reef?", "大堡礁有多长？"],
+          ["More than two thousand three hundred kilometers", "两千三百多公里"],
+          [
+            ["About twenty-three kilometers", "大约二十三公里"],
+            ["About two hundred kilometers", "大约两百公里"],
+          ],
+          ['"It is more than two thousand three hundred kilometers long."', "它有两千三百多公里长。"],
+        ],
+        [
+          ["What built the reef?", "是什么建造了珊瑚礁？"],
+          ["Tiny animals called polyps", "叫珊瑚虫的微小动物"],
+          [
+            ["People", "人"],
+            ["Fish", "鱼"],
+          ],
+          [
+            '"Coral looks like a plant or a rock, but it is made of millions of very small animals called polyps."',
+            "珊瑚看起来像植物或岩石，但它是由数百万只叫珊瑚虫的微小动物组成的。",
+          ],
+        ],
+        [
+          ["What is bleaching?", "白化是什么？"],
+          ["Coral losing its color and turning white", "珊瑚失去颜色变白"],
+          [
+            ["Cleaning the reef", "清洁珊瑚礁"],
+            ["A kind of fish", "一种鱼"],
+          ],
+          ['"When the sea gets too warm, the coral loses its color and turns white."', "海水太热时，珊瑚会失去颜色，变成白色。"],
+        ],
+      ],
+    }),
   ],
 };

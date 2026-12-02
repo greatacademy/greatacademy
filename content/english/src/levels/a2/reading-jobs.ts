@@ -2858,5 +2858,218 @@ When you see a street cleaner, say good morning. It means a lot to them.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-museum-guard",
+      title: ["The Museum Guard", "博物馆保安"],
+      body: `Mr Wu works at a big history museum. He is a guard. Every day, he walks through the rooms, watches the visitors and makes sure the old treasures are safe.
+
+"People think my job is boring," he says. "They think I just stand in the corner. But I have to watch everything."
+
+His day starts at eight thirty, before the museum opens. He checks that all the cases are locked and the alarms are working. When the doors open at nine, the visitors come in.
+
+He has a few important rules to keep. Visitors must not touch the objects. They must not use a flash when they take photos, because strong light can damage old paintings and cloth. And they must not eat or drink in the rooms.
+
+"Most visitors are very good," he says. "But children sometimes forget and put their hands on the glass. I just smile and remind them."
+
+He also helps people in other ways. He shows them the way to the toilets, finds lost children and answers questions. "Sometimes visitors ask me about a bowl or a sword, and I can tell them its story," he says proudly.
+
+When the museum closes at five, he checks every room again before he goes home.`,
+      names: ["Mr", "Wu"],
+      glossed: [
+        "museum",
+        "guard",
+        "visitors",
+        "treasures",
+        "boring",
+        "cases",
+        "locked",
+        "alarms",
+        "objects",
+        "flash",
+        "damage",
+        "paintings",
+        "cloth",
+        "glass",
+        "remind",
+        "toilets",
+        "sword",
+        "proudly",
+      ],
+      questions: [
+        [
+          ["What does Mr Wu do before the museum opens?", "博物馆开门前吴先生做什么？"],
+          ["Checks that the cases are locked and the alarms work", "检查展柜是否锁好、警报是否正常"],
+          [
+            ["Sells tickets", "卖票"],
+            ["Cleans the floors", "擦地板"],
+          ],
+          ['"He checks that all the cases are locked and the alarms are working."', "他检查所有展柜是否锁好、警报是否正常。"],
+        ],
+        [
+          ["Why must visitors not use a flash?", "为什么参观者不能用闪光灯？"],
+          ["Strong light can damage old paintings and cloth", "强光会损坏古画和织物"],
+          [
+            ["It makes too much noise", "太吵"],
+            ["It is bad for the camera", "对相机不好"],
+          ],
+          [
+            '"They must not use a flash when they take photos, because strong light can damage old paintings and cloth."',
+            "拍照时不能用闪光灯，因为强光会损坏古画和织物。",
+          ],
+        ],
+        [
+          ["What does Mr Wu do when children touch the glass?", "孩子们碰玻璃时吴先生怎么做？"],
+          ["He smiles and reminds them", "他微笑着提醒他们"],
+          [
+            ["He shouts at them", "冲他们大喊"],
+            ["He calls their parents", "给他们父母打电话"],
+          ],
+          ['"I just smile and remind them."', "我只是微笑着提醒他们。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-voice-on-the-radio",
+      title: ["The Voice on the Radio", "电台里的声音"],
+      body: `Every morning from six to nine, thousands of people in their cars, kitchens and shops hear the same friendly voice. It belongs to Anna. She presents the morning show on a local radio station.
+
+Anna gets up at four. By five, she is at the station. She reads the news of the night, checks the weather and the traffic, and plans the show with her producer.
+
+On the air, Anna plays music, reads the news and talks to guests. Some guests come to the studio. Others talk on the phone. Listeners also call in, or send messages, about traffic jams, lost dogs or happy birthdays. Anna reads many of them on the air.
+
+The job looks easy, but it is not. Anna must watch the clock all the time. The news starts at exactly the right second. She must speak clearly and never stop for long, because silence on the radio sounds very strange. And if something goes wrong, she must stay calm, because thousands of people are listening.
+
+"The best part," Anna says, "is that I feel I am a friend to many people. Some listeners are old and live alone. They tell me that my voice is the first one they hear every day."
+
+After the show, Anna plans tomorrow.`,
+      names: ["Anna"],
+      glossed: [
+        "belongs",
+        "presents",
+        "local",
+        "radio",
+        "station",
+        "traffic",
+        "producer",
+        "air",
+        "guests",
+        "studio",
+        "listeners",
+        "jams",
+        "exactly",
+        "clearly",
+        "silence",
+        "calm",
+      ],
+      questions: [
+        [
+          ["When is the show of Anna?", "安娜的节目在什么时间？"],
+          ["From six to nine in the morning", "早上六点到九点"],
+          [
+            ["From six to nine in the evening", "晚上六点到九点"],
+            ["At midnight", "午夜"],
+          ],
+          [
+            '"Every morning from six to nine, thousands of people in their cars, kitchens and shops hear the same friendly voice."',
+            "每天早上六点到九点，成千上万的人在车里、厨房里和店里听到同一个友好的声音。",
+          ],
+        ],
+        [
+          ["Why must Anna never stop for long?", "安娜为什么不能停太久？"],
+          ["Silence on the radio sounds strange", "电台里没声音听起来很奇怪"],
+          [
+            ["She will lose her job", "她会丢掉工作"],
+            ["The music will stop", "音乐会停"],
+          ],
+          [
+            '"She must speak clearly and never stop for long, because silence on the radio sounds very strange."',
+            "她必须说得清楚，不能停太久，因为电台里没声音听起来很奇怪。",
+          ],
+        ],
+        [
+          ["What is the best part of the job for Anna?", "对安娜来说，这份工作最好的部分是什么？"],
+          ["She feels like a friend to many people", "她觉得自己是很多人的朋友"],
+          [
+            ["She meets famous singers", "她见到著名歌手"],
+            ["She can sleep late", "她可以睡懒觉"],
+          ],
+          [
+            '"The best part," Anna says, "is that I feel I am a friend to many people."',
+            "安娜说：“最好的部分是，我觉得自己是很多人的朋友。”",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-shoe-doctor",
+      title: ["The Shoe Doctor", "鞋医生"],
+      body: `In a tiny shop near the market, Mr. Rossi sits at a workbench covered with tools, leather and glue. The air smells of polish. Mr. Rossi is a cobbler. He repairs shoes.
+
+His most common job is new heels. Heels wear down fast, especially on shoes for women. He takes off the old heel and puts on a new one in a few minutes. He also changes soles, sews up torn leather and stretches shoes that are too tight. He can fix bags, belts and suitcases too.
+
+"People throw away shoes too quickly," he says. "A good pair of leather shoes can last twenty years if you look after them."
+
+Mr. Rossi learned the job from his father, who learned it from his grandfather. The family has repaired shoes in this town for almost a hundred years.
+
+Today, there are not many cobblers. Many shoes are cheap, and people buy new ones instead of repairing them. But Mr. Rossi says business is getting better. More young people want to save money and waste less.
+
+His advice? Clean your shoes often and polish leather shoes. Do not wear the same pair every day. Let them rest. And when the heels start to wear down, bring them in early.`,
+      names: ["Mr", "Rossi"],
+      glossed: [
+        "workbench",
+        "tools",
+        "leather",
+        "glue",
+        "smells",
+        "polish",
+        "cobbler",
+        "repairs",
+        "heels",
+        "especially",
+        "heel",
+        "soles",
+        "sews",
+        "torn",
+        "stretches",
+        "tight",
+        "belts",
+        "suitcases",
+        "pair",
+        "cobblers",
+        "repairing",
+        "business",
+        "waste",
+        "advice",
+      ],
+      questions: [
+        [
+          ["What is the most common job of Mr. Rossi?", "罗西先生最常做的活是什么？"],
+          ["New heels", "换新鞋跟"],
+          [
+            ["New shoes", "做新鞋"],
+            ["Washing shoes", "洗鞋"],
+          ],
+          ['"His most common job is new heels."', "他最常做的活是换新鞋跟。"],
+        ],
+        [
+          ["How long can good leather shoes last?", "好的皮鞋能穿多久？"],
+          ["Twenty years", "二十年"],
+          [
+            ["Two years", "两年"],
+            ["Two months", "两个月"],
+          ],
+          ['"A good pair of leather shoes can last twenty years if you look after them."', "好的皮鞋如果保养得好，能穿二十年。"],
+        ],
+        [
+          ["Why is business getting better?", "生意为什么越来越好？"],
+          ["More young people want to save money and waste less", "更多年轻人想省钱、少浪费"],
+          [
+            ["Shoes are more expensive", "鞋更贵了"],
+            ["He moved to a bigger shop", "他搬到更大的店"],
+          ],
+          ['"More young people want to save money and waste less."', "更多年轻人想省钱、少浪费。"],
+        ],
+      ],
+    }),
   ],
 };

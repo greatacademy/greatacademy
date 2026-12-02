@@ -2983,5 +2983,213 @@ Flamingos live in large groups. Some groups have thousands, even more than a mil
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-talking-parrots",
+      title: ["Talking Parrots", "会说话的鹦鹉"],
+      body: `Many animals can make sounds, but very few can copy human words. Parrots are one of them. Some parrots can learn dozens of words, and a few can learn more than a hundred.
+
+How do they do it? Humans use lips and teeth to make sounds. Parrots have no lips or teeth, but they have a special body part deep in the throat, and a thick tongue that moves easily. With these, they can copy many sounds: words, laughs, phone rings and even the sound of a door.
+
+In the wild, parrots live in large groups. They use calls to talk to each other and to find their family. When a parrot lives with people, it copies the sounds of its new "family".
+
+Do parrots understand what they say? Usually, they just copy. But one famous parrot, a gray parrot called Alex, showed that some parrots can do more. A scientist worked with Alex for thirty years. Alex knew the names of colors, shapes and many objects. If you showed him a tray of things and asked, "How many green keys?", he could often give the right answer.
+
+Parrots also live a very long time. Some big parrots live for more than fifty years. So if you want a parrot, remember: it may be your friend for life!`,
+      names: ["Alex"],
+      glossed: [
+        "parrots",
+        "parrot",
+        "dozens",
+        "humans",
+        "lips",
+        "throat",
+        "tongue",
+        "easily",
+        "laughs",
+        "rings",
+        "calls",
+        "gray",
+        "objects",
+        "tray",
+      ],
+      questions: [
+        [
+          ["What do parrots use to make sounds?", "鹦鹉用什么发出声音？"],
+          ["A special body part in the throat and a thick tongue", "喉咙深处的特殊器官和厚厚的舌头"],
+          [
+            ["Their lips and teeth", "嘴唇和牙齿"],
+            ["Their wings", "翅膀"],
+          ],
+          [
+            '"They have a special body part deep in the throat, and a thick tongue that moves easily."',
+            "它们喉咙深处有一个特殊器官，还有一条灵活的厚舌头。",
+          ],
+        ],
+        [
+          ["Why does a parrot copy the sounds of people?", "鹦鹉为什么模仿人的声音？"],
+          ["People become its new family", "人成了它的新家人"],
+          [
+            ["It wants food", "它想要食物"],
+            ["It is angry", "它生气了"],
+          ],
+          [
+            "\"When a parrot lives with people, it copies the sounds of its new 'family'.\"",
+            '鹦鹉和人生活在一起时，会模仿新"家人"的声音。',
+          ],
+        ],
+        [
+          ["What could Alex do?", "亚历克斯会做什么？"],
+          ["Answer how many things of one color there were", "回答某种颜色的东西有几个"],
+          [
+            ["Read books", "读书"],
+            ["Open doors", "开门"],
+          ],
+          [
+            "\"If you showed him a tray of things and asked, 'How many green keys?', he could often give the right answer.\"",
+            '如果给他看一盘东西，问"有几把绿钥匙？"，他常常能答对。',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-gentle-giants-of-the-forest",
+      title: ["The Gentle Giants of the Forest", "森林里温和的巨人"],
+      body: `Gorillas are the largest apes in the world. A big male can weigh more than two hundred kilos, and he can be very strong. In films, gorillas are often shown as angry monsters. But in real life, they are calm, gentle and shy.
+
+Gorillas live in the forests of central Africa. They live in family groups of about ten. Each group has one leader, a big adult male. He is called a silverback, because the hair on his back turns silver-gray with age. He protects the group and decides where it goes.
+
+Gorillas eat mostly plants: leaves, stems, roots and fruit. An adult can eat about twenty kilos of food every day. They spend much of the day eating and resting.
+
+Every evening, each gorilla makes a new nest to sleep in. They bend branches and leaves into a soft bed, on the ground or in a tree.
+
+Gorillas are very clever. They use simple tools, like sticks to test how deep the water is. Some gorillas in zoos have learned hundreds of signs to talk with people.
+
+Sadly, all gorillas are in danger. People cut down their forests, and some people hunt them. But in some places, careful protection has helped their numbers to grow again.`,
+      names: ["Africa"],
+      glossed: [
+        "gentle",
+        "gorillas",
+        "largest",
+        "apes",
+        "male",
+        "weigh",
+        "kilos",
+        "monsters",
+        "calm",
+        "shy",
+        "central",
+        "leader",
+        "adult",
+        "silverback",
+        "silver-gray",
+        "protects",
+        "mostly",
+        "stems",
+        "roots",
+        "gorilla",
+        "nest",
+        "bend",
+        "branches",
+        "tools",
+        "sticks",
+        "deep",
+        "signs",
+        "sadly",
+        "hunt",
+        "protection",
+      ],
+      questions: [
+        [
+          ["What are gorillas really like?", "大猩猩真实的样子是怎样的？"],
+          ["Calm, gentle and shy", "平静、温和、害羞"],
+          [
+            ["Angry and dangerous", "愤怒而危险"],
+            ["Fast and noisy", "敏捷而吵闹"],
+          ],
+          ['"But in real life, they are calm, gentle and shy."', "但在现实中，它们平静、温和、害羞。"],
+        ],
+        [
+          ["Why is the leader called a silverback?", "首领为什么叫银背？"],
+          ["The hair on his back turns silver-gray", "他背上的毛变成银灰色"],
+          [
+            ["He wears something silver", "他戴着银色的东西"],
+            ["He is very old", "他很老"],
+          ],
+          [
+            '"He is called a silverback, because the hair on his back turns silver-gray with age."',
+            "他叫银背，因为他背上的毛随着年龄变成银灰色。",
+          ],
+        ],
+        [
+          ["What does each gorilla make every evening?", "每只大猩猩每天晚上做什么？"],
+          ["A new nest to sleep in", "一个睡觉的新窝"],
+          [
+            ["A new tool", "一个新工具"],
+            ["A long trip", "一次长途旅行"],
+          ],
+          ['"Every evening, each gorilla makes a new nest to sleep in."', "每天晚上，每只大猩猩都做一个睡觉的新窝。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-long-swim-home",
+      title: ["The Long Swim Home", "漫长的回家之旅"],
+      body: `Salmon are fish with an amazing life story. They are born in rivers, they grow up in the sea, and then they swim all the way back to the same river to have their young.
+
+Salmon eggs are laid in the gravel at the bottom of cold, clean rivers. When the young fish come out, they stay in the river for one or two years. Then they swim down to the sea. Their bodies change so they can live in salt water. In the sea, they eat a lot and grow big.
+
+After a few years, something tells them it is time to go home. They swim back to the coast and find the mouth of the river where they were born. Scientists think they use the magnetic field of the Earth to find the right coast. Then they use smell to find the right river.
+
+The trip up the river is very hard. Salmon swim against the water for hundreds of kilometers. They jump up waterfalls, sometimes more than three meters high. Bears wait at the waterfalls to catch them.
+
+At last, they reach the place where they were born. They lay their eggs. Then most of them die. Their bodies become food for the river and the forest.`,
+      names: ["Earth"],
+      glossed: [
+        "salmon",
+        "amazing",
+        "gravel",
+        "coast",
+        "scientists",
+        "magnetic",
+        "field",
+        "smell",
+        "kilometers",
+        "waterfalls",
+        "meters",
+        "bears",
+      ],
+      questions: [
+        [
+          ["Where are salmon born?", "鲑鱼在哪里出生？"],
+          ["In rivers", "在河里"],
+          [
+            ["In the sea", "在海里"],
+            ["In lakes", "在湖里"],
+          ],
+          [
+            '"They are born in rivers, they grow up in the sea, and then they swim all the way back to the same river to have their young."',
+            "它们在河里出生，在海里长大，然后一路游回同一条河里产卵。",
+          ],
+        ],
+        [
+          ["How do salmon find the right river?", "鲑鱼怎样找到正确的河？"],
+          ["They use smell", "用嗅觉"],
+          [
+            ["They follow boats", "跟着船"],
+            ["They ask other fish", "问别的鱼"],
+          ],
+          ['"Then they use smell to find the right river."', "然后它们用嗅觉找到正确的河。"],
+        ],
+        [
+          ["What waits for salmon at the waterfalls?", "什么在瀑布边等着鲑鱼？"],
+          ["Bears", "熊"],
+          [
+            ["Birds", "鸟"],
+            ["Fishermen", "渔民"],
+          ],
+          ['"Bears wait at the waterfalls to catch them."', "熊在瀑布边等着抓它们。"],
+        ],
+      ],
+    }),
   ],
 };

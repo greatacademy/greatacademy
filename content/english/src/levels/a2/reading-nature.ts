@@ -2789,5 +2789,182 @@ An iceberg can float for years. Slowly, the warmer water melts it.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-flowers-that-follow-the-sun",
+      title: ["Flowers That Follow the Sun", "追着太阳的花"],
+      body: `Sunflowers are tall plants with big yellow flowers. They are called sunflowers because the flower looks like the sun. But young sunflowers also do something amazing: they follow the sun across the sky.
+
+In the morning, a young sunflower faces east, where the sun comes up. During the day, it slowly turns to follow the sun, from east to west. In the evening, it faces west. Then, during the night, it slowly turns back to face east again, ready for the next morning.
+
+How does a plant move without legs or muscles? Scientists found that the stem grows in a special way. During the day, the east side of the stem grows faster, so the plant bends toward the west. At night, the west side grows faster, so it bends back to the east. The plant also has a kind of inside clock, like we do.
+
+Following the sun helps young sunflowers to grow bigger, because they get more light.
+
+But when the sunflower is fully grown and the flower opens, it stops moving. It faces east all day. Why? Scientists think that the morning sun makes the flower warm, and bees like to visit warm flowers. More bees means more seeds.
+
+A sunflower can have more than a thousand seeds. We eat them as a snack!`,
+      glossed: ["sunflowers", "sunflower", "amazing", "muscles", "stem", "bends", "fully", "seeds", "snack"],
+      questions: [
+        [
+          ["Where does a young sunflower face in the morning?", "早上幼小的向日葵朝向哪里？"],
+          ["East", "东方"],
+          [
+            ["West", "西方"],
+            ["Down", "下方"],
+          ],
+          ['"In the morning, a young sunflower faces east, where the sun comes up."', "早上，幼小的向日葵朝向太阳升起的东方。"],
+        ],
+        [
+          ["Why does the plant bend toward the west during the day?", "白天植物为什么向西弯？"],
+          ["The east side of the stem grows faster", "茎的东侧长得更快"],
+          [
+            ["The wind pushes it", "风吹的"],
+            ["It is looking for water", "它在找水"],
+          ],
+          [
+            '"During the day, the east side of the stem grows faster, so the plant bends toward the west."',
+            "白天茎的东侧长得更快，所以植物向西弯。",
+          ],
+        ],
+        [
+          ["Why do grown sunflowers face east?", "长成的向日葵为什么朝东？"],
+          ["The morning sun makes the flower warm, and bees like warm flowers", "晨光让花变暖，蜜蜂喜欢暖和的花"],
+          [
+            ["They are too tired to move", "它们累得动不了"],
+            ["The wind comes from the east", "风从东边来"],
+          ],
+          [
+            '"Scientists think that the morning sun makes the flower warm, and bees like to visit warm flowers."',
+            "科学家认为晨光让花变暖，而蜜蜂喜欢去暖和的花。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-trees-that-stand-in-the-sea",
+      title: ["Trees That Stand in the Sea", "站在海里的树"],
+      body: `Most trees die if you put them in salt water. But mangroves are different. These trees grow along tropical coasts, where the sea meets the land. Twice a day, the tide comes in and covers their roots with sea water. Then it goes out again.
+
+Mangroves have special ways to live in salt water. Some of them stop most of the salt at their roots. Others push salt out through their leaves. If you lick a leaf, it tastes salty!
+
+Their roots are amazing. Many mangroves stand on long roots that go down into the mud like legs. Some have roots that grow up out of the mud, like small sticks. These help the tree breathe, because the mud has very little air.
+
+Mangroves are very important. Their roots make a safe home for young fish, crabs and shrimps. Birds and monkeys live in the branches.
+
+They also protect people. When big storms come, the mangroves slow down the waves and the wind. Villages behind mangroves are often much safer.
+
+But many mangrove forests have been cut down for farms and hotels. Today, many countries are planting them again. In southern China, people have planted large mangrove forests along the coast.`,
+      names: ["China"],
+      glossed: [
+        "mangroves",
+        "mangrove",
+        "tropical",
+        "coasts",
+        "tide",
+        "roots",
+        "lick",
+        "salty",
+        "amazing",
+        "mud",
+        "sticks",
+        "breathe",
+        "crabs",
+        "shrimps",
+        "branches",
+        "protect",
+        "storms",
+        "southern",
+        "coast",
+      ],
+      questions: [
+        [
+          ["How do some mangroves get rid of salt?", "有些红树怎样排出盐分？"],
+          ["They push it out through their leaves", "从叶子排出去"],
+          [
+            ["They drink fresh water", "喝淡水"],
+            ["They put it in the ground", "埋到地下"],
+          ],
+          ['"Others push salt out through their leaves."', "另一些把盐从叶子排出去。"],
+        ],
+        [
+          ["Why do some roots grow up out of the mud?", "为什么有些根从泥里往上长？"],
+          ["To help the tree breathe", "帮助树呼吸"],
+          [
+            ["To catch fish", "抓鱼"],
+            ["To hold birds", "托住小鸟"],
+          ],
+          ['"These help the tree breathe, because the mud has very little air."', "它们帮助树呼吸，因为泥里空气很少。"],
+        ],
+        [
+          ["How do mangroves protect people?", "红树林怎样保护人们？"],
+          ["They slow down storm waves and wind", "减弱风暴的海浪和风"],
+          [
+            ["They stop the rain", "挡住雨"],
+            ["They make the sea warm", "让海变暖"],
+          ],
+          ['"When big storms come, the mangroves slow down the waves and the wind."', "大风暴来时，红树林会减弱海浪和风。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-flowers-after-the-rain",
+      title: ["Flowers After the Rain", "雨后的花"],
+      body: `Deserts are some of the driest places on Earth. For most of the year, they look brown and empty. Some deserts get almost no rain for years. But in a few deserts, something amazing happens after heavy rain. Within a few days, the ground becomes covered with flowers.
+
+How is this possible? The answer is in the seeds. Many desert plants live a very short life. When it rains, they grow from seed, make flowers and make new seeds, all in a few weeks. Then they die. Their seeds fall to the ground and wait. They can wait for years, even decades, until the next big rain comes.
+
+The seeds are clever. Many of them have a covering that stops them from growing after a small rain. Only a lot of rain can wash it away. This is important. If the seeds grew after a small rain, the plants would die before they could make new seeds.
+
+In the Atacama Desert in Chile, one of the driest places in the world, this happens every few years. People call it the "flowering desert". Pink, purple, yellow and white flowers cover the land for kilometers.
+
+Visitors come from far away to see it. Then the flowers disappear, and the desert waits again.`,
+      names: ["Earth", "Atacama", "Desert", "Chile"],
+      glossed: [
+        "deserts",
+        "driest",
+        "amazing",
+        "within",
+        "possible",
+        "seeds",
+        "seed",
+        "decades",
+        "covering",
+        "flowering",
+        "pink",
+        "purple",
+        "kilometers",
+        "visitors",
+        "disappear",
+      ],
+      questions: [
+        [
+          ["What happens in some deserts after heavy rain?", "有些沙漠下大雨后会怎样？"],
+          ["The ground becomes covered with flowers", "地面开满了花"],
+          [
+            ["The desert becomes a lake", "沙漠变成湖"],
+            ["The sand turns black", "沙子变黑"],
+          ],
+          ['"Within a few days, the ground becomes covered with flowers."', "几天之内，地面就开满了花。"],
+        ],
+        [
+          ["How long can the seeds wait?", "种子能等多久？"],
+          ["For years, even decades", "好几年，甚至几十年"],
+          [
+            ["One day", "一天"],
+            ["One week", "一周"],
+          ],
+          ['"They can wait for years, even decades, until the next big rain comes."', "它们能等好几年，甚至几十年，直到下一场大雨来临。"],
+        ],
+        [
+          ["Why do the seeds not grow after a small rain?", "种子为什么在小雨后不发芽？"],
+          ["Their covering stops them", "它们的外壳阻止它们发芽"],
+          [
+            ["They are too cold", "它们太冷"],
+            ["Birds eat them", "鸟吃掉它们"],
+          ],
+          ['"Many of them have a covering that stops them from growing after a small rain."', "很多种子有一层外壳，阻止它们在小雨后发芽。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2786,5 +2786,167 @@ But everyone felt like a winner. Our street is not gray anymore. And this year, 
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-umbrella-stand",
+      title: ["The Umbrella Stand", "雨伞架"],
+      body: `Have you ever left home in the morning under a blue sky, and then it started to rain in the afternoon? In our neighborhood, we have a simple answer: the umbrella stand.
+
+It stands outside the small shop at the corner of our street. Mrs Fang, who owns the shop, started it three years ago. One rainy day, she saw an old man waiting under the roof of her shop for an hour. He had no umbrella and could not go home. "That gave me the idea," she says.
+
+She put a tall basket outside her shop and filled it with old umbrellas. Then she wrote a sign: "Need an umbrella? Take one! Please bring it back when the rain stops." At first, she thought that people would not bring them back. But most people did. Some people even brought extra umbrellas that they did not need.
+
+Now there are usually fifteen or twenty umbrellas in the basket, in all colors and sizes. Children take the small ones with cartoon pictures. Mrs Fang checks them every week and fixes the broken ones.
+
+Last month, a young woman brought back an umbrella with a box of cakes and a note: "Thank you! You saved my new shoes!"
+
+"A street is like a family," says Mrs Fang. "We look after each other."`,
+      names: ["Mrs", "Fang"],
+      glossed: ["umbrella", "umbrellas", "stand", "neighborhood", "owns", "basket", "sign", "extra", "sizes", "cartoon"],
+      questions: [
+        [
+          ["What gave Mrs Fang the idea?", "什么让方阿姨想到了这个主意？"],
+          ["An old man waited an hour under her roof with no umbrella", "一位老人没带伞，在她店檐下等了一小时"],
+          [
+            ["She had too many umbrellas to sell", "她有太多伞卖不出去"],
+            ["Her friend told her about it", "朋友告诉她的"],
+          ],
+          [
+            '"One rainy day, she saw an old man waiting under the roof of her shop for an hour. He had no umbrella and could not go home."',
+            "一个雨天，她看到一位老人在她店檐下等了一个小时，他没带伞，回不了家。",
+          ],
+        ],
+        [
+          ["What does the sign ask people to do?", "牌子上请人们做什么？"],
+          ["Bring the umbrella back when the rain stops", "雨停后把伞还回来"],
+          [
+            ["Pay ten yuan", "付十元"],
+            ["Buy something in the shop", "在店里买东西"],
+          ],
+          ['"Please bring it back when the rain stops."', "雨停后请还回来。"],
+        ],
+        [
+          ["What did the young woman bring with the umbrella?", "那位年轻女子还伞时带了什么？"],
+          ["A box of cakes and a note", "一盒蛋糕和一张纸条"],
+          [
+            ["New shoes", "新鞋"],
+            ["A new umbrella", "一把新伞"],
+          ],
+          ['"A young woman brought back an umbrella with a box of cakes and a note."', "一位年轻女子还伞时带了一盒蛋糕和一张纸条。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-board-by-the-lift",
+      title: ["The Board by the Lift", "电梯旁的告示板"],
+      body: `Next to the lift on the ground floor of our building, there is a small board. At first, it only had boring notices: "Water will be off on Tuesday." But now it is the most interesting place in the building.
+
+It started with a lost glove. Someone found a small red glove on the stairs and pinned it on the board with a note: "Is this yours?" The next day, it was gone. Under it, someone had written: "Thank you! My daughter was very happy."
+
+After that, people began to use the board for everything. Lost keys, lost toys and a lost library card all found their owners. Then people started to offer things. "Free: a baby bed, good as new." "I can help with maths homework." "Does anyone want tomato plants? I have too many."
+
+Some notes were just kind. One said, "To the person who carried my shopping up four floors last week: thank you. You made my day."
+
+My favorite note came in December. A little boy wrote, "I lost my front tooth. If you find it, please give it back. I need it for the tooth fairy."
+
+Everyone laughed. The next morning, someone had pinned a paper tooth on the board.`,
+      glossed: ["lift", "boring", "notices", "glove", "pinned", "daughter", "owners", "offer", "maths", "homework", "fairy"],
+      questions: [
+        [
+          ["What was the first lost thing on the board?", "告示板上第一样失物是什么？"],
+          ["A small red glove", "一只红色小手套"],
+          [
+            ["A set of keys", "一串钥匙"],
+            ["A library card", "一张借书卡"],
+          ],
+          [
+            '"Someone found a small red glove on the stairs and pinned it on the board with a note: "Is this yours?""',
+            "有人在楼梯上捡到一只红色小手套，把它钉在告示板上，附了一张纸条：“这是你的吗？”",
+          ],
+        ],
+        [
+          ["What did one note offer?", "有一张纸条提供什么？"],
+          ["Help with maths homework", "帮忙辅导数学作业"],
+          [
+            ["A new car", "一辆新车"],
+            ["A free holiday", "一次免费度假"],
+          ],
+          ['""I can help with maths homework.""', "“我可以帮忙辅导数学作业。”"],
+        ],
+        [
+          ["What did someone pin on the board for the little boy?", "有人在告示板上为小男孩钉了什么？"],
+          ["A paper tooth", "一颗纸做的牙齿"],
+          [
+            ["His real tooth", "他真正的牙齿"],
+            ["A toy", "一个玩具"],
+          ],
+          ['"The next morning, someone had pinned a paper tooth on the board."', "第二天早上，有人在告示板上钉了一颗纸做的牙齿。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-forgotten-bikes",
+      title: ["The Forgotten Bikes", "被遗忘的自行车"],
+      body: `Behind our building, there is a bike shed. For years, it was so full that nobody could use it. There were more than forty bikes inside, and most of them were covered in dust. Their tyres were flat, and some had no seats. Nobody knew who they belonged to.
+
+Last spring, our neighbor Mrs. Kim decided to do something. She put a notice on every bike: "If this is your bike, please take it out by the end of May. If not, we will give it away."
+
+By June, only eight people had taken their bikes. The other bikes were forgotten. Some of the owners had probably moved away years ago.
+
+Then Mrs. Kim had a better idea than throwing them away. Her son, Leo, likes fixing bikes. On Saturdays, he and some other teenagers from our building started to repair them. Older neighbors gave them tools. They fixed the brakes, changed the tyres and painted the frames.
+
+In three months, they repaired twenty-two bikes. They gave them to a school for children from poor families. Some bikes were too broken to fix, so they used the parts for the others.
+
+Now the bike shed has space again. And Leo has started a small bike repair club on Saturdays.`,
+      names: ["Mrs", "Kim", "Leo"],
+      glossed: [
+        "shed",
+        "dust",
+        "tyres",
+        "belonged",
+        "notice",
+        "owners",
+        "probably",
+        "teenagers",
+        "repair",
+        "tools",
+        "brakes",
+        "frames",
+        "repaired",
+        "space",
+        "club",
+      ],
+      questions: [
+        [
+          ["What was the problem with the bike shed?", "自行车棚有什么问题？"],
+          ["It was full of old bikes", "堆满了旧自行车"],
+          [
+            ["It had no roof", "没有屋顶"],
+            ["It was locked", "被锁上了"],
+          ],
+          ['"For years, it was so full that nobody could use it."', "多年来，它满得没人能用。"],
+        ],
+        [
+          ["Who repaired the bikes?", "谁修了这些自行车？"],
+          ["Leo and other teenagers", "利奥和其他青少年"],
+          [
+            ["A bike shop", "一家自行车店"],
+            ["The school", "学校"],
+          ],
+          [
+            '"On Saturdays, he and some other teenagers from our building started to repair them."',
+            "每个星期六，他和楼里的其他一些青少年开始修理它们。",
+          ],
+        ],
+        [
+          ["Where did the repaired bikes go?", "修好的自行车去了哪里？"],
+          ["To a school for children from poor families", "一所贫困家庭孩子的学校"],
+          [
+            ["To a shop", "一家商店"],
+            ["Back to the shed", "回到车棚"],
+          ],
+          ['"They gave them to a school for children from poor families."', "他们把车送给了一所贫困家庭孩子的学校。"],
+        ],
+      ],
+    }),
   ],
 };

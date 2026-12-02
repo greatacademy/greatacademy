@@ -2944,5 +2944,230 @@ Leave the buns for fifteen minutes. Then steam them for about fifteen minutes. D
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-dim-sum-in-guangzhou",
+      title: ["Dim Sum in Guangzhou", "广州早茶"],
+      body: `In Guangzhou, people do not just eat breakfast. They "drink morning tea". On weekend mornings, families go to big, noisy restaurants and spend two or three hours eating dim sum and drinking tea together.
+
+Dim sum are small dishes. They usually come in small bamboo baskets or on little plates, with three or four pieces in each. Everyone at the table shares them, so you can try many different dishes.
+
+My uncle lives in Guangzhou, and last summer he took us to his favorite tea house. First, the waiter asked what tea we wanted. My uncle chose a dark, strong tea. Then we marked the dishes we wanted on a paper menu.
+
+Soon, the table was full. There were shrimp dumplings with thin, clear skin, so you could see the pink shrimp inside. There were soft white buns filled with sweet barbecue pork. There were rice rolls with soy sauce, chicken feet and little egg tarts. My favorite was the shrimp dumplings. I ate six!
+
+There is also a polite custom. When someone pours tea for you, you tap two fingers on the table to say thank you. My uncle said this custom comes from an old story about an emperor who traveled in secret.
+
+We left the restaurant at eleven, very full and very happy.`,
+      names: ["Guangzhou"],
+      glossed: [
+        "dim",
+        "sum",
+        "noisy",
+        "dishes",
+        "bamboo",
+        "baskets",
+        "waiter",
+        "marked",
+        "shrimp",
+        "dumplings",
+        "pink",
+        "buns",
+        "barbecue",
+        "pork",
+        "rolls",
+        "soy",
+        "sauce",
+        "tarts",
+        "polite",
+        "custom",
+        "pours",
+        "tap",
+        "emperor",
+        "secret",
+      ],
+      questions: [
+        [
+          ["How long do families spend at morning tea?", "一家人喝早茶要花多长时间？"],
+          ["Two or three hours", "两三个小时"],
+          [
+            ["Ten minutes", "十分钟"],
+            ["The whole day", "一整天"],
+          ],
+          [
+            '"On weekend mornings, families go to big, noisy restaurants and spend two or three hours eating dim sum and drinking tea together."',
+            "周末早上，一家人去热闹的大酒楼，花两三个小时一起吃点心、喝茶。",
+          ],
+        ],
+        [
+          ["Why can you see the shrimp inside the dumplings?", "为什么能看到虾饺里的虾？"],
+          ["The skin is thin and clear", "饺皮又薄又透明"],
+          [
+            ["The dumplings are open", "饺子是开口的"],
+            ["The shrimp is on top", "虾在上面"],
+          ],
+          [
+            '"There were shrimp dumplings with thin, clear skin, so you could see the pink shrimp inside."',
+            "有薄而透明的虾饺，能看到里面粉色的虾。",
+          ],
+        ],
+        [
+          ["What do you do when someone pours tea for you?", "别人给你倒茶时你要做什么？"],
+          ["Tap two fingers on the table", "用两根手指轻敲桌面"],
+          [
+            ["Stand up and bow", "站起来鞠躬"],
+            ["Pour tea for the waiter", "给服务员倒茶"],
+          ],
+          [
+            '"When someone pours tea for you, you tap two fingers on the table to say thank you."',
+            "别人给你倒茶时，用两根手指轻敲桌面表示感谢。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-two-minute-omelet",
+      title: ["The Two-Minute Omelet", "两分钟煎蛋卷"],
+      body: `An omelet is one of the fastest hot meals you can make. You only need eggs, a little butter and a pan. With practice, you can make one in about two minutes.
+
+The word "omelet" comes from French. In France, a good omelet is soft and yellow, with no brown color on the outside. Many famous chefs say that you can tell a good cook by the omelet they make.
+
+Here is how to make one. Break two or three eggs into a bowl. Add a little salt and beat them with a fork until the yellow and white are completely mixed.
+
+Heat a small pan over a medium heat and add a piece of butter. When the butter stops making bubbles, pour in the eggs. Let them cook for a few seconds. Then move the pan and stir the eggs gently with a fork, so the cooked parts move to the middle and the raw egg fills the spaces.
+
+When the eggs are almost cooked, but still a little wet on top, stop stirring. Add a filling if you like: cheese, ham, mushrooms or herbs. Fold the omelet in half and slide it onto a plate.
+
+Do not cook it too long. The eggs keep cooking on the plate.`,
+      names: ["French", "France"],
+      glossed: [
+        "omelet",
+        "pan",
+        "chefs",
+        "beat",
+        "fork",
+        "completely",
+        "medium",
+        "bubbles",
+        "pour",
+        "stir",
+        "gently",
+        "raw",
+        "spaces",
+        "stirring",
+        "filling",
+        "cheese",
+        "ham",
+        "mushrooms",
+        "herbs",
+        "fold",
+        "slide",
+      ],
+      questions: [
+        [
+          ["What does a good French omelet look like?", "好的法式煎蛋卷是什么样的？"],
+          ["Soft and yellow with no brown color", "软软的、黄色的，没有焦色"],
+          [
+            ["Hard and brown", "硬硬的、褐色的"],
+            ["Thin and crispy", "薄而脆"],
+          ],
+          [
+            '"In France, a good omelet is soft and yellow, with no brown color on the outside."',
+            "在法国，好的煎蛋卷是软的、黄色的，外面没有焦色。",
+          ],
+        ],
+        [
+          ["When should you pour in the eggs?", "什么时候倒入鸡蛋？"],
+          ["When the butter stops making bubbles", "黄油不再冒泡时"],
+          [
+            ["Before you add the butter", "放黄油之前"],
+            ["When the pan is cold", "锅冷的时候"],
+          ],
+          ['"When the butter stops making bubbles, pour in the eggs."', "黄油不再冒泡时，倒入鸡蛋。"],
+        ],
+        [
+          ["Why should you not cook it too long?", "为什么不要煎太久？"],
+          ["The eggs keep cooking on the plate", "鸡蛋在盘子里还会继续熟"],
+          [
+            ["The pan will break", "锅会坏"],
+            ["The cheese will run away", "奶酪会流走"],
+          ],
+          ['"The eggs keep cooking on the plate."', "鸡蛋在盘子里还会继续熟。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-noodles-pulled-by-hand",
+      title: ["Noodles Pulled by Hand", "手工拉面"],
+      body: `In a noodle shop in Lanzhou, a cook takes a ball of dough. He pulls it long, folds it in half and pulls it again. Fold, pull, fold, pull. Each time, the number of noodles doubles. After about seven pulls, there are more than a hundred thin noodles in his hands. It takes less than a minute. Then he drops them into boiling water.
+
+These are hand-pulled noodles. Lanzhou, in northwest China, is famous for them. A bowl of Lanzhou beef noodles has clear beef soup, thin slices of beef, white radish, red chili oil and green coriander. Many people in Lanzhou eat it for breakfast.
+
+The dough is made of wheat flour, water and salt. Many cooks also add a special kind of alkaline water. This makes the dough stretchy, so it does not break when it is pulled.
+
+The secret is the kneading. The cook kneads the dough for a long time and then lets it rest. A good cook can feel when the dough is ready.
+
+Customers can choose the shape of their noodles: very thin, thin, thick, wide or flat. The cook makes each kind with a different way of pulling.
+
+It looks easy when an expert does it. But if you try it at home, your noodles will probably break!`,
+      names: ["Lanzhou", "China"],
+      glossed: [
+        "dough",
+        "folds",
+        "fold",
+        "doubles",
+        "pulls",
+        "boiling",
+        "hand-pulled",
+        "northwest",
+        "beef",
+        "slices",
+        "radish",
+        "chili",
+        "coriander",
+        "wheat",
+        "flour",
+        "alkaline",
+        "stretchy",
+        "secret",
+        "kneading",
+        "kneads",
+        "customers",
+        "thick",
+        "expert",
+        "probably",
+      ],
+      questions: [
+        [
+          ["How many pulls make more than a hundred noodles?", "拉几次能拉出一百多根面条？"],
+          ["About seven", "大约七次"],
+          [
+            ["About seventy", "大约七十次"],
+            ["Two", "两次"],
+          ],
+          [
+            '"After about seven pulls, there are more than a hundred thin noodles in his hands."',
+            "大约拉七次后，他手里就有一百多根细面条了。",
+          ],
+        ],
+        [
+          ["What makes the dough stretchy?", "什么让面团有弹性？"],
+          ["A special kind of alkaline water", "一种特别的碱水"],
+          [
+            ["Sugar", "糖"],
+            ["Eggs", "鸡蛋"],
+          ],
+          ['"Many cooks also add a special kind of alkaline water."', "很多厨师还加一种特别的碱水。"],
+        ],
+        [
+          ["What happens if you try at home?", "在家试会怎样？"],
+          ["Your noodles will probably break", "面条很可能会断"],
+          [
+            ["You will make perfect noodles", "你能做出完美的面条"],
+            ["The dough will turn red", "面团会变红"],
+          ],
+          ['"But if you try it at home, your noodles will probably break!"', "但如果你在家试，面条很可能会断！"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2781,5 +2781,205 @@ The Wang family tried this for one month. They wrote a list every week and did n
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-school-auction",
+      title: ["The School Auction", "学校拍卖会"],
+      body: `Every December, our school has an auction to collect money for the school library. At an auction, things are not sold for a fixed price. Instead, people offer money, and the person who offers the most gets the thing.
+
+Before the auction, students and parents give things to sell. This year, there were paintings by students, a cake in the shape of the school, a football signed by a famous player and a weekend at a hotel by the sea. There was even "Be the headteacher for a day"!
+
+The auction was in the school hall. Our music teacher, Mr Gao, was the auctioneer. He stood at the front with a small wooden hammer. "Next, a painting of the school garden, by Lucy in Class Four. Who will start at fifty yuan?" A father put up his hand. "Sixty?" Another hand went up. "Seventy? Eighty?" In the end, it was sold for two hundred and twenty yuan. Mr Gao hit the table with his hammer and said, "Sold!" Lucy was very proud.
+
+The most exciting moment was the football. Two fathers kept offering more and more. Everyone was watching. In the end, it was sold for three thousand yuan!
+
+In total, the auction collected more than forty thousand yuan. The library will buy over a thousand new books.`,
+      names: ["December", "Mr", "Gao", "Lucy", "Class"],
+      glossed: [
+        "auction",
+        "auctioneer",
+        "collect",
+        "collected",
+        "fixed",
+        "instead",
+        "offer",
+        "offers",
+        "offering",
+        "paintings",
+        "painting",
+        "signed",
+        "headteacher",
+        "hammer",
+        "yuan",
+        "proud",
+        "total",
+      ],
+      questions: [
+        [
+          ["How is an auction different from a normal shop?", "拍卖和普通商店有什么不同？"],
+          ["The person who offers the most money gets the thing", "出价最高的人得到东西"],
+          [
+            ["Everything is free", "所有东西都免费"],
+            ["You can only pay by card", "只能刷卡"],
+          ],
+          ['"Instead, people offer money, and the person who offers the most gets the thing."', "人们出价，出价最高的人得到东西。"],
+        ],
+        [
+          ["How much was the painting by Lucy sold for?", "露西的画卖了多少钱？"],
+          ["Two hundred and twenty yuan", "二百二十元"],
+          [
+            ["Fifty yuan", "五十元"],
+            ["Three thousand yuan", "三千元"],
+          ],
+          ['"In the end, it was sold for two hundred and twenty yuan."', "最后它以二百二十元成交。"],
+        ],
+        [
+          ["What will the money be used for?", "这笔钱用来做什么？"],
+          ["To buy new books for the library", "为图书馆买新书"],
+          [
+            ["To build a new hall", "建新礼堂"],
+            ["To pay the teachers", "给老师发工资"],
+          ],
+          ['"The library will buy over a thousand new books."', "图书馆将买一千多本新书。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-changing-money-for-a-trip",
+      title: ["Changing Money for a Trip", "出国换钱"],
+      body: `When you travel to another country, you usually need its money. In Japan, people use yen. In Britain, they use pounds. In many countries in Europe, they use the euro. To get this money, you need to change your money.
+
+The exchange rate tells you how much of one money you get for another. For example, the rate might say that one hundred yuan gets you about two thousand yen. Exchange rates change a little every day, and sometimes a lot.
+
+There are many places to change money: banks, special exchange shops, airports and machines. But the price is not always the same. Exchange shops at airports often give a poor rate, and they may also take a fee. You can lose a lot of money without noticing. Before you change money, compare the rates in a few places.
+
+Today, many travelers do not carry much cash. They pay with a card or a phone. This is easy, but check if your bank takes a fee for payments in another country.
+
+It is still a good idea to have a little cash for small shops, taxis and markets.
+
+Here is one more tip. Learn the rate before you go. Then you can quickly see if something is cheap or expensive.`,
+      names: ["Japan", "Britain", "Europe"],
+      glossed: [
+        "yen",
+        "pounds",
+        "euro",
+        "exchange",
+        "rate",
+        "rates",
+        "yuan",
+        "airports",
+        "machines",
+        "fee",
+        "noticing",
+        "compare",
+        "travelers",
+        "cash",
+        "payments",
+        "taxis",
+        "tip",
+      ],
+      questions: [
+        [
+          ["What money do people use in Japan?", "日本人用什么货币？"],
+          ["Yen", "日元"],
+          [
+            ["Pounds", "英镑"],
+            ["Euros", "欧元"],
+          ],
+          ['"In Japan, people use yen."', "在日本，人们用日元。"],
+        ],
+        [
+          ["Why should you be careful at airport exchange shops?", "在机场兑换店为什么要小心？"],
+          ["They often give a poor rate", "它们的汇率常常不好"],
+          [
+            ["They are always closed", "它们总是关门"],
+            ["They only take cards", "它们只收卡"],
+          ],
+          [
+            '"Exchange shops at airports often give a poor rate, and they may also take a fee."',
+            "机场的兑换店常常汇率不好，还可能收手续费。",
+          ],
+        ],
+        [
+          ["Why is it good to learn the rate before you go?", "为什么出发前要了解汇率？"],
+          ["To see quickly if something is cheap", "能很快看出东西便宜还是贵"],
+          [
+            ["To get a free ticket", "为了得到免费票"],
+            ["To speak the language", "为了会说当地语言"],
+          ],
+          ['"Then you can quickly see if something is cheap or expensive."', "这样你就能很快看出东西是便宜还是贵。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-the-lines-on-the-edge",
+      title: ["The Lines on the Edge", "硬币边上的纹路"],
+      body: `Look at the edge of some coins. You will see many small lines going around them. Why are they there? The answer goes back hundreds of years.
+
+In the past, coins were made of real gold and silver. A coin was worth the metal inside it. So some dishonest people found a way to steal. They cut or filed a very thin piece of metal from the edge of each coin. Then they used the coin as normal. But when they had cut small pieces from many coins, they could melt the pieces and sell the metal.
+
+This was called clipping, and it was a serious crime. The punishment was very hard.
+
+To stop it, people started to make coins with lines or patterns on the edge. If someone cut the edge, the lines would be gone, and everyone could see it. In England, the famous scientist Isaac Newton was in charge of making coins for some years. He worked hard to stop clipping and making fake coins.
+
+Today, coins are not made of gold or silver. Their metal is worth much less than the coin. So nobody clips them. But many coins still have lines on the edge. They also help blind people tell coins apart by touch.`,
+      names: ["England", "Isaac", "Newton"],
+      glossed: [
+        "edge",
+        "silver",
+        "worth",
+        "metal",
+        "dishonest",
+        "steal",
+        "filed",
+        "normal",
+        "melt",
+        "clipping",
+        "serious",
+        "crime",
+        "punishment",
+        "patterns",
+        "scientist",
+        "charge",
+        "fake",
+        "clips",
+        "blind",
+        "apart",
+      ],
+      questions: [
+        [
+          ["Why did some people cut the edges of coins?", "为什么有人切硬币的边？"],
+          ["To sell the metal", "为了卖金属"],
+          [
+            ["To make them look nice", "为了让它们好看"],
+            ["To make them lighter to carry", "为了让它们更好带"],
+          ],
+          [
+            '"But when they had cut small pieces from many coins, they could melt the pieces and sell the metal."',
+            "当他们从很多硬币上切下小块后，就能把这些碎块熔化，卖掉金属。",
+          ],
+        ],
+        [
+          ["How did lines on the edge stop clipping?", "边上的纹路怎样阻止剪边？"],
+          ["Everyone could see if the edge was cut", "边被剪过大家都能看出来"],
+          [
+            ["The lines made coins harder", "纹路让硬币更硬"],
+            ["The lines made coins bigger", "纹路让硬币更大"],
+          ],
+          [
+            '"If someone cut the edge, the lines would be gone, and everyone could see it."',
+            "如果有人剪了边，纹路就没了，大家都能看出来。",
+          ],
+        ],
+        [
+          ["How do the lines help blind people today?", "纹路今天怎样帮助盲人？"],
+          ["They help them tell coins apart by touch", "帮他们靠触摸分辨硬币"],
+          [
+            ["They help them read", "帮他们读书"],
+            ["They help them cross roads", "帮他们过马路"],
+          ],
+          ['"They also help blind people tell coins apart by touch."', "它们还能帮盲人靠触摸分辨硬币。"],
+        ],
+      ],
+    }),
   ],
 };

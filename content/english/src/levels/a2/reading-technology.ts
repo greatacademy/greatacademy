@@ -3042,5 +3042,211 @@ Today, people send more than three hundred billion emails every day. But be care
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-a-barcode-works",
+      title: ["Black and White Lines", "黑白线条"],
+      body: `Look at a bottle of water, a book or a box of cereal. Somewhere on it, you will find a small rectangle of black and white lines with numbers under it. This is a barcode.
+
+A barcode is a way of writing numbers that a machine can read quickly. The lines are different widths, and so are the white spaces between them. Each pattern of lines and spaces stands for a number. Most barcodes in shops have thirteen numbers. They show which country the product was registered in, which company made it, and which product it is.
+
+At the supermarket, the cashier passes each thing over a scanner. The scanner shines a red light on the barcode. Black lines take in the light, and white spaces send it back. The scanner reads the pattern and sends the number to a computer. The computer finds the name and price of the product in a second.
+
+The first product to be sold with a barcode was a packet of chewing gum, in the United States in 1974.
+
+Today, we also see square codes made of small black squares. A Japanese engineer invented them in 1994 to keep track of car parts. Now we use them with our phones to pay, to order food and to share contact details.`,
+      names: ["United", "States", "Japanese"],
+      glossed: [
+        "cereal",
+        "spaces",
+        "rectangle",
+        "barcode",
+        "barcodes",
+        "widths",
+        "pattern",
+        "product",
+        "registered",
+        "supermarket",
+        "cashier",
+        "scanner",
+        "shines",
+        "packet",
+        "chewing",
+        "gum",
+        "codes",
+        "squares",
+        "engineer",
+        "invented",
+        "track",
+        "contact",
+        "details",
+        "quickly",
+      ],
+      questions: [
+        [
+          ["What does each pattern of lines and spaces stand for?", "每组线条和空白代表什么？"],
+          ["A number", "一个数字"],
+          [
+            ["A color", "一种颜色"],
+            ["A price", "一个价格"],
+          ],
+          ['"Each pattern of lines and spaces stands for a number."', "每组线条和空白代表一个数字。"],
+        ],
+        [
+          ["What happens to the red light on the black lines?", "红光照到黑线上会怎样？"],
+          ["The black lines take in the light", "黑线吸收光"],
+          [
+            ["The black lines send it back", "黑线把光反射回去"],
+            ["The light turns green", "光变成绿色"],
+          ],
+          ['"Black lines take in the light, and white spaces send it back."', "黑线吸收光，白色空白把光反射回去。"],
+        ],
+        [
+          ["What was the first product sold with a barcode?", "第一个带条形码出售的商品是什么？"],
+          ["A packet of chewing gum", "一包口香糖"],
+          [
+            ["A bottle of water", "一瓶水"],
+            ["A car part", "一个汽车零件"],
+          ],
+          ['"The first product to be sold with a barcode was a packet of chewing gum."', "第一个带条形码出售的商品是一包口香糖。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-stairs-that-move",
+      title: ["Stairs That Move", "会动的楼梯"],
+      body: `In shopping malls, airports and subway stations, millions of people ride escalators every day. These moving stairs carry people up and down without any effort. But how do they work?
+
+An escalator is like a long loop. The steps are joined together in a chain that goes around and around. At the top, there is an electric motor that pulls the chain. The steps come up from under the floor at the bottom, travel up to the top and then go back down underneath, upside down, to start again.
+
+Each step has small wheels on two tracks. Near the top and the bottom, the tracks change shape so that the steps become flat. That is why you can get on and off easily. In the middle, the steps form stairs.
+
+The handrail moves at the same speed as the steps. It helps you keep your balance.
+
+The first working escalator was built in the United States more than a hundred years ago, as a ride at a beach park. People thought it was very exciting.
+
+To stay safe on an escalator, hold the handrail and stand still. Keep your feet away from the edges of the steps. Be careful with long scarves and shoe laces. And never run up an escalator that is going down!`,
+      names: ["United", "States"],
+      glossed: [
+        "stairs",
+        "malls",
+        "airports",
+        "subway",
+        "stations",
+        "escalators",
+        "effort",
+        "escalator",
+        "loop",
+        "joined",
+        "chain",
+        "electric",
+        "motor",
+        "underneath",
+        "upside",
+        "wheels",
+        "tracks",
+        "form",
+        "handrail",
+        "balance",
+        "exciting",
+        "edges",
+        "scarves",
+        "laces",
+      ],
+      questions: [
+        [
+          ["What pulls the chain of steps?", "什么拉动台阶链条？"],
+          ["An electric motor at the top", "顶部的电动机"],
+          [
+            ["People walking", "走路的人"],
+            ["Water", "水"],
+          ],
+          ['"At the top, there is an electric motor that pulls the chain."', "顶部有一台电动机拉动链条。"],
+        ],
+        [
+          ["Why do the steps become flat near the top and bottom?", "台阶为什么在顶部和底部变平？"],
+          ["So you can get on and off easily", "这样上下很方便"],
+          [
+            ["So they can stop", "这样它们能停下"],
+            ["So they look nice", "这样好看"],
+          ],
+          ['"That is why you can get on and off easily."', "所以你能轻松上下。"],
+        ],
+        [
+          ["What should you do on an escalator?", "乘扶梯时应该怎么做？"],
+          ["Hold the handrail and stand still", "扶好扶手，站稳"],
+          [
+            ["Run up and down", "跑上跑下"],
+            ["Sit on the steps", "坐在台阶上"],
+          ],
+          ['"To stay safe on an escalator, hold the handrail and stand still."', "为了安全，乘扶梯时要扶好扶手，站稳。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-how-a-thermometer-reads-heat",
+      title: ["How a Thermometer Reads Heat", "温度计怎样测量温度"],
+      body: `When you feel ill, your parents may check your temperature with a thermometer. A normal body temperature is about thirty-seven degrees. If it is higher than thirty-eight, you have a fever. This often means that your body is fighting an illness. But how does a thermometer know?
+
+Old thermometers are thin glass tubes with a red or blue liquid inside. When liquid gets warmer, it takes up a little more space. So it goes up in the tube. When it gets colder, it takes up less space and goes down. Numbers on the side of the tube show the temperature.
+
+In the past, many used mercury. It is a silver metal, but it is a liquid. But mercury is poisonous, and if the glass breaks, it is dangerous. So today most countries do not use mercury thermometers anymore.
+
+Digital thermometers use a small sensor. Heat changes it a little. A tiny chip reads the change and shows a number on the screen. Many of them beep when they are ready.
+
+Some thermometers do not even need to touch you. You point them at your forehead or your ear. They read the heat that comes from your body. These are very fast.`,
+      glossed: [
+        "tubes",
+        "thermometer",
+        "thermometers",
+        "temperature",
+        "normal",
+        "degrees",
+        "fever",
+        "tube",
+        "liquid",
+        "warmer",
+        "space",
+        "mercury",
+        "silver",
+        "metal",
+        "poisonous",
+        "anymore",
+        "digital",
+        "sensor",
+        "chip",
+        "screen",
+        "beep",
+        "forehead",
+      ],
+      questions: [
+        [
+          ["What is a normal body temperature?", "正常体温是多少？"],
+          ["About thirty-seven degrees", "大约三十七度"],
+          [
+            ["About forty-five degrees", "大约四十五度"],
+            ["About twenty degrees", "大约二十度"],
+          ],
+          ['"A normal body temperature is about thirty-seven degrees."', "正常体温大约是三十七度。"],
+        ],
+        [
+          ["Why does the liquid go up in the tube?", "液体为什么在管子里上升？"],
+          ["Warm liquid takes up more space", "液体变热后占的空间更大"],
+          [
+            ["The tube gets shorter", "管子变短了"],
+            ["Someone pushes it", "有人推它"],
+          ],
+          ['"When liquid gets warmer, it takes up a little more space."', "液体变热时，占的空间会大一点。"],
+        ],
+        [
+          ["Why do most countries not use mercury thermometers anymore?", "为什么大多数国家不再用水银温度计？"],
+          ["Mercury is poisonous", "水银有毒"],
+          [
+            ["Mercury is too expensive", "水银太贵"],
+            ["Mercury is too slow", "水银太慢"],
+          ],
+          ['"But mercury is poisonous, and if the glass breaks, it is dangerous."', "但水银有毒，如果玻璃破了，就很危险。"],
+        ],
+      ],
+    }),
   ],
 };
