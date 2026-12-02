@@ -2509,5 +2509,167 @@ Mrs. Petrova says, "Knitting is like friendship. You make it one stitch at a tim
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-too-much-noise",
+      title: ["Too Much Noise", "太吵了"],
+      body: `Last winter, a new family moved into the flat above ours. They had a boy called Leo, who was about fourteen. A week later, the noise started.
+
+Every evening, from about eight o'clock, we heard loud "boom, boom, boom" sounds from the ceiling. Leo was learning to play the drums! My little sister could not sleep, and my dad could not work. At first, we did not say anything. We did not want to be unfriendly to new neighbors.
+
+But after two weeks, my mom said, "We need to talk to them. But let's be kind." She made some cookies, and we went upstairs together.
+
+The mother of Leo opened the door. My mom said, "Welcome to the building! We brought you some cookies. We wanted to tell you that we can hear the drums very well. My little daughter goes to bed at eight."
+
+She was very sorry. "We did not know!" she said. Leo was a little embarrassed. They talked for a while, and they found a good answer. Leo now practices only from five to seven in the evening, and never on Sundays. His parents also put a thick carpet under the drums.
+
+Now the noise is much quieter. And sometimes, Leo plays the drums at the building party in summer. Everybody dances!`,
+      names: ["Leo"],
+      glossed: ["noise", "boom", "flat", "ceiling", "drums", "unfriendly", "cookies", "upstairs", "embarrassed", "carpet"],
+      questions: [
+        [
+          ["What was making the noise?", "是什么发出噪音？"],
+          ["Leo was learning to play the drums", "利奥在学打鼓"],
+          [
+            ["A dog was barking", "一只狗在叫"],
+            ["People were building a wall", "人们在砌墙"],
+          ],
+          ['"Leo was learning to play the drums!"', "利奥在学打鼓！"],
+        ],
+        [
+          ["Why did the family wait before talking to the neighbors?", "这家人为什么等了一阵才去找邻居？"],
+          ["They did not want to be unfriendly", "他们不想显得不友好"],
+          [
+            ["They were on holiday", "他们去度假了"],
+            ["They liked the noise", "他们喜欢那声音"],
+          ],
+          ['"We did not want to be unfriendly to new neighbors."', "我们不想对新邻居不友好。"],
+        ],
+        [
+          ["When does Leo practice now?", "利奥现在什么时候练习？"],
+          ["From five to seven in the evening, not on Sundays", "晚上五点到七点，周日不练"],
+          [
+            ["Late at night", "深夜"],
+            ["Only on Sundays", "只在周日"],
+          ],
+          [
+            '"Leo now practices only from five to seven in the evening, and never on Sundays."',
+            "利奥现在只在晚上五点到七点练习，周日从不练。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-baby-next-door",
+      title: ["The Baby Next Door", "隔壁的宝宝"],
+      body: `In March, a young couple moved into the flat next to ours. In May, they had a baby girl. And then the crying started.
+
+The baby cried at night, almost every night. Our walls are thin, so we heard everything. At two in the morning, at four in the morning, the crying went on and on. My little brother could not sleep. My dad was tired at work. Some neighbors said we should complain.
+
+My mother had a different idea. "When you were a baby, you cried every night too," she told me. "We were so tired that we almost cried with you."
+
+One afternoon, she knocked on their door with a pot of chicken soup. The young mother opened it. She looked very tired, and her eyes were red. "I am so sorry about the noise," she said quietly. "We try everything, but she does not stop."
+
+My mother went in and held the baby for an hour so the young mother could sleep. After that, she visited every few days. She showed them how to wrap the baby in a blanket, and she sang her old songs.
+
+Slowly, the baby started to sleep better. Now she is one year old, and she waves at me on the stairs.`,
+      glossed: ["couple", "flat", "crying", "complain", "knocked", "quietly", "wrap", "blanket", "waves"],
+      questions: [
+        [
+          ["Why could the family hear the baby?", "这家人为什么能听到宝宝哭？"],
+          ["The walls are thin", "墙很薄"],
+          [
+            ["The baby lived with them", "宝宝和他们住在一起"],
+            ["The windows were open", "窗户开着"],
+          ],
+          ['"Our walls are thin, so we heard everything."', "我们的墙很薄，所以什么都听得见。"],
+        ],
+        [
+          ["What did the mother bring to the neighbors?", "妈妈给邻居带了什么？"],
+          ["A pot of chicken soup", "一锅鸡汤"],
+          [
+            ["A cake", "一个蛋糕"],
+            ["A letter", "一封信"],
+          ],
+          ['"One afternoon, she knocked on their door with a pot of chicken soup."', "一天下午，她端着一锅鸡汤敲了他们的门。"],
+        ],
+        [
+          ["Why did the mother hold the baby for an hour?", "妈妈为什么抱了宝宝一个小时？"],
+          ["So the young mother could sleep", "让年轻的妈妈能睡一会儿"],
+          [
+            ["Because the baby was hungry", "因为宝宝饿了"],
+            ["Because she wanted a baby", "因为她想要一个宝宝"],
+          ],
+          [
+            '"My mother went in and held the baby for an hour so the young mother could sleep."',
+            "妈妈进去抱了宝宝一个小时，好让年轻的妈妈睡一觉。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-drill-next-door",
+      title: ["The Drill Next Door", "隔壁的电钻"],
+      body: `In September, the family upstairs started to repair their flat. They wanted a new kitchen, a new bathroom and new floors. That meant noise: drills, hammers and saws, all day long.
+
+At first, everyone was patient. But the work went on for weeks. The noise started at seven in the morning, even on Sundays. Mrs. Ahmed, who works at night in a hospital, could not sleep in the day. A baby on the fourth floor cried every time the drilling started. My brother could not do his homework.
+
+People started to complain in the building chat group. Some messages were angry. "This is too much!" one person wrote.
+
+Then Mr. Park, a retired teacher, suggested a meeting. The family from upstairs came, and so did the workers. They said sorry. They did not know about Mrs. Ahmed or the baby.
+
+Together, everyone agreed on some rules. Noisy work only from nine in the morning to twelve, and from two to six in the afternoon. No noisy work on Sundays. The family also promised to finish in one more month.
+
+They kept their promise. When the work was finished, they invited everyone to see their new kitchen, and they gave each family a box of sweets.`,
+      names: ["Mrs", "Ahmed", "Mr", "Park"],
+      glossed: [
+        "upstairs",
+        "sweets",
+        "repair",
+        "flat",
+        "drills",
+        "hammers",
+        "saws",
+        "patient",
+        "drilling",
+        "homework",
+        "complain",
+        "chat",
+        "retired",
+        "suggested",
+        "rules",
+        "noisy",
+        "promised",
+        "promise",
+      ],
+      questions: [
+        [
+          ["Why could Mrs. Ahmed not sleep in the day?", "艾哈迈德太太为什么白天睡不着？"],
+          ["She works at night and the noise woke her", "她上夜班，噪音吵醒她"],
+          [
+            ["She was ill", "她病了"],
+            ["Her baby cried", "她的宝宝哭了"],
+          ],
+          ['"Mrs. Ahmed, who works at night in a hospital, could not sleep in the day."', "艾哈迈德太太在医院上夜班，白天睡不着。"],
+        ],
+        [
+          ["Who suggested a meeting?", "谁建议开个会？"],
+          ["Mr. Park, a retired teacher", "退休老师朴先生"],
+          [
+            ["The family upstairs", "楼上的一家人"],
+            ["The workers", "工人们"],
+          ],
+          ['"Then Mr. Park, a retired teacher, suggested a meeting."', "后来，退休老师朴先生建议开个会。"],
+        ],
+        [
+          ["When was noisy work not allowed?", "什么时候不允许有噪音的施工？"],
+          ["On Sundays", "星期天"],
+          [
+            ["On Mondays", "星期一"],
+            ["In the afternoon", "下午"],
+          ],
+          ['"No noisy work on Sundays."', "星期天不能有噪音的施工。"],
+        ],
+      ],
+    }),
   ],
 };

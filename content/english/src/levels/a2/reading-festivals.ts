@@ -2542,5 +2542,194 @@ Today, some people worry about the rivers. Krathongs made of foam can harm the w
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-song-festival-of-the-zhuang",
+      title: ["The Song Festival", "壮族三月三"],
+      body: `In Guangxi, in the south of China, there is a big festival on the third day of the third month of the Chinese year. It is the festival of the Zhuang people, and it is called "Three March Three". It is a festival of songs.
+
+The Zhuang people have a long tradition of singing. In the past, young men and women met at song fairs in the hills. A group of boys sang a question, and a group of girls sang an answer. Then the boys answered again. These singing games could go on for hours. Sometimes, young people found a husband or a wife in this way!
+
+Today, the festival is still full of music. People wear their best traditional clothes, sing folk songs and dance. In many towns, there are big singing competitions on the stage.
+
+Food is also important. Families make rice in five colors: black, red, yellow, purple and white. The colors come from plants, not from paint. People also boil colorful eggs and give them to friends.
+
+Another custom is throwing a cloth ball. The ball is beautifully made by hand, with long, bright ribbons. Young people throw it to each other in games.
+
+Since 2014, people in Guangxi have two days off school and work for the festival, so everyone can join in.`,
+      names: ["Guangxi", "China", "Chinese", "Zhuang"],
+      glossed: [
+        "tradition",
+        "fairs",
+        "husband",
+        "traditional",
+        "folk",
+        "competitions",
+        "stage",
+        "purple",
+        "boil",
+        "colorful",
+        "custom",
+        "beautifully",
+        "ribbons",
+        "cloth",
+      ],
+      questions: [
+        [
+          ["When is the Zhuang song festival?", "壮族三月三在什么时候？"],
+          ["On the third day of the third month of the Chinese year", "农历三月初三"],
+          [
+            ["On the first day of the year", "正月初一"],
+            ["In the summer holiday", "暑假"],
+          ],
+          ['"There is a big festival on the third day of the third month of the Chinese year."', "在农历三月初三有一个盛大的节日。"],
+        ],
+        [
+          ["How did the singing games work in the past?", "过去的对歌游戏是怎样的？"],
+          ["Boys sang a question and girls sang an answer", "男孩唱问，女孩唱答"],
+          [
+            ["Everyone sang the same song", "所有人唱同一首歌"],
+            ["Only old people sang", "只有老人唱"],
+          ],
+          ['"A group of boys sang a question, and a group of girls sang an answer."', "一群男孩唱出问题，一群女孩唱出回答。"],
+        ],
+        [
+          ["Where do the colors of the rice come from?", "米饭的颜色来自哪里？"],
+          ["From plants", "来自植物"],
+          [
+            ["From paint", "来自颜料"],
+            ["From the eggs", "来自鸡蛋"],
+          ],
+          ['"The colors come from plants, not from paint."', "颜色来自植物，而不是颜料。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-dancing-for-the-ancestors",
+      title: ["Dancing for the Ancestors", "为祖先跳舞"],
+      body: `In summer, many families in Japan have Obon. In most places, it is in the middle of August. People believe that during Obon, the spirits of their ancestors come back home to visit them.
+
+Before Obon, families clean their homes and the graves of their relatives. They put flowers, fruit and other food on a small table at home for the spirits.
+
+On the first evening, families light small fires or lanterns outside their homes. The light helps the spirits find the way back. Many people travel from the big cities to their home towns, so trains and roads are very busy at this time.
+
+The best part of Obon for many people is the bon dance. In parks, people dance in a big circle around a tall stage. Drummers play on the stage. Everyone can join in, old and young. People often wear a light summer kimono called a yukata. The dances are simple, and you can learn them by watching.
+
+On the last night, families say goodbye to the spirits. In some places, people put paper lanterns with candles on rivers. The lanterns float away slowly, carrying the spirits back.
+
+Obon is not a sad time. It is a time to remember, and to be together.`,
+      names: ["Japan", "Obon"],
+      glossed: [
+        "ancestors",
+        "spirits",
+        "graves",
+        "relatives",
+        "lanterns",
+        "bon",
+        "circle",
+        "stage",
+        "drummers",
+        "kimono",
+        "yukata",
+        "dances",
+        "simple",
+        "candles",
+        "float",
+      ],
+      questions: [
+        [
+          ["What do people believe about Obon?", "人们相信盂兰盆节会发生什么？"],
+          ["The spirits of ancestors come home", "祖先的灵魂回家"],
+          [
+            ["The sun stops for a day", "太阳停一天"],
+            ["Animals can talk", "动物会说话"],
+          ],
+          [
+            '"People believe that during Obon, the spirits of their ancestors come back home to visit them."',
+            "人们相信在盂兰盆节期间，祖先的灵魂会回家看望他们。",
+          ],
+        ],
+        [
+          ["Why do families light fires or lanterns?", "家人为什么点火或灯笼？"],
+          ["To help the spirits find the way back", "帮灵魂找到回家的路"],
+          [
+            ["To cook food", "做饭"],
+            ["To keep warm", "取暖"],
+          ],
+          ['"The light helps the spirits find the way back."', "光帮灵魂找到回家的路。"],
+        ],
+        [
+          ["What do people wear for the bon dance?", "人们跳盆舞时穿什么？"],
+          ["A light summer kimono", "轻薄的夏季和服"],
+          [
+            ["A heavy coat", "厚大衣"],
+            ["A sports shirt", "运动衫"],
+          ],
+          ['"People often wear a light summer kimono called a yukata."', "人们常穿一种叫浴衣的轻薄夏季和服。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-festival-of-the-sun",
+      title: ["The Festival of the Sun", "太阳节"],
+      body: `Every year on the twenty-fourth of June, the city of Cusco in Peru holds a huge festival called Inti Raymi. "Inti" means "sun" in Quechua, the old language of the Inca people. The festival celebrates the sun god.
+
+The Inca people lived in the Andes mountains of South America. For them, the sun was the most important god. It gave light, warmth and food. In June, the days are shortest in this part of the world. This is the winter solstice. The Inca held Inti Raymi at this time to ask the sun to come back and give a good harvest.
+
+After the Spanish took the land in the sixteenth century, the festival was stopped. For almost four hundred years, people did not hold it. Then, in 1944, people in Cusco brought it back.
+
+Today, hundreds of actors in bright costumes take part. One actor plays the Inca king. He is carried on a golden seat through the streets. Music plays, and people dance. The main ceremony takes place at an old stone fortress above the city, called Sacsayhuaman.
+
+Many thousands of people come to watch, from Peru and from all over the world. For the people of Cusco, it is a proud day to remember their history.`,
+      names: ["Cusco", "Peru", "Inti", "Raymi", "Quechua", "Inca", "Andes", "South", "America", "Spanish", "Sacsayhuaman"],
+      glossed: [
+        "celebrates",
+        "god",
+        "warmth",
+        "shortest",
+        "solstice",
+        "harvest",
+        "sixteenth",
+        "century",
+        "actors",
+        "costumes",
+        "actor",
+        "golden",
+        "ceremony",
+        "fortress",
+        "proud",
+      ],
+      questions: [
+        [
+          ['What does "Inti" mean?', "“Inti”是什么意思？"],
+          ["Sun", "太阳"],
+          [
+            ["Moon", "月亮"],
+            ["King", "国王"],
+          ],
+          ['""Inti" means "sun" in Quechua, the old language of the Inca people."', "在印加人的古老语言克丘亚语中，“Inti”的意思是“太阳”。"],
+        ],
+        [
+          ["Why did the Inca hold the festival in June?", "印加人为什么在六月举行这个节日？"],
+          ["To ask the sun to come back", "请太阳回来"],
+          [
+            ["Because it was very hot", "因为很热"],
+            ["To start the school year", "开始新学年"],
+          ],
+          [
+            '"The Inca held Inti Raymi at this time to ask the sun to come back and give a good harvest."',
+            "印加人在这个时候举行太阳节，请太阳回来，带来好收成。",
+          ],
+        ],
+        [
+          ["When did people in Cusco bring the festival back?", "库斯科人什么时候恢复了这个节日？"],
+          ["In 1944", "1944年"],
+          [
+            ["In the sixteenth century", "十六世纪"],
+            ["Last year", "去年"],
+          ],
+          ['"Then, in 1944, people in Cusco brought it back."', "后来，在1944年，库斯科人恢复了这个节日。"],
+        ],
+      ],
+    }),
   ],
 };

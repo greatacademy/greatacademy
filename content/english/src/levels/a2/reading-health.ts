@@ -2650,5 +2650,198 @@ But if you get many bruises without hitting anything, or if a bruise is very lar
         ],
       ],
     }),
+    passage({
+      id: "a2-health-why-we-need-vitamins",
+      title: ["Why We Need Vitamins", "我们为什么需要维生素"],
+      body: `Our bodies need many things from food. We need energy, and we need protein to grow. We also need very small amounts of special things called vitamins. Without them, we can get ill.
+
+Long ago, sailors on long trips often got a terrible illness. Their gums bled, their teeth fell out, and they felt very weak. Many of them died. In the eighteenth century, a doctor called James Lind found that lemons and oranges helped. Today we know why: these fruits have lots of vitamin C, and the sailors did not get any on their ships.
+
+Vitamin C also helps your body heal cuts. You can find it in oranges, kiwis, tomatoes, peppers and many green vegetables.
+
+Vitamin A is good for your eyes, especially in the dark. Carrots, sweet potatoes, eggs and green leafy vegetables have a lot of it.
+
+Vitamin D helps you build strong bones. It is special, because your body can make it when sunlight touches your skin. Fish and eggs also have some.
+
+So how can you get all the vitamins you need? Doctors say the best way is to eat many different foods, especially fruit and vegetables of different colors. Try to eat a "rainbow" every day! Most children who eat well do not need vitamin pills.`,
+      names: ["James", "Lind"],
+      glossed: [
+        "vitamins",
+        "vitamin",
+        "c",
+        "d",
+        "sunlight",
+        "protein",
+        "amounts",
+        "sailors",
+        "illness",
+        "gums",
+        "bled",
+        "heal",
+        "kiwis",
+        "peppers",
+        "especially",
+        "leafy",
+        "pills",
+      ],
+      questions: [
+        [
+          ["What helped the sailors?", "什么帮助了水手？"],
+          ["Lemons and oranges", "柠檬和橙子"],
+          [
+            ["More meat", "更多的肉"],
+            ["Cold water", "冷水"],
+          ],
+          ['"A doctor called James Lind found that lemons and oranges helped."', "一位叫詹姆斯·林德的医生发现柠檬和橙子有帮助。"],
+        ],
+        [
+          ["Which vitamin can your body make from sunlight?", "身体能借阳光制造哪种维生素？"],
+          ["Vitamin D", "维生素 D"],
+          [
+            ["Vitamin A", "维生素 A"],
+            ["Vitamin C", "维生素 C"],
+          ],
+          ['"It is special, because your body can make it when sunlight touches your skin."', "它很特别，因为阳光照到皮肤时身体能制造它。"],
+        ],
+        [
+          ["What is the best way to get all the vitamins you need?", "获取所需维生素的最好办法是什么？"],
+          ["Eat many different foods, especially fruit and vegetables", "吃多种食物，尤其是水果和蔬菜"],
+          [
+            ["Take vitamin pills every day", "每天吃维生素片"],
+            ["Eat only oranges", "只吃橙子"],
+          ],
+          [
+            '"Doctors say the best way is to eat many different foods, especially fruit and vegetables of different colors."',
+            "医生说最好的办法是吃多种食物，尤其是不同颜色的水果和蔬菜。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-when-your-head-hurts",
+      title: ["When Your Head Hurts", "头疼的时候"],
+      body: `Almost everyone gets a headache sometimes. Your head may feel tight, as if there is a band around it. Or it may hurt on one side, or behind your eyes. Most headaches are not serious, and they go away by themselves. But it helps to know what causes them.
+
+One common cause is not drinking enough water. When your body is short of water, your head can hurt. So if you have a headache, try drinking a big glass of water first.
+
+Tiredness is another cause. If you do not sleep enough, or if you study for hours without a break, your head can hurt. Looking at a screen for a long time can also cause headaches, because your eyes work hard.
+
+Hunger can cause headaches too. Skipping breakfast or lunch is a bad idea. Stress and worry are also common causes, for example before a big exam.
+
+What can you do? Drink water. Rest in a quiet, dark room. Go outside for some fresh air. Put a cool, wet cloth on your forehead. Do not take medicine without asking an adult.
+
+If you often get headaches, keep a diary. Write down when they happen. This can help you and your doctor find the cause.`,
+      glossed: [
+        "headache",
+        "headaches",
+        "tight",
+        "band",
+        "serious",
+        "causes",
+        "cause",
+        "tiredness",
+        "break",
+        "screen",
+        "hunger",
+        "skipping",
+        "stress",
+        "cloth",
+        "forehead",
+        "adult",
+        "diary",
+      ],
+      questions: [
+        [
+          ["What should you try first when you have a headache?", "头疼时应该先试什么？"],
+          ["Drink a big glass of water", "喝一大杯水"],
+          [
+            ["Watch TV", "看电视"],
+            ["Eat some sweets", "吃糖"],
+          ],
+          ['"So if you have a headache, try drinking a big glass of water first."', "所以如果头疼，先试着喝一大杯水。"],
+        ],
+        [
+          ["Why can screens cause headaches?", "为什么屏幕会引起头疼？"],
+          ["Your eyes work hard", "眼睛很累"],
+          [
+            ["They are too loud", "声音太大"],
+            ["They are too cold", "太凉了"],
+          ],
+          [
+            '"Looking at a screen for a long time can also cause headaches, because your eyes work hard."',
+            "长时间看屏幕也会引起头疼，因为眼睛很累。",
+          ],
+        ],
+        [
+          ["Why should you keep a diary if you often get headaches?", "经常头疼为什么要记日记？"],
+          ["To help find the cause", "帮助找到原因"],
+          [
+            ["To forget the pain", "忘掉疼痛"],
+            ["To show your friends", "给朋友看"],
+          ],
+          ['"This can help you and your doctor find the cause."', "这能帮你和医生找到原因。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-lift-with-your-legs",
+      title: ["Lift with Your Legs", "用腿发力"],
+      body: `Every day, we lift things: a heavy school bag, a box of books, a bag of rice, a little brother. Most of the time, we do not think about how we do it. But lifting in the wrong way is one of the most common causes of back pain.
+
+The wrong way is to keep your legs straight and bend from your waist. This puts a lot of force on the lower part of your back. Your back muscles are not made for this kind of work. Your leg muscles are much bigger and stronger.
+
+Here is the right way. First, stand close to the thing you want to lift, with your feet a little apart. Then bend your knees, not your back. Keep your back straight, and hold the object close to your body. Now stand up slowly, and let your legs do the work. Do not twist your body while you lift. If you need to turn, move your feet.
+
+Before you lift, think. Is it too heavy for one person? Then ask for help. Can you take some things out of the box first? Can you use a trolley?
+
+Your back has to last your whole life. Treat it well.`,
+      glossed: [
+        "lift",
+        "lifting",
+        "causes",
+        "pain",
+        "straight",
+        "bend",
+        "waist",
+        "force",
+        "lower",
+        "muscles",
+        "apart",
+        "knees",
+        "object",
+        "twist",
+        "trolley",
+        "treat",
+      ],
+      questions: [
+        [
+          ["What is the wrong way to lift?", "错误的搬东西方法是什么？"],
+          ["Legs straight and bending from the waist", "腿伸直，从腰部弯下"],
+          [
+            ["Bending your knees", "弯曲膝盖"],
+            ["Holding things close", "把东西贴近身体"],
+          ],
+          ['"The wrong way is to keep your legs straight and bend from your waist."', "错误的方法是腿伸直，从腰部弯下去。"],
+        ],
+        [
+          ["Why should your legs do the work?", "为什么应该用腿发力？"],
+          ["Leg muscles are bigger and stronger", "腿部肌肉更大更有力"],
+          [
+            ["Legs never get tired", "腿永远不会累"],
+            ["It is faster", "这样更快"],
+          ],
+          ['"Your leg muscles are much bigger and stronger."', "你的腿部肌肉大得多，也有力得多。"],
+        ],
+        [
+          ["What should you do if you need to turn?", "需要转身时应该怎么做？"],
+          ["Move your feet", "移动双脚"],
+          [
+            ["Twist your body", "扭转身体"],
+            ["Throw the box", "把箱子扔出去"],
+          ],
+          ['"If you need to turn, move your feet."', "如果需要转身，就移动双脚。"],
+        ],
+      ],
+    }),
   ],
 };

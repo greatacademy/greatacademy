@@ -2709,5 +2709,205 @@ Make a plan with your family. Where will you meet outside if the alarm sounds at
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-an-elevator-works",
+      title: ["Going Up", "上楼喽"],
+      body: `Every day, people take elevators up and down tall buildings. Without elevators, there could be no skyscrapers. Nobody wants to walk up eighty floors!
+
+An elevator is a box, called a car, that moves inside a long, tall space in the building. Most elevators hang on strong steel cables. The cables go up to the top of the building, over a big wheel, and down to a heavy weight on the other side. An electric motor turns the wheel. When the car goes up, the weight goes down, and when the car goes down, the weight goes up. Because of this weight, the motor does not need to work very hard.
+
+Long ago, people were afraid to use elevators. What would happen if the cable broke? In 1854, in New York, an American called Elisha Otis showed his answer. He stood in an elevator high above the crowd, and he told a man to cut the cable. The crowd was shocked. But the elevator stopped after falling only a little. Otis had invented a safety brake. Soon, elevators were in buildings everywhere.
+
+Modern elevators are very fast. Some elevators in tall buildings in China can travel about twenty meters in one second. They also have many safety systems, so they are one of the safest ways to travel.`,
+      names: ["New", "York", "American", "Elisha", "Otis", "China"],
+      glossed: [
+        "elevator",
+        "elevators",
+        "buildings",
+        "systems",
+        "skyscrapers",
+        "steel",
+        "cables",
+        "cable",
+        "weight",
+        "electric",
+        "motor",
+        "crowd",
+        "shocked",
+        "invented",
+        "brake",
+        "safest",
+      ],
+      questions: [
+        [
+          ["What is on the other side of the cables?", "钢缆的另一端是什么？"],
+          ["A heavy weight", "一个重物"],
+          [
+            ["Another car", "另一个轿厢"],
+            ["Nothing", "什么也没有"],
+          ],
+          [
+            '"The cables go up to the top of the building, over a big wheel, and down to a heavy weight on the other side."',
+            "钢缆一直通到楼顶，绕过一个大轮子，再下到另一侧的一个重物上。",
+          ],
+        ],
+        [
+          ["What did Elisha Otis tell a man to do?", "奥的斯让一个人做什么？"],
+          ["Cut the cable", "剪断钢缆"],
+          [
+            ["Push the elevator", "推电梯"],
+            ["Run away", "跑开"],
+          ],
+          ['"He stood in an elevator high above the crowd, and he told a man to cut the cable."', "他站在高高的电梯里，让一个人剪断钢缆。"],
+        ],
+        [
+          ["What did Otis invent?", "奥的斯发明了什么？"],
+          ["A safety brake", "安全刹车"],
+          [
+            ["The skyscraper", "摩天楼"],
+            ["The electric motor", "电动机"],
+          ],
+          ['"Otis had invented a safety brake."', "奥的斯发明了一种安全刹车。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-invisible-waves-of-wi-fi",
+      title: ["The Invisible Waves of Wi-Fi", "看不见的无线网络"],
+      body: `At home, you can watch videos on a tablet in the kitchen, in the bedroom or in the garden. There are no cables. How does the internet get to your tablet? The answer is Wi-Fi.
+
+In most homes, the internet comes into the house through a cable. The cable goes to a small box called a router. The router changes the information into radio waves and sends them out in all directions. Your phone, tablet and computer catch these waves and turn them back into information. They also send waves back to the router. All this happens very fast, many times every second.
+
+You cannot see or feel Wi-Fi waves. They are the same kind of waves as radio, but they carry much more information.
+
+Wi-Fi does not reach very far. It usually works well in one home and a little outside it. Thick walls, floors and metal can make the signal weaker. If the Wi-Fi is slow in your bedroom, the router may be too far away. Putting it in the middle of the home, up high, often helps.
+
+Always use a password for your Wi-Fi. Without one, strangers nearby can use your internet. They might even see what you are doing online.`,
+      names: ["Wi-Fi"],
+      glossed: [
+        "waves",
+        "tablet",
+        "cables",
+        "internet",
+        "cable",
+        "router",
+        "information",
+        "radio",
+        "directions",
+        "thick",
+        "metal",
+        "signal",
+        "weaker",
+        "password",
+        "strangers",
+        "nearby",
+        "online",
+      ],
+      questions: [
+        [
+          ["What does the router do?", "路由器有什么作用？"],
+          ["It changes information into radio waves", "把信息变成无线电波"],
+          [
+            ["It charges your phone", "给手机充电"],
+            ["It makes the internet faster", "让网速变快"],
+          ],
+          [
+            '"The router changes the information into radio waves and sends them out in all directions."',
+            "路由器把信息变成无线电波，向四面八方发出去。",
+          ],
+        ],
+        [
+          ["What can make the signal weaker?", "什么会让信号变弱？"],
+          ["Thick walls, floors and metal", "厚墙、楼板和金属"],
+          [
+            ["Sunshine", "阳光"],
+            ["Music", "音乐"],
+          ],
+          ['"Thick walls, floors and metal can make the signal weaker."', "厚墙、楼板和金属会让信号变弱。"],
+        ],
+        [
+          ["Why should you use a password for your Wi-Fi?", "为什么要给无线网络设密码？"],
+          ["So strangers cannot use your internet", "这样陌生人用不了你的网络"],
+          [
+            ["So it looks nice", "为了好看"],
+            ["So the router stays cool", "让路由器保持凉爽"],
+          ],
+          ['"Without one, strangers nearby can use your internet."', "没有密码，附近的陌生人就能用你的网络。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-how-a-vacuum-cleaner-works",
+      title: ["How a Vacuum Cleaner Works", "吸尘器怎样工作"],
+      body: `Before vacuum cleaners, people cleaned carpets by taking them outside and hitting them with a stick. It was hard, dusty work. The first powered vacuum cleaner was made in Britain in 1901. It was so big that horses pulled it through the streets, and workers pushed long pipes through the windows of houses.
+
+Today, vacuum cleaners are small and light. How do they work?
+
+Inside, there is an electric motor that turns a fan very fast. The fan pushes air out of the back of the machine. This makes the air pressure inside the machine lower than the air pressure outside. Air always moves from high pressure to low pressure. So air rushes in through the hole at the front, and it carries dust and small pieces of dirt with it.
+
+You can try something similar with a drinking straw. When you suck on the straw, you lower the air pressure inside it, and the drink comes up.
+
+The dirty air goes into a bag or a box. A filter catches the dust, and clean air goes out again.
+
+Many homes now have robot vacuum cleaners. They move around by themselves, and they go back to charge when they are finished.`,
+      names: ["Britain"],
+      glossed: [
+        "vacuum",
+        "cleaners",
+        "cleaner",
+        "carpets",
+        "stick",
+        "dusty",
+        "powered",
+        "pipes",
+        "electric",
+        "motor",
+        "fan",
+        "machine",
+        "pressure",
+        "lower",
+        "rushes",
+        "dust",
+        "dirt",
+        "similar",
+        "straw",
+        "suck",
+        "filter",
+        "robot",
+        "charge",
+      ],
+      questions: [
+        [
+          ["How did people clean carpets before vacuum cleaners?", "有吸尘器之前人们怎样清洁地毯？"],
+          ["They took them outside and hit them", "拿到外面拍打"],
+          [
+            ["They washed them in the river", "在河里洗"],
+            ["They threw them away", "扔掉"],
+          ],
+          [
+            '"Before vacuum cleaners, people cleaned carpets by taking them outside and hitting them with a stick."',
+            "有吸尘器之前，人们把地毯拿到外面用棍子拍打。",
+          ],
+        ],
+        [
+          ["What pulled the first powered vacuum cleaner?", "第一台电动吸尘器由什么拉着？"],
+          ["Horses", "马"],
+          [
+            ["Cars", "汽车"],
+            ["Children", "孩子"],
+          ],
+          ['"It was so big that horses pulled it through the streets."', "它太大了，要马拉着它走街串巷。"],
+        ],
+        [
+          ["What does the filter do?", "过滤器有什么作用？"],
+          ["It catches the dust", "挡住灰尘"],
+          [
+            ["It makes the air hot", "让空气变热"],
+            ["It turns the fan", "转动风扇"],
+          ],
+          ['"A filter catches the dust, and clean air goes out again."', "过滤器挡住灰尘，干净的空气再出去。"],
+        ],
+      ],
+    }),
   ],
 };

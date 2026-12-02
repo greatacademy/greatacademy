@@ -2554,5 +2554,197 @@ Today, almost all lighthouses work by themselves, with computers. The keepers ar
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-plumber",
+      title: ["The Plumber", "水管工"],
+      body: `When water comes out of a pipe where it should not, or the toilet will not flush, people call Mr Zhao. He is a plumber.
+
+A plumber works with water pipes. Mr Zhao puts in new pipes, sinks, showers and toilets in new homes. But most of his work is fixing things. "Water always finds a way out," he says. "A very small hole can make a very big problem."
+
+Every morning, he checks his phone for messages. Then he loads his van with tools: wrenches of different sizes, a saw for pipes, tape, a torch and many small parts. One day he may be under a kitchen sink. The next day he may be in a basement full of water.
+
+The hardest part of the job is emergencies. "Once, at two o'clock in the morning, a pipe broke in an old building," he says. "Water was coming down through three floors! The first thing to do is always to turn off the main water."
+
+He also gives advice. "Every family should know where their main water switch is," he says. "And never put oil down the kitchen sink. It gets hard in the pipes."
+
+His son is learning the job now. "People will always need water," says Mr Zhao. "So they will always need plumbers."`,
+      names: ["Mr", "Zhao"],
+      glossed: [
+        "plumber",
+        "plumbers",
+        "pipe",
+        "pipes",
+        "toilet",
+        "toilets",
+        "flush",
+        "sinks",
+        "sink",
+        "showers",
+        "loads",
+        "van",
+        "wrenches",
+        "saw",
+        "tape",
+        "torch",
+        "basement",
+        "emergencies",
+        "advice",
+        "switch",
+      ],
+      questions: [
+        [
+          ["What is most of Mr Zhao's work?", "赵师傅的大部分工作是什么？"],
+          ["Fixing things", "修理东西"],
+          [
+            ["Selling toilets", "卖马桶"],
+            ["Building houses", "盖房子"],
+          ],
+          ['"But most of his work is fixing things."', "但他的大部分工作是修理东西。"],
+        ],
+        [
+          ["What is the first thing to do when a pipe breaks?", "水管破裂时首先要做什么？"],
+          ["Turn off the main water", "关掉总水阀"],
+          [
+            ["Call the police", "报警"],
+            ["Open the windows", "打开窗户"],
+          ],
+          ['"The first thing to do is always to turn off the main water."', "首先总是要关掉总水阀。"],
+        ],
+        [
+          ["Why should you never put oil down the kitchen sink?", "为什么不能把油倒进厨房水槽？"],
+          ["It gets hard in the pipes", "它会在管子里变硬"],
+          [
+            ["It smells bad", "它很难闻"],
+            ["It is too expensive", "太贵了"],
+          ],
+          ['"And never put oil down the kitchen sink. It gets hard in the pipes."', "千万别把油倒进厨房水槽，它会在管子里变硬。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-doctor-for-trees",
+      title: ["A Doctor for Trees", "树木医生"],
+      body: `Some people are doctors for people, and some are doctors for animals. Kai is a doctor for trees. He is an arborist.
+
+Trees in cities have a hard life. Their roots are under roads, cars hit them, and people cut them in the wrong way. Kai checks trees in parks and streets to see if they are healthy and safe.
+
+He looks for many things: dead branches, holes, cracks, mushrooms at the bottom of the trunk. Mushrooms can mean that the wood inside is rotting. He also knocks on the trunk with a small hammer. A hollow sound can mean the tree is empty inside.
+
+If a tree is ill, Kai tries to save it. He cuts off dead or dangerous branches. He gives the tree space and food. Sometimes he puts strong cables between big branches to stop them from breaking.
+
+Much of his work is high up. He climbs trees with ropes and a harness, and he uses a small saw. He always wears a helmet. When a tree is too dangerous, his team must cut it down. Kai says that is the saddest part of his job.
+
+"A big old tree took a hundred years to grow," he says. "We should not lose it without a good reason."`,
+      names: ["Kai"],
+      glossed: [
+        "arborist",
+        "roots",
+        "branches",
+        "cracks",
+        "mushrooms",
+        "trunk",
+        "rotting",
+        "knocks",
+        "hammer",
+        "hollow",
+        "space",
+        "cables",
+        "ropes",
+        "harness",
+        "saw",
+        "helmet",
+        "saddest",
+        "reason",
+      ],
+      questions: [
+        [
+          ["What is an arborist?", "树艺师是做什么的？"],
+          ["A doctor for trees", "树木医生"],
+          [
+            ["A doctor for animals", "动物医生"],
+            ["A painter", "画家"],
+          ],
+          ['"Kai is a doctor for trees."', "凯是一名树木医生。"],
+        ],
+        [
+          ["What can mushrooms at the bottom of a tree mean?", "树底下长蘑菇可能意味着什么？"],
+          ["The wood inside is rotting", "里面的木头在腐烂"],
+          [
+            ["The tree is very healthy", "树很健康"],
+            ["It rained last night", "昨晚下了雨"],
+          ],
+          ['"Mushrooms can mean that the wood inside is rotting."', "蘑菇可能意味着里面的木头在腐烂。"],
+        ],
+        [
+          ["What is the saddest part of the job of Kai?", "凯工作中最难过的部分是什么？"],
+          ["Cutting down a dangerous tree", "砍倒危险的树"],
+          [
+            ["Climbing trees", "爬树"],
+            ["Wearing a helmet", "戴头盔"],
+          ],
+          ['"Kai says that is the saddest part of his job."', "凯说那是他工作中最难过的部分。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-referee",
+      title: ["The Person in the Middle", "场中间的人"],
+      body: `In a football match, twenty-two players run after the ball. But there is one more person on the field. She does not play for either team. She is the referee.
+
+Sara has been a football referee for ten years. Her job is to make sure that the players follow the rules. She watches for fouls, like kicking or pushing another player. When she sees one, she blows her whistle and stops the game. If a foul is serious, she shows the player a yellow card. Two yellow cards, or one red card, and the player must leave the field.
+
+"A referee must be fit," Sara says. In one match, she runs more than ten kilometers. She trains four times a week. She also studies the rules carefully, because they change a little every year.
+
+The hardest part is making decisions very quickly. "I have less than a second to decide," she says. "And thousands of people are watching." Players and fans often shout at her. Sometimes they are very angry.
+
+"I must stay calm," Sara says. "I cannot make everyone happy. One team will always think I am wrong."
+
+Why does she do it? "I love football," she says. "And without a referee, there is no game."`,
+      names: ["Sara"],
+      glossed: [
+        "field",
+        "either",
+        "referee",
+        "rules",
+        "fouls",
+        "foul",
+        "blows",
+        "whistle",
+        "serious",
+        "fit",
+        "kilometers",
+        "decisions",
+        "calm",
+      ],
+      questions: [
+        [
+          ["What happens after two yellow cards?", "两张黄牌后会怎样？"],
+          ["The player must leave the field", "球员必须离场"],
+          [
+            ["The team gets a point", "球队得一分"],
+            ["The game ends", "比赛结束"],
+          ],
+          ['"Two yellow cards, or one red card, and the player must leave the field."', "两张黄牌或一张红牌，球员就必须离场。"],
+        ],
+        [
+          ["How far does Sara run in one match?", "萨拉在一场比赛中跑多远？"],
+          ["More than ten kilometers", "十多公里"],
+          [
+            ["About one kilometer", "大约一公里"],
+            ["About fifty kilometers", "大约五十公里"],
+          ],
+          ['"In one match, she runs more than ten kilometers."', "在一场比赛中，她要跑十多公里。"],
+        ],
+        [
+          ["What is the hardest part of the job?", "这份工作最难的部分是什么？"],
+          ["Making decisions very quickly", "很快地做决定"],
+          [
+            ["Running", "跑步"],
+            ["Learning to blow a whistle", "学吹哨子"],
+          ],
+          ['"The hardest part is making decisions very quickly."', "最难的是很快地做决定。"],
+        ],
+      ],
+    }),
   ],
 };

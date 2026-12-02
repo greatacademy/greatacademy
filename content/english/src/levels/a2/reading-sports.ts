@@ -2606,5 +2606,216 @@ Divers start young, and they train very hard. They practice their turns on tramp
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-badminton-in-the-park",
+      title: ["Badminton in the Park", "公园里打羽毛球"],
+      body: `In China, badminton is one of the most popular sports. You can see people playing it everywhere: in parks, in schoolyards and even in the street, with no net at all.
+
+My dad and I play badminton in the park every Sunday morning. We bring two rackets and a few shuttlecocks. A shuttlecock is a small, light ball with feathers. A good one has sixteen goose feathers. Because it is so light, the wind can easily blow it away. That is why real games are played inside.
+
+In a real game, there is a net in the middle of the court. You hit the shuttlecock over the net, and you win a point if it lands on the floor on the other side. The first player to get twenty-one points wins the game.
+
+Badminton may look gentle, but it can be very fast. Top players hit the shuttlecock at more than four hundred kilometers an hour. That is faster than a racing car! Players must run, jump and turn very quickly.
+
+Badminton has been an Olympic sport since 1992, and Chinese players have won many gold medals.
+
+My dad is better than me, but last Sunday, I won a game for the first time. Next year, I want to join the school badminton club.`,
+      names: ["China", "Olympic", "Chinese"],
+      glossed: [
+        "badminton",
+        "schoolyards",
+        "net",
+        "rackets",
+        "shuttlecocks",
+        "shuttlecock",
+        "feathers",
+        "goose",
+        "easily",
+        "court",
+        "lands",
+        "gentle",
+        "racing",
+        "medals",
+      ],
+      questions: [
+        [
+          ["What is a good shuttlecock made with?", "好的羽毛球是用什么做的？"],
+          ["Sixteen goose feathers", "十六根鹅毛"],
+          [
+            ["Plastic only", "只用塑料"],
+            ["Paper", "纸"],
+          ],
+          ['"A good one has sixteen goose feathers."', "好的羽毛球有十六根鹅毛。"],
+        ],
+        [
+          ["Why are real games played inside?", "正式比赛为什么在室内进行？"],
+          ["The wind can easily blow the shuttlecock away", "风容易把球吹走"],
+          [
+            ["It is too hot outside", "外面太热"],
+            ["People want to watch TV", "人们想看电视"],
+          ],
+          [
+            '"Because it is so light, the wind can easily blow it away. That is why real games are played inside."',
+            "因为它很轻，风很容易把它吹走，所以正式比赛在室内进行。",
+          ],
+        ],
+        [
+          ["How many points do you need to win a game?", "赢一局需要多少分？"],
+          ["Twenty-one", "二十一分"],
+          [
+            ["Sixteen", "十六分"],
+            ["Four hundred", "四百分"],
+          ],
+          ['"The first player to get twenty-one points wins the game."', "先得到二十一分的选手赢得这一局。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-swords-and-masks",
+      title: ["Swords and Masks", "剑与面罩"],
+      body: `Fencing is a sport of fighting with swords. Hundreds of years ago, people in Europe fought with real swords. Today, the swords are thin and have no sharp edges, and fencing is a safe sport.
+
+Two fencers stand face to face on a long, narrow strip. They wear white clothes, a thick jacket and a mask made of metal net. They try to touch each other with the tip of the sword. Each touch gets a point.
+
+Fencers can use three swords. With the foil and the épée, you score by touching with the tip. With the sabre, you can also score by touching with the side of the sword. The rules about where you can touch are different for each sword. With the épée, you can touch any part of the body, even the foot.
+
+The touches are often too fast for people to see. So the swords and the jackets are connected by wires to a machine. When a fencer scores, a light comes on.
+
+Fencing needs a fast body and a fast mind. Fencers must think a few moves ahead, like in chess. That is why people sometimes call it "physical chess".
+
+Fencing has been in every modern Olympic Games since the first one in 1896.`,
+      names: ["Europe", "Olympic", "Games"],
+      glossed: [
+        "swords",
+        "fencing",
+        "sword",
+        "sharp",
+        "edges",
+        "fencers",
+        "fencer",
+        "narrow",
+        "strip",
+        "jacket",
+        "jackets",
+        "mask",
+        "metal",
+        "net",
+        "tip",
+        "foil",
+        "épée",
+        "sabre",
+        "score",
+        "scores",
+        "rules",
+        "connected",
+        "wires",
+        "machine",
+        "moves",
+        "ahead",
+        "physical",
+        "modern",
+      ],
+      questions: [
+        [
+          ["How do fencers get a point?", "击剑运动员怎样得分？"],
+          ["They touch the other fencer with the sword", "用剑碰到对手"],
+          [
+            ["They push the other fencer out", "把对手推出去"],
+            ["They take the sword of the other fencer", "夺走对手的剑"],
+          ],
+          ['"They try to touch each other with the tip of the sword."', "他们试图用剑尖碰到对方。"],
+        ],
+        [
+          ["Why are the swords connected to a machine?", "剑为什么连着一台机器？"],
+          ["The touches are too fast to see", "刺中的动作太快，看不清"],
+          [
+            ["To make the swords heavier", "让剑更重"],
+            ["To play music", "播放音乐"],
+          ],
+          ['"The touches are often too fast for people to see."', "刺中的动作常常快得人看不清。"],
+        ],
+        [
+          ['Why do people call fencing "physical chess"?', "人们为什么把击剑叫“身体的象棋”？"],
+          ["Fencers must think a few moves ahead", "运动员要提前想好几步"],
+          [
+            ["It is played on a chess board", "在棋盘上比赛"],
+            ["Fencers sit down", "运动员坐着"],
+          ],
+          ['"Fencers must think a few moves ahead, like in chess."', "击剑运动员要像下棋一样提前想好几步。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-ten-pins-and-a-heavy-ball",
+      title: ["Ten Pins and a Heavy Ball", "十个瓶和一个重球"],
+      body: `On Saturday afternoons, the bowling center near my home is always full. Families, friends and old people all come to play. It is an easy sport to start, and it is fun for everyone.
+
+In bowling, you roll a heavy ball down a long, smooth lane. At the end of the lane, there are ten white pins standing in a triangle. You try to knock down as many pins as you can.
+
+The ball has three holes, for your thumb and two fingers. Balls have different weights, so you can choose one that is right for you. Everyone wears special shoes, because normal shoes can damage the shiny floor.
+
+A game has ten frames. In each frame, you have two tries to knock down all ten pins. If you knock them all down with your first ball, it is called a strike. If you need both balls, it is called a spare. Strikes and spares give you extra points. The highest possible score is three hundred. To get it, you need twelve strikes in a row!
+
+There are gutters on both sides of the lane. If your ball goes into one, you get no points. For young children, the center can put up bumpers, so the ball always stays on the lane.`,
+      glossed: [
+        "bowling",
+        "roll",
+        "smooth",
+        "lane",
+        "pins",
+        "triangle",
+        "knock",
+        "thumb",
+        "weights",
+        "normal",
+        "damage",
+        "shiny",
+        "frames",
+        "frame",
+        "tries",
+        "strike",
+        "spare",
+        "strikes",
+        "spares",
+        "extra",
+        "possible",
+        "score",
+        "row",
+        "gutters",
+        "bumpers",
+      ],
+      questions: [
+        [
+          ["How many pins are there?", "有多少个球瓶？"],
+          ["Ten", "十个"],
+          [
+            ["Three", "三个"],
+            ["Twelve", "十二个"],
+          ],
+          ['"At the end of the lane, there are ten white pins standing in a triangle."', "球道尽头有十个白色球瓶，排成三角形。"],
+        ],
+        [
+          ["What is a strike?", "全中是什么？"],
+          ["Knocking down all the pins with the first ball", "第一球就打倒所有球瓶"],
+          [
+            ["Missing all the pins", "一个球瓶都没打中"],
+            ["Putting the ball in the gutter", "球掉进边沟"],
+          ],
+          ['"If you knock them all down with your first ball, it is called a strike."', "如果你第一球就把它们全部打倒，叫作全中。"],
+        ],
+        [
+          ["Why does everyone wear special shoes?", "为什么每个人都穿专用的鞋？"],
+          ["Normal shoes can damage the floor", "普通的鞋会损坏地板"],
+          [
+            ["They make you run fast", "让你跑得快"],
+            ["They look nice", "好看"],
+          ],
+          [
+            '"Everyone wears special shoes, because normal shoes can damage the shiny floor."',
+            "每个人都穿专用的鞋，因为普通的鞋会损坏光亮的地板。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

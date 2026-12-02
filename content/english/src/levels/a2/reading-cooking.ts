@@ -2583,5 +2583,209 @@ Paella is a dish for sharing. Families put the pan in the middle of the table.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-the-road-of-spices",
+      title: ["The Road of Spices", "香料之路"],
+      body: `Open the kitchen cupboard, and you will probably find some spices: black pepper, cinnamon, maybe chili or ginger. Today, they are cheap and easy to buy. But for most of history, spices were some of the most valuable things in the world.
+
+Many spices grow only in hot places. Black pepper came from the south of India. Cinnamon came from the island that is now called Sri Lanka. Cloves and nutmeg grew on a few small islands in what is now Indonesia. People in Europe and other faraway places wanted these spices, because they made food taste much better.
+
+For hundreds of years, spices traveled very long distances. Some went by land, on camels, along the Silk Road. Others went by ship across the Indian Ocean. Each trader along the way added a little to the price. By the time pepper reached Europe, it was very expensive. Some people called it "black gold". In some places, people even paid their rent with pepper!
+
+The search for spices changed the world. In the fifteenth century, sailors from Portugal and Spain set out to find new sea routes to the spice islands. Their trips led to new maps and new contact between continents.
+
+So next time you add pepper to your soup, remember its long journey.`,
+      names: ["India", "Sri", "Lanka", "Indonesia", "Europe", "Silk", "Road", "Indian", "Ocean", "Portugal", "Spain"],
+      glossed: [
+        "spices",
+        "spice",
+        "cupboard",
+        "pepper",
+        "cinnamon",
+        "chili",
+        "ginger",
+        "valuable",
+        "cloves",
+        "nutmeg",
+        "faraway",
+        "distances",
+        "camels",
+        "trader",
+        "rent",
+        "sailors",
+        "routes",
+        "continents",
+      ],
+      questions: [
+        [
+          ["Where did black pepper come from?", "黑胡椒来自哪里？"],
+          ["The south of India", "印度南部"],
+          [
+            ["Spain", "西班牙"],
+            ["Europe", "欧洲"],
+          ],
+          ['"Black pepper came from the south of India."', "黑胡椒来自印度南部。"],
+        ],
+        [
+          ["Why was pepper very expensive in Europe?", "为什么胡椒在欧洲很贵？"],
+          ["Each trader along the way added to the price", "沿途每个商人都加了价"],
+          [
+            ["It did not taste good", "味道不好"],
+            ["Only kings could grow it", "只有国王能种"],
+          ],
+          [
+            '"Each trader along the way added a little to the price. By the time pepper reached Europe, it was very expensive."',
+            "沿途每个商人都加一点价，胡椒到达欧洲时已经非常贵了。",
+          ],
+        ],
+        [
+          ["Why did sailors from Portugal and Spain set out?", "葡萄牙和西班牙的水手为什么出海？"],
+          ["To find new sea routes to the spice islands", "寻找通往香料群岛的新航线"],
+          [
+            ["To catch fish", "去捕鱼"],
+            ["To visit their friends", "去看朋友"],
+          ],
+          [
+            '"Sailors from Portugal and Spain set out to find new sea routes to the spice islands."',
+            "葡萄牙和西班牙的水手出海寻找通往香料群岛的新航线。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-sweet-potatoes-on-a-cold-day",
+      title: ["Sweet Potatoes on a Cold Day", "冷天里的烤红薯"],
+      body: `On cold winter days in northern China, you can often smell something sweet on the street. It comes from a sweet potato seller. He stands next to an old metal drum that has been made into an oven. Inside, there is a fire, and sweet potatoes are baking slowly around it.
+
+The seller chooses a hot one for you, weighs it and puts it in a paper bag. You hold it in your cold hands. When you break it open, steam comes out. The inside is soft, orange and very sweet. Some of the sugar comes out and becomes sticky and dark on the skin.
+
+Sweet potatoes first came from Central and South America. They arrived in China more than four hundred years ago. They grew well in poor soil, so they helped many people through hard times when there was not enough rice.
+
+You can bake sweet potatoes at home too. Wash them well, but do not peel them. Make a few small holes in the skin with a fork. Put them in the oven at about two hundred degrees for about an hour. They are ready when a knife goes in easily.
+
+Sweet potatoes are good for you. They have lots of fiber and vitamins.`,
+      names: ["China", "Central", "South", "America"],
+      glossed: [
+        "northern",
+        "smell",
+        "seller",
+        "metal",
+        "drum",
+        "oven",
+        "baking",
+        "weighs",
+        "steam",
+        "orange",
+        "sticky",
+        "soil",
+        "bake",
+        "peel",
+        "fork",
+        "degrees",
+        "fiber",
+        "vitamins",
+      ],
+      questions: [
+        [
+          ["What does the seller use as an oven?", "卖红薯的人用什么当烤炉？"],
+          ["An old metal drum", "一个旧铁桶"],
+          [
+            ["A big pot", "一口大锅"],
+            ["A small box", "一个小盒子"],
+          ],
+          ['"He stands next to an old metal drum that has been made into an oven."', "他站在一个改成烤炉的旧铁桶旁边。"],
+        ],
+        [
+          ["Why did sweet potatoes help people in China?", "红薯为什么帮助了中国人？"],
+          ["They grew well in poor soil", "在贫瘠的土地上也长得好"],
+          [
+            ["They were very expensive", "它们很贵"],
+            ["They came from the sea", "它们来自大海"],
+          ],
+          [
+            '"They grew well in poor soil, so they helped many people through hard times when there was not enough rice."',
+            "它们在贫瘠的土地上也长得好，所以在米不够吃的困难时期帮助了很多人。",
+          ],
+        ],
+        [
+          ["How do you know they are ready?", "怎么知道红薯烤好了？"],
+          ["A knife goes in easily", "刀能轻松插进去"],
+          [
+            ["They turn green", "它们变绿"],
+            ["They make a sound", "它们会发出声音"],
+          ],
+          ['"They are ready when a knife goes in easily."', "刀能轻松插进去时就好了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-green-fruit-from-mexico",
+      title: ["The Green Fruit from Mexico", "来自墨西哥的绿色水果"],
+      body: `Avocados are a strange fruit. They are not sweet. They have a dark, bumpy skin, a big round seed in the middle and soft green flesh. People eat them in salads, on toast and in sushi. They are full of healthy fats.
+
+Avocados come from Mexico and Central America. People there have eaten them for thousands of years. One of the most famous avocado dishes is guacamole. The Aztecs in Mexico made it more than five hundred years ago.
+
+Guacamole is easy to make. You need two ripe avocados, one small tomato, a little onion, the juice of half a lime, a little salt and some fresh coriander.
+
+How do you know if an avocado is ripe? Hold it in your hand and press gently. If it feels a little soft, it is ready. If it is very hard, wait a few days.
+
+Cut the avocados in half around the seed. Twist the halves apart and take out the seed with a spoon. Put the flesh in a bowl and press it with a fork. Cut the tomato and onion into very small pieces, and add them. Then add the lime juice, salt and coriander, and mix.
+
+The lime juice is important. Without it, the guacamole turns brown quickly. Eat it with corn chips.`,
+      names: ["Mexico", "Central", "America", "Aztecs"],
+      glossed: [
+        "avocados",
+        "avocado",
+        "bumpy",
+        "seed",
+        "flesh",
+        "toast",
+        "sushi",
+        "fats",
+        "dishes",
+        "guacamole",
+        "ripe",
+        "juice",
+        "lime",
+        "coriander",
+        "press",
+        "gently",
+        "twist",
+        "halves",
+        "apart",
+        "fork",
+        "corn",
+        "chips",
+      ],
+      questions: [
+        [
+          ["Who made guacamole more than five hundred years ago?", "五百多年前谁做了牛油果酱？"],
+          ["The Aztecs", "阿兹特克人"],
+          [
+            ["The Spanish", "西班牙人"],
+            ["The Chinese", "中国人"],
+          ],
+          ['"The Aztecs in Mexico made it more than five hundred years ago."', "墨西哥的阿兹特克人五百多年前就做这个了。"],
+        ],
+        [
+          ["How do you know if an avocado is ripe?", "怎么知道牛油果熟了？"],
+          ["It feels a little soft", "摸起来有点软"],
+          [
+            ["It is very hard", "很硬"],
+            ["It is yellow", "是黄色的"],
+          ],
+          ['"If it feels a little soft, it is ready."', "如果摸起来有点软，就熟了。"],
+        ],
+        [
+          ["Why is the lime juice important?", "青柠汁为什么重要？"],
+          ["It stops the guacamole turning brown", "防止牛油果酱变褐色"],
+          [
+            ["It makes it sweet", "让它变甜"],
+            ["It makes it hot", "让它变辣"],
+          ],
+          ['"Without it, the guacamole turns brown quickly."', "没有它，牛油果酱很快会变成褐色。"],
+        ],
+      ],
+    }),
   ],
 };

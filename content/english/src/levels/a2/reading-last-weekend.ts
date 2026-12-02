@@ -2410,5 +2410,207 @@ On Sunday, I tried it on my grandma. She was really surprised, and she laughed a
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-concert-in-the-park",
+      title: ["A Concert in the Park", "公园里的音乐会"],
+      body: `Last Saturday evening, there was a free concert in the big park near our home. The city orchestra plays there three times every summer. My parents, my grandma and I went together.
+
+We arrived at six o'clock, one hour before the start, but there were already hundreds of people. We found a place on the grass and put down our blanket. My grandma brought sandwiches, fruit and a big bottle of cold tea. Many families were having picnics too.
+
+At seven, the musicians walked onto the stage. There were more than sixty of them, with violins, cellos, flutes, trumpets and drums. The conductor bowed, and everybody clapped. Then the music started.
+
+First, they played some famous classical music. My grandma closed her eyes and listened. Then they played music from films. I knew some of the songs, and I sang quietly. The best part was the last piece. The drums were very loud, and at the end, fireworks went up into the sky!
+
+When it got dark, people turned on the lights on their phones and waved them in the air. It looked like a sky full of stars.
+
+On the way home, my grandma said, "When I was young, I played the violin." I was surprised. I did not know that! Now I want to learn the violin too.`,
+      glossed: [
+        "concert",
+        "orchestra",
+        "blanket",
+        "sandwiches",
+        "picnics",
+        "musicians",
+        "stage",
+        "violins",
+        "cellos",
+        "flutes",
+        "trumpets",
+        "drums",
+        "conductor",
+        "bowed",
+        "clapped",
+        "classical",
+        "quietly",
+        "fireworks",
+        "waved",
+        "violin",
+      ],
+      questions: [
+        [
+          ["How many people were there when they arrived?", "他们到达时已经有多少人？"],
+          ["Hundreds of people", "几百人"],
+          [
+            ["Only a few people", "只有几个人"],
+            ["Nobody", "没有人"],
+          ],
+          [
+            '"We arrived at six o\'clock, one hour before the start, but there were already hundreds of people."',
+            "我们六点到，比开场早一小时，但已经有几百人了。",
+          ],
+        ],
+        [
+          ["What happened at the end of the last piece?", "最后一首曲子结束时发生了什么？"],
+          ["Fireworks went up into the sky", "烟花升上天空"],
+          [
+            ["It started to rain", "开始下雨"],
+            ["The lights went out", "灯灭了"],
+          ],
+          ['"At the end, fireworks went up into the sky!"', "结尾时，烟花升上了天空！"],
+        ],
+        [
+          ["What surprised the writer?", "什么让作者感到惊讶？"],
+          ["Grandma played the violin when she was young", "奶奶年轻时拉过小提琴"],
+          [
+            ["Grandma could not hear the music", "奶奶听不到音乐"],
+            ["The concert was not free", "音乐会不免费"],
+          ],
+          [
+            "\"On the way home, my grandma said, 'When I was young, I played the violin.' I was surprised.\"",
+            '回家路上奶奶说："我年轻时拉过小提琴。"我很惊讶。',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-eighty-candles-for-grandpa",
+      title: ["Eighty Candles for Grandpa", "爷爷的八十支蜡烛"],
+      body: `Last Saturday was a very special day. My grandpa turned eighty, and the whole family came together to celebrate. There were twenty-six of us: aunts, uncles, cousins and even a new baby.
+
+We had the party at a big round table in a restaurant. My aunt ordered all the favorite dishes of my grandpa: fish, roast duck, green vegetables and a big plate of long noodles. In China, long noodles mean a long life, so you must not cut them.
+
+Before we ate, everyone gave a small speech. My uncle told a funny story about Grandpa when he was young. He once rode his bike into a river because he was looking at a pretty girl. That girl became my grandma! Everyone laughed, and Grandma went a little red.
+
+The children made a present together. We collected old photos of Grandpa and made a book. On the last page, each of us wrote a message. Grandpa looked at every page slowly. He did not say much, but he took off his glasses and wiped his eyes.
+
+At the end, a waiter brought in a huge peach-shaped cake. We could not fit eighty candles on it, so there were just eight big ones. Grandpa blew them all out at once.`,
+      names: ["China"],
+      glossed: [
+        "candles",
+        "celebrate",
+        "aunts",
+        "uncles",
+        "cousins",
+        "restaurant",
+        "aunt",
+        "ordered",
+        "dishes",
+        "roast",
+        "duck",
+        "plate",
+        "speech",
+        "uncle",
+        "collected",
+        "wiped",
+        "waiter",
+        "peach-shaped",
+        "fit",
+        "blew",
+      ],
+      questions: [
+        [
+          ["Why must you not cut long noodles?", "为什么不能把长寿面切断？"],
+          ["They mean a long life", "它们代表长寿"],
+          [
+            ["They taste better long", "长的更好吃"],
+            ["They are hard to cut", "很难切"],
+          ],
+          ['"In China, long noodles mean a long life, so you must not cut them."', "在中国，长面条代表长寿，所以不能切断。"],
+        ],
+        [
+          ["Who was the girl in the story of the uncle?", "叔叔讲的故事里那个女孩是谁？"],
+          ["The grandma of the writer", "作者的奶奶"],
+          [
+            ["The aunt of the writer", "作者的阿姨"],
+            ["A girl from school", "学校的一个女孩"],
+          ],
+          ['"That girl became my grandma!"', "那个女孩后来成了我的奶奶！"],
+        ],
+        [
+          ["How many candles were on the cake?", "蛋糕上有几支蜡烛？"],
+          ["Eight", "八支"],
+          [
+            ["Eighty", "八十支"],
+            ["Twenty-six", "二十六支"],
+          ],
+          ['"We could not fit eighty candles on it, so there were just eight big ones."', "我们没法插八十支蜡烛，所以只插了八支大的。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-sky-under-a-roof",
+      title: ["The Sky Under a Roof", "屋顶下的星空"],
+      body: `On Saturday, it rained all day, so my dad took us to the planetarium in the city. I did not know what a planetarium was. My dad said, "It is a cinema for the sky."
+
+The building had a huge round roof, like half a ball. Inside, the seats leaned back, so we looked straight up at the ceiling. When the lights went down, the ceiling became a night sky full of stars. It looked completely real.
+
+A woman with a calm voice told us about the stars. She showed us how to find the Big Dipper, seven bright stars that look like a big spoon. Then she showed us how to use it to find the North Star. Sailors used it to find their way for thousands of years.
+
+Next, the sky started to move. It felt like we were flying through space. We flew past the moon, past red Mars and close to Saturn and its rings. My little sister held my hand tightly.
+
+At the end, the woman said that on a clear night, far from city lights, we can see about two thousand stars with our own eyes.
+
+That night, the rain stopped. We went out on the balcony and found the Big Dipper together.`,
+      names: ["Big", "Dipper", "North", "Star", "Mars", "Saturn"],
+      glossed: [
+        "planetarium",
+        "cinema",
+        "leaned",
+        "straight",
+        "ceiling",
+        "completely",
+        "calm",
+        "sailors",
+        "space",
+        "rings",
+        "tightly",
+        "balcony",
+      ],
+      questions: [
+        [
+          ["What did the dad say a planetarium is?", "爸爸说天文馆是什么？"],
+          ["A cinema for the sky", "天空的电影院"],
+          [
+            ["A kind of zoo", "一种动物园"],
+            ["A big school", "一所大学校"],
+          ],
+          ['"It is a cinema for the sky."', "它是天空的电影院。"],
+        ],
+        [
+          ["What does the Big Dipper look like?", "北斗七星看起来像什么？"],
+          ["A big spoon", "一把大勺子"],
+          [
+            ["A fish", "一条鱼"],
+            ["A circle", "一个圆"],
+          ],
+          [
+            '"She showed us how to find the Big Dipper, seven bright stars that look like a big spoon."',
+            "她教我们怎样找北斗七星，就是七颗像一把大勺子的亮星。",
+          ],
+        ],
+        [
+          ["How many stars can we see on a clear night far from city lights?", "远离城市灯光的晴朗夜晚能看到多少颗星星？"],
+          ["About two thousand", "大约两千颗"],
+          [
+            ["About two hundred", "大约两百颗"],
+            ["About two million", "大约两百万颗"],
+          ],
+          [
+            '"At the end, the woman said that on a clear night, far from city lights, we can see about two thousand stars with our own eyes."',
+            "最后，那位女士说，在远离城市灯光的晴朗夜晚，我们用肉眼能看到大约两千颗星星。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

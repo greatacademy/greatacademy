@@ -2489,5 +2489,167 @@ Some dunes even sing. When sand slides down a steep dune, it can make a deep, lo
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-drops-on-the-grass",
+      title: ["Drops on the Grass", "草上的露珠"],
+      body: `Have you ever walked on the grass early in the morning and got wet shoes? It did not rain in the night, but the grass is covered with small drops of water. This water is called dew. Where does it come from?
+
+The air around us always has some water in it, but we cannot see it. It is a gas called water vapor. Warm air can hold more water vapor than cold air.
+
+At night, when the sky is clear, the ground and the grass lose their heat into the sky and get cold. The air touching the cold grass also gets cold. Cold air cannot hold as much water vapor, so some of the vapor turns into tiny drops of water on the grass. These drops slowly get bigger.
+
+You can see the same thing at home. Take a glass of ice water out of the fridge on a warm day. Soon, the outside of the glass is wet. The water does not come from inside the glass. It comes from the air!
+
+Dew is important for some plants and small animals, especially in dry places. In some deserts, insects drink the dew in the morning. If the night is very cold, the dew turns into ice. Then we call it frost.`,
+      glossed: ["dew", "gas", "vapor", "heat", "tiny", "glass", "fridge", "especially", "deserts", "insects", "frost"],
+      questions: [
+        [
+          ["What is dew?", "什么是露水？"],
+          ["Small drops of water on the grass in the morning", "早上草上的小水珠"],
+          [
+            ["Rain from the night", "夜里的雨"],
+            ["Water from a river", "河里的水"],
+          ],
+          ['"The grass is covered with small drops of water. This water is called dew."', "草上布满了小水珠，这种水叫露水。"],
+        ],
+        [
+          ["Why does water vapor turn into drops on the grass?", "为什么水汽会在草上变成水珠？"],
+          ["The cold air cannot hold as much water vapor", "冷空气容纳不了那么多水汽"],
+          [
+            ["The grass makes water", "草会产生水"],
+            ["Animals put it there", "动物放上去的"],
+          ],
+          [
+            '"Cold air cannot hold as much water vapor, so some of the vapor turns into tiny drops of water on the grass."',
+            "冷空气容纳不了那么多水汽，所以一部分水汽在草上变成小水珠。",
+          ],
+        ],
+        [
+          ["What do we call dew that turns into ice?", "结成冰的露水叫什么？"],
+          ["Frost", "霜"],
+          [
+            ["Snow", "雪"],
+            ["Fog", "雾"],
+          ],
+          ['"If the night is very cold, the dew turns into ice. Then we call it frost."', "如果夜里很冷，露水结成冰，我们就叫它霜。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-why-stars-twinkle",
+      title: ["Why Stars Twinkle", "星星为什么眨眼睛"],
+      body: `"Twinkle, twinkle, little star." Children all over the world sing this song. On a clear night, the stars do seem to twinkle. Their light shakes and changes, and sometimes their color changes a little too. But the stars themselves are not shaking. The twinkling happens near us, in the air above our heads.
+
+The light from a star travels for many years through empty space. In space, nothing moves it. But in the last few seconds of its trip, it comes through the air around the Earth. This air is always moving. There are warm parts and cold parts, and wind mixes them all the time. When light passes through air of different temperatures, it bends a little. Because the air keeps moving, the light bends this way and that way. To our eyes, the star seems to jump and flash.
+
+Planets, like Venus and Jupiter, usually do not twinkle as much. They are much nearer than stars, so they look like small circles, not tiny points.
+
+Stars twinkle more near the ground, where we look through more air. In space, astronauts see stars that do not twinkle at all.
+
+That is why scientists sometimes put telescopes in space, above the moving air.`,
+      names: ["Earth", "Venus", "Jupiter"],
+      glossed: [
+        "twinkle",
+        "twinkling",
+        "space",
+        "temperatures",
+        "bends",
+        "flash",
+        "planets",
+        "circles",
+        "astronauts",
+        "scientists",
+        "telescopes",
+      ],
+      questions: [
+        [
+          ["Where does the twinkling happen?", "闪烁发生在哪里？"],
+          ["In the air around the Earth", "在地球周围的空气中"],
+          [
+            ["On the stars", "在星星上"],
+            ["In our eyes", "在我们的眼睛里"],
+          ],
+          ['"The twinkling happens near us, in the air above our heads."', "闪烁发生在离我们近得多的地方，就在我们头顶的空气中。"],
+        ],
+        [
+          ["Why does light bend this way and that way?", "光为什么会这样那样地弯折？"],
+          ["The air keeps moving", "空气一直在流动"],
+          [
+            ["The star is moving fast", "星星移动得很快"],
+            ["The moon pushes it", "月亮推它"],
+          ],
+          ['"Because the air keeps moving, the light bends this way and that way."', "因为空气一直在流动，光就这样那样地弯折。"],
+        ],
+        [
+          ["Why do scientists put telescopes in space?", "科学家为什么把望远镜放到太空？"],
+          ["To be above the moving air", "为了在流动的空气之上"],
+          [
+            ["Because it is warmer", "因为更暖和"],
+            ["Because it is cheaper", "因为更便宜"],
+          ],
+          [
+            '"That is why scientists sometimes put telescopes in space, above the moving air."',
+            "这就是为什么科学家有时把望远镜放到太空中，在流动的空气之上。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-where-waves-come-from",
+      title: ["Where Waves Come From", "海浪从哪里来"],
+      body: `Stand on a beach and watch the sea. Waves come in, one after another, and break on the sand. They never stop. But where do they come from?
+
+Most waves are made by wind. When wind blows over water, it pushes the surface and makes small ripples. If the wind keeps blowing, the ripples grow into waves. Three things make waves bigger: stronger wind, wind that blows for a longer time, and wind that blows over a longer stretch of water. That is why the biggest waves are in huge oceans with strong storms.
+
+Waves can travel thousands of kilometers. A wave that breaks on a beach in California may have started in a storm near New Zealand, days earlier.
+
+Here is a surprising fact. The water in a wave does not travel with the wave. The energy travels, but the water mostly goes up and down in a circle. You can see this if you watch a bird sitting on the sea. When a wave passes, the bird goes up and down, but it stays in the same place.
+
+When a wave comes near the beach, the water gets shallow. The bottom of the wave becomes slow, but the top keeps going. The top falls forward, and the wave breaks.`,
+      names: ["California", "New", "Zealand"],
+      glossed: [
+        "surface",
+        "ripples",
+        "stretch",
+        "oceans",
+        "storms",
+        "kilometers",
+        "surprising",
+        "energy",
+        "mostly",
+        "circle",
+        "shallow",
+        "forward",
+      ],
+      questions: [
+        [
+          ["What makes most waves?", "大多数海浪是什么形成的？"],
+          ["Wind", "风"],
+          [
+            ["Fish", "鱼"],
+            ["The moon", "月亮"],
+          ],
+          ['"Most waves are made by wind."', "大多数海浪是风形成的。"],
+        ],
+        [
+          ["What does a bird on the sea do when a wave passes?", "海浪经过时，海上的鸟会怎样？"],
+          ["It goes up and down in the same place", "在原地上下起伏"],
+          [
+            ["It moves to the beach", "被冲到海滩"],
+            ["It flies away", "飞走"],
+          ],
+          ['"When a wave passes, the bird goes up and down, but it stays in the same place."', "海浪经过时，鸟上下起伏，但待在原地。"],
+        ],
+        [
+          ["Why does a wave break near the beach?", "海浪为什么在海滩附近破碎？"],
+          ["The bottom becomes slow but the top keeps going", "底部变慢，顶部继续向前"],
+          [
+            ["The wind stops", "风停了"],
+            ["The sand pushes it up", "沙子把它推上去"],
+          ],
+          ['"The bottom of the wave becomes slow, but the top keeps going."', "浪的底部变慢了，但顶部继续向前。"],
+        ],
+      ],
+    }),
   ],
 };

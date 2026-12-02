@@ -2660,5 +2660,208 @@ Seahorses can also change color to hide. Sadly, many seahorses are caught every 
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-fearless-honey-badger",
+      title: ["The Fearless Honey Badger", "无所畏惧的蜜獾"],
+      body: `The honey badger is not very big. It is about the size of a small dog. But it is famous as one of the bravest animals in the world. It lives in Africa, in parts of Asia and in India.
+
+The honey badger has black fur on the bottom and a wide gray or white stripe on its back. Its skin is very thick and loose. If a bigger animal bites it, the honey badger can turn around inside its own skin and bite back!
+
+As its name says, the honey badger loves honey. It breaks open the nests of bees with its long, strong claws. It eats the honey and the young bees. The bees sting it, but its thick skin protects it.
+
+It eats many other things too: insects, frogs, birds, eggs, fruit, roots and even snakes, including dangerous ones. Scientists think its body can fight some snake poison. It may fall asleep after a bad bite, but then it wakes up and keeps going.
+
+Honey badgers are also very clever. In one zoo, a honey badger learned to open the door of its cage. It used sticks, stones and even balls of mud to climb out. The keepers tried many times to stop it, but it always found a new way.`,
+      names: ["Africa", "Asia", "India"],
+      glossed: [
+        "fearless",
+        "badger",
+        "badgers",
+        "bravest",
+        "fur",
+        "stripe",
+        "loose",
+        "nests",
+        "claws",
+        "sting",
+        "protects",
+        "insects",
+        "roots",
+        "poison",
+        "cage",
+        "mud",
+        "keepers",
+      ],
+      questions: [
+        [
+          ["Why can a honey badger bite back when a bigger animal bites it?", "为什么大动物咬蜜獾时它能反咬？"],
+          ["Its skin is thick and loose, so it can turn around inside it", "皮又厚又松，它能在皮里转身"],
+          [
+            ["It has very long legs", "它腿很长"],
+            ["It can fly away", "它能飞走"],
+          ],
+          [
+            '"If a bigger animal bites it, the honey badger can turn around inside its own skin and bite back!"',
+            "如果大动物咬它，蜜獾能在自己的皮里转过身来反咬！",
+          ],
+        ],
+        [
+          ["How does the honey badger get honey?", "蜜獾怎样获取蜂蜜？"],
+          ["It breaks open bee nests with its claws", "用爪子扒开蜂巢"],
+          [
+            ["It buys it from people", "从人那里买"],
+            ["Bees give it honey", "蜜蜂送给它"],
+          ],
+          ['"It breaks open the nests of bees with its long, strong claws."', "它用又长又有力的爪子扒开蜂巢。"],
+        ],
+        [
+          ["What did the honey badger in the zoo learn to do?", "动物园里的蜜獾学会了做什么？"],
+          ["Open the door of its cage", "打开笼门"],
+          [
+            ["Swim in the lake", "在湖里游泳"],
+            ["Sing for visitors", "为游客唱歌"],
+          ],
+          ['"In one zoo, a honey badger learned to open the door of its cage."', "在一家动物园，一只蜜獾学会了打开笼门。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-bird-that-drums-on-trees",
+      title: ["The Bird That Drums on Trees", "敲树的鸟"],
+      body: `Knock, knock, knock! In a quiet forest, you may hear a fast sound like a small drum. Look up, and you may see a woodpecker hitting a tree with its beak.
+
+Woodpeckers hit trees for three reasons. First, they look for food. Insects live under the bark, and the woodpecker makes holes to find them. Second, they make holes for their nests. Third, they drum to talk. A fast drum on a dry branch can be heard far away. It tells other woodpeckers, "This is my home."
+
+A woodpecker can hit a tree up to twenty times a second. Why does it not get a headache? Its body is built for this work. Its beak is very strong. Its skull is thick and spongy, and it holds the brain tightly. Strong muscles in the neck take some of the force.
+
+Its tongue is amazing too. It is very long, and it has a sticky tip with small hooks. The woodpecker pushes it deep into holes to catch insects. When the tongue is not in use, it wraps around the back of the skull.
+
+Woodpeckers also have strong feet with sharp claws, and a stiff tail. They use their tail like a third leg to hold on to the tree.`,
+      glossed: [
+        "knock",
+        "woodpecker",
+        "beak",
+        "woodpeckers",
+        "reasons",
+        "insects",
+        "bark",
+        "nests",
+        "drum",
+        "branch",
+        "headache",
+        "skull",
+        "spongy",
+        "brain",
+        "tightly",
+        "muscles",
+        "force",
+        "tongue",
+        "amazing",
+        "sticky",
+        "tip",
+        "hooks",
+        "deep",
+        "wraps",
+        "sharp",
+        "claws",
+        "stiff",
+        "tail",
+      ],
+      questions: [
+        [
+          ["Why do woodpeckers drum on dry branches?", "啄木鸟为什么敲干树枝？"],
+          ["To talk to other woodpeckers", "和其他啄木鸟交流"],
+          [
+            ["To sleep", "为了睡觉"],
+            ["To clean their beak", "为了清洁嘴巴"],
+          ],
+          ['"Third, they drum to talk."', "第三，它们敲树是为了交流。"],
+        ],
+        [
+          ["How fast can a woodpecker hit a tree?", "啄木鸟敲树能有多快？"],
+          ["Up to twenty times a second", "每秒多达二十次"],
+          [
+            ["Once a minute", "每分钟一次"],
+            ["Twice a second", "每秒两次"],
+          ],
+          ['"A woodpecker can hit a tree up to twenty times a second."', "啄木鸟每秒能敲树多达二十次。"],
+        ],
+        [
+          ["How does a woodpecker use its tail?", "啄木鸟怎样用它的尾巴？"],
+          ["Like a third leg", "像第三条腿一样"],
+          [
+            ["To fly faster", "飞得更快"],
+            ["To catch insects", "捉虫子"],
+          ],
+          ['"They use their tail like a third leg to hold on to the tree."', "它们把尾巴当作第三条腿，抓住树干。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-song-of-the-wolves",
+      title: ["The Song of the Wolves", "狼的歌声"],
+      body: `In many old stories, the wolf is a bad animal. But scientists who study wolves see them very differently. Wolves are clever, social animals with strong families.
+
+Wolves live in groups called packs. A pack is usually a family: a mother, a father and their young from the last few years. Most packs have between five and ten wolves. They hunt together, eat together and look after the young together.
+
+Hunting together lets wolves catch big animals, like deer, which one wolf could not catch alone. Wolves can run for hours, and they can travel more than fifty kilometers in a day.
+
+Wolves talk to each other in many ways. They use their faces, their ears and their tails. And they howl. A howl can be heard many kilometers away. Wolves howl to call their pack together, and to tell other packs, "This is our land. Stay away." They do not howl at the moon. That is just a story!
+
+All pet dogs come from wolves. Thousands of years ago, some wolves started to live near people. Slowly, they changed and became dogs.
+
+A hundred years ago, wolves almost disappeared from many places. Today, in some countries, they are coming back.`,
+      glossed: [
+        "wolf",
+        "scientists",
+        "wolves",
+        "differently",
+        "social",
+        "packs",
+        "pack",
+        "hunt",
+        "hunting",
+        "deer",
+        "kilometers",
+        "tails",
+        "howl",
+        "disappeared",
+      ],
+      questions: [
+        [
+          ["What is a wolf pack usually?", "狼群通常是什么？"],
+          ["A family", "一个家庭"],
+          [
+            ["A group of strangers", "一群陌生的狼"],
+            ["Only young wolves", "只有小狼"],
+          ],
+          [
+            '"A pack is usually a family: a mother, a father and their young from the last few years."',
+            "狼群通常是一个家庭：一只母狼、一只公狼和它们近几年的孩子。",
+          ],
+        ],
+        [
+          ["Why do wolves howl?", "狼为什么嚎叫？"],
+          ["To call their pack and warn other packs", "召集狼群并警告其他狼群"],
+          [
+            ["Because they see the moon", "因为看到月亮"],
+            ["Because they are hungry", "因为饿了"],
+          ],
+          [
+            '"Wolves howl to call their pack together, and to tell other packs, "This is our land. Stay away.""',
+            "狼嚎叫是为了召集狼群，并告诉其他狼群：“这是我们的地盘，走开。”",
+          ],
+        ],
+        [
+          ["What animal comes from wolves?", "什么动物是由狼变来的？"],
+          ["Pet dogs", "宠物狗"],
+          [
+            ["Cats", "猫"],
+            ["Foxes", "狐狸"],
+          ],
+          ['"All pet dogs come from wolves."', "所有的宠物狗都是由狼变来的。"],
+        ],
+      ],
+    }),
   ],
 };

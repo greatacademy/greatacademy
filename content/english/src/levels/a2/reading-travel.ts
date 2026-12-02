@@ -2571,5 +2571,189 @@ Visit early in the morning, when the rock glows pink.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-ride-on-a-cable-car",
+      title: ["A Ride on a Cable Car", "坐缆车"],
+      body: `During the summer holiday, my family visited Zhangjiajie, in Hunan. One day, we went up Tianmen Mountain by cable car.
+
+A cable car is a small cabin that hangs from a thick steel cable. The cable moves and carries the cabins up and down the mountain. The cable car at Tianmen Mountain is more than seven kilometers long. It is one of the longest in the world. The ride takes about half an hour.
+
+The cable car starts in the middle of the city. At first, we went over houses and roads. I could see people walking below us. Then we went over farms and forests, and we came nearer to the mountain. Near the top, the cable car went up very steeply. My little brother held my arm tightly. "Don't look down!" he said. But I looked down. The trees were very small, and there were clouds below us!
+
+At the top, there was a path along the edge of the mountain. Part of the path had a glass floor. You could see straight down hundreds of meters. My mom did not want to walk on it, but my dad and I did.
+
+Later, we saw the famous Heaven Gate, a huge hole in the mountain. It was an unforgettable day.`,
+      names: ["Zhangjiajie", "Hunan", "Tianmen", "Mountain", "Heaven", "Gate"],
+      glossed: ["cable", "cabin", "cabins", "steel", "steeply", "tightly", "edge", "glass", "straight", "unforgettable"],
+      questions: [
+        [
+          ["How long is the cable car at Tianmen Mountain?", "天门山缆车有多长？"],
+          ["More than seven kilometers", "七公里多"],
+          [
+            ["About one kilometer", "大约一公里"],
+            ["Half an hour", "半小时"],
+          ],
+          ['"The cable car at Tianmen Mountain is more than seven kilometers long."', "天门山缆车长七公里多。"],
+        ],
+        [
+          ["What did the writer see below when looking down near the top?", "快到山顶时作者往下看到了什么？"],
+          ["Small trees and clouds", "很小的树和云"],
+          [
+            ["The city center", "市中心"],
+            ["A river with boats", "有船的河"],
+          ],
+          ['"The trees were very small, and there were clouds below us!"', "树很小，我们下面还有云！"],
+        ],
+        [
+          ["Who did not want to walk on the glass floor?", "谁不想在玻璃地面上走？"],
+          ["Mom", "妈妈"],
+          [
+            ["Dad", "爸爸"],
+            ["The writer", "作者"],
+          ],
+          ['"My mom did not want to walk on it, but my dad and I did."', "妈妈不想走，但爸爸和我走了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-climbing-mount-fuji",
+      title: ["Climbing Mount Fuji", "攀登富士山"],
+      body: `Mount Fuji is the highest mountain in Japan. It is three thousand seven hundred and seventy-six meters high. Its shape is almost perfect, with a wide base and a flat top covered in snow. On a clear day, you can see it from Tokyo, about one hundred kilometers away.
+
+Fuji is a volcano. It last erupted in 1707. Today it is quiet, but scientists watch it carefully.
+
+For Japanese people, Fuji is a special mountain. It appears in many famous paintings and poems. Since 2013, it has been a World Heritage Site.
+
+Every summer, many thousands of people climb it. The climbing season is short, only from July to early September. At other times, there is too much snow and ice.
+
+Most people start halfway up, where buses stop. The climb to the top takes about five to seven hours. The path is steep, with loose rocks. There are small huts on the way where you can buy food and sleep for a few hours.
+
+Many climbers start in the night. They want to be at the top for sunrise. It is very cold up there, even in August, so bring warm clothes.
+
+Watching the sun come up above the clouds from the top of Japan is unforgettable.`,
+      names: ["Mount", "Fuji", "Japan", "Tokyo", "Japanese", "World", "Heritage", "Site"],
+      glossed: [
+        "meters",
+        "perfect",
+        "base",
+        "kilometers",
+        "volcano",
+        "erupted",
+        "scientists",
+        "appears",
+        "paintings",
+        "poems",
+        "season",
+        "halfway",
+        "steep",
+        "loose",
+        "huts",
+        "climbers",
+        "sunrise",
+        "unforgettable",
+      ],
+      questions: [
+        [
+          ["How high is Mount Fuji?", "富士山有多高？"],
+          ["Three thousand seven hundred and seventy-six meters", "三千七百七十六米"],
+          [
+            ["One thousand meters", "一千米"],
+            ["Eight thousand meters", "八千米"],
+          ],
+          ['"It is three thousand seven hundred and seventy-six meters high."', "它高三千七百七十六米。"],
+        ],
+        [
+          ["When is the climbing season?", "登山季是什么时候？"],
+          ["From July to early September", "七月到九月初"],
+          [
+            ["From December to March", "十二月到三月"],
+            ["All year", "全年"],
+          ],
+          ['"The climbing season is short, only from July to early September."', "登山季很短，只有七月到九月初。"],
+        ],
+        [
+          ["Why do many climbers start in the night?", "很多登山者为什么夜里出发？"],
+          ["To see the sunrise from the top", "为了在山顶看日出"],
+          [
+            ["Because it is warmer", "因为更暖和"],
+            ["Because buses run at night", "因为公共汽车夜里开"],
+          ],
+          ['"They want to be at the top for sunrise."', "他们想在日出时到达山顶。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-great-arena-of-rome",
+      title: ["The Great Arena of Rome", "罗马大竞技场"],
+      body: `In the center of Rome stands a huge round building of old stone. It is the Colosseum, and it is almost two thousand years old.
+
+The Romans built it between the years 70 and 80. It was the biggest arena in the Roman world. About fifty thousand people could sit inside. Rich people sat near the front, and poor people sat high up at the back.
+
+What did they come to watch? Mostly fights. Men called gladiators fought each other, often with swords. There were also hunts with wild animals from Africa, like lions and elephants. These shows were very cruel, but they were free and very popular. Sometimes they went on for days.
+
+Under the floor, there was a world of tunnels and rooms. Animals and gladiators waited there. Machines lifted them up through doors in the floor, so they appeared suddenly in front of the crowd.
+
+The Romans also had a clever roof. On hot days, sailors pulled a huge cloth over the top to give shade.
+
+Later, earthquakes damaged the Colosseum, and people took its stones to build other things. That is why part of the outer wall is missing.
+
+Today, millions of tourists visit it every year. It is one of the most famous symbols of Rome.`,
+      names: ["Rome", "Colosseum", "Romans", "Roman", "Africa"],
+      glossed: [
+        "arena",
+        "mostly",
+        "gladiators",
+        "swords",
+        "hunts",
+        "cruel",
+        "popular",
+        "tunnels",
+        "machines",
+        "lifted",
+        "appeared",
+        "suddenly",
+        "crowd",
+        "sailors",
+        "cloth",
+        "shade",
+        "earthquakes",
+        "damaged",
+        "outer",
+        "tourists",
+        "symbols",
+      ],
+      questions: [
+        [
+          ["How many people could sit in the Colosseum?", "斗兽场能坐多少人？"],
+          ["About fifty thousand", "大约五万人"],
+          [
+            ["About five hundred", "大约五百人"],
+            ["About five million", "大约五百万人"],
+          ],
+          ['"About fifty thousand people could sit inside."', "里面大约能坐五万人。"],
+        ],
+        [
+          ["Who were gladiators?", "角斗士是什么人？"],
+          ["Men who fought each other", "互相搏斗的人"],
+          [
+            ["Rich people in the front", "坐在前排的富人"],
+            ["Animals from Africa", "来自非洲的动物"],
+          ],
+          ['"Men called gladiators fought each other, often with swords."', "被称为角斗士的人互相搏斗，常常用剑。"],
+        ],
+        [
+          ["Why is part of the outer wall missing?", "外墙为什么少了一部分？"],
+          ["Earthquakes and people took the stones", "地震和人们拿走了石头"],
+          [
+            ["It was never finished", "从来没建完"],
+            ["A fire burned it", "被大火烧了"],
+          ],
+          [
+            '"Later, earthquakes damaged the Colosseum, and people took its stones to build other things."',
+            "后来，地震损坏了斗兽场，人们还拿走它的石头去建别的东西。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

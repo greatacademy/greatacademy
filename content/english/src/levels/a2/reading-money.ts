@@ -2481,5 +2481,176 @@ Before you buy it, read what it pays for. Also read what it does not pay for.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-keep-the-receipt",
+      title: ["Keep the Receipt", "留好小票"],
+      body: `A receipt is a small piece of paper that you get when you buy something. It shows what you bought, the price, the date and the name of the shop. Many people throw it away at once. But my mom always says, "Keep the receipt!" Last month, I learned why.
+
+I bought a pair of sports shoes for three hundred yuan. After only two weeks, the bottom of one shoe started to come off. I was angry. I wanted to take them back to the shop, but I could not remember where I put the receipt.
+
+I looked everywhere: in my bag, in my desk and in my coat. At last, I found it in the pocket of my jeans. It was a little wet from the washing machine, but I could still read it.
+
+At the shop, the assistant looked at the shoes and the receipt. "These were bought only two weeks ago," she said. "You can have new shoes or your money back." I chose new shoes.
+
+My mom also checks receipts carefully. Once at the supermarket, she found that the cashier had charged her twice for the same bottle of oil. She showed the receipt, and they gave her the money back.
+
+Now I keep every receipt in a small box, at least for a few weeks.`,
+      glossed: ["receipt", "receipts", "yuan", "jeans", "assistant", "carefully", "supermarket", "cashier", "charged"],
+      questions: [
+        [
+          ["What does a receipt show?", "小票上有什么？"],
+          ["What you bought, the price, the date and the shop", "买了什么、价格、日期和店名"],
+          [
+            ["Your name and address", "你的名字和地址"],
+            ["Only the price", "只有价格"],
+          ],
+          ['"It shows what you bought, the price, the date and the name of the shop."', "它显示你买了什么、价格、日期和店名。"],
+        ],
+        [
+          ["Where did the writer find the receipt?", "作者在哪里找到了小票？"],
+          ["In the pocket of the jeans", "在牛仔裤口袋里"],
+          [
+            ["In the desk", "在书桌里"],
+            ["In the shoe box", "在鞋盒里"],
+          ],
+          ['"At last, I found it in the pocket of my jeans."', "最后我在牛仔裤口袋里找到了它。"],
+        ],
+        [
+          ["What mistake did Mom find at the supermarket?", "妈妈在超市发现了什么错误？"],
+          ["She was charged twice for one bottle of oil", "一瓶油收了她两次钱"],
+          [
+            ["The oil was too old", "油过期了"],
+            ["She got too much money back", "找给她的钱太多"],
+          ],
+          ['"She found that the cashier had charged her twice for the same bottle of oil."', "她发现收银员把同一瓶油收了她两次钱。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-buy-one-get-one-free",
+      title: ["Buy One, Get One Free", "买一送一"],
+      body: `Shops know many ways to make us spend more money. One of the most common is the special offer. You have seen them: "Buy one, get one free!" "Three for the price of two!" "Fifty percent off!"
+
+Some offers are really good. If you need two bottles of shampoo, and you can get the second one free, you save money.
+
+But often, offers make us buy things that we do not need. Leo went to the shop to buy one bag of crisps. He saw a sign: "Buy two, get one free." He bought three bags. He did not need three bags, and he spent more money than he planned. Then he ate all three bags in two days.
+
+Here is a simple question to ask: "Would I buy this if there was no offer?" If the answer is no, the offer is not saving you money. It is making you spend money.
+
+Also check the price carefully. Sometimes, the "sale" price is the same as the normal price in another shop. And some shops raise the price before a sale, then make it lower again.
+
+Another trick is the time limit: "Only today!" Shops want you to hurry, so you do not think. Take your time. A good deal will still be good tomorrow.`,
+      names: ["Leo"],
+      glossed: [
+        "spend",
+        "offer",
+        "offers",
+        "percent",
+        "shampoo",
+        "crisps",
+        "sign",
+        "spent",
+        "simple",
+        "normal",
+        "raise",
+        "trick",
+        "limit",
+        "hurry",
+        "deal",
+      ],
+      questions: [
+        [
+          ["What did Leo go to buy?", "利奥去买什么？"],
+          ["One bag of crisps", "一袋薯片"],
+          [
+            ["Three bottles of shampoo", "三瓶洗发水"],
+            ["Two bags of rice", "两袋米"],
+          ],
+          ['"Leo went to the shop to buy one bag of crisps."', "利奥去商店买一袋薯片。"],
+        ],
+        [
+          ["What question should you ask about an offer?", "遇到优惠时应该问什么问题？"],
+          ["Would I buy this with no offer?", "没有优惠我还会买吗？"],
+          [
+            ["Is the shop big?", "商店大吗？"],
+            ["Is it my favorite color?", "是我喜欢的颜色吗？"],
+          ],
+          [
+            '"Here is a simple question to ask: "Would I buy this if there was no offer?""',
+            "有一个简单的问题可以问：“如果没有优惠，我还会买吗？”",
+          ],
+        ],
+        [
+          ['Why do shops say "Only today"?', "商店为什么说“仅限今天”？"],
+          ["They want you to hurry", "他们想让你赶快买"],
+          [
+            ["They close tomorrow", "他们明天关门"],
+            ["The food goes bad", "食物会坏"],
+          ],
+          ['"Shops want you to hurry, so you do not think."', "商店想让你赶快，这样你就不会多想。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-pay-later-pay-more",
+      title: ["Pay Later, Pay More", "晚付，多付"],
+      body: `Many shops and apps today let you buy something now and pay for it later. Credit cards work in a similar way. It feels easy. You get the new phone or the new shoes today, and you worry about the money next month.
+
+But there is a catch. When you borrow money, you usually pay interest. That means you pay back more than you borrowed. And if you are late, you often pay extra fees too.
+
+Let us look at an example. Mia bought a phone for three thousand yuan with a credit card. She could only pay back two hundred yuan a month. Because of the interest, she paid for more than a year and a half. In the end, the phone cost her more than three thousand five hundred yuan. By then, it was already old.
+
+Borrowing is not always bad. Most people borrow to buy a house, and some borrow to study. These things can make life better for many years. But borrowing for things that you want, not things that you need, can be a trap.
+
+Before you buy something on credit, ask yourself: "Can I wait and save for it?" Often, the answer is yes. And when you finally buy it with your own money, it feels much better.`,
+      names: ["Mia"],
+      glossed: [
+        "apps",
+        "credit",
+        "similar",
+        "catch",
+        "borrow",
+        "interest",
+        "borrowed",
+        "extra",
+        "fees",
+        "yuan",
+        "borrowing",
+        "trap",
+        "finally",
+      ],
+      questions: [
+        [
+          ["What does interest mean?", "利息是什么意思？"],
+          ["You pay back more than you borrowed", "你还的比借的多"],
+          [
+            ["You pay back less", "你还得更少"],
+            ["You get a free gift", "你得到免费礼物"],
+          ],
+          ['"That means you pay back more than you borrowed."', "这意味着你还的钱比借的多。"],
+        ],
+        [
+          ["How much did the phone cost Mia in the end?", "最后这部手机花了米娅多少钱？"],
+          ["More than three thousand five hundred yuan", "三千五百多元"],
+          [
+            ["Three thousand yuan", "三千元"],
+            ["Two hundred yuan", "两百元"],
+          ],
+          ['"In the end, the phone cost her more than three thousand five hundred yuan."', "最后，这部手机花了她三千五百多元。"],
+        ],
+        [
+          ["What should you ask before you buy on credit?", "用信用卡买东西前应该问什么？"],
+          ["Can I wait and save for it?", "我能等一等，存钱再买吗？"],
+          [
+            ["Is it the newest one?", "它是最新款吗？"],
+            ["Do my friends have one?", "我的朋友有吗？"],
+          ],
+          [
+            '"Before you buy something on credit, ask yourself: "Can I wait and save for it?""',
+            "用信用卡买东西之前，问问自己：“我能等一等，存钱再买吗？”",
+          ],
+        ],
+      ],
+    }),
   ],
 };
