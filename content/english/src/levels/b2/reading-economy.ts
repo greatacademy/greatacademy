@@ -1719,5 +1719,124 @@ The lesson most economists draw is that governments should not simply print mone
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-rush-for-gold",
+      title: ["The rush for gold", "淘金热"],
+      body: `In January 1848, a carpenter called James Marshall was building a sawmill for John Sutter on the American River in California when he noticed something shining in the water. It was gold. Sutter tried to keep the discovery secret, but the news soon spread. By 1849, tens of thousands of people were travelling to California from across the United States and around the world. The event became known as the California Gold Rush.
+
+People came from Latin America, Europe, Australia and China, as well as from the eastern United States. Some sailed around South America, a journey of several months. Others crossed the continent in wagons, through deserts and mountains. The population of California, apart from its Native American people, grew from around fourteen thousand to more than two hundred and fifty thousand in just a few years. San Francisco grew from a small village into a busy city almost overnight.
+
+At first, gold could be found near the surface of rivers, and miners used simple pans to wash it out of the gravel. A lucky few became rich. But as more miners arrived, easy gold became harder to find. Mining became the work of companies with expensive equipment, and most individual miners earned little or nothing. Many returned home poorer than when they had left.
+
+Often, the people who made the most reliable fortunes were not miners but those who sold them goods and services. Prices in the mining towns were extremely high: eggs, shovels and boots could cost many times their price in the east. Merchants, hotel owners and transport companies prospered. Levi Strauss, a German immigrant, opened a business in San Francisco selling cloth and clothes, and his company later produced the famous blue jeans that carry his name.
+
+The Gold Rush had a terrible cost for the Native American peoples of California. Miners took their land, polluted their rivers and destroyed the animals and plants they depended on. Many were killed in violent attacks, some of them supported by the state government, and many more died from disease and hunger. Their population fell dramatically. Chinese miners also suffered discrimination, including a special tax on foreign miners.
+
+
+
+Yet the Gold Rush transformed California. It became a state of the United States in 1850, and its economy grew rapidly. Gold rushes followed in Australia, South Africa and the Klondike in Canada, each drawing people from around the world. The phrase "gold rush" is still used today for any situation in which many people hurry to profit from a new opportunity, and the lesson remains: when everyone is digging for gold, it may pay to sell shovels.`,
+      names: [
+        "January",
+        "James",
+        "Marshall",
+        "John",
+        "Sutter",
+        "American",
+        "River",
+        "California",
+        "United",
+        "States",
+        "Latin",
+        "America",
+        "Europe",
+        "Australia",
+        "China",
+        "South",
+        "Native",
+        "San",
+        "Francisco",
+        "Levi",
+        "Strauss",
+        "German",
+        "Chinese",
+        "Africa",
+        "Klondike",
+        "Canada",
+      ],
+      glossed: [
+        "carpenter",
+        "sawmill",
+        "shining",
+        "forty",
+        "niners",
+        "wagons",
+        "continent",
+        "deserts",
+        "overnight",
+        "surface",
+        "miners",
+        "mining",
+        "pans",
+        "gravel",
+        "individual",
+        "reliable",
+        "fortunes",
+        "extremely",
+        "shovels",
+        "merchants",
+        "prospered",
+        "immigrant",
+        "cloth",
+        "jeans",
+        "peoples",
+        "polluted",
+        "violent",
+        "dramatically",
+        "discrimination",
+        "environmental",
+        "powerful",
+        "jets",
+        "hillsides",
+        "downstream",
+        "practice",
+        "transformed",
+        "rapidly",
+        "profit",
+        "opportunity",
+        "tens",
+      ],
+      questions: [
+        [
+          ["Who often made the most reliable fortunes?", "谁往往最稳妥地发了财？"],
+          ["People who sold goods and services to the miners", "向矿工出售商品和服务的人"],
+          [
+            ["Every miner who arrived", "每一个来到的矿工"],
+            ["Sailors on the ships", "船上的水手"],
+          ],
+          [
+            '"The people who made the most reliable fortunes were not miners but those who sold them goods and services."',
+            "最稳妥地发了财的人不是矿工，而是向他们出售商品和服务的人。",
+          ],
+        ],
+        [
+          ["What happened to the Native American peoples of California?", "加利福尼亚的美洲原住民遭遇了什么？"],
+          ["They lost their land, and their population fell dramatically", "他们失去土地，人口急剧减少"],
+          [
+            ["They became rich from gold", "他们靠黄金致富"],
+            ["They moved to San Francisco", "他们搬到了旧金山"],
+          ],
+          ['"Miners took their land ... Their population fell dramatically."', "矿工夺走了他们的土地，他们的人口急剧减少。"],
+        ],
+        [
+          ['What does the phrase "gold rush" mean today?', '如今"淘金热"一词是什么意思？'],
+          ["Many people hurrying to profit from a new opportunity", "许多人争相从新机会中获利"],
+          [
+            ["A sudden fall in prices", "价格突然下跌"],
+            ["A kind of race on horses", "一种赛马"],
+          ],
+          ['"Any situation in which many people hurry to profit from a new opportunity."', "指许多人争相从新机会中获利的任何情况。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1475,5 +1475,99 @@ The experiments suggest a practical lesson. If you disagree with a group, saying
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-what-teachers-expect",
+      title: ["What teachers expect", "老师的期望"],
+      body: `Can the expectations of a teacher change how well a student learns? Around 1965, the psychologist Robert Rosenthal and the school principal Lenore Jacobson carried out a famous study to find out.
+
+At an elementary school in California, they gave all the students a test, which they told teachers could identify children who were about to make rapid intellectual progress. In fact, it was an ordinary test of intelligence. The researchers then chose around a fifth of the students at random and told their teachers that these children were "bloomers", likely to improve quickly during the year. There was nothing special about them except the label.
+
+At the end of the year, the students took the test again. On average, the "bloomers" in the youngest grades showed greater gains than their classmates. Rosenthal and Jacobson concluded that the expectations of teachers had become a self fulfilling prophecy: because teachers believed these students would improve, they treated them in a different way, and the students did improve. The researchers called this the Pygmalion effect, after a figure in Greek legend, a sculptor who fell in love with a statue he had made, which then came to life.
+
+How might expectations work? Later research suggested several ways. Teachers may give students they expect more from more attention, warmer facial expressions and more opportunities to answer. They may wait longer for an answer, give more detailed feedback and set more challenging work. Students notice these signals and may respond with greater effort and confidence.
+
+The study, published in 1968, attracted enormous attention, but it also received strong criticism. Some researchers argued that its methods were weak, and attempts to repeat the results produced mixed findings. Later reviews have concluded that teacher expectations do affect student achievement, but the effects are usually small on average. They seem to be larger for younger children, for students from disadvantaged groups and when teachers form expectations early in the year.
+
+The opposite can also happen. When teachers expect little from a student, perhaps because of background, appearance or an older brother or sister, they may unknowingly give less support, and the student may come to expect little of themselves. This is sometimes called the Golem effect.
+
+The lesson for teachers is not that expectations alone can work miracles. Rather, it is worth checking whether we treat people in different ways because of what we expect from them. Holding high expectations for every student, and giving each the support needed to meet them, may be one of the simplest and most powerful things a teacher can do.`,
+      names: ["Robert", "Rosenthal", "Lenore", "Jacobson", "California", "Pygmalion", "Greek", "Golem"],
+      glossed: [
+        "expectations",
+        "psychologist",
+        "principal",
+        "elementary",
+        "identify",
+        "rapid",
+        "intellectual",
+        "intelligence",
+        "random",
+        "bloomers",
+        "label",
+        "gains",
+        "concluded",
+        "fulfilling",
+        "prophecy",
+        "legend",
+        "sculptor",
+        "statue",
+        "facial",
+        "expressions",
+        "opportunities",
+        "detailed",
+        "feedback",
+        "challenging",
+        "signals",
+        "enormous",
+        "criticism",
+        "attempts",
+        "findings",
+        "achievement",
+        "disadvantaged",
+        "appearance",
+        "unknowingly",
+        "workplaces",
+        "managers",
+        "coaches",
+        "miracles",
+        "powerful",
+        "self",
+      ],
+      questions: [
+        [
+          ['How were the "bloomers" chosen?', '"大器晚成者"是怎样选出来的？'],
+          ["At random", "随机选出"],
+          [
+            ["By their test results", "根据测试成绩"],
+            ["By their teachers", "由老师挑选"],
+          ],
+          ['"The researchers then chose around a fifth of the students at random."', "研究者随后随机选出约五分之一的学生。"],
+        ],
+        [
+          ["What might teachers do for students they expect more from?", "老师对期望更高的学生可能会怎么做？"],
+          ["Give more attention and wait longer for answers", "给予更多关注，等待回答的时间更长"],
+          [
+            ["Give them less work", "给他们更少的作业"],
+            ["Ignore them", "忽视他们"],
+          ],
+          [
+            '"Teachers may give students they expect more from more attention ... They may wait longer for an answer."',
+            "老师可能给予期望更高的学生更多关注，也会更耐心地等他们回答。",
+          ],
+        ],
+        [
+          ["What is the Golem effect?", "什么是魔像效应？"],
+          ["Low expectations leading to less support and poorer results", "低期望导致支持减少、表现变差"],
+          [
+            ["A statue coming to life", "雕像复活"],
+            ["Students teaching teachers", "学生教老师"],
+          ],
+          [
+            '"When teachers expect little from a student ... they may unknowingly give less support, and the student may come to expect little of themselves."',
+            "当老师对学生期望很低时，可能会不知不觉减少支持，学生也可能对自己期望很低。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

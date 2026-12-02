@@ -1566,5 +1566,117 @@ Debates continue about how much formal teaching young children should receive. B
         ],
       ],
     }),
+    passage({
+      id: "b2-education-reading-with-fingers",
+      title: ["Reading with fingers", "用手指阅读"],
+      body: `For most of history, people who were blind had very limited access to education. Books were written for the eye, and few blind people learned to read at all. That changed thanks to a system of raised dots invented by a French teenager, Louis Braille.
+
+Braille was born in 1809 in a small town near Paris. At the age of three, Louis was playing in the workshop of his father, who made leather goods, when a sharp tool injured his eye. Infection spread to both eyes, and by the age of five he was completely blind. At ten, he won a place at the Royal Institution for Blind Youth in Paris, one of the first schools for blind children in the world.
+
+The school had a few books printed in large raised letters, using a method developed by its founder, Valentin Haüy. But the books were heavy and expensive, and reading them was slow, since each letter had to be traced with the fingers.
+
+In 1821, a former army officer, Charles Barbier, visited the school. He had developed a system called "night writing", using raised dots and dashes that could be read by touch. It was intended to let soldiers communicate in the dark without using light, which would show their position to the enemy. This system was based on sounds rather than spelling, and its symbols were too large to feel with a single touch of the finger.
+
+Braille, then only twelve years old, saw the potential of the idea and set out to improve it. By the age of fifteen, he had created a much simpler system. Each character was made from a cell of up to six dots, arranged in two columns of three. With different combinations of dots, the cell could represent all the letters of the alphabet, as well as numbers and punctuation. Crucially, each cell was small enough to be felt with one fingertip, so reading could be fast. Students could also write it using a simple frame and a pointed tool.
+
+Braille became a teacher at the school, and his students loved his system. But it was not officially adopted at the school until 1854, two years after his death from tuberculosis at the age of forty-three. After that, it spread quickly to other countries, and it was adapted for many languages, including Chinese.
+
+Today, braille is used by millions of people around the world. Although many blind people now also use audio books and programs that read text aloud, many say that braille remains essential for spelling, learning and independence.
+
+The fourth of January, the birthday of Louis Braille, is celebrated as World Braille Day.`,
+      names: [
+        "French",
+        "Louis",
+        "Braille",
+        "Paris",
+        "Royal",
+        "Institution",
+        "Blind",
+        "Youth",
+        "Valentin",
+        "Haüy",
+        "Charles",
+        "Barbier",
+        "Chinese",
+        "January",
+        "World",
+        "Day",
+      ],
+      glossed: [
+        "blind",
+        "access",
+        "raised",
+        "dots",
+        "teenager",
+        "leather",
+        "workshop",
+        "injured",
+        "infection",
+        "founder",
+        "traced",
+        "former",
+        "dashes",
+        "communicate",
+        "symbols",
+        "potential",
+        "character",
+        "cell",
+        "columns",
+        "combinations",
+        "represent",
+        "alphabet",
+        "punctuation",
+        "crucially",
+        "fingertip",
+        "frame",
+        "pointed",
+        "adapted",
+        "officially",
+        "adopted",
+        "tuberculosis",
+        "packages",
+        "banknotes",
+        "displays",
+        "pins",
+        "audio",
+        "essential",
+        "independence",
+      ],
+      questions: [
+        [
+          ["Why was Barbier's system difficult to read?", "巴比耶的系统为什么难以阅读？"],
+          ["Its symbols were too large to feel with one touch", "它的符号太大，一次摸不全"],
+          [
+            ["It used colours", "它用颜色"],
+            ["It was written in English", "它是用英语写的"],
+          ],
+          ['"Its symbols were too large to feel with a single touch of the finger."', "它的符号太大，手指一次摸不全。"],
+        ],
+        [
+          ["How is each braille character made?", "每个盲文字符是怎样构成的？"],
+          ["From a cell of up to six dots", "由最多六个点组成的一个方格"],
+          [
+            ["From large raised letters", "由大的凸起字母"],
+            ["From long and short lines", "由长短线条"],
+          ],
+          [
+            '"Each character was made from a cell of up to six dots, arranged in two columns of three."',
+            "每个字符由最多六个点组成的方格构成，排成两列，每列三个。",
+          ],
+        ],
+        [
+          ["When was braille officially adopted at his school?", "盲文何时在他的学校被正式采用？"],
+          ["In 1854, two years after his death", "1854 年，在他去世两年后"],
+          [
+            ["In 1821, when Barbier visited", "1821 年，巴比耶来访时"],
+            ["It was never adopted", "从未被采用"],
+          ],
+          [
+            '"It was not officially adopted at the school until 1854, two years after his death."',
+            "直到 1854 年，即他去世两年后，学校才正式采用盲文。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

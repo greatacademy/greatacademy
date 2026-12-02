@@ -1778,5 +1778,102 @@ Today, police forces around the world differ a great deal. Some, like most offic
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-man-with-the-red-flag",
+      title: ["The man with the red flag", "举红旗的人"],
+      body: `When the first motor cars appeared on the roads, there were no driving tests, no speed limits designed for them, no traffic lights and no rules about which side of the road to drive on. The laws of the road had to be invented, and the story of how they developed shows how societies adapt to new technology.
+
+Some of the earliest traffic laws were written for steam powered road vehicles, decades before the petrol car. In Britain, the Locomotive Act of 1865, often called the Red Flag Act, set a speed limit of four miles an hour in the countryside and two miles an hour in towns. It also required each vehicle to have a crew of three, one of whom had to walk ahead carrying a red flag to warn people riding or driving horses. These rules were meant to protect people and horses on the road, but critics later blamed them for holding back the development of motor vehicles in Britain. The requirement for the flag was removed in 1878, and in 1896 the speed limit was raised to fourteen miles an hour.
+
+As cars became more common in the early twentieth century, accidents increased, and cities had to organise traffic. The first electric traffic light was installed in Cleveland, Ohio, in 1914. In 1920, a police officer in Detroit, William Potts, created a light with three colours, red, yellow and green, similar to those used today. Driving tests were introduced in many countries; in Britain, they became compulsory in 1935.
+
+Different countries chose different sides of the road. Most of the world drives on the right, but around a third of countries, including Britain, Japan, India and Australia, drive on the left. Sweden switched from left to right in a single day in 1967.
+
+Later laws focused on safety. Laws requiring seat belts, limits on drinking alcohol before driving and the use of helmets for motorcyclists have saved many lives. Yet road traffic injuries still kill more than a million people around the world every year, and they are the leading cause of death for children and young people aged five to twenty-nine.
+
+Today, a new technology is raising new legal questions. Self driving cars may one day be common, but who is responsible when a car without a human driver causes an accident: the owner, the passenger or the company that wrote the software?
+
+The red flag may seem ridiculous to us now. But each generation must decide how to balance the benefits of new technology against its risks, and the law usually moves more slowly than the machines.`,
+      names: [
+        "Britain",
+        "Locomotive",
+        "Act",
+        "Red",
+        "Flag",
+        "London",
+        "Brighton",
+        "Cleveland",
+        "Ohio",
+        "Detroit",
+        "William",
+        "Potts",
+        "Japan",
+        "India",
+        "Australia",
+        "Sweden",
+      ],
+      glossed: [
+        "motor",
+        "adapt",
+        "steam",
+        "powered",
+        "vehicles",
+        "vehicle",
+        "decades",
+        "petrol",
+        "crew",
+        "critics",
+        "blamed",
+        "requirement",
+        "organise",
+        "electric",
+        "installed",
+        "compulsory",
+        "switched",
+        "belts",
+        "alcohol",
+        "helmets",
+        "motorcyclists",
+        "injuries",
+        "legal",
+        "self",
+        "passenger",
+        "software",
+        "ridiculous",
+        "risks",
+      ],
+      questions: [
+        [
+          ["What did the Red Flag Act require?", "《红旗法》要求什么？"],
+          ["A person had to walk ahead of the vehicle carrying a red flag", "必须有人举着红旗走在车前"],
+          [
+            ["All cars had to be painted red", "所有车都要漆成红色"],
+            ["Cars could only drive at night", "车只能在夜间行驶"],
+          ],
+          [
+            '"One of whom had to walk ahead carrying a red flag to warn people riding or driving horses."',
+            "其中一人必须举着红旗走在前面，提醒骑马和赶马车的人。",
+          ],
+        ],
+        [
+          ["What happened in Sweden in 1967?", "1967 年瑞典发生了什么？"],
+          ["Traffic switched from the left to the right in a single day", "一天之内从靠左行驶改为靠右行驶"],
+          [
+            ["Cars were banned", "汽车被禁止"],
+            ["The first traffic light was installed", "安装了第一盏交通灯"],
+          ],
+          ['"Sweden switched from left to right in a single day in 1967."', "瑞典在 1967 年一天之内从靠左改为靠右行驶。"],
+        ],
+        [
+          ["What legal question do self driving cars raise?", "自动驾驶汽车带来了什么法律问题？"],
+          ["Who is responsible when such a car causes an accident", "这种车造成事故时由谁负责"],
+          [
+            ["Whether they need petrol", "它们是否需要汽油"],
+            ["What colour they should be", "它们应该是什么颜色"],
+          ],
+          ['"Who is responsible when a car without a human driver causes an accident?"', "无人驾驶的汽车造成事故时，由谁负责？"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1896,5 +1896,96 @@ Nightingale died in 1910. Her birthday, the twelfth of May, is now celebrated ar
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-listening-to-the-heart",
+      title: ["Listening to the heart", "倾听心脏"],
+      body: `When you visit a doctor, one of the first things they may do is listen to your chest through a stethoscope. This simple tool, with its two earpieces and a round piece pressed against the skin, has become a symbol of the medical profession. It was invented more than two hundred years ago by a French doctor, René Laennec.
+
+Before the stethoscope, doctors who wanted to hear the sounds inside the body used a method called immediate auscultation: they put an ear directly against the chest of the patient. This was not always effective, and it could be uncomfortable for both doctor and patient.
+
+In 1816, Laennec was examining a young woman with symptoms of heart disease at a hospital in Paris. Because of her age and sex, he felt it was improper to put his ear to her chest. He remembered seeing children playing with a long piece of wood: one scratched one end with a pin, and the other heard the sound clearly at the other end. He rolled a sheet of paper into a tube, put one end on her chest and put his ear to the other. To his surprise, he could hear her heart much more clearly than he had ever heard one before.
+
+Laennec developed the idea further. He made a series of wooden tubes and tried them on many patients. He called his instrument the stethoscope, from Greek words meaning "chest" and "to look at". More importantly, he carefully recorded the sounds he heard in patients and compared them with what he found in their bodies after death. In this way, he learned to connect particular sounds with particular diseases of the heart and lungs, such as pneumonia and tuberculosis. In 1819, he published a long book describing his findings, which became a foundation of modern chest medicine.
+
+Not all doctors welcomed the invention at first. Some thought it was not needed or that relying on a tool would make doctors less skilled. But its value soon became clear, and it spread across Europe and America. In the middle of the nineteenth century, the design changed to the familiar form with two flexible tubes leading to both ears.
+
+Laennec himself died of tuberculosis in 1826, at the age of forty-five, a disease he had studied so carefully.
+
+Today, doctors have powerful tools such as ultrasound and scans that can show the inside of the body in great detail. Some have suggested that the stethoscope will one day disappear. Yet it remains in daily use around the world because it is cheap, quick and needs no electricity. The paper tube of Laennec has had a very long life.`,
+      names: ["French", "René", "Laennec", "Paris", "Greek", "Europe", "America"],
+      glossed: [
+        "chest",
+        "stethoscope",
+        "stethoscopes",
+        "earpieces",
+        "pressed",
+        "symbol",
+        "medical",
+        "profession",
+        "immediate",
+        "auscultation",
+        "directly",
+        "effective",
+        "uncomfortable",
+        "symptoms",
+        "improper",
+        "scratched",
+        "pin",
+        "sheet",
+        "tube",
+        "tubes",
+        "importantly",
+        "lungs",
+        "pneumonia",
+        "tuberculosis",
+        "findings",
+        "foundation",
+        "relying",
+        "skilled",
+        "flexible",
+        "powerful",
+        "ultrasound",
+        "scans",
+        "electricity",
+        "electronic",
+        "amplify",
+        "detect",
+      ],
+      questions: [
+        [
+          ["Why did Laennec not put his ear to the young woman's chest?", "雷奈克为什么没有把耳朵贴在那位年轻女子的胸口？"],
+          ["He felt it was improper", "他觉得这样不合适"],
+          [
+            ["She refused to see him", "她拒绝见他"],
+            ["He could not hear well", "他听力不好"],
+          ],
+          [
+            '"Because of her age and sex, he felt it was improper to put his ear to her chest."',
+            "由于她的年龄和性别，他觉得把耳朵贴在她胸口不合适。",
+          ],
+        ],
+        [
+          ["What gave Laennec the idea of a tube?", "是什么给了雷奈克用管子的灵感？"],
+          ["Children playing with a long piece of wood", "孩子们玩一根长木条"],
+          [
+            ["A book from Greece", "一本希腊的书"],
+            ["Another doctor", "另一位医生"],
+          ],
+          ['"He remembered seeing children playing with a long piece of wood."', "他想起曾看到孩子们玩一根长木条。"],
+        ],
+        [
+          ["Why is the stethoscope still in daily use?", "听诊器为什么仍然每天都在使用？"],
+          ["It is cheap, quick and needs no electricity", "它便宜、快捷，不需要电"],
+          [
+            ["It shows pictures of the body", "它能显示身体的图像"],
+            ["It is required by law", "法律要求使用"],
+          ],
+          [
+            '"It remains in daily use around the world because it is cheap, quick and needs no electricity."',
+            "它仍在世界各地每天使用，因为它便宜、快捷，不需要电。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

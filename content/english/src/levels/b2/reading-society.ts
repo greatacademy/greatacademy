@@ -1565,5 +1565,127 @@ A census is more than a number. It gives a picture of a society at one moment: h
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-rise-of-the-suburbs",
+      title: ["The rise of the suburbs", "郊区的兴起"],
+      body: `In 1947, on potato fields on Long Island, near New York, a businessman called William Levitt began constructing a new kind of town. His company built houses the way a factory builds cars. Teams of workers moved from one plot to the next, each doing a single job, such as laying floors or painting walls. The town, called Levittown, eventually contained more than seventeen thousand almost identical homes. It became a symbol of a great change in the way people lived: the rise of the suburbs.
+
+A suburb is a residential area on the edge of a city. Suburbs existed long before Levittown. In the nineteenth century, railways and trams allowed wealthier families to live outside crowded and polluted cities and travel in to work. But after the Second World War, suburbs grew on a much larger scale, especially in the United States.
+
+Several forces drove this growth. Millions of soldiers returned home, married and started families, and there was a serious shortage of housing. The government helped veterans buy homes with cheap loans. New highways, built with government money, made it easy to drive into cities, and more families could afford cars. Many people wanted a house with a garden, space for children and quieter streets.
+
+Life in the suburbs had clear attractions, but it also had costs. Critics complained that suburbs were dull and uniform, and that people depended completely on cars. As shops, jobs and wealthier residents moved out, many city centres declined. Suburbs also reflected deep inequality. Levittown, like many developments, refused to sell homes to Black families, and government lending rules often treated areas with Black residents as risky. These practices excluded many Black Americans from home ownership, one of the main ways families build wealth, and their effects are still felt today.
+
+Suburbs spread around the world, though in different forms. In China, rapid urban growth has produced vast areas of apartment blocks on the edges of cities, rather than single family homes.
+
+Today, many planners question the suburban model. Low density suburbs use large amounts of land and energy, and long car journeys add to traffic and pollution. Some cities are encouraging people to live nearer to the centre, building more homes near public transport and creating neighbourhoods where shops, schools and work are within walking distance. At the same time, the rise of working from home has made suburbs and smaller towns popular again for some families.
+
+The suburb shaped the life of the twentieth century. How cities grow in the twenty-first century will depend on the balance people strike between space, cost, community and the needs of the planet.`,
+      names: [
+        "Long",
+        "Island",
+        "New",
+        "York",
+        "William",
+        "Levitt",
+        "Levittown",
+        "Second",
+        "World",
+        "War",
+        "United",
+        "States",
+        "Black",
+        "Americans",
+        "Britain",
+        "London",
+        "Australia",
+        "Sydney",
+        "Melbourne",
+        "China",
+      ],
+      glossed: [
+        "suburbs",
+        "suburb",
+        "suburban",
+        "constructing",
+        "plot",
+        "peak",
+        "eventually",
+        "identical",
+        "symbol",
+        "residential",
+        "railways",
+        "trams",
+        "wealthier",
+        "polluted",
+        "scale",
+        "shortage",
+        "housing",
+        "veterans",
+        "highways",
+        "attractions",
+        "critics",
+        "dull",
+        "uniform",
+        "residents",
+        "declined",
+        "inequality",
+        "developments",
+        "lending",
+        "risky",
+        "practices",
+        "excluded",
+        "ownership",
+        "wealth",
+        "outward",
+        "rapid",
+        "urban",
+        "vast",
+        "planners",
+        "density",
+        "pollution",
+        "neighbourhoods",
+        "shaped",
+        "strike",
+      ],
+      questions: [
+        [
+          ["How did Levitt build houses so quickly?", "莱维特怎么能这么快地建房？"],
+          ["Teams moved from plot to plot, each doing one job", "工人小组逐块地施工，每组只做一项工作"],
+          [
+            ["He used robots", "他用机器人"],
+            ["Each family built its own house", "每家自己建房"],
+          ],
+          [
+            '"Teams of workers moved from one plot to the next, each doing a single job."',
+            "工人小组从一块地移到下一块地，每组只做一项工作。",
+          ],
+        ],
+        [
+          ["Why did suburbs grow so fast after the war?", "战后郊区为什么发展得那么快？"],
+          ["A housing shortage, cheap loans, new highways and more cars", "住房短缺、低息贷款、新公路和更多汽车"],
+          [
+            ["Cities were destroyed by floods", "城市被洪水摧毁"],
+            ["Farmers wanted to sell their fields", "农民想卖地"],
+          ],
+          [
+            '"There was a serious shortage of housing. The government helped veterans buy homes with cheap loans. New highways ... made it easy to drive into cities."',
+            "住房严重短缺，政府用低息贷款帮助退伍军人买房，新公路让开车进城很方便。",
+          ],
+        ],
+        [
+          ["What are some cities doing today?", "如今一些城市在做什么？"],
+          ["Building more homes near public transport", "在公共交通附近建更多住房"],
+          [
+            ["Building more highways only", "只修更多公路"],
+            ["Banning suburbs", "禁止郊区"],
+          ],
+          [
+            '"Some cities are encouraging people to live nearer to the centre, building more homes near public transport."',
+            "一些城市鼓励人们住得离市中心更近，在公共交通附近建更多住房。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
