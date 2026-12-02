@@ -1139,5 +1139,118 @@ Writing changed human history. It allowed laws to be fixed, knowledge to be kept
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-games-of-olympia",
+      title: ["The games of Olympia", "奥林匹亚的运动会"],
+      body: `Every four years, athletes from more than two hundred countries meet at the Olympic Games. The modern Games are just over a century old, but their name and their idea come from a festival that took place in ancient Greece for more than a thousand years.
+
+According to tradition, the first Olympic Games were held in 776 BC at Olympia, a religious site in the south of Greece dedicated to Zeus, the king of the Greek gods. At first, there was only one event: a running race of about one hundred and ninety metres, the length of the stadium. Over time, other events were added, including longer races, wrestling, boxing, horse and chariot races, and the pentathlon, which combined running, jumping, wrestling and throwing the discus and the javelin.
+
+The ancient Games were very different from the modern ones. Only free men who spoke Greek could compete, and they competed naked. Married women were not allowed to watch. Winners did not receive gold medals; they were given a crown made of olive leaves. But they returned home as heroes. Their cities might build statues of them, write poems in their honour and give them free meals for the rest of their lives.
+
+The Games were also a religious festival. Animals were sacrificed to Zeus, and the great temple at Olympia contained a huge statue of the god, made of gold and ivory, which was considered one of the Seven Wonders of the Ancient World. During the Games, a sacred truce was announced, so that athletes and visitors could travel in safety to Olympia even when Greek cities were at war with one another.
+
+The ancient Games continued after Greece came under Roman control, but they eventually ended, probably at the end of the fourth century AD, when the Roman emperor Theodosius the First banned pagan festivals.
+
+Interest in the Games returned in the nineteenth century, when archaeologists began to dig at Olympia. A French educator, Pierre de Coubertin, was inspired by the ancient example and by the role of sport in British schools. He believed that international sport could promote peace and understanding between nations. Largely through his efforts, the first modern Olympic Games were held in Athens in 1896, with athletes from fourteen countries.
+
+Some traditions of the modern Games are newer than people think. The Olympic flame was first lit at the Games in Amsterdam in 1928, and the torch relay from Olympia began in 1936. Yet the central idea, that people from rival communities can come together to compete peacefully, connects the athletes of today with those who ran in the stadium at Olympia nearly three thousand years ago.`,
+      names: [
+        "Olympic",
+        "Olympia",
+        "Greece",
+        "BC",
+        "Zeus",
+        "Greek",
+        "Seven",
+        "Wonders",
+        "Ancient",
+        "World",
+        "Roman",
+        "AD",
+        "Theodosius",
+        "First",
+        "French",
+        "Pierre",
+        "de",
+        "Coubertin",
+        "British",
+        "Athens",
+        "Amsterdam",
+      ],
+      glossed: [
+        "flame",
+        "lit",
+        "athletes",
+        "ancient",
+        "dedicated",
+        "stadium",
+        "wrestling",
+        "boxing",
+        "chariot",
+        "pentathlon",
+        "discus",
+        "javelin",
+        "naked",
+        "medals",
+        "crown",
+        "olive",
+        "statues",
+        "statue",
+        "honour",
+        "sacrificed",
+        "temple",
+        "ivory",
+        "sacred",
+        "truce",
+        "emperor",
+        "pagan",
+        "archaeologists",
+        "educator",
+        "promote",
+        "torch",
+        "relay",
+        "rival",
+        "peacefully",
+      ],
+      questions: [
+        [
+          ["What was the only event at the first Olympic Games?", "第一届奥运会唯一的项目是什么？"],
+          ["A running race the length of the stadium", "一场跑完体育场全长的赛跑"],
+          [
+            ["Wrestling", "摔跤"],
+            ["Chariot racing", "战车比赛"],
+          ],
+          [
+            '"At first, there was only one event: a running race of about one hundred and ninety metres, the length of the stadium."',
+            "起初只有一个项目：约一百九十米的赛跑，也就是体育场的长度。",
+          ],
+        ],
+        [
+          ["What did winners of the ancient Games receive?", "古代奥运会的获胜者得到什么？"],
+          ["A crown of olive leaves", "一顶橄榄叶编成的花冠"],
+          [
+            ["A gold medal", "一枚金牌"],
+            ["A large amount of money", "一大笔钱"],
+          ],
+          [
+            '"Winners did not receive gold medals; they were given a crown made of olive leaves."',
+            "获胜者没有金牌，而是得到一顶橄榄叶编成的花冠。",
+          ],
+        ],
+        [
+          ["What did Pierre de Coubertin believe?", "皮埃尔·德·顾拜旦相信什么？"],
+          ["International sport could promote peace between nations", "国际体育能促进各国之间的和平"],
+          [
+            ["Only Greeks should compete", "只有希腊人应该参赛"],
+            ["Sport should be banned in schools", "学校应该禁止体育"],
+          ],
+          [
+            '"He believed that international sport could promote peace and understanding between nations."',
+            "他相信国际体育能够促进各国之间的和平与理解。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

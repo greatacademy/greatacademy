@@ -1063,5 +1063,87 @@ The touch screen has changed the way people of all ages interact with technology
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-lift-that-built-the-city",
+      title: ["The lift that built the city", "造就城市的电梯"],
+      body: `Look at the skyline of any large modern city, and you will see towers of fifty, one hundred or even more floors. They would be of little use without one invention that most people hardly notice: the lift, known in American English as the elevator.
+
+Machines for lifting goods have existed since ancient times. The Romans used platforms raised by ropes, worked by people or animals, to bring wild animals into the arena of the Colosseum. Later, steam engines were used to lift goods in factories and mines. But these early lifts had a serious problem. If the rope broke, the platform fell. For this reason, they were rarely trusted to carry people, and few towers were taller than five or six floors, the number of stairs most people were ready to climb.
+
+The breakthrough came from an American mechanic called Elisha Otis. In 1852, he developed a safety brake for lifts. At the top of the platform was a strong spring connected to the rope. As long as the rope was tight, the spring was held in. If the rope broke, the spring was released and pushed metal arms into teeth along the sides of the shaft, stopping the platform immediately. In 1854, at an exhibition in New York, Otis gave a dramatic demonstration. He stood on a raised platform in front of a crowd and ordered the rope to be cut. The platform dropped a few centimetres and stopped. "All safe, gentlemen, all safe," he is said to have announced.
+
+The first passenger lift with an Otis safety brake was installed in a New York shop in 1857. Over the following decades, lifts driven by steam, then by water pressure and finally by electricity became faster and more reliable. Together with new methods of building with steel frames, they made the skyscraper possible. The top floors of towers, once the least desirable because of the climb, became the most expensive.
+
+Modern lifts are controlled by computers that decide which car should answer each call in order to reduce waiting times. In some very tall towers, people take one express lift to a "sky lobby" and then change to another. Traditional steel cables become too heavy in extremely tall towers, so engineers have developed less heavy cables made of carbon fibre.
+
+Lifts are also one of the safest forms of transport. Deaths are extremely rare, and most accidents involve people working on the equipment rather than passengers. Every day, lifts around the world make billions of journeys. Without the simple safety idea that Otis demonstrated in New York, the cities we live in would look very different: wider, lower and spread over much more land.`,
+      names: ["American", "English", "Romans", "Colosseum", "Elisha", "Otis", "New", "York"],
+      glossed: [
+        "frames",
+        "skyline",
+        "elevator",
+        "platforms",
+        "platform",
+        "arena",
+        "mines",
+        "rarely",
+        "breakthrough",
+        "mechanic",
+        "brake",
+        "spring",
+        "released",
+        "shaft",
+        "exhibition",
+        "demonstration",
+        "demonstrated",
+        "passenger",
+        "installed",
+        "decades",
+        "steel",
+        "skyscraper",
+        "desirable",
+        "express",
+        "lobby",
+        "cables",
+        "carbon",
+        "fibre",
+        "sideways",
+      ],
+      questions: [
+        [
+          ["Why were early lifts rarely used to carry people?", "为什么早期升降机很少用来载人？"],
+          ["If the rope broke, the platform fell", "绳子断了，平台就会掉下去"],
+          [
+            ["They were too slow", "它们太慢了"],
+            ["They could only carry animals", "它们只能运动物"],
+          ],
+          [
+            '"If the rope broke, the platform fell. For this reason, they were rarely trusted to carry people."',
+            "如果绳子断了，平台就会坠落，所以人们很少信任它们来载人。",
+          ],
+        ],
+        [
+          ["What happened in Otis's demonstration in 1854?", "1854 年奥的斯的演示中发生了什么？"],
+          ["The rope was cut, and the platform stopped after a few centimetres", "绳子被割断，平台下落几厘米就停住了"],
+          [
+            ["The platform fell to the ground", "平台摔到地上"],
+            ["The rope could not be cut", "绳子割不断"],
+          ],
+          ['"The platform dropped a few centimetres and stopped."', "平台下落了几厘米就停住了。"],
+        ],
+        [
+          ["How did lifts change the value of top floors?", "电梯怎样改变了顶层的价值？"],
+          ["Top floors went from the least desirable to the most expensive", "顶层从最不受欢迎变成最贵"],
+          [
+            ["Top floors became cheaper", "顶层变得更便宜"],
+            ["Nobody wanted to live on top floors", "没人想住顶层"],
+          ],
+          [
+            '"The top floors of towers, once the least desirable because of the climb, became the most expensive."',
+            "楼房的顶层过去因为要爬楼而最不受欢迎，后来变成了最贵的。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

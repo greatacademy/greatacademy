@@ -927,5 +927,84 @@ Earworms remind us how strongly music is tied to memory. The same features that 
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-why-we-laugh",
+      title: ["Why we laugh", "我们为什么笑"],
+      body: `Laughter is one of the most familiar human sounds, yet it is very hard to explain. We laugh at jokes, but we also laugh when we are nervous, embarrassed, relieved or simply happy to see a friend. Why do we do it?
+
+The American psychologist Robert Provine spent years studying laughter by listening to people in ordinary places such as shopping centres and university campuses. He found that most laughter has little to do with jokes. In what he recorded, people usually laughed after quite ordinary remarks, such as "See you later" or "I know". Only around ten to twenty percent of the laughter came after anything that could be called funny. Laughter, he concluded, is mainly a social signal rather than a response to humour.
+
+Provine also found that people are about thirty times more likely to laugh when they are with others than when they are alone. When we are alone, we may smile at something funny, but we rarely laugh out loud. Speakers laugh more than listeners, and laughter almost always comes at the end of a sentence, not in the middle, as if it were a kind of punctuation for speech.
+
+Laughter is not only human. Researchers have recorded play sounds similar to laughter in chimpanzees and other apes, especially during play and tickling. This suggests that laughter developed long ago as a signal that play is friendly and not a real attack.
+
+Why can't you tickle yourself? The answer lies in the ability of the brain to predict. When you move, a part of the brain called the cerebellum predicts the sensations that your movement will cause. Because it knows what is coming, the sensation is reduced. When someone else tickles you, the touch cannot be predicted, so it feels much stronger.
+
+Laughter seems to bring real benefits. It can reduce stress, and laughing together helps people feel close. Some studies suggest that laughing with others increases our tolerance of pain, perhaps because it releases natural chemicals in the brain. Groups that laugh together often work together better. However, claims that laughter can cure serious illness are not supported by strong evidence.
+
+Laughter is also contagious. Hearing others laugh makes us more likely to laugh, which is why television comedies have long used recorded laughter. In 1962, an outbreak of laughter at a girls' school in Tanganyika, now Tanzania, spread to other villages and caused schools to close for months.
+
+Laughter, then, is less about jokes than about relationships. It is one of the ways we show others that we are friends, that we are safe and that we share the same view of the world.`,
+      names: ["American", "Robert", "Provine", "Tanganyika", "Tanzania"],
+      glossed: [
+        "listeners",
+        "tickles",
+        "laughter",
+        "embarrassed",
+        "relieved",
+        "campuses",
+        "remarks",
+        "humour",
+        "punctuation",
+        "chimpanzees",
+        "apes",
+        "tickling",
+        "tickle",
+        "tickled",
+        "rats",
+        "cerebellum",
+        "sensations",
+        "sensation",
+        "tolerance",
+        "contagious",
+        "comedies",
+        "outbreak",
+      ],
+      questions: [
+        [
+          ["What did Provine find about most laughter?", "普罗文发现大多数笑声有什么特点？"],
+          ["It comes after ordinary remarks, not jokes", "它出现在普通话语之后，而不是笑话之后"],
+          [
+            ["It always comes after a joke", "它总是出现在笑话之后"],
+            ["It happens mostly when people are alone", "它多发生在人独处时"],
+          ],
+          [
+            '"Only around ten to twenty percent of the laughter came after anything that could be called funny."',
+            "只有大约一到两成的笑声出现在可以称得上好笑的话之后。",
+          ],
+        ],
+        [
+          ["Why can't you tickle yourself?", "为什么你挠不了自己的痒痒？"],
+          ["The brain predicts the touch, so it feels weaker", "大脑预知了触碰，所以感觉变弱"],
+          [
+            ["Your fingers are too weak", "你的手指太没力"],
+            ["Your skin does not feel your own touch", "皮肤感觉不到自己的触碰"],
+          ],
+          ['"Because it knows what is coming, the sensation is reduced."', "因为大脑知道接下来会发生什么，感觉就减弱了。"],
+        ],
+        [
+          ["What does the writer say about laughter and serious illness?", "作者对笑与重病有何看法？"],
+          ["Claims that it can cure serious illness lack strong evidence", "说笑能治愈重病缺乏有力证据"],
+          [
+            ["Laughter cures most serious illnesses", "笑能治愈大多数重病"],
+            ["Laughter makes illness worse", "笑会让病情加重"],
+          ],
+          [
+            '"Claims that laughter can cure serious illness are not supported by strong evidence."',
+            "说笑能治愈重病的说法没有有力证据支持。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

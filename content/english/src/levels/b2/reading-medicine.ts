@@ -1126,5 +1126,80 @@ Hand washing remains one of the simplest and best ways to prevent infection. Yet
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-why-there-is-no-cure-for-a-cold",
+      title: ["Why there is no cure for a cold", "为什么感冒治不好"],
+      body: `Scientists have sent people to the Moon, studied the human genome and developed vaccines against many deadly diseases. Yet there is still no cure for the common cold. Adults catch two or three colds a year on average, and young children catch even more. Why has such a familiar illness been so hard to defeat?
+
+The main reason is that the "common cold" is not one disease. It is a collection of similar symptoms, a sore throat, a blocked or running nose, sneezing and feeling tired, caused by more than two hundred different viruses. The most common group, the rhinoviruses, alone contains more than one hundred and sixty types. Catching one type gives some protection against that type, but not against the others. A vaccine that works against one virus would leave people open to hundreds of others.
+
+Viruses are also very different from bacteria. Antibiotics, which kill bacteria, have no effect on viruses at all. Doctors are often asked for antibiotics for colds, but giving them is of no use against the virus and contributes to the growing problem of bacteria becoming resistant to these important medicines. Most medicines sold for colds treat the symptoms rather than the cause: they may reduce a headache or clear a blocked nose for a while, but the body itself must defeat the virus.
+
+Much of what we know about colds comes from a British research centre called the Common Cold Unit, which operated near Salisbury from 1946 to 1989. Volunteers spent ten days there, often in pairs, and were given drops containing cold viruses. Researchers then studied who caught colds and why. They found, among other things, that people under stress were more likely to become ill.
+
+Some popular beliefs about colds are not supported by evidence. Getting cold or wet does not in itself cause a cold, although colds are more common in winter, perhaps because people spend more time inside together, close to one another. Large doses of vitamin C do not prevent colds for most people, although they may make them a little shorter.
+
+What does help? Colds spread through droplets in the air and through hands that touch surfaces and then the nose or eyes. Washing hands regularly, avoiding touching the face and staying at home when ill all reduce the spread. Rest and drinking enough water help the body recover, and most colds disappear within a week to ten days.
+
+Some scientists are trying new approaches, such as drugs that target parts of our own cells that the viruses need, rather than the viruses themselves. Until such efforts succeed, the old advice remains the best: wash your hands, rest, and be patient.`,
+      names: ["Moon", "C", "British", "Common", "Cold", "Unit", "Salisbury"],
+      glossed: [
+        "colds",
+        "blocked",
+        "genome",
+        "vaccines",
+        "vaccine",
+        "deadly",
+        "symptoms",
+        "sneezing",
+        "viruses",
+        "virus",
+        "rhinoviruses",
+        "protection",
+        "bacteria",
+        "antibiotics",
+        "contributes",
+        "resistant",
+        "doses",
+        "vitamin",
+        "zinc",
+        "herbal",
+        "droplets",
+        "surfaces",
+        "cells",
+      ],
+      questions: [
+        [
+          ["Why is it so hard to make a vaccine against the common cold?", "为什么很难研制感冒疫苗？"],
+          ["More than two hundred different viruses cause colds", "引起感冒的病毒有两百多种"],
+          [
+            ["Colds are caused by bacteria", "感冒是细菌引起的"],
+            ["Nobody has studied colds", "没人研究过感冒"],
+          ],
+          [
+            '"A vaccine that works against one virus would leave people open to hundreds of others."',
+            "针对一种病毒的疫苗，仍会让人暴露于其他数百种病毒之下。",
+          ],
+        ],
+        [
+          ["Why should doctors not give antibiotics for colds?", "为什么医生不应给感冒病人开抗生素？"],
+          ["Antibiotics do not work on viruses and can make bacteria resistant", "抗生素对病毒无效，还会让细菌产生耐药性"],
+          [
+            ["Antibiotics make colds last longer", "抗生素让感冒持续更久"],
+            ["Antibiotics are too expensive", "抗生素太贵"],
+          ],
+          ['"Antibiotics, which kill bacteria, have no effect on viruses at all."', "抗生素能杀死细菌，但对病毒完全无效。"],
+        ],
+        [
+          ["What did the Common Cold Unit find about stress?", "普通感冒研究所关于压力有什么发现？"],
+          ["People under stress were more likely to become ill", "处在压力下的人更容易生病"],
+          [
+            ["Stress prevents colds", "压力能预防感冒"],
+            ["Stress has no effect on colds", "压力对感冒没有影响"],
+          ],
+          ['"People under stress were more likely to become ill."', "处在压力之下的人更容易生病。"],
+        ],
+      ],
+    }),
   ],
 };

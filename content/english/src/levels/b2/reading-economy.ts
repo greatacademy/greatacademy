@@ -1037,5 +1037,80 @@ Despite its difficulties, the euro has survived, and new members have continued 
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-first-paper-money",
+      title: ["The first paper money", "最早的纸币"],
+      body: `Today, most people carry paper notes in their wallets without a second thought. But the idea that a piece of paper can be worth a meal, a coat or a horse is a remarkable one, and it was first put into practice in China, about a thousand years ago.
+
+For centuries, Chinese coins were made of copper or iron, with a square hole in the middle so that they could be carried on strings. These coins were heavy. In the province of Sichuan, where iron coins were used, a large purchase required many kilograms of metal. Around the end of the tenth century, merchants in Sichuan began to leave their heavy coins with trusted shops, which gave them paper receipts in return. These receipts could be passed from one person to another and exchanged for coins later. In effect, they had become money.
+
+In the early eleventh century, the government of the Song dynasty took control of this system and began to print official paper money, known as jiaozi. The notes carried pictures, official seals and a warning against making false copies. To prevent people from losing confidence in them, the government kept a reserve of coins that the notes could be exchanged for, and the notes were only valid for a fixed period.
+
+Paper money had clear advantages. It was light, easy to carry and cheap to produce. It helped trade grow across a large country. But it also brought a new temptation. When a government needed money, especially to pay for wars, it could simply print more notes. If the amount of paper money grew faster than the goods available to buy, each note became worth less and prices rose. This is what experts today call inflation. Both the Song and the later Yuan dynasty suffered from it when they printed too much.
+
+When the Italian visitor Marco Polo visited China in the late thirteenth century, he was surprised to see people using paper as money, and his description confused many people in Europe, where coins of gold and silver were used. Paper money did not become common in Europe until centuries later. Sweden produced the first European banknotes in 1661.
+
+For a long time, many paper currencies could be exchanged for a fixed amount of gold or silver. Today, almost no currency works this way. The value of modern money depends on trust in the government and central bank that issue it, and in their ability to keep prices steady. In that sense, every note in your wallet still depends on the same thing that made the first paper money work in Sichuan a thousand years ago: confidence that others will accept it.`,
+      names: ["China", "Chinese", "Sichuan", "Song", "Yuan", "Italian", "Marco", "Polo", "Europe", "Sweden", "European"],
+      glossed: [
+        "wallets",
+        "copper",
+        "iron",
+        "strings",
+        "province",
+        "purchase",
+        "kilograms",
+        "merchants",
+        "receipts",
+        "dynasty",
+        "jiaozi",
+        "seals",
+        "reserve",
+        "valid",
+        "temptation",
+        "inflation",
+        "banknotes",
+        "currencies",
+        "issue",
+      ],
+      questions: [
+        [
+          ["Why did merchants in Sichuan start using paper receipts?", "四川商人为什么开始使用纸质收据？"],
+          ["The iron coins were too heavy to carry", "铁钱太重，不便携带"],
+          [
+            ["There was no metal left", "已经没有金属了"],
+            ["The government banned coins", "政府禁止使用铜钱"],
+          ],
+          [
+            '"These coins were heavy. In the province of Sichuan, where iron coins were used, a large purchase required many kilograms of metal."',
+            "这些钱很重。在使用铁钱的四川，一笔大买卖需要好几公斤金属。",
+          ],
+        ],
+        [
+          ["What happened when governments printed too much paper money?", "政府印太多纸币时会发生什么？"],
+          ["Each note became worth less and prices rose", "每张钞票的价值降低，物价上涨"],
+          [
+            ["Prices fell quickly", "物价很快下降"],
+            ["People stopped buying goods", "人们不再买东西"],
+          ],
+          [
+            '"If the amount of paper money grew faster than the goods available to buy, each note became worth less and prices rose."',
+            "如果纸币增长快于可买的商品，每张钞票就不值钱了，物价随之上涨。",
+          ],
+        ],
+        [
+          ["What does the value of modern money depend on?", "现代货币的价值取决于什么？"],
+          ["Trust in the government and central bank that issue it", "对发行它的政府和央行的信任"],
+          [
+            ["The amount of gold in each note", "每张钞票里的黄金量"],
+            ["The weight of the paper", "纸的重量"],
+          ],
+          [
+            '"The value of modern money depends on trust in the government and central bank that issue it."',
+            "现代货币的价值取决于人们对发行它的政府和央行的信任。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

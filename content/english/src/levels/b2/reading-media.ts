@@ -1007,5 +1007,83 @@ Teachers often tell students not to cite Wikipedia in their work. Many librarian
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-rise-of-the-podcast",
+      title: ["The rise of the podcast", "播客的兴起"],
+      body: `Millions of people now listen to podcasts while they travel to work, exercise or cook. There are podcasts about history, science, crime, business, comedy and almost any subject you can imagine. Yet the podcast is a young form. The word itself first appeared in 2004, in an article in the British newspaper The Guardian, combining "iPod", the popular music player of the time, with "broadcast".
+
+At first, podcasts were a small hobby for people who were interested in technology. Listeners had to download each episode to a computer and then copy it to a music player. Making a podcast, however, was cheap and easy: all you needed was a microphone, a computer and something to say. Radio required a licence and expensive equipment, but a podcast could be made by anyone, and listeners could choose what to hear and when.
+
+The real growth came with smartphones, which made it possible to find, download and play podcasts in one place. A key moment came in 2014 with a podcast called Serial, which told the true story of a murder case in the United States over twelve episodes. It was downloaded millions of times, discussed in newspapers and on television, and showed that podcasts could attract a mass audience. Since then, large media companies, radio stations and newspapers have all started producing them.
+
+Why are podcasts so popular? One reason is convenience: they can be enjoyed while doing something else. Another is intimacy. Listeners often hear the same hosts every week, speaking right into their ears through headphones, and many develop a sense of personal connection with them. Podcasts can also explore subjects in more depth than most radio or television shows, with episodes that last an hour or more.
+
+The business side of podcasting has developed quickly. Many podcasts earn money from advertising, often read by the hosts themselves, which listeners tend to trust more than ordinary advertisements. Others are supported by listeners who pay a small amount each month.
+
+Podcasts also raise concerns. Because almost anyone can publish one, there is little control over accuracy, and some shows spread false information about health, science or politics. In contrast to newspapers or broadcasters, most podcasters do not follow professional rules about checking facts. Critics also worry that the most popular shows attract most of the listeners and money, making it harder for small, independent creators to be heard.
+
+Despite these concerns, the podcast has given millions of people access to ideas, stories and voices they might never have heard otherwise. For many listeners, it has brought back the pleasure of simply listening, which earlier generations found in the radio.`,
+      names: ["British", "The", "Guardian", "iPod", "Serial", "United", "States"],
+      glossed: [
+        "listeners",
+        "podcasts",
+        "podcast",
+        "podcasting",
+        "podcasters",
+        "broadcast",
+        "broadcasters",
+        "download",
+        "downloaded",
+        "episode",
+        "episodes",
+        "microphone",
+        "licence",
+        "smartphones",
+        "enormously",
+        "convenience",
+        "intimacy",
+        "hosts",
+        "headphones",
+        "streaming",
+        "sums",
+        "accuracy",
+        "creators",
+      ],
+      questions: [
+        [
+          ['Where does the word "podcast" come from?', '"播客"这个词从何而来？'],
+          ['From "iPod" and "broadcast"', '来自"iPod"和"广播"'],
+          [
+            ["From the name of a radio station", "来自一家电台的名称"],
+            ['From a word for "story"', '来自表示"故事"的词'],
+          ],
+          [
+            "\"Combining 'iPod', the popular music player of the time, with 'broadcast'.\"",
+            '它把当时流行的音乐播放器"iPod"和"广播"结合在一起。',
+          ],
+        ],
+        [
+          ["What did Serial show in 2014?", "2014 年的《连环》说明了什么？"],
+          ["Podcasts could attract a mass audience", "播客可以吸引大量听众"],
+          [
+            ["Podcasts were only for technology fans", "播客只适合科技爱好者"],
+            ["Newspapers would soon close", "报纸很快会停刊"],
+          ],
+          ['"It ... showed that podcasts could attract a mass audience."', "它说明播客可以吸引大量听众。"],
+        ],
+        [
+          ["Why do listeners feel a personal connection with hosts?", "为什么听众会对主持人产生亲近感？"],
+          ["They hear the same hosts every week, speaking into their ears", "他们每周都听到同样的主持人在耳边说话"],
+          [
+            ["The hosts visit them at home", "主持人上门拜访他们"],
+            ["They are paid to listen", "他们收听有报酬"],
+          ],
+          [
+            '"Listeners often hear the same hosts every week, speaking right into their ears through headphones."',
+            "听众常常每周都听到同样的主持人通过耳机在耳边说话。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1080,5 +1080,112 @@ The balance is difficult. Societies want crimes to be solved and the guilty to b
         ],
       ],
     }),
+    passage({
+      id: "b2-law-who-owns-the-sea",
+      title: ["Who owns the sea?", "大海归谁所有？"],
+      body: `The oceans cover more than seventy percent of the surface of the Earth. They contain fish that feed billions of people, oil and gas under the seabed, and the routes that carry most of the trade between countries. But who has the right to use them? For centuries, this question caused conflict between nations, and it is still a source of tension today.
+
+In the early seventeenth century, the Dutch lawyer Hugo Grotius argued in a famous book that the sea should be free to all nations, because it was too vast to be owned and its resources seemed unlimited. Other countries, including England, argued that a nation could control the seas near its coast. A compromise gradually developed. Each country controlled a narrow belt of sea along its coast, usually three nautical miles wide, which was said to be about the distance a cannon could fire. Beyond that lay the "high seas", open to everyone.
+
+In the twentieth century, this system came under pressure. New technology made it possible to drill for oil far offshore and for large fishing fleets to work in distant seas. Countries began to claim larger areas, and disputes broke out. Between 1958 and 1976, for example, Britain and Iceland had a series of conflicts over fishing rights, known as the "Cod Wars", in which ships rammed each other.
+
+After years of negotiation, the United Nations Convention on the Law of the Sea was agreed in 1982. Under the convention, a country controls its territorial sea up to twelve nautical miles from its coast, where its laws apply almost as on land, although foreign ships have the right of "innocent passage". Beyond that, a country has an exclusive economic zone of up to two hundred nautical miles, in which it alone has the right to fish and to use resources such as oil and gas. The high seas beyond remain open to all, and the mineral resources of the deep seabed are described as the "common heritage of mankind".
+
+The convention has been signed by more than one hundred and sixty countries and the European Union, although the United States, while following most of its rules, has never formally joined.
+
+Many challenges remain. Countries still disagree about borders at sea, particularly around islands. Illegal fishing is common on the high seas, where enforcement is difficult. In 2023, countries agreed a new treaty to protect sea life in areas beyond national control, which cover more than sixty percent of the oceans. As climate change melts the ice in the Arctic, new shipping routes and resources are opening up, raising new questions about who has the right to use them.`,
+      names: [
+        "Earth",
+        "Dutch",
+        "Hugo",
+        "Grotius",
+        "England",
+        "Britain",
+        "Iceland",
+        "Cod",
+        "Wars",
+        "United",
+        "Nations",
+        "Convention",
+        "Law",
+        "Sea",
+        "European",
+        "Union",
+        "States",
+        "Arctic",
+      ],
+      glossed: [
+        "fishing",
+        "shipping",
+        "oceans",
+        "seabed",
+        "routes",
+        "tension",
+        "vast",
+        "resources",
+        "unlimited",
+        "compromise",
+        "nautical",
+        "cannon",
+        "drill",
+        "offshore",
+        "fleets",
+        "disputes",
+        "rammed",
+        "negotiation",
+        "constitution",
+        "territorial",
+        "passage",
+        "exclusive",
+        "zone",
+        "mineral",
+        "heritage",
+        "mankind",
+        "formally",
+        "enforcement",
+        "treaty",
+      ],
+      questions: [
+        [
+          ["What did Hugo Grotius argue?", "胡果·格劳秀斯主张什么？"],
+          ["The sea should be free to all nations", "海洋应对所有国家开放"],
+          [
+            ["Each nation should own the whole ocean", "每个国家都应拥有整片海洋"],
+            ["Fishing should be banned", "应该禁止捕鱼"],
+          ],
+          [
+            '"The sea should be free to all nations, because it was too vast to be owned."',
+            "海洋应对所有国家开放，因为它太广阔，不可能被占有。",
+          ],
+        ],
+        [
+          ["What is an exclusive economic zone?", "什么是专属经济区？"],
+          [
+            "An area up to 200 nautical miles where only that country may fish and use resources",
+            "最远 200 海里内只有该国能捕鱼和利用资源的区域",
+          ],
+          [
+            ["An area where any country may fish", "任何国家都能捕鱼的区域"],
+            ["A zone of three nautical miles", "三海里宽的区域"],
+          ],
+          [
+            '"A country has an exclusive economic zone of up to two hundred nautical miles, in which it alone has the right to fish and to use resources."',
+            "一个国家拥有最远两百海里的专属经济区，只有它有权在其中捕鱼和利用资源。",
+          ],
+        ],
+        [
+          ["What did the 2023 treaty aim to do?", "2023 年的条约旨在做什么？"],
+          ["Protect sea life in areas beyond national control", "保护国家管辖范围以外海域的海洋生物"],
+          [
+            ["Give the Arctic to one country", "把北极给一个国家"],
+            ["End all shipping", "停止所有航运"],
+          ],
+          [
+            '"Countries agreed a new treaty to protect sea life in areas beyond national control."',
+            "各国达成新条约，保护国家管辖范围以外海域的海洋生物。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

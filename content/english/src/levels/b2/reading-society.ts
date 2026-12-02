@@ -916,5 +916,87 @@ Public opinion about migration is often divided. Some people worry about effects
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-invention-of-the-weekend",
+      title: ["The invention of the weekend", "周末的发明"],
+      body: `For most working people today, the week is divided into five days of work and two days of rest. The weekend seems so natural that it is easy to forget that it is a modern invention. For most of human history, there was no such thing.
+
+In many traditional societies, people rested on religious days. Jews kept the Sabbath on Saturday, Christians rested on Sunday, and Muslims gathered for prayers on Friday. But for most farmers, work never really stopped: animals had to be fed and crops harvested whatever the day. When factories spread across Britain during the Industrial Revolution in the eighteenth and nineteenth centuries, many workers, including children, worked twelve hours or more a day, six days a week, with only Sunday free.
+
+In fact, workers created their own extra day of rest before employers gave them one. In England, many workers simply failed to come to work on Monday, which became known as "Saint Monday". Employers were not happy about this, and during the nineteenth century, some began to offer a half day off on Saturday afternoon in exchange for regular attendance on Monday. Trade unions campaigned for shorter hours, and the Saturday half holiday gradually spread.
+
+The full two day weekend came later. In 1926, the American businessman Henry Ford gave the workers in his factories Saturday and Sunday off without reducing their pay. Ford was not only being generous. He believed that workers with more free time would be more productive and would also buy more products, including cars, to use in their leisure time. In 1938, a law in the United States set a maximum working week of forty-four hours, reduced to forty two years later. Other countries followed at different speeds. China introduced the two day weekend in 1995.
+
+The weekend changed social life. It created time for sport, shopping, travel, hobbies and family. Football matches on Saturday afternoon, for example, became popular in Britain because workers were free at that time. Whole industries, from cinemas to holiday resorts, grew up around it.
+
+Today, the weekend is changing again. Many people work in shops, hospitals and restaurants at weekends, and some work in the "gig economy", with no fixed days at all. Smartphones mean that many office workers read emails on Saturday and Sunday. At the same time, some companies are trying a four day week, arguing that rested workers achieve as much in less time.
+
+The history of the weekend is a reminder that the way we organise time is not fixed by nature. It is the result of religious traditions, economic pressures and the efforts of ordinary people to win time for themselves.`,
+      names: [
+        "Jews",
+        "Sabbath",
+        "Christians",
+        "Muslims",
+        "Britain",
+        "Industrial",
+        "Revolution",
+        "England",
+        "Saint",
+        "American",
+        "Henry",
+        "Ford",
+        "United",
+        "States",
+        "China",
+      ],
+      glossed: [
+        "harvested",
+        "employers",
+        "attendance",
+        "unions",
+        "campaigned",
+        "generous",
+        "productive",
+        "leisure",
+        "resorts",
+        "gig",
+        "smartphones",
+      ],
+      questions: [
+        [
+          ['What was "Saint Monday"?', '什么是"圣星期一"？'],
+          ["The habit of workers not coming to work on Monday", "工人星期一不来上班的习惯"],
+          [
+            ["A religious holiday chosen by the Church", "教会规定的宗教节日"],
+            ["A law that gave workers Monday off", "规定星期一休息的法律"],
+          ],
+          [
+            "\"Many workers simply failed to come to work on Monday, which became known as 'Saint Monday'.\"",
+            '许多工人干脆星期一不来上班，这被称为"圣星期一"。',
+          ],
+        ],
+        [
+          ["Why did Henry Ford give workers two days off?", "亨利·福特为什么给工人两天休息？"],
+          ["He thought they would work better and buy more products", "他认为工人会更有效率，也会买更多产品"],
+          [
+            ["The law forced him to", "法律强迫他这样做"],
+            ["His factories had no work on Saturdays", "他的工厂星期六没活干"],
+          ],
+          [
+            '"He believed that workers with more free time would be more productive and would also buy more products."',
+            "他相信有更多空闲时间的工人会更有效率，也会购买更多产品。",
+          ],
+        ],
+        [
+          ["What does the history of the weekend show, according to the writer?", "作者认为周末的历史说明了什么？"],
+          ["The way we organise time is not fixed by nature", "我们安排时间的方式不是天然固定的"],
+          [
+            ["People have always worked five days a week", "人们一直每周工作五天"],
+            ["Religion has no effect on how we use time", "宗教对我们如何使用时间没有影响"],
+          ],
+          ['"The way we organise time is not fixed by nature."', "我们安排时间的方式并不是由自然决定的。"],
+        ],
+      ],
+    }),
   ],
 };

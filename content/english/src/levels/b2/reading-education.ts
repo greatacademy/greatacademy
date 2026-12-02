@@ -945,5 +945,74 @@ Whether to take a year off is a personal decision that depends on the situation,
         ],
       ],
     }),
+    passage({
+      id: "b2-education-why-we-forget-what-we-learn",
+      title: ["Why we forget what we learn", "为什么学了会忘"],
+      body: `Most students know the experience. You study hard for an exam, do well, and a few weeks later you can remember very little of what you learned. Is this a failure of effort, or simply the way memory works? Research on learning suggests that it is largely the second, but also that there are good ways to remember more.
+
+The scientific study of forgetting began in 1885 with the German psychologist Hermann Ebbinghaus. He taught himself lists of nonsense syllables so that his existing knowledge would not help him, and then checked how many he could remember after different periods of time. He found that forgetting is fastest soon after learning: within a day, much of the material was gone. After that, forgetting became slower. This pattern, which has been confirmed by many later studies, is known as the "forgetting curve".
+
+Ebbinghaus also discovered something encouraging. Each time he reviewed the material, he forgot it more slowly. Reviews spread out over time worked especially well. This is now called the "spacing effect": studying the same material in several short sessions spread over days or weeks leads to much better long-term memory than studying it all at once.
+
+A second useful technique is "retrieval practice", which means trying to recall information rather than simply reading it again. In one study, students who read a text and then tried to write down everything they remembered performed better on a test a week later than students who read the text several times. Asking yourself questions, with flashcards, practice questions or by explaining ideas without looking at your notes, strengthens memory more than rereading, even though rereading often feels more useful.
+
+A third technique is "interleaving", or mixing different types of problems in one study session rather than doing one type at a time. In one study, for example, students who did a mixture of problems found it harder during practice but performed better later, because they learned to recognise which method each problem needed.
+
+Many students do not use these methods. Surveys show that rereading and highlighting are the most popular study strategies, although research suggests they are among the least useful. One reason is that the best methods feel difficult. Struggling to recall something seems like a sign of failure, when in fact it is that effort that makes memories stronger.
+
+Forgetting is not simply a bad thing. It helps the mind remove information that is no longer useful. The challenge for students is to give important knowledge the repeated practice, spread over time, that tells the brain it is worth keeping.`,
+      names: ["German", "Hermann", "Ebbinghaus", "WID", "ZOF"],
+      glossed: [
+        "productive",
+        "psychologist",
+        "psychologists",
+        "nonsense",
+        "syllables",
+        "curve",
+        "spacing",
+        "cramming",
+        "retrieval",
+        "recalling",
+        "recall",
+        "flashcards",
+        "strengthens",
+        "rereading",
+        "interleaving",
+        "highlighting",
+        "desirable",
+      ],
+      questions: [
+        [
+          ["When is forgetting fastest, according to Ebbinghaus?", "根据艾宾浩斯的研究，什么时候遗忘最快？"],
+          ["Soon after learning", "刚学完不久"],
+          [
+            ["Many years after learning", "学完很多年后"],
+            ["During sleep only", "只在睡觉时"],
+          ],
+          ['"He found that forgetting is fastest soon after learning."', "他发现遗忘在刚学完后最快。"],
+        ],
+        [
+          ['What is the "spacing effect"?', '什么是"间隔效应"？'],
+          ["Study spread over several sessions leads to better memory", "分几次间隔学习能记得更牢"],
+          [
+            ["Studying everything the night before an exam", "考前一晚学完所有内容"],
+            ["Leaving space between words in your notes", "笔记中词与词之间留空"],
+          ],
+          [
+            '"Studying the same material in several short sessions spread over days or weeks leads to much better long-term memory than studying it all at once."',
+            "把同样的内容分成几次短时间学习、分散在几天或几周里，比一次学完记得牢得多。",
+          ],
+        ],
+        [
+          ["Why do many students not use effective methods?", "为什么许多学生不用有效的方法？"],
+          ["The best methods feel difficult", "有效的方法感觉很难"],
+          [
+            ["Teachers do not allow them", "老师不允许"],
+            ["They cost a lot of money", "它们要花很多钱"],
+          ],
+          ['"One reason is that the best methods feel difficult."', "原因之一是有效的方法让人感觉困难。"],
+        ],
+      ],
+    }),
   ],
 };

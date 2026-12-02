@@ -2818,6 +2818,7 @@ passage b2-climate-plastic-in-the-sea
 passage b2-climate-power-from-the-wind
 passage b2-climate-the-aftermath-of-a-cyclone
 passage b2-climate-the-heat-island
+passage b2-climate-the-hole-in-the-sky
 passage b2-climate-the-island-that-went-carbon-neutral
 passage b2-climate-the-reefs-in-danger
 passage b2-climate-the-return-of-the-wolves
@@ -2832,6 +2833,7 @@ passage b2-culture-many-new-years
 passage b2-culture-one-story-many-versions
 passage b2-culture-stereotypes-and-humor
 passage b2-culture-the-first-writing
+passage b2-culture-the-games-of-olympia
 passage b2-culture-the-language-that-was-nearly-lost
 passage b2-culture-the-leaf-that-conquered-the-world
 passage b2-culture-the-meaning-of-a-gift
@@ -2847,6 +2849,7 @@ passage b2-economy-one-money-for-many-countries
 passage b2-economy-small-loans-big-hopes
 passage b2-economy-the-cost-of-a-cup-of-coffee
 passage b2-economy-the-cost-of-the-games
+passage b2-economy-the-first-paper-money
 passage b2-economy-the-price-of-a-free-app
 passage b2-economy-the-rise-of-freelance-work
 passage b2-economy-the-startup-that-failed-and-tried-again
@@ -2872,6 +2875,7 @@ passage b2-education-the-myth-of-learning-styles
 passage b2-education-the-test-that-decides-a-future
 passage b2-education-what-schools-are-for
 passage b2-education-why-boys-and-girls-choose-different-subjects
+passage b2-education-why-we-forget-what-we-learn
 passage b2-law-can-you-own-a-song
 passage b2-law-how-a-jury-decides
 passage b2-law-how-old-is-old-enough
@@ -2888,6 +2892,7 @@ passage b2-law-the-right-to-stay-silent
 passage b2-law-the-smallest-court-case
 passage b2-law-when-laws-disagree
 passage b2-law-who-owns-the-moon
+passage b2-law-who-owns-the-sea
 passage b2-media-a-newspapers-last-edition
 passage b2-media-how-a-rumor-spreads-online
 passage b2-media-influencers-and-the-law
@@ -2897,6 +2902,7 @@ passage b2-media-the-headline-trap
 passage b2-media-the-language-of-advertising
 passage b2-media-the-photo-that-fooled-the-world
 passage b2-media-the-radio-that-would-not-die
+passage b2-media-the-rise-of-the-podcast
 passage b2-media-when-films-learned-to-talk
 passage b2-media-when-local-news-disappears
 passage b2-media-who-checks-the-facts
@@ -2920,6 +2926,7 @@ passage b2-medicine-the-trial-that-went-wrong
 passage b2-medicine-the-world-inside-us
 passage b2-medicine-why-allergies-are-rising
 passage b2-medicine-why-placebos-work
+passage b2-medicine-why-there-is-no-cure-for-a-cold
 passage b2-mind-afraid-of-the-wrong-things
 passage b2-mind-body-language-across-cultures
 passage b2-mind-faces-in-everything
@@ -2934,6 +2941,7 @@ passage b2-mind-the-science-of-first-impressions
 passage b2-mind-the-song-that-will-not-leave
 passage b2-mind-what-dreams-might-be-for
 passage b2-mind-what-sleep-does-for-memory
+passage b2-mind-why-we-laugh
 passage b2-mind-why-we-put-things-off
 passage b2-mind-why-yawns-spread
 passage b2-society-a-century-in-one-family
@@ -2947,6 +2955,7 @@ passage b2-society-starting-again-abroad
 passage b2-society-the-art-of-the-queue
 passage b2-society-the-end-of-an-empire
 passage b2-society-the-falling-birth-rate
+passage b2-society-the-invention-of-the-weekend
 passage b2-society-the-rise-of-living-alone
 passage b2-society-the-village-that-emptied
 passage b2-society-why-cities-grow
@@ -2964,6 +2973,7 @@ passage b2-technology-printing-in-three-dimensions
 passage b2-technology-the-cables-under-the-sea
 passage b2-technology-the-car-that-drives-itself
 passage b2-technology-the-hack-that-shut-a-city-down
+passage b2-technology-the-lift-that-built-the-city
 passage b2-technology-the-oven-that-uses-waves
 passage b2-technology-the-square-that-holds-a-message
 passage b2-technology-when-an-algorithm-is-wrong

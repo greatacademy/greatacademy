@@ -1038,5 +1038,115 @@ Despite these challenges, most energy experts expect wind power to play a centra
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-hole-in-the-sky",
+      title: ["The hole in the sky", "天空中的洞"],
+      body: `High above the Earth, between about fifteen and thirty-five kilometres up, there is a layer of the atmosphere that contains a special form of oxygen called ozone. This ozone layer acts like sunscreen for the planet. It absorbs most of the harmful ultraviolet radiation of the sun, which can cause skin cancer and eye damage in humans and harm plants and sea life.
+
+In 1974, two chemists in the United States, Mario Molina and Sherwood Rowland, published a worrying theory. They suggested that chemicals called chlorofluorocarbons, or CFCs, which were common in fridges, air conditioners and spray cans, could rise into the upper atmosphere and destroy ozone there. At the time, CFCs were considered safe because they did not react with other substances near the ground. Industry groups attacked the theory, and many people had doubts about it.
+
+Then, in 1985, three scientists from the British Antarctic Survey, Joseph Farman, Brian Gardiner and Jonathan Shanklin, published measurements showing that ozone above Antarctica fell by a large amount every southern spring. The loss was so large that at first they suspected their instruments were faulty. Satellite images soon confirmed the result. The "ozone hole", as it became known, shocked the world. Here was clear evidence that human activity could damage the atmosphere across the whole planet.
+
+The response was very fast. In 1987, countries signed the Montreal Protocol, an agreement to reduce the production of CFCs and other chemicals that destroy ozone. As the evidence grew stronger, the agreement was made stricter, and the production of the most harmful chemicals was eventually stopped almost everywhere. Every member of the United Nations has signed it, which makes it one of the most successful international agreements in history. Rich countries also created a fund to help poorer countries change to safer chemicals. In 1995, Molina, Rowland and the Dutch scientist Paul Crutzen received the Nobel Prize in Chemistry for their work.
+
+The ozone layer is now slowly recovering. Because CFCs last a long time in the atmosphere, recovery takes decades. Scientists expect the ozone above most of the world to return to its 1980 levels around 2040, and the Antarctic hole to close by around 2066.
+
+The story of the ozone layer is often used as an example of what international cooperation can achieve. Scientists identified a problem, governments listened, industry found alternatives, and the damage began to reverse. Many people hope that the same approach can work for climate change, although reducing carbon dioxide, which comes from the energy that runs almost the whole economy, is a far greater challenge than replacing the gases in fridges and spray cans.`,
+      names: [
+        "Earth",
+        "United",
+        "States",
+        "Mario",
+        "Molina",
+        "Sherwood",
+        "Rowland",
+        "British",
+        "Antarctic",
+        "Survey",
+        "Joseph",
+        "Farman",
+        "Brian",
+        "Gardiner",
+        "Jonathan",
+        "Shanklin",
+        "Antarctica",
+        "Montreal",
+        "Protocol",
+        "Nations",
+        "Dutch",
+        "Paul",
+        "Crutzen",
+        "Nobel",
+        "Prize",
+        "Chemistry",
+      ],
+      glossed: [
+        "conditioners",
+        "atmosphere",
+        "oxygen",
+        "ozone",
+        "sunscreen",
+        "absorbs",
+        "ultraviolet",
+        "radiation",
+        "cancer",
+        "chemists",
+        "chlorofluorocarbons",
+        "CFCs",
+        "fridges",
+        "spray",
+        "cans",
+        "substances",
+        "measurements",
+        "faulty",
+        "satellite",
+        "global",
+        "stricter",
+        "fund",
+        "recovering",
+        "recovery",
+        "decades",
+        "cooperation",
+        "alternatives",
+        "reverse",
+        "carbon",
+        "dioxide",
+      ],
+      questions: [
+        [
+          ["What does the ozone layer do?", "臭氧层有什么作用？"],
+          ["It absorbs most of the harmful ultraviolet radiation of the sun", "吸收太阳的大部分有害紫外线"],
+          [
+            ["It keeps the Earth warm at night", "夜里给地球保温"],
+            ["It produces rain", "它产生降雨"],
+          ],
+          ['"It absorbs most of the harmful ultraviolet radiation of the sun."', "它吸收了太阳的大部分有害紫外线。"],
+        ],
+        [
+          ["Why did the scientists at first think their instruments were faulty?", "为什么科学家起初认为仪器出了故障？"],
+          ["The loss of ozone was so large", "臭氧的损失太大了"],
+          [
+            ["The instruments were very old", "仪器很旧"],
+            ["They could not see any ozone at all", "他们根本看不到任何臭氧"],
+          ],
+          [
+            '"The loss was so large that at first they suspected their instruments were faulty."',
+            "损失如此之大，以至于他们起初怀疑仪器出了故障。",
+          ],
+        ],
+        [
+          ["Why is the Montreal Protocol considered so successful?", "为什么《蒙特利尔议定书》被认为非常成功？"],
+          ["Every UN member signed it and harmful chemicals were stopped", "所有联合国成员都签署了，有害化学品被停止生产"],
+          [
+            ["It ended climate change", "它终结了气候变化"],
+            ["It made fridges illegal", "它让冰箱变得违法"],
+          ],
+          [
+            '"Every member of the United Nations has signed it, which makes it one of the most successful international agreements in history."',
+            "每个联合国成员都签署了它，这使它成为历史上最成功的国际协议之一。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
