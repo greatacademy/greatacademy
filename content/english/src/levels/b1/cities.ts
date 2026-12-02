@@ -393,12 +393,12 @@ const location = vocabularyTopic({
   id: "b1-words-directions-2",
   title: t("Location", "方位"),
   summary: t(
-    "Opposite, beside and beyond; north, south, east and west; directions and distance; blocks and locations; nearby.",
-    "在对面、在旁边和在那边；北、南、东和西；方向和距离；街区和位置；附近的。",
+    "Opposite and beyond; northern, southern, eastern and western; directions and distance; locations; nearby.",
+    "对面和在……那边；北部、南部、东部和西部的；方向和距离；位置；附近。",
   ),
   intro: t(
-    "The museum is two **blocks** from the station: walk **north**, and you'll find it **opposite** the bank, **beside** a small park. These words help you ask the way and say where places are.",
-    "博物馆离车站两个 **block**（街区）：往 **north**（北）走，你会在银行 **opposite**（对面）、一个小公园 **beside**（旁边）找到它。这些词帮你问路，说出地方在哪里。",
+    "Our hotel has a great **location**: it is **opposite** the station, there are shops **nearby**, and **beyond** the river you can see the **northern** hills. These words help you ask the way and say where places are.",
+    "我们的酒店 **location**（位置）很好：在车站 **opposite**（对面），**nearby**（附近）有商店，河 **beyond**（那边）能看到 **northern**（北边的）群山。这些词帮你问路、说地方在哪儿。",
   ),
   prerequisites: ["a1-words-directions"],
   words: [
@@ -417,34 +417,6 @@ const location = vocabularyTopic({
       "beside opposite",
     ),
     word(
-      "north",
-      "the direction to your left when you face the sunrise; toward the top of a map",
-      "北；北方",
-      "Harbin is in the {north} of China, at the top of the map, and it's very cold in winter. | In spring, birds fly {north} from warm Africa to cooler Europe. | The North Pole is as far {north} as you can go.",
-      "south east",
-    ),
-    word(
-      "south",
-      "the direction to your right when you face the sunrise; toward the bottom of a map",
-      "南；南方",
-      "Hainan is an island in the far {south} of China, where it is warm all year. | Many birds fly {south} to warmer places for the winter. | Australia is {south} of the equator.",
-      "north west",
-    ),
-    word(
-      "east",
-      "the direction where the sun rises",
-      "东；东方",
-      "The sun rises in the {east}. | Shanghai is on the {east} coast of China, facing the Pacific Ocean. | Japan is to the {east} of China, across the sea, where the sun rises first.",
-      "west north",
-    ),
-    word(
-      "west",
-      "the direction where the sun goes down",
-      "西；西方",
-      "The sun sets in the {west}. | Xinjiang and Tibet are in the {west} of China, on the left of the map. | We drove {west} toward the setting sun.",
-      "east north",
-    ),
-    word(
       "direction directions",
       "the way something is moving or pointing; instructions on how to get somewhere",
       "方向；指路",
@@ -457,13 +429,6 @@ const location = vocabularyTopic({
       "距离",
       "What's the {distance} from here to the airport in kilometers? | The hotel is a short {distance} from the beach. | We could see the mountains in the {distance}.",
       "direction location",
-    ),
-    word(
-      "block blocks",
-      "a group of buildings with streets on all sides; a large building of flats or offices",
-      "街区；大楼",
-      "The library is two {blocks} from here: cross two streets and it's on the left.|districts locations | Walk around the {block} and you'll see it. | They live in a tall apartment {block}.",
-      "district location",
     ),
     word(
       "location locations",
@@ -480,34 +445,61 @@ const location = vocabularyTopic({
       "opposite beyond",
       "beside",
     ),
+    word(
+      "northern",
+      "in or from the north",
+      "北方的；北部的",
+      "Harbin is in the north of China: it's a {northern} city. | We drove north for five hours to reach the {northern} coast. | Scotland is in the north of Britain, so it is part of {northern} Britain.",
+      "southern western",
+    ),
+    word(
+      "southern",
+      "in or from the south",
+      "南方的；南部的",
+      "We flew south to the warm {southern} beaches. | Hainan is in the south of China: it's a {southern} island. | Cape Town is in the south of Africa, so it is a {southern} city.",
+      "northern eastern",
+    ),
+    word(
+      "eastern",
+      "in or from the east",
+      "东方的；东部的",
+      "The sun rises over the {eastern} hills every morning. | Shanghai is on the east coast of China, in the {eastern} part. | We drove east, toward the {eastern} mountains.",
+      "western northern",
+    ),
+    word(
+      "western",
+      "in or from the west",
+      "西方的；西部的",
+      "The sun goes down behind the {western} hills. | We drove west for a day to reach the {western} coast. | Xinjiang is in the far west, in the {western} part of China.",
+      "eastern southern",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Opposite*, *beside* and *beyond* all say where something is: *opposite* is facing it from the other side, *beside* is right next to it, and *beyond* is on its far side. Ask whether the two things face each other, touch sides or are far apart.",
-        "*opposite*、*beside* 和 *beyond* 都表示位置：*opposite* 是隔着东西相对，*beside* 是紧挨着，*beyond* 是在更远的另一边。想想两样东西是面对面、肩并肩，还是隔得很远。",
+        "*Northern*, *southern*, *eastern* and *western* each match one direction: look for *north*, *south*, *east* or *west*, or for where the sun rises and goes down, in the sentence.",
+        "*northern*、*southern*、*eastern*、*western* 各对应一个方向：在句子里找 *north*、*south*、*east*、*west*，或者太阳升起、落下的地方。",
       ),
       meaning: t(
         "*Direction* and *distance* both help you find a place, but a *direction* is which way to go, and a *distance* is how far it is. Check whether the meaning says which way or how far.",
-        "*direction* 和 *distance* 都能帮你找地方，但 *direction* 是朝哪个方向走，*distance* 是有多远。看清释义说的是方向还是远近。",
+        "*direction* 和 *distance* 都帮你找地方，但 *direction* 是往哪边走，*distance* 是有多远。看释义说的是哪个方向还是多远。",
       ),
       spell: t(
-        "*Beside* has no s at the end (*besides* means as well), and *distance* ends in -ance, not -ence.",
-        "*beside* 结尾没有 s（*besides* 是“此外”）；*distance* 结尾是 -ance，不是 -ence。",
+        "Each direction word adds -ern: *north* → *northern*, *west* → *western*. *Distance* ends in -ance, not -ence.",
+        "方向词都加 -ern：*north* → *northern*，*west* → *western*。*distance* 以 -ance 结尾，不是 -ence。",
       ),
     },
     notes: `
       opposite|two buildings facing each other across a street;looking at each other across a dinner table;a bus stop right across the road|opposite means facing something from the other side; beside means right next to it|opposite 是隔着东西面对面；beside 是紧挨着|beside=beside means right next to something, side by side, not facing it from the other side=beside 是紧挨着、肩并肩，不是隔着东西相对;beyond=beyond means far away on the other side, not facing something across a street or a table=beyond 是在远处的另一边，不是隔着街道或桌子面对面|op · po · site|the double p, and -site at the end|双写 p，结尾是 -site
       beyond|a village you can't see behind the hills;the sea far away past the trees;a town spreading far outside its walls|beyond means on the far side; beside means right next to|beyond 是在更远的另一边；beside 是紧挨着|beside=beside means right next to something, not far away on its other side=beside 是紧挨着，不是在远处的另一边;opposite=opposite means facing something across a street or a room, not far past it=opposite 是隔着街道或房间相对，不是远远在它后面|be · yond|y in the middle, and -ond at the end|中间是 y，结尾是 -ond
-      north|Harbin at the top of the map;birds flying from Africa to Europe;the North Pole|north is toward the top of a map; south is toward the bottom|north 指地图的上方；south 指下方|south=south is toward the bottom of the map, where it is warmer, the opposite way from the cold top=south 指地图下方、更暖的方向，与寒冷的上方相反;east=east is where the sun rises, to the right of the map, not toward the top=east 是日出的方向，在地图右边，不是上方|north|or said like *or*, and th at the end|or 读作 *or*，结尾是 th
-      south|an island warm all year;birds going to warmer places for the winter;Australia below the equator|south is toward the bottom of a map; north is toward the top|south 指地图下方；north 指上方|north=north is toward the top of the map and the cold North Pole, not toward warm places=north 指地图上方和寒冷的北极，不是温暖的方向;west=west is where the sun goes down, to the left of the map, not toward the bottom=west 是日落的方向，在地图左边，不是下方|south|ou said like *ow*, and th at the end|ou 读作 *ow*，结尾是 th
-      east|where the sun rises;Shanghai's coast facing the Pacific;Japan across the sea where the sun rises first|east is where the sun rises; west is where it goes down|east 是日出的方向；west 是日落的方向|west=west is where the sun goes down, not where it comes up=west 是太阳落下的方向，不是升起的方向;north=north is toward the top of the map and the North Pole, not where the sun rises=north 指地图上方和北极，不是日出的方向|east|ea said like long e, as in *eat*|ea 读长音 e，和 *eat* 一样
-      west|where the sun sets;Xinjiang and Tibet on the left of the map;driving toward the setting sun|west is where the sun goes down; east is where it comes up|west 是日落的方向；east 是日出的方向|east=east is where the sun comes up in the morning, not where it sets=east 是早上太阳升起的方向，不是落下的方向;north=north is toward the top of the map, not where the sun goes down=north 指地图上方，不是日落的方向|west|short e, and st at the end|短元音 e，结尾是 st
       direction|left or right to the station;walking the wrong way for half an hour;the way to the museum|a direction is which way to go; a distance is how far|direction 是朝哪个方向；distance 是多远|distance/distances=distance is how far a place is, not which way to go=distance 是有多远，不是朝哪个方向;location/locations=location is the place where something is, not the way to move toward it=location 是东西所在的地方，不是朝它走的方向|di · rec · tion|direct + -ion|direct 加 -ion
       distance|kilometers from here to the airport;a short way from the beach;mountains far away|a distance is how far; a direction is which way|distance 是多远；direction 是朝哪个方向|direction=direction is which way to go, not how many kilometers away a place is=direction 是方向，不是相隔多少公里;location=location is where a place is, not how far it is from you=location 是地点在哪儿，不是离你多远|dis · tance|-ance at the end, not -ence|结尾是 -ance，不是 -ence
-      block|two streets to cross before the library;walking around a group of buildings;a tall building of flats|a block is a group of buildings with streets around it; a district is a whole area of a town|block 是四面有街道的一片楼；district 是城市的一整个区|district/districts=district is a whole large area of a town, not the buildings between two streets=district 是城市的一大片区域，不是两条街之间的一片楼;location/locations=location is any place where something is, not a group of buildings with streets around it=location 是任何东西所在的地方，不是被街道围起来的一片楼|block|ck at the end, as in *clock*|结尾是 ck，和 *clock* 一样
       location|a great place near the beach;places in Morocco where a film was shot;where you are on your phone|a location is where something is; a direction is which way to go|location 是东西所在的位置；direction 是朝哪走|direction/directions=direction is which way to go, not the place where something is=direction 是方向，不是所在的地方;distance/distances=distance is how far apart two places are, not the place itself=distance 是两地之间的距离，不是地点本身|lo · ca · tion|local + -tion, with ca said like *kay*|local 变来，ca 读作 *kay*
       nearby|a supermarket within walking distance;a hotel two minutes from the beach;grandparents a five-minute walk away|nearby means not far away; opposite means facing on the other side|nearby 是在不远处；opposite 是在对面|opposite=opposite means facing something on the other side of a street, not just not far away=opposite 是在街道对面，不只是在不远处;beyond=beyond means on the far side of something, not close by=beyond 是在更远的另一边，不是就在附近|near · by|near + by, written as one word|near 加 by，连写成一个词
+      northern|Harbin in the north of China;driving north;Scotland in the north of Britain|northern means in the north; southern means in the south|northern 是北方的；southern 是南方的|southern=southern means in the south, but each sentence says north=southern 是南方的，可句子都说的是北边;western=western means in the west, not in the north=western 是西部的，不是北部的|northern China · the northern coast|*northern* is *north* + -ern|*northern* 是 *north* 加 -ern
+      southern|flying south to warm beaches;Hainan in the south of China;Cape Town in the south of Africa|southern means in the south; northern means in the north|southern 是南方的；northern 是北方的|northern=northern means in the north, but each sentence says south=northern 是北方的，可句子都说的是南边;eastern=eastern means in the east, not in the south=eastern 是东部的，不是南部的|southern China · the southern beaches|*southern* is *south* + -ern, said *SUTH-ern*|*southern* 是 *south* 加 -ern，读作 *SUTH-ern*
+      eastern|where the sun rises;Shanghai on the east coast;driving east|eastern means in the east; western means in the west|eastern 是东部的；western 是西部的|western=western means in the west, where the sun goes down, not where it rises=western 是西边的，太阳在那里落下，不在那里升起;northern=northern means in the north, but these sentences say east=northern 是北方的，可句子说的是东边|the eastern hills · eastern China|*eastern* is *east* + -ern|*eastern* 是 *east* 加 -ern
+      western|where the sun goes down;driving west;Xinjiang in the far west|western means in the west; eastern means in the east|western 是西部的；eastern 是东部的|eastern=eastern means in the east, where the sun rises, not where it goes down=eastern 是东边的，太阳在那里升起，不在那里落下;southern=southern means in the south, but these sentences say west=southern 是南方的，可句子说的是西边|the western coast · western China|*western* is *west* + -ern|*western* 是 *west* 加 -ern
     `,
   },
 });

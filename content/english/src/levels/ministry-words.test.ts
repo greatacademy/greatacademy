@@ -37,15 +37,15 @@ const beyond = (list: readonly string[], before: ReadonlySet<string>) =>
  */
 const STAGES = [
   { stage: "level 2", level: "A1", list: LEVEL_2_WORDS, packs: [preA1, a1], most: 0 },
-  { stage: "level 3", level: "A2", list: beyond(LEVEL_3_WORDS, known([LEVEL_2_WORDS])), packs: [preA1, a1, a2], most: 278 },
+  { stage: "level 3", level: "A2", list: beyond(LEVEL_3_WORDS, known([LEVEL_2_WORDS])), packs: [preA1, a1, a2], most: 203 },
   {
     stage: "senior required",
     level: "B1",
     list: [...SENIOR_REQUIRED_WORDS, ...beyond(SENIOR_BASE_WORDS, known([LEVEL_3_WORDS]))],
     packs: [preA1, a1, a2, b1],
-    most: 243,
+    most: 217,
   },
-  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 441 },
+  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 437 },
 ] as const;
 
 describe("the Ministry's word lists", () => {

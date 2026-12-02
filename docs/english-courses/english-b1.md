@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 863 headwords, 2436 by the end of the level
+- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 818 headwords, 2466 by the end of the level
 
 ## Aim
 
@@ -29,7 +29,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-school-people` People at School (11): principal (principals), tutor (tutors), professor (professors), pupil (pupils), lecturer (lecturers), counselor (counselors), scholarship (scholarships), certificate (certificates), diploma (diplomas), campus (campuses), dormitory (dormitories)
 - `b1-words-subjects-2` More Subjects (9): economics, philosophy, psychology, engineering, politics, geometry, calligraphy, ballet, gymnastics
 - `b1-words-qualities` Qualities (9): intelligent, talented, confident, independent, thoughtful, neat (neater, neatest), eager, capable, frank
-- `b1-words-study-skills` Study Skills (12): enroll (enrolls, enrolled, enrolling), define (defines, defined, defining), underline (underlines, underlined, underlining), summarize (summarizes, summarized, summarizing), outline (outlines), highlight (highlights, highlighted, highlighting), repeat (repeats, repeated, repeating), correct (corrects, corrected, correcting), copy (copies, copied, copying), submit (submits, submitted, submitting), note (notes), instruction (instructions)
+- `b1-words-study-skills` Study Skills (9): enroll (enrolls, enrolled, enrolling), define (defines, defined, defining), underline (underlines, underlined, underlining), summarize (summarizes, summarized, summarizing), outline (outlines), highlight (highlights, highlighted, highlighting), submit (submits, submitted, submitting), description (descriptions), brief (briefer, briefest)
 
 **Grammar**
 
@@ -57,7 +57,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-work-verbs` Getting Things Done (9): employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), handle (handles, handled, handling), arrange (arranges, arranged, arranging), postpone (postpones, postponed, postponing), seek (seeks, sought, seeking), represent (represents, represented, representing)
 - `b1-words-jobs-3` Professions (11): accountant (accountants), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
 - `b1-words-work-qualities` Qualities at Work (10): reliable, flexible, punctual, efficient, ambitious, experienced, professional, motivated, practical, interested
-- `b1-words-office` The Office (12): document (documents), folder (folders), form (forms), signature (signatures), sign (signs, signed, signing), stamp (stamps), memo (memos), calendar (calendars), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers)
+- `b1-words-office` The Office (9): document (documents), folder (folders), signature (signatures), memo (memos), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers), procedure (procedures)
 - `b1-words-little-words-5` Linking Words 2 (9): wherever, otherwise, besides, meanwhile, simply, rarely, according, indeed, somehow
 
 **Grammar**
@@ -111,7 +111,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-nature-2` Living Things (11): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), drought (droughts), wildfire (wildfires)
 - `b1-words-green-living` Green Living (10): solar, renewable, electricity, container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), footprint (footprints), sustainable, compost (composts)
 - `b1-words-change` Damage and Rescue (9): disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), impact (impacts), rescue (rescues, rescued, rescuing), erupt (erupts, erupted, erupting), escape (escapes, escaped, escaping)
-- `b1-words-taking-action` Taking Action (12): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), government (governments), ban (bans, banned, banning), encourage (encourages, encouraged, encouraging), persuade (persuades, persuaded, persuading), public, community (communities), awareness, responsibility (responsibilities), action (actions)
+- `b1-words-taking-action` Taking Action (9): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), ban (bans, banned, banning), persuade (persuades, persuaded, persuading), awareness, responsibility (responsibilities), attempt (attempts, attempted, attempting), movement (movements)
 - `b1-words-weather-and-climate` Weather and Climate (10): forecast (forecasts), humid, mild (milder, mildest), heatwave (heatwaves), hurricane (hurricanes), tornado (tornadoes), volcano (volcanoes), tsunami (tsunamis), rainfall, breeze (breezes)
 - `b1-words-waste` Materials and Waste (11): cardboard, aluminum, rubber, packaging, toxic, dump (dumps, dumped, dumping), landfill (landfills), sewage, leak (leaks, leaked, leaking), spill (spills, spilled, spilling), poison (poisons)
 
@@ -134,11 +134,11 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `b1-words-news` The News (12): bulletin (bulletins), newspaper (newspapers), magazine (magazines), article (articles), headline (headlines), reporter (reporters), editor (editors), channel (channels), broadcast (broadcasts, broadcasting), announce (announces, announced, announcing), publish (publishes, published, publishing), press
+- `b1-words-news` The News (9): bulletin (bulletins), headline (headlines), reporter (reporters), editor (editors), channel (channels), broadcast (broadcasts, broadcasting), announce (announces, announced, announcing), journal (journals), brochure (brochures)
 - `b1-words-media` Media (11): media, audience (audiences), viewer (viewers), series, episode (episodes), documentary (documentaries), podcast (podcasts), blog (blogs), comment (comments, commented, commenting), follower (followers), subscribe (subscribes, subscribed, subscribing)
 - `b1-words-truth` Truth and Lies (9): rumor (rumors), fake, source (sources), evidence, accurate, claim (claims, claimed, claiming), declare (declares, declared, declaring), regard (regards, regarded, regarding), concern (concerns, concerned, concerning)
 - `b1-words-crime` Crime and Elections (9): crime (crimes), thief (thieves), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), prison (prisons), election (elections)
-- `b1-words-describing-events` Describing Events (12): recent, current, national, international, official, shocking, unexpected, major, minor, sudden, positive, negative
+- `b1-words-describing-events` Describing Events (9): current, national, official, shocking, unexpected, major, minor, previous, unique
 - `b1-words-communicating` Communicating (9): inform (informs, informed, informing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggestion (suggestions), request (requests, requested, requesting), refer (refers, referred, referring)
 - `b1-words-opinions` Opinions (10): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), uncertain, obvious, personally, definitely, totally, strongly, absolutely
 
@@ -190,8 +190,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-culture` Culture (10): custom (customs), belief (beliefs), religion (religions), heritage, ceremony (ceremonies), foreigner (foreigners), native, manners, behavior, accent (accents)
 - `b1-words-travel-2` Planning a Trip (11): destination (destinations), accommodation, hostel (hostels), reservation (reservations), itinerary (itineraries), backpack (backpacks), border (borders), visa (visas), currency (currencies), exchange (exchanges, exchanged, exchanging), cruise (cruises)
 - `b1-words-adventure` Adventure (9): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering)
-- `b1-words-food-culture` Food and Culture (12): cuisine (cuisines), ingredient (ingredients), flavor (flavors), spice (spices), chopsticks, seafood, dessert (desserts), menu (menus), tip (tips), bill (bills), serve (serves, served, serving), appetite (appetites)
-- `b1-words-nations` Nations and Languages (12): nation (nations), citizen (citizens), population (populations), capital (capitals), continent (continents), region (regions), foreign, bilingual, fluent, dialect (dialects), nationality (nationalities), immigrant (immigrants)
+- `b1-words-food-culture` Food and Culture (9): cuisine (cuisines), ingredient (ingredients), flavor (flavors), spice (spices), seafood, dessert (desserts), tip (tips), appetite (appetites), pudding (puddings)
+- `b1-words-nations` Nations and Languages (9): continent (continents), region (regions), bilingual, fluent, dialect (dialects), nationality (nationalities), immigrant (immigrants), overseas, province (provinces)
 - `b1-words-travel-problems` Travel Problems (10): queue (queues), stuck, strike (strikes), check-in (check-ins), departure (departures), arrival (arrivals), baggage, terminal (terminals), boarding, jet (jets)
 - `b1-words-describing-places-2` Describing Places (10): medieval, magnificent, spectacular, picturesque, charming, industrial, isolated, coastal, tropical, vast
 
@@ -217,8 +217,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-personality` Personality (10): personality (personalities), generous, selfish, outgoing, sensitive, sociable, stubborn, mature, easygoing, considerate
 - `b1-words-getting-on` Getting On (11): apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
 - `b1-words-emotions` Emotions (10): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
-- `b1-words-social-life` Social Life (12): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), greet (greets, greeted, greeting), accept (accepts, accepted, accepting), refuse (refuses, refused, refusing), attitude (attitudes), opportunity (opportunities), situation (situations), conversation (conversations), topic (topics)
-- `b1-words-life-events` Life Events (12): birth (births), adult (adults), teenager (teenagers), teenage, youth, elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), death (deaths)
+- `b1-words-social-life` Social Life (9): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), attitude (attitudes), opportunity (opportunities), topic (topics), occasion (occasions), awkward
+- `b1-words-life-events` Life Events (9): teenager (teenagers), elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), male (males), female (females)
 - `b1-words-family-life` Family Life (11): upbringing, household (households), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
 
 **Grammar**
@@ -245,7 +245,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-city-life` City Life (12): urban, rural, suburb (suburbs), downtown, skyscraper (skyscrapers), resident (residents), housing, rent (rents, rented, renting), property (properties), district (districts), facility (facilities), sidewalk (sidewalks)
 - `b1-words-getting-around` Getting Around (11): commute (commutes, commuted, commuting), transport (transports), transportation, vehicle (vehicles), pedestrian (pedestrians), cyclist (cyclists), lane (lanes), jam (jams), parking, fare (fares), highway (highways)
 - `b1-words-city-problems` City Problems (11): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth
-- `b1-words-directions-2` Location (11): opposite, beyond, north, south, east, west, direction (directions), distance (distances), block (blocks), location (locations), nearby
+- `b1-words-directions-2` Location (10): opposite, beyond, direction (directions), distance (distances), location (locations), nearby, northern, southern, eastern, western
 - `b1-words-buildings` Buildings (12): architecture, structure (structures), tunnel (tunnels), construction, construct (constructs, constructed, constructing), concrete, steel, brick (bricks), historic, monument (monuments), elevator (elevators), entrance (entrances)
 - `b1-words-city-services` City Services (10): council (councils), mayor (mayors), garbage, stadium (stadiums), aquarium (aquariums), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
 
@@ -272,7 +272,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-research` Research (12): observe (observes, observed, observing), observation (observations), hypothesis, conclusion (conclusions), outcome (outcomes), analyze (analyzes, analyzed, analyzing), sample (samples), investigate (investigates, investigated, investigating), predict (predicts, predicted, predicting), estimate (estimates, estimated, estimating), calculate (calculates, calculated, calculating), researcher (researchers)
 - `b1-words-space-2` Exploring Space (11): galaxy (galaxies), orbit (orbits, orbited, orbiting), telescope (telescopes), satellite (satellites), spacecraft, mission (missions), launch (launches, launched, launching), astronomer (astronomers), comet (comets), alien (aliens), explorer (explorers)
 - `b1-words-inventions` Inventions (11): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant
-- `b1-words-numbers-and-amounts` Numbers and Amounts (12): percent, percentage (percentages), average (averages), total (totals), majority (majorities), minority (minorities), double (doubles, doubled, doubling), rate (rates), dozen (dozens), billion (billions), maximum, minimum
+- `b1-words-numbers-and-amounts` Numbers and Amounts (10): percentage (percentages), majority (majorities), minority (minorities), rate (rates), dozen (dozens), billion (billions), maximum, minimum, plus, per
 - `b1-words-physics` Forces and Matter (9): motion, friction, magnet (magnets), magnetic, reflect (reflects, reflected, reflecting), mass (masses), volume (volumes), layer (layers), element (elements)
 - `b1-words-describing-change` Describing Change (11): gradual, gradually, rapidly, steady, steadily, slight, slightly, significant, constant, temporary, permanent
 
@@ -297,8 +297,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-personal-finance` Personal Finance (10): wage (wages), loan (loans), debt (debts), deposit (deposits, deposited, depositing), withdraw (withdraws, withdrew, withdrawn, withdrawing), expense (expenses), pension (pensions), fee (fees), economy (economies), financial
 - `b1-words-consumers` Consumers (10): consumer (consumers), purchase (purchases, purchased, purchasing), refund (refunds), guarantee (guarantees), warranty (warranties), complaint (complaints), faulty, advertise (advertises, advertised, advertising), label (labels), goods
-- `b1-words-value` Value (12): value (values), valuable, worth, luxury (luxuries), necessary, essential, affordable, reasonable, worthless, priceless, fortune (fortunes), wealth
-- `b1-words-money-verbs` Giving and Sharing (12): owe (owes, owed, owing), donate (donates, donated, donating), bet (bets, betting), gamble (gambles, gambled, gambling), count (counts, counted, counting), divide (divides, divided, dividing), split (splits, splitting), reward (rewards), spare (sparer, sparest), charity (charities), supply (supplies, supplied, supplying), demand (demands)
+- `b1-words-value` Value (9): valuable, luxury (luxuries), essential, affordable, reasonable, worthless, priceless, fortune (fortunes), precious
+- `b1-words-money-verbs` Owing, Betting and Rewards (9): owe (owes, owed, owing), bet (bets, betting), gamble (gambles, gambled, gambling), split (splits, splitting), reward (rewards), supply (supplies, supplied, supplying), demand (demands), bonus (bonuses), purse (purses)
 - `b1-words-online-shopping` Shopping Online (12): cart (carts), checkout (checkouts), delivery (deliveries), track (tracks, tracked, tracking), parcel (parcels), package (packages), courier (couriers), stock (stocks), available, payment (payments), secure (securer, securest), voucher (vouchers)
 
 **Grammar**
@@ -320,10 +320,10 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `b1-words-arts` The Arts (12): painter (painters), sculpture (sculptures), exhibition (exhibitions), artwork (artworks), portrait (portraits), photography, craft (crafts), pottery, artistic, creativity, masterpiece (masterpieces), canvas (canvases)
-- `b1-words-film-and-theater` Film and Theater (12): theater (theaters), stage (stages), scene (scenes), role (roles), actress (actresses), director (directors), plot (plots), script (scripts), performance (performances), perform (performs, performed, performing), rehearse (rehearses, rehearsed, rehearsing), comedy (comedies)
+- `b1-words-film-and-theater` Film and Theater (9): scene (scenes), actress (actresses), plot (plots), script (scripts), performance (performances), rehearse (rehearses, rehearsed, rehearsing), comedy (comedies), studio (studios), theme (themes)
 - `b1-words-music-2` Music (9): orchestra (orchestras), rhythm (rhythms), melody (melodies), lyrics, album (albums), composer (composers), musician (musicians), tune (tunes), choir (choirs)
-- `b1-words-books-and-stories` Books and Stories (12): novel (novels), author (authors), poem (poems), poet (poets), poetry, fiction, biography (biographies), chapter (chapters), hero (heroes), villain (villains), tale (tales), legend (legends)
-- `b1-words-entertainment` Entertainment (12): entertainment, entertain (entertains, entertained, entertaining), leisure, celebrity (celebrities), fame, contest (contests), trend (trends), fashion (fashions), style (styles), popular, review (reviews, reviewed, reviewing), recommend (recommends, recommended, recommending)
+- `b1-words-books-and-stories` Books and Stories (9): author (authors), poetry, fiction, biography (biographies), chapter (chapters), villain (villains), tale (tales), legend (legends), fantasy (fantasies)
+- `b1-words-entertainment` Entertainment (9): entertainment, entertain (entertains, entertained, entertaining), leisure, celebrity (celebrities), fame, contest (contests), trend (trends), fancy (fancier, fanciest), variety (varieties)
 - `b1-words-describing-art` Describing Art (11): abstract, realistic, colorful, dramatic, impressive, original, elegant, dull, inspiring, imaginative, vivid
 - `b1-words-going-out` Going Out (11): booking (bookings), admission, premiere (premieres), applause, applaud (applauds, applauded, applauding), venue (venues), nightlife, spectator (spectators), gig (gigs), carnival (carnivals), circus (circuses)
 

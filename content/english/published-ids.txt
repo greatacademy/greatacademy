@@ -174,7 +174,9 @@ topic a2-words-communication complete meaning spell
 topic a2-words-community-actions complete meaning spell
 topic a2-words-competition complete meaning spell
 topic a2-words-cooking complete meaning spell
+topic a2-words-countries-and-directions complete meaning spell
 topic a2-words-describing-places complete meaning spell
+topic a2-words-eating-out-and-meeting-people complete meaning spell
 topic a2-words-events complete meaning spell
 topic a2-words-everyday-ideas complete meaning spell
 topic a2-words-family-food-and-measures complete meaning spell
@@ -185,6 +187,7 @@ topic a2-words-festivals complete meaning spell
 topic a2-words-fit-and-brave complete meaning spell
 topic a2-words-future complete meaning spell
 topic a2-words-games complete meaning spell
+topic a2-words-growing-up-and-community complete meaning spell
 topic a2-words-health complete meaning spell
 topic a2-words-holidays complete meaning spell
 topic a2-words-how-sure-and-how-much complete meaning spell
@@ -199,10 +202,13 @@ topic a2-words-machines complete meaning spell
 topic a2-words-machines-and-messages complete meaning spell
 topic a2-words-materials complete meaning spell
 topic a2-words-money complete meaning spell
+topic a2-words-money-and-numbers complete meaning spell
 topic a2-words-money-and-things-we-use complete meaning spell
 topic a2-words-movement complete meaning spell
 topic a2-words-music-and-shows complete meaning spell
 topic a2-words-neighborhood complete meaning spell
+topic a2-words-news-shows-and-books complete meaning spell
+topic a2-words-papers-and-forms complete meaning spell
 topic a2-words-past-time complete meaning spell
 topic a2-words-people-around complete meaning spell
 topic a2-words-people-together complete meaning spell
@@ -233,6 +239,7 @@ topic a2-words-using-tech complete meaning spell
 topic a2-words-wars-and-disasters complete meaning spell
 topic a2-words-weather-2 complete meaning spell
 topic a2-words-weekend complete meaning spell
+topic a2-words-whats-new complete meaning spell
 topic a2-words-wildlife complete meaning spell
 topic a2-words-wishes complete meaning spell
 topic a2-words-work-life complete meaning spell

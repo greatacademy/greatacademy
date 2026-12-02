@@ -524,23 +524,15 @@ const amounts = vocabularyTopic({
   id: "b1-words-numbers-and-amounts",
   title: t("Numbers and Amounts", "数字和数量"),
   summary: t(
-    "Percents and percentages; averages and totals; majorities and minorities; doubling; rates; dozens and billions; maximum and minimum.",
-    "百分之……和百分比；平均数和总数；多数和少数；翻倍；比率；一打和十亿；最大值和最小值。",
+    "Percentages; majorities and minorities; rates; dozens and billions; maximum and minimum; plus and per.",
+    "百分比；多数和少数；比率；一打和十亿；最大值和最小值；加和每。",
   ),
   intro: t(
-    "You can give an amount as a **percent**, an **average** or a **total**, or say that the **majority** wanted something and only a **minority** didn't. These words help you talk about numbers and results.",
-    "你可以用 **percent**（百分之……）、**average**（平均数）或 **total**（总数）来说一个数量，也可以说 **majority**（大多数）想要什么，只有 **minority**（少数）不想要。这些词帮你谈论数字和结果。",
+    "A **dozen** eggs cost three dollars **plus** tax, the bus is two dollars **per** person, and a **majority** of the class wanted a trip. These words help you talk about numbers, amounts and results.",
+    "一 **dozen**（打）鸡蛋三美元 **plus**（加上）税，公交车 **per**（每）人两美元，班上 **majority**（大多数）人想去旅行。这些词帮你谈论数字、数量和结果。",
   ),
   prerequisites: ["a2-words-quantities"],
   words: [
-    word(
-      "percent",
-      "for or out of every hundred",
-      "百分之……",
-      "Half of the 100 students, or fifty {percent}, walk to school. | Prices rose by ten {percent}, from 200 to 220 dollars. | Of every 100 liters of water on Earth, only about three are fresh: just three {percent}.",
-      "dozen times",
-      "percentage",
-    ),
     word(
       "percentage percentages",
       "an amount said as a number out of a hundred",
@@ -548,20 +540,6 @@ const amounts = vocabularyTopic({
       "The {percentage} of people who own a car has risen from 40 to 60 out of every hundred. | A high {percentage} of the population, 80 out of every 100 people, lives in cities. | The {percentage} of young people who smoke has fallen from 20 to 10 out of every hundred.",
       "total maximum",
       "percent",
-    ),
-    word(
-      "average averages",
-      "the number you get by adding numbers together and dividing by how many there are; usual",
-      "平均数；平均的",
-      "The {average} age of the students is fifteen: add their ages and divide by the number of students. | Seven hours a night is the {average}: some people sleep more and some less. | Most women are shorter than her: she is well above the {average} height.|total maximum",
-      "total minimum",
-    ),
-    word(
-      "total totals",
-      "the number you get when you add everything together",
-      "总数；总计",
-      "The {total} cost of the trip, with hotel, food and flights added together, was 900 dollars. | A {total} of 200 people came to the meeting: 120 adults and 80 children.|maximum minimum | Add up the numbers and write the {total} at the bottom.|average maximum",
-      "average minimum",
     ),
     word(
       "majority majorities",
@@ -576,13 +554,6 @@ const amounts = vocabularyTopic({
       "少数",
       "Only a small {minority} of people, about ten percent, disagreed. | China has fifty-five ethnic {minorities}.|majorities totals | A small {minority} of drivers, only about five in a hundred, break the speed limit.",
       "majority total",
-    ),
-    word(
-      "double doubles doubled doubling",
-      "to become twice as big, or to make something twice as big",
-      "翻倍；加倍",
-      "The population of the city has {doubled} in thirty years, from one million to two million.|divided totaled | Prices will {double}, from 50 to 100 dollars, if we wait. | The number of cars is {doubling} every ten years: 1,000, then 2,000, then 4,000.|dividing totaling",
-      "divide total",
     ),
     word(
       "rate rates",
@@ -619,35 +590,44 @@ const amounts = vocabularyTopic({
       "You need a {minimum} of three people to play this game: two is not enough. | The {minimum} age for driving is eighteen: younger people can't drive. | Keep the noise to a {minimum}, please: the baby is sleeping.",
       "maximum majority",
     ),
+    word(
+      "plus",
+      "and; added to",
+      "加；加上",
+      "Two {plus} three is five. | The ticket costs ten dollars, {plus} two dollars for the bus. | You need a passport {plus} two photos.",
+      "dozen billion",
+    ),
+    word(
+      "per",
+      "for each",
+      "每；每一",
+      "The tickets are five dollars {per} person. | The car was going 120 kilometers {per} hour. | We eat three meals {per} day.",
+      "dozen minimum",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
         "*Maximum* and *minimum* are opposites: the *maximum* is the most allowed, the *minimum* is the least. Look for *no more* or *not enough* in the sentence.",
-        "*maximum* 和 *minimum* 意思相反：*maximum* 是允许的最多，*minimum* 是最少。留意句中的 *no more* 或 *not enough*。",
+        "*maximum* 和 *minimum* 意思相反：*maximum* 是允许的最多，*minimum* 是最少。在句子里找 *no more* 或 *not enough*。",
       ),
       meaning: t(
-        "*Average* and *total* both come from adding numbers, but the *total* is the sum, and the *average* is the sum divided by how many numbers there are. Check whether the meaning says divide.",
-        "*average* 和 *total* 都要把数加起来，但 *total* 是总和，*average* 是总和再除以个数。看释义有没有说“除以”。",
+        "*Majority* and *minority* are opposites: the *majority* is more than half of a group, and a *minority* is less than half. Check whether the meaning says more or less than half.",
+        "*majority* 和 *minority* 意思相反：*majority* 是一群人里超过一半，*minority* 是不到一半。看释义说的是多于一半还是少于一半。",
       ),
-      spell: t(
-        "*Percent* can be one word or two: *percent* or *per cent*; *percentage* adds -age.",
-        "*percent* 可以写成一个词，也可以分开：*percent* 或 *per cent*；*percentage* 加 -age。",
-      ),
+      spell: t("*Percentage* adds -age to *percent*, and *plus* is the sign +.", "*percentage* 是在 *percent* 后加 -age；*plus* 是 + 号。"),
     },
     notes: `
-      percent|half of 100 students;200 to 220 dollars;three liters in every hundred|percent means out of every hundred; a dozen is twelve|percent 是百分之……；dozen 是一打|dozen=a dozen is twelve things, not a number out of every hundred=dozen 是十二个，不是每一百中的几个;times=times shows how many times bigger, not a number out of every hundred=times 表示倍数，不是百分比|ten percent · fifty percent of|the sign is %|符号是 %
       percentage|car owners out of every hundred;80 in every 100 living in cities;young smokers out of every hundred|a percentage is an amount out of a hundred; a total is everything added together|percentage 是百分比；total 是总数|total=a total is everything added together, not an amount out of every hundred=total 是总和，不是百分比;maximum=a maximum is the most allowed, not an amount out of every hundred=maximum 是最大值，不是百分比|a high percentage · the percentage of|no number before it, unlike *percent*|前面不加数字，和 *percent* 不同
-      average|ages added and divided;more or less than seven hours;taller than most women|the average is the sum divided by how many; the total is the sum|average 是平均数；total 是总数|total=the total is everything added together, not divided by how many=total 是总和，没有除以个数;minimum=the minimum is the smallest allowed, but some people sleep less=minimum 是最小值，但有人睡得更少;maximum=the maximum is the most possible, and no one is above it=maximum 是最大值，没人能超过它|on average · the average age|also an adjective: an average day|也是形容词：an average day
-      total|hotel, food and flights added together;120 adults and 80 children;numbers added up|the total is everything added together; the average is the sum divided by how many|total 是总数；average 是平均数|average=an average is the sum divided by how many, not everything added together=average 是平均数，不是总和;minimum=a minimum is the smallest allowed, not everything added together=minimum 是最小值，不是总和;maximum=a maximum is the most allowed, not the number who really came=maximum 是最多允许的人数，不是实际来的人数|in total · a total of|verb too: the bill totaled 50 dollars|也是动词：the bill totaled 50 dollars
       majority|90 out of 100 passing;80 percent voting for a rule;more than half of a survey|the majority is more than half; the minority is less than half|majority 是大多数；minority 是少数|minority=a minority is less than half, not 80 or 90 percent=minority 是少数，不是百分之八九十;total=the total is all of them, not most of them=total 是全部，不是大多数|the majority of · a large majority|opposite *minority*|反义词 *minority*
       minority|about ten percent who disagreed;55 ethnic groups in China;five drivers in a hundred who speed|the minority is less than half; the majority is more than half|minority 是少数；majority 是大多数|majority/majorities=a majority is more than half, not a small group=majority 是大多数，不是一小部分;total/totals=a total is everything added together, not a small part of a group=total 是总数，不是一小部分|a small minority · ethnic minorities|opposite *majority*|反义词 *majority*
-      double|one million to two million;50 to 100 dollars;1,000 then 2,000 then 4,000|to double is to become twice as big; to divide is to split into parts|double 是翻倍；divide 是分开|divide/divided/dividing=to divide is to split into parts, not to become twice as big=divide 是分成几份，不是翻倍;total/totaled/totaling=to total is to add up to a number, not to become twice as big=total 是合计，不是翻倍|double in size · prices doubled|also an adjective: a double room|也是形容词：a double room
       rate|babies born for every 1,000 people;a heart going up;low interest|a rate is how fast or often something happens; a total is everything added|rate 是比率、速度；total 是总数|total/totals=a total is everything added together, not how fast or often something happens=total 是总和，不是比率;average/averages=an average is the sum divided by how many, not how often something happens per 1,000=average 是平均数，不是每千人的比率|the birth rate · heart rate|*rate* is not *rat*|*rate* 不是 *rat*
       dozen|twelve eggs in a box;forty or fifty people;twelve or thirteen students|a dozen is twelve; a hundred is 100|dozen 是十二个；hundred 是一百|billion/Billions=a billion is a thousand million, not twelve=billion 是十亿，不是十二;hundred/Hundreds=a hundred is 100, not twelve=hundred 是一百，不是十二|a dozen eggs · dozens of|no -s after a number: two dozen eggs|数字后面不加 -s：two dozen eggs
       billion|8,000,000,000 people;2,000,000,000 dollars;more than 100,000,000,000 stars|a billion is a thousand million; a hundred is 100|billion 是十亿；hundred 是一百|dozen/Dozens=a dozen is twelve, not a thousand million=dozen 是十二，不是十亿;hundred/Hundreds=a hundred is 100, not a thousand million=hundred 是一百，不是十亿|eight billion · billions of|no -s after a number: two billion dollars|数字后面不加 -s：two billion dollars
       maximum|80 km an hour and no faster;ten people and no more;two bags and no more|the maximum is the most allowed; the minimum is the least|maximum 是最大值；minimum 是最小值|minimum=a minimum is the least allowed, not the most=minimum 是最少，不是最多;total=a total is everything added up, not the most allowed=total 是总数，不是允许的最大值|a maximum of · the maximum speed|opposite *minimum*|反义词 *minimum*
       minimum|two players not enough;no driving under eighteen;quiet for a sleeping baby|the minimum is the least allowed; the maximum is the most|minimum 是最小值；maximum 是最大值|maximum=a maximum is the most allowed, not the least=maximum 是最多，不是最少;majority=a majority is more than half of a group, not the least amount=majority 是大多数，不是最少的量|a minimum of · keep it to a minimum|opposite *maximum*|反义词 *maximum*
+      plus|two and three make five;a ticket and the bus;a passport and photos|plus means added to; minus means taken away|plus 是加；minus 是减|dozen=a dozen is twelve, and it cannot join two numbers=dozen 是一打，不能把两个数连起来;billion=a billion is a thousand million, not a word that adds things=billion 是十亿，不是表示“加上”的词|two plus three · plus tax|*plus* is the sign +; *minus* is −|*plus* 是 + 号；*minus* 是 − 号
+      per|five dollars a person;a car's speed;three meals a day|per means for each; minimum means the smallest amount|per 是每；minimum 是最小量|dozen=a dozen is twelve, and it does not join a price to a person=dozen 是十二个，不能把价格和人连起来;minimum=a minimum is the smallest amount, not a word meaning for each=minimum 是最小量，不是“每”|per person · per hour|*per cent* means for each hundred|*per cent* 意为每一百
     `,
   },
 });

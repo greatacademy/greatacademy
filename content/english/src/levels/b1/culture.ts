@@ -355,12 +355,12 @@ const food = vocabularyTopic({
   id: "b1-words-food-culture",
   title: t("Food and Culture", "饮食与文化"),
   summary: t(
-    "Cuisines, ingredients, flavors and spices; chopsticks, seafood and desserts; menus, tips and bills; serving; appetite.",
-    "菜系、食材、味道和香料；筷子、海鲜和甜点；菜单、小费和账单；上菜；胃口。",
+    "Cuisines, ingredients, flavors and spices; seafood; desserts and puddings; tips; appetite.",
+    "菜系、食材、风味和香料；海鲜；甜点和布丁；小费；胃口。",
   ),
   intro: t(
-    "In the little restaurant, the **menu** listed dishes full of **spices**, the **seafood** was fresh, and after **dessert** we paid the **bill** and left a **tip**. These words help you order, eat and talk about food from around the world.",
-    "在那家小餐馆里，**menu**（菜单）上满是加了 **spices**（香料）的菜，**seafood**（海鲜）很新鲜；吃完 **dessert**（甜点），我们付了 **bill**（账单），还留了 **tip**（小费）。这些词帮你点菜、用餐，谈论世界各地的美食。",
+    "Sichuan **cuisine** is full of **spices**, the **seafood** by the sea is fresh, and after a **pudding** for **dessert** we left the waiter a **tip**. These words help you order, eat and talk about food from around the world.",
+    "川菜（Sichuan **cuisine**）里满是 **spices**（香料），海边的 **seafood**（海鲜）很新鲜，饭后吃完 **pudding**（布丁）当 **dessert**（甜点），我们给服务员留了 **tip**（小费）。这些词帮你点菜、吃饭，谈论世界各地的美食。",
   ),
   prerequisites: ["a2-words-cooking"],
   words: [
@@ -393,13 +393,6 @@ const food = vocabularyTopic({
       "sauce dessert",
     ),
     word(
-      "chopsticks",
-      "a pair of thin sticks used for eating, especially in East Asia",
-      "筷子",
-      "It took me a week to learn to hold two thin {chopsticks} in one hand. | In China, you should never stand your {chopsticks} up in your rice. | In East Asia, most people eat noodles with {chopsticks}, not with a fork.",
-      "forks spoons",
-    ),
-    word(
       "seafood",
       "fish and other animals from the sea that people eat, such as shrimp",
       "海鲜",
@@ -414,32 +407,11 @@ const food = vocabularyTopic({
       "soup snack",
     ),
     word(
-      "menu menus",
-      "a list of the food you can order in a restaurant",
-      "菜单",
-      "Can we see the {menu}, please? We'd like to order. | There are no vegetarian dishes on this restaurant's {menu}, so we'll eat somewhere else. | Prices on the {menu} include tax, so you know the cost before you order.",
-      "recipe receipt",
-    ),
-    word(
       "tip tips",
       "extra money you give to a waiter or a driver to thank them",
       "小费",
       "In the US, people usually leave a {tip} of fifteen to twenty percent to thank the waiter. | We gave the taxi driver a big {tip} to thank him for his help. | In Japan, {tips} for waiters are not expected, because good service is normal.|fees bills",
       "fee bill",
-    ),
-    word(
-      "bill bills",
-      "a piece of paper that shows how much you must pay for a meal or a service",
-      "账单",
-      "Could we have the {bill}, please? We'd like to pay. | My dad always pays the whole {bill} for the meal when we eat out. | The {bill} for the dinner, with all the food and drinks, came to over a hundred dollars.",
-      "menu tip",
-    ),
-    word(
-      "serve serves served serving",
-      "to give food or drinks to people at a meal",
-      "上菜；供应",
-      "Breakfast is {served} to guests in the dining room from seven to ten.|ordered cooked | The waiter {served} us our soup quickly.|ordered cooked | This café {serves} its customers the best coffee in town.|orders cooks",
-      "order cook",
     ),
     word(
       "appetite appetites",
@@ -448,20 +420,27 @@ const food = vocabularyTopic({
       "Swimming always gives me a big {appetite}. | When I'm ill, I lose my {appetite} and don't want to eat. | Don't eat cookies now, or you'll spoil your {appetite} for dinner.",
       "flavor menu",
     ),
+    word(
+      "pudding puddings",
+      "a sweet soft dish eaten after a meal",
+      "布丁；甜点",
+      "For {pudding}, we had rice cooked in sweet milk. | Would you like some chocolate {pudding} after dinner? | Grandma makes a bread {pudding} with raisins.",
+      "spice appetite",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Bill* and *tip* are both money at the end of a meal, but the *bill* is what you must pay for the food, and a *tip* is extra money you choose to give to thank the waiter. Ask whether the gap is what you owe or a thank-you.",
-        "*bill* 和 *tip* 都是饭后付的钱，但 *bill* 是饭菜必须付的钱，*tip* 是自愿额外给服务员的谢意。想想空格是欠的钱，还是表示感谢的钱。",
+        "*Flavor* and *appetite* are both about food, but a *flavor* is how food tastes, and your *appetite* is how much you want to eat. Look for words like *tastes* or *hungry* near the gap.",
+        "*flavor* 和 *appetite* 都和食物有关，但 *flavor* 是味道，*appetite* 是胃口。看空格附近有没有 *tastes* 或 *hungry* 这样的词。",
       ),
       meaning: t(
         "*Cuisine* is not the room where you cook: that is the *kitchen*. *Cuisine* is the style of cooking of a whole country or region, such as Sichuan or Italian. Check whether the meaning is a place or a way of cooking.",
-        "*cuisine* 不是做饭的房间，那是 *kitchen*。*cuisine* 是一个国家或地区的烹饪风格，比如川菜、意大利菜。看清释义说的是地方，还是烹饪方式。",
+        "*cuisine* 不是做饭的房间，那是 *kitchen*。*cuisine* 是一个国家或地区的烹饪风格，比如川菜或意大利菜。看释义说的是地方还是烹饪方式。",
       ),
       spell: t(
-        "*Dessert*, the sweet food, has a double s; *desert* with one s is sand. And *appetite* has a double p.",
-        "甜点 *dessert* 双写 s；只有一个 s 的 *desert* 是沙漠。*appetite* 里 p 双写。",
+        "*Dessert*, the sweet food, has a double s; *desert* with one s is sand. *Appetite* has a double p, and *pudding* a double d.",
+        "表示甜点的 *dessert* 有两个 s；只有一个 s 的 *desert* 是沙漠。*appetite* 有两个 p，*pudding* 有两个 d。",
       ),
     },
     notes: `
@@ -469,14 +448,11 @@ const food = vocabularyTopic({
       ingredient|flour, eggs and milk in pancakes;flour, butter, sugar and eggs for a cake;vegetables, fish and herbs from the market|an ingredient is one food you mix into a dish; a recipe is the instructions|ingredient 是做菜的原料；recipe 是做法|spice/spices=spice is a strong-tasting powder or seed, not flour, eggs, vegetables or fish=spice 是味道浓的粉末或种子，不是面粉、鸡蛋、蔬菜或鱼;recipe/recipes=recipe is the instructions for cooking, not a food you put into the dish=recipe 是烹饪的做法说明，不是放进菜里的食物|in · gre · di · ent|-ent at the end, not -ant|结尾是 -ent，不是 -ant
       flavor|chocolate or strawberry ice cream;lemon tasted in every bite of fish;salt in the soup|flavor is how food tastes; smell is what your nose notices|flavor 是吃到的味道；smell 是鼻子闻到的气味|smell=smell is what your nose notices, not the taste in your mouth when you eat=smell 是鼻子闻到的，不是吃进嘴里的味道;appetite=appetite is wanting to eat, not the taste of the food itself=appetite 是想吃东西的感觉，不是食物本身的味道|fla · vor|-or in American English, -our in British English|美式拼写 -or，英式拼写 -our
       spice|cumin and turmeric ground into powder;pepper used around the world;black pepper in the soup|a spice is a dry powder or seed; a sauce is a thick liquid|spice 是干的粉末或种子；sauce 是浓稠的酱汁|sauce/sauces=sauce is a thick liquid poured on food, not a dry powder or seed like pepper=sauce 是浇在食物上的浓汁，不是胡椒这样的干粉或种子;dessert/desserts=dessert is sweet food after a meal, not a powder that gives food a strong taste=dessert 是饭后甜食，不是给菜调味的粉末|spice|the adjective is *spicy*: hot spices make food spicy|形容词是 *spicy*：辣的香料让菜变辣
-      chopsticks|two thin sticks held in one hand;a pair stood up in rice in China;noodles eaten in East Asia without a fork|chopsticks are two thin sticks for eating; a fork has points on one handle|chopsticks 是两根细棍；fork 是一个柄上带齿|forks=forks are one handle with points, not a pair of thin sticks held in one hand=fork 是带齿的一个叉子，不是一只手拿的两根细棍;spoons=spoons are small bowls on a handle for soup, not a pair of thin sticks=spoon 是带柄的小勺，不是一对细棍|chop · sticks|always a pair: a pair of chopsticks, one chopstick|总是成双：a pair of chopsticks
       seafood|fresh food from the town's harbor;shrimp that causes an allergy;crab and fish for dinner|seafood is fish and shellfish; meat comes from animals on land|seafood 是海鲜；meat 是陆地动物的肉|dessert=dessert is sweet food after a meal, not fish and shrimp=dessert 是饭后甜食，不是鱼虾;meat=meat is from animals that live on land, such as cows and pigs, not from the sea=meat 是牛、猪等陆地动物的肉，不是海里的|sea · food|one word, and no plural|写成一个词，没有复数
       dessert|chocolate cake;a menu of cakes and ice creams;sweet bakery food for the end of a meal|dessert is sweet food at the end of a meal; a snack is small food between meals|dessert 是饭后的甜食；snack 是两餐之间的小吃|soup/soups=soup is a hot liquid dish, usually at the start of a meal, not sweet cake or ice cream=soup 是常在饭前喝的汤，不是甜蛋糕或冰淇淋;snack/snacks=snack is a little food between meals, not the sweet course at the end of a meal=snack 是两餐之间的小吃，不是饭后的甜点|des · sert|ss in the middle; *desert* with one s is sand|中间是 ss；只有一个 s 的 *desert* 是沙漠
-      menu|what to order in a restaurant;the dishes this restaurant offers;prices before you order|a menu lists the food you can order; a receipt shows what you paid|menu 列出可点的菜；receipt 显示已付的钱|recipe=recipe tells you how to cook one dish, not the list of food a restaurant offers=recipe 讲一道菜怎么做，不是餐馆提供的菜单;receipt=receipt is the paper you get after you pay, not a list you read before you order=receipt 是付款后拿到的收据，不是点菜前看的单子|men · u|e said like *eh*; more than one: menus|e 读作 *eh*；复数是 menus
       tip|fifteen to twenty percent to thank the waiter;thanks to a taxi driver;waiters in Japan with good service|a tip is extra money to say thank you; a fee is money you must pay for a service|tip 是表示感谢的额外的钱；fee 是必须付的服务费|fee/fees=fee is money you must pay for a service, not extra money you choose to give as thanks=fee 是必须付的服务费，不是自愿给的谢意;bill/bills=bill is what you must pay for the food, not extra money for thanks=bill 是必须付的饭钱，不是额外的谢意|tip|leave a tip · give someone a tip; a *tip* is also a useful piece of advice|leave a tip；*tip* 还可以指“小建议”
-      bill|paying at the end of the meal;the whole cost of eating out;all the food and drinks at a dinner|the bill is what you must pay; the menu is the list you order from|bill 是要付的账单；menu 是点菜的单子|menu=menu is the list of food you order from, not what you must pay at the end=menu 是点菜的单子，不是最后要付的钱;tip=tip is extra money you choose to give, not the whole cost of the food=tip 是自愿多给的钱，不是饭菜的全部费用|bill|double l; Americans also say *check* in a restaurant|双写 l；美国人在餐馆也说 *check*
-      serve|breakfast for guests in the dining room;soup from the waiter;the best coffee for a café's customers|to serve is to give food or drinks to people; to cook is to make the food hot and ready|serve 是给人上菜；cook 是做饭|order/ordered/orders=order means to ask for food you want, not to give it to the people eating=order 是点你想吃的，不是把菜端给用餐的人;cook/cooked/cooks=cook means to make food ready with heat, not to bring it to the people at the table=cook 是用火把饭做好，不是把菜端给桌上的人|serve|serve someone something · be served from seven to ten|serve sb sth；被动 be served
       appetite|hunger after swimming;not wanting to eat when ill;wanting dinner after cookies|appetite is wanting to eat; flavor is how food tastes|appetite 是食欲；flavor 是味道|flavor=flavor is how food tastes, not the wish to eat=flavor 是食物的味道，不是想吃的愿望;menu=menu is a list of dishes, not a feeling that you want to eat=menu 是菜的清单，不是想吃东西的感觉|ap · pe · tite|lose your appetite · spoil your appetite · a big appetite|lose your appetite，不说 miss your appetite
+      pudding|rice in sweet milk;chocolate after dinner;bread with raisins|a pudding is a sweet soft dish after a meal; a spice gives food a strong taste|pudding 是布丁；spice 是香料|spice=a spice is a powder like pepper that gives a strong taste, not a sweet dish you eat after dinner=spice 是胡椒一类的香料，不是饭后吃的甜点;appetite=your appetite is how much you want to eat, not a dish Grandma makes=appetite 是胃口，不是奶奶做的菜|chocolate pudding · for pudding|double d: *pudding*|d 双写：*pudding*
     `,
   },
 });
@@ -485,43 +461,15 @@ const nations = vocabularyTopic({
   id: "b1-words-nations",
   title: t("Nations and Languages", "国家与语言"),
   summary: t(
-    "Nations, citizens and populations; capitals, continents and regions; foreign, bilingual and fluent; dialects and nationality; immigrants.",
-    "国家、公民和人口；首都、大洲和地区；外国的、双语的和流利的；方言和国籍；移民。",
+    "Continents, regions and provinces; bilingual and fluent; dialects and nationality; immigrants; overseas.",
+    "大洲、地区和省；双语的和流利的；方言和国籍；移民；海外。",
   ),
   intro: t(
-    "As a French **citizen** who is **bilingual** and **fluent** in Arabic, she has lived on three **continents** and visited many **nations**. These words help you talk about countries, the people in them and the languages they speak.",
-    "她是 **bilingual**（双语的）法国 **citizen**（公民），阿拉伯语也说得 **fluent**（流利），在三个 **continents**（大洲）生活过，去过许多 **nations**（国家）。这些词帮你谈论国家、国民和他们说的语言。",
+    "My cousin is an **immigrant** from Sichuan **province**: she is **bilingual**, **fluent** in English and still speaks her home **dialect**, and she has lived on three **continents** and worked **overseas** for years. These words help you talk about places, the people in them and the languages they speak.",
+    "我表姐是从四川 **province**（省）来的 **immigrant**（移民）：她 **bilingual**（会双语），英语 **fluent**（流利），还会说家乡 **dialect**（方言）；她在三个 **continents**（大洲）生活过，在 **overseas**（海外）工作了好多年。这些词帮你谈论各地、那里的人和他们说的语言。",
   ),
   prerequisites: ["b1-words-culture"],
   words: [
-    word(
-      "nation nations",
-      "a country and the people who live in it",
-      "国家；民族",
-      "When our country won, the whole {nation} celebrated together. | The United {Nations} was set up in 1945.|Regions Continents | Leaders of many {nations}, from Brazil to Japan, met in Geneva.|regions continents",
-      "region continent",
-    ),
-    word(
-      "citizen citizens",
-      "a person who belongs to a country and has rights there",
-      "公民",
-      "She was born in Spain, but she now has a French passport: she is a French {citizen}. | Every {citizen} has the right to vote. | The city asked its {citizens}, the people who live there, to save water.|tourists visitors",
-      "tourist visitor",
-    ),
-    word(
-      "population populations",
-      "the number of people who live in a place",
-      "人口",
-      "China has a {population} of over 1.4 billion. | The {population} of the town has doubled in ten years. | In many countries, the {population} is getting older, with more people over sixty.",
-      "nation citizen",
-    ),
-    word(
-      "capital capitals",
-      "the city where a country's government is",
-      "首都",
-      "Canberra is the {capital} of Australia. | Rome is one of the oldest {capitals} in Europe, and the Italian government works there.|continents regions | We spent two days in Beijing, the {capital}, before going north.",
-      "continent region",
-    ),
     word(
       "continent continents",
       "one of the very large areas of land in the world, such as Africa or Asia",
@@ -535,13 +483,6 @@ const nations = vocabularyTopic({
       "地区；区域",
       "This {region} of France, with its many small villages, is famous for its wine. | It rains a lot in the northern {regions} of the country.|capitals continents | Snow is common in this mountain {region} of the country in winter.",
       "capital continent",
-    ),
-    word(
-      "foreign",
-      "from or in another country",
-      "外国的",
-      "Besides your own, can you speak a {foreign} language? | I've never lived abroad in a {foreign} country. | I always exchange money before I travel to a {foreign} country.",
-      "native bilingual",
     ),
     word(
       "bilingual",
@@ -580,35 +521,46 @@ const nations = vocabularyTopic({
       "His parents were {immigrants} who left Italy to live in Canada for good.|tourists citizens | Many {immigrants} work hard to learn the language of their new home.|tourists citizens | New York was built by {immigrants} from all over the world who made it their home.|tourists citizens",
       "tourist citizen",
     ),
+    word(
+      "overseas",
+      "in or to other countries across the sea",
+      "在海外；海外的",
+      "My uncle works {overseas}, so we only see him at New Year. | Many {overseas} students come to study in our city. | She sent the parcel {overseas} to her sister in Canada.",
+      "fluent bilingual",
+    ),
+    word(
+      "province provinces",
+      "a large part of a country with its own government",
+      "省",
+      "Sichuan is a {province} in the west of China, famous for spicy food. | Canada has ten {provinces}.|dialects nationalities | Each {province} has its own capital city.",
+      "dialect nationality",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
         "*Bilingual* and *fluent* are both about speaking well, but *bilingual* always means two languages, and *fluent* means speaking one language easily. Look for whether the sentence counts two languages or talks about how well you speak one.",
-        "*bilingual* 和 *fluent* 都和语言说得好有关，但 *bilingual* 一定是两种语言，*fluent* 是某种语言说得流畅。看句子是在说两种语言，还是在说一种语言说得多好。",
+        "*bilingual* 和 *fluent* 都和说得好有关，但 *bilingual* 一定是两种语言，*fluent* 是一种语言说得流利。看句子是在数两种语言，还是在说一种语言说得多好。",
       ),
       meaning: t(
-        "*Nationality* is not a country: it is the country a person legally belongs to, the one written in their passport. A *nation* is the country itself with its people. Check whether the meaning is about one person or a whole country.",
-        "*nationality* 不是国家本身，而是一个人在法律上所属的国家，也就是护照上写的那个。*nation* 是国家及其人民。看清释义说的是某个人，还是整个国家。",
+        "*Region* and *province* are both parts of a larger place, but a *province* is an official part of a country with its own government, and a *region* is any large area, such as a desert region. Check whether the meaning talks about a government.",
+        "*region* 和 *province* 都是更大地方的一部分，但 *province* 是国家的正式行政区，有自己的政府，*region* 是任何一大片地区，比如沙漠地区。看释义是否提到政府。",
       ),
       spell: t(
-        "*Capital* ends in -al when it means the main city; *capitol* with -ol is one building in the US. *Continent* ends in -ent.",
-        "表示首都的 *capital* 以 -al 结尾；以 -ol 结尾的 *capitol* 是美国的一座建筑。*continent* 以 -ent 结尾。",
+        "*Overseas* is one word, *over* + *seas*. *Continent* ends in -ent, and *province* ends in -ince like *prince*.",
+        "*overseas* 是一个词：*over* 加 *seas*。*continent* 以 -ent 结尾，*province* 和 *prince* 一样以 -ince 结尾。",
       ),
     },
     notes: `
-      nation|the whole country celebrating;the United Nations of 1945;leaders from Brazil to Japan|a nation is a country and its people; a region is one part of a country|nation 是国家及其人民；region 是国家的一部分|region/regions=region is one part of a country or of the world, not a whole country with its own leaders=region 是国家或世界的一部分，不是有自己领导人的整个国家;continent/continents=continent is a huge area of land such as Asia with many countries, not one country=continent 是亚洲这样包含许多国家的大洲，不是一个国家|na · tion|the adjective is *national*, said with a short a|形容词 *national* 里 a 读短音
-      citizen|a French passport;the right to vote;the people who live in a city|a citizen belongs to a country and has rights there; a tourist only visits|citizen 是有权利的国民；tourist 只是游客|tourist/tourists=tourist is someone visiting for a short time, not someone who belongs to the country and votes there=tourist 是短期游玩的人，不是属于这个国家并有投票权的人;visitor/visitors=visitor is someone who comes for a short stay, not someone who belongs to the place=visitor 是短暂来访的人，不是属于这个地方的人|cit · i · zen|-zen at the end, said like *zun*|结尾 -zen 读作 *zun*
-      population|over 1.4 billion people in China;a town that doubled in ten years;more people over sixty|population is the number of people in a place; a citizen is one person|population 是人口数量；citizen 是一个公民|nation=nation is a country itself, not the number of people in it=nation 是国家本身，不是那里的人数;citizen=citizen is one person, not the number of all the people in a place=citizen 是一个人，不是一个地方的总人数|pop · u · la · tion|a population of 20 million, with *of* before the number|a population of + 数字
-      capital|Canberra in Australia;Rome with the Italian government;Beijing before going north|the capital is the city where the government is; a region is a large area|capital 是政府所在的城市；region 是一大片地区|continent/continents=continent is a huge land with many countries, not one city=continent 是包含许多国家的大陆，不是一座城市;region/regions=region is a large area with many towns, not the one city where the government works=region 是包含许多城镇的地区，不是政府所在的那座城市|cap · i · tal|-al at the end; *Capitol* with -ol is one building in Washington|结尾是 -al；带 -ol 的 *Capitol* 是华盛顿的一座建筑
       continent|Asia, the largest;seven on Earth;Africa with more than fifty countries|a continent is a huge area of land with many countries; a nation is one country|continent 是有很多国家的大洲；nation 是一个国家|capital/capitals=capital is one city, not a huge land with many countries=capital 是一座城市，不是有许多国家的大片陆地;nation/nations=nation is one country, not a huge area that holds many countries=nation 是一个国家，不是包含许多国家的大片地区|con · ti · nent|-ent at the end; *content* means happy or what is inside|结尾是 -ent；*content* 是“满意的”或“内容”
       region|small villages and wine in France;the rainy north of a country;mountains with snow in winter|a region is one large area of a country; a capital is one city|region 是一国的某个地区；capital 是一座城市|capital/capitals=capital is one city where the government works, not a large area with villages and mountains=capital 是政府所在的一座城市，不是有村庄和山的大片地区;continent/continents=continent is a huge land with many countries, not one part of a single country=continent 是有许多国家的大陆，不是一个国家的一部分|re · gion|g said like j; *religion* has an extra -li-|g 读 j；*religion* 多了 -li-
-      foreign|a language besides your own;life abroad in another country;exchanging money before travel|foreign means from another country; native means from your own place|foreign 是外国的；native 是本地的、母语的|native=native means from your own place or since birth, the opposite of from another country=native 是本地的、与生俱来的，正好和外国的相反;bilingual=bilingual describes a person who speaks two languages, not a country or a language from abroad=bilingual 形容说两种语言的人，不是形容外国的国家或语言|for · eign|a silent g: for-**eign**|g 不发音：for-**eign**
       bilingual|English and Chinese spoken equally well;French with a mother and English with a father;signs in Greek and English|bilingual means using two languages; fluent means speaking one language easily|bilingual 是双语的；fluent 是某种语言流利|foreign=foreign means from another country, not using two languages=foreign 是外国的，不是使用两种语言;native=native means from where you were born, not using two languages equally=native 是出生地的，不是同样使用两种语言|bi · lin · gual|bi- means two, as in *bicycle*|bi- 表示“二”，和 *bicycle* 一样
       fluent|three languages;Spanish spoken easily after a year in Madrid;a few Italian words that are enough|fluent means speaking a language easily and well; bilingual means having two languages|fluent 是说得流畅；bilingual 是会两种语言|foreign=foreign describes a language or a country from abroad, not how easily a person speaks=foreign 形容外国的语言或国家，不是一个人说得多流畅;native=native is the language you were born with, not how easily you speak one you learned=native 是生来就会的语言，不是学会的语言说得多流畅|flu · ent|fluent in a language, with *in*|be fluent in…，用 in
       dialect|village speech with its own words in Guangdong;grandparents' local words;the many forms of Arabic|a dialect has its own words and grammar; an accent is only a way of saying words|dialect 有自己的词汇和语法；accent 只是发音方式|accent/accents=accent is only the sound of how words are said, not a form of the language with its own words=accent 只是发音的方式，不是有自己词汇的语言变体;nationality/nationalities=nationality is the country you belong to, not a form of a language=nationality 是所属的国家，不是语言的变体|di · a · lect|di-a-lect; *dialogue* is a talk between people|di-a-lect；*dialogue* 是对话
       nationality|a new teacher's country;a form asking for your country;Brazilian in her passport|nationality is the country you legally belong to; a nation is the country itself|nationality 是所属国籍；nation 是国家本身|citizen=citizen is a person, not the country written about that person=citizen 是一个人，不是写在这个人身份上的国家;nation=nation is a country and its people, not one person's legal belonging to it=nation 是国家及其人民，不是一个人在法律上的归属|na · tion · al · i · ty|national + -ity|national 加 -ity
       immigrant|parents who left Italy for Canada for good;learning the language of a new home;people from all over the world building New York|an immigrant comes to live in a new country for good; a tourist only visits|immigrant 是来定居的移民；tourist 只是游客|tourist/tourists=tourist is someone who visits and goes home, not someone who moves to live in a new country=tourist 是来玩然后回家的人，不是移居新国家的人;citizen/citizens=citizen already belongs to the country, not someone who has just come from another one=citizen 本来就属于这个国家，不是刚从别国来的人|im · mi · grant|double m: im- + migrant|双写 m：im- 加 migrant
+      overseas|an uncle seen only at New Year;students from other countries;a parcel to Canada|overseas means in other countries across the sea; fluent means speaking easily and well|overseas 是在海外；fluent 是流利的|fluent=fluent describes how well someone speaks, not where they work or send a parcel=fluent 说的是说得多流利，不是在哪儿工作或寄到哪儿;bilingual=bilingual means speaking two languages, not far away across the sea=bilingual 是会两种语言，不是在海外|work overseas · overseas students|*overseas* is one word: *over* + *seas*|*overseas* 是一个词：*over* 加 *seas*
+      province|Sichuan and spicy food;ten in Canada;its own capital city|a province is a large part of a country; a dialect is a way of speaking in one area|province 是省；dialect 是方言|dialect/dialects=a dialect is a way of speaking, and it has no capital city and no spicy food=dialect 是方言，没有省会，也谈不上辣菜;nationality/nationalities=a nationality is the country you belong to, not a part of a country=nationality 是国籍，不是国家的一部分|a province of China · each province|*province* ends in -ince, like *prince*|*province* 以 -ince 结尾，和 *prince* 一样
     `,
   },
 });

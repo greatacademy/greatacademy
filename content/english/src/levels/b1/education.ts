@@ -567,12 +567,12 @@ const studySkills = vocabularyTopic({
   id: "b1-words-study-skills",
   title: t("Study Skills", "学习技能"),
   summary: t(
-    "Enrolling; defining, underlining and summarizing; outlines and highlighting; repeating, correcting, copying and submitting; notes and instructions.",
-    "注册；定义、画线和概括；提纲和用荧光笔标出；重复、改正、抄写和提交；笔记和说明。",
+    "Enrolling; defining, underlining and summarizing; outlines, descriptions and highlighting; brief answers; submitting.",
+    "注册；下定义、画线和总结；提纲、描述和标亮；简短的回答；提交。",
   ),
   intro: t(
-    "Good students **highlight** key words, take **notes**, write an **outline**, **summarize** each chapter and **correct** their work before they **submit** it. These words help you talk about the skills that make studying easier.",
-    "好学生会 **highlight**（标出）关键词、做 **notes**（笔记）、写 **outline**（提纲）、**summarize**（概括）每一章，并在 **submit**（提交）作业前 **correct**（改正）错误。这些词帮你谈论让学习更轻松的技巧。",
+    "Good students **highlight** key words, write an **outline**, **summarize** each chapter in a **brief** paragraph and check their work before they **submit** it. These words help you talk about the skills that make studying easier.",
+    "好学生会 **highlight**（标亮）关键词，写 **outline**（提纲），用 **brief**（简短的）一段话 **summarize**（总结）每一章，检查好作业再 **submit**（提交）。这些词帮你谈论让学习更轻松的方法。",
   ),
   prerequisites: ["b1-words-school-life"],
   words: [
@@ -622,27 +622,6 @@ const studySkills = vocabularyTopic({
       "underline",
     ),
     word(
-      "repeat repeats repeated repeating",
-      "to say or do something again",
-      "重复",
-      "Could you {repeat} that, please? I didn't hear you. | Listen and {repeat} after me. | He had to {repeat} the year because he failed his exams.|copy correct",
-      "copy correct",
-    ),
-    word(
-      "correct corrects corrected correcting",
-      "to make something right; to mark the mistakes in a piece of work",
-      "改正；批改",
-      "The teacher {corrected} my spelling mistakes with a red pen, so now they are right.|copied repeated | Please {correct} me if I say something wrong. | Read your essay again and {correct} any mistakes so they are right.",
-      "copy repeat",
-    ),
-    word(
-      "copy copies copied copying",
-      "to write or make something exactly the same as another thing",
-      "抄写；复制",
-      "{Copy} the new words into your notebook. | He {copied} his friend's homework word for word, and the teacher saw it.|corrected repeated | Can you make three {copies} of this page?|outlines notes",
-      "correct repeat",
-    ),
-    word(
       "submit submits submitted submitting",
       "to give your work to someone to check",
       "提交",
@@ -650,19 +629,18 @@ const studySkills = vocabularyTopic({
       "copy repeat",
     ),
     word(
-      "note notes",
-      "a few words you write down to help you remember",
-      "笔记；便条",
-      "Take {notes} during the lesson.|certificates deadlines | I left a {note} on the fridge for my mom. | Can I borrow your {notes} from yesterday's class?|certificates deadlines",
-      "certificate deadline",
-      "outline",
+      "description descriptions",
+      "words that say what someone or something is like",
+      "描述；说明",
+      "Write a short {description} of your bedroom. | The police asked for a {description} of the thief: was he tall or short? | The {description} on the box says the toy is for children over three.",
+      "deadline semester",
     ),
     word(
-      "instruction instructions",
-      "words that tell you how to do something",
-      "说明；指示",
-      "Read the {instructions} that tell you how to use the machine before you turn it on.|notes outlines | Follow the teacher's {instructions} and do exactly what she says.|notes outlines | The {instructions} that tell you how to build the shelf are in English and Chinese.|notes outlines",
-      "note outline",
+      "brief briefer briefest",
+      "short, using few words or lasting a short time",
+      "简短的；短暂的",
+      "Keep your answers {brief}: one or two sentences. | We had a {brief} meeting before class, just five minutes. | After a {brief} stop for lunch, we drove on.",
+      "elderly bilingual",
     ),
   ],
   teaching: {
@@ -673,11 +651,11 @@ const studySkills = vocabularyTopic({
       ),
       meaning: t(
         "*Summarize* and *define* are both short explanations, but you *summarize* a text by giving its main points, and you *define* a word by saying exactly what it means. Check whether the meaning is about main points or one word.",
-        "*summarize* 和 *define* 都是简短的说明，但 *summarize* 是概括一段文字的要点，*define* 是准确说明一个词的意思。看清释义说的是要点，还是一个词。",
+        "*summarize* 和 *define* 都是简短的说明，但 *summarize* 是概括一篇文字的要点，*define* 是准确说出一个词的意思。看释义说的是要点还是一个词。",
       ),
       spell: t(
         "*Submit* doubles the t in *submitted* and *submitting*, and *enroll* has a double l in American English but often one in British *enrol*.",
-        "*submit* 在 *submitted*、*submitting* 中双写 t；*enroll* 美式双写 l，英式常写作 *enrol*。",
+        "*submit* 在 *submitted*、*submitting* 中双写 t；*enroll* 在美式英语里有两个 l，英式常写作一个 l 的 *enrol*。",
       ),
     },
     notes: `
@@ -687,12 +665,9 @@ const studySkills = vocabularyTopic({
       summarize|a story in three sentences;the teacher's main points in a few words;the main ideas in the last paragraph|to summarize is to give the main points in a few words; to copy is to write all of it again|summarize 是概括；copy 是照抄|define/defines=define means to say exactly what one word means, not to give the main points of a whole text=define 是说明一个词的意思，不是概括整段内容;copy/copies=copy means to write every word again, not to give the main points in a few words=copy 是一字不差地照抄，不是用几句话概括|sum · ma · rize|double m: summary + -ize, y dropped|双写 m：summary 去 y 加 -ize
       outline|main points in order before an essay;twelve units of a course in two terms;a list of three points|an outline is a short plan of the main points; an essay is the whole finished piece|outline 是要点提纲；essay 是完整的文章|instruction=instruction tells you how to do something, not a plan of the main points of your writing=instruction 告诉你怎样做，不是写作要点的提纲;essay=essay is the whole finished writing, not the short plan before it=essay 是完整的文章，不是写之前的简短提纲|out · line|out + line; an outline of something|out 加 line；an outline of…
       highlight|key words in yellow;problems with school food in a report;new words in bright green|to highlight is to color words to make them stand out or to show something is important; to copy is to write it again|highlight 是用颜色标出或强调；copy 是照抄|define/defines/defined=define means to say what a word means, not to color it or show it is important=define 是说明词义，不是涂色或强调;copy/copies/copied=copy means to write something again, not to mark it so it stands out=copy 是照抄，不是标出使之醒目|high · light|gh is silent: *HY-lite*|gh 不发音：*HY-lite*
-      repeat|something not heard the first time;the teacher's words said back;a school year done again after failing|to repeat is to say or do again; to correct is to make something right|repeat 是重复；correct 是改正|copy=copy means to write down the same words, not to say or do something again=copy 是把字照抄下来，不是再说或再做一遍;correct=correct means to make something right, not to do it again the same way=correct 是改对，不是照原样再做一遍|re · peat|repeat after me · repeat a year|repeat after me 是“跟我读”
-      correct|spelling made right with a red pen;something said wrong;mistakes in an essay made right|to correct is to make something right; to repeat is to do it again|correct 是改正；repeat 是重复|copy/copied=copy means to write something again the same way, not to make the mistakes right=copy 是照样再写，不是把错改对;repeat/repeated=repeat means to say or do something again, not to make it right=repeat 是再做一遍，不是改对|cor · rect|double r; *correct* is also an adjective meaning right|双写 r；*correct* 也可作形容词“正确的”
-      copy|new words into a notebook;a friend's homework word for word;three pages made the same|to copy is to make something exactly the same; to correct is to make it right|copy 是照抄、复制；correct 是改正|correct/corrected=correct means to make something right, not to write it exactly the same=correct 是改对，不是一模一样地照写;repeat/repeated=repeat means to say again, not to write down someone else's work=repeat 是再说一遍，不是抄别人的作业;outline/outlines=outline is a short plan of main points, not a page made exactly the same=outline 是要点提纲，不是一模一样的复印件;note/notes=note is a few words you write to remember, not a page made exactly the same=note 是为记住而写下的几个字，不是复印件|cop · y|copy, copies, copied: y to i|copy → copies → copied，y 变 i
       submit|essays handed to the teacher by Friday;an application waiting for an answer;work handed to the teacher before the deadline|to submit is to hand in your work to be checked; to copy is to write the same again|submit 是提交；copy 是抄写|copy/copied=copy means to write something exactly the same, not to hand it in to be checked=copy 是照抄，不是交上去检查;repeat/repeated=repeat means to say or do again, not to give your work to someone=repeat 是再做一遍，不是把作业交给别人|sub · mit|submitted, submitting with double t|submitted、submitting 双写 t
-      note|words written during the lesson;a message on the fridge for mom;yesterday's class written down|a note is a few words you write to remember; an instruction tells you what to do|note 是笔记、便条；instruction 是指示|certificate/certificates=certificate is an official paper that shows you passed, not words you write to remember=certificate 是证明通过的正式证书，不是为记住而写的字;deadline/deadlines=deadline is the last day to finish work, not words you write down=deadline 是完成作业的最后一天，不是写下的字|note|take notes · leave a note|take notes 是“记笔记”
-      instruction|how to use a machine before turning it on;doing exactly what the teacher says;how to build a shelf in two languages|instructions tell you how to do something; notes are what you write to remember|instruction 是操作说明或指示；note 是自己写的笔记|note/notes=note is what you write to help you remember, not words that tell you how to do something=note 是帮自己记住的字，不是告诉你怎么做的说明;outline/outlines=outline is a short plan of main points, not words that tell you what to do=outline 是要点提纲，不是指示你做什么|in · struc · tion|usually plural: follow the instructions|常用复数：follow the instructions
+      description|a bedroom;a thief tall or short;words on a toy box|a description says what something is like; a deadline is the last day to finish|description 是描述；deadline 是截止日期|deadline=a deadline is the last day to finish, not words that say what a room is like=deadline 是截止日期，不是描写房间的文字;semester=a semester is half a school year, not words about a thief=semester 是学期，不是描述小偷的话|a short description · a description of|*description* drops the e of *describe* and changes b to p|*description* 去掉 *describe* 的 e，b 变成 p
+      brief|one or two sentences;a five-minute meeting;a quick stop for lunch|brief means short; elderly means old|brief 是简短的；elderly 是年老的|elderly=elderly means old, and a meeting of five minutes is short, not old=elderly 是年老的，五分钟的会只是短，不是老;bilingual=bilingual means using two languages, not lasting a short time=bilingual 是用两种语言，不是时间短|keep it brief · a brief stop|i before e: *brief*|i 在 e 前：*brief*
     `,
   },
 });

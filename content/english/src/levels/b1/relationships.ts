@@ -475,12 +475,12 @@ const social = vocabularyTopic({
   id: "b1-words-social-life",
   title: t("Social Life", "社交生活"),
   summary: t(
-    "Gatherings and reunions; visitors; gossip; greeting people; accepting and refusing; attitudes, opportunities and situations; conversations and topics.",
-    "聚会和重聚；来访者；闲话；打招呼；接受和拒绝；态度、机会和情况；谈话和话题。",
+    "Gatherings, reunions and occasions; visitors; gossip; awkward moments; attitudes, opportunities and topics.",
+    "聚会、重聚和场合；访客；闲话；尴尬的时刻；态度、机会和话题。",
   ),
   intro: t(
-    "At a family **gathering** or a class **reunion**, you **greet** old friends, start a **conversation**, and maybe share a little **gossip**. These words help you talk about meeting and talking with people.",
-    "在家庭 **gathering**（聚会）或同学 **reunion**（重聚）上，你会 **greet**（问候）老朋友，开始一段 **conversation**（谈话），也许还聊点 **gossip**（八卦）。这些词帮你谈论与人见面和交谈。",
+    "At a family **gathering** or a class **reunion**, every **visitor** has a **topic** to talk about, someone shares a little **gossip**, and there is always one **awkward** moment. These words help you talk about meeting people on special **occasions**.",
+    "在家庭 **gathering**（聚会）或同学 **reunion**（重聚）上，每位 **visitor**（访客）都有 **topic**（话题）可聊，有人讲点 **gossip**（闲话），总会有个 **awkward**（尴尬的）时刻。这些词帮你谈论在特殊 **occasions**（场合）与人见面。",
   ),
   prerequisites: ["a2-words-people-together"],
   words: [
@@ -515,27 +515,6 @@ const social = vocabularyTopic({
       "opportunity attitude",
     ),
     word(
-      "greet greets greeted greeting",
-      "to say hello to someone or welcome them",
-      "问候；迎接",
-      'Our host {greeted} us at the door and said, "Welcome!"|refused ignored | In Japan, people often {greet} each other with a bow. | She {greets} every customer by name.|refuses ignores',
-      "refuse ignore",
-    ),
-    word(
-      "accept accepts accepted accepting",
-      "to say yes to something that is offered",
-      "接受",
-      "She {accepted} the job offer at once and started work on Monday.|refused greeted | Please {accept} this small gift. | Do you {accept} credit cards, or can I only pay in cash?",
-      "refuse greet",
-    ),
-    word(
-      "refuse refuses refused refusing",
-      "to say no to something; to say you will not do something",
-      "拒绝",
-      'He {refused} to answer my question and said, "No comment."|agreed offered | I couldn\'t {refuse} such a kind invitation, so I said yes.|accept offer | The child {refuses} to eat vegetables and pushes the plate away.|agrees offers',
-      "agree offer",
-    ),
-    word(
       "attitude attitudes",
       "the way you think and feel about something",
       "态度",
@@ -550,40 +529,40 @@ const social = vocabularyTopic({
       "opposite community",
     ),
     word(
-      "situation situations",
-      "what is happening at a particular time and place",
-      "情况；处境",
-      "The {situation} is getting worse every day.|visitor reunion | What would you do in my {situation}?|visitor gossip | We practiced English for real-life {situations}, like ordering food.|visitors reunions",
-      "station solution",
-    ),
-    word(
-      "conversation conversations",
-      "a talk between two or more people",
-      "谈话；对话",
-      "I had a long {conversation} with my grandmother.|attitude opportunity | Our {conversation} was hard to hear in the noisy restaurant.|attitude situation | Our English teacher wants us to practice everyday {conversations}.|attitudes opportunities",
-      "conservation invitation",
-    ),
-    word(
       "topic topics",
       "a subject that people talk or write about",
       "话题；主题",
       "The weather is a safe {topic} of conversation.|visitor attitude | Let's change the {topic} and talk about something else.|visitor reunion | We discussed many {topics} at the meeting.|visitors reunions",
       "tropic top",
     ),
+    word(
+      "occasion occasions",
+      "a special event or time",
+      "场合；特殊的时刻",
+      "A wedding is a happy {occasion} for the whole family. | I wear this suit only on special {occasions}.|gossips attitudes | We bought a big cake for the {occasion}.",
+      "gossip attitude",
+    ),
+    word(
+      "awkward",
+      "making you feel uncomfortable or embarrassed",
+      "尴尬的；别扭的",
+      "The silence was {awkward}: nobody knew what to say. | I felt {awkward} at the party because I didn't know anyone. | It's {awkward} to meet your teacher at the swimming pool.",
+      "elderly bilingual",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Accept* and *refuse* are opposites: you *accept* when you say yes to an offer, and *refuse* when you say no. Look for clues like *said yes* or *No comment*.",
-        "*accept* 和 *refuse* 意思相反：答应别人的提议是 *accept*，拒绝是 *refuse*。留意 *said yes* 或 *No comment* 这类线索。",
+        "*Awkward* and *attitude* are easy to tell apart by the gap: *awkward* describes a moment or a feeling, so it comes after *felt* or *was*, or before a noun like *silence*; *attitude* is a noun after *a* or *your*. Look at the word before the gap.",
+        "看空格就能分清 *awkward* 和 *attitude*：*awkward* 形容时刻或感受，跟在 *felt*、*was* 后面或放在 *silence* 这类名词前；*attitude* 是名词，跟在 *a* 或 *your* 后面。看空格前的词。",
       ),
       meaning: t(
-        "A *gathering* is any meeting of people for a social reason; a *reunion* is a meeting of people who have not seen each other for a long time. Check whether the meaning says the people were apart for long.",
-        "*gathering* 是任何社交聚会；*reunion* 是久别之人的重聚。看释义有没有说这些人分开了很久。",
+        "A *gathering* is any meeting of people for a social reason; a *reunion* is a meeting of people who have not seen each other for a long time; an *occasion* is a special event, such as a wedding. Check whether the meaning says the people were apart for long, or that the event is special.",
+        "*gathering* 是任何出于社交目的的聚会；*reunion* 是很久没见的人再相聚；*occasion* 是婚礼这类特殊场合。看释义是否说人们分开了很久，或者说这件事很特别。",
       ),
       spell: t(
-        "*Opportunity* has a double p and ends in -ity: o-p-p-o-r-t-u-n-i-t-y.",
-        "*opportunity* 双写 p，以 -ity 结尾：o-p-p-o-r-t-u-n-i-t-y。",
+        "*Opportunity* has a double p and ends in -ity: o-p-p-o-r-t-u-n-i-t-y. *Occasion* doubles the c but not the s.",
+        "*opportunity* 有两个 p，以 -ity 结尾：o-p-p-o-r-t-u-n-i-t-y。*occasion* 双写 c，不双写 s。",
       ),
     },
     notes: `
@@ -591,14 +570,11 @@ const social = vocabularyTopic({
       reunion|a class ten years later;people who hadn't met for years;Chinese New Year families|a reunion is meeting again after a long time; a situation is what is happening|reunion 是重聚；situation 是情况|attitude/attitudes=an attitude is the way you think and feel, not a meeting after a long time=attitude 是态度，不是重聚;situation=a situation is what is happening, not a meeting after a long time=situation 是情况，不是重聚;topic/topics=a topic is a subject to talk about, not a meeting after a long time=topic 是话题，不是重聚|a family reunion · a class reunion|*re-* + *union*: coming together again|*re-* 加 *union*：再次相聚
       visitor|thousands at a museum;guests from England;signing in at a desk|a visitor is a person who comes to see a place; a topic is a subject|visitor 是来访者；topic 是话题|topics/Topics=topics are subjects to talk about, not people who come to a place=topic 是话题，不是来访的人;attitudes/Attitudes=attitudes are ways of thinking, not people who come to a place=attitude 是态度，不是来访的人;situations=situations are what is happening, not people who come to see you=situation 是情况，不是来访的人|have visitors · visitors to the museum|from *visit* + *-or*|由 *visit* 加 *-or* 构成
       gossip|things you shouldn't believe;news shared over tea;neighbors' secrets told to everyone|gossip is talk about other people's private lives; an opportunity is a chance|gossip 是八卦；opportunity 是机会|opportunity=an opportunity is a chance to do something, not talk about people's private lives=opportunity 是机会，不是八卦;attitude=an attitude is how you think, not talk about other people=attitude 是态度，不是八卦;situation=a situation is what is happening, not talk shared about others=situation 是情况，不是八卦;greet=to greet is to say hello, not to tell secrets about people=greet 是打招呼，不是说别人闲话;complain=to complain is to say you're not happy, not to tell people's secrets=complain 是抱怨，不是传播别人的秘密|share gossip · gossip about|noun and verb|既是名词也是动词
-      greet|a host saying "Welcome!";a bow in Japan;every customer by name|to greet is to say hello; to ignore is to pay no attention|greet 是问候；ignore 是不理睬|refuse/refused/refuses=to refuse is to say no, not to say hello and welcome=refuse 是拒绝，不是问候欢迎;ignore/ignored/ignores=to ignore is to pay no attention, not to say hello=ignore 是不理睬，不是问候|greet someone · greet with a smile|noun *greeting*|名词 *greeting*
-      accept|a job offer and work on Monday;a small gift;credit cards or only cash|to accept is to say yes to an offer; to refuse is to say no|accept 是接受；refuse 是拒绝|refuse/refused=to refuse is to say no, not yes to an offer=refuse 是拒绝，不是接受;greet/greeted=to greet is to say hello, not to say yes to an offer=greet 是打招呼，不是接受|accept an offer · accept a gift|*accept* is not *except*, which means but not|*accept* 不是 *except*（除了）
-      refuse|"No comment";a kind invitation answered yes;vegetables pushed away|to refuse is to say no; to agree is to say yes|refuse 是拒绝；agree 是同意|agree/agreed/agrees=to agree is to say yes, not no=agree 是同意，不是拒绝;offer/offered/offers=to offer is to ask if someone wants something, not to say no=offer 是主动提出，不是拒绝;accept=to accept an invitation is to say yes, but here you couldn't say no=accept 是接受；这里说的是没法拒绝|refuse to · refuse an invitation|noun *refusal*|名词 *refusal*
       attitude|a positive one to life;feelings about work;different views on money|an attitude is how you think and feel; a gathering is a meeting|attitude 是态度；gathering 是聚会|gathering/gatherings=a gathering is a meeting of people, not how you think and feel=gathering 是聚会，不是态度;reunion/reunions=a reunion is meeting again, not how you think and feel=reunion 是重聚，不是态度;visitor=a visitor comes to see a place, not how you feel about work=visitor 是来访者，不是态度;altitude=altitude is height above the sea, not how you think and feel about something=altitude 是海拔高度，不是态度|a positive attitude · attitude to|*attitude* is not *altitude*, height|*attitude* 不是 *altitude*（高度）
       opportunity|learning Spanish abroad;a summer job to earn money;jobs in big cities|an opportunity is a chance; an attitude is how you think|opportunity 是机会；attitude 是态度|attitude/attitudes=an attitude is how you think and feel, not a chance to do something=attitude 是态度，不是机会;gossip/gossips=gossip is talk about other people, not a chance to do something=gossip 是八卦，不是机会|the opportunity to · job opportunities|double p|双写 p
-      situation|getting worse every day;in my place;ordering food in real life|a situation is what is happening; a visitor is a person who comes|situation 是情况；visitor 是来访者|visitor/visitors=a visitor is a person who comes to see you, not what is happening=visitor 是来访者，不是情况;reunion/reunions=a reunion is a meeting again, not what is happening=reunion 是重聚，不是情况;gossip=gossip is talk about people, not your position=gossip 是八卦，不是处境;solution=a solution is an answer to a problem, not what is happening=solution 是解决办法，不是处境|a difficult situation · in my situation|*situation* is not *station*|*situation* 不是 *station*
-      conversation|a long talk with a grandmother;a noisy restaurant;everyday English|a conversation is a talk between people; a situation is what is happening|conversation 是谈话；situation 是情况|attitude/attitudes=an attitude is how you think, not a talk between people=attitude 是态度，不是谈话;opportunity/opportunities=an opportunity is a chance, not a talk between people=opportunity 是机会，不是谈话;situation=a situation is what is happening, not a talk between people=situation 是情况，不是谈话|have a conversation · a long conversation|*conversation* is not *conservation*, protecting nature|*conversation* 不是 *conservation*（保护自然）
       topic|the weather in conversation;talking about something else;many at a meeting|a topic is a subject to talk about; a visitor is a person|topic 是话题；visitor 是来访者|visitor/visitors=a visitor is a person, not a subject to talk about=visitor 是来访者，不是话题;attitude=an attitude is how you think, not a subject to talk about=attitude 是态度，不是话题;reunion/reunions=a reunion is a meeting again, not a subject to talk about=reunion 是重聚，不是话题;tropic/tropics=the tropics are the hot parts of the world near the equator, not a subject to talk about=tropic 是热带，不是话题|change the topic · a safe topic|*topic* is not *tropic*|*topic* 不是 *tropic*
+      occasion|a wedding for the whole family;a suit worn only sometimes;a big cake|an occasion is a special event; gossip is talk about other people's lives|occasion 是场合；gossip 是闲话|gossip/gossips=gossip is talk about other people's private lives, not a special event you dress up for=gossip 是闲话，不是要盛装出席的活动;attitude/attitudes=an attitude is the way you think and feel about something, not an event with a cake=attitude 是态度，不是有蛋糕的活动|a special occasion · on this occasion|one s but double c: *occasion*|c 双写、s 只有一个：*occasion*
+      awkward|nobody knowing what to say;a party where you know nobody;a teacher at the pool|awkward means uncomfortable and embarrassing; elderly means old|awkward 是尴尬的；elderly 是年老的|elderly=elderly means old, and a silence or a meeting at the pool cannot be old=elderly 是年老的，沉默和偶遇谈不上老;bilingual=bilingual means speaking two languages, not feeling uncomfortable=bilingual 是会两种语言，不是感到别扭|feel awkward · an awkward silence|*awkward* has two w's: aw · kward|*awkward* 有两个 w：aw · kward
     `,
   },
 });
@@ -607,29 +583,15 @@ const lifeEvents = vocabularyTopic({
   id: "b1-words-life-events",
   title: t("Life Events", "人生大事"),
   summary: t(
-    "Birth and death; adults, teenagers and youth; the elderly and retirement; funerals; pregnant; twins and ancestors.",
-    "出生和死亡；成年人、青少年和青年时期；老年人和退休；葬礼；怀孕的；双胞胎和祖先。",
+    "Teenagers and the elderly; retirement and funerals; pregnant; twins and ancestors; male and female.",
+    "青少年和老年人；退休和葬礼；怀孕的；双胞胎和祖先；男性和女性。",
   ),
   intro: t(
-    "Life goes from **birth** through **youth** to being an **adult**, then **retirement**, and finally **death** and a **funeral**. These words help you talk about the stages of a life.",
-    "人生从 **birth**（出生）经过 **youth**（青年时期）成为 **adult**（成年人），然后 **retirement**（退休），最后是 **death**（死亡）和 **funeral**（葬礼）。这些词帮你谈论人生的各个阶段。",
+    "My grandmother is **elderly** now; after her **retirement** she wrote a book about our **ancestors**. Her daughter is **pregnant** with **twins**, one **male** and one **female**. These words help you talk about the stages and events of a life.",
+    "我奶奶现在已经 **elderly**（年老）了；**retirement**（退休）后她写了一本关于我们 **ancestors**（祖先）的书。她女儿 **pregnant**（怀孕）了，怀的是 **twins**（双胞胎），一 **male**（男）一 **female**（女）。这些词帮你谈论人生的各个阶段和大事。",
   ),
   prerequisites: ["a2-words-relatives"],
   words: [
-    word(
-      "birth births",
-      "the time when a baby is born",
-      "出生",
-      "What is your date of {birth}? | She gave {birth} to twins. | The {birth} of their first child was the happiest day of their lives.",
-      "death youth",
-    ),
-    word(
-      "adult adults",
-      "a person who is fully grown",
-      "成年人",
-      "Tickets cost ten dollars for {adults} and five for children and teenagers.|teenagers ancestors | At eighteen, young people become {adults} and can vote.|teenagers ancestors | The film is not for children: it's for {adults} only, people over 18.|teenagers ancestors",
-      "teenager ancestor",
-    ),
     word(
       "teenager teenagers",
       "a person between thirteen and nineteen years old",
@@ -637,22 +599,6 @@ const lifeEvents = vocabularyTopic({
       "Most {teenagers} in my class at high school have a phone.|adults ancestors | When I was a {teenager} of fifteen, I wanted to be a singer.|baby grandparent | This book is written for {teenagers} aged 13 to 19.|adults ancestors",
       "adult ancestor",
       "teenage youth",
-    ),
-    word(
-      "teenage",
-      "between thirteen and nineteen years old, or for people of that age",
-      "十几岁的；青少年的",
-      "They have two {teenage} sons, aged 14 and 16. | Many {teenage} girls at high school read her books. | Her {teenage} years, from 13 to 19, were difficult.",
-      "elderly adult",
-      "teenager youth",
-    ),
-    word(
-      "youth",
-      "the time when someone is young",
-      "青年时期；青春",
-      "In his {youth}, he was a great runner.|birth funeral | She spent her {youth} in the countryside and moved to the city at 20. | The town built a new {youth} club for teenagers.",
-      "birth retirement",
-      "teenager teenage",
     ),
     word(
       "elderly",
@@ -697,41 +643,45 @@ const lifeEvents = vocabularyTopic({
       "descendant grandchild",
     ),
     word(
-      "death deaths",
-      "the end of a life",
-      "死亡",
-      "The {death} of his dog made him very sad.|birth youth | Smoking causes many early {deaths}.|births youths | She was with her grandmother until her {death}.|birth youth",
-      "dead debt",
+      "male males",
+      "a man or a boy; of men, boys or boy animals",
+      "男性；雄性的",
+      "The {male} lion has thick hair around its head. | Most of the nurses here are women, but two are {male}. | In this bird, the {male} has bright feathers and the female is brown.",
+      "elderly twin",
+    ),
+    word(
+      "female females",
+      "a woman or a girl; of women, girls or girl animals",
+      "女性；雌性的",
+      "The {female} bird sits on the eggs. | Only one of the five doctors is {female}; the rest are men. | Our dog is {female}, so we call her Bella.",
+      "elderly twin",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Teenager* is a noun and *teenage* is an adjective: you are a *teenager*, but you have *teenage* sons. Look at whether a noun follows the gap.",
-        "*teenager* 是名词，*teenage* 是形容词：你是 *teenager*，但说 *teenage* sons。看空格后面是否跟着名词。",
+        "*Male* and *female* are opposites: look for clues like *he*, *her* or *the rest are men* to see which one fits the gap.",
+        "*male* 和 *female* 意思相反：找 *he*、*her* 或 *the rest are men* 这样的线索，看空格该填哪一个。",
       ),
       meaning: t(
-        "*Elderly* and *adult* both describe grown people, but *elderly* is a polite word for old, while an *adult* is anyone fully grown. Check whether the meaning says old or just grown up.",
-        "*elderly* 和 *adult* 都指长大的人，但 *elderly* 是“年长”的礼貌说法，*adult* 是任何成年人。看释义说的是年老还是仅仅成年。",
+        "*Elderly* and *teenager* both name an age, but *elderly* is a polite word for old, and a *teenager* is between 13 and 19. Check whether the meaning says old or young.",
+        "*elderly* 和 *teenager* 都说年龄，但 *elderly* 是“年老的”的礼貌说法，*teenager* 是 13 到 19 岁的人。看释义说的是老还是年轻。",
       ),
       spell: t(
-        "*Retirement* keeps the e of *retire* before -ment: r-e-t-i-r-e-m-e-n-t.",
-        "*retirement* 在 -ment 前保留 *retire* 的 e：r-e-t-i-r-e-m-e-n-t。",
+        "*Retirement* keeps the e of *retire* before -ment: r-e-t-i-r-e-m-e-n-t. *Female* is *fe* + *male*.",
+        "*retirement* 在 -ment 前保留 *retire* 的 e：r-e-t-i-r-e-m-e-n-t。*female* 是 *fe* 加 *male*。",
       ),
     },
     notes: `
-      birth|a date on a form;twins;the happiest day for new parents|birth is when a baby is born; death is the end of a life|birth 是出生；death 是死亡|death=death is the end of a life, not when a baby is born=death 是生命的结束，不是出生;youth=youth is the time when you are young, not the moment a baby is born=youth 是青年时期，不是出生那一刻;funeral=a funeral is a ceremony after someone dies, not when a baby is born=funeral 是葬礼，不是出生;retirement=retirement is when you stop working, not when a baby is born=retirement 是退休，不是出生|date of birth · give birth to|*birth* is not *birthday*, the same day every year|*birth* 不是 *birthday*（每年的生日）
-      adult|tickets for grown-ups, not children or teenagers;voting at eighteen;a film for over 18|an adult is a fully grown person; a teenager is 13 to 19|adult 是成年人；teenager 是青少年|teenager/teenagers=a teenager is 13 to 19, not fully grown and over 18=teenager 是十三到十九岁，不是十八岁以上的成年人;ancestor/ancestors=an ancestor lived long ago in your family, not a grown-up today=ancestor 是很久以前的祖先，不是现在的成年人|adults only · become an adult|stress on *a* or *dult*: both are used|重音在 *a* 或 *dult* 都可以
       teenager|phone owners at high school;fifteen and wanting to be a singer;readers aged 13 to 19|a teenager is 13 to 19; an adult is fully grown|teenager 是青少年；adult 是成年人|adult/adults=an adult is fully grown, not aged 13 to 19 at high school=adult 是成年人，不是十三到十九岁的中学生;ancestor/ancestors=an ancestor lived long ago, not a young person today=ancestor 是祖先，不是现在的年轻人;baby=a baby is very young, not fifteen=baby 是婴儿，不是十五岁;grandparent=a grandparent is old, not fifteen=grandparent 是祖父母，不是十五岁|a teenager · teenagers today|from *-teen*: thirteen to nineteen|来自 *-teen*：thirteen 到 nineteen
-      teenage|sons aged 14 and 16;girls at high school;the years from 13 to 19|teenage describes people aged 13 to 19; elderly describes old people|teenage 是十几岁的；elderly 是年长的|elderly=elderly means old, not aged 13 to 19=elderly 是年长的，不是十几岁;adult=adult means fully grown, not aged 13 to 19=adult 是成年的，不是十几岁|teenage years · a teenage boy|adjective; the person is a *teenager*|形容词；人叫 *teenager*
-      youth|a great runner when young;the countryside until 20;a club for teenagers|youth is the time when you are young; retirement is when you stop working|youth 是青年时期；retirement 是退休|birth=birth is when a baby is born, not the years when you are young=birth 是出生，不是年轻的那些年;funeral=a funeral is after someone dies, not the time when you are young=funeral 是葬礼，不是青年时期;retirement=retirement is when you are old and stop working, not when you are young=retirement 是年老退休，不是年轻时|in his youth · a youth club|*youth* is not *truth*|*youth* 不是 *truth*
       elderly|a neighbor of 90;bus seats for over 70;living alone after a partner dies|elderly is a polite word for old; teenage means 13 to 19|elderly 是年长的；teenage 是十几岁的|teenage=teenage means aged 13 to 19, not old=teenage 是十几岁，不是年长;pregnant=pregnant means having a baby inside, not old=pregnant 是怀孕，不是年长;orderly=orderly means neat and well arranged, not old=orderly 是整齐有序，不是年老|elderly people · an elderly neighbor|*elderly* looks like an adverb but is an adjective|*elderly* 像副词，其实是形容词
       retirement|stopping work at 65;next year;travel after stopping work|retirement is when you stop working; youth is when you are young|retirement 是退休；youth 是青年时期|birth=birth is when a baby is born, not when you stop working=birth 是出生，不是退休;youth=youth is when you are young, not when you stop working=youth 是青年时期，不是退休|enjoy retirement · after retirement|verb *retire*|动词 *retire*
       funeral|hundreds of people after she died;Friday, for a man who died;black clothes|a funeral is a ceremony after someone dies; a birth is when a baby is born|funeral 是葬礼；birth 是出生|birth/births=a birth is when a baby is born, not a ceremony after someone dies=birth 是出生，不是去世后的仪式;retirement=retirement is when you stop working, not a ceremony after someone dies=retirement 是退休，不是葬礼;youth/youths=youth is the time when you are young, not a ceremony after death=youth 是青年时期，不是葬礼;general=a general is a top army officer, not a ceremony for someone who has died=general 是将军，不是葬礼|go to a funeral · the funeral will be held|*funeral* is not *festival*|*funeral* 不是 *festival*
       pregnant|a baby due in May;a second child;eight months|pregnant means having a baby inside; elderly means old|pregnant 是怀孕的；elderly 是年长的|elderly=elderly means old, not having a baby inside=elderly 是年长的，不是怀孕;teenage=teenage means aged 13 to 19, not having a baby inside=teenage 是十几岁，不是怀孕;present=present means here now, or a gift, not expecting a baby=present 是在场或礼物，不是怀孕|pregnant with · six months pregnant|noun *pregnancy*|名词 *pregnancy*
       twin|a brother born the same day who looks the same;ten minutes apart;two children you can't tell apart|a twin is one of two children born together; an adult is a grown person|twin 是双胞胎之一；adult 是成年人|elderly=elderly means old, not born at the same time as a brother=elderly 是年长的，不是同一天出生;adult/adults=an adult is a grown person, not one of two children born together=adult 是成年人，不是双胞胎;ancestors=ancestors lived long ago, not two children born together=ancestor 是祖先，不是双胞胎|a twin brother · identical twins|*twin* is not *pair*: a pair is two of anything|*twin* 不是 *pair*：pair 是任何东西的一对
       ancestor|from south China hundreds of years ago;remembered at a festival;a poet 500 years ago|an ancestor lived long ago in your family; a twin is born with you|ancestor 是祖先；twin 是双胞胎之一|twins=twins are two children born together, not family who lived long ago=twin 是双胞胎，不是很久以前的祖先;teenagers=teenagers are young people today, not family who lived long ago=teenager 是现在的青少年，不是祖先;descendant=a descendant comes after you in a family, not before you=descendant 是后代，不是祖先|our ancestors · remember ancestors|the opposite is *descendant*|反义词是 *descendant*
-      death|a dog that made him sad;early ones from smoking;with a grandmother until the end|death is the end of a life; birth is the start|death 是死亡；birth 是出生|birth/births=birth is the start of a life, not the end=birth 是生命的开始，不是结束;youth/youths=youth is the time when you are young, not the end of a life=youth 是青年时期，不是生命的结束|the death of · early deaths|adjective *dead*, verb *die*|形容词 *dead*，动词 *die*
+      male|a lion's thick hair;nurses who are not women;bright feathers|male means a man or a boy animal; female means a woman or a girl animal|male 是男性、雄性；female 是女性、雌性|elderly=elderly means old, but lions of any age can be old, and the hair is what males have=elderly 是年老的，可长着浓鬃毛的是雄狮;twin=a twin is one of two children born together, and it does not tell men from women=twin 是双胞胎之一，不分男女|a male lion · male and female|*male* sounds like *mail*, but it is spelled a-e|*male* 和 *mail* 同音，拼写是 a-e
+      female|a bird on the eggs;one doctor who is not a man;a dog called her|female means a woman or a girl animal; male means a man or a boy animal|female 是女性、雌性；male 是男性、雄性|elderly=elderly means old, and the rest being men shows the gap is about women=elderly 是年老的，可“其余都是男的”说明空格说的是女的;twin=a twin is one of two children born together, not a girl animal called her=twin 是双胞胎之一，不是被称作 her 的雌性|a female bird · female doctors|*female* is *fe* + *male*|*female* 是 *fe* 加 *male*
     `,
   },
 });

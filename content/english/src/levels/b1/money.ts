@@ -248,23 +248,15 @@ const value = vocabularyTopic({
   id: "b1-words-value",
   title: t("Value", "价值"),
   summary: t(
-    "Value, valuable and worth; luxuries; necessary and essential; affordable and reasonable; worthless and priceless; fortune and wealth.",
-    "价值、贵重的和值得；奢侈品；必要的和必不可少的；买得起的和合理的；毫无价值的和无价的；财富。",
+    "Valuable, precious and priceless; luxuries; essential, affordable and reasonable; worthless; fortunes.",
+    "贵重的、珍贵的和无价的；奢侈品；必不可少的、买得起的和合理的；毫无价值的；财富。",
   ),
   intro: t(
-    "Some things are **valuable** or even **priceless**, some are **worthless**, and some are a **luxury** you don't really need. These words help you talk about what things are worth.",
-    "有些东西 **valuable**（贵重的），甚至 **priceless**（无价的），有些 **worthless**（毫无价值的），还有些是你并不真正需要的 **luxury**（奢侈品）。这些词帮你谈论东西值多少。",
+    "Some things are **valuable**, **precious** or even **priceless**, some are **worthless**, and some are a **luxury** you don't really need. These words help you talk about what things are worth, from **affordable** to a **fortune**.",
+    "有些东西 **valuable**（贵重的）、**precious**（珍贵的），甚至 **priceless**（无价的），有些 **worthless**（毫无价值的），还有些是你并不真正需要的 **luxury**（奢侈品）。这些词帮你谈论东西值多少，从 **affordable**（买得起的）到 **fortune**（一大笔钱）。",
   ),
   prerequisites: ["b1-words-personal-finance"],
   words: [
-    word(
-      "value values",
-      "how much something is worth; the beliefs that are important to you",
-      "价值；价值观",
-      "The {value} of the house, the price you could sell it for, has doubled. | This meal is good {value} for money. | Honesty is one of our family {values}.|luxuries fortunes",
-      "luxury wealth",
-      "worth",
-    ),
     word(
       "valuable",
       "worth a lot of money, or very useful",
@@ -274,27 +266,11 @@ const value = vocabularyTopic({
       "priceless",
     ),
     word(
-      "worth",
-      "having a certain value; good enough to do",
-      "值……钱；值得",
-      "This tiny old coin is {worth} a lot of money to collectors. | The museum is {worth} a visit: you won't regret going. | Is the better phone {worth} the extra money you pay for it?",
-      "like near",
-      "value",
-    ),
-    word(
       "luxury luxuries",
       "something expensive that you enjoy but do not need",
       "奢侈品；奢华",
       "They stayed in a {luxury} hotel with gold taps and a private pool. | A car is a {luxury} for many families: nice to have, but they can live without it. | We can't afford {luxuries} like holidays abroad.|fortunes values",
       "fortune value",
-    ),
-    word(
-      "necessary",
-      "needed in order to do something",
-      "必要的；必需的",
-      "Do we have to book? Is it {necessary}, or can we just turn up? | Take only what is {necessary}: what you really need for the trip. | Don't buy things that aren't {necessary}: only buy what you need.",
-      "valuable worthless",
-      "essential",
     ),
     word(
       "essential",
@@ -345,53 +321,52 @@ const value = vocabularyTopic({
       "wealth",
     ),
     word(
-      "wealth",
-      "a large amount of money or valuable things",
-      "财富",
-      "The family's {wealth} came from oil. | Health is more important than {wealth}: being rich isn't everything. | The {wealth} of the country is not shared equally.",
-      "poverty value",
-      "fortune",
+      "precious",
+      "rare and worth a lot of money; very important to you",
+      "珍贵的；宝贵的",
+      "Gold and diamonds are {precious} because they are rare. | These old photos are {precious} to me. | Don't waste water: it is {precious}.",
+      "worthless affordable",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Worth* comes right before an amount or an -ing word: *worth* a lot, *worth* visiting. *Valuable* does not take an amount after it. Look at the words after the gap.",
-        "*worth* 后面直接跟金额或 -ing 形式：*worth* a lot、*worth* visiting。*valuable* 后面不接金额。看空格后面的词。",
+        "*Essential* and *luxury* are near opposites: something *essential* is something you must have, and a *luxury* is something nice you can live without. Look for clues like *can't live without* or *don't really need*.",
+        "*essential* 和 *luxury* 意思近乎相反：*essential* 是你非有不可的，*luxury* 是有了好、没有也能过的东西。找 *can't live without* 或 *don't really need* 这样的线索。",
       ),
       meaning: t(
         "*Priceless* and *worthless* look alike but are opposites: *priceless* means worth so much that no money could buy it, *worthless* means worth nothing at all. Check whether the meaning says very much or nothing.",
-        "*priceless* 和 *worthless* 样子相似，意思却相反：*priceless* 是贵重到多少钱都买不到，*worthless* 是一文不值。看释义说的是极多还是全无。",
+        "*priceless* 和 *worthless* 长得像，意思却相反：*priceless* 是贵重到花钱都买不到，*worthless* 是一文不值。看释义说的是很值钱还是不值钱。",
       ),
-      spell: t("*Necessary* has one c and a double s: n-e-c-e-s-s-a-r-y.", "*necessary* 有一个 c、两个 s：n-e-c-e-s-s-a-r-y。"),
+      spell: t(
+        "*Precious* has ci said like sh, and *essential* ends in -tial: e-s-s-e-n-t-i-a-l.",
+        "*precious* 的 ci 读作 sh；*essential* 以 -tial 结尾：e-s-s-e-n-t-i-a-l。",
+      ),
     },
     notes: `
-      value|the price a house could be sold for;good for money in a meal;honesty in a family|value is how much something is worth; wealth is all the money someone has|value 是价值；wealth 是财富|luxury/luxuries=a luxury is an expensive thing you don't need, not how much something is worth or a belief=luxury 是不必要的昂贵东西，不是价值或价值观;wealth=wealth is all the money a person has, not how much one thing is worth=wealth 是一个人拥有的全部钱财，不是一件东西值多少;fortunes=fortunes are large amounts of money, not beliefs=fortune 是一大笔钱，不是价值观|good value · family values|plural *values* means beliefs|复数 *values* 指价值观
       valuable|things for the hotel safe;advice you thank someone for;a ring to keep somewhere safe|valuable means worth a lot; worthless means worth nothing|valuable 是贵重的；worthless 是毫无价值的|worthless=worthless means worth nothing, not something to keep safe or thank someone for=worthless 是毫无价值，不值得保管或感谢;faulty=faulty means broken, not worth a lot=faulty 是有故障的，不是贵重的|valuable things · valuable advice|*valuable* drops the e of *value*|*valuable* 去掉了 *value* 的 e
-      worth|a tiny coin collectors pay a lot for;a museum you won't regret;a better phone and the extra money|worth tells the value or that something is good enough; like means similar to|worth 是值得；like 是像|like=like means similar to, not having a value or being good enough to do=like 是像，不是值多少或值得;near=near means close to a place, not having a value=near 是在附近，不是值多少|worth a lot · worth visiting|*worth* is followed by an amount or an -ing word|*worth* 后接金额或 -ing 形式
       luxury|a hotel with gold taps;a car families can live without;holidays abroad we can't afford|a luxury is expensive and not needed; a fortune is a lot of money|luxury 是奢侈品；fortune 是一大笔钱|fortune/fortunes=a fortune is a large amount of money, not an expensive thing you enjoy but don't need=fortune 是一大笔钱，不是享受而非必需的昂贵东西;value/values=value is how much something is worth, not an expensive thing you don't need=value 是价值，不是不必要的昂贵东西|a luxury hotel · a luxury for many|adjective *luxurious*|形容词 *luxurious*
-      necessary|booking or just turning up;what you really need for a trip;only buying what you need|necessary means needed; valuable means worth a lot|necessary 是必要的；valuable 是贵重的|valuable=valuable means worth a lot, not needed=valuable 是贵重的，不是必需的;worthless=worthless means worth nothing, not needed=worthless 是毫无价值，不是必需的|is it necessary · if necessary|opposite *unnecessary*|反义词 *unnecessary*
       essential|water for all living things;warm clothes in winter;keeping a password secret|essential means completely necessary; affordable means cheap enough|essential 是必不可少的；affordable 是买得起的|worthless=worthless means worth nothing, not completely necessary=worthless 是毫无价值，不是必不可少;affordable=affordable means cheap enough to buy, not completely necessary=affordable 是买得起，不是必不可少|essential for life · it's essential to|stronger than *necessary*|比 *necessary* 语气更强
       affordable|housing workers can pay for;good clothes at low prices;cheap phones for everyone|affordable means cheap enough to buy; priceless means too valuable to buy|affordable 是买得起的；priceless 是无价的|worthless=worthless means worth nothing, not cheap enough for people to buy=worthless 是毫无价值，不是价格人人买得起;priceless=priceless means so valuable no money could buy it, not cheap enough=priceless 是无价之宝，不是便宜得买得起|affordable housing · affordable prices|from *afford*|来自 *afford*
       reasonable|fair prices for good food;an idea fair to everyone;not finishing all that work today|reasonable means fair and sensible; worthless means worth nothing|reasonable 是合理的；worthless 是毫无价值的|priceless/Priceless=priceless means so valuable no money could buy it, not fair and sensible=priceless 是无价的，不是合理的;worthless/Worthless=worthless means worth nothing, not fair and sensible=worthless 是毫无价值，不是合理的|reasonable prices · be reasonable|from *reason*|来自 *reason*
       worthless|a painting that was a copy;old money after new coins;a toy without batteries|worthless means worth nothing; essential means completely necessary|worthless 是毫无价值的；essential 是必不可少的|essential=essential means completely necessary, not worth nothing=essential 是必不可少，不是毫无价值;necessary=necessary means needed, not worth nothing=necessary 是必要的，不是毫无价值|become worthless · worthless money|*-less* means without: without worth|*-less* 意思是没有：没有价值
       priceless|vases no money could buy;a friendship;photos you would never sell|priceless means too valuable to buy; affordable means cheap enough|priceless 是无价的；affordable 是买得起的|affordable=affordable means cheap enough to buy, not too valuable to buy=affordable 是买得起，不是无价;reasonable=reasonable means fair and not too expensive, not too valuable to buy=reasonable 是价格合理，不是无价|a priceless collection · priceless to me|*priceless* does not mean free: it means worth very much|*priceless* 不是免费，而是极其贵重
       fortune|money made selling phones;the cost of a dress;meeting a great teacher by luck|a fortune is a lot of money or luck; a luxury is something expensive you don't need|fortune 是一大笔钱、运气；luxury 是奢侈品|luxury=a luxury is something expensive you don't need, not a large amount of money or luck=luxury 是不必要的昂贵东西，不是一大笔钱或运气;value=value is how much something is worth, not a large amount of money or luck=value 是价值，不是一大笔钱或运气|make a fortune · cost a fortune|adjective *fortunate*: lucky|形容词 *fortunate*：幸运的
-      wealth|a family's money from oil;not as important as health;a country's money not shared equally|wealth is a lot of money; poverty is having very little|wealth 是财富；poverty 是贫穷|poverty=poverty is having very little money, not a large amount of it=poverty 是贫穷，不是很多钱;value=value is how much one thing is worth, not all the money someone has=value 是一件东西的价值，不是一个人所有的钱|great wealth · the wealth of a country|adjective *wealthy*: rich|形容词 *wealthy*：富有的
+      precious|rare gold and diamonds;old photos;water not to waste|precious means worth a lot or very important; worthless means worth nothing|precious 是珍贵的；worthless 是毫无价值的|worthless=worthless means worth nothing, the opposite of rare gold=worthless 是毫无价值的，和稀有的黄金相反;affordable=affordable means cheap enough to buy, not very important to you=affordable 是买得起的，不是对你很重要|precious stones · precious to me|*precious* has ci said like sh: PRESH · us|*precious* 的 ci 读作 sh：PRESH · us
     `,
   },
 });
 
 const giving = vocabularyTopic({
   id: "b1-words-money-verbs",
-  title: t("Giving and Sharing", "给予和分享"),
+  title: t("Owing, Betting and Rewards", "欠债、打赌和奖励"),
   summary: t(
-    "Owing, donating, betting and gambling; counting, dividing and splitting; rewards; spare; charities; supply and demand.",
-    "欠钱、捐赠、打赌和赌博；数钱、分和平分；奖励；多余的；慈善机构；供应和需求。",
+    "Owing, betting and gambling; splitting; rewards and bonuses; purses; supply and demand.",
+    "欠债、打赌和赌博；分摊；奖赏和奖金；钱包；供应和需求。",
   ),
   intro: t(
-    "You can **owe** money, **donate** it to a **charity**, **bet** it on a game, or **split** a bill with friends. These words help you talk about what people do with money.",
-    "你可能 **owe**（欠）别人钱，把钱 **donate**（捐赠）给 **charity**（慈善机构），拿钱 **bet**（打赌）比赛结果，或者和朋友 **split**（分摊）账单。这些词帮你谈论人们怎样处理钱。",
+    "You can **owe** money, **bet** it on a game, or **split** a bill with friends; if you work hard, you may get a **reward** or a **bonus**, but keep your **purse** safe. These words help you talk about what people do with money and effort.",
+    "你可能 **owe**（欠）钱，把钱 **bet**（押）在比赛上，或和朋友 **split**（分摊）账单；如果努力工作，可能会得到 **reward**（奖赏）或 **bonus**（奖金），但要看好你的 **purse**（钱包）。这些词帮你谈论人们怎样用钱和精力。",
   ),
   prerequisites: ["a2-words-money"],
   words: [
@@ -401,13 +376,6 @@ const giving = vocabularyTopic({
       "欠（钱）",
       "I {owe} my brother fifty dollars, and I must pay him back by Friday. | You paid for my ticket, so how much do I {owe} you? | She borrowed for her house and still {owes} the bank a lot of money.|lends bets",
       "lend bet",
-    ),
-    word(
-      "donate donates donated donating",
-      "to give money or things to help people",
-      "捐赠；捐献",
-      "We {donated} our old clothes to charity and didn't want them back.|owed lent | He {donates} blood every six months to help people in hospital.|owes lends | Would you like to {donate} to the children's hospital? Every gift helps.",
-      "owe lend",
     ),
     word(
       "bet bets betting",
@@ -426,21 +394,6 @@ const giving = vocabularyTopic({
       "bet",
     ),
     word(
-      "count counts counted counting",
-      "to find the total number of things; to say numbers in order",
-      "数；计算",
-      "The shop assistant {counted} the money twice to find the total: 85 dollars.|divided spent | Can your little sister {count} the apples and tell us how many there are? | I'm {counting} the days until the holidays.|dividing supplying",
-      "divide spend",
-    ),
-    word(
-      "divide divides divided dividing",
-      "to separate something into parts or groups",
-      "分；分开",
-      "The teacher {divided} the class, so half went to the library and half stayed.|counted joined | We {divided} the money equally, so each of us got ten dollars.|counted joined | Ten {divided} by two is five.|multiplied counted",
-      "count join",
-      "split",
-    ),
-    word(
       "split splits splitting",
       "to divide something between people; to break into two parts",
       "分摊；裂开",
@@ -456,20 +409,6 @@ const giving = vocabularyTopic({
       "record award",
     ),
     word(
-      "spare sparer sparest",
-      "extra, kept in case it is needed; free, not being used",
-      "备用的；空闲的",
-      "Do you have a {spare} pen I could use? I forgot mine. | We keep a {spare} key under the plant pot, in case we lose ours. | What do you do in your {spare} time, when you aren't working?",
-      "faulty valuable",
-    ),
-    word(
-      "charity charities",
-      "an organization that collects money to help people in need",
-      "慈善机构；慈善",
-      "She works for a {charity} that helps homeless people.|reward supply | We raised 500 dollars for {charity}.|reward supply | Many {charities} need volunteers.|rewards supplies",
-      "chart clarity",
-    ),
-    word(
       "supply supplies supplied supplying",
       "to give people what they need; an amount of something that is available",
       "供应；提供",
@@ -483,16 +422,30 @@ const giving = vocabularyTopic({
       "There is a big {demand} for electric cars: everyone wants one. | The workers' {demands} for better pay were refused by the boss.|supplies rewards | Prices rise when {demand} is high and supply is low.|reward charity",
       "supply reward",
     ),
+    word(
+      "bonus bonuses",
+      "extra money added to your pay; something extra and good",
+      "奖金；额外的好处",
+      "Workers got a {bonus} at the end of the year because the company did well. | Free breakfast is a nice {bonus} at this hotel. | She got a {bonus} for selling the most cars.",
+      "demand bet",
+    ),
+    word(
+      "purse purses",
+      "a small bag for money; a woman's handbag",
+      "钱包；手提包",
+      "She took a coin out of her {purse} to pay for the bus. | I lost my {purse} with all my money and cards in it. | My grandmother keeps her keys and glasses in a big leather {purse}.",
+      "bet reward",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
         "*Supply* and *demand* go together: to *supply* is to give people what they need, and *demand* is how much people want something. Ask whether the sentence is about giving or about wanting.",
-        "*supply* 和 *demand* 常一起出现：*supply* 是给人们提供所需，*demand* 是人们想要的程度。想一想句子讲的是提供还是想要。",
+        "*supply* 和 *demand* 常一起出现：*supply* 是提供人们需要的东西，*demand* 是人们有多想要。看句子说的是给还是要。",
       ),
       meaning: t(
-        "*Owe* and *donate* both have money going to someone, but money you *owe* must be paid back, and money you *donate* is a free gift to help. Check whether the meaning talks about paying back.",
-        "*owe* 和 *donate* 都是钱给到别人，但 *owe* 的钱必须还，*donate* 的钱是帮助别人的无偿赠予。看释义有没有说要还钱。",
+        "*Reward* and *bonus* are both something good you get, but a *bonus* is extra money added to your pay, and a *reward* is anything given to thank you for something good. Check whether the meaning talks about your pay.",
+        "*reward* 和 *bonus* 都是你得到的好东西，但 *bonus* 是工资之外的额外钱，*reward* 是为了答谢你做了好事而给你的任何东西。看释义是否提到工资。",
       ),
       spell: t(
         "*Split* and *bet* stay the same in the past: *split*, *bet*; before -ing they double the t: *splitting*, *betting*.",
@@ -501,17 +454,14 @@ const giving = vocabularyTopic({
     },
     notes: `
       owe|fifty dollars to pay back by Friday;a ticket someone paid for;a bank loan for a house|to owe is to have to pay back; to lend is to give money that will come back|owe 是欠；lend 是借出|lend/lends=to lend is to give money that will come back to you, not to have to pay it back=lend 是借钱给别人，不是自己要还钱;bet/bets=to bet is to risk money on a game, not to have to pay back money you borrowed=bet 是拿钱打赌，不是要还借来的钱|owe money · owe someone|*owe* sounds like *oh*|*owe* 读音像 *oh*
-      donate|clothes given away for good;blood every six months;a gift to a children's hospital|to donate is to give to help; to owe is to have to pay back|donate 是捐赠；owe 是欠|owe/owed/owes=to owe is to have to pay back, not to give freely to help=owe 是欠钱要还，不是无偿捐赠;lend/lent/lends=to lend is to give something you will get back, not a free gift=lend 是借出要收回，不是无偿赠送|donate to charity · donate blood|noun *donation*|名词 *donation*
       bet|20 dollars lost on a team;being sure someone will guess wrong;money on who will win a match|to bet is to risk money on what will happen; to spend is to pay for things|bet 是打赌；spend 是花钱|spend/spent/Spending=to spend is to pay for things, not to risk money on who will win=spend 是买东西花钱，不是赌输赢;save/saved/Saving=to save is to keep money, not to risk it on a game=save 是存钱，不是拿钱冒险;doubt=to doubt is to think something isn't true, not to be sure of it=doubt 是怀疑，不是确信;forget=to forget is not to remember, not to be sure of something=forget 是忘记，不是确信|bet on a team · I bet|past *bet*, not *betted*|过去式是 *bet*，不是 *betted*
       gamble|all money lost on cards;casinos every weekend;not risking her money|to gamble is to risk money on games of chance; to earn is to get money for work|gamble 是赌博；earn 是挣钱|earn/earning/earns=to earn is to get money for work, not to risk it on games of chance=earn 是工作挣钱，不是拿钱碰运气;save/saving/saves=to save is to keep money safe, not to risk it=save 是存钱，不是拿钱冒险|gamble at a casino · lose money gambling|*gamble* sounds like *gambol*, a dance of lambs|*gamble* 和 *gambol*（小羊蹦跳）读音相同
-      count|finding a total of 85 dollars;how many apples there are;days until the holidays|to count is to find the total number; to divide is to separate into parts|count 是数；divide 是分开|divide/divided/dividing=to divide is to separate into parts, not to find the total=divide 是分成几份，不是算总数;spend/spent=to spend is to pay money, not to find the total=spend 是花钱，不是数钱;supplying=to supply is to give people things, not to count days=supply 是供应，不是数日子|count money · count to ten|*count* on someone means trust them|*count on* 是依靠
-      divide|half to the library and half staying;ten dollars each;ten by two is five|to divide is to separate into parts; to join is to put together|divide 是分；join 是合|count/counted=to count is to find a total, not to separate into parts=count 是数数，不是分开;join/joined=to join is to put things together, not to separate them=join 是合在一起，不是分开;multiplied=ten multiplied by two is twenty, not five=十乘以二是二十，不是五|divide into groups · divided by|*divide* has i, then i: d-i-v-i-d-e|*divide* 有两个 i
       split|half the bill each;wood hit with an axe;the same taxi cost for each|to split is to share or break in two; to join is to put together|split 是分摊、裂开；join 是连接|count/counted/counting=to count is to find a total, not to share or break in two=count 是数数，不是分摊或裂开;join/joined/joining=to join is to put things together, not to break or share them=join 是合在一起，不是分开|split the bill · split in two|past *split*; *splitting* doubles the t|过去式 *split*；*splitting* 双写 t
-      spare|a pen to borrow;a key in case we lose ours;time when not working|spare means extra or free; faulty means broken|spare 是备用的、空闲的；faulty 是有故障的|faulty=faulty means broken, not extra or free=faulty 是坏的，不是备用或空闲的;valuable=valuable means worth a lot, not extra or free=valuable 是贵重的，不是备用或空闲的|a spare key · spare time|a *spare* room is a room for guests|*spare room* 是客房
-      charity|help for homeless people;500 dollars raised;groups that need volunteers|a charity helps people in need; a reward is for doing something good|charity 是慈善机构；reward 是奖励|reward/rewards=a reward is something you get for doing something good, not an organization that helps people=reward 是做好事得到的奖励，不是慈善组织;supply/supplies=a supply is an amount of something available, not an organization that helps people=supply 是供应量，不是慈善组织;chart=a chart is a drawing that shows numbers, not an organization that helps people=chart 是图表，不是慈善机构;clarity=clarity means being clear and easy to understand, not an organization=clarity 是清晰，不是一个机构|give to charity · a charity shop|plural *charities*|复数 *charities*
       supply|milk to shops for payment;water that never runs out;books students didn't buy|to supply is to give what is needed; to demand is to ask strongly|supply 是供应；demand 是要求|donate/donates=to donate is to give for free, not to sell to shops for payment=donate 是无偿捐赠，不是卖给商店收钱;owe/owes/owed=to owe is to have to pay back, not to give people what they need=owe 是欠钱，不是供应;demand/demanded=demand is what people want or ask for strongly, not what is given=demand 是人们想要的，不是提供的;reward=a reward is for doing something good, not an amount of water=reward 是奖励，不是水的供应|a supply of water · supply food|past *supplied*: y becomes i|过去式 *supplied*：y 变 i
       demand|everyone wanting electric cars;better pay asked for strongly;high and with low supply|demand is what people want; supply is what is available|demand 是需求；supply 是供应|supply/supplies=supply is what is available, not what people want=supply 是供应，不是需求;reward/rewards=a reward is something given for doing good, not a strong request or need=reward 是奖励，不是要求或需求;charity=a charity helps people in need, not how much people want something=charity 是慈善机构，不是需求|in demand · demand for|*demand* is a verb too: they demanded more pay|*demand* 也是动词：they demanded more pay
       reward|police money for information;a bike for passing;what hard work brings later|a reward is given for doing something good; a charity helps people in need|reward 是奖励；charity 是慈善|charity/charities=a charity is an organization that helps people, not something you get for doing good=charity 是慈善机构，不是奖励;supply/supplies=a supply is what is available, not something you get for doing good=supply 是供应，不是奖励;demand=a demand is a strong request, not something you get for doing good=demand 是要求，不是奖励;award=an award is a prize chosen by judges for the best work, while a reward comes back to you for doing something helpful=award 是评选出来的奖项；reward 是做好事得到的回报|offer a reward · as a reward|*reward* is not *award*, a prize at a ceremony|*reward* 不是 *award*（颁奖典礼上的奖）
+      bonus|the end of a good year;free breakfast at a hotel;selling the most cars|a bonus is extra money or something extra and good; a bet is money you risk on a game|bonus 是奖金；bet 是赌注|demand=a demand is a strong ask or how much people want something, not extra pay=demand 是要求或需求，不是额外的钱;bet=a bet is money risked on what will happen, not a reward for good work=bet 是赌注，不是干得好的奖赏|a year-end bonus · a nice bonus|*bonus* becomes *bonuses* in the plural|*bonus* 的复数是 *bonuses*
+      purse|a coin for the bus;money and cards lost;keys and glasses|a purse is a small bag for money; a reward is something given to thank you|purse 是钱包；reward 是奖赏|bet=a bet is money risked on a game, not a bag you carry=bet 是赌注，不是随身带的包;reward=a reward is something given to thank you, not a bag you can lose=reward 是奖赏，不是会弄丢的包|a leather purse · lose your purse|*purse* ends in -se, like *nurse*|*purse* 以 -se 结尾，和 *nurse* 一样
     `,
   },
 });

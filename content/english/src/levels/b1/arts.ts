@@ -144,29 +144,15 @@ const film = vocabularyTopic({
   id: "b1-words-film-and-theater",
   title: t("Film and Theater", "电影和戏剧"),
   summary: t(
-    "Theaters and stages; scenes and roles; actresses and directors; plots and scripts; performing, performances and rehearsing; comedies.",
-    "剧院和舞台；场景和角色；女演员和导演；情节和剧本；表演、演出和排练；喜剧。",
+    "Scenes, plots, scripts and themes; actresses and performances; rehearsing; comedies; studios.",
+    "场景、情节、剧本和主题；女演员和表演；排练；喜剧；演播室。",
   ),
   intro: t(
-    "The **director** stopped the **rehearsal** twice, because the **actress** forgot a line from the **script** in the last **scene**. These words help you talk about plays and films and the people who make them.",
-    "**director**（导演）两次叫停排练，因为 **actress**（女演员）在最后一个 **scene**（场景）里忘了 **script**（剧本）上的一句台词。这些词帮你谈论戏剧和电影，以及创作它们的人。",
+    "The **actress** forgot a line from the **script** in the last **scene**, so they **rehearsed** it again in the **studio**. The film is a **comedy**, but its **theme** is serious. These words help you talk about plays and films and how they are made.",
+    "那位 **actress**（女演员）在最后一场 **scene**（戏）里忘了 **script**（剧本）上的一句台词，所以他们在 **studio**（摄影棚）里又 **rehearsed**（排练）了一遍。这部电影是 **comedy**（喜剧），但 **theme**（主题）很严肃。这些词帮你谈论戏剧、电影以及它们是怎么拍出来的。",
   ),
   prerequisites: ["a1-words-hobbies"],
   words: [
-    word(
-      "theater theaters",
-      "a building where people go to watch plays",
-      "剧院",
-      "We went to the {theater} to see a play. | The {theater} was full on the first night of the play, and every seat was taken. | There are many {theaters} in London's West End, where you can see a different play every night.|cinemas galleries",
-      "cinema gallery",
-    ),
-    word(
-      "stage stages",
-      "the raised area in a theater where actors perform",
-      "舞台",
-      "The actors came onto the {stage} and the audience began to clap. | She was nervous before going on {stage} in front of five hundred people. | The band played on a big {stage} in the park.",
-      "theater script",
-    ),
     word(
       "scene scenes",
       "a part of a play or a film that happens in one place",
@@ -175,25 +161,11 @@ const film = vocabularyTopic({
       "plot role",
     ),
     word(
-      "role roles",
-      "the character that an actor plays",
-      "角色",
-      "She plays the {role} of a young doctor. | He got the main {role} in the school play. | One actor played three {roles} in the play: a king, a soldier and a servant.|scenes scripts",
-      "scene script",
-    ),
-    word(
       "actress actresses",
       "a woman who acts in plays or films",
       "女演员",
       "She is a famous Chinese {actress} who has played many roles in films. | The {actress} won an award for her role. | Two {actresses} were chosen for the part.|directors writers",
       "director writer",
-    ),
-    word(
-      "director directors",
-      "the person who tells the actors what to do in a film or a play",
-      "导演",
-      'Zhang Yimou is a well-known film {director} who tells actors where to stand and how to speak. | The {director} shouted "Cut!" and asked the actors to do the scene again. | Many young {directors} learn to run a film set by making short films first.|actors writers',
-      "actor writer",
     ),
     word(
       "plot plots",
@@ -217,14 +189,6 @@ const film = vocabularyTopic({
       "rehearsal script",
     ),
     word(
-      "perform performs performed performing",
-      "to act, sing, dance or play music for an audience",
-      "表演；演出",
-      "The band will {perform} at the festival in front of thousands of fans. | She {performed} a song in front of the whole school.|directed watched | The play has been {performed} on stages all over the world by many different actors.|directed watched",
-      "direct watch",
-      "rehearse",
-    ),
-    word(
       "rehearse rehearses rehearsed rehearsing",
       "to practice a play or a piece of music before a performance",
       "排练；彩排",
@@ -239,35 +203,46 @@ const film = vocabularyTopic({
       "We watched a {comedy} and laughed all evening. | It's a romantic {comedy} about two strangers, full of jokes and a happy ending. | I prefer {comedies} to sad films, because I like to laugh.|tragedies scripts",
       "tragedy script",
     ),
+    word(
+      "studio studios",
+      "a room where films, music or TV programs are made, or where an artist works",
+      "演播室；录音室；工作室",
+      "The film was made in a {studio} in Hollywood. | The singer recorded her new song in a {studio}. | The artist paints in a small {studio} at the top of the house.",
+      "plot comedy",
+    ),
+    word(
+      "theme themes",
+      "the main subject or idea of something",
+      "主题",
+      "The {theme} of the party was the sea, so everyone dressed as fish and sailors. | Friendship is the main {theme} of the film. | What is the {theme} of this poem?",
+      "script actress",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
         "*Plot*, *script* and *scene* are all parts of a story on stage or screen: the *plot* is what happens, the *script* is the written words, and a *scene* is one part in one place. Ask whether the gap means events, words on paper or one part.",
-        "*plot*、*script* 和 *scene* 都和舞台或银幕上的故事有关：*plot* 是发生的情节，*script* 是写下来的台词，*scene* 是在一个地点发生的一段。想想空格指的是情节、纸上的文字还是其中一段。",
+        "*plot*、*script*、*scene* 都是舞台或银幕故事的组成部分：*plot* 是发生的事，*script* 是写下的台词，*scene* 是在一个地方发生的一段。看空格指的是情节、纸上的字还是其中一段。",
       ),
       meaning: t(
-        "*Perform* and *rehearse* are both things actors do, but you *rehearse* before the show to practice and *perform* in the show for an audience: check whether the meaning says practice or audience.",
-        "*perform* 和 *rehearse* 都是演员做的事，但 *rehearse* 是演出前排练，*perform* 是在观众面前演出：看清释义说的是练习还是观众。",
+        "*Plot* and *theme* both describe a story, but the *plot* is what happens, and the *theme* is the main idea, such as friendship. Check whether the meaning is about events or an idea.",
+        "*plot* 和 *theme* 都描述故事，但 *plot* 是发生了什么，*theme* 是主旨，比如友谊。看释义说的是事件还是思想。",
       ),
       spell: t(
-        "*Rehearse* hides *hear* in the middle, re-**hear**-se, and *theater* ends in -er in American English.",
-        "*rehearse* 中间藏着 *hear*：re-**hear**-se；*theater* 在美式英语里结尾是 -er。",
+        "*Rehearse* hides *hear* in the middle, re-**hear**-se, and *studio* ends in -io.",
+        "*rehearse* 中间藏着 *hear*：re-**hear**-se；*studio* 以 -io 结尾。",
       ),
     },
     notes: `
-      theater|going to see a play;a full first night with every seat taken;London's West End and a different play every night|a theater shows plays on a stage; a cinema shows films on a screen|theater 在舞台上演戏剧；cinema 在银幕上放电影|cinema/cinemas=cinema is a building where you watch films on a screen, not plays with live actors=cinema 是在银幕上看电影的地方，不是看真人演戏的地方;gallery/galleries=gallery is a building where you look at paintings, not where you sit and watch a play=gallery 是看画的地方，不是坐着看戏的地方|the · a · ter|-er at the end in American English (British *theatre*)|美式结尾是 -er（英式写作 *theatre*）
-      stage|actors coming on as the audience claps;nerves before five hundred people;a band playing in the park|the stage is the raised floor where actors stand; the theater is the whole building|stage 是演员站的高台；theater 是整座剧院|theater=theater is the whole building, so you go into it, not onto it or up on it=theater 是整座剧院建筑，只能走进去，不能走上去;script=script is the written words of a play, not a place where people stand and perform=script 是戏剧写下来的台词，不是人站上去表演的地方|stage|a that says its name before the silent e|不发音的 e 前，a 读字母本音
       scene|the last part of a film that made someone cry;parts filmed on a beach in Hainan;two friends meeting at a station first|a scene is one part of a film or play; the plot is the whole story|scene 是电影或戏剧的一段；plot 是整个故事情节|plot/plots=plot is the whole story from start to end, not one part filmed in one place=plot 是从头到尾的整个情节，不是在一个地点拍的一段;role/roles=role is a character an actor plays, not a part of the story that happens in one place=role 是演员扮演的角色，不是在一个地点发生的一段|scene|the silent c after s: s**c**ene|s 后面的 c 不发音：s**c**ene
-      role|playing a young doctor;the main part in a school play;a king, a soldier and a servant played by one actor|a role is the character an actor plays; a scene is a part of the story|role 是演员扮演的角色；scene 是故事中的一段|scene/scenes=scene is a part of the story in one place, not a person that an actor plays=scene 是故事中的一个片段，不是演员扮演的人物;script/scripts=script is the written words of the whole play, not one character in it=script 是整部戏的台词，不是其中一个人物|role|o-e said like long o; *roll*, which sounds the same, means to turn over and over|o-e 读长音 o；同音的 *roll* 意思是翻滚
       actress|a famous woman who has played many roles in films;an award for her role;two women chosen for the part|an actress plays a role; a director tells the actors what to do|actress 扮演角色；director 指导演员怎么演|director/directors=director tells the actors what to do and does not play the part herself=director 指导演员怎么演，自己并不扮演角色;writer/writers=writer writes the words of a story, not a person who acts a part=writer 是写故事的人，不是扮演角色的人|ac · tress|actor + -ress, with a double s at the end|act 加 -ress，结尾双写 s
-      director|telling actors where to stand and how to speak;shouting "Cut!" and asking for the scene again;running a film set after making short films|a director tells the actors what to do; an actor plays a part|director 指导演员；actor 扮演角色|actor/actors=actor plays a part in front of the camera, not the person who tells everyone where to stand and when to stop=actor 在镜头前演角色，不是指挥大家站位、喊停的人;writer/writers=writer writes the words, not the person who runs the filming=writer 写台词，不是负责拍摄现场的人|di · rec · tor|-or at the end, not -er|结尾是 -or，不是 -er
       plot|so many events and an unknown killer;not telling someone the story before they see it;a boy meeting a girl and falling in love in the end|the plot is what happens in the story; a role is one character in it|plot 是故事里发生的事；role 是其中的一个角色|role/roles=role is a character an actor plays, not the events that happen in the story=role 是演员扮演的角色，不是故事里发生的事件;stage/stages=stage is the raised floor where actors perform, not the events of the story=stage 是演员表演的高台，不是故事中的事件|plot|short o, as in *hot*; *pilot*, which looks alike, flies planes|短元音 o，和 *hot* 一样；长得像的 *pilot* 是飞行员
       script|reading page by page for the first time;every word the actors say in a film;learning lines|the script is the written words; the plot is what happens|script 是写下的台词；plot 是发生的情节|plot=plot is what happens in the story, not the written words that people read and learn=plot 是故事的情节，不是供人读和背的文字;role=role is a character an actor plays, not the pages of words=role 是演员扮演的角色，不是写满台词的纸页|script|scr at the start, three sounds together|开头 scr 三个音连在一起
       performance|an evening show with the audience in their seats;a brilliant old king and a standing audience;two shows on Saturday with tickets sold out|a performance is for an audience; a rehearsal is practice before it|performance 是给观众看的演出；rehearsal 是演出前的排练|rehearsal/rehearsals=rehearsal is practice before the show, with no audience in the seats and no tickets=rehearsal 是演出前的排练，台下没有观众，也不卖票;script/scripts=script is the written words of a play, not a show that people watch=script 是戏剧的台词，不是供人观看的演出|per · for · mance|the ending -ance, not -ence|结尾是 -ance，不是 -ence
-      perform|a band and thousands of fans at a festival;singing a song before the whole school;a play on stages all over the world|you perform in the show for an audience; you rehearse before it to practice|perform 是在观众面前演出；rehearse 是演出前排练|direct/directed=direct means to tell the actors what to do, not to sing, act or play in front of people yourself=direct 是指导演员，不是自己在人前唱、演或奏;watch/watched=watch means to look at a show as one of the audience, not to be the one on stage=watch 是作为观众看演出，不是在台上表演的人|per · form|per- at the start and or in the middle|开头是 per-，中间是 or
       rehearse|six weeks before the first night;songs practiced again and again for a concert;practice before the audience comes|you rehearse to practice before a show; you perform in it|rehearse 是演出前练习；perform 是正式演出|direct/directed/directing=direct means to tell the actors what to do, not to practice your own part again and again=direct 是指导演员，不是一遍遍练自己的部分;watch/watched/watching=watch means to look at a show, not to practice it before the audience comes=watch 是观看演出，不是在观众来之前练习|re · hearse|*hear* hidden inside: re-**hear**-se|中间藏着 *hear*：re-**hear**-se
       comedy|laughing all evening;two strangers, jokes and a happy ending;liking to laugh more than sad films|a comedy is funny and ends happily; a tragedy is sad and ends badly|comedy 好笑，结局圆满；tragedy 悲伤，结局不幸|tragedy/tragedies=tragedy is a sad play or film that ends badly, not one that makes you laugh=tragedy 是结局不幸的悲剧，不会让人发笑;script/scripts=script is the written words of a play, not a kind of film that you watch=script 是戏剧的台词，不是一种可以看的影片|com · e · dy|y changes to -ies for more than one: comed**ies**|复数把 y 变成 -ies：comed**ies**
+      studio|making a film;recording a song;an artist painting|a studio is a room where films, music or art are made; a plot is what happens in a story|studio 是工作室；plot 是情节|plot=a plot is what happens in a story, not a room where a song is recorded=plot 是情节，不是录歌的房间;comedy=a comedy is a funny film or play, not a room at the top of a house=comedy 是喜剧，不是顶楼的房间|a recording studio · in the studio|*studio* ends in -io: stu · di · o|*studio* 以 -io 结尾：stu · di · o
+      theme|a party about the sea;friendship in a film;a poem's main idea|a theme is the main idea; a script is the written words of a film or play|theme 是主题；script 是剧本|script=a script is the written words actors say, not the main idea of a party=script 是剧本，不是聚会的主题;actress=an actress is a woman who acts, not the main idea of a film or poem=actress 是女演员，不是电影或诗的主题|the main theme · a theme party|*theme* has th and a silent e: th · eme|*theme* 有 th，结尾 e 不发音
     `,
   },
 });
@@ -388,42 +363,21 @@ const books = vocabularyTopic({
   id: "b1-words-books-and-stories",
   title: t("Books and Stories", "书和故事"),
   summary: t(
-    "Novels and authors; poems, poets and poetry; fiction and biographies; chapters; heroes and villains; tales and legends.",
-    "小说和作者；诗、诗人和诗歌；虚构作品和传记；章节；英雄和反派；故事和传说。",
+    "Authors and chapters; poetry; fiction, fantasy and biographies; villains; tales and legends.",
+    "作者和章节；诗歌；小说、奇幻和传记；反派；故事和传说。",
   ),
   intro: t(
-    "In the last **chapter** of the **novel**, the **hero** finally catches the **villain**, and the **author** ends the story with a short **poem**. These words help you talk about books, their writers and the people in their stories.",
-    "在这本 **novel**（长篇小说）的最后一 **chapter**（章），**hero**（主人公）终于抓住了 **villain**（反派），**author**（作者）用一首短 **poem**（诗）结束了故事。这些词帮你谈论书、作者和书中的人物。",
+    "The **author** writes **fantasy**: in the last **chapter**, the **villain** of an old **legend** comes back to life. These words help you talk about books, from **poetry** and **fiction** to **biography**, and the people in their stories.",
+    "这位 **author**（作者）写 **fantasy**（奇幻）：在最后一 **chapter**（章）里，古老 **legend**（传说）中的 **villain**（反派）复活了。这些词帮你谈论书，从 **poetry**（诗歌）、**fiction**（小说）到 **biography**（传记），以及书中的人物。",
   ),
   prerequisites: ["a1-words-books"],
   words: [
-    word(
-      "novel novels",
-      "a long written story about people and events that are not real",
-      "长篇小说",
-      "Dream of the Red Chamber is a famous Chinese {novel}: a long story of more than a hundred chapters about an imagined family. | She's reading a {novel} of five hundred pages about a family that never really lived. | He has written three long {novels}, each with made-up characters and many chapters.|poems biographies",
-      "poem biography",
-    ),
     word(
       "author authors",
       "the writer of a book",
       "作者",
       "Who is the {author} of this book? I want to read more by the same writer. | J. K. Rowling is the {author} of the Harry Potter books. | The {author} signed copies of her new book.",
       "hero reader",
-    ),
-    word(
-      "poem poems",
-      "a piece of writing in short lines, often with words that rhyme",
-      "诗",
-      "Li Bai wrote a short {poem} about the moon in just four lines. | We had to learn a {poem} by heart, eight short lines that rhyme. | Her short {poems} rhyme and are about nature and love.|novels chapters",
-      "novel chapter",
-    ),
-    word(
-      "poet poets",
-      "a person who writes poems",
-      "诗人",
-      "Du Fu was a great {poet} of the Tang dynasty. | The {poet} read her poems to the audience. | A {poet} often writes about love, the moon and the seasons.",
-      "poem poetry",
     ),
     word(
       "poetry",
@@ -454,13 +408,6 @@ const books = vocabularyTopic({
       "page novel",
     ),
     word(
-      "hero heroes",
-      "the main good character in a story; a brave person whom people admire",
-      "英雄；男主角",
-      "The {hero} of the story saves the city. | The firefighter who saved three children is a local {hero}. | Superheroes are the {heroes} of many films.|villains authors",
-      "villain author",
-    ),
-    word(
       "villain villains",
       "the bad character in a story",
       "反派；恶棍",
@@ -483,35 +430,39 @@ const books = vocabularyTopic({
       "chapter biography",
       "tale",
     ),
+    word(
+      "fantasy fantasies",
+      "stories about magic and things that cannot really happen; a pleasant idea that is not real",
+      "奇幻；幻想",
+      "She loves {fantasy} books full of dragons and wizards. | Flying to the moon on a bicycle is pure {fantasy}. | In this {fantasy} film, the hero can talk to animals.",
+      "biography poetry",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Poet*, *poem* and *poetry* are easy to mix up: a *poet* is the person, a *poem* is one piece, and *poetry* is poems in general. Ask whether the gap needs a person, one piece or all poems.",
-        "*poet*、*poem* 和 *poetry* 很容易混：*poet* 是人，*poem* 是一首诗，*poetry* 是诗歌的总称。想想空格要的是人、一首诗还是所有诗歌。",
+        "*Tale* and *legend* are both old stories, but a *legend* is about people or events long ago that may be partly true, and a *tale* is any story, often made up for children. Look for clues like *long ago* or *people say*.",
+        "*tale* 和 *legend* 都是古老的故事，但 *legend* 讲的是很久以前也许部分属实的人和事，*tale* 是任何故事，常常是编给孩子听的。找 *long ago* 或 *people say* 这样的线索。",
       ),
       meaning: t(
         "*Fiction* and *biography* are both kinds of books, but *fiction* is made up and a *biography* tells the true story of a real person's life. Check whether the meaning says not real or a person's life.",
-        "*fiction* 和 *biography* 都是书的种类，但 *fiction* 是虚构的，*biography* 讲的是真实人物的一生。看清释义说的是虚构还是某人的生平。",
+        "*fiction* 和 *biography* 都是书的种类，但 *fiction* 是虚构的，*biography* 讲真人的真实一生。看释义说的是虚构还是一个人的一生。",
       ),
       spell: t(
-        "*Villain* ends in -ain, not -an, and *hero* adds -es for more than one: *heroes*.",
-        "*villain* 结尾是 -ain，不是 -an；*hero* 的复数加 -es：*heroes*。",
+        "*Villain* ends in -ain, not -an, and *fantasy* starts with f, not ph.",
+        "*villain* 以 -ain 结尾，不是 -an；*fantasy* 以 f 开头，不是 ph。",
       ),
     },
     notes: `
-      novel|a long story of a hundred chapters about an imagined family;five hundred pages about a family that never lived;long books with made-up characters|a novel is a long made-up story; a biography is the true story of a real life|novel 是长篇虚构故事；biography 是真实人物的生平|poem/poems=poem is a short piece of writing in lines, not a long story with many chapters=poem 是分行的短篇作品，不是有很多章的长故事;biography/biographies=biography tells the true life of a real person, not a story about people who never lived=biography 讲真实人物的一生，不是关于虚构人物的故事|nov · el|-el at the end, not -le|结尾是 -el，不是 -le
       author|wanting to read more by the same writer;the Harry Potter books;signed copies of a new book|the author writes the book; the hero is a character in it|author 是写书的人；hero 是书中的人物|hero=hero is the main good character inside the story, not the person who wrote the book=hero 是故事里的主人公，不是写书的人;reader=reader is a person who reads a book, not the one who wrote it=reader 是读书的人，不是写书的人|au · thor|au said like *or*, and th in the middle|au 读作 *or*，中间是 th
-      poem|four short lines about the moon;eight rhyming lines learned by heart;short rhyming pieces about nature and love|a poem is one short piece in lines; a novel is a long story|poem 是一首分行的短诗；novel 是长篇故事|novel/novels=novel is a long story with many pages and chapters, not a few short lines that rhyme=novel 是有很多页和章节的长篇故事，不是几行押韵的短句;chapter/chapters=chapter is one part of a long book, not a short piece in lines that rhyme=chapter 是长书的一部分，不是押韵的分行短诗|po · em|o and e said apart: po-em|o 和 e 分开读：po-em
-      poet|a great writer of the Tang dynasty;reading her own poems to an audience;writing about love, the moon and the seasons|a poet is the person; a poem is what the person writes|poet 是诗人；poem 是诗人写的诗|poem=poem is a piece of writing, not the person who writes it=poem 是一篇作品，不是写诗的人;poetry=poetry is poems in general, not a person who writes them=poetry 是诗歌的总称，不是写诗的人|po · et|-et at the end for the person, -em for the piece|表示人的结尾是 -et，诗是 -em
       poetry|the short poems of the Tang dynasty;two books of short rhyming lines;short lines about the moon and rivers studied in schools|poetry is poems in general; fiction is made-up stories|poetry 是诗歌的总称；fiction 是虚构故事|fiction=fiction is made-up stories in long writing, not poems in short lines=fiction 是用长篇文字写的虚构故事，不是分行的诗;biography=biography is the story of a real person's life, not poems in short lines=biography 是真实人物的生平，不是分行的诗|po · et · ry|poet + -ry|poet 加 -ry
       fiction|made-up stories over history books;the future and space;a story that feels very real|fiction is made-up stories; a biography is a true life story|fiction 是虚构故事；biography 是真实的生平故事|biography=biography is the true story of a real person's life, not something made up=biography 是真实人物的一生，不是虚构的;poetry=poetry is poems in short lines, not stories about made-up people and events=poetry 是分行的诗，不是关于虚构人物和事件的故事|fic · tion|-tion said like *shun*|-tion 读作 *shun*
       biography|the true story of Steve Jobs's life;a famous grandfather from birth to death;the real lives of sports stars|a biography is written by someone else; a novel is a made-up story|biography 由别人写某人的真实生平；novel 是虚构的故事|novel/novels=novel is a made-up story, not the true story of a real person's life=novel 是虚构的故事，不是真实人物的一生;poem/poems=poem is a short piece in lines, not the full story of a life from birth to death=poem 是分行的短诗，不是讲一个人从生到死的完整故事|bi · og · ra · phy|bio- (life) + -graphy (writing), with ph said like f|bio-（生命）加 -graphy（书写），ph 读 f
       chapter|the first twenty pages for homework;twenty parts each with a title;the last thirty pages where the hero comes home|a chapter is one part of a book of many pages; a page is one sheet|chapter 是由很多页组成的一章；page 只是一页|page/pages=page is one side of one sheet of paper, not a part of a book that is many pages long=page 是一张纸的一面，不是很多页长的一章;novel/novels=novel is a whole long book, not one part of it=novel 是一整本长篇书，不是其中一部分|chap · ter|ch at the start, as in *chair*|开头是 ch，和 *chair* 一样
-      hero|saving the city;a firefighter who saved three children;superheroes in many films|the hero is the good main character; the villain is the bad one|hero 是正面主角；villain 是反派|villain/villains=villain is the bad character who does crimes, not the good person who saves people=villain 是作恶的反派，不是救人的好人;author/authors=author is the person who writes a book, not a character who saves people in it=author 是写书的人，不是书中救人的角色|he · ro|-es for more than one: hero**es**|复数加 -es：hero**es**
       villain|going to prison for crimes;wanting to destroy the world;bad men the audience loves to hate|the villain is the bad character; the hero is the good one|villain 是反派；hero 是正面主角|hero/heroes=hero is the good main character, not a bad one who does crimes and is hated=hero 是正面主角，不是犯罪、被人恨的坏人;author/authors=author is the writer of the book, not a bad character inside the story=author 是写书的人，不是故事里的坏角色|vil · lain|the double l, and -ain at the end|双写 l，结尾是 -ain
       tale|a grandmother's stories about dragons;love and adventure told by sailors;fairy stories in a book|a tale is a story, often imagined; a biography is a true life story|tale 是故事，多为想象的；biography 是真实的生平|chapter/chapters=chapter is one part of a book, not a whole story that someone tells=chapter 是书的一部分，不是有人讲述的完整故事;biography/biographies=biography is a true story of a real life, not an imagined story about dragons, fairies or adventures=biography 是真实的生平，不是关于龙、仙女或冒险的想象故事|tale|a-e says its name; *tail*, which sounds the same, is an animal's|a-e 读字母本音；同音的 *tail* 是动物的尾巴
       legend|a white snake that became a woman;a lake with no bottom;very old stories of King Arthur nobody knows are true|a legend is an old story that may not be true; a biography tells a real life|legend 是不一定真实的古老传说；biography 讲真实生平|chapter/chapters=chapter is one part of a book, not an old story that people tell and believe=chapter 是书的一部分，不是人们流传的古老故事;biography/biographies=biography is the true story of a real person, not an old story that may not be true=biography 是真实人物的故事，不是未必真实的古老传说|leg · end|g said like j: le-**g**end|g 读 j：le-**g**end
+      fantasy|dragons and wizards;the moon on a bicycle;a hero who talks to animals|fantasy is stories of magic and things not real; a biography is the true story of a person's life|fantasy 是奇幻；biography 是传记|biography=a biography is the true story of a real life, the opposite of dragons and magic=biography 是真人真事，和龙与魔法正相反;poetry=poetry is poems, not stories of things that cannot happen=poetry 是诗歌，不是讲不可能之事的故事|fantasy books · pure fantasy|*fantasy* starts with f, not ph: fan · ta · sy|*fantasy* 以 f 开头，不是 ph：fan · ta · sy
     `,
   },
 });
@@ -520,12 +471,12 @@ const entertainment = vocabularyTopic({
   id: "b1-words-entertainment",
   title: t("Entertainment", "娱乐"),
   summary: t(
-    "Entertainment, entertaining and leisure; celebrities and fame; contests; trends, fashion and style; popular; reviewing and recommending.",
-    "娱乐、使快乐和闲暇；名人和名气；比赛；潮流、时尚和风格；受欢迎的；评论和推荐。",
+    "Entertainment, entertaining and leisure; celebrities and fame; contests and variety shows; trends; fancy.",
+    "娱乐、使快乐和闲暇；名人和名气；比赛和综艺节目；潮流；花哨的。",
   ),
   intro: t(
-    "The **celebrity** won a singing **contest** at sixteen, and her **fame** grew fast; now every magazine **reviews** her new songs. These words help you talk about fun, free time and the people everyone talks about.",
-    "这位 **celebrity**（名人）十六岁时赢得了歌唱 **contest**（比赛），她的 **fame**（名气）迅速增长；如今每本杂志都会 **review**（评论）她的新歌。这些词帮你谈论娱乐、闲暇和大家都在谈论的人。",
+    "The **celebrity** won a singing **contest** at sixteen, her **fame** grew fast, and now she **entertains** millions on a **variety** show in **fancy** dresses. These words help you talk about fun, **leisure** and the people everyone talks about.",
+    "这位 **celebrity**（名人）十六岁赢了歌唱 **contest**（比赛），**fame**（名气）迅速上涨，现在她穿着 **fancy**（华丽的）裙子在 **variety**（综艺）节目上 **entertains**（娱乐）上百万观众。这些词帮你谈论娱乐、**leisure**（闲暇）以及大家都在谈论的人。",
   ),
   prerequisites: ["b1-words-media"],
   words: [
@@ -579,56 +530,33 @@ const entertainment = vocabularyTopic({
       "contest fashion",
     ),
     word(
-      "fashion fashions",
-      "the style of clothes that is popular at a certain time",
-      "时尚；流行款式",
-      "She wants to work in {fashion} and design clothes for famous models. | Short skirts are back in {fashion}. | In the 1920s, {fashion} for women changed, and short dresses became popular.",
-      "leisure celebrity",
-      "style",
+      "fancy fancier fanciest",
+      "not plain; expensive and with many decorations",
+      "花哨的；高档的",
+      "We had dinner at a {fancy} restaurant with candles and white tablecloths. | She wore a {fancy} dress with gold buttons to the party. | I don't need a {fancy} phone; a simple one is fine.",
+      "elderly bilingual",
     ),
     word(
-      "style styles",
-      "a particular way of doing or making something; looking fashionable",
-      "风格；时髦",
-      "I like the {style} of your jacket. | The building is in a traditional Chinese {style}. | She has her own {style} of writing.",
-      "trend fame",
-      "fashion",
-    ),
-    word(
-      "popular",
-      "liked by many people",
-      "受欢迎的；流行的",
-      "Basketball is {popular} with young people all over China. | The restaurant is {popular} with students. | It's the most {popular} song with teenagers this year.",
-      "famous classic",
-    ),
-    word(
-      "review reviews reviewed reviewing",
-      "to write your opinion of a film, a book or a show; a piece of writing that does this",
-      "评论；写评论",
-      "The film got excellent {reviews} in the newspapers.|contests trends | She writes book {reviews} for a newspaper, saying which new books are good or bad.|contests trends | I always read the {reviews} before I buy something online.|contests trends",
-      "contest trend",
-    ),
-    word(
-      "recommend recommends recommended recommending",
-      "to say that something is good and that someone should try it",
-      "推荐",
-      "Can you {recommend} a good restaurant? I want to try somewhere new tonight. | I {recommend} this book to anyone who loves adventure. | The doctor {recommended} more rest.|reviewed entertained",
-      "review entertain",
+      "variety varieties",
+      "many different kinds; a show with many kinds of acts",
+      "多样；种类；综艺",
+      "The shop sells a {variety} of fruit from all over the world. | I like my job because there is a lot of {variety}: every day is different. | We watched a {variety} show with singers, dancers and magicians.",
+      "fame trend",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Fashion*, *style* and *trend* are close: *fashion* is the clothes that are popular now, *style* is the way something is made or done, and a *trend* is a change in what many people do. Ask whether the gap means clothes, a way of doing or a general change.",
-        "*fashion*、*style* 和 *trend* 很接近：*fashion* 是当下流行的服装，*style* 是做事或制作的方式，*trend* 是很多人行为的变化趋势。想想空格指的是服装、方式还是总体变化。",
+        "*Entertain* is the verb and *entertainment* the noun: a clown *entertains* children, and TV is a kind of *entertainment*. Look at whether the gap needs an action or a thing.",
+        "*entertain* 是动词，*entertainment* 是名词：小丑 *entertains* 孩子，电视是一种 *entertainment*。看空格要的是动作还是事物。",
       ),
       meaning: t(
         "*Celebrity* and *fame* go together but are not the same: a *celebrity* is a famous person, and *fame* is being known by many people. Check whether the meaning names a person or a state.",
-        "*celebrity* 和 *fame* 常一起出现但不一样：*celebrity* 是名人，*fame* 是出名这件事。看清释义说的是人还是状态。",
+        "*celebrity* 和 *fame* 常一起出现，但不一样：*celebrity* 是名人，*fame* 是出名的状态。看释义说的是一个人还是一种状态。",
       ),
       spell: t(
-        "*Leisure* has ei after the l, said like *zh* in the middle, and *recommend* has one c and a double m.",
-        "*leisure* 的 l 后面是 ei，中间读作 *zh*；*recommend* 只有一个 c，但 m 要双写。",
+        "*Leisure* has ei after the l, said like *zh* in the middle, and *fancy* changes y to i: *fancier*, *fanciest*.",
+        "*leisure* 的 l 后是 ei，中间读作 *zh*；*fancy* 的 y 变 i：*fancier*、*fanciest*。",
       ),
     },
     notes: `
@@ -639,11 +567,8 @@ const entertainment = vocabularyTopic({
       fame|a singer at only sixteen;everyone knowing your name;hot springs a town is known for|fame is being well known; a celebrity is a famous person|fame 是出名；celebrity 是名人|fashion=fashion is popular clothes, not being known by many people=fashion 是流行服装，不是很多人知道你;leisure=leisure is free time, not being known by many people=leisure 是空闲时间，不是很多人知道你|fame|a-e says its name: f-**a**-me|a-e 读字母本音：f-**a**-me
       contest|a singing competition on TV;a prize for students under eighteen;coming second out of two hundred people|a contest is a competition with a winner; a trend is a change in what people do|contest 是有输赢的比赛；trend 是人们行为的变化|trend=trend is a general change in what people do, not a competition with a winner=trend 是人们行为的总体变化，不是有赢家的比赛;review=review is a piece of writing about a show or book, not a competition you win or enter=review 是对演出或书的评论，不是可以参加和赢得的比赛|con · test|stress on the first part for the noun: **con**test|名词重音在前：**con**test
       trend|eating less meat;fashion on social media;working from home growing since 2020|a trend is a general change in what people do; fashion is the clothes in style|trend 是人们行为的总体变化；fashion 是流行的服装|contest/contests=contest is a competition with a winner, not a change in what people do=contest 是比赛，不是人们行为的变化;fashion/fashions=fashion is the clothes that are popular, not a general change toward doing something=fashion 是流行服装，不是朝某方向的总体变化|trend|tr at the start and nd at the end|开头 tr，结尾 nd
-      fashion|designing clothes for models;short skirts coming back;women's clothes in the 1920s|fashion is the popular style of clothes; style is any way of doing or making something|fashion 是流行的服装款式；style 是任何做事或制作的方式|leisure=leisure is free time, not the clothes that are popular=leisure 是空闲时间，不是流行服装;celebrity=celebrity is a famous person, not the style of clothes people wear=celebrity 是名人，不是人们穿的服装款式|fash · ion|sh in the middle, and -ion said like *un*|中间是 sh，结尾 -ion 读作 *un*
-      style|the way a jacket is made;a traditional Chinese building;a way of writing of her own|a style is a way of making or doing something; a trend is a change many people follow|style 是制作或做事的方式；trend 是很多人跟随的变化|trend=trend is a change in what many people do, not the way one thing is made or done=trend 是很多人行为的变化，不是某件东西的做法;fame=fame is being well known, not the way something is made or done=fame 是出名，不是东西的做法|style|y said like long i: st-**y**-le|y 读长音 i：st-**y**-le
-      popular|basketball with young people all over China;a restaurant students like;the song teenagers like most this year|popular means liked by many people; famous means known by many people|popular 是很多人喜欢；famous 是很多人知道|famous=famous means known by many people, and you say famous for, not famous with=famous 是很多人知道，要说 famous for，不说 famous with;classic=classic means of high quality and loved for a long time, not liked by a group of people right now=classic 是品质高、长久受喜爱，不是现在受某些人喜欢|pop · u · lar|-ar at the end, not -er|结尾是 -ar，不是 -er
-      review|excellent words in the newspapers;book writing that says which books are good or bad;reading before buying something online|a review gives an opinion of a show or a product; a contest is a competition|review 是对演出或产品的评价；contest 是比赛|contest/contests=contest is a competition, not a piece of writing that gives an opinion=contest 是比赛，不是表达看法的文章;trend/trends=trend is a change in what people do, not an opinion written about a film, a book or a product=trend 是人们行为的变化，不是对电影、书或产品写的看法|re · view|re- + view, with iew said like *you*|re- 加 view，iew 读作 *you*
-      recommend|trying somewhere new tonight;a book for anyone who loves adventure;a doctor and more rest|to recommend is to tell someone to try something; to review is to write your opinion of it|recommend 是推荐别人尝试；review 是写下自己的看法|review/reviewed=review means to write about a show or a book, not to tell someone what they should try or do=review 是写评论，不是告诉别人该试什么、做什么;entertain/entertained=entertain means to amuse people or have guests, not to tell someone what is good to try=entertain 是让人开心或招待客人，不是推荐好东西|rec · om · mend|one c and a double m|一个 c，双写 m
+      fancy|candles and white tablecloths;gold buttons;a simple phone is fine|fancy means not plain and often expensive; simple means plain|fancy 是花哨的、高档的；simple 是简单的|elderly=elderly means old, and a restaurant or a dress with gold buttons is not old=elderly 是年老的，餐厅和有金纽扣的裙子谈不上老;bilingual=bilingual means using two languages, not having lots of decoration=bilingual 是会两种语言，不是装饰很多|a fancy restaurant · fancy dress|*fancy* changes y to i: *fancier*, *fanciest*|*fancy* 的 y 变 i：*fancier*、*fanciest*
+      variety|fruit from all over the world;every day different;singers, dancers and magicians|variety is many different kinds; fame is being known by many people|variety 是多样；fame 是名气|fame=fame is being known by many people, not many kinds of fruit=fame 是名气，不是多种水果;trend=a trend is a new way things are changing, not a show with many kinds of acts=trend 是潮流，不是有多种节目的演出|a variety of · a variety show|*variety* has ie said as two sounds: va · ri · e · ty|*variety* 的 ie 分成两个音：va · ri · e · ty
     `,
   },
 });

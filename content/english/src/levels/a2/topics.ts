@@ -11,6 +11,7 @@ import * as jobs from "./jobs.ts";
 import * as lastWeekend from "./last-weekend.ts";
 import * as moreWords1 from "./more-words-1.ts";
 import * as moreWords2 from "./more-words-2.ts";
+import * as moreWords3 from "./more-words-3.ts";
 import * as nature from "./nature.ts";
 import * as neighbors from "./neighbors.ts";
 import * as shopping from "./shopping.ts";
@@ -34,6 +35,7 @@ const units = [
   everyday,
   moreWords1,
   moreWords2,
+  moreWords3,
 ];
 
 /** topics are the topics of A2. */

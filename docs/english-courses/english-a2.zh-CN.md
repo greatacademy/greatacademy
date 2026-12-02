@@ -6,7 +6,7 @@
 - **级别：** CEFR A2，面向以英语为外语的学习者
 - **先修：** 初级，或掌握一般现在时、现在进行时、*was* 和 *were* 以及约 600 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 113 个知识点（词汇 76 个，语法 22 个，写作 15 个）· 830 个词条，本级结束时累计 1573 个
+- **规模：** 12 个单元 · 120 个知识点（词汇 83 个，语法 22 个，写作 15 个）· 905 个词条，本级结束时累计 1648 个
 
 ## 目标
 
@@ -85,6 +85,7 @@
 - `a2-words-community-actions` 帮忙 (9): join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing), fill (fills, filled, filling)
 - `a2-words-people-around` 身边的人 (11): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, lonely
 - `a2-words-rules-and-leaders` 规则和领导者 (9): president (presidents), vote (votes, voted, voting), judge (judges, judged, judging), lawyer (lawyers), steal (steals, stole, stolen, stealing), punish (punishes, punished, punishing), state (states, stated, stating), society (societies), pressure (pressures)
+- `a2-words-growing-up-and-community` 成长和社区 (10): action (actions), community (communities), encourage (encourages, encouraged, encouraging), government (governments), public, adult (adults), birth (births), death (deaths), teenage, youth
 - `a2-words-describing-places` 描述地方 (10): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), danger (dangers)
 - `a2-words-pronouns` mine、yours 和 myself (12): mine, yours, hers, ours, theirs, myself, yourself, himself, herself, itself, ourselves, themselves
 
@@ -115,6 +116,7 @@
 - `a2-words-ingredients` 食材 (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
 - `a2-words-taste` 味道 (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
 - `a2-words-quantities` 数量 (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra
+- `a2-words-eating-out-and-meeting-people` 外出吃饭和与人见面 (9): bill (bills), chopsticks, menu (menus), serve (serves, served, serving), accept (accepts, accepted, accepting), conversation (conversations), greet (greets, greeted, greeting), refuse (refuses, refused, refusing), situation (situations)
 
 **语法**
 
@@ -143,6 +145,7 @@
 - `a2-words-fit-and-brave` 健康和勇敢 (12): gym (gyms), weight (weights), jog (jogs, jogged, jogging), athlete (athletes), energy (energies), active, brave (braver, bravest), creative, lazy (lazier, laziest), responsible, talent (talents), wise (wiser, wisest)
 - `a2-words-games` 游戏 (12): puzzle (puzzles), rule (rules), dice, board (boards), partner (partners), level (levels), online, video (videos), cheat (cheats, cheated, cheating), fair (fairer, fairest), lucky (luckier, luckiest), chance (chances)
 - `a2-words-music-and-shows` 音乐和演出 (9): band (bands), instrument (instruments), violin (violins), classic, hall (halls), row (rows), admire (admires, admired, admiring), lively, pool (pools)
+- `a2-words-news-shows-and-books` 新闻、演出和书 (14): article (articles), magazine (magazines), newspaper (newspapers), press, publish (publishes, published, publishing), director (directors), perform (performs, performed, performing), role (roles), stage (stages), theater (theaters), hero (heroes), novel (novels), poem (poems), poet (poets)
 - `a2-words-adverbs` 做事的方式 (10): quickly, slowly, carefully, quietly, loudly, easily, badly, loud (louder, loudest), almost, quite
 
 **语法**
@@ -196,6 +199,7 @@
 - `a2-words-places-to-visit` 游览的地方 (11): castle (castles), palace (palaces), tower (towers), temple (temples), statue (statues), view (views), coast (coasts), desert (deserts), valley (valleys), cave (caves), ocean (oceans)
 - `a2-words-trips-and-history` 旅行和历史 (9): tour (tours), explore (explores, explored, exploring), ancient, cancel (cancels, canceled, canceling), line (lines), rush (rushes, rushed, rushing), era (eras), century (centuries), convenient
 - `a2-words-wars-and-disasters` 战争和灾难 (12): war (wars), peace, army (armies), soldier (soldiers), enemy (enemies), victory (victories), appear (appears, appeared, appearing), burn (burns, burned, burning), disaster (disasters), rise (rises, risen, rising), spread (spreads, spreading), survive (survives, survived, surviving)
+- `a2-words-countries-and-directions` 国家和方向 (10): capital (capitals), citizen (citizens), foreign, nation (nations), population (populations), block (blocks), east, north, south, west
 - `a2-words-transport` 交通 (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
 - `a2-words-future` 将来 (9): future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
 
@@ -254,6 +258,7 @@
 - `a2-words-materials` 材料 (10): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), thick (thicker, thickest)
 - `a2-words-money-and-things-we-use` 钱和我们用的东西 (10): account (accounts), afford (affords, afforded, affording), interest (interests), offer (offers, offered, offering), quality (qualities), produce (produces, produced, producing), digital, private, personal, program (programs)
 - `a2-words-business-and-work` 生意和工作 (13): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), loss (losses), budget (budgets), attend (attends, attended, attending), complete (completes, completed, completing), deal (deals, dealt, dealing), lead (leads, led, leading), manage (manages, managed, managing), prepare (prepares, prepared, preparing)
+- `a2-words-money-and-numbers` 金钱和数字 (13): charity (charities), count (counts, counted, counting), divide (divides, divided, dividing), donate (donates, donated, donating), spare (sparer, sparest), necessary, value (values), worth, wealth, average (averages), double (doubles, doubled, doubling), percent, total (totals)
 
 **语法**
 
@@ -281,6 +286,7 @@
 - `a2-words-communication` 保持联系 (11): reply (replies, replied, replying), chat (chats, chatted, chatting), information, contact (contacts, contacted, contacting), connect (connects, connected, connecting), social, network (networks), address (addresses), explain (explains, explained, explaining), mean (means, meant, meaning), true
 - `a2-words-machines` 机器 (12): machine (machines), invent (invents, invented, inventing), inventor (inventors), wheel (wheels), power, electric, television (televisions), useful, already, yet, tool (tools), motor (motors)
 - `a2-words-machines-and-messages` 机器和讯息 (12): allow (allows, allowed, allowing), communicate (communicates, communicated, communicating), control (controls, controlled, controlling), depend (depends, depended, depending), operate (operates, operated, operating), record (records, recorded, recording), advise (advises, advised, advising), express (expresses, expressed, expressing), mention (mentions, mentioned, mentioning), speech (speeches), suggest (suggests, suggested, suggesting), warn (warns, warned, warning)
+- `a2-words-whats-new` 新鲜事 (10): fashion (fashions), popular, recommend (recommends, recommended, recommending), review (reviews, reviewed, reviewing), style (styles), international, negative, positive, recent, sudden
 
 **语法**
 
@@ -335,6 +341,7 @@
 - `a2-words-school-and-work-tasks` 学习和工作的任务 (12): classmate (classmates), grammar, translate (translates, translated, translating), task (tasks), report (reports, reported, reporting), achieve (achieves, achieved, achieving), challenge (challenges, challenged, challenging), compete (competes, competed, competing), position (positions), require (requires, required, requiring), support (supports, supported, supporting), master (masters)
 - `a2-words-subjects-and-exams` 科目和考试 (13): biology, chemistry, physics, geography, literature, law (laws), drama, education, term (terms), grade (grades), exam (exams), mark (marks), pass (passes, passed, passing)
 - `a2-words-learning-and-truth` 学习和真相 (13): knowledge, ability (abilities), attention, effort (efforts), focus (focuses, focused, focusing), method (methods), progress, truth, lie (lies, lied, lying), false, opinion (opinions), prove (proves, proved, proving), trust (trusts, trusted, trusting)
+- `a2-words-papers-and-forms` 文件和表格 (9): copy (copies, copied, copying), correct (corrects, corrected, correcting), instruction (instructions), note (notes), repeat (repeats, repeated, repeating), calendar (calendars), form (forms), sign (signs, signed, signing), stamp (stamps)
 - `a2-words-ambitions` 抱负 (11): become (becomes, became, becoming), succeed (succeeds, succeeded, succeeding), success (successes), fail (fails, failed, failing), improve (improves, improved, improving), university (universities), college (colleges), graduate (graduates, graduated, graduating), course (courses), ambition (ambitions), hard-working
 
 **语法**
@@ -395,6 +402,7 @@
 | `a2-words-community-actions` | 词汇 | 3 | `a2-words-neighborhood` |
 | `a2-words-people-around` | 词汇 | 3 | `a2-words-community-actions` |
 | `a2-words-rules-and-leaders` | 词汇 | 3 | `a2-words-people-around` |
+| `a2-words-growing-up-and-community` | 词汇 | 3 | `a2-words-rules-and-leaders` |
 | `a2-words-describing-places` | 词汇 | 3 | `a2-words-people-around` |
 | `a2-words-pronouns` | 词汇 | 3 | `pre-a1-words-my-and-your` |
 | `comparatives-and-superlatives`（已有） | 语法 | 3 | `adjectives-and-adverbs` |
@@ -406,6 +414,7 @@
 | `a2-words-ingredients` | 词汇 | 4 | `a2-words-cooking` |
 | `a2-words-taste` | 词汇 | 4 | `a2-words-ingredients` |
 | `a2-words-quantities` | 词汇 | 4 | `a2-words-taste` |
+| `a2-words-eating-out-and-meeting-people` | 词汇 | 4 | `a2-words-quantities` |
 | `quantifiers-a-few-and-a-little` | 语法 | 4 | `some-and-any`、`a2-words-quantities` |
 | `writing-steps-in-order` | 写作 | 4 | `imperatives`、`joining-with-and-but-or` |
 | `writing-a-recipe` | 写作 | 4 | `writing-steps-in-order`、`quantifiers-a-few-and-a-little` |
@@ -415,6 +424,7 @@
 | `a2-words-fit-and-brave` | 词汇 | 5 | `a2-words-movement` |
 | `a2-words-games` | 词汇 | 5 | `a2-words-movement` |
 | `a2-words-music-and-shows` | 词汇 | 5 | `a2-words-games` |
+| `a2-words-news-shows-and-books` | 词汇 | 5 | `a2-words-music-and-shows` |
 | `a2-words-adverbs` | 词汇 | 5 | `a2-words-games` |
 | `adverbs-of-manner` | 语法 | 5 | `adjectives-before-nouns`、`a2-words-adverbs` |
 | `could-for-past-ability` | 语法 | 5 | `can-for-ability`、`past-simple-irregular` |
@@ -430,6 +440,7 @@
 | `a2-words-places-to-visit` | 词汇 | 7 | `a2-words-holidays` |
 | `a2-words-trips-and-history` | 词汇 | 7 | `a2-words-places-to-visit` |
 | `a2-words-wars-and-disasters` | 词汇 | 7 | `a2-words-trips-and-history` |
+| `a2-words-countries-and-directions` | 词汇 | 7 | `a2-words-wars-and-disasters` |
 | `a2-words-transport` | 词汇 | 7 | `a2-words-places-to-visit` |
 | `a2-words-future` | 词汇 | 7 | `a2-words-transport` |
 | `be-going-to` | 语法 | 7 | `present-continuous`、`a2-words-holidays` |
@@ -450,6 +461,7 @@
 | `a2-words-materials` | 词汇 | 9 | `a2-words-things-we-buy` |
 | `a2-words-money-and-things-we-use` | 词汇 | 9 | `a2-words-money` |
 | `a2-words-business-and-work` | 词汇 | 9 | `a2-words-money-and-things-we-use` |
+| `a2-words-money-and-numbers` | 词汇 | 9 | `a2-words-business-and-work` |
 | `too-and-enough` | 语法 | 9 | `adjectives-before-nouns`、`a2-words-quantities` |
 | `one-and-ones` | 语法 | 9 | `too-and-enough` |
 | `writing-a-message-to-a-shop` | 写作 | 9 | `writing-a-short-note`、`too-and-enough` |
@@ -458,6 +470,7 @@
 | `a2-words-communication` | 词汇 | 10 | `a2-words-using-tech` |
 | `a2-words-machines` | 词汇 | 10 | `a2-words-communication` |
 | `a2-words-machines-and-messages` | 词汇 | 10 | `a2-words-machines` |
+| `a2-words-whats-new` | 词汇 | 10 | `a2-words-machines-and-messages` |
 | `present-perfect-with-just-already-and-yet` | 语法 | 10 | `present-perfect-with-ever-and-never`、`a2-words-machines` |
 | `writing-an-email-to-a-friend` | 写作 | 10 | `writing-a-short-note`、`past-simple-irregular` |
 | `a2-words-festivals` | 词汇 | 11 | `a1-words-parties` |
@@ -474,6 +487,7 @@
 | `a2-words-school-and-work-tasks` | 词汇 | 12 | `a2-words-work-life` |
 | `a2-words-subjects-and-exams` | 词汇 | 12 | `a2-words-school-and-work-tasks` |
 | `a2-words-learning-and-truth` | 词汇 | 12 | `a2-words-subjects-and-exams` |
+| `a2-words-papers-and-forms` | 词汇 | 12 | `a2-words-learning-and-truth` |
 | `a2-words-ambitions` | 词汇 | 12 | `a2-words-work-life` |
 | `subject-and-object-questions` | 语法 | 12 | `wh-questions`、`past-simple-questions-and-negatives` |
 | `writing-about-your-dream-job` | 写作 | 12 | `writing-about-future-plans`、`expanding-with-because-but-so` |

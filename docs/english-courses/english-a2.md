@@ -6,7 +6,7 @@
 - **Level:** CEFR A2, for learners of English as a foreign language
 - **Prerequisite(s):** A1, or the present simple and continuous, *was* and *were*, and about 600 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 113 topics (76 of vocabulary, 22 of grammar, 15 of writing) · 830 headwords, 1573 by the end of the level
+- **Size:** 12 units · 120 topics (83 of vocabulary, 22 of grammar, 15 of writing) · 905 headwords, 1648 by the end of the level
 
 ## Aim
 
@@ -85,6 +85,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-community-actions` Helping Out (9): join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing), fill (fills, filled, filling)
 - `a2-words-people-around` People Around Us (11): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, lonely
 - `a2-words-rules-and-leaders` Rules and Leaders (9): president (presidents), vote (votes, voted, voting), judge (judges, judged, judging), lawyer (lawyers), steal (steals, stole, stolen, stealing), punish (punishes, punished, punishing), state (states, stated, stating), society (societies), pressure (pressures)
+- `a2-words-growing-up-and-community` Growing Up and the Community (10): action (actions), community (communities), encourage (encourages, encouraged, encouraging), government (governments), public, adult (adults), birth (births), death (deaths), teenage, youth
 - `a2-words-describing-places` Describing Places (10): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), danger (dangers)
 - `a2-words-pronouns` Mine, Yours and Myself (12): mine, yours, hers, ours, theirs, myself, yourself, himself, herself, itself, ourselves, themselves
 
@@ -115,6 +116,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-ingredients` Ingredients (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
 - `a2-words-taste` Taste (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
 - `a2-words-quantities` Quantities (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra
+- `a2-words-eating-out-and-meeting-people` Eating Out and Meeting People (9): bill (bills), chopsticks, menu (menus), serve (serves, served, serving), accept (accepts, accepted, accepting), conversation (conversations), greet (greets, greeted, greeting), refuse (refuses, refused, refusing), situation (situations)
 
 **Grammar**
 
@@ -143,6 +145,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-fit-and-brave` Fit and Brave (12): gym (gyms), weight (weights), jog (jogs, jogged, jogging), athlete (athletes), energy (energies), active, brave (braver, bravest), creative, lazy (lazier, laziest), responsible, talent (talents), wise (wiser, wisest)
 - `a2-words-games` Games (12): puzzle (puzzles), rule (rules), dice, board (boards), partner (partners), level (levels), online, video (videos), cheat (cheats, cheated, cheating), fair (fairer, fairest), lucky (luckier, luckiest), chance (chances)
 - `a2-words-music-and-shows` Music and Shows (9): band (bands), instrument (instruments), violin (violins), classic, hall (halls), row (rows), admire (admires, admired, admiring), lively, pool (pools)
+- `a2-words-news-shows-and-books` News, Shows and Books (14): article (articles), magazine (magazines), newspaper (newspapers), press, publish (publishes, published, publishing), director (directors), perform (performs, performed, performing), role (roles), stage (stages), theater (theaters), hero (heroes), novel (novels), poem (poems), poet (poets)
 - `a2-words-adverbs` How We Do Things (10): quickly, slowly, carefully, quietly, loudly, easily, badly, loud (louder, loudest), almost, quite
 
 **Grammar**
@@ -196,6 +199,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-places-to-visit` Places to Visit (11): castle (castles), palace (palaces), tower (towers), temple (temples), statue (statues), view (views), coast (coasts), desert (deserts), valley (valleys), cave (caves), ocean (oceans)
 - `a2-words-trips-and-history` Trips and History (9): tour (tours), explore (explores, explored, exploring), ancient, cancel (cancels, canceled, canceling), line (lines), rush (rushes, rushed, rushing), era (eras), century (centuries), convenient
 - `a2-words-wars-and-disasters` Wars and Disasters (12): war (wars), peace, army (armies), soldier (soldiers), enemy (enemies), victory (victories), appear (appears, appeared, appearing), burn (burns, burned, burning), disaster (disasters), rise (rises, risen, rising), spread (spreads, spreading), survive (survives, survived, surviving)
+- `a2-words-countries-and-directions` Countries and Directions (10): capital (capitals), citizen (citizens), foreign, nation (nations), population (populations), block (blocks), east, north, south, west
 - `a2-words-transport` Transport (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
 - `a2-words-future` The Future (9): future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
 
@@ -254,6 +258,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-materials` Materials (10): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), thick (thicker, thickest)
 - `a2-words-money-and-things-we-use` Money and the Things We Use (10): account (accounts), afford (affords, afforded, affording), interest (interests), offer (offers, offered, offering), quality (qualities), produce (produces, produced, producing), digital, private, personal, program (programs)
 - `a2-words-business-and-work` Business and Work (13): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), loss (losses), budget (budgets), attend (attends, attended, attending), complete (completes, completed, completing), deal (deals, dealt, dealing), lead (leads, led, leading), manage (manages, managed, managing), prepare (prepares, prepared, preparing)
+- `a2-words-money-and-numbers` Money and Numbers (13): charity (charities), count (counts, counted, counting), divide (divides, divided, dividing), donate (donates, donated, donating), spare (sparer, sparest), necessary, value (values), worth, wealth, average (averages), double (doubles, doubled, doubling), percent, total (totals)
 
 **Grammar**
 
@@ -281,6 +286,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-communication` Staying in Touch (11): reply (replies, replied, replying), chat (chats, chatted, chatting), information, contact (contacts, contacted, contacting), connect (connects, connected, connecting), social, network (networks), address (addresses), explain (explains, explained, explaining), mean (means, meant, meaning), true
 - `a2-words-machines` Machines (12): machine (machines), invent (invents, invented, inventing), inventor (inventors), wheel (wheels), power, electric, television (televisions), useful, already, yet, tool (tools), motor (motors)
 - `a2-words-machines-and-messages` Machines and Messages (12): allow (allows, allowed, allowing), communicate (communicates, communicated, communicating), control (controls, controlled, controlling), depend (depends, depended, depending), operate (operates, operated, operating), record (records, recorded, recording), advise (advises, advised, advising), express (expresses, expressed, expressing), mention (mentions, mentioned, mentioning), speech (speeches), suggest (suggests, suggested, suggesting), warn (warns, warned, warning)
+- `a2-words-whats-new` What's New (10): fashion (fashions), popular, recommend (recommends, recommended, recommending), review (reviews, reviewed, reviewing), style (styles), international, negative, positive, recent, sudden
 
 **Grammar**
 
@@ -335,6 +341,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a2-words-school-and-work-tasks` Tasks at School and Work (12): classmate (classmates), grammar, translate (translates, translated, translating), task (tasks), report (reports, reported, reporting), achieve (achieves, achieved, achieving), challenge (challenges, challenged, challenging), compete (competes, competed, competing), position (positions), require (requires, required, requiring), support (supports, supported, supporting), master (masters)
 - `a2-words-subjects-and-exams` Subjects and Exams (13): biology, chemistry, physics, geography, literature, law (laws), drama, education, term (terms), grade (grades), exam (exams), mark (marks), pass (passes, passed, passing)
 - `a2-words-learning-and-truth` Learning and the Truth (13): knowledge, ability (abilities), attention, effort (efforts), focus (focuses, focused, focusing), method (methods), progress, truth, lie (lies, lied, lying), false, opinion (opinions), prove (proves, proved, proving), trust (trusts, trusted, trusting)
+- `a2-words-papers-and-forms` Papers and Forms (9): copy (copies, copied, copying), correct (corrects, corrected, correcting), instruction (instructions), note (notes), repeat (repeats, repeated, repeating), calendar (calendars), form (forms), sign (signs, signed, signing), stamp (stamps)
 - `a2-words-ambitions` Ambitions (11): become (becomes, became, becoming), succeed (succeeds, succeeded, succeeding), success (successes), fail (fails, failed, failing), improve (improves, improved, improving), university (universities), college (colleges), graduate (graduates, graduated, graduating), course (courses), ambition (ambitions), hard-working
 
 **Grammar**
@@ -395,6 +402,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-community-actions` | vocabulary | 3 | `a2-words-neighborhood` |
 | `a2-words-people-around` | vocabulary | 3 | `a2-words-community-actions` |
 | `a2-words-rules-and-leaders` | vocabulary | 3 | `a2-words-people-around` |
+| `a2-words-growing-up-and-community` | vocabulary | 3 | `a2-words-rules-and-leaders` |
 | `a2-words-describing-places` | vocabulary | 3 | `a2-words-people-around` |
 | `a2-words-pronouns` | vocabulary | 3 | `pre-a1-words-my-and-your` |
 | `comparatives-and-superlatives` (existing) | grammar | 3 | `adjectives-and-adverbs` |
@@ -406,6 +414,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-ingredients` | vocabulary | 4 | `a2-words-cooking` |
 | `a2-words-taste` | vocabulary | 4 | `a2-words-ingredients` |
 | `a2-words-quantities` | vocabulary | 4 | `a2-words-taste` |
+| `a2-words-eating-out-and-meeting-people` | vocabulary | 4 | `a2-words-quantities` |
 | `quantifiers-a-few-and-a-little` | grammar | 4 | `some-and-any`, `a2-words-quantities` |
 | `writing-steps-in-order` | writing | 4 | `imperatives`, `joining-with-and-but-or` |
 | `writing-a-recipe` | writing | 4 | `writing-steps-in-order`, `quantifiers-a-few-and-a-little` |
@@ -415,6 +424,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-fit-and-brave` | vocabulary | 5 | `a2-words-movement` |
 | `a2-words-games` | vocabulary | 5 | `a2-words-movement` |
 | `a2-words-music-and-shows` | vocabulary | 5 | `a2-words-games` |
+| `a2-words-news-shows-and-books` | vocabulary | 5 | `a2-words-music-and-shows` |
 | `a2-words-adverbs` | vocabulary | 5 | `a2-words-games` |
 | `adverbs-of-manner` | grammar | 5 | `adjectives-before-nouns`, `a2-words-adverbs` |
 | `could-for-past-ability` | grammar | 5 | `can-for-ability`, `past-simple-irregular` |
@@ -430,6 +440,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-places-to-visit` | vocabulary | 7 | `a2-words-holidays` |
 | `a2-words-trips-and-history` | vocabulary | 7 | `a2-words-places-to-visit` |
 | `a2-words-wars-and-disasters` | vocabulary | 7 | `a2-words-trips-and-history` |
+| `a2-words-countries-and-directions` | vocabulary | 7 | `a2-words-wars-and-disasters` |
 | `a2-words-transport` | vocabulary | 7 | `a2-words-places-to-visit` |
 | `a2-words-future` | vocabulary | 7 | `a2-words-transport` |
 | `be-going-to` | grammar | 7 | `present-continuous`, `a2-words-holidays` |
@@ -450,6 +461,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-materials` | vocabulary | 9 | `a2-words-things-we-buy` |
 | `a2-words-money-and-things-we-use` | vocabulary | 9 | `a2-words-money` |
 | `a2-words-business-and-work` | vocabulary | 9 | `a2-words-money-and-things-we-use` |
+| `a2-words-money-and-numbers` | vocabulary | 9 | `a2-words-business-and-work` |
 | `too-and-enough` | grammar | 9 | `adjectives-before-nouns`, `a2-words-quantities` |
 | `one-and-ones` | grammar | 9 | `too-and-enough` |
 | `writing-a-message-to-a-shop` | writing | 9 | `writing-a-short-note`, `too-and-enough` |
@@ -458,6 +470,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-communication` | vocabulary | 10 | `a2-words-using-tech` |
 | `a2-words-machines` | vocabulary | 10 | `a2-words-communication` |
 | `a2-words-machines-and-messages` | vocabulary | 10 | `a2-words-machines` |
+| `a2-words-whats-new` | vocabulary | 10 | `a2-words-machines-and-messages` |
 | `present-perfect-with-just-already-and-yet` | grammar | 10 | `present-perfect-with-ever-and-never`, `a2-words-machines` |
 | `writing-an-email-to-a-friend` | writing | 10 | `writing-a-short-note`, `past-simple-irregular` |
 | `a2-words-festivals` | vocabulary | 11 | `a1-words-parties` |
@@ -474,6 +487,7 @@ Words so common that passages of every theme need them, taught in four extra bat
 | `a2-words-school-and-work-tasks` | vocabulary | 12 | `a2-words-work-life` |
 | `a2-words-subjects-and-exams` | vocabulary | 12 | `a2-words-school-and-work-tasks` |
 | `a2-words-learning-and-truth` | vocabulary | 12 | `a2-words-subjects-and-exams` |
+| `a2-words-papers-and-forms` | vocabulary | 12 | `a2-words-learning-and-truth` |
 | `a2-words-ambitions` | vocabulary | 12 | `a2-words-work-life` |
 | `subject-and-object-questions` | grammar | 12 | `wh-questions`, `past-simple-questions-and-negatives` |
 | `writing-about-your-dream-job` | writing | 12 | `writing-about-future-plans`, `expanding-with-because-but-so` |

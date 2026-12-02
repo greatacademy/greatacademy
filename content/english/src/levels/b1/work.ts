@@ -697,12 +697,12 @@ const office = vocabularyTopic({
   id: "b1-words-office",
   title: t("The Office", "办公室"),
   summary: t(
-    "Documents, folders and forms; signatures, signing and stamps; memos, calendars and reminders; invoices, staplers and drawers.",
-    "文件、文件夹和表格；签名、签署和邮票；备忘录、日历和提醒；发票、订书机和抽屉。",
+    "Documents, folders and drawers; signatures; memos and reminders; invoices and staplers; procedures.",
+    "文件、文件夹和抽屉；签名；备忘录和提醒；发票和订书机；程序。",
   ),
   intro: t(
-    "In an office, you fill in a **form**, **sign** a **document**, put it in a **folder** and keep it in a **drawer**. These words help you talk about the papers and things you use at a desk.",
-    "在办公室里，你填 **form**（表格），在 **document**（文件）上 **sign**（签名），把它放进 **folder**（文件夹），再收进 **drawer**（抽屉）。这些词帮你谈论办公桌上用到的文件和用品。",
+    "In an office, you put your **signature** on a **document**, join the pages with a **stapler**, put it in a **folder** and keep it in a **drawer**. These words help you talk about the papers, tools and **procedures** of a desk job.",
+    "在办公室里，你在 **document**（文件）上写下 **signature**（签名），用 **stapler**（订书机）订好，放进 **folder**（文件夹），收进 **drawer**（抽屉）。这些词帮你谈论办公室工作的文件、工具和 **procedures**（程序）。",
   ),
   prerequisites: ["b1-words-workplace"],
   words: [
@@ -721,13 +721,6 @@ const office = vocabularyTopic({
       "document drawer",
     ),
     word(
-      "form forms",
-      "an official paper with spaces where you write information",
-      "表格",
-      "Please fill in this {form}.|stamp drawer | You can download the application {form} from our website.|stapler drawer | I had to fill in three {forms} at the bank.|staplers drawers",
-      "document memo",
-    ),
-    word(
       "signature signatures",
       "your name written in your own special way",
       "签名",
@@ -735,32 +728,11 @@ const office = vocabularyTopic({
       "stamp form",
     ),
     word(
-      "sign signs signed signing",
-      "to write your name on something",
-      "签名；签署",
-      "Please {sign} here: write your name with this pen. | She {signed} the contract with a blue pen.|stamped folded | {Sign} your name on the line in your own handwriting.|Stamp Fold",
-      "stamp fold",
-    ),
-    word(
-      "stamp stamps",
-      "a small piece of paper you stick on a letter to pay for the post; a tool that prints a mark",
-      "邮票；图章",
-      "I need a {stamp} for this letter to pay for the post.|memo signature | He collects {stamps} from all over the world.|memos invoices | The officer put a {stamp} in my passport.|memo drawer",
-      "signature memo",
-    ),
-    word(
       "memo memos",
       "a short official note sent to people in an office",
       "备忘录；便函",
       "The boss sent a {memo} to everyone in the office.|stapler drawer | Did you read the {memo} about the new rules?|stapler drawer | I get too many {memos} at work.|staplers drawers",
       "reminder document",
-    ),
-    word(
-      "calendar calendars",
-      "a page or a list that shows the days, weeks and months of a year",
-      "日历",
-      "I marked her birthday on the {calendar}.|stapler drawer | Let me check my {calendar}. Yes, I'm free on Friday.|stapler stamp | We gave our clients {calendars} with a photo of the city for each month.|staplers invoices",
-      "reminder memo",
     ),
     word(
       "reminder reminders",
@@ -790,35 +762,39 @@ const office = vocabularyTopic({
       "The scissors are in the top {drawer}.|invoice memo | She opened the {drawer} and took out a pen.|invoice memo | My desk has three {drawers} that slide in and out.|invoices memos",
       "folder stapler",
     ),
+    word(
+      "procedure procedures",
+      "the correct way of doing something, step by step",
+      "程序；步骤",
+      "Follow the safety {procedure} if the fire alarm rings. | The {procedure} for getting a library card is simple: fill in a form and show your ID. | What's the {procedure} if I lose my key?",
+      "stapler drawer",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Sign* is a verb, and *signature* is the noun: you *sign* a letter and put your *signature* on it. You *fill in* a *form* and *pay* an *invoice*. Look at the verb before the gap.",
-        "*sign* 是动词，*signature* 是名词：你 *sign* 一封信，在上面留下 *signature*。*fill in* 搭配 *form*，*pay* 搭配 *invoice*。看空格前的动词。",
+        "You *put* your *signature* on a paper, you *pay* an *invoice*, and you *follow* a *procedure*. Look at the verb before the gap.",
+        "签名用 *put* your *signature*，付发票用 *pay* an *invoice*，遵守程序用 *follow* a *procedure*。看空格前的动词。",
       ),
       meaning: t(
         "A *memo* is a short note sent to people in an office, while a *reminder* is anything that helps you remember, such as an alarm on your phone. Check whether the meaning says sent to people or helps you remember.",
-        "*memo* 是发给办公室同事的简短通知，*reminder* 是任何帮你记住事情的东西，比如手机闹钟。看释义说的是发给大家，还是帮你记住。",
+        "*memo* 是发给办公室同事的简短通知，*reminder* 是任何帮你记住事情的东西，比如手机闹钟。看释义说的是发给别人，还是帮你记住。",
       ),
       spell: t(
-        "The *g* in *sign* is silent, but you hear it in *signature*. *Calendar* ends in *-ar*, not *-er*.",
-        "*sign* 里的 *g* 不发音，但 *signature* 里要读出来。*calendar* 结尾是 *-ar*，不是 *-er*。",
+        "The *g* of *sign* is heard in *signature*. *Procedure* ends in -dure.",
+        "*sign* 里的 g 在 *signature* 中要读出来。*procedure* 以 -dure 结尾。",
       ),
     },
     notes: `
       document|reading and signing;a passport;a file on a computer|a document is a paper or file with official information; a folder is where you keep documents|document 是文件；folder 是文件夹|stapler/staplers=a stapler is a tool for joining paper, not a paper you read and sign=stapler 是订书机，不是要读的文件;drawer/drawers=a drawer is a box in a desk, not a paper with information=drawer 是抽屉，不是文件|an official document · save a document|short form *doc*|简写 *doc*
       folder|notes kept together;photos on a computer;the top shelf|a folder is a cover or a computer place for keeping files; a document is the file itself|folder 是文件夹；document 是文件本身|stamp=a stamp goes on a letter or in a passport, you do not keep notes in it=stamp 是邮票或图章，不能装笔记;signature/signatures=a signature is your name written your way, not a place for notes=signature 是签名，不是放笔记的地方;invoice=an invoice is a bill, not a place for photos=invoice 是发票，不是放照片的地方;reminders=reminders help you remember, they are not things on a shelf=reminder 是提醒，不是架上的东西|a new folder · keep in a folder|*fold* + *-er*|*fold* 加 *-er*
-      form|filling in;an application from a website;three at the bank|a form is a paper with spaces for information; a document is any official paper|form 是表格；document 是文件|stamp=a stamp goes on a letter, it has no spaces to fill in=stamp 是邮票，没有空格可填;drawer/drawers=a drawer is a box in a desk, not a paper you fill in=drawer 是抽屉，不是表格;stapler/staplers=a stapler joins paper, you cannot download it or fill it in=stapler 是订书机，不能下载或填写|fill in a form · an application form|also means shape or kind|也指形式、形状
       signature|the bottom of a page;a manager's name on a letter;500 people|a signature is your name written your way; a stamp is a printed mark|signature 是签名；stamp 是图章|stapler/staplers=a stapler is a tool, not a name you write=stapler 是订书机，不是签名;drawer/drawers=a drawer is a box in a desk, not a name you write=drawer 是抽屉，不是签名|your signature · collect signatures|*g* is heard in *signature*|*signature* 里 *g* 要读
-      sign|writing your name with a pen;a contract;your own handwriting|to sign is to write your name on something; to stamp is to print a mark on it|sign 是签名；stamp 是盖章|stamp/stamped/Stamp=to stamp is to print a mark with a tool, not to write your name with a pen=stamp 是盖章，不是用笔写名字;fold/folded/Fold=to fold paper is to bend it, not to write your name=fold 是折叠，不是签名|sign here · sign a contract|silent *g*|*g* 不发音
-      stamp|paying for the post;collecting from all over the world;a passport|a stamp pays for the post or is a printed mark; a signature is your written name|stamp 是邮票、图章；signature 是签名|memo/memos=a memo is a short office note, not something that pays for the post=memo 是便函，不能付邮费;signature=a signature is your written name, not something you stick on a letter=signature 是签名，不贴在信上;invoices=invoices are bills, people do not collect them from all over the world=invoice 是账单，不是收藏品;drawer=a drawer is a box in a desk, not a mark in a passport=drawer 是抽屉，不是护照上的章|a stamp for a letter · collect stamps|also a verb: to stamp|也是动词：盖章
       memo|the boss writing to everyone;new rules;too many at work|a memo is a short note sent in an office; a reminder is anything that helps you remember|memo 是便函；reminder 是提醒|stapler/staplers=a stapler is a tool, the boss does not send it to everyone=stapler 是订书机，老板不会把它发给大家;drawer/drawers=a drawer is a box in a desk, you do not read it=drawer 是抽屉，不能阅读|send a memo · a memo about|short for *memorandum*|*memorandum* 的简写
-      calendar|a birthday marked;being free on Friday;a photo for each month|a calendar shows the days and months; a reminder helps you remember one thing|calendar 是日历；reminder 是提醒|stapler/staplers=a stapler joins paper, it does not show the days=stapler 是订书机，不显示日期;drawer=a drawer is a box in a desk, not a page of days=drawer 是抽屉，不是日历;stamp=a stamp goes on a letter, it does not show when you are free=stamp 是邮票，不显示你哪天有空;invoices=invoices are bills, not pages for each month=invoice 是账单，不是每月一页的日历|on the calendar · check my calendar|*-ar*, not *-er*|结尾是 *-ar*，不是 *-er*
       reminder|the dentist on a phone;a meeting at ten;late library books|a reminder helps you remember; a memo is an office note sent to people|reminder 是提醒；memo 是便函|stapler/staplers=a stapler joins paper, it does not help you remember=stapler 是订书机，不能提醒你;drawer/drawers=a drawer is a box in a desk, it does not help you remember=drawer 是抽屉，不能提醒你|set a reminder · a reminder about|verb *remind* + *-er*|动词 *remind* 加 *-er*
       invoice|paying within thirty days;800 yuan from a plumber;bills kept in a folder|an invoice lists work done and the price; a form has spaces you fill in|invoice 是发票、账单；form 是表格|stapler/staplers=a stapler is a tool, not a bill to pay=stapler 是订书机，不是账单;drawer/drawers=a drawer is a box in a desk, not a bill a plumber sends=drawer 是抽屉，不是账单|pay an invoice · send an invoice|*-oice*, like *voice*|结尾 *-oice*，和 *voice* 一样
       stapler|joining pages;more staples;pages joined|a stapler joins paper with metal; a folder keeps papers|stapler 是订书机；folder 是文件夹|calendar=a calendar shows the days, it does not join pages=calendar 是日历，不能订纸;invoice=an invoice is a bill, it does not join pages=invoice 是账单，不能订纸;signature=a signature is your name, not a tool for joining pages=signature 是签名，不是订书工具|borrow a stapler · staple the pages|*staple* + *-r*|*staple* 加 *-r*
       drawer|scissors at the top;a pen taken out;sliding in and out|a drawer is a box that slides in and out of a desk; a folder holds papers|drawer 是抽屉；folder 是文件夹|invoice/invoices=an invoice is a bill, not a box in a desk=invoice 是账单，不是抽屉;memo/memos=a memo is a note, not part of a desk that slides=memo 是便函，不是会滑动的抽屉|the top drawer · open the drawer|*draw* + *-er*: you draw it out|*draw* 加 *-er*：拉出来的东西
+      procedure|a fire alarm;getting a library card;losing a key|a procedure is the right way to do something, step by step; a drawer is a box that slides in a desk|procedure 是程序；drawer 是抽屉|stapler=a stapler is a tool that joins paper, not steps you follow in a fire=stapler 是订书机，不是火警时要遵循的步骤;drawer=a drawer is a box in a desk, not the way to get a library card=drawer 是抽屉，不是办借书证的步骤|follow the procedure · the procedure for|*procedure* ends in -dure, like *adventure* ends in -ture|*procedure* 以 -dure 结尾
     `,
   },
 });

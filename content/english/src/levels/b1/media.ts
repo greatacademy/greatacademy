@@ -12,12 +12,12 @@ const news = vocabularyTopic({
   id: "b1-words-news",
   title: t("The News", "新闻"),
   summary: t(
-    "Bulletins, newspapers and magazines; articles and headlines; reporters and editors; channels and broadcasts; announcing, publishing and the press.",
-    "新闻简报、报纸和杂志；文章和标题；记者和编辑；频道和广播；宣布、出版和新闻界。",
+    "Bulletins and headlines; reporters and editors; channels and broadcasts; announcing; journals and brochures.",
+    "新闻简报和标题；记者和编辑；频道和广播；宣布；期刊和宣传册。",
   ),
   intro: t(
-    "A **reporter** wrote the **article**, its **headline** was on the front page of every **newspaper**, and the TV news **bulletin** **announced** it on every **channel**. These words help you follow and talk about the news.",
-    "一位 **reporter**（记者）写了这篇 **article**（文章），它的 **headline**（标题）登上了每份 **newspaper**（报纸）的头版，电视新闻 **bulletin**（简报）也在每个 **channel**（频道）上 **announced**（宣布）了这件事。这些词帮你关注和谈论新闻。",
+    "A **reporter** found the story, an **editor** wrote the **headline**, and the evening **bulletin** **announced** it on every **channel**. These words help you follow the news and the other things people **broadcast** and print, from a medical **journal** to a travel **brochure**.",
+    "一位 **reporter**（记者）发现了这条新闻，**editor**（编辑）写了 **headline**（标题），晚间 **bulletin**（新闻简报）在每个 **channel**（频道）上 **announced**（宣布）了它。这些词帮你关注新闻，以及人们 **broadcast**（播出）和印出的其他东西，从医学 **journal**（期刊）到旅游 **brochure**（宣传册）。",
   ),
   prerequisites: ["a2-words-communication"],
   words: [
@@ -27,27 +27,6 @@ const news = vocabularyTopic({
       "新闻简报",
       "I heard about the accident on the six o'clock news {bulletin} on the radio.|headline article | The radio station has a short news {bulletin} every hour. | There will be more news in our next {bulletin}, at nine o'clock on this channel.",
       "headline article",
-    ),
-    word(
-      "newspaper newspapers",
-      "large printed sheets of paper with news, sold every day or every week",
-      "报纸",
-      "My grandfather reads the printed {newspaper}, full of today's news, every morning. | The story was on the front page of every daily {newspaper}. | Fewer people buy printed daily {newspapers} these days.|magazines websites",
-      "magazine website",
-    ),
-    word(
-      "magazine magazines",
-      "a thin book with pictures and stories that comes out every week or month",
-      "杂志",
-      "She reads a fashion {magazine} every month. | I found the recipe in a cooking {magazine} with lots of photos, which comes out every month. | There are old monthly {magazines} with photos in the waiting room.|newspapers novels",
-      "newspaper novel",
-    ),
-    word(
-      "article articles",
-      "a piece of writing in a newspaper, a magazine or on a website",
-      "文章",
-      "I read the whole {article} about sleep, all three pages of it. | She writes long {articles} for the school magazine.|headlines bulletins | The {article}, in its third paragraph, says that sugar is bad for your brain.",
-      "headline bulletin",
     ),
     word(
       "headline headlines",
@@ -92,48 +71,45 @@ const news = vocabularyTopic({
       "publish whisper",
     ),
     word(
-      "publish publishes published publishing",
-      "to print a book, a magazine or a newspaper, or put writing online, for people to read",
-      "出版；发表",
-      "Her first book was {published} in 2020, and it's in every bookshop.|announced broadcast | The newspaper {published} a story about the school on page three.|announced broadcast | The website {publishes} new articles every day.|announces broadcasts",
-      "announce broadcast",
+      "journal journals",
+      "a magazine about one subject, often for experts; a book you write in about your day",
+      "期刊；日志",
+      "Scientists wrote about the new medicine in a medical {journal}. | She keeps a {journal} and writes in it every night. | The {journal} comes out four times a year.",
+      "headline channel",
     ),
     word(
-      "press",
-      "newspapers and magazines, and the people who write for them; to push",
-      "新闻界；按",
-      "The singer refused to talk to the {press}, the reporters from the newspapers. | {Press} the green button down with your finger to start.|kick wash | The story was in the {press}, in every newspaper, for weeks.",
-      "crowd audience",
+      "brochure brochures",
+      "a small thin book with pictures that tells you about a place or a product",
+      "小册子；宣传册",
+      "We looked at the hotel {brochure} and chose a room with a sea view. | The travel {brochure} has photos of every beach. | Take a free {brochure} about the museum at the door.",
+      "editor reporter",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Publish* and *broadcast* both send news out to people, but you *publish* writing in print or online, and you *broadcast* a program on TV or radio. Look for paper and websites, or for TV and radio.",
-        "*publish* 和 *broadcast* 都是把新闻传给大家，但 *publish* 是印刷或在网上发表文字，*broadcast* 是在电视或广播里播出节目。留意句中是纸和网站，还是电视和广播。",
+        "*Announce* and *broadcast* both send news out to people, but you *announce* news by telling it, and you *broadcast* a program on TV or radio. Look for TV and radio, or for who tells the news.",
+        "*announce* 和 *broadcast* 都是把消息告诉大家，但 *announce* 是宣布，*broadcast* 是在电视或广播上播出节目。看句子里有没有电视、广播，或者是谁宣布消息。",
       ),
       meaning: t(
         "*Reporter* and *editor* both work on the news, but a *reporter* goes out to find the story and write it, and an *editor* decides what goes in and checks it. Check whether the meaning finds the news or chooses it.",
-        "*reporter* 和 *editor* 都做新闻工作，但 *reporter* 出去找新闻、写新闻，*editor* 决定登什么并负责把关。看清释义说的是找新闻，还是挑选新闻。",
+        "*reporter* 和 *editor* 都做新闻，但 *reporter* 出去找新闻、写新闻，*editor* 决定登什么并检查稿子。看释义说的是找新闻还是挑新闻。",
       ),
       spell: t(
-        "*Broadcast* stays the same in the past: *broadcast*, not *broadcasted*; *bulletin* ends in -in, not -en.",
-        "*broadcast* 的过去式不变：*broadcast*，不是 *broadcasted*；*bulletin* 以 -in 结尾，不是 -en。",
+        "*Broadcast* stays the same in the past: *broadcast*, not *broadcasted*; *bulletin* ends in -in, not -en, and *brochure* says its ch like sh.",
+        "*broadcast* 的过去式不变：*broadcast*，不是 *broadcasted*；*bulletin* 以 -in 结尾，不是 -en；*brochure* 的 ch 读作 sh。",
       ),
     },
     notes: `
       bulletin|the six o'clock news on the radio;short news every hour on a radio station;more news at nine on this channel|a bulletin is a short news program; a headline is the title of a printed story|bulletin 是新闻简报；headline 是标题|headline/headlines=a headline is the title of a printed story, not a program you hear=headline 是印出来的新闻标题，不是听的节目;article/articles=an article is a piece of writing, not a program on radio or TV=article 是一篇文字，不是广播电视节目|a news bulletin · the six o'clock bulletin|also a short printed notice: a school bulletin|也指印出来的简短通告：a school bulletin
-      newspaper|today's news printed every morning;the front page of every daily one;printed daily news fewer people buy|a newspaper comes out every day with the news; a magazine comes out every week or month|newspaper 是报纸；magazine 是杂志|magazine/magazines=a magazine comes out every week or month with pictures, not every day with the news=magazine 每周或每月出一期，不是每天的新闻;website/websites=a website is on the internet, not printed on paper=website 在网上，不是印在纸上|a daily newspaper · read the newspaper|news + paper, one word|news 加 paper，写成一个词
-      magazine|fashion every month;recipes with photos every month;old monthly ones in a waiting room|a magazine is a thin book with pictures, often monthly; a novel is a long story|magazine 是杂志；novel 是小说|newspaper/newspapers=a newspaper comes out every day with the news, not every month with photos=newspaper 每天出新闻，不是每月一期带照片的;novel/novels=a novel is a long story in a book, not a thin book with pictures every month=novel 是长篇小说，不是每月出的薄画册|a fashion magazine · a monthly magazine|stress at the end: *ma-ga-ZINE*|重音在最后：*ma-ga-ZINE*
-      article|three pages about sleep;long writing for the school magazine;a third paragraph about sugar|an article is a piece of writing; a headline is only its title|article 是文章；headline 是标题|headline/headlines=a headline is only the title in big letters, not pages of writing=headline 只是大字标题，不是几页文字;bulletin/bulletins=a bulletin is a short news program you hear, not writing you read=bulletin 是听的新闻简报，不是读的文字|write an article · a newspaper article|in grammar, *a* and *the* are also called articles|语法里 *a* 和 *the* 也叫 article（冠词）
       headline|big letters at the top;stories known around the world;titles read instead of whole articles|a headline is the title in large letters; an article is the whole piece|headline 是标题；article 是文章|article/articles=an article is the whole piece of writing, not just the title in big letters=article 是整篇文字，不只是大字标题;chapter/chapters=a chapter is part of a book, not the title of a news story=chapter 是书的一章，不是新闻标题|make headlines · a front-page headline|head + line, one word|head 加 line，写成一个词
       reporter|someone asking the mayor questions in the street;people waiting outside a hospital for news;someone going to matches and writing about them|a reporter goes out to find news; an editor decides what goes in|reporter 是记者；editor 是编辑|editor/editors=an editor stays in the office and decides what goes in, and does not go out to find the news=editor 在办公室决定登什么，不出去找新闻;viewer/viewers=a viewer watches the news on TV and does not find it out=viewer 是看新闻的观众，不去采访新闻|a news reporter · a sports reporter|verb *report*|动词 *report*
       editor|someone who decided on the front page;someone who chooses every story in a magazine;people who check and correct articles|an editor decides and checks what goes in; a reporter writes stories|editor 是编辑；reporter 是记者|reporter/reporters/Reporters=a reporter finds the news and writes it, but does not choose what goes in or correct others' work=reporter 找新闻写新闻，但不决定登什么，也不改别人的稿;viewer/viewers/Viewers=a viewer watches TV and does not decide what goes in a magazine=viewer 是看电视的人，不决定杂志登什么|the editor of · a newspaper editor|verb *edit*|动词 *edit*
       channel|something you change to with the remote;sport all day and all night;two hundred with their own numbers|a channel is a TV station; a program is one show|channel 是频道；program 是节目|program/programs=a program is one show, not a station that shows them all day=program 是一个节目，不是全天播放的电视台;bulletin/bulletins=a bulletin is one short news program, not a station you change to=bulletin 是一段简短新闻，不是可以换过去的频道|change the channel · a sports channel|*channel* also means a narrow sea: the English Channel|*channel* 也指海峡：the English Channel
       broadcast|a match live on TV;a speech on every channel;a radio station since 1950|to broadcast is to send out on TV or radio; to publish is to print or put online|broadcast 是播出；publish 是出版|publish/published/publishing=to publish is to print or put writing online, not to send out a program on TV or radio=publish 是印刷或在网上发表文字，不是在电视广播里播出;print/printed/printing=to print is to put words on paper, not on TV or radio=print 是印在纸上，不是在电视或广播里|broadcast live · a live broadcast|past is *broadcast*|过去式是 *broadcast*
       announce|news told to everyone in the hall;a winner told to the whole audience;a new phone shown to the world|to announce is to tell people officially; to whisper is to speak quietly|announce 是宣布；whisper 是低声说|publish/published=to publish is to print a book or writing, not to tell everyone news out loud=publish 是出版文字，不是当众宣布消息;whisper/whispered=to whisper is to speak very quietly to one person, not to tell everyone officially=whisper 是对一个人低声说，不是正式告诉大家|announce the winner · announce that|noun *announcement*|名词 *announcement*
-      publish|a book in every bookshop;a story on page three of a newspaper;new articles on a website|to publish is to print or put writing online; to announce is to tell people news|publish 是出版、发表；announce 是宣布|announce/announced/announces=to announce is to tell people news, not to print a book or writing=announce 是宣布消息，不是印刷书或文字;broadcast/broadcasts=to broadcast is to send out on TV or radio, not to print a book or a newspaper story=broadcast 是在电视广播里播出，不是印刷书报|publish a book · be published|a company that publishes books is a *publisher*|出版书的公司叫 *publisher*
-      press|reporters from the newspapers;a green button pushed with a finger;every newspaper for weeks|the press is newspapers and reporters; a crowd is many people in one place|press 是新闻界、按；crowd 是人群|crowd/crowds=a crowd is many people in one place, not newspapers or reporters=crowd 是一群人，不是报纸或记者;audience=an audience watches a show and does not write the news=audience 是看演出的人，不写新闻;kick/Kick=you kick with your foot, not push a button with your finger=kick 是用脚踢，不是用手指按按钮;wash/Wash=washing makes something clean and does not start a machine=wash 是洗干净，不能启动机器|the press · press the button|*the press* always has *the*|*the press* 总带 *the*
+      journal|a medical one for scientists;writing every night;four times a year|a journal is a magazine for experts, or a book you write in; a headline is the title of a news story|journal 是期刊或日志；headline 是标题|headline=a headline is the big title above a news story, not a magazine scientists write in=headline 是标题，不是科学家写文章的刊物;channel=a channel is a TV station, not a book you write in every night=channel 是电视频道，不是每晚写的本子|keep a journal · a medical journal|*journal* starts with *jour*, the French for day|*journal* 以 *jour* 开头，法语里是“日”
+      brochure|choosing a hotel room;photos of beaches;free at the museum door|a brochure is a small book with pictures about a place; an editor is a person who checks writing|brochure 是宣传册；editor 是编辑|editor=an editor is a person who checks writing, not a book you take at the door=editor 是编辑，不是门口取的小册子;reporter=a reporter is a person who writes the news, not a small book with photos=reporter 是记者，不是有照片的小册子|a travel brochure · a free brochure|*brochure* has ch said like sh: bro · SHURE|*brochure* 的 ch 读作 sh
     `,
   },
 });
@@ -476,22 +452,15 @@ const events = vocabularyTopic({
   id: "b1-words-describing-events",
   title: t("Describing Events", "描述事件"),
   summary: t(
-    "Recent and current events; national, international and official news; shocking, unexpected and sudden events; major and minor; positive and negative.",
-    "最近的和当前的事件；全国的、国际的和官方的消息；令人震惊的、出乎意料的和突然的事件；重大的和次要的；正面的和负面的。",
+    "Current and previous; national and official; shocking and unexpected; major and minor; unique.",
+    "现在的和以前的；全国的和官方的；令人震惊的和意外的；重大的和次要的；独一无二的。",
   ),
   intro: t(
-    "A **sudden** storm, **shocking** pictures on the **national** news and an **unexpected** result: some events are **major** and some **minor**, some **positive** and some **negative**. These words help you describe news and events.",
-    "**sudden**（突然的）暴风雨、**national**（全国的）新闻里 **shocking**（令人震惊的）画面、一个 **unexpected**（出乎意料的）结果：有些事 **major**（重大），有些 **minor**（次要），有些 **positive**（积极），有些 **negative**（消极）。这些词帮你描述新闻和事件。",
+    "The **official** report on the **national** news gave **shocking** numbers: this year's flood was **major**, much worse than the **previous** one, and an **unexpected** event in a **unique** place. These words help you describe news and events.",
+    "全国（**national**）新闻上的 **official**（官方）报告给出了 **shocking**（令人震惊的）数字：今年的洪水是 **major**（重大的），比 **previous**（上一次）严重得多，是发生在一个 **unique**（独特的）地方的 **unexpected**（意外的）事件。这些词帮你描述新闻和事件。",
   ),
   prerequisites: ["a2-words-events"],
   words: [
-    word(
-      "recent",
-      "happening a short time ago",
-      "最近的",
-      "In {recent} years, more people have started working from home. | This photo is {recent}: I took it just last week. | Prices have gone up in {recent} months.",
-      "old future",
-    ),
     word(
       "current",
       "happening now",
@@ -505,13 +474,6 @@ const events = vocabularyTopic({
       "全国的；国家的",
       "Today is our {national} holiday, so the schools in the whole country are closed. | She plays for the {national} team of her country. | The story was on the {national} news, all over the country.",
       "international local",
-    ),
-    word(
-      "international",
-      "between or among many countries",
-      "国际的",
-      "English is {international}: people use it in many countries. | The {international} airport, with flights to many countries, is an hour from the city. | She works for a big {international} company with offices in twenty countries.",
-      "national local",
     ),
     word(
       "official",
@@ -549,55 +511,45 @@ const events = vocabularyTopic({
       "major serious",
     ),
     word(
-      "sudden",
-      "happening quickly when you do not expect it",
-      "突然的",
-      "There was a {sudden} noise behind me, and I jumped. | The storm was very {sudden}: one minute it was sunny, the next it was raining. | Her {sudden} decision to leave surprised everyone.",
-      "slow planned",
+      "previous",
+      "coming before; earlier",
+      "以前的；先前的",
+      "I liked her {previous} book more than this one. | The {previous} owner of the house left an old piano. | As I said in my {previous} email, the meeting is on Monday.",
+      "current national",
     ),
     word(
-      "positive",
-      "good or useful; hopeful",
-      "积极的；正面的",
-      "Try to be {positive}. Things will get better. | The new rules have had a {positive} effect: everyone is happier. | We got lots of {positive} comments about the show, saying how good it was.",
-      "negative sad",
-    ),
-    word(
-      "negative",
-      "bad or harmful; not hopeful",
-      "消极的；负面的",
-      "Too much screen time has a {negative} effect on sleep, making it worse. | Don't be so {negative}! It might work. | She gave him some {negative} feedback about his mistakes.",
-      "positive happy",
+      "unique",
+      "being the only one of its kind",
+      "独一无二的",
+      "Every person's fingerprints are {unique}: no two are the same. | This old building is {unique}; there's nothing like it anywhere. | The island has {unique} animals that live nowhere else.",
+      "minor official",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Recent* and *current* are both about time, but *recent* means a short time ago, and *current* means happening now. Look for words like *last week* or *now*.",
-        "*recent* 和 *current* 都和时间有关，但 *recent* 是不久以前，*current* 是现在正在发生。留意句中的 *last week* 或 *now* 之类的词。",
+        "*Current* and *previous* are both about time, but *current* means happening now, and *previous* means the one before. Look for words like *now* or *before this one*.",
+        "*current* 和 *previous* 都和时间有关，但 *current* 是现在的，*previous* 是之前的那个。找 *now* 或 *before this one* 这样的词。",
       ),
       meaning: t(
-        "*National* and *international* both describe places, but *national* is about one whole country, and *international* is about many countries. Check whether the meaning names one country or many.",
-        "*national* 和 *international* 都和地域有关，但 *national* 说的是一整个国家，*international* 说的是许多国家之间。看清释义说的是一个国家还是很多国家。",
+        "*Major* and *minor* are opposites: *major* means big and important, *minor* means small and not serious. Check whether the meaning says important or not.",
+        "*major* 和 *minor* 意思相反：*major* 是重大的，*minor* 是小的、不严重的。看释义说的是重要还是不重要。",
       ),
       spell: t(
-        "*Unexpected* is un- plus *expected*; *official* has double f and ends in -cial, not -tial.",
-        "*unexpected* 是 un- 加 *expected*；*official* 双写 f，以 -cial 结尾，不是 -tial。",
+        "*Unexpected* is un- plus *expected*; *official* has double f and ends in -cial, not -tial; *unique* ends in -que.",
+        "*unexpected* 是 un- 加 *expected*；*official* 有两个 f，以 -cial 结尾，不是 -tial；*unique* 以 -que 结尾。",
       ),
     },
     notes: `
-      recent|years in which more people work from home;a photo taken just last week;months when prices went up|recent means a short time ago; old means a long time ago|recent 是最近的；old 是旧的|old=old means from a long time ago, not a short time ago=old 是很久以前的，不是不久以前;future=future means coming later, not something that has already happened=future 是将来的，不是已经发生的|in recent years · a recent photo|adverb *recently*|副词 *recently*
       current|the price of gold right now;the teacher we have now;the news happening now|current means happening now; recent means a short time ago|current 是当前的；recent 是最近的|recent=recent means a short time ago, not right now=recent 是不久前，不是现在;future=future means coming later, not happening now=future 是将来，不是现在|current events · the current price|*current* is also a flow of water or electricity|*current* 也指水流或电流
       national|schools closed in the whole country;the team of her country;news all over the country|national means of one whole country; local means of one small area|national 是全国的；local 是当地的|international=international means among many countries, not the whole of one country=international 是许多国家之间的，不是一个国家全国的;local=local means of one small area, not the whole country=local 是一个小地方的，不是全国的|a national holiday · the national team|noun *nation*|名词 *nation*
-      international|a language used in many countries;flights to many countries;offices in twenty countries|international means among many countries; national means of one country|international 是国际的；national 是全国的|national=national means of one country, not many=national 是一个国家的，不是很多国家的;local=local means of one small area, not many countries=local 是一个小地方的，不是很多国家的|an international airport · international news|inter- means between: between nations|inter- 表示“之间”：国与国之间
       official|a language chosen by the government;results the government tells everyone;school paper with the head teacher's name|official means decided or done by people in power; personal means private|official 是官方的；personal 是个人的|personal=personal means about one person's private life, not decided by people in power=personal 是个人私事的，不是掌权者决定的;secret=secret means hidden from others, not told to everyone by people in power=secret 是保密的，不是掌权者公开告知的|official language · an official letter|*an official* is also a person with an official job|*an official* 也指官员
       shocking|news of a terrible accident;how much food we throw away;flood pictures that made us cry|shocking means very surprising and upsetting; boring means not interesting|shocking 是令人震惊的；boring 是无聊的|boring=boring means not interesting, not surprising and upsetting=boring 是无聊，不是令人震惊又难过;nice=nice means pleasant, not upsetting=nice 是令人愉快的，不是令人难过的|shocking news · it's shocking how|*shocked* is how you feel; *shocking* is what makes you feel it|*shocked* 是人的感受；*shocking* 是让人震惊的事物
       unexpected|a visit without calling;a result nobody thought would happen;an answer that surprised us|unexpected means surprising because you didn't think it would happen; planned means arranged before|unexpected 是出乎意料的；planned 是计划好的|normal=normal means usual and expected, not surprising=normal 是平常的、意料之中的，不是出乎意料;planned=planned means arranged before, not something you didn't think would happen=planned 是事先安排好的，不是没想到的|completely unexpected · an unexpected visit|un- plus *expected*|un- 加 *expected*
       major|a problem that kills millions;ten cars crashing on a motorway;a city with millions of people|major means very large or important; minor means small|major 是重大的；minor 是次要的|minor=minor means small and not important, not very large=minor 是小而不重要的，不是很大的;small=small means little, not very large or important=small 是小的，不是很大或很重要|a major problem · a major city|*major* is also a main subject at university|*major* 也指大学主修专业
       minor|an injury that will be fine;just small changes;a problem easy to fix|minor means small and not important; serious means bad or important|minor 是轻微的；serious 是严重的|major=major means very large or important, not small and easy=major 是重大的，不是小而容易的;serious=serious means bad or important, not small and easy to fix=serious 是严重的，不是小而容易解决的|a minor injury · minor changes|*a minor* is also a person under 18|*a minor* 也指未成年人
-      sudden|a noise that made me jump;sun then rain in a minute;a decision that surprised everyone|sudden means happening quickly and unexpectedly; slow means taking a long time|sudden 是突然的；slow 是慢的|slow=slow means taking a long time, not happening quickly=slow 是慢慢来的，不是一下子发生的;planned=planned means decided before, not happening when you don't expect it=planned 是事先决定的，不是没想到就发生|a sudden noise · all of a sudden|*all of a sudden* means suddenly|*all of a sudden* 表示突然
-      positive|things that will get better;rules that made everyone happier;comments saying how good a show was|positive means good or hopeful; negative means bad|positive 是积极的；negative 是消极的|negative=negative means bad or not hopeful, the opposite of good=negative 是坏的、不抱希望的，和好的相反;sad=sad means unhappy, not hopeful or good=sad 是难过，不是充满希望或好的|a positive effect · stay positive|in a test, *positive* can mean the thing was found|检测里 *positive* 可指结果呈阳性
-      negative|sleep made worse by screens;thinking it won't work;feedback about mistakes|negative means bad or not hopeful; positive means good|negative 是消极的；positive 是积极的|positive=positive means good or hopeful, the opposite of bad=positive 是好的、有希望的，和坏的相反;happy=happy means feeling good, not bad or without hope=happy 是开心，不是坏的或没希望的|a negative effect · negative feedback|*negative* numbers are below zero|*negative* 数是小于零的数
+      previous|a book before this one;an owner who left a piano;an email already sent|previous means coming before; current means happening now|previous 是以前的；current 是现在的|current=current means now, but the sentences talk about one before this one=current 是现在的，可句子说的是之前那个;national=national means of a whole country, not coming before=national 是全国的，不是之前的|the previous owner · previous email|*previous* ends in -ious: pre · vi · ous|*previous* 以 -ious 结尾：pre · vi · ous
+      unique|no two fingerprints the same;nothing like it anywhere;animals that live nowhere else|unique means the only one of its kind; minor means small and not important|unique 是独一无二的；minor 是次要的|minor=minor means small and not important, not the only one of its kind=minor 是次要的，不是独一无二;official=official means from a government or leader, not found nowhere else=official 是官方的，不是别处没有|unique animals · truly unique|*unique* ends in -que, said like k: you · NEEK|*unique* 以 -que 结尾，读作 you · NEEK
     `,
   },
 });

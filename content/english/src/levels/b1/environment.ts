@@ -459,12 +459,12 @@ const action = vocabularyTopic({
   id: "b1-words-taking-action",
   title: t("Taking Action", "采取行动"),
   summary: t(
-    "Campaigns, protests and petitions; governments and bans; encouraging and persuading; the public and the community; awareness, responsibility and action.",
-    "运动、抗议和请愿；政府和禁令；鼓励和说服；公众和社区；意识、责任和行动。",
+    "Campaigns, protests and petitions; bans; persuading; movements and attempts; awareness and responsibility.",
+    "运动、抗议和请愿；禁令；说服；社会运动和尝试；意识和责任。",
   ),
   intro: t(
-    "Our **community** started a **campaign**: we wrote a **petition**, held a **protest** and **persuaded** the **government** to **ban** plastic bags. These words help you talk about how people work together to change things.",
-    "我们 **community**（社区）发起了一场 **campaign**（运动）：我们写了 **petition**（请愿书），举行了 **protest**（抗议），并 **persuaded**（说服）**government**（政府）**ban**（禁止）塑料袋。这些词帮你谈论人们怎样一起努力改变现状。",
+    "Our town started a **campaign**: we wrote a **petition**, held a **protest** and finally **persuaded** the mayor to **ban** plastic bags on our third **attempt**. These words help you talk about how a **movement** of people works together to change things.",
+    "我们镇发起了一场 **campaign**（运动）：我们写了 **petition**（请愿书），举行了 **protest**（抗议），在第三次 **attempt**（尝试）时终于 **persuaded**（说服）镇长 **ban**（禁止）塑料袋。这些词帮你谈论一群人如何结成 **movement**（运动），共同改变事情。",
   ),
   prerequisites: ["a2-words-community-actions"],
   words: [
@@ -490,13 +490,6 @@ const action = vocabularyTopic({
       "campaign protest",
     ),
     word(
-      "government governments",
-      "the group of people who rule a country",
-      "政府",
-      "The {government} of the country has promised to plant a million trees. | The {government} of Kenya has made a law that bans plastic bags. | The {government} plans to build more schools across the country.",
-      "community public",
-    ),
-    word(
       "ban bans banned banning",
       "to say officially that something must not be done or used; an order that does this",
       "禁止；禁令",
@@ -504,32 +497,11 @@ const action = vocabularyTopic({
       "encourage allow",
     ),
     word(
-      "encourage encourages encouraged encouraging",
-      "to give someone the confidence to do something; to make something more likely",
-      "鼓励",
-      "My teacher {encouraged} me to enter the competition and told me I could win.|persuaded banned | The city {encourages} people to use public transport with cheap tickets.|persuades bans | Low prices {encourage} people to buy more and make it more likely that they will.|persuade ban",
-      "persuade ban",
-    ),
-    word(
       "persuade persuades persuaded persuading",
       "to make someone agree to do something by giving reasons",
       "说服",
       "After an hour of good reasons, I {persuaded} my parents to let me go to the concert, though they had said no.|encouraged banned | Can you {persuade} him to come with us? Give him a good reason. | She's trying to {persuade} the school to stop using plastic cups by explaining the harm they do.",
       "encourage ban",
-    ),
-    word(
-      "public",
-      "for everyone; people in general",
-      "公共的；公众",
-      "The library is open to the {public}: anyone can go in. | Take {public} transport, such as buses and trains, instead of driving. | The park is a {public} place where everyone may go.",
-      "community government",
-    ),
-    word(
-      "community communities",
-      "the people who live in one area, or who share something",
-      "社区；群体",
-      "The whole {community}, all the people on our island, helped to clean the beach. | We have a strong {community} in our street: neighbors help each other. | A small {community} of people in the mountain villages was cut off by the floods.",
-      "public government",
     ),
     word(
       "awareness",
@@ -546,11 +518,18 @@ const action = vocabularyTopic({
       "awareness action",
     ),
     word(
-      "action actions",
-      "something that you do, especially to solve a problem",
-      "行动",
-      "We need to take {action} and do something now, before it's too late. | Stop talking about the problem and start doing something: we need {action}! | The government's {actions}, the things it has done, have reduced pollution.|campaigns responsibilities",
-      "campaign responsibility",
+      "attempt attempts attempted attempting",
+      "a try; to try to do something hard",
+      "尝试；试图",
+      "On his third {attempt}, he passed the driving test. | She {attempted} to climb the mountain, but the weather was too bad.|banned persuaded | They made no {attempt} to help us.",
+      "petition ban",
+    ),
+    word(
+      "movement movements",
+      "moving; a group of people working together to change something",
+      "动作；运动（社会运动）",
+      "I saw a small {movement} in the grass: it was a snake. | The women's {movement} fought for the right to vote. | Doctors watch the {movements} of the baby's arms and legs.|awarenesses responsibilities",
+      "awareness responsibility",
     ),
   ],
   teaching: {
@@ -561,26 +540,23 @@ const action = vocabularyTopic({
       ),
       meaning: t(
         "A *petition* is not a *protest*: a *petition* is a written request with many names on it, and a *protest* is people showing in public that they disagree. Check whether the meaning is something written or an event.",
-        "*petition* 不是 *protest*：*petition* 是签有许多名字的书面请求，*protest* 是人们公开表示反对的活动。看清释义说的是一份文件，还是一次活动。",
+        "*petition* 不是 *protest*：*petition* 是许多人签名的书面请求，*protest* 是人们公开表示反对。看释义说的是书面的东西还是一次活动。",
       ),
       spell: t(
-        "*Government* keeps the n of *govern* before -ment, gov-er-**n**-ment, and *campaign* ends in a silent g: cam-**paign**.",
-        "*government* 在 -ment 前保留 *govern* 的 n：gov-er-**n**-ment；*campaign* 结尾的 g 不发音：cam-**paign**。",
+        "*Campaign* ends in a silent g: cam-**paign**, and *movement* keeps the e of *move*: move-ment.",
+        "*campaign* 结尾的 g 不发音：cam-**paign**；*movement* 保留 *move* 的 e：move-ment。",
       ),
     },
     notes: `
       campaign|posters, talks and meetings to save a park;months of planned events against plastic bags;clean-water work planned over months|a campaign is a planned set of activities over time; a protest is one public event|campaign 是有计划的系列活动；protest 是一次公开抗议|protest/protests=protest is one event of people showing they disagree, not months of planned activities=protest 是一次表示反对的活动，不是几个月的系列计划;petition/petitions=petition is one written request with names, not a set of events over time=petition 是一份签名请求书，不是长期的一系列活动|cam · paign|a silent g: cam-paign, said like *pain*|g 不发音，-paign 读作 *pain*
       protest|thousands in the streets against an airport;shouting and signs outside the town hall;cuts to schools|to protest is to show in public that you disagree; to persuade is to change someone's mind with reasons|protest 是抗议；persuade 是说服|encourage/encouraged/encouraging=encourage means to give someone confidence, not to show in public that you disagree=encourage 是给人信心，不是公开表示反对;persuade/persuaded/persuading=persuade means to change someone's mind with reasons, not to shout in the streets against something=persuade 是用理由说服人，不是上街反对;petition=petition is a written request with names, not people shouting outside=petition 是签名请求书，不是外面喊口号的人;ban=ban is an order that says something is not allowed, not people shouting in public=ban 是禁令，不是公开喊口号的人群|pro · test|the noun is said *PRO-test*, the verb *pro-TEST*|名词重音在前，动词重音在后
       petition|5,000 names signed;300 names sent to the mayor;names added online|a petition is a written request signed by many people; a protest is people showing anger in public|petition 是请愿书；protest 是抗议活动|campaign/campaigns=campaign is a set of planned activities, not one paper with names on it=campaign 是一系列计划的活动，不是一张签名纸;protest/protests=protest is people showing in public that they disagree, not a paper people sign=protest 是公开表示反对，不是人们签字的纸|pe · ti · tion|sign a petition|sign a petition 是“签请愿书”
-      government|a country's promise of a million trees;a law against plastic bags in Kenya;schools across the country|the government is the group that rules a country; a community is the people of one area|government 是政府；community 是社区居民|community=community is the people who live in one area, not the group that rules a country=community 是一个地方的居民，不是治理国家的群体;public=public is ordinary people in general, not the group that makes laws=public 是普通大众，不是制定法律的群体|gov · ern · ment|govern + -ment: keep the n|govern 加 -ment，保留 n
       ban|cars out of the center;a fine for smoking in restaurants;fishing that nobody may do|to ban is to say officially that something must not be done; to allow is to let it happen|ban 是禁止；allow 是允许|encourage/encouraged=encourage means to make something more likely, the opposite of saying it must not be done=encourage 是鼓励，正好和禁止相反;allow/allowed=allow means to let something happen, the opposite of saying it must not happen=allow 是允许，正好和禁止相反;protest=protest is people showing they disagree, not an order that says no=protest 是表示反对的人群，不是禁令;petition=petition is a request with names, not an order that says no=petition 是签名请求，不是禁令|ban|ban, banned, banning: double n|banned、banning 双写 n
-      encourage|a teacher saying I could win;cheap tickets for public transport;low prices that make buying more likely|to encourage is to give someone confidence or make something more likely; to ban is to forbid it|encourage 是鼓励；ban 是禁止|persuade/persuaded/persuades=persuade means to change someone's mind with reasons, not to give them confidence=persuade 是用理由改变别人想法，不是给人信心;ban/banned/bans=ban means to say something must not be done, the opposite of making it more likely=ban 是禁止，正好和鼓励相反|en · cour · age|encourage someone to do something|encourage sb to do
       persuade|an hour of reasons for parents who had said no;a good reason to come with us;explaining the harm of plastic cups|to persuade is to change someone's mind with reasons; to encourage is to give them confidence|persuade 是说服；encourage 是鼓励|encourage/encouraged=encourage means to give someone confidence to do what they want, not to change a "no" into a "yes" with reasons=encourage 是给人信心，不是用理由把“不”变成“好”;ban/banned=ban means to say something must not be done, not to get someone to agree=ban 是禁止，不是让人同意|per · suade|ua said like *way*: per-SWADE|ua 读作 *way*
-      public|a library anyone can go into;buses and trains;a park where everyone may go|public means for everyone; a community is the people of one place|public 是公共的、公众；community 是社区|community=community is the people of one area, not anyone at all=community 是一个地方的人，不是任何人都包括;government=government is the group that rules, not ordinary people in general=government 是治理者，不是普通大众|pub · lic|the public · public transport · in public|in public 是“公开地”
-      community|all the people on our island;neighbors helping each other;villages cut off by floods|a community is the people who live in one area; the public is people in general|community 是社区群体；public 是大众|public=public is all people in general, not the people of one street or island=public 是所有大众，不是某条街或某个岛上的人;government=government rules a country, not the neighbors of one place=government 治理国家，不是一个地方的邻里|com · mu · ni · ty|double m; y to -ies for more than one|双写 m；复数 y 变 -ies
       awareness|plastic in the ocean;people who don't know about a problem;more people knowing about climate change|awareness is knowing about something; responsibility is your duty to do something|awareness 是意识、认识；responsibility 是责任|responsibility=responsibility is your duty to do something, not knowing about a problem=responsibility 是该尽的责任，不是知道某个问题;action=action is doing something, not knowing about it=action 是采取行动，不是知道这件事|a · ware · ness|aware + -ness; raise awareness|aware 加 -ness；raise awareness
       responsibility|looking after the planet;feeding a pet every day;keeping children safe|a responsibility is your job or duty; awareness is knowing about something|responsibility 是责任；awareness 是意识|awareness=awareness is knowing about something, not your duty to do it=awareness 是知道某事，不是你的职责;action/actions=action is something you do, not a duty you have=action 是做的事，不是你承担的职责;campaign/campaigns=campaign is a set of planned events, not a duty=campaign 是系列活动，不是职责|re · spon · si · bil · i · ty|responsible: -ible becomes -ibility|responsible 的 -ible 变 -ibility
-      action|doing something before it's too late;doing instead of talking;the things a government has done|action is something you do to solve a problem; responsibility is your duty|action 是行动；responsibility 是责任|campaign/campaigns=campaign is a whole plan of events, not simply doing something now=campaign 是整套计划活动，不是马上做点什么;responsibility/responsibilities=responsibility is a duty you have, not something you do=responsibility 是承担的职责，不是做的事|ac · tion|take action|take action 是“采取行动”
+      attempt|a driving test passed the third time;a mountain and bad weather;no help for us|an attempt is a try; a petition is a letter many people sign to ask for change|attempt 是尝试；petition 是请愿书|petition=a petition is a letter many people sign, not a try at a driving test=petition 是请愿书，不是考驾照的一次尝试;ban=a ban is a rule that stops something, not a try=ban 是禁令，不是一次尝试;banned=to ban is to say something is not allowed, which cannot be done to a mountain climb by yourself=ban 是禁止，不是自己去尝试;persuaded=to persuade is to make someone agree, and it needs a person after it=persuade 是说服，后面要接人|make an attempt · attempt to do|*attempt* has double t at the start: at · tempt|*attempt* 开头 t 双写：at · tempt
+      movement|a snake in the grass;women fighting for the vote;a baby's arms and legs|a movement is moving, or people working together for change; awareness is knowing about something|movement 是动作或社会运动；awareness 是意识|awareness/awarenesses=awareness is knowing about a problem, and you cannot see it in the grass=awareness 是意识，草丛里看不见;responsibility/responsibilities=a responsibility is a duty, not moving your arms and legs=responsibility 是责任，不是手脚的动作|a small movement · a movement for|*movement* keeps the e of *move*: move · ment|*movement* 保留 *move* 的 e：move · ment
     `,
   },
 });
