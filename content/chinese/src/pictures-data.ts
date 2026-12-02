@@ -4364,6 +4364,16 @@ export const notDrawn: readonly string[] = [
   "鲜美",
   "酸辣",
   "面粉",
+  "一次性",
+  "早餐",
+  "午餐",
+  "晚餐",
+  "加餐",
+  "西餐",
+  "中餐",
+  "工作餐",
+  "订餐",
+  "菜系",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
