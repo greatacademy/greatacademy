@@ -589,5 +589,72 @@ The United States places a much stronger emphasis on freedom of speech and has n
         ],
       ],
     }),
+    passage({
+      id: "b2-law-who-owns-the-moon",
+      title: ["Who Owns the Moon?", "月球归谁所有？"],
+      body: `When American astronauts planted a flag on the Moon in 1969, some people wondered whether the United States had just claimed it. It had not. Two years earlier, the United States, the Soviet Union and the United Kingdom had signed the Outer Space Treaty, which remains the foundation of international space law. It declares that outer space, including the Moon and other celestial bodies, "is not subject to national appropriation by claim of sovereignty". In other words, no country can own the Moon.
+
+The treaty, now accepted by more than a hundred countries, also says that space should be used for peaceful purposes and for the benefit of all countries, and that nuclear weapons may not be put in orbit. These principles worked quite well for decades, when space was explored mainly by a few governments.
+
+Today, the situation is changing fast. Private companies launch most of the satellites in space, and several countries, including China, the United States and India, have active plans to return to the Moon. Interest has grown in the resources of the Moon: water ice at its poles, which could provide drinking water, oxygen and rocket fuel for future missions, and rare minerals that might one day be dug out. This raises a question the treaty did not clearly answer. If no one can own the Moon, can anyone own what they take from it?
+
+Different countries have given different answers. In 2015, the United States passed a law stating that American citizens may own resources they take from space. Those in favour argue that this is like catching fish in the open sea: nobody owns the ocean, but you can keep the fish you catch. Critics argue that such laws amount to appropriation by the back door, and that the benefits of space resources should be shared with more people, especially with countries that cannot afford their own space projects.
+
+There are practical problems too. The best places on the Moon, such as craters at the poles that contain ice and receive almost constant light from the Sun on their edges, are few. If two missions want the same spot, who goes first? The United States has promoted a set of principles, called the Artemis Accords, signed by dozens of countries, while China and Russia are developing their own plans for a lunar research station with other partners.
+
+The questions may seem distant, but decisions made in the coming decades could shape human activity beyond Earth for centuries. The challenge is to create rules that encourage people to explore while preventing conflict and ensuring that space remains, as the treaty says, "the province of all mankind".`,
+      names: [
+        "American",
+        "United",
+        "States",
+        "Soviet",
+        "Union",
+        "Kingdom",
+        "Outer",
+        "Space",
+        "Treaty",
+        "China",
+        "India",
+        "Luxembourg",
+        "Japan",
+        "Artemis",
+        "Accords",
+        "Russia",
+        "Antarctica",
+      ],
+      glossed: ["celestial", "appropriation", "sovereignty", "orbit", "craters", "lunar", "province", "mankind"],
+      questions: [
+        [
+          ["What does the Outer Space Treaty say about the Moon?", "《外层空间条约》对月球有什么规定？"],
+          ["No country can own it", "任何国家都不能拥有它"],
+          [
+            ["The first country to land there owns it", "第一个登陆的国家拥有它"],
+            ["Only private companies may go there", "只有私营公司可以去"],
+          ],
+          ['"No country can own the Moon."', "任何国家都不能拥有月球。"],
+        ],
+        [
+          ["Why is water ice at the Moon's poles valuable?", "月球两极的水冰为什么宝贵？"],
+          ["It could provide water, oxygen and rocket fuel", "它可以提供水、氧气和火箭燃料"],
+          [
+            ["It can be sold as jewellery on Earth", "它能在地球上当珠宝卖"],
+            ["It keeps the Moon from melting", "它让月球不会融化"],
+          ],
+          [
+            '"Water ice at its poles, which could provide drinking water, oxygen and rocket fuel for future missions."',
+            "两极的水冰可以为未来的任务提供饮用水、氧气和火箭燃料。",
+          ],
+        ],
+        [
+          ["How do supporters explain laws allowing people to own space resources?", "支持者怎样解释允许拥有太空资源的法律？"],
+          ["It is like keeping the fish you catch in the open sea", "就像在公海捕鱼可以留下渔获"],
+          [
+            ["The Moon already belongs to the United States", "月球已经属于美国"],
+            ["Space resources are of no real value", "太空资源没有实际价值"],
+          ],
+          ['"Nobody owns the ocean, but you can keep the fish you catch."', "没人拥有海洋，但你可以留下你捕到的鱼。"],
+        ],
+      ],
+    }),
   ],
 };

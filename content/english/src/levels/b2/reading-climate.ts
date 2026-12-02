@@ -584,5 +584,60 @@ Design matters too. Traditional architecture in hot regions often used narrow st
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-a-bank-for-seeds",
+      title: ["A Bank for the World's Seeds", "世界种子银行"],
+      body: `On a remote island in the Arctic Ocean, about half way between Norway and the North Pole, a tunnel leads more than a hundred metres into the side of a frozen mountain. At the end are three large rooms kept at eighteen degrees below zero. Inside, on metal shelves, sit more than a million packets of seeds from almost every country on Earth. This is the Svalbard Global Seed Vault, sometimes described as a "doomsday" store for the food crops of the world.
+
+The vault, which opened in 2008, is designed to be a backup for the roughly seventeen hundred seed banks that exist around the world. These seed banks store the seeds of crops and their wild relatives, preserving genetic diversity that farmers and scientists may need in the future. Over thousands of years, farmers developed many thousands of local varieties of rice, wheat, maize and other crops, each suited to a particular kind of land, climate and disease. Today, much of the food in the world comes from a small number of modern varieties, and many traditional ones have disappeared. If a new disease or a changing climate threatens a major crop, the genes needed to breed new varieties that can survive it may exist only in a seed bank.
+
+Seed banks themselves are vulnerable, however. They can be damaged by war, natural disasters, power cuts or simply bad planning. Svalbard was chosen because it is remote, peaceful and geologically safe. The permafrost keeps the rooms cold even if the electricity fails, and the vault is high enough above sea level to remain dry even if the polar ice melts completely. Countries and institutions that deposit seeds there still own them; the vault simply stores them, like a safety deposit box.
+
+The value of this system was demonstrated in 2015. An important international seed bank near Aleppo, in Syria, had had to stop working because of the civil war. Its researchers had sent copies of their seeds to Svalbard. They became the first to withdraw seeds from the vault, which they used to build their collection again in new centres in Lebanon and Morocco.
+
+The vault has had problems of its own. In 2016, temperatures that were warmer than normal caused water to enter the entrance tunnel. No seeds were damaged, but the incident was a reminder that even the Arctic is warming, and the entrance was later built again to make it more secure.
+
+Some experts point out that keeping seeds frozen is not enough. Crops also need to be grown, so that they continue to adapt to changing conditions. Many argue that farmers in their fields remain the most important seed bank of all.`,
+      names: ["Arctic", "Ocean", "Norway", "North", "Pole", "Svalbard", "Global", "Seed", "Vault", "Aleppo", "Syria", "Lebanon", "Morocco"],
+      glossed: ["doomsday", "crops", "crop", "genetic", "varieties", "maize", "permafrost", "geologically", "deposit"],
+      questions: [
+        [
+          ["Why do we need to keep many local varieties of crops?", "为什么需要保存许多地方作物品种？"],
+          ["Their genes may be needed to breed crops for new diseases or climates", "培育能应对新疾病或气候的作物可能需要它们的基因"],
+          [
+            ["They taste better than modern crops", "它们比现代作物好吃"],
+            ["They are cheaper to grow", "它们种植起来更便宜"],
+          ],
+          [
+            '"If a new disease or a changing climate threatens a major crop, the genes needed to breed new varieties that can survive it may exist only in a seed bank."',
+            "如果新的疾病或气候变化威胁到主要作物，培育抗性品种所需的基因可能只存在于种子库里。",
+          ],
+        ],
+        [
+          ["Why was Svalbard chosen for the vault?", "为什么选择斯瓦尔巴存放种子？"],
+          ["It is remote, stable and geologically safe", "它偏远、稳定，地质上安全"],
+          [
+            ["It has the best farms in Europe", "它有欧洲最好的农场"],
+            ["It is close to many large cities", "它靠近许多大城市"],
+          ],
+          [
+            '"Svalbard was chosen because it is remote, peaceful and geologically safe."',
+            "选择斯瓦尔巴是因为那里偏远、政治稳定、地质安全。",
+          ],
+        ],
+        [
+          ["Who first took seeds out of the vault?", "谁第一个从种子库取出种子？"],
+          ["Researchers from a seed bank in Syria", "叙利亚一家种子库的研究人员"],
+          [
+            ["Farmers in Norway", "挪威的农民"],
+            ["Scientists studying the Arctic ice", "研究北极冰层的科学家"],
+          ],
+          [
+            '"Its researchers had sent copies of their seeds to Svalbard. They became the first to withdraw seeds from the vault."',
+            "那里的研究人员曾把种子副本送到斯瓦尔巴，他们成为第一批从种子库取种的人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

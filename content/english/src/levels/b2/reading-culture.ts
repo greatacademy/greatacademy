@@ -633,5 +633,61 @@ What these celebrations share is more remarkable than how they differ. Almost al
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-languages-of-the-hands",
+      title: ["Languages of the Hands", "手的语言"],
+      body: `Many people assume that sign language is simply a way of spelling out spoken words with the hands, or that there is one sign language used by deaf people everywhere. Both ideas are wrong. There are more than three hundred sign languages in the world, and they are complete, natural languages with their own grammar, vocabulary, local accents and even jokes and poetry.
+
+Sign languages are not based on the spoken languages around them. British Sign Language and American Sign Language, for example, are very different from each other, even though people in both countries speak English; a deaf American and a deaf Briton may have more difficulty understanding each other than a deaf American and a deaf French person, because American Sign Language developed in part from French Sign Language in the nineteenth century.
+
+The grammar of sign languages makes use of space and movement in ways that spoken languages cannot. A signer can place people or objects at different points in the space in front of them and then point back to them later. The direction of a movement can show who is doing something to whom. Facial expressions are not just a way of showing feeling; raised eyebrows or a particular movement of the mouth can turn a sentence into a question or change the meaning of a sign.
+
+One of the most remarkable discoveries about sign language came from Nicaragua. Before about 1980, deaf children there were mostly isolated, communicating with their families through simple gestures they had made up at home. When new schools for deaf children opened, the children were brought together for the first time. Their teachers tried to teach them lip-reading and Spanish, with little success. But on the playground and the school buses, the children began to create a shared system of signs. Each new group of younger children used it more easily and added more complex grammar. Within a few decades, a full language, Nicaraguan Sign Language, had emerged. Linguists were able to watch, almost in real time, the birth of a new language.
+
+For a long time, many deaf children around the world were told not to sign, or even punished for signing, in the belief that they should learn to speak and lip-read instead. Today, most experts agree that early access to a sign language is essential for the development of a deaf child, and that it does not prevent them from learning to read and write a spoken language. Several countries now give their national sign languages legal status, and in many places hearing people are taking classes, discovering that a language can be seen as well as heard.`,
+      names: ["British", "Sign", "Language", "American", "Briton", "French", "Chinese", "China", "Nicaragua", "Spanish", "Nicaraguan"],
+      glossed: ["deaf", "signers", "signer", "signing", "eyebrows", "gestures", "lip-reading", "lip-read", "linguists"],
+      questions: [
+        [
+          [
+            "Why might a deaf American and a deaf French person understand each other better than a deaf Briton?",
+            "为什么美国聋人和法国聋人可能比和英国聋人更容易沟通？",
+          ],
+          ["American Sign Language partly developed from French Sign Language", "美国手语部分源于法国手语"],
+          [
+            ["All three countries use the same sign language", "三个国家使用同一种手语"],
+            ["French people learn English at school", "法国人在学校学英语"],
+          ],
+          [
+            '"American Sign Language developed in part from French Sign Language in the nineteenth century."',
+            "美国手语在十九世纪部分源于法国手语。",
+          ],
+        ],
+        [
+          ["What can facial expressions do in sign language?", "面部表情在手语中能起什么作用？"],
+          ["Turn a statement into a question or change a meaning", "把陈述变成疑问，或改变意思"],
+          [
+            ["Nothing, because only the hands matter", "没有作用，因为只有手才重要"],
+            ["Show only how the signer feels", "只表达打手语者的感受"],
+          ],
+          [
+            '"Raised eyebrows or a particular movement of the mouth can turn a sentence into a question or change the meaning of a sign."',
+            "扬起眉毛或嘴的某种动作可以把陈述变成疑问，或改变一个手势的意思。",
+          ],
+        ],
+        [
+          ["How did Nicaraguan Sign Language begin?", "尼加拉瓜手语是怎样产生的？"],
+          ["Deaf children brought together in schools created it themselves", "聚集到学校里的聋童自己创造了它"],
+          [
+            ["Teachers from Spain designed it", "西班牙的老师设计了它"],
+            ["It was copied from American Sign Language", "它照搬了美国手语"],
+          ],
+          [
+            '"On the playground and the school buses, the children began to create a shared system of signs."',
+            "在操场和校车上，孩子们开始创造一套共同的手势系统。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

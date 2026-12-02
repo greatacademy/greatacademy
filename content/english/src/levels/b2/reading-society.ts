@@ -590,5 +590,56 @@ Other countries rely on immigrants to keep their workforce growing, a choice tha
         ],
       ],
     }),
+    passage({
+      id: "b2-society-why-people-volunteer",
+      title: ["Why People Give Their Time", "人们为什么奉献时间"],
+      body: `Every week, millions of people around the world work without pay. They coach football teams for children, serve meals in shelters for the homeless, read to elderly people in care homes, clean beaches, answer phones for help lines and rescue people lost in the mountains. In some countries, more than a third of adults say they volunteer regularly. Many experts have long found this strange. If people act mainly in their own interest, why would so many give away their time for nothing?
+
+Part of the answer is that volunteering is not entirely without reward. Surveys regularly show that volunteers say they are happier and more satisfied with their lives than people who do not volunteer. Some studies suggest that regular volunteering is connected to better physical health and even a longer life, particularly among older adults. Experiments in which people were chosen by chance to spend money or time on others have also found that giving tends to make people happier than spending on themselves.
+
+Researchers who study volunteers have identified several different motives. Some people are driven mainly by their values: a sense that it is right to help others, often connected to religious belief or family tradition. Others want to learn new skills or gain experience that will help their careers; for young people, volunteering can be a way into a profession. Some are looking for social contact and a sense of belonging. And some volunteer in order to deal with their own difficulties, for example by supporting others who face an illness they have experienced themselves.
+
+Understanding these motives matters because volunteers who feel their needs are being met tend to stay longer. Organisations that rely on volunteers have learned that it is not enough simply to give people tasks. Volunteers want to feel that their work makes a difference, that they are appreciated and that they are part of a team.
+
+In many countries, the nature of volunteering is changing. Not as many people now commit to the same organisation every week for years. Instead, many prefer shorter, more flexible forms of help, such as a single day cleaning a park or a few hours of online support.
+
+Some critics warn that governments may come to depend too much on free work to provide services that should be paid for with public money. But for most volunteers, the experience is simply part of a good life. As one volunteer at a food bank put it, "I come here to help other people, but to be honest, I think I get more out of it than they do."`,
+      glossed: ["shelters", "volunteering"],
+      questions: [
+        [
+          ["Why did experts find volunteering strange?", "专家为什么觉得志愿服务很奇怪？"],
+          ["People who act in their own interest would not give away time for nothing", "只顾自身利益的人不会白白奉献时间"],
+          [
+            ["Volunteers are usually paid more than workers", "志愿者通常比工人挣得多"],
+            ["Volunteering makes people less happy", "志愿服务让人更不开心"],
+          ],
+          [
+            '"If people act mainly in their own interest, why would so many give away their time for nothing?"',
+            "如果人们主要为自己的利益行事，为什么那么多人会无偿奉献时间？",
+          ],
+        ],
+        [
+          ["What helps volunteers stay longer with an organisation?", "什么能让志愿者在一个组织里待得更久？"],
+          ["Feeling that their needs are met and their work matters", "感到自己的需要得到满足，工作有意义"],
+          [
+            ["Being given as many tasks as possible", "被分配尽可能多的任务"],
+            ["Working alone without a team", "不与团队合作，独自工作"],
+          ],
+          ['"Volunteers who feel their needs are being met tend to stay longer."', "感到自己需要得到满足的志愿者往往待得更久。"],
+        ],
+        [
+          ["How is volunteering changing in many countries?", "在许多国家，志愿服务正在发生什么变化？"],
+          ["People prefer shorter, more flexible kinds of help", "人们更喜欢时间短、更灵活的帮助方式"],
+          [
+            ["People now volunteer only for the government", "人们现在只为政府做志愿者"],
+            ["Volunteers must now work every day", "志愿者现在必须每天工作"],
+          ],
+          [
+            '"Many prefer shorter, more flexible forms of help, such as a single day cleaning a park."',
+            "许多人更喜欢时间短、更灵活的帮助方式，比如花一天打扫公园。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

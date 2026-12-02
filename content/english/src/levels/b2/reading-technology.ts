@@ -586,5 +586,82 @@ A few habits can help you search better. Use specific words, check who has publi
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-printing-in-three-dimensions",
+      title: ["Printing Things in Three Dimensions", "三维打印"],
+      body: `Imagine a printer that, instead of printing words on paper, builds a solid object layer by layer: a cup, a toy, a new part for a washing machine or even a bone for a human body. This is 3D printing, also known as additive manufacturing, and over the past few decades it has moved from a laboratory curiosity to a technology used in factories, hospitals and homes.
+
+Traditional manufacturing usually works by removing material, cutting or drilling a shape out of a larger block, or by pouring liquid into a mould. 3D printing works the other way round. A computer file describes the object as a series of very thin horizontal slices. The printer then creates the object one slice at a time, usually by melting plastic and pushing it through a fine nozzle, or by using a laser to make liquid resin hard or to melt tiny pieces of metal together. Because each layer can have a different shape, 3D printers can produce complex forms, such as hollow structures with internal channels, that would be impossible or extremely expensive to make in other ways.
+
+This freedom has made the technology especially valuable where objects must be customised. In medicine, surgeons use models of the heart or skull of a patient, made by 3D printing, to plan difficult operations. Dentists print crowns and braces designed for an individual mouth. Hearing aids are now largely produced by 3D printing, because every ear canal has a different shape. Researchers are trying to print living cells to create skin and, one day perhaps, whole organs, although that goal remains distant.
+
+In industry, companies that build planes print light metal parts that save fuel, and car companies use printers to produce prototypes quickly before committing to expensive tools for mass production. Spare parts can be printed on demand, rather than kept in warehouses for years.
+
+Early enthusiasts predicted that every home would soon have a 3D printer, and that people would print most of their possessions instead of buying them. This has not happened. Home printers are slow, the objects they produce are often of limited quality, and most people have little need to design their own objects. The technology has instead become one more tool among many, best for small numbers of complex or personalised items rather than for large numbers of simple ones.
+
+There are also concerns. Printed guns, which can be made without serial numbers, have worried police in several countries, and printing plastic objects creates its own waste. Yet the ability to turn a digital design into a physical object almost anywhere is likely to keep changing how, and where, things are made.`,
+      glossed: [
+        "3D",
+        "d",
+        "aids",
+        "additive",
+        "mould",
+        "horizontal",
+        "nozzle",
+        "laser",
+        "resin",
+        "fuse",
+        "hollow",
+        "customised",
+        "skull",
+        "crowns",
+        "braces",
+        "canal",
+        "prototypes",
+        "warehouses",
+        "depositing",
+        "enthusiasts",
+        "personalised",
+        "serial",
+      ],
+      questions: [
+        [
+          ["How does 3D printing differ from traditional manufacturing?", "3D 打印和传统制造有什么不同？"],
+          ["It adds material layer by layer instead of removing it", "它一层层添加材料，而不是去除材料"],
+          [
+            ["It always uses metal instead of plastic", "它总是用金属而不用塑料"],
+            ["It works only with very large objects", "它只能制造很大的物体"],
+          ],
+          [
+            '"Traditional manufacturing usually works by removing material ... 3D printing works the other way round."',
+            "传统制造通常靠去除材料，3D 打印正好相反。",
+          ],
+        ],
+        [
+          ["Why are hearing aids largely made by 3D printing?", "为什么助听器大多用 3D 打印制造？"],
+          ["Every ear canal has a different shape", "每个人的耳道形状都不同"],
+          [
+            ["They are too small for people to make", "它们太小，人做不了"],
+            ["Plastic is the only possible material", "塑料是唯一可用的材料"],
+          ],
+          [
+            '"Hearing aids are now largely produced by 3D printing, because every ear canal has a different shape."',
+            "助听器现在大多用 3D 打印生产，因为每个人的耳道形状都不同。",
+          ],
+        ],
+        [
+          ["Why did home 3D printers not become common?", "家用 3D 打印机为什么没有普及？"],
+          ["They are slow, the quality is limited and most people do not need them", "它们速度慢、质量有限，大多数人也不需要"],
+          [
+            ["They were banned in most countries", "大多数国家禁止使用"],
+            ["They can only print guns", "它们只能打印枪支"],
+          ],
+          [
+            '"Home printers are slow, the objects they produce are often of limited quality, and most people have little need to design their own objects."',
+            "家用打印机速度慢，打印出的东西质量往往有限，大多数人也很少需要自己设计物品。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

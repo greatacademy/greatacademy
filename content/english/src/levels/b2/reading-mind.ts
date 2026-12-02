@@ -531,5 +531,54 @@ None of this means that memory is of no use. Most of the time, it serves us well
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-the-myth-of-multitasking",
+      title: ["The Myth of Multitasking", "多任务的神话"],
+      body: `You are writing an essay with your phone beside you. Every few minutes, a message arrives, and you reply quickly before returning to your work. A video plays in another window. You feel busy and efficient, as though you are doing several things at once. According to decades of research in psychology, you are almost certainly wrong.
+
+For most tasks that require attention, the human brain cannot really do two things at the same time. What feels like multitasking is in fact rapid switching between tasks. Each switch has a cost. The brain has to stop one set of rules, remember where it was in the other task, and load a new set of rules. This takes time, often less than a second, but these moments add up. Studies have found that people who switch between tasks take much longer to finish them, and make more mistakes, than people who complete them one after another.
+
+There is also a cost that continues after the switch. When you return to your essay after replying to a message, part of your mind is still thinking about the conversation. Researchers call this "attention residue". The more often you switch, the more residue builds up, and the harder it becomes to think hard about anything.
+
+In fact, people who multitask the most may be the worst at it. In a famous study at Stanford University, students who described themselves as heavy media multitaskers performed worse on tests of attention and memory than students who rarely multitasked. They were more easily pulled away by irrelevant information and slower to switch between tasks, the very skill they might be expected to be good at. Later research has produced mixed results, but there is little evidence that multitasking often makes people better at it.
+
+There are some cases where it works. People can combine tasks when one of them is automatic, such as walking while talking, or folding clothes while listening to music. But even here there are limits: when a conversation becomes difficult, people often slow down or stop walking. Driving is a dangerous example. Talking on a phone while driving, even with a hands-free device, increases the risk of an accident a great deal, because the conversation draws attention away from the road.
+
+The practical lesson is simple, though not always easy. When you need to concentrate, do one thing at a time. Turn off notifications, close the windows you do not need and put your phone in another room. You may feel less busy. But you will probably finish earlier, and do better work.`,
+      names: ["Stanford", "University"],
+      glossed: ["multitasking", "multitask", "multitaskers", "residue", "hands-free", "notifications"],
+      questions: [
+        [
+          ['What is "multitasking" really, according to research?', '研究表明，"多任务"实际上是什么？'],
+          ["Rapid switching between tasks", "在任务之间快速切换"],
+          [
+            ["Doing two things at exactly the same time", "真正同时做两件事"],
+            ["Doing one task very slowly", "非常缓慢地做一件事"],
+          ],
+          ['"What feels like multitasking is in fact rapid switching between tasks."', "感觉像是多任务，其实是在任务之间快速切换。"],
+        ],
+        [
+          ["What did the Stanford study find about heavy multitaskers?", "斯坦福的研究对经常多任务的人有什么发现？"],
+          ["They did worse on tests of attention and memory", "他们在注意力和记忆测试中表现更差"],
+          [
+            ["They were the best at switching between tasks", "他们最擅长在任务间切换"],
+            ["They remembered more than other students", "他们比其他学生记得更多"],
+          ],
+          [
+            '"Students who described themselves as heavy media multitaskers performed worse on tests of attention and memory."',
+            "自称经常同时使用多种媒体的学生在注意力和记忆测试中表现更差。",
+          ],
+        ],
+        [
+          ["Why is talking on a phone while driving dangerous?", "为什么开车打电话很危险？"],
+          ["The conversation draws attention away from the road", "谈话分散了对道路的注意力"],
+          [
+            ["Holding the phone is against the law everywhere", "拿着手机在任何地方都违法"],
+            ["The phone makes the car go faster", "手机让车开得更快"],
+          ],
+          ['"The conversation draws attention away from the road."', "谈话把注意力从道路上引开了。"],
+        ],
+      ],
+    }),
   ],
 };

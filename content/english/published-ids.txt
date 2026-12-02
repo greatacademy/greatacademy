@@ -2676,6 +2676,7 @@ passage b1-work-what-employers-look-for
 passage b1-work-why-people-change-careers
 passage b1-work-working-from-home
 passage b1-work-working-night-shifts
+passage b2-climate-a-bank-for-seeds
 passage b2-climate-can-we-make-seawater-drinkable
 passage b2-climate-farming-in-a-hotter-world
 passage b2-climate-fast-fashion-and-the-planet
@@ -2689,6 +2690,7 @@ passage b2-climate-what-2050-might-look-like
 passage b2-culture-diplomacy-over-dinner
 passage b2-culture-growing-up-between-two-cultures
 passage b2-culture-is-the-world-becoming-the-same
+passage b2-culture-languages-of-the-hands
 passage b2-culture-many-new-years
 passage b2-culture-stereotypes-and-humor
 passage b2-culture-the-language-that-was-nearly-lost
@@ -2704,12 +2706,14 @@ passage b2-economy-the-rise-of-freelance-work
 passage b2-economy-the-startup-that-failed-and-tried-again
 passage b2-economy-what-causes-inflation
 passage b2-economy-who-owns-a-company
+passage b2-economy-why-homes-cost-so-much
 passage b2-economy-why-some-countries-export-more
 passage b2-economy-working-four-days-a-week
 passage b2-education-a-school-that-abolished-homework
 passage b2-education-learning-by-doing
 passage b2-education-learning-from-failure
 passage b2-education-online-degrees
+passage b2-education-should-school-start-later
 passage b2-education-should-university-be-free
 passage b2-education-the-first-in-the-family
 passage b2-education-the-myth-of-learning-styles
@@ -2726,12 +2730,14 @@ passage b2-law-the-innocent-man-who-was-freed
 passage b2-law-the-right-to-be-forgotten
 passage b2-law-the-smallest-court-case
 passage b2-law-when-laws-disagree
+passage b2-law-who-owns-the-moon
 passage b2-media-a-newspapers-last-edition
 passage b2-media-how-a-rumor-spreads-online
 passage b2-media-influencers-and-the-law
 passage b2-media-inside-an-investigative-newsroom
 passage b2-media-the-language-of-advertising
 passage b2-media-the-photo-that-fooled-the-world
+passage b2-media-when-local-news-disappears
 passage b2-media-who-decides-what-we-see
 passage b2-media-why-bad-news-sells
 passage b2-media-why-we-believe-what-we-already-think
@@ -2741,6 +2747,7 @@ passage b2-medicine-burnout-at-work
 passage b2-medicine-how-antibiotics-stopped-working
 passage b2-medicine-loneliness-as-a-health-risk
 passage b2-medicine-should-we-edit-genes
+passage b2-medicine-the-fight-against-malaria
 passage b2-medicine-the-first-heart-transplant
 passage b2-medicine-the-long-road-to-a-new-medicine
 passage b2-medicine-the-trial-that-went-wrong
@@ -2752,6 +2759,7 @@ passage b2-mind-introverts-in-a-loud-world
 passage b2-mind-making-better-decisions
 passage b2-mind-memories-we-never-had
 passage b2-mind-the-benefits-of-boredom
+passage b2-mind-the-myth-of-multitasking
 passage b2-mind-the-power-of-saying-thank-you
 passage b2-mind-the-science-of-first-impressions
 passage b2-mind-what-dreams-might-be-for
@@ -2766,11 +2774,13 @@ passage b2-society-the-falling-birth-rate
 passage b2-society-the-rise-of-living-alone
 passage b2-society-the-village-that-emptied
 passage b2-society-why-cities-grow
+passage b2-society-why-people-volunteer
 passage b2-technology-a-day-without-the-network
 passage b2-technology-building-a-better-battery
 passage b2-technology-how-a-search-engine-works
 passage b2-technology-living-on-mars
 passage b2-technology-predictions-that-came-true
+passage b2-technology-printing-in-three-dimensions
 passage b2-technology-the-cables-under-the-sea
 passage b2-technology-the-car-that-drives-itself
 passage b2-technology-the-hack-that-shut-a-city-down

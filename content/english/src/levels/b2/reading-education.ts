@@ -572,5 +572,60 @@ Some teachers have started to build these ideas into their classrooms. They set 
         ],
       ],
     }),
+    passage({
+      id: "b2-education-should-school-start-later",
+      title: ["Should School Start Later?", "学校应该晚点上课吗？"],
+      body: `Every school morning, millions of teenagers drag themselves out of bed while it is still dark, eat a hurried breakfast and arrive at their first lesson barely awake. Their parents and teachers often blame late nights and phones. But sleep scientists say there is a deeper cause, and they argue that many schools simply start too early.
+
+During adolescence, the body clock shifts. The hormone melatonin, which makes us feel sleepy, is released about two hours later in the evening than it is in younger children and adults. As a result, most teenagers really find it hard to fall asleep before eleven at night, however tired they are. Yet they still need eight to ten hours of sleep. If school starts at half past seven, a teenager who falls asleep at eleven simply cannot get enough.
+
+The consequences of chronic sleep loss are well known. Tired students find it harder to concentrate and remember what they have learned. They are more likely to feel anxious or depressed, to have accidents and to make dangerous decisions. Many teenagers try to catch up at weekends, sleeping until noon, but this further disturbs their body clocks and makes Monday mornings even harder.
+
+Several schools and school districts have tried later start times, and the results have been encouraging. In Seattle, when secondary schools moved their start time from about half past seven to almost nine o'clock in 2016, researchers found that students slept on average more than half an hour longer each night. Students missed school less often and were late less often, and grades in a biology course rose. In 2019, California became the first American state to require most secondary schools to start no earlier than half past eight.
+
+Not everyone is convinced. Changing school times can be complicated and expensive. Bus times may need to change, since many districts use the same buses for primary and secondary schools at different times. Parents who start work early may find it difficult to organise their mornings, and later finishing times can affect sports, part-time jobs and homework. Some critics also argue that students will simply go to bed later if school starts later, although the research so far suggests that this largely does not happen.
+
+For now, sleep experts offer advice that students can follow whatever time their school begins: go to bed at the same time each night, avoid screens in the hour before sleep, spend time outside in the morning and avoid caffeine in the afternoon. But many of them believe that the most useful change would be one that only schools can make.`,
+      names: ["Seattle", "California", "American"],
+      glossed: ["adolescence", "hormone", "melatonin", "chronic", "punctuality", "caffeine"],
+      questions: [
+        [
+          ["Why do many teenagers find it hard to fall asleep early?", "为什么许多青少年很难早睡？"],
+          ["Their body releases the sleep hormone about two hours later", "他们的身体晚大约两小时释放睡眠激素"],
+          [
+            ["They drink too much milk in the evening", "他们晚上喝太多牛奶"],
+            ["They need much less sleep than adults", "他们需要的睡眠比成人少得多"],
+          ],
+          [
+            '"The hormone melatonin ... is released about two hours later in the evening than it is in younger children and adults."',
+            "让人犯困的褪黑素在晚上的释放时间比儿童和成人晚约两小时。",
+          ],
+        ],
+        [
+          ["What happened when Seattle moved its school start time later?", "西雅图推迟上课时间后发生了什么？"],
+          ["Students slept longer and missed school less often", "学生睡得更久，出勤率提高了"],
+          [
+            ["Students went to bed much later and slept less", "学生睡得更晚，睡眠更少"],
+            ["Nothing changed at all", "什么都没变"],
+          ],
+          [
+            '"Students slept on average more than half an hour longer each night. Students missed school less often and were late less often."',
+            "学生平均每晚多睡半小时以上，出勤和守时情况都有改善。",
+          ],
+        ],
+        [
+          ["What is one difficulty of changing school times?", "改变上课时间有什么困难？"],
+          ["Buses are often shared between schools at different times", "不同学校常在不同时间共用校车"],
+          [
+            ["Teachers refuse to work in the morning", "老师拒绝上午工作"],
+            ["Students prefer to start early", "学生更喜欢早上课"],
+          ],
+          [
+            '"Many districts use the same buses for primary and secondary schools at different times."',
+            "许多学区的小学和中学在不同时间共用同一批校车。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

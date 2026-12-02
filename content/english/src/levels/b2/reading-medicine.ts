@@ -593,5 +593,90 @@ For now, the advice from most scientists is simple. Eat a wide variety of plants
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-fight-against-malaria",
+      title: ["The Long Fight Against Malaria", "与疟疾的长期斗争"],
+      body: `For most of human history, malaria has been one of the most dangerous diseases on Earth. Even today, it makes around two hundred and fifty million people ill each year and kills more than six hundred thousand, most of them children under five in Africa. Yet the story of malaria is also one of remarkable progress, and China has played a central part in it.
+
+Malaria is caused by a tiny parasite that is spread by mosquitoes. When a mosquito carrying the parasite bites a person, the parasites enter the blood, travel to the liver, increase in number and then attack red blood cells. The result is waves of high fever, shaking and feeling weak.
+
+For centuries, the main treatment came from the bark of the cinchona tree in South America, which contains quinine. Later, synthetic drugs such as chloroquine were developed. But by about 1960, the parasite had evolved resistance to these medicines in many regions, and the search for new treatments became urgent.
+
+In 1969, during a period of great difficulty in China, a young scientist called Tu Youyou was given the task of leading a secret research project to find a new drug. Her team examined more than two thousand traditional Chinese remedies. One of them, sweet wormwood, had been described in a medical text written more than sixteen hundred years earlier, which recommended putting it in cold water. Tu realised that the usual method of extraction, using heat, might be destroying the active substance. Using a method at a low temperature, her team produced an extract that removed the parasite in animals. Tu was among the first people to test it on herself. The drug that came from this work, artemisinin, is now the basis of the malaria treatments used most often in the world. In 2015, Tu became the first Chinese woman to receive a Nobel Prize in science.
+
+Other tools have also made a difference. Bed nets treated with insecticide, which protect people while they sleep, are estimated to have prevented hundreds of millions of cases. China itself, which recorded around thirty million cases a year before 1950, was declared free of malaria by the World Health Organisation in 2021. More recently, the first malaria vaccines have been approved, and they are being introduced in several African countries.
+
+The fight is far from over. Parasites in parts of Asia and Africa are showing signs of resistance to artemisinin, and mosquitoes are becoming resistant to insecticides. Climate change may allow mosquitoes to spread to new areas. But the history of malaria shows how science, traditional knowledge and public health can work together to save millions of lives.`,
+      names: [
+        "Africa",
+        "China",
+        "South",
+        "America",
+        "Tu",
+        "Youyou",
+        "Nobel",
+        "Prize",
+        "World",
+        "Health",
+        "Organisation",
+        "African",
+        "Asia",
+      ],
+      glossed: [
+        "malaria",
+        "parasite",
+        "parasites",
+        "mosquitoes",
+        "mosquito",
+        "cinchona",
+        "quinine",
+        "synthetic",
+        "chloroquine",
+        "resistance",
+        "resistant",
+        "remedies",
+        "wormwood",
+        "extraction",
+        "extract",
+        "artemisinin",
+        "insecticide",
+        "insecticides",
+      ],
+      questions: [
+        [
+          ["How is malaria spread?", "疟疾是怎样传播的？"],
+          ["By mosquitoes that carry a parasite", "通过携带寄生虫的蚊子"],
+          [
+            ["By drinking dirty water", "通过喝脏水"],
+            ["By touching someone who is ill", "通过接触病人"],
+          ],
+          ['"Malaria is caused by a tiny parasite that is spread by mosquitoes."', "疟疾由一种通过蚊子传播的微小寄生虫引起。"],
+        ],
+        [
+          ["What did Tu Youyou realise about the usual method of extraction?", "屠呦呦对常用的提取方法有什么认识？"],
+          ["The heat might be destroying the active substance", "加热可能破坏了有效成分"],
+          [
+            ["It was too slow to be useful", "它太慢了，没有用"],
+            ["It needed more sweet wormwood", "它需要更多的青蒿"],
+          ],
+          [
+            '"Tu realised that the usual method of extraction, using heat, might be destroying the active substance."',
+            "屠呦呦意识到，常用的加热提取法可能破坏了有效成分。",
+          ],
+        ],
+        [
+          ["What new problem threatens the fight against malaria?", "什么新问题威胁着抗疟斗争？"],
+          ["Parasites and mosquitoes are becoming resistant", "寄生虫和蚊子正在产生抗药性"],
+          [
+            ["Bed nets are no longer made", "不再生产蚊帐了"],
+            ["Doctors have stopped using artemisinin", "医生不再使用青蒿素了"],
+          ],
+          [
+            '"Parasites in parts of Asia and Africa are showing signs of resistance to artemisinin, and mosquitoes are becoming resistant to insecticides."',
+            "亚洲和非洲部分地区的寄生虫出现了对青蒿素的抗药性，蚊子也对杀虫剂产生了抗性。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

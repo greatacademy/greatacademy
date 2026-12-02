@@ -568,5 +568,60 @@ Next time you are about to share something, it may be worth stopping for a momen
         ],
       ],
     }),
+    passage({
+      id: "b2-media-when-local-news-disappears",
+      title: ["When the Local Newspaper Closes", "当地方报纸停刊"],
+      body: `For more than a century, almost every town in many countries had its own newspaper. It reported on the decisions of the town council, school sports, new businesses, local crimes and the people who had died that week. It was rarely exciting, and it rarely won prizes. But in the last two decades, thousands of these papers have closed. In the United States alone, more than a quarter of local newspapers have disappeared since 2005, leaving many communities, sometimes called "news deserts", with no local reporting at all.
+
+The main cause is economic. Local papers once earned most of their money from advertising, particularly small advertisements for jobs, cars, homes and used goods. When these moved online to free or cheaper websites, the papers lost their main source of income. Online advertising, meanwhile, is dominated by a few large technology companies. Many papers cut staff, reduced the number of days they printed, or were bought by investment firms that cut costs further. Others simply shut down.
+
+Does it matter? Research suggests that it does. Studies in the United States have found that after a local paper closes, the number of people standing in local elections falls, the number who vote falls, and the costs of local government borrowing tend to rise, apparently because people in power are watched less carefully. Without reporters going to the town council or reading public budgets, mistakes and corruption are less likely to be discovered.
+
+There are social effects too. Local news gives a community a shared set of facts and stories. When it disappears, people tend to get their news from national sources, which focus on national political conflicts. Some researchers believe this contributes to political polarisation, as people see their neighbours through the lens of national arguments rather than local problems they share.
+
+Social media groups have filled part of the gap, and many towns have active online communities where residents share news, ask questions and organise events. But these groups rarely do the slow, careful work of reporting: checking facts, sitting through dull public events and investigating complaints. Rumours can spread as easily as information.
+
+New models are emerging. Some local news organisations have become non-profits, paid for by the people who read them, by foundations and by gifts. Others rely on subscriptions or memberships, asking people to pay because they value the work rather than because it is hidden behind a paywall. Some governments have introduced support for local news, although this raises concerns about independence. Whether these models can replace what has been lost is uncertain. But many communities are discovering, often too late, how much they relied on reporters they had never thanked.`,
+      names: ["United", "States"],
+      glossed: ["polarisation", "lens", "non-profits", "subscriptions", "memberships", "paywall"],
+      questions: [
+        [
+          ["What was the main reason local newspapers closed?", "地方报纸停刊的主要原因是什么？"],
+          ["Their advertising moved online", "它们的广告转移到了网上"],
+          [
+            ["People stopped reading in general", "人们普遍不再阅读"],
+            ["Governments banned them", "政府取缔了它们"],
+          ],
+          [
+            '"When these moved online to free or cheaper websites, the papers lost their main source of income."',
+            "这些广告转到免费或更便宜的网站后，报纸失去了主要收入来源。",
+          ],
+        ],
+        [
+          ["What happens after a local paper closes, according to studies?", "研究表明，地方报纸停刊后会发生什么？"],
+          ["Not as many people vote and government borrowing costs rise", "投票的人变少，政府借贷成本上升"],
+          [
+            ["Local crime disappears", "当地犯罪消失了"],
+            ["More people run in local elections", "更多人参加地方选举"],
+          ],
+          [
+            '"The number of people standing in local elections falls, the number who vote falls, and the costs of local government borrowing tend to rise."',
+            "参加地方选举的候选人减少，投票的人减少，地方政府借贷成本往往上升。",
+          ],
+        ],
+        [
+          ["What do online community groups rarely do?", "网上社区群组很少做什么？"],
+          ["The careful work of checking facts and attending meetings", "核实事实、出席会议等细致工作"],
+          [
+            ["Share news about the town", "分享镇上的消息"],
+            ["Organise local events", "组织本地活动"],
+          ],
+          [
+            '"These groups rarely do the slow, careful work of reporting: checking facts, sitting through dull public events and investigating complaints."',
+            "这些群组很少做新闻那种缓慢细致的工作：核实事实、出席枯燥的会议、调查投诉。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

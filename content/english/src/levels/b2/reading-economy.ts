@@ -604,5 +604,57 @@ In response, a "right to repair" movement has grown in many countries. The Europ
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-why-homes-cost-so-much",
+      title: ["Why Homes Cost So Much", "房子为什么这么贵"],
+      body: `In many of the major cities of the world, buying a home has become a distant dream for young people. In places such as Hong Kong, Sydney, London and Vancouver, the average home now costs more than ten or even twenty times what an average person earns in a year. A generation ago, the figure was often nearer four or five. How did housing become so expensive, and what, if anything, can be done?
+
+The most basic explanation is supply and demand. Successful cities attract people, because that is where the jobs, universities and opportunities are. But the amount of land in a city is limited, and building new homes takes time. In many places, strict planning rules make it difficult to build higher or more densely. Residents often oppose new development near their homes, worried about traffic, noise or changes to the character of their neighbourhood. When demand grows faster than supply, prices rise.
+
+Money itself is another factor. For much of the period after 2008, interest rates in many countries were extremely low. Cheap loans allowed people to borrow more, and since most people buy homes with borrowed money, the amount they could borrow largely determined what they could pay. As everyone was able to borrow more, prices rose to match. When interest rates rose quickly in 2022 and 2023, prices in some markets fell, but monthly payments for people buying their first home became even higher.
+
+Homes have also become an investment, not just a place to live. Wealthy individuals and companies, sometimes from abroad, buy property expecting its value to rise. Those who already own property have gained a great deal, while those who do not find it harder and harder to get started. Housing has therefore become one of the main sources of inequality between generations.
+
+Governments have tried a range of responses. Some have built large amounts of public housing. Singapore, where around eighty percent of the population lives in flats built by a government agency, is often cited as a successful example. Others have made it easier to build by relaxing planning rules; after the city of Auckland allowed people to build higher in many areas, construction increased and rents grew more slowly than elsewhere. Some cities tax empty homes or limit purchases by people from other countries. Rent controls, which limit how much rents can rise, protect existing tenants but may stop people from building new homes.
+
+Most experts agree that there is no single solution. But almost all agree on one point: in cities where many people want to live, prices will only become more affordable if many more homes are built.`,
+      names: ["Hong", "Kong", "Sydney", "London", "Vancouver", "Singapore", "Auckland"],
+      glossed: ["densely", "inequality", "tenants", "affordable"],
+      questions: [
+        [
+          ["What is the most basic explanation for high housing prices?", "房价高最基本的解释是什么？"],
+          ["Demand grows faster than the supply of homes", "需求增长快于住房供应"],
+          [
+            ["Builders charge too much for their work", "建筑商收费太高"],
+            ["People no longer want to rent", "人们不再想租房"],
+          ],
+          ['"When demand grows faster than supply, prices rise."', "需求增长快于供应时，价格就会上涨。"],
+        ],
+        [
+          ["How did low interest rates affect home prices?", "低利率怎样影响了房价？"],
+          ["Buyers could borrow more, so prices rose", "买家能借更多钱，于是价格上涨"],
+          [
+            ["People stopped buying homes", "人们不再买房"],
+            ["Banks refused to lend money", "银行拒绝放贷"],
+          ],
+          [
+            '"Cheap loans allowed people to borrow more ... As everyone was able to borrow more, prices rose to match."',
+            "便宜的贷款让买家能借更多钱，人人都能多借，价格也随之上涨。",
+          ],
+        ],
+        [
+          ["What happened in Auckland after people were allowed to build higher?", "奥克兰允许建更高的楼之后发生了什么？"],
+          ["More homes were built and rents grew more slowly", "建了更多住房，房租涨得更慢"],
+          [
+            ["All the old houses were destroyed", "所有老房子都被拆了"],
+            ["Rents became higher than anywhere else", "房租比其他任何地方都高"],
+          ],
+          [
+            '"After the city of Auckland allowed people to build higher in many areas, construction increased and rents grew more slowly than elsewhere."',
+            "奥克兰在许多地区允许建更高的楼之后，建设增加，房租涨得比别处慢。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
