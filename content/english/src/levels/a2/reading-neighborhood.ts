@@ -1296,5 +1296,217 @@ Of course, there are sometimes arguments, about noise or parking. But most peopl
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-breakfast-stall",
+      title: ["The Breakfast Stall", "早餐摊"],
+      body: `Every morning at half past five, Mrs. Zhao opens her breakfast stall at the corner of our street. By six o'clock there is already a line of people.
+
+She sells only three things: hot soy milk, fried dough sticks and steamed buns with meat or vegetables. Everything is fresh. She and her husband start work at four o'clock to make the buns.
+
+The stall is very small. There is one table with four chairs, but most people take their breakfast away. Students eat their buns on the way to school. Workers stop on their bikes and buy two or three for the day.
+
+Mrs. Zhao remembers everyone. When I come, she says, "Two vegetable buns and a small soy milk, right?" and she is always right. She also knows a lot about the neighborhood. She knows who has a new baby, who is sick and who has moved away.
+
+Last winter, the city wanted to close the stall, because it was on the street. The neighbors were very sad. More than two hundred people wrote their names on a letter to the city. In the end, the city gave Mrs. Zhao a small shop next to the old corner.
+
+Now she has a real roof, but the line in the morning is just as long.`,
+      names: ["Mrs", "Zhao"],
+      glossed: ["stall", "soy", "fried", "dough", "steamed", "buns"],
+      questions: [
+        [
+          ["What time does Mrs. Zhao open her stall?", "赵阿姨几点开早餐摊？"],
+          ["At half past five", "五点半"],
+          [
+            ["At four o'clock", "四点"],
+            ["At six o'clock", "六点"],
+          ],
+          [
+            '"Every morning at half past five, Mrs. Zhao opens her breakfast stall at the corner of our street."',
+            "每天早上五点半，赵阿姨在我们街角开早餐摊。",
+          ],
+        ],
+        [
+          ["Why did the neighbors write a letter to the city?", "邻居们为什么给市里写信？"],
+          ["The city wanted to close the stall", "市里想关掉早餐摊"],
+          [
+            ["The buns were too expensive", "包子太贵"],
+            ["Mrs. Zhao was sick", "赵阿姨生病了"],
+          ],
+          [
+            '"Last winter, the city wanted to close the stall, because it was on the street."',
+            "去年冬天，因为早餐摊在街上，市里想把它关掉。",
+          ],
+        ],
+        [
+          ["Where is Mrs. Zhao now?", "赵阿姨现在在哪里卖早餐？"],
+          ["In a small shop next to the old corner", "在原来街角旁边的小店里"],
+          [
+            ["In a big restaurant", "在一家大饭店"],
+            ["At a school", "在一所学校"],
+          ],
+          ['"In the end, the city gave Mrs. Zhao a small shop next to the old corner."', "最后，市里在原来街角旁边给了赵阿姨一间小店。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-wrong-parcel",
+      title: ["The Wrong Parcel", "送错的包裹"],
+      body: `One evening, I came home from school and found a big box outside our door. My name was not on it. It was for a Mr. Chen in flat 12. We live in flat 21.
+
+I knocked on the door of flat 12, but nobody answered. I did not know Mr. Chen. I had never seen him in the lift or on the stairs.
+
+"Keep the box in our flat tonight," my mother said. "We can try again tomorrow."
+
+The next day, I knocked again after school. This time an old man opened the door. He walked with a stick and looked tired.
+
+"Is this yours?" I asked. His face changed at once. "My medicine!" he said. "I waited for it all day yesterday. I was very worried."
+
+Mr. Chen asked me to come in. His flat was full of books and old maps. He told me that he was a sea captain for thirty years. He had traveled to more than fifty countries. He lived alone, and his children lived in other cities.
+
+Now I visit Mr. Chen every Saturday. I bring him fruit from the market, and he tells me stories about storms, ports and whales. Sometimes I think the delivery driver made the best mistake in the world.`,
+      names: ["Mr", "Chen"],
+      glossed: ["flat", "knocked", "lift", "stick", "captain", "storms", "ports", "whales", "delivery"],
+      questions: [
+        [
+          ["Who was the box for?", "包裹是给谁的？"],
+          ["Mr. Chen in flat 12", "12号的陈先生"],
+          [
+            ["The writer", "作者"],
+            ["The mother of the writer", "作者的妈妈"],
+          ],
+          ['"It was for a Mr. Chen in flat 12."', "它是给12号的陈先生的。"],
+        ],
+        [
+          ["What was in the box?", "箱子里是什么？"],
+          ["Medicine", "药"],
+          [
+            ["Books", "书"],
+            ["Maps", "地图"],
+          ],
+          ['"My medicine!" he said.', "他说：“我的药！”"],
+        ],
+        [
+          ["What was Mr. Chen's job before?", "陈先生以前做什么工作？"],
+          ["A sea captain", "船长"],
+          [
+            ["A delivery driver", "快递员"],
+            ["A teacher", "老师"],
+          ],
+          ['"He told me that he was a sea captain for thirty years."', "他告诉我，他当了三十年船长。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-bikes-for-everyone",
+      title: ["Bikes for Everyone", "人人都能骑的车"],
+      body: `Five years ago, there were very few bikes on our street. Then one morning, rows of yellow and blue bikes appeared on the corner. They were shared bikes.
+
+Using one is easy. You find a bike, open the app on your phone and scan the code on the bike. The lock opens. When you finish, you leave the bike in a parking area and close the lock. You pay about one or two yuan for a short ride.
+
+At first, my neighbors loved them. My father rides one to the subway station every morning. Old Mrs. Wu uses one to go to the market. Students ride them to school.
+
+But soon there were problems. People left bikes everywhere: on the sidewalk, in front of shop doors, even in the river. Some bikes were broken, and nobody fixed them. The sidewalk was so full of bikes that people with baby carriages had to walk in the road.
+
+The neighbors had a meeting. Then the city painted white boxes on the ground for parking. Now, if you leave a bike outside the boxes, the app does not let you stop paying.
+
+Today the street is tidy again, and more people ride than ever. My father says he has lost three kilos since he started cycling.`,
+      names: ["Mrs", "Wu"],
+      glossed: [
+        "rows",
+        "appeared",
+        "shared",
+        "app",
+        "scan",
+        "code",
+        "lock",
+        "parking",
+        "area",
+        "yuan",
+        "subway",
+        "sidewalk",
+        "carriages",
+        "kilos",
+        "cycling",
+        "tidy",
+      ],
+      questions: [
+        [
+          ["How much does a short ride cost?", "骑一小段要多少钱？"],
+          ["About one or two yuan", "大约一两元"],
+          [
+            ["About ten yuan", "大约十元"],
+            ["It is free", "免费"],
+          ],
+          ['"You pay about one or two yuan for a short ride."', "骑一小段要付大约一两元。"],
+        ],
+        [
+          ["What was a problem with the bikes?", "共享单车有什么问题？"],
+          ["People left them everywhere", "人们到处乱放"],
+          [
+            ["They were too fast", "太快了"],
+            ["They were too expensive", "太贵了"],
+          ],
+          [
+            '"People left bikes everywhere: on the sidewalk, in front of shop doors, even in the river."',
+            "人们到处乱放单车：人行道上、店门口，甚至河里。",
+          ],
+        ],
+        [
+          ["What did the city paint on the ground?", "市里在地上画了什么？"],
+          ["White boxes for parking", "停车用的白框"],
+          [
+            ["Yellow bikes", "黄色的自行车"],
+            ["A map", "一张地图"],
+          ],
+          ['"Then the city painted white boxes on the ground for parking."', "然后，市里在地上画了停车用的白框。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-swap-day",
+      title: ["Bring One, Take One", "带一件，拿一件"],
+      body: `In our building, many families had the same problem. Their homes were full of things they did not use: toys, books, clothes that were too small and kitchen things they never needed.
+
+Mrs. Patel on the third floor had an idea. "Let's have a swap day," she said. "Everyone brings things they don't want, and everyone can take things they need. No money."
+
+On a Sunday in May, the neighbors put long tables in the garden behind the building. By ten o'clock, the tables were full. There were books, winter coats, a guitar, plates and cups, a small bike and even a fish tank.
+
+The rules were simple. Bring what you want, and take what you want. Everything left at the end goes to a charity shop.
+
+It was more fun than anyone thought. My little brother found a pile of comics. My mother got a pot for soup. An old man took the guitar, sat on a bench and played for us. People drank tea, talked and laughed. I met neighbors I had never seen before.
+
+At the end of the day, three boxes went to the charity shop, and many things had a new home. Now we have a swap day every spring and every autumn.`,
+      names: ["Mrs", "Patel"],
+      glossed: ["swap", "guitar", "tank", "rules", "charity", "pile", "comics", "bench"],
+      questions: [
+        [
+          ["Whose idea was the swap day?", "交换日是谁的主意？"],
+          ["Mrs. Patel", "帕特尔太太"],
+          [
+            ["The mother of the writer", "作者的妈妈"],
+            ["An old man", "一位老人"],
+          ],
+          ['"Mrs. Patel on the third floor had an idea."', "三楼的帕特尔太太有个主意。"],
+        ],
+        [
+          ["What happened to the things left at the end?", "最后剩下的东西怎么处理？"],
+          ["They went to a charity shop", "送到慈善商店"],
+          [
+            ["They were thrown away", "被扔掉了"],
+            ["They were sold", "被卖掉了"],
+          ],
+          ['"Everything left at the end goes to a charity shop."', "最后剩下的东西都送到慈善商店。"],
+        ],
+        [
+          ["What did the old man do with the guitar?", "老人拿吉他做了什么？"],
+          ["He sat on a bench and played", "坐在长椅上弹奏"],
+          [
+            ["He gave it to the writer", "送给了作者"],
+            ["He put it in a box", "放进了箱子"],
+          ],
+          ['"An old man took the guitar, sat on a bench and played for us."', "一位老人拿了吉他，坐在长椅上为我们弹奏。"],
+        ],
+      ],
+    }),
   ],
 };

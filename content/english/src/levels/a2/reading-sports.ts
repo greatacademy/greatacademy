@@ -1266,5 +1266,267 @@ If you want to start, begin slowly. Wear good shoes, jump on a soft floor and ke
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-shuttlecock",
+      title: ["The Fastest Ball Is Not a Ball", "最快的“球”不是球"],
+      body: `In most sports, players hit a ball. In badminton, they hit a shuttlecock. It is a small round piece of cork with sixteen feathers. The best ones use feathers from geese.
+
+A shuttlecock is very light. It weighs only about five grams. But when a top player hits it hard, it can fly faster than four hundred kilometers an hour. That makes badminton the fastest racket sport in the world. The feathers slow it down very quickly, so it never flies too far.
+
+Because the shuttlecock is so light, the wind can easily push it. That is why badminton is almost always played inside.
+
+The game got its name from a large house in England called Badminton House. Rich families played it there about two hundred years ago. But games like it are much older. In China, people have kicked a shuttlecock with their feet for more than two thousand years. Many people still play this game in parks today.
+
+Badminton became an Olympic sport in 1992. Players from Asia, especially China, Indonesia and Korea, have won many medals.
+
+You do not need much to start. Two rackets, a shuttlecock and a friend are enough. You can play in a school hall or a small garden on a calm day.`,
+      names: ["England", "Badminton House", "China", "Indonesia", "Korea", "Asia"],
+      glossed: [
+        "badminton",
+        "shuttlecock",
+        "cork",
+        "feathers",
+        "geese",
+        "weighs",
+        "grams",
+        "racket",
+        "rackets",
+        "especially",
+        "calm",
+        "Olympic",
+      ],
+      questions: [
+        [
+          ["How many feathers does a shuttlecock have?", "羽毛球有多少根羽毛？"],
+          ["Sixteen", "十六根"],
+          [
+            ["Six", "六根"],
+            ["Four hundred", "四百根"],
+          ],
+          ['"It is a small round piece of cork with sixteen feathers."', "它是一小块圆形软木，上面插着十六根羽毛。"],
+        ],
+        [
+          ["Why is badminton almost always played inside?", "羽毛球为什么几乎总在室内打？"],
+          ["The wind can easily push the light shuttlecock", "风很容易吹动很轻的羽毛球"],
+          [
+            ["It is too loud", "太吵了"],
+            ["The rules say so", "规则这样规定"],
+          ],
+          [
+            '"Because the shuttlecock is so light, the wind can easily push it. That is why badminton is almost always played inside."',
+            "因为羽毛球很轻，风很容易吹动它，所以羽毛球几乎总在室内打。",
+          ],
+        ],
+        [
+          ["When did badminton become an Olympic sport?", "羽毛球哪一年成为奥运项目？"],
+          ["In 1992", "1992年"],
+          [
+            ["In 1800", "1800年"],
+            ["Two thousand years ago", "两千年前"],
+          ],
+          ['"Badminton became an Olympic sport in 1992."', "羽毛球在1992年成为奥运项目。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-perfect-ten",
+      title: ["The Perfect Ten", "满分十分"],
+      body: `In gymnastics, the judges give each performance a score. For many years, the highest score was ten. Everyone thought that a perfect ten was not possible.
+
+Then came the Olympic Games of 1976 in Montreal. A girl from Romania called Nadia Comaneci was only fourteen years old. She was small and quiet, but on the bars she flew, turned and came down without a single mistake. The judges gave her a ten.
+
+But there was a problem. The scoreboard could not show a ten. Nobody expected it, so the machine could only show three numbers, like 9.95. On the board, her score looked like 1.00. For a moment, the crowd did not understand. Then they cheered and cheered.
+
+By the end of the Games, Nadia had seven perfect scores and three gold medals. Around the world, many young girls and boys started gymnastics because of her.
+
+Gymnastics is very hard. Gymnasts start young and train for many hours a week. They need to be strong, but also brave. The beam, for example, is only ten centimeters wide, and they jump and turn on it more than one meter above the floor.
+
+Today the scores are different, and there is no top score of ten. But people still remember the girl who was perfect.`,
+      names: ["Montreal", "Romania", "Nadia", "Comaneci"],
+      glossed: [
+        "gymnastics",
+        "gymnasts",
+        "judges",
+        "performance",
+        "score",
+        "scores",
+        "scoreboard",
+        "Olympic",
+        "bars",
+        "crowd",
+        "beam",
+        "centimeters",
+        "meter",
+        "expected",
+      ],
+      questions: [
+        [
+          ["How old was Nadia Comaneci in 1976?", "1976年纳迪娅·科马内奇几岁？"],
+          ["Fourteen", "十四岁"],
+          [
+            ["Ten", "十岁"],
+            ["Nineteen", "十九岁"],
+          ],
+          ['"A girl from Romania called Nadia Comaneci was only fourteen years old."', "一个名叫纳迪娅·科马内奇的罗马尼亚女孩只有十四岁。"],
+        ],
+        [
+          ["What did the scoreboard show for her ten?", "记分牌上她的十分显示成什么？"],
+          ["It showed 1.00", "显示为 1.00"],
+          [
+            ["It showed 10.00", "显示为 10.00"],
+            ["It showed 9.95", "显示为 9.95"],
+          ],
+          ['"On the board, her score looked like 1.00."', "在记分牌上，她的分数看起来是1.00。"],
+        ],
+        [
+          ["How wide is the beam?", "平衡木有多宽？"],
+          ["Ten centimeters", "十厘米"],
+          [
+            ["One meter", "一米"],
+            ["Fourteen centimeters", "十四厘米"],
+          ],
+          ['"The beam, for example, is only ten centimeters wide."', "比如说，平衡木只有十厘米宽。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-hitting-the-center",
+      title: ["Hitting the Center", "正中靶心"],
+      body: `Archery is one of the oldest sports in the world. For thousands of years, people used a bow and arrow to hunt animals and to fight in wars. Today, archery is a sport, and it has been part of the Olympic Games for more than one hundred years.
+
+In Olympic archery, the target is seventy meters away. That is longer than a football field is wide. The target has ten rings of color: white, black, blue, red and yellow. The yellow center is only about twelve centimeters across, as small as a CD. Hitting it gives ten points.
+
+Archery looks easy, but it is very hard. The archer must pull the string with about twenty kilos of force and hold the bow very still. Then she must let the arrow go at just the right moment. Even her breathing and her heartbeat can move the arrow. The wind is a problem too.
+
+So archers train their minds as well as their bodies. They practice staying calm when thousands of people are watching.
+
+One country has been the best for many years: South Korea. Korean women have won the team gold medal at every Olympic Games since 1988.
+
+Many towns have archery clubs. If you want to try, find a good club near you.`,
+      names: ["South", "Korea", "Korean"],
+      glossed: [
+        "archery",
+        "archer",
+        "archers",
+        "bow",
+        "arrow",
+        "wars",
+        "Olympic",
+        "target",
+        "meters",
+        "field",
+        "rings",
+        "centimeters",
+        "CD",
+        "string",
+        "kilos",
+        "force",
+        "breathing",
+        "heartbeat",
+        "calm",
+        "clubs",
+        "club",
+      ],
+      questions: [
+        [
+          ["How far away is the target in Olympic archery?", "奥运射箭的靶子有多远？"],
+          ["Seventy meters", "七十米"],
+          [
+            ["Twelve meters", "十二米"],
+            ["Seven hundred meters", "七百米"],
+          ],
+          ['"In Olympic archery, the target is seventy meters away."', "奥运射箭比赛中，靶子在七十米外。"],
+        ],
+        [
+          ["How many points does the yellow center give?", "黄色靶心是几分？"],
+          ["Ten", "十分"],
+          [
+            ["Seventy", "七十分"],
+            ["One", "一分"],
+          ],
+          ['"Hitting it gives ten points."', "射中靶心得十分。"],
+        ],
+        [
+          ["Which country's women have won the team gold since 1988?", "自1988年以来，哪个国家的女子队一直赢得团体金牌？"],
+          ["South Korea", "韩国"],
+          [
+            ["China", "中国"],
+            ["Japan", "日本"],
+          ],
+          [
+            '"Korean women have won the team gold medal at every Olympic Games since 1988."',
+            "自1988年以来，韩国女子队在每届奥运会上都赢得了团体金牌。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-riding-the-waves",
+      title: ["Riding the Waves", "乘风破浪"],
+      body: `Surfing is the sport of riding a wave on a board. It looks easy on TV, but it is one of the hardest sports to learn.
+
+People in Hawaii were surfing hundreds of years ago. For them, it was more than a sport. Kings and queens surfed, and the best surfers were famous. About one hundred years ago, a Hawaiian swimmer called Duke Kahanamoku traveled the world and showed people how to surf.
+
+A surfer lies on the board and paddles out to sea with her arms. When a good wave comes, she turns, paddles fast toward the beach and then jumps up to stand. If she gets it right, the wave pushes the board forward. The hardest part is that moment of standing up. Most beginners fall again and again.
+
+Surfers must know the sea well. They need to understand waves, wind, tides and rocks. They must be strong swimmers, because they often fall into deep water.
+
+In 2021, surfing was part of the Olympic Games for the first time, in Japan.
+
+If you want to try, take a lesson with a teacher. Start on a big, soft board on small waves. You will fall a lot, but the first time you stand up, you will want to do it again.`,
+      names: ["Hawaii", "Hawaiian", "Duke", "Kahanamoku", "Japan"],
+      glossed: [
+        "surfing",
+        "surfed",
+        "surfers",
+        "surfer",
+        "surf",
+        "wave",
+        "waves",
+        "board",
+        "queens",
+        "paddles",
+        "toward",
+        "beginners",
+        "tides",
+        "swimmers",
+        "deep",
+        "Olympic",
+        "swimmer",
+        "lies",
+      ],
+      questions: [
+        [
+          ["Where did surfing come from?", "冲浪起源于哪里？"],
+          ["Hawaii", "夏威夷"],
+          [
+            ["Japan", "日本"],
+            ["China", "中国"],
+          ],
+          ['"People in Hawaii were surfing hundreds of years ago."', "几百年前，夏威夷人就在冲浪了。"],
+        ],
+        [
+          ["What is the hardest part for beginners?", "初学者最难的是哪一步？"],
+          ["Standing up on the board", "在板上站起来"],
+          [
+            ["Lying on the board", "趴在板上"],
+            ["Carrying the board", "扛着板"],
+          ],
+          ['"The hardest part is that moment of standing up."', "最难的是站起来的那一刻。"],
+        ],
+        [
+          ["When was surfing first part of the Olympic Games?", "冲浪什么时候第一次进入奥运会？"],
+          ["In 2021", "2021年"],
+          [
+            ["In 1990", "1990年"],
+            ["Hundreds of years ago", "几百年前"],
+          ],
+          [
+            '"In 2021, surfing was part of the Olympic Games for the first time, in Japan."',
+            "2021年，冲浪第一次成为奥运会项目，比赛在日本举行。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

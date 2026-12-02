@@ -1272,5 +1272,199 @@ Mr. Tang is sixty-four now. His son works in an office and does not want the sho
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-lifeguard",
+      title: ["Eyes on the Water", "救生员"],
+      body: `Ben is twenty-two. Every summer, he works as a lifeguard on a busy beach in Australia. He sits in a tall chair and watches the water for hours.
+
+"People think my job is easy," he says. "They think I just sit in the sun. But I cannot stop looking at the water for one second."
+
+To get the job, Ben had to pass hard tests. He had to swim four hundred meters in less than nine minutes. He had to run on the sand, pull a heavy person out of the water and learn first aid.
+
+The most important thing he learned is a surprise to many people. A person in trouble in the water usually does not shout or wave. They cannot, because they are fighting to keep their head above the water. They are often very quiet. So Ben looks for heads low in the water and people who are not moving forward.
+
+On the beach, Ben puts up two red and yellow flags. People must swim between the flags. Outside the flags, strong currents can pull swimmers out to sea.
+
+Last summer, Ben saved a boy of ten. "His father thanked me again and again," Ben says. "That day I knew my job really matters."`,
+      names: ["Ben", "Australia"],
+      glossed: ["lifeguard", "meters", "aid", "wave", "flags", "currents", "swimmers", "matters"],
+      questions: [
+        [
+          ["How far did Ben have to swim in his test?", "本在测试中要游多远？"],
+          ["Four hundred meters", "四百米"],
+          [
+            ["Nine meters", "九米"],
+            ["Four kilometers", "四公里"],
+          ],
+          ['"He had to swim four hundred meters in less than nine minutes."', "他要在九分钟内游完四百米。"],
+        ],
+        [
+          ["What does a person in trouble in the water usually do?", "在水里遇险的人通常会怎样？"],
+          ["They are often very quiet", "常常很安静"],
+          [
+            ["They shout very loudly", "大声喊叫"],
+            ["They wave both arms", "挥动双臂"],
+          ],
+          ['"A person in trouble in the water usually does not shout or wave."', "在水里遇险的人通常不会喊叫或挥手。"],
+        ],
+        [
+          ["Where must people swim?", "人们必须在哪里游泳？"],
+          ["Between the red and yellow flags", "在红黄旗之间"],
+          [
+            ["Far out at sea", "远离海岸"],
+            ["Near the rocks", "在岩石附近"],
+          ],
+          ['"People must swim between the flags."', "人们必须在旗子之间游泳。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-baker-who-starts-at-three",
+      title: ["Up Before the Sun", "比太阳起得早"],
+      body: `Most people are asleep at three o'clock in the morning. But that is when Maria starts work. She is a baker in a small town in Italy.
+
+Her day begins in the quiet, dark bakery. First she mixes flour, water, salt and yeast to make dough. Then she waits. The dough needs time to rise, often two or three hours. While it rises, she makes cakes and sweet breads.
+
+At five o'clock, she shapes the dough into long loaves and round rolls. They go into a big hot oven. Soon the whole street smells of fresh bread.
+
+At seven, the shop opens. The first customers are workers on their way to the office and old people who want bread for breakfast. By ten o'clock, most of the bread is gone.
+
+Maria finishes work at about one in the afternoon. Then she has lunch and sleeps for two hours. She goes to bed at nine every night.
+
+"It is a hard life," she says. "I work on Saturdays and Sundays too, and I cannot go out late with my friends."
+
+So why does she do it? Maria smiles. "Because people need bread every day. When I see a child eating my bread on the way to school, I am happy."`,
+      names: ["Maria", "Italy"],
+      glossed: ["baker", "bakery", "flour", "yeast", "dough", "rise", "rises", "shapes", "loaves", "rolls", "oven", "customers"],
+      questions: [
+        [
+          ["What time does Maria start work?", "玛丽亚几点开始工作？"],
+          ["At three o'clock in the morning", "凌晨三点"],
+          [
+            ["At seven o'clock", "七点"],
+            ["At one in the afternoon", "下午一点"],
+          ],
+          [
+            '"Most people are asleep at three o\'clock in the morning. But that is when Maria starts work."',
+            "凌晨三点大多数人还在睡觉，但玛丽亚就在这时开始工作。",
+          ],
+        ],
+        [
+          ["How long does the dough need to rise?", "面团需要发多久？"],
+          ["Often two or three hours", "常常两三个小时"],
+          [
+            ["Ten minutes", "十分钟"],
+            ["All day", "一整天"],
+          ],
+          ['"The dough needs time to rise, often two or three hours."', "面团需要时间发酵，常常要两三个小时。"],
+        ],
+        [
+          ["Why does Maria do this hard job?", "玛丽亚为什么做这份辛苦的工作？"],
+          ["People need bread every day", "人们每天都需要面包"],
+          [
+            ["It pays a lot of money", "赚很多钱"],
+            ["She likes to sleep late", "她喜欢睡懒觉"],
+          ],
+          ['"Because people need bread every day."', "因为人们每天都需要面包。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-drawing-houses-before-they-exist",
+      title: ["Drawing Houses That Are Not There Yet", "画还不存在的房子"],
+      body: `Before anyone builds a house, a school or a bridge, somebody has to plan it. That person is often an architect.
+
+Lin is an architect in Shanghai. She is thirty-four, and she has worked for eight years. "I design places where people live, learn and work," she says.
+
+Her work begins with questions. Who will use the building? How many people? How much money is there? Then she visits the place. She looks at the sun, the wind, the trees and the streets around it.
+
+Next she draws. She starts with quick pictures on paper. Then she makes careful plans on the computer. She also makes small models of the building from card and wood, so people can see it from every side.
+
+An architect needs many skills. You need to draw well and have good ideas. But you also need math, because the building must be strong and safe. And you must listen to people and work with engineers and builders.
+
+To become an architect, Lin studied for five years at university. Then she worked for two more years before she got her license.
+
+Her favorite project was a small school in a village. "When I saw the children run into the classrooms for the first time," she says, "I almost cried."`,
+      names: ["Lin", "Shanghai"],
+      glossed: ["architect", "design", "quick", "models", "card", "skills", "engineers", "builders", "license", "project"],
+      questions: [
+        [
+          ["Where does Lin work?", "林在哪里工作？"],
+          ["In Shanghai", "在上海"],
+          [
+            ["In a village", "在一个村子"],
+            ["In Beijing", "在北京"],
+          ],
+          ['"Lin is an architect in Shanghai."', "林是上海的一名建筑师。"],
+        ],
+        [
+          ["Why does an architect need maths?", "建筑师为什么需要数学？"],
+          ["The building must be strong and safe", "建筑必须坚固安全"],
+          [
+            ["To count the money", "为了数钱"],
+            ["To draw pictures", "为了画画"],
+          ],
+          ['"But you also need math, because the building must be strong and safe."', "但你还需要数学，因为建筑必须坚固安全。"],
+        ],
+        [
+          ["What was Lin's favorite project?", "林最喜欢的项目是什么？"],
+          ["A small school in a village", "村里的一所小学校"],
+          [
+            ["A tall office in the city", "城里的一栋高楼"],
+            ["A bridge over a river", "河上的一座桥"],
+          ],
+          ['"Her favorite project was a small school in a village."', "她最喜欢的项目是村里的一所小学校。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-news-reporter",
+      title: ["Is It True?", "这是真的吗？"],
+      body: `Tom works as a news reporter for a newspaper and its website in London. Every day, he writes stories about what is happening in the city.
+
+His day often begins with a phone call or a message. Maybe there was a fire, a new law or a problem at a hospital. Tom goes to the place and talks to people. He asks questions, takes notes and records what people say.
+
+The most important part of his job is checking facts. "Anyone can write something on the internet," Tom says. "But a reporter must be sure it is true." Before he writes a story, he tries to find at least two people who can tell him the same thing. He also checks numbers, names and dates very carefully.
+
+Then he writes the story quickly. News must be fresh. Sometimes he has only one hour before his editor needs it. The editor reads it, asks questions and sometimes makes him change it.
+
+The job is not always easy. Sometimes people do not want to talk. And news does not stop at five o'clock, so he often works late.
+
+But Tom loves it. "People have a right to know what is happening," he says. "My job is to tell them the truth."`,
+      names: ["Tom", "London"],
+      glossed: ["reporter", "website", "law", "notes", "records", "checking", "facts", "editor", "truth", "internet"],
+      questions: [
+        [
+          ["What is the most important part of the job of Tom?", "汤姆工作中最重要的部分是什么？"],
+          ["Checking facts", "核实事实"],
+          [
+            ["Taking photos", "拍照"],
+            ["Answering phone calls", "接电话"],
+          ],
+          ['"The most important part of his job is checking facts."', "他工作中最重要的部分是核实事实。"],
+        ],
+        [
+          ["How many people does Tom try to find before he writes a story?", "写报道前汤姆会尽量找几个人确认？"],
+          ["At least two", "至少两个"],
+          [
+            ["Only one", "只有一个"],
+            ["At least ten", "至少十个"],
+          ],
+          [
+            '"Before he writes a story, he tries to find at least two people who can tell him the same thing."',
+            "在写报道之前，他会尽量找到至少两个说法一致的人。",
+          ],
+        ],
+        [
+          ["Why does Tom often work late?", "汤姆为什么经常加班？"],
+          ["News does not stop at five o'clock", "新闻不会在五点钟停止"],
+          [
+            ["He starts work at noon", "他中午才开始工作"],
+            ["His office is far away", "他的办公室很远"],
+          ],
+          ['"And news does not stop at five o\'clock, so he often works late."', "新闻不会在五点停下，所以他经常工作到很晚。"],
+        ],
+      ],
+    }),
   ],
 };

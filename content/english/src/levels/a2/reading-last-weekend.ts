@@ -1236,5 +1236,208 @@ Now the photo is on the wall in the living room of my grandparents. Grandma says
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-trip-to-the-aquarium",
+      title: ["A Trip to the Aquarium", "去水族馆"],
+      body: `Last Saturday my class went to the aquarium in the city. We went by bus, and the trip took about an hour. Everyone was excited, because most of us had never been there before.
+
+First we walked through a long glass tunnel. The water was all around us and above our heads. Big fish swam slowly over us, and a shark came so close that my friend Mia screamed. Our guide laughed and said, "Don't worry. That shark is very calm. It only eats fish."
+
+Next we saw the jellyfish. They were in a dark room with blue lights. They moved up and down like soft umbrellas. Our guide told us that jellyfish have no brain and no heart, but they have lived in the sea for millions of years.
+
+After lunch we watched the penguins. It was feeding time, and a young woman threw small fish into the water. The penguins dived and swam very fast to catch them.
+
+The last room had a touch pool. We could put our hands in the water and touch a starfish. It felt hard and rough.
+
+On the bus home, I was very tired, but I was happy. I want to go again with my family.`,
+      names: ["Mia"],
+      glossed: ["aquarium", "tunnel", "jellyfish", "umbrellas", "penguins", "dived", "starfish", "rough", "calm", "screamed"],
+      questions: [
+        [
+          ["How did the class go to the aquarium?", "全班怎么去的水族馆？"],
+          ["By bus", "坐公共汽车"],
+          [
+            ["By train", "坐火车"],
+            ["On foot", "走路"],
+          ],
+          ['"We went by bus, and the trip took about an hour."', "我们坐公共汽车去，路上大约一个小时。"],
+        ],
+        [
+          ["What do jellyfish NOT have?", "水母没有什么？"],
+          ["A brain and a heart", "大脑和心脏"],
+          [
+            ["Lights", "灯"],
+            ["Food", "食物"],
+          ],
+          ['"Our guide told us that jellyfish have no brain and no heart."', "导游告诉我们，水母没有大脑，也没有心脏。"],
+        ],
+        [
+          ["How did the starfish feel?", "海星摸起来什么感觉？"],
+          ["Hard and rough", "又硬又粗糙"],
+          [
+            ["Soft and wet", "又软又湿"],
+            ["Hot", "很热"],
+          ],
+          ['"It felt hard and rough."', "它摸起来又硬又粗糙。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-my-first-sleepover",
+      title: ["My First Sleepover", "第一次在朋友家过夜"],
+      body: `Last Friday I went to my first sleepover. My friend Ella invited four girls from our class to stay the night at her house.
+
+I was a bit nervous. I had never slept away from home without my family. My mother packed my bag with pajamas, a toothbrush and my old pillow. "Call me if you want to come home," she said.
+
+When I arrived, the other girls were already there. Her mother had made spaghetti for dinner, and we ate it in the garden. After dinner, we made a tent in the living room with blankets and chairs. We took our pillows inside and told stories with a torch.
+
+Then we watched a funny film and ate a big bowl of popcorn. We laughed so much that my stomach hurt.
+
+At eleven o'clock, her father came in and said, "Lights out, girls!" We tried to be quiet, but we kept talking and laughing. I think we fell asleep at about one o'clock.
+
+In the morning, we were all very tired. Her mother made pancakes with honey, and we felt better.
+
+When my mother came, she asked, "Did you call me?" I smiled and said, "No. I forgot!" Now I want to have a sleepover at my house.`,
+      names: ["Ella"],
+      glossed: [
+        "sleepover",
+        "invited",
+        "nervous",
+        "pajamas",
+        "toothbrush",
+        "pillow",
+        "pillows",
+        "spaghetti",
+        "blankets",
+        "torch",
+        "popcorn",
+        "stomach",
+        "pancakes",
+      ],
+      questions: [
+        [
+          ["Why was the writer nervous?", "作者为什么紧张？"],
+          ["She had never slept away from home without her family", "她从没离开家人在外面过夜"],
+          [
+            ["She did not like Ella", "她不喜欢艾拉"],
+            ["She was ill", "她病了"],
+          ],
+          ['"I had never slept away from home without my family."', "我从来没有离开家人在外面过夜。"],
+        ],
+        [
+          ["What did the girls make in the living room?", "女孩们在客厅里做了什么？"],
+          ["A tent with blankets and chairs", "用毯子和椅子搭了个帐篷"],
+          [
+            ["A cake", "一个蛋糕"],
+            ["A big painting", "一幅大画"],
+          ],
+          ['"After dinner, we made a tent in the living room with blankets and chairs."', "晚饭后，我们在客厅里用毯子和椅子搭了个帐篷。"],
+        ],
+        [
+          ["Did the writer call her mother?", "作者给妈妈打电话了吗？"],
+          ["No, she forgot", "没有，她忘了"],
+          [
+            ["Yes, at eleven o'clock", "打了，在十一点"],
+            ["Yes, in the morning", "打了，在早上"],
+          ],
+          ['I smiled and said, "No. I forgot!"', "我笑着说：“没有，我忘了！”"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-sixty-minutes-to-get-out",
+      title: ["Sixty Minutes to Get Out", "六十分钟逃出去"],
+      body: `On Saturday, my brother had his sixteenth birthday. For his party, my parents took five of us to an escape room in the city center.
+
+An escape room is a game. A team goes into a room, and the door is locked behind them. To get out, you must find clues and solve puzzles. You only have sixty minutes.
+
+Our room looked like the office of an old scientist. There were books, bottles, maps and a big clock on the wall. A man said, "Good luck," and closed the door.
+
+At first, we ran around and touched everything. Nobody listened. After ten minutes, we had found nothing. Then my father said, "Stop. Let's work together. Everyone take one part of the room."
+
+That worked much better. My cousin found a number under a chair. I noticed that the clock on the wall showed the wrong time. My brother put the two ideas together, and a small box opened. Inside was a key.
+
+But the key was only the start. There was a map, a secret drawer and a code in a book. We were still working when the man said, "Five minutes left!"
+
+We opened the last door with just forty seconds to go. Everyone cheered. It was the best birthday party ever.`,
+      glossed: ["escape", "locked", "clues", "solve", "puzzles", "scientist", "noticed", "drawer", "code"],
+      questions: [
+        [
+          ["How long did the team have to get out?", "团队有多长时间出去？"],
+          ["Sixty minutes", "六十分钟"],
+          [
+            ["Ten minutes", "十分钟"],
+            ["Forty seconds", "四十秒"],
+          ],
+          ['"You only have sixty minutes."', "你只有六十分钟。"],
+        ],
+        [
+          ["What did the father say after ten minutes?", "十分钟后爸爸说了什么？"],
+          ["They should work together", "大家应该合作"],
+          [
+            ["They should go home", "他们应该回家"],
+            ["They should eat cake", "他们应该吃蛋糕"],
+          ],
+          ['"Let\'s work together. Everyone take one part of the room."', "“我们一起来，每人负责房间的一部分。”"],
+        ],
+        [
+          ["What was wrong with the clock?", "钟有什么问题？"],
+          ["It showed the wrong time", "显示的时间不对"],
+          [
+            ["It was broken into pieces", "碎成了几块"],
+            ["It made a loud noise", "发出很大的声音"],
+          ],
+          ['"I noticed that the clock on the wall showed the wrong time."', "我注意到墙上的钟显示的时间不对。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-new-color-for-my-room",
+      title: ["A New Color for My Room", "给房间换个颜色"],
+      body: `My bedroom walls were pink. I chose that color when I was six, but now I am twelve, and I did not like it any more. Last weekend, my parents finally said yes. We could paint my room.
+
+On Saturday morning, we went to a big shop and looked at hundreds of colors. I wanted dark blue. My mother thought it was too dark. In the end, we chose a light blue, like the sky in summer.
+
+First, we moved everything out of the room. We put my bed and my desk in the living room. Then we covered the floor with old newspapers and put tape around the windows and the door.
+
+My father stood on a ladder and painted the top of the walls. I used a roller for the middle, and my mother used a small brush for the corners. The first coat looked terrible, because we could still see the pink under it. We had to wait four hours and paint a second coat.
+
+By Sunday afternoon, it was finished. We moved everything back in. I also put some photos and a map of the world on the wall.
+
+My arms hurt for two days, but I love my new room. It feels bigger and brighter, and it feels like mine.`,
+      glossed: ["pink", "finally", "tape", "ladder", "roller", "brush", "coat", "terrible"],
+      questions: [
+        [
+          ["Why did the writer want to paint the room?", "作者为什么想粉刷房间？"],
+          ["She did not like pink any more", "她不再喜欢粉色了"],
+          [
+            ["The walls were dirty", "墙脏了"],
+            ["She moved to a new house", "她搬家了"],
+          ],
+          [
+            '"I chose that color when I was six, but now I am twelve, and I did not like it any more."',
+            "我六岁时选了这个颜色，但现在我十二岁了，不再喜欢它。",
+          ],
+        ],
+        [
+          ["Which color did they choose?", "他们选了什么颜色？"],
+          ["A light blue", "浅蓝色"],
+          [
+            ["Dark blue", "深蓝色"],
+            ["Green", "绿色"],
+          ],
+          ['"In the end, we chose a light blue, like the sky in summer."', "最后，我们选了像夏天天空一样的浅蓝色。"],
+        ],
+        [
+          ["Why did they paint a second coat?", "他们为什么刷第二遍？"],
+          ["They could still see the pink", "还能看见粉色"],
+          [
+            ["The paint was wet", "油漆还没干"],
+            ["They wanted dark blue", "他们想要深蓝色"],
+          ],
+          ['"The first coat looked terrible, because we could still see the pink under it."', "第一遍看起来很糟，因为还能看到下面的粉色。"],
+        ],
+      ],
+    }),
   ],
 };

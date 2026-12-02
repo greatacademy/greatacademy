@@ -1279,5 +1279,231 @@ The most important thing may be to talk. Parents can help children make a plan f
         ],
       ],
     }),
+    passage({
+      id: "a2-money-making-a-budget",
+      title: ["Making a Budget", "做预算"],
+      body: `Leo is fifteen. Every month, his parents give him three hundred yuan. For a long time, the money was always gone after two weeks, and he never knew where it went.
+
+Then his older sister, Anna, showed him how to make a budget. "A budget is just a plan for your money," she said. "You decide where it goes before you spend it."
+
+First, Leo wrote down everything he bought for one month. He was surprised. He spent ninety yuan on drinks and snacks after school, and sixty yuan on games on his phone.
+
+Next, they made a plan with four parts. Leo put one hundred yuan for lunch and the bus, fifty for snacks, fifty for fun and one hundred for saving. He wanted to save for new headphones.
+
+"What if I want something that is not in the plan?" Leo asked.
+
+"Then you take the money from another part," Anna said. "If you buy more snacks, you have less for fun."
+
+The first month was hard. Leo wanted a new game, but he waited. By the third month, it was easy. He knew exactly how much he had left at any time.
+
+After seven months, Leo bought his headphones. "They sound better," he said, "because I paid for them myself."`,
+      names: ["Leo", "Anna"],
+      glossed: ["budget", "yuan", "headphones", "saving"],
+      questions: [
+        [
+          ["What is a budget?", "预算是什么？"],
+          ["A plan for your money", "花钱的计划"],
+          [
+            ["A kind of bank", "一种银行"],
+            ["A shop for students", "学生商店"],
+          ],
+          ['"A budget is just a plan for your money," she said.', "她说：“预算就是一个花钱的计划。”"],
+        ],
+        [
+          ["How much did Leo spend on drinks and snacks in one month?", "莱奥一个月在饮料和零食上花了多少钱？"],
+          ["Ninety yuan", "九十元"],
+          [
+            ["Sixty yuan", "六十元"],
+            ["Three hundred yuan", "三百元"],
+          ],
+          ['"He spent ninety yuan on drinks and snacks after school."', "他放学后在饮料和零食上花了九十元。"],
+        ],
+        [
+          ["What was Leo saving for?", "莱奥在为什么攒钱？"],
+          ["New headphones", "新耳机"],
+          [
+            ["A new phone", "新手机"],
+            ["A bike", "自行车"],
+          ],
+          ['"He wanted to save for new headphones."', "他想攒钱买新耳机。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-the-big-sale",
+      title: ["Is It Really a Good Deal?", "真的划算吗？"],
+      body: `Last week, a big sign in the window of a clothes shop said "SALE! 50% OFF!" Sara went in at once.
+
+She saw a jacket. The label said: "Was 600 yuan. Now 300 yuan." It felt like a great deal, so she almost bought it. Then she remembered something her teacher had said. "A sale is only a good deal if you really need the thing."
+
+Sara thought about it. She already had two jackets at home. She did not really need a third one.
+
+Shops know that the word "sale" makes people excited. When we think we are saving money, we often buy things we do not need. Some shops even make the old price higher before a sale, so the new price looks better.
+
+Here are some questions to ask before you buy something on sale:
+
+Would I buy it at the normal price? If not, maybe I do not really want it.
+
+Do I have something like it already?
+
+Is the price really lower than in other shops?
+
+Will I use it often?
+
+In the end, Sara did not buy the jacket. She left the shop with her three hundred yuan in her pocket. "That was the best deal," she told her friend. "I saved all of it."`,
+      names: ["Sara"],
+      glossed: ["deal", "label", "yuan", "normal", "saving"],
+      questions: [
+        [
+          ["How much was the jacket on sale?", "打折后夹克多少钱？"],
+          ["300 yuan", "300元"],
+          [
+            ["600 yuan", "600元"],
+            ["50 yuan", "50元"],
+          ],
+          ['"Was 600 yuan. Now 300 yuan."', "原价600元，现价300元。"],
+        ],
+        [
+          ["Why did Sara not need the jacket?", "萨拉为什么不需要这件夹克？"],
+          ["She already had two jackets", "她已经有两件夹克了"],
+          [
+            ["It was too big", "太大了"],
+            ["She did not like the color", "她不喜欢颜色"],
+          ],
+          ['"She already had two jackets at home."', "她家里已经有两件夹克了。"],
+        ],
+        [
+          ["What do some shops do before a sale?", "有些商店在打折前做什么？"],
+          ["They make the old price higher", "先把原价提高"],
+          [
+            ["They close for a week", "关门一周"],
+            ["They give away free food", "免费送食物"],
+          ],
+          [
+            '"Some shops even make the old price higher before a sale, so the new price looks better."',
+            "有些商店甚至在打折前先提高原价，让新价格看起来更划算。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-tipping-around-the-world",
+      title: ["A Little Extra for the Waiter", "给服务员的小费"],
+      body: `In some countries, you pay the bill after a meal. Then you give the waiter a little more money. This money is called a tip.
+
+In the United States, tips are very important. Many waiters get only a little pay from the restaurant. Most of their money comes from tips. So people usually add fifteen to twenty percent to the bill. If your meal costs fifty dollars, you leave about eight or ten dollars more. People also tip taxi drivers and hairdressers.
+
+In Britain, people often leave about ten percent in restaurants. But they do not have to. Sometimes the tip is already on the bill.
+
+In Japan, things are very different. People do not tip at all. Good service is part of the job. A tip can even seem rude. If you leave money on the table, the waiter may run after you to give it back.
+
+In China, most people do not tip either. Some people tip in big hotels or on tours.
+
+So before you travel, find out about tips in that country. Then you will know what to do. And wherever you are, a big smile and a "thank you" are always welcome.`,
+      names: ["United", "States", "Britain", "Japan", "China"],
+      glossed: ["tip", "tips", "percent", "dollars", "hairdressers", "service", "rude", "wherever"],
+      questions: [
+        [
+          ["How much do people in the United States usually add to the bill?", "在美国，人们通常在账单上加多少？"],
+          ["Fifteen to twenty percent", "百分之十五到二十"],
+          [
+            ["Nothing", "不加"],
+            ["Fifty percent", "百分之五十"],
+          ],
+          ['"So people usually add fifteen to twenty percent to the bill."', "所以人们通常会在账单上加百分之十五到二十。"],
+        ],
+        [
+          ["What may happen if you leave a tip in Japan?", "在日本留小费可能会怎样？"],
+          ["The waiter may run after you to give it back", "服务员可能追出来还给你"],
+          [
+            ["The waiter will ask for more", "服务员会要更多"],
+            ["You will get free food", "你会得到免费食物"],
+          ],
+          [
+            '"If you leave money on the table, the waiter may run after you to give it back."',
+            "如果你把钱留在桌上，服务员可能会追出来还给你。",
+          ],
+        ],
+        [
+          ["What is always welcome?", "什么总是受欢迎的？"],
+          ['A big smile and a "thank you"', "灿烂的笑容和一句“谢谢”"],
+          [
+            ["A big tip", "一大笔小费"],
+            ["A short meal", "一顿短饭"],
+          ],
+          [
+            '"And wherever you are, a big smile and a "thank you" are always welcome."',
+            "无论你在哪里，灿烂的笑容和一句“谢谢”总是受欢迎的。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-is-this-note-real",
+      title: ["Is This Note Real?", "这张钞票是真的吗？"],
+      body: `Every year, some people make fake money and try to use it in shops. Fake notes are against the law, and if you get one, you lose that money.
+
+To stop this, countries make their paper money very hard to copy. Here are some of the tricks they use.
+
+First, hold the note up to the light. In a real note, you can see a hidden picture, often a face, in a white part of the paper. You cannot see it when the note is flat on the table.
+
+Second, look for a thin line inside the paper. In many notes, there is a thin line of metal or plastic that goes from the top to the bottom.
+
+Third, touch the note. Real paper money does not feel like normal paper. Some of the printing feels raised and rough under your finger.
+
+Fourth, turn the note in your hand. On many notes, a number or a picture changes color when you move it, for example from gold to green.
+
+Shop workers check big notes many times a day. Many shops also use special machines and lights.
+
+If you think a note is fake, do not try to use it. Take it to a bank or tell the police.`,
+      glossed: [
+        "fake",
+        "notes",
+        "note",
+        "law",
+        "copy",
+        "tricks",
+        "hidden",
+        "flat",
+        "metal",
+        "plastic",
+        "normal",
+        "printing",
+        "raised",
+        "rough",
+      ],
+      questions: [
+        [
+          ["What happens if you get a fake note?", "如果你拿到假钞会怎样？"],
+          ["You lose that money", "你就损失了这笔钱"],
+          [
+            ["The bank gives you a new one", "银行给你一张新的"],
+            ["You can use it in any shop", "可以在任何商店用"],
+          ],
+          ['"Fake notes are against the law, and if you get one, you lose that money."', "假钞是违法的，如果你拿到一张，就损失了这笔钱。"],
+        ],
+        [
+          ["What can you see when you hold a real note up to the light?", "把真钞对着光能看到什么？"],
+          ["A hidden picture", "隐藏的图案"],
+          [
+            ["Your own face", "你自己的脸"],
+            ["Nothing", "什么都看不到"],
+          ],
+          [
+            '"In a real note, you can see a hidden picture, often a face, in a white part of the paper."',
+            "在真钞的白色部分，你能看到一个隐藏的图案，通常是一张脸。",
+          ],
+        ],
+        [
+          ["What should you do with a fake note?", "拿到假钞该怎么办？"],
+          ["Take it to a bank or tell the police", "交给银行或报警"],
+          [
+            ["Use it quickly", "赶快花掉"],
+            ["Give it to a friend", "给朋友"],
+          ],
+          ['"Take it to a bank or tell the police."', "把它交给银行或告诉警察。"],
+        ],
+      ],
+    }),
   ],
 };

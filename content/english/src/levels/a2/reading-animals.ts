@@ -1292,5 +1292,243 @@ Each giraffe has a different pattern of spots on its body, like a human fingerpr
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-clever-octopus",
+      title: ["The Clever Octopus", "聪明的章鱼"],
+      body: `The octopus is a very strange animal. It has eight long arms and no bones at all. Because it has no bones, it can push its soft body through a hole as small as a coin.
+
+An octopus has three hearts and blue blood. Each arm has many suckers, and the suckers can taste and feel. An octopus can taste its food just by touching it.
+
+Octopuses are also very clever. Scientists have watched them open jars to get food inside. In one aquarium, an octopus learned to escape from its tank at night and eat fish in another tank.
+
+The octopus is a master of hiding. In less than a second, it can change the color of its skin to look like sand, rock or plants. If an enemy still finds it, the octopus shoots out a cloud of black ink and swims away fast.
+
+Sadly, most octopuses do not live long. Many live for only one or two years. The mother lays thousands of eggs and looks after them for weeks. She does not eat in this time, and she dies soon after the babies come out.
+
+Next time you visit an aquarium, look carefully. The octopus may be watching you, too.`,
+      glossed: [
+        "octopus",
+        "octopuses",
+        "bones",
+        "suckers",
+        "jars",
+        "scientists",
+        "aquarium",
+        "escape",
+        "tank",
+        "master",
+        "hiding",
+        "enemy",
+        "ink",
+        "sadly",
+        "lays",
+      ],
+      questions: [
+        [
+          ["How many hearts does an octopus have?", "章鱼有几颗心脏？"],
+          ["Three", "三颗"],
+          [
+            ["One", "一颗"],
+            ["Eight", "八颗"],
+          ],
+          ['"An octopus has three hearts and blue blood."', "章鱼有三颗心脏，血是蓝色的。"],
+        ],
+        [
+          ["What does an octopus do if an enemy finds it?", "被敌人发现时，章鱼怎么做？"],
+          ["It shoots out black ink and swims away", "喷出黑墨汁游走"],
+          [
+            ["It fights with its arms", "用腕足打架"],
+            ["It calls other octopuses", "叫来别的章鱼"],
+          ],
+          [
+            '"If an enemy still finds it, the octopus shoots out a cloud of black ink and swims away fast."',
+            "如果敌人还是发现了它，章鱼就喷出一团黑墨汁，飞快游走。",
+          ],
+        ],
+        [
+          ["How long do many kinds of octopus live?", "很多种章鱼能活多久？"],
+          ["One or two years", "一两年"],
+          [
+            ["Fifty years", "五十年"],
+            ["One week", "一个星期"],
+          ],
+          ['"Many live for only one or two years."', "很多种章鱼只能活一两年。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-fastest-runner-on-land",
+      title: ["The Fastest Runner on Land", "陆地上跑得最快的动物"],
+      body: `The cheetah is the fastest animal on land. It can run at about one hundred kilometers an hour, as fast as a car on a highway. It can also get to this speed in just three seconds.
+
+Its body is made for speed. It has long, thin legs, a small head and a light body. Its back bends like a spring, so each step is very long. Its long tail helps it turn quickly while it runs.
+
+But the cheetah cannot run fast for long. After about twenty or thirty seconds, it gets too hot and too tired. If it does not catch its food by then, it must stop and rest.
+
+Cheetahs live in Africa, on wide open grasslands. Unlike lions, they hunt in the daytime. They have two black lines under their eyes, from the eyes to the mouth. These lines may help them see in the bright sun.
+
+Life is not easy for a cheetah. Lions and other big animals often take its food. A cheetah is fast, but it is not strong enough to fight them.
+
+Cheetahs also cannot roar like lions. Instead, they make a sound like a cat.
+
+Today there are only about seven thousand cheetahs in the wild. People are working hard to protect them.`,
+      names: ["Africa"],
+      glossed: ["cheetah", "cheetahs", "highway", "speed", "bends", "spring", "grasslands", "unlike", "daytime", "roar", "protect"],
+      questions: [
+        [
+          ["How fast can a cheetah run?", "猎豹能跑多快？"],
+          ["About one hundred kilometers an hour", "每小时约一百公里"],
+          [
+            ["About ten kilometers an hour", "每小时约十公里"],
+            ["About one thousand kilometers an hour", "每小时约一千公里"],
+          ],
+          [
+            '"It can run at about one hundred kilometers an hour, as fast as a car on a highway."',
+            "它每小时能跑大约一百公里，和高速公路上的汽车一样快。",
+          ],
+        ],
+        [
+          ["Why must a cheetah stop after about thirty seconds?", "猎豹为什么跑三十秒左右就得停下？"],
+          ["It gets too hot and too tired", "太热太累了"],
+          [
+            ["It sees a lion", "看见了狮子"],
+            ["It is night", "天黑了"],
+          ],
+          ['"After about twenty or thirty seconds, it gets too hot and too tired."', "大约二三十秒后，它就太热太累了。"],
+        ],
+        [
+          ["How many cheetahs are there in the wild today?", "现在野外有多少只猎豹？"],
+          ["About seven thousand", "大约七千只"],
+          [
+            ["About seven hundred", "大约七百只"],
+            ["About seven million", "大约七百万只"],
+          ],
+          ['"Today there are only about seven thousand cheetahs in the wild."', "现在野外只有大约七千只猎豹。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-biggest-animal-ever",
+      title: ["The Biggest Animal Ever", "有史以来最大的动物"],
+      body: `The blue whale is the biggest animal that has ever lived. It is bigger than any dinosaur. An adult can be thirty meters long, as long as three buses. It can weigh more than one hundred and fifty tons.
+
+Everything about the blue whale is huge. Its heart is about as big as a small car. Its tongue weighs as much as an elephant. A baby is about seven meters long when it is born, and it drinks hundreds of liters of milk from its mother every day.
+
+But the biggest animal eats some of the smallest food. Blue whales eat krill, tiny animals only a few centimeters long. A whale opens its huge mouth and takes in a lot of water and krill. Then it pushes the water out and keeps the krill. A blue whale can eat about four tons of krill in one day.
+
+Blue whales are also very loud. Their calls are louder than a plane, and other whales can hear them hundreds of kilometers away.
+
+About one hundred years ago, people hunted blue whales for their oil. They killed so many that the whales almost disappeared. Since 1966, hunting them has not been allowed. Slowly, their numbers are growing again, but they are still rare.`,
+      glossed: [
+        "whale",
+        "whales",
+        "dinosaur",
+        "adult",
+        "meters",
+        "weigh",
+        "weighs",
+        "tons",
+        "tongue",
+        "liters",
+        "krill",
+        "centimeters",
+        "disappeared",
+        "rare",
+        "hunting",
+        "hunted",
+      ],
+      questions: [
+        [
+          ["How long can an adult blue whale be?", "成年蓝鲸能有多长？"],
+          ["Thirty meters", "三十米"],
+          [
+            ["Seven meters", "七米"],
+            ["Three meters", "三米"],
+          ],
+          ['"An adult can be thirty meters long, as long as three buses."', "成年蓝鲸可以长达三十米，有三辆公共汽车那么长。"],
+        ],
+        [
+          ["What do blue whales eat?", "蓝鲸吃什么？"],
+          ["Krill, tiny animals", "磷虾，一种很小的动物"],
+          [
+            ["Big fish", "大鱼"],
+            ["Sea plants", "海草"],
+          ],
+          ['"Blue whales eat krill, tiny animals only a few centimeters long."', "蓝鲸吃磷虾，一种只有几厘米长的小动物。"],
+        ],
+        [
+          ["What has happened since 1966?", "1966年以来发生了什么？"],
+          ["Hunting blue whales has not been allowed", "禁止捕猎蓝鲸"],
+          [
+            ["Blue whales have disappeared", "蓝鲸消失了"],
+            ["People have eaten more krill", "人们吃更多磷虾"],
+          ],
+          ['"Since 1966, hunting them has not been allowed."', "从1966年起，捕猎蓝鲸就被禁止了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-slowest-animal-in-the-trees",
+      title: ["Life in the Slow Lane", "慢慢生活"],
+      body: `High in the rainforests of Central and South America lives an animal that is never in a hurry. It is the sloth.
+
+A sloth spends almost its whole life upside down. It hangs from branches with its long, curved claws. It eats, sleeps and even has its babies while it hangs from a tree.
+
+Sloths move very slowly. On the ground, they can only move a few meters in a minute. Why are they so slow? They eat leaves, and leaves give very little energy. So sloths save energy by moving slowly and sleeping a lot. Their bodies also break down food very slowly. One meal can take weeks to pass through a sloth.
+
+Their slow life helps them in another way. Big birds and cats find food by looking for movement. A sloth hardly moves, so it is hard to see. Tiny green plants also grow in its fur. They make the sloth look green, like the leaves around it.
+
+A sloth comes down from its tree only about once a week, to go to the toilet. This is the most dangerous time of its life.
+
+Surprisingly, sloths are good swimmers. They are three times faster in water than on land, and they can hold their breath for a long time.`,
+      names: ["Central", "South", "America"],
+      glossed: [
+        "rainforests",
+        "sloth",
+        "sloths",
+        "hurry",
+        "upside",
+        "branches",
+        "curved",
+        "claws",
+        "meters",
+        "energy",
+        "movement",
+        "hardly",
+        "fur",
+        "toilet",
+        "surprisingly",
+        "swimmers",
+      ],
+      questions: [
+        [
+          ["How does a sloth spend most of its life?", "树懒一生大部分时间怎样度过？"],
+          ["Upside down in a tree", "倒挂在树上"],
+          [
+            ["Swimming in rivers", "在河里游泳"],
+            ["Running on the ground", "在地上奔跑"],
+          ],
+          ['"A sloth spends almost its whole life upside down."', "树懒几乎一生都倒挂着。"],
+        ],
+        [
+          ["Why do sloths move slowly?", "树懒为什么动得慢？"],
+          ["Leaves give very little energy", "树叶提供的能量很少"],
+          [
+            ["Their legs are broken", "它们的腿断了"],
+            ["They are always cold", "它们总是很冷"],
+          ],
+          ['"They eat leaves, and leaves give very little energy."', "它们吃树叶，而树叶提供的能量很少。"],
+        ],
+        [
+          ["Why does a sloth come down from its tree?", "树懒为什么从树上下来？"],
+          ["To go to the toilet", "去上厕所"],
+          [
+            ["To find water", "找水"],
+            ["To meet friends", "见朋友"],
+          ],
+          ['"A sloth comes down from its tree only about once a week, to go to the toilet."', "树懒大约一周才下树一次，去上厕所。"],
+        ],
+      ],
+    }),
   ],
 };

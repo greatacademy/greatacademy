@@ -1291,5 +1291,247 @@ Finally, visit a dentist once or twice a year, even if your teeth do not hurt. S
         ],
       ],
     }),
+    passage({
+      id: "a2-health-when-food-makes-you-ill",
+      title: ["When Food Makes You Ill", "食物过敏"],
+      body: `Most people can eat peanuts, eggs or milk with no problem. But for some people, these foods are dangerous. These people have a food allergy.
+
+When you have an allergy, your body makes a mistake. It thinks a normal food is an enemy, and it starts to fight it. This fight causes the problems.
+
+The signs of an allergy can be small or very serious. Some people get red spots on their skin, and the skin itches. Their lips or face may get bigger. Some people feel sick in the stomach. In the worst cases, a person cannot breathe well. This is an emergency, and they need a doctor at once.
+
+The most common foods that cause allergies are peanuts and other nuts, milk, eggs, fish, shellfish, wheat and soy. Many children have allergies to milk or eggs, and some of them grow out of it when they get older. Allergies to peanuts often last for life.
+
+People with a serious allergy must be very careful. They read the label on every packet of food. When they eat in a restaurant, they tell the waiter about their allergy. Some carry special medicine with them all the time.
+
+If a friend has an allergy, never give them food without checking first.`,
+      glossed: [
+        "spots",
+        "lips",
+        "peanuts",
+        "allergy",
+        "allergies",
+        "normal",
+        "enemy",
+        "causes",
+        "cause",
+        "itches",
+        "stomach",
+        "breathe",
+        "emergency",
+        "nuts",
+        "shellfish",
+        "wheat",
+        "soy",
+        "label",
+        "packet",
+        "checking",
+      ],
+      questions: [
+        [
+          ["What happens when you have an allergy?", "过敏时会发生什么？"],
+          ["Your body thinks a normal food is an enemy", "身体把普通食物当成敌人"],
+          [
+            ["Your body cannot find any food", "身体找不到食物"],
+            ["You get taller", "你长高了"],
+          ],
+          ['"It thinks a normal food is an enemy, and it starts to fight it."', "身体把普通食物当成敌人，开始和它斗争。"],
+        ],
+        [
+          ["Which allergy often lasts for life?", "哪种过敏常常持续一生？"],
+          ["An allergy to peanuts", "花生过敏"],
+          [
+            ["An allergy to milk", "牛奶过敏"],
+            ["An allergy to eggs", "鸡蛋过敏"],
+          ],
+          ['"Allergies to peanuts often last for life."', "花生过敏常常持续一生。"],
+        ],
+        [
+          ["What do people with a serious allergy do in a restaurant?", "严重过敏的人在饭店里怎么做？"],
+          ["They tell the waiter about their allergy", "告诉服务员自己过敏"],
+          [
+            ["They only drink water", "只喝水"],
+            ["They cook their own food", "自己做饭"],
+          ],
+          ['"When they eat in a restaurant, they tell the waiter about their allergy."', "他们在饭店吃饭时，会告诉服务员自己过敏。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-small-cuts-and-scrapes",
+      title: ["Small Cuts", "小伤口"],
+      body: `Everyone gets small cuts. You can cut your finger with a knife or a piece of paper. You can fall off your bike and hurt your knee. Most small cuts are not dangerous, and you can take care of them at home.
+
+First, wash your hands with soap. Your hands may have germs on them, and germs can make a cut worse.
+
+Next, clean the cut. Hold it under clean, cool water for a few minutes. Wash away any dirt or small stones. You do not need strong medicine. Clean water is usually enough.
+
+If the cut is bleeding, press on it with a clean cloth. Press for a few minutes and do not lift the cloth to look. Most small cuts stop bleeding quickly.
+
+Then cover the cut with a plaster. This keeps it clean while it heals. Change the plaster every day, or when it gets wet or dirty.
+
+Do not pick at the dry, hard top of the cut. It protects the new skin under it.
+
+Sometimes a cut needs a doctor. Go to a doctor if it is deep, if it does not stop bleeding after ten minutes, or if an animal bit you. Also see a doctor if, after a few days, the cut gets red, hot and more painful.`,
+      glossed: [
+        "cuts",
+        "cut",
+        "knee",
+        "soap",
+        "germs",
+        "dirt",
+        "bleeding",
+        "cloth",
+        "lift",
+        "plaster",
+        "heals",
+        "pick",
+        "protects",
+        "deep",
+        "bit",
+        "painful",
+      ],
+      questions: [
+        [
+          ["What should you do first?", "第一步应该做什么？"],
+          ["Wash your hands with soap", "用肥皂洗手"],
+          [
+            ["Put on a plaster", "贴创可贴"],
+            ["Call a doctor", "给医生打电话"],
+          ],
+          ['"First, wash your hands with soap."', "首先，用肥皂洗手。"],
+        ],
+        [
+          ["How should you stop the bleeding?", "怎样止血？"],
+          ["Press on it with a clean cloth", "用干净的布按住"],
+          [
+            ["Put it in hot water", "放进热水里"],
+            ["Run around", "跑来跑去"],
+          ],
+          ['"If the cut is bleeding, press on it with a clean cloth."', "如果伤口流血，用干净的布按住。"],
+        ],
+        [
+          ["When should you see a doctor?", "什么时候应该去看医生？"],
+          ["If an animal bit you", "被动物咬伤时"],
+          [
+            ["If the cut is very small", "伤口很小时"],
+            ["If you used a plaster", "用了创可贴时"],
+          ],
+          [
+            '"Go to a doctor if it is deep, if it does not stop bleeding after ten minutes, or if an animal bit you."',
+            "如果伤口很深、十分钟后还流血，或者是被动物咬的，就去看医生。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-the-hardest-working-muscle",
+      title: ["Your Hard-Working Heart", "勤劳的心脏"],
+      body: `Make a fist with your hand. Your heart is about the same size. It sits in your chest, a little to the left. It is a muscle, and it never stops working.
+
+The job of the heart is to push blood around your body. Blood carries air and food to every part of you, from your brain to your feet. The heart pushes the blood through long tubes. If you put all these tubes from one person in a line, they would go around the world more than twice.
+
+Each push is one heartbeat. When an adult is resting, the heart beats about sixty to one hundred times a minute. That is about one hundred thousand times a day, every day of your life.
+
+You can feel your heartbeat. Put two fingers on the inside of your wrist and count for one minute. Then run up and down the stairs and count again. Your heart beats faster, because your muscles need more blood when you move.
+
+How can you keep your heart healthy? Move your body every day. Running, swimming, cycling and even fast walking make the heart stronger. Eat lots of fruit and vegetables, and not too much salt. And never start smoking.
+
+Your heart works hard for you. Be kind to it.`,
+      glossed: ["fist", "chest", "muscle", "muscles", "tubes", "heartbeat", "adult", "resting", "beats", "wrist", "cycling", "smoking"],
+      questions: [
+        [
+          ["How big is your heart?", "你的心脏有多大？"],
+          ["About the size of your fist", "和拳头差不多大"],
+          [
+            ["About the size of your head", "和头差不多大"],
+            ["About the size of a finger", "和手指差不多大"],
+          ],
+          ['"Make a fist with your hand. Your heart is about the same size."', "握紧拳头，你的心脏差不多就这么大。"],
+        ],
+        [
+          ["How often does an adult's heart beat when resting?", "成年人休息时心跳多快？"],
+          ["About sixty to one hundred times a minute", "每分钟约六十到一百次"],
+          [
+            ["About ten times a minute", "每分钟约十次"],
+            ["About one thousand times a minute", "每分钟约一千次"],
+          ],
+          [
+            '"When an adult is resting, the heart beats about sixty to one hundred times a minute."',
+            "成年人休息时，心脏每分钟跳六十到一百次左右。",
+          ],
+        ],
+        [
+          ["Why does your heart beat faster when you run?", "为什么跑步时心跳会加快？"],
+          ["Your muscles need more blood", "肌肉需要更多血液"],
+          [
+            ["You are scared", "你害怕"],
+            ["Your heart gets smaller", "心脏变小了"],
+          ],
+          [
+            '"Your heart beats faster, because your muscles need more blood when you move."',
+            "你的心跳加快，是因为运动时肌肉需要更多血液。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-how-vaccines-protect-you",
+      title: ["Teaching Your Body to Fight", "教身体去战斗"],
+      body: `When germs get into your body, your body fights them. It makes special fighters that attack the germs. After it wins, it remembers that germ. If the same germ comes again, your body knows it and can fight it very quickly. This is why many people get some illnesses only once.
+
+A vaccine uses this clever idea. It shows your body a germ, but in a safe way. The germ in a vaccine is dead or very weak, or it is only a small part of the germ. It cannot make you really ill. But your body still learns what the germ looks like, and it gets ready to fight.
+
+Later, if the real germ comes, your body is ready. You do not get ill, or you get only a little ill.
+
+The first vaccine was made in 1796 by an English doctor, Edward Jenner. It protected people from a terrible illness called smallpox. Smallpox killed millions of people. Thanks to vaccines, it was gone from the whole world by 1980.
+
+Today, most children get vaccines against many illnesses. A vaccine can hurt a little. Your arm may feel sore for a day or two. But it protects you, and it also protects the people around you, like babies and old people.`,
+      names: ["Edward", "Jenner", "English"],
+      glossed: [
+        "germs",
+        "germ",
+        "fighters",
+        "attack",
+        "illnesses",
+        "illness",
+        "vaccine",
+        "vaccines",
+        "protected",
+        "protects",
+        "terrible",
+        "smallpox",
+        "sore",
+      ],
+      questions: [
+        [
+          ["What happens after your body wins against a germ?", "身体战胜病菌后会怎样？"],
+          ["It remembers that germ", "它会记住那种病菌"],
+          [
+            ["It forgets the germ", "它忘记病菌"],
+            ["It gets weaker", "它变弱了"],
+          ],
+          ['"After it wins, it remembers that germ."', "它获胜后，会记住那种病菌。"],
+        ],
+        [
+          ["Who made the first vaccine?", "谁制作了第一种疫苗？"],
+          ["Edward Jenner", "爱德华·詹纳"],
+          [
+            ["A doctor in 1980", "1980年的一位医生"],
+            ["A nurse in China", "中国的一位护士"],
+          ],
+          ['"The first vaccine was made in 1796 by an English doctor, Edward Jenner."', "第一种疫苗是1796年由英国医生爱德华·詹纳制作的。"],
+        ],
+        [
+          ["What happened to smallpox by 1980?", "到1980年，天花怎么样了？"],
+          ["It was gone from the whole world", "在全世界消失了"],
+          [
+            ["It killed more people", "害死了更多的人"],
+            ["It became a vaccine", "变成了疫苗"],
+          ],
+          ['"Thanks to vaccines, it was gone from the whole world by 1980."', "多亏了疫苗，到1980年天花已经在全世界消失了。"],
+        ],
+      ],
+    }),
   ],
 };

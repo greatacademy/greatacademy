@@ -1272,5 +1272,231 @@ She still has a small chocolate treat on Fridays. But now she feels much better 
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-why-popcorn-pops",
+      title: ["Why Popcorn Pops", "爆米花为什么会爆"],
+      body: `Popcorn is one of the oldest snacks in the world. People in America were eating it thousands of years ago. Today, people eat it at the cinema, at home and at parties. But why does a small, hard seed turn into a big, soft white snack?
+
+The secret is water. Each seed of popcorn has a tiny drop of water inside it. The outside of the seed is a very hard shell, and water cannot get out.
+
+When you heat the seed, the water inside gets hotter and hotter. It turns into steam. Steam needs much more space than water, so it pushes hard against the shell. When the seed gets to about 180 degrees, the shell cannot hold it any more. It breaks open with a loud pop.
+
+At that moment, the soft part inside the seed turns inside out. It becomes a white, light foam, and it cools very fast. Now it is popcorn, and it is many times bigger than the seed.
+
+Not every kind of corn can do this. Only popcorn has the right shell and the right amount of water. If the seeds are too dry, they do not pop well.
+
+You can make popcorn at home in a pot with a little oil. Keep the lid on!`,
+      names: ["America"],
+      glossed: ["popcorn", "pop", "steam", "degrees", "foam", "cools", "corn", "lid", "shell"],
+      questions: [
+        [
+          ["What is inside each seed of popcorn?", "每粒爆米花种子里面有什么？"],
+          ["A tiny drop of water", "一小滴水"],
+          [
+            ["Some sugar", "一些糖"],
+            ["Air", "空气"],
+          ],
+          ['"Each seed of popcorn has a tiny drop of water inside it."', "每粒爆米花种子里都有一小滴水。"],
+        ],
+        [
+          ["At about what heat does the shell break?", "外壳在大约多少度时裂开？"],
+          ["About 180 degrees", "大约180度"],
+          [
+            ["About 18 degrees", "大约18度"],
+            ["About 1,000 degrees", "大约1000度"],
+          ],
+          ['"When the seed gets to about 180 degrees, the shell cannot hold it any more."', "种子到了大约180度时，外壳就撑不住了。"],
+        ],
+        [
+          ["What happens if the seeds are too dry?", "种子太干会怎样？"],
+          ["They do not pop well", "爆得不好"],
+          [
+            ["They catch fire", "会着火"],
+            ["They turn black", "会变黑"],
+          ],
+          ['"If the seeds are too dry, they do not pop well."', "如果种子太干，就爆得不好。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-ice-cream-in-a-bag",
+      title: ["Ice Cream in a Bag", "袋子里的冰淇淋"],
+      body: `You do not need a freezer to make ice cream. You only need two plastic bags, ice, salt and about ten minutes of hard work.
+
+Here is what you need: one cup of milk or cream, one big spoon of sugar, a few drops of vanilla, two cups of ice and six big spoons of salt. You also need one small bag and one large bag. Both must close well.
+
+First, put the milk, sugar and vanilla in the small bag. Close it tightly.
+
+Next, put the ice and the salt in the large bag. Then put the small bag inside the large bag and close it too.
+
+Now shake! Shake the bag hard for five to ten minutes. The bag gets very cold, so wear gloves or wrap it in a towel.
+
+Why do you need salt? Ice alone is not cold enough to make ice cream. When you add salt, the ice starts to melt, and the salty water becomes much colder than normal ice. It can go below minus ten degrees. That freezes the milk in the small bag.
+
+When the milk is soft and thick, take out the small bag. Wash the salt off the outside before you open it. Then get a spoon and enjoy your ice cream.`,
+      glossed: [
+        "freezer",
+        "plastic",
+        "cream",
+        "vanilla",
+        "tightly",
+        "shake",
+        "gloves",
+        "wrap",
+        "towel",
+        "melt",
+        "salty",
+        "normal",
+        "minus",
+        "degrees",
+        "freezes",
+        "thick",
+      ],
+      questions: [
+        [
+          ["What goes in the small bag?", "小袋子里放什么？"],
+          ["Milk, sugar and vanilla", "牛奶、糖和香草"],
+          [
+            ["Ice and salt", "冰和盐"],
+            ["Only water", "只有水"],
+          ],
+          ['"First, put the milk, sugar and vanilla in the small bag."', "先把牛奶、糖和香草放进小袋子里。"],
+        ],
+        [
+          ["Why should you wear gloves?", "为什么要戴手套？"],
+          ["The bag gets very cold", "袋子变得很冷"],
+          [
+            ["The bag gets very hot", "袋子变得很热"],
+            ["The salt is dirty", "盐很脏"],
+          ],
+          ['"The bag gets very cold, so wear gloves or wrap it in a towel."', "袋子会变得很冷，所以要戴手套或者用毛巾包住。"],
+        ],
+        [
+          ["What does the salt do?", "盐有什么作用？"],
+          ["It makes the icy water much colder", "让冰水变得更冷"],
+          [
+            ["It makes the ice cream salty", "让冰淇淋变咸"],
+            ["It makes the bag stronger", "让袋子更结实"],
+          ],
+          [
+            '"When you add salt, the ice starts to melt, and the salty water becomes much colder than normal ice."',
+            "加盐后，冰开始融化，咸水会比普通的冰冷得多。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-why-onions-make-you-cry",
+      title: ["Why Onions Make You Cry", "切洋葱为什么会流泪"],
+      body: `Onions are in food all over the world. They are in soups, salads, sauces and noodles. But cutting them can be a sad job. After a minute, your eyes start to hurt, and tears run down your face.
+
+Why does this happen? An onion is made of millions of tiny cells. When the onion is whole, everything stays inside the cells. But when you cut it, the knife breaks many cells. Chemicals inside them mix together and make a new gas.
+
+This gas floats up into the air and reaches your eyes. When it touches the water in your eyes, it makes them sting. Your eyes do not like this, so they make tears to wash the gas away. That is why you cry.
+
+There are a few ways to cry less. First, use a sharp knife. A sharp knife does not break as many cells as a dull one. Second, put the onion in the fridge for thirty minutes before you cut it. Cold makes the chemicals slower. Third, cut the onion near an open window or a fan.
+
+Cooked onions do not make you cry. Heat changes the chemicals, and the onion becomes soft and sweet.
+
+So next time you cry over an onion, remember that it is only chemistry.`,
+      glossed: [
+        "onions",
+        "onion",
+        "sauces",
+        "tears",
+        "cells",
+        "chemicals",
+        "gas",
+        "floats",
+        "reaches",
+        "sting",
+        "sharp",
+        "dull",
+        "fridge",
+        "fan",
+        "chemistry",
+      ],
+      questions: [
+        [
+          ["What happens when you cut an onion?", "切洋葱时发生了什么？"],
+          ["The knife breaks many cells", "刀切破了许多细胞"],
+          [
+            ["The onion gets hot", "洋葱变热了"],
+            ["The onion grows", "洋葱长大了"],
+          ],
+          ['"But when you cut it, the knife breaks many cells."', "但切的时候，刀会切破许多细胞。"],
+        ],
+        [
+          ["Why do your eyes make tears?", "眼睛为什么流泪？"],
+          ["To wash the gas away", "为了把气体冲走"],
+          [
+            ["Because you are sad", "因为你伤心"],
+            ["Because the onion is wet", "因为洋葱湿了"],
+          ],
+          ['"Your eyes do not like this, so they make tears to wash the gas away."', "眼睛不喜欢这样，所以流泪来把气体冲走。"],
+        ],
+        [
+          ["Why should you put the onion in the fridge first?", "为什么要先把洋葱放进冰箱？"],
+          ["Cold makes the chemicals slower", "低温让化学物质变慢"],
+          [
+            ["It makes the onion sweet", "让洋葱变甜"],
+            ["It makes the onion bigger", "让洋葱变大"],
+          ],
+          ['"Cold makes the chemicals slower."', "低温会让化学物质变慢。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-from-bean-to-chocolate",
+      title: ["From Bean to Chocolate", "从可可豆到巧克力"],
+      body: `Chocolate starts its life on a tree. The cacao tree only grows in hot, wet places near the middle of the Earth. Today, more than half of all cacao comes from two countries in West Africa: Ivory Coast and Ghana.
+
+The fruit of the tree is called a pod. It is about as big as a small football, and it can be yellow, orange or red. Inside each pod there are thirty to fifty beans in a sweet white fruit.
+
+Farmers cut the pods off the trees by hand. They take out the beans and leave them in a pile for about a week. During this time, the beans change and start to get their chocolate taste. Then the farmers dry them in the sun.
+
+The dry beans go to a factory. There, machines cook them, break them and turn them into a thick brown paste. This paste is very bitter. To make the chocolate we eat, factories add sugar, and often milk.
+
+People in Central America were enjoying cacao more than three thousand years ago. They made a bitter drink, often with chili.
+
+Many cacao farmers are poor, and some have never tasted chocolate. When you buy chocolate, you can look for a label that says the farmers got a fair price.`,
+      names: ["Earth", "West", "Africa", "Ivory", "Coast", "Ghana", "Central", "America"],
+      glossed: ["cacao", "pod", "pods", "orange", "pile", "factory", "factories", "thick", "paste", "bitter", "chili", "label", "fair"],
+      questions: [
+        [
+          ["Where does more than half of all cacao come from?", "世界上一半以上的可可来自哪里？"],
+          ["Two countries in West Africa", "西非的两个国家"],
+          [
+            ["China", "中国"],
+            ["Europe", "欧洲"],
+          ],
+          [
+            '"Today, more than half of all cacao comes from two countries in West Africa: Ivory Coast and Ghana."',
+            "如今，世界上一半以上的可可来自西非的两个国家：科特迪瓦和加纳。",
+          ],
+        ],
+        [
+          ["How many beans are in each pod?", "每个豆荚里有多少颗豆？"],
+          ["Thirty to fifty", "三十到五十颗"],
+          [
+            ["Two or three", "两三颗"],
+            ["About five hundred", "大约五百颗"],
+          ],
+          [
+            '"Inside each pod there are thirty to fifty beans in a sweet white fruit."',
+            "每个豆荚里有三十到五十颗豆子，包在甜甜的白色果肉里。",
+          ],
+        ],
+        [
+          ["How did people in Central America first enjoy cacao?", "中美洲人最早怎样享用可可？"],
+          ["As a bitter drink", "当作苦味饮料"],
+          [
+            ["As a sweet cake", "当作甜蛋糕"],
+            ["As ice cream", "当作冰淇淋"],
+          ],
+          ['"They made a bitter drink, often with chili."', "他们做成一种苦味饮料，常常加辣椒。"],
+        ],
+      ],
+    }),
   ],
 };

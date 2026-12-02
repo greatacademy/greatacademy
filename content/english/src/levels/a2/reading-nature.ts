@@ -1276,5 +1276,212 @@ The amount of water on Earth stays almost the same. But only a very small part o
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-sea-goes-up-and-down",
+      title: ["The Sea Goes Up and Down", "潮起潮落"],
+      body: `If you spend a whole day on a beach, you will notice something strange. In the morning, the sea may come almost up to your towel. By the afternoon, it may be far away, and you can walk on wet sand and see rocks and small pools. Later, the water comes back again.
+
+These changes are called tides. When the water is high on the beach, it is high tide. When it is far out, it is low tide. In most places, there are two high tides and two low tides every day.
+
+What makes the tides? The answer is the moon. The moon pulls on the Earth, and it pulls the water of the oceans most easily. The water on the side of the Earth near the moon gets pulled into a hill. As the Earth turns, different beaches pass under this hill of water.
+
+The sun pulls on the oceans too, but less. When the sun and the moon pull in a line, at the full moon and the new moon, the tides are the biggest.
+
+Tides can be dangerous. The water can come back faster than people think. Before you walk far out on the sand, always check the times of the tides. Many people have been caught by the sea.`,
+      names: ["Earth"],
+      glossed: ["towel", "tides", "tide", "oceans", "pulls", "pulled", "pull"],
+      questions: [
+        [
+          ["How many high tides are there every day in most places?", "大多数地方每天有几次涨潮？"],
+          ["Two", "两次"],
+          [
+            ["One", "一次"],
+            ["Four", "四次"],
+          ],
+          ['"In most places, there are two high tides and two low tides every day."', "大多数地方每天有两次涨潮和两次落潮。"],
+        ],
+        [
+          ["What mainly makes the tides?", "潮汐主要是什么造成的？"],
+          ["The moon", "月亮"],
+          [
+            ["The wind", "风"],
+            ["Big ships", "大船"],
+          ],
+          ['"What makes the tides? The answer is the moon."', "是什么造成了潮汐？答案是月亮。"],
+        ],
+        [
+          ["When are the tides the biggest?", "什么时候潮汐最大？"],
+          ["At the full moon and the new moon", "满月和新月时"],
+          [
+            ["In the afternoon", "下午"],
+            ["In winter", "冬天"],
+          ],
+          [
+            '"When the sun and the moon pull in a line, at the full moon and the new moon, the tides are the biggest."',
+            "当太阳和月亮在一条线上拉动海水时，也就是满月和新月时，潮汐最大。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-a-world-under-the-ground",
+      title: ["A World Under the Ground", "地下的世界"],
+      body: `Under some hills and mountains, there are huge caves. Some are as big as a football field. Some go on for hundreds of kilometers. How did they get there?
+
+Most caves are made by water. Rain water falls on the ground and goes down through small holes in the rock. This water is a little like weak acid. Over a very long time, it slowly eats away some rock. Small holes become large rooms and long passages. This takes hundreds of thousands of years.
+
+Inside many caves, you can see strange shapes made of stone. Some hang down from the roof like icicles. Others grow up from the floor. They form when water drops slowly over and over again. Each drop leaves a tiny bit of rock behind. These shapes grow very slowly, often only about one centimeter in a hundred years.
+
+Caves are dark, quiet and cool. Bats sleep in them during the day. Some caves have fish and insects with no eyes, because they live their whole life in the dark.
+
+The longest cave in the world is Mammoth Cave in the United States. People have found more than six hundred and eighty kilometers of it, and they are still finding more.`,
+      names: ["Mammoth", "Cave", "United", "States"],
+      glossed: ["caves", "cave", "field", "acid", "passages", "icicles", "form", "centimeter", "bats", "insects"],
+      questions: [
+        [
+          ["What makes most caves?", "大多数洞穴是什么形成的？"],
+          ["Water", "水"],
+          [
+            ["Animals", "动物"],
+            ["People", "人"],
+          ],
+          ['"Most caves are made by water."', "大多数洞穴是水形成的。"],
+        ],
+        [
+          ["How fast do the stone shapes grow?", "那些石头形状长得多快？"],
+          ["Often about one centimeter in a hundred years", "常常一百年才长约一厘米"],
+          [
+            ["One meter a year", "一年一米"],
+            ["One centimeter a day", "一天一厘米"],
+          ],
+          [
+            '"These shapes grow very slowly, often only about one centimeter in a hundred years."',
+            "这些形状长得很慢，常常一百年才长一厘米左右。",
+          ],
+        ],
+        [
+          ["Why do some cave fish have no eyes?", "为什么有些洞里的鱼没有眼睛？"],
+          ["They live their whole life in the dark", "它们一生都生活在黑暗中"],
+          [
+            ["The water is too cold", "水太冷"],
+            ["Bats eat their eyes", "蝙蝠吃了它们的眼睛"],
+          ],
+          [
+            '"Some caves have fish and insects with no eyes, because they live their whole life in the dark."',
+            "有些洞穴里的鱼和昆虫没有眼睛，因为它们一生都生活在黑暗里。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-rivers-of-ice",
+      title: ["Rivers of Ice", "冰河"],
+      body: `High in the mountains and near the North and South Poles, there are huge rivers of ice. They are called glaciers.
+
+A glacier begins with snow. In some cold places, more snow falls in winter than melts in summer. Year after year, new snow falls on top of the old snow. The weight presses the old snow down, and slowly it turns into hard ice. This can take hundreds of years.
+
+When the ice gets very thick and heavy, it starts to move downhill. It moves very slowly, often less than one meter a day. As it moves, it pushes rocks and stones in front of it. Over thousands of years, glaciers have cut deep valleys in the mountains.
+
+Glacier ice is often blue. The ice is so thick and pressed so hard that it takes in red light and lets blue light through.
+
+Glaciers are important. They hold a lot of the fresh water on Earth. In summer, some of the ice melts, and the water runs into rivers. Millions of people drink this water and use it for their farms.
+
+But today, the world is getting warmer, and most glaciers are getting smaller. Some have already disappeared. Scientists watch them carefully, because they show us how our planet is changing.`,
+      names: ["North", "South", "Poles", "Earth"],
+      glossed: [
+        "glaciers",
+        "glacier",
+        "melts",
+        "weight",
+        "presses",
+        "pressed",
+        "thick",
+        "downhill",
+        "meter",
+        "deep",
+        "valleys",
+        "disappeared",
+        "scientists",
+        "planet",
+      ],
+      questions: [
+        [
+          ["What does a glacier begin with?", "冰川是从什么开始形成的？"],
+          ["Snow", "雪"],
+          [
+            ["Rain", "雨"],
+            ["Rocks", "岩石"],
+          ],
+          ['"A glacier begins with snow."', "冰川从雪开始。"],
+        ],
+        [
+          ["How fast does a glacier usually move?", "冰川通常移动多快？"],
+          ["Often less than one meter a day", "常常一天不到一米"],
+          [
+            ["Ten kilometers a day", "一天十公里"],
+            ["As fast as a car", "和汽车一样快"],
+          ],
+          ['"It moves very slowly, often less than one meter a day."', "它移动得很慢，常常一天不到一米。"],
+        ],
+        [
+          ["What is happening to most glaciers today?", "如今大多数冰川怎么样了？"],
+          ["They are getting smaller", "正在变小"],
+          [
+            ["They are getting bigger", "正在变大"],
+            ["They are turning red", "正在变红"],
+          ],
+          ['"But today, the world is getting warmer, and most glaciers are getting smaller."', "但如今世界在变暖，大多数冰川正在变小。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-lights-in-the-night-sky",
+      title: ["Lights in the Night Sky", "夜空中的光"],
+      body: `On some dark winter nights in the far north, the sky starts to dance. Green lights move across it like long curtains in the wind. Sometimes there is pink, purple or red too. These are the northern lights.
+
+What makes them? The answer starts at the sun. The sun sends out a stream of tiny pieces, smaller than atoms. They fly through space very fast. When they get near the Earth, the Earth pulls most of them toward the North Pole and the South Pole.
+
+High above the ground, these tiny pieces hit the air. When they hit it, the air gives out light, a bit like the light in a sign in a shop window. Green is the most common color.
+
+The best places to see the northern lights are in the far north, in countries like Norway, Finland, Iceland and Canada. The best time is from September to March, when the nights are long and dark. You need a clear sky with no clouds, and you should go far from the lights of cities.
+
+There are southern lights too, near the South Pole. Fewer people see them, because few people live that far south.
+
+Many people say that seeing the lights is one of the most beautiful moments of their life.`,
+      names: ["Earth", "North", "South", "Pole", "Norway", "Finland", "Iceland", "Canada"],
+      glossed: ["curtains", "pink", "purple", "northern", "southern", "stream", "atoms", "toward", "fewer"],
+      questions: [
+        [
+          ["What is the most common color of the northern lights?", "北极光最常见的颜色是什么？"],
+          ["Green", "绿色"],
+          [
+            ["Blue", "蓝色"],
+            ["Yellow", "黄色"],
+          ],
+          ['"Green is the most common color."', "绿色是最常见的颜色。"],
+        ],
+        [
+          ["Where do the tiny pieces come from?", "那些微小的粒子来自哪里？"],
+          ["The sun", "太阳"],
+          [
+            ["The moon", "月亮"],
+            ["The sea", "大海"],
+          ],
+          ['"The answer starts at the sun."', "答案要从太阳说起。"],
+        ],
+        [
+          ["What do you need to see the lights?", "看极光需要什么条件？"],
+          ["A clear sky far from city lights", "晴朗无云、远离城市灯光的天空"],
+          [
+            ["A hot summer day", "炎热的夏日"],
+            ["A big city", "一座大城市"],
+          ],
+          [
+            '"You need a clear sky with no clouds, and you should go far from the lights of cities."',
+            "你需要晴朗无云的天空，还要远离城市的灯光。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

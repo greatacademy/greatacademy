@@ -1280,5 +1280,245 @@ In the evening, they sat in a park near the tower. When it got dark, the tower b
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-at-the-airport",
+      title: ["From the Door to the Plane", "从机场大门到飞机上"],
+      body: `The first time you fly, an airport can feel big and confusing. But every airport works in the same way.
+
+First, arrive early. For a flight to another country, you should be at the airport two or three hours before it leaves. Look at the big screens. They tell you where to take your bags.
+
+At the desk of your airline, you show your passport and your ticket. You put your big bag on a belt, and it goes away to the plane. You get a boarding pass. It shows your seat number and your gate.
+
+Next is the security check. You put your small bag, your coat and your phone in a plastic box. The box goes through a machine, and you walk through a door that looks for metal. You cannot take big bottles of water through, so drink it or throw it away first.
+
+For a trip abroad, an officer then checks your passport and stamps it.
+
+After that, you can find your gate. There are shops and cafes, but watch the time. About thirty minutes before the flight, people start to get on the plane. If you are late, the plane will not wait for you.
+
+When you land, collect your bag from the moving belt. Your trip has begun!`,
+      glossed: [
+        "airline",
+        "airport",
+        "confusing",
+        "flight",
+        "screens",
+        "passport",
+        "belt",
+        "boarding",
+        "gate",
+        "security",
+        "plastic",
+        "metal",
+        "abroad",
+        "officer",
+        "stamps",
+        "cafes",
+        "collect",
+      ],
+      questions: [
+        [
+          ["When should you arrive for a flight to another country?", "坐国际航班应该什么时候到机场？"],
+          ["Two or three hours before it leaves", "起飞前两三个小时"],
+          [
+            ["Ten minutes before it leaves", "起飞前十分钟"],
+            ["The day before", "前一天"],
+          ],
+          [
+            '"For a flight to another country, you should be at the airport two or three hours before it leaves."',
+            "坐去别的国家的航班，应该在起飞前两三个小时到机场。",
+          ],
+        ],
+        [
+          ["What does the boarding pass show?", "登机牌上有什么？"],
+          ["Your seat number and your gate", "座位号和登机口"],
+          [
+            ["The weather", "天气"],
+            ["The price of the ticket", "机票价格"],
+          ],
+          ['"It shows your seat number and your gate."', "上面有你的座位号和登机口。"],
+        ],
+        [
+          ["Why should you drink your water before the security check?", "为什么要在安检前喝掉水？"],
+          ["You cannot take big bottles of water through", "大瓶水不能带过安检"],
+          [
+            ["Water is free on the plane", "飞机上的水免费"],
+            ["You will be thirsty later", "你以后会口渴"],
+          ],
+          ['"You cannot take big bottles of water through, so drink it or throw it away first."', "大瓶水不能带过去，所以先喝掉或者扔掉。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-awake-at-three-in-the-morning",
+      title: ["Awake at Three in the Morning", "凌晨三点还醒着"],
+      body: `Last summer, Daniel flew from Beijing to New York to visit his aunt. The flight took about thirteen hours. When he arrived, it was the afternoon in New York, but his body thought it was the middle of the night.
+
+That evening, he was so tired that he fell asleep at the dinner table. Then, at three o'clock in the morning, he woke up and could not sleep again. He felt hungry, and he wanted to go out and play. The house was dark and silent.
+
+Daniel had jet lag. Inside every person, there is a kind of clock. It tells your body when to sleep, when to wake up and when to eat. When you fly quickly to a place with a very different time, this clock does not change at once. It needs a few days.
+
+His aunt gave him some good advice. "Go outside in the morning sun," she said. "Do not sleep in the afternoon, even if you are tired. And eat at the normal times here."
+
+Daniel followed her advice. After four days, he was sleeping well at night.
+
+Many travelers find that flying east is harder than flying west. Going home, Daniel flew east, and he needed almost a week to feel normal again.`,
+      names: ["Daniel", "Beijing", "New", "York"],
+      glossed: ["flight", "silent", "jet", "lag", "advice", "normal", "travelers"],
+      questions: [
+        [
+          ["How long was the flight to New York?", "去纽约的飞行有多久？"],
+          ["About thirteen hours", "大约十三个小时"],
+          [
+            ["About three hours", "大约三个小时"],
+            ["About four days", "大约四天"],
+          ],
+          ['"The flight took about thirteen hours."', "飞行大约用了十三个小时。"],
+        ],
+        [
+          ["What did his aunt tell him to do?", "姑姑让他做什么？"],
+          ["Go outside in the morning sun", "早上出去晒太阳"],
+          [
+            ["Sleep in the afternoon", "下午睡觉"],
+            ["Eat at night", "晚上吃饭"],
+          ],
+          ['"Go outside in the morning sun," she said.', "她说：“早上出去晒晒太阳。”"],
+        ],
+        [
+          ["How did Daniel feel after flying home?", "丹尼尔飞回家后感觉怎样？"],
+          ["He needed almost a week to feel normal", "他几乎用了一周才恢复正常"],
+          [
+            ["He felt normal at once", "马上就正常了"],
+            ["He slept all the time on the plane", "他在飞机上一直睡觉"],
+          ],
+          [
+            '"Going home, Daniel flew east, and he needed almost a week to feel normal again."',
+            "回家时丹尼尔向东飞，他几乎用了一周才恢复正常。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-great-pyramid",
+      title: ["The Great Pyramid", "大金字塔"],
+      body: `Near the city of Cairo in Egypt, three huge pyramids stand at the edge of the desert. The biggest one is called the Great Pyramid. It is about four thousand five hundred years old.
+
+The Great Pyramid was built for a king. When he died, his body was put in a room deep inside it. In those days, people in Egypt believed that a king needed a great home for his life after death.
+
+The pyramid was about one hundred and forty-six meters tall. For almost four thousand years, it was the tallest thing that people had ever built. It is made of more than two million blocks of stone. Many blocks weigh more than two tons. The workers had no machines. They moved the stones with ropes, wood and the power of thousands of people.
+
+There were seven famous wonders in the old world. Today, the Great Pyramid is the only one that is still standing.
+
+If you visit, go early in the morning. In the afternoon, it can be more than forty degrees, and the sun is very strong. Take a hat and lots of water. You can also ride a camel around the pyramids.
+
+It is hard to believe that people built it so long ago.`,
+      names: ["Cairo", "Egypt", "Great Pyramid"],
+      glossed: [
+        "pyramids",
+        "pyramid",
+        "edge",
+        "deep",
+        "death",
+        "meters",
+        "blocks",
+        "weigh",
+        "tons",
+        "ropes",
+        "wonders",
+        "degrees",
+        "camel",
+      ],
+      questions: [
+        [
+          ["How old is the Great Pyramid?", "大金字塔有多少年历史？"],
+          ["About four thousand five hundred years", "大约四千五百年"],
+          [
+            ["About four hundred years", "大约四百年"],
+            ["About forty-six years", "大约四十六年"],
+          ],
+          ['"It is about four thousand five hundred years old."', "它大约有四千五百年历史。"],
+        ],
+        [
+          ["Who was the Great Pyramid built for?", "大金字塔是为谁建的？"],
+          ["A king", "一位国王"],
+          [
+            ["The workers", "工人们"],
+            ["Visitors", "游客"],
+          ],
+          ['"The Great Pyramid was built for a king."', "大金字塔是为一位国王建的。"],
+        ],
+        [
+          ["When is the best time to visit?", "什么时候参观最好？"],
+          ["Early in the morning", "清晨"],
+          [
+            ["In the afternoon", "下午"],
+            ["At midnight", "半夜"],
+          ],
+          ['"If you visit, go early in the morning."', "如果去参观，最好清晨去。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-city-on-the-water",
+      title: ["A City on the Water", "水上之城"],
+      body: `Imagine a city with no cars, no buses and no bikes. Instead of streets, there are rivers of sea water. People travel by boat or on foot. This city is real. It is Venice, in the north of Italy.
+
+Venice was built more than one thousand years ago on more than one hundred small islands. The houses stand on millions of wooden posts deep in the mud. Between the islands there are about one hundred and fifty canals, and more than four hundred bridges cross them.
+
+In Venice, everything moves by boat. There are water buses, water taxis and even water ambulances. Boats bring food to the shops and take rubbish away. The most famous boats are the gondolas, long black boats. A man stands at the back and moves the boat with one long oar.
+
+Venice has a big problem: water. In autumn and winter, the sea sometimes comes up into the streets and squares. People walk on raised paths, and shops lose their goods.
+
+Venice has another problem too. It is so beautiful that millions of tourists visit every year. Fewer than sixty thousand people live in the old city now, and many have moved away.
+
+If you go, walk slowly, get lost in the small streets and be respectful.`,
+      names: ["Venice", "Italy"],
+      glossed: [
+        "imagine",
+        "islands",
+        "wooden",
+        "posts",
+        "deep",
+        "mud",
+        "canals",
+        "ambulances",
+        "rubbish",
+        "gondolas",
+        "oar",
+        "raised",
+        "goods",
+        "tourists",
+        "fewer",
+        "respectful",
+      ],
+      questions: [
+        [
+          ["How do people travel in Venice?", "在威尼斯人们怎么出行？"],
+          ["By boat or on foot", "坐船或步行"],
+          [
+            ["By car", "开车"],
+            ["By bike", "骑自行车"],
+          ],
+          ['"People travel by boat or on foot."', "人们坐船或步行出行。"],
+        ],
+        [
+          ["What do the houses stand on?", "房子建在什么上面？"],
+          ["Wooden posts in the mud", "泥里的木桩"],
+          [
+            ["Big rocks", "大岩石"],
+            ["Boats", "船"],
+          ],
+          ['"The houses stand on millions of wooden posts deep in the mud."', "房子建在深深插进泥里的数百万根木桩上。"],
+        ],
+        [
+          ["What happens in autumn and winter?", "秋冬时节会发生什么？"],
+          ["The sea sometimes comes up into the streets", "海水有时涌上街道"],
+          [
+            ["The canals freeze", "运河结冰"],
+            ["All the tourists leave", "游客都走了"],
+          ],
+          ['"In autumn and winter, the sea sometimes comes up into the streets and squares."', "秋冬时节，海水有时会涌上街道和广场。"],
+        ],
+      ],
+    }),
   ],
 };

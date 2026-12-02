@@ -1302,5 +1302,221 @@ For many children, it is the most exciting night of the autumn!`,
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-qingming-a-day-to-remember",
+      title: ["Qingming: A Day to Remember", "清明节"],
+      body: `Qingming is a Chinese festival in early April, usually on the fourth or fifth day of the month. It is a day to remember family members who have died.
+
+On this day, many families travel back to their hometown. They visit the graves of their grandparents and other family members from long ago. First, they clean the graves. They pull out the grass and wipe the stone. Then they put flowers, fruit and other food in front of the stone. They bow and tell the family members about their news.
+
+It is a quiet day, but it is not only a sad one. Qingming comes in spring, when the weather gets warm and the trees turn green. So families also go for walks in the countryside and enjoy the flowers. In the past, people flew kites at this time of year, and many still do.
+
+There is special food too. In the south of China, people eat green rice balls. The green color comes from a plant, and the balls are often filled with sweet bean paste.
+
+Today, some people cannot travel home. They leave flowers on websites or plant a tree instead. The way is changing, but the meaning is the same: we should not forget the people who came before us.`,
+      names: ["Qingming", "China"],
+      glossed: ["hometown", "graves", "bow", "countryside", "kites", "bean", "paste", "websites", "meaning", "wipe"],
+      questions: [
+        [
+          ["When is Qingming?", "清明节在什么时候？"],
+          ["In early April", "四月初"],
+          [
+            ["In late May", "五月底"],
+            ["In the middle of winter", "冬天中间"],
+          ],
+          [
+            '"Qingming is a Chinese festival in early April, usually on the fourth or fifth day of the month."',
+            "清明节是四月初的一个中国节日，通常在四日或五日。",
+          ],
+        ],
+        [
+          ["What do families do at the graves?", "家人们在墓前做什么？"],
+          ["They clean them and leave flowers and food", "打扫坟墓，放上鲜花和食物"],
+          [
+            ["They have a big party", "开个大派对"],
+            ["They play football", "踢足球"],
+          ],
+          ['"First, they clean the graves."', "他们先打扫坟墓。"],
+        ],
+        [
+          ["Where does the green color of the rice balls come from?", "青团的绿色来自哪里？"],
+          ["A plant", "一种植物"],
+          [
+            ["Paint", "颜料"],
+            ["Green tea", "绿茶"],
+          ],
+          ['"The green color comes from a plant."', "绿色来自一种植物。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-day-of-the-dead",
+      title: ["The Day of the Dead", "亡灵节"],
+      body: `In Mexico, on the first and second days of November, families celebrate the Day of the Dead. The name sounds sad, but the festival is full of color, music and food.
+
+People in Mexico believe that on these days, family members who have died come back to visit. So families get ready to welcome them.
+
+At home, they make a special table. They put photos of the family members on it, with candles and bright orange flowers. They also put the favorite food and drinks of the dead person on the table. If Grandpa loved chocolate, there will be chocolate for him.
+
+Many families also go to the graves. They clean them and cover them with flowers. Some families stay there all night. They eat, play music and tell stories about the people they miss.
+
+There are special foods for the festival. One is a sweet bread called "bread of the dead". Another is a skull made of sugar. Children write their names on the sugar skulls and give them to friends.
+
+In the streets, people paint their faces to look like skulls, but with bright colors and flowers. They are not trying to be scary. For them, death is part of life, and the people they loved are still part of the family.`,
+      names: ["Mexico", "Grandpa"],
+      glossed: ["celebrate", "candles", "orange", "graves", "skull", "skulls", "scary", "death"],
+      questions: [
+        [
+          ["When is the Day of the Dead?", "亡灵节在什么时候？"],
+          ["On the first and second days of November", "十一月一日和二日"],
+          [
+            ["On the first day of the year", "一月一日"],
+            ["In the summer", "在夏天"],
+          ],
+          [
+            '"In Mexico, on the first and second days of November, families celebrate the Day of the Dead."',
+            "在墨西哥，人们在十一月一日和二日过亡灵节。",
+          ],
+        ],
+        [
+          ["What do families put on the special table?", "家人们在特别的桌子上放什么？"],
+          ["Photos, candles, flowers and favorite food", "照片、蜡烛、鲜花和喜欢的食物"],
+          [
+            ["Only money", "只有钱"],
+            ["School books", "课本"],
+          ],
+          [
+            '"They put photos of the family members on it, with candles and bright orange flowers."',
+            "他们在上面放上家人的照片，还有蜡烛和鲜艳的橙色花。",
+          ],
+        ],
+        [
+          ["What do children do with sugar skulls?", "孩子们怎么处理糖骷髅？"],
+          ["Write their names on them and give them to friends", "写上名字送给朋友"],
+          [
+            ["Throw them away", "扔掉"],
+            ["Sell them", "卖掉"],
+          ],
+          ['"Children write their names on the sugar skulls and give them to friends."', "孩子们在糖骷髅上写上名字，送给朋友。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-under-the-cherry-trees",
+      title: ["Under the Cherry Trees", "樱花树下"],
+      body: `Every spring in Japan, millions of people go out to look at flowers. This old custom is called hanami, which means "looking at flowers". The flowers they want to see are cherry blossoms.
+
+Cherry blossoms are small pink or white flowers. In most of Japan, the trees bloom at the end of March or the start of April. The warm south blooms first, and the flowers then move north across the country. On TV, the weather news shows maps of where the trees are in flower.
+
+The flowers do not last long. After about one week, they start to fall. The petals come down like pink snow. For people in Japan, this is part of their beauty. The flowers remind people that beautiful things do not last forever, so we should enjoy them now.
+
+During hanami, families, friends and workers have picnics under the trees. They sit on blue plastic sheets and eat rice balls, cakes and other food. Some office workers go to the park very early in the morning to keep the best place for their team.
+
+In the evening, some parks hang lights in the trees. The flowers look beautiful in the dark.
+
+Today, people in many other countries, including China and Korea, also enjoy cherry blossoms in spring.`,
+      names: ["Japan", "China", "Korea"],
+      glossed: [
+        "custom",
+        "hanami",
+        "cherry",
+        "blossoms",
+        "pink",
+        "bloom",
+        "blooms",
+        "petals",
+        "beauty",
+        "remind",
+        "forever",
+        "picnics",
+        "plastic",
+        "sheets",
+        "including",
+      ],
+      questions: [
+        [
+          ["What does hanami mean?", "赏花是什么意思？"],
+          ["Looking at flowers", "看花"],
+          [
+            ["Spring rain", "春雨"],
+            ["A big dinner", "一顿大餐"],
+          ],
+          ['"This old custom is called hanami, which means "looking at flowers"."', "这个古老的习俗叫“花见”，意思是“看花”。"],
+        ],
+        [
+          ["How long do the flowers last?", "樱花能开多久？"],
+          ["About one week", "大约一周"],
+          [
+            ["About three months", "大约三个月"],
+            ["One day", "一天"],
+          ],
+          ['"After about one week, they start to fall."', "大约一周后，花就开始落了。"],
+        ],
+        [
+          ["Why do some office workers go to the park early?", "为什么有些上班族很早去公园？"],
+          ["To keep the best place for their team", "为团队占最好的位置"],
+          [
+            ["To clean the park", "打扫公园"],
+            ["To plant new trees", "种新树"],
+          ],
+          [
+            '"Some office workers go to the park very early in the morning to keep the best place for their team."',
+            "一些上班族一大早就去公园，为团队占最好的位置。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-a-day-of-green",
+      title: ["A Day of Green", "绿色的一天"],
+      body: `On the seventeenth of March, people in Ireland have a big day for Saint Patrick. He lived about one thousand six hundred years ago. He brought his religion to Ireland. Today he is the most important saint of the country.
+
+On this day, the color is green. People wear green clothes, green hats and green face paint. Some cities even make their rivers green. In Chicago, in the United States, workers have made the river bright green every year since 1962.
+
+The symbol of the day is the shamrock, a small green plant with three leaves. People wear one on their coats. An old story says that Saint Patrick used it to teach people.
+
+In Dublin, the capital of Ireland, there is a big parade. Bands play music. People dance in the streets. People in costumes walk past huge crowds.
+
+Today people enjoy the day in many countries. In the past, millions of Irish people moved around the world. There are parades in New York, Sydney and even Tokyo. Some famous places turn green with lights at night.
+
+You do not need to be Irish to enjoy it. You only need to wear something green.`,
+      names: ["Ireland", "Saint", "Patrick", "Chicago", "United", "States", "Dublin", "Irish", "New", "York", "Sydney", "Tokyo"],
+      glossed: ["saint", "symbol", "shamrock", "religion", "capital", "parade", "parades", "bands", "costumes", "crowds"],
+      questions: [
+        [
+          ["When is the day for Saint Patrick?", "圣帕特里克节在哪天？"],
+          ["On the seventeenth of March", "三月十七日"],
+          [
+            ["On the first of May", "五月一日"],
+            ["On the seventeenth of June", "六月十七日"],
+          ],
+          ['"On the seventeenth of March, people in Ireland have a big day for Saint Patrick."', "三月十七日，爱尔兰人为圣帕特里克过节。"],
+        ],
+        [
+          ["What has Chicago done every year since 1962?", "芝加哥从1962年起每年都做什么？"],
+          ["Colored its river green", "把河水染成绿色"],
+          [
+            ["Built a new bridge", "建一座新桥"],
+            ["Planted green trees", "种绿树"],
+          ],
+          [
+            '"In Chicago, in the United States, workers have made the river bright green every year since 1962."',
+            "在美国芝加哥，工人们从1962年起每年都把河水染成亮绿色。",
+          ],
+        ],
+        [
+          ["What is the shamrock?", "三叶草是什么？"],
+          ["A small green plant with three leaves", "有三片叶子的小绿植物"],
+          [
+            ["A kind of hat", "一种帽子"],
+            ["A famous river", "一条有名的河"],
+          ],
+          [
+            '"The symbol of the day is the shamrock, a small green plant with three leaves."',
+            "这一天的象征是三叶草，一种有三片叶子的小绿植物。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

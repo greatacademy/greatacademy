@@ -1327,5 +1327,272 @@ So what is the answer? Most experts agree that games are fine in small amounts. 
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-the-light-bulb",
+      title: ["The Light Bulb", "电灯泡"],
+      body: `Two hundred years ago, nights were dark. People used candles and oil lamps. They gave little light, they smelled bad, and they often started fires.
+
+About two hundred years ago, many inventors tried to make light with electricity. The idea was simple: send electricity through a very thin wire, and the wire gets so hot that it glows. The problem was that the wire burned out very quickly.
+
+In 1879, Thomas Edison and his team in America made a bulb that worked for many hours. In England, Joseph Swan made a good bulb at about the same time. Edison tried thousands of materials for the thin wire. In the end, he used a thin piece of burned bamboo, and later bulbs could work for more than one thousand hours.
+
+Electric light changed the world. Streets became safer at night. Factories could work late. Children could read after dark.
+
+But the old bulbs had a big problem. Most of the electricity turned into heat, not light. It could burn your fingers.
+
+Today, most homes use LED lights. They use much less electricity, they stay cool, and they can last for more than ten years. The light bulb has changed a lot, but the idea is the same: light at the touch of a button.`,
+      names: ["Thomas", "Edison", "Joseph", "Swan", "America", "England"],
+      glossed: [
+        "bulb",
+        "bulbs",
+        "candles",
+        "lamps",
+        "inventors",
+        "electricity",
+        "electric",
+        "wire",
+        "glows",
+        "materials",
+        "factories",
+        "LED",
+      ],
+      questions: [
+        [
+          ["What was the problem with the first bulbs?", "最早的灯泡有什么问题？"],
+          ["The wire burned out very quickly", "灯丝很快就烧断了"],
+          [
+            ["They were too bright", "太亮了"],
+            ["They were too big", "太大了"],
+          ],
+          ['"The problem was that the wire burned out very quickly."', "问题是灯丝很快就烧断了。"],
+        ],
+        [
+          ["What did Edison use in the end for the thin wire?", "爱迪生最后用什么做灯丝？"],
+          ["A thin piece of burned bamboo", "一小根烧过的竹子"],
+          [
+            ["Gold", "金子"],
+            ["Glass", "玻璃"],
+          ],
+          ['"In the end, he used a thin piece of burned bamboo."', "最后，他用了一小根烧过的竹子。"],
+        ],
+        [
+          ["Why are LED lights better than the old bulbs?", "为什么LED灯比老式灯泡好？"],
+          ["They use less electricity and last longer", "更省电，用得更久"],
+          [
+            ["They are hotter", "更热"],
+            ["They are made of bamboo", "是竹子做的"],
+          ],
+          [
+            '"They use much less electricity, they stay cool, and they can last for more than ten years."',
+            "它们省电得多，不发烫，能用十年以上。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-black-and-white-squares",
+      title: ["The Black and White Squares", "黑白方块"],
+      body: `You can see them everywhere: on menus, on posters, on tickets and in shop windows. They are QR codes, little squares full of black and white dots.
+
+The QR code was invented in Japan in 1994 by a company that made car parts. Workers needed a fast way to follow thousands of parts in the factory. The old barcodes, with their black lines, could only hold a little information. A QR code can hold much more, because it uses two directions: across and down. "QR" means "quick response", because a machine can read it very fast.
+
+Look at a QR code carefully. In three of the corners, there are big squares. These help the camera find the code and see which way is up.
+
+A QR code has another clever trick. Even if part of it is dirty or broken, a phone can usually still read it. The code saves the same information more than once.
+
+QR codes became very popular when smartphones arrived. In China today, people use them to pay in shops, to get on buses and even to give money at weddings.
+
+But be careful. A QR code can send you to any website. Before you scan a code in the street, make sure it comes from someone you trust.`,
+      names: ["Japan", "China"],
+      glossed: [
+        "dots",
+        "QR",
+        "codes",
+        "code",
+        "menus",
+        "posters",
+        "invented",
+        "factory",
+        "barcodes",
+        "information",
+        "directions",
+        "quick",
+        "response",
+        "trick",
+        "popular",
+        "smartphones",
+        "website",
+        "scan",
+        "trust",
+      ],
+      questions: [
+        [
+          ["Where was the QR code invented?", "二维码是在哪里发明的？"],
+          ["In Japan", "在日本"],
+          [
+            ["In China", "在中国"],
+            ["In America", "在美国"],
+          ],
+          [
+            '"The QR code was invented in Japan in 1994 by a company that made car parts."',
+            "二维码是1994年由日本一家生产汽车零件的公司发明的。",
+          ],
+        ],
+        [
+          ["What do the big squares in the corners do?", "角上的大方块有什么用？"],
+          ["They help the camera find the code", "帮助相机找到二维码"],
+          [
+            ["They make it pretty", "让它更好看"],
+            ["They show the price", "显示价格"],
+          ],
+          ['"These help the camera find the code and see which way is up."', "它们帮助相机找到二维码，并分清哪边朝上。"],
+        ],
+        [
+          ["Why can a phone read a code that is partly dirty?", "二维码脏了一部分，为什么手机还能读？"],
+          ["The code saves the same information more than once", "同样的信息保存了不止一次"],
+          [
+            ["The phone cleans it", "手机把它擦干净"],
+            ["Dirt helps the camera", "灰尘能帮助相机"],
+          ],
+          ['"The code saves the same information more than once."', "二维码把同样的信息保存了不止一次。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-power-from-the-sun",
+      title: ["Power from the Sun", "来自太阳的电"],
+      body: `Look at the roofs in many towns today, and you will see dark blue or black panels. These are solar panels. They turn sunlight into electricity.
+
+How do they work? A solar panel is made of many small cells. Each cell has thin layers of a special material, usually made from sand. When sunlight hits the cell, it makes tiny parts inside the material move. This movement makes electricity. There is no noise, no smoke and no fire.
+
+Solar panels have many good points. Sunlight is free, and it will not run out. The panels can last for twenty-five years or more. They work in big fields in the desert and on small roofs in the city. They even power satellites in space.
+
+But there are some problems too. Solar panels only make electricity in the day, and they make less when the sky is cloudy. So people need batteries to keep some electricity for the night.
+
+Twenty years ago, solar panels were very expensive. Today they cost much less, and the world uses them more every year. China makes most of the solar panels in the world.
+
+Some people now have panels on their roof, a battery in their garage and an electric car outside. On sunny days, they drive for free.`,
+      names: ["China"],
+      glossed: [
+        "panels",
+        "panel",
+        "solar",
+        "sunlight",
+        "electricity",
+        "cells",
+        "cell",
+        "layers",
+        "material",
+        "movement",
+        "fields",
+        "satellites",
+        "batteries",
+        "battery",
+        "garage",
+        "electric",
+      ],
+      questions: [
+        [
+          ["What do solar panels do?", "太阳能板有什么用？"],
+          ["They turn sunlight into electricity", "把阳光变成电"],
+          [
+            ["They make the roof warm", "让屋顶变暖"],
+            ["They keep the rain out", "挡雨"],
+          ],
+          ['"They turn sunlight into electricity."', "它们把阳光变成电。"],
+        ],
+        [
+          ["Why do people need batteries?", "为什么人们需要电池？"],
+          ["To keep electricity for the night", "为了把电留到晚上用"],
+          [
+            ["To make the panels clean", "为了让面板干净"],
+            ["To make the panels cheaper", "为了让面板更便宜"],
+          ],
+          ['"So people need batteries to keep some electricity for the night."', "所以人们需要电池把一些电留到晚上用。"],
+        ],
+        [
+          ["How long can solar panels last?", "太阳能板能用多久？"],
+          ["Twenty-five years or more", "二十五年或更久"],
+          [
+            ["Two years", "两年"],
+            ["One summer", "一个夏天"],
+          ],
+          ['"The panels can last for twenty-five years or more."', "太阳能板可以用二十五年或更久。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-chocolate-that-melted",
+      title: ["The Chocolate That Melted", "融化的巧克力"],
+      body: `Many great inventions happened by accident. The microwave oven is one of them.
+
+In 1945, an American engineer called Percy Spencer was working with a machine that made radio waves. One day, he noticed something strange. The chocolate bar in his pocket had melted, but he did not feel hot.
+
+Spencer was curious. He put some corn near the machine, and it turned into popcorn. Then he tried an egg. It got so hot that it broke open in the face of a worker who was watching.
+
+Spencer understood that these waves could cook food. Two years later, his company sold the first microwave oven. It was almost two meters tall and very expensive. Today, most kitchens have a small one.
+
+How does it work? Most food has water in it. The waves in the oven make the tiny parts of water move very fast, millions of times a second. This movement makes heat, and the heat cooks the food from the inside.
+
+There are some rules. Never put metal in a microwave, because it can make sparks. Do not heat eggs in their shell. And stir your food halfway, because microwaves do not heat everything evenly. Some parts can be very hot while others are still cold.`,
+      names: ["American", "Percy", "Spencer"],
+      glossed: [
+        "bar",
+        "inventions",
+        "accident",
+        "microwave",
+        "microwaves",
+        "oven",
+        "engineer",
+        "radio",
+        "waves",
+        "noticed",
+        "curious",
+        "corn",
+        "popcorn",
+        "meters",
+        "movement",
+        "rules",
+        "metal",
+        "sparks",
+        "shell",
+        "stir",
+        "halfway",
+        "evenly",
+        "melted",
+      ],
+      questions: [
+        [
+          ["What happened to the chocolate in the pocket of Spencer?", "斯潘塞口袋里的巧克力怎么了？"],
+          ["It melted", "融化了"],
+          [
+            ["It got hard", "变硬了"],
+            ["It was gone", "不见了"],
+          ],
+          ['"The chocolate bar in his pocket had melted, but he did not feel hot."', "他口袋里的巧克力融化了，但他并没有觉得热。"],
+        ],
+        [
+          ["How does a microwave cook food?", "微波炉怎么加热食物？"],
+          ["It makes the water in food move very fast", "让食物里的水快速运动"],
+          [
+            ["It uses fire", "用火"],
+            ["It adds hot water", "加热水"],
+          ],
+          [
+            '"The waves in the oven make the tiny parts of water move very fast, millions of times a second."',
+            "炉子里的波让水的微小部分每秒运动几百万次。",
+          ],
+        ],
+        [
+          ["Why should you stir your food halfway?", "为什么要在中途搅拌食物？"],
+          ["Microwaves do not heat everything evenly", "微波炉加热不均匀"],
+          [
+            ["It makes the food sweet", "让食物变甜"],
+            ["It keeps the oven clean", "保持炉子干净"],
+          ],
+          ['"And stir your food halfway, because microwaves do not heat everything evenly."', "还要在中途搅拌食物，因为微波炉加热不均匀。"],
+        ],
+      ],
+    }),
   ],
 };
