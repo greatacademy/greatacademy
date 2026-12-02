@@ -456,5 +456,147 @@ Not all trees lose their leaves. Some trees, like the ones people use at Christm
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-where-rain-comes-from",
+      title: ["Where Rain Comes From", "雨从哪里来"],
+      body: `Have you ever wondered where rain comes from? The answer is simple: rain is old water. The water that falls on your umbrella today was once in a sea, a river or a lake.
+
+It all starts with the sun. When the sun heats water, some of the water changes into a gas. You cannot see this gas, but it is in the air all around us. You can see this happen when wet clothes dry in the sun. The water does not just go away. It goes up into the air.
+
+Warm air rises, so the gas goes higher and higher. High in the sky, the air is cold. There, the gas turns back into very tiny drops of water. Millions of these drops together make a cloud.
+
+Inside the cloud, the tiny drops hit each other and join together. They become bigger and heavier. When they are too heavy to stay in the air, they fall to the ground as rain. If the air is very cold, they fall as snow.
+
+The rain goes into rivers, lakes and the ground. In the end, most of it goes back to the sea. Then the sun heats it again, and everything starts again. This has been happening for millions of years.`,
+      questions: [
+        [
+          ["What happens when the sun heats water?", "太阳给水加热时会发生什么？"],
+          ["Some of the water changes into a gas", "一部分水变成气体"],
+          [
+            ["The water turns into ice", "水变成冰"],
+            ["The water becomes salty", "水变咸了"],
+          ],
+          ['"When the sun heats water, some of the water changes into a gas."', "太阳给水加热时，一部分水会变成气体。"],
+        ],
+        [
+          ["What is a cloud made of?", "云是由什么组成的？"],
+          ["Millions of tiny drops of water", "数以百万计的小水滴"],
+          [
+            ["Smoke from cities and factories", "城市和工厂里的烟"],
+            ["Gas that nobody can see", "谁也看不见的气体"],
+          ],
+          ['"Millions of these drops together make a cloud."', "无数这样的小水滴聚在一起就成了云。"],
+        ],
+        [
+          ["When do the drops fall as snow?", "水滴什么时候会以雪的形式落下？"],
+          ["When the air is very cold", "空气很冷的时候"],
+          [
+            ["When the drops are very small", "水滴很小的时候"],
+            ["When the sun is very strong", "阳光很强的时候"],
+          ],
+          ['"If the air is very cold, they fall as snow."', "如果空气很冷，它们就会变成雪落下来。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-thunder-and-lightning",
+      title: ["Thunder and Lightning", "雷和闪电"],
+      body: `During a storm, you often see a bright light in the sky. A few seconds later, you hear a loud noise. The light is lightning, and the noise is thunder. But what are they, and why do they come at different times?
+
+Lightning is electric power that jumps between a cloud and the ground, or between two clouds. It is very, very hot, about five times hotter than the surface of the sun. When lightning goes through the air, it heats the air in less than a second. The hot air moves out very fast and makes a loud noise. That noise is thunder.
+
+Lightning and thunder happen at the same time. But light travels much faster than sound, so you see the lightning first. You can use this to know how far away the storm is. When you see lightning, count the seconds until you hear thunder. Every three seconds means the storm is about one kilometer away.
+
+Lightning can be dangerous, so it is important to stay safe. If you hear thunder, go inside a building or a car. Do not stand under a tall tree, and get out of the water if you are swimming. Wait for thirty minutes after the last thunder before you go outside again.`,
+      questions: [
+        [
+          ["What makes the noise of thunder?", "雷声是怎样产生的？"],
+          ["Air that is heated very fast by lightning", "被闪电迅速加热的空气"],
+          [
+            ["Two clouds hitting each other", "两朵云相撞"],
+            ["Rain falling on the ground", "雨落到地上"],
+          ],
+          [
+            '"It heats the air in less than a second. The hot air moves out very fast and makes a loud noise. That noise is thunder."',
+            "闪电在不到一秒内加热空气，热空气迅速向外扩散，发出巨响，这就是雷声。",
+          ],
+        ],
+        [
+          ["Why do we see lightning before we hear thunder?", "为什么我们先看到闪电后听到雷声？"],
+          ["Light travels much faster than sound", "光传播得比声音快得多"],
+          [
+            ["Lightning happens before thunder", "闪电比雷声先发生"],
+            ["Our eyes work faster than our ears", "眼睛比耳朵反应快"],
+          ],
+          [
+            '"Lightning and thunder happen at the same time. But light travels much faster than sound."',
+            "闪电和雷声同时发生，但光传播得比声音快得多。",
+          ],
+        ],
+        [
+          [
+            "You see lightning and hear thunder six seconds later. How far away is the storm?",
+            "你看到闪电，六秒后听到雷声。暴风雨离你多远？",
+          ],
+          ["About two kilometers", "大约两公里"],
+          [
+            ["About six kilometers", "大约六公里"],
+            ["About half a kilometer", "大约半公里"],
+          ],
+          [
+            '"Every three seconds means the storm is about one kilometer away." Six seconds means about two kilometers.',
+            "每三秒表示约一公里，六秒就是约两公里。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-why-the-moon-changes-shape",
+      title: ["Why the Moon Changes Shape", "月亮为什么会变形状"],
+      body: `If you look at the moon every night for a month, you will see that its shape changes. Sometimes it is a full, round circle. Sometimes it is half a circle. Sometimes it is a thin line like a smile, and sometimes you cannot see it at all.
+
+The moon does not make its own light. We can only see it because light from the sun shines on it. At any time, the sun shines on half of the moon. That half is bright, and the other half is dark.
+
+The moon goes around the Earth. It takes about twenty-nine and a half days to go all the way around. As it moves, we see different parts of its bright half. When the moon is between the Earth and the sun, the bright half faces away from us, so we cannot see the moon. This is called the new moon.
+
+A few days later, we see a thin bright line. Every night, we see a little more. After about two weeks, the whole bright half faces us, and we see a full moon. Then it slowly gets smaller again.
+
+Many traditional festivals in China, like the Lantern Festival, happen on the night of a full moon.`,
+      questions: [
+        [
+          ["Why can we see the moon?", "我们为什么能看见月亮？"],
+          ["Light from the sun shines on it", "太阳光照在它上面"],
+          [
+            ["It makes its own light", "它自己会发光"],
+            ["Light from the Earth shines on it", "地球的光照在它上面"],
+          ],
+          [
+            '"The moon does not make its own light ... We can only see it because light from the sun shines on it."',
+            "月亮自己不发光……我们能看到它，只是因为太阳光照在它上面。",
+          ],
+        ],
+        [
+          ["How long does the moon take to go around the Earth?", "月亮绕地球一圈要多久？"],
+          ["About twenty-nine and a half days", "大约二十九天半"],
+          [
+            ["About two weeks", "大约两周"],
+            ["About one year", "大约一年"],
+          ],
+          ['"It takes about twenty-nine and a half days to go all the way around."', "它绕一整圈大约要二十九天半。"],
+        ],
+        [
+          ["Why can we not see the new moon?", "为什么看不见新月？"],
+          ["Its bright half faces away from us", "它亮的那一半背对着我们"],
+          [
+            ["Clouds always cover it", "云总是把它遮住"],
+            ["The sun is too bright at night", "夜里太阳太亮"],
+          ],
+          [
+            '"When the moon is between the Earth and the sun, the bright half faces away from us, so we cannot see the moon."',
+            "当月亮在地球和太阳之间时，亮的一半背对我们，所以我们看不见它。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

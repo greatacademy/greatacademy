@@ -433,5 +433,144 @@ That evening, Mom made a strawberry cake with the fruit. It was the best cake I 
         ],
       ],
     }),
+    passage({
+      id: "a2-last-weekend-a-day-at-the-science-museum",
+      title: ["A Day at the Science Museum", "科学馆的一天"],
+      body: `Last Sunday, my uncle took my cousin Lily and me to the science museum in our city. It was my first visit. I thought it would be boring, with lots of old things behind glass. I was wrong.
+
+In the first room, we could touch everything. There was a big metal ball. When Lily put her hands on it, her long hair stood up on her head! A woman who worked there explained that the ball was electric, but it was safe.
+
+Next, we went into a small room that started to shake. A screen on the wall said it was like a real earthquake. We held on to the wall and laughed, but I also felt a little scared. After that, the woman told us what to do in a real earthquake.
+
+After lunch, we watched a film about the planets in a dark, round room. The pictures were all above our heads. It felt like we were flying through space.
+
+Before we left, I played a game of chess against a robot. It won in ten minutes. My uncle played it too, and it beat him even faster.
+
+On the way home, Lily and I could not stop talking. Now I want to go back every month.`,
+      names: ["Lily"],
+      questions: [
+        [
+          ["What did the writer think before the visit?", "去之前作者是怎么想的？"],
+          ["That the museum would be boring", "觉得科学馆会很无聊"],
+          [
+            ["That the museum would be too scary", "觉得科学馆会太吓人"],
+            ["That the museum would be closed", "觉得科学馆会关门"],
+          ],
+          [
+            '"I thought it would be boring, with lots of old things behind glass. I was wrong."',
+            "我以为会很无聊，全是玻璃后面的旧东西。我想错了。",
+          ],
+        ],
+        [
+          ["What happened when Lily touched the metal ball?", "莉莉摸金属球时发生了什么？"],
+          ["Her hair stood up on her head", "她的头发竖了起来"],
+          [
+            ["The room started to shake", "房间开始摇晃"],
+            ["The ball began to play music", "球开始放音乐"],
+          ],
+          ['"When Lily put her hands on it, her long hair stood up on her head!"', "莉莉把手放上去时，她的长头发竖了起来！"],
+        ],
+        [
+          ["Who won the chess games against the robot?", "和机器人下棋，谁赢了？"],
+          ["The robot won both games", "两局都是机器人赢"],
+          [
+            ["The writer won, but the uncle lost", "作者赢了，舅舅输了"],
+            ["The uncle won after ten minutes", "舅舅十分钟后赢了"],
+          ],
+          [
+            '"It won in ten minutes. My uncle played it too, and it beat him even faster."',
+            "它十分钟就赢了。舅舅也和它下了一局，输得更快。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-last-weekend-catching-fish-with-grandpa",
+      title: ["Catching Fish with Grandpa", "和爷爷去钓鱼"],
+      body: `Last Saturday, I got up at five o'clock. It was still dark outside, but Grandpa was already in the kitchen. Next to the door were two long sticks with thin lines on them. "Today I will teach you to catch fish," he said.
+
+We walked to a quiet lake near his village. The water was very still, and there was a little fog over it. Grandpa showed me how to put a small piece of bread on the end of the line and throw it into the water. "Now we wait," he said. "And we must be quiet, or the fish will hear us."
+
+Waiting was the hardest part. After ten minutes, I wanted to talk. After twenty minutes, I wanted to go home. But Grandpa just sat and watched the water with a happy face.
+
+Then suddenly my line moved. "Pull!" Grandpa said. I pulled hard, and a silver fish came out of the water. I was so excited that I almost fell into the lake.
+
+In the end, we caught six fish. Grandpa put the small ones back in the lake. "Let them grow," he said.
+
+At lunch, Grandma cooked the two biggest fish with garlic. I think they were the best fish I have ever eaten.`,
+      questions: [
+        [
+          ["What did they put on the end of the line?", "他们在鱼线的末端放了什么？"],
+          ["A small piece of bread", "一小块面包"],
+          [
+            ["A piece of meat", "一块肉"],
+            ["A small insect", "一只小虫子"],
+          ],
+          ['"Grandpa showed me how to put a small piece of bread on the end of the line."', "爷爷教我把一小块面包挂在线的末端。"],
+        ],
+        [
+          ["What was the hardest part for the writer?", "对作者来说最难的是什么？"],
+          ["Waiting quietly", "安静地等待"],
+          [
+            ["Getting up early", "早起"],
+            ["Throwing the line", "抛线"],
+          ],
+          ['"Waiting was the hardest part. After ten minutes, I wanted to talk."', "等待是最难的。十分钟后，我就想说话了。"],
+        ],
+        [
+          ["Why did Grandpa put the small fish back in the lake?", "爷爷为什么把小鱼放回湖里？"],
+          ["He wanted them to grow bigger", "他想让它们长大"],
+          [
+            ["They did not taste good", "它们不好吃"],
+            ["Grandma only cooks big fish", "奶奶只做大鱼"],
+          ],
+          ["\"Grandpa put the small ones back in the lake. 'Let them grow,' he said.\"", '爷爷把小鱼放回湖里，说："让它们长大吧。"'],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-last-weekend-cleaning-day-at-home",
+      title: ["Cleaning Day at Home", "家里的大扫除"],
+      body: `Last Saturday was not a normal Saturday. When I woke up, Mom was standing at my door with a list. "Today is cleaning day," she said. "Everyone helps. Nobody goes out until the list is finished."
+
+I wanted to play football with my friends, but I knew Mom was serious. So I got up and read the list. There were ten jobs on it, and three of them had my name.
+
+My first job was my own room. There were clothes on the floor, books under the bed and a very old apple behind my desk. It took me an hour to make it tidy. Under the bed, I found a toy car that I lost two years ago!
+
+My second job was washing the windows. My little brother helped me. He was not very useful, because he kept drawing faces on the wet glass. My third job was taking the rubbish down and putting the paper and plastic in the right bins.
+
+Dad cleaned the kitchen, and Mom did the bathroom. By four o'clock, everything was finished. The apartment looked new.
+
+To thank us, Mom took us all out for hot pot. I was tired, but I felt good. And I still had time to play football before dark.`,
+      questions: [
+        [
+          ["What did the writer find under the bed?", "作者在床底下找到了什么？"],
+          ["A toy car that was lost two years ago", "两年前丢的玩具车"],
+          [
+            ["A very old apple", "一个很旧的苹果"],
+            ["The list of jobs", "那张任务清单"],
+          ],
+          ['"Under the bed, I found a toy car that I lost two years ago!"', "我在床底下找到了两年前丢的玩具车！"],
+        ],
+        [
+          ["Why was the little brother not very useful?", "为什么说弟弟帮不上什么忙？"],
+          ["He kept drawing faces on the wet glass", "他一直在湿玻璃上画脸"],
+          [
+            ["He went out to play football", "他出去踢足球了"],
+            ["He put the rubbish in the wrong bins", "他把垃圾扔错了桶"],
+          ],
+          ['"He was not very useful, because he kept drawing faces on the wet glass."', "他帮不上什么忙，因为他总在湿玻璃上画脸。"],
+        ],
+        [
+          ["How did Mom thank the family?", "妈妈是怎样感谢家人的？"],
+          ["She took them out for hot pot", "她带大家出去吃火锅"],
+          [
+            ["She let them sleep late on Sunday", "她让大家周日睡懒觉"],
+            ["She bought a new toy car", "她买了一辆新玩具车"],
+          ],
+          ['"To thank us, Mom took us all out for hot pot."', "为了感谢我们，妈妈带我们出去吃了火锅。"],
+        ],
+      ],
+    }),
   ],
 };

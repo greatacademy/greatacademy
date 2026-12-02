@@ -42,7 +42,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-sentences-in-the-past` Writing Sentences in the Past (judged by rules; after `past-simple-irregular`, `writing-sentences-about-routines`). Turn notes about last weekend into past simple sentences: *Sam / go / the zoo / Saturday* becomes *Sam went to the zoo on Saturday.*
 - `writing-about-your-weekend` Writing About Your Weekend (judged by a model; after `writing-sentences-in-the-past`, `writing-a-short-note`). Write five to seven sentences about what you did last weekend, in the past simple, in the order it happened.
 
-**Reading:** `a2-reading-last-weekend`, 9 passages: A picnic that went wrong; Camping by the lake; A visit to Grandma's village; The lost tent; A rainy Saturday at the gallery; Cousins at the beach; The day I forgot my keys; A surprise for Dad; Picking Strawberries on the Farm.
+**Reading:** `a2-reading-last-weekend`, 12 passages: A picnic that went wrong; Camping by the lake; A visit to Grandma's village; The lost tent; A rainy Saturday at the gallery; Cousins at the beach; The day I forgot my keys; A surprise for Dad; Picking Strawberries on the Farm; A Day at the Science Museum; Catching Fish with Grandpa; Cleaning Day at Home.
 
 **Conversation:** `telling-about-your-weekend`. The tutor is a classmate on Monday morning. Task: Tell what you did last weekend, ask what they did, and react to their news.
 
@@ -71,7 +71,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-advice-with-should` Writing Advice (judged by rules; after `should-and-must`, `joining-with-and-but-or`). Turn a problem and a note into advice: *a headache / drink water* becomes *You should drink some water.*
 
-**Reading:** `a2-reading-health`, 9 passages: A visit to the dentist; Why we need sleep; The bike accident; Healthy habits for school days; A fever before the big game; Strong bones; The night of the ambulance; Grandpa's new diet; Drinking Enough Water.
+**Reading:** `a2-reading-health`, 12 passages: A visit to the dentist; Why we need sleep; The bike accident; Healthy habits for school days; A fever before the big game; Strong bones; The night of the ambulance; Grandpa's new diet; Drinking Enough Water; A Broken Arm; Taking Care of Your Eyes; Too Much Sugar.
 
 **Conversation:** `at-the-doctor`. The tutor is a doctor at a clinic. Task: Say what is wrong and since when, answer the doctor's questions, and check what you should do.
 
@@ -104,7 +104,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-comparisons` Writing Comparisons (judged by rules; after `comparatives-and-superlatives`, `writing-capitals-and-periods`). Turn notes into comparisons: *the park / the square / quiet* becomes *The park is quieter than the square.*
 - `writing-a-description-of-a-place` Describing a Place (judged by a model; after `writing-comparisons`, `writing-about-a-room`). Write six to eight sentences about your neighborhood or a place the task names: where it is, what is there and what it is like.
 
-**Reading:** `a2-reading-neighborhood`, 9 passages: The new bakery on the square; A village that shares; Our noisy street; The playground volunteers; Mrs. Lee's garden; A stranger at the door; The quietest place in town; Welcome to the neighborhood; Where Is Lucky?.
+**Reading:** `a2-reading-neighborhood`, 12 passages: The new bakery on the square; A village that shares; Our noisy street; The playground volunteers; Mrs. Lee's garden; A stranger at the door; The quietest place in town; Welcome to the neighborhood; Where Is Lucky?; The Chess Players in the Park; The Night Market; Painting the Old Wall.
 
 **Conversation:** `meeting-a-new-neighbor`. The tutor is a neighbor who has just moved in. Task: Welcome them, tell them where the useful places are, and offer to help.
 
@@ -133,7 +133,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-steps-in-order` Writing Steps in Order (judged by rules; after `imperatives`, `joining-with-and-but-or`). Put the steps of a recipe in order and join them with *first*, *then*, *next* and *finally*.
 - `writing-a-recipe` Writing a Recipe (judged by a model; after `writing-steps-in-order`, `quantifiers-a-few-and-a-little`). Write a recipe for a simple dish: what you need, then five or six steps in order.
 
-**Reading:** `a2-reading-cooking`, 9 passages: Dumplings for the New Year; How to make pancakes; Too much salt!; A recipe from Grandma; Bread from three ingredients; The spicy soup contest; Cooking without an oven; Lemon and honey; Tomato and Egg.
+**Reading:** `a2-reading-cooking`, 12 passages: Dumplings for the New Year; How to make pancakes; Too much salt!; A recipe from Grandma; Bread from three ingredients; The spicy soup contest; Cooking without an oven; Lemon and honey; Tomato and Egg; The Black Cookies; The Noodle Shop Window; A Rainbow Fruit Salad.
 
 **Conversation:** `cooking-together`. The tutor is a friend in your kitchen who wants to learn your favorite dish. Task: Say what you need, then explain the steps in order and answer their questions.
 
@@ -164,7 +164,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-about-a-past-event` Writing About a Past Event (judged by a model; after `writing-sentences-in-the-past`, `adverbs-of-manner`). Write six to eight sentences about a game, a race or a match you saw or played: what happened, in order, and how it ended.
 
-**Reading:** `a2-reading-sports`, 9 passages: The ping-pong champion; A race in the rain; Why fans cheer; Our team's last match; The rules of a new game; Skating on the lake; A medal for the slowest runner; The coach's advice; Learning to Swim.
+**Reading:** `a2-reading-sports`, 12 passages: The ping-pong champion; A race in the rain; Why fans cheer; Our team's last match; The rules of a new game; Skating on the lake; A medal for the slowest runner; The coach's advice; Learning to Swim; Our School Sports Day; Jogging with Mom; The First Olympic Games.
 
 **Conversation:** `talking-about-a-match`. The tutor is a friend who missed the match. Task: Tell them who played, what happened and who won, and answer their questions.
 
@@ -190,7 +190,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `expanding-with-because-but-so` Expanding with Because, But and So (judged by rules; after `coordinating-conjunctions`, *existing*). Finish a sentence three ways: with a reason, a contrast and a result.
 
-**Reading:** `a2-reading-animals`, 9 passages: Choosing a pet; How a bird builds its nest; The fox in the garden; Life on a goat farm; Why whales sing; A puppy's first week; Bees at work; The night the hamster escaped; The Panda and Its Bamboo.
+**Reading:** `a2-reading-animals`, 12 passages: Choosing a pet; How a bird builds its nest; The fox in the garden; Life on a goat farm; Why whales sing; A puppy's first week; Bees at work; The night the hamster escaped; The Panda and Its Bamboo; Father Penguins; How Ants Work Together; Animals in Winter.
 
 **Conversation:** `choosing-a-pet`. The tutor works in a pet shop. Task: Ask about two pets, find out how to care for them, and choose one with a reason.
 
@@ -224,7 +224,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-about-future-plans` Writing About Plans (judged by a model; after `be-going-to`, `writing-a-postcard`). Write six to eight sentences about a trip you are going to take: where, when, how and what you will do there.
 
-**Reading:** `a2-reading-travel`, 9 passages: Packing for a trip; The night ferry; A castle on the coast; Lost luggage; Our flight was late; A tour of the temple; Postcards from the desert; Travel in the future; A Trip on the Fast Train.
+**Reading:** `a2-reading-travel`, 12 passages: Packing for a trip; The night ferry; A castle on the coast; Lost luggage; Our flight was late; A tour of the temple; Postcards from the desert; Travel in the future; A Trip on the Fast Train; Lost in a New City; A Visit to the Great Wall; Sick on the Mountain Road.
 
 **Conversation:** `checking-into-a-hotel`. The tutor is the receptionist at a hotel. Task: Check in, ask about breakfast and one thing to see in town, and say how long you will stay.
 
@@ -252,7 +252,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-about-an-experience` Writing About an Experience (judged by a model; after `present-perfect-with-ever-and-never`, `writing-about-your-weekend`). Write six to eight sentences about something you have done in nature: say that you have done it, then tell when and what happened.
 
-**Reading:** `a2-reading-nature`, 9 passages: Why the sky is blue; Life in the jungle; A night under the stars; How seeds travel; The waterfall path; When the pond froze; Astronauts in space; The rainbow after the storm; Why Leaves Change Color.
+**Reading:** `a2-reading-nature`, 12 passages: Why the sky is blue; Life in the jungle; A night under the stars; How seeds travel; The waterfall path; When the pond froze; Astronauts in space; The rainbow after the storm; Why Leaves Change Color; Where Rain Comes From; Thunder and Lightning; Why the Moon Changes Shape.
 
 **Conversation:** `planning-a-day-outdoors`. The tutor is a friend planning a day out with you. Task: Agree on where to go, check the weather, and decide what to bring.
 
@@ -283,7 +283,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-message-to-a-shop` Writing to a Shop (judged by a model; after `writing-a-short-note`, `too-and-enough`). Write a short message to a shop about something you bought: what it is, what is wrong with it, and what you would like.
 
-**Reading:** `a2-reading-money`, 9 passages: Saving for a bike; The coin collector; A bargain at the market; Cash or card?; The scarf that was too short; Why gold costs so much; Lending money to a friend; Shopping online; The Wrong Change.
+**Reading:** `a2-reading-money`, 12 passages: Saving for a bike; The coin collector; A bargain at the market; Cash or card?; The scarf that was too short; Why gold costs so much; Lending money to a friend; Shopping online; The Wrong Change; The First Paper Money; Three Boxes for Money; Selling Old Toys.
 
 **Conversation:** `returning-something-to-a-shop`. The tutor is the shop assistant at a clothes store. Task: Explain what is wrong with something you bought, show the receipt, and ask for another one or your money back.
 
@@ -311,7 +311,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-an-email-to-a-friend` Writing an Email to a Friend (judged by a model; after `writing-a-short-note`, `past-simple-irregular`). Write an email of six to eight sentences to a friend: answer their news, tell yours, and ask a question.
 
-**Reading:** `a2-reading-technology`, 9 passages: The first telephone; A robot in the kitchen; Too much screen time; How a battery works; The password problem; Grandma sends her first message; A town without internet; Machines that help farmers; A Video Call from Canada.
+**Reading:** `a2-reading-technology`, 12 passages: The first telephone; A robot in the kitchen; Too much screen time; How a battery works; The password problem; Grandma sends her first message; A town without internet; Machines that help farmers; A Video Call from Canada; The Printer That Would Not Work; Staying Safe Online; Electric Cars.
 
 **Conversation:** `helping-with-a-new-phone`. The tutor is a grandparent with a new phone. Task: Explain how to send a message and a photo, step by step, and check they understand.
 
@@ -342,7 +342,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-an-invitation-and-a-reply` Writing an Invitation and a Reply (judged by a model; after `writing-a-short-note`, `will-for-the-future`). Write an invitation that says what, when and where, or a reply that accepts or says no with a reason.
 
-**Reading:** `a2-reading-festivals`, 9 passages: The Lantern Festival; A wedding in the village; Fireworks at midnight; A surprise party that wasn't a surprise; Costumes for the parade; Mooncakes and the moon; Birthdays around the world; The invitation that got lost; The Dragon Boat Festival.
+**Reading:** `a2-reading-festivals`, 12 passages: The Lantern Festival; A wedding in the village; Fireworks at midnight; A surprise party that wasn't a surprise; Costumes for the parade; Mooncakes and the moon; Birthdays around the world; The invitation that got lost; The Dragon Boat Festival; Christmas in Australia; A Card for Teachers' Day; The Double Ninth Festival.
 
 **Conversation:** `planning-a-party`. The tutor is a friend planning a party with you. Task: Agree on the day, the food and the music, and decide who will invite the guests.
 
@@ -372,7 +372,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-about-your-dream-job` Writing About a Dream Job (judged by a model; after `writing-about-future-plans`, `expanding-with-because-but-so`). Write six to eight sentences about a job you would like: what it is, why you want it, and what you will do to get it.
 
-**Reading:** `a2-reading-jobs`, 9 passages: A pilot's long day; The chef who was a scientist; My first interview; From waiter to manager; Firefighters at work; A dream that came true; The mechanic's daughter; Jobs that robots can't do; A Day with a Nurse.
+**Reading:** `a2-reading-jobs`, 12 passages: A pilot's long day; The chef who was a scientist; My first interview; From waiter to manager; Firefighters at work; A dream that came true; The mechanic's daughter; Jobs that robots can't do; A Day with a Nurse; Why I Want to Be a Vet; A Year of a Rice Farmer; The School Librarian.
 
 **Conversation:** `a-summer-job-interview`. The tutor is the manager of a cafe that needs summer staff. Task: Answer questions about yourself, say what you can do and when you are free, and ask one question about the job.
 

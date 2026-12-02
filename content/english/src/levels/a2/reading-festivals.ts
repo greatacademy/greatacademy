@@ -456,5 +456,146 @@ The second tradition is eating zongzi. Zongzi are rice dumplings wrapped in bamb
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-christmas-in-australia",
+      title: ["Christmas in Australia", "澳大利亚的圣诞节"],
+      body: `In many countries, Christmas is a winter holiday. People imagine snow on the trees. They think of families sitting near a warm fire. But Australia is in the south of the world. There, summer is from December to February. So Christmas is often very hot.
+
+Australians still have Christmas trees, and children still wait for Father Christmas. In some pictures, he wears shorts, not his heavy red coat! Many families eat a big Christmas lunch together. But often it is a cold lunch, with salads, fruit and fish. Some families cook meat outside in the garden and eat there too.
+
+After lunch, lots of people go to the beach. They swim, play games on the sand and relax in the sun. On Christmas Day, the beaches near big cities can be very crowded.
+
+In the evenings before Christmas, people in many towns meet in parks. They sit on the grass and hold candles. Then they sing Christmas songs together under the stars. It is a lovely time of the year.
+
+Some things are hard to change, though. Many Christmas cards in Australia still show snow. But most Australians have never seen snow at Christmas!`,
+      questions: [
+        [
+          ["Why is Christmas often hot in Australia?", "为什么澳大利亚的圣诞节常常很热？"],
+          ["Summer there is from December to February", "那里的夏天是十二月到二月"],
+          [
+            ["Australia is always hot all year", "澳大利亚全年都很热"],
+            ["People light many fires at Christmas", "圣诞节时人们生很多火"],
+          ],
+          [
+            '"Australia is in the south of the world. There, summer is from December to February."',
+            "澳大利亚在地球南边，那里的夏天是十二月到二月。",
+          ],
+        ],
+        [
+          ["What do many families do after Christmas lunch?", "很多家庭吃完圣诞午餐后做什么？"],
+          ["Go to the beach", "去海滩"],
+          [
+            ["Go skiing in the mountains", "去山里滑雪"],
+            ["Sleep near the fire", "在火旁睡觉"],
+          ],
+          ['"After lunch, lots of people go to the beach."', "午饭后，很多人去海滩。"],
+        ],
+        [
+          ["What is strange about many Christmas cards in Australia?", "澳大利亚的许多圣诞卡有什么奇怪的地方？"],
+          ["They show snow, but there is almost never snow at Christmas", "卡片上画着雪，可圣诞节几乎从不下雪"],
+          [
+            ["They show Father Christmas in a red coat at the beach", "卡片上圣诞老人穿红外套在海滩上"],
+            ["They are sent in summer, not winter", "它们在夏天而不是冬天寄出"],
+          ],
+          [
+            '"Many Christmas cards in Australia still show snow. But most Australians have never seen snow at Christmas!"',
+            "澳大利亚的许多圣诞卡上仍画着雪，尽管大多数澳大利亚人从没在圣诞节见过雪。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-a-card-for-teachers-day",
+      title: ["A Card for Teachers' Day", "教师节的贺卡"],
+      body: `In China, September the tenth is Teachers' Day. It has been a special day since 1985. On this day, students thank their teachers for their hard work.
+
+This year, the students in Class 3 wanted to do something special for their teacher, Ms. Gao. Some classes buy flowers, but they wanted to make something themselves.
+
+A week before, they had a secret meeting during the lunch break. Everyone had an idea. In the end, they decided to make a big card. Each student wrote one sentence about the best thing Ms. Gao had taught them. Li Na drew a picture of Ms. Gao on the front, with her glasses and her big smile.
+
+On the morning of Teachers' Day, they arrived early. They put the card on her desk and wrote "Thank you, Ms. Gao!" on the blackboard in many colors. When she came in, everyone stood up and sang a song.
+
+Ms. Gao stood at the door for a long moment. Then she read every sentence on the card. One student wrote, "You taught me that mistakes are part of learning." Another wrote, "You made math fun."
+
+Ms. Gao smiled, but her eyes were wet. "I have taught for twenty years," she said quietly. "This is one of my best days."`,
+      names: ["Gao", "Li", "Na"],
+      questions: [
+        [
+          ["When is Teachers' Day in China?", "中国的教师节是哪一天？"],
+          ["September the tenth", "九月十日"],
+          [
+            ["October the first", "十月一日"],
+            ["June the first", "六月一日"],
+          ],
+          ['"In China, September the tenth is Teachers\' Day."', "在中国，九月十日是教师节。"],
+        ],
+        [
+          ["Why did the class not buy flowers?", "这个班为什么没有买花？"],
+          ["They wanted to make something themselves", "他们想亲手做点东西"],
+          [
+            ["Flowers were too expensive", "花太贵了"],
+            ["Ms. Gao does not like flowers", "高老师不喜欢花"],
+          ],
+          ['"Some classes buy flowers, but they wanted to make something themselves."', "有的班买花，但他们想自己动手做点东西。"],
+        ],
+        [
+          ["What did each student write on the card?", "每个学生在贺卡上写了什么？"],
+          ["One sentence about the best thing Ms. Gao taught them", "一句话，写高老师教给他们的最好的东西"],
+          [
+            ["A short poem about the school", "一首关于学校的短诗"],
+            ["Their name and their birthday", "他们的名字和生日"],
+          ],
+          [
+            '"Each student wrote one sentence about the best thing Ms. Gao had taught them."',
+            "每个学生写了一句话，讲高老师教给他们的最好的东西。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-double-ninth-festival",
+      title: ["The Double Ninth Festival", "重阳节"],
+      body: `The Double Ninth Festival comes on the ninth day of the ninth month of the traditional Chinese calendar. It is usually in October, when the weather is cool and clear.
+
+Why is it called "Double Ninth"? Because the number nine appears twice in the date. In Chinese, the word for "nine" sounds like the word for "a long time". So the number has a happy meaning: a long life.
+
+For hundreds of years, people have climbed hills and mountains on this day. They believed that going up high could keep bad luck away. Today, many families still go hiking together and enjoy the autumn views. People also look at yellow flowers that open in autumn, and they eat a special soft cake.
+
+Because nine means a long life, the festival is also a day to respect old people. Since 2013, it has been a special day for old people in China. Many people visit their parents and grandparents. Some schools ask students to help an old person at home.
+
+Last year, my class visited a home for old people near our school. We sang songs and gave them cakes. An old woman held my hand and told me about her life. That was the best part of the festival for me.`,
+      questions: [
+        [
+          ['Why is the festival called "Double Ninth"?', "为什么这个节日叫“重阳（双九）”？"],
+          ["The number nine appears twice in the date", "日期里有两个九"],
+          [
+            ["People climb nine mountains", "人们要爬九座山"],
+            ["It lasts for nine days", "它持续九天"],
+          ],
+          ['"Because the number nine appears twice in the date."', "因为日期里数字九出现了两次。"],
+        ],
+        [
+          ["Why did people climb hills on this day?", "人们为什么在这一天登高？"],
+          ["They believed it could keep bad luck away", "他们相信这样能避开厄运"],
+          [
+            ["They wanted to find yellow flowers", "他们想找黄色的花"],
+            ["They wanted to see the full moon", "他们想看满月"],
+          ],
+          ['"They believed that going up high could keep bad luck away."', "他们相信登高可以避开厄运。"],
+        ],
+        [
+          ["What did the writer like best about the festival last year?", "去年作者最喜欢节日里的什么？"],
+          ["An old woman held the writer's hand and told stories about her life", "一位老奶奶握着作者的手讲她的人生"],
+          [
+            ["Eating a special soft cake", "吃一种特别的软糕"],
+            ["Climbing a high mountain", "爬一座高山"],
+          ],
+          [
+            '"An old woman held my hand and told me about her life. That was the best part of the festival for me."',
+            "一位老奶奶握着我的手，给我讲她的一生。那是这个节日里我最喜欢的部分。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

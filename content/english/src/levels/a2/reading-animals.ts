@@ -454,5 +454,146 @@ In the past, people cut down many of the forests where pandas lived, so the numb
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-father-penguins",
+      title: ["Father Penguins", "企鹅爸爸"],
+      body: `Antarctica is the coldest place on Earth. In winter, it can be forty degrees below zero, and strong winds blow across the ice. Most animals leave. But one kind of bird stays: the emperor penguin.
+
+Emperor penguins are the biggest penguins in the world. They are about one meter tall. At the start of winter, the mother lays one egg. Then she gives the egg to the father very carefully. If the egg stays on the ice for long, it will freeze.
+
+The mother then walks a long way to the sea to find food. The father stays behind. He holds the egg on top of his feet and covers it with warm skin from his stomach. For about two months, he stands like this and eats nothing at all.
+
+To stay warm, thousands of fathers stand very close together in a big group. They take turns. The birds on the outside slowly move to the middle, where it is warmer, and the birds in the middle move to the outside.
+
+When the baby comes out of the egg, the mother comes back with food in her stomach for it. The father, who is now very thin, can finally walk to the sea to eat.`,
+      names: ["Antarctica"],
+      questions: [
+        [
+          ["What does the mother penguin do after she lays the egg?", "企鹅妈妈下蛋后做什么？"],
+          ["She gives the egg to the father and goes to the sea for food", "她把蛋交给爸爸，然后去海里找食物"],
+          [
+            ["She sits on the egg for two months", "她在蛋上坐两个月"],
+            ["She puts the egg on the ice and leaves", "她把蛋放在冰上就走了"],
+          ],
+          [
+            '"Then she gives the egg to the father ... The mother then walks a long way to the sea to find food."',
+            "然后她把蛋交给爸爸……接着企鹅妈妈走很远的路去海里找食物。",
+          ],
+        ],
+        [
+          ["How does the father keep the egg warm?", "企鹅爸爸怎样给蛋保暖？"],
+          ["He holds it on his feet and covers it with skin from his stomach", "他把蛋放在脚上，用肚子上的皮盖住"],
+          [
+            ["He keeps it in a nest of grass", "他把蛋放在草做的窝里"],
+            ["He gives it to another father", "他把蛋交给另一只企鹅爸爸"],
+          ],
+          [
+            '"He holds the egg on top of his feet and covers it with warm skin from his stomach."',
+            "他把蛋放在脚背上，用肚子上温暖的皮盖住它。",
+          ],
+        ],
+        [
+          ["Why do the fathers take turns in the group?", "企鹅爸爸们为什么在群里轮换位置？"],
+          ["So every bird can spend some time in the warm middle", "让每只企鹅都能到温暖的中间待一会儿"],
+          [
+            ["So they can look for food on the ice", "好在冰上找食物"],
+            ["So the mothers can find them more easily", "好让妈妈们更容易找到它们"],
+          ],
+          ['"The birds on the outside slowly move to the middle, where it is warmer."', "外圈的企鹅慢慢移到更暖和的中间。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-how-ants-work-together",
+      title: ["How Ants Work Together", "蚂蚁怎样合作"],
+      body: `An ant is very small, but ants are some of the most successful animals on Earth. They live almost everywhere, from forests to deserts to cities. Their secret is teamwork.
+
+Most ants live in large groups. A group can have thousands, or even millions, of ants. Each group has a queen. Her only job is to lay eggs. All the other ants have jobs too. Some look after the eggs and the babies. Some build and clean the nest. Others go out to find food.
+
+When an ant finds food, it goes back to the nest and leaves a smell on the ground. Other ants follow the smell to the food, like a road on a map. As more ants carry food back, the smell becomes stronger, so even more ants come. That is why you often see ants walking in a long line.
+
+Ants are also very strong for their size. An ant can carry things much heavier than its own body. When something is too big for one ant, a group of ants carries it together.
+
+Scientists study ants to learn about teamwork. Some even use ideas from ants to find the best roads for trucks and to help robots work together.`,
+      questions: [
+        [
+          ["What is the only job of the queen?", "蚁后唯一的工作是什么？"],
+          ["To lay eggs", "产卵"],
+          [
+            ["To find food", "寻找食物"],
+            ["To build the nest", "筑巢"],
+          ],
+          ['"Each group has a queen. Her only job is to lay eggs."', "每个群体都有一只蚁后，她唯一的工作就是产卵。"],
+        ],
+        [
+          ["How do other ants find the food?", "其他蚂蚁怎样找到食物？"],
+          ["They follow a smell on the ground", "它们循着地上的气味走"],
+          [
+            ["They watch the sun", "它们看太阳"],
+            ["They listen to the queen", "它们听蚁后的话"],
+          ],
+          [
+            '"It goes back to the nest and leaves a smell on the ground. Other ants follow the smell to the food."',
+            "它回巢时在地上留下气味，其他蚂蚁循着气味找到食物。",
+          ],
+        ],
+        [
+          ["What do ants do when something is too big for one ant?", "东西太大一只蚂蚁搬不动时，蚂蚁们怎么做？"],
+          ["A group of ants carries it together", "一群蚂蚁一起搬"],
+          [
+            ["They leave it and look for something smaller", "丢下它去找小一点的"],
+            ["They call the queen to help", "叫蚁后来帮忙"],
+          ],
+          ['"When something is too big for one ant, a group of ants carries it together."', "东西太大一只蚂蚁搬不动时，一群蚂蚁会一起搬。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-animals-in-winter",
+      title: ["Animals in Winter", "动物怎样过冬"],
+      body: `Winter is a hard time for many animals. It is cold, the days are short, and there is not much food. Animals have different ways to survive.
+
+Some animals leave. Many birds fly to warmer places before winter comes. Every spring, they come back to the same places, sometimes even to the same nests. Some whales also swim to warmer seas.
+
+Some animals sleep. Bears eat a lot in autumn to get fat. Then they go into a cave or a hole and sleep for most of the winter. Their hearts beat much more slowly, so they use very little energy. Some frogs and snakes also stay still all winter, under the ground or under water.
+
+Some animals change. Some foxes and rabbits in very cold places have brown fur in summer, but in winter their fur turns white. This helps them hide in the snow.
+
+Some animals get ready. Some mice collect seeds in autumn and hide them in safe places. In winter, they come back and eat them. Bees stay in their home and eat the honey they made in summer.
+
+You can help animals in winter too. Put out water and seeds for birds, and never wake up an animal that is sleeping.`,
+      questions: [
+        [
+          ["Why do bears eat a lot in autumn?", "熊为什么在秋天吃很多东西？"],
+          ["To get fat before they sleep for the winter", "为冬眠前长胖"],
+          [
+            ["Because there is no food in autumn", "因为秋天没有食物"],
+            ["To fly to warmer places", "为飞往暖和的地方"],
+          ],
+          [
+            '"Bears eat a lot in autumn to get fat. Then they go into a cave or a hole and sleep for most of the winter."',
+            "熊在秋天吃很多来长胖，然后钻进山洞或洞穴里睡过大半个冬天。",
+          ],
+        ],
+        [
+          ["How does white fur help some foxes and rabbits?", "白色的毛对一些狐狸和兔子有什么帮助？"],
+          ["It helps them hide in the snow", "帮它们藏身在雪中"],
+          [
+            ["It helps them fly to the south", "帮它们飞往南方"],
+            ["It helps them find seeds", "帮它们找种子"],
+          ],
+          ['"In winter their fur turns white. This helps them hide in the snow."', "冬天它们的毛变成白色，这帮它们藏在雪里。"],
+        ],
+        [
+          ["What do bees eat in winter?", "蜜蜂冬天吃什么？"],
+          ["The honey they made in summer", "夏天酿的蜂蜜"],
+          [
+            ["Seeds that mice hide", "老鼠藏的种子"],
+            ["Flowers under the snow", "雪下的花"],
+          ],
+          ['"Bees stay in their home and eat the honey they made in summer."', "蜜蜂待在家里，吃夏天酿的蜂蜜。"],
+        ],
+      ],
+    }),
   ],
 };

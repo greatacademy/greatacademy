@@ -465,5 +465,144 @@ Lin Tao did not try to catch her. Instead, he put some fish on a plate and went 
         ],
       ],
     }),
+    passage({
+      id: "a2-neighborhood-the-chess-players-in-the-park",
+      title: ["The Chess Players in the Park", "公园里的下棋人"],
+      body: `Every afternoon, a group of old men meets under a big tree in the park near my home. They bring small chairs, bottles of tea and a board for Chinese chess.
+
+When I was eight, I often stopped to watch them on my way home from school. I did not understand the rules, but I liked the noise. The players hit the pieces on the board very hard, and the people watching always gave advice. "Move your horse!" "No, not there!"
+
+One day, an old man called Mr. Zhou saw me watching. "Do you want to learn?" he asked. I nodded. He moved his chair, and I sat down next to him. He showed me how each piece moves. "The soldier can only go forward," he said. "But when it crosses the river, it can also move to the side."
+
+After that, I played with Mr. Zhou almost every day. I lost every game for three months. Then one afternoon, I won. All the old men cheered, and Mr. Zhou laughed louder than anyone.
+
+Now I am twelve. Mr. Zhou moved away last year to live with his daughter, but I still go to the park. Sometimes a younger child stops to watch, and I ask, "Do you want to learn?"`,
+      names: ["Zhou"],
+      questions: [
+        [
+          ["Why did the writer like watching the chess games at first?", "作者起初为什么喜欢看下棋？"],
+          ["The writer liked the noise", "作者喜欢那热闹的声音"],
+          [
+            ["The writer understood all the rules", "作者懂得所有规则"],
+            ["The old men gave the writer snacks", "老人们给作者零食吃"],
+          ],
+          ['"I did not understand the rules, but I liked the noise."', "我不懂规则，但我喜欢那种热闹。"],
+        ],
+        [
+          ["What can the soldier do after it crosses the river?", "兵过河以后能怎么走？"],
+          ["It can also move to the side", "它也可以横着走"],
+          [
+            ["It can go back", "它可以后退"],
+            ["It can jump over other pieces", "它可以跳过别的棋子"],
+          ],
+          ['"But when it crosses the river, it can also move to the side."', "但过了河以后，它也可以横着走。"],
+        ],
+        [
+          ["What does the writer do now when a younger child watches?", "现在有小孩来看时，作者会怎么做？"],
+          ["Offers to teach the child, like Mr. Zhou did", "像周爷爷那样提出教那个孩子"],
+          [
+            ["Tells the child to go home", "让那个孩子回家"],
+            ["Asks Mr. Zhou to come back", "请周爷爷回来"],
+          ],
+          [
+            "\"Sometimes a younger child stops to watch, and I ask, 'Do you want to learn?'\"",
+            '有时会有小一点的孩子停下来看，我就问："你想学吗？"',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighborhood-the-night-market",
+      title: ["The Night Market", "夜市"],
+      body: `Near my home, there is a small street that is quiet during the day. But every evening at six o'clock, it changes. People arrive with tables, lights and small trucks. In less than an hour, it becomes a busy night market.
+
+The first thing you notice is the smell. There is meat cooking on sticks, sweet potatoes on the fire, and fried noodles in big pans. My favorite table belongs to an old couple. They sell hot pancakes with egg and green onion, and they have been at the market for more than twenty years.
+
+You can buy other things too: socks, phone covers, toys, plants and even small fish in plastic bags. Some people sell things that they have made themselves, like bags or necklaces.
+
+The market is also a place to meet people. Old friends stop to chat. Young people take photos of the food and post them online.
+
+Some neighbors did not like the market. They said it was too noisy and left a lot of rubbish. So last year, the people who work at the market made a new rule. Every night at ten, they stop selling and clean the street together. By half past ten, the street is quiet and clean again, as if nothing happened.`,
+      questions: [
+        [
+          ["When does the night market start?", "夜市几点开始？"],
+          ["At six o'clock in the evening", "晚上六点"],
+          [
+            ["At ten o'clock at night", "晚上十点"],
+            ["Early in the morning", "一大早"],
+          ],
+          ['"But every evening at six o\'clock, it changes."', "但每天晚上六点，这里就变了样。"],
+        ],
+        [
+          ["What does the old couple sell?", "那对老夫妇卖什么？"],
+          ["Hot pancakes with egg and green onion", "加鸡蛋和葱的热煎饼"],
+          [
+            ["Fried noodles in big pans", "大锅炒面"],
+            ["Meat cooked on sticks", "烤肉串"],
+          ],
+          ['"They sell hot pancakes with egg and green onion."', "他们卖加了鸡蛋和葱的热煎饼。"],
+        ],
+        [
+          ["Why did the market make a new rule?", "夜市为什么定了新规矩？"],
+          ["Some neighbors said it was too noisy and left rubbish", "一些邻居说它太吵，还留下很多垃圾"],
+          [
+            ["The old couple wanted to go home early", "那对老夫妇想早点回家"],
+            ["Too many young people took photos", "拍照的年轻人太多了"],
+          ],
+          [
+            '"Some neighbors did not like the market. They said it was too noisy and left a lot of rubbish. So last year ... made a new rule."',
+            "一些邻居不喜欢夜市，说它太吵，还留下很多垃圾。所以去年……定了新规矩。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighborhood-painting-the-old-wall",
+      title: ["Painting the Old Wall", "给旧墙画画"],
+      body: `At the end of our street, there was a long gray wall. It was old and dirty, and people often wrote rude words on it.
+
+Last summer, a young artist called Ms. Lin moved into our neighborhood. One day, she knocked on doors with a plan. "Let's paint the wall together," she said. "We can make it beautiful."
+
+The neighborhood office agreed to pay for the paint, so Ms. Lin started. First, she asked everyone for ideas. Children drew pictures, and old people told stories about the street in the past. Then she made one big design that included many of the ideas.
+
+Every weekend for a month, people came to help. Ms. Lin painted the hard parts, and the rest of us filled in the colors. I painted part of a river and three yellow ducks. My grandpa has lived on the street for sixty years. He painted the old bridge that he remembered from when he was a boy.
+
+When the wall was finished, it showed the whole history of our street, from the old village to the busy city today.
+
+Now people stop to take photos. Nobody writes rude words on it any more. "It is our wall now," Grandpa says.`,
+      names: ["Lin"],
+      questions: [
+        [
+          ["What was the problem with the wall at first?", "这面墙起初有什么问题？"],
+          ["It was old and dirty, with rude words on it", "它又旧又脏，上面写着脏话"],
+          [
+            ["It was falling down", "它快要倒了"],
+            ["It was too high to paint", "它太高，没法画"],
+          ],
+          ['"It was old and dirty, and people often wrote rude words on it."', "它又旧又脏，人们常在上面写脏话。"],
+        ],
+        [
+          ["How did Ms. Lin get ideas for the design?", "林老师是怎样为设计收集想法的？"],
+          ["She asked everyone, and children and old people shared pictures and stories", "她征求大家的意见，孩子们画画，老人们讲故事"],
+          [
+            ["She copied a famous painting", "她照着一幅名画画"],
+            ["She looked at photos online", "她在网上看照片"],
+          ],
+          [
+            '"First, she asked everyone for ideas. Children drew pictures, and old people told stories about the street in the past."',
+            "她先征求大家的想法，孩子们画画，老人们讲这条街过去的故事。",
+          ],
+        ],
+        [
+          ["What did Grandpa paint?", "爷爷画了什么？"],
+          ["The old bridge he remembered from his childhood", "他记忆中小时候的那座老桥"],
+          [
+            ["Three yellow ducks", "三只黄色的鸭子"],
+            ["The busy city today", "今天繁忙的城市"],
+          ],
+          ['"He painted the old bridge that he remembered from when he was a boy."', "他画了他小时候记得的那座老桥。"],
+        ],
+      ],
+    }),
   ],
 };

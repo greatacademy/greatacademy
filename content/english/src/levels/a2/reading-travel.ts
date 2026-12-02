@@ -451,5 +451,146 @@ The trip took about four and a half hours. "That is longer than a flight," her d
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-lost-in-a-new-city",
+      title: ["Lost in a New City", "在陌生城市迷路"],
+      body: `Last spring, Xu Jing and her mother spent a week in Japan. On the fourth day, Jing wanted to buy a present for her friend, so she went to a shop near their hotel alone. Her mother stayed in the hotel to rest.
+
+The shop was only ten minutes away. But when Jing came out, she turned the wrong way. Soon all the streets looked the same. She took out her phone to look at the map, but the battery was dead. She felt her heart beat fast.
+
+Then she remembered something. Before the trip, her mother had given her a small card from the hotel. It had the name and address of the hotel on it, in Japanese and in English. "If you get lost, show this to someone," her mother had said.
+
+Jing walked into a small shop and showed the card to the woman there. The woman did not speak English, but she smiled and nodded. She drew a simple map on a piece of paper. Then she walked with Jing to the corner and showed her which way to go.
+
+Ten minutes later, Jing was back at the hotel. Now, when she travels, she always keeps a hotel card in her pocket. She also charges her phone every night.`,
+      names: ["Xu", "Jing"],
+      questions: [
+        [
+          ["Why could Jing not use the map on her phone?", "静为什么用不了手机上的地图？"],
+          ["The battery of her phone was dead", "她的手机没电了"],
+          [
+            ["She did not have the internet", "她没有网络"],
+            ["The map was in Japanese", "地图是日文的"],
+          ],
+          ['"She took out her phone to look at the map, but the battery was dead."', "她拿出手机想看地图，可是手机没电了。"],
+        ],
+        [
+          ["What was on the hotel card?", "酒店卡片上有什么？"],
+          ["The name and address of the hotel", "酒店的名称和地址"],
+          [
+            ["A map of the whole city", "整座城市的地图"],
+            ["The phone number of her mother", "她妈妈的电话号码"],
+          ],
+          ['"It had the name and address of the hotel on it, in Japanese and in English."', "卡片上用日文和英文写着酒店的名称和地址。"],
+        ],
+        [
+          ["How did the woman in the shop help Jing?", "店里的女士怎样帮助静？"],
+          ["She drew a map and showed her the way", "她画了一张地图，还给她指了路"],
+          [
+            ["She called the hotel for her", "她替静给酒店打了电话"],
+            ["She drove Jing back to the hotel", "她开车送静回酒店"],
+          ],
+          [
+            '"She drew a simple map on a piece of paper. Then she walked with Jing to the corner and showed her which way to go."',
+            "她在纸上画了一张简单的地图，然后陪静走到街角，指了指街那头。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-visit-to-the-great-wall",
+      title: ["A Visit to the Great Wall", "游长城"],
+      body: `Last October, Zhou Ming and his parents visited the Great Wall near Beijing. He had seen it many times in books and on TV, but this was his first real visit.
+
+They took a bus from the city early in the morning. When they arrived, Zhou Ming looked up and saw the wall going over the mountains like a long gray dragon. It seemed to have no end.
+
+Walking on the wall was much harder than he expected. Some parts were flat, but many parts went up the mountain in very high steps. Sometimes he had to use his hands. After an hour, his legs were tired, but the view was wonderful. He could see mountains and the wall everywhere.
+
+A guide told them some facts. The wall is not one wall but many walls. People built different parts over more than two thousand years. If you put all the parts together, they are more than twenty thousand kilometers long.
+
+"Can you see it from space?" Zhou Ming asked. The guide smiled. "Many people think so," she said, "but you cannot see it from space with just your eyes. It is very long, but it is not very wide."
+
+On the bus home, Zhou Ming fell asleep at once.`,
+      names: ["Zhou", "Ming", "Beijing"],
+      questions: [
+        [
+          ["What did the wall look like to Zhou Ming?", "在周明看来，长城像什么？"],
+          ["A long gray dragon", "一条长长的灰色巨龙"],
+          [
+            ["A long river", "一条长河"],
+            ["A tall tower", "一座高塔"],
+          ],
+          ['"He saw the wall going over the mountains like a long gray dragon."', "他看见长城像一条长长的灰龙越过群山。"],
+        ],
+        [
+          ["What did the guide say about the Great Wall?", "导游怎么介绍长城？"],
+          ["It is many walls built over more than two thousand years", "它是两千多年里修建的许多段城墙"],
+          [
+            ["It was built in one year by one king", "它是一位国王用一年时间修建的"],
+            ["It is only two thousand kilometers long", "它只有两千公里长"],
+          ],
+          [
+            '"The wall is not one wall but many walls. People built different parts over more than two thousand years."',
+            "长城不是一道墙，而是许多段墙，人们在两千多年里修建了不同的部分。",
+          ],
+        ],
+        [
+          ["Why can you not see the wall from space with your eyes?", "为什么从太空用肉眼看不见长城？"],
+          ["It is not very wide", "它不够宽"],
+          [
+            ["It is too short", "它太短了"],
+            ["It is always covered by clouds", "它总被云遮住"],
+          ],
+          ['"It is very long, but it is not very wide."', "它很长，但不怎么宽。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-sick-on-the-mountain-road",
+      title: ["Sick on the Mountain Road", "山路上晕车"],
+      body: `Last summer, my family drove to a mountain village to visit my aunt. The road was straight, and I read a comic in the back of the car.
+
+Then we came to the mountains. The road began to turn left and right, again and again. After half an hour, my head felt strange and my stomach felt terrible. I thought I was going to be sick.
+
+"Stop reading," Dad said. "That makes it worse." He opened the window, and cool air came in. Mom told me to look far away at the mountains, not at things inside the car.
+
+"Why do people feel sick in cars?" I asked. Mom explained. "Your eyes and your body are telling your brain different things. Your eyes see a car that is not moving, but your body feels it moving. Your brain does not know what to believe."
+
+We stopped for ten minutes at a place with a beautiful view of a valley. I walked around and felt much better. When we started again, I sat in the front seat and looked out of the window.
+
+On the way home, I slept for most of the trip, so I did not feel sick at all.`,
+      questions: [
+        [
+          ["When did the writer start to feel sick?", "作者什么时候开始觉得不舒服？"],
+          ["When the road in the mountains began to turn again and again", "山路开始不停转弯的时候"],
+          [
+            ["When the family left home", "一家人出门的时候"],
+            ["When they stopped to look at the valley", "他们停下来看山谷的时候"],
+          ],
+          [
+            '"The road began to turn left and right, again and again. After half an hour, my head felt strange."',
+            "路开始左一弯右一弯，过了半小时，我的头就感觉不对劲了。",
+          ],
+        ],
+        [
+          ["What did Mom tell the writer to do?", "妈妈让作者怎么做？"],
+          ["Look far away at the mountains", "看远处的山"],
+          [
+            ["Read the comic again", "再看漫画书"],
+            ["Close the window", "关上窗户"],
+          ],
+          ['"Mom told me to look far away at the mountains, not at things inside the car."', "妈妈让我看远处的山，不要看车里的东西。"],
+        ],
+        [
+          ["According to Mom, why do people feel sick in cars?", "根据妈妈的说法，人为什么会晕车？"],
+          ["Their eyes and body tell the brain different things", "眼睛和身体告诉大脑的信息不一样"],
+          [
+            ["They eat too much before the trip", "他们出发前吃得太多"],
+            ["The air in the mountains is too cold", "山里的空气太冷"],
+          ],
+          ['"Your eyes and your body are telling your brain different things."', "你的眼睛和身体在告诉大脑不同的信息。"],
+        ],
+      ],
+    }),
   ],
 };

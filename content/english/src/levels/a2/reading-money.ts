@@ -447,5 +447,148 @@ At home, Ben told his mom the story. She did not say much, but she gave him a bi
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-first-paper-money",
+      title: ["The First Paper Money", "最早的纸币"],
+      body: `Today, most countries use paper money. But a long time ago, there was no paper money anywhere in the world. People used coins made of metal, or they traded things such as rice or silk.
+
+The first paper money in the world came from China about one thousand years ago, during the Song period. It started in an area in the west of China. People there used heavy metal coins that were not worth very much. To buy something expensive, a person had to carry a huge bag of coins.
+
+So some business people had an idea. A person could leave his coins in a shop, and the shop gave him a paper note. The note said how many coins he had there. It was not heavy, and he could use it to buy things. These notes were called jiaozi. Later, the government started to print the notes itself.
+
+Paper money was very useful, but there was a problem. It is easy to print too much of it. When the government printed too much, the money was worth less and less, and prices went up.
+
+Today, a paper note itself is still not worth much. Its value comes from the trust that people have in it.`,
+      names: ["Song"],
+      glossed: ["jiaozi"],
+      questions: [
+        [
+          ["Why did people in the west of China need paper money?", "中国西部的人为什么需要纸币？"],
+          ["Their metal coins were heavy and not worth much", "他们的金属钱币又重又不值钱"],
+          [
+            ["They had no metal to make coins", "他们没有金属做钱币"],
+            ["The government told them to stop using coins", "政府让他们不再用钱币"],
+          ],
+          ['"People there used heavy metal coins that were not worth very much."', "那里的人用的是又重又不太值钱的金属钱币。"],
+        ],
+        [
+          ["What did a paper note show at first?", "最早的纸币上写着什么？"],
+          ["How many coins a person had left in the shop", "一个人在店里存了多少钱币"],
+          [
+            ["A picture of the king", "国王的画像"],
+            ["The price of rice and silk", "米和丝绸的价格"],
+          ],
+          ['"The note said how many coins he had there."', "纸上写着他在那里存了多少钱币。"],
+        ],
+        [
+          ["What happened when the government printed too much money?", "政府印钞太多时发生了什么？"],
+          ["The money was worth less and prices went up", "钱越来越不值钱，物价上涨"],
+          [
+            ["People became richer", "人们变得更富有"],
+            ["Prices went down", "物价下降"],
+          ],
+          [
+            '"When the government printed too much, the money was worth less and less, and prices went up."',
+            "政府印得太多时，钱就越来越不值钱，物价也上涨了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-three-boxes-for-money",
+      title: ["Three Boxes for Money", "三个钱盒子"],
+      body: `Sam is twelve. Every Saturday, his parents give him ten dollars. He spent it all on the same day. By Monday, his pocket was always empty.
+
+Then he wanted to buy a football. It cost forty dollars. "How can I ever have forty dollars?" he asked his dad.
+
+His dad showed him how to make a budget. A budget is a plan for your money. "Before you spend anything," his dad said, "decide where every dollar will go."
+
+They took three small boxes and wrote a word on each one: Spend, Save and Share. Every Saturday, Sam put five dollars in the Spend box, four dollars in the Save box and one dollar in the Share box. He could use the Spend money for anything he liked. The Save money was for the football. The Share money was for helping other people.
+
+At first it was hard. Sometimes he wanted to take money from the Save box for a snack. But he wrote "football" on a piece of paper and put it on the box. That helped.
+
+After ten weeks, he had forty dollars in the Save box, and he bought the football. He also gave the ten dollars in the Share box to a charity that helps sick children.`,
+      names: ["Sam"],
+      questions: [
+        [
+          ["What is a budget, according to the story?", "根据故事，什么是预算？"],
+          ["A plan for your money", "对钱的计划"],
+          [
+            ["A box to keep your money in", "存钱的盒子"],
+            ["Money that you give to a charity", "捐给慈善机构的钱"],
+          ],
+          ['"A budget is a plan for your money."', "预算就是对你的钱的计划。"],
+        ],
+        [
+          ["How much money did Sam put in the Save box every week?", "萨姆每周往储蓄盒里放多少钱？"],
+          ["Four dollars", "四美元"],
+          [
+            ["Five dollars", "五美元"],
+            ["Ten dollars", "十美元"],
+          ],
+          [
+            '"Sam put five dollars in the Spend box, four dollars in the Save box and one dollar in the Share box."',
+            "萨姆往花钱盒放五美元，储蓄盒放四美元，分享盒放一美元。",
+          ],
+        ],
+        [
+          ["What helped Sam when he wanted to take money from the Save box?", "萨姆想从储蓄盒拿钱时，什么帮了他？"],
+          ['A paper with the word "football" on the box', "盒子上写着“足球”的纸条"],
+          [
+            ["His dad took the box away", "爸爸把盒子拿走了"],
+            ["He spent the Share money instead", "他改用分享盒里的钱"],
+          ],
+          ["\"He wrote 'football' on a piece of paper and put it on the box. That helped.\"", "他在纸上写了“足球”贴在盒子上，这很管用。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-selling-old-toys",
+      title: ["Selling Old Toys", "卖旧玩具"],
+      body: `Last month, Lucy looked around her bedroom and saw lots of toys that she never played with. There were dolls, puzzles, board games and a pink bike that was now too small for her. "I could sell these," she thought.
+
+Her mom liked the idea, and a neighbor told them about a market for children. It happened on the first Sunday of every month in the school playground. Children could sell their old things there, and adults could only help.
+
+Lucy spent a whole evening getting ready. She cleaned every toy and put a price on each one with a small piece of paper. Her mom helped her decide the prices. "Not too high," she said. "People come here for bargains."
+
+On Sunday morning, Lucy put her toys on a small table. She was shy at first, but soon she started to talk to people. A little boy bought her puzzles for two dollars each. A father bought the pink bike for his daughter.
+
+By noon, Lucy had sold almost everything and made thirty-five dollars. She used some of the money to buy two books from another child, and she saved the rest.
+
+"The best part was not the money," she told her mom. "It was seeing that girl with my old bike."`,
+      names: ["Lucy"],
+      questions: [
+        [
+          ["Who could sell things at the market?", "谁可以在这个集市上卖东西？"],
+          ["Only children, with adults helping", "只有孩子，大人只能帮忙"],
+          [
+            ["Only adults", "只有大人"],
+            ["Only teachers from the school", "只有学校的老师"],
+          ],
+          ['"Children could sell their old things there, and adults could only help."', "孩子们可以在那里卖旧东西，大人只能帮忙。"],
+        ],
+        [
+          ["What advice did Mom give about the prices?", "妈妈对定价给了什么建议？"],
+          ["Do not make them too high", "不要定得太高"],
+          [
+            ["Make them as high as possible", "尽量定高"],
+            ["Give everything away for free", "全部免费送人"],
+          ],
+          ['"Not too high," she said. "People come here for bargains."', '她说："别太高，大家来这儿是为了淘便宜货。"'],
+        ],
+        [
+          ["What did Lucy say was the best part?", "露西说最开心的是什么？"],
+          ["Seeing the girl with her old bike", "看到那个女孩骑上她的旧自行车"],
+          [
+            ["Making thirty-five dollars", "挣了三十五美元"],
+            ["Buying two new books", "买了两本新书"],
+          ],
+          [
+            '"The best part was not the money ... It was seeing that girl with my old bike."',
+            "最开心的不是钱，而是看到那个女孩骑上我的旧自行车。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

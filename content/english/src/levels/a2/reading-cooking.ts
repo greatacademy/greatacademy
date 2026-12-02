@@ -447,5 +447,149 @@ Serve it hot with rice. The sweet and sour sauce is delicious on the rice. Every
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-the-black-cookies",
+      title: ["The Black Cookies", "烤黑的饼干"],
+      body: `Emma wanted to make a surprise for her mother, who would be forty years old the next day. She decided to bake chocolate cookies. Her mother was out shopping, so it was the perfect time.
+
+Emma found a recipe online. She mixed butter, sugar, eggs and flour in a big bowl, and then she added pieces of chocolate. She made twenty small balls and put them on a flat metal plate. Then she put them in the oven. "Bake for twelve minutes," the recipe said.
+
+While she waited, her best friend called. They talked about a new film, then about school, then about another friend. Emma forgot all about the cookies.
+
+Suddenly she smelled smoke. She ran to the kitchen and opened the oven. The cookies were black and as hard as stones. Emma wanted to cry. There was only enough flour for one more try.
+
+This time, she set an alarm on her phone for twelve minutes, and she did not leave the kitchen. When the alarm went off, the cookies were light brown and soft. The kitchen smelled wonderful.
+
+The next morning, she gave her mother the cookies. Her mother ate one and smiled. "These are perfect," she said. "But why does the kitchen smell of smoke?"`,
+      names: ["Emma"],
+      questions: [
+        [
+          ["Why did Emma forget about the cookies?", "艾玛为什么把饼干忘了？"],
+          ["She was talking on the phone with her best friend", "她在和好朋友打电话"],
+          [
+            ["She went out shopping with her mother", "她和妈妈出去买东西了"],
+            ["She was watching a new film", "她在看一部新电影"],
+          ],
+          [
+            '"While she waited, her best friend called ... Emma forgot all about the cookies."',
+            "她等着的时候，好朋友打来电话……艾玛把饼干忘得一干二净。",
+          ],
+        ],
+        [
+          ["What did Emma do differently the second time?", "第二次艾玛有什么不同的做法？"],
+          ["She set an alarm and stayed in the kitchen", "她定了闹钟，并且一直待在厨房"],
+          [
+            ["She used less chocolate and more flour", "她少放了巧克力，多放了面粉"],
+            ["She asked her mother to help her", "她请妈妈帮忙"],
+          ],
+          [
+            '"This time, she set an alarm on her phone for twelve minutes, and she did not leave the kitchen."',
+            "这一次，她在手机上定了十二分钟的闹钟，而且没离开厨房。",
+          ],
+        ],
+        [
+          ["What did her mother notice?", "妈妈注意到了什么？"],
+          ["The kitchen smelled of smoke", "厨房里有烟味"],
+          [
+            ["The cookies were too hard", "饼干太硬了"],
+            ["There was no more chocolate", "巧克力没有了"],
+          ],
+          ['"But why does the kitchen smell of smoke?"', "可是厨房里为什么有烟味？"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-noodle-shop-window",
+      title: ["The Noodle Shop Window", "面馆的窗口"],
+      body: `On the corner of my street, there is a small noodle shop with a big window. Every day after school, I stop there to watch Mr. Ma, the cook, make noodles by hand.
+
+First, he mixes flour, water and a little salt in a big bowl. Then he pushes and pulls the soft mix with his hands for a long time, until it is smooth.
+
+Then the exciting part begins. He takes a long piece of the mix and holds one end in each hand. He moves his hands away from each other, puts the two ends together, and pulls again. Each time, the number of noodles doubles. One becomes two, two become four, four become eight. After eight or nine pulls, there are hundreds of thin noodles in his hands!
+
+He throws the noodles into a pot of boiling water. They cook in only two minutes. Then he puts them in a bowl with hot beef soup and some green leaves on top.
+
+One day, Mr. Ma saw me at the window and waved me inside. He gave me a small piece of the mix and let me try. My noodles broke at once, and he laughed. "I practiced for three years," he said. "You have practiced for three seconds."`,
+      names: ["Ma"],
+      questions: [
+        [
+          ["What does Mr. Ma mix to make the noodles?", "马师傅用什么和面？"],
+          ["Flour, water and a little salt", "面粉、水和一点盐"],
+          [
+            ["Flour, eggs and milk", "面粉、鸡蛋和牛奶"],
+            ["Rice, water and oil", "米、水和油"],
+          ],
+          ['"First, he mixes flour, water and a little salt in a big bowl."', "首先，他在大碗里把面粉、水和一点盐混在一起。"],
+        ],
+        [
+          ["What happens each time Mr. Ma pulls the noodles?", "马师傅每拉一次面会怎样？"],
+          ["The number of noodles doubles", "面条的根数翻一倍"],
+          [
+            ["The noodles become shorter", "面条变短了"],
+            ["The noodles break into pieces", "面条断成一截一截"],
+          ],
+          [
+            '"Each time, the number of noodles doubles. One becomes two, two become four."',
+            "每拉一次，面条的数量就翻一倍：一变二，二变四。",
+          ],
+        ],
+        [
+          ["What happened when the writer tried to make noodles?", "作者试着拉面时发生了什么？"],
+          ["The noodles broke at once", "面条一下子就断了"],
+          [
+            ["The writer made hundreds of noodles", "作者拉出了几百根面条"],
+            ["Mr. Ma got angry", "马师傅生气了"],
+          ],
+          ['"My noodles broke at once, and he laughed."', "我的面一下就断了，他笑了起来。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-a-rainbow-fruit-salad",
+      title: ["A Rainbow Fruit Salad", "彩虹水果沙拉"],
+      body: `A fruit salad is one of the easiest and healthiest things you can make. You do not need an oven or a pan. You only need a knife, a big bowl and some fresh fruit. Here is how to make a "rainbow" fruit salad, with fruit of many different colors.
+
+First, choose your fruit. Try to find one fruit of each color. For example, you could use strawberries for red, oranges for orange, bananas for yellow, green apples for green and purple grapes for purple.
+
+Wash all the fruit well. Ask an adult to help you with the knife. Cut the fruit into small pieces that are easy to eat, and take out any seeds. Then put everything in the bowl.
+
+Next, make a simple sauce. Mix the juice of one lemon with one spoon of honey. The lemon juice stops the apples and bananas from turning brown, and the honey makes everything a little sweeter. Pour the sauce over the fruit and mix it carefully.
+
+Put the bowl in the fridge for thirty minutes. Cold fruit salad tastes much better, especially on a hot day.
+
+You can eat it alone or with a little yogurt on top. It is a great snack after school.`,
+      questions: [
+        [
+          ['Why is it called a "rainbow" fruit salad?', "为什么叫“彩虹”水果沙拉？"],
+          ["It has fruit of many different colors", "它有许多不同颜色的水果"],
+          [
+            ["It is made after it rains", "它是下雨后做的"],
+            ["It has seven kinds of sauce", "它有七种酱汁"],
+          ],
+          [
+            "\"Here is how to make a 'rainbow' fruit salad, with fruit of many different colors.\"",
+            "下面教你做一份“彩虹”水果沙拉，里面有各种颜色的水果。",
+          ],
+        ],
+        [
+          ["What does the lemon juice do?", "柠檬汁有什么作用？"],
+          ["It stops the apples and bananas from turning brown", "它防止苹果和香蕉变成褐色"],
+          [
+            ["It makes the fruit much sweeter", "它让水果甜得多"],
+            ["It makes the fruit cold", "它让水果变凉"],
+          ],
+          ['"The lemon juice stops the apples and bananas from turning brown."', "柠檬汁能防止苹果和香蕉变成褐色。"],
+        ],
+        [
+          ["How long should you put the bowl in the fridge?", "碗要在冰箱里放多久？"],
+          ["Thirty minutes", "三十分钟"],
+          [
+            ["Three hours", "三个小时"],
+            ["One whole night", "一整夜"],
+          ],
+          ['"Put the bowl in the fridge for thirty minutes."', "把碗放进冰箱三十分钟。"],
+        ],
+      ],
+    }),
   ],
 };

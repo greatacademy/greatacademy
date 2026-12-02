@@ -449,5 +449,149 @@ Here is an easy habit. Keep a bottle of water on your desk at school, and drink 
         ],
       ],
     }),
+    passage({
+      id: "a2-health-a-broken-arm",
+      title: ["A Broken Arm", "胳膊骨折了"],
+      body: `Last month, Tom fell during a basketball game at school. He put out his hand when he fell, and he heard a strange sound. Then his arm began to hurt very badly.
+
+His dad drove him to the hospital. A doctor looked at his arm and sent him for an X-ray. The X-ray showed that one of the bones in his arm was broken. "Don't worry," the doctor said. "Young bones get better quickly."
+
+The doctor covered his arm in something hard and white, from his hand almost to his shoulder. It kept the bone still, so it could grow back together. He had to wear it for six weeks.
+
+The first few days were difficult. He could not put on his clothes alone, and he could not play any sports. Worst of all, it was his right arm, and he usually writes with his right hand. So he started to write with his left hand. At first his letters were big and ugly, but slowly they got better.
+
+His friends wrote their names and drew funny pictures on the white cover. "I felt like a famous person," Tom says.
+
+After six weeks, the doctor took the cover off. His arm looked thin and weak, but the bone was fine again.`,
+      names: ["Tom"],
+      questions: [
+        [
+          ["How did the doctor find out that the bone was broken?", "医生是怎么发现骨头断了的？"],
+          ["From an X-ray", "通过X光片"],
+          [
+            ["From Tom's teacher", "从汤姆的老师那里"],
+            ["By asking Tom to move his arm", "让汤姆活动胳膊"],
+          ],
+          ['"The X-ray showed that one of the bones in his arm was broken."', "X光片显示他胳膊里的一根骨头断了。"],
+        ],
+        [
+          ["Why was the hard white cover on his arm?", "他胳膊上为什么有硬硬的白色外壳？"],
+          ["To keep the bone still so it could grow back together", "让骨头保持不动，好重新长在一起"],
+          [
+            ["To keep his arm warm in winter", "让胳膊在冬天保暖"],
+            ["So his friends could write on it", "让朋友们可以在上面写字"],
+          ],
+          ['"It kept the bone still, so it could grow back together."', "它让骨头保持不动，好重新长在一起。"],
+        ],
+        [
+          ["What did Tom learn to do while his arm was broken?", "胳膊骨折期间，汤姆学会了做什么？"],
+          ["Write with his left hand", "用左手写字"],
+          [
+            ["Play basketball with one hand", "用一只手打篮球"],
+            ["Draw funny pictures", "画有趣的画"],
+          ],
+          [
+            '"So he started to write with his left hand. At first his letters were big and ugly, but slowly they got better."',
+            "于是他开始用左手写字，起初字又大又难看，但慢慢变好了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-taking-care-of-your-eyes",
+      title: ["Taking Care of Your Eyes", "保护你的眼睛"],
+      body: `Your eyes work hard all day. They help you read, play, cross the road and see the faces of your friends. So it is important to take care of them.
+
+Today, many children cannot see things far away clearly. They need glasses to see the blackboard. Doctors say there are two main reasons. First, children spend many hours looking at things that are very close, like books, phones and tablets. Second, they spend too little time outside.
+
+Here are some simple ways to protect your eyes.
+
+Go outside every day. Doctors say that about two hours outside each day can help the eyes of children stay healthy. You can play sports, take a walk or just look at things far away.
+
+Take breaks. When you read or use a screen, stop every twenty minutes. Look at something far away for twenty seconds.
+
+Do not hold your book or your phone too close to your face. Also, make sure there is good light. Do not read in the dark, or in bed with only the light of a phone.
+
+Finally, see an eye doctor once a year. If you have trouble seeing the board at school, tell your parents or your teacher.`,
+      questions: [
+        [
+          ["What are the two main reasons why many children cannot see far away?", "许多孩子看不清远处的两个主要原因是什么？"],
+          ["They look at close things for hours and spend too little time outside", "他们长时间看近处的东西，户外时间太少"],
+          [
+            ["They eat too much sugar and sleep too little", "他们吃糖太多，睡觉太少"],
+            ["They read too fast and in very bright light", "他们读得太快，光线又太亮"],
+          ],
+          [
+            '"First, children spend many hours looking at things that are very close ... Second, they spend too little time outside."',
+            "第一，孩子们长时间看很近的东西……第二，他们在户外的时间太少。",
+          ],
+        ],
+        [
+          ["What should you do every twenty minutes when you use a screen?", "用屏幕时每二十分钟应该做什么？"],
+          ["Look at something far away for twenty seconds", "看远处的东西二十秒"],
+          [
+            ["Close your eyes for twenty minutes", "闭眼二十分钟"],
+            ["Go outside for two hours", "去户外两个小时"],
+          ],
+          ['"Stop every twenty minutes. Look at something far away for twenty seconds."', "每二十分钟停一下，看远处的东西二十秒。"],
+        ],
+        [
+          ["How often should you see an eye doctor?", "应该多久看一次眼科医生？"],
+          ["Once a year", "一年一次"],
+          [
+            ["Once a month", "一个月一次"],
+            ["Only when your eyes hurt", "只在眼睛疼的时候"],
+          ],
+          ['"Finally, see an eye doctor once a year."', "最后，每年看一次眼科医生。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-too-much-sugar",
+      title: ["Too Much Sugar", "糖吃得太多"],
+      body: `Sugar tastes good. It is in cakes, candy, ice cream and juice. But it is also in many foods that do not taste very sweet, like bread, sauces and even some soups. Most people eat much more sugar than they need.
+
+Why is too much sugar a problem? First, it is bad for your teeth. Tiny living things in your mouth love sugar. When they eat it, they make something that slowly makes holes in your teeth.
+
+Second, sugar gives you a lot of energy very quickly, but the energy does not last. After a sweet snack, you may feel full of energy for a short time. Then you suddenly feel tired and hungry again.
+
+Third, eating too much sugar for many years can make people fat and ill.
+
+Doctors say that people should eat less than six small spoons of added sugar a day. That is not much. One bottle of a sweet drink can have more than eight spoons of sugar in it!
+
+Here are some easy ways to eat less sugar. Drink water or milk instead of sweet drinks. Eat fresh fruit when you want something sweet. Read the information on food packets. And keep cakes and candy for special days, like birthdays.`,
+      questions: [
+        [
+          ["How does sugar make holes in your teeth?", "糖是怎样让牙齿出现洞的？"],
+          ["Tiny living things in your mouth eat it and make something that hurts your teeth", "嘴里的微小生物吃糖后产生损坏牙齿的东西"],
+          [
+            ["Sugar is very hard and breaks your teeth", "糖很硬，会把牙齿弄坏"],
+            ["Sugar makes your teeth too cold", "糖让牙齿太凉"],
+          ],
+          [
+            '"Tiny living things in your mouth love sugar. When they eat it, they make something that slowly makes holes in your teeth."',
+            "嘴里的微小生物爱吃糖，它们吃糖后产生的东西会慢慢在牙上弄出洞来。",
+          ],
+        ],
+        [
+          ["How do you often feel some time after a sweet snack?", "吃甜食后过一会儿，人往往会有什么感觉？"],
+          ["Tired and hungry again", "又累又饿"],
+          [
+            ["Full of energy for the whole day", "一整天精力充沛"],
+            ["Very thirsty and cold", "很渴而且很冷"],
+          ],
+          ['"Then you suddenly feel tired and hungry again."', "然后你会突然又觉得累又觉得饿。"],
+        ],
+        [
+          ["What is one way to eat less sugar?", "少吃糖的一个办法是什么？"],
+          ["Eat fresh fruit when you want something sweet", "想吃甜的时就吃新鲜水果"],
+          [
+            ["Drink juice instead of water", "用果汁代替水"],
+            ["Eat cake only in the morning", "只在早上吃蛋糕"],
+          ],
+          ['"Eat fresh fruit when you want something sweet."', "想吃甜的东西时，就吃新鲜水果。"],
+        ],
+      ],
+    }),
   ],
 };

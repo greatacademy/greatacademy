@@ -437,5 +437,150 @@ The job is not easy. She is on her feet for most of the day, and she often has n
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-why-i-want-to-be-a-vet",
+      title: ["Why I Want to Be a Vet", "我为什么想当兽医"],
+      body: `When I grow up, I want to be a vet. A vet is a doctor for animals. I have wanted this job since I was seven.
+
+It started with our dog, Bean. One night, Bean ate some chocolate from the table. Chocolate is dangerous for dogs, and soon he was very ill. We took him to an animal hospital, and a young vet helped him. She was calm and kind, and she explained everything to me. The next morning, Bean was fine.
+
+Since then, I have learned a lot about the job. I asked our vet many questions when we went back for a check. She told me that in our country, vets study for five years at university. They learn about many different animals, from cats and dogs to cows and horses.
+
+She also told me that the job can be hard. Animals cannot tell you where it hurts. Some of them bite. And sometimes a vet cannot save an animal, and that is very sad.
+
+But I still want to do it. I am good at science, and I am not afraid of blood. Every weekend, I help at an animal center near my home. One day, I hope I can help a scared family, just like that vet helped us.`,
+      names: ["Bean"],
+      questions: [
+        [
+          ["Why did Bean become ill?", "豆豆为什么生病了？"],
+          ["He ate some chocolate", "他吃了巧克力"],
+          [
+            ["He was bitten by another dog", "他被另一只狗咬了"],
+            ["He ate too much dog food", "他吃了太多狗粮"],
+          ],
+          ['"Bean ate some chocolate from the table. Chocolate is dangerous for dogs."', "豆豆吃了桌上的巧克力，巧克力对狗很危险。"],
+        ],
+        [
+          ["According to the vet, why can the job be hard?", "据那位兽医说，这份工作为什么会很辛苦？"],
+          ["Animals cannot say where it hurts, and some bite", "动物说不出哪里疼，有的还会咬人"],
+          [
+            ["Vets must work in zoos at night", "兽医必须晚上在动物园工作"],
+            ["Vets do not earn any money", "兽医挣不到钱"],
+          ],
+          ['"Animals cannot tell you where it hurts. Some of them bite."', "动物没法告诉你哪里疼，有的还会咬人。"],
+        ],
+        [
+          ["What does the writer do every weekend?", "作者每个周末做什么？"],
+          ["Helps at an animal center", "在动物中心帮忙"],
+          [
+            ["Studies at a university", "在大学学习"],
+            ["Works at the zoo with the vet", "和兽医一起在动物园工作"],
+          ],
+          ['"Every weekend, I help at an animal center near my home."', "每个周末，我都在家附近的动物中心帮忙。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-year-of-a-rice-farmer",
+      title: ["A Year of a Rice Farmer", "稻农的一年"],
+      body: `Mr. Huang is a rice farmer in the south of China. His family has grown rice on the same land for more than a hundred years. Each season brings different work.
+
+In spring, he gets the fields ready. He fills them with water and turns the soil. Then he plants the young rice plants in long, straight rows. In the past, people did this by hand, and it was very hard work. Now Mr. Huang uses a machine, so the work is much faster.
+
+In summer, the rice grows tall and green. Mr. Huang checks the fields every morning. He looks for insects and makes sure there is enough water. It is very hot, so he starts work at five in the morning and rests in the middle of the day.
+
+In autumn, the rice turns yellow, and it is time to cut it. This is the busiest time of the year. A big machine cuts the rice and separates the seeds from the plants. Then Mr. Huang dries the rice in the sun.
+
+In winter, the fields are empty and quiet. Mr. Huang repairs his machines and plans for next year.
+
+"It is hard work," he says, "but when I see my rice on the tables of other families, I feel proud."`,
+      names: ["Huang"],
+      questions: [
+        [
+          ["How is planting rice different now from in the past?", "现在插秧和过去有什么不同？"],
+          ["Mr. Huang uses a machine instead of doing it by hand", "黄先生用机器，而不是用手插"],
+          [
+            ["Mr. Huang plants the rice in autumn now", "黄先生现在秋天插秧"],
+            ["Mr. Huang does not need water any more", "黄先生不再需要水了"],
+          ],
+          [
+            '"In the past, people did this by hand ... Now Mr. Huang uses a machine, so the work is much faster."',
+            "过去人们用手插秧……现在黄先生用机器，快多了。",
+          ],
+        ],
+        [
+          ["Why does Mr. Huang start work at five in the morning in summer?", "夏天黄先生为什么早上五点开始干活？"],
+          ["It is very hot later in the day", "白天晚些时候很热"],
+          [
+            ["The machines only work in the morning", "机器只在早上工作"],
+            ["The insects sleep in the morning", "虫子早上在睡觉"],
+          ],
+          [
+            '"It is very hot, so he starts work at five in the morning and rests in the middle of the day."',
+            "天很热，所以他早上五点开始干活，中午休息。",
+          ],
+        ],
+        [
+          ["What is the busiest time of the year?", "一年中最忙的时候是什么时候？"],
+          ["Autumn, when the rice is cut", "割稻子的秋天"],
+          [
+            ["Winter, when he repairs his machines", "修机器的冬天"],
+            ["Spring, when he gets the fields ready", "整田的春天"],
+          ],
+          [
+            '"In autumn, the rice turns yellow, and it is time to cut it. This is the busiest time of the year."',
+            "秋天稻子黄了，该收割了，这是一年中最忙的时候。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-school-librarian",
+      title: ["The School Librarian", "学校图书管理员"],
+      body: `Mrs. Clark has been the librarian at a primary school for fifteen years. "Many people think my job is just giving out books," she says with a smile. "But it is much more than that."
+
+Every morning, she checks the books that students have returned and puts them back on the shelves. There are more than eight thousand books in the library, and each one has its own place. "If a book is in the wrong place, it is lost," she says.
+
+Then classes come in. Mrs. Clark helps students find books that are right for them. "A child who hates reading usually just has not found the right book yet," she says. She asks them about their hobbies. If a boy likes football, she gives him a story about football. If a girl likes animals, she gives her a book about wolves or whales.
+
+She also teaches students how to use the library computers and how to find good information online. Once a week, she reads stories aloud to the youngest children.
+
+The library does not have much money, so Mrs. Clark has to choose new books carefully. Every year, she asks students what they want.
+
+Her favorite moment? "When a child comes back and says, 'Do you have another book like that one?'"`,
+      names: ["Clark"],
+      questions: [
+        [
+          ["Why must each book be in its own place?", "为什么每本书都必须放在固定的位置？"],
+          ["A book in the wrong place is as good as lost", "放错位置的书就等于丢了"],
+          [
+            ["The students like to see the shelves tidy", "学生们喜欢看整齐的书架"],
+            ["The library has too many books", "图书馆的书太多了"],
+          ],
+          ['"If a book is in the wrong place, it is lost," she says.', '她说："书放错了地方，就等于丢了。"'],
+        ],
+        [
+          ["What does Mrs. Clark believe about children who hate reading?", "克拉克太太怎样看待讨厌读书的孩子？"],
+          ["They have not found the right book yet", "他们只是还没找到合适的书"],
+          [
+            ["They should read more difficult books", "他们应该读更难的书"],
+            ["They are not good at school", "他们学习不好"],
+          ],
+          ['"A child who hates reading usually just has not found the right book yet."', "讨厌读书的孩子通常只是还没找到合适的书。"],
+        ],
+        [
+          ["How does Mrs. Clark choose a book for a child?", "克拉克太太怎样为孩子选书？"],
+          ["She asks about the hobbies of the child", "她询问孩子的爱好"],
+          [
+            ["She gives every child the same book", "她给每个孩子同一本书"],
+            ["She chooses the newest book", "她选最新的书"],
+          ],
+          [
+            '"She asks them about their hobbies. If a boy likes football, she gives him a story about football."',
+            "她问他们的爱好。如果男孩喜欢足球，她就给他一本关于足球的故事书。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

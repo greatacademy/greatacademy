@@ -464,5 +464,146 @@ At the end of every call, they all wave goodbye. It is not the same as a real hu
         ],
       ],
     }),
+    passage({
+      id: "a2-technology-the-printer-that-would-not-work",
+      title: ["The Printer That Would Not Work", "不肯工作的打印机"],
+      body: `It was nine o'clock on Sunday evening. Max had just finished his history project on the computer. It was due the next morning, and his teacher wanted it on paper. "Easy," he thought. He clicked "Print" and went to get a drink.
+
+When he came back, there was nothing in the printer. A small light was red. He opened it and saw that there was no paper inside. He found some paper in his desk and tried again.
+
+This time, a message appeared on his screen: "Cannot connect to printer." Max turned the printer off and on again. He did the same with the computer. Nothing changed. It was now almost ten o'clock, and he was starting to feel worried.
+
+He went to ask his dad. His dad thought for a moment. Then he said, "Oh no. Yesterday I changed the password for our home network. I forgot about the printer!" He typed the new password into the printer, and a minute later it started to work.
+
+Max watched the pages come out one by one. Then he put them in his schoolbag and went to bed.
+
+The next day, he told his teacher the story. She laughed. "Next time," she said, "print it on Saturday."`,
+      names: ["Max"],
+      glossed: ["printer"],
+      questions: [
+        [
+          ["What was the first problem with the printer?", "打印机的第一个问题是什么？"],
+          ["There was no paper in it", "里面没有纸"],
+          [
+            ["The red light was broken", "红灯坏了"],
+            ["It could not connect to the computer", "它连不上电脑"],
+          ],
+          ['"He opened it and saw that there was no paper inside."', "他打开一看，里面没有纸。"],
+        ],
+        [
+          ["Why could the printer not connect?", "打印机为什么连不上？"],
+          ["Dad had changed the password for the home network", "爸爸改了家里网络的密码"],
+          [
+            ["The computer was too old", "电脑太旧了"],
+            ["Max had typed the wrong password", "马克斯输错了密码"],
+          ],
+          [
+            '"Yesterday I changed the password for our home network. I forgot about the printer!"',
+            "昨天我改了家里网络的密码，把打印机给忘了！",
+          ],
+        ],
+        [
+          ["What did the teacher suggest?", "老师给了什么建议？"],
+          ["Print the work earlier next time", "下次早点打印"],
+          [
+            ["Send the work by email next time", "下次用电子邮件交作业"],
+            ["Buy a new printer", "买一台新打印机"],
+          ],
+          ['"Next time," she said, "print it on Saturday."', '她说："下次星期六就打印好。"'],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-technology-staying-safe-online",
+      title: ["Staying Safe Online", "上网安全"],
+      body: `The internet is a wonderful place. You can learn, play games, watch videos and talk to friends. But just like in the real world, there are some dangers online. Here are some simple rules to keep you safe.
+
+Keep your personal information private. Do not share your full name, your address, your school or your phone number with people you do not know. Be careful with photos too. A photo of you in your school uniform can show people where you go to school.
+
+Remember that people online may not be who they say they are. Someone who says he is a boy of ten may really be an adult. Never agree to meet a person you only know from the internet unless a parent comes with you.
+
+Use strong passwords, and do not tell them to anyone except your parents. A good password is long and has letters, numbers and symbols.
+
+Think before you post. When you put something online, it can stay there forever. Do not post anything that you would not want your teacher or your grandma to see.
+
+Finally, if anything online makes you feel scared or upset, stop and tell an adult you trust. You will not be in trouble for asking for help.`,
+      questions: [
+        [
+          ["Why should you be careful with a photo of you in your school uniform?", "为什么穿校服的照片要小心？"],
+          ["It can show people where you go to school", "它会让别人知道你在哪里上学"],
+          [
+            ["It may not look very nice", "它可能不好看"],
+            ["Teachers do not allow it", "老师不允许"],
+          ],
+          ['"A photo of you in your school uniform can show people where you go to school."', "穿校服的照片能让别人知道你在哪里上学。"],
+        ],
+        [
+          ["What does the text say about meeting people from the internet?", "关于和网友见面，文中怎么说？"],
+          ["Never meet them unless a parent comes with you", "除非父母陪同，否则绝不见面"],
+          [
+            ["Meet them only in the daytime", "只在白天见面"],
+            ["Meet them if they are the same age as you", "如果和你同龄就可以见面"],
+          ],
+          [
+            '"Never agree to meet a person you only know from the internet unless a parent comes with you."',
+            "除非有父母陪同，绝不要答应和只在网上认识的人见面。",
+          ],
+        ],
+        [
+          ["What makes a good password?", "怎样的密码才是好密码？"],
+          ["It is long and has letters, numbers and symbols", "长，并且含有字母、数字和符号"],
+          [
+            ["It is your name and your birthday", "你的名字加生日"],
+            ["It is short and easy to remember", "短而好记"],
+          ],
+          ['"A good password is long and has letters, numbers and symbols."', "好的密码很长，包含字母、数字和符号。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-technology-electric-cars",
+      title: ["Electric Cars", "电动汽车"],
+      body: `For more than a hundred years, most cars have used gas. They burn the gas to make the car move, and this makes smoke that is bad for the air. Today, more and more people are driving electric cars instead.
+
+An electric car has a very big battery. The battery gives power to a motor, and the motor turns the wheels. When the battery is empty, you charge it, just like a phone. You can charge it at home or at a charging station.
+
+Electric cars have many good points. They do not make smoke, so the air in cities can be cleaner. They are also very quiet. Some people say it feels strange to drive a car that makes almost no noise. And charging the battery often costs less than buying gas.
+
+But there are also some problems. Charging can take a long time, from half an hour to many hours. Most cars with a full battery can only go a few hundred kilometers, so long trips need careful planning. The batteries are expensive too. And the electric power has to come from somewhere. If power stations burn things that make smoke, electric cars are not as clean as they look.
+
+Today, China sells more electric cars than any other country in the world.`,
+      questions: [
+        [
+          ["What turns the wheels of an electric car?", "什么带动电动汽车的轮子转动？"],
+          ["A motor that gets power from a battery", "由电池供电的电动机"],
+          [
+            ["Gas that burns inside the car", "车里燃烧的汽油"],
+            ["The wind when the car moves", "车行驶时的风"],
+          ],
+          ['"The battery gives power to a motor, and the motor turns the wheels."', "电池给电动机供电，电动机带动轮子转。"],
+        ],
+        [
+          ["What is one good point of electric cars?", "电动汽车的一个优点是什么？"],
+          ["They do not make smoke", "它们不冒烟"],
+          [
+            ["They can charge in one minute", "它们一分钟就能充好电"],
+            ["Their batteries are cheap", "它们的电池很便宜"],
+          ],
+          ['"They do not make smoke, so the air in cities can be cleaner."', "它们不冒烟，所以城市的空气可以更干净。"],
+        ],
+        [
+          ["When are electric cars not as clean as they look?", "电动汽车什么时候没有看上去那么环保？"],
+          ["When power stations burn things that make smoke", "发电站燃烧会冒烟的东西时"],
+          [
+            ["When they drive very fast", "它们开得很快时"],
+            ["When they are charged at home", "在家充电时"],
+          ],
+          [
+            '"If power stations burn things that make smoke, electric cars are not as clean as they look."',
+            "如果发电站燃烧会冒烟的东西，电动汽车就没有看上去那么干净。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -449,5 +449,144 @@ Now Anna is eleven, and she swims twice a week. "The hardest part was not the sw
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-our-school-sports-day",
+      title: ["Our School Sports Day", "我们学校的运动会"],
+      body: `Every October, our school has a sports day. Every class sits together on the grass around the field, with a flag and lots of snacks.
+
+There are many different races. The fastest students run the 100 meters, and the strongest ones run the 1,500 meters. There is also the long jump and the high jump. Students who do not want to run can still help. Some carry water to the children who run, and some write short news reports for the school radio.
+
+This year, my class had a problem. Our fastest boy, Liu Yang, hurt his foot two days before sports day. Nobody else wanted to run the 800 meters in his place. In the end, our class teacher asked me. I am not fast, but I said yes.
+
+I was last for most of the race. But my whole class stood up and shouted my name. In the last hundred meters, I passed two boys. I finished sixth out of eight. I was so tired that I lay down on the grass.
+
+Our class did not win the most points that day. But we won the rope game, where two classes pull a long rope against each other. Everyone pulled together, and Liu Yang shouted louder than anyone.`,
+      names: ["Liu", "Yang"],
+      questions: [
+        [
+          ["How can students help if they do not want to run?", "不想跑步的学生可以怎样帮忙？"],
+          ["They can carry water or write news reports", "他们可以送水或写新闻稿"],
+          [
+            ["They can sell snacks to other classes", "他们可以卖零食给别的班"],
+            ["They can choose the winners", "他们可以评选获胜者"],
+          ],
+          [
+            '"Some carry water to the children who run, and some write short news reports for the school radio."',
+            "有的给运动员送水，有的给学校广播站写简短的新闻稿。",
+          ],
+        ],
+        [
+          ["Why did the writer run the 800 meters?", "作者为什么去跑八百米？"],
+          ["Liu Yang hurt his foot and nobody else wanted to run", "刘洋脚受伤了，又没人愿意跑"],
+          [
+            ["The writer was the fastest runner in the class", "作者是班上跑得最快的"],
+            ["The writer wanted to win a prize", "作者想赢奖品"],
+          ],
+          [
+            '"Our fastest boy, Liu Yang, hurt his foot ... Nobody else wanted to run the 800 meters in his place."',
+            "我们最好的运动员刘洋脚受伤了……没有别人愿意替他跑八百米。",
+          ],
+        ],
+        [
+          ["What did the class win?", "这个班赢了什么？"],
+          ["The rope game", "拔河比赛"],
+          [
+            ["The most points of the day", "当天的总分第一"],
+            ["The 800-meter race", "八百米赛跑"],
+          ],
+          ['"Our class did not win the most points that day. But we won the rope game."', "那天我们班总分不是最多，但我们赢了拔河。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-jogging-with-mom",
+      title: ["Jogging with Mom", "和妈妈一起慢跑"],
+      body: `Last spring, my mom went to the doctor for a check. The doctor told her she needed more exercise. That evening, she bought a pair of running shoes. "I am going to start jogging," she said. "Do you want to come with me?"
+
+I said yes, but I did not know how hard it would be. On our first evening, we tried to jog around the park. It is only one kilometer, but we had to stop and walk three times. My legs hurt, and my face was red. Mom laughed. "We are not very fit, are we?"
+
+We made a plan. Three evenings a week, we jogged a little and walked a little. Every week, we jogged a bit more and walked a bit less. We also talked a lot while we ran. I told her about my friends and school, and she told me stories about when she was a girl.
+
+After two months, we could run five kilometers without stopping. So we joined a race in our city. There were thousands of people, and some of them wore funny costumes. We did not run fast, but we finished together, holding hands.
+
+Now jogging is our special time. Mom feels healthier, and we talk more than ever.`,
+      questions: [
+        [
+          ["Why did Mom start jogging?", "妈妈为什么开始慢跑？"],
+          ["The doctor said she needed more exercise", "医生说她需要多运动"],
+          [
+            ["She wanted to win a race", "她想在比赛中获胜"],
+            ["Her friends asked her to join a club", "朋友们邀请她加入俱乐部"],
+          ],
+          ['"The doctor told her she needed more exercise."', "医生告诉她需要多运动。"],
+        ],
+        [
+          ["What happened on their first evening?", "第一天晚上发生了什么？"],
+          ["They had to stop and walk three times in one kilometer", "一公里里他们停下来走了三次"],
+          [
+            ["They ran five kilometers without stopping", "他们不停地跑了五公里"],
+            ["They got lost in the park", "他们在公园里迷了路"],
+          ],
+          ['"It is only one kilometer, but we had to stop and walk three times."', "只有一公里，可我们不得不停下来走了三次。"],
+        ],
+        [
+          ["How did they get better?", "他们是怎样进步的？"],
+          ["Each week they jogged a bit more and walked a bit less", "每周多跑一点，少走一点"],
+          [
+            ["They jogged every morning for two hours", "他们每天早上跑两个小时"],
+            ["A coach taught them how to run", "一位教练教他们跑步"],
+          ],
+          ['"Every week, we jogged a bit more and walked a bit less."', "每周我们都多跑一点，少走一点。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-first-olympic-games",
+      title: ["The First Olympic Games", "最早的奥运会"],
+      body: `The Olympic Games are the biggest sports event in the world. But they started a very long time ago, in a small place in Greece called Olympia.
+
+The first Olympic Games that we know about happened almost three thousand years ago. At first, there was only one event: a short race of about two hundred meters. Later, there were more sports, like longer races, jumping, throwing and fighting.
+
+Only men could take part. The winners did not get gold medals. Instead, they got a ring of leaves to wear on their heads. But they became famous, and their home cities often gave them money and gifts.
+
+The games happened every four years for more than a thousand years. Then they stopped.
+
+Many centuries later, a man from France wanted to bring the games back. His name was Pierre de Coubertin. In 1896, the first modern Olympic Games took place in Athens, in Greece. Only about two hundred and forty athletes from fourteen countries took part.
+
+Today, more than ten thousand athletes come from over two hundred countries. Women compete too. But the idea is still the same. People from different places meet in peace and do their best.`,
+      names: ["Greece", "Olympia", "Pierre", "de", "Coubertin", "Athens"],
+      questions: [
+        [
+          ["What was the only event at the first Olympic Games?", "最早的奥运会只有什么项目？"],
+          ["A short race", "一场短跑"],
+          [
+            ["A fight", "一场格斗"],
+            ["A long jump", "跳远"],
+          ],
+          ['"At first, there was only one event: a short race of about two hundred meters."', "起初只有一个项目：约两百米的短跑。"],
+        ],
+        [
+          ["What did the winners get in the old games?", "古代奥运会的获胜者得到什么？"],
+          ["A ring of leaves to wear on their heads", "戴在头上的叶子环"],
+          [
+            ["A gold medal", "一枚金牌"],
+            ["A house in Olympia", "奥林匹亚的一所房子"],
+          ],
+          [
+            '"The winners did not get gold medals. Instead, they got a ring of leaves to wear on their heads."',
+            "获胜者得到的不是金牌，而是戴在头上的叶子环。",
+          ],
+        ],
+        [
+          ["Where were the first modern Olympic Games?", "第一届现代奥运会在哪里举行？"],
+          ["In Athens, in Greece", "在希腊雅典"],
+          [
+            ["In Olympia, in France", "在法国奥林匹亚"],
+            ["In Paris, in France", "在法国巴黎"],
+          ],
+          ['"In 1896, the first modern Olympic Games took place in Athens, in Greece."', "1896年，第一届现代奥运会在希腊雅典举行。"],
+        ],
+      ],
+    }),
   ],
 };
