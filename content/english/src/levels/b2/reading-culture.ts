@@ -790,5 +790,87 @@ The land routes declined after the fifteenth century, as sea travel became faste
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-one-story-many-versions",
+      title: ["One story, many versions", "一个故事，许多版本"],
+      body: `A poor girl is treated badly by her stepmother. With the help of magic, she attends a grand event, where she meets a prince. She leaves in a hurry and loses a shoe, and the prince searches the land for the woman who can wear it. Most people in the West know this as the story of Cinderella. But the same basic tale has been told in hundreds of versions around the world, and one of the oldest written versions comes from China.
+
+In the ninth century, a Tang dynasty writer called Duan Chengshi recorded the story of Ye Xian, a girl from the south of China. After her father dies, she is treated badly by her stepmother, and her only friend is a magic fish, which her stepmother kills and eats. Ye Xian finds the bones of the fish, which grant her wishes. She goes to a festival wearing fine clothes and shoes of gold, loses one of the shoes, and is eventually found by a king who searches for its owner. The tale was written down centuries before the famous European versions by Charles Perrault in 1697 and the Brothers Grimm in 1812.
+
+Scholars have collected and classified thousands of folk tales from around the world. They have found that many basic plots appear again and again in different cultures: the clever youngest child, the hero who must complete three impossible tasks. Some researchers have used methods borrowed from biology, which show how species are connected, to study how tales spread. One study in 2016 suggested that some stories, such as a tale about a smith who makes a deal with a dark power, may be several thousand years old.
+
+Why do certain stories travel so well? One explanation is that they deal with universal human experiences: unfair treatment within families, the hope of rescue, the fear of what we do not know, the reward for being kind. Another is that they are easy to remember. Repetition, clear patterns such as events that happen three times, and vivid images help stories survive when they are passed on by voice from one generation to the next.
+
+Yet each culture also shapes the story to fit its own values. In some versions of Cinderella, the heroine is patient and passive; in others, she is clever and acts for herself. The punishments given to the stepsisters range from being forgiven to cruel violence.
+
+Studying these tales tells us something about both what humans share and how they differ. The fish bones of Ye Xian and the fairy godmother of Perrault are different answers to the same old question: who will help us when we are treated badly?`,
+      names: [
+        "West",
+        "Cinderella",
+        "China",
+        "Tang",
+        "Duan",
+        "Chengshi",
+        "Ye",
+        "Xian",
+        "European",
+        "Charles",
+        "Perrault",
+        "Brothers",
+        "Grimm",
+      ],
+      glossed: [
+        "stepmother",
+        "stepsisters",
+        "dynasty",
+        "scholars",
+        "classified",
+        "folk",
+        "plots",
+        "species",
+        "smith",
+        "universal",
+        "repetition",
+        "heroine",
+        "passive",
+        "godmother",
+        "fairy",
+      ],
+      questions: [
+        [
+          ["Who wrote down the story of Ye Xian?", "谁记录了叶限的故事？"],
+          ["A Tang dynasty writer in the ninth century", "九世纪唐朝的一位作家"],
+          [
+            ["Charles Perrault in 1697", "1697 年的夏尔·佩罗"],
+            ["The Brothers Grimm in 1812", "1812 年的格林兄弟"],
+          ],
+          [
+            '"In the ninth century, a Tang dynasty writer called Duan Chengshi recorded the story of Ye Xian."',
+            "九世纪，唐代作家段成式记录了叶限的故事。",
+          ],
+        ],
+        [
+          ["Why do some stories travel well between cultures?", "为什么有些故事能在不同文化间流传？"],
+          ["They deal with universal experiences and are easy to remember", "它们讲的是人类共同的经历，而且好记"],
+          [
+            ["They are always very short", "它们总是很短"],
+            ["They are written by famous writers", "它们是名作家写的"],
+          ],
+          [
+            '"They deal with universal human experiences ... Another is that they are easy to remember."',
+            "它们讲述人类共同的经历，另一个原因是容易记住。",
+          ],
+        ],
+        [
+          ["How do different versions of Cinderella differ?", "不同版本的灰姑娘有什么差别？"],
+          ["Each culture shapes the story to fit its own values", "每种文化都按自己的价值观塑造故事"],
+          [
+            ["They all end in the same way", "它们的结局都一样"],
+            ["Only the names are different", "只有名字不同"],
+          ],
+          ['"Each culture also shapes the story to fit its own values."', "每种文化也会按照自己的价值观塑造这个故事。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -649,5 +649,76 @@ The practical advice is simple. Spread study over several days rather than cramm
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-faces-in-everything",
+      title: ["Faces in everything", "处处都是脸"],
+      body: `Look at the front of a car, and you may see a face: two headlights for eyes and a grille for a mouth, sometimes smiling, sometimes angry. People see faces in clouds, in the moon, in electric sockets, in the milk on their coffee and in burned toast. This experience is so common that it has a name: face pareidolia.
+
+Why does it happen? The human brain is extremely good at detecting faces. Faces carry vital information about who someone is, how they feel and where they are looking. Within days of birth, babies prefer to look at simple patterns like faces rather than other shapes. In adults, a region of the brain sometimes called the fusiform face area responds strongly when we see faces. Brain scans show that this region also becomes active, very quickly, when people look at objects in which they see faces.
+
+From an evolutionary point of view, it may make sense to be oversensitive. For our ancestors, failing to notice a face, perhaps a predator or an enemy hiding in the bushes, could be fatal, while seeing a face that was not there cost very little. A system that produces some false alarms is safer than one that misses real dangers. As a result, the brain seems to be set to find faces wherever there is even a hint of the basic pattern: two dark spots above a line.
+
+In fact, we do not just see faces in objects; we read emotions in them too. Research has shown that people agree to a great degree about whether a face seen in an object looks happy, sad or surprised. A study in 2022 found that most people also tend to see these faces as male rather than female, which the researchers could not explain completely.
+
+Pareidolia is not limited to faces. People hear words in random noise and in songs played backwards, and see animals and figures in clouds and rocks. Artists have used this tendency for centuries; Leonardo da Vinci advised painters to look at stains on walls to find ideas for landscapes and battles.
+
+Designers use it as well. Many cars are designed with "friendly" or "aggressive" faces, and toys and robots are often given simple faces to make people feel more comfortable with them. Even the simple smiling symbol in a text message works because our brains are ready to see a face in just a few marks. Seeing faces in everything is not a sign that something is wrong. It is a sign of how social our brains are.`,
+      names: ["Leonardo", "da", "Vinci"],
+      glossed: [
+        "headlights",
+        "grille",
+        "sockets",
+        "toast",
+        "pareidolia",
+        "fusiform",
+        "scans",
+        "evolutionary",
+        "oversensitive",
+        "ancestors",
+        "predator",
+        "fatal",
+        "hint",
+        "stains",
+        "aggressive",
+      ],
+      questions: [
+        [
+          ["Why do babies matter in this text?", "本文为什么提到婴儿？"],
+          ["They prefer patterns like faces soon after birth", "他们出生后不久就偏爱类似人脸的图案"],
+          [
+            ["They cannot see faces at all", "他们根本看不见脸"],
+            ["They see faces only in clouds", "他们只在云里看到脸"],
+          ],
+          [
+            '"Within days of birth, babies prefer to look at simple patterns like faces rather than other shapes."',
+            "出生几天内，婴儿就更喜欢看简单的类似人脸的图案，而不是其他形状。",
+          ],
+        ],
+        [
+          ["Why might it have been useful for our ancestors to see too many faces?", "为什么对祖先来说，多看出脸可能有用？"],
+          ["Missing a real face could be fatal, while a false alarm cost little", "漏看真的脸可能致命，误报代价很小"],
+          [
+            ["Faces helped them find food", "人脸帮他们找到食物"],
+            ["They wanted to make friends with animals", "他们想和动物交朋友"],
+          ],
+          [
+            '"Failing to notice a face ... could be fatal, while seeing a face that was not there cost very little."',
+            "没注意到一张脸可能致命，而看到不存在的脸代价很小。",
+          ],
+        ],
+        [
+          ["What did Leonardo da Vinci advise painters to do?", "达·芬奇建议画家做什么？"],
+          ["Look at stains on walls to find ideas", "看墙上的污渍寻找灵感"],
+          [
+            ["Paint only real faces", "只画真实的人脸"],
+            ["Never look at clouds", "永远不要看云"],
+          ],
+          [
+            '"Leonardo da Vinci advised painters to look at stains on walls to find ideas for landscapes and battles."',
+            "达·芬奇建议画家看墙上的污渍，为风景画和战争画寻找灵感。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

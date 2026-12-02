@@ -693,5 +693,54 @@ The story of left-behind children is, in many ways, the story of modern developm
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-art-of-the-queue",
+      title: ["The art of the queue", "排队的学问"],
+      body: `Few things reveal the habits of a society as clearly as the way people wait in line. In Britain, queuing is often described as a national pastime, and pushing in front of others is considered one of the worst forms of bad manners. In other places, a crowd at a ticket window may look more like a gentle struggle, with the strongest or quickest reaching the front first. Yet almost every society has rules about waiting, even when they are not written down.
+
+Researchers who study queues point out that a line is a small social system. It works because people accept a simple principle: those who arrive first should be served first. In one famous experiment in New York, researchers asked people waiting in lines to let them in. Even when the person asking had a reason, many in the line complained, and those just behind the place where the person tried to enter complained most of all. People seem to care about fairness, not just about their own time.
+
+Waiting also has a strong psychological side. Studies show that people judge a wait not only by how long it takes but by how it feels. Time spent doing nothing seems longer than time spent occupied, which is why some airports made passengers walk further to collect their bags: complaints fell even though the total time stayed the same. Uncertain waits feel longer than waits whose length is known, so many systems now display the expected waiting time. Unfair waits, in which someone who arrived later is served earlier, feel longest of all.
+
+Businesses and governments have developed many ways to manage lines. A single line that feeds several counters, common in banks and post offices, is considered fairer than separate lines in front of each one, because no one ends up in a slow line by bad luck. Theme parks sell tickets that let visitors skip the line for an extra price, which raises questions about whether time should be something you can buy.
+
+Technology is changing waiting once again. Apps let people order food or book a place at a doctor and arrive only when it is their turn. Online systems for popular concerts place fans in virtual queues of hundreds of thousands. In China, a long line outside a new restaurant is sometimes seen as proof that the food is good, and some businesses have even been accused of paying people to stand in line.
+
+Whatever form it takes, the queue reflects a basic social agreement: that strangers can share limited resources in peace, as long as everyone believes the rules are fair.`,
+      names: ["Britain", "New", "York", "China"],
+      glossed: ["queue", "queues", "queuing", "pastime", "counters", "virtual"],
+      questions: [
+        [
+          ["What principle makes a queue work?", "排队靠什么原则运转？"],
+          ["Those who arrive first should be served first", "先到的人先接受服务"],
+          [
+            ["The strongest people go first", "最强壮的人先走"],
+            ["Older people are always served first", "老年人总是优先"],
+          ],
+          ['"People accept a simple principle: those who arrive first should be served first."', "人们接受一个简单的原则：先到先得。"],
+        ],
+        [
+          ["Why did some airports make passengers walk further?", "为什么一些机场让乘客多走路？"],
+          ["Time spent doing something feels shorter than time spent doing nothing", "有事可做的时间感觉比无所事事的时间短"],
+          [
+            ["To make the airport busier", "为了让机场更热闹"],
+            ["To sell more food to passengers", "为了向乘客多卖食物"],
+          ],
+          [
+            '"Time spent doing nothing seems longer than time spent occupied ... complaints fell even though the total time stayed the same."',
+            "无所事事的时间显得比有事做的时间长，尽管总时间不变，投诉却减少了。",
+          ],
+        ],
+        [
+          ["Why is one line feeding several counters considered fairer?", "为什么一条队通向多个窗口被认为更公平？"],
+          ["No one ends up in a slow line by bad luck", "没人会因运气不好排进慢队"],
+          [
+            ["It is always shorter", "它总是更短"],
+            ["People can buy a place at the front", "人们可以买前面的位置"],
+          ],
+          ['"No one ends up in a slow line by bad luck."', "没人会因为运气不好而排进慢的队伍。"],
+        ],
+      ],
+    }),
   ],
 };

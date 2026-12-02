@@ -687,5 +687,85 @@ New tools such as artificial intelligence can produce convincing false images an
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-radio-that-would-not-die",
+      title: ["The radio that would not die", "不会消亡的广播"],
+      body: `Few technologies have been declared dead as many times as radio. When television arrived around 1950, many people expected radio to disappear. The same predictions were made when cassette players, the internet and music streaming services appeared. Yet radio is still with us. In many countries, the majority of adults listen to it every week, and in large parts of Africa and Asia, it remains the most important source of news and information.
+
+Radio began as a technology of communication between ships and the shore. The first regular broadcasts for the public started around 1920, and within a decade radio had transformed daily life. For the first time, millions of people could hear the same voice at the same moment. Leaders used it to speak to their nations, as Franklin Roosevelt did with his "fireside chats" during the Great Depression and Winston Churchill did during the Second World War. Radio also brought music, comedy and sport into the home, and created the first media stars.
+
+When television took over the evening, radio adapted. It became a companion for activities that leave the eyes free: driving, cooking, working and getting ready in the morning. Stations began to focus on particular kinds of music or on talk, and local stations served their communities with traffic reports, weather and local news. This ability to keep people company is still one of its greatest advantages. Surveys suggest that many people who listen value the feeling of a human voice speaking to them in real time.
+
+Radio has other advantages. A battery radio is cheap, needs no internet connection and works when the electricity fails. During natural disasters, such as earthquakes and floods, it is often the only way to give information to people who have lost power and phone signals. In places where many people cannot read, or where the internet is limited or expensive, radio reaches audiences that other media cannot. Aid organisations use it to share advice on health and growing food, and during the Ebola outbreak in West Africa and the COVID-19 pandemic, schools used radio to continue lessons when classrooms were closed.
+
+The internet has changed radio but not killed it. Many people now listen through phones and smart speakers rather than traditional sets, and stations can be heard anywhere in the world. Podcasts, which grew out of radio, have made telling stories in sound popular with a new generation. Advertising income has been under pressure, and young people listen less than their parents did.
+
+Still, radio has survived because it has always been ready to change. Its basic appeal, a voice that speaks to you and keeps you company, seems unlikely to disappear.`,
+      names: [
+        "Africa",
+        "Asia",
+        "Franklin",
+        "Roosevelt",
+        "Great",
+        "Depression",
+        "Winston",
+        "Churchill",
+        "Second",
+        "World",
+        "War",
+        "Ebola",
+        "West",
+        "COVID-19",
+      ],
+      glossed: [
+        "cassette",
+        "streaming",
+        "broadcasts",
+        "fireside",
+        "chats",
+        "companion",
+        "audiences",
+        "outbreak",
+        "covid",
+        "pandemic",
+        "podcasts",
+        "audio",
+      ],
+      questions: [
+        [
+          ["How did radio adapt when television arrived?", "电视出现后，广播是怎样适应的？"],
+          ["It became a companion for activities that leave the eyes free", "它成为让眼睛空闲的活动的伴侣"],
+          [
+            ["It started showing pictures", "它开始播放图像"],
+            ["It stopped playing music", "它不再播放音乐"],
+          ],
+          [
+            '"It became a companion for activities that leave the eyes free: driving, cooking, working."',
+            "它成了开车、做饭、工作等不用眼睛的活动的伴侣。",
+          ],
+        ],
+        [
+          ["Why is radio important during natural disasters?", "自然灾害中广播为什么重要？"],
+          ["It works when the power and phone signals are lost", "停电断网时它仍能工作"],
+          [
+            ["It can stop floods", "它能阻止洪水"],
+            ["It is the only way to call for help", "它是唯一的求救方式"],
+          ],
+          [
+            '"It is often the only way to give information to people who have lost power and phone signals."',
+            "它常常是给断电断信号的人传递信息的唯一方式。",
+          ],
+        ],
+        [
+          ["Why has radio survived, according to the writer?", "作者认为广播为什么能延续下来？"],
+          ["It has always been ready to change", "它一直愿意改变"],
+          [
+            ["It is the newest technology", "它是最新的技术"],
+            ["Young people listen more than their parents", "年轻人比父母听得多"],
+          ],
+          ['"Radio has survived because it has always been ready to change."', "广播之所以延续下来，是因为它一直愿意改变。"],
+        ],
+      ],
+    }),
   ],
 };

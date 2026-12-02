@@ -756,5 +756,91 @@ Some diseases remain difficult: flu viruses change so fast that a new vaccine is
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-why-allergies-are-rising",
+      title: ["Why allergies are rising", "过敏为什么越来越多"],
+      body: `In many countries, allergies have become far more common over the past fifty years. Hay fever, asthma, eczema and food allergies, once relatively rare, now affect a large share of children in wealthy countries. In the United Kingdom, for example, hospital admissions for severe allergic reactions have risen several times since about 1990. Doctors and scientists are still trying to understand why.
+
+An allergy is a mistake by the immune system. Its normal job is to defend the body against harmful things such as bacteria and viruses. In people with allergies, it reacts strongly to substances that are harmless, such as pollen, dust, cat hair or peanuts. The body produces antibodies against the substance, and the next time it appears, cells release chemicals such as histamine, causing sneezing, itching, swelling or, in the most serious cases, a dangerous reaction affecting the whole body called anaphylaxis.
+
+One of the most influential explanations is the "hygiene hypothesis", proposed in 1989 by a British doctor, David Strachan. He noticed that children with many older brothers and sisters were less likely to have hay fever. He suggested that early infections, passed between children in large families, might train the immune system and protect against allergies. Modern families are smaller, homes are cleaner and children spend more time inside, so their immune systems may not receive this training.
+
+Later research has refined the idea. Scientists now think that what matters is not infections themselves but contact with a wide variety of "old friends": the harmless bacteria in soil, animals, food and other people. Children who grow up on traditional farms, surrounded by animals, have very low rates of asthma and allergies. Studies comparing similar communities in Finland and Russia, where living conditions differ, have found far more allergies on the Finnish side.
+
+Food allergies have produced an unexpected discovery. For years, parents of babies at risk were advised to avoid giving them peanuts. But a major study published in 2015 found the opposite: babies who were given peanut products regularly from an early age were around eighty percent less likely to develop a peanut allergy. The body, it seems, learns to accept foods that it meets early through the gut, but may react against foods that it first meets through damaged skin.
+
+There is still no single explanation, and other factors, including air pollution and vitamin D, are being studied. Treatments are improving, including therapies that slowly train the immune system to accept an allergen. But the rise of allergies is a reminder that the modern way of life, for all its benefits, may have changed our bodies in unexpected ways.`,
+      names: ["United", "Kingdom", "British", "David", "Strachan", "Finland", "Russia", "Finnish"],
+      glossed: [
+        "d",
+        "allergies",
+        "allergy",
+        "allergic",
+        "allergen",
+        "asthma",
+        "eczema",
+        "hay",
+        "fever",
+        "admissions",
+        "immune",
+        "bacteria",
+        "viruses",
+        "pollen",
+        "peanuts",
+        "peanut",
+        "antibodies",
+        "histamine",
+        "sneezing",
+        "itching",
+        "swelling",
+        "anaphylaxis",
+        "hygiene",
+        "hypothesis",
+        "infections",
+        "refined",
+        "gut",
+        "antibiotics",
+        "vitamin",
+        "therapies",
+      ],
+      questions: [
+        [
+          ["What is an allergy?", "什么是过敏？"],
+          ["The immune system reacting strongly to something harmless", "免疫系统对无害的东西反应强烈"],
+          [
+            ["An infection caused by bacteria", "细菌引起的感染"],
+            ["A disease caused by eating too much", "吃太多引起的疾病"],
+          ],
+          [
+            '"In people with allergies, it reacts strongly to substances that are harmless."',
+            "对过敏的人来说，免疫系统会对无害的物质产生强烈反应。",
+          ],
+        ],
+        [
+          ["What did David Strachan notice?", "戴维·斯特罗恩注意到了什么？"],
+          ["Children with many older brothers and sisters had less hay fever", "有许多哥哥姐姐的孩子较少得花粉热"],
+          [
+            ["Children in cities had fewer allergies", "城市里的孩子过敏较少"],
+            ["Only children never had allergies", "独生子女从不过敏"],
+          ],
+          [
+            '"He noticed that children with many older brothers and sisters were less likely to have hay fever."',
+            "他注意到，有很多哥哥姐姐的孩子较少得花粉热。",
+          ],
+        ],
+        [
+          ["What did the 2015 study find about peanuts?", "2015 年的研究对花生有什么发现？"],
+          ["Babies given peanut products early were much less likely to develop an allergy", "早吃花生制品的婴儿得过敏的可能性小得多"],
+          [
+            ["Babies should never eat peanuts", "婴儿绝不应该吃花生"],
+            ["Peanuts cause asthma in all children", "花生会让所有孩子得哮喘"],
+          ],
+          [
+            '"Babies who were given peanut products regularly from an early age were around eighty percent less likely to develop a peanut allergy."',
+            "从小经常吃花生制品的婴儿，得花生过敏的可能性低约百分之八十。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

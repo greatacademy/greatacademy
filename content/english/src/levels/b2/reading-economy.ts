@@ -725,5 +725,68 @@ In recent years, tipping has spread to new places. Payment screens in cafés and
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-price-of-a-free-app",
+      title: ["The price of a free app", "免费应用的代价"],
+      body: `Most of the apps on a typical phone cost nothing to download. Search engines, social media, maps and email services are used by billions of people without charge. Yet the companies that provide them are among the most valuable in the world. If we are not paying, how do they make so much money? A popular saying offers one answer: if you are not paying for the product, you are the product.
+
+The main business of many free services is advertising. But it is advertising of a special kind. Every search, click, like and minute spent watching a video tells the company something about the person using it: their interests, habits, location, friends and even their mood. This information allows advertisers to show messages to exactly the people most likely to respond. Because such targeted advertising works better, advertisers will pay more for it.
+
+This model has created what some experts call the "attention economy". Since income depends on how much time people spend on a service, companies have strong reasons to design products that are hard to put down. Features such as scrolling that never ends, automatic videos and notifications are carefully designed to bring people back. Critics argue that this design takes advantage of weak points in human psychology, particularly among young people, and that the true cost of free apps is paid in time, attention and privacy.
+
+There are also concerns about the collection of personal data itself. Information gathered for advertising can reveal health conditions, political views or private relationships. It can be sold to other companies, stolen in data breaches or used in ways that people never imagined when they clicked "agree". Few people read the long terms and conditions that explain how their data will be used; one study estimated that reading all the privacy policies a typical person agrees to in a year would take more than two hundred hours.
+
+Governments have started to respond. The European Union introduced strict rules on data in 2018, giving people the right to see the information held about them and to ask for it to be deleted. China passed a law on personal information in 2021. Some apps now ask people before tracking them across other apps, and many people have said no.
+
+Other models exist. Some services charge a monthly fee and promise not to show advertising or sell data. But many people do not seem ready to pay for services they are used to getting free. The question of how to pay for the digital world, and who benefits from the information we give away, remains one of the central economic questions of our time.`,
+      names: ["European", "Union", "China"],
+      glossed: [
+        "download",
+        "advertisers",
+        "marathons",
+        "targeted",
+        "scrolling",
+        "notifications",
+        "privacy",
+        "breaches",
+        "non-profit",
+        "digital",
+      ],
+      questions: [
+        [
+          ['What does the saying "you are the product" mean?', '"你就是产品"这句话是什么意思？'],
+          ["Information about users is what the company sells", "公司卖的是用户的信息"],
+          [
+            ["Users are paid to use the app", "用户使用应用能得到报酬"],
+            ["The app is made by its users", "应用是由用户制作的"],
+          ],
+          ['"If you are not paying for the product, you are the product."', "如果你不为产品付钱，你就是产品。"],
+        ],
+        [
+          ["Why do companies design apps that are hard to put down?", "公司为什么把应用设计得让人放不下？"],
+          ["Their income depends on how much time people spend on them", "它们的收入取决于人们花了多少时间"],
+          [
+            ["The government asks them to", "政府要求它们这样做"],
+            ["People pay for each minute", "人们按分钟付费"],
+          ],
+          [
+            '"Since income depends on how much time people spend on a service, companies have strong reasons to design products that are hard to put down."',
+            "由于收入取决于人们在服务上花的时间，公司有充分理由把产品设计得让人放不下。",
+          ],
+        ],
+        [
+          ["What rights did the European rules of 2018 give people?", "欧盟 2018 年的规定给了人们什么权利？"],
+          ["To see the data held about them and ask for it to be deleted", "查看自己的数据并要求删除"],
+          [
+            ["To be paid for their data", "为自己的数据获得报酬"],
+            ["To use every app without advertising", "使用所有应用时都没有广告"],
+          ],
+          [
+            '"Giving people the right to see the information held about them and to ask for it to be deleted."',
+            "赋予人们查看自身信息并要求删除的权利。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

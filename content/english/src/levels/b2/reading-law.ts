@@ -740,5 +740,82 @@ Most legal systems have tried to find a middle way. Many have special youth cour
         ],
       ],
     }),
+    passage({
+      id: "b2-law-left-or-right",
+      title: ["Left or right?", "靠左还是靠右？"],
+      body: `In about a third of the world, including Britain, Japan, India, Australia and Hong Kong, cars drive on the left. In the rest, including mainland China, the United States and most of Europe, they drive on the right. For a visitor, the difference can be hard to get used to and even dangerous. But how did the world come to be divided in this way, and why has it not simply chosen one side?
+
+Experts on history believe that for much of the past, people on horseback or on foot tended to keep to the left. Most people are right-handed, and keeping left meant that the sword hand of a rider was on the side of oncoming strangers. There is evidence of this from Roman times: a road leading to an ancient Roman stone quarry in Britain shows deeper tracks on one side, suggesting that loaded carts kept left.
+
+Things changed in the eighteenth century, especially in France and the United States. Large wagons pulled by several pairs of horses had no seat for a driver; instead, the driver sat on the horse at the back on the left, so that he could control the others with his right hand. From there, it was easier to judge the distance from oncoming wagons if they passed on the left, so traffic kept right. In France, a rule to keep right was introduced in Paris around 1795, and as Napoleon conquered much of Europe, the rule spread with his armies. Countries that resisted him, such as Britain, kept to the left.
+
+The British Empire then spread driving on the left to many of its colonies, which is why former colonies such as India, Kenya, Malaysia and Australia still keep left today. Japan never became a British colony, but it adopted driving on the left in part because its first railways were built with British help.
+
+Changing sides is possible but difficult. The most famous example is Sweden. On a Sunday morning in September 1967, after years of planning, all traffic stopped, moved carefully to the other side of the road and started again. In fact, the number of accidents fell for a while afterwards, probably because drivers were extra careful. In 2009, the island nation of Samoa switched in the other direction, to the left, so that people could buy cheaper used cars from Australia and Japan.
+
+Within China itself, drivers crossing between Hong Kong or Macau and the mainland must switch sides at the border. Special road designs and signs help them do so without danger. It is a small daily reminder that even the most ordinary rules often have a long and strange history.`,
+      names: [
+        "Britain",
+        "Japan",
+        "India",
+        "Australia",
+        "Hong",
+        "Kong",
+        "China",
+        "United",
+        "States",
+        "Europe",
+        "Roman",
+        "France",
+        "Paris",
+        "Napoleon",
+        "British",
+        "Empire",
+        "Kenya",
+        "Malaysia",
+        "Sweden",
+        "Samoa",
+        "Macau",
+      ],
+      glossed: ["rider", "horseback", "right-handed", "sword", "oncoming", "quarry", "carts", "wagons", "colonies", "colony", "mainland"],
+      questions: [
+        [
+          ["Why might riders in the past have kept to the left?", "过去骑马的人为什么可能靠左行？"],
+          ["Their sword hand would face oncoming strangers", "他们拿剑的手会朝向迎面而来的陌生人"],
+          [
+            ["The left side of the road was always cleaner", "路的左边总是更干净"],
+            ["Kings ordered everyone to do it", "国王下令所有人这样做"],
+          ],
+          [
+            '"Most people are right-handed, and keeping left meant that the sword hand of a rider was on the side of oncoming strangers."',
+            "大多数人惯用右手，靠左行意味着骑手拿剑的手朝向迎面而来的陌生人。",
+          ],
+        ],
+        [
+          ["How did driving on the right spread across Europe?", "靠右行驶是怎样在欧洲传开的？"],
+          ["With the armies of Napoleon", "随着拿破仑的军队"],
+          [
+            ["Through British colonies", "通过英国殖民地"],
+            ["Through the first railways", "通过最早的铁路"],
+          ],
+          [
+            '"As Napoleon conquered much of Europe, the rule spread with his armies."',
+            "随着拿破仑征服欧洲大部分地区，这条规则随他的军队传开了。",
+          ],
+        ],
+        [
+          ["Why did Samoa change to driving on the left?", "萨摩亚为什么改成靠左行驶？"],
+          ["So people could buy cheaper used cars from Australia and Japan", "让人们能从澳大利亚和日本买到更便宜的二手车"],
+          [
+            ["Because Sweden asked it to", "因为瑞典要求它这样做"],
+            ["To reduce the number of accidents", "为了减少事故"],
+          ],
+          [
+            '"Samoa switched in the other direction, to the left, so that people could buy cheaper used cars from Australia and Japan."',
+            "萨摩亚反向改为靠左，好让人们买到澳大利亚和日本更便宜的二手车。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -705,5 +705,90 @@ Rewilding is not always welcome. Farmers whose sheep are killed by wolves are of
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-plastic-in-the-sea",
+      title: ["Plastic in the sea", "海洋里的塑料"],
+      body: `Plastic is one of the most useful materials ever invented. It is light, strong, cheap and can be made into almost any shape. Since factories began making it in large amounts around 1950, humans have made more than eight billion tonnes of it. But the same quality that makes plastic so useful, its ability to last, has become a serious problem. Most plastic does not break down in nature. It simply breaks into smaller and smaller pieces, which can remain in the environment for hundreds of years.
+
+Every year, millions of tonnes of plastic reach the oceans. Much of it comes from land: rubbish blown from streets and dumps, carried by rivers, or washed from coastal areas. Nets for catching fish and other gear lost at sea are another major source, and some of the most harmful. A large share of the plastic that enters the sea comes from rivers in a relatively small number of countries where waste collection systems have not kept up with rapid growth in consumption.
+
+The effects on wildlife can be severe. Sea turtles mistake plastic bags for jellyfish and eat them. Seabirds feed pieces of plastic to their chicks, and dead birds have been found with stomachs full of bottle tops and other plastic. Whales, seals and dolphins become trapped in abandoned nets, a problem known as "ghost fishing".
+
+Small pieces less than five millimetres long, called microplastics, are now found almost everywhere scientists look: in deep ocean trenches, in Arctic ice, in fish and shellfish, in drinking water and even in human blood. They come not only from larger plastic breaking down but also from clothes made of synthetic fibres, which release tiny fibres when washed, and from car tyres wearing down on roads. Scientists do not yet know what effect they have on human health, and research is continuing.
+
+Many countries have taken action. Bans and charges on plastic bags have reduced their use a great deal; in England, a small charge introduced in 2015 cut the number of bags sold by the main supermarkets by more than ninety-five percent. Some countries have banned plastic straws, cups and other items used only once. Others are making companies responsible for collecting and recycling their packaging. In 2022, the member states of the United Nations agreed to negotiate the first global treaty on plastic pollution.
+
+Cleaning up the ocean is extremely difficult once plastic is there, so most experts agree that the key is to stop it entering in the first place: by using less, designing products that can be reused or recycled, and building better systems to collect waste where they are most needed.`,
+      names: ["North", "Pacific", "Great", "Garbage", "Patch", "Arctic", "England", "United", "Nations"],
+      glossed: [
+        "tonnes",
+        "ghost",
+        "fishing",
+        "dumps",
+        "coastal",
+        "gear",
+        "consumption",
+        "turtles",
+        "jellyfish",
+        "seabirds",
+        "chicks",
+        "whales",
+        "seals",
+        "dolphins",
+        "currents",
+        "fragments",
+        "millimetres",
+        "microplastics",
+        "trenches",
+        "shellfish",
+        "synthetic",
+        "fibres",
+        "tyres",
+        "straws",
+        "recycling",
+        "recycled",
+        "packaging",
+        "negotiate",
+        "treaty",
+      ],
+      questions: [
+        [
+          ["Why is the ability of plastic to last a problem?", "塑料经久耐用为什么是个问题？"],
+          ["It stays in the environment for hundreds of years", "它会在环境中留存几百年"],
+          [
+            ["It makes plastic too expensive", "它让塑料太贵"],
+            ["It makes plastic too heavy to carry", "它让塑料太重无法搬运"],
+          ],
+          [
+            '"It simply breaks into smaller and smaller pieces, which can remain in the environment for hundreds of years."',
+            "它只是碎成越来越小的碎片，可以在环境里留存几百年。",
+          ],
+        ],
+        [
+          ['What is "ghost fishing"?', '什么是"幽灵捕捞"？'],
+          ["Animals getting trapped in nets that have been left in the sea", "动物被遗弃在海里的渔网困住"],
+          [
+            ["Fishing at night without lights", "夜里不开灯捕鱼"],
+            ["Catching fish that do not exist", "捕捉不存在的鱼"],
+          ],
+          [
+            "\"Whales, seals and dolphins become trapped in abandoned nets, a problem known as 'ghost fishing'.\"",
+            '鲸、海豹和海豚被遗弃的渔网困住，这个问题叫"幽灵捕捞"。',
+          ],
+        ],
+        [
+          ["What happened in England after a charge on plastic bags?", "英格兰对塑料袋收费后发生了什么？"],
+          ["The number of bags sold fell by more than ninety-five percent", "售出的塑料袋减少了百分之九十五以上"],
+          [
+            ["People started buying more bags", "人们开始买更多的袋子"],
+            ["The supermarkets stopped selling food", "超市不再卖食品"],
+          ],
+          [
+            '"A small charge introduced in 2015 cut the number of bags sold by the main supermarkets by more than ninety-five percent."',
+            "2015 年开始的小额收费让主要超市售出的塑料袋减少了百分之九十五以上。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

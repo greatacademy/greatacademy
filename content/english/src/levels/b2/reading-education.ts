@@ -691,5 +691,54 @@ For adults, the message is encouraging. Although few adult students will sound e
         ],
       ],
     }),
+    passage({
+      id: "b2-education-reading-for-pleasure",
+      title: ["Reading for pleasure", "为乐趣而阅读"],
+      body: `Schools spend a great deal of time teaching children how to read. They spend much less time on whether children want to read. Yet a growing body of research suggests that reading for pleasure, choosing books and reading them because one enjoys it, may be one of the most important influences on the success of a young person, both at school and beyond.
+
+One large study in Britain followed thousands of people born in 1970. It found that children who read for pleasure at the age of ten and often at sixteen made more progress between the ages of ten and sixteen in vocabulary, spelling and even mathematics than those who rarely read. In fact, reading for pleasure was more strongly connected to progress than the education level of the parents. The international PISA tests, taken by students of fifteen in dozens of countries, have found a similar link: students who enjoy reading score higher on reading tests, even after taking family background into account.
+
+Why should reading for pleasure have such an effect? One reason is the huge amount of language it provides. A child who reads for twenty minutes a day meets well over a million words a year, many of them words that rarely appear in conversation. Written language uses a richer vocabulary and more complex sentences than speech, so people who read often gradually absorb them. Reading also builds background knowledge about the world, which makes it easier to understand new texts.
+
+However, surveys in many countries show that reading for pleasure is declining, especially among teenagers. In the United Kingdom, a survey in 2024 found that only around a third of children aged eight to eighteen said they enjoyed reading, the lowest figure in nearly two decades. Competition from phones, games and video is one explanation, but some teachers also blame an approach to reading in school that focuses on tests, short extracts and analysis rather than on enjoying whole books.
+
+What helps? Research suggests several things. Children are more likely to read when they can choose what they read, including comics, magazines and books that adults may consider less serious. Having books at home and easy access to libraries makes a difference. Some schools set aside time each day when everyone, including the teachers, reads a book of their own choice.
+
+None of this requires expensive technology. The most useful tools are often a good library, a choice of interesting books and adults who show that reading is something worth doing for the pleasure it brings. As one teacher put it, the goal is not only to create children who can read, but children who do.`,
+      names: ["Britain", "PISA", "United", "Kingdom"],
+      glossed: ["mathematics", "vocabulary", "fiction", "extracts", "analysis"],
+      questions: [
+        [
+          ["What did the British study of people born in 1970 find?", "对 1970 年出生者的英国研究发现了什么？"],
+          ["Children who read for pleasure made more progress, even in mathematics", "为乐趣阅读的孩子进步更大，连数学也是"],
+          [
+            ["Reading for pleasure had no effect on school results", "为乐趣阅读对成绩没有影响"],
+            ["Only the education of the parents mattered", "只有父母的教育程度起作用"],
+          ],
+          [
+            '"Children who read for pleasure ... made more progress between the ages of ten and sixteen in vocabulary, spelling and even mathematics."',
+            "为乐趣而读书的孩子，十到十六岁之间在词汇、拼写甚至数学上进步更大。",
+          ],
+        ],
+        [
+          ["Why does reading help with vocabulary?", "阅读为什么有助于词汇？"],
+          ["Written language uses a richer vocabulary than speech", "书面语的词汇比口语丰富"],
+          [
+            ["Books explain every word in a list", "书在列表中解释每个词"],
+            ["Readers stop talking to people", "读书的人不再和人说话"],
+          ],
+          ['"Written language uses a richer vocabulary and more complex sentences than speech."', "书面语比口语用词更丰富，句子更复杂。"],
+        ],
+        [
+          ["What makes children more likely to read?", "什么让孩子更可能去阅读？"],
+          ["Being able to choose what they read", "能够自己选择读什么"],
+          [
+            ["Being given only serious books", "只给他们读严肃的书"],
+            ["Taking more reading tests", "参加更多阅读测试"],
+          ],
+          ['"Children are more likely to read when they can choose what they read."', "孩子能自己选书时，更可能去阅读。"],
+        ],
+      ],
+    }),
   ],
 };

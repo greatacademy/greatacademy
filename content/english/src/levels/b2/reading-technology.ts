@@ -747,5 +747,73 @@ Satellite positioning is now built into modern life in ways most people never no
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-how-planes-stay-in-the-air",
+      title: ["How planes stay in the air", "飞机怎样留在空中"],
+      body: `A large passenger plane can weigh more than four hundred tonnes when it takes off, yet it rises into the sky and stays there for hours. Many people who fly regularly have little idea how this is possible. The answer involves four forces that act on every aircraft in flight: lift, weight, thrust and drag.
+
+Weight is the force of gravity pulling the plane down. Lift is the force that holds it up, produced mainly by the wings. Thrust, produced by the engines, pushes the plane forward, while drag, caused by the resistance of the air, holds it back. To take off, a plane needs enough thrust to overcome drag and enough lift to overcome weight. In steady flight at a constant height and speed, the forces are in balance.
+
+Lift is the most interesting of the four. A wing has a shape and an angle so that, as it moves forward, it pushes air down. By the third law of Newton, which states that every action has an equal and opposite reaction, the air pushes the wing up. At the same time, air flowing over the upper surface of the wing speeds up, and its pressure falls, while the pressure below the wing is higher. This difference in pressure also pushes the wing up. Both descriptions are correct; they are two ways of looking at the same flow of air.
+
+A popular explanation taught in many schools says that air flowing over the top of the wing must travel further and therefore faster to "meet" the air flowing below at the back of the wing. This explanation is wrong. In reality, the air over the top travels much faster than this theory predicts and does not meet the air from below at all.
+
+The amount of lift depends on the speed of the plane, the size and shape of the wings, the density of the air and the angle at which the wing meets the air. Pilots increase lift for taking off and coming down to land, when the plane is moving slowly, by extending flaps from the back of the wings, which make them larger. But if the angle becomes too great, the smooth flow of air over the wing breaks down, lift falls suddenly, and the plane can stall.
+
+Engineers are now working to make flying cleaner. Materials that weigh less, more efficient engines and new wing shapes have already reduced fuel use per passenger. The basic physics, however, has not changed since the Wright brothers made the first flight with an engine in 1903: a wing moving through the air, pushing it down so that the air pushes back.`,
+      names: ["Newton", "Wright"],
+      glossed: [
+        "tonnes",
+        "aircraft",
+        "lift",
+        "thrust",
+        "drag",
+        "gravity",
+        "constant",
+        "resistance",
+        "angled",
+        "density",
+        "flaps",
+        "stall",
+        "stalls",
+        "hydrogen",
+        "physics",
+      ],
+      questions: [
+        [
+          ["Which force pushes the plane forward?", "哪种力推动飞机向前？"],
+          ["Thrust, produced by the engines", "由发动机产生的推力"],
+          [
+            ["Lift, produced by the wings", "由机翼产生的升力"],
+            ["Drag, caused by the air", "由空气造成的阻力"],
+          ],
+          ['"Thrust, produced by the engines, pushes the plane forward."', "发动机产生的推力推动飞机向前。"],
+        ],
+        [
+          ["What is wrong with the popular school explanation of lift?", "学校里流行的升力解释错在哪里？"],
+          ["The air over the top does not meet the air from below", "上方的空气并不会和下方的空气汇合"],
+          [
+            ["Wings do not produce any lift", "机翼根本不产生升力"],
+            ["Air does not move over the wings", "空气不会流过机翼"],
+          ],
+          [
+            '"The air over the top travels much faster than this theory predicts and does not meet the air from below at all."',
+            "上方的空气比这个理论预测的快得多，而且根本不会和下方的空气汇合。",
+          ],
+        ],
+        [
+          ["What happens if the angle of the wing becomes too great?", "机翼角度太陡会怎样？"],
+          ["Lift falls suddenly and the plane can stall", "升力突然下降，飞机可能失速"],
+          [
+            ["The plane goes faster", "飞机飞得更快"],
+            ["The engines stop working", "发动机停止工作"],
+          ],
+          [
+            '"If the angle becomes too great, the smooth flow of air over the wing breaks down, lift falls suddenly, and the plane can stall."',
+            "如果角度太陡，流过机翼的平稳气流就会被破坏，升力突然下降，飞机可能失速。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
