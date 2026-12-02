@@ -3500,6 +3500,23 @@ export const notDrawn: readonly string[] = [
   "慈善",
   "捐款",
   "捐献",
+  "援助",
+  "救援",
+  "困难",
+  "贫困",
+  "公益",
+  "受益",
+  "残疾",
+  "疾病",
+  "贡献",
+  "有益",
+  "利益",
+  "困境",
+  "年龄",
+  "老龄化",
+  "高龄",
+  "移民",
+  "移动",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
