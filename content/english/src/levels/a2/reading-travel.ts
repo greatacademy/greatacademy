@@ -2058,5 +2058,95 @@ At night, the roofs sometimes shine with lights of many colors.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-the-floating-market",
+      title: ["The Floating Market", "水上市场"],
+      body: `Last year, my family went to Thailand for a holiday. One morning, we got up very early and took a bus out of Bangkok to visit a floating market.
+
+A floating market is a market on the water. The sellers do not have shops. Instead, they sit in small wooden boats on the canals. Their boats are full of fruit, vegetables, flowers and food. Some boats even have small kitchens. The sellers cook noodles and soup right there on the water.
+
+We got into a long, narrow boat with a driver. He moved the boat slowly along the canal. When we wanted to buy something, the driver stopped next to the boat of a seller. I bought a coconut. The seller cut a hole in the top with a big knife and put in a straw. The juice was cold and sweet.
+
+The canals were very busy. Boats were everywhere, and sometimes they knocked into each other, but nobody was angry. The sellers wore big hats to keep off the sun. They called out, "Mango! Very sweet!" and smiled at us.
+
+In the past, many people in Thailand lived near rivers and canals, and they did their shopping by boat every day. Today, most floating markets are for tourists, but they still show us how people lived long ago.`,
+      names: ["Thailand", "Bangkok"],
+      glossed: ["floating", "seller", "sellers", "canals", "canal", "narrow", "coconut", "straw", "knocked", "mango", "tourists"],
+      questions: [
+        [
+          ["Where do the sellers sit?", "小贩们坐在哪里？"],
+          ["In small wooden boats on the canals", "在运河上的小木船里"],
+          [
+            ["In big shops", "在大商店里"],
+            ["On the bus", "在公共汽车上"],
+          ],
+          ['"They sit in small wooden boats on the canals."', "他们坐在运河上的小木船里。"],
+        ],
+        [
+          ["What did the writer buy?", "作者买了什么？"],
+          ["A coconut", "一个椰子"],
+          [
+            ["A big hat", "一顶大帽子"],
+            ["A boat", "一条船"],
+          ],
+          ['"I bought a coconut."', "我买了一个椰子。"],
+        ],
+        [
+          ["How did people in Thailand shop in the past?", "过去泰国人怎样购物？"],
+          ["By boat every day", "每天坐船购物"],
+          [
+            ["Online", "在网上"],
+            ["Only once a year", "一年只一次"],
+          ],
+          ['"They did their shopping by boat every day."', "他们每天坐船购物。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-city-in-the-clouds",
+      title: ["The City in the Clouds", "云中之城"],
+      body: `High in the Andes mountains of Peru, there is an old stone city called Machu Picchu. It stands on a mountain top, about two thousand four hundred meters above the sea. Clouds often move around it, so people call it the city in the clouds.
+
+The Inca people built it around the year 1450. The Inca had a great empire in South America. Machu Picchu was maybe a home for their king. But only about a hundred years later, people left it. The Spanish took the rest of the Inca lands, but they never found it.
+
+For hundreds of years, only local farmers knew about it. In 1911, an American teacher, Hiram Bingham, visited it with a local guide and told the world.
+
+The Inca were great builders. They cut huge stones so well that they fit together without anything between them. You cannot even push a piece of paper into the gaps. Many walls are still standing after more than five hundred years.
+
+Today, visitors take a train and then a bus up the mountain. Some walk the old Inca Trail, which takes four days. Only a few thousand people can visit each day, to protect the city.
+
+When the clouds open, the view is wonderful.`,
+      names: ["Andes", "Peru", "Machu", "Picchu", "Inca", "South", "America", "Spanish", "American", "Hiram", "Bingham", "Trail"],
+      glossed: ["meters", "empire", "lands", "local", "guide", "builders", "gaps", "visitors", "protect", "view"],
+      questions: [
+        [
+          ["Why do people call it the city in the clouds?", "人们为什么叫它云中之城？"],
+          ["Clouds often move around it", "云常常在它周围飘动"],
+          [
+            ["It is made of white stone", "它是白色石头建的"],
+            ["It is very cold", "它很冷"],
+          ],
+          ['"Clouds often move around it, so people call it the city in the clouds."', "云常常在它周围飘动，所以人们叫它云中之城。"],
+        ],
+        [
+          ["Who built Machu Picchu?", "谁建造了马丘比丘？"],
+          ["The Inca people", "印加人"],
+          [
+            ["The Spanish", "西班牙人"],
+            ["Hiram Bingham", "海勒姆·宾厄姆"],
+          ],
+          ['"The Inca people built it around the year 1450."', "印加人在1450年左右建造了它。"],
+        ],
+        [
+          ["How long does the Inca Trail take?", "走印加古道要多久？"],
+          ["Four days", "四天"],
+          [
+            ["One hour", "一个小时"],
+            ["Two weeks", "两周"],
+          ],
+          ['"Some walk the old Inca Trail, which takes four days."', "有些人走古老的印加古道，要走四天。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2028,5 +2028,139 @@ In the morning, the milk will be thick. Put it in the fridge. Save two spoons of
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-homemade-yogurt",
+      title: ["Homemade Yogurt", "自制酸奶"],
+      body: `Yogurt is a food made from milk. People have eaten it for thousands of years, from Turkey and India to Mongolia and China. Did you know that you can make it at home? You only need two things: milk and a little yogurt.
+
+Yogurt is made by tiny living things called bacteria. Some bacteria make people ill, but the bacteria in yogurt are good for us. They eat the sugar in milk and turn it into an acid. The acid makes the milk thick and a little sour.
+
+Here is how my mom makes it. First, she heats one liter of milk until it is almost boiling. Then she lets it cool until it is warm, like a bath. If it is too hot, it will kill the bacteria. Next, she mixes in two spoons of yogurt from the shop. This yogurt has the bacteria in it.
+
+She pours the milk into a clean glass pot with a lid. She wraps the pot in a thick towel and puts it in a warm place, such as near the oven. Then she waits for about eight hours, or all night.
+
+In the morning, the milk has turned into thick, white yogurt! She puts it in the fridge. Remember to keep two spoons for the next time.`,
+      names: ["Turkey", "India", "Mongolia", "China"],
+      glossed: [
+        "yogurt",
+        "homemade",
+        "bacteria",
+        "acid",
+        "sour",
+        "liter",
+        "boiling",
+        "spoons",
+        "pours",
+        "lid",
+        "wraps",
+        "towel",
+        "oven",
+        "fridge",
+        "honey",
+      ],
+      questions: [
+        [
+          ["What makes milk turn into yogurt?", "是什么让牛奶变成酸奶？"],
+          ["Tiny living things called bacteria", "叫做细菌的微小生物"],
+          [
+            ["Sugar and salt", "糖和盐"],
+            ["Very cold water", "很冷的水"],
+          ],
+          ['"Yogurt is made by tiny living things called bacteria."', "酸奶是由叫做细菌的微小生物制成的。"],
+        ],
+        [
+          ["Why must the milk not be too hot?", "牛奶为什么不能太烫？"],
+          ["It will kill the bacteria", "会杀死细菌"],
+          [
+            ["It will become cheese", "会变成奶酪"],
+            ["It will burn the pot", "会烧坏锅"],
+          ],
+          ['"If it is too hot, it will kill the bacteria."', "如果太烫，就会杀死细菌。"],
+        ],
+        [
+          ["How long does she wait?", "她等多久？"],
+          ["About eight hours", "大约八个小时"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About three days", "大约三天"],
+          ],
+          ['"Then she waits for about eight hours, or all night."', "然后她等大约八个小时，或者一整夜。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-a-barbecue-in-the-park",
+      title: ["A Barbecue in the Park", "公园里的烧烤"],
+      body: `On sunny weekends, many families have a barbecue. They cook food outside over a fire. People in many countries love it, from Australia to Argentina and South Korea.
+
+The most common fuel is charcoal. It looks like black stones, but it is made from wood. It burns slowly and gives a strong, steady heat. When you light it, do not start cooking at once. Wait until the flames are gone and the charcoal is covered in white or grey ash. This can take twenty or thirty minutes. Then the heat is right.
+
+You can cook many things on a barbecue: meat, chicken, fish, corn, peppers and mushrooms. Cut meat into small pieces, or put it on sticks, so it cooks evenly. Turn the food often so that it does not burn. Fish can break easily, so cook it in foil.
+
+There are some important safety rules. Always have an adult near the fire. Keep children and pets away from it. Never use a barbecue inside a house or a tent, because it makes a dangerous gas. When you finish, pour water on the charcoal to make sure the fire is completely out.
+
+Then sit down in the sun, eat and enjoy the smell of the smoke.`,
+      names: ["Australia", "Argentina", "South", "Korea"],
+      glossed: [
+        "grey",
+        "barbecue",
+        "fuel",
+        "charcoal",
+        "burns",
+        "steady",
+        "flames",
+        "ash",
+        "corn",
+        "peppers",
+        "mushrooms",
+        "sticks",
+        "evenly",
+        "burn",
+        "foil",
+        "rules",
+        "adult",
+        "tent",
+        "gas",
+        "pour",
+        "completely",
+        "smell",
+        "smoke",
+      ],
+      questions: [
+        [
+          ["What is charcoal made from?", "木炭是用什么做的？"],
+          ["Wood", "木头"],
+          [
+            ["Black stones", "黑石头"],
+            ["Oil", "油"],
+          ],
+          ['"It looks like black stones, but it is made from wood."', "它看起来像黑石头，其实是用木头做的。"],
+        ],
+        [
+          ["When is the charcoal ready for cooking?", "木炭什么时候可以用来烤东西？"],
+          ["When it is covered in white or grey ash", "表面盖满白色或灰色的灰时"],
+          [
+            ["As soon as you light it", "一点着就可以"],
+            ["When the flames are very high", "火焰很高的时候"],
+          ],
+          [
+            '"Wait until the flames are gone and the charcoal is covered in white or grey ash."',
+            "要等到火焰没了，木炭表面盖满白色或灰色的灰。",
+          ],
+        ],
+        [
+          ["Why should you never use a barbecue inside?", "为什么不能在室内烧烤？"],
+          ["It makes a dangerous gas", "会产生危险的气体"],
+          [
+            ["It is too noisy", "太吵了"],
+            ["The food tastes bad", "食物味道不好"],
+          ],
+          [
+            '"Never use a barbecue inside a house or a tent, because it makes a dangerous gas."',
+            "绝不要在房子或帐篷里烧烤，因为会产生危险的气体。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

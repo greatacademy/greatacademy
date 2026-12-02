@@ -1993,5 +1993,120 @@ In some places, people still wear cowrie shells. They remind us of a time when s
         ],
       ],
     }),
+    passage({
+      id: "a2-money-why-a-piggy-bank",
+      title: ["Why a Piggy Bank?", "为什么是小猪存钱罐？"],
+      body: `Many children have a piggy bank: a small box in the shape of a pig, with a hole in the top for coins. But why is it a pig? Why not a cat or a dog?
+
+No one knows for sure, but there is a popular story. Hundreds of years ago in England, people made pots and dishes from a cheap orange clay called "pygg". People often kept their spare coins in a pygg jar in the kitchen. Over time, the word "pygg" began to sound like "pig". Later, people who made pots began to make the jars in the shape of a pig, as a joke. Some experts are not sure that this story is true, but it is a good one.
+
+Pigs were also important in many countries as a sign of good luck and wealth. In parts of Asia and Europe, a fat pig meant that a family had enough to eat.
+
+Many old piggy banks had no hole at the bottom. To get the money out, you had to break the pig. This was a good way to stop people from spending their savings too quickly.
+
+Today, most piggy banks have a small door at the bottom. But the idea is still the same: put a little money in every week, and watch your savings grow.`,
+      names: ["England", "Asia", "Europe", "Indonesia", "Germany"],
+      glossed: ["piggy", "coins", "clay", "pygg", "spare", "jar", "jars", "experts", "wealth", "savings"],
+      questions: [
+        [
+          ['What was "pygg"?', '"pygg"是什么？'],
+          ["A cheap orange clay", "一种便宜的橙色黏土"],
+          [
+            ["A kind of pig", "一种猪"],
+            ["A kind of coin", "一种硬币"],
+          ],
+          ["\"People made pots and dishes from a cheap orange clay called 'pygg'.\"", '人们用一种叫"pygg"的便宜橙色黏土做锅碗。'],
+        ],
+        [
+          ["What did a fat pig mean in parts of Asia and Europe?", "在亚洲和欧洲的一些地方，肥猪意味着什么？"],
+          ["A family had enough to eat", "一家人吃得饱"],
+          [
+            ["A family was poor", "一家人很穷"],
+            ["It was going to rain", "要下雨了"],
+          ],
+          [
+            '"In parts of Asia and Europe, a fat pig meant that a family had enough to eat."',
+            "在亚洲和欧洲的一些地方，肥猪意味着一家人吃得饱。",
+          ],
+        ],
+        [
+          ["Why did many old piggy banks have no hole at the bottom?", "为什么很多老式存钱罐底部没有洞？"],
+          ["To stop people from spending their savings too quickly", "防止人们太快花掉积蓄"],
+          [
+            ["Because pot makers forgot", "因为做罐子的人忘了"],
+            ["To make them cheaper", "为了更便宜"],
+          ],
+          ['"This was a good way to stop people from spending their savings too quickly."', "这是防止人们太快花掉积蓄的好办法。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-tricks-to-steal-your-money",
+      title: ["Tricks to Steal Your Money", "骗钱的花招"],
+      body: `Every day, people lose money to tricks on the internet and on the phone. These tricks are called scams. The people who do them are clever, and anyone can be fooled, young or old. But if you know the common tricks, you can stay safe.
+
+"You have won a prize!" A message says you have won a phone or money. You only need to pay a small fee, or click a link. But there is no prize. If you never entered a competition, you cannot win it.
+
+"Hi, it is me." A message seems to come from a friend or family member. They say they have lost their phone and need money quickly. Always call them on their old number to check.
+
+"Your account has a problem." A message looks like it comes from a bank or a game. It asks for your password or a special code. A real bank will never ask for these.
+
+"Very cheap!" A website sells new phones or shoes for half the price. You pay, but nothing arrives.
+
+Remember these rules. Never share passwords or codes. Do not click links in strange messages. Take your time, because scammers want you to hurry. And if something sounds too good to be true, it probably is. Always ask an adult.`,
+      glossed: [
+        "tricks",
+        "internet",
+        "scams",
+        "fooled",
+        "prize",
+        "fee",
+        "click",
+        "link",
+        "competition",
+        "member",
+        "account",
+        "password",
+        "code",
+        "website",
+        "rules",
+        "passwords",
+        "codes",
+        "links",
+        "scammers",
+        "hurry",
+        "probably",
+        "adult",
+      ],
+      questions: [
+        [
+          ['What does a "prize" message ask you to do?', "“中奖”消息让你做什么？"],
+          ["Pay a small fee or click a link", "付一笔小费用或点一个链接"],
+          [
+            ["Go to the bank", "去银行"],
+            ["Call the police", "报警"],
+          ],
+          ['"You only need to pay a small fee, or click a link."', "你只需要付一笔小费用，或者点一个链接。"],
+        ],
+        [
+          ["What will a real bank never ask for?", "真正的银行绝不会要什么？"],
+          ["Your password or a special code", "你的密码或验证码"],
+          [
+            ["Your name", "你的名字"],
+            ["Your money in a shop", "你在商店里的钱"],
+          ],
+          ['"A real bank will never ask for these."', "真正的银行绝不会要这些。"],
+        ],
+        [
+          ["What do scammers want you to do?", "骗子想让你做什么？"],
+          ["Hurry", "赶快行动"],
+          [
+            ["Take your time", "慢慢来"],
+            ["Ask an adult", "问大人"],
+          ],
+          ['"Take your time, because scammers want you to hurry."', "不要着急，因为骗子就是想让你赶快。"],
+        ],
+      ],
+    }),
   ],
 };

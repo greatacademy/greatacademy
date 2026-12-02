@@ -2104,5 +2104,135 @@ If you are walking in the countryside, you may find an old snake skin on the gro
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-snow-leopard",
+      title: ["The Snow Leopard", "雪豹"],
+      body: `High in the mountains of Central Asia, there lives a big cat that very few people have ever seen. It is the snow leopard. People sometimes call it "the ghost of the mountains", because it is so hard to find.
+
+Snow leopards live between three thousand and five thousand meters above the sea, in countries such as China, Mongolia, Nepal and India. Many of them live on the Tibetan Plateau. Their thick grey and white fur has dark spots, so they are very hard to see among the rocks and snow.
+
+Snow leopards have many special features for life in the cold. Their large paws work like snowshoes, so they do not sink into deep snow. They have a very long, thick tail. They use it to keep their balance on narrow rocks, and they wrap it around their body and face when they sleep, like a scarf.
+
+Snow leopards are excellent jumpers. They can jump more than ten meters. They hunt wild sheep and goats on steep mountains.
+
+There are only a few thousand snow leopards left in the wild. Some people hunt them for their fur, and they lose their homes when people build farms and roads. Scientists use special cameras on the mountains to learn more about them and protect them.`,
+      names: ["Central", "Asia", "China", "Mongolia", "Nepal", "India", "Tibetan", "Plateau"],
+      glossed: [
+        "leopard",
+        "leopards",
+        "ghost",
+        "grey",
+        "fur",
+        "spots",
+        "features",
+        "paws",
+        "snowshoes",
+        "sink",
+        "balance",
+        "narrow",
+        "wrap",
+        "scarf",
+        "jumpers",
+        "hunt",
+        "steep",
+      ],
+      questions: [
+        [
+          ['Why is the snow leopard called "the ghost of the mountains"?', '雪豹为什么被称为"雪山之魂"？'],
+          ["Because it is so hard to find", "因为很难找到它"],
+          [
+            ["Because it is white", "因为它是白色的"],
+            ["Because it only comes out at night", "因为它只在夜里出来"],
+          ],
+          [
+            "\"People sometimes call it 'the ghost of the mountains', because it is so hard to find.\"",
+            '人们有时称它为"雪山之魂"，因为它很难找到。',
+          ],
+        ],
+        [
+          ["How do snow leopards use their tails?", "雪豹怎样使用尾巴？"],
+          ["For balance and to keep warm when they sleep", "保持平衡，睡觉时保暖"],
+          [
+            ["To catch fish", "捕鱼"],
+            ["To dig holes", "挖洞"],
+          ],
+          [
+            '"They use it to keep their balance on narrow rocks, and they wrap it around their body and face when they sleep."',
+            "它们用尾巴在窄石上保持平衡，睡觉时用它裹住身体和脸。",
+          ],
+        ],
+        [
+          ["How do scientists learn about snow leopards?", "科学家怎样了解雪豹？"],
+          ["With special cameras on the mountains", "用山上的特殊相机"],
+          [
+            ["By keeping them at home", "把它们养在家里"],
+            ["By reading old books", "读旧书"],
+          ],
+          ['"Scientists use special cameras on the mountains to learn more about them."', "科学家用山上的特殊相机来更多地了解它们。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-long-flight-of-the-monarchs",
+      title: ["The Long Flight of the Monarchs", "帝王蝶的长途飞行"],
+      body: `Monarch butterflies are orange and black, and they are only about ten centimeters wide. But every autumn, millions of them make an amazing trip.
+
+In summer, monarchs live in Canada and the United States. When the weather gets cold, they fly south to the mountains of Mexico. Some fly more than four thousand kilometers. They fly in the day and rest in trees at night.
+
+In Mexico, they spend the winter in forests high in the mountains. So many butterflies sit on the trees that the branches turn orange. They stay there, close together, until spring.
+
+The most surprising thing is that no butterfly makes the whole trip twice. In spring, the monarchs fly north and lay eggs. Their children and grandchildren continue the trip. Most of these summer butterflies live for only a few weeks. But the ones that fly south in autumn live for about eight months. Nobody knows for sure how they find the same forests each year.
+
+Young monarchs, called caterpillars, eat only one kind of plant, milkweed. It makes them taste bad to birds. Their bright color is a warning: "Do not eat me!"
+
+Today there are not as many monarchs, so many people grow milkweed in their gardens to help them.`,
+      names: ["Canada", "United", "States", "Mexico"],
+      glossed: [
+        "grandchildren",
+        "monarch",
+        "monarchs",
+        "butterflies",
+        "butterfly",
+        "orange",
+        "centimeters",
+        "amazing",
+        "kilometers",
+        "branches",
+        "surprising",
+        "continue",
+        "caterpillars",
+        "milkweed",
+        "warning",
+      ],
+      questions: [
+        [
+          ["Where do monarchs spend the winter?", "帝王蝶在哪里过冬？"],
+          ["In the mountains of Mexico", "墨西哥的山里"],
+          [
+            ["In Canada", "加拿大"],
+            ["In the sea", "海里"],
+          ],
+          ['"When the weather gets cold, they fly south to the mountains of Mexico."', "天冷时，它们向南飞到墨西哥的山里。"],
+        ],
+        [
+          ["How long do the butterflies that fly south live?", "向南飞的蝴蝶能活多久？"],
+          ["About eight months", "大约八个月"],
+          [
+            ["A few days", "几天"],
+            ["Ten years", "十年"],
+          ],
+          ['"But the ones that fly south in autumn live for about eight months."', "但秋天向南飞的那些能活大约八个月。"],
+        ],
+        [
+          ["Why don't birds eat monarchs?", "鸟为什么不吃帝王蝶？"],
+          ["Milkweed makes them taste bad", "马利筋让它们味道很差"],
+          [
+            ["They fly too fast", "飞得太快"],
+            ["They hide all day", "整天躲着"],
+          ],
+          ['"It makes them taste bad to birds."', "它让它们在鸟看来很难吃。"],
+        ],
+      ],
+    }),
   ],
 };

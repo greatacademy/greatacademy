@@ -2013,5 +2013,100 @@ So even on the darkest night, Dongzhi reminds people that light and spring will 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-graduation-day",
+      title: ["Graduation Day", "毕业典礼"],
+      body: `In June, my brother Leo finished high school. Our whole family went to his graduation. It was a big day for him, and for us too.
+
+The graduation was in the school sports hall. The students wore long dark blue gowns and square hats with a tassel on top. Parents, grandparents and friends sat in rows of chairs. Everyone had a camera or a phone ready.
+
+First, the head teacher gave a speech. She talked about the last three years and said she was proud of every student. Then one student, chosen by her classmates, gave a speech too. She made everyone laugh with funny stories about their teachers.
+
+Next came the most important part. The students walked onto the stage one by one. When a student heard their name, they shook hands with the head teacher and got a certificate. When they called Leo, my mom cried, and my grandpa shouted, "Well done!" very loudly. Everyone laughed.
+
+At the end, all the students moved the tassel on their hats from the right side to the left side. Then they threw their hats high into the air. It was a wonderful moment.
+
+After the graduation, we went to a restaurant to celebrate. Leo will go to university in September. He says he is a little nervous, but very excited.`,
+      names: ["June", "Leo", "September"],
+      glossed: ["graduation", "gowns", "square", "tassel", "rows", "speech", "certificate", "nervous"],
+      questions: [
+        [
+          ["What did the students wear?", "学生们穿什么？"],
+          ["Long dark blue gowns and square hats", "深蓝色长袍和方帽"],
+          [
+            ["Their sports clothes", "运动服"],
+            ["White shirts and red ties", "白衬衫和红领带"],
+          ],
+          ['"The students wore long dark blue gowns and square hats with a tassel on top."', "学生们穿深蓝色长袍，戴顶上有流苏的方帽。"],
+        ],
+        [
+          ["What did Grandpa do when Leo's name was called?", "叫到利奥的名字时，爷爷做了什么？"],
+          ['He shouted "Well done!" very loudly', '他大声喊"真棒！"'],
+          [
+            ["He cried quietly", "他悄悄地哭了"],
+            ["He went on the stage", "他走上了台"],
+          ],
+          ["\"My grandpa shouted, 'Well done!' very loudly.\"", '我爷爷大声喊："真棒！"'],
+        ],
+        [
+          ["What did the students do at the end?", "学生们最后做了什么？"],
+          ["They threw their hats into the air", "他们把帽子抛向空中"],
+          [
+            ["They sang a song", "他们唱了一首歌"],
+            ["They gave the teachers flowers", "他们给老师献花"],
+          ],
+          ['"Then they threw their hats high into the air."', "然后他们把帽子高高抛向空中。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-songkran-the-water-festival",
+      title: ["Songkran, the Water Festival", "宋干节：泼水节"],
+      body: `In the middle of April, the weather in Thailand is very hot. That is when Thai people have Songkran, their old New Year. It is three days long, from the thirteenth to the fifteenth of April.
+
+Songkran is famous for water. In the streets, people throw water at each other. They use buckets, cups and big water guns. Friends, strangers, children and grandparents all join in. Nobody stays dry, and nobody is angry. In the heat, the cold water feels wonderful.
+
+But the water fight is only one part of Songkran. The festival is also about older, quieter things. Water means washing away bad luck from the old year. Many people visit temples. They gently pour water over statues of the Buddha. Young people pour water over the hands of their parents and grandparents to show respect. In return, the older people wish them good luck.
+
+Before Songkran, families clean their houses. Many people travel home from the cities to be with their families. The festival is a time to start fresh.
+
+There are water festivals at the same time in Laos, Myanmar and Cambodia. The Dai people in Yunnan in China have one too.
+
+In 2023, Songkran joined a world list of special old festivals.`,
+      names: ["Thailand", "Thai", "Songkran", "New", "Year", "Buddha", "Laos", "Myanmar", "Cambodia", "Dai", "Yunnan", "China"],
+      glossed: ["buckets", "guns", "strangers", "temples", "gently", "pour", "statues", "respect", "return", "fresh"],
+      questions: [
+        [
+          ["When is Songkran?", "宋干节在什么时候？"],
+          ["From the thirteenth to the fifteenth of April", "四月十三日到十五日"],
+          [
+            ["On the first of January", "一月一日"],
+            ["In the middle of October", "十月中旬"],
+          ],
+          ['"It is three days long, from the thirteenth to the fifteenth of April."', "它持续三天，从四月十三日到十五日。"],
+        ],
+        [
+          ["What does water mean at Songkran?", "宋干节的水有什么意义？"],
+          ["Washing away bad luck", "洗去霉运"],
+          [
+            ["Money for the new year", "新年的钱"],
+            ["A good harvest of fish", "鱼的丰收"],
+          ],
+          ['"Water means washing away bad luck from the old year."', "水意味着洗去旧年的霉运。"],
+        ],
+        [
+          ["Why do young people pour water over the hands of older people?", "年轻人为什么往长辈手上浇水？"],
+          ["To show respect", "表示尊敬"],
+          [
+            ["To clean their hands for dinner", "为吃饭洗手"],
+            ["To make them laugh", "逗他们笑"],
+          ],
+          [
+            '"Young people pour water over the hands of their parents and grandparents to show respect."',
+            "年轻人往父母和祖父母的手上浇水，表示尊敬。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

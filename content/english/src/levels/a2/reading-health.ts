@@ -2087,5 +2087,120 @@ When you are not sure if food is still good, do not taste it to check. Remember 
         ],
       ],
     }),
+    passage({
+      id: "a2-health-hiccups",
+      title: ["Hiccups", "打嗝"],
+      body: `Hic! Hic! Hic! Everyone has had hiccups. They usually start suddenly and stop after a few minutes. But what are they, and why do we get them?
+
+Under your lungs, there is a large, flat muscle called the diaphragm. When you breathe in, it moves down. When you breathe out, it moves up. Usually, it moves smoothly. But sometimes it suddenly jumps. When this happens, you breathe in very quickly, and a small part of your throat closes. This makes the "hic" sound.
+
+Many things can cause hiccups. Eating too fast, eating too much, drinking fizzy drinks or feeling very excited can all start them. Sometimes they come for no reason at all.
+
+People around the world have many ideas for stopping hiccups. Some people drink a glass of water very slowly. Some hold their breath for a few seconds. Some eat a spoon of sugar. Other people try to make a friend jump with a sudden "Boo!" Scientists are not sure that any of these really work, but they are not dangerous, so you can try them.
+
+Hiccups are usually not a problem. But one man in the United States, Charles Osborne, had hiccups for sixty-eight years! If you have hiccups for more than two days, you should see a doctor.`,
+      names: ["Hic", "United", "States", "Charles", "Osborne", "Boo"],
+      glossed: ["hiccups", "lungs", "muscle", "diaphragm", "breathe", "smoothly", "throat", "fizzy", "breath", "spoon"],
+      questions: [
+        [
+          ["What is the diaphragm?", "横膈膜是什么？"],
+          ["A large, flat muscle under your lungs", "肺下面一块大而扁平的肌肉"],
+          [
+            ["A part of your ear", "耳朵的一部分"],
+            ["A kind of drink", "一种饮料"],
+          ],
+          ['"Under your lungs, there is a large, flat muscle called the diaphragm."', "肺的下方有一块大而扁平的肌肉，叫横膈膜。"],
+        ],
+        [
+          ["What can cause hiccups?", "什么会引起打嗝？"],
+          ["Eating too fast or drinking fizzy drinks", "吃得太快或喝汽水"],
+          [
+            ["Sleeping too long", "睡得太久"],
+            ["Reading a book", "读书"],
+          ],
+          [
+            '"Eating too fast, eating too much, drinking fizzy drinks or feeling very excited can all start them."',
+            "吃得太快、吃得太多、喝汽水或过于兴奋都会引起打嗝。",
+          ],
+        ],
+        [
+          ["When should you see a doctor?", "什么时候应该去看医生？"],
+          ["If you have hiccups for more than two days", "打嗝超过两天"],
+          [
+            ["After one hiccup", "打一个嗝之后"],
+            ["Never", "永远不需要"],
+          ],
+          ['"If you have hiccups for more than two days, you should see a doctor."', "如果打嗝超过两天，就应该去看医生。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-why-we-get-hiccups",
+      title: ["Why We Get Hiccups", "我们为什么会打嗝"],
+      body: `"Hic!" Everyone gets hiccups sometimes. They can be funny, but they can also be annoying. So what are they?
+
+Under your lungs, there is a big, flat muscle called the diaphragm. When you breathe in, it moves down and pulls air into your lungs. Usually, it moves smoothly. But sometimes it suddenly jumps. Air rushes into your throat, and a small part of your throat closes very fast. That makes the "hic" sound.
+
+Many things can start hiccups. Eating too fast, eating too much, drinking fizzy drinks and feeling very excited are common causes. Babies get hiccups often, even before they are born.
+
+Most hiccups stop by themselves after a few minutes. People have many ideas to stop them faster. Some people hold their breath. Others drink a glass of cold water slowly, or eat a spoon of sugar. Some people try to scare the person with hiccups! Scientists are not sure that any of these really work, but they are safe to try.
+
+Hiccups are usually harmless. But one man in the United States, Charles Osborne, had hiccups for sixty-eight years! They started in 1922 and stopped in 1990.
+
+If your hiccups last for more than two days, you should see a doctor.`,
+      names: ["United", "States", "Charles", "Osborne"],
+      glossed: [
+        "hic",
+        "breathe",
+        "hiccups",
+        "annoying",
+        "lungs",
+        "muscle",
+        "diaphragm",
+        "smoothly",
+        "suddenly",
+        "rushes",
+        "throat",
+        "fizzy",
+        "excited",
+        "causes",
+        "breath",
+        "scare",
+        "scientists",
+        "harmless",
+      ],
+      questions: [
+        [
+          ["What is the diaphragm?", "横膈膜是什么？"],
+          ["A flat muscle under the lungs", "肺下面一块扁平的肌肉"],
+          [
+            ["A part of the stomach", "胃的一部分"],
+            ["A bone in the throat", "喉咙里的一块骨头"],
+          ],
+          ['"Under your lungs, there is a big, flat muscle called the diaphragm."', "在肺的下面，有一块又大又扁的肌肉，叫横膈膜。"],
+        ],
+        [
+          ["How long did Charles Osborne have hiccups?", "查尔斯·奥斯本打嗝打了多久？"],
+          ["Sixty-eight years", "六十八年"],
+          [
+            ["Two days", "两天"],
+            ["Twenty-two years", "二十二年"],
+          ],
+          [
+            '"But one man in the United States, Charles Osborne, had hiccups for sixty-eight years!"',
+            "但美国有一个叫查尔斯·奥斯本的人，打嗝打了六十八年！",
+          ],
+        ],
+        [
+          ["When should you see a doctor?", "什么时候应该去看医生？"],
+          ["If hiccups last more than two days", "打嗝超过两天"],
+          [
+            ["After every hiccup", "每次打嗝后"],
+            ["If hiccups last ten minutes", "打嗝十分钟"],
+          ],
+          ['"If your hiccups last for more than two days, you should see a doctor."', "如果打嗝持续两天以上，你应该去看医生。"],
+        ],
+      ],
+    }),
   ],
 };

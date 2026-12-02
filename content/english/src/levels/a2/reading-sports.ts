@@ -2090,5 +2090,122 @@ Shorter games are popular today. A game called Twenty20 takes only about three h
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-volleyball-on-the-beach",
+      title: ["Volleyball on the Beach", "沙滩排球"],
+      body: `Last summer, at the beach, I saw two teams playing volleyball on the sand. It looked like so much fun that I asked if I could join. Now I play every weekend.
+
+Beach volleyball is a little different from normal volleyball. In normal volleyball, there are six players on each team. In beach volleyball, there are only two. This means each player has to cover a lot of space and touch the ball often.
+
+The rules are simple. A net goes across the middle of the court. Each team can touch the ball up to three times before it must go back over the net. A team wins a point when the ball lands on the sand on the other side. The first team to win twenty-one points wins the set.
+
+Playing on sand is very hard. When you run or jump, your feet sink into the sand, so you get tired quickly. But the sand is also soft, so it does not hurt when you fall. Players often dive to save the ball.
+
+Beach volleyball started on the beaches of California about one hundred years ago. It became an Olympic sport in 1996. Today, people play it all over the world, even in cities far from the sea, on courts with sand brought in by trucks.`,
+      names: ["California", "Olympic"],
+      glossed: ["volleyball", "net", "court", "courts", "lands", "set", "sink", "dive", "trucks"],
+      questions: [
+        [
+          ["How many players are on a beach volleyball team?", "沙滩排球每队有几个人？"],
+          ["Two", "两个"],
+          [
+            ["Six", "六个"],
+            ["Eleven", "十一个"],
+          ],
+          ['"In beach volleyball, there are only two."', "沙滩排球每队只有两人。"],
+        ],
+        [
+          ["Why do players get tired quickly?", "为什么球员很快就累了？"],
+          ["Their feet sink into the sand", "脚陷进沙子里"],
+          [
+            ["The ball is very heavy", "球很重"],
+            ["The games are very long", "比赛很长"],
+          ],
+          [
+            '"When you run or jump, your feet sink into the sand, so you get tired quickly."',
+            "你跑或跳时，脚会陷进沙子里，所以很快就累了。",
+          ],
+        ],
+        [
+          ["When did beach volleyball become an Olympic sport?", "沙滩排球何时成为奥运项目？"],
+          ["In 1996", "1996 年"],
+          [
+            ["One hundred years ago", "一百年前"],
+            ["In 1900", "1900 年"],
+          ],
+          ['"It became an Olympic sport in 1996."', "它在 1996 年成为奥运项目。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-big-men-of-sumo",
+      title: ["The Big Men of Sumo", "相扑大力士"],
+      body: `Sumo is a kind of wrestling from Japan. It is more than a thousand years old, and it is still very popular there today.
+
+Two wrestlers fight in a round ring of hard clay. The ring is a little more than four and a half meters wide. To win, a wrestler must push the other man out of the ring, or make him touch the ground with any part of his body except the bottoms of his feet. Many fights last only a few seconds.
+
+Before a fight, the wrestlers do old ceremonies. They stamp their feet hard on the ground. They also throw salt into the ring to make it clean and pure.
+
+Sumo wrestlers are very big. Many weigh more than one hundred and fifty kilos. But they are not just big. They are strong, fast and flexible.
+
+Young wrestlers live together in training houses called stables. They get up early and train hard before breakfast. Then they eat a big stew full of meat, fish and vegetables, and they take a long sleep after lunch.
+
+There are six big competitions every year, each fifteen days long. The best wrestlers can reach the top rank, called yokozuna. In more than three hundred years, only about seventy men have reached it.`,
+      names: ["Japan"],
+      glossed: [
+        "sumo",
+        "wrestling",
+        "popular",
+        "wrestlers",
+        "wrestler",
+        "clay",
+        "meters",
+        "bottoms",
+        "ceremonies",
+        "stamp",
+        "salt",
+        "pure",
+        "weigh",
+        "kilos",
+        "flexible",
+        "stables",
+        "stew",
+        "competitions",
+        "rank",
+        "yokozuna",
+      ],
+      questions: [
+        [
+          ["How can a wrestler win?", "相扑手怎样获胜？"],
+          ["Push the other man out of the ring", "把对手推出圈外"],
+          [
+            ["Throw salt at the other man", "向对手撒盐"],
+            ["Run faster than the other man", "跑得比对手快"],
+          ],
+          [
+            '"To win, a wrestler must push the other man out of the ring, or make him touch the ground with any part of his body except the bottoms of his feet."',
+            "要获胜，相扑手必须把对手推出圈外，或者让对手脚底以外的身体任何部位碰到地面。",
+          ],
+        ],
+        [
+          ["Why do wrestlers throw salt into the ring?", "相扑手为什么往圈里撒盐？"],
+          ["To make it clean and pure", "让它干净纯洁"],
+          [
+            ["To make it wet", "让它变湿"],
+            ["To make the crowd laugh", "让观众笑"],
+          ],
+          ['"They also throw salt into the ring to make it clean and pure."', "他们还往圈里撒盐，让它干净纯洁。"],
+        ],
+        [
+          ["What is the top rank in sumo called?", "相扑的最高等级叫什么？"],
+          ["Yokozuna", "横纲"],
+          [
+            ["Stable", "相扑部屋"],
+            ["Ring", "土俵"],
+          ],
+          ['"The best wrestlers can reach the top rank, called yokozuna."', "最好的相扑手可以达到最高等级，叫“横纲”。"],
+        ],
+      ],
+    }),
   ],
 };

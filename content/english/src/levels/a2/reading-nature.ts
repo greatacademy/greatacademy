@@ -1957,5 +1957,122 @@ Be careful near geysers. The water is boiling, and the ground around them can be
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-sea-where-you-float",
+      title: ["The Sea Where You Float", "让人浮起来的海"],
+      body: `Can you lie on the water and read a newspaper without swimming? In one special place in the world, you can. It is called the Dead Sea.
+
+The Dead Sea is between Jordan and Israel. It is not really a sea. It is a very large lake. It is also the lowest place on land in the world, more than four hundred meters below the level of the oceans.
+
+The water of the Dead Sea is about ten times saltier than the water of the ocean. Water from rivers flows into the lake, but no water flows out. In the hot sun, the water dries up, and the salt stays behind. Over thousands of years, the lake has become extremely salty.
+
+Because there is so much salt, the water is very heavy. People float on top of it very easily, like a ball. But you must be careful. If the water goes into your eyes, it hurts a lot.
+
+Why is it called the Dead Sea? Because no fish or plants can live in it. Only very small living things can live in such salty water.
+
+Sadly, the Dead Sea is getting smaller every year. People take water from the river that flows into it for farms and cities, so less water reaches the lake.`,
+      names: ["Dead", "Sea", "Jordan", "Israel"],
+      glossed: ["float", "level", "oceans", "saltier", "flows", "extremely", "salty", "sadly"],
+      questions: [
+        [
+          ["Why can people float so easily in the Dead Sea?", "人为什么在死海里很容易浮起来？"],
+          ["There is so much salt that the water is very heavy", "盐太多，水很重"],
+          [
+            ["The water is very hot", "水很热"],
+            ["There are many fish", "有很多鱼"],
+          ],
+          [
+            '"Because there is so much salt, the water is very heavy. People float on top of it very easily."',
+            "因为盐太多，水很重，人很容易浮在上面。",
+          ],
+        ],
+        [
+          ["Why is it called the Dead Sea?", "它为什么叫死海？"],
+          ["No fish or plants can live in it", "鱼和植物都无法在里面生存"],
+          [
+            ["Many people died there", "很多人死在那里"],
+            ["The water is black", "水是黑色的"],
+          ],
+          ['"Because no fish or plants can live in it."', "因为鱼和植物都无法在里面生存。"],
+        ],
+        [
+          ["Why is the Dead Sea getting smaller?", "死海为什么越来越小？"],
+          ["People take water from the river that flows into it", "人们从流入它的河里取水"],
+          [
+            ["It rains too much", "雨下得太多"],
+            ["The salt is disappearing", "盐在消失"],
+          ],
+          [
+            '"People take water from the river that flows into it for farms and cities, so less water reaches the lake."',
+            "人们从流入它的河里取水用于农田和城市，所以流到湖里的水变少了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-how-soil-is-made",
+      title: ["How Soil Is Made", "土壤是怎样形成的"],
+      body: `Soil is the thin, dark layer that covers much of the land. It may look like simple dirt, but it is very important. Almost all the food we eat grows in it. But how is soil made? It takes a very long time.
+
+It starts with rock. Over many years, the weather breaks rock into smaller and smaller pieces. Rain falls into cracks. In winter, the water freezes and gets bigger, and the rock breaks. Wind and rivers also wear rock down. Plant roots grow into cracks and push them open.
+
+But broken rock alone is not soil. Soil also needs living things. When leaves, plants and animals die, they fall to the ground. Worms, insects and tiny living things called bacteria eat them and break them down. This makes a dark, rich material that plants need to grow.
+
+Soil is full of life. One small handful can hold more living things than there are people on the earth!
+
+Making soil is very slow. It can take hundreds of years to make a layer just a few centimeters thick. But rain and wind can wash it away quickly, especially when people cut down trees. Plants hold soil in place with their roots.
+
+So soil is a treasure. We must look after it.`,
+      glossed: [
+        "soil",
+        "layer",
+        "simple",
+        "dirt",
+        "cracks",
+        "freezes",
+        "wear",
+        "roots",
+        "worms",
+        "insects",
+        "bacteria",
+        "material",
+        "handful",
+        "centimeters",
+        "especially",
+        "treasure",
+      ],
+      questions: [
+        [
+          ["What does the weather do to rock?", "天气对岩石有什么作用？"],
+          ["It breaks rock into smaller pieces", "把岩石分解成更小的碎块"],
+          [
+            ["It makes rock bigger", "让岩石变大"],
+            ["It turns rock into water", "把岩石变成水"],
+          ],
+          ['"Over many years, the weather breaks rock into smaller and smaller pieces."', "很多年来，天气把岩石分解成越来越小的碎块。"],
+        ],
+        [
+          ["What eats dead leaves and animals in the soil?", "土壤里什么吃死去的叶子和动物？"],
+          ["Worms, insects and bacteria", "蚯蚓、昆虫和细菌"],
+          [
+            ["Birds and fish", "鸟和鱼"],
+            ["Rocks and rain", "岩石和雨"],
+          ],
+          [
+            '"Worms, insects and tiny living things called bacteria eat them and break them down."',
+            "蚯蚓、昆虫和叫细菌的微小生物吃掉它们，把它们分解。",
+          ],
+        ],
+        [
+          ["How do plants help soil?", "植物怎样帮助土壤？"],
+          ["Their roots hold it in place", "根把土壤固定住"],
+          [
+            ["They make it wet", "让它变湿"],
+            ["They make it warm", "让它变暖"],
+          ],
+          ['"Plants hold soil in place with their roots."', "植物用根把土壤固定住。"],
+        ],
+      ],
+    }),
   ],
 };

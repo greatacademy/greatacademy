@@ -2000,5 +2000,103 @@ He put the picture on his stall. It is still there today.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-sharing-the-apple-tree",
+      title: ["Sharing the Apple Tree", "分享苹果树"],
+      body: `There is a big apple tree in the small garden between our building and the next one. Nobody really owns it. For years, the apples fell on the ground and nobody picked them. They went bad, and the wasps came.
+
+Last autumn, Mrs Wu from the first floor had an idea. She put a note on the door of our building: "Apple picking on Saturday at ten. Everyone is welcome. Please bring a bag!"
+
+On Saturday, about twenty people came, from both buildings. Some people brought ladders. The children climbed up and picked apples from the high branches, and the adults held the ladders and caught the apples. Mr Hassan, who lives on the fourth floor, brought a big basket.
+
+We picked more than two hundred apples. We shared them so that every family got a bag. There were still many left, so Mrs Wu and some other people made apple pies and apple juice. Everyone came back in the afternoon for a little party under the tree.
+
+Before that day, I only knew a few neighbors. Now I know almost everyone. We started a group chat for the two buildings, and we share news, help each other and lend things.
+
+Next autumn, we will pick apples again. Maybe we will plant a pear tree too.`,
+      names: ["Mrs", "Wu", "Mr", "Hassan"],
+      glossed: ["buildings", "owns", "wasps", "autumn", "ladders", "branches", "adults", "basket", "pies", "pear"],
+      questions: [
+        [
+          ["What happened to the apples before?", "以前苹果怎么样了？"],
+          ["They fell on the ground and went bad", "掉在地上烂了"],
+          [
+            ["Children ate all of them", "孩子们把它们全吃了"],
+            ["A shop bought them", "一家商店买走了"],
+          ],
+          ['"For years, the apples fell on the ground and nobody picked them. They went bad."', "多年来苹果掉在地上没人捡，都烂了。"],
+        ],
+        [
+          ["What did the adults do?", "大人们做什么？"],
+          ["Held the ladders and caught the apples", "扶梯子、接苹果"],
+          [
+            ["Climbed the tree", "爬树"],
+            ["Sold the apples", "卖苹果"],
+          ],
+          ['"The adults held the ladders and caught the apples."', "大人们扶着梯子接苹果。"],
+        ],
+        [
+          ["What changed for the writer after that day?", "那天之后作者有什么变化？"],
+          ["The writer knows almost everyone now", "作者现在几乎认识所有人"],
+          [
+            ["The writer moved to a new building", "作者搬进了新楼"],
+            ["The writer stopped eating apples", "作者不再吃苹果"],
+          ],
+          ['"Before that day, I only knew a few neighbors. Now I know almost everyone."', "那天之前我只认识几个邻居，现在几乎认识所有人。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-car-at-the-gate",
+      title: ["The Car at the Gate", "堵在门口的车"],
+      body: `One Monday morning, a blue car was parked right in front of the gate of our building. Nobody could drive in or out. Mr. Lin from the third floor needed to take his wife to the hospital for a check-up. A delivery van was waiting in the street. People were getting angry.
+
+There was no phone number in the car. Some people wanted to call the police. One man wanted to let the air out of the tyres.
+
+Then Grandma Zhou had a better idea. She wrote a message in our building chat group: "Does anyone know whose blue car this is?" She added a photo. Within five minutes, a young woman ran out of the building next door. She was very red in the face.
+
+"I am so sorry!" she said. "I just moved here last night. I did not see the gate in the dark." She moved the car at once. Then she said sorry to Mr. Lin and helped him carry his bag.
+
+The next day, she knocked on doors with a box of cakes for everyone. Now she is in our chat group too.
+
+Grandma Zhou said, "Shouting does not move cars. Talking does."`,
+      names: ["Mr", "Lin", "Grandma", "Zhou"],
+      glossed: ["parked", "gate", "check-up", "delivery", "van", "tyres", "chat", "within", "knocked", "shouting"],
+      questions: [
+        [
+          ["Why was there a problem?", "出了什么问题？"],
+          ["A car was parked in front of the gate", "一辆车停在大门前"],
+          [
+            ["The gate was broken", "大门坏了"],
+            ["The street was full of water", "街上全是水"],
+          ],
+          [
+            '"One Monday morning, a blue car was parked right in front of the gate of our building."',
+            "一个星期一早上，一辆蓝色的车正好停在我们楼的大门前。",
+          ],
+        ],
+        [
+          ["What did Grandma Zhou do?", "周奶奶做了什么？"],
+          ["She wrote a message in the chat group", "在群里发了一条消息"],
+          [
+            ["She called the police", "报了警"],
+            ["She let the air out of the tyres", "给轮胎放了气"],
+          ],
+          [
+            '"She wrote a message in our building chat group: "Does anyone know whose blue car this is?""',
+            "她在我们楼的群里发了一条消息：“有人知道这辆蓝车是谁的吗？”",
+          ],
+        ],
+        [
+          ["Why did the young woman park there?", "那位年轻女士为什么停在那里？"],
+          ["She did not see the gate in the dark", "天黑没看到大门"],
+          [
+            ["She wanted to annoy people", "她想惹人生气"],
+            ["There was a sign that said she could", "有牌子说可以停"],
+          ],
+          ['"I did not see the gate in the dark."', "天黑了，我没看到大门。"],
+        ],
+      ],
+    }),
   ],
 };

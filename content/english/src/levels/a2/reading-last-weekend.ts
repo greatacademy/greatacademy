@@ -1905,5 +1905,111 @@ On the way home, my voice was gone from shouting. My dad bought me a blue scarf 
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-escape-room",
+      title: ["The Escape Room", "密室逃脱"],
+      body: `For my birthday last Saturday, my parents took me and three friends to an escape room.
+
+An escape room is a game. A team is locked in a room, and they have one hour to get out. To find the key, they must solve puzzles and find hidden clues.
+
+Our room looked like an old library. A woman explained the rules and closed the door. A big clock on the wall started counting down: sixty minutes.
+
+At first, we did not know what to do. We looked everywhere. Then Ben found a piece of paper inside a book. It had four numbers on it. We used them to open a small box on the desk. Inside the box, there was a map and a torch. "The map shows this room!" said Lucy. There was a red X near the fireplace.
+
+We looked near the fireplace and found a loose stone. Behind it was the key! But it did not open the main door. It opened a cupboard. Inside, there was another puzzle with colors. We worked together, and with only three minutes left, we opened the main door.
+
+We all shouted and jumped. We escaped with three minutes left! It was the best birthday ever. Next time, I want to try a harder room.`,
+      names: ["Ben", "Lucy", "X"],
+      glossed: ["escape", "escaped", "locked", "solve", "puzzles", "puzzle", "hidden", "clues", "torch", "fireplace", "loose", "cupboard"],
+      questions: [
+        [
+          ["How long does a team have to get out?", "一个队有多长时间出去？"],
+          ["One hour", "一个小时"],
+          [
+            ["Ten minutes", "十分钟"],
+            ["All day", "一整天"],
+          ],
+          ['"A team is locked in a room, and they have one hour to get out."', "一个队被锁在房间里，有一个小时出去。"],
+        ],
+        [
+          ["What did the key behind the stone open?", "石头后面的钥匙打开了什么？"],
+          ["A cupboard", "一个柜子"],
+          [
+            ["The main door", "大门"],
+            ["A book", "一本书"],
+          ],
+          ['"It opened a cupboard."', "它打开了一个柜子。"],
+        ],
+        [
+          ["How much time was left when they got out?", "他们出来时还剩多少时间？"],
+          ["Three minutes", "三分钟"],
+          [
+            ["Thirty minutes", "三十分钟"],
+            ["No time", "没有时间了"],
+          ],
+          ['"We escaped with three minutes left!"', "我们还剩三分钟时逃了出来！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-night-at-the-cinema",
+      title: ["A Night at the Cinema", "电影院之夜"],
+      body: `Last Friday evening, my aunt took my sister and me to the cinema. We do not go often, so it was a real treat.
+
+We chose a film about a girl who sails around the world alone. We wore special glasses to watch it. My little sister put them on and laughed. "Everything looks strange!" she said.
+
+Before the film, we bought a big box of popcorn and two drinks. The cinema was dark and cool, and the seats were soft and red. Before the film started, a message came on the screen: "Please turn off your phones." Everyone did.
+
+The film was amazing. In one part, a huge wave came toward the boat. It looked so real that my sister screamed and grabbed my arm. Some people behind us laughed, but I think they were scared too.
+
+The best part was the end. After many months at sea, the girl came home, and her family was waiting for her on the beach. I almost cried. My aunt did cry, but she said it was because of the popcorn salt in her eyes.
+
+We got home at ten. I was tired but happy. That night, I dreamed that I was sailing on a small boat across the ocean.`,
+      glossed: [
+        "popcorn",
+        "aunt",
+        "cinema",
+        "treat",
+        "sails",
+        "sailing",
+        "screen",
+        "amazing",
+        "toward",
+        "screamed",
+        "grabbed",
+        "scared",
+        "salt",
+        "dreamed",
+      ],
+      questions: [
+        [
+          ["Who took the writer to the cinema?", "谁带作者去了电影院？"],
+          ["Her aunt", "她的阿姨"],
+          [
+            ["Her mother", "她的妈妈"],
+            ["Her teacher", "她的老师"],
+          ],
+          ['"Last Friday evening, my aunt took my sister and me to the cinema."', "上周五晚上，阿姨带我和妹妹去了电影院。"],
+        ],
+        [
+          ["What was the film about?", "电影讲的是什么？"],
+          ["A girl who sails around the world alone", "一个独自环游世界航行的女孩"],
+          [
+            ["A family on a farm", "农场里的一家人"],
+            ["A dog that gets lost", "一只走丢的狗"],
+          ],
+          ['"We chose a film about a girl who sails around the world alone."', "我们选了一部讲一个女孩独自环游世界航行的电影。"],
+        ],
+        [
+          ["Why did the sister scream?", "妹妹为什么尖叫？"],
+          ["A huge wave looked very real", "一个巨浪看起来很真实"],
+          [
+            ["She lost her popcorn", "她的爆米花丢了"],
+            ["Her phone rang", "她的手机响了"],
+          ],
+          ['"It looked so real that my sister screamed and grabbed my arm."', "它看起来太真实了，妹妹尖叫着抓住了我的胳膊。"],
+        ],
+      ],
+    }),
   ],
 };

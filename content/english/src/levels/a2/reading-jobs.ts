@@ -1991,5 +1991,118 @@ So the next time you collect medicine, remember that someone has checked it care
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-sign-language-interpreter",
+      title: ["Talking with Hands", "用手说话"],
+      body: `Chen Jing has an unusual job. She is a sign language interpreter. She helps deaf people and hearing people understand each other.
+
+Deaf people cannot hear, or they can hear very little. Many of them use sign language. In sign language, people talk with their hands, faces and bodies. It is a real language, with its own grammar. Different countries have different sign languages. Chinese Sign Language is different from American Sign Language, for example.
+
+The parents of Chen Jing are both deaf, so she learned sign language at home when she was a baby. "Sign language was my first language," she says. "I learned to speak Chinese at school."
+
+Now she works in many places. In hospitals, she helps deaf patients talk to doctors. In courts, she helps deaf people understand what is happening. Sometimes she works on television. You can see her in a small box in the corner of the screen during the news.
+
+"The job is hard," she says. "I have to listen and sign at the same time, and I must not make mistakes. After an hour, my brain is very tired."
+
+Chen Jing thinks more people should learn some sign language. "Even saying 'hello' and 'thank you' in sign language can make a deaf person feel welcome."`,
+      names: ["Chen", "Jing", "Chinese", "Sign", "Language", "American"],
+      glossed: ["unusual", "sign", "interpreter", "deaf", "hearing", "grammar", "courts"],
+      questions: [
+        [
+          ["What does Chen Jing do?", "陈静做什么工作？"],
+          ["She is a sign language interpreter", "她是手语翻译"],
+          [
+            ["She is a doctor", "她是医生"],
+            ["She is a news reporter", "她是新闻记者"],
+          ],
+          ['"She is a sign language interpreter."', "她是手语翻译。"],
+        ],
+        [
+          ["How did Chen Jing learn sign language?", "陈静是怎样学会手语的？"],
+          ["At home, from her deaf parents", "在家里跟聋人父母学的"],
+          [
+            ["At university", "在大学"],
+            ["On television", "在电视上"],
+          ],
+          [
+            '"The parents of Chen Jing are both deaf, so she learned sign language at home when she was a baby."',
+            "陈静的父母都是聋人，所以她小时候就在家里学会了手语。",
+          ],
+        ],
+        [
+          ["What does Chen Jing think more people should do?", "陈静认为更多人应该做什么？"],
+          ["Learn some sign language", "学一些手语"],
+          [
+            ["Watch more television", "多看电视"],
+            ["Talk more loudly", "说话更大声"],
+          ],
+          ['"Chen Jing thinks more people should learn some sign language."', "陈静认为更多人应该学一些手语。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-cleaning-windows-high-in-the-sky",
+      title: ["Cleaning Windows High in the Sky", "高空擦窗"],
+      body: `Most people clean their windows with a cloth and a bucket of water. But Leo cleans windows three hundred meters above the ground. He is a window cleaner on tall towers in the city.
+
+Leo works on a small platform that hangs from the roof on strong steel ropes. A machine moves it slowly up and down the side of the tower. Sometimes he hangs on ropes alone, in a seat like a swing. He always wears a safety belt, and he checks every rope twice before he starts.
+
+"People ask me if I am scared," he says. "I was scared on my first day. Now I just think about the glass in front of me."
+
+The job is not only about height. The weather is very important. If the wind is too strong, Leo cannot work. Rain stops work too. In summer, the sun on the glass is very hot.
+
+Cleaning a tall tower takes a long time. The tallest tower in the world, in Dubai, has more than twenty thousand windows. A team of cleaners needs about three months to clean all of them. When they finish, it is time to start again!
+
+Leo loves his job. "I have the best view in the city," he says.`,
+      names: ["Leo", "Dubai"],
+      glossed: [
+        "cloth",
+        "bucket",
+        "meters",
+        "towers",
+        "tower",
+        "platform",
+        "steel",
+        "ropes",
+        "rope",
+        "swing",
+        "belt",
+        "scared",
+        "glass",
+        "height",
+        "tallest",
+        "cleaners",
+        "view",
+      ],
+      questions: [
+        [
+          ["Where does Leo work?", "利奥在哪里工作？"],
+          ["On the outside of tall towers", "在高楼外面"],
+          [
+            ["In a kitchen", "在厨房里"],
+            ["On a ship", "在船上"],
+          ],
+          ['"He is a window cleaner on tall towers in the city."', "他是城里高楼的擦窗工。"],
+        ],
+        [
+          ["What stops Leo from working?", "什么会让利奥停工？"],
+          ["Strong wind or rain", "大风或下雨"],
+          [
+            ["Hot sun", "大太阳"],
+            ["Cold mornings", "寒冷的早晨"],
+          ],
+          ['"If the wind is too strong, Leo cannot work."', "如果风太大，利奥就不能工作。"],
+        ],
+        [
+          ["How long does it take to clean all the windows of the tallest tower?", "清洁最高楼的所有窗户要多久？"],
+          ["About three months", "大约三个月"],
+          [
+            ["About three days", "大约三天"],
+            ["About three years", "大约三年"],
+          ],
+          ['"A team of cleaners needs about three months to clean all of them."', "一个清洁队大约需要三个月才能把它们全部擦完。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2169,5 +2169,139 @@ A chatbot is a tool. You still need your own brain.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-a-lift-works",
+      title: ["How a Lift Works", "电梯是怎样工作的"],
+      body: `Every day, millions of people use lifts. In the United States, people call them elevators. Without lifts, it would be very hard to live and work in tall buildings. But how does a lift go up and down?
+
+Most lifts in tall buildings work with strong steel ropes. The car, the box where people stand, hangs from these ropes. The ropes go over a big wheel at the top of the building, and on the other side they hold a heavy weight called a counterweight. The counterweight is about as heavy as the car with half of its passengers. When the car goes up, the counterweight goes down. This means the motor does not need to lift the whole weight of the car, so it uses less energy.
+
+Many people are afraid that the ropes will break. But this almost never happens. There are several ropes, and each one is strong enough to hold the car alone. Lifts also have special brakes. If the car moves too fast, the brakes hold it against the rails at the side.
+
+Today, computers control most lifts. When many people press buttons on different floors, the computer decides which car should stop where.
+
+The fastest lifts in the world, in China, can travel at more than seventy kilometers an hour.`,
+      names: ["United", "States", "China"],
+      glossed: [
+        "buildings",
+        "lifts",
+        "lift",
+        "elevators",
+        "steel",
+        "ropes",
+        "hangs",
+        "weight",
+        "counterweight",
+        "motor",
+        "energy",
+        "brakes",
+        "rails",
+      ],
+      questions: [
+        [
+          ["What is a counterweight?", "什么是配重？"],
+          ["A heavy weight on the other side of the ropes", "钢缆另一头的重物"],
+          [
+            ["The box where people stand", "人站的厢体"],
+            ["A kind of button", "一种按钮"],
+          ],
+          ['"On the other side they hold a heavy weight called a counterweight."', "钢缆另一头挂着一个叫配重的重物。"],
+        ],
+        [
+          ["Why does the counterweight help?", "配重有什么作用？"],
+          ["The motor uses less energy", "电机用的能量更少"],
+          [
+            ["It makes the lift slower", "让电梯更慢"],
+            ["It opens the doors", "它开门"],
+          ],
+          [
+            '"This means the motor does not need to lift the whole weight of the car, so it uses less energy."',
+            "这意味着电机不必提起整个轿厢的重量，所以耗能更少。",
+          ],
+        ],
+        [
+          ["What happens if the car moves too fast?", "如果轿厢移动太快会怎样？"],
+          ["Special brakes hold it against the rails", "特殊刹车把它卡在导轨上"],
+          [
+            ["The ropes break", "钢缆断了"],
+            ["The lights go out", "灯灭了"],
+          ],
+          [
+            '"If the car moves too fast, the brakes hold it against the rails at the side."',
+            "如果轿厢移动太快，刹车会把它卡在两侧的导轨上。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-headphones-that-make-silence",
+      title: ["Headphones That Make Silence", "制造安静的耳机"],
+      body: `On a plane, a train or a busy street, there is always noise. Some headphones can make most of that noise disappear. They are called noise-cancelling headphones. How do they work?
+
+Sound travels through the air in waves. Each wave has high parts and low parts, a little like waves in the sea. Noise-cancelling headphones have tiny microphones on the outside. These microphones listen to the noise around you. Then a small computer chip makes a new sound. This new sound is the exact opposite of the noise. Where the noise wave goes up, the new wave goes down.
+
+When the two waves meet, they cancel each other out. You hear much less noise, but you can still hear your music clearly.
+
+These headphones work best with steady, low sounds, like the engine of a plane or a train. They are not so good with sudden sounds or voices.
+
+The idea is old. An American engineer, Amar Bose, started to work on it after a noisy flight in 1978. At first, only pilots used these headphones. Today, many people have them.
+
+But be careful. When you walk near roads, you need to hear cars and bikes. So take them off, or turn on the mode that lets outside sounds in.`,
+      names: ["American", "Amar", "Bose"],
+      glossed: [
+        "headphones",
+        "noise-cancelling",
+        "disappear",
+        "cancelling",
+        "waves",
+        "wave",
+        "microphones",
+        "chip",
+        "exact",
+        "opposite",
+        "cancel",
+        "clearly",
+        "steady",
+        "engine",
+        "sudden",
+        "voices",
+        "engineer",
+        "noisy",
+        "pilots",
+        "mode",
+      ],
+      questions: [
+        [
+          ["What do the microphones on the headphones do?", "耳机上的麦克风有什么作用？"],
+          ["They listen to the noise around you", "收听你周围的噪音"],
+          [
+            ["They record your voice", "录你的声音"],
+            ["They play music", "播放音乐"],
+          ],
+          ['"These microphones listen to the noise around you."', "这些麦克风收听你周围的噪音。"],
+        ],
+        [
+          ["What sounds do these headphones work best with?", "这种耳机对什么声音效果最好？"],
+          ["Steady, low sounds like engines", "稳定低沉的声音，比如发动机声"],
+          [
+            ["Voices", "说话声"],
+            ["Sudden sounds", "突然的声音"],
+          ],
+          [
+            '"These headphones work best with steady, low sounds, like the engine of a plane or a train."',
+            "这种耳机对稳定低沉的声音效果最好，比如飞机或火车的发动机声。",
+          ],
+        ],
+        [
+          ["Why should you be careful near roads?", "为什么在路边要小心？"],
+          ["You need to hear cars and bikes", "你需要听到汽车和自行车"],
+          [
+            ["The headphones may break", "耳机可能会坏"],
+            ["The music is too loud for others", "音乐太吵了"],
+          ],
+          ['"When you walk near roads, you need to hear cars and bikes."', "在路边走时，你需要听到汽车和自行车的声音。"],
+        ],
+      ],
+    }),
   ],
 };
