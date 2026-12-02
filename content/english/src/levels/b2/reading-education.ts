@@ -1448,5 +1448,123 @@ The debate continues because it touches on deep questions about fairness and the
         ],
       ],
     }),
+    passage({
+      id: "b2-education-a-garden-for-children",
+      title: ["A garden for children", "儿童的花园"],
+      body: `Today, in many countries, young children spend a year or more in a kindergarten before starting school. They play, sing, build with blocks and learn to get along with others. The word "kindergarten" is German and means "garden for children". It was invented by a German teacher, Friedrich Froebel, nearly two hundred years ago.
+
+Froebel was born in 1782. As a young man, he worked with the Swiss educator Johann Heinrich Pestalozzi, who believed that children learn best through their senses and activity rather than by memorising words. Froebel developed these ideas further. He believed that early childhood was a special stage of life, with its own value, not just a preparation for school.
+
+In 1837, Froebel opened an institution for young children in Bad Blankenburg, and in 1840 he gave it the name kindergarten. He imagined children as young plants that should be allowed to grow naturally, with teachers as gardeners who care for them. Play, he argued, was not a waste of time but the most important way in which young children learn.
+
+Froebel designed a series of educational toys, which he called "gifts". They included soft balls, wooden blocks, cubes and cylinders. Children used them to explore shapes, numbers and patterns and to build things from their imagination. He also developed "occupations", such as paper folding, weaving, drawing and working with clay, along with songs, games and gardening. Each child in his kindergartens had a small garden to look after.
+
+Froebel also believed that women were especially suited to teaching young children, and he trained many young women as kindergarten teachers. This opened a new profession to women at a time when they had few opportunities for paid work.
+
+Not everyone approved. In 1851, the Prussian government banned kindergartens, believing that they spread dangerous political and religious ideas. Froebel died the following year. But his followers took the idea abroad. The first kindergarten in the United States was opened in 1856 by Margarethe Schurz, a German immigrant, and the first English speaking one in Boston in 1860 by Elizabeth Peabody. Kindergartens soon spread across Europe, America and Japan, and later to China and the rest of the world. The ban in Prussia was lifted in 1860.
+
+The influence of Froebel can still be seen in classrooms today. Building blocks, play based learning and the idea that children learn through activity rather than sitting still all owe something to him.
+
+Debates continue about how much formal teaching young children should receive. But the basic idea that play matters, that a child is not just a small adult, remains his lasting gift.`,
+      names: [
+        "German",
+        "Friedrich",
+        "Froebel",
+        "Swiss",
+        "Johann",
+        "Heinrich",
+        "Pestalozzi",
+        "Bad",
+        "Blankenburg",
+        "Prussian",
+        "United",
+        "States",
+        "Margarethe",
+        "Schurz",
+        "English",
+        "Boston",
+        "Elizabeth",
+        "Peabody",
+        "Europe",
+        "America",
+        "Japan",
+        "China",
+        "Prussia",
+        "Frank",
+        "Lloyd",
+        "Wright",
+      ],
+      glossed: [
+        "kindergarten",
+        "kindergartens",
+        "childhood",
+        "educator",
+        "senses",
+        "memorising",
+        "preparation",
+        "institution",
+        "naturally",
+        "gardeners",
+        "educational",
+        "cubes",
+        "cylinders",
+        "imagination",
+        "occupations",
+        "folding",
+        "weaving",
+        "clay",
+        "gardening",
+        "suited",
+        "trained",
+        "profession",
+        "opportunities",
+        "approved",
+        "religious",
+        "immigrant",
+        "geometric",
+        "architect",
+        "shaped",
+        "formal",
+        "lasting",
+      ],
+      questions: [
+        [
+          ["What did Froebel believe about play?", "福禄贝尔对游戏有什么看法？"],
+          ["It was the most important way young children learn", "它是幼儿学习最重要的方式"],
+          [
+            ["It was a waste of time", "它是浪费时间"],
+            ["It should only happen at home", "只应在家里进行"],
+          ],
+          [
+            '"Play, he argued, was not a waste of time but the most important way in which young children learn."',
+            "他认为游戏不是浪费时间，而是幼儿学习最重要的方式。",
+          ],
+        ],
+        [
+          ['What were Froebel\'s "gifts"?', '福禄贝尔的"恩物"是什么？'],
+          ["Educational toys such as balls and blocks", "球、积木等教育玩具"],
+          [
+            ["Presents for teachers", "给老师的礼物"],
+            ["Prizes for the best students", "给优秀学生的奖品"],
+          ],
+          [
+            "\"Froebel designed a series of educational toys, which he called 'gifts'. They included soft balls, wooden blocks, cubes and cylinders.\"",
+            '福禄贝尔设计了一系列教育玩具，称为"恩物"，包括软球、木积木、立方体和圆柱体。',
+          ],
+        ],
+        [
+          ["Why did the Prussian government ban kindergartens?", "普鲁士政府为什么禁止幼儿园？"],
+          ["It believed they spread dangerous ideas", "它认为幼儿园传播危险思想"],
+          [
+            ["There were not enough teachers", "老师不够"],
+            ["Children did not like them", "孩子们不喜欢"],
+          ],
+          [
+            '"The Prussian government banned kindergartens, believing that they spread dangerous political and religious ideas."',
+            "普鲁士政府禁止幼儿园，认为它们传播危险的政治和宗教思想。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1457,5 +1457,113 @@ Retirement was a social invention, created to meet the needs of a particular tim
         ],
       ],
     }),
+    passage({
+      id: "b2-society-counting-the-people",
+      title: ["Counting the people", "清点人口"],
+      body: `How many people live in a country? How old are they, where do they live and what work do they do? Governments need these facts to plan schools, hospitals, roads and taxes. The main way to find them out is a census: an official count of every person in a country at a particular time.
+
+Counting people is an ancient practice. Records survive of counts in ancient Egypt, Babylon and China. In China, a count made in the year 2 recorded around fifty-seven million people, and it is one of the oldest surviving census results in the world. The Romans counted their citizens regularly, partly to decide who should pay taxes and serve in the army. In 1086, William the Conqueror ordered a great survey of England, later called the Domesday Book, which recorded land, animals and people in thousands of villages.
+
+Modern censuses began in the eighteenth century. Sweden started a regular national count in 1749, and the United States held its first census in 1790, because its constitution required a count every ten years to decide how many representatives each state should have in Congress. Britain held its first census in 1801. Since then, most countries have held one about every ten years.
+
+Counting millions of people is a huge task. Before computers, results were added up by hand, which could take years. For the American census of 1890, an engineer called Herman Hollerith designed a machine that read information from holes in paper cards. It made counting much faster, and the company he founded later became part of IBM, one of the largest computer companies of the twentieth century.
+
+A census can be politically sensitive. Because its numbers decide how money and power are shared, groups sometimes argue about how questions are asked or who is counted. Some people are hard to reach, such as those who move often or have no fixed home, and they may be missed. In some countries, a census has been delayed for years because of political disagreements.
+
+Ways of counting are changing. Many countries now let people answer online. Some, such as Denmark, Finland and Sweden, no longer send forms to every household. Instead, they combine information already held in official registers of population, homes and jobs. This is cheaper and faster, but it depends on accurate records and public trust in how personal data is used.
+
+China carried out its seventh national census in 2020, sending around seven million workers to visit homes.
+
+A census is more than a number. It gives a picture of a society at one moment: how it lives, works and changes.`,
+      names: [
+        "Egypt",
+        "Babylon",
+        "China",
+        "Romans",
+        "William",
+        "Conqueror",
+        "England",
+        "Domesday",
+        "Book",
+        "Sweden",
+        "United",
+        "States",
+        "Congress",
+        "Britain",
+        "American",
+        "Herman",
+        "Hollerith",
+        "IBM",
+        "Denmark",
+        "Finland",
+        "India",
+      ],
+      glossed: [
+        "census",
+        "censuses",
+        "official",
+        "ancient",
+        "practice",
+        "surviving",
+        "citizens",
+        "regularly",
+        "partly",
+        "survey",
+        "constitution",
+        "representatives",
+        "founded",
+        "politically",
+        "sensitive",
+        "religion",
+        "ethnic",
+        "delayed",
+        "disagreements",
+        "household",
+        "registers",
+        "accurate",
+        "personal",
+        "data",
+        "populous",
+        "pandemic",
+        "historians",
+        "trace",
+        "ancestors",
+      ],
+      questions: [
+        [
+          ["Why did the United States hold a census every ten years?", "美国为什么每十年进行一次人口普查？"],
+          ["Its constitution required it to decide representatives in Congress", "宪法要求以此决定国会代表人数"],
+          [
+            ["To find new soldiers", "为了招募新兵"],
+            ["Because Britain asked it to", "因为英国要求"],
+          ],
+          [
+            '"Its constitution required a count every ten years to decide how many representatives each state should have in Congress."',
+            "宪法要求每十年清点一次，以决定每个州在国会有多少代表。",
+          ],
+        ],
+        [
+          ["What did Herman Hollerith design?", "赫尔曼·霍勒瑞斯设计了什么？"],
+          ["A machine that read holes in paper cards", "一台读取纸卡上孔洞的机器"],
+          [
+            ["The first online census form", "第一份网上普查表"],
+            ["A new type of pen", "一种新式钢笔"],
+          ],
+          ['"He designed a machine that read information from holes in paper cards."', "他设计了一台从纸卡孔洞中读取信息的机器。"],
+        ],
+        [
+          ["How do Denmark, Finland and Sweden count people now?", "丹麦、芬兰和瑞典现在怎样清点人口？"],
+          ["They combine information from official registers", "它们整合官方登记册中的信息"],
+          [
+            ["They send forms to every household", "它们给每户寄表格"],
+            ["They no longer count people", "它们不再清点人口"],
+          ],
+          [
+            '"They combine information already held in official registers of population, homes and jobs."',
+            "它们整合官方人口、住房和工作登记册中已有的信息。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

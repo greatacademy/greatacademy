@@ -1766,5 +1766,135 @@ Even in his Nobel lecture, however, Fleming warned that bacteria could become re
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-lady-with-the-lamp",
+      title: ["The lady with the lamp", "提灯女士"],
+      body: `In the nineteenth century, nursing was not considered a respectable job. Hospitals were often dirty and crowded, and nurses had little training. One woman did more than anyone else to change this: Florence Nightingale.
+
+Nightingale was born in 1820 into a wealthy British family. Her parents expected her to marry and live a comfortable life, but she believed she had a calling to help the sick. Against their wishes, she trained as a nurse in Germany and later ran a small hospital for women in London.
+
+Her chance to make a difference came during the Crimean War, which began in 1853. Britain, France and the Ottoman Empire were fighting Russia, and newspaper reports described terrible conditions for wounded British soldiers. In 1854, the government asked Nightingale to lead a group of thirty-eight nurses to the army hospital at Scutari, near Istanbul.
+
+What she found was shocking. The hospital was built over drains that leaked, and it lacked basic supplies such as towels and clean sheets. Far more soldiers were dying from diseases such as cholera, typhus and dysentery than from their wounds. Nightingale and her nurses cleaned the wards, organised a kitchen and a laundry and improved the food. At night, she walked through the wards with a lamp to check on patients, which earned her the name "the lady with the lamp". In 1855, a commission sent by the government cleaned the drains and improved the air in the building, and the death rate fell dramatically.
+
+Nightingale returned to Britain as a national hero, but she avoided public attention. She devoted the rest of her life to reform, working mostly from her home because of poor health. She was also a gifted statistician. She collected data on the causes of soldier deaths and showed it in new kinds of charts, including a circle divided into sections, sometimes called a rose diagram. These charts showed clearly that most deaths had been caused by preventable disease, and they helped persuade the government to improve conditions in military hospitals and barracks.
+
+In 1860, she opened the Nightingale Training School for Nurses at St Thomas' Hospital in London. Her book "Notes on Nursing" emphasised fresh air, light, cleanliness, good food and attention to patients as individuals.
+
+Today, some historians point out that she was not the only nurse who made a difference in the war. Mary Seacole, a Jamaican British woman, travelled to the Crimea at her own expense and cared for soldiers near the front.
+
+Nightingale died in 1910. Her birthday, the twelfth of May, is now celebrated around the world as International Nurses Day.`,
+      names: [
+        "Florence",
+        "Nightingale",
+        "British",
+        "Germany",
+        "London",
+        "Crimean",
+        "War",
+        "Britain",
+        "France",
+        "Ottoman",
+        "Empire",
+        "Russia",
+        "Scutari",
+        "Istanbul",
+        "Royal",
+        "Statistical",
+        "Society",
+        "Training",
+        "School",
+        "Nurses",
+        "St",
+        "Thomas",
+        "Hospital",
+        "Notes",
+        "Nursing",
+        "Mary",
+        "Seacole",
+        "Jamaican",
+        "Crimea",
+        "May",
+        "International",
+        "Day",
+      ],
+      glossed: [
+        "nursing",
+        "respectable",
+        "wealthy",
+        "calling",
+        "trained",
+        "drains",
+        "leaked",
+        "lacked",
+        "towels",
+        "sheets",
+        "cholera",
+        "typhus",
+        "dysentery",
+        "wards",
+        "organised",
+        "laundry",
+        "commission",
+        "dramatically",
+        "devoted",
+        "reform",
+        "gifted",
+        "statistician",
+        "data",
+        "charts",
+        "sections",
+        "diagram",
+        "preventable",
+        "persuade",
+        "military",
+        "barracks",
+        "elected",
+        "graduates",
+        "emphasised",
+        "cleanliness",
+        "individuals",
+        "historians",
+        "expense",
+      ],
+      questions: [
+        [
+          ["Why were so many soldiers dying at Scutari?", "斯库塔里为什么有那么多士兵死去？"],
+          ["Mostly from diseases, not from their wounds", "大多死于疾病，而非伤口"],
+          [
+            ["From the cold weather", "因为天气寒冷"],
+            ["Because there were too many nurses", "因为护士太多"],
+          ],
+          [
+            '"Far more soldiers were dying from diseases such as cholera, typhus and dysentery than from their wounds."',
+            "死于霍乱、斑疹伤寒和痢疾等疾病的士兵远多于死于伤口的。",
+          ],
+        ],
+        [
+          ["How did Nightingale use her charts?", "南丁格尔怎样使用她的图表？"],
+          ["To show that most deaths came from preventable disease", "用来显示大多数死亡源于可预防的疾病"],
+          [
+            ["To plan battles", "用来策划战斗"],
+            ["To sell her book", "用来推销她的书"],
+          ],
+          [
+            '"These charts showed clearly that most deaths had been caused by preventable disease."',
+            "这些图表清楚地显示，大多数死亡是由可预防的疾病造成的。",
+          ],
+        ],
+        [
+          ["Who was Mary Seacole?", "玛丽·西克尔是谁？"],
+          ["A Jamaican British woman who cared for soldiers", "一位照顾士兵的牙买加裔英国女性"],
+          [
+            ["The mother of Florence Nightingale", "南丁格尔的母亲"],
+            ["A Russian doctor", "一位俄罗斯医生"],
+          ],
+          [
+            '"Mary Seacole, a Jamaican British woman, travelled to the Crimea at her own expense and cared for soldiers near the front."',
+            "牙买加裔英国女性玛丽·西克尔自费前往克里米亚，在前线附近照顾士兵。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

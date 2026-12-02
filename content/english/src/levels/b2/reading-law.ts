@@ -1659,5 +1659,124 @@ The trial by ordeal reminds us that ideas of justice and evidence are not fixed.
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-first-police",
+      title: ["The first police", "最早的警察"],
+      body: `Today, most people take the police for granted: men and women in uniform who patrol the streets, respond to emergencies and investigate crimes. But the modern police force is a fairly recent invention. In many cities, it is less than two hundred years old.
+
+Before modern police forces, keeping order was often the job of ordinary citizens. In England, unpaid constables, chosen from the local community, served for a year at a time. Victims of crime often had to catch criminals themselves or pay private "thief takers" to do it, and some thief takers were criminals themselves. In London in the eighteenth century, the novelist and magistrate Henry Fielding and his brother John created the Bow Street Runners, a small group of paid officers who investigated crimes. But London, a city of more than a million people, still had no organised police force.
+
+Many British people opposed the idea of a police force. They associated it with France, where police had been used to spy on citizens and control political opposition. They worried that a police force would threaten their freedom.
+
+In 1829, the Home Secretary, Robert Peel, persuaded Parliament to create the Metropolitan Police for London. To win public trust, the new force was designed to be very different from an army. Officers wore blue coats and tall hats, rather than red military uniforms, and they carried only a short wooden stick, not guns. They were expected to be polite and to use force only when necessary. Londoners called them "bobbies" or "peelers", after Robert Peel.
+
+The principles behind the new force are often summarised as the "Peelian principles", although they were probably written down later by others. One of the most famous states that "the police are the public and the public are the police". In other words, police officers are simply citizens who are paid to do work that every citizen has a duty to do. Another principle says that the success of the police should be measured by the absence of crime, not by the number of arrests. This idea is often called "policing by consent": the police depend on public cooperation and approval, not on fear.
+
+At first, the new police met hostility, but they gradually won acceptance.
+
+Today, police forces around the world differ a great deal. Some, like most officers in Britain, still do not routinely carry guns. Debates continue about the power of the police, the use of force and how to keep the trust of every community. These debates often return to the question that Peel had to answer in 1829: how can a society keep order while protecting the freedom of its citizens?`,
+      names: [
+        "England",
+        "London",
+        "Henry",
+        "Fielding",
+        "John",
+        "Bow",
+        "Street",
+        "Runners",
+        "British",
+        "France",
+        "Home",
+        "Secretary",
+        "Robert",
+        "Peel",
+        "Parliament",
+        "Metropolitan",
+        "Police",
+        "Londoners",
+        "Peelian",
+        "New",
+        "York",
+        "Britain",
+      ],
+      glossed: [
+        "takers",
+        "bobbies",
+        "peelers",
+        "granted",
+        "uniform",
+        "uniforms",
+        "patrol",
+        "emergencies",
+        "investigate",
+        "investigated",
+        "fairly",
+        "citizens",
+        "unpaid",
+        "constables",
+        "watchmen",
+        "lanterns",
+        "victims",
+        "criminals",
+        "novelist",
+        "magistrate",
+        "organised",
+        "associated",
+        "spy",
+        "opposition",
+        "threaten",
+        "persuaded",
+        "military",
+        "principles",
+        "summarised",
+        "duty",
+        "absence",
+        "arrests",
+        "policing",
+        "consent",
+        "cooperation",
+        "approval",
+        "hostility",
+        "gradually",
+        "acceptance",
+        "partly",
+        "routinely",
+      ],
+      questions: [
+        [
+          ["Why did many British people oppose a police force?", "许多英国人为什么反对建立警察队伍？"],
+          ["They feared it would threaten their freedom", "他们担心它会威胁自由"],
+          [
+            ["They thought it would cost too little", "他们认为成本太低"],
+            ["They wanted soldiers instead", "他们想要士兵"],
+          ],
+          ['"They worried that a police force would threaten their freedom."', "他们担心警察队伍会威胁他们的自由。"],
+        ],
+        [
+          ["How was the new police force made different from an army?", "新警察队伍怎样与军队区别开来？"],
+          ["Blue coats, no guns and only a short wooden stick", "穿蓝色外套，不带枪，只带短木棍"],
+          [
+            ["Red uniforms and swords", "红色军装和佩剑"],
+            ["They rode horses everywhere", "他们到处骑马"],
+          ],
+          [
+            '"Officers wore blue coats and tall hats, rather than red military uniforms, and they carried only a short wooden stick, not guns."',
+            "警察穿蓝色外套、戴高帽，而不是红色军装，只带一根短木棍，不带枪。",
+          ],
+        ],
+        [
+          ["According to the principles, how should police success be measured?", "按照这些原则，警察的成功应怎样衡量？"],
+          ["By the absence of crime", "看犯罪是否消失"],
+          [
+            ["By the number of arrests", "看逮捕人数"],
+            ["By the number of officers", "看警察人数"],
+          ],
+          [
+            '"The success of the police should be measured by the absence of crime, not by the number of arrests."',
+            "警察的成功应以犯罪的消失来衡量，而不是逮捕人数。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

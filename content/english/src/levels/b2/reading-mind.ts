@@ -1383,5 +1383,97 @@ Memory, it seems, is not a simple recording of everything we experience. Our min
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-going-along-with-the-group",
+      title: ["Going along with the group", "随大流"],
+      body: `Imagine you are taking part in a simple experiment. You sit at a table with seven other people. The researcher shows a card with a single line on it, and then another card with three lines of different lengths. Your task is to say which of the three lines is the same length as the first. The answer is obvious. But one by one, the others give the same wrong answer. When your turn comes, what do you say?
+
+This was the situation created by the American psychologist Solomon Asch in a famous series of experiments around 1951. In fact, the other people at the table were actors working with the researcher, and only one person was a real participant. On most rounds, the actors gave the correct answer, but on twelve of the eighteen rounds, they all gave the same wrong one.
+
+The results surprised Asch. On these critical rounds, participants went along with the group and gave the wrong answer about a third of the time. Around three quarters of participants conformed at least once, although about a quarter never did. When participants did the same task alone, they made almost no mistakes.
+
+Why did people give answers they could see were wrong? In interviews afterwards, some said they had doubted their own eyes and assumed the group must be right. Others knew the group was wrong but did not want to look strange or stand out. Psychologists describe these two reasons as informational influence, when we use others as a source of information, and normative influence, when we want to be accepted by the group.
+
+Asch also discovered what makes people more or less likely to conform. When just one other person in the group gave the correct answer, conformity fell dramatically. Having a single ally made it much easier to resist.
+
+Later studies have repeated the experiment in many countries, with varying results. Some research suggests that conformity is higher in cultures that value group harmony, and that it has declined in the United States since the original studies.
+
+Conformity is not always bad. Following group norms helps societies function, and in situations where others know more than we do, copying them can be wise. But conformity can also lead people to accept false information, stay silent about wrongdoing or join in harmful behaviour.
+
+The experiments suggest a practical lesson. If you disagree with a group, saying so may help others who privately agree with you to speak up. And if you are the leader of a group, inviting different opinions, or asking people to write their views before discussing them, can lead to better decisions.`,
+      names: ["American", "Solomon", "Asch", "United", "States"],
+      glossed: [
+        "rounds",
+        "obvious",
+        "psychologist",
+        "psychologists",
+        "participant",
+        "participants",
+        "correct",
+        "critical",
+        "conformed",
+        "conform",
+        "conformity",
+        "interviews",
+        "afterwards",
+        "doubted",
+        "assumed",
+        "informational",
+        "normative",
+        "dramatically",
+        "ally",
+        "resist",
+        "privately",
+        "varying",
+        "harmony",
+        "declined",
+        "critics",
+        "independence",
+        "norms",
+        "function",
+        "wrongdoing",
+        "harmful",
+        "behaviour",
+        "practical",
+      ],
+      questions: [
+        [
+          ["Who were the other people at the table?", "桌边的其他人是谁？"],
+          ["Actors working with the researcher", "与研究者合作的演员"],
+          [
+            ["Other real participants", "其他真正的被试"],
+            ["Asch and his students", "阿希和他的学生"],
+          ],
+          [
+            '"In fact, the other people at the table were actors working with the researcher, and only one person was a real participant."',
+            "事实上，桌边的其他人都是与研究者合作的演员，只有一个人是真正的被试。",
+          ],
+        ],
+        [
+          ["What made people much less likely to conform?", "什么让人大大减少从众？"],
+          ["One other person giving the correct answer", "另有一个人给出正确答案"],
+          [
+            ["A larger group", "更大的群体"],
+            ["A harder question", "更难的问题"],
+          ],
+          [
+            '"When just one other person in the group gave the correct answer, conformity fell dramatically."',
+            "只要群体中另有一人给出正确答案，从众就大幅减少。",
+          ],
+        ],
+        [
+          ["What can a group leader do to get better decisions?", "群体领导者可以怎样做出更好的决定？"],
+          ["Invite different opinions or ask people to write views first", "征求不同意见，或让大家先写下看法"],
+          [
+            ["Ask everyone to agree quickly", "要求大家快速达成一致"],
+            ["Speak first and loudly", "先发言并大声说"],
+          ],
+          [
+            '"Inviting different opinions, or asking people to write their views before discussing them, can lead to better decisions."',
+            "征求不同意见，或让大家讨论前先写下看法，能带来更好的决定。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

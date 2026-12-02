@@ -1603,5 +1603,121 @@ The Depression left lasting lessons. Many countries created systems to support t
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-year-money-became-worthless",
+      title: ["The year money became worthless", "钱变得一文不值的那一年"],
+      body: `In November 1923, a loaf of bread in Berlin cost around two hundred billion marks. Only a few years earlier, it had cost less than one mark. Workers were paid twice a day and rushed to the shops before prices rose again. Children played with banknotes, and some people burned money because it was cheaper than buying wood. Germany was suffering one of the most famous cases of hyperinflation in history.
+
+Inflation means that prices rise over time, so that money buys less. A little inflation is normal in most economies. Hyperinflation is different: prices rise so fast that money loses almost all its value, often within months.
+
+The roots of the German crisis lay in the First World War. Germany had paid for the war mainly by borrowing and printing money, expecting to win and make the other side pay. Instead, it lost. Under the peace treaty, it had to pay large sums, called reparations, to the countries that had won, especially France and Belgium. The government could not raise enough through taxes, so it continued to print money.
+
+In January 1923, after Germany failed to make some payments, French and Belgian troops occupied the Ruhr, the most important industrial region of Germany. The German government encouraged workers there to stop working and paid them, printing even more money to do so. Prices exploded. Printing presses worked day and night to produce notes, some of them printed on one side only. People with savings were ruined, while those with debts found them easy to pay.
+
+The crisis ended in late 1923, when a new currency, the Rentenmark, was introduced. The government strictly limited the amount issued, and one new mark replaced a trillion old ones. Later, reparations were reduced and spread over a longer period, with help from American loans. Prices became stable again.
+
+But the damage remained. Many middle class families had lost their savings, and their trust in the government and in democracy was weakened. Historians argue that this experience, followed by the Great Depression a few years later, helped extremist parties, including the Nazis, gain support. In Germany today, the memory of 1923 still influences attitudes, and many Germans remain particularly worried about inflation.
+
+Germany was not the only case. Hungary after the Second World War experienced the worst hyperinflation ever recorded, with prices doubling about every fifteen hours at the peak.
+
+The lesson most economists draw is that governments should not simply print money to pay their bills. Most countries now give central banks independence to control the money supply, with the aim of keeping inflation low and steady.`,
+      names: [
+        "November",
+        "Berlin",
+        "Germany",
+        "German",
+        "Germans",
+        "First",
+        "World",
+        "War",
+        "France",
+        "Belgium",
+        "January",
+        "French",
+        "Belgian",
+        "Ruhr",
+        "Rentenmark",
+        "American",
+        "Great",
+        "Depression",
+        "Nazis",
+        "Hungary",
+        "Second",
+        "Zimbabwe",
+        "Venezuela",
+      ],
+      glossed: [
+        "worthless",
+        "loaf",
+        "marks",
+        "mark",
+        "banknotes",
+        "hyperinflation",
+        "inflation",
+        "economies",
+        "economists",
+        "define",
+        "roots",
+        "treaty",
+        "sums",
+        "reparations",
+        "troops",
+        "occupied",
+        "industrial",
+        "exploded",
+        "presses",
+        "notes",
+        "debts",
+        "currency",
+        "strictly",
+        "issued",
+        "trillion",
+        "stable",
+        "democracy",
+        "weakened",
+        "historians",
+        "extremist",
+        "attitudes",
+        "peak",
+        "severe",
+        "central",
+        "independence",
+      ],
+      questions: [
+        [
+          ["Why did Germany print so much money?", "德国为什么印那么多钱？"],
+          ["It could not raise enough through taxes to pay its costs", "它无法通过税收筹够钱支付开销"],
+          [
+            ["The people asked for more banknotes", "人们要更多钞票"],
+            ["It had won the war", "它赢了战争"],
+          ],
+          [
+            '"The government could not raise enough through taxes, so it continued to print money."',
+            "政府无法通过税收筹够钱，于是继续印钞。",
+          ],
+        ],
+        [
+          ["How did the crisis end?", "危机是怎样结束的？"],
+          ["A new currency was introduced and strictly limited", "发行了新货币，并严格限制发行量"],
+          [
+            ["Germany won back the Ruhr", "德国夺回了鲁尔"],
+            ["Prices fell by themselves", "价格自己降了下来"],
+          ],
+          [
+            '"The crisis ended in late 1923, when a new currency, the Rentenmark, was introduced. The government strictly limited the amount issued."',
+            "1923 年末，政府推出新货币地租马克，严格限制发行量，危机才结束。",
+          ],
+        ],
+        [
+          ["What lesson do most economists draw?", "大多数经济学家得出什么教训？"],
+          ["Governments should not simply print money to pay bills", "政府不应简单地印钞来付账"],
+          [
+            ["Governments should print more money", "政府应该多印钞票"],
+            ["Inflation is always good", "通货膨胀总是好的"],
+          ],
+          ['"Governments should not simply print money to pay their bills."', "政府不应简单地印钞来支付账单。"],
+        ],
+      ],
+    }),
   ],
 };

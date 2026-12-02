@@ -1651,5 +1651,123 @@ The Channel Tunnel showed that large international projects are possible when co
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-press-that-changed-the-world",
+      title: ["The press that changed the world", "改变世界的印刷机"],
+      body: `Before the fifteenth century in Europe, every book was copied by hand. A single Bible could take a skilled writer more than a year to complete, and books were rare and expensive. Then, around 1450, a goldsmith in the German city of Mainz, Johannes Gutenberg, developed a system of printing with movable metal type. Within fifty years, millions of books had been printed, and European society was transformed.
+
+Gutenberg was not the first to print. In China, printing from carved wooden blocks was used from at least the seventh century, and the oldest surviving dated printed book, a copy of the Diamond Sutra, was made in 868. Around 1040, a Chinese craftsman called Bi Sheng invented movable type made of clay. In Korea, books were printed with metal movable type in the thirteenth and fourteenth centuries. But Chinese writing uses thousands of characters, which made movable type less practical than block printing, while the Latin alphabet has only a few dozen letters.
+
+Gutenberg combined several inventions into one efficient system. He developed a hand mould that could cast large numbers of identical metal letters quickly from a mixture of lead, tin and antimony. He created an oil based ink that stuck to metal, and he adapted the screw press, used for making wine and olive oil, to press paper evenly onto the type. Workers arranged the letters into lines and pages, printed many copies, then took the type apart and used the letters again.
+
+His most famous work, the Gutenberg Bible, was completed around 1455. About one hundred and eighty copies were printed, and around forty-nine survive today.
+
+Printing spread quickly. By 1500, there were printing presses in more than two hundred European cities. Books became cheaper, and more people learned to read. Ideas could now spread faster and more widely than ever before. When Martin Luther published his criticisms of the Catholic Church in 1517, printed copies spread across Germany within weeks, helping the Protestant Reformation to grow. Scientists could share their discoveries accurately, since every copy of a printed book was the same.
+
+Gutenberg himself did not become rich. He borrowed heavily to finance his work and lost control of his business to his partner, Johann Fust, after a court case. He died in 1468, and little is known about his life.
+
+Many historians consider the printing press one of the most important inventions in human history. It made knowledge available to far more people and changed religion, science and politics. Some compare it with the internet: both made it much easier to share information, and both raised new questions about who controls knowledge and what is true.`,
+      names: [
+        "Europe",
+        "Bible",
+        "German",
+        "Mainz",
+        "Johannes",
+        "Gutenberg",
+        "European",
+        "China",
+        "Diamond",
+        "Sutra",
+        "Chinese",
+        "Bi",
+        "Sheng",
+        "Korea",
+        "Latin",
+        "Martin",
+        "Luther",
+        "Catholic",
+        "Church",
+        "Germany",
+        "Protestant",
+        "Reformation",
+        "Johann",
+        "Fust",
+      ],
+      glossed: [
+        "skilled",
+        "goldsmith",
+        "movable",
+        "transformed",
+        "carved",
+        "surviving",
+        "dated",
+        "craftsman",
+        "clay",
+        "characters",
+        "practical",
+        "alphabet",
+        "dozen",
+        "efficient",
+        "mould",
+        "cast",
+        "identical",
+        "lead",
+        "tin",
+        "antimony",
+        "ink",
+        "adapted",
+        "screw",
+        "olive",
+        "evenly",
+        "valuable",
+        "presses",
+        "widely",
+        "criticisms",
+        "accurately",
+        "standardise",
+        "heavily",
+        "finance",
+        "historians",
+        "religion",
+      ],
+      questions: [
+        [
+          ["Why was movable type less practical for Chinese?", "为什么活字对汉语来说不太实用？"],
+          ["Chinese writing uses thousands of characters", "汉字有成千上万个"],
+          [
+            ["China had no metal", "中国没有金属"],
+            ["Chinese people did not read", "中国人不读书"],
+          ],
+          [
+            '"Chinese writing uses thousands of characters, which made movable type less practical than block printing."',
+            "汉字有成千上万个，这使活字不如雕版印刷实用。",
+          ],
+        ],
+        [
+          ["What did Gutenberg adapt for printing?", "古腾堡改造了什么用于印刷？"],
+          ["The screw press used for wine and olive oil", "用于榨葡萄酒和橄榄油的螺旋压榨机"],
+          [
+            ["A water wheel", "水车"],
+            ["A sewing machine", "缝纫机"],
+          ],
+          [
+            '"He adapted the screw press, used for making wine and olive oil, to press paper evenly onto the type."',
+            "他改造了用于制作葡萄酒和橄榄油的螺旋压榨机，把纸均匀地压在活字上。",
+          ],
+        ],
+        [
+          ["How did printing help Martin Luther?", "印刷术怎样帮助了马丁·路德？"],
+          ["Printed copies of his criticisms spread across Germany within weeks", "他的批评文章印本几周内传遍德国"],
+          [
+            ["He became rich from printing", "他靠印刷发了财"],
+            ["He invented the press", "他发明了印刷机"],
+          ],
+          [
+            '"Printed copies spread across Germany within weeks, helping the Protestant Reformation to grow."',
+            "印本几周内传遍德国，推动了新教改革的发展。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
