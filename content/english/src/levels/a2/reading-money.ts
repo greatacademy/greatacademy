@@ -2981,5 +2981,49 @@ Today, coins are not made of gold or silver. Their metal is worth much less than
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-gift-card-in-the-drawer",
+      title: ["The Gift Card in the Drawer", "抽屉里的礼品卡"],
+      body: `For her birthday, Nina got a gift card for a book shop. It was worth two hundred yuan. She was very happy. She put it in her drawer and thought, "I will use it later."
+
+A year later, she found it again while she was cleaning her room. She took it to the shop. But the shop assistant shook her head. "I am sorry," she said. "This card ended last month." Nina had lost two hundred yuan.
+
+This happens to many people. Every year, gift cards worth huge amounts of money are never used. Some end before people use them. Others have a small amount left on them, and people do not bother to use it. When this happens, the shop keeps the money.
+
+Gift cards are a nice present. But if you get one, here are some tips. First, check the end date. Write it in your diary or on your phone. Second, use it soon. Third, keep it in your wallet, not in a drawer. And if there is a little money left on the card, use it next time you buy something.
+
+If you are giving a present, think about it too. Is a gift card really the best choice? Sometimes a book or a small gift is easier.`,
+      names: ["Nina"],
+      glossed: ["gift", "drawer", "worth", "yuan", "assistant", "amounts", "amount", "bother", "tips", "date", "diary", "wallet", "choice"],
+      questions: [
+        [
+          ["How much was the gift card worth?", "礼品卡价值多少？"],
+          ["Two hundred yuan", "两百元"],
+          [
+            ["Twenty yuan", "二十元"],
+            ["Two thousand yuan", "两千元"],
+          ],
+          ['"It was worth two hundred yuan."', "它价值两百元。"],
+        ],
+        [
+          ["Why could Nina not use the card?", "尼娜为什么用不了这张卡？"],
+          ["It had ended", "它已经过期了"],
+          [
+            ["The shop was closed", "商店关门了"],
+            ["The card was broken", "卡坏了"],
+          ],
+          ['""This card ended last month.""', "“这张卡上个月就过期了。”"],
+        ],
+        [
+          ["Where should you keep a gift card?", "礼品卡应该放在哪里？"],
+          ["In your wallet", "钱包里"],
+          [
+            ["In a drawer", "抽屉里"],
+            ["Under your bed", "床底下"],
+          ],
+          ['"Third, keep it in your wallet, not in a drawer."', "第三，把它放在钱包里，不要放在抽屉里。"],
+        ],
+      ],
+    }),
   ],
 };

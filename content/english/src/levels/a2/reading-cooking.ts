@@ -3169,5 +3169,73 @@ It looks easy when an expert does it. But if you try it at home, your noodles wi
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-bread-from-old-bananas",
+      title: ["Bread from Old Bananas", "用老香蕉做面包"],
+      body: `Do you have bananas at home that are getting brown and soft? Many people throw them away. But wait! Brown bananas are perfect for banana bread. They are sweeter and softer than yellow ones, and they give the bread more taste.
+
+Banana bread is not really bread. It is more like a soft cake. It is easy to make, and it is a good way to stop wasting food.
+
+You need: three old bananas, seventy-five grams of melted butter, one hundred and fifty grams of sugar, one egg, one small spoon of baking soda, a little salt and two hundred grams of flour.
+
+First, heat the oven to one hundred and seventy-five degrees. Put butter on the inside of a long baking tin.
+
+Put the bananas in a big bowl and press them with a fork until they are soft and smooth. Mix in the melted butter. Then add the sugar, the egg, the baking soda and the salt, and mix well. Finally, add the flour and mix gently. Do not mix too much, or the bread will be hard.
+
+Pour it into the tin and bake for about one hour. To check, push a thin stick into the middle. If it comes out clean, the bread is ready.`,
+      glossed: [
+        "bananas",
+        "perfect",
+        "banana",
+        "sweeter",
+        "softer",
+        "wasting",
+        "grams",
+        "melted",
+        "baking",
+        "soda",
+        "flour",
+        "oven",
+        "degrees",
+        "tin",
+        "press",
+        "fork",
+        "smooth",
+        "finally",
+        "gently",
+        "pour",
+        "bake",
+        "stick",
+      ],
+      questions: [
+        [
+          ["Why are brown bananas good for banana bread?", "为什么褐色香蕉适合做香蕉面包？"],
+          ["They are sweeter and softer", "它们更甜更软"],
+          [
+            ["They are cheaper", "它们更便宜"],
+            ["They are bigger", "它们更大"],
+          ],
+          ['"They are sweeter and softer than yellow ones, and they give the bread more taste."', "它们比黄色的更甜更软，让面包更有味道。"],
+        ],
+        [
+          ["What happens if you mix too much?", "搅拌过多会怎样？"],
+          ["The bread will be hard", "面包会变硬"],
+          [
+            ["The bread will be green", "面包会变绿"],
+            ["The bread will be too sweet", "面包会太甜"],
+          ],
+          ['"Do not mix too much, or the bread will be hard."', "不要搅拌过多，不然面包会变硬。"],
+        ],
+        [
+          ["How do you know the bread is ready?", "怎么知道面包好了？"],
+          ["A thin stick comes out clean", "细棍插进去拔出来是干净的"],
+          [
+            ["It turns black", "它变黑了"],
+            ["It makes a sound", "它会发出声音"],
+          ],
+          ['"If it comes out clean, the bread is ready."', "如果拔出来是干净的，面包就好了。"],
+        ],
+      ],
+    }),
   ],
 };

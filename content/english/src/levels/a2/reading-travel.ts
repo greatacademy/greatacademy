@@ -3076,5 +3076,74 @@ But the reef is in danger. When the sea gets too warm, the coral loses its color
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-seven-days-on-one-train",
+      title: ["Seven Days on One Train", "一列火车坐七天"],
+      body: `The longest railway line in the world crosses Russia from west to east. It is called the Trans-Siberian Railway. It goes from Moscow to Vladivostok, on the Pacific coast. The trip is more than nine thousand kilometers long, and the train takes about seven days.
+
+On the way, the train crosses seven time zones. So every day or two, you must change your watch. The train passes through forests, past huge rivers and along Lake Baikal, the deepest lake in the world.
+
+Life on the train is slow and friendly. Passengers sleep in small rooms with beds, called compartments. In each carriage, there is a big hot water machine, called a samovar. People use it to make tea and instant noodles all day long. There is also a restaurant car.
+
+When the train stops at stations, people get off to stretch their legs. Local people sell bread, fish, fruit and hot food on the platforms. But do not go far. The train does not wait for long!
+
+Many travelers say the best part is the people. You share your room with strangers for days. You share food, play cards and talk, even without a common language.
+
+Some travelers also take a branch line from Russia to Beijing.`,
+      names: ["Russia", "Trans-Siberian", "Railway", "Moscow", "Vladivostok", "Pacific", "Lake", "Baikal", "Beijing"],
+      glossed: [
+        "railway",
+        "coast",
+        "kilometers",
+        "zones",
+        "deepest",
+        "passengers",
+        "compartments",
+        "carriage",
+        "machine",
+        "samovar",
+        "instant",
+        "stations",
+        "stretch",
+        "local",
+        "platforms",
+        "travelers",
+        "strangers",
+        "common",
+        "branch",
+      ],
+      questions: [
+        [
+          ["How long does the train take from Moscow to Vladivostok?", "从莫斯科到符拉迪沃斯托克火车要多久？"],
+          ["About seven days", "大约七天"],
+          [
+            ["About seven hours", "大约七个小时"],
+            ["About seventy days", "大约七十天"],
+          ],
+          [
+            '"The trip is more than nine thousand kilometers long, and the train takes about seven days."',
+            "全程九千多公里，火车大约要走七天。",
+          ],
+        ],
+        [
+          ["What is a samovar used for on the train?", "火车上的茶炊用来做什么？"],
+          ["Making tea and noodles", "泡茶和泡面"],
+          [
+            ["Washing clothes", "洗衣服"],
+            ["Sleeping", "睡觉"],
+          ],
+          ['"People use it to make tea and instant noodles all day long."', "人们整天用它泡茶和方便面。"],
+        ],
+        [
+          ["Why should you not go far at stations?", "在车站为什么不要走远？"],
+          ["The train does not wait long", "火车不会等很久"],
+          [
+            ["The stations are dangerous", "车站很危险"],
+            ["It is always night", "总是晚上"],
+          ],
+          ['"The train does not wait for long!"', "火车不会等很久！"],
+        ],
+      ],
+    }),
   ],
 };

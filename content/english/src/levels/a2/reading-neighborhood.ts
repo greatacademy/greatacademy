@@ -2948,5 +2948,51 @@ Now the bike shed has space again. And Leo has started a small bike repair club 
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-a-bench-at-the-bus-stop",
+      title: ["A Bench at the Bus Stop", "车站的长椅"],
+      body: `At the bus stop on our street, there was no bench. Every morning, people stood and waited, sometimes for twenty minutes. For young people, that was not a problem. But many old people use that bus to go to the hospital and the market. Some of them had to lean on the wall.
+
+Mr. Ortiz, who lives across the street, watched this every day from his window. He is a retired carpenter. One evening, he went to his garage and started to work.
+
+Two weeks later, there was a new wooden bench at the bus stop. It was strong and simple, painted dark green. On the back, there was a small sign: "Sit down and rest. From your neighbor."
+
+At first, people did not know who made it. But one of the children had seen Mr. Ortiz carrying it across the street early in the morning. Soon everyone knew.
+
+The city office heard about it too. At first, they said the bench was not allowed. But so many people wrote letters that the city changed its mind. The bench could stay. They even fixed it to the ground so it was safe.
+
+Now there are flowers next to the bench. Someone else planted them. Nobody knows who.`,
+      names: ["Mr", "Ortiz"],
+      glossed: ["bench", "lean", "retired", "carpenter", "garage", "wooden", "simple", "sign", "office", "allowed", "fixed"],
+      questions: [
+        [
+          ["Why was a bench important at this bus stop?", "为什么这个车站需要长椅？"],
+          ["Many old people use the bus", "很多老人坐这路车"],
+          [
+            ["The bus never came", "车从来不来"],
+            ["Children liked to play there", "孩子们喜欢在那里玩"],
+          ],
+          ['"But many old people use that bus to go to the hospital and the market."', "但很多老人坐这路车去医院和市场。"],
+        ],
+        [
+          ["What was the job of Mr. Ortiz?", "奥尔蒂斯先生以前是做什么的？"],
+          ["A carpenter", "木匠"],
+          [
+            ["A bus driver", "公共汽车司机"],
+            ["A doctor", "医生"],
+          ],
+          ['"He is a retired carpenter."', "他是一位退休木匠。"],
+        ],
+        [
+          ["Why did the city let the bench stay?", "城市为什么允许长椅留下？"],
+          ["Many people wrote letters", "很多人写了信"],
+          [
+            ["Mr. Ortiz paid money", "奥尔蒂斯先生付了钱"],
+            ["The bench was very old", "长椅很旧"],
+          ],
+          ['"But so many people wrote letters that the city changed its mind."', "但很多人写了信，所以城市改变了主意。"],
+        ],
+      ],
+    }),
   ],
 };

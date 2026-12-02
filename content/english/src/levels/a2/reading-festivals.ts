@@ -3037,5 +3037,78 @@ Tet is also a time to remember the dead. Families put food and flowers in front 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-longest-day-in-sweden",
+      title: ["The Longest Day in Sweden", "瑞典最长的一天"],
+      body: `In Sweden, winters are long and dark. In the far north, the sun does not rise for weeks. So when summer comes, people celebrate the light. The biggest summer party is Midsummer. It takes place on a Friday in late June, close to the longest day of the year.
+
+On Midsummer, most Swedish people leave the cities. They go to the countryside, to lakes and to small summer houses. In some parts of Sweden, it hardly gets dark at all on this night.
+
+The center of the party is the maypole. It is a tall wooden pole covered in green leaves and flowers. Families and friends put it up together in a field. Then they dance around it in a circle and sing traditional songs. One famous dance is about little frogs. Everyone, even adults, jumps like a frog!
+
+Many girls and women wear crowns of fresh flowers in their hair.
+
+The Midsummer meal is special too. People eat pickled herring, new potatoes with sour cream and fresh dill. For dessert, there are the first strawberries of the summer.
+
+There is an old belief about Midsummer night. If a girl puts seven different flowers under her pillow, she will dream of the person she will marry.`,
+      names: ["Sweden", "Midsummer", "Swedish"],
+      glossed: [
+        "celebrate",
+        "countryside",
+        "hardly",
+        "maypole",
+        "wooden",
+        "pole",
+        "field",
+        "circle",
+        "traditional",
+        "frogs",
+        "frog",
+        "adults",
+        "crowns",
+        "pickled",
+        "herring",
+        "sour",
+        "cream",
+        "dill",
+        "dessert",
+        "strawberries",
+        "belief",
+        "pillow",
+        "marry",
+      ],
+      questions: [
+        [
+          ["When is Midsummer?", "仲夏节在什么时候？"],
+          ["On a Friday in late June", "六月下旬的一个星期五"],
+          [
+            ["On the first of May", "五月一日"],
+            ["In December", "十二月"],
+          ],
+          [
+            '"It takes place on a Friday in late June, close to the longest day of the year."',
+            "它在六月下旬的一个星期五，接近一年中最长的一天。",
+          ],
+        ],
+        [
+          ["What do people dance around?", "人们围着什么跳舞？"],
+          ["The maypole", "五月柱"],
+          [
+            ["A fire", "篝火"],
+            ["A big tree", "一棵大树"],
+          ],
+          ['"Then they dance around it in a circle and sing traditional songs."', "然后他们围成一圈绕着它跳舞，唱传统歌曲。"],
+        ],
+        [
+          ["What is the dessert at Midsummer?", "仲夏节的甜点是什么？"],
+          ["The first strawberries of the summer", "夏天的第一批草莓"],
+          [
+            ["Ice cream", "冰淇淋"],
+            ["Chocolate cake", "巧克力蛋糕"],
+          ],
+          ['"For dessert, there are the first strawberries of the summer."', "甜点是夏天的第一批草莓。"],
+        ],
+      ],
+    }),
   ],
 };

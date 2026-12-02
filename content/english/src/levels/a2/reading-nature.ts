@@ -2966,5 +2966,71 @@ Visitors come from far away to see it. Then the flowers disappear, and the deser
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-sea-that-glows-at-night",
+      title: ["The Sea That Glows at Night", "夜里发光的海"],
+      body: `Imagine walking on a beach at night. With every step on the wet sand, blue light shines around your feet. When the waves break, they glow bright blue. This is not magic. It is caused by tiny living things in the water.
+
+The light comes from very small sea creatures, often a kind of plankton. They are so small that you cannot see them one by one. But when there are millions of them in the water, they can light up the whole sea.
+
+These creatures make light inside their bodies. It is a chemical reaction, a little like the light of a firefly. They do not make light all the time. They glow when the water moves around them, for example when a wave breaks, a fish swims past or a person walks through the water.
+
+Why do they do it? Scientists think it protects them. When a small animal tries to eat them, the sudden light may scare it away. Or it may make the hungry animal easy to see for bigger animals, which then eat it.
+
+Glowing seas can be seen in many places, like the Maldives, Puerto Rico and parts of the coast of China.
+
+The best time to see them is on a dark night with no moon.`,
+      names: ["Maldives", "Puerto", "Rico", "China"],
+      glossed: [
+        "imagine",
+        "waves",
+        "glow",
+        "magic",
+        "caused",
+        "creatures",
+        "plankton",
+        "chemical",
+        "reaction",
+        "firefly",
+        "scientists",
+        "protects",
+        "sudden",
+        "scare",
+        "glowing",
+        "coast",
+      ],
+      questions: [
+        [
+          ["What makes the sea glow?", "是什么让海发光？"],
+          ["Tiny living things in the water", "水里的微小生物"],
+          [
+            ["Lights on the beach", "海滩上的灯"],
+            ["The moon", "月亮"],
+          ],
+          ['"It is caused by tiny living things in the water."', "它是由水里的微小生物引起的。"],
+        ],
+        [
+          ["When do these creatures glow?", "这些生物什么时候发光？"],
+          ["When the water moves around them", "周围的水流动时"],
+          [
+            ["When the sun is out", "出太阳时"],
+            ["When it is very cold", "很冷的时候"],
+          ],
+          [
+            '"They glow when the water moves around them, for example when a wave breaks, a fish swims past or a person walks through the water."',
+            "周围的水流动时它们就发光，比如浪花破碎、鱼游过或人走过水中的时候。",
+          ],
+        ],
+        [
+          ["When is the best time to see a glowing sea?", "什么时候最适合看发光的海？"],
+          ["On a dark night with no moon", "没有月亮的黑夜"],
+          [
+            ["At noon", "中午"],
+            ["On a full moon night", "满月的夜晚"],
+          ],
+          ['"The best time to see them is on a dark night with no moon."', "最好在没有月亮的黑夜去看。"],
+        ],
+      ],
+    }),
   ],
 };

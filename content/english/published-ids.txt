@@ -2441,6 +2441,7 @@ passage a2-animals-ships-of-the-desert
 passage a2-animals-spiders-and-their-silk
 passage a2-animals-talking-parrots
 passage a2-animals-the-biggest-animal-ever
+passage a2-animals-the-bird-that-cannot-fly
 passage a2-animals-the-bird-that-drums-on-trees
 passage a2-animals-the-busy-beaver
 passage a2-animals-the-busy-squirrel
@@ -2482,6 +2483,7 @@ passage a2-cooking-a-rainbow-fruit-salad
 passage a2-cooking-a-recipe-from-grandma
 passage a2-cooking-a-simple-tomato-sauce
 passage a2-cooking-a-smoothie-for-breakfast
+passage a2-cooking-bread-from-old-bananas
 passage a2-cooking-bread-from-three-ingredients
 passage a2-cooking-breakfast-around-the-world
 passage a2-cooking-cooking-without-an-oven
@@ -2577,6 +2579,7 @@ passage a2-festivals-the-invitation-that-got-lost
 passage a2-festivals-the-kite-festival
 passage a2-festivals-the-lantern-festival
 passage a2-festivals-the-lion-dance
+passage a2-festivals-the-longest-day-in-sweden
 passage a2-festivals-the-longest-night
 passage a2-festivals-the-song-festival-of-the-zhuang
 passage a2-festivals-the-tomato-fight
@@ -2637,6 +2640,7 @@ passage a2-health-why-we-get-hiccups
 passage a2-health-why-we-need-exercise
 passage a2-health-why-we-need-sleep
 passage a2-health-why-we-need-vitamins
+passage a2-health-why-we-shiver
 passage a2-health-why-we-sneeze
 passage a2-health-why-we-yawn
 passage a2-health-your-lungs
@@ -2664,6 +2668,7 @@ passage a2-jobs-guarding-the-forest
 passage a2-jobs-jobs-that-robots-cant-do
 passage a2-jobs-making-cooking-videos
 passage a2-jobs-my-first-interview
+passage a2-jobs-pictures-for-picture-books
 passage a2-jobs-safety-in-the-sky
 passage a2-jobs-the-baker-who-starts-at-three
 passage a2-jobs-the-carpenter
@@ -2731,6 +2736,7 @@ passage a2-money-the-charity-run
 passage a2-money-the-coin-collector
 passage a2-money-the-first-coins
 passage a2-money-the-first-paper-money
+passage a2-money-the-gift-card-in-the-drawer
 passage a2-money-the-lemonade-stand
 passage a2-money-the-lines-on-the-edge
 passage a2-money-the-power-bill-challenge
@@ -2792,6 +2798,7 @@ passage a2-nature-the-long-river
 passage a2-nature-the-oldest-trees-in-the-world
 passage a2-nature-the-rainbow-after-the-storm
 passage a2-nature-the-sea-goes-up-and-down
+passage a2-nature-the-sea-that-glows-at-night
 passage a2-nature-the-sea-where-nobody-sinks
 passage a2-nature-the-sea-where-you-float
 passage a2-nature-the-spinning-storm
@@ -2820,6 +2827,7 @@ passage a2-neighborhood-the-chess-players-in-the-park
 passage a2-neighborhood-the-man-who-fixes-bikes
 passage a2-neighborhood-the-night-market
 passage a2-neighborhood-where-is-lucky
+passage a2-neighbors-a-bench-at-the-bus-stop
 passage a2-neighbors-a-new-friend-from-brazil
 passage a2-neighbors-a-ramp-for-mr-wang
 passage a2-neighbors-a-safe-way-across
@@ -2894,6 +2902,7 @@ passage a2-sports-one-breath-in-kabaddi
 passage a2-sports-our-school-sports-day
 passage a2-sports-our-teams-last-match
 passage a2-sports-passing-backwards
+passage a2-sports-riding-the-snow
 passage a2-sports-riding-the-waves
 passage a2-sports-rowing-together
 passage a2-sports-skating-on-the-lake
@@ -2944,6 +2953,7 @@ passage a2-tech-how-a-battery-works
 passage a2-tech-how-a-fridge-stays-cold
 passage a2-tech-how-a-lift-works
 passage a2-tech-how-a-microwave-heats-food
+passage a2-tech-how-a-plane-stays-up
 passage a2-tech-how-a-thermometer-reads-heat
 passage a2-tech-how-a-touchscreen-feels-your-finger
 passage a2-tech-how-a-vacuum-cleaner-works
@@ -3013,6 +3023,7 @@ passage a2-travel-my-first-passport
 passage a2-travel-our-flight-was-late
 passage a2-travel-packing-for-a-trip
 passage a2-travel-postcards-from-the-desert
+passage a2-travel-seven-days-on-one-train
 passage a2-travel-sick-on-the-mountain-road
 passage a2-travel-staying-with-a-host-family
 passage a2-travel-stuck-in-holiday-traffic
@@ -3041,6 +3052,7 @@ passage a2-travel-walking-on-the-glass-bridge
 passage a2-weekend-a-bike-ride-by-the-river
 passage a2-weekend-a-concert-in-the-park
 passage a2-weekend-a-cooking-class
+passage a2-weekend-a-day-at-the-office
 passage a2-weekend-a-day-at-the-zoo
 passage a2-weekend-a-day-in-the-past
 passage a2-weekend-a-day-with-the-dogs

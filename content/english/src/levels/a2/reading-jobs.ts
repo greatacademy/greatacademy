@@ -3071,5 +3071,64 @@ His advice? Clean your shoes often and polish leather shoes. Do not wear the sam
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-pictures-for-picture-books",
+      title: ["Pictures for Picture Books", "为绘本画画"],
+      body: `When you were small, you probably loved picture books. Someone wrote the words, and someone drew the pictures. Mei draws the pictures. She is an illustrator of books for children.
+
+When Mei gets a new story, she reads it many times. She thinks about the characters. What do they look like? What do they wear? Then she draws many small, quick pictures in a notebook. These are called sketches. She shows them to the writer and the editor, and they talk about them.
+
+Next, she plans every page. Where will the words go? What is the most important moment on this page? A picture book usually has about thirty-two pages, so she must choose carefully.
+
+Then she makes the final pictures. Some illustrators work on a computer. Mei likes to paint with watercolors on paper. One page can take her two or three days. A whole book can take six months or more.
+
+The hardest part, Mei says, is the characters. "The little bear must look the same on every page," she says. "Children notice everything!"
+
+Her favorite part is visiting schools. Children show her their own drawings. "Some of them are better than mine," she says, laughing.`,
+      names: ["Mei"],
+      glossed: [
+        "probably",
+        "illustrator",
+        "characters",
+        "notebook",
+        "sketches",
+        "editor",
+        "moment",
+        "final",
+        "illustrators",
+        "watercolors",
+        "notice",
+        "drawings",
+      ],
+      questions: [
+        [
+          ["What is the job of Mei?", "梅是做什么的？"],
+          ["She draws pictures for books for children", "她为儿童书画画"],
+          [
+            ["She writes stories", "她写故事"],
+            ["She sells books", "她卖书"],
+          ],
+          ['"She is an illustrator of books for children."', "她是儿童书的插画师。"],
+        ],
+        [
+          ["What are sketches?", "草图是什么？"],
+          ["Small, quick pictures", "小而快的画"],
+          [
+            ["Final pictures", "最终的画"],
+            ["Photos", "照片"],
+          ],
+          ['"These are called sketches."', "这些叫作草图。"],
+        ],
+        [
+          ["What is the hardest part for Mei?", "对梅来说最难的是什么？"],
+          ["The characters must look the same on every page", "角色每页都要画得一样"],
+          [
+            ["Choosing colors", "选颜色"],
+            ["Visiting schools", "参观学校"],
+          ],
+          ['"The hardest part, Mei says, is the characters."', "梅说，最难的是角色。"],
+        ],
+      ],
+    }),
   ],
 };

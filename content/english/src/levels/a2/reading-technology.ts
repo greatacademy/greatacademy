@@ -3248,5 +3248,75 @@ Some thermometers do not even need to touch you. You point them at your forehead
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-a-plane-stays-up",
+      title: ["How a Plane Stays Up", "飞机怎样停留在空中"],
+      body: `A big passenger plane can weigh more than three hundred tonnes. That is as heavy as a whole herd of elephants. So how can it fly?
+
+The secret is in the wings. If you look at a wing from the side, the top is curved, and the front is a little higher than the back. When the plane moves forward fast, air flows over and under the wing. The shape of the wing pushes air down. When air is pushed down, the wing is pushed up. This upward push is called lift.
+
+You can feel this yourself. When you are in a car, hold your hand flat out of the window. Then turn the front of your hand up a little. You will feel your hand go up.
+
+But a plane only gets lift if it moves fast. That is why planes need long runways. They must reach a speed of about two hundred and fifty kilometers an hour before they can leave the ground. The engines push the plane forward to get this speed.
+
+To land, the pilot slows the plane down. There is less lift, and the plane comes down gently.
+
+Flying is one of the safest ways to travel. Millions of people fly safely every day.`,
+      glossed: [
+        "passenger",
+        "weigh",
+        "tonnes",
+        "herd",
+        "secret",
+        "wings",
+        "wing",
+        "curved",
+        "forward",
+        "flows",
+        "upward",
+        "lift",
+        "runways",
+        "speed",
+        "kilometers",
+        "engines",
+        "pilot",
+        "slows",
+        "gently",
+        "safest",
+        "safely",
+      ],
+      questions: [
+        [
+          ["What is lift?", "升力是什么？"],
+          ["The upward push on the wing", "机翼受到的向上的推力"],
+          [
+            ["The engine of the plane", "飞机的发动机"],
+            ["The weight of the plane", "飞机的重量"],
+          ],
+          ['"This upward push is called lift."', "这种向上的推力叫作升力。"],
+        ],
+        [
+          ["Why do planes need long runways?", "飞机为什么需要长跑道？"],
+          ["They must reach a high speed first", "必须先达到很高的速度"],
+          [
+            ["They are very long", "它们很长"],
+            ["The pilots like to drive", "飞行员喜欢开车"],
+          ],
+          ['"That is why planes need long runways."', "所以飞机需要长跑道。"],
+        ],
+        [
+          ["How fast must a plane go to leave the ground?", "飞机要多快才能离地？"],
+          ["About two hundred and fifty kilometers an hour", "每小时大约两百五十公里"],
+          [
+            ["About twenty-five kilometers an hour", "每小时大约二十五公里"],
+            ["About two thousand kilometers an hour", "每小时大约两千公里"],
+          ],
+          [
+            '"They must reach a speed of about two hundred and fifty kilometers an hour before they can leave the ground."',
+            "它们必须达到每小时大约两百五十公里的速度才能离地。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

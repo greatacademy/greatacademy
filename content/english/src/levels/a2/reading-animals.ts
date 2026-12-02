@@ -3191,5 +3191,67 @@ At last, they reach the place where they were born. They lay their eggs. Then mo
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-bird-that-cannot-fly",
+      title: ["The Bird That Cannot Fly", "不会飞的鸟"],
+      body: `The ostrich is the biggest bird in the world. A male can be more than two and a half meters tall and weigh more than one hundred kilos. But it cannot fly. Its wings are too small for its heavy body.
+
+Instead, the ostrich runs. It is the fastest bird on land. It can run at about seventy kilometers an hour. Its long, strong legs can cover four or five meters in one step. Ostriches live in the dry grasslands of Africa, where there are lions and other dangerous animals, so speed is important.
+
+Its legs are also a weapon. An ostrich kick is very strong, and it can hurt or even kill a lion.
+
+Ostriches lay the biggest eggs of any living bird. One egg weighs about one and a half kilos. That is about as much as twenty or more chicken eggs.
+
+Ostriches have very big eyes. In fact, each eye is bigger than its brain!
+
+There is a famous story that ostriches put their heads in the sand when they are afraid. This is not true. Ostriches dig holes in the ground for their eggs. They put their heads down to turn the eggs. From far away, it may look as if their heads are in the sand.`,
+      names: ["Africa"],
+      glossed: [
+        "ostrich",
+        "male",
+        "meters",
+        "weigh",
+        "kilos",
+        "wings",
+        "kilometers",
+        "ostriches",
+        "grasslands",
+        "speed",
+        "weapon",
+        "kick",
+        "weighs",
+        "brain",
+        "dig",
+      ],
+      questions: [
+        [
+          ["Why can the ostrich not fly?", "鸵鸟为什么不会飞？"],
+          ["Its wings are too small for its body", "翅膀对身体来说太小了"],
+          [
+            ["It is afraid of the sky", "它怕天空"],
+            ["It is too young", "它太小了"],
+          ],
+          ['"Its wings are too small for its heavy body."', "它的翅膀对沉重的身体来说太小了。"],
+        ],
+        [
+          ["How much does one ostrich egg weigh?", "一个鸵鸟蛋有多重？"],
+          ["About one and a half kilos", "大约一公斤半"],
+          [
+            ["About fifty grams", "大约五十克"],
+            ["About ten kilos", "大约十公斤"],
+          ],
+          ['"One egg weighs about one and a half kilos."', "一个蛋大约重一公斤半。"],
+        ],
+        [
+          ["Why do ostriches put their heads down?", "鸵鸟为什么低头？"],
+          ["To turn their eggs", "为了翻蛋"],
+          [
+            ["Because they are afraid", "因为害怕"],
+            ["To sleep", "为了睡觉"],
+          ],
+          ['"They put their heads down to turn the eggs."', "它们低头是为了翻蛋。"],
+        ],
+      ],
+    }),
   ],
 };

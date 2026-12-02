@@ -2921,5 +2921,64 @@ Then it started to rain.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-day-at-the-office",
+      title: ["A Day at the Office", "在办公室的一天"],
+      body: `Last Saturday, my dad had to work for a few hours, and Mom was busy. So he took me to his office. I was excited. I always wanted to see where he goes every day.
+
+His office is on the twentieth floor of a tall glass tower. We took a very fast lift, and my ears felt strange. From the window, I could see the whole city, the river and the mountains far away.
+
+My dad is an engineer. He designs parts for bridges on the computer. He showed me a picture of a bridge that his team is building. He could turn it around on the screen and look inside it. "Every part must be strong enough," he said. "If we make a mistake, the bridge could fall."
+
+The office was quiet because it was Saturday. Only two other people were there. One of them, Ms. Liu, gave me some paper and pens of many colors. I drew my own bridge, with a road on the top and a train underneath.
+
+At lunch, we went to a small noodle shop downstairs.
+
+On the way home, I told my dad that I want to build bridges too. He smiled and said, "First, finish your maths homework."`,
+      names: ["Mom", "Ms", "Liu"],
+      glossed: [
+        "office",
+        "excited",
+        "tower",
+        "lift",
+        "engineer",
+        "designs",
+        "bridges",
+        "screen",
+        "underneath",
+        "downstairs",
+        "maths",
+        "homework",
+      ],
+      questions: [
+        [
+          ["Why did the dad take the writer to his office?", "爸爸为什么带作者去办公室？"],
+          ["He had to work and Mom was busy", "他要工作，妈妈也很忙"],
+          [
+            ["The writer was ill", "作者生病了"],
+            ["It was a school trip", "那是学校组织的参观"],
+          ],
+          ['"Last Saturday, my dad had to work for a few hours, and Mom was busy."', "上周六，爸爸要工作几个小时，妈妈也很忙。"],
+        ],
+        [
+          ["What is the job of the dad?", "爸爸是做什么的？"],
+          ["He designs parts for bridges", "他设计桥梁部件"],
+          [
+            ["He drives trains", "他开火车"],
+            ["He cooks noodles", "他煮面条"],
+          ],
+          ['"He designs parts for bridges on the computer."', "他在电脑上设计桥梁部件。"],
+        ],
+        [
+          ["What did the writer draw?", "作者画了什么？"],
+          ["A bridge with a road and a train", "一座有公路和火车的桥"],
+          [
+            ["A tall tower", "一座高楼"],
+            ["His dad", "他的爸爸"],
+          ],
+          ['"I drew my own bridge, with a road on the top and a train underneath."', "我画了自己的桥，上面是公路，下面是火车。"],
+        ],
+      ],
+    }),
   ],
 };

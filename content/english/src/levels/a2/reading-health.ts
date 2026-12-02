@@ -3157,5 +3157,74 @@ If a burn is bigger than your hand, or if it is on the face, call for help or se
         ],
       ],
     }),
+    passage({
+      id: "a2-health-why-we-shiver",
+      title: ["Why We Shiver", "我们为什么会发抖"],
+      body: `You come out of the sea on a windy day, and suddenly your whole body starts to shake. Your teeth hit each other. You cannot stop it. This is shivering. It may not feel nice, but your body is doing it to help you.
+
+Your body likes to stay at about thirty-seven degrees inside. When it gets too cold, your brain notices. It sends messages to your muscles, telling them to tighten and relax very fast, many times a second. All this movement makes heat. Shivering can make your body produce several times more heat than when you are resting.
+
+Shivering is one of the ways your body fights the cold. It also makes the blood vessels in your skin smaller, so less warm blood comes near the cold air. That is why your fingers and lips can look pale or a little blue.
+
+Shivering is an important warning. It means you are losing heat faster than you can make it. When you start to shiver, it is time to get warm. Put on dry clothes, a hat and gloves. Have a warm drink. Move around.
+
+If someone is very cold and stops shivering, this can be dangerous. Their body may be too cold to shiver. Call for help at once.`,
+      glossed: [
+        "shiver",
+        "windy",
+        "suddenly",
+        "shivering",
+        "degrees",
+        "brain",
+        "notices",
+        "muscles",
+        "tighten",
+        "relax",
+        "movement",
+        "produce",
+        "several",
+        "blood",
+        "vessels",
+        "lips",
+        "pale",
+        "warning",
+        "gloves",
+      ],
+      questions: [
+        [
+          ["What does the brain tell the muscles to do?", "大脑让肌肉做什么？"],
+          ["Tighten and relax very fast", "快速收紧和放松"],
+          [
+            ["Stop moving", "停止活动"],
+            ["Go to sleep", "睡觉"],
+          ],
+          [
+            '"It sends messages to your muscles, telling them to tighten and relax very fast, many times a second."',
+            "它向肌肉发出信息，让它们快速收紧和放松，每秒很多次。",
+          ],
+        ],
+        [
+          ["Why can fingers and lips look pale or blue?", "手指和嘴唇为什么会发白或发紫？"],
+          ["Less warm blood comes near the skin", "靠近皮肤的热血变少了"],
+          [
+            ["They are dirty", "它们脏了"],
+            ["They are wet", "它们湿了"],
+          ],
+          [
+            '"It also makes the blood vessels in your skin smaller, so less warm blood comes near the cold air."',
+            "它还让皮肤里的血管变细，这样靠近冷空气的热血就少了。",
+          ],
+        ],
+        [
+          ["Why is it dangerous if a very cold person stops shivering?", "一个很冷的人不再发抖为什么危险？"],
+          ["Their body may be too cold to shiver", "他们的身体可能冷得抖不动了"],
+          [
+            ["They are too hot", "他们太热了"],
+            ["They are asleep", "他们睡着了"],
+          ],
+          ['"Their body may be too cold to shiver."', "他们的身体可能冷得抖不动了。"],
+        ],
+      ],
+    }),
   ],
 };

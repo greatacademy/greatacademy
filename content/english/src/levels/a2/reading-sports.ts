@@ -3146,5 +3146,77 @@ New Zealand players are famous for the haka, a Maori dance they do before games.
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-riding-the-snow",
+      title: ["Riding the Snow", "在雪上滑行"],
+      body: `Snowboarding is like surfing, but on snow. You stand on one wide board with both feet, and you ride down a mountain. It is younger than skiing, but it is very popular, especially with young people.
+
+The first snowboards were made in the United States about sixty years ago. People wanted to bring the feeling of surfing to the mountains in winter.
+
+On a snowboard, your feet are fixed to the board with bindings. You stand sideways, not facing forward. To turn, you lean on your toes or your heels. This moves the edge of the board into the snow.
+
+Learning to snowboard can be hard at first. You will fall many times, and it can hurt. That is why beginners should wear a helmet and wrist guards. Many people say the first two or three days are difficult, but after that, it becomes much easier and great fun.
+
+Snowboarders do different things. Some riders race down the mountain. Others do jumps and tricks in a snow park. In the halfpipe, riders go up the walls of a long U-shaped channel of snow, fly into the air and turn.
+
+Snowboarding became an Olympic sport in 1998.`,
+      names: ["United", "States", "Olympic"],
+      glossed: [
+        "snowboarders",
+        "snowboarding",
+        "surfing",
+        "skiing",
+        "popular",
+        "especially",
+        "snowboards",
+        "bindings",
+        "sideways",
+        "facing",
+        "forward",
+        "lean",
+        "toes",
+        "heels",
+        "edge",
+        "snowboard",
+        "beginners",
+        "helmet",
+        "wrist",
+        "guards",
+        "riders",
+        "tricks",
+        "halfpipe",
+        "U-shaped",
+        "channel",
+      ],
+      questions: [
+        [
+          ["How do you stand on a snowboard?", "在单板上怎样站？"],
+          ["Sideways", "侧着站"],
+          [
+            ["Facing forward", "面朝前"],
+            ["On one foot", "单脚站"],
+          ],
+          ['"You stand sideways, not facing forward."', "你侧着站，不是面朝前。"],
+        ],
+        [
+          ["What should beginners wear?", "初学者应该戴什么？"],
+          ["A helmet and wrist guards", "头盔和护腕"],
+          [
+            ["A swimsuit", "泳衣"],
+            ["A big coat only", "只穿一件大衣"],
+          ],
+          ['"That is why beginners should wear a helmet and wrist guards."', "所以初学者应该戴头盔和护腕。"],
+        ],
+        [
+          ["When did snowboarding become an Olympic sport?", "单板滑雪什么时候成为奥运项目？"],
+          ["In 1998", "1998年"],
+          [
+            ["In 1960", "1960年"],
+            ["Last year", "去年"],
+          ],
+          ['"Snowboarding became an Olympic sport in 1998."', "单板滑雪在1998年成为奥运项目。"],
+        ],
+      ],
+    }),
   ],
 };
