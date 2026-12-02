@@ -100,13 +100,6 @@ const neighborhood = vocabularyTopic({
       "I bought some bread at the {bakery}, the shop that makes it fresh every morning. | The {bakery} on our street sells only bread and cakes, and it opens at six. | My aunt works in a {bakery}, a shop where she makes cakes to sell.",
       "restaurant kitchen",
     ),
-    word(
-      "playground playgrounds",
-      "a place outside where children play",
-      "游乐场；操场",
-      "The children are on the swings and slides in the school {playground}. | At break time, we run outside and play in the school {playground}. | There's a new {playground} with swings in the park.",
-      "park classroom",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -135,7 +128,6 @@ const neighborhood = vocabularyTopic({
       fountain|water jumping up where children play;something in a square sending water into the air;coins thrown into water that shoots up|a fountain sends water up into the air; a pool is water you swim in|fountain 把水喷向空中；pool 是游泳的水池|pool=pool is water you swim in, and it does not send water up into the air=pool 是游泳的水池，不会把水喷向空中;lake=lake is a big area of still water, and it does not send water up into the air=lake 是一大片平静的水，不会把水喷向空中|foun · tain|ou as in *out*, and -ain said like *in*|ou 和 *out* 里的一样，-ain 读作 *in*
       church|an old building where a couple married and Christians pray;where Christians go to pray on Sunday;bells calling Christians to pray|a church is where Christians pray; a temple is where Buddhists and others pray|church 是基督徒祈祷的地方；temple 是佛教徒等祈祷的庙宇|temple=temple is a building where Buddhists and some others pray, not where Christians go=temple 是佛教徒等人祈祷的庙宇，不是基督徒去的地方;museum=museum is a building where you look at old and famous things, not where people pray=museum 是参观古老名贵物品的地方，不是人们祈祷的地方|church|ch at both ends|开头和结尾都是 ch
       bakery|a shop that makes bread fresh every morning;a shop on our street selling only bread and cakes;a shop where an aunt makes cakes to sell|a bakery is a shop that makes and sells bread and cakes; a restaurant is where you sit and eat meals|bakery 是做面包和蛋糕来卖的店；restaurant 是坐下吃饭的地方|restaurant=restaurant is a place where you sit and eat meals, not a shop that sells only bread and cakes=restaurant 是坐下吃饭的地方，不是只卖面包和蛋糕的店;kitchen=kitchen is a room in a home where you cook, not a shop on a street=kitchen 是家里做饭的房间，不是街上的店|bak · er · y|bake + -ery, with the e of *bake* kept|bake 加 -ry，保留 *bake* 的 e
-      playground|swings and slides at a school;playing outside at break time;a new place with swings in a park|a playground is a place outside where children play; a park is a big green place in a town|playground 是孩子们在户外玩的地方；park 是城里的大片绿地|park=park is a big green public place in a town, not a small place to play inside a school or a park=park 是城里的大片公共绿地，不是学校或公园里的小游乐区;classroom=classroom is a room indoors where you have lessons, not a place outside to play=classroom 是上课的室内房间，不是户外玩耍的地方|play · ground|play + ground, one word|play + ground，合成一个词
     `,
   },
 });
@@ -153,13 +145,6 @@ const helping = vocabularyTopic({
   ),
   prerequisites: ["a2-words-neighborhood"],
   words: [
-    word(
-      "share shares shared sharing",
-      "to have or use something with other people",
-      "分享",
-      "Let's {share} the cake: one piece for each of us. | I {share} a room with my brother. | Thanks for {sharing} your lunch with me.|borrowing lending",
-      "borrow lend",
-    ),
     word(
       "join joins joined joining",
       "to become a member of a group; to come together with",
@@ -180,13 +165,6 @@ const helping = vocabularyTopic({
       "收集；接（人）",
       "My brother {collects} old coins.|raises plants | We {collected} old bottles on the beach.|raised planted | Mom {collects} me from school at four.|raises plants",
       "raise plant",
-    ),
-    word(
-      "plant plants planted planting",
-      "to put a seed or a young tree in the ground; a living thing that grows in the ground",
-      "种植；植物",
-      "We {planted} young trees in the ground in the park.|repaired collected | Water the {plants} every day.|notices volunteers | Let's {plant} these seeds in the ground.|repair collect",
-      "repair notice",
     ),
     word(
       "repair repairs repaired repairing",
@@ -223,6 +201,13 @@ const helping = vocabularyTopic({
       "Did you {notice} his new haircut? | I didn't {notice} the rain. | Read the {notice} on the door.|volunteer plant",
       "raise protect",
     ),
+    word(
+      "fill fills filled filling",
+      "to make something full",
+      "装满；填满",
+      "{Fill} the bottle with water.|Collect Repair | We {filled} ten bags with paper and bottles from the beach.|repaired protected | {Fill} the box with old books for the library.|Protect Notice",
+      "repair protect",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -240,16 +225,15 @@ const helping = vocabularyTopic({
       ),
     },
     notes: `
-      share|one piece of cake for each of us;a room used with a brother;a lunch someone gave part of|you share something with others; you lend something for a short time|share 是和别人一起用；lend 是暂时借给别人|borrow/borrowing=borrow means taking something for a short time and giving it back, and you do not borrow a cake, a room or a lunch with someone=borrow 是借来用一段时间再还，不会和别人一起“借”蛋糕、房间或午饭;lend/lending=lend means giving something for a short time to get it back, and you do not lend a cake, a room or a lunch with someone=lend 是借出去再收回，不会和别人一起“借出”蛋糕、房间或午饭|share|sh at the start, and -are at the end|开头是 sh，结尾是 -are
       join|becoming part of a football club;coming to dinner with some people;becoming part of the school band|you join a group to become part of it; you repair something broken|join 是加入一个群体；repair 是修理坏了的东西|repair/repaired=repair means making something broken work again, not becoming part of a club, a band or a dinner=repair 是把坏了的东西修好，不是加入俱乐部、乐队或晚饭;protect/protected=protect means keeping someone or something safe, not becoming part of a group=protect 是保护安全，不是加入一个群体|join|oi, as in *coin*|oi 和 *coin* 里的一样
       volunteer|a mom who works at a library for no money;people to clean a park when nobody gets paid;someone helping at a hospital for free|a volunteer works for no money; a member is a person in a group or a club|volunteer 是不拿报酬做事的人；member 是群体或俱乐部的成员|member/members=a member is a person in a group or a club, and the word does not say they work for no money=member 是群体或俱乐部的成员，这个词不表示不拿报酬做事;leader/leaders=a leader is the person in charge of a group, and the word does not say they work for no money=leader 是负责带领群体的人，这个词不表示不拿报酬做事|vol · un · teer|-eer at the end|结尾是 -eer
       collect|a brother who keeps many stamps;old bottles picked up on a beach;getting a child from school at four|you collect things from different places or go and get someone; you raise your hand or money|collect 是收集东西或去接人；raise 是举手或募捐|raise/raises/raised=raise means lifting something up or getting money for something, not keeping stamps, picking up bottles or getting a child from school=raise 是举起或募钱，不是集邮、捡瓶子或去学校接孩子;plant/plants/planted=plant means putting seeds or young trees into the ground, not keeping stamps, picking up bottles or getting a child from school=plant 是把种子或小树种进土里，不是集邮、捡瓶子或接孩子|col · lect|the double l, and -ct at the end|双写 l，结尾是 -ct
-      plant|young trees put in the ground in a park;green things to water every day;seeds put in the ground|you plant seeds and trees in the ground; you repair something broken|plant 是把种子和树种进土里；repair 是修理坏的东西|repair/repaired=repair means fixing something broken, not putting trees or seeds into the ground=repair 是修理坏的东西，不是把树或种子种进土里;collect/collected=collect means bringing things together from different places, not putting trees or seeds into the ground=collect 是把各处的东西收集到一起，不是把树或种子种进土里;notice/notices=a notice is a paper with information on a wall, and you do not water it=notice 是贴在墙上的通知，不用浇水;volunteer/volunteers=volunteers are people who work for no money, and you do not water them=volunteer 是不拿报酬做事的人，不用给他们浇水|plant|-ant at the end|结尾是 -ant
       repair|a broken bike that works again;a broken watch to fix;workers fixing a closed road|you repair something broken; you protect something to keep it safe|repair 是把坏的东西修好；protect 是保护它的安全|protect/protected/protecting=protect means keeping someone or something safe, not making something broken work again=protect 是保护安全，不是把坏的东西修好;plant/planted/planting=plant means putting seeds or trees into the ground, not fixing something broken=plant 是把种子或树种进土里，不是修理坏的东西|re · pair|ai after the p|p 后面是 ai
       organize|a class planning a party for the teacher;planning a trip;getting a game ready in the park|you organize a party, a trip or a game by planning it; you repair something broken|organize 是计划、筹备聚会、旅行或游戏；repair 是修理坏的东西|repair/repaired/repairing=repair means fixing something broken, and a party, a trip or a game is not broken=repair 是修理坏的东西，聚会、旅行或游戏都不会“坏”;protect/protected/protecting=protect means keeping someone or something safe, not planning a party, a trip or a game=protect 是保护安全，不是筹备聚会、旅行或游戏|or · gan · ize|-ize at the end in American English, -ise in British English|美式结尾 -ize，英式结尾 -ise
       raise|a hand up to answer;money from selling cakes for a school;an arm up to wave|you raise a hand or money; you plant a seed|raise 是举起或募钱；plant 是种下种子|plant/planted=plant means putting seeds into the ground, not lifting a hand or an arm or getting money=plant 是把种子种进土里，不是举手、抬胳膊或募钱;repair/repaired=repair means fixing something broken, not lifting a hand or an arm or getting money=repair 是修理坏的东西，不是举手、抬胳膊或募钱|raise|ai for the long a, and s said like z|ai 发长 a 音，s 读作 z
       protect|sunglasses and eyes in the sun;keeping wild animals safe;a dog keeping a house safe at night|you protect someone or something to keep them safe; you repair something broken|protect 是保护安全；repair 是修理坏的东西|repair/repairs=repair means fixing something broken, not keeping eyes, animals or a house safe=repair 是修理坏的东西，不是保护眼睛、动物或房子的安全;plant/plants=plant means putting seeds into the ground, not keeping something safe=plant 是把种子种进土里，不是保护安全|pro · tect|pro- at the start, and -ct at the end|开头是 pro-，结尾是 -ct
       notice|seeing a new haircut;not seeing that it rained;a paper on the door to read|you notice something when you see it and pay attention; you raise your hand|notice 是注意到；raise 是举起|raise=raise means lifting something up or getting money, not seeing something=raise 是举起或募钱，不是看到、注意到;protect=protect means keeping someone or something safe, not seeing something=protect 是保护安全，不是注意到;volunteer=a volunteer is a person who works for no money, and you cannot read one on a door=volunteer 是不拿报酬做事的人，不能贴在门上读;plant=a plant is a living thing that grows, and you cannot read it=plant 是会生长的植物，不能读|no · tice|-ice at the end, said like *iss*|结尾 -ice 读作 *iss*
+      fill|a bottle with water;bags with paper and bottles;a box with old books|fill means to make something full; repair means to fix|fill 是装满；repair 是修理|repair/repaired=repair means to fix something broken, not to make it full=repair 是修理，不是装满;protect/protected=protect means to keep safe, not to make something full=protect 是保护，不是装满;collect=collect means to bring things together, and you do not collect a bottle with water=collect 是收集，不说 collect 瓶子 with water;notice=notice means to see, not to make full=notice 是注意到，不是装满|fill|a short i, and two l's|短元音 i，两个 l
     `,
   },
 });
@@ -338,13 +322,6 @@ const people = vocabularyTopic({
       "polite helpful",
     ),
     word(
-      "helpful",
-      "ready to help; useful",
-      "乐于助人的；有用的",
-      "The man at the station was very {helpful}. He showed us the way. | Thanks, that's very {helpful}! | This map is {helpful}.",
-      "rude lonely",
-    ),
-    word(
       "lonely",
       "sad because you are alone",
       "孤独的",
@@ -378,7 +355,6 @@ const people = vocabularyTopic({
       mail|something in the box by the door while waiting for a letter;something in the box by the gate every morning;a birthday card sent with a stamp|mail is letters and packages brought to your home; email is sent on a computer or phone|mail 是寄到家里的信件和包裹；email 是用电脑或手机发的|news=news is new information about what happened, not letters you get in a box or send with a stamp=news 是关于发生了什么的新消息，不是信箱里的信，也不是贴邮票寄的东西;email=email is a message sent on a computer or a phone, not letters in a box or a card with a stamp=email 是用电脑或手机发的消息，不是信箱里的信，也不是贴邮票的卡片|mail|ai for the long a|ai 发长 a 音
       polite|saying please and thank you;someone who says please and thank you to teachers;saying thank you|polite means with good manners; rude means not polite|polite 是有礼貌；rude 是没礼貌|rude=rude means not polite, the opposite of saying please and thank you=rude 是没礼貌，和说“请”和“谢谢”正相反;lonely=lonely means sad because you are alone, not saying please and thank you=lonely 是因独自一人而难过，和说“请”和“谢谢”无关|po · lite|i that says its name before the silent e|不发音的 e 前面，i 读字母本音
       rude|someone who should say sorry;talking with food in your mouth;a man who shouted and didn't say sorry|rude means not polite; polite means with good manners|rude 是没礼貌；polite 是有礼貌|polite=polite means with good manners, the opposite of shouting or talking with food in your mouth=polite 是有礼貌，和大喊大叫或满嘴食物说话正相反;helpful=helpful means ready to help, not shouting or talking with food in your mouth=helpful 是乐于助人，不是大喊大叫或满嘴食物说话|rude|u that says its name, and a silent e|u 读字母本音，词尾 e 不发音
-      helpful|a man at the station who showed the way;thanks for something useful;a useful map|helpful means ready to help or useful; rude means not polite|helpful 是乐于助人或有用；rude 是没礼貌|rude=rude means not polite, and you do not say thanks for it or use it like a map=rude 是没礼貌，不会为此道谢，也不像地图那样有用;lonely=lonely means sad because you are alone, not useful or ready to help=lonely 是因独自一人而难过，不是有用或乐于助人|help · ful|help + -ful with one l|help 加 -ful，只有一个 l
       lonely|a grandma who lives alone;a new school with no friends;an old dog without its friend|lonely means sad because you are alone; helpful means ready to help|lonely 是因独自一人而难过；helpful 是乐于助人|helpful=helpful means ready to help, not sad because you are alone=helpful 是乐于助人，不是因独自一人而难过;polite=polite means with good manners, not sad because you are alone=polite 是有礼貌，不是因独自一人而难过|lone · ly|lone + -ly, keeping the e|lone 加 -ly，保留 e
     `,
   },
@@ -442,13 +418,6 @@ const describing = vocabularyTopic({
       "crowded",
     ),
     word(
-      "safe safer safest",
-      "not in danger; not dangerous",
-      "安全的",
-      "Keep your money in a {safe} place where nobody can take it. | The children are {safe} at home now, away from the storm. | This quiet street is {safe} at night: it has lots of lights, and nobody gets hurt here.",
-      "dangerous crowded",
-    ),
-    word(
       "dangerous",
       "that can hurt you",
       "危险的",
@@ -468,13 +437,6 @@ const describing = vocabularyTopic({
       "丑的",
       "That new building is {ugly}: it's clean, but I don't like how it looks. | I think this clean old sofa is {ugly} to look at, but Dad loves it. | This hat is {ugly}! It's new and clean, but nobody likes how it looks.",
       "pretty dirty",
-    ),
-    word(
-      "famous",
-      "known by many people",
-      "著名的",
-      "The Great Wall is {famous}: people all over the world know its name. | He's a {famous} singer. Everyone knows his songs. | Paris is {famous} for its food: people everywhere know about it.",
-      "important rich",
     ),
     word(
       "danger dangers",
@@ -506,11 +468,9 @@ const describing = vocabularyTopic({
       modern|a phone that came out last month;a school built two years ago;a kitchen newer than Grandma's old one|modern means new and of today; old means made long ago|modern 是新式的；old 是很久以前的|old=old means made long ago, the opposite of new and of today=old 是很久以前的，和新式的正相反;traditional=traditional means done the same way for a long time, not new and of today=traditional 是沿袭已久的，不是新式的|mod · ern|-ern at the end, not -en|结尾是 -ern，不是 -en
       empty|a fridge that needs shopping;streets with nobody outside at five in the morning;bottles with nothing left in them|empty means with nothing inside; full means with no more space|empty 是空的；full 是满的|full=full means with no more space inside, the opposite of empty=full 是装满了，和 empty 意思相反;crowded=crowded means full of people, the opposite of with nobody or nothing inside=crowded 是挤满了人，和空无一人正相反|emp · ty|a p after the m: e-m-p-t-y|m 后面有 p：e-m-p-t-y
       full|a bus with no room for one more;a box of old toys;having no room to eat any more|full means with no more space inside; empty means with nothing inside|full 是装满了；empty 是空的|empty=empty means with nothing inside, the opposite of having no more room=empty 是空的，和没有空间了正相反;busy=busy means having a lot to do, not having no room inside=busy 是很忙，不是装满了;hungry=hungry means wanting to eat, the opposite of having no room to eat more=hungry 是想吃东西，和吃不下了正相反|full|-ll at the end, but *-ful* has one l|结尾是 -ll，但后缀 *-ful* 只有一个 l
-      safe|a place where nobody can take money;children at home away from a storm;a quiet street with lights where nobody gets hurt|safe means not in danger; dangerous means it can hurt you|safe 是安全；dangerous 是会伤到人|dangerous=dangerous means it can hurt you, the opposite of safe=dangerous 是会伤到人，和 safe 意思相反;crowded=crowded means full of people, not out of danger=crowded 是挤满了人，不是没有危险|safe|a that says its name before the silent e|不发音的 e 前面，a 读字母本音
       dangerous|playing near fast cars;sharks that can bite and kill;crashing because of fast driving|dangerous means it can hurt you; safe means not in danger|dangerous 是会伤到人；safe 是安全|safe=safe means not in danger, the opposite of something that can hurt you=safe 是没有危险，和会伤到人正相反;careful=careful describes a person who takes care, not a thing that can hurt you=careful 形容小心的人，不形容会伤到人的东西|dan · ger · ous|danger + -ous|danger 加 -ous
       pretty|a dress with lovely colors;a village with clean streets and flowers;a smile everyone loves|pretty means nice to look at; ugly means not nice to look at|pretty 是好看；ugly 是难看|ugly=ugly means not nice to look at, the opposite of pretty=ugly 是难看，和 pretty 意思相反;dirty=dirty means not clean, which is not about being nice to look at=dirty 是不干净，和好不好看无关|pret · ty|the double t, and y at the end|双写 t，结尾是 y
       ugly|a clean new building someone dislikes;a clean old sofa Dad loves;a new clean hat nobody likes|ugly means not nice to look at; dirty means not clean|ugly 是难看；dirty 是不干净|pretty=pretty means nice to look at, the opposite of ugly=pretty 是好看，和 ugly 意思相反;dirty=dirty means not clean, and a clean new thing can still be ugly=dirty 是不干净，而又新又干净的东西也可能难看|ug · ly|-ly at the end, with no e|结尾是 -ly，没有 e
-      famous|the Great Wall known all over the world;a singer whose songs everyone knows;Paris known everywhere for its food|famous means known by many people; important means that matters a lot|famous 是有名；important 是重要|important=important means that matters a lot, not known by many people=important 是重要，不是很多人都知道;rich=rich means having a lot of money, not known by many people=rich 是有很多钱，不是很多人都知道|fa · mous|-ous at the end|结尾是 -ous
       danger|a boy the doctor talks about;the lives of firefighters;too much sugar and your health;fast cars and busy crossings|danger is the chance that something bad will happen; dangerous is the adjective|danger 是危险（名词）；dangerous 是形容词|dancer/dancers=dancer is a person who dances, not the chance that something bad will happen=dancer 是跳舞的人，不是可能发生坏事的危险;stranger/strangers=stranger is a person you do not know, not the chance that something bad will happen=stranger 是不认识的人，不是可能发生坏事的危险|dan · ger|g said like j, not *dancer* with c|g 读作 j，别和用 c 的 *dancer* 弄混
     `,
   },

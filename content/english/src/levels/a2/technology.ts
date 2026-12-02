@@ -22,13 +22,6 @@ const devices = vocabularyTopic({
   prerequisites: ["a1-words-things-at-home"],
   words: [
     word(
-      "internet",
-      "the network that joins computers all over the world",
-      "互联网",
-      "I looked on many websites all over the {internet} and found the answer. | Is there {internet} in the hotel? | We can't watch the film online: the {internet} in the whole house isn't working.",
-      "website app",
-    ),
-    word(
       "website websites",
       "a place on the internet with pages about something",
       "网站",
@@ -122,7 +115,6 @@ const devices = vocabularyTopic({
       ),
     },
     notes: `
-      internet|answers found on many websites;a hotel;a film that can't be watched online at home|the internet is the network that joins computers; a website is one place on it|internet 是连接电脑的网络；website 是网上的一个地方|website=website is one place on the internet, not the network that joins all computers=website 是网上的一个地方，不是连接所有电脑的网络;app=app is one program on a phone, not the network that joins all computers=app 是手机上的一个程序，不是连接所有电脑的网络|in · ter · net|inter- + net|inter- + net
       website|a museum selling tickets;a school's pages of class photos;pages of recipes open from any computer|a website is a place on the internet with pages; a laptop is a computer you carry|website 是网上有许多页面的地方；laptop 是可以带着走的电脑|internet=internet is the whole network, so a museum or a school does not have its own internet with pages=internet 是整个网络，博物馆或学校没有自己的“互联网页面”;laptop=laptop is a computer you carry, not a place on the internet with pages=laptop 是可以带着走的电脑，不是网上有页面的地方|web · site|web + site, one word|web + site，合成一个词
       app|a phone program for learning words;ordering food from a phone;too many on a phone|an app is a program on a phone; a laptop and a tablet are machines|app 是手机上的程序；laptop 和 tablet 是机器|laptop/laptops=laptop is a computer you carry, not a program on a phone=laptop 是可以带着走的电脑，不是手机上的程序;tablet/tablets=tablet is a flat computer, not a program you download onto a phone=tablet 是平板电脑，不是下载到手机上的程序|app|short for *application*, with a double p|是 *application* 的缩写，双写 p
       message|words sent and maybe not received;something from Mom;saying she was late|a message is words you send to someone; a screen is where you see them|message 是发给别人的话；screen 是显示画面的地方|screen=screen is the glass part where you see pictures, not words sent to someone=screen 是显示画面的玻璃部分，不是发给别人的话;password=password is a secret word to open a phone, not words sent to someone=password 是开手机的秘密口令，不是发给别人的话;battery=battery gives power to a phone, not words from someone=battery 给手机供电，不是别人发来的话;charge/charged=charge means putting power into a battery, not sending words to someone=charge 是充电，不是给人发消息;type/typed=type means writing on a keyboard, and it does not send the words to anyone=type 是用键盘打字，并不会把话发给别人|mes · sage|the double s, and -age said like *idge*|双写 s，结尾 -age 读作 *idge*
@@ -352,13 +344,6 @@ const communication = vocabularyTopic({
       "explain reply",
     ),
     word(
-      "robot robots",
-      "a machine that can move and do jobs like a person",
-      "机器人",
-      "In the future, {robots} will clean our homes.|networks addresses | This {robot} can play chess. | A {robot} brought the food to our table.|network address",
-      "network address",
-    ),
-    word(
       "true",
       "right; correct; not false",
       "真的；正确的",
@@ -392,7 +377,6 @@ const communication = vocabularyTopic({
       address|an email name;writing on an envelope;5 Park Road after a move|an address is where someone lives or the name for email; a network is things joined together|address 是住址或邮箱名；network 是连在一起的东西|network=network is a group of things joined together, not where someone lives or an email name=network 是连在一起的一组东西，不是住址或邮箱名;information=information is facts about something, not the street and town where someone lives=information 是信息，不是住的街道和城镇;robot=robot is a machine, and you cannot write it on an envelope or live at it=robot 是机器，不能写在信封上，也不能住在那里|ad · dress|a double d and a double s|双写 d，也双写 s
       explain|a word made clear;the rules of a game from a teacher;why someone was late|explain means making something clear to someone; mean means having a meaning|explain 是向别人解释清楚；mean 是意思是|mean/meant=mean is what a word does, not what a person does to make it clear to someone=mean 是词语的意思，不是人向别人解释;reply/replied=reply means answering a message, not making rules or a word clear=reply 是回复消息，不是把规则或词语讲清楚|ex · plain|ai for the long a sound|ai 发长 a 音
       mean|the meaning of a word;"huge" and very big;not wanting to hurt someone|mean means having a meaning or wanting to do something; explain means making it clear|mean 是意思是或本意；explain 是解释清楚|explain/explains=explain is what a person does to make something clear, and a word does not explain itself=explain 是人把事情讲清楚，词语不会自己解释;reply/replies=reply means answering a message, not having a meaning=reply 是回复消息，不是表示某种意思|mean|past *meant*, with ea said like short e|过去式 *meant*，ea 读短元音 e
-      robot|machines cleaning homes in the future;a machine that plays chess;a machine bringing food to a table|a robot is a machine that moves and works like a person; a network is things joined together|robot 是像人一样干活的机器；network 是连在一起的东西|network/networks=network is a group of things joined together, and it cannot clean, play chess or bring food=network 是连在一起的一组东西，不会打扫、下棋或送菜;address/addresses=address is where someone lives, and it cannot clean, play chess or bring food=address 是住址，不会打扫、下棋或送菜|ro · bot|o that says its name, then -bot|o 读字母本音，后面是 -bot
       true|moving to Shanghai;not eating someone's cake;a story that happened to a grandpa|true means right and not false; social means about meeting people|true 是真的；social 是社交的|social=social means about meeting and spending time with people, not right or not false=social 是社交的，不是真实的;electric=electric means working with electricity, not right or not false=electric 是用电的，不是真实的|true|-ue at the end, said like *oo*|结尾 -ue 读作 *oo*
     `,
   },

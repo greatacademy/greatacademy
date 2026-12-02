@@ -78,13 +78,6 @@ const festivalWords = vocabularyTopic({
       "uniform tradition",
     ),
     word(
-      "candle candles",
-      "a stick of wax with a string in it, which you burn for light",
-      "蜡烛",
-      "Blow out the {candles} on your birthday cake!|lanterns fireworks | There was no power, so we lit a wax {candle}. | There are ten {candles} on the cake.|lanterns fireworks",
-      "lantern firework",
-    ),
-    word(
       "decorate decorates decorated decorating",
       "to make something look pretty for a special day",
       "装饰",
@@ -130,7 +123,6 @@ const festivalWords = vocabularyTopic({
       firework|things that bang and light up the sky at midnight;loud things that scared a dog;things that can explode and that you can't buy in a city center|fireworks explode in the sky; lanterns hang and give a soft light|firework 在天上爆炸；lantern 挂着，发出柔和的光|lantern=lantern is a light in a paper ball or box that hangs quietly and does not explode=lantern 是挂着的纸灯或灯箱，安安静静，不会爆炸;candle=candle is a stick of wax that burns quietly and does not bang or explode=candle 是安静燃烧的蜡烛，不会砰地爆炸|fire · work|fire + work, one word|fire + work，合成一个词
       parade|something thousands watched walk through the streets;something a band played music at the front of;something going through town on National Day|a parade is people walking through the streets; a festival is the whole special day|parade 是游行队伍；festival 是整个节日|festival=festival is a special day or time, which cannot walk, have a front or go through the town=festival 是节日，不会走路，没有队首，也不会穿过小镇;costume=costume is special clothes, which cannot walk through the streets or go through a town=costume 是装扮用的服装，不会在街上走，也不会穿过小镇|pa · rade|a that says its name before the silent e|不发音的 e 前面，a 读字母本音
       costume|a tiger outfit worn to a party;bird outfits with wings and feathers for dancers;clothes Mom made for a school play|a costume makes you look like someone or something else; a uniform is the same clothes for a school or a job|costume 是装扮成别人或别的东西的服装；uniform 是学校或工作的统一服装|uniform/uniforms=uniform is the same clothes everyone wears for a school or a job, not clothes that make you look like a tiger or a bird=uniform 是学校或工作的统一服装，不是装扮成老虎或鸟的服装;tradition=tradition is something done the same way for a long time, not clothes you can wear=tradition 是长期沿袭的事，不是能穿的衣服|cos · tume|u that says its name, as in *use*|u 读字母本音，和 *use* 一样
-      candle|things to blow out on a birthday cake;a wax light lit when the power is off;ten things on a cake|a candle is a stick of wax that burns; a lantern is a paper light you hang|candle 是燃烧的蜡烛；lantern 是挂着的纸灯|lantern=lantern is a paper ball or box with a light, not a stick of wax you put on a cake=lantern 是里面有灯的纸灯或灯箱，不是插在蛋糕上的蜡烛;firework=firework explodes in the sky, so you never put it on a cake or blow it out=firework 在天上爆炸，不会插在蛋糕上，也吹不灭|can · dle|-dle at the end, said like *dl*|结尾 -dle 读作 *dl*
       decorate|a classroom made pretty with paper flowers;a tree made pretty with lights;a hall made pretty for a wedding|you decorate a place to make it pretty; you celebrate a special day|decorate 是把地方装饰漂亮；celebrate 是庆祝节日|celebrate=celebrate means doing something special for an important day, and you cannot celebrate a classroom, a tree or a hall=celebrate 是为重要的日子庆祝，不能“庆祝”教室、树或大厅;welcome/welcomed/welcoming=welcome means saying hello to a guest, not making a place look pretty=welcome 是迎接客人，不是把地方装饰漂亮|dec · o · rate|c said like k, and -ate at the end|c 读作 k，结尾是 -ate
       wedding|a cousin getting married in June;dancing after two people got married;two people getting married on a beach|a wedding is the day people get married; an anniversary is the same date in a later year|wedding 是结婚的那天；anniversary 是以后每年的同一天|anniversary=anniversary is the same date in a later year, not the day the two people get married=anniversary 是以后每年的同一天，不是两个人结婚的那天;festival=festival is a special day for many people, like the Spring Festival, not the day two people get married=festival 是许多人一起过的节日，如春节，不是两个人结婚的日子|wed · ding|the double d in the middle|中间双写 d
       anniversary|the date of a parents' wedding;100 years after a school opened;dinner ten years after a wedding|an anniversary is the same date in a later year; a wedding is the day people marry|anniversary 是以后每年的同一天；wedding 是结婚的那天|wedding=wedding is the day two people get married, not the same date years later=wedding 是两个人结婚的那天，不是多年后的同一天;festival=festival is a special day everyone celebrates, like the Spring Festival, not the same date years after one event=festival 是大家一起庆祝的节日，如春节，不是某件事多年后的同一天|an · ni · ver · sa · ry|the double n, and -sary at the end|双写 n，结尾是 -sary
@@ -159,13 +151,6 @@ const wishes = vocabularyTopic({
       "welcome luck",
     ),
     word(
-      "welcome welcomes welcomed welcoming",
-      "to say hello to a guest in a friendly way; a word you say to guests",
-      "欢迎",
-      "{Welcome} to our home! | The children {welcomed} the new student to the class.|surprised wrapped | Thank you! — You're {welcome}.",
-      "congratulations surprise",
-    ),
-    word(
       "invitation invitations",
       "a card or a message that asks you to come to a party or an event",
       "邀请；请柬",
@@ -192,13 +177,6 @@ const wishes = vocabularyTopic({
       "惊喜；意外",
       "Mom didn't know about the party, so it was a big {surprise} for her. | What a nice {surprise}! I didn't know you were coming. | Life is full of {surprises}.|invitations envelopes",
       "invitation envelope",
-    ),
-    word(
-      "dear",
-      "a word at the start of a letter; loved very much",
-      "亲爱的",
-      "{Dear} Grandma, thank you for the lovely present. | She is a very {dear} friend. | Oh {dear}! I've lost my keys.",
-      "welcome proud",
     ),
     word(
       "luck",
@@ -246,12 +224,10 @@ const wishes = vocabularyTopic({
     },
     notes: `
       congratulations|a new job;passing an exam;good wishes for a happy couple|you say congratulations for something good someone did; you say welcome to a guest|congratulations 是祝贺别人做成了好事；welcome 是迎接客人|welcome=welcome is what you say to a guest who arrives, not to someone who got a job or passed an exam=welcome 是对来到的客人说的，不是对找到工作或考试通过的人说的;luck=luck is good things that happen by chance, and you say *good luck* before something, not after it went well=luck 是碰巧的好运，*good luck* 是事前说的，不是事成之后说的|con · grat · u · la · tions|t in the middle, and -s at the end|中间是 t，结尾有 -s
-      welcome|guests arriving at a home;children saying hello to a new student;the answer to "thank you"|you welcome a guest; you congratulate someone on good news|welcome 是迎接客人；congratulations 是祝贺好消息|congratulations=congratulations is what you say for good news, not to a guest or after "thank you"=congratulations 是为好消息说的，不是对客人说的，也不是回答“谢谢”的;surprise/surprised=surprise means giving someone something they did not expect, not saying hello in a friendly way=surprise 是给人意想不到的东西，不是友好地打招呼;wrap=wrap means covering something with paper, not saying hello to someone=wrap 是用纸包东西，不是向人打招呼|wel · come|one l: wel- + come|只有一个 l：wel- + come
       invitation|thanks for being asked to come;Lucy's card asking people to her wedding;cards asking friends to come to a party|an invitation asks you to come; an envelope is the paper cover it comes in|invitation 邀请你参加；envelope 是装它的纸套|envelope=envelope is the paper cover you put a letter in, and it does not ask you to come anywhere=envelope 是装信的纸套，它本身不邀请你去哪里;surprise=surprise is something you did not expect, not a card that asks you to come=surprise 是意想不到的事，不是邀请你参加的卡片|in · vi · ta · tion|-tion at the end, said like *shun*|结尾 -tion 读作 *shun*
       special|a birthday;food cooked for a festival;someone who matters very much|special means different from usual and important; proud means pleased about what you did|special 是与众不同、很重要；proud 是为自己做的事自豪|proud=proud describes how a person feels about something good they did, not a day, food or someone who matters to you=proud 形容人对自己的成就感到自豪，不形容日子、食物或对你重要的人;glad=glad means happy about something, and a day or food cannot be glad=glad 是高兴，日子和食物不会高兴|spe · cial|ci said like *sh*|ci 读作 *sh*
       wrap|a present covered in paper;a gift hidden in red paper;presents covered in colorful paper|you wrap a present by covering it with paper; you decorate a room to make it pretty|wrap 是用纸把礼物包起来；decorate 是把房间装饰漂亮|decorate=decorate means making a place look pretty for a special day, not covering a present in paper=decorate 是为特别的日子把地方装饰漂亮，不是用纸包礼物;welcome=welcome means saying hello to a guest, not covering something with paper=welcome 是迎接客人，不是用纸包东西|wrap|a silent w at the start|开头的 w 不发音
       surprise|a party Mom did not know about;a visit someone did not know about;things in life no one expects|a surprise is something you did not expect; an invitation asks you to come|surprise 是意想不到的事；invitation 是邀请|invitation=invitation is a card or message that asks you to come, not something you did not expect=invitation 是邀请你参加的卡片或消息，不是意想不到的事;envelope=envelope is a paper cover for a letter, not something you did not expect=envelope 是装信的纸套，不是意想不到的事|sur · prise|the first r is easy to forget: s-u-r-p-r-i-s-e|第一个 r 容易漏掉：s-u-r-p-r-i-s-e
-      dear|the start of a letter to Grandma;a friend loved very much;what you say when you have lost your keys|dear begins a letter or means loved; welcome is what you say to a guest|dear 用于信的开头或表示亲爱的；welcome 是对客人说的|welcome=welcome is what you say to a guest, not the word that starts a letter or shows you are upset=welcome 是对客人说的，不是信的开头，也不是表示着急的话;proud=proud means pleased about something good you did, not loved or at the start of a letter=proud 是为成就自豪，不是亲爱的，也不是信的开头|dear|ear, as in *near*|ear 和 *near* 里的一样
       luck|wishes before an exam;finding ten yuan in the street;the color red in China|luck is good things that happen by chance; a surprise is something you did not expect|luck 是碰巧的好运；surprise 是意想不到的事|surprise=surprise is something you did not expect, not good things that happen by chance, and it needs *a* before it=surprise 是意想不到的事，不是碰巧的好运，而且前面要加 *a*;welcome=welcome is what you say to a guest, not good things that happen by chance=welcome 是对客人说的话，不是碰巧的好运|luck|ck at the end|结尾是 ck
       mooncake|round cakes eaten at the Mid-Autumn Festival;a cake with an egg in the middle;a box of sweet cakes from Grandma|a mooncake is a round cake for the Mid-Autumn Festival; a lantern is a light|mooncake 是中秋节吃的圆饼；lantern 是灯笼|envelope=envelope is a paper cover for a letter, and you cannot eat it=envelope 是装信的纸套，不能吃;lantern=lantern is a paper light you carry or hang, and you cannot eat it=lantern 是提着或挂着的纸灯，不能吃|moon · cake|moon + cake, one word|moon + cake，合成一个词
       envelope|a paper cover for a letter and an address;red paper covers with money at New Year;a paper cover with a stamp and a letter inside|an envelope is the paper cover; an invitation is the card inside it|envelope 是纸套；invitation 是里面的请柬|invitation=invitation is a card or message asking you to come, not the paper cover you put a letter in=invitation 是邀请你参加的卡片或消息，不是装信的纸套;mooncake=mooncake is a round cake you eat, not a paper cover for a letter or money=mooncake 是吃的圆饼，不是装信或装钱的纸套|en · ve · lope|e-n-v-e-l-o-p-e, with the silent e at the end|e-n-v-e-l-o-p-e，词尾 e 不发音
@@ -273,13 +249,6 @@ const feelings2 = vocabularyTopic({
   ),
   prerequisites: ["a2-words-wishes", "a1-words-feelings"],
   words: [
-    word(
-      "excited",
-      "very happy because something good is going to happen",
-      "兴奋的",
-      "The children were so {excited} about the trip to the zoo that they couldn't sit still. | I'm so {excited} that I can't stop jumping: we're going to Disneyland tomorrow! | He was too {excited} to sleep the night before his birthday.",
-      "exciting calm",
-    ),
     word(
       "exciting",
       "making you feel excited",
@@ -374,7 +343,6 @@ const feelings2 = vocabularyTopic({
       ),
     },
     notes: `
-      excited|children who couldn't sit still before a zoo trip;not being able to stop jumping before Disneyland;being unable to sleep before a birthday|excited is how a person feels; exciting describes the thing that makes you feel it|excited 描述人的感受；exciting 描述让人兴奋的事物|exciting=exciting describes a thing like a match or a trip, not how a person feels=exciting 描述比赛、旅行这类事物，不描述人的感受;calm=calm means quiet and not worried, the opposite of being too happy to sit still or sleep=calm 是平静、不着急，和兴奋得坐不住、睡不着正相反|ex · cit · ed|-ed at the end for the feeling|表示感受的结尾是 -ed
       exciting|a football match where everyone jumped and shouted;a story about pirates;so much new to see in a new country|exciting describes a thing; excited describes a person|exciting 描述事物；excited 描述人|excited=excited describes how a person feels, not a match, a story or a trip=excited 描述人的感受，不描述比赛、故事或旅行;calm=calm means quiet and peaceful, the opposite of something that makes people jump and shout=calm 是平静安宁，和让人又跳又叫的事物正相反|ex · cit · ing|-ing at the end for the thing that excites|表示令人兴奋的事物结尾是 -ing
       surprised|seeing Tom at a party when he should be in London;a test that was easier than expected;snow in May|surprised is how you feel when you did not expect something; calm is not worried|surprised 是没想到时的感受；calm 是平静|jealous=jealous means unhappy because someone has what you want, not feeling that something was unexpected=jealous 是因为别人有你想要的东西而不开心，不是觉得意外;calm=calm means quiet and not worried, not shocked by something you did not expect=calm 是平静、不着急，不是因意外而吃惊|sur · prised|the first r is easy to miss: s-u-r|第一个 r 容易漏掉：s-u-r
       pleased|good exam results;meeting someone new;a teacher happy with our work|pleased means happy about something; nervous means a little afraid|pleased 是满意高兴；nervous 是有点害怕|nervous=nervous means a little afraid of something to come, not happy about results or work=nervous 是对将要发生的事有点害怕，不是对结果或作品满意;jealous=jealous means unhappy because someone has what you want, not happy with something=jealous 是因别人有你想要的而不开心，不是满意高兴|pleased|ea for the long e, and s said like z|ea 发长 e 音，s 读作 z

@@ -18,9 +18,12 @@ import { pack as preA1 } from "./pre-a1/index.ts";
 const taughtBy = (packs: readonly Pack[]) =>
   new Set(packs.flatMap((p) => p.vocabulary.flatMap((b) => b.words.map((w) => w.toLowerCase()))));
 
+/** untaught are the entries of a list none of whose spellings the packs teach; an entry of several words, such as "ice cream", is taught by teaching each word. */
 const untaught = (list: readonly string[], packs: readonly Pack[]) => {
   const taught = taughtBy(packs);
-  return list.filter((entry) => !entryForms(entry).some((f) => taught.has(f)));
+  return list.filter(
+    (entry) => !entryForms(entry).some((f) => taught.has(f) || (f.includes(" ") && f.split(" ").every((w) => taught.has(w)))),
+  );
 };
 
 const known = (lists: readonly (readonly string[])[]) => new Set(lists.flatMap((l) => l.flatMap(entryForms)));
@@ -33,16 +36,16 @@ const beyond = (list: readonly string[], before: ReadonlySet<string>) =>
  * `most` is how many may still be untaught; it only falls, batch by batch, until it is 0.
  */
 const STAGES = [
-  { stage: "level 2", level: "A1", list: LEVEL_2_WORDS, packs: [preA1, a1], most: 89 },
-  { stage: "level 3", level: "A2", list: beyond(LEVEL_3_WORDS, known([LEVEL_2_WORDS])), packs: [preA1, a1, a2], most: 531 },
+  { stage: "level 2", level: "A1", list: LEVEL_2_WORDS, packs: [preA1, a1], most: 0 },
+  { stage: "level 3", level: "A2", list: beyond(LEVEL_3_WORDS, known([LEVEL_2_WORDS])), packs: [preA1, a1, a2], most: 518 },
   {
     stage: "senior required",
     level: "B1",
     list: [...SENIOR_REQUIRED_WORDS, ...beyond(SENIOR_BASE_WORDS, known([LEVEL_3_WORDS]))],
     packs: [preA1, a1, a2, b1],
-    most: 323,
+    most: 301,
   },
-  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 449 },
+  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 445 },
 ] as const;
 
 describe("the Ministry's word lists", () => {

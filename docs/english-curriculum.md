@@ -525,13 +525,13 @@ Language and Reading Informational Text are strongest. In every grade the gaps a
 | Stage of school | Words, cumulative | Reading outside class, cumulative | Our level | Of its list taught by our level |
 | :--- | ---: | ---: | :--- | ---: |
 | Level 1, grades 3 and 4 | — | 1,500 to 2,000 words | Pre-A1 | — |
-| Level 2, grades 5 and 6 | about 500 | 4,000 to 5,000 words | A1 | 80% |
-| Level 3, grades 7 to 9 | about 1,600 | 150,000 words by grade 9 | A2 | 55% of the words beyond level 2 |
-| Senior required | 2,000 to 2,100 | 45,000 words in the course | B1 | 51% of its new words by B1 |
-| Senior selective required | 3,000 to 3,200 | 100,000 words in the course | B2 | 54% of its new words by B2 |
+| Level 2, grades 5 and 6 | about 500 | 4,000 to 5,000 words | A1 | 100% |
+| Level 3, grades 7 to 9 | about 1,600 | 150,000 words by grade 9 | A2 | 53% of the words beyond level 2 |
+| Senior required | 2,000 to 2,100 | 45,000 words in the course | B1 | 54% of its new words by B1 |
+| Senior selective required | 3,000 to 3,200 | 100,000 words in the course | B2 | 56% of its new words by B2 |
 | Senior electives for raising the level | 4,000 to 4,200 | — | C1, merged | — |
 
-The shares compare the lists of the two standards with the words our vocabulary topics teach. Even after B2, 296 words of the compulsory list were not taught, many of them basic (activity, autumn, diary) or the names of countries and peoples. The lists use British spellings with American ones beside them, and both are accepted.
+The shares compare the lists of the two standards with the words our vocabulary topics teach. Even after B2, 202 words of the compulsory list are not taught, many of them basic (activity, basket, diary) or the names of countries and peoples. The lists use British spellings with American ones beside them, and both are accepted.
 
 - **Words.** A1 to B2 each complete the list of their stage, in batches on the stage's themes; the Ministry lists no phrases, so phrases come from the themes and texts.
 - **Grammar.** The grammar items of each stage sit in its level; added are the future in the past (senior required), the analysis of long sentences by their phrases (senior selective required) and, for speakers of Chinese, where English grammar differs from Chinese.

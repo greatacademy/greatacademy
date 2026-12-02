@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 120 topics (84 of vocabulary, 18 of grammar, 18 of writing) · 1021 headwords, 2296 by the end of the level
+- **Size:** 12 units · 120 topics (84 of vocabulary, 18 of grammar, 18 of writing) · 1015 headwords, 2348 by the end of the level
 
 ## Aim
 
@@ -29,9 +29,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-school-people` People at School (12): principal (principals), classmate (classmates), tutor (tutors), professor (professors), pupil (pupils), lecturer (lecturers), counselor (counselors), scholarship (scholarships), certificate (certificates), diploma (diplomas), campus (campuses), dormitory (dormitories)
 - `b1-words-subjects-2` More Subjects (12): geography, biology, chemistry, physics, literature, economics, philosophy, psychology, engineering, law (laws), politics, drama
 - `b1-words-thinking` Thinking (13): remind (reminds, reminded, reminding), imagine (imagines, imagined, imagining), wonder (wonders, wondered, wondering), realize (realizes, realized, realizing), believe (believes, believed, believing), consider (considers, considered, considering), suppose (supposes, supposed, supposing), prefer (prefers, preferred, preferring), solve (solves, solved, solving), compare (compares, compared, comparing), discuss (discusses, discussed, discussing), describe (describes, described, describing), sense (senses)
-- `b1-words-qualities` Qualities (12): creative, intelligent, clever (cleverer, cleverest), wise (wiser, wisest), talent (talents), talented, confident, independent, responsible, thoughtful, lazy (lazier, laziest), brave (braver, bravest)
+- `b1-words-qualities` Qualities (11): creative, intelligent, wise (wiser, wisest), talent (talents), talented, confident, independent, responsible, thoughtful, lazy (lazier, laziest), brave (braver, bravest)
 - `b1-words-study-skills` Study Skills (12): enroll (enrolls, enrolled, enrolling), define (defines, defined, defining), underline (underlines, underlined, underlining), summarize (summarizes, summarized, summarizing), outline (outlines), highlight (highlights, highlighted, highlighting), repeat (repeats, repeated, repeating), correct (corrects, corrected, correcting), copy (copies, copied, copying), submit (submits, submitted, submitting), note (notes), instruction (instructions)
-- `b1-words-little-words-4` Linking Words 1 (12): within, might, whose, whom, although, though, however, unless, either, neither, whether, toward
+- `b1-words-little-words-4` Linking Words 1 (11): within, might, whom, although, though, however, unless, either, neither, whether, toward
 
 **Grammar**
 
@@ -58,7 +58,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-business` Business (12): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), profit (profits), loss (losses), income (incomes), tax (taxes), budget (budgets), invest (invests, invested, investing), brand (brands)
 - `b1-words-work-verbs` Getting Things Done (12): manage (manages, managed, managing), employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), lead (leads, led, leading), deal (deals, dealt, dealing), handle (handles, handled, handling), arrange (arranges, arranged, arranging), attend (attends, attended, attending), complete (completes, completed, completing), prepare (prepares, prepared, preparing)
 - `b1-words-jobs-3` Professions (12): accountant (accountants), lawyer (lawyers), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
-- `b1-words-work-qualities` Qualities at Work (12): reliable, flexible, punctual, efficient, ambitious, experienced, professional, honest, interested, careless, motivated, practical
+- `b1-words-work-qualities` Qualities at Work (12): reliable, flexible, punctual, efficient, ambitious, experienced, professional, honest, careless, motivated, practical, interested
 - `b1-words-office` The Office (12): document (documents), folder (folders), form (forms), signature (signatures), sign (signs, signed, signing), stamp (stamps), memo (memos), calendar (calendars), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers)
 - `b1-words-little-words-5` Linking Words 2 (13): whenever, wherever, anyway, otherwise, besides, therefore, meanwhile, actually, especially, exactly, simply, rarely, according
 
@@ -139,7 +139,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-news` The News (12): bulletin (bulletins), newspaper (newspapers), magazine (magazines), article (articles), headline (headlines), reporter (reporters), editor (editors), channel (channels), broadcast (broadcasts, broadcasting), announce (announces, announced, announcing), publish (publishes, published, publishing), press
 - `b1-words-media` Media (12): media, audience (audiences), viewer (viewers), program (programs), series, episode (episodes), documentary (documentaries), podcast (podcasts), blog (blogs), comment (comments, commented, commenting), follower (followers), subscribe (subscribes, subscribed, subscribing)
 - `b1-words-truth` Truth and Lies (12): opinion (opinions), truth, lie (lies, lied, lying), false, rumor (rumors), fake, source (sources), evidence, trust (trusts, trusted, trusting), accurate, claim (claims, claimed, claiming), prove (proves, proved, proving)
-- `b1-words-crime` Crime and Elections (12): crime (crimes), thief (thieves), steal (steals, stole, stolen, stealing), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), judge (judges), prison (prisons), election (elections), vote (votes, voted, voting)
+- `b1-words-crime` Crime and Elections (12): crime (crimes), thief (thieves), steal (steals, stole, stolen, stealing), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), judge (judges, judged, judging), prison (prisons), election (elections), vote (votes, voted, voting)
 - `b1-words-describing-events` Describing Events (12): recent, current, national, international, official, shocking, unexpected, major, minor, sudden, positive, negative
 - `b1-words-communicating` Communicating (13): inform (informs, informed, informing), mention (mentions, mentioned, mentioning), express (expresses, expressed, expressing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggest (suggests, suggested, suggesting), suggestion (suggestions), warn (warns, warned, warning), advise (advises, advised, advising), speech (speeches)
 - `b1-words-opinions` Opinions (12): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), doubt (doubts), certain, uncertain, obvious, personally, definitely, totally, strongly, absolutely
@@ -220,8 +220,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-getting-on` Getting On (13): support (supports, supported, supporting), apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), praise (praises, praised, praising), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
 - `b1-words-emotions` Emotions (12): emotion (emotions), emotional, anger, fear (fears), joy, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
 - `b1-words-social-life` Social Life (12): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), greet (greets, greeted, greeting), accept (accepts, accepted, accepting), refuse (refuses, refused, refusing), attitude (attitudes), opportunity (opportunities), situation (situations), conversation (conversations), topic (topics)
-- `b1-words-life-events` Life Events (12): birth (births), adult (adults), teenager (teenagers), teenage, youth, elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), death
-- `b1-words-family-life` Family Life (12): upbringing, household (households), chore (chores), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
+- `b1-words-life-events` Life Events (12): birth (births), adult (adults), teenager (teenagers), teenage, youth, elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), death (deaths)
+- `b1-words-family-life` Family Life (11): upbringing, household (households), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
 
 **Grammar**
 
@@ -247,7 +247,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-city-life` City Life (12): urban, rural, suburb (suburbs), downtown, skyscraper (skyscrapers), resident (residents), housing, rent (rents, rented, renting), property (properties), district (districts), facility (facilities), sidewalk (sidewalks)
 - `b1-words-getting-around` Getting Around (12): commute (commutes, commuted, commuting), transport (transports), transportation, vehicle (vehicles), pedestrian (pedestrians), cyclist (cyclists), lane (lanes), jam (jams), rush (rushes, rushed, rushing), parking, fare (fares), highway (highways)
 - `b1-words-city-problems` City Problems (12): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth, pressure (pressures)
-- `b1-words-directions-2` Location (12): opposite, beside, beyond, north, south, east, west, direction (directions), distance (distances), block (blocks), location (locations), nearby
+- `b1-words-directions-2` Location (11): opposite, beyond, north, south, east, west, direction (directions), distance (distances), block (blocks), location (locations), nearby
 - `b1-words-buildings` Buildings (12): architecture, structure (structures), tunnel (tunnels), construction, construct (constructs, constructed, constructing), concrete, steel, brick (bricks), historic, monument (monuments), elevator (elevators), entrance (entrances)
 - `b1-words-city-services` City Services (12): council (councils), mayor (mayors), garbage, hall (halls), stadium (stadiums), aquarium (aquariums), pool (pools), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
 
@@ -321,9 +321,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `b1-words-arts` The Arts (12): painter (painters), sculpture (sculptures), exhibition (exhibitions), artwork (artworks), portrait (portraits), photography, craft (crafts), pottery, artistic, creativity, masterpiece (masterpieces), canvas
+- `b1-words-arts` The Arts (12): painter (painters), sculpture (sculptures), exhibition (exhibitions), artwork (artworks), portrait (portraits), photography, craft (crafts), pottery, artistic, creativity, masterpiece (masterpieces), canvas (canvases)
 - `b1-words-film-and-theater` Film and Theater (12): theater (theaters), stage (stages), scene (scenes), role (roles), actress (actresses), director (directors), plot (plots), script (scripts), performance (performances), perform (performs, performed, performing), rehearse (rehearses, rehearsed, rehearsing), comedy (comedies)
-- `b1-words-music-2` Music (12): band (bands), orchestra (orchestras), instrument (instruments), violin (violins), rhythm, melody (melodies), lyrics, album (albums), composer (composers), musician (musicians), tune (tunes), choir (choirs)
+- `b1-words-music-2` Music (12): band (bands), orchestra (orchestras), instrument (instruments), violin (violins), rhythm (rhythms), melody (melodies), lyrics, album (albums), composer (composers), musician (musicians), tune (tunes), choir (choirs)
 - `b1-words-books-and-stories` Books and Stories (12): novel (novels), author (authors), poem (poems), poet (poets), poetry, fiction, biography (biographies), chapter (chapters), hero (heroes), villain (villains), tale (tales), legend (legends)
 - `b1-words-entertainment` Entertainment (12): entertainment, entertain (entertains, entertained, entertaining), leisure, celebrity (celebrities), fame, contest (contests), trend (trends), fashion (fashions), style (styles), popular, review (reviews, reviewed, reviewing), recommend (recommends, recommended, recommending)
 - `b1-words-describing-art` Describing Art (12): abstract, realistic, colorful, dramatic, impressive, original, classic, elegant, dull, inspiring, imaginative, vivid

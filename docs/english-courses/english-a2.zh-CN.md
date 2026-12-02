@@ -6,7 +6,7 @@
 - **级别：** CEFR A2，面向以英语为外语的学习者
 - **先修：** 初级，或掌握一般现在时、现在进行时、*was* 和 *were* 以及约 600 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 92 个知识点（词汇 55 个，语法 22 个，写作 15 个）· 638 个词条，本级结束时累计 1293 个
+- **规模：** 12 个单元 · 92 个知识点（词汇 55 个，语法 22 个，写作 15 个）· 590 个词条，本级结束时累计 1333 个
 
 ## 目标
 
@@ -24,10 +24,10 @@
 
 **词汇**
 
-- `a2-words-past-time` 表示过去的词 (10): yesterday, ago, once, recently, soon, suddenly, finally, during, while, until
-- `a2-words-relatives` 亲戚 (12): uncle (uncles), aunt (aunts), cousin (cousins), parent (parents), grandparent (grandparents), son (sons), daughter (daughters), husband (husbands), wife (wives), relative (relatives), married, born
-- `a2-words-events` 发生的事 (12): happen (happens, happened, happening), event (events), plan (plans, planned, planning), decide (decides, decided, deciding), forget (forgets, forgot, forgotten, forgetting), remember (remembers, remembered, remembering), lose (loses, lost, losing), win (wins, won, winning), break (breaks, broke, broken, breaking), catch (catches, caught, catching), drop (drops, dropped, dropping), hurry (hurries, hurried, hurrying)
-- `a2-words-weekend` 周末 (12): relax (relaxes, relaxed, relaxing), spend (spends, spent, spending), rest (rests, rested, resting), picnic (picnics), camp (camps, camped, camping), tent (tents), hike (hikes, hiked, hiking), gallery (galleries), crowd (crowds), bored, boring, interesting
+- `a2-words-past-time` 表示过去的词 (9): once, recently, soon, suddenly, finally, during, while, until, upon
+- `a2-words-relatives` 亲戚 (9): grandparent (grandparents), son (sons), daughter (daughters), husband (husbands), wife (wives), relative (relatives), married, born, marry (marries, marrying)
+- `a2-words-events` 发生的事 (9): happen (happens, happened, happening), event (events), plan (plans, planned, planning), decide (decides, decided, deciding), forget (forgets, forgot, forgotten, forgetting), remember (remembers, remembered, remembering), lose (loses, lost, losing), break (breaks, broke, broken, breaking), drop (drops, dropped, dropping)
+- `a2-words-weekend` 周末 (11): relax (relaxes, relaxed, relaxing), spend (spends, spent, spending), rest (rests, rested, resting), picnic (picnics), camp (camps, camped, camping), tent (tents), hike (hikes, hiked, hiking), gallery (galleries), crowd (crowds), bored, boring
 - `a2-words-useful-words` 常用词 (12): important, reason (reasons), moment (moments), follow (follows, followed, following), possible, impossible, able, whole, side (sides), sentence (sentences), example (examples), difference (differences)
 
 **语法**
@@ -53,10 +53,10 @@
 
 **词汇**
 
-- `a2-words-health` 生病 (12): health, healthy (healthier, healthiest), ill, pain (pains), headache (headaches), toothache (toothaches), stomach (stomachs), cough (coughs, coughed, coughing), fever (fevers), medicine (medicines), dentist (dentists), hurt (hurts, hurting)
+- `a2-words-health` 生病 (9): health, pain (pains), headache (headaches), toothache (toothaches), stomach (stomachs), cough (coughs, coughed, coughing), fever (fevers), medicine (medicines), dentist (dentists)
 - `a2-words-body-2` 更多身体部位 (11): neck (necks), shoulder (shoulders), knee (knees), finger (fingers), toe (toes), tooth (teeth), heart (hearts), skin, blood, bone (bones), throat (throats)
-- `a2-words-staying-well` 保持健康 (11): exercise (exercises, exercised, exercising), diet (diets), fit (fitter, fittest), strong (stronger, strongest), weak (weaker, weakest), habit (habits), should, matter (matters, mattered, mattering), advice, careful, accident (accidents)
-- `a2-words-at-the-doctor` 看医生 (12): appointment (appointments), problem (problems), temperature (temperatures), pill (pills), pharmacy (pharmacies), ambulance (ambulances), emergency (emergencies), patient (patients), check (checks, checked, checking), serious, terrible, worry (worries, worried, worrying)
+- `a2-words-staying-well` 保持健康 (9): diet (diets), fit (fitter, fittest), weak (weaker, weakest), habit (habits), matter (matters, mattered, mattering), advice, accident (accidents), flu, breath (breaths)
+- `a2-words-at-the-doctor` 看医生 (11): appointment (appointments), problem (problems), temperature (temperatures), pill (pills), pharmacy (pharmacies), ambulance (ambulances), emergency (emergencies), patient (patients), check (checks, checked, checking), serious, terrible
 
 **语法**
 
@@ -79,10 +79,10 @@
 
 **词汇**
 
-- `a2-words-neighborhood` 街坊 (12): neighbor (neighbors), neighborhood (neighborhoods), area (areas), village (villages), center (centers), local, square (squares), market (markets), fountain (fountains), church (churches), bakery (bakeries), playground (playgrounds)
-- `a2-words-community-actions` 帮忙 (10): share (shares, shared, sharing), join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), plant (plants, planted, planting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing)
-- `a2-words-people-around` 身边的人 (12): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, helpful, lonely
-- `a2-words-describing-places` 描述地方 (12): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), safe (safer, safest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), famous, danger (dangers)
+- `a2-words-neighborhood` 街坊 (11): neighbor (neighbors), neighborhood (neighborhoods), area (areas), village (villages), center (centers), local, square (squares), market (markets), fountain (fountains), church (churches), bakery (bakeries)
+- `a2-words-community-actions` 帮忙 (9): join (joins, joined, joining), volunteer (volunteers, volunteered, volunteering), collect (collects, collected, collecting), repair (repairs, repaired, repairing), organize (organizes, organized, organizing), raise (raises, raised, raising), protect (protects, protected, protecting), notice (notices, noticed, noticing), fill (fills, filled, filling)
+- `a2-words-people-around` 身边的人 (11): stranger (strangers), guest (guests), member (members), group (groups), leader (leaders), owner (owners), baker (bakers), mail, polite, rude, lonely
+- `a2-words-describing-places` 描述地方 (10): noisy (noisier, noisiest), crowded, peaceful, modern, empty (emptier, emptiest), full (fuller, fullest), dangerous, pretty (prettier, prettiest), ugly (uglier, ugliest), danger (dangers)
 - `a2-words-pronouns` mine、yours 和 myself (12): mine, yours, hers, ours, theirs, myself, yourself, himself, herself, itself, ourselves, themselves
 
 **语法**
@@ -108,10 +108,10 @@
 
 **词汇**
 
-- `a2-words-cooking` 烹饪 (12): recipe (recipes), boil (boils, boiled, boiling), fry (fries, fried, frying), bake (bakes, baked, baking), cut (cuts, cutting), mix (mixes, mixed, mixing), add (adds, added, adding), pour (pours, poured, pouring), heat (heats, heated, heating), slice (slices), oven (ovens), pan (pans)
+- `a2-words-cooking` 烹饪 (11): recipe (recipes), boil (boils, boiled, boiling), fry (fries, fried, frying), bake (bakes, baked, baking), mix (mixes, mixed, mixing), add (adds, added, adding), pour (pours, poured, pouring), heat (heats, heated, heating), slice (slices), oven (ovens), pan (pans)
 - `a2-words-ingredients` 食材 (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
 - `a2-words-taste` 味道 (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
-- `a2-words-quantities` 数量 (12): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, little (less, least), enough, plenty, pair (pairs), amount (amounts), extra
+- `a2-words-quantities` 数量 (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra
 
 **语法**
 
@@ -134,11 +134,11 @@
 
 **词汇**
 
-- `a2-words-sports` 运动 (12): tennis, volleyball, badminton, ping-pong, baseball, skate (skates, skated, skating), ski (skis, skied, skiing), race (races), match (matches), player (players), coach (coaches), score (scores, scored, scoring)
-- `a2-words-competition` 比赛 (12): winner (winners), prize (prizes), medal (medals), champion (champions), goal (goals), point (points), against, beat (beats, beaten, beating), practice (practices, practiced, practicing), fan (fans), cheer (cheers, cheered, cheering), final
+- `a2-words-sports` 运动 (11): tennis, volleyball, badminton, baseball, skate (skates, skated, skating), ski (skis, skied, skiing), race (races), match (matches), player (players), coach (coaches), score (scores, scored, scoring)
+- `a2-words-competition` 比赛 (11): winner (winners), prize (prizes), medal (medals), champion (champions), goal (goals), point (points), against, beat (beats, beaten, beating), practice (practices, practiced, practicing), cheer (cheers, cheered, cheering), final (finals)
 - `a2-words-movement` 动作 (12): throw (throws, threw, thrown, throwing), kick (kicks, kicked, kicking), hit (hits, hitting), climb (climbs, climbed, climbing), push (pushes, pushed, pushing), pull (pulls, pulled, pulling), lift (lifts, lifted, lifting), roll (rolls, rolled, rolling), slip (slips, slipped, slipping), hold (holds, held, holding), shout (shouts, shouted, shouting), fight (fights, fought, fighting)
 - `a2-words-games` 游戏 (12): puzzle (puzzles), rule (rules), dice, board (boards), partner (partners), level (levels), online, video (videos), cheat (cheats, cheated, cheating), fair (fairer, fairest), lucky (luckier, luckiest), chance (chances)
-- `a2-words-adverbs` 做事的方式 (11): quickly, slowly, carefully, quietly, loudly, easily, badly, hard (harder, hardest), loud (louder, loudest), almost, quite
+- `a2-words-adverbs` 做事的方式 (10): quickly, slowly, carefully, quietly, loudly, easily, badly, loud (louder, loudest), almost, quite
 
 **语法**
 
@@ -161,8 +161,8 @@
 
 **词汇**
 
-- `a2-words-pets` 宠物 (12): pet (pets), hamster (hamsters), parrot (parrots), turtle (turtles), puppy (puppies), kitten (kittens), cage (cages), feed (feeds, fed, feeding), tail (tails), fur, wing (wings), beak (beaks)
-- `a2-words-wildlife` 野生动物 (12): wolf (wolves), fox (foxes), deer, whale (whales), dolphin (dolphins), shark (sharks), eagle (eagles), owl (owls), bee (bees), butterfly (butterflies), spider (spiders), ant (ants)
+- `a2-words-pets` 宠物 (10): hamster (hamsters), parrot (parrots), turtle (turtles), puppy (puppies), kitten (kittens), cage (cages), feed (feeds, fed, feeding), fur, wing (wings), beak (beaks)
+- `a2-words-wildlife` 野生动物 (11): wolf (wolves), fox (foxes), deer, whale (whales), dolphin (dolphins), shark (sharks), eagle (eagles), owl (owls), butterfly (butterflies), spider (spiders), ant (ants)
 - `a2-words-animal-life` 动物怎样生活 (12): hunt (hunts, hunted, hunting), hide (hides, hid, hidden, hiding), nest (nests), lay (lays, laid, laying), dig (digs, dug, digging), chase (chases, chased, chasing), bite (bites, bitten, biting), scared, huge, tiny (tinier, tiniest), sharp (sharper, sharpest), soft (softer, softest)
 - `a2-words-farm-and-care` 农场动物与照料 (11): goat (goats), hen (hens), donkey (donkeys), field (fields), vet (vets), care (cares, cared, caring), fence (fences), alive, dead, die (dies, died, dying), lamb (lambs)
 
@@ -189,8 +189,8 @@
 
 - `a2-words-holidays` 假期 (12): vacation (vacations), tourist (tourists), guide (guides), pack (packs, packed, packing), suitcase (suitcases), passport (passports), abroad, journey (journeys), flight (flights), luggage, souvenir (souvenirs), postcard (postcards)
 - `a2-words-places-to-visit` 游览的地方 (11): castle (castles), palace (palaces), tower (towers), temple (temples), statue (statues), view (views), coast (coasts), desert (deserts), valley (valleys), cave (caves), ocean (oceans)
-- `a2-words-transport` 交通 (11): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, miss (misses, missed, missing), delay (delays, delayed, delaying), gate (gates), passenger (passengers)
-- `a2-words-future` 将来 (11): will (won't, i'll, you'll, he'll, she'll, we'll, they'll, it'll), tomorrow, future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
+- `a2-words-transport` 交通 (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
+- `a2-words-future` 将来 (9): future, probably, maybe, perhaps, expect (expects, expected, expecting), dream (dreams, dreamed, dreaming), someday, forever, promise (promises, promised, promising)
 
 **语法**
 
@@ -213,11 +213,11 @@
 
 **词汇**
 
-- `a2-words-landscape` 陆地与水 (12): earth, land (lands), ground (grounds), stone (stones), rock (rocks), wood (woods), jungle (jungles), pond (ponds), waterfall (waterfalls), stream (streams), sand, path (paths)
+- `a2-words-landscape` 陆地与水 (11): land (lands), ground (grounds), stone (stones), rock (rocks), wood (woods), jungle (jungles), pond (ponds), waterfall (waterfalls), stream (streams), sand, path (paths)
 - `a2-words-weather-2` 暴风雨与冰 (11): storm (storms), thunder, lightning, fog, foggy (foggier, foggiest), freeze (freezes, froze, frozen, freezing), melt (melts, melted, melting), shine (shines, shone, shining), degree (degrees), wet (wetter, wettest), dry (dries, dried, drying, drier, driest)
-- `a2-words-space` 太空 (12): space, star (stars), moon (moons), planet (planets), world (worlds), light (lights), dark (darker, darkest), rocket (rockets), spaceship (spaceships), sunrise (sunrises), air, million (millions)
-- `a2-words-plants` 植物 (11): seed (seeds), root (roots), branch (branches), bush (bushes), rose (roses), pick (picks, picked, picking), nature, natural, rainbow (rainbows), sunflower (sunflowers), bamboo
-- `a2-words-little-words-3` 小词 3 (12): could, ever, even, still, else, around, across, through, along, above, below, without
+- `a2-words-space` 太空 (9): planet (planets), dark (darker, darkest), rocket (rockets), spaceship (spaceships), sunrise (sunrises), million (millions), flag (flags), silent, deep (deeper, deepest)
+- `a2-words-plants` 植物 (11): seed (seeds), root (roots), branch (branches), bush (bushes), rose (roses), pick (picks, picked, picking), nature, natural, rainbow (rainbows), sunflower (sunflowers), bamboo (bamboos)
+- `a2-words-little-words-3` 小词 3 (12): could (couldn't), ever, even, still, else, around, across, through, along, above, below, without
 
 **语法**
 
@@ -240,9 +240,9 @@
 **词汇**
 
 - `a2-words-money` 钱 (12): cash, coin (coins), credit, change (changes, changed, changing), cent (cents), wallet (wallets), save (saves, saved, saving), lend (lends, lent, lending), rich (richer, richest), poor (poorer, poorest), cost (costs, costing), thousand (thousands)
-- `a2-words-shops` 商店 (13): supermarket (supermarkets), mall (malls), bookstore (bookstores), customer (customers), cashier (cashiers), receipt (receipts), discount (discounts), sale (sales), bargain (bargains), choose (chooses, chose, chosen, choosing), order (orders, ordered, ordering), deliver (delivers, delivered, delivering), choice (choices)
-- `a2-words-things-we-buy` 我们买的东西 (11): ring (rings), necklace (necklaces), glove (gloves), scarf (scarves), boot (boots), belt (belts), sunglasses, uniform (uniforms), jeans, sweater (sweaters), pocket (pockets)
-- `a2-words-materials` 材料 (12): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), heavy (heavier, heaviest), thick (thicker, thickest), thin (thinner, thinnest)
+- `a2-words-shops` 商店 (12): mall (malls), bookstore (bookstores), customer (customers), cashier (cashiers), receipt (receipts), discount (discounts), sale (sales), bargain (bargains), choose (chooses, chose, chosen, choosing), order (orders, ordered, ordering), deliver (delivers, delivered, delivering), choice (choices)
+- `a2-words-things-we-buy` 我们买的东西 (10): ring (rings), necklace (necklaces), glove (gloves), scarf (scarves), boot (boots), belt (belts), sunglasses, uniform (uniforms), jeans, pocket (pockets)
+- `a2-words-materials` 材料 (10): cotton, wool, leather, plastic, metal (metals), gold, silver, wooden, material (materials), thick (thicker, thickest)
 
 **语法**
 
@@ -265,9 +265,9 @@
 
 **词汇**
 
-- `a2-words-technology` 设备 (12): internet, website (websites), app (apps), message (messages, messaged, messaging), text (texts, texted, texting), screen (screens), keyboard (keyboards), laptop (laptops), tablet (tablets), battery (batteries), charge (charges, charged, charging), password (passwords)
+- `a2-words-technology` 设备 (11): website (websites), app (apps), message (messages, messaged, messaging), text (texts, texted, texting), screen (screens), keyboard (keyboards), laptop (laptops), tablet (tablets), battery (batteries), charge (charges, charged, charging), password (passwords)
 - `a2-words-using-tech` 使用科技 (12): click (clicks, clicked, clicking), type (types, typed, typing), download (downloads, downloaded, downloading), upload (uploads, uploaded, uploading), search (searches, searched, searching), send (sends, sent, sending), receive (receives, received, receiving), delete (deletes, deleted, deleting), print (prints, printed, printing), switch (switches, switched, switching), button (buttons), file (files)
-- `a2-words-communication` 保持联系 (12): reply (replies, replied, replying), chat (chats, chatted, chatting), information, contact (contacts, contacted, contacting), connect (connects, connected, connecting), social, network (networks), address (addresses), explain (explains, explained, explaining), mean (means, meant, meaning), robot (robots), true
+- `a2-words-communication` 保持联系 (11): reply (replies, replied, replying), chat (chats, chatted, chatting), information, contact (contacts, contacted, contacting), connect (connects, connected, connecting), social, network (networks), address (addresses), explain (explains, explained, explaining), mean (means, meant, meaning), true
 - `a2-words-machines` 机器 (12): machine (machines), invent (invents, invented, inventing), inventor (inventors), wheel (wheels), power, electric, television (televisions), useful, already, yet, tool (tools), motor (motors)
 
 **语法**
@@ -290,9 +290,9 @@
 
 **词汇**
 
-- `a2-words-festivals` 节日 (12): festival (festivals), celebrate (celebrates, celebrated, celebrating), tradition (traditions), traditional, lantern (lanterns), firework (fireworks), parade (parades), costume (costumes), candle (candles), decorate (decorates, decorated, decorating), wedding (weddings), anniversary (anniversaries)
-- `a2-words-wishes` 祝福和邀请 (11): congratulations, welcome (welcomes, welcomed, welcoming), invitation (invitations), special, wrap (wraps, wrapped, wrapping), surprise (surprises), dear, luck, mooncake (mooncakes), envelope (envelopes), midnight
-- `a2-words-feelings-2` 更多感受 (12): excited, exciting, surprised, pleased, nervous, proud (prouder, proudest), glad, upset, embarrassed, calm (calmer, calmest), cheerful, jealous
+- `a2-words-festivals` 节日 (11): festival (festivals), celebrate (celebrates, celebrated, celebrating), tradition (traditions), traditional, lantern (lanterns), firework (fireworks), parade (parades), costume (costumes), decorate (decorates, decorated, decorating), wedding (weddings), anniversary (anniversaries)
+- `a2-words-wishes` 祝福和邀请 (9): congratulations, invitation (invitations), special, wrap (wraps, wrapped, wrapping), surprise (surprises), luck, mooncake (mooncakes), envelope (envelopes), midnight
+- `a2-words-feelings-2` 更多感受 (11): exciting, surprised, pleased, nervous, proud (prouder, proudest), glad, upset, embarrassed, calm (calmer, calmest), cheerful, jealous
 - `a2-words-people-together` 人与人 (11): hug (hugs, hugged, hugging), kiss (kisses, kissed, kissing), wave (waves, waved, waving), shake (shakes, shook, shaken, shaking), agree (agrees, agreed, agreeing), argue (argues, argued, arguing), friendship (friendships), joke (jokes), introduce (introduces, introduced, introducing), everybody, host (hosts, hosted, hosting)
 
 **语法**
@@ -318,7 +318,7 @@
 
 - `a2-words-jobs-2` 更多职业 (12): engineer (engineers), scientist (scientists), artist (artists), singer (singers), actor (actors), pilot (pilots), waiter (waiters), chef (chefs), writer (writers), mechanic (mechanics), firefighter (firefighters), businessman (businessmen)
 - `a2-words-work-life` 工作生活 (12): company (companies), boss (bosses), earn (earns, earned, earning), salary (salaries), career (careers), interview (interviews), skill (skills), experience (experiences), colleague (colleagues), manager (managers), staff, part-time
-- `a2-words-ambitions` 抱负 (12): become (becomes, became, becoming), succeed (succeeds, succeeded, succeeding), success (successes), fail (fails, failed, failing), improve (improves, improved, improving), study (studies, studied, studying), university (universities), college (colleges), graduate (graduates, graduated, graduating), course (courses), ambition (ambitions), hard-working
+- `a2-words-ambitions` 抱负 (11): become (becomes, became, becoming), succeed (succeeds, succeeded, succeeding), success (successes), fail (fails, failed, failing), improve (improves, improved, improving), university (universities), college (colleges), graduate (graduates, graduated, graduating), course (courses), ambition (ambitions), hard-working
 
 **语法**
 
@@ -342,9 +342,9 @@
 
 **词汇**
 
-- `a2-words-positions-and-shapes` 在哪里、谁和什么形状 (10): top (tops), middle, inside, away, everywhere, nobody, box (boxes), shape (shapes), fire (fires), among
-- `a2-words-sounds-and-messages` 声音和信息 (9): noise (noises), sound (sounds), voice (voices), letter (letters), radio (radios), touch (touches, touched, touching), secret (secrets), guess (guesses, guessed, guessing), mistake (mistakes)
-- `a2-words-family-food-and-measures` 家人、食物和度量 (10): grandfather (grandfathers), grandmother (grandmothers), age (ages), cheese (cheeses), chocolate (chocolates), cinema (cinemas), kilometer (kilometers), meter (meters), quick (quicker, quickest), bright (brighter, brightest)
+- `a2-words-positions-and-shapes` 在哪里、谁和什么形状 (9): inside, away, everywhere, nobody, shape (shapes), among, round (rounder, roundest), bottom (bottoms), circle (circles)
+- `a2-words-sounds-and-messages` 声音和信息 (9): noise (noises), sound (sounds), voice (voices), radio (radios), touch (touches, touched, touching), secret (secrets), guess (guesses, guessed, guessing), mistake (mistakes), bell (bells)
+- `a2-words-family-food-and-measures` 家人、食物和度量 (9): grandfather (grandfathers), grandmother (grandmothers), cheese (cheeses), chocolate (chocolates), kilometer (kilometers), meter (meters), quick (quicker, quickest), bright (brighter, brightest), mile (miles)
 - `a2-words-everyday-ideas` 日常概念 (13): list (lists), simple (simpler, simplest), clear (clearer, clearest, clearly), seem (seems, seemed, seeming), anyone, somebody, news, fact (facts), result (results), brain (brains), since, instead, perfect (perfectly)
 
 ## 知识点与先修

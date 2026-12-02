@@ -22,13 +22,6 @@ const pets = vocabularyTopic({
   prerequisites: ["pre-a1-words-animals"],
   words: [
     word(
-      "pet pets",
-      "an animal that lives with you at home",
-      "宠物",
-      "A {pet} can be a dog, a cat, a bird or even a fish. | Dogs and cats are the most popular {pets} in our town.|kittens cages | My {pet} rabbit lives with us in the house.",
-      "kitten cage",
-    ),
-    word(
       "hamster hamsters",
       "a small furry animal like a big mouse, kept as a pet",
       "仓鼠",
@@ -78,13 +71,6 @@ const pets = vocabularyTopic({
       "eat wash",
     ),
     word(
-      "tail tails",
-      "the long part at the back of an animal's body",
-      "尾巴",
-      "The happy dog is wagging its {tail}. | Monkeys can hold branches with their long {tails}.|wings beaks | A mouse has a long, thin {tail} at the back of its body.",
-      "wing beak",
-    ),
-    word(
       "fur",
       "the soft hair on an animal's body",
       "毛皮",
@@ -122,7 +108,6 @@ const pets = vocabularyTopic({
       ),
     },
     notes: `
-      pet|animals of many kinds, from dogs to fish;the dogs and cats people like to keep;a rabbit living with a family in the house|a pet is any animal you keep at home; a kitten is only a young cat|pet 指在家里养的任何动物；kitten 只是小猫|kitten=kitten is a young cat, one kind of animal, not any animal you keep at home=kitten 是小猫，只是一种动物，不是在家养的任何动物;cage=cage is a box of metal bars an animal is kept in, not the animal itself=cage 是关动物的金属笼子，不是动物本身|pet|the short e, as in *wet*|短元音 e，和 *wet* 一样
       hamster|a small pet running on its wheel at night;a furry pet keeping food in its cheeks;two little pets digging tunnels like mice|a hamster is a furry pet like a big mouse; a parrot is a bird|hamster 是像大老鼠的毛茸茸宠物；parrot 是鸟|parrot=parrot is a bird with feathers and wings, not a small furry animal like a mouse=parrot 是长羽毛和翅膀的鸟，不是像老鼠的毛茸茸小动物;turtle=turtle has a hard shell and no fur, not a small furry animal like a mouse=turtle 有硬壳、没有毛，不是像老鼠的毛茸茸小动物|ham · ster|the ending -ster, not -sta|结尾是 -ster，不是 -sta
       parrot|a pet that can say words;bright green, red and blue feathers;a pet flying out of its cage|a parrot is a bird that can learn words; a hamster is furry and cannot fly|parrot 是会学说话的鸟；hamster 毛茸茸，不会飞|hamster=hamster is a small furry animal with no feathers or wings, not a bird=hamster 是没有羽毛和翅膀的毛茸茸小动物，不是鸟;turtle=turtle is a slow animal with a hard shell, not a bird with bright feathers=turtle 是背着硬壳慢慢爬的动物，不是羽毛鲜艳的鸟|par · rot|the double r in the middle|中间双写 r
       turtle|a slow animal hiding in its hard back;sea animals laying their eggs on the beach;a pet so slow it takes ten minutes to cross a garden|a turtle has a hard shell and moves slowly; a hamster is soft and quick|turtle 有硬壳、爬得慢；hamster 毛软、动作快|hamster=hamster is a quick, furry little animal with no shell=hamster 是动作敏捷、毛茸茸的小动物，没有硬壳;parrot=parrot is a bird that flies, not a slow animal with a shell=parrot 是会飞的鸟，不是背着壳慢慢爬的动物|tur · tle|the ending -tle, said like -tl|结尾是 -tle，读作 -tl
@@ -130,7 +115,6 @@ const pets = vocabularyTopic({
       kitten|a young animal purring as it plays with wool;the three babies of a cat;a young animal that grows into a big cat|a kitten is a young cat; a puppy is a young dog|kitten 是小猫；puppy 是小狗|puppy=puppy is a young dog, so it barks and grows into a dog, not a cat=puppy 是小狗，会汪汪叫，长大是狗，不是猫;parrot=parrot is a bird with feathers, not a baby cat=parrot 是长羽毛的鸟，不是小猫|kit · ten|the double t in the middle|中间双写 t
       cage|a bird singing behind metal bars;a box a hamster could squeeze out of between the bars;small boxes of iron bars for lions|a cage is the box of bars; a pet is the animal kept in it|cage 是金属笼子；pet 是关在里面的动物|pet=pet is the animal you keep, not the box of bars it is kept in=pet 是养的动物，不是关它的笼子;tail=tail is a part of an animal's body, not a box an animal lives in=tail 是动物身体的一部分，不是动物住的笼子|cage|the silent e at the end that makes a say its name|词尾不发音的 e 让 a 读字母本音
       feed|keepers giving zoo animals the right food;a bowl of fish given to a cat;meat and rice given to a dog twice a day|you feed an animal; the animal eats the food|人 feed（喂）动物，动物自己 eat（吃）|eat/ate=eat means to put food in your own mouth, not to give food to an animal=eat 是自己把食物吃进嘴里，不是给动物喂食;wash/washed=wash means to clean something with water, not to give it food=wash 是用水清洗，不是给食物|feed|the double e, and the past *fed*, not *feeded*|两个 e；过去式是 *fed*，不是 *feeded*
-      tail|a happy dog wagging something;the long parts monkeys hold branches with;the long, thin part at the back of a mouse|a tail is the long part at the back; a wing is for flying|tail 是身后长长的部分；wing 用来飞|wing=wing is the part a bird or an insect flies with, not the long part at the back of an animal=wing 是鸟或昆虫用来飞的部分，不是动物身后长长的部分;beak=beak is a bird's hard mouth at the front, not a part at the back of the body=beak 是鸟前面坚硬的嘴，不是身体后面的部分|tail|ai for the long a sound, not *tale*, the word for a story|ai 发长 a 音，别写成表示故事的 *tale*
       fur|soft white hair on a cat;thick winter hair that keeps a fox warm;a dog's hair wet and muddy from rain|fur is soft hair on animals; feathers cover birds|fur 是动物身上的软毛；feathers 是鸟的羽毛|feathers=feathers are what cover a bird, not the soft hair of animals like cats and dogs=feathers 是鸟身上的羽毛，不是猫狗这类动物的软毛;shell=shell is a hard cover like a turtle's, not soft hair=shell 是乌龟那样的硬壳，不是柔软的毛|fur|ur, not er or ir|拼作 ur，不是 er 或 ir
       wing|the parts a bird opened to fly away;the four bright parts of a butterfly;the part a hurt chicken could not fly with|wings are for flying; a tail is at the back of the body|wing 用来飞；tail 在身体后面|tail=tail is the part at the back of the body, not the part used for flying=tail 是身体后面的部分，不是用来飞的部分;beak=beak is a bird's hard mouth, not the part it flies with=beak 是鸟坚硬的嘴，不是用来飞的部分|wing|the letters -ing belong to the word itself here; it is not a verb ending|这里的 -ing 是单词本身，不是动词词尾
       beak|the part a bird picks up seeds with;the strong, curved parts parrots crack nuts with;a duck's flat yellow mouth|a beak is a bird's mouth; wings are for flying|beak 是鸟的嘴；wing 用来飞|tail=tail is at the back of the body and cannot pick up or crack food=tail 长在身体后面，不能啄起或咬开食物;wing=wing is used for flying, not for eating=wing 是用来飞的，不是用来吃东西的|beak|ea for the long e sound, as in *speak*|ea 发长 e 音，和 *speak* 一样
@@ -208,13 +192,6 @@ const wildlife = vocabularyTopic({
       "eagle parrot",
     ),
     word(
-      "bee bees",
-      "a flying insect that makes honey",
-      "蜜蜂",
-      "{Bees} make honey.|Ants Butterflies | The {bee} flew onto my arm and stung me! | The {bees} are flying from flower to flower to make honey.|ants butterflies",
-      "ant butterfly",
-    ),
-    word(
       "butterfly butterflies",
       "an insect with big colorful wings",
       "蝴蝶",
@@ -260,7 +237,6 @@ const wildlife = vocabularyTopic({
       shark|an animal that makes it dangerous to swim;an animal with many rows of sharp teeth;dangerous fish as long as a bus|a shark is a dangerous fish with sharp teeth; a dolphin is friendly|shark 是长着尖牙的危险的鱼；dolphin 很友好|whale=whale is a huge, gentle animal that breathes air, not a dangerous fish with rows of sharp teeth=whale 是呼吸空气、性情温和的巨大动物，不是长着一排排尖牙的危险的鱼;dolphin=dolphin is a friendly animal that breathes air, not a dangerous fish=dolphin 是呼吸空气、很友好的动物，不是危险的鱼|shark|ar, as in *car*, and k at the end|ar 和 *car* 里的一样，词尾是 k
       eagle|a bird flying above mountains in the bright sun, looking for rabbits;birds seeing a rabbit far away in the daytime;birds building huge nests on mountain rocks|an eagle is a big bird that hunts in the day; an owl hunts at night|eagle 是白天捕猎的大鸟；owl 夜里捕猎|owl=owl is a bird that hunts at night, not a big bird hunting in the sun over the mountains=owl 是夜里捕猎的鸟，不是白天在山上空捕猎的大鸟;parrot=parrot is a colorful bird that eats seeds and fruit and learns words, not a big hunter of rabbits=parrot 是吃种子和水果、会学说话的彩色鸟，不是捕兔子的大鸟|ea · gle|ea for the long e sound, and -gle at the end|ea 发长 e 音，结尾是 -gle
       owl|birds that hunt at night;birds with very big eyes to see in the dark;a bird in the trees saying "Hoo, hoo!"|an owl hunts at night and says "hoo"; an eagle hunts in the day|owl 夜里捕猎、叫声“呜呜”；eagle 白天捕猎|eagle=eagle is a big bird that hunts in the daytime, not at night, and it does not say "hoo"=eagle 是白天捕猎的大鸟，不在夜里捕猎，也不会“呜呜”叫;parrot=parrot is a colorful bird that learns words, not a night hunter that says "hoo"=parrot 是会学说话的彩色鸟，不是夜里捕猎、“呜呜”叫的鸟|owl|ow, as in *cow*, not ou|ow 和 *cow* 里的一样，不是 ou
-      bee|insects that make honey;an insect flying onto an arm and stinging;insects flying from flower to flower to make honey|a bee flies and makes honey; an ant walks on the ground|bee 会飞、会酿蜜；ant 在地上爬|ant=ant is a tiny insect that walks on the ground with no wings and makes no honey=ant 是在地上爬的小昆虫，没有翅膀，也不酿蜜;butterfly=butterfly has big colorful wings and does not make honey or sting=butterfly 有彩色的大翅膀，不酿蜜，也不蜇人|bee|the double e at the end|词尾双写 e
       butterfly|an insect with four colorful wings;colorful insects filling a garden in summer;what a caterpillar turns into|a butterfly has big colorful wings; a bee makes honey|butterfly 有彩色的大翅膀；bee 会酿蜜|bee=bee is a small yellow and black insect that makes honey, not one with big colorful wings=bee 是酿蜜的黄黑色小昆虫，没有彩色的大翅膀;spider=spider has eight legs and no wings at all=spider 有八条腿，根本没有翅膀|but · ter · fly|the double t, and y changing to -ies for more than one|双写 t，复数要把 y 变成 -ies
       spider|animals with eight legs;a big animal with eight hairy legs in the bath;animals catching flies in their webs|a spider has eight legs and makes webs; an ant has six legs|spider 八条腿、会结网；ant 六条腿|ant=ant is an insect with six legs that does not make webs=ant 是六条腿的昆虫，不会结网;bee=bee is an insect with six legs and wings, and it makes honey, not webs=bee 是六条腿、有翅膀的昆虫，酿的是蜜，不是网|spi · der|i that says its name, as in *ice*, and -er at the end|i 读字母本音，和 *ice* 一样，结尾是 -er
       ant|insects walking in long lines with heavy things;hundreds of tiny insects walking across a cake;tiny insects with six legs and no wings|an ant is a tiny insect with no wings; a bee can fly|ant 是没有翅膀的小昆虫；bee 会飞|bee=bee is an insect with wings that flies and makes honey, not one that walks in lines=bee 是有翅膀、会飞会酿蜜的昆虫，不是排队爬行的;spider=spider has eight legs and lives alone in its web, not in long lines=spider 有八条腿，独自住在网上，不会排成长队|ant|a short a, not *aunt*, the word for your mother's sister|短元音 a，别写成表示姑姨的 *aunt*

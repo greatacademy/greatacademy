@@ -34,20 +34,6 @@ const health = vocabularyTopic({
       "pain fever",
     ),
     word(
-      "healthy healthier healthiest",
-      "well and strong, not ill; good for your body",
-      "健康的",
-      "Eat {healthy} food like fruit and vegetables. | My dog is old, but he is very {healthy} and still runs every day. | Swimming keeps you {healthy}.",
-      "ill hurt",
-    ),
-    word(
-      "ill",
-      "not well; having something wrong with your body",
-      "生病的",
-      "Tom isn't at school today. He's {ill} with a cold. | I felt {ill} because I had a fever, so I went to bed. | She was {ill} for a week with a bad cough.",
-      "healthy hurt",
-    ),
-    word(
       "pain pains",
       "the feeling you have when part of your body hurts",
       "疼痛",
@@ -103,13 +89,6 @@ const health = vocabularyTopic({
       "I go to the {dentist} twice a year. | The {dentist} looked at my teeth. | My uncle is a {dentist}, so he always tells me to brush my teeth.",
       "medicine fever",
     ),
-    word(
-      "hurt hurts hurting",
-      "to give pain; to feel pain",
-      "疼；伤害",
-      "My leg {hurts}. I can't walk.|coughs shouts | Ouch! That {hurt}!|coughed shouted | I fell off my bike and {hurt} my arm.|coughed shouted",
-      "cough shout",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -128,8 +107,6 @@ const health = vocabularyTopic({
     },
     notes: `
       health|smoking;fruit and vegetables;a grandpa doing well for his age|health is how well your body is; pain is the feeling when it hurts|health 是身体好不好；pain 是身体疼的感觉|pain=pain is the feeling when part of your body hurts, not how well your body is=pain 是身体某处疼的感觉，不是身体好不好;fever=fever is a body temperature higher than normal, an illness, not how well your body is=fever 是体温高于正常，是一种病，不是身体好不好|good for your health · in good health|ea said like short e, and -th at the end|ea 读短元音 e，结尾是 -th
-      healthy|food like fruit and vegetables;an old dog that still runs every day;swimming|healthy means well and strong; ill means not well|healthy 是健康强壮；ill 是生病|ill=ill means not well, the opposite of well and strong=ill 是生病，和健康强壮正相反;hurt=hurt means having pain from a fall or a cut, not well and strong=hurt 是因摔倒或割伤而疼，不是健康强壮|healthy food · keep healthy|health + -y|health 加 -y
-      ill|Tom away from school with a cold;a fever and going to bed;a week with a bad cough|ill means sick with something like a cold; hurt means in pain from a fall or a cut|ill 是得了感冒之类的病；hurt 是因摔倒或割伤而疼|healthy=healthy means well and strong, the opposite of ill=healthy 是健康强壮，和 ill 意思相反;hurt=hurt means having pain from a fall or a cut, not being sick with a cold, a fever or a cough=hurt 是因摔倒或割伤而疼，不是得了感冒、发烧或咳嗽|feel ill · be ill with a cold|the double l|双写 l
       pain|something in a leg;pills and a back;crying out after a fall|pain is the feeling when something hurts; medicine is what you take to stop it|pain 是疼痛的感觉；medicine 是用来止痛治病的药|health=health is how well your body is, not a feeling that something hurts=health 是身体好不好，不是疼的感觉;medicine=medicine is something you take to get better, not the feeling that something hurts=medicine 是治病的药，不是疼的感觉|a pain in my leg · in pain|ai for the long a sound|ai 发长 a 音
       headache|loud music;too much screen time;a head feeling better after sleep|a headache is a pain in your head; a toothache is a pain in a tooth|headache 是头疼；toothache 是牙疼|toothache=toothache is a pain in a tooth, not in your head=toothache 是牙疼，不是头疼;stomach=stomach is the part of your body where food goes, not a pain in your head=stomach 是食物进入的胃，不是头疼|have a headache · give me a headache|head + ache, with ch said like k|head + ache，ch 读作 k
       toothache|going to the dentist;too many sweets and holes in teeth;a tooth the dentist fixed|a toothache is a pain in a tooth; a fever is a hot body|toothache 是牙疼；fever 是身体发烫|headache=headache is a pain in your head, not in a tooth the dentist looks at=headache 是头疼，不是牙医看的牙疼;fever=fever is a body temperature higher than normal, not a pain in a tooth=fever 是体温高于正常，不是牙疼|have a toothache|tooth + ache, with ch said like k|tooth + ache，ch 读作 k
@@ -138,7 +115,6 @@ const health = vocabularyTopic({
       fever|a very hot head;feeling hot and then cold;a high one that needs medicine|a fever is a hot body; a cough is a noise from your throat|fever 是发烧；cough 是咳嗽|cough=cough is a noise from your throat, not a hot head or a high temperature=cough 是喉咙发出的咳嗽声，不是头发烫或体温高;toothache=toothache is a pain in a tooth, not a hot body=toothache 是牙疼，不是身体发烫|have a fever · a high fever|-er at the end|结尾是 -er
       medicine|three times a day;a bad taste that works;bottles kept from small children|medicine is what you take to get better; a dentist is a doctor for teeth|medicine 是药；dentist 是牙医|dentist=dentist is a doctor for teeth, a person you cannot take or keep in a bottle=dentist 是牙医，是人，不能服用，也不能装进瓶子;pain=pain is the feeling when something hurts, not something you take or keep in a bottle=pain 是疼的感觉，不能服用，也不能装进瓶子|take medicine · medicine bottles|med · i · cine, with c said like s|med · i · cine，c 读作 s
       dentist|a visit twice a year;someone looking at teeth;an uncle who tells me to brush|a dentist is a doctor for your teeth; medicine is what you take|dentist 是牙医；medicine 是吃的药|medicine=medicine is something you take to get better, not a person who looks at teeth=medicine 是治病的药，不是看牙的人;fever=fever is a hot body, not a person=fever 是发烧，不是人|go to the dentist|dent + -ist|dent 加 -ist
-      hurt|a leg too painful to walk on;an ouch;a fall off a bike|hurt means to give or feel pain; cough means to push air out of your throat with a noise|hurt 是疼或弄疼；cough 是咳嗽|cough=cough means pushing air out of your throat with a noise, not giving or feeling pain=cough 是咳嗽，不是疼或弄疼;shout/shouts/shouted=shout means saying words very loudly, not giving or feeling pain=shout 是大声说话，不是疼或弄疼|my leg hurts · hurt my arm|the past is *hurt* too, never *hurted*|过去式也是 *hurt*，没有 *hurted*
     `,
   },
 });
@@ -279,13 +255,6 @@ const stayingWell = vocabularyTopic({
   prerequisites: ["a2-words-body-2"],
   words: [
     word(
-      "exercise exercises exercised exercising",
-      "to move your body to stay healthy; movement like this",
-      "锻炼",
-      "I get some {exercise} every morning: I run around the park before school. | Swimming is good {exercise} because it moves your whole body. | Dogs need {exercise} every day, so we take ours for a long walk.",
-      "diet habit",
-    ),
-    word(
       "diet diets",
       "the food you usually eat",
       "饮食",
@@ -299,14 +268,6 @@ const stayingWell = vocabularyTopic({
       "My aunt runs every day, so she is very {fit}. | I want to get {fit}, so I go swimming. | Footballers have to be {fit} to run for ninety minutes.",
       "weak careful",
       "strong",
-    ),
-    word(
-      "strong stronger strongest",
-      "having a lot of power in your body",
-      "强壮的",
-      "He's {strong}. He can lift a big box. | Milk makes your bones {strong}. | Ants are small but very {strong}.",
-      "weak careful",
-      "fit",
     ),
     word(
       "weak weaker weakest",
@@ -323,13 +284,6 @@ const stayingWell = vocabularyTopic({
       "accident diet",
     ),
     word(
-      "should",
-      "a word that gives advice: it is a good idea to",
-      "应该",
-      "You look tired. You {should} go to bed, but you don't have to. | It's only a good idea, not a rule: you {should} drink more water. | {Should} I call a doctor? What do you think is best?|Must Would",
-      "must would",
-    ),
-    word(
       "matter matters mattered mattering",
       "to be important; a problem",
       "要紧；问题",
@@ -344,18 +298,25 @@ const stayingWell = vocabularyTopic({
       "accident habit",
     ),
     word(
-      "careful",
-      "thinking about what you are doing so nothing bad happens",
-      "小心的",
-      "Be {careful}! The road is busy. | {Careful}! The floor is wet. | Please be {careful} with that glass.",
-      "weak fit",
-    ),
-    word(
       "accident accidents",
       "something bad that happens and hurts someone or breaks something",
       "事故；意外",
       "He had a bike {accident} and broke his arm. | Sorry, I didn't mean to break your cup. The {accident} happened so fast. | There was a car {accident} on our street, and two people were hurt.",
       "habit diet",
+    ),
+    word(
+      "flu",
+      "an illness like a very bad cold",
+      "流感",
+      "I have the {flu}, so I'm staying in bed. | Many people get the {flu} in winter.|accident habit | She's weak after the {flu}, but she's getting better.|advice diet",
+      "diet habit",
+    ),
+    word(
+      "breath breaths",
+      "the air that goes into and out of your body",
+      "呼吸；气息",
+      "Take a deep {breath} and swim under the water. | I ran so fast that I was out of {breath}.|diet advice | I can hold my {breath} for one minute.",
+      "habit advice",
     ),
   ],
   teaching: {
@@ -374,17 +335,15 @@ const stayingWell = vocabularyTopic({
       ),
     },
     notes: `
-      exercise|running around the park;swimming moving the whole body;a dog's long walk|exercise is moving your body to stay healthy; a diet is the food you eat|exercise 是活动身体以保持健康；diet 是吃的食物|diet=diet is the food you usually eat, not moving your body=diet 是平时吃的食物，不是活动身体;habit=habit is something you do often almost without thinking, good or bad, not moving your body to stay healthy=habit 是不假思索常做的事，有好有坏，不是为健康活动身体|get some exercise · good exercise|ex · er · cise, ending in -cise|ex · er · cise，结尾是 -cise
       diet|fruit and vegetables;a grandpa who can't eat sweets;rice|your diet is the food you usually eat; exercise is moving your body|diet 是平时吃的食物；exercise 是锻炼|exercise=exercise is moving your body to stay healthy, not food you eat=exercise 是活动身体，不是吃的食物;habit=habit is something you do often, not the food you usually eat=habit 是常做的事，不是平时吃的食物|a healthy diet · on a diet|i and e said separately: di · et|i 和 e 分开读：di · et
       fit|an aunt who runs every day;going swimming;running for ninety minutes|fit means healthy because you exercise; careful means thinking so nothing bad happens|fit 是因锻炼而健康；careful 是小心|weak=weak means not strong, the opposite of healthy from exercise=weak 是虚弱无力，和锻炼得健康强壮正相反;careful=careful means thinking about what you do so nothing bad happens, not healthy from exercise=careful 是小心谨慎，不是锻炼得健康|get fit · keep fit|the t doubles: fitter, fittest|t 要双写：fitter、fittest
-      strong|lifting a big box;milk and bones;small ants|strong means having a lot of power; weak means not strong|strong 是力气大；weak 是虚弱|weak=weak means without much power, the opposite of strong=weak 是没力气，和 strong 意思相反;careful=careful means thinking about what you do, not having a lot of power=careful 是小心，不是力气大|very strong · strong bones|str at the start, and -ong at the end|开头是 str，结尾是 -ong
       weak|a fever;a week in bed;a baby bird that can't fly|weak means not strong; fit means healthy from exercise|weak 是虚弱；fit 是因锻炼而健康|strong=strong means having a lot of power, the opposite of weak=strong 是力气大，和 weak 意思相反;fit=fit means healthy and strong from exercise, the opposite of weak=fit 是锻炼得健康强壮，和 weak 意思相反|feel weak · too weak to fly|ea for the long e; *week* with ee is seven days|ea 发长 e 音；拼作 ee 的 *week* 是一周
       habit|brushing teeth every night;eating late almost every day;biting nails|a habit is something you do again and again; an accident happens once by chance|habit 是一再做的事；accident 是偶然发生一次的事|accident=accident is something bad that happens once by chance, not something you do again and again=accident 是偶然发生一次的坏事，不是一再做的事;diet=diet is the food you usually eat, not something you do again and again like brushing or biting=diet 是平时吃的食物，不是刷牙、咬指甲这类一再做的事|a good habit · a bad habit|a short a and a short i: hab · it|短元音 a 和短元音 i：hab · it
-      should|being tired but not having to go to bed;a good idea, not a rule;asking what is best|should gives advice, a good idea; must says something has to be done|should 是给建议，是好主意；must 是必须做|must=must says something has to be done, like a rule, not just a good idea=must 表示必须做，像规定一样，不只是好主意;would=would talks about something imagined or asks politely, not what is a good idea to do=would 用于假想或客气地问，不表示做什么是好主意|you should · should I|a silent l: s-h-o-u-l-d|l 不发音：s-h-o-u-l-d
       matter|looking sad;a game that was lost;whether being late is important|matter means to be important, or a problem as in *What's the matter?*; worry means to keep thinking about problems|matter 是要紧，或 *What's the matter?* 里的问题；worry 是担心|advice=advice is words telling someone what to do, not a problem or something being important=advice 是告诉别人怎么做的话，不是问题，也不是要紧;habit=habit is something you do often, not a problem or something being important=habit 是常做的事，不是问题，也不是要紧;worry=worry means a person keeps thinking about problems, and *it* cannot worry on its own=worry 是人在担心，*it* 不能单独 worry;happen=happen means to take place, not to be important=happen 是发生，不是要紧|What's the matter? · It doesn't matter.|the double t: mat · ter|双写 t：mat · ter
       advice|what to study;a doctor saying I should rest;something to try|advice is words about what someone should do; a habit is something you do often|advice 是建议；habit 是习惯|accident=accident is something bad that happens by chance, not words about what someone should do=accident 是偶然发生的坏事，不是建议;habit=habit is something you do often, not words about what someone should do=habit 是常做的事，不是建议|some advice · give advice|no plural, and c said like s; the verb *advise* has an s|没有复数，c 读作 s；动词 *advise* 写作 s
-      careful|a busy road;a wet floor;a glass|careful means thinking so nothing bad happens; weak means not strong|careful 是小心；weak 是虚弱|weak=weak means not strong, not paying attention so nothing bad happens=weak 是虚弱，不是注意别出事;fit=fit means healthy from exercise, not paying attention so nothing bad happens=fit 是锻炼得健康，不是注意别出事|be careful · careful with that glass|care + -ful with one l|care 加 -ful，只有一个 l
       accident|a bike crash and a broken arm;a broken cup that happened so fast;a car crash where two people were hurt|an accident happens once by chance; a habit is something you do again and again|accident 是偶然发生一次的事；habit 是一再做的事|habit=habit is something you do again and again, not something bad that happens once by chance=habit 是一再做的事，不是偶然发生一次的坏事;diet=diet is the food you usually eat, not something bad that happens=diet 是平时吃的食物，不是发生的坏事|have an accident · a car accident|the double c: ac · ci · dent, said *ks*|双写 c：ac · ci · dent，读作 *ks*
+      flu|staying in bed;many people in winter;weak afterwards|the flu is an illness; a diet is the food you eat|flu 是流感；diet 是饮食|diet=diet is the food you usually eat, not an illness that puts you in bed=diet 是饮食，不是让人卧床的病;habit=habit is something you often do, not an illness=habit 是习惯，不是病;accident=accident is something bad that happens suddenly, not an illness people get in winter=accident 是意外，不是冬天得的病;advice=advice is what someone tells you to do, not an illness=advice 是建议，不是病|flu|u said like *too*|u 读作 *too* 里的音
+      breath|swimming under water;running fast;holding it for a minute|breath is the air going in and out of your body; a habit is something you often do|breath 是呼吸的气；habit 是习惯|habit=habit is something you often do, not air in your body=habit 是习惯，不是体内的气;advice=advice is what someone tells you to do, not air=advice 是建议，不是气;diet=diet is the food you eat, not air=diet 是饮食，不是气|breath|ea said like *bed*, and th at the end|ea 读作 *bed* 里的音，结尾是 th
     `,
   },
 });
@@ -479,13 +438,6 @@ const atTheDoctor = vocabularyTopic({
       "The food was {terrible}. I didn't eat it. | I had a {terrible} night. I couldn't sleep. | What {terrible} weather! It's raining again.",
       "serious cheerful",
     ),
-    word(
-      "worry worries worried worrying",
-      "to keep thinking about problems or bad things that may happen",
-      "担心",
-      "Don't {worry} about it. Everything will be fine. | My mom {worries} about me when I come home late.|checks hurts | I'm {worried} about my test.|checked hurt",
-      "check hurt",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -514,7 +466,6 @@ const atTheDoctor = vocabularyTopic({
       check|a doctor looking at ears;answers before finishing;a temperature|you check something to see if it is right; you worry when you keep thinking about problems|check 是查看对不对；worry 是担心|worry=worry means to keep thinking about problems, not to look at something to see if it is right=worry 是担心，不是查看对不对;happen/happened=to happen is for an event to take place, not to look at something to see if it is right=happen 是发生，不是检查|check your answers · check my temperature|ch at the start, and ck at the end|开头是 ch，结尾是 ck
       serious|running 50 km;only a cold;being fine in two days|serious means very bad, or not joking; careful means paying attention|serious 是严重的，或不是开玩笑；careful 是小心|careful=careful means paying attention so nothing bad happens, not how bad a problem is or not joking=careful 是小心，不是问题多严重，也不是不开玩笑;cheerful=cheerful means happy and smiling, not how bad a problem is or not joking=cheerful 是快乐开朗，不是问题多严重，也不是不开玩笑|nothing serious · Are you serious?|-ious at the end: se · ri · ous|结尾是 -ious：se · ri · ous
       terrible|food that nobody ate;a night with no sleep;rain again|terrible means very bad; serious means a problem is big|terrible 是很糟糕；serious 是问题严重|serious=serious says how big a problem is, not that food, a night or weather was unpleasant=serious 说的是问题多严重，不是饭菜、夜晚或天气很糟;cheerful=cheerful means happy and bright, the opposite of very bad=cheerful 是快乐明亮，和很糟糕正相反|terrible weather · a terrible night|the double r, and -ible at the end|双写 r，结尾是 -ible
-      worry|everything being fine;a mom and coming home late;a test|you worry when you keep thinking about problems; you check when you look to see if something is right|worry 是担心；check 是查看对不对|check=check means looking at something to see if it is right, not thinking about problems=check 是查看对不对，不是担心问题;hurt=hurt means giving or feeling pain, not thinking about problems=hurt 是疼或弄疼，不是担心问题|don't worry · worried about my test|or said like *ur*, and y becomes ie: worries, worried|or 读作 *ur*，y 变 ie：worries、worried
     `,
   },
 });

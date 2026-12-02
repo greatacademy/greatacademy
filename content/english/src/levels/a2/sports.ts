@@ -43,17 +43,10 @@ const sports = vocabularyTopic({
       "tennis volleyball",
     ),
     word(
-      "ping-pong",
-      "a game where players hit a small light ball over a net on a table",
-      "乒乓球",
-      "We play {ping-pong} on a green table. | A {ping-pong} ball is small, white and very light, and it bounces on a table. | China has many {ping-pong} champions, the best players at the table.",
-      "tennis badminton",
-    ),
-    word(
       "baseball",
       "an American game where players hit a ball with a bat and run around four bases",
       "棒球",
-      "In {baseball}, you hit the ball with a bat and run around four bases. | He wears the cap of his {baseball} team, which plays with bats and four bases. | {Baseball}, with its bats and four bases, is very popular in Japan and the US.|Tennis Ping-pong",
+      "In {baseball}, you hit the ball and then run around the field. | He wears the cap of his {baseball} team, which plays with bats and four bases. | {Baseball}, with its bats and four bases, is very popular in Japan and the US.|Tennis Ping-pong",
       "tennis ping-pong",
     ),
     word(
@@ -125,7 +118,6 @@ const sports = vocabularyTopic({
       tennis|two rackets and some yellow balls;Wimbledon in London on grass;a yellow ball hit over a net with a racket|in tennis you hit a ball with a racket; in badminton you hit a shuttlecock|tennis 用球拍打球；badminton 打的是羽毛球|badminton=badminton uses a light shuttlecock with feathers, not yellow balls, and is not played at Wimbledon=badminton 打的是带羽毛的轻球，不是黄色的球，也不在温布尔登比赛;ping-pong=ping-pong is played on a table with a small white ball, not on grass with yellow balls=ping-pong 在桌上打白色小球，不在草地上打黄色的球|ten · nis|the double n, and -is at the end|双写 n，结尾是 -is
       volleyball|two teams on a beach hitting a big ball with their hands;six players on a court;a big ball hit over a net with the hands|in volleyball, teams hit a big ball with their hands; in tennis, players use rackets|volleyball 是两队用手击大球；tennis 用球拍|tennis=tennis is played with rackets by two or four players, not by teams of six hitting a big ball with their hands=tennis 是两人或四人用球拍打，不是六人一队用手击大球;badminton=badminton is played with rackets and a shuttlecock, not by teams hitting a big ball with their hands=badminton 用球拍打羽毛球，不是两队用手击大球|vol · ley · ball|volley + ball, one word, with a double l twice|volley + ball 合成一个词，两处双写 l
       badminton|a light little thing over a net, popular in China;hitting a shuttlecock, not a ball;wind blowing a light shuttlecock away|in badminton you hit a shuttlecock; in tennis you hit a ball|badminton 打羽毛球；tennis 打网球|tennis/Tennis=tennis uses a ball, not a shuttlecock with feathers=tennis 打的是球，不是带羽毛的羽毛球;volleyball/Volleyball=volleyball uses a big ball hit with the hands, not a light shuttlecock=volleyball 用手击大球，不是打轻轻的羽毛球|bad · min · ton|bad + min + ton|bad + min + ton
-      ping-pong|a green table;a small white light ball that bounces on a table;the best players at the table in China|ping-pong is played on a table; tennis is played on a court|ping-pong 在球桌上打；tennis 在球场上打|tennis=tennis is played on a big court with yellow balls, not on a table=tennis 在大球场上打黄色的球，不在桌上打;badminton=badminton uses a shuttlecock with feathers, not a small white ball on a table=badminton 打带羽毛的球，不在桌上打白色小球|ping-pong|a hyphen between *ping* and *pong*|*ping* 和 *pong* 中间有连字符
       baseball|hitting with a bat and running around four bases;the cap of a team with bats and bases;bats and bases popular in Japan and the US|in baseball you hit with a bat and run around bases; in tennis you hit with a racket over a net|baseball 用球棒击球、绕垒跑；tennis 用球拍隔网击球|tennis/Tennis=tennis is played with rackets over a net, not with a bat and four bases=tennis 隔网用球拍打，没有球棒，也没有四个垒;ping-pong/Ping-pong=ping-pong is played on a table, with no bases to run around=ping-pong 在桌上打，没有要绕着跑的垒|base · ball|base + ball, one word|base + ball，合成一个词
       skate|a frozen lake and shoes with blades;going backwards on an ice rink;new ones with pink wheels|you skate on blades or wheels; you ski on long boards on snow|skate 是穿冰刀或轮子滑；ski 是踩长板在雪上滑|ski/skiing/skis=ski means moving over snow on two long boards, not on blades or wheels=ski 是踩两块长板在雪上滑，不是穿冰刀或轮子;race/racing/races=race means trying to be the fastest, not moving on blades or wheels=race 是比谁最快，不是穿冰刀或轮子滑|skate|drop the e before -ing: *skating*|加 -ing 时去掉 e：*skating*
       ski|two long boards down snowy mountains;falling on a snowy hill on new boards;needing a lot of snow|you ski on long boards on snow; you skate on blades or wheels|ski 是踩长板在雪上滑；skate 是穿冰刀或轮子滑|skate/skating/skated=skate means moving on blades or wheels, not on two long boards on snow=skate 是穿冰刀或轮子滑，不是踩两块长板在雪上滑;race/racing/raced=race means trying to be the fastest, not moving on long boards=race 是比谁最快，不是踩长板滑行|ski|*skiing* has a double i, and the past is *skied*|*skiing* 有两个 i，过去式是 *skied*
@@ -215,13 +207,6 @@ const competition = vocabularyTopic({
       "beat cheer",
     ),
     word(
-      "fan fans",
-      "a person who loves a team, a sport or a famous person",
-      "迷；粉丝",
-      "The {fans} in the stands sang and waved flags for their team.|winners champions | I'm a big {fan} of that singer. | Thousands of {fans} came to watch the match.|winners champions",
-      "winner champion",
-    ),
-    word(
       "cheer cheers cheered cheering",
       "to shout because you are happy or want someone to win",
       "欢呼；喝彩",
@@ -261,7 +246,6 @@ const competition = vocabularyTopic({
       against|playing the red team to beat them;China and Brazil in the final;leaning on a wet wall|against means on the other side, or pressing on something; with means together|against 是对抗，或靠着某物；with 是一起|with=with means together on the same side, not on the other side or pressing on something=with 是一起、同一边，不是对抗，也不是靠着;for=for shows who you play or do something for, not the other side or something you press on=for 表示为谁效力或为谁做事，不是对抗，也不是靠着|a · gainst|ai said like short e: a-gainst|ai 读短元音 e：a-gainst
       beat|the blue team 3 to 0;nobody at chess;losing to someone at home|you beat a person or a team; you win a game or a prize|beat 的对象是人或队伍；win 的对象是比赛或奖品|win/won=you win a game, a race or a prize, but you beat a person or a team=win 的对象是比赛或奖品，人或队伍要用 beat;cheer/cheered=cheer means shouting for someone, not winning against them=cheer 是为人欢呼，不是战胜他们|beat|ea, as in *eat*, and the past is also *beat*|ea 和 *eat* 一样，过去式也是 *beat*
       practice|playing the piano every day;football on Tuesday and Thursday;a serve done for hours|practice means doing something again and again to get better; beat means winning against someone|practice 是反复练习；beat 是战胜别人|beat=beat means winning against someone, not doing something again and again to get better=beat 是战胜别人，不是反复练习;cheer/cheered=cheer means shouting for someone, not doing something again and again=cheer 是为人欢呼，不是反复练习;final=final is the last game, not something done every Tuesday and Thursday=final 是最后一场比赛，不是每周二周四都有的;fan=fan is a person who loves a team, not a time to get better at football=fan 是喜爱队伍的人，不是练球的时间|prac · tice|-ice at the end; British English writes the verb *practise*|结尾是 -ice；英式英语动词写作 *practise*
-      fan|people in the stands singing and waving flags;someone who loves a singer;thousands watching a match|a fan loves a team or a famous person; a winner wins|fan 是喜爱某队或名人的人；winner 是获胜者|winner/winners=winner is the one who wins, not a person who watches and loves a team or a singer=winner 是获胜的人，不是观看、喜爱队伍或歌手的人;champion/champions=champion is the best player or team, not someone who watches and loves them=champion 是最好的选手或队伍，不是观看、喜爱他们的人|fan|a short a|短元音 a
       cheer|a crowd when she scored;shouting for our team;happy sounds from a stadium|cheer means shouting because you are happy or want someone to win; beat means winning against someone|cheer 是欢呼；beat 是战胜|beat/beating=beat means winning against someone, not happy shouting=beat 是战胜别人，不是开心地喊;practice/practiced/practicing=practice means doing something again and again, not shouting because you are happy=practice 是反复练习，不是开心地欢呼|cheer|the double e, and -er at the end|两个 e，结尾是 -er
       final|a team that plays on Sunday;the tenth of ten questions;two teams that reached it|the final is the last game; a fan is a person who loves a team|final 是最后一场比赛；fan 是喜爱队伍的人|fan/fans=fan is a person who loves a team, not the last game or the last one=fan 是喜爱队伍的人，不是最后一场比赛或最后一个;goal/goals=goal is a net or a point, not the last game that decides the winner=goal 是球门或进球，不是决定冠军的最后一场;first=first comes before all the others, not at the end=first 是排在最前面的，不是最后的|fi · nal|-al at the end|结尾是 -al
     `,
@@ -595,13 +579,6 @@ const adverbWords = vocabularyTopic({
       "easily well",
     ),
     word(
-      "hard harder hardest",
-      "with a lot of effort; not soft",
-      "努力地；硬的",
-      "She studied {hard} for many weeks and passed the test. | It's raining {hard}. Take an umbrella. | This bed is as {hard} as a rock, so I can't sleep.|soft easy",
-      "easily badly",
-    ),
-    word(
       "loud louder loudest",
       "making a lot of noise",
       "大声的；响亮的",
@@ -649,7 +626,6 @@ const adverbWords = vocabularyTopic({
       loudly|fans heard a kilometer away;talking everyone in a library can hear;a dog barking so nobody could sleep|loudly means making a lot of noise; quietly means making very little|loudly 是大声；quietly 是轻声|quietly=quietly means making very little noise, the opposite of loudly=quietly 是轻声，和 loudly 意思相反;slowly=slowly means not fast, not making a lot of noise=slowly 是慢，不是大声|loud · ly|loud + -ly|loud 加 -ly
       easily|a race won with others far behind;a light bag;getting angry at small things|easily means without difficulty; badly means not well|easily 是轻松；badly 是糟糕|badly=badly means not well, not without difficulty=badly 是做得不好，不是轻松;quietly=quietly means making very little noise, not without difficulty=quietly 是轻声，不是轻松|eas · i · ly|easy changes y to i: easi + -ly|easy 把 y 改成 i：easi + -ly
       badly|losing 5 to 0;a month in hospital after an accident;sleep lost to noise|badly means not well; well means in a good way|badly 是糟糕；well 是好|easily=easily means without difficulty, not in a bad way=easily 是轻松，不是糟糕;well=well means in a good way, the opposite of badly=well 是好，和 badly 意思相反|bad · ly|bad + -ly|bad 加 -ly
-      hard|studying for many weeks before a test;rain that needs an umbrella;a bed like a rock|hard means with a lot of effort, or not soft; easily means without difficulty|hard 是努力地，或硬的；easily 是轻松地|easily=easily means without difficulty, not with a lot of effort or strong rain=easily 是轻松，不是努力，也不是雨下得大;badly=badly means not well, not with a lot of effort or strong rain=badly 是糟糕，不是努力，也不是雨下得大;soft=soft means not hard, the opposite of a rock=soft 是软的，和石头一样硬正相反;easy=easy means not difficult, not hard like a rock=easy 是容易，不是像石头一样硬|hard|the same word as an adverb: *study hard*, not *hardly*|作副词时不变：*study hard*，不是 *hardly*
       loud|music to turn down;a noise that woke everyone;speaking so someone can hear|loud means making a lot of noise; quiet means with little sound|loud 是响亮；quiet 是安静|quiet/quieter=quiet means with little sound, the opposite of loud=quiet 是声音小，和 loud 意思相反;soft/softer=soft here means gentle and quiet, not making a lot of noise=soft 在这里是轻柔安静，不是响亮|loud|ou, as in *out*|ou 和 *out* 里的一样
       almost|only two minutes before eight;nearly falling but holding a rail;five more minutes to get there|almost means not completely; already means sooner than expected|almost 是差一点；already 是已经|already=already means something has happened, not that it is very close to happening=already 是已经发生了，不是差一点就发生;most=most means the biggest part, as in *most people*, and cannot come before a time or a verb like this=most 是大部分，如 *most people*，不能这样放在时间或动词前|al · most|one l: al- + most|只有一个 l：al- + most
       quite|an easy test;a cold day that needs a coat;English spoken well|quite means more than a little; quiet means with little sound|quite 是相当；quiet 是安静|quiet=quiet means with little sound, and it cannot come before words like *easy*, *cold* or *well*=quiet 是安静，不能放在 *easy*、*cold*、*well* 这类词前面;quietly=quietly means making very little noise, and it cannot come before words like *easy*, *cold* or *well*=quietly 是轻声地，不能放在 *easy*、*cold*、*well* 这类词前面|quite|q-u-i-t-e, with the e at the end, not *quiet*|q-u-i-t-e，e 在最后，不是 *quiet*

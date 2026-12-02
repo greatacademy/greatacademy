@@ -50,13 +50,6 @@ const cooking = vocabularyTopic({
       "boil fry",
     ),
     word(
-      "cut cuts cutting",
-      "to make something into pieces with a knife",
-      "切",
-      "{Cut} the apple in half. | I {cut} my finger with a knife.|mixed poured | Can you {cut} the bread, please?",
-      "mix pour",
-    ),
-    word(
       "mix mixes mixed mixing",
       "to put things together and stir them",
       "混合",
@@ -126,7 +119,6 @@ const cooking = vocabularyTopic({
       boil|water heated before the noodles go in;water at 100 degrees;soup so hot that it bubbles|you boil food in hot water; you fry it in hot oil|boil 是在开水里煮；fry 是在热油里煎炸|fry=fry means cooking in hot oil, not water or soup bubbling as it gets very hot=fry 是用热油煎炸，不是水或汤烧开冒泡;bake=bake means cooking in an oven, not making water or soup bubble=bake 是用烤箱烤，不是把水或汤烧开|boil|oi, as in *oil*|oi 和 *oil* 里的一样
       fry|onions cooked in a little oil;fish cooked in a hot pan;cooking in a lot of oil every day|you fry food in hot oil; you boil it in water|fry 是在热油里煎炸；boil 是在水里煮|boil=boil means cooking in bubbling water, not in hot oil in a pan=boil 是在沸水里煮，不是在锅里用热油煎;pour=pour means making a liquid flow out of a bottle or jug, not cooking food=pour 是把液体从瓶子或壶里倒出来，不是做饭|fry|y that changes to i in *fries* and *fried*, but stays in *frying*|y 在 *fries*、*fried* 里变成 i，在 *frying* 里不变
       bake|a birthday cake made in an oven;bread cooked for forty minutes;the smell of bread in the oven|you bake bread and cakes in an oven; you fry food in oil|bake 是在烤箱里烤面包和蛋糕；fry 是用油煎|boil=boil means cooking in bubbling water, and cakes and bread are not cooked in water=boil 是在沸水里煮，蛋糕和面包不是用水煮的;fry=fry means cooking in hot oil in a pan, not making cakes and bread in an oven=fry 是在锅里用热油煎，不是在烤箱里做蛋糕面包|bake|the silent e that drops in *baking*|词尾 e 不发音，*baking* 里要去掉
-      cut|an apple made into two halves;a finger hurt by a knife;bread made into pieces|you cut with a knife; you mix things by stirring them together|cut 是用刀切；mix 是把东西搅在一起|mix=mix means stirring things together, not making pieces with a knife=mix 是把东西搅拌在一起，不是用刀切成块;pour=pour means making a liquid flow out, and apples, fingers and bread are not liquids=pour 是倒液体，而苹果、手指和面包都不是液体|cut|the past is also *cut*, and *cutting* doubles the t|过去式也是 *cut*；*cutting* 要双写 t
       mix|flour and eggs put together and stirred;red and yellow together making orange;everything stirred well in a big bowl|you mix things into one; you boil water until it bubbles|mix 是把东西合在一起；boil 是把水烧开|boil=boil means heating water until it bubbles, not putting things together=boil 是把水烧到冒泡，不是把东西合在一起;fry=fry means cooking in hot oil, not stirring things together in a bowl=fry 是用热油煎，不是在碗里搅拌|mix|the x at the end, and -es for *mixes*|词尾是 x，第三人称单数加 -es：*mixes*
       add|salt put into the soup;2 and 3 put together to make 5;sugar put into tea|you add a thing to something else; you cut a thing into pieces|add 是加进去；cut 是切成块|cut=cut means making pieces with a knife, and it is never followed by *to* the soup or the tea=cut 是用刀切成块，后面不会接 *to* 汤或茶;bake=bake means cooking in an oven, not putting one thing into another=bake 是用烤箱烤，不是把一样东西加进另一样|add|the double d at the end|词尾双写 d
       pour|milk going into a glass;some water for someone;very heavy rain|you pour a liquid; you cut solid food|pour 倒的是液体；cut 切的是固体食物|cut=cut means making pieces with a knife, but milk, water and rain cannot be cut=cut 是用刀切，而牛奶、水和雨都切不了;fry=fry means cooking in hot oil, not making a liquid flow out=fry 是用热油煎，不是把液体倒出来|pour|our said like or, as in *four*|our 读作 or，和 *four* 一样
@@ -446,13 +438,6 @@ const quantities = vocabularyTopic({
       "little bit",
     ),
     word(
-      "little less least",
-      "not much; with a: some",
-      "很少；（a little）一点",
-      "Add a {little} oil to the pan. | There's very {little} milk left. Let's buy some. | I speak a {little} French.",
-      "few bit",
-    ),
-    word(
       "enough",
       "as much or as many as you need",
       "足够的",
@@ -465,13 +450,6 @@ const quantities = vocabularyTopic({
       "大量；充足",
       "Don't hurry. We have {plenty} of time. | There's {plenty} of food, so invite your friends. | Drink {plenty} of water when it's hot.",
       "enough few",
-    ),
-    word(
-      "pair pairs",
-      "two things of the same kind used together",
-      "一双；一对",
-      "I bought a new {pair} of shoes. | A {pair} of glasses costs a lot. | Work in {pairs}: two students in each group.|pieces kilos",
-      "piece kilo",
     ),
     word(
       "amount amounts",
@@ -510,10 +488,8 @@ const quantities = vocabularyTopic({
       liter|milk to buy;water to drink every day;what a bottle holds|a liter measures liquid; a kilo measures weight|liter 量液体；kilo 量重量|kilo=kilo is a weight for things like rice and apples, not an amount of milk or water=kilo 是大米、苹果这类东西的重量，不是牛奶或水的量;gram=gram is a very small weight, not an amount of liquid in a bottle=gram 是很小的重量，不是瓶子里液体的量|li · ter|-er at the end; British English writes *litre*|结尾是 -er；英式英语写作 *litre*
       bit|feeling a little tired;a small amount of salt;a little more time|a bit is a small amount; a piece is one part of a solid thing|bit 是一点点；piece 是固体东西的一块|few=few goes only with things you can count, and *a few tired* or *a few of salt* is not English=few 只修饰可数的东西，不能说 *a few tired* 或 *a few of salt*;piece=piece is one part of a solid thing, so you cannot be *a piece tired* or ask for *a piece more time*=piece 是固体东西的一块，不能说 *a piece tired*，也不能说 *a piece more time*|bit|a short i, as in *sit*|短元音 i，和 *sit* 一样
       few|a small number of apples in a bag;a small number of friends in town;a very small number of people at a party|few goes with things you can count; little goes with things you cannot count|few 修饰可数的东西；little 修饰不可数的东西|little=little goes with things you cannot count, like oil or milk, not with apples, friends or people=little 修饰油、牛奶这样不可数的东西，不修饰苹果、朋友或人;bit=bit needs *of* before a noun, as in *a bit of salt*, and does not go with *very* or plural nouns=bit 后面接名词要加 *of*，如 *a bit of salt*，也不和 *very* 或复数名词连用|few|ew, said like *you*|ew 读作 *you*
-      little|a small amount of oil;not much milk left;some French|little goes with things you cannot count; few goes with things you can count|little 修饰不可数的东西；few 修饰可数的东西|few=few goes with things you can count, like apples, not with oil, milk or a language=few 修饰苹果这样可数的东西，不修饰油、牛奶或语言;bit=bit needs *of* before a noun, as in *a bit of oil*, and is not used with *very*=bit 后面接名词要加 *of*，如 *a bit of oil*，也不和 *very* 连用|lit · tle|the double t, and -le at the end|双写 t，结尾是 -le
       enough|chairs for everyone;money to buy something;food for ten people|enough is as much as you need; plenty is more than enough|enough 是正好够用；plenty 是绰绰有余|plenty=plenty needs *of* before a noun, as in *plenty of chairs*, so it cannot come straight before *chairs*, *money* or *food*=plenty 后面接名词要加 *of*，如 *plenty of chairs*，不能直接放在 *chairs*、*money* 或 *food* 前面;amount=amount is a noun for how much there is, and it cannot stand before another noun like *chairs* or *food*=amount 是表示数量的名词，不能直接放在 *chairs*、*food* 这样的名词前面|e · nough|ough said like *uff*|ough 读作 *uff*
       plenty|lots of time, so no need to hurry;lots of food for friends;lots of water on a hot day|plenty means a lot, more than enough; few means not many|plenty 是很多、绰绰有余；few 是很少|enough=enough goes straight before a noun with no *of*, so *enough of time* is not English=enough 直接放在名词前，不加 *of*，所以不能说 *enough of time*;few=few means not many, and it does not tell people not to hurry or to invite friends=few 是不多，不能用来让人别着急或邀请朋友|plen · ty|-ty at the end, with y|结尾是 -ty，用 y
-      pair|new shoes;glasses;two students working together|a pair is two things used together; a piece is one part|pair 是成对的两样东西；piece 是一部分|piece=piece is one part of something, and shoes and glasses come in twos, not pieces=piece 是某物的一部分，而鞋和眼镜是成对的;kilo=kilo is a weight of a thousand grams, not two things used together=kilo 是一千克的重量，不是成对的两样东西|pair|air at the end, said like *air*|结尾是 air，读音和 *air* 一样
       amount|a little salt to use;a lot of money;how much rain fell this year|amount means how much there is; a pair is two things|amount 是多少；pair 是成对的两样东西|pair=pair means two things used together, not how much salt, money or rain there is=pair 是成对的两样东西，不是盐、钱或雨水的多少;kilo=kilo is one fixed weight, so *a small kilo* or *the kilo of rain* does not make sense=kilo 是一个固定的重量，*a small kilo* 或 *the kilo of rain* 都说不通|a · mount|a at the start, then *mount*|开头是 a，后面是 *mount*
       extra|more cheese than usual on a pizza;one more bed for a visitor;breakfast that costs five dollars more|extra means more than usual; enough means as much as you need|extra 是额外的、多出来的；enough 是正好够|enough=enough means as much as you need, not something added that costs more=enough 是正好够用，不是额外加的、要多付钱的东西;plenty=plenty means a lot and needs *of* before a noun, so *plenty cheese* or *one plenty bed* is not English=plenty 是很多，后面接名词要加 *of*，不能说 *plenty cheese* 或 *one plenty bed*|ex · tra|x at the start, said like *ks*|开头的 x 读作 *ks*
     `,

@@ -22,13 +22,6 @@ const landscape = vocabularyTopic({
   prerequisites: ["a1-words-nature"],
   words: [
     word(
-      "earth",
-      "the world we live on; the soil that plants grow in",
-      "地球；泥土",
-      "The {earth} goes around the sun. | Plant the seeds in the soft brown {earth} of the garden and water them. | The moon is smaller than the {earth}.",
-      "land sand",
-    ),
-    word(
       "land lands",
       "the part of the world that is not sea",
       "陆地；土地",
@@ -126,7 +119,6 @@ const landscape = vocabularyTopic({
       ),
     },
     notes: `
-      earth|going around the sun;seeds in a garden;the moon being smaller|the earth is our world, or the soil in a garden; land is the part that is not sea|earth 是地球或园子里的泥土；land 是不是海的陆地|land=land is the part of the world that is not sea, not the whole planet or soft soil for seeds=land 是不是海的陆地，不是整个地球，也不是种子种进去的软土;sand=sand is very small pieces of rock on a beach, not the planet or garden soil=sand 是海滩上的细沙，不是地球，也不是园子里的泥土|the earth · in the earth|ear said like *er*, and -th at the end|ear 读作 *er*，结尾是 -th
       land|an island seen from a boat;a piece with a garden;frogs out of water|land is the part of the world that is not sea; the sea is the salt water|land 是陆地；sea 是海|sea=sea is the salt water that covers much of the world, the opposite of land=sea 是覆盖大片地球的咸水，和陆地正相反;sand=sand is very small pieces of rock on a beach, not all the dry part of the world=sand 是海滩上的细沙，不是世界上所有的陆地|on land · a piece of land|-nd at the end|结尾是 -nd
       ground|an apple falling from a tree;sitting under trees in a park;a wet garden|the ground is the earth outside that you walk on; the floor is inside a room|ground 是户外的地面；floor 是屋里的地板|floor=floor is the flat part you walk on inside a room, not the earth outside under trees=floor 是屋里的地板，不是树下户外的地面;sky=sky is high above you, not the earth you walk on=sky 是头顶上的天空，不是脚下走的地面|on the ground · fall to the ground|ou said like *ow*, as in *round*|ou 和 *round* 里的一样
       stone|something heavy going down in a river;thick grey walls;something hard from the path in a shoe|a stone is a small hard piece of rock; a leaf is soft and grows on a tree|stone 是小块硬石头；leaf 是长在树上的软叶子|leaf=leaf is a soft, light, green part of a tree, not a hard heavy piece of rock=leaf 是树上又软又轻的绿叶，不是又硬又重的石块;seed=seed is the small thing a plant grows from, not a piece of rock to build walls with=seed 是植物从中长出来的种子，不是可以砌墙的石块|stone walls · a stone in my shoe|o that says its name before the silent e|不发音的 e 前面，o 读字母本音
@@ -278,46 +270,11 @@ const space = vocabularyTopic({
   prerequisites: ["a2-words-weather-2"],
   words: [
     word(
-      "space",
-      "the area outside the earth, where the stars and planets are; room to put things",
-      "太空；空间",
-      "The rocket flew up through the air and out into {space}. | There's no {space} in my suitcase for these shoes. | From {space}, the earth looks blue.",
-      "air world",
-    ),
-    word(
-      "star stars",
-      "a very far sun that you see as a small light in the sky at night",
-      "星星",
-      "Look at all the little {stars} shining in the sky tonight!|planets moons | The sun is a {star}. | At night, thousands of {stars} shine like small lights.|planets moons",
-      "planet moon",
-    ),
-    word(
-      "moon moons",
-      "the round thing that goes around the earth and shines at night",
-      "月亮；卫星",
-      "The {moon} is full tonight. It's very bright. | People first walked on the {moon} in 1969. | Jupiter has many {moons}.|stars planets",
-      "star planet",
-    ),
-    word(
       "planet planets",
       "a large round thing in space that goes around a star",
       "行星",
       "The earth is a {planet}. | Mars is called the red {planet}. | There are eight {planets} around our sun.|stars moons",
       "star moon",
-    ),
-    word(
-      "world worlds",
-      "the earth and all the people and places on it",
-      "世界",
-      "Mount Everest is the highest mountain in the {world}. | She wants to travel around the {world} and visit every country. | There are about two hundred countries in the {world}.",
-      "space sky",
-    ),
-    word(
-      "light lights",
-      "what makes it possible to see; a lamp",
-      "光；灯",
-      "Plants need {light} from the sun and water to grow. | Turn off the {light} when you leave the room, so it's dark. | The {light} from the city lamps is beautiful at night.",
-      "dark air",
     ),
     word(
       "dark darker darkest",
@@ -348,18 +305,32 @@ const space = vocabularyTopic({
       "midnight evening",
     ),
     word(
-      "air",
-      "what you breathe; the space above the ground",
-      "空气",
-      "Open the window and let in some fresh {air}. | There is no {air} to breathe on the moon. | The bird flew up into the {air}.",
-      "space light",
-    ),
-    word(
       "million millions",
       "1,000,000",
       "百万",
       "About ten {million} people live in this huge city: it's one of the biggest in the world. | The sun is about 150 {million} kilometers from the earth. | {Millions} of people all over the world watched the match on TV.|Thousands Hundreds",
       "thousand hundred",
+    ),
+    word(
+      "flag flags",
+      "a piece of cloth with colors that stands for a country",
+      "旗；旗帜",
+      "The astronauts put a {flag} on the moon.|million sunrise | The {flag} of China is red, with five yellow stars. | Every Monday our school puts up the {flag}.",
+      "rocket planet",
+    ),
+    word(
+      "silent",
+      "making no sound",
+      "安静的；无声的",
+      "Space is {silent}. There is no air to carry sound.|dark million | The class was {silent} when the teacher came in.|deep million | Please be {silent} in the library.",
+      "deep dark",
+    ),
+    word(
+      "deep deeper deepest",
+      "going a long way down or in",
+      "深的",
+      "The rocket flew {deep} into space.|silent million | Is the river {deep}? — Yes, it's ten meters to the bottom. | The sea is very {deep}, so the fish down there never see the sun.|silent million",
+      "silent dark",
     ),
   ],
   teaching: {
@@ -378,18 +349,15 @@ const space = vocabularyTopic({
       ),
     },
     notes: `
-      space|a rocket out past the air;a full suitcase;the earth looking blue|space is outside the earth, or room to put things; air is what you breathe|space 是太空或空间；air 是呼吸的空气|air=air is what you breathe close to the earth, not the area far outside it or room in a suitcase=air 是地球表面附近我们呼吸的空气，不是地球外的太空，也不是箱子里的空间;world=world is the earth and the people on it, not the area outside the earth or room in a suitcase=world 是地球和上面的人，不是地球外的太空，也不是箱子里的空间|into space · no space for|-ace at the end, said like *ace*|结尾是 -ace，读作 *ace*
-      star|many shining in tonight's sky;the sun;thousands of small lights at night|a star is a far sun that shines with its own light; a planet goes around a star|star 是自己发光的恒星；planet 绕恒星转|planet=planet goes around a star and has no light of its own, and there are only eight around our sun=planet 绕恒星转，自己不发光，绕太阳转的只有八颗;moon=moon goes around a planet, and our sky has only one of it=moon 绕行星转，我们的天上只有一个|the stars in the sky|-ar at the end|结尾是 -ar
-      moon|a full bright one tonight;walking there in 1969;many around Jupiter|the moon goes around the earth; a star is a far sun|moon 绕地球转；star 是遥远的太阳|star=star is a far sun with its own light, not the round thing close to us that people walked on=star 是自己发光的遥远太阳，不是离我们很近、人类走上去过的圆球;planet=planet goes around the sun, not around the earth or around Jupiter=planet 绕太阳转，不绕地球或木星转|a full moon · on the moon|the double o: m-o-o-n|两个 o：m-o-o-n
       planet|the earth;Mars, the red one;eight around our sun|a planet goes around a star; a moon goes around a planet|planet 绕恒星转；moon 绕行星转|star=star is a far sun with its own light, not the earth or Mars=star 是自己发光的遥远太阳，不是地球或火星;moon=moon goes around a planet, not around the sun like the earth and Mars=moon 绕行星转，不像地球和火星那样绕太阳转|the red planet|plan + et, with a short a|plan + et，短元音 a
-      world|the highest mountain;visiting every country;two hundred countries|the world is the earth and its people and places; space is outside it|world 是地球和上面的人与地方；space 是外面的太空|space=space is the area outside the earth, with no mountains or countries in it=space 是地球外面的太空，那里没有山，也没有国家;sky=sky is the space above you, with no mountains or countries in it=sky 是头顶的天空，那里没有山，也没有国家|in the world · around the world|or said like *er*: w-o-r-l-d|or 读作 *er*：w-o-r-l-d
-      light|the sun helping plants;a room going dark;city lamps at night|light is what makes it possible to see, or a lamp; dark is no light|light 是光或灯；dark 是黑暗|dark=dark means little or no light, the opposite of light=dark 是没有光，和 light 意思相反;air=air is what you breathe, and you cannot see it or turn it off=air 是呼吸的空气，看不见，也不能关掉|turn off the light|a silent gh: l-i-g-h-t|gh 不发音：l-i-g-h-t
       dark|lights on at five in winter;sleeping with a lamp on;hair that is almost black|dark means with little or no light; light is the opposite|dark 是暗；light 意思相反|light=light means with a lot of light or pale in color, the opposite of dark=light 是明亮或浅色，和 dark 意思相反;bright=bright means full of light or strong in color, the opposite of dark=bright 是明亮或鲜艳，和 dark 意思相反|get dark · dark hair|ar, and -k at the end|ar 组合，结尾是 -k
       rocket|taking off with a loud noise;being sent to the moon;something made of paper in class|a rocket is a machine that flies into space; a planet is a large round thing in space|rocket 是飞向太空的机器；planet 是太空中的大球体|planet=planet is a huge round thing in space, which no one can send, make or see take off=planet 是太空中巨大的球体，没人能发射、制作，也不会起飞;star=star is a far sun, which no one can send, make or see take off=star 是遥远的太阳，没人能发射、制作，也不会起飞|send a rocket|ck before -et: rock · et|-et 前面是 ck：rock · et
       spaceship|people from another planet landing;a crew living inside;flying to another star|a spaceship carries people through space; a planet is a place in space|spaceship 载人穿越太空；planet 是太空中的星球|planet=planet is a huge round thing in space, not something people ride in or that lands=planet 是太空中巨大的球体，不是人乘坐的、会降落的东西;star=star is a far sun, not something people ride in=star 是遥远的太阳，不是人乘坐的东西|in a spaceship|space + ship, one word|space + ship，合成一个词
       sunrise|getting up early to watch;the sun coming up for farmers;six in the morning over the sea|sunrise is when the sun comes up; evening is the end of the day|sunrise 是日出；evening 是傍晚|midnight=midnight is twelve o'clock at night, when the sun is not up=midnight 是夜里十二点，那时没有太阳;evening=evening is the end of the day, not the early morning when the sun comes up=evening 是一天的末尾，不是太阳升起的清晨|watch the sunrise · at sunrise|sun + rise, one word|sun + rise，合成一个词
-      air|a window and fresh breath;the moon having none to breathe;a bird flying up|air is what you breathe; space is outside the earth|air 是呼吸的空气；space 是地球外的太空|space=space is the area outside the earth, where there is nothing to breathe=space 是地球外面的太空，那里没有可呼吸的东西;light=light is what makes it possible to see, not what you breathe or fly in=light 让人看得见，不是呼吸的东西，也不是飞翔的地方|fresh air · into the air|air, said like *where*|air 读音和 *where* 押韵
       million|a huge city;the distance to the sun;people all over the world on TV|a million is 1,000,000; a thousand is 1,000|million 是一百万；thousand 是一千|thousand/thousands=thousand is only 1,000, too small for a huge city, the distance to the sun or the whole world=thousand 只是一千，对大城市、到太阳的距离或全世界来说太小;hundred/hundreds=hundred is only 100, much too small for a huge city, the sun or the whole world=hundred 只是一百，对大城市、太阳或全世界来说小得多|ten million · millions of people|the double l: mil · lion|双写 l：mil · lion
+      flag|on the moon;red with five yellow stars;put up every Monday|a flag is cloth that stands for a country; a rocket flies into space|flag 是代表国家的旗；rocket 是飞向太空的火箭|million=million is a number, not something you put on the moon=million 是数字，不能插在月亮上;sunrise=sunrise is when the sun comes up, not cloth=sunrise 是日出，不是布;planet=planet is a big round world, not red cloth with stars=planet 是行星，不是有星星的红布;rocket=rocket flies into space, and a school does not put one up every Monday=rocket 是火箭，学校不会每周一升火箭|flag|a short a, and g at the end|短元音 a，结尾是 g
+      silent|no air to carry sound;a class when the teacher comes in;the library|silent means making no sound; dark means with no light|silent 是没有声音；dark 是没有光|dark=dark means with no light, but here the clue is sound=dark 是没有光，可这里说的是声音;deep=deep means going a long way down, not quiet=deep 是深，不是安静;million=million is a number, not a word for no sound=million 是数字，不是安静|si · lent|i said like *eye*, and -ent at the end|i 读作 *eye* 里的音，结尾是 -ent
+      deep|a rocket going far into space;ten meters to the bottom of a river;fish that never see the sun|deep means going a long way down; silent means no sound|deep 是深；silent 是没有声音|silent=silent means making no sound, not a long way down=silent 是安静，不是深;million=million is a number, not a word for a long way=million 是数字，不是深;dark=dark means with no light, but the answer says how far down it goes=dark 是没有光，可回答说的是有多深|deep|ee said like *see*, and p at the end|ee 读作 *see* 里的音，结尾是 p
     `,
   },
 });

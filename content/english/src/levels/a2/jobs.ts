@@ -317,13 +317,6 @@ const ambitions = vocabularyTopic({
       "succeed graduate",
     ),
     word(
-      "study studies studied studying",
-      "to learn about a subject; to read and learn for a test",
-      "学习；研究",
-      "She is a student who {studies} biology at university.|graduates teaches | I {studied} for three hours for the test.|graduated taught | Where did you {study} English before you could speak it so well?",
-      "graduate teach",
-    ),
-    word(
       "university universities",
       "a place where people study after high school for a degree",
       "大学",
@@ -387,7 +380,6 @@ const ambitions = vocabularyTopic({
       success|a party where everybody had fun;hard work;millions buying a book|success is getting what you tried to get; an ambition is what you want to get|success 是得到想要的结果；ambition 是想实现的目标|ambition=ambition is something you want to do in the future, not something that already went well=ambition 是将来想做的事，不是已经办成的事;course=course is a set of lessons, not something that went well=course 是一套课程，不是办成功的事|a big success · the key to success|the double c and the double s: suc · cess|双写 c，也双写 s：suc · cess
       fail|taking a test again;getting things wrong;a hurt leg in a race|fail means not passing or not doing what you tried; succeed is the opposite|fail 是失败或不及格；succeed 意思相反|succeed/succeeded=succeed means doing what you tried to do, the opposite of not passing or not finishing=succeed 是做成想做的事，和没通过、没完成正相反;improve/improved=improve means getting better, not failing a test or a race=improve 是变好，不是考试或比赛失败|fail a test · fail to finish|ai for the long a sound|ai 发长 a 音
       improve|reading more;a lot of progress this year;the sun coming out|improve means to get better; succeed means to do what you tried|improve 是变好；succeed 是成功|succeed/succeeded/succeeding=succeed means doing what you tried to do once, not getting better little by little=succeed 是做成一件事，不是一点点变好;graduate/graduated/graduating=graduate means finishing your studies at a school, not getting better=graduate 是完成学业毕业，不是变好|improve your English|drop the e before -ing: improving|加 -ing 前去掉 e：improving
-      study|a biology student;three hours before a test;learning to speak English well|you study to learn; a teacher teaches|study 是学习；teach 是教|graduate/graduates/graduated=graduate means finishing your studies, not reading and learning about a subject=graduate 是完成学业，不是学习某门学科;teach/teaches/taught=teach means helping others learn, not learning something yourself=teach 是教别人，不是自己学|study for a test · study English|y becomes ie: studies, studied|y 变 ie：studies、studied
       university|going to Beijing;law;thousands of students in a city|a university is a place to study after high school; a course is one set of lessons|university 是高中后学习的地方；course 是一套课程|course=course is one set of lessons about one subject, not a big place you go to after high school=course 是关于一门学科的一套课，不是高中后去的大学;ambition=ambition is something you want to do in life, not a place where you study=ambition 是人生想做的事，不是学习的地方|go to university · at university|u that says its name: u · ni · ver · si · ty|u 读字母本音：u · ni · ver · si · ty
       college|studying art after high school;a first year;buildings for training nurses|a college is a school after high school; a course is a set of lessons|college 是高中后的学院；course 是一套课程|course=course is one set of lessons, not a school with buildings that you go to after high school=course 是一套课，不是高中后去的、有楼房的学校;ambition=ambition is something you want to do in life, not a school=ambition 是人生想做的事，不是学校|go to college · at college|the double l, and -ege at the end|双写 l，结尾是 -ege
       graduate|finishing university last year;finishing high school;hats in the air|you graduate when you finish your studies; you succeed when you do what you tried|graduate 是毕业；succeed 是成功|succeed/succeeded=succeed means doing what you tried to do, not finishing your studies at a school=succeed 是做成想做的事，不是从学校毕业;improve/improved=improve means getting better, not finishing your studies=improve 是变好，不是完成学业;ambition/ambitions=ambition is something you want to do, not people who finished their studies=ambition 是想做的事，不是完成学业的人;success/successes=success is something that went well, not people who finished their studies=success 是办成的事，不是完成学业的人|graduate from university|-ate at the end, and d before u|结尾是 -ate，u 前面是 d

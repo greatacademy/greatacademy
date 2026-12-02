@@ -152,13 +152,6 @@ const shops = vocabularyTopic({
   prerequisites: ["a2-words-money"],
   words: [
     word(
-      "supermarket supermarkets",
-      "a big shop that sells food and things for the home",
-      "超市",
-      "We buy milk, bread and fruit at the {supermarket}, the big food shop near our flat. | The {supermarket} near our flat sells food and things for the home, and it is open until ten. | Mom pushed the cart full of food around the {supermarket}.",
-      "bookstore mall",
-    ),
-    word(
       "mall malls",
       "a big building with many shops inside",
       "商场；购物中心",
@@ -259,7 +252,6 @@ const shops = vocabularyTopic({
       ),
     },
     notes: `
-      supermarket|the big food shop near our flat;a shop open until ten that sells food and things for the home;a cart full of food|a supermarket is a big shop for food; a mall is a building with many shops|supermarket 是卖食物的大商店；mall 是有许多商店的大楼|bookstore=bookstore is a shop that sells books, not food=bookstore 是卖书的店，不卖食物;mall=mall is a big building with many shops inside, not one shop that sells food=mall 是里面有许多商店的大楼，不是一家卖食物的店|su · per · mar · ket|super + market, one word|super + market，合成一个词
       mall|a cinema on the top floor;going shopping in many shops;more than two hundred shops|a mall is a building with many shops; a supermarket is one big food shop|mall 是有许多商店的大楼；supermarket 是一家卖食物的大店|supermarket=supermarket is one big shop that sells food, not a building with many shops and a cinema inside=supermarket 是一家卖食物的大店，不是里面有许多商店和电影院的大楼;market=market is sellers at tables, often outside, not a building with floors and many shops=market 是常在露天摆摊的卖家，不是有楼层和许多商店的大楼|mall|a said like *or*, and the double l|a 读作 *or*，双写 l
       bookstore|buying a dictionary;new books and a corner to read before buying;selling new novels to customers|a bookstore sells books; a library lends them for free|bookstore 卖书；library 免费借书|library=library lends books for free, and you do not buy or sell them there=library 免费借书，不在那里买卖书;supermarket=supermarket sells food and things for the home, not dictionaries and novels=supermarket 卖食物和家居用品，不卖词典和小说|book · store|book + store, one word; British English says *bookshop*|book + store，合成一个词；英式英语说 *bookshop*
       customer|a shop full of people buying presents;someone paying for her bread;people returning what they bought|a customer buys things in a shop; a cashier takes the money|customer 是在店里买东西的人；cashier 是收钱的人|cashier/cashiers=cashier works in the shop and takes the money, not a person who buys things=cashier 在店里工作、收钱，不是买东西的人;guest/guests=guest is a person you invite to your home or a party, not a person who buys things in a shop=guest 是你请到家里或派对的人，不是在店里买东西的人|cus · tom · er|cust- with a u, and -er at the end|cust- 里是 u，结尾是 -er
@@ -353,13 +345,6 @@ const thingsWeBuy = vocabularyTopic({
       "sweater belt",
     ),
     word(
-      "sweater sweaters",
-      "a warm piece of clothing with long arms, often made of wool",
-      "毛衣",
-      "Put on a {sweater} with long arms. It's cold. | Grandma knitted me a red {sweater} with long arms. | This wool {sweater} keeps my arms and body warm in winter.",
-      "scarf jeans",
-    ),
-    word(
       "pocket pockets",
       "a small bag sewn into clothes for keeping things in",
       "口袋；衣兜",
@@ -392,7 +377,6 @@ const thingsWeBuy = vocabularyTopic({
       sunglasses|dark glasses that keep out the sun;eyes no one could see;dark lenses broken on a sunny beach|sunglasses are dark and keep the sun out; glasses help you see better|sunglasses 是深色的，挡住阳光；glasses 帮你看得更清楚|glasses=glasses are clear and help you see better, and they do not keep out the sun or hide your eyes=glasses 是透明的，帮你看清楚，不挡阳光，也不遮住眼睛;gloves=gloves are worn on your hands, not over your eyes=gloves 戴在手上，不戴在眼睛上|sun · glass · es|sun + glasses, one word, always plural|sun + glasses 合成一个词，总用复数
       uniform|the same clothes for all students every day;blue clothes that show someone is police;a white shirt and black trousers for school|a uniform is the same clothes for a school or a job; a costume is for a play or a party|uniform 是学校或工作的统一服装；costume 是演出或派对的装扮服|costume=costume is clothes for a play or a party that make you look like someone else, not clothes worn every day for school or work=costume 是演出或派对时装扮成别人的服装，不是上学或工作天天穿的;sweater=sweater is one warm piece of clothing, not the special clothes everyone at a school or job wears=sweater 是一件保暖的衣服，不是学校或工作里人人都穿的统一服装|u · ni · form|uni- with u that says its name|uni- 里的 u 读字母本音
       jeans|blue things on the legs with a T-shirt;something too long for the legs;blue things with a hole in the knee|jeans are blue cotton trousers; a sweater is warm with long arms|jeans 是蓝色棉布裤；sweater 是有长袖的保暖衣|sweater=sweater is warm clothing with long arms for your body, not trousers for your legs=sweater 是有长袖、穿在身上的保暖衣，不是穿在腿上的裤子;belt=belt goes around your middle, and it has no legs or knees=belt 系在腰间，没有裤腿，也没有膝盖|jeans|always plural: *my jeans are*|总用复数：*my jeans are*
-      sweater|something with long arms to put on in the cold;a red thing with long arms Grandma knitted;wool that keeps arms and body warm|a sweater is warm with long arms; a scarf goes around your neck|sweater 是有长袖的保暖衣；scarf 围在脖子上|scarf=scarf goes around your neck and has no arms=scarf 围在脖子上，没有袖子;jeans=jeans are trousers you wear on your legs, not something with long arms for your body=jeans 是穿在腿上的裤子，不是有长袖、穿在身上的衣服|sweat · er|ea said like short e, as in *sweat*|ea 读短元音 e，和 *sweat* 一样
       pocket|keys in a part of jeans;four of them on a jacket;a hole in a part of a coat|a pocket is part of your clothes; a wallet is a small case you carry|pocket 是衣服的一部分；wallet 是随身带的小钱夹|wallet/wallets=wallet is a small case for money and cards, not part of your clothes=wallet 是装钱和卡的小夹子，不是衣服的一部分;bag/bags=bag is something you carry, not part of your clothes=bag 是拎着的包，不是衣服的一部分|pock · et|ck in the middle, and -et at the end|中间是 ck，结尾是 -et
     `,
   },
@@ -475,25 +459,11 @@ const materials = vocabularyTopic({
       "metal plastic",
     ),
     word(
-      "heavy heavier heaviest",
-      "weighing a lot; hard to lift",
-      "重的",
-      "This box is too {heavy} for me to carry. | Metal is {heavier} than plastic.|lighter thicker | The elephant is the {heaviest} animal on land.|lightest thickest",
-      "light thick",
-    ),
-    word(
       "thick thicker thickest",
       "big from one side to the other; not thin",
       "厚的",
       "This book is very {thick} from cover to cover: it has 800 pages. | In winter I wear a {thick} wool sweater, not a thin one, but it weighs very little. | The walls of the castle are two meters {thick}.",
       "thin heavy",
-    ),
-    word(
-      "thin thinner thinnest",
-      "not thick; not fat",
-      "薄的；瘦的",
-      "This paper is so {thin} that you can see through it. | He's very {thin} because he doesn't eat much. | Cut the bread into {thin} slices, each only half a centimeter from side to side.",
-      "thick fat",
     ),
   ],
   teaching: {
@@ -521,9 +491,7 @@ const materials = vocabularyTopic({
       silver|the medal for coming second;Grandma's old shiny white-gray necklace;shiny white-gray forks and spoons|silver is a white-gray metal; gold is yellow|silver 是银白色的金属；gold 是黄色的|gold=gold is yellow and its medal is for first place, not white-gray or for second=gold 是黄色的，金牌是第一名的，不是银白色，也不是第二名的;plastic=plastic is cheap and made in factories, not a shiny metal or a medal for second place=plastic 便宜，由工厂制造，不是闪亮的金属，也不是第二名的奖牌|sil · ver|-er at the end|结尾是 -er
       wooden|a big table Dad made from an old tree;a house built from forest trees;blocks cut from trees|wooden means made of wood; metal is iron, gold or silver|wooden 是木制的；metal 是铁、金、银之类|metal=metal is iron, gold or silver, not made from trees=metal 是铁、金、银之类，不是用树做的;plastic=plastic is made in factories, not from trees=plastic 是工厂制造的，不是用树做的|wood · en|wood + -en|wood 加 -en
       material|what a coat is made of;plastic being cheap;paper, glue and other things for a project|material is what something is made of; metal and plastic are kinds of material|material 是东西的材料；metal 和 plastic 是材料的种类|metal/metals=metal is one kind of material, like iron, not every kind, and paper, glue or wool are not metals=metal 只是一种材料，如铁，不是所有材料，纸、胶水和羊毛都不是金属;plastic/plastics=plastic is one kind of material, and paper, glue or wool are not plastic=plastic 只是一种材料，纸、胶水和羊毛都不是塑料|ma · te · ri · al|-ial at the end|结尾是 -ial
-      heavy|a box too hard to carry;metal and plastic;the elephant on land|heavy means weighing a lot; light means weighing little|heavy 是重；light 是轻|light/lighter/lightest=light means weighing little, the opposite of heavy=light 是轻，和 heavy 意思相反;thick/thicker/thickest=thick means big from one side to the other, not weighing a lot=thick 是厚，不是重|heav · y|ea said like short e, and y changes to i: *heavier*|ea 读短元音 e，y 改 i：*heavier*
       thick|a book of 800 pages from cover to cover;a warm wool sweater that weighs little;castle walls two meters across|thick means big from one side to the other; thin means not thick|thick 是厚；thin 是薄|thin=thin means not thick, the opposite of big from one side to the other=thin 是薄，和厚正相反;heavy=heavy means weighing a lot, not big from one side to the other=heavy 是重，不是厚|thick|th at the start, and ck at the end|开头是 th，结尾是 ck
-      thin|paper you can see through;someone who doesn't eat much;bread slices half a centimeter across|thin means not thick or not fat; thick means big from one side to the other|thin 是薄或瘦；thick 是厚|thick=thick means big from one side to the other, the opposite of thin=thick 是厚，和 thin 意思相反;fat=fat means having a big round body, the opposite of thin=fat 是胖，和 thin 意思相反|thin|double the n: *thinner*, *thinnest*|双写 n：*thinner*、*thinnest*
     `,
   },
 });

@@ -19,20 +19,6 @@ const positions = vocabularyTopic({
   prerequisites: ["a1-words-things-at-home"],
   words: [
     word(
-      "top tops",
-      "the highest part of something",
-      "顶部；上面",
-      "We climbed up to the highest part, the {top} of the hill. | Write your name at the {top} of the page, above the first line. | The {top} of the mountain is white with snow.",
-      "middle inside",
-    ),
-    word(
-      "middle",
-      "the part that is the same distance from all the sides or ends",
-      "中间",
-      "There is a big table in the {middle} of the room. | I woke up in the {middle} of the night. | She sits in the {middle}, between Tom and Anna.",
-      "top inside",
-    ),
-    word(
       "inside",
       "in a room, a building or a container; not outside",
       "在……里面；在室内",
@@ -50,7 +36,7 @@ const positions = vocabularyTopic({
       "everywhere",
       "in all places",
       "到处；处处",
-      "I've looked {everywhere}, in every room, but I can't find my keys. | There were people {everywhere} in the market. | Snow was {everywhere}: on the roads, the cars and the trees.",
+      "I've looked {everywhere}, in every room, but I can't find my phone. | There were people {everywhere} in the market. | Snow was {everywhere}: on the roads, the cars and the trees.",
       "inside away",
     ),
     word(
@@ -61,13 +47,6 @@ const positions = vocabularyTopic({
       "everyone someone",
     ),
     word(
-      "box boxes",
-      "a container with straight sides, often made of paper or wood",
-      "盒子；箱子",
-      "Put the old toys in a {box} and close the lid. | We bought a {box} of chocolates for Grandma. | The kitchen is full of {boxes} because we're moving house.|shapes fires",
-      "shape fire",
-    ),
-    word(
       "shape shapes",
       "the form of something, such as round or square",
       "形状",
@@ -75,18 +54,32 @@ const positions = vocabularyTopic({
       "box fire",
     ),
     word(
-      "fire fires",
-      "the heat and flames that come when something burns",
-      "火；火灾",
-      "We sat around the warm {fire} and sang songs. | Call 119 if you see a {fire}! | The {fire} burned the old house to the ground.",
-      "box shape",
-    ),
-    word(
       "among",
       "in the middle of a group of people or things",
       "在……中间；在……之中",
       "I found my pen {among} the books on my desk. | Sitting {among} her friends, she felt happy again. | The little house stands {among} tall trees.",
       "around along",
+    ),
+    word(
+      "round rounder roundest",
+      "shaped like a ball or a circle",
+      "圆的",
+      "The earth is {round}, like a ball. | We sat at a {round} table for dinner. | A ball is {round}, but a box is not.",
+      "inside away",
+    ),
+    word(
+      "bottom bottoms",
+      "the lowest part of something",
+      "底部；最下面",
+      "My pen fell to the {bottom} of the river. | Write your name at the {bottom} of the page.|circle among | There's a little milk at the {bottom} of the glass.",
+      "circle shape",
+    ),
+    word(
+      "circle circles",
+      "a round shape like the letter O",
+      "圆圈；圆形",
+      "Draw a {circle} for the head and two lines for the arms.|bottom inside | We sat in a {circle} around the fire.|shape bottom | A coin is a small flat {circle}.",
+      "bottom nobody",
     ),
   ],
   teaching: {
@@ -105,16 +98,15 @@ const positions = vocabularyTopic({
       ),
     },
     notes: `
-      top|the highest part of a hill;the place on a page above the first line;the snowy highest part of a mountain|the top is the highest part; the middle is halfway between the sides|top 是最高的部分；middle 是正中间|middle=middle is the part halfway between the sides or ends, not the highest part=middle 是两边或两端正中的部分，不是最高的部分;inside=inside is the part in a room or a container, not the highest part of something=inside 是房间或容器里面，不是某物最高的部分|top|a short o, as in *hot*, and p at the end|短元音 o，和 *hot* 一样，结尾是 p
-      middle|a table at the center of a room;halfway through the night;a seat between Tom and Anna|the middle is the same distance from the sides; the top is the highest part|middle 到两边距离相等；top 是最高的部分|top=top is the highest part of something, not the part between two sides or halfway through the night=top 是某物最高的部分，不是两边之间或半夜的那一段;inside=inside is the part in a room or a container, not a point between two sides=inside 是房间或容器里面，不是两边之间的位置|mid · dle|the double d, and -le at the end|双写 d，结尾是 -le
       inside|playing in the house because of rain;what a box holds;children running into the house from the snow|inside means in a room or container; away means at another place|inside 是在房间或容器里面；away 是在别的地方|away=away means to or at another place, not in a room, a house or a box=away 是到别处或在别处，不是在房间、房子或盒子里面;middle=middle is the part halfway between the sides, and it is a noun that needs *the*, as in *the middle of the room*=middle 是两边正中间的部分，是名词，要说 *the middle of the room*|in · side|in + side, one word|in + side，合成一个词
       away|someone told to leave a room;grandparents living two hours from here;running from a scary dog|away means to or at another place; inside means in a room or building|away 是到别处或在别处；inside 是在室内|inside=inside means in a room or building, the opposite of going to another place=inside 是在室内，和去别的地方意思相反;everywhere=everywhere means in all places, not to another place, away from here=everywhere 是到处，不是离开这里去别处|a · way|a + way, one word|a + way，合成一个词
       everywhere|looking in every room for keys;people in all parts of a market;snow on the roads, the cars and the trees|everywhere means in all places; inside means only in a room or building|everywhere 是所有地方；inside 只是在室内|inside=inside means only in a room or building, not in all places=inside 只是在室内，不是所有地方;away=away means at another place, not in all places=away 是在别处，不是所有地方|ev · ery · where|every + where, one word, with wh as in *what*|every + where 合成一个词，wh 和 *what* 里的一样
       nobody|a knock on a door that no one answered;a class where no one can swim;an empty shop|nobody means no person; everyone means all the people|nobody 是没有人；everyone 是所有人|everyone=everyone means all the people, the opposite of no person=everyone 是所有人，和“没有人”意思相反;someone=someone means one person is there, not that no person is there=someone 是有一个人，不是一个人也没有|no · bo · dy|no + body, one word|no + body，合成一个词
-      box|old toys put in something with a lid;chocolates bought for Grandma;the containers of a family moving house|a box is a container with straight sides; a shape is the form of something|box 是有直边的容器；shape 是东西的形状|shape=shape is the form of something, like round or square, and you cannot put things in it=shape 是东西的形状，比如圆形或方形，里面不能装东西;fire=fire is heat and flames, not a container you put things in=fire 是热和火焰，不是装东西的容器|box|x at the end, and *boxes* with -es|词尾是 x，复数 *boxes* 加 -es
       shape|the roundness of a ball;paper cut like a heart;circles and squares|a shape is the form of something; a box is a container|shape 是形状；box 是容器|box=box is a container with straight sides, not a form like round or heart=box 是有直边的容器，不是圆形或心形这样的形状;fire=fire is heat and flames, not the form of something=fire 是热和火焰，不是东西的形状|shape|sh at the start, and the silent e that makes a say its name|开头是 sh，词尾不发音的 e 让 a 读字母本音
-      fire|something warm that people sat around and sang;something burning to call 119 about;flames that burned a house down|a fire is heat and flames; a box is a container|fire 是热和火焰；box 是容器|box=box is a container for things, not heat and flames=box 是装东西的容器，不是热和火焰;shape=shape is the form of something, not heat and flames=shape 是东西的形状，不是热和火焰|fire|i that says its name, and the silent e at the end|i 读字母本音，词尾 e 不发音
       among|a pen in a group of books;sitting in a group of friends;a little house standing in tall trees|among means in the middle of a group; around means on every side|among 是在一群当中；around 是在四周|around=around means on every side of one thing, not in the middle of a group=around 是在某个东西的四周，不是在一群当中;along=along means following a line, like a road or a river, not inside a group=along 是沿着路或河这样的线，不是在一群当中|a · mong|o said like u, as in *son*|o 读作 u，和 *son* 一样
+      round|like a ball;a table;a ball but not a box|round means shaped like a ball or a circle; inside means in something|round 是圆的；inside 是在里面|inside=inside means in something, not shaped like a ball=inside 是在里面，不是圆的;away=away means at a distance, not a shape=away 是在远处，不是形状|round|ou said like *now*, and nd at the end|ou 读作 *now* 里的音，结尾是 nd
+      bottom|the end of a fall into a river;the end of a page;the last milk in a glass|the bottom is the lowest part; a circle is a round shape|bottom 是最下面；circle 是圆形|circle=circle is a round shape, not the lowest part of something=circle 是圆形，不是最下面;shape=shape is the form of something, not its lowest part=shape 是形状，不是最下面;among=among means in a group, and *the among* is not English=among 是在……之中，不能说 *the among*|bot · tom|two t's, and -om at the end|两个 t，结尾是 -om
+      circle|a head in a drawing;sitting around a fire;a coin|a circle is a round shape; the bottom is the lowest part|circle 是圆形；bottom 是最下面|bottom=bottom is the lowest part of something, not a shape you draw or sit in=bottom 是最下面，不是可以画或围坐的形状;nobody=nobody means no person, not a shape=nobody 是没有人，不是形状;inside=inside means in something, not a shape you draw=inside 是在里面，不是画出的形状;shape=shape is any form, such as a square or a star, but here people sit around a fire, so it is round=shape 是任何形状，可这里大家围着火坐，是圆的|cir · cle|ir said like *er*, and -cle at the end|ir 读作 *er*，结尾是 -cle
     `,
   },
 });
@@ -156,13 +148,6 @@ const sounds = vocabularyTopic({
       "noise letter",
     ),
     word(
-      "letter letters",
-      "a written message that you send by post; a sign such as A, B or C",
-      "信；字母",
-      "I wrote a {letter} to my pen friend in Canada. | The English alphabet has 26 {letters}.|radios voices | Did the postman bring any {letters} today?|radios voices",
-      "radio voice",
-    ),
-    word(
       "radio radios",
       "a machine that you listen to music, news and talk on",
       "收音机；广播",
@@ -197,6 +182,13 @@ const sounds = vocabularyTopic({
       "I made three {mistakes} in my spelling test, so I got seven out of ten.|secrets guesses | Sorry, it was a {mistake}. I took your bag. | Everyone makes {mistakes}. That's how we learn.|secrets guesses",
       "secret guess",
     ),
+    word(
+      "bell bells",
+      "a metal thing that rings",
+      "铃；钟",
+      "The school {bell} rings at eight.|voice secret | Ring the {bell} on your bike! | I heard the {bell}, so I opened the door.",
+      "secret mistake",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -217,12 +209,12 @@ const sounds = vocabularyTopic({
       noise|a loud sound that could wake a baby;a loud sound as if something fell;strange sounds from an old car|a noise is loud or not nice; a voice is the sound of a person speaking|noise 是吵闹或难听的声响；voice 是人说话的声音|voice=voice is the sound of a person speaking or singing, not the sound of a falling thing or a car=voice 是人说话或唱歌的声音，不是东西掉落或汽车发出的声响;radio=radio is a machine you listen to, not a sound that something makes=radio 是用来收听的机器，不是某样东西发出的声响|noise|oi, and -se at the end, said like z|oi 组合，结尾 -se 读作 z
       sound|the sea;something heard that may be a bird;what the letters s and h make in "ship";the rain at night|a sound is anything you hear; a letter is a sign you write|sound 是听到的任何声音；letter 是写出来的字母|letter=letter is a sign you write or a message you send, not something you hear=letter 是写出来的字母或寄出的信，不是听到的东西;voice=voice is the sound of a person, and the sea, a bird or the letters of a word have no voice=voice 是人的声音，大海、鸟或单词里的字母都没有人声|sound|ou, as in *out*|ou 和 *out* 里的一样
       voice|a beautiful singing sound;people talking in the next room;quiet speaking in a library|a voice is the sound of a person speaking or singing; a noise is a loud, unpleasant sound|voice 是人说话唱歌的声音；noise 是吵闹难听的声响|noise=noise is a loud sound that is not nice, not the beautiful or quiet sound of a person speaking or singing=noise 是吵闹难听的声响，不是人说话唱歌时好听或轻柔的声音;letter=letter is a sign you write or a message you send, not a sound people make=letter 是写的字母或寄的信，不是人发出的声音|voice|oi, and -ce at the end, said like s|oi 组合，结尾 -ce 读作 s
-      letter|a message to a pen friend in Canada;the signs of the English alphabet;mail the postman brings|a letter is a written message or a sign like A; a voice is a sound|letter 是信或字母；voice 是声音|radio=radio is a machine you listen to, not a message you write or a sign of the alphabet=radio 是收听的机器，不是写的信，也不是字母;voice=voice is the sound a person makes, not something you write or post=voice 是人发出的声音，不是写下或寄出的东西|let · ter|the double t in the middle|中间双写 t
       radio|news every morning;something too loud to turn down;a favorite song playing;an old machine in Grandma's kitchen that plays music|a radio is a machine you listen to; a letter is a written message|radio 是收听的机器；letter 是写的信|letter=letter is a written message, and you cannot listen to news or music on it=letter 是写的信，不能在上面听新闻或音乐;voice=voice is the sound of one person, not a machine you turn down or that plays songs=voice 是一个人的声音，不是可以调小音量、能放歌的机器|ra · di · o|a that says its name, and o at the end|a 读字母本音，词尾是 o
       touch|paintings that must not be handled;a baby's small hand on a face;a hot plate not to be handled|you touch with your hand; you hear with your ears|touch 用手摸；hear 用耳朵听|guess=guess means giving an answer when you are not sure, not putting your hand on something=guess 是不确定时说出答案，不是用手摸;hear=hear means noticing a sound with your ears, not putting your hand on something=hear 是用耳朵听到声音，不是用手摸|touch|ou said like u in *cup*, and -ch at the end|ou 读作 *cup* 里的 u，结尾是 -ch
       guess|news about winning a race;an answer someone is not sure of;someone's age said without knowing it|you guess when you are not sure; you answer when you know|guess 是不确定时猜；answer 是知道时回答|touch=touch means putting your hand on something, not giving an answer you are not sure of=touch 是用手摸，不是说出没把握的答案;answer=answer means replying to a question when you know what to say, not trying when you are not sure=answer 是知道怎么说时回答问题，不是没把握时试着猜|guess|the silent u after g, and the double s|g 后面的 u 不发音，结尾双写 s
       mistake|wrong answers in a spelling test;taking someone's bag by error;something everyone makes while learning|a mistake is something not right; a secret is something you do not tell|mistake 是错误；secret 是不告诉别人的事|secret=secret is something you tell nobody, not something that is wrong=secret 是不告诉别人的事，不是做错的事;guess=guess is an answer you are not sure of, not something you got wrong=guess 是没有把握的回答，不是做错的事|mis · take|mis- + take|mis- 加 take
       secret|something not to tell anyone;a party Mom does not know about;what best friends tell only each other;something not to tell Tom|a secret is something you tell nobody; a mistake is something wrong|secret 是不告诉别人的事；mistake 是做错的事|mistake=mistake is something that is not right, not something you keep from other people=mistake 是做错的事，不是瞒着别人的事;noise=noise is a loud sound, not something you keep from other people=noise 是吵闹的声响，不是瞒着别人的事|se · cret|e that says its name, as in *see*|e 读字母本音，和 *see* 一样
+      bell|the school day starting;a bike;the door|a bell rings; a voice is the sound you make when you speak|bell 会响；voice 是说话的声音|voice=voice is the sound a person makes when speaking, not something that rings at school=voice 是人说话的声音，学校里响的不是它;secret=secret is something you don't tell, it cannot ring=secret 是秘密，不会响;mistake=mistake is something wrong, you cannot hear it at the door=mistake 是错误，门口听不到|bell|a short e, and two l's|短元音 e，两个 l
     `,
   },
 });
@@ -255,13 +247,6 @@ const family = vocabularyTopic({
       "grandfather mother",
     ),
     word(
-      "age ages",
-      "how old a person or thing is",
-      "年龄",
-      "What {age} is your sister? She's twelve. | He started school at the {age} of six. | Children of all {ages} can join the club.|years meters",
-      "year meter",
-    ),
-    word(
       "cheese cheeses",
       "a yellow or white food made from milk",
       "奶酪",
@@ -274,13 +259,6 @@ const family = vocabularyTopic({
       "巧克力",
       "Would you like a cup of hot {chocolate}? | My teacher loves sweet brown {chocolate}, so I bought her a big bar. | Don't eat too much {chocolate}. It's bad for your teeth.",
       "cheese butter",
-    ),
-    word(
-      "cinema cinemas",
-      "a building where you go to watch films",
-      "电影院",
-      "Let's go to the {cinema} tonight. There's a new film. | The {cinema} next to the shopping center shows five films a day. | There are three {cinemas} in our town, so we can see all the new films.|museums libraries",
-      "museum library",
     ),
     word(
       "kilometer kilometers",
@@ -310,6 +288,13 @@ const family = vocabularyTopic({
       "The sun is very {bright} today. Wear your sunglasses. | She painted her room a {bright} yellow, like the sun. | This is the {brightest} room in the house: the sun comes in all day.|darkest quickest",
       "dark quick",
     ),
+    word(
+      "mile miles",
+      "a measure of how far, a little longer than a kilometer",
+      "英里",
+      "My school is two {miles} from my house.|cheeses chocolates | In the US, they say how far it is in {miles}.|cheeses chocolates | We walked ten {miles} today, and my legs hurt.|cheeses chocolates",
+      "cheese chocolate",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -329,14 +314,13 @@ const family = vocabularyTopic({
     notes: `
       grandfather|a dad's dad who is eighty;a mother's father who was a farmer;the fathers of mom and dad|a grandfather is the father of a parent; a grandmother is the mother of a parent|grandfather 是父母的父亲；grandmother 是父母的母亲|grandmother=grandmother is a woman, the mother of a parent, not a father=grandmother 是女性，是父母的母亲，不是父亲;father/fathers=father is your own dad, not your dad's or your mom's father=father 是自己的爸爸，不是爸爸或妈妈的父亲|grand · fa · ther|grand + father, one word|grand + father，合成一个词
       grandmother|a dad's mother who still gardens at seventy;someone telling stories about mom as a little girl;the mothers of mom and dad|a grandmother is the mother of a parent; a mother is your own mom|grandmother 是父母的母亲；mother 是自己的妈妈|grandfather=grandfather is a man, the father of a parent, not a mother=grandfather 是男性，是父母的父亲，不是母亲;mother/mothers=mother is your own mom, not the mother of your mom or dad=mother 是自己的妈妈，不是妈妈或爸爸的母亲|grand · moth · er|grand + mother, one word, with o said like u|grand + mother 合成一个词，o 读作 u
-      age|how old a sister is;being six when school started;children of every number of years|your age is how old you are; a year is one unit of time|age 是年龄；year 是一年|year/years=year is one unit of twelve months, so you ask *how old*, not *what year*, and say *at the age of six*=year 是十二个月的时间单位，问年龄说 *how old*，不说 *what year*，要说 *at the age of six*;meter=meter is a measure of length, not how old someone is=meter 是长度单位，不是年龄|age|a that says its name, and g said like j before e|a 读字母本音，e 前面的 g 读作 j
       cheese|a sandwich with ham and tomato;yellow food with holes that mice love;the hundreds of French kinds made from cow, goat and sheep milk|cheese is a food made from milk; chocolate is sweet and brown|cheese 是牛奶做的食物；chocolate 甜甜的、棕色的|chocolate=chocolate is a sweet brown food made from cocoa, not a food made from milk for sandwiches=chocolate 是可可做的甜甜的棕色食物，不是放进三明治的奶制品;butter=butter is a soft yellow fat you spread on bread, with no holes, and we do not count kinds of it=butter 是抹在面包上的软软的黄色油脂，没有孔，也不论“几种”|cheese|the double e, and -se at the end said like z|两个 e，结尾 -se 读作 z
       chocolate|a hot drink in a cup;a sweet brown food a teacher loves;a sweet food bad for teeth|chocolate is sweet and brown; cheese is made from milk and is not sweet|chocolate 甜甜的、棕色的；cheese 是奶做的，不甜|cheese=cheese is a food made from milk that is not sweet, not a sweet hot drink=cheese 是不甜的奶制品，不是甜甜的热饮;butter=butter is a yellow fat for bread, not a sweet brown food or a hot drink=butter 是抹面包的黄色油脂，不是甜甜的棕色食物，也不是热饮|choc · o · late|ch at the start, and a quiet middle o|开头是 ch，中间的 o 读得很轻
-      cinema|a place to see a new film tonight;a building showing five films a day;places in town for seeing new films|a cinema is where you watch films; a museum is where you look at old and famous things|cinema 是看电影的地方；museum 是参观古老名贵物品的地方|museum=museum is a building where you look at old and famous things, not where you watch films=museum 是参观古老名贵物品的地方，不是看电影的地方;library=library is a building where you borrow books, not where you watch films=library 是借书的地方，不是看电影的地方|cin · e · ma|c said like s, and a at the end|c 读作 s，词尾是 a
       kilometer|the distance from home to a station;a morning run;the speed of a fast train|a kilometer is a thousand meters; a meter is much shorter|kilometer 是一千米；meter 短得多|meter=meter is a short length, too short for a run, a station far from home or a train's speed=meter 是很短的长度，跑步、车站距离或火车速度都不会这么短;liter=liter measures liquid, not how far or how fast=liter 量的是液体，不是距离或速度|ki · lo · me · ter|kilo + meter, one word|kilo + meter，合成一个词
       meter|how high a wall is;a hundred of them swum in two minutes;how long a room is|a meter is a hundred centimeters; a kilometer is a thousand meters|meter 是一百厘米；kilometer 是一千米|kilometer=kilometer is a thousand meters, much too long for a wall, a room or a two-minute swim=kilometer 是一千米，墙、房间或两分钟游的距离都不会这么长;liter=liter measures liquid, not how high or long something is=liter 量的是液体，不是高度或长度|me · ter|-er at the end; British English writes *metre*|结尾是 -er；英式英语写作 *metre*
       quick|a question that takes a short time;walking that gets there first;a way through the park that takes five minutes|quick means taking a short time; slow means taking a long time|quick 是用时短；slow 是用时长|slow=slow means taking a long time, the opposite of quick=slow 是用时长，和 quick 意思相反;bright=bright means full of light or strong in color, not taking a short time=bright 是明亮或鲜艳，不是用时短|quick|qu said like kw, and ck at the end|qu 读作 kw，结尾是 ck
       bright|a sun that needs sunglasses;a yellow like the sun;the room where the sun comes in all day|bright means full of light; dark means with little or no light|bright 是明亮；dark 是暗|dark/darker/darkest=dark means with little or no light, the opposite of bright=dark 是光线少或没有光，和 bright 意思相反;quick=quick means fast, not full of light or strong in color=quick 是快，不是明亮或鲜艳|bright|igh said like *eye*, with a silent gh|igh 读作 *eye*，gh 不发音
+      mile|how far school is;how far in the US;a long walk|a mile is a measure of how far; cheese is food|mile 是长度单位；cheese 是食物|cheese/cheeses=cheese is food made from milk, not how far something is=cheese 是奶酪，不是距离;chocolate/chocolates=chocolate is a sweet food, not how far something is=chocolate 是巧克力，不是距离|mile|i said like *eye*, and a silent e|i 读作 *eye* 里的音，词尾 e 不发音
     `,
   },
 });

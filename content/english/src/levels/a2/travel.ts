@@ -324,13 +324,6 @@ const transport = vocabularyTopic({
       "delay passenger",
     ),
     word(
-      "miss misses missed missing",
-      "to not catch a bus, a train or a plane; to feel sad that someone is not with you",
-      "错过；想念",
-      "Hurry up, or we'll {miss} the train! | I {missed} the bus, so I walked to school.|caught lost | I {miss} my grandparents. They live far away.",
-      "catch lose",
-    ),
-    word(
       "delay delays delayed delaying",
       "to make something late; a time when something is late",
       "延误；推迟",
@@ -375,7 +368,6 @@ const transport = vocabularyTopic({
       motorbike|something an uncle rides to work with a helmet on;something you wear a helmet on;something with two wheels and an engine in Hanoi|a motorbike has two wheels and an engine; a car has four wheels and you sit inside it|motorbike 有两个轮子和发动机；car 有四个轮子，人坐在里面|car=a car has four wheels and you sit inside it, so you do not ride it with a helmet on=car 有四个轮子，人坐在里面，不用戴头盔骑;bus=a bus is a big car for many people with four or more wheels, and you do not ride it with a helmet on=bus 是载很多人的大车，有四个或更多轮子，不用戴头盔骑|mo · tor · bike|motor + bike, one word|motor + bike，合成一个词
       helicopter|something landing next to a hospital with a sick man;something landing on a roof;something stopping in the air over a city|a helicopter can go straight up and stop in the air; a plane needs a long road at an airport|helicopter 能垂直起降、悬停在空中；plane 需要机场的长跑道|plane=a plane needs a long road at an airport to go up and land, so it cannot land on a roof or stop in the air=plane 需要机场的长跑道起降，不能停在屋顶上，也不能悬停;ferry=a ferry is a boat on the water, and it cannot fly or land=ferry 是水上的船，不能飞，也不能降落|hel · i · cop · ter|one l, and -ter at the end|只有一个 l，结尾是 -ter
       traffic|cars and buses everywhere on the roads at eight;too many cars on the road making people late;the lights where you turn left|traffic is the cars and buses on the roads; a delay is a time when something is late|traffic 是路上的车流；delay 是延误的时间|delay=a delay is a time when something is late, not the cars and buses on the roads=delay 是延误的时间，不是路上的汽车和公交车;passenger=a passenger is one person who rides in a car or a bus, not all the cars on the roads=passenger 是坐车的人，不是路上所有的车|traf · fic|the double f in the middle|中间双写 f
-      miss|having to hurry to get the train;walking to school after the bus left;grandparents who live far away|you miss a bus when you are too late; you catch it when you are in time|没赶上车是 miss；赶上车是 catch|catch/caught=catch means getting on a bus or a train in time, the opposite of miss, and it is not feeling sad about people far away=catch 是及时赶上车，和 miss 相反，也不表示想念远方的人;lose/lost=lose means you cannot find something, not being too late for a bus or a train or being sad about people far away=lose 是丢了、找不到，不是没赶上车，也不是想念远方的人|miss|the double s at the end|结尾双写 s
       delay|a flight late because of the snow;a train that is late and will leave in ten minutes;long waits on the subway that make you late|a delay is a time when something is late; traffic is the cars on the roads|delay 是延误；traffic 是路上的车流|miss/missed=miss means being too late for a bus or train yourself, and snow cannot miss a flight=miss 是自己没赶上车，雪不会“错过”航班;pack/packed=pack means putting things into a bag, and snow does not do that to a flight=pack 是往包里装东西，雪不会对航班做这件事;traffic=traffic is the cars and buses on the roads, not a train that is late=traffic 是路上的汽车和公交车，不是晚点的火车;gate/gates=a gate is the door at an airport where you get on a plane, and it does not make a train or the subway late=gate 是机场的登机口，不会让火车或地铁晚点;platform/platforms=a platform is where you wait for a train, and a long one does not make you late=platform 是等火车的站台，站台长不会让你迟到|de · lay|-ay at the end, and -ed for the past|结尾是 -ay，过去式加 -ed
       gate|where Flight CA981 is boarding, number 12;where to go thirty minutes before a flight;a garden door to close so the dog stays in|a gate is a door at an airport or in a fence; a platform is where you wait for a train|gate 是登机口或围栏上的门；platform 是等火车的站台|platform=a platform is where you wait for a train in a station, not a door at an airport or in a garden fence=platform 是火车站里等火车的地方，不是机场的登机口，也不是花园的门;seat=a seat is something you sit on, not a door you go through at an airport or in a garden=seat 是坐的座位，不是机场或花园里要穿过的门|gate|a that says its name before the silent e|不发音的 e 前面，a 读字母本音
       passenger|the fifty people a bus can carry;people who must sit down before the driver starts the bus;the seat next to a dad who drives|a passenger rides in a car, bus, train or plane; the driver drives it|passenger 是乘客；driver 是开车的人|driver/drivers=a driver drives the bus or the car, and there is only one, not the people who ride in it=driver 是开车的人，只有一个，不是坐车的人;pilot/pilots=a pilot flies a plane, not someone who rides in a bus or a car=pilot 是开飞机的人，不是坐公交车或汽车的人|pas · sen · ger|the double s, and an n before the g|双写 s，g 前面有个 n
@@ -396,20 +388,6 @@ const future = vocabularyTopic({
   ),
   prerequisites: ["a2-words-transport"],
   words: [
-    word(
-      "will won't I'll you'll he'll she'll we'll they'll it'll",
-      "a word used to talk about the future",
-      "将；会",
-      "It {will} rain tomorrow, so take an umbrella. | Don't worry. I {won't} tell anyone when I see them tomorrow.|didn't don't | Your bags are heavy. Tomorrow I {will} help you carry them to the station.|did do",
-      "did does",
-    ),
-    word(
-      "tomorrow",
-      "the day after today",
-      "明天",
-      "Today is Monday, so {tomorrow} is Tuesday. | Good night! See you {tomorrow} at school at eight. | I'm going to the dentist {tomorrow} morning.",
-      "yesterday someday",
-    ),
     word(
       "future",
       "the time that will come after now",
@@ -492,8 +470,6 @@ const future = vocabularyTopic({
       ),
     },
     notes: `
-      will|rain tomorrow and an umbrella;not telling anyone when you see them tomorrow;helping carry heavy bags tomorrow|will talks about the future; did talks about the past|will 说将来；did 说过去|did/didn't=did and didn't talk about the past, not about tomorrow=did 和 didn't 说的是过去，不说明天;do/does/don't=do, does and don't talk about what usually happens or is true now, not about tomorrow=do、does 和 don't 说的是经常发生的事或现在的事实，不是明天|will · won't|won't is will + not, with the o changed|won't 是 will + not，元音变成了 o
-      tomorrow|the day after Monday is Tuesday;seeing someone at school at eight after good night;going to the dentist in the morning|tomorrow is the day after today; yesterday is the day before today|tomorrow 是明天；yesterday 是昨天|yesterday=yesterday is the day before today, not a time still to come=yesterday 是昨天，不是还没到的时间;someday=someday means some time in the future that you do not know, not the very next day at a time you name=someday 是将来不确定的某一天，不是有明确时间的第二天|to · mor · row|one m and a double r|一个 m，双写 r
       future|what someone wants to be;what nobody knows the time to come will bring;cars that will drive themselves|the future is the time after now; the past is the time before now|future 是将来；past 是过去|past=the past is the time before now, not the time that will come=past 是过去，不是将要到来的时间;history=history is what happened long ago, not the time that will come=history 是很久以前发生的事，不是将来|fu · ture|-ture at the end, said like *cher*|结尾 -ture 读作 *cher*
       probably|rain after a very cloudy sky;a coat and bag that are gone;being late because of the traffic|probably means almost certainly, for a good reason; never means at no time|probably 是有理由的“很可能”；never 是从不|never=never means at no time, so it cannot go with a good reason why something is likely=never 是从不，不能和“某事很可能发生”的理由连用;forever=forever means for all time, not one thing that is likely now or soon=forever 是永远，不是现在或不久很可能发生的一件事|prob · a · bly|-bly at the end, not -bley|结尾是 -bly，不是 -bley
       maybe|snow tomorrow;an answer about coming when someone is not sure yet;the beach this Sunday if it is sunny|maybe means it is possible; sometimes means now and then|maybe 是可能；sometimes 是有时候|sometimes=sometimes means now and then, again and again, not one thing that may happen at one time=sometimes 是时不时、一次又一次，不是某一次可能发生的事;someday=someday means at some time in the future you do not know, not tomorrow, now or this Sunday=someday 是将来不确定的某个时候，不是明天、现在或这个星期天|may · be|may + be, one word|may + be，合成一个词

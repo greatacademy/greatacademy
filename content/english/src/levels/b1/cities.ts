@@ -426,14 +426,6 @@ const location = vocabularyTopic({
       "beside beyond",
     ),
     word(
-      "beside",
-      "next to; at the side of",
-      "在……旁边",
-      "Come and sit {beside} me on the sofa; there's room next to me. | There's a small café right {beside} the river, so close you can touch the water. | He stood {beside} his father in the photo, shoulder to shoulder.",
-      "opposite beyond",
-      "nearby",
-    ),
-    word(
       "beyond",
       "on the far side of something; further than",
       "在……那边；超出",
@@ -522,7 +514,6 @@ const location = vocabularyTopic({
     },
     notes: `
       opposite|two buildings facing each other across a street;looking at each other across a dinner table;a bus stop right across the road|opposite means facing something from the other side; beside means right next to it|opposite 是隔着东西面对面；beside 是紧挨着|beside=beside means right next to something, side by side, not facing it from the other side=beside 是紧挨着、肩并肩，不是隔着东西相对;beyond=beyond means far away on the other side, not facing something across a street or a table=beyond 是在远处的另一边，不是隔着街道或桌子面对面|op · po · site|the double p, and -site at the end|双写 p，结尾是 -site
-      beside|room next to someone on a sofa;a café so close you can touch the water;shoulder to shoulder in a photo|beside means right next to; besides, with an s, means as well|beside 是在旁边；带 s 的 besides 是“此外”|opposite=opposite means facing something from the other side, not touching it side by side=opposite 是隔着东西相对，不是紧挨着;beyond=beyond means far away on the other side, not right next to something=beyond 是在远处的另一边，不是紧挨着|be · side|be- + side, with no s at the end|be- 加 side，结尾没有 s
       beyond|a village you can't see behind the hills;the sea far away past the trees;a town spreading far outside its walls|beyond means on the far side; beside means right next to|beyond 是在更远的另一边；beside 是紧挨着|beside=beside means right next to something, not far away on its other side=beside 是紧挨着，不是在远处的另一边;opposite=opposite means facing something across a street or a room, not far past it=opposite 是隔着街道或房间相对，不是远远在它后面|be · yond|y in the middle, and -ond at the end|中间是 y，结尾是 -ond
       north|Harbin at the top of the map;birds flying from Africa to Europe;the North Pole|north is toward the top of a map; south is toward the bottom|north 指地图的上方；south 指下方|south=south is toward the bottom of the map, where it is warmer, the opposite way from the cold top=south 指地图下方、更暖的方向，与寒冷的上方相反;east=east is where the sun rises, to the right of the map, not toward the top=east 是日出的方向，在地图右边，不是上方|north|or said like *or*, and th at the end|or 读作 *or*，结尾是 th
       south|an island warm all year;birds going to warmer places for the winter;Australia below the equator|south is toward the bottom of a map; north is toward the top|south 指地图下方；north 指上方|north=north is toward the top of the map and the cold North Pole, not toward warm places=north 指地图上方和寒冷的北极，不是温暖的方向;west=west is where the sun goes down, to the left of the map, not toward the bottom=west 是日落的方向，在地图左边，不是下方|south|ou said like *ow*, and th at the end|ou 读作 *ow*，结尾是 th

@@ -29,20 +29,6 @@ const pastTime = vocabularyTopic({
   prerequisites: ["a1-words-time"],
   words: [
     word(
-      "yesterday",
-      "the day before today",
-      "昨天",
-      "I saw Tom {yesterday}. | {Yesterday} was Sunday, so today is Monday. | Where were you {yesterday} afternoon?",
-      "tomorrow ago",
-    ),
-    word(
-      "ago",
-      "back in time from now, after a number of days or years",
-      "以前",
-      "We moved here two years {ago}. | I had lunch an hour {ago}. | My grandpa was born a long time {ago}.",
-      "until soon",
-    ),
-    word(
       "once",
       "one time; at one time in the past",
       "一次；曾经",
@@ -68,7 +54,7 @@ const pastTime = vocabularyTopic({
       "suddenly",
       "quickly, when you do not expect it",
       "突然",
-      "We were walking home when {suddenly}, with no warning, it started to rain. | The lights went out {suddenly}, and we were all surprised. | The dog {suddenly} ran into the road, and the driver didn't expect it.",
+      "We were walking home when {suddenly} it started to rain. | The lights went out {suddenly}, and we were all surprised. | The dog {suddenly} ran into the road, and the driver didn't expect it.",
       "finally recently",
     ),
     word(
@@ -100,6 +86,13 @@ const pastTime = vocabularyTopic({
       "Wait here {until} I come back. | The shop is open {until} nine o'clock. | We played outside {until} it got dark, and then we went home.",
       "while since",
     ),
+    word(
+      "upon",
+      "on, in stories and in old English",
+      "在……上",
+      "Once {upon} a time, there was a little girl. | Once {upon} a time, an old man lived in a small house. | The cat jumped {upon} the table.",
+      "during until",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -117,8 +110,6 @@ const pastTime = vocabularyTopic({
       ),
     },
     notes: `
-      yesterday|seeing Tom;Sunday before Monday;where someone was in the afternoon|yesterday is the day before today; tomorrow is the day after|yesterday 是昨天；tomorrow 是明天|tomorrow=tomorrow is the day after today, so it never goes with past words like *saw*, *was* or *were*=tomorrow 是明天，不和 *saw*、*was*、*were* 这类过去的词连用;ago=ago comes after a length of time, as in *two days ago*, and never stands alone=ago 放在一段时间后面，如 *two days ago*，不能单独用|yesterday afternoon · the day before yesterday|yes + ter + day, with -day at the end|yes + ter + day，结尾是 -day
-      ago|moving two years back;lunch an hour back;a grandpa born long back|ago comes after a length of time back from now; until means up to a time|ago 放在一段时间后，表示多久以前；until 是直到|until=until means up to a time and comes before it, as in *until nine*, never after *two years* or *an hour*=until 是直到，放在时间前面，如 *until nine*，不放在 *two years*、*an hour* 后面;soon=soon means in a short time from now, so it never goes with past words like *moved*, *had* or *was born*=soon 是不久以后，不和 *moved*、*had*、*was born* 这类过去的词连用|two years ago · a long time ago|a said like *uh*, and go at the end|a 读作 *uh*，结尾是 go
       once|Beijing at six;eating out every week;the start of a story|once means one time, or at one time in the past; ago needs a length of time before it|once 是一次或曾经；ago 前面要有一段时间|ago=ago needs a length of time before it, as in *two years ago*, and cannot mean one time=ago 前面要有一段时间，如 *two years ago*，不能表示一次;until=until means up to a time, not one time=until 是直到某时，不是一次|once a week · once upon a time|o said like *w*: once|o 读作 *w*：once
       recently|seeing good films;a new flat;a wedding last month|recently means not long ago; soon means not long from now|recently 是不久以前；soon 是不久以后|tomorrow=tomorrow is the day after today, so it never goes with *have seen*, *have moved* or *got married*=tomorrow 是明天，不和 *have seen*、*have moved*、*got married* 连用;soon=soon means a short time from now, not a short time back in the past=soon 是不久以后，不是不久以前|recently · have recently moved|recent + -ly, keeping the t|recent 加 -ly，保留 t
       soon|a bus coming;saying goodbye;darkness coming|soon means in a short time from now; ago means back in the past|soon 是不久以后；ago 是以前|ago=ago means back in the past after a length of time, so it never goes with *will* or *see you*=ago 是若干时间以前，不和 *will*、*see you* 连用;yesterday=yesterday is the day before today, so it never goes with *will* or *see you*=yesterday 是昨天，不和 *will*、*see you* 连用|See you soon! · will come soon|the double o: s-o-o-n|两个 o：s-o-o-n
@@ -127,6 +118,7 @@ const pastTime = vocabularyTopic({
       during|quiet from start to end of a test;falling asleep in a film;going out after the rain stopped|during comes before a noun, as in *during the film*; while comes before an action with a doer|during 后接名词，如 *during the film*；while 后接带主语的动作|while=while comes before a whole action like *I cook*, not before a noun like *the test* or *the rain*=while 后面接 *I cook* 这样的完整动作，不接 *the test*、*the rain* 这样的名词;until=until means up to a time and then stopping, not all through something=until 是到某时为止，不是整个过程当中|during the film · during the night|dur · ing, with u said like *yoo* or *oo*|dur · ing，u 读作 *yoo* 或 *oo*
       while|doing two things at the same time;a call when you were out;watching children when I'm in a shop|while means in the same time as another action; until means up to a time|while 是在另一个动作进行的同时；until 是直到|during=during comes before a noun like *the film*, not before an action like *I cook* or *you were out*=during 后面接 *the film* 这样的名词，不接 *I cook*、*you were out* 这样的动作;until=until means up to the moment something happens and then stopping, not at the same time as it=until 是到某事发生为止，不是和它同时|while I cook · while you were out|wh said like w, and the silent e at the end|wh 读作 w，词尾 e 不发音
       until|waiting for someone to come back;nine o'clock closing;going home when it got dark|until means up to a time and then stopping; since means from a time in the past|until 是到某时为止；since 是从过去某时起|while=while means at the same time as an action, not up to a time and then stopping=while 是与某个动作同时，不是到某时为止;since=since means from a time in the past until now, not up to a time ahead=since 是从过去某时到现在，不是到将来某时为止|until nine o'clock · wait until|one l at the end: un · til|结尾只有一个 l：un · til
+      upon|a story about a little girl;a story about an old man;a cat on a table|upon means on, and starts many stories; during means all through a time|upon 是在……上，常用于故事开头；during 是在……期间|during=during means all through a time, and *once during a time* is not English=during 是在……期间，没有 *once during a time* 的说法;until=until means up to a time, not on=until 是直到，不是在……上|up · on|*up* and *on* in one word|*up* 和 *on* 合成一个词
     `,
   },
 });
@@ -144,34 +136,6 @@ const relatives = vocabularyTopic({
   ),
   prerequisites: ["pre-a1-words-family"],
   words: [
-    word(
-      "uncle uncles",
-      "the brother of your mother or father",
-      "叔叔；舅舅；伯伯",
-      "My mom's brother is my {uncle}. | {Uncle} Jack, my dad's brother, lives on a farm with a lot of cows. | My {uncle} and his wife, my aunt, have two children: my cousins.",
-      "aunt cousin",
-    ),
-    word(
-      "aunt aunts",
-      "the sister of your mother or father",
-      "阿姨；姑姑",
-      "My dad's sister is my {aunt}. | {Aunt} Mary, my mom's sister, gave me a dress for my birthday. | My {aunt} and her husband, my uncle, live in Shanghai.",
-      "uncle cousin",
-    ),
-    word(
-      "cousin cousins",
-      "a child of your uncle or aunt",
-      "堂兄弟姐妹；表兄弟姐妹",
-      "My uncle's son is my {cousin}. | Lily and I are {cousins}: our mothers are sisters.|aunts uncles | My {cousin} Tom is my age. His mother is my aunt.",
-      "aunt uncle",
-    ),
-    word(
-      "parent parents",
-      "a mother or a father",
-      "父亲或母亲",
-      "Your mother and father are your {parents}.|cousins grandparents | Kids, ask your {parents} before you go out: your mom or your dad must say yes.|cousins grandparents | Each child has two {parents}: a mother and a father.|cousins grandparents",
-      "cousin grandparent",
-    ),
     word(
       "grandparent grandparents",
       "the mother or father of your mother or father",
@@ -228,6 +192,13 @@ const relatives = vocabularyTopic({
       "The baby was {born} at two in the morning, so today is her birthday. | My cat was {born} in May, so she is very young. | My little brother was {born} three days ago, so he is only three days old.",
       "married ill",
     ),
+    word(
+      "marry marries marrying",
+      "to become husband and wife",
+      "结婚；嫁；娶",
+      "Will you {marry} me?|wife son | My aunt is going to {marry} a doctor next year. | Tom wants to {marry} Lucy, and she wants to be his wife.|born son",
+      "born wife",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -245,10 +216,6 @@ const relatives = vocabularyTopic({
       ),
     },
     notes: `
-      uncle|a mom's brother;a dad's brother;the husband of an aunt|an uncle is a man, the brother of a parent; an aunt is a woman|uncle 是父母的兄弟，男性；aunt 是女性|aunt=aunt is a woman, the sister of a parent or the wife of an uncle, not a brother=aunt 是女性，是父母的姐妹或叔叔的妻子，不是兄弟;cousin=cousin is a child of your uncle or aunt, not your parent's brother=cousin 是叔叔阿姨的孩子，不是父母的兄弟|my uncle · Uncle Jack|-cle at the end, said like *kl*|结尾 -cle 读作 *kl*
-      aunt|a dad's sister;a mom's sister;the wife of an uncle|an aunt is a woman, the sister of a parent; an uncle is a man|aunt 是父母的姐妹，女性；uncle 是男性|uncle=uncle is a man, the brother of a parent or the husband of an aunt, not a sister=uncle 是男性，是父母的兄弟或阿姨的丈夫，不是姐妹;cousin=cousin is a child of your uncle or aunt, not your parent's sister=cousin 是叔叔阿姨的孩子，不是父母的姐妹|my aunt · Aunt Mary|au, said like *ah* or like *ant*|au 读作 *ah* 或像 *ant*
-      cousin|an uncle's son;mothers who are sisters;someone whose mother is my aunt|a cousin is the child of your uncle or aunt; an aunt is your parent's sister|cousin 是叔叔阿姨的孩子；aunt 是父母的姐妹|aunt=aunt is your parent's sister, one generation older, not the child of your uncle or aunt=aunt 是父母的姐妹，比你大一辈，不是叔叔阿姨的孩子;uncle=uncle is your parent's brother, one generation older, not the child of your uncle or aunt=uncle 是父母的兄弟，比你大一辈，不是叔叔阿姨的孩子|my cousin Tom|ou said like short u: cous · in|ou 读短元音 u：cous · in
-      parent|a mother and a father;a mom or dad saying yes;two for each child|your parents are your mother and father; your grandparents are their parents|parents 是爸爸妈妈；grandparents 是爸爸妈妈的父母|cousin/cousins=cousin is a child of your uncle or aunt, not your mother or father=cousin 是叔叔阿姨的孩子，不是爸爸妈妈;grandparent/grandparents=grandparent is the mother or father of your mother or father, not your own mom or dad=grandparent 是爸爸妈妈的父母，不是自己的爸爸妈妈|ask your parents|par · ent, with -ent at the end|par · ent，结尾是 -ent
       grandparent|a mom's parents;Grandma and Grandpa;six grandchildren|grandparents are your parents' parents; parents are your mother and father|grandparents 是父母的父母；parents 是爸爸妈妈|parent/parents=parent is your own mother or father, not the parents of your mom or dad=parent 是自己的爸爸妈妈，不是爸爸妈妈的父母;cousin/cousins=cousin is a child of your uncle or aunt, not Grandma or Grandpa=cousin 是叔叔阿姨的孩子，不是爷爷奶奶|my grandparents|grand + parent, one word|grand + parent，合成一个词
       son|a brother for a daughter;Tom and his mother;a ten-year-old boy|a son is a boy; a daughter is a girl|son 是儿子；daughter 是女儿|daughter=daughter is a girl or woman, not a boy like Tom=daughter 是女孩或女人，不是 Tom 这样的男孩;wife=wife is the woman a man is married to, not a child=wife 是男人的妻子，不是孩子|a son and a daughter|o said like short u, the same sound as *sun*|o 读短元音 u，和 *sun* 同音
       daughter|Lily and her father;a child who is a doctor;a five-year-old girl|a daughter is a girl; a son is a boy|daughter 是女儿；son 是儿子|son=son is a boy or man, not a girl called *she*=son 是男孩或男人，不是用 *she* 指的女孩;husband=husband is the man a woman is married to, not a child=husband 是女人的丈夫，不是孩子|one daughter · my daughter|a silent gh: daugh · ter|gh 不发音：daugh · ter
@@ -257,6 +224,7 @@ const relatives = vocabularyTopic({
       relative|uncles, aunts and cousins;a mom's cousin;an aunt and two cousins|relatives are all the people in your family; parents are only your mother and father|relatives 是所有亲戚；parents 只指爸爸妈妈|parent/parents=parent is only your mother or father, not uncles, aunts or cousins=parent 只指爸爸妈妈，不包括叔叔、阿姨或堂表兄弟姐妹;son/sons=son is a boy or man in relation to his parents, not uncles, aunts or cousins=son 是儿子，不是叔叔、阿姨或堂表兄弟姐妹|a relative · relatives in Canada|rel · a · tive, with -tive at the end|rel · a · tive，结尾是 -tive
       married|a sister's kind husband;this is my husband;an uncle with no wife|married means having a husband or a wife; born means come into the world|married 是已婚；born 是出生|born=born means coming into the world as a baby, not having a husband or a wife=born 是出生，不是有丈夫或妻子;ill=ill means not well, not having a husband or a wife=ill 是生病，不是有丈夫或妻子|get married · be married|the double r, and -ied at the end|双写 r，结尾是 -ied
       born|a birthday at two in the morning;a young cat born in May;a brother only three days old|born means come into the world as a baby; married means having a husband or a wife|born 是出生；married 是已婚|married=married means having a husband or a wife, not coming into the world=married 是有丈夫或妻子，不是出生;ill=ill means not well, and it does not tell how old someone is or when their birthday is=ill 是生病，不表示几岁或哪天生日|be born in May|always *was born* or *were born*, never *borned*|总是说 *was born* 或 *were born*，没有 *borned*
+      marry|asking someone to be your husband or wife;an aunt and a doctor;Tom and Lucy|marry means to become husband and wife; born means to come into the world|marry 是结婚；born 是出生|born=born is about coming into the world as a baby, not about a husband and a wife=born 是出生，和结婚无关;wife=wife is a woman with a husband, not something you do=wife 是妻子，不是动作;son=son is a boy child, not something you do=son 是儿子，不是动作|mar · ry|two r's, and y changes to i in *marries*|两个 r，*marries* 变 y 为 i
     `,
   },
 });
@@ -324,13 +292,6 @@ const events = vocabularyTopic({
       "win catch",
     ),
     word(
-      "win wins won winning",
-      "to be first or best in a game or race",
-      "赢",
-      "Who {won} the race and got the gold medal?|lost caught | Our team {won} the game, 3 to 0.|lost caught | I hope we {win} tomorrow!",
-      "lose catch",
-    ),
-    word(
       "break breaks broke broken breaking",
       "to make something go into pieces or stop working",
       "打破；弄坏",
@@ -338,25 +299,11 @@ const events = vocabularyTopic({
       "catch win",
     ),
     word(
-      "catch catches caught catching",
-      "to take and hold something that is moving; to get on a bus or train",
-      "接住；赶上",
-      "{Catch} the ball with both hands! | We {caught} the last bus home.|won broke | The cat {caught} a mouse.|won broke",
-      "win break",
-    ),
-    word(
       "drop drops dropped dropping",
       "to let something fall",
       "掉下；使落下",
       "I {dropped} my phone, and now the screen is broken.|caught won | Don't {drop} the eggs! | She {dropped} her ice cream on the floor.|caught won",
       "catch win",
-    ),
-    word(
-      "hurry hurries hurried hurrying",
-      "to do something or go somewhere quickly",
-      "赶快；匆忙",
-      "{Hurry} up! The bus is coming! | We {hurried} to the station.|dropped happened | There's lots of time. Don't {hurry}.",
-      "drop happen",
     ),
   ],
   teaching: {
@@ -382,11 +329,8 @@ const events = vocabularyTopic({
       forget|keys left at home;rain and an umbrella;a birthday|forget means to not remember; lose means to not be able to find a thing|forget 是忘记；lose 是丢失|remember/remembered=remember means keeping something in your mind, the opposite of forget=remember 是记得，和 forget 意思相反;lose/lost=lose means you cannot find a thing any more, not that it went out of your mind=lose 是东西找不到了，不是忘记|forget your keys · forget to take|the past is *forgot*, and the t doubles in *forgetting*|过去式是 *forgot*，*forgetting* 双写 t
       remember|a name from last year;a first day at school;closing the window|remember means to keep in your mind; forget means to not remember|remember 是记得；forget 是忘记|forget=forget means not keeping something in your mind, the opposite of remember=forget 是忘记，和 remember 意思相反;lose=lose means not being able to find a thing, not keeping something in your mind=lose 是丢东西，不是记在心里|remember to close · remember my name|re · mem · ber, with -ber at the end|re · mem · ber，结尾是 -ber
       lose|a bag on a bus;a score of 0 to 3;a ticket for a train|lose means to not have something any more, or to not win; win is the opposite|lose 是丢失或输掉；win 意思相反|win/won=win means being first or scoring more, not losing a thing or scoring less=win 是第一名或得分多，不是丢东西或得分少;catch/caught=catch means taking and holding something moving, not losing it=catch 是接住移动的东西，不是丢失|lose a game · lose your ticket|one o, not *loose*: lose, lost|只有一个 o，不是 *loose*：lose、lost
-      win|a gold medal;3 to 0;hoping for tomorrow|win means to be first or score more; lose is the opposite|win 是赢；lose 是输|lose/lost=lose means scoring less or not being first, the opposite of win=lose 是得分少或没得第一，和 win 意思相反;catch/caught=catch means taking and holding something moving, not being first in a game or race=catch 是接住移动的东西，不是比赛得第一|win a race · win the game|the past is *won*, said like *one*|过去式是 *won*，读音和 *one* 一样
       break|a glass in pieces;a phone that doesn't work;an arm after a fall|break means to make something go into pieces or stop working; catch means to take and hold|break 是打破、弄坏；catch 是接住|catch/caught=catch means taking and holding something moving, not making it go into pieces or stop working=catch 是接住移动的东西，不是把它打碎或弄坏;win/won=win means being first in a game, not making something go into pieces=win 是比赛得第一，不是把东西打碎|break the glass · broken phone|*broke*, then *broken*|过去式 *broke*，过去分词 *broken*
-      catch|a ball and both hands;the last bus home;a cat and a mouse|catch means to take and hold something moving, or to get on a bus; win means to be first|catch 是接住或赶上；win 是赢|win/won=win means being first in a game or race, not taking and holding a ball or a mouse=win 是比赛得第一，不是接住球或抓住老鼠;break/broke=break means making something go into pieces, not taking and holding it=break 是把东西打碎，不是接住它|catch the ball · catch a bus|tch at the end, and the past is *caught*|结尾是 tch，过去式是 *caught*
       drop|a broken screen;eggs;ice cream on the floor|drop means to let something fall; catch means to take and hold it|drop 是失手掉下；catch 是接住|catch/caught=catch means taking and holding something, the opposite of letting it fall=catch 是接住东西，和让它掉下去正相反;win/won=win means being first in a game, not letting something fall=win 是比赛得第一，不是让东西掉下去|drop the eggs · drop it on the floor|the p doubles: dropped, dropping|p 要双写：dropped、dropping
-      hurry|a bus coming;going quickly to a station;having lots of time|hurry means to go or do something quickly; drop means to let something fall|hurry 是赶快；drop 是失手掉下|drop/dropped=drop means letting something fall, not going quickly=drop 是让东西掉下去，不是赶快走;happen/happened=happen means to take place, and a person cannot happen to a station=happen 是发生，人不能“发生”到车站|Hurry up! · hurry to the station|the double r, and y becomes ie: hurried|双写 r，y 变 ie：hurried
     `,
   },
 });
@@ -483,13 +427,6 @@ const weekend = vocabularyTopic({
       "This film is {boring}. Let's watch another one. | The lesson was so {boring} that I fell asleep. | I don't like {boring} books.",
       "bored interesting",
     ),
-    word(
-      "interesting",
-      "making you want to know more",
-      "有趣的",
-      "This book is very {interesting}. I can't stop reading it. | The museum was {interesting}, and we learned a lot. | That's a really {interesting} idea: tell me more!",
-      "boring bored",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -518,7 +455,6 @@ const weekend = vocabularyTopic({
       crowd|a football game;not being able to see a singer;people at the beach in summer|a crowd is a lot of people together; a gallery is a building|crowd 是一大群人；gallery 是建筑|gallery=gallery is a building with paintings, not a lot of people together=gallery 是放画的建筑，不是一大群人;tent=tent is a small cloth house, not a lot of people together=tent 是小布帐篷，不是一大群人|a big crowd · crowds of people|ow said like *now*|ow 和 *now* 里的一样
       bored|nothing to do;a long meeting;wanting to play a game|bored is how a person feels; boring describes the thing|bored 描述人的感受；boring 描述事物|boring=boring describes a thing like a film or a lesson, not how a person feels=boring 描述电影、课这类事物，不描述人的感受;interesting=interesting means making you want to know more, the opposite of feeling there is nothing to do=interesting 是让人想多了解，和觉得无事可做正相反|I'm bored · feel bored|-ed at the end for the feeling|表示感受的结尾是 -ed
       boring|watching another film;falling asleep in a lesson;books I don't like|boring describes a thing; bored describes a person|boring 描述事物；bored 描述人|bored=bored describes how a person feels, not a film, a lesson or a book=bored 描述人的感受，不描述电影、课或书;interesting=interesting describes something you want to know more about, the opposite of boring=interesting 描述让人想多了解的东西，和 boring 意思相反|a boring film · so boring that|-ing at the end for the thing|表示事物的结尾是 -ing
-      interesting|a book I can't stop reading;learning a lot in a museum;wanting to hear more|interesting means making you want to know more; boring is the opposite|interesting 是有趣、让人想多了解；boring 意思相反|boring=boring means not interesting, the opposite of making you want to know more=boring 是乏味，和让人想多了解正相反;bored=bored describes how a person feels, not a book, a museum or an idea=bored 描述人的感受，不描述书、博物馆或想法|very interesting · an interesting idea|in · ter · est · ing, with the middle e often quiet|in · ter · est · ing，中间的 e 常常读得很轻
     `,
   },
 });

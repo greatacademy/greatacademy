@@ -708,14 +708,6 @@ const qualities = vocabularyTopic({
       "clever wise",
     ),
     word(
-      "clever cleverer cleverest",
-      "quick at learning and understanding",
-      "聪明的；机灵的",
-      "What a {clever} answer! You worked out the puzzle so quickly. | She's the {cleverest} girl in the class. She always gets full marks.|bravest kindest | My little brother is {clever}. He can already read, and he's only four.",
-      "brave kind",
-      "intelligent wise",
-    ),
-    word(
       "wise wiser wisest",
       "able to make good decisions because of knowledge and experience",
       "明智的；有智慧的",
@@ -800,7 +792,6 @@ const qualities = vocabularyTopic({
     notes: `
       creative|painting, songs and her own clothes;something new for a poster;new things of their own in art class|creative means good at new ideas and making things; confident means sure of yourself|creative 是有创造力的；confident 是自信的|confident=confident means sure you can do something well, not good at making new things=confident 是相信自己能做好，不是擅长创造新东西;responsible=responsible means able to be trusted, not good at new ideas=responsible 是可靠负责的，不是擅长新点子|cre · a · tive|create + -ive, dropping the e|create 去 e 加 -ive
       intelligent|dolphins learning tricks quickly;learning quickly without always working hard;questions showing quick understanding|intelligent means able to learn and understand quickly; creative means good at new ideas|intelligent 是聪明、理解快；creative 是有创造力|creative=creative means good at making new things, not quick at learning and understanding=creative 是擅长创造，不是学得快、理解快;confident=confident means sure of yourself, not quick at understanding=confident 是自信的，不是理解得快|in · tel · li · gent|double l, and -ent at the end|双写 l，结尾是 -ent
-      clever|a puzzle worked out quickly;full marks every time;reading at four|clever means quick at learning; kind means nice to others|clever 是聪明机灵；kind 是善良的|brave/bravest=brave means not afraid of danger, not quick at learning=brave 是勇敢的，不是学得快;kind/kindest=kind means nice and helpful to others, not quick at learning=kind 是善良的，不是学得快|clev · er|clever, cleverer, cleverest|比较级 cleverer，最高级 cleverest
       wise|an old man people ask for advice;an umbrella on a rainy day;swimming after a big meal|wise means making good decisions from experience; clever means quick at learning|wise 是明智的、有智慧的；clever 是学得快|brave=brave means not afraid of danger, not making good decisions=brave 是不怕危险，不是做出明智的决定;kind=kind means nice to others, not making good decisions from experience=kind 是对人好，不是凭经验做出好决定|wise|the noun is *wisdom*, with the i said short|名词 *wisdom* 里 i 读短音
       talent|music she was born with;young people who sing or dance well;singing, dancing and painting|a talent is a natural ability; effort is hard work you do|talent 是天赋；effort 是努力|effort/efforts=effort is the hard work you put in, not an ability you were born with=effort 是付出的努力，不是天生的能力;memory/memories=memory is remembering things, not a natural skill such as music or dance=memory 是记忆，不是音乐、舞蹈这样的天赋|tal · ent|a talent for something, with *for*|a talent for…，用 for
       talented|a singer born with a wonderful voice;young dancers born to dance;pictures that look real|talented means having a natural ability; confident means sure of yourself|talented 是有天赋的；confident 是自信的|confident=confident means feeling sure, not having a natural ability=confident 是感到有把握，不是有天赋;brave=brave means not afraid of danger, not born with a skill=brave 是勇敢的，不是生来有某种本领|tal · ent · ed|talent + -ed; talented at or in something|talent 加 -ed
@@ -976,13 +967,6 @@ const linking = vocabularyTopic({
       "must will",
     ),
     word(
-      "whose",
-      "a word that asks or tells who something belongs to",
-      "谁的",
-      "{Whose} bag is this? I want to give it back to its owner. | That's the girl {whose} father is a pilot. | I don't know {whose} phone this is.",
-      "whom which",
-    ),
-    word(
       "whom",
       "who, used after words such as to, with and for",
       "谁（宾格）",
@@ -1067,7 +1051,6 @@ const linking = vocabularyTopic({
     notes: `
       within|two days before Friday;walking distance of my house;a week or sooner|within means inside a time or distance, not later; during means at some time in a period|within 是在……之内；during 是在……期间|toward=toward means in the direction of a place, not inside a time limit=toward 是朝着某处，不是在时限之内;during=during means at some time while something is happening, not before a time limit ends=during 是在某事进行期间，不是在期限到之前|with · in|with + in, one word|with 加 in，写成一个词
       might|rain that may come later;a party I'm not sure about;home or work|might shows that something is possible; must shows that it is necessary or certain|might 表示可能；must 表示必须或肯定|must=must shows that something is necessary or that you are sure, not that it is only possible=must 表示必须或很肯定，不是仅仅有可能;will=will shows that something is sure to happen, not only possible=will 表示一定会发生，不是只是可能|might|might + verb with no -s and no to: it might rain|might 后接动词原形，不加 to
-      whose|a bag given back to its owner;a girl and her pilot father;a phone that belongs to someone|whose asks or tells who something belongs to; whom is the person something is done to|whose 问或说明属于谁；whom 是动作的对象|whom=whom is the person after to, with or for, not the owner of something=whom 是介词后面的“谁”，不是东西的主人;which=which asks you to choose from a group, not who owns something=which 是在几个中选一个，不是问谁的东西|whose|*whose* says who owns it; *who's* is *who is*|*whose* 表示归属；*who's* = who is
       whom|a letter sent to someone;a man she works with;a person met at the party|whom is who after a word like to or with; whose is about who owns something|whom 是宾格的“谁”；whose 是“谁的”|whose=whose asks who owns something, not the person after to or with=whose 问东西是谁的，不是介词后面的人;whether=whether shows two possible answers, not a person=whether 表示两种可能，不是指人|whom|to whom · with whom · for whom|to whom、with whom 等
       although|rain and still a walk;a film enjoyed though much too long;a ten-year-old playing piano beautifully|although joins a surprising idea inside one sentence; because gives a reason|although 引出意外，在同一句里连接；because 给出原因|because=because gives the reason for something, not a surprising idea that goes against it=because 给出原因，不是引出相反的意外;unless=unless means except if, not a surprise that is already true=unless 是“除非”，不是已经发生的意外|al · though|one l: al-, and ough said like *oh*|只有一个 l；ough 读作 *oh*
       though|a small flat I still like;finishing homework while tired;a hard test that everyone passed|though means although, and can also end a sentence; because gives a reason|though 是“虽然”，还可放在句末；because 给出原因|because=because gives the reason, not a surprising idea=because 给出原因，不是意外的转折;unless=unless means except if, not although=unless 是“除非”，不是“虽然”|though|even though · …, though. at the end|even though；也可放句末

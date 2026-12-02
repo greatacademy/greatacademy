@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 139 个知识点（词汇 110 个，语法 16 个，写作 13 个）· 1329 个词条，本级结束时累计 3573 个
+- **规模：** 10 个单元 · 139 个知识点（词汇 110 个，语法 16 个，写作 13 个）· 1329 个词条，本级结束时累计 3677 个
 
 ## 目标
 
@@ -64,7 +64,7 @@
 - `b2-words-skills` 技能 (12): expertise, competence, skilled, unskilled, versatile, innovative, resourceful, diligent, adaptable, analytical, persuasive, decisive
 - `b2-words-success` 成功与失败 (12): achieve (achieves, achieved, achieving), achievement (achievements), accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
 - `b2-words-linking-2` 时间与顺序词 (13): regardless, accordingly, subsequently, previously, initially, ultimately, eventually, currently, presumably, apparently, evidently, undoubtedly, seldom
-- `b2-words-quantity` 描述数量 (13): abundant, scarce, sufficient, insufficient, adequate, excessive, substantial, minimal, several, numerous, countless, enormous, modest
+- `b2-words-quantity` 描述数量 (13): abundant, scarce, sufficient, insufficient, adequate, excessive, substantial, minimal, numerous, countless, enormous, modest, several
 
 **语法**
 
@@ -122,7 +122,7 @@
 - `b2-words-sustainability` 可持续性 (12): sustainability, recyclable, biodegradable, disposable, eco-friendly, consumerism, upcycle (upcycles, upcycled, upcycling), durable, reusable, wasteful, thrifty, frugal
 - `b2-words-farming` 农业与食物 (12): agriculture, agricultural, crop (crops), harvest (harvests, harvested, harvesting), irrigation, pesticide (pesticides), fertilizer (fertilizers), livestock, cattle, dairy, yield (yields, yielded, yielding), famine (famines)
 - `b2-words-environmental-action` 政策与行动 (12): regulation (regulations), regulate (regulates, regulated, regulating), enforce (enforces, enforced, enforcing), impose (imposes, imposed, imposing), incentive (incentives), initiative (initiatives), pledge (pledges, pledged, pledging), commitment (commitments), commit (commits, committed, committing), agreement (agreements), summit (summits), activist (activists)
-- `b2-words-disasters` 自然灾害 (12): catastrophe (catastrophes), catastrophic, devastate (devastates, devastated, devastating), shelter (shelters), evacuate (evacuates, evacuated, evacuating), evacuation, aftermath, casualty (casualties), debris, landslide (landslides), avalanche (avalanches), cyclone (cyclones)
+- `b2-words-disasters` 自然灾害 (12): catastrophe (catastrophes), catastrophic, devastate (devastates, devastated, devastating), shelter (shelters), evacuate (evacuates, evacuated, evacuating), evacuation (evacuations), aftermath, casualty (casualties), debris, landslide (landslides), avalanche (avalanches), cyclone (cyclones)
 - `b2-words-water` 水 (12): freshwater, groundwater, reservoir (reservoirs), dam (dams), flooding, scarcity, drinkable, purify (purifies, purified, purifying), filter (filters, filtered, filtering), sanitation, desalination, tide (tides)
 - `b2-words-cause-and-effect` 因果 (12): contribute (contributes, contributed, contributing), contribution (contributions), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), influence (influences, influenced, influencing), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` 地球的未来 (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
@@ -305,12 +305,12 @@
 - `b2-words-psychology` 心理学 (12): psychologist (psychologists), psychological, subconscious, conscious, consciousness, instinct (instincts), instinctive, cognition, behavioral, temperament (temperaments), disposition (dispositions), mindset (mindsets)
 - `b2-words-strong-feelings` 强烈的情感 (12): overwhelmed, ecstatic, thrilled, delighted, furious, irritated, satisfied, dissatisfied, resentful, nostalgic, envious, desperate
 - `b2-words-decisions` 做决定 (12): deliberate (deliberates, deliberated, deliberating), hesitate (hesitates, hesitated, hesitating), hesitation, impulse (impulses), rational, irrational, intuition, intuitive, judgment (judgments), preference (preferences), alternative (alternatives), trade-off (trade-offs)
-- `b2-words-behavior` 习惯与行为 (12): misbehave (misbehaves, misbehaved, misbehaving), conduct (conducts), tendency (tendencies), tend (tends, tended, tending), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
-- `b2-words-memory-and-sleep` 记忆与睡眠 (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert (alerter, alertest), refreshed
+- `b2-words-behavior` 习惯与行为 (12): misbehave (misbehaves, misbehaved, misbehaving), conduct, tendency (tendencies), tend (tends, tended, tending), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
+- `b2-words-memory-and-sleep` 记忆与睡眠 (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert, refreshed
 - `b2-words-bonds` 情感纽带 (12): bond (bonds), companionship, rapport, reconcile (reconciles, reconciled, reconciling), reconciliation, mutual, betray (betrays, betrayed, betraying), betrayal (betrayals), loyalty, jealousy, dependable, estranged
-- `b2-words-motivation` 动机 (13): intrinsic, extrinsic, purposeful, fulfillment, satisfaction, recognition, self-motivated, apathy, apathetic, complacent, inspiration (inspirations), enthusiasm, struggle (struggles, struggled, struggling)
+- `b2-words-motivation` 动机 (13): intrinsic, extrinsic, purposeful, fulfillment, satisfaction, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm, struggle (struggles, struggled, struggling)
 - `b2-words-body-language` 肢体语言 (13): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent, impression (impressions)
-- `b2-words-wellbeing` 身心健康 (12): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, balance (balances), harmony (harmonies), tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
+- `b2-words-wellbeing` 身心健康 (12): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, balance, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
 - `b2-words-personality-types` 性格类型 (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
 - `b2-words-academic-adjectives` 权衡观点 (12): fundamental, crucial, vital, integral, inherent, prominent, predominant, relevant, irrelevant, comprehensive, extensive, explicit
 

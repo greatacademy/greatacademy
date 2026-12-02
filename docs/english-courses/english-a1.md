@@ -6,11 +6,11 @@
 - **Level:** CEFR A1, for learners of English as a foreign language
 - **Prerequisite(s):** Pre-A1, or knowing its words and sentences with *be*, *have* and *can*
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 73 topics (43 of vocabulary, 19 of grammar, 11 of writing) · 491 headwords, 655 by the end of the level
+- **Size:** 12 units · 82 topics (52 of vocabulary, 19 of grammar, 11 of writing) · 579 headwords, 743 by the end of the level
 
 ## Aim
 
-By the end of A1 a learner can understand and use familiar everyday expressions and very basic sentences, introduce themselves and others, and ask and answer questions about where they live, people they know and things they have (CEFR A1). They know about 600 words, read short texts on everyday themes, and write sentences, questions and, from the library unit on, short notes, postcards and descriptions.
+By the end of A1 a learner can understand and use familiar everyday expressions and very basic sentences, introduce themselves and others, and ask and answer questions about where they live, people they know and things they have (CEFR A1). They know about 740 words, every word of the Ministry of Education's level 2 among them, read short texts on everyday themes, and write sentences, questions and, from the library unit on, short notes, postcards and descriptions.
 
 The grammar is the present: the present simple with its third-person *-s*, its negatives and questions, and the present continuous; then countable and uncountable nouns, *there is*, prepositions of place and time, and *was* and *were*. These are the points where Chinese speakers most often go wrong: Chinese verbs do not change for the person or the time, questions keep the order of statements, and nouns do not mark one or many.
 
@@ -29,6 +29,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a1-words-feelings` How I Feel (12): feel (feels, felt, feeling), fine, well, okay, great (greater, greatest), tired, sick, angry, afraid, now, again, hate (hates, hated, hating)
 - `a1-words-everyday-words` Everyday Words (12): thing (things), place (places), person, life, idea (ideas), part (parts), cry (cries, cried, crying), high (higher, highest), low (lower, lowest), sure, ready, real
 - `a1-words-little-words-3` Little Words 3 (9): as, let's, each, alone, onto, oh, wow, hey, yeah
+- `a1-words-family-and-names` Family and Names (11): aunt (aunts), uncle (uncles), cousin (cousins), parent (parents), kid (kids), miss (misses, missed, missing), Mr, Mrs, Ms, dear, whose
+- `a1-words-feeling-well-and-safe` Feeling Well and Safe (11): careful, excited, interesting, worry (worries, worried, worrying), hurt (hurts, hurting), ill, safe (safer, safest), OK, hurry (hurries, hurried, hurrying), should, hard (harder, hardest)
 
 **Grammar**
 
@@ -72,8 +74,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `a1-words-time` Telling the Time (12): time (times), clock (clocks), o'clock, half (halves), quarter (quarters), past, minute (minutes), hour (hours), week (weeks), weekend (weekends), late, early
-- `a1-words-days` Days of the Week (10): Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, month (months), next, last
+- `a1-words-time` Telling the Time (12): time (times), clock (clocks), o'clock, half (halves), quarter (quarters), past, minute (minutes), hour (hours), week (weeks), weekend (weekends), late (later, latest), early (earlier, earliest)
+- `a1-words-days` Days of the Week (10): Monday (Mondays), Tuesday (Tuesdays), Wednesday (Wednesdays), Thursday (Thursdays), Friday (Fridays), Saturday (Saturdays), Sunday (Sundays), month (months), next, last
 - `a1-words-months` Months (12): January, February, March, April, May, June, July, August, September, October, November, December
 - `a1-words-dates` Dates and Birthdays (12): sixty, seventy, eighty, ninety, zero, first, second (seconds), third, fourth, fifth, birthday (birthdays), date (dates)
 - `a1-words-ordinals` Sixth to Thirtieth (9): sixth, seventh, eighth, ninth, tenth, eleventh, twelfth, twentieth, thirtieth
@@ -99,9 +101,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a1-words-food` Food (12): food (foods), fruit (fruits), vegetable (vegetables), meat (meats), chicken (chickens), rice, bread (breads), egg (eggs), apple (apples), banana (bananas), potato (potatoes), tomato (tomatoes)
-- `a1-words-drinks` Drinks (12): water, milk, juice, tea, coffee, cup (cups), glass (glasses), bottle (bottles), drink (drinks, drank, drunk, drinking), hungry (hungrier, hungriest), thirsty, cake (cakes)
+- `a1-words-drinks` Drinks (12): water, milk, juice (juices), tea (teas), coffee (coffees), cup (cups), glass (glasses), bottle (bottles), drink (drinks, drank, drunk, drinking), hungry (hungrier, hungriest), thirsty (thirstier, thirstiest), cake (cakes)
 - `a1-words-meals` Meals (12): some, any, much, lot (lots), bowl (bowls), plate (plates), spoon (spoons), fork (forks), knife (knives), table (tables), cook (cooks, cooked, cooking), kitchen (kitchens)
-- `a1-words-favorite-foods` Favorite Foods (12): sandwich (sandwiches), pizza (pizzas), noodle (noodles), dumpling (dumplings), soup (soups), salad (salads), ice, cream, candy (candies), cookie (cookies), sugar, salt
+- `a1-words-favorite-foods` Favorite Foods (12): sandwich (sandwiches), pizza (pizzas), noodle (noodles), dumpling (dumplings), soup (soups), salad (salads), ice, cream (creams), candy (candies), cookie (cookies), sugar (sugars), salt (salts)
 
 **Grammar**
 
@@ -124,9 +126,10 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `a1-words-clothes` Clothes (12): clothes, shirt (shirts), T-shirt (t-shirts), dress (dresses), skirt (skirts), pants, shoe (shoes), sock (socks), hat (hats), coat (coats), jacket (jackets), wear (wears, wore, worn, wearing)
+- `a1-words-clothes` Clothes (12): clothes, shirt (shirts), T-shirt (T-shirts), dress (dresses), skirt (skirts), pants, shoe (shoes), sock (socks), hat (hats), coat (coats), jacket (jackets), wear (wears, wore, worn, wearing)
 - `a1-words-shopping` Shopping (12): shop (shops, shopped, shopping), buy (buys, bought, buying), sell (sells, sold, selling), money, dollar (dollars), cheap (cheaper, cheapest), expensive, price (prices), store (stores), pay (pays, paid, paying), size (sizes), try (tries, tried, trying)
 - `a1-words-at-the-shop` Which One? (11): want (wants, wanted, wanting), would (I'd, wouldn't), new (newer, newest), another, other (others), same, different, only, all, more, most
+- `a1-words-clothes-toys-and-gifts` Clothes, Toys and Gifts (9): cap (caps), shorts, sweater (sweaters), trousers, pair (pairs), box (boxes), candle (candles), doll (dolls), schoolbag (schoolbags)
 
 **Grammar**
 
@@ -150,8 +153,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a1-words-home` Rooms (12): house (houses), room (rooms), bedroom (bedrooms), bathroom (bathrooms), door (doors), window (windows), wall (walls), floor (floors), garden (gardens), apartment (apartments), stairs, roof (roofs)
-- `a1-words-things-at-home` Things at Home (12): sofa (sofas), lamp (lamps), picture (pictures), TV, computer (computers), toy (toys), cupboard (cupboards), between, behind, near, front, large (larger, largest)
+- `a1-words-things-at-home` Things at Home (12): sofa (sofas), lamp (lamps), picture (pictures), TV (TVs), computer (computers), toy (toys), cupboard (cupboards), between, behind, near (nearer, nearest), front (fronts), large (larger, largest)
 - `a1-words-housework` Housework (10): clean (cleans, cleaned, cleaning, cleaner, cleanest), wash (washes, washed, washing), help (helps, helped, helping), dish (dishes), make (makes, made, making), put (puts, putting), use (uses, used, using), dirty (dirtier, dirtiest), own (owns, owned, owning), towel (towels)
+- `a1-words-around-the-house` Around the House (10): light (lights), fan (fans), toilet (toilets), chore (chores), sweep (sweeps, swept, sweeping), tidy (tidies, tidied, tidying, tidier, tidiest), share (shares, shared, sharing), cut (cuts, cutting), top (tops), middle
 
 **Grammar**
 
@@ -175,7 +179,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a1-words-sports-and-music` Sports and Music (13): sport (sports), game (games), ball (balls), music, song (songs), dance (dances, danced, dancing), sing (sings, sang, sung, singing), ride (rides, rode, ridden, riding), bike (bikes), football, basketball, movie (movies), film (films)
-- `a1-words-hobbies` Hobbies (12): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite, team (teams), park (parks), free
+- `a1-words-hobbies` Hobbies (12): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite (favorites), team (teams), park (parks), free (freer, freest)
 - `a1-words-parties` Parties (10): party (parties), gift (gifts), invite (invites, invited, inviting), concert (concerts), club (clubs), enjoy (enjoys, enjoyed, enjoying), laugh (laughs, laughed, laughing), chess, drum (drums), kite (kites)
 - `a1-words-actions` Saying and Thinking (12): say (says, said, saying), tell (tells, told, telling), think (thinks, thought, thinking), hear (hears, heard, hearing), talk (talks, talked, talking), stay (stays, stayed, staying), hope (hopes, hoped, hoping), let (lets, letting), begin (begins, began, begun, beginning), end (ends, ended, ending), wish (wishes, wished, wishing), move (moves, moved, moving)
 
@@ -202,6 +206,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a1-words-school-subjects` School Subjects (12): math, science (sciences), art (arts), history, class (classes), lesson (lessons), subject (subjects), test (tests), learn (learns, learned, learning), teach (teaches, taught, teaching), easy (easier, easiest), difficult
 - `a1-words-schoolwork` Schoolwork (12): student (students), question (questions), answer (answers, answered, answering), ask (asks, asked, asking), word (words), page (pages), paper (papers), spell (spells, spelled, spelling), understand (understands, understood, understanding), know (knows, knew, known, knowing), right, wrong
 - `a1-words-little-words-2` Little Words 2 (11): which, because, so, if, than, something, someone, anything, nothing, everyone, everything
+- `a1-words-school-life` School Life (10): blackboard (blackboards), playground (playgrounds), study (studies, studied, studying), PE, ping-pong, exercise (exercises, exercised, exercising), letter (letters), win (wins, won, winning), catch (catches, caught, catching), welcome (welcomes, welcomed, welcoming)
 
 **Grammar**
 
@@ -248,10 +253,12 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `a1-words-weather` Weather (12): weather, sun (suns), sunny (sunnier, sunniest), rain (rains, rained, raining), rainy, snow (snows, snowed, snowing), snowy, wind (winds), windy, cloud (clouds), cloudy, cold (colder, coldest)
+- `a1-words-weather` Weather (12): weather, sun (suns), sunny (sunnier, sunniest), rain (rains, rained, raining), rainy (rainier, rainiest), snow (snows, snowed, snowing), snowy (snowier, snowiest), wind (winds), windy (windier, windiest), cloud (clouds), cloudy (cloudier, cloudiest), cold (colder, coldest)
 - `a1-words-seasons` Seasons (11): hot (hotter, hottest), warm (warmer, warmest), cool (cooler, coolest), season (seasons), spring (springs), summer (summers), fall (falls, fell, fallen, falling), winter (winters), sky (skies), umbrella (umbrellas), outside
-- `a1-words-nature` Nature (12): tree (trees), flower (flowers), grass, river (rivers), mountain (mountains), sea (seas), lake (lakes), hill (hills), leaf (leaves), beach (beaches), island (islands), forest (forests)
-- `a1-words-wild-animals` Wild Animals (12): lion (lions), tiger (tigers), elephant (elephants), monkey (monkeys), bear (bears), snake (snakes), sheep, zoo (zoos), panda (pandas), giraffe (giraffes), wild, insect (insects)
+- `a1-words-nature` Nature (12): tree (trees), flower (flowers), grass (grasses), river (rivers), mountain (mountains), sea (seas), lake (lakes), hill (hills), leaf (leaves), beach (beaches), island (islands), forest (forests)
+- `a1-words-wild-animals` Wild Animals (12): lion (lions), tiger (tigers), elephant (elephants), monkey (monkeys), bear (bears), snake (snakes), sheep, zoo (zoos), panda (pandas), giraffe (giraffes), wild (wilder, wildest), insect (insects)
+- `a1-words-the-sky-and-the-world` The Sky and the World (10): air, earth, moon (moons), star (stars), space, astronaut (astronauts), robot (robots), world (worlds), internet, China
+- `a1-words-plants-pets-and-autumn` Plants, Pets and Autumn (9): plant (plants, planted, planting), bee (bees), tail (tails), pet (pets), cute (cuter, cutest), fire (fires), autumn (autumns), grape (grapes), little (less, least)
 
 **Grammar**
 
@@ -274,8 +281,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a1-words-jobs` Jobs (12): job (jobs), doctor (doctors), nurse (nurses), farmer (farmers), driver (drivers), police, officer (officers), worker (workers), office (offices), hospital (hospitals), farm (farms), factory (factories)
-- `a1-words-describing-people` Describing People (12): young (younger, youngest), tall (taller, tallest), short (shorter, shortest), beautiful, kind (kinder, kindest), funny (funnier, funniest), friendly, busy (busier, busiest), nice (nicer, nicest), smile (smiles, smiled, smiling), also, both
+- `a1-words-describing-people` Describing People (12): young (younger, youngest), tall (taller, tallest), short (shorter, shortest), beautiful, kind (kinder, kindest), funny (funnier, funniest), friendly (friendlier, friendliest), busy (busier, busiest), nice (nicer, nicest), smile (smiles, smiled, smiling), also, both
 - `a1-words-work-actions` Work Actions (10): build (builds, built, building), drive (drives, drove, driven, driving), fix (fixes, fixed, fixing), grow (grows, grew, grown, growing), carry (carries, carried, carrying), wait (waits, waited, waiting), call (calls, called, calling), meet (meets, met, meeting), keep (keeps, kept, keeping), show (shows, showed, shown, showing)
+- `a1-words-what-people-are-like` What People Are Like (9): clever (cleverer, cleverest), famous, healthy (healthier, healthiest), helpful, lovely (lovelier, loveliest), wonderful, strong (stronger, strongest), thin (thinner, thinnest), heavy (heavier, heaviest)
 
 **Grammar**
 
@@ -300,6 +308,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `a1-words-town` Town (12): town (towns), street (streets), road (roads), bus (buses), car (cars), train (trains), station (stations), bank (banks), restaurant (restaurants), hotel (hotels), museum (museums), map (maps)
 - `a1-words-directions` Directions (12): left, turn (turns, turned, turning), straight, stop (stops, stopped, stopping), cross (crosses, crossed, crossing), corner (corners), far (farther, farthest), way (ways), ticket (tickets), travel (travels, traveled, traveling), visit (visits, visited, visiting), plane (planes)
 - `a1-words-trips` Trips (11): trip (trips), holiday (holidays), airport (airports), bridge (bridges), boat (boats), ship (ships), taxi (taxis), arrive (arrives, arrived, arriving), leave (leaving), fast (faster, fastest), slow (slower, slowest)
+- `a1-words-time-and-places` Then, Next and Where (9): age (ages), ago, tomorrow, yesterday, will (won't, I'll, you'll, he'll, she'll, we'll, they'll, it'll), hometown (hometowns), cinema (cinemas), supermarket (supermarkets), beside
 
 **Grammar**
 
@@ -327,6 +336,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `a1-words-feelings` | vocabulary | 1 | none |
 | `a1-words-everyday-words` | vocabulary | 1 | none |
 | `a1-words-little-words-3` | vocabulary | 1 | `a1-words-everyday-words` |
+| `a1-words-family-and-names` | vocabulary | 1 | `a1-words-about-me` |
+| `a1-words-feeling-well-and-safe` | vocabulary | 1 | `a1-words-feelings` |
 | `present-simple` | grammar | 1 | `the-verb-be`, `a1-words-about-me` |
 | `a1-words-my-day` | vocabulary | 2 | none |
 | `a1-words-times-of-day` | vocabulary | 2 | none |
@@ -352,12 +363,14 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `a1-words-clothes` | vocabulary | 5 | none |
 | `a1-words-shopping` | vocabulary | 5 | none |
 | `a1-words-at-the-shop` | vocabulary | 5 | none |
+| `a1-words-clothes-toys-and-gifts` | vocabulary | 5 | `a1-words-clothes` |
 | `present-continuous` | grammar | 5 | `the-verb-be`, `a1-words-clothes` |
 | `how-much-and-how-many` | grammar | 5 | `countable-and-uncountable-nouns`, `a1-words-shopping` |
 | `writing-what-people-are-wearing` | writing | 5 | `present-continuous`, `writing-capitals-and-periods` |
 | `a1-words-home` | vocabulary | 6 | none |
 | `a1-words-things-at-home` | vocabulary | 6 | none |
 | `a1-words-housework` | vocabulary | 6 | none |
+| `a1-words-around-the-house` | vocabulary | 6 | `a1-words-housework` |
 | `there-is-and-there-are` | grammar | 6 | `plural-nouns-with-s`, `a1-words-home` |
 | `prepositions-of-place` | grammar | 6 | `in-on-and-under`, `a1-words-things-at-home` |
 | `writing-about-a-room` | writing | 6 | `there-is-and-there-are`, `prepositions-of-place` |
@@ -370,6 +383,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `a1-words-school-subjects` | vocabulary | 8 | none |
 | `a1-words-schoolwork` | vocabulary | 8 | none |
 | `a1-words-little-words-2` | vocabulary | 8 | none |
+| `a1-words-school-life` | vocabulary | 8 | `a1-words-schoolwork` |
 | `present-simple-negatives` | grammar | 8 | `third-person-s` |
 | `present-simple-questions` | grammar | 8 | `third-person-s` |
 | `writing-questions` | writing | 8 | `present-simple-questions`, `questions-with-be` |
@@ -382,16 +396,20 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `a1-words-seasons` | vocabulary | 10 | none |
 | `a1-words-nature` | vocabulary | 10 | none |
 | `a1-words-wild-animals` | vocabulary | 10 | none |
+| `a1-words-the-sky-and-the-world` | vocabulary | 10 | `a1-words-nature` |
+| `a1-words-plants-pets-and-autumn` | vocabulary | 10 | `a1-words-wild-animals` |
 | `it-for-weather` | grammar | 10 | `present-continuous`, `a1-words-weather` |
 | `writing-a-postcard` | writing | 10 | `it-for-weather`, `writing-a-short-note` |
 | `a1-words-jobs` | vocabulary | 11 | none |
 | `a1-words-describing-people` | vocabulary | 11 | none |
 | `a1-words-work-actions` | vocabulary | 11 | none |
+| `a1-words-what-people-are-like` | vocabulary | 11 | `a1-words-describing-people` |
 | `was-and-were` | grammar | 11 | `the-verb-be`, `a1-words-jobs` |
 | `writing-about-a-person` | writing | 11 | `third-person-s`, `have-and-has`, `a1-words-describing-people`, `writing-a-short-note` |
 | `a1-words-town` | vocabulary | 12 | none |
 | `a1-words-directions` | vocabulary | 12 | none |
 | `a1-words-trips` | vocabulary | 12 | none |
+| `a1-words-time-and-places` | vocabulary | 12 | `a1-words-town` |
 | `wh-questions` | grammar | 12 | `present-simple-questions`, `questions-with-be` |
 | `can-for-requests` | grammar | 12 | `can-for-ability`, `a1-words-directions` |
 | `writing-directions-to-your-home` | writing | 12 | `imperatives`, `prepositions-of-place`, `a1-words-directions`, `writing-a-short-note` |

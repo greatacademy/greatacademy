@@ -14,6 +14,8 @@ const units: readonly UnitDef[] = [
         "a1-words-feelings",
         "a1-words-everyday-words",
         "a1-words-little-words-3",
+        "a1-words-family-and-names",
+        "a1-words-feeling-well-and-safe",
       ],
       grammar: ["present-simple"],
       listening: ["listening-ship-and-sheep", "a1-listening-all-about-me"],
@@ -61,7 +63,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Clothes and Shopping", "衣服和购物"),
     {
-      words: ["a1-words-clothes", "a1-words-shopping", "a1-words-at-the-shop"],
+      words: ["a1-words-clothes", "a1-words-shopping", "a1-words-at-the-shop", "a1-words-clothes-toys-and-gifts"],
       grammar: ["present-continuous", "how-much-and-how-many"],
       writing: ["writing-what-people-are-wearing"],
       listening: ["listening-win-and-wing", "a1-listening-clothes-and-shopping"],
@@ -73,7 +75,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Home", "家"),
     {
-      words: ["a1-words-home", "a1-words-things-at-home", "a1-words-housework"],
+      words: ["a1-words-home", "a1-words-things-at-home", "a1-words-housework", "a1-words-around-the-house"],
       grammar: ["there-is-and-there-are", "prepositions-of-place"],
       writing: ["writing-about-a-room"],
       listening: ["a1-listening-home"],
@@ -97,7 +99,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("School", "学校"),
     {
-      words: ["a1-words-school-subjects", "a1-words-schoolwork", "a1-words-little-words-2"],
+      words: ["a1-words-school-subjects", "a1-words-schoolwork", "a1-words-little-words-2", "a1-words-school-life"],
       grammar: ["present-simple-negatives", "present-simple-questions"],
       writing: ["writing-questions"],
       listening: ["a1-listening-school"],
@@ -121,7 +123,14 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Weather and Nature", "天气和自然"),
     {
-      words: ["a1-words-weather", "a1-words-seasons", "a1-words-nature", "a1-words-wild-animals"],
+      words: [
+        "a1-words-weather",
+        "a1-words-seasons",
+        "a1-words-nature",
+        "a1-words-wild-animals",
+        "a1-words-the-sky-and-the-world",
+        "a1-words-plants-pets-and-autumn",
+      ],
       grammar: ["it-for-weather"],
       writing: ["writing-a-postcard"],
       listening: ["a1-listening-weather-and-nature"],
@@ -133,7 +142,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("People and Jobs", "人和职业"),
     {
-      words: ["a1-words-jobs", "a1-words-describing-people", "a1-words-work-actions"],
+      words: ["a1-words-jobs", "a1-words-describing-people", "a1-words-work-actions", "a1-words-what-people-are-like"],
       grammar: ["was-and-were"],
       writing: ["writing-about-a-person"],
       listening: ["a1-listening-people-and-jobs"],
@@ -145,7 +154,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Town and Travel", "城镇和出行"),
     {
-      words: ["a1-words-town", "a1-words-directions", "a1-words-trips"],
+      words: ["a1-words-town", "a1-words-directions", "a1-words-trips", "a1-words-time-and-places"],
       grammar: ["wh-questions", "can-for-requests"],
       writing: ["writing-directions-to-your-home"],
       listening: ["a1-listening-town-and-travel"],
@@ -162,8 +171,8 @@ export const courses: readonly CourseDef[] = [
     id: "english-a1",
     title: t("English A1", "英语 A1"),
     description: t(
-      "The second course for learners of English as a foreign language, after Pre-A1: about 470 new everyday words, 635 in all. Twelve themed units, from yourself and your day to food, shopping, home, school, the library, the weather, jobs and travel, teach words, the present simple and continuous, was and were, and short pieces of writing, with notes, messages, descriptions and dialogues to read on each theme.",
-      "面向把英语作为外语学习者的第二门课程，接在 Pre-A1 之后：约 470 个新的日常单词，累计 635 个。十二个主题单元，从自己和一天的生活，到食物、购物、家、学校、图书馆、天气、职业和出行，教授单词、一般现在时和现在进行时、was 和 were 以及简短的写作，每个主题都配有便条、消息、描述和对话供阅读。",
+      "The second course for learners of English as a foreign language, after Pre-A1: about 580 new everyday words, 740 in all. Twelve themed units, from yourself and your day to food, shopping, home, school, the library, the weather, jobs and travel, teach words, the present simple and continuous, was and were, and short pieces of writing, with notes, messages, descriptions and dialogues to read on each theme.",
+      "面向把英语作为外语学习者的第二门课程，接在 Pre-A1 之后：约 580 个新的日常单词，累计 740 个。十二个主题单元，从自己和一天的生活，到食物、购物、家、学校、图书馆、天气、职业和出行，教授单词、一般现在时和现在进行时、was 和 were 以及简短的写作，每个主题都配有便条、消息、描述和对话供阅读。",
     ),
     group: t("English as a Foreign Language", "英语（外语）"),
     buildsOn: ["english-pre-a1"],

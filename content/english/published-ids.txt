@@ -76,16 +76,20 @@ topic a1-speaking-town-and-travel read repeat
 topic a1-speaking-weather-and-nature read repeat
 topic a1-words-about-me complete meaning spell
 topic a1-words-actions complete meaning spell
+topic a1-words-around-the-house complete meaning spell
 topic a1-words-at-the-shop complete meaning spell
 topic a1-words-books complete meaning spell
 topic a1-words-clothes complete meaning spell
+topic a1-words-clothes-toys-and-gifts complete meaning spell
 topic a1-words-dates complete meaning spell
 topic a1-words-days complete meaning spell
 topic a1-words-describing-people complete meaning spell
 topic a1-words-directions complete meaning spell
 topic a1-words-drinks complete meaning spell
 topic a1-words-everyday-words complete meaning spell
+topic a1-words-family-and-names complete meaning spell
 topic a1-words-favorite-foods complete meaning spell
+topic a1-words-feeling-well-and-safe complete meaning spell
 topic a1-words-feelings complete meaning spell
 topic a1-words-food complete meaning spell
 topic a1-words-hobbies complete meaning spell
@@ -104,17 +108,22 @@ topic a1-words-nature complete meaning spell
 topic a1-words-numbers-to-hundred complete meaning spell
 topic a1-words-ordinals complete meaning spell
 topic a1-words-parties complete meaning spell
+topic a1-words-plants-pets-and-autumn complete meaning spell
+topic a1-words-school-life complete meaning spell
 topic a1-words-school-subjects complete meaning spell
 topic a1-words-schoolwork complete meaning spell
 topic a1-words-seasons complete meaning spell
 topic a1-words-shopping complete meaning spell
 topic a1-words-sports-and-music complete meaning spell
+topic a1-words-the-sky-and-the-world complete meaning spell
 topic a1-words-things-at-home complete meaning spell
 topic a1-words-time complete meaning spell
+topic a1-words-time-and-places complete meaning spell
 topic a1-words-times-of-day complete meaning spell
 topic a1-words-town complete meaning spell
 topic a1-words-trips complete meaning spell
 topic a1-words-weather complete meaning spell
+topic a1-words-what-people-are-like complete meaning spell
 topic a1-words-wild-animals complete meaning spell
 topic a1-words-work-actions complete meaning spell
 topic a2-answering-animals-and-pets say
