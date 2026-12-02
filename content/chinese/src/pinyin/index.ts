@@ -1027,7 +1027,10 @@ const pinyinThirdTones: TopicDef = {
         "两个第三声相连时，拼音标的是每个字单念时的声调，不是说话时的读音；只有“一”“不”按实际读音标。第三声前面听到的第二声，写的时候可能是第三声。\n\n比如“你好”读作 ní hǎo。“你”单念是 nǐ，“好”是 hǎo，所以写作 nǐ hǎo。\n\n> **注意。** 不要听到什么就写什么。ní hǎo 是读音，写的时候要标两个第三声：nǐ hǎo。",
       ),
       choiceGenerator(
-        t("How is this word written in pinyin?", "这个词的拼音应该怎样写？"),
+        t(
+          "The brackets give how this word is said, with its tones changed in speech. How is it written in pinyin?",
+          "括号里是这个词说话时的读音，声调已经变了。写拼音时应该怎样标？",
+        ),
         rounds(
           spread(
             thirds.map((w) => [writtenShown(w), w.pinyin, [w.said, w.wrong[0], w.wrong[1]]] as const),
