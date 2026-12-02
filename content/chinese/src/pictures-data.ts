@@ -3133,6 +3133,23 @@ export const notDrawn: readonly string[] = [
   "竞争力",
   "需要",
   "需求",
+  "供应",
+  "提供",
+  "要求",
+  "成本",
+  "讨价还价",
+  "供不应求",
+  "金融",
+  "资金",
+  "奖金",
+  "财务",
+  "会计",
+  "预算",
+  "开支",
+  "收支",
+  "打算",
+  "算是",
+  "算了",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
