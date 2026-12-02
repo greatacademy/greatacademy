@@ -557,5 +557,60 @@ Today, almost everyone has a camera in their pocket, and some of the most import
         ],
       ],
     }),
+    passage({
+      id: "b1-media-the-influencer",
+      title: ["Life as an Influencer", "网红的生活"],
+      body: `At twenty-two, Emma has more than five hundred thousand followers who watch her videos about fashion and everyday life. Companies send her clothes, shoes and even holidays, and pay her to talk about their products. To many young people, her life looks perfect. But Emma says that being an influencer is very different from what people imagine.
+
+"People think I just put on nice clothes and take a few photos," she says. "In fact, I work every day, including weekends. I plan my videos, film them, change them, answer messages and talk to companies. A single video of three minutes can take a whole day."
+
+The hardest part, she says, is that she can never really stop. The apps decide which videos people see, and if she does not post often, a smaller number of people see her work. That means less money. "If I take a week off, I can feel it immediately," she says. "So I almost never do."
+
+There is also the pressure of being watched by so many people. Most of her followers are kind, but every day she receives some rude comments about her body, her voice or her clothes. At first, she read them all and cried. Now she has a friend who checks her messages and deletes the worst ones before she sees them.
+
+Emma also worries about being honest. When a company pays her to talk about a product, she must tell her followers that it is an advertisement. This is the law in many countries, but not everyone follows it. "I only accept offers for things I would really use," she says. "If my followers stop trusting me, I have nothing."
+
+Experts say that young people should remember that what they see online is usually carefully chosen and changed. The perfect morning, the clean flat and the happy smile are often the result of many attempts. Emma agrees. "My real life has dirty dishes and bad days too," she says. "I just don't film them."`,
+      names: ["Emma"],
+      glossed: ["influencer", "followers"],
+      questions: [
+        [
+          ["What does Emma say about her work?", "艾玛怎样谈论她的工作？"],
+          ["It takes much more time than people imagine", "它比人们想象的花时间得多"],
+          [
+            ["It only takes a few hours a week", "每周只要几个小时"],
+            ["It is mostly about travelling on free holidays", "主要就是免费去度假"],
+          ],
+          [
+            '"In fact, I work every day, including weekends ... A single video of three minutes can take a whole day."',
+            "其实我每天都工作，周末也一样，一段三分钟的视频可能要花一整天。",
+          ],
+        ],
+        [
+          ["Why does Emma almost never take a week off?", "艾玛为什么几乎从不休息一周？"],
+          ["If she does not post often, fewer people see her work", "如果她不常发布，看她作品的人就会变少"],
+          [
+            ["Her contract does not allow any holidays", "她的合同不允许休假"],
+            ["Her followers send her angry messages", "她的粉丝会给她发愤怒的消息"],
+          ],
+          [
+            '"If she does not post often, a smaller number of people see her work. That means less money."',
+            "她不常发布，看的人就少，看的人少就意味着钱少。",
+          ],
+        ],
+        [
+          ["What must Emma tell her followers when a company pays her?", "公司付钱给艾玛时，她必须告诉粉丝什么？"],
+          ["That the video is an advertisement", "这段视频是广告"],
+          [
+            ["How much money the company paid", "公司付了多少钱"],
+            ["Where they can buy the product cheaply", "在哪里能便宜买到产品"],
+          ],
+          [
+            '"When a company pays her to talk about a product, she must tell her followers that it is an advertisement."',
+            "公司付钱让她介绍产品时，她必须告诉粉丝那是广告。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

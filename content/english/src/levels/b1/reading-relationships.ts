@@ -568,5 +568,53 @@ Xiao Ming`,
         ],
       ],
     }),
+    passage({
+      id: "b1-relationships-making-friends-as-an-adult",
+      title: ["Making Friends as an Adult", "成年后交朋友"],
+      body: `When you are a child, making friends seems easy. You sit next to someone in class, you play the same game at break, and suddenly you have a best friend. But many adults find that making new friends becomes much harder after they leave school or university. Why is this, and what can we do about it?
+
+One reason is time. Researchers have estimated that it takes about fifty hours together to turn a stranger into a casual friend, and about two hundred hours to become close friends. At school, those hours come easily, because you see the same people every day. As an adult, you are busy with work and perhaps a family, and you rarely spend so much time with anyone new.
+
+Another reason is that adults move more. People change cities for work or study, and they leave their old friends behind. Moving to a new place where you know nobody can be very lonely, even if you have a good job and a nice flat.
+
+Adults can also become more careful. Children talk to anyone, but adults often worry that they will look strange if they invite a person they hardly know for a coffee. So both people wait for the other to make the first move, and nothing happens.
+
+Experts suggest a few simple steps. First, do something regularly with the same group of people: join a sports team, a choir, a language class or a volunteer group. Seeing the same faces every week gives friendships time to grow. Second, be brave and make the first move. Most people are pleased to be invited, and they are often waiting for someone else to ask. Third, be patient. Friendships grow slowly, and it may take months before an acquaintance becomes a real friend.
+
+It is worth the effort. Studies show that people with close friends are happier and healthier, and that loneliness can be as bad for the body as smoking. A good friend may be the best medicine of all.`,
+      glossed: ["casual", "acquaintance", "loneliness"],
+      questions: [
+        [
+          ["According to researchers, how long does it take to become close friends?", "研究人员认为，成为好朋友要多少时间？"],
+          ["About two hundred hours together", "大约在一起两百个小时"],
+          [
+            ["About fifty hours together", "大约在一起五十个小时"],
+            ["About two years of school", "大约两年学校生活"],
+          ],
+          ['It takes "about two hundred hours to become close friends."', "成为好朋友大约需要两百个小时。"],
+        ],
+        [
+          ["Why do many adults not make the first move?", "为什么许多成年人不主动迈出第一步？"],
+          ["They worry that they will look strange", "他们担心自己会显得奇怪"],
+          [
+            ["They do not like drinking coffee", "他们不喜欢喝咖啡"],
+            ["Their families do not allow it", "他们的家人不允许"],
+          ],
+          [
+            '"Adults often worry that they will look strange or desperate if they invite a person they hardly know for a coffee."',
+            "成年人常常担心，邀请不太熟的人喝咖啡会显得奇怪或急切。",
+          ],
+        ],
+        [
+          ["Why do experts suggest joining a group that meets regularly?", "专家为什么建议加入定期聚会的团体？"],
+          ["Seeing the same faces gives friendships time to grow", "常见同样的面孔，友谊就有时间成长"],
+          [
+            ["Groups always have a leader who chooses friends for you", "团体总有一个领导为你挑选朋友"],
+            ["It is cheaper than going out with one person", "这比和一个人出去更便宜"],
+          ],
+          ['"Seeing the same faces every week gives friendships time to grow."', "每周见到同样的面孔，友谊就有时间成长。"],
+        ],
+      ],
+    }),
   ],
 };

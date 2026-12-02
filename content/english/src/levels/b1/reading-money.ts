@@ -549,5 +549,57 @@ At the end of the year, I had not only lived on my money, I had saved enough for
         ],
       ],
     }),
+    passage({
+      id: "b1-money-the-price-of-a-coffee",
+      title: ["Where Does the Money for a Coffee Go?", "一杯咖啡的钱去了哪里？"],
+      body: `You walk into a café in the city and pay four dollars for a cup of coffee. Have you ever wondered who gets that money?
+
+Coffee begins its life on farms in hot countries such as Brazil, Vietnam, Colombia and Ethiopia. Many of these farms are small and run by one family. The coffee beans grow inside red fruit, which must be picked by hand when it is ready. After the beans are removed and dried, the farmer sells them to a company. For the beans in your cup, the farmer may receive only a few cents.
+
+The beans then travel by ship to another country, where a company roasts them, which gives them their colour and taste. The roasted coffee is packed and sold to cafés. By the time the beans arrive at the café, the cost of the coffee in one cup might be about thirty cents.
+
+So where does the rest of the four dollars go? Most of it pays for things that have nothing to do with the coffee itself. The café must pay rent, which can be very high in a busy street. It must pay its staff, buy milk and paper cups, and pay for electricity, water and machines. It also pays taxes. What is left at the end is the profit of the owner, which is often smaller than people imagine. Many cafés close within a few years because they cannot cover their costs.
+
+This shows something important about prices. When we buy something, we pay not only for the product, but also for the place, the service and the experience. A coffee at home costs very little. A coffee in a comfortable café, made by a person with skill and served in two minutes, costs much more.
+
+Some people try to make the system fairer by buying coffee with a "fair trade" label. This means that the farmers have been paid a minimum price and have received extra money for their communities. It costs a little more, but for many people, knowing where their money goes is worth it.`,
+      names: ["Brazil", "Vietnam", "Colombia", "Ethiopia"],
+      glossed: ["beans", "roasts", "roasted"],
+      questions: [
+        [
+          ["How much does the farmer usually receive for the beans in one cup?", "一杯咖啡里的豆子，农民通常能得到多少钱？"],
+          ["Only a few cents", "只有几美分"],
+          [
+            ["About one dollar", "大约一美元"],
+            ["About half of the price", "大约价格的一半"],
+          ],
+          ['"For the beans in your cup, the farmer may receive only a few cents."', "你杯中的咖啡豆，农民可能只得到几美分。"],
+        ],
+        [
+          ["What does most of the four dollars pay for?", "四美元的大部分花在什么上？"],
+          ["Rent, staff and other costs of the café", "房租、员工和咖啡馆的其他开支"],
+          [
+            ["The coffee beans and the milk", "咖啡豆和牛奶"],
+            ["The ship that brings the beans", "运咖啡豆的船"],
+          ],
+          [
+            '"Most of it pays for things that have nothing to do with the coffee itself. The café must pay rent ... It must pay its staff."',
+            "大部分钱花在与咖啡本身无关的东西上，咖啡馆要付房租，还要付员工工资。",
+          ],
+        ],
+        [
+          ['What does a "fair trade" label mean?', '"公平贸易"标签是什么意思？'],
+          ["The farmers were paid a minimum price and extra money for their communities", "农民得到了最低价格，还为社区得到额外的钱"],
+          [
+            ["The coffee is cheaper than other coffee", "这种咖啡比别的咖啡便宜"],
+            ["The café does not pay any taxes", "咖啡馆不交税"],
+          ],
+          [
+            '"This means that the farmers have been paid a minimum price and have received extra money for their communities."',
+            "这表示农民得到了最低收购价，并为所在社区获得了额外的钱。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

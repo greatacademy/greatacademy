@@ -563,5 +563,59 @@ A week later, she got a phone call. They offered her the job. On her first day, 
         ],
       ],
     }),
+    passage({
+      id: "b1-work-a-farmer-online",
+      title: ["The Farmer Who Sells Online", "在网上卖东西的农民"],
+      body: `Zhang Wei grows oranges on a hill in the south of China, like his father and his grandfather did before him. For most of his life, he sold his fruit in the same way they had. Every autumn, a man came to the village with a truck, bought the oranges at a low price and drove them to the city. The farmers had little choice, because they had no other way to reach customers.
+
+Five years ago, his daughter, who had studied in the city, came home for the holidays and suggested something different. "Why don't we sell them ourselves, online?" she said. Zhang Wei laughed at first. He did not know how to use a computer, and he could not imagine people in cities far away buying fruit from a stranger on a screen.
+
+His daughter did not give up. She opened a small online shop and took photos of the trees, the fruit and her father at work. Then she started making short videos. In one of them, Zhang Wei walks through the trees early in the morning, picks an orange, cuts it open and eats it, while explaining how the weather that year had made the fruit especially sweet. The video was watched more than a million times.
+
+Orders began to arrive from all over the country. Today, the family sells most of its oranges straight to customers, at a better price than the man in the truck paid and still cheaper than the shops. Delivery companies collect the boxes from the village every day during the season.
+
+Their success has helped the whole village. Several neighbours now sell their fruit and honey through the same shop, and a few young people who had left to work in factories have come home to help. "When I was young, everyone wanted to leave the countryside," says Zhang Wei. "Now my daughter says the future is here."
+
+There are difficulties, too. Some fruit is damaged on the way, and customers can leave angry comments. But the family says they would never go back to the old way.`,
+      names: ["Zhang", "Wei"],
+      questions: [
+        [
+          ["How did the farmers sell their oranges in the past?", "过去农民怎样卖橘子？"],
+          ["A man bought them at a low price and took them to the city", "商贩低价收购，再运到城里"],
+          [
+            ["They drove them to the city themselves", "他们自己开车运到城里"],
+            ["They sold them to their neighbours in the village", "他们卖给村里的邻居"],
+          ],
+          [
+            '"A trader came to the village with a truck, bought the oranges at a low price and drove them to the city."',
+            "商贩开着卡车来村里，低价收购橘子，再运到城里。",
+          ],
+        ],
+        [
+          ["What did Zhang Wei think when his daughter first suggested selling online?", "女儿最初建议网上销售时，张伟怎么想？"],
+          ["He did not believe people would buy fruit from a stranger online", "他不相信人们会在网上买陌生人的水果"],
+          [
+            ["He was excited and bought a new computer", "他很兴奋，买了台新电脑"],
+            ["He was worried that the trader would be angry", "他担心商贩会生气"],
+          ],
+          [
+            '"He could not imagine people in cities far away buying fruit from a stranger on a screen."',
+            "他想象不出远方城市的人会从屏幕上的陌生人那里买水果。",
+          ],
+        ],
+        [
+          ["How has the family's success helped the village?", "这家人的成功怎样帮助了全村？"],
+          ["Neighbours sell through the shop and some young people have come home", "邻居们通过网店销售，一些年轻人也回来了"],
+          [
+            ["The village has built a new factory", "村里建了一座新工厂"],
+            ["The man with the truck now pays everyone a better price", "商贩现在给每个人更好的价钱"],
+          ],
+          [
+            '"Several neighbours now sell their fruit and honey through the same shop, and a few young people ... have come home to help."',
+            "几个邻居也通过这家网店卖水果和蜂蜜，一些年轻人也回家来帮忙。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -559,5 +559,57 @@ Indonesia has chosen a very different answer: it has begun building a new capita
         ],
       ],
     }),
+    passage({
+      id: "b1-cities-the-old-street-and-the-new-mall",
+      title: ["The Old Street and the New Mall", "老街和新商场"],
+      body: `For more than a hundred years, Silk Street was the heart of the old part of our city. It was narrow and crowded, with small shops on both sides: a tailor, a tea shop, a barber, a shop that sold kitchen knives and a tiny restaurant famous for its dumplings. The families who ran them lived above their shops, and everyone knew everyone.
+
+Five years ago, the city decided to change the area. The old houses were in poor condition, the water system was old and the electricity was dangerous. A large company offered to build everything again. The plan included a modern shopping mall, new flats and a big car park. The city council said that it would bring jobs and money to the area.
+
+Many people were happy. The old houses had been cold in winter and hot in summer, and some families had no bathroom of their own. They received money or new flats in other parts of the city. But others were sad. "My grandfather opened this shop," said Mr Chen, the tailor. "My customers are my friends. In a mall, I will just be one more shop."
+
+Today, the mall is open. It is clean, bright and full of international brands. On weekends, it is busy with young people and tourists. But some say it could be in any city in the world. Of the old shops, only the dumpling restaurant has moved into the mall, and the owner says the rent is three times higher than before.
+
+Not all cities choose this way. Some have repaired their old streets instead of replacing them, keeping the old houses but adding modern water, electricity and bathrooms. These areas often become very popular, because visitors want to see something that is different and real.
+
+The story of Silk Street raises a difficult question. How should a city grow without losing its memory? There is no easy answer. But many people now agree that the people who live in an area should have a voice when its future is decided.`,
+      names: ["Silk", "Street", "Chen", "Mr"],
+      glossed: ["tailor", "barber", "dumplings", "mall"],
+      questions: [
+        [
+          ["Why did the city decide to change the area around Silk Street?", "城市为什么决定改造丝绸街一带？"],
+          ["The old houses were in poor condition and the pipes and wires were old", "老房子状况很差，水管和电线都老化了"],
+          [
+            ["The shops on the street had all closed", "街上的店铺都关门了"],
+            ["Tourists complained that the street was too narrow", "游客抱怨街道太窄"],
+          ],
+          [
+            '"The old houses were in poor condition, the water system was old and the electricity was dangerous."',
+            "老房子状况很差，水管老化，电线也很危险。",
+          ],
+        ],
+        [
+          ["How did Mr Chen feel about the plan?", "陈先生对这个计划有什么感受？"],
+          ["Sad, because his customers were his friends", "难过，因为顾客都是他的朋友"],
+          [
+            ["Happy, because he got a bigger shop", "高兴，因为他得到了更大的店面"],
+            ["Angry, because his rent became three times higher", "生气，因为房租涨了三倍"],
+          ],
+          ['"My customers are my friends. In a mall, I will just be one more shop."', "我的顾客都是我的朋友，在商场里我只是又一家店而已。"],
+        ],
+        [
+          ["What have some other cities done instead?", "另一些城市采取了什么不同的做法？"],
+          ["Repaired their old streets and added modern services", "修缮老街，增添现代设施"],
+          [
+            ["Built even bigger malls with more brands", "建了更大、品牌更多的商场"],
+            ["Moved all the families out of the old areas", "把所有家庭迁出老城区"],
+          ],
+          [
+            '"Some have repaired their old streets instead of replacing them, keeping the old houses but adding modern water, electricity and bathrooms."',
+            "一些城市修缮而不是拆除老街，保留建筑，增添现代水管、电力和浴室。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -541,5 +541,57 @@ You do not need a classroom to try it. After you finish a chapter, close the boo
         ],
       ],
     }),
+    passage({
+      id: "b1-education-the-gap-year",
+      title: ["A Year Between School and University", "高中和大学之间的一年"],
+      body: `When Tom finished school at eighteen, he had a place at university to study engineering. But instead of starting in September, he asked the university if he could wait a year. His parents were worried. Would he lose the habit of studying? Would he ever go back? Tom promised that he would, and he kept his promise.
+
+In some countries, taking a year off between school and university is quite common. Young people call it a "gap year". Some of them work and save money. Some travel. Others volunteer to help in hospitals, schools or farms, at home or abroad. A few use the year to try something they have always wanted to do, such as learning to cook or to play an instrument.
+
+Tom spent the first six months working in a supermarket and living with his parents. It was not exciting, but he saved most of what he earned. Then he flew to South America, where he worked as a volunteer on a project that was building a small school in a village in the mountains. He carried bricks, mixed cement and learned enough Spanish to talk with the families.
+
+"It was the hardest work I have ever done," he says, "and the best year of my life. For the first time, I had to solve problems without my parents or my teachers. I learned that I could manage on my own."
+
+The experience also changed his plans. Watching the workers in the village, he became interested in designing houses that are cheap and strong. When he finally started university, he knew exactly why he was there, and he worked harder than many of his classmates.
+
+Not everyone agrees that a gap year is a good idea. Some students find it hard to go back to studying, and a year of travel can be expensive. Experts say that the best gap years have a clear plan and a mix of work and new experiences. A year without any plan can easily turn into a year on the sofa.`,
+      names: ["Tom", "South", "America", "Spanish"],
+      glossed: ["cement", "bricks"],
+      questions: [
+        [
+          ["What did Tom's parents worry about?", "汤姆的父母担心什么？"],
+          ["That he might not go back to studying", "他可能不再回去读书"],
+          [
+            ["That he would spend too much money abroad", "他会在国外花太多钱"],
+            ["That the university would not let him wait", "大学不会让他推迟入学"],
+          ],
+          ['"Would he lose the habit of studying? Would he ever go back?"', "他会不会失去学习的习惯？他还会回去吗？"],
+        ],
+        [
+          ["What did Tom do in South America?", "汤姆在南美洲做了什么？"],
+          ["He helped to build a school as a volunteer", "他当志愿者帮忙建学校"],
+          [
+            ["He worked in a supermarket to save money", "他在超市打工攒钱"],
+            ["He studied Spanish at a university", "他在大学学西班牙语"],
+          ],
+          [
+            '"He worked as a volunteer on a project that was building a small school in a village in the mountains."',
+            "他在一个项目里当志愿者，帮山区的一个村子建小学校。",
+          ],
+        ],
+        [
+          ["According to experts, what makes a good gap year?", "专家认为，怎样的间隔年才好？"],
+          ["A clear plan and a mix of work and new experiences", "有明确的计划，把工作和新体验结合起来"],
+          [
+            ["As much travel as possible to many countries", "尽可能多地去许多国家旅行"],
+            ["A long rest at home before university", "上大学前在家好好休息"],
+          ],
+          [
+            '"The best gap years have a clear plan and a mix of work and new experiences."',
+            "最好的间隔年有明确的计划，把工作和新体验结合起来。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -567,5 +567,60 @@ Many apps also know about traffic jams. How? In part, from you. Millions of phon
         ],
       ],
     }),
+    passage({
+      id: "b1-technology-the-electric-car",
+      title: ["Are Electric Cars the Answer?", "电动汽车是答案吗？"],
+      body: `Not long ago, electric cars were not common and were expensive, and most people thought of them as toys for rich people. Today, they are everywhere. In China, more than a third of all new cars sold are electric, and some cities have thousands of electric buses and taxis. But are electric cars really as good for the environment as people say?
+
+The main advantage is clear. An ordinary car burns petrol and sends gases into the air through its exhaust. In busy cities, this pollution makes the air dirty and can cause illness. An electric car has no exhaust at all, so it does not pollute the street where it drives.
+
+But the electricity has to come from somewhere. If it is produced by burning coal, the car is still responsible for pollution, only in a different place. The cleaner the electricity, the cleaner the car. As countries build more solar and wind power, electric cars become more green every year.
+
+Then there is the battery. Making a battery uses a lot of energy and needs metals such as lithium, which must be dug out of the ground. Digging for them can damage the land and use huge amounts of water. Scientists are working on batteries that need less of these metals, and on ways to recycle old batteries so that the metals can be used again.
+
+There are practical questions, too. Drivers worry about how far they can travel before the battery is empty, and about finding a place to charge it. In many countries, there are still not enough charging points, especially in the countryside. Charging also takes longer than filling a car with petrol, though it is getting faster.
+
+Most studies agree that, over its whole life, an electric car produces less pollution than a petrol car, even when the battery is included. But many experts say that the best answer is not just to change the kind of car we drive. It is to drive less, and to build cities where buses, trains and bikes are easy choices.`,
+      names: ["China"],
+      glossed: ["exhaust", "lithium"],
+      questions: [
+        [
+          ["What is the main advantage of an electric car in a city?", "电动汽车在城市里最主要的优点是什么？"],
+          ["It does not pollute the street where it drives", "它不会污染所行驶的街道"],
+          [
+            ["It is cheaper to buy than a petrol car", "它比汽油车便宜"],
+            ["It never needs to be charged", "它从不需要充电"],
+          ],
+          [
+            '"An electric car has no exhaust at all, so it does not pollute the street where it drives."',
+            "电动汽车完全没有尾气，所以不会污染它行驶的街道。",
+          ],
+        ],
+        [
+          ["When is an electric car not very clean?", "电动汽车在什么情况下不太干净？"],
+          ["When its electricity is produced by burning coal", "当它的电来自烧煤时"],
+          [
+            ["When it drives very fast on the motorway", "当它在高速公路上开得很快时"],
+            ["When it is used in the countryside", "当它在农村使用时"],
+          ],
+          [
+            '"If it is produced by burning coal, the car is still responsible for pollution, only in a different place."',
+            "如果电是烧煤发出来的，汽车仍然造成污染，只是换了个地方。",
+          ],
+        ],
+        [
+          ["What do many experts say is the best answer?", "许多专家认为最好的答案是什么？"],
+          ["Drive less and build cities with easy buses, trains and bikes", "少开车，建设方便乘公交、火车和骑车的城市"],
+          [
+            ["Make every car electric as quickly as possible", "尽快让每辆车都变成电动车"],
+            ["Build more charging points in the countryside", "在农村修建更多充电桩"],
+          ],
+          [
+            '"It is to drive less, and to build cities where buses, trains and bikes are easy choices."',
+            "那就是少开车，建设让公交、火车和自行车成为便捷选择的城市。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

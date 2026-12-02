@@ -555,5 +555,54 @@ The easiest way to walk more is to make it part of your day. Get off the bus one
         ],
       ],
     }),
+    passage({
+      id: "b1-health-what-happens-when-you-catch-a-cold",
+      title: ["What Happens When You Catch a Cold", "感冒时身体里发生了什么"],
+      body: `Almost everyone catches a cold two or three times a year, and children catch even more. A cold is not dangerous for most people, but it can make you feel terrible for a week. So what is actually happening inside your body?
+
+A cold is caused by a virus, a tiny thing much smaller than a cell. There are more than two hundred different viruses that can cause a cold, which is one reason why there is still no vaccine against it. The virus usually enters through your nose or eyes. Often it gets there from your own hands: you touch a door handle or a phone that someone with a cold has touched, and then you touch your face.
+
+Once it is inside your nose, the virus gets into the cells there and uses them to make copies of itself. After a day or two, your body notices that something is wrong and begins to fight back. In fact, most of the things that make you feel ill are not caused by the virus itself, but by your body fighting back. Your nose produces lots of liquid to wash the virus away. You sneeze to throw it out. You may feel hot and tired, because your body is using its energy to fight.
+
+There is no medicine that can kill the cold virus. Antibiotics, which work against bacteria, do nothing against viruses, so doctors do not give them for a cold. Some medicines can make you feel more comfortable, but they do not make the cold shorter. The best treatment is simple: rest, drink plenty of water and wait. Most of the time, a cold is over in seven to ten days.
+
+The best way to avoid catching a cold is to wash your hands often, especially before you eat, and to try not to touch your face. If you have a cold yourself, cough or sneeze into a tissue or your arm, not your hand. And if you can, stay at home for the first few days. Your colleagues and classmates will thank you.`,
+      glossed: ["virus", "viruses", "sneeze", "antibiotics", "bacteria", "tissue"],
+      questions: [
+        [
+          ["Why is there still no vaccine against the cold?", "为什么至今没有感冒疫苗？"],
+          ["More than two hundred different viruses can cause a cold", "能引起感冒的病毒有两百多种"],
+          [
+            ["The cold virus is bigger than other viruses", "感冒病毒比其他病毒大"],
+            ["Colds are too dangerous to study", "感冒太危险，无法研究"],
+          ],
+          [
+            '"There are more than two hundred different viruses that can cause a cold, which is one reason why there is still no vaccine against it."',
+            "能引起感冒的病毒有两百多种，这是至今没有疫苗的原因之一。",
+          ],
+        ],
+        [
+          ["What causes most of the things that make you feel ill?", "让你感觉不舒服的大部分症状是由什么造成的？"],
+          ["Your body fighting the virus", "身体在对抗病毒"],
+          [
+            ["The virus eating the cells in your stomach", "病毒吃掉胃里的细胞"],
+            ["The medicines you take for the cold", "你吃的感冒药"],
+          ],
+          [
+            '"Most of the things that make you feel ill are not caused by the virus itself, but by your body fighting back."',
+            "让你不舒服的大多不是病毒本身，而是身体的防御。",
+          ],
+        ],
+        [
+          ["Why do doctors not give antibiotics for a cold?", "医生为什么不给感冒开抗生素？"],
+          ["Antibiotics work against bacteria, not viruses", "抗生素对付细菌，不对付病毒"],
+          [
+            ["Antibiotics make a cold last longer", "抗生素会让感冒持续更久"],
+            ["Antibiotics are too expensive", "抗生素太贵"],
+          ],
+          ['"Antibiotics, which work against bacteria, do nothing against viruses."', "抗生素对细菌有效，对病毒却毫无作用。"],
+        ],
+      ],
+    }),
   ],
 };

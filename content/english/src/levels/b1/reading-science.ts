@@ -562,5 +562,54 @@ Some animals catch yawns too, including dogs and some monkeys. Dogs can even cat
         ],
       ],
     }),
+    passage({
+      id: "b1-science-how-we-know-the-age-of-things",
+      title: ["How Old Is It?", "它有多老？"],
+      body: `A piece of wood is found in an ancient grave. Scientists say that it is about four thousand years old. A rock from the mountains is said to be four hundred million years old. How can anyone know such things? Nobody was there to write down the date.
+
+For things that were once alive, such as wood, bone, clothes or seeds, scientists often use a method that uses carbon. All living things take in carbon while they are alive, from the air or from their food. A very small part of this carbon is a special kind that slowly changes into something else. When a plant or animal dies, it stops taking in new carbon, and the amount of the special kind slowly goes down at a known speed. After about five thousand seven hundred years, half of it has gone. After another five thousand seven hundred years, half of what was left has gone, and so on. By measuring how much is left in a piece of bone, scientists can calculate how long ago the animal died.
+
+This method works well for things up to about fifty thousand years old. After that, there is too little of the special carbon left to measure. For rocks, which can be millions or even billions of years old, scientists use other materials that change much more slowly, but the idea is the same.
+
+There are simpler methods, too. Trees grow one ring each year, which you can see when a tree is cut. A thick ring means a good year with plenty of rain, and a thin ring means a dry year. By comparing the patterns of rings in old pieces of wood with those in living trees, scientists can find the year a tree was cut, sometimes thousands of years ago.
+
+These methods have changed our understanding of history. They have shown that some ancient cities were much older than people believed, and that humans reached some parts of the world far earlier than anyone had thought.`,
+      glossed: ["carbon", "grave"],
+      questions: [
+        [
+          ["What kind of things can this method be used for?", "这种方法可以用于哪类东西？"],
+          ["Things that were once alive, such as wood and bone", "曾经有生命的东西，比如木头和骨头"],
+          [
+            ["Any rock from the mountains", "山上的任何岩石"],
+            ["Only things that are less than a hundred years old", "只用于不到一百年的东西"],
+          ],
+          [
+            '"For things that were once alive, such as wood, bone, clothes or seeds, scientists often use a method that uses carbon."',
+            "对木头、骨头、布或种子这类曾经有生命的东西，科学家常用碳测年法。",
+          ],
+        ],
+        [
+          ["What happens to the special carbon after a plant or animal dies?", "动植物死后，那种特殊的碳会怎样？"],
+          ["It slowly goes down at a known speed", "它以已知的速度慢慢减少"],
+          [
+            ["It quickly increases", "它迅速增加"],
+            ["It stays exactly the same", "它完全保持不变"],
+          ],
+          ['"The amount of the special kind slowly goes down at a known speed."', "那种特殊的碳以已知的速度慢慢减少。"],
+        ],
+        [
+          ["What does a thin ring in a tree show?", "树上一圈很窄的年轮说明什么？"],
+          ["A dry year", "那一年很干旱"],
+          [
+            ["A year with plenty of rain", "那一年雨水很多"],
+            ["The year the tree was cut", "树被砍的那一年"],
+          ],
+          [
+            '"A thick ring means a good year with plenty of rain, and a thin ring means a dry year."',
+            "宽的年轮表示雨水充足的好年头，窄的年轮表示干旱的年份。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

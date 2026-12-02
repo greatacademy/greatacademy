@@ -566,5 +566,57 @@ Scientists still argue about how much of the change was caused by the wolves and
         ],
       ],
     }),
+    passage({
+      id: "b1-environment-the-bees-we-need",
+      title: ["The Bees We Need", "我们需要的蜜蜂"],
+      body: `When people think of bees, they often think of honey, or of being stung. But bees do something much more important for us. As they fly from flower to flower to collect food, they carry pollen from one plant to another. This helps the plants to produce fruit and seeds. About a third of the food we eat, including apples, strawberries, tomatoes, nuts and coffee, depends on bees and other insects doing this work.
+
+In recent years, scientists have become worried, because in many parts of the world the number of bees has fallen fast. Some beekeepers have opened their hives in spring to find that half of their bees had disappeared or died during the winter.
+
+There is no single reason for this. One problem is chemicals that farmers use to kill insects that damage plants in the fields. Some of these chemicals also harm bees, even in small amounts, and can make them so lost that they cannot find their way home. Another problem is the loss of wild flowers. Modern farms often grow just one plant over huge areas, so bees have plenty to eat for a few weeks and then almost nothing for the rest of the year.
+
+Governments have started to act. The European Union has banned several of the most harmful chemicals. Some farmers now leave lines of wild flowers along the sides of their fields, which give bees food and a place to live.
+
+Ordinary people can help, too. If you have a garden, or even a few pots by a window, you can grow flowers that bees like, such as lavender, and you can avoid using chemicals on your plants. Some cities have put beehives on the roofs of offices and hotels.
+
+In parts of China, where bees almost disappeared in some areas, farmers have had to pollinate their fruit trees by hand, using small brushes. It is slow and expensive work. It is a clear reminder of how much free work the bees do for us every day.`,
+      names: ["European", "Union", "China"],
+      glossed: ["stung", "pollen", "beekeepers", "hives", "lavender", "beehives", "pollinate"],
+      questions: [
+        [
+          ["Why are bees so important for our food?", "蜜蜂为什么对我们的食物这么重要？"],
+          ["They carry pollen that helps plants produce fruit and seeds", "它们传播花粉，帮助植物结出果实和种子"],
+          [
+            ["They eat the insects that damage plants in the fields", "它们吃掉危害庄稼的昆虫"],
+            ["They make the soil better for growing vegetables", "它们使土壤更适合种菜"],
+          ],
+          [
+            '"They carry pollen from one plant to another. This helps the plants to produce fruit and seeds."',
+            "它们把花粉从一株植物带到另一株，帮助植物结出果实和种子。",
+          ],
+        ],
+        [
+          ["How do modern farms with one crop cause a problem for bees?", "只种一种作物的现代农场怎样给蜜蜂带来问题？"],
+          ["The bees have food for a few weeks and then almost nothing", "蜜蜂只有几周有食物，之后几乎没有"],
+          [
+            ["The farmers use the bees' honey for the crop", "农民把蜂蜜用在庄稼上"],
+            ["The crops are too tall for the bees to reach", "庄稼太高，蜜蜂够不着"],
+          ],
+          [
+            '"Bees have plenty to eat for a few weeks and then almost nothing for the rest of the year."',
+            "蜜蜂几周内吃得很饱，一年中其余时间几乎没东西吃。",
+          ],
+        ],
+        [
+          ["What have farmers had to do in parts of China?", "在中国一些地方，农民不得不做什么？"],
+          ["Pollinate their fruit trees by hand", "用手给果树授粉"],
+          [
+            ["Buy honey from other countries", "从别的国家买蜂蜜"],
+            ["Stop growing fruit completely", "完全不种水果了"],
+          ],
+          ['"Farmers have had to pollinate their fruit trees by hand, using small brushes."', "农民不得不用小刷子人工给果树授粉。"],
+        ],
+      ],
+    }),
   ],
 };

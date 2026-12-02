@@ -579,5 +579,56 @@ Today, her pictures hang in many great museums around the world, and there is a 
         ],
       ],
     }),
+    passage({
+      id: "b1-arts-music-that-changes-your-mood",
+      title: ["How Music Changes Your Mood", "音乐怎样改变你的心情"],
+      body: `Think about the last time you heard a song you love. Perhaps you started to move your feet, or you suddenly felt very happy, or a tear came to your eye. Music can change how we feel in seconds, more quickly than almost anything else. Scientists have been trying to understand why.
+
+One part of the answer is in the brain. When we listen to music we enjoy, the brain produces dopamine, the same chemical it produces when we eat good food or win a game. Brain scans have shown that this can even happen a moment before our favourite part of a song, because the brain is expecting it.
+
+Speed also matters. Fast music with a strong beat tends to make our hearts beat faster and gives us energy. This is why many people listen to music when they exercise, and why shops sometimes play fast music to make customers move more quickly. Slow music has the opposite effect: it can lower the heart rate and help people relax. Some hospitals play calm music to patients before operations, and many of them need less medicine for pain after that.
+
+Memory plays a big part, too. A song that was popular when you were fifteen can take you straight back to that time, with all its feelings. Doctors who work with older people with memory problems have found that some of them can still sing every word of songs from their youth, even when they cannot remember what they did that morning. Listening to these songs can make them calmer and help them talk with their families.
+
+Of course, music does not affect everyone in the same way. A song that makes one person cry may be boring to another. Our culture, our experiences and our personality all shape what we hear.
+
+So the next time you feel tired before a run, or nervous before an exam, try choosing your music carefully. It may be one of the easiest ways to change your mood.`,
+      glossed: ["dopamine", "scans"],
+      questions: [
+        [
+          ["What happens in the brain when we listen to music we enjoy?", "听喜欢的音乐时，大脑里会发生什么？"],
+          ["It produces a chemical that also comes with good food or winning a game", "它释放一种化学物质，就像吃美食或赢得比赛时一样"],
+          [
+            ["It stops thinking about everything else", "它停止思考其他一切"],
+            ["It forgets what happened that morning", "它忘记当天早上发生的事"],
+          ],
+          [
+            '"The brain produces dopamine, the same chemical it produces when we eat good food or win a game."',
+            "大脑会释放多巴胺，和吃美食或赢比赛时释放的化学物质一样。",
+          ],
+        ],
+        [
+          ["Why do some shops play fast music?", "有些商店为什么播放快节奏音乐？"],
+          ["To make customers move more quickly", "让顾客走得更快"],
+          [
+            ["To help customers relax and stay longer", "帮顾客放松，多待一会儿"],
+            ["To cover the noise from the street", "盖住街上的噪音"],
+          ],
+          ['"Shops sometimes play fast music to make customers move more quickly."', "商店有时播放快节奏的音乐，让顾客走得更快。"],
+        ],
+        [
+          ["How can old songs help older people with memory problems?", "老歌怎样帮助有记忆问题的老人？"],
+          ["They can make them calmer and help them talk with their families", "能让他们平静，并帮助他们和家人交流"],
+          [
+            ["They can bring back all their lost memories", "能找回他们失去的全部记忆"],
+            ["They can replace all their medicine", "能代替他们的全部药物"],
+          ],
+          [
+            '"Listening to these songs can make them calmer and help them talk with their families."',
+            "听这些歌能让他们更平静，并帮助他们和家人交流。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

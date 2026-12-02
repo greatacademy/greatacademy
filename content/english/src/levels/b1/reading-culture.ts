@@ -566,5 +566,52 @@ Dragon boat races have also spread far beyond China. Today, teams race in cities
         ],
       ],
     }),
+    passage({
+      id: "b1-culture-a-year-in-japan",
+      title: ["My Year as a Teacher in Japan", "我在日本当老师的一年"],
+      body: `When I arrived in a small town in Japan to teach English, I had read three books about Japanese culture and thought I was well prepared. I was wrong. The books had taught me how to bow and how to use chopsticks, but nothing had prepared me for the thousands of small differences I met every day.
+
+On my first morning, I walked into the school wearing my shoes. A teacher ran toward me, smiling in a polite way but clearly worried, and showed me a row of slippers by the door. Everyone changed their shoes when they came in, and there were even special slippers for the toilet. I learned this rule quickly, but for weeks I kept forgetting to change out of the toilet slippers, and I walked into the staff room wearing them. Nobody said anything, but the students found it very funny.
+
+The silence was harder to get used to. In my country, teachers ask a question and students shout out the answer. In my first lessons in Japan, I asked questions and nobody spoke. I thought the students did not understand or were not interested. A Japanese colleague explained that many of them were afraid of making a mistake in front of others. So I changed my method. I let them discuss the answer in small groups first, and then one person from each group spoke. Suddenly, the room was full of voices.
+
+Outside school, the people in the town were extremely kind. Neighbours left vegetables from their gardens at my door. When I got lost on my bike, an old man walked with me for twenty minutes to show me the way. When I left my wallet on a train, it was waiting for me at the station the next day, with all the money still inside.
+
+By the end of the year, I could read a menu, take off my shoes without thinking and sit in silence and feel comfortable. I had gone to Japan to teach, but I think I learned more than my students did.`,
+      names: ["Japan", "Japanese"],
+      glossed: ["slippers", "bow"],
+      questions: [
+        [
+          ["What mistake did the writer make on the first morning?", "作者第一天早上犯了什么错误？"],
+          ["Walking into the school wearing shoes", "穿着鞋走进学校"],
+          [
+            ["Using chopsticks in the wrong way", "用错了筷子"],
+            ["Arriving at the school too late", "到学校太晚了"],
+          ],
+          ['"On my first morning, I walked into the school wearing my shoes."', "第一天早上，我穿着鞋走进了学校。"],
+        ],
+        [
+          ["Why did the students not answer questions at first?", "学生们一开始为什么不回答问题？"],
+          ["Many were afraid of making a mistake in front of others", "许多人害怕在别人面前出错"],
+          [
+            ["They did not like their new teacher", "他们不喜欢新老师"],
+            ["Their English was too good to need lessons", "他们英语好得不需要上课"],
+          ],
+          ['"Many of them were afraid of making a mistake in front of others."', "他们中很多人害怕在别人面前犯错。"],
+        ],
+        [
+          ["What happened when the writer left a wallet on a train?", "作者把钱包落在火车上后发生了什么？"],
+          ["It was waiting at the station with all the money", "它在车站等着，钱一分没少"],
+          [
+            ["It was never found again", "再也没找到"],
+            ["A neighbour brought it to the school", "一个邻居把它送到学校"],
+          ],
+          [
+            '"It was waiting for me at the station the next day, with all the money still inside."',
+            "第二天它在车站等着我，里面的钱一分没少。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
