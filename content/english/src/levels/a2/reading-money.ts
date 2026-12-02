@@ -1228,5 +1228,56 @@ Leo decided to put half of his pocket money in the bank every month too.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-should-children-get-pocket-money",
+      title: ["Should Children Get Pocket Money?", "孩子该有零花钱吗？"],
+      body: `Many children get pocket money from their parents every week or every month. But is it a good idea? People have different opinions.
+
+Many people say yes. They believe pocket money helps children learn how to use money. When children have their own money, they must make choices. If they spend it all on sweet snacks on Monday, they will have nothing left on Friday. They learn from their mistakes while the amounts are still small. They can also learn to save for something bigger, like a new book or a game.
+
+Some parents give pocket money only for jobs at home, like washing the dishes or cleaning the bedroom. They say this teaches children that money comes from work.
+
+Other people disagree. They say children should help at home because they are part of the family, not because they get paid. Some also worry that children will spend their money on things that are bad for them, like too many sweets or games.
+
+How much should children get? There is no single answer. It depends on the age of the child and what the family can afford.
+
+The most important thing may be to talk. Parents can help children make a plan for their money.`,
+      glossed: ["opinions", "choices", "amounts", "disagree", "paid", "sweets", "afford", "experts", "suggest", "yuan"],
+      questions: [
+        [
+          ["Why do many people think pocket money is good?", "为什么很多人认为零花钱有好处？"],
+          ["It helps children learn how to use money", "它帮助孩子学会用钱"],
+          [
+            ["It makes children rich", "它让孩子变富"],
+            ["It means parents do not need to buy food", "父母就不用买食物了"],
+          ],
+          ['"They believe pocket money helps children learn how to use money."', "他们相信零花钱能帮助孩子学会用钱。"],
+        ],
+        [
+          ["What do some parents give pocket money for?", "有些父母给零花钱是为了什么？"],
+          ["Jobs at home, like washing the dishes", "做家务，比如洗碗"],
+          [
+            ["Good weather", "好天气"],
+            ["Watching TV", "看电视"],
+          ],
+          [
+            '"Some parents give pocket money only for jobs at home, like washing the dishes or cleaning the bedroom."',
+            "有些父母只在孩子做家务时给零花钱，比如洗碗或打扫卧室。",
+          ],
+        ],
+        [
+          ["What do the people who disagree say?", "持反对意见的人怎么说？"],
+          ["Children should help at home because they are part of the family", "孩子应该帮忙做家务，因为他们是家庭的一员"],
+          [
+            ["Children should get more money", "孩子应该得到更多钱"],
+            ["Children should not go to school", "孩子不应该上学"],
+          ],
+          [
+            '"They say children should help at home because they are part of the family, not because they get paid."',
+            "他们说孩子应该帮忙做家务，因为他们是家庭的一员，而不是因为有报酬。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

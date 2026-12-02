@@ -1260,5 +1260,72 @@ Many people think these cars will be common one day. But it will take many years
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-can-video-games-be-good",
+      title: ["Can Video Games Be Good?", "电子游戏能有好处吗？"],
+      body: `Many parents worry about video games. They think games are a waste of time and bad for children. Too much gaming can certainly cause problems. But scientists have also found that some games can be good for us.
+
+First, some games can train the brain. In fast action games, players must notice many things at once and make quick decisions. Studies show that these players are often better at paying attention to several things at the same time.
+
+Second, puzzle and building games can help with problem solving. In some games, players build whole cities, plan farms or design machines. They need to plan and try again when things go wrong.
+
+Third, many games are social. Friends play together online, talk and work as a team. For some shy children, games can be an easy way to make friends.
+
+Some doctors even use games to help patients. There are special games that help people move their arms again after an accident.
+
+But there are dangers too. Playing for many hours means less time for sleep, homework, sport and real friends.
+
+So what is the answer? Most experts agree that games are fine in small amounts. Choose good games, set a time limit, and always put the phone or controller down before bed.`,
+      glossed: [
+        "waste",
+        "gaming",
+        "certainly",
+        "action",
+        "decisions",
+        "studies",
+        "attention",
+        "puzzle",
+        "solving",
+        "design",
+        "social",
+        "patients",
+        "experts",
+        "amounts",
+        "limit",
+        "controller",
+      ],
+      questions: [
+        [
+          ["What can fast action games help with?", "快节奏动作游戏有什么帮助？"],
+          ["Paying attention to several things at once", "同时注意多件事"],
+          [
+            ["Sleeping better", "睡得更好"],
+            ["Learning to cook", "学做饭"],
+          ],
+          [
+            '"Studies show that these players are often better at paying attention to several things at the same time."',
+            "研究表明，这些玩家往往更擅长同时注意几件事。",
+          ],
+        ],
+        [
+          ["How can games help shy children?", "游戏怎样帮助害羞的孩子？"],
+          ["They can be an easy way to make friends", "它们是交朋友的简便方式"],
+          [
+            ["They help them speak louder", "帮他们说话更大声"],
+            ["They keep them away from people", "让他们远离人群"],
+          ],
+          ['"For some shy children, games can be an easy way to make friends."', "对一些害羞的孩子来说，游戏是交朋友的简便方式。"],
+        ],
+        [
+          ["What do most experts agree about games?", "大多数专家对游戏有什么共识？"],
+          ["They are fine in small amounts", "适量玩是可以的"],
+          [
+            ["They are always bad", "它们总是有害的"],
+            ["Children should play all day", "孩子应该整天玩"],
+          ],
+          ['"Most experts agree that games are fine in small amounts."', "大多数专家认为，适量玩游戏是可以的。"],
+        ],
+      ],
+    }),
   ],
 };

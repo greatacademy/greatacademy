@@ -1218,5 +1218,53 @@ Many people train for months for their first marathon. For them, the goal is not
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-jumping-rope",
+      title: ["Jumping Rope", "跳绳"],
+      body: `In playgrounds all over China, you can see children jumping rope. It is one of the most popular sports in Chinese schools, and in many places it is part of the sports test for students.
+
+Jumping rope is simple. You need only a rope and a little space. You hold one end of the rope in each hand, turn it over your head and jump each time it comes under your feet. It sounds easy, but doing it fast and for a long time is hard work.
+
+It is also great exercise. Ten minutes of fast jumping rope is about as good as thirty minutes of slow running. It makes your heart and legs strong, and it helps your balance.
+
+There are many ways to jump. You can turn the rope two times for each jump, called a "double under". In some games, two people turn a long rope, and others run in and jump.
+
+At the top level, jumping rope is a real competitive sport, with world championships. The best athletes are amazingly fast. Some can jump more than one hundred times in just thirty seconds!
+
+If you want to start, begin slowly. Wear good shoes, jump on a soft floor and keep your jumps low.`,
+      glossed: ["rope", "balance", "athletes", "double", "competitive", "championships", "amazingly"],
+      questions: [
+        [
+          ["What do you need to jump rope?", "跳绳需要什么？"],
+          ["Only a rope and a little space", "只要一根绳子和一点空间"],
+          [
+            ["A big field and a ball", "一大片场地和一个球"],
+            ["Special shoes and a teacher", "特殊的鞋和一位老师"],
+          ],
+          ['"You need only a rope and a little space."', "你只需要一根绳子和一点空间。"],
+        ],
+        [
+          ["Ten minutes of fast jumping rope is as good as what?", "十分钟快速跳绳相当于什么？"],
+          ["About thirty minutes of slow running", "大约三十分钟慢跑"],
+          [
+            ["About ten hours of walking", "大约十小时步行"],
+            ["About one minute of swimming", "大约一分钟游泳"],
+          ],
+          [
+            '"Ten minutes of fast jumping rope is about as good as thirty minutes of slow running."',
+            "十分钟快速跳绳大约相当于三十分钟慢跑。",
+          ],
+        ],
+        [
+          ['What is a "double under"?', "什么是“双摇”？"],
+          ["Turning the rope two times for each jump", "每跳一次绳子转两圈"],
+          [
+            ["Jumping with two people", "两个人一起跳"],
+            ["Jumping on one foot", "单脚跳"],
+          ],
+          ["\"You can turn the rope two times for each jump, called a 'double under'.\"", "你可以每跳一次让绳子转两圈，这叫“双摇”。"],
+        ],
+      ],
+    }),
   ],
 };

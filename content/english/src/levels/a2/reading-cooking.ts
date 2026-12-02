@@ -1222,5 +1222,55 @@ People have used yeast to make bread for thousands of years. The people of ancie
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-a-better-lunch-box",
+      title: ["A Better Lunch Box", "更好的午餐盒"],
+      body: `Every day, Sophie takes a lunch box to school. For years, it was the same: a white bread sandwich with cheese, a bag of crisps and some chocolate. By two o'clock in the afternoon, she always felt tired and hungry again.
+
+Then, in a health class, her teacher talked about lunch boxes. "A good lunch has four parts," she said. "Something to give you energy, something to help you grow, some fruit or vegetables, and a drink."
+
+That weekend, Sophie and her dad made a plan. For energy, she now chooses brown bread, rice or noodles, which give energy for longer than white bread. To help her grow, she adds eggs, chicken, fish or beans. For fruit and vegetables, she puts in small tomatoes, carrot sticks, an apple or some grapes. And for a drink, she takes water instead of sweet juice.
+
+Sophie also learned some tricks. On Sunday evening, she cooks extra rice and chicken, so she has food for Monday. She keeps her lunch box cool with a frozen bottle of water, which melts by lunch time.
+
+She still has a small chocolate treat on Fridays. But now she feels much better in the afternoon, and her grades have gone up a little too.`,
+      names: ["Sophie"],
+      glossed: ["crisps", "grapes", "juice", "tricks", "extra", "frozen", "treat", "grades"],
+      questions: [
+        [
+          ["How did Sophie feel in the afternoon with her old lunch?", "吃以前的午餐，索菲下午感觉怎样？"],
+          ["Tired and hungry again", "又累又饿"],
+          [
+            ["Full of energy", "精力充沛"],
+            ["Very happy", "非常开心"],
+          ],
+          ['"By two o\'clock in the afternoon, she always felt tired and hungry again."', "到了下午两点，她总是又累又饿。"],
+        ],
+        [
+          ["What are the four parts of a good lunch?", "好的午餐有哪四个部分？"],
+          ["Energy food, food to grow, fruit or vegetables, and a drink", "提供能量的食物、帮助成长的食物、水果或蔬菜，以及饮料"],
+          [
+            ["Bread, crisps, chocolate and juice", "面包、薯片、巧克力和果汁"],
+            ["Only meat and rice", "只有肉和米饭"],
+          ],
+          [
+            '"Something to give you energy, something to help you grow, some fruit or vegetables, and a drink."',
+            "提供能量的东西、帮助成长的东西、一些水果或蔬菜，再加一份饮料。",
+          ],
+        ],
+        [
+          ["How does Sophie keep her lunch box cool?", "索菲怎样让午餐盒保持凉爽？"],
+          ["With a frozen bottle of water", "用一瓶冻住的水"],
+          [
+            ["She puts it in the fridge at school", "她把它放进学校的冰箱"],
+            ["She eats lunch at ten o'clock", "她十点就吃午饭"],
+          ],
+          [
+            '"She keeps her lunch box cool with a frozen bottle of water, which melts by lunch time."',
+            "她用一瓶冻住的水让午餐盒保持凉爽，到午饭时冰就化了。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

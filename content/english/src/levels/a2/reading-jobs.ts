@@ -1217,5 +1217,60 @@ But Mrs. He loves her job. "When people drink my tea," she says, "they taste the
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-old-hair-shop",
+      title: ["The Old Hair Shop", "老理发店"],
+      body: `Mr. Tang has cut hair in the same small shop on our street for forty years. His shop has one big chair, one mirror and an old radio.
+
+He learned to cut hair from his father when he was sixteen.
+
+A haircut in his shop costs twenty-five yuan. In the new shops in the shopping center, it costs more than one hundred. But Mr. Tang does not want to charge more. "My customers are my neighbors," he says. "Many of them are old and do not have much money."
+
+He knows exactly how each customer likes their hair. He has cut the hair of three generations in some families: the grandfather, the father and the son. Some old customers cannot walk to the shop any more, so Mr. Tang goes to their homes on Monday mornings, when the shop is closed.
+
+While he works, he listens. People tell him about their children, their health and their worries. "My job is part doctor, part friend," he says.
+
+Mr. Tang is sixty-four now. His son works in an office and does not want the shop. "When I stop, maybe the shop will close," he says sadly. "But not yet. My hands are still good."`,
+      names: ["Tang"],
+      glossed: ["haircut", "yuan", "charge", "customers", "customer", "generations", "worries", "sadly"],
+      questions: [
+        [
+          ["How long has Mr. Tang cut hair in the shop?", "唐师傅在这家店理发多久了？"],
+          ["Forty years", "四十年"],
+          [
+            ["Sixteen years", "十六年"],
+            ["Four years", "四年"],
+          ],
+          [
+            '"Mr. Tang has cut hair in the same small shop on our street for forty years."',
+            "唐师傅在我们街上的同一家小店理发已经四十年了。",
+          ],
+        ],
+        [
+          ["Why does Mr. Tang not want to charge more?", "唐师傅为什么不想涨价？"],
+          ["His customers are neighbors, and many do not have much money", "他的顾客是邻居，很多人钱不多"],
+          [
+            ["Nobody comes to his shop", "没人来他的店"],
+            ["His father told him not to", "他父亲不让"],
+          ],
+          [
+            '"My customers are my neighbors," he says. "Many of them are old and do not have much money."',
+            "他说：“我的顾客都是邻居，很多人年纪大了，没什么钱。”",
+          ],
+        ],
+        [
+          ["What does Mr. Tang do on Monday mornings?", "唐师傅星期一上午做什么？"],
+          ["He cuts hair in the homes of old customers", "他去老顾客家里理发"],
+          [
+            ["He goes fishing", "他去钓鱼"],
+            ["He works in an office", "他在办公室上班"],
+          ],
+          [
+            '"Some old customers cannot walk to the shop any more, so Mr. Tang goes to their homes on Monday mornings."',
+            "一些老顾客走不动了，唐师傅就在星期一上午去他们家里。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

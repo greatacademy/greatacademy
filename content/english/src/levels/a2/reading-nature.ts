@@ -1225,5 +1225,56 @@ Many animals hide under the ground during the hot day and come out at night. Peo
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-journey-of-water",
+      title: ["The Journey of Water", "水的旅程"],
+      body: `The water you drink today might be millions of years old. This is because water on Earth moves around in a never-ending circle. Scientists call it the water cycle.
+
+It starts with the sun. When the sun heats the sea, rivers and lakes, some of the water turns into a gas and goes up into the air. You cannot see it.
+
+High in the sky, the air is cold. The water in the air gets cold and turns back into tiny drops. Millions of these drops together make clouds.
+
+When the drops in a cloud join and become too heavy, they fall to the ground. This is rain. If it is very cold, they fall as snow.
+
+Some of the rain goes into rivers, which carry it back to the sea. Some goes into the ground. Plants drink it with their roots, and people get it from wells. In cold places, some water stays as ice for thousands of years.
+
+Then the sun heats the water again, and the journey starts once more.
+
+The amount of water on Earth stays almost the same. But only a very small part of it is fresh water that we can drink. Most of it is salty water in the sea. That is why we must not waste it.`,
+      names: ["Earth"],
+      glossed: ["journey", "never-ending", "cycle", "gas", "wells", "amount", "waste"],
+      questions: [
+        [
+          ["What makes the water go up into the air?", "是什么让水升到空中？"],
+          ["The sun warms it", "太阳加热它"],
+          [
+            ["The wind pushes it", "风推它"],
+            ["Fish move it", "鱼带动它"],
+          ],
+          [
+            '"When the sun heats the sea, rivers and lakes, some of the water turns into a gas and goes up into the air."',
+            "太阳加热大海、河流和湖泊时，一部分水变成气体升到空中。",
+          ],
+        ],
+        [
+          ["When does water fall from a cloud?", "水什么时候从云里落下？"],
+          ["When the drops join and become too heavy", "水滴聚集变得太重时"],
+          [
+            ["When the sun is very hot", "太阳很热时"],
+            ["Only at night", "只在夜里"],
+          ],
+          ['"When the drops in a cloud join and become too heavy, they fall to the ground."', "云里的水滴聚集变得太重时，就会落到地面。"],
+        ],
+        [
+          ["Why must we not waste water?", "为什么我们不能浪费水？"],
+          ["Only a small part of water on Earth is fresh water we can drink", "地球上只有很少一部分是能喝的淡水"],
+          [
+            ["Water is very expensive", "水很贵"],
+            ["The sun will stop", "太阳会停止"],
+          ],
+          ['"But only a very small part of it is fresh water that we can drink."', "但只有很小一部分是我们能喝的淡水。"],
+        ],
+      ],
+    }),
   ],
 };

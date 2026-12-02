@@ -1222,5 +1222,74 @@ See a doctor if your cough lasts more than three weeks, if you cough up blood, o
         ],
       ],
     }),
+    passage({
+      id: "a2-health-two-minutes-twice-a-day",
+      title: ["Two Minutes, Twice a Day", "每天两次，每次两分钟"],
+      body: `Your teeth have to last for your whole life. Children lose their first teeth, but the second teeth are the last ones. So it is very important to take care of them.
+
+The main danger for teeth is something called plaque. Plaque is a soft, sticky layer that forms on your teeth every day. It is full of tiny living things. When you eat sugar, these living things make acid, and the acid makes holes in your teeth. Plaque can also make your gums red and sore.
+
+The good news is that brushing removes plaque. Dentists say you should brush your teeth twice a day, in the morning and before bed, for two minutes each time. Two minutes is longer than most people think. Try using a timer or a song.
+
+Brush gently, in small circles. Do not forget the teeth at the very back of your mouth. Change your toothbrush every three months, or when it starts to look old.
+
+After you brush at night, do not eat or drink anything except water. Also try not to eat sweet snacks between meals.
+
+Finally, visit a dentist once or twice a year, even if your teeth do not hurt. Small problems are much easier to fix early.`,
+      glossed: [
+        "plaque",
+        "sticky",
+        "layer",
+        "forms",
+        "acid",
+        "gums",
+        "sore",
+        "brushing",
+        "removes",
+        "dentists",
+        "brush",
+        "timer",
+        "gently",
+        "circles",
+        "toothbrush",
+        "except",
+        "dentist",
+      ],
+      questions: [
+        [
+          ["What is plaque?", "牙菌斑是什么？"],
+          ["A soft, sticky layer on your teeth", "牙齿上一层软而黏的东西"],
+          [
+            ["A kind of sweet", "一种糖"],
+            ["A part of your toothbrush", "牙刷的一部分"],
+          ],
+          ['"Plaque is a soft, sticky layer that forms on your teeth every day."', "牙菌斑是每天在牙齿上形成的一层软而黏的东西。"],
+        ],
+        [
+          ["How long should you brush each time?", "每次应该刷多久？"],
+          ["Two minutes", "两分钟"],
+          [
+            ["Thirty seconds", "三十秒"],
+            ["Ten minutes", "十分钟"],
+          ],
+          [
+            '"Dentists say you should brush your teeth twice a day, in the morning and before bed, for two minutes each time."',
+            "牙医说，每天应该刷两次牙，早上和睡前各一次，每次两分钟。",
+          ],
+        ],
+        [
+          ["How often should you change your toothbrush?", "多久应该换一次牙刷？"],
+          ["Every three months", "每三个月"],
+          [
+            ["Every week", "每周"],
+            ["Every five years", "每五年"],
+          ],
+          [
+            '"Change your toothbrush every three months, or when it starts to look old."',
+            "每三个月换一次牙刷，或者在它看起来旧了的时候换。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

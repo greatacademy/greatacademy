@@ -1190,5 +1190,51 @@ I want to go back every Saturday. And I hope that one day, someone will take Bea
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-family-photo",
+      title: ["The Family Photo", "全家福"],
+      body: `Last Sunday was the eightieth birthday of my grandmother. The whole family came together for a big lunch at a restaurant.
+
+It was not easy. My uncle flew from Shenzhen with his wife and twin boys. My aunt drove for five hours from the countryside. My cousin Lily came back from her university in Wuhan. In total, there were twenty-three people. The last time we were all together was six years ago.
+
+The restaurant gave us a big round table in a private room. There was so much food: fish, duck, dumplings, vegetables and a huge bowl of long noodles. In China, people eat long noodles on birthdays as a wish for a long life.
+
+After lunch, everyone sang "Happy Birthday" and Grandma blew out the candles on her cake. Then my father said, "We need a family photo!"
+
+That was the hardest part of the day. The twins would not stand still. My uncle had his eyes closed in three photos. Grandpa kept talking to the waiter. The waiter took more than twenty photos before we got one where everyone was looking at the camera and smiling.
+
+Now the photo is on the wall in the living room of my grandparents. Grandma says it is the best present she got.`,
+      names: ["Shenzhen", "Lily", "Wuhan"],
+      glossed: ["eightieth", "twin", "twins", "countryside", "total", "private"],
+      questions: [
+        [
+          ["How many people came to the lunch?", "来吃午饭的有多少人？"],
+          ["Twenty-three", "二十三个"],
+          [
+            ["Eight", "八个"],
+            ["Six", "六个"],
+          ],
+          ['"In total, there were twenty-three people."', "一共有二十三个人。"],
+        ],
+        [
+          ["Why do people in China eat long noodles on birthdays?", "中国人为什么过生日吃长面条？"],
+          ["As a wish for a long life", "寓意长寿"],
+          [
+            ["Because they are cheap", "因为便宜"],
+            ["Because children like them", "因为孩子们喜欢"],
+          ],
+          ['"In China, people eat long noodles on birthdays as a wish for a long life."', "在中国，人们过生日吃长面条，寓意长寿。"],
+        ],
+        [
+          ["Why was taking the photo hard?", "为什么拍照很难？"],
+          ["People moved, closed their eyes or talked", "有人乱动、闭眼或说话"],
+          [
+            ["The camera was broken", "相机坏了"],
+            ["The room was too dark", "房间太暗"],
+          ],
+          ['"The twins would not stand still. My uncle had his eyes closed in three photos."', "双胞胎站不住，叔叔有三张照片闭着眼。"],
+        ],
+      ],
+    }),
   ],
 };

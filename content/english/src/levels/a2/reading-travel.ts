@@ -1231,5 +1231,54 @@ At home, her friends liked their key rings. But the thing Ruby loves most is her
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-tower-in-paris",
+      title: ["A Tower in Paris", "巴黎的铁塔"],
+      body: `For years, Wen Wen dreamed of seeing the Eiffel Tower. Last spring, she finally went to Paris with her parents.
+
+The tower was even bigger than she expected. It is about three hundred and thirty meters tall, as tall as a building with eighty floors. It was built for a big world fair in 1889, to celebrate one hundred years since the French Revolution. For about forty years, it was the tallest building in the world.
+
+Surprisingly, many people in Paris hated it at first. Some famous artists wrote a letter saying it was ugly. The tower was meant to stand for only twenty years. But it became useful for radio, so the city kept it. Today, it is the symbol of Paris, and about six million people visit it every year.
+
+Wen Wen and her family took the lift to the top. Paris lay below them like a map: the river, the old bridges, the white church on the hill.
+
+In the evening, they sat in a park near the tower. When it got dark, the tower began to sparkle with thousands of lights. This happens for five minutes every hour after dark.
+
+"It is like a giant Christmas tree," said Wen Wen. She took about a hundred photos.`,
+      names: ["Wen", "Eiffel", "Tower", "Paris", "French", "Revolution"],
+      glossed: ["fair", "celebrate", "surprisingly", "ugly", "symbol", "sparkle", "giant"],
+      questions: [
+        [
+          ["Why was the Eiffel Tower built?", "埃菲尔铁塔为什么而建？"],
+          ["For a big world fair in 1889", "为1889年的一个大型世界博览会"],
+          [
+            ["For the Olympic Games", "为奥运会"],
+            ["As a church", "作为教堂"],
+          ],
+          [
+            '"It was built for a big world fair in 1889, to celebrate one hundred years since the French Revolution."',
+            "它为1889年的一个大型世界博览会而建，以纪念法国大革命一百周年。",
+          ],
+        ],
+        [
+          ["Why did the city keep the tower?", "这座城市为什么保留了铁塔？"],
+          ["It became useful for radio", "它在无线电方面变得有用"],
+          [
+            ["The artists asked for it", "艺术家们要求的"],
+            ["It was too heavy to move", "它太重搬不动"],
+          ],
+          ['"But it became useful for radio, so the city kept it."', "但它在无线电方面变得有用，所以城市保留了它。"],
+        ],
+        [
+          ["How often does the tower sparkle after dark?", "天黑后铁塔多久闪烁一次？"],
+          ["For five minutes every hour", "每小时闪五分钟"],
+          [
+            ["All night without stopping", "整夜不停"],
+            ["Only once a year", "一年只有一次"],
+          ],
+          ['"This happens for five minutes every hour after dark."', "天黑后每小时闪烁五分钟。"],
+        ],
+      ],
+    }),
   ],
 };

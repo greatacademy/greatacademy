@@ -1247,5 +1247,54 @@ When he came back, everyone clapped. He smiled and played their favorite song.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-building-chat-group",
+      title: ["The Building Chat Group", "楼里的聊天群"],
+      body: `Two years ago, a young woman on the fourth floor of our building started a chat group on her phone. She invited all the neighbors to join. Now there are almost two hundred people in it.
+
+At first, people only used it for small things. "Whose blue umbrella is by the lift?" "The water will be off tomorrow from ten to twelve." But soon, the group became much more useful.
+
+When old Mr. Hu fell in his kitchen and could not get up, he sent a message to the group. Within five minutes, two neighbors were at his door, and one of them called an ambulance. The doctor said that the quick help was very important.
+
+During heavy snow last winter, nobody could go shopping. People shared what they had. A family with lots of rice gave some to others. A man who works at a bakery brought bread for everyone.
+
+The group also helps people find lost things. Last month, a little girl lost her favorite toy rabbit in the garden. Someone posted a photo of it, and it was back with her in an hour.
+
+Of course, there are sometimes arguments, about noise or parking. But most people agree: the chat group has made our building feel like a village.`,
+      names: ["Hu"],
+      glossed: ["chat", "invited", "ambulance", "bakery", "posted", "arguments", "parking"],
+      questions: [
+        [
+          ["How many people are in the chat group now?", "现在聊天群里有多少人？"],
+          ["Almost two hundred", "将近两百人"],
+          [
+            ["About twenty", "大约二十人"],
+            ["Almost two thousand", "将近两千人"],
+          ],
+          ['"Now there are almost two hundred people in it."', "现在群里将近有两百人。"],
+        ],
+        [
+          ["What happened when Mr. Hu fell in his kitchen?", "胡先生在厨房摔倒时发生了什么？"],
+          ["Two neighbors came within five minutes", "两位邻居五分钟内就赶到了"],
+          [
+            ["Nobody saw his message", "没人看到他的消息"],
+            ["He waited all night", "他等了一整夜"],
+          ],
+          [
+            '"Within five minutes, two neighbors were at his door, and one of them called an ambulance."',
+            "五分钟内，两位邻居就到了他家门口，其中一人叫了救护车。",
+          ],
+        ],
+        [
+          ["How did the group help the little girl?", "聊天群怎样帮助了那个小女孩？"],
+          ["Someone posted a photo, and her toy came back in an hour", "有人发了照片，一小时内玩具就回来了"],
+          [
+            ["Someone bought her a new toy", "有人给她买了新玩具"],
+            ["Someone gave her a real rabbit", "有人给了她一只真兔子"],
+          ],
+          ['"Someone posted a photo of it, and it was back with her in an hour."', "有人发了它的照片，一小时内玩具就回到了她手里。"],
+        ],
+      ],
+    }),
   ],
 };

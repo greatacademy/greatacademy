@@ -1239,5 +1239,68 @@ Today, many tourists come to see it.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-halloween-night",
+      title: ["Halloween Night", "万圣节之夜"],
+      body: `Halloween is on the thirty-first of October. It is popular in America, England and Ireland. Today, many young people in Asia enjoy it too.
+
+The festival is very old. More than two thousand years ago, people in Ireland had a festival at the end of summer. They believed that the dead came back on that night. People lit big fires. They wore masks so the dead would not know them.
+
+Today, it is mostly fun for children. They dress up as witches, monsters or animals. Then, in the evening, they go from house to house and knock on doors. When someone opens the door, the children say, "Trick or treat!" The people give them sweets or chocolate.
+
+Halloween is also famous for pumpkin lanterns. People cut a face into a big orange pumpkin and put a candle inside. At night, the face shines in the dark. This idea came from Ireland too. But people there first used other vegetables. Pumpkins only grew in America then. It is fun to make a lantern with your family.
+
+Many people also put spiders, bats and other scary things on their houses.
+
+For many children, it is the most exciting night of the autumn!`,
+      names: ["Halloween", "Ireland", "Asia"],
+      glossed: [
+        "lit",
+        "masks",
+        "mostly",
+        "witches",
+        "monsters",
+        "trick",
+        "treat",
+        "sweets",
+        "pumpkin",
+        "pumpkins",
+        "lantern",
+        "lanterns",
+        "scary",
+      ],
+      questions: [
+        [
+          ["When is Halloween?", "万圣节是哪天？"],
+          ["On the thirty-first of October", "十月三十一日"],
+          [
+            ["On the first of January", "一月一日"],
+            ["On the twenty-fifth of December", "十二月二十五日"],
+          ],
+          ['"Halloween is on the thirty-first of October."', "万圣节在十月三十一日。"],
+        ],
+        [
+          ["What do children say when someone opens the door?", "有人开门时孩子们说什么？"],
+          ['"Trick or treat!"', "“不给糖就捣蛋！”"],
+          [
+            ['"Happy New Year!"', "“新年快乐！”"],
+            ['"Good night!"', "“晚安！”"],
+          ],
+          ["\"When someone opens the door, the children say, 'Trick or treat!'\"", "有人开门时，孩子们会说：“不给糖就捣蛋！”"],
+        ],
+        [
+          ["What did people in Ireland first use for lanterns?", "爱尔兰人最初用什么做灯笼？"],
+          ["Other vegetables", "其他蔬菜"],
+          [
+            ["Pumpkins", "南瓜"],
+            ["Paper boxes", "纸盒"],
+          ],
+          [
+            '"This idea came from Ireland too. But people there first used other vegetables."',
+            "这个做法也来自爱尔兰，但那里的人最初用的是其他蔬菜。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

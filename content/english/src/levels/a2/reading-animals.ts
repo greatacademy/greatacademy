@@ -1216,5 +1216,81 @@ Male kangaroos sometimes fight each other. They stand up on their tails and kick
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-tallest-animal",
+      title: ["The Tallest Animal", "最高的动物"],
+      body: `Giraffes are the tallest animals in the world. An adult male can be more than five meters tall. That is as tall as a house with two floors! Giraffes live in the dry grasslands of Africa.
+
+The most famous part of a giraffe is its very long neck. It can be about two meters long. Surprisingly, a giraffe has only seven bones in its neck, the same as a human. But each bone is very long.
+
+Why do giraffes have such long necks? Their long necks help them reach the leaves at the top of tall trees, where other animals cannot reach. Their favorite food is the leaves of the acacia tree. These trees have sharp thorns, but giraffes use their long, strong tongues to pull the leaves off. A giraffe tongue can be about fifty centimeters long, and it is dark blue or purple!
+
+A tall body has problems too. When a giraffe wants to drink, it has to spread its front legs wide and bend down. This is when it is most in danger from lions.
+
+
+
+Each giraffe has a different pattern of spots on its body, like a human fingerprint. Today, giraffes are in danger in many places.`,
+      names: ["Africa"],
+      glossed: [
+        "giraffes",
+        "giraffe",
+        "adult",
+        "male",
+        "grasslands",
+        "surprisingly",
+        "human",
+        "necks",
+        "acacia",
+        "thorns",
+        "tongues",
+        "tongue",
+        "centimeters",
+        "spread",
+        "bend",
+        "naps",
+        "pattern",
+        "spots",
+        "fingerprint",
+        "wild",
+      ],
+      questions: [
+        [
+          ["How many bones does a giraffe have in its neck?", "长颈鹿的脖子里有几块骨头？"],
+          ["Seven", "七块"],
+          [
+            ["Seventy", "七十块"],
+            ["Two", "两块"],
+          ],
+          [
+            '"Surprisingly, a giraffe has only seven bones in its neck, the same as a human."',
+            "令人惊讶的是，长颈鹿脖子里只有七块骨头，和人一样。",
+          ],
+        ],
+        [
+          ["What color is a giraffe tongue?", "长颈鹿的舌头是什么颜色？"],
+          ["Dark blue or purple", "深蓝色或紫色"],
+          [
+            ["Bright red", "鲜红色"],
+            ["White", "白色"],
+          ],
+          [
+            '"A giraffe tongue can be about fifty centimeters long, and it is dark blue or purple!"',
+            "长颈鹿的舌头可达五十厘米长，而且是深蓝色或紫色的！",
+          ],
+        ],
+        [
+          ["When is a giraffe most in danger from lions?", "长颈鹿什么时候最容易受到狮子的威胁？"],
+          ["When it bends down to drink", "低头喝水时"],
+          [
+            ["When it is eating leaves", "吃树叶时"],
+            ["When it is running", "奔跑时"],
+          ],
+          [
+            '"When a giraffe wants to drink, it has to spread its front legs wide and bend down. This is when it is most in danger from lions."',
+            "长颈鹿喝水时得把前腿张得很开并低下头，这时它最容易受到狮子的威胁。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
