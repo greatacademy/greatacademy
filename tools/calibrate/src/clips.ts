@@ -3,26 +3,32 @@
 // `calibrate --speech stt:<language>`: the corrected sentences test how well a route hears (stt), the sentences with
 // errors whether it keeps them (stt-verbatim). Synthetic voices test the route; recordings of learners remain.
 // With --language zh-CN it makes the same set in Chinese from errors-zh.ts, said by Chinese voices.
+// With --talks it makes the spoken set of the talks instead, for `calibrate --spoken`: a sample of the talks of the gold
+// sets named, each said by one of several voices at a learner's pace with a quiet room's noise mixed in, and talks.jsonl.
 // With --sounds it makes E4.6's set for `calibrate --speech pronunciation:<language>` instead: each word of sounds.ts
 // read right and with one sound changed through SSML phonemes by each of several voices, each labeled by how it was
 // made, of which it keeps those sound-check.ts confirms, and the checks in sound-checks.json; with --language zh-CN
 // too, the words of sounds-zh.ts, read in SAPI pinyin by Mandarin voices and by multilingual voices of other languages.
 //
-//   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN]
+//   pnpm nx run calibrate:clips -- --out <folder> [--sounds | --language zh-CN | --talks <gold set>… [--per <n>]]
 //
 // The key and region come from AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in .env.local at the repository's root; the
 // key is never printed.
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 
+import { writeWav } from "@ga/judge";
+
 import { errorSentences } from "./errors.ts";
 import { zhErrorSentences } from "./errors-zh.ts";
+import { parseGoldSet } from "./gold.ts";
 import { phonemeHearer } from "./phonemes.ts";
 import { checkSounds, pinyinHeardAsChanged, type SoundTake, samplesOf } from "./sound-check.ts";
 import { SOUND_CHANGES } from "./sounds.ts";
 import { ZH_SOUND_CHANGES } from "./sounds-zh.ts";
+import { addNoise, sampleTalks } from "./spoken.ts";
 
 /** VOICES are the voices the sentences are said in, in turn: American, British, Australian and Indian English. */
 const VOICES = [
@@ -70,7 +76,32 @@ const ZH_SOUND_VOICES = [
   ["en-US", "en-US-AndrewMultilingualNeural"],
 ] as const;
 
-const { values } = parseArgs({ options: { out: { type: "string" }, sounds: { type: "boolean" }, language: { type: "string" } } });
+/**
+ * TALK_VOICES say the talks, in turn: American, British, Australian and Indian English, and multilingual Chinese voices
+ * speaking English, as the Chinese-speaking learners of the first markets do.
+ */
+const TALK_VOICES = [
+  ["en-US", "en-US-AvaNeural"],
+  ["en-GB", "en-GB-RyanNeural"],
+  ["en-AU", "en-AU-NatashaNeural"],
+  ["en-IN", "en-IN-PrabhatNeural"],
+  ["zh-CN", "zh-CN-XiaoxiaoMultilingualNeural"],
+  ["zh-CN", "zh-CN-YunyiMultilingualNeural"],
+] as const;
+
+/** TALK_RATE slows the voices to a learner's pace, and TALK_SNR_DB is the noise of a quiet room behind them. */
+const TALK_RATE = "-10%";
+const TALK_SNR_DB = 25;
+
+const { values } = parseArgs({
+  options: {
+    out: { type: "string" },
+    sounds: { type: "boolean" },
+    language: { type: "string" },
+    talks: { type: "string", multiple: true },
+    per: { type: "string" },
+  },
+});
 if (!values.out) throw new Error("name --out <folder>");
 const env = Object.fromEntries(
   readFileSync(new URL("../../../.env.local", import.meta.url), "utf8")
@@ -158,6 +189,34 @@ const say = (id: string, text: string, n: number) => {
   const [lang, voice] = voices[n % voices.length]!;
   return speak(id, lang, voice, xml(text));
 };
+
+if (values.talks?.length) {
+  const files = values.talks.flatMap((p) =>
+    statSync(p).isDirectory()
+      ? readdirSync(p)
+          .filter((f) => f.endsWith(".jsonl"))
+          .sort()
+          .map((f) => join(p, f))
+      : [p],
+  );
+  const seen = new Set<string>();
+  const set = files.flatMap((f) => parseGoldSet(readFileSync(f, "utf8"), seen).map((l) => l.gold));
+  for (const [i, text] of sampleTalks(set, Number(values.per ?? "100")).entries()) {
+    const [lang, voice] = TALK_VOICES[i % TALK_VOICES.length]!;
+    // A voice of another language speaks the talk in English.
+    const said = `<prosody rate="${TALK_RATE}">${xml(text.text)}</prosody>`;
+    const inner = lang.startsWith("en") ? said : `<lang xml:lang="en-US">${said}</lang>`;
+    const id = `${text.id}--v${i % TALK_VOICES.length}`;
+    const clean = await speak(`${id}--clean`, lang, voice, inner);
+    const file = `${id}.wav`;
+    const noisy = addNoise(samplesOf(readFileSync(join(values.out, clean))), TALK_SNR_DB, i + 1);
+    writeFileSync(join(values.out, file), writeWav(new Uint8Array(noisy.buffer)));
+    lines.push(JSON.stringify({ id, text: text.id, audio: file, voice }));
+  }
+  writeFileSync(join(values.out, "talks.jsonl"), `${lines.join("\n")}\n`);
+  console.log(`${lines.length} talks in ${values.out}`);
+  process.exit(0);
+}
 
 if (values.sounds) {
   // Each word read right and changed by every voice, so that each changed clip has the same voice's word read right

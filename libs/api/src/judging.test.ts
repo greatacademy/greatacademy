@@ -21,6 +21,7 @@ import { LearningService, type Session } from "@ga/proto/learning/v1/learning_pb
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { adminService } from "./admin.ts";
+import { qualifyingRoute } from "./capabilities.ts";
 import { MIN_CROSSED, MIN_DRIFT_CHECKS } from "./checks.ts";
 import { dbKey, userIdKey } from "./context.ts";
 import { type Alarm, DAILY_JUDGMENTS, JUDGING_DAILY_REFUSAL, JUDGING_RATE_REFUSAL, MAX_TRIES, runCostCheck } from "./costs.ts";
@@ -393,6 +394,24 @@ describe("judged writing", () => {
     expect(res.pending).toBe(true);
     await settled();
     expect((await learning.getJudgment({ sessionId: session.id, index: 0 })).feedback?.correct).toBe(true);
+  });
+
+  it("serves a judge of talks only once it has passed the spoken calibration", async () => {
+    const providerId = await addRoutes();
+    const at = new Date(now);
+    const route = { providerId, model: "m1", promptVersion: "talk-1" };
+    await recordCalibration(db, { criterion: "talk-g8-claim@1", ...route, measured: 0.9, bar: 0.8, passed: true, at });
+    await setRoute(db, { use: "judgment", target: "talk", position: "primary", ...route, live: true, updatedAt: at });
+    const [learner] = await db.select().from(schema.learner);
+    const talk = () => qualifyingRoute(db, "talk", "talk-g8-claim@1", learner!.id, "writing", now);
+    expect(await talk()).toBeUndefined();
+    await recordCalibration(db, { criterion: "spoken:talk", ...route, measured: 0.9, bar: 0.95, passed: false, at });
+    expect(await talk()).toBeUndefined();
+    now += 1000;
+    await recordCalibration(db, { criterion: "spoken:talk", ...route, measured: 0.97, bar: 0.95, passed: true, at: new Date(now) });
+    expect(await talk()).toMatchObject({ providerId, model: "m1", promptVersion: "talk-1" });
+    // Written judges need no spoken calibration.
+    expect(await qualifyingRoute(db, "writing", "states-point@1", learner!.id, "writing", now)).toMatchObject({ providerId });
   });
 
   it("retries a failing model, keeps its reason without the text, and after the limit lets the learner skip", async () => {

@@ -11,11 +11,12 @@ import {
   WRITING_CRITERIA as chineseWriting,
   LEVEL_WRITING_CRITERIA,
 } from "@ga/subject-chinese";
-import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria } from "@ga/subject-english";
+import { CONVERSATION_CRITERIA, WRITING_CRITERIA as englishCriteria, TALK_CRITERIA } from "@ga/subject-english";
 
 import { renderJudgeReport, runJudgeCalibration } from "./calibrate.ts";
 import { blindAgreement, type GoldLine, goldLabels, mergeAnswers, parseAnswers, parseGoldSet, sheetOf } from "./gold.ts";
 import { parseSpeechSet, renderSpeechReport, runSpeechCalibration } from "./speech.ts";
+import { parseSpokenSet, renderSpokenReport, runSpokenCalibration } from "./spoken.ts";
 import { writeTranscripts } from "./transcripts.ts";
 import { recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS } from "./tutor.ts";
 
@@ -24,10 +25,14 @@ import { recordTutorCalibrations, renderTutorReport, TUTOR_CHECKS } from "./tuto
 // `pnpm nx run calibrate:calibrate -- --merge answers.jsonl --by <blind judge> --set content/english/calibration`
 // `DATABASE_URL=… pnpm nx run calibrate:calibrate -- --tutors --set transcripts.jsonl`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --speech stt:en-US --provider <id> --model default --set clips.jsonl`
+// `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --spoken talk-clips.jsonl --hear <provider id>/default --provider <id> --model <model> --prompt talk-1 --set content/english/calibration`
 // `DATABASE_URL=… AI_KEYS_SECRET=… pnpm nx run calibrate:calibrate -- --transcripts --writer <provider id>/<model> --tutor <provider id>/<model>/<prompt> --per 30 [--after 30] --out transcripts.jsonl`
 const { values } = parseArgs({
   options: {
     speech: { type: "string" },
+    spoken: { type: "string" },
+    hear: { type: "string" },
+    language: { type: "string" },
     transcripts: { type: "boolean" },
     writer: { type: "string" },
     tutor: { type: "string" },
@@ -55,10 +60,14 @@ const fail = (usage: string): never => {
 
 /** CRITERIA are the criteria a gold set may be planned on, by key. */
 const CRITERIA = new Map(
-  [...englishCriteria, ...chineseWriting, ...LEVEL_WRITING_CRITERIA, ...CONVERSATION_CRITERIA, ...chineseConversation].map((c) => [
-    `${c.id}@${c.version}`,
-    c,
-  ]),
+  [
+    ...englishCriteria,
+    ...TALK_CRITERIA,
+    ...chineseWriting,
+    ...LEVEL_WRITING_CRITERIA,
+    ...CONVERSATION_CRITERIA,
+    ...chineseConversation,
+  ].map((c) => [`${c.id}@${c.version}`, c]),
 );
 
 /** readSets reads the gold sets named by --set, each a JSON Lines file or a folder of them, keeping each file's lines apart. */
@@ -171,10 +180,52 @@ if (values.transcripts) {
 
 if (!values.set?.length)
   fail(
-    "usage: calibrate --set <file or folder>… with --sheet --out <sheet.jsonl>, --merge <answers.jsonl> --by <blind judge>, --tutors, or --provider <id> --model <model> --prompt <prompt version>",
+    "usage: calibrate --set <file or folder>… with --sheet --out <sheet.jsonl>, --merge <answers.jsonl> --by <blind judge>, --tutors, --spoken <clips.jsonl>, or --provider <id> --model <model> --prompt <prompt version>",
   );
 const sets = readSets(values.set!);
 const set = sets.flatMap((s) => s.lines.map((l) => l.gold));
+
+if (values.spoken) {
+  // A speech model's id comes after the provider's: <provider id>/<model>.
+  const h = values.hear?.split("/") ?? [];
+  if (!url || !secret || h.length < 2 || !h[0] || !values.provider || !values.model || !values.prompt)
+    fail(
+      "usage: DATABASE_URL=… AI_KEYS_SECRET=… calibrate --spoken <clips.jsonl> --hear <provider id>/<model> [--language en-US] --provider <provider id> --model <model> --prompt <prompt version> --set <file or folder>… [--concurrency <n>] [--out <file>]",
+    );
+  const speech = { providerId: h[0]!, model: h.slice(1).join("/"), language: values.language ?? "en-US" };
+  const folder = dirname(resolve(values.spoken!));
+  const { db, close } = connect(url!);
+  try {
+    const report = await runSpokenCalibration(
+      db,
+      {
+        speech,
+        judge: { providerId: values.provider!, model: values.model!, promptVersion: values.prompt! },
+        clips: parseSpokenSet(readFileSync(values.spoken!, "utf8")),
+        set,
+        criteria: [...CRITERIA.values()],
+        aiKeysSecret: secret!,
+        read: (path) => new Uint8Array(readFileSync(resolve(folder, path))),
+        ...(values.concurrency && { concurrency: Number(values.concurrency) }),
+      },
+      new Date(),
+    );
+    const names = await providers(db);
+    const name = (id: string) => names.find((p) => p.id === id)?.name ?? id;
+    const markdown = renderSpokenReport(report, {
+      speechName: name(speech.providerId),
+      speechModel: speech.model,
+      judgeName: name(values.provider!),
+      judgeModel: values.model!,
+      promptVersion: values.prompt!,
+    });
+    if (values.out) writeFileSync(values.out, markdown);
+    else process.stdout.write(markdown);
+  } finally {
+    await close();
+  }
+  process.exit(0);
+}
 
 if (values.sheet) {
   if (!values.out) fail("usage: calibrate --sheet --set <file or folder>… --out <sheet.jsonl>");

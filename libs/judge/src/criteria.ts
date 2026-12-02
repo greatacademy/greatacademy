@@ -16,6 +16,18 @@ export function familyOf(promptVersion: string): string {
   return promptVersion.replace(/-\d+$/, "");
 }
 
+/**
+ * HEARD_JUDGES are the judges whose texts are always heard by speech recognition, never typed: a route of one serves
+ * only once it has also passed the spoken calibration, spokenCriterion, in which talks said by synthetic voices are
+ * heard and judged again.
+ */
+export const HEARD_JUDGES: ReadonlySet<string> = new Set(["talk"]);
+
+/** spokenCriterion is the calibration a route of a heard judge needs: the same verdicts on what was heard as on what was written. */
+export function spokenCriterion(judge: string): string {
+  return `spoken:${judge}`;
+}
+
 /** versionsOf lists the versions of each family among some prompts, in the order the prompts name them. */
 export function versionsOf(prompts: Readonly<Record<string, unknown>>): Map<string, string[]> {
   const families = new Map<string, string[]>();

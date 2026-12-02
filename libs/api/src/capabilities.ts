@@ -20,6 +20,7 @@ import {
   type VendorCheckRow,
   vendorChecks,
 } from "@ga/db";
+import { HEARD_JUDGES, spokenCriterion } from "@ga/judge";
 import { providerSpend, withinBudget } from "./costs.ts";
 import { AI_SCOPES, ASSENT_SCOPES, marketOf, minorsCanUse, NOTICE_VERSION } from "./markets.ts";
 import { checkTimeZone } from "./summary.ts";
@@ -119,7 +120,7 @@ export interface QualifiedRoute {
  * them in a conversation, by the use the scope needs, its target (the
  * criterion's judge, or the conversation's tutor) and the item it serves (the
  * criterion key, or the conversation's id), which must have passed a
- * calibration on that route: the live primary, or else the calibrated backup. For a minor all five conditions of
+ * calibration on that route, and for a judge of HEARD_JUDGES the spoken one too: the live primary, or else the calibrated backup. For a minor all five conditions of
  * docs/admin.md §6 must hold, and with none it returns undefined and judgment waits.
  * avoid passes over a position, so that a judgment the primary keeps failing moves to the backup.
  * Its model must have a price, and no budget its vendor has may be spent;
@@ -222,6 +223,9 @@ async function routeOf(
     if (spend && !withinBudget(vendor, spend.get(vendor.id))) continue;
     const calibrated = item === undefined ? await routeCalibrated(db, r) : (await calibratedItems(db, r)).has(item);
     if (!calibrated || (r.position === "primary" && !r.live)) continue;
+    // A judge whose texts are heard serves only once what was heard is judged as what was written.
+    if (use === "judgment" && HEARD_JUDGES.has(target) && !(await calibrationPassed(db, { criterion: spokenCriterion(target), ...r })))
+      continue;
     if (minor) {
       const registered = checks.some((c) => c.providerId === r.providerId && c.country === age.country && checkValid(c, at));
       const named = consents.some((c) => versions.find((v) => v.version === c.noticeVersion)?.vendors.includes(r.providerId));
