@@ -1508,5 +1508,152 @@ At the end of the day, three boxes went to the charity shop, and many things had
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-street-party",
+      title: ["The Day We Closed the Street", "封街的那一天"],
+      body: `Our street is usually full of cars. But one Saturday last summer, there were no cars at all. There were tables, music and more than one hundred people. It was our first street party.
+
+The idea came from Mr. Brown at number 14. He noticed that most of us did not know our neighbors. "We say hello, but we never talk," he said. So he asked the city if we could close the street for one day. The city said yes.
+
+Every family brought some food. There was rice, curry, pizza, cakes, salads and dumplings. Our street has families from many countries, so the food came from all over the world. My mother made spring rolls, and they were gone in ten minutes.
+
+Children drew pictures on the road with chalk. Some teenagers played football. An old woman taught us a dance from her village in Greece. In the evening, a man from number 3 played the guitar, and everyone sang.
+
+I talked to people I had passed every day for years. I learned that the quiet man at number 22 used to be a famous cook, and the girl across the road goes to my school.
+
+Now neighbors stop and talk in the street. We are already planning the next party.`,
+      names: ["Mr", "Brown", "Greece"],
+      glossed: ["noticed", "curry", "pizza", "chalk", "teenagers", "guitar", "planning"],
+      questions: [
+        [
+          ["Whose idea was the street party?", "街头聚会是谁的主意？"],
+          ["Mr. Brown", "布朗先生"],
+          [
+            ["The mother of the writer", "作者的妈妈"],
+            ["The city", "市政府"],
+          ],
+          ['"The idea came from Mr. Brown at number 14."', "这个主意来自14号的布朗先生。"],
+        ],
+        [
+          ["Why was the food from all over the world?", "为什么食物来自世界各地？"],
+          ["The street has families from many countries", "这条街住着来自许多国家的家庭"],
+          [
+            ["They bought it in a big shop", "他们在大商店买的"],
+            ["A cook made it all", "一个厨师做了全部"],
+          ],
+          [
+            '"Our street has families from many countries, so the food came from all over the world."',
+            "我们街上有来自许多国家的家庭，所以食物来自世界各地。",
+          ],
+        ],
+        [
+          ["What did the old woman teach them?", "那位老奶奶教了他们什么？"],
+          ["A dance from her village", "她家乡村子的一支舞"],
+          [
+            ["A song", "一首歌"],
+            ["How to cook", "怎么做饭"],
+          ],
+          ['"An old woman taught us a dance from her village in Greece."', "一位老奶奶教我们跳她希腊村子里的一支舞。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-bird-man-of-the-park",
+      title: ["The Bird Man of the Park", "公园里的喂鸟老人"],
+      body: `Every morning at seven o'clock, an old man sits on the same green bench in the small park near our home. He has a bag of seeds and bread. As soon as he sits down, the birds come. Sparrows and pigeons fly down around his feet.
+
+The children in our street call him the Bird Man.
+
+One day, I sat next to him and asked about the birds. He told me his name was Mr. Yang. He was a biology teacher before he stopped working. He knew the name of every bird in the park. "That sparrow is very old," he said. "And those two pigeons always come together. They are a couple."
+
+He showed me how to sit very still and hold out my hand. After ten minutes, a small sparrow landed on my finger and took a seed.
+
+Mr. Yang also taught me other things. Birds should not eat too much bread, because it is not good for them. Seeds and small pieces of fruit are better. In winter, a dish of clean water helps them a lot.
+
+Now some days, I go to the park with my own bag of seeds. Mr. Yang says that one day I can be the next Bird Man.`,
+      names: ["Mr", "Yang"],
+      glossed: ["bench", "seeds", "sparrows", "sparrow", "pigeons", "biology", "couple", "landed", "dish"],
+      questions: [
+        [
+          ["When does the old man come to the park?", "老人什么时候来公园？"],
+          ["Every morning at seven o'clock", "每天早上七点"],
+          [
+            ["Every evening", "每天晚上"],
+            ["Only on Sundays", "只在星期天"],
+          ],
+          [
+            '"Every morning at seven o\'clock, an old man sits on the same green bench in the small park near our home."',
+            "每天早上七点，一位老人坐在我家附近小公园的同一张绿色长椅上。",
+          ],
+        ],
+        [
+          ["What was Mr. Yang's job before?", "杨先生以前做什么工作？"],
+          ["A biology teacher", "生物老师"],
+          [
+            ["A farmer", "农民"],
+            ["A doctor for animals", "兽医"],
+          ],
+          ['"He was a biology teacher before he stopped working."', "他退休前是生物老师。"],
+        ],
+        [
+          ["Why should birds not eat too much bread?", "为什么鸟不应该吃太多面包？"],
+          ["It is not good for them", "对它们不好"],
+          [
+            ["It is too expensive", "太贵了"],
+            ["They do not like it", "它们不喜欢"],
+          ],
+          ['"Birds should not eat too much bread, because it is not good for them."', "鸟不应该吃太多面包，因为这对它们不好。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-cat-on-the-roof",
+      title: ["The Cat on the Roof", "屋顶上的猫"],
+      body: `It started on a cold Tuesday evening. We heard a cat crying somewhere above us. My sister ran outside and looked up. There was a small grey cat on the roof of the building next door, four floors up.
+
+"How did it get there?" she asked. Nobody knew. The cat walked along the edge of the roof and cried again. It looked hungry and scared.
+
+Soon, more neighbors came out. Mr. Ali from the shop brought a ladder, but it was too short. Mrs. Green called the cat by every name she could think of. A boy tried to throw it a piece of fish, but the fish fell back down on his head. Everyone laughed, even him.
+
+Then someone remembered the old woman on the top floor of that building. We knocked on her door. She opened her window, put a bowl of milk on the roof and waited. For a long time, nothing happened. Then, slowly, the cat walked toward the window. The old woman picked it up very gently.
+
+The cat had a collar with a phone number. The owner lived three streets away. When she came to get it, she cried with happiness. The cat had been lost for four days.
+
+That night, the whole street felt like one big family.`,
+      names: ["Mr", "Ali", "Mrs", "Green"],
+      glossed: ["grey", "edge", "ladder", "knocked", "toward", "gently", "collar", "owner", "happiness"],
+      questions: [
+        [
+          ["Where was the cat?", "猫在哪里？"],
+          ["On the roof of the building next door", "在隔壁楼的屋顶上"],
+          [
+            ["In a tree", "在树上"],
+            ["Under a car", "在车底下"],
+          ],
+          [
+            '"There was a small grey cat on the roof of the building next door, four floors up."',
+            "隔壁楼的屋顶上有一只小灰猫，在四楼那么高。",
+          ],
+        ],
+        [
+          ["Why did the ladder not help?", "梯子为什么没用？"],
+          ["It was too short", "太短了"],
+          [
+            ["It was broken", "坏了"],
+            ["Nobody could carry it", "没人搬得动"],
+          ],
+          ['"Mr. Ali from the shop brought a ladder, but it was too short."', "商店的阿里先生拿来了梯子，但太短了。"],
+        ],
+        [
+          ["How did they find the owner?", "他们怎么找到猫主人的？"],
+          ["The cat had a collar with a phone number", "猫的项圈上有电话号码"],
+          [
+            ["The cat walked home", "猫自己走回家了"],
+            ["They put a photo online", "他们在网上发了照片"],
+          ],
+          ['"The cat had a collar with a phone number."', "猫戴着一个有电话号码的项圈。"],
+        ],
+      ],
+    }),
   ],
 };

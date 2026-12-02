@@ -1594,5 +1594,207 @@ There are some rules. Never put metal in a microwave, because it can make sparks
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-machines-in-the-sky",
+      title: ["Machines in the Sky", "天上的机器"],
+      body: `Look up at the night sky. Some of the small moving lights are not stars or planes. They are satellites, machines that go around the Earth high above us.
+
+The first satellite was called Sputnik. It went into space in 1957. It was only as big as a beach ball. But it changed the world. Today there are thousands of satellites above us.
+
+How does a satellite stay up? It moves very fast, often about twenty-eight thousand kilometers an hour. At this speed, it falls toward the Earth, but the Earth curves away below it. So it keeps going around and never hits the ground.
+
+Satellites help us every day. Weather satellites take photos of clouds and storms, so we know if it will rain tomorrow. Other satellites send TV programs and phone calls around the world. When you use a map on your phone, it gets your position from several satellites at once.
+
+Some satellites look out into space, and they take beautiful pictures of stars and faraway galaxies.
+
+But there is a problem. Old and broken satellites stay up there too, along with many small pieces. This space rubbish is dangerous, because it can hit working satellites. Scientists are looking for ways to clean it up.`,
+      names: ["Sputnik", "Earth"],
+      glossed: [
+        "satellites",
+        "satellite",
+        "speed",
+        "toward",
+        "curves",
+        "storms",
+        "programs",
+        "position",
+        "several",
+        "faraway",
+        "galaxies",
+        "rubbish",
+        "scientists",
+      ],
+      questions: [
+        [
+          ["When did the first satellite go into space?", "第一颗卫星什么时候进入太空？"],
+          ["In 1957", "1957年"],
+          [
+            ["In 1975", "1975年"],
+            ["In 2000", "2000年"],
+          ],
+          ['"It went into space in 1957."', "它在1957年进入太空。"],
+        ],
+        [
+          ["What do weather satellites do?", "气象卫星做什么？"],
+          ["They take photos of clouds and storms", "拍摄云和风暴的照片"],
+          [
+            ["They make rain", "制造雨"],
+            ["They send phone calls", "传送电话"],
+          ],
+          [
+            '"Weather satellites take photos of clouds and storms, so we know if it will rain tomorrow."',
+            "气象卫星拍摄云和风暴的照片，让我们知道明天会不会下雨。",
+          ],
+        ],
+        [
+          ["Why is space rubbish dangerous?", "太空垃圾为什么危险？"],
+          ["It can hit working satellites", "它可能撞上正在工作的卫星"],
+          [
+            ["It can fall on houses every day", "它每天都会掉到房子上"],
+            ["It makes the stars dark", "它让星星变暗"],
+          ],
+          [
+            '"This space rubbish is dangerous, because it can hit working satellites."',
+            "这些太空垃圾很危险，因为它可能撞上正在工作的卫星。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-giants-that-catch-the-wind",
+      title: ["The Giants That Catch the Wind", "捕风的巨人"],
+      body: `On hills, on farms and even out at sea, you can see tall white towers with three long arms that turn in the wind. These are wind turbines. They make electricity from the wind.
+
+People have used the wind for thousands of years. Old windmills used it to make flour from grain. A wind turbine works in a similar way, but it makes electricity instead.
+
+When the wind blows, it pushes the long arms, called blades, and they turn. The blades turn a machine inside the top of the tower. This machine changes the turning into electricity. The electricity then travels through wires to homes, schools and factories.
+
+Modern wind turbines are enormous. One blade can be longer than a football field. A single big turbine can make enough electricity for thousands of homes.
+
+Wind power is clean. It makes no smoke, and the wind will never run out. Today, China makes more electricity from the wind than any other country.
+
+But wind turbines have some problems. When there is no wind, they make no electricity. Some people think they are noisy or ugly. That is why many new turbines are built far out at sea, where the wind is strong and nobody lives.`,
+      names: ["China"],
+      glossed: [
+        "towers",
+        "turbines",
+        "turbine",
+        "electricity",
+        "windmills",
+        "flour",
+        "grain",
+        "similar",
+        "blades",
+        "blade",
+        "wires",
+        "factories",
+        "modern",
+        "enormous",
+        "field",
+        "single",
+        "ugly",
+      ],
+      questions: [
+        [
+          ["What do wind turbines make?", "风力发电机生产什么？"],
+          ["Electricity", "电"],
+          [
+            ["Flour", "面粉"],
+            ["Wind", "风"],
+          ],
+          ['"They make electricity from the wind."', "它们用风来发电。"],
+        ],
+        [
+          ["What is one problem of wind turbines?", "风力发电机有什么问题？"],
+          ["They make no electricity when there is no wind", "没风时不发电"],
+          [
+            ["They make a lot of smoke", "产生大量烟"],
+            ["The wind will run out", "风会用完"],
+          ],
+          ['"When there is no wind, they make no electricity."', "没有风的时候，它们就不发电。"],
+        ],
+        [
+          ["Why are many new turbines built out at sea?", "为什么很多新的风力发电机建在海上？"],
+          ["The wind is strong and nobody lives there", "风大而且没人住"],
+          [
+            ["The sea makes them cheaper", "海让它们更便宜"],
+            ["Fish need electricity", "鱼需要电"],
+          ],
+          [
+            '"That is why many new turbines are built far out at sea, where the wind is strong and nobody lives."',
+            "所以很多新的风力发电机建在远海，那里风大，也没人住。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-a-translator-in-your-pocket",
+      title: ["A Translator in Your Pocket", "口袋里的翻译"],
+      body: `Last year, Kim went to Spain with her family. She did not speak any Spanish. But in a small restaurant, she held up her phone, spoke in English, and the phone said her words in Spanish. The waiter smiled and answered. The phone turned his answer into English. They had a real conversation.
+
+Translation apps can do many things. You can speak or type, and the app gives you the words in another language. You can point your camera at a menu or a sign, and the words change into your language on the screen.
+
+How do they work? The apps learn from millions of texts that people have already translated. A computer studies these texts and finds out how the two languages work.
+
+These apps are very useful, but they are not perfect. They often make mistakes with jokes, songs and words with two meanings. For important things, like a visit to a doctor, a human translator is still better.
+
+Some people ask: "Do we still need to learn languages?" Most teachers say yes. When you speak to people in their own language, you understand them and their culture much better. A phone cannot do that for you.`,
+      names: ["Kim", "Spain", "Spanish", "English"],
+      glossed: [
+        "translator",
+        "conversation",
+        "translation",
+        "apps",
+        "app",
+        "type",
+        "menu",
+        "screen",
+        "texts",
+        "translated",
+        "perfect",
+        "jokes",
+        "meanings",
+        "human",
+        "culture",
+      ],
+      questions: [
+        [
+          ["What did the phone of Kim do in the restaurant?", "金的手机在饭店里做了什么？"],
+          ["It said her words in Spanish", "把她的话说成西班牙语"],
+          [
+            ["It ordered food", "点了菜"],
+            ["It paid the bill", "付了账"],
+          ],
+          [
+            '"But in a small restaurant, she held up her phone, spoke in English, and the phone said her words in Spanish."',
+            "她举起手机说英语，手机就用西班牙语说出了她的话。",
+          ],
+        ],
+        [
+          ["How do translation apps learn?", "翻译应用怎么学习？"],
+          ["From millions of texts people have translated", "从人们翻译过的数百万篇文本中"],
+          [
+            ["From a teacher in the phone", "从手机里的老师那里"],
+            ["From the weather", "从天气中"],
+          ],
+          [
+            '"The apps learn from millions of texts that people have already translated."',
+            "这些应用从人们已经翻译过的数百万篇文本中学习。",
+          ],
+        ],
+        [
+          ["When is a human translator still better?", "什么时候人工翻译还是更好？"],
+          ["For important things, like a visit to a doctor", "重要的事，比如看医生"],
+          [
+            ["For reading a menu", "看菜单"],
+            ["For saying hello", "打招呼"],
+          ],
+          [
+            '"For important things, like a visit to a doctor, a human translator is still better."',
+            "遇到重要的事，比如看医生，人工翻译还是更好。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

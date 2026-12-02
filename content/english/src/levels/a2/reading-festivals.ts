@@ -1518,5 +1518,186 @@ You do not need to be Irish to enjoy it. You only need to wear something green.`
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-eid-after-the-month-of-fasting",
+      title: ["The Festival After the Fast", "开斋节"],
+      body: `For Muslims around the world, the month of Ramadan is a special time. During this month, adults do not eat or drink anything from sunrise until the sun goes down. Children and people who are ill do not have to do this. In the evening, families eat together. Many people pray more and try to be kind to others.
+
+When the month ends, there is a big festival called Eid al-Fitr. The festival starts when people see the new moon in the sky.
+
+On the morning of Eid, people wash and put on their best clothes, often new ones. They go to a mosque or a big open space to pray together. After that, they hug and say "Eid Mubarak". It means "Have a blessed Eid".
+
+Then the eating begins. Families visit each other all day. There are sweet cakes, dates, rice and meat dishes. Children get presents or money from older family members.
+
+Giving is a very important part of Eid. Before the prayers, every family that can should give food or money to poor people, so that everyone can enjoy the day.
+
+In some countries Eid is one day long. In others it goes on for three days.`,
+      names: ["Muslims", "Ramadan", "Eid", "al-Fitr", "Mubarak"],
+      glossed: ["adults", "sunrise", "pray", "mosque", "blessed", "hug", "dates", "dishes", "prayers"],
+      questions: [
+        [
+          ["What do adults do during Ramadan?", "斋月期间成年人做什么？"],
+          ["They do not eat or drink from sunrise until the sun goes down", "从日出到日落不吃不喝"],
+          [
+            ["They eat only meat", "只吃肉"],
+            ["They do not sleep", "不睡觉"],
+          ],
+          [
+            '"During this month, adults do not eat or drink anything from sunrise until the sun goes down."',
+            "在这个月里，成年人从日出到日落不吃也不喝。",
+          ],
+        ],
+        [
+          ["When does Eid start?", "开斋节什么时候开始？"],
+          ["When people see the new moon", "人们看到新月时"],
+          [
+            ["On the first day of the year", "一年的第一天"],
+            ["When it rains", "下雨的时候"],
+          ],
+          ['"The festival starts when people see the new moon in the sky."', "人们看到天上的新月时，节日就开始了。"],
+        ],
+        [
+          ["What should families give before the prayers?", "礼拜前家庭应该给什么？"],
+          ["Food or money to poor people", "给穷人食物或钱"],
+          [
+            ["Flowers to the mosque", "给清真寺鲜花"],
+            ["Toys to their friends", "给朋友玩具"],
+          ],
+          [
+            '"Before the prayers, every family that can should give food or money to poor people."',
+            "礼拜前，每个有能力的家庭都应该给穷人一些食物或钱。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-eight-nights-of-light",
+      title: ["Eight Nights of Light", "八个夜晚的光"],
+      body: `Hanukkah is a Jewish festival. It usually comes in December, and it lasts for eight nights. People also call it the Festival of Lights.
+
+The festival tells a story from more than two thousand years ago. Jewish people won back their temple after a war. They wanted to light the lamp in it. But they could find only a little oil, enough for one day. The story says that the lamp kept burning for eight days.
+
+So during Hanukkah, families light candles every night. They use a special candle holder with places for nine candles. One candle is the helper. It lights the others. On the first night, the family lights one candle. On the second night, two, and so on, until all eight are burning on the last night. Families often put the candles in a window.
+
+Because the story is about oil, people eat food cooked in oil. Two favorites are potato pancakes and doughnuts with jam inside.
+
+Children play a game with a small spinning top called a dreidel. It has four sides, each with a letter. They play for chocolate coins.
+
+Many children also get a small present on each of the eight nights.`,
+      names: ["Hanukkah", "Jewish"],
+      glossed: [
+        "lasts",
+        "temple",
+        "lamp",
+        "candles",
+        "candle",
+        "holder",
+        "helper",
+        "potato",
+        "pancakes",
+        "doughnuts",
+        "jam",
+        "spinning",
+        "dreidel",
+        "coins",
+      ],
+      questions: [
+        [
+          ["How many nights does Hanukkah last?", "光明节持续几个晚上？"],
+          ["Eight", "八个"],
+          [
+            ["One", "一个"],
+            ["Nine", "九个"],
+          ],
+          ['"It usually comes in December, and it lasts for eight nights."', "它通常在十二月，持续八个晚上。"],
+        ],
+        [
+          ["What does the helper candle do?", "“助手”蜡烛有什么用？"],
+          ["It lights the others", "用来点燃其他蜡烛"],
+          [
+            ["It stays dark", "一直不点"],
+            ["It goes in the food", "放进食物里"],
+          ],
+          ['"One candle is the helper. It lights the others."', "有一根蜡烛是“助手”，用来点燃其他蜡烛。"],
+        ],
+        [
+          ["Why do people eat food cooked in oil?", "人们为什么吃油炸的食物？"],
+          ["The story is about oil", "故事和油有关"],
+          [
+            ["Oil is cheap in December", "十二月油便宜"],
+            ["Children do not like other food", "孩子们不喜欢别的食物"],
+          ],
+          ['"Because the story is about oil, people eat food cooked in oil."', "因为故事和油有关，所以人们吃用油做的食物。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-remember-the-fifth-of-november",
+      title: ["Remember the Fifth of November", "记住十一月五日"],
+      body: `On the evening of the fifth of November, the sky over Britain is full of fireworks. People stand around big fires, eat hot food and watch the colors in the sky. This is Bonfire Night.
+
+The festival comes from a true story. In 1605, a small group of men wanted to kill King James. They hid a lot of gunpowder under the building where the government met in London. One of the men, Guy Fawkes, was guarding the gunpowder. But someone sent a secret letter, and the men of the king found Guy Fawkes in time. The plan failed, and the king was safe.
+
+That night, people in London lit fires to show they were happy that the king was alive. Since then, people in Britain have lit fires every year on the fifth of November.
+
+In the past, children made a "guy", a figure of Guy Fawkes from old clothes and newspapers, and put it on top of the fire. Some still do this today.
+
+There is special food too. People eat toffee apples, baked potatoes and hot soup. Children write their names in the air with sparklers.
+
+Fireworks can be dangerous, so many families now go to big public shows in parks. There are trained people there to keep everyone safe.`,
+      names: ["Britain", "King", "James", "London", "Guy", "Fawkes"],
+      glossed: [
+        "fireworks",
+        "bonfire",
+        "gunpowder",
+        "government",
+        "guarding",
+        "failed",
+        "lit",
+        "alive",
+        "figure",
+        "toffee",
+        "baked",
+        "potatoes",
+        "sparklers",
+        "public",
+        "trained",
+      ],
+      questions: [
+        [
+          ["What did the men want to do in 1605?", "1605年那些人想做什么？"],
+          ["Kill King James", "杀死詹姆斯国王"],
+          [
+            ["Build a new city", "建一座新城"],
+            ["Make fireworks", "做烟花"],
+          ],
+          ['"In 1605, a small group of men wanted to kill King James."', "1605年，一小群人想杀死詹姆斯国王。"],
+        ],
+        [
+          ["Why did people in London light fires that night?", "那天晚上伦敦人为什么生火？"],
+          ["They were happy that the king was alive", "他们为国王还活着而高兴"],
+          [
+            ["It was very cold", "天很冷"],
+            ["They wanted to cook", "他们想做饭"],
+          ],
+          [
+            '"That night, people in London lit fires to show they were happy that the king was alive."',
+            "那天晚上，伦敦人生起火来，表示他们为国王还活着而高兴。",
+          ],
+        ],
+        [
+          ["Why do many families go to big public shows?", "为什么很多家庭去看大型公共烟花表演？"],
+          ["Fireworks can be dangerous", "烟花可能有危险"],
+          [
+            ["The shows are free", "表演是免费的"],
+            ["They have no garden", "他们没有花园"],
+          ],
+          [
+            '"Fireworks can be dangerous, so many families now go to big public shows in parks."',
+            "烟花可能有危险，所以现在很多家庭去公园看大型公共表演。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

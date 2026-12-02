@@ -1498,5 +1498,207 @@ Many cacao farmers are poor, and some have never tasted chocolate. When you buy 
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-white-and-soft-tofu",
+      title: ["How Tofu Is Made", "豆腐是怎么做的"],
+      body: `Tofu is a soft white food made from soybeans. People in China have eaten it for more than one thousand years. Today it is popular all over the world, because it is cheap, healthy and full of protein.
+
+
+
+First, the soybeans go into water for about ten hours. They get soft and much bigger.
+
+Next, they are put in a machine with fresh water and made into a thick white liquid. In the past, people used a heavy stone wheel to do this.
+
+Then the liquid is cooked for about fifteen minutes. After that, it goes through a cloth. The cloth keeps the hard parts of the beans, and what comes through is soy milk. You can drink it hot for breakfast.
+
+To make tofu, the cook adds a special salt to the hot soy milk. In a few minutes, the milk starts to change. Soft white pieces form, like clouds in the water.
+
+Finally, the cook puts these pieces into a box with a cloth and presses them. The water comes out, and the pieces become one block of tofu. The harder you press, the firmer the tofu.
+
+Fresh tofu is delicious with a little soy sauce and green onion.`,
+      names: ["China"],
+      glossed: [
+        "tofu",
+        "soybeans",
+        "soy",
+        "popular",
+        "protein",
+        "thick",
+        "liquid",
+        "wheel",
+        "cloth",
+        "form",
+        "presses",
+        "block",
+        "firmer",
+        "delicious",
+        "sauce",
+        "onion",
+      ],
+      questions: [
+        [
+          ["What is tofu made from?", "豆腐是用什么做的？"],
+          ["Soybeans", "大豆"],
+          [
+            ["Milk", "牛奶"],
+            ["Rice", "大米"],
+          ],
+          ['"Tofu is a soft white food made from soybeans."', "豆腐是用大豆做的一种白色软食物。"],
+        ],
+        [
+          ["How long do the soybeans stay in water?", "大豆要泡多久？"],
+          ["About ten hours", "大约十个小时"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About ten days", "大约十天"],
+          ],
+          ['"First, the soybeans go into water for about ten hours."', "首先，把大豆泡在水里大约十个小时。"],
+        ],
+        [
+          ["What does the cook add to the soy milk to make tofu?", "厨师在豆浆里加什么来做豆腐？"],
+          ["A special salt", "一种特别的盐"],
+          [
+            ["Sugar", "糖"],
+            ["Cheese", "奶酪"],
+          ],
+          ['"To make tofu, the cook adds a special salt to the hot soy milk."', "为了做豆腐，厨师在热豆浆里加一种特别的盐。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-rolling-sushi",
+      title: ["Rolling Sushi at Home", "在家卷寿司"],
+      body: `Sushi comes from Japan, and today people eat it all over the world. Many people think sushi means raw fish. But in fact, "sushi" is about the rice. The rice is cooked and then mixed with a little vinegar, sugar and salt.
+
+About two hundred years ago, cooks in Tokyo started to sell fresh sushi in the street, like fast food. That is the sushi we know today.
+
+You can make sushi rolls at home. You need sushi rice, sheets of dry seaweed and some fillings. Good fillings are cucumber, egg or cooked fish. You also need a small mat made of bamboo.
+
+First, cook the rice and mix in the vinegar. Let it cool. Put a sheet of seaweed on the mat. With wet hands, spread a thin layer of rice over the seaweed. Leave a small space at the top.
+
+Next, put a line of fillings across the middle of the rice. Then lift the mat and roll it forward. Press gently but firmly. Wet the empty top of the seaweed with a little water, so the roll stays closed.
+
+Finally, cut the roll into six or eight pieces with a sharp, wet knife. Eat it with soy sauce.`,
+      names: ["Japan", "Tokyo"],
+      glossed: [
+        "sushi",
+        "raw",
+        "vinegar",
+        "rolls",
+        "roll",
+        "sheets",
+        "sheet",
+        "seaweed",
+        "fillings",
+        "cucumber",
+        "mat",
+        "spread",
+        "layer",
+        "lift",
+        "gently",
+        "firmly",
+        "sharp",
+        "soy",
+        "sauce",
+      ],
+      questions: [
+        [
+          ['What is "sushi" really about?', "“寿司”真正指的是什么？"],
+          ["The rice", "米饭"],
+          [
+            ["Raw fish", "生鱼"],
+            ["Seaweed", "海苔"],
+          ],
+          ['"But in fact, "sushi" is about the rice."', "但事实上，“寿司”指的是米饭。"],
+        ],
+        [
+          ["What do you need to roll the sushi?", "卷寿司需要什么？"],
+          ["A small mat made of bamboo", "一张小竹帘"],
+          [
+            ["A big pot", "一口大锅"],
+            ["A spoon", "一把勺子"],
+          ],
+          ['"You also need a small mat made of bamboo."', "你还需要一张竹子做的小帘子。"],
+        ],
+        [
+          ["Why should you wet the empty top of the seaweed?", "为什么要把海苔空着的上端弄湿？"],
+          ["So the roll stays closed", "让卷子粘住不散开"],
+          [
+            ["So it tastes better", "让它更好吃"],
+            ["So it cooks faster", "让它熟得更快"],
+          ],
+          [
+            '"Wet the empty top of the seaweed with a little water, so the roll stays closed."',
+            "用一点水把海苔空着的上端弄湿，这样卷子就不会散开。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-travels-of-the-potato",
+      title: ["The Travels of the Potato", "土豆的旅行"],
+      body: `Potatoes are one of the most important foods in the world. But for a long time, people in Europe, Asia and Africa had never seen one.
+
+The potato comes from the mountains of South America, in the country we now call Peru. People there grew potatoes thousands of years ago. Their potatoes had many colors: yellow, red, purple and even blue.
+
+About five hundred years ago, Spanish sailors brought potatoes to Europe. At first, many people did not trust them. Some thought they were poisonous. But farmers soon learned that potatoes grow well in cold, poor soil. Other food plants do not. A small field of potatoes can feed a whole family.
+
+Slowly, the potato traveled all over the world. Today, China grows more potatoes than any other country.
+
+Every country cooks them in its own way. In Britain, people love chips. In Germany, people eat potato salad. In India, potatoes are cooked with spices. In the north of China, people cut them into thin pieces and fry them with vinegar.
+
+One warning: do not eat potatoes that have turned green. The green part can make you ill. Keep them in a cool, dark place.`,
+      names: ["Europe", "Asia", "Africa", "South", "America", "Peru", "Spanish", "China", "Britain", "Germany", "India"],
+      glossed: [
+        "potatoes",
+        "potato",
+        "purple",
+        "sailors",
+        "trust",
+        "poisonous",
+        "soil",
+        "field",
+        "chips",
+        "spices",
+        "fry",
+        "vinegar",
+        "warning",
+      ],
+      questions: [
+        [
+          ["Where does the potato come from?", "土豆来自哪里？"],
+          ["The mountains of South America", "南美洲的山区"],
+          [
+            ["China", "中国"],
+            ["Britain", "英国"],
+          ],
+          [
+            '"The potato comes from the mountains of South America, in the country we now call Peru."',
+            "土豆来自南美洲的山区，就是我们现在叫秘鲁的国家。",
+          ],
+        ],
+        [
+          ["Why did farmers like potatoes?", "农民为什么喜欢土豆？"],
+          ["They grow well in cold, poor soil", "它们在寒冷贫瘠的土地上也长得好"],
+          [
+            ["They taste like sugar", "吃起来像糖"],
+            ["They are blue", "它们是蓝色的"],
+          ],
+          [
+            '"But farmers soon learned that potatoes grow well in cold, poor soil."',
+            "但农民很快发现，土豆在寒冷贫瘠的土地上也能长得很好。",
+          ],
+        ],
+        [
+          ["Which potatoes should you not eat?", "哪种土豆不能吃？"],
+          ["Potatoes that have turned green", "变绿的土豆"],
+          [
+            ["Potatoes from Peru", "秘鲁的土豆"],
+            ["Small potatoes", "小土豆"],
+          ],
+          ['"One warning: do not eat potatoes that have turned green."', "提醒一句：不要吃变绿的土豆。"],
+        ],
+      ],
+    }),
   ],
 };

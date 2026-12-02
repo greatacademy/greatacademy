@@ -1528,5 +1528,198 @@ If you want to try, take a lesson with a teacher. Start on a big, soft board on 
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-black-and-white-stones",
+      title: ["Black and White Stones", "黑白棋子"],
+      body: `Weiqi, also called Go, is one of the oldest board games in the world. People in China were playing it more than two thousand five hundred years ago.
+
+The game is very simple to learn. The board has nineteen lines across and nineteen lines down. One player has black stones and the other has white. They take turns to put one stone on a point where two lines cross. The stones never move after that. The aim is to make walls with your stones and to take as much of the board as you can.
+
+But the game is very hard to play well. There are more ways to play a game of weiqi than there are tiny pieces in the whole universe. Top players often start when they are five or six.
+
+Weiqi is very popular in China, Japan and Korea. In these countries, there are professional players, TV programs and big competitions.
+
+For a long time, people thought that computers could never beat the best weiqi players. Then, in 2016, a computer program called AlphaGo beat one of the best players in the world, Lee Sedol, four games to one.
+
+Still, millions of people enjoy playing against each other, in parks, in clubs and online.`,
+      names: ["Weiqi", "Go", "China", "Japan", "Korea", "AlphaGo", "Lee", "Sedol"],
+      glossed: [
+        "weiqi",
+        "aim",
+        "universe",
+        "popular",
+        "professional",
+        "programs",
+        "program",
+        "competitions",
+        "clubs",
+        "online",
+        "stones",
+        "stone",
+      ],
+      questions: [
+        [
+          ["How old is weiqi?", "围棋有多少年历史？"],
+          ["More than two thousand five hundred years", "两千五百多年"],
+          [
+            ["About one hundred years", "大约一百年"],
+            ["About nineteen years", "大约十九年"],
+          ],
+          ['"People in China were playing it more than two thousand five hundred years ago."', "两千五百多年前，中国人就在下围棋了。"],
+        ],
+        [
+          ["How many lines go across the board?", "棋盘上横着有几条线？"],
+          ["Nineteen", "十九条"],
+          [
+            ["Nine", "九条"],
+            ["Sixteen", "十六条"],
+          ],
+          ['"The board has nineteen lines across and nineteen lines down."', "棋盘横竖各有十九条线。"],
+        ],
+        [
+          ["What happened in 2016?", "2016年发生了什么？"],
+          ["A computer program beat a top player", "一个电脑程序打败了顶尖棋手"],
+          [
+            ["Weiqi became an Olympic sport", "围棋成为奥运项目"],
+            ["Weiqi was played for the first time", "第一次下围棋"],
+          ],
+          [
+            '"Then, in 2016, a computer program called AlphaGo beat one of the best players in the world, Lee Sedol, four games to one."',
+            "2016年，一个叫AlphaGo的电脑程序以四比一打败了世界顶尖棋手之一李世石。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-four-bases-and-a-bat",
+      title: ["Four Bases and a Bat", "四个垒和一根球棒"],
+      body: `Baseball is a very popular sport in the United States, Japan, Korea and many countries in Central America. Two teams of nine players play it.
+
+The field has four bases in the shape of a diamond. One player, the pitcher, throws the ball very fast toward a player from the other team, the batter. The batter tries to hit the ball with a long wooden bat. Hitting it is very hard.
+
+If the batter hits the ball and it is not caught, he runs. He tries to get to first base, then second, then third, and then back home. When a player gets all the way home, his team gets one point, called a run. The best hit is a home run. The ball flies out of the field, and the batter can walk around all four bases.
+
+The other team tries to stop him. Players catch the ball and throw it to the bases. If the ball gets there first, the runner is out.
+
+A game has nine parts, called innings. In each one, both teams can bat. The team with more runs at the end wins.
+
+There is no clock, so a game can be long.`,
+      names: ["United", "States", "Japan", "Korea", "Central", "America"],
+      glossed: [
+        "baseball",
+        "popular",
+        "field",
+        "bases",
+        "base",
+        "diamond",
+        "pitcher",
+        "toward",
+        "batter",
+        "wooden",
+        "bat",
+        "runner",
+        "innings",
+      ],
+      questions: [
+        [
+          ["How many players are on a baseball team?", "一支棒球队有几名球员？"],
+          ["Nine", "九名"],
+          [
+            ["Eleven", "十一名"],
+            ["Four", "四名"],
+          ],
+          ['"Two teams of nine players play it."', "这是两支各九名队员的球队之间的比赛。"],
+        ],
+        [
+          ["What does the pitcher do?", "投手做什么？"],
+          ["He throws the ball toward the batter", "把球投向击球手"],
+          [
+            ["He hits the ball with a bat", "用球棒击球"],
+            ["He runs around the bases", "绕着垒跑"],
+          ],
+          [
+            '"One player, the pitcher, throws the ball very fast toward a player from the other team, the batter."',
+            "一名球员，也就是投手，把球快速投向对方的一名球员，也就是击球手。",
+          ],
+        ],
+        [
+          ["What happens in a home run?", "本垒打是怎么回事？"],
+          ["The ball flies out of the field", "球飞出了场地"],
+          [
+            ["The batter falls down", "击球手摔倒了"],
+            ["The game stops", "比赛停止了"],
+          ],
+          ['"The ball flies out of the field, and the batter can walk around all four bases."', "球飞出场地，击球手可以走完全部四个垒。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-fast-on-the-ice",
+      title: ["Fast on the Ice", "冰上飞驰"],
+      body: `Ice hockey is one of the fastest team sports in the world. Players move on skates at up to forty kilometers an hour, and they hit a small black disk called a puck with long sticks.
+
+The modern game began in Canada about one hundred and fifty years ago. It is also loved in the United States, Russia, Sweden and Finland.
+
+Each team has six players on the ice: five skaters and a goalkeeper. They try to hit the puck into the goal of the other team. The goalkeeper wears very thick clothes and a mask, because the puck can fly at more than one hundred and fifty kilometers an hour.
+
+The puck is made of hard rubber. Before a game, it is kept in a freezer. A frozen puck does not jump around so much on the ice.
+
+The game is so fast and hard that players get tired very quickly. So teams change their players about every minute. The game does not stop while they change.
+
+Ice hockey can be a rough sport. Players often crash into each other, so they wear helmets.
+
+Many children in Canada learn to skate almost as soon as they can walk.`,
+      names: ["Canada", "United", "States", "Russia", "Sweden", "Finland"],
+      glossed: [
+        "hockey",
+        "skates",
+        "skate",
+        "skaters",
+        "disk",
+        "puck",
+        "modern",
+        "goalkeeper",
+        "thick",
+        "mask",
+        "rubber",
+        "freezer",
+        "frozen",
+        "rough",
+        "crash",
+        "helmets",
+      ],
+      questions: [
+        [
+          ["What do players hit in ice hockey?", "冰球运动员击打什么？"],
+          ["A small black disk called a puck", "一个叫冰球的小黑圆盘"],
+          [
+            ["A white ball", "一个白球"],
+            ["A shuttlecock", "一个羽毛球"],
+          ],
+          [
+            '"Players move on skates at up to forty kilometers an hour, and they hit a small black disk called a puck with long sticks."',
+            "球员穿着冰鞋以每小时四十公里的速度滑行，用长杆击打一个叫冰球的小黑圆盘。",
+          ],
+        ],
+        [
+          ["Why is the puck kept in a freezer?", "冰球为什么放在冰柜里？"],
+          ["A frozen puck does not jump around so much", "冻过的冰球不会到处乱跳"],
+          [
+            ["To make it white", "让它变白"],
+            ["To make it heavier", "让它变重"],
+          ],
+          ['"A frozen puck does not jump around so much on the ice."', "冻过的冰球在冰上不会跳得那么厉害。"],
+        ],
+        [
+          ["How often do teams change their players?", "球队多久换一次人？"],
+          ["About every minute", "大约每分钟"],
+          [
+            ["Every hour", "每小时"],
+            ["Only once a game", "每场只换一次"],
+          ],
+          ['"So teams change their players about every minute."', "所以球队大约每分钟换一次人。"],
+        ],
+      ],
+    }),
   ],
 };

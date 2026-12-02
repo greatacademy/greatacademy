@@ -1466,5 +1466,182 @@ But Tom loves it. "People have a right to know what is happening," he says. "My 
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-a-keeper-of-bees",
+      title: ["A Keeper of Bees", "养蜂人"],
+      body: `Every morning, Mr. Li puts on a white suit, thick gloves and a hat with a net over his face. Then he walks to the edge of the forest, where he keeps fifty wooden boxes. Each box is home to more than ten thousand bees. Mr. Li is a beekeeper.
+
+"People think I am brave," he says, laughing. "But bees are not angry animals. They only sting when they feel in danger."
+
+Before he opens a box, he uses a little smoke. The smoke makes the bees calm. Then he lifts out the wooden frames one by one. He checks that the queen bee is healthy and laying eggs. He looks for illness and makes sure the bees have enough food.
+
+In summer, the frames fill with honey. Mr. Li takes some of it, but he always leaves enough for the bees to eat in winter. One box can give more than twenty kilos of honey in a good year.
+
+Honey is not the most important thing that bees do. When bees fly from flower to flower, they carry pollen. This helps plants make fruit and seeds. Without bees, we would have far fewer apples, strawberries and many other foods.
+
+"My bees work for everyone," Mr. Li says. "I just look after them."`,
+      names: ["Mr", "Li"],
+      glossed: [
+        "suit",
+        "thick",
+        "gloves",
+        "net",
+        "edge",
+        "wooden",
+        "beekeeper",
+        "sting",
+        "calm",
+        "lifts",
+        "frames",
+        "queen",
+        "laying",
+        "illness",
+        "kilos",
+        "pollen",
+        "fewer",
+        "strawberries",
+      ],
+      questions: [
+        [
+          ["When do bees sting?", "蜜蜂什么时候蜇人？"],
+          ["When they feel in danger", "感到危险时"],
+          [
+            ["Every morning", "每天早上"],
+            ["When they are hungry", "饿的时候"],
+          ],
+          ['"They only sting when they feel in danger."', "它们只在感到危险时才蜇人。"],
+        ],
+        [
+          ["What does the smoke do?", "烟有什么作用？"],
+          ["It makes the bees calm", "让蜜蜂平静"],
+          [
+            ["It kills the bees", "杀死蜜蜂"],
+            ["It makes the honey sweet", "让蜂蜜变甜"],
+          ],
+          ['"The smoke makes the bees calm."', "烟让蜜蜂平静下来。"],
+        ],
+        [
+          ["Why are bees important for fruit?", "蜜蜂为什么对水果很重要？"],
+          ["They carry pollen from flower to flower", "它们在花间传播花粉"],
+          [
+            ["They eat bad fruit", "它们吃掉坏水果"],
+            ["They make fruit sweet with honey", "它们用蜂蜜让水果变甜"],
+          ],
+          ['"When bees fly from flower to flower, they carry pollen."', "蜜蜂从一朵花飞到另一朵花时，会带着花粉。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-guarding-the-forest",
+      title: ["Guarding the Forest", "守护森林"],
+      body: `Zhou Wei works as a forest ranger in a national park in the mountains of Yunnan. The park is full of tall trees, rivers and wild animals.
+
+His working day starts early. He puts on strong boots, takes his radio and walks for hours along the paths. He looks for broken trees, fallen rocks and anything strange. He also looks for hunters.
+
+In the dry season, his most important job is watching for fire. A small fire can become a huge one very quickly. Zhou Wei climbs a tall tower every afternoon and looks across the forest. If he sees smoke, he calls for help at once.
+
+He also counts animals. The park has cameras on trees that take a photo when an animal walks past. Zhou Wei collects the photos every month. Last year, the cameras showed a rare cat that nobody had seen in the park for ten years. "That was a great day," he says.
+
+Visitors come to the park too. Zhou Wei teaches them the rules: stay on the paths, take your rubbish home and never feed the animals.
+
+"The forest cannot speak," he says. "So I speak for it."`,
+      names: ["Zhou", "Wei", "Yunnan"],
+      glossed: ["ranger", "national", "boots", "radio", "hunters", "season", "tower", "collects", "rare", "visitors", "rules", "rubbish"],
+      questions: [
+        [
+          ["What is his most important job in the dry season?", "旱季他最重要的工作是什么？"],
+          ["Watching for fire", "防火瞭望"],
+          [
+            ["Feeding the animals", "喂动物"],
+            ["Building roads", "修路"],
+          ],
+          ['"In the dry season, his most important job is watching for fire."', "旱季时，他最重要的工作是防火瞭望。"],
+        ],
+        [
+          ["How does Zhou Wei count the animals?", "周伟怎么统计动物？"],
+          ["With cameras on trees", "用树上的相机"],
+          [
+            ["He catches them", "抓住它们"],
+            ["Visitors tell him", "游客告诉他"],
+          ],
+          ['"The park has cameras on trees that take a photo when an animal walks past."', "公园在树上装了相机，动物走过时就会拍照。"],
+        ],
+        [
+          ["What did the cameras show last year?", "去年相机拍到了什么？"],
+          ["A rare cat", "一种罕见的猫科动物"],
+          [
+            ["A lost visitor", "一名迷路的游客"],
+            ["A big fire", "一场大火"],
+          ],
+          [
+            '"Last year, the cameras showed a rare cat that nobody had seen in the park for ten years."',
+            "去年，相机拍到了一种十年没在公园里出现过的罕见猫科动物。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-safety-in-the-sky",
+      title: ["Safety in the Sky", "空中的安全"],
+      body: `Many people think that flight attendants just serve food and drinks on planes. Emma has been a flight attendant for six years, and she says that is only a small part of the job.
+
+"My main job is safety," she says. "I am there to look after people if something goes wrong."
+
+Before Emma could fly, she had weeks of hard training. She learned first aid, how to put out a fire on a plane and how to help people in the water. She also learned how to get everyone off a plane very quickly. In an emergency, all the passengers must be able to leave in ninety seconds.
+
+Before each flight, Emma checks the safety equipment. When the passengers get on, she helps them find their seats and checks that bags are stored safely. Then she shows them what to do in an emergency.
+
+On long flights, she works for more than twelve hours. She serves meals and helps people who feel ill.
+
+The job has good points and bad points. Emma has visited more than forty countries. But she often works on holidays and sleeps in hotels far from home.
+
+"Every flight is different," she says. "I never get bored."`,
+      names: ["Emma"],
+      glossed: [
+        "flight",
+        "flights",
+        "attendants",
+        "attendant",
+        "serve",
+        "serves",
+        "main",
+        "aid",
+        "emergency",
+        "passengers",
+        "equipment",
+        "stored",
+        "safely",
+        "bored",
+      ],
+      questions: [
+        [
+          ["What is the main job of Emma?", "艾玛的主要工作是什么？"],
+          ["Safety", "安全"],
+          [
+            ["Selling food", "卖食物"],
+            ["Flying the plane", "开飞机"],
+          ],
+          ['"My main job is safety," she says.', "她说：“我的主要工作是安全。”"],
+        ],
+        [
+          ["How quickly must all passengers be able to leave in an emergency?", "紧急情况下所有乘客必须在多短时间内离开？"],
+          ["In ninety seconds", "九十秒内"],
+          [
+            ["In ten minutes", "十分钟内"],
+            ["In one hour", "一小时内"],
+          ],
+          ['"In an emergency, all the passengers must be able to leave in ninety seconds."', "紧急情况下，所有乘客必须能在九十秒内离开。"],
+        ],
+        [
+          ["What is a bad point of the job?", "这份工作有什么不好的地方？"],
+          ["She often works on holidays", "她经常在节假日工作"],
+          [
+            ["She never travels", "她从不旅行"],
+            ["She is always bored", "她总是很无聊"],
+          ],
+          ['"But she often works on holidays and sleeps in hotels far from home."', "但她经常在节假日工作，住在离家很远的酒店里。"],
+        ],
+      ],
+    }),
   ],
 };

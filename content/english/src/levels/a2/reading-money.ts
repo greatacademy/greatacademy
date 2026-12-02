@@ -1505,5 +1505,183 @@ If you think a note is fake, do not try to use it. Take it to a bank or tell the
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-red-envelope",
+      title: ["The Red Envelope", "红包"],
+      body: `At Spring Festival, children in China look forward to one special present: red envelopes. Inside each one, there is money.
+
+The red envelope is an old custom. Older family members, like grandparents, parents, aunts and uncles, give them to children and young people who do not work yet. Married people often give them to unmarried relatives too. Red is the color of luck and happiness in China, so the envelope is always red, often with gold words that wish good luck.
+
+There are some rules. The money should be new, clean notes. People like numbers like six and eight, because they sound like good things in Chinese. But nobody puts four in an envelope, because "four" sounds like "death".
+
+Children should take the envelope with both hands and say thank you. In many families, it is not polite to open it in front of the giver.
+
+Today, many people send red envelopes on their phones too. Friends send small ones in group chats, and everyone races to catch them.
+
+What do children do with the money? In many families, parents keep it for them or put it in the bank. Some children use it to buy books or toys. Others save it for the future.`,
+      names: ["Spring", "Festival", "China", "Chinese"],
+      glossed: [
+        "envelopes",
+        "envelope",
+        "custom",
+        "married",
+        "unmarried",
+        "relatives",
+        "luck",
+        "happiness",
+        "rules",
+        "notes",
+        "death",
+        "polite",
+        "giver",
+        "races",
+      ],
+      questions: [
+        [
+          ["Why is the envelope always red?", "红包为什么总是红色的？"],
+          ["Red is the color of luck and happiness", "红色代表好运和幸福"],
+          [
+            ["Red paper is cheap", "红纸便宜"],
+            ["Children like red", "孩子们喜欢红色"],
+          ],
+          [
+            '"Red is the color of luck and happiness in China, so the envelope is always red."',
+            "在中国，红色代表好运和幸福，所以红包总是红色的。",
+          ],
+        ],
+        [
+          ["Why does nobody put four in an envelope?", "为什么没人在红包里放四？"],
+          ['"Four" sounds like "death"', "“四”听起来像“死”"],
+          [
+            ["Four is too small", "四太少了"],
+            ["Four is an old number", "四是个老数字"],
+          ],
+          ['"But nobody puts four in an envelope, because "four" sounds like "death"."', "但没人在红包里放四，因为“四”听起来像“死”。"],
+        ],
+        [
+          ["How should children take the envelope?", "孩子应该怎样接红包？"],
+          ["With both hands", "用双手"],
+          [
+            ["With one hand", "用一只手"],
+            ["With their eyes closed", "闭着眼睛"],
+          ],
+          ['"Children should take the envelope with both hands and say thank you."', "孩子应该用双手接红包，并说谢谢。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-what-a-dog-really-costs",
+      title: ["What a Dog Really Costs", "养一只狗到底要花多少钱"],
+      body: `Ming wanted a dog more than anything. Finally, his father said, "Let's sit down and find out what a dog really costs."
+
+First, there is the price of the dog. Some people pay a lot of money for a puppy from a breeder. But you can also adopt a dog from an animal shelter. This often costs much less.
+
+Then come the things you buy at the start: a bed, bowls, a lead, a collar and some toys. That is a few hundred yuan.
+
+But the biggest costs come every month. A medium dog eats food that costs about three hundred yuan a month. The dog also needs to see a vet for checks and vaccines. If it gets ill or hurt, the vet can cost thousands.
+
+When the family goes on holiday, someone must look after the dog, and that costs money too.
+
+They added it all up. A dog could cost more than five thousand yuan a year. And a dog lives for ten to fifteen years.
+
+Ming was quiet for a minute. Then he said, "I will help to pay. I will save my pocket money." Two months later, they adopted Lucky.`,
+      names: ["Ming", "Lucky"],
+      glossed: ["puppy", "breeder", "adopt", "adopted", "shelter", "bowls", "lead", "collar", "yuan", "costs", "medium", "vet", "vaccines"],
+      questions: [
+        [
+          ["Where can you adopt a dog?", "在哪里可以领养狗？"],
+          ["From an animal shelter", "从动物收容所"],
+          [
+            ["From a supermarket", "从超市"],
+            ["From a bank", "从银行"],
+          ],
+          ['"But you can also adopt a dog from an animal shelter."', "但你也可以从动物收容所领养一只狗。"],
+        ],
+        [
+          ["How much does food for a medium dog cost each month?", "一只中型狗每月的狗粮要多少钱？"],
+          ["About three hundred yuan", "大约三百元"],
+          [
+            ["About thirty yuan", "大约三十元"],
+            ["About five thousand yuan", "大约五千元"],
+          ],
+          ['"A medium dog eats food that costs about three hundred yuan a month."', "一只中型狗每月吃的狗粮大约三百元。"],
+        ],
+        [
+          ["How did Ming want to help?", "明想怎么帮忙？"],
+          ["He would save his pocket money", "他要攒零花钱"],
+          [
+            ["He would get a job", "他要去打工"],
+            ["He would sell his toys", "他要卖掉玩具"],
+          ],
+          ['"I will help to pay. I will save my pocket money."', "“我会帮忙付钱，我会攒我的零花钱。”"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-giving-to-others",
+      title: ["Giving to Others", "帮助别人"],
+      body: `Every year, millions of people give money to charities. A charity is a group that helps people, animals or the world around us, and it does not try to make money for itself.
+
+There are thousands of charities. Some help children go to school. Some give food to poor families. Some look after animals or help people after floods.
+
+Why do people give? Many people say that it feels good to help. Others believe that everyone should share what they have.
+
+You do not need to be rich to give. A small amount from many people becomes a big amount. Some students give a little of their pocket money every month. Others sell cakes or old toys and give the money to a charity.
+
+You can also give your time. Many charities need volunteers to sort clothes, read to children or walk dogs at an animal shelter.
+
+But be careful. Some people pretend to be a charity to get your money. Before you give, check the name of the charity on the internet, and ask an adult. A good charity tells you clearly what it does with the money.
+
+Giving is not only about money. It is about caring for others.`,
+      glossed: [
+        "charities",
+        "charity",
+        "floods",
+        "amount",
+        "volunteers",
+        "sort",
+        "shelter",
+        "pretend",
+        "internet",
+        "adult",
+        "clearly",
+        "caring",
+      ],
+      questions: [
+        [
+          ["What is a charity?", "什么是慈善机构？"],
+          ["A group that helps and does not try to make money for itself", "帮助别人、不为自己赚钱的团体"],
+          [
+            ["A kind of bank", "一种银行"],
+            ["A shop that sells toys", "卖玩具的商店"],
+          ],
+          [
+            '"A charity is a group that helps people, animals or the world around us, and it does not try to make money for itself."',
+            "慈善机构是帮助人、动物或我们周围世界的团体，它不为自己赚钱。",
+          ],
+        ],
+        [
+          ["How can you give without money?", "不花钱怎样帮助别人？"],
+          ["Give your time as a volunteer", "当志愿者，付出时间"],
+          [
+            ["Sell your phone", "卖掉手机"],
+            ["Ask your parents for money", "向父母要钱"],
+          ],
+          ['"You can also give your time."', "你也可以付出时间。"],
+        ],
+        [
+          ["What should you do before you give?", "捐款前应该做什么？"],
+          ["Check the name of the charity and ask an adult", "查一下机构名称，问问大人"],
+          [
+            ["Give all your money at once", "一次捐出所有钱"],
+            ["Tell nobody", "谁也不告诉"],
+          ],
+          [
+            '"Before you give, check the name of the charity on the internet, and ask an adult."',
+            "捐款前，在网上查一下慈善机构的名字，并问问大人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

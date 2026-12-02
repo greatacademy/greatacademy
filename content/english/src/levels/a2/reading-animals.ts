@@ -1530,5 +1530,208 @@ Surprisingly, sloths are good swimmers. They are three times faster in water tha
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-king-of-the-ice",
+      title: ["The King of the Ice", "冰上之王"],
+      body: `The polar bear lives in the Arctic, the cold area around the North Pole. It is the biggest land animal that eats meat. A large male can weigh more than six hundred kilos.
+
+A polar bear looks white, but its skin is black. Black skin takes in the heat of the sun. Its fur is not really white either. Each hair is clear and empty inside, like a tiny tube, and it looks white in the light. Under the skin, there is a thick layer of fat. This keeps the bear warm in temperatures of minus forty degrees.
+
+Polar bears eat seals more than anything else. They hunt them on the sea ice. A seal must come up to breathe through holes in the ice, so the bear waits next to a hole for hours. Polar bears have a very good nose. They can smell a seal more than a kilometer away.
+
+They are also great swimmers. Some polar bears swim for days without stopping.
+
+But today, polar bears are in trouble. The Arctic is getting warmer, and the sea ice melts earlier every spring. Without ice, the bears cannot hunt seals. Some get thin and weak.
+
+Scientists believe that if the ice keeps disappearing, there will be far fewer polar bears in the future.`,
+      names: ["Arctic", "North", "Pole"],
+      glossed: [
+        "polar",
+        "area",
+        "male",
+        "weigh",
+        "kilos",
+        "fur",
+        "tube",
+        "thick",
+        "layer",
+        "fat",
+        "temperatures",
+        "minus",
+        "degrees",
+        "seals",
+        "seal",
+        "breathe",
+        "smell",
+        "swimmers",
+        "melts",
+        "scientists",
+        "disappearing",
+        "fewer",
+      ],
+      questions: [
+        [
+          ["What color is the skin of a polar bear?", "北极熊的皮肤是什么颜色？"],
+          ["Black", "黑色"],
+          [
+            ["White", "白色"],
+            ["Pink", "粉色"],
+          ],
+          ['"A polar bear looks white, but its skin is black."', "北极熊看起来是白的，但它的皮肤是黑的。"],
+        ],
+        [
+          ["How does a polar bear catch seals?", "北极熊怎么抓海豹？"],
+          ["It waits next to a hole in the ice", "在冰洞旁边等着"],
+          [
+            ["It climbs trees", "爬树"],
+            ["It runs after them on land", "在陆地上追"],
+          ],
+          [
+            '"A seal must come up to breathe through holes in the ice, so the bear waits next to a hole for hours."',
+            "海豹必须从冰洞里出来呼吸，所以北极熊会在冰洞旁等好几个小时。",
+          ],
+        ],
+        [
+          ["Why are polar bears in trouble today?", "为什么北极熊现在处境困难？"],
+          ["The sea ice is melting", "海冰正在融化"],
+          [
+            ["There is too much food", "食物太多"],
+            ["The water is too cold", "水太冷"],
+          ],
+          ['"The Arctic is getting warmer, and the sea ice melts earlier every spring."', "北极在变暖，海冰每年春天都融化得更早。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-a-family-of-lions",
+      title: ["A Family of Lions", "狮子家族"],
+      body: `Most big cats, like tigers and leopards, live and hunt alone. Lions are different. They are the only big cats that live in groups. A group of lions is called a pride.
+
+A pride usually has five to fifteen adult females, their cubs and one to three adult males. The females often stay in the same pride for their whole lives.
+
+The females do most of the hunting. They work as a team. Some lions hide in the grass, while others push the animals toward them. Together, they can catch large animals like zebras and buffalo.
+
+The males have a different job. With their big manes, they look strong, and they protect the pride from other lions. The roar of a male lion can be heard eight kilometers away. It tells other lions, "This is our land. Stay away."
+
+Lions can sleep or rest for up to twenty hours a day. They hunt mainly at night or early in the morning, when it is cooler.
+
+Young males leave the pride when they are about two or three years old. They live alone or with their brothers until they are big enough to lead a pride of their own.
+
+Most wild lions today live in Africa.`,
+      names: ["Africa"],
+      glossed: [
+        "tigers",
+        "leopards",
+        "pride",
+        "adult",
+        "females",
+        "cubs",
+        "males",
+        "male",
+        "hunting",
+        "toward",
+        "zebras",
+        "buffalo",
+        "manes",
+        "protect",
+        "roar",
+        "mainly",
+        "cooler",
+        "lead",
+      ],
+      questions: [
+        [
+          ["What is a group of lions called?", "一群狮子叫什么？"],
+          ["A pride", "狮群"],
+          [
+            ["A team", "队"],
+            ["A family tree", "家谱"],
+          ],
+          ['"A group of lions is called a pride."', "一群狮子叫狮群。"],
+        ],
+        [
+          ["Who does most of the hunting?", "谁负责大部分捕猎？"],
+          ["The females", "母狮"],
+          [
+            ["The males", "公狮"],
+            ["The cubs", "幼狮"],
+          ],
+          ['"The females do most of the hunting."', "母狮负责大部分捕猎。"],
+        ],
+        [
+          ["How far away can the roar of a male lion be heard?", "公狮的吼声能传多远？"],
+          ["Eight kilometers", "八公里"],
+          [
+            ["Eight meters", "八米"],
+            ["Eighty kilometers", "八十公里"],
+          ],
+          ['"The roar of a male lion can be heard eight kilometers away."', "公狮的吼声在八公里外都能听到。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-gardeners-under-the-ground",
+      title: ["Gardeners Under the Ground", "地下的园丁"],
+      body: `Earthworms are not beautiful, and many people do not like them. But they are some of the most useful animals in the world.
+
+An earthworm has no eyes, no ears and no legs. It can still feel light through its skin, and it moves away from it. It breathes through its skin too. That is why its skin must stay wet. If an earthworm stays in the hot sun, it dries out and dies.
+
+Earthworms live in the soil and dig long tunnels. They eat dead leaves and soil, and they leave behind small piles of very rich earth. This rich earth helps plants grow. Their tunnels also let air and rain water into the ground, and they help plant roots go deep.
+
+Farmers and gardeners are always happy to see earthworms.
+
+The famous scientist Charles Darwin studied earthworms for many years. He said that few animals have been so important in the history of the world.
+
+There is an old story that if you cut an earthworm in two, you get two new worms. This is not true. Usually, the worm dies.
+
+So next time you see an earthworm on a path after rain, gently put it back on the soil.`,
+      names: ["Charles", "Darwin"],
+      glossed: [
+        "gardeners",
+        "earthworms",
+        "earthworm",
+        "breathes",
+        "soil",
+        "dig",
+        "tunnels",
+        "piles",
+        "roots",
+        "deep",
+        "scientist",
+        "history",
+        "worms",
+        "worm",
+        "gently",
+      ],
+      questions: [
+        [
+          ["How does an earthworm breathe?", "蚯蚓怎么呼吸？"],
+          ["Through its skin", "用皮肤"],
+          [
+            ["Through its mouth", "用嘴"],
+            ["Through its eyes", "用眼睛"],
+          ],
+          ['"It breathes through its skin too."', "它也用皮肤呼吸。"],
+        ],
+        [
+          ["How do earthworms help plants?", "蚯蚓怎么帮助植物？"],
+          ["They make rich earth and let air and water in", "制造肥沃的土壤，让空气和水进入"],
+          [
+            ["They eat insects on the leaves", "吃叶子上的虫子"],
+            ["They water the plants", "给植物浇水"],
+          ],
+          ['"This rich earth helps plants grow."', "这种肥沃的土壤帮助植物生长。"],
+        ],
+        [
+          ["What happens if you cut an earthworm in two?", "把蚯蚓切成两段会怎样？"],
+          ["Usually the worm dies", "蚯蚓通常会死"],
+          [
+            ["You get two new worms", "变成两条新蚯蚓"],
+            ["It grows bigger", "长得更大"],
+          ],
+          ['"This is not true. Usually, the worm dies."', "这不是真的，蚯蚓通常会死。"],
+        ],
+      ],
+    }),
   ],
 };

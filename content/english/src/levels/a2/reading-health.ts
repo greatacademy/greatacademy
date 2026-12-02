@@ -1533,5 +1533,200 @@ Today, most children get vaccines against many illnesses. A vaccine can hurt a l
         ],
       ],
     }),
+    passage({
+      id: "a2-health-the-most-dangerous-insect",
+      title: ["A Small Bite, a Big Danger", "小小一口，大大危险"],
+      body: `Which animal kills the most people every year? It is not the shark, the lion or the snake. It is the mosquito.
+
+Only female mosquitoes bite. They need blood to make their eggs. A mosquito finds you by the air you breathe out, the heat of your body and your smell. That is why mosquitoes often come close to your face at night.
+
+Most bites are only a small problem. The skin gets red and itchy for a few days. Try not to scratch it, because the skin can break and get dirty.
+
+But in some hot countries, mosquitoes carry serious illnesses. When a mosquito bites an ill person, it takes the illness with the blood. Then it bites another person and passes the illness on. Every year, these illnesses kill hundreds of thousands of people, many of them young children.
+
+How can you stop mosquitoes? They lay their eggs in still water, even in a small pot or an old tire. So do not leave water standing outside your home. At night, sleep under a net. In the evening, wear long sleeves and long trousers, and use a cream that keeps mosquitoes away.
+
+If you travel to a hot country, ask a doctor before you go. You may need medicine or a vaccine.`,
+      glossed: [
+        "mosquito",
+        "mosquitoes",
+        "female",
+        "bite",
+        "bites",
+        "breathe",
+        "smell",
+        "itchy",
+        "scratch",
+        "illnesses",
+        "illness",
+        "lay",
+        "tire",
+        "net",
+        "sleeves",
+        "cream",
+        "vaccine",
+      ],
+      questions: [
+        [
+          ["Which mosquitoes bite?", "哪些蚊子会咬人？"],
+          ["Only female mosquitoes", "只有雌蚊子"],
+          [
+            ["Only male mosquitoes", "只有雄蚊子"],
+            ["Only young mosquitoes", "只有小蚊子"],
+          ],
+          ['"Only female mosquitoes bite."', "只有雌蚊子咬人。"],
+        ],
+        [
+          ["How does a mosquito find you?", "蚊子怎么找到你？"],
+          ["By your breath, heat and smell", "靠你的呼气、体温和气味"],
+          [
+            ["By your voice", "靠你的声音"],
+            ["By the light in your room", "靠你房间的灯光"],
+          ],
+          [
+            '"A mosquito finds you by the air you breathe out, the heat of your body and your smell."',
+            "蚊子靠你呼出的气、体温和气味找到你。",
+          ],
+        ],
+        [
+          ["Where do mosquitoes lay their eggs?", "蚊子在哪里产卵？"],
+          ["In still water", "在不流动的水里"],
+          [
+            ["In trees", "在树上"],
+            ["In the sand", "在沙子里"],
+          ],
+          [
+            '"They lay their eggs in still water, even in a small pot or an old tire."',
+            "它们在不流动的水里产卵，甚至是小盆或旧轮胎里的水。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-using-medicine-the-right-way",
+      title: ["Using Medicine the Right Way", "正确用药"],
+      body: `Medicine can make us better when we are ill. But if we use it in the wrong way, it can also hurt us.
+
+First, always read the label or listen carefully to the doctor. The label tells you how much to take and how often. Taking more does not make you better faster. Too much can be dangerous, even if you buy it in a shop.
+
+Second, never take medicine that a doctor gave to another person. And do not give your medicine to others.
+
+Third, some medicines only work for some illnesses. For example, antibiotics kill bacteria, but they do not work against the viruses that cause a cold or the flu. Do not take them when you do not need them. Then they may not work when you do.
+
+Fourth, finish the medicine if the doctor tells you to, even when you feel better.
+
+Fifth, look at the date on the box. Old medicine may not work. It can even make you ill.
+
+Finally, keep all medicine high up, where small children cannot reach it. Children may think it is candy.
+
+If you are not sure, ask a doctor.`,
+      glossed: ["label", "illnesses", "medicines", "antibiotics", "bacteria", "viruses", "cause", "flu", "reach"],
+      questions: [
+        [
+          ["Does taking more medicine make you better faster?", "多吃药会好得更快吗？"],
+          ["No, it can be dangerous", "不会，反而可能有危险"],
+          [
+            ["Yes, always", "会，总是这样"],
+            ["Only in winter", "只在冬天"],
+          ],
+          ['"Taking more does not make you better faster."', "多吃并不会让你好得更快。"],
+        ],
+        [
+          ["What do antibiotics NOT work against?", "抗生素对什么没有用？"],
+          ["The viruses that cause a cold or the flu", "引起感冒和流感的病毒"],
+          [
+            ["Bacteria", "细菌"],
+            ["All illnesses", "所有疾病"],
+          ],
+          [
+            '"For example, antibiotics kill bacteria, but they do not work against the viruses that cause a cold or the flu."',
+            "例如，抗生素能杀死细菌，但对引起感冒和流感的病毒没有用。",
+          ],
+        ],
+        [
+          ["Where should you keep medicine?", "药应该放在哪里？"],
+          ["High up, where small children cannot reach it", "放在高处，小孩够不着的地方"],
+          [
+            ["On the kitchen table", "厨房桌子上"],
+            ["In the garden", "花园里"],
+          ],
+          ['"Finally, keep all medicine high up, where small children cannot reach it."', "最后，把所有药放在高处，小孩够不着的地方。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-a-bag-that-is-too-heavy",
+      title: ["A Bag That Is Too Heavy", "太重的书包"],
+      body: `Many students carry a lot to school every day: books, notebooks, a water bottle, lunch and sports clothes. Some school bags are so heavy that they can hurt your back.
+
+Doctors say a school bag should weigh no more than about one tenth of your body weight. If you weigh forty kilos, your bag should weigh four kilos or less. Many students carry much more than this.
+
+A bag that is too heavy pulls your body back. To keep your balance, you lean forward. This puts stress on your back, your neck and your shoulders. Over time, it can cause pain.
+
+Here are some ways to carry your bag safely.
+
+Use a backpack with two wide straps, and always wear it on both shoulders. Carrying it on one shoulder pulls your body to one side.
+
+Make the straps short enough so the bag sits close to your back. The bottom of the bag should not be lower than your waist.
+
+Put the heaviest things, like big books, closest to your back.
+
+Each evening, check your bag. Take out anything you do not need the next day. Many students carry old papers, toys and other things for weeks without noticing.
+
+If your back hurts often, tell your parents or a doctor.`,
+      glossed: [
+        "notebooks",
+        "weigh",
+        "tenth",
+        "weight",
+        "kilos",
+        "balance",
+        "lean",
+        "stress",
+        "shoulders",
+        "shoulder",
+        "cause",
+        "pain",
+        "safely",
+        "backpack",
+        "straps",
+        "waist",
+        "heaviest",
+        "closest",
+        "noticing",
+      ],
+      questions: [
+        [
+          ["How heavy should a school bag be?", "书包应该多重？"],
+          ["About one tenth of your body weight or less", "不超过体重的十分之一左右"],
+          [
+            ["Half of your body weight", "体重的一半"],
+            ["Forty kilos", "四十公斤"],
+          ],
+          [
+            '"Doctors say a school bag should weigh no more than about one tenth of your body weight."',
+            "医生说，书包的重量不应超过体重的十分之一左右。",
+          ],
+        ],
+        [
+          ["Why should you not carry your bag on one shoulder?", "为什么不要单肩背书包？"],
+          ["It pulls your body to one side", "会把身体拉向一边"],
+          [
+            ["It looks bad", "不好看"],
+            ["The bag will break", "书包会坏"],
+          ],
+          ['"Carrying it on one shoulder pulls your body to one side."', "单肩背书包会把身体拉向一边。"],
+        ],
+        [
+          ["Where should you put the heaviest things?", "最重的东西应该放在哪里？"],
+          ["Closest to your back", "最靠近后背的地方"],
+          [
+            ["At the very top", "最上面"],
+            ["In a pocket outside", "外面的口袋里"],
+          ],
+          ['"Put the heaviest things, like big books, closest to your back."', "把最重的东西，比如大书，放在最靠近后背的地方。"],
+        ],
+      ],
+    }),
   ],
 };

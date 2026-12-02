@@ -1439,5 +1439,160 @@ My arms hurt for two days, but I love my new room. It feels bigger and brighter,
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-board-game-afternoon",
+      title: ["The Board Game Afternoon", "桌游下午"],
+      body: `Last Sunday it rained all day. We could not go to the park, and my little sister was bored. Then my grandfather opened a cupboard and took out an old box of board games.
+
+"When I was young, we had no phones and no computers," he said. "We played these games for hours."
+
+First we played a game with dice and a long road full of snakes and ladders. You throw the dice and move your piece. If you land on a ladder, you go up. If you land on a snake, you slide down. My sister won twice, because she was very lucky.
+
+Next, Grandpa taught us a card game. You need to remember which cards the other players have. Grandpa was very good at it, and he won every time. He laughed and said, "Practice, practice!"
+
+After a cup of hot chocolate, we played a game about buying streets and houses with paper money. It took two hours. My father bought all the expensive streets, and in the end everyone else had no money left. My sister was angry, then she started to laugh.
+
+When the rain stopped, nobody wanted to go out. We were having too much fun. Now we have a game afternoon every Sunday, rain or sun.`,
+      names: ["Grandpa"],
+      glossed: ["bored", "cupboard", "dice", "ladders", "ladder", "piece", "slide", "lucky"],
+      questions: [
+        [
+          ["Why could they not go to the park?", "他们为什么不能去公园？"],
+          ["It rained all day", "下了一整天雨"],
+          [
+            ["The park was closed", "公园关门了"],
+            ["Grandpa was ill", "爷爷病了"],
+          ],
+          ['"Last Sunday it rained all day."', "上周日下了一整天雨。"],
+        ],
+        [
+          ["Who won the card game every time?", "谁每次都赢了纸牌游戏？"],
+          ["Grandpa", "爷爷"],
+          [
+            ["The little sister", "小妹妹"],
+            ["The father", "爸爸"],
+          ],
+          ['"Grandpa was very good at it, and he won every time."', "爷爷很擅长，每次都赢。"],
+        ],
+        [
+          ["What do they do every Sunday now?", "现在他们每个星期天做什么？"],
+          ["They have a game afternoon", "过一个游戏下午"],
+          [
+            ["They go to the park", "去公园"],
+            ["They watch films", "看电影"],
+          ],
+          ['"Now we have a game afternoon every Sunday, rain or sun."', "现在不管下雨还是晴天，我们每个星期天下午都玩游戏。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-water-park",
+      title: ["The Hottest Day at the Water Park", "最热的一天去水上乐园"],
+      body: `Last Saturday was the hottest day of the year. It was thirty-seven degrees by ten o'clock in the morning. So my uncle took me and my two cousins to the new water park outside the city.
+
+We got there early, but there was already a long line at the gate. Inside, there were pools, fountains and more than twenty slides. Some were small and slow, for young children. Others were very tall and very fast.
+
+First we went to the wave pool. Every ten minutes, we heard a loud bell, and big waves came. We jumped over them and laughed.
+
+Then my older cousin wanted to go on the tallest slide. It was called "The Drop". You stand in a small room, the floor opens, and you fall straight down. I was scared, but I did not want to say no. When the floor opened, I screamed all the way down. At the bottom, I wanted to go again.
+
+At lunch, we ate noodles under a big umbrella. My uncle made us put on more sun cream, because the sun was very strong.
+
+In the afternoon, we floated slowly around the lazy river on big rubber rings. It was the perfect end to a hot day.`,
+      glossed: [
+        "degrees",
+        "gate",
+        "fountains",
+        "slides",
+        "slide",
+        "wave",
+        "waves",
+        "bell",
+        "straight",
+        "screamed",
+        "umbrella",
+        "cream",
+        "floated",
+        "lazy",
+        "rubber",
+        "rings",
+      ],
+      questions: [
+        [
+          ["How hot was it by ten o'clock?", "十点时有多热？"],
+          ["Thirty-seven degrees", "三十七度"],
+          [
+            ["Twenty degrees", "二十度"],
+            ["Ten degrees", "十度"],
+          ],
+          ['"It was thirty-seven degrees by ten o\'clock in the morning."', "早上十点就有三十七度了。"],
+        ],
+        [
+          ["What happened every ten minutes in the wave pool?", "造浪池里每十分钟发生什么？"],
+          ["They heard a bell, and big waves came", "铃声响起，大浪涌来"],
+          [
+            ["The pool closed", "泳池关闭"],
+            ["The water got cold", "水变冷了"],
+          ],
+          ['"Every ten minutes, we heard a loud bell, and big waves came."', "每十分钟，响亮的铃声响起，大浪就来了。"],
+        ],
+        [
+          ["Why did the uncle make them put on more sun cream?", "叔叔为什么让他们多涂防晒霜？"],
+          ["The sun was very strong", "太阳很强"],
+          [
+            ["The water was dirty", "水很脏"],
+            ["It was raining", "在下雨"],
+          ],
+          ['"My uncle made us put on more sun cream, because the sun was very strong."', "叔叔让我们多涂防晒霜，因为太阳很强。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-my-first-bowl",
+      title: ["My First Bowl", "我做的第一个碗"],
+      body: `Last Saturday, my mother and I took a pottery class.
+
+The class was in a small studio near the river. There were six students and one teacher, an old man with clay on his hands and his shirt. He showed us a wheel that turned fast in a circle.
+
+"Today you will make a bowl," he said. "Be patient. The clay will tell you what it wants."
+
+First, he threw a ball of wet clay into the middle of the wheel. Then he put his hands around it, and the wheel started to turn. In two minutes, he had a beautiful bowl.
+
+It was not easy at all. When I tried, my clay moved to one side and fell over. The second time, I pushed too hard and made a hole. My mother laughed, but then her bowl fell down too.
+
+The teacher came and put his hands over mine. "Slowly," he said. "Keep your hands still and let the wheel do the work." At last, I made a small bowl. It was not perfectly round, but it was mine.
+
+The teacher kept our bowls. He will bake them in a very hot oven. Next week, we can paint them. I will use mine for my breakfast.`,
+      glossed: ["pottery", "studio", "clay", "wheel", "circle", "patient", "perfectly", "bake", "oven"],
+      questions: [
+        [
+          ["What did the class make?", "课上做了什么？"],
+          ["A bowl", "一个碗"],
+          [
+            ["A cup", "一个杯子"],
+            ["A plate", "一个盘子"],
+          ],
+          ['"Today you will make a bowl," he said.', "他说：“今天你们要做一个碗。”"],
+        ],
+        [
+          ["What happened the second time the writer tried?", "作者第二次尝试时发生了什么？"],
+          ["She pushed too hard and made a hole", "用力太大，弄出一个洞"],
+          [
+            ["She made a perfect bowl", "做出了完美的碗"],
+            ["The wheel broke", "转盘坏了"],
+          ],
+          ['"The second time, I pushed too hard and made a hole."', "第二次，我用力太大，弄出了一个洞。"],
+        ],
+        [
+          ["What will they do next week?", "下周他们要做什么？"],
+          ["Paint their bowls", "给碗上色"],
+          [
+            ["Make a bigger bowl", "做个更大的碗"],
+            ["Sell the bowls", "卖碗"],
+          ],
+          ['"Next week, we can paint them."', "下周我们可以给它们上色。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1520,5 +1520,178 @@ If you go, walk slowly, get lost in the small streets and be respectful.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-the-palace-in-the-middle-of-beijing",
+      title: ["The Palace in the Middle of Beijing", "北京中心的宫殿"],
+      body: `In the center of Beijing, behind high red walls, there is a huge palace. For almost five hundred years, it was the home of the emperors of China. Ordinary people could not go in. That is why people called it the Forbidden City.
+
+Building the palace took about fourteen years, and it was finished in 1420. About one million workers helped to build it. Twenty-four emperors lived there.
+
+The palace is enormous. It has hundreds of halls, gardens and courtyards. Around it there is a wide river and a wall ten meters high.
+
+Look at the roofs. Most of them are yellow. In old China, yellow was the color of the emperor, and only his halls could have yellow roofs. On the corners of the roofs, there are small animals made of clay. The more animals, the more important the building.
+
+Today the palace is a museum, and anyone can visit. More than ten million people come every year, so you need to buy your ticket online a few days before. It is closed on most Mondays.
+
+Wear comfortable shoes, because you will walk for many hours. When you finish, climb the hill in the park to the north. From the top, you can see all the golden roofs of the palace together.`,
+      names: ["Beijing", "China", "Forbidden", "City"],
+      glossed: [
+        "palace",
+        "emperors",
+        "emperor",
+        "ordinary",
+        "enormous",
+        "halls",
+        "courtyards",
+        "meters",
+        "clay",
+        "museum",
+        "online",
+        "comfortable",
+        "golden",
+      ],
+      questions: [
+        [
+          ["Who lived in the Forbidden City?", "谁住在紫禁城里？"],
+          ["The emperors of China", "中国的皇帝"],
+          [
+            ["Ordinary people", "普通百姓"],
+            ["The workers", "工人们"],
+          ],
+          ['"For almost five hundred years, it was the home of the emperors of China."', "将近五百年里，它是中国皇帝的家。"],
+        ],
+        [
+          ["Why are most of the roofs yellow?", "为什么大多数屋顶是黄色的？"],
+          ["Yellow was the color of the emperor", "黄色是皇帝的颜色"],
+          [
+            ["Yellow paint was cheap", "黄色油漆便宜"],
+            ["The sun made them yellow", "太阳把它们晒黄了"],
+          ],
+          ['"In old China, yellow was the color of the emperor."', "在古代中国，黄色是皇帝的颜色。"],
+        ],
+        [
+          ["When is the palace closed?", "故宫什么时候闭馆？"],
+          ["On most Mondays", "大多数星期一"],
+          [
+            ["On Sundays", "星期天"],
+            ["In the summer", "夏天"],
+          ],
+          ['"It is closed on most Mondays."', "它大多数星期一闭馆。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-safari-in-kenya",
+      title: ["A Safari in Kenya", "肯尼亚的野生动物之旅"],
+      body: `Last August, Grace and her parents went on a safari in Kenya. A safari is a trip to see wild animals in their home.
+
+They flew to Nairobi. Then they took a small plane to the Maasai Mara. It is a huge area of grassland, full of animals.
+
+Every morning, they woke up at five o'clock and got into an open jeep with their guide, Joseph. "The animals are most active when it is cool," he said. On the first morning, they saw a family of elephants walking slowly to the river.
+
+But the best moment was on the third day. From July to October, more than one million wildebeest come to the Mara. They come to find fresh grass. They must cross a river full of crocodiles. Grace watched thousands of animals jump into the water. It was noisy, wild and a little scary.
+
+There were rules on the safari. You must stay in the jeep, because the animals are wild. You must be quiet, and you must never feed the animals.
+
+On the last night, they sat by a fire and listened to lions in the dark. Grace says it was the best trip of her life.`,
+      names: ["Grace", "Kenya", "Nairobi", "Maasai", "Mara", "Joseph"],
+      glossed: ["safari", "area", "grassland", "jeep", "active", "wildebeest", "crocodiles", "scary", "rules"],
+      questions: [
+        [
+          ["What is a safari?", "什么是野生动物之旅？"],
+          ["A trip to see wild animals in their home", "去动物的家园看野生动物的旅行"],
+          [
+            ["A kind of plane", "一种飞机"],
+            ["A big city in Kenya", "肯尼亚的一个大城市"],
+          ],
+          ['"A safari is a trip to see wild animals in their home."', "野生动物之旅就是去动物生活的地方看野生动物。"],
+        ],
+        [
+          ["Why did they get up at five o'clock?", "他们为什么五点起床？"],
+          ["The animals are most active when it is cool", "天凉时动物最活跃"],
+          [
+            ["The plane left early", "飞机起飞早"],
+            ["It was too hot to sleep", "太热睡不着"],
+          ],
+          ['"The animals are most active when it is cool," he said.', "他说：“天凉的时候动物最活跃。”"],
+        ],
+        [
+          ["Why must you stay in the jeep?", "为什么必须待在车里？"],
+          ["The animals are wild", "动物是野生的"],
+          [
+            ["The grass is wet", "草是湿的"],
+            ["It is too cold", "太冷了"],
+          ],
+          ['"You must stay in the jeep, because the animals are wild."', "你必须待在车里，因为动物是野生的。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-hotel-made-of-ice",
+      title: ["A Hotel Made of Ice", "冰做的酒店"],
+      body: `In the far north of Sweden, in a small village called Jukkasjarvi, there is a very unusual hotel. The walls, the beds, the tables and even the glasses in the bar are made of ice.
+
+The first ice hotel was built there in 1989. Every winter, workers cut huge blocks of ice from the frozen river next to the village. Artists from around the world then come to make the rooms. Each room is different. One may look like a forest, another like the sea. Every year, the hotel looks new.
+
+Inside, the temperature is always about minus five degrees, even when it is minus thirty outside. Guests sleep on beds of ice, but they do not touch the ice. They lie on thick animal fur, inside very warm sleeping bags. Most guests stay in the ice rooms for only one night. Then they move to a warm room.
+
+In the morning, staff wake the guests with a cup of hot juice. After that, many guests go to a sauna to warm up.
+
+In spring, the sun comes back, and the hotel slowly melts into the river. The water goes back where it came from.
+
+If you go, take a warm hat. And do not worry: the toilets are in a warm building next door.`,
+      names: ["Sweden", "Jukkasjarvi"],
+      glossed: [
+        "unusual",
+        "bar",
+        "blocks",
+        "frozen",
+        "artists",
+        "temperature",
+        "minus",
+        "degrees",
+        "guests",
+        "thick",
+        "staff",
+        "sauna",
+        "melts",
+        "toilets",
+      ],
+      questions: [
+        [
+          ["Where does the ice come from?", "冰是从哪里来的？"],
+          ["The frozen river next to the village", "村子旁边结冰的河"],
+          [
+            ["The sea", "大海"],
+            ["A big freezer", "一个大冰柜"],
+          ],
+          [
+            '"Every winter, workers cut huge blocks of ice from the frozen river next to the village."',
+            "每年冬天，工人们从村旁结冰的河里切下巨大的冰块。",
+          ],
+        ],
+        [
+          ["How cold is it inside the hotel?", "酒店里面有多冷？"],
+          ["About minus five degrees", "大约零下五度"],
+          [
+            ["About minus thirty degrees", "大约零下三十度"],
+            ["About twenty degrees", "大约二十度"],
+          ],
+          [
+            '"Inside, the temperature is always about minus five degrees, even when it is minus thirty outside."',
+            "里面的温度总是零下五度左右，即使外面是零下三十度。",
+          ],
+        ],
+        [
+          ["What happens to the hotel in spring?", "春天酒店会怎样？"],
+          ["It melts into the river", "融化回河里"],
+          [
+            ["It gets bigger", "变得更大"],
+            ["It closes its doors", "关门了"],
+          ],
+          ['"In spring, the sun comes back, and the hotel slowly melts into the river."', "春天，太阳回来了，酒店慢慢融化回河里。"],
+        ],
+      ],
+    }),
   ],
 };

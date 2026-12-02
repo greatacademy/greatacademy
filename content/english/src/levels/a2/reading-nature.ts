@@ -1483,5 +1483,154 @@ Many people say that seeing the lights is one of the most beautiful moments of t
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-stories-in-the-stone",
+      title: ["Stories in the Stone", "石头里的故事"],
+      body: `How do we know that dinosaurs lived millions of years ago? Nobody saw them. We know because of fossils.
+
+A fossil is what is left of a very old plant or animal in rock. It can be a bone, a tooth, a leaf or even a footprint.
+
+Most living things never become fossils. When an animal dies, other animals usually eat it, and the rest breaks down. But sometimes an animal dies near water, and mud covers it quickly. The mud slowly turns into rock. Water in the ground carries tiny pieces of stone into the bones, and the bones slowly turn into stone too.
+
+Millions of years later, wind and rain wear away the rock, and the fossil comes out again.
+
+One famous person who found fossils was a girl called Mary Anning. She lived by the sea in England about two hundred years ago. When she was only twelve, she and her brother found the bones of a huge sea animal in the rocks. She went on to find many important fossils, and scientists still talk about her work.
+
+You can look for fossils too, on some beaches and in old stone. Look carefully, and you may find a story millions of years old.`,
+      names: ["Mary", "Anning", "England"],
+      glossed: ["dinosaurs", "fossils", "fossil", "footprint", "mud", "wear", "scientists"],
+      questions: [
+        [
+          ["What is a fossil?", "化石是什么？"],
+          ["What is left of a very old plant or animal in rock", "很久以前的动植物留在岩石里的东西"],
+          [
+            ["A new kind of animal", "一种新动物"],
+            ["A kind of stone tool", "一种石头工具"],
+          ],
+          ['"A fossil is what is left of a very old plant or animal in rock."', "化石是很久以前的植物或动物留在岩石里的东西。"],
+        ],
+        [
+          ["What usually happens when an animal dies?", "动物死后通常会怎样？"],
+          ["Other animals eat it", "被别的动物吃掉"],
+          [
+            ["It becomes a fossil", "变成化石"],
+            ["It turns into water", "变成水"],
+          ],
+          [
+            '"When an animal dies, other animals usually eat it, and the rest breaks down."',
+            "动物死后，通常会被别的动物吃掉，剩下的会腐烂。",
+          ],
+        ],
+        [
+          ["How old was Mary Anning when she found the bones of a huge sea animal?", "玛丽·安宁发现巨大海洋动物骨头时几岁？"],
+          ["Twelve", "十二岁"],
+          [
+            ["Two", "两岁"],
+            ["Twenty", "二十岁"],
+          ],
+          [
+            '"When she was only twelve, she and her brother found the bones of a huge sea animal in the rocks."',
+            "她只有十二岁时，就和哥哥在岩石里发现了一只巨大海洋动物的骨头。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-our-star",
+      title: ["Our Star", "我们的恒星"],
+      body: `At night we can see thousands of stars. But the most important star is the one we see in the day: the sun.
+
+The sun is a star, just like the others. It looks much bigger and brighter because it is much nearer to us. The sun is about one hundred and fifty million kilometers away. Light from the sun takes about eight minutes to get to the Earth. Light from the next nearest star takes more than four years.
+
+The sun is huge. You could put more than one million Earths inside it. But for a star, it is not very big. Many stars are much bigger.
+
+The sun is a giant ball of very hot gas. In the center, it is about fifteen million degrees. There, tiny pieces of gas join together, and this makes huge amounts of light and heat.
+
+Without the sun, there would be no life on Earth. Plants need its light to grow. Animals eat the plants, and we eat plants and animals.
+
+The sun is about four and a half billion years old. Scientists think it will keep shining for about five billion more years.
+
+Remember: never look straight at the sun, even with sunglasses. It can hurt your eyes very badly.`,
+      names: ["Earth", "Earths"],
+      glossed: ["giant", "gas", "degrees", "amounts", "billion", "scientists", "shining", "straight", "sunglasses"],
+      questions: [
+        [
+          ["Why does the sun look bigger than other stars?", "为什么太阳看起来比别的星星大？"],
+          ["It is much nearer to us", "它离我们近得多"],
+          [
+            ["It is the biggest star", "它是最大的星星"],
+            ["It is not a star", "它不是星星"],
+          ],
+          ['"It looks much bigger and brighter because it is much nearer to us."', "它看起来大得多、亮得多，是因为它离我们近得多。"],
+        ],
+        [
+          ["How long does sunlight take to get to the Earth?", "阳光到达地球需要多久？"],
+          ["About eight minutes", "大约八分钟"],
+          [
+            ["About four years", "大约四年"],
+            ["About one second", "大约一秒"],
+          ],
+          ['"Light from the sun takes about eight minutes to get to the Earth."', "太阳光大约需要八分钟到达地球。"],
+        ],
+        [
+          ["How old is the sun?", "太阳多少岁了？"],
+          ["About four and a half billion years", "大约四十五亿年"],
+          [
+            ["About five thousand years", "大约五千年"],
+            ["About one million years", "大约一百万年"],
+          ],
+          ['"The sun is about four and a half billion years old."', "太阳大约有四十五亿年了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-spinning-storm",
+      title: ["The Spinning Storm", "旋转的风暴"],
+      body: `A tornado is a column of air that spins very fast. It reaches from a dark storm cloud all the way down to the ground. It can look like a huge grey snake that hangs from the sky.
+
+Tornadoes are born in big thunderstorms. Inside the storm, warm wet air goes up very fast. Sometimes the air starts to turn. If the turning air reaches the ground, it becomes a tornado.
+
+The winds in a strong tornado can go faster than three hundred kilometers an hour. That can lift cars and break houses. But tornadoes are usually small. A tornado can break one house and leave the house next to it with no problems at all. Many are less than one hundred meters wide, and most last only a few minutes.
+
+Tornadoes happen in many countries, but the United States has more than any other country, more than one thousand every year.
+
+Today, people can often find these storms early. When a tornado is coming, people hear a loud siren. Then they have a few minutes to find a safe place.
+
+If you are in a tornado, go to the lowest floor of a strong building. Find a small room with no windows, in the middle of the building. Cover your head with your arms.`,
+      names: ["United", "States"],
+      glossed: ["tornado", "tornadoes", "column", "spins", "reaches", "storm", "grey", "thunderstorms", "lift", "meters", "siren"],
+      questions: [
+        [
+          ["Where are tornadoes born?", "龙卷风在哪里形成？"],
+          ["In big thunderstorms", "在强雷暴中"],
+          [
+            ["In the sea", "在海里"],
+            ["In the desert", "在沙漠里"],
+          ],
+          ['"Tornadoes are born in big thunderstorms."', "龙卷风在强雷暴中形成。"],
+        ],
+        [
+          ["How long do most tornadoes last?", "大多数龙卷风持续多久？"],
+          ["Only a few minutes", "只有几分钟"],
+          [
+            ["A few days", "几天"],
+            ["A few weeks", "几周"],
+          ],
+          [
+            '"Many are less than one hundred meters wide, and most last only a few minutes."',
+            "很多龙卷风不到一百米宽，大多数只持续几分钟。",
+          ],
+        ],
+        [
+          ["Where should you go in a tornado?", "遇到龙卷风应该去哪里？"],
+          ["A small room with no windows on the lowest floor", "最低楼层没有窗户的小房间"],
+          [
+            ["The roof", "屋顶"],
+            ["Your car", "你的车里"],
+          ],
+          ['"Find a small room with no windows, in the middle of the building."', "在楼的中间找一个没有窗户的小房间。"],
+        ],
+      ],
+    }),
   ],
 };
