@@ -4357,6 +4357,13 @@ export const notDrawn: readonly string[] = [
   "味精",
   "白糖",
   "清淡",
+  "可口",
+  "香味",
+  "口感",
+  "色香味",
+  "鲜美",
+  "酸辣",
+  "面粉",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
