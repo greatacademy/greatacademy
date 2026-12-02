@@ -2652,5 +2652,134 @@ Before you buy something on credit, ask yourself: "Can I wait and save for it?" 
         ],
       ],
     }),
+    passage({
+      id: "a2-money-renting-instead-of-buying",
+      title: ["Rent It or Buy It?", "租还是买？"],
+      body: `When you need something, you usually buy it. But sometimes it is better to rent it. When you rent something, you pay to use it for a short time, and then you give it back.
+
+Last winter, my family went skiing for the first time. We needed skis, boots, poles and helmets for four people. New ones would cost thousands of yuan. My dad said, "We don't know if we will like skiing. Let's rent them." At the ski center, we paid about one hundred yuan each for a day. We were happy with that choice, because my mom did not enjoy skiing at all!
+
+Renting is a good idea for things you only use a few times. People rent costumes for parties, tools for fixing the house and suits for weddings. Students sometimes rent books for a term. In many cities, people rent bikes for a short ride.
+
+But renting is not always cheaper. My cousin rented a guitar for a year. He paid sixty yuan every month, so he paid seven hundred and twenty yuan in all. A new guitar costs about six hundred yuan! "I should have bought one," he said.
+
+So before you decide, ask yourself two questions: How often will I use it? And how long will I need it?`,
+      glossed: [
+        "rent",
+        "rented",
+        "renting",
+        "skiing",
+        "skis",
+        "ski",
+        "boots",
+        "poles",
+        "helmets",
+        "yuan",
+        "costumes",
+        "suits",
+        "weddings",
+        "term",
+        "cousin",
+        "guitar",
+      ],
+      questions: [
+        [
+          ["What does it mean to rent something?", "租东西是什么意思？"],
+          ["Pay to use it for a short time, then give it back", "付钱用一段时间，然后归还"],
+          [
+            ["Get it for free", "免费得到"],
+            ["Buy it and sell it again", "买来再卖掉"],
+          ],
+          [
+            '"When you rent something, you pay to use it for a short time, and then you give it back."',
+            "租东西就是付钱用一段时间，然后归还。",
+          ],
+        ],
+        [
+          ["Why did the family rent ski things?", "这家人为什么租滑雪用具？"],
+          ["They did not know if they would like skiing", "他们不知道会不会喜欢滑雪"],
+          [
+            ["The shop had no skis to sell", "商店没有滑雪板卖"],
+            ["Their old skis were broken", "他们的旧滑雪板坏了"],
+          ],
+          ["\"We don't know if we will like skiing. Let's rent them.\"", "我们不知道会不会喜欢滑雪，还是租吧。"],
+        ],
+        [
+          ["Why was renting the guitar a bad idea?", "为什么租吉他不划算？"],
+          ["He paid more than the price of a new guitar", "他付的钱比新吉他还贵"],
+          [
+            ["The guitar was broken", "吉他坏了"],
+            ["He did not like music", "他不喜欢音乐"],
+          ],
+          [
+            '"He paid sixty yuan every month, so he paid seven hundred and twenty yuan in all. A new guitar costs about six hundred yuan!"',
+            "他每月付六十元，一共付了七百二十元，而一把新吉他才六百元左右！",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-the-shopping-list",
+      title: ["The Power of a Shopping List", "购物清单的力量"],
+      body: `Do you ever go to the supermarket for milk and come home with ten things? You are not alone. Supermarkets are designed to make us buy more.
+
+Think about where the milk and bread are. They are usually at the back of the shop. To get them, you must walk past many other things. Sweets and snacks are often near the checkout, where children wait with their parents. Expensive products are put at eye level, and cheaper ones are often on the bottom shelf. Even the music and the smell of fresh bread can make us buy more.
+
+The best way to fight back is simple: a shopping list.
+
+Before you go, check what you already have at home. Look in the fridge and the cupboards. Then write down what you really need. In the shop, buy only the things on your list.
+
+A few more tips can help. Do not go shopping when you are hungry. Hungry people buy more snacks. Look at the bottom shelf. Compare the prices of different brands. And if you can, leave the children at home!
+
+The Wang family tried this for one month. They wrote a list every week and did not buy anything else. At the end of the month, they had saved four hundred yuan.`,
+      names: ["Wang"],
+      glossed: [
+        "supermarket",
+        "designed",
+        "sweets",
+        "snacks",
+        "checkout",
+        "products",
+        "level",
+        "cheaper",
+        "shelf",
+        "smell",
+        "fridge",
+        "cupboards",
+        "tips",
+        "compare",
+        "brands",
+        "yuan",
+      ],
+      questions: [
+        [
+          ["Why are milk and bread at the back of the shop?", "牛奶和面包为什么放在商店后面？"],
+          ["So you walk past many other things", "让你经过很多其他东西"],
+          [
+            ["Because they are cold", "因为它们是冷的"],
+            ["Because they are cheap", "因为它们便宜"],
+          ],
+          ['"To get them, you must walk past many other things."', "为了拿到它们，你必须经过很多其他东西。"],
+        ],
+        [
+          ["Why should you not go shopping when you are hungry?", "为什么饿的时候不要去购物？"],
+          ["Hungry people buy more snacks", "饿的人会买更多零食"],
+          [
+            ["The shop is closed", "商店关门了"],
+            ["You walk slowly", "你走得慢"],
+          ],
+          ['"Hungry people buy more snacks."', "饿的人会买更多零食。"],
+        ],
+        [
+          ["How much did the Wang family save?", "王家省了多少钱？"],
+          ["Four hundred yuan", "四百元"],
+          [
+            ["Forty yuan", "四十元"],
+            ["Four thousand yuan", "四千元"],
+          ],
+          ['"At the end of the month, they had saved four hundred yuan."', "到月底，他们省了四百元。"],
+        ],
+      ],
+    }),
   ],
 };

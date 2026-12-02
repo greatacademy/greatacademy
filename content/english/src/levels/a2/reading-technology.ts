@@ -2909,5 +2909,138 @@ Many homes now have robot vacuum cleaners. They move around by themselves, and t
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-a-watch-keeps-time",
+      title: ["How a Watch Keeps Time", "手表怎样计时"],
+      body: `A watch is a small machine on your wrist. Every second, it must move forward by exactly one second. How does it do that?
+
+Old watches are mechanical. Inside, there is a spring that you wind up by turning a small knob. The spring slowly unwinds and gives power to the watch. But power is not enough. The watch also needs something that moves at a steady speed. In a mechanical watch, this is a tiny wheel that swings from side to side, usually several times every second. Each swing lets the gears move forward by a tiny step. A good mechanical watch has more than one hundred small parts, and many are made by hand.
+
+Most watches today are quartz watches. Quartz is a kind of crystal. When a battery sends electricity through a tiny piece of quartz, it shakes very fast, exactly 32,768 times every second. A small computer chip counts the shakes. When it reaches 32,768, it moves the watch forward by one second. Quartz watches are cheap and very correct, and a battery can last for years.
+
+Smart watches can do even more. They connect to the internet or to signals from space, and they check the correct time again and again. They can also count your steps and check your heart.`,
+      glossed: [
+        "wrist",
+        "exactly",
+        "mechanical",
+        "spring",
+        "wind",
+        "knob",
+        "unwinds",
+        "steady",
+        "tiny",
+        "swings",
+        "swing",
+        "gears",
+        "quartz",
+        "crystal",
+        "battery",
+        "electricity",
+        "shakes",
+        "chip",
+        "signals",
+      ],
+      questions: [
+        [
+          ["What gives power to a mechanical watch?", "什么为机械表提供动力？"],
+          ["A spring that slowly unwinds", "慢慢松开的发条"],
+          [
+            ["A battery", "电池"],
+            ["The sun", "太阳"],
+          ],
+          ['"The spring slowly unwinds and gives power to the watch."', "发条慢慢松开，为手表提供动力。"],
+        ],
+        [
+          ["How many times does the quartz shake every second?", "石英每秒振动多少次？"],
+          ["32,768 times", "32,768 次"],
+          [
+            ["One time", "一次"],
+            ["One hundred times", "一百次"],
+          ],
+          ['"It shakes very fast, exactly 32,768 times every second."', "它振动得非常快，每秒正好 32,768 次。"],
+        ],
+        [
+          ["How do smart watches check the correct time?", "智能手表怎样核对准确时间？"],
+          ["They connect to the internet or to signals from space", "连接互联网或来自太空的信号"],
+          [
+            ["They ask the person wearing them", "问佩戴的人"],
+            ["They look at the sun", "看太阳"],
+          ],
+          [
+            '"They connect to the internet or to signals from space, and they check the correct time again and again."',
+            "它们连接互联网或来自太空的信号，一次次地核对准确时间。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-journey-of-an-email",
+      title: ["The Journey of an Email", "一封电子邮件的旅程"],
+      body: `You write a message to your cousin in Canada and click "Send". One second later, it is in her inbox, more than ten thousand kilometers away. How does it get there so fast?
+
+First, your email goes to a mail server. A server is a big computer that is always on. Your email company has many of them. The server reads the address. The part after the @ sign tells it which company your cousin uses.
+
+Then your server sends the email to the server of that company. On the way, the email does not travel in one piece. It is broken into many small packets. The packets travel through the internet along different paths. They go through cables under the ground and under the sea. At the end, the packets are put together again in the right order.
+
+The server of your cousin keeps the email until she opens her app. Then her phone or computer downloads it.
+
+The first email was sent in 1971 by an American engineer, Ray Tomlinson. He chose the @ sign for addresses.
+
+Today, people send more than three hundred billion emails every day. But be careful. Emails are not always private. And once you send a message, you cannot get it back.`,
+      names: ["Canada", "American", "Ray", "Tomlinson"],
+      glossed: [
+        "email",
+        "emails",
+        "cousin",
+        "click",
+        "inbox",
+        "kilometers",
+        "server",
+        "address",
+        "addresses",
+        "sign",
+        "packets",
+        "internet",
+        "cables",
+        "order",
+        "app",
+        "downloads",
+        "engineer",
+        "billion",
+        "private",
+      ],
+      questions: [
+        [
+          ["What does the part after the @ sign tell the server?", "@后面的部分告诉服务器什么？"],
+          ["Which company your cousin uses", "你表姐用哪家公司"],
+          [
+            ["Her age", "她的年龄"],
+            ["Her phone number", "她的电话号码"],
+          ],
+          ['"The part after the @ sign tells it which company your cousin uses."', "@后面的部分告诉它你表姐用的是哪家公司。"],
+        ],
+        [
+          ["How does an email travel?", "电子邮件是怎样传送的？"],
+          ["In many small packets", "分成很多小包"],
+          [
+            ["In one big piece", "整个一大块"],
+            ["By plane", "坐飞机"],
+          ],
+          ['"It is broken into many small packets."', "它被分成很多小包。"],
+        ],
+        [
+          ["Who sent the first email?", "谁发出了第一封电子邮件？"],
+          ["Ray Tomlinson", "雷·汤姆林森"],
+          [
+            ["A student in Canada", "加拿大的一个学生"],
+            ["A teacher in China", "中国的一位老师"],
+          ],
+          [
+            '"The first email was sent in 1971 by an American engineer, Ray Tomlinson."',
+            "第一封电子邮件是1971年由美国工程师雷·汤姆林森发出的。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

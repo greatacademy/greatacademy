@@ -2755,5 +2755,130 @@ Today, millions of tourists visit it every year. It is one of the most famous sy
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-city-in-the-desert",
+      title: ["A City in the Desert", "沙漠中的城市"],
+      body: `Dunhuang is a small city in Gansu, in the northwest of China. All around it, there is desert. But for more than a thousand years, it was one of the most important places on the Silk Road. Traders with camels stopped there to rest, buy water and food, and sell their goods.
+
+Last October, I visited Dunhuang with my parents. The most famous place is the Mogao Caves. Long ago, people cut hundreds of caves into the side of a cliff. Inside, they painted the walls with beautiful pictures and made statues. Some of the paintings are more than one thousand five hundred years old. You cannot take photos inside, and only a few caves are open each day, to protect the paintings.
+
+The next day, we went to the sand mountains just outside the city. They are huge, and when the wind blows, the sand makes a low sound, like singing. We rode camels across the sand. My camel was slow and a little grumpy!
+
+Between the sand mountains, there is a small lake in the shape of the new moon. It has been there for thousands of years, and it never fills with sand. In the evening, we climbed a sand mountain and watched the sun go down over the desert. It was magical.`,
+      names: ["Dunhuang", "Gansu", "China", "Silk", "Road", "October", "Mogao", "Caves"],
+      glossed: [
+        "northwest",
+        "traders",
+        "camels",
+        "camel",
+        "goods",
+        "caves",
+        "cliff",
+        "statues",
+        "paintings",
+        "protect",
+        "grumpy",
+        "magical",
+      ],
+      questions: [
+        [
+          ["Why was Dunhuang important in the past?", "敦煌过去为什么重要？"],
+          ["It was an important place on the Silk Road", "它是丝绸之路上的重要地方"],
+          [
+            ["It had the biggest port", "它有最大的港口"],
+            ["It was the capital of China", "它是中国的首都"],
+          ],
+          [
+            '"For more than a thousand years, it was one of the most important places on the Silk Road."',
+            "一千多年来，它是丝绸之路上最重要的地方之一。",
+          ],
+        ],
+        [
+          ["Why are only a few caves open each day?", "为什么每天只开放少数几个洞窟？"],
+          ["To protect the paintings", "为了保护壁画"],
+          [
+            ["Because they are too dark", "因为太暗"],
+            ["Because there are no visitors", "因为没有游客"],
+          ],
+          ['"Only a few caves are open each day, to protect the paintings."', "每天只开放少数几个洞窟，以保护壁画。"],
+        ],
+        [
+          ["What sound does the sand make when the wind blows?", "风吹时沙子发出什么声音？"],
+          ["A low sound, like singing", "低低的声音，像唱歌"],
+          [
+            ["A loud bang", "很响的砰声"],
+            ["No sound at all", "一点声音也没有"],
+          ],
+          ['"When the wind blows, the sand makes a low sound, like singing."', "风吹时，沙子发出低低的声音，像在唱歌。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-city-on-two-continents",
+      title: ["A City on Two Continents", "横跨两大洲的城市"],
+      body: `Istanbul is the biggest city in Turkey, with about sixteen million people. It is also very unusual: it is in two continents. A narrow strip of sea called the Bosphorus runs through the middle of the city. On one side is Europe. On the other side is Asia.
+
+Every day, many people live on one side and work on the other. They cross the water on bridges, in tunnels under the sea and on ferries. The ferry is the best way for visitors. For a few coins, you can sit on the deck, drink tea and watch the city go by.
+
+Istanbul has a very long history. For more than fifteen hundred years, it was the capital of two great empires. It had different names. Two thousand years ago it was called Byzantium. Later it was Constantinople.
+
+The most famous building is the Hagia Sophia. It was built almost fifteen hundred years ago, and its huge dome is still standing.
+
+Don't miss the Grand Bazaar. It is one of the oldest and largest covered markets in the world, with about four thousand shops. You can buy carpets, lamps, spices and sweets. Shopkeepers will offer you tea. It is easy to get lost, but that is part of the fun.`,
+      names: ["Istanbul", "Turkey", "Bosphorus", "Europe", "Asia", "Byzantium", "Constantinople", "Hagia", "Sophia", "Grand", "Bazaar"],
+      glossed: [
+        "continents",
+        "unusual",
+        "narrow",
+        "strip",
+        "tunnels",
+        "ferries",
+        "ferry",
+        "visitors",
+        "deck",
+        "capital",
+        "empires",
+        "dome",
+        "largest",
+        "carpets",
+        "lamps",
+        "spices",
+        "sweets",
+        "shopkeepers",
+        "offer",
+      ],
+      questions: [
+        [
+          ["Why is Istanbul unusual?", "伊斯坦布尔为什么与众不同？"],
+          ["It is in two continents", "它横跨两个大洲"],
+          [
+            ["It has no sea", "它没有海"],
+            ["It is very new", "它很新"],
+          ],
+          ['"It is also very unusual: it is in two continents."', "它也很与众不同：它横跨两个大洲。"],
+        ],
+        [
+          ["What is the best way for visitors to cross the water?", "游客过海的最佳方式是什么？"],
+          ["The ferry", "坐渡轮"],
+          [
+            ["Swimming", "游泳"],
+            ["A plane", "坐飞机"],
+          ],
+          ['"The ferry is the best way for visitors."', "对游客来说，渡轮是最好的方式。"],
+        ],
+        [
+          ["How many shops does the Grand Bazaar have?", "大巴扎有多少家店？"],
+          ["About four thousand", "大约四千家"],
+          [
+            ["About forty", "大约四十家"],
+            ["About four hundred", "大约四百家"],
+          ],
+          [
+            '"It is one of the oldest and largest covered markets in the world, with about four thousand shops."',
+            "它是世界上最古老、最大的室内市场之一，大约有四千家店。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -2671,5 +2671,120 @@ They kept their promise. When the work was finished, they invited everyone to se
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-shared-bookshelf",
+      title: ["The Shared Bookshelf", "共享书架"],
+      body: `In the hall on the ground floor of our building, there is a bookshelf. It is not very big, but it is one of my favorite places. It is a shared bookshelf, and anyone in the building can use it.
+
+The idea came from an old man on the sixth floor, Mr Tan. He was a teacher before he retired. When he moved to a smaller flat, he had too many books. He did not want to throw them away. So he asked the building manager if he could put a bookshelf in the hall.
+
+The rules are simple. You can take any book you like. You can keep it, or bring it back when you finish. And if you have books you do not need, you can put them on the shelf for others.
+
+At first, all the books on it came from Mr Tan. But soon, other neighbors started to add books. Now there are picture books for little children, cookbooks, novels, comics and even some English books.
+
+People also leave small notes inside the books, like "This story made me cry!" or "Great book for long train rides." Sometimes I find a note and wonder who wrote it.
+
+Mr Tan sits in the hall every afternoon and talks with anyone who stops at the shelf.`,
+      names: ["Mr", "Tan", "English"],
+      glossed: ["bookshelf", "shelf", "retired", "flat", "manager", "cookbooks", "novels", "comics", "wonder"],
+      questions: [
+        [
+          ["Who started the shared bookshelf?", "谁发起了共享书架？"],
+          ["Mr Tan, a retired teacher", "谭先生，一位退休教师"],
+          [
+            ["The building manager", "大楼管理员"],
+            ["A library", "一家图书馆"],
+          ],
+          [
+            '"The idea came from an old man on the sixth floor, Mr Tan. He was a teacher before he retired."',
+            "这个主意来自六楼的一位老人谭先生，他退休前是老师。",
+          ],
+        ],
+        [
+          ["What can you do with a book you take?", "拿走的书可以怎样处理？"],
+          ["Keep it or bring it back when you finish", "留着，或者看完还回来"],
+          [
+            ["You must pay for it", "必须付钱"],
+            ["You must bring it back the next day", "必须第二天还回来"],
+          ],
+          ['"You can keep it, or bring it back when you finish."', "你可以留着，也可以看完还回来。"],
+        ],
+        [
+          ["What do people leave inside the books?", "人们在书里留下什么？"],
+          ["Small notes", "小纸条"],
+          [
+            ["Money", "钱"],
+            ["Photos of their families", "全家福"],
+          ],
+          ['"People also leave small notes inside the books."', "人们还在书里留下小纸条。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-flower-box-contest",
+      title: ["The Flower Box Contest", "花箱比赛"],
+      body: `Our street used to look gray and tired. The houses were old, and there were no trees. Then, last spring, Mrs. Romano had an idea. "Let us have a flower box contest," she said.
+
+The rules were simple. Every home could put flowers on its balcony or by its door. In August, three judges would walk down the street and choose the best one. The prize was a small cup and a dinner at the pizza place on the corner.
+
+At first, only a few families joined. But when people saw the first flowers, more and more families wanted to take part. Neighbors who had never spoken started to talk about seeds and soil. Old Mr. Kowalski, who knows everything about plants, gave advice to everyone. Children helped with the watering.
+
+By July, the street was full of color: red geraniums, purple petunias, yellow sunflowers and green herbs. People from other streets came to walk down ours and take photos.
+
+In August, the judges chose the balcony of the Lee family. It was covered in white and blue flowers that hung down like a waterfall.
+
+But everyone felt like a winner. Our street is not gray anymore. And this year, even more families want to join.`,
+      names: ["Mrs", "Romano", "Mr", "Kowalski", "Lee"],
+      glossed: [
+        "contest",
+        "rules",
+        "balcony",
+        "judges",
+        "prize",
+        "seeds",
+        "soil",
+        "advice",
+        "watering",
+        "geraniums",
+        "purple",
+        "petunias",
+        "sunflowers",
+        "herbs",
+        "waterfall",
+        "anymore",
+      ],
+      questions: [
+        [
+          ["What was the prize?", "奖品是什么？"],
+          ["A small cup and a dinner", "一个小奖杯和一顿晚餐"],
+          [
+            ["A big TV", "一台大电视"],
+            ["A box of flowers", "一箱花"],
+          ],
+          ['"The prize was a small cup and a dinner at the pizza place on the corner."', "奖品是一个小奖杯和街角比萨店的一顿晚餐。"],
+        ],
+        [
+          ["Who gave advice about plants?", "谁给大家提供种植建议？"],
+          ["Mr. Kowalski", "科瓦尔斯基先生"],
+          [
+            ["Mrs. Romano", "罗马诺太太"],
+            ["The judges", "评委"],
+          ],
+          [
+            '"Old Mr. Kowalski, who knows everything about plants, gave advice to everyone."',
+            "对植物无所不知的老科瓦尔斯基先生给每个人提建议。",
+          ],
+        ],
+        [
+          ["Whose balcony won?", "谁家的阳台赢了？"],
+          ["The balcony of the Lee family", "李家的阳台"],
+          [
+            ["The balcony of Mrs. Romano", "罗马诺太太家的阳台"],
+            ["Nobody won", "没人赢"],
+          ],
+          ['"In August, the judges chose the balcony of the Lee family."', "八月，评委选了李家的阳台。"],
+        ],
+      ],
+    }),
   ],
 };

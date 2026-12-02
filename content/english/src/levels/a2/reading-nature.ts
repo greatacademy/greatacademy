@@ -2651,5 +2651,143 @@ When a wave comes near the beach, the water gets shallow. The bottom of the wave
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-oldest-trees-in-the-world",
+      title: ["The Oldest Trees in the World", "世界上最古老的树"],
+      body: `Some trees live much longer than people.
+
+High in the White Mountains of California, in the United States, there is a group of very old pine trees. They grow in a cold, dry and windy place, where few other plants can live. Their trunks are twisted, and many of their branches are dead. But they are still alive. One of these trees is more than four thousand eight hundred years old! Scientists do not tell people exactly where it is, to keep it safe.
+
+How do scientists know the age of a tree? Every year, a tree grows a new ring of wood under its bark. If you cut a tree, you can count the rings. But scientists do not want to hurt old trees. So they use a thin tool to take out a long, thin piece of wood, as narrow as a pencil. Then they count the rings in it.
+
+In China, there are also very old trees. Some ginkgo trees and cypress trees near old temples are more than two thousand years old. In some villages, people care for an old tree as if it were a member of the family.
+
+Old trees tell us about the past. Their rings show which years were wet and which were dry.`,
+      names: ["White", "Mountains", "California", "United", "States", "China"],
+      glossed: [
+        "pine",
+        "windy",
+        "trunks",
+        "twisted",
+        "branches",
+        "exactly",
+        "ring",
+        "bark",
+        "rings",
+        "narrow",
+        "ginkgo",
+        "cypress",
+        "temples",
+        "member",
+      ],
+      questions: [
+        [
+          ["Where do the very old pine trees grow?", "那些很老的松树长在哪里？"],
+          ["In a cold, dry and windy place in California", "在加州一个寒冷、干燥、多风的地方"],
+          [
+            ["In a warm rainforest", "在温暖的雨林里"],
+            ["Next to the sea", "在海边"],
+          ],
+          [
+            '"They grow in a cold, dry and windy place, where few other plants can live."',
+            "它们长在一个寒冷、干燥、多风的地方，那里很少有别的植物能生存。",
+          ],
+        ],
+        [
+          ["Why don't scientists tell people where the oldest tree is?", "科学家为什么不公开最老那棵树的位置？"],
+          ["To keep it safe", "为了保护它"],
+          [
+            ["They forgot", "他们忘了"],
+            ["It moves every year", "它每年都会移动"],
+          ],
+          ['"Scientists do not tell people exactly where it is, to keep it safe."', "科学家不告诉人们它的确切位置，以保护它。"],
+        ],
+        [
+          ["How do scientists count the rings without hurting the tree?", "科学家怎样不伤害树就数出年轮？"],
+          ["They take out a thin piece of wood with a tool", "用工具取出一根细细的木芯"],
+          [
+            ["They cut the tree down", "把树砍倒"],
+            ["They ask the villagers", "问村民"],
+          ],
+          [
+            '"They use a thin tool to take out a long, thin piece of wood, as narrow as a pencil."',
+            "他们用一种细工具取出一根又长又细、像铅笔那么窄的木芯。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-ice-that-hides",
+      title: ["The Ice That Hides", "藏在水下的冰"],
+      body: `An iceberg is a huge piece of ice floating in the sea. It is not frozen sea water. It is made of fresh water from snow that fell on land thousands of years ago.
+
+Icebergs come from glaciers, which are rivers of ice. Glaciers move very slowly toward the sea. At the edge, big pieces break off and fall into the water with a loud crash. This is called calving, like a cow giving birth to a calf.
+
+The surprising thing about icebergs is how much you cannot see. Ice weighs a little less than water, so it floats. But only about one tenth of an iceberg is above the water. The other nine tenths are hidden below. That is why people say "the tip of the iceberg" when they mean that a problem is much bigger than it looks.
+
+Icebergs can be very big. Some are as large as a small country.
+
+Icebergs are dangerous for ships. In 1912, the famous ship Titanic hit an iceberg in the North Atlantic. It went down, and more than one thousand five hundred people died. After that, countries started an ice patrol to watch for icebergs and warn ships.
+
+An iceberg can float for years. Slowly, the warmer water melts it.`,
+      names: ["Titanic", "North", "Atlantic"],
+      glossed: [
+        "iceberg",
+        "floating",
+        "frozen",
+        "icebergs",
+        "glaciers",
+        "toward",
+        "edge",
+        "crash",
+        "calving",
+        "birth",
+        "calf",
+        "surprising",
+        "floats",
+        "tenth",
+        "tenths",
+        "tip",
+        "patrol",
+        "warmer",
+        "melts",
+        "float",
+      ],
+      questions: [
+        [
+          ["What is an iceberg made of?", "冰山是由什么构成的？"],
+          ["Fresh water from snow", "雪形成的淡水"],
+          [
+            ["Frozen sea water", "冻结的海水"],
+            ["White rock", "白色的岩石"],
+          ],
+          [
+            '"It is made of fresh water from snow that fell on land thousands of years ago."',
+            "它是由几千年前落在陆地上的雪形成的淡水构成的。",
+          ],
+        ],
+        [
+          ["How much of an iceberg is above the water?", "冰山有多少露出水面？"],
+          ["About one tenth", "大约十分之一"],
+          [
+            ["About half", "大约一半"],
+            ["All of it", "全部"],
+          ],
+          ['"But only about one tenth of an iceberg is above the water."', "但冰山只有大约十分之一在水面以上。"],
+        ],
+        [
+          ["What happened after the Titanic went down?", "泰坦尼克号沉没后发生了什么？"],
+          ["Countries started an ice patrol", "各国开始了冰情巡逻"],
+          [
+            ["Ships stopped sailing", "船停止航行"],
+            ["People broke the icebergs", "人们打碎了冰山"],
+          ],
+          [
+            '"After that, countries started an ice patrol to watch for icebergs and warn ships."',
+            "之后，各国开始冰情巡逻，监视冰山，提醒船只。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

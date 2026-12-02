@@ -2746,5 +2746,117 @@ Why does she do it? "I love football," she says. "And without a referee, there i
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-optician",
+      title: ["The Optician", "验光师"],
+      body: `When you cannot see the board at school clearly, you may need to visit an optician. An optician tests your eyes and helps you get the right glasses.
+
+"Many children come to me now," says Ms Li, an optician. "They spend a lot of time looking at books and screens, and their eyes find it hard to see things far away."
+
+First, she asks some questions. "Is it hard to see the board?" Then she does some tests. In one test, you look at a chart on the wall. It has big letters at the top and smaller letters at the bottom. You read the letters until they are too small to see. In another test, you look through a big machine, and Ms Li changes the lenses one by one. She asks, "Is this one better, or this one?"
+
+After the tests, she knows what kind of lenses you need. Then you choose your frames.
+
+Ms Li also gives advice to protect your eyes. "Spend time outside every day. Daylight is good for your eyes. When you read or use a screen, look at something far away every twenty minutes."
+
+"The best part of my job," she says, "is when a child puts on new glasses and says, 'Wow, I can see the leaves on the trees!'"`,
+      names: ["Ms", "Li"],
+      glossed: ["optician", "clearly", "glasses", "chart", "lenses", "frames", "advice", "protect", "daylight"],
+      questions: [
+        [
+          ["Why do many children need glasses now, according to Ms Li?", "李女士认为为什么现在很多孩子需要眼镜？"],
+          ["They spend a lot of time looking at books and screens", "他们花很多时间看书和屏幕"],
+          [
+            ["They eat too much sugar", "他们吃太多糖"],
+            ["They sleep too much", "他们睡得太多"],
+          ],
+          [
+            '"They spend a lot of time looking at books and screens, and their eyes find it hard to see things far away."',
+            "他们花很多时间看书和屏幕，眼睛很难看清远处的东西。",
+          ],
+        ],
+        [
+          ["What is on the chart on the wall?", "墙上的视力表上有什么？"],
+          ["Big letters at the top and smaller letters at the bottom", "上面是大字母，下面是小字母"],
+          [
+            ["Pictures of animals", "动物图片"],
+            ["Numbers only", "只有数字"],
+          ],
+          ['"It has big letters at the top and smaller letters at the bottom."', "它上面是大字母，下面是小字母。"],
+        ],
+        [
+          ["What advice does Ms Li give?", "李女士给了什么建议？"],
+          ["Spend time outside every day", "每天到户外活动"],
+          [
+            ["Never read books", "永远不要看书"],
+            ["Wear sunglasses at night", "晚上戴墨镜"],
+          ],
+          ['"Spend time outside every day. Daylight is good for your eyes."', "每天到户外活动，日光对眼睛有好处。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-before-the-city-wakes-up",
+      title: ["Before the City Wakes Up", "城市醒来之前"],
+      body: `At four o'clock in the morning, most people are asleep. But Mr. Zhao is already at work. He is a street cleaner. When the city wakes up, the streets look clean, and most people never think about why.
+
+Mr. Zhao is responsible for two long streets near the center of the city. He starts with the pavements. He sweeps up leaves, paper, plastic bottles and cigarette ends. He empties the bins and changes the bags. On some days, a small cleaning truck sprays water on the road.
+
+The job changes with the seasons. In autumn, there are mountains of leaves. In winter, he clears snow and puts salt on the ice so people do not fall. In summer, the heat is hard, so he drinks lots of water and rests in the shade.
+
+The hardest part, he says, is the rubbish that people drop. "A bin is never more than fifty meters away," he says. "But some people still throw things on the ground."
+
+Mr. Zhao has done this job for eighteen years. He is proud of it. "A clean street makes people happy, even when they do not notice it," he says.
+
+When you see a street cleaner, say good morning. It means a lot to them.`,
+      names: ["Mr", "Zhao"],
+      glossed: [
+        "responsible",
+        "pavements",
+        "sweeps",
+        "plastic",
+        "cigarette",
+        "empties",
+        "bins",
+        "truck",
+        "sprays",
+        "seasons",
+        "clears",
+        "shade",
+        "rubbish",
+        "meters",
+        "proud",
+        "notice",
+      ],
+      questions: [
+        [
+          ["When does Mr. Zhao start work?", "赵先生几点开始工作？"],
+          ["At four in the morning", "凌晨四点"],
+          [
+            ["At nine in the morning", "早上九点"],
+            ["At noon", "中午"],
+          ],
+          ['"At four o\'clock in the morning, most people are asleep."', "凌晨四点，大多数人还在睡觉。"],
+        ],
+        [
+          ["What does he do in winter?", "他冬天做什么？"],
+          ["He clears snow and puts salt on the ice", "扫雪，在冰上撒盐"],
+          [
+            ["He sweeps leaves", "扫树叶"],
+            ["He takes a long holiday", "休长假"],
+          ],
+          ['"In winter, he clears snow and puts salt on the ice so people do not fall."', "冬天，他扫雪，在冰上撒盐，这样人们就不会摔倒。"],
+        ],
+        [
+          ["What is the hardest part of the job?", "这份工作最难的是什么？"],
+          ["Rubbish that people drop", "人们乱扔的垃圾"],
+          [
+            ["The early mornings", "早起"],
+            ["The cleaning truck", "清洁车"],
+          ],
+          ['"The hardest part, he says, is the rubbish that people drop."', "他说，最难的是人们乱扔的垃圾。"],
+        ],
+      ],
+    }),
   ],
 };

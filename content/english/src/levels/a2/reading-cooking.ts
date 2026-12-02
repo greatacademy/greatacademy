@@ -2787,5 +2787,162 @@ The lime juice is important. Without it, the guacamole turns brown quickly. Eat 
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-pickles-in-a-jar",
+      title: ["Pickles in a Jar", "罐子里的泡菜"],
+      body: `Before there were fridges, people had a problem. In summer and autumn, there were lots of vegetables. But in winter, there were very few. How could they keep vegetables for months? One answer was pickling.
+
+To pickle vegetables, you put them in salty water, or in vinegar, inside a jar. Salt and vinegar stop most bad bacteria from growing. In salty water, some good bacteria grow and slowly change the taste of the vegetables. They become sour and crunchy, and they can stay good for a long time.
+
+Almost every country has its own pickles. In Sichuan, many families make paocai in big clay jars. They use cabbage, radish, chili and ginger. In Korea, people make kimchi with cabbage, garlic and red pepper. In Germany, there is sauerkraut, and in America, people love pickled cucumbers.
+
+My grandma makes pickles every autumn. Last year, I helped her. First, we washed the radishes and cut them into pieces. We let them dry in the sun for a day. Then we put them in a jar with salty water, chili and a few slices of ginger. Grandma closed the jar and put it in a cool place.
+
+After one week, we opened it. The radish was sour, a little spicy and very crunchy. Delicious with rice porridge!`,
+      names: ["Sichuan", "Korea", "Germany", "America"],
+      glossed: [
+        "pickles",
+        "pickle",
+        "pickling",
+        "pickled",
+        "jar",
+        "jars",
+        "fridges",
+        "autumn",
+        "salty",
+        "vinegar",
+        "bacteria",
+        "sour",
+        "crunchy",
+        "paocai",
+        "clay",
+        "cabbage",
+        "radish",
+        "radishes",
+        "chili",
+        "ginger",
+        "kimchi",
+        "garlic",
+        "pepper",
+        "sauerkraut",
+        "cucumbers",
+        "slices",
+        "spicy",
+        "delicious",
+        "porridge",
+      ],
+      questions: [
+        [
+          ["Why did people pickle vegetables in the past?", "过去人们为什么腌制蔬菜？"],
+          ["To keep them for months, for the winter", "为了保存好几个月，留到冬天"],
+          [
+            ["Because they did not like fresh vegetables", "因为他们不喜欢新鲜蔬菜"],
+            ["To sell them to other countries", "为了卖到别的国家"],
+          ],
+          [
+            '"But in winter, there were very few. How could they keep vegetables for months? One answer was pickling."',
+            "但冬天蔬菜很少，怎样把蔬菜保存好几个月？办法之一是腌制。",
+          ],
+        ],
+        [
+          ["What do salt and vinegar do?", "盐和醋有什么作用？"],
+          ["They stop most bad bacteria from growing", "阻止大多数坏细菌生长"],
+          [
+            ["They make the vegetables sweet", "让蔬菜变甜"],
+            ["They make the jar warm", "让罐子变暖"],
+          ],
+          ['"Salt and vinegar stop most bad bacteria from growing."', "盐和醋能阻止大多数坏细菌生长。"],
+        ],
+        [
+          ["What did they do with the radishes before putting them in the jar?", "放进罐子之前他们怎样处理萝卜？"],
+          ["Washed them, cut them and dried them in the sun", "洗净、切块、在太阳下晒干"],
+          [
+            ["Cooked them in oil", "用油炒"],
+            ["Put them in the fridge", "放进冰箱"],
+          ],
+          [
+            '"First, we washed the radishes and cut them into pieces. We let them dry in the sun for a day."',
+            "首先我们把萝卜洗净切块，在太阳下晒了一天。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-soft-steamed-buns",
+      title: ["Soft Steamed Buns", "松软的包子"],
+      body: `In many parts of China, breakfast means a hot steamed bun. There are two main types. Mantou are plain white buns with nothing inside. Baozi have a filling, like pork, vegetables or sweet red bean paste. They are soft, warm and very filling.
+
+Steamed buns are made from wheat flour, water and yeast. Yeast is a tiny living thing. When it is warm, it eats sugar in the dough and makes gas. The gas makes the dough bigger and soft inside.
+
+To make baozi, mix the flour, warm water, yeast and a little sugar. Knead the dough for about ten minutes until it is smooth. Cover it and leave it in a warm place for about an hour, until it is twice as big.
+
+While you wait, make the filling. Mix the meat with chopped vegetables, soy sauce and a little ginger.
+
+Next, divide the dough into small balls and roll each one into a flat circle. Put a spoon of filling in the middle. Then fold the edges up and pinch them together at the top. Good cooks make about eighteen small folds.
+
+Leave the buns for fifteen minutes. Then steam them for about fifteen minutes. Do not open the lid at once, or they may fall.`,
+      names: ["China"],
+      glossed: [
+        "steamed",
+        "bun",
+        "buns",
+        "mantou",
+        "plain",
+        "baozi",
+        "filling",
+        "pork",
+        "bean",
+        "paste",
+        "wheat",
+        "flour",
+        "yeast",
+        "dough",
+        "gas",
+        "knead",
+        "smooth",
+        "chopped",
+        "soy",
+        "sauce",
+        "ginger",
+        "divide",
+        "roll",
+        "circle",
+        "fold",
+        "edges",
+        "pinch",
+        "folds",
+        "steam",
+        "lid",
+      ],
+      questions: [
+        [
+          ["What is the difference between mantou and baozi?", "馒头和包子有什么区别？"],
+          ["Baozi have a filling and mantou do not", "包子有馅，馒头没有"],
+          [
+            ["Mantou are sweet", "馒头是甜的"],
+            ["Baozi are fried", "包子是炸的"],
+          ],
+          ['"Mantou are plain white buns with nothing inside."', "馒头是里面什么都没有的白面团。"],
+        ],
+        [
+          ["What does yeast do?", "酵母有什么作用？"],
+          ["It makes gas that makes the dough bigger", "产生气体让面团变大"],
+          [
+            ["It makes the buns sweet", "让包子变甜"],
+            ["It keeps the buns cold", "让包子保持冷"],
+          ],
+          ['"The gas makes the dough bigger and soft inside."', "气体让面团变大，里面变软。"],
+        ],
+        [
+          ["Why should you not open the lid at once?", "为什么不要马上打开锅盖？"],
+          ["The buns may fall", "包子可能会塌"],
+          [
+            ["The buns may burn", "包子会烧焦"],
+            ["The water will be cold", "水会变凉"],
+          ],
+          ['"Do not open the lid at once, or they may fall."', "不要马上打开锅盖，不然包子可能会塌。"],
+        ],
+      ],
+    }),
   ],
 };

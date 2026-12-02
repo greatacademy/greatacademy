@@ -2612,5 +2612,115 @@ That night, the rain stopped. We went out on the balcony and found the Big Dippe
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-night-market",
+      title: ["The Night Market", "夜市"],
+      body: `On Saturday evening, my friend Hao and his parents took me to the night market in the old town. It opens at six o'clock and closes after midnight.
+
+When we arrived, the street was full of light, noise and wonderful smells. There were hundreds of small stalls on both sides. People were selling food, clothes, toys, phone cases and many other things. Music was playing, and sellers were calling, "Come and try! Very fresh!"
+
+We started with food, of course. I had a stick of grilled squid, and Hao had stinky tofu. It smelled terrible, but he said it tasted great. I tried a small piece. He was right! Then we shared a big bowl of cold noodles and a cup of fresh mango juice.
+
+After eating, we played some games. At one stall, you could throw rings at bottles. If your ring went over a bottle, you won a prize. Hao won a small toy panda after ten tries. I won nothing, but it was fun.
+
+At about nine o'clock, a man started to make sugar pictures. He used hot, melted sugar to draw a dragon on a stone. In one minute, it was finished. He put a stick on it and gave it to a little girl.
+
+We went home late, with full stomachs and tired feet.`,
+      names: ["Hao"],
+      glossed: [
+        "midnight",
+        "stalls",
+        "stall",
+        "cases",
+        "sellers",
+        "grilled",
+        "squid",
+        "stinky",
+        "tofu",
+        "noodles",
+        "mango",
+        "prize",
+        "panda",
+        "melted",
+        "dragon",
+        "stomachs",
+      ],
+      questions: [
+        [
+          ["When does the night market close?", "夜市什么时候关门？"],
+          ["After midnight", "午夜以后"],
+          [
+            ["At six o'clock", "六点"],
+            ["At nine o'clock", "九点"],
+          ],
+          ['"It opens at six o\'clock and closes after midnight."', "它六点开门，午夜以后关门。"],
+        ],
+        [
+          ["What did the writer think of the stinky tofu?", "作者觉得臭豆腐怎么样？"],
+          ["It smelled terrible but tasted good", "闻着很臭，吃着很香"],
+          [
+            ["It was too hot to eat", "太烫没法吃"],
+            ["It was too expensive", "太贵了"],
+          ],
+          [
+            '"It smelled terrible, but he said it tasted great. I tried a small piece. He was right!"',
+            "它闻起来很臭，但他说很好吃。我尝了一小块，他说得对！",
+          ],
+        ],
+        [
+          ["What did the man draw with melted sugar?", "那个人用糖稀画了什么？"],
+          ["A dragon", "一条龙"],
+          [
+            ["A panda", "一只熊猫"],
+            ["A flower", "一朵花"],
+          ],
+          ['"He used hot, melted sugar to draw a dragon on a stone."', "他用热的糖稀在石板上画了一条龙。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-songs-for-the-old-people",
+      title: ["Songs for the Old People", "为老人唱歌"],
+      body: `Last Sunday, our school choir visited a home for old people. About thirty people live there. Most of them are more than eighty years old, and some of them use wheelchairs.
+
+I was nervous on the bus. I did not know what to say to them. Our teacher said, "Just be yourself. Smile and listen."
+
+When we arrived, the old people were waiting for us in a big, sunny room. We sang six songs. Some were new, but some were very old songs that our teacher had taught us. When we started an old song about a river, something wonderful happened. Many of the old people began to sing with us. One woman, who had not spoken all morning, knew every word. A nurse told us later that she rarely talks at all.
+
+After the songs, we sat with them and had tea. I sat next to an old man called Mr. Xu. He was a train driver for forty years. He told me about the steam trains of his youth, black and loud and full of smoke. He showed me his old photos. He laughed a lot.
+
+When we left, Mr. Xu held my hand and said, "Come back soon." I want to. Next month, I will bring my violin.`,
+      names: ["Mr", "Xu"],
+      glossed: ["choir", "wheelchairs", "nervous", "rarely", "steam", "youth", "smoke", "violin"],
+      questions: [
+        [
+          ["What did the teacher tell the writer to do?", "老师让作者怎么做？"],
+          ["Be himself, smile and listen", "做自己，微笑和倾听"],
+          [
+            ["Talk all the time", "一直说话"],
+            ["Sing very loudly", "大声唱歌"],
+          ],
+          ['"Just be yourself. Smile and listen."', "做你自己就好。微笑，倾听。"],
+        ],
+        [
+          ["What happened when they sang an old song?", "唱一首老歌时发生了什么？"],
+          ["Many old people sang with them", "很多老人跟着一起唱"],
+          [
+            ["The old people left the room", "老人们离开了房间"],
+            ["The nurse stopped them", "护士让他们停下"],
+          ],
+          ['"Many of the old people began to sing with us."', "很多老人开始跟我们一起唱。"],
+        ],
+        [
+          ["What was the job of Mr. Xu?", "徐先生以前是做什么的？"],
+          ["A train driver", "火车司机"],
+          [
+            ["A nurse", "护士"],
+            ["A music teacher", "音乐老师"],
+          ],
+          ['"He was a train driver for forty years."', "他当了四十年火车司机。"],
+        ],
+      ],
+    }),
   ],
 };

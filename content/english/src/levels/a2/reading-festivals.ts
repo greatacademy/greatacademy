@@ -2731,5 +2731,117 @@ Many thousands of people come to watch, from Peru and from all over the world. F
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-seollal-in-korea",
+      title: ["Seollal in Korea", "韩国的春节"],
+      body: `In Korea, the New Year by the moon calendar is called Seollal. It is on the same day as the Spring Festival in China. It is one of the biggest holidays of the year, and most people have three days off.
+
+Before Seollal, many people travel back to their home towns. The roads and trains are very busy. Families get together, and many people wear hanbok, the traditional Korean clothes, with bright colors and long skirts or loose trousers.
+
+On the morning of Seollal, children do a deep bow to their grandparents and parents. They kneel on the floor and touch their hands to the floor. Then they say, "Have a lot of luck in the new year!" The older people give them good wishes, and often some money in a small bag.
+
+The most important food is rice cake soup. The rice cakes are white and cut into thin round pieces, like coins. The white color means a clean, fresh start. People say that after you eat this soup, you are one year older!
+
+After the meal, families play a traditional game with four sticks. You throw the sticks into the air, and the way they land tells you how far you can move your pieces on the board. It is noisy and fun, and grandparents often win!`,
+      names: ["Korea", "Korean", "Seollal", "Spring", "Festival", "China"],
+      glossed: ["calendar", "hanbok", "traditional", "loose", "trousers", "bow", "kneel", "luck", "wishes", "coins", "noisy"],
+      questions: [
+        [
+          ["When is Seollal?", "韩国的春节在什么时候？"],
+          ["On the same day as the Spring Festival in China", "和中国春节同一天"],
+          [
+            ["On the first of January", "一月一日"],
+            ["In the middle of summer", "盛夏"],
+          ],
+          ['"It is on the same day as the Spring Festival in China."', "它和中国的春节是同一天。"],
+        ],
+        [
+          ["What do children do on the morning of Seollal?", "春节早上孩子们做什么？"],
+          ["They do a deep bow to their grandparents and parents", "向祖父母和父母深深鞠躬"],
+          [
+            ["They go to school", "去上学"],
+            ["They cook the soup", "煮汤"],
+          ],
+          [
+            '"On the morning of Seollal, children do a deep bow to their grandparents and parents."',
+            "春节早上，孩子们向祖父母和父母行大礼。",
+          ],
+        ],
+        [
+          ["What does the white color of the rice cakes mean?", "年糕的白色代表什么？"],
+          ["A clean, fresh start", "一个干净、崭新的开始"],
+          [
+            ["Snow and winter", "雪和冬天"],
+            ["Money and luck", "钱和运气"],
+          ],
+          ['"The white color means a clean, fresh start."', "白色代表一个干净、崭新的开始。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-burning-the-ship",
+      title: ["Burning the Ship", "焚船节"],
+      body: `On the last Tuesday of January, the town of Lerwick on the Shetland Islands holds a fire festival called Up Helly Aa. The Shetland Islands are in the far north of Scotland. In winter, the days there are very short and dark. The festival brings light and fire to the darkest time of the year.
+
+The festival remembers the Vikings. More than a thousand years ago, Vikings from Norway came to Shetland by sea and lived there for hundreds of years.
+
+For months before the festival, a team of volunteers builds a full-size Viking ship out of wood. They also make costumes, with helmets, shields and axes. The leader of the festival is called the Guizer Jarl. He and his team dress as Vikings.
+
+On the night, about a thousand men march through the dark streets. Each one carries a burning torch. They pull the Viking ship to a park. Thousands of people watch.
+
+Then comes the big moment. The men throw their torches into the ship. In seconds, it bursts into flames. The fire is huge, and it lights up the whole sky. Everyone sings.
+
+The festival does not stop there. People go to parties in halls all over town, and they dance until the next morning.`,
+      names: ["Lerwick", "Shetland", "Islands", "Up", "Helly", "Aa", "Scotland", "Vikings", "Viking", "Norway", "Guizer", "Jarl"],
+      glossed: [
+        "burning",
+        "darkest",
+        "volunteers",
+        "full-size",
+        "costumes",
+        "helmets",
+        "shields",
+        "axes",
+        "leader",
+        "march",
+        "torch",
+        "torches",
+        "bursts",
+        "flames",
+        "halls",
+      ],
+      questions: [
+        [
+          ["When is Up Helly Aa?", "焚船节在什么时候？"],
+          ["On the last Tuesday of January", "一月的最后一个星期二"],
+          [
+            ["On the first day of summer", "夏天的第一天"],
+            ["In the middle of August", "八月中旬"],
+          ],
+          [
+            '"On the last Tuesday of January, the town of Lerwick on the Shetland Islands holds a fire festival called Up Helly Aa."',
+            "一月的最后一个星期二，设得兰群岛的勒威克镇举行一个叫“焚船节”的火节。",
+          ],
+        ],
+        [
+          ["Who does the festival remember?", "这个节日纪念谁？"],
+          ["The Vikings", "维京人"],
+          [
+            ["The kings of Scotland", "苏格兰国王"],
+            ["Fishermen", "渔民"],
+          ],
+          ['"The festival remembers the Vikings."', "这个节日纪念维京人。"],
+        ],
+        [
+          ["What do the men do with their torches?", "男人们用火把做什么？"],
+          ["They throw them into the ship", "把火把扔进船里"],
+          [
+            ["They put them in the sea", "把它们放进海里"],
+            ["They give them to children", "把它们给孩子"],
+          ],
+          ['"The men throw their torches into the ship."', "男人们把火把扔进船里。"],
+        ],
+      ],
+    }),
   ],
 };

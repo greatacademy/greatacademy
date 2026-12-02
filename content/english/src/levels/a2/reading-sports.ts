@@ -2817,5 +2817,135 @@ There are gutters on both sides of the lane. If your ball goes into one, you get
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-learning-archery",
+      title: ["Learning Archery", "学射箭"],
+      body: `This summer, I took an archery class at the sports center. Archery is shooting arrows with a bow at a target. It is one of the oldest sports in the world. Long ago, people used bows and arrows to hunt and to fight. Today, it is an Olympic sport.
+
+On the first day, our coach, Ms Wang, told us the safety rules. "Never point an arrow at a person. Only shoot when I say so. And never run to get your arrows until everyone has finished." Then she showed us how to stand: feet apart, body turned to the side, head turned to the target.
+
+The target has ten rings. The small yellow center is worth ten points. The other rings are worth less. At first, we stood only ten meters from the target. My first arrow did not even hit it! It went into the grass. Ms Wang said, "Don't pull with your arm. Use your back."
+
+By the end of the week, I could hit the target almost every time, and once I hit the yellow center. Everyone clapped!
+
+In the Olympics, archers shoot from seventy meters away. That is longer than half a football field. To hit the center from there, you need strong muscles, good eyes and a very calm mind.`,
+      names: ["Ms", "Wang", "Olympic", "Olympics"],
+      glossed: [
+        "archery",
+        "arrows",
+        "arrow",
+        "bow",
+        "bows",
+        "target",
+        "hunt",
+        "coach",
+        "safety",
+        "apart",
+        "rings",
+        "worth",
+        "clapped",
+        "archers",
+        "muscles",
+        "calm",
+      ],
+      questions: [
+        [
+          ["What is archery?", "什么是射箭？"],
+          ["Shooting arrows with a bow at a target", "用弓把箭射向靶子"],
+          [
+            ["Throwing a ball into a net", "把球扔进网里"],
+            ["Running around a field", "绕着场地跑"],
+          ],
+          ['"Archery is shooting arrows with a bow at a target."', "射箭就是用弓把箭射向靶子。"],
+        ],
+        [
+          ["Which is one of the safety rules?", "下面哪一条是安全规则？"],
+          ["Never point an arrow at a person", "永远不要用箭对着人"],
+          [
+            ["Always run to get your arrows", "总是跑去捡箭"],
+            ["Shoot whenever you want", "想射就射"],
+          ],
+          ['"Never point an arrow at a person."', "永远不要用箭对着人。"],
+        ],
+        [
+          ["How far away do Olympic archers shoot from?", "奥运会射箭选手在多远处射箭？"],
+          ["Seventy meters", "七十米"],
+          [
+            ["Ten meters", "十米"],
+            ["Half a meter", "半米"],
+          ],
+          ['"In the Olympics, archers shoot from seventy meters away."', "在奥运会上，射箭选手在七十米外射箭。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-way-of-the-foot-and-fist",
+      title: ["The Way of the Foot and Fist", "脚与拳之道"],
+      body: `Taekwondo is a martial art from Korea. Its name means "the way of the foot and fist". It is famous for its high, fast kicks. Today, about eighty million people practice it in more than two hundred countries.
+
+In taekwondo, you use your hands and feet, but kicks are the most important. Players learn kicks to the front, to the side and behind them. Some kicks are done while turning or jumping.
+
+Students wear a white uniform and a belt. A beginner wears a white belt. As students learn more, they get yellow, green, blue and red belts. A black belt shows that a student has studied for many years.
+
+Taekwondo is not only about fighting. Students learn respect. They bow to their teacher and to each other. They also learn to control their bodies and their minds.
+
+In competitions, two players wear helmets and body protectors. These have sensors inside. When a kick or a punch hits the body protector hard enough, it gives a point. Kicks to the head give more points.
+
+Taekwondo has been an Olympic sport since 2000.
+
+Many children start when they are five or six years old. It makes them stronger, more flexible and more confident.`,
+      names: ["Korea", "Olympic"],
+      glossed: [
+        "taekwondo",
+        "fist",
+        "martial",
+        "kicks",
+        "uniform",
+        "belt",
+        "beginner",
+        "belts",
+        "respect",
+        "bow",
+        "control",
+        "competitions",
+        "helmets",
+        "protectors",
+        "protector",
+        "sensors",
+        "kick",
+        "punch",
+        "flexible",
+        "confident",
+      ],
+      questions: [
+        [
+          ["What is taekwondo famous for?", "跆拳道以什么出名？"],
+          ["High, fast kicks", "又高又快的踢腿"],
+          [
+            ["Throwing people", "摔人"],
+            ["Swimming", "游泳"],
+          ],
+          ['"It is famous for its high, fast kicks."', "它以又高又快的踢腿而出名。"],
+        ],
+        [
+          ["What belt does a beginner wear?", "初学者系什么颜色的腰带？"],
+          ["A white belt", "白带"],
+          [
+            ["A black belt", "黑带"],
+            ["A red belt", "红带"],
+          ],
+          ['"A beginner wears a white belt."', "初学者系白带。"],
+        ],
+        [
+          ["How do the protectors give points?", "护具怎样计分？"],
+          ["They have sensors inside", "里面有感应器"],
+          [
+            ["A judge writes on them", "裁判在上面写字"],
+            ["They change color", "它们会变色"],
+          ],
+          ['"These have sensors inside."', "它们里面有感应器。"],
+        ],
+      ],
+    }),
   ],
 };

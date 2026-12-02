@@ -2843,5 +2843,122 @@ Your back has to last your whole life. Treat it well.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-health-the-power-of-thank-you",
+      title: ["The Power of Thank You", "谢谢的力量"],
+      body: `"Thank you" is one of the first things children learn to say. But saying thank you, and really feeling thankful, may be good for your health too.
+
+Scientists call this feeling gratitude. In some studies, people were asked to write down three good things every evening. The good things could be very small: a friend shared a snack, the bus came on time, or the sky was beautiful. After a few weeks, many of these people said they felt happier and less worried.
+
+Why does it help? Our brains often notice bad things more than good things. If you had a nice day but one small problem, you may think about the problem all evening. Writing down good things helps your brain to notice them too.
+
+Gratitude also helps friendships. When you thank someone and tell them exactly why, they feel good, and they often want to help again. My teacher told our class to write a card to say thank you to someone at school. I wrote to the woman who cleans our classroom. The next day, she smiled at me and said it made her day.
+
+You can try it tonight. Before you sleep, think of three good things from your day. Then, tomorrow, say thank you to one person, and mean it.`,
+      glossed: ["thankful", "gratitude", "snack", "worried", "brains", "notice", "friendships", "exactly"],
+      questions: [
+        [
+          ["What were people in the studies asked to do?", "研究中的人被要求做什么？"],
+          ["Write down three good things every evening", "每天晚上写下三件好事"],
+          [
+            ["Run every morning", "每天早上跑步"],
+            ["Stop using phones", "停止用手机"],
+          ],
+          [
+            '"In some studies, people were asked to write down three good things every evening."',
+            "在一些研究中，人们被要求每天晚上写下三件好事。",
+          ],
+        ],
+        [
+          ["Why does writing down good things help?", "为什么写下好事有帮助？"],
+          ["It helps your brain notice good things too", "它帮助大脑也注意到好事"],
+          [
+            ["It makes bad things go away", "它让坏事消失"],
+            ["It helps you write faster", "它让你写得更快"],
+          ],
+          ['"Writing down good things helps your brain to notice them too."', "写下好事能帮助大脑也注意到它们。"],
+        ],
+        [
+          ["Who did the writer send a thank-you card to?", "作者把感谢卡送给了谁？"],
+          ["The woman who cleans the classroom", "打扫教室的阿姨"],
+          [
+            ["The headteacher", "校长"],
+            ["A classmate", "一位同学"],
+          ],
+          ['"I wrote to the woman who cleans our classroom."', "我写给了打扫我们教室的阿姨。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-the-sailors-and-the-lemons",
+      title: ["The Sailors and the Lemons", "水手和柠檬"],
+      body: `Three hundred years ago, sailors on long trips often became very ill. Their gums bled, their teeth fell out, and they felt weak and tired. Many of them died. The illness was called scurvy. On some long trips, more sailors died of scurvy than in battles.
+
+Nobody knew what caused it. In 1747, a Scottish doctor called James Lind did a test on a ship. He took twelve sailors who had scurvy and put them into six pairs. Each pair got a different extra food or drink. One pair got two oranges and a lemon every day. Within a week, those two sailors were much better. The other sailors did not get better.
+
+Today we know why. Scurvy comes from a lack of vitamin C. Our bodies cannot make vitamin C, so we must get it from food. On long trips, sailors ate dry bread and salty meat for months. They had no fresh fruit or vegetables.
+
+Later, ships carried lemons and limes for their sailors, and scurvy disappeared from the ships.
+
+Vitamin C is in many fruits and vegetables: oranges, kiwis, strawberries, peppers and broccoli. If you eat some every day, you will get enough. Scurvy is very rare today.`,
+      names: ["Scottish", "James", "Lind", "C"],
+      glossed: [
+        "sailors",
+        "lemons",
+        "gums",
+        "bled",
+        "weak",
+        "illness",
+        "scurvy",
+        "battles",
+        "caused",
+        "pairs",
+        "pair",
+        "extra",
+        "oranges",
+        "lemon",
+        "within",
+        "lack",
+        "vitamin",
+        "salty",
+        "limes",
+        "disappeared",
+        "fruits",
+        "kiwis",
+        "strawberries",
+        "peppers",
+        "broccoli",
+        "rare",
+      ],
+      questions: [
+        [
+          ["What was scurvy?", "坏血病是什么？"],
+          ["An illness of sailors on long trips", "长途航行中水手得的病"],
+          [
+            ["A kind of ship", "一种船"],
+            ["A big storm", "一场大风暴"],
+          ],
+          ['"The illness was called scurvy."', "这种病叫作坏血病。"],
+        ],
+        [
+          ["Which sailors got better in the test?", "实验中哪些水手好转了？"],
+          ["The two who got oranges and a lemon", "吃橙子和柠檬的两个人"],
+          [
+            ["The two who got bread", "吃面包的两个人"],
+            ["All twelve", "全部十二个人"],
+          ],
+          ['"One pair got two oranges and a lemon every day."', "有一对每天吃两个橙子和一个柠檬。"],
+        ],
+        [
+          ["What causes scurvy?", "坏血病是什么引起的？"],
+          ["A lack of vitamin C", "缺乏维生素C"],
+          [
+            ["Too much salt", "盐太多"],
+            ["Cold water", "冷水"],
+          ],
+          ['"Scurvy comes from a lack of vitamin C."', "坏血病是缺乏维生素C引起的。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2863,5 +2863,125 @@ A hundred years ago, wolves almost disappeared from many places. Today, in some 
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-fish-that-shoots-water",
+      title: ["The Fish That Shoots Water", "会射水的鱼"],
+      body: `Most fish catch food in the water. But one small fish can catch insects that are sitting on leaves above the water. It is called the archerfish, and it lives in rivers and along the coasts of Southeast Asia and northern Australia.
+
+The archerfish swims near the top of the water and looks up. When it sees an insect on a leaf or a branch, it pushes its mouth just above the water. Then it shoots a fast jet of water at the insect. The insect falls into the water, and the fish eats it quickly. An adult archerfish can hit an insect one or two meters away!
+
+This is not easy. When we look from under the water, things above the water seem to be in a different place. The archerfish has learned to correct for this, so it can still hit its target.
+
+Scientists have done experiments with archerfish. They found that young archerfish often miss at first. They get better by practicing and by watching older fish. Some scientists even trained archerfish to recognize different human faces on a screen, and to shoot at the right face. That is very clever for a small fish!
+
+Sometimes an archerfish jumps out of the water to catch an insect that is very close.`,
+      names: ["Southeast", "Asia", "Australia"],
+      glossed: [
+        "insects",
+        "insect",
+        "archerfish",
+        "coasts",
+        "northern",
+        "jet",
+        "adult",
+        "correct",
+        "target",
+        "experiments",
+        "trained",
+        "recognize",
+        "quickly",
+      ],
+      questions: [
+        [
+          ["What does the archerfish shoot at insects?", "射水鱼向昆虫射出什么？"],
+          ["A fast jet of water", "一股快速的水柱"],
+          [
+            ["A small stone", "一颗小石子"],
+            ["Air bubbles", "气泡"],
+          ],
+          ['"Then it shoots a fast jet of water at the insect."', "然后它向昆虫射出一股快速的水柱。"],
+        ],
+        [
+          ["How far away can an adult archerfish hit an insect?", "成年射水鱼能射中多远的昆虫？"],
+          ["One or two meters", "一到两米"],
+          [
+            ["Ten meters", "十米"],
+            ["One centimeter", "一厘米"],
+          ],
+          ['"An adult archerfish can hit an insect one or two meters away!"', "成年射水鱼能射中一两米外的昆虫！"],
+        ],
+        [
+          ["How do young archerfish get better?", "小射水鱼怎样变得更厉害？"],
+          ["By practicing and watching older fish", "通过练习和观察年长的鱼"],
+          [
+            ["By eating more", "吃得更多"],
+            ["By sleeping longer", "睡得更久"],
+          ],
+          ['"They get better by practicing and by watching older fish."', "它们通过练习和观察年长的鱼而越来越厉害。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-why-flamingos-are-pink",
+      title: ["Why Flamingos Are Pink", "火烈鸟为什么是粉色的"],
+      body: `Flamingos are tall birds with long, thin legs, long necks and bright pink feathers. But here is a surprise: flamingos are not born pink. Baby flamingos are gray or white.
+
+So where does the pink come from? It comes from their food. Flamingos eat tiny shrimps and very small plants called algae. These contain a natural color, the same kind of color that makes carrots orange. When a flamingo eats them, the color goes into its feathers. The more of this food it eats, the pinker it becomes. If a flamingo does not get this food, it slowly loses its pink color.
+
+Flamingos eat in a strange way. They put their heads upside down in the water. Their beak works like a filter. It lets the water out and keeps the food in.
+
+Flamingos often stand on one leg. Scientists are still not completely sure why. One idea is that it helps them save heat. Another is that it is simply comfortable for them. They can even sleep like this!
+
+Flamingos live in large groups. Some groups have thousands, even more than a million birds. Together, they make the lakes look pink. Living in big groups keeps them safe from enemies.`,
+      glossed: [
+        "flamingos",
+        "flamingo",
+        "pink",
+        "feathers",
+        "shrimps",
+        "algae",
+        "contain",
+        "natural",
+        "carrots",
+        "orange",
+        "pinker",
+        "upside",
+        "beak",
+        "filter",
+        "scientists",
+        "completely",
+        "simply",
+        "enemies",
+      ],
+      questions: [
+        [
+          ["What color are baby flamingos?", "小火烈鸟是什么颜色？"],
+          ["Gray or white", "灰色或白色"],
+          [
+            ["Pink", "粉色"],
+            ["Red", "红色"],
+          ],
+          ['"Baby flamingos are gray or white."', "小火烈鸟是灰色或白色的。"],
+        ],
+        [
+          ["Where does the pink color come from?", "粉色从哪里来？"],
+          ["From their food", "来自它们的食物"],
+          [
+            ["From the sun", "来自太阳"],
+            ["From their parents", "来自父母"],
+          ],
+          ['"It comes from their food."', "它来自它们的食物。"],
+        ],
+        [
+          ["How do flamingos eat?", "火烈鸟怎样进食？"],
+          ["With their heads upside down in the water", "把头倒过来伸进水里"],
+          [
+            ["They catch fish in the air", "在空中抓鱼"],
+            ["They eat leaves from trees", "吃树叶"],
+          ],
+          ['"They put their heads upside down in the water."', "它们把头倒过来伸进水里。"],
+        ],
+      ],
+    }),
   ],
 };
