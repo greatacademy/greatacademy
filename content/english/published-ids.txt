@@ -2833,6 +2833,7 @@ passage b1-work-why-people-change-careers
 passage b1-work-working-from-home
 passage b1-work-working-night-shifts
 passage b2-climate-a-bank-for-seeds
+passage b2-climate-a-wall-of-trees
 passage b2-climate-can-we-make-seawater-drinkable
 passage b2-climate-farming-in-a-hotter-world
 passage b2-climate-fast-fashion-and-the-planet
@@ -2850,6 +2851,7 @@ passage b2-climate-the-rising-sea
 passage b2-climate-the-sponge-city
 passage b2-climate-what-2050-might-look-like
 passage b2-culture-diplomacy-over-dinner
+passage b2-culture-eating-with-sticks
 passage b2-culture-growing-up-between-two-cultures
 passage b2-culture-is-the-world-becoming-the-same
 passage b2-culture-languages-of-the-hands
@@ -2874,6 +2876,7 @@ passage b2-economy-small-loans-big-hopes
 passage b2-economy-the-cost-of-a-cup-of-coffee
 passage b2-economy-the-cost-of-the-games
 passage b2-economy-the-first-paper-money
+passage b2-economy-the-first-stock-market
 passage b2-economy-the-price-of-a-free-app
 passage b2-economy-the-rise-of-freelance-work
 passage b2-economy-the-startup-that-failed-and-tried-again
@@ -2895,6 +2898,7 @@ passage b2-education-should-every-child-learn-to-code
 passage b2-education-should-school-start-later
 passage b2-education-should-university-be-free
 passage b2-education-the-first-in-the-family
+passage b2-education-the-hole-in-the-wall
 passage b2-education-the-myth-of-learning-styles
 passage b2-education-the-test-that-decides-a-future
 passage b2-education-what-schools-are-for
@@ -2911,6 +2915,7 @@ passage b2-law-rights-that-were-won-by-protest
 passage b2-law-should-prisons-punish-or-rehabilitate
 passage b2-law-the-detective-and-the-fingerprint
 passage b2-law-the-innocent-man-who-was-freed
+passage b2-law-the-laws-on-the-stone
 passage b2-law-the-right-to-be-forgotten
 passage b2-law-the-right-to-stay-silent
 passage b2-law-the-smallest-court-case
@@ -2922,6 +2927,7 @@ passage b2-media-how-a-rumor-spreads-online
 passage b2-media-influencers-and-the-law
 passage b2-media-inside-an-investigative-newsroom
 passage b2-media-the-encyclopedia-anyone-can-edit
+passage b2-media-the-first-photographs
 passage b2-media-the-headline-trap
 passage b2-media-the-language-of-advertising
 passage b2-media-the-photo-that-fooled-the-world
@@ -2940,6 +2946,7 @@ passage b2-medicine-how-antibiotics-stopped-working
 passage b2-medicine-how-vaccines-teach-the-body
 passage b2-medicine-loneliness-as-a-health-risk
 passage b2-medicine-should-we-edit-genes
+passage b2-medicine-the-discovery-of-blood-groups
 passage b2-medicine-the-discovery-of-insulin
 passage b2-medicine-the-doctor-who-said-wash-your-hands
 passage b2-medicine-the-end-of-pain-in-surgery
@@ -2965,6 +2972,7 @@ passage b2-mind-the-science-of-first-impressions
 passage b2-mind-the-song-that-will-not-leave
 passage b2-mind-what-dreams-might-be-for
 passage b2-mind-what-sleep-does-for-memory
+passage b2-mind-why-time-flies
 passage b2-mind-why-we-laugh
 passage b2-mind-why-we-put-things-off
 passage b2-mind-why-yawns-spread
@@ -2982,11 +2990,13 @@ passage b2-society-the-falling-birth-rate
 passage b2-society-the-invention-of-the-weekend
 passage b2-society-the-rise-of-living-alone
 passage b2-society-the-village-that-emptied
+passage b2-society-where-family-names-come-from
 passage b2-society-why-cities-grow
 passage b2-society-why-people-volunteer
 passage b2-society-why-we-keep-pets
 passage b2-technology-a-day-without-the-network
 passage b2-technology-building-a-better-battery
+passage b2-technology-how-a-fridge-keeps-food-cold
 passage b2-technology-how-a-search-engine-works
 passage b2-technology-how-a-touch-screen-feels-your-finger
 passage b2-technology-how-planes-stay-in-the-air

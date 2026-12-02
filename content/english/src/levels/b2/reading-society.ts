@@ -998,5 +998,87 @@ The history of the weekend is a reminder that the way we organise time is not fi
         ],
       ],
     }),
+    passage({
+      id: "b2-society-where-family-names-come-from",
+      title: ["Where family names come from", "姓氏从何而来"],
+      body: `Almost everyone today has a family name, passed down from parents to children. Yet for most of history, most people had only one name. Family names developed at different times in different places, and their origins tell us a great deal about the societies that created them.
+
+China was one of the first places where family names became common. Some Chinese surnames are more than three thousand years old. Over time, they spread from noble families to the whole population, and they were usually passed down through the father. Because the same few hundred surnames are shared by a huge population, a small number of names, such as Wang, Li and Zhang, are each used by many millions of people.
+
+In England, most people had only a single name until the Norman conquest of 1066. As towns grew and governments began to keep records of land and taxes, it became necessary to tell apart the many people called John or William. Extra names were added, and over the following centuries they became fixed and were passed down. English surnames usually come from four sources. Some describe a job: Smith, Baker, Taylor and Cook. Some describe a place: Hill, Wood or the name of a village. Some come from a father: Johnson means "son of John". Others describe a person: Brown, Short or Young.
+
+Other cultures followed different paths. In Iceland, most people still do not have family names in the usual sense. A person takes the first name of a parent, followed by "son" or "daughter". If a man called Jón has a son called Magnús and a daughter called Anna, they will be Magnús Jónsson and Anna Jónsdóttir. In Japan, most ordinary people did not have surnames until 1875, when a new law required every citizen to choose one. Many chose names from nature, such as Tanaka, which means "middle of the rice field".
+
+Customs around marriage also differ. In many countries where English is spoken, women usually took the surname of their husband, though this is now a matter of choice. In China and Korea, women usually keep their own surnames after marriage. In Spain and much of Latin America, people usually have two surnames, one from each parent.
+
+Family names can carry strong feelings of identity. People research their family history, and some are proud of an unusual name. At the same time, names have sometimes been used to discriminate, and migrants have often changed their names to fit into a new country. The name you carry is a small piece of history: a record of the jobs, places, languages and laws of the people who came before you.`,
+      names: [
+        "China",
+        "Chinese",
+        "Wang",
+        "Li",
+        "Zhang",
+        "England",
+        "Norman",
+        "John",
+        "William",
+        "English",
+        "Smith",
+        "Baker",
+        "Taylor",
+        "Cook",
+        "Hill",
+        "Wood",
+        "Johnson",
+        "Brown",
+        "Short",
+        "Young",
+        "Iceland",
+        "Jón",
+        "Magnús",
+        "Anna",
+        "Jónsson",
+        "Jónsdóttir",
+        "Japan",
+        "Tanaka",
+        "Korea",
+        "Spain",
+        "Latin",
+        "America",
+      ],
+      glossed: ["passports", "origins", "surnames", "surname", "noble", "conquest", "citizen", "discriminate", "migrants"],
+      questions: [
+        [
+          ["Why did people in England start using extra names?", "英格兰人为什么开始使用额外的名字？"],
+          ["To tell apart the many people with the same first name", "为了区分许多同名的人"],
+          [
+            ["Because the king ordered it in 1875", "因为国王在 1875 年下令"],
+            ["To hide from the government", "为了躲避政府"],
+          ],
+          ['"It became necessary to tell apart the many people called John or William."', "有必要区分许多叫约翰或威廉的人。"],
+        ],
+        [
+          ["How are names formed in Iceland?", "冰岛人的名字是怎样构成的？"],
+          ['From the first name of a parent plus "son" or "daughter"', '用父母一方的名字加上"儿子"或"女儿"'],
+          [
+            ["From the name of the village", "用村庄的名字"],
+            ["From a job", "用职业名称"],
+          ],
+          [
+            "\"A person takes the first name of a parent, followed by 'son' or 'daughter'.\"",
+            '一个人取父母一方的名字，后面加上"儿子"或"女儿"。',
+          ],
+        ],
+        [
+          ["What happened in Japan in 1875?", "1875 年日本发生了什么？"],
+          ["A law required every citizen to choose a surname", "一项法律要求每个公民选一个姓"],
+          [
+            ["Surnames were banned", "姓氏被禁止"],
+            ["Women had to keep their own surnames", "妇女必须保留自己的姓"],
+          ],
+          ['"A new law required every citizen to choose one."', "一项新法律要求每个公民选一个姓。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1187,5 +1187,86 @@ Many challenges remain. Countries still disagree about borders at sea, particula
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-laws-on-the-stone",
+      title: ["The laws on the stone", "刻在石头上的法律"],
+      body: `In the winter of 1901, French archaeologists working at Susa, in what is now Iran, discovered a tall black stone covered with tiny writing. It turned out to be one of the most famous documents in the history of law: the code of Hammurabi, a king of Babylon in ancient Mesopotamia around 1792 to 1750 BC.
+
+At the top of the stone, Hammurabi is shown standing before Shamash, the god of the sun and of justice. Below are nearly three hundred laws, written in cuneiform in the Akkadian language. The introduction explains that the gods had chosen Hammurabi "to bring about the rule of righteousness in the land, to destroy the wicked and the evil, so that the strong should not harm the weak".
+
+The laws cover a remarkable range of everyday life: trade, debts, rents, marriage, divorce, inheritance, slavery, theft, injuries and the work of doctors, farmers and those who built houses. For example, if a man built a house badly and it fell down and killed the owner, the man who built it was to be put to death. If a doctor caused a patient to lose an eye during an operation, his hand was to be cut off.
+
+The code is famous for the principle often summarised as "an eye for an eye". If a man destroyed the eye of another man of the same class, his own eye was to be destroyed. But punishments depended on social status. Harming a free man was punished more severely than harming a commoner or a slave, and often a fine was paid instead. To people today, many punishments seem cruel, and the code treated people very unequally.
+
+Yet the code also contains ideas that remain important today. The laws were written down and displayed in public, so that people could know them. The introduction speaks of protecting the weak, including widows and orphans. Some laws set out the idea that a person accused of a crime should be judged on evidence, and false accusers could be punished.
+
+The code of Hammurabi was not the first written law; older codes from Mesopotamia have been found, although they survive only in pieces. Historians also debate how far it was actually used in courts, or whether it was mainly meant to show the wisdom of the king. Nevertheless, it remains one of the earliest and most complete examples of a ruler trying to set down rules that apply to everyone, in writing, for all to see. The idea that laws should be public and known in advance is one of the foundations of the rule of law.`,
+      names: ["French", "Susa", "Iran", "Hammurabi", "Babylon", "Mesopotamia", "BC", "Louvre", "Paris", "Shamash", "Akkadian"],
+      glossed: [
+        "historians",
+        "archaeologists",
+        "code",
+        "codes",
+        "ancient",
+        "cuneiform",
+        "righteousness",
+        "wicked",
+        "evil",
+        "rents",
+        "divorce",
+        "inheritance",
+        "slavery",
+        "injuries",
+        "summarised",
+        "severely",
+        "commoner",
+        "slave",
+        "cruel",
+        "unequally",
+        "displayed",
+        "widows",
+        "orphans",
+        "accusers",
+        "professionals",
+      ],
+      questions: [
+        [
+          ["What is shown at the top of the stone?", "石碑顶部刻画了什么？"],
+          ["Hammurabi standing before the god of the sun and justice", "汉谟拉比站在太阳与正义之神面前"],
+          [
+            ["A map of Babylon", "巴比伦地图"],
+            ["A list of kings", "国王名单"],
+          ],
+          [
+            '"At the top of the stone, Hammurabi is shown standing before Shamash, the god of the sun and of justice."',
+            "石碑顶部刻着汉谟拉比站在太阳与正义之神沙玛什面前。",
+          ],
+        ],
+        [
+          ["How did punishments depend on social status?", "惩罚怎样取决于社会地位？"],
+          ["Harming a free man was punished more severely", "伤害自由人受到的惩罚更重"],
+          [
+            ["Everyone was punished in exactly the same way", "每个人受到完全相同的惩罚"],
+            ["Only slaves were punished", "只有奴隶受罚"],
+          ],
+          [
+            '"Harming a free man was punished more severely than harming a commoner or a slave."',
+            "伤害自由人比伤害平民或奴隶受到的惩罚更重。",
+          ],
+        ],
+        [
+          ["Why is it important that the laws were displayed in public?", "为什么公开展示法律很重要？"],
+          ["So that people could know them", "让人们能够知道法律"],
+          [
+            ["So that the king could change them", "让国王能修改它们"],
+            ["So that visitors would pay to see them", "让游客付钱参观"],
+          ],
+          [
+            '"The laws were written down and displayed in public, so that people could know them."',
+            "法律被写下来公开展示，让人们能够知道。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

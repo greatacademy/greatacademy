@@ -1014,5 +1014,90 @@ Forgetting is not simply a bad thing. It helps the mind remove information that 
         ],
       ],
     }),
+    passage({
+      id: "b2-education-the-hole-in-the-wall",
+      title: ["The hole in the wall", "墙上的洞"],
+      body: `In 1999, an Indian scientist called Sugata Mitra carried out a simple experiment. His office in New Delhi was next to a poor area where many children did not go to school. He cut a hole in the wall that separated the office from the street and put a computer with an internet connection in it, at the height of a child. He did not explain what the computer was or how to use it. Then he waited to see what would happen.
+
+Within hours, children gathered around the machine. They had never seen a computer before, and few of them knew any English, the language used on most websites at the time. Yet they soon learned to move the pointer, click on links and find games and drawing programs. They taught each other, and new children learned from the ones who had come before. Mitra repeated the experiment in villages across India with similar results. He called the idea "minimally invasive education".
+
+The experiments attracted wide attention. They helped inspire the novel that became the film Slumdog Millionaire. He created what he called "Self Organised Learning Environments", in which groups of children are given a difficult question, such as "Why do we have fingerprints?", and a computer, and are left to find answers together, with an adult who encourages them rather than teaching. He also organised a network of retired teachers in Britain who spoke to children in India by video, praising and encouraging them. He called them "the granny cloud".
+
+Mitra argued that children have a natural ability to learn by themselves when they are curious and work in groups, and that schools often fail to use it.
+
+However, his work also received serious criticism. Some researchers who visited the computer sites found that many were broken or used mainly for games, and that older boys often controlled them while girls and younger children were pushed aside. Critics argued that the experiments were not carefully designed or measured, so it was hard to know how much children had really learned. Others warned that the idea of children learning without teachers could be used to justify spending less on schools, when what poor children need most is good teachers.
+
+Most education researchers today take a balanced view. Curiosity, cooperation and access to information are strong forces in learning, and children can often achieve more than adults expect. But reading, math and deep knowledge of a subject usually require skilled teaching and careful practice. The hole in the wall showed what children can do on their own; it did not show that they should be left on their own.`,
+      names: [
+        "Indian",
+        "Sugata",
+        "Mitra",
+        "New",
+        "Delhi",
+        "English",
+        "India",
+        "Slumdog",
+        "Millionaire",
+        "Self",
+        "Organised",
+        "Learning",
+        "Environments",
+        "Britain",
+      ],
+      glossed: [
+        "pointer",
+        "minimally",
+        "invasive",
+        "novel",
+        "fingerprints",
+        "retired",
+        "praising",
+        "granny",
+        "cloud",
+        "curious",
+        "criticism",
+        "justify",
+        "curiosity",
+        "cooperation",
+      ],
+      questions: [
+        [
+          ["What did the children do with the computer in the wall?", "孩子们怎样使用墙上的电脑？"],
+          ["They learned to use it and taught each other", "他们学会了使用并互相教"],
+          [
+            ["They broke it on the first day", "他们第一天就把它弄坏了"],
+            ["They waited for a teacher to explain it", "他们等老师来讲解"],
+          ],
+          [
+            '"They taught each other, and new children learned from the ones who had come before."',
+            "他们互相教，新来的孩子向先来的孩子学习。",
+          ],
+        ],
+        [
+          ['What was "the granny cloud"?', '什么是"奶奶云"？'],
+          ["Retired teachers who encouraged children by video", "通过视频鼓励孩子的退休教师"],
+          [
+            ["A computer program for old people", "给老人用的电脑程序"],
+            ["A cloud of smoke over the village", "村子上空的烟雾"],
+          ],
+          [
+            '"He also organised a network of retired teachers in Britain who spoke to children in India by video, praising and encouraging them."',
+            "他还组织了英国退休教师网络，通过视频和印度孩子交谈，表扬和鼓励他们。",
+          ],
+        ],
+        [
+          ["What did critics warn about Mitra's ideas?", "批评者对米特拉的观点提出了什么警告？"],
+          ["They could be used to justify spending less on schools", "它们可能被用来为减少学校投入辩护"],
+          [
+            ["They would make computers too expensive", "它们会让电脑太贵"],
+            ["Children would stop playing games", "孩子们会不再玩游戏"],
+          ],
+          [
+            '"The idea of children learning without teachers could be used to justify spending less on schools."',
+            "孩子无需教师就能学习的观点可能被用来为减少学校投入辩护。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

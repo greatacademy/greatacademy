@@ -1201,5 +1201,117 @@ Some scientists are trying new approaches, such as drugs that target parts of ou
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-discovery-of-blood-groups",
+      title: ["The discovery of blood groups", "血型的发现"],
+      body: `Today, blood transfusions save millions of lives every year. They are used after accidents, during operations and in the treatment of cancer and many other conditions. But for centuries, attempts to transfer blood from one person to another often ended in death, and nobody knew why.
+
+The first recorded transfusions took place in the seventeenth century. In 1667, a French doctor, Jean Denis, gave blood from a sheep to a young man, who survived. But later patients died, and the practice was banned in France. In the nineteenth century, a British doctor, James Blundell, used human blood to treat women who had lost a lot of blood while giving birth. However, many of his patients still died, and the results seemed impossible to predict.
+
+The answer came in 1901 from an Austrian scientist, Karl Landsteiner. He mixed blood samples from himself and his colleagues and noticed that in some combinations, the red blood cells stuck together in groups, while in others they did not. He realised that there were different types of human blood. He identified the groups now known as A, B and O, and his colleagues soon found a fourth, AB. When blood of the wrong group is given, the immune system of the patient attacks the new cells, which can cause a severe and sometimes fatal reaction.
+
+The discovery of Landsteiner made safe transfusions possible, although it took years before most doctors used it. In 1907, doctors in New York began checking blood before transfusions. During the First World War, methods were developed for keeping blood. The first blood bank in the United States opened in Chicago in 1937.
+
+In 1940, Landsteiner and Alexander Wiener discovered another important factor, known as Rh, from experiments with rhesus monkeys. A person is either Rh positive or Rh negative. This explained many remaining transfusion reactions, and also a serious condition in which a mother and her unborn baby have incompatible blood.
+
+Blood groups vary around the world. Group O is the most common overall. People with group O negative blood are often called "universal donors", because their red cells can be given to patients of any group in an emergency.
+
+Despite the advances of modern medicine, there is still no complete artificial replacement for blood. Hospitals depend on volunteers who donate regularly. A single donation, which takes about ten minutes, can help several patients, because blood is separated into red cells, plasma and platelets, each used for different treatments. Many health services report that they need more donors, particularly young people and people from groups whose blood types are less common.`,
+      names: [
+        "French",
+        "Jean",
+        "Denis",
+        "France",
+        "British",
+        "James",
+        "Blundell",
+        "Austrian",
+        "Karl",
+        "Landsteiner",
+        "A",
+        "B",
+        "O",
+        "AB",
+        "New",
+        "York",
+        "First",
+        "World",
+        "War",
+        "United",
+        "States",
+        "Chicago",
+        "Nobel",
+        "Prize",
+        "Medicine",
+        "Alexander",
+        "Wiener",
+        "Rh",
+      ],
+      glossed: [
+        "replacement",
+        "transfusions",
+        "transfusion",
+        "cancer",
+        "transfer",
+        "sheep",
+        "samples",
+        "combinations",
+        "cells",
+        "immune",
+        "severe",
+        "fatal",
+        "rhesus",
+        "monkeys",
+        "positive",
+        "negative",
+        "unborn",
+        "incompatible",
+        "distributed",
+        "universal",
+        "donors",
+        "donor",
+        "advances",
+        "artificial",
+        "donate",
+        "donation",
+        "plasma",
+        "platelets",
+      ],
+      questions: [
+        [
+          ["What did Landsteiner notice when he mixed blood samples?", "兰德施泰纳混合血样时注意到了什么？"],
+          ["In some combinations, red blood cells stuck together", "某些组合中红细胞会粘在一起"],
+          [
+            ["All blood was exactly the same", "所有血液都完全一样"],
+            ["Blood turned blue", "血液变成蓝色"],
+          ],
+          [
+            '"In some combinations, the red blood cells stuck together in groups, while in others they did not."',
+            "某些组合中红细胞会粘成团，另一些则不会。",
+          ],
+        ],
+        [
+          ["What happens when a patient is given blood of the wrong group?", "病人输了错误血型的血会怎样？"],
+          ["The immune system attacks the new cells", "免疫系统会攻击新的血细胞"],
+          [
+            ["Nothing happens", "什么也不会发生"],
+            ["The patient becomes group O", "病人会变成 O 型血"],
+          ],
+          [
+            '"The immune system of the patient attacks the new cells, which can cause a severe and sometimes fatal reaction."',
+            "病人的免疫系统会攻击新的血细胞，可能引起严重甚至致命的反应。",
+          ],
+        ],
+        [
+          ['Why are people with group O negative called "universal donors"?', '为什么 O 型 Rh 阴性血的人被称为"万能献血者"？'],
+          ["Their red cells can be given to patients of any group", "他们的红细胞可以输给任何血型的病人"],
+          [
+            ["They can receive blood from anyone", "他们可以接受任何人的血"],
+            ["They donate more often than others", "他们献血比别人勤"],
+          ],
+          ['"Their red cells can be given to patients of any group in an emergency."', "紧急情况下，他们的红细胞可以输给任何血型的病人。"],
+        ],
+      ],
+    }),
   ],
 };

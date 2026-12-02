@@ -1006,5 +1006,73 @@ Laughter, then, is less about jokes than about relationships. It is one of the w
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-why-time-flies",
+      title: ["Why time flies", "为什么时光飞逝"],
+      body: `A clock measures time in the same way for everyone, but our experience of time is very different. An hour waiting at the doctor can feel endless, while an hour with friends passes in a moment. Many people also feel that the years pass faster as they get older. Psychologists have studied these experiences and found that our sense of time is affected by attention, emotion and memory.
+
+One important factor is attention. When we are bored and waiting, we pay attention to time itself, checking the clock and noticing every minute. This makes time seem to pass slowly. When we are busy or enjoying ourselves, our attention is on the activity, and time seems to fly. This is why the same period can feel long or short depending on what we are doing.
+
+Emotion also matters, especially fear. People who have been in car accidents or other dangerous situations often report that events seemed to happen in slow motion. To test this, the neuroscientist David Eagleman asked volunteers to fall backwards from a tall tower into a net, a fall of about three seconds. Afterwards, they estimated that their own fall had taken around a third longer than the falls of others they had watched. But when they watched a special display during the fall, they could not read numbers that flashed too fast to read in ordinary conditions. Eagleman concluded that the brain does not actually see more during fear. Instead, it records memories in more detail, so the event seems longer when we remember it.
+
+This connection with memory helps explain a strange contradiction, sometimes called the "holiday paradox". A week of holiday in a new place seems to pass quickly while we are there. But when we look back, it seems long, because it is full of new memories. A week of routine at home may feel slow while it is happening but almost disappears from memory afterwards, because nothing in it stands out.
+
+The same idea may explain why the years seem to speed up with age. Childhood is full of first experiences: the first day at school, the first trip to the sea, the first friend. These create rich memories. Adults often follow routines, and one week can be much like another. When we look back on a year with few new experiences, it seems short.
+
+This suggests a way to make life feel longer. Trying new activities, visiting new places and meeting new people create new memories, which make the past seem fuller and longer. Time may pass at the same speed for everyone, but how long our lives feel depends, in part, on how we fill them.`,
+      names: ["David", "Eagleman"],
+      glossed: [
+        "endless",
+        "emotion",
+        "motion",
+        "neuroscientist",
+        "backwards",
+        "estimated",
+        "flashed",
+        "contradiction",
+        "paradox",
+        "routine",
+        "routines",
+        "childhood",
+      ],
+      questions: [
+        [
+          ["Why does time seem slow when we are waiting?", "为什么等待时觉得时间过得慢？"],
+          ["We pay attention to time itself", "我们把注意力放在时间本身上"],
+          [
+            ["Clocks run slower in waiting rooms", "候诊室的钟走得慢"],
+            ["We are enjoying ourselves", "我们玩得很开心"],
+          ],
+          [
+            '"When we are bored and waiting, we pay attention to time itself, checking the clock and noticing every minute."',
+            "无聊等待时，我们关注时间本身，看钟，留意每一分钟。",
+          ],
+        ],
+        [
+          ["What did Eagleman conclude about fear?", "伊格曼对恐惧得出了什么结论？"],
+          ["The brain records memories in more detail, so events seem longer", "大脑记录了更多细节，所以事件显得更长"],
+          [
+            ["The brain sees more during fear", "恐惧时大脑看到更多"],
+            ["Fear makes time stop", "恐惧让时间停止"],
+          ],
+          [
+            '"It records memories in more detail, so the event seems longer when we remember it."',
+            "它把记忆记录得更详细，所以回忆时事件显得更长。",
+          ],
+        ],
+        [
+          ["How can we make life feel longer, according to the passage?", "根据文章，怎样让生活感觉更长？"],
+          ["By trying new activities and creating new memories", "尝试新活动，创造新记忆"],
+          [
+            ["By watching the clock more often", "多看钟表"],
+            ["By staying at home every day", "每天待在家里"],
+          ],
+          [
+            '"Trying new activities, visiting new places and meeting new people create new memories, which make the past seem fuller and longer."',
+            "尝试新活动、去新地方、认识新朋友会创造新记忆，让过去显得更充实、更长。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

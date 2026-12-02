@@ -1112,5 +1112,105 @@ For a long time, many paper currencies could be exchanged for a fixed amount of 
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-first-stock-market",
+      title: ["The first stock market", "最早的股票市场"],
+      body: `Every working day, shares in thousands of companies are bought and sold on stock markets around the world, from New York to Shanghai. Millions of people own shares, either on their own or through their pension funds. The idea of selling small parts of a company to the public seems normal today, but it began in a particular place and time: the city of Amsterdam, at the start of the seventeenth century.
+
+At that time, European merchants were competing to trade with Asia for spices such as pepper, cloves and nutmeg, which were extremely valuable in Europe. The voyages were long, expensive and dangerous. A ship might take more than a year to return, and many were lost to storms, disease or attack. No single person could easily pay for such a voyage or survive the loss of a ship.
+
+In 1602, the Dutch government created the Dutch East India Company, known by its Dutch initials VOC, and gave it the sole right to trade with Asia. To raise money, the company invited the public to buy shares. Earlier trading companies were usually set up for a single voyage and then closed, but the VOC was permanent. Investors could not take their money out of the company, but they could sell their shares to other people. Soon, people who wanted to buy and sell began meeting regularly in Amsterdam to trade them, and the price of shares rose and fell with news of ships, wars and profits. A building for this trade, the Amsterdam exchange, opened in 1611.
+
+The new market developed many features that still exist today. Traders bought shares hoping that the price would rise, and some sold shares they did not yet own, betting that the price would fall. In 1688, a Jewish businessman in Amsterdam, Joseph de la Vega, wrote a book about the market, describing the hopes, fears and tricks of its traders. It is considered the first book about the stock market.
+
+The VOC became very rich and strong. It had its own ships, soldiers and colonies, and it could make war and sign treaties. For a time, it was the richest company in the world. But its history also includes great violence, particularly in what is now Indonesia, where it took control of spice production by force. The company eventually ran into debt and was closed in 1799.
+
+The joint stock company, in which many investors share ownership and risk, became one of the most important inventions in economic history. It made it possible to raise huge sums for railways, factories and, later, technology companies. Stock markets also brought new dangers, including speculation and crashes, which have caused serious economic crises.`,
+      names: [
+        "New",
+        "York",
+        "Shanghai",
+        "Amsterdam",
+        "European",
+        "Asia",
+        "Europe",
+        "Dutch",
+        "East",
+        "India",
+        "Company",
+        "VOC",
+        "Jewish",
+        "Joseph",
+        "de",
+        "la",
+        "Vega",
+        "Indonesia",
+      ],
+      glossed: [
+        "traders",
+        "shares",
+        "stock",
+        "pension",
+        "funds",
+        "merchants",
+        "spices",
+        "spice",
+        "pepper",
+        "cloves",
+        "nutmeg",
+        "voyages",
+        "voyage",
+        "initials",
+        "sole",
+        "permanent",
+        "investors",
+        "profits",
+        "betting",
+        "rumours",
+        "enormously",
+        "colonies",
+        "treaties",
+        "violence",
+        "joint",
+        "ownership",
+        "sums",
+        "railways",
+        "speculation",
+        "crashes",
+        "crises",
+      ],
+      questions: [
+        [
+          ["Why was it hard for one merchant to pay for a voyage to Asia?", "为什么一个商人很难承担去亚洲的航行费用？"],
+          ["Voyages were long, expensive and dangerous", "航行时间长、花费高又危险"],
+          [
+            ["Asia did not want to trade", "亚洲不想做生意"],
+            ["Ships were not allowed to leave Europe", "船只不准离开欧洲"],
+          ],
+          ['"The voyages were long, expensive and dangerous."', "航行时间长、花费高而且危险。"],
+        ],
+        [
+          ["How was the VOC different from earlier trading companies?", "荷兰东印度公司与早期贸易公司有什么不同？"],
+          ["It was permanent, and shares could be sold to others", "它是长期存在的，股票可以卖给别人"],
+          [
+            ["It was closed after a single voyage", "它在一次航行后就关闭了"],
+            ["It did not need any money", "它不需要任何资金"],
+          ],
+          [
+            '"The VOC was permanent. Investors could not take their money out of the company, but they could sell their shares to other people."',
+            "荷兰东印度公司是长期存在的，投资者不能撤回资金，但可以把股票卖给别人。",
+          ],
+        ],
+        [
+          ["What did Joseph de la Vega write?", "约瑟夫·德拉维加写了什么？"],
+          ["The first book about the stock market", "第一本关于股票市场的书"],
+          [
+            ["The first newspaper", "第一份报纸"],
+            ["The laws of the VOC", "荷兰东印度公司的规章"],
+          ],
+          ['"It is considered the first book about the stock market."', "它被认为是第一本关于股票市场的书。"],
+        ],
+      ],
+    }),
   ],
 };

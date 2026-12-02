@@ -1148,5 +1148,95 @@ The story of the ozone layer is often used as an example of what international c
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-a-wall-of-trees",
+      title: ["A wall of trees", "一道树墙"],
+      body: `South of the Sahara Desert lies the Sahel, a long belt of dry land that stretches across Africa from Senegal in the west to Djibouti in the east. Millions of people there depend on farming and keeping animals. But the region has suffered from drought, overgrazing and the loss of trees, and in many places the land has become less fertile. This process, known as desertification, threatens food supplies and pushes people to leave their homes.
+
+In 2007, the African Union launched an ambitious plan called the Great Green Wall. The original idea was to plant a belt of trees about fifteen kilometres wide and nearly eight thousand kilometres long across the continent, to hold back the desert.
+
+The project soon ran into problems. Many of the trees planted in dry areas died, because they were not suited to local conditions or because nobody looked after them. Planting a single line of trees across such a huge area proved unrealistic. The wars and political instability in parts of the region made work difficult. A report in 2020 found that only a small part of the original target had been reached.
+
+Over time, the project changed its approach. Rather than a single wall, the Great Green Wall became a network of many different projects to restore land, chosen to suit local needs. Experts learned from successful efforts by farmers themselves. In Niger, for example, farmers had discovered that the roots of trees cut down long ago were still alive under the ground. By protecting the new shoots that grew from these roots instead of removing them, they restored trees on millions of hectares of farmland. The trees protect the soil from wind, provide shade, food for animals and firewood, and improve harvests. In Burkina Faso, farmers revived a traditional technique called "zaï": digging small holes and filling them with organic material, which catch rain and help crops grow on hard, dry ground.
+
+China has also tried to stop the spread of deserts. Since 1978, it has planted billions of trees in the north of the country in a project often called the "Green Great Wall". It has produced some real gains, but scientists have warned that planting trees in areas with little rain can use up water and that forests made of a single type of tree are easily damaged by disease.
+
+The lessons from these projects are similar. Simply planting trees is not enough. Success depends on choosing the right plants for the place, involving local communities, and making sure that the people who live on the land benefit from looking after it. When this happens, even very dry land can become green again.`,
+      names: [
+        "Sahara",
+        "Desert",
+        "Sahel",
+        "Africa",
+        "Senegal",
+        "Djibouti",
+        "African",
+        "Union",
+        "Great",
+        "Green",
+        "Wall",
+        "Niger",
+        "Burkina",
+        "Faso",
+        "China",
+      ],
+      glossed: [
+        "farming",
+        "drought",
+        "overgrazing",
+        "fertile",
+        "desertification",
+        "launched",
+        "ambitious",
+        "continent",
+        "unrealistic",
+        "instability",
+        "restore",
+        "restored",
+        "roots",
+        "shoots",
+        "hectares",
+        "farmland",
+        "soil",
+        "shade",
+        "firewood",
+        "harvests",
+        "revived",
+        "zaï",
+        "organic",
+        "deserts",
+      ],
+      questions: [
+        [
+          ["Why did many of the trees planted in the Sahel die?", "萨赫勒地区种的许多树为什么死了？"],
+          ["They did not suit local conditions or were not looked after", "它们不适应当地条件或无人照管"],
+          [
+            ["They were cut down by soldiers", "它们被士兵砍了"],
+            ["There was too much rain", "雨水太多"],
+          ],
+          ['"They were not suited to local conditions or because nobody looked after them."', "它们不适应当地条件，或者没人照管。"],
+        ],
+        [
+          ["What did farmers in Niger discover?", "尼日尔的农民发现了什么？"],
+          ["Roots of old trees were still alive under the ground", "老树的根在地下仍然活着"],
+          [
+            ["Water under the desert", "沙漠下面有水"],
+            ["A new kind of tree from abroad", "一种来自国外的新树种"],
+          ],
+          ['"The roots of trees cut down long ago were still alive under the ground."', "很久以前砍掉的树的根在地下仍然活着。"],
+        ],
+        [
+          ["According to the passage, what does success depend on?", "根据文章，成功取决于什么？"],
+          ["The right plants, local communities and benefits for local people", "合适的植物、当地社区参与和当地人受益"],
+          [
+            ["Planting as many trees as possible", "尽量多种树"],
+            ["Building a real wall", "修一道真正的墙"],
+          ],
+          [
+            '"Success depends on choosing the right plants for the place, involving local communities, and making sure that the people who live on the land benefit."',
+            "成功取决于为当地选择合适的植物，让当地社区参与，并确保在土地上生活的人受益。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1085,5 +1085,95 @@ Despite these concerns, the podcast has given millions of people access to ideas
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-first-photographs",
+      title: ["The first photographs", "最早的照片"],
+      body: `Every day, people take billions of photographs with their phones and share them instantly with friends around the world. It is hard to imagine a time when no image could be captured from life except by drawing or painting it by hand. Yet photography is less than two hundred years old.
+
+The basic idea behind the camera is much older. For centuries, artists and scientists had known that light passing through a small hole into a dark room produces an inverted image of the scene outside on the opposite wall. This device, called a camera obscura, was used by some painters to help them draw. The problem was how to make the image permanent.
+
+The oldest surviving photograph from nature was made around 1826 or 1827 by a French inventor, Nicéphore Niépce. He coated a metal plate with a substance that hardened when exposed to light, put it in a camera and turned it to the view from a high window of his house. The exposure took at least eight hours, and perhaps several days. The result is a blurred view of rooftops, but it was the first time the world had been fixed by light itself.
+
+Niépce worked with another Frenchman, Louis Daguerre, who continued after Niépce died. In 1839, Daguerre announced a process that produced sharp, clear images on silver plates in minutes rather than hours. The daguerreotype became enormously popular, especially for portraits. For the first time, ordinary people could own an accurate image of their family. In the same year, the British scientist William Henry Fox Talbot announced a different method that produced a negative on paper, from which many positive copies could be printed. This negative and positive process became the basis of photography for the next hundred and fifty years.
+
+Early photography was difficult. Because exposures were long, people sitting for portraits had to stay still for a long time, sometimes with their heads supported by hidden metal stands. This is one reason people in old photographs rarely smile. Over the following decades, faster processes, smaller cameras and, in 1888, the first Kodak camera, sold with the slogan "You press the button, we do the rest", brought photography to the general public.
+
+Photography changed how people saw the world. It recorded wars, cities and faraway places, and it changed painting, as artists no longer needed to copy reality exactly. It also raised new questions that are still discussed today. From the beginning, photographs could be posed, edited or faked. The belief that "the camera never lies" was never completely true, and in the age of digital editing and artificial intelligence, it is weaker than ever.`,
+      names: ["French", "Nicéphore", "Niépce", "Frenchman", "Louis", "Daguerre", "British", "William", "Henry", "Fox", "Talbot", "Kodak"],
+      glossed: [
+        "inverted",
+        "photographs",
+        "photograph",
+        "instantly",
+        "captured",
+        "photography",
+        "obscura",
+        "permanent",
+        "coated",
+        "plate",
+        "plates",
+        "substance",
+        "hardened",
+        "exposed",
+        "exposure",
+        "exposures",
+        "blurred",
+        "rooftops",
+        "daguerreotype",
+        "enormously",
+        "portraits",
+        "accurate",
+        "negative",
+        "positive",
+        "basis",
+        "stands",
+        "rarely",
+        "slogan",
+        "faraway",
+        "reality",
+        "posed",
+        "edited",
+        "faked",
+        "digital",
+        "editing",
+        "artificial",
+        "intelligence",
+      ],
+      questions: [
+        [
+          ["What is a camera obscura?", "什么是暗箱？"],
+          ["A dark room where light through a small hole makes an image", "光线穿过小孔在暗室中形成图像的装置"],
+          [
+            ["The first digital camera", "第一台数码相机"],
+            ["A kind of painting", "一种绘画"],
+          ],
+          [
+            '"Light passing through a small hole into a dark room produces an inverted image of the scene outside."',
+            "光线穿过小孔进入暗室，会形成外面景物的倒像。",
+          ],
+        ],
+        [
+          ["How long did the exposure of the first photograph take?", "第一张照片的曝光用了多长时间？"],
+          ["At least eight hours", "至少八小时"],
+          [
+            ["A few seconds", "几秒钟"],
+            ["Exactly one minute", "正好一分钟"],
+          ],
+          ['"The exposure took at least eight hours, and perhaps several days."', "曝光至少用了八小时，可能用了好几天。"],
+        ],
+        [
+          ["Why do people in old photographs rarely smile?", "老照片里的人为什么很少笑？"],
+          ["They had to stay still for a long time", "他们得长时间保持不动"],
+          [
+            ["Smiling was against the law", "微笑是违法的"],
+            ["Cameras could not show smiles", "相机拍不出笑容"],
+          ],
+          [
+            '"Because exposures were long, people sitting for portraits had to stay still for a long time."',
+            "因为曝光时间长，拍肖像的人必须长时间保持不动。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1252,5 +1252,77 @@ Some traditions of the modern Games are newer than people think. The Olympic fla
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-eating-with-sticks",
+      title: ["Eating with sticks", "用筷子吃饭"],
+      body: `About a fifth of the people of the world eat with chopsticks every day. In China, Japan, Korea and Vietnam, these two simple sticks are much more than tools. They carry history, customs and ideas about how people should behave at the table.
+
+Chopsticks were first used in China at least three thousand years ago. The oldest known examples, made of bronze, were found at the ruins of Yin, a capital of the Shang dynasty. At first they were probably used for cooking, to reach into pots of boiling water or oil, rather than for eating. Over many centuries, they became the main tool for eating, especially as rice and noodles became important foods and as food was increasingly cut into small pieces before cooking, which saved fuel.
+
+From China, chopsticks spread to neighbouring countries, and each culture developed its own style. Chinese chopsticks are usually long, with blunt ends, suited to reaching dishes in the middle of a shared table. Japanese chopsticks are shorter and often pointed, which makes them good for removing bones from fish. In Korea, chopsticks are often made of metal and are flat, and they are used together with a spoon, which is used for rice and soup. In Vietnam, long chopsticks are used for cooking as well as eating.
+
+Each country also has its rules of good manners. In several of these cultures, it is considered rude to stick chopsticks upright into a bowl of rice, because this resembles the incense sticks offered to the dead at funerals. Passing food from one pair of chopsticks to another is also avoided in Japan, because it recalls a funeral ceremony in which family members pass the bones of the dead. It is also bad manners to point at people with chopsticks, wave them in the air or use them to pull dishes nearer.
+
+Chopsticks have also become part of discussions about the environment. Disposable wooden chopsticks are convenient and hygienic, but billions are used and thrown away every year, using large amounts of wood. Some governments and other groups have encouraged people to carry their own reusable pairs.
+
+Using chopsticks well takes practice. Children usually learn at home, often with special training chopsticks joined at the top. For visitors, learning to use them is often one of the first steps in learning about a culture, and making an effort is usually appreciated, even if the food falls back into the bowl.
+
+Like many everyday objects, chopsticks show how practical tools become part of identity. A pair of sticks, carefully used, connects a family meal today with thousands of years of tradition.`,
+      names: ["China", "Japan", "Korea", "Vietnam", "Yin", "Shang", "Chinese", "Japanese"],
+      glossed: [
+        "chopsticks",
+        "bronze",
+        "ruins",
+        "dynasty",
+        "noodles",
+        "increasingly",
+        "fuel",
+        "neighbouring",
+        "blunt",
+        "pointed",
+        "upright",
+        "resembles",
+        "incense",
+        "funerals",
+        "funeral",
+        "ceremony",
+        "disposable",
+        "hygienic",
+        "reusable",
+        "appreciated",
+      ],
+      questions: [
+        [
+          ["What were chopsticks probably used for at first?", "筷子起初可能用来做什么？"],
+          ["For cooking, to reach into pots", "用来做饭，伸进锅里取东西"],
+          [
+            ["For writing", "用来写字"],
+            ["For playing music", "用来演奏音乐"],
+          ],
+          [
+            '"At first they were probably used for cooking, to reach into pots of boiling water or oil, rather than for eating."',
+            "起初它们可能用于烹饪，伸进滚水或油锅中，而不是用来吃饭。",
+          ],
+        ],
+        [
+          ["Why is it rude to stick chopsticks upright into rice?", "为什么把筷子竖插在米饭里不礼貌？"],
+          ["It looks like incense offered to the dead", "它看起来像供奉死者的香"],
+          [
+            ["It breaks the chopsticks", "会把筷子弄断"],
+            ["It makes the rice cold", "会让米饭变凉"],
+          ],
+          ['"This resembles the incense sticks offered to the dead at funerals."', "这像葬礼上供奉死者的香。"],
+        ],
+        [
+          ["What problem do disposable chopsticks cause?", "一次性筷子带来什么问题？"],
+          ["Billions are thrown away, using large amounts of wood", "数十亿双被扔掉，耗费大量木材"],
+          [
+            ["They make food taste bad", "让食物变难吃"],
+            ["They are too expensive", "它们太贵"],
+          ],
+          ['"Billions are used and thrown away every year, using large amounts of wood."', "每年有数十亿双被使用后扔掉，耗费大量木材。"],
+        ],
+      ],
+    }),
   ],
 };

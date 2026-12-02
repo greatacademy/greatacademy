@@ -1145,5 +1145,88 @@ Lifts are also one of the safest forms of transport. Deaths are extremely rare, 
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-how-a-fridge-keeps-food-cold",
+      title: ["How a fridge keeps food cold", "冰箱怎样让食物保持低温"],
+      body: `Before the invention of the refrigerator, keeping food fresh was a constant challenge. People dried, salted, smoked or pickled food to preserve it. In cold countries, ice was cut from frozen lakes in winter and kept in thick houses called icehouses. In the nineteenth century, an American businessman called Frederic Tudor even sent ice by ship from New England as far as the Caribbean and India. Today, most homes in developed countries have a fridge, and it is easy to forget what a change this brought.
+
+A fridge does not create cold. Instead, it moves heat from inside the box to the room outside. It does this using a principle you can feel on your own skin: when a liquid evaporates, it absorbs heat.
+
+Inside the walls of a fridge is a closed system of pipes containing a special liquid called a refrigerant, which turns into a gas at a very low temperature. The cycle has four main stages. First, the refrigerant flows into pipes inside the fridge, where the pressure is low. It evaporates, absorbing heat from the food and air inside. Second, the gas flows to a compressor, usually at the bottom of the fridge, which squeezes it. This raises its pressure and temperature. Third, the hot gas passes through coils at the back of the fridge, where it releases its heat into the kitchen and turns back into a liquid. That is why the back of a fridge feels warm. Finally, the liquid passes through a narrow valve, where its pressure falls suddenly, and the cycle begins again.
+
+The choice of refrigerant has caused problems. Early fridges used toxic gases such as ammonia, which were dangerous if they leaked. In about 1930, they were replaced by chlorofluorocarbons, or CFCs, which were safe for people but were later found to damage the ozone layer. The gases that replaced them were safer for the ozone layer but are strong greenhouse gases. Modern fridges are moving to natural refrigerants with much smaller effects on the climate.
+
+Refrigeration has transformed daily life and health. It reduces food waste and illness caused by bacteria, and it allows fresh food to be transported long distances. It is also essential for medicine: many vaccines must be kept cold from the factory to the patient. Yet around the world, many people still lack reliable refrigeration, particularly in hot regions without steady electricity, where a large share of food is lost before it can be eaten. Engineers are developing cheaper fridges that run on energy from the sun to help solve this problem.`,
+      names: ["American", "Frederic", "Tudor", "New", "England", "Caribbean", "India"],
+      glossed: [
+        "refrigerator",
+        "constant",
+        "salted",
+        "smoked",
+        "pickled",
+        "preserve",
+        "icehouses",
+        "evaporates",
+        "absorbs",
+        "absorbing",
+        "refrigerant",
+        "refrigerants",
+        "cycle",
+        "compressor",
+        "squeezes",
+        "coils",
+        "releases",
+        "valve",
+        "toxic",
+        "ammonia",
+        "leaked",
+        "chlorofluorocarbons",
+        "CFCs",
+        "ozone",
+        "greenhouse",
+        "refrigeration",
+        "transformed",
+        "bacteria",
+        "transported",
+        "essential",
+        "vaccines",
+        "hum",
+      ],
+      questions: [
+        [
+          ["What does a fridge really do?", "冰箱实际上在做什么？"],
+          ["It moves heat from inside the box to the room outside", "把热量从箱内转移到外面的房间"],
+          [
+            ["It creates cold air from nothing", "凭空制造冷空气"],
+            ["It makes ice from the air", "从空气中造冰"],
+          ],
+          [
+            '"A fridge does not create cold. Instead, it moves heat from inside the box to the room outside."',
+            "冰箱并不制造冷，而是把热量从箱内转移到外面的房间。",
+          ],
+        ],
+        [
+          ["Why does the back of a fridge feel warm?", "为什么冰箱背面摸起来是热的？"],
+          ["The hot gas releases its heat there", "热的气体在那里释放热量"],
+          [
+            ["The light inside is very hot", "里面的灯很热"],
+            ["The fridge is broken", "冰箱坏了"],
+          ],
+          [
+            '"The hot gas passes through coils at the back of the fridge, where it releases its heat into the kitchen."',
+            "热气体流过冰箱背面的盘管，把热量释放到厨房里。",
+          ],
+        ],
+        [
+          ["Why is refrigeration important for medicine?", "制冷为什么对医学很重要？"],
+          ["Many vaccines must be kept cold", "许多疫苗必须冷藏"],
+          [
+            ["Doctors work in cold rooms", "医生在冷的房间里工作"],
+            ["Cold cures most diseases", "寒冷能治好大多数疾病"],
+          ],
+          ['"Many vaccines must be kept cold from the factory to the patient."', "许多疫苗从工厂到病人手中都必须保持低温。"],
+        ],
+      ],
+    }),
   ],
 };
