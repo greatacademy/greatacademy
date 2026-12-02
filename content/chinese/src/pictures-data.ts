@@ -3278,6 +3278,15 @@ export const notDrawn: readonly string[] = [
   "深海",
   "深度",
   "洋流",
+  "高峰",
+  "北极",
+  "南极",
+  "品种",
+  "物种",
+  "害虫",
+  "低碳",
+  "大自然",
+  "日落",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
