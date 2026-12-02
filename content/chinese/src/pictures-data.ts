@@ -3302,6 +3302,23 @@ export const notDrawn: readonly string[] = [
   "冠军",
   "亚军",
   "季军",
+  "纪录",
+  "连胜",
+  "击败",
+  "连败",
+  "平局",
+  "犯规",
+  "罚球",
+  "点球",
+  "半决赛",
+  "预赛",
+  "加时",
+  "全场",
+  "进攻",
+  "攻击",
+  "防守",
+  "攻守",
+  "传球",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
