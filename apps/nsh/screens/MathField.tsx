@@ -1,3 +1,4 @@
+import { MATH_MODE_SPACE } from "@ga/design";
 import { cleanup, computed, effect, signal, untracked, View, WebView } from "nsh";
 import { Input } from "nsh/base";
 
@@ -18,7 +19,7 @@ MathfieldElement.fontsDirectory=null;MathfieldElement.soundsDirectory=null;
 var f=document.getElementById("f");
 f.value=${scriptValue(value)};f.disabled=${disabled};
 customElements.whenDefined("math-field").then(function(){
-  f.menuItems=[];
+  f.menuItems=[];f.mathModeSpace=${JSON.stringify(MATH_MODE_SPACE)};
   f.inlineShortcuts=Object.assign({},f.inlineShortcuts,{">=":"\\\\ge","<=":"\\\\le"});
 });
 f.addEventListener("input",function(){post({value:f.value})});

@@ -1,3 +1,4 @@
+import { MATH_KEYBOARD_LAYOUTS } from "@ga/design";
 import { Clipboard, computed, safeAreaInsets, signal, View, WebView, type WebViewRef } from "nsh";
 
 import { pageHtml } from "../lib/content.ts";
@@ -72,7 +73,8 @@ const SLIDE_MS = 280;
 /** HIDE_MS is how long the keyboard's keys stay after it starts to slide away, the slide with a little to spare. */
 const HIDE_MS = 320;
 
-// The keyboard's page: MathLive's keyboard on its own, speaking to the field through the app. Its keys come at once and
+// The keyboard's page: MathLive's keyboard on its own, with the layers the web has too (MATH_KEYBOARD_LAYOUTS),
+// speaking to the field through the app. Its keys come at once and
 // stay until the app's view, told as the keyboard starts to hide, has slid away with them: the view slides, shadow and
 // all, as the keyboard does on the web (apps/web/src/lib/keyboard.ts), since a web view is opaque on some platforms and
 // a slide inside it would show an empty block first. Its height is its backdrop's, toolbar and bottom inset included:
@@ -83,7 +85,7 @@ const keyboardScript = `
 if(typeof MathfieldElement==="undefined"){post({failed:true})}else{
 MathfieldElement.fontsDirectory=null;MathfieldElement.soundsDirectory=null;
 var bar=null,k=window.mathVirtualKeyboard,field={postMessage:function(d){post({kb:d})}};
-k.targetOrigin="*";
+k.targetOrigin="*";k.layouts=${JSON.stringify(MATH_KEYBOARD_LAYOUTS)};
 function untip(){document.querySelectorAll(".ML__keyboard [data-tooltip]").forEach(function(el){el.title=el.getAttribute("data-tooltip");el.removeAttribute("data-tooltip")})}
 new MutationObserver(untip).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["data-tooltip"]});k.container=document.body;k.connectedMathfieldWindow=field;
 var hide=k.hide.bind(k),show=k.show.bind(k);

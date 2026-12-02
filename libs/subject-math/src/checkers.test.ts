@@ -72,6 +72,11 @@ describe("number", () => {
     expect(verdict("number", { value: "7/3", form: "mixed" }, "\\frac{7}{3}").feedback?.en).toContain("mixed");
     expect(verdict("number", { value: "5/2", form: "mixed" }, "2.5").feedback?.en).toContain("mixed");
     expect(accepts("number", { value: "7/3", form: "mixed" }, "2\\frac{1}{3}")).toBe(true);
+    // The math field's space bar types a thick space (MATH_MODE_SPACE in libs/design).
+    expect(accepts("number", { value: "9/4", form: "mixed" }, "2\\;\\frac14")).toBe(true);
+    expect(accepts("number", { value: "9/4", form: "mixed" }, "2 1/4")).toBe(true);
+    expect(accepts("number", { value: "-9/4", form: "mixed" }, "-2 1/4")).toBe(true);
+    expect(accepts("number", { value: "9/4", form: "mixed" }, "21/4")).toBe(false);
     expect(accepts("number", { value: "-2/3", form: "mixed" }, "-\\frac{2}{3}")).toBe(true);
     expect(accepts("number", { value: "3", form: "mixed" }, "3")).toBe(true);
   });

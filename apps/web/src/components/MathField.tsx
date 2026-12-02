@@ -1,4 +1,5 @@
-import type { MathfieldElement } from "mathlive";
+import { MATH_KEYBOARD_LAYOUTS, MATH_MODE_SPACE } from "@ga/design";
+import type { MathfieldElement, VirtualKeyboardLayout } from "mathlive";
 import { useEffect, useRef, useState } from "react";
 import { pasteThroughClipboardApi, slideKeyboardAway } from "../lib/keyboard.ts";
 
@@ -18,13 +19,14 @@ let loading: Promise<unknown> | undefined;
 /**
  * loadMathLive registers <math-field> in the browser, once. MathLive's own
  * fonts and sounds are off: KaTeX's stylesheet already provides the fonts. Its
- * virtual keyboard slides away as it hides, as it slides in as it shows, and its
- * paste key pastes.
+ * virtual keyboard has the app's layers (MATH_KEYBOARD_LAYOUTS), slides away as
+ * it hides, as it slides in as it shows, and its paste key pastes.
  */
 function loadMathLive() {
   loading ??= import("mathlive").then(({ MathfieldElement }) => {
     MathfieldElement.fontsDirectory = null;
     MathfieldElement.soundsDirectory = null;
+    window.mathVirtualKeyboard.layouts = MATH_KEYBOARD_LAYOUTS as unknown as VirtualKeyboardLayout[];
     slideKeyboardAway(window.mathVirtualKeyboard as unknown as Parameters<typeof slideKeyboardAway>[0]);
     pasteThroughClipboardApi(document);
   });
@@ -33,7 +35,8 @@ function loadMathLive() {
 
 /**
  * MathField is a math input that produces LaTeX, the response format of
- * math problems (docs/content.md §4). Enter submits.
+ * math problems (docs/content.md §4). Enter submits; the space bar keeps a whole
+ * number apart from a fraction after it, as in a mixed number (MATH_MODE_SPACE).
  */
 export function MathField({
   value,
@@ -65,6 +68,7 @@ export function MathField({
     const mf = ref.current;
     if (!ready || !mf) return;
     mf.menuItems = [];
+    mf.mathModeSpace = MATH_MODE_SPACE;
     mf.inlineShortcuts = { ...mf.inlineShortcuts, ">=": "\\ge", "<=": "\\le" };
     const onInput = () => handlers.current.onChange(mf.value);
     const onKey = (e: KeyboardEvent) => {

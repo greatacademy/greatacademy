@@ -145,9 +145,14 @@ export function stripUnit(response: string, unit: string): string {
   return response.replace(pattern, "");
 }
 
-/** plainNumber removes what a learner may write in a number without changing it: a dollar sign, commas between thousands. */
+/**
+ * plainNumber removes what a learner may write in a number without changing it: a dollar sign, commas between
+ * thousands. A mixed number typed as plain text, such as 2 1/4, becomes 2\frac{1}{4}, as the math field writes it.
+ */
 function plainNumber(response: string): string {
   const s = response.trim().replace(/^(-?)\s*\\?\$/, "$1");
+  const mixed = /^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/.exec(s);
+  if (mixed) return `${mixed[1]}\\frac{${mixed[2]}}{${mixed[3]}}`;
   return /^-?\d{1,3}(?:,\d{3})+(?:\.\d+)?$/.test(s) ? s.replaceAll(",", "") : s;
 }
 
