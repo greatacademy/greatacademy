@@ -3785,6 +3785,18 @@ export const notDrawn: readonly string[] = [
   "二维码",
   "应用",
   "更新",
+  "人工智能",
+  "自动化",
+  "领域",
+  "模拟",
+  "虚拟",
+  "纳米",
+  "研发",
+  "专利",
+  "接纳",
+  "流量",
+  "机器翻译",
+  "导航",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
