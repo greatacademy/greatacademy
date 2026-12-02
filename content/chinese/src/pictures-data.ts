@@ -2689,6 +2689,22 @@ export const notDrawn: readonly string[] = [
   "过敏",
   "敏感",
   "吃素",
+  "原始",
+  "免疫力",
+  "防疫",
+  "疫情",
+  "毒品",
+  "出院",
+  "病情",
+  "内科",
+  "外科",
+  "牙科",
+  "药方",
+  "体温",
+  "体力",
+  "活力",
+  "养生",
+  "快活",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
