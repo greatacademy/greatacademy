@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 144 个知识点（词汇 115 个，语法 16 个，写作 13 个）· 1290 个词条，本级结束时累计 4138 个
+- **规模：** 10 个单元 · 149 个知识点（词汇 120 个，语法 16 个，写作 13 个）· 1335 个词条，本级结束时累计 4183 个
 
 ## 目标
 
@@ -122,9 +122,12 @@
 - `b2-words-ecosystems` 生态系统 (12): ecology, ecological, wetland (wetlands), marsh (marshes), reef (reefs), tundra, savanna (savannas), canopy (canopies), erosion, fertile, barren, vegetation
 - `b2-words-sustainability` 可持续性 (12): sustainability, recyclable, biodegradable, disposable, eco-friendly, consumerism, upcycle (upcycles, upcycled, upcycling), durable, reusable, wasteful, thrifty, frugal
 - `b2-words-farming` 农业与食物 (10): agricultural, crop (crops), harvest (harvests, harvested, harvesting), irrigation, pesticide (pesticides), fertilizer (fertilizers), livestock, dairy, yield (yields, yielded, yielding), famine (famines)
+- `b2-words-fields-and-trees` 田野和树木 (9): wheat, grain (grains), weed (weeds), sow (sows, sowed, sown, sowing), ripe (riper, ripest), log (logs, logged, logging), trunk (trunks), bark (barks, barked, barking), hatch (hatches, hatched, hatching)
 - `b2-words-environmental-action` 政策与行动 (11): regulation (regulations), regulate (regulates, regulated, regulating), enforce (enforces, enforced, enforcing), impose (imposes, imposed, imposing), incentive (incentives), initiative (initiatives), pledge (pledges, pledged, pledging), commitment (commitments), commit (commits, committed, committing), summit (summits), activist (activists)
 - `b2-words-disasters` 自然灾害 (12): catastrophe (catastrophes), catastrophic, devastate (devastates, devastated, devastating), shelter (shelters), evacuate (evacuates, evacuated, evacuating), evacuation (evacuations), aftermath, casualty (casualties), debris, landslide (landslides), avalanche (avalanches), cyclone (cyclones)
+- `b2-words-frost-mist-and-mud` 霜、雾和泥 (9): frost (frosts), mist (mists), typhoon (typhoons), mud, clay, dust, damp, shade (shades), shadow (shadows)
 - `b2-words-water` 水 (12): freshwater, groundwater, reservoir (reservoirs), dam (dams), flooding, scarcity, drinkable, purify (purifies, purified, purifying), filter (filters, filtered, filtering), sanitation, desalination, tide (tides)
+- `b2-words-coasts-and-borders` 海岸和边界 (9): bay (bays), shore (shores), strait (straits), canal (canals), equator, globe (globes), peak (peaks), boundary (boundaries), frontier (frontiers)
 - `b2-words-cause-and-effect` 因果 (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` 地球的未来 (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` 材料 (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
@@ -316,6 +319,8 @@
 - `b2-words-motivation` 动机 (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` 肢体语言 (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-wellbeing` 身心健康 (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
+- `b2-words-sports-and-competitions` 运动和比赛 (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
+- `b2-words-on-the-field-and-at-sea` 赛场和海上 (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` 性格类型 (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
 - `b2-words-academic-adjectives` 权衡观点 (12): fundamental, crucial, vital, integral, inherent, prominent, predominant, relevant, irrelevant, comprehensive, extensive, explicit
 
@@ -385,9 +390,12 @@
 | `b2-words-ecosystems` | 词汇 | 4 | 无 |
 | `b2-words-sustainability` | 词汇 | 4 | 无 |
 | `b2-words-farming` | 词汇 | 4 | 无 |
+| `b2-words-fields-and-trees` | 词汇 | 4 | `b2-words-farming` |
 | `b2-words-environmental-action` | 词汇 | 4 | 无 |
 | `b2-words-disasters` | 词汇 | 4 | 无 |
+| `b2-words-frost-mist-and-mud` | 词汇 | 4 | `b2-words-disasters` |
 | `b2-words-water` | 词汇 | 4 | 无 |
+| `b2-words-coasts-and-borders` | 词汇 | 4 | `b2-words-water` |
 | `b2-words-cause-and-effect` | 词汇 | 4 | 无 |
 | `b2-words-the-future` | 词汇 | 4 | 无 |
 | `b2-words-materials-2` | 词汇 | 4 | 无 |
@@ -477,6 +485,8 @@
 | `b2-words-motivation` | 词汇 | 10 | 无 |
 | `b2-words-body-language` | 词汇 | 10 | 无 |
 | `b2-words-wellbeing` | 词汇 | 10 | 无 |
+| `b2-words-sports-and-competitions` | 词汇 | 10 | `b2-words-wellbeing` |
+| `b2-words-on-the-field-and-at-sea` | 词汇 | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | 词汇 | 10 | 无 |
 | `b2-words-academic-adjectives` | 词汇 | 10 | 无 |
 | `inversion-after-negative-adverbs` | 语法 | 10 | `present-perfect-or-past-simple` |

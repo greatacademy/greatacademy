@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 144 topics (115 of vocabulary, 16 of grammar, 13 of writing) · 1290 headwords, 4138 by the end of the level
+- **Size:** 10 units · 149 topics (120 of vocabulary, 16 of grammar, 13 of writing) · 1335 headwords, 4183 by the end of the level
 
 ## Aim
 
@@ -122,9 +122,12 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-ecosystems` Ecosystems (12): ecology, ecological, wetland (wetlands), marsh (marshes), reef (reefs), tundra, savanna (savannas), canopy (canopies), erosion, fertile, barren, vegetation
 - `b2-words-sustainability` Sustainability (12): sustainability, recyclable, biodegradable, disposable, eco-friendly, consumerism, upcycle (upcycles, upcycled, upcycling), durable, reusable, wasteful, thrifty, frugal
 - `b2-words-farming` Farming and Food (10): agricultural, crop (crops), harvest (harvests, harvested, harvesting), irrigation, pesticide (pesticides), fertilizer (fertilizers), livestock, dairy, yield (yields, yielded, yielding), famine (famines)
+- `b2-words-fields-and-trees` Fields and Trees (9): wheat, grain (grains), weed (weeds), sow (sows, sowed, sown, sowing), ripe (riper, ripest), log (logs, logged, logging), trunk (trunks), bark (barks, barked, barking), hatch (hatches, hatched, hatching)
 - `b2-words-environmental-action` Policy and Action (11): regulation (regulations), regulate (regulates, regulated, regulating), enforce (enforces, enforced, enforcing), impose (imposes, imposed, imposing), incentive (incentives), initiative (initiatives), pledge (pledges, pledged, pledging), commitment (commitments), commit (commits, committed, committing), summit (summits), activist (activists)
 - `b2-words-disasters` Natural Disasters (12): catastrophe (catastrophes), catastrophic, devastate (devastates, devastated, devastating), shelter (shelters), evacuate (evacuates, evacuated, evacuating), evacuation (evacuations), aftermath, casualty (casualties), debris, landslide (landslides), avalanche (avalanches), cyclone (cyclones)
+- `b2-words-frost-mist-and-mud` Frost, Mist and Mud (9): frost (frosts), mist (mists), typhoon (typhoons), mud, clay, dust, damp, shade (shades), shadow (shadows)
 - `b2-words-water` Water (12): freshwater, groundwater, reservoir (reservoirs), dam (dams), flooding, scarcity, drinkable, purify (purifies, purified, purifying), filter (filters, filtered, filtering), sanitation, desalination, tide (tides)
+- `b2-words-coasts-and-borders` Coasts and Borders (9): bay (bays), shore (shores), strait (straits), canal (canals), equator, globe (globes), peak (peaks), boundary (boundaries), frontier (frontiers)
 - `b2-words-cause-and-effect` Cause and Effect (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` The Future of the Earth (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` Materials (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
@@ -316,6 +319,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-motivation` Motivation (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` Body Language (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-wellbeing` Wellbeing (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
+- `b2-words-sports-and-competitions` Sports and Competitions (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
+- `b2-words-on-the-field-and-at-sea` On the Field and at Sea (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` Personality Types (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
 - `b2-words-academic-adjectives` Weighing Ideas (12): fundamental, crucial, vital, integral, inherent, prominent, predominant, relevant, irrelevant, comprehensive, extensive, explicit
 
@@ -385,9 +390,12 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-ecosystems` | vocabulary | 4 | none |
 | `b2-words-sustainability` | vocabulary | 4 | none |
 | `b2-words-farming` | vocabulary | 4 | none |
+| `b2-words-fields-and-trees` | vocabulary | 4 | `b2-words-farming` |
 | `b2-words-environmental-action` | vocabulary | 4 | none |
 | `b2-words-disasters` | vocabulary | 4 | none |
+| `b2-words-frost-mist-and-mud` | vocabulary | 4 | `b2-words-disasters` |
 | `b2-words-water` | vocabulary | 4 | none |
+| `b2-words-coasts-and-borders` | vocabulary | 4 | `b2-words-water` |
 | `b2-words-cause-and-effect` | vocabulary | 4 | none |
 | `b2-words-the-future` | vocabulary | 4 | none |
 | `b2-words-materials-2` | vocabulary | 4 | none |
@@ -477,6 +485,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-motivation` | vocabulary | 10 | none |
 | `b2-words-body-language` | vocabulary | 10 | none |
 | `b2-words-wellbeing` | vocabulary | 10 | none |
+| `b2-words-sports-and-competitions` | vocabulary | 10 | `b2-words-wellbeing` |
+| `b2-words-on-the-field-and-at-sea` | vocabulary | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | vocabulary | 10 | none |
 | `b2-words-academic-adjectives` | vocabulary | 10 | none |
 | `inversion-after-negative-adverbs` | grammar | 10 | `present-perfect-or-past-simple` |
