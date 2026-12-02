@@ -622,5 +622,109 @@ Most studies agree that, over its whole life, an electric car produces less poll
         ],
       ],
     }),
+    passage({
+      id: "b1-technology-the-password-problem",
+      title: ["The Password Problem", "密码难题"],
+      body: `How many passwords do you have? Most people use dozens of websites and apps, from email and the bank to shopping and games. Each one asks for a password, and each one says the same thing: make it long, make it strong, and do not use it anywhere else. It is impossible to remember them all, so most people do what the experts tell them not to do. They use the same simple password again and again.
+
+The most common passwords in the world are still "123456" and "password". Thieves know this, and they use computer programs that can try millions of common passwords in a few seconds. When one website is hacked and its passwords are stolen, thieves try the same email addresses and passwords on other websites, such as banks. If you have used the same password everywhere, they can get into all of your accounts at once.
+
+So what can you do? Experts suggest three simple steps. First, use a long password made of several words that do not go together, such as "purple elephant drinks tea". It is easy to remember but very hard for a computer to guess, because it is so long. Second, use a password manager. This is an app that creates a different strong password for every website and remembers them all for you. You only need to remember one main password.
+
+Third, turn on a second check wherever you can. This means that when you sign in, the website also sends a number to your phone. Even if a thief knows your password, they cannot get in without your phone.
+
+In the future, we may not need passwords at all. Many phones and computers can already recognise the face or fingerprint, and some websites now let you sign in with your phone instead of a password. Big technology companies are working together on new systems that could make passwords disappear completely.
+
+Until then, a little effort can protect you from a lot of trouble. Changing your most important passwords today could be the most useful thing you do this week.`,
+      glossed: ["hacked", "fingerprint"],
+      questions: [
+        [
+          ["Why is using the same password everywhere dangerous?", "为什么到处用同一个密码很危险？"],
+          ["Criminals can use a stolen password to get into all your accounts", "罪犯能用偷到的密码进入你所有的账户"],
+          [
+            ["Websites will close your account if they find out", "网站发现后会关闭你的账户"],
+            ["Your computer will become slower", "你的电脑会变慢"],
+          ],
+          [
+            '"If you have used the same password everywhere, they can get into all of your accounts at once."',
+            "如果你到处都用同一个密码，他们就能一下子进入你所有的账户。",
+          ],
+        ],
+        [
+          ['Why is "purple elephant drinks tea" a good password?', '为什么"紫色大象喝茶"是个好密码？'],
+          ["It is easy to remember but long and hard to guess", "它容易记，又长，很难猜"],
+          [
+            ["It contains numbers and special signs", "它包含数字和特殊符号"],
+            ["Nobody has ever seen a purple elephant", "没人见过紫色的大象"],
+          ],
+          [
+            '"It is easy to remember but very hard for a computer to guess, because it is so long."',
+            "它容易记，但因为很长，电脑很难猜到。",
+          ],
+        ],
+        [
+          ["How does a second check protect you?", "第二重验证怎样保护你？"],
+          ["A criminal also needs your phone to get in", "罪犯还需要你的手机才能登录"],
+          [
+            ["It changes your password every day", "它每天更换你的密码"],
+            ["It stops criminals from sending you emails", "它阻止罪犯给你发邮件"],
+          ],
+          [
+            '"Even if a criminal knows your password, they cannot get in without your phone."',
+            "即使罪犯知道你的密码，没有你的手机也进不去。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-technology-the-machine-that-translates",
+      title: ["The Machine That Translates", "会翻译的机器"],
+      body: `Twenty years ago, if you wanted to read a menu in a language you did not know, you needed a dictionary and a lot of time. Today, you can point your phone at the menu, and the words change into your own language on the screen. Translation apps have made travel, study and business much easier. But how do they work, and can they replace human translators?
+
+Early translation programs tried to follow the rules of grammar, word by word. The results were often funny and sometimes impossible to understand. Modern apps work in a different way. They have learned from huge amounts of text that people have already translated, such as books, websites and the documents of international organisations. From these examples, the computer learns which words and groups of words usually match each other, and it builds sentences that sound natural.
+
+The results can be impressive. For simple messages, such as asking for directions or ordering food, an app is usually good enough. But it still makes mistakes, especially with jokes, poems, local ways of speaking and words with more than one meaning. It may not understand who "he" or "she" refers to, or whether a sentence is polite or rude. In a hospital or a court, a small mistake can have serious results, so human translators are still needed.
+
+Many translators now use the apps as a tool. The computer produces a first try very quickly, and the human checks it, corrects it and makes it sound right. Language teachers also say that apps cannot replace the experience of learning a language yourself. When you speak to someone in their own language, even badly, you show respect, and you understand their culture in a way that no machine can.`,
+      glossed: ["translates", "translation", "translators", "translated"],
+      questions: [
+        [
+          ["How do modern translation apps learn?", "现代翻译应用是怎样学习的？"],
+          ["From huge amounts of text that people have already translated", "从大量人们已经翻译过的文本中学习"],
+          [
+            ["By following the rules of grammar word by word", "逐字遵循语法规则"],
+            ["By asking travellers to correct them", "让旅行者来纠正它们"],
+          ],
+          [
+            '"They have learned from huge amounts of text that people have already translated."',
+            "它们是用大量人们已经翻译过的文本训练出来的。",
+          ],
+        ],
+        [
+          ["Where are human translators still needed?", "在哪里仍然需要人工翻译？"],
+          ["In places where a small mistake can be serious, like a hospital", "在小错误也可能很严重的地方，比如医院"],
+          [
+            ["Only for reading menus in restaurants", "只用来看饭馆的菜单"],
+            ["Only for asking for directions", "只用来问路"],
+          ],
+          [
+            '"In a hospital or a court, a small mistake can have serious results, so human translators are still needed."',
+            "在医院或法庭，小错误也可能造成严重后果，所以仍然需要人工翻译。",
+          ],
+        ],
+        [
+          ["What do language teachers say about speaking someone's language yourself?", "语言老师认为亲口说别人的语言有什么意义？"],
+          ["It shows respect and helps you understand their culture", "它表示尊重，并帮助你理解他们的文化"],
+          [
+            ["It is no longer necessary because of apps", "有了应用就没必要了"],
+            ["It is only useful for business", "只对做生意有用"],
+          ],
+          [
+            '"When you speak to someone in their own language, even badly, you show respect, and you understand their culture."',
+            "用对方的语言和他说话，哪怕说得不好，也表示尊重，并能理解他们的文化。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

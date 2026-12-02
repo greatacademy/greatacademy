@@ -601,5 +601,56 @@ Some people try to make the system fairer by buying coffee with a "fair trade" l
         ],
       ],
     }),
+    passage({
+      id: "b1-money-why-prices-go-up",
+      title: ["Why Do Prices Go Up?", "物价为什么上涨？"],
+      body: `Ask your grandparents how much a bowl of noodles or a bus ticket cost when they were young. The answer will probably surprise you. Over time, the prices of most things go up. Economists call this inflation. But why does it happen, and why does it matter?
+
+Imagine a small island where people buy and sell only one thing: fish. There are a hundred fish for sale each week, and the people have a hundred coins to spend. Each fish costs one coin. Now imagine that the bank suddenly gives everyone twice as many coins, but there are still only a hundred fish. People have more money, and they all want fish, so the people selling fish can ask for two coins each. The fish have not changed, but their price has doubled. This is one cause of inflation: more money chasing the same amount of goods.
+
+Prices can also rise when things become more expensive to make. If the price of oil goes up, it costs more to run trucks, factories and farms. Companies pass these costs on to their customers, so the price of almost everything rises, from food to plane tickets.
+
+A little inflation is normal, and most governments try to keep it at about two percent a year. But when prices rise quickly, it causes real problems. If your wages stay the same while prices go up, you can buy less with your money each month. People who have saved money in a bank also lose, because the money they have saved is worth less.
+
+To fight high inflation, central banks usually raise interest rates. This makes borrowing more expensive, so people and companies spend less, and prices stop rising so quickly. But it can also slow down the economy and cost people their jobs, so it is a difficult balance.
+
+In some countries in history, inflation has become so high that prices doubled every few days. People had to carry bags full of banknotes to buy some bread. These stories are a reminder of why steady prices matter so much.`,
+      glossed: ["economists", "inflation", "banknotes"],
+      questions: [
+        [
+          ["In the island example, why does the price of fish double?", "在小岛的例子里，鱼价为什么翻倍？"],
+          ["People have more money but there are still only a hundred fish", "人们的钱多了，鱼却仍然只有一百条"],
+          [
+            ["The fishermen catch fewer fish", "渔民捕的鱼少了"],
+            ["The fish become bigger and better", "鱼变得更大更好了"],
+          ],
+          [
+            '"People have more money, and they all want fish, so the people selling fish can ask for two coins each."',
+            "人们钱多了，都想买鱼，于是卖鱼的人可以每条要两枚硬币。",
+          ],
+        ],
+        [
+          ["Why does a rise in the price of oil make other things cost more?", "油价上涨为什么会让其他东西变贵？"],
+          ["It costs more to run trucks, factories and farms", "运营卡车、工厂和农场的成本增加了"],
+          [
+            ["People drive their cars more", "人们开车更多了"],
+            ["The government stops selling food", "政府停止卖食物"],
+          ],
+          [
+            '"If the price of oil goes up, it costs more to run trucks, factories and farms."',
+            "油价上涨，运营卡车、工厂和农场的成本就会增加。",
+          ],
+        ],
+        [
+          ["What do central banks usually do to fight high inflation?", "中央银行通常怎样对抗高通胀？"],
+          ["Raise interest rates", "提高利率"],
+          [
+            ["Give everyone more money", "给每个人更多的钱"],
+            ["Lower the price of oil", "降低油价"],
+          ],
+          ['"To fight high inflation, central banks usually raise interest rates."', "为了对抗高通胀，中央银行通常会提高利率。"],
+        ],
+      ],
+    }),
   ],
 };

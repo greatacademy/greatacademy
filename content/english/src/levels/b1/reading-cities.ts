@@ -611,5 +611,56 @@ The story of Silk Street raises a difficult question. How should a city grow wit
         ],
       ],
     }),
+    passage({
+      id: "b1-cities-the-city-that-never-sleeps",
+      title: ["The City at Night", "夜晚的城市"],
+      body: `At midnight, most people in a city are asleep. But the city itself never really stops. While you sleep, thousands of people are working to make sure that tomorrow goes well.
+
+On the roads, trucks arrive from farms and factories to deliver food to supermarkets and restaurants before they open. In the markets, people are already setting up their stalls with fresh fish, meat and vegetables. Bakers start work at three or four in the morning, so that there is fresh bread for breakfast.
+
+Under the streets, workers repair the tunnels of the underground train system, because this is the only time when the trains are not running. In some cities, they have just four hours each night to do their work before the first train. Above ground, road workers fix holes and paint new lines while the traffic is light. Workers sweep the streets and empty the bins, so that by morning the city looks fresh again.
+
+In hospitals, doctors and nurses work through the night. So do police officers, firemen and the people who answer emergency calls. Taxi drivers carry people home from late shifts and parties. In tall office towers, workers move from floor to floor, cleaning desks that will be full of people again in a few hours.
+
+Night work is necessary, but it is not easy. People who regularly work at night often sleep badly during the day, because of light and noise. Over many years, this can affect their health. They may also feel separated from their families and friends, who are awake when they are asleep. Some cities now try to help night workers by running more buses at night and keeping some cafés and shops open late.
+
+The next time you walk through a clean street in the morning, buy fresh bread or catch the first train, remember the people who worked through the night to make it possible. Most of them you will never see.`,
+      glossed: ["stalls", "bakers", "sweep", "bins"],
+      questions: [
+        [
+          ["Why do workers repair the train tunnels at night?", "工人为什么在夜里修理地铁隧道？"],
+          ["It is the only time when the trains are not running", "那是火车唯一不运行的时间"],
+          [
+            ["It is cooler under the ground at night", "夜里地下比较凉快"],
+            ["They are paid more for working in the dark", "他们在黑暗中工作能拿更多钱"],
+          ],
+          ['"This is the only time when the trains are not running."', "这是火车唯一不运行的时间。"],
+        ],
+        [
+          ["Why do night workers often sleep badly?", "夜班工人为什么常常睡不好？"],
+          ["There is light and noise during the day", "白天有光线和噪音"],
+          [
+            ["They drink too much coffee at work", "他们上班时喝太多咖啡"],
+            ["Their beds are in the office", "他们的床在办公室里"],
+          ],
+          [
+            '"People who regularly work at night often sleep badly during the day, because of light and noise."',
+            "经常上夜班的人白天常常睡不好，因为有光线和噪音。",
+          ],
+        ],
+        [
+          ["How do some cities try to help night workers?", "一些城市怎样帮助夜班工人？"],
+          ["By running more buses at night and keeping some places open late", "夜里多开公交，让一些地方晚些关门"],
+          [
+            ["By paying them twice as much as other workers", "付给他们两倍的工资"],
+            ["By closing all offices at midnight", "午夜关闭所有办公室"],
+          ],
+          [
+            '"Some cities now try to help night workers by running more buses at night and keeping some cafés and shops open late."',
+            "一些城市夜里多开公交，并让一些咖啡馆和商店晚些关门，以帮助夜班工人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

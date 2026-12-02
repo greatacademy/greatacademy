@@ -630,5 +630,111 @@ So the next time you feel tired before a run, or nervous before an exam, try cho
         ],
       ],
     }),
+    passage({
+      id: "b1-arts-the-history-of-the-selfie",
+      title: ["Before the Selfie", "自拍之前"],
+      body: `Today, people take millions of photos of themselves every day. We call them selfies, and many people think they are something new. But artists have been making pictures of themselves for hundreds of years. They were called self-portraits.
+
+Before photography, a painter who wanted to paint himself or herself needed a good mirror. In Europe, good glass mirrors became available in the fifteenth century, and soon after that many artists began to paint self-portraits. Why? In part because they were always available as a model, free of charge and at any time of day. But many artists also wanted to show who they were: their skill, their success, their age and their feelings.
+
+The Dutch painter Rembrandt painted himself about forty times during his life. In the early pictures, he is a confident young man in expensive clothes, with a big hat. In the later ones, after he had lost his wife, his children and his money, he is an old man with a tired face, looking straight at us. Together, the pictures are like a diary of his life.
+
+The Mexican artist Frida Kahlo also painted herself many times. After a terrible bus accident when she was eighteen, she spent months in bed, and her mother put a mirror above it so that she could paint. "I paint myself because I am so often alone," she later said, "and because I am the subject I know best." Her self-portraits show her pain, her culture and her strong personality.
+
+The first photo of an artist taken by himself was probably taken in 1839 by an American, Robert Cornelius. The picture is a little blurred, but it is clearly him, with wild hair and his arms crossed.
+
+Perhaps the biggest difference today is not the technology, but the number. A painter might make a few dozen self-portraits in a whole life. Some people take that many selfies before breakfast. The question artists asked centuries ago is still the same, though: how do I want the world to see me?`,
+      names: ["Europe", "Dutch", "Rembrandt", "Mexican", "Frida", "Kahlo", "Robert", "Cornelius", "American"],
+      glossed: ["selfies", "self-portraits", "photography", "blurred"],
+      questions: [
+        [
+          ["Why did many artists paint self-portraits, according to the passage?", "根据短文，许多画家为什么画自画像？"],
+          ["They were always available as a model and wanted to show who they were", "自己随时可以当模特，也想展示自己"],
+          [
+            ["Rich customers paid them more for self-portraits", "富有的顾客为自画像付更多的钱"],
+            ["Mirrors were too expensive to use for anything else", "镜子太贵，不能做别的用"],
+          ],
+          [
+            '"They were always available as a model ... But many artists also wanted to show who they were."',
+            "他们自己随时可以当模特，许多画家也想展示自己是谁。",
+          ],
+        ],
+        [
+          ["How do Rembrandt's later self-portraits differ from his early ones?", "伦勃朗晚期的自画像和早期的有什么不同？"],
+          ["They show a tired old man instead of a confident young man", "画的是疲惫的老人，而不是自信的年轻人"],
+          [
+            ["They show him with his wife and children", "画中有他的妻子和孩子"],
+            ["They are much brighter and happier", "它们更明亮、更欢快"],
+          ],
+          [
+            '"In the later ones, after he had lost his wife, his children and his money, he is an old man with a tired face."',
+            "晚期的画中，失去妻儿和钱财后，他是一个面容疲惫的老人。",
+          ],
+        ],
+        [
+          ["Why did Frida Kahlo's mother put a mirror above her bed?", "弗里达·卡罗的母亲为什么在她床上方放了一面镜子？"],
+          ["So that she could paint herself while she was in bed", "让她躺在床上也能画自己"],
+          [
+            ["So that she could watch the street", "让她能看到街道"],
+            ["So that she could see if she was getting better", "让她能看看自己是否在好转"],
+          ],
+          ['"Her mother put a mirror above it so that she could paint."', "她母亲在床上方放了一面镜子，让她能够画画。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-arts-a-concert-in-the-dark",
+      title: ["A Concert in the Dark", "黑暗中的音乐会"],
+      body: `The tickets said only "Concert in the Dark", and nobody knew quite what to expect. When we arrived at the hall, a young woman explained the rules. "Once you are inside, there will be no light at all," she said. "Please turn off your phones. If you feel afraid at any time, raise your hand and call out, and someone will help you."
+
+We were led into the hall in small groups, each person holding the shoulder of the person in front. Our guide walked ahead with confidence. Only later did we learn that she was blind, like all the people who worked at the concert. For them, the dark was nothing strange. For us, it was a complete change.
+
+At first, I felt nervous. I could not see my hand in front of my face, and I had no idea how big the room was. I could hear people breathing and moving in their seats. Then the music began: a single violin, very quiet, somewhere to my left. Slowly, other instruments joined it, from different parts of the room.
+
+Something strange happened. Without my eyes, my ears seemed to wake up. I noticed sounds that I would usually miss: the breath of the flute player, the soft touch of fingers on the violin, the way the notes came back from the walls. The music seemed to be all around me, not just in front of me. I stopped thinking about my phone, my work and my plans for the weekend. There was nothing to do except listen.
+
+After an hour, the music ended, and the lights came on very slowly. People blinked at each other in surprise. The musicians, it turned out, had been playing from memory, because there was no way to read music in the dark.
+
+On the way home, I thought about our guide. For two hours, she had been the expert, and we had depended on her completely. It made me realise how much we depend on our eyes, and how much we miss when we let them do all the work.`,
+      glossed: ["blind", "flute", "blinked"],
+      questions: [
+        [
+          ["What did the writer learn about the guide later?", "作者后来得知向导是怎样的人？"],
+          ["She was blind", "她是盲人"],
+          [
+            ["She was one of the musicians", "她是乐手之一"],
+            ["She had never been to a concert", "她从没听过音乐会"],
+          ],
+          [
+            '"Only later did we learn that she was blind, like all the people who worked at the concert."',
+            "后来我们才知道，她和音乐会的所有工作人员一样，是盲人。",
+          ],
+        ],
+        [
+          ["What happened to the writer's hearing in the dark?", "在黑暗中，作者的听觉有什么变化？"],
+          ["The writer noticed sounds that are usually missed", "作者注意到了平时听不到的声音"],
+          [
+            ["The writer could not hear the music well", "作者听不清音乐"],
+            ["The writer heard only the people breathing", "作者只听到人们的呼吸声"],
+          ],
+          [
+            '"Without my eyes, my ears seemed to wake up. I noticed sounds that I would usually miss."',
+            "没有了眼睛，我的耳朵仿佛醒了过来，注意到平时会错过的声音。",
+          ],
+        ],
+        [
+          ["How did the musicians play in the dark?", "乐手们在黑暗中怎样演奏？"],
+          ["They played from memory", "他们凭记忆演奏"],
+          [
+            ["They read music with small lights", "他们借小灯看乐谱"],
+            ["They followed a recording", "他们跟着录音演奏"],
+          ],
+          [
+            '"The musicians, it turned out, had been playing from memory, because there was no way to read music in the dark."',
+            "原来乐手们是凭记忆演奏的，因为在黑暗中没法看乐谱。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -2528,6 +2528,7 @@ passage arguing-about-lunch
 passage arguments-that-fail
 passage art-on-walls
 passage athens-and-the-first-democracy
+passage b1-arts-a-concert-in-the-dark
 passage b1-arts-a-night-at-the-circus
 passage b1-arts-behind-the-scenes-of-a-school-play
 passage b1-arts-how-a-novel-is-written
@@ -2535,6 +2536,7 @@ passage b1-arts-is-fame-worth-it
 passage b1-arts-learning-the-violin-as-an-adult
 passage b1-arts-music-that-changes-your-mood
 passage b1-arts-the-faces-of-peking-opera
+passage b1-arts-the-history-of-the-selfie
 passage b1-arts-the-painting-in-the-attic
 passage b1-arts-the-street-artist
 passage b1-arts-the-woman-who-painted-flowers
@@ -2545,15 +2547,18 @@ passage b1-cities-from-the-country-to-the-city
 passage b1-cities-life-in-a-skyscraper
 passage b1-cities-parks-in-the-sky
 passage b1-cities-the-bike-lanes
+passage b1-cities-the-city-that-never-sleeps
 passage b1-cities-the-city-that-sinks
 passage b1-cities-the-high-speed-train
 passage b1-cities-the-night-bus
 passage b1-cities-the-old-street-and-the-new-mall
 passage b1-cities-why-rents-are-rising
 passage b1-culture-a-night-in-a-mountain-hostel
+passage b1-culture-a-wedding-in-india
 passage b1-culture-a-year-in-japan
 passage b1-culture-bilingual-families
 passage b1-culture-homesick-in-a-new-country
+passage b1-culture-learning-to-cook-from-a-grandmother
 passage b1-culture-learning-to-use-chopsticks
 passage b1-culture-table-manners-around-the-world
 passage b1-culture-the-biggest-journey-home
@@ -2569,11 +2574,14 @@ passage b1-education-learning-a-language-at-sixty
 passage b1-education-learning-by-teaching
 passage b1-education-life-in-a-dormitory
 passage b1-education-the-gap-year
+passage b1-education-the-library-that-came-by-boat
 passage b1-education-the-scholarship-letter
 passage b1-education-two-ways-to-learn-math
+passage b1-education-why-handwriting-still-matters
 passage b1-education-why-we-forget
 passage b1-environment-a-green-wall-against-the-desert
 passage b1-environment-a-town-that-runs-on-the-sun
+passage b1-environment-fast-fashion-and-the-river
 passage b1-environment-how-a-landfill-works
 passage b1-environment-living-through-a-drought
 passage b1-environment-plastic-in-the-ocean
@@ -2589,6 +2597,7 @@ passage b1-health-how-vaccines-work
 passage b1-health-small-habits-big-changes
 passage b1-health-stress-and-the-body
 passage b1-health-the-power-of-walking
+passage b1-health-the-truth-about-breakfast
 passage b1-health-the-truth-about-sugar
 passage b1-health-training-for-a-first-marathon
 passage b1-health-what-happens-when-you-catch-a-cold
@@ -2598,6 +2607,7 @@ passage b1-media-a-day-with-a-local-reporter
 passage b1-media-can-we-trust-what-we-read
 passage b1-media-fake-photos
 passage b1-media-how-a-newspaper-is-made
+passage b1-media-radio-is-not-dead
 passage b1-media-the-influencer
 passage b1-media-the-podcast-that-started-in-a-bedroom
 passage b1-media-the-power-of-a-photograph
@@ -2614,6 +2624,7 @@ passage b1-money-the-first-budget
 passage b1-money-the-parcel-that-never-came
 passage b1-money-the-price-of-a-coffee
 passage b1-money-the-true-cost-of-cheap-clothes
+passage b1-money-why-prices-go-up
 passage b1-money-why-we-buy-what-we-dont-need
 passage b1-money-your-first-bank-account
 passage b1-relationships-a-letter-to-my-grandfather
@@ -2622,6 +2633,7 @@ passage b1-relationships-brothers-and-sisters
 passage b1-relationships-chores-and-pocket-money
 passage b1-relationships-friends-across-generations
 passage b1-relationships-how-to-say-sorry
+passage b1-relationships-living-with-roommates
 passage b1-relationships-making-friends-as-an-adult
 passage b1-relationships-shy-or-quiet
 passage b1-relationships-the-class-reunion
@@ -2630,6 +2642,7 @@ passage b1-relationships-twins-who-grew-up-apart
 passage b1-science-a-mission-to-a-comet
 passage b1-science-from-prototype-to-product
 passage b1-science-genes-and-families
+passage b1-science-how-birds-find-their-way
 passage b1-science-how-we-know-the-age-of-things
 passage b1-science-the-accidental-discovery
 passage b1-science-the-scientist-who-doubted-herself
@@ -2646,6 +2659,8 @@ passage b1-technology-inventing-the-headphone
 passage b1-technology-teenagers-and-screen-time
 passage b1-technology-the-day-the-internet-stopped
 passage b1-technology-the-electric-car
+passage b1-technology-the-machine-that-translates
+passage b1-technology-the-password-problem
 passage b1-technology-the-robot-in-the-laboratory
 passage b1-technology-the-scam-email
 passage b1-technology-who-owns-your-data
@@ -2654,6 +2669,7 @@ passage b1-work-a-day-on-two-wheels
 passage b1-work-a-farmer-online
 passage b1-work-retiring-at-fifty
 passage b1-work-the-first-day-at-a-new-job
+passage b1-work-the-four-day-week
 passage b1-work-the-job-interview
 passage b1-work-the-plumber-who-became-a-boss
 passage b1-work-what-employers-look-for

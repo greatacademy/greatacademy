@@ -617,5 +617,56 @@ There are difficulties, too. Some fruit is damaged on the way, and customers can
         ],
       ],
     }),
+    passage({
+      id: "b1-work-the-four-day-week",
+      title: ["Four Days a Week", "每周工作四天"],
+      body: `For most people, the working week has five days, and the weekend has two. It has been like this for about a hundred years. But in recent years, hundreds of companies around the world have tried something different: a working week of four days, with the same pay.
+
+In the largest experiment, in the United Kingdom in 2022, about sixty companies took part for six months. They included banks, restaurants, factories and offices. The workers did not have to work longer hours on the other four days. Instead, the companies tried to find ways to do the same work in less time.
+
+They discovered some things that surprised them. Many times when people met, it turned out, were not necessary, or could be much shorter. Some teams agreed to have two hours every morning without emails or messages, so that people could concentrate. Others stopped writing long reports that nobody read.
+
+At the end of the experiment, most of the companies decided to continue with the shorter week. Workers said they felt less tired and less worried, and that they had more time for their families, hobbies and sleep. A smaller number of people took days off because they were ill, and a smaller number left their jobs. In most companies, the amount of work that was done stayed about the same.
+
+Not everyone is convinced. The experiment was short, and the companies that took part chose to do so, so they were probably more open to change than most. In some jobs, a shorter week is very hard to organise. A hospital, a school or a bus company cannot simply close on Fridays. They would need to employ more people, which costs money.
+
+Still, the idea is spreading. Some governments are now running their own experiments, and some workers ask about a shorter week when they look for a new job. A hundred years ago, a week of five days also seemed like a crazy idea. Perhaps, one day, a week of four days will seem just as normal.`,
+      names: ["United", "Kingdom"],
+      questions: [
+        [
+          ["What did the companies in the trial try to do?", "参加试验的公司尝试做什么？"],
+          ["Do the same work in less time", "用更少的时间完成同样的工作"],
+          [
+            ["Make workers work longer on four days", "让员工在四天里工作更长时间"],
+            ["Pay workers less for the extra day off", "因为多休一天给员工少发工资"],
+          ],
+          ['"The companies tried to find ways to do the same work in less time."', "这些公司设法用更少的时间完成同样的工作。"],
+        ],
+        [
+          ["What was one discovery the companies made?", "这些公司有什么发现？"],
+          ["Many times when people met were not necessary or could be shorter", "许多会议没有必要，或者可以更短"],
+          [
+            ["Workers wanted to work on Saturdays instead", "员工更想在周六工作"],
+            ["Emails were more useful than talking", "邮件比会议更有用"],
+          ],
+          [
+            '"Many times when people met, it turned out, were not necessary, or could be much shorter."',
+            "原来许多会议没有必要，或者可以短得多。",
+          ],
+        ],
+        [
+          ["Why is a four-day week hard for a hospital?", "为什么医院很难实行四天工作制？"],
+          ["It cannot close one day a week, so it would need more people", "它不能每周关门一天，所以需要更多人手"],
+          [
+            ["Doctors do not want more free time", "医生不想要更多空闲时间"],
+            ["Patients only come on Fridays", "病人只在周五来"],
+          ],
+          [
+            '"A hospital, a school or a bus company cannot simply close on Fridays. They would need to employ more people."',
+            "医院、学校或公交公司不能周五关门，它们需要雇更多人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

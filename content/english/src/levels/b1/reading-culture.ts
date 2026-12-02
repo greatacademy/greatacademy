@@ -613,5 +613,112 @@ By the end of the year, I could read a menu, take off my shoes without thinking 
         ],
       ],
     }),
+    passage({
+      id: "b1-culture-a-wedding-in-india",
+      title: ["A Wedding in India", "印度的婚礼"],
+      body: `When my friend Priya invited me to her wedding in India, she warned me that it would not be like the weddings I knew. "Bring comfortable shoes," she said, "and come for the whole week." I thought it was a joke. She was not.
+
+The parties began four days before the wedding itself. On the first evening, the women of both families gathered at the house of the bride for the mehndi. Artists painted beautiful patterns on our hands and feet with a brown paste made from a plant. It took hours, and we had to sit still while it dried, but there was music, food and a lot of laughing. The patterns stayed on my hands for two weeks, and strangers in the street smiled when they saw them.
+
+The next day there was a ceremony in which family members covered Priya and her future husband with a yellow paste of turmeric, which is believed to bring good luck and make the skin glow. By the end, everyone was yellow, and the children were chasing each other around the garden.
+
+On the wedding day, the groom arrived on a white horse, surrounded by his family and friends, who were dancing in the street to the sound of drums. It took nearly an hour for them to travel a few hundred metres, because they kept stopping to dance. Then the ceremony began. Priya wore a red dress with gold, and the couple walked seven times around a small fire while a priest spoke. Each circle stood for a promise they were making to each other.
+
+There were more than six hundred guests. Many of them were people Priya had never met: friends of her parents, colleagues of her uncles, neighbours from her grandparents' village. In India, she explained, a wedding is not just the joining of two people, but of two families and their whole communities.
+
+I flew home tired and happy, with a suitcase full of gifts and a phone full of photos. And Priya was right about the shoes.`,
+      names: ["Priya", "India"],
+      glossed: ["mehndi", "paste", "turmeric", "glow", "groom", "priest"],
+      questions: [
+        [
+          ["What did Priya tell the writer to bring?", "普丽娅让作者带什么？"],
+          ["Comfortable shoes", "舒适的鞋"],
+          [
+            ["A gift for each family member", "给每位家人的礼物"],
+            ["A red dress", "一条红裙子"],
+          ],
+          ['"Bring comfortable shoes," she said.', '她说："带上舒服的鞋。"'],
+        ],
+        [
+          ["Why did it take the groom nearly an hour to arrive?", "新郎为什么花了近一个小时才到？"],
+          ["His family and friends kept stopping to dance", "他的家人和朋友不停地停下来跳舞"],
+          [
+            ["His horse did not want to walk", "他的马不肯走"],
+            ["There was too much traffic in the street", "街上车太多"],
+          ],
+          [
+            '"It took nearly an hour for them to travel a few hundred metres, because they kept stopping to dance."',
+            "他们走几百米花了将近一个小时，因为不停地停下来跳舞。",
+          ],
+        ],
+        [
+          ["According to Priya, what is a wedding in India?", "普丽娅说，印度的婚礼是什么？"],
+          ["The joining of two families and their communities", "两个家庭及其整个社区的结合"],
+          [
+            ["A private event for the couple only", "只属于新人的私人活动"],
+            ["A party that lasts one evening", "持续一个晚上的聚会"],
+          ],
+          [
+            '"A wedding is not just the joining of two people, but of two families and their whole communities."',
+            "婚礼不只是两个人的结合，也是两个家庭和他们整个社区的结合。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-culture-learning-to-cook-from-a-grandmother",
+      title: ["Recipes Without Numbers", "没有数字的菜谱"],
+      body: `When Lin moved abroad to study, she missed the cooking of her grandmother more than anything else. On the phone, she asked her how to make her famous braised pork. Her grandmother laughed. "A little soy sauce, some sugar, a piece of ginger," she said. "Cook it until it is ready." Lin asked how much sugar, and for how long. "You will know," her grandmother said.
+
+Many people have had the same experience. In many cultures, family recipes are passed down not in books but in kitchens, from one generation to the next. Grandmothers cook by taste, smell and memory. They do not measure; they know. And when they are gone, their recipes can easily disappear with them.
+
+The next summer, Lin went home and decided to learn in the right way. She stood next to her grandmother in the small kitchen for two weeks, watching everything. Each time her grandmother added a little of something, Lin quickly put it on the kitchen scales before it went into the pan. She used her phone to time every step and wrote it all down in a notebook. Her grandmother thought this was very funny.
+
+It was harder than she expected. Sometimes her grandmother changed the recipe without noticing: a little more salt because the pork was leaner, a few minutes less because the fire was hot. Lin learned that cooking is not just following instructions, but paying attention.
+
+Back abroad, Lin started cooking for her classmates, and they asked her to teach them. She began sharing the recipes online, with short videos of the hands of her grandmother at work and the stories behind each dish. To her surprise, thousands of people followed her. Many wrote to say that they wished they had done the same before their own grandmothers died.
+
+Today, the grandmother of Lin is ninety. She still does not measure anything, but she has started asking Lin to read the notebook to her when she forgets a step. "Now you are teaching me," she says.`,
+      names: ["Lin"],
+      glossed: ["braised", "soy", "ginger", "scales", "leaner"],
+      questions: [
+        [
+          ["How did Lin's grandmother describe her recipe on the phone?", "林的奶奶在电话里怎样描述她的菜谱？"],
+          ["Without exact amounts or times", "没有准确的分量和时间"],
+          [
+            ["With a long list of numbers", "列了一长串数字"],
+            ["By sending a photo of an old cookbook", "发了一张旧菜谱书的照片"],
+          ],
+          [
+            '"A little soy sauce, some sugar, a piece of ginger ... Cook it until it is ready."',
+            '"一点酱油，一些糖，一块姜……煮到好了就行。"',
+          ],
+        ],
+        [
+          ["How did Lin record her grandmother's cooking?", "林怎样记录奶奶的做法？"],
+          ["She weighed everything and timed each step", "她称了每样东西的重量，并给每一步计时"],
+          [
+            ["She asked her grandmother to write a book", "她请奶奶写一本书"],
+            ["She bought the same food in a restaurant", "她在饭馆买同样的菜"],
+          ],
+          [
+            '"Lin quickly put it on the kitchen scales before it went into the pan. She used her phone to time every step."',
+            "林在东西下锅前迅速放到厨房秤上，并用手机给每一步计时。",
+          ],
+        ],
+        [
+          ["What did Lin learn about cooking?", "林对做饭有什么体会？"],
+          ["It is not just following instructions, but paying attention", "它不只是照着做，还要用心观察"],
+          [
+            ["It is impossible without a good cookbook", "没有好菜谱就做不成"],
+            ["It is the same every time if you measure", "只要称量，每次都一样"],
+          ],
+          [
+            '"Lin learned that cooking is not just following instructions, but paying attention."',
+            "林明白了，做饭不只是照着步骤做，还要用心。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

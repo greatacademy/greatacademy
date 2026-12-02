@@ -616,5 +616,53 @@ It is worth the effort. Studies show that people with close friends are happier 
         ],
       ],
     }),
+    passage({
+      id: "b1-relationships-living-with-roommates",
+      title: ["Living with Roommates", "和室友一起生活"],
+      body: `For many young people, leaving home means sharing a flat or a room with people they hardly know. It can be one of the best experiences of your life, or one of the worst.
+
+The most common problems are small ones. Someone leaves dirty dishes in the kitchen for days. Someone eats food that belongs to someone else without asking. Someone plays music late at night when the others want to sleep. None of these things is serious by itself, but if nobody talks about them, they grow. After a few months, people who were friendly at the start may hardly speak to each other.
+
+Students who have shared with success give similar advice. First, talk about the rules at the beginning, before there are any problems. How will you share the cleaning? Will you buy some food together, or keep everything separate? Are guests allowed to stay overnight? It may feel awkward to discuss these things with people you have just met, but it is much harder to discuss them later, when someone is already angry.
+
+Second, when something worries you, say so early, and say it in a kind way. "Could you wash your plates tonight? I need to cook" is much better than leaving an angry note, or saying nothing for weeks and then shouting. Talk about the problem, not about the person: say "the kitchen is very dirty" rather than "you are so lazy".
+
+Third, remember that people are different. Some like a quiet home; others like to have friends round every night. Some are tidy; others hardly notice when things are dirty. Nobody is right or wrong, but everyone needs to give a little.
+
+Many people stay friends with their roommates for life. They remember the conversations late at night, the shared meals and the help they gave each other during difficult times. Living with others teaches you skills you will use in every relationship: how to listen, how to say what you need, and how to accept that other people do things in different ways.`,
+      glossed: ["roommates", "awkward", "overnight"],
+      questions: [
+        [
+          ["Why can small problems become serious?", "小问题为什么会变严重？"],
+          ["If nobody talks about them, they grow", "如果没人说出来，它们就会变大"],
+          [
+            ["Roommates are usually unkind people", "室友通常是不友好的人"],
+            ["The landlord does not like noise", "房东不喜欢噪音"],
+          ],
+          [
+            '"None of these things is serious by itself, but if nobody talks about them, they grow."',
+            "这些事本身都不严重，但如果没人说出来，就会越积越大。",
+          ],
+        ],
+        [
+          ["When is the best time to talk about the rules?", "什么时候讨论规则最好？"],
+          ["At the beginning, before there are any problems", "一开始，还没出问题的时候"],
+          [
+            ["When someone is already angry", "等有人已经生气时"],
+            ["At the end of the first year", "第一年结束时"],
+          ],
+          ['"Talk about the rules at the beginning, before there are any problems."', "一开始、还没有出问题的时候就谈好规则。"],
+        ],
+        [
+          ["What does the writer say about tidy and messy people?", "作者对爱整洁和不爱整洁的人怎么看？"],
+          ["Nobody is right or wrong, but everyone needs to give a little", "没有谁对谁错，但每个人都要让一步"],
+          [
+            ["Tidy people should always live alone", "爱整洁的人应该自己住"],
+            ["Messy people must pay more rent", "不爱整洁的人必须多付房租"],
+          ],
+          ['"Nobody is right or wrong, but everyone needs to give a little."', "没有谁对谁错，但每个人都要做些让步。"],
+        ],
+      ],
+    }),
   ],
 };

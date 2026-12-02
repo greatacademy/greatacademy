@@ -593,5 +593,107 @@ Not everyone agrees that a gap year is a good idea. Some students find it hard t
         ],
       ],
     }),
+    passage({
+      id: "b1-education-the-library-that-came-by-boat",
+      title: ["The Library That Comes by Boat", "坐船来的图书馆"],
+      body: `In parts of Bangladesh, the land floods for several months every year. Roads disappear under the water, and many children cannot reach their schools. For a long time, this meant that they simply stopped learning during the rainy season. Then an architect called Mohammed Rezwan had an idea. If the children could not come to school, the school would go to the children, by boat.
+
+Rezwan had grown up in the area, and he knew the problem well. In 2002, he started an organisation with a small amount of money and one boat. He designed it himself, using the same wood and methods that local boatbuilders had used for centuries, but he added a roof with solar panels. The panels gave the boat electricity for lights and computers, even in villages with no electricity at all.
+
+Every morning, the boat travels along the river and stops at several villages to collect children. When it is full, it stops by the bank, and lessons begin on board. In the afternoon, it takes the children home and collects a second group. Some boats are libraries, with hundreds of books that children and adults can borrow. Others teach farmers new ways of growing food that can survive the floods.
+
+Today, there are dozens of these boats, and they have helped many thousands of children. Girls, in particular, have been helped. In some families, parents did not want their daughters to walk long distances to school, but they are happy for them to study on a boat near their home. Some of the first students have now finished university.
+
+The idea has spread to other countries where floods are common. It is a good example of how a problem can be solved by looking at it in a different way. Rezwan did not try to stop the floods, which was impossible. He accepted them, and he designed a school that could stay on top of the water.`,
+      names: ["Bangladesh", "Mohammed", "Rezwan"],
+      glossed: ["architect", "boatbuilders", "panels"],
+      questions: [
+        [
+          ["Why could many children not go to school in the rainy season?", "为什么许多孩子在雨季不能上学？"],
+          ["The roads disappeared under the flood water", "道路被洪水淹没了"],
+          [
+            ["The schools closed for the harvest", "学校因收割而停课"],
+            ["The teachers went home to their villages", "老师们回村里去了"],
+          ],
+          ['"Roads disappear under the water, and many children cannot reach their schools."', "道路被水淹没，许多孩子到不了学校。"],
+        ],
+        [
+          ["What did Rezwan add to the traditional boats?", "雷兹万给传统的船加了什么？"],
+          ["A roof with solar panels for electricity", "一个装有太阳能板、能发电的顶棚"],
+          [
+            ["A large engine to make them faster", "一台让船更快的大发动机"],
+            ["A kitchen to cook meals for the children", "一个给孩子们做饭的厨房"],
+          ],
+          [
+            '"He added a roof with solar panels. The panels gave the boat electricity for lights and computers."',
+            "他加了一个装有太阳能板的顶棚，为船上的灯和电脑提供电。",
+          ],
+        ],
+        [
+          ["Why have girls in particular benefited?", "为什么女孩尤其受益？"],
+          ["Parents are happy for them to study on a boat near home", "父母愿意让她们在家附近的船上学习"],
+          [
+            ["The boats only teach girls", "船上只教女孩"],
+            ["Girls are better at swimming than boys", "女孩比男孩更会游泳"],
+          ],
+          [
+            '"Parents did not want their daughters to walk long distances to school, but they are happy for them to study on a boat near their home."',
+            "父母不愿女儿走远路上学，却乐意让她们在家附近的船上学习。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-education-why-handwriting-still-matters",
+      title: ["Why Handwriting Still Matters", "为什么手写仍然重要"],
+      body: `In many classrooms today, students type their notes on laptops and tablets, and some schools have stopped teaching joined-up writing completely. Typing is faster, and the notes are easy to search and share. So is there still any reason to write by hand?
+
+A growing amount of research says yes. In a famous study in the United States, students watched a lecture and took notes, some on laptops and some with pen and paper. Later, they took a test on what they had learned. Both groups remembered the facts just as well as each other. But when they were asked questions that needed real understanding, the students who had written by hand did much better.
+
+The researchers think they know why. Typing is so fast that students often copy the words of the speaker exactly, without thinking about them. Writing by hand is slower, so you cannot write everything. You have to listen, decide what is important and put it in your own words. That extra thinking helps you understand and remember.
+
+Other studies have looked at young children who are learning to read. Children who practice writing letters by hand recognise them more quickly than children who practice typing them. Scientists who scanned the brains of these children found that writing by hand made more parts of the brain active at the same time.
+
+This does not mean that computers have no place in the classroom. For long pieces of writing, typing makes it much easier to change and improve your work. Many students also find it hard to read what they have written by hand. And for students with certain difficulties, a computer can be a great help.
+
+The best answer, many teachers say, is to use both. Take notes by hand in lessons, then type them up later if you want. When you are trying to learn something new, pick up a pen. When you need to write a long essay, use the keyboard. Your brain, and perhaps your teachers, will thank you.`,
+      names: ["United", "States"],
+      glossed: ["joined-up", "lecture", "scanned"],
+      questions: [
+        [
+          ["In the study, when did the students who wrote by hand do better?", "在研究中，手写笔记的学生在什么时候表现更好？"],
+          ["When the questions needed real understanding", "当问题需要真正理解时"],
+          [
+            ["When they had to remember simple facts", "当他们要记简单事实时"],
+            ["When they had to type an essay", "当他们要打字写文章时"],
+          ],
+          [
+            '"When they were asked questions that needed real understanding, the students who had written by hand did much better."',
+            "遇到需要真正理解的问题时，手写笔记的学生表现好得多。",
+          ],
+        ],
+        [
+          ["Why does writing by hand help understanding?", "为什么手写有助于理解？"],
+          ["You have to decide what is important and use your own words", "你得判断什么重要，并用自己的话写"],
+          [
+            ["You can copy every word the speaker says", "你可以抄下讲话人说的每个字"],
+            ["It makes your notes easy to search", "它让笔记方便检索"],
+          ],
+          [
+            '"You have to listen, decide what is important and put it in your own words."',
+            "你得认真听，判断什么重要，并用自己的话写下来。",
+          ],
+        ],
+        [
+          ["What do many teachers say is the best answer?", "许多老师认为最好的做法是什么？"],
+          ["Use both handwriting and typing", "手写和打字都用"],
+          [
+            ["Stop using computers in class", "课堂上不再用电脑"],
+            ["Only write by hand from now on", "从现在起只用手写"],
+          ],
+          ['"The best answer, many teachers say, is to use both."', "许多老师说，最好的做法是两者都用。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -604,5 +604,53 @@ The best way to avoid catching a cold is to wash your hands often, especially be
         ],
       ],
     }),
+    passage({
+      id: "b1-health-the-truth-about-breakfast",
+      title: ["Is Breakfast Really the Most Important Meal?", "早餐真的是最重要的一餐吗？"],
+      body: `"Breakfast is the most important meal of the day." Most of us have heard this many times, from parents, teachers and advertisements. But is it true? Scientists have been studying the question for years, and the answer is less simple than you might think.
+
+For a long time, studies seemed to support the idea. Researchers found that people who ate breakfast were usually healthier and thinner than people who did not. But these studies only showed that the two things often go together. They did not prove that breakfast was the cause. People who eat breakfast may also exercise more, smoke less and sleep better. Any of these habits could explain the difference.
+
+When scientists did more careful experiments, in which they asked one group to eat breakfast and another to skip it, the results were less clear. For adults, eating breakfast did not seem to help them lose weight. In fact, the breakfast group often ate slightly more food over the whole day. Some people feel hungry in the morning and work better after eating; others are not hungry at all and feel fine until lunch.
+
+For children and teenagers, however, the picture is different. Several studies have found that children who eat a good breakfast concentrate better in class and do better in tests, especially in the late morning. Their brains are still growing and need a regular supply of energy. This is why many schools around the world give free breakfast to students who might otherwise come to school hungry.
+
+What you eat matters as much as whether you eat. A bowl of sweet cereal or a cake gives you energy quickly, but you feel tired an hour later. Eggs, whole grains, yoghurt and fruit keep you full for longer.
+
+So the best advice is to listen to your body. If you are hungry in the morning, eat a healthy breakfast. If you are not, you do not need to force yourself. But if you are a student, try not to start the school day on an empty stomach.`,
+      glossed: ["cereal", "grains", "yoghurt"],
+      questions: [
+        [
+          ["Why did early studies not prove that breakfast makes people healthy?", "为什么早期的研究没有证明早餐让人健康？"],
+          ["People who eat breakfast may also have other healthy habits", "吃早餐的人可能也有其他健康习惯"],
+          [
+            ["The studies only looked at children", "那些研究只观察了儿童"],
+            ["The people in the studies did not tell the truth", "研究中的人没有说实话"],
+          ],
+          [
+            '"People who eat breakfast may also exercise more, smoke less and sleep better. Any of these habits could explain the difference."',
+            "吃早餐的人可能也运动更多、抽烟更少、睡得更好，这些习惯都可以解释这种差别。",
+          ],
+        ],
+        [
+          ["What did careful experiments find about adults and breakfast?", "细致的实验对成人吃早餐有什么发现？"],
+          ["Eating breakfast did not help them lose weight", "吃早餐并没有帮他们减肥"],
+          [
+            ["Adults who ate breakfast lost a lot of weight", "吃早餐的成人瘦了很多"],
+            ["Adults who skipped breakfast became ill", "不吃早餐的成人生病了"],
+          ],
+          ['"For adults, eating breakfast did not seem to help them lose weight."', "对成人来说，吃早餐似乎并不能帮助减肥。"],
+        ],
+        [
+          ["Why is breakfast more important for children?", "为什么早餐对孩子更重要？"],
+          ["Their growing brains need a regular supply of energy", "他们正在发育的大脑需要稳定的能量供应"],
+          [
+            ["They do not eat lunch at school", "他们在学校不吃午饭"],
+            ["Children are always hungrier than adults", "孩子总是比大人更饿"],
+          ],
+          ['"Their brains are still growing and need a regular supply of energy."', "他们的大脑还在发育，需要稳定的能量供应。"],
+        ],
+      ],
+    }),
   ],
 };

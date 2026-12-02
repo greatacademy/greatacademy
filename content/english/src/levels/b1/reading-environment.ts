@@ -618,5 +618,51 @@ In parts of China, where bees almost disappeared in some areas, farmers have had
         ],
       ],
     }),
+    passage({
+      id: "b1-environment-fast-fashion-and-the-river",
+      title: ["The River That Changes Colour", "会变色的河"],
+      body: `In some towns where clothes are made, people say that you can tell which colour will be in fashion next season by looking at the river. When the factories are dyeing jeans, the water turns dark blue. When pink is popular, the river turns pink. It sounds like a joke, but it is a serious problem.
+
+The fashion industry is one of the industries that use the most water in the world. Growing cotton needs huge amounts of it: making a single pair of jeans can use several thousand litres, from the field to the shop. Dyeing and washing the material uses more, and in places where the rules are weak or not followed, the dirty water from factories goes straight into rivers. It contains chemicals that can kill fish and harm the people who use the water for drinking, washing and growing food.
+
+The problem has grown with "fast fashion". Clothes have become so cheap that many people buy far more than they need. They wear some things only a few times before they throw them away, because they are out of fashion or have lost their shape. Every second, the equivalent of a truck full of clothes is burned or put under the ground somewhere in the world.
+
+Some companies are trying to change. They are developing ways to dye material using much less water, and they are cleaning the water from their factories before it goes back into rivers. Some sell clothes made from recycled materials, or they collect old clothes from customers to make new ones.
+
+But many experts say that the biggest change must come from us. The best piece of clothes for the planet is the one you already have. Buying a smaller number of things of better quality, repairing them when they are damaged, and buying used clothes can all make a real difference. Before you buy something new, ask yourself a simple question: will I wear this at least thirty times? If the answer is no, perhaps the river would be happier if you left it in the shop.`,
+      glossed: ["dyeing", "dye", "equivalent", "environmentally"],
+      questions: [
+        [
+          ["What can people tell by looking at the river, according to the joke?", "根据那个笑话，人们看河能知道什么？"],
+          ["Which colour will be fashionable next", "下一季流行什么颜色"],
+          [
+            ["How many factories there are in the town", "镇上有多少工厂"],
+            ["Whether it will rain the next day", "第二天会不会下雨"],
+          ],
+          ['"You can tell which colour will be in fashion next season by looking at the river."', "看看河水，就知道下一季会流行什么颜色。"],
+        ],
+        [
+          ["Why does dirty water from factories harm people?", "工厂的脏水为什么危害人们？"],
+          ["It contains chemicals and people use the water for drinking and farming", "它含有化学物质，而人们用这水饮用和种地"],
+          [
+            ["It makes the river too warm for swimming", "它让河水太热不能游泳"],
+            ["It turns people's clothes blue", "它把人们的衣服染成蓝色"],
+          ],
+          [
+            '"It contains chemicals that can kill fish and harm the people who use the water for drinking, washing and growing food."',
+            "它含有能杀死鱼、危害用这水饮用、洗涤和种地的人的化学物质。",
+          ],
+        ],
+        [
+          ["What question does the writer suggest asking before buying clothes?", "作者建议买衣服前问自己什么问题？"],
+          ["Will I wear this at least thirty times?", "我会至少穿它三十次吗？"],
+          [
+            ["Is this the cheapest shop in town?", "这是城里最便宜的店吗？"],
+            ["Is this colour in fashion this season?", "这个颜色本季流行吗？"],
+          ],
+          ['"Will I wear this at least thirty times?"', "我会至少穿它三十次吗？"],
+        ],
+      ],
+    }),
   ],
 };

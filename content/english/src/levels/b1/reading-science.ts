@@ -611,5 +611,60 @@ These methods have changed our understanding of history. They have shown that so
         ],
       ],
     }),
+    passage({
+      id: "b1-science-how-birds-find-their-way",
+      title: ["How Birds Find Their Way", "鸟儿怎样认路"],
+      body: `Every autumn, billions of birds leave their summer homes and fly south for the winter. Some travel thousands of kilometres, across mountains, deserts and oceans, and then return to exactly the same place in spring. A small bird that weighs less than a coin may fly from Europe to Africa and back again. How do they find their way without maps?
+
+Scientists have discovered that birds use several different methods, rather like a pilot who checks more than one instrument. One is the sun. During the day, birds can use the position of the sun to tell which direction is south, and they can even allow for the way the sun moves across the sky.
+
+Many birds fly at night, so they cannot use the sun. Instead, they use the stars. In a famous experiment, scientists put young birds in a planetarium, a building where pictures of the night sky are shown above your head. When the scientists turned the picture of the sky around, the birds changed the direction they were trying to fly.
+
+Perhaps the most amazing method is that birds can sense the magnetic field of the Earth, the force that we cannot see that makes a compass point north. Scientists still do not completely understand how they do it. One idea is that special cells in the eyes of birds respond to the magnetic field, so that birds may actually be able to see it as a pattern of light and dark.
+
+Birds also use their memory. As they get older and make the journey more times, they learn to recognise rivers, coasts and mountains, just as we recognise the roads near our home. Some seabirds even seem to use smell to find their way across the open ocean.
+
+But modern life creates new dangers for travelling birds. Bright city lights at night can make them lose their way, and many die by flying into glass windows. Some cities now turn off lights they do not need during the busiest weeks of the year to help them pass in safety.`,
+      names: ["Europe", "Africa", "Earth"],
+      glossed: ["planetarium", "magnetic", "compass", "seabirds"],
+      questions: [
+        [
+          ["How do birds that fly at night find their way?", "夜间飞行的鸟怎样认路？"],
+          ["They use the stars", "它们利用星星"],
+          [
+            ["They follow the sun", "它们跟着太阳"],
+            ["They follow other kinds of birds", "它们跟着别的鸟"],
+          ],
+          [
+            '"Many birds fly at night, so they cannot use the sun. Instead, they use the stars."',
+            "许多鸟在夜间飞行，不能利用太阳，于是利用星星。",
+          ],
+        ],
+        [
+          ["What happened in the planetarium experiment?", "天文馆实验中发生了什么？"],
+          ["The birds changed direction when the sky picture was turned", "星空图转动后，鸟改变了方向"],
+          [
+            ["The birds fell asleep under the stars", "鸟在星空下睡着了"],
+            ["The birds flew out of the building", "鸟飞出了大楼"],
+          ],
+          [
+            '"When the scientists turned the picture of the sky around, the birds changed the direction they were trying to fly."',
+            "科学家把星空图转过来后，鸟就改变了想飞的方向。",
+          ],
+        ],
+        [
+          ["How are some cities helping birds?", "一些城市怎样帮助鸟类？"],
+          ["By turning off lights during the busiest weeks", "在鸟类迁徙最繁忙的几周关掉灯光"],
+          [
+            ["By building houses for birds on every street", "在每条街上为鸟建房子"],
+            ["By painting all windows black", "把所有窗户涂成黑色"],
+          ],
+          [
+            '"Some cities now turn off lights they do not need during the busiest weeks of the year to help them pass in safety."',
+            "一些城市在一年中最繁忙的几周关掉不必要的灯光，帮助鸟类安全飞过。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

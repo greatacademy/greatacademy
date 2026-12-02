@@ -612,5 +612,59 @@ Experts say that young people should remember that what they see online is usual
         ],
       ],
     }),
+    passage({
+      id: "b1-media-radio-is-not-dead",
+      title: ["Radio Is Not Dead", "广播没有死"],
+      body: `When television arrived in about 1950, many people said that radio would soon disappear. They said the same thing again when the internet arrived, and again when smartphones and streaming services became popular. Yet radio is still here. In many countries, more than eight out of ten adults listen to the radio every week. How has this old technology survived?
+
+One reason is that radio is easy to enjoy while doing other things. You cannot watch television while you are driving, cooking or working in a shop, but you can listen to the radio. It keeps people company during long, lonely hours, and many people say that a familiar voice on the radio feels like a friend.
+
+Another reason is that radio is live. A playlist on your phone is chosen by a computer, but a radio presenter can talk about what is happening right now: the traffic, the weather, the news or a message from someone who is listening. Many local stations know their audience very well, and they talk about the problems and events of their own town.
+
+Radio is also extremely important in emergencies. When there is a storm, an earthquake or a flood, electricity and the internet often stop working. But a simple radio with batteries still works, and it can tell people where to find help and what to do. For this reason, governments in many countries advise families to keep one at home.
+
+In poorer parts of the world, radio is often the main source of news and education. It is cheap, it does not need reading skills, and it can reach villages far from any road. During the pandemic, when schools closed, some countries used radio to teach lessons to children who had no computer or internet at home.
+
+Radio has also changed with the times. Today, many people listen to their favourite stations on their phones, and the line between radio and podcasts is becoming less clear. The technology may change, but it seems that people will always enjoy the sound of a human voice telling them about the world.`,
+      glossed: ["streaming", "playlist", "presenter", "pandemic"],
+      questions: [
+        [
+          ["Why does radio fit easily into people's lives?", "为什么广播很容易融入人们的生活？"],
+          ["You can listen while driving, cooking or working", "可以一边开车、做饭或工作一边听"],
+          [
+            ["It is always better than television", "它总比电视好"],
+            ["It only plays the music you choose", "它只播放你选的音乐"],
+          ],
+          [
+            '"You cannot watch television while you are driving, cooking or working in a shop, but you can listen to the radio."',
+            "开车、做饭或在店里工作时不能看电视，但可以听广播。",
+          ],
+        ],
+        [
+          ["Why is radio important in an emergency?", "为什么广播在紧急情况下很重要？"],
+          ["A radio with batteries works when electricity and the internet stop", "电和网络中断时，用电池的收音机仍能工作"],
+          [
+            ["Radio stations send people to help", "电台会派人去帮忙"],
+            ["The government owns all the radio stations", "政府拥有所有电台"],
+          ],
+          [
+            '"A simple radio with batteries still works, and it can tell people where to find help."',
+            "一台简单的电池收音机仍能工作，告诉人们去哪里求助。",
+          ],
+        ],
+        [
+          ["How did some countries use radio when schools closed?", "学校关闭时，一些国家怎样利用广播？"],
+          ["To teach lessons to children without computers or internet", "给没有电脑或网络的孩子上课"],
+          [
+            ["To play music to make children happy", "播放音乐让孩子开心"],
+            ["To tell parents when schools would open", "告诉家长学校何时开学"],
+          ],
+          [
+            '"Some countries used radio to teach lessons to children who had no computer or internet at home."',
+            "一些国家用广播给家里没有电脑或网络的孩子上课。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
