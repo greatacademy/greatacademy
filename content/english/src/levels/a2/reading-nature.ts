@@ -598,5 +598,101 @@ Many traditional festivals in China, like the Lantern Festival, happen on the ni
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-when-the-ground-shakes",
+      title: ["When the Ground Shakes", "地面摇晃时"],
+      body: `The ground under our feet feels very strong. But the outside of the Earth is not one piece. It is made of huge pieces of rock that move very, very slowly. Sometimes two pieces push against each other for many years. Then suddenly they move, and the ground shakes. This is an earthquake.
+
+Most earthquakes are small, and people do not even feel them. But big earthquakes can break roads and bridges and make houses fall down. They can also cause huge waves in the sea.
+
+Nobody can say exactly when an earthquake will happen. So it is important to know what to do. Many schools in China practice this every year.
+
+If you are inside when the ground starts to shake, do not run outside. Get down on the floor. Go under a strong table or desk and hold on to it. Keep away from windows and glass. If there is no table, sit next to an inside wall and cover your head with your arms.
+
+When the shaking stops, walk out carefully to an open place, away from tall houses, trees and electric lines. Do not use the lift. Listen to your teachers or other adults, and wait for news.`,
+      questions: [
+        [
+          ["What causes an earthquake?", "地震是怎样发生的？"],
+          ["Huge pieces of rock suddenly move", "巨大的岩块突然移动"],
+          [
+            ["Big waves hit the land", "大浪冲击陆地"],
+            ["Strong winds blow over the ground", "大风吹过地面"],
+          ],
+          [
+            '"Sometimes two pieces push against each other for many years. Then suddenly they move, and the ground shakes."',
+            "有时两块岩石互相挤压很多年，然后突然移动，地面就摇晃起来。",
+          ],
+        ],
+        [
+          ["What should you do inside when the ground starts to shake?", "在室内时地面开始摇晃，应该怎么做？"],
+          ["Get under a strong table and hold on to it", "躲到结实的桌子下面并抓牢"],
+          [
+            ["Run outside as fast as you can", "尽快跑到外面"],
+            ["Stand next to a window", "站到窗户旁边"],
+          ],
+          [
+            '"Do not run outside. Get down on the floor. Go under a strong table or desk and hold on to it."',
+            "不要往外跑，趴到地上，躲到结实的桌子下面抓牢。",
+          ],
+        ],
+        [
+          ["Where should you go after the shaking stops?", "摇晃停止后应该去哪里？"],
+          ["To an open place away from tall houses and trees", "到远离高楼和树木的空地"],
+          [
+            ["Into the lift to go down quickly", "坐电梯快速下楼"],
+            ["Back to your desk to study", "回到桌前学习"],
+          ],
+          [
+            '"When the shaking stops, walk out carefully to an open place, away from tall houses, trees and electric lines."',
+            "摇晃停止后，小心走到远离高楼、树木和电线的空地上。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-tree-planting-day",
+      title: ["Tree Planting Day", "植树节"],
+      body: `In China, March the twelfth is Tree Planting Day. It has been a special day since 1979. Every spring, millions of people, including many students, go out to plant trees.
+
+Why are trees so important? First, they clean the air. They take in some of the gas that cars and factories make, and they give out the clean air that we need. Second, trees protect the soil. Their roots hold the soil, so wind and rain cannot easily carry it away. Third, they are homes for birds, insects and many other animals. And on a hot summer day, it is much cooler under a tree.
+
+Last March, my class planted trees on a hill outside our city. Each group of four students had one young tree, some tools and water. First, we dug a deep hole. Then we put the tree in carefully and filled the hole with soil. We pushed the soil down hard with our feet. Finally, we gave the tree lots of water.
+
+Our teacher told us to write our names on a small card and tie it to our tree. "Come back and visit it," she said. "Trees grow slowly, but they can live for a hundred years."
+
+I am going to visit my tree every spring.`,
+      questions: [
+        [
+          ["When is Tree Planting Day in China?", "中国的植树节是哪一天？"],
+          ["March the twelfth", "三月十二日"],
+          [
+            ["April the first", "四月一日"],
+            ["October the first", "十月一日"],
+          ],
+          ['"In China, March the twelfth is Tree Planting Day."', "在中国，三月十二日是植树节。"],
+        ],
+        [
+          ["How do trees protect the soil?", "树怎样保护土壤？"],
+          ["Their roots hold the soil", "它们的根抓住土壤"],
+          [
+            ["Their leaves cover the soil", "它们的叶子盖住土壤"],
+            ["They stop the rain from falling", "它们阻止下雨"],
+          ],
+          ['"Their roots hold the soil, so wind and rain cannot easily carry it away."', "树根抓住土壤，风雨就不容易把它带走。"],
+        ],
+        [
+          ["What did the students tie to their trees?", "学生们在树上系了什么？"],
+          ["A card with their names", "写有自己名字的卡片"],
+          [
+            ["A bottle of water", "一瓶水"],
+            ["A small red flag", "一面小红旗"],
+          ],
+          [
+            '"Our teacher told us to write our names on a small card and tie it to our tree."',
+            "老师让我们把名字写在小卡片上，系在我们的树上。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

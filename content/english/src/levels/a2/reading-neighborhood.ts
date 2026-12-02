@@ -604,5 +604,104 @@ Now people stop to take photos. Nobody writes rude words on it any more. "It is 
         ],
       ],
     }),
+    passage({
+      id: "a2-neighborhood-dancing-in-the-square",
+      title: ["Dancing in the Square", "广场舞"],
+      body: `Every evening at seven o'clock, the square near our apartment fills with music. About fifty women, and a few men, stand in rows and dance together. Most of them are over fifty years old. This is square dancing, and it is very popular in China.
+
+My grandma is one of them. She started two years ago, after she stopped working. "At first I only watched," she told me. "I was shy. But the other women asked me to join, and now they are my best friends."
+
+The group has a leader called Mrs. Zhao. She chooses the music and teaches the new dances. Some dances are slow and traditional. Others use fast, modern songs.
+
+Grandma says the dancing is good for her body and her mind. Her legs are stronger, and she sleeps better. She also has to remember lots of moves.
+
+Not everyone in the neighborhood was happy at first. Some young people said the music was too loud when they wanted to study or sleep. So the group had a meeting with the neighbors. Now they play the music more quietly, and they always stop at eight o'clock.
+
+Last week, Grandma taught me a dance. I was terrible, and all the women laughed. But it was a lot of fun.`,
+      names: ["Zhao"],
+      questions: [
+        [
+          ["How did Grandma start square dancing?", "奶奶是怎样开始跳广场舞的？"],
+          ["She watched at first, and then the women asked her to join", "她起初只是看，后来那些阿姨邀请她加入"],
+          [
+            ["Mrs. Zhao was her teacher at school", "赵阿姨是她上学时的老师"],
+            ["Her doctor told her to dance", "医生让她跳舞"],
+          ],
+          ['"At first I only watched ... But the other women asked me to join."', "起初我只是看……可是其他阿姨邀请我加入。"],
+        ],
+        [
+          ["What does Mrs. Zhao do?", "赵阿姨负责什么？"],
+          ["She chooses the music and teaches new dances", "她选音乐、教新舞"],
+          [
+            ["She plays the music on a piano", "她弹钢琴伴奏"],
+            ["She tells the group when to go home", "她通知大家什么时候回家"],
+          ],
+          ['"She chooses the music and teaches the new dances."', "她挑选音乐，教新的舞蹈。"],
+        ],
+        [
+          ["How did the group solve the problem with the neighbors?", "舞蹈队怎样解决了和邻居的问题？"],
+          ["They play the music more quietly and stop at eight", "他们把音乐放小声，八点就停"],
+          [
+            ["They moved to another square", "他们换了一个广场"],
+            ["They stopped dancing for a month", "他们停跳了一个月"],
+          ],
+          [
+            '"Now they play the music more quietly, and they always stop at eight o\'clock."',
+            "现在他们把音乐放得小声些，而且总在八点停下。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighborhood-the-man-who-fixes-bikes",
+      title: ["The Man Who Fixes Bikes", "修自行车的人"],
+      body: `On the corner of our street, under a big tree, there is a small table with lots of tools on it. This is where Mr. Qian fixes bikes. He has worked in the same place for more than thirty years.
+
+He does not have a shop. He only has his table, a small chair, a box of tools and an old umbrella for rainy days. But everyone in the neighborhood knows him. When a bike has a problem, people say, "Take it to Mr. Qian."
+
+He can fix almost anything. Last week, there was a hole in the back wheel of my bike. Mr. Qian put the wheel in a bowl of water and looked for the place where the air came out. In five minutes, he found the hole and fixed it. He only asked for a few coins.
+
+People often stop to talk to him while he works. Children ask him to fix their toys, and he often does it for free.
+
+Last month, there was a problem. The city wanted to move small businesses away from the street. But many neighbors wrote letters to help Mr. Qian. In the end, he could stay.
+
+"This corner is my home," he says. "And these people are my family."`,
+      names: ["Qian"],
+      questions: [
+        [
+          ["What does Mr. Qian use when it rains?", "下雨时钱师傅用什么？"],
+          ["An old umbrella", "一把旧伞"],
+          [
+            ["A small shop", "一间小店"],
+            ["The big tree only", "只靠那棵大树"],
+          ],
+          [
+            '"He only has his table, a small chair, a box of tools and an old umbrella for rainy days."',
+            "他只有一张桌子、一把小椅子、一箱工具和一把下雨天用的旧伞。",
+          ],
+        ],
+        [
+          ["How did Mr. Qian find the hole in the wheel?", "钱师傅是怎样找到车轮上的洞的？"],
+          ["He put the wheel in water and looked for air coming out", "他把车轮放进水里，找漏气的地方"],
+          [
+            ["He listened to the wheel carefully", "他仔细听车轮的声音"],
+            ["He asked the writer where it was", "他问作者洞在哪里"],
+          ],
+          [
+            '"Mr. Qian put the wheel in a bowl of water and looked for the place where the air came out."',
+            "钱师傅把车轮放进一盆水里，找漏气的地方。",
+          ],
+        ],
+        [
+          ["Why could Mr. Qian stay on the corner?", "钱师傅为什么能留在街角？"],
+          ["Many neighbors wrote letters to help him", "许多邻居写信帮他"],
+          [
+            ["He opened a real shop", "他开了一家真正的店"],
+            ["The city gave him a prize", "市里给他颁了奖"],
+          ],
+          ['"But many neighbors wrote letters to help Mr. Qian. In the end, he could stay."', "但许多邻居写信帮钱师傅，最后他得以留下。"],
+        ],
+      ],
+    }),
   ],
 };

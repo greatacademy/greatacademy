@@ -595,5 +595,102 @@ You can help animals in winter too. Put out water and seeds for birds, and never
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-elephants-remember",
+      title: ["Elephants Remember", "大象记性好"],
+      body: `There is an old saying in English: "An elephant never forgets." It is almost true.
+
+Elephants are the biggest animals on land. They have very big brains, and they are very clever. They live in big families of mothers, daughters, aunts and babies. The leader of the family is usually the oldest mother. Sometimes she is fifty or sixty years old.
+
+The old leader remembers a lot. In the dry season, there is no rain for months. But she knows where to find water. She may take her family to a lake or a river far away. She was there years before. So families with old leaders live through hard years better.
+
+They also remember friends. They know the voices of other elephants, even after many years. This helps them find each other again.
+
+They also seem to feel sad, just like us. When one of the family dies, the others often stay near the body for a long time. They touch it and stand quietly next to it. It looks as if they want to say goodbye.
+
+Today, people in many countries are working hard to keep elephants safe and to protect the places where they live.`,
+      questions: [
+        [
+          ["Who is usually the leader of an elephant family?", "象群的首领通常是谁？"],
+          ["The oldest mother", "最年长的母象"],
+          [
+            ["The biggest father", "最大的公象"],
+            ["The youngest baby", "最小的幼象"],
+          ],
+          ['"The leader of the family is usually the oldest mother."', "象群的首领通常是最年长的母象。"],
+        ],
+        [
+          ["How does the old leader help her family in the dry season?", "旱季时，年长的首领怎样帮助象群？"],
+          ["She remembers where to find water", "她记得哪里能找到水"],
+          [
+            ["She digs a new river", "她挖出一条新河"],
+            ["She finds new friends for them", "她为它们找新朋友"],
+          ],
+          [
+            '"In the dry season, there is no rain for months. But she knows where to find water."',
+            "旱季几个月不下雨时，她记得到哪里找水。",
+          ],
+        ],
+        [
+          ["What do elephants often do when one of the family dies?", "象群中有一员死去时，大象们常常怎么做？"],
+          ["They stay near the body for a long time", "它们在遗体旁待很久"],
+          [
+            ["They leave at once and never come back", "它们马上离开，再也不回来"],
+            ["They call other families with loud voices", "它们大声呼唤别的象群"],
+          ],
+          [
+            '"When one of the family dies, the others often stay near the body for a long time."',
+            "象群中有一员死去时，其他大象常在遗体旁待很长时间。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-dogs-that-help-blind-people",
+      title: ["Dogs That Help Blind People", "帮助盲人的狗"],
+      body: `Most dogs are pets. But some dogs have important jobs. One of the most important is helping people who are blind.
+
+These dogs are called guide dogs. A guide dog walks next to its owner and helps him or her to stay safe. It stops before steps and roads. It walks around things in the way, like bikes or holes. It can also find doors and seats.
+
+Not every dog can become a guide dog. The dog must be calm, clever, healthy and friendly. When a puppy is about two months old, it goes to live with a volunteer family for about a year. The family teaches it to be polite and calm in busy places, like markets, buses and restaurants.
+
+Then the dog goes to a special school. There, teachers train it for many months. Many dogs do not finish the training, and only the best ones become guide dogs.
+
+If you see a guide dog at work, do not touch it, call it or give it food. The dog needs to focus on its job. The safety of its owner depends on it.
+
+A guide dog usually works for seven or eight years. Then it stops working and lives a quiet life as a pet.`,
+      questions: [
+        [
+          ["What does a guide dog do for its owner?", "导盲犬为主人做什么？"],
+          ["It helps its owner to stay safe", "它帮助主人保证安全"],
+          [
+            ["It reads letters to its owner", "它给主人读信"],
+            ["It cooks food for its owner", "它给主人做饭"],
+          ],
+          ['"A guide dog walks next to its owner and helps him or her to stay safe."', "导盲犬走在主人身边，帮助主人保证安全。"],
+        ],
+        [
+          ["What does the volunteer family teach the puppy?", "志愿者家庭教小狗什么？"],
+          ["To be polite and calm in busy places", "在热闹的地方要有礼貌、保持安静"],
+          [
+            ["To find doors and seats", "找门和座位"],
+            ["To stop before roads", "在马路前停下"],
+          ],
+          [
+            '"The family teaches it to be polite and calm in busy places, like markets, buses and restaurants."',
+            "这家人教它在集市、公交车和餐馆等热闹的地方保持礼貌和安静。",
+          ],
+        ],
+        [
+          ["Why should you not touch a guide dog at work?", "为什么不要摸正在工作的导盲犬？"],
+          ["It needs to focus on its job", "它需要专心工作"],
+          [
+            ["It may bite you", "它可能会咬你"],
+            ["It is very ill", "它病得很重"],
+          ],
+          ['"The dog needs to focus on its job. The safety of its owner depends on it."', "狗需要专心工作，主人的安全全靠它。"],
+        ],
+      ],
+    }),
   ],
 };

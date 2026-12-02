@@ -605,5 +605,97 @@ Today, China sells more electric cars than any other country in the world.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-technology-a-robot-car-on-mars",
+      title: ["A Robot Car on Mars", "火星上的机器人车"],
+      body: `Mars is the red planet next to the Earth. No human has ever been there. It is too far, too cold and too dangerous. But for many years, scientists have sent robots there to explore it.
+
+The trip to Mars takes about seven months. When a robot arrives, it has to come down to the ground very carefully. Then it drives slowly across the ground on six wheels, like a small car. It takes photos, studies rocks and soil, and sends information back to the Earth.
+
+In 2021, China sent its first robot car to Mars. Its name is Zhurong, after an old Chinese god of fire. It gets its power from the sun.
+
+Driving a robot on Mars is not easy. Mars is so far away that a message from the Earth can take up to twenty minutes to arrive. So the people who control the robot cannot drive it like a toy car. They must send their plans and then wait. The robot must also make some choices by itself, for example how to go around a big rock.
+
+Robots like Zhurong have taught us a lot about Mars. They have found signs that there was water on Mars long ago. Maybe one day, people will follow them there.`,
+      names: ["Mars", "Zhurong"],
+      questions: [
+        [
+          ["How long does the trip to Mars take?", "去火星要多长时间？"],
+          ["About seven months", "大约七个月"],
+          [
+            ["About seven days", "大约七天"],
+            ["About twenty minutes", "大约二十分钟"],
+          ],
+          ['"The trip to Mars takes about seven months."', "去火星的旅程大约需要七个月。"],
+        ],
+        [
+          ["Why can people not drive the robot like a toy car?", "人们为什么不能像开玩具车那样驾驶这个机器人？"],
+          ["A message from the Earth can take up to twenty minutes to arrive", "地球发出的信息最多要二十分钟才能到达"],
+          [
+            ["The robot has no wheels", "机器人没有轮子"],
+            ["The robot is too heavy to move", "机器人太重了，开不动"],
+          ],
+          [
+            '"A message from the Earth can take up to twenty minutes to arrive. So the people who control the robot cannot drive it like a toy car."',
+            "地球发的信息最多要二十分钟才能到达，所以控制机器人的人不能像开玩具车那样开它。",
+          ],
+        ],
+        [
+          ["What have robots like Zhurong found?", "祝融号这样的机器人发现了什么？"],
+          ["Signs that there was water on Mars long ago", "火星很久以前有水的迹象"],
+          [
+            ["People living on Mars", "生活在火星上的人"],
+            ["Trees and plants on Mars", "火星上的树和植物"],
+          ],
+          ['"They have found signs that there was water on Mars long ago."', "它们发现了火星很久以前有水的迹象。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-technology-my-first-computer-game",
+      title: ["My First Computer Game", "我的第一个电脑游戏"],
+      body: `Last term, our computer teacher, Mr. Wu, said, "Today, you are not going to play games. You are going to make one."
+
+We used a free program called Scratch. In Scratch, you do not need to type difficult computer words. Instead, you move blocks of different colors on the screen and put them together, like pieces of a puzzle. Each block tells the computer to do one thing, like "move ten steps" or "say hello".
+
+My game was about a cat that catches fish. First, I chose a cat and drew some fish. Then I used blocks to make the cat move left and right when I used the keys. Next, I made the fish fall from the top of the screen. Every time the cat touched a fish, the score went up by one.
+
+It did not work the first time. The fish fell through the cat, and the score did not change. I wanted to give up. But Mr. Wu said, "Every program has mistakes at first. Finding them is part of the job." I checked my blocks one by one and found the problem. I had put one block in the wrong place.
+
+When my game finally worked, I felt like an inventor. My little brother played it for an hour.`,
+      names: ["Wu", "Scratch"],
+      questions: [
+        [
+          ["How do you tell the computer what to do in Scratch?", "在Scratch里怎样告诉电脑做什么？"],
+          ["You put blocks together on the screen", "在屏幕上把积木块拼在一起"],
+          [
+            ["You type difficult computer words", "输入难懂的电脑语言"],
+            ["You speak to the computer", "对着电脑说话"],
+          ],
+          [
+            '"Instead, you move blocks of different colors on the screen and put them together, like pieces of a puzzle."',
+            "你只要在屏幕上移动不同颜色的积木块，像拼图一样把它们拼起来。",
+          ],
+        ],
+        [
+          ["What was the problem with the game at first?", "游戏一开始出了什么问题？"],
+          ["The fish fell through the cat and the score did not change", "鱼从猫身上穿过去，分数也不变"],
+          [
+            ["The cat could not move at all", "猫完全动不了"],
+            ["The fish did not fall from the top", "鱼没有从上面掉下来"],
+          ],
+          ['"The fish fell through the cat, and the score did not change."', "鱼从猫身上穿了过去，分数也没变。"],
+        ],
+        [
+          ["What did Mr. Wu say about mistakes?", "吴老师怎么看待错误？"],
+          ["Every program has them at first, and finding them is part of the job", "每个程序起初都有错误，找出它们是工作的一部分"],
+          [
+            ["Good students never make mistakes", "好学生从不犯错"],
+            ["It is better to start again than to look for mistakes", "与其找错不如重做"],
+          ],
+          ['"Every program has mistakes at first. Finding them is part of the job."', "每个程序一开始都有错误，找出它们是工作的一部分。"],
+        ],
+      ],
+    }),
   ],
 };

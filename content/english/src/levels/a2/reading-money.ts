@@ -590,5 +590,95 @@ By noon, Lucy had sold almost everything and made thirty-five dollars. She used 
         ],
       ],
     }),
+    passage({
+      id: "a2-money-a-cake-sale-for-books",
+      title: ["A Cake Sale for Books", "为买书办的蛋糕义卖"],
+      body: `In March, our teacher, Miss Brown, told us about a small school in the mountains. The school had no library, and the children there had very few books. "Can we help them?" she asked.
+
+We decided to have a cake sale. Everyone in our class would make or bring something to sell. Then we would use the money to buy books for the school.
+
+The week before the sale was busy. We made signs and put them up around our school. On Thursday evening, many of us baked at home with our parents. I made chocolate cookies with my dad. My friend Amy made lemon cakes, and Tom made rice cakes with his grandma.
+
+The sale was on Friday at lunch. We put everything on three long tables in the hall. At first only a few students came, but soon there was a long line. Teachers came too. The head teacher bought six lemon cakes! By the end of lunch, there was nothing left on the tables.
+
+When we counted the money, we had three hundred and twenty dollars. A bookstore gave us a discount, so we bought more than eighty books.
+
+A month later, we got a letter from the school in the mountains, with photos of the children reading our books.`,
+      names: ["Brown", "Amy", "Tom"],
+      questions: [
+        [
+          ["Why did the class have a cake sale?", "这个班为什么办蛋糕义卖？"],
+          ["To buy books for a school with no library", "为一所没有图书馆的学校买书"],
+          [
+            ["To pay for a class trip to the mountains", "为去山里的班级旅行筹钱"],
+            ["To buy a present for Miss Brown", "给布朗老师买礼物"],
+          ],
+          [
+            '"The school had no library ... Then we would use the money to buy books for the school."',
+            "那所学校没有图书馆……我们会用这笔钱给那所学校买书。",
+          ],
+        ],
+        [
+          ["Who bought six lemon cakes?", "谁买了六个柠檬蛋糕？"],
+          ["The head teacher", "校长"],
+          [
+            ["Amy", "艾米"],
+            ["Miss Brown", "布朗老师"],
+          ],
+          ['"The head teacher bought six lemon cakes!"', "校长买了六个柠檬蛋糕！"],
+        ],
+        [
+          ["How could they buy more than eighty books?", "他们怎么能买到八十多本书？"],
+          ["A bookstore gave them a discount", "一家书店给了他们折扣"],
+          [
+            ["The school in the mountains sent them money", "山里的学校给他们寄了钱"],
+            ["Each student brought a book from home", "每个学生从家里带了一本书"],
+          ],
+          ['"A bookstore gave us a discount, so we bought more than eighty books."', "一家书店给了我们折扣，所以我们买了八十多本书。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-my-first-bank-account",
+      title: ["My First Bank Account", "我的第一个银行账户"],
+      body: `When I turned ten, my parents took me to the bank to open my first bank account. I was a little nervous. I thought banks were only for adults.
+
+A friendly woman at the bank helped us. She asked my name and my birthday, and my mom showed some papers. Then she gave me a small bank card with my name on it. "Now you have your own account," she said. "You can put money in, and the bank will keep it safe for you."
+
+I asked her a question that I had wondered about for a long time. "What does the bank do with my money?" She smiled. "We lend it to other people and businesses," she said. "They pay us for using it, and then we pay you a little too. This is called interest. So if you leave your money in the bank for a year, you will have a little more than you put in."
+
+I put in two hundred dollars from my birthday. After one year, the bank gave me two dollars. It was not much, but it was free money!
+
+Now I check my account online with my parents every month. Every time I save money, I watch the number get bigger. It makes me want to save more.`,
+      questions: [
+        [
+          ["How did the writer feel at the bank at first?", "作者一开始在银行有什么感受？"],
+          ["A little nervous", "有点紧张"],
+          [
+            ["Very bored", "非常无聊"],
+            ["Angry", "生气"],
+          ],
+          ['"I was a little nervous. I thought banks were only for adults."', "我有点紧张，我以为银行只是给大人用的。"],
+        ],
+        [
+          ["What does the bank do with the money people put in?", "银行用人们存进来的钱做什么？"],
+          ["It lends the money to other people and businesses", "把钱借给别人和企业"],
+          [
+            ["It keeps all the money in a box", "把所有钱放在箱子里"],
+            ["It gives the money to charities", "把钱捐给慈善机构"],
+          ],
+          ['"We lend it to other people and businesses," she said.', '她说："我们把它借给别人和企业。"'],
+        ],
+        [
+          ["How much interest did the writer get after one year?", "一年后作者得到了多少利息？"],
+          ["Two dollars", "两美元"],
+          [
+            ["Two hundred dollars", "两百美元"],
+            ["Twenty dollars", "二十美元"],
+          ],
+          ['"After one year, the bank gave me two dollars."', "一年后，银行给了我两美元。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -591,5 +591,101 @@ You can eat it alone or with a little yogurt on top. It is a great snack after s
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-hot-pot-with-friends",
+      title: ["Hot Pot with Friends", "和朋友吃火锅"],
+      body: `Hot pot is one of the most popular meals in China, especially in winter. It is not just food. It is a way for friends and family to spend time together.
+
+In the middle of the table, there is a big pot of soup. The pot is electric, so the soup stays hot all the time. Some pots have two parts: one with spicy red soup, and one with soup that is not spicy.
+
+Around the pot are many plates of raw food: thin slices of beef and lamb, fish, tofu, cabbage, potatoes and noodles. Everyone chooses what they want and puts it in the soup with their chopsticks. When it is cooked, they take it out, put it in a small bowl of sauce and eat it.
+
+Last Friday, my friends and I had hot pot to celebrate the end of our exams. The soup was so spicy that our faces turned red, and we drank lots of cold drinks. We talked and laughed for three hours.
+
+Hot pot is slow food. Nobody is in a hurry, and that is why people love it. As my friend Wei says, "The best part of hot pot is not the food. It is the people around the table."`,
+      names: ["Wei"],
+      questions: [
+        [
+          ["Why does the soup stay hot all the time?", "汤为什么一直是热的？"],
+          ["The pot is electric", "锅是电的"],
+          [
+            ["The cook adds hot water again and again", "厨师不断加热水"],
+            ["The soup is very spicy", "汤很辣"],
+          ],
+          ['"The pot is electric, so the soup stays hot all the time."', "锅是电的，所以汤一直保持热的。"],
+        ],
+        [
+          ["What do people do with the food after it is cooked?", "食物煮熟后，人们怎么做？"],
+          ["Put it in a small bowl of sauce and eat it", "放进小碗蘸料里再吃"],
+          [
+            ["Put it back on the plate for later", "放回盘子里等会儿再吃"],
+            ["Give it to the person next to them", "给旁边的人"],
+          ],
+          [
+            '"When it is cooked, they take it out, put it in a small bowl of sauce and eat it."',
+            "煮熟后，把它捞出来，在一小碗蘸料里蘸一下再吃。",
+          ],
+        ],
+        [
+          ["According to Wei, what is the best part of hot pot?", "在小伟看来，吃火锅最好的是什么？"],
+          ["The people around the table", "围坐在桌边的人"],
+          [
+            ["The spicy red soup", "辣辣的红汤"],
+            ["The thin slices of beef", "薄薄的牛肉片"],
+          ],
+          ['"The best part of hot pot is not the food. It is the people around the table."', "火锅最好的不是食物，而是围在桌边的人。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-a-bowl-of-rice-porridge",
+      title: ["A Bowl of Rice Porridge", "一碗白粥"],
+      body: `Whenever I am ill, my grandma makes me rice porridge. To me, it is the best medicine in the world.
+
+Last week, I had a cold. I had a sore throat and a headache, and I did not want to eat anything.
+
+I watched her cook. She washed half a cup of rice and put it in the pot with about ten cups of water. "Lots of water," she said. "That is the secret." She boiled it, then turned the heat down. For more than an hour, she let it cook slowly. Every few minutes, she mixed it with a big spoon, so it did not stick to the bottom.
+
+Slowly, the rice broke down, and the water became thick, white and soft. At the end, she added a little salt and some green onion.
+
+She put it in a bowl and sat next to my bed while I ate. It was warm and easy to eat, even with my sore throat. Grandma says porridge is good when you are ill, because it is easy for your stomach and it has lots of water.
+
+Two days later, I felt much better. Was it the porridge, or was it my grandma? I think it was both.`,
+      questions: [
+        [
+          ["What is the secret of the porridge, according to Grandma?", "据奶奶说，这粥的秘诀是什么？"],
+          ["Lots of water", "多放水"],
+          [
+            ["Lots of salt", "多放盐"],
+            ["Lots of rice", "多放米"],
+          ],
+          ['"Lots of water," she said. "That is the secret."', '她说："多放水，这就是秘诀。"'],
+        ],
+        [
+          ["Why did Grandma mix the porridge every few minutes?", "奶奶为什么每隔几分钟搅一下粥？"],
+          ["So it did not stick to the bottom of the pot", "免得粘锅底"],
+          [
+            ["So it cooked faster", "让它熟得更快"],
+            ["So the salt went into the rice", "让盐进到米里"],
+          ],
+          [
+            '"Every few minutes, she mixed it with a big spoon, so it did not stick to the bottom."',
+            "每隔几分钟，她就用大勺子搅一搅，免得粘锅底。",
+          ],
+        ],
+        [
+          ["Why is porridge good when you are ill?", "生病时为什么喝粥好？"],
+          ["It is easy for your stomach and has lots of water", "它好消化，而且水分多"],
+          [
+            ["It has a lot of sugar for energy", "它含很多糖，能提供能量"],
+            ["It is a kind of medicine from the doctor", "它是医生开的一种药"],
+          ],
+          [
+            '"Porridge is good when you are ill, because it is easy for your stomach and it has lots of water."',
+            "生病时喝粥好，因为它对胃好，而且水分多。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

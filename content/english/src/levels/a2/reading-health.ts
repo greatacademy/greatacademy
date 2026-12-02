@@ -593,5 +593,106 @@ Here are some easy ways to eat less sugar. Drink water or milk instead of sweet 
         ],
       ],
     }),
+    passage({
+      id: "a2-health-feeling-nervous-before-exams",
+      title: ["Feeling Nervous Before Exams", "考试前的紧张"],
+      body: `It is normal to feel nervous before an exam. Your heart beats fast, your hands feel cold, and you may not want to eat. Some students cannot sleep the night before. A little stress can help you focus, but too much stress makes it hard to think.
+
+Here are some ways to feel calmer.
+
+Start early. If you study a little every day for two weeks, you will feel much more ready than if you study all night before the exam.
+
+Sleep well. Your brain needs sleep to remember what you learned. Going to bed late to study more usually does not help.
+
+Take slow, deep breaths. Count to four as the air comes in, and count to four again as it goes out. Do this five times. It really helps your body to relax.
+
+Move your body. A short walk or some exercise can make you feel better.
+
+Talk about it. Tell a friend, a parent or a teacher how you feel. You will probably find that they felt the same at your age.
+
+Finally, remember that one exam is only one exam. It does not decide your whole life. Do your best, and be kind to yourself.`,
+      questions: [
+        [
+          ["What can too much stress do?", "压力太大会怎样？"],
+          ["It makes it hard to think", "让人难以思考"],
+          [
+            ["It helps you remember more", "让你记住更多"],
+            ["It makes you sleep longer", "让你睡得更久"],
+          ],
+          [
+            '"A little stress can help you focus, but too much stress makes it hard to think."',
+            "一点压力能帮你集中注意力，但压力太大会让人难以思考。",
+          ],
+        ],
+        [
+          ["Why should you sleep well before an exam?", "考试前为什么要睡好？"],
+          ["Your brain needs sleep to remember what you learned", "大脑需要睡眠来记住学过的东西"],
+          [
+            ["You can study more in the morning", "早上可以多学一会儿"],
+            ["Exams always start very early", "考试总是很早开始"],
+          ],
+          ['"Your brain needs sleep to remember what you learned."', "大脑需要睡眠来记住学过的内容。"],
+        ],
+        [
+          ["How should you breathe when you feel nervous?", "紧张时应该怎样呼吸？"],
+          ["Slowly, counting to four in and four out", "慢慢地，吸气数到四，呼气再数到四"],
+          [
+            ["Very fast, ten times", "很快地呼吸十次"],
+            ["Hold your breath for one minute", "屏住呼吸一分钟"],
+          ],
+          ['"Count to four as the air comes in, and count to four again as it goes out."', "吸气时数到四，呼气时再数到四。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-why-breakfast-matters",
+      title: ["Why Breakfast Matters", "为什么早餐很重要"],
+      body: `Have you ever gone to school without breakfast? Some get up late, some are not hungry in the morning, and some think it will help them stay slim. But doctors say that breakfast is a very important meal.
+
+When you wake up, you have not eaten for ten or twelve hours. Your body needs energy, and so does your brain. Studies show that students who eat breakfast usually focus better in class. They remember more, and they feel less tired in the morning.
+
+Students who miss breakfast are often very hungry before lunch. Then they may buy sweet or fried snacks, which are not healthy. So missing breakfast does not really help people stay slim.
+
+What is a good breakfast? It does not need to be big or take a long time. Try to have some food that gives you energy, like bread, rice, noodles or porridge. Add something that helps you grow, like an egg, milk, yogurt or beans.
+
+Here are some quick ideas: a boiled egg, a glass of milk and a banana; porridge with a little honey; or bread with cheese and an apple.
+
+If you are never hungry in the morning, start small. Even a glass of milk is better than nothing.`,
+      questions: [
+        [
+          ["How does breakfast help students in class?", "早餐对学生上课有什么帮助？"],
+          ["They focus better and remember more", "他们更专注，记住的更多"],
+          [
+            ["They can stay awake all night", "他们能整夜不睡"],
+            ["They do not need to eat lunch", "他们不用吃午饭"],
+          ],
+          ['"Students who eat breakfast usually focus better in class. They remember more."', "吃早餐的学生上课通常更专注，记住的也更多。"],
+        ],
+        [
+          ["Why does missing breakfast not help people stay slim?", "为什么不吃早餐并不能帮人保持苗条？"],
+          ["They get very hungry and may eat unhealthy snacks", "他们会很饿，可能去吃不健康的零食"],
+          [
+            ["Breakfast has no energy in it", "早餐里没有能量"],
+            ["They sleep more in the morning", "他们早上睡得更多"],
+          ],
+          [
+            '"Students who miss breakfast are often very hungry before lunch. Then they may buy sweet or fried snacks."',
+            "不吃早餐的学生午饭前常常很饿，于是可能去买甜的或油炸的零食。",
+          ],
+        ],
+        [
+          ["What does the text suggest if you are never hungry in the morning?", "如果早上从来不饿，文中建议怎么做？"],
+          ["Start small, for example with a glass of milk", "从少量开始，比如喝一杯牛奶"],
+          [
+            ["Eat a very big breakfast anyway", "无论如何都吃一顿丰盛的早餐"],
+            ["Wait and eat a big lunch", "等着吃一顿丰盛的午饭"],
+          ],
+          [
+            '"If you are never hungry in the morning, start small. Even a glass of milk is better than nothing."',
+            "如果早上从来不饿，就从少量开始，哪怕一杯牛奶也比什么都不吃强。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

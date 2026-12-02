@@ -588,5 +588,100 @@ Today, more than ten thousand athletes come from over two hundred countries. Wom
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-before-you-start-to-run",
+      title: ["Before You Start to Run", "跑步之前"],
+      body: `Before a race or a game, good athletes never just start running fast. First, they warm up. Many young people forget about this, or they think it is boring. But it is very important.
+
+Your muscles are the parts of your body that help you move. When you are sitting still, they are cool and not ready for hard work. If you suddenly run fast or jump high, you can hurt them. A warm muscle is softer and stronger, and it is less likely to get hurt.
+
+A good warm up takes about ten minutes. Start slowly. Walk fast or jog for three or four minutes. Your heart will beat faster, and more blood will go to your muscles. Then move your arms, legs and body in big circles. Kick your legs forward and back. Finally, do some short, quick runs to get ready for the real thing.
+
+After the game, do not just sit down. Walk slowly for a few minutes and let your heart become slower. This helps your body to rest.
+
+Coach Liu trains a school football team. "In my team, nobody plays before they warm up," he says. "Since we started doing it every time, very few of my players have been hurt."`,
+      names: ["Liu"],
+      glossed: ["muscles", "muscle"],
+      questions: [
+        [
+          ["Why can you hurt your muscles if you start too fast?", "为什么一开始就跑得太快会伤到肌肉？"],
+          ["They are cool and not ready for hard work", "它们还是凉的，没准备好做剧烈运动"],
+          [
+            ["They are too warm and too soft", "它们太热太软了"],
+            ["They have too much blood in them", "它们里面的血太多"],
+          ],
+          ['"When you are sitting still, they are cool and not ready for hard work."', "你坐着不动时，肌肉是凉的，还没准备好做剧烈运动。"],
+        ],
+        [
+          ["How long does a good warm up take?", "好的热身需要多长时间？"],
+          ["About ten minutes", "大约十分钟"],
+          [
+            ["About one minute", "大约一分钟"],
+            ["About half an hour", "大约半小时"],
+          ],
+          ['"A good warm up takes about ten minutes."', "好的热身大约需要十分钟。"],
+        ],
+        [
+          ["What has happened since Coach Liu's team started to warm up every time?", "刘教练的球队坚持每次热身以后，有什么变化？"],
+          ["Very few players have been hurt", "很少有球员受伤"],
+          [
+            ["The team has won every game", "球队每场都赢了"],
+            ["The players run more slowly", "球员跑得更慢了"],
+          ],
+          ['"Since we started doing it every time, very few of my players have been hurt."', "自从我们每次都热身，我的球员很少受伤了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-climbing-wall",
+      title: ["The Climbing Wall", "攀岩墙"],
+      body: `Our new sports center has a climbing wall. It is twelve meters high and covered in plastic rocks of many colors. When I first saw it, I thought, "No way. That is too high for me."
+
+My friend Ella asked me to try it with her. Before we started, a coach gave us special shoes and helped us put on a belt with a rope. "If you fall, the rope will hold you," she said. "You are safe."
+
+The first few meters were easy. But after five meters, the rocks became smaller, and there were not many of them. I looked down, and my legs began to shake.
+
+"Don't look down!" Ella shouted. "Look for the next rock." The coach told me to use my legs, not just my arms. "Your legs are stronger," she said.
+
+I took a deep breath and moved up slowly, one rock at a time. My arms hurt, and my hands were wet. But finally I touched the top! Then the coach let the rope down slowly, and I came back to the ground.
+
+Now I go climbing with Ella every Saturday. I am still a bit afraid of high places, but I am learning to be brave.`,
+      names: ["Ella"],
+      questions: [
+        [
+          ["What did the coach say about the rope?", "教练对绳子说了什么？"],
+          ["It will hold you if you fall", "如果你掉下来，它会拉住你"],
+          [
+            ["It will pull you to the top", "它会把你拉到顶上"],
+            ["It is only for children", "它只给孩子用"],
+          ],
+          ['"If you fall, the rope will hold you," she said. "You are safe."', '她说："如果你掉下来，绳子会拉住你，你很安全。"'],
+        ],
+        [
+          ["When did the legs of the writer begin to shake?", "作者的腿什么时候开始发抖？"],
+          ["When the writer looked down after five meters", "爬过五米后往下看的时候"],
+          [
+            ["When the writer touched the top", "碰到顶部的时候"],
+            ["When the writer put on the special shoes", "穿上特制鞋子的时候"],
+          ],
+          [
+            '"But after five meters, the rocks became smaller ... I looked down, and my legs began to shake."',
+            "但过了五米，岩点变小了……我往下一看，腿就开始发抖。",
+          ],
+        ],
+        [
+          ["Why did the coach tell the writer to use the legs?", "教练为什么让作者多用腿？"],
+          ["Legs are stronger than arms", "腿比胳膊更有力"],
+          [
+            ["The arms of the writer were hurt", "作者的胳膊受伤了"],
+            ["The rocks were only for feet", "岩点只能用脚踩"],
+          ],
+          [
+            "\"The coach told me to use my legs, not just my arms. 'Your legs are stronger,' she said.\"",
+            '教练让我用腿，别只用胳膊，她说："你的腿更有力。"',
+          ],
+        ],
+      ],
+    }),
   ],
 };

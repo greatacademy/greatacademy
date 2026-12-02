@@ -572,5 +572,98 @@ To thank us, Mom took us all out for hot pot. I was tired, but I felt good. And 
         ],
       ],
     }),
+    passage({
+      id: "a2-last-weekend-a-hike-in-the-fog",
+      title: ["A Hike in the Fog", "雾中登山"],
+      body: `Last Sunday, my class went on a hike up Green Hill with our teacher, Mr. Song. The weather report said it would be sunny, so we were all excited. We wanted to see the whole city from the top.
+
+But when we got to the bottom of the hill, there was thick fog everywhere. We could only see about twenty meters in front of us. Some students wanted to go home. "Let's try," said Mr. Song. "The fog may go away later."
+
+We walked slowly up the path in a long line. Mr. Song was at the front, and another teacher was at the back. Every ten minutes, we stopped and counted everyone. It was quiet and strange. The trees looked like tall gray people.
+
+After two hours, we reached the top. There was no city, only a white sea of fog. We were tired and a bit sad. We sat down and ate our lunch.
+
+Then something amazing happened. The wind started to blow, and the fog began to move. Slowly, the city appeared below us, with the sun shining on the river and the tall towers. Everyone shouted and took photos.
+
+"See?" said Mr. Song with a smile. "Sometimes you just have to wait."`,
+      names: ["Song"],
+      questions: [
+        [
+          ["Why were the students excited before the hike?", "登山前学生们为什么很兴奋？"],
+          ["The weather report said it would be sunny", "天气预报说会是晴天"],
+          [
+            ["They were going to stay on the hill at night", "他们要在山上过夜"],
+            ["They were going to see a famous temple", "他们要去看一座有名的寺庙"],
+          ],
+          ['"The weather report said it would be sunny, so we were all excited."', "天气预报说会是晴天，所以我们都很兴奋。"],
+        ],
+        [
+          ["Why did they stop every ten minutes?", "他们为什么每十分钟停一次？"],
+          ["To count everyone", "清点人数"],
+          [
+            ["To eat their lunch", "吃午饭"],
+            ["To take photos of the birds", "给鸟拍照"],
+          ],
+          ['"Every ten minutes, we stopped and counted everyone."', "每过十分钟，我们就停下来清点人数。"],
+        ],
+        [
+          ["What happened after they ate lunch at the top?", "他们在山顶吃完午饭后发生了什么？"],
+          ["The wind moved the fog, and they could see the city", "风吹散了雾，他们看见了城市"],
+          [
+            ["It started to rain, so they went home", "开始下雨了，他们就回家了"],
+            ["The fog became even thicker", "雾变得更浓了"],
+          ],
+          [
+            '"The wind started to blow, and the fog began to move. Slowly, the city appeared below us."',
+            "起风了，雾开始散去，城市慢慢出现在我们脚下。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-last-weekend-flying-kites-in-the-park",
+      title: ["Flying Kites in the Park", "在公园放风筝"],
+      body: `Last Sunday was windy and sunny, the perfect weather for kites. In the morning, Dad and I went to the park near the river with two kites. Mine was a red fish, and his was a big yellow eagle.
+
+Some kites were very simple, and some were amazing. One old man had a kite like a long dragon, with more than twenty parts. It moved across the sky like a real dragon.
+
+At first, my kite did not want to fly. I ran and ran, but it just fell to the ground again and again. Dad laughed. "Don't run so fast," he said. "Stand with your back to the wind, and let the line out slowly." I tried again. This time the wind caught the kite, and it went up and up.
+
+After an hour, my kite was very high. Then the line suddenly broke, and the red fish flew away over the trees. I felt terrible. But a few minutes later, a boy came running toward us with my kite in his hands. It had fallen into a tree near his house.
+
+Dad bought him an ice cream to say thank you. Then the boy and I flew the eagle kite together until it was time to go home.`,
+      questions: [
+        [
+          ["What did the old man's kite look like?", "那位老人的风筝是什么样子的？"],
+          ["A long dragon with more than twenty parts", "一条由二十多节组成的长龙"],
+          [
+            ["A big yellow eagle", "一只黄色的大鹰"],
+            ["A red fish", "一条红色的鱼"],
+          ],
+          ['"One old man had a kite like a long dragon, with more than twenty parts."', "一位老人的风筝像一条长龙，有二十多节。"],
+        ],
+        [
+          ["What advice did Dad give?", "爸爸给了什么建议？"],
+          ["Stand with your back to the wind and let the line out slowly", "背对着风，慢慢放线"],
+          [
+            ["Run as fast as you can", "尽全力快跑"],
+            ["Wait until the wind stops", "等风停下来"],
+          ],
+          ['"Don\'t run so fast ... Stand with your back to the wind, and let the line out slowly."', "别跑那么快……背对着风站，慢慢放线。"],
+        ],
+        [
+          ["How did the writer get the red fish kite back?", "作者是怎样找回红鱼风筝的？"],
+          ["A boy found it in a tree and brought it back", "一个男孩在树上找到它并送了回来"],
+          [
+            ["Dad climbed a tree to get it", "爸爸爬到树上拿了下来"],
+            ["The wind blew it back to the park", "风把它吹回了公园"],
+          ],
+          [
+            '"A boy came running toward us with my kite in his hands. It had fallen into a tree near his house."',
+            "一个男孩拿着我的风筝向我们跑来，它掉进了他家附近的一棵树上。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

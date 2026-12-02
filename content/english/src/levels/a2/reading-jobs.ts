@@ -582,5 +582,102 @@ Her favorite moment? "When a child comes back and says, 'Do you have another boo
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-working-at-the-zoo",
+      title: ["Working at the Zoo", "在动物园工作"],
+      body: `Li Jun works at a zoo. He looks after five giraffes. "People think my job is just giving the animals food," he says. "But there is much more to it."
+
+His day starts at seven o'clock. First, he checks each giraffe carefully. Are its eyes bright? Does it walk well? Is it eating? Giraffes cannot tell him when they feel ill, so he has to notice small changes.
+
+Then he cleans the inside of their house. This is the dirtiest part of the job, but it is very important. A clean home keeps the animals healthy.
+
+Giraffes eat a lot of leaves. Li Jun hangs branches high up, so the giraffes have to reach up with their long necks, just like in the wild. He also gives them special food that has everything they need.
+
+In the afternoon, he often talks to people who visit the zoo. He tells them interesting facts. For example, a baby giraffe falls about two meters to the ground when it is born, but it can stand up in less than an hour.
+
+The hardest part of the job? "Saying goodbye," he says. "Sometimes our animals move to other zoos. You love them like family, so it is sad to see them go."`,
+      names: ["Li", "Jun"],
+      questions: [
+        [
+          ["Why does Li Jun have to notice small changes in the giraffes?", "李军为什么必须留意长颈鹿的细小变化？"],
+          ["Giraffes cannot tell him when they feel ill", "长颈鹿不舒服时没法告诉他"],
+          [
+            ["The giraffes change color every day", "长颈鹿每天都变颜色"],
+            ["The people who visit ask him many questions", "游客问他很多问题"],
+          ],
+          [
+            '"Giraffes cannot tell him when they feel ill, so he has to notice small changes."',
+            "长颈鹿不舒服时没法告诉他，所以他必须留意细小的变化。",
+          ],
+        ],
+        [
+          ["Why does Li Jun hang branches high up?", "李军为什么把树枝挂得高高的？"],
+          ["So the giraffes reach up with their necks, like in the wild", "让长颈鹿像在野外一样伸长脖子去够"],
+          [
+            ["So the people who visit cannot touch them", "让游客碰不到"],
+            ["So the leaves stay dry", "让叶子保持干燥"],
+          ],
+          [
+            '"Li Jun hangs branches high up, so the giraffes have to reach up with their long necks, just like in the wild."',
+            "李军把树枝挂得高高的，让长颈鹿像在野外一样伸长脖子去够。",
+          ],
+        ],
+        [
+          ["What is the hardest part of the job for Li Jun?", "对李军来说，这份工作最难的是什么？"],
+          ["Saying goodbye when animals move to other zoos", "动物搬到别的动物园时与它们告别"],
+          [
+            ["Cleaning the house of the giraffes", "打扫长颈鹿的屋子"],
+            ["Starting work at seven o'clock", "早上七点开始上班"],
+          ],
+          ['"Saying goodbye ... Sometimes our animals move to other zoos."', "最难的是告别……有时我们的动物会搬到别的动物园。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-delivery-driver",
+      title: ["The Delivery Driver", "外卖骑手"],
+      body: `Zhao Lei delivers food in a big city. Every day, he rides his electric motorbike from restaurants to homes and offices. He takes food to about forty customers a day.
+
+His day starts at ten in the morning. He checks his motorbike, charges his phone and puts on his yellow jacket. Lunch time is the busiest part of the day. From eleven to one, orders come in one after another. An app on his phone tells him where to go and how much time he has. If he is late, customers may give him a bad review, and he earns less.
+
+The job is not easy. In summer, it is very hot, and in winter, his hands get cold. When it rains, the roads are dangerous, but people order even more food. Sometimes it is hard to find an address in a big apartment building, and he has to run up the stairs.
+
+But Zhao Lei also enjoys parts of his job. He likes to be free,. Most customers are polite, and some are very kind. Last winter, an old woman gave him a cup of hot tea when he brought her soup.
+
+He has a dream. He is saving money to open his own small restaurant one day.`,
+      names: ["Zhao", "Lei"],
+      questions: [
+        [
+          ["What is the busiest time of the day for Zhao Lei?", "赵磊一天中最忙的是什么时候？"],
+          ["Lunch time, from eleven to one", "午饭时间，十一点到一点"],
+          [
+            ["Early in the morning, before ten", "一大早，十点以前"],
+            ["Late at night", "深夜"],
+          ],
+          [
+            '"Lunch time is the busiest part of the day. From eleven to one, orders come in one after another."',
+            "午饭时间是一天中最忙的，从十一点到一点，订单一个接一个。",
+          ],
+        ],
+        [
+          ["What happens if he is late?", "如果他送晚了会怎样？"],
+          ["Customers may give a bad review, and he earns less", "顾客可能给差评，他挣得更少"],
+          [
+            ["The restaurant gives him a day off", "餐馆给他放一天假"],
+            ["He has to pay for the food", "他得赔饭钱"],
+          ],
+          ['"If he is late, customers may give him a bad review, and he earns less."', "如果送晚了，顾客可能给他差评，他就挣得少。"],
+        ],
+        [
+          ["What is the dream of Zhao Lei?", "赵磊的梦想是什么？"],
+          ["To open his own small restaurant", "开一家自己的小餐馆"],
+          [
+            ["To buy a new motorbike", "买一辆新摩托车"],
+            ["To move to a smaller city", "搬到一个小一点的城市"],
+          ],
+          ['"He is saving money to open his own small restaurant one day."', "他在攒钱，打算有一天开一家自己的小餐馆。"],
+        ],
+      ],
+    }),
   ],
 };

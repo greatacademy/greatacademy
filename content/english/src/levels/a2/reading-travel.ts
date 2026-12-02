@@ -592,5 +592,111 @@ On the way home, I slept for most of the trip, so I did not feel sick at all.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-few-words-before-the-trip",
+      title: ["A Few Words Before the Trip", "出行前学几句"],
+      body: `Last winter, Han Mei and her parents went on a trip to Italy. Two months before the trip, her dad gave her a small book. "People in Italy speak Italian," he said. "Can you learn some useful words before we go?"
+
+Han Mei decided to learn one word or sentence every day. She wrote each one on a card and put the cards on the fridge. She learned "Buongiorno", which means "good morning", and "Grazie", which means "thank you". She also learned how to say numbers and how to ask "How much is it?"
+
+At first she felt silly speaking to the fridge. But after two months, she knew about sixty words and sentences.
+
+In Italy, she used them every day. When she said "Buongiorno" to the old man at the hotel, he gave her a big smile. When she ordered ice cream in Italian, the woman at the shop gave her a little extra for free.
+
+She also made some mistakes. Once she used the wrong word, and the waiter brought her soup instead of juice. Everyone laughed, and she drank the soup.
+
+"Even a few words make a big difference," her dad said. "People can see that you are trying."`,
+      names: ["Han", "Mei", "Italy", "Italian"],
+      glossed: ["Buongiorno", "Grazie"],
+      questions: [
+        [
+          ["How did Han Mei learn the words?", "韩梅是怎样学单词的？"],
+          ["She learned one each day and put cards on the fridge", "她每天学一个，把卡片贴在冰箱上"],
+          [
+            ["She took Italian classes at school", "她在学校上意大利语课"],
+            ["She watched Italian films every night", "她每晚看意大利电影"],
+          ],
+          [
+            '"Han Mei decided to learn one word or sentence every day. She wrote each one on a card and put the cards on the fridge."',
+            "韩梅决定每天学一个词或一句话，写在卡片上贴到冰箱上。",
+          ],
+        ],
+        [
+          ["What happened when she ordered ice cream in Italian?", "她用意大利语点冰淇淋时发生了什么？"],
+          ["The woman gave her a little extra for free", "那位女士免费多给了她一点"],
+          [
+            ["The woman did not understand her", "那位女士没听懂她的话"],
+            ["The woman brought her soup", "那位女士给她端来了汤"],
+          ],
+          [
+            '"When she ordered ice cream in Italian, the woman at the shop gave her a little extra for free."',
+            "她用意大利语点冰淇淋时，店里的女士免费多给了她一点。",
+          ],
+        ],
+        [
+          ["What did her dad say about learning a few words?", "爸爸对学几个词怎么说？"],
+          ["It makes a big difference because people see you are trying", "作用很大，因为别人能看到你在努力"],
+          [
+            ["It is not useful, because most people speak English", "没什么用，因为大多数人说英语"],
+            ["It is only useful in hotels", "只在酒店里有用"],
+          ],
+          [
+            '"Even a few words make a big difference," her dad said. "People can see that you are trying."',
+            '爸爸说："哪怕几个词也大不一样，别人能看出你在努力。"',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-wrong-room",
+      title: ["The Wrong Room", "走错房间"],
+      body: `Last summer, Lin Hui and his parents went on a trip to Hangzhou. They arrived at their hotel late in the evening, very tired after a long day. The woman at the front desk gave them a key card for room 512.
+
+They went up in the lift and opened the door. Then they stopped. There was a suitcase on the bed and some clothes on the chair. Someone was already staying in the room!
+
+His mother quickly closed the door, and they went back down to the front desk. The woman looked at her computer, and her face turned red. "I am so sorry," she said. "I made a mistake. That room belongs to another guest."
+
+She talked to her manager for a minute. Then the manager came over and said sorry again. "We would like to give you a better room," he said, "at the same price."
+
+The new room was on the top floor. It was much bigger, and it had a large window. When Lin Hui woke up the next morning, he looked out and saw West Lake shining in the sun, with small boats on the water and hills behind it.
+
+"Maybe mistakes are not always bad," his dad said with a smile.`,
+      names: ["Lin", "Hui", "Hangzhou"],
+      questions: [
+        [
+          ["Why did the family stop at the door of room 512?", "这一家人为什么在512房门口停住了？"],
+          ["Someone was already staying in the room", "已经有人住在那个房间里了"],
+          [
+            ["The key card did not work", "房卡打不开门"],
+            ["The room was very dirty", "房间很脏"],
+          ],
+          [
+            '"There was a suitcase on the bed and some clothes on the chair. Someone was already staying in the room!"',
+            "床上有个行李箱，椅子上有衣服，已经有人住在里面了！",
+          ],
+        ],
+        [
+          ["What did the manager offer the family?", "经理给了这家人什么补偿？"],
+          ["A better room at the same price", "同样价钱的一间更好的房间"],
+          [
+            ["A free dinner in the hotel", "酒店里的一顿免费晚餐"],
+            ["A boat trip on the lake", "湖上乘船游"],
+          ],
+          ['"We would like to give you a better room," he said, "at the same price."', '他说："我们想给你们换一间更好的房间，价钱不变。"'],
+        ],
+        [
+          ["What could Lin Hui see from the new room?", "林辉从新房间里能看到什么？"],
+          ["West Lake, with boats and hills", "西湖，还有船和山"],
+          [
+            ["The busy street and the train station", "繁忙的街道和火车站"],
+            ["The front desk of the hotel", "酒店的前台"],
+          ],
+          [
+            '"He looked out and saw West Lake shining in the sun, with small boats on the water and hills behind it."',
+            "他向外望去，看到西湖在阳光下闪闪发光，湖上有小船，后面是山。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

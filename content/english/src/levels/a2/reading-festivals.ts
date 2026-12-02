@@ -597,5 +597,97 @@ Last year, my class visited a home for old people near our school. We sang songs
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-water-festival",
+      title: ["The Water Festival", "泼水节"],
+      body: `In the middle of April, in the far south of China, there is a festival where everyone gets wet. It is the Water Festival of the Dai people, and it is also their New Year.
+
+Many Dai people live in Yunnan, a part of China near Laos and Myanmar. April there is hot, and the rainy season is coming soon. For the Dai, water is a symbol of good luck and a clean new start.
+
+The festival goes on for three days. On the last day, the water fight happens. People fill bowls, bottles and even big pots with water and throw it at each other in the streets. They throw water at friends, neighbors and people from other places too. The wetter you get, the more good luck you will have in the new year. Nobody gets angry. Everyone laughs and shouts.
+
+There are also other things to do. People race long boats on the river and dance traditional dances, and there are fireworks at night.
+
+Every year, many tourists come to see and join the festival. If you go, wear clothes that can get wet, and put your phone in a plastic bag!`,
+      names: ["Dai", "Yunnan", "Laos", "Myanmar"],
+      questions: [
+        [
+          ["What is water a symbol of for the Dai people?", "对傣族人来说，水象征着什么？"],
+          ["Good luck and a clean new start", "好运和干净的新开始"],
+          [
+            ["Danger and bad weather", "危险和坏天气"],
+            ["Money and a rich life", "金钱和富裕的生活"],
+          ],
+          ['"For the Dai, water is a symbol of good luck and a clean new start."', "对傣族人来说，水象征着好运和干净的新开始。"],
+        ],
+        [
+          ["What does it mean if you get very wet?", "被泼得很湿意味着什么？"],
+          ["You will have more good luck in the new year", "新的一年你会有更多好运"],
+          [
+            ["You did something wrong", "你做错了事"],
+            ["You have to leave the festival", "你必须离开节日活动"],
+          ],
+          ['"The wetter you get, the more good luck you will have in the new year."', "身上越湿，新的一年运气越好。"],
+        ],
+        [
+          ["What advice does the text give to people who go to the festival?", "文中给去过节的人什么建议？"],
+          ["Wear clothes that can get wet and protect your phone", "穿能弄湿的衣服，保护好手机"],
+          [
+            ["Bring a big pot from home", "从家里带一口大锅"],
+            ["Stay inside on the last day", "最后一天待在室内"],
+          ],
+          [
+            '"If you go, wear clothes that can get wet, and put your phone in a plastic bag!"',
+            "如果你去，就穿能弄湿的衣服，把手机装进塑料袋！",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-getting-ready-for-spring-festival",
+      title: ["Getting Ready for Spring Festival", "准备过春节"],
+      body: `In China, the days before Spring Festival are some of the busiest of the year. Every family has a lot to do to get ready for the new year.
+
+First, people clean their homes from top to bottom. They wash the windows, sweep the floors and throw away old things. This has a special meaning. People believe that cleaning sweeps away the bad luck of the old year and makes room for good luck in the new one.
+
+Next, they decorate their doors. They put long pieces of red paper on both sides of the door. Each piece has a line of a short poem on it, with good wishes for the new year. Many families also put up the Chinese word "fu", which means good luck. Some put it the wrong way up on purpose. In Chinese, the words for "turned over" and "has arrived" sound the same. So a "fu" that is turned over means that good luck has arrived.
+
+People also buy new clothes and lots of food for the big dinner.
+
+My favorite job is helping my grandpa with the red paper. He writes the words with a brush, and I hold the paper still. Every year, our door looks beautiful.`,
+      glossed: ["fu"],
+      questions: [
+        [
+          ["Why do people clean their homes before Spring Festival?", "人们为什么在春节前打扫房子？"],
+          ["To sweep away bad luck and make room for good luck", "扫除霉运，迎接好运"],
+          [
+            ["Because guests will check the floors", "因为客人会检查地板"],
+            ["Because the windows are always dirty in winter", "因为冬天窗户总是很脏"],
+          ],
+          [
+            '"People believe that cleaning sweeps away the bad luck of the old year and makes room for good luck in the new one."',
+            "人们相信打扫能扫除旧年的霉运，为新年的好运腾出地方。",
+          ],
+        ],
+        [
+          ['Why do some people put "fu" the wrong way up?', "为什么有些人把“福”字倒着贴？"],
+          ['"Turned over" and "has arrived" sound the same in Chinese', "在中文里“倒”和“到”读音相同"],
+          [
+            ["They make a mistake every year", "他们每年都贴错"],
+            ["The word looks more beautiful that way", "这样字更好看"],
+          ],
+          ["\"In Chinese, the words for 'turned over' and 'has arrived' sound the same.\"", "在中文里，“倒”和“到”的读音相同。"],
+        ],
+        [
+          ["How does the writer help Grandpa?", "作者怎样帮爷爷？"],
+          ["By holding the red paper still while he writes", "在他写字时扶住红纸"],
+          [
+            ["By writing the poems for him", "替他写对联"],
+            ["By buying new clothes for him", "给他买新衣服"],
+          ],
+          ['"He writes the words with a brush, and I hold the paper still."', "他用毛笔写字，我扶住纸。"],
+        ],
+      ],
+    }),
   ],
 };
