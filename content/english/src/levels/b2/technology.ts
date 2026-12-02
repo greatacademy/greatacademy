@@ -776,14 +776,6 @@ const society = vocabularyTopic({
       "convenient",
     ),
     word(
-      "convenient",
-      "easy, useful or suitable; near and easy to reach",
-      "方便的；便利的",
-      "Online banking is {convenient} because you can do it from home. | The hotel is in a {convenient} spot next to the station. | Is Friday {convenient} for you? It suits me well.",
-      "intrusive dependent",
-      "inconvenient",
-    ),
-    word(
       "inconvenient",
       "causing problems or difficulties; not at a good time",
       "不方便的",
@@ -824,7 +816,6 @@ const society = vocabularyTopic({
       obsessed|checking a phone every minute;the gym twice a day;thinking about celebrities|obsessed means thinking about something all the time; accessible means easy to reach|obsessed 是痴迷的；accessible 是容易到达的|accessible=accessible means easy to reach, and it does not go with *with his phone*=accessible 是容易到达的，不和 *with his phone* 搭配;convenient=convenient means easy and useful, not checking something every minute=convenient 是方便的，不是每分钟都查看|ob · sessed|obsess + ed|obsess + ed
       isolate|young people cut off from friends;patients kept apart so a virus doesn't spread;people who miss their colleagues|to isolate is to separate someone from others; to depend is to need someone|isolate 是使孤立、隔离；depend 是依靠|depend/depending=depend means to need, and it goes with *on*, not separates people from friends=depend 是依靠，搭配 *on*，不是把人和朋友隔开;access/accessing=access means to reach or use, not keep patients apart=access 是进入、使用，不是把病人隔开|i · so · late|iso + late|iso + late
       convenience|online shopping that saves time;a reply when it suits you;machines that make life easier|convenience is being easy or useful; dependence is needing something too much|convenience 是便利；dependence 是依赖|dependence=dependence is needing something too much, not a reason that saves time=dependence 是过度依赖，不是省时的理由;obsession=obsession is thinking about something all the time, not a time that suits you=obsession 是痴迷，不是方便的时间|con · ven · ience|conveni + ence, ending in -ience|conveni + ence，以 -ience 结尾
-      convenient|banking from home;a hotel next to the station;a day that suits you|convenient means easy, useful or suitable; intrusive means unwelcome|convenient 是方便的；intrusive 是侵扰的|intrusive=intrusive means unwelcome in private life, not easy to do from home=intrusive 是侵扰的，不是在家就能办的方便;dependent=dependent means needing something, not a day that suits you=dependent 是依赖的，不是合适的日子|con · ven · ient|conveni + ent|conveni + ent
       inconvenient|a strike that forced commuters to find other ways;a bad time to call;living far from the shops|inconvenient means causing difficulties; accessible means easy to reach|inconvenient 是不方便的；accessible 是容易到达的|accessible=accessible means easy to reach, not a strike that causes problems=accessible 是容易到达的，不是造成麻烦的罢工;intrusive=intrusive means entering private life, not living far from the shops=intrusive 是侵扰私生活，不是住得离商店远|in · con · ven · ient|in + convenient|in + convenient
       intrusive|questions that are none of an app's business;ads that feel like being watched;photos of a grieving family|intrusive means entering private life in an unwelcome way; accessible means easy to reach|intrusive 是侵扰的；accessible 是容易到达的|accessible=accessible means easy to reach or understand, not questions that are none of its business=accessible 是易懂易达的，不是多管闲事的问题;convenient=convenient means easy and useful, but these ads and photos are unwelcome=convenient 是方便的，而这些广告和照片令人反感|in · tru · sive|intrude drops de and adds -sive|intrude 去掉 de 加 -sive
     `,
@@ -899,13 +890,6 @@ const prediction = vocabularyTopic({
       "likely certain",
     ),
     word(
-      "likely",
-      "probable; expected to happen",
-      "可能的",
-      "It's {likely} to rain later; look at those dark clouds. | She is the most {likely} person to get the job: she has the most experience. | Prices are {likely} to rise again next year, as they have every year.",
-      "unlikely uncertain",
-    ),
-    word(
       "uncertainty uncertainties",
       "a situation in which something is not known or not sure",
       "不确定性",
@@ -960,7 +944,6 @@ const prediction = vocabularyTopic({
       likelihood|a high or low chance of rain;a raised chance of cancer;a meeting that will probably be canceled|likelihood is how probable something is; speculation is guessing|likelihood 是可能性；speculation 是猜测|speculation=speculation is guessing, not a chance that is high or low=speculation 是猜测，不是高或低的可能性;uncertainty=uncertainty is not knowing, and there is no *in all uncertainty*=uncertainty 是不确定，没有 *in all uncertainty* 的说法|like · li · hood|likely changes y to i and adds -hood|likely 的 y 变 i 加 -hood
       probability|one in six for a six;a high chance prices will rise;dice in math class|probability is how likely something is, often as a number; uncertainty is not knowing|probability 是概率；uncertainty 是不确定性|speculation/speculations=speculation is guessing, not a number such as one in six=speculation 是猜测，不是像六分之一这样的数字;uncertainty/uncertainties=uncertainty is not knowing, not something you calculate with dice=uncertainty 是不确定，不是用骰子计算出来的|prob · a · bil · i · ty|probable drops -le and adds -ility|probable 去掉 -le 加 -ility
       unlikely|a clear sky with no rain;a runner who has never won;a fire that probably won't happen|unlikely means not expected to happen; likely means expected|unlikely 是不太可能的；likely 是可能的|likely=likely means expected, but the sky is clear and he has never won=likely 是很可能，而天空晴朗，他也从没赢过;certain=certain means sure to happen, but a clear sky makes rain improbable=certain 是一定会，而晴空意味着不太会下雨|un · like · ly|un + likely|un + likely
-      likely|dark clouds before rain;the candidate with the most experience;prices that rise every year|likely means expected to happen; unlikely means not expected|likely 是可能的；unlikely 是不太可能的|unlikely=unlikely means not expected, but dark clouds and past years point the other way=unlikely 是不太可能，而乌云和往年的情况恰恰相反;uncertain=uncertain means not sure, but here there are clear signs=uncertain 是不确定，而这里有明显迹象|like · ly|like + ly|like + ly
       uncertainty|nobody knowing a company's future;the fears of war;weeks of waiting for results|uncertainty is not knowing; likelihood is how probable something is|uncertainty 是不确定性；likelihood 是可能性|likelihood/likelihoods=likelihood is how probable something is, not weeks of not knowing=likelihood 是可能性，不是数周的不确定;probability/probabilities=probability is a number, not the fears that made people afraid=probability 是一个数字，不是让人害怕的未知|un · cer · tain · ty|un + certain + ty|un + certain + ty
       envisage|a city with no cars;a home you cannot imagine leaving;schools planned for 2035|to envisage is to imagine the future; to ignore is to pay no attention|envisage 是设想；ignore 是忽视|ignore/ignores=ignore means to pay no attention, not to picture a city full of parks=ignore 是不理会，不是设想满是公园的城市;postpone/postpones=postpone means to delay, not to imagine a future=postpone 是推迟，不是设想未来|en · vis · age|en + vis + age, ending in -age|en + vis + age，以 -age 结尾
       projection|a population doubling based on trends;sales above a calculated figure;sea levels from today's data|a projection is a calculation based on today's facts; speculation is guessing|projection 是推算；speculation 是猜测|speculation/speculations=speculation has no facts, but here the figures come from data and trends=speculation 没有事实依据，而这里的数字来自数据和趋势;uncertainty/uncertainties=uncertainty is not knowing, not a figure the team calculated=uncertainty 是不确定，不是团队算出的数字|pro · jec · tion|project + ion|project + ion

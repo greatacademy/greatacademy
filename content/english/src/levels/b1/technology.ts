@@ -22,13 +22,6 @@ const digital = vocabularyTopic({
   prerequisites: ["a2-words-technology"],
   words: [
     word(
-      "digital",
-      "using computers and the internet; showing information as numbers",
-      "数字的；数码的",
-      "Our world is more and more {digital}, with computers and the internet everywhere. | My {digital} camera stores photos as files, not on film. | Most music is {digital} now: we play it as files on phones.",
-      "private anonymous",
-    ),
-    word(
       "device devices",
       "a machine or a tool, such as a phone or a tablet",
       "设备；装置",
@@ -55,13 +48,6 @@ const digital = vocabularyTopic({
       "数据",
       "The app collects {data} about your sleep.|hardware username | Scientists studied the {data} from the experiment.|hardware username | I've used all my mobile {data} this month.|hardware username",
       "information software",
-    ),
-    word(
-      "account accounts",
-      "an arrangement to use a website or a service, with a name and a password; an arrangement with a bank",
-      "账户",
-      "I opened a bank {account} and put my money in it.|browser link | You need your own {account}, with a name and password, to buy things on this website.|browser link | She has two email {accounts}.|browsers links",
-      "profile username",
     ),
     word(
       "profile profiles",
@@ -122,12 +108,10 @@ const digital = vocabularyTopic({
       ),
     },
     notes: `
-      digital|computers and the internet everywhere;a camera storing files;music played as files|digital means using computers or numbers; private means only for one person|digital 是数字的；private 是私人的|private=private means only for one person, not using computers and the internet=private 是私人的，不是数字化的;anonymous=anonymous means with no name given, not using computers or files=anonymous 是匿名的，不是数字化的|a digital camera · digital music|from *digit*, a number|来自 *digit*（数字）
       device|electronics off during a flight;a phone that does many things;a heart rate tool|a device is a machine or tool; a profile is a description of a person|device 是设备；profile 是个人资料|profiles/profile=a profile is a description of a person online, not a machine=profile 是网上的个人资料，不是机器;usernames/username=a username is a name you log in with, not a machine=username 是登录名，不是机器|electronic devices · a small device|*device* is a noun; *devise* is a verb|*device* 是名词；*devise* 是动词
       software|video editing;out of date on a laptop;written for a game company|software is the programs; a username is a name you log in with|software 是软件；username 是用户名|username=a username is a name you log in with, not computer programs=username 是登录名，不是程序;profile=a profile is a description of a person, not computer programs=profile 是个人资料，不是程序|computer software · install software|no plural: some software|没有复数：some software
       hardware|a keyboard and a screen;machines for a computer lab;not the program|hardware is the parts you can touch; software is the programs|hardware 是硬件；software 是软件|software=software is programs, not parts you can touch like a keyboard=software 是程序，不是像键盘那样摸得到的部件;data=data is information, not machines you can touch=data 是信息，不是摸得到的机器;username=a username is a name, not machines for a lab=username 是名字，不是机器;profile=a profile is a description, not computer parts=profile 是个人资料，不是电脑部件|computer hardware · new hardware|*hard* things you can touch|摸得到的 *hard* 部件
       data|sleep information from an app;results of an experiment;mobile internet used up|data is information on a computer; hardware is machines|data 是数据；hardware 是硬件|hardware=hardware is machines you can touch, not information=hardware 是硬件，不是信息;username=a username is one name, not information collected or used up=username 是用户名，不是收集或用掉的信息|collect data · mobile data|*data* takes a singular or plural verb|*data* 可接单数或复数动词
-      account|a bank one for money;a name and password to buy things;two for email|an account is an arrangement to use a service; a browser is a program|account 是账户；browser 是浏览器|browser/browsers=a browser is a program for looking at websites, not an arrangement with a bank or service=browser 是看网页的程序，不是银行或服务的账户;link/links=a link is something you click to go to a page, not an arrangement to use a service=link 是点击跳转的链接，不是账户|open an account · log in to your account|*account* has a double c|*account* 双写 c
       profile|a new photo;where she lives;no address on it|a profile describes a person online; a link takes you to a page|profile 是个人资料；link 是链接|browser=a browser is a program, not a description of a person=browser 是程序，不是个人资料;link=a link is something you click, not a description of a person=link 是链接，不是个人资料|update your profile · a profile photo|*profile* also means a side view of a face|*profile* 也指侧面轮廓
       username|typed with a password;forgotten again;no spaces allowed|a username is the name you log in with; a browser is a program|username 是用户名；browser 是浏览器|browser/Browsers=a browser is a program for websites, not the name you log in with=browser 是浏览器，不是登录名;link/Links=a link is something you click, not a name you type with a password=link 是链接，不是和密码一起输入的名字|enter your username · forget your username|one word|是一个词
       browser|opened to go to our website;the one you use;all of them showing a page|a browser is a program for websites; a username is a name|browser 是浏览器；username 是用户名|username/usernames=a username is a name you log in with, not a program you open=username 是登录名，不是要打开的程序;profile/profiles=a profile is a description of a person, not a program you open=profile 是个人资料，不是要打开的程序|a web browser · open your browser|from *browse*: to look around|来自 *browse*：浏览
@@ -215,20 +199,6 @@ const safety = vocabularyTopic({
       "profile privacy",
     ),
     word(
-      "personal",
-      "belonging to or about one person",
-      "个人的",
-      "Never share {personal} information, like your address, online.|addicted anonymous | This is my {personal} opinion.|addicted anonymous | She writes her {personal} thoughts in a diary.|addicted anonymous",
-      "private anonymous",
-    ),
-    word(
-      "private",
-      "only for one person or a small group, not for everyone",
-      "私人的；私密的",
-      "Our conversation is {private}. Please leave us alone.|addicted anonymous | Make your account {private} so that only friends can see it.|addicted automatic | His parents pay for his {private} school.|addicted anonymous",
-      "personal public",
-    ),
-    word(
       "anonymous",
       "with a name that is not known or not given",
       "匿名的",
@@ -261,8 +231,6 @@ const safety = vocabularyTopic({
       addicted|games all night;phones people can't put down;sugar hard to stop|addicted means unable to stop; used to means familiar with|addicted 是上瘾的；used to 是习惯于|used=used to means familiar with something, not unable to stop=used to 是习惯，不是停不下来;allergic=allergic means your body reacts badly, not unable to stop=allergic 是过敏，不是上瘾|addicted to · get addicted|noun *addiction*|名词 *addiction*
       addiction|teenagers and phones;gaming help;hard ones to break|an addiction is being unable to stop; an identity is who you are|addiction 是成瘾；identity 是身份|identity/identities=an identity is who someone is, not being unable to stop=identity 是身份，不是成瘾;hacker=a hacker is a person, not being unable to stop=hacker 是黑客，不是成瘾;privacy/privacies=privacy is keeping your life to yourself, not being unable to stop=privacy 是隐私，不是成瘾|phone addiction · an addiction to|adjective *addicted*|形容词 *addicted*
       identity|a bank account in her name;a thief nobody knows yet;real names hidden online|identity is who someone is; an addiction is being unable to stop|identity 是身份；addiction 是成瘾|addiction/addictions=an addiction is being unable to stop, not who someone is=addiction 是成瘾，不是身份;privacy=privacy is keeping things to yourself, not who someone is=privacy 是隐私，不是身份;securities=security is being safe, not who someone is=security 是安全，不是身份|steal someone's identity · an identity card|plural *identities*|复数 *identities*
-      personal|an address not to share;my own opinion;her own thoughts in a diary|personal means about one person; anonymous means with no name|personal 是个人的；anonymous 是匿名的|addicted=addicted means unable to stop, not about one person=addicted 是上瘾的，不是个人的;anonymous=anonymous means with no name given, not about one person's own life=anonymous 是匿名的，不是个人的|personal information · my personal opinion|*personal* is not *personnel*, the staff|*personal* 不是 *personnel*（全体员工）
-      private|a conversation to be left alone for;an account only friends can see;a school parents pay for|private means only for one person or a few; anonymous means with no name|private 是私人的；anonymous 是匿名的|addicted=addicted means unable to stop, not only for a few people=addicted 是上瘾的，不是私人的;anonymous=anonymous means with no name given, not only for a few people=anonymous 是匿名的，不是私人的;automatic=automatic means working by itself, not only for friends=automatic 是自动的，不是仅限朋友的|a private school · keep it private|opposite *public*|反义词 *public*
       anonymous|a caller who gave no name;a writer whose name isn't known;a letter nobody knows who wrote|anonymous means with no name given; personal means about one person|anonymous 是匿名的；personal 是个人的|addicted=addicted means unable to stop, not with no name given=addicted 是上瘾的，不是匿名的;personal=personal means about one person, not with the name hidden=personal 是个人的，不是匿名的|stay anonymous · an anonymous letter|stress on *non*: a-NON-y-mous|重音在 *non*
     `,
   },

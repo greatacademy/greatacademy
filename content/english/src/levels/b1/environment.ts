@@ -214,13 +214,6 @@ const living = vocabularyTopic({
       "species plant",
     ),
     word(
-      "flood floods",
-      "a lot of water that covers land that is usually dry",
-      "洪水",
-      "The {flood} water destroyed hundreds of homes. | After days of rain, there were {floods} in the south.|droughts wildfires | The town was under water after the {flood}.",
-      "drought wildfire",
-    ),
-    word(
       "drought droughts",
       "a long time with little or no rain",
       "干旱",
@@ -260,7 +253,6 @@ const living = vocabularyTopic({
       endangered|a few thousand pandas in the wild;a few hundred gorillas left;a turtle protected by law|endangered means in danger of dying out; extinct means already gone|endangered 是濒危；extinct 是已灭绝|extinct=extinct means already gone forever, not still alive with a few left=extinct 是已经永远消失，不是还剩一些;wild=wild means living free in nature, not in danger of disappearing=wild 是野生自由的，不是面临消失|en · dan · gered|en- + danger + -ed|en- 加 danger 加 -ed
       ecosystem|fish, plants and insects in a lake;ocean life where everything depends on everything;every animal with a place|an ecosystem is all the living things of an area together; a habitat is one animal's home|ecosystem 是生态系统；habitat 是栖息地|habitat/habitats=habitat is the home of one kind of animal, not all living things depending on each other=habitat 是某种动物的家，不是相互依存的所有生物;environment/environments=environment is the air, water and land, not living things and how they depend on each other=environment 是空气、水和土地，不是生物之间的相互依存|e · co · sys · tem|eco- + system; y said like *i*|eco- 加 system
       creature|an octopus moving with eight arms;tiny living things in the soil;sea animals caught in bags|a creature is any living thing that can move; a species is a whole kind|creature 是能动的生物；species 是一个物种|species=species is a whole kind of living thing, not one animal that moves=species 是一整个物种，不是一只会动的动物;plant/plants=plant is a living thing that cannot move, such as a tree=plant 是不能移动的生物，比如树|crea · ture|-ture at the end, said like *cher*|结尾 -ture 读作 *cher*
-      flood|water that destroyed hundreds of homes;days of rain in the south;a town under water|a flood is a lot of water on dry land; a drought is a long time without rain|flood 是洪水；drought 是干旱|drought/droughts=drought is a long time with no rain, the opposite of too much water=drought 是长期不下雨，正好和水太多相反;wildfire/wildfires=wildfire is a fire spreading through forests, not water covering the land=wildfire 是在森林中蔓延的火，不是淹没土地的水|flood|oo said like *u* in *mud*|oo 读作 *mud* 里的 u
       drought|months with no rain;a summer without rain;rivers drying up|a drought is a long time with little or no rain; a flood is too much water|drought 是干旱；flood 是洪水|flood/Floods=flood is too much water covering the land, the opposite of no rain=flood 是水淹土地，正好和不下雨相反;wildfire/Wildfires=wildfire is a fire in a forest, not a long time with no rain=wildfire 是森林里的火，不是长期不下雨|drought|-ought said like *out*|-ought 读作 *out*
       wildfire|two weeks of burning;fires through forests in hot weather;water from planes|a wildfire is a fire that spreads through forests or grass; a drought is dry weather that can cause one|wildfire 是野火；drought 是干旱|flood/floods=flood is water covering the land, not fire spreading through forests=flood 是洪水淹地，不是蔓延的火;drought/droughts=drought is a long time with no rain, not a fire that burns=drought 是长期不下雨，不是燃烧的火|wild · fire|wild + fire, one word|wild 加 fire，写成一个词
     `,
@@ -302,13 +294,6 @@ const green = vocabularyTopic({
       "gas fuel",
     ),
     word(
-      "bin bins",
-      "a container for trash",
-      "垃圾桶",
-      "Put your empty bottles in the recycling {bin} outside, which is emptied every week. | The trash {bins} are emptied every Monday by the trash truck.|containers composts | That's trash: throw it in the {bin}, please.",
-      "container compost",
-    ),
-    word(
       "container containers",
       "a box, bottle or other thing for keeping something in",
       "容器",
@@ -335,13 +320,6 @@ const green = vocabularyTopic({
       "排放；排放物",
       "Cars send carbon {emissions} out of their pipes.|footprints bins | The new law limits the gas {emissions} that factories send into the air.|footprints bins | We must reduce the {emissions} of gas that we send into the air to slow climate change.|footprints bins",
       "footprint bin",
-    ),
-    word(
-      "gas gases",
-      "something like air that is not solid or liquid; a fuel of this kind burned for cooking and heating",
-      "气体；燃气",
-      "Oxygen is a {gas} that we breathe in. | We cook on a stove that burns {gas} from a pipe. | Some {gases} in the air trap heat like a blanket.|liquids coals",
-      "liquid coal",
     ),
     word(
       "footprint footprints",
@@ -384,12 +362,10 @@ const green = vocabularyTopic({
       solar|panels turning sunlight into power;energy from the sun;eight planets around the sun|solar means of or from the sun; renewable means it never runs out|solar 是太阳的；renewable 是可再生的|renewable=renewable means energy that never runs out, from wind or water too, not only of the sun=renewable 是永不枯竭的能源，也包括风和水，不只是太阳;sustainable=sustainable means able to go on without harm, not of or from the sun=sustainable 是能长期持续而无害，不是“太阳的”|so · lar|-ar at the end: solar energy · solar system|结尾是 -ar
       renewable|wind and sun that never run out;coal that will run out one day;wind, water and sun for electricity|renewable energy never runs out; solar energy comes only from the sun|renewable 能源永不枯竭；solar 只来自太阳|sustainable=sustainable is a way of doing things that can go on, not the energy itself that never runs out=sustainable 是能长期进行的做法，不是永不枯竭的能源本身;solar=solar means only from the sun, not from wind and water too=solar 只来自太阳，不包括风和水|re · new · a · ble|renew + -able|renew 加 -able
       electricity|lights turned off to save it;lights and fridge not working after a storm;power from sunlight|electricity is the power that makes lights and machines work; gas is burned for heat|electricity 是电；gas 是燃气|gas=gas is burned for cooking and heat, not the power that makes lights and fridges work=gas 是用来做饭取暖的燃气，不是让灯和冰箱运转的电;fuel=fuel is something burned for power, not the power that comes out of solar panels=fuel 是燃烧的燃料，不是太阳能板发出的电|e · lec · tric · i · ty|electric + -ity; c said like *s*|electric 加 -ity，c 读作 *s*
-      bin|bottles in a recycling container emptied every week;a trash truck every Monday;something to throw away|a bin is for trash; a container is for keeping things|bin 是垃圾桶；container 是装东西的容器|container/containers=container is for keeping things such as food, not for throwing trash away=container 是保存食物等东西的，不是扔垃圾的;compost/composts=compost is rotting plant waste for the garden, not a thing you throw trash into=compost 是园子里腐烂的植物废料，不是扔垃圾的桶|bin|a recycling bin · a trash bin · the bins|recycling bin 是“回收箱”
       container|rice kept dry with a lid;food at the shop without packaging;two liters of water|a container is for keeping things in; a bin is for trash|container 是容器；bin 是垃圾桶|bin/bins=bin is for trash you throw away, not for keeping food in=bin 是扔垃圾的，不是保存食物的;compost/composts=compost is rotting plant waste, not something you keep food in=compost 是腐烂的植物废料，不是存放食物的东西|con · tain · er|contain + -er|contain 加 -er
       reuse|the same bags back to the shop;jam jars kept as they were for pens;bottles used as vases|to reuse is to use the same thing again; to recycle is to make it into something new|reuse 是原样再用；recycle 是回收再造|recycle/Recycle/recycled/recycling=recycle means to make old things into new ones, not to use the same thing again as it is=recycle 是把旧物再造成新东西，不是原样再用;waste/Waste/wasted/wasting=waste means to use too much or throw away, the opposite of using again=waste 是浪费、扔掉，正好和再用相反|re · use|re- + use, said *ree-YOOZ*|re- 加 use
       carbon|carbon dioxide from planes;what trees store in their wood;a city's emissions|carbon is a chemical in coal and living things; oxygen is the gas we breathe|carbon 是碳；oxygen 是氧气|oxygen=oxygen is the gas we breathe in, not what trees take out of the air and store=oxygen 是我们吸入的气体，不是树从空气中吸收储存的东西;gas/gases=gas is anything like air, not the one chemical that trees store in wood=gas 是像空气一样的东西，不是树储存在木头里的那种元素|car · bon|carbon dioxide · carbon footprint|carbon dioxide 是二氧化碳
       emission|gas out of car pipes;gas factories send into the air;gas we send into the air|an emission is gas sent out into the air; a footprint is the total your life sends out|emission 是排放物；footprint 是总量足迹|footprint/footprints=footprint is the total carbon a person's life causes, not the gas that comes out of a pipe=footprint 是一个人生活造成的碳总量，不是管子里排出的气体;bin/bins=bin is a container for trash, not gas in the air=bin 是垃圾桶，不是空气中的气体|e · mis · sion|emit + -ssion|emit 变 emission，双写 s
-      gas|oxygen that we breathe in;a stove fed from a pipe;heat trapped in the air|a gas is like air, not solid or liquid; coal is a solid stone|gas 是气体；coal 是固体的煤|liquid/liquids=liquid is something like water that you can pour, not something like air=liquid 是能倒的液体，不是像空气的东西;coal/coals=coal is hard black stone, not something like air that we breathe or that comes through a pipe=coal 是坚硬的黑石头，不是像空气那样能呼吸或通过管道输送的东西|gas|gases in British English, gasses also in American English|复数 gases
       footprint|marks in the snow;a carbon footprint from flying;a muddy mark on the floor|a footprint is a mark left by a foot, or the carbon a person's life causes|footprint 是脚印或碳足迹|emission/emissions=emission is gas sent into the air, not a mark left by a foot=emission 是排放的气体，不是脚留下的印子;bin/bins=bin is a container for trash, not a mark on the ground=bin 是垃圾桶，不是地上的印子|foot · print|carbon footprint · leave footprints|carbon footprint 是“碳足迹”
       sustainable|ways of farming;fish that will not run out;years of travel without harm|sustainable means able to go on for a long time without harm; toxic means poisonous|sustainable 是可持续的；toxic 是有毒的|renewable=renewable is energy that never runs out, not a way of farming or travel that goes on without harm=renewable 是永不枯竭的能源，不是无害持续的耕种或出行方式;toxic=toxic means poisonous, the opposite of not harming the environment=toxic 是有毒的，正好和不伤害环境相反|sus · tain · a · ble|sustain + -able|sustain 加 -able
       compost|vegetable waste rotting into soil food;fruit and vegetable waste;grandma's garden plants|compost is rotting plant waste that feeds soil; a landfill is where trash is buried|compost 是堆肥；landfill 是垃圾填埋场|bin=bin is a container for trash, not rotting waste that feeds soil=bin 是垃圾桶，不是喂养土壤的腐烂废物;landfill=landfill is a place where trash is buried, not food for garden plants=landfill 是填埋垃圾的地方，不是园子植物的养料|com · post|*compost* is not a *post*; stress on *COM*|重音在 *COM*
@@ -721,13 +697,6 @@ const weather = vocabularyTopic({
       "hurricane earthquake",
     ),
     word(
-      "earthquake earthquakes",
-      "a sudden shaking of the ground",
-      "地震",
-      "The {earthquake} shook the whole city. | Japan has many {earthquakes}, when the ground shakes suddenly.|volcanoes tsunamis | When the {earthquake} shakes the ground, strong buildings do not fall down.",
-      "volcano tsunami",
-    ),
-    word(
       "volcano volcanoes",
       "a mountain with a hole at the top that fire and hot rock can come out of",
       "火山",
@@ -755,13 +724,6 @@ const weather = vocabularyTopic({
       "A light, cool {breeze} came from the sea. | The leaves moved gently in the {breeze}. | Gentle {breezes} kept us cool.|hurricanes showers",
       "hurricane shower",
     ),
-    word(
-      "shower showers",
-      "a short period of rain; a wash under water that comes down from above",
-      "阵雨；淋浴",
-      "There will be short {showers} of rain this afternoon.|rainfalls breezes | I have a {shower} every morning. | We got wet in a sudden {shower}.",
-      "rainfall breeze",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -785,12 +747,10 @@ const weather = vocabularyTopic({
       heatwave|40°C;danger to old people from heat;far too hot to go out|a heatwave is a period of very hot weather; a drought is a long time without rain|heatwave 是热浪；drought 是干旱|drought/Droughts=drought is a long time without rain, not very hot days=drought 是长期无雨，不是酷热的日子;hurricane/Hurricanes=hurricane is a storm with strong winds, not hot weather=hurricane 是强风暴，不是炎热天气|heat · wave|heat + wave; also written *heat wave*|heat 加 wave
       hurricane|huge winds from the sea onto the coast;storms over the warm sea;a storm hundreds of kilometers wide from the ocean|a hurricane starts over the sea and is huge; a tornado is narrow and moves over land|hurricane 在海上形成，范围巨大；tornado 狭窄，在陆地移动|tornado/Tornadoes=tornado is a narrow spinning wind over land, not a huge storm from the sea=tornado 是陆地上狭窄的旋风，不是来自海上的巨大风暴;tsunami/Tsunamis=tsunami is a giant wave, not a storm of wind=tsunami 是巨浪，不是风暴|hur · ri · cane|double r: hur-ri-cane|双写 r
       tornado|a narrow spinning wind lifting cars;the middle of the USA far from the sea;spinning wind across the fields|a tornado is a narrow spinning wind over land; a hurricane is a huge storm from the sea|tornado 是陆上龙卷风；hurricane 是海上飓风|hurricane/Hurricanes=hurricane is a huge storm that starts over the sea, not a narrow spinning wind over fields=hurricane 是海上形成的巨大风暴，不是田野上狭窄的旋风;earthquake/Earthquakes=earthquake is the ground shaking, not a wind=earthquake 是地面震动，不是风|tor · na · do|tornadoes with -es|复数 tornadoes
-      earthquake|a whole city shaking;sudden shaking in Japan;strong buildings that stay up|an earthquake is the ground shaking; a volcano is a mountain that throws out fire|earthquake 是地震；volcano 是火山|volcano/volcanoes=volcano is a mountain with fire and rock coming out, not the ground shaking=volcano 是喷出火和岩石的山，不是地面震动;tsunami/tsunamis=tsunami is a giant wave in the sea, not shaking ground=tsunami 是海里的巨浪，不是地面震动|earth · quake|earth + quake, one word|earth 加 quake
       volcano|ash covering a town;smoke from mountaintops in Iceland;a climb to the top of an old one|a volcano is a mountain that fire and hot rock come out of; an earthquake is the ground shaking|volcano 是火山；earthquake 是地震|earthquake/earthquakes=earthquake is the ground shaking, not a mountain with smoke and fire coming out of its top=earthquake 是地面震动，不是顶上冒烟喷火的山;tsunami/tsunamis=tsunami is a giant wave, not a mountain=tsunami 是巨浪，不是山|vol · ca · no|volcanoes with -es|复数 volcanoes
       tsunami|a huge wave washing away villages;a wave caused by an earthquake under the sea;giant waves across the ocean|a tsunami is a giant wave caused by an earthquake; a hurricane is a storm of wind|tsunami 是海啸巨浪；hurricane 是飓风|hurricane/hurricanes/Hurricanes=hurricane is a storm of strong winds, not a giant wave caused by an earthquake=hurricane 是强风暴，不是地震引起的巨浪;earthquake/earthquakes/Earthquakes=earthquake is shaking ground that can cause the wave, not the wave itself=earthquake 是引起巨浪的地震，不是巨浪本身|tsu · na · mi|a silent t at the start: *soo-NAH-mee*|开头 t 不发音
       rainfall|very little in a dry area;200 millimeters of rain this year;a whole month that caused floods|rainfall is the amount of rain in a place; a shower is one short rain|rainfall 是降雨量；shower 是阵雨|shower/Shower=shower is one short rain, not the amount of rain over months=shower 是一阵短雨，不是几个月的雨量;forecast/Forecast=forecast says what weather will come, not how much rain has fallen=forecast 是预报将来的天气，不是已经下了多少雨|rain · fall|rain + fall, no plural|rain 加 fall，没有复数
       breeze|a light, cool wind from the sea;leaves moving gently;gentle winds that kept us cool|a breeze is a light, gentle wind; a hurricane is a terrible storm|breeze 是微风；hurricane 是飓风|hurricane/hurricanes=hurricane is a terrible storm with huge winds, not a light gentle wind=hurricane 是带狂风的可怕风暴，不是轻柔的风;shower/showers=shower is a short rain, not a light wind=shower 是一阵短雨，不是微风|breeze|ee said long, and z said like z|ee 读长音
-      shower|short rains this afternoon;a wash every morning;a sudden rain that got us wet|a shower is a short rain or a wash under falling water; rainfall is the amount of rain|shower 是阵雨或淋浴；rainfall 是降雨量|rainfall/rainfalls=rainfall is the amount of rain over a time, not one short rain or a wash=rainfall 是一段时间的雨量，不是一阵雨或淋浴;breeze/breezes=breeze is a light wind, not water falling on you=breeze 是微风，不是落在身上的水|show · er|have a shower · take a shower|have/take a shower
     `,
   },
 });
@@ -885,13 +845,6 @@ const materials = vocabularyTopic({
       "Some mushrooms contain {poison}. | Keep {poisons} away from children, because they could kill them.|smoke medicines | The farmer used {poison} to kill the rats.",
       "smoke medicine",
     ),
-    word(
-      "smoke smokes smoked smoking",
-      "the gray or black gas that rises from something burning; to breathe in the gas from a burning cigarette",
-      "烟；吸烟",
-      "Black {smoke} came out of the factory chimney. | Where there's {smoke}, there's fire. | My uncle {smokes} twenty cigarettes a day.|burns poisons",
-      "poison fire",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -920,7 +873,6 @@ const materials = vocabularyTopic({
       leak|a roof with a small hole in the rain;gas smelled in the kitchen;oil through a small hole in a car|a leak comes out slowly through a hole; a spill falls out by accident|leak 是从洞里漏出；spill 是不小心洒出|spill/spills/spilling=spill means liquid falling out when a cup or bottle is knocked, not coming through a hole=spill 是杯瓶打翻洒出，不是从洞里漏出;dump/dumps/dumping=dump means to throw things away somewhere wrong, not liquid coming through a hole=dump 是乱丢东西，不是液体从洞里漏出|leak|ea said long; *leek* is a vegetable|ea 读长音；*leek* 是韭葱
       spill|coffee from a knocked-over cup;oil from a ship that turned over;milk when you are not careful|to spill is to let liquid fall out by accident; to leak is for liquid to come through a hole|spill 是洒出；leak 是漏出|leak/leaked=leak means liquid comes slowly through a hole, not falling out when a cup is knocked over=leak 是从洞里慢慢漏出，不是杯子打翻洒出;dump/dumped=dump means to throw away on purpose, not by accident=dump 是故意丢弃，不是不小心|spill|spilled or spilt|过去式 spilled 或 spilt
       poison|mushrooms that contain it;things kept away from children because they could kill;what a farmer used on rats|poison is something that can kill or harm if eaten or drunk; medicine makes you better|poison 是毒药；medicine 是药物|smoke=smoke is gray gas from a fire, not something in mushrooms that kills=smoke 是火冒出的烟，不是蘑菇里的毒;medicine/medicines=medicine makes you better, the opposite of something that kills=medicine 是治病的药，正好和致命的毒药相反|poi · son|oi said like *oy*; the adjective is *poisonous*|oi 读作 *oy*；形容词 *poisonous*
-      smoke|black clouds from a factory chimney;the sign of a fire;twenty cigarettes a day|smoke is the gas that rises from burning; fire is the burning itself|smoke 是烟；fire 是火|poison/poisons=poison is something that kills if eaten, not the gray gas from burning=poison 是吃了致命的东西，不是燃烧冒出的灰色气体;fire=fire is the hot flames themselves, not the gray gas that rises from them=fire 是火焰本身，不是升起的灰色烟;burns=burns means is on fire, not breathing in smoke from a cigarette=burns 是着火，不是吸烟|smoke|smoke cigarettes · no smoking|no smoking 是“禁止吸烟”
     `,
   },
 });

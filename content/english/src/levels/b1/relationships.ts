@@ -22,20 +22,6 @@ const relationships = vocabularyTopic({
   prerequisites: ["a2-words-relatives"],
   words: [
     word(
-      "relationship relationships",
-      "the way two or more people feel about and behave toward each other",
-      "关系",
-      "I have a good {relationship} with my parents. | They were boyfriend and girlfriend, but their {relationship} ended after three years. | Good {relationships} with friends and coworkers need trust.|marriages generations",
-      "marriage generation",
-    ),
-    word(
-      "couple couples",
-      "two people who are married or in a romantic relationship",
-      "情侣；夫妻",
-      "The {couple} next door, Tom and his wife Anna, just had their first baby. | Sam and Mia fell in love at school and have been a {couple} ever since.|generation class | Many {couples} who love each other get married in spring.|generations neighbors",
-      "generation neighbor",
-    ),
-    word(
       "marriage marriages",
       "the relationship between two people who are married",
       "婚姻",
@@ -69,13 +55,6 @@ const relationships = vocabularyTopic({
       "女朋友",
       "He's bringing his {girlfriend} to the party: she's very nice. | Max and his {girlfriend}, Sara, have been together for a year. | Jack bought his {girlfriend} flowers for her birthday.",
       "boyfriend couple",
-    ),
-    word(
-      "single",
-      "not married or not in a romantic relationship",
-      "单身的",
-      "My aunt has never married and has no partner: she's {single}. | Are you married, or are you {single} with no partner? | He's been {single} since he broke up with his girlfriend.",
-      "engaged romantic",
     ),
     word(
       "romantic",
@@ -122,14 +101,11 @@ const relationships = vocabularyTopic({
       ),
     },
     notes: `
-      relationship|getting on with parents;boyfriend and girlfriend for three years;friends and coworkers who trust each other|a relationship is how people feel and act toward each other; a marriage is between husband and wife|relationship 是关系；marriage 是婚姻|marriage/marriages=a marriage is between a husband and wife, not any way people get on=marriage 是夫妻之间的婚姻，不是任何人际关系;generation/generations=a generation is people born at the same time, not how two people get on=generation 是同一时期出生的人，不是两人的关系|a good relationship · a relationship with|from *relate*|来自 *relate*
-      couple|Tom and his wife Anna next door;in love since school;people in love who marry in spring|a couple is two people in love; a neighbor is one person living near you|couple 是一对情侣或夫妻；neighbor 是邻居|generation/generations=a generation is all the people born at the same time, not two people in love=generation 是同一时期出生的人，不是一对恋人;neighbor/neighbors=a neighbor is a person living near you, not two people in love=neighbor 是住在附近的人，不是一对恋人;class=a class is a group of students, not two people in love=class 是一班学生，不是一对恋人|a young couple · a married couple|*a couple of* also means two or a few|*a couple of* 也表示两个或几个
       marriage|60 years as husband and wife;a big decision;from the wedding day until he died|a marriage is being husband and wife; a childhood is the time when you are a child|marriage 是婚姻；childhood 是童年|childhood/Childhood=a childhood is the time when you are a child, not being husband and wife=childhood 是童年，不是夫妻关系;acquaintance/Acquaintance=an acquaintance is a person you know a little, not being husband and wife=acquaintance 是熟人，不是夫妻关系;generation=a generation is people born at the same time, not being husband and wife=generation 是同代人，不是婚姻|a happy marriage · marriage is|verb *marry*; a *wedding* is the day, *marriage* the life after|动词 *marry*；*wedding* 是婚礼那天，*marriage* 是婚后生活
       divorce|parents apart when she was six;a couple ending their marriage;one in three marriages|divorce is the legal end of a marriage; engaged means agreeing to marry|divorce 是离婚；engaged 是订婚|engaged=engaged means you have agreed to marry, not ended a marriage=engaged 是答应结婚，不是结束婚姻;romantic=romantic is about showing love, not ending a marriage=romantic 是浪漫，不是离婚;childhood=a childhood is the time you are a child, not the end of a marriage=childhood 是童年，不是婚姻的结束;generation=a generation is people born at the same time, not the end of a marriage=generation 是同代人，不是婚姻的结束|get divorced · get a divorce|noun and verb|既是名词也是动词
       engaged|Lisa saying yes to marry Tom;going to marry a girl from Canada;two years planning the wedding|engaged means agreed to marry; single means not in a relationship|engaged 是订婚的；single 是单身的|single=single means not in a relationship, not agreed to marry someone=single 是单身，不是订了婚;romantic=romantic means showing love, not agreed to marry=romantic 是浪漫的，不是订了婚;divorced=divorced means a marriage has ended, not that a wedding is coming=divorced 是离了婚，不是婚礼即将到来|get engaged · engaged to|*engaged* also means busy on a phone line|*engaged* 也指电话占线
       boyfriend|a sister's partner who is a he;met at university and now her husband;a he who makes her laugh|a boyfriend is a man; a girlfriend is a woman|boyfriend 是男朋友；girlfriend 是女朋友|girlfriend=a girlfriend is a woman, but the partner here is a he=girlfriend 是女性，而这里的对象是男性;couple=a couple is two people, not one partner=couple 是两个人，不是一位伴侣|have a boyfriend · her boyfriend|one word|是一个词
       girlfriend|a she brought to a party;Max and Sara;flowers for her birthday|a girlfriend is a woman; a boyfriend is a man|girlfriend 是女朋友；boyfriend 是男朋友|boyfriend=a boyfriend is a man, but the partner here is a she=boyfriend 是男性，而这里的对象是女性;couple=a couple is two people, not one partner=couple 是两个人，不是一位伴侣|his girlfriend · a new girlfriend|one word|是一个词
-      single|an aunt with no partner;married or with no partner;after a break-up|single means not in a relationship; engaged means agreed to marry|single 是单身的；engaged 是订婚的|engaged=engaged means agreed to marry, not without a partner=engaged 是订了婚，不是没有伴侣;romantic=romantic means showing love, not without a partner=romantic 是浪漫的，不是没有伴侣|single and lives alone · stay single|*single* also means only one: a single ticket|*single* 也表示单个：a single ticket
       romantic|dinner by candlelight;two students falling in love;a dad who forgot the anniversary|romantic means showing love; single means having no partner|romantic 是浪漫的；single 是单身的|single=single means having no partner, not showing love=single 是单身，不是浪漫;divorced=divorced means a marriage has ended, not showing love in a special way=divorced 是离了婚，不是浪漫|a romantic dinner · a romantic film|from *romance*|来自 *romance*
       acquaintance|someone from the office, not a close friend;old people from a first job;people she knows a little|an acquaintance is someone you know a little; a stranger is someone you don't know|acquaintance 是熟人；stranger 是陌生人|stranger/strangers=a stranger is someone you don't know at all, not someone you know a little=stranger 是完全不认识的人，不是有点认识的人;boyfriend/boyfriends=a boyfriend is a close romantic partner, not someone you know a little=boyfriend 是亲密的男朋友，不是只有点认识的人|an old acquaintance · just an acquaintance|a c comes before the q|q 前面有个 c
       generation|grandparents, parents and children;people born after 2000;passing a recipe down|a generation is people born at the same time; a couple is two people in love|generation 是一代人；couple 是一对情侣|couple/couples=a couple is two people in love, not people born at the same time=couple 是一对恋人，不是同代人;relationship/relationships=a relationship is how people get on, not people born at the same time=relationship 是关系，不是同代人;marriage=a marriage is between husband and wife, not people born at the same time=marriage 是婚姻，不是同代人|the younger generation · three generations|*generation* also means making power: electricity generation|*generation* 也指发电：electricity generation
@@ -160,14 +136,6 @@ const personality = vocabularyTopic({
       "character",
     ),
     word(
-      "character characters",
-      "all the qualities that make a person who they are",
-      "性格；品质",
-      "Honesty is an important part of her {character}. | It's not in his {character} to lie. | Her brother has a very calm {character}: nothing makes him angry.",
-      "habit hobby",
-      "personality",
-    ),
-    word(
       "generous",
       "happy to give money, time or help to others",
       "慷慨的；大方的",
@@ -180,13 +148,6 @@ const personality = vocabularyTopic({
       "自私的",
       "Don't be so {selfish}! Share your sweets with your brother.|mature sociable | It was {selfish} of him to take the last piece of cake.|generous considerate | She's too {selfish} to help anyone.|generous considerate",
       "shellfish generous",
-    ),
-    word(
-      "shy shyer shyest",
-      "nervous and uncomfortable with other people, especially new people",
-      "害羞的",
-      "He was too {shy} to ask her to dance. | She was {shy} at first, but now she talks to everyone. | Don't be {shy}. Come and say hello.",
-      "outgoing sociable",
     ),
     word(
       "outgoing",
@@ -257,10 +218,8 @@ const personality = vocabularyTopic({
     },
     notes: `
       personality|kind to everyone she meets;twins, one shy and one outgoing;a teacher keeping a class calm|personality is the kind of person you are; a habit is something you do often|personality 是个性；habit 是习惯|habit/habits=a habit is something you do often, not the kind of person you are=habit 是常做的事，不是性格;hobby/hobbies=a hobby is something you do for fun, not the kind of person you are=hobby 是业余爱好，不是性格|a strong personality · a friendly personality|close to *character*|和 *character* 意思相近
-      character|honesty as an important part;not one to lie;a brother nothing makes angry|character is the qualities that make you who you are; a hobby is something you enjoy doing|character 是品格；hobby 是爱好|habit=a habit is something you do often, not all the qualities that make you who you are=habit 是习惯，不是品格;hobby=a hobby is something you do for fun, not the qualities that make you who you are=hobby 是业余爱好，不是品格|a calm character · in his character|*character* is also a person in a story|*character* 也指故事里的人物
       generous|paying for dinner;giving time and always helping;a big gift to a school|generous means happy to give; selfish means caring only about yourself|generous 是慷慨的；selfish 是自私的|shy=shy means nervous with people, not happy to give=shy 是害羞，不是慷慨;stubborn=stubborn means not changing your mind, not happy to give=stubborn 是固执，不是慷慨;sociable=sociable means enjoying company, not happy to give money or gifts=sociable 是好交际，不是慷慨;mature=mature means sensible like an adult, not happy to give=mature 是成熟，不是慷慨|generous with · a generous gift|noun *generosity*|名词 *generosity*
       selfish|sweets not shared with a brother;taking the last piece of cake;never helping anyone|selfish means caring only about yourself; generous means happy to give|selfish 是自私的；generous 是慷慨的|generous=generous means happy to give, not caring only about yourself=generous 是乐于给予，不是自私;considerate=considerate means thinking of others, not only about yourself=considerate 是体贴别人，不是自私;mature=mature means sensible like an adult, not caring only about yourself=mature 是成熟，不是自私;sociable=sociable means enjoying company, not caring only about yourself=sociable 是好交际，不是自私;shellfish=shellfish are sea animals with shells, not a word for how a person behaves=shellfish 是贝类海鲜，不是形容人的词|selfish of him · too selfish to|*self* + *-ish*; not *shellfish*|由 *self* 加 *-ish* 构成；不是 *shellfish*
-      shy|too nervous to ask someone to dance;quiet at first, then talking to everyone;told to come and say hello|shy means nervous with people; outgoing means liking to meet people|shy 是害羞的；outgoing 是外向的|outgoing=outgoing means liking to meet new people, not nervous with them=outgoing 是外向，不是紧张害羞;sociable=sociable means enjoying company, not nervous with people=sociable 是好交际，不是害羞|too shy to · shy at first|comparative *shyer*|比较级 *shyer*
       outgoing|a sister who talks to everyone;people who love meeting others;a brother who prefers staying home|outgoing means liking to meet people; shy means nervous with them|outgoing 是外向的；shy 是害羞的|shy/Shy=shy means nervous with new people, not liking to meet them=shy 是害羞，不是喜欢结识新人;stubborn/Stubborn=stubborn means not changing your mind, not liking to meet people=stubborn 是固执，不是外向|very outgoing · an outgoing person|*outgoing* also means leaving a job: the outgoing president|*outgoing* 也指即将离任的：the outgoing president
       sensitive|careful words about weight;noticing when friends are sad;skin that needs sun cream|sensitive means easily upset or quick to notice feelings; easygoing means relaxed|sensitive 是敏感的；easygoing 是随和的|outgoing=outgoing means liking to meet people, not easily upset=outgoing 是外向，不是敏感;easygoing=easygoing means relaxed and not easily upset=easygoing 是随和，不容易被惹恼;stubborn=stubborn means not changing your mind, not quick to notice feelings or easily hurt=stubborn 是固执，不是敏感;selfish=selfish means caring only about yourself, not noticing how others feel=selfish 是自私，不会察觉别人的感受;sociable=sociable means enjoying company, not easily hurt by the sun=sociable 是好交际，不是容易被晒伤|sensitive about · sensitive skin|not *sensible*, which means having good sense|不是 *sensible*（明智的）
       sociable|neighbors who invite us for dinner;not wanting company today;dogs that like company|sociable means enjoying being with people; shy means nervous with them|sociable 是好交际的；shy 是害羞的|shy=shy means nervous with people, not enjoying inviting them=shy 是害羞，不是喜欢请人吃饭;selfish=selfish means caring only about yourself, not enjoying company=selfish 是自私，不是好交际;stubborn=stubborn means not changing your mind, not enjoying company=stubborn 是固执，不是好交际;mature=mature means sensible like an adult, not wanting company=mature 是成熟，不是想要陪伴;socket=a socket is where you plug things in, not a friendly person=socket 是插座，不是爱交际的人|very sociable · sociable animals|from *social*|来自 *social*
@@ -285,13 +244,6 @@ const gettingOn = vocabularyTopic({
   ),
   prerequisites: ["a2-words-people-together"],
   words: [
-    word(
-      "support supports supported supporting",
-      "to help someone, especially when they have problems",
-      "支持；帮助",
-      "My family always {supports} me and helps me when things are difficult.|blames criticizes | Thank you for all your {support}.|argument quarrel | Which football team do you {support}? I'm a big fan of Liverpool.",
-      "blame criticize",
-    ),
     word(
       "apologize apologizes apologized apologizing",
       "to say that you are sorry",
@@ -326,13 +278,6 @@ const gettingOn = vocabularyTopic({
       "批评；指责",
       "My boss {criticized} my report in front of everyone and said it was full of mistakes.|praised ignored | It's easy to {criticize} other people and say what they do wrong. | Parents shouldn't always {criticize} their children; they should also praise them.",
       "praise ignore",
-    ),
-    word(
-      "praise praises praised praising",
-      "to say that someone or something is very good",
-      "表扬；称赞",
-      "The teacher {praised} her for her excellent essay.|blamed criticized | Children need {praise} when they do well, as well as rules. | Everyone {praises} the food at that restaurant: it's delicious.|blames criticizes",
-      "blame criticize",
     ),
     word(
       "complain complains complained complaining",
@@ -395,13 +340,11 @@ const gettingOn = vocabularyTopic({
       ),
     },
     notes: `
-      support|family help when things are difficult;thanks for help;a football team|to support is to help; to blame is to say someone is responsible for something bad|support 是支持；blame 是责备|blame/blames=to blame is to say someone caused something bad, not to help them=blame 是归咎，不是帮助;criticize/criticizes=to criticize is to say what is bad, not to help=criticize 是批评，不是帮助;argument=an argument is an angry talk, not help you thank someone for=argument 是争吵，不是值得感谢的帮助;quarrel=a quarrel is an angry argument, not help=quarrel 是争吵，不是帮助;forgive=to forgive is to stop being angry, not to be a fan of a team=forgive 是原谅，不是支持球队|support someone · support a team|noun and verb|既是名词也是动词
       apologize|saying sorry for a broken phone;"I'm sorry I'm late";hurt feelings|to apologize is to say sorry; to complain is to say you are not happy|apologize 是道歉；complain 是抱怨|complain/complained=to complain is to say you are not happy, not to say sorry=complain 是抱怨，不是道歉;disagree/disagreed=to disagree is to have a different opinion, not to say sorry=disagree 是意见不同，不是道歉|apologize to · apologize for|noun *apology*|名词 *apology*
       forgive|"I didn't mean it";years of anger about a birthday;not angry any more|to forgive is to stop being angry; to blame is to say someone is responsible|forgive 是原谅；blame 是责备|criticize/criticized=to criticize is to say what is bad, not to stop being angry=criticize 是批评，不是原谅;blame/blamed=to blame is to say someone is responsible, not to stop being angry=blame 是归咎，不是原谅|forgive someone for · please forgive me|past *forgave*, *forgiven*|过去式 *forgave*，过去分词 *forgiven*
       admit|a broken window and sorry;being wrong;mistakes she says were others'|to admit is to agree something bad is true; to deny is to say it isn't true|admit 是承认；deny 是否认|deny/denied/denies=to deny is to say something is not true, not to agree it is=deny 是否认，不是承认;complain/complained=to complain is to say you are not happy, not to agree something bad is true=complain 是抱怨，不是承认;forgives=to forgive is to stop being angry with someone, not to agree your own mistake is true=forgive 是原谅别人，不是承认自己的错|admit a mistake · I must admit|past *admitted* doubles the t|过去式 *admitted* 双写 t
       blame|a broken window that wasn't my fault;the weather and an accident;an accident nobody caused on purpose|to blame is to say someone is responsible for something bad; to praise is to say they did well|blame 是责备；praise 是表扬|praise/praised/praises=to praise is to say something is good, not that someone caused something bad=praise 是表扬，不是归咎;thank/thanked/thanks=to thank is to say you are grateful, not that someone caused something bad=thank 是感谢，不是归咎|blame someone for · don't blame me|*blame* is also a noun: take the blame|*blame* 也是名词：take the blame
       criticize|a report full of mistakes;saying what others do wrong;children who should also be praised|to criticize is to say what is bad; to praise is to say what is good|criticize 是批评；praise 是表扬|praise/praised=to praise is to say something is good, not what is bad=praise 是夸好的，不是批评;ignore/ignored=to ignore is to pay no attention, not to say what is bad=ignore 是不理睬，不是批评|criticize someone · easy to criticize|British spelling *criticise*|英式拼写 *criticise*
-      praise|an excellent essay;doing well, as well as rules;delicious food|to praise is to say something is very good; to blame is to say someone caused something bad|praise 是表扬；blame 是责备|blame/blamed/blames=to blame is to say someone caused something bad, not that they did well=blame 是归咎，不是表扬;criticize/criticized/criticizes=to criticize is to say what is bad, not what is very good=criticize 是批评，不是表扬;quarrel=a quarrel is an angry argument, not something children need when they do well=quarrel 是争吵，不是孩子做得好时需要的东西|praise someone for · need praise|*praise* is not *price*|*praise* 不是 *price*
       complain|neighbors asking for quiet about noise;food at dinner;the weather|to complain is to say you are not happy; to apologize is to say sorry|complain 是抱怨；apologize 是道歉|apologize/apologized/apologizing=to apologize is to say sorry, not to say you are not happy=apologize 是道歉，不是抱怨;lie/lied/lying=to lie is to say something untrue, not to say you are not happy=lie 是说谎，不是抱怨|complain about · complain to|noun *complaint*|名词 *complaint*
       deserve|a holiday after hard work;a prize after hard work;a kind girlfriend he is rude to|to deserve is to have earned something; to deny is to say something isn't true|deserve 是应得；deny 是否认|deny=to deny is to say something isn't true, not to have earned it=deny 是否认，不是应得;ignore=to ignore is to pay no attention, not to have earned something=ignore 是不理睬，不是应得;refused=to refuse is to say no, not to have earned something=refuse 是拒绝，不是应得;forgot=to forget is not to remember, not to have earned something=forget 是忘记，不是应得|deserve a rest · deserve to win|*deserve* is not *reserve*|*deserve* 不是 *reserve*
       quarrel|brothers shouting about money;friends again after one;two people told to be friends again|a quarrel is an angry argument; a joke is something funny|quarrel 是争吵；joke 是笑话|joke=a joke is something funny, not an angry argument=joke 是笑话，不是争吵;chat=a chat is a friendly talk, not an angry argument=chat 是友好的聊天，不是争吵;apologized/apologizing=to apologize is to say sorry, not to argue angrily=apologize 是道歉，不是吵架;laughed/laughing=to laugh is to show something is funny, not to argue angrily=laugh 是笑，不是吵架|have a quarrel · quarrel about|American *quarreled*, British *quarrelled*|美式 *quarreled*，英式 *quarrelled*
@@ -445,20 +388,6 @@ const emotions = vocabularyTopic({
       "愤怒",
       "He couldn't hide his {anger} and shouted when he saw the broken window. | She shouted in {anger} and slammed the door. | Count to ten to control your {anger} when someone annoys you.",
       "joy fear",
-    ),
-    word(
-      "fear fears",
-      "the feeling you have when you think something bad may happen",
-      "恐惧；害怕",
-      "Her {fear} of spiders is so strong that she screams when she sees one. | The children were shaking with {fear} as the storm got closer. | You must face your {fears}, the things that frighten you.|joys angers",
-      "joy anger",
-    ),
-    word(
-      "joy",
-      "great happiness",
-      "喜悦；快乐",
-      "The baby brought {joy} to the whole family. | She jumped for {joy} when she heard the news. | Music brings {joy} and happiness to many people.",
-      "anger fear",
     ),
     word(
       "grateful",
@@ -531,8 +460,6 @@ const emotions = vocabularyTopic({
       emotion|someone who never cries or laughs;fear as a natural one;a voice saying goodbye|an emotion is a strong feeling; an opinion is what you think|emotion 是情感；opinion 是观点|opinion/opinions=an opinion is what you think about something, not a strong feeling like love or fear=opinion 是看法，不是爱或恐惧这样的情感;situation/situations=a situation is what is happening, not a feeling=situation 是情况，不是情感|show your emotions · full of emotion|adjective *emotional*|形容词 *emotional*
       emotional|everyone crying at the airport;starting to cry about a grandmother;changes in teenagers|emotional means showing strong feelings; grateful means wanting to thank|emotional 是激动的；grateful 是感激的|grateful=grateful means wanting to thank someone, not crying with strong feelings=grateful 是感激，不是情绪激动得哭;ashamed=ashamed means feeling bad about what you did, not crying at a goodbye=ashamed 是羞愧，不是告别时激动;relieved=relieved means happy something bad is over, not showing strong feelings and crying=relieved 是松了口气，不是激动得哭|get emotional · an emotional goodbye|from *emotion*|来自 *emotion*
       anger|shouting at a broken window;a slammed door;counting to ten|anger is a strong annoyed feeling; joy is great happiness|anger 是愤怒；joy 是喜悦|joy=joy is great happiness, not the feeling that makes you shout and slam doors=joy 是喜悦，不是让人大喊摔门的情绪;fear=fear is being afraid, not the feeling of being very annoyed=fear 是害怕，不是恼怒|in anger · control your anger|adjective *angry*|形容词 *angry*
-      fear|screaming at spiders;shaking as a storm came;things that frighten you|fear is the feeling that something bad may happen; joy is great happiness|fear 是恐惧；joy 是喜悦|joy/joys=joy is great happiness, not the feeling that something bad may happen=joy 是喜悦，不是担心坏事发生;anger/angers=anger is feeling very annoyed, not afraid=anger 是愤怒，不是害怕|a fear of · shaking with fear|*fear* is also a verb: I fear the worst|*fear* 也是动词：I fear the worst
-      joy|a baby for the whole family;jumping at good news;music and happiness|joy is great happiness; fear is being afraid|joy 是喜悦；fear 是恐惧|anger=anger is feeling very annoyed, not great happiness=anger 是愤怒，不是喜悦;fear=fear is being afraid, not great happiness=fear 是害怕，不是喜悦|jump for joy · bring joy|adjective *joyful*|形容词 *joyful*
       grateful|all your help;everyone who gave money;friends visiting in hospital|grateful means wanting to thank; annoyed means a little angry|grateful 是感激的；annoyed 是恼火的|annoyed=annoyed means a little angry, not wanting to thank someone=annoyed 是有点生气，不是感激;ashamed=ashamed means feeling bad about what you did, not wanting to thank=ashamed 是羞愧，不是感激;confused=confused means not understanding, not wanting to thank=confused 是困惑，不是感激;graceful=graceful means moving in a smooth, beautiful way, not thankful=graceful 是优雅，不是感激|grateful for · grateful to|*grate-* not *great-*: g-r-a-t-e-f-u-l|拼作 *grate-* 不是 *great-*
       disappointed|exam results worse than hoped;a canceled concert;not coming home for a birthday|disappointed means sad because something was worse than you hoped; relieved means happy a problem is over|disappointed 是失望的；relieved 是松了口气的|grateful=grateful means wanting to thank someone, not sad about something worse than you hoped=grateful 是感激，不是失望;relieved=relieved means happy a problem is over, not sad things went wrong=relieved 是松了口气，不是失望|disappointed with · disappointed when|*disappoint* has one s, double p|*disappoint* 一个 s、两个 p
       frustrated|a slow computer;nobody listening to ideas;failing a driving test again|frustrated means annoyed because you can't do what you want; grateful means wanting to thank|frustrated 是受挫的；grateful 是感激的|grateful=grateful means wanting to thank someone, not annoyed at failing=grateful 是感激，不是受挫;relieved=relieved means happy something bad is over, not annoyed because you can't do something=relieved 是松了口气，不是受挫;frightened=frightened means afraid, not annoyed because you cannot do something=frightened 是害怕，不是因做不成事而恼火|get frustrated · feel frustrated|noun *frustration*|名词 *frustration*

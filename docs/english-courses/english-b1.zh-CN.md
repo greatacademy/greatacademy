@@ -6,7 +6,7 @@
 - **级别：** CEFR B1，面向以英语为外语的学习者
 - **先修：** 基础级，或掌握一般过去时、过去进行时、*will* 和 *going to* 表示的将来、现在完成时以及约 1,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 120 个知识点（词汇 84 个，语法 18 个，写作 18 个）· 1015 个词条，本级结束时累计 2348 个
+- **规模：** 12 个单元 · 118 个知识点（词汇 82 个，语法 18 个，写作 18 个）· 915 个词条，本级结束时累计 2376 个
 
 ## 目标
 
@@ -26,12 +26,10 @@
 
 - `b1-words-school-life` 校园生活 (12): education, semester (semesters), term (terms), grade (grades), exam (exams), mark (marks), pass (passes, passed, passing), revise (revises, revised, revising), assignment (assignments), essay (essays), presentation (presentations), deadline (deadlines)
 - `b1-words-learning` 我们怎样学习 (12): knowledge, memory (memories), memorize (memorizes, memorized, memorizing), concentrate (concentrates, concentrated, concentrating), focus (focuses, focused, focusing), progress, improvement (improvements), effort (efforts), method (methods), attention, explanation (explanations), ability (abilities)
-- `b1-words-school-people` 学校里的人 (12): principal (principals), classmate (classmates), tutor (tutors), professor (professors), pupil (pupils), lecturer (lecturers), counselor (counselors), scholarship (scholarships), certificate (certificates), diploma (diplomas), campus (campuses), dormitory (dormitories)
+- `b1-words-school-people` 学校里的人 (11): principal (principals), tutor (tutors), professor (professors), pupil (pupils), lecturer (lecturers), counselor (counselors), scholarship (scholarships), certificate (certificates), diploma (diplomas), campus (campuses), dormitory (dormitories)
 - `b1-words-subjects-2` 更多学科 (12): geography, biology, chemistry, physics, literature, economics, philosophy, psychology, engineering, law (laws), politics, drama
-- `b1-words-thinking` 思考 (13): remind (reminds, reminded, reminding), imagine (imagines, imagined, imagining), wonder (wonders, wondered, wondering), realize (realizes, realized, realizing), believe (believes, believed, believing), consider (considers, considered, considering), suppose (supposes, supposed, supposing), prefer (prefers, preferred, preferring), solve (solves, solved, solving), compare (compares, compared, comparing), discuss (discusses, discussed, discussing), describe (describes, described, describing), sense (senses)
 - `b1-words-qualities` 品质 (11): creative, intelligent, wise (wiser, wisest), talent (talents), talented, confident, independent, responsible, thoughtful, lazy (lazier, laziest), brave (braver, bravest)
 - `b1-words-study-skills` 学习技能 (12): enroll (enrolls, enrolled, enrolling), define (defines, defined, defining), underline (underlines, underlined, underlining), summarize (summarizes, summarized, summarizing), outline (outlines), highlight (highlights, highlighted, highlighting), repeat (repeats, repeated, repeating), correct (corrects, corrected, correcting), copy (copies, copied, copying), submit (submits, submitted, submitting), note (notes), instruction (instructions)
-- `b1-words-little-words-4` 连接词 1 (11): within, might, whom, although, though, however, unless, either, neither, whether, toward
 
 **语法**
 
@@ -53,12 +51,12 @@
 
 **词汇**
 
-- `b1-words-applying` 求职 (12): apply (applies, applied, applying), application (applications), candidate (candidates), employer (employers), employee (employees), qualification (qualifications), reference (references), position (positions), vacancy (vacancies), advertisement (advertisements), contract (contracts), require (requires, required, requiring)
-- `b1-words-workplace` 工作场所 (12): department (departments), client (clients), task (tasks), schedule (schedules), report (reports, reported, reporting), shift (shifts), overtime, workplace (workplaces), equipment, headquarters, agenda (agendas), conference (conferences)
+- `b1-words-applying` 求职 (10): apply (applies, applied, applying), application (applications), candidate (candidates), employer (employers), employee (employees), qualification (qualifications), reference (references), vacancy (vacancies), advertisement (advertisements), contract (contracts)
+- `b1-words-workplace` 工作场所 (10): department (departments), client (clients), schedule (schedules), shift (shifts), overtime, workplace (workplaces), equipment, headquarters, agenda (agendas), conference (conferences)
 - `b1-words-business` 商业 (12): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), profit (profits), loss (losses), income (incomes), tax (taxes), budget (budgets), invest (invests, invested, investing), brand (brands)
 - `b1-words-work-verbs` 把事情做好 (12): manage (manages, managed, managing), employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), lead (leads, led, leading), deal (deals, dealt, dealing), handle (handles, handled, handling), arrange (arranges, arranged, arranging), attend (attends, attended, attending), complete (completes, completed, completing), prepare (prepares, prepared, preparing)
-- `b1-words-jobs-3` 专业职业 (12): accountant (accountants), lawyer (lawyers), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
-- `b1-words-work-qualities` 职业素质 (12): reliable, flexible, punctual, efficient, ambitious, experienced, professional, honest, careless, motivated, practical, interested
+- `b1-words-jobs-3` 专业职业 (11): accountant (accountants), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
+- `b1-words-work-qualities` 职业素质 (10): reliable, flexible, punctual, efficient, ambitious, experienced, professional, motivated, practical, interested
 - `b1-words-office` 办公室 (12): document (documents), folder (folders), form (forms), signature (signatures), sign (signs, signed, signing), stamp (stamps), memo (memos), calendar (calendars), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers)
 - `b1-words-little-words-5` 连接词 2 (13): whenever, wherever, anyway, otherwise, besides, therefore, meanwhile, actually, especially, exactly, simply, rarely, according
 
@@ -81,14 +79,14 @@
 
 **词汇**
 
-- `b1-words-illness` 疾病 (12): disease (diseases), illness (illnesses), infection (infections), virus (viruses), allergy (allergies), injury (injuries), symptom (symptoms), treatment (treatments), cure (cures, cured, curing), recover (recovers, recovered, recovering), operation (operations), surgery (surgeries)
-- `b1-words-healthcare` 医疗 (13): clinic (clinics), surgeon (surgeons), prescription (prescriptions), vaccine (vaccines), insurance, therapy (therapies), x-ray (x-rays), ward (wards), specialist (specialists), bandage (bandages), wheelchair (wheelchairs), diagnose (diagnoses, diagnosed, diagnosing), medical
+- `b1-words-illness` 疾病 (9): infection (infections), allergy (allergies), injury (injuries), symptom (symptoms), treatment (treatments), cure (cures, cured, curing), recover (recovers, recovered, recovering), operation (operations), surgery (surgeries)
+- `b1-words-healthcare` 医疗 (11): clinic (clinics), surgeon (surgeons), prescription (prescriptions), vaccine (vaccines), insurance, therapy (therapies), ward (wards), specialist (specialists), bandage (bandages), wheelchair (wheelchairs), diagnose (diagnoses, diagnosed, diagnosing)
 - `b1-words-fitness` 健身 (12): gym (gyms), muscle (muscles), weight (weights), workout (workouts), jog (jogs, jogged, jogging), stretch (stretches, stretched, stretching), yoga, marathon (marathons), athlete (athletes), energy (energies), sweat (sweats, sweated, sweating), active
-- `b1-words-nutrition` 营养 (12): vitamin (vitamins), protein (proteins), fat (fatter, fattest, fats), calorie (calories), nutrition, vegetarian (vegetarians), balanced, junk, snack (snacks), portion (portions), organic, fiber
-- `b1-words-body-and-mind` 身体与心理 (13): chest (chests), lung (lungs), nerve (nerves), mental, physical, stress, tense (tenser, tensest), anxious, depressed, mood (moods), breathe (breathes, breathed, breathing), pulse (pulses), mind (minds)
+- `b1-words-nutrition` 营养 (10): vitamin (vitamins), protein (proteins), calorie (calories), nutrition, vegetarian (vegetarians), balanced, junk, portion (portions), organic, fiber
+- `b1-words-body-and-mind` 身体与心理 (11): chest (chests), lung (lungs), nerve (nerves), mental, physical, tense (tenser, tensest), anxious, depressed, mood (moods), breathe (breathes, breathed, breathing), pulse (pulses)
 - `b1-words-health-verbs` 原因与结果 (12): avoid (avoids, avoided, avoiding), prevent (prevents, prevented, preventing), reduce (reduces, reduced, reducing), increase (increases, increased, increasing), suffer (suffers, suffered, suffering), affect (affects, affected, affecting), cause (causes, caused, causing), harm (harms, harmed, harming), damage (damages, damaged, damaging), risk (risks), effect (effects), benefit (benefits)
-- `b1-words-symptoms` 症状 (12): examine (examines, examined, examining), injection (injections), bleed (bleeds, bled, bleeding), faint (faints, fainted, fainting), swallow (swallows, swallowed, swallowing), sneeze (sneezes, sneezed, sneezing), itch (itches, itched, itching), scratch (scratches, scratched, scratching), bruise (bruises), swollen, sore (sorer, sorest), dizzy (dizzier, dizziest)
-- `b1-words-healthy-habits` 健康习惯 (13): routine (routines), lifestyle (lifestyles), alcohol, cigarette (cigarettes), overweight, skip (skips, skipped, skipping), regular (regularly), normal, nap (naps), meditation, hygiene, quit (quits, quitting), awake
+- `b1-words-symptoms` 症状 (10): examine (examines, examined, examining), injection (injections), faint (faints, fainted, fainting), swallow (swallows, swallowed, swallowing), sneeze (sneezes, sneezed, sneezing), itch (itches, itched, itching), scratch (scratches, scratched, scratching), bruise (bruises), swollen, dizzy (dizzier, dizziest)
+- `b1-words-healthy-habits` 健康习惯 (11): routine (routines), lifestyle (lifestyles), alcohol, cigarette (cigarettes), overweight, skip (skips, skipped, skipping), regular (regularly), nap (naps), meditation, hygiene, quit (quits, quitting)
 
 **语法**
 
@@ -110,12 +108,12 @@
 **词汇**
 
 - `b1-words-environment` 环境 (12): environment (environments), pollution, pollute (pollutes, polluted, polluting), climate (climates), waste (wastes, wasted, wasting), trash, recycle (recycles, recycled, recycling), litter (litters), global, resource (resources), fuel (fuels), coal
-- `b1-words-nature-2` 生物 (12): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), flood (floods), drought (droughts), wildfire (wildfires)
-- `b1-words-green-living` 绿色生活 (12): solar, renewable, electricity, bin (bins), container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), gas (gases), footprint (footprints), sustainable, compost (composts)
+- `b1-words-nature-2` 生物 (11): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), drought (droughts), wildfire (wildfires)
+- `b1-words-green-living` 绿色生活 (10): solar, renewable, electricity, container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), footprint (footprints), sustainable, compost (composts)
 - `b1-words-change` 破坏与拯救 (13): rise (rises, risen, rising), disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), burn (burns, burned, burning), spread (spreads, spreading), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), disaster (disasters), impact (impacts), survive (survives, survived, surviving), rescue (rescues, rescued, rescuing), appear (appears, appeared, appearing)
 - `b1-words-taking-action` 采取行动 (12): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), government (governments), ban (bans, banned, banning), encourage (encourages, encouraged, encouraging), persuade (persuades, persuaded, persuading), public, community (communities), awareness, responsibility (responsibilities), action (actions)
-- `b1-words-weather-and-climate` 天气与气候 (12): forecast (forecasts), humid, mild (milder, mildest), heatwave (heatwaves), hurricane (hurricanes), tornado (tornadoes), earthquake (earthquakes), volcano (volcanoes), tsunami (tsunamis), rainfall, breeze (breezes), shower (showers)
-- `b1-words-waste` 材料与垃圾 (12): cardboard, aluminum, rubber, packaging, toxic, dump (dumps, dumped, dumping), landfill (landfills), sewage, leak (leaks, leaked, leaking), spill (spills, spilled, spilling), poison (poisons), smoke (smokes, smoked, smoking)
+- `b1-words-weather-and-climate` 天气与气候 (10): forecast (forecasts), humid, mild (milder, mildest), heatwave (heatwaves), hurricane (hurricanes), tornado (tornadoes), volcano (volcanoes), tsunami (tsunamis), rainfall, breeze (breezes)
+- `b1-words-waste` 材料与垃圾 (11): cardboard, aluminum, rubber, packaging, toxic, dump (dumps, dumped, dumping), landfill (landfills), sewage, leak (leaks, leaked, leaking), spill (spills, spilled, spilling), poison (poisons)
 
 **语法**
 
@@ -137,12 +135,12 @@
 **词汇**
 
 - `b1-words-news` 新闻 (12): bulletin (bulletins), newspaper (newspapers), magazine (magazines), article (articles), headline (headlines), reporter (reporters), editor (editors), channel (channels), broadcast (broadcasts, broadcasting), announce (announces, announced, announcing), publish (publishes, published, publishing), press
-- `b1-words-media` 媒体 (12): media, audience (audiences), viewer (viewers), program (programs), series, episode (episodes), documentary (documentaries), podcast (podcasts), blog (blogs), comment (comments, commented, commenting), follower (followers), subscribe (subscribes, subscribed, subscribing)
+- `b1-words-media` 媒体 (11): media, audience (audiences), viewer (viewers), series, episode (episodes), documentary (documentaries), podcast (podcasts), blog (blogs), comment (comments, commented, commenting), follower (followers), subscribe (subscribes, subscribed, subscribing)
 - `b1-words-truth` 真相与谎言 (12): opinion (opinions), truth, lie (lies, lied, lying), false, rumor (rumors), fake, source (sources), evidence, trust (trusts, trusted, trusting), accurate, claim (claims, claimed, claiming), prove (proves, proved, proving)
-- `b1-words-crime` 犯罪与选举 (12): crime (crimes), thief (thieves), steal (steals, stole, stolen, stealing), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), judge (judges, judged, judging), prison (prisons), election (elections), vote (votes, voted, voting)
+- `b1-words-crime` 犯罪与选举 (9): crime (crimes), thief (thieves), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), prison (prisons), election (elections)
 - `b1-words-describing-events` 描述事件 (12): recent, current, national, international, official, shocking, unexpected, major, minor, sudden, positive, negative
 - `b1-words-communicating` 交流 (13): inform (informs, informed, informing), mention (mentions, mentioned, mentioning), express (expresses, expressed, expressing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggest (suggests, suggested, suggesting), suggestion (suggestions), warn (warns, warned, warning), advise (advises, advised, advising), speech (speeches)
-- `b1-words-opinions` 观点 (12): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), doubt (doubts), certain, uncertain, obvious, personally, definitely, totally, strongly, absolutely
+- `b1-words-opinions` 观点 (10): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), uncertain, obvious, personally, definitely, totally, strongly, absolutely
 
 **语法**
 
@@ -163,8 +161,8 @@
 
 **词汇**
 
-- `b1-words-digital` 数字生活 (12): digital, device (devices), software, hardware, data, account (accounts), profile (profiles), username (usernames), browser (browsers), link (links), update (updates, updated, updating), install (installs, installed, installing)
-- `b1-words-online-safety` 网络安全 (12): privacy, security, hacker (hackers), spam, scam (scams), cyberbullying, addicted, addiction (addictions), identity (identities), personal, private, anonymous
+- `b1-words-digital` 数字生活 (10): device (devices), software, hardware, data, profile (profiles), username (usernames), browser (browsers), link (links), update (updates, updated, updating), install (installs, installed, installing)
+- `b1-words-online-safety` 网络安全 (10): privacy, security, hacker (hackers), spam, scam (scams), cyberbullying, addicted, addiction (addictions), identity (identities), anonymous
 - `b1-words-research-and-design` 研究与设计 (12): technology (technologies), scientific, research (researches), experiment (experiments), laboratory (laboratories), discover (discovers, discovered, discovering), discovery (discoveries), develop (develops, developed, developing), development (developments), design (designs, designed, designing), create (creates, created, creating), artificial
 - `b1-words-gadgets` 电子产品 (12): smartphone (smartphones), headphones, speaker (speakers), charger (chargers), cable (cables), drone (drones), printer (printers), microphone (microphones), remote (remotes), console (consoles), gadget (gadgets), wireless
 - `b1-words-tech-verbs` 机器做什么 (12): access (accesses, accessed, accessing), operate (operates, operated, operating), replace (replaces, replaced, replacing), depend (depends, depended, depending), rely (relies, relied, relying), allow (allows, allowed, allowing), enable (enables, enabled, enabling), communicate (communicates, communicated, communicating), record (records, recorded, recording), measure (measures, measured, measuring), control (controls, controlled, controlling), automatic
@@ -189,13 +187,13 @@
 
 **词汇**
 
-- `b1-words-culture` 文化 (12): culture (cultures), custom (customs), belief (beliefs), religion (religions), heritage, ceremony (ceremonies), foreigner (foreigners), native, manners, behavior, respect (respects, respected, respecting), accent (accents)
-- `b1-words-travel-2` 计划旅行 (12): destination (destinations), accommodation, hostel (hostels), reservation (reservations), itinerary (itineraries), backpack (backpacks), border (borders), visa (visas), currency (currencies), exchange (exchanges, exchanged, exchanging), tour (tours), cruise (cruises)
-- `b1-words-adventure` 探险 (12): adventure (adventures), explore (explores, explored, exploring), unforgettable, breathtaking, homesick, translate (translates, translated, translating), guidebook (guidebooks), landmark (landmarks), scenery, route (routes), admire (admires, admired, admiring), wander (wanders, wandered, wandering)
+- `b1-words-culture` 文化 (10): custom (customs), belief (beliefs), religion (religions), heritage, ceremony (ceremonies), foreigner (foreigners), native, manners, behavior, accent (accents)
+- `b1-words-travel-2` 计划旅行 (11): destination (destinations), accommodation, hostel (hostels), reservation (reservations), itinerary (itineraries), backpack (backpacks), border (borders), visa (visas), currency (currencies), exchange (exchanges, exchanged, exchanging), cruise (cruises)
+- `b1-words-adventure` 探险 (9): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering)
 - `b1-words-food-culture` 饮食文化 (12): cuisine (cuisines), ingredient (ingredients), flavor (flavors), spice (spices), chopsticks, seafood, dessert (desserts), menu (menus), tip (tips), bill (bills), serve (serves, served, serving), appetite (appetites)
 - `b1-words-nations` 国家与语言 (12): nation (nations), citizen (citizens), population (populations), capital (capitals), continent (continents), region (regions), foreign, bilingual, fluent, dialect (dialects), nationality (nationalities), immigrant (immigrants)
-- `b1-words-travel-problems` 旅行中的麻烦 (12): cancel (cancels, canceled, canceling), queue (queues), stuck, strike (strikes), line (lines), check-in (check-ins), departure (departures), arrival (arrivals), baggage, terminal (terminals), boarding, jet (jets)
-- `b1-words-describing-places-2` 描述地方 (12): ancient, medieval, magnificent, spectacular, picturesque, lively, charming, industrial, isolated, coastal, tropical, vast
+- `b1-words-travel-problems` 旅行中的麻烦 (10): queue (queues), stuck, strike (strikes), check-in (check-ins), departure (departures), arrival (arrivals), baggage, terminal (terminals), boarding, jet (jets)
+- `b1-words-describing-places-2` 描述地方 (10): medieval, magnificent, spectacular, picturesque, charming, industrial, isolated, coastal, tropical, vast
 
 **语法**
 
@@ -215,10 +213,10 @@
 
 **词汇**
 
-- `b1-words-relationships` 关系 (12): relationship (relationships), couple (couples), marriage (marriages), divorce (divorces, divorced, divorcing), engaged, boyfriend (boyfriends), girlfriend (girlfriends), single, romantic, acquaintance (acquaintances), generation (generations), childhood
-- `b1-words-personality` 性格 (12): personality (personalities), character (characters), generous, selfish, shy (shyer, shyest), outgoing, sensitive, sociable, stubborn, mature, easygoing, considerate
-- `b1-words-getting-on` 相处 (13): support (supports, supported, supporting), apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), praise (praises, praised, praising), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
-- `b1-words-emotions` 情感 (12): emotion (emotions), emotional, anger, fear (fears), joy, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
+- `b1-words-relationships` 关系 (9): marriage (marriages), divorce (divorces, divorced, divorcing), engaged, boyfriend (boyfriends), girlfriend (girlfriends), romantic, acquaintance (acquaintances), generation (generations), childhood
+- `b1-words-personality` 性格 (10): personality (personalities), generous, selfish, outgoing, sensitive, sociable, stubborn, mature, easygoing, considerate
+- `b1-words-getting-on` 相处 (11): apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
+- `b1-words-emotions` 情感 (10): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
 - `b1-words-social-life` 社交生活 (12): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), greet (greets, greeted, greeting), accept (accepts, accepted, accepting), refuse (refuses, refused, refusing), attitude (attitudes), opportunity (opportunities), situation (situations), conversation (conversations), topic (topics)
 - `b1-words-life-events` 人生大事 (12): birth (births), adult (adults), teenager (teenagers), teenage, youth, elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), death (deaths)
 - `b1-words-family-life` 家庭生活 (11): upbringing, household (households), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
@@ -245,11 +243,11 @@
 **词汇**
 
 - `b1-words-city-life` 城市生活 (12): urban, rural, suburb (suburbs), downtown, skyscraper (skyscrapers), resident (residents), housing, rent (rents, rented, renting), property (properties), district (districts), facility (facilities), sidewalk (sidewalks)
-- `b1-words-getting-around` 出行 (12): commute (commutes, commuted, commuting), transport (transports), transportation, vehicle (vehicles), pedestrian (pedestrians), cyclist (cyclists), lane (lanes), jam (jams), rush (rushes, rushed, rushing), parking, fare (fares), highway (highways)
-- `b1-words-city-problems` 城市问题 (12): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth, pressure (pressures)
+- `b1-words-getting-around` 出行 (11): commute (commutes, commuted, commuting), transport (transports), transportation, vehicle (vehicles), pedestrian (pedestrians), cyclist (cyclists), lane (lanes), jam (jams), parking, fare (fares), highway (highways)
+- `b1-words-city-problems` 城市问题 (11): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth
 - `b1-words-directions-2` 位置 (11): opposite, beyond, north, south, east, west, direction (directions), distance (distances), block (blocks), location (locations), nearby
 - `b1-words-buildings` 建筑 (12): architecture, structure (structures), tunnel (tunnels), construction, construct (constructs, constructed, constructing), concrete, steel, brick (bricks), historic, monument (monuments), elevator (elevators), entrance (entrances)
-- `b1-words-city-services` 城市服务 (12): council (councils), mayor (mayors), garbage, hall (halls), stadium (stadiums), aquarium (aquariums), pool (pools), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
+- `b1-words-city-services` 城市服务 (10): council (councils), mayor (mayors), garbage, stadium (stadiums), aquarium (aquariums), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
 
 **语法**
 
@@ -271,12 +269,12 @@
 **词汇**
 
 - `b1-words-science` 科学 (12): theory (theories), atom (atoms), cell (cells), gene (genes), evolution, gravity, oxygen, chemical (chemicals), substance (substances), liquid (liquids), solid (solider, solidest), particle (particles)
-- `b1-words-research` 研究 (13): observe (observes, observed, observing), observation (observations), hypothesis, conclusion (conclusions), outcome (outcomes), analyze (analyzes, analyzed, analyzing), sample (samples), survey (surveys), investigate (investigates, investigated, investigating), predict (predicts, predicted, predicting), estimate (estimates, estimated, estimating), calculate (calculates, calculated, calculating), researcher (researchers)
-- `b1-words-space-2` 探索太空 (12): universe (universes), galaxy (galaxies), orbit (orbits, orbited, orbiting), telescope (telescopes), satellite (satellites), spacecraft, mission (missions), launch (launches, launched, launching), astronomer (astronomers), comet (comets), alien (aliens), explorer (explorers)
-- `b1-words-inventions` 发明 (12): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), pioneer (pioneers), innovation (innovations), technique (techniques), invention (inventions), brilliant
+- `b1-words-research` 研究 (12): observe (observes, observed, observing), observation (observations), hypothesis, conclusion (conclusions), outcome (outcomes), analyze (analyzes, analyzed, analyzing), sample (samples), investigate (investigates, investigated, investigating), predict (predicts, predicted, predicting), estimate (estimates, estimated, estimating), calculate (calculates, calculated, calculating), researcher (researchers)
+- `b1-words-space-2` 探索太空 (11): galaxy (galaxies), orbit (orbits, orbited, orbiting), telescope (telescopes), satellite (satellites), spacecraft, mission (missions), launch (launches, launched, launching), astronomer (astronomers), comet (comets), alien (aliens), explorer (explorers)
+- `b1-words-inventions` 发明 (11): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant
 - `b1-words-numbers-and-amounts` 数字与数量 (12): percent, percentage (percentages), average (averages), total (totals), majority (majorities), minority (minorities), double (doubles, doubled, doubling), rate (rates), dozen (dozens), billion (billions), maximum, minimum
-- `b1-words-physics` 力与物质 (12): force (forces), motion, speed (speeds), friction, magnet (magnets), magnetic, reflect (reflects, reflected, reflecting), mass (masses), volume (volumes), surface (surfaces), layer (layers), element (elements)
-- `b1-words-describing-change` 描述变化 (12): gradual, gradually, rapid, rapidly, steady, steadily, slight, slightly, significant, constant, temporary, permanent
+- `b1-words-physics` 力与物质 (9): motion, friction, magnet (magnets), magnetic, reflect (reflects, reflected, reflecting), mass (masses), volume (volumes), layer (layers), element (elements)
+- `b1-words-describing-change` 描述变化 (11): gradual, gradually, rapidly, steady, steadily, slight, slightly, significant, constant, temporary, permanent
 
 **语法**
 
@@ -297,8 +295,8 @@
 
 **词汇**
 
-- `b1-words-personal-finance` 个人理财 (12): wage (wages), loan (loans), debt (debts), interest (interests), deposit (deposits, deposited, depositing), withdraw (withdraws, withdrew, withdrawn, withdrawing), afford (affords, afforded, affording), expense (expenses), pension (pensions), fee (fees), economy (economies), financial
-- `b1-words-consumers` 消费者 (12): consumer (consumers), purchase (purchases, purchased, purchasing), refund (refunds), guarantee (guarantees), warranty (warranties), complaint (complaints), faulty, quality (qualities), advertise (advertises, advertised, advertising), label (labels), goods, offer (offers, offered, offering)
+- `b1-words-personal-finance` 个人理财 (10): wage (wages), loan (loans), debt (debts), deposit (deposits, deposited, depositing), withdraw (withdraws, withdrew, withdrawn, withdrawing), expense (expenses), pension (pensions), fee (fees), economy (economies), financial
+- `b1-words-consumers` 消费者 (10): consumer (consumers), purchase (purchases, purchased, purchasing), refund (refunds), guarantee (guarantees), warranty (warranties), complaint (complaints), faulty, advertise (advertises, advertised, advertising), label (labels), goods
 - `b1-words-value` 价值 (12): value (values), valuable, worth, luxury (luxuries), necessary, essential, affordable, reasonable, worthless, priceless, fortune (fortunes), wealth
 - `b1-words-money-verbs` 给予与分配 (12): owe (owes, owed, owing), donate (donates, donated, donating), bet (bets, betting), gamble (gambles, gambled, gambling), count (counts, counted, counting), divide (divides, divided, dividing), split (splits, splitting), reward (rewards), spare (sparer, sparest), charity (charities), supply (supplies, supplied, supplying), demand (demands)
 - `b1-words-online-shopping` 网购 (12): cart (carts), checkout (checkouts), delivery (deliveries), track (tracks, tracked, tracking), parcel (parcels), package (packages), courier (couriers), stock (stocks), available, payment (payments), secure (securer, securest), voucher (vouchers)
@@ -323,11 +321,11 @@
 
 - `b1-words-arts` 艺术 (12): painter (painters), sculpture (sculptures), exhibition (exhibitions), artwork (artworks), portrait (portraits), photography, craft (crafts), pottery, artistic, creativity, masterpiece (masterpieces), canvas (canvases)
 - `b1-words-film-and-theater` 电影与戏剧 (12): theater (theaters), stage (stages), scene (scenes), role (roles), actress (actresses), director (directors), plot (plots), script (scripts), performance (performances), perform (performs, performed, performing), rehearse (rehearses, rehearsed, rehearsing), comedy (comedies)
-- `b1-words-music-2` 音乐 (12): band (bands), orchestra (orchestras), instrument (instruments), violin (violins), rhythm (rhythms), melody (melodies), lyrics, album (albums), composer (composers), musician (musicians), tune (tunes), choir (choirs)
+- `b1-words-music-2` 音乐 (9): orchestra (orchestras), rhythm (rhythms), melody (melodies), lyrics, album (albums), composer (composers), musician (musicians), tune (tunes), choir (choirs)
 - `b1-words-books-and-stories` 书与故事 (12): novel (novels), author (authors), poem (poems), poet (poets), poetry, fiction, biography (biographies), chapter (chapters), hero (heroes), villain (villains), tale (tales), legend (legends)
 - `b1-words-entertainment` 娱乐 (12): entertainment, entertain (entertains, entertained, entertaining), leisure, celebrity (celebrities), fame, contest (contests), trend (trends), fashion (fashions), style (styles), popular, review (reviews, reviewed, reviewing), recommend (recommends, recommended, recommending)
-- `b1-words-describing-art` 评价艺术 (12): abstract, realistic, colorful, dramatic, impressive, original, classic, elegant, dull, inspiring, imaginative, vivid
-- `b1-words-going-out` 外出娱乐 (12): booking (bookings), admission, row (rows), premiere (premieres), applause, applaud (applauds, applauded, applauding), venue (venues), nightlife, spectator (spectators), gig (gigs), carnival (carnivals), circus (circuses)
+- `b1-words-describing-art` 评价艺术 (11): abstract, realistic, colorful, dramatic, impressive, original, elegant, dull, inspiring, imaginative, vivid
+- `b1-words-going-out` 外出娱乐 (11): booking (bookings), admission, premiere (premieres), applause, applaud (applauds, applauded, applauding), venue (venues), nightlife, spectator (spectators), gig (gigs), carnival (carnivals), circus (circuses)
 
 **语法**
 
@@ -359,10 +357,8 @@
 | `b1-words-learning` | 词汇 | 1 | `b1-words-school-life` |
 | `b1-words-school-people` | 词汇 | 1 | `b1-words-school-life` |
 | `b1-words-subjects-2` | 词汇 | 1 | `a1-words-school-subjects` |
-| `b1-words-thinking` | 词汇 | 1 | `b1-words-learning` |
 | `b1-words-qualities` | 词汇 | 1 | `a1-words-describing-people` |
 | `b1-words-study-skills` | 词汇 | 1 | `b1-words-school-life` |
-| `b1-words-little-words-4` | 词汇 | 1 | `a2-words-little-words-3` |
 | `present-perfect-or-past-simple` | 语法 | 1 | `present-perfect-with-just-already-and-yet`、`past-simple-questions-and-negatives` |
 | `combining-with-conjunctions`（已有） | 写作 | 1 | `subordinating-conjunctions`、`expanding-with-because-but-so` |
 | `identifying-topic-sentences`（已有） | 写作 | 1 | `combining-with-conjunctions` |

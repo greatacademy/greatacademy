@@ -47,14 +47,6 @@ const university = vocabularyTopic({
       "master",
     ),
     word(
-      "master masters",
-      "a university degree after the first one; a person very skilled at something",
-      "硕士（学位）；大师",
-      "He is studying for a {master}'s in law, the degree that comes after a bachelor's. | She did her {master}'s in Paris after her bachelor's degree in Rome. | He is a {master} of the violin who has played for fifty years.|beginner learner",
-      "bachelor butcher",
-      "bachelor",
-    ),
-    word(
       "doctorate doctorates",
       "the highest university degree, a PhD",
       "博士学位",
@@ -134,7 +126,6 @@ const university = vocabularyTopic({
       undergraduate|students studying for their first degree;first-year students living on campus;students who don't yet have a degree|an undergraduate is studying for a first degree; a graduate has already finished one|undergraduate 是本科生；graduate 是毕业生|graduate/graduates=graduate is someone who has already finished a degree, not someone in their first year or still studying for the first one=graduate 是已拿到学位的人，不是一年级或仍在读第一个学位的学生;underground/undergrounds=underground is a railway under a city, not a student=underground 是地铁，不是学生|un · der · grad · u · ate|under + graduate|under + graduate
       postgraduate|someone who already has a degree and is doing a PhD;students working for higher degrees;PhD students teaching first-year classes|a postgraduate studies for a higher degree; a freshman is in the first year|postgraduate 是研究生；freshman 是大一新生|freshman/freshmen/Freshmen=freshman is a student in the first year, not someone who already has a degree and works for a higher one=freshman 是一年级新生，不是已有学位、攻读更高学位的人;schoolboy/schoolboys/Schoolboys=schoolboy is a boy at school, not a university student working for a PhD=schoolboy 是中小学男生，不是读博士的大学生|post · grad · u · ate|post + graduate|post + graduate
       bachelor|a first university degree in history;the first degree, taking three or four years;a first degree before starting work|a bachelor's is the first degree; a master's comes after it|bachelor 是学士学位；master 是之后的硕士学位|master=master's is the degree that comes after the first one, not the first degree itself=master 是第一个学位之后的硕士，不是第一个学位;doctor=doctor's degree is the highest degree after years of research, not the first one=doctor 学位是多年研究后的最高学位，不是第一个学位|bach · e · lor|bach + elor, with no t before ch|bach + elor，ch 前没有 t
-      master|a law degree after a bachelor's;a degree in Paris after one in Rome;fifty years of playing the violin|a master's comes after the first degree; a bachelor's is the first|master 是硕士或大师；bachelor 是学士|bachelor=bachelor's is the first degree, not the one that comes after it=bachelor 是第一个学位，不是之后的那个;butcher=butcher's is a shop that sells meat, not a degree or a skilled musician=butcher 是肉铺，不是学位或技艺高超的乐手;beginner=beginner has only just started learning, not someone who has played for fifty years=beginner 是刚入门的人，不是演奏了五十年的人;learner=learner is still learning a skill, not someone who has mastered it=learner 是还在学的人，不是已经精通的人|mas · ter|mast + er|mast + er
       doctorate|a chemistry degree after years of research;the highest university degree;an honorary degree from a university|a doctorate is the highest degree; a doctrine is a set of beliefs|doctorate 是博士学位；doctrine 是教义|doctrine=doctrine is a set of beliefs taught by a church or a party, not a university degree=doctrine 是教会或政党宣扬的信条，不是大学学位;dictator=dictator is a ruler with total power, not a degree you earn=dictator 是独裁者，不是可以获得的学位|doc · tor · ate|doctor + ate|doctor + ate
       thesis|writing on Chinese poetry for a degree;the main argument that cities make people lonely;four years of doctoral writing|a thesis is long writing for a degree or the main idea of an argument; a thesaurus is a book of words|thesis 是学位论文或论点；thesaurus 是同义词词典|thesaurus=thesaurus is a book of words with similar meanings, not something you write for a degree or an argument you make=thesaurus 是同义词词典，不是为学位写的论文或提出的论点;tuition=tuition is teaching or the money paid for it, not a piece of writing or an argument=tuition 是教学或学费，不是论文或论点|the · sis|th + esis, and theses in the plural|th + esis，复数是 theses
       dissertation|20,000 words due in May;long writing in the final year;writing by other students on a subject|a dissertation is long writing for a degree; dissemination is spreading information|dissertation 是学位论文；dissemination 是传播|dissemination/disseminations=dissemination is spreading information to many people, not a long piece of writing you hand in=dissemination 是向很多人传播信息，不是要交的长篇论文;tuition/tuitions=tuition is teaching or the money paid for it, not something students write=tuition 是教学或学费，不是学生写的东西|dis · ser · ta · tion|a double s in the middle|中间双写 s
@@ -762,13 +753,6 @@ const growing = vocabularyTopic({
       "pier parent",
     ),
     word(
-      "bully bullies bullied bullying",
-      "to hurt or frighten someone weaker, again and again; a person who does this",
-      "欺负；恃强凌弱者",
-      "He was {bullied} at school: older boys hit him every day.|protected praised | Schools must stop {bullying}, when strong pupils frighten weaker ones again and again.|protecting praising | The {bully} took the younger boy's lunch money every day.|victim protector",
-      "protect praise",
-    ),
-    word(
       "tantrum tantrums",
       "a sudden fit of anger, especially by a young child",
       "（小孩）发脾气",
@@ -820,7 +804,6 @@ const growing = vocabularyTopic({
       obedient|a dog that sits when told;a child who did what his parents said;soldiers who follow orders|obedient means doing what you are told; rebellious means refusing|obedient 是听话的；rebellious 是叛逆的|rebellious=rebellious means refusing to obey, the opposite of sitting when told or following orders=rebellious 是叛逆不服从的，和听令坐下或服从命令正相反;expedient=expedient means useful for a purpose even if not fair, not doing what you are told=expedient 是权宜的，不是听从吩咐|o · be · di · ent|obey with -ey changed to -edient|把 obey 的 -ey 改成 -edient
       rebellious|teenagers fighting parents and breaking rules;refusing to do anything she was told;soldiers turning against their officers|rebellious means refusing to obey; obedient means doing what you are told|rebellious 是叛逆的；obedient 是听话的|obedient/Obedient=obedient means doing what you are told, the opposite of breaking rules or turning against officers=obedient 是听话的，和违反规则或反抗长官正相反;religious/Religious=religious means connected with a faith, not refusing to obey=religious 与宗教信仰有关，不是不服从|re · bel · lious|rebel + lious, with a double l|rebel + lious，双写 l
       peer|people of their own age;friends of the same age as him;other doctors of the same generation|a peer is someone of your own age or position; a parent is your mother or father|peer 是同龄人、同辈；parent 是父母|pier/piers/Pier=pier is a platform built out into the sea, not a person of your own age=pier 是伸入海中的码头，不是同龄人;parent/parents/Parent=parent is a mother or father, an older generation, not someone of your own age=parent 是父母，属于上一辈，不是同龄人|peer|p + eer, not *pier*|p + eer，别写成 *pier*
-      bully|older boys hitting him every day;strong pupils frightening weaker ones again and again;taking a younger boy's lunch money|to bully is to hurt or frighten someone weaker again and again; to protect is to keep them safe|bully 是欺负；protect 是保护|protect/protected/protecting=protect means to keep someone safe, the opposite of hitting or frightening them=protect 是保护，和打人或吓唬人正相反;praise/praised/praising=praise means to say good things about someone, not to hurt or frighten them=praise 是表扬，不是伤害或恐吓;victim=victim is the person who gets hurt, not the one who takes the money=victim 是受害者，不是抢钱的人;protector=protector is someone who keeps others safe, the opposite of taking their money=protector 是保护者，和抢别人的钱正相反|bul · ly|a double l, then y|双写 l，结尾是 y
       tantrum|a toddler screaming and kicking in a shop;angry fits when children don't get what they want;shouting and throwing toys after losing|a tantrum is a sudden fit of anger; a nap is a short sleep|tantrum 是发脾气；nap 是小睡|tandem/tandems=tandem is a bicycle for two people, not a fit of anger=tandem 是双人自行车，不是发脾气;nap/naps=nap is a short sleep in the day, the opposite of screaming, kicking or shouting=nap 是白天小睡，和尖叫、乱踢或大喊正相反|tan · trum|tan + trum, ending in -rum|tan + trum，以 -rum 结尾
       curiosity|children asking questions about everything;opening a box to see what is inside;the wish to know more that drives science|curiosity is the wish to know; boredom is having no interest|curiosity 是好奇心；boredom 是无聊|security/Security=security is being safe from danger, not the wish to know or learn=security 是安全，不是求知欲;boredom/Boredom=boredom is feeling no interest, the opposite of asking questions or wanting to know more=boredom 是无聊、没兴趣，和提问、想知道更多正相反|cu · ri · os · i · ty|curious with -ous changed to -osity|把 curious 的 -ous 改成 -osity
       milestone|a baby's first steps;leaving home in a young person's life;one million users for a company|a milestone is an important stage in life or a process; a millstone is a heavy stone for grinding|milestone 是里程碑；millstone 是磨盘|millstone=millstone is a heavy round stone for grinding grain, not an important stage in life=millstone 是磨盘石，不是人生的重要阶段;limestone=limestone is a type of rock, not an important event=limestone 是石灰岩，不是重要事件|mile · stone|mile + stone|mile + stone
@@ -940,13 +923,6 @@ const abstracts = vocabularyTopic({
       "The shop sells all {kinds} of tea, from green to black. | There are two {kinds} of people: those who plan and those who don't. | Scientists have found new {kinds} of bacteria, never seen before, in the ocean.",
       "kings kinsmen",
     ),
-    word(
-      "main",
-      "most important or largest",
-      "主要的",
-      "The {main} reason I moved was the job: it mattered more than anything else. | The {main} road through the town, the biggest one, is always busy. | Rice is the {main} food in many Asian countries, eaten more than any other.",
-      "minor manual",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -977,7 +953,6 @@ const abstracts = vocabularyTopic({
       issue|climate change that every country discusses;pay and holidays at a meeting;money compared with the real problem|an issue is a subject or problem people discuss; a tissue is a paper handkerchief|issue 是议题、问题；tissue 是纸巾|tissue/tissues=tissue is a soft paper handkerchief or the cells of a body, not a subject people discuss=tissue 是纸巾或身体组织，不是人们讨论的议题;isle/isles=isle is an island, not a problem or a subject=isle 是小岛，不是问题或议题|is · sue|a double s, said like *sh*|双写 s，读作 *sh*
       phenomenon|northern lights people travel to see;online shopping changing how we buy;black holes in space|a phenomenon is something that happens or exists, especially something unusual; a phantom is a ghost|phenomenon 是现象；phantom 是幽灵|pheromone/pheromones=pheromone is a chemical an animal gives off to send signals, not lights in the sky or a way of shopping=pheromone 是动物释放的信息素，不是天空的光或购物方式;phantom/phantoms=phantom is a ghost or something that is not real, not something that really happens or exists=phantom 是幽灵或虚幻之物，不是真实发生或存在的东西|phe · nom · e · non|ph said like f, ending in -on, with phenomena in the plural|ph 读作 f，以 -on 结尾，复数是 phenomena
       kinds|green and black tea;people who plan and people who don't;bacteria never seen before|kinds are types of something; kings are rulers|kinds 是种类；kings 是国王|kings=kings are male rulers of countries, not types of tea, people or bacteria=kings 是国王，不是茶、人或细菌的种类;kinsmen=kinsmen are members of your family, not types of something=kinsmen 是亲属，不是种类|kinds|kind + s|kind + s
-      main|a job that mattered more than anything else;the biggest road through town;the food eaten more than any other|main means most important or largest; minor means small and less important|main 是主要的；minor 是次要的|minor=minor means small and less important, the opposite of what matters most, the biggest road or the most eaten food=minor 是次要的，和最重要、最大或吃得最多正相反;manual=manual means done with the hands, not most important or largest=manual 是手工的，不是最主要或最大的|main|m + ain, not *mane*|m + ain，别写成 *mane*
     `,
   },
 });
@@ -1459,14 +1434,6 @@ const character = vocabularyTopic({
       "humble",
     ),
     word(
-      "courage",
-      "the ability to do something dangerous or difficult although you are afraid",
-      "勇气",
-      "It takes {courage} to say no when everyone else says yes. | She showed great {courage} in the fire, going back in to save a child. | He didn't have the {courage} to tell her the truth: he was too afraid.",
-      "fear carriage",
-      "courageous",
-    ),
-    word(
       "courageous",
       "brave",
       "勇敢的",
@@ -1521,7 +1488,6 @@ const character = vocabularyTopic({
       humility|speaking without boasting despite fame;admitting what you don't know;thanking the whole team for a prize|humility is not thinking you are better than others; arrogance is thinking you are|humility 是谦逊；arrogance 是傲慢|arrogance=arrogance is thinking you are better than others, the opposite of not boasting or admitting what you don't know=arrogance 是傲慢，和不炫耀、承认无知正相反;humidity=humidity is the amount of water in the air, not a quality of a person=humidity 是空气湿度，不是人的品质|hu · mil · i · ty|humil + ity|humil + ity
       humble|never boasting after a prize;a poor farming family with very little land;admitting your mistakes|humble means modest or poor and simple; arrogant means thinking you are better|humble 是谦虚的、卑微的；arrogant 是傲慢的|arrogant=arrogant means thinking you are better than others, the opposite of never boasting or admitting mistakes=arrogant 是傲慢的，和从不炫耀、承认错误正相反;wealthy=wealthy means rich, the opposite of a poor family with very little land=wealthy 是富有的，和土地很少的贫穷家庭正相反;humid=humid describes warm, wet air, not a person or a family=humid 形容空气湿热，不形容人或家庭|hum · ble|hum + ble|hum + ble
       arrogant|always saying he is better than us;ignoring advice as if she knew best;managers who never listen to staff|arrogant means acting as if you are better than others; humble means modest|arrogant 是傲慢的；humble 是谦虚的|humble=humble means modest and not thinking you are better, the opposite of saying you are better or ignoring advice=humble 是谦虚的，和自称高人一等或无视建议正相反;elegant=elegant means graceful and stylish, not acting as if you are better than others=elegant 是优雅的，不是自以为高人一等|ar · ro · gant|a double r, then -gant|双写 r，结尾是 -gant
-      courage|saying no when everyone else says yes;going back into a fire to save a child;telling the truth despite being afraid|courage is acting although you are afraid; fear is being afraid|courage 是勇气；fear 是恐惧|fear=fear is the feeling of being afraid, the opposite of saying no, going back into a fire or telling the truth=fear 是害怕，和敢于说不、冲回火场或说出真相正相反;carriage=carriage is a vehicle pulled by horses or part of a train, not a quality of a person=carriage 是马车或车厢，不是人的品质|cour · age|cour + age|cour + age
       courageous|speaking against a powerful king though afraid;firefighters running into a burning building;speaking out against a boss|courageous means brave; cowardly means too afraid to act|courageous 是勇敢的；cowardly 是胆怯的|cowardly=cowardly means too afraid to do what is right, the opposite of speaking out or running into a fire=cowardly 是胆怯的，和直言或冲进火场正相反;contagious=contagious describes an illness that spreads from person to person, not a brave act=contagious 形容会传染的疾病，不形容勇敢的行为|cou · ra · geous|courage + ous, keeping the e|courage + ous，保留 e
       self-discipline|making yourself start work on time at home;training every day even when tired;making yourself do what you should|self-discipline is making yourself do what you should; self-pity is feeling sorry for yourself|self-discipline 是自律；self-pity 是自怜|self-defense/Self-defense=self-defense is protecting yourself from attack, not making yourself work or train=self-defense 是自卫，不是让自己工作或训练;self-pity/Self-pity=self-pity is feeling sorry for yourself, not making yourself do what you should=self-pity 是自怜，不是逼自己做该做的事|self · dis · ci · pline|self + hyphen + discipline|self + 连字符 + discipline
       compassion|kindly helping those in pain;helping a man who has lost his job;starting a charity for the poor|compassion is sympathy and a wish to help; cruelty is wanting to hurt|compassion 是同情心；cruelty 是残忍|cruelty=cruelty is causing pain on purpose, the opposite of kindly helping people who suffer=cruelty 是故意伤害，和善意帮助受苦的人正相反;compression=compression is pressing something into a smaller space, not a feeling for people who suffer=compression 是压缩，不是对受苦者的同情|com · pas · sion|com + passion|com + passion

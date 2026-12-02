@@ -173,13 +173,6 @@ const media = vocabularyTopic({
       "audience follower",
     ),
     word(
-      "program programs",
-      "a show on television or radio; a set of instructions for a computer",
-      "节目；程序",
-      "What's your favorite TV {program}, the one show you never miss? | There's a good {program} about whales on TV tonight. | My brother writes computer {programs}.|channels podcasts",
-      "channel podcast",
-    ),
-    word(
       "series",
       "a set of programs about the same people or subject",
       "系列节目；连续剧",
@@ -255,7 +248,6 @@ const media = vocabularyTopic({
       media|a story reported all week;apps and websites that spread news;TV and newspapers studied at university|the media are TV, radio, newspapers and the internet; an audience is the people watching|media 是媒体；audience 是观众|audience=an audience is the people watching, not TV, radio and newspapers=audience 是观看的人，不是电视、广播和报纸;crowd=a crowd is many people in one place, not TV, newspapers and the internet=crowd 是一群人，不是电视、报纸和网络|social media · the media|*media* is the plural of *medium*|*media* 是 *medium* 的复数
       audience|people clapping at the end of a play;young people in theaters;a big group at a concert|an audience is the whole group watching; a viewer is one person at home|audience 是全体观众；viewer 是电视观众|viewer/viewers=a viewer is one person watching TV at home, not all the people at a play or concert=viewer 是在家看电视的一个人，不是剧院或音乐会的全体观众;follower/followers=a follower sees someone's posts online, not people watching a play or concert=follower 是网上看帖子的人，不是看演出的人|a big audience · the audience clapped|one group, so *the audience* can be *is* or *are*|是一个群体，*the audience* 后面可用 *is* 或 *are*
       viewer|millions watching a final at home;people who stopped watching a program;someone voting by phone at home|a viewer is one person watching TV; an audience is a group|viewer 是电视观众；audience 是一群观众|audience/audiences=an audience is a whole group, often in one room, not one person watching TV at home=audience 是一群人，常在一个地方，不是在家看电视的一个人;follower/followers=a follower sees someone's posts online, not a person watching TV=follower 是网上看帖子的人，不是看电视的人|TV viewers · millions of viewers|verb *view*: to watch|动词 *view*：观看
-      program|the one show you never miss;a show about whales tonight;instructions written for computers|a program is one show or computer instructions; a channel is a TV station|program 是节目、程序；channel 是频道|channel/channels=a channel is a TV station that shows many programs, not one show or a set of computer instructions=channel 是播很多节目的电视台，不是一个节目或电脑程序;podcast/podcasts=a podcast is something you listen to on the internet, not a TV show or computer instructions=podcast 是网上听的节目，不是电视节目或电脑程序|a TV program · a computer program|British *programme* for TV, *program* for computers|英式拼写电视节目是 *programme*，电脑程序是 *program*
       series|all ten episodes in a weekend;eight new episodes next month;six programs about the ocean|a series is a set of programs; an episode is one of them|series 是系列节目；episode 是一集|episode=an episode is one program, not a set of many=episode 是一集，不是很多集;channel=a channel is a TV station, not a set of programs about the same story=channel 是电视台，不是同一题材的一套节目|a TV series · the second series|same for one and more than one|单复数同形
       episode|that one show I missed;forty minutes each;ten in the first season|an episode is one program of a series; a series is the whole set|episode 是一集；series 是整套节目|series=a series is a whole set of programs, not one program of forty minutes=series 是整套节目，不是四十分钟的一集;channel/channels=a channel is a TV station, not one program of a series=channel 是电视台，不是一集|the last episode · an episode of|*episode* can also mean one event in your life|*episode* 也可指人生中的一段经历
       documentary|real facts about the rainforest;real wild animals and facts;real facts about plastic in the sea|a documentary shows real facts; a comedy is a funny made-up story|documentary 是纪录片；comedy 是喜剧|comedy/comedies=a comedy is a funny made-up story, not a film of real facts=comedy 是虚构的搞笑故事，不是讲真实事实的片子;drama/dramas=a drama is a made-up story with actors, not a film of real facts=drama 是演员演的虚构故事，不是讲真实事实的片子|a nature documentary · make documentaries|stress: *doc-u-MEN-ta-ry*|重音：*doc-u-MEN-ta-ry*
@@ -426,13 +418,6 @@ const crime = vocabularyTopic({
       "victim witness",
     ),
     word(
-      "steal steals stole stolen stealing",
-      "to take something that is not yours",
-      "偷",
-      "Someone {stole} my phone on the bus, and I never got it back.|borrowed lent | My bike was {stolen} from outside the school by a thief.|borrowed lent | It's wrong to {steal}, taking and keeping things that are not yours.",
-      "borrow lend",
-    ),
-    word(
       "rob robs robbed robbing",
       "to take money or things from a person or a place, often using force",
       "抢劫",
@@ -468,13 +453,6 @@ const crime = vocabularyTopic({
       "prison station",
     ),
     word(
-      "judge judges judged judging",
-      "the person who decides in a court how to punish someone; to form an opinion about someone",
-      "法官；评判",
-      "The {judge} sent him to prison for two years. | Don't {judge} people by their clothes: you can't know someone from what they wear.|arrest rob | Three {judges} chose the winner of the competition.|witnesses victims",
-      "witness victim",
-    ),
-    word(
       "prison prisons",
       "a building where criminals are kept",
       "监狱",
@@ -487,13 +465,6 @@ const crime = vocabularyTopic({
       "选举",
       "Who won the {election} for mayor? | Next week everyone will vote for a class president in the {election}. | {Elections} for a new president are held every four years.|contests courts",
       "contest court",
-    ),
-    word(
-      "vote votes voted voting",
-      "to choose someone or something by marking a paper or raising your hand",
-      "投票；选票",
-      "You can {vote} in elections, by marking a paper, when you are eighteen. | Most students {voted} for a longer lunch break, raising their hands.|argued shouted | She won the election by twenty {votes}.|crimes arrests",
-      "argue shout",
     ),
   ],
   teaching: {
@@ -514,16 +485,13 @@ const crime = vocabularyTopic({
     notes: `
       crime|something against the law;stealing and robbery in the city;things the police try to stop|a crime is something against the law; a prison is where criminals are kept|crime 是犯罪；prison 是监狱|prison/prisons=a prison is where criminals are kept, not something against the law=prison 是关罪犯的地方，不是违法的事;court/courts=a court is where a judge decides, not something against the law=court 是法官判决的地方，不是违法的事|commit a crime · crime has fallen|a person who does a crime is a *criminal*|犯罪的人叫 *criminal*
       thief|someone who took my bike;people who broke in and took the TV;someone who stole my bag|a thief steals; a victim loses things|thief 是小偷；victim 是受害者|victim/victims=a victim has things taken, not the person who steals=victim 是被偷的人，不是偷东西的人;witness/witnesses=a witness only sees a crime and does not do it=witness 只是看见，没有作案|catch a thief · car thieves|plural *thieves*|复数 *thieves*
-      steal|a phone never got back;a bike taken by a thief;taking and keeping what is not yours|to steal is to take a thing that is not yours; to borrow is to take it and give it back|steal 是偷；borrow 是借|borrow/borrowed=to borrow is to take something for a short time with permission and give it back=borrow 是经过允许借用，之后会还;lend/lent=to lend is to give something for a short time, not to take what is not yours=lend 是借给别人，不是拿走别人的东西|steal a phone · stolen from|past *stole*, *stolen*|过去式 *stole*，过去分词 *stolen*
       rob|masked men taking money from a bank;two men taking a wallet;taking a shop's money|to rob is to take from a person or place, often by force; to visit is to go to see|rob 是抢劫；visit 是拜访|arrest/arrested=to arrest is what police do to criminals, not taking money by force=arrest 是警察抓罪犯，不是用暴力抢钱;visit/visited=to visit is to go and see someone, not to take their money=visit 是去看望，不是拿走钱|rob a bank · be robbed|you rob a person or a place, but steal a thing|rob 后接人或地方，steal 后接东西
       arrest|a thief taken away at the station;the police and someone driving too fast;three made by the police|to arrest is what police do; to rob is what criminals do|arrest 是逮捕；rob 是抢劫|rob/robbed=to rob is what criminals do, not what police do=rob 是罪犯做的事，不是警察做的;judge/judged=a judge decides in court, but the police take people away=judge 在法庭判决，带走人的是警察;crime/crimes=a crime is what a criminal does, not what the police make=crime 是罪犯做的事，不是警察做的;victim/victims=a victim is a person hurt in a crime, not something the police make=victim 是受害的人，不是警察做的事|be arrested for · make an arrest|*under arrest* means held by the police|*under arrest* 是被警方拘捕
       victim|an old man who lost his wallet;people hurt by a flood;someone who lost all his money in a scam|a victim is hurt or loses something; a witness only sees it|victim 是受害者；witness 是目击者|witness/witnesses=a witness sees a crime or a flood but is not hurt by it=witness 看见了犯罪或洪水，但没有受害;thief/thieves=a thief steals, not the person who loses things=thief 是偷东西的人，不是丢东西的人|the victim of · flood victims|use *of*: the victim of a crime|用 *of*：the victim of a crime
       witness|someone across the street who saw;people who saw an accident;someone who saw everything and wasn't hurt|a witness sees a crime; a victim is hurt by it|witness 是目击者；victim 是受害者|victim/victims=a victim is hurt or loses something, not someone who only watched=victim 是受害的人，不只是旁观;judge/judges=a judge decides in court and did not see the crime happen=judge 在法庭判决，没有亲眼看到案发|a witness to · look for witnesses|*witness* can be a verb: to witness an accident|*witness* 也能当动词：to witness an accident
       court|standing in front of a judge;a decision that he was not guilty;basketball at school|a court is where a judge decides, or a place for some games; a prison is where criminals are kept|court 是法院、球场；prison 是监狱|prison/prisons=a prison is where criminals are kept, not where a judge decides or where you play basketball=prison 是关罪犯的地方，不是法官判决或打篮球的地方;station=a station is where trains stop, not where a judge decides or games are played=station 是车站，不是判案或比赛的地方|in court · a tennis court|we say *in court*, with no *the*|说 *in court*，不加 *the*
-      judge|two years in prison;people judged by their clothes;three who chose a winner|a judge decides; a witness tells what she saw|judge 是法官、评判；witness 是目击者|witness/witnesses=a witness tells the court what she saw, but does not decide=witness 向法庭讲看到的事，不做决定;victim/victims=a victim is hurt in a crime, not someone who decides=victim 是受害者，不做决定;arrest=to arrest is to take someone to the police, not to form an opinion about them=arrest 是带去警局，不是对人下判断;rob=to rob is to take money by force, not to form an opinion=rob 是抢钱，不是下判断|a judge in court · judge someone|dg said like *j*: *juj*|dg 读作 *j*：*juj*
       prison|five years inside;two years from a judge;places that teach prisoners skills|a prison is where criminals are kept; a court is where a judge decides|prison 是监狱；court 是法院|court/courts=a court is where a judge decides, not where criminals live for years=court 是法官判决的地方，不是罪犯住几年的地方;station/stations=a station is where trains stop, not where criminals are kept=station 是车站，不是关罪犯的地方|in prison · go to prison|a person in prison is a *prisoner*|关在监狱里的人叫 *prisoner*
       election|choosing a mayor;voting for a class president;choosing a new president every four years|an election is choosing leaders by voting; a contest is won by skill|election 是选举；contest 是比赛|contest/contests=a contest is a competition you win by skill, not choosing a leader by voting=contest 是凭本事赢的比赛，不是投票选领导;court/courts=a court is where a judge decides, not where people choose leaders=court 是法官判决的地方，不是选领导的地方|win an election · hold an election|verb *elect*: they elected a new mayor|动词 *elect*：they elected a new mayor
-      vote|marking a paper in elections;students raising their hands;twenty more that won an election|to vote is to choose by marking a paper or raising your hand; to argue is to talk angrily|vote 是投票；argue 是争吵|argue/argued=to argue is to talk angrily about something, not to choose by marking a paper or raising your hand=argue 是争吵，不是画票或举手选择;shout/shouted=to shout is to speak loudly, not to choose by marking a paper or raising hands=shout 是大声喊，不是画票或举手选择;crime/crimes=a crime is something against the law, not a choice counted in an election=crime 是违法的事，不是选举中计的票;arrest/arrests=an arrest is the police taking someone away, not a choice counted in an election=arrest 是警察抓人，不是选举中计的票|vote for · win by ten votes|*vote for* someone, *vote against* something|*vote for* 支持某人，*vote against* 反对某事
     `,
   },
 });
@@ -831,20 +799,6 @@ const opinions = vocabularyTopic({
       "invite teach",
     ),
     word(
-      "doubt doubts",
-      "a feeling of not being sure",
-      "怀疑",
-      "There's no {doubt} that she is the best player: everyone is sure. | I have some {doubts} about his plan: I'm not sure it will work.|favors opinions | If you're in {doubt} and not sure, ask the teacher.",
-      "favor opinion",
-    ),
-    word(
-      "certain",
-      "sure; with no doubt",
-      "确定的",
-      "Are you {certain}, really sure, that you locked the door? | I'm {certain} she'll win. I have no doubt. | We are {certain} that it will rain tomorrow: there's no doubt.",
-      "uncertain nervous",
-    ),
-    word(
       "uncertain",
       "not sure; not decided",
       "不确定的",
@@ -913,8 +867,6 @@ const opinions = vocabularyTopic({
       oppose|a new road people try to stop;a letter against a shorter holiday;hunting that should be stopped|to oppose is to disagree and try to stop; to support is to agree and help|oppose 是反对；support 是支持|support/supported/supports=to support is to agree with a plan and help it, the opposite of trying to stop it=support 是赞成并支持，和想阻止它相反;enjoy/enjoyed/enjoys=to enjoy is to like something, not to try to stop it=enjoy 是喜欢，不是想阻止|oppose a plan · be opposed to|*be opposed to* + -ing or a noun|*be opposed to* 后接 -ing 或名词
       favor|uniforms supported or opposed;a kind act like carrying a bag;votes that accepted a plan|in favor of means supporting; a favor is a kind act|in favor of 是赞成；a favor 是帮忙|front=front is the side that faces forward, and it is not support or a kind act=front 是朝前的一面，不是支持，也不是帮忙;place=a place is somewhere you go, and in place of means instead of, so neither is support or a kind act=place 是地方，in place of 是“代替”，都不是支持或帮忙|in favor of · do someone a favor|British spelling *favour*|英式拼写 *favour*
       convince|trying a dish at first unwanted;sure with no doubt at all;good reasons for a dog|to convince is to make someone believe or do something; to invite is to ask someone to come|convince 是说服；invite 是邀请|invite/invited=to invite is to ask someone to come, not to make them believe or agree=invite 是邀请人来，不是让人相信或同意;teach/taught=to teach is to give lessons, not to make someone change their mind with reasons=teach 是上课教东西，不是用理由改变别人的想法;worried=worried means afraid something bad will happen, not sure with no doubt=worried 是担心坏事，不是毫无疑问地确信;afraid=afraid means frightened, not sure with no doubt=afraid 是害怕，不是毫无疑问地确信|convince someone to · be convinced that|*convinced* also means very sure|*convinced* 也表示非常确信
-      doubt|the best player everyone is sure of;not being sure a plan will work;not being sure and asking the teacher|a doubt is a feeling of not being sure; an opinion is what you think|doubt 是怀疑；opinion 是观点|favor/favors=a favor is a kind act or support, not a feeling of not being sure=favor 是帮忙或支持，不是不确定的感觉;opinion/opinions=an opinion is what you think, not a feeling of not being sure=opinion 是你的想法，不是不确定的感觉|no doubt · in doubt|the b is silent: *dout*|b 不发音：*dout*
-      certain|really sure about a locked door;no doubt she'll win;rain with no doubt|certain means sure; uncertain means not sure|certain 是确定的；uncertain 是不确定的|uncertain=uncertain means not sure, the opposite of having no doubt=uncertain 是不确定，和毫无疑问相反;nervous=nervous means worried, not sure with no doubt=nervous 是紧张担心，不是毫无疑问|be certain that · for certain|adverb *certainly*|副词 *certainly*
       uncertain|a club's future nobody knows;a course that can't be decided;a concert date not decided yet|uncertain means not sure or not decided; certain means sure|uncertain 是不确定的；certain 是确定的|certain=certain means sure, not undecided=certain 是确定的，不是没决定的;clear=clear means easy to understand and decided, not unsure=clear 是清楚明白、已经确定的，不是不确定|uncertain about · an uncertain future|un- plus *certain*|un- 加 *certain*
       obvious|something anyone can see;an answer you should see;freezing water as the reason|obvious means easy to see or understand; uncertain means not sure|obvious 是明显的；uncertain 是不确定的|uncertain=uncertain means not sure, not easy to see=uncertain 是不确定，不是显而易见;secret=secret means hidden, not easy for anyone to see=secret 是保密的，不是谁都看得出|it's obvious that · for obvious reasons|adverb *obviously*|副词 *obviously*
       personally|tea as just my opinion;a mistake others may not agree with;horror films my friends love|personally gives your own opinion; definitely means with no doubt|personally 是就个人而言；definitely 是肯定地|definitely/Definitely=definitely means with no doubt, not one person's own view=definitely 是毫无疑问，不是只代表个人的看法;totally/Totally=totally means completely, not giving your own opinion=totally 是完全地，不是表达个人看法|personally, I think · I personally|*personally* is often at the start, with a comma|*personally* 常放句首，后面加逗号

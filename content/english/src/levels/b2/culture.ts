@@ -54,13 +54,6 @@ const identity = vocabularyTopic({
       "ancestry",
     ),
     word(
-      "belong belongs belonged belonging",
-      "to feel happy and accepted in a place or a group; to be owned by someone",
-      "属于；有归属感",
-      "After ten years, I finally feel I {belong} here. | This bag {belongs} to my sister.|prolongs originates | Clubs give young people a sense of {belonging}.|prolonging originating",
-      "prolong originate",
-    ),
-    word(
       "homeland homelands",
       "the country where a person or their family comes from",
       "故乡；祖国",
@@ -135,7 +128,6 @@ const identity = vocabularyTopic({
       ethnicity|people of every background in a city;a form asking whether you are Asian, Black, White or mixed;students of many backgrounds at a school|ethnicity is the ethnic group you belong to; a diaspora is a people spread across many countries|ethnicity 是你所属的族裔；diaspora 是散居多国的族群|diaspora/diasporas=diaspora is a people spread out from their homeland, not the group a person belongs to on a form=diaspora 是从故土散居各地的族群，不是表格上填写的个人族裔;integration/integrations=integration is the process of becoming part of a society, not the ethnic group you belong to=integration 是融入社会的过程，不是所属的族裔|eth · nic · i · ty|ethnic + ity, with c said like s|ethnic + ity，c 读作 s
       ancestry|Irish family roots;Americans tracing their families to Europe;pride in Chinese family roots|ancestry is the family who lived before you; integration is becoming part of a new society|ancestry 是祖辈血统；integration 是融入新社会|integration=integration is becoming part of a new society, not the family who lived long before you=integration 是融入新社会，不是很久以前的祖辈;diaspora=diaspora is a people living spread across many countries, not one person's family line=diaspora 是散居多国的族群，不是一个人的家族血统|an · ces · try|ancest- as in *ancestor*, and -ry at the end|ancest- 同 *ancestor*，结尾是 -ry
       origin|a word with Latin roots;where a festival began;a Korean family background|an origin is where something begins; a destination is where it ends up|origin 是起点；destination 是终点|integration/integrations=integration is becoming part of a society, not where a word, a festival or a family began=integration 是融入社会，不是词语、节日或家族的起源;destination/destinations=destination is the place you are going to, the opposite of where something began=destination 是要去的地方，和起源正相反|or · i · gin|g said like j, and -in at the end|g 读作 j，结尾是 -in
-      belong|feeling at home after ten years;a bag owned by a sister;the feeling of being accepted that clubs give|to belong is to feel accepted or to be owned by someone; to prolong is to make something last longer|belong 是有归属感或归某人所有；prolong 是延长|prolong/prolongs/prolonging=prolong means to make something last longer, not to feel accepted or to be owned=prolong 是延长，不是有归属感，也不是归某人所有;originate/originates/originating=originate means to begin or come from somewhere, not to feel at home or to be owned by someone=originate 是起源于，不是有归属感，也不是归某人所有|be · long|be + long, with -ong at the end|be + long，结尾是 -ong
       homeland|returning to a country after the war;refugees dreaming of going back;countries people left in search of work|a homeland is the country you come from; a diaspora is the people spread out from it|homeland 是故国；diaspora 是从故国散居出去的人|diaspora/diasporas=diaspora is the people spread out from a homeland, not the country they return to or leave=diaspora 是从故土散居出去的人，不是人们回去或离开的国家;ancestry/ancestries=ancestry is the family who lived before you, not a country you can return to or leave=ancestry 是祖辈血统，不是可以回去或离开的国家|home · land|home + land, one word|home + land，合成一个词
       assimilate|immigrants becoming part of a country within two generations;children fitting in at a new school;taking in new information and making sense of it|to assimilate is to become part of a group or take something in; to simulate is to copy or pretend|assimilate 是融入或吸收；simulate 是模仿或假装|simulate/simulated=simulate means to copy or pretend something, not to become part of a group or take in information=simulate 是模拟或假装，不是融入群体或吸收信息;originate/originated=originate means to begin or come from somewhere, not to fit in or take something in=originate 是起源于，不是融入或吸收|as · sim · i · late|the double s, and one m|双写 s，只有一个 m
       integration|language classes for newcomers;refugees becoming part of society;black and white pupils in the same schools from the 1950s|integration is becoming a full part of a society; ancestry is your family line|integration 是融入社会；ancestry 是家族血统|ancestry=ancestry is the family who lived before you, not the process of becoming part of a new society=ancestry 是祖辈血统，不是融入新社会的过程;diaspora=diaspora is a people spread across the world, not the process of joining a society or a school=diaspora 是散居各地的族群，不是融入社会或学校的过程|in · te · gra · tion|integrate + ion, with -tion said like *shun*|integrate + ion，-tion 读作 *shun*
@@ -359,13 +351,6 @@ const language = vocabularyTopic({
       "punctuation jargon",
     ),
     word(
-      "grammar",
-      "the rules for putting words together in a language",
-      "语法",
-      "Check your spelling and {grammar}: every verb must agree with its subject. | Chinese {grammar} has no verb tenses. | She teaches English {grammar}: the rules for tenses, articles and word order.",
-      "slang fluency",
-    ),
-    word(
       "translation translations",
       "words that have been changed from one language into another",
       "翻译；译文",
@@ -414,7 +399,6 @@ const language = vocabularyTopic({
       fluency|speaking French easily and well;easy English required for a job;reading aloud to speak more smoothly|fluency is speaking a language easily; jargon is the special words of a job|fluency 是说话流利；jargon 是行业术语|jargon=jargon is the special words of a job, not the ability to speak a language easily=jargon 是行业术语，不是说话流利的能力;slang=slang is informal words, not an ability that a job requires or reading improves=slang 是随意的口语词，不是工作要求、朗读能提高的能力|flu · en · cy|flu + ency, with -cy at the end|flu + ency，结尾是 -cy
       vocabulary|hundreds of new words met by reading widely;children's growing number of words;a word not among the ones someone knows|vocabulary is all the words you know; pronunciation is how you say them|vocabulary 是你认识的全部词；pronunciation 是读音|pronunciation/pronunciations=pronunciation is how words are said, not the number of words you know or meet in books=pronunciation 是词的读法，不是你认识或在书里遇到的词的数量;interpreter/interpreters=interpreter is a person who translates speech, not the words someone knows=interpreter 是做口译的人，不是一个人认识的词|vo · cab · u · lar · y|-ary at the end, with u in the middle|结尾是 -ary，中间是 u
       pronunciation|speaking English like a native;the way English words sound compared with their spelling;listening and repeating|pronunciation is how words sound; punctuation is commas and full stops in writing|pronunciation 是读音；punctuation 是书面上的标点|punctuation=punctuation is commas and full stops in writing, not the way words sound when you speak or listen=punctuation 是书面标点，不是说话和听时词的读音;jargon=jargon is the special words of a job, not how words sound=jargon 是行业术语，不是词的读音|pro · nun · ci · a · tion|*nun* in the middle, without the o of *pronounce*|中间是 *nun*，没有 *pronounce* 里的 o
-      grammar|every verb agreeing with its subject;Chinese having no verb tenses;rules for tenses, articles and word order|grammar is the rules of a language; slang is informal words|grammar 是语言规则；slang 是随意的口语词|slang=slang is very informal words, not rules about verbs, tenses and word order=slang 是很随意的词，不是关于动词、时态和语序的规则;fluency=fluency is speaking easily, not the rules for putting words together=fluency 是说话流利，不是组词成句的规则|gram · mar|the double m, and -ar at the end, not -er|双写 m，结尾是 -ar，不是 -er
       translation|a novel read in another language;every page of a website in ten languages;meaning lost between languages|a translation is words changed into another language; pronunciation is how words are said|translation 是译成另一种语言的文字；pronunciation 是读音|pronunciation/pronunciations=pronunciation is how words are said, not a text changed into another language=pronunciation 是词的读法，不是译成别的语言的文字;fluency/fluencies=fluency is speaking a language easily, not a version of a text in another language=fluency 是说话流利，不是文字的另一种语言版本|trans · la · tion|trans + lation, with -tion said like *shun*|trans + lation，-tion 读作 *shun*
       interpreter|a person a president speaks through;a person a court provides for a witness;people turning each sentence into another language as it is spoken|an interpreter is a person who translates speech; an idiom is a phrase|interpreter 是口译员；idiom 是习语|idiom/idioms=idiom is a phrase with a special meaning, not a person who speaks for someone in another language=idiom 是有特殊含义的短语，不是用另一种语言替人说话的人;editor/editors=editor is a person who checks and corrects writing, not one who turns speech into another language as it is spoken=editor 是审改文字的人，不是把话即时译成另一种语言的人|in · ter · pret · er|interpret + er, with no double letters|interpret + er，没有双写字母
       multilingual|a country with four official languages;hotel staff helping guests in six languages;children switching between languages|multilingual means using several languages; monolingual means using only one|multilingual 是使用多种语言的；monolingual 是只用一种语言的|monolingual=monolingual means using only one language, the opposite of four, six or several languages=monolingual 是只用一种语言的，和四种、六种或多种语言正相反;multiple=multiple means many, but it does not describe a person, a country or staff using languages=multiple 是多个的，但不能形容人、国家或员工会说多种语言|mul · ti · lin · gual|multi + lingual, with -gual said like *gwul*|multi + lingual，-gual 读作 *gwul*
@@ -1497,14 +1481,6 @@ const diplomacy = vocabularyTopic({
       "corporation competition",
       "diplomacy",
     ),
-    word(
-      "cooperate cooperates cooperated cooperating",
-      "to work together with others to achieve something",
-      "合作；配合",
-      "The two countries {cooperate} on climate research, sharing all their data. | The witness refused to {cooperate} with the police and would not answer their questions. | Everyone {cooperated} and helped each other, so we finished early.|competed operated",
-      "compete operate",
-      "cooperation",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -1533,7 +1509,6 @@ const diplomacy = vocabularyTopic({
       territory|land across the border of an enemy;islands ruled from Paris;the area around a cat's home|territory is land that someone controls; sovereignty is the power to rule it|territory 是领土、地盘；sovereignty 是主权|dormitory=dormitory is a building where students sleep, not land across a border, islands or the area a cat defends=dormitory 是学生宿舍，不是边境另一边的土地、岛屿或猫守卫的地盘;sovereignty=sovereignty is the power to rule, not an area of land you can cross into or defend=sovereignty 是统治权，不是可以进入或守卫的一片土地;embassy=embassy is a building where diplomats work, not land that belongs to a country=embassy 是外交官办公的建筑，不是属于国家的土地|ter · ri · to · ry|a double r, then -tory|双写 r，结尾是 -tory
       bilateral|an agreement in which each of two countries cuts taxes;talks between just China and France;meetings between two neighbors|bilateral means between two sides; multilateral means between many|bilateral 是双边的；multilateral 是多边的|multilateral/Multilateral=multilateral means involving many countries, not just two=multilateral 是多边的，涉及多个国家，不是只有两个;unilateral/Unilateral=unilateral means done by one side alone, not agreed between two=unilateral 是单方面的，不是双方商定的|bi · lat · er · al|bi + lateral|bi + lateral
       cooperation|help without which we couldn't have done it;police forces working together;universities sharing their research|cooperation is working together; competition is trying to beat each other|cooperation 是合作；competition 是竞争|corporation=corporation is a large company, not the act of working together or helping=corporation 是大公司，不是合作或帮助的行为;competition=competition is trying to beat others, the opposite of helping, working together or sharing research=competition 是竞争，和帮助、协作、分享研究正相反|co · op · er · a · tion|co + operation|co + operation
-      cooperate|countries sharing all their climate data;a witness answering police questions;everyone helping each other to finish early|to cooperate is to work together; to compete is to try to beat others|cooperate 是合作；compete 是竞争|compete/competed=compete means to try to beat others, the opposite of sharing data, answering questions or helping each other=compete 是竞争，和分享数据、配合回答、互相帮助正相反;operate/operated=operate means to work as a machine does, or to do surgery, not to work together with others=operate 是运转或做手术，不是与他人合作|co · op · er · ate|co + operate|co + operate
     `,
   },
 });

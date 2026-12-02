@@ -22,34 +22,11 @@ const illness = vocabularyTopic({
   prerequisites: ["a2-words-health"],
   words: [
     word(
-      "disease diseases",
-      "an illness of people, animals or plants, often a serious one",
-      "疾病",
-      "Heart {disease} slowly damages the heart over many years and is common in older people. | Washing your hands stops {diseases} from spreading.|injuries allergies | Some {diseases}, like malaria, are carried by mosquitoes.|injuries allergies",
-      "injury allergy",
-      "illness",
-    ),
-    word(
-      "illness illnesses",
-      "the state of being ill; a disease",
-      "病；疾病",
-      "She missed two weeks of school because of {illness}: she had a bad cold and a high fever. | He died after a long {illness}. | Most childhood {illnesses}, like colds and coughs, are not serious.|injuries accidents",
-      "injury accident",
-      "disease",
-    ),
-    word(
       "infection infections",
       "an illness caused by germs or a virus getting into the body",
       "感染",
       "Germs got into the dirty cut, and now she has an {infection}. | Ear {infections}, caused by germs after a cold, are common in small children.|injuries allergies | Take this medicine to kill the germs and fight the {infection}.",
       "injury allergy",
-    ),
-    word(
-      "virus viruses",
-      "a very small living thing that causes illnesses such as colds and flu",
-      "病毒",
-      "Colds are caused by {viruses} that pass from person to person.|allergies injuries | The {virus} spread quickly from person to person around the world. | Some medicines don't work against {viruses}, the tiny living things that cause colds.|allergies injuries",
-      "allergy injury",
     ),
     word(
       "allergy allergies",
@@ -128,10 +105,7 @@ const illness = vocabularyTopic({
       ),
     },
     notes: `
-      disease|a heart slowly damaged over many years;handwashing that stops the spread;malaria carried by mosquitoes|a disease is an illness that grows or spreads; an injury is damage from an accident|disease 是会发展或传播的疾病；injury 是意外造成的伤|injury/injuries=an injury is damage from a fall or a crash, not an illness that spreads or grows over years=injury 是摔倒或撞车造成的伤，不是会传播或多年发展的疾病;allergy/allergies=an allergy is the body reacting to cats or nuts, not an illness that spreads or is carried by mosquitoes=allergy 是身体对猫或坚果的反应，不是会传播或由蚊子带来的疾病|heart disease · spread a disease|the s in the middle sounds like z: *di-ZEEZ*|中间的 s 读作 z：*di-ZEEZ*
-      illness|a bad cold and a high fever;a long time before he died;colds and coughs in childhood|illness is being ill; an injury is a hurt part of the body|illness 是生病；injury 是受伤|injury/injuries=an injury is damage from a fall or a crash, not being ill with a fever or a cold=injury 是摔倒或撞车造成的伤，不是发烧感冒之类的病;accident/accidents=an accident is something bad that happens suddenly, like a crash, not a time of being ill=accident 是突然发生的意外，比如撞车，不是一段生病的时间|a long illness · a serious illness|ill + -ness; *disease* often names one kind of illness|ill 加 -ness；*disease* 常指某一种具体的病
       infection|germs in a dirty cut;germs in the ears after a cold;medicine that kills germs|an infection comes from germs; an allergy comes from the body reacting to a thing|infection 来自病菌；allergy 是身体对某物的反应|injury/injuries=an injury is the damage itself, like a cut, not germs growing inside the body=injury 是伤口本身，不是在体内繁殖的病菌;allergy/allergies=an allergy comes from cats, nuts or flowers, not from germs=allergy 是猫、坚果或花引起的，不是病菌引起的|an ear infection · fight an infection|verb *infect*, adjective *infected*: an infected cut|动词 *infect*，形容词 *infected*：an infected cut
-      virus|colds passed from person to person;something spreading around the world;tiny living things that cause colds|a virus is a tiny living thing that causes illness; an allergy is the body reacting to something|virus 是致病的微小生物；allergy 是身体的过敏反应|allergy/allergies=an allergy is the body reacting to cats or nuts, not a tiny living thing that passes between people=allergy 是身体对猫或坚果的反应，不是在人之间传播的微小生物;injury/injuries=an injury is damage from an accident, not a tiny living thing that spreads=injury 是意外造成的伤，不是会传播的微小生物|catch a virus · a computer virus|plural *viruses*, not *viri*|复数是 *viruses*，不是 *viri*
       allergy|sneezing near cats;food reactions to nuts;sneezing at flowers in spring|an allergy is a reaction to a thing; an infection comes from germs|allergy 是对某物的反应；infection 来自病菌|infection/infections=an infection comes from germs, not from being near cats, nuts or flowers=infection 来自病菌，不是因为接近猫、坚果或花;injury/injuries=an injury is damage from an accident, not sneezing near cats or flowers=injury 是意外造成的伤，不是在猫或花旁边打喷嚏|an allergy to cats · food allergies|use *to*: an allergy to nuts; adjective *allergic*|用 *to*：an allergy to nuts；形容词 *allergic*
       injury|a bad fall that hurt a knee;a crash where nobody was hurt;a helmet for the head|an injury is damage from an accident; an infection comes from germs|injury 是意外受伤；infection 是感染|infection/infections=an infection comes from germs, not from a fall or a crash that a helmet stops=infection 来自病菌，不是头盔能挡住的摔伤撞伤;disease/diseases=a disease is an illness that grows or spreads, not damage from a fall or a crash=disease 是会发展或传播的病，不是摔倒或撞车的伤|a knee injury · serious injuries|verb *injure*, adjective *injured*: two people were injured|动词 *injure*，形容词 *injured*：two people were injured
       symptom|a sore throat at the start of a cold;a fever or a cough;a cough and a fever that get worse|a symptom is a sign of an illness; a treatment makes it better|symptom 是症状；treatment 是治疗|treatment/treatments=a treatment is what a doctor does to make you better, not a sign of an illness like a cough=treatment 是医生让你好转的办法，不是咳嗽之类的迹象;cure/cures=a cure makes an illness go away, not a sign that you have it=cure 能把病治好，不是生病的迹象|the first symptom · symptoms of a cold|the p is said: *SIMP-tum*|p 要读出来：*SIMP-tum*
@@ -201,13 +175,6 @@ const healthcare = vocabularyTopic({
       "insurance surgery",
     ),
     word(
-      "x-ray x-rays",
-      "a photo of the inside of your body",
-      "X 光片",
-      "The {x-ray} showed that his arm was broken. | The doctor looked at the {x-ray}, a photo of the inside of my chest. | Dentists take {x-rays} of your teeth.|bandages vaccines",
-      "bandage vaccine",
-    ),
-    word(
       "ward wards",
       "a large room in a hospital with beds for patients",
       "病房",
@@ -243,13 +210,6 @@ const healthcare = vocabularyTopic({
       "The doctor {diagnosed} a broken bone after looking at the x-ray.|cured prevented | It is hard to {diagnose} this illness early, because the first signs are not clear. | Doctors use x-rays to {diagnose} broken bones.",
       "cure prevent",
     ),
-    word(
-      "medical",
-      "about medicine and treating illness and injuries",
-      "医学的；医疗的",
-      "You're bleeding badly, so you need {medical} help from a doctor right away. | Your {medical} records, which list your illnesses, are private. | He had a {medical} check of his heart by a doctor before the race.",
-      "healthy weak",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -273,13 +233,11 @@ const healthcare = vocabularyTopic({
       vaccine|something that stops you catching flu;something scientists made against a virus;something given to babies that stopped diseases|a vaccine stops you getting a disease; a prescription is a paper|vaccine 是疫苗；prescription 是处方|bandage/bandages=a bandage is cloth around a cut, not something that stops a disease=bandage 是包伤口的布，不能预防疾病;prescription/prescriptions=a prescription is a paper from a doctor, not medicine that stops a disease=prescription 是医生开的单子，不是预防疾病的药|the flu vaccine · a vaccine against|a vaccine *against* a disease; verb *vaccinate*|a vaccine *against* 某种病；动词 *vaccinate*
       insurance|something that pays if you get ill;a hospital bill paid abroad;a company that paid for a new car|insurance pays your costs after illness or accidents; tax is money paid to the government|insurance 是保险；tax 是税|tax=tax is money you pay the government, which does not pay your bills when you are ill=tax 是交给政府的钱，生病时不会替你付账;fee=a fee is money you pay for a service, and it does not pay you back after an accident=fee 是付给某项服务的钱，出事后不会赔你|health insurance · travel insurance|no plural in this sense; verb *insure*|这个意思没有复数；动词 *insure*
       therapy|months of exercises to walk again;music that helps sad people;treatment without drugs or operations|therapy treats a problem, often without drugs; surgery cuts into the body|therapy 是治疗、疗法；surgery 是外科手术|insurance/insurances=insurance pays costs, and it is not a treatment that helps you walk or feel better=insurance 是付钱的保险，不是帮你走路或开心的治疗;surgery/surgeries=surgery means cutting into the body, not exercises, music or treatment without operations=surgery 是开刀，不是锻炼、音乐或不开刀的疗法|music therapy · physical therapy|a person who gives it is a *therapist*|做治疗的人叫 *therapist*
-      x-ray|something showing a broken arm;a photo of the inside of my chest;something dentists take of teeth|an x-ray is a photo of the inside of the body; a bandage is cloth|x-ray 是 X 光片；bandage 是绷带|bandage/bandages=a bandage is cloth around a cut, not a photo of the inside of the body=bandage 是包伤口的布，不是身体内部的照片;vaccine/vaccines=a vaccine is a medicine, not a photo=vaccine 是药，不是照片|have an x-ray · a chest x-ray|say the letter *EKS*, so it takes *an*: an x-ray|x 按字母读 *EKS*，所以用 *an*：an x-ray
       ward|a bed in a hospital for children;patients in their beds;twenty beds each|a ward is a hospital room with beds; a clinic is where you see a doctor and leave|ward 是病房；clinic 是诊所|clinic/clinics=at a clinic you see a doctor and go home, and you don't stay in a bed=在 clinic 看完医生就回家，不住病床;pharmacy/pharmacies=a pharmacy is a shop for medicine, with no beds for patients=pharmacy 是药店，没有病床|a children's ward · on the ward|*ward* is a hospital room, not *word*|*ward* 是病房，别和 *word* 混
       specialist|a doctor who knows a lot about hearts;a doctor who only treats children's illnesses;doctors who study only the heart|a specialist is a doctor for one part of the body; a nurse looks after patients|specialist 是专科医生；nurse 是护士|nurse/nurses=a nurse looks after patients and is not a doctor who knows one illness very well=nurse 照顾病人，不是精通某种病的医生;pharmacist/pharmacists=a pharmacist sells medicine and is not a doctor for one part of the body=pharmacist 卖药，不是某个部位的专科医生|a heart specialist · see a specialist|special + -ist|special 加 -ist
       bandage|a nurse wrapping a cut finger;something around the cut changed every day;cloth for wrapping cuts|a bandage is cloth around a hurt part; a wheelchair is a chair with wheels|bandage 是绷带；wheelchair 是轮椅|wheelchair/wheelchairs=a wheelchair is a chair with wheels, not cloth put around a cut=wheelchair 是带轮子的椅子，不是包伤口的布;prescription/prescriptions=a prescription is a paper from a doctor, not cloth around a cut=prescription 是医生开的单子，不是包伤口的布|put on a bandage · change the bandage|-age said like *ij*: *BAN-dij*|-age 读作 *ij*：*BAN-dij*
       wheelchair|three months when he couldn't walk;ramps and wide doors in a museum;something pushed into the park|a wheelchair is a chair with wheels; an ambulance takes ill people to hospital|wheelchair 是轮椅；ambulance 是救护车|bandage/bandages=a bandage is cloth around a cut, not a chair for people who can't walk=bandage 是包伤口的布，不是给不能走路的人坐的椅子;ambulance/ambulances=an ambulance is a vehicle that rushes ill people to hospital, not a chair you push through doors=ambulance 是送病人去医院的车，不是推着进门的椅子|in a wheelchair · push a wheelchair|wheel + chair, one word|wheel 加 chair，写成一个词
       diagnose|a broken bone found from an x-ray;an illness whose first signs are not clear;x-rays for broken bones|to diagnose is to find out what illness someone has; to cure is to make them well|diagnose 是诊断；cure 是治好|cure/cured=to cure is to make someone well, not to find out what illness they have=cure 是治好病，不是查出是什么病;prevent/prevented=to prevent is to stop something before it happens, not find out what it is=prevent 是事先阻止，不是查明是什么|diagnose an illness · be diagnosed with|noun *diagnosis*, plural *diagnoses*|名词 *diagnosis*，复数 *diagnoses*
-      medical|help from a doctor for bad bleeding;records that list your illnesses;a check of the heart by a doctor|medical is about doctors and treatment; healthy means well|medical 是医疗的；healthy 是健康的|healthy=healthy means well and strong, not about doctors and treatment=healthy 是身体好，不是和医生、治疗有关;weak=weak means not strong, not about doctors and treatment=weak 是虚弱，不是和医生、治疗有关|medical help · a medical check|*medical* is the adjective; *medicine* is the noun|*medical* 是形容词；名词是 *medicine*
     `,
   },
 });
@@ -442,13 +400,6 @@ const nutrition = vocabularyTopic({
       "fiber fat",
     ),
     word(
-      "fat fatter fattest fats",
-      "the oily part of food; (of a person or an animal) heavy",
-      "脂肪；胖的",
-      "This cheese is full of {fat}, so it feels oily. | Our cat is getting {fatter} because he eats too much.|thinner smaller | Some {fats}, like olive oil, are good for you.|fibers sugars",
-      "fiber sugar",
-    ),
-    word(
       "calorie calories",
       "a measure of how much energy food gives you",
       "卡路里",
@@ -482,13 +433,6 @@ const nutrition = vocabularyTopic({
       "垃圾食品；废品",
       "Too much {junk} food is bad for you. | The garage is full of old {junk}. | Stop eating {junk} like chips and have an apple.",
       "fiber nutrition",
-    ),
-    word(
-      "snack snacks",
-      "a small amount of food eaten between meals",
-      "零食；小吃",
-      "I usually have a small {snack}, like an apple, between lunch and dinner. | Nuts are a healthy {snack} to eat between meals. | Don't eat {snacks} like chips between meals, or you won't be hungry for dinner.|desserts meals",
-      "dessert meal",
     ),
     word(
       "portion portions",
@@ -530,13 +474,11 @@ const nutrition = vocabularyTopic({
     notes: `
       vitamin|vitamin C in oranges;A and C from fresh vegetables;C and D taken in winter|vitamins have letter names like C; protein builds muscle|vitamin 是维生素；protein 是蛋白质|protein/proteins=protein builds muscle and has no letter names like C or D=protein 用来长肌肉，没有 C、D 这样的字母名;fiber/fibers=fiber helps food pass through the body and has no letter names like C or D=fiber 帮助消化，没有 C、D 这样的字母名|vitamin C · take vitamins|British *VIT-a-min*, American *VY-ta-min*|英式读 *VIT-a-min*，美式读 *VY-ta-min*
       protein|eggs and meat that build muscle;what athletes need for muscle;meat and fish that help the body grow|protein builds muscle; fiber helps food pass through you|protein 是蛋白质；fiber 是纤维|fiber=fiber comes from plants and helps food pass through you, and it doesn't build muscle=fiber 来自植物，帮助消化，不能长肌肉;fat=fat is the oily part of food and doesn't build muscle=fat 是食物里油的部分，不能长肌肉|rich in protein · a source of protein|ei said like *ee*: *PRO-teen*|ei 读作 *ee*：*PRO-teen*
-      fat|cheese that feels oily;a cat that eats too much;olive oil|fat is the oily part of food; fiber is the rough part of plants|fat 是脂肪；fiber 是纤维|fiber/fibers=fiber is the rough part of plants, not oil=fiber 是植物里粗糙的部分，不是油;sugar/sugars=sugar is sweet, not oily like olive oil=sugar 是甜的，不像橄榄油那样油;thinner=thinner means less heavy, not what happens when you eat too much=thinner 是变瘦，吃太多不会这样;smaller=smaller means less big, not what happens when you eat too much=smaller 是变小，吃太多不会这样|low in fat · get fatter|double t: *fatter, fattest*|双写 t：*fatter、fattest*
       calorie|200 in a drink;what running burns;100 in a banana|a calorie measures energy in food; a vitamin keeps you healthy|calorie 是卡路里；vitamin 是维生素|vitamin/vitamins=vitamins are named by letters like C and are not a measure of energy that running burns=vitamins 用字母命名，不是跑步消耗的能量单位;portion/portions=a portion is an amount for one person, not a measure of energy=portion 是一人份，不是能量单位|burn calories · count calories|low-calorie food has few calories|low-calorie 的食物卡路里少
       nutrition|fruit, vegetables and protein for growing children;how food affects health;calories and protein on a label|nutrition is the food you eat and its effect on health; hygiene is keeping clean|nutrition 是营养；hygiene 是卫生|junk=junk is food that is bad for you, not good eating or the study of food and health=junk 是对身体不好的食物，不是好的营养或营养学;hygiene=hygiene is keeping things clean, not about the food you eat=hygiene 是保持清洁，不是关于吃的东西|good nutrition · nutrition information|adjective *nutritious*: healthy to eat|形容词 *nutritious*：有营养的
       vegetarian|someone who doesn't eat meat;guests who mean no meat is cooked;people who get protein from beans and eggs|a vegetarian doesn't eat meat; a cook makes food|vegetarian 是素食者；cook 是厨师|cook/cooks=a cook makes food, which can have meat, and is not someone who won't eat meat=cook 是做饭的人，饭里可以有肉，不是不吃肉的人;farmer/farmers=a farmer grows food or keeps animals and is not someone who doesn't eat meat=farmer 是种地养动物的人，不是不吃肉的人|a vegetarian dish · become a vegetarian|a *vegan* eats no eggs or milk either|*vegan* 连蛋和奶也不吃
       balanced|the right amounts of fruit, vegetables, grains and protein;a little of everything;work and fun|balanced means with the right amount of each thing; fresh means newly made or picked|balanced 是均衡的；fresh 是新鲜的|fresh=fresh means newly made or picked, not having the right amount of each thing=fresh 是刚做好或刚摘的，不是各样分量合适;spicy=spicy means hot in taste, not having the right amounts of each thing=spicy 是辣，不是各样分量合适|a balanced diet · a balanced meal|from *balance*|来自 *balance*
       junk|food that is bad for you;old things in a garage;chips instead of an apple|junk is food that is bad for you or useless things; fiber is good for you|junk 是垃圾食品或废物；fiber 是纤维|fiber=fiber is good for you and helps your stomach, and is not bad food or useless things=fiber 对身体好，帮助消化，不是垃圾食品或废物;nutrition=nutrition is eating well, not bad food or old things=nutrition 是吃得营养，不是垃圾食品或旧东西|junk food · old junk|no plural: some junk|没有复数：some junk
-      snack|an apple between lunch and dinner;nuts between meals;chips that spoil your dinner|a snack is eaten between meals; a dessert is eaten at the end of a meal|snack 是两餐之间的零食；dessert 是饭后甜点|dessert/desserts=a dessert is sweet food at the end of a meal, not food between meals=dessert 是饭后的甜点，不是两餐之间吃的;meal/meals=a meal is breakfast, lunch or dinner, not a small amount between them=meal 是早中晚饭，不是两餐之间的一点东西|have a snack · a healthy snack|a *snack bar* is a small café|*snack bar* 是小吃店
       portion|food on each plate;five of fruit and vegetables a day;rice on my plate|a portion is an amount of food for one person; a recipe tells you how to cook|portion 是一份；recipe 是菜谱|recipe/recipes=a recipe tells you how to cook and is not an amount of food on a plate=recipe 告诉你怎么做菜，不是盘子里的一份食物;menu/menus=a menu is a list of dishes, not food you eat=menu 是菜单，不是吃的食物|a small portion · five portions a day|-tion said like *shun*|-tion 读作 *shun*
       organic|vegetables grown without any chemicals;farmers who don't use chemicals;milk made without chemicals|organic means grown without chemicals; toxic means poisonous|organic 是有机的；toxic 是有毒的|balanced/Balanced=balanced means with the right amounts of each thing, not grown without chemicals=balanced 是各样分量合适，不是不用化学品;toxic/Toxic=toxic means poisonous, not grown without chemicals=toxic 是有毒的，不是不用化学品|organic vegetables · organic farming|in science *organic* also means from living things|在科学里 *organic* 也指来自生物的
       fiber|brown bread from the whole grain;beans;vegetables that help food pass through your body|fiber is the part of plants that helps food pass through you; fat is oily|fiber 是纤维；fat 是脂肪|fat=fat is oily and found in cheese and butter, not the plant part that helps food pass through you=fat 是油性的，在奶酪黄油里，不是帮助消化的植物部分;sugar=sugar is sweet and doesn't help food pass through your body=sugar 是甜的，不帮助消化|high in fiber · rich in fiber|British spelling *fibre*|英式拼写 *fibre*
@@ -593,13 +535,6 @@ const bodyAndMind = vocabularyTopic({
       "mental medical",
     ),
     word(
-      "stress",
-      "a feeling of worry because of problems in your life or work",
-      "压力",
-      "Exams cause a lot of {stress}. | Yoga helps me deal with the {stress} of a busy job. | She's been under a lot of {stress} at work.",
-      "mood pulse",
-    ),
-    word(
       "tense tenser tensest",
       "nervous and worried, so that you cannot relax; (of a muscle) tight",
       "紧张的",
@@ -643,13 +578,6 @@ const bodyAndMind = vocabularyTopic({
       "The nurse took my {pulse}. | Your {pulse}, the beat of your heart, goes up when you run. | Check your {pulse} at your wrist after exercise.",
       "mood stress",
     ),
-    word(
-      "mind minds",
-      "the part of a person that thinks, feels and remembers; to be unhappy about something",
-      "头脑；思想；介意",
-      "I can't stop thinking about that song: I can't get it out of my {mind}. | She decided to go, then changed her {mind} and stayed at home. | Would you {mind} closing the door, please?|enjoy hate | The best {minds} in the country are working on this problem.|moods pulses",
-      "mood pulse",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -672,14 +600,12 @@ const bodyAndMind = vocabularyTopic({
       nerve|messages carried from the brain;nervous feelings before an exam;no feeling in a cut finger|a nerve carries messages and feeling; a muscle moves the body|nerve 是神经；muscle 是肌肉|muscle/muscles/Muscles=a muscle moves the body and doesn't carry messages or feelings to the brain=muscle 让身体动，不传递信息和感觉;lung/lungs/Lungs=a lung is for breathing and doesn't carry messages or feelings=lung 用来呼吸，不传递信息和感觉|a bad case of nerves · a nerve in the finger|adjective *nervous*: worried|形容词 *nervous*：紧张的
       mental|the health of your mind;exercise for the brain;feeling worried all the time|mental is about the mind; physical is about the body|mental 是心理的；physical 是身体的|physical=physical is about the body, not the mind or the brain=physical 说的是身体，不是头脑;medical=medical is about doctors and treatment, not about the mind=medical 说的是医生和治疗，不是头脑|mental health · mental illness|*mental* describes the mind; *mind* is the noun|*mental* 是形容词；名词是 *mind*
       physical|swimming as exercise;strong muscles and a strong heart;lots of running and pushing|physical is about the body; mental is about the mind|physical 是身体的；mental 是心理的|mental=mental is about the mind, not the body and muscles=mental 说的是头脑，不是身体和肌肉;medical=medical is about doctors, not about the body moving=medical 说的是医生，不是身体运动|physical exercise · physical health|ph said like f: *FIZ-i-cal*|ph 读作 f：*FIZ-i-cal*
-      stress|worry caused by exams;the worry of a busy job;pressure at work|stress is worry from problems; a mood is how you feel at one time|stress 是压力；mood 是心情|mood/moods=a mood is how you feel at one time, good or bad, not worry from problems=mood 是一时的心情，有好有坏，不是问题带来的担忧;pulse/pulses=a pulse is your heartbeat, not worry=pulse 是心跳，不是担忧|under stress · deal with stress|adjective *stressful*: a stressful job|形容词 *stressful*：a stressful job
       tense|hands that shake before an interview;fans who couldn't sit still;tight shoulders|tense means nervous or tight; calm means relaxed|tense 是紧张的；calm 是平静的|calm=calm means relaxed and not worried, the opposite of shaking or tight=calm 是放松不担心，和发抖、绷紧相反;bored=bored means not interested, not nervous or tight=bored 是没兴趣，不是紧张或绷紧|feel tense · a tense match|*tense* is also the time of a verb in grammar|在语法里 *tense* 也指时态
       anxious|exam results and no sleep for worry;a son who didn't come home;the hope that everything will be fine|anxious means worried; calm means not worried|anxious 是焦虑的；calm 是平静的|calm=calm means not worried, the opposite of anxious=calm 是不担心，正好和焦虑相反;excited=excited means happy and looking forward, not worried=excited 是高兴又期待，不是担心|anxious about · feel anxious|noun *anxiety*|名词 *anxiety*
       depressed|months of sadness after losing a job;feeling sad all the time;months after a dog died|depressed means very sad for a long time; bored means not interested|depressed 是抑郁的；bored 是无聊的|bored=bored means not interested in anything, not very sad for a long time=bored 是没兴趣，不是长期非常难过;nervous=nervous means worried about what will happen, not very sad=nervous 是担心将来的事，不是非常难过|feel depressed · get depressed|noun *depression*|名词 *depression*
       mood|a good feeling today;feeling happier after exercise;quick changes from happy to sad|a mood is how you feel at one time; stress is worry from problems|mood 是心情；stress 是压力|stress/stresses=stress is worry from problems, and it is never good or happy=stress 是问题带来的担忧，不会是好的或快乐的;pulse/pulses=a pulse is your heartbeat, not how you feel=pulse 是心跳，不是感受|in a good mood · in a bad mood|*moody* means often changing mood|*moody* 是情绪多变的
       breathe|air taken in slowly through the nose;air taken through gills;lots of air after a race|to breathe is to take air in and out; to sneeze is to blow air out suddenly|breathe 是呼吸；sneeze 是打喷嚏|sneeze/Sneeze/sneezing=to sneeze is to blow air out suddenly, not to take air in slowly=sneeze 是突然喷气，不是慢慢吸气;cough/Cough/coughing=to cough is to push air out of your throat with a noise, not to take it in=cough 是从喉咙用力把气咳出，不是吸气|breathe in · breathe out|th said like the start of *this*|th 读作 *this* 开头的音
       pulse|something a nurse took;the beat of the heart going up;something checked at the wrist|a pulse is the beat of your heart; a mood is how you feel|pulse 是脉搏；mood 是心情|mood=a mood is how you feel, not a beat you can count=mood 是感受，不是能数的跳动;stress=stress is worry, not a beat you can feel at your wrist=stress 是担忧，不是手腕上能摸到的跳动|take your pulse · check your pulse|you *take* someone's pulse|说 *take* someone's pulse
-      mind|a song you can't stop thinking about;a decision changed;a polite question about the door;the best thinkers|the mind thinks and remembers; a mood is how you feel|mind 是头脑；mood 是心情|mood/moods=a mood is how you feel for a while, not the part of you that thinks, remembers and decides=mood 是一时的心情，不是思考、记忆、做决定的部分;pulse/pulses=a pulse is a heartbeat, not the part that thinks=pulse 是心跳，不是思考的部分;enjoy=asking if someone would enjoy a job is not how you politely ask for help=问别人会不会喜欢做某事，不是礼貌请求帮忙的说法;hate=nobody asks for help by asking whether someone would hate doing it=没有人用“你会不会讨厌做这件事”来请别人帮忙|change your mind · Would you mind …?|*Would you mind* takes -ing: would you mind closing|*Would you mind* 后面用 -ing：would you mind closing
     `,
   },
 });
@@ -844,13 +770,6 @@ const symptoms = vocabularyTopic({
       "bruise pill",
     ),
     word(
-      "bleed bleeds bled bleeding",
-      "to lose blood",
-      "流血",
-      "Your nose is {bleeding}! There's blood on your shirt.|fainting itching | The cut {bled} for a long time, and blood got on the towel.|fainted itched | Press hard on the cut so that it stops {bleeding} and the blood dries.|fainting itching",
-      "faint itch",
-    ),
-    word(
       "faint faints fainted fainting",
       "to fall down suddenly because you stop being awake for a short time",
       "晕倒",
@@ -900,13 +819,6 @@ const symptoms = vocabularyTopic({
       "dizzy sore",
     ),
     word(
-      "sore sorer sorest",
-      "painful",
-      "疼痛的",
-      "I have a {sore} throat, and it hurts to talk. | My legs hurt: they are {sore} after the marathon. | My feet are getting {sorer} and hurt more with every step. Let's stop and rest.|dizzier weaker",
-      "dizzy swollen",
-    ),
-    word(
       "dizzy dizzier dizziest",
       "feeling that everything is turning around and you might fall",
       "头晕的",
@@ -932,7 +844,6 @@ const symptoms = vocabularyTopic({
     notes: `
       examine|a throat looked at with a little light;an eye looked at closely;a car searched for clues|to examine is to look at carefully; to scratch is to rub with your nails|examine 是检查；scratch 是挠|swallow/swallowed=to swallow is to make food go down your throat, not to look at something carefully=swallow 是把食物咽下去，不是仔细查看;scratch/scratched=to scratch is to rub with your nails, not to look carefully=scratch 是用指甲挠，不是仔细查看|examine a patient · examine carefully|noun *examination*, short *exam*|名词 *examination*，简称 *exam*
       injection|a needle in my arm;the fear of needles;medicine through a needle instead of pills|an injection is medicine given with a needle; a pill is swallowed|injection 是打针；pill 是药片|bruise/bruises=a bruise is a blue mark from a hit, not medicine given with a needle=bruise 是撞出的青紫，不是用针打的药;pill/pills=a pill is medicine you swallow, not medicine given with a needle=pill 是吞服的药片，不是用针打的药|give an injection · have an injection|verb *inject*|动词 *inject*
-      bleed|blood on a shirt;blood on a towel;blood that dries|to bleed is to lose blood; to itch is to want to rub your skin|bleed 是流血；itch 是发痒|faint/fainting/fainted=to faint is to fall down and stop being awake, not to lose blood=faint 是晕倒，不是流血;itch/itching/itched=to itch is to want to rub your skin, not to lose blood=itch 是想挠皮肤，不是流血|bleed badly · a bleeding nose|past *bled*|过去式 *bled*
       faint|a boy falling to the floor in the heat;feeling dizzy and sitting down;falling down at the sight of blood|to faint is to fall because you stop being awake; to sneeze is to blow air out of your nose|faint 是晕倒；sneeze 是打喷嚏|sneeze/sneezed=to sneeze is to blow air out of your nose, not to fall down and stop being awake=sneeze 是鼻子喷气，不是倒下失去知觉;bleed/bled=to bleed is to lose blood, not to fall down because you stop being awake=bleed 是流血，不是失去知觉倒下|faint from the heat · feel faint|*feel faint* means you are about to faint|*feel faint* 是快要晕倒的感觉
       swallow|food that hurts a sore throat;chewed food going down;a toy now in a dog's stomach|to swallow is to make food go down; to cough is to push air out|swallow 是吞咽；cough 是咳嗽|sneeze/sneezed=to sneeze is to blow air out of your nose, not to make food go down=sneeze 是鼻子喷气，不是把食物咽下;cough/coughed=to cough is to push air out of your throat, not to make food go down=cough 是从喉咙咳出气，不是把食物咽下|swallow food · hard to swallow|*swallow* is also a small bird|*swallow* 也指燕子
       sneeze|air bursting out of my nose;a covered nose and mouth;achoo five times|to sneeze is to blow air out of your nose suddenly; to swallow is to send food down|sneeze 是打喷嚏；swallow 是吞咽|swallow/swallowed=to swallow is to send food down your throat, not to blow air out of your nose=swallow 是把食物咽下，不是鼻子喷气;faint/fainted=to faint is to fall down, not to blow air out of your nose=faint 是晕倒，不是鼻子喷气|sneeze loudly · cough and sneeze|people say *Bless you!* after a sneeze|别人打喷嚏后常说 *Bless you!*
@@ -940,7 +851,6 @@ const symptoms = vocabularyTopic({
       scratch|a bite rubbed with nails;a cat's claws on a hand;fingers on a head while thinking|to scratch is to rub with nails; to itch is the feeling that makes you do it|scratch 是挠；itch 是发痒|itch/itched=to itch is a feeling on your skin, not rubbing it with nails or claws=itch 是皮肤的感觉，不是用指甲或爪子挠;sneeze/sneezed=to sneeze is to blow air from your nose, not to rub with nails=sneeze 是鼻子喷气，不是用指甲挠|scratch an itch · scratch your head|*from scratch* means from the very start|*from scratch* 是从零开始
       bruise|a purple mark after falling off a bike;blue and purple marks after a fall;a mark that turned yellow|a bruise is a colored mark from a hit; an itch is a feeling|bruise 是瘀伤；itch 是痒|injection/injections=an injection is medicine given with a needle, not a blue or purple mark=injection 是用针打的药，不是青紫的印子;itch/itches=an itch is a feeling on the skin, not a colored mark=itch 是皮肤的感觉，不是有颜色的印子|a big bruise · covered in bruises|ui said like *oo*: *brooz*|ui 读作 *oo*：*brooz*
       swollen|an ankle too big for a shoe;eyes puffy from crying;a knee bigger than the other|swollen means bigger than usual; sore means painful|swollen 是肿的；sore 是疼的|dizzy=dizzy is a feeling that the room is turning, not a part of the body getting bigger=dizzy 是觉得天旋地转，不是身体某处变大;sore=sore means painful, not bigger than usual=sore 是疼，不是比平常大|a swollen ankle · swollen eyes|from *swell*: my ankle swelled up|来自 *swell*：my ankle swelled up
-      sore|a throat that hurts to talk;legs that hurt after a marathon;feet that hurt more with every step|sore means painful; swollen means bigger than usual|sore 是疼的；swollen 是肿的|dizzy/dizzier=dizzy means feeling everything turning round, not pain in one part of the body=dizzy 是天旋地转，不是某个部位疼;swollen=swollen means bigger than usual, not painful=swollen 是比平常大，不是疼;weaker=weaker means less strong, not more painful=weaker 是更没力气，不是更疼|a sore throat · sore legs|*sore* means painful; *sorry* is a different word|*sore* 是疼；*sorry* 是另一个词
       dizzy|a room turning around;spinning round and round;the world turning before a fall from a ladder|dizzy means feeling that everything is turning; sore means painful|dizzy 是头晕的；sore 是疼的|swollen=swollen means bigger than usual, not feeling the room turn=swollen 是比平常大，不是觉得房间在转;sore=sore means painful, not feeling that you might fall=sore 是疼，不是觉得要摔倒|feel dizzy · get dizzy|double z: *dizzy*, *dizzier*|双写 z：*dizzy*、*dizzier*
     `,
   },
@@ -1011,13 +921,6 @@ const habits = vocabularyTopic({
       "sudden rare",
     ),
     word(
-      "normal",
-      "usual and ordinary; what you expect",
-      "正常的；平常的",
-      "Your temperature is {normal}. You don't have a fever. | It's {normal} to feel nervous before an exam: everyone does. | After the holiday, life went back to {normal}.",
-      "high strange",
-    ),
-    word(
       "nap naps",
       "a short sleep during the day",
       "小睡；午睡",
@@ -1045,13 +948,6 @@ const habits = vocabularyTopic({
       "My dad {quit} smoking last year and hasn't had a cigarette since.|skipped started | It's hard to {quit} sugar and never eat it again. | She's {quitting} her job for good to travel the world.|skipping starting",
       "skip start",
     ),
-    word(
-      "awake",
-      "not sleeping",
-      "醒着的",
-      "I was still {awake} at midnight, not sleeping at all. | Strong coffee keeps me {awake} at night. | Is the baby {awake} yet? I can hear her playing in her bed.",
-      "asleep tired",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -1076,12 +972,10 @@ const habits = vocabularyTopic({
       overweight|a doctor's advice to eat less;pets that eat too much;junk food every day|overweight means too heavy; thin means having little fat|overweight 是超重的；thin 是瘦的|thin/Thin=thin means having little fat, not too heavy=thin 是瘦，不是太重;healthy/Healthy=healthy means well and fit, not too heavy in a bad way=healthy 是健康，不是超重|a bit overweight · overweight pets|over + weight, one word|over 加 weight，写成一个词
       skip|breakfast missed even once;one piano lesson missed;the gym just for today|to skip is to miss something once; to quit is to stop for good|skip 是跳过一次；quit 是彻底放弃|quit=to quit is to stop doing something for good, not to miss it once=quit 是彻底不做，不是跳过一次;enjoy/enjoyed=to enjoy is to like doing something, not to miss it=enjoy 是喜欢做，不是不做|skip breakfast · skip a lesson|double the p: *skipped, skipping*|双写 p：*skipped、skipping*
       regular|one break every hour;three times every week;every morning and every night|regular means at the same times each day or week; rare means not often|regular 是规律的；rare 是少见的|sudden=sudden means happening quickly with no warning, not at the same times each day=sudden 是突然的，不是在固定时间;rare=rare means not happening often, not at the same times each day=rare 是很少发生，不是在固定时间;rarely=rarely means not often, not three times a week or twice a day=rarely 是很少，不是每周三次或每天两次;suddenly=suddenly means quickly with no warning, not at the same times each week=suddenly 是突然，不是在每周固定的时间|regular breaks · exercise regularly|the adverb is *regularly*|副词是 *regularly*
-      normal|a temperature with no fever;nerves that everyone feels before an exam;life after a holiday|normal means usual and expected; strange means unusual|normal 是正常的；strange 是奇怪的|high=a high temperature means a fever, not a usual one=high 的体温是发烧，不是正常的;strange=strange means unusual, not what everyone feels=strange 是不寻常的，不是人人都有的|back to normal · perfectly normal|*abnormal* means not normal|*abnormal* 是不正常的
       nap|an hour asleep in a chair after lunch;a sleep of twenty minutes;sleeping in the morning and afternoon|a nap is a short sleep in the day; a snack is a little food|nap 是小睡；snack 是零食|snack/snacks=a snack is food between meals, not a short sleep=snack 是两餐之间的食物，不是小睡;meal/meals=a meal is food like lunch, not sleep=meal 是午饭之类的饭，不是睡觉|have a nap · take a nap|we *have* or *take* a nap|说 *have* 或 *take* a nap
       meditation|eyes closed and feeling calm;sitting quietly every morning;sitting quietly and focusing on breathing|meditation is sitting quietly to relax; hygiene is keeping clean|meditation 是冥想；hygiene 是卫生|hygiene/Hygiene=hygiene is keeping clean, not sitting quietly to relax=hygiene 是保持清洁，不是静坐放松;nutrition/Nutrition=nutrition is the food you eat, not sitting quietly=nutrition 是吃的营养，不是静坐|do meditation · ten minutes of meditation|verb *meditate*|动词 *meditate*
       hygiene|handwashing that stops disease;basic handwashing;dirty kitchens in a restaurant|hygiene is keeping clean to stop disease; nutrition is about food|hygiene 是卫生；nutrition 是营养|nutrition=nutrition is about the food you eat, not about keeping clean=nutrition 说的是吃的东西，不是保持清洁;meditation=meditation is sitting quietly, not keeping clean=meditation 是静坐，不是保持清洁|good hygiene · poor hygiene|y said like *eye*: *HY-jeen*|y 读作 *eye*：*HY-jeen*
       quit|no cigarette since last year;sugar never eaten again;a job left for good|to quit is to stop for good; to skip is to miss once|quit 是戒掉、辞去；skip 是跳过一次|skip/skipped/skipping=to skip is to miss something once, not to stop it for good=skip 是跳过一次，不是彻底不做;start/started/starting=to start is to begin, the opposite of stopping=start 是开始，和停止相反|quit smoking · quit your job|past *quit*, the same as the present|过去式还是 *quit*
-      awake|not sleeping at midnight;strong coffee at night;a baby heard playing|awake means not sleeping; asleep means sleeping|awake 是醒着；asleep 是睡着|asleep=asleep means sleeping, the opposite of awake=asleep 是睡着，和醒着相反;tired=tired means needing sleep, not being awake and active=tired 是需要睡觉，不是醒着在活动|still awake · stay awake|*awake* comes after the verb: the baby is awake|*awake* 放在动词后：the baby is awake
     `,
   },
 });

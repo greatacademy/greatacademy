@@ -204,13 +204,6 @@ const research = vocabularyTopic({
       "simple example",
     ),
     word(
-      "survey surveys",
-      "a set of questions that you ask many people to find out what they think or do",
-      "调查",
-      "A {survey} showed that most students sleep less than eight hours.|hypothesis conclusion | Please fill in our short online {survey}.|hypothesis outcome | We did a {survey} of 500 people.|hypothesis conclusion",
-      "surgery service",
-    ),
-    word(
       "investigate investigates investigated investigating",
       "to try to find out the facts about something",
       "调查；研究",
@@ -270,7 +263,6 @@ const research = vocabularyTopic({
       outcome|test results we wait for;an election;success or failure|an outcome is a result; a hypothesis is an idea you test before|outcome 是结果；hypothesis 是假设|hypothesis=a hypothesis is an idea you test before you know, not the result=hypothesis 是事先的假设，不是结果;sample/samples=a sample is a small amount of something, not the result of an event=sample 是样本，不是事件的结果;surveys=surveys are questions for people, not results like success or failure=survey 是问卷调查，不是成功或失败的结果|the outcome of · a possible outcome|*out* + *come*: what comes out|*out* 加 *come*：最后出来的东西
       analyze|water from a river;data in detail;millions of photos|to analyze is to study in detail; to predict is to say what will happen|analyze 是分析；predict 是预测|predict/predicted=to predict is to say what will happen, not to study something in detail=predict 是预测，不是详细研究;estimate/estimated=to estimate is to guess an amount, not to study in detail=estimate 是估计，不是详细分析;paralyze=to paralyze is to make someone unable to move, not to study something closely=paralyze 是使瘫痪，不是分析|analyze data · analyze a sample|British spelling *analyse*; noun *analysis*|英式拼写 *analyse*；名词 *analysis*
       sample|blood taken by a doctor;soil from ten farms;free pieces of cheese|a sample is a small amount that shows what the rest is like; a conclusion is what you decide|sample 是样本、样品；conclusion 是结论|hypothesis/hypotheses=a hypothesis is an idea, not a small amount of blood, soil or cheese=hypothesis 是想法，不是血液、土壤或奶酪的样本;conclusion/conclusions=a conclusion is what you decide, not a small amount of something=conclusion 是结论，不是样本|a blood sample · free samples|*sample* is not *simple*|*sample* 不是 *simple*
-      survey|most students sleeping less than eight hours;a short online one;500 people asked|a survey is questions for many people; a hypothesis is an idea you test|survey 是调查；hypothesis 是假设|hypothesis=a hypothesis is an idea you test, not questions you ask many people=hypothesis 是待检验的想法，不是问卷;conclusion=a conclusion is what you decide, not questions you ask=conclusion 是结论，不是问卷;outcome=an outcome is a result, not questions you fill in=outcome 是结果，不是要填的问卷|do a survey · fill in a survey|*survey* is not *surgery*|*survey* 不是 *surgery*
       investigate|police and a robbery;why bees are dying;light and plant growth through experiments|to investigate is to find out the facts; to calculate is to find a number|investigate 是调查研究；calculate 是计算|predicting=to predict is to say what will happen, not to find out what happened=predict 是预测，不是查明事实;calculate/calculating/calculated=to calculate is to find a number, not to find out facts=calculate 是计算数字，不是调查事实;estimating/estimated=to estimate is to guess an amount, not to find out why=estimate 是估计数量，不是查明原因|investigate a crime · investigate why|noun *investigation*|名词 *investigation*
       predict|rain tomorrow;a team nobody thought would win;how prices will change|to predict is to say what will happen; to observe is to watch now|predict 是预测；observe 是观察|observe/observes/observed=to observe is to watch what is happening now, not to say what will happen=observe 是观察现在，不是预测将来;analyze/analyzes/analyzed=to analyze is to study something that exists now, not to say what will happen=analyze 是分析现有的东西，不是预测|predict the weather · hard to predict|noun *prediction*|名词 *prediction*
       estimate|8 million kinds without counting all;how long a journey will take;fire damage of about two million|to estimate is to guess an amount; to observe is to watch|estimate 是估计；observe 是观察|observe/observed=to observe is to watch carefully, not to guess an amount=observe 是观察，不是估计数量;analyze/analyzed=to analyze is to study in detail, not to guess a number roughly=analyze 是详细分析，不是粗略估计;eliminate=to eliminate is to remove completely, not to guess an amount=eliminate 是消除，不是估计|estimate the cost · an estimated|noun and verb|既是名词也是动词
@@ -293,13 +285,6 @@ const space = vocabularyTopic({
   ),
   prerequisites: ["a2-words-space"],
   words: [
-    word(
-      "universe universes",
-      "everything that exists, including all the stars and planets",
-      "宇宙",
-      "The {universe}, with all its stars and planets, is about 14 billion years old.|comet telescope | Are we alone in the {universe}?|comet satellite | Some scientists think there may be other {universes}.|comets telescopes",
-      "university galaxy",
-    ),
     word(
       "galaxy galaxies",
       "a very large group of stars",
@@ -395,7 +380,6 @@ const space = vocabularyTopic({
       ),
     },
     notes: `
-      universe|14 billion years old with all its stars;alone in it;maybe others like it|the universe is everything that exists; a comet is one object of ice and dust|universe 是宇宙；comet 是彗星|comet/comets=a comet is one object of ice and dust, not everything that exists=comet 是由冰和尘埃组成的一个天体，不是一切;telescope/telescopes=a telescope is a tool for looking at far things, not everything that exists=telescope 是望远镜，不是宇宙;satellite=a satellite is a machine that goes around the Earth, not everything that exists=satellite 是绕地球的机器，不是宇宙|the universe · in the universe|*uni-* means one: everything as one|*uni-* 表示“一”：万物为一
       galaxy|billions of stars with our sun;billions in the universe;the nearest one far away|a galaxy is a very large group of stars; a telescope is a tool|galaxy 是星系；telescope 是望远镜|telescope/telescopes=a telescope is a tool for looking at far things, not a group of stars=telescope 是望远镜，不是星系;mission/missions=a mission is a journey or task, not a group of stars=mission 是任务，不是星系|our galaxy · the Milky Way galaxy|plural *galaxies*|复数 *galaxies*
       orbit|the Earth around the sun once a year;a satellite around Mars;sixteen times a day|to orbit is to move around a planet or star; to launch is to send up|orbit 是绕轨道运行；launch 是发射|launch/launches/launched=to launch is to send a rocket up, not to keep moving around something=launch 是发射，不是绕着转;observe/observes/observed=to observe is to watch, not to move around something=observe 是观察，不是绕着转;alien=an alien is a creature from another planet, not a path around a planet=alien 是外星人，不是轨道;mission=a mission is a journey or task, not a path around a planet=mission 是任务，不是轨道|in orbit · orbit the Earth|noun and verb|既是名词也是动词
       telescope|the moon looked at through one;seeing distant galaxies;Galileo and Jupiter|a telescope makes far things look bigger; a satellite goes around the Earth|telescope 是望远镜；satellite 是卫星|satellite=a satellite goes around the Earth, not a tube you look through=satellite 是卫星，不是可以透过去看的筒;comet=a comet is an object of ice and dust, not a tool you look through=comet 是彗星，不是观察工具;alien=an alien is a creature, not a tool that sees galaxies=alien 是外星人，不是能看到星系的工具;mission=a mission is a journey, not a tool Galileo used=mission 是任务，不是伽利略用的工具|through a telescope · a space telescope|*tele-* means far|*tele-* 表示“远”
@@ -475,13 +459,6 @@ const inventions = vocabularyTopic({
       "general generous",
     ),
     word(
-      "pioneer pioneers",
-      "one of the first people to do something new",
-      "先驱；开拓者",
-      "Marie Curie was a {pioneer} in the study of radioactivity.|patent prototype | The company was a {pioneer} of electric cars.|patent prototype | Early {pioneers} of flight took great risks.|patents prototypes",
-      "engineer passenger",
-    ),
-    word(
       "innovation innovations",
       "a new idea, method or invention; bringing in new things",
       "创新；新事物",
@@ -535,7 +512,6 @@ const inventions = vocabularyTopic({
       prototype|a first new car;one that didn't work;three robots being tested|a prototype is a first test model; a pioneer is one of the first people|prototype 是原型；pioneer 是先驱|breakthrough=a breakthrough is a discovery, not a test model you build=breakthrough 是突破，不是造出来的样机;pioneer/pioneers=a pioneer is a person, not a test model=pioneer 是人，不是样机;genius/geniuses=a genius is a clever person, not a model you test=genius 是天才，不是测试的样机;photograph=a photograph is a picture taken with a camera, not the first model of something new=photograph 是照片，不是原型|build a prototype · test a prototype|*proto-* means first|*proto-* 表示“最初”
       breakthrough|a major new medicine;cancer research;computing|a breakthrough is an important discovery; a pioneer is a person|breakthrough 是突破；pioneer 是先驱|genius/geniuses=a genius is a person, not a discovery=genius 是天才，不是发现;technique=a technique is a way of doing something, not a sudden discovery=technique 是方法，不是重大突破;pioneer/pioneers=a pioneer is one of the first people to do something new, not the discovery itself=pioneer 是最早做某件新事的人，不是发现本身;breakdown=a breakdown is when a machine stops working, not an important discovery=breakdown 是故障、崩溃，不是突破;throughway=a throughway is a big fast road, not a discovery=throughway 是高速公路，不是突破|make a breakthrough · a major breakthrough|one word|是一个词
       genius|Einstein;fixing it in five minutes;Mozart in music|a genius is an extremely clever person; a patent is a right|genius 是天才；patent 是专利|patent=a patent is an official right, not a very clever person=patent 是专利权，不是聪明人;prototype=a prototype is a test model, not a very clever person=prototype 是样机，不是聪明人;general=a general is a top army officer, not a very clever person=general 是将军，不是天才|a genius · a musical genius|plural *geniuses*|复数 *geniuses*
-      pioneer|Marie Curie and radioactivity;electric cars;early flight|a pioneer is one of the first to do something; a prototype is a test model|pioneer 是先驱；prototype 是原型|patent/patents=a patent is an official right, not a person who does something first=patent 是专利权，不是先行者;prototype/prototypes=a prototype is a test model, not a person who took risks=prototype 是样机，不是冒险的人|a pioneer of · early pioneers|*pio-neer* rhymes with *engineer*|*pioneer* 和 *engineer* 押韵
       innovation|always bringing in new ideas;online banking;the latest in farming|an innovation is a new idea or method; steam is hot gas|innovation 是创新；steam 是蒸汽|steam=steam is hot gas from water, not a new idea or method=steam 是蒸汽，不是新想法或新方法;genius/geniuses=a genius is a clever person, not a new idea=genius 是天才，不是新想法;patents=patents are rights, not new things on show=patent 是专利权，不是展出的新事物|a great innovation · the latest innovations|verb *innovate*|动词 *innovate*
       technique|a special way of mixing colors;surgery;breathing for runners|a technique is a special way of doing something; a genius is a person|technique 是技巧；genius 是天才|genius=a genius is a clever person, not a way of doing something=genius 是天才，不是做事的方法;steam=steam is hot gas, not a way of doing something=steam 是蒸汽，不是方法;breakthroughs=breakthroughs are discoveries, not ways runners practice=breakthrough 是突破，不是练习的方法;patents=patents are rights, not ways of breathing=patent 是专利权，不是呼吸方法|a new technique · breathing techniques|ends in *-ique*|以 *-ique* 结尾
       invention|the printing press;Edison's light bulb;paper from China|an invention is something made for the first time; a microscope is one tool|invention 是发明；microscope 是显微镜|geniuses=geniuses are clever people, not things made for the first time=genius 是天才，不是发明物;techniques=techniques are ways of doing something, not things that were invented=technique 是方法，不是发明物;microscope=a microscope is one tool, and paper is not a tool to look through=microscope 是显微镜，纸不是观察工具;genius=a genius is a person, and paper is not a person=genius 是人，纸不是人;intention=an intention is something you plan to do, not a new thing someone has made=intention 是打算，不是发明|an important invention · a Chinese invention|verb *invent*|动词 *invent*
@@ -690,25 +666,11 @@ const physics = vocabularyTopic({
   prerequisites: ["b1-words-science"],
   words: [
     word(
-      "force forces",
-      "the power that makes something move or change shape",
-      "力；力量",
-      "The {force} of the wind knocked down the tree.|layer surface | Gravity is the {force} that pulls things down.|layer volume | Pushing and pulling are both {forces}.|layers surfaces",
-      "fork fence",
-    ),
-    word(
       "motion",
       "moving, or the way something moves",
       "运动；移动",
       "The {motion} of the boat made me feel sick.|mass volume | Newton wrote three laws of {motion}.|mass element | The film shows the goal in slow {motion}.|mass volume",
       "emotion lotion",
-    ),
-    word(
-      "speed speeds",
-      "how fast something moves",
-      "速度",
-      "The train travels at a {speed} of 300 kilometers an hour.|mass layer | Light travels at a very high {speed}.|mass layer | Drivers must reduce their {speed} near schools.|mass surface",
-      "spend seed",
     ),
     word(
       "friction",
@@ -755,13 +717,6 @@ const physics = vocabularyTopic({
       "value column",
     ),
     word(
-      "surface surfaces",
-      "the outside or the top part of something",
-      "表面",
-      "The {surface} of the moon is covered in dust.|friction motion | Oil floats on the {surface} of water.|friction motion | Clean all the kitchen {surfaces}.|frictions motions",
-      "service surprise",
-    ),
-    word(
       "layer layers",
       "an amount of something that covers a surface, or lies between other things",
       "层",
@@ -792,16 +747,13 @@ const physics = vocabularyTopic({
       ),
     },
     notes: `
-      force|wind knocking down a tree;gravity pulling things down;pushing and pulling|a force makes things move or change shape; a layer covers a surface|force 是力；layer 是层|layer/layers=a layer covers a surface, not a power that makes things move=layer 是覆盖物的一层，不是让物体移动的力;surface/surfaces=a surface is the outside of something, not a power that moves it=surface 是表面，不是力;volume=volume is the space something fills, not a power that pulls=volume 是体积，不是拉力|the force of · forces of nature|*force* is also a verb: force someone to go|*force* 也是动词：force someone to go
       motion|a boat making me sick;Newton's three laws;a goal in slow replay|motion is moving; mass is the amount of matter|motion 是运动；mass 是质量|mass=mass is the amount of matter, not moving=mass 是物质的量，不是运动;volume=volume is space or loudness, not moving=volume 是体积或音量，不是运动;element=an element is a simple substance, not moving=element 是元素，不是运动;lotion=lotion is a cream for your skin, not moving=lotion 是护肤乳液，不是运动|in slow motion · laws of motion|*motion* is not *emotion*|*motion* 不是 *emotion*
-      speed|300 km an hour;light;slower near schools|speed is how fast something moves; mass is the amount of matter|speed 是速度；mass 是质量|mass=mass is the amount of matter, not how fast something moves=mass 是物质的量，不是速度;layer=a layer covers a surface, not how fast something moves=layer 是层，不是速度;surface=a surface is the outside of something, not how fast drivers go=surface 是表面，不是速度|at a speed of · high speed|also a verb: speed up|也是动词：speed up
       friction|tires helping a car stop;heat from rubbing hands;oil between engine parts|friction makes it hard for surfaces to move; volume is space|friction 是摩擦力；volume 是体积|Volume/volume=volume is space or loudness, not the force between two surfaces=volume 是体积或音量，不是两个表面之间的力;Mass/mass=mass is the amount of matter, not the force that slows a moving surface=mass 是物质的量，不是阻碍表面移动的力;layer=a layer covers a surface, not a force that oil reduces=layer 是层，不是油能减少的力;fraction=a fraction is a part of a number, like a half, not a force=fraction 是分数，不是摩擦力|reduce friction · because of friction|*friction* is not *fiction*|*friction* 不是 *fiction*
       magnet|pins picked up;photos on a fridge;a compass needle|a magnet pulls iron; a surface is the outside of something|magnet 是磁铁；surface 是表面|surface/surfaces=a surface is the outside of something, not metal that pulls iron=surface 是表面，不是吸铁的金属;element/elements=an element is a simple substance, not something that picks up pins=element 是元素，不是吸大头针的东西;layer=a layer covers a surface, not a needle that points north=layer 是层，不是指北的针|a fridge magnet · a small magnet|adjective *magnetic*|形容词 *magnetic*
       magnetic|iron as a metal;the Earth's field;a card's strip|magnetic means able to pull iron; surface is the outside|magnetic 是有磁性的；surface 是表面|surface=a surface is the outside of something, not able to pull iron=surface 是表面，不是有磁性的;motion=motion is moving, not able to pull iron=motion 是运动，不是有磁性的;volume=volume is space or loudness, not able to pull iron=volume 是体积或音量，不是有磁性的;magic=magic is tricks or powers that seem impossible, not the power to pull iron=magic 是魔法，不是吸铁的性质;metallic=metallic means made of or like metal, and most metal cannot pull iron=metallic 是金属的，而大多数金属并不能吸铁|a magnetic field · a magnetic strip|from *magnet* + *-ic*|由 *magnet* 加 *-ic* 构成
       reflect|a mirror and light;a face in water;white clothes and the sun's heat|to reflect is to send back light or heat; to force is to push|reflect 是反射；force 是强迫|layers/layered/layer=to layer is to put one thing over another, not to send back light=layer 是一层层铺，不是反射光;forces/forced/force=to force is to push or make someone do something, not to send back light=force 是强迫，不是反射;react=to react is to respond to something, not to send back light=react 是作出反应，不是反射|reflect light · reflected in the water|noun *reflection*|名词 *reflection*
       mass|the Earth's matter;more matter in heavier objects;people gathered in a square|mass is the amount of matter; friction is a force between surfaces|mass 是质量；friction 是摩擦力|friction=friction is the force between two surfaces, not the amount of matter=friction 是摩擦力，不是物质的量;motion=motion is moving, not the amount of matter=motion 是运动，不是物质的量;speed=speed is how fast something moves, not a large group of people=speed 是速度，不是一大群人;mess=a mess is an untidy state, not the amount of matter=mess 是乱七八糟，不是质量|the mass of · a mass of people|*mass* is not *mess*|*mass* 不是 *mess*
       volume|space in a box;sound turned down;cars on the road|volume is space or loudness; motion is moving|volume 是体积、音量；motion 是运动|friction=friction is a force between surfaces, not space or loudness=friction 是摩擦力，不是体积或音量;motion=motion is moving, not space, loudness or an amount=motion 是运动，不是体积、音量或数量|turn down the volume · the volume of|*volume* is also one book of a set|*volume* 也指一套书中的一册
-      surface|moon dust;oil floating on water;kitchen tops to clean|a surface is the outside or top of something; friction is a force|surface 是表面；friction 是摩擦力|friction/frictions=friction is a force, not the outside of something=friction 是一种力，不是物体的表面;motion/motions=motion is moving, not the top of something=motion 是运动，不是物体的顶面|the surface of · kitchen surfaces|*surface* is not *service*|*surface* 不是 *service*
       layer|thin ice on a lake;three in a cake;clothes in cold weather|a layer covers a surface or lies between things; speed is how fast|layer 是层；speed 是速度|speed/speeds=speed is how fast something moves, not something that covers a surface=speed 是速度，不是覆盖物;motion/motions=motion is moving, not something that lies between things=motion 是运动，不是夹在中间的东西|a thin layer · layers of clothes|*layer* is not *lawyer*|*layer* 不是 *lawyer*
       element|gold;118 known;hydrogen as the lightest|an element is a simple substance; motion is moving|element 是元素；motion 是运动|motion/motions=motion is moving, not a simple substance like gold=motion 是运动，不是像金子那样的物质;friction/frictions=friction is a force, not a substance like hydrogen=friction 是力，不是像氢那样的物质|a chemical element · 118 elements|*element* is not *elephant*|*element* 不是 *elephant*
     `,
@@ -836,14 +788,6 @@ const change = vocabularyTopic({
       "The weather {gradually} got warmer, day by day, over the spring. | {Gradually}, after many months, she began to understand the language.|Rapidly Suddenly | The town has {gradually} become a city over two hundred years.",
       "rapidly suddenly",
       "gradual steadily",
-    ),
-    word(
-      "rapid",
-      "happening very quickly",
-      "迅速的",
-      "The city has seen {rapid} growth: it doubled in five years. | There was a {rapid} change in the weather: in ten minutes the sun was gone and it was snowing. | She made {rapid} progress in English and was fluent in six months.",
-      "gradual slight",
-      "rapidly",
     ),
     word(
       "rapidly",
@@ -932,7 +876,6 @@ const change = vocabularyTopic({
     notes: `
       gradual|temperatures over a hundred years;getting better little by little;a change nobody noticed|gradual means happening slowly; rapid means happening very quickly|gradual 是逐渐的；rapid 是迅速的|rapid=rapid means very quick, not slow over a long time=rapid 是迅速的，不是长时间慢慢地;temporary=temporary means lasting a short time, not happening slowly=temporary 是暂时的，不是逐渐的;significant=significant means large enough to notice, but nobody noticed this change=significant 是显著的，但这个变化没人注意到|a gradual rise · a gradual process|adverb *gradually*|副词 *gradually*
       gradually|warmer day by day;understanding after many months;a town becoming a city over 200 years|gradually means slowly over a long time; suddenly means all at once|gradually 是逐渐地；suddenly 是突然地|rapidly/Rapidly=rapidly means very quickly, not slowly over a long time=rapidly 是很快地，不是慢慢地;suddenly/Suddenly=suddenly means all at once, not little by little=suddenly 是突然地，不是一点点地|gradually got warmer · gradually became|double l before -y|-y 前双写 l
-      rapid|a city doubled in five years;snow in ten minutes;fluent in six months|rapid means very quick; gradual means slow|rapid 是迅速的；gradual 是逐渐的|gradual=gradual means slow over a long time, not very quick=gradual 是缓慢的，不是迅速的;slight=slight means small, not very quick=slight 是轻微的，不是迅速的|rapid growth · rapid progress|adverb *rapidly*|副词 *rapidly*
       rapidly|prices up by half in a month;a whole town sick in a week;phones out of date in a year|rapidly means very quickly; gradually means slowly|rapidly 是迅速地；gradually 是逐渐地|gradually=gradually means slowly over a long time, not very quickly=gradually 是慢慢地，不是很快地;slightly=slightly means a little, not very quickly=slightly 是稍微，不是迅速地|rise rapidly · spread rapidly|adjective *rapid* + *-ly*|形容词 *rapid* 加 *-ly*
       steady|100 more visitors every year;twenty years at a bank;a ladder that doesn't move|steady means continuing at the same level; sudden means happening all at once|steady 是稳定的；sudden 是突然的|sudden=sudden means happening all at once, not continuing at the same speed=sudden 是突然的，不是持续平稳的;temporary=temporary means lasting a short time, not continuing for years=temporary 是暂时的，不是持续多年的|a steady increase · a steady job|adverb *steadily*|副词 *steadily*
       steadily|the same amount each year;rain without stopping all day;a little every year for ten years|steadily means at an even rate; suddenly means all at once|steadily 是稳定地；suddenly 是突然地|rapidly=rapidly means very quickly, not at an even rate=rapidly 是很快地，不是平稳地;suddenly=suddenly means all at once, not at an even rate over time=suddenly 是突然地，不是持续平稳地|grow steadily · rain steadily|y becomes i: *steadily*|y 变 i：*steadily*

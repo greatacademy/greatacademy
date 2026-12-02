@@ -562,14 +562,6 @@ const reportingWords = vocabularyTopic({
       "confess condemn",
     ),
     word(
-      "state states stated stating",
-      "to say or write something clearly and formally",
-      "陈述；声明",
-      "The report {states} clearly that the river is polluted.|implies speculates | Please {state} your name and address. | The rules {state} in plain words that phones must be switched off.",
-      "imply speculate",
-      "remark",
-    ),
-    word(
       "disclose discloses disclosed disclosing",
       "to make known something that was secret",
       "透露；公开",
@@ -660,7 +652,6 @@ const reportingWords = vocabularyTopic({
     },
     notes: `
       allege|police saying a man stole money;a paper saying a minister lied;bribes she is said to have taken|to allege is to say someone did wrong without proof; to confess is to admit your own wrong|allege 是无证据地指控；confess 是坦白自己的错|confess/confessed/confesses=confess means to admit your own wrong, not to say without proof that someone else did wrong=confess 是承认自己的错，不是无证据地指控别人;condemn/condemned/condemns=condemn means to say strongly that something is wrong, and is not followed by *that* or *to have* to report a claim=condemn 是强烈谴责，后面不接 *that* 或 *to have* 来转述指控|al · lege|a double l, and -ege sounding like "edge"|双写 l，-ege 读作 "edge"
-      state|a report saying clearly that a river is polluted;a name and address given on a form;rules saying in plain words that phones go off|to state is to say something clearly and formally; to imply is to suggest it without saying it|state 是明确陈述；imply 是暗示|imply/implies=imply means to suggest without saying directly, the opposite of saying something clearly and formally=imply 是不直说的暗示，和明确正式地陈述正相反;speculate/speculates=speculate means to guess without the facts, not to say something clearly as a fact=speculate 是没有事实依据的猜测，不是明确陈述事实|state|the a-e spelling, as in *date*|a-e 的拼法，和 *date* 一样
       disclose|profits a company kept secret;a secret illness told for the first time;details of a deal kept hidden|to disclose is to make a secret known; to imply is to suggest without saying|disclose 是透露秘密；imply 是暗示|imply/implied=imply means to suggest something without saying it, not to make a secret openly known=imply 是暗示，不是把秘密公开说出来;condemn/condemned=condemn means to say strongly that something is wrong, not to make a secret known=condemn 是谴责，不是透露秘密|dis · close|dis + close|dis + close
       imply|something suggested but not said directly;silence that suggested agreement;results that suggest a drug works but do not prove it|to imply is to suggest without saying directly; to state is to say clearly|imply 是暗示；state 是明确陈述|state/stating/stated/states=state means to say something clearly and directly, the opposite of only suggesting it=state 是明确直接地说，和只是暗示正相反;quote/quoting/quoted/quotes=quote means to repeat someone's exact words, not to suggest something without saying it=quote 是引用原话，不是暗示|im · ply|im + ply, and the y becomes -ies in *implies*|im + ply，*implies* 里 y 变成 -ies
       speculate|reporters guessing why a man resigned;guessing about a cause too early;fans guessing without any real news|to speculate is to guess without all the facts; to state is to say clearly as a fact|speculate 是猜测；state 是陈述|state/stated/stating=state means to say something clearly as a fact, not to guess without knowing=state 是作为事实明确陈述，不是猜测;disclose/disclosed/disclosing=disclose means to make known a secret you know, not to guess about what you do not know=disclose 是透露已知的秘密，不是猜测未知的事|spec · u · late|spec + u + late, with one c|spec + u + late，只有一个 c

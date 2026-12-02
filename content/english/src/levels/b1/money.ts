@@ -46,13 +46,6 @@ const finance = vocabularyTopic({
       "loan",
     ),
     word(
-      "interest interests",
-      "extra money that you pay when you borrow money, or that a bank pays you when you save",
-      "利息；兴趣",
-      "The bank pays three percent {interest} on savings. | You have to pay five percent {interest} a year on the loan. | Her {interests} include music and painting.|fees wages",
-      "fee wage",
-    ),
-    word(
       "deposit deposits deposited depositing",
       "to put money into a bank account; money you pay first, to keep something for you",
       "存入；押金；定金",
@@ -65,13 +58,6 @@ const finance = vocabularyTopic({
       "取（钱）；撤回",
       "I {withdrew} 200 dollars from the cash machine.|deposited saved | You can {withdraw} cash and take it out at any branch. | She has {withdrawn} all her savings from the bank to buy a car.|deposited saved",
       "deposit save",
-    ),
-    word(
-      "afford affords afforded affording",
-      "to have enough money to pay for something",
-      "买得起；负担得起",
-      "We don't have enough money, so we can't {afford} a new car this year. | Do you have enough money? Can you {afford} to go on holiday? | Few young people can {afford} to buy a flat in the city, because prices are so high.",
-      "refuse forget",
     ),
     word(
       "expense expenses",
@@ -131,10 +117,8 @@ const finance = vocabularyTopic({
       wage|pay as an electrician;higher pay for each week of work;the lowest pay for an hour of work|a wage is pay for your work; a pension is money after you stop working|wage 是工资；pension 是养老金|pension/pensions=a pension is money old people get after they stop working, not pay for work=pension 是老人退休后领的钱，不是工作报酬;loan/loans=a loan is money you borrow and pay back, not money you earn=loan 是借来要还的钱，不是挣的钱|earn a wage · the minimum wage|*wages* is often plural: weekly wages|常用复数 *wages*：weekly wages
       loan|money to buy a house;a student one still being paid back;bank money he would pay back|a loan is money lent to you; a wage is money you earn|loan 是贷款；wage 是工资|wage=a wage is money you earn for work, not money you borrow=wage 是工作挣的钱，不是借的钱;pension=a pension is money for old people, not money a bank lends you=pension 是给老人的钱，不是银行借给你的钱|take out a loan · pay back a loan|*loan* sounds like *lone*|*loan* 和 *lone* 读音相同
       debt|spending too much on a credit card;ten years to pay off;borrowing too much|a debt is money you owe; a wage is money you earn|debt 是欠款；wage 是工资|wage/wages=a wage is money you earn, not money you owe=wage 是挣的钱，不是欠的钱;pension/pensions=a pension is money you get when old, not money you owe=pension 是老了领的钱，不是欠的钱|in debt · pay off a debt|the b is silent: *det*|b 不发音：*det*
-      interest|three percent on savings;five percent a year on a loan;music and painting|interest is extra money on savings or loans; a fee is a price for a service|interest 是利息、兴趣；fee 是费用|fee/fees=a fee is a fixed price for a service, not extra money that grows as a percent, and not a hobby=fee 是服务的固定费用，不是按百分比增长的钱，也不是爱好;wage/wages=a wage is pay for work, not extra money on savings or loans, and not a hobby=wage 是工作报酬，不是存款贷款的利息，也不是爱好|pay interest · an interest rate|*interest* also means what you like: her interests|*interest* 也指兴趣爱好：her interests
       deposit|wages put into a bank account;money paid to keep a flat;money put into savings every month|to deposit is to put money in; to withdraw is to take it out|deposit 是存入、押金；withdraw 是取出|withdraw/withdrew/withdraws=to withdraw is to take money out, not put it in=withdraw 是取钱，不是存钱;spend/spent/spends=to spend is to pay for things, not to put money into a bank=spend 是花钱，不是存进银行;pension=a pension is money for old people, not money paid to keep a flat=pension 是养老金，不是保留房子付的钱;wage=a wage is money you earn, not money paid to keep a flat=wage 是挣的工资，不是保留房子付的钱|pay a deposit · deposit money|*deposit* is also money you get back when you return something|*deposit* 也指退还物品时能拿回的押金
       withdraw|200 dollars from a cash machine;cash taken out at any branch;savings taken out to buy a car|to withdraw is to take money out; to deposit is to put it in|withdraw 是取钱；deposit 是存钱|deposit/deposited=to deposit is to put money in, not take it out=deposit 是存钱，不是取钱;save/saved=to save is to keep money, not take it out to spend=save 是存着不花，不是取出来花|withdraw money · withdraw cash|past *withdrew*, *withdrawn*|过去式 *withdrew*，过去分词 *withdrawn*
-      afford|not enough money for a new car;enough money for a holiday;high flat prices|to afford is to have enough money; to refuse is to say no|afford 是买得起；refuse 是拒绝|refuse=to refuse is to say no, which has nothing to do with having enough money=refuse 是拒绝，和钱够不够无关;forget=to forget is not to remember, not to have enough money=forget 是忘记，不是钱够|can't afford · afford to buy|usually with *can* or *can't*|常和 *can* 或 *can't* 连用
       expense|food that takes most of our money;travel costs paid by a company;petrol and repairs|an expense is money you spend; a pension is money you get|expense 是开支；pension 是养老金|pension/pensions=a pension is money you get when old, not money you spend=pension 是老了领的钱，不是花出去的钱;economy/economies=the economy is a country's whole money system, not money one family spends=economy 是国家的经济体系，不是一家人的开支|a big expense · travel expenses|adjective *expensive*|形容词 *expensive*
       pension|money after stopping work years ago;state money at 70;saving for when you stop working|a pension is money after you stop working; a wage is pay for work|pension 是养老金；wage 是工资|wage=a wage is pay for working, not money after you stop working=wage 是工作的报酬，不是退休后的钱;loan=a loan must be paid back, not money old people get=loan 要还，不是老人领的钱|live on a pension · a state pension|a person with a pension is a *pensioner*|领养老金的人叫 *pensioner*
       fee|a bank charge for sending money;what students pay to study;entrance for children|a fee is money you pay for a service; a wage is money you earn|fee 是费用；wage 是工资|wage/wages=a wage is money you earn, not money you pay for a service=wage 是挣的钱，不是为服务付的钱;debt/debts=a debt is money you owe after borrowing, not a price for a service=debt 是借钱后欠的钱，不是服务的价格|an entrance fee · school fees|*fee* rhymes with *free*, but has no r|*fee* 和 *free* 押韵，但没有 r
@@ -209,13 +193,6 @@ const consumers = vocabularyTopic({
       "valuable available",
     ),
     word(
-      "quality qualities",
-      "how good or bad something is; a good part of someone's character",
-      "质量；品质",
-      "These shoes are cheap, but the {quality} is poor. | The fruit is expensive, but the {quality} is excellent. | Honesty is one of her best {qualities}.|labels prices",
-      "label price",
-    ),
-    word(
       "advertise advertises advertised advertising",
       "to tell people about a product or a job in newspapers, on TV or online so that they will buy it or apply",
       "做广告；登广告",
@@ -235,13 +212,6 @@ const consumers = vocabularyTopic({
       "商品；货物",
       "The shop sells electrical {goods}. | {Goods} are carried across the country by train.|Refunds Complaints | We sell sports {goods} and clothes.",
       "refunds complaints",
-    ),
-    word(
-      "offer offers offered offering",
-      "to ask if someone would like something; a cheap price for a short time",
-      "提供；主动提出；优惠",
-      'The shop has a special {offer} this week: two pairs of shoes for the price of one.|warranty refund | She {offered} to help and asked, "Shall I carry your bags?"|refused forgot | They {offered} to give him the job, and he said yes.|refused forgot',
-      "refuse forget",
     ),
   ],
   teaching: {
@@ -267,11 +237,9 @@ const consumers = vocabularyTopic({
       warranty|free repairs on a laptop;one year of free TV repair;a new fridge if it stops working|a warranty promises repair; a label gives information|warranty 是保修；label 是标签|label=a label gives information on a product, not a promise to repair it=label 是产品上的信息，不是修理的承诺;receipt=a receipt shows what you paid, not a promise to repair=receipt 是付款凭证，不是修理的承诺|under warranty · a one-year warranty|close to *guarantee*, used for products|和 *guarantee* 相近，多用于产品
       complaint|terrible service;noise in a hotel;a polite letter saying what went wrong|a complaint says something is wrong; a refund is money back|complaint 是投诉；refund 是退款|refund/refunds=a refund is money given back, not words saying something is wrong=refund 是退回的钱，不是说哪里不好的话;guarantee/guarantees=a guarantee is a promise, not words saying something is wrong=guarantee 是承诺，不是投诉|make a complaint · complaints about the noise|verb *complain*; *compliment* is the opposite|动词 *complain*；*compliment*（称赞）意思相反
       faulty|a heater that didn't work;wiring that caused a fire;goods you can get your money back for|faulty means not working properly; valuable means worth a lot|faulty 是有故障的；valuable 是贵重的|valuable=valuable means worth a lot, not broken=valuable 是贵重的，不是坏的;available=available means you can get it, not that it is broken=available 是可以得到的，不是坏的|faulty goods · a faulty machine|from *fault*|来自 *fault*
-      quality|cheap shoes that are poor;expensive but excellent fruit;honesty as a good part of character|quality is how good something is; price is how much it costs|quality 是质量；price 是价格|label/labels=a label is paper with information, not how good something is=label 是带信息的纸，不是质量;price/prices=a price is how much something costs, not how good it is=price 是价格，不是质量|high quality · poor quality|*quantity* is how much, not how good|*quantity* 是数量，不是质量
       advertise|a phone on TV and posters;a job put online;billions spent by companies on TV|to advertise is to tell people about a product; to deliver is to bring it|advertise 是做广告；deliver 是送货|refund/refunded/refunding=to refund is to give money back, not to tell people about a product=refund 是退钱，不是做广告;deliver/delivered/delivering=to deliver is to bring things to a place, not to tell people about them=deliver 是送货，不是做广告|advertise a job · TV advertising|ends in *-ise*; the noun is *advertisement*|以 *-ise* 结尾；名词是 *advertisement*
       label|what's in the food;washing in cold water;the price before you buy|a label gives information on a product; a receipt shows what you paid|label 是标签；receipt 是收据|receipt=a receipt is a paper you get after paying, not information on a product=receipt 是付款后的小票，不是产品上的信息;refund=a refund is money given back, not information on a product=refund 是退款，不是产品上的信息|read the label · a price label|*label* ends in -el|*label* 以 -el 结尾
       goods|electrical things in a shop;things carried by train;sports things and clothes|goods are things made to sell; refunds are money given back|goods 是商品；refund 是退款|refunds/Refunds=refunds are money given back, not things made to sell=refund 是退回的钱，不是商品;complaints/Complaints=complaints say something is wrong, not things made to sell=complaint 是投诉，不是商品|electrical goods · sports goods|always plural|总是复数
-      offer|two pairs of shoes for the price of one;help with the bags;a job he said yes to|to offer is to ask if someone would like something; to refuse is to say no|offer 是提供；refuse 是拒绝|refuse/refused=to refuse is to say no, not to ask if someone would like something=refuse 是拒绝，不是主动提出;forget/forgot=to forget is not to remember, not to ask if someone would like something=forget 是忘记，不是主动提出;warranty=a warranty is a promise to repair, not a cheap price for a short time=warranty 是保修，不是短期优惠;refund=a refund is money given back, not a cheap price for a short time=refund 是退款，不是短期优惠|a special offer · offer to help|*offer* has double f|*offer* 有两个 f
     `,
   },
 });

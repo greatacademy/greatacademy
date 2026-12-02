@@ -214,13 +214,6 @@ const companies = vocabularyTopic({
       "cooperation completion",
     ),
     word(
-      "compete competes competed competing",
-      "to try to be more successful than others",
-      "竞争；参赛",
-      "Small shops can't {compete} with big supermarkets: they can't beat their low prices. | Twenty teams will {compete} for the cup, each hoping to win. | The two companies are {competing} for customers, each trying to offer lower prices.|cooperating combining",
-      "cooperate combine",
-    ),
-    word(
       "monopoly monopolies",
       "complete control of a market by one company, with no competition",
       "垄断",
@@ -267,7 +260,6 @@ const companies = vocabularyTopic({
       merger|two banks becoming one giant bank;two companies becoming one;two airlines joining to form one company|a merger joins companies into one; a breakup splits one into parts|merger 是合并；breakup 是拆分|breakup=a breakup splits one company into parts, the opposite of two becoming one=breakup 是拆分，和二合一正相反;murder=a murder is the crime of killing someone, not the joining of companies=murder 是谋杀，不是公司合并|mer · ger|merge + r|merge + r
       competitor|a rival cutting prices to win customers;the other runners in a race;a company bought to have fewer rivals|a competitor tries to beat you; a partner works with you|competitor 是竞争对手；partner 是合作伙伴|partner/partners=a partner works with you, the opposite of a rival who tries to win your customers or a race=partner 是合作伙伴，和抢客户、比赛的对手正相反;composer/composers=a composer writes music, not a rival business or runner=composer 是作曲家，不是竞争对手|com · pet · i · tor|compet + itor, ending in -or|compet + itor，以 -or 结尾
       competition|two shops wanting the same customers;sellers each trying to win customers;a singing contest with a first prize|competition is trying to beat others; cooperation is working together|competition 是竞争；cooperation 是合作|cooperation=cooperation is working together, the opposite of each trying to win the same customers or a prize=cooperation 是合作，和争夺客户或奖项正相反;completion=completion is the finishing of something, not a contest or the trying to win=completion 是完成，不是竞争或比赛|com · pe · ti · tion|compet + ition, with a single t each time|compet + ition，每处只有一个 t
-      compete|small shops unable to beat low prices;twenty teams each hoping to win a cup;two companies each offering lower prices|to compete is to try to beat others; to cooperate is to work together|compete 是竞争；cooperate 是合作|cooperate/cooperating=cooperate means to work together, the opposite of trying to beat prices or win a cup=cooperate 是合作，和压价、争夺奖杯正相反;combine/combining=combine means to join together into one, not to try to beat each other=combine 是结合，不是互相较量|com · pete|com + pete, ending in -ete|com + pete，以 -ete 结尾
       monopoly|train travel no other firm may run;the only seller in a market;electricity other companies may now sell|a monopoly is one company in control; competition is many trying to win|monopoly 是垄断；competition 是竞争|competition=competition means many sellers trying to win, the opposite of only one seller or no other firm allowed=competition 是竞争，和只有一家卖家、别家不准经营正相反;monotony=monotony is boring sameness, not control of a market=monotony 是单调乏味，不是控制市场|mo · nop · o · ly|mono + poly|mono + poly
       partnership|two firms sharing the costs of a project;a school working with a museum;two sisters who share a shop|a partnership is working together; a rivalry is competing against each other|partnership 是合作关系；rivalry 是竞争对立|rivalry=a rivalry is competing against each other, the opposite of sharing costs, classes or a shop=rivalry 是对立竞争，和分担费用、共享课堂或店铺正相反;ownership=ownership is owning something yourself, not two sides working together=ownership 是所有权，不是双方合作|part · ner · ship|partner + ship|partner + ship
       multinational|offices in forty countries;firms with many countries to pay tax in;a factory moved from our town to Asia|multinational means working in many countries; local means in one place only|multinational 是跨国的；local 是本地的|multicultural=multicultural means having people of many cultures, not having offices or factories in many countries=multicultural 是多元文化的，不是在多国设办公室或工厂;local=local means in one place or area only, the opposite of forty countries or moving production to Asia=local 是本地的，和四十个国家、把生产转到亚洲正相反|mul · ti · na · tion · al|multi + national|multi + national
@@ -694,13 +686,6 @@ const conditions = vocabularyTopic({
       "onion unit",
     ),
     word(
-      "condition conditions",
-      "the state that something is in; the situation in which people work or live",
-      "状况；条件",
-      "Working {conditions} in the factory were terrible: hot, dirty and dangerous.|additions traditions | The car is in good {condition}: it runs well and has no scratches. | You can go out on one {condition}: be home by ten.",
-      "addition tradition",
-    ),
-    word(
       "maternity",
       "about having a baby, for a mother",
       "产妇的；孕产期",
@@ -722,13 +707,6 @@ const conditions = vocabularyTopic({
       "骚扰",
       "Sexual {harassment} at work is illegal. | She reported the {harassment}, the rude messages he kept sending, to her manager. | He suffered years of {harassment} from his boss, who shouted at him every day.",
       "fairness kindness",
-    ),
-    word(
-      "safety",
-      "the state of being safe from danger",
-      "安全",
-      "Wear a helmet for your {safety}. | Fire {safety} rules must be followed to stop fires. | The workers were moved to {safety}, away from the flames.",
-      "danger harm",
     ),
     word(
       "hazard hazards",
@@ -790,11 +768,9 @@ const conditions = vocabularyTopic({
     },
     notes: `
       union|a group protecting teachers' rights;a group asking for better pay for its members;groups that protect workers' rights|a union is an organization of workers; a unit is one single part|union 是工会；unit 是单位、单元|onion/Onions=an onion is a vegetable, not an organization of workers=onion 是洋葱，不是工人组织;unit/Units=a unit is a single part of something or a measure, not a group that protects workers' rights=unit 是单位或单元，不是保护工人权利的组织|un · ion|uni + on|uni + on
-      condition|a factory that was hot, dirty and dangerous;a car that runs well with no scratches;being home by ten|a condition is the state of something or a rule you must meet; a tradition is a custom|condition 是状况、条件；tradition 是传统|addition/additions=an addition is something added or the adding of numbers, not the state of a factory or car=addition 是添加或加法，不是工厂或车的状况;tradition/traditions=a tradition is an old custom, not how hot or dirty a place is or a rule such as being home by ten=tradition 是传统，不是场所的状况或回家时间的条件|con · di · tion|con + dit + ion|con + dit + ion
       maternity|a mother on leave after having her baby;pay for new mothers;a ward where babies are born|maternity is about mothers and birth; paternity is about fathers|maternity 是产妇的；paternity 是父亲的|paternity=paternity is about being a father, not a mother having a baby or a birth ward=paternity 是父亲身份，不是母亲生产或产房;maturity=maturity is being fully grown or sensible, not about having a baby=maturity 是成熟，不是生孩子|ma · ter · ni · ty|mater + nity, starting ma-|mater + nity，以 ma- 开头
       paternity|two weeks of leave for fathers;men staying home with their new babies;longer leave for fathers by law|paternity is about fathers; maternity is about mothers|paternity 是父亲的；maternity 是母亲的|maternity=maternity is about mothers, not fathers or men taking leave=maternity 是关于母亲的，不是父亲或男性休假;patience=patience is waiting calmly, not about being a father=patience 是耐心，不是父亲身份|pa · ter · ni · ty|pater + nity, starting pa-|pater + nity，以 pa- 开头
       harassment|sexual behavior at work that is illegal;rude messages someone kept sending;a boss who shouted every day|harassment is upsetting someone again and again; kindness is being friendly and helpful|harassment 是骚扰；kindness 是善意|fairness=fairness is treating people equally and rightly, the opposite of illegal, rude or shouting behavior=fairness 是公平，和违法、粗鲁或吼叫的行为正相反;kindness=kindness is being friendly and caring, the opposite of rude messages and daily shouting=kindness 是善意，和粗鲁的信息、每天吼叫正相反|ha · rass · ment|one r, then a double s: harass + ment|一个 r，再双写 s：harass + ment
-      safety|a helmet that protects you;rules to stop fires;a place away from the flames|safety is being safe from danger; danger is the risk of harm|safety 是安全；danger 是危险|danger=danger is the chance of being hurt, the opposite of a helmet, fire rules or a place away from flames=danger 是危险，和头盔、防火规定、远离火焰的地方正相反;harm=harm is hurt or damage, the opposite of being protected=harm 是伤害，和受到保护正相反|safe · ty|safe + ty, keeping the e|safe + ty，保留 e
       hazard|wet floors people slip on;smoke that can damage lungs;anything that could hurt workers|a hazard is something dangerous; safety is being free from danger|hazard 是危险；safety 是安全|safety=safety is being safe, the opposite of wet floors, harmful smoke or things that hurt=safety 是安全，和湿滑地面、有害烟雾、伤人的东西正相反;harbor=a harbor is a place where ships stay, not something that can hurt you=harbor 是港口，不是会伤人的东西|haz · ard|haz + ard|haz + ard
       compensation|money for workers' injuries;money to pay for a damaged car;money from an airline for a delay|compensation is money paid for a loss or injury; punishment is suffering given for a wrong|compensation 是赔偿；punishment 是惩罚|competition=competition is trying to beat others, not money paid for injuries or a delay=competition 是竞争，不是为受伤或延误付的钱;punishment=punishment is something bad done to someone for a wrong, not money paid to help them after a loss=punishment 是惩罚，不是损失后的补偿金|com · pen · sa · tion|compens + ation|compens + ation
       exploitation|children working long hours for almost nothing;workers paid almost nothing;the poor used by greedy landlords|exploitation is using people unfairly for profit; exploration is traveling to discover|exploitation 是剥削；exploration 是探索|exploration=exploration is traveling to discover new places, not using people unfairly for profit=exploration 是探索，不是不公平地利用他人谋利;explanation=an explanation is telling why something happens, not unfair treatment of workers=explanation 是解释，不是对工人的不公对待|ex · ploi · ta · tion|exploit + ation|exploit + ation
@@ -832,14 +808,6 @@ const production = vocabularyTopic({
       "制造商；厂商",
       "The {manufacturer} has recalled 10,000 cars that it made with faulty brakes. | She works for a toy {manufacturer} that makes dolls in its own factory. | Contact the {manufacturer}, the company that made the phone, if it breaks.",
       "consumer manager",
-    ),
-    word(
-      "produce produces produced producing",
-      "to make or grow something",
-      "生产；产生",
-      "The farm {produces} milk and cheese from its own cows.|consumes reduces | This region {produces} most of the country's rice in its wet fields.|consumes reduces | Plants {produce} oxygen, giving it off into the air.",
-      "consume reduce",
-      "manufacture",
     ),
     word(
       "production",
@@ -925,7 +893,6 @@ const production = vocabularyTopic({
     notes: `
       manufacture|a million car parts a year made on machines;phones made in huge factories in Asia;machines that now make only furniture|to manufacture is to make goods in large numbers; to distribute is to send them to shops|manufacture 是大量制造；distribute 是分销|distribute/distributes/distributed/distributing=distribute means to send goods out to shops or people, not to make them on machines in factories=distribute 是分发、分销，不是在工厂用机器制造;consume/consumes/consumed/consuming=consume means to use goods up, the opposite of making them on machines=consume 是消耗，和用机器制造正相反|man · u · fac · ture|manu + fac + ture|manu + fac + ture
       manufacturer|a company recalling cars it made;a company making dolls in its own factory;the company that made a phone|a manufacturer makes goods; a consumer buys and uses them|manufacturer 是制造商；consumer 是消费者|consumer=a consumer buys and uses goods, not the company that made the cars, dolls or phone=consumer 是消费者，不是制造汽车、玩偶或手机的公司;manager=a manager is a person who runs a team, not a company that makes goods in its factory=manager 是管理者，不是在工厂制造商品的公司|man · u · fac · tur · er|manufacture + r|manufacture + r
-      produce|milk and cheese from a farm's own cows;rice grown in wet fields;oxygen given off into the air|to produce is to make or grow; to consume is to use up|produce 是生产；consume 是消耗|consume/consumes=consume means to use up or eat, the opposite of making milk, growing rice or giving off oxygen=consume 是消耗，和产奶、种稻、释放氧气正相反;reduce/reduces=reduce means to make something smaller or less, not to make or grow it=reduce 是减少，不是生产或种植|pro · duce|pro + duce|pro + duce
       production|electric cars made in new factories;making stopped while machines were repaired;a school play with great actors|production is making things; consumption is using them up|production 是生产；consumption 是消耗|consumption=consumption is using things up, not making cars in factories or putting on a play=consumption 是消耗，不是工厂造车或排演戏剧;protection=protection is keeping something safe, not the making of goods or a play=protection 是保护，不是生产商品或戏剧作品|pro · duc · tion|produce with the e dropped, then -tion|produce 去掉 e，再加 -tion
       output|more goods made than ever;less food grown in a drought;500 machines made in a month|output is what comes out or is made; input is what goes in|output 是产出；input 是投入|input=input is what is put in, such as money or work, not the goods or food that are made=input 是投入，不是生产出的商品或粮食;outlet=an outlet is a shop or a way out, not the amount that is made=outlet 是销售点或出口，不是产量|out · put|out + put, one word|out + put，连写成一个词
       consumption|more heating used in winter;using less plastic;people eating less sugar|consumption is using things up; production is making them|consumption 是消耗；production 是生产|production=production is making things, the opposite of using heating, plastic or sugar=production 是生产，和使用暖气、塑料或糖正相反;assumption=an assumption is something you believe without proof, not the using of energy or food=assumption 是假设，不是能源或食物的消耗|con · sump · tion|consume with -me changed to -mption|consume 的 -me 改成 -mption
@@ -1085,14 +1052,6 @@ const success = vocabularyTopic({
   prerequisites: ["b1-words-work-qualities"],
   words: [
     word(
-      "achieve achieves achieved achieving",
-      "to succeed in doing something after working hard",
-      "实现；达到",
-      "She {achieved} her dream of becoming a doctor and now works in a hospital.|abandoned archived | We {achieved} all our goals this year and celebrated our success.|abandoned archived | You can {achieve} anything if you work hard.",
-      "abandon archive",
-      "accomplish",
-    ),
-    word(
       "achievement achievements",
       "something good that you have done through hard work",
       "成就",
@@ -1192,7 +1151,6 @@ const success = vocabularyTopic({
       ),
     },
     notes: `
-      achieve|a dream of becoming a doctor who now works in a hospital;every goal reached and celebrated;anything reached by hard work|to achieve is to succeed after hard work; to abandon is to give up|achieve 是实现；abandon 是放弃|abandon/abandoned=abandon means to give something up, the opposite of reaching a dream or celebrating success=abandon 是放弃，和实现梦想、庆祝成功正相反;archive/archived=archive means to store old documents, not to succeed in reaching a goal=archive 是存档，不是达成目标|a · chieve|ach + ieve, with i before e|ach + ieve，i 在 e 前
       achievement|a prize won after years of work;the moon landing in history;top marks in every subject|an achievement is something good done through hard work; a failure is not succeeding|achievement 是成就；failure 是失败|failure/failures=a failure is not succeeding, the opposite of winning a prize, landing on the moon or top marks=failure 是失败，和获奖、登月、门门第一正相反;agreement/agreements=an agreement is a decision people share, not a success won through hard work=agreement 是协议，不是努力换来的成就|a · chieve · ment|achieve + ment, keeping the e|achieve + ment，保留 e
       accomplish|a whole job finished in one day;a task finally finished after years;one goal for this year|to accomplish is to succeed in doing something; to abandon is to give it up|accomplish 是完成；abandon 是放弃|abandon/abandoned=abandon means to give something up, the opposite of finishing a job or a task=abandon 是放弃，和完成工作或任务正相反;accompany/accompanied=accompany means to go somewhere with someone, not to succeed in doing a task=accompany 是陪同，不是完成任务|ac · com · plish|ac + com + plish, with a double c|ac + com + plish，双写 c
       accomplishment|speaking Chinese well, something to be proud of;the proudest moment of finishing a marathon;things you are proud of listed in a CV|an accomplishment is something difficult you succeeded in; a failure is not succeeding|accomplishment 是成就；failure 是失败|failure/failures=a failure is not succeeding, the opposite of something you are proud of=failure 是失败，和值得骄傲的事正相反;accompaniment/accompaniments=an accompaniment is music played with a singer or food served with a dish, not something you succeeded in=accompaniment 是伴奏或配菜，不是取得的成就|ac · com · plish · ment|accomplish + ment|accomplish + ment
@@ -1310,13 +1268,6 @@ const sequence = vocabularyTopic({
       "She is {undoubtedly} the best player on the team: nobody can match her. | This is {undoubtedly} a difficult time for everyone, as we all know. | The internet has {undoubtedly} changed our lives: no one could deny it.",
       "doubtfully hardly",
     ),
-    word(
-      "seldom",
-      "not often; rarely",
-      "很少；不常",
-      "We {seldom} see snow in this part of the country: maybe once in ten years. | He {seldom} speaks at a meeting, but when he does, people listen. | {Seldom} have I seen such a beautiful view: it was one of a kind.",
-      "often always",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -1346,7 +1297,6 @@ const sequence = vocabularyTopic({
       apparently|news of a shop closing that I've heard;forgetting a meeting, as a colleague says;a cigarette named in early reports|apparently means you have heard it or it seems true; definitely means it is certain|apparently 是据说、看来；definitely 是肯定|definitely=definitely means certain, not something you only heard or read in early reports=definitely 是确定的，不是只是听说或初步报道的事;appropriately=appropriately means in a suitable way, not based on what people say=appropriately 是恰当地，不是基于别人的说法|ap · par · ent · ly|apparent + ly, with a double p|apparent + ly，双写 p
       evidently|tears anyone could see;results that show a plan failed;dust covering everything|evidently means clear for anyone to see; doubtfully means with doubt|evidently 是显然；doubtfully 是怀疑地|doubtfully=doubtfully means with doubt, the opposite of tears anyone could see or dust covering everything=doubtfully 是怀疑地，和人人看得见的眼泪、满屋灰尘正相反;evenly=evenly means equally or smoothly, not in a way that is clear to see=evenly 是均匀地，不是显而易见地|ev · i · dent · ly|evident + ly|evident + ly
       undoubtedly|a player nobody can match;a difficult time we all know about;a change no one could deny|undoubtedly means without doubt; doubtfully means with doubt|undoubtedly 是无疑；doubtfully 是怀疑地|doubtfully=doubtfully means with doubt, the opposite of nobody can match her or no one could deny it=doubtfully 是怀疑地，和无人能比、无人能否认正相反;hardly=hardly means almost not, the opposite of being the best or changing our lives=hardly 是几乎不，和最好的、改变了生活正相反|un · doubt · ed · ly|un + doubt + ed + ly, with a silent b|un + doubt + ed + ly，b 不发音
-      seldom|snow maybe once in ten years;someone who rarely speaks but is heard when he does;a view that was one of a kind|seldom means not often; often means many times|seldom 是很少；often 是经常|often=often means many times, the opposite of once in ten years or a view that was one of a kind=often 是经常，和十年一次、独一无二正相反;always=always means every time, the opposite of once in ten years or speaking only now and then=always 是总是，和十年一次、偶尔发言正相反|sel · dom|sel + dom|sel + dom
     `,
   },
 });
@@ -1454,13 +1404,6 @@ const quantity = vocabularyTopic({
       "They live in a {modest} flat near the station, with just two small rooms. | Prices rose by a {modest} 2 percent. | He is very {modest} about his success and never boasts.",
       "massive boastful",
     ),
-    word(
-      "several",
-      "more than two but not very many",
-      "几个；数个",
-      "I have called her {several} times, three or four, but she never answers. | {Several} people, five in all, were hurt in the accident, but nobody died. | We waited for {several} hours, about three, before the doctor came.",
-      "countless severe",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -1490,7 +1433,6 @@ const quantity = vocabularyTopic({
       countless|times more than I can count;people too many to count;deaths nobody can number|countless means too many to count; few means not many|countless 是无数的；few 是很少的|few=few means not many, the opposite of more than I can count or nobody knowing how many=few 是很少的，和数不清、没人知道有多少正相反;careless=careless means not taking care, not too many to count=careless 是粗心的，不是数不清的|count · less|count + less|count + less
       enormous|a house with twenty bedrooms;a crowd of a hundred thousand;a success that made millions|enormous means very large; ordinary means normal and not special|enormous 是巨大的；ordinary 是普通的|anonymous=anonymous means without a known name, not very large=anonymous 是匿名的，不是巨大的;ordinary=ordinary means normal, the opposite of twenty bedrooms, a hundred thousand people or millions=ordinary 是普通的，和二十间卧室、十万人、赚几百万正相反|e · nor · mous|e + norm + ous|e + norm + ous
       modest|a flat with just two small rooms;a rise of only 2 percent;never boasting about success|modest means not large or not boasting; massive means very large|modest 是适度的、谦虚的；massive 是巨大的|massive=massive means very large, the opposite of two small rooms or only 2 percent=massive 是巨大的，和两间小屋、仅 2% 正相反;boastful=boastful means talking proudly about yourself, the opposite of never boasting, and it does not describe a flat or a rise=boastful 是自夸的，和从不炫耀正相反，也不形容房子或涨幅|mod · est|mod + est|mod + est
-      several|three or four calls;five people hurt;about three hours of waiting|several means more than two but not many; countless means too many to count|several 是几个；countless 是无数的|countless=countless means too many to count, the opposite of three or four, five in all or about three=countless 是无数的，和三四次、一共五人、大约三小时正相反;severe=severe means very serious or strict, not a small number=severe 是严重的，不是一个小数目|sev · er · al|sever + al|sever + al
     `,
   },
 });

@@ -286,33 +286,12 @@ const music = vocabularyTopic({
   prerequisites: ["a1-words-sports-and-music"],
   words: [
     word(
-      "band bands",
-      "a group of people who play popular music together",
-      "乐队",
-      "My brother plays the drums in a rock {band}. | The {band} played their new song with loud guitars and drums. | Which pop {band} is playing at the music festival tonight?",
-      "orchestra choir",
-    ),
-    word(
       "orchestra orchestras",
       "a large group of musicians who play classical music together",
       "管弦乐团",
       "She plays the violin in the school {orchestra}, with forty other musicians playing classical music. | The {orchestra} played music by Beethoven. | The city has two {orchestras}, each with about eighty players of classical music.|bands choirs",
       "band choir",
       "band choir",
-    ),
-    word(
-      "instrument instruments",
-      "an object, such as a piano or a guitar, that you use to play music",
-      "乐器；仪器",
-      "Can you play a musical {instrument}, such as the piano or the flute? | The guitar is my favorite {instrument}. | The museum has old Chinese {instruments}, such as drums and the pipa.|songs albums",
-      "song album",
-    ),
-    word(
-      "violin violins",
-      "an instrument with four strings that you hold under your chin",
-      "小提琴",
-      "She holds the {violin} under her chin and plays it with a bow. | The {violin} has four strings and is played with a bow. | Two {violins}, played under the players' chins, filled the room with music.|pianos guitars",
-      "piano guitar",
     ),
     word(
       "rhythm rhythms",
@@ -392,10 +371,7 @@ const music = vocabularyTopic({
       ),
     },
     notes: `
-      band|a rock group with drums;a new song with loud guitars and drums;a pop group at a music festival|a band plays popular music; an orchestra plays classical music|band 演奏流行音乐；orchestra 演奏古典音乐|orchestra=orchestra is a large group playing classical music on violins and other instruments, not a rock or pop group=orchestra 是用小提琴等乐器演奏古典音乐的大乐团，不是摇滚或流行乐队;choir=choir is a group that sings, not one that plays drums and guitars=choir 是唱歌的团体，不弹吉他、不打鼓|band|short a, as in *hand*|短元音 a，和 *hand* 一样
       orchestra|a school violin player and forty classical musicians;music by Beethoven;two groups of about eighty classical players|an orchestra is large and plays classical music; a band plays popular music|orchestra 规模大，演奏古典音乐；band 演奏流行音乐|band/bands=band is a small group playing pop or rock, not a large group of classical players=band 是演奏流行或摇滚的小乐队，不是古典乐的大乐团;choir/choirs=choir is a group of singers, not players of violins and other instruments=choir 是一群歌手，不是演奏小提琴等乐器的人|or · ches · tra|ch said like k: or-**k**es-tra|ch 读作 k：or-**k**es-tra
-      instrument|the piano or the flute;a favorite guitar;old Chinese drums and the pipa in a museum|an instrument is the object you play; a song is the music you play on it|instrument 是演奏用的乐器；song 是用它演奏的歌曲|song/songs=song is a piece of music with words, not an object such as a guitar or a drum=song 是有歌词的音乐，不是吉他或鼓这样的物件;album/albums=album is a collection of recorded songs, not an object you play music on=album 是一组录好的歌曲，不是用来演奏的物件|in · stru · ment|str in the middle, and -ment at the end|中间是 str，结尾是 -ment
-      violin|holding it under the chin and playing with a bow;four strings and a bow;two instruments under players' chins|a violin has four strings and is played with a bow; a guitar has six strings that you pick with your fingers|violin 有四根弦，用弓拉；guitar 有六根弦，用手指拨|piano/pianos=piano is a big instrument with black and white keys that you press, not one you hold under your chin=piano 是有黑白琴键、用手按的大乐器，不能夹在下巴下;guitar/guitars=guitar has six strings that you pick with your fingers, not four played with a bow under your chin=guitar 有六根弦，用手指拨，不是夹在下巴下用弓拉的四弦乐器|vi · o · lin|i-o-l in the middle: vi-o-lin, like *violet*|中间是 i-o-l：vi-o-lin，和 *violet* 的开头一样
       rhythm|a strong beat like a heartbeat that makes you dance;clapping and keeping the beat with the feet;African drummers beating out patterns|rhythm is the pattern of beats; a melody is the line of notes|rhythm 是节拍的规律；melody 是一串音符组成的旋律|melody/melodies=melody is the line of notes you sing or hum, not the beat you clap or drum=melody 是唱或哼的一串音符，不是拍手或打鼓的节拍;tune/tunes=tune is a piece of music you can whistle or hum, not the pattern of beats=tune 是能吹口哨或哼唱的曲调，不是节拍的规律|rhy · thm|rh at the start and y as the vowel: rh-y-th-m|开头是 rh，用 y 当元音：rh-y-th-m
       melody|a beautiful song you can hum;humming without remembering the words;Chinese folk songs easy to sing and hum|a melody is the notes you hum; the rhythm is the beat you clap|melody 是能哼的音符；rhythm 是能拍的节拍|rhythm/rhythms=rhythm is the beat of the music that you clap or dance to, not the notes you hum or sing=rhythm 是拍手或跳舞跟随的节拍，不是哼唱的音符;album/albums=album is a collection of songs, not the line of notes in one song=album 是一组歌曲，不是一首歌里的一串音符|mel · o · dy|y changes to -ies for more than one: melod**ies**|复数把 y 变成 -ies：melod**ies**
       lyrics|loving the music but not understanding;every word of a band's new song;a song telling the story of growing up|lyrics are the words of a song; the melody is the notes|lyrics 是歌曲的词；melody 是音符|melody=melody is the line of notes you hum, not words you can understand or write down=melody 是哼出来的音符，不是能听懂、能写下的词;rhythm=rhythm is the beat of the music, not the words that tell a story=rhythm 是音乐的节拍，不是讲故事的词|lyr · ics|y said like short i, and always -s: the lyrics|y 读短元音 i，常用复数：the lyrics
@@ -731,13 +707,6 @@ const describingArt = vocabularyTopic({
       "imaginative",
     ),
     word(
-      "classic",
-      "of a very high quality, and popular for a long time",
-      "经典的；一流的",
-      "Casablanca is a {classic} film that people still love eighty years later. | The radio station plays {classic} songs that everyone still knows and loves. | Pride and Prejudice is a {classic} novel, still read and loved two hundred years later.",
-      "modern dull",
-    ),
-    word(
       "elegant",
       "beautiful in a simple, graceful way",
       "优雅的；雅致的",
@@ -798,7 +767,6 @@ const describingArt = vocabularyTopic({
       dramatic|a hero falling from a bridge and everyone screaming;hot sun turning to snow in one day;mountains under flashing lightning|dramatic means exciting or sudden; dull means boring|dramatic 是激动人心或突然的；dull 是乏味的|dull=dull means boring or gray, not exciting, sudden or impressive=dull 是乏味或灰暗，不是激动人心、突然或壮观;elegant=elegant means simple and graceful, not exciting or sudden=elegant 是简洁优雅，不是激动人心或突然|dra · mat · ic|drama + -tic|drama 加 -tic
       impressive|a huge glass museum visitors admire;English after only a year;a pianist without a single mistake|impressive makes you admire how good or big something is; inspiring makes you want to act|impressive 让人佩服它好或大；inspiring 让人想去行动|dull=dull means boring, not something that makes people admire it=dull 是乏味，不会让人佩服;abstract=abstract means only shapes and colors, not good or big enough to admire=abstract 是只有形状和颜色，不是好得或大得让人佩服|im · pres · sive|the double s, and -ive at the end|双写 s，结尾是 -ive
       original|ideas nobody has thought of;the real painting in Paris, not the copy;the first recording in 1965|original means new and not copied, or the first one; ordinary means normal and not special|original 是新颖、非抄袭或最初的；ordinary 是普通的|ordinary=ordinary means normal and not special, not new or the first one=ordinary 是普通、不特别，不是新颖的或最初的;dull=dull means boring, not new or the first of its kind=dull 是乏味，不是新颖的或最初的|o · rig · i · nal|g said like j: o-ri-**g**i-nal|g 读 j：o-ri-**g**i-nal
-      classic|Casablanca still loved eighty years later;songs everyone still knows;a novel read two hundred years later|classic means very good and loved for a long time; modern means new and of today|classic 是长久受喜爱的经典；modern 是现代的|modern=modern means new and of the present time, not loved for a very long time=modern 是新的、当代的，不是长久受喜爱的;dull=dull means boring, not so good that people still love it years later=dull 是乏味，不是好到多年后仍受喜爱|clas · sic|the double s, and -ic at the end; *classical* is for old serious music|双写 s，结尾 -ic；*classical* 用于古典音乐
       elegant|a long black dress;simple white tables and soft lights;one graceful curve over a river|elegant means beautiful in a simple, graceful way; colorful means bright with many colors|elegant 是简洁优雅；colorful 是色彩缤纷|colorful=colorful means full of bright colors, not simple and graceful=colorful 是色彩鲜艳，不是简洁优雅;abstract=abstract means only shapes and colors, not beautiful in a simple, graceful way=abstract 是只有形状和颜色，不是简洁优雅|el · e · gant|-ant at the end, not -ent|结尾是 -ant，不是 -ent
       dull|falling asleep at a film;gray colors in a painting;a gray, cloudy winter day with nothing to do|dull means boring or not bright; vivid means very bright or clear|dull 是乏味或暗淡；vivid 是鲜艳或清晰|vivid=vivid means very bright or very clear, not boring or gray=vivid 是鲜艳或清晰，不是乏味灰暗;impressive=impressive means good enough to admire, not boring or gray=impressive 是好到让人佩服，不是乏味灰暗|dull|the double l at the end|结尾双写 l
       inspiring|a blind runner's medal and wanting to run too;a speech after which we felt we could change the world;a teacher making us believe in university|inspiring makes you want to do something; impressive makes you admire something|inspiring 让人想去做；impressive 让人佩服|dull=dull means boring, not something that makes you want to act=dull 是乏味，不会让人想行动;realistic=realistic means true to life, not something that makes you believe you can do more=realistic 是贴近真实，不会让人相信自己能做得更多|in · spir · ing|inspire drops its e before -ing|inspire 去掉 e 再加 -ing
@@ -834,13 +802,6 @@ const goingOut = vocabularyTopic({
       "入场费；入场",
       "{Admission} to the museum is free. | {Admission} to the zoo costs ten dollars for adults, paid at the gate. | Children under five get free {admission}.",
       "booking applause",
-    ),
-    word(
-      "row rows",
-      "a line of seats in a theater or a cinema",
-      "（座位的）排",
-      "We sat in the front {row} of seats, close to the stage. | Our seats are numbers 12 and 13 in {row} F. | There are thirty {rows} of seats in the hall.|bookings venues",
-      "booking venue",
     ),
     word(
       "premiere premieres",
@@ -926,7 +887,6 @@ const goingOut = vocabularyTopic({
     notes: `
       booking|a table for four at seven o'clock;a theater that takes none by phone;changing to Saturday|a booking keeps a seat or a table for you; admission is going in, or the money for it|booking 是为你预留座位或桌子；admission 是入场或入场费|admission/admissions=admission is going into a place or the money you pay at the door, not a seat or a table kept for you at a certain time=admission 是入场或门口付的钱，不是为你预留某个时间的座位或桌子;venue/venues=venue is the place where an event happens, not an arrangement to keep a seat=venue 是举办活动的场地，不是预留座位的安排|book · ing|book + -ing, with oo as in *look*|book 加 -ing，oo 和 *look* 一样
       admission|a free museum;ten dollars at the zoo gate;children under five going in free|admission is going in, or the money for it; a booking keeps a seat for later|admission 是入场或入场费；booking 是提前预留座位|booking=booking keeps a seat or a table for a certain time, not the money you pay to go in=booking 是预留某个时间的座位，不是进门付的钱;applause=applause is the noise of clapping, not going in or the money for it=applause 是掌声，不是入场或入场费|ad · mis · sion|the double s, and -sion said like *shun*|双写 s，-sion 读作 *shun*
-      row|the front line of seats close to the stage;seats 12 and 13 in letter F;thirty lines of seats in the hall|a row is a line of seats; a venue is the whole place|row 是一排座位；venue 是整个场地|booking/bookings=booking is an arrangement to keep a seat, not the line the seats stand in=booking 是预留座位的安排，不是座位排成的一排;venue/venues=venue is the whole place where an event happens, not one line of seats inside it=venue 是整个活动场地，不是其中的一排座位|row|ow said like long o, as in *show*|ow 读长音 o，和 *show* 一样
       premiere|film stars in Shanghai;the very first time an audience sees a new play;the first showing of a film|a premiere is the first public showing; a rehearsal is practice with no audience|premiere 是首次公开演出；rehearsal 是没有观众的排练|rehearsal=rehearsal is practice before the show, with no audience and no tickets=rehearsal 是演出前的排练，没有观众，也不卖票;gig=gig is a pop music show, not the first showing of a film or a play=gig 是流行音乐演出，不是电影或戏剧的首映|pre · miere|-iere at the end, with an e after the r|结尾是 -iere，r 后面还有一个 e
       applause|a singer coming back to loud clapping;clapping at the end of a speech;a round of clapping for a speaker|applause is the noise of clapping; to applaud is to clap|applause 是掌声；applaud 是鼓掌的动作|admission=admission is going into a place or the money for it, not the noise of clapping=admission 是入场或入场费，不是掌声;nightlife=nightlife is bars and clubs open at night, not the noise of people clapping=nightlife 是夜间的酒吧和俱乐部，不是掌声|ap · plause|the double p, and -ause at the end|双写 p，结尾是 -ause
       applaud|everyone standing and clapping loudly;five minutes of clapping until the hands hurt;thanking the actors|to applaud is to clap; to perform is to be the one on stage|applaud 是鼓掌；perform 是在台上表演|perform/performed=perform means to act, sing or play for an audience, not to clap for the people on stage=perform 是为观众表演，不是给台上的人鼓掌;rehearse/rehearsed=rehearse means to practice before a show, not to clap at the end of it=rehearse 是演出前排练，不是演出后鼓掌|ap · plaud|the double p, and au said like *aw*|双写 p，au 读作 *aw*

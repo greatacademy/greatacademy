@@ -27,7 +27,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Health and the Body", "健康和身体"),
     {
-      words: ["a2-words-health", "a2-words-body-2", "a2-words-staying-well", "a2-words-at-the-doctor"],
+      words: ["a2-words-health", "a2-words-body-2", "a2-words-staying-well", "a2-words-at-the-doctor", "a2-words-illness-and-safety"],
       grammar: ["should-and-must", "have-to"],
       writing: ["writing-advice-with-should"],
       listening: ["a2-listening-health-and-the-body"],
@@ -43,6 +43,7 @@ const units: readonly UnitDef[] = [
         "a2-words-neighborhood",
         "a2-words-community-actions",
         "a2-words-people-around",
+        "a2-words-rules-and-leaders",
         "a2-words-describing-places",
         "a2-words-pronouns",
         "a2-words-positions-and-shapes",
@@ -76,7 +77,14 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Sports and Games", "运动和游戏"),
     {
-      words: ["a2-words-sports", "a2-words-competition", "a2-words-movement", "a2-words-games", "a2-words-adverbs"],
+      words: [
+        "a2-words-sports",
+        "a2-words-competition",
+        "a2-words-movement",
+        "a2-words-games",
+        "a2-words-music-and-shows",
+        "a2-words-adverbs",
+      ],
       grammar: ["adverbs-of-manner", "could-for-past-ability"],
       writing: ["writing-about-a-past-event"],
       listening: ["a2-listening-sports-and-games"],
@@ -107,7 +115,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Travel and Holidays", "旅行和假期"),
     {
-      words: ["a2-words-holidays", "a2-words-places-to-visit", "a2-words-transport", "a2-words-future"],
+      words: ["a2-words-holidays", "a2-words-places-to-visit", "a2-words-trips-and-history", "a2-words-transport", "a2-words-future"],
       grammar: ["be-going-to", "will-for-the-future"],
       writing: ["writing-about-future-plans"],
       listening: ["a2-listening-travel-and-holidays"],
@@ -119,7 +127,14 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("The Natural World", "自然世界"),
     {
-      words: ["a2-words-landscape", "a2-words-weather-2", "a2-words-space", "a2-words-plants", "a2-words-little-words-3"],
+      words: [
+        "a2-words-landscape",
+        "a2-words-weather-2",
+        "a2-words-space",
+        "a2-words-the-earth-and-science",
+        "a2-words-plants",
+        "a2-words-little-words-3",
+      ],
       grammar: ["present-perfect-with-ever-and-never"],
       writing: ["writing-about-an-experience"],
       listening: ["a2-listening-the-natural-world"],
@@ -131,7 +146,7 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Shopping and Money", "购物和金钱"),
     {
-      words: ["a2-words-money", "a2-words-shops", "a2-words-things-we-buy", "a2-words-materials"],
+      words: ["a2-words-money", "a2-words-shops", "a2-words-things-we-buy", "a2-words-materials", "a2-words-money-and-things-we-use"],
       grammar: ["too-and-enough", "one-and-ones"],
       writing: ["writing-a-message-to-a-shop"],
       listening: ["a2-listening-shopping-and-money"],
@@ -155,7 +170,14 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Festivals and Celebrations", "节日和庆祝"),
     {
-      words: ["a2-words-festivals", "a2-words-wishes", "a2-words-feelings-2", "a2-words-people-together"],
+      words: [
+        "a2-words-festivals",
+        "a2-words-wishes",
+        "a2-words-feelings-2",
+        "a2-words-people-together",
+        "a2-words-living-together",
+        "a2-words-feelings-and-character",
+      ],
       grammar: ["verbs-followed-by-to", "subordinating-conjunctions"],
       writing: ["writing-an-invitation-and-a-reply"],
       listening: ["a2-listening-festivals-and-celebrations"],
@@ -167,7 +189,16 @@ const units: readonly UnitDef[] = [
   levelUnit(
     t("Jobs and Dreams", "工作和梦想"),
     {
-      words: ["a2-words-jobs-2", "a2-words-work-life", "a2-words-ambitions", "a2-words-everyday-ideas"],
+      words: [
+        "a2-words-jobs-2",
+        "a2-words-work-life",
+        "a2-words-school-and-work-tasks",
+        "a2-words-ambitions",
+        "a2-words-everyday-ideas",
+        "a2-words-how-sure-and-how-much",
+        "b1-words-thinking",
+        "b1-words-little-words-4",
+      ],
       grammar: ["subject-and-object-questions", "english-and-chinese-grammar-compared"],
       writing: ["writing-about-your-dream-job"],
       listening: ["a2-listening-jobs-and-dreams"],
@@ -184,8 +215,8 @@ export const courses: readonly CourseDef[] = [
     id: "english-a2",
     title: t("English A2", "英语 A2"),
     description: t(
-      "The third course for learners of English as a foreign language, after A1: about 630 new words in twelve units. Themed units on last weekend, health, the neighborhood, cooking, sport, animals, travel, the natural world, shopping, technology, festivals and jobs teach the past simple and continuous, should, must and have to, comparisons, going to and will, the present perfect with ever, never, just, already and yet, too and enough, verbs with to, linking words and questions about the subject, with emails, recipes, stories, invitations and descriptions to write and stories, emails and simple articles to read on each theme.",
-      "面向把英语作为外语学习者的第三门课程，接在 A1 之后：十二个单元约 630 个新单词。主题单元涵盖上个周末、健康、邻里、烹饪、运动、动物、旅行、自然世界、购物、科技、节日和职业，教授一般过去时和过去进行时、should、must 和 have to、比较级、going to 和 will、与 ever、never、just、already 和 yet 连用的现在完成时、too 和 enough、接 to 的动词、连接词以及对主语提问；每个主题都有邮件、食谱、故事、邀请和描述要写，也有故事、邮件和简单的文章供阅读。",
+      "The third course for learners of English as a foreign language, after A1: about 720 new words in twelve units. Themed units on last weekend, health, the neighborhood, cooking, sport, animals, travel, the natural world, shopping, technology, festivals and jobs teach the past simple and continuous, should, must and have to, comparisons, going to and will, the present perfect with ever, never, just, already and yet, too and enough, verbs with to, linking words and questions about the subject, with emails, recipes, stories, invitations and descriptions to write and stories, emails and simple articles to read on each theme.",
+      "面向把英语作为外语学习者的第三门课程，接在 A1 之后：十二个单元约 720 个新单词。主题单元涵盖上个周末、健康、邻里、烹饪、运动、动物、旅行、自然世界、购物、科技、节日和职业，教授一般过去时和过去进行时、should、must 和 have to、比较级、going to 和 will、与 ever、never、just、already 和 yet 连用的现在完成时、too 和 enough、接 to 的动词、连接词以及对主语提问；每个主题都有邮件、食谱、故事、邀请和描述要写，也有故事、邮件和简单的文章供阅读。",
     ),
     group: t("English as a Foreign Language", "英语（外语）"),
     buildsOn: ["english-a1"],

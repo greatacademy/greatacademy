@@ -71,14 +71,6 @@ const applying = vocabularyTopic({
       "qualification position",
     ),
     word(
-      "position positions",
-      "a job in a company",
-      "职位",
-      "I'm writing to apply for the {position} of shop assistant.|candidate reference | She has a senior {position} in a bank.|vacancy reference | We have two {positions} open in our sales team.|references qualifications",
-      "candidate contract",
-      "vacancy",
-    ),
-    word(
       "vacancy vacancies",
       "a job that nobody is doing and that a company wants to fill; a free room in a hotel",
       "空缺；空房",
@@ -99,13 +91,6 @@ const applying = vocabularyTopic({
       "合同",
       "Read the {contract} carefully before you sign it.|candidate vacancy | She has a one-year {contract} with the company.|candidate reference | Both players signed new {contracts}.|candidates vacancies",
       "reference application",
-    ),
-    word(
-      "require requires required requiring",
-      "to need; to say that something must be done",
-      "需要；要求",
-      "The job {requires} good English.|applies employs | All visitors are {required} to wear a helmet.|applied employed | This plant {requires} a lot of water.|applies employs",
-      "apply employ",
     ),
   ],
   teaching: {
@@ -131,11 +116,9 @@ const applying = vocabularyTopic({
       employee|500 paid every month;a day of training for a new one;ten years at a bank|an employee is paid to work; an employer pays people|employee 是雇员；employer 是雇主|employers/employer=an employer pays people, it is not paid by the company=employer 是付钱的一方，不是被公司付钱的人;candidates/candidate=a candidate only wants a job and has not joined yet=candidate 是应聘者，还没入职;advertisement=an advertisement is a notice, not a person who works at a bank=advertisement 是广告，不是员工|a new employee · an employee of|*-ee*: the one who is employed|*-ee*：被雇用的一方
       qualification|what a nurse needs;exams passed in accounting;finding a good job without any|a qualification shows you can do a job; a reference is a letter about you|qualification 是资格、学历；reference 是推荐信|vacancies/vacancy=a vacancy is a job nobody is doing, not something you get by passing exams=vacancy 是空缺职位，不是考试得来的;contracts/contract=a contract is a paper you sign with a company, not something you get by passing exams=contract 是合同，不是学历;advertisements=advertisements are notices, not something you need to find a job=advertisement 是广告，不是求职所需的资格|a qualification in · need qualifications|verb *qualify*|动词 *qualify*
       reference|a letter from an old teacher;letters from people who know my work;giving someone's name|a reference is a letter saying what you are like; a qualification shows you can do a job|reference 是推荐信；qualification 是资格|position/positions=a position is a job, not a letter about you=position 是职位，不是推荐信;vacancy/vacancies=a vacancy is a job nobody is doing, not a letter about you=vacancy 是空缺，不是推荐信;qualification=a qualification is an exam passed, not a person who speaks about you=qualification 是资格，不是证明人|write a reference · give a reference|verb *refer*|动词 *refer*
-      position|a shop assistant job;a senior job in a bank;two jobs open in a sales team|a position is a job; a candidate is a person who wants a job|position 是职位；candidate 是应聘者|candidate=a candidate is a person, not the job you apply for=candidate 是人，不是职位;reference/references=a reference is a letter about you, not a job=reference 是推荐信，不是职位;vacancy=a vacancy is a job nobody does yet, so she cannot already have one=vacancy 是没人做的职位，她不可能已经占着;qualifications=qualifications are exams you passed, not jobs that are open=qualification 是资格，不是空缺|the position of · a senior position|also where something is|也指位置
       vacancy|a job for a cook nobody does;a full hotel;an advertisement online|a vacancy is a job nobody is doing; a candidate is a person who wants a job|vacancy 是空缺；candidate 是应聘者|reference/references=a reference is a letter about a worker, not a free job or room=reference 是推荐信，不是空缺;candidate=a candidate is a person who wants a job, not the empty job itself=candidate 是应聘者，不是空缺职位;contracts=contracts are papers people sign, not free rooms=contract 是合同，不是空房;employee=an employee already works there, it is not a job to fill=employee 是已入职的员工，不是空缺|no vacancies · a vacancy for|*vacant* means empty|*vacant* 是空的
       advertisement|a newspaper notice that a hotel needs a cook;too many on TV;a new phone on every bus|an advertisement tells people about a job or a product; an application is a request for a job|advertisement 是广告；application 是申请书|employee=an employee is a person who works, not something you read in a newspaper=employee 是员工，不是报上的启事;candidate=a candidate is a person, not a notice about a job or a product=candidate 是人，不是广告;applications=applications are forms people send, not notices on TV=application 是申请书，不是电视广告;contracts=contracts are papers people sign, not notices on TV=contract 是合同，不是广告;reference=a reference is a letter about a worker, not a notice on a bus=reference 是推荐信，不是公交车上的广告|an advertisement for · put an advertisement|short form *ad*|简写 *ad*
       contract|reading before signing;a one-year one with a company;new ones for two players|a contract is an agreement people sign; a reference is a letter about you|contract 是合同；reference 是推荐信|candidate/candidates=a candidate is a person, not a paper you sign=candidate 是人，不是要签的文件;vacancy/vacancies=a vacancy is a free job, not a paper you sign=vacancy 是空缺，不是合同;reference=a reference is a letter about you, not an agreement with a company=reference 是推荐信，不是和公司的协议|sign a contract · a one-year contract|noun stress on *CON*|名词重音在 *CON*
-      require|good English for a job;helmets for all visitors;lots of water for a plant|to require is to need; to apply is to ask for a job|require 是需要、要求；apply 是申请|applies/applied=to apply is to ask for a job, not to need something=apply 是申请，不是需要;employs/employed=to employ is to pay someone to work, not to need something=employ 是雇用，不是需要|be required to · require good English|noun *requirement*|名词 *requirement*
     `,
   },
 });
@@ -168,26 +151,12 @@ const workplace = vocabularyTopic({
       "task shift",
     ),
     word(
-      "task tasks",
-      "a piece of work that you must do",
-      "任务",
-      "My first {task} every morning is to check my email. | Cleaning the kitchen is not an easy {task}. | She gave each of us three {tasks}: wash, dry and put away the plates.|shifts clients",
-      "shift client",
-    ),
-    word(
       "schedule schedules",
       "a plan that lists when things will happen",
       "日程；时间表",
       "I have a meeting every day this week: my {schedule} is very full. | The train is running on {schedule} and will arrive at 9:05 as planned.|overtime equipment | Let's check our {schedules} and find a day to meet.|departments headquarters",
       "report department",
       "agenda",
-    ),
-    word(
-      "report reports reported reporting",
-      "a piece of writing about a subject; to tell someone about something that has happened",
-      "报告；汇报",
-      "I have to write a {report} on the meeting.|shift client | Please {report} any problems to your manager by telling her at once.|shift schedule | She {reported} the accident to the police.|shifted scheduled",
-      "shift task",
     ),
     word(
       "shift shifts",
@@ -258,9 +227,7 @@ const workplace = vocabularyTopic({
     notes: `
       department|sales;children's clothes in a shop;marketing offices|a department is one part of a company or a shop; a conference is a large meeting|department 是部门；conference 是大会|agenda=an agenda is a list of points for a meeting, not a part of a company where people work=agenda 是会议议程，不是公司的部门;conference=a conference is a large meeting, not a part of a shop or a company with offices=conference 是大会，不是商店或公司的部门|the sales department · a department store|*depart* + *-ment*|*depart* 加 *-ment*
       client|a lawyer's meeting;people all over the world;being polite|a client pays for a service; a task is a piece of work|client 是客户；task 是任务|task/tasks=a task is a piece of work, not a person who pays for a service=task 是任务，不是付钱的客户;shift/shifts=a shift is a period of work, not a person you meet or are polite to=shift 是班次，不是客户|meet a client · our clients|for services; *customer* for shops|服务业用 *client*；商店用 *customer*
-      task|checking email first;cleaning the kitchen;washing and drying plates|a task is a piece of work you must do; a shift is a period of time at work|task 是任务；shift 是班次|shift/shifts=a shift is a period of time at work, not a piece of work you must do=shift 是一段上班时间，不是具体的活儿;client/clients=a client is a person who pays for a service, not a piece of work=client 是客户，不是任务|an easy task · my first task|*ask* inside *task*|*task* 里有 *ask*
       schedule|a meeting every day;a train on time;finding a day to meet|a schedule lists when things will happen; an agenda lists points for one meeting|schedule 是日程、时间表；agenda 是议程|report=a report is a piece of writing, it does not get full of meetings=report 是报告，不会被会议排满;department=a department is a part of a company, not a list of meetings this week=department 是部门，不是本周日程;overtime=overtime is extra hours of work, a train does not run on it=overtime 是加班，火车不按它运行;equipment=equipment is machines and tools, it does not say when a train arrives=equipment 是设备，不是时刻表;departments=departments are parts of a company, not plans you check to find a day=department 是部门，不是日程;headquarters=headquarters is a main office, not a plan you check to find a day=headquarters 是总部，不是日程|on schedule · a busy schedule|silent *h* after *sc*|*sc* 后的 *h* 不发音
-      report|writing about a meeting;telling a manager about problems;telling the police about an accident|to report is to tell someone what happened; a shift is a period at work|report 是报告、汇报；shift 是班次|shift=to shift is to move something, not to write about a meeting or tell a manager=shift 是移动，不是汇报;client=a client is a person who pays, not a piece of writing about a meeting=client 是客户，不是报告;schedule=to schedule is to plan a time, not to tell a manager what went wrong=schedule 是安排时间，不是汇报;shifted=to shift is to move something, not to tell the police=shift 是移动，不是报警;scheduled=to schedule is to plan a time, not to tell the police about an accident=schedule 是安排时间，不是报警|write a report · report to|noun and verb|既是名词也是动词
       shift|nights at a hospital;twelve hours for nurses;eight hours starting at six|a shift is a period of time when a group works; a task is one piece of work|shift 是轮班、班次；task 是任务|agenda/agendas=an agenda is a list of points for a meeting, not hours you work=agenda 是议程，不是上班时段;client/clients=a client is a person who pays, not a period of work=client 是客户，不是班次;equipment=equipment is tools, not a period that starts at six=equipment 是设备，不是班次|the night shift · work shifts|also a verb: to move|也是动词：移动
       overtime|extra hours to finish a project;pay for extra hours;time with family|overtime is extra hours after your usual time; a shift is your usual period of work|overtime 是加班；shift 是班次|equipment=equipment is tools and machines, not extra hours of work=equipment 是设备，不是加班;headquarters=headquarters is a main office, not hours you work=headquarters 是总部，不是加班;agenda=an agenda is a list of points for a meeting, not extra hours=agenda 是议程，不是加班|work overtime · paid overtime|*over* + *time*: time over the usual|*over* 加 *time*：超出平常的时间
       workplace|no smoking;happy to go to work;quiet rooms|a workplace is where you work; a department is one part of a company|workplace 是工作场所；department 是部门|agenda/agendas=an agenda is a list of points for a meeting, not a place where people work=agenda 是议程，不是工作场所;overtime=overtime is extra hours, not a place where smoking is banned=overtime 是加班，不是场所;schedule=a schedule is a plan of times, not a place people go to every day=schedule 是日程，不是场所;tasks=tasks are pieces of work, not places with quiet rooms=task 是任务，不是场所|in the workplace · a safe workplace|*work* + *place*: one word|*work* 加 *place*，连写
@@ -558,13 +525,6 @@ const professions = vocabularyTopic({
       "lawyer secretary",
     ),
     word(
-      "lawyer lawyers",
-      "a person whose job is to give advice about the law and to speak for people in court",
-      "律师",
-      "You should talk to a {lawyer} before you sign the contract.|plumber designer | The {lawyer} spoke for her in court.|pharmacist plumber | She's a {lawyer} who helps people in trouble with the law.|plumber designer",
-      "accountant journalist",
-    ),
-    word(
       "journalist journalists",
       "a person who writes news for a newspaper, a magazine or a website",
       "记者",
@@ -655,7 +615,6 @@ const professions = vocabularyTopic({
     },
     notes: `
       accountant|paying the right tax;money records;a mistake in a budget|an accountant keeps or checks money records; a lawyer gives advice about the law|accountant 是会计；lawyer 是律师|plumber/plumbers=a plumber repairs pipes, not money records=plumber 修水管，不管账目;receptionist/receptionists=a receptionist welcomes visitors, not someone who checks tax and budgets=receptionist 接待来客，不查税和预算;designer=a designer plans how things look, not money records=designer 设计外观，不管账|our accountant · check the accounts|*account* + *-ant*|*account* 加 *-ant*
-      lawyer|advice before signing a contract;speaking in court;people in trouble with the law|a lawyer gives advice about the law; an accountant checks money records|lawyer 是律师；accountant 是会计|plumber=a plumber repairs pipes, not someone who gives advice about the law=plumber 修水管，不提供法律建议;pharmacist=a pharmacist sells medicine, not someone who speaks in court=pharmacist 卖药，不上法庭;designer=a designer plans how things look, not someone who helps with the law=designer 做设计，不处理法律问题|talk to a lawyer · in court|*law* + *-yer*|*law* 加 *-yer*
       journalist|an article about a school;questions for a minister;a local newspaper|a journalist writes the news; a lawyer speaks for people in court|journalist 是记者；lawyer 是律师|plumber/plumbers=a plumber repairs pipes, not someone who writes articles=plumber 修水管，不写文章;pharmacist=a pharmacist sells medicine, not someone who works for a newspaper=pharmacist 卖药，不为报社工作;electricians=electricians repair wires, they do not ask ministers questions=electrician 修电线，不采访部长|work as a journalist · a local newspaper|*journal* + *-ist*|*journal* 加 *-ist*
       architect|plans for a library;a famous bridge;how people use a building|an architect designs buildings; a designer plans how other things look|architect 是建筑师；designer 是设计师|pharmacist/Pharmacists=a pharmacist sells medicine, not someone who designs a bridge=pharmacist 卖药，不设计桥梁;journalist=a journalist writes news, not plans for a library=journalist 写新闻，不画图纸;receptionist/Receptionists=a receptionist welcomes visitors, not someone who designs buildings=receptionist 接待来客，不设计建筑|design a building · an architect's plans|*arch-* sounds like *ark*|*arch-* 读作 *ark*
       designer|dresses;colors for a website;clothes in Paris|a designer plans how something will look; an architect designs buildings|designer 是设计师；architect 是建筑师|plumber/plumbers=a plumber repairs pipes, not someone who plans how things look=plumber 修水管，不做设计;pharmacist/pharmacists=a pharmacist sells medicine, not someone who plans how things look=pharmacist 卖药，不做设计;electrician=an electrician repairs wires, not someone who chooses colors for a website=electrician 修电线，不选网站配色|a fashion designer · a web designer|the *g* is silent|*g* 不发音
@@ -733,20 +692,6 @@ const workQualities = vocabularyTopic({
       "experienced practical",
     ),
     word(
-      "honest",
-      "telling the truth and not stealing or cheating",
-      "诚实的",
-      "Please be {honest}. Did you break the window?|punctual efficient | A man found my wallet and gave it back with all the money: he was very {honest}.|careless punctual | To be {honest}, I didn't like the film.|punctual flexible",
-      "reliable punctual",
-    ),
-    word(
-      "careless",
-      "not thinking enough about what you are doing, so that you make mistakes",
-      "粗心的",
-      "I made some {careless} mistakes in the test.|honest punctual | He's a {careless} driver. He often drives too fast.|reliable punctual | Don't be so {careless} with your money!|punctual flexible",
-      "reliable efficient",
-    ),
-    word(
       "motivated",
       "wanting to do something and working hard to do it",
       "有积极性的",
@@ -791,8 +736,6 @@ const workQualities = vocabularyTopic({
       ambitious|being the boss one day;running her own firm;ten mountains in a year|ambitious means wanting very much to succeed; motivated means working hard now|ambitious 是有抱负的；motivated 是有积极性的|careless=careless means making mistakes, not wanting to be the boss=careless 是粗心，不是有抱负;punctual=punctual means arriving on time, not wanting to run a firm=punctual 是准时，不是有野心|an ambitious plan · ambitious young people|noun *ambition*|名词 *ambition*
       experienced|years of driving buses;twenty years as a nurse;thirty years here|experienced means skilled from doing something a long time; professional means trained or paid|experienced 是有经验的；professional 是专业的|careless=careless means making mistakes, not having years of skill=careless 是粗心，不是有经验;punctual=punctual means on time, not having worked for many years=punctual 是准时，不是有经验;ambitious=ambitious means wanting success, not having thirty years of skill=ambitious 是有抱负，不是有经验|an experienced driver · very experienced|noun *experience* + *-d*|名词 *experience* 加 *-d*
       professional|a paid singer;good advice from a trained person;football as a job|professional means doing something as a paid job or with real skill; experienced means having done it a long time|professional 是职业的、专业的；experienced 是有经验的|careless=careless means making mistakes, not doing something as a trained or paid person=careless 是粗心，不是职业的;punctual=punctual means on time, not doing something as a trained or paid person=punctual 是准时，不是专业的;ambitious=ambitious means wanting success, advice is not ambitious=ambitious 是有抱负，建议谈不上|a professional footballer · professional advice|opposite *amateur*|反义词 *amateur*
-      honest|a broken window;a wallet given back;not liking the film|honest means telling the truth and not stealing; reliable means you can trust someone to do things|honest 是诚实的；reliable 是可靠的|punctual=punctual means on time, not telling the truth=punctual 是准时，不是诚实;efficient=efficient means working without waste, not telling the truth about a window=efficient 是高效，不是诚实;careless=careless means making mistakes, not giving back all the money=careless 是粗心，不是诚实;flexible=flexible means able to change, not telling the truth=flexible 是灵活，不是诚实|to be honest · an honest answer|silent *h*: *an honest*|*h* 不发音：*an honest*
-      careless|mistakes in a test;driving too fast;spending money badly|careless means not thinking, so you make mistakes; efficient means working well|careless 是粗心的；efficient 是高效的|honest=honest means telling the truth, it does not cause mistakes=honest 是诚实，不会造成错误;punctual=punctual means on time, not making mistakes=punctual 是准时，不是粗心;reliable=reliable means trusted, not driving too fast=reliable 是可靠，不会开快车;flexible=flexible means able to change, not wasting money=flexible 是灵活，不是乱花钱|careless mistakes · careless with|*care* + *-less*: without care|*care* 加 *-less*：不小心
       motivated|students who work hard;a love of science;people who love their work|motivated means wanting to do something and working hard; ambitious means wanting to succeed one day|motivated 是有积极性的；ambitious 是有抱负的|careless=careless means making mistakes, not working hard=careless 是粗心，不是有干劲;lazy=lazy means not wanting to work, the opposite of working hard=lazy 是懒，和努力正相反;punctual=punctual means on time, not working hard out of love=punctual 是准时，不是有干劲|highly motivated · motivated by|noun *motivation*|名词 *motivation*
       practical|advice for a first day;high heels for walking;fixing anything|practical means useful in real life or good at fixing things; flexible means able to change|practical 是实用的、动手能力强的；flexible 是灵活的|punctual=punctual means on time, not useful or good at fixing things=punctual 是准时，不是实用;careless=careless means making mistakes, not useful advice=careless 是粗心，不是实用;honest=honest means telling the truth, not useful or good at fixing things=honest 是诚实，不是实用|practical advice · not very practical|*practice* + *-al*|*practice* 变来
       interested|history;the job and an application;football and a book|interested means wanting to know or learn about something; motivated means working hard|interested 是感兴趣的；motivated 是有积极性的|honest=honest means telling the truth, not wanting to learn about history or a job=honest 是诚实，不是感兴趣;careless=careless means making mistakes, not wanting to know about something=careless 是粗心，不是感兴趣|interested in · not interested|*interested* (a person) vs *interesting* (a thing)|*interested* 指人，*interesting* 指事物

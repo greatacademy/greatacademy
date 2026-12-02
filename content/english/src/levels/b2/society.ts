@@ -23,13 +23,6 @@ const society = vocabularyTopic({
   prerequisites: ["b1-words-culture"],
   words: [
     word(
-      "society societies",
-      "people living together, with their laws, customs and ways of life",
-      "社会",
-      "Our {society} values education, so every child goes to school. | Old people are treated with great respect in many {societies}.|norms prejudices | A good {society} looks after its weakest members.",
-      "norm prejudice",
-    ),
-    word(
       "institution institutions",
       "a large, important organization, such as a university, a bank or a court",
       "机构；制度",
@@ -126,7 +119,6 @@ const society = vocabularyTopic({
       ),
     },
     notes: `
-      society|a country that values education;respect for old people;caring for the weakest|a society is people living together with their laws and customs; a norm is a usual way of behaving|society 是社会；norm 是规范|norm/norms=a norm is a way of behaving, not a group of people who value or respect things=norm 是行为方式，不是重视或尊重什么的人群;prejudice/prejudices=a prejudice is an unfair opinion, not people living together=prejudice 是偏见，不是共同生活的人们|so · ci · e · ty|ie in the middle, four syllables|中间是 ie，四个音节
       institution|schools, hospitals and banks;an old university;courts people trust|an institution is a large, important organization; a norm is a usual way of behaving|institution 是机构；norm 是规范|norm/norms=a norm is a way of behaving, not a school, a university or a court=norm 是行为方式，不是学校、大学或法院;society/societies=a society is all the people living together, not one organization such as a bank=society 是全体共同生活的人，不是银行这样的单个组织|in · sti · tu · tion|in + stitute + ion, dropping the e|in + stitute + ion，去掉 e
       norm|taking off shoes indoors;shaking hands at work;working from home|a norm is the usual way of behaving; status is your position in society|norm 是规范、常态；status 是地位|status=status is a person's importance, not what people usually do=status 是人的地位，不是人们通常做的事;welfare=welfare is health and help, not the usual way of behaving=welfare 是福利，不是通常的行为方式|norm|nor + m|nor + m
       status|doctors who are respected;a car that showed importance;single or married|status is your position or importance in society; a norm is a usual way of behaving|status 是地位、身份；norm 是规范|norm=a norm is a usual way of behaving, not how high or important a person is=norm 是通常的行为方式，不是一个人地位的高低;welfare=welfare is health and help, not importance or being married=welfare 是福利，不是地位或婚姻状况|sta · tus|stat + us|stat + us
@@ -424,27 +416,12 @@ const history = vocabularyTopic({
   prerequisites: ["b1-words-culture"],
   words: [
     word(
-      "era eras",
-      "a long period of history with a special character",
-      "时代；纪元",
-      "The film is set in the Victorian {era}. | We are living in a new {era} of technology. | The {era} of steam trains lasted about a hundred years.",
-      "colony invasion",
-    ),
-    word(
       "decade decades",
       "a period of ten years",
       "十年",
       "Prices have doubled in the last {decade}, in just ten years. | He has worked here for two {decades}: twenty years.|centuries dynasties | The 1960s was a {decade} of great change.",
       "century dynasty",
       "century",
-    ),
-    word(
-      "century centuries",
-      "a period of a hundred years",
-      "世纪；一百年",
-      "The castle was built in the twelfth {century}, about 900 years ago. | Life has changed a lot over the last {century}, these hundred years. | Two {centuries} ago, in the 1820s, most people lived on farms.|decades eras",
-      "decade era",
-      "decade era",
     ),
     word(
       "empire empires",
@@ -530,9 +507,7 @@ const history = vocabularyTopic({
       ),
     },
     notes: `
-      era|the Victorian period;a new time of technology;a hundred years of steam trains|an era is a long period of history; a colony is a land ruled by another country|era 是时代；colony 是殖民地|colony=a colony is a land ruled by another country, not a period of time=colony 是被他国统治的地方，不是一段时间;invasion=an invasion is an army entering a country, not a long period=invasion 是军队入侵，不是一个长时期|e · ra|e + ra, not *error*|e + ra，不要写成 *error*
       decade|prices doubling in ten years;twenty years of work;the 1960s|a decade is ten years; a century is a hundred years|decade 是十年；century 是一百年|century/centuries=a century is a hundred years, but here it is ten, twenty or the 1960s=century 是一百年，而这里是十年、二十年或二十世纪六十年代;dynasty/dynasties=a dynasty is a family of rulers, not a number of years=dynasty 是统治家族，不是年数|dec · ade|dec + ade, dec meaning "ten"|dec + ade，dec 表示"十"
-      century|a castle from 900 years ago;the last hundred years;the 1820s|a century is a hundred years; a decade is ten years|century 是一百年；decade 是十年|decade/decades=a decade is ten years, but here it is a hundred years or more=decade 是十年，而这里是一百年或更久;era/eras=an era is a period of no fixed length, so it cannot be counted as the twelfth or two hundred years=era 没有固定长度，不能说第十二个或两百年|cen · tu · ry|cent + ury, cent meaning "hundred"|cent + ury，cent 表示"百"
       empire|half of Europe ruled from one capital;Rome ruling many countries;Britain with colonies everywhere|an empire is many countries under one ruler; a colony is one land ruled by another|empire 是帝国；colony 是殖民地|colony=a colony is ruled by another country, so it does not rule many countries=colony 被别国统治，不会统治许多国家;era=an era is a period of time, not a group of countries that rules=era 是一段时间，不是进行统治的国家联合体|em · pire|em + pire, ending in -ire|em + pire，以 -ire 结尾
       dynasty|emperors from one family;an end when the last emperor had no son;builders of the Great Wall|a dynasty is a line of rulers from one family; an empire is many countries under one ruler|dynasty 是朝代；empire 是帝国|colony/colonies=a colony is a land ruled by another country, not a family of emperors=colony 是被统治的地方，不是皇帝家族;era/eras=an era is a period of time, not a line of rulers who die or build=era 是一段时间，不是会死去或修建东西的统治者|dy · nas · ty|dy with a y, then -nasty|dy 里是 y，接 -nasty
       civilization|the Maya and their cities;ancient societies by rivers;writing as a foundation|a civilization is a society with its own culture and cities; a colony is ruled by another country|civilization 是文明；colony 是殖民地|colony/colonies=a colony is ruled by another country, not a culture built with cities and writing=colony 被别国统治，不是有城市和文字的文化;invasion/invasions=an invasion is an army attack, not a society that grows up=invasion 是军队入侵，不是成长起来的社会|civ · i · li · za · tion|civil + ize + ation|civil + ize + ation
@@ -707,13 +682,6 @@ const politics = vocabularyTopic({
       "president regime",
     ),
     word(
-      "president presidents",
-      "the leader of a country that has no king or queen; the head of an organization",
-      "总统；主席",
-      "The {president}, the head of the country, gave a speech on television. | Americans vote for a new {president} every four years. | She is the {president} of the student union.",
-      "minister parliament",
-    ),
-    word(
       "minister ministers",
       "a member of a government who is in charge of one area, such as health",
       "部长；大臣",
@@ -795,7 +763,6 @@ const politics = vocabularyTopic({
     notes: `
       democracy|people choosing leaders by voting;free newspapers and fair elections;the first free vote|a democracy is a system where people vote for their government; a regime is a government not elected fairly|democracy 是民主；regime 是政权|monarchy=a monarchy has a king or queen who is born to rule, not leaders chosen by voting=monarchy 由生来的君主统治，不是投票选出的领导人;regime=a regime is often not elected fairly, the opposite of fair elections=regime 往往不是公正选出的，和公平选举正相反|de · moc · ra · cy|demo + cracy|demo + cracy
       parliament|600 elected members passing a law;a seat won in an election;members who debate laws|a parliament is the elected group that makes laws; a president is one leader|parliament 是议会；president 是总统|president=a president is one person, not 600 members or something you are elected to join=president 是一个人，不是 600 名议员，也不是被选入的机构;regime=a regime is a government that was not elected fairly, not a group of elected members=regime 是非公正选出的政府，不是选出的议员群体|par · lia · ment|parl + ia + ment|parl + ia + ment
-      president|the head of the country on TV;a vote every four years;the head of a student union|a president is the leader of a country or organization; a minister is in charge of one area|president 是总统、主席；minister 是部长|minister=a minister is in charge of one area, not the head of a country or a union=minister 只负责一个领域，不是国家或学生会的首脑;parliament=a parliament is a group of people, not one head who gives a speech=parliament 是一群人，不是发表讲话的那一位首脑|pres · i · dent|preside + nt|preside + nt
       minister|a visit to a hospital about health;members of the government who lost their jobs;the prime minister|a minister is in charge of one area of government; a president leads the whole country|minister 是部长；president 是总统|president/presidents=a president leads the whole country, not one area such as health, and there is only one=president 领导整个国家，不只负责卫生，而且只有一位;parliament/parliaments=a parliament is a group of lawmakers, not one person in charge of health=parliament 是立法者群体，不是负责卫生的个人|min · is · ter|min + ister|min + ister
       policy|rules on immigration;rules on phones at work;plans to help small businesses|a policy is an agreed plan of what to do; a regime is a government|policy 是政策；regime 是政权|regime/regimes=a regime is a government, not a plan on immigration or phones=regime 是政权，不是关于移民或手机的方针;monarchy/monarchies=a monarchy is a system with a king, not a plan about phones or businesses=monarchy 是君主制，不是关于手机或企业的计划|pol · i · cy|poli + cy, not *police*|poli + cy，不要写成 *police*
       elect|a president chosen by voting;a mayor chosen last year;a parliament every five years|to elect is to choose someone by voting; to abolish is to end something|elect 是选举；abolish 是废除|abolish/abolished=abolish means to end a law or system, not to choose a person=abolish 是废除，不是选人;invade/invaded=invade means to enter with an army, not to choose someone by voting=invade 是率军入侵，不是投票选人|e · lect|e + lect|e + lect
@@ -1016,14 +983,6 @@ const trends = vocabularyTopic({
       "largely mainly",
     ),
     word(
-      "nearly",
-      "almost; not quite",
-      "几乎；差不多",
-      "It's {nearly} midnight: just five minutes to go. | I {nearly} missed the bus, but I caught it just in time. | {Nearly} all the students passed; only two failed.",
-      "dramatically considerably",
-      "approximately roughly virtually",
-    ),
-    word(
       "approximately",
       "close to an exact number, but not exactly",
       "大约",
@@ -1072,7 +1031,6 @@ const trends = vocabularyTopic({
       largely|success mostly from her work;mostly desert with a few valleys;a report few people read|largely means mostly but not completely; dramatically means suddenly and by a lot|largely 是主要地；dramatically 是急剧地|dramatically=dramatically describes a sudden big change, not how much of something is true=dramatically 描述突然的大变化，不是某事有多大程度成立;increasingly=increasingly means more and more over time, not mostly=increasingly 是随时间越来越，不是大部分|large · ly|large + ly, keeping the e|large + ly，保留 e
       mainly|students mostly from Asia;vegetables most of the time;weather mostly dry|mainly means more than anything else; dramatically means suddenly and by a lot|mainly 是主要地；dramatically 是急剧地|dramatically=dramatically describes a sudden big change, not where most students come from=dramatically 描述突然的大变化，不是学生大多来自哪里;increasingly=increasingly means more and more, but nothing here is growing over time=increasingly 是越来越，而这里没有随时间增长的东西|main · ly|main + ly|main + ly
       mostly|an audience of teenagers;sunny July;Sundays at home|mostly means almost all or usually; dramatically means suddenly and by a lot|mostly 是大多、通常；dramatically 是急剧地|dramatically=dramatically describes a big sudden change, not what usually happens=dramatically 描述突然的大变化，不是通常的情况;increasingly=increasingly means more and more over time, not usually=increasingly 是随时间越来越，不是通常|most · ly|most + ly|most + ly
-      nearly|five minutes to midnight;a bus caught just in time;all but two students|nearly means almost but not quite; considerably means by a lot|nearly 是几乎；considerably 是大大地|dramatically=dramatically describes a big change, not *almost*=dramatically 描述大变化，不是"几乎";considerably=considerably means by a large amount, not *almost*=considerably 是大幅度地，不是"几乎"|near · ly|near + ly|near + ly
       approximately|a journey of about three hours;about 40 percent forest;about two million people|approximately means close to a number; dramatically means by a lot|approximately 是大约；dramatically 是急剧地|dramatically=dramatically describes change, not a number such as three hours or two million=dramatically 描述变化，不修饰三小时或两百万这样的数字;considerably=considerably means by a lot, and it does not go in front of a number=considerably 是大幅度地，不放在数字前面|ap · prox · i · mate · ly|ap + proxim + ate + ly, with a double p|ap + proxim + ate + ly，双写 p
       roughly|about fifty people;about half;two cities about the same size|roughly means about, not exactly; dramatically means by a lot|roughly 是大致；dramatically 是急剧地|dramatically=dramatically describes change, not a number such as fifty or half=dramatically 描述变化，不修饰五十或一半这样的数字;considerably=considerably means by a lot, and it does not go in front of a number or *the same*=considerably 是大幅度地，不放在数字或 *the same* 前面|rough · ly|rough + ly, with ough|rough + ly，有 ough
       virtually|a town almost empty in August;almost impossible parking;almost every home|virtually means almost completely; dramatically means suddenly and by a lot|virtually 是几乎；dramatically 是急剧地|dramatically=dramatically describes a sudden change, not *almost completely*=dramatically 描述突然的变化，不是"几乎完全";considerably=considerably means by a lot, and you cannot say *considerably every home*=considerably 是大幅度地，不能说 *considerably every home*|vir · tu · al · ly|virtual + ly, with a double l|virtual + ly，双写 l
@@ -1422,14 +1380,6 @@ const opinionVerbs = vocabularyTopic({
       "deny challenge reject",
     ),
     word(
-      "challenge challenges challenged challenging",
-      "to question whether something is right or true; to test someone's skill",
-      "质疑；挑战",
-      "Nobody dared to {challenge} the boss's decision, so it stayed. | The lawyer {challenged} the evidence in court, saying it was false.|acknowledged conceded | Good teachers {challenge} their students to think harder.",
-      "acknowledge concede",
-      "dispute",
-    ),
-    word(
       "propose proposes proposed proposing",
       "to suggest a plan or an idea; to ask someone to marry you",
       "提议；求婚",
@@ -1483,7 +1433,6 @@ const opinionVerbs = vocabularyTopic({
       insist|paying for dinner when others offered;a ghost story she will not change;a guest who must stay for lunch|to insist is to say firmly that something is true or must happen; to propose is to suggest|insist 是坚持；propose 是提议|propose/proposed/proposes=propose only suggests, but here nothing will change his or her mind=propose 只是建议，而这里谁也改变不了他或她的主意;advocate/advocated/advocates=advocate supports a plan in public, not paying for dinner or seeing a ghost=advocate 是公开支持某主张，不是坚持付钱或说见过鬼|in · sist|in + sist|in + sist
       deny|saying he never saw the money;saying she was not there;a fact nobody can say is false|to deny is to say something is not true; to acknowledge is to admit it is|deny 是否认；acknowledge 是承认|acknowledge/acknowledged/acknowledges/acknowledging=acknowledge admits something is true, but he said he had never seen the money=acknowledge 是承认，而他说自己从没见过那笔钱;emphasize/emphasized/emphasizes/emphasizing=emphasize shows that something is important, not saying it never happened=emphasize 是强调，不是说某事没发生过|de · ny|deny becomes denies and denied, changing y to i|deny 变成 denies 和 denied，y 变 i
       dispute|two countries both claiming land;figures workers said were wrong;scientists still arguing about a cause|to dispute is to argue that something is not correct; to acknowledge is to accept it|dispute 是质疑、争论；acknowledge 是承认|acknowledge/acknowledged=acknowledge accepts something as true, but here people say it is wrong or argue=acknowledge 是承认，而这里人们说它错了或在争论;concede/conceded=concede admits the other side is right, but here both sides still claim the land=concede 是让步，而这里双方都还在争那块土地|dis · pute|dis + pute|dis + pute
-      challenge|a boss's decision nobody dared to question;evidence called false in court;students pushed to think harder|to challenge is to question something or test someone; to concede is to admit the other side is right|challenge 是质疑、挑战；concede 是让步|acknowledge/acknowledged=acknowledge accepts something, and nobody needs to dare to accept a decision=acknowledge 是承认，接受一个决定不需要胆量;concede/conceded=concede admits the other side is right, but the lawyer called the evidence false=concede 是让步承认，而律师说证据是假的|chal · lenge|chall + enge, with a double l|chall + enge，双写 l
       propose|a meeting next week to finish a plan;a new tax parliament will vote on;a question on the beach she said yes to|to propose is to suggest a plan or ask someone to marry you; to reject is to refuse|propose 是提议、求婚；reject 是拒绝|deny/denied=deny says something is not true, not putting forward a tax or asking someone to marry you=deny 是否认，不是提出新税或求婚;reject/rejected=reject refuses a plan, but parliament has not voted yet and she said yes=reject 是否决，而议会还没投票，她也答应了|pro · pose|pro + pose|pro + pose
       advocate|free education she speaks about everywhere;exercise doctors recommend;cleaner air people marched for|to advocate is to support a plan in public; to reject is to refuse it|advocate 是倡导；reject 是拒绝|deny/denied/denies=deny says something is not true, not supporting free education or cleaner air=deny 是否认，不是支持免费教育或清洁空气;reject/rejected/rejects=reject refuses something, but she speaks for it everywhere=reject 是拒绝，而她到处为它发声|ad · vo · cate|ad + voc + ate|ad + voc + ate
       reject|a plan voted against;help someone did not want;a proposal that will not become law|to reject is to refuse to accept something; to propose is to suggest it|reject 是拒绝；propose 是提议|propose/proposed=propose puts forward a plan, but here it was voted against and will not become law=propose 是提出计划，而这里计划被投票否决，不会成为法律;advocate/advocated=advocate supports something, but she said she could do it alone=advocate 是支持，而她说自己一个人能做|re · ject|re + ject|re + ject

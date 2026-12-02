@@ -296,13 +296,6 @@ const schoolPeople = vocabularyTopic({
       "tutor pupil",
     ),
     word(
-      "classmate classmates",
-      "someone in the same class as you",
-      "同班同学",
-      "On the school trip, I sat next to my {classmate} Lily, who is in my class. | All twenty of my {classmates} from class 5B came to my birthday party.|principals professors | Ask a {classmate} who sits near you if you don't understand the homework.",
-      "principal professor",
-    ),
-    word(
       "tutor tutors",
       "a teacher who teaches one student or a small group",
       "家庭教师；导师",
@@ -394,7 +387,6 @@ const schoolPeople = vocabularyTopic({
     },
     notes: `
       principal|the person who runs our school;the person in charge of the whole school;a math teacher who now runs the school|the principal is the head of a school; a tutor teaches one student or a small group|principal 是校长；tutor 是家教或导师|tutor=tutor teaches one student or a small group, not the person who runs a whole school=tutor 教一个或几个学生，不是管理全校的人;pupil=pupil is a child who learns at school, not the head of it=pupil 是上学的孩子，不是学校的负责人|prin · ci · pal|-pal at the end; *principle* with -ple is a rule|结尾是 -pal；以 -ple 结尾的 *principle* 是原则
-      classmate|Lily from my class on the school trip;twenty children from class 5B;someone who sits near you|a classmate is in the same class as you; a professor teaches at a university|classmate 是同班同学；professor 是大学教授|principal/principals=principal is the head of a whole school, not someone who sits in your class=principal 是全校的校长，不是和你同班的人;professor/professors=professor teaches at a university, not a child in your class=professor 是大学里的教授，不是和你同班的孩子|class · mate|class + mate, one word|class 加 mate，写成一个词
       tutor|chemistry at home for pay;math on weekends;a private lesson every Tuesday|a tutor teaches one student or a small group; a classmate learns with you|tutor 是单独辅导的老师；classmate 是同学|principal=principal runs a whole school, not someone paid to teach one student at home=principal 管理全校，不是到家里教一个学生的人;classmate=classmate learns in your class, not someone paid to teach you=classmate 和你一起上课，不是付钱请来教你的人|tu · tor|-or at the end; a private tutor · a math tutor|结尾是 -or
       professor|Professor Lin teaching history at the university;a history post at forty;famous scientists at a university|a professor is a top teacher at a university; a principal is the head of a school|professor 是大学教授；principal 是中小学校长|pupil/pupils=pupil is a child learning at school, not a top teacher at a university=pupil 是上学的孩子，不是大学的高级教师;principal/principals=principal is the head of a school for children, not a university teacher=principal 是中小学的校长，不是大学老师|pro · fes · sor|one f and a double s: pro-fes-sor|一个 f、两个 s：pro-fes-sor
       pupil|thirty in each class;each child reading a page;a quiet child at primary school|a pupil is a child at school; a professor is a top university teacher|pupil 是小学生；professor 是大学教授|professor/professors=professor teaches at a university, not a child who learns in a class=professor 是大学里教书的人，不是在班上学习的孩子;principal/principals=principal is the head of a school, not one of the children in it=principal 是校长，不是学校里的孩子|pu · pil|*pupil* is also the black part in the middle of your eye|*pupil* 还可以指“瞳孔”
@@ -535,146 +527,6 @@ const subjects = vocabularyTopic({
       law|stealing;helping people in court;helmets for cyclists|law is the rules of a country; politics is about who is in power|law 是国家的法律；politics 关乎谁掌权|politics=politics is about who is in power and how they win it, not the rules that say what you must not do=politics 关乎谁掌权，不是规定你不能做什么的条文;drama=drama is acting in plays, not the rules of a country=drama 是演戏，不是国家的规则|law|against the law · break the law · study law|against the law 是“违法”
       politics|becoming mayor of the city;the people in government;who is in power and how the country is run|politics is about governments and power; economics is about money and trade|politics 关乎政府和权力；economics 关乎金钱和贸易|law=law is the rules of a country, not who is in power and how they win it=law 是国家的规则，不是谁掌权、怎样得到权力;economics=economics is about money, prices and trade, not who runs the country=economics 关乎金钱、价格和贸易，不是谁治理国家|pol · i · tics|ends in -s but takes a singular verb: politics is…|以 -s 结尾却用单数动词
       drama|acting out stories;a club that acts in plays;learning lines for the play|drama is the study and acting of plays; literature is reading books and poems|drama 是表演戏剧；literature 是阅读文学作品|literature=literature is reading books and poems, not acting out stories on a stage=literature 是阅读书和诗，不是在台上表演;music=music is singing and playing songs, not acting in plays=music 是唱歌和演奏，不是演戏|dra · ma|*drama* can also mean an exciting event in real life|*drama* 也可指现实中戏剧性的事件
-    `,
-  },
-});
-
-const thinking = vocabularyTopic({
-  id: "b1-words-thinking",
-  title: t("Thinking", "思考"),
-  summary: t(
-    "Reminding, imagining and wondering; realizing, believing and considering; supposing and preferring; solving, comparing, discussing and describing; making sense.",
-    "提醒、想象和想知道；意识到、相信和考虑；猜想和更喜欢；解决、比较、讨论和描述；有道理。",
-  ),
-  intro: t(
-    "Before you **decide**, **consider** both plans, **compare** them, **discuss** them with a friend and **imagine** how each would feel; you may **realize** that one is clearly better. These words help you talk about what goes on in your mind.",
-    "做决定之前，先 **consider**（考虑）两个方案，**compare**（比较）一下，和朋友 **discuss**（讨论），再 **imagine**（想象）各自的感受；你也许会 **realize**（意识到）其中一个明显更好。这些词帮你谈论头脑里的想法。",
-  ),
-  prerequisites: ["b1-words-learning"],
-  words: [
-    word(
-      "remind reminds reminded reminding",
-      "to make someone remember something",
-      "提醒；使想起",
-      "I'll forget otherwise, so please {remind} me to buy milk on the way home. | This song {reminds} me of my summer holiday.|tells warns | She {reminded} us that the essay was due on Friday, as she had said last week.|told warned",
-      "tell warn",
-    ),
-    word(
-      "imagine imagines imagined imagining",
-      "to make a picture of something in your mind",
-      "想象",
-      "Close your eyes and {imagine} a picture in your mind of a beach in the sun. | I can't {imagine} life without my phone. | As a child, she knew her toys couldn't talk, but she liked to {imagine} that they could.|guess believe",
-      "guess believe",
-    ),
-    word(
-      "wonder wonders wondered wondering",
-      "to want to know something",
-      "想知道",
-      "I {wonder} why the sky is blue, so I'll ask my teacher tomorrow. | She {wondered} if she had left the door open, so she went back to check.|knew remembered | I was {wondering} if you could help me; are you free?|knowing remembering",
-      "know remember",
-    ),
-    word(
-      "realize realizes realized realizing",
-      "to suddenly understand or notice something",
-      "意识到",
-      "When I got to school, I {realized} I had left my bag at home.|imagined guessed | Look at the clock! Do you {realize} how late it is? | He didn't {realize} that the shop was closed until he reached the door.",
-      "imagine guess",
-    ),
-    word(
-      "believe believes believed believing",
-      "to think that something is true",
-      "相信",
-      "Do you {believe} in ghosts? | Nobody {believed} his story about the dog eating his homework; they all thought it was a lie.|imagined guessed | I'm sure of it: I {believe} every child should go to school.",
-      "imagine guess",
-      "suppose",
-    ),
-    word(
-      "consider considers considered considering",
-      "to think carefully about something before deciding",
-      "考虑",
-      "We're {considering} moving to a bigger flat, but we haven't decided yet.|preferring realizing | Please think carefully and {consider} my idea before you say no. | She {considered} studying abroad for a long time, but in the end decided to stay.|preferred realized",
-      "prefer realize",
-    ),
-    word(
-      "suppose supposes supposed supposing",
-      "to think that something is probably true",
-      "猜想；认为",
-      "I {suppose} you're right; I can't think of a better answer. | The lights are off, so I {suppose} they've gone out. | Where's Tom? I {suppose} he's still in bed; he usually is at this time.",
-      "doubt prefer",
-      "guess believe",
-    ),
-    word(
-      "prefer prefers preferred preferring",
-      "to like one thing more than another",
-      "更喜欢",
-      "I {prefer} tea to coffee, so I drink tea every morning. | Which seat would you {prefer}: by the window or by the door? Choose the one you like. | She {prefers} walking to taking the bus, because she likes the fresh air.|compares considers",
-      "compare consider",
-    ),
-    word(
-      "solve solves solved solving",
-      "to find the answer to a problem",
-      "解决；解答",
-      "Can you {solve} this math problem? I can't find the answer. | The engineers {solved} the problem with the bridge, and now it is safe again.|guessed compared | We need to {solve} this problem together and find a way out.",
-      "guess compare",
-    ),
-    word(
-      "compare compares compared comparing",
-      "to look at two or more things to see how they are the same or different",
-      "比较",
-      "{Compare} the two pictures and find five differences. | Don't {compare} yourself to your brother; you are different, not worse. | {Compared} to Beijing, my town is very quiet.|Preferred Described",
-      "prefer describe",
-    ),
-    word(
-      "discuss discusses discussed discussing",
-      "to talk about something with other people",
-      "讨论",
-      "Let's {discuss} this together at the meeting and hear everyone's opinion. | We {discussed} the problem with our teacher for an hour, sharing our ideas.|described compared | In groups, talk with each other and {discuss} your favorite books.",
-      "describe compare",
-    ),
-    word(
-      "describe describes described describing",
-      "to say what something or someone is like",
-      "描述",
-      "Can you {describe} the man you saw: how tall was he, and what was he wearing? | She {described} her new house so well that I could picture every room.|discussed compared | {Describe} your best friend in five sentences: say what she looks like and what she is like.",
-      "discuss compare",
-    ),
-    word(
-      "sense senses",
-      "a feeling or an understanding; one of sight, hearing, smell, taste and touch; a meaning",
-      "感觉；意识；意义",
-      "Of the five, the {sense} I use most is sight. | Dogs have a very good {sense} of smell, so they can find things with their noses. | Hearing and smell are two of our five {senses}.|memories minds",
-      "memory mind",
-    ),
-  ],
-  teaching: {
-    watchOut: {
-      complete: t(
-        '*Discuss* and *describe* are both ways of talking, but you *discuss* a subject with other people and share opinions, and you *describe* what something is like so that someone can picture it. Look for "with" and "opinions", or for what someone looks like.',
-        "*discuss* 和 *describe* 都是“说”，但 *discuss* 是和别人一起讨论、交换看法，*describe* 是描述某物的样子让人能想象出来。留意 “with” 和 “opinions”，或者对外貌的描写。",
-      ),
-      meaning: t(
-        "*Remind* is not *remember*: you *remember* something yourself, and you *remind* another person so that they remember it. Check whether the meaning makes someone else remember.",
-        "*remind* 不是 *remember*：*remember* 是自己记得，*remind* 是让别人记起来。看清释义是不是让别人想起某事。",
-      ),
-      spell: t(
-        "*Believe* has ie after the l, and *prefer* doubles the r in *preferred* and *preferring* because the stress is on -fer.",
-        "*believe* 里 l 后面是 ie；*prefer* 重音在 -fer，所以 *preferred*、*preferring* 要双写 r。",
-      ),
-    },
-    notes: `
-      remind|milk I would otherwise forget;a song that brings back a summer holiday;an essay date said last week|to remind is to make someone else remember; to tell is to give them new information|remind 是提醒别人记起；tell 是告诉别人新信息|tell/tells/told=tell means to give someone new information, not to make them remember something they already knew=tell 是告诉新的信息，不是让人想起已知的事;warn/warns/warned=warn means to tell someone about a danger, not to make them remember something=warn 是提醒危险，不是让人想起某事|re · mind|remind someone to do something · remind someone of something|remind sb to do / of sth
-      imagine|a picture in your mind with closed eyes;life without a phone;toys talking that she knew couldn't talk|to imagine is to make a picture in your mind; to believe is to think something is true|imagine 是在脑中想象；believe 是相信为真|guess=guess means to give an answer without knowing, not to make a picture in your mind=guess 是不确定地猜，不是在脑中构想画面;believe=believe means to think something is really true, not to picture something you know is not real=believe 是认为确实如此，不是想象明知不真的事|im · ag · ine|g said like j, and the noun drops the e: imagination|g 读作 j；名词去掉 e：imagination
-      wonder|why the sky is blue, to ask a teacher about;a door that may be open, so she went back;help asked for politely|to wonder is to want to know; to know is to be sure already|wonder 是想知道；know 是已经知道|know/knew/knowing=know means to be sure already, not to want to find out=know 是已经知道，不是想去弄清;remember/remembered/remembering=remember means to keep something in your mind from before, not to want to find something out=remember 是记得以前的事，不是想弄清楚|won · der|o said like *u*; *wander* with a means to walk around|o 读作 *u*；带 a 的 *wander* 是“闲逛”
-      realize|a bag left at home noticed at school;the clock showing how late it is;a closed shop noticed at the door|to realize is to suddenly understand something true; to imagine is to picture something in your mind|realize 是突然意识到；imagine 是想象|imagine/imagined=imagine means to make a picture in your mind, not to suddenly notice something true=imagine 是在脑中想象，不是突然注意到真实情况;guess/guessed=guess means to give an answer without being sure, not to suddenly understand what is really true=guess 是不确定地猜，不是突然明白真相|re · al · ize|real + -ize; British English also writes *realise*|real 加 -ize；英式也写 *realise*
-      believe|ghosts;a story everyone thought was a lie;every child going to school|to believe is to think that something is true; to guess is to answer without being sure|believe 是相信；guess 是猜|imagine/imagined=imagine means to make a picture in your mind, not to think something is really true=imagine 是在脑中想象，不是认为确实如此;guess/guessed=guess means to answer without being sure, not to feel sure something is true=guess 是没把握地猜，不是确信为真|be · lieve|believe in something · believe someone|believe in 是“信仰、相信存在”
-      consider|a bigger flat not decided yet;an idea before saying no;studying abroad before deciding to stay|to consider is to think carefully before deciding; to prefer is to like one thing more|consider 是考虑；prefer 是更喜欢|prefer/preferring/preferred=prefer means to like one thing more than another, not to think carefully before you decide=prefer 是更喜欢，不是在决定前仔细考虑;realize/realizing/realized=realize means to suddenly understand something, not to think carefully over time=realize 是突然意识到，不是长时间仔细考虑|con · sid · er|consider doing something, with -ing|consider doing，后接 -ing
-      suppose|the best answer you can think of;lights off meaning they've gone out;Tom in bed as he usually is|to suppose is to think something is probably true; to doubt is to think it is probably not|suppose 是猜想多半如此；doubt 是怀疑|doubt=doubt means to think something is probably not true, the opposite of thinking it probably is=doubt 是认为多半不对，正好和认为多半如此相反;prefer=prefer means to like one thing more, not to think something is probably true=prefer 是更喜欢，不是认为多半如此|sup · pose|be supposed to means should: you're supposed to wear a uniform|be supposed to 表示“应该”
-      prefer|tea every morning instead of coffee;the seat you like best;walking for the fresh air|to prefer is to like one thing more than another; to compare is to look at how they differ|prefer 是更喜欢；compare 是比较|compare/compares=compare means to look at how things are the same or different, not to like one more=compare 是看异同，不是更喜欢其中一个;consider/considers=consider means to think carefully about something, not to like one thing more than another=consider 是仔细考虑，不是更喜欢某样|pre · fer|prefer A to B · preferred, preferring with double r|prefer A to B；preferred 双写 r
-      solve|a math problem with no answer yet;a bridge made safe again;a way out found together|to solve is to find the answer to a problem; to guess is to give an answer without being sure|solve 是解决；guess 是猜|guess/guessed=guess means to give an answer without being sure, not to find the real answer to a problem=guess 是不确定地猜，不是找到真正的答案;compare/compared=compare means to look at how things are the same or different, not to find an answer=compare 是看异同，不是找到答案|solve|solve a problem · solve a mystery; the noun is *solution*|名词是 *solution*
-      compare|five differences between two pictures;yourself and your brother;a quiet town and Beijing|to compare is to look at how things are the same or different; to prefer is to like one more|compare 是比较；prefer 是更喜欢|prefer/Preferred=prefer means to like one thing more, not to look at how two things are the same or different=prefer 是更喜欢，不是看两样东西的异同;describe/Described=describe means to say what one thing is like, not to look at two things side by side=describe 是说一样东西的样子，不是把两样放在一起比|com · pare|compare A with B or compare A to B; compared to…|compare A with/to B
-      discuss|everyone's opinion at the meeting;sharing ideas with a teacher for an hour;favorite books in groups|to discuss is to talk about something with other people; to describe is to say what something is like|discuss 是和别人讨论；describe 是描述|describe/described=describe means to say what something is like, not to share opinions about it with others=describe 是说某物的样子，不是和别人交换看法;compare/compared=compare means to look at how things are the same or different, not to talk with others and share opinions=compare 是看异同，不是和别人交换看法|dis · cuss|discuss something, with no *about*|discuss sth，不加 about
-      describe|how tall a man was and what he wore;every room of a new house;what a best friend looks like|to describe is to say what something is like; to discuss is to talk about it with others|describe 是描述；discuss 是讨论|discuss/discussed=discuss means to talk about something with others and share opinions, not to tell what it looks like=discuss 是和别人交换看法，不是讲它的样子;compare/compared=compare means to look at two things to see how they differ, not to say what one is like=compare 是看两样东西的不同，不是说一样东西的样子|de · scribe|describe something to someone; the noun is *description*|describe sth to sb；名词 *description*
-      sense|sight, used most of the five;a dog's nose for smell;hearing and smell among the five|a sense is sight, hearing, smell, taste or touch, or an understanding; a memory is something you remember|sense 是感官或感觉；memory 是记忆|memory/memories=memory is something you keep in your mind from before, not sight, hearing or smell=memory 是记住的往事，不是视觉、听觉或嗅觉;mind/minds=mind is the part of you that thinks, not one of sight, hearing, smell, taste and touch=mind 是思考的头脑，不是五种感官之一|sense|make sense · a sense of humor · the five senses|make sense 是“说得通”
     `,
   },
 });
@@ -935,131 +787,6 @@ const studySkills = vocabularyTopic({
       submit|essays handed to the teacher by Friday;an application waiting for an answer;work handed to the teacher before the deadline|to submit is to hand in your work to be checked; to copy is to write the same again|submit 是提交；copy 是抄写|copy/copied=copy means to write something exactly the same, not to hand it in to be checked=copy 是照抄，不是交上去检查;repeat/repeated=repeat means to say or do again, not to give your work to someone=repeat 是再做一遍，不是把作业交给别人|sub · mit|submitted, submitting with double t|submitted、submitting 双写 t
       note|words written during the lesson;a message on the fridge for mom;yesterday's class written down|a note is a few words you write to remember; an instruction tells you what to do|note 是笔记、便条；instruction 是指示|certificate/certificates=certificate is an official paper that shows you passed, not words you write to remember=certificate 是证明通过的正式证书，不是为记住而写的字;deadline/deadlines=deadline is the last day to finish work, not words you write down=deadline 是完成作业的最后一天，不是写下的字|note|take notes · leave a note|take notes 是“记笔记”
       instruction|how to use a machine before turning it on;doing exactly what the teacher says;how to build a shelf in two languages|instructions tell you how to do something; notes are what you write to remember|instruction 是操作说明或指示；note 是自己写的笔记|note/notes=note is what you write to help you remember, not words that tell you how to do something=note 是帮自己记住的字，不是告诉你怎么做的说明;outline/outlines=outline is a short plan of main points, not words that tell you what to do=outline 是要点提纲，不是指示你做什么|in · struc · tion|usually plural: follow the instructions|常用复数：follow the instructions
-    `,
-  },
-});
-
-const linking = vocabularyTopic({
-  id: "b1-words-little-words-4",
-  title: t("Linking Words 1", "连接词 1"),
-  summary: t(
-    "Within, might, whose and whom; although, though and however; unless, either, neither and whether; toward.",
-    "within、might、whose 和 whom；although、though 和 however；unless、either、neither 和 whether；toward。",
-  ),
-  intro: t(
-    "**Although** it was late, I walked **toward** the station: I **might** catch the last train, **unless** it had left, and I didn't know **whether** to run. These small words join ideas and show how they are linked.",
-    "**Although**（虽然）已经很晚了，我还是 **toward**（朝着）车站走去：我 **might**（可能）赶上末班车，**unless**（除非）它已经开走了，我也不知道 **whether**（是否）该跑。这些小词把想法连接起来，说明它们之间的关系。",
-  ),
-  prerequisites: ["a2-words-little-words-3"],
-  words: [
-    word(
-      "within",
-      "inside a period of time or a distance",
-      "在……之内",
-      "Please answer {within} two days, before Friday at the latest. | The school is {within} walking distance of my house. | You'll get your results {within} a week, or maybe sooner.",
-      "toward during",
-    ),
-    word(
-      "might",
-      "a word that shows that something is possible",
-      "可能",
-      "Take an umbrella: it {might} rain later, though I'm not sure. | I {might} go to the party, but I'm not sure. | He {might} be at home, or he might be at work: try calling him.",
-      "must will",
-    ),
-    word(
-      "whom",
-      "who, used after words such as to, with and for",
-      "谁（宾格）",
-      "To {whom} should I send the letter? | The man with {whom} she works is from Canada. | {Whom} did you meet at the party?",
-      "whose whether",
-    ),
-    word(
-      "although",
-      "a word that joins two ideas when the second one is surprising",
-      "尽管；虽然",
-      "{Although} it was raining hard, we still went for a walk.|Because Unless | I enjoyed the film, {although} it was much too long. | {Although} she's only ten, she plays the piano beautifully.|Because Unless",
-      "because unless",
-      "though however",
-    ),
-    word(
-      "though",
-      "although; but, at the end of a sentence",
-      "虽然；不过",
-      "It's a small flat. I like it, {though}. | Even {though} he was tired, he finished his homework. | {Though} the test was hard, everyone passed.",
-      "because unless",
-      "although however",
-    ),
-    word(
-      "however",
-      "but; a word that adds an idea that is different",
-      "然而；但是",
-      "The hotel was nice. {However}, the food was terrible.|Instead Also | I'd love to come. {However}, I have an exam that day, so I can't.|Instead Also | Most students passed. Some, {however}, need to take the test again.",
-      "instead also",
-      "although though",
-    ),
-    word(
-      "unless",
-      "except if",
-      "除非",
-      "You can't go out {unless} you finish your homework. | I'll walk to school {unless} it rains; if it rains, I'll take the bus. | {Unless} you hurry, you'll miss the bus.|If Because",
-      "if because",
-    ),
-    word(
-      "either",
-      "one or the other of two; also, after a sentence with not",
-      "两者之一；也（用于否定句）",
-      "You can have {either} tea or coffee. | I don't like it, and my sister doesn't {either}. | There are shops on {either} side of the street.",
-      "neither both",
-    ),
-    word(
-      "neither",
-      "not one and not the other of two",
-      "两者都不",
-      '{Neither} of my parents can swim, so they never go in the sea.|Either Both | "I don\'t like coffee." "{Neither} do I." | {Neither} answer is right. Try again.|Either Both',
-      "either both",
-    ),
-    word(
-      "whether",
-      "if, when there are two possible answers",
-      "是否",
-      "I don't know {whether} to laugh or cry. | She asked me {whether} I was coming to the party. | {Whether} you like it or not, you have to go to school.",
-      "unless either",
-    ),
-    word(
-      "toward",
-      "in the direction of",
-      "朝着；向",
-      "The dog ran {toward} me. | She walked {toward} the door but stopped before she reached it. | We drove {toward} the mountains, which got bigger as we came closer.",
-      "within across",
-    ),
-  ],
-  teaching: {
-    watchOut: {
-      complete: t(
-        "*Although* and *however* both bring a surprise, but *although* joins two parts inside one sentence, and *however* starts a new sentence or sits between commas. Look at the full stop: if a new sentence begins at the gap, it is *however*.",
-        "*although* 和 *however* 都引出转折，但 *although* 在同一个句子里连接两部分，*however* 用在新句子开头或夹在逗号之间。看句号：如果空格处开始了新句子，就用 *however*。",
-      ),
-      meaning: t(
-        "*Whose* and *who's* sound the same, but *whose* asks who something belongs to, and *who's* is short for *who is*. Check whether the meaning is about belonging.",
-        "*whose* 和 *who's* 读音相同，但 *whose* 问东西属于谁，*who's* 是 *who is* 的缩写。看清释义是不是在说归属。",
-      ),
-      spell: t(
-        "*Neither* and *either* both have ei, not ie, and *toward* has no s in American English, while British English often writes *towards*.",
-        "*neither* 和 *either* 都写 ei，不写 ie；美式 *toward* 没有 s，英式常写 *towards*。",
-      ),
-    },
-    notes: `
-      within|two days before Friday;walking distance of my house;a week or sooner|within means inside a time or distance, not later; during means at some time in a period|within 是在……之内；during 是在……期间|toward=toward means in the direction of a place, not inside a time limit=toward 是朝着某处，不是在时限之内;during=during means at some time while something is happening, not before a time limit ends=during 是在某事进行期间，不是在期限到之前|with · in|with + in, one word|with 加 in，写成一个词
-      might|rain that may come later;a party I'm not sure about;home or work|might shows that something is possible; must shows that it is necessary or certain|might 表示可能；must 表示必须或肯定|must=must shows that something is necessary or that you are sure, not that it is only possible=must 表示必须或很肯定，不是仅仅有可能;will=will shows that something is sure to happen, not only possible=will 表示一定会发生，不是只是可能|might|might + verb with no -s and no to: it might rain|might 后接动词原形，不加 to
-      whom|a letter sent to someone;a man she works with;a person met at the party|whom is who after a word like to or with; whose is about who owns something|whom 是宾格的“谁”；whose 是“谁的”|whose=whose asks who owns something, not the person after to or with=whose 问东西是谁的，不是介词后面的人;whether=whether shows two possible answers, not a person=whether 表示两种可能，不是指人|whom|to whom · with whom · for whom|to whom、with whom 等
-      although|rain and still a walk;a film enjoyed though much too long;a ten-year-old playing piano beautifully|although joins a surprising idea inside one sentence; because gives a reason|although 引出意外，在同一句里连接；because 给出原因|because=because gives the reason for something, not a surprising idea that goes against it=because 给出原因，不是引出相反的意外;unless=unless means except if, not a surprise that is already true=unless 是“除非”，不是已经发生的意外|al · though|one l: al-, and ough said like *oh*|只有一个 l；ough 读作 *oh*
-      though|a small flat I still like;finishing homework while tired;a hard test that everyone passed|though means although, and can also end a sentence; because gives a reason|though 是“虽然”，还可放在句末；because 给出原因|because=because gives the reason, not a surprising idea=because 给出原因，不是意外的转折;unless=unless means except if, not although=unless 是“除非”，不是“虽然”|though|even though · …, though. at the end|even though；也可放句末
-      however|a nice hotel with terrible food;an exam that stops me coming;students who must take the test again|however adds a different idea and starts a new sentence or sits between commas; also adds more of the same|however 引出转折；also 补充同类|instead=instead means in place of something, not a surprising different idea=instead 是“代替”，不是引出相反的意思;also=also adds one more of the same kind, not a different idea=also 补充同类，不是引出相反的意思|how · ev · er|however + comma: However, …|however 后常加逗号
-      unless|going out after homework;the bus if it rains;hurrying for the bus|unless means except if; if means in the case that|unless 是“除非”；if 是“如果”|if=if means in the case that, the opposite of except if=if 是“如果”，正好和“除非”相反;because=because gives a reason, not a condition=because 给出原因，不是条件|un · less|double s; unless + present for the future: unless it rains|双写 s；unless 后用一般现在时
-      either|tea or coffee;a sister who doesn't like it too;shops on both sides|either means one or the other of two, or also after not; neither means not one and not the other|either 是两者之一，或用于否定句的“也”；neither 是两者都不|neither=neither means not one and not the other, not one of the two=neither 是两者都不，不是两者之一;both=both means the two together, not one or the other=both 是两者都，不是任选其一|ei · ther|either… or…; not… either|either… or…；not… either
-      neither|parents who never go in the sea;a reply to "I don't like coffee";an answer to try again|neither means not one and not the other of two; either means one or the other|neither 是两者都不；either 是两者之一|either=either means one or the other, not not one and not the other=either 是两者之一，不是两个都不;both=both means the two together, the opposite of not one and not the other=both 是两个都，正好和两个都不相反|nei · ther|Neither do I. · neither… nor…|Neither do I.；neither… nor…
-      whether|laughing or crying;coming to the party or not;liking school or not|whether shows two possible answers; unless means except if|whether 表示“是否”；unless 是“除非”|unless=unless means except if, not a choice between two answers=unless 是“除非”，不是两种选择;either=either is one of two things, not a word that asks between two answers=either 是两者之一，不是引出“是否”|wheth · er|whether… or not; *weather* is rain and sun|whether… or not；*weather* 是天气
-      toward|a dog running to me;a door not reached;mountains getting bigger as we came closer|toward means in the direction of; across means from one side to the other|toward 是朝着；across 是横穿|within=within means inside a time or distance, not in the direction of a place=within 是在时间或距离之内，不是朝着某处;across=across means from one side to the other, not moving in the direction of something=across 是从一边到另一边，不是朝着某物|to · ward|toward in American English, towards in British English|美式 toward，英式 towards
     `,
   },
 });
@@ -1551,10 +1278,8 @@ export const topics: readonly TopicDef[] = [
   learning.topic,
   schoolPeople.topic,
   subjects.topic,
-  thinking.topic,
   qualities.topic,
   studySkills.topic,
-  linking.topic,
   presentPerfectOrPastSimple,
   writingAnInformalEmail,
 ];
@@ -1565,8 +1290,6 @@ export const vocabulary: readonly WordBatch[] = [
   learning.batch,
   schoolPeople.batch,
   subjects.batch,
-  thinking.batch,
   qualities.batch,
   studySkills.batch,
-  linking.batch,
 ];

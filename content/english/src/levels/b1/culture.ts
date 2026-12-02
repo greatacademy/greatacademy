@@ -22,13 +22,6 @@ const culture = vocabularyTopic({
   prerequisites: ["a2-words-festivals"],
   words: [
     word(
-      "culture cultures",
-      "the way of life, customs and ideas of a group of people",
-      "文化",
-      "I love learning about Japanese {culture}: the food, the art, the festivals and the way people live. | Music, dance and storytelling are all important parts of Irish {culture}. | When you live abroad, you learn a lot about other {cultures}: how people eat, think, dress and celebrate.|customs accents",
-      "custom accent",
-    ),
-    word(
       "custom customs",
       "something that the people of a place have done in the same way for a long time",
       "习俗；风俗",
@@ -92,13 +85,6 @@ const culture = vocabularyTopic({
       "belief custom",
     ),
     word(
-      "respect respects respected respecting",
-      "to think well of someone, or to treat people and their ideas politely",
-      "尊重；尊敬",
-      "You should {respect} the customs of the country you visit and follow them politely. | Everyone {respects} her because she is fair.|ignores expects | Children should {respect} older people and speak to them politely.",
-      "ignore expect",
-    ),
-    word(
       "accent accents",
       "the way people from a place or a group say words",
       "口音",
@@ -122,7 +108,6 @@ const culture = vocabularyTopic({
       ),
     },
     notes: `
-      culture|Japanese food, art, festivals and way of life;music, dance and storytelling in Ireland;how people abroad eat, think, dress and celebrate|culture is a whole way of life; a custom is one thing people have always done|culture 是整体的生活方式；custom 是人们一直沿袭的某种做法|custom/customs=custom is one thing people have always done, such as shaking hands, not a whole way of life with art, food and ideas=custom 是人们一直沿袭的某件事，比如握手，不是包括艺术、饮食和思想的整体生活方式;accent/accents=accent is the way people say words, not their whole way of life=accent 是说话的口音，不是整体的生活方式|cul · ture|-ture at the end, said like *cher*|结尾 -ture 读作 *cher*
       custom|red envelopes at New Year in China;shaking hands in the West;drinking tea for thousands of years|a custom is something done the same way for a long time; a belief is an idea you feel sure is true|custom 是长期沿袭的做法；belief 是坚信为真的想法|religion=religion is believing in a god or gods, not an everyday habit such as shaking hands or giving envelopes=religion 是对神的信仰，不是握手、发红包这样的日常习惯;belief=belief is an idea in your mind, not something people do the same way every year=belief 是心里的想法，不是人们每年照样做的事|cus · tom|-om at the end; *costume*, which looks alike, is clothes|结尾是 -om；长得像的 *costume* 是服装
       belief|a flat Earth everyone says isn't real;everyone deserving a second chance;hard work|a belief is an idea you feel sure is true; a custom is something people do|belief 是坚信的想法；custom 是人们做的事|custom=custom is something people do in the same way for a long time, not an idea you feel sure is true=custom 是长期沿袭的做法，不是你坚信为真的想法;religion=religion is believing in a god and the ways of showing it, not any idea such as hard work=religion 是对神的信仰及其仪式，不是“努力工作”这类任何想法|be · lief|ie after the l, and f at the end (the verb is *believe*)|l 后面是 ie，结尾是 f（动词是 *believe*）
       religion|Buddhism with temples, monks and prayers;Christmas and the Christian faith;praying to God five times a day|a religion is believing in a god or gods; a belief can be any idea you feel sure about|religion 是对神的信仰；belief 可以是任何坚信的想法|belief/beliefs=belief is any idea you feel sure is true, not a whole faith with temples, gods and prayers=belief 是任何坚信的想法，不是有寺庙、神和祷告的完整宗教;custom/customs=custom is something people do the same way, not believing in a god=custom 是沿袭的做法，不是对神的信仰|re · li · gion|g said like j, and -ion at the end|g 读 j，结尾是 -ion
@@ -132,7 +117,6 @@ const culture = vocabularyTopic({
       native|a language spoken since birth;a teacher who grew up in London;pandas that have always lived in China's mountains|native means born in a place or belonging to it; foreign means from another country|native 是本地的、与生俱来的；foreign 是外国的|foreign=foreign means from another country, the opposite of born in or belonging to a place=foreign 是外国的，正好和本地的相反;religious=religious means about a god or a religion, not born in a place=religious 是与宗教有关的，不是本地出生的|na · tive|-ive at the end, with a said like *ay*|a 读作 *ay*，结尾是 -ive
       manners|talking with your mouth full;good table habits taught by a grandmother;forgetting to say thank you|manners are polite ways of behaving; customs are what a group has always done|manners 是礼貌的举止；customs 是群体沿袭的做法|customs=customs are what the people of a place have always done, not being polite or rude to the person in front of you=customs 是某地人一直沿袭的做法，不是对眼前的人礼貌或无礼;beliefs=beliefs are ideas you feel sure are true, not polite ways of eating and speaking=beliefs 是坚信的想法，不是吃饭说话的礼貌方式|man · ners|the double n, and always -s|双写 n，总是用复数 -s
       behavior|students a teacher was angry about;how animals act when hungry or afraid;rudeness at a party|behavior is the way someone acts; manners are only the polite ways|behavior 是人的行为举止；manners 只指礼貌的方式|belief=belief is an idea in your mind, not the way you act=belief 是心里的想法，不是举止;custom=custom is what a whole group has always done, not how one person acts at one time=custom 是整个群体沿袭的做法，不是某个人一时的举止|be · hav · ior|behave + -ior, in American English without u|behave 加 -ior，美式拼写没有 u
-      respect|following the customs of a country politely;a fair person everyone thinks well of;speaking to older people politely|to respect is to think well of someone or treat them politely; to ignore is to pay no attention|respect 是尊重；ignore 是不理会|ignore/ignores=ignore means to pay no attention to someone, the opposite of treating them politely=ignore 是不理会，正好和礼貌对待相反;expect/expects=expect means to think something will happen, not to think well of someone=expect 是预料会发生，不是尊重某人|re · spect|re- + spect, with sp in the middle|re- 加 spect，中间是 sp
       accent|English with a French sound;words said in an unusual way;different ways of speaking in the north|an accent is the way people say words; a custom is a way of doing things|accent 是说话的口音；custom 是做事的习俗|custom/customs=custom is a way people do things, not the way they say words=custom 是做事的习俗，不是说话的口音;belief/beliefs=belief is an idea you feel sure about, not the way you say words=belief 是坚信的想法，不是说话的口音|ac · cent|the double c: the first said like k, the second like s|双写 c：第一个读 k，第二个读 s
     `,
   },
@@ -222,13 +206,6 @@ const travel = vocabularyTopic({
       "spend lend",
     ),
     word(
-      "tour tours",
-      "a trip to see the sights of a place",
-      "观光；游览",
-      "We went on a {tour} of the old city on foot. | The bus {tour} takes visitors past all the famous sights in two hours. | The museum offers free {tours} every morning.|cruises flights",
-      "cruise flight",
-    ),
-    word(
       "cruise cruises",
       "a holiday on a large ship that visits several places",
       "乘船游览；邮轮旅行",
@@ -262,7 +239,6 @@ const travel = vocabularyTopic({
       visa|a stamp in your passport for Canada;a year of study in a country;permission to stay until next month|a visa is the permission in your passport; the passport is the book itself|visa 是护照里的入境许可；passport 是护照本身|passport=passport is the small book that shows who you are, not the permission stamped inside it for one country=passport 是证明身份的小本子，不是本子里某国的许可;ticket=ticket is a paper that lets you travel on a plane or train, not permission to stay in a country=ticket 是乘飞机或火车的票，不是在某国停留的许可|vi · sa|apply for a visa · a student visa · a work visa|apply for a visa，不说 ask a visa
       currency|the yen in Japan;local money or dollars;the dollar and the euro worldwide|a currency is the kind of money a country uses; a coin is one round piece of money|currency 是一国使用的货币；coin 是一枚硬币|coin/coins=coin is one round metal piece of money, not the kind of money a whole country uses=coin 是一枚金属硬币，不是整个国家使用的货币种类;visa/visas=visa is a mark in your passport, not a kind of money=visa 是护照上的标记，不是一种钱|cur · ren · cy|double r, and -cy at the end|双写 r，结尾是 -cy
       exchange|dollars for euros;phone numbers before goodbye;a shirt for a bigger size|to exchange is to give something and get something else for it; to spend is to give money away for things|exchange 是交换、兑换；spend 是花钱|spend/spent=spend means to give money away and get nothing back in the same kind, not to swap one thing for another=spend 是把钱花出去，不是用一样东西换另一样;lend/lent=lend means to give something for a short time and get the same thing back, not to swap it for something else=lend 是借出后拿回原物，不是换成别的东西|ex · change|exchange A for B · exchange numbers · exchange money|exchange A for B，用 for 不用 to
-      tour|the old city on foot;famous sights by bus in two hours;free visits every morning at a museum|a tour is a trip to see the sights; a cruise is a holiday on a ship|tour 是观光游览；cruise 是乘船度假|cruise/cruises=cruise is a holiday on a big ship, not a walk or bus trip around a place=cruise 是坐大船度假，不是步行或乘车游览;flight/flights=flight is a trip on a plane, not a visit to the sights on foot or by bus=flight 是乘飞机出行，不是步行或乘车观光|tour|ou said like *oor*; *tower* is a tall building|ou 读作 *oor*；*tower* 是塔
       cruise|two weeks on a huge ship;a cabin on the ship and five islands;many ports without leaving the ship|a cruise is a holiday on a ship; a tour can be on foot or by bus|cruise 是乘船度假；tour 可以步行或乘车|tour/tours=tour is a trip to see sights on foot or by bus, not two weeks living on a ship=tour 是步行或乘车观光，不是在船上住两周;flight/flights=flight is a trip on a plane, not a holiday on a ship=flight 是乘飞机，不是乘船度假|cruise|ui said like *oo*, and s said like z|ui 读作 *oo*，s 读作 z
     `,
   },
@@ -289,13 +265,6 @@ const adventure = vocabularyTopic({
       "landmark route",
     ),
     word(
-      "explore explores explored exploring",
-      "to travel around a place to find out what it is like",
-      "探索；探险",
-      "We spent the afternoon {exploring} the old town to find out what was there.|translating admiring | Let's {explore} the island tomorrow and find out what is on the other side. | Divers {explore} the bottom of the sea to find out what lives there.",
-      "translate admire",
-    ),
-    word(
       "unforgettable",
       "so special that you will always remember it",
       "难忘的",
@@ -316,13 +285,6 @@ const adventure = vocabularyTopic({
       "想家的",
       "On my first night at university, I missed my family and felt very {homesick}. | She was {homesick} for her mother's cooking. | It's normal to get {homesick} when you live abroad and miss home.",
       "nervous breathtaking",
-    ),
-    word(
-      "translate translates translated translating",
-      "to change words from one language into another",
-      "翻译",
-      "Can you {translate} this menu into English? | The book has been {translated} into thirty languages.|explained copied | She {translates} letters from French into Chinese for a law firm.|explains copies",
-      "explain copy",
     ),
     word(
       "guidebook guidebooks",
@@ -353,13 +315,6 @@ const adventure = vocabularyTopic({
       "scenery landmark",
     ),
     word(
-      "admire admires admired admiring",
-      "to look at something with pleasure, or to respect someone very much",
-      "欣赏；钦佩",
-      "We stood on the bridge, {admiring} the view.|exploring wandering | I really {admire} people who help others. | Everyone {admired} her new painting.|explored wandered",
-      "explore wander",
-    ),
-    word(
       "wander wanders wandered wandering",
       "to walk around slowly without a special plan",
       "闲逛；漫步",
@@ -384,16 +339,13 @@ const adventure = vocabularyTopic({
     },
     notes: `
       adventure|snakes, storms and a broken boat in the jungle;a lion near a tent in Africa;stories about pirates and hidden treasure|an adventure is an exciting, often dangerous experience; a route is just the way you go|adventure 是刺激、常带危险的经历；route 只是走的路线|landmark/landmarks=landmark is a famous building you can see, not an exciting experience that happens to you=landmark 是看得见的著名建筑，不是你经历的刺激事情;route/routes=route is the way from one place to another, not an exciting experience=route 是从一处到另一处的路线，不是刺激的经历|ad · ven · ture|-ture at the end; *advantage* means something that helps you|结尾是 -ture；*advantage* 是“优势”
-      explore|finding out what is in the old town;the other side of the island;what lives at the bottom of the sea|to explore is to go around a place to find out about it; to admire is to look at it with pleasure|explore 是去探索弄清；admire 是欣赏|translate/translating=translate means to change words into another language, not to travel around a place=translate 是把话译成另一种语言，不是在某地四处探索;admire/admiring=admire means to look at something with pleasure, not to go around a place to find out what is there=admire 是带着喜爱观看，不是四处走动弄清那里有什么|ex · plore|explore a place, with no word after the verb; *explode* means to blow up|explore 后直接跟地点；*explode* 是“爆炸”
       unforgettable|the Great Wall remembered all my life;a night still talked about years later;every song still heard in my head|unforgettable means you will always remember it; boring means dull and not interesting|unforgettable 是难忘的；boring 是无聊的|homesick=homesick is sad because you miss home, not so special you always remember it=homesick 是因想家而难过，不是特别得让人永远记得;boring=boring is dull and soon forgotten, the opposite of something you always remember=boring 是乏味、很快被忘记，正好和永远难忘相反|un · for · get · ta · ble|un + forget + t + able|un 加 forget，再加 t 和 able
       breathtaking|a mountain view that stopped everyone talking;dancers the whole audience cheered;coast views worth stopping for photos|breathtaking means so beautiful it surprises you; boring means not interesting at all|breathtaking 是美得惊人；boring 是一点也不有趣|homesick=homesick is how a person feels when they miss home, not how a view or show looks=homesick 是人想家的感受，不是景色或表演的样子;boring=boring is dull, the opposite of so beautiful it takes your breath away=boring 是乏味，正好和美得令人屏息相反|breath · tak · ing|breath (the noun) + taking; *breathless* means out of breath|breath（名词）加 taking；*breathless* 是“喘不过气的”
       homesick|missing my family on the first night at university;her mother's cooking;missing home when living abroad|homesick is sad because you miss home; nervous is worried about what will happen|homesick 是想家；nervous 是对将来的事紧张|nervous=nervous is worried about something that will happen, not sad because you miss home=nervous 是为将要发生的事紧张，不是因为想家而难过;breathtaking=breathtaking describes a view or show, not how a person feels about home=breathtaking 形容景色或表演，不是人对家的感受|home · sick|homesick for something; *seasick* is feeling ill on a boat|homesick for…；*seasick* 是晕船
-      translate|a menu into English;a book in thirty languages;letters from French into Chinese|to translate is to change words into another language; to explain is to make something clear in the same language|translate 是译成另一种语言；explain 是用同一种语言讲清楚|explain/explained/explains=explain means to make something clear in the same language, not to change it into another language=explain 是用同一种语言讲清楚，不是译成另一种语言;copy/copied/copies=copy means to write the same words again, not to put them into another language=copy 是把同样的字再写一遍，不是换成另一种语言|trans · late|translate A into B · translate from French into Chinese|translate into，不用 to
       guidebook|the museum opening at nine;a bookshop before the trip to Vietnam;a little restaurant by the river|a guidebook is a book about a place; a landmark is a famous place itself|guidebook 是介绍地方的书；landmark 是著名的地方本身|landmark=landmark is a famous building or place itself, not a book that tells you about places=landmark 是著名的建筑或地点本身，不是介绍地方的书;route=route is the way you travel, not a book you can read or buy=route 是走的路线，不是可以读或买的书|guide · book|ui said like long *i*: guide + book, one word|ui 读长音 *i*：guide 加 book，写成一个词
       landmark|the Eiffel Tower in Paris;Big Ben in London;a tall church seen from anywhere in town|a landmark is one famous building or place; scenery is the whole natural view|landmark 是一处著名建筑或地点；scenery 是整片自然景色|guidebook/guidebooks=guidebook is a book about a place, not a famous building you can see=guidebook 是介绍地方的书，不是看得见的著名建筑;route/routes=route is the way from one place to another, not a building that stands in one place=route 是从一处到另一处的路线，不是立在某处的建筑|land · mark|land + mark; *bookmark* keeps your page in a book|land 加 mark；*bookmark* 是书签
       scenery|lakes and forests in the mountains;green hills and rivers;fields, rivers and hills from the train|scenery is the whole natural view; a landmark is one famous building|scenery 是整片自然景色；landmark 是一座著名建筑|landmark=landmark is one famous building or place, not a whole view of hills, trees and rivers=landmark 是一处著名的建筑或地点，不是山、树、河组成的整片景色;route=route is the way you travel, not what you see around you=route 是走的路线，不是周围看到的景色|scen · er · y|no plural: the scenery, not sceneries; *scene* is one view or part of a play|没有复数：不说 sceneries；*scene* 是一个场景
       route|the quickest way to the airport;the long way along the coast;a bus through the city center|a route is the way from one place to another; scenery is what you see on the way|route 是路线；scenery 是沿途风景|scenery=scenery is the hills and rivers you see, not the way you travel=scenery 是看到的山和河，不是走的路线;landmark=landmark is a famous building in one place, not a way from one place to another=landmark 是某处的著名建筑，不是从一处到另一处的路|route|ou said like *oo*, like *root*|ou 读作 *oo*，和 *root* 同音
-      admire|a view from the bridge;people who help others;her new painting|to admire is to look with pleasure or respect someone; to wander is to walk around slowly|admire 是欣赏、钦佩；wander 是慢慢闲逛|explore/exploring/explored=explore means to go around a place to find out about it, not to look with pleasure or respect someone=explore 是四处探索弄清，不是欣赏或钦佩某人;wander/wandering/wandered=wander means to walk around slowly, not to look at something with pleasure or respect someone=wander 是慢慢闲逛，不是欣赏或钦佩|ad · mire|admire someone for something; *admit* means to say something is true|admire sb for sth；*admit* 是“承认”
       wander|narrow streets with no plan and nothing to find;markets on holiday with no plan;children who got lost|to wander is to walk slowly with no plan; to explore is to go around to find out what a place is like|wander 是没计划地慢慢走；explore 是为了弄清而探索|explore/explored/exploring=explore means to go around a place on purpose to find out about it, not to walk with no plan=explore 是有目的地弄清某地，不是毫无计划地走;admire/admired/admiring=admire means to look at something with pleasure, not to walk around=admire 是带着喜爱观看，不是四处走|wan · der|a said like *o*; *wonder* with o means to ask yourself|a 读作 *o*；带 o 的 *wonder* 是“想知道”
     `,
   },
@@ -675,13 +627,6 @@ const problems = vocabularyTopic({
   prerequisites: ["a2-words-transport"],
   words: [
     word(
-      "cancel cancels canceled canceling",
-      "to decide that something planned will not happen",
-      "取消",
-      "Our flight was {canceled} because of the snow, so we never left.|delayed boarded | We had to {cancel} the trip when my mother got ill, and we stayed at home. | If you {cancel} your room less than a day before, you can't get your money back.|delay board",
-      "delay board",
-    ),
-    word(
       "queue queues",
       "a line of people waiting for something",
       "队伍；排队",
@@ -702,14 +647,6 @@ const problems = vocabularyTopic({
       "罢工",
       "The train drivers are on {strike} today. | Hundreds of flights were canceled because of the {strike} by airport workers. | Airport workers have stopped work in three {strikes} this year.|storms delays",
       "storm delay",
-    ),
-    word(
-      "line lines",
-      "a row of people or things, one behind another",
-      "队伍；行",
-      "We stood in a long {line} of people for an hour to buy tickets. | There's a long {line} of people outside the new restaurant. | Please form two {lines}: one for adults and one for children.|gates platforms",
-      "gate platform",
-      "queue",
     ),
     word(
       "check-in check-ins",
@@ -777,11 +714,9 @@ const problems = vocabularyTopic({
       ),
     },
     notes: `
-      cancel|snow that kept a flight from ever leaving;a trip given up for an ill mother;a room given up less than a day before|to cancel is to stop a plan from happening; to delay is to make it happen later|cancel 是取消；delay 是推迟|delay/delayed=delay means to make something happen later, not to stop it from happening at all=delay 是推迟，不是让它根本不发生;board/boarded=board means to get on a plane or train, not to stop a plan=board 是登上飞机或火车，不是取消计划|can · cel|canceled in American English, cancelled in British English|美式 canceled，英式 cancelled
       queue|waiting our turn at passport control;everyone waiting their turn;an hour's wait at check-in desks|a queue is people waiting one after another; a crowd is many people with no order|queue 是依次排的队；crowd 是没有秩序的人群|crowd/crowds=crowd is many people together in no order, not people waiting their turn one after another=crowd 是没有顺序的一群人，不是依次等候的人;terminal/terminals=terminal is an airport building, not people waiting in a row=terminal 是机场的航站楼，不是排着队等的人|queue|q + ueue, said like *kyoo*; Americans say *line*|q 加 ueue，读作 *kyoo*；美国人说 *line*
       stuck|two hours in traffic unable to move;a night at the airport with no way to leave;a door that won't open|stuck means not able to move or leave; lost means not knowing where you are|stuck 是动不了、出不去；lost 是迷路|lost=lost means not knowing where you are, not being unable to move or leave=lost 是不知道自己在哪儿，不是动不了或离不开;late=late means after the right time, not unable to move=late 是迟到，不是动不了|stuck|be stuck in traffic · get stuck · stuck at the airport|be stuck in…，用 in 或 at
       strike|train drivers on strike;airport workers canceling flights;three stops of work this year|a strike is workers stopping work to get better pay; a storm is bad weather|strike 是罢工；storm 是暴风雨|storm/storms=storm is bad weather with wind and rain, not workers stopping their work=storm 是风雨天气，不是工人停工;delay/delays=delay is waiting longer than planned, not workers who stop working on purpose=delay 是比计划等得久，不是工人故意停工|strike|be on strike · go on strike|be on strike，用 on
-      line|tickets after an hour of standing;people outside a new restaurant;one row for adults and one for children|a line is people one behind another; a gate is where you get on a plane|line 是排成的队；gate 是登机口|gate/gates=gate is the door at an airport where you get on a plane, not people standing one behind another=gate 是登机口，不是前后排着的人;platform/platforms=platform is where you wait for a train, not a row of people=platform 是等火车的站台，不是一排人|line|stand in line · wait in line, with no *a*|stand in line，不加 a
       check-in|showing your ticket and leaving bags at the desk;tickets shown and bags dropped;time saved online|check-in is where you show your ticket and leave bags; boarding is getting on the plane|check-in 是值机、托运行李；boarding 是登机|boarding=boarding is getting onto the plane at the gate, not showing your ticket and leaving bags at the desk=boarding 是在登机口上飞机，不是在柜台出示机票托运行李;arrival=arrival is reaching a place at the end of the trip, not the first desk before the flight=arrival 是旅程结束时到达，不是起飞前的值机柜台|check-in|the noun has a hyphen; the verb is *check in* with no hyphen|名词有连字符；动词 *check in* 没有
       departure|when the plane leaves;the board for the gate your plane leaves from;leaving the station an hour late|departure is leaving at the start of a trip; arrival is reaching the end|departure 是出发；arrival 是到达|arrival/arrivals=arrival is reaching a place at the end of a trip, not leaving at the start=arrival 是旅程结束时到达，不是出发时离开;delay/delays=delay is extra waiting time, not the moment you leave=delay 是多等的时间，不是出发的时刻|de · par · ture|depart + -ure|depart 加 -ure
       arrival|after getting off the plane;meeting when you land;landing at ten|arrival is reaching a place; departure is leaving it|arrival 是到达；departure 是离开|departure/departures=departure is leaving at the start of a trip, not getting off the plane at the end=departure 是开始时离开，不是到达后下飞机;delay/delays=delay is waiting longer, not the moment you reach a place=delay 是多等的时间，不是到达的时刻|ar · ri · val|double r: arrive + -al|双写 r：arrive 加 -al
@@ -806,14 +741,6 @@ const places = vocabularyTopic({
   ),
   prerequisites: ["a2-words-describing-places"],
   words: [
-    word(
-      "ancient",
-      "very old; from a time thousands of years ago",
-      "古代的；古老的",
-      "The museum has a collection of {ancient} Egyptian art from thousands of years ago. | Some of these {ancient} trees are two thousand years old. | The {ancient} Greeks built many temples 2,500 years ago.",
-      "modern tropical",
-      "medieval",
-    ),
     word(
       "medieval",
       "from the period between about 500 and 1500 in Europe",
@@ -845,13 +772,6 @@ const places = vocabularyTopic({
       "The village by the lake, with its flowers and old houses, is {picturesque}. | The old harbor, with its colorful boats, is very {picturesque}. | The little town with narrow streets looks {picturesque}, like a painting.",
       "industrial ugly",
       "charming magnificent",
-    ),
-    word(
-      "lively",
-      "full of life, people and activity",
-      "热闹的；活跃的",
-      "The market is {lively} and noisy, full of people shouting. | The area where we stayed was {lively}, full of bars and cafés. | The streets are {lively} until late at night, with music and crowds.",
-      "isolated peaceful",
     ),
     word(
       "charming",
@@ -913,12 +833,10 @@ const places = vocabularyTopic({
       ),
     },
     notes: `
-      ancient|Egyptian art from thousands of years ago;trees two thousand years old;Greeks building temples 2,500 years ago|ancient means thousands of years old; medieval means from the time of castles in Europe|ancient 是几千年前的；medieval 是欧洲城堡时代的|modern=modern means new and from our own time, the opposite of thousands of years old=modern 是现代的、新的，正好和几千年前相反;tropical=tropical means from the hottest parts of the world, not very old=tropical 是热带的，不是古老的|an · cient|c said like *sh*: *AYN-shent*|c 读作 *sh*：*AYN-shent*
       medieval|a castle built in 1200;walls from 800 years ago;hard lives a thousand years ago|medieval means from about 500 to 1500 in Europe; modern means from our time|medieval 是中世纪的；modern 是现代的|modern=modern means from our own time, not from a thousand years ago=modern 是当代的，不是一千年前的;tropical=tropical means from the hot parts of the world, not from a time in history=tropical 是热带地区的，不是历史上的某个年代|me · di · e · val|ie and then e: med-i-e-val|ie 后再接 e：med-i-e-val
       magnificent|a palace with gold everywhere;a lake below snowy mountains;a cathedral with a huge golden dome|magnificent means very beautiful and grand; ordinary means not special at all|magnificent 是宏伟壮丽的；ordinary 是普通的|ordinary=ordinary means not special at all, the opposite of very grand and beautiful=ordinary 是普通的，正好和宏伟壮丽相反;industrial=industrial means full of factories, not grand and beautiful=industrial 是有很多工厂的，不是宏伟壮丽的|mag · nif · i · cent|-cent at the end, said like *sent*|结尾 -cent 读作 *sent*
       spectacular|fireworks filling the sky with color;waterfalls a hundred meters high;a winning kick from the middle of the field|spectacular means very exciting to watch; magnificent is more about grand beauty|spectacular 侧重壮观刺激；magnificent 侧重宏伟美丽|ordinary=ordinary means not special at all, the opposite of very exciting to look at=ordinary 是普通的，正好和精彩壮观相反;medieval=medieval means from about 500 to 1500, not exciting to look at=medieval 是中世纪的，不是看起来精彩的|spec · tac · u · lar|-ar at the end; *spectator* is a person who watches|结尾是 -ar；*spectator* 是观众
       picturesque|a lake village with flowers and old houses;a harbor with colorful boats;narrow streets like a painting|picturesque means pretty like a painting; ugly means not nice to look at|picturesque 是如画的；ugly 是难看的|industrial=industrial means full of factories, not pretty like a painting=industrial 是满是工厂的，不是美得像画;ugly=ugly means not nice to look at, the opposite of pretty like a picture=ugly 是难看的，正好和如画般美相反|pic · tur · esque|picture + -esque, said like *esk*, with the e of picture dropped|picture 去 e 加 -esque，读作 *esk*
-      lively|a noisy market with people shouting;bars and cafés;music and crowds late at night|lively means full of people and activity; peaceful means calm and quiet|lively 是热闹的；peaceful 是安静祥和的|isolated=isolated means far from other people, the opposite of full of people=isolated 是远离人群的，正好和人多热闹相反;peaceful=peaceful means calm and quiet, not noisy and full of activity=peaceful 是安静祥和的，不是喧闹忙碌的|live · ly|i said like *eye*, as in *alive*; *lovely* means beautiful|i 读作 *eye*，和 *alive* 一样；*lovely* 是“可爱的”
       charming|a little hotel with flowers on every balcony;a village every visitor wants to stay longer in;a guide with funny stories|charming means pleasant and attractive; boring means not interesting|charming 是迷人的；boring 是无聊的|industrial=industrial means full of factories, not pleasant and attractive=industrial 是满是工厂的，不是迷人可爱的;boring=boring means not interesting, the opposite of pleasant and attractive=boring 是无聊的，正好和迷人相反|charm · ing|charm + -ing; *charging* means asking for money|charm 加 -ing；*charging* 是“收费”
       industrial|Manchester full of factories;waste from factories in a river;an old factory area turned into a park|industrial means having many factories; coastal means by the sea|industrial 是工业的；coastal 是沿海的|coastal=coastal means by the sea, not full of factories=coastal 是靠海的，不是满是工厂的;tropical=tropical means in the hottest parts of the world, not full of factories=tropical 是热带的，不是满是工厂的|in · dus · tri · al|industry + -al; *industrious* means hard-working|industry 加 -al；*industrious* 是“勤劳的”
       isolated|the nearest neighbor twenty kilometers away;a boat once a week;old people living alone|isolated means far from others; crowded means full of people|isolated 是偏僻孤立的；crowded 是拥挤的|lively=lively means full of people and activity, the opposite of far from others=lively 是热闹的，正好和远离人群相反;crowded=crowded means full of people, the opposite of far away and alone=crowded 是拥挤的，正好和偏僻孤单相反|i · so · lat · ed|i said like *eye*: *EYE-so-late-id*|i 读作 *eye*：*EYE-so-late-id*

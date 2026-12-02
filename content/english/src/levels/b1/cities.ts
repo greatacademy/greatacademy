@@ -213,13 +213,6 @@ const gettingAround = vocabularyTopic({
       "lane fare",
     ),
     word(
-      "rush rushes rushed rushing",
-      "to move or do something very quickly; a time when many people are hurrying",
-      "匆忙；高峰",
-      "I had to {rush} to catch the bus. | Don't travel during the {rush} hour if you can. | She {rushed} out of the house without breakfast.|commuted parked",
-      "commute park",
-    ),
-    word(
       "parking",
       "leaving a car somewhere for a time; a place to do this",
       "停车；停车位",
@@ -265,7 +258,6 @@ const gettingAround = vocabularyTopic({
       cyclist|a helmet when riding;a lane for people on bikes;a car hitting a bike|a cyclist rides a bike; a pedestrian walks|cyclist 骑自行车；pedestrian 步行|pedestrian/pedestrians=pedestrian walks on foot and does not ride a bike or need a bike lane=pedestrian 是步行的人，不骑车，也不用自行车道;driver/drivers=driver drives a car, not a person riding a bike=driver 是开车的人，不是骑车的人|cy · clist|cy said like *sigh*, and y is the vowel|cy 读作 *sigh*，y 当元音
       lane|new parts of the road for bikes;a bus in the wrong part of the road;a quiet country road|a lane is one part of a road or a small country road; a jam is cars that cannot move|lane 是车道或乡间小路；jam 是动不了的车流|jam/jams=jam is a long line of cars that cannot move, not a part of the road or a small road you walk down=jam 是动不了的长长车队，不是车道或可以走的小路;fare/fares=fare is the money you pay to travel, not a part of a road=fare 是车费，不是道路的一部分|lane|a-e says its name; *line*, which looks alike, is any long mark|a-e 读字母本音；长得像的 *line* 是线条
       jam|an hour stuck in traffic;cars not moving for twenty minutes every morning;a huge line of cars after an accident|a jam is cars that cannot move; a lane is one part of a road|jam 是堵住的车流；lane 是一条车道|lane/lanes=lane is one part of a road for one line of cars, not cars stuck and not moving=lane 是一条车道，不是堵住不动的车;fare/fares=fare is the money you pay for a trip, not cars stuck on a road=fare 是车费，不是堵在路上的车|jam|short a, as in *man*|短元音 a，和 *man* 一样
-      rush|hurrying to catch a bus;the busy hour to avoid;running out without breakfast|to rush is to hurry; to commute is to travel to work every day|rush 是匆忙；commute 是每天通勤|commute/commuted=commute means to make the same trip to work or school every day, not to hurry once=commute 是每天固定往返，不是某一次赶时间;park/parked=park means to leave a car somewhere, not to move very fast=park 是停车，不是快速移动|rush|sh at the end, as in *brush*|结尾是 sh，和 *brush* 一样
       parking|an expensive place to leave a car downtown;free space behind a supermarket;a ticket for leaving a car here|parking is leaving a car somewhere; a fare is what you pay to ride|parking 是停车；fare 是乘车付的钱|fare=fare is the money you pay to ride a bus, train or taxi, not leaving your own car somewhere=fare 是乘公交、火车或出租车的钱，不是把自己的车停在某处;traffic=traffic is the cars moving on a road, not leaving a car in one place=traffic 是路上行驶的车，不是把车停在一处|park · ing|park + -ing|park 加 -ing
       fare|two yuan for a bus;taxi prices going up at night;students paying half on the subway|a fare is the money for a trip; a lane is a part of a road|fare 是车费；lane 是一条车道|lane/lanes=lane is a part of a road, not money you pay for a trip=lane 是车道，不是乘车付的钱;jam/jams=jam is cars that cannot move, not money you pay for a ride=jam 是堵住的车，不是乘车的钱|fare|a-r-e said like *air*; *fair*, which sounds the same, is a market or means just|are 读作 *air*；同音的 *fair* 是集市或公平的意思
       highway|driving at 120 kilometers an hour to Hangzhou;a new road cutting a journey by an hour;serious accidents where cars go fast|a highway is a big, fast road between cities; a lane is one part of a road|highway 是城市间的快速公路；lane 是道路中的一条车道|sidewalk/sidewalks=sidewalk is a path for people walking, not a fast road for cars between cities=sidewalk 是供人走的路，不是城市间的快速公路;lane/lanes=lane is one part of a road, or a small country road, not a big road between cities=lane 是一条车道或乡间小路，不是城市之间的大路|high · way|high + way, with a silent gh|high 加 way，gh 不发音
@@ -365,13 +357,6 @@ const cityProblems = vocabularyTopic({
       "The rapid {growth} of the city has caused many problems. | There has been a {growth} in the number of cars, from one million to three million. | Children need good food for healthy {growth}.",
       "shortage pressure",
     ),
-    word(
-      "pressure pressures",
-      "a feeling of worry because of the things you must do; strong force",
-      "压力",
-      "Students are under a lot of {pressure} before exams. | Rising rents are putting {pressure} on young families. | Living in a big city brings {pressure}: long hours, high rents and always being in a hurry.",
-      "growth shortage",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -400,7 +385,6 @@ const cityProblems = vocabularyTopic({
       congestion|cars moving faster after a new subway line;the city's biggest traffic problem;fewer cars and fewer jams|congestion is too much traffic; smog is dirty air|congestion 是交通拥堵；smog 是脏空气|smog=smog is dirty air, not too many cars on the roads=smog 是脏空气，不是路上车太多;unemployment=unemployment is people without jobs, not too much traffic=unemployment 是失业，不是交通太多|con · ges · tion|g said like j, and -tion said like *chun*|g 读 j，-tion 读作 *chun*
       lack|a city where most people drive;old people sitting at home all day;a school without money|to lack something is not to have enough of it; to grow is to get bigger|lack 是缺少；grow 是增长|grow/grows/grew=grow means to get bigger or to make plants come up, not to be without something=grow 是增长或种植，不是缺少;cause/causes/caused=cause means to make something happen, not to be without it=cause 是导致某事发生，不是缺少某物|lack|ck at the end, as in *back*|结尾是 ck，和 *back* 一样
       growth|a city getting bigger fast;cars going from one million to three million;good food for healthy children|growth is getting bigger; a shortage is not having enough|growth 是变大；shortage 是不够|shortage=shortage is not having enough of something, not getting bigger=shortage 是不够，不是变大;pressure=pressure is worry about things you must do, not getting bigger=pressure 是要做的事带来的压力，不是变大|growth|grow + -th, with ow as in *grow*|grow 加 -th，ow 和 *grow* 一样
-      pressure|students before exams;rising rents and young families;long hours, high rents and always hurrying|pressure is worry from things you must do; growth is getting bigger|pressure 是要做的事带来的压力；growth 是变大|growth=growth is getting bigger, not the worry of exams, rents and long hours=growth 是变大，不是考试、房租和长时间工作带来的担忧;shortage=shortage is not having enough of something, not the feeling of worry=shortage 是某物不够，不是担忧的感觉|pres · sure|press + -ure, with ss said like *sh*|press 加 -ure，ss 读作 *sh*
     `,
   },
 });
@@ -693,13 +677,6 @@ const services = vocabularyTopic({
       "garage bench",
     ),
     word(
-      "hall halls",
-      "a large room or building for meetings, concerts or events",
-      "大厅；礼堂",
-      "The concert will be in the town {hall}, a large room with a stage and five hundred seats. | The exams take place in the main {hall}. | We rented a {hall} for the wedding party.|stadiums plazas",
-      "stadium plaza",
-    ),
-    word(
       "stadium stadiums",
       "a large place with seats around a field, for sports or concerts",
       "体育场",
@@ -712,13 +689,6 @@ const services = vocabularyTopic({
       "水族馆",
       "We saw sharks at the {aquarium}. | The city {aquarium} has a tunnel under the water where fish swim above you. | My little brother loves going to {aquariums} to watch the fish and turtles.|stadiums pools",
       "stadium pool",
-    ),
-    word(
-      "pool pools",
-      "a place filled with water for swimming",
-      "游泳池",
-      "Let's go to the swimming {pool} after school. | The hotel has an outdoor {pool} where guests can swim. | The city has five public {pools} for swimming.|plazas aquariums",
-      "plaza aquarium",
     ),
     word(
       "plaza plazas",
@@ -775,10 +745,8 @@ const services = vocabularyTopic({
       council|forty members voting for a library;members to write to about a streetlight;local groups that collect the garbage|a council is a group that runs a town; the mayor is the one person who leads it|council 是管理城镇的一群人；mayor 是领导城市的那个人|mayor/mayors=mayor is one person who leads a city, not a group with many members=mayor 是领导城市的一个人，不是有很多成员的团体;plaza/plazas=plaza is an open square in a town, not people who make decisions=plaza 是城里的露天广场，不是做决定的人|coun · cil|ou said like *ow*, and c said like s: coun-**s**il|ou 读作 *ow*，c 读 s
       mayor|cutting a ribbon to open a bridge;being elected to lead a city;a speech promising to clean the river|the mayor is one person who leads a city; the council is the group around him or her|mayor 是领导城市的一个人；council 是他或她周围的那群人|council=council is a group of people, not one person who cuts a ribbon or gives a speech=council 是一群人，不是剪彩或演讲的某一个人;resident=resident is anyone who lives in a city, not the person chosen to lead it=resident 是住在城里的任何人，不是被选出来领导城市的人|may · or|may + or|may 加 or
       garbage|collection every Tuesday;a bin outside;streets after a festival|garbage is things you throw away; a garage, which looks alike, is where you keep a car|garbage 是扔掉的东西；长得像的 garage 是车库|garage=garage is a building where you keep a car, not old food and packaging you throw away=garage 是停车的车库，不是扔掉的剩饭和包装;bench=bench is a long seat in a park, not things you throw away=bench 是公园长椅，不是扔掉的东西|gar · bage|-age at the end, said like *ij*|结尾 -age 读作 *ij*
-      hall|a large room with a stage and five hundred seats;exams in the main room;a big room for a wedding party|a hall is a large room indoors; a plaza is an open square outside|hall 是室内大厅；plaza 是露天广场|stadium/stadiums=stadium is a huge place with seats around a sports field, not a large room with a stage=stadium 是围着运动场的大看台，不是有舞台的大厅;plaza/plazas=plaza is an open square outside, not a room with seats for exams or parties=plaza 是露天广场，不是能考试、办宴会的大厅|hall|the double l at the end|结尾双写 l
       stadium|seats for 80,000 people;thousands of fans and a football match;seats all around a football field|a stadium has seats around a sports field; a hall is a large room|stadium 围着运动场有看台；hall 是大厅|hall=hall is a large room indoors, much too small for a football field and thousands of fans=hall 是室内大厅，容不下足球场和成千上万的球迷;pool=pool is water for swimming, not seats around a field=pool 是游泳的水池，不是围着球场的看台|sta · di · um|-ium at the end, as in *aquarium*|结尾是 -ium，和 *aquarium* 一样
       aquarium|sharks;a tunnel under the water with fish above;fish and turtles|an aquarium is where you look at animals living in water; a pool is water for swimming|aquarium 是观看水生动物的地方；pool 是游泳的水池|stadium/stadiums=stadium is a place for sports or concerts, not one for looking at fish and sharks=stadium 是体育或演唱会的场地，不是看鱼和鲨鱼的地方;pool/pools=pool is water for people to swim in, not a building to look at sharks and fish=pool 是给人游泳的水池，不是观赏鲨鱼和鱼的建筑|a · quar · i · um|aqua- said *a-kwair*, and -ium at the end|aqua- 读作 *a-kwair*，结尾是 -ium
-      pool|a swim after school;an outdoor place for guests to swim;five public places for swimming|a pool is water for swimming; an aquarium is for looking at fish|pool 是游泳池；aquarium 是看鱼的地方|plaza/plazas=plaza is an open square with no water to swim in=plaza 是露天广场，没有可以游泳的水;aquarium/aquariums=aquarium is a building where you look at fish, not water for people to swim in=aquarium 是看鱼的建筑，不是人游泳的水|pool|oo said long, as in *cool*|oo 读长音，和 *cool* 一样
       plaza|an open-air place to dance in the evening;an old church on one side;Spanish towns with cafés around|a plaza is an open square; a hall is a room indoors|plaza 是露天广场；hall 是室内大厅|hall=hall is a large room with a roof, not an open-air square=hall 是有屋顶的大厅，不是露天广场;pool=pool is water for swimming, not a square where people meet=pool 是游泳的水，不是人们聚会的广场|pla · za|z in the middle, said like *z*|中间是 z
       bench|a park seat for eating sandwiches;new seats along the river;an old man sleeping|a bench is a long seat; a streetlight is a lamp on a post|bench 是长椅；streetlight 是路灯|streetlight/streetlights=streetlight is a lamp on a tall post, not a seat to sit or sleep on=streetlight 是高杆上的路灯，不是能坐、能睡的椅子;plaza/plazas=plaza is a whole square, not a long seat=plaza 是整个广场，不是一条长椅|bench|nch at the end|结尾是 nch
       streetlight|lamps coming on when it gets dark;a dark street at night;new lamps that use less energy|a streetlight lights a street; a bench is a seat|streetlight 照亮街道；bench 是长椅|bench/benches=bench is a long seat, not a lamp that comes on when it gets dark=bench 是长椅，不是天黑就亮的灯;tram/trams=tram is a vehicle on rails, not a lamp on a post=tram 是有轨电车，不是杆子上的灯|street · light|street + light, with a silent gh|street 加 light，gh 不发音

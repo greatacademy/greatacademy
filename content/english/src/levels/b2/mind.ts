@@ -1185,14 +1185,6 @@ const wellbeing = vocabularyTopic({
       "soothing tranquil",
     ),
     word(
-      "balance",
-      "a state in which different things have the right amounts; the ability to stay upright",
-      "平衡",
-      "It's hard to find a good {balance} between work and family. | She lost her {balance} and fell off the bike. | The government must keep a {balance} between freedom and safety.",
-      "gratitude relaxation",
-      "harmony",
-    ),
-    word(
       "harmony",
       "a peaceful state in which people agree or things fit together; pleasant sounds sung together",
       "和谐；和声",
@@ -1259,7 +1251,6 @@ const wellbeing = vocabularyTopic({
       relaxation|yoga;massage at a spa;reading in free time|relaxation is being calm and free from worry; gratitude is feeling thankful|relaxation 是放松；gratitude 是感恩|gratitude=gratitude is feeling thankful, not being calm and free from worry=gratitude 是感激，不是放松;harmony=harmony is a peaceful state between people or sounds, not resting yourself=harmony 是人或声音之间的和谐，不是自己休息放松|re · lax · a · tion|relax + ation|relax + ation
       therapeutic|gardening after an illness;exercises for a bad back;talking about problems|therapeutic means helping you heal or feel better; holistic means treating the whole person|therapeutic 是有疗效的；holistic 是整体的|holistic=holistic means treating the whole person, not helping one problem get better=holistic 是整体看待，不是帮某个问题好转;tranquil=tranquil means calm and peaceful, not helping to cure an illness=tranquil 是宁静的，不是有助治愈|ther · a · peu · tic|eu in the middle, said "you"|中间是 eu，读作 "you"
       holistic|treating mind and body together;education beyond exam results;diet, sleep and stress together|holistic means treating the whole; soothing means making you calm|holistic 是整体的；soothing 是舒缓的|soothing=soothing means making you feel calm, not looking at the whole person=soothing 是让人平静，不是从整体看待;tranquil=tranquil means calm and peaceful, not looking at every part together=tranquil 是宁静的，不是把各部分放在一起看|ho · lis · tic|h at the start, from *whole*, but no w|开头是 h，来自 *whole*，但没有 w
-      balance|work and family in the right amounts;falling off a bike;freedom and safety kept equal|balance is the right amount of each thing, or staying upright; harmony is things fitting together peacefully|balance 是平衡；harmony 是和谐|gratitude=gratitude is feeling thankful, not the right amount of each thing or staying upright=gratitude 是感激，不是各方比例合适或站稳;relaxation=relaxation is being calm, not keeping things in the right amounts=relaxation 是放松，不是保持比例合适|bal · ance|-ance at the end, with one l|结尾是 -ance，一个 l
       harmony|people of different religions living in peace;a choir singing together;close singing in a band|harmony is a peaceful state or sounds sung together; balance is the right amount of each thing|harmony 是和谐、和声；balance 是平衡|gratitude=gratitude is feeling thankful, not living peacefully together or singing together=gratitude 是感激，不是和睦相处或合唱;mindfulness=mindfulness is attention to the present moment, not peace between people or sounds=mindfulness 是专注当下，不是人或声音之间的和谐|har · mo · ny|harm + o + ny|harm + o + ny
       tranquil|a valley far from the city;a lake early in the morning;a calm voice|tranquil means calm and peaceful; soothing means making you calm|tranquil 是宁静的；soothing 是使人平静的|holistic=holistic means treating the whole person, not calm and peaceful=holistic 是整体的，不是宁静的;therapeutic=therapeutic means helping to cure, not describing a calm place or voice=therapeutic 是有疗效的，不是形容宁静的地方或声音|tran · quil|qu after the n, and -il at the end|n 后面是 qu，以 -il 结尾
       soothing|a song for a baby;cream for sunburn;rain that helps you sleep|soothing means making you calm or less in pain; tranquil means calm itself|soothing 是舒缓的；tranquil 是宁静的|holistic=holistic means treating the whole person, not making you calm or less in pain=holistic 是整体的，不是让人平静或减轻疼痛;stressful=stressful means causing worry, the opposite of making you calm=stressful 是让人紧张，和使人平静正相反|sooth · ing|soothe drops its e before -ing|soothe 去掉 e 再加 -ing

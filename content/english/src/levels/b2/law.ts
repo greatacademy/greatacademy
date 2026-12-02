@@ -438,14 +438,6 @@ const punishment = vocabularyTopic({
   prerequisites: ["b2-words-crime-2"],
   words: [
     word(
-      "punish punishes punished punishing",
-      "to make someone suffer because they have done something wrong",
-      "惩罚",
-      "The teacher {punished} the boys for lying, keeping them in at break.|rewarded polished | Should parents {punish} children by taking away their phones? | The law {punishes} drunk drivers severely, with prison.|rewards polishes",
-      "reward polish",
-      "punishment",
-    ),
-    word(
       "punishment punishments",
       "a way of making someone suffer for doing something wrong",
       "惩罚；刑罚",
@@ -547,7 +539,6 @@ const punishment = vocabularyTopic({
       ),
     },
     notes: `
-      punish|boys kept in at break for lying;phones taken away from children;prison for drunk drivers|to punish is to make someone suffer for a wrong; to reward is to give them something for doing well|punish 是惩罚；reward 是奖励|reward/rewarded/rewards=reward means to give something for doing well, the opposite of keeping boys in, taking phones away or prison=reward 是奖励，和留堂、没收手机、坐牢正相反;polish/polished/polishes=polish means to rub something until it shines, not to make someone suffer for a wrong=polish 是擦亮，不是惩罚|pun · ish|pun + ish|pun + ish
       punishment|a large fine for stealing;what should fit the crime;staying in your room|a punishment makes someone suffer for a wrong; a reward is given for doing well|punishment 是惩罚；reward 是奖励|reward/Rewards=a reward is given for doing well, the opposite of a fine for stealing or being kept in your room=reward 是奖励，和偷窃罚款、关在房里正相反;parole/Paroles=parole is leaving prison early, not a fine or being kept in your room=parole 是假释，不是罚款或关在房间里|pun · ish · ment|punish + ment|punish + ment
       penalty|a 100-dollar fine for parking;death as a punishment;a free kick that scored in the last minute|a penalty is a punishment or a free kick at goal; a reward is something given for doing well|penalty 是处罚、点球；reward 是奖励|reward=a reward is given for doing well, the opposite of a parking fine or the death punishment, and you do not score from one=reward 是奖励，和停车罚款、死刑正相反，也不能用来进球;poverty=poverty is being very poor, not a punishment or a free kick=poverty 是贫困，不是处罚或点球|pen · al · ty|penal + ty, ending in -alty|penal + ty，以 -alty 结尾
       imprison|ten years for robbery;journalists jailed for criticism;young offenders locked up with adults|to imprison is to put someone in prison; to release is to let them out|imprison 是监禁；release 是释放|release/released/releases/releasing=release means to let someone go free, the opposite of ten years for robbery or locking people up=release 是释放，和因抢劫坐十年牢、把人关起来正相反;impress/impressed/impresses/impressing=impress means to make people admire you, not to put someone in prison=impress 是给人留下深刻印象，不是关进监狱|im · pris · on|im + prison|im + prison
@@ -1265,20 +1256,6 @@ const formal = vocabularyTopic({
       "contain retain",
     ),
     word(
-      "provide provides provided providing",
-      "to give something that people need or want",
-      "提供",
-      "The hotel {provides} free breakfast for every guest.|divides denies | The company will {provide} training for new staff so they can learn the job. | Water was {provided} for the runners so nobody would get thirsty.|divided denied",
-      "divide deny",
-    ),
-    word(
-      "include includes included including",
-      "to have something as one part of a whole; to make someone or something part of a group",
-      "包括；包含",
-      "The price {includes} breakfast and dinner, so you pay nothing extra for meals.|concludes excludes | The team {included} two players from Brazil among its eleven.|concluded excluded | Ten people were hurt, {including} two children, so eight adults were hurt.|concluding excluding",
-      "conclude exclude",
-    ),
-    word(
       "ensure ensures ensured ensuring",
       "to make certain that something happens (formal)",
       "确保",
@@ -1371,8 +1348,6 @@ const formal = vocabularyTopic({
     },
     notes: `
       obtain|a visa got by applying at an embassy;a degree after four years of study;tickets from the box office|to obtain is to get something, often with effort; to retain is to keep what you already have|obtain 是获得；retain 是保留|contain/contained=contain means to have something inside, not to get a visa, a degree or tickets=contain 是包含，不是取得签证、学位或门票;retain/retained=retain means to keep what you already have, not to get something new by applying, studying or buying=retain 是保留已有的东西，不是通过申请、学习或购买得到新东西|ob · tain|ob + tain|ob + tain
-      provide|free breakfast for every guest;training so new staff learn the job;water so runners don't get thirsty|to provide is to give people what they need; to deny is to refuse to give it|provide 是提供；deny 是拒绝给予|divide/divides/divided=divide means to split into parts, not to give breakfast, training or water to people=divide 是分开，不是给人提供早餐、培训或水;deny/denies/denied=deny means to refuse to give something, the opposite of free breakfast or water so nobody gets thirsty=deny 是拒绝给予，和免费早餐、让人不口渴的水正相反|pro · vide|pro + vide|pro + vide
-      include|meals with nothing extra to pay;two players among a team's eleven;children counted among ten people hurt|to include is to have something as part of a whole; to exclude is to leave it out|include 是包括；exclude 是排除|conclude/concludes/concluded/concluding=conclude means to end or decide, not to have meals, players or children as part of a whole=conclude 是结束或得出结论，不是把餐食、球员或孩子包括在内;exclude/excludes/excluded/excluding=exclude means to leave something out, but the meals cost nothing extra, the players were among the eleven, and the children were counted among the ten=exclude 是排除在外，但餐费不另收、球员在十一人之中、孩子也算在十人里|in · clude|in + clude|in + clude
       ensure|doors locked so no one gets in;fair treatment so no one is left out;teachers keeping students safe|to ensure is to make certain something happens; to doubt is to think it may not be true|ensure 是确保；doubt 是怀疑|doubt/doubts/doubting=doubt means to think something may not be true, not to make certain that doors are locked or people are treated fairly=doubt 是怀疑，不是确保门锁好或人人受到公平对待;deny/denies/denying=deny means to say something is not true, the opposite of making sure it happens=deny 是否认，和确保某事发生正相反|en · sure|en + sure|en + sure
       constitute|women as half the workforce;whether an act counts as a breach of contract;students as most of the audience|to constitute is to form or be part of a whole; to substitute is to put one thing in place of another|constitute 是构成；substitute 是替代|institute/instituted=institute means to start a rule or a system, not to make up half of a workforce or most of an audience=institute 是设立制度，不是构成一半劳动力或大部分观众;substitute/substituted=substitute means to put one thing in place of another, not to be the people who fill most of the seats=substitute 是替换，不是坐满大部分座位的那些人|con · sti · tute|con + stitute|con + stitute
       exceed|being fined for driving too fast;a cost 20 percent over a budget;sales rising far higher than forecast|to exceed is to be more than a limit or an amount; to reach is to get exactly to it|exceed 是超过；reach 是达到|reach/reached=reach means to get exactly to a limit, not to go over it by 20 percent or rise far higher=reach 是达到，不是超出 20% 或远远高于预期;succeed/succeeded=succeed means to do well or come after someone, not to be more than a limit or an amount=succeed 是成功或继任，不是超过某个限额或数量|ex · ceed|ex + ceed, ending in -ceed|ex + ceed，以 -ceed 结尾
