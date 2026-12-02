@@ -363,6 +363,7 @@ function signedIn(extra: Record<string, unknown>) {
       }),
       [`POST ${accountUrl}/GetSettings`]: json({ username: "learner" }),
       [`POST ${accountUrl}/ListGuardedLearners`]: json({ learners: [] }),
+      [`POST ${learningUrl}/ListFixedReports`]: json({ reports: [] }),
       ...extra,
     },
     storage: { "ga.session": "tok.sig" },
@@ -1128,4 +1129,105 @@ test("follows a learner with a code, opens on their Learn page and sets their da
   await app.press("text:30");
   await app.waitFor("text:Saved.");
   expect(limits).toEqual([30]);
+});
+
+test("reports a question from the player, says when today's reports are used up, then thanks", async () => {
+  let reports = 0;
+  const app = await open(
+    "./App.tsx",
+    signedIn({
+      [`POST ${learningUrl}/GetDashboard`]: json({
+        courseId: "algebra",
+        subjectId: "math",
+        diagnosed: true,
+        tasks: [],
+        active: { id: "s9", task: lessonTask },
+        stats: { learned: 1, total: 2 },
+        xp: {},
+      }),
+      [`POST ${learningUrl}/ListSessions`]: json({ sessions: [] }),
+      [`POST ${learningUrl}/GetSession`]: json({
+        session: {
+          id: "s9",
+          courseId: "algebra",
+          task: lessonTask,
+          question: {
+            index: 2,
+            problem: choiceProblem,
+            feedback: true,
+            lesson: { knowledgePoint: 0, knowledgePoints: 1, streak: 0, needed: 2 },
+          },
+        },
+      }),
+      [`POST ${learningUrl}/ReportContent`]: () => {
+        reports += 1;
+        return reports === 1
+          ? {
+              status: 429,
+              headers: { "content-type": "application/json" },
+              body: JSON.stringify({ code: "resource_exhausted", message: "too many reports today" }),
+            }
+          : json({ reportId: "r1" });
+      },
+    }),
+  );
+  await app.press("text:Resume");
+  await app.waitFor("text:Pick the even number");
+  await app.press("role:button[Report a problem]");
+  await app.waitFor("text:Don't write your name, email or other personal details.");
+  // Nothing is sent before a kind is chosen.
+  await expect(app.press("role:button[Send report]")).rejects.toMatchObject({ code: "ERR_NSH_TEST_DISABLED" });
+  await app.press("label:My answer was marked wrongly");
+  await app.type("label:What is wrong? (optional)", "Four is even");
+  expect(app.texts()).toContain("488 characters left");
+  await app.press("role:button[Send report]");
+  await app.waitFor("text:You have sent the most reports allowed today. Thank you; come back tomorrow.");
+  await app.press("role:button[Send report]");
+  await app.waitFor("text:Thank you. We will look at it, and tell you here once it is fixed.");
+  const sent = app.requests().filter((r) => r.url.endsWith("/ReportContent"));
+  expect(sent.length).toBe(2);
+  expect(JSON.parse(sent[1]?.body ?? "{}")).toEqual({
+    courseId: "algebra",
+    step: "question",
+    sessionId: "s9",
+    index: 2,
+    kind: "wrong-verdict",
+    comment: "Four is even",
+  });
+  await app.press("text:Close");
+  expect(app.shows("Don't write your name, email or other personal details.")).toBe(false);
+  expect(app.shows("Pick the even number")).toBe(true);
+});
+
+test("thanks the learner on Learn for reports that were fixed, until dismissed", async () => {
+  let dismissed = false;
+  const app = await open(
+    "./App.tsx",
+    signedIn({
+      [`POST ${learningUrl}/GetDashboard`]: json({
+        courseId: "algebra",
+        subjectId: "math",
+        diagnosed: true,
+        tasks: [lessonTask],
+        stats: { learned: 1, total: 2 },
+        xp: {},
+      }),
+      [`POST ${learningUrl}/ListSessions`]: json({ sessions: [] }),
+      [`POST ${learningUrl}/ListFixedReports`]: () =>
+        json({
+          reports: dismissed ? [] : [{ id: "f1", courseId: "algebra", step: "question", place: text("Linear equations", "一次方程") }],
+        }),
+      [`POST ${learningUrl}/DismissFixedReports`]: () => {
+        dismissed = true;
+        return json({});
+      },
+    }),
+  );
+  await app.waitFor("text:A problem you reported is fixed");
+  expect(app.texts()).toContain("• a question in Linear equations");
+  expect(app.texts()).toContain("Thank you for helping make the lessons better.");
+  await app.press("label:Dismiss");
+  expect(app.shows("A problem you reported is fixed")).toBe(false);
+  const call = app.requests().find((r) => r.url.endsWith("/DismissFixedReports"));
+  expect(JSON.parse(call?.body ?? "{}")).toEqual({ ids: ["f1"] });
 });

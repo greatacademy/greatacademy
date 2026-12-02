@@ -1,5 +1,5 @@
 import type { Conversation, GetConversationResponse } from "@ga/proto/conversation/v1/conversation_pb";
-import { cleanup, Scroll, type ScrollRef, signal, Text, View } from "nsh";
+import { cleanup, type JSX, Scroll, type ScrollRef, signal, Text, View } from "nsh";
 import { NavPage } from "nsh/base";
 import { m, tx } from "../lib/i18n.ts";
 import { nav } from "../lib/nav.ts";
@@ -9,6 +9,7 @@ import { Action, Card, colors, ErrorNote, headerStyle, Loaded, Muted, Quiet, Ske
 import { isDenied, VoiceSession, voiceAvailable } from "../lib/voice.ts";
 import { Header } from "./Header.tsx";
 import { Illustration } from "./Illustration.tsx";
+import { ReportProblem } from "./ReportProblem.tsx";
 import { Bar } from "./SubjectCards.tsx";
 
 type Phase = "check" | "connecting" | "live" | "over";
@@ -70,8 +71,8 @@ export function Conversations(props: { courseId: string; visible: () => boolean 
   );
 }
 
-/** Line is one caption: the tutor's on the left, the learner's on the right. */
-function Line(props: { caption: Caption }) {
+/** Line is one caption: the tutor's on the left, the learner's on the right; `report` goes under a tutor's line. */
+function Line(props: { caption: Caption; report?: JSX.Element | undefined }) {
   const tutor = () => props.caption.speaker === "tutor";
   return (
     <View
@@ -88,6 +89,7 @@ function Line(props: { caption: Caption }) {
       >
         <Text style={{ color: colors().ink, fontSize: 15 }}>{props.caption.text}</Text>
       </View>
+      {props.report}
     </View>
   );
 }
@@ -100,6 +102,7 @@ function Live(props: { conv: Conversation; courseId: string }) {
   const captions = signal<readonly Caption[]>([]);
   const reason = signal("");
   const result = signal<GetConversationResponse | undefined>(undefined);
+  const sessionId = signal("");
   const level = signal(0);
   const tutorLevel = signal(0);
   let scroll: ScrollRef | undefined;
@@ -160,6 +163,7 @@ function Live(props: { conv: Conversation; courseId: string }) {
       return;
     }
     let refused = "";
+    sessionId.set(started.sessionId);
     v.handle({
       message(msg) {
         if (msg.type === "ready") phase.set("live");
@@ -185,6 +189,7 @@ function Live(props: { conv: Conversation; courseId: string }) {
     captions.set([]);
     reason.set("");
     result.set(undefined);
+    sessionId.set("");
     problem.set("");
     phase.set("check");
   };
@@ -195,6 +200,9 @@ function Live(props: { conv: Conversation; courseId: string }) {
     return lines.length > 0 ? lines.map((l) => ({ speaker: l.speaker === "tutor" ? "tutor" : "learner", text: l.text })) : captions();
   };
   const ended = () => (session()?.status === "ended" ? (session()?.reason ?? "") : reason());
+  // A conversation that ended may be reported, as on the web: line by line where its transcript was kept, else as a whole.
+  const reportable = () => (phase() === "over" && session()?.status === "ended" ? sessionId() : "");
+  const kept = () => (result()?.lines.length ?? 0) > 0;
 
   return (
     <Scroll ref={(r) => (scroll = r)} style={{ flex: 1 }}>
@@ -261,7 +269,25 @@ function Live(props: { conv: Conversation; courseId: string }) {
               </If>
             </If>
             <View style={{ gap: 10 }}>
-              <Each of={shown()}>{(c) => <Line caption={c()} />}</Each>
+              <Each of={[...shown().entries()]}>
+                {(entry) => {
+                  const [n, c] = entry();
+                  return (
+                    <Line
+                      caption={c}
+                      report={
+                        reportable() && kept() && c.speaker === "tutor" ? (
+                          <ReportProblem
+                            compact
+                            align="start"
+                            place={{ courseId: props.courseId, step: "conversation", sessionId: reportable(), index: n }}
+                          />
+                        ) : undefined
+                      }
+                    />
+                  );
+                }}
+              </Each>
             </View>
             <If
               when={phase() === "live"}
@@ -271,6 +297,9 @@ function Live(props: { conv: Conversation; courseId: string }) {
                     <Quiet label={m().talkAgain} onPress={again} />
                   </If>
                   <Quiet label={m().backToLearn} onPress={() => nav.pop()} />
+                  <If when={reportable() && !kept()}>
+                    <ReportProblem place={{ courseId: props.courseId, step: "conversation", sessionId: reportable(), index: 0 }} />
+                  </If>
                 </View>
               }
             >

@@ -14,6 +14,7 @@ import { CourseBar } from "./CourseMap.tsx";
 import { SubjectStart } from "./CourseTab.tsx";
 import { firstPageReady } from "./Launch.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier } from "./PlacementReport.tsx";
+import { FixedReports } from "./ReportProblem.tsx";
 import { EarnedCard, ForecastCard, LeagueCard, useDashboard, WeeklyGoals } from "./SubjectCards.tsx";
 import { Conversations } from "./Talk.tsx";
 import { describeTask, sameTask, TaskCard } from "./TaskCard.tsx";
@@ -345,6 +346,10 @@ function Today(props: {
           >
             <View style={{ flexBasis: wide() ? 0 : "auto", flexGrow: 1, flexShrink: 1, gap: 12, minWidth: 0 }}>
               <Promoted dash={d()} />
+              {/* The learner's own reports that were fixed; a guardian is not shown them. */}
+              <If when={!guarded()}>
+                <FixedReports visible={props.visible} />
+              </If>
               <PlacementReport dash={d()} learnerId={props.place.learnerId} onAnswered={props.onAnswered} />
               <StartEarlier dash={d()} learnerId={props.place.learnerId} onChosen={props.onAnswered} />
               <CourseDone dash={d()} />

@@ -42,6 +42,7 @@ import { AnswerInput, AnswerText, Prompt } from "./Answer.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Listen } from "./Listen.tsx";
 import { blurMathField, MathKeyboard, mathKeyboardHeight } from "./MathKeyboard.tsx";
+import { type ReportPlace, ReportProblem } from "./ReportProblem.tsx";
 import { FigureView, Rich } from "./Rich.tsx";
 import { ReadAloud, Sounds } from "./Sounds.tsx";
 import { SpeechFlow } from "./Speech.tsx";
@@ -499,6 +500,24 @@ function AnsweredView(props: { answered: AnsweredQuestion }) {
   );
 }
 
+/**
+ * stepPlace is where the step looked at is, for a report, as on the web: a knowledge point's explanation or worked
+ * example, a question answered before, or the question asked now and, of a multistep one, its part.
+ */
+function stepPlace(session: Session, question: Question, looking?: StepTarget): ReportPlace {
+  const base = { courseId: session.courseId, sessionId: session.id };
+  if (looking?.kind === "intro") return { ...base, step: "explanation", knowledgePoint: looking.knowledgePoint };
+  if (looking?.kind === "example") return { ...base, step: "example", knowledgePoint: looking.knowledgePoint };
+  if (looking?.kind === "answered") return { ...base, step: "question", index: looking.index };
+  const multistep = (question.problem?.parts ?? 0) > 1;
+  return { ...base, step: "question", index: question.index, ...(multistep && { part: question.earlier.length }) };
+}
+
+/** PassageReport is the report of a reading task's passage, under it. */
+function PassageReport(props: { session: Session }) {
+  return <ReportProblem place={{ courseId: props.session.courseId, sessionId: props.session.id, step: "passage" }} />;
+}
+
 /** LookBack shows a step gone through, read only, with the way back to the step now. */
 function LookBack(props: { session: Session; question: Question; target: StepTarget; onBack: () => void }) {
   const target = props.target;
@@ -512,6 +531,7 @@ function LookBack(props: { session: Session; question: Question; target: StepTar
       </View>
       <If when={seen}>{(intro) => (target.kind === "intro" ? <IntroCard intro={intro()} /> : <ExampleCard intro={intro()} />)}</If>
       <If when={answered}>{(shown) => <AnsweredView answered={shown()} />}</If>
+      <ReportProblem place={stepPlace(props.session, props.question, target)} />
       <Actions>
         <Action label={m().backToCurrent} onPress={props.onBack} />
       </Actions>
@@ -633,6 +653,7 @@ function StepsFlow(props: {
                 <Actions>
                   <Action label={shown().example ? m().next : m().gotIt} onPress={advance} />
                 </Actions>
+                <ReportProblem place={stepPlace(session, question, { kind: "intro", knowledgePoint: shown().index })} />
               </Body>
             </>
           )}
@@ -648,6 +669,7 @@ function StepsFlow(props: {
                 <Actions>
                   <Action label={m().gotIt} onPress={advance} />
                 </Actions>
+                <ReportProblem place={stepPlace(session, question, { kind: "example", knowledgePoint: shown().index })} />
               </Body>
             </>
           )}
@@ -786,6 +808,9 @@ function QuestionFlow(props: {
             </Card>
           )}
         </If>
+        <If when={question.passage}>
+          <PassageReport session={props.session} />
+        </If>
         <EarlierParts parts={question.earlier} />
         <If when={reference()}>
           {(shown) => (
@@ -861,6 +886,7 @@ function QuestionFlow(props: {
         <If when={writing && !props.answered()}>
           <WritingFlow session={props.session} question={question} onAnswered={answered} />
         </If>
+        <ReportProblem place={stepPlace(props.session, question)} />
       </Body>
     </>
   );
@@ -1068,12 +1094,14 @@ function QuizFlow(props: {
             mainDisabled={!dirty() && (partBefore || onward === undefined)}
           />
         </Card>
+        <ReportProblem place={stepPlace(session, question)} />
       </Body>
     </>
   );
 }
 
-function ResultItemCard(props: { item: ResultItem; at: number }) {
+/** ResultItemCard is a question of a finished task with the answer given; `report` places its report, none for a guardian. */
+function ResultItemCard(props: { item: ResultItem; at: number; report?: ReportPlace | undefined }) {
   const open = signal(!props.item.correct);
   return (
     <Card>
@@ -1110,6 +1138,7 @@ function ResultItemCard(props: { item: ResultItem; at: number }) {
           </View>
         )}
       </If>
+      <If when={props.report}>{(place) => <ReportProblem place={place()} />}</If>
     </Card>
   );
 }
@@ -1279,6 +1308,13 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
         : result.passed
           ? m().passed
           : m().failed;
+  const itemPlace = (item: ResultItem): ReportPlace => ({
+    courseId: props.session.courseId,
+    sessionId: props.session.id,
+    step: "question",
+    index: item.question,
+    ...(item.part !== undefined && { part: item.part }),
+  });
   // The wrong answers first, open, since they are what is worth a second look.
   const items = [...result.items.entries()].sort(([, a], [, b]) => Number(a.correct) - Number(b.correct));
   const next = async () => {
@@ -1396,9 +1432,16 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
           </Card>
         )}
       </If>
+      <If when={result.passage && !props.guardian}>
+        <PassageReport session={props.session} />
+      </If>
       <If
         when={result.feedback && result.items[0] ? { feedback: result.feedback, item: result.items[0] } : undefined}
-        else={<Each of={items}>{(entry) => <ResultItemCard item={entry()[1]} at={entry()[0]} />}</Each>}
+        else={
+          <Each of={items}>
+            {(entry) => <ResultItemCard item={entry()[1]} at={entry()[0]} report={props.guardian ? undefined : itemPlace(entry()[1])} />}
+          </Each>
+        }
       >
         {(essay) => <EssayVerdict feedback={essay().feedback} item={essay().item} />}
       </If>
