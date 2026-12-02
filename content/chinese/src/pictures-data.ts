@@ -2735,6 +2735,22 @@ export const notDrawn: readonly string[] = [
   "靠边",
   "距离",
   "方向",
+  "往返",
+  "长途",
+  "沿途",
+  "迷路",
+  "路途",
+  "途中",
+  "靠近",
+  "到达",
+  "达到",
+  "随时",
+  "大陆",
+  "沿海",
+  "沿着",
+  "省钱",
+  "民宿",
+  "住宿",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
