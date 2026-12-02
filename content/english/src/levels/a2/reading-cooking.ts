@@ -687,5 +687,143 @@ Two days later, I felt much better. Was it the porridge, or was it my grandma? I
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-egg-fried-rice",
+      title: ["Egg Fried Rice", "蛋炒饭"],
+      body: `Egg fried rice is a famous Chinese dish, and it is one of the best ways to use rice from yesterday. In fact, many cooks say that old rice is better than fresh rice for this dish. Fresh rice is soft and wet, so it sticks together in the pan. Rice from the fridge is drier, so each piece stays separate.
+
+To make it for two people, you need two bowls of cooked rice, two eggs, one green onion, a little oil and some salt. You can also add carrots or small pieces of meat if you like.
+
+First, cut the green onion into small pieces. Break the eggs into a bowl and mix them. Then heat some oil in a pan. When the oil is hot, pour in the eggs. Mix them quickly for a few seconds, until they are almost cooked.
+
+Now add the rice. Use your spoon to break up any big pieces. Cook everything together over high heat for three or four minutes, and keep moving the rice so it does not burn. Add the salt, and finally add the green onion.
+
+Taste it. If it needs more salt, add a little. Then put it in bowls and eat it hot.`,
+      questions: [
+        [
+          ["Why is rice from yesterday better for this dish?", "为什么做这道菜用隔夜饭更好？"],
+          ["It is drier, so each piece stays separate", "它更干，米粒不粘在一起"],
+          [
+            ["It is softer and wetter", "它更软更湿"],
+            ["It tastes sweeter", "它吃起来更甜"],
+          ],
+          ['"Rice from the fridge is drier, so each piece stays separate."', "冰箱里的米饭更干，所以米粒是分开的。"],
+        ],
+        [
+          ["When should you add the rice?", "什么时候加米饭？"],
+          ["After the eggs are almost cooked", "鸡蛋差不多熟了以后"],
+          [
+            ["Before you heat the oil", "热油之前"],
+            ["At the very end, after the onion", "最后，在放葱之后"],
+          ],
+          [
+            '"Mix them quickly for a few seconds, until they are almost cooked. Now add the rice."',
+            "快速翻炒几秒，直到鸡蛋差不多熟了，再加米饭。",
+          ],
+        ],
+        [
+          ["Why should you keep moving the rice?", "为什么要不停地翻动米饭？"],
+          ["So it does not burn", "免得炒煳"],
+          [
+            ["So it becomes soft", "让它变软"],
+            ["So the eggs stay separate", "让鸡蛋保持分开"],
+          ],
+          ['"Keep moving the rice so it does not burn."', "不停地翻动米饭，免得炒煳。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-pizza-night",
+      title: ["Pizza Night", "披萨之夜"],
+      body: `Every Friday evening is pizza night in our house. But we do not order pizza from a restaurant. We make it ourselves.
+
+Dad buys two large, round, flat breads from the supermarket. Then everyone helps. My job is the tomato sauce. I put tomatoes, a little garlic, salt and oil into a pan and cook them for ten minutes, until the sauce is thick. My sister cuts the vegetables: green peppers, onions and corn. Dad cuts the cheese and some meat.
+
+Next, I spread the sauce over the bread with a spoon. Not too much, or the pizza will get wet. Then we put the cheese on top, and after that the vegetables and meat. My sister always makes a smiling face with her peppers.
+
+Dad puts the pizzas in a hot oven for about twelve minutes. We watch through the glass as the cheese melts and turns light brown. The whole kitchen smells wonderful.
+
+Pizza first came from Italy, from a city called Naples. Today, people eat it all over the world, and every country has its own ideas.
+
+When it is ready, Dad cuts each pizza into eight pieces, and we eat them in front of a film. It is my favorite night of the week.`,
+      names: ["Italy", "Naples"],
+      questions: [
+        [
+          ["What is the job of the writer?", "作者负责做什么？"],
+          ["Making the tomato sauce", "做番茄酱"],
+          [
+            ["Cutting the vegetables", "切蔬菜"],
+            ["Cutting the cheese and meat", "切奶酪和肉"],
+          ],
+          ['"My job is the tomato sauce."', "我负责做番茄酱。"],
+        ],
+        [
+          ["Why should you not put too much sauce on the bread?", "为什么面饼上不要放太多酱？"],
+          ["The pizza will get wet", "披萨会变湿"],
+          [
+            ["The cheese will not melt", "奶酪不会化"],
+            ["The pizza will be too sweet", "披萨会太甜"],
+          ],
+          ['"Not too much, or the pizza will get wet."', "别放太多，否则披萨会变湿。"],
+        ],
+        [
+          ["Where did pizza first come from?", "披萨最早来自哪里？"],
+          ["Naples, in Italy", "意大利的那不勒斯"],
+          [
+            ["A supermarket in China", "中国的一家超市"],
+            ["A restaurant in London", "伦敦的一家餐馆"],
+          ],
+          ['"Pizza first came from Italy, from a city called Naples."', "披萨最早来自意大利一座叫那不勒斯的城市。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-story-of-chopsticks",
+      title: ["The Story of Chopsticks", "筷子的故事"],
+      body: `Many millions of people use chopsticks every day. They are simple: just two thin sticks. But they have a very long history.
+
+People in China have used chopsticks for more than three thousand years. At first, people used them for cooking, not for eating. Long sticks were useful for taking food out of hot pots and boiling water without burning your fingers.
+
+Later, people began to cut food into small pieces before cooking. Small pieces were easy to pick up with chopsticks, so people started to eat with them too.
+
+From China, chopsticks went to other countries in Asia, such as Japan, Korea and Vietnam. Each country has its own style. Chinese chopsticks are usually long. Japanese chopsticks are often shorter. In Korea, many people use flat chopsticks made of metal.
+
+There are some rules about chopsticks. In China and Japan, you should not stand your chopsticks straight up in a bowl of rice, because it reminds people of the dead. It is also not polite to hit your bowl with them or to point at people with them.
+
+Using chopsticks takes practice. If you are learning, hold them near the top, keep one stick still and move only the other one. Soon it will be easy!`,
+      names: ["Asia", "Korea", "Vietnam"],
+      questions: [
+        [
+          ["What did people first use chopsticks for?", "人们最初用筷子做什么？"],
+          ["For cooking", "做饭"],
+          [
+            ["For writing", "写字"],
+            ["For playing music", "演奏音乐"],
+          ],
+          ['"At first, people used them for cooking, not for eating."', "起初，人们用它们来做饭，而不是吃饭。"],
+        ],
+        [
+          ["What kind of chopsticks do many people in Korea use?", "很多韩国人用什么样的筷子？"],
+          ["Flat chopsticks made of metal", "金属做的扁筷子"],
+          [
+            ["Very long wooden chopsticks", "很长的木筷子"],
+            ["Chopsticks made of glass", "玻璃做的筷子"],
+          ],
+          ['"In Korea, many people use flat chopsticks made of metal."', "在韩国，很多人用金属做的扁筷子。"],
+        ],
+        [
+          ["Why should you not stand chopsticks straight up in a bowl of rice?", "为什么不应该把筷子竖插在米饭里？"],
+          ["It reminds people of the dead", "会让人联想到逝者"],
+          [
+            ["The rice will get cold", "米饭会变凉"],
+            ["The chopsticks will break", "筷子会断"],
+          ],
+          [
+            '"You should not stand your chopsticks straight up in a bowl of rice, because it reminds people of the dead."',
+            "不要把筷子竖插在米饭里，因为这会让人联想到逝者。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

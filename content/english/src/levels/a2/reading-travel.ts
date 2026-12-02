@@ -698,5 +698,148 @@ The new room was on the top floor. It was much bigger, and it had a large window
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-three-days-in-xian",
+      title: ["Three Days in Xi'an", "西安三日"],
+      body: `During the summer holiday, Yang Fan and his parents spent three days in Xi'an. It is one of the oldest cities in China. For more than a thousand years, it was the capital for many Chinese kings and emperors.
+
+On the first day, they went to see the Terracotta Warriors. These are thousands of soldiers made of baked earth. They were made more than two thousand years ago for the first emperor of China. People forgot about them for a long time. Then, in 1974, some farmers were digging for water when they found pieces of a soldier. Yang Fan was surprised that every soldier had a different face.
+
+On the second day, they rode bikes on the old city wall. The wall goes all the way around the center of the city, and it is about fourteen kilometers long. It is so wide that people can ride bikes on top of it.
+
+On the last evening, they walked down a busy food street. Yang Fan tried many local snacks, like meat in hot bread and cold noodles. He ate so much that he could not finish his dinner.
+
+On the train home, Yang Fan wrote in his diary: "Xi'an is like a history book that you can walk inside."`,
+      names: ["Yang", "Fan", "Xi'an", "Terracotta", "Warriors"],
+      questions: [
+        [
+          ["Who found the first pieces of the soldiers in 1974?", "1974年是谁发现了兵马俑的第一批碎片？"],
+          ["Some farmers who were digging for water", "一些打井找水的农民"],
+          [
+            ["Some scientists from a museum", "博物馆的一些科学家"],
+            ["The first emperor of China", "中国的第一位皇帝"],
+          ],
+          [
+            '"In 1974, some farmers were digging for water when they found pieces of a soldier."',
+            "1974年，一些农民挖地找水时发现了陶俑的碎片。",
+          ],
+        ],
+        [
+          ["What surprised Yang Fan about the soldiers?", "兵马俑的什么让杨帆感到惊讶？"],
+          ["Every soldier had a different face", "每个兵俑的脸都不一样"],
+          [
+            ["The soldiers were made of gold", "兵俑是金子做的"],
+            ["The soldiers were very small", "兵俑非常小"],
+          ],
+          ['"Yang Fan was surprised that every soldier had a different face."', "杨帆惊讶地发现每个兵俑的脸都不一样。"],
+        ],
+        [
+          ["What did they do on the second day?", "第二天他们做了什么？"],
+          ["They rode bikes on the old city wall", "在古城墙上骑自行车"],
+          [
+            ["They walked down a food street", "逛一条美食街"],
+            ["They took a train home", "坐火车回家"],
+          ],
+          ['"On the second day, they rode bikes on the old city wall."', "第二天，他们在古城墙上骑自行车。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-staying-with-a-host-family",
+      title: ["Staying with a Host Family", "住寄宿家庭"],
+      body: `Last summer, Chen Jie spent three weeks in England. She went to an English school in the mornings, and she lived with a host family. A host family is a family that welcomes a student from another country into their home.
+
+Her host family were the Browns: Mr. and Mrs. Brown and their two children, Sophie and Harry. On the first day, Chen Jie was very nervous. But Mrs. Brown gave her a big smile and said, "Welcome! Make yourself at home."
+
+Some things were different. Dinner was at six o'clock, much earlier than at home. The family drank tea with milk in it, which Chen Jie had never tried. And everyone said "sorry" all the time, even when it was not their mistake!
+
+The children spoke too fast. But Chen Jie did not give up. She asked them to repeat things, and she learned new words every day.
+
+One evening, she cooked dinner for the family: dumplings and tomato and egg. Harry ate twelve dumplings, and Mrs. Brown asked for the recipe.
+
+When it was time to leave, Sophie cried. Now Chen Jie and the Browns talk online every month. "I went to England to learn English," Chen Jie says. "But I also found a second family."`,
+      names: ["Chen", "Jie", "Brown", "Browns", "Sophie", "Harry"],
+      questions: [
+        [
+          ["What is a host family?", "什么是寄宿家庭？"],
+          ["A family that welcomes a student from another country into their home", "接待外国学生住进家里的家庭"],
+          [
+            ["A family that runs a hotel", "经营旅馆的家庭"],
+            ["The family of an English teacher", "英语老师的家庭"],
+          ],
+          [
+            '"A host family is a family that welcomes a student from another country into their home."',
+            "寄宿家庭就是接待外国学生住到自己家里的家庭。",
+          ],
+        ],
+        [
+          ["What was different for Chen Jie in England?", "在英国，陈洁觉得什么不一样？"],
+          ["Dinner was much earlier, and people drank tea with milk", "晚饭早得多，人们喝加奶的茶"],
+          [
+            ["Nobody ever said sorry", "从来没人说对不起"],
+            ["The family ate dumplings every day", "那家人天天吃饺子"],
+          ],
+          [
+            '"Dinner was at six o\'clock, much earlier than at home. The family drank tea with milk in it."',
+            "晚饭六点就吃，比在家早得多。那家人喝加了奶的茶。",
+          ],
+        ],
+        [
+          ["What did Chen Jie do when the children spoke too fast?", "孩子们说话太快时陈洁怎么做？"],
+          ["She asked them to repeat things", "她请他们再说一遍"],
+          [
+            ["She stopped talking to them", "她不再和他们说话"],
+            ["She went back to China", "她回中国了"],
+          ],
+          ['"But Chen Jie did not give up. She asked them to repeat things."', "但陈洁没有放弃，她请他们再说一遍。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-night-on-the-train",
+      title: ["A Night on the Train", "火车上的一夜"],
+      body: `Last winter, Li Na and her mother took a night train from Beijing to Shanghai. It was the first time that Li Na slept on a train.
+
+The train left at eight in the evening. Their room was very small, with four beds, two on each side, one above the other. Li Na had the top bed. She had to climb a little ladder to get there. Below her, an old man was reading a newspaper, and across from her, a young woman was already asleep.
+
+Each bed had a small light. There was a table by the window with a bottle of hot water. Her mother made two cups of tea, and they watched the dark fields go past.
+
+At first, Li Na could not sleep. The train moved from side to side, and it made a soft sound again and again. But after a while, the sound was like music, and she fell asleep.
+
+When she woke up, it was light outside. The train was already near Shanghai. She had traveled more than one thousand kilometers in her sleep!
+
+"Why do people still take night trains when there are fast trains?" she asked. "Because you save one night in a hotel," her mother said with a smile.`,
+      names: ["Li", "Na", "Beijing", "Shanghai"],
+      glossed: ["ladder"],
+      questions: [
+        [
+          ["Where was the bed of Li Na?", "李娜的床在哪里？"],
+          ["On the top", "在上铺"],
+          [
+            ["Next to the door", "在门旁边"],
+            ["Under the table", "在桌子下面"],
+          ],
+          ['"Li Na had the top bed. She had to climb a little ladder to get there."', "李娜睡上铺，她得爬一个小梯子才能上去。"],
+        ],
+        [
+          ["Why could Li Na not sleep at first?", "李娜起初为什么睡不着？"],
+          ["The train moved and made a sound", "火车晃动并发出声响"],
+          [
+            ["The old man was talking loudly", "老人大声说话"],
+            ["The light did not go off", "灯一直没关"],
+          ],
+          ['"The train moved from side to side, and it made a soft sound again and again."', "火车左右摇晃，一遍遍发出轻柔的声音。"],
+        ],
+        [
+          ["Why do people still take night trains, according to her mother?", "妈妈说为什么人们还坐夜车？"],
+          ["They save one night in a hotel", "可以省一晚住酒店的钱"],
+          [
+            ["Night trains are faster", "夜车更快"],
+            ["Night trains have better food", "夜车的饭菜更好"],
+          ],
+          ['"Because you save one night in a hotel," her mother said with a smile.', "妈妈笑着说：“因为能省下一晚住酒店的钱。”"],
+        ],
+      ],
+    }),
   ],
 };

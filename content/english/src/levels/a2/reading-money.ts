@@ -680,5 +680,152 @@ Now I check my account online with my parents every month. Every time I save mon
         ],
       ],
     }),
+    passage({
+      id: "a2-money-needs-and-wants",
+      title: ["Needs and Wants", "需要和想要"],
+      body: `Lily is eleven. Last month, she wanted to buy the new shoes that all her friends were wearing. They cost ninety dollars. Her old shoes were fine, but they were not in fashion. Her mom said, "Let's talk about needs and wants."
+
+A need is something that you must have to live a safe and healthy life. Food, water, a home, clothes for the weather and medicine when you are ill are all needs. A want is something that is nice to have, but you can live without it. Toys, candy, video games and expensive shoes are wants.
+
+Sometimes the same thing can be both. You need shoes, but you do not need the most expensive ones.
+
+Families have to pay for their needs first. Only then can they use the money that is left for wants. If people spend too much on wants, they may not have enough money for important things later.
+
+Lily thought about it. She decided to keep her old shoes and to save part of her pocket money. "If I still want those shoes in three months," she said, "I will buy them with my own money."
+
+Three months later, the shoes were not in fashion any more. Lily was glad that she had waited.`,
+      names: ["Lily"],
+      questions: [
+        [
+          ["What is a need, according to the text?", "根据文章，什么是“需要”？"],
+          ["Something you must have to live a safe and healthy life", "为了安全健康地生活而必须有的东西"],
+          [
+            ["Something all your friends have", "你所有朋友都有的东西"],
+            ["Something that is very expensive", "非常贵的东西"],
+          ],
+          ['"A need is something that you must have to live a safe and healthy life."', "“需要”是为了安全健康地生活而必须有的东西。"],
+        ],
+        [
+          ["Which of these is a want?", "下面哪一个属于“想要”？"],
+          ["A video game", "一款电子游戏"],
+          [
+            ["Medicine when you are ill", "生病时的药"],
+            ["Water", "水"],
+          ],
+          ['"Toys, candy, video games and expensive shoes are wants."', "玩具、糖果、电子游戏和昂贵的鞋子都是“想要”。"],
+        ],
+        [
+          ["Why was Lily glad that she had waited?", "为什么莉莉很庆幸自己等了等？"],
+          ["The shoes were not in fashion any more", "那双鞋已经不流行了"],
+          [
+            ["The shoes became much cheaper", "那双鞋便宜多了"],
+            ["Her mom bought the shoes for her", "妈妈给她买了那双鞋"],
+          ],
+          [
+            '"Three months later, the shoes were not in fashion any more. Lily was glad that she had waited."',
+            "三个月后，那双鞋不再流行了，莉莉很庆幸自己等了等。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-why-prices-change",
+      title: ["Why Prices Change", "价格为什么会变"],
+      body: `In January, Mia went to the market with her dad. She wanted strawberries, but a small box cost eight dollars. In June, they went back. Now a big box cost only three dollars. "Why is the price so different?" Mia asked.
+
+Her dad explained. "In June, it is strawberry season. Many farms are picking strawberries at the same time, so there are lots of them at the market. The shops want to sell them before they go bad, so the price goes down.
+
+"In January, it is cold. Strawberries must grow in warm houses made of glass or plastic, or they must come from far away by plane or truck. That costs more money. There are not many strawberries, but people still want them. So the price goes up."
+
+This is one of the most important rules of money. When there is a lot of something and not many people want it, the price usually goes down. When there is not much of something and many people want it, the price usually goes up.
+
+Mia saw this everywhere. Hotel rooms are more expensive during holidays, when many people want to travel. And umbrellas cost more on rainy days.
+
+"So the best time to buy something," Mia said, "is when nobody else wants it!"`,
+      names: ["Mia"],
+      questions: [
+        [
+          ["Why are strawberries cheap in June?", "为什么草莓六月便宜？"],
+          ["Many farms pick them at the same time, so there are lots of them", "许多农场同时采摘，草莓很多"],
+          [
+            ["Nobody wants to eat strawberries in June", "六月没人想吃草莓"],
+            ["They come from far away by plane", "它们是坐飞机从远方运来的"],
+          ],
+          [
+            '"Many farms are picking strawberries at the same time, so there are lots of them at the market."',
+            "许多农场同时在摘草莓，所以市场上草莓很多。",
+          ],
+        ],
+        [
+          ["What usually happens when there is not much of something and many people want it?", "某样东西少而想要的人多时，通常会怎样？"],
+          ["The price goes up", "价格上涨"],
+          [
+            ["The price goes down", "价格下降"],
+            ["The shops stop selling it", "商店不再卖它"],
+          ],
+          [
+            '"When there is not much of something and many people want it, the price usually goes up."',
+            "东西少而想要的人多时，价格通常会上涨。",
+          ],
+        ],
+        [
+          ["Why are hotel rooms more expensive during holidays?", "为什么假期时酒店房间更贵？"],
+          ["Many people want to travel then", "那时很多人想去旅行"],
+          [
+            ["Hotels are cleaner during holidays", "假期时酒店更干净"],
+            ["Hotels have more rooms during holidays", "假期时酒店房间更多"],
+          ],
+          ['"Hotel rooms are more expensive during holidays, when many people want to travel."', "假期时很多人想旅行，所以酒店房间更贵。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-a-present-for-fifty-yuan",
+      title: ["A Present for Fifty Yuan", "五十元的礼物"],
+      body: `The birthday of Grandma was next Saturday, and Hu Bin wanted to buy her a present. He had fifty yuan from his pocket money.
+
+First, he went to the shopping center. He saw a beautiful scarf, but it cost two hundred yuan. A small box of chocolates cost eighty. Even a pretty cup cost sixty-five. Hu Bin felt sad. "Fifty yuan is not enough for anything," he told his mother.
+
+"Think about what Grandma really likes," his mother said. "A present does not have to be expensive."
+
+Grandma loved flowers. She loved old photos. And she always said she wanted to spend more time with her grandson.
+
+So he made a plan. He spent twenty yuan on a small plant with yellow flowers at the market. Then he spent fifteen yuan on printing ten old family photos and five yuan on a simple notebook. He put the photos in the notebook and wrote a short story under each one. With the last ten yuan, he bought two bus tickets.
+
+On Saturday, he gave Grandma the plant and the photo book. "These are for us," he said. "Let us go to the park together, just you and me."
+
+Grandma almost cried. "This is the best present I have ever had," she said.`,
+      names: ["Hu", "Bin"],
+      glossed: ["yuan"],
+      questions: [
+        [
+          ["How much money did Hu Bin have?", "胡斌有多少钱？"],
+          ["Fifty yuan", "五十元"],
+          [
+            ["Eighty yuan", "八十元"],
+            ["Two hundred yuan", "两百元"],
+          ],
+          ['"He had fifty yuan from his pocket money."', "他的零花钱有五十元。"],
+        ],
+        [
+          ["What advice did his mother give him?", "妈妈给了他什么建议？"],
+          ["Think about what Grandma really likes", "想想奶奶真正喜欢什么"],
+          [
+            ["Buy the cheapest thing in the shop", "买店里最便宜的东西"],
+            ["Save more money first", "先多攒点钱"],
+          ],
+          ['"Think about what Grandma really likes," his mother said.', "妈妈说：“想想奶奶真正喜欢什么。”"],
+        ],
+        [
+          ["What did Hu Bin buy with the last ten yuan?", "胡斌用最后十元买了什么？"],
+          ["Two bus tickets", "两张公交车票"],
+          [
+            ["A box of chocolates", "一盒巧克力"],
+            ["A cup", "一个杯子"],
+          ],
+          ['"With the last ten yuan, he bought two bus tickets."', "他用最后十元买了两张公交车票。"],
+        ],
+      ],
+    }),
   ],
 };

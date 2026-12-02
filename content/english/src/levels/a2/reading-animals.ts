@@ -692,5 +692,152 @@ A guide dog usually works for seven or eight years. Then it stops working and li
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-how-bats-find-food-in-the-dark",
+      title: ["How Bats Find Food in the Dark", "蝙蝠怎样在黑暗中找食物"],
+      body: `Bats are the only animals with fur that can really fly. Most bats sleep during the day, hanging by their feet in caves or trees. At night, they come out to look for food. Many bats eat insects, and one bat can eat hundreds of insects in an hour.
+
+But how do they find tiny insects in the dark? They use their ears, not their eyes.
+
+As a bat flies, it makes very high sounds. These sounds are so high that people cannot hear them. When the sounds hit something, like a tree or an insect, they come back to the bat. The bat listens to the sounds that come back. From them, it can tell where things are, how big they are and even which way they are moving. This helps it catch an insect in the air, even when it is very dark.
+
+Some people think that bats are blind. This is not true. Bats can see, but at night their ears are more useful than their eyes.
+
+Bats are very helpful to people. They eat many insects that eat the plants of farmers. Some bats that eat fruit also help new trees to grow, because they drop seeds in new places.`,
+      questions: [
+        [
+          ["When do most bats look for food?", "大多数蝙蝠什么时候找食物？"],
+          ["At night", "在夜里"],
+          [
+            ["In the morning", "在早上"],
+            ["At noon", "在中午"],
+          ],
+          ['"At night, they come out to look for food."', "夜里它们出来找食物。"],
+        ],
+        [
+          ["How does a bat know where an insect is?", "蝙蝠怎样知道虫子在哪里？"],
+          ["It listens to its own high sounds when they come back", "它听自己发出的高音传回来的声音"],
+          [
+            ["It sees the insect with its big eyes", "它用大眼睛看见虫子"],
+            ["It smells the insect from far away", "它从远处闻到虫子"],
+          ],
+          [
+            '"When the sounds hit something ... they come back to the bat. The bat listens to the sounds that come back."',
+            "声音碰到东西后会传回蝙蝠那里，蝙蝠就听这些传回来的声音。",
+          ],
+        ],
+        [
+          ["How do some fruit bats help new trees grow?", "一些吃果子的蝙蝠怎样帮助新树生长？"],
+          ["They drop seeds in new places", "它们把种子带到新地方"],
+          [
+            ["They eat the insects on the trees", "它们吃树上的虫子"],
+            ["They sleep in the trees", "它们睡在树上"],
+          ],
+          [
+            '"Some bats that eat fruit also help new trees to grow, because they drop seeds in new places."',
+            "一些吃果子的蝙蝠还能帮新树生长，因为它们会把种子撒到新地方。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-clever-dolphins",
+      title: ["Clever Dolphins", "聪明的海豚"],
+      body: `Dolphins live in seas and in some rivers. They look like fish, but they are not fish. They need air, so they come up to the top of the water to take a breath through a hole on top of their heads. Mothers feed their babies with milk.
+
+Dolphins are some of the cleverest animals in the world. They have big brains, and they can learn quickly. Scientists have found many interesting things about them.
+
+Dolphins live in groups and work together. Some groups catch fish as a team. They swim around a group of fish in a circle, so the fish cannot get away. Then they take turns to eat.
+
+Dolphins talk to each other with many different sounds. Each dolphin has its own special sound, like a name. Other dolphins use this sound to call it.
+
+Some dolphins even use tools. In one part of Australia, some dolphins put soft things from the sea floor on their noses. This protects their noses when they look for food in the sand.
+
+Dolphins can also recognize themselves in a mirror. Very few animals can do this.
+
+Today, some dolphins are in danger because of plastic and dirty water in the sea. We need to keep our seas clean to protect them.`,
+      questions: [
+        [
+          ["How do dolphins get air?", "海豚怎样获得空气？"],
+          ["They breathe through a hole on top of their heads", "它们通过头顶的一个孔呼吸"],
+          [
+            ["They get air from the water like fish", "它们像鱼一样从水里获得空气"],
+            ["They never need air", "它们从不需要空气"],
+          ],
+          [
+            '"They come up to the top of the water to take a breath through a hole on top of their heads."',
+            "它们游到水面，用头顶的孔呼吸。",
+          ],
+        ],
+        [
+          ["How do some dolphins catch fish as a team?", "一些海豚怎样合作捕鱼？"],
+          ["They swim around the fish in a circle", "它们围着鱼群游成一个圈"],
+          [
+            ["They wait on the sand", "它们在沙子上等待"],
+            ["They use their special names", "它们用自己特别的名字"],
+          ],
+          ['"They swim around a group of fish in a circle, so the fish cannot get away."', "它们绕着鱼群游成一圈，鱼就逃不掉了。"],
+        ],
+        [
+          ["Why do some dolphins in Australia put things on their noses?", "澳大利亚的一些海豚为什么在鼻子上放东西？"],
+          ["To protect their noses when they look for food in the sand", "在沙子里找食物时保护鼻子"],
+          [
+            ["To look beautiful to other dolphins", "让自己在别的海豚眼里更好看"],
+            ["To call their friends", "呼唤朋友"],
+          ],
+          ['"This protects their noses when they look for food in the sand."', "这样在沙子里找食物时能保护它们的鼻子。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-sea-turtles-come-home",
+      title: ["Sea Turtles Come Home", "海龟回家"],
+      body: `Sea turtles are some of the oldest animals on Earth. There are seven types of sea turtle.
+
+Sea turtles spend almost all their lives in the water. They can swim thousands of kilometers across the ocean. But female turtles do one very strange thing. When they are ready to lay eggs, many of them swim back to the same beach where they were born, even after twenty or thirty years. Scientists think they can feel the earth around them, a little like a map, and use this to find their way home.
+
+The mother turtle comes out of the sea at night. She digs a hole in the sand with her back legs, lays about one hundred eggs, covers them and goes back to the sea. She never sees her babies.
+
+About two months later, the baby turtles come out of the eggs. They are smaller than your hand. They run to the sea as fast as they can, often at night. Birds, crabs and fish try to catch them, so only a few grow up.
+
+Today, most types of sea turtle are in danger. Plastic in the sea, boats and bright lights on beaches all hurt them. In many places, people now protect the beaches where turtles lay their eggs.`,
+      names: ["Earth"],
+      glossed: ["female", "crabs"],
+      questions: [
+        [
+          ["Where do many female sea turtles lay their eggs?", "许多雌海龟在哪里产卵？"],
+          ["On the same beach where they were born", "在它们出生的那片海滩上"],
+          [
+            ["In the middle of the ocean", "在大洋中间"],
+            ["In rivers far from the sea", "在离海很远的河里"],
+          ],
+          [
+            '"Many of them swim back to the same beach where they were born, even after twenty or thirty years."',
+            "它们中的许多会游回自己出生的那片海滩，哪怕已经过了二三十年。",
+          ],
+        ],
+        [
+          ["How many eggs does a mother turtle lay?", "一只海龟妈妈产多少卵？"],
+          ["About one hundred", "大约一百个"],
+          [
+            ["About ten", "大约十个"],
+            ["About one thousand", "大约一千个"],
+          ],
+          [
+            '"She digs a hole in the sand with her back legs, lays about one hundred eggs, covers them and goes back to the sea."',
+            "她用后腿在沙里挖个坑，产下大约一百个卵，盖好后回到海里。",
+          ],
+        ],
+        [
+          ["Why do only a few baby turtles grow up?", "为什么只有少数小海龟能长大？"],
+          ["Birds, crabs and fish try to catch them", "鸟、螃蟹和鱼都想抓它们"],
+          [
+            ["Their mothers do not feed them", "它们的妈妈不喂它们"],
+            ["They cannot swim", "它们不会游泳"],
+          ],
+          ['"Birds, crabs and fish try to catch them, so only a few grow up."', "鸟、螃蟹和鱼都想抓它们，所以只有少数能长大。"],
+        ],
+      ],
+    }),
   ],
 };

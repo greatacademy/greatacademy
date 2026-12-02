@@ -689,5 +689,152 @@ My favorite job is helping my grandpa with the red paper. He writes the words wi
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-thanksgiving",
+      title: ["Thanksgiving", "感恩节"],
+      body: `Thanksgiving is a big holiday in the United States. It is on the fourth Thursday of November. Canada has it too, but in October.
+
+The holiday is a time to say thank you for good things in life, like family, friends, food and health. Many people say it started in 1621. People from England had just come to America. Their first year was very hard. Then they got their food in from the fields. They shared a big meal with the local Native American people who had helped them.
+
+Today, it is a time for families to be together. Many people travel a long way to go home, so airports and roads are very busy. The most important part of the day is a big dinner. The main dish is usually a turkey. This is a large bird that is cooked in the oven. People also eat potatoes, vegetables, bread and a sweet pie.
+
+Before they eat, some families go around the table, and each person says one thing that they want to say thank you for.
+
+After dinner, many families watch American football on TV. In New York, there is also a big parade. It has huge balloons in the shape of cartoon animals.`,
+      names: ["Thanksgiving", "United", "States", "Native", "New", "York"],
+      glossed: ["turkey"],
+      questions: [
+        [
+          ["When is Thanksgiving in the United States?", "美国的感恩节在什么时候？"],
+          ["On the fourth Thursday of November", "十一月的第四个星期四"],
+          [
+            ["On the first Monday of October", "十月的第一个星期一"],
+            ["On the last day of December", "十二月的最后一天"],
+          ],
+          ['"It is on the fourth Thursday of November."', "它在十一月的第四个星期四。"],
+        ],
+        [
+          ["What is the main dish of the Thanksgiving dinner?", "感恩节晚餐的主菜是什么？"],
+          ["A turkey cooked in the oven", "烤火鸡"],
+          [
+            ["Fish and rice", "鱼和米饭"],
+            ["A big chocolate cake", "一个大巧克力蛋糕"],
+          ],
+          [
+            '"The main dish is usually a turkey. This is a large bird that is cooked in the oven."',
+            "主菜通常是火鸡，一种放在烤箱里烤的大鸟。",
+          ],
+        ],
+        [
+          ["What do some families do before they eat?", "有些家庭吃饭前做什么？"],
+          ["Each person says one thing they want to say thank you for", "每人说一件想要感谢的事"],
+          [
+            ["They watch a football game", "看一场橄榄球赛"],
+            ["They go to the parade", "去看游行"],
+          ],
+          ['"Each person says one thing that they want to say thank you for."', "每个人说一件自己想感谢的事。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-diwali-the-festival-of-lights",
+      title: ["Diwali, the Festival of Lights", "排灯节"],
+      body: `Diwali is one of the most important festivals in India. It is often called the festival of lights. It comes in October or November. It goes on for five days.
+
+At Diwali, people remember that light wins over dark. Good wins over bad. Before the festival, families clean their homes and buy new clothes. They also make pretty pictures on the ground near the door. They use flowers and sand of many colors.
+
+In the evening, people put many small lamps that burn oil around their houses. The streets and houses shine with thousands of little lights. There are also lots of fireworks, and the sky is full of noise and color.
+
+Diwali is also a time for sweet food. Families make or buy many sweet snacks. They give them to friends and neighbors as gifts. They visit each other and eat big meals together.
+
+Many people from India live in other countries. They have Diwali there too. So today you can see Diwali lights in cities like London and Singapore.
+
+Go to India at Diwali, and you will see how bright a city can be at night. It is like a sky full of stars.`,
+      names: ["Diwali", "Singapore"],
+      questions: [
+        [
+          ["Why is Diwali called the festival of lights?", "为什么排灯节被称为光明节？"],
+          ["People put many small lamps around their houses", "人们在房子周围点上许多小油灯"],
+          [
+            ["It is in the middle of summer", "它在盛夏"],
+            ["People turn on every light in the city", "人们打开城里所有的灯"],
+          ],
+          [
+            '"In the evening, people put many small lamps that burn oil around their houses."',
+            "晚上，人们在房子周围放上许多点着油的小灯。",
+          ],
+        ],
+        [
+          ["What do families do before the festival?", "节日前各家做什么？"],
+          ["Clean their homes and buy new clothes", "打扫房子、买新衣服"],
+          [
+            ["Travel to London", "去伦敦旅行"],
+            ["Plant flowers in the garden", "在花园里种花"],
+          ],
+          ['"Before the festival, families clean their homes and buy new clothes."', "节日前，各家打扫房子、买新衣服。"],
+        ],
+        [
+          ["What do families give to friends and neighbors?", "各家送给朋友和邻居什么？"],
+          ["Sweet snacks", "甜点心"],
+          [
+            ["Small lamps", "小油灯"],
+            ["New clothes", "新衣服"],
+          ],
+          [
+            '"Families make or buy many sweet snacks. They give them to friends and neighbors as gifts."',
+            "各家做或买许多甜点心，作为礼物送给朋友和邻居。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-ice-and-snow-festival",
+      title: ["The Ice and Snow Festival", "冰雪节"],
+      body: `Every winter, the city of Harbin in the far north of China becomes a city of ice. Its Ice and Snow Festival is one of the biggest in the world. It started in 1985, and it usually opens in early January.
+
+Winters in Harbin are very cold. The temperature is often below minus twenty degrees. That is perfect for building with ice.
+
+The ice comes from the Songhua River, which runs through the city. In December, the river is frozen. Workers cut huge blocks of ice out of it. Then artists use the blocks to make amazing things. There are castles, towers, bridges and copies of famous places.
+
+The most beautiful time to visit is at night. Inside the ice, there are thousands of lights. They are red, blue, green and yellow. The whole city of ice shines.
+
+People can do many other things too. They can go down long ice slides and play on the frozen river. They can look at huge pictures made of snow.
+
+If you go, wear very warm clothes, two pairs of socks and a good hat. And keep your phone warm in your pocket, because the cold can kill the battery in minutes!`,
+      names: ["Harbin", "Songhua"],
+      glossed: ["minus", "slides"],
+      questions: [
+        [
+          ["When did the Harbin Ice and Snow Festival start?", "哈尔滨冰雪节是哪一年开始的？"],
+          ["In 1985", "1985年"],
+          [
+            ["In 1958", "1958年"],
+            ["In 2005", "2005年"],
+          ],
+          ['"It started in 1985, and it usually opens in early January."', "它始于1985年，通常在一月初开幕。"],
+        ],
+        [
+          ["Where does the ice come from?", "冰从哪里来？"],
+          ["The Songhua River", "松花江"],
+          [
+            ["The sea", "大海"],
+            ["Machines in a factory", "工厂里的机器"],
+          ],
+          ['"The ice comes from the Songhua River, which runs through the city."', "冰取自流经这座城市的松花江。"],
+        ],
+        [
+          ["Why should visitors keep their phones in their pockets?", "游客为什么要把手机放在口袋里？"],
+          ["The cold can kill the battery", "寒冷会让电池没电"],
+          [
+            ["Taking photos is not allowed", "不允许拍照"],
+            ["The phones might fall into the river", "手机可能掉进江里"],
+          ],
+          [
+            '"Keep your phone warm in your pocket, because the cold can kill the battery in minutes!"',
+            "把手机放在口袋里保暖，因为寒冷几分钟就能让电池耗尽！",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -697,5 +697,150 @@ When my game finally worked, I felt like an inventor. My little brother played i
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-paying-with-a-phone",
+      title: ["Paying with a Phone", "用手机付钱"],
+      body: `In many cities in China today, people seldom use cash. Instead, they pay with their phones. You can pay for almost anything this way: food at a market, a bus ticket, a meal in a restaurant or a bike to ride.
+
+How does it work? Most shops have a small black and white square called a QR code. The customer opens a money app on the phone and holds the camera over the square. Then the customer types in the price and a password, and the money moves from the bank account of the customer to the shop. It takes only a few seconds.
+
+Sometimes it works the other way. The customer shows a code on the phone, and the cashier reads it with a machine.
+
+Paying with a phone is fast and easy. You do not need to carry a wallet or count change.
+
+But there are some problems too. Some old people do not have phones like this, or they find the apps hard to use. So it is important that shops still take cash. Also, if your phone is lost or the battery is dead, you cannot pay. And you must keep your password secret, so that nobody else can use your money.`,
+      glossed: ["QR", "code"],
+      questions: [
+        [
+          ["What do most shops have for phone payment?", "大多数商店用什么来收手机付款？"],
+          ["A small black and white square called a QR code", "一个叫二维码的黑白小方块"],
+          [
+            ["A big screen on the wall", "墙上的一个大屏幕"],
+            ["A box of coins", "一盒硬币"],
+          ],
+          ['"Most shops have a small black and white square called a QR code."', "大多数商店都有一个叫二维码的黑白小方块。"],
+        ],
+        [
+          ["How long does paying with a phone take?", "用手机付钱需要多长时间？"],
+          ["Only a few seconds", "只要几秒钟"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["A whole day", "一整天"],
+          ],
+          ['"It takes only a few seconds."', "只需要几秒钟。"],
+        ],
+        [
+          ["Why is it important that shops still take cash?", "为什么商店仍然收现金很重要？"],
+          ["Some old people find the apps hard to use", "有些老人觉得这些应用很难用"],
+          [
+            ["Cash is faster than phones", "现金比手机快"],
+            ["Phones cannot pay for food", "手机不能买食物"],
+          ],
+          [
+            '"Some old people do not have phones like this, or they find the apps hard to use. So it is important that shops still take cash."',
+            "有些老人没有这样的手机，或者觉得应用很难用，所以商店仍收现金很重要。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-a-robot-that-cleans-floors",
+      title: ["A Robot That Cleans Floors", "扫地机器人"],
+      body: `Last month, Liu Ming and his family bought a robot that cleans floors. It is round and flat, like a big plate, and it can go under beds and sofas.
+
+Every morning at ten o'clock, when everyone is at school or work, the robot starts by itself. It moves slowly around each room and picks up hair and bits of food from the floor.
+
+How does it know where to go? It has a small camera. It knows when it is near a wall, a chair or the stairs. So it does not fall down the stairs. After a few days, it makes a map of the apartment, so it can clean faster.
+
+When its battery is low, it goes back to its home by itself and charges.
+
+The robot is very useful, but it is not perfect. It cannot clean the corners very well, and sometimes it cannot get out from under the sofa. Once, it took a sock from the floor and stopped working.
+
+The family cat was afraid of it at first. Now the cat sometimes sits on top of it and rides around the apartment! The mother of Liu Ming says the robot saves her about half an hour every day.`,
+      names: ["Liu", "Ming"],
+      questions: [
+        [
+          ["When does the robot start cleaning?", "机器人什么时候开始打扫？"],
+          ["At ten o'clock every morning", "每天上午十点"],
+          [
+            ["At night when everyone is asleep", "晚上大家睡着时"],
+            ["Only when someone pushes a button", "只有有人按按钮时"],
+          ],
+          [
+            '"Every morning at ten o\'clock, when everyone is at school or work, the robot starts by itself."',
+            "每天上午十点，大家上学上班的时候，机器人会自己启动。",
+          ],
+        ],
+        [
+          ["What does the robot do when its battery is low?", "电量低时机器人会怎么做？"],
+          ["It goes back to its home by itself and charges", "它自己回到充电座充电"],
+          [
+            ["It stops in the middle of the room", "它停在房间中间"],
+            ["It calls the family on the phone", "它给家人打电话"],
+          ],
+          ['"When its battery is low, it goes back to its home by itself and charges."', "电量低时，它会自己回去充电。"],
+        ],
+        [
+          ["What is one problem with the robot?", "机器人有什么问题？"],
+          ["It cannot clean the corners very well", "它角落打扫得不太好"],
+          [
+            ["It falls down the stairs", "它会从楼梯上摔下去"],
+            ["It is too big to go under beds", "它太大，钻不到床底下"],
+          ],
+          [
+            '"It cannot clean the corners very well, and sometimes it cannot get out from under the sofa."',
+            "它角落打扫得不太好，有时还会卡在沙发底下出不来。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-flying-cameras",
+      title: ["Flying Cameras", "会飞的相机"],
+      body: `A drone is a small flying machine with no pilot inside. Most drones have four small fans on top, and many of them carry a camera. A person on the ground controls the drone, often with a phone.
+
+At first, drones were used by armies. But in the last fifteen years, they have become cheap and easy to use, and now many people use them.
+
+Drones can take amazing photos and videos from the sky. People who make films use them to film mountains, cities and sports. Farmers use them to check their fields and to spray water or medicine on plants. After a flood or an earthquake, drones can fly over places that are too dangerous for people and help to find those who need help.
+
+In some places, drones even deliver things. They can carry medicine to villages in the mountains much faster than a car can.
+
+But drones also bring problems. They can be noisy, and some people use them to take photos of others without asking. A drone near an airport can be very dangerous for planes. So in many countries, there are rules.
+
+Before you fly a drone, always check the rules where you live.`,
+      glossed: ["drone", "drones", "armies", "spray", "deliver"],
+      questions: [
+        [
+          ["Who controls a drone?", "谁控制无人机？"],
+          ["A person on the ground", "地面上的人"],
+          [
+            ["A pilot inside it", "机内的飞行员"],
+            ["Nobody, it flies by itself", "没有人，它自己飞"],
+          ],
+          ['"A person on the ground controls the drone, often with a phone."', "地面上的人控制无人机，通常用手机。"],
+        ],
+        [
+          ["How can drones help after an earthquake?", "地震后无人机怎样提供帮助？"],
+          ["They fly over dangerous places to find people who need help", "它们飞越危险地区寻找需要帮助的人"],
+          [
+            ["They build new houses", "它们建造新房子"],
+            ["They stop the earthquake", "它们阻止地震"],
+          ],
+          [
+            '"After a flood or an earthquake, drones can fly over places that are too dangerous for people and help to find those who need help."',
+            "洪水或地震后，无人机能飞越对人来说太危险的地方，帮忙寻找需要帮助的人。",
+          ],
+        ],
+        [
+          ["Why must people not fly drones near airports?", "为什么不能在机场附近飞无人机？"],
+          ["It can be very dangerous for planes", "这对飞机非常危险"],
+          [
+            ["The drone will lose its camera", "无人机会丢掉相机"],
+            ["Airports are too noisy", "机场太吵"],
+          ],
+          ['"A drone near an airport can be very dangerous for planes."', "机场附近的无人机对飞机来说非常危险。"],
+        ],
+      ],
+    }),
   ],
 };

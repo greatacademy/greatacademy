@@ -679,5 +679,154 @@ He has a dream. He is saving money to open his own small restaurant one day.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-a-police-officer",
+      title: ["A Police Officer", "一名警察"],
+      body: `Wang Hai has been a police officer for twelve years. He works in a busy part of the city.
+
+"People think police work is like the movies," he says. "They think we chase bad people all day. But most of my work is helping people."
+
+His day starts at eight o'clock with a short meeting. The officers talk about what happened the night before. Then Wang Hai goes out on the streets, sometimes in a car and sometimes on foot.
+
+Every day is different. In the morning, he might help an old man who cannot find his way home. At noon, he might stop a fight between two drivers after a small accident. In the afternoon, he often stands outside a primary school when the children go home, to keep them safe on the road.
+
+He also visits schools to teach children about safety. He tells them never to go with strangers and to call 110 in an emergency.
+
+The job can be dangerous, and he often works at night or on holidays. But he likes it. "Last year, I found a little girl who was lost in a market," he says. "When I took her back to her mother, they both cried. That is why I do this job."`,
+      names: ["Wang", "Hai"],
+      questions: [
+        [
+          ["What does Wang Hai say about most of his work?", "王海说他的大部分工作是什么？"],
+          ["It is helping people", "是帮助别人"],
+          [
+            ["It is chasing bad people", "是追捕坏人"],
+            ["It is like the movies", "像电影里一样"],
+          ],
+          ['"But most of my work is helping people."', "但我的大部分工作是帮助别人。"],
+        ],
+        [
+          ["Why does he stand outside a primary school in the afternoon?", "他下午为什么站在小学门口？"],
+          ["To keep the children safe on the road", "保护孩子们在路上的安全"],
+          [
+            ["To teach a PE class", "上体育课"],
+            ["To meet his own children", "接自己的孩子"],
+          ],
+          [
+            '"He often stands outside a primary school when the children go home, to keep them safe on the road."',
+            "孩子们放学时，他常站在小学门口，保护他们路上的安全。",
+          ],
+        ],
+        [
+          ["What does he tell children to do in an emergency?", "他告诉孩子们遇到紧急情况怎么做？"],
+          ["Call 110", "拨打110"],
+          [
+            ["Go with a stranger", "跟陌生人走"],
+            ["Run to the market", "跑到市场去"],
+          ],
+          [
+            '"He tells them never to go with strangers and to call 110 in an emergency."',
+            "他告诉孩子们不要跟陌生人走，遇到紧急情况拨打110。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-bus-driver",
+      title: ["A Bus Driver", "公交车司机"],
+      body: `Mr. Liu has driven the number 23 bus in his city for fifteen years. Every day, he drives from the train station to the university and back, about eight times.
+
+He starts work at six o'clock in the morning. Before he leaves, he checks the bus carefully: the lights, the doors and the wheels. "A bus carries many people, so it must be safe," he says.
+
+The busiest times are in the morning and in the late afternoon, when people go to work and school. Sometimes the bus is so full that people cannot move. Mr. Liu must drive carefully and stop slowly, so nobody falls.
+
+He knows many of his passengers. There is a student who always says good morning, and an old woman who gets on at the market with bags of vegetables. He always waits for her to sit down before he starts.
+
+The job is not always easy. Traffic can be terrible, and some passengers are rude when the bus is late.
+
+But Mr. Liu likes his job. Last year, a passenger left her bag on the bus with her passport and money in it. Mr. Liu took it to the bus office. The woman came the next day to thank him with a big box of fruit.`,
+      names: ["Liu"],
+      questions: [
+        [
+          ["What does Mr. Liu do before he leaves in the morning?", "刘师傅早上出发前做什么？"],
+          ["He checks the bus carefully", "他仔细检查公交车"],
+          [
+            ["He cleans the bus station", "他打扫公交站"],
+            ["He drinks tea with the passengers", "他和乘客一起喝茶"],
+          ],
+          [
+            '"Before he leaves, he checks the bus carefully: the lights, the doors and the wheels."',
+            "出发前，他仔细检查车灯、车门和车轮。",
+          ],
+        ],
+        [
+          ["Why does Mr. Liu wait before he starts?", "刘师傅开车前为什么要等一下？"],
+          ["He waits for the old woman to sit down", "他等那位老奶奶坐好"],
+          [
+            ["He waits for the traffic lights", "他等红绿灯"],
+            ["He waits for the student to say good morning", "他等那个学生说早上好"],
+          ],
+          ['"He always waits for her to sit down before he starts."', "他总是等她坐下才开车。"],
+        ],
+        [
+          ["What did Mr. Liu do with the bag a woman left on the bus?", "一位女士把包落在车上，刘师傅怎么做？"],
+          ["He took it to the bus office", "他把包送到了公交公司办公室"],
+          [
+            ["He kept the money in it", "他留下了里面的钱"],
+            ["He threw it away", "他把它扔了"],
+          ],
+          ['"Mr. Liu took it to the bus office."', "刘师傅把它送到了公交公司办公室。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-day-as-a-translator",
+      title: ["A Day as a Translator", "翻译的一天"],
+      body: `Wang Fang is a translator. Her job is to change words from one language into another. She speaks Chinese, English and Spanish.
+
+Most days, she works at home. In the morning, she translates writing: business letters, website pages and sometimes a book. She needs to understand not only the words, but also the meaning behind them. "Some jokes do not work in another language," she says. "Then I have to find a new joke that means the same thing."
+
+Some days, she works with people from different countries when they meet. She sits with them and changes what they say into the other language. This is very hard work. She must listen and speak at the same time, and she cannot stop to look in a dictionary. After two hours, her head feels tired.
+
+Wang Fang started to learn English at school when she was nine years old. She learned Spanish at university and lived in Mexico for a year. "The best way to learn a language is to live with it," she says.
+
+Many people think that computers will do this job soon. Wang Fang uses translation apps, but she checks everything they write. "Apps are fast," she says, "but they often make mistakes with jokes and polite words. People still need people."`,
+      names: ["Wang", "Fang", "Spanish", "Mexico"],
+      glossed: ["translator", "translates", "translation"],
+      questions: [
+        [
+          ["Which languages does Wang Fang speak?", "王芳会说哪些语言？"],
+          ["Chinese, English and Spanish", "汉语、英语和西班牙语"],
+          [
+            ["Chinese and Japanese", "汉语和日语"],
+            ["English and French", "英语和法语"],
+          ],
+          ['"She speaks Chinese, English and Spanish."', "她会说汉语、英语和西班牙语。"],
+        ],
+        [
+          ["Why is her work hard when people meet?", "为什么人们会面时她的工作很难？"],
+          ["She must listen and speak at the same time", "她必须同时听和说"],
+          [
+            ["The meetings are always at night", "会议总在晚上"],
+            ["Nobody talks to her", "没人和她说话"],
+          ],
+          [
+            '"She must listen and speak at the same time, and she cannot stop to look in a dictionary."',
+            "她必须边听边说，而且不能停下来查词典。",
+          ],
+        ],
+        [
+          ["What does Wang Fang think about translation apps?", "王芳怎样看待翻译软件？"],
+          ["They are fast but often make mistakes", "它们很快，但常出错"],
+          [
+            ["They are better than people", "它们比人强"],
+            ["Nobody should use them", "谁都不该用它们"],
+          ],
+          [
+            '"Apps are fast," she says, "but they often make mistakes with jokes and polite words."',
+            "她说：“软件很快，但在玩笑和礼貌用语上常出错。”",
+          ],
+        ],
+      ],
+    }),
   ],
 };

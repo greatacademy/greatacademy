@@ -683,5 +683,160 @@ Now I go climbing with Ella every Saturday. I am still a bit afraid of high plac
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-how-basketball-began",
+      title: ["How Basketball Began", "篮球是怎样诞生的"],
+      body: `Basketball is one of the most popular sports in the world. But it is not very old. It was invented in 1891 by a teacher called James Naismith.
+
+Naismith taught PE at a college in the United States. The winters there were long and cold, and his students could not play sports outside. His boss asked him to invent a new game that they could play inside, in the gym.
+
+Naismith wanted a game that was not too dangerous. He decided that players could not run with the ball. They had to throw it to each other. To score, they had to throw the ball into a basket high above the floor.
+
+He used two old fruit baskets and put them on the walls at each end of the gym, about three meters high. The baskets still had bottoms, so every time someone scored, a person had to climb up and take the ball out!
+
+The first game was played in December 1891. There were nine players on each team, and the final score was one to zero.
+
+The new game spread quickly, and later people cut holes in the bottom of the baskets. In 1936, basketball became an Olympic sport. Today, millions of people play it all over the world.`,
+      names: ["James", "Naismith", "United", "States"],
+      questions: [
+        [
+          ["Why did Naismith invent a new game?", "奈史密斯为什么发明一种新游戏？"],
+          ["His students needed a game to play inside in the cold winter", "学生们在寒冷的冬天需要一种室内游戏"],
+          [
+            ["He wanted to become famous", "他想出名"],
+            ["His students did not like football", "他的学生不喜欢足球"],
+          ],
+          [
+            '"The winters there were long and cold, and his students could not play sports outside."',
+            "那里冬天又长又冷，学生们没法在户外运动。",
+          ],
+        ],
+        [
+          ["What did Naismith use as the first baskets?", "奈史密斯用什么做最早的篮筐？"],
+          ["Two old fruit baskets", "两个旧水果篮"],
+          [
+            ["Two metal rings", "两个金属圈"],
+            ["Two boxes from the gym", "体育馆的两个箱子"],
+          ],
+          [
+            '"He used two old fruit baskets and put them on the walls at each end of the gym."',
+            "他用了两个旧水果篮，挂在体育馆两头的墙上。",
+          ],
+        ],
+        [
+          ["What was the score of the first game?", "第一场比赛的比分是多少？"],
+          ["One to zero", "一比零"],
+          [
+            ["Nine to nine", "九比九"],
+            ["Thirty-six to one", "三十六比一"],
+          ],
+          ['"The final score was one to zero."', "最后的比分是一比零。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-learning-to-ski",
+      title: ["Learning to Ski", "学滑雪"],
+      body: `Last winter, Zhang Wei went skiing for the first time. His family drove to a ski center in the mountains in the north of China. Skiing has become very popular in China, especially since the Winter Olympics in Beijing in 2022.
+
+First, they got their skis and heavy boots. The boots were very hard, and Zhang Wei could only walk like a robot. His little sister laughed at him.
+
+Then they had a lesson with a teacher called Miss Zhou on a small, almost flat hill. "First, you must learn to stop," she said. She showed them how to put the fronts of their skis close together, like a slice of pizza. "If you go too fast, make a pizza!"
+
+Zhang Wei fell down many times. Once he went straight into the soft snow at the side. But Miss Zhou was patient.
+
+By the afternoon, he could go down the small hill and stop without falling. He felt very proud, although his sister learned even faster than him.
+
+On the last day, they went up a bigger hill in a ski lift. Zhang Wei was scared, but he made it to the bottom. "Next year," he said, "I want to try the big mountain!"`,
+      names: ["Zhang", "Wei", "Zhou", "Beijing"],
+      questions: [
+        [
+          ["What did Miss Zhou teach first?", "周老师首先教了什么？"],
+          ["How to stop", "怎样停下来"],
+          [
+            ["How to go very fast", "怎样滑得很快"],
+            ["How to use the ski lift", "怎样坐缆车"],
+          ],
+          ['"First, you must learn to stop," she said.', '她说："首先，你们必须学会停下来。"'],
+        ],
+        [
+          ['What does "make a pizza" mean in the lesson?', "课上“做个披萨”是什么意思？"],
+          ["Put the fronts of the skis close together to slow down", "把雪板前端靠拢来减速"],
+          [
+            ["Stop and eat lunch", "停下来吃午饭"],
+            ["Fall down into the soft snow", "摔进软雪里"],
+          ],
+          [
+            "\"She showed them how to put the fronts of their skis close together, like a slice of pizza. 'If you go too fast, make a pizza!'\"",
+            "她教他们把雪板前端靠拢，像一块披萨的形状。“滑得太快，就做个披萨！”",
+          ],
+        ],
+        [
+          ["What could Zhang Wei do by the afternoon?", "到下午张伟能做到什么？"],
+          ["Go down the small hill and stop without falling", "从小坡上滑下来并且不摔倒地停住"],
+          [
+            ["Go down the big mountain", "从大山上滑下来"],
+            ["Ski faster than his sister", "滑得比妹妹快"],
+          ],
+          [
+            '"By the afternoon, he could go down the small hill and stop without falling."',
+            "到了下午，他能从小坡上滑下来，并且停住不摔倒。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-paralympic-games",
+      title: ["The Paralympic Games", "残奥会"],
+      body: `Every four years, a few weeks after the Olympic Games, there is another big sports event in the same city. It is called the Paralympic Games. The athletes in these games have a disability. Some cannot see. Some cannot walk, or they have lost an arm or a leg.
+
+The story of the Paralympics started in England after the Second World War. Many soldiers had come home from the war, and some could not walk any more. A doctor called Ludwig Guttmann believed that sport could help them get strong and feel happy again. In 1948, he started a small sports event at his hospital.
+
+The idea grew quickly. In 1960, the first Paralympic Games took place in Rome, Italy, with about four hundred athletes. Today, more than four thousand take part.
+
+In basketball, players move very fast in special chairs with wheels. In football for athletes who cannot see, the ball makes a noise, so the players can hear where it is. Some athletes who cannot see run with a guide, and the two are joined by a short rope.
+
+The athletes train just as hard as Olympic athletes. Their message to the world is clear: what you can do matters more than what you cannot do.`,
+      names: ["Paralympic", "Paralympics", "Ludwig", "Guttmann", "Rome", "Italy"],
+      glossed: ["disability"],
+      questions: [
+        [
+          ["When are the Paralympic Games held?", "残奥会什么时候举行？"],
+          ["A few weeks after the Olympic Games", "奥运会结束几周后"],
+          [
+            ["A few weeks before the Olympic Games", "奥运会开始前几周"],
+            ["Every two years in England", "每两年在英国"],
+          ],
+          [
+            '"Every four years, a few weeks after the Olympic Games, there is another big sports event in the same city."',
+            "每四年，在奥运会结束几周后，同一座城市还会举办另一场大型体育盛会。",
+          ],
+        ],
+        [
+          ["Who did Ludwig Guttmann want to help?", "路德维希·古特曼想帮助谁？"],
+          ["Soldiers who could not walk after the war", "战后不能走路的士兵"],
+          [
+            ["Olympic runners", "奥运会赛跑选手"],
+            ["Children who could not swim", "不会游泳的孩子"],
+          ],
+          [
+            '"Many soldiers had come home from the war, and some could not walk any more."',
+            "许多士兵从战场回家，其中一些人再也不能走路了。",
+          ],
+        ],
+        [
+          ["How do football players who cannot see know where the ball is?", "看不见的足球运动员怎样知道球在哪里？"],
+          ["The ball makes a noise", "球会发出声音"],
+          [
+            ["The ball is very big", "球非常大"],
+            ["A guide holds the ball", "领跑员拿着球"],
+          ],
+          [
+            '"In football for athletes who cannot see, the ball makes a noise, so the players can hear where it is."',
+            "在盲人足球中，球会发出声音，这样运动员就能听出球在哪里。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -694,5 +694,147 @@ I am going to visit my tree every spring.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-why-the-sea-is-salty",
+      title: ["Why the Sea Is Salty", "海水为什么是咸的"],
+      body: `If you swim in the sea, you will notice that the water tastes very salty. But the water in rivers and lakes does not. Why is the sea salty?
+
+The salt comes from rocks on land. Rain water has a little gas from the air in it, which makes it a little sour. When this rain falls on rocks, it slowly breaks off very tiny bits of them. Some of these bits are salt. Rivers carry the salt to the sea.
+
+When the sun heats the sea, the water goes up into the air, but the salt stays behind. Then the rivers bring more salt. This has happened for millions of years, so a lot of salt has built up in the sea.
+
+Some salt also comes from under the sea floor, where hot rocks come out of the earth.
+
+How much salt is in the sea? About three and a half percent of sea water is salt. If you took all the salt out of the sea and put it on land, it would cover all the land on Earth more than one hundred and fifty meters deep.
+
+Never drink sea water, even if you are very thirsty. It has so much salt that it makes your body lose more water.`,
+      questions: [
+        [
+          ["Where does the salt in the sea first come from?", "海里的盐最初来自哪里？"],
+          ["From rocks on land", "来自陆地上的岩石"],
+          [
+            ["From fish in the sea", "来自海里的鱼"],
+            ["From the clouds", "来自云"],
+          ],
+          ['"The salt comes from rocks on land."', "盐来自陆地上的岩石。"],
+        ],
+        [
+          ["Why does salt build up in the sea?", "盐为什么会在海里越积越多？"],
+          ["The water goes up into the air, but the salt stays behind", "水蒸发到空气中，盐却留了下来"],
+          [
+            ["People throw salt into the sea", "人们往海里倒盐"],
+            ["Fish make salt", "鱼会产生盐"],
+          ],
+          [
+            '"When the sun heats the sea, the water goes up into the air, but the salt stays behind."',
+            "太阳晒热海水时，水升到空中，盐却留了下来。",
+          ],
+        ],
+        [
+          ["Why should you never drink sea water?", "为什么千万不能喝海水？"],
+          ["It makes your body lose more water", "它会让身体失去更多水分"],
+          [
+            ["It is too cold to drink", "它太凉了"],
+            ["It has too many fish in it", "里面鱼太多"],
+          ],
+          ['"It has so much salt that it makes your body lose more water."', "海水含盐太多，会让身体失去更多水分。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-mountains-of-fire",
+      title: ["Mountains of Fire", "火山"],
+      body: `A volcano is a mountain with a hole at the top. Deep under the ground, it is so hot that rock melts. It becomes hot and soft, almost like very thick soup. When the pressure under the ground becomes too strong, this hot rock comes out of the top of the volcano with gas and smoke. Sometimes it comes out slowly, like a river of fire.
+
+The hot rock is very dangerous. It can be more than one thousand degrees. Clouds of smoke and tiny pieces of rock can cover the sky for days and make it hard for planes to fly.
+
+There are about one thousand three hundred volcanoes in the world that may wake up again. Many of them are around the Pacific Ocean.
+
+Even so, many people live near volcanoes. Why? The soil near a volcano is very good for growing food, because the old rock from inside the earth makes it rich. Some places also use the heat from under the ground to make electric power.
+
+Today, scientists watch volcanoes carefully. Small earthquakes, changes in the ground and new gas can show that a volcano may wake up soon. Then the people who live near it can leave in time.`,
+      glossed: ["volcano", "volcanoes"],
+      questions: [
+        [
+          ["What comes out of the top of a volcano?", "火山顶部会喷出什么？"],
+          ["Hot rock, gas and smoke", "炽热的岩石、气体和烟"],
+          [
+            ["Cold water and ice", "冷水和冰"],
+            ["Sand and trees", "沙子和树"],
+          ],
+          ['"This hot rock comes out of the top of the volcano with gas and smoke."', "这种炽热的岩石带着气体和烟从火山顶喷出来。"],
+        ],
+        [
+          ["Why do many people live near volcanoes?", "为什么很多人住在火山附近？"],
+          ["The soil is very good for growing food", "那里的土壤非常适合耕种"],
+          [
+            ["The weather is always cool", "那里天气总是很凉爽"],
+            ["There are no earthquakes there", "那里没有地震"],
+          ],
+          ['"The soil near a volcano is very good for growing food."', "火山附近的土壤非常适合耕种。"],
+        ],
+        [
+          ["How can scientists know that a volcano may wake up soon?", "科学家怎样知道火山可能快要喷发？"],
+          ["They watch for small earthquakes, changes in the ground and new gas", "他们观察小地震、地面变化和新出现的气体"],
+          [
+            ["They count the planes in the sky", "他们数天上的飞机"],
+            ["They ask the farmers", "他们问农民"],
+          ],
+          [
+            '"Small earthquakes, changes in the ground and new gas can show that a volcano may wake up soon."',
+            "小地震、地面变化和新的气体都可能说明火山快要喷发了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-fast-growing-bamboo",
+      title: ["The Fast-Growing Bamboo", "长得飞快的竹子"],
+      body: `Bamboo looks like a tree, but it is really a type of grass. It is also one of the fastest growing plants in the world. Some types of bamboo can grow almost one meter in a single day!
+
+There are more than one thousand types of bamboo. Most of them grow in warm, wet places in Asia, Africa and South America. China has more types of bamboo than any other country.
+
+Bamboo is very useful. It is light but very strong, so people use it to build houses and bridges. People also make many everyday things from it, such as chopsticks, baskets, chairs and even paper. Young bamboo can be cooked and eaten.
+
+Bamboo is also important for animals. Pandas eat almost nothing else. They can eat more than twenty kilos of it every day.
+
+Bamboo is good for the environment too. It grows back quickly after people cut it, so we do not need to plant it again. Its roots help to hold the soil in place on hills when it rains.
+
+In Chinese art and poems, bamboo is a sign of a strong and honest person, because it bends in the wind but does not break.`,
+      names: ["Asia", "Africa"],
+      glossed: ["bamboo", "baskets", "bends"],
+      questions: [
+        [
+          ["What kind of plant is bamboo really?", "竹子其实是哪类植物？"],
+          ["A type of grass", "一种草"],
+          [
+            ["A type of tree", "一种树"],
+            ["A type of flower", "一种花"],
+          ],
+          ['"Bamboo looks like a tree, but it is really a type of grass."', "竹子看起来像树，但其实是一种草。"],
+        ],
+        [
+          ["How much can some types of bamboo grow in a day?", "有些竹子一天能长多少？"],
+          ["Almost one meter", "将近一米"],
+          [
+            ["About one centimeter", "大约一厘米"],
+            ["About ten meters", "大约十米"],
+          ],
+          ['"Some types of bamboo can grow almost one meter in a single day!"', "有些竹子一天就能长将近一米！"],
+        ],
+        [
+          ["Why is bamboo a sign of a strong person in Chinese art?", "在中国艺术中，竹子为什么象征坚强的人？"],
+          ["It bends in the wind but does not break", "它随风弯曲却不折断"],
+          [
+            ["It is green all year", "它一年四季都是绿的"],
+            ["Pandas like to eat it", "熊猫喜欢吃它"],
+          ],
+          [
+            '"Bamboo is a sign of a strong and honest person, because it bends in the wind but does not break."',
+            "竹子象征坚强正直的人，因为它在风中弯曲却不会折断。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

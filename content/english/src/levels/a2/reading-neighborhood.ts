@@ -703,5 +703,155 @@ Last month, there was a problem. The city wanted to move small businesses away f
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-garden-on-the-roof",
+      title: ["The Garden on the Roof", "屋顶上的菜园"],
+      body: `Our apartment building is eighteen floors high, and there is not much green around it. For years, the roof was just an empty gray space.
+
+Then last spring, Mr. Fang on the tenth floor had an idea. He was a farmer before he moved to the city, and he missed working with plants. He asked the building manager if people could grow vegetables on the roof. The manager agreed, as long as everyone kept it clean and safe.
+
+Mr. Fang put a notice in the lift, and twelve families wanted to join. Each family got a big wooden box full of soil. My family chose to grow tomatoes, beans and cucumbers. Our neighbors grew peppers and even sunflowers.
+
+Every evening after school, I go up to the roof to water our plants. Mr. Fang is often there. He teaches the children how to plant seeds, how to find insects on the leaves, and when to pick the vegetables.
+
+In summer, the roof was full of color. We had so many tomatoes that we gave some to our neighbors. At the end of the summer, all the families had dinner together on the roof.
+
+"Before the garden, I did not know the names of my neighbors," my mom said. "Now they are my friends."`,
+      names: ["Fang"],
+      questions: [
+        [
+          ["Why did Mr. Fang want a garden?", "方先生为什么想要一个菜园？"],
+          ["He was a farmer before and missed working with plants", "他以前是农民，怀念种东西的日子"],
+          [
+            ["He wanted to sell vegetables", "他想卖菜"],
+            ["The manager asked him to make one", "经理让他建一个"],
+          ],
+          [
+            '"He was a farmer before he moved to the city, and he missed working with plants."',
+            "他搬到城里前是农民，很怀念和植物打交道的日子。",
+          ],
+        ],
+        [
+          ["What did each family get?", "每家得到了什么？"],
+          ["A big wooden box full of soil", "一个装满土的大木箱"],
+          [
+            ["A small piece of land in the park", "公园里的一小块地"],
+            ["A bag of tomato seeds", "一袋番茄种子"],
+          ],
+          ['"Each family got a big wooden box full of soil."', "每家得到一个装满土的大木箱。"],
+        ],
+        [
+          ["How did the garden change the life of Mom?", "菜园给妈妈的生活带来了什么变化？"],
+          ["Her neighbors became her friends", "邻居们成了她的朋友"],
+          [
+            ["She stopped buying vegetables", "她不再买菜了"],
+            ["She became a farmer", "她成了农民"],
+          ],
+          [
+            '"Before the garden, I did not know the names of my neighbors ... Now they are my friends."',
+            "有菜园之前，我连邻居的名字都不知道……现在他们是我的朋友。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-night-the-lights-went-out",
+      title: ["The Night the Lights Went Out", "停电的那一夜"],
+      body: `Last Tuesday evening, Ma Lin was doing her homework when, suddenly, everything went dark. The lights went off, the fridge stopped, and the TV was silent. She looked out of the window. The whole street was dark.
+
+"There is no power," her dad said. He put some candles on the table, and soon the room was full of soft yellow light.
+
+At first, Ma Lin was worried. She could not finish her homework on the computer, and her phone battery was low. But then she heard voices outside. Many neighbors had come out onto the street. Some were carrying candles, and some were using the lights on their phones.
+
+Ma Lin and her parents went down too. Mrs. Chen from the first floor brought a big bottle of tea and some cups. Two boys played football in the dark. Old Mr. Li told stories about when he was a boy, when there were no electric lights in his village at all.
+
+After two hours, the lights came back on. Everyone cheered, but nobody wanted to go inside right away. "We should turn off the power more often," Mr. Li said with a laugh.
+
+The next day, Ma Lin told her teacher why her homework was late. Her teacher smiled and gave her one more day.`,
+      names: ["Ma", "Lin", "Chen", "Li"],
+      questions: [
+        [
+          ["Why could Ma Lin not finish her homework?", "马琳为什么完不成作业？"],
+          ["She needed the computer, and there was no power", "她要用电脑，可是停电了"],
+          [
+            ["She went out to play football", "她出去踢足球了"],
+            ["She was too tired", "她太累了"],
+          ],
+          [
+            '"She could not finish her homework on the computer, and her phone battery was low."',
+            "她没法在电脑上完成作业，手机也快没电了。",
+          ],
+        ],
+        [
+          ["What did Mr. Li talk about?", "李爷爷讲了什么？"],
+          ["His village when there were no electric lights", "他村子里还没有电灯的时候"],
+          [
+            ["How to fix the power", "怎样修好电路"],
+            ["The football game of the boys", "男孩们的足球赛"],
+          ],
+          [
+            '"Old Mr. Li told stories about when he was a boy, when there were no electric lights in his village at all."',
+            "李爷爷讲他小时候的故事，那时他们村里根本没有电灯。",
+          ],
+        ],
+        [
+          ["How did the neighbors feel when the lights came back?", "来电时邻居们感觉怎样？"],
+          ["They cheered but did not want to go inside right away", "他们欢呼起来，但谁也不想马上回屋"],
+          [
+            ["They were angry and went home at once", "他们很生气，马上回家了"],
+            ["They were afraid of the dark", "他们怕黑"],
+          ],
+          ['"Everyone cheered, but nobody wanted to go inside right away."', "大家都欢呼起来，但谁也不想马上回屋。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-little-library-box",
+      title: ["The Little Library Box", "小小图书箱"],
+      body: `Last spring, Mr. Zhao made a wooden box with a glass door and put it on a post outside his house. Inside, there were two shelves full of books. On the door, he wrote, "Take a book. Leave a book."
+
+At first, people walked past it. Nobody knew what it was. Then one day, a girl called Xiao Yu stopped and opened the door. She took a book about animals and left an old story book of her own.
+
+Soon, more and more people used the box. Children left picture books. A student left books about science. An old woman left a book of recipes with notes in it. Sometimes people left little letters inside the books, like "This story made me cry" or "Page 42 is the best part."
+
+Little library boxes like this started in America in 2009. Today, there are more than one hundred thousand of them in many countries around the world.
+
+The box has changed the street. People stop and talk about books. Mr. Zhao knows the names of many neighbors now.
+
+One night, the box was almost empty. Mr. Zhao was worried. But the next morning, it was full again. Someone had put twenty new books inside, with a note: "Thank you for the box."`,
+      names: ["Zhao", "Xiao", "Yu"],
+      questions: [
+        [
+          ["What did Mr. Zhao write on the door of the box?", "赵先生在箱门上写了什么？"],
+          ['"Take a book. Leave a book."', "“拿一本书，留一本书。”"],
+          [
+            ['"Books for sale."', "“图书出售。”"],
+            ['"Do not open."', "“请勿打开。”"],
+          ],
+          ["\"On the door, he wrote, 'Take a book. Leave a book.'\"", "他在门上写着：“拿一本书，留一本书。”"],
+        ],
+        [
+          ["Where did little library boxes like this start?", "这样的小图书箱最早出现在哪里？"],
+          ["In America", "美国"],
+          [
+            ["In China", "中国"],
+            ["In England", "英国"],
+          ],
+          ['"Little library boxes like this started in America in 2009."', "这样的小图书箱2009年起源于美国。"],
+        ],
+        [
+          ["What happened after the box was almost empty?", "箱子快空了以后发生了什么？"],
+          ["Someone put twenty new books inside", "有人放进了二十本新书"],
+          [
+            ["Mr. Zhao took the box away", "赵先生把箱子拿走了"],
+            ["Xiao Yu took all the books home", "小雨把书都拿回了家"],
+          ],
+          [
+            "\"Someone had put twenty new books inside, with a note: 'Thank you for the box.'\"",
+            "有人放了二十本新书进去，还附了一张纸条：“谢谢你的箱子。”",
+          ],
+        ],
+      ],
+    }),
   ],
 };

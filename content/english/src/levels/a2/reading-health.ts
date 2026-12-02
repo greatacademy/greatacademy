@@ -694,5 +694,141 @@ If you are never hungry in the morning, start small. Even a glass of milk is bet
         ],
       ],
     }),
+    passage({
+      id: "a2-health-colds-and-the-flu",
+      title: ["Colds and the Flu", "感冒和流感"],
+      body: `Every winter, many people get a cold or the flu. They are both illnesses caused by viruses, but they are not the same.
+
+A cold is usually not serious. You may have a sore throat, a cough and a nose that will not stop running. Most people feel better after about a week. The flu is stronger, and it often comes on suddenly. You may have a high fever, a headache and pain all over your body. You may feel so tired that you cannot get out of bed for several days.
+
+Viruses spread from person to person. When an ill person coughs, tiny drops fly into the air. Other people take them in with the air, or they touch something with the virus on it and then touch their face.
+
+There are some easy ways to protect yourself. Wash your hands often, especially before you eat. Do not touch your eyes, nose and mouth. Get enough sleep, and eat lots of fruit and vegetables.
+
+If you are ill, stay at home and rest. Drink lots of water. Cover your mouth when you cough, so you do not give the illness to other people. Most medicine cannot kill a cold virus, but some medicine can help you feel better while your body fights it.`,
+      questions: [
+        [
+          ["How is the flu different from a cold?", "流感和感冒有什么不同？"],
+          ["The flu is stronger and often comes on suddenly", "流感更严重，常常突然发作"],
+          [
+            ["The flu is not caused by a virus", "流感不是病毒引起的"],
+            ["The flu only lasts one day", "流感只持续一天"],
+          ],
+          ['"The flu is stronger, and it often comes on suddenly."', "流感更厉害，而且常常突然发作。"],
+        ],
+        [
+          ["How do viruses spread when an ill person coughs?", "病人咳嗽时，病毒是怎样传播的？"],
+          ["Tiny drops fly into the air", "微小的飞沫飞到空气中"],
+          [
+            ["The virus goes into the water", "病毒进入水里"],
+            ["The cough makes the room cold", "咳嗽让房间变冷"],
+          ],
+          ['"When an ill person coughs, tiny drops fly into the air."', "病人咳嗽时，微小的飞沫会飞到空气中。"],
+        ],
+        [
+          ["What should you do when you cough?", "咳嗽时应该怎么做？"],
+          ["Cover your mouth", "捂住嘴"],
+          [
+            ["Open the window", "打开窗户"],
+            ["Drink some medicine", "喝点药"],
+          ],
+          ['"Cover your mouth when you cough, so you do not give the illness to other people."', "咳嗽时捂住嘴，免得把病传给别人。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-staying-safe-in-the-sun",
+      title: ["Staying Safe in the Sun", "晒太阳要注意安全"],
+      body: `The sun is good for us. It makes us feel happy, and it helps our bodies make something that our bones need to stay strong. But too much sun can be dangerous.
+
+The sun sends out a kind of light that we cannot see, called UV light. It can burn your skin, even on a cloudy day. Skin that is burned becomes red, and it hurts. After many years, too much sun can also make skin look old early, and it can cause skin cancer.
+
+The sun is strongest in the middle of the day, from about ten in the morning to four in the afternoon. In summer, try to stay out of the sun at this time.
+
+When you are outside, wear a hat and sunglasses to protect your face and eyes. Light clothes that cover your arms and legs are also useful. Put sun cream on any skin that is not covered. Put it on again every two hours, and after swimming.
+
+Drink lots of water too. On hot days, your body loses water quickly, and you may get a headache or feel ill.
+
+Remember that the sun is strong in the mountains and on snow too, not only at the beach. People who go skiing can get burned as well.`,
+      glossed: ["UV"],
+      questions: [
+        [
+          ["Can UV light burn your skin on a cloudy day?", "阴天时紫外线会晒伤皮肤吗？"],
+          ["Yes, it can", "会"],
+          [
+            ["No, only on sunny days", "不会，只有晴天才会"],
+            ["Only if you are swimming", "只有游泳时才会"],
+          ],
+          ['"It can burn your skin, even on a cloudy day."', "即使在阴天，它也会晒伤你的皮肤。"],
+        ],
+        [
+          ["When is the sun strongest?", "太阳什么时候最强？"],
+          ["From about ten in the morning to four in the afternoon", "大约上午十点到下午四点"],
+          [
+            ["Early in the morning", "一大早"],
+            ["In the evening", "傍晚"],
+          ],
+          [
+            '"The sun is strongest in the middle of the day, from about ten in the morning to four in the afternoon."',
+            "太阳在一天中间最强，大约从上午十点到下午四点。",
+          ],
+        ],
+        [
+          ["How often should you put on sun cream?", "应该多久涂一次防晒霜？"],
+          ["Every two hours and after swimming", "每两小时一次，游泳后也要涂"],
+          [
+            ["Once a day in the morning", "每天早上一次"],
+            ["Only when your skin is red", "只在皮肤发红时"],
+          ],
+          ['"Put it on again every two hours, and after swimming."', "每两小时再涂一次，游泳后也要涂。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-why-we-need-exercise",
+      title: ["Why We Need Exercise", "我们为什么需要运动"],
+      body: `Doctors say that young people should be active for about one hour every day. This does not have to be a sport. Walking quickly, riding a bike, dancing and playing games in the playground are all good exercise.
+
+Why is exercise so important? First, it makes your heart stronger. Your heart works all the time, and it gets stronger when you use it. A strong heart can send blood around your body more easily.
+
+Second, exercise is good for your bones. When you run and jump, your bones grow thicker and harder. This helps to protect them for the rest of your life.
+
+Exercise is also good for your brain. After exercise, many people find it easier to think and remember things.
+
+It can also help you feel happier. When you exercise, your body makes things that help you feel good.
+
+Finally, people who exercise often sleep better at night.
+
+You do not need to do all your exercise at one time. Ten minutes in the morning, twenty at lunch and half an hour after school is fine. The most important thing is to find something you enjoy, so you want to do it every day.`,
+      questions: [
+        [
+          ["How long should children be active every day?", "孩子们每天应该活动多久？"],
+          ["About one hour", "大约一小时"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About three hours", "大约三小时"],
+          ],
+          ['"Doctors say that young people should be active for about one hour every day."', "医生说，年轻人每天应该活动大约一小时。"],
+        ],
+        [
+          ["Why does exercise make your heart stronger?", "为什么运动能让心脏更强壮？"],
+          ["The heart gets stronger when you use it", "心脏越用越强壮"],
+          [
+            ["Exercise makes the heart bigger than the brain", "运动让心脏比大脑还大"],
+            ["Exercise stops the heart from working", "运动让心脏停止工作"],
+          ],
+          ['"Your heart works all the time, and it gets stronger when you use it."', "心脏一直在工作，越用越强壮。"],
+        ],
+        [
+          ["Must you do all your exercise at one time?", "运动必须一次做完吗？"],
+          ["No, you can do it in a few short parts", "不必，可以分几次做"],
+          [
+            ["Yes, always in the morning", "是的，总是在早上"],
+            ["Yes, always after school", "是的，总是在放学后"],
+          ],
+          ['"You do not need to do all your exercise at one time."', "你不需要一次做完所有的运动。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -665,5 +665,148 @@ Dad bought him an ice cream to say thank you. Then the boy and I flew the eagle 
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-day-at-the-zoo",
+      title: ["A Day at the Zoo", "动物园的一天"],
+      body: `Last Saturday, my family went to the city zoo. My little sister, Rose, is five, and she has wanted to see a real lion for months.
+
+We arrived at nine o'clock, when the zoo opened. First, we went to see the monkeys. They were jumping from tree to tree and making a lot of noise. One young monkey sat on a rock and watched us, as if we were the animals in the zoo! Rose laughed so much that she had to sit down.
+
+Next, we saw the giraffes. A worker was giving them leaves, and they brought their heads down to eat. Then we visited the penguins. Their house was cold inside, and they swam very fast under the water.
+
+At last, we came to the lions. But there was a problem. The lion was asleep behind a big rock, and we could only see the end of its tail. Rose waited and waited, and she looked very sad.
+
+We bought ice cream and sat down near the lions to rest. Suddenly, the lion woke up. It walked to the front, looked at us, opened its mouth and made a loud, deep sound. Rose held my hand hard. Then she smiled. "That was the best day ever," she said.`,
+      names: ["Rose"],
+      questions: [
+        [
+          ["What did the young monkey do?", "那只小猴子做了什么？"],
+          ["It sat on a rock and watched the family", "它坐在石头上看着这家人"],
+          [
+            ["It took the ice cream of Rose", "它抢走了罗丝的冰淇淋"],
+            ["It slept behind a big rock", "它在大石头后面睡觉"],
+          ],
+          [
+            '"One young monkey sat on a rock and watched us, as if we were the animals in the zoo!"',
+            "一只小猴子坐在石头上看着我们，好像我们才是动物园里的动物！",
+          ],
+        ],
+        [
+          ["Why did Rose look sad at first at the lions?", "罗丝一开始在狮子那里为什么看起来很难过？"],
+          ["The lion was asleep and she could only see its tail", "狮子在睡觉，她只能看到它的尾巴"],
+          [
+            ["The lions had moved to another zoo", "狮子搬到别的动物园去了"],
+            ["The lion made a loud sound", "狮子发出了很大的声音"],
+          ],
+          [
+            '"The lion was asleep behind a big rock, and we could only see the end of its tail."',
+            "狮子在大石头后面睡觉，我们只能看到它的尾巴尖。",
+          ],
+        ],
+        [
+          ["What happened after they sat down to eat ice cream?", "他们坐下吃冰淇淋后发生了什么？"],
+          ["The lion woke up and came to the front", "狮子醒了，走到了前面"],
+          [
+            ["The penguins swam to them", "企鹅游到他们身边"],
+            ["Rose fell asleep", "罗丝睡着了"],
+          ],
+          ['"Suddenly, the lion woke up. It walked to the front, looked at us."', "突然，狮子醒了，它走到前面，看着我们。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-talent-show",
+      title: ["The Talent Show", "才艺表演"],
+      body: `Last Saturday evening, our community center had a talent show. Anyone in the neighborhood could take part. My best friend Jack and I decided to play a song together. He plays the guitar, and I sing.
+
+We practiced every day for two weeks. At first, it was terrible. Jack played too fast, and I forgot the words. But slowly we got better.
+
+On the night of the show, the hall was full. There were about a hundred people, and I felt very nervous. Before us, a little girl did magic with cards, and an old man played the violin. Then a group of grandmothers danced in red dresses. Everyone cheered for them.
+
+Then it was our turn. When I walked onto the stage, my legs were shaking. Jack started to play, and I began to sing. In the middle of the song, I forgot a line. For a moment, my mind was empty. But then the people in the front row started to sing the words with me! It was a very famous song, so many people knew it. Soon the whole hall was singing.
+
+We did not win the prize. The grandmothers won. But when we finished, everyone stood up and cheered. It was the best mistake I have ever made.`,
+      names: ["Jack"],
+      questions: [
+        [
+          ["What did the writer and Jack do in the show?", "作者和杰克在表演中做了什么？"],
+          ["Played and sang a song", "弹唱了一首歌"],
+          [
+            ["Did magic with cards", "用纸牌变魔术"],
+            ["Danced in red dresses", "穿红裙子跳舞"],
+          ],
+          [
+            '"My best friend Jack and I decided to play a song together. He plays the guitar, and I sing."',
+            "我和好朋友杰克决定一起表演一首歌，他弹吉他，我唱歌。",
+          ],
+        ],
+        [
+          ["What happened when the writer forgot a line?", "作者忘词时发生了什么？"],
+          ["People in the front row sang the words with the writer", "前排的人跟着作者唱出了歌词"],
+          [
+            ["Jack stopped playing the guitar", "杰克停止弹吉他"],
+            ["The writer ran off the stage", "作者跑下了舞台"],
+          ],
+          ['"But then the people in the front row started to sing the words with me!"', "可是前排的人开始跟我一起唱起歌词来！"],
+        ],
+        [
+          ["Who won the prize?", "谁获奖了？"],
+          ["The group of grandmothers", "那群奶奶"],
+          [
+            ["The writer and Jack", "作者和杰克"],
+            ["The old man with the violin", "拉小提琴的老人"],
+          ],
+          ['"We did not win the prize. The grandmothers won."', "我们没有获奖，奶奶们赢了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-teaching-my-brother-to-ride",
+      title: ["Teaching My Brother to Ride", "教弟弟骑车"],
+      body: `My little brother Tom is six years old. For his birthday, he got a small red bike. Last Sunday, I decided to teach him to ride it without the little side wheels.
+
+We went to the park early in the morning, when there were not many people. Tom was excited, but he was also scared. "What if I fall?" he asked. "You will fall," I said. "Everyone falls. That is how you learn."
+
+First, I held the back of his seat and ran next to him. He moved his feet round and round, but the bike went from left to right like a fish.
+
+Then I remembered how our dad taught me. "Look in front of you, not at your feet," I said. "And go a little faster. A fast bike is easier to keep up than a slow one."
+
+We tried again and again. Tom fell three times. But he got back on the bike every time.
+
+At about eleven o'clock, I let go of the seat, but I did not tell him. Tom rode all the way to the big tree by himself. When he turned around and saw me far behind, his face was full of surprise. Then he started to laugh. "I am doing it!" he shouted.`,
+      names: ["Tom"],
+      questions: [
+        [
+          ["Why did they go to the park early?", "他们为什么一早去公园？"],
+          ["There were not many people then", "那时人不多"],
+          [
+            ["It was too hot in the afternoon", "下午太热"],
+            ["The park closed at eleven", "公园十一点关门"],
+          ],
+          ['"We went to the park early in the morning, when there were not many people."', "我们一大早去公园，那时人不多。"],
+        ],
+        [
+          ["What advice did the writer give Tom?", "作者给了汤姆什么建议？"],
+          ["Look in front of you and go a little faster", "往前看，骑快一点"],
+          [
+            ["Look at your feet all the time", "一直看着脚"],
+            ["Ride very slowly", "骑得很慢"],
+          ],
+          ['"Look in front of you, not at your feet," I said. "And go a little faster."', "我说：“往前看，别看脚。再骑快一点。”"],
+        ],
+        [
+          ["How did Tom feel when he saw the writer far behind?", "汤姆看到作者远远落在后面时有什么感受？"],
+          ["Surprised and then very happy", "先是吃惊，然后很高兴"],
+          [
+            ["Angry with the writer", "生作者的气"],
+            ["Scared and sad", "害怕又难过"],
+          ],
+          [
+            '"When he turned around and saw me far behind, his face was full of surprise. Then he started to laugh."',
+            "他转身看见我远远在后面，满脸惊讶，接着笑了起来。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
