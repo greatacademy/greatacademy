@@ -3773,6 +3773,18 @@ export const notDrawn: readonly string[] = [
   "类型",
   "型号",
   "模型",
+  "大型",
+  "小型",
+  "新型",
+  "千克",
+  "克服",
+  "电波",
+  "辐射",
+  "燃料",
+  "宝贵",
+  "二维码",
+  "应用",
+  "更新",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
