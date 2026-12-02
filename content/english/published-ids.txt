@@ -661,6 +661,8 @@ topic dangling-modifiers fixing-a-dangling-modifier spotting-a-dangling-modifier
 topic dashes-parentheses-and-ellipses dashes-and-parentheses ellipses
 topic defining-a-term-in-a-sentence defining-it-in-the-explanation the-better-definition
 topic defining-a-term-in-an-argument the-definition-that-works what-kind-of-definition
+topic delivering-a-persuasive-speech make-the-key-point-stand-out
+topic describing-with-details describe-out-loud
 topic describing-words finding-the-describing-word naming-action-or-describing
 topic dialects-and-registers-in-stories dialect-or-register what-the-speech-shows
 topic distinguishing-observation-and-inference a-fair-inference observation-inference-or-prediction
@@ -740,6 +742,7 @@ topic gaokao-practical-writing practical-writing
 topic gaokao-seven-from-five middle-gaps opening-and-closing-gaps
 topic gerund-and-infinitive-phrases gerund-or-infinitive-after-a-verb naming-the-verbal what-the-phrase-does
 topic gerunds-and-infinitives choose preposition write
+topic giving-a-short-report report-from-notes
 topic good-and-well-bad-and-badly after-a-linking-verb bad-or-badly good-or-well
 topic grade-1-listening-all-about-me passages
 topic grade-1-listening-bugs-and-growing-things passages
@@ -1216,6 +1219,13 @@ topic present-perfect-with-just-already-and-yet which-word write
 topic present-simple choose no-be
 topic present-simple-negatives choose fix make
 topic present-simple-questions answer choose write
+topic presenting-a-perspective signpost-the-other-side
+topic presenting-a-report-grade-4 point-by-point
+topic presenting-an-argument evidence-then-reasoning
+topic presenting-an-opinion opinion-with-reasons
+topic presenting-claims-and-findings claim-then-findings
+topic presenting-findings-grade-10 cite-as-you-speak
+topic presenting-with-digital-media media-with-a-purpose
 topic previewing-the-topic the-preview-in-the-order-of-the-sections the-preview-that-matches-the-sections
 topic primary-and-secondary-sources primary-or-secondary the-best-source
 topic print-or-video-or-audio advantage-and-drawback
@@ -1403,6 +1413,7 @@ topic synthesizing-sources two-sources-one-claim
 topic taking-notes-from-a-text choosing-the-note the-shortest-note
 topic technical-words-in-context meaning-from-the-text the-kind-of-clue
 topic telling-a-story-in-order the-sentence-out-of-order the-time-word
+topic telling-about-an-experience tell-it-in-order
 topic telling-and-asking-sentences telling-or-asking the-end-mark
 topic text-features what-a-feature-does where-to-look
 topic text-features-in-science the-feature-to-use what-a-heading-promises

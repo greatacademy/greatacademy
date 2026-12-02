@@ -13,6 +13,7 @@ import { GRADE_11_CRITERIA } from "./criteria-grade-11.ts";
 import { GRADE_12_CRITERIA } from "./criteria-grade-12.ts";
 import { LEVEL_CRITERIA } from "./criteria-levels.ts";
 import { NATIVE_CRITERIA } from "./criteria-native.ts";
+import { TALK_CRITERIA } from "./criteria-talks.ts";
 
 /** WRITING_CRITERIA are the criteria of the first writing levels of docs/english-curriculum.md §8.1: W2 meaning checks, W4 paragraphs and the moves of W5 essays, with starting questions to be calibrated. */
 export const WRITING_CRITERIA: readonly CriterionSpec[] = judgedBy("writing", [
@@ -271,7 +272,9 @@ export const WRITING_CRITERIA: readonly CriterionSpec[] = judgedBy("writing", [
   ...EXAM_CRITERIA,
 ]);
 
-/** criterionById finds a criterion of WRITING_CRITERIA or CONVERSATION_CRITERIA, or undefined. */
+/** criterionById finds a criterion of WRITING_CRITERIA, CONVERSATION_CRITERIA or TALK_CRITERIA, or undefined. */
 export function criterionById(id: string): CriterionSpec | undefined {
-  return WRITING_CRITERIA.find((c) => c.id === id) ?? CONVERSATION_CRITERIA.find((c) => c.id === id);
+  return (
+    WRITING_CRITERIA.find((c) => c.id === id) ?? CONVERSATION_CRITERIA.find((c) => c.id === id) ?? TALK_CRITERIA.find((c) => c.id === id)
+  );
 }
