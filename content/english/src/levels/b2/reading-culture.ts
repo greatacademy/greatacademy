@@ -1039,5 +1039,105 @@ For visitors to a new country, learning the rules of gift-giving is a small but 
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-first-writing",
+      title: ["The first writing", "最早的文字"],
+      body: `Humans have been speaking for many thousands of years, but writing is a much more recent invention. As far as we know, it was invented in only a few places: in Mesopotamia, in what is now Iraq, around 3200 BC; in Egypt at about the same time; in China by around 1200 BC; and in Central America by around 600 BC. Every writing system used in the world today is descended from one of these.
+
+The earliest writing in Mesopotamia was not used for poetry or history. It was used for accounting. Leaders in the growing cities needed to record how much grain, beer and livestock had been received and given out. At first they used small clay tokens to represent goods; later they made marks in clay tablets with a reed. Over centuries, these marks developed into a script called cuneiform, from the Latin word for "wedge", because of the shape of its marks.
+
+The earliest Chinese writing that survives is found on oracle bones from the late Shang dynasty. Kings asked questions of their ancestors about harvests, weather, wars and illness, and diviners carved the questions onto the shoulder bones of cattle or the shells of turtles. They then applied heat until the bone cracked, and read the answer in the cracks. Many of the characters on these bones can still be recognised as the ancestors of modern Chinese characters, which makes Chinese one of the oldest writing systems still in use.
+
+Early writing systems had to solve a basic problem: how to represent spoken language with marks. Most began with pictures of objects. But pictures alone cannot easily express abstract ideas, grammar or names. Writers solved this by using the "rebus" principle, in which a picture stands for the sound of a word rather than its meaning. Over time, many systems combined signs for meaning with signs for sound. Chinese characters still often contain both a part that suggests the meaning and a part that suggests the pronunciation.
+
+The alphabet, in which each sign represents a single sound, developed later, around 1800 BC, among people who spoke a Semitic language and had contact with Egyptian writing. Through the Phoenicians, a trading people of the eastern Mediterranean, it spread to the Greeks, who added letters for vowels, and then to the Romans. The letters you are reading now are its descendants.
+
+Writing changed human history. It allowed laws to be fixed, knowledge to be kept and passed on across generations, and empires to be governed across great distances. It is no exaggeration to say that history itself, as opposed to prehistory, begins with writing.`,
+      names: [
+        "Mesopotamia",
+        "Iraq",
+        "BC",
+        "Egypt",
+        "China",
+        "Central",
+        "America",
+        "Latin",
+        "Epic",
+        "Gilgamesh",
+        "Chinese",
+        "Shang",
+        "Semitic",
+        "Egyptian",
+        "Phoenicians",
+        "Mediterranean",
+        "Greeks",
+        "Romans",
+      ],
+      glossed: [
+        "shells",
+        "cracked",
+        "cracks",
+        "descended",
+        "accounting",
+        "livestock",
+        "clay",
+        "tokens",
+        "tablets",
+        "reed",
+        "script",
+        "cuneiform",
+        "wedge",
+        "oracle",
+        "dynasty",
+        "ancestors",
+        "harvests",
+        "diviners",
+        "cattle",
+        "turtles",
+        "abstract",
+        "rebus",
+        "pronunciation",
+        "alphabet",
+        "vowels",
+        "descendants",
+        "exaggeration",
+        "prehistory",
+      ],
+      questions: [
+        [
+          ["What was the earliest writing in Mesopotamia used for?", "美索不达米亚最早的文字用来做什么？"],
+          ["Recording goods such as grain and livestock", "记录粮食、牲畜等物品"],
+          [
+            ["Writing poems", "写诗"],
+            ["Telling stories to children", "给孩子讲故事"],
+          ],
+          [
+            '"It was used for accounting. Leaders ... needed to record how much grain, beer and livestock had been received and given out."',
+            "它用于记账，官员需要记录收到和发出了多少粮食、啤酒和牲畜。",
+          ],
+        ],
+        [
+          ["How were oracle bones used?", "甲骨是怎样使用的？"],
+          ["Questions were carved on them and heated until they cracked", "把问题刻在上面，加热直到裂开"],
+          [
+            ["They were used as money", "它们被当作钱用"],
+            ["They were buried with kings as food", "它们作为食物和国王一起埋葬"],
+          ],
+          [
+            '"Diviners carved the questions onto the shoulder bones of cattle ... They then applied heat until the bone cracked, and read the answer in the cracks."',
+            "占卜者把问题刻在牛肩胛骨上，然后加热直到骨头裂开，从裂纹中读出答案。",
+          ],
+        ],
+        [
+          ["What did the Greeks add to the alphabet?", "希腊人给字母表增加了什么？"],
+          ["Letters for vowels", "元音字母"],
+          [
+            ["Pictures of animals", "动物图画"],
+            ["Chinese characters", "汉字"],
+          ],
+          ['"It spread to the Greeks, who added letters for vowels."', "它传到希腊人那里，希腊人增加了元音字母。"],
+        ],
+      ],
+    }),
   ],
 };

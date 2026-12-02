@@ -969,5 +969,74 @@ Cities are responding in different ways. The Netherlands, a third of which lies 
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-power-from-the-wind",
+      title: ["Power from the wind", "来自风的电力"],
+      body: `For thousands of years, people used the wind to sail ships, grind grain and pump water. Today, huge wind turbines, some taller than a seventy-storey building, turn the wind into electricity. Wind power has grown faster than almost any other source of energy, and in some countries it now produces a large share of all electricity. In Denmark, wind provides more than half; in China, which has more wind power than any other country, the amount has grown many times over in the past fifteen years.
+
+A modern wind turbine works in a simple way. The wind turns large blades, usually three, which are connected to a generator inside the box at the top of the tower. As the blades turn, the generator produces electricity. The amount of energy in the wind rises steeply with its speed: if the wind speed doubles, the available energy increases about eight times. That is why turbines are built where winds are strong and steady, such as hilltops, open plains and the sea, and why they have grown taller, since winds are stronger higher up.
+
+The great advantage of wind power is that, once a turbine is built, it produces electricity without burning fuel or releasing carbon dioxide. Its cost has fallen dramatically. In many parts of the world, new wind farms now produce electricity at a lower cost than new power stations that burn coal or gas. Wind farms at sea, known as offshore wind, are more expensive to build but benefit from stronger and more reliable winds.
+
+Wind power also has problems. The most obvious is that the wind does not always blow. On calm days, turbines produce little, so electricity systems need other sources, storage or connections to other regions to keep the lights on. As the share of wind and solar power grows, managing these changes becomes more important, and countries are investing in batteries, stronger power networks and other forms of storage.
+
+There are local concerns too. Some people object to how turbines look in the countryside or to their noise. Turbines can kill birds and bats, although careful choice of location reduces the risk, and the number of birds killed is small compared with those killed by cats and cars. The blades are difficult to recycle, and companies are developing new materials that can be reused.
+
+Despite these challenges, most energy experts expect wind power to play a central role in reducing emissions. The wind is free, it will never run out, and it blows in almost every country. Learning to use it well may be one of the most important tasks of this century.`,
+      names: ["Denmark", "China"],
+      glossed: [
+        "grind",
+        "grain",
+        "pump",
+        "turbines",
+        "turbine",
+        "seventy-storey",
+        "blades",
+        "generator",
+        "steeply",
+        "hilltops",
+        "plains",
+        "carbon",
+        "dioxide",
+        "offshore",
+        "solar",
+        "storage",
+        "bats",
+        "recycle",
+        "emissions",
+      ],
+      questions: [
+        [
+          ["What happens to the energy in the wind if the wind speed doubles?", "风速加倍时，风中的能量会怎样？"],
+          ["It increases about eight times", "增加约八倍"],
+          [
+            ["It doubles", "增加一倍"],
+            ["It stays the same", "保持不变"],
+          ],
+          ['"If the wind speed doubles, the available energy increases about eight times."', "如果风速加倍，可用的能量会增加约八倍。"],
+        ],
+        [
+          ["What is the main weakness of wind power?", "风力发电的主要缺点是什么？"],
+          ["The wind does not always blow", "风并不总在吹"],
+          [
+            ["It releases a lot of carbon dioxide", "它释放大量二氧化碳"],
+            ["It is more expensive than all other sources", "它比所有其他能源都贵"],
+          ],
+          ['"The most obvious is that the wind does not always blow."', "最明显的是风并不总在吹。"],
+        ],
+        [
+          ["How does the number of birds killed by turbines compare with other causes?", "风力机造成的鸟类死亡数与其他原因相比如何？"],
+          ["It is small compared with cats, cars and buildings", "与猫、汽车和建筑相比很小"],
+          [
+            ["It is larger than all other causes", "比所有其他原因都多"],
+            ["Turbines never kill birds", "风力机从不伤鸟"],
+          ],
+          [
+            '"The number of birds killed is small compared with those killed by cats and cars."',
+            "风力机杀死的鸟与猫、汽车和建筑物杀死的相比数量很少。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

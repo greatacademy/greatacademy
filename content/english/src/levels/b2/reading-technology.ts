@@ -971,5 +971,97 @@ Spencer, who never finished school, received a payment of just two dollars from 
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-how-a-touch-screen-feels-your-finger",
+      title: ["How a touch screen feels your finger", "触摸屏怎样感知手指"],
+      body: `Most people touch a screen hundreds of times a day without thinking about it. They tap, swipe, pinch to zoom and type on keyboards made of light. Yet as recently as 2007, when the first iPhone was introduced, a phone controlled mainly by touching glass with fingers seemed revolutionary. How does a screen know where your finger is?
+
+The most common type in phones and tablets today is the capacitive touch screen. Behind the glass is a very thin grid of transparent conductive material, usually indium tin oxide, arranged in rows and columns. A small electric field is created across this grid. The human body conducts electricity, so when a finger comes close to the screen, it changes the electric field at that point, changing a property called capacitance. A small chip measures the capacitance at each point where the rows and columns cross, many times a second, and calculates exactly where the change has occurred.
+
+Because each crossing point is measured on its own, these screens can detect several fingers at once. This is what makes gestures such as pinching to zoom possible. Software then interprets the pattern of touches: a quick tap, a long press, a swipe in a particular direction.
+
+The same principle explains some common experiences. Capacitive screens do not respond to ordinary gloves, because the material blocks the electric connection with the finger; special gloves have conductive threads in their fingertips. They also do not respond well to a plastic pen, which is why styluses designed for phones have conductive tips. Water on the screen can cause errors in the sensors, since water also conducts electricity.
+
+An older type, the resistive touch screen, works in another way. It has two flexible layers separated by a small gap. When you press, the layers touch, completing an electric circuit at that point. Resistive screens work with any object, including gloves and pens, and are cheap, so they are still used in some machines in shops, factories and hospitals. But they require pressure, are less clear and usually detect only one touch at a time.
+
+Large screens may use infrared light beams across their surface; when a finger breaks the beams, the position is detected. Research continues into screens that provide physical feedback, allowing people to "feel" buttons or textures through vibrations.
+
+The touch screen has changed the way people of all ages interact with technology. Very young children, who cannot yet read or use a keyboard, can learn to use a tablet within minutes. That ease of use, built on careful engineering, is one reason touch screens have spread to cars, kitchens, ticket machines and almost every corner of daily life.`,
+      names: ["iPhone"],
+      glossed: [
+        "tap",
+        "swipe",
+        "pinch",
+        "pinching",
+        "zoom",
+        "revolutionary",
+        "tablets",
+        "tablet",
+        "capacitive",
+        "grid",
+        "transparent",
+        "conductive",
+        "indium",
+        "tin",
+        "oxide",
+        "conducts",
+        "capacitance",
+        "chip",
+        "gestures",
+        "interprets",
+        "gloves",
+        "threads",
+        "fingertips",
+        "styluses",
+        "sensors",
+        "resistive",
+        "flexible",
+        "circuit",
+        "infrared",
+        "beams",
+        "feedback",
+        "textures",
+        "vibrations",
+        "interact",
+      ],
+      questions: [
+        [
+          ["How does a capacitive screen know where your finger is?", "电容式屏幕怎样知道手指在哪里？"],
+          ["The finger changes the electric field at that point", "手指改变了那个位置的电场"],
+          [
+            ["The finger presses two layers together", "手指把两层压在一起"],
+            ["A camera watches the finger", "摄像头看着手指"],
+          ],
+          [
+            '"When a finger comes close to the screen, it changes the electric field at that point."',
+            "手指靠近屏幕时，会改变那个位置的电场。",
+          ],
+        ],
+        [
+          ["Why do ordinary gloves not work on phone screens?", "为什么普通手套在手机屏幕上不管用？"],
+          ["They block the electrical connection with the finger", "它们阻断了与手指的电连接"],
+          [
+            ["They are too warm", "它们太暖和"],
+            ["They make the screen dirty", "它们把屏幕弄脏"],
+          ],
+          [
+            '"Capacitive screens do not respond to ordinary gloves, because the material blocks the electric connection with the finger."',
+            "电容屏对普通手套没反应，因为手套材料阻断了与手指的电连接。",
+          ],
+        ],
+        [
+          ["Why are resistive screens still used in some machines?", "为什么一些机器仍然使用电阻屏？"],
+          ["They work with any object and are cheap", "任何物体都能操作，而且便宜"],
+          [
+            ["They can detect many fingers at once", "它们能同时识别多个手指"],
+            ["They are clearer than other screens", "它们比其他屏幕更清晰"],
+          ],
+          [
+            '"Resistive screens work with any object, including gloves and pens, and are cheap."',
+            "电阻屏用任何物体都能操作，包括手套和笔，而且便宜。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

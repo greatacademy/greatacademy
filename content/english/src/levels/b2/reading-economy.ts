@@ -964,5 +964,78 @@ Yet microfinance is not a failure. Researchers note that poor families often use
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-one-money-for-many-countries",
+      title: ["One money for many countries", "许多国家的同一种货币"],
+      body: `On 1 January 2002, people in twelve European countries woke up to a new kind of money. The French franc, the German mark, the Italian lira and other national currencies, some of them centuries old, were replaced by euro notes and coins. Today, the euro is used by twenty countries and around three hundred and fifty million people. It is the second most important currency in the world, after the US dollar. Yet it remains one of the biggest economic experiments in history.
+
+The reasons for creating the euro were both economic and political. Businesses trading across Europe no longer had to change money or worry about exchange rates moving against them. Its leaders also hoped that a shared currency would bring the countries of Europe together, after a century in which they had fought two terrible wars.
+
+But a shared currency has costs as well as benefits. Usually, each country has its own central bank, which can raise or lower interest rates to suit its economy. When the economy is weak, the bank can lower rates to encourage borrowing and spending; when prices are rising too fast, it can raise them. Countries in the euro area give up this power to the European Central Bank, which sets one interest rate for all. A rate that suits a booming economy may be too high for one in trouble.
+
+These problems became very clear after the financial crisis of 2008. Greece, Ireland, Portugal, Spain and Cyprus had serious debt problems. Because they could not lower interest rates or reduce the value of their currency, they had to cut spending a lot and accept emergency loans from other members, with strict conditions. Unemployment in Greece and Spain rose above twenty-five percent, and there was serious discussion about whether Greece would leave the euro. In 2012, the head of the European Central Bank, Mario Draghi, promised to do "whatever it takes" to preserve the euro, and the crisis gradually eased.
+
+Experts have long discussed what makes a successful currency area. Robert Mundell, who won a Nobel Prize for his work on this question, argued that a shared currency works best when workers can move easily between regions and when there is a system for sending money from strong regions to weak ones, as happens within a single country. The euro area has only some of these features.
+
+Despite its difficulties, the euro has survived, and new members have continued to join, most recently Croatia in 2023. Whether it can become as steady as the currencies of single nations remains one of the central questions for Europe.`,
+      names: [
+        "European",
+        "French",
+        "German",
+        "Italian",
+        "Central",
+        "Bank",
+        "Greece",
+        "Ireland",
+        "Portugal",
+        "Spain",
+        "Cyprus",
+        "Mario",
+        "Draghi",
+        "Robert",
+        "Mundell",
+        "Nobel",
+        "Prize",
+        "Croatia",
+        "Europe",
+        "US",
+      ],
+      glossed: ["franc", "mark", "lira", "currencies", "currency", "euro", "exports", "booming", "unemployment"],
+      questions: [
+        [
+          ["What did businesses gain from the euro?", "企业从欧元中得到了什么好处？"],
+          ["They no longer had to change money or worry about exchange rates", "它们不再需要换钱或担心汇率"],
+          [
+            ["They no longer had to pay taxes", "它们不再需要交税"],
+            ["They could set their own interest rates", "它们可以自己定利率"],
+          ],
+          [
+            '"Businesses trading across Europe no longer had to change money or worry about exchange rates moving against them."',
+            "在欧洲各地做生意的企业不再需要换钱，也不用担心汇率不利变动。",
+          ],
+        ],
+        [
+          ["What power do euro countries give up?", "欧元区国家放弃了什么权力？"],
+          ["The power to set their own interest rates", "自己设定利率的权力"],
+          [
+            ["The power to make their own laws", "制定自己法律的权力"],
+            ["The power to choose their leaders", "选择自己领导人的权力"],
+          ],
+          [
+            '"Countries in the euro area give up this power to the European Central Bank, which sets one interest rate for all."',
+            "欧元区国家把这项权力交给了欧洲央行，由它为所有国家设定统一利率。",
+          ],
+        ],
+        [
+          ["What did Mario Draghi promise in 2012?", "马里奥·德拉吉在 2012 年承诺了什么？"],
+          ["To do whatever it takes to preserve the euro", "不惜一切代价保住欧元"],
+          [
+            ["To end the euro", "结束欧元"],
+            ["To give every country its own currency again", "让每个国家重新拥有自己的货币"],
+          ],
+          ["\"Mario Draghi, promised to do 'whatever it takes' to preserve the euro.\"", '马里奥·德拉吉承诺"不惜一切代价"保住欧元。'],
+        ],
+      ],
+    }),
   ],
 };

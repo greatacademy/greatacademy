@@ -846,5 +846,75 @@ Not everyone is convinced. Shop owners sometimes fear that removing parking will
         ],
       ],
     }),
+    passage({
+      id: "b2-society-starting-again-abroad",
+      title: ["Starting again abroad", "在国外重新开始"],
+      body: `Around the world, about two hundred and eighty million people live in a country other than the one in which they were born. Some moved for work or study, some to join family, and some to escape war or persecution. Their stories are very different, but many of them share a common experience: the challenge of starting life again in a new place.
+
+Researchers often describe the reasons for migration in terms of "push" and "pull" factors. Push factors drive people away from home: poverty, unemployment, conflict, discrimination or natural disasters. Pull factors attract them to a new country: higher wages, better schools, safety, or relatives who have already settled there. Most migrants move for a mixture of reasons, and most move to nearby countries rather than across the world.
+
+Arriving in a new country brings many difficulties. Learning a new language can take years, and without it, finding work, dealing with the government and making friends are all harder. Qualifications earned at home are often not recognised, so a doctor or an engineer may have to work as a driver or a cleaner while studying again. Many migrants experience loneliness and homesickness, and some face prejudice. Psychologists use the term "acculturation" to describe the process of adapting to a new culture, and they note that people who keep their own culture while also taking part in the new one tend to cope best.
+
+Migration also brings great benefits, both to migrants and to the countries involved. Migrants often fill gaps in the labour market, in hospitals, farms, construction and care homes, as well as in universities and technology companies. Money sent home by migrant workers is a major source of income for many developing countries; for some, it is larger than all the foreign aid they receive. Migrants also start businesses at high rates.
+
+The children of migrants face their own particular situation. They often grow up between two cultures, speaking one language at home and another at school. Studies in many countries show that, after a difficult start, they often do as well as or better than their classmates at school, driven by the hopes of parents who made sacrifices for them.
+
+Public opinion about migration is often divided. Some people worry about effects on wages, housing and public services, or about rapid cultural change. Others emphasise the economic contribution of migrants and the moral duty to help refugees. Research suggests that effects on wages are usually small overall, but that they can be larger in particular places and jobs. Whatever people think, migration has been part of human history from the very beginning, and it will continue to shape the future.`,
+      glossed: [
+        "persecution",
+        "migration",
+        "migrants",
+        "migrant",
+        "unemployment",
+        "discrimination",
+        "qualifications",
+        "homesickness",
+        "prejudice",
+        "acculturation",
+        "labour",
+        "immigrants",
+        "sacrifices",
+        "emphasise",
+        "refugees",
+      ],
+      questions: [
+        [
+          ['What are "push factors"?', '什么是"推力因素"？'],
+          ["Things that drive people away from home, like poverty or war", "让人离开家乡的因素，比如贫困或战争"],
+          [
+            ["Things that attract people to a new country", "吸引人们去新国家的因素"],
+            ["Rules that stop people from leaving", "阻止人们离开的规定"],
+          ],
+          [
+            '"Push factors drive people away from home: poverty, unemployment, conflict, discrimination or natural disasters."',
+            "推力因素把人推离家乡：贫困、失业、冲突、歧视或自然灾害。",
+          ],
+        ],
+        [
+          ["Why may a migrant doctor work as a driver?", "为什么移民医生可能去当司机？"],
+          ["Their qualifications are often not recognised", "他们的资格常常不被承认"],
+          [
+            ["They prefer driving to medicine", "他们更喜欢开车而不是行医"],
+            ["There are no hospitals in the new country", "新国家没有医院"],
+          ],
+          [
+            '"Qualifications earned at home are often not recognised, so a doctor or an engineer may have to work as a driver or a cleaner."',
+            "在国内取得的资格常常不被承认，所以医生或工程师可能不得不当司机或清洁工。",
+          ],
+        ],
+        [
+          ["Which migrants tend to cope best, according to psychologists?", "心理学家认为，哪些移民适应得最好？"],
+          ["Those who keep their own culture and take part in the new one", "既保留自己文化又参与新文化的人"],
+          [
+            ["Those who forget their own culture completely", "完全忘掉自己文化的人"],
+            ["Those who avoid the new culture", "回避新文化的人"],
+          ],
+          [
+            '"People who keep their own culture while also taking part in the new one tend to cope best."',
+            "既保留自己的文化、又参与新文化的人往往适应得最好。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

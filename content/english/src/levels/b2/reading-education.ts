@@ -881,5 +881,69 @@ Many educators now argue for a broader approach. Rather than focusing only on wr
         ],
       ],
     }),
+    passage({
+      id: "b2-education-a-year-between",
+      title: ["A year between", "中间的一年"],
+      body: `In some countries, it is common for young people to take a year off between finishing school and starting university. They may travel, work, volunteer or learn new skills. In Britain, where the idea became popular in the second half of the twentieth century, it is known as a "gap year". In other countries, such as China and South Korea, where students usually move straight from school to university, the idea is much less common, though it is slowly attracting interest.
+
+People who support gap years point to several benefits. After years of exams, many students feel tired and not sure about what they want to study. A year away from the classroom can give them time to rest, to think and to gain experience of the world. Volunteering or travelling can build independence, confidence and an understanding of other cultures. Some universities, including Harvard, encourage students who have been accepted to delay their start for a year, believing that they arrive more mature and focused.
+
+There is some research to support these claims. Studies in Australia and the United States have found that students who took a gap year were more motivated at university and, in some cases, achieved higher grades than similar students who did not. A survey of gap year students in the United States found that many said the experience helped them choose their subject or career.
+
+However, critics raise important questions. Gap years can be expensive, particularly if they involve travel abroad, so they are more available to students from richer families. This means that the benefits may go mainly to those who are already advantaged. Some organised volunteering trips abroad have been criticised as "voluntourism": short trips in which young people from rich countries pay to do work, such as building schools or caring for children in orphanages, that may do little good or even cause harm. Others worry that a year away can make it harder to return to study, and that some students lose their academic habits.
+
+A gap year does not have to involve exotic travel. Many young people spend the year working near home, caring for relatives, learning a trade, or doing an internship. The important thing, according to advisers, is to plan the year with clear goals, so that it becomes a time of growth rather than simply a break.
+
+Whether to take a year off is a personal decision that depends on the situation, finances and goals of each student. For some, going straight to university is the right choice. For others, a year between school and further study can be one of the most valuable experiences of their lives.`,
+      names: ["Britain", "Norway", "Denmark", "Australia", "China", "South", "Korea", "Harvard", "United", "States"],
+      glossed: [
+        "gap",
+        "mature",
+        "motivated",
+        "advantaged",
+        "voluntourism",
+        "orphanages",
+        "academic",
+        "exotic",
+        "internship",
+        "advisers",
+        "finances",
+      ],
+      questions: [
+        [
+          ["Why does Harvard encourage some students to delay their start?", "哈佛为什么鼓励一些学生推迟入学？"],
+          ["It believes they arrive more mature and focused", "它认为他们入学时会更成熟、更专注"],
+          [
+            ["It does not have enough rooms", "它没有足够的房间"],
+            ["It wants them to fail", "它希望他们失败"],
+          ],
+          ['"Believing that they arrive more mature and focused."', "相信他们入学时会更成熟、更专注。"],
+        ],
+        [
+          ["Why may gap years be unfair?", "为什么间隔年可能不公平？"],
+          ["They are expensive, so richer students can take them more easily", "它们很贵，富裕学生更容易参加"],
+          [
+            ["Only boys are allowed to take them", "只允许男生参加"],
+            ["Universities refuse students who take them", "大学拒收参加过的学生"],
+          ],
+          [
+            '"Gap years can be expensive ... so they are more available to students from richer families."',
+            "间隔年可能很贵，所以富裕家庭的学生更容易参加。",
+          ],
+        ],
+        [
+          ['What is "voluntourism"?', '什么是"志愿旅游"？'],
+          ["Short paid trips to do volunteer work that may do little good", "付费短期出国做志愿工作，可能没什么益处"],
+          [
+            ["Working in a hotel for a year", "在酒店工作一年"],
+            ["Studying tourism at university", "在大学学习旅游"],
+          ],
+          [
+            '"Short trips in which young people from rich countries pay to do work ... that may do little good or even cause harm."',
+            "富国的年轻人花钱短期出国做工作，可能益处很少，甚至有害。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

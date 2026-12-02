@@ -1036,5 +1036,95 @@ Today, more than three hundred million operations are performed every year. Almo
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-doctor-who-said-wash-your-hands",
+      title: ['The doctor who said "wash your hands"', "让人洗手的医生"],
+      body: `In 1846, the General Hospital in Vienna had two clinics where women gave birth. In the first, run by doctors and medical students, around one mother in ten died of a terrible fever after giving birth. In the second, run by midwives, the death rate was far lower. The difference was so well known that some women asked not to be admitted to the first clinic.
+
+A young Hungarian doctor, Ignaz Semmelweis, was determined to find out why. He examined every difference between the two clinics and found nothing that explained it. Then, in 1847, a colleague died after his finger was cut by a knife while he was examining a dead body. His symptoms were the same as those of the mothers. Semmelweis realised that the doctors and students, who went straight from examining dead bodies to delivering babies, must be carrying something from the bodies to the women on their hands. The midwives did not examine dead bodies.
+
+Semmelweis ordered everyone in his clinic to wash their hands in a solution of chlorine before examining patients. The effect was dramatic. Within months, the death rate in the first clinic fell to around one or two percent, similar to the second clinic.
+
+You might expect Semmelweis to have been celebrated. Instead, his ideas were largely rejected. At the time, doctors did not know about germs; most believed that diseases were caused by bad air or by an imbalance in the body. The idea that doctors themselves were spreading disease was very offensive to many of them. Semmelweis also made his case badly. He published little for years, and when he did, he attacked his critics in anger. He lost his position in Vienna, returned to Hungary and, in 1865, died in a mental hospital, perhaps from an infection.
+
+Only after his death did science catch up with him. Soon afterwards, the French scientist Louis Pasteur showed that microorganisms cause disease, and the British surgeon Joseph Lister introduced antiseptic methods in surgery. Semmelweis is now remembered as a pioneer, and the tendency to reject new evidence because it goes against established beliefs is sometimes called the "Semmelweis reflex".
+
+Hand washing remains one of the simplest and best ways to prevent infection. Yet even today, studies in hospitals around the world find that health workers wash their hands far less often than they should. Infections caught in hospitals still affect millions of patients every year. The lesson of Semmelweis is not only about hygiene. It is also about how hard it can be for experts to accept that they themselves may be part of the problem.`,
+      names: [
+        "General",
+        "Hospital",
+        "Vienna",
+        "Hungarian",
+        "Ignaz",
+        "Semmelweis",
+        "Hungary",
+        "French",
+        "Louis",
+        "Pasteur",
+        "British",
+        "Joseph",
+        "Lister",
+      ],
+      glossed: [
+        "clinics",
+        "clinic",
+        "midwives",
+        "admitted",
+        "wards",
+        "symptoms",
+        "delivering",
+        "solution",
+        "chlorine",
+        "germs",
+        "imbalance",
+        "offensive",
+        "mental",
+        "infection",
+        "infections",
+        "microorganisms",
+        "antiseptic",
+        "pioneer",
+        "reflex",
+        "hygiene",
+      ],
+      questions: [
+        [
+          ["Why did more mothers die in the first clinic?", "为什么第一个产房死的母亲更多？"],
+          ["Doctors carried something from dead bodies to the women on their hands", "医生手上把尸体上的东西带给了产妇"],
+          [
+            ["The midwives were not well trained", "助产士训练不足"],
+            ["The women gave birth in the street", "产妇在街上分娩"],
+          ],
+          [
+            '"The doctors and students, who went straight from examining dead bodies to delivering babies, must be carrying something from the bodies to the women on their hands."',
+            "直接从检查尸体转去接生的医生和学生，一定是用手把尸体上的东西带给了产妇。",
+          ],
+        ],
+        [
+          ["What happened when Semmelweis made everyone wash their hands?", "塞麦尔维斯让所有人洗手后发生了什么？"],
+          ["The death rate fell to around one or two percent", "死亡率降到百分之一二左右"],
+          [
+            ["More women died than before", "死的妇女比以前更多"],
+            ["The second clinic closed", "第二个产房关闭了"],
+          ],
+          [
+            '"Within months, the death rate in the first clinic fell to around one or two percent."',
+            "几个月内，第一个产房的死亡率降到了百分之一到二左右。",
+          ],
+        ],
+        [
+          ['What is the "Semmelweis reflex"?', '什么是"塞麦尔维斯反射"？'],
+          ["Rejecting new evidence that goes against established beliefs", "拒绝违背既有观念的新证据"],
+          [
+            ["Washing hands without thinking", "不假思索地洗手"],
+            ["A disease caught in hospitals", "在医院感染的疾病"],
+          ],
+          [
+            "\"The tendency to reject new evidence because it goes against established beliefs is sometimes called the 'Semmelweis reflex'.\"",
+            '因为新证据违背既有观念就拒绝它的倾向，有时被称为"塞麦尔维斯反射"。',
+          ],
+        ],
+      ],
+    }),
   ],
 };

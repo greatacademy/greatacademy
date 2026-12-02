@@ -999,5 +999,86 @@ Critics point out that the strongest laws often apply to pets, while the billion
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-right-to-stay-silent",
+      title: ["The right to stay silent", "保持沉默的权利"],
+      body: `"You have the right to remain silent. Anything you say can and will be used against you in a court of law." These words, familiar from many American films, are known as the Miranda warning. They come from a decision of the United States Supreme Court in 1966, and they express one of the most important principles of criminal justice in many countries: that a person accused of a crime should not have to help prove their own guilt.
+
+In England in the seventeenth century, people accused of religious or political crimes could be brought before special courts and made to take an oath and answer questions about their beliefs. A man called John Lilburne refused to take the oath in 1637 and was whipped and imprisoned. His case became famous, and over time English courts accepted that no one should be compelled to accuse themselves. The principle later appeared in the Fifth Amendment to the United States Constitution, adopted in 1791.
+
+The Miranda case itself concerned a man called Ernesto Miranda, who was arrested in Arizona in 1963 and confessed to serious crimes after two hours of police interviews. He had not been told that he could stay silent or ask for a lawyer. The Supreme Court decided that his confession could not be used, and that police must inform suspects of their rights before asking them questions. Many police officers at the time were afraid that the decision would make it impossible to solve crimes. In practice, most suspects still choose to talk, even after hearing the warning.
+
+Why is the right considered so important? One reason is the danger of false confessions. Research has shown that innocent people sometimes confess to crimes they did not commit, especially after long, stressful interviews, when they are tired, frightened or confused, or when they are young or have learning difficulties. The right to silence, together with the right to a lawyer, is meant to protect people from pressure that could produce such confessions.
+
+Rules differ between countries. In England and Wales, a law passed in 1994 changed the traditional warning: suspects still have the right to remain silent, but courts may draw conclusions if they later rely on facts that they failed to mention when asked. Some critics argue that this makes the right weaker; others say it prevents suspects from inventing stories at the last minute.
+
+The balance is difficult. Societies want crimes to be solved and the guilty to be punished, but they also want to avoid punishing the innocent. The right to stay silent is one of the ways in which the law tries to protect that balance.`,
+      names: [
+        "American",
+        "Miranda",
+        "United",
+        "States",
+        "Supreme",
+        "Court",
+        "England",
+        "John",
+        "Lilburne",
+        "English",
+        "Fifth",
+        "Amendment",
+        "Constitution",
+        "Ernesto",
+        "Arizona",
+        "DNA",
+        "Wales",
+      ],
+      glossed: [
+        "criminal",
+        "guilt",
+        "oath",
+        "truthfully",
+        "conviction",
+        "whipped",
+        "imprisoned",
+        "compelled",
+        "confessed",
+        "confession",
+        "confessions",
+        "suspects",
+        "stressful",
+      ],
+      questions: [
+        [
+          ["What does the Miranda warning tell a person?", "米兰达警告告诉人们什么？"],
+          ["That they have the right to remain silent", "他们有权保持沉默"],
+          [
+            ["That they must answer every question", "他们必须回答每个问题"],
+            ["That they will be found guilty", "他们会被判有罪"],
+          ],
+          ['"You have the right to remain silent."', "你有权保持沉默。"],
+        ],
+        [
+          ["Why did the Supreme Court say Miranda's confession could not be used?", "最高法院为什么说米兰达的供词不能用？"],
+          ["He had not been told about his rights", "没有人告诉他他的权利"],
+          [
+            ["He had not committed any crime", "他没有犯任何罪"],
+            ["He confessed in another country", "他在别的国家认罪"],
+          ],
+          ['"He had not been told that he could stay silent or ask for a lawyer."', "没有人告诉他可以保持沉默或请律师。"],
+        ],
+        [
+          ["Why might innocent people confess to crimes?", "为什么无辜的人可能认罪？"],
+          ["After long, stressful interviews they may be tired, frightened or confused", "经过长时间紧张的审问，他们可能疲惫、害怕或困惑"],
+          [
+            ["They want to become famous", "他们想出名"],
+            ["They are paid to confess", "有人付钱让他们认罪"],
+          ],
+          [
+            '"Especially after long, stressful interviews, when they are tired, frightened or confused."',
+            "特别是在长时间紧张的审问之后，他们疲惫、害怕或困惑时。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

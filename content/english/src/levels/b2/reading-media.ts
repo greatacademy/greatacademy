@@ -937,5 +937,75 @@ Within a few years, filmmakers learned to use sound in creative ways: for music,
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-encyclopedia-anyone-can-edit",
+      title: ["The encyclopedia anyone can edit", "人人可编辑的百科全书"],
+      body: `For centuries, an encyclopedia was a set of heavy books, written by experts and checked by editors, that families bought at great expense and kept on a shelf. The Encyclopaedia Britannica, first published in Scotland in 1768, was the most famous. Then, in 2001, a website appeared with a strange idea: an encyclopedia that anyone could write and anyone could edit, without payment and without checking their qualifications. It was called Wikipedia.
+
+Many people expected it to fail. How could an encyclopedia written by volunteers, many of them anonymous, be reliable? Surely it would fill with errors, jokes and lies. Yet Wikipedia grew at an extraordinary speed. Today, it contains more than sixty million articles in over three hundred languages, and it is one of the most visited websites in the world. In 2012, after two hundred and forty-four years, the Britannica stopped printing its books.
+
+How does it work? Wikipedia relies on a few basic rules. Articles must be written from a neutral point of view, giving the main opinions on a subject. Facts must be supported by reliable published sources, which appear in footnotes. Original research, such as new theories of the writer, is not allowed. Every change to every article is recorded, so mistakes and deliberate damage, known as vandalism, can be quickly found and removed. A community of experienced volunteer editors, supported by automatic programs, watches for problems. Arguments are discussed on special "talk" pages that anyone can read.
+
+Studies of its accuracy have produced mixed but encouraging results. A famous comparison published by the journal Nature in 2005 found that Wikipedia articles on science contained only slightly more errors than the Britannica. Articles on popular subjects tend to be long and carefully checked; articles on less popular subjects may be short, out of date or one-sided.
+
+Wikipedia also has problems. Its editors are not a balanced group: surveys have found that most are men, and many live in North America and Europe. As a result, some subjects, including the history of women and the history of Africa and Asia, are less well covered. Articles about sensitive political subjects can become battlefields, with editors changing the work of others again and again. And because anyone can edit, false information can appear.
+
+Teachers often tell students not to cite Wikipedia in their work. Many librarians suggest a different approach: use it as a starting point to get an overview of a subject, and then follow its footnotes to the original sources. Used in this way, the encyclopedia that anyone can edit is a remarkable example of what people can achieve when they work together, without payment, to share knowledge.`,
+      names: ["Encyclopaedia", "Britannica", "Scotland", "Wikipedia", "English", "Nature", "North", "America", "Europe", "Africa", "Asia"],
+      glossed: [
+        "encyclopedia",
+        "editors",
+        "edit",
+        "qualifications",
+        "anonymous",
+        "neutral",
+        "footnotes",
+        "vandalism",
+        "accuracy",
+        "one-sided",
+        "battlefields",
+        "cite",
+        "librarians",
+        "overview",
+      ],
+      questions: [
+        [
+          ["Why did many people expect Wikipedia to fail?", "为什么许多人认为维基百科会失败？"],
+          ["They thought volunteers could not write a reliable encyclopedia", "他们认为志愿者写不出可靠的百科全书"],
+          [
+            ["They thought it was too expensive", "他们认为它太贵了"],
+            ["They thought no one used the internet", "他们认为没人上网"],
+          ],
+          [
+            '"How could an encyclopedia written by volunteers, many of them anonymous, be reliable?"',
+            "一部由志愿者（其中许多人匿名）写成的百科全书怎么可能可靠呢？",
+          ],
+        ],
+        [
+          ["How are mistakes on Wikipedia found and fixed?", "维基百科上的错误是怎样被发现和改正的？"],
+          ["Every change is recorded, so editors can find and reverse it", "每次修改都有记录，编辑可以找到并撤销"],
+          [
+            ["The government checks every article", "政府检查每篇文章"],
+            ["Articles are printed and checked by hand", "文章打印出来人工检查"],
+          ],
+          [
+            '"Every change to every article is recorded, so mistakes and deliberate damage ... can be quickly found and removed."',
+            "每篇文章的每次修改都有记录，所以错误和蓄意破坏能很快被发现和撤销。",
+          ],
+        ],
+        [
+          ["How do many librarians suggest using Wikipedia?", "许多图书管理员建议怎样使用维基百科？"],
+          ["As a starting point, then follow its sources", "作为起点，然后查看它引用的来源"],
+          [
+            ["As the only source for school work", "作为学校作业的唯一来源"],
+            ["Never at all", "完全不要用"],
+          ],
+          [
+            '"Use it as a starting point to get an overview of a subject, and then follow its footnotes to the original sources."',
+            "把它当作了解一个主题概况的起点，然后顺着脚注去找原始来源。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

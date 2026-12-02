@@ -854,5 +854,78 @@ What is clear is that yawning is not simply a sign of being bored, even if it ca
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-the-song-that-will-not-leave",
+      title: ["The song that will not leave", "挥之不去的歌"],
+      body: `You hear a few seconds of a song in a shop, and for the rest of the day it plays again and again in your head. You try to think of something else, but the tune keeps coming back. This experience is so common that it has a name: an earworm. Surveys suggest that more than ninety percent of people experience earworms at least once a week, and some experience them every day.
+
+Earworms are usually short fragments of a song, often the chorus, rather than the whole piece. They usually last from a few minutes to a few hours. Most people find them a little annoying or even pleasant, but for a small number, they can be distressing.
+
+A study published in 2016 by researchers in London analysed the songs that thousands of people reported as earworms. They found that the most "sticky" songs tended to share certain features. They were usually fast and had a melody with a common overall shape, rising and falling in a way that is easy to sing. At the same time, they contained some unusual intervals or repetitions that made them distinctive. Songs that were popular and played frequently on the radio were also more likely to become earworms, which suggests that repetition plays a part.
+
+Circumstances matter too. Earworms are more likely when we have heard a song recently or many times, when we are tired or worried, and when our minds are not busy, for example when walking, showering or doing routine tasks. Memory triggers can also bring them back: seeing a person, hearing a word or visiting a place connected with a song. Some researchers believe earworms may be connected to the tendency of the brain to complete patterns. If we hear only part of a song, the mind may keep replaying it, as if trying to finish it.
+
+How can you stop one? Trying hard not to think about a song often makes it come back more strongly. Instead, research suggests several strategies. Listening to the whole song may help the mind feel that it is finished. Doing a task that requires attention, such as a puzzle or a difficult crossword, can occupy the parts of the brain involved. One study found that chewing gum reduced earworms, perhaps because moving the jaw interferes with the "inner voice" that repeats the song.
+
+Earworms remind us how strongly music is tied to memory. The same features that make some songs impossible to forget may also explain why songs have been used for thousands of years to pass on stories, lessons and knowledge from one generation to the next.`,
+      names: ["London"],
+      glossed: [
+        "sticky",
+        "interferes",
+        "tune",
+        "earworm",
+        "earworms",
+        "fragments",
+        "chorus",
+        "distressing",
+        "melody",
+        "intervals",
+        "repetitions",
+        "repetition",
+        "distinctive",
+        "showering",
+        "triggers",
+        "replaying",
+        "crossword",
+        "chewing",
+        "gum",
+        "jaw",
+      ],
+      questions: [
+        [
+          ["How common are earworms?", "耳虫现象有多常见？"],
+          ["More than ninety percent of people have them at least once a week", "九成以上的人每周至少出现一次"],
+          [
+            ["Only musicians experience them", "只有音乐家会遇到"],
+            ["They happen once in a lifetime", "一生只出现一次"],
+          ],
+          ['"More than ninety percent of people experience earworms at least once a week."', "九成以上的人每周至少会有一次耳虫现象。"],
+        ],
+        [
+          ["What kind of songs tend to become earworms?", "什么样的歌容易成为耳虫？"],
+          ["Fast songs with an easy melody and something unusual", "节奏快、旋律易唱又有特别之处的歌"],
+          [
+            ["Very slow songs with no words", "非常慢、没有歌词的歌"],
+            ["Songs that nobody has heard before", "没人听过的歌"],
+          ],
+          [
+            '"They were usually fast and had a melody with a common overall shape ... At the same time, they contained some unusual intervals or repetitions."',
+            "它们通常节奏快，旋律走向常见，同时又有一些不寻常的音程或重复。",
+          ],
+        ],
+        [
+          ["Why might chewing gum help?", "嚼口香糖为什么可能有帮助？"],
+          ["Moving the jaw may interfere with the inner voice", "动下巴可能干扰内心的声音"],
+          [
+            ["It makes you forget all music", "它让你忘掉所有音乐"],
+            ["It makes the song louder", "它让歌声更大"],
+          ],
+          [
+            "\"Chewing gum reduced earworms, perhaps because moving the jaw interferes with the 'inner voice' that repeats the song.\"",
+            '嚼口香糖能减少耳虫，也许是因为动下巴会干扰重复那首歌的"内心声音"。',
+          ],
+        ],
+      ],
+    }),
   ],
 };
