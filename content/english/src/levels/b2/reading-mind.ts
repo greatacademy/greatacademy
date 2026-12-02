@@ -1074,5 +1074,77 @@ This suggests a way to make life feel longer. Trying new activities, visiting ne
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-the-marshmallow-test",
+      title: ["The marshmallow test", "棉花糖实验"],
+      body: `Around 1970, psychologists at Stanford University in California carried out a simple experiment with young children. A child was taken into a room and offered a treat, such as a marshmallow or a biscuit. The researcher explained that they had to leave the room for a while. If the child waited until the researcher returned, they would receive two treats. If they could not wait, they could ring a bell, and the researcher would come back, but they would get only one.
+
+The experiments, led by Walter Mischel, were designed to study how children manage to delay gratification, that is, to wait for a larger reward instead of taking a smaller one at once. Some children ate the treat almost immediately. Others waited the full fifteen minutes or so. The researchers were especially interested in the strategies the successful children used. Many covered their eyes, turned away, sang, talked to themselves or played with their hands and feet.
+
+The test became famous because of what happened later. Years afterwards, the researchers contacted some of the children who had taken part. Those who had waited longer at the age of four or five tended, as teenagers, to have higher test scores and were described by their parents as more able to cope with stress and concentrate. The results were often reported as showing that self control in early childhood predicts success in life, and the "marshmallow test" became one of the best known experiments in psychology.
+
+However, later research has made the picture more complicated. The original follow-up studies involved quite small numbers of children, mostly from families connected with Stanford. In 2018, researchers led by Tyler Watts repeated the study with more than nine hundred children from more varied backgrounds. They found a weaker link between waiting and later achievement, and much of that link disappeared once they took into account family background and early abilities.
+
+Other research has shown that whether children wait depends in part on whether they trust the adult. In one study, children who had experienced a researcher breaking a promise just before the test waited much less than those who had experienced a researcher keeping one. For a child whose life is uncertain, taking the treat now may be a sensible decision, not a lack of self control.
+
+The marshmallow test still teaches useful lessons. Self control matters, and it can be supported by strategies such as distraction. But behaviour also depends on circumstances. A single test at the age of four does not decide the future of any child, and the environment in which children grow up shapes the choices that make sense for them.`,
+      names: ["Stanford", "University", "California", "Walter", "Mischel", "Tyler", "Watts"],
+      glossed: [
+        "self",
+        "marshmallow",
+        "treat",
+        "treats",
+        "biscuit",
+        "gratification",
+        "reward",
+        "teenagers",
+        "concentrate",
+        "childhood",
+        "predicts",
+        "psychology",
+        "follow-up",
+        "uncertain",
+        "sensible",
+        "distraction",
+      ],
+      questions: [
+        [
+          ["What did children have to do to get two treats?", "孩子们怎样才能得到两份零食？"],
+          ["Wait until the researcher returned", "等研究人员回来"],
+          [
+            ["Ring the bell at once", "马上摇铃"],
+            ["Eat the first treat quickly", "赶快吃掉第一份"],
+          ],
+          [
+            '"If the child waited until the researcher returned, they would receive two treats."',
+            "如果孩子等到研究人员回来，就能得到两份零食。",
+          ],
+        ],
+        [
+          ["What did the 2018 study by Tyler Watts find?", "2018 年泰勒·沃茨的研究发现了什么？"],
+          ["A weaker link, much of it explained by family background", "联系较弱，其中很多可以用家庭背景解释"],
+          [
+            ["An even stronger link than before", "比以前更强的联系"],
+            ["That no children could wait", "没有孩子能等"],
+          ],
+          [
+            '"They found a weaker link between waiting and later achievement, and much of that link disappeared once they took into account family background."',
+            "他们发现等待与日后成就的联系较弱，考虑家庭背景后，这种联系大多消失了。",
+          ],
+        ],
+        [
+          ["Why might a child sensibly take the treat at once?", "为什么孩子马上吃掉零食可能是明智的？"],
+          ["Their life is uncertain and they do not trust the adult", "他们的生活不确定，也不信任大人"],
+          [
+            ["They are not hungry", "他们不饿"],
+            ["They do not like marshmallows", "他们不喜欢棉花糖"],
+          ],
+          [
+            '"For a child whose life is uncertain, taking the treat now may be a sensible decision."',
+            "对生活不确定的孩子来说，现在就吃掉零食可能是明智的决定。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

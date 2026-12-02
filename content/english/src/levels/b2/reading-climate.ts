@@ -1238,5 +1238,88 @@ The lessons from these projects are similar. Simply planting trees is not enough
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-why-bees-matter",
+      title: ["Why bees matter", "蜜蜂为什么重要"],
+      body: `When people think of bees, they usually think of honey. But the most important work that bees do is not making honey. It is pollination. As bees move from flower to flower collecting food, they carry pollen that allows plants to produce fruit and seeds. About three quarters of the main types of food crops benefit to some degree from animal pollination, including apples, almonds, coffee, tomatoes and many others. Without pollinators, our diets would be much poorer and many foods much more expensive.
+
+Honeybees are the best known pollinators, and beekeepers move hives from farm to farm to pollinate crops. But they are only one of about twenty thousand species of bees, most of which live alone rather than in large groups. Wild bees, along with flies, butterflies, beetles, birds and bats, do a large share of the work of pollination, and for some crops they work better than honeybees.
+
+In recent decades, scientists have reported worrying declines in many pollinators. In the winter of 2006 to 2007, beekeepers in the United States began reporting that large numbers of their honeybees had simply disappeared from their hives, a problem that became known as colony collapse disorder. Studies in Europe and North America have also found that many species of wild bees have become less common.
+
+There is no single cause. Scientists point to a mix of factors. Modern farming often replaces varied landscapes full of wild flowers with large fields of a single crop, which provide food for only a few weeks a year. Pesticides, chemicals used to kill insects that damage crops, can also harm bees. A group of pesticides called neonicotinoids has received particular attention, and in 2018 the European Union banned their use on crops grown outdoors. Parasites and diseases, including a mite that attacks honeybees, have spread around the world. Climate change is shifting the times when flowers open and the areas where bees can live.
+
+The good news is that many solutions are simple. Farmers can leave strips of wild flowers along the edges of their fields and reduce their use of pesticides. People with gardens can grow a variety of plants that flower at different times of the year, leave some areas wild and avoid using chemicals.
+
+Some researchers have explored the idea of using tiny robots to pollinate crops, but most experts believe it would be extremely expensive and far less efficient than protecting the insects that already do the job for free. Bees and other pollinators are a reminder that human food depends on the health of the natural world in ways we often fail to notice.`,
+      names: ["United", "States", "Europe", "North", "America", "European", "Union"],
+      glossed: [
+        "farming",
+        "honey",
+        "pollination",
+        "pollen",
+        "almonds",
+        "tomatoes",
+        "pollinators",
+        "honeybees",
+        "beekeepers",
+        "hives",
+        "pollinate",
+        "species",
+        "butterflies",
+        "beetles",
+        "bats",
+        "declines",
+        "colony",
+        "collapse",
+        "disorder",
+        "landscapes",
+        "pesticides",
+        "insects",
+        "neonicotinoids",
+        "outdoors",
+        "parasites",
+        "mite",
+        "shifting",
+        "strips",
+        "balcony",
+        "efficient",
+      ],
+      questions: [
+        [
+          ["What is the most important work that bees do?", "蜜蜂最重要的工作是什么？"],
+          ["Pollination", "授粉"],
+          [
+            ["Making honey", "酿蜜"],
+            ["Making wax", "制造蜂蜡"],
+          ],
+          ['"The most important work that bees do is not making honey. It is pollination."', "蜜蜂最重要的工作不是酿蜜，而是授粉。"],
+        ],
+        [
+          ["What is colony collapse disorder?", "什么是蜂群崩溃失调症？"],
+          ["Large numbers of honeybees disappearing from their hives", "大量蜜蜂从蜂箱中消失"],
+          [
+            ["A disease of flowers", "一种花的疾病"],
+            ["A new kind of honey", "一种新的蜂蜜"],
+          ],
+          [
+            '"Large numbers of their honeybees had simply disappeared from their hives, a problem that became known as colony collapse disorder."',
+            "大量蜜蜂从蜂箱中消失，这一问题被称为蜂群崩溃失调症。",
+          ],
+        ],
+        [
+          ["Why do most experts doubt that robots could replace bees?", "为什么多数专家怀疑机器人能取代蜜蜂？"],
+          ["It would be very expensive and far less efficient", "那样会非常昂贵，而且效率低得多"],
+          [
+            ["Robots cannot fly", "机器人不会飞"],
+            ["Farmers do not like robots", "农民不喜欢机器人"],
+          ],
+          [
+            '"It would be extremely expensive and far less efficient than protecting the insects that already do the job for free."',
+            "那样会极其昂贵，而且远不如保护已经免费干这活的昆虫有效。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

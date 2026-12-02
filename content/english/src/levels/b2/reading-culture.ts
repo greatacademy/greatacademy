@@ -1324,5 +1324,101 @@ Like many everyday objects, chopsticks show how practical tools become part of i
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-calendar-we-use",
+      title: ["The calendar we use", "我们使用的历法"],
+      body: `Most of the world today uses the same calendar to count days, months and years. But every calendar is a human invention, a compromise between the movements of the sun and the moon and the needs of religion, government and daily life. The calendar most people use today has a long and interesting history.
+
+The basic problem is that nature does not divide neatly. A year, the time the Earth takes to go around the sun, is about 365 days and six hours. A month based on the moon is about twenty-nine and a half days. Twelve lunar months make about 354 days, eleven days short of a year. Calendars based only on the moon, such as the Islamic calendar, therefore move through the seasons over time. Many other calendars, including the traditional Chinese calendar, combine the two: they follow the moon but add an extra month about every three years to keep up with the sun.
+
+The calendar used in most countries today began in ancient Rome. By the first century BC, the Roman calendar had become confused, and the months had moved months away from their seasons. In 46 BC, Julius Caesar introduced a new calendar, based on advice from astronomers, with 365 days and an extra day every fourth year. This Julian calendar was a great improvement, but it was still slightly too long, by about eleven minutes a year. Over the centuries, these minutes added up. By the sixteenth century, the calendar was ten days out of step with the sun, which affected the date of Easter.
+
+In 1582, Pope Gregory the Thirteenth introduced a reform. To correct the error, ten days were simply removed: in Catholic countries, Thursday, 4 October 1582 was followed by Friday, 15 October. To prevent the problem from returning, the rule for leap years was changed: years that end in hundreds would be leap years only if they could be divided by four hundred.
+
+Not everyone accepted the change at once. Many Protestant countries refused at first to follow a reform made by the Pope. Britain and its colonies did not change until 1752, when eleven days were removed. Russia changed only after the revolution of 1917, which is why the "October Revolution" took place in November by the new calendar. China officially adopted the Gregorian calendar in 1912, though the traditional calendar is still used for festivals such as the Spring Festival.
+
+Today, the Gregorian calendar is used for international business, travel and science, while many communities continue to use religious and traditional calendars alongside it. Each calendar is a record of how a culture has tried to bring order to time.`,
+      names: [
+        "Earth",
+        "Islamic",
+        "Chinese",
+        "Rome",
+        "BC",
+        "Roman",
+        "Julius",
+        "Caesar",
+        "Julian",
+        "Easter",
+        "Pope",
+        "Gregory",
+        "Thirteenth",
+        "Catholic",
+        "Thursday",
+        "October",
+        "Friday",
+        "Protestant",
+        "Britain",
+        "Russia",
+        "November",
+        "China",
+        "Gregorian",
+        "Spring",
+        "Festival",
+      ],
+      glossed: [
+        "calendar",
+        "calendars",
+        "sunrise",
+        "compromise",
+        "neatly",
+        "lunar",
+        "seasons",
+        "ancient",
+        "astronomers",
+        "reform",
+        "leap",
+        "colonies",
+        "reportedly",
+        "protested",
+        "shortened",
+        "revolution",
+        "officially",
+        "adopted",
+        "festivals",
+        "alongside",
+      ],
+      questions: [
+        [
+          ["Why do calendars based only on the moon move through the seasons?", "为什么纯阴历会在季节中移动？"],
+          ["Twelve lunar months are about eleven days shorter than a year", "十二个阴历月比一年短约十一天"],
+          [
+            ["The moon moves faster in winter", "月亮冬天走得更快"],
+            ["They have too many months", "它们的月份太多"],
+          ],
+          ['"Twelve lunar months make about 354 days, eleven days short of a year."', "十二个阴历月约 354 天，比一年少十一天。"],
+        ],
+        [
+          ["What was wrong with the Julian calendar?", "儒略历有什么问题？"],
+          ["It was about eleven minutes a year too long", "它每年长了约十一分钟"],
+          [
+            ["It had no leap years", "它没有闰年"],
+            ["It was based only on the moon", "它只以月亮为依据"],
+          ],
+          ['"It was still slightly too long, by about eleven minutes a year."', "它还是稍微长了一点，每年长约十一分钟。"],
+        ],
+        [
+          ["Why did the October Revolution take place in November?", "为什么十月革命发生在十一月？"],
+          ["Russia still used the old calendar in 1917", "1917 年俄国仍使用旧历"],
+          [
+            ["The revolution lasted two months", "革命持续了两个月"],
+            ["November was called October in Russia", "俄国把十一月叫作十月"],
+          ],
+          [
+            "\"Russia changed only after the revolution of 1917, which is why the 'October Revolution' took place in November by the new calendar.\"",
+            '俄国在 1917 年革命后才改历，所以按新历"十月革命"发生在十一月。',
+          ],
+        ],
+      ],
+    }),
   ],
 };

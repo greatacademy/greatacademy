@@ -1313,5 +1313,124 @@ Despite the advances of modern medicine, there is still no complete artificial r
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-disease-we-defeated",
+      title: ["The disease we defeated", "被我们战胜的疾病"],
+      body: `For thousands of years, smallpox was one of the most dangerous diseases on Earth. It caused fever and a rash of painful blisters that covered the body. About three in ten people who caught the most common form died, and many survivors were left with deep scars or blind. In the twentieth century alone, smallpox killed an estimated three hundred million people. Today, it no longer exists in nature. It is the only human disease that has ever been completely eradicated.
+
+People had long noticed that those who survived smallpox never caught it again. In China, India and parts of Africa, people used a method called variolation: material from a smallpox blister was put into a small cut in the skin or blown into the nose of a healthy person. This usually caused a mild illness that gave protection, although some people died.
+
+The great advance came in 1796. An English country doctor, Edward Jenner, had heard that milkmaids who caught cowpox, a mild disease of cows, did not catch smallpox. He took material from a cowpox blister on the hand of a milkmaid, Sarah Nelmes, and put it into a cut on the arm of an eight year old boy, James Phipps. Weeks later, he exposed the boy to smallpox. The boy did not become ill. Jenner called his method "vaccination", from the Latin word for cow, and the word is still used for all vaccines today.
+
+Vaccination spread quickly around the world, but smallpox remained common in many poorer countries. In 1967, the World Health Organization launched an intensive campaign to eradicate it, when the disease still affected millions of people a year. Vaccinating everyone in the world was impossible, so the campaign developed a clever strategy called "ring vaccination": health workers found every case quickly, isolated the patient and vaccinated everyone around them, creating a ring of protected people through which the virus could not spread. This worked because smallpox had clear symptoms and no animal hosts.
+
+The last natural case of smallpox occurred in October 1977, in a hospital cook called Ali Maow Maalin in Somalia. In 1980, the World Health Organization declared that smallpox had been eradicated.
+
+Small amounts of the virus are still kept in two high security laboratories, one in the United States and one in Russia, and there has been a long debate about whether they should be destroyed. The success against smallpox has encouraged efforts against other diseases. Polio has been reduced by more than ninety-nine percent, though it has not yet been eradicated. The story of smallpox shows what science, cooperation and persistence can achieve.`,
+      names: [
+        "Earth",
+        "China",
+        "India",
+        "Africa",
+        "Lady",
+        "Mary",
+        "Wortley",
+        "Montagu",
+        "Constantinople",
+        "England",
+        "English",
+        "Edward",
+        "Jenner",
+        "Sarah",
+        "Nelmes",
+        "James",
+        "Phipps",
+        "Latin",
+        "World",
+        "Health",
+        "Organization",
+        "October",
+        "Ali",
+        "Maow",
+        "Maalin",
+        "Somalia",
+        "United",
+        "States",
+        "Russia",
+      ],
+      glossed: [
+        "painful",
+        "campaign",
+        "smallpox",
+        "rash",
+        "blisters",
+        "blister",
+        "survivors",
+        "scars",
+        "estimated",
+        "eradicated",
+        "eradicate",
+        "variolation",
+        "mild",
+        "protection",
+        "milkmaids",
+        "milkmaid",
+        "cowpox",
+        "exposed",
+        "vaccination",
+        "vaccinating",
+        "vaccinated",
+        "vaccines",
+        "launched",
+        "intensive",
+        "isolated",
+        "virus",
+        "symptoms",
+        "hosts",
+        "polio",
+        "security",
+        "laboratories",
+        "cooperation",
+        "persistence",
+      ],
+      questions: [
+        [
+          ["What did Jenner notice about milkmaids?", "詹纳注意到挤奶女工有什么特点？"],
+          ["Those who caught cowpox did not catch smallpox", "得过牛痘的人不会得天花"],
+          [
+            ["They never caught any disease", "她们从不生病"],
+            ["They often died of smallpox", "她们常死于天花"],
+          ],
+          [
+            '"Milkmaids who caught cowpox, a mild disease of cows, did not catch smallpox."',
+            "得过牛痘（一种牛的轻微疾病）的挤奶女工不会得天花。",
+          ],
+        ],
+        [
+          ['What is "ring vaccination"?', '什么是"环形接种"？'],
+          ["Vaccinating everyone around each patient", "给每个病人周围的所有人接种"],
+          [
+            ["Vaccinating everyone in the world", "给世界上所有人接种"],
+            ["Giving each patient a ring", "给每个病人一枚戒指"],
+          ],
+          [
+            '"Health workers found every case quickly, isolated the patient and vaccinated everyone around them."',
+            "卫生工作者迅速找到每个病例，隔离病人，并给其周围所有人接种。",
+          ],
+        ],
+        [
+          ["Why did ring vaccination work for smallpox?", "环形接种为什么对天花有效？"],
+          ["It had clear symptoms and no animal hosts", "它症状明显，也没有动物宿主"],
+          [
+            ["It was not a dangerous disease", "它不是危险的疾病"],
+            ["It only affected children", "它只影响儿童"],
+          ],
+          [
+            '"This worked because smallpox had clear symptoms and no animal hosts."',
+            "这一方法有效，是因为天花症状明显，而且没有动物宿主。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

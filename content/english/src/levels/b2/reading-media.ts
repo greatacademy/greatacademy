@@ -1175,5 +1175,103 @@ Photography changed how people saw the world. It recorded wars, cities and faraw
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-small-pictures-we-type",
+      title: ["The small pictures we type", "我们打出的小图画"],
+      body: `A smiling face, a heart, a thumbs up, a crying laughing face: billions of these small pictures are sent every day in messages around the world. Emojis have become part of how people communicate. Yet they are a recent invention, and their history says a lot about how technology shapes language.
+
+Before emojis, there were emoticons, faces made from ordinary keyboard characters. In 1982, a computer scientist at Carnegie Mellon University in the United States, Scott Fahlman, suggested using :-) to mark jokes in online messages and :-( to mark serious ones, after a joke on a university message board was misunderstood.
+
+The first popular set of emojis was created in Japan in 1999 by Shigetaka Kurita, who worked for the mobile phone company NTT Docomo. Phone screens at the time were tiny, and messages were limited in length. Kurita designed one hundred and seventy-six simple pictures, each only twelve by twelve dots, showing weather, faces, transport and other everyday things. The word "emoji" is Japanese, combining "e", meaning picture, and "moji", meaning character. Its similarity to the English word "emotion" is a coincidence. The original set of Kurita is now in the collection of the Museum of Modern Art in New York.
+
+Emojis spread around the world after 2010, when they were added to Unicode, the international standard that allows text to work on different computers and phones. Soon afterwards, they appeared on keyboards for smartphones. Today, there are several thousand emojis, and new ones are approved every year by the Unicode Consortium, a group of technology companies. People can propose new emojis, and the choices have caused debate. Over time, the set has added a range of skin colours, more jobs for women, different types of families and foods from many cultures.
+
+Linguists have studied how emojis work. Most agree that they are not a language in themselves, because they lack grammar. Instead, they work like gestures and facial expressions in speech. In writing, it can be hard to tell whether someone is telling a joke, angry or friendly, and an emoji can show the tone of a message. A short "OK" can seem cold, while "OK" followed by a smile seems warm.
+
+Meaning also differs between people and cultures. The same emoji may look different on different phones. A thumbs up can seem friendly to some people but rude or dismissive to others. Some emojis have come to mean things very different from their original pictures.
+
+Emojis have not replaced words. But they have given written conversation something it long lacked: a way to show the feelings that, face to face, we show without words.`,
+      names: [
+        "Carnegie",
+        "Mellon",
+        "University",
+        "United",
+        "States",
+        "Scott",
+        "Fahlman",
+        "Japan",
+        "Shigetaka",
+        "Kurita",
+        "NTT",
+        "Docomo",
+        "Japanese",
+        "English",
+        "Museum",
+        "Modern",
+        "Art",
+        "New",
+        "York",
+        "Unicode",
+        "Consortium",
+        "OK",
+      ],
+      glossed: [
+        "dots",
+        "e",
+        "moji",
+        "thumbs",
+        "emojis",
+        "emoji",
+        "emoticons",
+        "keyboard",
+        "misunderstood",
+        "mobile",
+        "similarity",
+        "coincidence",
+        "smartphones",
+        "approved",
+        "propose",
+        "linguists",
+        "gestures",
+        "facial",
+        "tone",
+        "dismissive",
+      ],
+      questions: [
+        [
+          ["Why did Scott Fahlman suggest using :-)?", "斯科特·法尔曼为什么建议使用 :-)？"],
+          ["To mark jokes after a joke was misunderstood", "在一个玩笑被误解后用来标记玩笑"],
+          [
+            ["To decorate his messages", "用来装饰他的消息"],
+            ["To sell a new keyboard", "为了卖新键盘"],
+          ],
+          [
+            '"Suggested using :-) to mark jokes in online messages ... after a joke on a university message board was misunderstood."',
+            "在大学留言板上的一个玩笑被误解后，他建议用 :-) 标记网上消息中的玩笑。",
+          ],
+        ],
+        [
+          ['What does the word "emoji" mean in Japanese?', '"emoji"在日语里是什么意思？'],
+          ["Picture character", "图画文字"],
+          [
+            ["Emotion", "情感"],
+            ["Small face", "小脸"],
+          ],
+          [
+            "\"The word 'emoji' is Japanese, combining 'e', meaning picture, and 'moji', meaning character.\"",
+            '"emoji"是日语，由表示图画的"e"和表示文字的"moji"组成。',
+          ],
+        ],
+        [
+          ["How do linguists describe the role of emojis?", "语言学家怎样描述表情符号的作用？"],
+          ["They work like gestures and facial expressions", "它们像手势和面部表情一样起作用"],
+          [
+            ["They are a complete new language", "它们是一种完整的新语言"],
+            ["They have replaced words", "它们取代了文字"],
+          ],
+          ['"Instead, they work like gestures and facial expressions in speech."', "它们的作用更像说话时的手势和面部表情。"],
+        ],
+      ],
+    }),
   ],
 };

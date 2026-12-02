@@ -1099,5 +1099,84 @@ Most education researchers today take a balanced view. Curiosity, cooperation an
         ],
       ],
     }),
+    passage({
+      id: "b2-education-learning-in-two-languages",
+      title: ["Learning in two languages", "用两种语言学习"],
+      body: `In 1965, a group of parents who spoke English in Saint-Lambert, a suburb of Montreal in Canada, became worried. They lived in Quebec, a province where most people speak French, yet their children were learning very little French at school, where it was taught for only a short time each day. The parents persuaded the local school board to try an experiment: a kindergarten class in which everything was taught in French, by teachers who spoke only French to the children.
+
+This approach, known as immersion, was carefully studied by researchers from McGill University, led by Wallace Lambert. Many people expected the children to fall behind, both in their school subjects and in their first language. The results surprised them. By the end of primary school, the immersion students understood and read French far better than students in ordinary French classes, although their speaking and writing were not as accurate as those of native speakers. They did as well as other students in math and other subjects. Their English reading suffered slightly at first, but they soon caught up once English lessons were introduced.
+
+Immersion is one of several forms of bilingual education. In some schools, students from two language groups learn together, with half of their lessons in each language, so that both groups become bilingual. In others, children who speak a minority language at home, such as Welsh in Wales or Basque in Spain, are taught in that language to help keep it alive.
+
+Research suggests several benefits. Students in good bilingual schools usually reach high levels in both languages and often develop a better understanding of how language works. Some studies have suggested that bilingual people have advantages in certain kinds of attention and mental flexibility, although more recent research has found these effects smaller or less consistent than once believed.
+
+Bilingual education also faces challenges. It requires teachers who speak both languages well and suitable teaching materials, which can be hard to find. For children who arrive at school speaking only a minority language, the design of the teaching matters a great deal. Research suggests that these children usually do better when they first learn to read in their home language and then gradually add the language of the school, rather than being put in classes where they understand nothing. Teaching only in the majority language, a policy sometimes called "sink or swim", often leaves them behind.
+
+The lesson from Saint-Lambert is that children are remarkable at learning languages when they are given the chance to use a language for real purposes. Learning in a language, rather than just learning about it, can be a strong way to become bilingual.`,
+      names: [
+        "English",
+        "Saint-Lambert",
+        "Montreal",
+        "Canada",
+        "Quebec",
+        "French",
+        "McGill",
+        "University",
+        "Wallace",
+        "Lambert",
+        "Welsh",
+        "Wales",
+        "Basque",
+        "Spain",
+      ],
+      glossed: [
+        "suburb",
+        "province",
+        "persuaded",
+        "kindergarten",
+        "immersion",
+        "accurate",
+        "native",
+        "bilingual",
+        "programmes",
+        "minority",
+        "mental",
+        "flexibility",
+        "consistent",
+        "majority",
+      ],
+      questions: [
+        [
+          ["What did the parents in Saint-Lambert want?", "圣朗贝尔的家长们想要什么？"],
+          ["Their children to learn French better", "让孩子把法语学得更好"],
+          [
+            ["Their children to stop learning French", "让孩子不再学法语"],
+            ["A new school for English only", "一所只教英语的新学校"],
+          ],
+          ['"Their children were learning very little French at school."', "他们的孩子在学校学到的法语很少。"],
+        ],
+        [
+          ["How did the immersion students do in other subjects?", "浸入式学生在其他科目上表现如何？"],
+          ["As well as other students", "和其他学生一样好"],
+          [
+            ["Much worse than other students", "比其他学生差很多"],
+            ["They did not study other subjects", "他们不学其他科目"],
+          ],
+          ['"They did as well as other students in math and other subjects."', "他们在数学和其他科目上和其他学生一样好。"],
+        ],
+        [
+          ["What does research suggest for children who speak only a minority language?", "对只会说少数民族语言的孩子，研究有何建议？"],
+          ["First learn to read in their home language, then add the school language", "先用母语学阅读，再逐步加入学校语言"],
+          [
+            ["Put them in classes where they understand nothing", "把他们放进完全听不懂的班级"],
+            ["Never teach them the school language", "永远不教他们学校的语言"],
+          ],
+          [
+            '"These children generally do better when they first learn to read in their home language and then gradually add the language of the school."',
+            "这些孩子先用母语学阅读，再逐步加入学校语言，通常学得更好。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

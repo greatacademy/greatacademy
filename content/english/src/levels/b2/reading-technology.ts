@@ -1228,5 +1228,119 @@ Refrigeration has transformed daily life and health. It reduces food waste and i
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-lines-on-every-package",
+      title: ["The lines on every package", "每件商品上的条纹"],
+      body: `Almost every product in a supermarket carries a small pattern of black and white lines with a row of numbers below it. At the checkout, a scanner reads it in a fraction of a second, and the price appears on the screen. The barcode is so common that we hardly notice it, but it transformed the way goods are sold, tracked and managed.
+
+The idea came from two students at a college in Philadelphia, Norman Joseph Woodland and Bernard Silver, in 1948. A local supermarket manager had asked whether there was a way to record product information automatically at the checkout. According to a famous story, Woodland was sitting on a beach in Florida thinking about the problem when he drew lines in the sand with his fingers, inspired by the dots and dashes of Morse code. Thick and thin lines could represent information, just as long and short signals did. Woodland and Silver received a patent in 1952 for a design of circles, like a target.
+
+But the technology to read such codes at low cost did not yet exist. It became practical only with the development of lasers and small computers. In 1973, a group of American food companies and supermarkets agreed on a common standard, the Universal Product Code. The design chosen was based on work by George Laurer, an engineer at IBM, who used straight lines that were easier to print and read.
+
+On 26 June 1974, at a supermarket in Troy, Ohio, a packet of chewing gum became the first product sold using a barcode scanner. Shops were slow to adopt the system at first, because scanners were expensive and manufacturers had to print codes on their packages. But once enough products carried codes, the benefits became clear. Checkouts became faster and more accurate. Shops could track exactly what was selling, when and where, and order new stock automatically.
+
+Barcodes spread far beyond supermarkets. They are used on airline baggage, parcels, library books, hospital wristbands and medicines, where they help prevent mistakes.
+
+In 1994, a Japanese company, Denso Wave, developed the QR code, a square pattern that can hold much more information than a line barcode and can be read from any angle. It was first designed to track car parts, but it later became common on phones for payments, menus and tickets.
+
+The barcode is a good example of how a simple idea can take decades to succeed. The basic design existed for more than twenty years before the technology, the business agreements and the will to use it came together. Once they did, a pattern of lines changed the world of trade.`,
+      names: [
+        "Philadelphia",
+        "Norman",
+        "Joseph",
+        "Woodland",
+        "Bernard",
+        "Silver",
+        "Florida",
+        "Morse",
+        "American",
+        "Universal",
+        "Product",
+        "Code",
+        "George",
+        "Laurer",
+        "IBM",
+        "June",
+        "Troy",
+        "Ohio",
+        "Washington",
+        "European",
+        "GS1",
+        "Japanese",
+        "Denso",
+        "Wave",
+        "QR",
+      ],
+      glossed: [
+        "dots",
+        "checkout",
+        "checkouts",
+        "scanner",
+        "scanners",
+        "fraction",
+        "barcode",
+        "barcodes",
+        "transformed",
+        "tracked",
+        "automatically",
+        "dashes",
+        "code",
+        "codes",
+        "signals",
+        "patent",
+        "lasers",
+        "standard",
+        "packet",
+        "chewing",
+        "gum",
+        "adopt",
+        "manufacturers",
+        "packages",
+        "accurate",
+        "stock",
+        "airline",
+        "baggage",
+        "parcels",
+        "wristbands",
+        "angle",
+        "payments",
+        "decades",
+      ],
+      questions: [
+        [
+          ["What inspired Woodland's idea, according to the story?", "据说是什么启发了伍德兰的想法？"],
+          ["The dots and dashes of Morse code", "莫尔斯电码的点和划"],
+          [
+            ["The lines on a football field", "足球场上的线"],
+            ["A painting in a museum", "博物馆里的一幅画"],
+          ],
+          [
+            '"He drew lines in the sand with his fingers, inspired by the dots and dashes of Morse code."',
+            "他受莫尔斯电码点和划的启发，用手指在沙滩上画线。",
+          ],
+        ],
+        [
+          ["What was the first product sold using a barcode scanner?", "第一件用条码扫描器售出的商品是什么？"],
+          ["A packet of chewing gum", "一包口香糖"],
+          [
+            ["A bottle of milk", "一瓶牛奶"],
+            ["A box of eggs", "一盒鸡蛋"],
+          ],
+          [
+            '"A packet of chewing gum became the first product sold using a barcode scanner."',
+            "一包口香糖成为第一件用条码扫描器售出的商品。",
+          ],
+        ],
+        [
+          ["Why were shops slow to adopt barcodes at first?", "商店起初为什么迟迟不采用条码？"],
+          ["Scanners were expensive and products needed codes", "扫描器很贵，商品也需要印码"],
+          [
+            ["Customers did not like the lines", "顾客不喜欢那些线条"],
+            ["The law did not allow them", "法律不允许"],
+          ],
+          ['"Scanners were expensive and manufacturers had to print codes on their packages."', "扫描器很贵，而且生产商必须在包装上印码。"],
+        ],
+      ],
+    }),
   ],
 };

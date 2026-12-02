@@ -2874,6 +2874,7 @@ passage b2-climate-the-return-of-the-wolves
 passage b2-climate-the-rising-sea
 passage b2-climate-the-sponge-city
 passage b2-climate-what-2050-might-look-like
+passage b2-climate-why-bees-matter
 passage b2-culture-diplomacy-over-dinner
 passage b2-culture-eating-with-sticks
 passage b2-culture-growing-up-between-two-cultures
@@ -2882,6 +2883,7 @@ passage b2-culture-languages-of-the-hands
 passage b2-culture-many-new-years
 passage b2-culture-one-story-many-versions
 passage b2-culture-stereotypes-and-humor
+passage b2-culture-the-calendar-we-use
 passage b2-culture-the-first-writing
 passage b2-culture-the-games-of-olympia
 passage b2-culture-the-language-that-was-nearly-lost
@@ -2897,6 +2899,7 @@ passage b2-economy-how-supermarkets-set-prices
 passage b2-economy-made-to-break
 passage b2-economy-one-money-for-many-countries
 passage b2-economy-small-loans-big-hopes
+passage b2-economy-the-box-that-changed-trade
 passage b2-economy-the-cost-of-a-cup-of-coffee
 passage b2-economy-the-cost-of-the-games
 passage b2-economy-the-first-paper-money
@@ -2916,6 +2919,7 @@ passage b2-education-is-younger-better-for-languages
 passage b2-education-learning-at-home
 passage b2-education-learning-by-doing
 passage b2-education-learning-from-failure
+passage b2-education-learning-in-two-languages
 passage b2-education-online-degrees
 passage b2-education-reading-for-pleasure
 passage b2-education-should-every-child-learn-to-code
@@ -2937,6 +2941,7 @@ passage b2-law-left-or-right
 passage b2-law-owning-an-idea
 passage b2-law-rights-that-were-won-by-protest
 passage b2-law-should-prisons-punish-or-rehabilitate
+passage b2-law-should-voting-be-required
 passage b2-law-the-detective-and-the-fingerprint
 passage b2-law-the-innocent-man-who-was-freed
 passage b2-law-the-laws-on-the-stone
@@ -2957,6 +2962,7 @@ passage b2-media-the-language-of-advertising
 passage b2-media-the-photo-that-fooled-the-world
 passage b2-media-the-radio-that-would-not-die
 passage b2-media-the-rise-of-the-podcast
+passage b2-media-the-small-pictures-we-type
 passage b2-media-when-films-learned-to-talk
 passage b2-media-when-local-news-disappears
 passage b2-media-who-checks-the-facts
@@ -2972,6 +2978,7 @@ passage b2-medicine-loneliness-as-a-health-risk
 passage b2-medicine-should-we-edit-genes
 passage b2-medicine-the-discovery-of-blood-groups
 passage b2-medicine-the-discovery-of-insulin
+passage b2-medicine-the-disease-we-defeated
 passage b2-medicine-the-doctor-who-said-wash-your-hands
 passage b2-medicine-the-end-of-pain-in-surgery
 passage b2-medicine-the-fight-against-malaria
@@ -2990,6 +2997,7 @@ passage b2-mind-introverts-in-a-loud-world
 passage b2-mind-making-better-decisions
 passage b2-mind-memories-we-never-had
 passage b2-mind-the-benefits-of-boredom
+passage b2-mind-the-marshmallow-test
 passage b2-mind-the-myth-of-multitasking
 passage b2-mind-the-power-of-saying-thank-you
 passage b2-mind-the-science-of-first-impressions
@@ -3001,6 +3009,7 @@ passage b2-mind-why-we-laugh
 passage b2-mind-why-we-put-things-off
 passage b2-mind-why-yawns-spread
 passage b2-society-a-century-in-one-family
+passage b2-society-a-park-for-everyone
 passage b2-society-cities-built-for-bikes
 passage b2-society-grandparents-who-raise-children
 passage b2-society-how-a-law-changed-daily-life
@@ -3032,6 +3041,7 @@ passage b2-technology-the-cables-under-the-sea
 passage b2-technology-the-car-that-drives-itself
 passage b2-technology-the-hack-that-shut-a-city-down
 passage b2-technology-the-lift-that-built-the-city
+passage b2-technology-the-lines-on-every-package
 passage b2-technology-the-oven-that-uses-waves
 passage b2-technology-the-square-that-holds-a-message
 passage b2-technology-when-an-algorithm-is-wrong

@@ -1268,5 +1268,87 @@ The code of Hammurabi was not the first written law; older codes from Mesopotami
         ],
       ],
     }),
+    passage({
+      id: "b2-law-should-voting-be-required",
+      title: ["Should voting be required by law?", "投票应该是法律义务吗？"],
+      body: `In most democracies, voting is a right but not a duty. Citizens can choose whether to vote or stay at home. In about twenty countries, however, voting is required by law. The best known example is Australia, where voters who fail to vote without a valid reason can be fined. The policy raises an interesting question: should citizens be required to take part in choosing their government?
+
+Australia introduced compulsory voting for national elections in 1924, after the share of people voting had fallen below sixty percent. At the next election, it rose to over ninety percent, and it has remained around ninety percent ever since. The fine is small, around twenty Australian dollars for a first offence, and voters can give reasons such as illness or travel. Strictly speaking, what is required is attendance at a polling station and having your name recorded; what is written on the ballot is secret, and some people hand in blank papers. Other countries with compulsory voting include Brazil, Argentina, Singapore and Uruguay, although enforcement varies a great deal.
+
+Those in favour make several arguments. First, high turnout makes election results more representative of the whole population. In countries where voting is voluntary, people who are young, poor or have less education tend to vote less, so politicians may pay less attention to their needs. When everyone votes, parties must appeal to the whole electorate, not only to those most likely to vote. Second, those in favour argue that voting is a civic duty, like paying taxes or serving on a jury, and that a small duty of this kind is reasonable in return for the benefits of democracy. Third, compulsory voting may reduce the influence of extreme groups, because parties do not need to rely on their most passionate followers.
+
+Opponents raise serious objections. Many argue that freedom includes the freedom not to take part, and that making people vote is a form of compelled speech. Critics also worry that people who are not interested in politics will vote randomly or without information, adding "noise" to the results. And research on whether compulsory voting changes policies or makes citizens better informed has produced mixed results.
+
+There are also practical matters. Compulsory voting works best when voting is easy: when elections are held at weekends, polling stations are close, and postal or early voting is available.
+
+Whether compulsory voting is a good idea depends in part on what people believe democracy is for. If its purpose is to reflect the will of all citizens, compulsory voting has strong arguments in its favour. If it is mainly about protecting individual freedom, the case is weaker.`,
+      names: ["Australia", "Australian", "Belgium", "Brazil", "Argentina", "Singapore", "Uruguay", "Saturdays"],
+      glossed: [
+        "democracies",
+        "democracy",
+        "citizens",
+        "voters",
+        "valid",
+        "fined",
+        "compulsory",
+        "offence",
+        "strictly",
+        "attendance",
+        "polling",
+        "ballot",
+        "blank",
+        "enforcement",
+        "turnout",
+        "representative",
+        "voluntary",
+        "politicians",
+        "appeal",
+        "electorate",
+        "civic",
+        "extreme",
+        "passionate",
+        "polls",
+        "opponents",
+        "objections",
+        "compelled",
+        "randomly",
+        "postal",
+        "registration",
+        "automatic",
+        "individual",
+      ],
+      questions: [
+        [
+          ["What happened after Australia introduced compulsory voting?", "澳大利亚实行强制投票后发生了什么？"],
+          ["The share of people voting rose to over ninety percent", "投票比例升至九成以上"],
+          [
+            ["Fewer people voted", "投票的人更少了"],
+            ["Elections were stopped", "选举被停止了"],
+          ],
+          ['"At the next election, it rose to over ninety percent."', "在下一次选举中，投票率升到了九成以上。"],
+        ],
+        [
+          ["What is actually required of Australian voters?", "澳大利亚选民实际上必须做什么？"],
+          ["To attend a polling station and have their name recorded", "到投票站并登记划名"],
+          [
+            ["To vote for the government", "投票给政府"],
+            ["To write their name on the ballot", "在选票上写名字"],
+          ],
+          [
+            '"What is required is attendance at a polling station and having your name recorded; what is written on the ballot is secret."',
+            "要求的是到投票站并登记划名；选民在选票上写什么是保密的。",
+          ],
+        ],
+        [
+          ["What do opponents of compulsory voting argue?", "反对强制投票的人有什么理由？"],
+          ["Freedom includes the freedom not to take part", "自由包括不参与的自由"],
+          [
+            ["Voting is too expensive", "投票太花钱"],
+            ["Elections should be held every year", "选举应该每年举行"],
+          ],
+          ['"Many argue that freedom includes the freedom not to take part."', "许多人认为自由包括不参与的自由。"],
+        ],
+      ],
+    }),
   ],
 };

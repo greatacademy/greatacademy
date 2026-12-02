@@ -1080,5 +1080,92 @@ Family names can carry strong feelings of identity. People research their family
         ],
       ],
     }),
+    passage({
+      id: "b2-society-a-park-for-everyone",
+      title: ["A park for everyone", "人人可去的公园"],
+      body: `In the middle of Manhattan, surrounded by some of the most expensive land in the world, lies a rectangle of grass, trees, lakes and paths more than four kilometres long. In fact, it was one of the first great public parks built for ordinary people, and building it was a political act.
+
+In the middle of the nineteenth century, New York was growing fast. Hundreds of thousands of immigrants lived in crowded, dirty housing with little light or fresh air. The rich had private gardens and could leave the city in summer, but the poor had nowhere to go. Writers and reformers argued that the city needed a large green space open to all, which would improve health and bring people of different classes together.
+
+In 1857, the city held a competition to design the park. It was won by Frederick Law Olmsted, a writer and farmer, and Calvert Vaux, an architect born in England. Their plan created landscapes that looked natural but were almost completely designed. Millions of cartloads of soil and stone were moved, lakes were dug and hundreds of thousands of trees were planted. Roads for carriages were sunk below the level of the park, so that people walking would not be disturbed by traffic. Olmsted believed that natural scenery could calm the mind and that a park should be a place where everyone, rich or poor, could feel equal.
+
+Building the park also had a darker side. To build it, the city removed around sixteen hundred people who lived on the land. Among them was Seneca Village, a community of mostly African American property owners, one of the few places in New York at the time where black people could own land and, through it, gain the right to vote. Its history was largely forgotten until historians began to study it in recent decades.
+
+Central Park inspired public parks around the world. Today, researchers have gathered strong evidence that green space benefits cities. People who live near parks tend to be more physically active and report less stress. Parks also provide places where neighbours can meet, children can play and people from different backgrounds share the same space.
+
+Yet access to green space is still not equal. In many cities, richer areas have more parks and trees than poorer ones. Some new parks have raised nearby house prices so much that the original residents can no longer afford to live there, a process known as "green gentrification". The question that New York had to answer in the nineteenth century, how to create a park that really belongs to everyone, remains important today.`,
+      names: [
+        "Manhattan",
+        "Central",
+        "Park",
+        "New",
+        "York",
+        "Frederick",
+        "Law",
+        "Olmsted",
+        "Calvert",
+        "Vaux",
+        "England",
+        "Seneca",
+        "Village",
+        "African",
+        "American",
+        "United",
+        "States",
+      ],
+      glossed: [
+        "rectangle",
+        "immigrants",
+        "reformers",
+        "architect",
+        "landscapes",
+        "cartloads",
+        "soil",
+        "carriages",
+        "disturbed",
+        "scenery",
+        "historians",
+        "decades",
+        "physically",
+        "flooding",
+        "residents",
+        "gentrification",
+      ],
+      questions: [
+        [
+          ["Why did reformers want a large park in New York?", "改革者为什么希望纽约有一个大公园？"],
+          ["The poor had nowhere to go, and a park would improve health", "穷人无处可去，公园能改善健康"],
+          [
+            ["The rich wanted more private gardens", "富人想要更多私家花园"],
+            ["The city needed land for factories", "城市需要建厂的土地"],
+          ],
+          [
+            '"The rich had private gardens and could leave the city in summer, but the poor had nowhere to go."',
+            "富人有私家花园，夏天可以离开城市，而穷人无处可去。",
+          ],
+        ],
+        [
+          ["Why were roads in the park sunk below its level?", "为什么公园里的道路比地面低？"],
+          ["So that people walking would not be disturbed by traffic", "让步行的人不受车辆干扰"],
+          [
+            ["To collect rain water", "为了收集雨水"],
+            ["To hide the park from the rich", "为了不让富人看到公园"],
+          ],
+          [
+            '"Roads for carriages were sunk below the level of the park, so that people walking would not be disturbed by traffic."',
+            "马车道低于公园地面，让步行的人不受车辆打扰。",
+          ],
+        ],
+        [
+          ["What was Seneca Village?", "塞尼卡村是什么？"],
+          ["A community, mostly of African American owners, removed to build the park", "一个主要由非裔美国业主组成、为建公园被迁走的社区"],
+          [
+            ["A village built after the park opened", "公园开放后建的村子"],
+            ["A farm owned by Olmsted", "奥姆斯特德拥有的农场"],
+          ],
+          ['"Seneca Village, a community of mostly African American property owners."', "塞尼卡村，一个主要由非裔美国业主组成的社区。"],
+        ],
+      ],
+    }),
   ],
 };

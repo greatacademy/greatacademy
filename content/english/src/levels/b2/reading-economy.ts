@@ -1212,5 +1212,82 @@ The joint stock company, in which many investors share ownership and risk, becam
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-box-that-changed-trade",
+      title: ["The box that changed trade", "改变贸易的箱子"],
+      body: `Look around you, and many of the things you see, from your phone to your shoes, probably travelled thousands of kilometres before they reached you. Most of them made the journey inside a plain steel box. The shipping container is one of the least exciting objects in the world, yet it has done as much as any invention to create the global economy.
+
+Before containers, loading and unloading ships was slow, expensive and dangerous. Goods arrived at ports in sacks, barrels, boxes and crates of every size. Teams of dock workers carried them on and off ships piece by piece. The cost of moving goods through ports was often a large part of the total cost of transporting them, which made trade over long distances expensive.
+
+The change began with an American businessman, Malcom McLean, who owned a trucking company. Frustrated by the hours his trucks spent waiting at ports, he came up with a simple idea: instead of unloading the goods from a truck and loading them onto a ship one by one, why not lift the whole box onto the ship? In April 1956, his first container ship, the Ideal X, sailed from New Jersey to Houston carrying fifty-eight containers. McLean calculated that the cost of loading had fallen from several dollars per tonne to a few cents.
+
+Success did not come at once. Ports had to build huge cranes and large areas for keeping containers. Different companies used boxes of different sizes, until international standards were agreed by about 1970, the most common being twenty and forty feet long. Dock workers, whose jobs were threatened, went on strike in many ports.
+
+The results were dramatic. Ships could be loaded and unloaded in hours rather than days. Theft fell, because the boxes were sealed. Ships grew larger: the biggest today carry more than twenty thousand containers. The cost of shipping fell so far that it became cheaper to make many products on the other side of the world than nearby. Researchers have found that containers increased trade between countries more than many international trade agreements did.
+
+The container also changed cities and work. Old ports in city centres, such as those in London and New York, closed, and new ones were built where there was space for cranes and containers. Hundreds of thousands of dock jobs disappeared. Factories moved to countries with lower wages, which brought jobs and growth to parts of Asia but also contributed to the loss of industrial jobs elsewhere. The next time you buy something from abroad, remember the steel box that brought it to you.`,
+      names: ["American", "Malcom", "McLean", "April", "Ideal", "X", "New", "Jersey", "Houston", "US", "Vietnam", "London", "York", "Asia"],
+      glossed: [
+        "steel",
+        "shipping",
+        "container",
+        "containers",
+        "global",
+        "unloading",
+        "unloaded",
+        "ports",
+        "port",
+        "sacks",
+        "barrels",
+        "crates",
+        "dock",
+        "theft",
+        "transporting",
+        "trucking",
+        "frustrated",
+        "trucks",
+        "truck",
+        "tonne",
+        "cents",
+        "cranes",
+        "railways",
+        "adapted",
+        "standards",
+        "strike",
+        "military",
+        "sealed",
+        "contributed",
+        "industrial",
+      ],
+      questions: [
+        [
+          ["Why was loading ships slow before containers?", "集装箱出现前装船为什么很慢？"],
+          ["Goods of every size had to be carried piece by piece", "各种大小的货物要一件件搬运"],
+          [
+            ["Ships were too small to carry anything", "船太小，装不了东西"],
+            ["Ports were closed at night", "港口晚上关闭"],
+          ],
+          ['"Teams of dock workers carried them on and off ships piece by piece."', "一组组码头工人一件件地把货物搬上搬下。"],
+        ],
+        [
+          ["What was McLean's simple idea?", "麦克莱恩的简单想法是什么？"],
+          ["Lift the whole box onto the ship", "把整个箱子吊上船"],
+          [
+            ["Build faster trucks", "造更快的卡车"],
+            ["Pay dock workers more", "给码头工人涨工资"],
+          ],
+          ['"Why not lift the whole box onto the ship?"', "为什么不把整个箱子吊上船呢？"],
+        ],
+        [
+          ["Why did theft fall after containers were introduced?", "使用集装箱后盗窃为什么减少了？"],
+          ["The boxes were sealed", "箱子是密封的"],
+          [
+            ["Ports hired more police", "港口雇了更多警察"],
+            ["Goods became cheaper", "货物变便宜了"],
+          ],
+          ['"Theft fell, because the boxes were sealed."', "盗窃减少了，因为箱子是密封的。"],
+        ],
+      ],
+    }),
   ],
 };
