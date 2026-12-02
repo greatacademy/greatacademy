@@ -88,16 +88,19 @@ export function StrokesField({
   const [strokes, setStrokes] = useState<readonly Stroke[]>(() => readStrokes(value));
   const [drawing, setDrawing] = useState<Stroke | undefined>();
 
-  // The session clears its value for the next question.
-  const last = useRef(value);
+  // The pad follows a value it did not send, as when the session clears it for the next question. The value it sends
+  // itself is empty until every stroke is drawn, so undoing the last stroke empties the value but keeps the others.
+  const sent = useRef(value);
   useEffect(() => {
-    if (value === "" && last.current !== "") setStrokes([]);
-    last.current = value;
+    if (value === sent.current) return;
+    sent.current = value;
+    setStrokes(readStrokes(value));
   }, [value]);
 
   const update = (next: readonly Stroke[]) => {
     setStrokes(next);
-    onChange(next.length === input.strokes ? writeStrokes(next) : "");
+    sent.current = next.length === input.strokes ? writeStrokes(next) : "";
+    onChange(sent.current);
   };
 
   const at = (e: PointerEvent): Point | undefined => {
