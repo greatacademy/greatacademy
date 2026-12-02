@@ -2639,6 +2639,20 @@ export const notDrawn: readonly string[] = [
   "夜间",
   "惯用",
   "散发",
+  "疗",
+  "炎",
+  "恢",
+  "疫",
+  "敏",
+  "治疗",
+  "诊断",
+  "门诊",
+  "急诊",
+  "治病",
+  "医疗",
+  "疼痛",
+  "头痛",
+  "痛苦",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
