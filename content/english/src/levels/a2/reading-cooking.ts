@@ -1700,5 +1700,107 @@ One warning: do not eat potatoes that have turned green. The green part can make
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-soup-from-what-is-left",
+      title: ["Soup from What Is Left", "用剩菜做汤"],
+      body: `In many homes, a lot of food goes into the rubbish. Some vegetables get soft, some bread gets dry, and some rice is left after dinner. Around the world, about one third of all food is never eaten.
+
+My grandmother hates to waste food. Every Friday, she opens the fridge and makes what she calls "Friday soup". It is different every week, but it is always good.
+
+Here is how she does it.
+
+First, she looks at what she has. Maybe half an onion, two carrots, a soft tomato, some cabbage and a little cooked chicken. Any vegetables can go in, but she cuts away any parts that are bad.
+
+She cuts everything into small pieces. Then she heats a little oil in a big pot and cooks the onion for a few minutes. Next, she adds the hard vegetables, like carrots and potatoes, because they need more time. She adds water and a little salt and lets it cook for twenty minutes.
+
+After that, she adds the soft vegetables, the chicken and any cooked rice or noodles. Five more minutes, and the soup is ready.
+
+She serves it with dry bread cut into small squares and toasted in the pan.
+
+"Good cooks do not need perfect food," she says. "They need ideas."`,
+      glossed: ["rubbish", "third", "waste", "fridge", "onion", "carrots", "cabbage", "potatoes", "serves", "toasted", "pan", "perfect"],
+      questions: [
+        [
+          ["How much of all food is never eaten?", "有多少食物从来没被吃掉？"],
+          ["About one third", "大约三分之一"],
+          [
+            ["About one tenth", "大约十分之一"],
+            ["About half", "大约一半"],
+          ],
+          ['"Around the world, about one third of all food is never eaten."', "事实上，全世界大约三分之一的食物从来没被吃掉。"],
+        ],
+        [
+          ["Why does she add the hard vegetables first?", "她为什么先放硬的蔬菜？"],
+          ["They need more time", "它们需要更长时间"],
+          [
+            ["They are bigger", "它们更大"],
+            ["They taste better", "它们更好吃"],
+          ],
+          [
+            '"Next, she adds the hard vegetables, like carrots and potatoes, because they need more time."',
+            "接着，她放硬的蔬菜，比如胡萝卜和土豆，因为它们需要更长时间。",
+          ],
+        ],
+        [
+          ["What does she serve with the soup?", "她配汤吃什么？"],
+          ["Dry bread toasted in the pan", "在锅里烤过的干面包"],
+          [
+            ["Ice cream", "冰淇淋"],
+            ["Fresh fruit", "新鲜水果"],
+          ],
+          [
+            '"She serves it with dry bread cut into small squares and toasted in the pan."',
+            "她把干面包切成小方块，在锅里烤一下，配着汤吃。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-strawberry-jam",
+      title: ["Summer in a Jar", "瓶子里的夏天"],
+      body: `In June, the strawberries in the garden of my grandmother are ready all at once. There are too many to eat, so every year we make jam. When we open a jar in winter, it tastes like summer.
+
+People have made jam for hundreds of years. Before fridges, it was a way to keep fruit for a long time. The secret is sugar. When there is a lot of sugar, the tiny living things that make food go bad cannot grow.
+
+You need one kilo of strawberries, about eight hundred grams of sugar and the juice of one lemon. You also need clean glass jars with lids.
+
+First, wash the strawberries and take off the green leaves. Put them in a big pot with the sugar and leave them for an hour. The sugar pulls out the juice.
+
+Then add the lemon juice and cook the fruit. When it boils, keep it bubbling for about fifteen minutes. Be very careful, because hot jam can burn badly. Stir it often.
+
+How do you know it is ready? Put a little jam on a cold plate. Wait one minute and push it with your finger. If it makes small lines, it is ready.
+
+Pour the hot jam into the jars and close them.`,
+      glossed: ["jar", "jars", "strawberries", "jam", "fridges", "grams", "lemon", "lids", "boils", "bubbling", "stir", "pour"],
+      questions: [
+        [
+          ["Why did people make jam before fridges?", "没有冰箱以前人们为什么做果酱？"],
+          ["To keep fruit for a long time", "为了让水果保存很久"],
+          [
+            ["Because sugar was cheap", "因为糖便宜"],
+            ["Because fruit was bad", "因为水果坏了"],
+          ],
+          ['"Before fridges, it was a way to keep fruit for a long time."', "在有冰箱以前，这是长时间保存水果的方法。"],
+        ],
+        [
+          ["What does the sugar do at first?", "糖一开始有什么作用？"],
+          ["It pulls out the juice", "把果汁析出来"],
+          [
+            ["It makes the fruit hard", "让水果变硬"],
+            ["It makes the fruit green", "让水果变绿"],
+          ],
+          ['"The sugar pulls out the juice."', "糖会把果汁析出来。"],
+        ],
+        [
+          ["How do you know the jam is ready?", "怎么知道果酱做好了？"],
+          ["It makes small lines on a cold plate", "在冷盘子上推时出现小褶皱"],
+          [
+            ["It turns black", "它变黑了"],
+            ["It smells like lemon", "闻起来像柠檬"],
+          ],
+          ['"If it makes small lines, it is ready."', "如果出现小褶皱，就做好了。"],
+        ],
+      ],
+    }),
   ],
 };

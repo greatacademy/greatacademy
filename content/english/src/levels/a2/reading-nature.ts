@@ -1632,5 +1632,119 @@ If you are in a tornado, go to the lowest floor of a strong building. Find a sma
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-eight-planets",
+      title: ["Eight Planets", "八大行星"],
+      body: `The Earth is one of eight planets that go around the sun.
+
+The four planets nearest the sun are small and made of rock. Mercury is the closest to the sun and the smallest planet. Venus is next. It is covered in thick clouds that keep in the heat, so it is the hottest planet, hotter than Mercury. Then comes the Earth, the only planet we know with life. The fourth is Mars, the red planet. It is cold and dry.
+
+The next four planets are giants, made mostly of gas and ice. Jupiter is the biggest. More than one thousand Earths could fit inside it. Saturn is famous for its beautiful rings, which are made of pieces of ice and rock. Uranus and Neptune are very far away and very cold. A year on Neptune is as long as about one hundred and sixty-five years on Earth.
+
+What about Pluto? For many years, people called it the ninth planet. But in 2006, scientists decided that Pluto was too small. Now they call it a dwarf planet.
+
+On a clear night, you can see five planets without a telescope: Mercury, Venus, Mars, Jupiter and Saturn.`,
+      names: ["Earth", "Earths", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"],
+      glossed: ["planets", "planet", "closest", "thick", "scientists", "giants", "mostly", "gas", "rings", "ninth", "dwarf", "telescope"],
+      questions: [
+        [
+          ["Which is the hottest planet?", "哪颗行星最热？"],
+          ["Venus", "金星"],
+          [
+            ["Mercury", "水星"],
+            ["Mars", "火星"],
+          ],
+          [
+            '"It is covered in thick clouds that keep in the heat, so it is the hottest planet, hotter than Mercury."',
+            "它被厚厚的云层包着，热量散不出去，所以它是最热的行星，比水星还热。",
+          ],
+        ],
+        [
+          ["Which is the biggest planet?", "哪颗行星最大？"],
+          ["Jupiter", "木星"],
+          [
+            ["Saturn", "土星"],
+            ["Neptune", "海王星"],
+          ],
+          ['"Jupiter is the biggest."', "木星最大。"],
+        ],
+        [
+          ["What did scientists decide about Pluto in 2006?", "2006年科学家对冥王星作出了什么决定？"],
+          ["It was too small to be a planet", "它太小，不算行星"],
+          [
+            ["It was the biggest planet", "它是最大的行星"],
+            ["It had life", "它上面有生命"],
+          ],
+          ['"But in 2006, scientists decided that Pluto was too small."', "但在2006年，科学家认为冥王星太小了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-not-a-plant-not-an-animal",
+      title: ["Not a Plant, Not an Animal", "不是植物，也不是动物"],
+      body: `After rain, mushrooms often appear in forests, fields and even gardens. They look a bit like plants, but they are not plants. Mushrooms belong to a different group of living things called fungi.
+
+Plants are green, and they use sunlight to make their own food. Mushrooms are not green, and they cannot do this. Instead, they get their food from dead leaves, old wood and other dead things. They break these things down and turn them back into soil. Without fungi, forests would be full of dead trees and leaves.
+
+The mushroom that we see is only a small part of the fungus. It is a bit like an apple on a tree. The main part lives under the ground. It is made of millions of very thin white threads that spread through the soil. Some of these can be enormous. In the United States, one fungus under a forest covers about nine square kilometers.
+
+Mushrooms make tiny seeds called spores. One mushroom can send out billions of them into the wind.
+
+Many mushrooms are delicious and healthy. But some are very poisonous, and they can look just like safe ones. So never eat a wild mushroom that you find. Buy mushrooms from a shop.`,
+      names: ["United", "States"],
+      glossed: [
+        "mushrooms",
+        "mushroom",
+        "appear",
+        "fields",
+        "belong",
+        "fungi",
+        "fungus",
+        "sunlight",
+        "soil",
+        "main",
+        "threads",
+        "spread",
+        "enormous",
+        "square",
+        "spores",
+        "billions",
+        "delicious",
+        "poisonous",
+        "wild",
+      ],
+      questions: [
+        [
+          ["Where do mushrooms get their food?", "蘑菇从哪里获得食物？"],
+          ["From dead leaves, old wood and other dead things", "从枯叶、朽木等死去的东西中"],
+          [
+            ["From sunlight", "从阳光中"],
+            ["From rain only", "只从雨水中"],
+          ],
+          [
+            '"Instead, they get their food from dead leaves, old wood and other dead things."',
+            "它们从枯叶、朽木和其他死去的东西中获得食物。",
+          ],
+        ],
+        [
+          ["Where is the main part of the fungus?", "真菌的主体在哪里？"],
+          ["Under the ground", "在地下"],
+          [
+            ["In the mushroom", "在蘑菇里"],
+            ["In the air", "在空中"],
+          ],
+          ['"The main part lives under the ground."', "主体生活在地下。"],
+        ],
+        [
+          ["Why should you never eat a wild mushroom?", "为什么绝不要吃野蘑菇？"],
+          ["Some are very poisonous and look like safe ones", "有些有剧毒，看起来却和安全的一样"],
+          [
+            ["They taste bad", "味道不好"],
+            ["They are too small", "太小了"],
+          ],
+          ['"But some are very poisonous, and they can look just like safe ones."', "但有些蘑菇有剧毒，看起来却和安全的一模一样。"],
+        ],
+      ],
+    }),
   ],
 };

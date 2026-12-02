@@ -1796,5 +1796,133 @@ Some people ask: "Do we still need to learn languages?" Most teachers say yes. W
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-a-computer-on-your-wrist",
+      title: ["A Computer on Your Wrist", "手腕上的电脑"],
+      body: `A hundred years ago, a watch only told the time. Today, many people wear a smart watch, a small computer on their wrist.
+
+A smart watch connects to your phone. When you get a message or a call, the watch shakes a little and shows it on its screen. You do not need to take your phone out of your bag.
+
+Smart watches are also very popular for health. They count your steps every day. Many people try to walk ten thousand steps. The watch can also measure your heartbeat. It uses tiny green lights on the back that shine into your skin. When you sleep, it can tell you how long and how well you slept.
+
+Some smart watches can do even more. If an old person falls and does not move, the watch can call for help.
+
+But smart watches are not perfect. The numbers are not always exactly right, and the battery often needs charging every day or two. Some people also feel that the watch never lets them rest. It shakes for every message, even at dinner.
+
+A smart watch is a useful tool. But you are the boss, not the watch.`,
+      glossed: [
+        "smart",
+        "wrist",
+        "connects",
+        "screen",
+        "popular",
+        "measure",
+        "heartbeat",
+        "shine",
+        "perfect",
+        "battery",
+        "charging",
+        "tool",
+        "boss",
+      ],
+      questions: [
+        [
+          ["What does a smart watch do when you get a message?", "收到消息时智能手表会怎样？"],
+          ["It shakes a little and shows it on its screen", "轻轻震动并在屏幕上显示"],
+          [
+            ["It plays loud music", "播放很响的音乐"],
+            ["It turns off", "关机"],
+          ],
+          [
+            '"When you get a message or a call, the watch shakes a little and shows it on its screen."',
+            "收到消息或电话时，手表会轻轻震动，并在屏幕上显示出来。",
+          ],
+        ],
+        [
+          ["How does the watch measure your heartbeat?", "手表怎么测心跳？"],
+          ["With tiny green lights on the back", "用背面的小绿灯"],
+          [
+            ["With a small camera on the front", "用正面的小相机"],
+            ["By listening to your voice", "听你的声音"],
+          ],
+          ['"It uses tiny green lights on the back that shine into your skin."', "它用背面的小绿灯照进你的皮肤。"],
+        ],
+        [
+          ["What can some watches do if an old person falls?", "老人摔倒时有些手表能做什么？"],
+          ["Call for help", "呼叫求助"],
+          [
+            ["Make the person stand up", "让人站起来"],
+            ["Play a song", "放一首歌"],
+          ],
+          ['"If an old person falls and does not move, the watch can call for help."', "如果老人摔倒后一动不动，手表可以呼叫求助。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-computer-that-filled-a-room",
+      title: ["The Computer That Filled a Room", "占满一个房间的电脑"],
+      body: `The phone in your pocket is a powerful computer. But the first computers looked very different.
+
+One of the first electronic computers was called ENIAC. It was built in the United States and finished in 1945. It filled a large room. It weighed about twenty-seven tons, as much as five elephants. It had about eighteen thousand glass tubes, a bit like light bulbs, and thousands of wires.
+
+ENIAC used so much electricity that people said the lights in the city went dim when it was turned on. That story is probably not true, but it shows how big the machine was. The tubes often burned out, and workers had to find and change them.
+
+There was no keyboard and no screen. To give ENIAC a new job, people had to move hundreds of wires and switches by hand. This could take days. Many of the first programmers were women.
+
+But ENIAC was fast for its time. It could do about five thousand sums in one second. A person with paper and a pencil needed hours for the same work.
+
+Since then, computers have become smaller, faster and cheaper every year. Today, a cheap phone is millions of times more powerful than ENIAC. And you can hold it in your hand.`,
+      names: ["ENIAC", "United", "States"],
+      glossed: [
+        "powerful",
+        "electronic",
+        "weighed",
+        "tons",
+        "tubes",
+        "bulbs",
+        "wires",
+        "electricity",
+        "dim",
+        "probably",
+        "keyboard",
+        "screen",
+        "switches",
+        "programmers",
+        "sums",
+        "pencil",
+      ],
+      questions: [
+        [
+          ["How heavy was ENIAC?", "埃尼阿克有多重？"],
+          ["About twenty-seven tons", "大约二十七吨"],
+          [
+            ["About seven kilos", "大约七公斤"],
+            ["About five tons", "大约五吨"],
+          ],
+          ['"It weighed about twenty-seven tons, as much as five elephants."', "它重约二十七吨，和五头大象一样重。"],
+        ],
+        [
+          ["How did people give ENIAC a new job?", "人们怎么给埃尼阿克安排新任务？"],
+          ["They moved wires and switches by hand", "用手移动电线和开关"],
+          [
+            ["They typed on a keyboard", "用键盘打字"],
+            ["They talked to it", "对它说话"],
+          ],
+          [
+            '"To give ENIAC a new job, people had to move hundreds of wires and switches by hand."',
+            "要给埃尼阿克安排新任务，人们得用手移动几百根电线和开关。",
+          ],
+        ],
+        [
+          ["How many sums could ENIAC do in one second?", "埃尼阿克一秒能做多少道算术？"],
+          ["About five thousand", "大约五千道"],
+          [
+            ["About five", "大约五道"],
+            ["Millions", "几百万道"],
+          ],
+          ['"It could do about five thousand sums in one second."', "它一秒钟能做大约五千道算术。"],
+        ],
+      ],
+    }),
   ],
 };

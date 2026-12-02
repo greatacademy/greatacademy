@@ -1728,5 +1728,120 @@ If your back hurts often, tell your parents or a doctor.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-health-talking-about-feelings",
+      title: ["Talking About Feelings", "说出你的感受"],
+      body: `Everyone has bad days. Sometimes we feel sad, angry, worried or lonely. These feelings are normal. Everyone has them. But when we keep them inside for a long time, they can grow bigger and heavier.
+
+One of the best things you can do is talk. Tell someone you trust how you feel. It can be a parent, a friend, a teacher or a school nurse. Often, just saying "I feel worried" makes the feeling a little smaller. The other person may also have good ideas.
+
+It helps to give your feeling a name. "I feel bad" is hard to understand. "I feel angry because my friend did not invite me" is much clearer. When you know what you feel and why, it is easier to do something about it.
+
+There are other things that help too. Go outside and move your body. A walk, a bike ride or a game of football can make you feel calmer. Get enough sleep, and do not spend all evening on your phone. Write your thoughts in a notebook, or draw them.
+
+Sometimes sad or worried feelings do not go away for weeks. Then it is important to tell an adult. Asking for help is not weak. It is brave.`,
+      glossed: ["feelings", "feeling", "lonely", "normal", "trust", "invite", "clearer", "calmer", "thoughts", "notebook", "adult", "weak"],
+      questions: [
+        [
+          ["What can happen if we keep feelings inside for a long time?", "如果把感受长时间憋在心里会怎样？"],
+          ["They can grow bigger and heavier", "它们会变得更大更重"],
+          [
+            ["They go away at once", "马上就消失"],
+            ["We get taller", "我们会长高"],
+          ],
+          [
+            '"But when we keep them inside for a long time, they can grow bigger and heavier."',
+            "但如果长时间把它们憋在心里，它们会变得更大更沉重。",
+          ],
+        ],
+        [
+          ["Why is it good to give your feeling a name?", "为什么给感受起个名字有好处？"],
+          ["It is easier to do something about it", "更容易想办法解决"],
+          [
+            ["It makes you famous", "让你出名"],
+            ["It makes the feeling stronger", "让感受更强烈"],
+          ],
+          [
+            '"When you know what you feel and why, it is easier to do something about it."',
+            "当你知道自己的感受和原因时，就更容易想办法解决。",
+          ],
+        ],
+        [
+          ["What does the writer say about asking for help?", "作者怎么看待寻求帮助？"],
+          ["It is brave", "这是勇敢的"],
+          [
+            ["It is weak", "这是软弱的"],
+            ["It is not needed", "没有必要"],
+          ],
+          ['"Asking for help is not weak. It is brave."', "寻求帮助不是软弱，而是勇敢。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-your-lungs",
+      title: ["Every Breath You Take", "你的每一次呼吸"],
+      body: `Breathe in slowly. Now breathe out. You just used your lungs. You do this about fifteen times a minute, more than twenty thousand times a day.
+
+You have two lungs, one on each side of your chest. They are soft and pink, a bit like sponges. The left lung is a little smaller than the right one, because it needs to make space for the heart.
+
+When you breathe in, air goes through your nose or mouth and down a tube into your lungs. The tube divides again and again into smaller and smaller tubes, like the branches of a tree. At the end of the smallest branches, there are millions of tiny bags of air. Here, the good part of the air passes into your blood. Then the blood carries it to every part of your body. At the same time, waste from the blood goes into the lungs, and you breathe it out.
+
+How can you keep your lungs healthy? The most important thing is never to smoke. Smoke damages the lungs, and the damage often cannot be fixed.
+
+Exercise is good for your lungs. When you run, swim or dance, you breathe deeper and faster, and your lungs get stronger.`,
+      glossed: [
+        "breathe",
+        "lungs",
+        "lung",
+        "chest",
+        "pink",
+        "sponges",
+        "tube",
+        "tubes",
+        "divides",
+        "branches",
+        "waste",
+        "smoke",
+        "damages",
+        "damage",
+        "exercise",
+        "deeper",
+      ],
+      questions: [
+        [
+          ["How many times a minute do you usually breathe?", "你通常每分钟呼吸多少次？"],
+          ["About fifteen", "大约十五次"],
+          [
+            ["About two", "大约两次"],
+            ["About one hundred", "大约一百次"],
+          ],
+          [
+            '"You do this about fifteen times a minute, more than twenty thousand times a day."',
+            "你每分钟大约这样做十五次，一天超过两万次。",
+          ],
+        ],
+        [
+          ["Why is the left lung a little smaller?", "左肺为什么小一点？"],
+          ["It makes space for the heart", "为心脏让出空间"],
+          [
+            ["It is newer", "它更新"],
+            ["We use it less", "我们用得少"],
+          ],
+          [
+            '"The left lung is a little smaller than the right one, because it needs to make space for the heart."',
+            "左肺比右肺小一点，因为它要给心脏让出空间。",
+          ],
+        ],
+        [
+          ["What is the most important thing for healthy lungs?", "保持肺部健康最重要的是什么？"],
+          ["Never to smoke", "永远不吸烟"],
+          [
+            ["To eat more sugar", "多吃糖"],
+            ["To sleep less", "少睡觉"],
+          ],
+          ['"The most important thing is never to smoke."', "最重要的是永远不吸烟。"],
+        ],
+      ],
+    }),
   ],
 };

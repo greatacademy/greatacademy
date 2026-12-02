@@ -1683,5 +1683,125 @@ Giving is not only about money. It is about caring for others.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-free-for-seven-days",
+      title: ["Free for Seven Days", "免费七天"],
+      body: `Last month, Jake saw an advertisement on his phone for a music app. "Try it free for seven days!" it said. Jake loved music, so he clicked yes. His mother gave the number of her card. "It is free," Jake said. "We can stop it before the seven days end."
+
+The app was great. Jake listened to music every day. Then he forgot.
+
+A month later, his mother looked at her bank account. The music app had taken money from her card: one payment after the seventh day, and now a second one. Jake had not stopped the trial in time, so it had become a monthly subscription.
+
+This is how many free trials work. The company hopes you will forget.
+
+Here are some tips before you start a free trial.
+
+Read the small words. How much will it cost after the trial? Will it take money automatically?
+
+Put a reminder in your phone or calendar one or two days before the trial ends.
+
+Ask yourself: would I pay for this? If not, maybe do not start the trial.
+
+Check your bank account every month.
+
+Jake paid his mother back from his pocket money. Now he always sets a reminder.`,
+      names: ["Jake"],
+      glossed: [
+        "advertisement",
+        "app",
+        "clicked",
+        "card",
+        "account",
+        "payment",
+        "seventh",
+        "trial",
+        "trials",
+        "monthly",
+        "subscription",
+        "tips",
+        "automatically",
+        "reminder",
+        "calendar",
+      ],
+      questions: [
+        [
+          ["How long was the free trial?", "免费试用期有多久？"],
+          ["Seven days", "七天"],
+          [
+            ["One month", "一个月"],
+            ["One year", "一年"],
+          ],
+          ['"Try it free for seven days!" it said.', "上面写着：“免费试用七天！”"],
+        ],
+        [
+          ["Why did the app take money from the card?", "应用为什么从卡里扣钱？"],
+          ["Jake did not stop the trial in time", "杰克没有及时取消试用"],
+          [
+            ["Jake bought a song", "杰克买了一首歌"],
+            ["The bank made a mistake", "银行出错了"],
+          ],
+          [
+            '"Jake had not stopped the trial in time, so it had become a monthly subscription."',
+            "杰克没有及时取消试用，所以它变成了按月付费的订阅。",
+          ],
+        ],
+        [
+          ["What does Jake always do now?", "杰克现在总是怎么做？"],
+          ["He sets a reminder", "设置提醒"],
+          [
+            ["He never uses apps", "从不用应用"],
+            ["He uses his own card", "用自己的卡"],
+          ],
+          ['"Now he always sets a reminder."', "现在他总是设置提醒。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-my-first-summer-job",
+      title: ["My First Summer Job", "我的第一份暑期工"],
+      body: `Last summer, when I was sixteen, I got my first job. I worked in a small ice cream shop near the beach, four afternoons a week.
+
+I wanted to buy a new laptop for school, and I wanted to know what it was like to work.
+
+The first week was hard. I had to learn twenty flavors, the prices and how to use the till. One day, a boy dropped his ice cream and cried, and I gave him a new one for free. My manager said that was the right thing to do.
+
+At the end of each month, I got my pay. But I was surprised. It was less than I expected. My manager explained that some money goes to the government as tax.
+
+I made a plan for my money. I saved most of it for the laptop, I gave some to my mother for the bus, and I kept a little for fun.
+
+By the end of the summer, I had enough. When I bought the laptop, it felt different from other presents. I had worked for every part of it.
+
+I also learned that money takes time to earn, but very little time to spend.`,
+      glossed: ["laptop", "flavors", "till", "manager", "expected", "explained", "government", "tax", "earn"],
+      questions: [
+        [
+          ["Where did the writer work?", "作者在哪里工作？"],
+          ["In an ice cream shop near the beach", "海边的冰淇淋店"],
+          [
+            ["In a bookshop", "在书店"],
+            ["In a hospital", "在医院"],
+          ],
+          ['"I worked in a small ice cream shop near the beach, four afternoons a week."', "我在海边的一家小冰淇淋店工作，每周四个下午。"],
+        ],
+        [
+          ["Why was the pay less than the writer expected?", "为什么工资比作者预想的少？"],
+          ["Some money goes to the government as tax", "一部分钱作为税交给了政府"],
+          [
+            ["The manager kept it", "经理拿走了"],
+            ["The writer lost it", "作者弄丢了"],
+          ],
+          ['"My manager explained that some money goes to the government as tax."', "经理解释说，一部分钱要作为税交给政府。"],
+        ],
+        [
+          ["What did the writer buy at the end of the summer?", "暑假结束时作者买了什么？"],
+          ["A laptop", "一台笔记本电脑"],
+          [
+            ["A bike", "一辆自行车"],
+            ["A phone", "一部手机"],
+          ],
+          ['"When I bought the laptop, it felt different from other presents."', "我买下电脑时，感觉和别的礼物都不一样。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1655,5 +1655,122 @@ That night, the whole street felt like one big family.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-a-safe-way-across",
+      title: ["A Safe Way Across", "安全过马路"],
+      body: `There is a busy road between our street and the primary school. Every morning, hundreds of children cross it. For years, there was no crossing and no lights. Cars drove fast, and parents were always worried.
+
+Then one morning last spring, a car almost hit a boy of seven. He was not hurt, but everyone was very scared.
+
+That evening, my mother and some other parents met in the small tea shop on the corner. "We have to do something," said Mrs. Hassan, the mother of the boy. They made a plan.
+
+First, they counted the cars. For one week, they stood by the road every morning and wrote down how many cars passed and how fast they went. More than six hundred cars passed in one hour.
+
+Next, they collected names. More than one thousand neighbors wrote their names on a letter asking for a safe crossing.
+
+Then they went to a meeting at the town hall. My mother showed the numbers.
+
+It took five months, but it worked. Now there is a zebra crossing with lights, and a man in a yellow coat helps the children across every morning. The cars must stop.
+
+"Small people can change things," my mother says, "if they work together."`,
+      names: ["Mrs", "Hassan"],
+      glossed: ["primary", "crossing", "collected", "hall", "zebra"],
+      questions: [
+        [
+          ["What happened one morning last spring?", "去年春天的一个早上发生了什么？"],
+          ["A car almost hit a boy", "一辆车差点撞到一个男孩"],
+          [
+            ["A car hit the school", "一辆车撞了学校"],
+            ["The road was closed", "路被封了"],
+          ],
+          ['"Then one morning last spring, a car almost hit a boy of seven."', "去年春天的一个早上，一辆车差点撞到一个七岁的男孩。"],
+        ],
+        [
+          ["How many cars passed in one hour?", "一小时有多少辆车经过？"],
+          ["More than six hundred", "六百多辆"],
+          [
+            ["About sixty", "大约六十辆"],
+            ["More than six thousand", "六千多辆"],
+          ],
+          ['"More than six hundred cars passed in one hour."', "一小时有六百多辆车经过。"],
+        ],
+        [
+          ["What is there now?", "现在那里有什么？"],
+          ["A zebra crossing with lights", "一条有信号灯的斑马线"],
+          [
+            ["A new school", "一所新学校"],
+            ["A bridge", "一座桥"],
+          ],
+          [
+            '"Now there is a zebra crossing with lights, and a man in a yellow coat helps the children across every morning."',
+            "现在那里有一条带信号灯的斑马线，每天早上还有一位穿黄外套的人帮孩子们过马路。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-water-in-the-stairs",
+      title: ["Water on the Stairs", "楼梯上的水"],
+      body: `At six o'clock on a cold January morning, someone knocked loudly on our door. It was Mr. Park from the flat below. "Water!" he said. "There is water coming through my ceiling!"
+
+My father ran out. Water was pouring down the stairs from the floor above us. A pipe had broken in the night, because it was so cold. The flat upstairs was empty. The family was on holiday.
+
+My father knew what to do. Every building has a main tap that stops all the water. He found it in a small cupboard near the front door and turned it off. Slowly, the water stopped.
+
+But the damage was done. The stairs were wet, and the ceiling in the kitchen of Mr. Park had a big brown spot.
+
+Soon, all the neighbors were out in the stairs in their pajamas. Mrs. Lin brought towels. A student from the top floor called the plumber. We took out buckets of water and helped Mr. Park move his things to a dry room.
+
+The plumber came at nine and fixed the pipe.
+
+Now every neighbor knows where the main tap is. My father put a sign on the cupboard.`,
+      names: ["Mr", "Park", "Mrs", "Lin"],
+      glossed: [
+        "knocked",
+        "flat",
+        "ceiling",
+        "pouring",
+        "pipe",
+        "upstairs",
+        "main",
+        "tap",
+        "cupboard",
+        "damage",
+        "spot",
+        "pajamas",
+        "towels",
+        "plumber",
+        "buckets",
+      ],
+      questions: [
+        [
+          ["Why did the pipe break?", "水管为什么破了？"],
+          ["It was very cold", "天气太冷"],
+          [
+            ["A child broke it", "一个孩子弄坏的"],
+            ["It was very old", "它太旧了"],
+          ],
+          ['"A pipe had broken in the night, because it was so cold."', "夜里水管破了，因为天太冷了。"],
+        ],
+        [
+          ["How did the father stop the water?", "爸爸怎么让水停下来的？"],
+          ["He turned off the main tap", "关掉了总阀门"],
+          [
+            ["He called the police", "打电话报警"],
+            ["He fixed the pipe", "修好了水管"],
+          ],
+          ['"He found it in a small cupboard near the front door and turned it off."', "他在前门旁边的小柜子里找到它，把它关掉了。"],
+        ],
+        [
+          ["Who called the plumber?", "谁给水管工打了电话？"],
+          ["A student from the top floor", "顶楼的一个学生"],
+          [
+            ["Mr. Park", "朴先生"],
+            ["Mrs. Lin", "林太太"],
+          ],
+          ['"A student from the top floor called the plumber."', "顶楼的一个学生给水管工打了电话。"],
+        ],
+      ],
+    }),
   ],
 };

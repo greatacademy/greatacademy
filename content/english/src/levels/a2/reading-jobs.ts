@@ -1643,5 +1643,134 @@ The job has good points and bad points. Emma has visited more than forty countri
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-tomorrow-will-be-sunny",
+      title: ["Tomorrow Will Be Sunny", "明天晴天"],
+      body: `Every evening on TV, Helen tells millions of people what the weather will be like tomorrow. Helen is a meteorologist, a weather scientist.
+
+Her day starts early, with numbers. Weather information comes in from all over the world. Satellites take photos of clouds from space. Weather stations on land and on ships measure the temperature, the wind and the rain. Twice a day, balloons go up high into the sky with small machines that send back information.
+
+All this information goes into huge computers. The computers use it to show what the air will probably do over the next days. But computers are not perfect. Helen and her team look at the results, compare them and decide what to say.
+
+"A forecast for tomorrow is right most of the time," she says. "For three days, it is still very good. But after about a week, nobody can be sure."
+
+Her job is important. Farmers need to know when to plant. When a big storm is coming, her warnings can save lives.
+
+To do this job, Helen studied maths and science at university. "I loved clouds when I was a child," she says. "I still do."`,
+      names: ["Helen"],
+      glossed: [
+        "meteorologist",
+        "scientist",
+        "information",
+        "satellites",
+        "stations",
+        "measure",
+        "temperature",
+        "balloons",
+        "probably",
+        "perfect",
+        "results",
+        "compare",
+        "forecast",
+        "storm",
+        "warnings",
+        "maths",
+        "science",
+      ],
+      questions: [
+        [
+          ["What is a meteorologist?", "气象学家是什么？"],
+          ["A weather scientist", "研究天气的科学家"],
+          [
+            ["A TV star", "电视明星"],
+            ["A pilot", "飞行员"],
+          ],
+          ['"Helen is a meteorologist, a weather scientist."', "海伦是一名气象学家，也就是研究天气的科学家。"],
+        ],
+        [
+          ["How often do the balloons go up?", "气球多久放一次？"],
+          ["Twice a day", "一天两次"],
+          [
+            ["Once a week", "一周一次"],
+            ["Every hour", "每小时"],
+          ],
+          [
+            '"Twice a day, balloons go up high into the sky with small machines that send back information."',
+            "每天两次，气球带着小仪器升上高空，把信息传回来。",
+          ],
+        ],
+        [
+          ["How good is a forecast after about a week?", "一周后的天气预报准不准？"],
+          ["Nobody can be sure", "谁也说不准"],
+          [
+            ["It is always right", "总是准的"],
+            ["It is better than tomorrow", "比明天的更准"],
+          ],
+          ['"But after about a week, nobody can be sure."', "但大约一周以后，谁也说不准。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-carpenter",
+      title: ["Measure Twice, Cut Once", "量两次，切一次"],
+      body: `David is a carpenter. He makes and fixes things made of wood: tables, chairs, doors, stairs and kitchen cupboards. His workshop is behind his house.
+
+He learned the job from an old carpenter when he was eighteen. For four years, he worked next to him every day. "At first, I only swept the floor and carried wood," he says. "Then slowly he let me use the tools."
+
+The most important rule in his job is very old: measure twice, cut once. "If you cut a piece of wood too short, you cannot make it longer," David says. "So you check and check again."
+
+Every kind of wood is different. Oak is hard and strong. Pine is soft and light. David knows them all by their color, their smell and how they feel.
+
+He uses machines for some work, but he still does a lot by hand. He shows me a table with no metal at all. The pieces fit together so well that it does not need any.
+
+The job can be dangerous. David wears glasses and ear protectors, and he is always careful with the saws.
+
+"I like making things that last," he says. "This table will be here after I am gone."`,
+      names: ["David"],
+      glossed: [
+        "carpenter",
+        "cupboards",
+        "workshop",
+        "swept",
+        "tools",
+        "rule",
+        "measure",
+        "oak",
+        "pine",
+        "smell",
+        "metal",
+        "protectors",
+        "saws",
+      ],
+      questions: [
+        [
+          ["How long did David work with the old carpenter?", "大卫跟老木匠干了多久？"],
+          ["Four years", "四年"],
+          [
+            ["Eighteen years", "十八年"],
+            ["One year", "一年"],
+          ],
+          ['"For four years, he worked next to him every day."', "四年来，他每天都在老木匠身边干活。"],
+        ],
+        [
+          ["What is the most important rule in his job?", "他工作中最重要的规矩是什么？"],
+          ["Measure twice, cut once", "量两次，切一次"],
+          [
+            ["Work fast", "干得快"],
+            ["Use only machines", "只用机器"],
+          ],
+          ['"The most important rule in his job is very old: measure twice, cut once."', "他工作中最重要的规矩很古老：量两次，切一次。"],
+        ],
+        [
+          ["What is special about the table he shows?", "他展示的桌子有什么特别？"],
+          ["It has no metal at all", "完全没有用金属"],
+          [
+            ["It is made of glass", "是玻璃做的"],
+            ["It is very old", "非常古老"],
+          ],
+          ['"He shows me a table with no metal at all."', "他给我看一张完全没用金属的桌子。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1721,5 +1721,152 @@ Many children in Canada learn to skate almost as soon as they can walk.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-learning-to-ride-a-horse",
+      title: ["Learning to Ride a Horse", "学骑马"],
+      body: `Last summer, Lucy started riding lessons at a farm outside her town. She loved horses, but she had never been on one.
+
+Her teacher, Sarah, did not let her ride on the first day. "First, you need to get to know the horse," she said. Lucy learned to brush the horse and clean its feet. She also learned an important rule: never walk right behind a horse. If it is scared, it can kick very hard. Always walk next to it, so it can see you.
+
+Her horse was called Pepper. He was old, gentle and patient, perfect for a beginner. Before every lesson, Lucy put on a hard hat and boots. Riders must always wear a hard hat, because falls can happen to anyone.
+
+On her second lesson, Lucy finally sat on Pepper. At first, Sarah held a long rope and Pepper just walked in a circle. Lucy learned to sit up straight, hold the reins and look where she wanted to go.
+
+Horses have four speeds: walk, trot, canter and gallop. After two months, Lucy could trot. It was bumpy, and she bounced a lot. After six months, she could canter around the field.
+
+"Riding is not about making the horse do things," Sarah says. "It is about working together."`,
+      names: ["Lucy", "Sarah", "Pepper"],
+      glossed: [
+        "riding",
+        "brush",
+        "rule",
+        "kick",
+        "gentle",
+        "patient",
+        "beginner",
+        "boots",
+        "riders",
+        "rope",
+        "circle",
+        "straight",
+        "reins",
+        "speeds",
+        "trot",
+        "canter",
+        "gallop",
+        "bumpy",
+        "bounced",
+        "field",
+      ],
+      questions: [
+        [
+          ["Why should you never walk right behind a horse?", "为什么绝不要走在马的正后方？"],
+          ["It can kick very hard if it is scared", "它受惊时会狠狠地踢"],
+          [
+            ["It will run away", "它会跑掉"],
+            ["It cannot hear you", "它听不见你"],
+          ],
+          ['"If it is scared, it can kick very hard."', "如果它受惊，会狠狠地踢。"],
+        ],
+        [
+          ["What must riders always wear?", "骑手必须一直戴什么？"],
+          ["A hard hat", "头盔"],
+          [
+            ["Gloves", "手套"],
+            ["A coat", "外套"],
+          ],
+          ['"Riders must always wear a hard hat, because falls can happen to anyone."', "骑手必须一直戴头盔，因为谁都可能摔下来。"],
+        ],
+        [
+          ["What could Lucy do after six months?", "六个月后露西能做什么？"],
+          ["Canter around the field", "在场地里慢跑"],
+          [
+            ["Gallop in a race", "参加赛马"],
+            ["Only walk", "只能慢走"],
+          ],
+          ['"After six months, she could canter around the field."', "六个月后，她能在场地里慢跑了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-surfing-on-the-street",
+      title: ["Surfing on the Street", "街头冲浪"],
+      body: `Skateboarding began in California about seventy years ago. Surfers wanted something to do when there were no waves. So they put wheels on small wooden boards and "surfed" on the streets. At first, people called it sidewalk surfing.
+
+About twenty years later, the sport changed. Skaters found empty swimming pools and rode up and down the curved walls. Then a young skater invented a jump called the ollie. He hit the back of the board with his foot and jumped, and the board came up into the air with him. Almost every trick today starts with an ollie.
+
+For many years, some people thought skateboarding was not a real sport. But it became more and more popular, and cities built skate parks.
+
+In 2021, skateboarding was part of the Olympic Games for the first time, in Tokyo. Some of the winners were very young. A girl from Japan won the gold medal at only thirteen years old.
+
+If you want to try, start on flat, smooth ground. Wear a helmet and pads for your knees, elbows and wrists. You will fall, so learn how to fall safely: bend your knees and roll.
+
+Most of all, be patient.`,
+      names: ["California", "Tokyo", "Japan"],
+      glossed: [
+        "skateboarding",
+        "surfers",
+        "waves",
+        "wheels",
+        "wooden",
+        "boards",
+        "board",
+        "surfed",
+        "sidewalk",
+        "surfing",
+        "skaters",
+        "skater",
+        "curved",
+        "invented",
+        "ollie",
+        "trick",
+        "popular",
+        "skate",
+        "Olympic",
+        "flat",
+        "smooth",
+        "helmet",
+        "pads",
+        "knees",
+        "elbows",
+        "wrists",
+        "safely",
+        "bend",
+        "roll",
+        "patient",
+      ],
+      questions: [
+        [
+          ["Who started skateboarding?", "谁发明了滑板运动？"],
+          ["Surfers in California", "加利福尼亚的冲浪者"],
+          [
+            ["Students in Tokyo", "东京的学生"],
+            ["Swimmers in pools", "游泳池里的游泳者"],
+          ],
+          ['"Surfers wanted something to do when there were no waves."', "冲浪者想在没有浪的时候找点事做。"],
+        ],
+        [
+          ["What is an ollie?", "什么是豚跳？"],
+          ["A jump where the board comes up with you", "带着滑板一起跳起来的动作"],
+          [
+            ["A kind of wheel", "一种轮子"],
+            ["A skate park", "一个滑板公园"],
+          ],
+          [
+            '"He hit the back of the board with his foot and jumped, and the board came up into the air with him."',
+            "他用脚踩滑板的后端跳起来，滑板就跟着他一起飞到空中。",
+          ],
+        ],
+        [
+          ["How old was the girl who won the gold medal?", "获得金牌的女孩几岁？"],
+          ["Thirteen", "十三岁"],
+          [
+            ["Twenty-one", "二十一岁"],
+            ["Seven", "七岁"],
+          ],
+          ['"A girl from Japan won the gold medal at only thirteen years old."', "一个日本女孩只有十三岁就获得了金牌。"],
+        ],
+      ],
+    }),
   ],
 };

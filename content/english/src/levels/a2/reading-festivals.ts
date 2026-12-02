@@ -1699,5 +1699,105 @@ Fireworks can be dangerous, so many families now go to big public shows in parks
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-tomato-fight",
+      title: ["The Biggest Food Fight in the World", "世界上最大的食物大战"],
+      body: `Every year, on the last Wednesday of August, a small town in Spain becomes very red. The town is called Bunol, and the festival is La Tomatina. It is a huge tomato fight.
+
+Nobody is sure how it started. The best known story says that in 1945, some young people had a fight in the town square. They threw tomatoes from a vegetable stall. The next year, they came back with their own tomatoes, and the custom began.
+
+Today, about twenty thousand people come from all over the world. They need a ticket, because the town is small. Only about nine thousand people live there. In the morning, big trucks bring more than one hundred tons of very ripe tomatoes. At eleven o'clock, a loud sound starts the fight. Then everybody throws tomatoes at everybody. After one hour, another sound ends it, and nobody may throw any more.
+
+There are rules. You must squash the tomatoes in your hand before you throw them, so they do not hurt. Many people wear swimming goggles to keep their eyes safe.
+
+When it ends, the streets are full of red juice. Fire trucks wash the streets with water, and people wash in the river.`,
+      names: ["Spain", "Bunol", "La", "Tomatina"],
+      glossed: ["tomato", "tomatoes", "stall", "custom", "trucks", "tons", "ripe", "rules", "squash", "goggles"],
+      questions: [
+        [
+          ["When is La Tomatina?", "西红柿节在什么时候？"],
+          ["On the last Wednesday of August", "八月的最后一个星期三"],
+          [
+            ["On the first day of the year", "一月一日"],
+            ["Every Sunday", "每个星期天"],
+          ],
+          [
+            '"Every year, on the last Wednesday of August, a small town in Spain becomes very red."',
+            "每年八月的最后一个星期三，西班牙的一个小镇会变得一片通红。",
+          ],
+        ],
+        [
+          ["How long does the fight last?", "大战持续多久？"],
+          ["One hour", "一个小时"],
+          [
+            ["One day", "一天"],
+            ["Ten minutes", "十分钟"],
+          ],
+          ['"After one hour, another sound ends it, and nobody may throw any more."', "一个小时后，又一声响结束大战，谁也不准再扔了。"],
+        ],
+        [
+          ["Why must you squash the tomatoes before you throw them?", "为什么扔之前要把西红柿捏碎？"],
+          ["So they do not hurt", "这样不会伤人"],
+          [
+            ["So they fly further", "这样飞得更远"],
+            ["So they taste better", "这样更好吃"],
+          ],
+          [
+            '"You must squash the tomatoes in your hand before you throw them, so they do not hurt."',
+            "扔之前必须先在手里把西红柿捏碎，这样就不会伤人。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-a-day-for-children",
+      title: ["A Day for Children", "儿童节"],
+      body: `In China, the first of June is a day for children. It is a day to celebrate children and to think about their rights and their happiness.
+
+On this day, many primary schools have no lessons, or only half a day. Instead, there are shows, games and parties. Children sing, dance and act in front of their parents and teachers. In the afternoon, many families go to a park, a zoo or a cinema. Parks are often free for children on this day.
+
+Many other countries have a day for children too, but on different dates. In Japan, it is on the fifth of May. Families hang long fish made of bright cloth outside their homes, one for each child. The fish move in the wind as if they were swimming. The fish is a carp, which can swim up strong rivers, so it is a wish that children will grow up strong and brave.
+
+In Turkey, it is on the twenty-third of April.
+
+The United Nations also has a day for all the children of the world, on the twentieth of November. Its message is that every child has the right to be safe, to learn and to play.`,
+      names: ["China", "Japan", "Turkey", "United", "Nations", "World"],
+      glossed: ["celebrate", "rights", "happiness", "primary", "dates", "cloth", "carp", "twentieth", "message"],
+      questions: [
+        [
+          ["When is the day for children in China?", "中国的儿童节在哪天？"],
+          ["The first of June", "六月一日"],
+          [
+            ["The fifth of May", "五月五日"],
+            ["The twentieth of November", "十一月二十日"],
+          ],
+          ['"In China, the first of June is a day for children."', "在中国，六月一日是儿童节。"],
+        ],
+        [
+          ["What do families in Japan hang outside their homes?", "日本家庭在屋外挂什么？"],
+          ["Long fish made of bright cloth", "彩布做的长鱼"],
+          [
+            ["Red lanterns", "红灯笼"],
+            ["Paper birds", "纸鸟"],
+          ],
+          [
+            '"Families hang long fish made of bright cloth outside their homes, one for each child."',
+            "家家户户在屋外挂彩布做的长鱼，每个孩子一条。",
+          ],
+        ],
+        [
+          ["What is the message of the day of the United Nations?", "世界儿童日的主题是什么？"],
+          ["Every child has the right to be safe, to learn and to play", "每个孩子都有安全、学习和玩耍的权利"],
+          [
+            ["Children should work", "孩子们应该工作"],
+            ["Children should not play", "孩子们不应该玩"],
+          ],
+          [
+            '"Its message is that every child has the right to be safe, to learn and to play."',
+            "它的主题是：每个孩子都有安全、学习和玩耍的权利。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

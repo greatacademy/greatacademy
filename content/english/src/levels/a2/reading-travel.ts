@@ -1693,5 +1693,131 @@ If you go, take a warm hat. And do not worry: the toilets are in a warm building
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-city-in-a-garden",
+      title: ["A City in a Garden", "花园里的城市"],
+      body: `Singapore is a very small country. It is an island south of Malaysia. You can drive across it in less than an hour. But almost six million people live there, and millions of tourists visit every year.
+
+Singapore is near the equator, so it is hot and wet all year. There is no winter.
+
+The city is clean and green. There are trees and plants everywhere, even on walls and roofs. In one park, there are huge metal "trees", up to fifty meters high, covered with real plants. At night, they light up in many colors.
+
+Singapore also has strict rules. You can be fined for dropping rubbish in the street or eating on the subway. Since 1992, shops have not been allowed to sell chewing gum.
+
+The food is one of the best reasons to visit. Many families in Singapore came from China, India and other lands. So the food is very mixed. The best place to eat is a hawker center. It is a big open place with lots of small food stalls. You can eat chicken rice, noodles or curry for a few dollars.
+
+People there speak English, Chinese, Malay and Tamil. It is a good place to hear many languages.`,
+      names: ["Singapore", "Malaysia", "Chinese", "Malay", "Tamil", "English"],
+      glossed: [
+        "island",
+        "tourists",
+        "equator",
+        "metal",
+        "meters",
+        "strict",
+        "rules",
+        "fined",
+        "rubbish",
+        "subway",
+        "chewing",
+        "gum",
+        "hawker",
+        "stalls",
+        "curry",
+        "dollars",
+      ],
+      questions: [
+        [
+          ["What is the weather like in Singapore?", "新加坡的天气怎么样？"],
+          ["Hot and wet all year", "全年炎热潮湿"],
+          [
+            ["Cold in winter", "冬天很冷"],
+            ["Dry and windy", "干燥多风"],
+          ],
+          ['"Singapore is near the equator, so it is hot and wet all year."', "新加坡靠近赤道，所以全年炎热潮湿。"],
+        ],
+        [
+          ["What has not been allowed since 1992?", "从1992年起，什么被禁止了？"],
+          ["Selling chewing gum in shops", "在商店卖口香糖"],
+          [
+            ["Eating in restaurants", "在饭店吃饭"],
+            ["Speaking English", "说英语"],
+          ],
+          ['"Since 1992, shops have not been allowed to sell chewing gum."', "从1992年起，商店就不允许卖口香糖了。"],
+        ],
+        [
+          ["What is a hawker center?", "什么是小贩中心？"],
+          ["A big open place with many small food stalls", "有许多小吃摊的开放场所"],
+          [
+            ["A big shop for clothes", "卖衣服的大商店"],
+            ["A kind of park", "一种公园"],
+          ],
+          ['"It is a big open place with lots of small food stalls."', "那是一个有许多小吃摊的开放场所。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-high-up-in-lhasa",
+      title: ["High Up in Lhasa", "高高的拉萨"],
+      body: `Lhasa, in Tibet, is one of the highest cities in the world. It is about three thousand six hundred and fifty meters above the sea. Mei went there last summer with her parents. She learned that the height can make visitors ill.
+
+High up, the air is thin. Each breath has less oxygen than at home. Your body needs a few days to get used to it. Until then, many people get headaches, feel tired and cannot sleep well. This is called altitude sickness.
+
+The family took the train to Lhasa. The trip took more than a day. The train even has extra oxygen for the passengers.
+
+When they arrived, their guide gave them advice. "Rest on the first day. Walk slowly. Drink lots of water. Do not run or carry heavy bags." Her father did not listen. He went out to walk around the city. That night, he had a terrible headache.
+
+On the third day, they all felt better. They visited the Potala Palace, a huge white and red palace on a hill. It has more than one thousand rooms. They had to climb many steps to the top, very slowly.
+
+"The sky in Lhasa is the bluest I have ever seen," Mei says. "But next time, I will walk even slower."`,
+      names: ["Lhasa", "Tibet", "Mei", "Potala"],
+      glossed: [
+        "meters",
+        "height",
+        "visitors",
+        "breath",
+        "oxygen",
+        "headaches",
+        "headache",
+        "altitude",
+        "sickness",
+        "extra",
+        "passengers",
+        "advice",
+        "terrible",
+        "palace",
+        "bluest",
+        "slower",
+      ],
+      questions: [
+        [
+          ["Why can the height make visitors ill?", "为什么高海拔会让游客不舒服？"],
+          ["Each breath has less oxygen", "每次呼吸的氧气更少"],
+          [
+            ["The food is bad", "食物不好"],
+            ["It is too hot", "太热"],
+          ],
+          ['"Each breath has less oxygen than at home."', "每次呼吸吸入的氧气比在家时少。"],
+        ],
+        [
+          ["What did the guide tell them to do on the first day?", "导游让他们第一天做什么？"],
+          ["Rest", "休息"],
+          [
+            ["Climb the palace", "爬宫殿"],
+            ["Run around the city", "在城里跑"],
+          ],
+          ['"Rest on the first day."', "第一天要休息。"],
+        ],
+        [
+          ["What happened to the father of Mei?", "梅的爸爸怎么了？"],
+          ["He had a terrible headache", "他头疼得厉害"],
+          [
+            ["He got lost", "他迷路了"],
+            ["He missed the train", "他没赶上火车"],
+          ],
+          ['"That night, he had a terrible headache."', "那天晚上，他头疼得厉害。"],
+        ],
+      ],
+    }),
   ],
 };

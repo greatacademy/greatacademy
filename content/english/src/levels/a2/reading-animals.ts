@@ -1733,5 +1733,148 @@ So next time you see an earthworm on a path after rain, gently put it back on th
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-tiny-helicopter-birds",
+      title: ["The Tiny Helicopter Birds", "小小的直升机鸟"],
+      body: `Hummingbirds are the smallest birds in the world. They live only in North and South America. The smallest of all, the bee hummingbird from Cuba, is about five centimeters long. It weighs less than a coin.
+
+They can stay in one place in the air, like a helicopter. They can fly up, down, sideways and even backwards. To do this, they move their wings very fast. Small hummingbirds can beat their wings about fifty to eighty times every second. The wings move so fast that they make a humming sound. That is how the birds got their name.
+
+All this flying needs a lot of energy. Hummingbirds drink sweet nectar from flowers. They have long, thin beaks and long tongues that can reach deep inside a flower. A hummingbird may visit hundreds of flowers every day. Many also eat tiny insects.
+
+Their hearts beat very fast too, more than one thousand times a minute when they are flying.
+
+At night, when they cannot eat, hummingbirds go into a kind of deep sleep. Their body gets cold, and their heart slows down. This saves energy until the morning.
+
+If you live in America, you can put out a feeder with sugar water, and they may come to visit.`,
+      names: ["North", "South", "America", "Cuba"],
+      glossed: [
+        "hummingbirds",
+        "hummingbird",
+        "helicopter",
+        "centimeters",
+        "weighs",
+        "sideways",
+        "backwards",
+        "beat",
+        "humming",
+        "energy",
+        "nectar",
+        "beaks",
+        "tongues",
+        "reach",
+        "deep",
+        "insects",
+        "slows",
+        "feeder",
+      ],
+      questions: [
+        [
+          ["Where do hummingbirds live?", "蜂鸟生活在哪里？"],
+          ["Only in North and South America", "只在南北美洲"],
+          [
+            ["All over the world", "世界各地"],
+            ["Only in Africa", "只在非洲"],
+          ],
+          ['"They live only in North and South America."', "它们只生活在南北美洲。"],
+        ],
+        [
+          ["How did hummingbirds get their name?", "蜂鸟的名字是怎么来的？"],
+          ["Their wings make a humming sound", "它们的翅膀发出嗡嗡声"],
+          [
+            ["They sing songs", "它们会唱歌"],
+            ["They eat bees", "它们吃蜜蜂"],
+          ],
+          [
+            '"The wings move so fast that they make a humming sound. That is how the birds got their name."',
+            "翅膀动得太快，发出嗡嗡声，蜂鸟就是这样得名的。",
+          ],
+        ],
+        [
+          ["What do hummingbirds do at night?", "蜂鸟夜里做什么？"],
+          ["They go into a kind of deep sleep", "进入一种深度睡眠"],
+          [
+            ["They eat flowers", "吃花"],
+            ["They fly to the sea", "飞到海边"],
+          ],
+          ['"At night, when they cannot eat, hummingbirds go into a kind of deep sleep."', "夜里不能进食时，蜂鸟会进入一种深度睡眠。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-color-changer",
+      title: ["The Color Changer", "变色龙"],
+      body: `The chameleon is a lizard. It is famous because it can change color. About half of all chameleons live on one island: Madagascar, near Africa.
+
+Many people think chameleons change color to hide. But scientists say that is not the main reason. Chameleons mostly change color to show how they feel and to control their temperature. A calm chameleon is often green or brown. An angry male may turn bright red, yellow or blue to tell another male to go away. In the cold morning, a chameleon may turn dark, because dark colors take in more heat from the sun.
+
+How do they do it? Under their skin, there are special cells with tiny crystals. The chameleon can move the crystals. Then the light comes back in a different way, and the color changes.
+
+Chameleons have other surprising features too. Their two eyes can move separately. One eye can look forward while the other looks back.
+
+Their tongue is amazing. It can be longer than their whole body, and it shoots out in less than one tenth of a second. The end is sticky, and it catches insects before they can fly away.
+
+Chameleons are slow animals. They hold on to branches with their feet and tail.`,
+      names: ["Madagascar", "Africa"],
+      glossed: [
+        "chameleon",
+        "chameleons",
+        "lizard",
+        "island",
+        "scientists",
+        "main",
+        "mostly",
+        "control",
+        "temperature",
+        "calm",
+        "male",
+        "cells",
+        "crystals",
+        "surprising",
+        "features",
+        "separately",
+        "tongue",
+        "amazing",
+        "tenth",
+        "sticky",
+        "insects",
+        "branches",
+      ],
+      questions: [
+        [
+          ["Where do about half of all chameleons live?", "大约一半的变色龙生活在哪里？"],
+          ["On Madagascar", "在马达加斯加"],
+          [
+            ["In China", "在中国"],
+            ["In the sea", "在海里"],
+          ],
+          [
+            '"About half of all chameleons live on one island: Madagascar, near Africa."',
+            "大约一半的变色龙生活在一个岛上：非洲附近的马达加斯加。",
+          ],
+        ],
+        [
+          ["Why do chameleons mostly change color?", "变色龙主要为什么变色？"],
+          ["To show how they feel and to control their temperature", "表达情绪和调节体温"],
+          [
+            ["To look beautiful", "为了好看"],
+            ["To find water", "为了找水"],
+          ],
+          [
+            '"Chameleons mostly change color to show how they feel and to control their temperature."',
+            "变色龙变色主要是为了表达情绪和调节体温。",
+          ],
+        ],
+        [
+          ["What is special about their eyes?", "它们的眼睛有什么特别？"],
+          ["The two eyes can move separately", "两只眼睛可以分别转动"],
+          [
+            ["They have four eyes", "它们有四只眼睛"],
+            ["They cannot see", "它们看不见"],
+          ],
+          ['"Their two eyes can move separately."', "它们的两只眼睛可以分别转动。"],
+        ],
+      ],
+    }),
   ],
 };

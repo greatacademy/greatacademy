@@ -1594,5 +1594,132 @@ The teacher kept our bowls. He will bake them in a very hot oven. Next week, we 
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-day-in-the-past",
+      title: ["A Day in the Past", "回到过去的一天"],
+      body: `I did not want to go to the history museum last Sunday. I thought museums were boring. But my history teacher gave us homework: find one thing in the museum and write about it. So my father took me.
+
+The museum was in an old building in the center of the city. Inside, it was cool and quiet. The first rooms had stone tools that were thousands of years old. Next there were old coins, swords and pots. I was still bored.
+
+Then we went into a room about life one hundred years ago. There was a real kitchen from that time, with a black stove and no fridge. There was a classroom with small wooden desks and a blackboard. A woman in old clothes was the "teacher". She asked us to write with a pen that we put in ink. It was very hard, and my page was full of black spots. Everyone laughed.
+
+In the last room, I found my thing for the homework. It was a small toy horse made of wood. A girl played with it more than two hundred years ago. It was broken, but someone had fixed it with string. I wondered who she was.
+
+When we left, I asked my father, "Can we come back next month?"`,
+      glossed: [
+        "history",
+        "museum",
+        "museums",
+        "boring",
+        "homework",
+        "tools",
+        "coins",
+        "swords",
+        "bored",
+        "stove",
+        "fridge",
+        "wooden",
+        "blackboard",
+        "ink",
+        "spots",
+        "string",
+        "wondered",
+      ],
+      questions: [
+        [
+          ["Why did the writer go to the museum?", "作者为什么去博物馆？"],
+          ["For homework", "为了做作业"],
+          [
+            ["For a birthday", "为了过生日"],
+            ["To meet a friend", "为了见朋友"],
+          ],
+          [
+            '"But my history teacher gave us homework: find one thing in the museum and write about it."',
+            "但历史老师给我们留了作业：在博物馆里找一件东西，然后写一写。",
+          ],
+        ],
+        [
+          ['What did the "teacher" ask them to do?', "“老师”让他们做什么？"],
+          ["Write with a pen that they put in ink", "用蘸墨水的笔写字"],
+          [
+            ["Draw a horse", "画一匹马"],
+            ["Read a book", "读一本书"],
+          ],
+          ['"She asked us to write with a pen that we put in ink."', "她让我们用蘸墨水的笔写字。"],
+        ],
+        [
+          ["What thing did the writer choose for the homework?", "作者为作业选了什么东西？"],
+          ["A small toy horse made of wood", "一匹木头做的小玩具马"],
+          [
+            ["A stone tool", "一件石器"],
+            ["An old coin", "一枚古钱币"],
+          ],
+          ['"It was a small toy horse made of wood."', "那是一匹木头做的小玩具马。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-the-roller-coaster",
+      title: ["The Roller Coaster", "过山车"],
+      body: `Last Sunday, my best friend Tom had his birthday party at an amusement park. We got there when it opened at nine o'clock.
+
+The park was huge. There were rides for small children, a big wheel, bumper cars and a lake with boats. But everyone was talking about one ride: the Dragon, the biggest roller coaster in the country.
+
+I was afraid of it. I had never been on a big roller coaster. So we started with the bumper cars. We crashed into each other and laughed so much.
+
+After lunch, Tom said, "Now the Dragon!" We waited in line for forty minutes. My hands were wet, and my heart was beating fast. I almost walked away.
+
+Then we sat down, and a bar came down over our legs. The train went slowly up, up, up. At the top, it stopped for one second. I could see the ground very far below. Then we fell. I screamed and closed my eyes. We went round and round, upside down twice. It was over in two minutes.
+
+When we got off, my legs were shaking. But I was smiling. "Again?" Tom asked. "Again!" I said.`,
+      names: ["Tom", "Dragon"],
+      glossed: [
+        "roller",
+        "coaster",
+        "amusement",
+        "rides",
+        "ride",
+        "wheel",
+        "bumper",
+        "crashed",
+        "beating",
+        "bar",
+        "screamed",
+        "upside",
+        "shaking",
+      ],
+      questions: [
+        [
+          ["What was the Dragon?", "“巨龙”是什么？"],
+          ["The biggest roller coaster in the country", "全国最大的过山车"],
+          [
+            ["A big wheel", "一个摩天轮"],
+            ["A boat on the lake", "湖上的一条船"],
+          ],
+          [
+            '"But everyone was talking about one ride: the Dragon, the biggest roller coaster in the country."',
+            "但大家都在谈论一个项目：“巨龙”，全国最大的过山车。",
+          ],
+        ],
+        [
+          ["How long did they wait in line?", "他们排了多久的队？"],
+          ["Forty minutes", "四十分钟"],
+          [
+            ["Two minutes", "两分钟"],
+            ["Four hours", "四个小时"],
+          ],
+          ['"We waited in line for forty minutes."', "我们排了四十分钟的队。"],
+        ],
+        [
+          ["How did the writer feel after the ride?", "坐完后作者感觉怎样？"],
+          ["His legs were shaking, but he was smiling", "腿在发抖，但他在笑"],
+          [
+            ["He was angry", "他很生气"],
+            ["He was ill", "他不舒服"],
+          ],
+          ['"When we got off, my legs were shaking. But I was smiling."', "下来时，我的腿在发抖，但我在笑。"],
+        ],
+      ],
+    }),
   ],
 };
