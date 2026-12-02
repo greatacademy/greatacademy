@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 139 个知识点（词汇 110 个，语法 16 个，写作 13 个）· 1245 个词条，本级结束时累计 4093 个
+- **规模：** 10 个单元 · 144 个知识点（词汇 115 个，语法 16 个，写作 13 个）· 1290 个词条，本级结束时累计 4138 个
 
 ## 目标
 
@@ -87,6 +87,7 @@
 
 - `b2-words-medicine` 医学 (12): diagnosis, chronic, acute, epidemic (epidemics), pandemic (pandemics), contagious, immune, immunity, antibiotic (antibiotics), dose (doses), transplant (transplants), donor (donors)
 - `b2-words-organs` 身体内部 (11): organ (organs), kidney (kidneys), liver (livers), spine (spines), skeleton (skeletons), artery (arteries), vein (veins), hormone (hormones), digest (digests, digested, digesting), digestion, metabolism
+- `b2-words-parts-of-the-body` 身体部位 (9): ankle (ankles), beard (beards), cheek (cheeks), forehead (foreheads), jaw (jaws), waist (waists), wrist (wrists), fist (fists), wrinkle (wrinkles)
 - `b2-words-ethics` 伦理 (12): ethics, ethical, moral, morality, principle (principles), dilemma (dilemmas), justify (justifies, justified, justifying), justification (justifications), controversial, controversy (controversies), consent (consents, consented, consenting), dignity
 - `b2-words-research-2` 研究方法 (12): clinical, trial (trials), placebo (placebos), variable (variables), statistic (statistics), statistical, correlation (correlations), replicate (replicates, replicated, replicating), verify (verifies, verified, verifying), methodology (methodologies), valid, bias (biases)
 - `b2-words-genetics` 遗传与生命 (12): genetic, DNA, inherit (inherits, inherited, inheriting), mutation (mutations), organism (organisms), bacteria, microbe (microbes), clone (clones, cloned, cloning), embryo (embryos), breed (breeds, bred, breeding), trait (traits), biological
@@ -127,6 +128,8 @@
 - `b2-words-cause-and-effect` 因果 (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` 地球的未来 (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` 材料 (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
+- `b2-words-around-the-house` 家居 (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
+- `b2-words-sewing-and-mending` 缝补和整理 (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
 
 **语法**
 
@@ -219,6 +222,8 @@
 - `b2-words-stereotypes` 刻板印象 (12): stereotype (stereotypes), stereotypical, prejudiced, narrow-minded, open-minded, ignorance, ignorant, misunderstanding (misunderstandings), misconception (misconceptions), judgmental, empathy, empathize (empathizes, empathized, empathizing)
 - `b2-words-tourism` 旅游业 (12): tourism, ecotourism, overtourism, attraction (attractions), excursion (excursions), expedition (expeditions), voyage (voyages), pilgrimage (pilgrimages), hospitality, resort (resorts), trek (treks, trekked, trekking), backpacker (backpackers)
 - `b2-words-food-2` 美食与品味 (12): gourmet, culinary, staple (staples), delicacy (delicacies), savory, bland, aroma (aromas), texture (textures), garnish (garnishes, garnished, garnishing), ferment (ferments, fermented, fermenting), marinate (marinates, marinated, marinating), nutritious
+- `b2-words-meat-and-meals` 肉食和餐食 (9): bacon, ham (hams), sausage (sausages), steak (steaks), mushroom (mushrooms), roast (roasts, roasted, roasting), toast (toasts), barbecue (barbecues), buffet (buffets)
+- `b2-words-kitchens-canteens-and-shops` 厨房、食堂和商店 (9): kettle (kettles), teapot (teapots), saucer (saucers), cafeteria (cafeterias), canteen (canteens), grocery (groceries), butcher (butchers), pub (pubs), herb (herbs)
 - `b2-words-personality-3` 描述人物 (12): charismatic, eccentric, introverted, extroverted, assertive, cautious, impulsive, witty, naive, pragmatic, idealistic, temperamental
 - `b2-words-diplomacy` 国际关系 (11): diplomacy, diplomat (diplomats), diplomatic, embassy (embassies), ambassador (ambassadors), sanction (sanctions), alliance (alliances), sovereignty, territory (territories), bilateral, cooperation
 
@@ -362,6 +367,7 @@
 | `writing-a-report` | 写作 | 2 | `summarizing-a-text`、`writing-a-formal-email` |
 | `b2-words-medicine` | 词汇 | 3 | 无 |
 | `b2-words-organs` | 词汇 | 3 | 无 |
+| `b2-words-parts-of-the-body` | 词汇 | 3 | `b2-words-organs` |
 | `b2-words-ethics` | 词汇 | 3 | 无 |
 | `b2-words-research-2` | 词汇 | 3 | 无 |
 | `b2-words-genetics` | 词汇 | 3 | 无 |
@@ -385,6 +391,8 @@
 | `b2-words-cause-and-effect` | 词汇 | 4 | 无 |
 | `b2-words-the-future` | 词汇 | 4 | 无 |
 | `b2-words-materials-2` | 词汇 | 4 | 无 |
+| `b2-words-around-the-house` | 词汇 | 4 | `b2-words-materials-2` |
+| `b2-words-sewing-and-mending` | 词汇 | 4 | `b2-words-around-the-house` |
 | `future-continuous-and-future-perfect` | 语法 | 4 | `will-for-the-future`、`present-perfect-or-past-simple` |
 | `writing-an-opinion-essay` | 写作 | 4 | `introductions-and-conclusions` |
 | `b2-words-journalism` | 词汇 | 5 | 无 |
@@ -426,6 +434,8 @@
 | `b2-words-stereotypes` | 词汇 | 7 | 无 |
 | `b2-words-tourism` | 词汇 | 7 | 无 |
 | `b2-words-food-2` | 词汇 | 7 | 无 |
+| `b2-words-meat-and-meals` | 词汇 | 7 | `b2-words-food-2` |
+| `b2-words-kitchens-canteens-and-shops` | 词汇 | 7 | `b2-words-meat-and-meals` |
 | `b2-words-personality-3` | 词汇 | 7 | 无 |
 | `b2-words-diplomacy` | 词汇 | 7 | 无 |
 | `cleft-sentences` | 语法 | 7 | `relative-clauses` |

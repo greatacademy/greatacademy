@@ -495,6 +495,7 @@ topic b2-words-academic-adjectives complete meaning spell
 topic b2-words-advertising complete meaning spell
 topic b2-words-ai complete meaning spell
 topic b2-words-animals-and-people complete meaning spell
+topic b2-words-around-the-house complete meaning spell
 topic b2-words-assessment complete meaning spell
 topic b2-words-behavior complete meaning spell
 topic b2-words-belief complete meaning spell
@@ -538,6 +539,7 @@ topic b2-words-information complete meaning spell
 topic b2-words-innovation complete meaning spell
 topic b2-words-journalism complete meaning spell
 topic b2-words-justice complete meaning spell
+topic b2-words-kitchens-canteens-and-shops complete meaning spell
 topic b2-words-language complete meaning spell
 topic b2-words-law complete meaning spell
 topic b2-words-learning-2 complete meaning spell
@@ -548,6 +550,7 @@ topic b2-words-logic complete meaning spell
 topic b2-words-making-things complete meaning spell
 topic b2-words-management complete meaning spell
 topic b2-words-materials-2 complete meaning spell
+topic b2-words-meat-and-meals complete meaning spell
 topic b2-words-medicine complete meaning spell
 topic b2-words-memory-and-sleep complete meaning spell
 topic b2-words-mental-health complete meaning spell
@@ -557,6 +560,7 @@ topic b2-words-online-media complete meaning spell
 topic b2-words-opinion-verbs complete meaning spell
 topic b2-words-opportunity complete meaning spell
 topic b2-words-organs complete meaning spell
+topic b2-words-parts-of-the-body complete meaning spell
 topic b2-words-personality-3 complete meaning spell
 topic b2-words-personality-types complete meaning spell
 topic b2-words-persuasion complete meaning spell
@@ -576,6 +580,7 @@ topic b2-words-rights complete meaning spell
 topic b2-words-risk complete meaning spell
 topic b2-words-science-verbs complete meaning spell
 topic b2-words-scientific-adjectives complete meaning spell
+topic b2-words-sewing-and-mending complete meaning spell
 topic b2-words-skills complete meaning spell
 topic b2-words-social-issues complete meaning spell
 topic b2-words-society complete meaning spell

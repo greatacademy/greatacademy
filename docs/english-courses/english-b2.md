@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 139 topics (110 of vocabulary, 16 of grammar, 13 of writing) · 1245 headwords, 4093 by the end of the level
+- **Size:** 10 units · 144 topics (115 of vocabulary, 16 of grammar, 13 of writing) · 1290 headwords, 4138 by the end of the level
 
 ## Aim
 
@@ -87,6 +87,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b2-words-medicine` Medicine (12): diagnosis, chronic, acute, epidemic (epidemics), pandemic (pandemics), contagious, immune, immunity, antibiotic (antibiotics), dose (doses), transplant (transplants), donor (donors)
 - `b2-words-organs` Inside the Body (11): organ (organs), kidney (kidneys), liver (livers), spine (spines), skeleton (skeletons), artery (arteries), vein (veins), hormone (hormones), digest (digests, digested, digesting), digestion, metabolism
+- `b2-words-parts-of-the-body` Parts of the Body (9): ankle (ankles), beard (beards), cheek (cheeks), forehead (foreheads), jaw (jaws), waist (waists), wrist (wrists), fist (fists), wrinkle (wrinkles)
 - `b2-words-ethics` Ethics (12): ethics, ethical, moral, morality, principle (principles), dilemma (dilemmas), justify (justifies, justified, justifying), justification (justifications), controversial, controversy (controversies), consent (consents, consented, consenting), dignity
 - `b2-words-research-2` Research Methods (12): clinical, trial (trials), placebo (placebos), variable (variables), statistic (statistics), statistical, correlation (correlations), replicate (replicates, replicated, replicating), verify (verifies, verified, verifying), methodology (methodologies), valid, bias (biases)
 - `b2-words-genetics` Genetics and Life (12): genetic, DNA, inherit (inherits, inherited, inheriting), mutation (mutations), organism (organisms), bacteria, microbe (microbes), clone (clones, cloned, cloning), embryo (embryos), breed (breeds, bred, breeding), trait (traits), biological
@@ -127,6 +128,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-cause-and-effect` Cause and Effect (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` The Future of the Earth (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` Materials (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
+- `b2-words-around-the-house` Around the House (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
+- `b2-words-sewing-and-mending` Sewing and Mending (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
 
 **Grammar**
 
@@ -219,6 +222,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-stereotypes` Stereotypes (12): stereotype (stereotypes), stereotypical, prejudiced, narrow-minded, open-minded, ignorance, ignorant, misunderstanding (misunderstandings), misconception (misconceptions), judgmental, empathy, empathize (empathizes, empathized, empathizing)
 - `b2-words-tourism` Tourism (12): tourism, ecotourism, overtourism, attraction (attractions), excursion (excursions), expedition (expeditions), voyage (voyages), pilgrimage (pilgrimages), hospitality, resort (resorts), trek (treks, trekked, trekking), backpacker (backpackers)
 - `b2-words-food-2` Food and Taste (12): gourmet, culinary, staple (staples), delicacy (delicacies), savory, bland, aroma (aromas), texture (textures), garnish (garnishes, garnished, garnishing), ferment (ferments, fermented, fermenting), marinate (marinates, marinated, marinating), nutritious
+- `b2-words-meat-and-meals` Meat and Meals (9): bacon, ham (hams), sausage (sausages), steak (steaks), mushroom (mushrooms), roast (roasts, roasted, roasting), toast (toasts), barbecue (barbecues), buffet (buffets)
+- `b2-words-kitchens-canteens-and-shops` Kitchens, Canteens and Shops (9): kettle (kettles), teapot (teapots), saucer (saucers), cafeteria (cafeterias), canteen (canteens), grocery (groceries), butcher (butchers), pub (pubs), herb (herbs)
 - `b2-words-personality-3` Describing People (12): charismatic, eccentric, introverted, extroverted, assertive, cautious, impulsive, witty, naive, pragmatic, idealistic, temperamental
 - `b2-words-diplomacy` Countries Together (11): diplomacy, diplomat (diplomats), diplomatic, embassy (embassies), ambassador (ambassadors), sanction (sanctions), alliance (alliances), sovereignty, territory (territories), bilateral, cooperation
 
@@ -362,6 +367,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `writing-a-report` | writing | 2 | `summarizing-a-text`, `writing-a-formal-email` |
 | `b2-words-medicine` | vocabulary | 3 | none |
 | `b2-words-organs` | vocabulary | 3 | none |
+| `b2-words-parts-of-the-body` | vocabulary | 3 | `b2-words-organs` |
 | `b2-words-ethics` | vocabulary | 3 | none |
 | `b2-words-research-2` | vocabulary | 3 | none |
 | `b2-words-genetics` | vocabulary | 3 | none |
@@ -385,6 +391,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-cause-and-effect` | vocabulary | 4 | none |
 | `b2-words-the-future` | vocabulary | 4 | none |
 | `b2-words-materials-2` | vocabulary | 4 | none |
+| `b2-words-around-the-house` | vocabulary | 4 | `b2-words-materials-2` |
+| `b2-words-sewing-and-mending` | vocabulary | 4 | `b2-words-around-the-house` |
 | `future-continuous-and-future-perfect` | grammar | 4 | `will-for-the-future`, `present-perfect-or-past-simple` |
 | `writing-an-opinion-essay` | writing | 4 | `introductions-and-conclusions` |
 | `b2-words-journalism` | vocabulary | 5 | none |
@@ -426,6 +434,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-stereotypes` | vocabulary | 7 | none |
 | `b2-words-tourism` | vocabulary | 7 | none |
 | `b2-words-food-2` | vocabulary | 7 | none |
+| `b2-words-meat-and-meals` | vocabulary | 7 | `b2-words-food-2` |
+| `b2-words-kitchens-canteens-and-shops` | vocabulary | 7 | `b2-words-meat-and-meals` |
 | `b2-words-personality-3` | vocabulary | 7 | none |
 | `b2-words-diplomacy` | vocabulary | 7 | none |
 | `cleft-sentences` | grammar | 7 | `relative-clauses` |

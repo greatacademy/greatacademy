@@ -9,11 +9,12 @@ import * as education from "./education.ts";
 import * as law from "./law.ts";
 import * as media from "./media.ts";
 import * as mind from "./mind.ts";
+import * as moreWords1 from "./more-words-1.ts";
 import * as science from "./science.ts";
 import * as society from "./society.ts";
 import * as technology from "./technology.ts";
 
-const units = [society, economy, science, climate, media, education, culture, technology, law, mind];
+const units = [society, economy, science, climate, media, education, culture, technology, law, mind, moreWords1];
 
 /** topics are the topics of B2. */
 export const topics: readonly TopicDef[] = units.flatMap((unit) => unit.topics);
