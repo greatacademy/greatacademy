@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 124 topics (88 of vocabulary, 18 of grammar, 18 of writing) · 879 headwords, 2772 by the end of the level
+- **Size:** 12 units · 128 topics (92 of vocabulary, 18 of grammar, 18 of writing) · 918 headwords, 2811 by the end of the level
 
 ## Aim
 
@@ -84,7 +84,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-illness` Illness (9): infection (infections), allergy (allergies), injury (injuries), symptom (symptoms), treatment (treatments), cure (cures, cured, curing), recover (recovers, recovered, recovering), operation (operations), surgery (surgeries)
 - `b1-words-healthcare` Healthcare (11): clinic (clinics), surgeon (surgeons), prescription (prescriptions), vaccine (vaccines), insurance, therapy (therapies), ward (wards), specialist (specialists), bandage (bandages), wheelchair (wheelchairs), diagnose (diagnoses, diagnosed, diagnosing)
-- `b1-words-fitness` Fitness (9): muscle (muscles), workout (workouts), stretch (stretches, stretched, stretching), yoga, marathon (marathons), sweat (sweats, sweated, sweating), boxing, surf (surfs, surfed, surfing), lap (laps)
+- `b1-words-fitness` Fitness (10): muscle (muscles), workout (workouts), stretch (stretches, stretched, stretching), yoga, marathon (marathons), sweat (sweats, sweated, sweating), boxing, surf (surfs, surfed, surfing), lap (laps), soccer
 - `b1-words-nutrition` Nutrition (10): vitamin (vitamins), protein (proteins), calorie (calories), nutrition, vegetarian (vegetarians), balanced, junk, portion (portions), organic, fiber
 - `b1-words-body-and-mind` Body and Mind (12): chest (chests), lung (lungs), nerve (nerves), mental, physical, tense (tenser, tensest), anxious, depressed, mood (moods), breathe (breathes, breathed, breathing), pulse (pulses), tissue (tissues)
 - `b1-words-health-verbs` Harm and Recovery (10): prevent (prevents, prevented, preventing), affect (affects, affected, affecting), damage (damages, damaged, damaging), occur (occurs, occurred, occurring), remove (removes, removed, removing), reaction (reactions), relief, strength, sight, harmful
@@ -112,6 +112,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-environment` The Environment (10): pollution, trash, global, resource (resources), fuel (fuels), coal, extinction, petrol, system (systems), agriculture
 - `b1-words-nature-2` Living Things (12): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), drought (droughts), wildfire (wildfires), cattle
+- `b1-words-wild-places-and-animals` Wild Places and Animals (9): dinosaur (dinosaurs), kangaroo (kangaroos), Atlantic, pole (poles), shallow (shallower, shallowest), flash (flashes, flashed, flashing), range (ranges), surround (surrounds, surrounded, surrounding), beneath
 - `b1-words-green-living` Green Living (10): solar, renewable, electricity, container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), footprint (footprints), sustainable, compost (composts)
 - `b1-words-change` Damage and Rescue (9): disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), impact (impacts), rescue (rescues, rescued, rescuing), erupt (erupts, erupted, erupting), escape (escapes, escaped, escaping)
 - `b1-words-taking-action` Taking Action (9): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), ban (bans, banned, banning), persuade (persuades, persuaded, persuading), awareness, responsibility (responsibilities), attempt (attempts, attempted, attempting), movement (movements)
@@ -171,7 +172,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-research-and-design` Research and Design (9): scientific, experiment (experiments), laboratory (laboratories), discovery (discoveries), development (developments), artificial, diagram (diagrams), pattern (patterns), function (functions, functioned, functioning)
 - `b1-words-gadgets` Gadgets (12): smartphone (smartphones), headphones, speaker (speakers), charger (chargers), cable (cables), drone (drones), printer (printers), microphone (microphones), remote (remotes), console (consoles), gadget (gadgets), wireless
 - `b1-words-tech-verbs` What Machines Do (9): access (accesses, accessed, accessing), replace (replaces, replaced, replacing), rely (relies, relied, relying), enable (enables, enabled, enabling), measure (measures, measured, measuring), automatic, attach (attaches, attached, attaching), select (selects, selected, selecting), contain (contains, contained, containing)
-- `b1-words-tech-problems` Tech Problems (12): crash (crashes, crashed, crashing), error (errors), bug (bugs), restart (restarts, restarted, restarting), backup (backups), signal (signals), connection (connections), wifi, offline, upgrade (upgrades, upgraded, upgrading), setting (settings), manual (manuals)
+- `b1-words-tech-problems` Tech Problems (12): crash (crashes, crashed, crashing), error (errors), bug (bugs), restart (restarts, restarted, restarting), backup (backups), signal (signals), connection (connections), wifi (Wi-Fi), offline, upgrade (upgrades, upgraded, upgrading), setting (settings), manual (manuals)
 
 **Grammar**
 
@@ -194,8 +195,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-culture` Culture (10): custom (customs), belief (beliefs), religion (religions), heritage, ceremony (ceremonies), foreigner (foreigners), native, manners, behavior, accent (accents)
 - `b1-words-travel-2` Planning a Trip (11): destination (destinations), accommodation, hostel (hostels), reservation (reservations), itinerary (itineraries), backpack (backpacks), border (borders), visa (visas), currency (currencies), exchange (exchanges, exchanged, exchanging), cruise (cruises)
-- `b1-words-adventure` Adventure (9): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering)
+- `b1-words-adventure` Adventure (10): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering), slide (slides, slid, sliding)
 - `b1-words-food-culture` Food and Culture (9): cuisine (cuisines), ingredient (ingredients), flavor (flavors), spice (spices), seafood, dessert (desserts), tip (tips), appetite (appetites), pudding (puddings)
+- `b1-words-food-drink-and-celebrations` Food, Drink and Celebrations (9): beer (beers), wine (wines), bar (bars), café (cafés, cafe, cafes), nut (nuts), turkey (turkeys), eve (eves), merry (merrier, merriest), clap (claps, clapped, clapping)
 - `b1-words-nations` Nations and Languages (9): continent (continents), region (regions), bilingual, fluent, dialect (dialects), nationality (nationalities), immigrant (immigrants), overseas, province (provinces)
 - `b1-words-travel-problems` Travel Problems (10): queue (queues), stuck, strike (strikes), check-in (check-ins), departure (departures), arrival (arrivals), baggage, terminal (terminals), boarding, jet (jets)
 - `b1-words-describing-places-2` Describing Places (10): medieval, magnificent, spectacular, picturesque, charming, industrial, isolated, coastal, tropical, vast
@@ -221,8 +223,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-relationships` Relationships (9): marriage (marriages), divorce (divorces, divorced, divorcing), engaged, boyfriend (boyfriends), girlfriend (girlfriends), romantic, acquaintance (acquaintances), generation (generations), childhood
 - `b1-words-personality` Personality (12): personality (personalities), generous, selfish, outgoing, sensitive, sociable, stubborn, mature, easygoing, considerate, conduct, humorous
 - `b1-words-getting-on` Getting On (11): apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
-- `b1-words-emotions` Emotions (10): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
+- `b1-words-emotions` Emotions (11): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed, tear (tears, tore, torn, tearing)
 - `b1-words-social-life` Social Life (9): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), attitude (attitudes), opportunity (opportunities), topic (topics), occasion (occasions), awkward
+- `b1-words-everyday-talk` Everyday Talk (9): guy (guys), stuff, sort (sorts, sorted, sorting), super, horrible, frightened, tough (tougher, toughest), nowhere, nowadays
 - `b1-words-life-events` Life Events (9): teenager (teenagers), elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), male (males), female (females)
 - `b1-words-family-life` Family Life (11): upbringing, household (households), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
 
@@ -252,6 +255,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-city-problems` City Problems (11): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth
 - `b1-words-directions-2` Location (10): opposite, beyond, direction (directions), distance (distances), location (locations), nearby, northern, southern, eastern, western
 - `b1-words-buildings` Buildings (12): architecture, structure (structures), tunnel (tunnels), construction, construct (constructs, constructed, constructing), concrete, steel, brick (bricks), historic, monument (monuments), elevator (elevators), entrance (entrances)
+- `b1-words-buildings-and-places` Buildings and Places (9): downstairs, exit (exits, exited, exiting), upper, site (sites), port (ports), county (counties), gap (gaps), chain (chains), throughout
 - `b1-words-city-services` City Services (10): council (councils), mayor (mayors), garbage, stadium (stadiums), aquarium (aquariums), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
 
 **Grammar**
@@ -396,6 +400,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `removing-off-topic-sentences` (existing) | writing | 3 | `identifying-topic-sentences` |
 | `b1-words-environment` | vocabulary | 4 | none |
 | `b1-words-nature-2` | vocabulary | 4 | none |
+| `b1-words-wild-places-and-animals` | vocabulary | 4 | `b1-words-nature-2` |
 | `b1-words-green-living` | vocabulary | 4 | none |
 | `b1-words-change` | vocabulary | 4 | none |
 | `b1-words-taking-action` | vocabulary | 4 | none |
@@ -429,6 +434,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-travel-2` | vocabulary | 7 | none |
 | `b1-words-adventure` | vocabulary | 7 | none |
 | `b1-words-food-culture` | vocabulary | 7 | none |
+| `b1-words-food-drink-and-celebrations` | vocabulary | 7 | `b1-words-food-culture` |
 | `b1-words-nations` | vocabulary | 7 | none |
 | `b1-words-travel-problems` | vocabulary | 7 | none |
 | `b1-words-describing-places-2` | vocabulary | 7 | none |
@@ -439,6 +445,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-getting-on` | vocabulary | 8 | none |
 | `b1-words-emotions` | vocabulary | 8 | none |
 | `b1-words-social-life` | vocabulary | 8 | none |
+| `b1-words-everyday-talk` | vocabulary | 8 | `b1-words-social-life` |
 | `b1-words-life-events` | vocabulary | 8 | none |
 | `b1-words-family-life` | vocabulary | 8 | none |
 | `question-tags` | grammar | 8 | `present-simple-questions`, `was-and-were` |
@@ -451,6 +458,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-city-problems` | vocabulary | 9 | none |
 | `b1-words-directions-2` | vocabulary | 9 | none |
 | `b1-words-buildings` | vocabulary | 9 | none |
+| `b1-words-buildings-and-places` | vocabulary | 9 | `b1-words-buildings` |
 | `b1-words-city-services` | vocabulary | 9 | none |
 | `so-and-such` | grammar | 9 | `too-and-enough` |
 | `may-might-and-could` | grammar | 9 | `should-and-must`, `b1-words-little-words-4` |

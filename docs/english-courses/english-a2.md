@@ -118,7 +118,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `a2-words-cooking` Cooking (11): recipe (recipes), boil (boils, boiled, boiling), fry (fries, fried, frying), bake (bakes, baked, baking), mix (mixes, mixed, mixing), add (adds, added, adding), pour (pours, poured, pouring), heat (heats, heated, heating), slice (slices), oven (ovens), pan (pans)
 - `a2-words-ingredients` Ingredients (12): flour, butter, oil (oils), pepper (peppers), onion (onions), garlic, carrot (carrots), bean (beans), corn, sauce (sauces), honey, lemon (lemons)
-- `a2-words-meat-fruit-and-vegetables` Meat, Fruit and Vegetables (10): beef, pork, mutton, cabbage (cabbages), cucumber (cucumbers), pear (pears), strawberry (strawberries), watermelon (watermelons), tofu, yogurt
+- `a2-words-meat-fruit-and-vegetables` Meat, Fruit and Vegetables (10): beef, pork, mutton, cabbage (cabbages), cucumber (cucumbers), pear (pears), strawberry (strawberries), watermelon (watermelons), tofu, yogurt (yoghurt)
 - `a2-words-snacks-and-the-kitchen` Snacks and the Kitchen (11): biscuit (biscuits), pancake (pancakes), pie (pies), porridge, hamburger (hamburgers), chip (chips), fridge (fridges), pot (pots), packet (packets), basket (baskets), dining
 - `a2-words-taste` Taste (11): taste (tastes, tasted, tasting), delicious, sweet (sweeter, sweetest), sour (sourer, sourest), salty (saltier, saltiest), spicy (spicier, spiciest), fresh (fresher, freshest), raw, smell (smells, smelled, smelling), bitter, meal (meals)
 - `a2-words-quantities` Quantities (10): piece (pieces), kilo (kilos), gram (grams), liter (liters), bit (bits), few, enough, plenty, amount (amounts), extra

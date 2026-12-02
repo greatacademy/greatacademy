@@ -6,7 +6,7 @@
 - **级别：** CEFR B1，面向以英语为外语的学习者
 - **先修：** 基础级，或掌握一般过去时、过去进行时、*will* 和 *going to* 表示的将来、现在完成时以及约 1,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 124 个知识点（词汇 88 个，语法 18 个，写作 18 个）· 879 个词条，本级结束时累计 2772 个
+- **规模：** 12 个单元 · 128 个知识点（词汇 92 个，语法 18 个，写作 18 个）· 918 个词条，本级结束时累计 2811 个
 
 ## 目标
 
@@ -84,7 +84,7 @@
 
 - `b1-words-illness` 疾病 (9): infection (infections), allergy (allergies), injury (injuries), symptom (symptoms), treatment (treatments), cure (cures, cured, curing), recover (recovers, recovered, recovering), operation (operations), surgery (surgeries)
 - `b1-words-healthcare` 医疗 (11): clinic (clinics), surgeon (surgeons), prescription (prescriptions), vaccine (vaccines), insurance, therapy (therapies), ward (wards), specialist (specialists), bandage (bandages), wheelchair (wheelchairs), diagnose (diagnoses, diagnosed, diagnosing)
-- `b1-words-fitness` 健身 (9): muscle (muscles), workout (workouts), stretch (stretches, stretched, stretching), yoga, marathon (marathons), sweat (sweats, sweated, sweating), boxing, surf (surfs, surfed, surfing), lap (laps)
+- `b1-words-fitness` 健身 (10): muscle (muscles), workout (workouts), stretch (stretches, stretched, stretching), yoga, marathon (marathons), sweat (sweats, sweated, sweating), boxing, surf (surfs, surfed, surfing), lap (laps), soccer
 - `b1-words-nutrition` 营养 (10): vitamin (vitamins), protein (proteins), calorie (calories), nutrition, vegetarian (vegetarians), balanced, junk, portion (portions), organic, fiber
 - `b1-words-body-and-mind` 身体与心理 (12): chest (chests), lung (lungs), nerve (nerves), mental, physical, tense (tenser, tensest), anxious, depressed, mood (moods), breathe (breathes, breathed, breathing), pulse (pulses), tissue (tissues)
 - `b1-words-health-verbs` 伤害和恢复 (10): prevent (prevents, prevented, preventing), affect (affects, affected, affecting), damage (damages, damaged, damaging), occur (occurs, occurred, occurring), remove (removes, removed, removing), reaction (reactions), relief, strength, sight, harmful
@@ -112,6 +112,7 @@
 
 - `b1-words-environment` 环境 (10): pollution, trash, global, resource (resources), fuel (fuels), coal, extinction, petrol, system (systems), agriculture
 - `b1-words-nature-2` 生物 (12): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), drought (droughts), wildfire (wildfires), cattle
+- `b1-words-wild-places-and-animals` 荒野和动物 (9): dinosaur (dinosaurs), kangaroo (kangaroos), Atlantic, pole (poles), shallow (shallower, shallowest), flash (flashes, flashed, flashing), range (ranges), surround (surrounds, surrounded, surrounding), beneath
 - `b1-words-green-living` 绿色生活 (10): solar, renewable, electricity, container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), footprint (footprints), sustainable, compost (composts)
 - `b1-words-change` 破坏与拯救 (9): disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), impact (impacts), rescue (rescues, rescued, rescuing), erupt (erupts, erupted, erupting), escape (escapes, escaped, escaping)
 - `b1-words-taking-action` 采取行动 (9): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), ban (bans, banned, banning), persuade (persuades, persuaded, persuading), awareness, responsibility (responsibilities), attempt (attempts, attempted, attempting), movement (movements)
@@ -171,7 +172,7 @@
 - `b1-words-research-and-design` 研究与设计 (9): scientific, experiment (experiments), laboratory (laboratories), discovery (discoveries), development (developments), artificial, diagram (diagrams), pattern (patterns), function (functions, functioned, functioning)
 - `b1-words-gadgets` 电子产品 (12): smartphone (smartphones), headphones, speaker (speakers), charger (chargers), cable (cables), drone (drones), printer (printers), microphone (microphones), remote (remotes), console (consoles), gadget (gadgets), wireless
 - `b1-words-tech-verbs` 机器做什么 (9): access (accesses, accessed, accessing), replace (replaces, replaced, replacing), rely (relies, relied, relying), enable (enables, enabled, enabling), measure (measures, measured, measuring), automatic, attach (attaches, attached, attaching), select (selects, selected, selecting), contain (contains, contained, containing)
-- `b1-words-tech-problems` 科技故障 (12): crash (crashes, crashed, crashing), error (errors), bug (bugs), restart (restarts, restarted, restarting), backup (backups), signal (signals), connection (connections), wifi, offline, upgrade (upgrades, upgraded, upgrading), setting (settings), manual (manuals)
+- `b1-words-tech-problems` 科技故障 (12): crash (crashes, crashed, crashing), error (errors), bug (bugs), restart (restarts, restarted, restarting), backup (backups), signal (signals), connection (connections), wifi (Wi-Fi), offline, upgrade (upgrades, upgraded, upgrading), setting (settings), manual (manuals)
 
 **语法**
 
@@ -194,8 +195,9 @@
 
 - `b1-words-culture` 文化 (10): custom (customs), belief (beliefs), religion (religions), heritage, ceremony (ceremonies), foreigner (foreigners), native, manners, behavior, accent (accents)
 - `b1-words-travel-2` 计划旅行 (11): destination (destinations), accommodation, hostel (hostels), reservation (reservations), itinerary (itineraries), backpack (backpacks), border (borders), visa (visas), currency (currencies), exchange (exchanges, exchanged, exchanging), cruise (cruises)
-- `b1-words-adventure` 探险 (9): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering)
+- `b1-words-adventure` 探险 (10): adventure (adventures), unforgettable, breathtaking, homesick, guidebook (guidebooks), landmark (landmarks), scenery, route (routes), wander (wanders, wandered, wandering), slide (slides, slid, sliding)
 - `b1-words-food-culture` 饮食文化 (9): cuisine (cuisines), ingredient (ingredients), flavor (flavors), spice (spices), seafood, dessert (desserts), tip (tips), appetite (appetites), pudding (puddings)
+- `b1-words-food-drink-and-celebrations` 饮食和庆祝 (9): beer (beers), wine (wines), bar (bars), café (cafés, cafe, cafes), nut (nuts), turkey (turkeys), eve (eves), merry (merrier, merriest), clap (claps, clapped, clapping)
 - `b1-words-nations` 国家与语言 (9): continent (continents), region (regions), bilingual, fluent, dialect (dialects), nationality (nationalities), immigrant (immigrants), overseas, province (provinces)
 - `b1-words-travel-problems` 旅行中的麻烦 (10): queue (queues), stuck, strike (strikes), check-in (check-ins), departure (departures), arrival (arrivals), baggage, terminal (terminals), boarding, jet (jets)
 - `b1-words-describing-places-2` 描述地方 (10): medieval, magnificent, spectacular, picturesque, charming, industrial, isolated, coastal, tropical, vast
@@ -221,8 +223,9 @@
 - `b1-words-relationships` 关系 (9): marriage (marriages), divorce (divorces, divorced, divorcing), engaged, boyfriend (boyfriends), girlfriend (girlfriends), romantic, acquaintance (acquaintances), generation (generations), childhood
 - `b1-words-personality` 性格 (12): personality (personalities), generous, selfish, outgoing, sensitive, sociable, stubborn, mature, easygoing, considerate, conduct, humorous
 - `b1-words-getting-on` 相处 (11): apologize (apologizes, apologized, apologizing), forgive (forgives, forgave, forgiven, forgiving), admit (admits, admitted, admitting), blame (blames, blamed, blaming), criticize (criticizes, criticized, criticizing), complain (complains, complained, complaining), deserve (deserves, deserved, deserving), quarrel (quarrels, quarreled, quarreling), argument (arguments), disagree (disagrees, disagreed, disagreeing), ignore (ignores, ignored, ignoring)
-- `b1-words-emotions` 情感 (10): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed
+- `b1-words-emotions` 情感 (11): emotion (emotions), emotional, anger, grateful, disappointed, frustrated, confused, ashamed, relieved, annoyed, tear (tears, tore, torn, tearing)
 - `b1-words-social-life` 社交生活 (9): gathering (gatherings), reunion (reunions), visitor (visitors), gossip (gossips), attitude (attitudes), opportunity (opportunities), topic (topics), occasion (occasions), awkward
+- `b1-words-everyday-talk` 日常口语 (9): guy (guys), stuff, sort (sorts, sorted, sorting), super, horrible, frightened, tough (tougher, toughest), nowhere, nowadays
 - `b1-words-life-events` 人生大事 (9): teenager (teenagers), elderly, retirement, funeral (funerals), pregnant, twin (twins), ancestor (ancestors), male (males), female (females)
 - `b1-words-family-life` 家庭生活 (11): upbringing, household (households), allowance (allowances), sibling (siblings), nephew (nephews), niece (nieces), grandchild (grandchildren), spouse (spouses), bride (brides), groom (grooms), adopt (adopts, adopted, adopting)
 
@@ -252,6 +255,7 @@
 - `b1-words-city-problems` 城市问题 (11): vandalism, homeless, poverty, shortage (shortages), overcrowded, smog, graffiti, unemployment, congestion, lack (lacks, lacked, lacking), growth
 - `b1-words-directions-2` 位置 (10): opposite, beyond, direction (directions), distance (distances), location (locations), nearby, northern, southern, eastern, western
 - `b1-words-buildings` 建筑 (12): architecture, structure (structures), tunnel (tunnels), construction, construct (constructs, constructed, constructing), concrete, steel, brick (bricks), historic, monument (monuments), elevator (elevators), entrance (entrances)
+- `b1-words-buildings-and-places` 建筑和地点 (9): downstairs, exit (exits, exited, exiting), upper, site (sites), port (ports), county (counties), gap (gaps), chain (chains), throughout
 - `b1-words-city-services` 城市服务 (10): council (councils), mayor (mayors), garbage, stadium (stadiums), aquarium (aquariums), plaza (plazas), bench (benches), streetlight (streetlights), tram (trams), cycle (cycles, cycled, cycling)
 
 **语法**
@@ -396,6 +400,7 @@
 | `removing-off-topic-sentences`（已有） | 写作 | 3 | `identifying-topic-sentences` |
 | `b1-words-environment` | 词汇 | 4 | 无 |
 | `b1-words-nature-2` | 词汇 | 4 | 无 |
+| `b1-words-wild-places-and-animals` | 词汇 | 4 | `b1-words-nature-2` |
 | `b1-words-green-living` | 词汇 | 4 | 无 |
 | `b1-words-change` | 词汇 | 4 | 无 |
 | `b1-words-taking-action` | 词汇 | 4 | 无 |
@@ -429,6 +434,7 @@
 | `b1-words-travel-2` | 词汇 | 7 | 无 |
 | `b1-words-adventure` | 词汇 | 7 | 无 |
 | `b1-words-food-culture` | 词汇 | 7 | 无 |
+| `b1-words-food-drink-and-celebrations` | 词汇 | 7 | `b1-words-food-culture` |
 | `b1-words-nations` | 词汇 | 7 | 无 |
 | `b1-words-travel-problems` | 词汇 | 7 | 无 |
 | `b1-words-describing-places-2` | 词汇 | 7 | 无 |
@@ -439,6 +445,7 @@
 | `b1-words-getting-on` | 词汇 | 8 | 无 |
 | `b1-words-emotions` | 词汇 | 8 | 无 |
 | `b1-words-social-life` | 词汇 | 8 | 无 |
+| `b1-words-everyday-talk` | 词汇 | 8 | `b1-words-social-life` |
 | `b1-words-life-events` | 词汇 | 8 | 无 |
 | `b1-words-family-life` | 词汇 | 8 | 无 |
 | `question-tags` | 语法 | 8 | `present-simple-questions`、`was-and-were` |
@@ -451,6 +458,7 @@
 | `b1-words-city-problems` | 词汇 | 9 | 无 |
 | `b1-words-directions-2` | 词汇 | 9 | 无 |
 | `b1-words-buildings` | 词汇 | 9 | 无 |
+| `b1-words-buildings-and-places` | 词汇 | 9 | `b1-words-buildings` |
 | `b1-words-city-services` | 词汇 | 9 | 无 |
 | `so-and-such` | 语法 | 9 | `too-and-enough` |
 | `may-might-and-could` | 语法 | 9 | `should-and-must`、`b1-words-little-words-4` |

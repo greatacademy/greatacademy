@@ -152,7 +152,7 @@
 
 **词汇**
 
-- `a1-words-home` 房间 (12): house (houses), room (rooms), bedroom (bedrooms), bathroom (bathrooms), door (doors), window (windows), wall (walls), floor (floors), garden (gardens), apartment (apartments), stairs, roof (roofs)
+- `a1-words-home` 房间 (12): house (houses), room (rooms), bedroom (bedrooms), bathroom (bathrooms), door (doors), window (windows), wall (walls), floor (floors), garden (gardens), apartment (apartments), stairs (stair), roof (roofs)
 - `a1-words-things-at-home` 家里的东西 (12): sofa (sofas), lamp (lamps), picture (pictures), TV (TVs), computer (computers), toy (toys), cupboard (cupboards), between, behind, near (nearer, nearest), front (fronts), large (larger, largest)
 - `a1-words-housework` 家务 (10): clean (cleans, cleaned, cleaning, cleaner, cleanest), wash (washes, washed, washing), help (helps, helped, helping), dish (dishes), make (makes, made, making), put (puts, putting), use (uses, used, using), dirty (dirtier, dirtiest), own (owns, owned, owning), towel (towels)
 - `a1-words-around-the-house` 家里家外 (10): light (lights), fan (fans), toilet (toilets), chore (chores), sweep (sweeps, swept, sweeping), tidy (tidies, tidied, tidying, tidier, tidiest), share (shares, shared, sharing), cut (cuts, cutting), top (tops), middle

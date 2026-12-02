@@ -642,7 +642,7 @@ const problems = vocabularyTopic({
       "signal link",
     ),
     word(
-      "wifi",
+      "wifi Wi-Fi",
       "a way to connect to the internet without wires",
       "无线网络",
       "What's the {wifi} password? I want to get online.|manual backup | The hotel has free {wifi}, so you can use the internet in your room.|manual backup | The {wifi} isn't working in my bedroom, so I can't get online.|manual backup",

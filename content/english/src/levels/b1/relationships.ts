@@ -457,6 +457,13 @@ const emotions = vocabularyTopic({
       "enjoyed avoided",
       "frustrated",
     ),
+    word(
+      "tear tears tore torn tearing",
+      "a drop of water that comes from your eye when you cry; to pull paper or cloth apart",
+      "眼泪；撕破",
+      "{Tears} ran down her face as she said goodbye.|Smiles Laughs | He was angry and {tore} the letter into small pieces.|clapped surrounded | She was in {tears} after hearing the sad news.|smiles laughs",
+      "smiles laughs",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -484,6 +491,7 @@ const emotions = vocabularyTopic({
       ashamed|lying to a mother;something unkind you said;forgetting a name|ashamed means feeling bad about what you did; relieved means happy something is over|ashamed 是羞愧的；relieved 是松了口气的|grateful=grateful means wanting to thank someone, not feeling bad about what you did=grateful 是感激，不是羞愧;relieved=relieved means happy something bad is over, not feeling bad about what you did=relieved 是松了口气，不是羞愧;amazed=amazed means very surprised, not feeling bad about something you did=amazed 是惊讶，不是羞愧;shameless=shameless means feeling no shame at all, which is the opposite=shameless 是不知羞耻，正好相反|ashamed of · ashamed to say|*a-* + *shamed*|由 *a-* 加 *shamed* 构成
       relieved|a passport found;everyone safe;an exam that is over|relieved means happy something bad is over; annoyed means a little angry|relieved 是松了口气的；annoyed 是恼火的|ashamed=ashamed means feeling bad about what you did, not happy a problem is over=ashamed 是羞愧，不是松了口气;annoyed=annoyed means a little angry, not happy a problem is over=annoyed 是有点生气，不是松了口气|relieved to hear · so relieved|*ie* in *relieved*, like *believe*|*relieved* 里是 *ie*，像 *believe*
       annoyed|someone late again;people interrupting;a door left open|annoyed means a little angry; grateful means wanting to thank|annoyed 是恼火的；grateful 是感激的|grateful=grateful means wanting to thank someone, not a little angry=grateful 是感激，不是生气;relieved=relieved means happy a problem is over, not a little angry=relieved 是松了口气，不是生气|annoyed with · get annoyed|*annoying* describes the person or thing that annoys you|*annoying* 描述让人烦的人或事
+      tear|crying while saying goodbye;an angry man and a letter;sad news|a tear is a drop from your eye when you cry; to tear is to pull something apart; a smile shows you are happy|tear 是眼泪、撕；smile 是微笑|smile/smiles/Smiles=smiles show happiness, they don't run down your face when you say a sad goodbye=smile 是微笑，不会顺着脸流下;laugh/laughs/Laughs=laughs are sounds you make when something is funny, not drops after sad news=laugh 是笑声，不是悲伤的泪;clap/clapped=to clap is to hit your hands together, not to pull a letter into pieces=clap 是拍手，不是撕;surround/surrounded=to surround is to be all around something, not to pull it apart=surround 是包围，不是撕|in tears · tear a page|*tear* water from the eye rhymes with *ear*; *tear* to pull apart rhymes with *bear*|眼泪的 *tear* 与 *ear* 押韵，撕的 *tear* 与 *bear* 押韵
     `,
   },
 });

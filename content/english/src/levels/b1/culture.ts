@@ -321,6 +321,13 @@ const adventure = vocabularyTopic({
       "We {wandered} slowly through the narrow streets of the old town, with no plan and nothing to find.|explored admired | I love {wandering} slowly around markets on holiday with no plan.|exploring admiring | The children {wandered} off and got lost.|explored admired",
       "explore admire",
     ),
+    word(
+      "slide slides slid sliding",
+      "to move smoothly over a surface; a thing in a playground that children slide down",
+      "滑动；滑梯",
+      "The children {slid} down the snowy hill on plastic bags.|clapped dug | The kids took turns going down the {slide} in the playground.|range pole | The book {slid} off the table and fell on the floor.|clapped dug",
+      "range pole",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -347,6 +354,7 @@ const adventure = vocabularyTopic({
       scenery|lakes and forests in the mountains;green hills and rivers;fields, rivers and hills from the train|scenery is the whole natural view; a landmark is one famous building|scenery 是整片自然景色；landmark 是一座著名建筑|landmark=landmark is one famous building or place, not a whole view of hills, trees and rivers=landmark 是一处著名的建筑或地点，不是山、树、河组成的整片景色;route=route is the way you travel, not what you see around you=route 是走的路线，不是周围看到的景色|scen · er · y|no plural: the scenery, not sceneries; *scene* is one view or part of a play|没有复数：不说 sceneries；*scene* 是一个场景
       route|the quickest way to the airport;the long way along the coast;a bus through the city center|a route is the way from one place to another; scenery is what you see on the way|route 是路线；scenery 是沿途风景|scenery=scenery is the hills and rivers you see, not the way you travel=scenery 是看到的山和河，不是走的路线;landmark=landmark is a famous building in one place, not a way from one place to another=landmark 是某处的著名建筑，不是从一处到另一处的路|route|ou said like *oo*, like *root*|ou 读作 *oo*，和 *root* 同音
       wander|narrow streets with no plan and nothing to find;markets on holiday with no plan;children who got lost|to wander is to walk slowly with no plan; to explore is to go around to find out what a place is like|wander 是没计划地慢慢走；explore 是为了弄清而探索|explore/explored/exploring=explore means to go around a place on purpose to find out about it, not to walk with no plan=explore 是有目的地弄清某地，不是毫无计划地走;admire/admired/admiring=admire means to look at something with pleasure, not to walk around=admire 是带着喜爱观看，不是四处走|wan · der|a said like *o*; *wonder* with o means to ask yourself|a 读作 *o*；带 o 的 *wonder* 是“想知道”
+      slide|going down a snowy hill;taking turns in a playground;a book falling off a table|to slide is to move smoothly over something; to clap is to hit your hands together|slide 是滑动、滑梯；clap 是鼓掌|clap/clapped=to clap is to hit your hands together, not to move down a hill or off a table=clap 是拍手，不是滑下;dig/dug=to dig is to make a hole in the ground, not to move smoothly down=dig 是挖，不是滑;range=a range is a line of mountains or a set of things, not something in a playground=range 是山脉或范围;pole=a pole is a long stick, and children don't take turns going down it=pole 是杆子，不是滑梯|slide down · on the slide|*slide* is *slid* in the past|*slide* 的过去式是 *slid*
     `,
   },
 });

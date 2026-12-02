@@ -368,6 +368,7 @@ topic b1-words-arts complete meaning spell
 topic b1-words-body-and-mind complete meaning spell
 topic b1-words-books-and-stories complete meaning spell
 topic b1-words-buildings complete meaning spell
+topic b1-words-buildings-and-places complete meaning spell
 topic b1-words-business complete meaning spell
 topic b1-words-change complete meaning spell
 topic b1-words-city-life complete meaning spell
@@ -387,10 +388,12 @@ topic b1-words-directions-2 complete meaning spell
 topic b1-words-emotions complete meaning spell
 topic b1-words-entertainment complete meaning spell
 topic b1-words-environment complete meaning spell
+topic b1-words-everyday-talk complete meaning spell
 topic b1-words-family-life complete meaning spell
 topic b1-words-film-and-theater complete meaning spell
 topic b1-words-fitness complete meaning spell
 topic b1-words-food-culture complete meaning spell
+topic b1-words-food-drink-and-celebrations complete meaning spell
 topic b1-words-gadgets complete meaning spell
 topic b1-words-getting-around complete meaning spell
 topic b1-words-getting-on complete meaning spell
@@ -449,6 +452,7 @@ topic b1-words-truth complete meaning spell
 topic b1-words-value complete meaning spell
 topic b1-words-waste complete meaning spell
 topic b1-words-weather-and-climate complete meaning spell
+topic b1-words-wild-places-and-animals complete meaning spell
 topic b1-words-work-qualities complete meaning spell
 topic b1-words-work-verbs complete meaning spell
 topic b1-words-workplace complete meaning spell

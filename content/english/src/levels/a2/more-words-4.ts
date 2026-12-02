@@ -213,7 +213,7 @@ const food = vocabularyTopic({
       "pork beef",
     ),
     word(
-      "yogurt",
+      "yogurt yoghurt",
       "a thick food made from milk, often eaten cold",
       "酸奶",
       "I have {yogurt} with fruit for breakfast. | {Yogurt} is made from milk.|Tofu Beef | Strawberry {yogurt} is thick, cold and sweet.",

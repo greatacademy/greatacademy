@@ -318,6 +318,13 @@ const fitness = vocabularyTopic({
       "She ran ten {laps} of the track.|muscles workouts | On the last {lap}, he passed the other runners and won. | I swam twenty {laps} of the pool this morning.|muscles workouts",
       "muscle workout",
     ),
+    word(
+      "soccer",
+      "football, the game in which two teams kick a ball into a goal; the word used in the US",
+      "足球（美式说法）",
+      "In the US, football is called {soccer}. | In {soccer}, players kick the ball into the other team's goal. | The World Cup is the biggest {soccer} competition in the world.",
+      "tennis basketball",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -344,6 +351,7 @@ const fitness = vocabularyTopic({
       boxing|big gloves;a hurt nose in a match;two fighters in a ring|boxing is a sport of fighting with gloves; yoga is gentle stretching and breathing|boxing 是拳击；yoga 是瑜伽|yoga=yoga is gentle stretching and breathing, with no gloves and no hitting=yoga 是舒缓的拉伸和呼吸，不戴拳套，也不打人;marathon=a marathon is a long running race, not a fight in a ring=marathon 是马拉松长跑，不是拳台上的比赛|a boxing match · a boxing ring|*boxing* is *box* + -ing: to *box* is to fight in this sport|*boxing* 是 *box* 加 -ing：*box* 作动词就是打拳
       surf|standing on a board on the waves;big waves every morning;waves too small|to surf is to ride the waves on a board; to stretch is to make your body long|surf 是冲浪；stretch 是拉伸|stretch/stretches=to stretch is to make your arms and legs long, which needs no waves or board=stretch 是拉伸身体，用不着海浪和冲浪板;sweat/sweats=to sweat is to get wet with water from your skin, not to ride on waves=sweat 是出汗，不是乘浪|surf the waves · go surfing|*surf* sounds like *serf*, but it is spelled with ur|*surf* 拼写是 ur
       lap|ten times around a track;passing runners at the end;twenty times along a pool|a lap is one time around a track; a workout is any time of exercise|lap 是一圈；workout 是一次锻炼|muscle/muscles=a muscle is a part of the body, not one time around a track=muscle 是肌肉，不是跑道上的一圈;workout/workouts=a workout is a time of exercise, but you count times around a track or a pool in laps=workout 是一次锻炼，绕跑道或泳池的次数要用 lap 来数|run a lap · the last lap|*lap* also means the top of your legs when you sit: the cat sat on my *lap*|*lap* 也指坐着时的大腿上面：the cat sat on my *lap*
+      soccer|the American word for football;kicking a ball into a goal;the World Cup|soccer is football, played with the feet; basketball is played with the hands|soccer 是足球；basketball 是篮球|tennis=tennis is played with rackets over a net, not by kicking a ball into a goal=tennis 是网球，用球拍打;basketball=basketball is played with the hands, and its biggest competition is not the World Cup=basketball 是篮球，用手打|play soccer · a soccer match|*soccer* has a double c said like k|*soccer* 有两个 c，读 k
     `,
   },
 });

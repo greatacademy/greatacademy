@@ -91,7 +91,7 @@ const home = vocabularyTopic({
       "garden roof",
     ),
     word(
-      "stairs",
+      "stairs stair",
       "steps that go from one floor to another",
       "楼梯",
       "Go up the {stairs} to my bedroom. | Be careful on the {stairs}! Don't run. | The cat is sleeping on the bottom step of the {stairs}.",
