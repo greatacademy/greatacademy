@@ -841,7 +841,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         }
         const skipping = req.skip && canSkip(run);
         const judged: Judged | undefined = skipping ? undefined : await c.source.judge(ref, response);
-        if (judged?.problem.answer.input.kind === "speech" && !heard)
+        // A talk is said, never typed: a spoken topic is answered only with a recording.
+        if ((judged?.problem.answer.input.kind === "speech" || c.subject.topics.get(ref.topic)?.spoken) && !heard)
           throw new ConnectError("a spoken question is answered with a recording", Code.InvalidArgument);
         if (judged?.problem.answer.judged) {
           if (!judged.verdict.correct) return { kind: "rejected" as const, row, judged };

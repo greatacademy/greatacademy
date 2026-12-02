@@ -191,4 +191,22 @@ describe("Azure", () => {
     expect(form.get("audio")).toBeInstanceOf(Blob);
     expect(heardFromTranscription({ phrases: [] }, 1)).toEqual({ text: "", confidence: 0, seconds: 1 });
   });
+
+  it("hears a whole talk through fast transcription, every sentence of it, without a phrase list", async () => {
+    let sent: Request | undefined;
+    const azure = azureSpeech({ baseUrl: "https://eastus.api.cognitive.microsoft.com", apiKey: "k" }, async (url, init) => {
+      sent = new Request(url, init);
+      return Response.json({
+        combinedPhrases: [{ text: "My report is about owls. They hunt at night." }],
+        phrases: [
+          { text: "My report is about owls.", durationMilliseconds: 2000, confidence: 0.9 },
+          { text: "They hunt at night.", durationMilliseconds: 2000, confidence: 0.9 },
+        ],
+      });
+    });
+    const heard = await azure.hear({ wav: writeWav(second), language: "en-US", seconds: 70, whole: true });
+    expect(heard.text).toBe("My report is about owls. They hunt at night.");
+    expect(sent?.url).toContain("transcriptions:transcribe");
+    expect(JSON.parse((await sent!.formData()).get("definition") as string)).toEqual({ locales: ["en-US"] });
+  });
 });

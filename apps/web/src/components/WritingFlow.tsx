@@ -134,7 +134,7 @@ const DRAFT_SAVE_MS = 3_000;
  * here or on another device. A verdict that counts goes to
  * onAnswered, like any other answer. A text a learner may say (spoken) is
  * recorded, when they speak, and what the speech service heard is judged; one
- * who does not speak has it typed for them.
+ * who does not speak has it typed for them. A talk is only ever recorded.
  */
 export function WritingFlow({
   session,
@@ -147,9 +147,10 @@ export function WritingFlow({
 }) {
   const { m, tx, locale } = useI18n();
   const input = question.problem?.input?.kind;
-  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0 };
+  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0, talk: false };
   const profile = useProfile();
-  const speaking = !!limits.spoken && !!profile.data?.speaking;
+  // A talk is always said: it is offered only to a learner who speaks, and is never typed in its place.
+  const speaking = !!limits.spoken && (limits.talk || !!profile.data?.speaking);
   const [again, setAgain] = useState<string>();
   const [tries, setTries] = useState(0);
   const key = draftKey(session, question);

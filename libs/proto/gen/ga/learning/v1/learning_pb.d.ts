@@ -2363,6 +2363,13 @@ export declare type WritingInput = Message<"ga.learning.v1.WritingInput"> & {
    * @generated from field: int32 max_seconds = 4;
    */
   maxSeconds: number;
+
+  /**
+   * talk makes the text a talk: it is said, and never typed in its place.
+   *
+   * @generated from field: bool talk = 5;
+   */
+  talk: boolean;
 };
 
 /**

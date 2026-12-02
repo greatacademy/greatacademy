@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { CompileError, compileSubject } from "./compile.ts";
 import { explanationParts, type Figure, figureIssue, plottedPoints } from "./figure.ts";
 import { readManifest, subjectListing, subjectManifest } from "./manifest.ts";
-import { sampleGenerators } from "./problems.ts";
+import { MAX_TALK_SECONDS, sampleGenerators } from "./problems.ts";
 import { topicSource } from "./source.ts";
 import { same, t } from "./text.ts";
 import type { CourseDef, Problem, SubjectDef, TopicDef, UnitDef } from "./types.ts";
@@ -572,6 +572,39 @@ describe("judged topics", () => {
     });
     expect(sampleGenerators(compileSubject(subject([loose])), { samples: 5, minDistinct: 1 })[0]?.message).toBe(
       "a judged problem must be in a topic with criteria",
+    );
+  });
+
+  it("judges a talk in a spoken topic, said in its language for at most MAX_TALK_SECONDS", () => {
+    const talking = (input: object) =>
+      judgedTopic("s", undefined, {
+        spoken: "en-US",
+        knowledgePoints: [
+          {
+            id: "kp",
+            title: t("Say", "说"),
+            explanation: t("Explain", "讲解"),
+            generate: () => {
+              const p = writing(4);
+              return { ...p, answer: { ...p.answer, input: { kind: "writing", minWords: 4, maxChars: 600, ...input } } };
+            },
+          },
+        ],
+      });
+    const sample = (input: object) =>
+      sampleGenerators(compileSubject(subject([talking(input)])), { samples: 3, minDistinct: 1 }).map((x) => x.message);
+    expect(errors(subject([talking({ spoken: "en-US", maxSeconds: 90 })]))).toEqual([]);
+    expect(sample({ spoken: "en-US", maxSeconds: 90 })).toEqual([]);
+    expect(sample({ spoken: "en-GB", maxSeconds: 90 })).toEqual(["a talk is spoken in its topic's language, en-US"]);
+    expect(sample({ spoken: "en-US", maxSeconds: MAX_TALK_SECONDS + 1 })).toEqual([
+      `a talk's maxSeconds must be a whole number from 1 to ${MAX_TALK_SECONDS}`,
+    ]);
+    expect(sampleGenerators(compileSubject(subject([judgedTopic("w")])), { samples: 1, minDistinct: 1 })).toEqual([]);
+    expect(errors(subject([judgedTopic("e", undefined, { essay: true, spoken: "en-US" })]))).toContain(
+      "topic e: an essay is written, not spoken",
+    );
+    expect(errors(subject([judgedTopic("v", undefined, { spoken: "en-US", verbatim: true })]))).toContain(
+      "topic v: a talk is judged on what it says, not heard verbatim",
     );
   });
 });

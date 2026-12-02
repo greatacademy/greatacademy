@@ -223,11 +223,19 @@ function judgedIssue(topic: TopicDef, problem: Problem): string | undefined {
   if (e.minWords !== input.minWords || e.maxChars !== input.maxChars) return "the writing checker must expect the input's limits";
   if (input.spoken !== undefined && !/^[a-z]{2,3}-[A-Z]{2}$/u.test(input.spoken))
     return "a spoken writing input names a language such as zh-CN";
+  if (topic.spoken) {
+    if (input.spoken !== topic.spoken) return `a talk is spoken in its topic's language, ${topic.spoken}`;
+    if (!(Number.isInteger(input.maxSeconds) && input.maxSeconds! > 0 && input.maxSeconds! <= MAX_TALK_SECONDS))
+      return `a talk's maxSeconds must be a whole number from 1 to ${MAX_TALK_SECONDS}`;
+  } else if (input.maxSeconds !== undefined) return "only a talk, in a spoken topic, sets maxSeconds";
   return undefined;
 }
 
 /** MAX_SPEECH_SECONDS is the longest recording a spoken problem may ask for: a service's short-audio limit, with room. */
 export const MAX_SPEECH_SECONDS = 30;
+
+/** MAX_TALK_SECONDS is the longest recording a talk may ask for: two minutes, heard by a service that takes whole files. */
+export const MAX_TALK_SECONDS = 120;
 
 /** spokenIssue tells what is wrong with a spoken problem: its input, its topic or its checker's data. */
 function spokenIssue(topic: TopicDef, problem: Problem): string | undefined {
@@ -353,7 +361,7 @@ function problemIssue(subject: CompiledSubject, topic: TopicDef, a: Problem, tex
     const issue = judgedIssue(topic, a);
     if (issue) return issue;
   }
-  if (answer.input.kind === "speech" || answer.checker === "speech" || topic.spoken) {
+  if (answer.input.kind === "speech" || answer.checker === "speech" || (topic.spoken && !topic.criteria)) {
     const issue = spokenIssue(topic, a);
     if (issue) return issue;
   }

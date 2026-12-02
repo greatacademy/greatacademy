@@ -73,7 +73,7 @@ export function JudgedFeedback(props: { feedback: Feedback }) {
  * onAnswered, like any other answer; a judgment that failed for good lets the
  * learner skip with no result. A text a learner may say (spoken) is recorded,
  * when they speak, and what the speech service heard is judged; one who does
- * not speak has it typed for them.
+ * not speak has it typed for them. A talk is only ever recorded.
  */
 export function WritingFlow(props: {
   session: Session;
@@ -82,13 +82,14 @@ export function WritingFlow(props: {
 }) {
   const { session, question } = props;
   const input = question.problem?.input?.kind;
-  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0 };
+  const limits = input?.case === "writing" ? input.value : { minWords: 1, maxChars: 2000, spoken: "", maxSeconds: 0, talk: false };
   const profile = query(
     () => !!limits.spoken && "profile",
     () => ["profile", "speaking"],
     (_, { signal: abort }) => learning.getProfile({ timeZone: timeZone() }, { signal: abort }),
   );
-  const speaking = () => !!limits.spoken && !!profile()?.speaking;
+  // A talk is always said: it is offered only to a learner who speaks, and is never typed in its place.
+  const speaking = () => !!limits.spoken && (limits.talk || !!profile()?.speaking);
   const again = signal("");
   const key = `ga.draft.${session.id}.${question.index}`;
   const text = signal(question.judging?.response || (question.essay ? question.saved : ""));

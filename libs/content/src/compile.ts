@@ -203,7 +203,8 @@ export function compileSubject(def: SubjectDef): CompiledSubject {
       error(path, `diagnostic knowledge point ${topic.diagnostic} does not exist`);
     if (topic.spoken !== undefined && !/^[a-z]{2}(-[A-Z]{2})?$/.test(topic.spoken))
       error(path, "spoken must be a language tag such as en-US");
-    if (topic.spoken && (topic.criteria || topic.essay)) error(path, "a spoken topic is checked by rules, not judged by a model");
+    if (topic.spoken && topic.essay) error(path, "an essay is written, not spoken");
+    if (topic.verbatim && topic.criteria) error(path, "a talk is judged on what it says, not heard verbatim");
     if (topic.verbatim && !topic.spoken) error(path, "only a spoken topic is heard verbatim");
     if (topic.essay) {
       if (!topic.criteria) error(path, "an essay must be judged by a model");

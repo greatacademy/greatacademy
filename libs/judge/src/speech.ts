@@ -95,6 +95,11 @@ export interface HearRequest {
    * which the service favors when it transcribes; they are ignored when pronunciation is assessed against a reference.
    */
   readonly phrases?: readonly string[];
+  /**
+   * whole asks for every sentence of a long recording, such as a talk, rather than the first utterance: a service that
+   * stops at the first pause would drop the rest.
+   */
+  readonly whole?: boolean;
 }
 
 /** SpeechProvider hears a recording: a speech service, or a fake in tests. */
@@ -254,6 +259,9 @@ export const TRANSCRIPTION_VERSION = "2025-10-15";
 /** SPEECH_TIMEOUT_MS is how long a speech service has to answer. */
 export const SPEECH_TIMEOUT_MS = 15_000;
 
+/** WHOLE_TIMEOUT_MS is how long a speech service has to answer for a whole long recording, such as a talk. */
+export const WHOLE_TIMEOUT_MS = 60_000;
+
 const base64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 
 /**
@@ -262,13 +270,15 @@ const base64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().enco
  * also assesses pronunciation, word by word, on a scale of 100. With phrases and
  * no reference it uses fast transcription instead, the REST API that takes a
  * phrase list, so that a name such as Tomas is written as the text spells it.
+ * A whole recording, such as a talk, also goes to fast transcription, which
+ * hears every sentence of files longer than a minute.
  */
 export function azureSpeech(config: SpeechConfig, fetcher: typeof fetch = fetch): SpeechProvider {
   const region = azureRegion(config.baseUrl);
-  const send = async (url: URL, init: RequestInit): Promise<unknown> => {
+  const send = async (url: URL, init: RequestInit, timeout = SPEECH_TIMEOUT_MS): Promise<unknown> => {
     let res: Response;
     try {
-      res = await fetcher(url, { ...init, signal: AbortSignal.timeout(SPEECH_TIMEOUT_MS) });
+      res = await fetcher(url, { ...init, signal: AbortSignal.timeout(timeout) });
     } catch {
       throw new SpeechFailed("unreachable");
     }
@@ -281,13 +291,15 @@ export function azureSpeech(config: SpeechConfig, fetcher: typeof fetch = fetch)
   };
   return {
     async hear(request) {
-      if (request.phrases?.length && !request.reference) {
+      if ((request.phrases?.length || request.whole) && !request.reference) {
         const url = new URL(`https://${region}.api.cognitive.microsoft.com/speechtotext/transcriptions:transcribe`);
         url.searchParams.set("api-version", TRANSCRIPTION_VERSION);
         const form = new FormData();
         form.set("audio", new Blob([new Uint8Array(request.wav)], { type: "audio/wav" }), "answer.wav");
-        form.set("definition", JSON.stringify({ locales: [request.language], phraseList: { phrases: request.phrases } }));
-        const body = await send(url, { method: "POST", headers: { "Ocp-Apim-Subscription-Key": config.apiKey }, body: form });
+        const phrases = request.phrases?.length ? { phraseList: { phrases: request.phrases } } : {};
+        form.set("definition", JSON.stringify({ locales: [request.language], ...phrases }));
+        const headers = { "Ocp-Apim-Subscription-Key": config.apiKey };
+        const body = await send(url, { method: "POST", headers, body: form }, request.whole ? WHOLE_TIMEOUT_MS : SPEECH_TIMEOUT_MS);
         return heardFromTranscription(body as AzureTranscription, request.seconds);
       }
       const url = new URL(`https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1`);

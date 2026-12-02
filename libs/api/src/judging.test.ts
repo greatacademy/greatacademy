@@ -15,7 +15,7 @@ import {
   updateProvider,
 } from "@ga/db";
 import { createTestDb, createUser } from "@ga/db/testing";
-import { writeWav } from "@ga/judge";
+import { type HearRequest, writeWav } from "@ga/judge";
 import { AdminService } from "@ga/proto/admin/v1/admin_pb";
 import { LearningService, type Session } from "@ga/proto/learning/v1/learning_pb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -96,13 +96,31 @@ const def: SubjectDef = {
         { id: "write", title: t("Write", "写"), explanation: t("Explain", "讲解"), generate: (rng) => writing(rng.int(1, 50)) },
       ],
     }),
+    topic("talks", {
+      spoken: "en-US",
+      criteria: [states, details],
+      knowledgePoints: [
+        {
+          id: "talk",
+          title: t("Talk", "演讲"),
+          explanation: t("Explain", "讲解"),
+          generate: (rng) => {
+            const p = writing(rng.int(1, 50));
+            return {
+              ...p,
+              answer: { ...p.answer, input: { kind: "writing", minWords: 8, maxChars: 800, spoken: "en-US", maxSeconds: 90 } },
+            };
+          },
+        },
+      ],
+    }),
   ],
   courses: [
     {
       id: "writing-course",
       title: t("Writing", "写作"),
       description: t("Writing", "写作"),
-      units: [{ title: t("Unit", "单元"), modules: [{ title: t("Module", "模块"), topics: ["basics", "paragraphs"] }] }],
+      units: [{ title: t("Unit", "单元"), modules: [{ title: t("Module", "模块"), topics: ["basics", "paragraphs", "talks"] }] }],
     },
   ],
 };
@@ -116,6 +134,7 @@ let deferred: Promise<unknown>[];
 let faux: ReturnType<typeof fauxProvider>;
 let learning: ReturnType<typeof createClient<typeof LearningService>>;
 let heard: Heard;
+let asked: HearRequest | undefined;
 
 const respond = (met: [boolean, boolean]) =>
   fauxAssistantMessage(
@@ -200,7 +219,12 @@ beforeEach(async () => {
             checkShare: 1,
             // and judged again by the other route, where there is one.
             crossShare: 1,
-            hear: () => ({ hear: async () => heard }),
+            hear: () => ({
+              hear: async (request) => {
+                asked = request;
+                return heard;
+              },
+            }),
             connect: () => {
               const models = createModels();
               models.setProvider(faux.provider);
@@ -220,11 +244,48 @@ afterEach(() => db.close());
 
 const settled = () => Promise.all(deferred.splice(0));
 
-async function startParagraphs(): Promise<Session> {
+async function startLesson(topicId: string): Promise<Session> {
   const { tasks } = await learning.getDashboard({ courseId: COURSE, timeZone: "UTC" });
-  const task = tasks.find((x) => x.kind.case === "lesson" && x.kind.value.topicId === "paragraphs");
-  if (!task) throw new Error("no paragraphs lesson");
+  const task = tasks.find((x) => x.kind.case === "lesson" && x.kind.value.topicId === topicId);
+  if (!task) throw new Error(`no ${topicId} lesson`);
   return (await learning.startTask({ courseId: COURSE, task })).session!;
+}
+
+const startParagraphs = () => startLesson("paragraphs");
+
+/** addSpeech adds a speech service that may hear English, calibrated and live. */
+async function addSpeech(): Promise<void> {
+  const at = new Date(now);
+  const speech = await createProvider(db, {
+    name: "Speech",
+    api: "",
+    baseUrl: "https://eastus.api.cognitive.microsoft.com",
+    keyCipher: await encryptSecret(SECRET, "speech-key"),
+    enabled: true,
+    createdAt: at,
+    updatedAt: at,
+  });
+  await setPrice(db, { providerId: speech, model: "default", inputPerMillion: 277.78, outputPerMillion: 0, updatedAt: at });
+  await recordCalibration(db, {
+    criterion: "stt:en",
+    providerId: speech,
+    model: "default",
+    promptVersion: "",
+    measured: 0.98,
+    bar: 0.95,
+    passed: true,
+    at,
+  });
+  await setRoute(db, {
+    use: "stt",
+    target: "en",
+    position: "primary",
+    providerId: speech,
+    model: "default",
+    promptVersion: "",
+    live: true,
+    updatedAt: at,
+  });
 }
 
 const questionOf = (s: Session | undefined) => {
@@ -297,37 +358,7 @@ describe("judged writing", () => {
 
   it("judges writing said aloud as the words heard, asking again for words heard unsure", async () => {
     await addRoutes();
-    const at = new Date(now);
-    const speech = await createProvider(db, {
-      name: "Speech",
-      api: "",
-      baseUrl: "https://eastus.api.cognitive.microsoft.com",
-      keyCipher: await encryptSecret(SECRET, "speech-key"),
-      enabled: true,
-      createdAt: at,
-      updatedAt: at,
-    });
-    await setPrice(db, { providerId: speech, model: "default", inputPerMillion: 277.78, outputPerMillion: 0, updatedAt: at });
-    await recordCalibration(db, {
-      criterion: "stt:en",
-      providerId: speech,
-      model: "default",
-      promptVersion: "",
-      measured: 0.98,
-      bar: 0.95,
-      passed: true,
-      at,
-    });
-    await setRoute(db, {
-      use: "stt",
-      target: "en",
-      position: "primary",
-      providerId: speech,
-      model: "default",
-      promptVersion: "",
-      live: true,
-      updatedAt: at,
-    });
+    await addSpeech();
     spoken = true;
     const session = await startParagraphs();
     expect(questionOf(session).problem?.input?.kind).toMatchObject({ case: "writing", value: { spoken: "en-US", maxSeconds: 30 } });
@@ -339,6 +370,27 @@ describe("judged writing", () => {
     const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio });
     expect(res.pending).toBe(true);
     expect(questionOf(res.session).judging?.response).toBe(TEXT);
+    await settled();
+    expect((await learning.getJudgment({ sessionId: session.id, index: 0 })).feedback?.correct).toBe(true);
+  });
+
+  it("hears a talk whole, up to its own length, and never takes it typed", async () => {
+    await addRoutes();
+    const topics = async () => (await learning.getCourseProgress({ courseId: COURSE })).topics.map((x) => x.topicId);
+    expect(await topics()).toEqual(["basics", "paragraphs"]);
+    await addSpeech();
+    expect(await topics()).toEqual(["basics", "paragraphs", "talks"]);
+    const session = await startLesson("talks");
+    expect(questionOf(session).problem?.input?.kind).toMatchObject({
+      case: "writing",
+      value: { spoken: "en-US", maxSeconds: 90, talk: true },
+    });
+    await expect(learning.submitAnswer({ sessionId: session.id, index: 0, response: TEXT })).rejects.toThrow(/recording/);
+    heard = { text: TEXT, confidence: 0.9, seconds: 45 };
+    faux.setResponses([respond([true, true])]);
+    const res = await learning.submitAnswer({ sessionId: session.id, index: 0, audio: writeWav(new Uint8Array(32_000 * 45)) });
+    expect(asked).toMatchObject({ language: "en-US", seconds: 45, whole: true });
+    expect(res.pending).toBe(true);
     await settled();
     expect((await learning.getJudgment({ sessionId: session.id, index: 0 })).feedback?.correct).toBe(true);
   });

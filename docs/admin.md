@@ -56,7 +56,7 @@ The rules of a market (guardian age, scopes, languages) are code in `libs/api/sr
 
 | Use | Target | Also |
 | :--- | :--- | :--- |
-| `judgment`, marking and scoring | A judge: `writing` for English writing, `writing-zh` for Chinese writing in the native courses, `writing-zh-l2` for Chinese writing as a foreign language, `transcript` for the transcripts of English conversations, `transcript-zh` for the transcripts of Chinese conversations | A prompt version of that judge |
+| `judgment`, marking and scoring | A judge: `writing` for English writing, `writing-zh` for Chinese writing in the native courses, `writing-zh-l2` for Chinese writing as a foreign language, `transcript` for the transcripts of English conversations, `transcript-zh` for the transcripts of Chinese conversations, `talk` for English talks, judged from what a speech service heard | A prompt version of that judge |
 | `conversation`, S6 | A tutor: `conversation` for English, `conversation-zh` for Chinese | A prompt version of that tutor |
 | `stt`, speech-to-text | A language, such as `en` or `en-US` | |
 | `tts`, text-to-speech | A language | Voice |

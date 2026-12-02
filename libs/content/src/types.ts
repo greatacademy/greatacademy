@@ -25,9 +25,16 @@ export type InputSpec =
    * A long text field for writing judged by a model; the response is the learner's text, of at least minWords words and
    * at most maxChars characters. spoken, a language such as "zh-CN", lets a learner who cannot write yet say the text
    * instead: a recording of at most MAX_SPEECH_SECONDS is heard by a speech service in that language and what was heard
-   * is the response, judged as written. A learner who does not speak has it typed for them.
+   * is the response, judged as written. A learner who does not speak has it typed for them. In a spoken topic the text
+   * is a talk: it must be said, never typed, and maxSeconds, up to MAX_TALK_SECONDS, gives the longest recording.
    */
-  | { readonly kind: "writing"; readonly minWords: number; readonly maxChars: number; readonly spoken?: string }
+  | {
+      readonly kind: "writing";
+      readonly minWords: number;
+      readonly maxChars: number;
+      readonly spoken?: string;
+      readonly maxSeconds?: number;
+    }
   /**
    * A character written by hand on a square pad, stroke by stroke; the response is the strokes drawn (parseStrokes),
    * sent once the learner has drawn as many as the character has. trace is a character shown faintly under the pad to
@@ -276,7 +283,9 @@ export interface TopicDef {
   /**
    * spoken makes a topic answered aloud, in the language given, such as "en-US": its problems take a recording. A
    * learner for whom no speech service qualifies, or who turned speaking off, does not get the topic, so no topic that
-   * is not spoken may depend on one that is. A spoken topic is never quizzed or asked by the diagnostic.
+   * is not spoken may depend on one that is. A spoken topic is never quizzed or asked by the diagnostic. A spoken topic
+   * with criteria is a talk: the learner speaks a whole text, what was heard is judged by a model, and the learner
+   * needs consent to both speaking and judged writing.
    */
   readonly spoken?: string;
   /**

@@ -12,7 +12,7 @@ describe("prompt families", () => {
   });
 
   it("groups the judges and the tutors", () => {
-    expect([...versionsOf(PROMPTS).keys()]).toEqual(["writing", "writing-zh", "writing-zh-l2", "transcript", "transcript-zh"]);
+    expect([...versionsOf(PROMPTS).keys()]).toEqual(["writing", "writing-zh", "writing-zh-l2", "transcript", "transcript-zh", "talk"]);
     expect(versionsOf(CONVERSATION_PROMPTS).get("conversation-zh")).toEqual([
       "conversation-zh-1",
       "conversation-zh-2",

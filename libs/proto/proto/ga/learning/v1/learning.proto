@@ -730,6 +730,8 @@ message WritingInput {
   string spoken = 3;
   // max_seconds is the longest recording taken when the text is said.
   int32 max_seconds = 4;
+  // talk makes the text a talk: it is said, and never typed in its place.
+  bool talk = 5;
 }
 
 // ChoiceInput: the response is the index of the chosen option, in decimal.

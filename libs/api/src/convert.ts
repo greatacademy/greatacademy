@@ -105,7 +105,8 @@ function input(spec: InputSpec): MessageInitShape<typeof InputSchema> {
             minWords: spec.minWords,
             maxChars: spec.maxChars,
             spoken: spec.spoken ?? "",
-            maxSeconds: spec.spoken ? MAX_SPEECH_SECONDS : 0,
+            maxSeconds: spec.spoken ? (spec.maxSeconds ?? MAX_SPEECH_SECONDS) : 0,
+            talk: spec.maxSeconds !== undefined,
           },
         },
       };

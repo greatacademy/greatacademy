@@ -248,17 +248,26 @@ export interface WritingLimits {
   readonly maxChars: number;
 }
 
+/** TalkLimits are the length a talk asks for: its words, and the language and longest recording it is said in. */
+export interface TalkLimits extends WritingLimits {
+  readonly spoken: string;
+  readonly maxSeconds: number;
+}
+
 /**
  * writingGenerator picks an item of a bank by seed; the learner writes a text that a model
  * judges against criteria of the topic. A response far too short is a listed wrong one.
+ * With TalkLimits the text is a talk, said aloud in a spoken topic and judged from what was heard.
  */
 export function writingGenerator(
   question: Text,
   bank: readonly WritingItem[],
   criteria: readonly string[],
-  limits: WritingLimits,
+  limits: WritingLimits | TalkLimits,
   why: (model: string) => Text,
 ): Generator {
+  const { minWords, maxChars } = limits;
+  const talk = "spoken" in limits ? { spoken: limits.spoken, maxSeconds: limits.maxSeconds } : undefined;
   return (rng: Rng): Problem => {
     const item = rng.cycle(bank);
     // A learner types plain words, so the stub drops the model's Markdown emphasis, as in "*A school hallway.*".
@@ -267,8 +276,8 @@ export function writingGenerator(
       prompt: joinText([question, sameText(item.task), ...(item.source ? [sameText(quote(item.source))] : [])]),
       answer: {
         checker: "writing",
-        expected: { ...limits },
-        input: { kind: "writing", ...limits },
+        expected: { minWords, maxChars },
+        input: { kind: "writing", minWords, maxChars, ...talk },
         judged: { criteria: [...criteria], ...(item.source && { source: item.source }) },
       },
       solution: why(item.model),
@@ -278,8 +287,10 @@ export function writingGenerator(
         {
           response: stub,
           feedback: t(
-            `*${stub}* is only three words and stops before a single thought is finished. This task needs at least ${limits.minWords} words that carry out all of it.`,
-            `*${stub}* 只有三个词，连一个意思都没说完。这项任务至少需要 ${limits.minWords} 个词，并把要求的内容都写到。`,
+            `*${stub}* is only three words and stops before a single thought is finished. This task needs at least ${minWords} words that carry out all of it.`,
+            talk
+              ? `*${stub}* 只有三个词，连一个意思都没说完。这项任务至少要说 ${minWords} 个词，并把要求的内容都讲到。`
+              : `*${stub}* 只有三个词，连一个意思都没说完。这项任务至少需要 ${minWords} 个词，并把要求的内容都写到。`,
           ),
         },
       ],

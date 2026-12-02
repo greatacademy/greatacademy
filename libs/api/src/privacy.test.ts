@@ -670,6 +670,7 @@ describe("the admin console", () => {
       ["judgment", "writing-zh-l2", ["writing-zh-l2-1"]],
       ["judgment", "transcript", ["transcript-1"]],
       ["judgment", "transcript-zh", ["transcript-zh-1"]],
+      ["judgment", "talk", ["talk-1"]],
       ["conversation", "conversation", ["conversation-1", "conversation-2", "conversation-3"]],
       ["conversation", "conversation-zh", ["conversation-zh-1", "conversation-zh-2", "conversation-zh-3"]],
     ]);

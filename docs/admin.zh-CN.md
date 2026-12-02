@@ -56,7 +56,7 @@
 
 | 用途 | 对象 | 另需 |
 | :--- | :--- | :--- |
-| `judgment`，批改与评分 | 评分者：`writing` 评英语写作，`writing-zh` 评母语课程的中文写作，`writing-zh-l2` 评作为外语的中文写作，`transcript` 评英语口语对话的记录，`transcript-zh` 评中文口语对话的记录 | 这个评分者的提示词版本 |
+| `judgment`，批改与评分 | 评分者：`writing` 评英语写作，`writing-zh` 评母语课程的中文写作，`writing-zh-l2` 评作为外语的中文写作，`transcript` 评英语口语对话的记录，`transcript-zh` 评中文口语对话的记录，`talk` 评英语演讲，依据语音服务听到的内容 | 这个评分者的提示词版本 |
 | `conversation`，S6 口语对话 | 陪练：`conversation` 用于英语，`conversation-zh` 用于中文 | 这个陪练的提示词版本 |
 | `stt`，语音转文字 | 语言，如 `en` 或 `en-US` | |
 | `tts`，文字转语音 | 语言 | 声音 |

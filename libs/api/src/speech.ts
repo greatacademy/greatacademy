@@ -76,7 +76,7 @@ const RECORD_FAILED = t("We could not hear that just now. Please try again.", "å
  * qualifies, and one that hears errors as said when the topic is verbatim) and is kept nowhere; a text to repeat or read
  * that is not assessed sends its names and compounds with it as phrases, so that the service writes them as the text
  * does; writing said aloud is
- * heard the same way, and what was heard is the text to judge. The call is recorded with its seconds and
+ * heard the same way, and what was heard is the text to judge; a talk is heard whole, up to its own maxSeconds. The call is recorded with its seconds and
  * cost. A recording too short, not understood, or not heard by the service asks
  * for another and counts nothing, as does one heard with low confidence that would be wrong: below MIN_CONFIDENCE always,
  * below RECHECK_CONFIDENCE up to MAX_UNCLEAR times for a question, counted in `unclear`.
@@ -95,7 +95,10 @@ export async function hearRecording(
   // Writing said aloud by a learner who cannot write yet is heard as a sentence of their own, and what was heard is
   // the text judged.
   const writing = input.kind === "writing" && input.spoken !== undefined;
-  const spec = input.kind === "speech" ? input : writing ? { language: input.spoken!, maxSeconds: MAX_SPEECH_SECONDS } : undefined;
+  // A talk sets how long it may run, and is heard whole, every sentence of it.
+  const talk = input.kind === "writing" && input.maxSeconds !== undefined;
+  const spec =
+    input.kind === "speech" ? input : writing ? { language: input.spoken!, maxSeconds: input.maxSeconds ?? MAX_SPEECH_SECONDS } : undefined;
   if (!spec) throw new ConnectError("this question is not answered by speaking", Code.InvalidArgument);
   const refuse = (message: string) => new ConnectError(message, Code.ResourceExhausted);
   if ((await callsSince(db, learnerId, "speech", new Date(now - 60_000))) >= RECORDINGS_PER_MINUTE)
@@ -143,6 +146,7 @@ export async function hearRecording(
       seconds,
       ...(reference && assessing && { reference }),
       ...(phrases.length > 0 && { phrases }),
+      ...(talk && { whole: true }),
     });
   } catch (e) {
     if (!(e instanceof SpeechFailed)) throw e;
