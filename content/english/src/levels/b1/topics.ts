@@ -11,12 +11,28 @@ import * as environment from "./environment.ts";
 import * as health from "./health.ts";
 import * as media from "./media.ts";
 import * as money from "./money.ts";
+import * as moreWords1 from "./more-words-1.ts";
 import * as relationships from "./relationships.ts";
 import * as science from "./science.ts";
 import * as technology from "./technology.ts";
 import * as work from "./work.ts";
 
-const units = [education, work, health, environment, media, technology, culture, relationships, cities, science, money, arts, common];
+const units = [
+  education,
+  work,
+  health,
+  environment,
+  media,
+  technology,
+  culture,
+  relationships,
+  cities,
+  science,
+  money,
+  arts,
+  common,
+  moreWords1,
+];
 
 /** topics are the topics of B1. */
 export const topics: readonly TopicDef[] = units.flatMap((unit) => unit.topics);

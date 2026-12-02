@@ -44,20 +44,6 @@ const economy = vocabularyTopic({
       "deflation recession",
     ),
     word(
-      "export exports exported exporting",
-      "to sell goods to another country; something sold to another country",
-      "出口；出口商品",
-      "China {exports} electronics, sending them to many countries.|imports consumes | Coffee, grown here and sold abroad, is the country's main {export}. | The company {exported} goods worth two million dollars, selling them to buyers abroad.|imported consumed",
-      "import expert",
-    ),
-    word(
-      "import imports imported importing",
-      "to buy goods from another country; something bought from another country",
-      "进口；进口商品",
-      "Japan has little oil of its own, so it {imports} most of its oil from abroad.|exports produces | The country grows little food, so it must {import} most of what it eats. | Bananas cannot grow in Britain, so every banana sold there has been {imported}.|exported produced",
-      "export produce",
-    ),
-    word(
       "investment investments",
       "money put into something to make a profit; something worth buying or doing for the future",
       "投资",
@@ -128,8 +114,6 @@ const economy = vocabularyTopic({
       economic|prices rising and jobs hard to find;growth that slowed as factories made less;a crisis that began when banks failed|economic is about a country's economy; economical means using little money|economic 是经济的；economical 是节省的|economical=economical means cheap to run or using little money, not about a country's trade, factories and jobs=economical 是省钱的、经济实惠的，不是关于国家的贸易、工厂和就业;ecological=ecological is about nature and the environment, not about prices, factories and banks=ecological 是生态的，不是关于物价、工厂和银行|ec · o · nom · ic|economy with the y changed to -ic|把 economy 的 y 改成 -ic
       recession|shops closing when people had little money;an economy shrinking for six months;factories closing and jobs lost|a recession is when the economy shrinks; a recovery is when it grows again|recession 是经济衰退；recovery 是复苏|prosperity=prosperity is success and wealth, the opposite of shops closing and the economy shrinking=prosperity 是繁荣，和商店倒闭、经济萎缩正相反;recovery=recovery is a time when the economy grows again, not when it shrinks and jobs are lost=recovery 是经济复苏，不是萎缩和失业的时候|re · ces · sion|re + cess + ion, with a double s|re + cess + ion，双写 s
       inflation|prices that keep rising;bread costing much more;savings worth less|inflation is prices rising; deflation is prices falling|inflation 是通货膨胀；deflation 是通货紧缩|deflation=deflation is a fall in prices, the opposite of prices rising and savings losing value=deflation 是物价下跌，和物价上涨、存款贬值正相反;recession=recession is a time when the economy shrinks, not a rise in prices, and we do not say high recession=recession 是经济萎缩，不是物价上涨，也不说 high recession|in · fla · tion|inflate with the e dropped, then -ion|inflate 去掉 e，再加 -ion
-      export|electronics sent to many countries;coffee grown here and sold abroad;goods sold to buyers abroad|to export is to sell goods to another country; to import is to buy them from another country|export 是出口；import 是进口|import/imports/imported=import means to buy goods from another country, the opposite of sending and selling them abroad=import 是进口，和把货物卖到国外正相反;consume/consumes/consumed=consume means to use goods up yourself, not to send them to buyers abroad=consume 是自己消耗，不是卖给国外买家;expert=an expert is a person with special knowledge, and coffee is not a person=expert 是专家，咖啡不是人|ex · port|ex + port, like *import* with ex-|ex + port，和 *import* 只差前缀
-      import|oil from abroad for a country with little;food for a country that grows little;bananas that cannot grow in Britain|to import is to buy goods from another country; to export is to sell them there|import 是进口；export 是出口|export/exports/exported=export means to sell goods to another country, which a country cannot do with what it lacks=export 是出口，一个国家无法出口自己缺少的东西;produce/produces/produced=produce means to make or grow something yourself, the opposite of having little oil or growing little food=produce 是自己生产，和缺油、缺粮正相反|im · port|im + port, with m before p|im + port，p 前是 m
       investment|a flat that rises in value;foreign money to build factories;spending now that pays back later|an investment is money put in to gain later; an investigation is a search for the facts|investment 是投资；investigation 是调查|investigation=an investigation is a careful search for facts, not money put into flats, factories or education=investigation 是调查，不是投入房子、工厂或教育的钱;inflation=inflation is a rise in prices, not something you buy or spend on to gain later=inflation 是物价上涨，不是为将来收益而花的钱|in · vest · ment|invest + ment|invest + ment
       investor|money put into a company and lost;someone to pay for making a machine;land bought to sell later for a profit|an investor puts money in to make a profit; an inventor creates new things|investor 是投资者；inventor 是发明者|inventor/inventors=an inventor creates new machines or ideas, not someone who puts money in to make a profit=inventor 是发明家，不是投钱谋利的人;investigator/investigators=an investigator searches for facts about a crime or problem, not someone who puts money in=investigator 是调查员，不是投钱的人|in · ves · tor|invest + or, not -er|invest + or，不是 -er
       shareholder|a vote at the company's yearly meeting;part of the profits for the shares owned;thirty percent of a company|a shareholder owns part of a company; a shopkeeper runs a shop|shareholder 是股东；shopkeeper 是店主|shopkeeper/shopkeepers=a shopkeeper runs a small shop, not someone who owns part of a company and its profits=shopkeeper 是店主，不是拥有公司股份和利润的人;householder/householders=a householder owns or rents a house, not part of a company=householder 是户主，不是公司股份的所有者|share · hold · er|share + holder, one word|share + holder，连写成一个词
@@ -207,13 +191,6 @@ const companies = vocabularyTopic({
       "partner composer",
     ),
     word(
-      "competition competitions",
-      "trying to be more successful than others; a contest",
-      "竞争；比赛",
-      "There is strong {competition} between the two shops, which both want the same customers. | {Competition} between sellers, each trying to win customers, keeps prices low. | She won first prize in a singing {competition}.",
-      "cooperation completion",
-    ),
-    word(
       "monopoly monopolies",
       "complete control of a market by one company, with no competition",
       "垄断",
@@ -259,7 +236,6 @@ const companies = vocabularyTopic({
       franchise|paying a coffee chain to use its name;local owners using a pizza name and recipes;opening a shop with a known brand|a franchise is the right to sell under a company's name; a monopoly is complete control of a market|franchise 是特许经营权；monopoly 是垄断|finance/finances=finance is money and how it is managed, not a shop run under another company's name=finance 是财务，不是使用他人品牌经营的店;monopoly/monopolies=a monopoly is one company controlling a whole market, not a shop bought from a chain or sold to local owners=monopoly 是一家独占市场，不是从连锁品牌买来或卖给本地店主的门店|fran · chise|fran + chise, ending in -chise|fran + chise，以 -chise 结尾
       merger|two banks becoming one giant bank;two companies becoming one;two airlines joining to form one company|a merger joins companies into one; a breakup splits one into parts|merger 是合并；breakup 是拆分|breakup=a breakup splits one company into parts, the opposite of two becoming one=breakup 是拆分，和二合一正相反;murder=a murder is the crime of killing someone, not the joining of companies=murder 是谋杀，不是公司合并|mer · ger|merge + r|merge + r
       competitor|a rival cutting prices to win customers;the other runners in a race;a company bought to have fewer rivals|a competitor tries to beat you; a partner works with you|competitor 是竞争对手；partner 是合作伙伴|partner/partners=a partner works with you, the opposite of a rival who tries to win your customers or a race=partner 是合作伙伴，和抢客户、比赛的对手正相反;composer/composers=a composer writes music, not a rival business or runner=composer 是作曲家，不是竞争对手|com · pet · i · tor|compet + itor, ending in -or|compet + itor，以 -or 结尾
-      competition|two shops wanting the same customers;sellers each trying to win customers;a singing contest with a first prize|competition is trying to beat others; cooperation is working together|competition 是竞争；cooperation 是合作|cooperation=cooperation is working together, the opposite of each trying to win the same customers or a prize=cooperation 是合作，和争夺客户或奖项正相反;completion=completion is the finishing of something, not a contest or the trying to win=completion 是完成，不是竞争或比赛|com · pe · ti · tion|compet + ition, with a single t each time|compet + ition，每处只有一个 t
       monopoly|train travel no other firm may run;the only seller in a market;electricity other companies may now sell|a monopoly is one company in control; competition is many trying to win|monopoly 是垄断；competition 是竞争|competition=competition means many sellers trying to win, the opposite of only one seller or no other firm allowed=competition 是竞争，和只有一家卖家、别家不准经营正相反;monotony=monotony is boring sameness, not control of a market=monotony 是单调乏味，不是控制市场|mo · nop · o · ly|mono + poly|mono + poly
       partnership|two firms sharing the costs of a project;a school working with a museum;two sisters who share a shop|a partnership is working together; a rivalry is competing against each other|partnership 是合作关系；rivalry 是竞争对立|rivalry=a rivalry is competing against each other, the opposite of sharing costs, classes or a shop=rivalry 是对立竞争，和分担费用、共享课堂或店铺正相反;ownership=ownership is owning something yourself, not two sides working together=ownership 是所有权，不是双方合作|part · ner · ship|partner + ship|partner + ship
       multinational|offices in forty countries;firms with many countries to pay tax in;a factory moved from our town to Asia|multinational means working in many countries; local means in one place only|multinational 是跨国的；local 是本地的|multicultural=multicultural means having people of many cultures, not having offices or factories in many countries=multicultural 是多元文化的，不是在多国设办公室或工厂;local=local means in one place or area only, the opposite of forty countries or moving production to Asia=local 是本地的，和四十个国家、把生产转到亚洲正相反|mul · ti · na · tion · al|multi + national|multi + national
@@ -281,13 +257,6 @@ const management = vocabularyTopic({
   prerequisites: ["b1-words-workplace"],
   words: [
     word(
-      "strategy strategies",
-      "a plan for reaching a goal, often over a long time",
-      "战略；策略",
-      "The company needs a new marketing {strategy} to decide how it will win more customers. | Our {strategy} is to sell more online and close some shops. | What's your {strategy} for winning the game: attack or defend?",
-      "tragedy budget",
-    ),
-    word(
       "objective objectives",
       "something that you are trying to achieve",
       "目标",
@@ -296,26 +265,11 @@ const management = vocabularyTopic({
       "target",
     ),
     word(
-      "target targets",
-      "a result that you try to reach; a thing that you aim at",
-      "目标；靶子",
-      "We met our sales {target} for the year, selling the 5,000 cars we aimed for. | The {target} is to plant a million trees by 2030. | The arrow hit the {target} in the very center.",
-      "market margin",
-      "objective",
-    ),
-    word(
       "priority priorities",
       "something that is more important than other things and must be dealt with first",
       "优先事项",
       "My family is my top {priority}: nothing matters more to me. | Safety must be our first {priority}. | Decide which task is your {priority} and do it first.",
       "majority privacy",
-    ),
-    word(
-      "decision decisions",
-      "a choice that you make after thinking",
-      "决定",
-      "It was a hard {decision} to leave my job, and I thought about it for weeks. | Who made the {decision} to close the school? | We need a {decision} by Friday: yes or no.",
-      "division precision",
     ),
     word(
       "delegate delegates delegated delegating",
@@ -383,11 +337,8 @@ const management = vocabularyTopic({
       ),
     },
     notes: `
-      strategy|a marketing plan to win more customers;selling online and closing shops;attacking or defending to win a game|a strategy is a plan to reach a goal; a budget is the money you can spend|strategy 是战略；budget 是预算|tragedy=a tragedy is a very sad event or play, not a plan for winning customers or games=tragedy 是悲剧，不是赢得客户或比赛的计划;budget=a budget is an amount of money to spend, not a plan for how to win or what to sell=budget 是预算，不是怎么赢、卖什么的计划|strat · e · gy|strat + egy, with a g before the y|strat + egy，y 前是 g
       objective|the main aim of a writing course;everything aimed for this year;cutting costs by ten percent|an objective is what you try to achieve; an obstacle is what stands in your way|objective 是目标；obstacle 是障碍|objection/objections=an objection is a reason you give against something, not what you are trying to achieve=objection 是反对意见，不是想达成的目标;obstacle/obstacles=an obstacle stops you from reaching a goal, not the goal itself, so you never achieve it or aim for it=obstacle 是障碍，不是目标本身，不能被 achieve|ob · jec · tive|object + ive|object + ive
-      target|5,000 cars sold as aimed for;a million trees to plant by 2030;the very center the arrow hit|a target is a result or a thing you aim at; a market is where things are sold|target 是目标、靶子；market 是市场|market=a market is where goods are bought and sold, not a number you aim for or something an arrow hits=market 是市场，不是瞄准的数字或箭射中的东西;margin=a margin is an edge or the difference between cost and price, not the result you aim for=margin 是边缘或利润差额，不是瞄准的结果|tar · get|tar + get|tar + get
       priority|family mattering more than anything;safety coming first;the task to do first|a priority is what matters most and comes first; the majority is the larger part of a group|priority 是优先事项；majority 是大多数|majority=the majority is more than half of a group, not the thing that matters most to you=majority 是大多数，不是对你最重要的事;privacy=privacy is being free from other people watching you, not the task that comes first=privacy 是隐私，不是最先做的事|pri · or · i · ty|prior + ity|prior + ity
-      decision|weeks of thought about leaving a job;the choice to close a school;a yes or no by Friday|a decision is a choice you make; a division is a split into parts|decision 是决定；division 是分割|division=a division is a split into parts or a section of a company, not a choice such as yes or no=division 是划分或部门，不是是或否的选择;precision=precision is being exact and accurate, not a choice you think about and make=precision 是精确，不是经过思考做出的选择|de · ci · sion|decide with -de changed to -sion|decide 的 -de 改成 -sion
       delegate|tasks handed to a team instead of doing them all;a task given to an assistant by a busy boss;jobs given to staff because you can't do everything|to delegate is to give work to others; to dedicate is to give your time or a work in someone's honor|delegate 是委派；dedicate 是奉献、献给|dedicate/dedicated=dedicate means to give your time to a cause or a book to someone in their honor, not to hand tasks over because you are busy=dedicate 是献身或题献，不是因忙而交出任务;relegate/relegated=relegate means to move someone or something to a lower rank, such as a team to a lower league, not to share out work=relegate 是降级，不是分派工作|del · e · gate|dele + gate|dele + gate
       supervise|watching children at lunchtime;checking a team's work every day;an engineer checking every step|to supervise is to watch over work; to survive is to stay alive|supervise 是监督；survive 是幸存|surprise/surprises/surprised=surprise means to do something unexpected to someone, not to watch over and check their work=surprise 是使惊讶，不是监督检查;survive/survives/survived=survive means to stay alive through danger, not to watch over children or check work=survive 是幸存，不是看管孩子或检查工作|su · per · vise|super + vise, ending in -ise|super + vise，以 -ise 结尾
       coordinate|three teams fitting together smoothly;every part of an event running to plan;a rescue where everyone worked together|to coordinate is to make parts work well together; to separate is to keep them apart|coordinate 是协调；separate 是分开|separate/separates/separated=separate means to keep things apart, the opposite of making teams fit and work together=separate 是分开，和让团队协同配合正相反;complicate/complicates/complicated=complicate means to make something harder, not to make its parts run smoothly together=complicate 是使复杂，不是让各部分顺畅配合|co · or · di · nate|co + ordinate, with a double o|co + ordinate，双写 o
@@ -566,14 +517,6 @@ const finance = vocabularyTopic({
       "debt aspect",
     ),
     word(
-      "fund funds",
-      "an amount of money kept for a purpose; money that is available",
-      "基金；资金",
-      "We are raising money for a school {fund} that will buy new computers. | The {fund} pays for students' books. | The museum is short of {funds} and may have to close.|debts fines",
-      "debt fine",
-      "funding",
-    ),
-    word(
       "funding",
       "money given by a government or an organization for a purpose",
       "资金；拨款",
@@ -652,7 +595,6 @@ const finance = vocabularyTopic({
       revenue|money from selling cars;tourism bringing in most of an island's money;tax collected by the state|revenue is money that comes in; expenditure is money that goes out|revenue 是收入；expenditure 是支出|expenditure/expenditures=expenditure is money that is spent, the opposite of money that comes in from sales, tourism or tax=expenditure 是支出，和来自销售、旅游或税收的收入正相反;revenge/revenges=revenge is hurting someone because they hurt you, not money that comes in=revenge 是报复，不是收进的钱|rev · e · nue|reve + nue, ending in -ue|reve + nue，以 -ue 结尾
       expenditure|spending more on hospitals;spending less because we earn too little;every pound you spend|expenditure is money spent; revenue is money received|expenditure 是支出；revenue 是收入|revenue=revenue is money that comes in, the opposite of spending on hospitals or every pound you spend=revenue 是收入，和花在医院上的钱、花掉的每一镑正相反;expedition=an expedition is a long, organized journey, not money that is spent=expedition 是远征考察，不是花掉的钱|ex · pen · di · ture|expend + iture|expend + iture
       asset|a house worth a million dollars;things sold to pay debts;languages that help win clients|an asset is something valuable you own; a debt is money you owe|asset 是资产；debt 是债务|debt/debts=a debt is money you owe, the opposite of something valuable you own or can sell to pay debts=debt 是欠款，和你拥有、可卖来还债的有价之物正相反;aspect/aspects=an aspect is one part or side of a situation, not something valuable that you own=aspect 是方面，不是你拥有的有价之物|as · set|as + set, with a double s|as + set，双写 s
-      fund|money raised to buy new computers;money that pays for students' books;money a museum lacks|a fund is money kept for a purpose; a debt is money owed|fund 是基金、资金；debt 是债务|debt/debts=a debt is money you owe, not money kept to buy things or pay for books=debt 是欠款，不是留着买东西、付书钱的资金;fine/fines=a fine is money paid as a punishment, not money kept for a purpose=fine 是罚款，不是为某用途留存的钱|fund|f + und, not *found*|f + und，别写成 *found*
       funding|money lost by a project;money to pay teachers and buy books;money to pay for research|funding is money given for a purpose; founding is starting an organization|funding 是资金、拨款；founding 是创立|founding=founding is starting a new organization, not money given to pay for things=founding 是创立，不是拨来付款的钱;finding=a finding is something learned from a study, not money given for a project=finding 是研究发现，不是给项目的钱|fund · ing|fund + ing|fund + ing
       grant|money for study abroad that is never paid back;money a theater need not repay;living costs students don't have to pay back|a grant is money given that you never repay; a loan must be paid back|grant 是不用偿还的拨款；loan 是贷款|loan=a loan is money you must pay back, the opposite of money you never have to repay=loan 是必须偿还的贷款，和不用偿还的钱正相反;grunt=a grunt is a short, low sound like a pig makes, not money given for a purpose=grunt 是咕哝声，不是拨款|grant|gr + ant, not *grand*|gr + ant，别写成 *grand*
       subsidy|government money to help farmers;government money that keeps bus fares low;money that keeps electric cars cheaper|a subsidy is money paid to keep prices low; a tax is money taken by the government|subsidy 是补贴；tax 是税|tax/taxes=a tax is money the government takes, which makes prices higher, the opposite of help that keeps fares and cars cheap=tax 是政府收的税，会让价格更高，和压低价格的补贴正相反;subsidiary/subsidiaries=a subsidiary is a company owned by a bigger company, not money paid by a government=subsidiary 是子公司，不是政府给的钱|sub · si · dy|sub + sidy, with a single s|sub + sidy，只有一个 s
@@ -1052,14 +994,6 @@ const success = vocabularyTopic({
   prerequisites: ["b1-words-work-qualities"],
   words: [
     word(
-      "achievement achievements",
-      "something good that you have done through hard work",
-      "成就",
-      "Winning the prize was a great {achievement} after years of work. | The moon landing was one of the greatest {achievements} in history.|failures agreements | Her {achievements} at school, top marks in every subject, were impressive.|failures agreements",
-      "failure agreement",
-      "accomplishment triumph",
-    ),
-    word(
       "accomplish accomplishes accomplished accomplishing",
       "to succeed in doing something",
       "完成；实现",
@@ -1151,7 +1085,6 @@ const success = vocabularyTopic({
       ),
     },
     notes: `
-      achievement|a prize won after years of work;the moon landing in history;top marks in every subject|an achievement is something good done through hard work; a failure is not succeeding|achievement 是成就；failure 是失败|failure/failures=a failure is not succeeding, the opposite of winning a prize, landing on the moon or top marks=failure 是失败，和获奖、登月、门门第一正相反;agreement/agreements=an agreement is a decision people share, not a success won through hard work=agreement 是协议，不是努力换来的成就|a · chieve · ment|achieve + ment, keeping the e|achieve + ment，保留 e
       accomplish|a whole job finished in one day;a task finally finished after years;one goal for this year|to accomplish is to succeed in doing something; to abandon is to give it up|accomplish 是完成；abandon 是放弃|abandon/abandoned=abandon means to give something up, the opposite of finishing a job or a task=abandon 是放弃，和完成工作或任务正相反;accompany/accompanied=accompany means to go somewhere with someone, not to succeed in doing a task=accompany 是陪同，不是完成任务|ac · com · plish|ac + com + plish, with a double c|ac + com + plish，双写 c
       accomplishment|speaking Chinese well, something to be proud of;the proudest moment of finishing a marathon;things you are proud of listed in a CV|an accomplishment is something difficult you succeeded in; a failure is not succeeding|accomplishment 是成就；failure 是失败|failure/failures=a failure is not succeeding, the opposite of something you are proud of=failure 是失败，和值得骄傲的事正相反;accompaniment/accompaniments=an accompaniment is music played with a singer or food served with a dish, not something you succeeded in=accompaniment 是伴奏或配菜，不是取得的成就|ac · com · plish · ment|accomplish + ment|accomplish + ment
       setback|an injury that cost a whole season;problems a project succeeded despite;a lost contract that cost money|a setback is a problem that slows progress; a breakthrough is a sudden advance|setback 是挫折；breakthrough 是突破|triumph/triumphs=a triumph is a great success, the opposite of an injury, a lost contract or problems to get past=triumph 是巨大成功，和受伤、丢合同或要克服的问题正相反;breakthrough/breakthroughs=a breakthrough is a sudden step forward, the opposite of something that pushes you back=breakthrough 是突破，和让你倒退的事正相反|set · back|set + back, one word|set + back，连写成一个词
@@ -1223,14 +1156,6 @@ const sequence = vocabularyTopic({
       "eventually",
     ),
     word(
-      "eventually",
-      "in the end, after a long time or a lot of problems",
-      "最后；终于",
-      "After hours of waiting, the bus {eventually} came. | She {eventually} found a job after a year of searching. | You'll {eventually} get used to it, though it takes time.",
-      "immediately previously",
-      "ultimately",
-    ),
-    word(
       "currently",
       "at the present time",
       "目前；现在",
@@ -1291,7 +1216,6 @@ const sequence = vocabularyTopic({
       previously|a teacher before becoming a lawyer;a writer who owned the house before we bought it;something said earlier|previously means before now; subsequently means after|previously 是以前；subsequently 是随后|subsequently=subsequently means after that, but here the action came before the lawyer job, the purchase or this moment=subsequently 是随后，而这里的动作发生在当律师、买房或此刻之前;currently=currently means now, but she is a lawyer now and we own the house now=currently 是现在，而她现在是律师，房子现在归我们|pre · vi · ous · ly|previous + ly|previous + ly
       initially|disliking a city at first but loving it now;planning two years but taking five;low prices that soon rose|initially means at the beginning; ultimately means in the end|initially 是起初；ultimately 是最终|ultimately=ultimately means in the end, but here the feeling or plan changed later, so the gap is about the start=ultimately 是最终，而这里后来情况变了，空格说的是开始;currently=currently means now, but here what is true now is different=currently 是现在，而这里现在的情况已不同|in · i · tial · ly|initial + ly, with a double l|initial + ly，双写 l
       ultimately|your decision after all the advice;a plan that failed after months;what we all want, whatever we say at first|ultimately means in the end; initially means at the beginning|ultimately 是最终；initially 是起初|initially=initially means at the beginning, the opposite of after all the advice, after months or beyond what we say at first=initially 是起初，和听完所有建议、几个月后、不管起初怎么说正相反;previously=previously means at an earlier time, not in the end=previously 是以前，不是最终|ul · ti · mate · ly|ultimate + ly, keeping the e|ultimate + ly，保留 e
-      eventually|a bus that came after hours of waiting;a job found after a year of searching;getting used to something over time|eventually means in the end after a long time; immediately means at once|eventually 是终于；immediately 是立刻|immediately=immediately means at once, the opposite of after hours, after a year or over time=immediately 是立刻，和几小时后、一年后、需要时间正相反;previously=previously means before, but here the action comes at the end of the waiting=previously 是以前，而这里的动作在等待结束时才发生|e · ven · tu · al · ly|eventual + ly, with a double l|eventual + ly，双写 l
       currently|working in Paris since January;a museum closed until May;30 students now, with more next term|currently means at the present time; previously means before now|currently 是目前；previously 是以前|previously=previously means before now, but the work, the closing and the class size are true right now=previously 是以前，而工作、闭馆和班级人数都是现在的情况;eventually=eventually means in the end after a long time, but these things are already happening now=eventually 是最终，而这些事现在就在发生|cur · rent · ly|current + ly, with a double r|current + ly，双写 r
       presumably|being tired after a flight, though not sure;a meeting probably cancelled though no one has said;missing the train, only a guess|presumably means probably, as a guess; definitely means for sure|presumably 是大概；definitely 是肯定|definitely=definitely means for sure, the opposite of not being sure or only guessing=definitely 是肯定，和不确定、只是猜测正相反;certainly=certainly means without any doubt, the opposite of can't be sure or no one has told us=certainly 是毫无疑问，和不能确定、没人告知正相反|pre · sum · a · bly|presume with the e dropped, then -ably|presume 去掉 e，再加 -ably
       apparently|news of a shop closing that I've heard;forgetting a meeting, as a colleague says;a cigarette named in early reports|apparently means you have heard it or it seems true; definitely means it is certain|apparently 是据说、看来；definitely 是肯定|definitely=definitely means certain, not something you only heard or read in early reports=definitely 是确定的，不是只是听说或初步报道的事;appropriately=appropriately means in a suitable way, not based on what people say=appropriately 是恰当地，不是基于别人的说法|ap · par · ent · ly|apparent + ly, with a double p|apparent + ly，双写 p
@@ -1327,14 +1251,6 @@ const quantity = vocabularyTopic({
       "稀缺的；不足的",
       "Water is {scarce} in the desert, where it hardly ever rains. | Jobs were {scarce}, so many people left the town. | Fresh food became {scarce} during the war, and people went hungry.",
       "abundant plentiful",
-    ),
-    word(
-      "sufficient",
-      "enough for a purpose",
-      "足够的；充分的",
-      "We don't have {sufficient} money to buy a car. | Two hours is {sufficient} time to finish the test, so nobody needs to rush. | The evidence was not {sufficient} to prove he was guilty, so he went free.",
-      "insufficient efficient",
-      "adequate",
     ),
     word(
       "insufficient",
@@ -1423,7 +1339,6 @@ const quantity = vocabularyTopic({
     notes: `
       abundant|fish so many that children catch them;so much rain that the land is green;so much food that nobody went hungry|abundant means more than enough; scarce means hard to find|abundant 是丰富的；scarce 是稀缺的|scarce=scarce means hard to find, the opposite of fish children catch easily, green land or nobody hungry=scarce 是稀缺的，和孩子轻松捕到鱼、土地葱绿、无人挨饿正相反;insufficient=insufficient means not enough, the opposite of more than enough rain or food=insufficient 是不足的，和雨水、食物充足正相反|a · bun · dant|a + bund + ant, ending in -ant|a + bund + ant，以 -ant 结尾
       scarce|water in a desert where it hardly rains;jobs so few that people left town;fresh food in a war when people went hungry|scarce means hard to find; abundant means more than enough|scarce 是稀缺的；abundant 是丰富的|abundant=abundant means more than enough, the opposite of hardly any rain, people leaving or going hungry=abundant 是充足的，和几乎不下雨、人们离开、挨饿正相反;plentiful=plentiful means available in large amounts, the opposite of what is hard to find=plentiful 是大量的，和难以找到正相反|scarce|sc + arce, not *scared*|sc + arce，别写成 *scared*
-      sufficient|money to buy a car;two hours so nobody needs to rush;evidence to prove guilt|sufficient means enough; insufficient means not enough|sufficient 是足够的；insufficient 是不足的|insufficient=insufficient means not enough, but here enough means nobody rushes, and not having it lets a man go free=insufficient 是不够的，而这里够了才不用赶，不够才会放人;efficient=efficient means working well without waste, not enough for a purpose=efficient 是高效的，不是足够的|suf · fi · cient|suf + fi + cient, with a double f|suf + fi + cient，双写 f
       insufficient|evidence too weak to charge a man;food aid that left many hungry;pay too low to live on|insufficient means not enough; sufficient means enough|insufficient 是不足的；sufficient 是足够的|sufficient=sufficient means enough, the opposite of letting a man go, people going hungry or needing a second job=sufficient 是足够的，和放人、挨饿、得打第二份工正相反;inefficient=inefficient means wasting time or energy, not too little for a purpose=inefficient 是低效的，不是数量不够|in · suf · fi · cient|in + sufficient|in + sufficient
       adequate|a hotel good enough but not luxurious;eight hours of sleep a night;pay enough to live on|adequate means enough or good enough; inadequate means not enough|adequate 是足够的、尚可的；inadequate 是不足的|inadequate=inadequate means not good enough, the opposite of eight hours of sleep or enough to live on=inadequate 是不够的，和八小时睡眠、够生活正相反;accurate=accurate means exactly correct, not good enough for a purpose=accurate 是准确的，不是够用的|ad · e · quate|ad + equate|ad + equate
       excessive|drinking that damages the liver;a price far more than something was worth;force used by police that was criticized|excessive means more than is reasonable; modest means not large|excessive 是过度的；modest 是适度的|modest=modest means not large or not too much, the opposite of damaging, far too high or criticized=modest 是适度的，和有害、过高、遭批评正相反;minimal=minimal means very small, the opposite of more than is reasonable=minimal 是极少的，和过量正相反|ex · ces · sive|ex + cess + ive, with a double s|ex + cess + ive，双写 s

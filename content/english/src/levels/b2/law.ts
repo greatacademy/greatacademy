@@ -109,14 +109,6 @@ const law = vocabularyTopic({
       "permission exhibition",
       "prohibit",
     ),
-    word(
-      "permit permits permitted permitting",
-      "to allow something; a document that allows you to do something",
-      "允许；许可证",
-      "Photography is not {permitted} in the museum, so please put your camera away.|prohibited permeated | You need a {permit} to fish here.|ban fine | Weather {permitting}, the match will start at noon.|prohibiting permeating",
-      "prohibit permeate",
-      "legalize",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -145,7 +137,6 @@ const law = vocabularyTopic({
       legalize|same-sex marriage now allowed;gambling that some want allowed;a drug doctors can now prescribe|to legalize is to make something allowed; to prohibit is to ban it|legalize 是使合法化；prohibit 是禁止|prohibit/prohibited/prohibits=prohibit means to ban something, the opposite of making marriage, gambling or a drug allowed=prohibit 是禁止，和使婚姻、赌博或药物合法正相反;localize/localized/localizes=localize means to limit something to one place or adapt it to a local market, not to make it legal=localize 是局限于某处或本地化，不是使合法|le · gal · ize|legal + ize|legal + ize
       prohibit|smoking that must be done outside;phones left at the door during an exam;knives that may not be sold to children|to prohibit is to ban; to permit is to allow|prohibit 是禁止；permit 是允许|permit/permitted/permits=permit means to allow, the opposite of having to go outside, leaving phones at the door or keeping knives from children=permit 是允许，和必须出去、手机留在门口、不卖刀给孩子正相反;exhibit/exhibited/exhibits=exhibit means to show something in public, not to ban it=exhibit 是展出，不是禁止|pro · hib · it|pro + hibit, with h after o|pro + hibit，o 后是 h
       prohibition|a ban so nobody may fish;the years when alcohol was illegal in the US;a ban on plastic bags that reduced litter|a prohibition is a rule that stops something; permission is being allowed to do it|prohibition 是禁令；permission 是许可|permission/Permission=permission is being allowed, the opposite of nobody may fish or alcohol being illegal=permission 是许可，和禁止钓鱼、酒类违法正相反;exhibition/Exhibition=an exhibition is a public show of art or objects, not a rule that stops something=exhibition 是展览，不是禁令|pro · hi · bi · tion|prohibit + ion|prohibit + ion
-      permit|photography not allowed so cameras go away;a document needed to fish;a match that starts if the weather allows|to permit is to allow, and a permit is a paper that allows you; to prohibit is to ban|permit 是允许、许可证；prohibit 是禁止|prohibit/prohibited/prohibiting=prohibit means to ban, but not banned would not make you put your camera away, and bad weather is what stops a match=prohibit 是禁止，不被禁止就不必收起相机，而能阻止比赛的是坏天气;permeate/permeated/permeating=permeate means to spread through every part of something, not to allow it=permeate 是渗透，不是允许;ban=a ban stops you from fishing, it does not let you fish=ban 是禁令，不会让你可以钓鱼;fine=a fine is money you pay for breaking a rule, not a paper that lets you fish=fine 是罚款，不是允许你钓鱼的证件|per · mit|per + mit, doubling the t in *permitted*|per + mit，*permitted* 里双写 t
     `,
   },
 });
@@ -713,13 +704,6 @@ const justice = vocabularyTopic({
   prerequisites: ["b2-words-law"],
   words: [
     word(
-      "justice",
-      "fair treatment of people; the system of law courts and punishment",
-      "公正；司法",
-      "The victims' families are still waiting for {justice}, for the killer to be tried. | The criminal {justice} system is too slow. | She has a strong sense of {justice} and always defends the weak.",
-      "injustice juice",
-    ),
-    word(
       "injustice",
       "a situation in which people are treated unfairly",
       "不公正；不公平",
@@ -817,7 +801,6 @@ const justice = vocabularyTopic({
       ),
     },
     notes: `
-      justice|a killer tried for the victims' families;the system of courts that is too slow;defending the weak|justice is fair treatment and the law courts; injustice is unfair treatment|justice 是公正、司法；injustice 是不公|injustice=injustice is unfair treatment, not what families wait for or what someone who defends the weak believes in=injustice 是不公，不是家属期待或保护弱者的人所信奉的;juice=juice is a drink made from fruit, not fair treatment or the courts=juice 是果汁，不是公正或法院|jus · tice|jus + tice|jus + tice
       injustice|people treated unfairly;prison for a crime she didn't commit;poor families treated unfairly by courts|injustice is unfair treatment; justice is fair treatment|injustice 是不公；justice 是公正|justice=justice is fair treatment, the opposite of unfair treatment or prison for a crime she didn't commit=justice 是公正，和不公对待、无辜入狱正相反;injury=an injury is damage to the body, not unfair treatment by courts=injury 是身体受伤，不是法院的不公对待|in · jus · tice|in + justice|in + justice
       unfair|less pay for the same job;a decision the fans booed;rules small businesses cannot afford|unfair means not treating people equally; fair means treating them equally|unfair 是不公平的；fair 是公平的|fair=fair means treating people equally, the opposite of less pay for the same work, booing or rules people can't afford=fair 是公平的，和同工不同酬、被嘘、负担不起的规定正相反;just=just means fair and right, the opposite of what fans boo or what hurts small businesses=just 是公正的，和被嘘、伤害小企业正相反|un · fair|un + fair|un + fair
       corrupt|an official taking money for permits;a police force that took bribes;politicians who take bribes|corrupt means using power dishonestly; honest means telling the truth and not cheating|corrupt 是腐败的；honest 是诚实的|honest=honest means not cheating, the opposite of taking money or bribes=honest 是诚实的，和收钱受贿正相反;correct=correct means right or without mistakes, not using power dishonestly=correct 是正确的，不是滥用权力的|cor · rupt|cor + rupt, with a double r|cor + rupt，双写 r
@@ -1256,13 +1239,6 @@ const formal = vocabularyTopic({
       "contain retain",
     ),
     word(
-      "ensure ensures ensured ensuring",
-      "to make certain that something happens (formal)",
-      "确保",
-      "Please {ensure} that all doors are locked before you leave, so no one can get in. | The new rules {ensure} that everyone is treated fairly, so no one is left out.|doubts denies | Teachers are responsible for {ensuring} students' safety.|doubting denying",
-      "doubt deny",
-    ),
-    word(
       "constitute constitutes constituted constituting",
       "to form or be something (formal)",
       "构成",
@@ -1348,7 +1324,6 @@ const formal = vocabularyTopic({
     },
     notes: `
       obtain|a visa got by applying at an embassy;a degree after four years of study;tickets from the box office|to obtain is to get something, often with effort; to retain is to keep what you already have|obtain 是获得；retain 是保留|contain/contained=contain means to have something inside, not to get a visa, a degree or tickets=contain 是包含，不是取得签证、学位或门票;retain/retained=retain means to keep what you already have, not to get something new by applying, studying or buying=retain 是保留已有的东西，不是通过申请、学习或购买得到新东西|ob · tain|ob + tain|ob + tain
-      ensure|doors locked so no one gets in;fair treatment so no one is left out;teachers keeping students safe|to ensure is to make certain something happens; to doubt is to think it may not be true|ensure 是确保；doubt 是怀疑|doubt/doubts/doubting=doubt means to think something may not be true, not to make certain that doors are locked or people are treated fairly=doubt 是怀疑，不是确保门锁好或人人受到公平对待;deny/denies/denying=deny means to say something is not true, the opposite of making sure it happens=deny 是否认，和确保某事发生正相反|en · sure|en + sure|en + sure
       constitute|women as half the workforce;whether an act counts as a breach of contract;students as most of the audience|to constitute is to form or be part of a whole; to substitute is to put one thing in place of another|constitute 是构成；substitute 是替代|institute/instituted=institute means to start a rule or a system, not to make up half of a workforce or most of an audience=institute 是设立制度，不是构成一半劳动力或大部分观众;substitute/substituted=substitute means to put one thing in place of another, not to be the people who fill most of the seats=substitute 是替换，不是坐满大部分座位的那些人|con · sti · tute|con + stitute|con + stitute
       exceed|being fined for driving too fast;a cost 20 percent over a budget;sales rising far higher than forecast|to exceed is to be more than a limit or an amount; to reach is to get exactly to it|exceed 是超过；reach 是达到|reach/reached=reach means to get exactly to a limit, not to go over it by 20 percent or rise far higher=reach 是达到，不是超出 20% 或远远高于预期;succeed/succeeded=succeed means to do well or come after someone, not to be more than a limit or an amount=succeed 是成功或继任，不是超过某个限额或数量|ex · ceed|ex + ceed, ending in -ceed|ex + ceed，以 -ceed 结尾
       comply|products that cannot be sold otherwise;failure that leads to a fine;a court order followed by paying at once|to comply is to obey a rule or an order; to conflict is to be against it|comply 是遵守；conflict 是冲突|conflict/conflicted=conflict with means to go against a rule, the opposite of what must happen for products to be sold or what avoids a fine=conflict with 是与之相抵触，和产品能出售、避免罚款所需要的正相反;compete/competed=compete with means to try to beat someone, not to obey safety standards or a court order=compete with 是与之竞争，不是遵守安全标准或法院命令|com · ply|com + ply, becoming *complies*|com + ply，三单是 *complies*
@@ -1447,22 +1422,6 @@ const certainty = vocabularyTopic({
       "certainly obviously",
     ),
     word(
-      "obviously",
-      "in a way that is easy to see or understand",
-      "显然；明显地",
-      "He was {obviously} tired: he kept yawning. | {Obviously}, you can't drive after drinking; everyone knows that. | She was {obviously} upset, because she was crying.",
-      "allegedly supposedly",
-      "certainly",
-    ),
-    word(
-      "certainly",
-      "without any doubt; used to agree politely",
-      "当然；肯定",
-      "I {certainly} didn't take your phone; I've been in the garden all day! | Don't worry about the meeting; I'll {certainly} be there. | This is {certainly} the best pizza I've ever eaten.",
-      "allegedly reportedly",
-      "surely",
-    ),
-    word(
       "surely",
       "used to show that you think something must be true and are surprised if it isn't",
       "想必；肯定",
@@ -1496,8 +1455,6 @@ const certainty = vocabularyTopic({
       supposedly|a true story I doubt;cream that makes no difference I can see;a safe bridge that fell down|supposedly means people say or believe it, though it may not be true; certainly means without doubt|supposedly 是据说、按理说；certainly 是肯定|obviously=obviously means easy to see, but I doubt the story, I see no difference, and the bridge fell down=obviously 是显而易见，但我怀疑这个故事、看不出区别、桥也塌了;certainly=certainly means without doubt, the opposite of a claim the facts then show to be false=certainly 是毫无疑问，和被事实推翻的说法正相反|sup · pos · ed · ly|supposed + ly|supposed + ly
       reportedly|retirement news from a magazine;a secret meeting with rebel leaders;injuries the police have not confirmed|reportedly means according to reports; obviously means plain to see|reportedly 是据报道；obviously 是显然|obviously=obviously means anyone can see it, but this comes from a magazine, a secret meeting, or reports the police have not confirmed=obviously 是谁都看得出，但消息来自杂志、秘密会面或警方未证实的报道;certainly=certainly means without doubt, the opposite of news the police have not confirmed=certainly 是毫无疑问，和警方尚未证实的消息正相反|re · port · ed · ly|reported + ly|reported + ly
       seemingly|a simple puzzle that took an hour;calm outside but terrified inside;an impossible problem with a simple trick|seemingly means it appears true but may not be; certainly means it is surely true|seemingly 是看似；certainly 是肯定|certainly=certainly means without doubt, but the puzzle took an hour, she was terrified, and there is a trick=certainly 是毫无疑问，但谜题花了一小时、她其实很害怕、问题有窍门可解;obviously=obviously means plain to see, the opposite of something that only looks one way but is really another=obviously 是显而易见，和表面一套、实际另一回事正相反|seem · ing · ly|seeming + ly|seeming + ly
-      obviously|someone who kept yawning;something everyone knows about drinking and driving;someone who was crying|obviously means easy to see or understand; allegedly means only claimed|obviously 是显然；allegedly 是据称|allegedly=allegedly means someone claims it without proof, but yawning and crying are plain to see and everyone knows it=allegedly 是有人声称而无证据，但打哈欠、哭泣看得见，这件事也人人都知道;supposedly=supposedly means people say it though it may be false, not something you can see for yourself=supposedly 是据说但可能不实，不是亲眼看得到的事|ob · vi · ous · ly|obvious + ly|obvious + ly
-      certainly|not taking a phone while in the garden all day;promising to be at a meeting;the best pizza ever eaten|certainly means without any doubt; allegedly means people say it without proof|certainly 是肯定；allegedly 是据称|allegedly=allegedly means others claim it without proof, not something you say firmly about yourself=allegedly 是别人无证据的说法，不是你对自己坚定的表态;reportedly=reportedly means according to reports, not your own firm promise or your own opinion of a pizza=reportedly 是据报道，不是你自己的承诺或你对披萨的看法|cer · tain · ly|certain + ly|certain + ly
       surely|a story that is clearly made up;Shakespeare, whom everyone has heard of;calling someone at midnight|surely shows you think something must be true and are surprised if not; allegedly means someone claims it|surely 是想必、肯定；allegedly 是据称|allegedly/Allegedly=allegedly reports someone else's claim, not your own surprise that someone believes a made-up story or calls at midnight=allegedly 是转述别人的说法，不是你对相信假故事或半夜打电话的惊讶;reportedly/Reportedly=reportedly means according to the news, not your own strong belief that everyone has heard of Shakespeare=reportedly 是据报道，不是你坚信人人都听说过莎士比亚|sure · ly|sure + ly, keeping the e|sure + ly，保留 e
     `,
   },

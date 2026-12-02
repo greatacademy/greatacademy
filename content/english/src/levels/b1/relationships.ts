@@ -200,6 +200,21 @@ const personality = vocabularyTopic({
       "It was {considerate} of you to call me when you knew you'd be late.|stubborn shy | Please be {considerate} and turn your music down.|stubborn shy | He's a kind, {considerate} neighbor.|stubborn selfish",
       "considerable confident",
     ),
+    word(
+      "conduct",
+      "the way a person behaves, especially in public or at work",
+      "行为；品行",
+      "The player was fined for bad {conduct} on the field. | Staff who break the code of {conduct} can lose their jobs. | The prize is for good {conduct}: it goes to students who are polite and helpful.",
+      "tendency temptation",
+      "behavior",
+    ),
+    word(
+      "humorous",
+      "funny and making people laugh",
+      "幽默的；滑稽的",
+      "She wrote a warm, {humorous} speech that made all the wedding guests laugh. | The book is gently {humorous}, with kind jokes on every page. | He has a {humorous} way of telling stories that makes everyone smile.",
+      "sarcastic cynical",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -227,6 +242,8 @@ const personality = vocabularyTopic({
       mature|a twelve-year-old who behaves like an adult;not shouting at someone;sensible since university|mature means sensible like an adult; shy means nervous with people|mature 是成熟的；shy 是害羞的|shy=shy means nervous with people, not sensible like an adult=shy 是害羞，不是成熟;selfish=selfish means caring only about yourself, not behaving like an adult=selfish 是自私，不是成熟;sociable=sociable means enjoying company, not sensible like an adult=sociable 是好交际，不是成熟;stubborn=stubborn means not changing your mind, not sensible like an adult=stubborn 是固执，不是成熟|mature for · become more mature|*mature* is not *nature*|*mature* 不是 *nature*
       easygoing|a dad who never gets angry;getting on with everyone;a day late is fine|easygoing means relaxed; stubborn means not changing your mind|easygoing 是随和的；stubborn 是固执的|stubborn=stubborn means refusing to change your mind, not relaxed=stubborn 是固执，不是随和;selfish=selfish means caring only about yourself, not relaxed with others=selfish 是自私，不是随和;shy=shy means nervous with people, not relaxed about rules=shy 是害羞，不是对规矩随和|very easygoing · easygoing about|also written *easy-going*|也写作 *easy-going*
       considerate|calling when you'll be late;turning your music down;a kind neighbor|considerate means thinking of others' feelings; stubborn means not changing your mind|considerate 是体贴的；stubborn 是固执的|stubborn=stubborn means not changing your mind, not thinking of others' feelings=stubborn 是固执，不是体贴;shy=shy means nervous with people, not thinking of their needs=shy 是害羞，不是体贴;selfish=selfish means thinking only of yourself, not of others=selfish 是只想着自己，不是体贴;considerable=considerable means large in amount, not kind to others=considerable 是相当多的，不是体贴的|considerate of you · be considerate|*considerate* is not *considerable*, which means large|*considerate* 不是 *considerable*（相当大的）
+      conduct|a player fined on the field;rules staff must follow;students who are polite and helpful|conduct is the way you behave; a tendency is what you are likely to do|conduct 是品行；tendency 是倾向|tendency=a tendency is what you are likely to do, not behavior that is judged good or bad=tendency 是倾向，不是被评判好坏的行为;temptation=a temptation is a wish to do wrong, not the way you behave=temptation 是想做坏事的念头，不是行为表现|con · duct|stress on CON for the noun|名词重音在 CON
+      humorous|a warm wedding speech that made guests laugh;kind jokes on every page;stories that make everyone smile|humorous means funny in a way that makes people laugh; sarcastic means mocking by saying the opposite|humorous 是幽默逗笑；sarcastic 是说反话挖苦|sarcastic=sarcastic means mocking by saying the opposite, which is unkind rather than warm and gentle=sarcastic 是说反话挖苦，刻薄而不温和;cynical=cynical means thinking that everyone is selfish, not making people laugh=cynical 是认为人人自私，不是逗人发笑|hu · mor · ous|humor + ous, with no u after the o in American English|humor + ous，美式拼法 o 后没有 u
     `,
   },
 });

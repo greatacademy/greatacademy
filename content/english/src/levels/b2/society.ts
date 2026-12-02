@@ -192,13 +192,6 @@ const population = vocabularyTopic({
       "settlement census",
     ),
     word(
-      "settle settles settled settling",
-      "to go and live in a place and make it your home",
-      "定居",
-      "After years of travel, they {settled} in a small town and made it their home.|migrated declined | My grandparents {settled} here in the 1950s and never left.|migrated declined | Farmers {settled} along the river because the land was good.|migrated declined",
-      "migrate decline",
-    ),
-    word(
       "settlement settlements",
       "a place where people have come to live, such as a small village",
       "定居点；聚居地",
@@ -256,7 +249,6 @@ const population = vocabularyTopic({
       migration|moving from villages to cities;whales crossing the ocean;people leaving their homes|migration is the movement of people or animals; density is how crowded a place is|migration 是迁移；density 是密度|density=density is how crowded a place is, not people or whales moving=density 是拥挤程度，不是人或鲸的移动;census=a census is a count of people, not movement=census 是人口清点，不是迁移|mi · gra · tion|migrate drops its e and adds -ion|migrate 去掉 e 加 -ion
       emigrate|leaving for Canada;doctors leaving because pay is low;moving to Australia|to emigrate is to leave your country to live abroad; to inhabit is to live in a place|emigrate 是移居国外；inhabit 是居住于|decline/declined/declining=decline means to become fewer, not to move to another country=decline 是减少，不是移居别国;inhabit/inhabited/inhabiting=inhabit means to live in a place, and it takes no *to*=inhabit 是居住于某地，后面不接 *to*|em · i · grate|e at the start for leaving, not *immigrate*|表示离开时以 e 开头，不是 *immigrate*
       refugee|millions forced to leave by war;a camp with no clean water;a child escaping a war|a refugee has had to leave because of war or danger; a settlement is a place to live|refugee 是难民；settlement 是定居点|settlement/settlements=a settlement is a place, not people forced to leave or a person escaping=settlement 是地方，不是被迫离开的人或逃难者;census/censuses=a census is a count of people, not a person escaping war=census 是人口普查，不是逃离战争的人|ref · u · gee|refuge + e, ending in -ee|refuge + e，以 -ee 结尾
-      settle|making a small town home;grandparents who never left;farmers staying by a good river|to settle is to go and live in a place for good; to migrate is to keep moving|settle 是定居；migrate 是迁移|migrate/migrated=migrate means to move away, but here people stay and make a home=migrate 是迁走，而这里人们留下安家;decline/declined=decline means to become fewer, not to make a home=decline 是减少，不是安家|set · tle|a double t, and -le at the end|双写 t，以 -le 结尾
       settlement|ancient houses by a lake;the first homes near water;a village that became a city|a settlement is a place where people live; a census is a count|settlement 是定居点；census 是人口普查|census/censuses=a census is a count, not houses that were built or found=census 是人口清点，不是被建造或发现的房屋;density/densities=density is how crowded a place is, not the place itself=density 是拥挤程度，不是地方本身|set · tle · ment|settle + ment|settle + ment
       inhabitant|300 people on an island;people who voted against a road;the oldest person in a village|an inhabitant is a person who lives in a place; a census is a count|inhabitant 是居民；census 是人口普查|census/censuses=a census is a count of people, not the people who live there and vote=census 是人口清点，不是住在那里、会投票的人;density/densities=density is how crowded a place is, not a person who lives there=density 是拥挤程度，不是住在那里的人|in · hab · i · tant|inhabit + ant|inhabit + ant
       density|Hong Kong and its crowded streets;heavy traffic in the center;crowded cities that need transport|density is how many people or things are in a space; a census is a count|density 是密度；census 是人口普查|census/censuses=a census is a count every ten years, not how crowded a place or a road is=census 是每十年一次的清点，不是地方或道路的拥挤程度;settlement/settlements=a settlement is a place, not how crowded it is=settlement 是地方，不是拥挤程度|den · si · ty|dense drops its e and adds -ity|dense 去掉 e 加 -ity
@@ -293,14 +285,6 @@ const changeVerbs = vocabularyTopic({
       "演化；逐步发展",
       "Humans {evolved} slowly over millions of years.|abolished restored | The company has {evolved} from a small shop into a big business.|abolished restored | Languages {evolve} slowly as people use new words.",
       "abolish restore",
-    ),
-    word(
-      "adapt adapts adapted adapting",
-      "to change so that you fit a new situation; to change something for a new use",
-      "适应；改编",
-      "Animals must {adapt} to changes in their environment. | She {adapted} quickly to life in a new country.|adopted abolished | The book was {adapted} for television as a six-part series.|adopted abolished",
-      "adopt abolish",
-      "adjust",
     ),
     word(
       "adjust adjusts adjusted adjusting",
@@ -388,7 +372,6 @@ const changeVerbs = vocabularyTopic({
     notes: `
       transform|shopping now done online;a factory turned into a gallery;a life opened up by education|to transform is to change completely; to abolish is to end officially|transform 是彻底改变；abolish 是废除|abolish/abolished=abolish means to end a law or custom, but here shopping, a building and a life go on in a new form=abolish 是废除法律或习俗，而这里购物、建筑和人生都以新形式继续;undergo/undergone=undergo means to experience a change, and it does not take *into* or change a life=undergo 是经历变化，不接 *into*，也不能改变人生|trans · form|trans + form|trans + form
       evolve|humans over millions of years;a shop growing into a business;languages taking new words|to evolve is to develop slowly; to restore is to bring back|evolve 是逐步演化；restore 是恢复|abolish/abolished=abolish means to end something, but here things keep growing=abolish 是废除，而这里事物在不断发展;restore/restored=restore means to bring back how it was, but here things become new=restore 是恢复原样，而这里事物变得不同|e · volve|e + volve, not *involve*|e + volve，不要写成 *involve*
-      adapt|animals and a changing environment;life in a new country;a book made into a TV series|to adapt is to change to fit something new; to adopt is to take as your own|adapt 是适应、改编；adopt 是采用、收养|adopt/adopted=adopt means to take a child or an idea as your own, not to change to fit=adopt 是收养或采用，不是改变以适应;abolish/abolished=abolish means to end officially, not to fit a new life or become a TV series=abolish 是正式废除，不是适应新生活或改编成电视剧|a · dapt|a + dapt, with a, not *adopt*|a + dapt，是 a，不要写成 *adopt*
       adjust|a seat made a little higher;getting used to a time difference;a tie before an interview|to adjust is to change a little or get used to something; to abolish is to end it|adjust 是调整、适应；abolish 是废除|abolish/abolished=abolish means to end a law or custom, not to move a seat or a tie=abolish 是废除，不是调整座椅或领带;emerge/emerged=emerge means to appear, and it takes no object such as *the seat* or *his tie*=emerge 是出现，不能接 *the seat* 或 *his tie* 这样的宾语|ad · just|ad + just|ad + just
       convert|a garage turned into a bedroom;dollars changed into euros;buses moved to electric power|to convert is to change into a different form or use; to abolish is to end|convert 是转换、改建；abolish 是废除|abolish/abolished/abolishing=abolish means to end something, not to change it into something else=abolish 是废除，不是把它变成别的东西;emerge/emerged/emerging=emerge means to appear, and it takes no object such as *the garage*=emerge 是出现，不能接 *the garage* 这样的宾语|con · vert|con + vert|con + vert
       modify|a car changed to run on electricity;plans changed a little for rain;a plant that needs less water|to modify is to change something a little to improve it; to abolish is to end it|modify 是修改；abolish 是废除|abolish/abolished=abolish means to end something, but the car, plans and plant still exist in a changed form=abolish 是废除，而汽车、计划和植物都还在，只是改了;emerge/emerged=emerge means to appear, and it takes no object such as *the plant*=emerge 是出现，不能接 *the plant* 这样的宾语|mod · i · fy|modi + fy; y becomes i in *modified*|modi + fy；*modified* 里 y 变成 i
@@ -543,14 +526,6 @@ const warAndPeace = vocabularyTopic({
       "war battle",
     ),
     word(
-      "battle battles",
-      "a fight between armies; a struggle",
-      "战役；斗争",
-      "Thousands of soldiers died in the {battle}. | She lost her {battle} with cancer. | The {battle} took place near the river, and both armies lost many men.",
-      "treaty ally",
-      "war conflict",
-    ),
-    word(
       "weapon weapons",
       "a thing used to hurt or kill people, such as a gun or a knife",
       "武器",
@@ -593,11 +568,19 @@ const warAndPeace = vocabularyTopic({
       "surrender decrease",
     ),
     word(
-      "military",
-      "of soldiers or an army; a country's armed forces",
-      "军事的；军队",
-      "He did two years of {military} service in the army. | The {military} sent planes and soldiers to help after the flood. | There is a {military} base near the coast with ships and soldiers.",
-      "artificial automatic",
+      "missile missiles",
+      "a weapon that flies a long way and explodes when it hits something",
+      "导弹",
+      "The army fired a {missile} at the enemy ship. | {Missiles} can fly thousands of kilometers before they hit their target.|Treaties Allies | The country tested a new {missile} over the sea.",
+      "treaty ally",
+      "weapon",
+    ),
+    word(
+      "civilian civilians",
+      "a person who is not a soldier or a police officer",
+      "平民",
+      "Many {civilians} were killed when bombs fell on the city.|treaties weapons | The soldiers helped {civilians} leave the town before the fighting.|treaties weapons | He left the army and went back to {civilian} life.|military weapon",
+      "treaty weapon",
     ),
   ],
   teaching: {
@@ -617,14 +600,14 @@ const warAndPeace = vocabularyTopic({
     },
     notes: `
       conflict|years of trouble between two groups;fighting that talks may stop;a judge who knew the man|a conflict is a serious disagreement or fighting; peace is a time without it|conflict 是冲突；peace 是和平|peace=peace is a time without fighting, so it would not need to be ended=peace 是没有争斗的时期，不需要去结束它;treaty=a treaty is an agreement that ends fighting, not the fighting itself=treaty 是结束战斗的协议，不是战斗本身|con · flict|con + flict|con + flict
-      battle|thousands of soldiers dying;a struggle with cancer;a fight near a river|a battle is one fight; a treaty is a written agreement|battle 是战役、斗争；treaty 是条约|treaty=a treaty is a written agreement, not a fight where soldiers die=treaty 是书面协议，不是让士兵丧命的战斗;ally=an ally is a friend who helps, not a fight or a struggle=ally 是帮助你的盟友，不是战斗或斗争|bat · tle|a double t, and -le at the end|双写 t，以 -le 结尾
       weapon|guns and knives;bombs that destroy cities;a knife under a bed|a weapon is a thing used to hurt; an ally is a friend who helps|weapon 是武器；ally 是盟友|ally/allies=an ally is a friend who helps, not a gun, a knife or a bomb=ally 是帮忙的朋友，不是枪、刀或炸弹;treaty/treaties=a treaty is an agreement, not something that hurts or destroys=treaty 是协议，不会伤人或毁物|weap · on|ea, then -pon|ea，再接 -pon
       ally|fighting on the same side;support at work;help asked for by a country|an ally is a friend who supports you; an enemy fights against you|ally 是盟友；enemy 是敌人|enemy/enemies=an enemy fights against you, but here they are on the same side and give support=enemy 与你为敌，而这里双方同一阵营、互相支持;weapon/weapons=a weapon is a thing, which cannot be on your side or be asked for help like a friend=weapon 是物品，不会像朋友那样站在你这边或被求助|al · ly|al + ly, double l; plural *allies*|al + ly，双写 l；复数 *allies*
       treaty|a peace agreement signed by two countries;a paper signed in Paris;both sides agreeing to fewer weapons|a treaty is a written agreement between countries; a battle is a fight|treaty 是条约；battle 是战役|weapon=a weapon is a thing used to hurt, not something you sign=weapon 是伤人的物品，不是用来签署的;battle=a battle is a fight, and you cannot sign a battle=battle 是战斗，不能签署|trea · ty|treat + y|treat + y
       surrender|an army that stopped fighting;weapons given to the police;soldiers who would not give up|to surrender is to stop fighting and accept defeat, or to give something up; to conquer is to win by force|surrender 是投降、交出；conquer 是征服|conquer/conquered=conquer means to win by force, but here the army stopped and gave up=conquer 是用武力征服，而这里军队停战并放弃;attack/attacked=attack means to start fighting, the opposite of stopping and giving weapons away=attack 是发起进攻，和停战、交出武器正相反|sur · ren · der|sur + render, with a double r|sur + render，双写 r
       defeat|beating the champions 3–0;an army going home;the end of a war|to defeat is to win against someone; to surrender is to stop fighting and give up|defeat 是打败；surrender 是投降|surrender/surrendered=to surrender is to give up, the opposite of winning against the champions=surrender 是投降，和打败冠军正相反;rescue/rescued=to rescue is to save someone, not to win against them=rescue 是营救，不是战胜;treaty=a treaty is a written agreement between countries, not a loss an army suffers=treaty 是条约，不是军队遭受的失败;weapon=a weapon is a thing for fighting, not a loss in a war=weapon 是武器，不是战败|suffer a defeat · defeat the enemy|*defeat* has ea: de · feat|*defeat* 里是 ea：de · feat
       defend|soldiers and a city;dogs and their owners;a goalkeeper and the goal|to defend is to protect from attack; to surrender is to give up|defend 是保卫；surrender 是投降|surrender/surrendered/surrenders=to surrender is to give up and stop fighting, the opposite of protecting=surrender 是投降，和保卫相反;decrease/decreased/decreases=to decrease is to become less, not to protect someone=decrease 是减少，不是保护|defend the city · defend yourself|American *defense* and British *defence* are the noun; the verb is always *defend*|名词美式 *defense*、英式 *defence*；动词总是 *defend*
-      military|two years in the army;planes and soldiers after a flood;a base with ships and soldiers|military means of soldiers and armies; artificial means made by people, not natural|military 是军事的；artificial 是人造的|artificial=artificial means made by people instead of natural, not to do with soldiers=artificial 是人造的，和军人无关;automatic=automatic means working by itself, which has nothing to do with an army=automatic 是自动的，和军队无关|military service · a military base|*military* has i three times: m · i · l · i · t · a · r · y|*military* 里有三个 i
+      missile|fired at an enemy ship;flying thousands of kilometers;tested over the sea|a missile is a weapon that flies and explodes; a treaty is an agreement to stop fighting|missile 是导弹；treaty 是条约|treaty/Treaties=a treaty is a written agreement, and it cannot be fired or fly=treaty 是书面协议，不能发射或飞行;ally/Allies=an ally is a country that helps you, not a weapon that explodes=ally 是盟友，不是会爆炸的武器|mis · sile|miss + ile|miss + ile
+      civilian|people killed when bombs fell on a city;people helped to leave before the fighting;life after the army|a civilian is a person who is not a soldier; a weapon is a thing used to fight|civilian 是平民；weapon 是武器|treaty/treaties=treaties are agreements on paper, not people who were killed or helped to leave=treaty 是协议，不是人;weapon/weapons=weapons are things used to fight, not people=weapon 是武器，不是人;military=military life is life in the army, the life he left=military 是军队的，正是他离开的生活|ci · vil · ian|civil + ian|civil + ian
     `,
   },
 });
@@ -664,13 +647,6 @@ const politics = vocabularyTopic({
       "president parliament",
     ),
     word(
-      "policy policies",
-      "a plan of what to do that a government, a company or a person has agreed on",
-      "政策；方针",
-      "The government has changed its {policy} on immigration. | The company has a strict {policy} on phones at work. | Their new {policies} will help small businesses.|regimes monarchies",
-      "regime monarchy",
-    ),
-    word(
       "elect elects elected electing",
       "to choose someone for a job by voting",
       "选举",
@@ -692,13 +668,6 @@ const politics = vocabularyTopic({
       "opposition monarchy",
     ),
     word(
-      "authority authorities",
-      "the power to give orders; an official organization; an expert",
-      "权力；当局；权威",
-      "The local {authorities} closed the road after the flood.|regimes republics | Teachers need {authority} in the classroom. | She is the leading {authority} on Chinese art: experts ask her for advice.",
-      "regime republic",
-    ),
-    word(
       "regime regimes",
       "a government, especially one that was not elected fairly",
       "政权",
@@ -706,18 +675,18 @@ const politics = vocabularyTopic({
       "democracy republic",
     ),
     word(
-      "republic republics",
-      "a country with an elected president and no king or queen",
-      "共和国",
-      "France is a {republic}, so it has no king. | The {republic} was founded in 1949, with an elected president. | The country became a {republic} when the king left.",
-      "monarchy regime",
-    ),
-    word(
       "monarchy monarchies",
       "a system in which a king or a queen rules; a country with this system",
       "君主制；君主国",
       "Britain still has a {monarchy}, with a king as head of state. | The {monarchy} was abolished in 1912, and the emperor left. | Some people want to end the {monarchy} and have no more kings or queens.",
       "republic democracy",
+    ),
+    word(
+      "political",
+      "about government, power and the parties that try to win elections",
+      "政治的",
+      "There are two main {political} parties in the country. | She has strong {political} views and often writes about the government. | The president faces a {political} crisis after losing the vote in parliament.",
+      "legal medical",
     ),
   ],
   teaching: {
@@ -739,14 +708,12 @@ const politics = vocabularyTopic({
       democracy|people choosing leaders by voting;free newspapers and fair elections;the first free vote|a democracy is a system where people vote for their government; a regime is a government not elected fairly|democracy 是民主；regime 是政权|monarchy=a monarchy has a king or queen who is born to rule, not leaders chosen by voting=monarchy 由生来的君主统治，不是投票选出的领导人;regime=a regime is often not elected fairly, the opposite of fair elections=regime 往往不是公正选出的，和公平选举正相反|de · moc · ra · cy|demo + cracy|demo + cracy
       parliament|600 elected members passing a law;a seat won in an election;members who debate laws|a parliament is the elected group that makes laws; a president is one leader|parliament 是议会；president 是总统|president=a president is one person, not 600 members or something you are elected to join=president 是一个人，不是 600 名议员，也不是被选入的机构;regime=a regime is a government that was not elected fairly, not a group of elected members=regime 是非公正选出的政府，不是选出的议员群体|par · lia · ment|parl + ia + ment|parl + ia + ment
       minister|a visit to a hospital about health;members of the government who lost their jobs;the prime minister|a minister is in charge of one area of government; a president leads the whole country|minister 是部长；president 是总统|president/presidents=a president leads the whole country, not one area such as health, and there is only one=president 领导整个国家，不只负责卫生，而且只有一位;parliament/parliaments=a parliament is a group of lawmakers, not one person in charge of health=parliament 是立法者群体，不是负责卫生的个人|min · is · ter|min + ister|min + ister
-      policy|rules on immigration;rules on phones at work;plans to help small businesses|a policy is an agreed plan of what to do; a regime is a government|policy 是政策；regime 是政权|regime/regimes=a regime is a government, not a plan on immigration or phones=regime 是政权，不是关于移民或手机的方针;monarchy/monarchies=a monarchy is a system with a king, not a plan about phones or businesses=monarchy 是君主制，不是关于手机或企业的计划|pol · i · cy|poli + cy, not *police*|poli + cy，不要写成 *police*
       elect|a president chosen by voting;a mayor chosen last year;a parliament every five years|to elect is to choose someone by voting; to abolish is to end something|elect 是选举；abolish 是废除|abolish/abolished=abolish means to end a law or system, not to choose a person=abolish 是废除，不是选人;invade/invaded=invade means to enter with an army, not to choose someone by voting=invade 是率军入侵，不是投票选人|e · lect|e + lect|e + lect
       opposition|votes against the government's plan;protests against an airport;a leader asking a minister questions|the opposition is parties against the government, or strong disagreement; legislation is laws|opposition 是反对党、反对；legislation 是法规|legislation=legislation is laws, not people who vote against a plan or protest=legislation 是法规，不是投反对票或抗议的人;monarchy=a monarchy is a system with a king, not disagreement with a plan=monarchy 是君主制，不是对计划的反对|op · po · si · tion|oppose drops its e and adds -ition|oppose 去掉 e 加 -ition
       legislation|laws protecting workers;laws passed by parliament;laws about online safety|legislation is a law or a group of laws; opposition is disagreement|legislation 是法规；opposition 是反对|opposition=opposition is disagreement, not something that protects rights or is passed by parliament=opposition 是反对，不会保护权利，也不会被议会通过;monarchy=a monarchy is a system with a king, not laws passed by parliament=monarchy 是君主制，不是议会通过的法律|leg · is · la · tion|legis + lation|legis + lation
-      authority|officials who closed a road;the power teachers need;an expert others ask|authority is power, an official organization or an expert; a regime is a government|authority 是权力、当局、权威；regime 是政权|regime/regimes=a regime is a whole government, not the local officials who close a road or an art expert=regime 是整个政权，不是封路的地方官员或艺术专家;republic/republics=a republic is a country, not power in a classroom or an expert=republic 是国家，不是课堂上的威信或专家|au · thor · i · ty|author + ity|author + ity
       regime|a government that arrests its critics;a government that fell in 1989;rule by fear with no election|a regime is a government, often not elected fairly; a democracy is elected by the people|regime 是政权；democracy 是民主|democracy=a democracy is chosen by the people and does not arrest critics or rule by fear=democracy 由人民选出，不会抓捕批评者或靠恐惧统治;republic=a republic has an elected president, but this was never elected and ruled by fear=republic 有民选总统，而这个政权从未经选举，靠恐惧统治|re · gime|re + gime, said "ray-zheem"|re + gime，读作 "ray-zheem"
-      republic|France with no king;a country with an elected president;a country after a king left|a republic has an elected president and no king; a monarchy has a king or queen|republic 是共和国；monarchy 是君主制|monarchy=a monarchy has a king, but here there is no king or he left=monarchy 有国王，而这里没有国王或国王走了;regime=a regime is often not elected, but here there is an elected president=regime 往往不经选举，而这里有民选总统|re · pub · lic|re + public|re + public
       monarchy|a king as head of state;a system that ended when the emperor left;kings and queens people want to end|a monarchy is rule by a king or queen; a republic has a president|monarchy 是君主制；republic 是共和国|republic=a republic has no king or queen, but here there is a king or emperor=republic 没有国王或女王，而这里有国王或皇帝;democracy=a democracy is about voting, not about kings and queens=democracy 关乎投票，不是关于国王和女王|mon · ar · chy|mon + archy, with ch said "k"|mon + archy，ch 读作 "k"
+      political|two main parties;strong views about the government;a crisis after losing a vote|political is about government and power; legal is about the law|political 是政治的；legal 是法律的|legal=legal is about the law and courts, not about parties and votes=legal 是法律的，不是政党和选举的;medical=medical is about doctors and illness, not about government=medical 是医学的，不是政府的|po · lit · i · cal|politic + al|politic + al
     `,
   },
 });
@@ -1027,13 +994,6 @@ const generations = vocabularyTopic({
   prerequisites: ["b1-words-family-life"],
   words: [
     word(
-      "senior seniors",
-      "an older person, especially one over 60; higher in rank",
-      "老年人；高级的",
-      "The bus is free for {seniors} over 65.|toddlers infants | The club offers gentle yoga for retired {seniors}.|toddlers infants | She is the {senior} doctor on the ward, with thirty years' experience.",
-      "toddler infant",
-    ),
-    word(
       "youngster youngsters",
       "a young person or a child",
       "年轻人；孩子",
@@ -1131,7 +1091,6 @@ const generations = vocabularyTopic({
       ),
     },
     notes: `
-      senior|a free bus over 65;yoga for the retired;a doctor with thirty years' experience|a senior is an older person or higher in rank; a toddler is a young child|senior 是老年人、高级的；toddler 是幼儿|toddler/toddlers=a toddler is about two, not over 65, retired or a doctor=toddler 大约两岁，不会超过 65 岁、退休或当医生;infant/infants=an infant is a baby, not someone retired or with thirty years' experience=infant 是婴儿，不会退休，也没有三十年经验|sen · ior|sen + ior|sen + ior
       youngster|children under 16 off the streets;a boy of ten playing football;players aged 10 to 16|a youngster is a young person; a senior is an older person|youngster 是年轻人；senior 是老年人|senior/seniors=a senior is over 60, not under 16 or ten years old=senior 超过 60 岁，不是 16 岁以下或十岁;caregiver/caregivers=a caregiver looks after others, not a child of ten trained by a coach=caregiver 是照顾别人的人，不是十岁孩子或教练训练的少年|young · ster|young + ster|young + ster
       adolescent|young people aged 13 to 18;readers in their teenage years;troubled teenagers at a secondary school|an adolescent is a teenager; an infant is a baby|adolescent 是青少年；infant 是婴儿|infant/infants=an infant is a baby, not someone aged 13 to 18 at a secondary school=infant 是婴儿，不是 13 到 18 岁的中学生;senior/seniors=a senior is over 60, not in the teenage years=senior 超过 60 岁，不在青春期|ad · o · les · cent|adolesc + ent, with sc|adolesc + ent，有 sc
       adolescence|the teenage years;the years from 13 to 19;when children become teenagers|adolescence is the teenage time of life; infancy is the time of being a baby|adolescence 是青春期；infancy 是婴儿期|infancy=infancy is the first year or two of life, not the years from 13 to 19=infancy 是出生后一两年，不是 13 到 19 岁;lifespan=a lifespan is a whole life, not only the teenage years=lifespan 是整个一生，不只是青春期|ad · o · les · cence|adolesc + ence, with sc|adolesc + ence，有 sc
@@ -1169,14 +1128,6 @@ const linking = vocabularyTopic({
       "moreover",
     ),
     word(
-      "moreover",
-      "in addition; and more importantly (formal)",
-      "而且；再者",
-      "The hotel was dirty. {Moreover}, the staff were rude. | The job is well paid; {moreover}, it is interesting. | Walking is free. {Moreover}, it is good for the planet.",
-      "nonetheless hence",
-      "furthermore",
-    ),
-    word(
       "nevertheless",
       "in spite of what has just been said",
       "然而；尽管如此",
@@ -1200,13 +1151,6 @@ const linking = vocabularyTopic({
       "despite hence",
     ),
     word(
-      "despite",
-      "without being stopped by something; in spite of (followed by a noun or an -ing form)",
-      "尽管（后接名词或 -ing 形式）",
-      "We went out {despite} the heavy rain. | {Despite} his age, he still runs every day. | She got the job {despite} having no experience.",
-      "whereas although",
-    ),
-    word(
       "consequently",
       "as a result",
       "因此；结果",
@@ -1221,14 +1165,6 @@ const linking = vocabularyTopic({
       "The bridge was closed, {hence} the long delay. | The fruit is grown locally, {hence} its low price. | Prices have risen sharply; {hence} people are buying less.",
       "nevertheless likewise",
       "consequently thus",
-    ),
-    word(
-      "thus",
-      "in this way; as a result (formal)",
-      "因此；这样",
-      "The new road is shorter, {thus} saving time. | She worked hard and {thus} passed easily. | Water was scarce. {Thus}, farmers had to share it.",
-      "nevertheless likewise",
-      "consequently hence",
     ),
     word(
       "likewise",
@@ -1271,14 +1207,11 @@ const linking = vocabularyTopic({
     },
     notes: `
       furthermore|a cheap flat that is also near the station;exercise that also makes you happy;a plan that is also slow to build|furthermore adds another point; nevertheless shows a contrast|furthermore 表示补充；nevertheless 表示转折|nevertheless=nevertheless shows a surprise, but here a second point simply adds to the first=nevertheless 表示出乎意料，而这里只是补充第二点;consequently=consequently shows a result, but being cheap does not cause being near the station=consequently 表示结果，而便宜并不会导致离车站近|fur · ther · more|further + more, one word|further + more，连写成一个词
-      moreover|a dirty hotel with rude staff too;a well-paid job that is also interesting;walking that is free and green|moreover adds a stronger point; nonetheless shows a contrast|moreover 表示补充；nonetheless 表示转折|nonetheless=nonetheless shows a contrast, but here two bad or two good points are added together=nonetheless 表示转折，而这里是两个同样好或同样坏的点相加;hence=hence shows a result, but dirt does not cause rude staff=hence 表示结果，而脏乱不会导致员工粗鲁|more · o · ver|more + over, one word|more + over，连写成一个词
       nevertheless|a walk in the rain;a difficult task finished on time;rich but unhappy|nevertheless shows a surprising contrast; consequently shows a result|nevertheless 表示转折；consequently 表示结果|moreover=moreover adds a similar point, but going for a walk is surprising after rain=moreover 补充相似的点，而下雨还去散步是出乎意料的;consequently=consequently shows a result, but rain does not cause a walk=consequently 表示结果，而下雨不会导致去散步|nev · er · the · less|never + the + less, one word|never + the + less，连写成一个词
       nonetheless|a long film that was still enjoyable;small risks that still need care;tired but still working|nonetheless means in spite of this; consequently means as a result|nonetheless 表示尽管如此；consequently 表示因此|consequently=consequently shows a result, but small risks do not cause the need for care=consequently 表示结果，而风险小并不会导致必须小心;likewise=likewise shows the same way, but being tired and working late are a contrast=likewise 表示同样，而疲惫和继续工作是转折|none · the · less|none + the + less, one word|none + the + less，连写成一个词
       whereas|a brother who loves sport and me who reads;home workers and office workers;a dry north and a rainy south|whereas joins two different facts with a clause; despite takes a noun|whereas 连接两个对比的从句；despite 后接名词|despite=despite needs a noun or an -ing form, not a clause such as *I prefer reading*=despite 后面接名词或 -ing 形式，不接 *I prefer reading* 这样的从句;hence=hence shows a result, but loving sport does not cause someone else to read=hence 表示结果，而一个人爱运动并不会导致另一个人爱读书|where · as|where + as, one word|where + as，连写成一个词
-      despite|going out in heavy rain;running every day at an old age;getting a job with no experience|despite comes before a noun or an -ing form; although comes before a clause|despite 后接名词或 -ing 形式；although 后接从句|whereas=whereas needs a clause with a verb, not a noun such as *the heavy rain*=whereas 后面要接带动词的从句，不接 *the heavy rain* 这样的名词;although=although needs a clause such as *it rained*, not *his age* or *having no experience*=although 后面要接 *it rained* 这样的从句，不接 *his age* 或 *having no experience*|de · spite|de + spite, with no *of*|de + spite，后面不加 *of*
       consequently|failing after not studying;schools closed by ice;a shop closed after falling sales|consequently shows a result; nevertheless shows a contrast|consequently 表示结果；nevertheless 表示转折|nevertheless=nevertheless shows a surprise, but failing after not studying is expected=nevertheless 表示出乎意料，而不学习就考不及格是意料之中的;likewise=likewise shows the same way, not a result of icy roads=likewise 表示同样，不是路面结冰的结果|con · se · quent · ly|consequent + ly|consequent + ly
       hence|a delay caused by a closed bridge;a low price from local growing;less buying after prices rose|hence shows the reason for what follows; nevertheless shows a contrast|hence 表示因此；nevertheless 表示转折|nevertheless=nevertheless shows a surprise, but a closed bridge is the expected cause of a delay=nevertheless 表示出乎意料，而桥关闭导致延误是意料之中的;likewise=likewise shows the same way, not a result such as a low price=likewise 表示同样，不是低价这样的结果|hence|h + ence, not *hense*|h + ence，不要写成 *hense*
-      thus|a shorter road saving time;hard work leading to an easy pass;scarce water leading to sharing|thus shows a result or how something happens; nevertheless shows a contrast|thus 表示因此；nevertheless 表示转折|nevertheless=nevertheless shows a surprise, but a shorter road is expected to save time=nevertheless 表示出乎意料，而路更短本来就会省时间;likewise=likewise shows the same way, not the result of hard work or scarce water=likewise 表示同样，不是努力或缺水的结果|thus|th + us|th + us
       likewise|Anna doing the same as Tom;phones banned like smoking;adults needing rest like children|likewise means in the same way; consequently means as a result|likewise 表示同样；consequently 表示因此|nevertheless=nevertheless shows a contrast, but here two things are the same=nevertheless 表示转折，而这里两件事一样;consequently=consequently shows a result, but banning smoking does not cause phones to be switched off=consequently 表示结果，而禁烟不会导致必须关手机|like · wise|like + wise, one word|like + wise，连写成一个词
       similarly|lions resting like cats;twins in the same colors;rents rising like prices|similarly means in a similar way; nevertheless shows a contrast|similarly 表示类似地；nevertheless 表示转折|nevertheless=nevertheless shows a contrast, but lions and cats are alike here=nevertheless 表示转折，而这里狮子和猫一样;consequently=consequently shows a result, but cats sleeping does not cause lions to rest=consequently 表示结果，而猫睡觉不会导致狮子休息|sim · i · lar · ly|similar + ly|similar + ly
       namely|the names of two late students;the exact problem;the names of three cities|namely says exactly who or what you mean; hence shows a result|namely 表示即；hence 表示因此|hence=hence shows a result, but Tom and Li are the students, not a result=hence 表示结果，而 Tom 和 Li 就是那两个学生，不是结果;likewise=likewise shows the same way, not the names of who or what you mean=likewise 表示同样，不是说明具体是谁或什么|name · ly|name + ly, keeping the e|name + ly，保留 e
@@ -1306,14 +1239,6 @@ const opinionVerbs = vocabularyTopic({
       "She firmly {asserted} that she was innocent.|proposed advocated | He {asserts} that the earth is getting cooler, but the data say otherwise.|proposes advocates | The report {asserts} that the bridge is safe, though engineers disagree.|proposes advocates",
       "propose advocate",
       "maintain insist",
-    ),
-    word(
-      "maintain maintains maintained maintaining",
-      "to keep saying that something is true, even when others disagree; to keep something in good condition",
-      "坚持（认为）；维护",
-      "He {maintained} his innocence until the end.|proposed advocated | She {maintains} that the plan will work, though everyone else doubts it.|proposes advocates | It is expensive to {maintain} an old car.",
-      "propose advocate",
-      "assert insist",
     ),
     word(
       "acknowledge acknowledges acknowledged acknowledging",
@@ -1402,7 +1327,6 @@ const opinionVerbs = vocabularyTopic({
     },
     notes: `
       assert|saying firmly she was innocent;a claim the data do not support;a report saying a bridge is safe|to assert is to say firmly that something is true; to propose is to suggest a plan|assert 是坚称；propose 是提议|propose/proposed/proposes=propose puts forward a plan, not a claim about what is true, such as innocence=propose 提出计划，不是对事实的断言，比如自己无罪;advocate/advocated/advocates=advocate supports a plan, not a claim that a bridge is safe=advocate 支持一个主张或计划，不是断言桥是安全的|as · sert|as + sert, with a double s|as + sert，双写 s
-      maintain|innocence kept to the end;a plan everyone doubts;the cost of an old car|to maintain is to keep saying something, or keep it in good condition; to propose is to suggest|maintain 是坚持认为、维护；propose 是提议|propose/proposed/proposes=propose suggests a new plan, not keeps saying the same thing or keeps a car working=propose 是提出新计划，不是一直坚持或维护汽车;advocate/advocated/advocates=advocate supports a plan in public, not keeps saying you are innocent=advocate 是公开支持某主张，不是一直坚称无罪|main · tain|main + tain, with ai twice|main + tain，两处都是 ai
       acknowledge|a minister who said sorry for mistakes;a reply saying a letter came;someone who acts as if she did it alone|to acknowledge is to admit something is true; to deny is to say it is not|acknowledge 是承认；deny 是否认|deny/denied/denies=deny says something is not true, but the minister said sorry for the mistakes=deny 是否认，而部长为错误道了歉;dispute/disputed/disputes=dispute argues that something is wrong, not replying to say a letter came=dispute 是质疑，不是回信确认收到|ac · knowl · edge|ac + knowledge, with a silent k|ac + knowledge，k 不发音
       emphasize|spelling repeated three times;safety first;words spoken slowly and loudly|to emphasize is to show that something is important; to deny is to say it is not true|emphasize 是强调；deny 是否认|deny/denied=deny says something is not true, not repeating it to show it matters=deny 是否认，不是反复说以示重要;reject/rejected=reject refuses something, not speaking each word slowly to make it stand out=reject 是拒绝，不是放慢说每个词让它突出|em · pha · size|em + phas + ize, with ph|em + phas + ize，有 ph
       insist|paying for dinner when others offered;a ghost story she will not change;a guest who must stay for lunch|to insist is to say firmly that something is true or must happen; to propose is to suggest|insist 是坚持；propose 是提议|propose/proposed/proposes=propose only suggests, but here nothing will change his or her mind=propose 只是建议，而这里谁也改变不了他或她的主意;advocate/advocated/advocates=advocate supports a plan in public, not paying for dinner or seeing a ghost=advocate 是公开支持某主张，不是坚持付钱或说见过鬼|in · sist|in + sist|in + sist

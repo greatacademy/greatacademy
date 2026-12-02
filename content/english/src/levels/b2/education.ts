@@ -84,14 +84,6 @@ const university = vocabularyTopic({
       "intuition tradition",
     ),
     word(
-      "lecture lectures",
-      "a talk to students or other people about a subject",
-      "讲座；讲课",
-      "The {lecture} starts at nine in the main hall, where 300 students listen to the professor. | I missed two {lectures} last week, so I borrowed my friend's notes on the talks.|lecturers seminars | She gave a {lecture} on climate change to a hall full of students.",
-      "lecturer seminar",
-      "seminar",
-    ),
-    word(
       "seminar seminars",
       "a class in which a small group of students discuss a subject with a teacher",
       "研讨课；研讨会",
@@ -131,7 +123,6 @@ const university = vocabularyTopic({
       dissertation|20,000 words due in May;long writing in the final year;writing by other students on a subject|a dissertation is long writing for a degree; dissemination is spreading information|dissertation 是学位论文；dissemination 是传播|dissemination/disseminations=dissemination is spreading information to many people, not a long piece of writing you hand in=dissemination 是向很多人传播信息，不是要交的长篇论文;tuition/tuitions=tuition is teaching or the money paid for it, not something students write=tuition 是教学或学费，不是学生写的东西|dis · ser · ta · tion|a double s in the middle|中间双写 s
       faculty|the law department of a university;all the teachers of a university;departments from arts to medicine|a faculty is a group of departments or all the teachers; a facility is a building or equipment|faculty 是院系或全体教员；facility 是设施|facility/facilities=facility is a building or piece of equipment, such as a gym, not a department or the teachers who vote=facility 是体育馆之类的设施，不是院系或投票的教员;factory/factories=factory is a building where goods are made, not part of a university=factory 是工厂，不是大学的一部分|fac · ul · ty|fac + ulty|fac + ulty
       tuition|money students pay for teaching;extra lessons in math from a private teacher;classes paid for by a scholarship|tuition is teaching or the money paid for it; intuition is a feeling you can't explain|tuition 是学费或教学；intuition 是直觉|intuition/Intuition=intuition is knowing something without thinking it through, not teaching or money for classes=intuition 是直觉，不是教学或课程费用;tradition/Tradition=tradition is a custom passed down over years, not teaching or the money for it=tradition 是传统，不是教学或学费|tu · i · tion|t + ui + tion|t + ui + tion
-      lecture|300 students listening to a professor;talks a friend took notes on;a talk on climate change to a full hall|a lecture is a talk to many students; a seminar is a small group discussion|lecture 是讲座课；seminar 是研讨课|lecturer/lecturers=lecturer is the person who gives the talk, not the talk that starts at nine or that you miss=lecturer 是讲课的人，不是九点开始或被错过的那堂课;seminar/seminars=seminar is a small group discussion, not one person talking to a hall full of students=seminar 是小组讨论，不是一个人对满堂学生讲话|lec · ture|lect + ure|lect + ure
       seminar|twelve students round one table;discussing the readings together each week;a small class where every student spoke|a seminar is a small group discussion; a lecture is one person talking to many|seminar 是研讨课；lecture 是讲座课|lecture=lecture is one teacher talking to many students, not a small group round one table where everyone speaks=lecture 是一位老师对很多学生讲，不是围坐一桌、人人发言的小组;semester=semester is half of a school year, not a class where students discuss=semester 是学期，不是讨论课|sem · i · nar|semin + ar, not -er|semin + ar，不是 -er
       academic|the year when classes are held;top marks in every exam;someone at Harvard who teaches and writes books|academic is about study at school or university; athletic is about sport|academic 是学术的；athletic 是运动的|athletic=athletic is about sport and strong bodies, not classes or exams=athletic 与体育和强健体魄有关，与课程或考试无关;financial=financial is about money, not classes or exam marks=financial 与金钱有关，与课程或考试成绩无关;athlete=athlete is someone who is good at sport, not someone who teaches and writes books at a university=athlete 是运动员，不是在大学教书写书的人;accountant=accountant keeps the money records of a business, not a university teacher=accountant 是会计，不是大学教师|ac · a · dem · ic|academy with the y changed to -ic|把 academy 的 y 改成 -ic
     `,
@@ -166,14 +157,6 @@ const understanding = vocabularyTopic({
       "I couldn't {comprehend} what had happened: it made no sense to me. | She can't {comprehend} why he left: his reasons make no sense to her. | Small children cannot {comprehend} death because it is too hard for them to understand.",
       "apprehend forget",
       "grasp",
-    ),
-    word(
-      "acquire acquires acquired acquiring",
-      "to get or learn something, such as a skill or a language",
-      "获得；习得",
-      "Children {acquire} languages quickly by listening to the people around them. | She {acquired} a taste for coffee while living in Italy, though she hated it before.|required lost | He has {acquired} new skills at work by training every week.|required lost",
-      "require lose",
-      "acquisition",
     ),
     word(
       "acquisition",
@@ -262,7 +245,6 @@ const understanding = vocabularyTopic({
     notes: `
       comprehension|how well you understand a text;a problem you cannot understand;answering questions about a recording|comprehension is understanding; confusion is not understanding|comprehension 是理解；confusion 是困惑|compression=compression is pressing something into a smaller space, not understanding a text or a recording=compression 是压缩，不是理解文章或录音;confusion=confusion is not understanding, the opposite of knowing how well you understand or answering questions=confusion 是困惑不解，和理解、答题正相反|com · pre · hen · sion|compre + hension, with an h|compre + hension，有 h
       comprehend|something that made no sense;reasons that make no sense to her;death too hard for small children to understand|to comprehend is to understand fully; to forget is to stop remembering|comprehend 是理解；forget 是忘记|apprehend=apprehend means to catch and arrest someone, not to understand what happened or why=apprehend 是逮捕，不是理解发生了什么或为什么;forget=forget means to stop remembering, not to understand something that makes no sense=forget 是忘记，不是理解说不通的事|com · pre · hend|compre + hend|compre + hend
-      acquire|languages learned by listening;a taste for coffee gained in Italy;skills gained by training every week|to acquire is to get or learn something new; to lose is to stop having it|acquire 是获得、习得；lose 是失去|require/required=require means to need something, not to get or learn it=require 是需要，不是获得或学会;lose/lost=lose means to stop having something, the opposite of learning languages, a taste or new skills=lose 是失去，和学会语言、养成口味或掌握技能正相反|ac · quire|ac + quire, with a c before the q|ac + quire，q 前有 c
       acquisition|learning a first language from birth;gaining new skills with practice;a painting bought last month|acquisition is getting or learning something; loss is no longer having it|acquisition 是获得、习得；loss 是失去|accusation=accusation is saying that someone did something wrong, not learning or buying something=accusation 是指控，不是学会或买到东西;loss=loss is no longer having something, the opposite of learning, gaining skills or buying=loss 是失去，和学会、获得技能或买入正相反|ac · qui · si · tion|acquire with -re changed to -sition|把 acquire 的 -re 改成 -sition
       retain|new words soon forgotten;a town that still looks as it did;soil that stays wet for days|to retain is to keep something; to obtain is to get it|retain 是保持、记住；obtain 是获得|obtain/obtained/obtains=obtain means to get something new, not to keep words, charm or water you already have=obtain 是得到新东西，不是留住已有的词、风貌或水分;detain/detained/detains=detain means to keep a person somewhere, such as in a police station, not to keep words or water=detain 是扣留某人，不是保留词语或水分|re · tain|re + tain|re + tain
       recall|a name on the tip of the tongue;a day remembered as if it were yesterday;a meeting to check in a diary|to recall is to bring a memory back; to forget is to lose it|recall 是回想起；forget 是忘记|forget/forgot=forget means to lose a memory, the opposite of bringing back a name, a day or a meeting=forget 是忘记，和想起名字、那一天或会议正相反;recycle/recycled=recycle means to use material again, such as paper or glass, not to remember=recycle 是回收利用，不是回忆|re · call|re + call, with a double l|re + call，双写 l
@@ -457,13 +439,6 @@ const opportunity = vocabularyTopic({
       "nobility visibility",
     ),
     word(
-      "equal",
-      "the same in size, number, value or rights",
-      "平等的；相等的",
-      "All citizens have {equal} rights: the law treats everyone the same. | Men and women should get {equal} pay for the same work. | Cut the cake into eight {equal} pieces, all the same size.",
-      "unequal equipped",
-    ),
-    word(
       "merit merits",
       "a good quality that deserves praise; being good enough to deserve something",
       "优点；价值",
@@ -535,7 +510,6 @@ const opportunity = vocabularyTopic({
       privileged|a rich family with servants and private schools;children of rich families at university;feeling honored to be somewhere|privileged means having more advantages than most; disadvantaged means having fewer|privileged 是享有特权的；disadvantaged 是弱势的|disadvantaged=disadvantaged means having less money and fewer chances, the opposite of rich families or a great honor=disadvantaged 是钱少机会少的，和富裕家庭或莫大荣幸正相反;privatized=privatized means sold by the government to private owners, a word for companies, not families or feelings=privatized 是私有化的，形容企业，不形容家庭或感受|priv · i · leged|privilege + d|privilege + d
       disadvantaged|children from poor homes;areas where few people have jobs;families with the least money|disadvantaged means having fewer chances; privileged means having more|disadvantaged 是弱势的；privileged 是享有特权的|privileged=privileged means having more money and chances than most, the opposite of poor homes and the least money=privileged 是比多数人钱多机会多，和贫困家庭、钱最少正相反;wealthy=wealthy means rich, the opposite of poor homes or having the least money=wealthy 是富有的，和贫困家庭、钱最少正相反|dis · ad · van · taged|dis + advantaged|dis + advantaged
       mobility|poor children moving up to better jobs;no longer being able to walk far;people changing jobs often|mobility is the ability to move; nobility is the class of lords and ladies|mobility 是流动性、行动能力；nobility 是贵族|nobility=nobility is the class of people with titles like lord and duke, not the ability to move up, walk or change jobs=nobility 是贵族阶层，不是向上流动、行走或换工作的能力;visibility=visibility is how far or how well you can see, not the ability to move=visibility 是能见度，不是移动能力|mo · bil · i · ty|mobile with -le changed to -ility|把 mobile 的 -le 改成 -ility
-      equal|the law treating everyone the same;the same pay for the same work;pieces all the same size|equal means the same in size or rights; unequal means different|equal 是平等的、相等的；unequal 是不平等的|unequal=unequal means not the same, the opposite of treating everyone the same or pieces of the same size=unequal 是不相等的，和一视同仁或大小相同正相反;equipped=equipped means having the tools you need, not the same in size or rights=equipped 是装备好的，不是大小或权利相同|e · qual|e + qual, with qu said like *kw*|e + qual，qu 读作 *kw*
       merit|only the best students getting in;a plan that is cheap, quick and fair;how good an idea really is|merit is a good quality that deserves reward; a demerit is a fault|merit 是优点、实力；demerit 是缺点|demerit/demerits=demerit is a fault or a bad mark, the opposite of being the best or cheap, quick and fair=demerit 是缺点或记过，和最优秀、省钱快速公平正相反;metric/metrics=metric is a way of measuring something, not a good quality that deserves praise=metric 是衡量标准，不是值得称赞的优点|mer · it|mer + it|mer + it
       barrier|cost that stops poor students from university;fences stopping people entering a square;language that stops friendships|a barrier stops people doing something or going somewhere; a carrier takes things somewhere|barrier 是障碍；carrier 是运送者|barrel/barrels=barrel is a large round container for wine or oil, not something that stops people=barrel 是装酒或油的大桶，不是阻挡人的东西;carrier/carriers=carrier is a person or company that takes things or people somewhere, the opposite of stopping them=carrier 是运送人或货物的人或公司，和阻挡正相反|bar · ri · er|a double r, then -ier|双写 r，结尾是 -ier
       inclusive|a school where every child belongs;a festival where everyone is welcome;a price with breakfast counted in|inclusive means including everyone or everything; exclusive means keeping some out|inclusive 是包容的、包括在内的；exclusive 是排外的、不包括的|exclusive=exclusive means keeping some people or things out, the opposite of every child belonging or nothing extra to pay=exclusive 是排除在外的，和每个孩子都有归属或不再另付费正相反;conclusive=conclusive means proving something without doubt, not including everyone=conclusive 是确凿的，不是包容所有人|in · clu · sive|include with -de changed to -sive|把 include 的 -de 改成 -sive
@@ -631,14 +605,6 @@ const teaching = vocabularyTopic({
       "inspire",
     ),
     word(
-      "inspire inspires inspired",
-      "to give someone the wish and the ideas to do something",
-      "激励；启发",
-      "Reading her story, I felt {inspired} and decided to become a doctor.|discouraged inspected | Great teachers {inspire} their students and fill them with new ideas. | The film's idea came from real life: it was {inspired} by a true story.|discouraged inspected",
-      "discourage inspect",
-      "motivate",
-    ),
-    word(
       "encouragement",
       "words or actions that give someone confidence",
       "鼓励",
@@ -679,7 +645,6 @@ const teaching = vocabularyTopic({
       motivate|making students want to work hard;people working hard for reasons other than money;players training harder after a talk|to motivate is to make someone want to act; to discourage is to make them want to stop|motivate 是激励；discourage 是使泄气|discourage/discouraging=discourage means to make someone lose the wish to try, the opposite of making them work or train harder=discourage 是使人泄气，和让人更努力学习训练正相反;bore/boring=bore means to make someone tired of something because it is dull, not to make them want to work harder=bore 是使人厌烦，不是让人更想努力|mo · ti · vate|motive with the e dropped, then -ate|motive 去掉 e，再加 -ate
       motivation|students who don't want to study;work, travel or friends as reasons to learn;praise that makes people try harder|motivation is the wish to do something; laziness is not wanting to|motivation 是动力；laziness 是懒惰|moderation=moderation is not doing too much of something, not the wish to study or try harder=moderation 是适度，不是想学习或更努力的愿望;laziness=laziness is not wanting to work, the opposite of a reason to learn or a wish to try harder=laziness 是懒惰，和学习的理由、更努力的愿望正相反|mo · ti · va · tion|motivate with the e dropped, then -ion|motivate 去掉 e，再加 -ion
       engage|games that keep everyone interested;keeping teenagers' interest through dull lessons;a speaker who holds everyone's interest|to engage is to get and keep interest; to bore is to make people lose it|engage 是吸引；bore 是使厌烦|enrage/enraging=enrage means to make someone very angry, not to keep them interested=enrage 是激怒，不是吸引人的兴趣;bore/boring=bore means to make people lose interest, the opposite of keeping everyone interested=bore 是使人失去兴趣，和让大家保持兴趣正相反|en · gage|en + gage|en + gage
-      inspire|deciding to become a doctor after a story;filling students with new ideas;a film whose idea came from real life|to inspire is to give someone the wish and ideas to act; to discourage is to take that wish away|inspire 是激励、启发；discourage 是使泄气|discourage/discouraged=discourage means to make someone lose the wish to act, the opposite of deciding to become a doctor or being filled with ideas=discourage 是使泄气，和决定当医生或充满新想法正相反;inspect/inspected=inspect means to look at something carefully to check it, not to give someone ideas=inspect 是仔细检查，不是给人启发|in · spire|in + spire|in + spire
       encouragement|friends helping her begin to sing;words that gave confidence to try;praise that helps children feel confident|encouragement gives confidence; discouragement takes it away|encouragement 是鼓励；discouragement 是打击|discouragement=discouragement is words or events that take away confidence, the opposite of helping someone sing or try=discouragement 是使人丧失信心的话或事，和鼓励人唱歌或尝试正相反;enforcement=enforcement is making people obey a law, not giving them confidence=enforcement 是执法，不是给人信心|en · cour · age · ment|encourage + ment, keeping the e|encourage + ment，保留 e
       attentive|students listening to every word;a waiter bringing water before being asked;noticing what customers want|attentive means listening or watching carefully; inattentive means not paying attention|attentive 是专心的、周到的；inattentive 是不专心的|attractive=attractive means pleasant to look at, not listening or watching carefully=attractive 是有吸引力的、好看的，不是专心留意;inattentive=inattentive means not paying attention, the opposite of listening to every word or noticing needs=inattentive 是不专心的，和认真听每个字或留意需求正相反|at · ten · tive|attent + ive, with a double t|attent + ive，双写 t
     `,
@@ -842,30 +807,6 @@ const abstracts = vocabularyTopic({
       "concept",
     ),
     word(
-      "aspect aspects",
-      "one part or side of a situation, an idea or a problem",
-      "方面",
-      "Cost is an important {aspect} of the plan, one side we must think about. | We discussed every {aspect} of the problem, looking at it from all sides. | Music is an {aspect} of every culture, one part of its life.",
-      "aspen expectation",
-      "feature",
-    ),
-    word(
-      "factor factors",
-      "one of the things that cause or influence something",
-      "因素",
-      "Price is a key {factor} in choosing a phone: it influences what we buy. | Many {factors}, like food, sleep and stress, affect your health.|factories actors | Luck was one {factor} in her success, though hard work mattered more.",
-      "factory actor",
-      "aspect",
-    ),
-    word(
-      "feature features",
-      "an important or typical part of something; a part of the face",
-      "特点；特征；五官",
-      "The phone has some useful new {features}, such as a better camera.|futures fractures | A large garden is the main {feature} of the house, the thing everyone notices. | Her eyes are her best {feature}: they are the most beautiful part of her face.",
-      "future fracture",
-      "aspect",
-    ),
-    word(
       "dimension dimensions",
       "an aspect of a situation; a measurement such as length or width",
       "方面；维度；尺寸",
@@ -880,34 +821,12 @@ const abstracts = vocabularyTopic({
       "fieldwork homework",
     ),
     word(
-      "context contexts",
-      "the situation in which something happens, which helps you understand it",
-      "背景；语境",
-      "You can guess the word's meaning from the {context}, the sentences around it. | His words were taken out of {context}, so they sounded worse than he meant. | The events must be seen in their historical {context}, the situation of the time.",
-      "contest contact",
-    ),
-    word(
       "perspective perspectives",
       "a way of thinking about something",
       "视角；观点",
       "Try to see it from my {perspective}, the way I think about it. | The book offers a fresh {perspective} on history, a new way of looking at it. | Living abroad gave her a new {perspective} on her own country.",
       "prospect inspection",
       "approach",
-    ),
-    word(
-      "approach approaches approached approaching",
-      "a way of dealing with something; to come near",
-      "方法；接近",
-      "We need a new {approach} to teaching reading, a different way of doing it. | Winter is {approaching}: the days are getting shorter and colder.|retreating reproaching | A man {approached} me in the street and asked the way.|reproached avoided",
-      "reproach retreat",
-      "perspective",
-    ),
-    word(
-      "issue issues",
-      "a subject or a problem that people discuss",
-      "问题；议题",
-      "Climate change is a global {issue} that every country discusses. | We discussed several {issues} at the meeting, from pay to holidays.|tissues isles | Money is not the {issue}: the real problem is time.",
-      "tissue isle",
     ),
     word(
       "phenomenon phenomena",
@@ -922,6 +841,20 @@ const abstracts = vocabularyTopic({
       "种类；各种",
       "The shop sells all {kinds} of tea, from green to black. | There are two {kinds} of people: those who plan and those who don't. | Scientists have found new {kinds} of bacteria, never seen before, in the ocean.",
       "kings kinsmen",
+    ),
+    word(
+      "category categories",
+      "a group of people or things of the same kind",
+      "类别；种类",
+      "Books in the library are sorted by {category}: history, science, travel and so on. | She won the prize in the under-18 {category}. | Fruit and vegetables belong to the same food {category}.",
+      "dimension perspective",
+    ),
+    word(
+      "circumstance circumstances",
+      "the facts or the situation that affect what happens",
+      "情况；环境",
+      "Under the {circumstances}, with the roads closed by snow, we stayed at home. | He died in strange {circumstances}, and the police are asking questions. | Her family {circumstances} changed when her father lost his job.",
+      "phenomena dimensions",
     ),
   ],
   teaching: {
@@ -942,17 +875,13 @@ const abstracts = vocabularyTopic({
     notes: `
       concept|the idea of what time is;freedom as an idea hard to define;energy and force in physics|a concept is an idea of what something is; a concert is a music performance|concept 是概念；concert 是音乐会|concert/concerts=concert is a performance of music, not an idea of what something is=concert 是音乐会，不是对事物的概念;conceit/conceits=conceit is thinking too highly of yourself, not an idea in physics or about time=conceit 是自负，不是物理或时间的概念|con · cept|con + cept|con + cept
       notion|a wrong belief that girls can't do math;strange ideas like never using banks;having no idea of what she meant|a notion is an idea or belief, often not quite right; a motion is movement or a proposal|notion 是观念、想法；motion 是动作或提议|motion/motions=motion is movement or a proposal voted on in a meeting, not a belief people hold or an idea in your head=motion 是运动或会议上的动议，不是人们抱有的看法或脑中的想法;lotion/lotions=lotion is a cream you put on your skin, not an idea=lotion 是护肤乳液，不是想法|no · tion|no + tion|no + tion
-      aspect|one side of a plan to think about;looking at a problem from all sides;one part of every culture's life|an aspect is one side of something; an expectation is what you think will happen|aspect 是方面；expectation 是期望|aspen=aspen is a kind of tree, not one side of a plan or a problem=aspen 是白杨树，不是计划或问题的一个方面;expectation=expectation is what you believe will happen, not one side of a plan, a problem or a culture=expectation 是预期，不是计划、问题或文化的一个方面|as · pect|a + spect|a + spect
-      factor|price influencing what we buy;food, sleep and stress affecting health;luck as one cause of success|a factor is something that influences a result; an aspect is one side of a situation|factor 是因素；aspect 是方面|factory/factories=factory is a building where goods are made, not something that influences a result=factory 是工厂，不是影响结果的因素;actor/actors=actor is a person who performs in films and plays, not a cause of success or health=actor 是演员，不是成功或健康的原因|fac · tor|fact + or|fact + or
-      feature|a better camera on a phone;a garden everyone notices;the most beautiful part of her face|a feature is an important part of something; a fracture is a break in a bone|feature 是特点、五官；fracture 是骨折|future/futures=future is the time that is coming, not a part of a phone, a house or a face=future 是未来，不是手机、房子或脸的组成部分;fracture/fractures=fracture is a crack or break in a bone, not a useful or beautiful part=fracture 是骨折、裂缝，不是有用或好看的部分|fea · ture|feat + ure|feat + ure
       dimension|a political side as well as an economic one;the length, width and height of a room;a new side music gives a film|a dimension is a side of a situation or a measurement; a mention is a short remark about something|dimension 是方面、尺寸；mention 是提及|detention/detentions=detention is being kept in a place as a punishment, not a side of a problem or a size=detention 是被关押或留校惩罚，不是问题的方面或尺寸;mention/mentions=mention is a short remark about something, not a side of a problem or a length or width=mention 是提及，不是问题的方面或长宽|di · men · sion|di + mension, with -sion said like *shun*|di + mension，-sion 读作 *shun*
       framework|rules for protecting workers;a structure for organizing ideas;steel that holds a bridge up|a framework is a set of ideas or a supporting structure; fieldwork is research done outside|framework 是框架；fieldwork 是实地考察|fieldwork=fieldwork is research done outside an office or a laboratory, not a set of rules or a structure that holds something up=fieldwork 是实地考察，不是一套规则或支撑结构;homework=homework is school work done at home, not a set of rules or a steel structure=homework 是家庭作业，不是一套规则或钢结构|frame · work|frame + work|frame + work
-      context|the sentences around a word;words that sounded worse when taken out;the situation of the time|context is the situation around something; a contest is a competition|context 是语境、背景；contest 是比赛|contest=contest is a competition, not the sentences or the situation around something=contest 是比赛，不是周围的句子或情况;contact=contact is touching or communicating with someone, not the situation that helps you understand something=contact 是接触或联系，不是帮助理解的背景|con · text|con + text|con + text
       perspective|seeing something the way I think about it;a fresh way of looking at history;a new view of her own country|a perspective is a way of thinking about something; a prospect is a possibility in the future|perspective 是视角；prospect 是前景|prospect=prospect is something that may happen in the future, not a way of looking at something=prospect 是前景、可能性，不是看问题的角度;inspection=inspection is a careful check of something, not a way of thinking about it=inspection 是检查，不是思考的角度|per · spec · tive|per + spective, not *pro*|per + spective，不是 *pro*
-      approach|a different way of teaching reading;winter coming with shorter, colder days;a man coming up to ask the way|an approach is a way of dealing with something, and to approach is to come near; to retreat is to move back|approach 是方法、接近；retreat 是后退|reproach/reproaching/reproached=reproach means to blame or criticize someone, not a way of doing something or coming nearer=reproach 是责备，不是做事方法或靠近;retreat/retreating=retreat means to move back or away, the opposite of a new way forward or a season coming nearer=retreat 是后退离开，和新办法或季节临近正相反;avoided=avoid means to keep away from someone, the opposite of coming up to ask them the way=avoid 是避开，和走上前问路正相反|ap · proach|a double p, then -roach|双写 p，结尾是 -roach
-      issue|climate change that every country discusses;pay and holidays at a meeting;money compared with the real problem|an issue is a subject or problem people discuss; a tissue is a paper handkerchief|issue 是议题、问题；tissue 是纸巾|tissue/tissues=tissue is a soft paper handkerchief or the cells of a body, not a subject people discuss=tissue 是纸巾或身体组织，不是人们讨论的议题;isle/isles=isle is an island, not a problem or a subject=isle 是小岛，不是问题或议题|is · sue|a double s, said like *sh*|双写 s，读作 *sh*
       phenomenon|northern lights people travel to see;online shopping changing how we buy;black holes in space|a phenomenon is something that happens or exists, especially something unusual; a phantom is a ghost|phenomenon 是现象；phantom 是幽灵|pheromone/pheromones=pheromone is a chemical an animal gives off to send signals, not lights in the sky or a way of shopping=pheromone 是动物释放的信息素，不是天空的光或购物方式;phantom/phantoms=phantom is a ghost or something that is not real, not something that really happens or exists=phantom 是幽灵或虚幻之物，不是真实发生或存在的东西|phe · nom · e · non|ph said like f, ending in -on, with phenomena in the plural|ph 读作 f，以 -on 结尾，复数是 phenomena
       kinds|green and black tea;people who plan and people who don't;bacteria never seen before|kinds are types of something; kings are rulers|kinds 是种类；kings 是国王|kings=kings are male rulers of countries, not types of tea, people or bacteria=kings 是国王，不是茶、人或细菌的种类;kinsmen=kinsmen are members of your family, not types of something=kinsmen 是亲属，不是种类|kinds|kind + s|kind + s
+      category|books sorted into history and science;a prize for under-18s;fruit and vegetables in one food group|a category is a group of things of the same kind; a dimension is a size or a side of something|category 是类别；dimension 是尺寸、方面|dimension=a dimension is a size or a side of a problem, not a group of things of one kind=dimension 是尺寸或方面，不是同类事物的一组;perspective=a perspective is a way of seeing things, not a group that books or prizes are sorted into=perspective 是看问题的角度，不是分类|cat · e · go · ry|cate + gory|cate + gory
+      circumstance|staying home with the roads closed;a strange death the police ask about;a father who lost his job|circumstances are the facts and the situation around what happens; phenomena are things that happen in nature or society|circumstance 是情况、环境；phenomenon 是现象|phenomenon/phenomena=phenomena are things seen happening in nature, not the situation that made us stay home=phenomenon 是现象，不是导致某事的情况;dimension/dimensions=dimensions are sizes or sides of something, not the facts around a death or a family's life=dimension 是尺寸或方面，不是周围的情况|cir · cum · stance|circum + stance|circum + stance
     `,
   },
 });

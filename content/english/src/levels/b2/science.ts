@@ -164,13 +164,6 @@ const organs = vocabularyTopic({
       "tissue hormone",
     ),
     word(
-      "tissue tissues",
-      "the material that the parts of animals and plants are made of; a paper handkerchief",
-      "组织；纸巾",
-      "Muscle {tissue} is made of millions of tiny cells. | The doctor took a small piece of {tissue} from the skin for tests. | Have you got a {tissue}? My nose is running.",
-      "organ hormone",
-    ),
-    word(
       "kidney kidneys",
       "one of the two organs that clean the blood and make urine",
       "肾；肾脏",
@@ -262,7 +255,6 @@ const organs = vocabularyTopic({
     },
     notes: `
       organ|the heart pumping blood;the lungs you breathe with;the liver and brain with their own jobs|an organ is a body part with a special job; tissue is the material parts are made of|organ 是器官；tissue 是组织|tissue/tissues=tissue is the material body parts are made of, not a part with its own job=tissue 是构成器官的材料，不是有专门功能的部位;hormone/hormones=a hormone is a chemical, not a part that pumps or breathes=hormone 是化学物质，不是泵血或呼吸的部位|or · gan|-gan at the end, not *organize*|结尾是 -gan，不要写成 *organize*
-      tissue|cells that make up muscle;a small piece of skin for tests;something for a running nose|tissue is the material body parts are made of, or a paper handkerchief; an organ is a part with a job|tissue 是组织或纸巾；organ 是器官|organ=an organ is a whole body part, not the material of muscle or skin, nor something for your nose=organ 是整个器官，不是肌肉或皮肤的材料，也不是擦鼻子的东西;hormone=a hormone is a chemical, not cells, skin or paper=hormone 是化学物质，不是细胞、皮肤或纸|tis · sue|a double s, and -ue at the end|双写 s，以 -ue 结尾
       kidney|cleaning blood and making urine;giving one and keeping the other;stones where urine is made|the kidneys clean blood and make urine; the liver breaks down poisons|kidney 是肾；liver 是肝|liver/livers=the liver cleans blood but does not make urine, and you have only one=liver 能净化血液但不产生尿，而且人只有一个肝;heart/hearts=the heart pumps blood, does not make urine, and you have only one=heart 负责泵血，不产生尿，人也只有一颗心|kid · ney|kid + ney, -ey at the end|kid + ney，以 -ey 结尾
       liver|the organ that breaks down alcohol;the largest organ inside the body;making bile to digest fat|the liver breaks down poisons and makes bile; the kidneys make urine|liver 是肝；kidney 是肾|kidney=the kidneys make urine, not bile, and they are not the largest organ=kidney 产生尿，不产生胆汁，也不是最大的器官;heart=the heart pumps blood, and does not break down alcohol or make bile=heart 负责泵血，不分解酒精，也不产生胆汁|liv · er|live + r|live + r
       spine|back pain after a fall;bones down the middle of the back;sitting up straight|the spine is the row of bones in your back; the skeleton is all your bones|spine 是脊柱；skeleton 是全身骨骼|skeleton=the skeleton is all your bones, not the one row down your back=skeleton 是全身骨头，不是背部那一列;liver=the liver is an organ in your belly, not bones in your back=liver 是腹部的器官，不是背部的骨头|spine|i-e, as in *line*|i-e 的拼法，和 *line* 一样
@@ -695,49 +687,6 @@ const scienceVerbs = vocabularyTopic({
       "illustrate",
     ),
     word(
-      "illustrate illustrates illustrated illustrating",
-      "to explain something with an example; to add pictures to a book",
-      "说明；配插图",
-      "The book is {illustrated} with photos on every page.|monitored simulated | This example {illustrates} the problem clearly.|monitors simulates | Let me {illustrate} my point with a story.",
-      "monitor simulate",
-      "demonstrate",
-    ),
-    word(
-      "determine determines determined determining",
-      "to find out the facts about something; to decide or control what happens",
-      "确定；决定",
-      "Tests will {determine} the cause of death. | Your genes partly {determine} how tall you will be. | Scientists are trying to {determine} the exact age of the rock.",
-      "monitor simulate",
-    ),
-    word(
-      "indicate indicates indicated indicating",
-      "to show that something is probably true; to point to something",
-      "表明；指出",
-      "Early results {indicate} that the treatment works. | Please {indicate} your answer with a tick in the box. | A red light {indicates} danger.|simulates monitors",
-      "simulate monitor",
-    ),
-    word(
-      "reveal reveals revealed revealing",
-      "to make known something that was secret or hidden",
-      "揭示；透露",
-      "The tests {revealed} a small tumor that no one knew about.|confirmed simulated | She refused to {reveal} her age: it was her secret. | The report {revealed} serious mistakes that had been hidden.|confirmed simulated",
-      "confirm simulate",
-    ),
-    word(
-      "confirm confirms confirmed confirming",
-      "to show or say that something is definitely true or will definitely happen",
-      "证实；确认",
-      "Please {confirm} your booking by email. | The tests {confirmed} that she had the virus, as the doctor had thought.|denied simulated | Can you {confirm} the time of the meeting? Is it still at ten?",
-      "deny simulate",
-    ),
-    word(
-      "establish establishes established establishing",
-      "to start a company or an organization; to show that something is true",
-      "建立；确立；证实",
-      "The school was {established} in 1890 and is still open today.|estimated abolished | Scientists have {established} a link between sleep and memory.|estimated abolished | We need to {establish} the facts first.",
-      "estimate abolish",
-    ),
-    word(
       "assess assesses assessed assessing",
       "to judge the amount, value or quality of something",
       "评估；评定",
@@ -772,6 +721,27 @@ const scienceVerbs = vocabularyTopic({
       "The computer {simulates} a flight, so pilots can train safely.|stimulates illustrates | The game {simulates} real driving, so you feel as if you are on a real road.|stimulates illustrates | Scientists {simulated} the spread of the virus on a computer.|stimulated illustrated",
       "stimulate illustrate",
     ),
+    word(
+      "combine combines combined combining",
+      "to join or mix two or more things together",
+      "结合；混合",
+      "{Combine} the flour and the eggs in a bowl.|Detect Assess | The two companies {combined} to form a bigger one.|detected monitored | Hydrogen {combines} with oxygen to make water.|detects monitors",
+      "detect monitor",
+    ),
+    word(
+      "react reacts reacted reacting",
+      "to act or feel in answer to something; to change when mixed with another substance",
+      "反应",
+      "How did she {react} when you told her the news?|detect assess | Iron {reacts} with water and air to form rust.|detects monitors | He {reacted} angrily to the question.|detected simulated",
+      "detect simulate",
+    ),
+    word(
+      "expand expands expanded expanding",
+      "to become bigger or to make something bigger",
+      "扩大；膨胀",
+      "Metals {expand} when they get hot.|detect assess | The company plans to {expand} into Asia next year.|monitor simulate | The city has {expanded} quickly, with new homes built every year.|detected monitored",
+      "detect monitor",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -790,17 +760,14 @@ const scienceVerbs = vocabularyTopic({
     },
     notes: `
       demonstrate|showing how a microscope works;marching against a war;results showing a drug works|to demonstrate is to show clearly how something works or that it is true; to simulate is to copy a real situation|demonstrate 是演示、证明；simulate 是模拟|simulate/simulated=simulate means to copy a real situation, not to show how a microscope works or to march=simulate 是模拟真实情境，不是演示显微镜或游行;detect/detected=detect means to notice something hidden, not to teach, march or show that a drug works=detect 是察觉隐藏的东西，不是教学、游行或证明药效|dem · on · strate|demon + strate|demon + strate
-      illustrate|photos on every page;an example that shows a problem;a story to make a point|to illustrate is to explain with an example or add pictures; to simulate is to copy a real situation|illustrate 是举例说明、配插图；simulate 是模拟|monitor/monitored/monitors=monitor means to watch over time, not to add pictures or explain with an example=monitor 是长期监测，不是配图或举例;simulate/simulated/simulates=simulate means to copy a real situation, not to add photos or explain a point with a story=simulate 是模拟真实情境，不是配图或用故事说明|il · lus · trate|il + lus + trate, with a double l|il + lus + trate，双写 l
-      determine|finding the cause of death;genes controlling height;finding the age of a rock|to determine is to find out the facts or to control what happens; to monitor is to watch over time|determine 是确定、决定；monitor 是监测|monitor=monitor means to watch something over time, not to find the cause or control how tall you grow=monitor 是长期观察，不是查明原因或决定身高;simulate=simulate means to copy a real situation, not to find out a cause or an age=simulate 是模拟，不是查明原因或年龄|de · ter · mine|de + termine, ending in -ine|de + termine，以 -ine 结尾
-      indicate|early results suggesting a treatment works;a tick in a box;a red light meaning danger|to indicate is to show or point to something; to simulate is to copy a situation|indicate 是表明、指出；simulate 是模拟|simulate/simulates=simulate means to copy a real situation, not to show something is probably true or point to an answer=simulate 是模拟，不是表明或指出答案;monitor/monitors=monitor means to watch over time, not to show an answer or a meaning=monitor 是长期监测，不是表示答案或含义|in · di · cate|in + di + cate|in + di + cate
-      reveal|a tumor no one knew about;an age kept secret;mistakes that had been hidden|to reveal is to make known something hidden; to confirm is to show that something already believed is true|reveal 是揭示；confirm 是证实|confirm/confirmed=confirm means to show that what people already thought is true, but no one knew about this or it was hidden=confirm 是证实已有的看法，而这里无人知晓或被隐藏;simulate/simulated=simulate means to copy a real situation, not to make a secret known=simulate 是模拟，不是揭露秘密|re · veal|re + veal, with ea|re + veal，是 ea
-      confirm|a booking checked by email;tests matching what the doctor thought;a meeting time checked|to confirm is to show or say that something is definitely true; to deny is to say it is not|confirm 是确认；deny 是否认|deny/denied=deny means to say something is not true, but the tests matched what the doctor thought=deny 是否认，而检测结果与医生的判断一致;simulate/simulated=simulate means to copy a situation, not to say a booking or a time is definite=simulate 是模拟，不是确认预订或时间|con · firm|con + firm|con + firm
-      establish|a school started in 1890;a link between sleep and memory;facts found first|to establish is to start something or show it is true; to abolish is to end it|establish 是建立、确立；abolish 是废除|estimate/estimated=estimate means to guess an amount, not to start a school or prove a link=estimate 是估计数量，不是建校或证实联系;abolish/abolished=abolish means to end something officially, but the school is still open=abolish 是正式废除，而学校至今还开着|es · tab · lish|e + stab + lish|e + stab + lish
       assess|a patient's condition judged serious;reading skills given a score;damage judged after a flood|to assess is to judge the amount or quality of something; to access is to get into something|assess 是评估；access 是进入、获取|access/accessed/accesses=access means to get into a place or system, not to judge how serious or how good something is=access 是进入或获取，不是判断严重程度或水平;assist/assisted/assists=assist means to help, not to judge or give a score=assist 是帮助，不是评估或打分|as · sess|a double s twice|两组双写 s
       identify|a thief named from a video;the name of a bird;the gene behind a disease|to identify is to recognize and name; to illustrate is to explain with an example|identify 是识别；illustrate 是举例说明|illustrate/illustrated=illustrate means to explain with an example or pictures, not to recognize and name=illustrate 是举例或配图，不是认出并说出名字;simulate/simulated=simulate means to copy a real situation, not to recognize a person or a bird=simulate 是模拟，不是认出人或鸟|i · den · ti · fy|identi + fy; y becomes i in *identified*|identi + fy；*identified* 里 y 变成 i
       detect|cancer found before you feel ill;smells we cannot notice;anger heard in a voice|to detect is to notice something hard to see, hear or smell; to protect is to keep safe|detect 是察觉、检测出；protect 是保护|protect/protected=protect means to keep safe, not to notice something hidden=protect 是保护，不是察觉隐藏的东西;deflect/deflected=deflect means to make something change direction, not to notice it=deflect 是使改变方向，不是察觉|de · tect|de + tect|de + tect
       monitor|a heart rate checked all night;pollution checked every day;ice checked every week|to monitor is to watch something over time; to mentor is to advise and help someone|monitor 是监测；mentor 是指导|mentor/mentors=mentor means to advise a younger person, not to check a heart rate, pollution or ice=mentor 是指导晚辈，不是检测心率、污染或冰层;simulate/simulates=simulate means to copy a situation, not to keep checking a real one=simulate 是模拟，不是持续检查真实的东西|mon · i · tor|-or at the end|以 -or 结尾
       simulate|a flight for pilots to train;driving that feels like a real road;the spread of a virus on a computer|to simulate is to create a situation like a real one; to stimulate is to make something more active|simulate 是模拟；stimulate 是刺激、激发|stimulate/stimulates/stimulated=stimulate means to make something more active, not to copy a real situation=stimulate 是使更活跃，不是模拟真实情境;illustrate/illustrates/illustrated=illustrate means to explain with examples or pictures, not to create something that feels real=illustrate 是举例或配图，不是创造逼真的情境|sim · u · late|sim + u + late, with no t after the s|sim + u + late，s 后面没有 t
+      combine|mixing flour and eggs;two companies becoming one;hydrogen and oxygen making water|to combine is to join or mix things; to detect is to notice something hidden|combine 是结合、混合；detect 是察觉|detect/Detect/detected/detects=to detect is to notice something hidden, not to mix or join things=detect 是察觉，不是混合或结合;assess/Assess=to assess is to judge something, not to mix flour and eggs=assess 是评估，不是混合;monitor/monitored/monitors=to monitor is to watch something over time, not to join together=monitor 是监测，不是结合|com · bine|com + bine|com + bine
+      react|hearing the news;iron forming rust;answering a question angrily|to react is to act or change in answer to something; to detect is to notice something|react 是反应；detect 是察觉|detect/detected/detects=to detect is to notice something hidden, not to answer news or a question=detect 是察觉，不是对消息或问题作出反应;assess=to assess is to judge something, not to show a feeling about news=assess 是评估，不是对消息的反应;monitor/monitors=to monitor is to watch over time, not to change into rust=monitor 是监测，不是生锈;simulate/simulated=to simulate is to copy a real situation, not to answer angrily=simulate 是模拟，不是生气地回应|re · act|re + act|re + act
+      expand|metals getting hot;a company going into Asia;a city with new homes every year|to expand is to become bigger; to detect is to notice something|expand 是扩大、膨胀；detect 是察觉|detect/detected=to detect is to notice something hidden, not to get bigger=detect 是察觉，不是变大;assess=to assess is to judge something, not to grow when hot=assess 是评估，不是受热膨胀;monitor/monitored=to monitor is to watch over time, not to grow bigger=monitor 是监测，不是扩大;simulate=to simulate is to copy a real situation, not to grow into new places=simulate 是模拟，不是扩张|ex · pand|ex + pand|ex + pand
     `,
   },
 });
@@ -1363,14 +1330,6 @@ const risk = vocabularyTopic({
       "harmful",
     ),
     word(
-      "harmful",
-      "causing harm or damage",
-      "有害的",
-      "Sugar is {harmful} to your teeth: it causes holes. | {Harmful} chemicals were found in the water, so no one may drink it. | The sun's rays can be {harmful}, so wear sun cream.",
-      "harmless helpful",
-      "hazardous",
-    ),
-    word(
       "harmless",
       "not able to cause harm",
       "无害的",
@@ -1448,7 +1407,6 @@ const risk = vocabularyTopic({
       precaution|smoke alarms against fire;gloves when using chemicals;helmets and fences for workers|a precaution is something done to prevent danger; a hazard is a danger|precaution 是预防措施；hazard 是危险|hazard/hazards=a hazard is a danger, not something you take or wear to stay safe=hazard 是危险，不是为安全而采取或穿戴的东西;contamination/contaminations=contamination is making something dirty, not a way to stay safe=contamination 是污染，不是保证安全的办法|pre · cau · tion|pre + caution|pre + caution
       safeguard|laws keeping children safe online;passwords against thieves;rules that protect workers' rights|to safeguard is to protect; to expose is to put in danger|safeguard 是保护；expose 是使暴露|contaminate=contaminate means to make dirty or poisonous, not to keep safe=contaminate 是污染，不是保护;expose=expose means to put in danger, but here things are kept safe=expose 是使暴露在危险中，而这里是在保护|safe · guard|safe + guard, one word|safe + guard，连写成一个词
       hazardous|waste that must be stored safely;icy roads in winter;smoking and health|hazardous means dangerous; harmless means safe|hazardous 是危险的；harmless 是无害的|harmless=harmless means safe, but this must be stored safely or is dangerous=harmless 是无害的，而这里要妥善存放或很危险;careless=careless describes a person who is not careful, not waste, roads or smoking=careless 形容不小心的人，不是废物、道路或吸烟|haz · ard · ous|hazard + ous, with one z|hazard + ous，一个 z
-      harmful|sugar that causes holes;water no one may drink;the sun's rays|harmful means causing damage; harmless means safe|harmful 是有害的；harmless 是无害的|harmless=harmless means safe, but here there are holes, banned water and sun cream=harmless 是无害的，而这里有蛀牙、禁饮的水和防晒霜;helpful=helpful means useful, not causing damage=helpful 是有用的，不是有害的|harm · ful|harm + ful, one l|harm + ful，一个 l
       harmless|a snake whose bite can't hurt;a joke that hurt nobody;bacteria that are good for you|harmless means unable to cause harm; harmful means causing harm|harmless 是无害的；harmful 是有害的|harmful=harmful means causing damage, but nothing here can hurt you=harmful 是有害的，而这里没有东西会伤人;lethal=lethal means able to kill, but nobody was hurt=lethal 是致命的，而这里没人受伤|harm · less|harm + less, a double s|harm + less，双写 s
       lethal|poison that kills in small doses;a dose that killed him;a virus that kills birds|lethal means able to cause death; harmless means safe|lethal 是致命的；harmless 是无害的|harmless=harmless means safe, but this poison, dose and virus kill=harmless 是无害的，而这里的毒药、剂量和病毒都能致死;legal=legal means allowed by law, not able to kill=legal 是合法的，不是致命的|le · thal|th in the middle, said like *the*|中间是 th，读音同 *the* 里的 th
       fatal|an accident where two died;a mistake that ended a career;a disease few survive|fatal means causing death or failure; final means last|fatal 是致命的；final 是最后的|harmless=harmless means safe, but people died or a career ended=harmless 是无害的，而这里有人丧命或事业终结;final=final means last, not causing death or failure=final 是最后的，不是致命或导致失败|fa · tal|fate drops its e and adds -al|fate 去掉 e 加 -al

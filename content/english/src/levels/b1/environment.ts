@@ -83,6 +83,14 @@ const environment = vocabularyTopic({
       "The city has a good bus {system}, so we don't need a car. | Our computer {system} stopped working this morning. | The heart pumps blood around the body through a {system} of tubes.",
       "resource fuel",
     ),
+    word(
+      "agriculture",
+      "the science or work of farming",
+      "农业",
+      "{Agriculture} uses about 70% of the world's fresh water. | Most people in the region work in {agriculture}, growing rice and keeping pigs. | Modern {agriculture} depends on machines such as tractors and combine harvesters.",
+      "famine architecture",
+      "agricultural",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -109,6 +117,7 @@ const environment = vocabularyTopic({
       extinction|hunted tigers;the dinosaurs;only fifty birds left|extinction is when none of a kind of animal are left; pollution is dirt in the air, water or land|extinction 是灭绝；pollution 是污染|pollution=pollution is dirt in the air and water, not the end of a kind of animal=pollution 是污染，不是一种动物的灭绝;coal=coal is a black rock that is burned for heat, not the end of the dinosaurs=coal 是煤，不是恐龙的消亡|in danger of extinction · face extinction|*extinction* comes from *extinct*: ex · tinc · tion|*extinction* 来自 *extinct*：ex · tinc · tion
       petrol|a garage and a car;a car better for the air;a price going up|petrol is the liquid that makes a car go; coal is a black rock burned for heat|petrol 是汽油；coal 是煤|coal=coal is a black rock burned for heat, and cars do not run on it=coal 是煤，汽车不烧煤;trash=trash is things you throw away, not something a car uses to go=trash 是垃圾，不是汽车用来跑的东西|buy petrol · run out of petrol|British *petrol* is American *gas* or *gasoline*|英式 *petrol* 在美式英语里叫 *gas* 或 *gasoline*
       system|buses in a city;a computer that stopped;blood through tubes|a system is a set of parts that work together; a resource is something useful that people use|system 是系统；resource 是资源|resource=a resource is something useful like water or oil, not a set of buses that work together=resource 是资源，不是一套配合运行的公交;fuel=fuel is what is burned to make power, not a set of parts that work together=fuel 是燃料，不是协同工作的一套部件|a bus system · a computer system|*system* has y after the s: s · y · s · t · e · m|*system* 的 s 后面是 y
+      agriculture|fresh water used for farming;work growing rice and keeping pigs;tractors and combine harvesters|agriculture is the work of farming; architecture is the design of buildings|agriculture 是农业；architecture 是建筑设计|famine=famine is a long lack of food, not the work of farming that people do or that uses water and machines=famine 是长期缺粮，不是人们从事、需要用水和机器的农业;architecture=architecture is the design of buildings, not growing crops or keeping animals=architecture 是建筑设计，不是种庄稼或养牲口|ag · ri · cul · ture|-ture at the end, said like *cher*|结尾是 -ture，读作 *cher*
     `,
   },
 });
@@ -203,6 +212,14 @@ const living = vocabularyTopic({
       "The {wildfire} burned for two weeks. | Hot, dry weather makes {wildfires} that burn through forests more likely.|floods droughts | Firefighters fought the {wildfire} with water from planes.",
       "flood drought",
     ),
+    word(
+      "cattle",
+      "cows and bulls kept on a farm",
+      "牛（总称）",
+      "The {cattle} graze in the fields all summer. | He raises {cattle} for beef. | A herd of {cattle} blocked the road.",
+      "crops poultry",
+      "livestock dairy",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -231,6 +248,7 @@ const living = vocabularyTopic({
       creature|an octopus moving with eight arms;tiny living things in the soil;sea animals caught in bags|a creature is any living thing that can move; a species is a whole kind|creature 是能动的生物；species 是一个物种|species=species is a whole kind of living thing, not one animal that moves=species 是一整个物种，不是一只会动的动物;plant/plants=plant is a living thing that cannot move, such as a tree=plant 是不能移动的生物，比如树|crea · ture|-ture at the end, said like *cher*|结尾 -ture 读作 *cher*
       drought|months with no rain;a summer without rain;rivers drying up|a drought is a long time with little or no rain; a flood is too much water|drought 是干旱；flood 是洪水|flood/Floods=flood is too much water covering the land, the opposite of no rain=flood 是水淹土地，正好和不下雨相反;wildfire/Wildfires=wildfire is a fire in a forest, not a long time with no rain=wildfire 是森林里的火，不是长期不下雨|drought|-ought said like *out*|-ought 读作 *out*
       wildfire|two weeks of burning;fires through forests in hot weather;water from planes|a wildfire is a fire that spreads through forests or grass; a drought is dry weather that can cause one|wildfire 是野火；drought 是干旱|flood/floods=flood is water covering the land, not fire spreading through forests=flood 是洪水淹地，不是蔓延的火;drought/droughts=drought is a long time with no rain, not a fire that burns=drought 是长期不下雨，不是燃烧的火|wild · fire|wild + fire, one word|wild 加 fire，写成一个词
+      cattle|animals grazing in the fields all summer;animals raised for beef;a herd blocking the road|cattle are cows and bulls; poultry are chickens and ducks|cattle 是牛；poultry 是鸡鸭等家禽|crops=crops are plants grown in fields, which cannot graze, be raised for beef or block a road as a herd=crops 是田里种的植物，不会吃草，不产牛肉，也不会成群挡路;poultry=poultry are chickens and ducks, which are not raised for beef and do not move in herds=poultry 是鸡鸭等家禽，不产牛肉，也不成群结队地走|cat · tle|the double t, and -le at the end|双写 t，结尾是 -le
     `,
   },
 });
@@ -644,6 +662,13 @@ const weather = vocabularyTopic({
       "A light, cool {breeze} came from the sea. | The leaves moved gently in the {breeze}. | Gentle {breezes} kept us cool.|hurricanes showers",
       "hurricane shower",
     ),
+    word(
+      "greenhouse",
+      "describing gases, such as carbon dioxide, that trap heat around the earth; a glass building for growing plants",
+      "温室（的）",
+      "Carbon dioxide is a {greenhouse} gas. | {Greenhouse} gases trap heat in the atmosphere. | She grows tomatoes in a {greenhouse} behind her house.|warehouse glacier",
+      "warehouse glacier",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -671,6 +696,7 @@ const weather = vocabularyTopic({
       tsunami|a huge wave washing away villages;a wave caused by an earthquake under the sea;giant waves across the ocean|a tsunami is a giant wave caused by an earthquake; a hurricane is a storm of wind|tsunami 是海啸巨浪；hurricane 是飓风|hurricane/hurricanes/Hurricanes=hurricane is a storm of strong winds, not a giant wave caused by an earthquake=hurricane 是强风暴，不是地震引起的巨浪;earthquake/earthquakes/Earthquakes=earthquake is shaking ground that can cause the wave, not the wave itself=earthquake 是引起巨浪的地震，不是巨浪本身|tsu · na · mi|a silent t at the start: *soo-NAH-mee*|开头 t 不发音
       rainfall|very little in a dry area;200 millimeters of rain this year;a whole month that caused floods|rainfall is the amount of rain in a place; a shower is one short rain|rainfall 是降雨量；shower 是阵雨|shower/Shower=shower is one short rain, not the amount of rain over months=shower 是一阵短雨，不是几个月的雨量;forecast/Forecast=forecast says what weather will come, not how much rain has fallen=forecast 是预报将来的天气，不是已经下了多少雨|rain · fall|rain + fall, no plural|rain 加 fall，没有复数
       breeze|a light, cool wind from the sea;leaves moving gently;gentle winds that kept us cool|a breeze is a light, gentle wind; a hurricane is a terrible storm|breeze 是微风；hurricane 是飓风|hurricane/hurricanes=hurricane is a terrible storm with huge winds, not a light gentle wind=hurricane 是带狂风的可怕风暴，不是轻柔的风;shower/showers=shower is a short rain, not a light wind=shower 是一阵短雨，不是微风|breeze|ee said long, and z said like z|ee 读长音
+      greenhouse|carbon dioxide as a kind of gas;gases trapping heat in the atmosphere;tomatoes grown in a building behind a house|a greenhouse gas traps heat around the earth; a glacier is a mass of ice|greenhouse 气体在地球周围吸住热量；glacier 是一大片冰|warehouse=warehouse is a big building for storing goods, not a glass house for plants or a word for heat-trapping gases=warehouse 是存放货物的大仓库，不是种植物的玻璃房，也不用来形容吸热气体;glacier=glacier is a huge mass of slow-moving ice, not a glass building or a kind of gas=glacier 是缓慢移动的巨大冰体，不是玻璃房，也不是一类气体|green · house|green + house, written as one word|green + house，合写成一个词
     `,
   },
 });

@@ -344,13 +344,6 @@ const language = vocabularyTopic({
       "pronunciation interpreter",
     ),
     word(
-      "pronunciation",
-      "the way a word is said",
-      "发音",
-      "Her {pronunciation} is almost perfect: when she speaks English, she sounds like a native. | English {pronunciation} doesn't always follow the spelling. | Listen and repeat to improve your {pronunciation}.",
-      "punctuation jargon",
-    ),
-    word(
       "translation translations",
       "words that have been changed from one language into another",
       "翻译；译文",
@@ -398,7 +391,6 @@ const language = vocabularyTopic({
       proverb|an old saying that practice makes perfect;short sayings that pass on old wisdom;Chinese sayings quoted as advice|a proverb is a short saying that gives advice; grammar is the rules of a language|proverb 是给人忠告的谚语；grammar 是语言规则|grammar/grammars=grammar is the rules for putting words together, not a short saying that gives advice=grammar 是组词成句的规则，不是给人忠告的简短俗语;vocabulary/vocabularies=vocabulary is all the words a person or a language has, not one wise saying=vocabulary 是一个人或一种语言的全部词汇，不是一句智慧的俗语|prov · erb|pro + verb, with o as in *hot*|pro + verb，o 读作 *hot* 里的 o
       fluency|speaking French easily and well;easy English required for a job;reading aloud to speak more smoothly|fluency is speaking a language easily; jargon is the special words of a job|fluency 是说话流利；jargon 是行业术语|jargon=jargon is the special words of a job, not the ability to speak a language easily=jargon 是行业术语，不是说话流利的能力;slang=slang is informal words, not an ability that a job requires or reading improves=slang 是随意的口语词，不是工作要求、朗读能提高的能力|flu · en · cy|flu + ency, with -cy at the end|flu + ency，结尾是 -cy
       vocabulary|hundreds of new words met by reading widely;children's growing number of words;a word not among the ones someone knows|vocabulary is all the words you know; pronunciation is how you say them|vocabulary 是你认识的全部词；pronunciation 是读音|pronunciation/pronunciations=pronunciation is how words are said, not the number of words you know or meet in books=pronunciation 是词的读法，不是你认识或在书里遇到的词的数量;interpreter/interpreters=interpreter is a person who translates speech, not the words someone knows=interpreter 是做口译的人，不是一个人认识的词|vo · cab · u · lar · y|-ary at the end, with u in the middle|结尾是 -ary，中间是 u
-      pronunciation|speaking English like a native;the way English words sound compared with their spelling;listening and repeating|pronunciation is how words sound; punctuation is commas and full stops in writing|pronunciation 是读音；punctuation 是书面上的标点|punctuation=punctuation is commas and full stops in writing, not the way words sound when you speak or listen=punctuation 是书面标点，不是说话和听时词的读音;jargon=jargon is the special words of a job, not how words sound=jargon 是行业术语，不是词的读音|pro · nun · ci · a · tion|*nun* in the middle, without the o of *pronounce*|中间是 *nun*，没有 *pronounce* 里的 o
       translation|a novel read in another language;every page of a website in ten languages;meaning lost between languages|a translation is words changed into another language; pronunciation is how words are said|translation 是译成另一种语言的文字；pronunciation 是读音|pronunciation/pronunciations=pronunciation is how words are said, not a text changed into another language=pronunciation 是词的读法，不是译成别的语言的文字;fluency/fluencies=fluency is speaking a language easily, not a version of a text in another language=fluency 是说话流利，不是文字的另一种语言版本|trans · la · tion|trans + lation, with -tion said like *shun*|trans + lation，-tion 读作 *shun*
       interpreter|a person a president speaks through;a person a court provides for a witness;people turning each sentence into another language as it is spoken|an interpreter is a person who translates speech; an idiom is a phrase|interpreter 是口译员；idiom 是习语|idiom/idioms=idiom is a phrase with a special meaning, not a person who speaks for someone in another language=idiom 是有特殊含义的短语，不是用另一种语言替人说话的人;editor/editors=editor is a person who checks and corrects writing, not one who turns speech into another language as it is spoken=editor 是审改文字的人，不是把话即时译成另一种语言的人|in · ter · pret · er|interpret + er, with no double letters|interpret + er，没有双写字母
       multilingual|a country with four official languages;hotel staff helping guests in six languages;children switching between languages|multilingual means using several languages; monolingual means using only one|multilingual 是使用多种语言的；monolingual 是只用一种语言的|monolingual=monolingual means using only one language, the opposite of four, six or several languages=monolingual 是只用一种语言的，和四种、六种或多种语言正相反;multiple=multiple means many, but it does not describe a person, a country or staff using languages=multiple 是多个的，但不能形容人、国家或员工会说多种语言|mul · ti · lin · gual|multi + lingual, with -gual said like *gwul*|multi + lingual，-gual 读作 *gwul*
@@ -644,14 +636,6 @@ const heritage = vocabularyTopic({
       "inhibit prohibit",
       "collection",
     ),
-    word(
-      "collection collections",
-      "a group of objects of the same kind brought together",
-      "收藏品；收集",
-      "The museum has a fine {collection} of Chinese pottery, gathered over a hundred years. | He has a huge stamp {collection}: more than 5,000 stamps in forty albums. | The library's {collections} of old books and maps are open to the public.|corrections connections",
-      "correction connection",
-      "archive",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -680,7 +664,6 @@ const heritage = vocabularyTopic({
       craftsman|a table made by hand;an old wooden roof repaired by hand;furniture carved from oak|a craftsman makes things by hand; a draftsman draws plans|craftsman 是手艺人；draftsman 是绘图员|draftsman/draftsmen=draftsman draws plans and technical drawings, not someone who makes things with their hands=draftsman 是画图纸的人，不是动手制作东西的人;salesman/salesmen=salesman sells things, he does not make them by hand=salesman 是卖东西的人，不亲手制作|crafts · man|craft + s + man, and craftsmen in the plural|craft + s + man，复数是 craftsmen
       craftsmanship|joints in old furniture that fit perfectly;every carved detail;cheap modern furniture that falls apart|craftsmanship is skill in making things; craftiness is skill in tricking people|craftsmanship 是手艺；craftiness 是狡猾|championship=championship is a sports competition, not skill in making furniture=championship 是锦标赛，不是做家具的技艺;craftiness=craftiness is cleverness in tricking people, not skill in making things well=craftiness 是骗人的狡猾，不是把东西做好的技艺|crafts · man · ship|craftsman + ship|craftsman + ship
       exhibit|young artists' work in the main hall for visitors;photos in Paris that thousands came to see;old and fragile objects not to be touched|to exhibit is to show objects in public; to prohibit is to forbid something|exhibit 是展出；prohibit 是禁止|inhibit/inhibits/inhibited=inhibit means to stop something from happening, not to show work to visitors=inhibit 是抑制，不是向观众展出作品;prohibit/prohibits/prohibited=prohibit means to forbid something, the opposite of showing it to people=prohibit 是禁止，和给人展示正相反;exhibitions=exhibition is a whole show, not one object you could touch=exhibition 是整场展览，不是可以触摸的单件展品;inhibitions=inhibitions are feelings that stop you acting freely, not objects in a museum=inhibitions 是让人放不开的心理顾虑，不是博物馆里的物品|ex · hib · it|a silent h after ex-|ex 后面有个不发音的 h
-      collection|Chinese pottery gathered over a hundred years;5,000 stamps in forty albums;old books and maps open to the public|a collection is a group of objects kept together; a connection is a link between things|collection 是收藏品；connection 是联系|correction/corrections=correction is a change that fixes a mistake, not a group of objects kept together=correction 是改正错误，不是收在一起的一批物品;connection/connections=connection is a link between things, not a group of pottery, stamps or books=connection 是事物之间的联系，不是一批陶器、邮票或书|col · lec · tion|a double l, then -tion|双写 l，结尾是 -tion
     `,
   },
 });

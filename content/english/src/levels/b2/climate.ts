@@ -23,13 +23,6 @@ const climate = vocabularyTopic({
   prerequisites: ["b1-words-weather-and-climate"],
   words: [
     word(
-      "greenhouse",
-      "describing gases, such as carbon dioxide, that trap heat around the earth; a glass building for growing plants",
-      "温室（的）",
-      "Carbon dioxide is a {greenhouse} gas. | {Greenhouse} gases trap heat in the atmosphere. | She grows tomatoes in a {greenhouse} behind her house.|warehouse glacier",
-      "warehouse glacier",
-    ),
-    word(
       "fossil fossils",
       "the remains of a very old animal or plant kept in rock; also said of fuels such as coal, oil and gas",
       "化石",
@@ -123,7 +116,6 @@ const climate = vocabularyTopic({
       ),
     },
     notes: `
-      greenhouse|carbon dioxide as a kind of gas;gases trapping heat in the atmosphere;tomatoes grown in a building behind a house|a greenhouse gas traps heat around the earth; a glacier is a mass of ice|greenhouse 气体在地球周围吸住热量；glacier 是一大片冰|warehouse=warehouse is a big building for storing goods, not a glass house for plants or a word for heat-trapping gases=warehouse 是存放货物的大仓库，不是种植物的玻璃房，也不用来形容吸热气体;glacier=glacier is a huge mass of slow-moving ice, not a glass building or a kind of gas=glacier 是缓慢移动的巨大冰体，不是玻璃房，也不是一类气体|green · house|green + house, written as one word|green + house，合写成一个词
       fossil|coal, oil and gas as fuels;burning fuels that release carbon dioxide;a fish found in a rock|a fossil is the remains of something ancient kept in rock; ozone is a gas|fossil 是保存在岩石里的古老生物遗骸；ozone 是一种气体|ozone=ozone is a gas high in the sky, not ancient remains in rock or a kind of fuel=ozone 是高空中的气体，不是岩石里的古老遗骸，也不是一类燃料;glacier=glacier is a mass of ice, not remains in rock or a kind of fuel=glacier 是冰体，不是岩石里的遗骸，也不是一类燃料|fos · sil|the double s, and -il at the end, not -le|双写 s，结尾是 -il，不是 -le
       atmosphere|the layer of air around the whole earth;the relaxed feeling of a restaurant;the very thin layer of gas around Mars|the atmosphere surrounds the whole planet; a hemisphere is only half of it|atmosphere 包围整个星球；hemisphere 只是它的一半|hemisphere=hemisphere is one half of the earth, not the layer of gases around it or the feeling a place gives=hemisphere 是地球的一半，不是包围地球的气体层，也不是一个地方给人的感觉;glacier/glaciers=glacier is a mass of ice on land, not a layer of gases or the feeling a place gives=glacier 是陆地上的冰体，不是气体层，也不是地方给人的感觉|at · mos · phere|ph said like f, and -ere at the end|ph 读作 f，结尾是 -ere
       deforestation|something that destroys animals' homes;the change that turned rainforest into bare fields;clearing land for cattle|deforestation is cutting forests down; reforestation is planting them again|deforestation 是砍伐森林；reforestation 是重新造林|reforestation=reforestation is planting trees again, which builds forests up instead of destroying them=reforestation 是重新种树，是让森林恢复，而不是毁掉森林;biodiversity=biodiversity is the variety of living things, which forests protect, not the cutting down of trees=biodiversity 是生物的多样性，正是森林所保护的，不是砍树|de · for · est · a · tion|de + forest + ation, with -tion said like *shun*|de + forest + ation，-tion 读作 *shun*
@@ -554,14 +546,6 @@ const farming = vocabularyTopic({
   prerequisites: ["b1-words-environment"],
   words: [
     word(
-      "agriculture",
-      "the science or work of farming",
-      "农业",
-      "{Agriculture} uses about 70% of the world's fresh water. | Most people in the region work in {agriculture}, growing rice and keeping pigs. | Modern {agriculture} depends on machines such as tractors and combine harvesters.",
-      "famine architecture",
-      "agricultural",
-    ),
-    word(
       "agricultural",
       "connected with farming",
       "农业的",
@@ -616,14 +600,6 @@ const farming = vocabularyTopic({
       "cattle",
     ),
     word(
-      "cattle",
-      "cows and bulls kept on a farm",
-      "牛（总称）",
-      "The {cattle} graze in the fields all summer. | He raises {cattle} for beef. | A herd of {cattle} blocked the road.",
-      "crops poultry",
-      "livestock dairy",
-    ),
-    word(
       "dairy",
       "connected with milk or food made from milk; a farm or company that produces it",
       "乳制品（的）；奶牛场",
@@ -663,7 +639,6 @@ const farming = vocabularyTopic({
       ),
     },
     notes: `
-      agriculture|fresh water used for farming;work growing rice and keeping pigs;tractors and combine harvesters|agriculture is the work of farming; architecture is the design of buildings|agriculture 是农业；architecture 是建筑设计|famine=famine is a long lack of food, not the work of farming that people do or that uses water and machines=famine 是长期缺粮，不是人们从事、需要用水和机器的农业;architecture=architecture is the design of buildings, not growing crops or keeping animals=architecture 是建筑设计，不是种庄稼或养牲口|ag · ri · cul · ture|-ture at the end, said like *cher*|结尾是 -ture，读作 *cher*
       agricultural|products such as rice sold abroad;land once used for fields of wheat;a college for learning to run a farm|agricultural means connected with farming; industrial means connected with factories|agricultural 是和农业有关的；industrial 是和工厂有关的|architectural=architectural means connected with designing buildings, not with rice, wheat fields or running a farm=architectural 是和建筑设计有关的，与大米、麦田或经营农场无关;industrial=industrial means connected with factories, not with rice, wheat fields or farms=industrial 是和工厂有关的，与大米、麦田或农场无关|ag · ri · cul · tur · al|agriculture + al, with the e dropped|agriculture + al，去掉 e
       crop|rice as the main plant of a region;fields destroyed by drought before picking;plants grown twice a year|crops are plants grown for food; livestock are farm animals|crops 是种来吃的植物；livestock 是农场动物|livestock=livestock are farm animals, which are raised, not grown, picked or planted twice a year=livestock 是饲养的农场动物，不是种植、采摘的作物;weed/weeds=weed is a wild plant nobody wants, not the main plant farmers grow and pick=weed 是没人要的野草，不是农民种植和收获的主要作物|crop|a short o, and p doubles in *cropped*|短元音 o，*cropped* 里 p 要双写
       harvest|a time in October when the grain is ripe;ripe wheat gathered before rain;ripe apples gathered by hand|to harvest is to gather ripe crops; to plant is to put seeds in the ground|harvest 是收割成熟的庄稼；plant 是把种子种下去|plant/planted=plant means to put seeds or young plants into the ground, which happens long before anything is ripe=plant 是把种子或幼苗种进地里，远在作物成熟之前;water/watered=water means to give plants water so they grow, not to gather ripe grain, wheat or apples=water 是给植物浇水让它们生长，不是收割成熟的谷物、小麦或苹果|har · vest|har + vest, with ar said like *ah*|har + vest，ar 读作 *ah*
@@ -671,7 +646,6 @@ const farming = vocabularyTopic({
       pesticide|bees harmed as well as pests;fruit sprayed by a farmer;organic food grown without chemicals|a pesticide kills insects; a fertilizer helps plants grow|pesticide 杀虫；fertilizer 促进植物生长|famine/famines=famine is a long lack of food, not a chemical sprayed on fruit or fields=famine 是长期缺粮，不是喷在水果或田里的化学品;harvest/harvests=harvest is the gathering of crops, not a chemical that kills insects=harvest 是收割庄稼，不是杀虫的化学品|pes · ti · cide|pest + i + cide, with -cide for killing|pest + i + cide，-cide 表示“杀”
       fertilizer|something that pollutes rivers when used too much;animal waste put on soil;chemicals that increased crop yields|fertilizer helps plants grow; a pesticide kills insects|fertilizer 促进植物生长；pesticide 杀虫|famine/famines=famine is a long lack of food, not something put on soil to help plants grow=famine 是长期缺粮，不是施在土里助长的东西;harvest/harvests=harvest is the gathering of crops, not something added to the soil=harvest 是收割庄稼，不是加进土里的东西|fer · ti · liz · er|-ize- in the middle, and -er at the end|中间是 -ize-，结尾是 -er
       livestock|pigs and goats kept on a farm;animals killed by a drought;raising cows and sheep|livestock are farm animals; agriculture is the whole work of farming|livestock 是农场的牲畜；agriculture 是整个农业|irrigation=irrigation is water brought to crops, not animals a farm keeps or a drought kills=irrigation 是给庄稼引的水，不是农场饲养、会被旱灾害死的动物;agriculture=agriculture is the whole work of farming, not the animals themselves=agriculture 是整个农业，不是动物本身|live · stock|live + stock, with *live* said like *alive*|live + stock，*live* 读音同 *alive* 里的 live
-      cattle|animals grazing in the fields all summer;animals raised for beef;a herd blocking the road|cattle are cows and bulls; poultry are chickens and ducks|cattle 是牛；poultry 是鸡鸭等家禽|crops=crops are plants grown in fields, which cannot graze, be raised for beef or block a road as a herd=crops 是田里种的植物，不会吃草，不产牛肉，也不会成群挡路;poultry=poultry are chickens and ducks, which are not raised for beef and do not move in herds=poultry 是鸡鸭等家禽，不产牛肉，也不成群结队地走|cat · tle|the double t, and -le at the end|双写 t，结尾是 -le
       dairy|cheese and yogurt as products;milk, butter and cheese making someone ill;a farm with two hundred cows|dairy is about milk; a diary is a book you write in|dairy 和牛奶有关；diary 是写字的日记本|diary=diary is a book where you write about your day, not milk or food made from it=diary 是记录每天生活的本子，不是牛奶或奶制品;poultry=poultry are chickens and ducks, not milk, cheese or a farm of cows=poultry 是鸡鸭等家禽，不是牛奶、奶酪或奶牛场|dair · y|ai before r, not *diary* with ia|r 前面是 ai，别写成 ia 的 *diary*
       yield|rice doubled by new seeds;three tons of wheat a year from a field;surprising results from research|a yield is how much a field produces; to plant is to put seeds in|yield 是田地的产量；plant 是播种|plant/plants/planted=plant means to put seeds in the ground, not the amount a field or research produces=plant 是把种子种进地里，不是田地或研究产出的量;spray/sprays/sprayed=spray means to cover with tiny drops of liquid, not to produce wheat or results=spray 是喷洒液体，不是产出小麦或成果|yield|ie for the long e sound, and -ld at the end|长 e 音写作 ie，结尾是 -ld
       famine|millions dying from hunger;drought and war;fifty years without hunger thanks to good harvests|a famine is a long lack of food; a feast is a big meal|famine 是长期缺粮；feast 是盛宴|harvest=harvest is the gathering of crops, which feeds people instead of killing them=harvest 是收获庄稼，养活人，而不是饿死人;feast=feast is a large, happy meal, the opposite of people going hungry=feast 是丰盛欢乐的大餐，和人们挨饿正相反|fam · ine|-ine at the end, said like *in*|结尾是 -ine，读作 *in*
@@ -765,14 +739,6 @@ const action = vocabularyTopic({
       "pledge",
     ),
     word(
-      "agreement agreements",
-      "an arrangement or promise between people or countries",
-      "协议；一致",
-      "The Paris {agreement} on climate was signed in 2015 by almost every country. | The two countries reached an {agreement} on fishing. | We are in {agreement} about the main points.",
-      "argument incentive",
-      "regulation",
-    ),
-    word(
       "summit summits",
       "an important meeting between the leaders of countries",
       "峰会；顶峰",
@@ -812,7 +778,6 @@ const action = vocabularyTopic({
       pledge|a promise broken to voters;a public promise to stop using plastic;a promise signed by twenty countries|a pledge is a serious promise; a warning tells you about danger|pledge 是郑重承诺；warning 是提醒危险|summit=summit is a meeting of leaders, not a promise that can be signed, kept or broken=summit 是领导人会议，不是可以签署、遵守或违背的承诺;warning=warning tells someone about a danger, not a promise to do something=warning 是提醒危险，不是承诺做某事|pledge|-dge at the end, said like j|结尾是 -dge，读作 j
       commitment|a country promising to protect its forests;someone giving time and energy to a cause;promises that leaders will keep|a commitment is a promise or deep devotion; a commission is a group with a task, or a payment|commitment 是承诺或投入；commission 是委员会或佣金|commission/commissions=commission is an official group given a task, or money paid for a sale, not a promise or devotion to a cause=commission 是被委以任务的官方小组，或销售佣金，不是承诺或对事业的投入;summit/summits=summit is a meeting of leaders, not a promise to keep=summit 是领导人会议，不是要遵守的承诺|com · mit · ment|a double m, and a single t before -ment|双写 m，-ment 前只有一个 t
       commit|a government promising to close coal plants by 2030;two sides promising to follow a plan;a crime someone has never admitted|to commit is to promise or to do something wrong; to admit is to say something is true|commit 是承诺，或犯下错事；admit 是承认|admit/admitted=admit means to say that something is true, not to promise a plan or to do a crime=admit 是承认，不是承诺计划，也不是犯罪;emit/emitted=emit means to send out gas, heat or light, not to promise or to do a crime=emit 是排放气体、热或光，不是承诺或犯罪|com · mit|a double m, and the t doubles in *committed*|双写 m，*committed* 里 t 也要双写
-      agreement|a deal on climate signed by almost every country;two countries settling fishing;people sharing a view on the main points|an agreement is an arrangement both sides accept; an argument is a quarrel|agreement 是双方接受的约定；argument 是争吵|argument=argument is a quarrel between people who disagree, the opposite of a deal both sides sign=argument 是意见不合的争吵，和双方签署的协议正相反;incentive=incentive is a reward that encourages people, not a deal between countries or a shared view=incentive 是鼓励人的好处，不是国家之间的协议或一致的看法|a · gree · ment|agree + ment, with the double e kept|agree + ment，保留两个 e
       summit|world leaders meeting about climate;a meeting that ended without an agreement;the top of a mountain|a summit is a meeting of leaders or a mountain top; an agreement is what a meeting may produce|summit 是峰会或山顶；agreement 是会议可能达成的协议|incentive=incentive is a reward that encourages people, not a meeting or the top of a mountain=incentive 是鼓励人的好处，不是会议，也不是山顶;agreement=agreement is the deal a meeting may produce, not the meeting itself or the top of a mountain=agreement 是会议可能达成的协议，不是会议本身，也不是山顶|sum · mit|the double m in the middle|中间双写 m
       activist|people marching through the city for the climate;a young person speaking at a conference;people blocking the road to a mine|an activist is a person who campaigns; a summit is a meeting|activist 是搞运动的人；summit 是会议|summit/summits=summit is a meeting of leaders, which cannot march, speak or block a road=summit 是领导人会议，不会游行、演讲或堵路;incentive/incentives=incentive is a reward that encourages people, not a person who campaigns=incentive 是鼓励人的好处，不是搞运动的人|ac · tiv · ist|active + ist, with the e dropped|active + ist，去掉 e
     `,
@@ -1112,13 +1077,6 @@ const causes = vocabularyTopic({
       "object react",
     ),
     word(
-      "contribution contributions",
-      "something you give or do to help; a part in causing something",
-      "贡献；捐款；促成作用",
-      "Farming makes a large {contribution} to emissions. | Thank you for your {contribution} to the project. | Small {contributions} from many people add up: the fund now has \\$5,000.|consequences implications",
-      "consequence implication",
-    ),
-    word(
       "trigger triggers triggered triggering",
       "to make something start to happen, often suddenly",
       "引发；触发",
@@ -1206,7 +1164,6 @@ const causes = vocabularyTopic({
     },
     notes: `
       contribute|cars and air pollution;many factors behind a flood;everyone giving what they could for a new well|to contribute is to be one of the causes or to give something to help; to object is to say you are against it|contribute 是促成或出力；object 是表示反对|object/objected=object means to say you are against something, which cars and factors cannot do and which is the opposite of giving to help=object 是表示反对，汽车和因素不会反对，而且和出力帮忙正相反;react/reacted=react means to respond to something that happens, not to be one of its causes or to give money=react 是对发生的事作出反应，不是成为原因或出钱|con · trib · ute|-ute at the end, said like *yoot*|结尾是 -ute，读作 *yoot*
-      contribution|farming's share of emissions;help given to a project;small gifts of money adding up to \\$5,000|a contribution is a part given or played in something; a consequence is a result|contribution 是贡献或促成作用；consequence 是结果|consequence/consequences=consequence is a result that follows something, not a share given or played by farming, a helper or a donor=consequence 是随之而来的结果，不是农业所占的份额，也不是帮忙者或捐款人的付出;implication/implications=implication is a possible effect or a hidden meaning, not something people give to help=implication 是可能的影响或言外之意，不是人们为帮忙而付出的东西|con · tri · bu · tion|contribute + ion, with the e dropped|contribute + ion，去掉 e
       trigger|an earthquake and a landslide within seconds;sunlight and a headache lasting all afternoon;a price rise and protests filling the streets|to trigger is to make something start suddenly; to prevent is to stop it happening|trigger 是突然引发；prevent 是阻止发生|prevent/prevented=prevent means to stop something from happening, but here the landslide, the headache and the protests did happen=prevent 是阻止某事发生，可这里的滑坡、头痛和抗议都发生了;diminish/diminished=diminish means to make something smaller or weaker, not to start it=diminish 是使变小或减弱，不是引发|trig · ger|the double g, and -er at the end|双写 g，结尾是 -er
       derive|a country's energy coming from coal;pleasure got from a garden;a word that comes from Greek|to derive is to get something from a source; to deprive is to take something away from someone|derive 是从来源获得；deprive 是夺走别人的东西|deprive/deprived/deprives=deprive means to take something away from someone, not to get energy, pleasure or a word from a source=deprive 是剥夺别人的东西，不是从来源获得能源、快乐或词语;drive/driven/drives=drive means to make a car or a person move, not to get something from a source=drive 是驾驶或驱使，不是从来源获得某物|de · rive|de + rive, with the silent e that makes i say its name|de + rive，结尾不发音的 e 让 i 读字母本音
       consequence|rising seas as the ice melts;damage someone now has to pay for;serious results for farmers|a consequence is a result; a cause is what makes it happen|consequence 是结果；cause 是导致结果的原因|cause/causes=cause is what makes something happen, so it comes before, not after as a result=cause 是使事情发生的原因，在前面，而不是在后面的结果;contribution/contributions=contribution is help given or a part played, not a result someone has to face=contribution 是给予的帮助或起的作用，不是要承担的后果|con · se · quence|-quence at the end, with qu said like *kw*|结尾是 -quence，qu 读作 *kw*

@@ -392,15 +392,19 @@ topic b1-words-gadgets complete meaning spell
 topic b1-words-getting-around complete meaning spell
 topic b1-words-getting-on complete meaning spell
 topic b1-words-going-out complete meaning spell
+topic b1-words-government-and-society complete meaning spell
 topic b1-words-green-living complete meaning spell
 topic b1-words-health-verbs complete meaning spell
 topic b1-words-healthcare complete meaning spell
 topic b1-words-healthy-habits complete meaning spell
+topic b1-words-ideas-and-issues complete meaning spell
 topic b1-words-illness complete meaning spell
 topic b1-words-inventions complete meaning spell
 topic b1-words-jobs-3 complete meaning spell
 topic b1-words-learning complete meaning spell
+topic b1-words-learning-and-effort complete meaning spell
 topic b1-words-life-events complete meaning spell
+topic b1-words-linking-and-degree complete meaning spell
 topic b1-words-little-words-4 complete meaning spell
 topic b1-words-little-words-5 complete meaning spell
 topic b1-words-media complete meaning spell
@@ -418,6 +422,7 @@ topic b1-words-opinions complete meaning spell
 topic b1-words-personal-finance complete meaning spell
 topic b1-words-personality complete meaning spell
 topic b1-words-physics complete meaning spell
+topic b1-words-plans-and-trade complete meaning spell
 topic b1-words-qualities complete meaning spell
 topic b1-words-relationships complete meaning spell
 topic b1-words-research complete meaning spell
@@ -425,6 +430,7 @@ topic b1-words-research-and-design complete meaning spell
 topic b1-words-school-life complete meaning spell
 topic b1-words-school-people complete meaning spell
 topic b1-words-science complete meaning spell
+topic b1-words-showing-and-proving complete meaning spell
 topic b1-words-social-life complete meaning spell
 topic b1-words-space-2 complete meaning spell
 topic b1-words-study-skills complete meaning spell

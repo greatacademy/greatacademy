@@ -554,6 +554,13 @@ const bodyAndMind = vocabularyTopic({
       "The nurse took my {pulse}. | Your {pulse}, the beat of your heart, goes up when you run. | Check your {pulse} at your wrist after exercise.",
       "mood stress",
     ),
+    word(
+      "tissue tissues",
+      "the material that the parts of animals and plants are made of; a paper handkerchief",
+      "组织；纸巾",
+      "Muscle {tissue} is made of millions of tiny cells. | The doctor took a small piece of {tissue} from the skin for tests. | Have you got a {tissue}? My nose is running.",
+      "organ hormone",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -582,6 +589,7 @@ const bodyAndMind = vocabularyTopic({
       mood|a good feeling today;feeling happier after exercise;quick changes from happy to sad|a mood is how you feel at one time; stress is worry from problems|mood 是心情；stress 是压力|stress/stresses=stress is worry from problems, and it is never good or happy=stress 是问题带来的担忧，不会是好的或快乐的;pulse/pulses=a pulse is your heartbeat, not how you feel=pulse 是心跳，不是感受|in a good mood · in a bad mood|*moody* means often changing mood|*moody* 是情绪多变的
       breathe|air taken in slowly through the nose;air taken through gills;lots of air after a race|to breathe is to take air in and out; to sneeze is to blow air out suddenly|breathe 是呼吸；sneeze 是打喷嚏|sneeze/Sneeze/sneezing=to sneeze is to blow air out suddenly, not to take air in slowly=sneeze 是突然喷气，不是慢慢吸气;cough/Cough/coughing=to cough is to push air out of your throat with a noise, not to take it in=cough 是从喉咙用力把气咳出，不是吸气|breathe in · breathe out|th said like the start of *this*|th 读作 *this* 开头的音
       pulse|something a nurse took;the beat of the heart going up;something checked at the wrist|a pulse is the beat of your heart; a mood is how you feel|pulse 是脉搏；mood 是心情|mood=a mood is how you feel, not a beat you can count=mood 是感受，不是能数的跳动;stress=stress is worry, not a beat you can feel at your wrist=stress 是担忧，不是手腕上能摸到的跳动|take your pulse · check your pulse|you *take* someone's pulse|说 *take* someone's pulse
+      tissue|cells that make up muscle;a small piece of skin for tests;something for a running nose|tissue is the material body parts are made of, or a paper handkerchief; an organ is a part with a job|tissue 是组织或纸巾；organ 是器官|organ=an organ is a whole body part, not the material of muscle or skin, nor something for your nose=organ 是整个器官，不是肌肉或皮肤的材料，也不是擦鼻子的东西;hormone=a hormone is a chemical, not cells, skin or paper=hormone 是化学物质，不是细胞、皮肤或纸|tis · sue|a double s, and -ue at the end|双写 s，以 -ue 结尾
     `,
   },
 });
@@ -663,6 +671,14 @@ const healthVerbs = vocabularyTopic({
       "She lost her {sight} after the accident and now uses a white stick. | Without his glasses, his {sight} is so bad he can't read the clock. | My grandfather's {sight} is poor, so he wears thick glasses.",
       "memory muscle",
     ),
+    word(
+      "harmful",
+      "causing harm or damage",
+      "有害的",
+      "Sugar is {harmful} to your teeth: it causes holes. | {Harmful} chemicals were found in the water, so no one may drink it. | The sun's rays can be {harmful}, so wear sun cream.",
+      "harmless helpful",
+      "hazardous",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -689,6 +705,7 @@ const healthVerbs = vocabularyTopic({
       relief|everyone safe;medicine for headaches;the end of an exam|relief is the good feeling when worry or pain ends; a threat is a danger that may come|relief 是宽慰；threat 是威胁|damage=damage is harm, the opposite of the good feeling when pain stops=damage 是损害，和痛苦停止时的轻松相反;threat=a threat is a danger that may come, not the good feeling when the danger is gone=threat 是可能到来的危险，不是危险过去后的轻松|a relief to hear · relief from pain|*relief* has ie: i before e|*relief* 里是 ie，i 在 e 前
       strength|lifting weights;getting better after an illness;a heavy door|strength is how strong you are; memory is how well you remember|strength 是力气；memory 是记忆|memory=memory is how well you remember, which weights do not build and a heavy door does not need=memory 是记忆力，举重练不出来，开重门也用不上;threat=a threat is a danger, not how strong a body is=threat 是威胁，不是身体有多强壮|build your strength · get your strength back|*strength* comes from *strong*, with ng + th at the end|*strength* 来自 *strong*，结尾是 ng 加 th
       sight|a white stick after an accident;a clock too far to read;thick glasses|sight is the ability to see; memory is the ability to remember|sight 是视力；memory 是记忆|memory=memory is how you remember things, but a white stick and glasses help people who cannot see well=memory 是记忆，可白手杖和眼镜是帮看不清的人的;muscle=a muscle is a part of the body that moves it, not the ability to see=muscle 是肌肉，不是视力|lose your sight · poor sight|*sight* sounds like *site*, but it is spelled with igh|*sight* 和 *site* 同音，拼写是 igh
+      harmful|sugar that causes holes;water no one may drink;the sun's rays|harmful means causing damage; harmless means safe|harmful 是有害的；harmless 是无害的|harmless=harmless means safe, but here there are holes, banned water and sun cream=harmless 是无害的，而这里有蛀牙、禁饮的水和防晒霜;helpful=helpful means useful, not causing damage=helpful 是有用的，不是有害的|harm · ful|harm + ful, one l|harm + ful，一个 l
     `,
   },
 });

@@ -308,14 +308,6 @@ const decisions = vocabularyTopic({
       "hesitate",
     ),
     word(
-      "hesitate hesitates hesitated hesitating",
-      "to pause before you do or say something, because you are not sure",
-      "犹豫；迟疑",
-      "If you have any questions, don't {hesitate} to ask. | She {hesitated} for a moment, unsure, before opening the door.|deliberated tempted | He {hesitates}, unsure what to say, whenever someone asks him a direct question.|deliberates tempts",
-      "deliberate tempt",
-      "deliberate",
-    ),
-    word(
       "hesitation",
       "pausing before you do something because you are not sure",
       "犹豫；迟疑",
@@ -411,7 +403,6 @@ const decisions = vocabularyTopic({
     },
     notes: `
       deliberate|a jury discussing evidence for two days;comparing every university carefully;a long meeting on a proposal|to deliberate is to think carefully for a long time; to hesitate is to pause for a moment because you are unsure|deliberate 是长时间仔细考虑；hesitate 是没把握而停顿|hesitate/hesitated/hesitating=hesitate means to pause for a moment because you are unsure, not to think carefully for a long time=hesitate 是没把握而短暂停顿，不是长时间仔细考虑;tempt/tempted/tempting=tempt means to make someone want something, not to think carefully before deciding=tempt 是引诱别人想要某物，不是决定前仔细考虑|de · lib · er · ate|de + liber + ate, with one l and one b|de + liber + ate，一个 l、一个 b
-      hesitate|questions you should ask freely;a pause before opening a door;not knowing what to say to a direct question|to hesitate is to pause because you are unsure; to deliberate is to think carefully for a long time|hesitate 是犹豫停顿；deliberate 是长时间考虑|deliberate/deliberated/deliberates=deliberate means to think carefully for a long time, not to pause for a moment=deliberate 是长时间仔细考虑，不是短暂停顿;tempt/tempted/tempts=tempt means to make someone want something, not to pause because you are unsure=tempt 是引诱，不是犹豫停顿|hes · i · tate|hes + i + tate, with one s and one t in the middle|hes + i + tate，中间一个 s、一个 t
       hesitation|saying yes at once;a moment's pause before taking money;a long pause before an answer|hesitation is a pause because you are unsure; an impulse is a sudden wish to act at once|hesitation 是犹豫；impulse 是冲动|impulse=an impulse is a sudden wish to act at once, the opposite of a pause=impulse 是想立刻行动的冲动，和停顿正相反;preference=a preference is liking one thing more, not a pause before acting=preference 是更喜欢某样东西，不是行动前的停顿|hes · i · ta · tion|hesitate drops its e before -ion|hesitate 去掉 e 再加 -ion
       impulse|shoes bought without needing them;a sudden wish to laugh;wishes children find hard to control|an impulse is a sudden wish to act without thinking; a preference is a settled liking|impulse 是一时冲动；preference 是稳定的偏好|hesitation/hesitations=hesitation is a pause because you are unsure, the opposite of acting suddenly=hesitation 是犹豫停顿，和突然行动正相反;preference/preferences=a preference is a settled liking for one thing, not a sudden wish=preference 是稳定的偏好，不是突然的冲动|im · pulse|im + pulse|im + pulse
       rational|a reason for a strange noise;staying calm and thinking clearly;numbers that don't add up|rational means based on clear thinking; irrational means not based on clear thinking|rational 是理性的；irrational 是不理性的|irrational=irrational means not based on clear thinking, the opposite of the sense the sentence needs=irrational 是不理性的，和句子需要的意思正相反;intuitive=intuitive means based on feelings, not on clear thinking and reasons=intuitive 是凭感觉的，不是基于清晰思考和理由|ra · tion · al|ration + al, with -tion said "shun"|ration + al，-tion 读作 "shun"
@@ -447,28 +438,12 @@ const behavior = vocabularyTopic({
       "procrastinate tempt",
     ),
     word(
-      "conduct",
-      "the way a person behaves, especially in public or at work",
-      "行为；品行",
-      "The player was fined for bad {conduct} on the field. | Staff who break the code of {conduct} can lose their jobs. | The prize is for good {conduct}: it goes to students who are polite and helpful.",
-      "tendency temptation",
-      "behavior",
-    ),
-    word(
       "tendency tendencies",
       "a likelihood to behave or develop in a particular way",
       "倾向；趋势",
       "He has a {tendency} to talk too much when he's nervous. | There is a growing {tendency} for people to work from home. | She has a {tendency} to worry, so she usually expects the worst.",
       "temptation willpower",
       "tend",
-    ),
-    word(
-      "tend tends tended tending",
-      "to usually do or be something",
-      "往往；倾向于",
-      "People {tend} to eat more when they are stressed. | It {tends} to rain a lot here in spring.|tempts reinforces | Older drivers {tended} to have fewer accidents.|tempted reinforced",
-      "tempt reinforce",
-      "tendency",
     ),
     word(
       "compulsive",
@@ -550,9 +525,7 @@ const behavior = vocabularyTopic({
     },
     notes: `
       misbehave|tired children shouting and breaking things;boys throwing paper in class;a dog chewing shoes|to misbehave is to behave badly; to procrastinate is to put off work|misbehave 是调皮捣蛋；procrastinate 是拖延|procrastinate/procrastinated/procrastinates=procrastinate means to put off work, not to shout, throw things or chew shoes=procrastinate 是拖延，不是吵闹、扔东西或咬鞋;tempt/tempted/tempts=tempt means to make someone want something, not to behave badly yourself=tempt 是引诱别人，不是自己调皮捣蛋|mis · be · have|mis + behave, with one s|mis + behave，只有一个 s
-      conduct|a player fined on the field;rules staff must follow;students who are polite and helpful|conduct is the way you behave; a tendency is what you are likely to do|conduct 是品行；tendency 是倾向|tendency=a tendency is what you are likely to do, not behavior that is judged good or bad=tendency 是倾向，不是被评判好坏的行为;temptation=a temptation is a wish to do wrong, not the way you behave=temptation 是想做坏事的念头，不是行为表现|con · duct|stress on CON for the noun|名词重音在 CON
       tendency|talking too much when nervous;more people working from home;worrying and expecting the worst|a tendency is what you are likely to do; a temptation is a wish to do something wrong|tendency 是倾向；temptation 是诱惑|temptation=a temptation is a wish to do something you should not, not what usually happens=temptation 是想做不该做的事，不是通常会发生的事;willpower=willpower is the strength to control yourself, not what you are likely to do=willpower 是控制自己的力量，不是倾向|ten · den · cy|tend + ency|tend + ency
-      tend|eating more when stressed;rain in spring;older drivers having fewer accidents|to tend to do something is to usually do it; to tempt is to make someone want something|tend 是往往；tempt 是引诱|tempt/tempts/tempted=tempt means to make someone want something, not to usually do or be something=tempt 是引诱，不是往往会做;reinforce/reinforces/reinforced=reinforce means to make something stronger, not to usually do something=reinforce 是加强，不是往往会做|tend|t-e-n-d, not *tempt*|t-e-n-d，不要写成 *tempt*
       compulsive|a gambler who cannot stop;checking a phone every minute;a liar whose every word is false|compulsive means unable to stop; compulsory means required by rules|compulsive 是控制不住的；compulsory 是规定必须的|occasional=occasional means happening only now and then, the opposite of being unable to stop=occasional 是偶尔的，和停不下来正相反;compulsory=compulsory means required by a rule, not unable to stop yourself=compulsory 是规定必须的，不是自己停不下来|com · pul · sive|-sive at the end, not -sory|结尾是 -sive，不是 -sory
       procrastinate|starting an essay now, not tomorrow;putting off a hard task;weeks of delay before a deadline|to procrastinate is to delay what you should do; to misbehave is to behave badly|procrastinate 是拖延；misbehave 是调皮|misbehave/misbehaving/misbehaved=misbehave means to behave badly, not to put off work=misbehave 是表现不好，不是拖延工作;reinforce/reinforcing/reinforced=reinforce means to make something stronger, not to delay it=reinforce 是加强，不是拖延|pro · cras · ti · nate|pro + crastinate, with cr after pro|pro + crastinate，pro 后面是 cr
       procrastination|putting things off and grades;a book on why we put things off;social media making delay easy|procrastination is putting things off; temptation is the wish to do something you should not|procrastination 是拖延；temptation 是诱惑|willpower=willpower is the strength to get things done, the opposite of putting them off=willpower 是把事做成的毅力，和拖延正相反;temptation=temptation is the wish to do something wrong, not putting off what you should do=temptation 是想做不该做的事，不是拖延该做的事|pro · cras · ti · na · tion|procrastinate drops its e before -ion|procrastinate 去掉 e 再加 -ion
@@ -884,14 +857,6 @@ const motivation = vocabularyTopic({
       "satisfaction",
     ),
     word(
-      "satisfaction",
-      "the pleasant feeling when you have achieved something or got what you wanted",
-      "满足；满意",
-      "There is great {satisfaction} in finishing a difficult job. | Customer {satisfaction} is our first priority. | She smiled with {satisfaction} at her finished painting.",
-      "apathy complacency",
-      "fulfillment",
-    ),
-    word(
       "recognition",
       "praise or respect for what someone has done; knowing who someone is",
       "认可；认出",
@@ -946,13 +911,6 @@ const motivation = vocabularyTopic({
       "apathy recognition",
       "inspiration",
     ),
-    word(
-      "struggle struggles struggled struggling",
-      "to try very hard to do something difficult",
-      "努力；挣扎",
-      "Many new students {struggle} with managing their time and often fall behind. | She {struggled} for years before she finally passed her driving test.|succeeded relaxed | He was {struggling} to stay motivated after losing his job.|succeeding relaxing",
-      "succeed relax",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -974,7 +932,6 @@ const motivation = vocabularyTopic({
       extrinsic|money and grades as rewards;working for prizes;motivation that fades when rewards stop|extrinsic means coming from outside; intrinsic means coming from inside|extrinsic 是外在的；intrinsic 是内在的|intrinsic=intrinsic means coming from inside, but money, grades and prizes come from outside=intrinsic 是来自内心的，而金钱、分数和奖品来自外部;purposeful=purposeful means having a clear aim, not coming from outside=purposeful 是有明确目标的，不是来自外部的|ex · trin · sic|ex + trinsic|ex + trinsic
       purposeful|steps toward a stage;volunteer work;lives with a clear aim|purposeful means having a clear aim; apathetic means having no interest|purposeful 是有目标的；apathetic 是冷漠的|apathetic=apathetic means showing no interest or energy, the opposite of having a clear aim=apathetic 是没兴趣没劲头，和有明确目标正相反;complacent=complacent means too satisfied to keep trying, not determined=complacent 是自满不再努力，不是坚定果断|pur · pose · ful|purpose + ful, keeping the e|purpose + ful，保留 e
       fulfillment|a teacher's work;a feeling money alone cannot bring;hobbies that make life feel meaningful|fulfillment is the happiness of doing something important; satisfaction is the pleasure of getting what you wanted|fulfillment 是成就感；satisfaction 是满意|apathy=apathy is a lack of interest, the opposite of feeling that your life matters=apathy 是冷漠，和觉得人生有意义正相反;recognition=recognition is praise from other people, not a happy feeling inside you=recognition 是别人的认可，不是内心的满足感|ful · fill · ment|ful + fill + ment, a double l only in the middle|ful + fill + ment，只有中间双写 l
-      satisfaction|finishing a difficult job;customers' happiness with a service;a finished painting|satisfaction is the pleasure of achieving something; fulfillment is the happiness of doing something important|satisfaction 是满足；fulfillment 是成就感|apathy=apathy is a lack of interest, not a pleasant feeling of achievement=apathy 是冷漠，不是有所成就的愉快;complacency=complacency is being too pleased with yourself to keep trying, not the pleasure of a job done=complacency 是自满懈怠，不是完成工作的愉快|sat · is · fac · tion|satis + faction|satis + faction
       recognition|praise nurses deserve;international fame for an artist;software that knows faces|recognition is praise from others, or knowing who someone is; fulfillment is a happy feeling inside you|recognition 是认可；fulfillment 是成就感|apathy=apathy is a lack of interest, not praise or respect=apathy 是冷漠，不是赞扬或尊重;fulfillment=fulfillment is a feeling inside you, not praise you win from others or a way to know faces=fulfillment 是内心感受，不是别人给的认可或识别人脸|rec · og · ni · tion|re + cognition|re + cognition
       self-motivated|learners studying online;a person who can work alone;employees who need little supervision|self-motivated means working hard without being pushed; complacent means too satisfied to try|self-motivated 是自我激励的；complacent 是自满的|apathetic=apathetic means showing no interest or energy, the opposite of working hard without being pushed=apathetic 是没兴趣没劲头，和主动努力正相反;complacent=complacent means too satisfied to keep trying, the opposite of pushing yourself=complacent 是自满懈怠，和自我督促正相反|self · mo · ti · vat · ed|self + motivated, joined by a hyphen|self + motivated，中间用连字符
       apathy|low turnout in an election;students with no interest;young people and politics|apathy is a lack of interest; enthusiasm is strong interest|apathy 是冷漠；enthusiasm 是热情|enthusiasm=enthusiasm is strong interest and excitement, the opposite of a lack of interest=enthusiasm 是热情，和冷漠正相反;inspiration=inspiration gives you ideas and makes you want to act, the opposite of a lack of energy=inspiration 给人想法和干劲，和缺乏活力正相反|ap · a · thy|a + pathy, with th|a + pathy，有 th
@@ -982,7 +939,6 @@ const motivation = vocabularyTopic({
       complacent|a team that won a cup and then lost every game;safety ignored because nothing has gone wrong;successful companies that stop trying|complacent means too satisfied to keep trying; apathetic means not interested at all|complacent 是自满的；apathetic 是冷漠的|purposeful=purposeful means determined with a clear aim, the opposite of stopping trying=purposeful 是坚定有目标，和不再努力正相反;self-motivated=self-motivated means pushing yourself, the opposite of stopping trying=self-motivated 是自我督促，和不再努力正相反|com · pla · cent|-cent at the end, with a c that sounds like s|结尾是 -cent，c 读作 s
       inspiration|the sea behind many paintings;a woman young athletes look up to;ideas for writers' stories|inspiration gives new ideas; enthusiasm is strong interest|inspiration 是灵感；enthusiasm 是热情|apathy=apathy is a lack of interest, the opposite of something that gives you ideas=apathy 是冷漠，和带来想法的东西正相反;satisfaction=satisfaction is the pleasure after achieving something, not what gives you new ideas=satisfaction 是成功后的满足，不是带来新想法的东西|in · spi · ra · tion|inspire drops its e before -ation|inspire 去掉 e 再加 -ation
       enthusiasm|talking about a project;children and science;keenness for a job that disappeared|enthusiasm is strong interest and excitement; apathy is a lack of interest|enthusiasm 是热情；apathy 是冷漠|apathy=apathy is a lack of interest, the opposite of great excitement=apathy 是冷漠，和热情正相反;recognition=recognition is praise from others, not a feeling of interest and excitement=recognition 是别人的认可，不是兴趣和兴奋|en · thu · si · asm|th after en, and -asm at the end|en 后面是 th，以 -asm 结尾
-      struggle|new students falling behind;years of trying to pass a driving test;staying motivated after losing a job|to struggle is to try very hard at something difficult; to succeed is to do it well|struggle 是费力挣扎；succeed 是成功|succeed/succeeded/succeeding=succeed means to do something well, not to find it hard=succeed 是成功，不是费力挣扎;relax/relaxed/relaxing=relax means to rest and stop trying, the opposite of trying very hard=relax 是放松休息，和拼命努力正相反|strug · gle|a double g before -le|-le 前双写 g
     `,
   },
 });
@@ -1092,13 +1048,6 @@ const body = vocabularyTopic({
       "facial nonverbal",
       "articulate",
     ),
-    word(
-      "impression impressions",
-      "an opinion or feeling about someone or something, often formed quickly",
-      "印象",
-      "She made a good {impression} at the interview. | First {impressions} are hard to change.|clarifications postures | I got the {impression} that he wasn't listening.",
-      "clarification posture",
-    ),
   ],
   teaching: {
     watchOut: {
@@ -1128,7 +1077,6 @@ const body = vocabularyTopic({
       misinterpret|silence taken as anger;a short text read as angry;a gesture taken as rude|to misinterpret is to understand wrongly; to convey is to communicate|misinterpret 是误解；convey 是传达|articulate/articulated=articulate means to express clearly, not to understand wrongly=articulate 是清楚表达，不是理解错;convey/conveyed=convey means to communicate something, not to understand it wrongly=convey 是传达，不是理解错|mis · in · ter · pret|mis + interpret, with one s|mis + interpret，只有一个 s
       clarification|a question that was unclear;the rules explained again;explanations from a manager|a clarification is an explanation that makes things clear; a gesture is a movement|clarification 是澄清说明；gesture 是手势|posture/postures=posture is how you hold your body, not an explanation=posture 是身体姿势，不是解释;gesture/gestures=a gesture is a movement of the hands, not an explanation in words=gesture 是手的动作，不是语言解释|clar · i · fi · ca · tion|clarify changes its y to i before -cation|clarify 的 y 变 i 再加 -cation
       eloquent|a speech that moved an audience;good English as a second language;a president's words|eloquent means speaking well and persuasively; facial means connected with the face|eloquent 是雄辩的；facial 是面部的|facial=facial means connected with the face, not speaking well=facial 是面部的，不是能言善辩;nonverbal=nonverbal means without words, but a speech or words need language=nonverbal 是不用语言的，而演讲和言辞都要用语言|el · o · quent|qu after the o, and -ent at the end|o 后面是 qu，以 -ent 结尾
-      impression|a good start at an interview;opinions formed at first;a feeling that he wasn't listening|an impression is an opinion formed quickly; a clarification is an explanation|impression 是印象；clarification 是澄清|clarification/clarifications=a clarification is an explanation, not an opinion you form about someone=clarification 是解释，不是对人的看法;posture/postures=posture is how you hold your body, not an opinion you form=posture 是身体姿势，不是形成的看法|im · pres · sion|impress + ion, with a double s|impress + ion，双写 s
     `,
   },
 });
