@@ -720,5 +720,73 @@ Designers use it as well. Many cars are designed with "friendly" or "aggressive"
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-afraid-of-the-wrong-things",
+      title: ["Afraid of the wrong things", "害怕错的东西"],
+      body: `Many people are afraid of flying. They hold on to their seats as the plane takes off and feel relief when the plane lands. Yet the same people may drive to the airport without a second thought, even though, mile for mile, driving is far more dangerous than flying. Humans are often afraid of the wrong things, and psychologists have spent decades trying to understand why.
+
+One reason is that we judge risk not by statistics but by how easily examples come to mind. Psychologists call this the "availability heuristic". A plane crash is rare, but when it happens, it is reported around the world, with dramatic pictures. Car accidents, which kill more than a million people worldwide every year, are so common that they rarely make the news. Because examples of plane crashes are vivid and memorable, we overestimate their likelihood. In the same way, people tend to overestimate the risk of shark attacks and terrorism and underestimate the risk of common diseases.
+
+A second reason is control. People feel safer when they believe they are in control, as when driving, than when they must trust someone else, as when flying. We also fear risks that are new or strange to us more than familiar ones. A new technology, such as nuclear power or a new food additive, often worries people more than older dangers that cause far more harm, such as smoking or air pollution.
+
+The way a risk affects people also matters. Disasters that kill many people at once, such as plane crashes or earthquakes, scare us more than risks that kill the same number of people one by one, such as falls in the home. Risks that seem unfair, imposed on us by others rather than chosen, also produce strong reactions.
+
+After the attacks of 11 September 2001 in the United States, many Americans avoided flying and drove instead. One researcher, Gerd Gigerenzer, estimated that around sixteen hundred extra people died on American roads in the following year as a result. Fear of a dramatic risk had led people toward a more ordinary but more dangerous one.
+
+Understanding these biases can help us make better decisions. Experts suggest asking a few simple questions when we feel afraid: How often does this actually happen? What is the risk compared with everyday activities? Am I afraid because the danger is real, or because it is vivid, new or out of my control? Fear evolved to protect us, and it is often useful. But in a world full of information, it pays to check whether our fears point in the right direction.`,
+      names: ["United", "States", "Americans", "Gerd", "Gigerenzer", "American"],
+      glossed: [
+        "statistics",
+        "availability",
+        "heuristic",
+        "memorable",
+        "overestimate",
+        "likelihood",
+        "shark",
+        "terrorism",
+        "underestimate",
+        "additive",
+        "imposed",
+        "biases",
+      ],
+      questions: [
+        [
+          ["Why do people overestimate the risk of plane crashes?", "人们为什么高估飞机失事的风险？"],
+          ["Crashes are reported widely and are easy to remember", "空难被广泛报道，容易被记住"],
+          [
+            ["Planes crash more often than cars", "飞机比汽车更常出事"],
+            ["Pilots are not well trained", "飞行员训练不足"],
+          ],
+          [
+            '"Because examples of plane crashes are vivid and memorable, we overestimate their likelihood."',
+            "因为空难的例子生动难忘，我们就高估了它的可能性。",
+          ],
+        ],
+        [
+          ["Why do people often feel safer driving than flying?", "为什么人们常常觉得开车比坐飞机安全？"],
+          ["They feel in control when they drive", "开车时他们感到能掌控"],
+          [
+            ["Cars are newer than planes", "汽车比飞机新"],
+            ["Roads are never busy", "道路从不拥挤"],
+          ],
+          [
+            '"People feel safer when they believe they are in control, as when driving, than when they must trust someone else."',
+            "人们相信自己能掌控时（比如开车）比必须信任别人时感到更安全。",
+          ],
+        ],
+        [
+          ["What happened after the attacks of 11 September 2001?", "2001 年 9 月 11 日袭击之后发生了什么？"],
+          ["More people drove, and more died on the roads", "更多人开车，死于道路的人也更多了"],
+          [
+            ["Fewer people used cars", "开车的人变少了"],
+            ["Flying became more dangerous than driving", "坐飞机变得比开车更危险"],
+          ],
+          [
+            '"Around sixteen hundred extra people died on American roads in the following year as a result."',
+            "结果第二年美国道路上多死了大约一千六百人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

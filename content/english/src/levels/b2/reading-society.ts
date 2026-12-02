@@ -742,5 +742,57 @@ Whatever form it takes, the queue reflects a basic social agreement: that strang
         ],
       ],
     }),
+    passage({
+      id: "b2-society-why-we-keep-pets",
+      title: ["Why we keep pets", "我们为什么养宠物"],
+      body: `In many countries, more homes now have a pet than have a child. Dogs, cats, fish, birds and rabbits share the homes of hundreds of millions of families, and spending on pet food, toys and medical care has grown into an industry worth more than two hundred billion dollars a year. In Chinese cities, where owning a pet was once rare, the number of cats and dogs kept as pets has grown fast over the past twenty years. Why do so many people choose to share their lives with animals?
+
+The history of pets is long. Dogs were the first animals to live with humans, probably descended from wolves that began to follow human groups more than fifteen thousand years ago. Cats arrived later, probably attracted to early villages by the mice that ate the grain farmers kept. Over time, the relationship became more than practical.
+
+Today, most pets in wealthy countries do no work at all. Their value is emotional. Many owners describe their pets as members of the family, and surveys suggest that a majority talk to their animals, celebrate their birthdays and let them sleep on the bed. Psychologists point out that pets offer something that human relationships do not always provide: constant attention, love that does not judge and a reason to keep a daily routine.
+
+There is some evidence that pets are good for our health. Dog owners, who must walk their animals, tend to be more active. Several studies have found that owning a dog is connected with a lower risk of heart disease, although it is hard to be sure whether dogs cause better health or whether healthier people are more likely to own dogs. Animals are also used in hospitals, schools and care homes, where visits from dogs can calm anxious patients and encourage children who struggle with reading.
+
+The growth in the number of pets also reflects wider social changes. As people marry later, have smaller families and more often live alone, pets fill some of the space once occupied by human relationships. For many older people living alone, a cat or a dog provides company and a sense of purpose.
+
+Keeping pets also raises questions. Some breeds have been bred for their looks in ways that cause them health problems, such as dogs with flat faces that struggle to breathe. Many animals are abandoned when owners lose interest or move house. And pets have a cost to the environment, since the meat they eat requires land and energy. Being a responsible owner, most experts agree, means treating a pet not as a toy or a fashion but as a living being with needs of its own.`,
+      names: ["Chinese"],
+      glossed: ["descended", "wolves", "grain", "graves", "affection", "constant", "breeds", "bred", "abandoned"],
+      questions: [
+        [
+          ["Why did cats probably first come to live near humans?", "猫最初为什么可能来到人类附近生活？"],
+          ["They were attracted by mice that ate the grain farmers kept", "它们被吃储存粮食的老鼠吸引"],
+          [
+            ["Farmers caught them in the forest", "农民在森林里抓到它们"],
+            ["They followed groups of hunters", "它们跟随狩猎的人群"],
+          ],
+          [
+            '"Cats arrived later, probably attracted to early villages by the mice that ate the grain farmers kept."',
+            "猫后来才出现，可能是被早期农村里偷吃储粮的老鼠吸引来的。",
+          ],
+        ],
+        [
+          ["Why is it hard to be sure that dogs improve health?", "为什么很难确定狗能改善健康？"],
+          ["Healthier people may be more likely to own dogs", "更健康的人可能更愿意养狗"],
+          [
+            ["Dogs often make their owners ill", "狗常常让主人生病"],
+            ["No studies have looked at dog owners", "没有研究关注养狗的人"],
+          ],
+          [
+            '"It is hard to be sure whether dogs cause better health or whether healthier people are more likely to own dogs."',
+            "很难确定是狗带来了更好的健康，还是更健康的人更可能养狗。",
+          ],
+        ],
+        [
+          ["What problem do some flat-faced dogs have?", "一些扁脸狗有什么问题？"],
+          ["They struggle to breathe", "它们呼吸困难"],
+          [
+            ["They cannot see well", "它们看不清楚"],
+            ["They refuse to eat meat", "它们不肯吃肉"],
+          ],
+          ['"Dogs with flat faces that struggle to breathe."', "扁脸的狗呼吸困难。"],
+        ],
+      ],
+    }),
   ],
 };

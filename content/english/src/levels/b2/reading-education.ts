@@ -740,5 +740,76 @@ None of this requires expensive technology. The most useful tools are often a go
         ],
       ],
     }),
+    passage({
+      id: "b2-education-learning-at-home",
+      title: ["Learning at home", "在家上学"],
+      body: `For most children, education means going to school. But in some countries, a growing number of families choose to teach their children at home. In the United States, the number of homeschooled children rose fast during the COVID-19 pandemic and has remained higher since, reaching several million. Homeschooling is also common in Canada, Australia and the United Kingdom, while in other countries, such as Germany, it is usually not allowed. In China, children must attend school during the years of compulsory education.
+
+Families choose homeschooling for many reasons. Some are not happy with local schools, worried about bullying, safety or the quality of teaching. Some have children with special needs that they feel schools cannot meet, or children who are very gifted. Others have religious or philosophical reasons, wanting to shape the values of their children themselves. For families who travel often, homeschooling offers freedom.
+
+Those in favour point to several advantages. Lessons can be adapted to each child, allowing them to move quickly through subjects they find easy and spend longer on difficult ones. Learning can follow the interests of a child, and can take place in museums, forests and parks as well as at a kitchen table. Some studies have found that homeschooled children perform as well as or better than their peers on standardised tests.
+
+Critics, however, raise important concerns. The research on academic results is difficult to interpret, because families who choose to homeschool, and who agree to take part in studies, are often not typical: many have parents with a good education and higher incomes. The quality of homeschooling varies a great deal, from carefully planned courses to very little teaching at all. Critics also worry about social development, since homeschooled children may have less daily contact with peers from different backgrounds.
+
+A further concern is keeping children safe. Schools are one of the main places where teachers notice signs that a child is being neglected or harmed. When children are not seen by teachers or other experts, such problems may never be noticed. For this reason, some countries that allow homeschooling require families to register, follow a curriculum, or have their children assessed regularly, while others have almost no rules at all.
+
+The debate reflects a deeper question about the purpose of education and who should control it. Is education mainly the responsibility of parents, who know their children best, or of society, which has an interest in ensuring that every child receives a broad education and learns to live alongside people who are different? Different countries have reached different answers, and the balance continues to shift.`,
+      names: ["United", "States", "COVID-19", "Canada", "Australia", "Kingdom", "Germany", "China"],
+      glossed: [
+        "homeschooled",
+        "homeschooling",
+        "homeschool",
+        "covid",
+        "pandemic",
+        "compulsory",
+        "bullying",
+        "gifted",
+        "philosophical",
+        "peers",
+        "standardised",
+        "academic",
+        "neglected",
+        "curriculum",
+        "assessed",
+      ],
+      questions: [
+        [
+          ["Why do some families choose homeschooling?", "为什么有些家庭选择在家上学？"],
+          ["They worry about bullying, safety or teaching quality", "他们担心欺凌、安全或教学质量"],
+          [
+            ["The law requires it in every country", "每个国家的法律都要求这样做"],
+            ["Schools refuse to take their children", "学校拒绝接收他们的孩子"],
+          ],
+          [
+            '"Some are not happy with local schools, worried about bullying, safety or the quality of teaching."',
+            "有些家庭对当地学校不满意，担心欺凌、安全或教学质量。",
+          ],
+        ],
+        [
+          ["Why is research on homeschooling results hard to interpret?", "为什么在家上学成绩的研究难以解读？"],
+          ["The families in studies are often not typical", "参与研究的家庭往往不具代表性"],
+          [
+            ["Homeschooled children never take tests", "在家上学的孩子从不考试"],
+            ["There is no research at all", "根本没有研究"],
+          ],
+          [
+            '"Families who choose to homeschool, and who agree to take part in studies, are often not typical."',
+            "选择在家上学并同意参与研究的家庭往往不具代表性。",
+          ],
+        ],
+        [
+          ["Why are schools important for child protection?", "学校为什么对保护儿童很重要？"],
+          ["Teachers can notice signs that a child is being harmed", "老师能注意到孩子受伤害的迹象"],
+          [
+            ["Schools give children free meals", "学校给孩子提供免费餐食"],
+            ["Children are safer at school than anywhere", "孩子在学校比任何地方都安全"],
+          ],
+          [
+            '"Schools are one of the main places where teachers notice signs that a child is being neglected or harmed."',
+            "学校是老师发现孩子受忽视或伤害迹象的主要场所之一。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

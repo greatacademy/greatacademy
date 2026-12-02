@@ -842,5 +842,100 @@ There is still no single explanation, and other factors, including air pollution
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-discovery-of-insulin",
+      title: ["The discovery of insulin", "胰岛素的发现"],
+      body: `A hundred years ago, a diagnosis of type 1 diabetes was a death sentence, especially for children. Patients lost weight rapidly, felt thirsty all the time and, within months or a few years, fell into a coma and died. The only treatment was a strict starvation diet, which could extend life a little but left patients weak and thin. Then, in the winter of 1922, a boy of fourteen called Leonard Thompson, close to death in a hospital in Toronto, became the first person to receive an injection of insulin. Within days, he began to recover.
+
+Diabetes had been known since ancient times. Doctors in ancient India and China noticed that the urine of some patients tasted sweet and attracted ants. By the late nineteenth century, scientists had discovered that removing the pancreas from a dog caused diabetes, which suggested that the pancreas produced something that controlled sugar in the blood. But all attempts to extract this substance had failed.
+
+In 1921, a young Canadian surgeon, Frederick Banting, persuaded John Macleod, a professor at the University of Toronto, to give him laboratory space for the summer. With a medical student, Charles Best, Banting began experiments on dogs. But they managed to produce an extract that brought down blood sugar in diabetic dogs. A chemist, James Collip, then found a way to purify the extract so that it was safe enough for humans. This improved extract saved Leonard Thompson.
+
+News of the discovery spread quickly. Doctors described scenes in which children in comas woke up after receiving insulin. The University of Toronto worked with a drug company to produce insulin in large amounts. Banting and Macleod received the Nobel Prize in 1923, only two years after the first experiments, and shared their prize money with Best and Collip. The researchers sold the patent to the university for one dollar each, believing that a discovery so important should be available to everyone.
+
+Insulin did not cure diabetes, but it turned it into a condition that people could live with. Over the following century, insulin from animals was replaced by human insulin produced by genetically modified bacteria. Chinese scientists made an important contribution in 1965, when they became the first to create insulin completely in the laboratory.
+
+Yet the story has a worrying modern chapter. In some countries, particularly the United States, the price of insulin rose fast in the early twenty-first century, and some patients had to ration their doses, sometimes with fatal results. The hope of the people who discovered it, that insulin should be available to all who need it, has not yet been completely achieved.`,
+      names: [
+        "Leonard",
+        "Thompson",
+        "Toronto",
+        "India",
+        "China",
+        "Canadian",
+        "Frederick",
+        "Banting",
+        "John",
+        "Macleod",
+        "University",
+        "Charles",
+        "Best",
+        "James",
+        "Collip",
+        "Nobel",
+        "Prize",
+        "Chinese",
+        "United",
+        "States",
+      ],
+      glossed: [
+        "diagnosis",
+        "diabetes",
+        "diabetic",
+        "coma",
+        "comas",
+        "starvation",
+        "insulin",
+        "injection",
+        "urine",
+        "pancreas",
+        "extract",
+        "purify",
+        "patent",
+        "genetically",
+        "modified",
+        "bacteria",
+        "pumps",
+        "sensors",
+        "ration",
+        "doses",
+        "fatal",
+      ],
+      questions: [
+        [
+          ["How was diabetes treated before insulin?", "胰岛素出现之前糖尿病怎样治疗？"],
+          ["With a strict diet that gave patients very little food", "用一种几乎不给病人吃东西的严格饮食"],
+          [
+            ["With an injection of sugar", "注射糖"],
+            ["By removing the pancreas", "切除胰腺"],
+          ],
+          [
+            '"The only treatment was a strict starvation diet, which could extend life a little but left patients weak and thin."',
+            "唯一的治疗是严格的饥饿饮食，能稍微延长生命，却让病人虚弱消瘦。",
+          ],
+        ],
+        [
+          ["What did James Collip do?", "詹姆斯·科利普做了什么？"],
+          ["He made the extract pure enough to be safe for humans", "他提纯了提取物，使其对人足够安全"],
+          [
+            ["He gave Banting laboratory space", "他给了班廷实验室"],
+            ["He was the first patient to receive insulin", "他是第一个接受胰岛素的病人"],
+          ],
+          [
+            '"A chemist, James Collip, then found a way to purify the extract so that it was safe enough for humans."',
+            "化学家詹姆斯·科利普找到了提纯提取物的方法，使其对人足够安全。",
+          ],
+        ],
+        [
+          ["Why did the researchers sell the patent for one dollar?", "研究人员为什么以一美元出售专利？"],
+          ["They believed the discovery should be available to everyone", "他们认为这个发现应该人人可用"],
+          [
+            ["Nobody else wanted to buy it", "没有别人想买"],
+            ["The university forced them to", "大学强迫他们这样做"],
+          ],
+          ['"Believing that a discovery so important should be available to everyone."', "他们认为如此重要的发现应该人人都能用上。"],
+        ],
+      ],
+    }),
   ],
 };

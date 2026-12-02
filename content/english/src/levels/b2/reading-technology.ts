@@ -815,5 +815,84 @@ Engineers are now working to make flying cleaner. Materials that weigh less, mor
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-square-that-holds-a-message",
+      title: ["The square that holds a message", "装着信息的方块"],
+      body: `In a restaurant in Shanghai, a customer points a phone at a small black and white square on the table, orders a meal and pays for it without speaking to anyone. QR codes have become so common in China, and increasingly elsewhere, that it is easy to forget they were invented for a much more ordinary purpose: tracking car parts in a Japanese factory.
+
+In 1994, an engineer called Masahiro Hara, working for Denso Wave, a company that made parts for Toyota, was asked to design a better way of labelling components. Traditional barcodes, the striped labels on most products, could hold only about twenty characters and had to be scanned in one direction. Hara wanted a code that could hold much more information and be read quickly from any angle. He found inspiration in the black and white stones of the board game Go.
+
+The result was the QR code, short for "quick response". A QR code is a grid of black and white squares, called modules, each representing one bit of information. Three large squares in the corners allow a scanner to find the code and work out its position and angle, so it can be read even if it is upside down or seen from the side. A single code can store several thousand characters. In addition, part of the code contains extra data for error correction, so the code can still be read even if up to thirty percent of it is damaged or covered. This is why some codes have a logo printed in the middle.
+
+Denso Wave made a decision that helped the code spread around the world: it held the patent but chose not to enforce it, allowing anyone to use the technology for free. Even so, QR codes remained a niche technology for years, because scanning one required a special app. Their breakthrough came when phone cameras improved and, later, when phones began to read codes through the normal camera. In China, the integration of QR codes into payment apps after about 2011 made them part of daily life, used by people selling on the street as well as large shops.
+
+The technology also has risks. Because people cannot read a QR code with their eyes, thieves sometimes place fake codes over real ones, for example on parking machines, sending people to fraudulent websites. Security experts advise checking the internet address that appears before opening it, and being careful with codes in public places. Yet for most people, the small square has become a simple, reliable bridge between the physical world and the digital one.`,
+      names: ["Shanghai", "QR", "China", "Japanese", "Masahiro", "Hara", "Denso", "Wave", "Toyota", "Go", "COVID-19"],
+      glossed: [
+        "code",
+        "codes",
+        "upside",
+        "labelling",
+        "components",
+        "barcodes",
+        "striped",
+        "scanned",
+        "scanner",
+        "scanning",
+        "inspiration",
+        "grid",
+        "modules",
+        "correction",
+        "logo",
+        "patent",
+        "enforce",
+        "niche",
+        "breakthrough",
+        "integration",
+        "covid",
+        "pandemic",
+        "venues",
+        "fraudulent",
+        "digital",
+      ],
+      questions: [
+        [
+          ["What were QR codes first designed for?", "二维码最初是为什么设计的？"],
+          ["Tracking car parts in a factory", "在工厂里追踪汽车零件"],
+          [
+            ["Paying for meals in restaurants", "在餐馆付饭钱"],
+            ["Playing the game Go", "下围棋"],
+          ],
+          [
+            '"They were invented for a much more ordinary purpose: tracking car parts in a Japanese factory."',
+            "它们最初是为一个普通得多的目的发明的：在日本工厂追踪汽车零件。",
+          ],
+        ],
+        [
+          ["Why can a damaged QR code often still be read?", "为什么损坏的二维码常常仍能被读取？"],
+          ["Part of the code contains extra data for error correction", "码的一部分包含纠错用的额外数据"],
+          [
+            ["Phones guess the missing parts", "手机猜出缺失的部分"],
+            ["The logo in the middle repairs it", "中间的标志会修复它"],
+          ],
+          [
+            '"Part of the code contains extra data for error correction, so the code can still be read even if up to thirty percent of it is damaged."',
+            "码的一部分包含纠错用的额外数据，所以即使三成被损坏也能读取。",
+          ],
+        ],
+        [
+          ["What decision helped QR codes spread?", "什么决定帮助二维码传播开来？"],
+          ["The company let anyone use the technology for free", "公司让任何人都能免费使用这项技术"],
+          [
+            ["The company sold the codes at a high price", "公司高价出售二维码"],
+            ["The government made the codes compulsory", "政府强制使用二维码"],
+          ],
+          [
+            '"It held the patent but chose not to enforce it, allowing anyone to use the technology for free."',
+            "它持有专利但选择不行使，让任何人都能免费使用这项技术。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

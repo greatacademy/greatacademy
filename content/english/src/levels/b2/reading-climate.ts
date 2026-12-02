@@ -790,5 +790,90 @@ Cleaning up the ocean is extremely difficult once plastic is there, so most expe
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-reefs-in-danger",
+      title: ["The reefs in danger", "危险中的珊瑚礁"],
+      body: `Coral reefs cover less than one percent of the ocean floor, yet they are home to around a quarter of all marine species. They protect coastlines from waves and storms, provide food and income for hundreds of millions of people, and attract tourists from around the world. They are also among the ecosystems most threatened by climate change.
+
+A coral reef is built by tiny animals called polyps, relatives of jellyfish. Each polyp builds a hard skeleton of limestone around itself, and over thousands of years these skeletons build up into vast structures. The largest, the Great Barrier Reef off the coast of Australia, stretches for more than two thousand kilometres. Most corals that build reefs depend on a partnership with microscopic algae that live inside their tissues. The algae use the light of the sun to produce food, which they share with the coral, and give corals their bright colours.
+
+This partnership is sensitive to temperature. When the water becomes too warm for too long, even by one or two degrees above the normal summer maximum, the corals expel the algae. Without them, the corals turn white, a process known as bleaching. Bleached corals are not dead, and if temperatures return to normal quickly enough, the algae can return. But if the heat continues, the corals starve and die. Mass bleaching events, affecting reefs across whole regions, were almost never seen before 1980. They have since become much more common. The Great Barrier Reef suffered major bleaching in 2016, 2017, 2020, 2022 and 2024, leaving less time to recover between events.
+
+Heat is not the only threat. As the oceans absorb carbon dioxide from the air, the water becomes more acidic, which makes it harder for corals to build their skeletons.
+
+Scientists and communities are trying to help. Some reefs are protected as marine parks, where catching fish and other activities are limited. Researchers are growing corals in nurseries and planting them on damaged reefs, and some are studying corals that seem to survive heat better, in the hope of breeding varieties that can survive. In parts of Indonesia and the Maldives, local communities have restored damaged reefs with some success.
+
+But most marine scientists agree that these efforts can only buy time. A major report in 2018 warned that if global warming reaches one and a half degrees, seventy to ninety percent of coral reefs in warm water could be lost; at two degrees, almost all of them. The future of the reefs, in other words, depends less on what happens in the sea than on how quickly the world reduces its emissions.`,
+      names: ["Great", "Barrier", "Reef", "Australia", "Indonesia", "Maldives"],
+      glossed: [
+        "coral",
+        "corals",
+        "reefs",
+        "reef",
+        "marine",
+        "species",
+        "coastlines",
+        "ecosystems",
+        "polyps",
+        "polyp",
+        "jellyfish",
+        "skeleton",
+        "skeletons",
+        "limestone",
+        "microscopic",
+        "algae",
+        "tissues",
+        "maximum",
+        "expel",
+        "bleaching",
+        "bleached",
+        "starve",
+        "carbon",
+        "dioxide",
+        "acidic",
+        "overfishing",
+        "starfish",
+        "nurseries",
+        "emissions",
+      ],
+      questions: [
+        [
+          ["Why do corals turn white?", "珊瑚为什么会变白？"],
+          ["They push out the algae when the water is too warm", "水太热时它们排出藻类"],
+          [
+            ["They are covered in sand", "它们被沙子覆盖"],
+            ["Tourists paint them", "游客给它们涂色"],
+          ],
+          [
+            '"When the water becomes too warm for too long ... the corals expel the algae. Without them, the corals turn white."',
+            "水温过高太久时，珊瑚会排出藻类，没有藻类，珊瑚就变白了。",
+          ],
+        ],
+        [
+          ["Why is more carbon dioxide in the sea a problem for corals?", "海里二氧化碳增多为什么对珊瑚不利？"],
+          ["It makes it harder for them to build skeletons", "它让珊瑚更难形成骨骼"],
+          [
+            ["It makes the water too cold", "它让海水太冷"],
+            ["It feeds the starfish", "它喂养海星"],
+          ],
+          [
+            '"The water becomes more acidic, which makes it harder for corals to build their skeletons."',
+            "海水变得更酸，珊瑚就更难建造骨骼。",
+          ],
+        ],
+        [
+          ["What does the future of the reefs mostly depend on?", "珊瑚礁的未来主要取决于什么？"],
+          ["How quickly the world reduces its emissions", "世界多快减少排放"],
+          [
+            ["How many tourists visit", "有多少游客参观"],
+            ["How many marine parks are created", "建立多少海洋公园"],
+          ],
+          [
+            '"The future of the reefs ... depends less on what happens in the sea than on how quickly the world reduces its emissions."',
+            "珊瑚礁的未来与其说取决于海里发生什么，不如说取决于世界多快减少排放。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

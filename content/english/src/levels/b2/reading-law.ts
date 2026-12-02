@@ -817,5 +817,92 @@ Within China itself, drivers crossing between Hong Kong or Macau and the mainlan
         ],
       ],
     }),
+    passage({
+      id: "b2-law-owning-an-idea",
+      title: ["Owning an idea", "拥有一个想法"],
+      body: `If you invent a new machine, a new medicine or a new way of making something, the law in most countries allows you to apply for a patent. A patent gives the inventor the exclusive right to make, use and sell the invention for a limited period, usually twenty years. In return, the inventor must publish a full description of how the invention works, so that once the patent ends, anyone can use it.
+
+The idea of patents is old. The Republic of Venice passed one of the first patent laws in 1474, giving inventors ten years in which no one could copy them. England followed in 1624, and the United States wrote the principle into its constitution in 1787, giving Congress the power to protect the work of inventors "to promote the progress of science and useful arts". Today, most countries have patent systems, and the World Trade Organization requires its members to provide patents. China, which established its patent system in 1985, now receives more patent applications than any other country.
+
+The argument for patents is economic. Inventing something new can be expensive and full of risk. Developing a new medicine, for example, may cost more than a billion dollars and take more than ten years. If competitors could simply copy the result as soon as it appeared, few companies would invest in research. A patent allows the inventor to earn back the cost of development, and the rule that inventors must publish spreads knowledge that might otherwise remain secret.
+
+But patents also have costs. While a patent is in force, the inventor can charge high prices, since there is no competition. This has been especially controversial for medicines. In the early years of this century, millions of people with HIV in Africa could not afford patented drugs that cost thousands of dollars a year. After international pressure, and the production of cheaper generic versions in countries such as India, prices fell dramatically.
+
+Critics also argue that the system is sometimes abused. Some patents are given for ideas that are obvious or not clear. Companies known as "patent trolls" buy patents not to make anything but to demand money from other companies, threatening expensive court cases.
+
+Most experts agree that patents encourage some kinds of innovation, especially in medicine and chemistry, where copying is easy and development is expensive. But they disagree about how strong patents should be, and for how long. The challenge is to reward inventors without preventing others from building on their ideas, since, as the scientist Isaac Newton once wrote, progress is made by "standing on the shoulders of giants".`,
+      names: [
+        "Republic",
+        "Venice",
+        "England",
+        "United",
+        "States",
+        "Congress",
+        "World",
+        "Trade",
+        "Organization",
+        "China",
+        "HIV",
+        "Africa",
+        "India",
+        "COVID-19",
+        "Isaac",
+        "Newton",
+      ],
+      glossed: [
+        "giants",
+        "patent",
+        "patents",
+        "patented",
+        "inventor",
+        "inventors",
+        "exclusive",
+        "constitution",
+        "generic",
+        "covid",
+        "pandemic",
+        "vaccines",
+        "suspended",
+        "trolls",
+        "smartphone",
+        "innovation",
+        "chemistry",
+      ],
+      questions: [
+        [
+          ["What must an inventor do in return for a patent?", "作为获得专利的回报，发明人必须做什么？"],
+          ["Publish a full description of how the invention works", "公布发明如何工作的详细说明"],
+          [
+            ["Give the invention to the government", "把发明交给政府"],
+            ["Sell it at a low price", "低价出售"],
+          ],
+          [
+            '"The inventor must publish a full description of how the invention works, so that once the patent ends, anyone can use it."',
+            "发明人必须公布发明如何工作的详细说明，这样专利到期后人人都能使用。",
+          ],
+        ],
+        [
+          ["Why are patents said to encourage research?", "为什么说专利能鼓励研究？"],
+          ["They let inventors earn back the cost of development", "它们让发明人收回研发成本"],
+          [
+            ["They make inventions cheaper for everyone", "它们让发明对每个人都更便宜"],
+            ["They stop anyone from publishing research", "它们阻止任何人发表研究"],
+          ],
+          ['"A patent allows the inventor to earn back the cost of development."', "专利让发明人能收回研发成本。"],
+        ],
+        [
+          ['What do "patent trolls" do?', '"专利流氓"做什么？'],
+          ["Buy patents to demand money from other companies", "购买专利向其他公司索要钱财"],
+          [
+            ["Invent new medicines", "发明新药"],
+            ["Help poor countries buy drugs", "帮助穷国购买药品"],
+          ],
+          [
+            "\"Companies known as 'patent trolls' buy patents not to make anything but to demand money from other companies.\"",
+            '被称为"专利流氓"的公司买专利不是为了制造什么，而是为了向其他公司索要钱财。',
+          ],
+        ],
+      ],
+    }),
   ],
 };

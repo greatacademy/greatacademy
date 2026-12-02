@@ -788,5 +788,98 @@ Other models exist. Some services charge a monthly fee and promise not to show a
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-cost-of-the-games",
+      title: ["The cost of the Games", "奥运会的代价"],
+      body: `Every few years, cities around the world compete for the right to host the Olympic Games. Their leaders promise that the Games will bring visitors, investment, new transport and international attention. Yet experts who have studied the Olympics often reach a more critical conclusion: for most host cities, the Games cost far more than they bring in.
+
+The costs are enormous. A host city must provide stadiums, a village to house thousands of athletes, transport for millions of visitors and very high levels of security. A study by researchers at the University of Oxford found that every Olympic Games since 1960 for which data were available had gone over its budget, on average by more than one hundred and fifty percent. The 1976 Games in Montreal left the city with debts that took around thirty years to pay off.
+
+Why do costs rise so much? Part of the reason is that the deadline cannot move. Whatever happens, the opening ceremony must take place on the planned day, so the people organising it have little power to negotiate when building costs rise. Cities also compete against each other to win the Games, which encourages them to promise more than they can afford. Some experts call this a curse for the winner: the city that wins is often the one that has overestimated the benefits the most.
+
+The benefits, meanwhile, are often smaller than expected. Tourism may rise during the Games, but ordinary tourists often stay away because of crowds and high prices. The long-term effects on tourism and investment are difficult to measure and, in many studies, appear small. Stadiums built for a few weeks of competition may have no clear use afterwards; several venues from the 2016 Games in Rio de Janeiro fell into disrepair within a few years.
+
+There are some success stories. Barcelona, which hosted the Games in 1992, used them to transform its seafront and old industrial areas, and became one of the most visited cities in Europe. Los Angeles made a profit in 1984 by using existing stadiums and attracting large amounts of private money. The 2008 Games in Beijing brought major investment in transport, including new metro lines, and gave China a chance to present itself to the world.
+
+In recent years, the number of cities ready to host has fallen fast, and several have withdrawn after local people voted no. In response, the International Olympic Committee has encouraged cities to use existing venues and even to share events with other cities. Paris in 2024 built only a small number of new permanent venues. Whether this new approach can make the Games pay for themselves remains to be seen.`,
+      names: [
+        "Olympic",
+        "Games",
+        "Olympics",
+        "University",
+        "Oxford",
+        "Montreal",
+        "Athens",
+        "Greece",
+        "Rio",
+        "de",
+        "Janeiro",
+        "Barcelona",
+        "Europe",
+        "Los",
+        "Angeles",
+        "Beijing",
+        "China",
+        "International",
+        "Committee",
+        "Paris",
+      ],
+      glossed: [
+        "host",
+        "hosted",
+        "stadiums",
+        "athletes",
+        "budget",
+        "venues",
+        "deadline",
+        "ceremony",
+        "negotiate",
+        "curse",
+        "overestimated",
+        "disrepair",
+        "seafront",
+        "metro",
+        "withdrawn",
+        "permanent",
+      ],
+      questions: [
+        [
+          ["What did the Oxford study find about Olympic budgets?", "牛津的研究对奥运预算有什么发现？"],
+          ["Every Games with available data had gone over budget", "有数据的每一届奥运都超了预算"],
+          [
+            ["Most Games spent less than planned", "大多数奥运花得比计划少"],
+            ["Only the Games in Athens went over budget", "只有雅典奥运超了预算"],
+          ],
+          [
+            '"Every Olympic Games since 1960 for which data were available had gone over its budget."',
+            "1960 年以来有数据可查的每一届奥运会都超出了预算。",
+          ],
+        ],
+        [
+          ["Why can organisers not easily control rising costs?", "组织者为什么难以控制上涨的成本？"],
+          ["The opening day cannot move, so they cannot wait", "开幕日期不能改，所以他们等不起"],
+          [
+            ["The athletes ask for more money", "运动员要更多的钱"],
+            ["Visitors refuse to pay for tickets", "观众拒绝买票"],
+          ],
+          [
+            '"The opening ceremony must take place on the planned day, so the people organising it have little power to negotiate when building costs rise."',
+            "开幕式必须在计划的日子举行，所以建设成本上涨时，组织者几乎没有谈判的余地。",
+          ],
+        ],
+        [
+          ["How did Los Angeles make a profit in 1984?", "洛杉矶 1984 年是怎样盈利的？"],
+          ["By using existing stadiums and private money", "利用现有体育场和私人资金"],
+          [
+            ["By building many new stadiums", "建了许多新体育场"],
+            ["By charging athletes to take part", "向参赛运动员收费"],
+          ],
+          [
+            '"Los Angeles made a profit in 1984 by using existing stadiums and attracting large amounts of private money."',
+            "洛杉矶 1984 年利用现有体育场并吸引大量私人资金，实现了盈利。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

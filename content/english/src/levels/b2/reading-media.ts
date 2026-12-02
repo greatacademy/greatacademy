@@ -767,5 +767,68 @@ Still, radio has survived because it has always been ready to change. Its basic 
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-headline-trap",
+      title: ["The headline trap", "标题的陷阱"],
+      body: `"You won't believe what happened next." "Doctors hate this one simple trick." "Scientists have discovered something shocking about your phone." Anyone who spends time online has seen headlines like these. They are known as clickbait: headlines designed above all to make people click, often by promising more than the article delivers.
+
+Headlines have always tried to attract attention. Newspapers sold on the street needed large, dramatic headlines to persuade people in the street to buy a copy. But the internet changed the economics of headlines. Many news websites earn money from advertising, which pays according to the number of people who visit a page. At the same time, most people now find news through social media and search engines, where a headline may be the only thing they see. Editors can test several headlines for the same article and keep the one that attracts the most clicks. Over time, this process tends to favour headlines that create curiosity, surprise or anger.
+
+Clickbait often uses particular techniques. A "curiosity gap" withholds the key information, so people must click to find out. Numbers and lists, such as "Ten foods you should never eat", promise quick, easy reading. Emotional words and exaggeration suggest that a story is more dramatic than it is. Questions in headlines, such as "Is coffee the secret to a long life?", allow writers to suggest a claim without making it; journalists sometimes joke that the answer to any headline ending in a question mark is usually "no".
+
+Why does it matter? Research shows that a large share of people who share an article on social media have not read beyond the headline. A misleading headline can therefore spread a false impression even when the article itself is accurate. Studies have also found that headlines shape how people remember the article: people who saw a misleading headline remembered the details of the story in a different way, even after reading it in full.
+
+In response, some platforms have changed their systems to show less clickbait, and some news organisations have adopted rules against them. Several publishers argue that trust is worth more in the long run than a few extra clicks, and that people who feel tricked will not come back. Researchers have also developed computer programs that can detect clickbait.
+
+We can protect ourselves with a few simple habits. Before sharing, read the whole article, not just the headline. Ask whether the headline matches what the article actually says. Be careful with headlines that make you feel strong emotions, especially anger or fear. A good headline tells you what a story is about; a bad one only tells you how to feel.`,
+      glossed: [
+        "headline",
+        "headlines",
+        "clickbait",
+        "editors",
+        "curiosity",
+        "withholds",
+        "exaggeration",
+        "journalists",
+        "misleading",
+        "platforms",
+        "publishers",
+      ],
+      questions: [
+        [
+          ["Why did the internet change how headlines are written?", "为什么互联网改变了标题的写法？"],
+          ["Websites earn money according to how many people click", "网站按点击人数赚钱"],
+          [
+            ["Newspapers became more expensive", "报纸变得更贵"],
+            ["People stopped reading online", "人们不再上网阅读"],
+          ],
+          [
+            '"Many news websites earn money from advertising, which pays according to the number of people who visit a page."',
+            "许多新闻网站靠广告赚钱，而广告按访问页面的人数付费。",
+          ],
+        ],
+        [
+          ['What is a "curiosity gap"?', '什么是"好奇心缺口"？'],
+          ["A headline that holds back key information so you must click", "标题隐瞒关键信息，让你必须点进去"],
+          [
+            ["A list of ten facts", "一个十条事实的列表"],
+            ["An article with no headline", "没有标题的文章"],
+          ],
+          [
+            "\"A 'curiosity gap' withholds the key information, so people must click to find out.\"",
+            '"好奇心缺口"隐瞒关键信息，读者必须点进去才能知道。',
+          ],
+        ],
+        [
+          ["What does the writer advise before sharing an article?", "作者建议在分享文章之前做什么？"],
+          ["Read the whole article, not just the headline", "读完整篇文章，而不只是标题"],
+          [
+            ["Share it as quickly as possible", "尽快分享"],
+            ["Only share articles with questions in the headline", "只分享标题带问号的文章"],
+          ],
+          ['"Before sharing, read the whole article, not just the headline."', "分享之前，读完整篇文章，而不只是标题。"],
+        ],
+      ],
+    }),
   ],
 };

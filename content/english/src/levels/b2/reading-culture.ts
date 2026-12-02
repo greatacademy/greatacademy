@@ -872,5 +872,92 @@ Studying these tales tells us something about both what humans share and how the
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-what-colours-mean",
+      title: ["What colours mean", "颜色的含义"],
+      body: `At a traditional Chinese wedding, the bride wears red, the colour of joy and good fortune. At a traditional Western wedding, she wears white. Yet in China, white has long been the colour of mourning, worn at funerals. The same colour can carry a completely different meaning in different cultures, and this meaning can change over time.
+
+Red is a good example of how strong colour symbolism can be. In China, red is everywhere during the Spring Festival: on lanterns, on the paper that decorates doors and on the envelopes in which money is given to children. It is believed to bring luck and to scare away bad luck. In many Western countries, red is connected with love, but also with danger, anger and debt; to be "in the red" means to owe money. On stock markets in China, rising prices are shown in red, while in the United States and Europe, red means falling prices.
+
+White wedding dresses in the West are a more recent tradition than many people think. For centuries, brides wore their best dress, whatever its colour. The fashion for white usually goes back to Queen Victoria of Britain, who wore a white dress at her wedding in 1840. Pictures of her dress spread far, and white gradually became the expected colour. Today, many brides in China wear both: a white dress for pictures and part of the ceremony, and a red dress for the traditional rituals.
+
+Some colour associations seem to be shared across many cultures. Studies comparing dozens of countries have found that red is often associated with strong emotions such as love and anger, and that bright colours are often connected with being happy. Researchers suggest that some associations may have natural origins: red is the colour of blood and of a face flushed with anger, while dark colours are like night, when humans were most vulnerable.
+
+Even the number of colour words varies between languages. Some languages have only a few basic colour terms; others, like Russian, have separate basic words for light blue and dark blue. Classical Chinese used the word qing for a range of colours that English speakers would call green, blue and even black. Researchers have found that having separate words can make people slightly faster at distinguishing shades, suggesting that language affects, in small ways, how we perceive the world.
+
+For businesses, these differences matter. A company that chooses the wrong colour for a product or logo in a foreign market risks sending the wrong message. Understanding what colours mean is one small but revealing part of understanding another culture.`,
+      names: [
+        "Chinese",
+        "Western",
+        "China",
+        "Spring",
+        "Festival",
+        "Valentine",
+        "United",
+        "States",
+        "Europe",
+        "West",
+        "Queen",
+        "Victoria",
+        "Britain",
+        "Russian",
+        "Classical",
+        "English",
+      ],
+      glossed: [
+        "bride",
+        "brides",
+        "mourning",
+        "funerals",
+        "symbolism",
+        "lanterns",
+        "envelopes",
+        "investor",
+        "ceremony",
+        "rituals",
+        "associations",
+        "associated",
+        "flushed",
+        "qing",
+        "distinguishing",
+        "shades",
+        "perceive",
+        "logo",
+        "purple",
+        "royalty",
+      ],
+      questions: [
+        [
+          ["What does white traditionally mean in China?", "在中国，白色传统上代表什么？"],
+          ["Mourning", "哀悼"],
+          [
+            ["Good fortune", "好运"],
+            ["Love", "爱情"],
+          ],
+          ['"In China, white has long been the colour of mourning, worn at funerals."', "在中国，白色长期以来是哀悼的颜色，在葬礼上穿。"],
+        ],
+        [
+          ["Who made white wedding dresses fashionable in the West?", "谁让白色婚纱在西方流行起来？"],
+          ["Queen Victoria of Britain", "英国维多利亚女王"],
+          [
+            ["Chinese brides", "中国新娘"],
+            ["International investors", "国际投资者"],
+          ],
+          [
+            '"The fashion for white usually goes back to Queen Victoria of Britain, who wore a white dress at her wedding in 1840."',
+            "穿白色的风尚通常追溯到英国维多利亚女王，她在 1840 年的婚礼上穿了白色礼服。",
+          ],
+        ],
+        [
+          ["What did researchers find about separate colour words?", "研究人员对分开的颜色词有什么发现？"],
+          ["They can make people slightly faster at telling shades apart", "它们能让人稍快地分辨深浅"],
+          [
+            ["They make people see fewer colours", "它们让人看到的颜色更少"],
+            ["They have no effect at all", "它们没有任何作用"],
+          ],
+          ['"Having separate words can make people slightly faster at distinguishing shades."', "有分开的词能让人稍快地分辨颜色深浅。"],
+        ],
+      ],
+    }),
   ],
 };
