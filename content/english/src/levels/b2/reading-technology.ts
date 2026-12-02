@@ -894,5 +894,82 @@ The technology also has risks. Because people cannot read a QR code with their e
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-oven-that-uses-waves",
+      title: ["The oven that uses waves", "用电波加热的炉子"],
+      body: `In 1945, an American engineer called Percy Spencer was working on radar equipment for the military when he noticed something strange: a chocolate bar in his pocket had melted. Curious, he put some corn kernels near the equipment, and they cooked. The next day, he tried an egg, which exploded. Spencer had discovered that radar waves could heat food. Two years later, his company sold the first microwave oven. It was nearly two metres tall, weighed more than three hundred kilograms and cost several thousand dollars.
+
+Today, microwave ovens are found in most homes in many countries. But how do they work, and are they safe?
+
+Microwaves are a form of electromagnetic radiation, like radio waves, visible light and X-rays. They have longer wavelengths than light but shorter than most radio waves. Inside a microwave oven, a device called a magnetron produces waves with a frequency of about two and a half billion cycles per second. The waves bounce off the metal walls of the oven and pass into the food.
+
+Food contains a great deal of water, and water molecules have a positive end and a negative end. The rapidly changing electric field of the microwaves makes these molecules turn from side to side billions of times a second. As they move, they collide with nearby molecules, and this movement produces heat. Microwaves do not heat food from the inside out, as many people believe. They penetrate only a few centimetres; the centre of a large piece of food is heated more slowly, as heat spreads inwards from the outside layers. This is why many recipes advise mixing food or letting it stand for a minute after cooking.
+
+Microwave ovens also have some weak points. Because the waves form patterns inside the oven, some spots receive more energy than others, which is why many ovens have a turning plate. Microwaves cannot brown food or make it crisp, since the surface rarely becomes hotter than the boiling point of water.
+
+What about safety? Microwave radiation is non-ionising, which means it does not have enough energy to damage DNA, as X-rays and ultraviolet light can. It heats things but does not make food radioactive. The metal walls and the metal screen in the door, whose holes are too small for the waves to pass through, keep the radiation inside. Health authorities consider microwave ovens safe as long as they are not damaged.
+
+Spencer, who never finished school, received a payment of just two dollars from his company for the patent, the standard amount at the time. Yet his chance discovery changed how millions of people cook every day.`,
+      names: ["American", "Percy", "Spencer", "DNA"],
+      glossed: [
+        "kilograms",
+        "radar",
+        "kernels",
+        "microwave",
+        "microwaves",
+        "electromagnetic",
+        "radiation",
+        "x-rays",
+        "wavelengths",
+        "magnetron",
+        "frequency",
+        "molecules",
+        "collide",
+        "penetrate",
+        "inwards",
+        "crisp",
+        "sparks",
+        "non-ionising",
+        "ultraviolet",
+        "radioactive",
+        "vitamins",
+        "patent",
+      ],
+      questions: [
+        [
+          ["How did Percy Spencer discover that radar waves could heat food?", "珀西·斯宾塞是怎样发现雷达波能加热食物的？"],
+          ["A chocolate bar in his pocket melted", "他口袋里的巧克力化了"],
+          [
+            ["His lunch caught fire", "他的午饭着火了"],
+            ["He read about it in a book", "他在书里读到的"],
+          ],
+          ['"A chocolate bar in his pocket had melted."', "他口袋里的一块巧克力化了。"],
+        ],
+        [
+          ["How do microwaves produce heat in food?", "微波怎样在食物中产生热量？"],
+          ["They make water molecules move very fast", "它们让水分子快速运动"],
+          [
+            ["They burn the food from the outside", "它们从外面烧食物"],
+            ["They add hot water to the food", "它们往食物里加热水"],
+          ],
+          [
+            '"The rapidly changing electric field of the microwaves makes these molecules turn from side to side billions of times a second ... and this movement produces heat."',
+            "微波快速变化的电场让这些分子每秒来回转动几十亿次，这种运动产生热量。",
+          ],
+        ],
+        [
+          ["Why is microwave radiation considered different from X-rays?", "为什么微波辐射被认为和 X 射线不同？"],
+          ["It does not have enough energy to damage DNA", "它没有足够的能量破坏 DNA"],
+          [
+            ["It is much stronger than X-rays", "它比 X 射线强得多"],
+            ["It makes food radioactive", "它让食物带有放射性"],
+          ],
+          [
+            '"Microwave radiation is non-ionising, which means it does not have enough energy to damage DNA, as X-rays ... can."',
+            "微波辐射是非电离的，也就是说，它不像 X 射线那样有足够能量破坏 DNA。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

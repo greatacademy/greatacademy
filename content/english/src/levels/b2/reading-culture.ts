@@ -959,5 +959,85 @@ For businesses, these differences matter. A company that chooses the wrong colou
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-meaning-of-a-gift",
+      title: ["The meaning of a gift", "礼物的含义"],
+      body: `Every culture gives gifts, but the rules for giving them differ a great deal. A clock, a common present in many Western countries, is considered a gift that brings bad luck in China, because the phrase "to give a clock" sounds like the phrase for attending a funeral. In Japan, gifts are often wrapped with great care, and the wrapping can matter as much as what is inside. In parts of the Middle East, praising something that belongs to someone too much may lead the owner to offer it to you as a gift, which can be awkward for a visitor who did not intend to ask.
+
+Anthropologists have long been interested in gifts because they reveal how relationships work. In 1925, the French scholar Marcel Mauss published a famous essay, The Gift, in which he argued that gifts are never really free. A gift creates an obligation: the person who receives it is expected to accept it and, later, to give something in return. Through this cycle of giving, receiving and returning, people build and maintain relationships. Refusing a gift, or failing to return one, can damage a relationship or even be taken as an insult.
+
+In China, these ideas are reflected in the concept of renqing, a network of favours and obligations that connects family members, friends and colleagues. Gifts at weddings, during the Spring Festival and on visits to relatives are carefully considered, and many families keep records of who gave what, so that they can return an appropriate amount later.
+
+Some experts have argued that gifts are wasteful. In a famous paper, Joel Waldfogel estimated that people value the presents they receive at much less than the price paid for them, because the person giving does not know exactly what the person receiving wants. Money, he suggested, would be more efficient. But most people feel that giving cash can seem cold, which is why gift cards and carefully chosen presents remain popular. A gift, it seems, matters not only for what it is but for the thought and effort it shows.
+
+Customs also change. Online shopping has made it easier to send gifts across great distances, and digital red envelopes, sent through phone apps, have become very popular in China, especially during the Spring Festival.
+
+For visitors to a new country, learning the rules of gift-giving is a small but important part of understanding the culture. A gift chosen with care, given and received in the expected way, can say a great deal without a single word.`,
+      names: [
+        "Western",
+        "China",
+        "Japan",
+        "Middle",
+        "East",
+        "French",
+        "Marcel",
+        "Mauss",
+        "Gift",
+        "Spring",
+        "Festival",
+        "New",
+        "Year",
+        "Joel",
+        "Waldfogel",
+      ],
+      glossed: [
+        "anthropologists",
+        "scholar",
+        "obligation",
+        "obligations",
+        "insult",
+        "renqing",
+        "favours",
+        "colleagues",
+        "envelopes",
+        "gift-giving",
+        "digital",
+      ],
+      questions: [
+        [
+          ["Why is a clock an unlucky gift in China?", "为什么在中国钟是不吉利的礼物？"],
+          ['"To give a clock" sounds like attending a funeral', '"送钟"听起来像"送终"'],
+          [
+            ["Clocks are too expensive", "钟太贵了"],
+            ["Clocks are made in other countries", "钟是外国制造的"],
+          ],
+          ["\"The phrase 'to give a clock' sounds like the phrase for attending a funeral.\"", '"送钟"这个说法听起来像参加葬礼的"送终"。'],
+        ],
+        [
+          ["What did Marcel Mauss argue about gifts?", "马塞尔·莫斯对礼物有什么观点？"],
+          ["A gift creates an obligation to give something back", "礼物会产生回礼的义务"],
+          [
+            ["Gifts should always be money", "礼物应该总是钱"],
+            ["Gifts are only for children", "礼物只给孩子"],
+          ],
+          [
+            '"A gift creates an obligation: the person who receives it is expected to accept it and, later, to give something in return."',
+            "礼物会产生义务：收礼的人应该接受，并在以后回赠。",
+          ],
+        ],
+        [
+          ["Why do people still prefer chosen presents to cash?", "为什么人们仍然更喜欢精心挑选的礼物而不是现金？"],
+          ["A gift shows thought and effort", "礼物体现了心意和努力"],
+          [
+            ["Cash is not allowed as a gift", "现金不能当礼物"],
+            ["Presents are always cheaper", "礼物总是更便宜"],
+          ],
+          [
+            '"A gift, it seems, matters not only for what it is but for the thought and effort it shows."',
+            "看来，礼物的价值不仅在于它本身，还在于它所体现的心意和努力。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

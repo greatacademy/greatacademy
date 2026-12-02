@@ -788,5 +788,71 @@ Understanding these biases can help us make better decisions. Experts suggest as
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-why-yawns-spread",
+      title: ["Why yawns spread", "哈欠为什么会传染"],
+      body: `Try reading about yawning without yawning yourself. For many people, it is harder than you might think. Simply seeing someone yawn, hearing a yawn, or even thinking about yawning can be enough to trigger one. Scientists have tried for decades to explain this strange phenomenon, known as contagious yawning.
+
+Yawning itself is ancient and widespread. Almost all vertebrates, from fish to birds to humans, yawn. A yawn usually takes around six seconds and involves opening the mouth wide, breathing in a lot of air, stretching the jaw and often the whole body, and then breathing out more quickly. Yet its purpose remains uncertain.
+
+For a long time, many people believed that we yawn because we need more oxygen. However, experiments in which people breathed air with extra oxygen or extra carbon dioxide found that it made no difference to how often they yawned. A more recent theory suggests that yawning helps to cool the brain. Taking in a large amount of air and stretching the jaw increases blood flow to the head, which may help to lower its temperature. Supporting this idea, studies have found that people yawn less when they hold a cold pack to their forehead, and that yawning varies with the temperature outside.
+
+Contagious yawning is even harder to explain. It is found mainly in humans and some other social animals, including chimpanzees, and dogs may even catch yawns from their owners. In fact, children do not usually begin to catch yawns until the age of about four or five, the same age at which they begin to understand clearly that other people have their own ideas and feelings.
+
+This has led some researchers to link contagious yawning to empathy, the ability to share the feelings of others. Several studies have found that people are more likely to catch a yawn from a family member or close friend than from a stranger. However, the evidence is mixed. A large study in 2014 found that age was the strongest factor: older people caught yawns less often. Measures of empathy explained very little. Some researchers now think contagious yawning may be a simpler form of copying, connected with the way groups of animals coordinate their behaviour, for example by becoming sleepy or alert at the same time.
+
+What is clear is that yawning is not simply a sign of being bored, even if it can be awkward in a meeting or a classroom. The humble yawn, it seems, still has secrets to reveal. And if you have yawned while reading this, you are in good company.`,
+      glossed: [
+        "yawn",
+        "yawns",
+        "yawning",
+        "yawned",
+        "phenomenon",
+        "contagious",
+        "vertebrates",
+        "jaw",
+        "carbon",
+        "dioxide",
+        "forehead",
+        "alertness",
+        "alert",
+        "chimpanzees",
+        "empathy",
+        "coordinate",
+        "parachute",
+      ],
+      questions: [
+        [
+          ["What did experiments with extra oxygen show?", "增加氧气的实验说明了什么？"],
+          ["It made no difference to how often people yawned", "对人们打哈欠的次数没有影响"],
+          [
+            ["People yawned much more", "人们打哈欠多得多"],
+            ["People stopped yawning completely", "人们完全不再打哈欠"],
+          ],
+          ['"It made no difference to how often they yawned."', "这对他们打哈欠的频率没有影响。"],
+        ],
+        [
+          ["When do children usually begin to catch yawns?", "孩子通常什么时候开始被哈欠传染？"],
+          ["At about four or five years old", "大约四五岁"],
+          [
+            ["Before they are born", "出生之前"],
+            ["Only when they become adults", "只有长大成人后"],
+          ],
+          [
+            '"Children do not usually begin to catch yawns until the age of about four or five."',
+            "孩子通常要到四五岁左右才开始被哈欠传染。",
+          ],
+        ],
+        [
+          ["What did the large study in 2014 find?", "2014 年的大型研究发现了什么？"],
+          ["Age was the strongest factor", "年龄是最重要的因素"],
+          [
+            ["Empathy explained everything", "共情解释了一切"],
+            ["Only children catch yawns", "只有孩子会被传染"],
+          ],
+          ['"Age was the strongest factor: older people caught yawns less often."', "年龄是最重要的因素：年纪大的人被哈欠传染得更少。"],
+        ],
+      ],
+    }),
   ],
 };

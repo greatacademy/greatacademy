@@ -904,5 +904,100 @@ Most experts agree that patents encourage some kinds of innovation, especially i
         ],
       ],
     }),
+    passage({
+      id: "b2-law-laws-for-animals",
+      title: ["Laws for animals", "保护动物的法律"],
+      body: `For most of history, the law treated animals as property, no different in principle from a table or a cart. An owner could do almost anything to an animal, and harming an animal that belonged to another person was a crime only because it damaged their property. That began to change in the nineteenth century. In 1822, the British Parliament passed one of the first laws in the world against cruelty to animals, protecting cattle, horses and sheep from being beaten or mistreated. Two years later, a group of reformers set up a society to enforce it, which still exists today as the RSPCA.
+
+Since then, animal welfare laws have spread to most countries. They usually make it a crime to cause suffering that is not needed to animals and require owners to provide food, water, shelter and care. In the European Union, for example, cages for hens that were too small for them to move about were banned in 2012, and selling cosmetics tried on animals was banned in 2013.
+
+The key question for lawmakers has been which animals should be protected and why. The English philosopher Jeremy Bentham argued in 1789 that the important question was not "Can they reason?" nor "Can they talk?" but "Can they suffer?" Modern science has strengthened this argument. There is strong evidence that mammals and birds feel pain, and growing evidence that fish, octopuses and even crabs and lobsters do too. In 2022, the United Kingdom passed a law that recognised animals as sentient, able to have feelings, and included octopuses, crabs and lobsters for the first time, after a scientific review found evidence that they could feel pain.
+
+Some campaigners go further. They argue that animals should have legal rights, not just laws that protect them. In 2015, a court in Argentina gave an orangutan called Sandra some legal rights as a "non-human person", and she was later moved from a zoo to a sanctuary. But courts in other countries, including the United States, have refused to recognise animals such as chimpanzees as legal persons.
+
+The laws also reflect cultural differences. Practices that are accepted in one country may be illegal in another, from bullfighting to eating certain animals. In China, there is no single national animal welfare law, although laws protect wildlife and some cities have rules for owning pets.
+
+Critics point out that the strongest laws often apply to pets, while the billions of animals raised for food receive much less. Many argue that the real test of animal welfare law is not how it treats the animals we love, but how it treats the ones we rarely see.`,
+      names: [
+        "British",
+        "Parliament",
+        "RSPCA",
+        "European",
+        "Union",
+        "English",
+        "Jeremy",
+        "Bentham",
+        "United",
+        "Kingdom",
+        "Argentina",
+        "Sandra",
+        "States",
+        "China",
+      ],
+      glossed: [
+        "philosopher",
+        "persons",
+        "cruelty",
+        "cattle",
+        "mistreated",
+        "reformers",
+        "enforce",
+        "welfare",
+        "regulate",
+        "hens",
+        "cosmetics",
+        "lawmakers",
+        "mammals",
+        "octopuses",
+        "crabs",
+        "lobsters",
+        "sentient",
+        "campaigners",
+        "orangutan",
+        "non-human",
+        "sanctuary",
+        "chimpanzees",
+        "bullfighting",
+        "wildlife",
+      ],
+      questions: [
+        [
+          ["How did the law treat animals for most of history?", "历史上大多数时候，法律怎样看待动物？"],
+          ["As property, like a table or a cart", "作为财产，就像桌子或推车"],
+          [
+            ["As members of the family", "作为家庭成员"],
+            ["As persons with rights", "作为有权利的人"],
+          ],
+          [
+            '"The law treated animals as property, no different in principle from a table or a cart."',
+            "法律把动物当作财产，原则上和桌子或推车没什么不同。",
+          ],
+        ],
+        [
+          ["What question did Jeremy Bentham think was most important?", "杰里米·边沁认为最重要的问题是什么？"],
+          ["Can they suffer?", "它们能感受痛苦吗？"],
+          [
+            ["Can they talk?", "它们会说话吗？"],
+            ["Can they reason?", "它们会推理吗？"],
+          ],
+          [
+            "\"The important question was not 'Can they reason?' nor 'Can they talk?' but 'Can they suffer?'\"",
+            '重要的问题不是"它们会推理吗"或"它们会说话吗"，而是"它们能感受痛苦吗"。',
+          ],
+        ],
+        [
+          ["What did the United Kingdom do in 2022?", "英国在 2022 年做了什么？"],
+          ["It recognised animals, including octopuses and crabs, as able to have feelings", "它承认包括章鱼和螃蟹在内的动物有感受"],
+          [
+            ["It banned all pets", "它禁止了所有宠物"],
+            ["It gave chimpanzees legal rights", "它赋予黑猩猩法律权利"],
+          ],
+          [
+            '"The United Kingdom passed a law that recognised animals as sentient ... and included octopuses, crabs and lobsters for the first time."',
+            "英国通过法律，正式承认动物有感知能力，并首次把章鱼、螃蟹和龙虾包括在内。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -830,5 +830,112 @@ We can protect ourselves with a few simple habits. Before sharing, read the whol
         ],
       ],
     }),
+    passage({
+      id: "b2-media-when-films-learned-to-talk",
+      title: ["When films learned to talk", "电影学会说话的时候"],
+      body: `For the first thirty years of cinema, films had no recorded voices. Audiences watched actors move their lips while words appeared on cards between scenes. Yet silent films were rarely silent. In large cinemas, orchestras played music to match the action; in small ones, a single pianist improvised. Some cinemas in Japan employed narrators called benshi, who stood beside the screen and explained the story, voicing the characters. The best benshi were stars in their own right, and audiences chose films according to who was narrating.
+
+Silent cinema developed its own strong language. Because characters could not speak, directors told stories through faces, gestures and images. Comedians such as Charlie Chaplin and Buster Keaton became famous around the world, in part because their films needed no translation. A film made in Hollywood could be shown in Paris, Shanghai or Buenos Aires simply by changing the cards.
+
+Inventors had tried to combine sound and pictures almost from the start, but early systems could not keep them together or make the sound loud enough for a large hall. By about 1925, new technology made it possible. In 1927, the American studio Warner Brothers released The Jazz Singer, in which the star, Al Jolson, sang several songs and spoke a few lines, including the famous words "You ain't heard nothing yet!" Audiences were thrilled, and within about three years, most new films in the United States had sound.
+
+The change was dramatic. Studios had to build soundproof stages, and cinemas had to buy expensive new equipment. Cameras, which were noisy, were put in heavy boxes, so early sound films were often stiff and static. Some stars of the silent era discovered that their voices did not suit the new medium, or that their accents were not liked, and their careers ended. Some critics and directors, including Chaplin, argued that sound would destroy the art of film; he continued to make films without dialogue for several more years.
+
+Sound also changed the international film business. Films now had to be translated, either with subtitles or by recording new voices, a process called dubbing. Some countries, such as Germany, Italy and Spain, became used to dubbing, while others, such as the Netherlands and the Scandinavian countries, preferred subtitles.
+
+Within a few years, filmmakers learned to use sound in creative ways: for music, for silence, for sounds heard off screen. Today, sound is so much a part of film that it is hard to imagine cinema without it. Yet silent films are still watched, studied and loved, and they remind us that a story can be told well without a single spoken word.`,
+      names: [
+        "Japan",
+        "Charlie",
+        "Chaplin",
+        "Buster",
+        "Keaton",
+        "Hollywood",
+        "Paris",
+        "Shanghai",
+        "Buenos",
+        "Aires",
+        "American",
+        "Warner",
+        "Brothers",
+        "Jazz",
+        "Singer",
+        "Al",
+        "Jolson",
+        "United",
+        "States",
+        "Germany",
+        "Italy",
+        "Spain",
+        "Netherlands",
+        "Scandinavian",
+        "China",
+      ],
+      glossed: [
+        "lips",
+        "stiff",
+        "cinema",
+        "cinemas",
+        "audiences",
+        "orchestras",
+        "pianist",
+        "improvised",
+        "narrators",
+        "narrating",
+        "benshi",
+        "voicing",
+        "gestures",
+        "comedians",
+        "studio",
+        "studios",
+        "ain't",
+        "soundproof",
+        "static",
+        "era",
+        "medium",
+        "dialogue",
+        "subtitles",
+        "dubbing",
+        "filmmakers",
+      ],
+      questions: [
+        [
+          ["What did benshi do in Japanese cinemas?", '日本电影院里的"弁士"做什么？'],
+          ["They explained the story and voiced the characters", "他们讲解故事，为角色配音"],
+          [
+            ["They played the piano", "他们弹钢琴"],
+            ["They sold tickets", "他们卖票"],
+          ],
+          [
+            '"Narrators called benshi ... stood beside the screen and explained the story, voicing the characters."',
+            "被称为弁士的解说员站在银幕旁讲解故事，为角色配音。",
+          ],
+        ],
+        [
+          ["Why could silent films be shown easily around the world?", "为什么无声电影容易在世界各地放映？"],
+          ["Only the cards with words needed changing", "只需要换掉字幕卡"],
+          [
+            ["Everyone in the world spoke English", "世界上每个人都说英语"],
+            ["The films had no stories", "这些电影没有故事"],
+          ],
+          [
+            '"A film made in Hollywood could be shown in Paris, Shanghai or Buenos Aires simply by changing the cards."',
+            "好莱坞的电影只需换掉字幕卡，就能在巴黎、上海或布宜诺斯艾利斯放映。",
+          ],
+        ],
+        [
+          ["What happened to some silent film stars when sound arrived?", "有声电影到来后，一些无声电影明星怎样了？"],
+          ["Their careers ended because their voices did not suit sound films", "因为声音不适合有声电影，他们的事业结束了"],
+          [
+            ["They all became singers", "他们都成了歌手"],
+            ["They moved to Japan", "他们搬到了日本"],
+          ],
+          [
+            '"Some stars of the silent era discovered that their voices did not suit the new medium ... and their careers ended."',
+            "一些无声电影时代的明星发现自己的声音不适合新媒介，事业就此结束。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

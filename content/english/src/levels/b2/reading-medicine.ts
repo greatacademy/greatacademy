@@ -937,5 +937,104 @@ Yet the story has a worrying modern chapter. In some countries, particularly the
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-end-of-pain-in-surgery",
+      title: ["The end of pain in surgery", "手术不再疼痛"],
+      body: `Before the middle of the nineteenth century, surgery was a terrible experience. Patients were completely awake as surgeons cut into them. Some were given alcohol or opium, but these did little to stop the pain. Speed was the most important skill: a famous London surgeon, Robert Liston, could remove a leg in less than three minutes. Many patients chose to die rather than face the knife, and surgery was used only when there was no other choice.
+
+That changed on 16 October 1846, in a room at the Massachusetts General Hospital in Boston. A dentist called William Morton held a glass container to the mouth of a patient, Edward Abbott, who breathed in a gas called ether. Abbott fell into a deep sleep, and a surgeon removed a tumour from his neck. When Abbott woke up, he said that he had felt no pain. The surgeon turned to the doctors watching and said, "Gentlemen, this is no humbug." The room where it happened is still known as the Ether Dome.
+
+News spread quickly. Within months, ether was being used in hospitals across Europe. In 1847, a Scottish doctor, James Simpson, began using another substance, chloroform, which was easier to use, and in 1853 Queen Victoria accepted chloroform during the birth of her eighth child. Her approval helped persuade many people that anaesthesia was safe and proper, even in childbirth.
+
+Others had made similar discoveries. An American doctor, Crawford Long, had used ether in operations several years earlier but had not published his results. Centuries before, the Chinese surgeon Hua Tuo was said to have used a medicine mixed into wine to put patients to sleep, although its recipe has been lost.
+
+Anaesthesia transformed medicine. Surgeons could now work slowly and carefully, which allowed far more complex operations on the abdomen, chest and, eventually, the brain and heart. But early anaesthesia was dangerous. It was difficult to control the dose, and some patients never woke up. Another problem remained: infection. Many patients survived the operation only to die of infection afterwards, until the work of Joseph Lister around 1867 introduced antiseptic methods.
+
+Modern anaesthesia is very different. Anaesthetists use a mix of drugs to make patients unconscious, prevent pain and relax the muscles, while machines monitor breathing, heart rate and oxygen levels. Deaths caused by anaesthesia, once common, are now extremely rare in wealthy countries, although access to safe anaesthesia remains limited in many poorer parts of the world.
+
+Today, more than three hundred million operations are performed every year. Almost none of them would be possible without the discovery made in that room in Boston.`,
+      names: [
+        "London",
+        "Robert",
+        "Liston",
+        "Massachusetts",
+        "General",
+        "Hospital",
+        "Boston",
+        "William",
+        "Morton",
+        "Edward",
+        "Abbott",
+        "Ether",
+        "Dome",
+        "Europe",
+        "Scottish",
+        "James",
+        "Simpson",
+        "Queen",
+        "Victoria",
+        "American",
+        "Crawford",
+        "Long",
+        "Chinese",
+        "Hua",
+        "Tuo",
+        "Joseph",
+        "Lister",
+      ],
+      glossed: [
+        "surgery",
+        "opium",
+        "dentist",
+        "ether",
+        "tumour",
+        "humbug",
+        "chloroform",
+        "anaesthesia",
+        "anaesthetics",
+        "anaesthetists",
+        "childbirth",
+        "abdomen",
+        "dose",
+        "infection",
+        "antiseptic",
+        "unconscious",
+        "monitor",
+        "numb",
+        "procedures",
+      ],
+      questions: [
+        [
+          ["What was the most important skill of surgeons before anaesthesia?", "麻醉出现之前，外科医生最看重的技能是什么？"],
+          ["Speed", "速度"],
+          [
+            ["Gentle hands", "温柔的手"],
+            ["Talking to patients", "和病人交谈"],
+          ],
+          ['"Speed was the most important skill."', "速度是最受重视的技能。"],
+        ],
+        [
+          ["How did Queen Victoria help anaesthesia?", "维多利亚女王怎样帮助了麻醉的推广？"],
+          ["She accepted chloroform during the birth of her child", "她在生孩子时接受了氯仿"],
+          [
+            ["She paid for the first operation", "她为第一次手术付了钱"],
+            ["She invented chloroform", "她发明了氯仿"],
+          ],
+          [
+            '"Queen Victoria accepted chloroform during the birth of her eighth child. Her approval helped persuade many people that anaesthesia was safe."',
+            "维多利亚女王生第八个孩子时接受了氯仿，她的认可让许多人相信麻醉是安全的。",
+          ],
+        ],
+        [
+          ["What problem remained after anaesthesia was discovered?", "麻醉被发现后，还剩下什么问题？"],
+          ["Many patients died of infection after operations", "许多病人术后死于感染"],
+          [
+            ["Surgeons became too slow", "外科医生变得太慢"],
+            ["Patients could not sleep", "病人无法入睡"],
+          ],
+          ['"Many patients survived the operation only to die of infection afterwards."', "许多病人挺过了手术，却在术后死于感染。"],
+        ],
+      ],
+    }),
   ],
 };

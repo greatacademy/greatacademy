@@ -881,5 +881,88 @@ In recent years, the number of cities ready to host has fallen fast, and several
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-small-loans-big-hopes",
+      title: ["Small loans, big hopes", "小额贷款，大希望"],
+      body: `In 1976, an economics professor in Bangladesh called Muhammad Yunus lent twenty-seven dollars of his own money to a group of forty-two women in a poor village. They made bamboo stools to sell, but they had to borrow from moneylenders at very high rates of interest, which left them with almost nothing. With his small loan, they could buy their materials themselves and keep the profit. All of them paid him back.
+
+From this experiment grew the Grameen Bank, which lends small amounts of money to poor people, most of them women, who have no property to offer as security. Instead of security, the bank relies on groups: borrowers meet regularly, and members of a group support and encourage each other to repay. The idea, known as microfinance, spread around the world. By about 2005, microfinance institutions were serving many millions of people, and in 2006, Yunus and the Grameen Bank received the Nobel Peace Prize.
+
+The hopes were enormous. Microfinance was described as a way to end poverty by turning poor people into small business owners. Women would gain independence and status within their families, and the profits from their businesses would pay for food, health care and the education of their children.
+
+Then experts began to test these claims more carefully. Between 2009 and 2015, researchers carried out randomised studies in six countries, comparing areas where microfinance was introduced with similar areas where it was not. The results were disappointing for those who had expected a revolution. Access to small loans helped some people expand existing businesses and gave families more choices, but on average, it did not raise incomes much, reduce poverty or improve health and education. A small number of borrowers did very well; most saw little change.
+
+There were also problems. In some places, as microfinance began to make a profit, commercial lenders entered the market and charged high interest rates. In the Indian state of Andhra Pradesh in 2010, many borrowers had taken loans from several lenders and could not repay, and aggressive collection methods led to a crisis.
+
+Yet microfinance is not a failure. Researchers note that poor families often use loans not to start businesses but to manage the good and bad times of life: paying for a medical emergency, buying seeds before a harvest or dealing with irregular income. Many experts now believe that poor people need a wider range of financial services, including safe places to save and insurance, not only loans. The lesson of microfinance may be that there is no single solution to poverty, but that giving poor people more financial tools can still make their lives a little more secure.`,
+      names: [
+        "Bangladesh",
+        "Muhammad",
+        "Yunus",
+        "Grameen",
+        "Bank",
+        "Nobel",
+        "Peace",
+        "Prize",
+        "Indian",
+        "Andhra",
+        "Pradesh",
+        "M-Pesa",
+        "Kenya",
+      ],
+      glossed: [
+        "bamboo",
+        "stools",
+        "moneylenders",
+        "microfinance",
+        "borrowers",
+        "repay",
+        "repayment",
+        "randomised",
+        "lenders",
+        "aggressive",
+        "harvest",
+        "irregular",
+        "insurance",
+      ],
+      questions: [
+        [
+          ["Why did the women in the village have almost nothing left?", "为什么村里的妇女几乎一无所剩？"],
+          ["They borrowed from moneylenders at very high interest", "她们以很高的利息向放债人借钱"],
+          [
+            ["Nobody wanted to buy their stools", "没人买她们的凳子"],
+            ["The bamboo was too expensive", "竹子太贵"],
+          ],
+          [
+            '"They had to borrow from moneylenders at very high rates of interest, which left them with almost nothing."',
+            "她们只能以很高的利息向放债人借钱，结果几乎什么也剩不下。",
+          ],
+        ],
+        [
+          ["What did the studies in six countries find?", "六个国家的研究发现了什么？"],
+          ["On average, small loans did not raise incomes much", "平均来说，小额贷款并没有显著提高收入"],
+          [
+            ["Microfinance ended poverty in every area", "小额信贷消除了所有地区的贫困"],
+            ["Most borrowers became rich", "大多数借款人发了财"],
+          ],
+          [
+            '"On average, it did not raise incomes much, reduce poverty or improve health and education."',
+            "平均来说，它并没有显著提高收入、减少贫困或改善健康和教育。",
+          ],
+        ],
+        [
+          ["How do poor families often use small loans?", "贫困家庭常常怎样使用小额贷款？"],
+          ["To manage the good and bad times of life, like a medical emergency", "应对生活中的起伏，比如医疗急需"],
+          [
+            ["To buy expensive cars", "买昂贵的汽车"],
+            ["To travel abroad", "出国旅行"],
+          ],
+          [
+            '"Poor families often use loans not to start businesses but to manage the good and bad times of life."',
+            "贫困家庭借钱常常不是为了创业，而是为了应对生活中的起伏。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -875,5 +875,99 @@ But most marine scientists agree that these efforts can only buy time. A major r
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-rising-sea",
+      title: ["The rising sea", "上升的海平面"],
+      body: `Since 1900, the average level of the oceans of the world has risen by around twenty centimetres. That may not sound like much, but the rate is increasing. Around 1995, the sea was rising by around two millimetres a year; it is now rising by more than four. Scientists expect a further rise of between thirty centimetres and one metre by the end of this century, depending on how much the world reduces its emissions, and much more in the centuries that follow.
+
+There are two main causes. The first is that water expands as it gets warmer. The oceans have absorbed more than ninety percent of the extra heat trapped by greenhouse gases, and warmer water takes up more space. The second is melting ice on land. Mountain glaciers around the world are getting smaller, and the huge ice sheets of Greenland and Antarctica are losing hundreds of billions of tonnes of ice every year. Ice that melts on land adds new water to the sea. Ice that is already in the water, such as sea ice in the Arctic, does not raise the sea level when it melts.
+
+The greatest uncertainty concerns the ice sheets. If the whole of the Greenland ice sheet melted, the sea would rise by about seven metres, and the West Antarctic ice sheet could add several more. This would take centuries, but scientists worry that parts of these ice sheets may pass tipping points, after which their loss cannot be stopped even if temperatures stabilise.
+
+The effects are already being felt. Higher seas make storm surges more damaging, as water pushed by strong winds reaches further inland. Salt water enters rivers and underground water supplies, damaging farmland and drinking water. Island nations that lie close to sea level, such as Tuvalu and the Maldives, face a threat to their very future, and some families have already moved.
+
+Many of the largest cities in the world are on the coast, including Shanghai, Mumbai, New York and Lagos. Some are also sinking, as underground water is taken out. Jakarta, the capital of Indonesia, is sinking so fast in some areas that the government has decided to build a new capital on another island.
+
+Cities are responding in different ways. The Netherlands, a third of which lies below sea level, has built an advanced system of dams, barriers and dunes, and has also created space for rivers to flood without danger. London relies on the Thames Barrier, which closes during high tides. But protecting them is expensive, and not every place can be protected. The more the world gets warmer, the more difficult these choices will become.`,
+      names: [
+        "Greenland",
+        "Antarctica",
+        "Arctic",
+        "West",
+        "Antarctic",
+        "Tuvalu",
+        "Maldives",
+        "Shanghai",
+        "Mumbai",
+        "New",
+        "York",
+        "Lagos",
+        "Jakarta",
+        "Indonesia",
+        "Netherlands",
+        "London",
+        "Thames",
+        "Barrier",
+      ],
+      glossed: [
+        "tipping",
+        "millimetres",
+        "emissions",
+        "expands",
+        "greenhouse",
+        "glaciers",
+        "tonnes",
+        "overflow",
+        "uncertainty",
+        "stabilise",
+        "surges",
+        "inland",
+        "farmland",
+        "dams",
+        "barriers",
+        "dunes",
+        "tides",
+        "wetlands",
+        "mangrove",
+      ],
+      questions: [
+        [
+          ["Why does warmer water make the sea rise?", "为什么变暖的海水会让海平面上升？"],
+          ["Water expands as it warms", "水受热会膨胀"],
+          [
+            ["Warm water makes it rain more", "温暖的水让雨更多"],
+            ["Fish need more space in warm water", "鱼在暖水里需要更多空间"],
+          ],
+          [
+            '"The first is that water expands as it gets warmer ... warmer water takes up more space."',
+            "第一个原因是水受热膨胀，暖水占据更多空间。",
+          ],
+        ],
+        [
+          ["Why does melting sea ice not raise the sea level?", "为什么海冰融化不会让海平面上升？"],
+          ["It is already in the water", "它本来就浮在水中"],
+          [
+            ["It turns into gas", "它变成了气体"],
+            ["It is too small to matter", "它太小，没有影响"],
+          ],
+          [
+            '"Ice that is already in the water ... does not raise the sea level when it melts."',
+            "已经浮在水中的冰融化后不会让海平面上升。",
+          ],
+        ],
+        [
+          ["Why is Indonesia building a new capital?", "印度尼西亚为什么要建新首都？"],
+          ["Jakarta is sinking fast in some areas", "雅加达部分地区下沉很快"],
+          [
+            ["Jakarta has become too cold", "雅加达变得太冷"],
+            ["The old capital was destroyed by war", "旧首都毁于战争"],
+          ],
+          [
+            '"Jakarta ... is sinking so fast in some areas that the government has decided to build a new capital on another island."',
+            "雅加达部分地区下沉得太快，政府决定在另一个岛上建新首都。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

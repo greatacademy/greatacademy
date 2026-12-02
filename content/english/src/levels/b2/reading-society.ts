@@ -794,5 +794,57 @@ Keeping pets also raises questions. Some breeds have been bred for their looks i
         ],
       ],
     }),
+    passage({
+      id: "b2-society-cities-built-for-bikes",
+      title: ["Cities built for bicycles", "为自行车而建的城市"],
+      body: `In Copenhagen, the capital of Denmark, more people travel to work or school by bike than by car. In Amsterdam, there are more bikes than residents. Yet these cities were not always like this. In the years after 1960, both were filling with cars, and plans were made to build large roads through their historic centres.
+
+What changed? In the Netherlands, a turning point came around 1972. The number of people killed on the roads had risen fast, and more than four hundred of them in a single year were children. Parents organised protests under the slogan "Stop the child murder", and the oil crisis of 1973 made people think again about their dependence on cars. Over the following decades, Dutch cities built networks of separate cycle paths, reduced speed limits and designed streets in which cars had to share space and move slowly.
+
+The lesson from these cities is that people cycle when it feels safe and easy, not only when they are especially fit or committed to the environment. Painted lines on a busy road do not make most people feel safe. Separate lanes, protected from traffic by kerbs, do. Studies have found that when cities build connected networks of protected lanes, the number of cyclists rises quickly, including older people, women and children, who are often the first to stop cycling when roads feel dangerous.
+
+China offers a different story. Around 1985, it was known as the "kingdom of bikes", and millions of people rode to work every day in Beijing and Shanghai. As incomes rose, many switched to cars, and bike lanes were made narrower or removed. In recent years, however, shared bikes that can be unlocked with a phone, and electric bikes, have brought cycling back to Chinese streets in large numbers, and cities such as Beijing have built new cycle paths.
+
+People in favour of cycling point to many benefits. Bikes take up far less space than cars, produce no emissions and are cheap to buy and use. Regular cycling improves health; one large British study found that people who cycled to work had a much lower risk of heart disease and cancer than those who drove.
+
+Not everyone is convinced. Shop owners sometimes fear that removing parking will cost them customers, although research often finds that people who arrive on foot or by bike visit more often and spend as much over a month. But the examples of Copenhagen and Amsterdam show that the shape of a city is not fixed. With political will and careful design, streets can be changed to serve people rather than cars.`,
+      names: ["Copenhagen", "Denmark", "Amsterdam", "Netherlands", "Dutch", "China", "Beijing", "Shanghai", "Chinese", "British"],
+      glossed: ["unlocked", "cycle", "cycling", "cyclists", "commuters", "slogan", "kerbs", "emissions", "resent"],
+      questions: [
+        [
+          ["What happened in the Netherlands in the early 1970s?", "二十世纪七十年代初荷兰发生了什么？"],
+          ["Parents protested about the number of children killed on the roads", "父母抗议道路上死亡的儿童太多"],
+          [
+            ["The government banned all cars", "政府禁止了所有汽车"],
+            ["Bicycles became too expensive", "自行车变得太贵"],
+          ],
+          [
+            '"More than four hundred of them in a single year were children. Parents organised protests."',
+            "一年里有四百多名死者是儿童，父母们组织了抗议。",
+          ],
+        ],
+        [
+          ["What makes most people feel safe enough to cycle?", "什么让大多数人觉得骑车足够安全？"],
+          ["Separate lanes protected from traffic", "与车流隔开、受到保护的车道"],
+          [
+            ["Painted lines on busy roads", "繁忙道路上画的线"],
+            ["Wearing bright clothes", "穿颜色鲜艳的衣服"],
+          ],
+          ['"Separate lanes, protected from traffic by kerbs, do."', "用路缘石或停放的汽车与车流隔开的独立车道才能做到。"],
+        ],
+        [
+          ["What brought cycling back to Chinese streets?", "什么让骑车重新回到了中国的街头？"],
+          ["Shared bikes unlocked by phone and electric bikes", "用手机开锁的共享单车和电动车"],
+          [
+            ["A ban on cars in every city", "每个城市都禁止汽车"],
+            ["Lower prices for oil", "油价下降"],
+          ],
+          [
+            '"Shared bikes that can be unlocked with a phone, and electric bikes, have brought cycling back to Chinese streets."',
+            "用手机就能开锁的共享单车和电动自行车，让骑车重新回到了中国街头。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

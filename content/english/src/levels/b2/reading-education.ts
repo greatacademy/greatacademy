@@ -811,5 +811,75 @@ The debate reflects a deeper question about the purpose of education and who sho
         ],
       ],
     }),
+    passage({
+      id: "b2-education-should-every-child-learn-to-code",
+      title: ["Should every child learn to code?", "每个孩子都该学编程吗？"],
+      body: `In 2014, England became one of the first countries to make computer programming part of the national curriculum for all children from the age of five. Since then, many other countries, including China, South Korea and Estonia, have added coding or computational thinking to their schools. Governments argue that in a world run by software, every child should understand how it works. But not everyone agrees about what children should learn, or why.
+
+The arguments in favour are strong. Jobs that require digital skills are growing in almost every industry, and they are often well paid. Learning to code, people in favour say, teaches more than a practical skill. Writing a program requires breaking a problem into small steps, thinking logically, checking ideas and correcting mistakes, an approach sometimes called computational thinking. These habits may be useful far beyond computers.
+
+There is also an argument about fairness. Before coding entered the curriculum, children often learned it only if their parents knew about it, or if they attended a club after school. These children were more likely to be boys and from richer families. Teaching it to everyone, people in favour say, gives all children a chance to discover whether they enjoy it.
+
+Critics raise several concerns. Some argue that the evidence that computational thinking carries over to other subjects is weak; learning to program makes people better at programming, but not always at solving problems in general. Others point out that technology changes quickly. The programming languages taught today may be out of date by the time young children enter work, and recent advances in artificial intelligence, which can now write code from simple instructions, have led some to question whether coding will remain a valuable skill at all.
+
+Teachers raise practical problems too. Many never had any training in computing, and schools in many countries struggle to recruit specialist teachers, who can often earn more in industry. In England, surveys have found that many primary teachers feel unconfident teaching the subject. Time is also limited: every hour spent on coding is an hour not spent on something else.
+
+Many educators now argue for a broader approach. Rather than focusing only on writing code, they suggest teaching children how digital technology works in general: how the internet moves information, how data is collected and used, how algorithms make decisions and how artificial intelligence can be wrong. In this view, the goal is not to turn every child into a programmer, any more than science lessons aim to turn every child into a scientist. It is to help children understand, question and shape the technology that will play such a large part in their lives.`,
+      names: ["England", "China", "South", "Korea", "Estonia"],
+      glossed: [
+        "programming",
+        "programmer",
+        "curriculum",
+        "coding",
+        "code",
+        "computational",
+        "software",
+        "digital",
+        "logically",
+        "animations",
+        "motivating",
+        "computing",
+        "recruit",
+        "specialist",
+        "unconfident",
+        "educators",
+        "algorithms",
+      ],
+      questions: [
+        [
+          ["What is computational thinking?", "什么是计算思维？"],
+          ["Breaking a problem into steps, checking ideas and correcting mistakes", "把问题分解成步骤、检验想法、纠正错误"],
+          [
+            ["Using a computer to do homework", "用电脑写作业"],
+            ["Reading about famous scientists", "阅读著名科学家的故事"],
+          ],
+          [
+            '"Writing a program requires breaking a problem into small steps, thinking logically, checking ideas and correcting mistakes, an approach sometimes called computational thinking."',
+            "编写程序要把问题分成小步骤、有逻辑地思考、检验想法、纠正错误，这种方法有时被称为计算思维。",
+          ],
+        ],
+        [
+          ["Why do some people question whether coding will stay valuable?", "为什么有人怀疑编程是否会一直有价值？"],
+          ["Artificial intelligence can now write code from simple instructions", "人工智能现在能根据简单指令写代码"],
+          [
+            ["Computers are becoming less common", "电脑越来越少见"],
+            ["Children no longer enjoy games", "孩子们不再喜欢游戏"],
+          ],
+          [
+            '"Artificial intelligence, which can now write code from simple instructions, [has] led some to question whether coding will remain a valuable skill."',
+            "人工智能现在能根据简单指令写代码，这让一些人怀疑编程是否仍是有价值的技能。",
+          ],
+        ],
+        [
+          ["What broader approach do many educators suggest?", "许多教育者建议什么更广泛的方法？"],
+          ["Teaching how digital technology works in general", "教孩子数字技术总体上是如何运作的"],
+          [
+            ["Removing computers from schools", "把电脑从学校拿走"],
+            ["Teaching only one programming language", "只教一种编程语言"],
+          ],
+          ['"They suggest teaching children how digital technology works in general."', "他们建议更全面地教孩子数字技术是怎样运作的。"],
+        ],
+      ],
+    }),
   ],
 };
