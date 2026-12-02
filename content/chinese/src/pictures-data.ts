@@ -3464,6 +3464,20 @@ export const notDrawn: readonly string[] = [
   "主任",
   "人事",
   "上司",
+  "出差",
+  "汇报",
+  "职工",
+  "同行",
+  "教授",
+  "公务员",
+  "商人",
+  "店主",
+  "优秀",
+  "新秀",
+  "能干",
+  "特长",
+  "长处",
+  "短处",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
