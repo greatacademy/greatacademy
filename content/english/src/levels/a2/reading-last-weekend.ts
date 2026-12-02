@@ -2291,5 +2291,124 @@ That night, we ate hot noodles and slept very well. I already want to go back.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-flea-market",
+      title: ["The Flea Market", "跳蚤市场"],
+      body: `On Sunday morning, my mom and I went to a flea market in the old part of town. A flea market is a market where people sell old and used things. My mom loves it.
+
+There were more than one hundred tables. People sold old books, records, cameras, clocks, toys, clothes and furniture. Some things were very old. One man had a radio that was seventy years old. Another woman sold old coins and stamps from many countries.
+
+My mom was looking for a small table for our balcony. I was looking for comics. We walked slowly from table to table.
+
+At one table, I found a box of old comic books. Some of them were older than my dad! The seller wanted ten yuan for each one. I only had thirty yuan. "Can I have four for thirty?" I asked. The seller laughed. "You are a good businessman," he said. "OK!"
+
+My mom found a small wooden table. It was a bit dirty, and one leg was loose. The seller wanted two hundred yuan, but my mom said one hundred and fifty. In the end, they agreed on one hundred and sixty.
+
+At home, we cleaned the table and fixed the leg. Now it is on our balcony, and I read my comics there.`,
+      glossed: [
+        "flea",
+        "records",
+        "furniture",
+        "coins",
+        "stamps",
+        "balcony",
+        "comics",
+        "comic",
+        "seller",
+        "yuan",
+        "businessman",
+        "loose",
+        "agreed",
+      ],
+      questions: [
+        [
+          ["What is a flea market?", "什么是跳蚤市场？"],
+          ["A market where people sell old and used things", "人们出售旧物和二手货的市场"],
+          [
+            ["A market for animals", "卖动物的市场"],
+            ["A market for fresh food", "卖新鲜食物的市场"],
+          ],
+          ['"A flea market is a market where people sell old and used things."', "跳蚤市场是人们出售旧物和二手货的市场。"],
+        ],
+        [
+          ["How many comic books did the writer buy for thirty yuan?", "作者用三十元买了几本漫画？"],
+          ["Four", "四本"],
+          [
+            ["Three", "三本"],
+            ["Ten", "十本"],
+          ],
+          ['"Can I have four for thirty?" I asked.', '我问："三十元买四本可以吗？"'],
+        ],
+        [
+          ["How much did Mom pay for the table?", "妈妈买桌子花了多少钱？"],
+          ["One hundred and sixty yuan", "一百六十元"],
+          [
+            ["Two hundred yuan", "两百元"],
+            ["One hundred and fifty yuan", "一百五十元"],
+          ],
+          ['"In the end, they agreed on one hundred and sixty."', "最后他们商定了一百六十元。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-my-first-magic-trick",
+      title: ["My First Magic Trick", "我的第一个魔术"],
+      body: `Last Saturday, my uncle came to visit. He is not a real magician, but he knows a lot of tricks. After lunch, he took a coin out of his pocket. He held it in his right hand, closed his hand and blew on it. When he opened his hand, the coin was gone! Then he found it behind my ear.
+
+"Teach me!" I said. At first, he said no. "A magician never tells his secrets," he said. But in the end, he agreed to teach me one trick, if I promised to practice.
+
+The secret was simple. He never put the coin in his right hand at all. He only pretended to. It stayed hidden in his left hand the whole time. The important part is your eyes. You must look at the empty hand, because people look where you look.
+
+I practiced in front of the mirror all afternoon. At first, I dropped the coin again and again. My hands felt slow and clumsy. But by the evening, I could do it quite well.
+
+On Sunday, I tried it on my grandma. She was really surprised, and she laughed a lot. She asked me how I did it, but I did not tell her. A magician never tells his secrets!`,
+      glossed: [
+        "trick",
+        "uncle",
+        "magician",
+        "tricks",
+        "coin",
+        "blew",
+        "secrets",
+        "promised",
+        "simple",
+        "pretended",
+        "empty",
+        "mirror",
+        "dropped",
+        "clumsy",
+        "quite",
+        "surprised",
+      ],
+      questions: [
+        [
+          ["Where did the uncle find the coin?", "叔叔在哪里找到了硬币？"],
+          ["Behind the ear of the writer", "在作者的耳朵后面"],
+          [
+            ["In his pocket", "在他口袋里"],
+            ["Under the table", "在桌子底下"],
+          ],
+          ['"Then he found it behind my ear."', "然后他在我耳朵后面找到了它。"],
+        ],
+        [
+          ["What was the secret of the trick?", "这个魔术的秘密是什么？"],
+          ["The coin stayed in his left hand", "硬币一直在他左手里"],
+          [
+            ["He had two coins", "他有两枚硬币"],
+            ["The coin went into his sleeve", "硬币进了袖子"],
+          ],
+          ['"It stayed hidden in his left hand the whole time."', "它一直藏在他的左手里。"],
+        ],
+        [
+          ["Why must you look at the empty hand?", "为什么要看着空的那只手？"],
+          ["People look where you look", "人们会看你看的地方"],
+          [
+            ["To see the coin better", "为了看清硬币"],
+            ["To make the coin go away", "为了让硬币消失"],
+          ],
+          ['"You must look at the empty hand, because people look where you look."', "你必须看着那只空手，因为人们会看你看的地方。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2472,5 +2472,139 @@ People of all ages can play golf. It is not fast, and you walk a lot. A round of
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-hiking-in-the-hills",
+      title: ["Hiking in the Hills", "山间徒步"],
+      body: `My uncle loves hiking. Last month, he took me on my first real hike in the hills outside our city. It was twelve kilometers long.
+
+The night before, he helped me pack my backpack. "The most important things are water, food, a rain jacket and good shoes," he said. We also took a map, sun cream and a small first aid kit. "Never go hiking without telling someone where you are going," he said. So we told my mom our route.
+
+We started at seven in the morning, when it was still cool. The path went up through a forest. It was steep, and soon I was breathing hard. My uncle said, "Walk slowly and take small steps. It is not a race." We stopped often to drink water.
+
+After three hours, we reached the top of the hill. The view was wonderful. We could see our whole city, the river and other hills far away. We sat on a rock and ate our sandwiches.
+
+On the way down, my uncle taught me the names of some trees and birds. He also picked up some rubbish that other people had left. "Leave nothing but footprints," he said.
+
+When we got home, my legs were tired, but I felt great. Next month, we will try a longer hike.`,
+      glossed: [
+        "hiking",
+        "hike",
+        "backpack",
+        "jacket",
+        "cream",
+        "kit",
+        "route",
+        "steep",
+        "breathing",
+        "steps",
+        "view",
+        "sandwiches",
+        "rubbish",
+        "footprints",
+      ],
+      questions: [
+        [
+          ["What did the uncle say are the most important things?", "叔叔说最重要的东西是什么？"],
+          ["Water, food, a rain jacket and good shoes", "水、食物、雨衣和好鞋"],
+          [
+            ["A phone and a camera", "手机和相机"],
+            ["Money and toys", "钱和玩具"],
+          ],
+          [
+            '"The most important things are water, food, a rain jacket and good shoes," he said.',
+            '他说："最重要的是水、食物、雨衣和好鞋。"',
+          ],
+        ],
+        [
+          ["Why did they tell Mom their route?", "他们为什么把路线告诉妈妈？"],
+          ["You should never hike without telling someone where you go", "徒步一定要告诉别人去向"],
+          [
+            ["Mom wanted to come", "妈妈想来"],
+            ["Mom had the map", "妈妈拿着地图"],
+          ],
+          ['"Never go hiking without telling someone where you are going," he said.', '他说："去徒步一定要告诉别人你去哪里。"'],
+        ],
+        [
+          ['What does "Leave nothing but footprints" mean?', '"除了脚印什么也别留下"是什么意思？'],
+          ["Do not leave rubbish in nature", "不要在大自然里留下垃圾"],
+          [
+            ["Walk without shoes", "光脚走路"],
+            ["Run very fast", "跑得很快"],
+          ],
+          [
+            "\"He also picked up some rubbish that other people had left. 'Leave nothing but footprints,' he said.\"",
+            '他还捡起别人留下的垃圾，说："除了脚印什么也别留下。"',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-ten-meters-to-the-water",
+      title: ["Ten Meters to the Water", "离水面十米"],
+      body: `Imagine standing on a platform ten meters above a swimming pool. That is as high as a tall house. Then you jump, turn in the air two, three or even four times, and go into the water with almost no splash. This is diving.
+
+Divers can jump from two boards. The springboard is one or three meters high, and it bends to push the diver up. The platform is hard and does not move. The highest one is ten meters.
+
+From ten meters, divers hit the water at about fifty kilometers an hour. They have less than two seconds in the air. In that short time, they must do all their turns and then make their body straight.
+
+Judges give points for each dive. They look at the start, the turns in the air and the entry into the water. A perfect entry makes very little splash. Divers call it a rip entry, because it sounds like someone tearing paper.
+
+China is very strong in diving. For more than forty years, Chinese divers have won most of the Olympic gold medals in diving.
+
+Divers start young, and they train very hard. They practice their turns on trampolines and in dry training halls before they try them over the water.`,
+      names: ["China", "Chinese", "Olympic"],
+      glossed: [
+        "tearing",
+        "imagine",
+        "platform",
+        "meters",
+        "pool",
+        "splash",
+        "diving",
+        "divers",
+        "springboard",
+        "bends",
+        "diver",
+        "kilometers",
+        "straight",
+        "judges",
+        "dive",
+        "entry",
+        "perfect",
+        "rip",
+        "medals",
+        "trampolines",
+        "halls",
+      ],
+      questions: [
+        [
+          ["How high is the highest platform?", "最高的跳台有多高？"],
+          ["Ten meters", "十米"],
+          [
+            ["Three meters", "三米"],
+            ["One meter", "一米"],
+          ],
+          ['"The highest one is ten meters."', "最高的是十米。"],
+        ],
+        [
+          ["How long are divers in the air from ten meters?", "从十米高处跳下，运动员在空中多久？"],
+          ["Less than two seconds", "不到两秒"],
+          [
+            ["About ten seconds", "大约十秒"],
+            ["About one minute", "大约一分钟"],
+          ],
+          ['"They have less than two seconds in the air."', "他们在空中不到两秒钟。"],
+        ],
+        [
+          ["What does a perfect entry make?", "完美的入水会产生什么？"],
+          ["Very little splash", "很小的水花"],
+          [
+            ["A big wave", "一个大浪"],
+            ["A loud bang", "一声巨响"],
+          ],
+          ['"A perfect entry makes very little splash."', "完美的入水水花很小。"],
+        ],
+      ],
+    }),
   ],
 };

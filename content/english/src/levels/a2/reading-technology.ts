@@ -2598,5 +2598,116 @@ Water drops can confuse the screen too. That is why phones act strangely in the 
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-traffic-lights-work",
+      title: ["Red, Yellow, Green", "红、黄、绿"],
+      body: `Every day, traffic lights tell millions of cars, bikes and people when to stop and when to go. Red means stop, green means go, and yellow means the light is about to change. But how do traffic lights know when to change?
+
+The first traffic light was put up in London in 1868. It was outside the Houses of Parliament, and a police officer had to turn it by hand. Sadly, it exploded a few weeks later and hurt the police officer.
+
+The first electric traffic lights came in the United States in the early twentieth century. At first, they only had red and green. Later, people added yellow, so drivers had time to slow down.
+
+Simple traffic lights change on a timer. For example, green for forty seconds, yellow for three seconds, then red. But many modern traffic lights are smarter. Some have sensors in the road or cameras that can see how many cars are waiting. If there are many cars on one road and none on the other, the light stays green longer for the busy road.
+
+In some cities, a computer controls all the traffic lights together, so that cars can go through many green lights in a row. There are also buttons for people who want to cross the road.`,
+      names: ["London", "Houses", "Parliament", "United", "States"],
+      glossed: ["traffic", "sadly", "exploded", "electric", "timer", "smarter", "sensors", "row"],
+      questions: [
+        [
+          ["What does yellow mean?", "黄灯是什么意思？"],
+          ["The light is about to change", "灯马上要变了"],
+          [
+            ["Go faster", "开快点"],
+            ["Turn left", "左转"],
+          ],
+          ['"Yellow means the light is about to change."', "黄灯表示灯马上要变了。"],
+        ],
+        [
+          ["What happened to the first traffic light in London?", "伦敦的第一个交通灯怎样了？"],
+          ["It exploded a few weeks later", "几周后爆炸了"],
+          [
+            ["It worked for a hundred years", "用了一百年"],
+            ["Nobody used it", "没人用"],
+          ],
+          ['"Sadly, it exploded a few weeks later and hurt the police officer."', "不幸的是，几周后它爆炸了，伤到了那位警察。"],
+        ],
+        [
+          ["How do some modern traffic lights know how many cars are waiting?", "一些现代交通灯怎样知道有多少车在等？"],
+          ["With sensors in the road or cameras", "用路面传感器或摄像头"],
+          [
+            ["Drivers call them", "司机打电话"],
+            ["They guess", "它们猜"],
+          ],
+          [
+            '"Some have sensors in the road or cameras that can see how many cars are waiting."',
+            "有些装有路面传感器或摄像头，能看到有多少车在等。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-alarm-that-smells-smoke",
+      title: ["The Alarm That Smells Smoke", "能闻到烟的报警器"],
+      body: `Most fires in homes start at night, when people are asleep. Smoke is very dangerous. It can make people sleep more deeply, and it can kill them before the fire reaches them. That is why a smoke alarm is one of the most important machines in a home.
+
+A smoke alarm is a small round box, usually on the ceiling. Smoke rises, so the ceiling is the best place for it. Inside the box, there is a small chamber. A tiny light or a beam of electricity crosses it. When smoke gets into the chamber, it changes the light or the electricity. The alarm notices this and makes a very loud, high sound. It is loud enough to wake people up.
+
+Smoke alarms are cheap, and they save many lives. But they only work if they work! Here are some rules.
+
+Test your alarm once a month. Most alarms have a test button. Press it and listen for the sound.
+
+Change the battery when the alarm starts to beep quietly. Never take the battery out to use it for something else.
+
+Do not cover the alarm or paint it.
+
+Make a plan with your family. Where will you meet outside if the alarm sounds at night?`,
+      glossed: [
+        "alarm",
+        "smoke",
+        "deeply",
+        "machines",
+        "ceiling",
+        "rises",
+        "chamber",
+        "beam",
+        "electricity",
+        "notices",
+        "rules",
+        "button",
+        "press",
+        "battery",
+        "beep",
+        "quietly",
+      ],
+      questions: [
+        [
+          ["Why is the ceiling the best place for a smoke alarm?", "为什么天花板是装烟雾报警器的最佳位置？"],
+          ["Smoke rises", "烟往上升"],
+          [
+            ["It is safe from children", "孩子够不着"],
+            ["It looks nice there", "那里看起来好看"],
+          ],
+          ['"Smoke rises, so the ceiling is the best place for it."', "烟会往上升，所以天花板是最好的位置。"],
+        ],
+        [
+          ["How often should you test your alarm?", "应该多久测试一次报警器？"],
+          ["Once a month", "每月一次"],
+          [
+            ["Once a year", "每年一次"],
+            ["Every day", "每天"],
+          ],
+          ['"Test your alarm once a month."', "每月测试一次报警器。"],
+        ],
+        [
+          ["When should you change the battery?", "什么时候应该换电池？"],
+          ["When the alarm starts to beep quietly", "报警器开始轻轻地嘀嘀响时"],
+          [
+            ["Every week", "每周"],
+            ["When there is a fire", "着火时"],
+          ],
+          ['"Change the battery when the alarm starts to beep quietly."', "报警器开始轻轻地嘀嘀响时，就换电池。"],
+        ],
+      ],
+    }),
   ],
 };

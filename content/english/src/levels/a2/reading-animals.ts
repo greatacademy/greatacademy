@@ -2532,5 +2532,133 @@ You can help hedgehogs in your garden. Leave a pile of leaves in a corner. Make 
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-busy-squirrel",
+      title: ["The Busy Squirrel", "忙碌的松鼠"],
+      body: `In autumn, if you go to a park, you may see squirrels running everywhere. They are very busy. They are getting ready for winter.
+
+Squirrels eat nuts, seeds, fruit and sometimes insects. In autumn, there are lots of nuts on the trees, but in winter there are almost none. So squirrels collect nuts and hide them. Some squirrels bury each nut in a different small hole in the ground. One squirrel can hide thousands of nuts in a single autumn!
+
+How do they find them again in winter, when the ground is covered with snow? Squirrels have a very good memory, and they also use their strong sense of smell. Scientists have found that squirrels sometimes organize their nuts, for example by putting the same type of nut in one area.
+
+But squirrels do not find all their nuts. Many nuts stay in the ground. In spring, some of them start to grow into new trees. In this way, squirrels help to plant forests, without knowing it.
+
+Squirrels are also clever in other ways. If a squirrel thinks another animal is watching, it sometimes pretends to bury a nut, but keeps it in its mouth.
+
+Their long, fluffy tails help them balance when they jump between branches. In cold weather, they use their tails like a blanket.`,
+      glossed: [
+        "autumn",
+        "squirrels",
+        "squirrel",
+        "nuts",
+        "nut",
+        "seeds",
+        "insects",
+        "bury",
+        "memory",
+        "sense",
+        "organize",
+        "pretends",
+        "fluffy",
+        "tails",
+        "balance",
+        "branches",
+        "blanket",
+      ],
+      questions: [
+        [
+          ["Why do squirrels hide nuts in autumn?", "松鼠为什么在秋天藏坚果？"],
+          ["There are almost no nuts in winter", "冬天几乎没有坚果"],
+          [
+            ["They do not like nuts", "它们不喜欢坚果"],
+            ["To give them to birds", "送给鸟"],
+          ],
+          [
+            '"In autumn, there are lots of nuts on the trees, but in winter there are almost none."',
+            "秋天树上有很多坚果，但冬天几乎没有。",
+          ],
+        ],
+        [
+          ["How do squirrels help to plant forests?", "松鼠怎样帮助种出森林？"],
+          ["Some nuts they do not find grow into trees", "一些没被找回的坚果长成了树"],
+          [
+            ["They carry trees on their backs", "它们背着树"],
+            ["They water the trees", "它们给树浇水"],
+          ],
+          [
+            '"Many nuts stay in the ground. In spring, some of them start to grow into new trees."',
+            "许多坚果留在地里，春天有些开始长成新树。",
+          ],
+        ],
+        [
+          ["What does a squirrel do if another animal is watching?", "如果有别的动物在看，松鼠会怎么做？"],
+          ["Pretends to bury a nut but keeps it", "假装埋坚果，其实留着"],
+          [
+            ["Gives the nut away", "把坚果送掉"],
+            ["Runs to its mother", "跑向妈妈"],
+          ],
+          ['"It sometimes pretends to bury a nut, but keeps it in its mouth."', "它有时假装埋坚果，其实把坚果含在嘴里。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-fathers-that-give-birth",
+      title: ["Fathers That Give Birth", "会生宝宝的爸爸"],
+      body: `Seahorses are small fish, but they do not look like fish. They have a head like a tiny horse, a long nose like a tube and a tail that can hold on to things. They swim standing up.
+
+Seahorses are not good swimmers. They move slowly, using a small fin on their back. So they often hold on to sea grass or coral with their tails. That way, the water does not carry them away.
+
+They eat tiny animals that float in the water. They suck them up quickly with their long nose. A seahorse can eat thousands of these tiny animals in a day.
+
+The most famous thing about seahorses is their babies. In most animals, the mother carries the babies. But in seahorses, the father does. The mother puts her eggs into a pocket on the stomach of the father. He carries them for two to four weeks. Then he gives birth. Hundreds of tiny baby seahorses swim out of his pocket, sometimes more than a thousand. They are about as small as a grain of rice.
+
+Seahorses can also change color to hide. Sadly, many seahorses are caught every year for medicine and as souvenirs, so some of them are in danger.`,
+      glossed: [
+        "seahorses",
+        "seahorse",
+        "tube",
+        "tail",
+        "tails",
+        "swimmers",
+        "fin",
+        "coral",
+        "float",
+        "suck",
+        "stomach",
+        "birth",
+        "grain",
+        "sadly",
+        "souvenirs",
+      ],
+      questions: [
+        [
+          ["Why do seahorses hold on to sea grass?", "海马为什么抓住海草？"],
+          ["So the water does not carry them away", "这样水不会把它们冲走"],
+          [
+            ["To eat it", "为了吃它"],
+            ["To sleep in it", "为了在里面睡觉"],
+          ],
+          ['"That way, the water does not carry them away."', "这样，水就不会把它们冲走。"],
+        ],
+        [
+          ["Who carries the babies in seahorses?", "海马中谁怀宝宝？"],
+          ["The father", "爸爸"],
+          [
+            ["The mother", "妈妈"],
+            ["Both of them", "两个都怀"],
+          ],
+          ['"But in seahorses, the father does."', "但在海马中，是爸爸怀宝宝。"],
+        ],
+        [
+          ["How small are the babies?", "海马宝宝有多小？"],
+          ["About as small as a grain of rice", "大约像一粒米那么小"],
+          [
+            ["As big as an egg", "像鸡蛋那么大"],
+            ["As big as a hand", "像手那么大"],
+          ],
+          ['"They are about as small as a grain of rice."', "它们大约像一粒米那么小。"],
+        ],
+      ],
+    }),
   ],
 };

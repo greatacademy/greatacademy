@@ -2416,5 +2416,131 @@ Today, the runners wear an apron and a scarf. They must run about four hundred m
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-lantern-riddles",
+      title: ["Lantern Riddles", "猜灯谜"],
+      body: `The Lantern Festival is on the fifteenth day of the first month of the Chinese year. It is the last day of the Spring Festival celebrations. On this night, people eat sweet rice balls, look at the full moon and walk among beautiful lanterns. They also do something fun: they guess lantern riddles.
+
+A riddle is a question or a short poem with a hidden answer. During the Lantern Festival, people write riddles on pieces of paper and hang them on the lanterns. Visitors read the riddles and try to guess the answers. If you guess correctly, you sometimes win a small prize, such as a sweet or a little toy.
+
+Many lantern riddles are about Chinese characters. The riddle describes the parts of a character, and you must guess which character it is. Other riddles are about animals, things in the house or famous places. Here is one: "What has a face and two hands, but no arms or legs?" The answer is a clock.
+
+People have guessed lantern riddles for more than eight hundred years.
+
+This year, our school had a lantern riddle game. Our teacher hung riddles all around the classroom. I guessed seven of them and won a pencil. My friend guessed ten!`,
+      names: ["Lantern", "Festival", "Chinese", "Spring"],
+      glossed: [
+        "celebrations",
+        "riddles",
+        "riddle",
+        "poem",
+        "hidden",
+        "hang",
+        "hung",
+        "visitors",
+        "correctly",
+        "prize",
+        "characters",
+        "character",
+      ],
+      questions: [
+        [
+          ["What is a riddle?", "谜语是什么？"],
+          ["A question or short poem with a hidden answer", "带有隐藏答案的问题或短诗"],
+          [
+            ["A kind of lantern", "一种灯笼"],
+            ["A sweet rice ball", "一个甜汤圆"],
+          ],
+          ['"A riddle is a question or a short poem with a hidden answer."', "谜语是带有隐藏答案的问题或短诗。"],
+        ],
+        [
+          ["What can you win if you guess correctly?", "猜对了能赢什么？"],
+          ["A small prize, such as a sweet", "一个小奖品，比如一颗糖"],
+          [
+            ["A lot of money", "很多钱"],
+            ["A new house", "一座新房子"],
+          ],
+          [
+            '"If you guess correctly, you sometimes win a small prize, such as a sweet or a little toy."',
+            "猜对了，有时能赢一个小奖品，比如一颗糖或一个小玩具。",
+          ],
+        ],
+        [
+          ["How many riddles did the writer guess?", "作者猜对了几个谜语？"],
+          ["Seven", "七个"],
+          [
+            ["Ten", "十个"],
+            ["None", "一个也没有"],
+          ],
+          ['"I guessed seven of them and won a pencil."', "我猜对了七个，赢了一支铅笔。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-little-boats-of-light",
+      title: ["Little Boats of Light", "河上的小灯船"],
+      body: `On the night of the full moon in the twelfth month of the old Thai calendar, usually in November, people in Thailand celebrate Loy Krathong. "Loy" means "to float", and a "krathong" is a small boat.
+
+Before the festival, people make their krathongs. The traditional way uses a round slice from the trunk of a banana tree. They cover it with banana leaves, folded into beautiful shapes. On top, they put flowers, a candle and three sticks of incense.
+
+When the moon rises, people walk to rivers, lakes and canals. They light the candle and the incense. Many people make a wish. Some put a small coin, a piece of their hair or their nails on the krathong. This means letting go of bad luck and sad things from the past year. Then they gently put the krathong on the water and watch it float away.
+
+Thousands of little lights move slowly across the dark water. It is very beautiful. Couples often float a krathong together. People say that if it floats far, their love will last.
+
+Today, some people worry about the rivers. Krathongs made of foam can harm the water. So more people now use bread or leaves, which fish can eat or which break down quickly.`,
+      names: ["Thai", "Thailand", "Loy", "Krathong"],
+      glossed: [
+        "calendar",
+        "celebrate",
+        "float",
+        "krathong",
+        "krathongs",
+        "traditional",
+        "slice",
+        "trunk",
+        "banana",
+        "folded",
+        "candle",
+        "sticks",
+        "incense",
+        "rises",
+        "canals",
+        "nails",
+        "gently",
+        "couples",
+        "floats",
+        "foam",
+        "harm",
+      ],
+      questions: [
+        [
+          ["What is a krathong?", "水灯是什么？"],
+          ["A small boat", "一只小船"],
+          [
+            ["A big lamp", "一盏大灯"],
+            ["A kind of fish", "一种鱼"],
+          ],
+          ['""Loy" means "to float", and a "krathong" is a small boat."', "“Loy”的意思是“漂”，“krathong”是小船。"],
+        ],
+        [
+          ["Why do some people put hair or nails on the krathong?", "为什么有人在水灯上放头发或指甲？"],
+          ["To let go of bad luck", "放走霉运"],
+          [
+            ["To feed the fish", "喂鱼"],
+            ["To make it heavy", "让它变重"],
+          ],
+          ['"This means letting go of bad luck and sad things from the past year."', "这意味着放走过去一年的霉运和坏心情。"],
+        ],
+        [
+          ["Why do more people now use bread or leaves?", "为什么现在更多人用面包或叶子？"],
+          ["Foam can harm the water", "泡沫塑料会污染水"],
+          [
+            ["Bread is cheaper", "面包更便宜"],
+            ["Leaves are prettier", "叶子更漂亮"],
+          ],
+          ['"Krathongs made of foam can harm the water."', "用泡沫塑料做的水灯会污染水。"],
+        ],
+      ],
+    }),
   ],
 };

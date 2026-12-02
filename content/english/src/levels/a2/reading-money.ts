@@ -2390,5 +2390,96 @@ They bought the big bag. Sam carried it home.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-charity-run",
+      title: ["The Charity Run", "慈善跑"],
+      body: `Last spring, our school organized a charity run. The money was for a school in a mountain village that needed new books and computers.
+
+The idea was simple. Each student had to run around the school field as many times as possible in one hour. Before the run, we asked our family and friends to sponsor us. A sponsor promises to give some money for each lap you run. For example, my aunt promised two yuan for every lap. My grandparents promised five yuan for every lap!
+
+I practiced every evening for three weeks. On the day of the run, the weather was hot. The first ten laps were easy. Then my legs began to hurt. My friends and I ran together and helped each other. Our teachers stood at the side and cheered. Some parents gave us water.
+
+In one hour, I ran twenty-two laps. That was almost nine kilometers! Then I visited all my sponsors. I collected one hundred and ninety-eight yuan. The whole school collected more than thirty thousand yuan.
+
+Two months later, we got a video from the village school. The children were holding their new books and smiling. They said, "Thank you!" It was the best moment of all. I felt that my tired legs were worth it.`,
+      glossed: ["charity", "organized", "sponsor", "sponsors", "lap", "laps", "yuan", "collected"],
+      questions: [
+        [
+          ["What was the money for?", "这笔钱是做什么用的？"],
+          ["A mountain village school that needed books and computers", "一所需要书和电脑的山村学校"],
+          [
+            ["A new sports field", "一个新运动场"],
+            ["A school trip", "一次学校旅行"],
+          ],
+          [
+            '"The money was for a school in a mountain village that needed new books and computers."',
+            "这笔钱是给一所需要新书和电脑的山村学校的。",
+          ],
+        ],
+        [
+          ["What does a sponsor do?", "赞助人做什么？"],
+          ["Promises to give money for each lap you run", "承诺你每跑一圈就捐一些钱"],
+          [
+            ["Runs with you", "和你一起跑"],
+            ["Gives you water", "给你水"],
+          ],
+          ['"A sponsor promises to give some money for each lap you run."', "赞助人承诺你每跑一圈就捐一些钱。"],
+        ],
+        [
+          ["How much did the writer collect?", "作者筹到了多少钱？"],
+          ["198 yuan", "一百九十八元"],
+          [
+            ["Thirty thousand yuan", "三万元"],
+            ["Twenty-two yuan", "二十二元"],
+          ],
+          ['"I collected one hundred and ninety-eight yuan."', "我筹到了一百九十八元。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-sharing-the-risk",
+      title: ["Sharing the Risk", "分担风险"],
+      body: `Imagine that one hundred families live in a village. Every year, one house in the village catches fire. Nobody knows which house it will be. A new house costs one hundred thousand yuan. For one family, that is a terrible loss.
+
+But what if every family pays one thousand yuan into a shared box each year? Then the box has one hundred thousand yuan. When a house burns, the family gets the money and builds a new one. Every family pays a little, and nobody loses everything.
+
+This is the idea of insurance. People pay a little money to an insurance company every month or year. This money is called a premium. If something bad happens to them, the company pays for the damage. Most people never have a fire, so their money helps the few who do.
+
+You can buy insurance for many things. There is insurance for cars, homes and health. Travelers buy insurance in case they get ill abroad or lose their bags. In many countries, drivers must have car insurance by law.
+
+Insurance does not stop bad things. But it means that one bad day does not destroy a family.
+
+Before you buy it, read what it pays for. Also read what it does not pay for.`,
+      glossed: ["yuan", "imagine", "terrible", "loss", "burns", "insurance", "premium", "damage", "travelers", "abroad", "law", "destroy"],
+      questions: [
+        [
+          ["What happens to the money in the shared box?", "共用箱子里的钱怎么用？"],
+          ["It goes to the family whose house burns", "给房子着火的那家人"],
+          [
+            ["It is shared by everyone at the end", "最后大家分"],
+            ["It goes to the village leader", "给村长"],
+          ],
+          ['"When a house burns, the family gets the money and builds a new one."', "当一座房子着火，那家人拿到钱，盖一座新房。"],
+        ],
+        [
+          ["What is a premium?", "保费是什么？"],
+          ["Money you pay to an insurance company", "你付给保险公司的钱"],
+          [
+            ["Money the company gives you", "公司给你的钱"],
+            ["A kind of house", "一种房子"],
+          ],
+          ['"This money is called a premium."', "这笔钱叫作保费。"],
+        ],
+        [
+          ["Why do travelers buy insurance?", "旅行者为什么买保险？"],
+          ["In case they get ill or lose their bags", "以防生病或丢包"],
+          [
+            ["To get cheaper tickets", "为了买更便宜的票"],
+            ["To travel faster", "为了走得更快"],
+          ],
+          ['"Travelers buy insurance in case they get ill abroad or lose their bags."', "旅行者买保险，以防在国外生病或丢包。"],
+        ],
+      ],
+    }),
   ],
 };

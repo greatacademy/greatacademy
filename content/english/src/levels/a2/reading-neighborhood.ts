@@ -2379,5 +2379,135 @@ Our street saves money, and our houses have more space. And now, when people bor
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-recycling-day",
+      title: ["Recycling Day", "回收日"],
+      body: `In our building, the first Sunday of every month is Recycling Day. It was started by a young woman called Xiao Mei, who lives on the third floor.
+
+Before Recycling Day, many people put everything into one rubbish bin. Paper, bottles, cans and old clothes all went to the same place. Xiao Mei thought this was a waste. So she put a notice in the lift: "Let's recycle together! First Sunday, 9 to 11, in front of the building."
+
+On the first Recycling Day, only five people came. But Xiao Mei did not give up. She made colorful signs for different things: paper, plastic, glass, metal and clothes. She also talked to the children in the building, and they told their parents.
+
+Now, every month, more than forty families come. They bring boxes of old newspapers, plastic bottles and cans. A company comes to collect them. Old clothes go to a charity. Old books go to the little library in the park. The children help to sort everything, and they love it.
+
+Xiao Mei also started a small exchange table. People put things they do not need, like toys, plates and lamps, and others can take them for free.
+
+"Our building now throws away much less rubbish," says Xiao Mei. "And we know our neighbors much better."`,
+      names: ["Xiao", "Mei"],
+      glossed: [
+        "recycling",
+        "recycle",
+        "bin",
+        "cans",
+        "waste",
+        "notice",
+        "lift",
+        "colorful",
+        "plastic",
+        "glass",
+        "metal",
+        "collect",
+        "charity",
+        "sort",
+        "exchange",
+        "lamps",
+      ],
+      questions: [
+        [
+          ["Why did Xiao Mei start Recycling Day?", "小梅为什么发起回收日？"],
+          ["She thought putting everything in one bin was a waste", "她觉得把所有东西扔进一个桶是浪费"],
+          [
+            ["She wanted to sell old clothes", "她想卖旧衣服"],
+            ["The company asked her", "公司让她做"],
+          ],
+          [
+            '"Paper, bottles, cans and old clothes all went to the same place. Xiao Mei thought this was a waste."',
+            "纸、瓶子、罐子和旧衣服都扔到同一个地方，小梅认为这是浪费。",
+          ],
+        ],
+        [
+          ["How many people came on the first Recycling Day?", "第一次回收日来了多少人？"],
+          ["Only five", "只有五个"],
+          [
+            ["Forty", "四十个"],
+            ["Nobody", "没有人"],
+          ],
+          ['"On the first Recycling Day, only five people came."', "第一次回收日只来了五个人。"],
+        ],
+        [
+          ["Where do old books go?", "旧书送到哪里？"],
+          ["To the little library in the park", "送到公园的小图书馆"],
+          [
+            ["To a charity", "送给慈善机构"],
+            ["Into the rubbish bin", "扔进垃圾桶"],
+          ],
+          ['"Old books go to the little library in the park."', "旧书送到公园的小图书馆。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-knitting-on-the-bench",
+      title: ["Knitting on the Bench", "长椅上织毛衣"],
+      body: `Every afternoon, if the weather is good, Mrs. Petrova sits on the bench outside our building and knits. She is eighty-two years old, and her hands move very fast. Click, click, click go the needles.
+
+Last winter, I sat down next to her and watched. "Would you like to learn?" she asked. I was not sure. I thought knitting was only for grandmothers. But she gave me two needles and a ball of red wool, and she showed me the first stitch.
+
+It was much harder than it looked. My stitches were too tight, then too loose. I dropped many of them. Mrs. Petrova was very patient. "Slowly," she said. "Your hands will learn."
+
+Soon, other people joined us. A boy from the third floor came. Then two mothers came, and even a young man who works from home. Now about eight people sit on the bench and the chairs around it every Thursday. We talk, laugh and drink tea while we knit.
+
+After three months, I finished my first scarf. It is not perfect. One end is wider than the other. But I made it myself, and I wear it every day.
+
+Mrs. Petrova says, "Knitting is like friendship. You make it one stitch at a time."`,
+      names: ["Mrs", "Petrova"],
+      glossed: [
+        "knitting",
+        "bench",
+        "knits",
+        "click",
+        "needles",
+        "grandmothers",
+        "wool",
+        "stitch",
+        "stitches",
+        "tight",
+        "loose",
+        "dropped",
+        "patient",
+        "knit",
+        "scarf",
+        "perfect",
+        "friendship",
+      ],
+      questions: [
+        [
+          ["How old is Mrs. Petrova?", "彼得罗娃太太多大年纪？"],
+          ["Eighty-two", "八十二岁"],
+          [
+            ["Sixty-two", "六十二岁"],
+            ["Ninety-two", "九十二岁"],
+          ],
+          ['"She is eighty-two years old, and her hands move very fast."', "她八十二岁了，手动得很快。"],
+        ],
+        [
+          ["What did the writer think about knitting at first?", "作者一开始怎么看织毛衣？"],
+          ["It was only for grandmothers", "只是奶奶们做的事"],
+          [
+            ["It was easy", "很容易"],
+            ["It was a sport", "是一种运动"],
+          ],
+          ['"I thought knitting was only for grandmothers."', "我以为织毛衣只是奶奶们做的事。"],
+        ],
+        [
+          ["What did the writer make first?", "作者第一次织了什么？"],
+          ["A scarf", "一条围巾"],
+          [
+            ["A hat", "一顶帽子"],
+            ["A pair of socks", "一双袜子"],
+          ],
+          ['"After three months, I finished my first scarf."', "三个月后，我织完了第一条围巾。"],
+        ],
+      ],
+    }),
   ],
 };

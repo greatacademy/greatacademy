@@ -2421,5 +2421,138 @@ Mrs. Chen learned the job from her mother when she was fifteen. She has worked i
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-volcano-scientist",
+      title: ["The Volcano Scientist", "火山科学家"],
+      body: `Dr Sofia Ramos has one of the most exciting jobs in the world. She is a volcanologist, a scientist who studies volcanoes. She works in Chile, a country in South America with almost one hundred active volcanoes.
+
+Her main job is to watch volcanoes and warn people before they erupt. "We cannot stop a volcano," she says. "But if we know an eruption is coming, people can leave in time."
+
+How does she know? Volcanoes usually give signs before they erupt. The ground may shake with many small earthquakes. The mountain may get a little bigger, as hot rock moves up inside it. The volcano may also send out more gas. Dr Ramos and her team put special instruments on the volcanoes to measure these things. The instruments send information to their office all day and all night.
+
+Sometimes she must climb the volcanoes herself. She wears a helmet, thick boots and sometimes a gas mask. Near the top, the ground can be very hot, and the air smells of bad eggs.
+
+"The job can be dangerous," she says, "but I love it. Volcanoes are the Earth talking to us. I want to understand what it is saying."
+
+When she was a child, she saw a volcano erupt from her window. She never forgot it.`,
+      names: ["Dr", "Sofia", "Ramos", "Chile", "South", "America", "Earth"],
+      glossed: [
+        "volcano",
+        "volcanoes",
+        "volcanologist",
+        "active",
+        "erupt",
+        "eruption",
+        "earthquakes",
+        "gas",
+        "instruments",
+        "measure",
+        "helmet",
+        "boots",
+        "mask",
+      ],
+      questions: [
+        [
+          ["What is Dr Ramos's main job?", "拉莫斯博士的主要工作是什么？"],
+          ["To watch volcanoes and warn people before they erupt", "监测火山，在喷发前提醒人们"],
+          [
+            ["To stop volcanoes", "阻止火山喷发"],
+            ["To teach children", "教孩子"],
+          ],
+          ['"Her main job is to watch volcanoes and warn people before they erupt."', "她的主要工作是监测火山，在喷发前提醒人们。"],
+        ],
+        [
+          ["What is one sign that a volcano may erupt?", "火山可能喷发的一个迹象是什么？"],
+          ["Many small earthquakes", "许多小地震"],
+          [
+            ["More rain", "雨更多"],
+            ["More birds", "鸟更多"],
+          ],
+          ['"The ground may shake with many small earthquakes."', "地面可能因许多小地震而晃动。"],
+        ],
+        [
+          ["Why did she become a volcanologist?", "她为什么成为火山学家？"],
+          ["She saw a volcano erupt as a child", "她小时候看到过火山喷发"],
+          [
+            ["Her father told her to", "她父亲让她做"],
+            ["She wanted to be rich", "她想发财"],
+          ],
+          [
+            '"When she was a child, she saw a volcano erupt from her window. She never forgot it."',
+            "她小时候从窗口看到过火山喷发，一直没有忘记。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-last-lighthouse-keeper",
+      title: ["The Last Lighthouse Keeper", "最后的灯塔看守人"],
+      body: `For hundreds of years, lighthouses have helped ships at night. They stand on rocks and coasts, and their bright lights tell sailors, "Danger! Rocks here!" Each lighthouse has its own pattern of flashes, so sailors know exactly where they are.
+
+In the past, every lighthouse needed a keeper. Old Tom was one of them. For twenty-five years, he lived in a small lighthouse on an island, far from any town.
+
+His most important job was to keep the light working all night, every night. Before electricity, the light came from an oil lamp. Tom had to carry oil up more than one hundred steps, clean the big glass lenses and cut the wick. If the light went out, a ship could hit the rocks.
+
+When fog came, he also used a loud horn. Sometimes, ships still got into trouble. Then Tom called for help on the radio.
+
+Life was lonely. A boat brought food once a week, but in storms it could not come. Tom read many books, and he grew vegetables in a small garden.
+
+Today, almost all lighthouses work by themselves, with computers. The keepers are gone. But Tom says, "I miss the sea, and I miss the light."`,
+      names: ["Tom"],
+      glossed: [
+        "lighthouse",
+        "lighthouses",
+        "coasts",
+        "sailors",
+        "pattern",
+        "flashes",
+        "exactly",
+        "keeper",
+        "keepers",
+        "island",
+        "electricity",
+        "lamp",
+        "lenses",
+        "wick",
+        "fog",
+        "horn",
+        "trouble",
+        "radio",
+        "lonely",
+        "storms",
+      ],
+      questions: [
+        [
+          ["Why does each lighthouse have its own pattern of flashes?", "为什么每座灯塔都有自己的闪光方式？"],
+          ["So sailors know exactly where they are", "让水手确切知道自己在哪"],
+          [
+            ["To look beautiful", "为了好看"],
+            ["To save oil", "为了省油"],
+          ],
+          [
+            '"Each lighthouse has its own pattern of flashes, so sailors know exactly where they are."',
+            "每座灯塔都有自己的闪光方式，这样水手就能确切知道自己在哪。",
+          ],
+        ],
+        [
+          ["What did Tom do when fog came?", "起雾时汤姆做什么？"],
+          ["He used a loud horn", "拉响响亮的号角"],
+          [
+            ["He went to sleep", "去睡觉"],
+            ["He took a boat to town", "坐船进城"],
+          ],
+          ['"When fog came, he also used a loud horn."', "起雾时，他还会拉响响亮的号角。"],
+        ],
+        [
+          ["How do lighthouses work today?", "灯塔现在怎样工作？"],
+          ["By themselves, with computers", "用电脑自动工作"],
+          [
+            ["With many keepers", "靠很多看守人"],
+            ["With oil lamps", "用油灯"],
+          ],
+          ['"Today, almost all lighthouses work by themselves, with computers."', "今天，几乎所有的灯塔都靠电脑自动工作。"],
+        ],
+      ],
+    }),
   ],
 };

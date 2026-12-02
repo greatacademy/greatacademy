@@ -2468,5 +2468,120 @@ Your hummus can stay in the fridge for four days.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-a-cup-of-tea",
+      title: ["A Cup of Tea", "一杯茶"],
+      body: `After water, tea is the most popular drink in the world. People in China have drunk it for thousands of years. There is an old story that an emperor called Shennong was boiling water under a tree when some leaves fell into his pot. He tasted the water and liked it.
+
+All real tea comes from one plant, the tea bush. The different teas, such as green, black and oolong, come from the same leaves. The difference is in how the leaves are prepared. For green tea, the leaves are heated soon after picking, so they stay green. For black tea, the leaves are left in the air for some time, and they turn dark.
+
+My grandpa says there is an art to making tea. For green tea, the water should not be too hot, or the tea will taste bitter. He waits a few minutes after the water boils. He uses a small glass cup so that he can watch the leaves move and open in the water.
+
+Tea spread from China to Japan, Europe and the rest of the world. In Britain, many people drink black tea with milk. In Morocco, people drink green tea with fresh mint and lots of sugar.`,
+      names: ["China", "Shennong", "Japan", "Europe", "Britain", "Morocco"],
+      glossed: ["emperor", "boiling", "bush", "oolong", "prepared", "bitter", "boils", "glass", "mint"],
+      questions: [
+        [
+          ["What does the old story say about the first cup of tea?", "古老的故事怎样讲第一杯茶？"],
+          ["Leaves fell into an emperor's pot of boiling water", "树叶落入一位皇帝烧开水的锅里"],
+          [
+            ["A farmer found it in a shop", "一个农民在店里发现了它"],
+            ["It came from Britain", "它来自英国"],
+          ],
+          [
+            '"An emperor called Shennong was boiling water under a tree when some leaves fell into his pot."',
+            "一位叫神农的皇帝在树下烧水，一些叶子落进了他的锅里。",
+          ],
+        ],
+        [
+          ["Why does green tea stay green?", "绿茶为什么保持绿色？"],
+          ["The leaves are heated soon after picking", "采摘后很快加热"],
+          [
+            ["The leaves are painted", "叶子被染色"],
+            ["The leaves are left in the air", "叶子被放在空气中"],
+          ],
+          [
+            '"For green tea, the leaves are heated soon after picking, so they stay green."',
+            "做绿茶时，叶子采摘后很快加热，所以保持绿色。",
+          ],
+        ],
+        [
+          ["How do people in Morocco drink tea?", "摩洛哥人怎样喝茶？"],
+          ["Green tea with fresh mint and lots of sugar", "加新鲜薄荷和很多糖的绿茶"],
+          [
+            ["Black tea with milk", "加牛奶的红茶"],
+            ["Cold tea with ice", "加冰的冷茶"],
+          ],
+          ['"In Morocco, people drink green tea with fresh mint and lots of sugar."', "在摩洛哥，人们喝加新鲜薄荷和很多糖的绿茶。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-rice-in-a-wide-pan",
+      title: ["Rice in a Wide Pan", "平底锅里的米饭"],
+      body: `Paella is a famous rice dish from Spain. It comes from Valencia, on the east coast. The land there is good for growing rice. Long ago, farmers cooked paella outside over a wood fire, and they ate it straight from the pan.
+
+The name "paella" comes from the pan itself. It is very wide and flat, with two handles. The rice cooks in a thin layer, so every grain gets the same heat and taste.
+
+The first paella was made with things that farmers had near them: rice, chicken, rabbit, beans and sometimes snails. Near the sea, people made paella with fish, shrimps and other seafood. Today every town has its own paella.
+
+Paella usually gets its yellow color from saffron. Saffron is a spice that comes from a flower. It is one of the most expensive spices in the world.
+
+Paella is not like fried rice. You must not stir it after you add the water. If you do, it will become sticky. At the end, the rice at the bottom of the pan becomes a little brown and crispy. Many people think this is the best part. In Spanish, it has its own name: the socarrat.
+
+Paella is a dish for sharing. Families put the pan in the middle of the table.`,
+      names: ["Spain", "Valencia", "Spanish"],
+      glossed: [
+        "paella",
+        "dish",
+        "east",
+        "coast",
+        "straight",
+        "pan",
+        "handles",
+        "layer",
+        "grain",
+        "beans",
+        "snails",
+        "shrimps",
+        "seafood",
+        "saffron",
+        "spice",
+        "spices",
+        "stir",
+        "sticky",
+        "crispy",
+        "socarrat",
+      ],
+      questions: [
+        [
+          ["Where does paella come from?", "西班牙海鲜饭来自哪里？"],
+          ["Valencia, in Spain", "西班牙的瓦伦西亚"],
+          [
+            ["Italy", "意大利"],
+            ["Mexico", "墨西哥"],
+          ],
+          ['"It comes from Valencia, on the east coast."', "它来自东海岸的瓦伦西亚。"],
+        ],
+        [
+          ["What gives paella its yellow color?", "西班牙海鲜饭的黄色来自什么？"],
+          ["Saffron", "藏红花"],
+          [
+            ["Egg", "鸡蛋"],
+            ["Lemon", "柠檬"],
+          ],
+          ['"Paella usually gets its yellow color from saffron."', "西班牙海鲜饭的黄色通常来自藏红花。"],
+        ],
+        [
+          ["What happens if you stir paella after you add water?", "加水后搅拌会怎样？"],
+          ["It will become sticky", "会变黏"],
+          [
+            ["It will burn", "会烧焦"],
+            ["It will turn green", "会变绿"],
+          ],
+          ['"If you do, it will become sticky."', "如果你搅了，它会变黏。"],
+        ],
+      ],
+    }),
   ],
 };

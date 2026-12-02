@@ -2361,5 +2361,133 @@ Most hailstones are as small as peas. But some are as big as eggs or even orange
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-inside-a-cave",
+      title: ["Inside a Cave", "走进洞穴"],
+      body: `Under the ground, there is a dark and quiet world: the world of caves. Some caves are small, but others are huge, with rooms as big as a football field.
+
+Most caves are made by water. When rain falls, it takes in a little gas from the air and the soil. This makes the water a weak acid. Over thousands of years, the water slowly eats away soft rock called limestone. Little holes become tunnels, and tunnels become big caves.
+
+Inside many caves, there are strange stone shapes. Water drops from the roof of the cave. Each drop leaves a tiny bit of rock behind. Very slowly, a stone "icicle" grows down from the roof. This is called a stalactite. Where the drops fall on the floor, another stone shape grows up. This is called a stalagmite. They may grow only one centimeter in a hundred years!
+
+Caves are home to special animals, such as bats, and fish and insects that have no eyes, because they live in complete darkness.
+
+The largest cave in the world is Son Doong in Vietnam. It is so big that there is a river, a forest and even clouds inside it. In China, there are many beautiful caves too, especially in Guangxi and Guizhou.`,
+      names: ["Son", "Doong", "Vietnam", "China", "Guangxi", "Guizhou"],
+      glossed: [
+        "caves",
+        "cave",
+        "gas",
+        "soil",
+        "acid",
+        "limestone",
+        "tunnels",
+        "icicle",
+        "stalactite",
+        "stalagmite",
+        "centimeter",
+        "bats",
+        "insects",
+        "darkness",
+      ],
+      questions: [
+        [
+          ["How are most caves made?", "大多数洞穴是怎样形成的？"],
+          ["By water slowly eating away limestone", "水慢慢侵蚀石灰岩"],
+          [
+            ["By people with machines", "人用机器挖"],
+            ["By animals", "动物挖"],
+          ],
+          [
+            '"Over thousands of years, the water slowly eats away soft rock called limestone."',
+            "经过数千年，水慢慢侵蚀一种叫石灰岩的软岩石。",
+          ],
+        ],
+        [
+          ["What is a stalactite?", "什么是钟乳石？"],
+          ["A stone shape that grows down from the roof", "从洞顶往下长的石头"],
+          [
+            ["A kind of bat", "一种蝙蝠"],
+            ["A river in a cave", "洞里的一条河"],
+          ],
+          [
+            "\"Very slowly, a stone 'icicle' grows down from the roof. This is called a stalactite.\"",
+            '慢慢地，一根石头"冰柱"从洞顶往下长，这叫钟乳石。',
+          ],
+        ],
+        [
+          ["What is inside Son Doong?", "韩松洞里有什么？"],
+          ["A river, a forest and even clouds", "一条河、一片森林，甚至还有云"],
+          [
+            ["A city", "一座城市"],
+            ["A big hotel", "一家大酒店"],
+          ],
+          ['"It is so big that there is a river, a forest and even clouds inside it."', "它大到里面有一条河、一片森林，甚至还有云。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-hills-of-sand-that-move",
+      title: ["Hills of Sand That Move", "会移动的沙丘"],
+      body: `In some deserts, there are huge hills made only of sand. They are called dunes. Some are more than three hundred meters high. And the most surprising thing about them is that they move.
+
+Dunes are made by the wind. When the wind blows across a desert, it picks up sand. When something stops the wind, like a rock or a bush, the sand falls. Slowly, a small pile grows. It becomes a hill.
+
+The wind pushes sand up the gentle side of the dune. At the top, the sand falls down the other side, which is steep. Grain by grain, sand moves from the front to the back. So the whole dune slowly moves forward with the wind. Some dunes move more than ten meters in a year. Sometimes they cover roads, fields and even villages.
+
+Not all deserts are sandy. In fact, most deserts are covered with rocks and stones. But big sand seas exist in places like the Sahara in Africa and the Taklamakan in China.
+
+Some dunes even sing. When sand slides down a steep dune, it can make a deep, loud sound like a low song. In China, there is a famous singing dune near Dunhuang. People slide down it to hear the sound.`,
+      names: ["Sahara", "Africa", "Taklamakan", "China", "Dunhuang"],
+      glossed: [
+        "deserts",
+        "dunes",
+        "dune",
+        "meters",
+        "surprising",
+        "bush",
+        "pile",
+        "gentle",
+        "steep",
+        "grain",
+        "forward",
+        "fields",
+        "villages",
+        "sandy",
+        "exist",
+        "slides",
+        "deep",
+        "slide",
+      ],
+      questions: [
+        [
+          ["What makes dunes?", "沙丘是什么形成的？"],
+          ["The wind", "风"],
+          [
+            ["Rivers", "河流"],
+            ["People", "人"],
+          ],
+          ['"Dunes are made by the wind."', "沙丘是风形成的。"],
+        ],
+        [
+          ["How far can some dunes move in a year?", "有些沙丘一年能移动多远？"],
+          ["More than ten meters", "十多米"],
+          [
+            ["One centimeter", "一厘米"],
+            ["Ten kilometers", "十公里"],
+          ],
+          ['"Some dunes move more than ten meters in a year."', "有些沙丘一年能移动十多米。"],
+        ],
+        [
+          ["What are most deserts covered with?", "大多数沙漠被什么覆盖？"],
+          ["Rocks and stones", "岩石和石头"],
+          [
+            ["Sand", "沙子"],
+            ["Snow", "雪"],
+          ],
+          ['"In fact, most deserts are covered with rocks and stones."', "其实，大多数沙漠被岩石和石头覆盖。"],
+        ],
+      ],
+    }),
   ],
 };

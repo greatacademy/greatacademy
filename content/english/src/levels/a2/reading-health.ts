@@ -2523,5 +2523,132 @@ You can also get goosebumps when you are very happy, sad or excited. Some people
         ],
       ],
     }),
+    passage({
+      id: "a2-health-sitting-up-straight",
+      title: ["Sitting Up Straight", "坐直"],
+      body: `Many students sit at a desk for six or seven hours a day. Then they go home and sit again to do homework or use a phone. How you sit is important for your body.
+
+When you sit with your back bent and your head forward, it puts a lot of pressure on your neck and back. Your head is heavy, about five kilograms. When you look down at a phone, your neck has to hold much more weight. Over time, this can cause pain in your neck, shoulders and back.
+
+Here are some tips for good posture. Sit with your back against the chair. Keep your feet flat on the floor. Your knees should be at about the same height as your hips. Hold your book or screen at the level of your eyes, so your neck does not have to go down. Keep your shoulders relaxed, not up near your ears.
+
+But even good sitting is not enough. Our bodies are made to move. Doctors say you should stand up and move around every thirty to forty-five minutes. You can stretch your arms, walk to get a glass of water or do a few simple exercises.
+
+Good posture also helps you breathe better and feel more awake. So sit up straight, and don't forget to move!`,
+      glossed: [
+        "straight",
+        "bent",
+        "forward",
+        "pressure",
+        "neck",
+        "kilograms",
+        "weight",
+        "shoulders",
+        "tips",
+        "posture",
+        "knees",
+        "height",
+        "hips",
+        "level",
+        "relaxed",
+        "stretch",
+        "breathe",
+        "awake",
+      ],
+      questions: [
+        [
+          ["Why is looking down at a phone bad for your neck?", "为什么低头看手机对脖子不好？"],
+          ["Your neck has to hold much more weight", "脖子要承受更多重量"],
+          [
+            ["The phone is too bright", "手机太亮"],
+            ["Your eyes get tired", "眼睛累了"],
+          ],
+          ['"When you look down at a phone, your neck has to hold much more weight."', "低头看手机时，脖子要承受多得多的重量。"],
+        ],
+        [
+          ["Where should you hold your book or screen?", "书或屏幕应该放在哪里？"],
+          ["At the level of your eyes", "和眼睛同高"],
+          [
+            ["On your knees", "放在膝盖上"],
+            ["On the floor", "放在地上"],
+          ],
+          [
+            '"Hold your book or screen at the level of your eyes, so your neck does not have to go down."',
+            "把书或屏幕放在和眼睛同高的位置，这样就不用弯脖子。",
+          ],
+        ],
+        [
+          ["How often should you stand up and move?", "应该多久站起来活动一下？"],
+          ["Every thirty to forty-five minutes", "每三十到四十五分钟"],
+          [
+            ["Once a day", "每天一次"],
+            ["Every five hours", "每五个小时"],
+          ],
+          ['"You should stand up and move around every thirty to forty-five minutes."', "你应该每三十到四十五分钟站起来活动一下。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-the-colors-of-a-bruise",
+      title: ["The Colors of a Bruise", "瘀青的颜色"],
+      body: `You hit your leg on the corner of a table. It hurts, and the next day there is a dark mark on your skin. This is a bruise.
+
+Under your skin, there are many very small blood vessels. When you hit something hard, some of them break. A little blood comes out and stays under the skin. The skin is not cut, so the blood cannot get out. You see it through the skin as a dark patch.
+
+Over the next two weeks, a bruise changes color like a rainbow. At first, it is red. Then it becomes blue or purple, because the blood is losing oxygen. After about a week, it often turns green, and then yellow or brown. These colors appear because your body is slowly breaking down the blood and taking it away. Finally, the skin is normal again.
+
+Most bruises are not serious. To help a new bruise, put something cold on it for about fifteen minutes. A bag of frozen peas in a towel works well. The cold makes the blood vessels smaller, so less blood comes out.
+
+But if you get many bruises without hitting anything, or if a bruise is very large and painful, tell an adult and see a doctor.`,
+      glossed: [
+        "bruise",
+        "bruises",
+        "mark",
+        "blood",
+        "vessels",
+        "patch",
+        "rainbow",
+        "purple",
+        "oxygen",
+        "appear",
+        "finally",
+        "normal",
+        "serious",
+        "frozen",
+        "peas",
+        "towel",
+        "painful",
+        "adult",
+      ],
+      questions: [
+        [
+          ["What is a bruise?", "瘀青是什么？"],
+          ["Blood under the skin", "皮肤下面的血"],
+          [
+            ["A cut in the skin", "皮肤上的伤口"],
+            ["A kind of rash", "一种皮疹"],
+          ],
+          ['"A little blood comes out and stays under the skin."', "一点血流出来，留在皮肤下面。"],
+        ],
+        [
+          ["What color is a bruise after about a week?", "大约一周后瘀青是什么颜色？"],
+          ["Often green", "常常是绿色"],
+          [
+            ["Red", "红色"],
+            ["White", "白色"],
+          ],
+          ['"After about a week, it often turns green, and then yellow or brown."', "大约一周后，它常常变成绿色，然后变成黄色或褐色。"],
+        ],
+        [
+          ["Why does cold help a new bruise?", "冷敷为什么对新瘀青有帮助？"],
+          ["It makes the blood vessels smaller", "让血管变细"],
+          [
+            ["It makes the skin thicker", "让皮肤变厚"],
+            ["It makes the bruise yellow", "让瘀青变黄"],
+          ],
+          ['"The cold makes the blood vessels smaller, so less blood comes out."', "冷让血管变细，流出的血就少了。"],
+        ],
+      ],
+    }),
   ],
 };

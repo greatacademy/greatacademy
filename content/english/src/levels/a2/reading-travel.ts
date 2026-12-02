@@ -2450,5 +2450,126 @@ Shah Jahan is buried there too, next to his wife.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-kayaking-on-the-lake",
+      title: ["Kayaking on the Lake", "湖上划皮艇"],
+      body: `Last summer, my family went to a lake in the mountains. On the second day, we tried kayaking for the first time.
+
+A kayak is a small, narrow boat. You sit inside it with your legs in front of you, and you use a paddle with a flat blade at each end. You put one blade in the water on the left, then the other on the right.
+
+Before we started, a guide called Pete gave us life jackets and showed us what to do. "Keep your back straight," he said. "Use your body, not only your arms. And don't stand up!"
+
+My dad and I shared a kayak with two seats. My mom and my sister had another one. At first, our kayak went round and round in circles. We laughed so much! Pete told us to paddle at the same time. Soon, we were moving in a straight line.
+
+The water was clear and green, and we could see fish under the boat. We paddled to a small island in the middle of the lake and had a picnic there.
+
+On the way back, the wind came, and there were small waves. My arms were very tired when we reached the beach. But it was one of the best days of the holiday.`,
+      names: ["Pete"],
+      glossed: ["kayaking", "kayak", "narrow", "paddle", "paddled", "blade", "jackets", "straight", "circles", "waves"],
+      questions: [
+        [
+          ["What does a kayak paddle look like?", "皮艇桨是什么样的？"],
+          ["It has a flat blade at each end", "两端各有一个扁平的桨叶"],
+          [
+            ["It has a hook at the end", "末端有一个钩"],
+            ["It is very short and round", "很短很圆"],
+          ],
+          ['"You use a paddle with a flat blade at each end."', "你用一支两端各有一个扁平桨叶的桨。"],
+        ],
+        [
+          ["Why did their kayak go round in circles?", "他们的皮艇为什么在原地打转？"],
+          ["They did not paddle at the same time", "他们没有同时划"],
+          [
+            ["The water was too deep", "水太深"],
+            ["The boat was broken", "船坏了"],
+          ],
+          [
+            '"Pete told us to paddle at the same time. Soon, we were moving in a straight line."',
+            "皮特让我们同时划，很快我们就沿直线前进了。",
+          ],
+        ],
+        [
+          ["Where did they have a picnic?", "他们在哪里野餐？"],
+          ["On a small island in the lake", "在湖中的一个小岛上"],
+          [
+            ["In the boat", "在船上"],
+            ["At the hotel", "在酒店"],
+          ],
+          ['"We paddled to a small island in the middle of the lake and had a picnic there."', "我们划到湖中间的一个小岛上，在那里野餐。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-city-cut-from-rock",
+      title: ["The City Cut from Rock", "岩石中凿出的城市"],
+      body: `In the desert of southern Jordan, there is a city that was not built. It was cut out of the rock. Its name is Petra.
+
+More than two thousand years ago, a people called the Nabataeans lived here. They were rich traders. Camels carrying spices, cloth and other goods passed through their land, and they made money from this trade.
+
+The Nabataeans were great engineers. They cut houses, tombs and temples into the sides of the red and pink mountains. They also built clever systems to collect rain water. This was very important in the dry desert.
+
+To enter Petra, you walk through a very narrow valley called the Siq. It is more than one kilometer long. The rock walls on both sides are up to eighty meters high. In some places, the path is only three meters wide. At the end, you suddenly see the most famous building in Petra, the Treasury. Its front is about forty meters tall, and it is cut straight into the rock.
+
+Later, the trade routes changed, and people left Petra. For hundreds of years, only local people knew about it. Today, it is one of the most visited places in the Middle East.
+
+Visit early in the morning, when the rock glows pink.`,
+      names: ["Jordan", "Petra", "Nabataeans", "Siq", "Treasury", "Middle", "East"],
+      glossed: [
+        "southern",
+        "traders",
+        "camels",
+        "spices",
+        "cloth",
+        "goods",
+        "trade",
+        "engineers",
+        "tombs",
+        "temples",
+        "pink",
+        "systems",
+        "collect",
+        "narrow",
+        "valley",
+        "kilometer",
+        "meters",
+        "suddenly",
+        "straight",
+        "routes",
+        "local",
+        "glows",
+      ],
+      questions: [
+        [
+          ["How was Petra made?", "佩特拉城是怎样建成的？"],
+          ["It was cut out of the rock", "从岩石中凿出来的"],
+          [
+            ["It was built with wood", "用木头建的"],
+            ["It was made of ice", "用冰做的"],
+          ],
+          ['"It was cut out of the rock."', "它是从岩石中凿出来的。"],
+        ],
+        [
+          ["How did the Nabataeans make money?", "纳巴泰人怎样赚钱？"],
+          ["From trade", "通过贸易"],
+          [
+            ["From fishing", "通过捕鱼"],
+            ["From gold mines", "通过金矿"],
+          ],
+          [
+            '"Camels carrying spices, cloth and other goods passed through their land, and they made money from this trade."',
+            "驮着香料、布匹等货物的骆驼经过他们的土地，他们靠这种贸易赚钱。",
+          ],
+        ],
+        [
+          ["What is the Siq?", "西克峡谷是什么？"],
+          ["A narrow valley", "一条狭窄的山谷"],
+          [
+            ["A big lake", "一个大湖"],
+            ["A tall tower", "一座高塔"],
+          ],
+          ['"To enter Petra, you walk through a very narrow valley called the Siq."', "要进入佩特拉，你要穿过一条叫西克的狭窄山谷。"],
+        ],
+      ],
+    }),
   ],
 };
