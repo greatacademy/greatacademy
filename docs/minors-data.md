@@ -150,7 +150,7 @@ Email plus is not used: it fails in the US once anything is disclosed, and two f
 | :--- | :--- | :--- | :--- |
 | `basic` | Lessons and rule-judged answers | Hosting and email only | Off until consent |
 | `writing` | AI-judged writing (E3) | AI model | Off |
-| `speech` | Recording, S2 to S5 (E4, E5.1) | Speech services, AI model | Off |
+| `speech` | Recording, S2 to S5 and talks (E4, E5.1); a talk, judged by a model, also needs `writing` | Speech services, AI model | Off |
 | `conversation` | S6 (E5) | Speech services, AI model | Off, and not offered until counsel agrees |
 | `research` | Calibration sets rated by people | Raters | Off; signed form per collection |
 
@@ -208,7 +208,7 @@ Korea lists student evaluation as high-impact. The same logic is why AI that sco
 
 1. **Local first.** Where the device can recognize speech itself, audio does not leave it, as in Duolingo ABC.
 2. **Otherwise streamed, not stored.** Prefer real-time services that keep nothing. [Microsoft states](https://learn.microsoft.com/legal/cognitive-services/speech-service/speech-to-text/data-privacy-security) that real-time recognition and pronunciation assessment retain no customer data.
-3. **A spoken answer is heard in its own request.** The app sends the recording, a WAV of at most the question's limit, with the answer; the server passes it to the route's real-time service while the learner waits, and checks the words heard. The recording is written nowhere, neither in R2 nor in the database nor in a log; only the words heard are kept, in `answer.response`, and emptied after 30 days. The voice service keeps no audio, as designed.
+3. **A spoken answer is heard in its own request.** The app sends the recording, a WAV of at most the question's limit, with the answer; the server passes it to the route's real-time service while the learner waits, and checks the words heard. The recording is written nowhere, neither in R2 nor in the database nor in a log; only the words heard are kept, in `answer.response`, and emptied after 30 days. A talk, a whole report or speech said aloud, is recorded for up to its own limit, at most two minutes, heard whole the same way, and what was heard is judged by a model as a written text is, so it needs both the `speech` and `writing` consents and has no typed fallback; a learner without either does not get it ([English curriculum §9.4](english-curriculum.md#94-judging-a-talk)). The voice service keeps no audio, as designed.
 4. **Before recording:** the learner sees a recording indicator and can skip without penalty: "Can't speak now" turns speaking off for the day, and a setting turns it off for good, and the course goes on without spoken topics. Nothing records in the background, and prompts do not ask for names.
 5. **Never:** a voice stored as a profile, recognition of who is speaking, speaker embeddings kept by us or a vendor, or inference of emotion, health or age. A vendor's contract must say this.
 6. **As if biometric.** The Illinois question is open and penalties there are private suits, so in every market the `speech` consent is written, names the vendor, and links the published retention schedule. This costs almost nothing.
