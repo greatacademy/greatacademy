@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 818 headwords, 2568 by the end of the level
+- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 818 headwords, 2668 by the end of the level
 
 ## Aim
 
@@ -251,7 +251,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Grammar**
 
-- `so-and-such` So and Such (after `too-and-enough`, which already implies `adjectives-before-nouns`; it teaches the word *such*). *The city is so crowded. It is such a crowded city.* *So* before an adjective alone, *such a* before an adjective with a noun.
+- `so-and-such` So and Such (after `too-and-enough`, which already implies `adjectives-before-nouns`). *The city is so crowded. It is such a crowded city.* *So* before an adjective alone, *such a* before an adjective with a noun.
 - `may-might-and-could` May, Might and Could (after `should-and-must`, `b1-words-little-words-4`). *The bus might be late. It could rain.* These say that something is possible, not certain.
 
 **Writing**

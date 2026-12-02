@@ -1405,9 +1405,6 @@ const mayMightCould: TopicDef = {
   ],
 };
 
-/** suchBatch is the word that the topic So and Such teaches. */
-const suchBatch: WordBatch = { topic: "so-and-such", words: ["such"] };
-
 /** topics are the topics of the unit Cities and Transport. */
 export const topics: readonly TopicDef[] = [
   cityLife.topic,
@@ -1428,5 +1425,4 @@ export const vocabulary: readonly WordBatch[] = [
   location.batch,
   buildings.batch,
   services.batch,
-  suchBatch,
 ];

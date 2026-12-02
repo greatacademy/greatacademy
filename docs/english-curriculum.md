@@ -526,7 +526,7 @@ Language and Reading Informational Text are strongest. In every grade the gaps a
 | :--- | ---: | ---: | :--- | ---: |
 | Level 1, grades 3 and 4 | — | 1,500 to 2,000 words | Pre-A1 | — |
 | Level 2, grades 5 and 6 | about 500 | 4,000 to 5,000 words | A1 | 100% |
-| Level 3, grades 7 to 9 | about 1,600 | 150,000 words by grade 9 | A2 | 91% of the words beyond level 2 |
+| Level 3, grades 7 to 9 | about 1,600 | 150,000 words by grade 9 | A2 | all but one of the words beyond level 2 |
 | Senior required | 2,000 to 2,100 | 45,000 words in the course | B1 | 67% of its new words by B1 |
 | Senior selective required | 3,000 to 3,200 | 100,000 words in the course | B2 | 56% of its new words by B2 |
 | Senior electives for raising the level | 4,000 to 4,200 | — | C1, merged | — |

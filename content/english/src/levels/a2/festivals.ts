@@ -144,7 +144,7 @@ const wishes = vocabularyTopic({
   prerequisites: ["a2-words-festivals"],
   words: [
     word(
-      "congratulations",
+      "congratulations congratulation",
       "a word you say when someone has done something good",
       "祝贺；恭喜",
       "{Congratulations} on your new job! | You passed? {Congratulations}! | We sent our {congratulations} to the happy couple.",

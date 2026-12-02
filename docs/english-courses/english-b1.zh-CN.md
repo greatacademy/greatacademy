@@ -6,7 +6,7 @@
 - **级别：** CEFR B1，面向以英语为外语的学习者
 - **先修：** 基础级，或掌握一般过去时、过去进行时、*will* 和 *going to* 表示的将来、现在完成时以及约 1,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 118 个知识点（词汇 82 个，语法 18 个，写作 18 个）· 818 个词条，本级结束时累计 2568 个
+- **规模：** 12 个单元 · 118 个知识点（词汇 82 个，语法 18 个，写作 18 个）· 818 个词条，本级结束时累计 2668 个
 
 ## 目标
 
@@ -251,7 +251,7 @@
 
 **语法**
 
-- `so-and-such` so 和 such（先修：`too-and-enough`，它已蕴含 `adjectives-before-nouns`；教授 *such* 一词）. *The city is so crowded. It is such a crowded city.* 单独的形容词前用 *so*，形容词加名词前用 *such a*。
+- `so-and-such` so 和 such（先修：`too-and-enough`，它已蕴含 `adjectives-before-nouns`）. *The city is so crowded. It is such a crowded city.* 单独的形容词前用 *so*，形容词加名词前用 *such a*。
 - `may-might-and-could` may、might 和 could（先修：`should-and-must`、`b1-words-little-words-4`）. *The bus might be late. It could rain.* 这些词表示某事可能发生，而不是一定发生。
 
 **写作**

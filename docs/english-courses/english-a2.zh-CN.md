@@ -6,7 +6,7 @@
 - **级别：** CEFR A2，面向以英语为外语的学习者
 - **先修：** 初级，或掌握一般现在时、现在进行时、*was* 和 *were* 以及约 600 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 129 个知识点（词汇 92 个，语法 22 个，写作 15 个）· 1007 个词条，本级结束时累计 1750 个
+- **规模：** 12 个单元 · 138 个知识点（词汇 101 个，语法 22 个，写作 15 个）· 1107 个词条，本级结束时累计 1850 个
 
 ## 目标
 
@@ -149,6 +149,7 @@
 - `a2-words-competition` 比赛 (11): winner (winners), prize (prizes), medal (medals), champion (champions), goal (goals), point (points), against, beat (beats, beaten, beating), practice (practices, practiced, practicing), cheer (cheers, cheered, cheering), final (finals)
 - `a2-words-movement` 动作 (12): throw (throws, threw, thrown, throwing), kick (kicks, kicked, kicking), hit (hits, hitting), climb (climbs, climbed, climbing), push (pushes, pushed, pushing), pull (pulls, pulled, pulling), lift (lifts, lifted, lifting), roll (rolls, rolled, rolling), slip (slips, slipped, slipping), hold (holds, held, holding), shout (shouts, shouted, shouting), fight (fights, fought, fighting)
 - `a2-words-fit-and-brave` 健康和勇敢 (12): gym (gyms), weight (weights), jog (jogs, jogged, jogging), athlete (athletes), energy (energies), active, brave (braver, bravest), creative, lazy (lazier, laziest), responsible, talent (talents), wise (wiser, wisest)
+- `a2-words-clubs-teams-and-training` 社团、团队和训练 (9): activity (activities), training, teamwork, award (awards, awarded), duty (duties), voluntary, Olympic, aim (aims, aimed), forward
 - `a2-words-games` 游戏 (12): puzzle (puzzles), rule (rules), dice, board (boards), partner (partners), level (levels), online, video (videos), cheat (cheats, cheated, cheating), fair (fairer, fairest), lucky (luckier, luckiest), chance (chances)
 - `a2-words-music-and-shows` 音乐和演出 (9): band (bands), instrument (instruments), violin (violins), classic, hall (halls), row (rows), admire (admires, admired, admiring), lively, pool (pools)
 - `a2-words-news-shows-and-books` 新闻、演出和书 (14): article (articles), magazine (magazines), newspaper (newspapers), press, publish (publishes, published, publishing), director (directors), perform (performs, performed, performing), role (roles), stage (stages), theater (theaters), hero (heroes), novel (novels), poem (poems), poet (poets)
@@ -176,7 +177,7 @@
 **词汇**
 
 - `a2-words-pets` 宠物 (10): hamster (hamsters), parrot (parrots), turtle (turtles), puppy (puppies), kitten (kittens), cage (cages), feed (feeds, fed, feeding), fur, wing (wings), beak (beaks)
-- `a2-words-wildlife` 野生动物 (11): wolf (wolves), fox (foxes), deer, whale (whales), dolphin (dolphins), shark (sharks), eagle (eagles), owl (owls), butterfly (butterflies), spider (spiders), ant (ants)
+- `a2-words-wildlife` 野生动物 (13): wolf (wolves), fox (foxes), deer, whale (whales), dolphin (dolphins), shark (sharks), eagle (eagles), owl (owls), butterfly (butterflies), spider (spiders), ant (ants), bat (bats), penguin (penguins)
 - `a2-words-animal-life` 动物怎样生活 (12): hunt (hunts, hunted, hunting), hide (hides, hid, hidden, hiding), nest (nests), lay (lays, laid, laying), dig (digs, dug, digging), chase (chases, chased, chasing), bite (bites, bitten, biting), scared, huge, tiny (tinier, tiniest), sharp (sharper, sharpest), soft (softer, softest)
 - `a2-words-farm-and-care` 农场动物与照料 (11): goat (goats), hen (hens), donkey (donkeys), field (fields), vet (vets), care (cares, cared, caring), fence (fences), alive, dead, die (dies, died, dying), lamb (lambs)
 
@@ -205,6 +206,7 @@
 - `a2-words-places-to-visit` 游览的地方 (11): castle (castles), palace (palaces), tower (towers), temple (temples), statue (statues), view (views), coast (coasts), desert (deserts), valley (valleys), cave (caves), ocean (oceans)
 - `a2-words-trips-and-history` 旅行和历史 (9): tour (tours), explore (explores, explored, exploring), ancient, cancel (cancels, canceled, canceling), line (lines), rush (rushes, rushed, rushing), era (eras), century (centuries), convenient
 - `a2-words-wars-and-disasters` 战争和灾难 (12): war (wars), peace, army (armies), soldier (soldiers), enemy (enemies), victory (victories), appear (appears, appeared, appearing), burn (burns, burned, burning), disaster (disasters), rise (rises, risen, rising), spread (spreads, spreading), survive (survives, survived, surviving)
+- `a2-words-kings-and-legends` 帝王和传说 (12): king (kings), queen (queens), prince (princes, princess, princesses), emperor (emperors, empress), god (gods, God), treasure (treasures), spirit (spirits), attack (attacks, attacked, attacking), kill (kills, killed, killing), shoot (shoots, shot, shooting), gun (guns), guard (guards, guarded, guarding)
 - `a2-words-countries-and-directions` 国家和方向 (10): capital (capitals), citizen (citizens), foreign, nation (nations), population (populations), block (blocks), east, north, south, west
 - `a2-words-town-and-country` 城市和乡村 (13): countryside, landscape (landscapes), soil, railway (railways), truck (trucks), underground, central, flat (flats, flatter, flattest), direct, reach (reaches, reached, reaching), enter (enters, entered, entering), anywhere, somewhere
 - `a2-words-transport` 交通 (10): subway (subways), platform (platforms), seat (seats), ferry (ferries), motorbike (motorbikes), helicopter (helicopters), traffic, delay (delays, delayed, delaying), gate (gates), passenger (passengers)
@@ -296,6 +298,7 @@
 - `a2-words-machines` 机器 (12): machine (machines), invent (invents, invented, inventing), inventor (inventors), wheel (wheels), power, electric, television (televisions), useful, already, yet, tool (tools), motor (motors)
 - `a2-words-machines-and-messages` 机器和讯息 (12): allow (allows, allowed, allowing), communicate (communicates, communicated, communicating), control (controls, controlled, controlling), depend (depends, depended, depending), operate (operates, operated, operating), record (records, recorded, recording), advise (advises, advised, advising), express (expresses, expressed, expressing), mention (mentions, mentioned, mentioning), speech (speeches), suggest (suggests, suggested, suggesting), warn (warns, warned, warning)
 - `a2-words-whats-new` 新鲜事 (10): fashion (fashions), popular, recommend (recommends, recommended, recommending), review (reviews, reviewed, reviewing), style (styles), international, negative, positive, recent, sudden
+- `a2-words-phones-and-screens` 手机和屏幕 (9): ad (ads), AI, electronic, mobile, post (posts, posted), background (backgrounds), smart (smarter, smartest), model (models), symbol (symbols)
 
 **语法**
 
@@ -318,11 +321,14 @@
 **词汇**
 
 - `a2-words-festivals` 节日 (11): festival (festivals), celebrate (celebrates, celebrated, celebrating), tradition (traditions), traditional, lantern (lanterns), firework (fireworks), parade (parades), costume (costumes), decorate (decorates, decorated, decorating), wedding (weddings), anniversary (anniversaries)
-- `a2-words-wishes` 祝福和邀请 (9): congratulations, invitation (invitations), special, wrap (wraps, wrapped, wrapping), surprise (surprises), luck, mooncake (mooncakes), envelope (envelopes), midnight
+- `a2-words-shows-and-parties` 演出和聚会 (9): dragon (dragons), magic, Christmas, balloon (balloons), cartoon (cartoons), opera (operas), folk, present (presents), honor (honors, honored)
+- `a2-words-wishes` 祝福和邀请 (9): congratulations (congratulation), invitation (invitations), special, wrap (wraps, wrapped, wrapping), surprise (surprises), luck, mooncake (mooncakes), envelope (envelopes), midnight
 - `a2-words-feelings-2` 更多感受 (11): exciting, surprised, pleased, nervous, proud (prouder, proudest), glad, upset, embarrassed, calm (calmer, calmest), cheerful, jealous
 - `a2-words-people-together` 人与人 (11): hug (hugs, hugged, hugging), kiss (kisses, kissed, kissing), wave (waves, waved, waving), shake (shakes, shook, shaken, shaking), agree (agrees, agreed, agreeing), argue (argues, argued, arguing), friendship (friendships), joke (jokes), introduce (introduces, introduced, introducing), everybody, host (hosts, hosted, hosting)
 - `a2-words-living-together` 共同生活 (10): relationship (relationships), couple (couples), single, culture (cultures), cooperate (cooperates, cooperated, cooperating), influence (influences, influenced, influencing), condition (conditions), provide (provides, provided, providing), include (includes, included, including), bully (bullies, bullied, bullying)
 - `a2-words-feelings-and-character` 感受和性格 (12): fear (fears), joy, courage, shy (shyer, shyest), honest, careless, character (characters), stress, mind (minds), respect (respects, respected, respecting), praise (praises, praised, praising), belong (belongs, belonged, belonging)
+- `a2-words-great-and-awful` 好极了和糟透了 (13): amazing, awful, excellent, fantastic, crazy (crazier, craziest), mad, silly (sillier, silliest), handsome, comfortable, familiar, curious, energetic, strict (stricter, strictest)
+- `a2-words-feelings-good-and-bad` 好心情和坏心情 (13): pleasure, pride, shame, pity, regret (regrets, regretted, regretting), confidence, disappoint (disappoints, disappointing), satisfy (satisfies, satisfying), scare (scares, scaring), shock (shocks, shocked), aware, humor, trouble (troubles)
 
 **语法**
 
@@ -348,9 +354,11 @@
 - `a2-words-jobs-2` 更多职业 (12): engineer (engineers), scientist (scientists), artist (artists), singer (singers), actor (actors), pilot (pilots), waiter (waiters), chef (chefs), writer (writers), mechanic (mechanics), firefighter (firefighters), businessman (businessmen)
 - `a2-words-work-life` 工作生活 (12): company (companies), boss (bosses), earn (earns, earned, earning), salary (salaries), career (careers), interview (interviews), skill (skills), experience (experiences), colleague (colleagues), manager (managers), staff, part-time
 - `a2-words-school-and-work-tasks` 学习和工作的任务 (12): classmate (classmates), grammar, translate (translates, translated, translating), task (tasks), report (reports, reported, reporting), achieve (achieves, achieved, achieving), challenge (challenges, challenged, challenging), compete (competes, competed, competing), position (positions), require (requires, required, requiring), support (supports, supported, supporting), master (masters)
+- `a2-words-ideas-and-ways` 想法和方式 (9): advantage (advantages), purpose (purposes), manner, characteristic (characteristics), object (objects), standard (standards), basic, socialism, step (steps, stepped)
 - `a2-words-subjects-and-exams` 科目和考试 (13): biology, chemistry, physics, geography, literature, law (laws), drama, education, term (terms), grade (grades), exam (exams), mark (marks), pass (passes, passed, passing)
 - `a2-words-learning-and-truth` 学习和真相 (13): knowledge, ability (abilities), attention, effort (efforts), focus (focuses, focused, focusing), method (methods), progress, truth, lie (lies, lied, lying), false, opinion (opinions), prove (proves, proved, proving), trust (trusts, trusted, trusting)
 - `a2-words-papers-and-forms` 文件和表格 (9): copy (copies, copied, copying), correct (corrects, corrected, correcting), instruction (instructions), note (notes), repeat (repeats, repeated, repeating), calendar (calendars), form (forms), sign (signs, signed, signing), stamp (stamps)
+- `a2-words-in-class` 课堂上 (14): absent, chalk, notebook (notebooks), diary (diaries), paragraph (paragraphs), passage (passages), dialogue (dialogues), pronounce (pronounces, pronounced, pronouncing), aloud, unit (units), lab (labs), primary, pardon, excuse (excuses, excused)
 - `a2-words-ambitions` 抱负 (11): become (becomes, became, becoming), succeed (succeeds, succeeded, succeeding), success (successes), fail (fails, failed, failing), improve (improves, improved, improving), university (universities), college (colleges), graduate (graduates, graduated, graduating), course (courses), ambition (ambitions), hard-working
 
 **语法**
@@ -383,6 +391,7 @@
 - `b1-words-thinking` 思考 (13): remind (reminds, reminded, reminding), imagine (imagines, imagined, imagining), wonder (wonders, wondered, wondering), realize (realizes, realized, realizing), believe (believes, believed, believing), consider (considers, considered, considering), suppose (supposes, supposed, supposing), prefer (prefers, preferred, preferring), solve (solves, solved, solving), compare (compares, compared, comparing), discuss (discusses, discussed, discussing), describe (describes, described, describing), sense (senses)
 - `b1-words-little-words-4` 连接词 1 (11): within, might, whom, although, though, however, unless, either, neither, whether, toward
 - `a2-words-common-words` 各科通用词 (16): act (acts, acted, acting), behave (behaves, behaved, behaving), case (cases), common, expert (experts), hardly, human (humans), recognize (recognizes, recognized, recognizing), similar, strange, actually, anyway, especially, exactly, therefore, whenever
+- `a2-words-little-words` 小词 (9): none, nor, rather, shall, such, whatever, except, general, proper
 
 ## 知识点与先修
 
@@ -437,6 +446,7 @@
 | `a2-words-competition` | 词汇 | 5 | `a2-words-sports` |
 | `a2-words-movement` | 词汇 | 5 | `a2-words-competition` |
 | `a2-words-fit-and-brave` | 词汇 | 5 | `a2-words-movement` |
+| `a2-words-clubs-teams-and-training` | 词汇 | 5 | `a2-words-fit-and-brave` |
 | `a2-words-games` | 词汇 | 5 | `a2-words-movement` |
 | `a2-words-music-and-shows` | 词汇 | 5 | `a2-words-games` |
 | `a2-words-news-shows-and-books` | 词汇 | 5 | `a2-words-music-and-shows` |
@@ -455,6 +465,7 @@
 | `a2-words-places-to-visit` | 词汇 | 7 | `a2-words-holidays` |
 | `a2-words-trips-and-history` | 词汇 | 7 | `a2-words-places-to-visit` |
 | `a2-words-wars-and-disasters` | 词汇 | 7 | `a2-words-trips-and-history` |
+| `a2-words-kings-and-legends` | 词汇 | 7 | `a2-words-wars-and-disasters` |
 | `a2-words-countries-and-directions` | 词汇 | 7 | `a2-words-wars-and-disasters` |
 | `a2-words-town-and-country` | 词汇 | 7 | `a2-words-countries-and-directions` |
 | `a2-words-transport` | 词汇 | 7 | `a2-words-places-to-visit` |
@@ -489,23 +500,29 @@
 | `a2-words-machines` | 词汇 | 10 | `a2-words-communication` |
 | `a2-words-machines-and-messages` | 词汇 | 10 | `a2-words-machines` |
 | `a2-words-whats-new` | 词汇 | 10 | `a2-words-machines-and-messages` |
+| `a2-words-phones-and-screens` | 词汇 | 10 | `a2-words-whats-new` |
 | `present-perfect-with-just-already-and-yet` | 语法 | 10 | `present-perfect-with-ever-and-never`、`a2-words-machines` |
 | `writing-an-email-to-a-friend` | 写作 | 10 | `writing-a-short-note`、`past-simple-irregular` |
 | `a2-words-festivals` | 词汇 | 11 | `a1-words-parties` |
+| `a2-words-shows-and-parties` | 词汇 | 11 | `a2-words-festivals` |
 | `a2-words-wishes` | 词汇 | 11 | `a2-words-festivals` |
 | `a2-words-feelings-2` | 词汇 | 11 | `a2-words-wishes`、`a1-words-feelings` |
 | `a2-words-people-together` | 词汇 | 11 | `a2-words-feelings-2` |
 | `a2-words-living-together` | 词汇 | 11 | `a2-words-people-together` |
 | `a2-words-feelings-and-character` | 词汇 | 11 | `a2-words-feelings-2` |
+| `a2-words-great-and-awful` | 词汇 | 11 | `a2-words-feelings-and-character` |
+| `a2-words-feelings-good-and-bad` | 词汇 | 11 | `a2-words-great-and-awful` |
 | `verbs-followed-by-to` | 语法 | 11 | `present-simple`、`a2-words-events` |
 | `subordinating-conjunctions`（已有） | 语法 | 11 | `coordinating-conjunctions` |
 | `writing-an-invitation-and-a-reply` | 写作 | 11 | `writing-a-short-note`、`will-for-the-future` |
 | `a2-words-jobs-2` | 词汇 | 12 | `a1-words-jobs` |
 | `a2-words-work-life` | 词汇 | 12 | `a2-words-jobs-2` |
 | `a2-words-school-and-work-tasks` | 词汇 | 12 | `a2-words-work-life` |
+| `a2-words-ideas-and-ways` | 词汇 | 12 | `a2-words-school-and-work-tasks` |
 | `a2-words-subjects-and-exams` | 词汇 | 12 | `a2-words-school-and-work-tasks` |
 | `a2-words-learning-and-truth` | 词汇 | 12 | `a2-words-subjects-and-exams` |
 | `a2-words-papers-and-forms` | 词汇 | 12 | `a2-words-learning-and-truth` |
+| `a2-words-in-class` | 词汇 | 12 | `a2-words-papers-and-forms` |
 | `a2-words-ambitions` | 词汇 | 12 | `a2-words-work-life` |
 | `subject-and-object-questions` | 语法 | 12 | `wh-questions`、`past-simple-questions-and-negatives` |
 | `writing-about-your-dream-job` | 写作 | 12 | `writing-about-future-plans`、`expanding-with-because-but-so` |
@@ -517,3 +534,4 @@
 | `b1-words-thinking` | 词汇 | 12 | `a2-words-how-sure-and-how-much` |
 | `b1-words-little-words-4` | 词汇 | 12 | `a2-words-little-words-3` |
 | `a2-words-common-words` | 词汇 | 12 | `b1-words-little-words-4` |
+| `a2-words-little-words` | 词汇 | 12 | `a2-words-common-words` |

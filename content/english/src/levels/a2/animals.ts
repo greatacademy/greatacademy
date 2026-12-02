@@ -126,8 +126,8 @@ const wildlife = vocabularyTopic({
   id: "a2-words-wildlife",
   title: t("Wildlife", "野生动物"),
   summary: t(
-    "Wolves, foxes, deer, whales, dolphins, sharks, eagles, owls, bees, butterflies, spiders and ants.",
-    "狼、狐狸、鹿、鲸、海豚、鲨鱼、鹰、猫头鹰、蜜蜂、蝴蝶、蜘蛛和蚂蚁。",
+    "Wolves, foxes, deer, whales, dolphins, sharks, eagles, owls, bats, penguins, bees, butterflies, spiders and ants.",
+    "狼、狐狸、鹿、鲸、海豚、鲨鱼、鹰、猫头鹰、蝙蝠、企鹅、蜜蜂、蝴蝶、蜘蛛和蚂蚁。",
   ),
   intro: t(
     "On our trip we saw a **fox** run into the trees, a **dolphin** jump next to the boat and an **eagle** fly over the mountains. These words help you name the wild animals of forests, seas and skies and say what each one does.",
@@ -212,6 +212,20 @@ const wildlife = vocabularyTopic({
       "{Ants} walk in long lines and carry things much heavier than they are.|Bees Spiders | Hundreds of tiny {ants} are walking in a line across the cake!|bees spiders | {Ants} are tiny insects with six legs and no wings.|bees spiders",
       "bee spider",
     ),
+    word(
+      "bat bats",
+      "a small animal like a mouse with wings that flies at night; a stick for hitting a ball",
+      "蝙蝠；球拍",
+      "{Bats} sleep in the day and fly at night.|Eagles Owls | A {bat} hangs upside down when it sleeps.|owl eagle | He hit the ball hard with his {bat}.",
+      "owl eagle",
+    ),
+    word(
+      "penguin penguins",
+      "a black and white bird that cannot fly but swims well, living in very cold places",
+      "企鹅",
+      "{Penguins} can't fly, but they swim very well.|Eagles Owls | A {penguin} is black and white and walks slowly on the ice. | {Penguins} live near the South Pole.|Dolphins Eagles",
+      "eagle owl",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -240,6 +254,8 @@ const wildlife = vocabularyTopic({
       butterfly|an insect with four colorful wings;colorful insects filling a garden in summer;what a caterpillar turns into|a butterfly has big colorful wings; a bee makes honey|butterfly 有彩色的大翅膀；bee 会酿蜜|bee=bee is a small yellow and black insect that makes honey, not one with big colorful wings=bee 是酿蜜的黄黑色小昆虫，没有彩色的大翅膀;spider=spider has eight legs and no wings at all=spider 有八条腿，根本没有翅膀|but · ter · fly|the double t, and y changing to -ies for more than one|双写 t，复数要把 y 变成 -ies
       spider|animals with eight legs;a big animal with eight hairy legs in the bath;animals catching flies in their webs|a spider has eight legs and makes webs; an ant has six legs|spider 八条腿、会结网；ant 六条腿|ant=ant is an insect with six legs that does not make webs=ant 是六条腿的昆虫，不会结网;bee=bee is an insect with six legs and wings, and it makes honey, not webs=bee 是六条腿、有翅膀的昆虫，酿的是蜜，不是网|spi · der|i that says its name, as in *ice*, and -er at the end|i 读字母本音，和 *ice* 一样，结尾是 -er
       ant|insects walking in long lines with heavy things;hundreds of tiny insects walking across a cake;tiny insects with six legs and no wings|an ant is a tiny insect with no wings; a bee can fly|ant 是没有翅膀的小昆虫；bee 会飞|bee=bee is an insect with wings that flies and makes honey, not one that walks in lines=bee 是有翅膀、会飞会酿蜜的昆虫，不是排队爬行的;spider=spider has eight legs and lives alone in its web, not in long lines=spider 有八条腿，独自住在网上，不会排成长队|ant|a short a, not *aunt*, the word for your mother's sister|短元音 a，别写成表示姑姨的 *aunt*
+      bat|sleeping in the day;hanging upside down;hitting a ball|a bat is a small flying animal or a stick for hitting a ball; an owl is a bird that flies at night|bat 是蝙蝠、球拍；owl 是猫头鹰|owl/Owls=an owl is a bird, and it does not hang upside down to sleep or hit a ball=owl 是鸟，不倒挂睡觉;eagle/Eagles=an eagle flies in the day, not only at night=eagle 白天飞|a bat flies · a baseball bat|*bat* rhymes with *cat* and *hat*|*bat* 和 *cat*、*hat* 押韵
+      penguin|not flying but swimming well;black and white on the ice;the South Pole|a penguin is a bird that swims but cannot fly; an eagle is a bird that flies high|penguin 是企鹅；eagle 是鹰|eagle/Eagles=eagles fly high, and they do not live at the South Pole=eagle 会高飞;owl/Owls=owls can fly, and they are not black and white birds on the ice=owl 会飞;Dolphins=dolphins are sea animals but not birds, and they do not walk on the ice=dolphin 不在冰上走|penguins swim · near the South Pole|*penguin* has gu said like gw: PEN · gwin|*penguin* 的 gu 读 gw
     `,
   },
 });
