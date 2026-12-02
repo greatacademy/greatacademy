@@ -3807,6 +3807,20 @@ export const notDrawn: readonly string[] = [
   "征",
   "仪",
   "腊",
+  "除夕",
+  "年夜饭",
+  "春联",
+  "压岁钱",
+  "团圆",
+  "守岁",
+  "元宵节",
+  "端午节",
+  "清明节",
+  "重阳节",
+  "七夕",
+  "腊月",
+  "腊八",
+  "中秋",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
