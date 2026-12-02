@@ -58,6 +58,12 @@ export interface Params {
    * prerequisites are taught again, and of remedial reviews of one prerequisite failed in a row after which it is.
    */
   readonly reteachAfterFailures: number;
+  /**
+   * setAsideAfterFailures is the number of lessons in a row failed at one knowledge point after which the lesson is set
+   * aside: offered after every other lesson until setAsideLessons other lessons are learned since it last failed.
+   */
+  readonly setAsideAfterFailures: number;
+  readonly setAsideLessons: number;
   /** reviewQuestions is how many questions a review asks when every answer is right. */
   readonly reviewQuestions: number;
   /** referenceCredit is the share of a correct review answer's credit and XP that one given after looking at the reference earns. */
@@ -142,6 +148,8 @@ export const defaultParams: Params = {
   kpPass: 2,
   kpMaxWrong: 3,
   reteachAfterFailures: 2,
+  setAsideAfterFailures: 3,
+  setAsideLessons: 2,
   reviewQuestions: 3,
   referenceCredit: 0.5,
   reviewPass: 3,

@@ -6,18 +6,32 @@
 
 import { type Checker, type Json, MAX_STROKES_LENGTH, parseStrokes, STROKE_BOX, type Stroke, t } from "@ga/content";
 
-/** StrokesExpected is the data of the strokes checker: the medians of the strokes of a character, in order. */
+/**
+ * StrokesExpected is the data of the strokes checker: the medians of the strokes of a character, in order, and how far a
+ * stroke may stray from its median, TOLERANCE when not given.
+ */
 export interface StrokesExpected {
   readonly medians: readonly Stroke[];
+  readonly tolerance?: number;
 }
 
 /** SAMPLES is how many points along a stroke are compared. */
 const SAMPLES = 16;
 
-/** TOLERANCE is how far, on average, a stroke may stray from its median, as a share of the pad's side. */
+/** TOLERANCE is how far, on average, a stroke may stray from its median, as a share of the pad's side, when traced. */
 export const TOLERANCE = 0.11;
 
-/** END_TOLERANCE is how far the ends of a stroke may be from those of its median, as a share of the pad's side. */
+/**
+ * MEMORY_TOLERANCE is how far a stroke written from memory may stray: with no model under the pen, a child's stroke on a
+ * phone or with a mouse strays further, up to about a sixth of the pad, though written right; a stroke written in
+ * another's place strays further still, so the order is still caught.
+ */
+export const MEMORY_TOLERANCE = 0.18;
+
+/**
+ * END_TOLERANCE is how far the ends of a stroke may be from those of its median, as a share of the pad's side: at least
+ * this, and half again the tolerance of the stroke as a whole.
+ */
 const END_TOLERANCE = 0.2;
 
 type P = readonly [number, number];
@@ -76,11 +90,12 @@ export function strayed(stroke: Stroke, median: Stroke): number {
 }
 
 /** fits tells whether a stroke is the median drawn: near it all along, and its ends near the median's. */
-function fits(stroke: Stroke, median: Stroke): boolean {
+function fits(stroke: Stroke, median: Stroke, tolerance: number): boolean {
+  const ends = Math.max(END_TOLERANCE, 1.5 * tolerance);
   return (
-    strayed(stroke, median) <= TOLERANCE &&
-    dist(stroke[0]!, median[0]!) / STROKE_BOX <= END_TOLERANCE &&
-    dist(stroke.at(-1)!, median.at(-1)!) / STROKE_BOX <= END_TOLERANCE
+    strayed(stroke, median) <= tolerance &&
+    dist(stroke[0]!, median[0]!) / STROKE_BOX <= ends &&
+    dist(stroke.at(-1)!, median.at(-1)!) / STROKE_BOX <= ends
   );
 }
 
@@ -93,6 +108,12 @@ function medians(expected: Json): readonly Stroke[] {
   return m;
 }
 
+/** toleranceOf reads the tolerance of the expected data, TOLERANCE when none is given. */
+function toleranceOf(expected: Json): number {
+  const t = (expected as unknown as StrokesExpected).tolerance;
+  return typeof t === "number" && t > 0 ? t : TOLERANCE;
+}
+
 /** StrokeFault is the first thing wrong with a drawing, if any: the stroke at fault, counted from 1, and how. */
 export type StrokeFault =
   | { readonly kind: "count"; readonly drawn: number; readonly needed: number }
@@ -100,15 +121,25 @@ export type StrokeFault =
   | { readonly kind: "order"; readonly stroke: number; readonly standard: number }
   | { readonly kind: "shape"; readonly stroke: number };
 
-/** strokeFault finds the first thing wrong with strokes drawn against the medians of a character, or undefined. */
-export function strokeFault(drawn: readonly Stroke[], standard: readonly Stroke[]): StrokeFault | undefined {
+/**
+ * strokeFault finds the first thing wrong with strokes drawn against the medians of a character, or undefined; a stroke
+ * fits its median within tolerance.
+ */
+export function strokeFault(drawn: readonly Stroke[], standard: readonly Stroke[], tolerance = TOLERANCE): StrokeFault | undefined {
   if (drawn.length !== standard.length) return { kind: "count", drawn: drawn.length, needed: standard.length };
   const placed = align(drawn, standard);
   for (let i = 0; i < placed.length; i++) {
     const s = placed[i]!;
-    if (fits(s, standard[i]!)) continue;
-    if (fits(reversed(s), standard[i]!)) return { kind: "direction", stroke: i + 1 };
-    const other = standard.findIndex((m, j) => j !== i && fits(s, m));
+    if (fits(s, standard[i]!, Math.min(tolerance, TOLERANCE))) continue;
+    if (fits(s, standard[i]!, tolerance)) {
+      // A stroke only loosely near its own median that is nearer another's is that other stroke, written out of order.
+      const own = strayed(s, standard[i]!);
+      const nearer = standard.findIndex((m, j) => j !== i && strayed(s, m) < own && fits(s, m, tolerance));
+      if (nearer < 0) continue;
+      return { kind: "order", stroke: i + 1, standard: nearer + 1 };
+    }
+    if (fits(reversed(s), standard[i]!, tolerance)) return { kind: "direction", stroke: i + 1 };
+    const other = standard.findIndex((m, j) => j !== i && fits(s, m, tolerance));
     if (other >= 0) return { kind: "order", stroke: i + 1, standard: other + 1 };
     return { kind: "shape", stroke: i + 1 };
   }
@@ -139,7 +170,7 @@ export const strokesChecker: Checker = {
   check(expected, response) {
     const drawn = parseStrokes(response);
     if (!drawn) return { correct: false };
-    const fault = strokeFault(drawn, medians(expected));
+    const fault = strokeFault(drawn, medians(expected), toleranceOf(expected));
     return fault ? { correct: false, feedback: faultFeedback(fault) } : { correct: true };
   },
   same(expected, response, mistake) {
@@ -147,8 +178,8 @@ export const strokesChecker: Checker = {
     const a = parseStrokes(response);
     const b = parseStrokes(mistake);
     if (!a || !b) return false;
-    const fa = strokeFault(a, standard);
-    const fb = strokeFault(b, standard);
+    const fa = strokeFault(a, standard, toleranceOf(expected));
+    const fb = strokeFault(b, standard, toleranceOf(expected));
     return fa !== undefined && fb !== undefined && JSON.stringify(fa) === JSON.stringify(fb);
   },
 };

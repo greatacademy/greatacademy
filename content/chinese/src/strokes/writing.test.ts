@@ -1,5 +1,5 @@
 import { createRng, type Stroke } from "@ga/content";
-import { strokeFault } from "@ga/subject-chinese";
+import { MEMORY_TOLERANCE, strokeFault, TOLERANCE } from "@ga/subject-chinese";
 import { describe, expect, it } from "vitest";
 
 import { HAND_BATCH, medians } from "./hand.ts";
@@ -17,7 +17,10 @@ describe("writing characters", () => {
     );
   });
 
-  it("accepts the medians drawn small, off centre and shaky, and catches two strokes written in each other's place", () => {
+  it.each([
+    ["traced", TOLERANCE],
+    ["from memory", MEMORY_TOLERANCE],
+  ])("accepts the medians drawn small, off centre and shaky, and catches two strokes written in each other's place, %s", (_, tolerance) => {
     const rng = createRng(7);
     // gauss is about normal, of mean 0 and deviation 1.
     const gauss = () => (Array.from({ length: 6 }, () => rng.next()).reduce((a, b) => a + b) - 3) / Math.SQRT1_2;
@@ -33,12 +36,12 @@ describe("writing characters", () => {
       const drawn: Stroke[] = standard.map((s) =>
         s.map(([x, y]) => [clamp(x * k + dx + gauss() * 20 * k), clamp(y * k + dy + gauss() * 20 * k)]),
       );
-      if (!strokeFault(drawn, standard)) accepted++;
+      if (!strokeFault(drawn, standard, tolerance)) accepted++;
       if (standard.length < 2) continue;
       const i = Math.floor(rng.next() * (standard.length - 1));
       [drawn[i], drawn[i + 1]] = [drawn[i + 1]!, drawn[i]!];
       swapped++;
-      if (strokeFault(drawn, standard)) caught++;
+      if (strokeFault(drawn, standard, tolerance)) caught++;
     }
     expect(accepted / chars.length).toBeGreaterThanOrEqual(0.98);
     expect(caught / swapped).toBeGreaterThanOrEqual(0.95);

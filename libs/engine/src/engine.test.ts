@@ -20,6 +20,7 @@ import {
   quizPlan,
   remedialTopics,
   retakeEvent,
+  setAside,
   supplementalCandidates,
   supplementalDue,
 } from "./tasks.ts";
@@ -313,6 +314,25 @@ describe("events", () => {
     expect(twice.topics.c!.failures).toBe(2);
     expect(twice.topics.b!.reteach).toBe(true);
     expect(frontier(planner, twice)[0]).toBe("b");
+  });
+  it("sets a lesson failed three times at one knowledge point aside until two other lessons are learned", () => {
+    const s0 = learnedState(["a", "b"]);
+    const failedAt = T0 + 3 * DAY;
+    const c = { learned: false, repNum: 0, last: failedAt, speed: 1, explicitReviews: 0, failedAt, failedKp: 1 };
+    // b was reviewed since the failure, so c no longer waits for it.
+    const b = { ...s0.topics.b!, last: failedAt + DAY };
+    const twice: LearnerState = { ...s0, topics: { ...s0.topics, b, c: { ...c, failures: 2 } } };
+    expect(frontier(planner, twice)).toEqual(["c", "s"]);
+    const thrice: LearnerState = { ...twice, topics: { ...twice.topics, c: { ...c, failures: 3 } } };
+    expect(setAside(planner, thrice, "c")).toBe(true);
+    expect(frontier(planner, thrice)).toEqual(["s", "c"]);
+    expect(nextTasks(planner, thrice, failedAt + DAY, 2).filter((x) => x.kind === "lesson")[0]).toEqual({ kind: "lesson", topic: "s" });
+    // With no other lesson left, it is still offered; once two others are learned since it failed, it is back in its place.
+    const one = applyEvent(ctx, thrice, { type: "lesson", at: failedAt + 2 * DAY, topic: "s", passed: true, asked: 4, correct: 4 });
+    expect(frontier(planner, one)).toEqual(["c"]);
+    expect(setAside(planner, one, "c")).toBe(true);
+    const two: LearnerState = { ...one, topics: { ...one.topics, z: { ...one.topics.a!, learnedAt: failedAt + 3 * DAY } } };
+    expect(setAside(planner, two, "c")).toBe(false);
   });
   it("updates speed and counts reviews", () => {
     const s = applyEvent(ctx, learnedState(["a"]), { type: "review", at: T0 + DAY, topic: "a", correct: 1, total: 3 });

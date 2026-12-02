@@ -3,7 +3,7 @@
 // of a batch. The native grades (writing.ts), the levels (levels.ts) and HSK (hsk/written.ts) build their topics with it.
 
 import { formatStrokes, type Generator, type Problem, type Rng, type Stroke, slimmed, type Text, type TopicDef, t } from "@ga/content";
-import { point } from "@ga/subject-chinese";
+import { MEMORY_TOLERANCE, point } from "@ga/subject-chinese";
 
 import type { CharacterWord } from "../characters/recognition.ts";
 import { mediansData } from "./medians-data.ts";
@@ -180,7 +180,11 @@ export function handGenerator(tasks: readonly HandTask[], trace: boolean): Gener
       prompt: trace ? task.trace : task.write,
       answer: {
         checker: "strokes",
-        expected: { medians: standard.map((s) => s.map(([x, y]) => [x, y])) },
+        // Written from memory, with no model under the pen, a stroke may stray further (MEMORY_TOLERANCE).
+        expected: {
+          medians: standard.map((s) => s.map(([x, y]) => [x, y])),
+          ...(!trace && { tolerance: MEMORY_TOLERANCE }),
+        },
         input: { kind: "strokes", strokes: n, ...(trace && { trace: task.char }) },
       },
       solution: task.solution,
@@ -241,15 +245,20 @@ function buildHandTopic(
         ),
         handGenerator(tasks, true),
       ),
-      point(
-        `${id}-writing`,
-        t("Writing Them", "默写"),
-        t(
-          `Now write each character from memory: read what is given, the word or the reading and meaning, think of the character its pinyin stands for, picture it, then write it in order. Count the strokes as you go.\n\nTake ${c}, ${task.cue.en}: say what is given, picture ${c}, then write its ${n} strokes in order; when the count reaches ${n}, it is done.\n\n> **Watch out.** Another character of the same sound is not the one asked for: write the character of this word or meaning. A stroke left out or added changes the count, and ${c} has ${n}.`,
-          `这次不描红，凭记忆写：读给出的词语或读音和意思，想一想拼音处是哪个字，先在心里想好字形，再按笔顺写，边写边数笔画。\n\n比如“${c}”，${task.cue["zh-CN"]}：先读给出的内容，在心里想好“${c}”的样子，再按笔顺写 ${n} 画，数到 ${n} 画就写完了。\n\n> **注意。** 读音相同的别的字不是要写的字：要写这个词、这个意思的字。少写或多写一笔，笔画数就不对了，“${c}”共 ${n} 画。`,
+      // A character written wrong from memory is a matter of hand and stroke order, not of reading: a failed lesson waits
+      // for a review of the writing before it, or of stroke order for the first, not of the characters it reads.
+      {
+        ...point(
+          `${id}-writing`,
+          t("Writing Them", "默写"),
+          t(
+            `Now write each character from memory: read what is given, the word or the reading and meaning, think of the character its pinyin stands for, picture it, then write it in order. Count the strokes as you go.\n\nTake ${c}, ${task.cue.en}: say what is given, picture ${c}, then write its ${n} strokes in order; when the count reaches ${n}, it is done.\n\n> **Watch out.** Another character of the same sound is not the one asked for: write the character of this word or meaning. A stroke left out or added changes the count, and ${c} has ${n}.`,
+            `这次不描红，凭记忆写：读给出的词语或读音和意思，想一想拼音处是哪个字，先在心里想好字形，再按笔顺写，边写边数笔画。\n\n比如“${c}”，${task.cue["zh-CN"]}：先读给出的内容，在心里想好“${c}”的样子，再按笔顺写 ${n} 画，数到 ${n} 画就写完了。\n\n> **注意。** 读音相同的别的字不是要写的字：要写这个词、这个意思的字。少写或多写一笔，笔画数就不对了，“${c}”共 ${n} 画。`,
+          ),
+          handGenerator(tasks, false),
         ),
-        handGenerator(tasks, false),
-      ),
+        keyPrerequisites: prerequisites.slice(0, 1),
+      },
     ],
   };
 }

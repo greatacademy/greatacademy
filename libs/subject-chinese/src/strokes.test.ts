@@ -1,7 +1,7 @@
 import { formatStrokes, type Stroke } from "@ga/content";
 import { describe, expect, it } from "vitest";
 
-import { align, resample, strayed, strokeFault, strokesChecker } from "./strokes.ts";
+import { align, MEMORY_TOLERANCE, resample, strayed, strokeFault, strokesChecker } from "./strokes.ts";
 
 // Medians written for these tests, in the pad's box of 1024 with y down; not taken from any stroke data.
 const SHI: readonly Stroke[] = [
@@ -131,6 +131,19 @@ describe("strokes", () => {
     ];
     expect(strokeFault([REN[0]!, flat], REN)).toEqual({ kind: "shape", stroke: 2 });
     expect(check(REN, [REN[0]!, flat]).feedback?.en).toBe("Check the shape and place of stroke 2.");
+  });
+
+  it("lets a stroke written from memory stray further, but not into another stroke's place", () => {
+    const loose = { medians: REN as never, tolerance: MEMORY_TOLERANCE };
+    // The second stroke bowed, straying about a seventh of the pad: wrong when traced, right from memory.
+    const off: Stroke = [
+      [500, 480],
+      [420, 860],
+      [860, 860],
+    ];
+    expect(strokeFault([REN[0]!, off], REN)).toEqual({ kind: "shape", stroke: 2 });
+    expect(strokesChecker.check(loose, formatStrokes([REN[0]!, off])).correct).toBe(true);
+    expect(strokeFault([SAN[0]!, SAN[2]!, SAN[1]!], SAN, MEMORY_TOLERANCE)).toEqual({ kind: "order", stroke: 2, standard: 3 });
   });
 
   it("treats two drawings as the same mistake when the same thing is wrong", () => {

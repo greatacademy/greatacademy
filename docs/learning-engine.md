@@ -60,6 +60,8 @@ The **frontier** is the set of topics the learner can learn next: in scope, not 
 
 **Teaching again.** Remediation escalates when reviews are not enough. Two remedial reviews of a prerequisite that fail in a row show that it is not held, and so do two lessons in a row that fail at the same knowledge point, its key prerequisites reviewed in between (`reteachAfterFailures`): the prerequisite, or the knowledge point's key prerequisites, are then marked `reteach`, once per run of failures. A single miss is not enough: in simulation, teaching again after every failed remedial review cost struggling learners a third more days. Such a topic stays learned, so what builds on it keeps its place, but its lesson is offered again, first on the frontier, with its explanations and worked examples, and the failed lesson waits for it. Passing it is a full repetition and clears the mark; failing it is a failed repetition and clears the mark too, so that the waiting lesson is tried again rather than the learner held on the prerequisite. Only topics of the course that are not assumed are taught again.
 
+**Setting aside.** Reviews of prerequisites cannot mend every gap: a hand not yet steady enough to write a character from memory is no prerequisite. A lesson failed three times in a row at the same knowledge point (`setAsideAfterFailures`) is set aside: it stays on the frontier, but after every other lesson, until two other lessons are learned since it last failed (`setAsideLessons`). The learner moves on rather than coming back to it after each round of reviews, and it is still offered when nothing else is left. Failing it again sets it aside again; passing it ends the run.
+
 ## 4. Repetitions and FIRe
 
 Every explicit repetition (a lesson, a review, a quiz answer) has a **result** in [0, 1] and is propagated through the encompassing edges. This is **Fractional Implicit Repetition** (FIRe).
@@ -168,6 +170,8 @@ Each correct answer is an explicit repetition with result 0.5, and each wrong an
 | `kpPass` | 2 | Two right is unlikely by chance yet quick for a learner who understands; each slip asks for one more |
 | `kpMaxWrong` | 3 | Enough room for two slips; beyond that, a prerequisite is the likelier problem |
 | `reteachAfterFailures` | 2 | One failure may be a bad day; two at the same step show its prerequisites need more than a review |
+| `setAsideAfterFailures` | 3 | By the third failure at one step, reviews and teaching again have had their turn; more of the same only repeats the same items |
+| `setAsideLessons` | 2 | Long enough to come back fresh, short enough not to lose the lesson |
 | `reviewQuestions`, `reviewPass`, `reviewMaxQuestions` | 3, 3, 5 | A short review when it goes well; a slip costs a question, not the review, and two slips still pass |
 | `referenceCredit` | 0.5 | A correct review answer after the reference shows the step is partly held: half the credit of one without it |
 | `quizEveryXp` | 150 | About every three to four days of 40 XP |

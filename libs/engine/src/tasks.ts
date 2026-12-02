@@ -56,14 +56,32 @@ function reteaching(pl: Planner, state: LearnerState, t: string): boolean {
 }
 
 /**
+ * setAside tells whether a lesson failed setAsideAfterFailures times in a row at one knowledge point is set aside: fewer
+ * than setAsideLessons other lessons have been learned since it last failed. Reviews of its prerequisites cannot mend
+ * every gap, such as a hand not yet steady enough to write a character from memory, so it gives way to other lessons
+ * rather than coming back after each round of reviews.
+ */
+export function setAside(pl: Planner, state: LearnerState, t: string): boolean {
+  const s = state.topics[t];
+  if (s?.failedAt === undefined || s.learned || (s.failures ?? 0) < pl.params.setAsideAfterFailures) return false;
+  const failedAt = s.failedAt;
+  let since = 0;
+  for (const o of Object.values(state.topics)) if (!o.placed && (o.learnedAt ?? -Infinity) > failedAt) since++;
+  return since < pl.params.setAsideLessons;
+}
+
+/**
  * frontier lists the topics the learner can learn next, in teaching order:
  * first the learned topics to be taught again, then those not yet learned
- * with every prerequisite known. A topic whose lesson was failed waits until
- * each of its key prerequisites has been reviewed, or taught again, since.
+ * with every prerequisite known, and last those set aside (setAside). A topic
+ * whose lesson was failed waits until each of its key prerequisites has been
+ * reviewed, or taught again, since.
  */
 export function frontier(pl: Planner, state: LearnerState): string[] {
   const again = pl.scope.topics.filter((t) => reteaching(pl, state, t));
-  return [...again, ...pl.scope.topics.filter((t) => unlocked(pl, state, t) && pendingRemedial(pl, state, t).length === 0)];
+  const open = pl.scope.topics.filter((t) => unlocked(pl, state, t) && pendingRemedial(pl, state, t).length === 0);
+  const aside = open.filter((t) => setAside(pl, state, t));
+  return [...again, ...open.filter((t) => !aside.includes(t)), ...aside];
 }
 
 /**
