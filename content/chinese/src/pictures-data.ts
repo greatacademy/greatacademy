@@ -2870,6 +2870,23 @@ export const notDrawn: readonly string[] = [
   "唐朝",
   "汉朝",
   "明朝",
+  "古代",
+  "现代",
+  "年代",
+  "时代",
+  "皇帝",
+  "国王",
+  "王子",
+  "公主",
+  "皇后",
+  "帝王",
+  "王朝",
+  "后代",
+  "清朝",
+  "近代",
+  "将军",
+  "军队",
+  "当兵",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
