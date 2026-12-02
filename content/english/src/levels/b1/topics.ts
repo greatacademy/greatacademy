@@ -13,6 +13,7 @@ import * as media from "./media.ts";
 import * as money from "./money.ts";
 import * as moreWords1 from "./more-words-1.ts";
 import * as moreWords2 from "./more-words-2.ts";
+import * as moreWords3 from "./more-words-3.ts";
 import * as relationships from "./relationships.ts";
 import * as science from "./science.ts";
 import * as technology from "./technology.ts";
@@ -34,6 +35,7 @@ const units = [
   common,
   moreWords1,
   moreWords2,
+  moreWords3,
 ];
 
 /** topics are the topics of B1. */

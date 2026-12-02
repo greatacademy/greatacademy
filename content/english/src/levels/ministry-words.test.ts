@@ -43,7 +43,7 @@ const STAGES = [
     level: "B1",
     list: [...SENIOR_REQUIRED_WORDS, ...beyond(SENIOR_BASE_WORDS, known([LEVEL_3_WORDS]))],
     packs: [preA1, a1, a2, b1],
-    most: 37,
+    most: 0,
   },
   { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 410 },
 ] as const;

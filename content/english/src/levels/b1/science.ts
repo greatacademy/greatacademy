@@ -488,6 +488,13 @@ const inventions = vocabularyTopic({
       "She's a {brilliant} scientist who has won many prizes. | What a {brilliant} idea! Let's do it. | The film was {brilliant}: I loved every minute.",
       "boring terrible",
     ),
+    word(
+      "engine engines",
+      "the part of a car, a train or a machine that makes it move",
+      "发动机；引擎",
+      "The car's {engine} won't start on cold mornings. | The old train had a powerful steam {engine}. | James Watt made the steam {engine} much better in the 1760s.",
+      "seat window",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -516,6 +523,7 @@ const inventions = vocabularyTopic({
       technique|a special way of mixing colors;surgery;breathing for runners|a technique is a special way of doing something; a genius is a person|technique 是技巧；genius 是天才|genius=a genius is a clever person, not a way of doing something=genius 是天才，不是做事的方法;steam=steam is hot gas, not a way of doing something=steam 是蒸汽，不是方法;breakthroughs=breakthroughs are discoveries, not ways runners practice=breakthrough 是突破，不是练习的方法;patents=patents are rights, not ways of breathing=patent 是专利权，不是呼吸方法|a new technique · breathing techniques|ends in *-ique*|以 *-ique* 结尾
       invention|the printing press;Edison's light bulb;paper from China|an invention is something made for the first time; a microscope is one tool|invention 是发明；microscope 是显微镜|geniuses=geniuses are clever people, not things made for the first time=genius 是天才，不是发明物;techniques=techniques are ways of doing something, not things that were invented=technique 是方法，不是发明物;microscope=a microscope is one tool, and paper is not a tool to look through=microscope 是显微镜，纸不是观察工具;genius=a genius is a person, and paper is not a person=genius 是人，纸不是人;intention=an intention is something you plan to do, not a new thing someone has made=intention 是打算，不是发明|an important invention · a Chinese invention|verb *invent*|动词 *invent*
       brilliant|a scientist with many prizes;an idea to try;a film I loved|brilliant means very clever or very good; boring means not interesting|brilliant 是聪明的、出色的；boring 是无聊的|boring=boring means not interesting, not very good or clever=boring 是无聊，不是出色;terrible=terrible means very bad, not very good=terrible 是非常糟糕，不是出色|a brilliant idea · brilliant at|double l: b-r-i-l-l-i-a-n-t|双写 l
+      engine|a car on cold mornings;an old train;James Watt in the 1760s|an engine is the part that makes a car or train move; a seat is where you sit|engine 是发动机；seat 是座位|seat=a seat is where you sit, and it can't start or make a train move=seat 是座位，不能发动;window=a window lets in light, it doesn't use steam to move a train=window 是窗户，不能驱动火车|start the engine · a steam engine|*engine* starts with en and has g said like j: EN · jin|*engine* 的 g 读 j
     `,
   },
 });

@@ -6,7 +6,7 @@
 - **级别：** CEFR B1，面向以英语为外语的学习者
 - **先修：** 基础级，或掌握一般过去时、过去进行时、*will* 和 *going to* 表示的将来、现在完成时以及约 1,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 128 个知识点（词汇 92 个，语法 18 个，写作 18 个）· 918 个词条，本级结束时累计 2811 个
+- **规模：** 12 个单元 · 132 个知识点（词汇 96 个，语法 18 个，写作 18 个）· 955 个词条，本级结束时累计 2848 个
 
 ## 目标
 
@@ -56,12 +56,14 @@
 - `b1-words-workplace` 工作场所 (10): department (departments), client (clients), schedule (schedules), shift (shifts), overtime, workplace (workplaces), equipment, headquarters, agenda (agendas), conference (conferences)
 - `b1-words-business` 商业 (9): profit (profits), income (incomes), tax (taxes), invest (invests, invested, investing), brand (brands), organization (organizations), committee (committees), chief (chiefs), proposal (proposals)
 - `b1-words-plans-and-trade` 计划和贸易 (9): export (exports, exported, exporting), import (imports, imported, importing), fund (funds), decision (decisions), strategy (strategies), target (targets), competition (competitions), collection (collections), agreement (agreements)
+- `b1-words-plans-and-choices` 计划和选择 (9): intend (intends, intended, intending), desire (desires, desired), option (options), arrangement (arrangements), guideline (guidelines), annual, formal, limited, attract (attracts, attracted, attracting)
 - `b1-words-work-verbs` 把事情做好 (9): employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), handle (handles, handled, handling), arrange (arranges, arranged, arranging), postpone (postpones, postponed, postponing), seek (seeks, sought, seeking), represent (represents, represented, representing)
 - `b1-words-jobs-3` 专业职业 (11): accountant (accountants), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
 - `b1-words-work-qualities` 职业素质 (10): reliable, flexible, punctual, efficient, ambitious, experienced, professional, motivated, practical, interested
 - `b1-words-office` 办公室 (9): document (documents), folder (folders), signature (signatures), memo (memos), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers), procedure (procedures)
 - `b1-words-little-words-5` 连接词 2 (9): wherever, otherwise, besides, meanwhile, simply, rarely, according, indeed, somehow
 - `b1-words-linking-and-degree` 连接词和程度 (9): despite, moreover, thus, eventually, obviously, certainly, sufficient, equal, tend (tends, tended, tending)
+- `b1-words-how-much-and-how-soon` 程度和快慢 (9): entirely, extremely, fortunately, frequently, immediately, further, extent, ought, specific
 
 **语法**
 
@@ -143,6 +145,7 @@
 - `b1-words-truth` 真相与谎言 (9): rumor (rumors), fake, source (sources), evidence, accurate, claim (claims, claimed, claiming), declare (declares, declared, declaring), regard (regards, regarded, regarding), concern (concerns, concerned, concerning)
 - `b1-words-crime` 犯罪与选举 (9): crime (crimes), thief (thieves), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), prison (prisons), election (elections)
 - `b1-words-government-and-society` 政府和社会 (9): authority (authorities), policy (policies), republic (republics), battle (battles), military, justice, permit (permits, permitted, permitting), senior (seniors), settle (settles, settled, settling)
+- `b1-words-people-and-public-life` 人和公共生活 (9): addict (addicts), affair (affairs), failure (failures), defence (defense, defences, defenses), gather (gathers, gathered), former, external, passive, sex (sexes)
 - `b1-words-describing-events` 描述事件 (9): current, national, official, shocking, unexpected, major, minor, previous, unique
 - `b1-words-communicating` 交流 (9): inform (informs, informed, informing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggestion (suggestions), request (requests, requested, requesting), refer (refers, referred, referring)
 - `b1-words-opinions` 观点 (10): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), uncertain, obvious, personally, definitely, totally, strongly, absolutely
@@ -281,8 +284,9 @@
 - `b1-words-research` 研究 (12): observe (observes, observed, observing), observation (observations), hypothesis, conclusion (conclusions), outcome (outcomes), analyze (analyzes, analyzed, analyzing), sample (samples), investigate (investigates, investigated, investigating), predict (predicts, predicted, predicting), estimate (estimates, estimated, estimating), calculate (calculates, calculated, calculating), researcher (researchers)
 - `b1-words-showing-and-proving` 表明和证明 (9): assume (assumes, assumed, assuming), confirm (confirms, confirmed, confirming), determine (determines, determined, determining), establish (establishes, established, establishing), illustrate (illustrates, illustrated, illustrating), indicate (indicates, indicated, indicating), reveal (reveals, revealed, revealing), ensure (ensures, ensured, ensuring), maintain (maintains, maintained, maintaining)
 - `b1-words-space-2` 探索太空 (11): galaxy (galaxies), orbit (orbits, orbited, orbiting), telescope (telescopes), satellite (satellites), spacecraft, mission (missions), launch (launches, launched, launching), astronomer (astronomers), comet (comets), alien (aliens), explorer (explorers)
-- `b1-words-inventions` 发明 (11): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant
+- `b1-words-inventions` 发明 (12): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant, engine (engines)
 - `b1-words-numbers-and-amounts` 数字与数量 (10): percentage (percentages), majority (majorities), minority (minorities), rate (rates), dozen (dozens), billion (billions), maximum, minimum, plus, per
+- `b1-words-bases-figures-and-images` 基础、数字和图像 (9): base (bases, based, basing), basis, addition (additions), advance (advances, advancing), exist (exists, existed, existing), figure (figures), image (images), length (lengths), broad (broader, broadest)
 - `b1-words-physics` 力与物质 (9): motion, friction, magnet (magnets), magnetic, reflect (reflects, reflected, reflecting), mass (masses), volume (volumes), layer (layers), element (elements)
 - `b1-words-describing-change` 描述变化 (11): gradual, gradually, rapidly, steady, steadily, slight, slightly, significant, constant, temporary, permanent
 
@@ -378,12 +382,14 @@
 | `b1-words-workplace` | 词汇 | 2 | 无 |
 | `b1-words-business` | 词汇 | 2 | 无 |
 | `b1-words-plans-and-trade` | 词汇 | 2 | `b1-words-business` |
+| `b1-words-plans-and-choices` | 词汇 | 2 | `b1-words-plans-and-trade` |
 | `b1-words-work-verbs` | 词汇 | 2 | 无 |
 | `b1-words-jobs-3` | 词汇 | 2 | 无 |
 | `b1-words-work-qualities` | 词汇 | 2 | 无 |
 | `b1-words-office` | 词汇 | 2 | 无 |
 | `b1-words-little-words-5` | 词汇 | 2 | 无 |
 | `b1-words-linking-and-degree` | 词汇 | 2 | `b1-words-little-words-5` |
+| `b1-words-how-much-and-how-soon` | 词汇 | 2 | `b1-words-linking-and-degree` |
 | `used-to` | 语法 | 2 | `past-simple-questions-and-negatives` |
 | `present-perfect-continuous` | 语法 | 2 | `present-perfect-or-past-simple`、`present-continuous`、`b1-words-little-words-5` |
 | `writing-a-formal-email` | 写作 | 2 | `writing-an-informal-email` |
@@ -414,6 +420,7 @@
 | `b1-words-truth` | 词汇 | 5 | 无 |
 | `b1-words-crime` | 词汇 | 5 | 无 |
 | `b1-words-government-and-society` | 词汇 | 5 | `b1-words-crime` |
+| `b1-words-people-and-public-life` | 词汇 | 5 | `b1-words-government-and-society` |
 | `b1-words-describing-events` | 词汇 | 5 | 无 |
 | `b1-words-communicating` | 词汇 | 5 | 无 |
 | `b1-words-opinions` | 词汇 | 5 | 无 |
@@ -469,6 +476,7 @@
 | `b1-words-space-2` | 词汇 | 10 | 无 |
 | `b1-words-inventions` | 词汇 | 10 | 无 |
 | `b1-words-numbers-and-amounts` | 词汇 | 10 | 无 |
+| `b1-words-bases-figures-and-images` | 词汇 | 10 | `b1-words-numbers-and-amounts` |
 | `b1-words-physics` | 词汇 | 10 | 无 |
 | `b1-words-describing-change` | 词汇 | 10 | 无 |
 | `past-perfect` | 语法 | 10 | `present-perfect-or-past-simple` |

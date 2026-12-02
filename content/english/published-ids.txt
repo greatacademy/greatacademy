@@ -365,6 +365,7 @@ topic b1-speaking-work-and-careers read repeat
 topic b1-words-adventure complete meaning spell
 topic b1-words-applying complete meaning spell
 topic b1-words-arts complete meaning spell
+topic b1-words-bases-figures-and-images complete meaning spell
 topic b1-words-body-and-mind complete meaning spell
 topic b1-words-books-and-stories complete meaning spell
 topic b1-words-buildings complete meaning spell
@@ -403,6 +404,7 @@ topic b1-words-green-living complete meaning spell
 topic b1-words-health-verbs complete meaning spell
 topic b1-words-healthcare complete meaning spell
 topic b1-words-healthy-habits complete meaning spell
+topic b1-words-how-much-and-how-soon complete meaning spell
 topic b1-words-ideas-and-issues complete meaning spell
 topic b1-words-illness complete meaning spell
 topic b1-words-inventions complete meaning spell
@@ -425,9 +427,11 @@ topic b1-words-office complete meaning spell
 topic b1-words-online-safety complete meaning spell
 topic b1-words-online-shopping complete meaning spell
 topic b1-words-opinions complete meaning spell
+topic b1-words-people-and-public-life complete meaning spell
 topic b1-words-personal-finance complete meaning spell
 topic b1-words-personality complete meaning spell
 topic b1-words-physics complete meaning spell
+topic b1-words-plans-and-choices complete meaning spell
 topic b1-words-plans-and-trade complete meaning spell
 topic b1-words-qualities complete meaning spell
 topic b1-words-relationships complete meaning spell

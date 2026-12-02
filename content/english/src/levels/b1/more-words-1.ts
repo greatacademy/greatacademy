@@ -668,7 +668,7 @@ const plans = vocabularyTopic({
   },
 });
 
-/** topics are the word topics this file adds to A2. */
+/** topics are the word topics this file adds to B1. */
 export const topics: readonly TopicDef[] = [ideas, proving, linking, effort, society, plans].map((v) => v.topic);
 
 /** vocabulary are the words these topics teach. */

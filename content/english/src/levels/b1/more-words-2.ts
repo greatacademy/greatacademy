@@ -431,7 +431,7 @@ const talk = vocabularyTopic({
   },
 });
 
-/** topics are the word topics this file adds to A2. */
+/** topics are the word topics this file adds to B1. */
 export const topics: readonly TopicDef[] = [food, places, wild, talk].map((v) => v.topic);
 
 /** vocabulary are the words these topics teach. */

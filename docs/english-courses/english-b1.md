@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 128 topics (92 of vocabulary, 18 of grammar, 18 of writing) · 918 headwords, 2811 by the end of the level
+- **Size:** 12 units · 132 topics (96 of vocabulary, 18 of grammar, 18 of writing) · 955 headwords, 2848 by the end of the level
 
 ## Aim
 
@@ -56,12 +56,14 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-workplace` The Workplace (10): department (departments), client (clients), schedule (schedules), shift (shifts), overtime, workplace (workplaces), equipment, headquarters, agenda (agendas), conference (conferences)
 - `b1-words-business` Business (9): profit (profits), income (incomes), tax (taxes), invest (invests, invested, investing), brand (brands), organization (organizations), committee (committees), chief (chiefs), proposal (proposals)
 - `b1-words-plans-and-trade` Plans and Trade (9): export (exports, exported, exporting), import (imports, imported, importing), fund (funds), decision (decisions), strategy (strategies), target (targets), competition (competitions), collection (collections), agreement (agreements)
+- `b1-words-plans-and-choices` Plans and Choices (9): intend (intends, intended, intending), desire (desires, desired), option (options), arrangement (arrangements), guideline (guidelines), annual, formal, limited, attract (attracts, attracted, attracting)
 - `b1-words-work-verbs` Getting Things Done (9): employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), handle (handles, handled, handling), arrange (arranges, arranged, arranging), postpone (postpones, postponed, postponing), seek (seeks, sought, seeking), represent (represents, represented, representing)
 - `b1-words-jobs-3` Professions (11): accountant (accountants), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
 - `b1-words-work-qualities` Qualities at Work (10): reliable, flexible, punctual, efficient, ambitious, experienced, professional, motivated, practical, interested
 - `b1-words-office` The Office (9): document (documents), folder (folders), signature (signatures), memo (memos), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers), procedure (procedures)
 - `b1-words-little-words-5` Linking Words 2 (9): wherever, otherwise, besides, meanwhile, simply, rarely, according, indeed, somehow
 - `b1-words-linking-and-degree` Linking Words and Degree (9): despite, moreover, thus, eventually, obviously, certainly, sufficient, equal, tend (tends, tended, tending)
+- `b1-words-how-much-and-how-soon` How Much and How Soon (9): entirely, extremely, fortunately, frequently, immediately, further, extent, ought, specific
 
 **Grammar**
 
@@ -143,6 +145,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-truth` Truth and Lies (9): rumor (rumors), fake, source (sources), evidence, accurate, claim (claims, claimed, claiming), declare (declares, declared, declaring), regard (regards, regarded, regarding), concern (concerns, concerned, concerning)
 - `b1-words-crime` Crime and Elections (9): crime (crimes), thief (thieves), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), prison (prisons), election (elections)
 - `b1-words-government-and-society` Government and Society (9): authority (authorities), policy (policies), republic (republics), battle (battles), military, justice, permit (permits, permitted, permitting), senior (seniors), settle (settles, settled, settling)
+- `b1-words-people-and-public-life` People and Public Life (9): addict (addicts), affair (affairs), failure (failures), defence (defense, defences, defenses), gather (gathers, gathered), former, external, passive, sex (sexes)
 - `b1-words-describing-events` Describing Events (9): current, national, official, shocking, unexpected, major, minor, previous, unique
 - `b1-words-communicating` Communicating (9): inform (informs, informed, informing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggestion (suggestions), request (requests, requested, requesting), refer (refers, referred, referring)
 - `b1-words-opinions` Opinions (10): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), uncertain, obvious, personally, definitely, totally, strongly, absolutely
@@ -281,8 +284,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b1-words-research` Research (12): observe (observes, observed, observing), observation (observations), hypothesis, conclusion (conclusions), outcome (outcomes), analyze (analyzes, analyzed, analyzing), sample (samples), investigate (investigates, investigated, investigating), predict (predicts, predicted, predicting), estimate (estimates, estimated, estimating), calculate (calculates, calculated, calculating), researcher (researchers)
 - `b1-words-showing-and-proving` Showing and Proving (9): assume (assumes, assumed, assuming), confirm (confirms, confirmed, confirming), determine (determines, determined, determining), establish (establishes, established, establishing), illustrate (illustrates, illustrated, illustrating), indicate (indicates, indicated, indicating), reveal (reveals, revealed, revealing), ensure (ensures, ensured, ensuring), maintain (maintains, maintained, maintaining)
 - `b1-words-space-2` Exploring Space (11): galaxy (galaxies), orbit (orbits, orbited, orbiting), telescope (telescopes), satellite (satellites), spacecraft, mission (missions), launch (launches, launched, launching), astronomer (astronomers), comet (comets), alien (aliens), explorer (explorers)
-- `b1-words-inventions` Inventions (11): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant
+- `b1-words-inventions` Inventions (12): steam, telephone (telephones), microscope (microscopes), patent (patents), prototype (prototypes), breakthrough (breakthroughs), genius (geniuses), innovation (innovations), technique (techniques), invention (inventions), brilliant, engine (engines)
 - `b1-words-numbers-and-amounts` Numbers and Amounts (10): percentage (percentages), majority (majorities), minority (minorities), rate (rates), dozen (dozens), billion (billions), maximum, minimum, plus, per
+- `b1-words-bases-figures-and-images` Bases, Figures and Images (9): base (bases, based, basing), basis, addition (additions), advance (advances, advancing), exist (exists, existed, existing), figure (figures), image (images), length (lengths), broad (broader, broadest)
 - `b1-words-physics` Forces and Matter (9): motion, friction, magnet (magnets), magnetic, reflect (reflects, reflected, reflecting), mass (masses), volume (volumes), layer (layers), element (elements)
 - `b1-words-describing-change` Describing Change (11): gradual, gradually, rapidly, steady, steadily, slight, slightly, significant, constant, temporary, permanent
 
@@ -378,12 +382,14 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-workplace` | vocabulary | 2 | none |
 | `b1-words-business` | vocabulary | 2 | none |
 | `b1-words-plans-and-trade` | vocabulary | 2 | `b1-words-business` |
+| `b1-words-plans-and-choices` | vocabulary | 2 | `b1-words-plans-and-trade` |
 | `b1-words-work-verbs` | vocabulary | 2 | none |
 | `b1-words-jobs-3` | vocabulary | 2 | none |
 | `b1-words-work-qualities` | vocabulary | 2 | none |
 | `b1-words-office` | vocabulary | 2 | none |
 | `b1-words-little-words-5` | vocabulary | 2 | none |
 | `b1-words-linking-and-degree` | vocabulary | 2 | `b1-words-little-words-5` |
+| `b1-words-how-much-and-how-soon` | vocabulary | 2 | `b1-words-linking-and-degree` |
 | `used-to` | grammar | 2 | `past-simple-questions-and-negatives` |
 | `present-perfect-continuous` | grammar | 2 | `present-perfect-or-past-simple`, `present-continuous`, `b1-words-little-words-5` |
 | `writing-a-formal-email` | writing | 2 | `writing-an-informal-email` |
@@ -414,6 +420,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-truth` | vocabulary | 5 | none |
 | `b1-words-crime` | vocabulary | 5 | none |
 | `b1-words-government-and-society` | vocabulary | 5 | `b1-words-crime` |
+| `b1-words-people-and-public-life` | vocabulary | 5 | `b1-words-government-and-society` |
 | `b1-words-describing-events` | vocabulary | 5 | none |
 | `b1-words-communicating` | vocabulary | 5 | none |
 | `b1-words-opinions` | vocabulary | 5 | none |
@@ -469,6 +476,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 | `b1-words-space-2` | vocabulary | 10 | none |
 | `b1-words-inventions` | vocabulary | 10 | none |
 | `b1-words-numbers-and-amounts` | vocabulary | 10 | none |
+| `b1-words-bases-figures-and-images` | vocabulary | 10 | `b1-words-numbers-and-amounts` |
 | `b1-words-physics` | vocabulary | 10 | none |
 | `b1-words-describing-change` | vocabulary | 10 | none |
 | `past-perfect` | grammar | 10 | `present-perfect-or-past-simple` |
