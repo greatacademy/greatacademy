@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 179 个知识点（词汇 150 个，语法 16 个，写作 13 个）· 1605 个词条，本级结束时累计 4453 个
+- **规模：** 10 个单元 · 184 个知识点（词汇 155 个，语法 16 个，写作 13 个）· 1654 个词条，本级结束时累计 4502 个
 
 ## 目标
 
@@ -27,6 +27,7 @@
 - `b2-words-society` 社会 (11): institution (institutions), norm (norms), status, welfare, equality, inequality (inequalities), diversity, prejudice (prejudices), discrimination, racism, tolerance
 - `b2-words-population` 人口 (11): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` 表示变化的动词 (11): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
+- `b2-words-arising-mounting-and-releasing` 出现、骑上和释放 (11): arise (arises, arose, arisen, arising), mount (mounts, mounted, mounting), occupy (occupies, occupied, occupying), pose (poses, posed, posing), release (releases, released, releasing), reserve (reserves, reserving), suspend (suspends, suspended, suspending), flow (flows, flowed, flowing), backward (backwards), bound, camel (camels)
 - `b2-words-history` 历史 (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
 - `b2-words-kingdoms-and-the-past` 王国和古代 (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` 战争与和平 (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
@@ -58,6 +59,7 @@
 
 - `b2-words-economy` 经济 (10): economic, recession (recessions), inflation, investment (investments), investor (investors), shareholder (shareholders), boom (booms), deficit (deficits), wealthy, prosperity
 - `b2-words-companies` 公司 (10): corporation (corporations), firm (firms), enterprise (enterprises), startup (startups), franchise (franchises), merger (mergers), competitor (competitors), monopoly (monopolies), partnership (partnerships), multinational (multinationals)
+- `b2-words-finance-labour-and-reputation` 金融、劳动和名声 (10): corporate, finance (finances, financed, financing), estate (estates), hire (hires, hired, hiring), labour (labours, labor, labors), reputation (reputations), consultation (consultations), inspection (inspections), division (divisions), influential
 - `b2-words-management` 管理 (9): objective (objectives), priority (priorities), delegate (delegates, delegated, delegating), supervise (supervises, supervised, supervising), coordinate (coordinates, coordinated, coordinating), negotiate (negotiates, negotiated, negotiating), negotiation (negotiations), implement (implements, implemented, implementing), evaluate (evaluates, evaluated, evaluating)
 - `b2-words-groups-and-members` 团体和成员 (9): agency (agencies), association (associations), institute (institutes), membership (memberships), leadership, panel (panels), representative (representatives), register (registers, registered, registering), foundation (foundations)
 - `b2-words-employment` 就业 (12): workforce (workforces), recruit (recruits, recruited, recruiting), recruitment, dismiss (dismisses, dismissed, dismissing), redundant, layoff (layoffs), freelance, trainee (trainees), internship (internships), apprentice (apprentices), promotion (promotions), workload (workloads)
@@ -204,6 +206,7 @@
 - `b2-words-assessment` 评估 (12): assessment (assessments), evaluation (evaluations), criterion (criteria), rubric (rubrics), feedback, plagiarism, qualify (qualifies, qualified, qualifying), credential (credentials), transcript (transcripts), standardized, aptitude, numeracy
 - `b2-words-opportunity` 机会 (11): privilege (privileges), privileged, disadvantaged, mobility, merit (merits), barrier (barriers), inclusive, inclusion, exclude (excludes, excluded, excluding), quota (quotas), eligible
 - `b2-words-teaching` 教学 (11): curriculum (curricula), syllabus (syllabuses), instruct (instructs, instructed, instructing), instructor (instructors), mentor (mentors), discipline (disciplines), motivate (motivates, motivating), motivation, engage (engages, engaging), encouragement, attentive
+- `b2-words-kindergartens-guidance-and-recreation` 幼儿园、指导和娱乐 (9): kindergarten (kindergartens), educator (educators), guidance, recreation (recreations), absence (absences), interaction (interactions), adaptation (adaptations), conventional, worthwhile
 - `b2-words-growing-up` 成长 (11): maturity, nurture (nurtures, nurtured, nurturing), foster (fosters, fostered, fostering), playful, obedient, rebellious, peer (peers), tantrum (tantrums), curiosity, milestone (milestones), formative
 - `b2-words-abstract-nouns` 抽象名词 (9): concept (concepts), notion (notions), dimension (dimensions), framework (frameworks), perspective (perspectives), phenomenon (phenomena), kinds, category (categories), circumstance (circumstances)
 - `b2-words-proof-clues-and-reality` 证据、线索和现实 (9): definition (definitions), emphasis (emphases), instance (instances), intention (intentions), expectation (expectations), ideal (ideals), reality (realities), proof (proofs), clue (clues)
@@ -277,6 +280,7 @@
 - `b2-words-prediction` 预测 (11): prediction (predictions), anticipate (anticipates, anticipated, anticipating), foresee (foresees, foresaw, foreseen, foreseeing), speculation, likelihood, probability (probabilities), unlikely, uncertainty (uncertainties), envisage (envisages, envisaged, envisaging), projection (projections), odds
 - `b2-words-making-things` 从构想到产品 (12): blueprint (blueprints), specification (specifications), feasible, feasibility, iterate (iterates, iterated, iterating), refine (refines, refined, refining), commercialize (commercializes, commercialized, commercializing), component (components), assemble (assembles, assembled, assembling), assembly (assemblies), mechanism (mechanisms), ingenious
 - `b2-words-networks` 网络 (12): telecommunications, broadband, transmit (transmits, transmitted, transmitting), transmission, frequency (frequencies), antenna (antennas), streaming, latency, server (servers), database (databases), interface (interfaces), compatible
+- `b2-words-disks-domains-and-modes` 磁盘、域名和模式 (10): directory (directories), disk (disks, disc, discs), domain (domains), input (inputs), item (items), mode (modes), refresh (refreshes, refreshing), entry (entries), load (loads, loaded, loading), dynamic
 - `b2-words-tech-ethics` 科技伦理 (12): accountability, accountable, misuse (misuses, misused, misusing), discriminatory, unintended, oversight, liability (liabilities), liable, ethically, manipulative, exploitative, trustworthy
 - `b2-words-transitions` 转变 (12): transition (transitions), transformation, progression, advancement, upheaval, disruption, stagnation, stagnant, momentum, trajectory (trajectories), modernize (modernizes, modernized, modernizing), modernization
 - `b2-words-before-and-after` 之前和之后 (9): afterward (afterwards), initial (initials), prior, subsequent, instant (instants), proceed (proceeds, proceeded, proceeding), session (sessions), secondary, extend (extends, extended, extending)
@@ -348,6 +352,7 @@
 - `b2-words-body-language` 肢体语言 (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-bending-grabbing-and-staring` 弯腰、抓取和凝视 (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
 - `b2-words-wellbeing` 身心健康 (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
+- `b2-words-comfort-faults-and-possessions` 安慰、过错和财产 (9): comfort (comforts, comforted, comforting), ease (eases, eased, easing), soul (souls), stability, resolution (resolutions), fault (faults), possession (possessions), behalf, bunch (bunches)
 - `b2-words-sports-and-competitions` 运动和比赛 (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
 - `b2-words-on-the-field-and-at-sea` 赛场和海上 (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` 性格类型 (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
@@ -376,6 +381,7 @@
 | `b2-words-society` | 词汇 | 1 | 无 |
 | `b2-words-population` | 词汇 | 1 | 无 |
 | `b2-words-change-verbs` | 词汇 | 1 | 无 |
+| `b2-words-arising-mounting-and-releasing` | 词汇 | 1 | `b2-words-change-verbs` |
 | `b2-words-history` | 词汇 | 1 | 无 |
 | `b2-words-kingdoms-and-the-past` | 词汇 | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | 词汇 | 1 | 无 |
@@ -390,6 +396,7 @@
 | `writing-a-thesis-statement`（已有） | 写作 | 1 | `claims`、`writing-an-opinion-paragraph` |
 | `b2-words-economy` | 词汇 | 2 | 无 |
 | `b2-words-companies` | 词汇 | 2 | 无 |
+| `b2-words-finance-labour-and-reputation` | 词汇 | 2 | `b2-words-companies` |
 | `b2-words-management` | 词汇 | 2 | 无 |
 | `b2-words-groups-and-members` | 词汇 | 2 | `b2-words-management` |
 | `b2-words-employment` | 词汇 | 2 | 无 |
@@ -468,6 +475,7 @@
 | `b2-words-assessment` | 词汇 | 6 | 无 |
 | `b2-words-opportunity` | 词汇 | 6 | 无 |
 | `b2-words-teaching` | 词汇 | 6 | 无 |
+| `b2-words-kindergartens-guidance-and-recreation` | 词汇 | 6 | `b2-words-teaching` |
 | `b2-words-growing-up` | 词汇 | 6 | 无 |
 | `b2-words-abstract-nouns` | 词汇 | 6 | 无 |
 | `b2-words-proof-clues-and-reality` | 词汇 | 6 | `b2-words-abstract-nouns` |
@@ -507,6 +515,7 @@
 | `b2-words-prediction` | 词汇 | 8 | 无 |
 | `b2-words-making-things` | 词汇 | 8 | 无 |
 | `b2-words-networks` | 词汇 | 8 | 无 |
+| `b2-words-disks-domains-and-modes` | 词汇 | 8 | `b2-words-networks` |
 | `b2-words-tech-ethics` | 词汇 | 8 | 无 |
 | `b2-words-transitions` | 词汇 | 8 | 无 |
 | `b2-words-before-and-after` | 词汇 | 8 | `b2-words-transitions` |
@@ -544,6 +553,7 @@
 | `b2-words-body-language` | 词汇 | 10 | 无 |
 | `b2-words-bending-grabbing-and-staring` | 词汇 | 10 | `b2-words-body-language` |
 | `b2-words-wellbeing` | 词汇 | 10 | 无 |
+| `b2-words-comfort-faults-and-possessions` | 词汇 | 10 | `b2-words-wellbeing` |
 | `b2-words-sports-and-competitions` | 词汇 | 10 | `b2-words-wellbeing` |
 | `b2-words-on-the-field-and-at-sea` | 词汇 | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | 词汇 | 10 | 无 |

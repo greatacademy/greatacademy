@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 179 topics (150 of vocabulary, 16 of grammar, 13 of writing) · 1605 headwords, 4453 by the end of the level
+- **Size:** 10 units · 184 topics (155 of vocabulary, 16 of grammar, 13 of writing) · 1654 headwords, 4502 by the end of the level
 
 ## Aim
 
@@ -27,6 +27,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-society` Society (11): institution (institutions), norm (norms), status, welfare, equality, inequality (inequalities), diversity, prejudice (prejudices), discrimination, racism, tolerance
 - `b2-words-population` Population (11): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` Verbs of Change (11): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
+- `b2-words-arising-mounting-and-releasing` Arising, Mounting and Releasing (11): arise (arises, arose, arisen, arising), mount (mounts, mounted, mounting), occupy (occupies, occupied, occupying), pose (poses, posed, posing), release (releases, released, releasing), reserve (reserves, reserving), suspend (suspends, suspended, suspending), flow (flows, flowed, flowing), backward (backwards), bound, camel (camels)
 - `b2-words-history` History (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
 - `b2-words-kingdoms-and-the-past` Kingdoms and the Past (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` War and Peace (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
@@ -58,6 +59,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b2-words-economy` The Economy (10): economic, recession (recessions), inflation, investment (investments), investor (investors), shareholder (shareholders), boom (booms), deficit (deficits), wealthy, prosperity
 - `b2-words-companies` Companies (10): corporation (corporations), firm (firms), enterprise (enterprises), startup (startups), franchise (franchises), merger (mergers), competitor (competitors), monopoly (monopolies), partnership (partnerships), multinational (multinationals)
+- `b2-words-finance-labour-and-reputation` Finance, Labour and Reputation (10): corporate, finance (finances, financed, financing), estate (estates), hire (hires, hired, hiring), labour (labours, labor, labors), reputation (reputations), consultation (consultations), inspection (inspections), division (divisions), influential
 - `b2-words-management` Management (9): objective (objectives), priority (priorities), delegate (delegates, delegated, delegating), supervise (supervises, supervised, supervising), coordinate (coordinates, coordinated, coordinating), negotiate (negotiates, negotiated, negotiating), negotiation (negotiations), implement (implements, implemented, implementing), evaluate (evaluates, evaluated, evaluating)
 - `b2-words-groups-and-members` Groups and Members (9): agency (agencies), association (associations), institute (institutes), membership (memberships), leadership, panel (panels), representative (representatives), register (registers, registered, registering), foundation (foundations)
 - `b2-words-employment` Employment (12): workforce (workforces), recruit (recruits, recruited, recruiting), recruitment, dismiss (dismisses, dismissed, dismissing), redundant, layoff (layoffs), freelance, trainee (trainees), internship (internships), apprentice (apprentices), promotion (promotions), workload (workloads)
@@ -204,6 +206,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-assessment` Assessment (12): assessment (assessments), evaluation (evaluations), criterion (criteria), rubric (rubrics), feedback, plagiarism, qualify (qualifies, qualified, qualifying), credential (credentials), transcript (transcripts), standardized, aptitude, numeracy
 - `b2-words-opportunity` Opportunity (11): privilege (privileges), privileged, disadvantaged, mobility, merit (merits), barrier (barriers), inclusive, inclusion, exclude (excludes, excluded, excluding), quota (quotas), eligible
 - `b2-words-teaching` Teaching (11): curriculum (curricula), syllabus (syllabuses), instruct (instructs, instructed, instructing), instructor (instructors), mentor (mentors), discipline (disciplines), motivate (motivates, motivating), motivation, engage (engages, engaging), encouragement, attentive
+- `b2-words-kindergartens-guidance-and-recreation` Kindergartens, Guidance and Recreation (9): kindergarten (kindergartens), educator (educators), guidance, recreation (recreations), absence (absences), interaction (interactions), adaptation (adaptations), conventional, worthwhile
 - `b2-words-growing-up` Growing Up (11): maturity, nurture (nurtures, nurtured, nurturing), foster (fosters, fostered, fostering), playful, obedient, rebellious, peer (peers), tantrum (tantrums), curiosity, milestone (milestones), formative
 - `b2-words-abstract-nouns` Abstract Nouns (9): concept (concepts), notion (notions), dimension (dimensions), framework (frameworks), perspective (perspectives), phenomenon (phenomena), kinds, category (categories), circumstance (circumstances)
 - `b2-words-proof-clues-and-reality` Proof, Clues and Reality (9): definition (definitions), emphasis (emphases), instance (instances), intention (intentions), expectation (expectations), ideal (ideals), reality (realities), proof (proofs), clue (clues)
@@ -277,6 +280,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-prediction` Prediction (11): prediction (predictions), anticipate (anticipates, anticipated, anticipating), foresee (foresees, foresaw, foreseen, foreseeing), speculation, likelihood, probability (probabilities), unlikely, uncertainty (uncertainties), envisage (envisages, envisaged, envisaging), projection (projections), odds
 - `b2-words-making-things` From Idea to Product (12): blueprint (blueprints), specification (specifications), feasible, feasibility, iterate (iterates, iterated, iterating), refine (refines, refined, refining), commercialize (commercializes, commercialized, commercializing), component (components), assemble (assembles, assembled, assembling), assembly (assemblies), mechanism (mechanisms), ingenious
 - `b2-words-networks` Networks (12): telecommunications, broadband, transmit (transmits, transmitted, transmitting), transmission, frequency (frequencies), antenna (antennas), streaming, latency, server (servers), database (databases), interface (interfaces), compatible
+- `b2-words-disks-domains-and-modes` Disks, Domains and Modes (10): directory (directories), disk (disks, disc, discs), domain (domains), input (inputs), item (items), mode (modes), refresh (refreshes, refreshing), entry (entries), load (loads, loaded, loading), dynamic
 - `b2-words-tech-ethics` Technology and Ethics (12): accountability, accountable, misuse (misuses, misused, misusing), discriminatory, unintended, oversight, liability (liabilities), liable, ethically, manipulative, exploitative, trustworthy
 - `b2-words-transitions` Transitions (12): transition (transitions), transformation, progression, advancement, upheaval, disruption, stagnation, stagnant, momentum, trajectory (trajectories), modernize (modernizes, modernized, modernizing), modernization
 - `b2-words-before-and-after` Before and After (9): afterward (afterwards), initial (initials), prior, subsequent, instant (instants), proceed (proceeds, proceeded, proceeding), session (sessions), secondary, extend (extends, extended, extending)
@@ -348,6 +352,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-body-language` Body Language (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-bending-grabbing-and-staring` Bending, Grabbing and Staring (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
 - `b2-words-wellbeing` Wellbeing (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
+- `b2-words-comfort-faults-and-possessions` Comfort, Faults and Possessions (9): comfort (comforts, comforted, comforting), ease (eases, eased, easing), soul (souls), stability, resolution (resolutions), fault (faults), possession (possessions), behalf, bunch (bunches)
 - `b2-words-sports-and-competitions` Sports and Competitions (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
 - `b2-words-on-the-field-and-at-sea` On the Field and at Sea (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` Personality Types (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
@@ -376,6 +381,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-society` | vocabulary | 1 | none |
 | `b2-words-population` | vocabulary | 1 | none |
 | `b2-words-change-verbs` | vocabulary | 1 | none |
+| `b2-words-arising-mounting-and-releasing` | vocabulary | 1 | `b2-words-change-verbs` |
 | `b2-words-history` | vocabulary | 1 | none |
 | `b2-words-kingdoms-and-the-past` | vocabulary | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | vocabulary | 1 | none |
@@ -390,6 +396,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `writing-a-thesis-statement` (existing) | writing | 1 | `claims`, `writing-an-opinion-paragraph` |
 | `b2-words-economy` | vocabulary | 2 | none |
 | `b2-words-companies` | vocabulary | 2 | none |
+| `b2-words-finance-labour-and-reputation` | vocabulary | 2 | `b2-words-companies` |
 | `b2-words-management` | vocabulary | 2 | none |
 | `b2-words-groups-and-members` | vocabulary | 2 | `b2-words-management` |
 | `b2-words-employment` | vocabulary | 2 | none |
@@ -468,6 +475,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-assessment` | vocabulary | 6 | none |
 | `b2-words-opportunity` | vocabulary | 6 | none |
 | `b2-words-teaching` | vocabulary | 6 | none |
+| `b2-words-kindergartens-guidance-and-recreation` | vocabulary | 6 | `b2-words-teaching` |
 | `b2-words-growing-up` | vocabulary | 6 | none |
 | `b2-words-abstract-nouns` | vocabulary | 6 | none |
 | `b2-words-proof-clues-and-reality` | vocabulary | 6 | `b2-words-abstract-nouns` |
@@ -507,6 +515,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-prediction` | vocabulary | 8 | none |
 | `b2-words-making-things` | vocabulary | 8 | none |
 | `b2-words-networks` | vocabulary | 8 | none |
+| `b2-words-disks-domains-and-modes` | vocabulary | 8 | `b2-words-networks` |
 | `b2-words-tech-ethics` | vocabulary | 8 | none |
 | `b2-words-transitions` | vocabulary | 8 | none |
 | `b2-words-before-and-after` | vocabulary | 8 | `b2-words-transitions` |
@@ -544,6 +553,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-body-language` | vocabulary | 10 | none |
 | `b2-words-bending-grabbing-and-staring` | vocabulary | 10 | `b2-words-body-language` |
 | `b2-words-wellbeing` | vocabulary | 10 | none |
+| `b2-words-comfort-faults-and-possessions` | vocabulary | 10 | `b2-words-wellbeing` |
 | `b2-words-sports-and-competitions` | vocabulary | 10 | `b2-words-wellbeing` |
 | `b2-words-on-the-field-and-at-sea` | vocabulary | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | vocabulary | 10 | none |

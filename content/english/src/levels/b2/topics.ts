@@ -17,6 +17,7 @@ import * as moreWords5 from "./more-words-5.ts";
 import * as moreWords6 from "./more-words-6.ts";
 import * as moreWords7 from "./more-words-7.ts";
 import * as moreWords8 from "./more-words-8.ts";
+import * as moreWords9 from "./more-words-9.ts";
 import * as science from "./science.ts";
 import * as society from "./society.ts";
 import * as technology from "./technology.ts";
@@ -40,6 +41,7 @@ const units = [
   moreWords6,
   moreWords7,
   moreWords8,
+  moreWords9,
 ];
 
 /** topics are the topics of B2. */
