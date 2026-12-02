@@ -451,9 +451,12 @@ test("studies a lesson from the course list to its result", async () => {
   await app.press("role:button[Back to where you are]");
   await app.waitFor("text:Four splits in two.");
   await app.press("text:Start practicing");
-  // B picks the second option on a keyboard, and Return checks it.
+  // B picks the second option on a keyboard; Return alone, easily pressed by mistake, checks nothing, and ⌘ or Ctrl
+  // with Return checks it.
   await app.keyboard.press("b");
   await app.keyboard.press("Enter");
+  expect(app.shows("Correct!")).toBe(false);
+  await app.keyboard.press("mod+Enter");
   await app.waitFor("text:Correct!");
   // Leaving asks first; staying keeps the answer where it was.
   const asked: string[] = [];

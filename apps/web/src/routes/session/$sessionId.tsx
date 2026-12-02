@@ -34,7 +34,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 
-import { AnswerInput } from "../../components/AnswerInput.tsx";
+import { AnswerInput, checkedByKey } from "../../components/AnswerInput.tsx";
 import { CaptionedFigure, Explanation, FigureView } from "../../components/Figure.tsx";
 import { TopicIntro } from "../../components/LessonStep.tsx";
 import { LoadError } from "../../components/LoadError.tsx";
@@ -49,6 +49,7 @@ import { Burst, Button, buttonClass, Card, ErrorNote, Ring, Spinner, useCountUp 
 import { JudgedFeedback, WritingFlow } from "../../components/WritingFlow.tsx";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
+import { checkKeyLabel } from "../../lib/keys.ts";
 import { isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
@@ -142,6 +143,8 @@ function Player() {
   // The session as of the last answer; feedback is shown before moving on to it.
   const [session, setSession] = useState<Session>();
   const [pending, setPending] = useState<Pending>();
+  // A result reached by the answer just given is celebrated; one opened later, from the history or by a guardian, is not.
+  const [fresh, setFresh] = useState(false);
 
   useEffect(() => {
     if (loaded.data?.session && !session) setSession(loaded.data.session);
@@ -162,6 +165,7 @@ function Player() {
   const moveTo = (next: Session) => {
     keep(next);
     if (next.step.case === "result") {
+      setFresh(true);
       void qc.invalidateQueries({ queryKey: ["dashboard", session.courseId] });
       void qc.invalidateQueries({ queryKey: ["progress", session.courseId] });
       void qc.invalidateQueries({ queryKey: ["profile"] });
@@ -177,7 +181,7 @@ function Player() {
         <div className="space-y-6">
           <SessionBar subject={subject} learner={learner} />
           {header}
-          <ResultView session={session} result={session.step.value} learner={learner} />
+          <ResultView session={session} result={session.step.value} learner={learner} fresh={fresh} />
         </div>
       ) : session.step.case === "submitted" ? (
         <div className="space-y-6">
@@ -434,6 +438,11 @@ function IntroCard({ intro }: { intro: KnowledgePointIntro }) {
       </Card>
     </div>
   );
+}
+
+/** CheckKeyHint shows on a button the keys that press it: Ctrl or ⌘ with Enter, never Enter alone. */
+function CheckKeyHint() {
+  return <kbd className="ml-1 hidden font-sans text-xs opacity-70 sm:inline">{checkKeyLabel()}</kbd>;
 }
 
 /** ExampleCard is a knowledge point's worked example, its solution shown in full. */
@@ -797,6 +806,7 @@ function QuestionFlow({
           <div className="flex flex-wrap items-center gap-3">
             <Button onClick={send} disabled={!canSubmit} className="px-6">
               {m.submit}
+              {checkedByKey(problem) && <CheckKeyHint />}
             </Button>
             {question.canSkip && (
               <Button variant="secondary" onClick={() => submit.mutate(true)} disabled={submit.isPending}>
@@ -960,6 +970,7 @@ function QuizFlow({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Button onClick={save} disabled={move.isPending || timeUp || (!dirty && (partBefore || onward === undefined))} className="px-6">
             {partBefore || onward === undefined ? m.saveAnswer : m.saveAndNext} <ArrowRight size={16} />
+            {checkedByKey(problem) && <CheckKeyHint />}
           </Button>
           <Button variant="secondary" onClick={() => setConfirming(true)} disabled={move.isPending}>
             <PaperPlaneTilt size={16} /> {m.handIn}
@@ -1106,9 +1117,11 @@ function EssayVerdict({ feedback, text, problem }: { feedback: Feedback; text: s
 }
 
 /** EarnedTile counts up the XP a task earned, or shows what it lost, with how it stands against the task's full XP. */
-function EarnedTile({ result }: { result: Result }) {
+/** EarnedTile is the XP a task earned, counted up when the task has just ended. */
+function EarnedTile({ result, fresh }: { result: Result; fresh: boolean }) {
   const { m } = useI18n();
-  const shown = useCountUp(Math.max(0, result.xp));
+  const counted = useCountUp(fresh ? Math.max(0, result.xp) : 0);
+  const shown = fresh ? counted : Math.max(0, result.xp);
   return (
     <div className="flex min-w-40 flex-1 flex-col justify-center rounded-xl border border-line bg-page px-4 py-3 text-left">
       <span className={`text-2xl font-semibold tabular-nums ${result.xp > 0 ? "text-accent" : "text-bad"}`}>
@@ -1123,7 +1136,8 @@ function EarnedTile({ result }: { result: Result }) {
   );
 }
 
-function ResultView({ session, result, learner }: { session: Session; result: Result; learner?: string }) {
+/** ResultView is a finished task's result; it moves only when fresh, right after the task ended. */
+function ResultView({ session, result, learner, fresh }: { session: Session; result: Result; learner?: string; fresh: boolean }) {
   const { m, tx } = useI18n();
   const subjectId = useSubjectOfCourse(session.courseId)?.id ?? "";
   const kind = session.task?.kind.case;
@@ -1142,9 +1156,9 @@ function ResultView({ session, result, learner }: { session: Session; result: Re
     <div className="space-y-4">
       <Card className="space-y-5 py-8 text-center">
         <div className="relative mx-auto flex size-20 items-center justify-center">
-          {result.passed && <Burst />}
+          {result.passed && fresh && <Burst />}
           <div
-            className={`flex size-20 items-center justify-center rounded-full motion-safe:animate-pop ${result.passed ? "bg-good-soft text-good" : "bg-warn-soft text-warn"}`}
+            className={`flex size-20 items-center justify-center rounded-full ${fresh ? "motion-safe:animate-pop" : ""} ${result.passed ? "bg-good-soft text-good" : "bg-warn-soft text-warn"}`}
           >
             {result.passed ? <CheckCircle size={46} weight="fill" /> : <Lightbulb size={46} weight="fill" />}
           </div>
@@ -1160,7 +1174,7 @@ function ResultView({ session, result, learner }: { session: Session; result: Re
                 <span className="text-sm font-medium">{m.score(result.correct, total)}</span>
               </div>
             )}
-            {result.xp !== 0 && <EarnedTile result={result} />}
+            {result.xp !== 0 && <EarnedTile result={result} fresh={fresh} />}
           </div>
         )}
         {result.blownOff && (

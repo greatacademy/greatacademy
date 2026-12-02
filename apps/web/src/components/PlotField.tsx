@@ -3,6 +3,7 @@ import type { PlotInput } from "@ga/proto/learning/v1/learning_pb";
 import { type KeyboardEvent, type MouseEvent, useEffect, useRef, useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
+import { checkKey } from "../lib/keys.ts";
 import { Tex } from "./Markdown.tsx";
 import { Button } from "./ui.tsx";
 
@@ -108,7 +109,7 @@ export function PlotField({
       e.preventDefault();
       setCursor(from);
       toggle(from);
-    } else if (e.key === "Enter") {
+    } else if (checkKey(e)) {
       e.preventDefault();
       if (marks.length === input.points) onSubmit();
     }

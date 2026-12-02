@@ -590,17 +590,21 @@ function StepsFlow(props: {
     if (now === "intro") stage.set(intro?.example ? "example" : "question");
     else if (now === "example") stage.set("question");
   };
-  // Return moves on on a keyboard, as the main button does: an input in focus submits by itself.
-  let answer: (() => void) | undefined;
+  // Return moves on on a keyboard, as the main button does, but never checks an answer: pressed by mistake, it would
+  // judge one half written. Mod with Return checks it, in an input too.
+  let answer: ((check: boolean) => void) | undefined;
   keymap.bind(
     "enter",
     () => {
       if (viewing()) viewing.set(undefined);
       else if (stage() !== "question") advance();
-      else answer?.();
+      else answer?.(false);
     },
     { when: "notEditing" },
   );
+  keymap.bind("mod+enter", () => {
+    if (!viewing() && stage() === "question") answer?.(true);
+  });
   return (
     <>
       <FocusBar onClose={props.onClose}>
@@ -699,8 +703,8 @@ function QuestionFlow(props: {
   onContinue: () => void;
   /** paused is true while another step is looked at: the answer then takes no keys. */
   paused: () => boolean;
-  /** onEnter hands the flow's way on by Return, to the flow of steps, which binds the key. */
-  onEnter: (run: () => void) => void;
+  /** onEnter hands the flow's way on by Return, to the flow of steps, which binds the key: with check, it checks the answer. */
+  onEnter: (run: (check: boolean) => void) => void;
   header: () => JSX.Element;
 }) {
   const question = props.question;
@@ -763,9 +767,9 @@ function QuestionFlow(props: {
     const timer = setTimeout(() => void send(false, true), Math.max(0, deadline - Date.now()));
     cleanup(() => clearTimeout(timer));
   }
-  props.onEnter(() => {
+  props.onEnter((check) => {
     if (props.answered()) props.onContinue();
-    else void send(false);
+    else if (check) void send(false);
   });
   return (
     <>
@@ -922,7 +926,8 @@ function QuizFlow(props: {
   const next = question.index + 1 < count ? () => void go(question.index + 1) : undefined;
   keymap.bind("left", () => previous?.(), { when: "notEditing" });
   keymap.bind("right", () => next?.(), { when: "notEditing" });
-  keymap.bind("enter", save, { when: "notEditing" });
+  // Mod with Return saves the answer, in an input too; Return alone, pressed by mistake, saves nothing.
+  keymap.bind("mod+enter", save);
   // The clock ticks every second; when the time runs out, what is written is saved and the quiz handed in.
   const deadline = Number(question.deadline);
   const now = signal(Date.now());
@@ -1253,7 +1258,12 @@ function ResultTile(props: { lead: JSX.Element; value: string; label: string; co
   );
 }
 
-function ResultView(props: { session: Session; result: Result; subject: Subject | undefined }) {
+/**
+ * ResultView sums a task up. Fresh, just finished in this visit, it greets the learner with a motion and XP that counts
+ * up; opened again later, by the learner or a guardian, it shows the same still, since the motion is feedback on
+ * having just finished.
+ */
+function ResultView(props: { session: Session; result: Result; subject: Subject | undefined; fresh: boolean }) {
   const { result } = props;
   const kind = props.session.task?.kind.case;
   const task = props.session.task?.kind;
@@ -1297,15 +1307,17 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
   keymap.bind("enter", () => void next(), { when: "notEditing" });
   const total = result.asked + result.unanswered;
   const passed = kind === "diagnostic" || result.passed;
-  const xp = countUp(result.xp);
+  const xp = props.fresh ? countUp(result.xp) : () => result.xp;
   return (
     <Body>
       <PlayerHeader session={props.session} subject={props.subject} />
       <Card tone={kind === "diagnostic" ? undefined : passed ? "good" : "bad"}>
         <View style={{ alignItems: "center", flexDirection: "row", gap: 14 }}>
-          <Entering motion={passed ? "popIn" : "headShake"}>
-            <Mark correct={passed} size={48} />
-          </Entering>
+          <If when={props.fresh} else={<Mark correct={passed} size={48} />}>
+            <Entering motion={passed ? "popIn" : "headShake"}>
+              <Mark correct={passed} size={48} />
+            </Entering>
+          </If>
           <Text style={{ color: colors().ink, flex: 1, fontSize: 22, fontWeight: "700" }}>{headline}</Text>
         </View>
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 10 }}>
@@ -1531,7 +1543,10 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
                 )}
               </If>
               <If when={session()?.step.case === "result" ? (session()?.step.value as Result) : undefined}>
-                {(result) => <ResultView session={session() as Session} result={result()} subject={subject()} />}
+                {(result) => (
+                  // A result reached by an answer in this visit is fresh; one the page opened on was finished before.
+                  <ResultView session={session() as Session} result={result()} subject={subject()} fresh={latest() !== undefined} />
+                )}
               </If>
             </View>
           )}

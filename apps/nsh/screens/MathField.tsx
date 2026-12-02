@@ -25,7 +25,7 @@ customElements.whenDefined("math-field").then(function(){
 f.addEventListener("input",function(){post({value:f.value})});
 addEventListener("message",function(e){if(typeof e.data!=="string"||e.data.indexOf('"blur":true')<0)return;var mf=f._mathfield;f.blur();
 if(mf&&!mf.blurred){mf.focusBlurInProgress=false;mf.onBlur()}});
-f.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();post({submit:true})}},{capture:true});
+f.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();if(e.ctrlKey||e.metaKey)post({submit:true})}},{capture:true});
 }`;
 
 /**
@@ -100,7 +100,6 @@ export function MathField(props: {
           autoCapitalize="none"
           autoCorrect={false}
           onChange={({ value }) => props.onChange(value)}
-          onSubmit={props.onSubmit}
           returnKeyType="done"
           style={fieldStyle()}
         />

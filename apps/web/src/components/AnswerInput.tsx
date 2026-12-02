@@ -2,6 +2,7 @@ import type { Feedback, ProblemView } from "@ga/proto/learning/v1/learning_pb";
 import { useEffect } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
+import { checkKey, checkKeyLabel } from "../lib/keys.ts";
 import { FigureView } from "./Figure.tsx";
 import { Markdown, Tex } from "./Markdown.tsx";
 import { MathField } from "./MathField.tsx";
@@ -9,6 +10,12 @@ import { OrderField } from "./OrderField.tsx";
 import { PlotField } from "./PlotField.tsx";
 import { ReadAloud } from "./Sounds.tsx";
 import { StrokesField } from "./StrokesField.tsx";
+
+/** checkedByKey tells whether a problem's answer is checked from the keyboard, Ctrl or ⌘ with Enter: not a drawing or an order. */
+export function checkedByKey(problem: ProblemView | undefined): boolean {
+  const kind = problem?.input?.kind.case;
+  return kind === "choice" || kind === "math" || kind === "text" || kind === "plot";
+}
 
 /**
  * AnswerInput is the field a problem is answered in, by its kind of input; with feedback it marks the right choice.
@@ -37,18 +44,19 @@ export function AnswerInput({
   const input = problem?.input?.kind;
   const options = input?.case === "choice" ? input.value.options.length : 0;
 
-  // Choices are keyboard-friendly too: A, B, C… or 1, 2, 3… select, Enter checks.
+  // Choices are keyboard-friendly too: A, B, C… or 1, 2, 3… select, Ctrl or ⌘ with Enter checks.
   useEffect(() => {
     if (options === 0 || disabled) return;
     const onKey = (e: KeyboardEvent) => {
+      if (checkKey(e)) {
+        e.preventDefault();
+        onSubmit();
+        return;
+      }
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const k = e.key.toLowerCase();
       const i = /^[1-9]$/.test(k) ? Number(k) - 1 : /^[a-z]$/.test(k) ? k.charCodeAt(0) - 97 : -1;
       if (i >= 0 && i < options) onChange(String(i));
-      else if (e.key === "Enter") {
-        e.preventDefault();
-        onSubmit();
-      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -101,7 +109,7 @@ export function AnswerInput({
               );
             })}
           </div>
-          {!closed && <p className="text-xs text-muted">{m.choiceHint}</p>}
+          {!closed && <p className="text-xs text-muted">{m.choiceHint(checkKeyLabel())}</p>}
         </div>
       );
     case "order":
@@ -153,7 +161,7 @@ export function AnswerInput({
             value={value}
             disabled={disabled}
             onChange={(e) => onChange(e.target.value)}
-            onKeyDown={(e) => e.key === "Enter" && onSubmit()}
+            onKeyDown={(e) => checkKey(e) && onSubmit()}
             className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-lg outline-none focus:border-accent focus:ring-2 focus:ring-accent/25"
           />
           {input?.case === "text" && input.value.hint && !closed && <p className="text-xs text-muted">{tx(input.value.hint)}</p>}

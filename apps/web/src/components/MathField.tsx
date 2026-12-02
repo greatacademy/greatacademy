@@ -2,6 +2,7 @@ import { MATH_KEYBOARD_LAYOUTS, MATH_MODE_SPACE } from "@ga/design";
 import type { MathfieldElement, VirtualKeyboardLayout } from "mathlive";
 import { useEffect, useRef, useState } from "react";
 import { pasteThroughClipboardApi, slideKeyboardAway } from "../lib/keyboard.ts";
+import { checkKey } from "../lib/keys.ts";
 
 declare module "react" {
   namespace JSX {
@@ -35,7 +36,7 @@ function loadMathLive() {
 
 /**
  * MathField is a math input that produces LaTeX, the response format of
- * math problems (docs/content.md §4). Enter submits; the space bar keeps a whole
+ * math problems (docs/content.md §4). Ctrl or ⌘ with Enter submits; the space bar keeps a whole
  * number apart from a fraction after it, as in a mixed number (MATH_MODE_SPACE).
  */
 export function MathField({
@@ -72,9 +73,10 @@ export function MathField({
     mf.inlineShortcuts = { ...mf.inlineShortcuts, ">=": "\\ge", "<=": "\\le" };
     const onInput = () => handlers.current.onChange(mf.value);
     const onKey = (e: KeyboardEvent) => {
+      // Enter alone does nothing in a math field; with Ctrl or ⌘ held it checks the answer.
       if (e.key === "Enter") {
         e.preventDefault();
-        handlers.current.onSubmit();
+        if (checkKey(e)) handlers.current.onSubmit();
       }
     };
     mf.addEventListener("input", onInput);

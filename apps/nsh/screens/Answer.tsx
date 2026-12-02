@@ -297,7 +297,6 @@ export function AnswerInput(props: {
             disabled={props.disabled}
             autoCorrect={false}
             onChange={({ value }) => props.onChange(value)}
-            onSubmit={props.onSubmit}
             returnKeyType="done"
             style={fieldStyle()}
           />
