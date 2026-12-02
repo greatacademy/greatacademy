@@ -534,5 +534,60 @@ There is no simple answer. Too little protecting, and artists cannot earn a livi
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-right-to-be-forgotten",
+      title: ["The Right to Be Forgotten", "被遗忘权"],
+      body: `In 1998, a Spanish newspaper published a short notice about a property auction. The house being sold belonged to a man called Mario Costeja González, who had fallen into debt. He later paid what he owed and moved on with his life. But years afterwards, whenever anyone searched for his name on Google, that old notice appeared near the top of the results. He felt it was unfair that a brief, outdated episode should define him forever, so he took his complaint all the way to the European Court of Justice.
+
+In 2014, the court decided in his favour. It said that, under European law on protecting data, people can ask search engines to remove links to information about them that is "inadequate, irrelevant or no longer relevant". The newspaper article itself would remain online; it simply would no longer appear when someone searched for his name. The decision became known as the "right to be forgotten", and it has since been written into European law.
+
+People who back this right argue that it restores something the internet has taken away. In the past, old newspaper stories gradually disappeared from public memory. Today, a photo that causes shame, a minor offence or a mistake made as a teenager can follow someone for life, affecting their chances of finding a job or a partner. People change, the argument goes, and they deserve the chance to move on.
+
+Critics, including many journalists and free speech organisations, see serious dangers. They worry that people with power could use the right to hide information the public has a genuine interest in knowing, such as the past behaviour of a politician or the history of malpractice of a doctor. They also object to the fact that private companies like Google are left to make these difficult decisions, weighing privacy against the public interest, often with little transparency.
+
+In practice, Google has received requests to remove more than five million links since 2014 and has agreed to about half of them. Requests are more likely to succeed when they concern private individuals and old, minor matters, and less likely when they concern public figures or serious crimes. A later decision limited the right to European versions of search engines, so the same links may still appear elsewhere in the world.
+
+The United States places a much stronger emphasis on freedom of speech and has no general right to be forgotten, although some states have passed narrower laws, for example allowing young people to delete their own posts. The debate reflects a fundamental question for the digital age: in a world where nothing is ever deleted, who should decide what is remembered?`,
+      names: ["Spanish", "Mario", "Costeja", "González", "Google", "European", "Court", "Justice", "United", "States"],
+      glossed: ["auction", "inadequate", "irrelevant", "malpractice", "transparency"],
+      questions: [
+        [
+          ["Why did Mario Costeja González complain?", "马里奥·科斯特哈·冈萨雷斯为什么投诉？"],
+          ["An old notice about his debts still appeared when people searched his name", "搜索他的名字时仍会出现关于他欠债的旧公告"],
+          [
+            ["The newspaper had printed false information about him", "报纸刊登了关于他的虚假信息"],
+            ["Google had refused to show his website", "谷歌拒绝显示他的网站"],
+          ],
+          [
+            '"Whenever anyone searched for his name on Google, that old notice appeared near the top of the results."',
+            "每当有人在谷歌上搜索他的名字，那条旧公告都出现在结果前列。",
+          ],
+        ],
+        [
+          ["What happens to the original article under the right to be forgotten?", "在被遗忘权之下，原来的文章会怎样？"],
+          ["It stays online but is not linked from searches for the name", "它仍在网上，但搜索该姓名时不再出现链接"],
+          [
+            ["It is deleted from the newspaper's website", "它从报纸网站上被删除"],
+            ["It is changed to remove the person's name", "文章被修改，删去此人的名字"],
+          ],
+          [
+            '"The newspaper article itself would remain online; it simply would no longer appear when someone searched for his name."',
+            "报纸文章本身仍留在网上，只是搜索他的名字时不再出现。",
+          ],
+        ],
+        [
+          ["What do critics worry about?", "批评者担心什么？"],
+          ["People with power could hide information the public should know", "有权势的人可能隐藏公众应当知道的信息"],
+          [
+            ["Search engines will become too slow", "搜索引擎会变得太慢"],
+            ["Newspapers will stop publishing notices", "报纸会停止刊登公告"],
+          ],
+          [
+            '"They worry that people with power could use the right to hide information the public has a genuine interest in knowing."',
+            "他们担心有权势的人会利用这项权利隐藏公众确实有权知道的信息。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

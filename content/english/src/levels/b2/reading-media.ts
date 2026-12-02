@@ -513,5 +513,60 @@ Some journalists are trying a different approach, which they call reporting on s
         ],
       ],
     }),
+    passage({
+      id: "b2-media-why-we-share",
+      title: ["Why We Share", "我们为什么分享"],
+      body: `Every minute, people around the world share millions of posts, photos, videos and articles. Some of this content spreads to millions of people within hours; most of it is seen by a few friends and then forgotten. Marketers, journalists and researchers have spent years trying to understand why some things go "viral" while others do not.
+
+One of the most influential studies was carried out by two researchers at the University of Pennsylvania, who analysed thousands of articles from the New York Times website to see which ones were most often sent to others by email. Their first finding surprised many people: positive stories were shared more than negative ones. But emotion mattered more than whether a story was positive or negative. Articles that made people feel awe, joy, anger or anxiety, emotions that involve a high level of physical arousal, were shared much more than those that made them feel sad or content. A moving story about a scientific discovery spread far; a gentle, sad one did not.
+
+Other motives matter too. People share content that makes them look good: clever, informed, funny or kind. Sharing is a way of telling others who we are and what we care about. We also share practical information that we think will help others, such as health advice or a warning about a scam. And we share to connect, passing on a joke or a video to start a conversation with a friend.
+
+These motives help to explain why misinformation can spread so quickly. False stories are often more unexpected, more emotional and more novel than true ones. A large study of Twitter, published in 2018, found that false news stories reached people about six times faster than true ones, and that this was driven mainly by human beings rather than automated accounts. People were not always trying to trick anyone; they were sharing something that seemed shocking or important.
+
+The design of platforms plays a role as well. A share button makes passing something on very easy, and algorithms often reward posts that receive many reactions. Some platforms have tried small obstacles, such as asking people whether they want to read an article before sharing it. These "nudges" appear to reduce the spread of false content without preventing people from sharing.
+
+Next time you are about to share something, it may be worth stopping for a moment and asking yourself why. Is it true? Does it come from a reliable source? And are you sharing it because it is useful, or simply because it made you feel something strongly?`,
+      names: ["University", "Pennsylvania", "New", "York", "Times", "Twitter"],
+      glossed: ["marketers", "viral", "awe", "arousal", "misinformation", "algorithms", "nudges"],
+      questions: [
+        [
+          ["Which articles were shared most often in the study?", "研究中哪些文章被分享得最多？"],
+          ["Those that caused strong emotions such as awe or anger", "引发强烈情绪，比如敬畏或愤怒的文章"],
+          [
+            ["Those that made people feel sad", "让人感到悲伤的文章"],
+            ["Those that were the longest", "最长的文章"],
+          ],
+          [
+            '"Articles that made people feel awe, joy, anger or anxiety ... were shared much more than those that made them feel sad or content."',
+            "让人感到敬畏、愉悦、愤怒或焦虑的文章，比让人悲伤或满足的文章被分享得多得多。",
+          ],
+        ],
+        [
+          ["What did the study of Twitter find about false news?", "对推特的研究对虚假新闻有什么发现？"],
+          ["It reached people about six times faster than true news", "它传播到人们那里的速度大约是真新闻的六倍"],
+          [
+            ["It was spread mainly by automated accounts", "它主要由自动账号传播"],
+            ["It was shared less than true news", "它比真新闻分享得少"],
+          ],
+          [
+            '"False news stories reached people about six times faster than true ones, and ... this was driven mainly by human beings."',
+            "虚假新闻传播的速度约为真新闻的六倍，而且主要是由真人用户推动的。",
+          ],
+        ],
+        [
+          ['What effect do small "nudges" seem to have?', '小小的"助推"似乎有什么效果？'],
+          ["They reduce the spread of false content", "减少误导性内容的传播"],
+          [
+            ["They stop people from sharing anything", "阻止人们分享任何东西"],
+            ["They make people share more often", "让人们更频繁地分享"],
+          ],
+          [
+            "\"These 'nudges' appear to reduce the spread of false content without preventing people from sharing.\"",
+            '这些"助推"似乎能减少误导性内容的传播，又不妨碍人们分享。',
+          ],
+        ],
+      ],
+    }),
   ],
 };

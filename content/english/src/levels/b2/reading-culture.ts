@@ -562,5 +562,76 @@ Today, tea is a global industry, but it has also returned to its roots in craft 
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-many-new-years",
+      title: ["Many New Years", "许多个新年"],
+      body: `On the night of 31 December, crowds gather in cities around the world to count down the final seconds of the year. Fireworks explode over ports and towers, and people kiss, cheer and make resolutions. Yet for billions of people, this is not the most important new year of all. Human cultures have celebrated the beginning of the year at many different times, and the variety tells us a great deal about how societies have organised time.
+
+The date of 1 January comes from the Roman calendar, reformed by Julius Caesar in 46 BC. It was adopted across Europe only gradually; England, for example, began the year on 25 March by law until 1752. Through European trade and colonisation, this calendar spread around the world and became the international standard for business and government.
+
+Many cultures, however, kept their own calendars for religious and traditional purposes. The Chinese calendar is lunisolar, combining the cycles of the moon and the sun, so the Spring Festival falls on a different date each year, between late January and the middle of February. It is the most important holiday of the year for Chinese communities everywhere, and it is also celebrated, in various forms, in Korea, Vietnam and other parts of Asia. Families travel long distances to be together, clean their homes to sweep away bad luck, give red envelopes containing money and set off firecrackers to scare away bad luck.
+
+In Iran and many countries near it, the new year, Nowruz, begins at the spring equinox, the moment when day and night are equal in length, usually on 20 or 21 March. Its traditions, which go back about three thousand years, include jumping over small fires, visiting relatives and setting a table with seven symbolic items whose names begin with the same letter. In Ethiopia, the new year falls in September, at the end of the rainy season, when the countryside is covered in yellow flowers. The Islamic new year is based only on the moon, so it moves about eleven days earlier each year through the seasons.
+
+What these celebrations share is more remarkable than how they differ. Almost all involve cleaning or throwing out the old, gathering with family, eating special food and expressing hopes for the future. The turning of the year seems to give people everywhere a chance to start again, to forgive and to imagine a better future. In an increasingly global world, many people now celebrate more than one new year, and enjoy the chance to begin twice.`,
+      names: [
+        "Roman",
+        "Julius",
+        "Caesar",
+        "BC",
+        "Europe",
+        "England",
+        "European",
+        "Chinese",
+        "Spring",
+        "Festival",
+        "Korea",
+        "Vietnam",
+        "Asia",
+        "Iran",
+        "Nowruz",
+        "Ethiopia",
+        "Islamic",
+      ],
+      glossed: ["resolutions", "colonisation", "lunisolar", "firecrackers", "equinox", "symbolic"],
+      questions: [
+        [
+          ["Where does the date of 1 January come from?", "1 月 1 日这个日期从哪里来？"],
+          ["The Roman calendar reformed by Julius Caesar", "尤利乌斯·恺撒改革的罗马历"],
+          [
+            ["The Chinese lunisolar calendar", "中国的阴阳历"],
+            ["An agreement between modern governments", "现代各国政府之间的协议"],
+          ],
+          [
+            '"The date of 1 January comes from the Roman calendar, reformed by Julius Caesar in 46 BC."',
+            "1 月 1 日来自公元前 46 年尤利乌斯·恺撒改革的罗马历。",
+          ],
+        ],
+        [
+          ["When does Nowruz begin?", "诺鲁孜节什么时候开始？"],
+          ["At the spring equinox, when day and night are equal", "在春分，昼夜等长的时候"],
+          [
+            ["At the end of the rainy season in September", "在九月雨季结束时"],
+            ["On the first full moon of the year", "在一年中第一个满月时"],
+          ],
+          [
+            '"The new year, Nowruz, begins at the spring equinox, the moment when day and night are equal in length."',
+            "新年诺鲁孜节始于春分，也就是昼夜等长的时刻。",
+          ],
+        ],
+        [
+          ["What do almost all new year celebrations share?", "几乎所有新年庆祝活动有什么共同点？"],
+          ["Cleaning out the old, gathering with family and hoping for the future", "除旧、家人团聚、寄望未来"],
+          [
+            ["Fireworks at exactly midnight", "午夜准时燃放烟花"],
+            ["The same date in every country", "每个国家日期相同"],
+          ],
+          [
+            '"Almost all involve cleaning or throwing out the old, gathering with family, eating special food and expressing hopes for the future."',
+            "几乎都包括除旧、家人团聚、吃特别的食物和表达对未来的希望。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

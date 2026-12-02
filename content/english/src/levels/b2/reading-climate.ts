@@ -529,5 +529,60 @@ Nevertheless, the idea has attracted worldwide interest. Cities from Berlin to C
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-heat-island",
+      title: ["Why Cities Are Hotter", "城市为什么更热"],
+      body: `On a summer evening, the centre of a large city can be several degrees hotter than the countryside just a few kilometres away. In the worst cases, the difference can reach ten degrees. Scientists call this the urban heat island effect, and as the climate gets warmer, it is becoming one of the most serious health risks for city dwellers.
+
+The causes are well understood. Cities are built from materials such as concrete, brick and asphalt, which absorb energy from the sun during the day and release it slowly at night. Dark roofs and roads absorb more heat than pale surfaces. Tall towers trap warm air and block the wind. Cars, factories and machines that cool homes all release extra heat. And most important, cities have far less vegetation than the countryside. Trees and plants cool the air both by providing shade and by releasing water through their leaves, a process similar to sweating.
+
+The consequences can kill. During the European heatwave of 2003, more than fifty thousand people died, many of them elderly people living alone in city flats that became very hot. Because cities stay warm at night, residents get little relief, and the body has no chance to recover. Heat also worsens air pollution, increases demand for electricity and makes work outside dangerous.
+
+The danger is not shared in an equal way. Within the same city, poorer neighbourhoods are often a lot hotter than richer ones, because they have less trees and parks, more concrete and older housing with no way to cool it. In some American cities, researchers have found that areas which were denied investment decades ago remain the hottest today.
+
+Fortunately, there are many ways to cool a city, and some of those that work best are very simple. Planting trees is one of the best. A street with a row of mature trees on each side can be several degrees cooler than one with none. Cities such as Melbourne and Paris have launched ambitious plans to expand their tree cover. Painting roofs and roads in light colours reflects the light of the sun instead of absorbing it; in Los Angeles, experiments with painting roads light grey have clearly reduced surface temperatures. Green roofs, fountains, small parks and restored rivers all help.
+
+Design matters too. Traditional architecture in hot regions often used narrow streets in the shade, courtyards and thick walls to stay cool without electricity. Some modern architects are discovering these ideas again. Meanwhile, cities are introducing systems that warn people early, opening cool public places during heatwaves and organising volunteers to check on vulnerable neighbours. As summers grow hotter, how a city is built may increasingly determine who stays safe.`,
+      names: ["European", "American", "Melbourne", "Paris", "Los", "Angeles"],
+      glossed: ["urban", "dwellers", "asphalt", "vegetation", "heatwave", "heatwaves", "courtyards"],
+      questions: [
+        [
+          ["Why do trees and plants cool the air?", "树木和植物为什么能使空气凉爽？"],
+          ["They provide shade and release water through their leaves", "它们提供阴凉，并通过叶子释放水分"],
+          [
+            ["They absorb the heat from cars", "它们吸收汽车的热量"],
+            ["They make the wind stronger", "它们让风更大"],
+          ],
+          [
+            '"Trees and plants cool the air both by providing shade and by releasing water through their leaves."',
+            "树木和植物既提供阴凉，又通过叶子释放水分，从而使空气凉爽。",
+          ],
+        ],
+        [
+          ["Why are poorer neighbourhoods often hotter?", "为什么较穷的社区常常更热？"],
+          ["They have less trees and more concrete", "它们树少，混凝土多"],
+          [
+            ["They are always closer to the sea", "它们总是离海更近"],
+            ["Their residents use more cars", "那里的居民用车更多"],
+          ],
+          [
+            '"They have less trees and parks, more concrete and older housing with no way to cool it."',
+            "那里树木和公园更少，混凝土更多，老房子也没有空调。",
+          ],
+        ],
+        [
+          ["What did painting roads light grey do in Los Angeles?", "浅灰色路面涂层在洛杉矶起了什么作用？"],
+          ["They reduced surface temperatures", "降低了路面温度"],
+          [
+            ["They made the roads last longer", "让道路更耐用"],
+            ["They made cars drive more slowly", "让汽车开得更慢"],
+          ],
+          [
+            '"In Los Angeles, experiments with painting roads light grey have clearly reduced surface temperatures."',
+            "在洛杉矶，浅灰色路面涂层的试验明显降低了路面温度。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

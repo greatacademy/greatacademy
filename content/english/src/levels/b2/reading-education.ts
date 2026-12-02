@@ -520,5 +520,57 @@ So what does work? Research again and again supports a few strategies that help 
         ],
       ],
     }),
+    passage({
+      id: "b2-education-learning-from-failure",
+      title: ["Learning to Fail", "学会失败"],
+      body: `In many schools, mistakes are treated as something to be avoided at all costs. Wrong answers lose marks, red pen fills the page and students learn early that the safest strategy is never to attempt anything they might get wrong. Yet a growing body of research suggests that, under the right conditions, struggling and failing can be among the strongest ways to learn.
+
+One line of research concerns what psychologists call "desirable difficulties". In a series of experiments, students who were asked to attempt problems before being taught how to solve them, and who usually failed, later understood the material better than students who were shown the solution first. The researcher Manu Kapur calls this "failure that produces learning". By struggling, students become aware of what they do not know, bring to mind what they already know and are better prepared to make sense of the correct method when it is finally explained.
+
+Similarly, checking yourself on material you have not completely learned works better than simply reading it again, even though it feels harder and you make more mistakes. Making an error and then receiving the correct answer seems to strengthen memory, particularly when the student was quite confident in the wrong answer. The surprise of being wrong appears to make the right answer stick.
+
+Attitudes matter as well. The psychologist Carol Dweck has argued that students who see intelligence as something that can grow, rather than as a fixed quality, tend to respond to setbacks by trying harder rather than giving up. Her work has been very influential, though later studies have found that brief courses aimed at changing students' beliefs produce smaller effects than early results suggested. What seems to matter most is not slogans on classroom walls but the everyday messages students receive: whether teachers praise effort and strategy, and whether mistakes are discussed in the open as part of learning.
+
+None of this means that all failure is useful. Repeated failure without support can take away all hope, and difficulties that are too great simply leave students lost. The key is the right level of challenge, combined with feedback that helps students understand what went wrong and what to do next.
+
+Some teachers have started to build these ideas into their classrooms. They set open problems before explaining methods, give low-stakes quizzes that do not count toward grades, and share their own mistakes. In such classrooms, a wrong answer is not the end of the conversation but the beginning of one. As one teacher put it, "If you are not making mistakes, the work is too easy."`,
+      names: ["Manu", "Kapur", "Carol", "Dweck"],
+      glossed: ["desirable", "setbacks", "slogans", "low-stakes", "quizzes"],
+      questions: [
+        [
+          ["What happened to students who tried problems before being taught?", "先尝试解题再听讲的学生怎样了？"],
+          ["They later understood the material better", "他们后来对材料理解得更深"],
+          [
+            ["They lost interest in the subject", "他们对这门课失去了兴趣"],
+            ["They never learned the correct method", "他们一直没学会正确方法"],
+          ],
+          [
+            '"Students who were asked to attempt problems before being taught how to solve them ... later understood the material better."',
+            "先尝试解题、再学方法的学生，后来理解得更深。",
+          ],
+        ],
+        [
+          ["When does correcting a mistake seem to help memory most?", "纠正错误在什么情况下最有助于记忆？"],
+          ["When the student was confident in the wrong answer", "当学习者对错误答案很有把握时"],
+          [
+            ["When the student guessed without thinking", "当学习者不加思考地瞎猜时"],
+            ["When the teacher does not give the answer", "当老师不给答案时"],
+          ],
+          ['"Particularly when the student was quite confident in the wrong answer."', "尤其是学习者对错误答案相当有把握的时候。"],
+        ],
+        [
+          ["According to the writer, what is the key to useful failure?", "作者认为，有益的失败关键在哪里？"],
+          ["The right level of challenge with helpful feedback", "难度适当，并有帮助性的反馈"],
+          [
+            ["Failing as often as possible", "尽可能多地失败"],
+            ["Avoiding all difficult problems", "避开所有难题"],
+          ],
+          [
+            '"The key is the right level of challenge, combined with feedback that helps students understand what went wrong."',
+            "关键在于难度适当，并配以帮助学生理解错在哪里的反馈。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -476,5 +476,60 @@ None of this means that we should seek out tedious experiences. But it may be wo
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-memories-we-never-had",
+      title: ["Memories We Never Had", "从未发生过的记忆"],
+      body: `Most of us think of memory as a kind of video recording. Something happens, the brain stores it, and later we press play. If we remember an event clearly and with confidence, we assume that it happened more or less as we recall it. Decades of research suggest that this assumption is badly wrong. Memory is not a recording but a reconstruction, built again each time we remember, and it can be changed, distorted and even invented.
+
+The psychologist Elizabeth Loftus has spent her career demonstrating this. In a classic study from 1974, people watched a film of a car accident and were then asked how fast the cars were going when they "hit" each other. Others were asked the same question, but with the word "smashed" instead of "hit". Those who heard "smashed" gave higher estimates of speed, and a week later they were more than twice as likely to report having seen broken glass, although there had been none in the film. A single word had changed their memory.
+
+In later experiments, Loftus and her colleagues went further. They convinced a significant minority of adults in their study that, as children, they had been lost in a shopping centre and rescued by an elderly stranger, an event that had never happened. Some of them added vivid details of their own, describing the clothes of the stranger or their own fear.
+
+These results have serious consequences, especially in the legal system. Eyewitness testimony is extremely persuasive to juries; a confident witness who points at the defendant and says "That's him" can be decisive. Yet when witnesses pick the wrong person, it is one of the leading causes of wrongful convictions. In the United States, in most of the cases where DNA evidence later released a person who had been found guilty by mistake, at least one eyewitness had identified the wrong person. Witnesses were not lying; they really believed what they remembered, often after police procedures or media reports had changed their memories without meaning to.
+
+As a result, many police forces have changed their methods. Officers who conduct identity parades should not know which person is the suspect, so that they cannot give signals without knowing it, and witnesses' confidence should be recorded immediately, before it grows with time.
+
+None of this means that memory is of no use. Most of the time, it serves us well enough for everyday purposes. But it is wise to treat our own memories, and those of others, with a little humility. The fact that we remember something clearly does not guarantee that it happened that way, or that it happened at all.`,
+      names: ["Elizabeth", "Loftus", "United", "States", "DNA"],
+      glossed: ["reconstruction", "distorted", "smashed", "implanted", "eyewitness", "testimony", "convictions", "humility"],
+      questions: [
+        [
+          ["What does the writer say memory is like?", "作者认为记忆像什么？"],
+          ["A reconstruction built again each time we remember", "每次回忆时都会重建的东西"],
+          [
+            ["A perfect video recording", "一段完美的录像"],
+            ["A book that never changes", "一本永远不变的书"],
+          ],
+          [
+            '"Memory is not a recording but a reconstruction, built again each time we remember."',
+            "记忆不是录像，而是每次回忆时都会重建的东西。",
+          ],
+        ],
+        [
+          ['What did people who heard the word "smashed" later report?', '听到"撞碎"这个词的人后来报告了什么？'],
+          ["Seeing broken glass that was not in the film", "看到了影片里并没有的碎玻璃"],
+          [
+            ["That the cars were driving slowly", "车开得很慢"],
+            ["That nobody was hurt", "没有人受伤"],
+          ],
+          [
+            '"They were more than twice as likely to report having seen broken glass, although there had been none in the film."',
+            "他们报告看到碎玻璃的可能性是别人的两倍多，而影片里根本没有碎玻璃。",
+          ],
+        ],
+        [
+          ["Why should officers at identity parades not know who the suspect is?", "为什么主持列队辨认的警察不应知道谁是嫌疑人？"],
+          ["So that they cannot give signals without knowing it", "以免他们无意中给出暗示"],
+          [
+            ["So that the suspect does not feel nervous", "以免嫌疑人紧张"],
+            ["So that the witness can take more time", "以便证人有更多时间"],
+          ],
+          [
+            '"Officers who conduct identity parades should not know which person is the suspect, so that they cannot give signals without knowing it."',
+            "主持列队辨认的警察不应知道谁是嫌疑人，以免无意中给出暗示。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

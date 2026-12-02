@@ -524,5 +524,74 @@ This slow, expensive system is often criticised. Patients with serious illnesses
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-world-inside-us",
+      title: ["The World Inside Us", "我们体内的世界"],
+      body: `Your body contains roughly as many bacterial cells as human ones. Most of them live in your gut, where millions of millions of microbes belonging to hundreds of different species form a complex community known as the gut microbiome. For most of medical history, these organisms were either ignored or regarded as enemies. Today, they are one of the most exciting areas of research in medicine.
+
+We have always known that some bacteria cause disease. What has become clear more recently is that many others are essential to health. Gut microbes help us digest food that our own bodies cannot break down, such as certain kinds of fibre, and in the process they produce substances that feed the cells of the gut wall and help to control inflammation. They make some vitamins. They also appear to train the immune system, teaching it to tell the difference between real threats and harmless substances.
+
+Researchers have found links between the microbiome and a wide range of conditions, including obesity, allergies and even depression. In one famous series of experiments, mice raised in completely sterile conditions, with no microbes at all, were given gut bacteria from either thin or obese humans. The mice that received bacteria from obese people gained more fat, even though they ate the same food. Other studies suggest that gut microbes can send signals to the brain through nerves and chemicals, which has led to the idea of a "gut–brain axis".
+
+It is important to be cautious, however. Many of these results come from studies of mice, and in humans it is often not clear whether changes in the microbiome cause disease or are simply a result of it. People with depression, for example, often eat in a different way and take medicines, both of which affect their gut bacteria.
+
+What is better established is that our modern lifestyle seems to reduce the variety of our microbes. People in traditional rural communities usually have far more diverse gut bacteria than people in industrial cities. Possible reasons include diets low in fibre and high in factory food, the widespread use of antibiotics, and births by caesarean section, which take away from babies the bacteria they would usually receive from their mothers.
+
+For now, the advice from most scientists is simple. Eat a wide variety of plants, including vegetables, fruit, beans and whole grains, which provide the fibre that helpful bacteria need. Fermented foods such as yoghurt may also help. Avoid antibiotics unless they are really necessary. And be sceptical of expensive products that promise to transform your health by changing your microbiome; the science is promising, but it is still young.`,
+      glossed: [
+        "bacterial",
+        "microbes",
+        "microbiome",
+        "organisms",
+        "fibre",
+        "inflammation",
+        "obesity",
+        "obese",
+        "sterile",
+        "axis",
+        "caesarean",
+        "fermented",
+        "yoghurt",
+        "gut",
+      ],
+      questions: [
+        [
+          ["How do gut microbes help the immune system?", "肠道微生物怎样帮助免疫系统？"],
+          ["They teach it to tell real threats from harmless things", "它们教它区分真正的威胁和无害的物质"],
+          [
+            ["They kill all the bacteria that enter the body", "它们杀死进入身体的所有细菌"],
+            ["They replace the immune system completely", "它们完全取代免疫系统"],
+          ],
+          [
+            '"They also appear to train the immune system, teaching it to tell the difference between real threats and harmless substances."',
+            "它们似乎还训练免疫系统，教它区分真正的威胁和无害物质。",
+          ],
+        ],
+        [
+          ["What happened to mice given bacteria from obese people?", "被移植了肥胖者细菌的老鼠怎样了？"],
+          ["They gained more fat on the same food", "吃同样的食物却长了更多脂肪"],
+          [
+            ["They became thinner than the other mice", "它们比其他老鼠更瘦"],
+            ["They stopped eating completely", "它们完全不吃东西了"],
+          ],
+          [
+            '"The mice that received bacteria from obese people gained more fat, even though they ate the same food."',
+            "接受肥胖者细菌的老鼠虽然吃同样的食物，却长了更多脂肪。",
+          ],
+        ],
+        [
+          ["Why does the writer say we should be cautious?", "作者为什么说我们应该谨慎？"],
+          ["Many findings come from mice, and causes are often unclear in humans", "许多发现来自老鼠，在人身上因果往往不清楚"],
+          [
+            ["Gut bacteria are always dangerous", "肠道细菌总是危险的"],
+            ["Scientists have stopped studying the microbiome", "科学家已经不研究微生物组了"],
+          ],
+          [
+            '"Many of these results come from studies of mice, and in humans it is often not clear whether changes in the microbiome cause disease."',
+            "许多发现来自老鼠研究，在人身上往往不清楚微生物组的变化是否导致疾病。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

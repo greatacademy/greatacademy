@@ -538,5 +538,71 @@ None of this is illegal, and supermarkets argue that competition keeps prices lo
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-made-to-break",
+      title: ["Made to Break?", "生来就会坏？"],
+      body: `In a fire station in California, a light bulb has been burning almost without a break since 1901. It has lived longer than the firefighters who installed it, the building it was first put in and the company that made it. Meanwhile, the bulbs in most homes need replacing every few years. This contrast is often used to illustrate an idea that many consumers suspect: that products are designed to fail on purpose.
+
+The idea has a name, planned obsolescence, and at least one clear example from history. In 1924, the major light bulb manufacturers of Europe and the United States made a secret agreement, later known as the Phoebus cartel, to limit the life of their bulbs to one thousand hours. Companies that produced bulbs that burned for longer had to pay a penalty. The cartel collapsed during the Second World War, but its story has made people suspect companies ever since.
+
+Modern examples are usually less dramatic and more debatable. Many smartphones have batteries that are glued in place, making them difficult and expensive to replace. Printers sometimes refuse to work with cheaper supplies from other companies. Software updates may make older devices slow. In 2020, Apple agreed to pay hundreds of millions of dollars to settle claims that it had made older iPhones slower without telling customers, although the company argued that it had done so to protect old batteries.
+
+Manufacturers often deny that they make products to break. They point out that customers want things that are cheap, light and beautiful, and that these goals can conflict with durability. A phone that could survive twenty years would probably be heavy, expensive and out of date long before it stopped working.
+
+Whatever the motive, the costs to the environment are clear. The world produces more than fifty million tons of electronic waste each year, and only a small part is recycled in the right way. Much of the rest ends up in landfills or is sent to poorer countries, where workers, sometimes children, take out valuable metals in dangerous conditions.
+
+In response, a "right to repair" movement has grown in many countries. The European Union now requires manufacturers of some machines for the home, such as washing machines and fridges, to make spare parts available for up to ten years, and it has introduced rules to make phone batteries easier to replace. France requires many electronic products to display a repair score, so that customers can see how easy they are to fix. People who back such rules hope that they will gradually change what companies make, and what customers expect to keep.`,
+      names: [
+        "California",
+        "Europe",
+        "United",
+        "States",
+        "Phoebus",
+        "Second",
+        "World",
+        "War",
+        "Apple",
+        "iPhones",
+        "European",
+        "Union",
+        "France",
+      ],
+      glossed: ["bulb", "bulbs", "obsolescence", "cartel", "durability", "landfills"],
+      questions: [
+        [
+          ["What did the Phoebus cartel do?", "太阳神卡特尔做了什么？"],
+          ["It limited the life of light bulbs to one thousand hours", "把灯泡寿命限制在一千小时"],
+          [
+            ["It made bulbs that lasted for a hundred years", "生产了能用一百年的灯泡"],
+            ["It sold bulbs only to fire stations", "只把灯泡卖给消防站"],
+          ],
+          [
+            '"Formed a secret agreement ... to limit the life of their bulbs to one thousand hours."',
+            "他们订立秘密协议，把灯泡寿命限制在一千小时。",
+          ],
+        ],
+        [
+          ["How do manufacturers explain products that do not last?", "制造商怎样解释产品不耐用？"],
+          ["Customers want cheap, light and beautiful things", "顾客想要便宜、轻巧、好看的东西"],
+          [
+            ["They admit that they want customers to buy more", "他们承认想让顾客多买"],
+            ["They say all old products were badly made", "他们说所有老产品都做得很差"],
+          ],
+          [
+            '"Customers want things that are cheap, light and beautiful, and ... these goals can conflict with durability."',
+            "顾客想要便宜、轻巧又好看的东西，这些目标可能与耐用性冲突。",
+          ],
+        ],
+        [
+          ["What does France require many electronic products to show?", "法国要求许多电子产品显示什么？"],
+          ["A repair score", "可维修性评分"],
+          [
+            ["The age of the factory", "工厂的年龄"],
+            ["The name of the designer", "设计师的名字"],
+          ],
+          ['"France requires many electronic products to display a repair score."', "法国要求许多电子产品标出可维修性评分。"],
+        ],
+      ],
+    }),
   ],
 };

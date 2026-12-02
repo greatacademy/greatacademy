@@ -533,5 +533,58 @@ These cables are among the most important and least visible pieces of infrastruc
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-how-a-search-engine-works",
+      title: ["How a Search Engine Finds an Answer", "搜索引擎怎样找到答案"],
+      body: `You type a few words into a search box, press enter, and in less than half a second you are offered a list of pages that are usually very relevant. Behind this apparently simple act lies one of the most sophisticated engineering systems ever built. Understanding how it works can also help you use it better.
+
+A search engine does not search the whole internet when you ask a question. That would take far too long. Instead, it works in advance. Automated programs called crawlers visit billions of pages again and again, following links from one page to the next, and download what they find. The information is then organised into an enormous list, similar to the list of words at the back of a book, which records which words appear on which pages, along with many other details. When you search, the engine looks up your words in this list rather than on the live internet.
+
+The harder problem is ranking: deciding which of the millions of pages that fit to show first. Early search engines relied mainly on how often a word appeared on a page, which was easy to manipulate. The breakthrough of Google in 1998 was an algorithm called PageRank, which treated a link from one page to another as a kind of vote. A page with links from many important pages was probably important itself. Today, ranking systems consider hundreds of signals, including how recent a page is, whether it loads quickly on phones, where you are and what similar people clicked on in the past. Increasingly, they also use machine learning to interpret the meaning of a question, not just its words, so that a search for "how tall is the wife of the president" can find the right answer even if no page contains those same words.
+
+This power raises important questions. Because most people never look beyond the first few results, search engines have enormous influence over what information people see. Businesses spend billions on "search engine optimisation", trying to push their pages higher, and the top results are often advertisements, clearly shown as such but easy to miss. Results can also differ between people, based on location and history, which means that two people asking the same question may receive different answers.
+
+A few habits can help you search better. Use specific words, check who has published a page before trusting it, look beyond the first result and remember that the order of results reflects the guess of an algorithm, not a decision about truth.`,
+      names: ["Google", "PageRank"],
+      glossed: ["crawlers", "algorithm", "optimisation"],
+      questions: [
+        [
+          ["What does a search engine search when you type a question?", "你输入问题时，搜索引擎搜索的是什么？"],
+          ["A list it has built in advance", "它事先建好的索引"],
+          [
+            ["Every page on the live internet", "实时互联网上的每个页面"],
+            ["Only the pages you visited before", "只有你以前访问过的页面"],
+          ],
+          [
+            '"When you search, the engine looks up your words in this list rather than on the live internet."',
+            "搜索时，引擎在这个索引里查找你的词，而不是在实时网络上查找。",
+          ],
+        ],
+        [
+          ["How did PageRank treat links between pages?", "PageRank 怎样看待网页之间的链接？"],
+          ["As a kind of vote for the page", "当作对网页的一种投票"],
+          [
+            ["As a sign that the page was an advertisement", "当作网页是广告的标志"],
+            ["As something to be ignored", "当作可以忽略的东西"],
+          ],
+          [
+            '"PageRank ... treated a link from one page to another as a kind of vote."',
+            "PageRank 把一个网页指向另一个网页的链接看作一种投票。",
+          ],
+        ],
+        [
+          ["What does the writer remind us about the order of results?", "作者提醒我们搜索结果的顺序意味着什么？"],
+          ["It is the guess of an algorithm, not a decision about truth", "它是算法的猜测，不是对真相的判断"],
+          [
+            ["It always shows the most truthful page first", "它总是把最真实的页面放在最前面"],
+            ["It is the same for every user", "它对每个用户都一样"],
+          ],
+          [
+            '"Remember that the order of results reflects the guess of an algorithm, not a decision about truth."',
+            "记住，结果的顺序反映的是算法的猜测，而不是对真相的判断。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

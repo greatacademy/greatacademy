@@ -541,5 +541,54 @@ Governments and cities are now starting to adapt. Some are building smaller flat
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-falling-birth-rate",
+      title: ["The Falling Birth Rate", "下降的出生率"],
+      body: `For most of the twentieth century, governments worried that the world had too many people. Today, many of them worry about the opposite. In more than half of all countries, women now have on average less than 2.1 children, the number needed to keep a population steady without immigrants. In South Korea, the figure has dropped below one, the lowest in the world. Japan, Italy, Spain and China all show similar trends.
+
+The reasons are complex, and they vary from place to place, but several appear again and again. One is economic. Raising children has become extremely expensive, especially in cities, where housing costs are high and parents often feel they must pay for private lessons to help their children compete. Another is the changing position of women. As women have gained access to education and careers, many have chosen to delay having children or to have smaller families. Where workplaces are not flexible and mothers are still expected to do most of the housework and care of children, the cost of having a child can feel especially heavy.
+
+There are also deeper cultural shifts. Marriage happens later than it used to, or not at all, and in many societies, children are still mostly born to married couples. Young people increasingly see having children as one possible choice among many, rather than an expected stage of life.
+
+The consequences of low birth rates take decades to appear, but they are serious. As the number of young people falls and people live longer, the share of elderly citizens rises. A smaller number of workers must support more retired people through taxes and pensions. Schools close in rural areas, and some villages are left with only old residents. Experts on the economy worry about labour shortages and slower growth.
+
+Governments have tried many responses. Some offer generous cash payments for each new baby, longer parental leave or free care for young children. The results have usually been modest: such policies may encourage some families to have children earlier, or to have one more, but they rarely turn the overall trend around.
+
+Other countries rely on immigrants to keep their workforce growing, a choice that brings its own political debates. Many experts now argue that, rather than trying to return to the past, societies must adapt to a future with less young people: by helping older people stay healthy and active for longer, by making better use of technology, and by making it easier for those who do want children to have them.`,
+      names: ["South", "Korea", "Japan", "Italy", "Spain", "China", "Nordic"],
+      glossed: ["pensions", "parental"],
+      questions: [
+        [
+          ["Why is 2.1 children an important number?", "为什么 2.1 个孩子是个重要的数字？"],
+          ["It keeps a population stable without immigration", "不靠移民也能保持人口稳定"],
+          [
+            ["It is the average in South Korea", "它是韩国的平均数"],
+            ["It is the number most families want", "它是大多数家庭想要的数量"],
+          ],
+          [
+            '"2.1 children, the number needed to keep a population steady without immigrants."',
+            "2.1 个孩子，是不靠移民保持人口稳定所需的数字。",
+          ],
+        ],
+        [
+          ["What has been the effect of cash payments for new babies?", "新生儿现金补贴的效果如何？"],
+          ["Usually modest, rarely reversing the trend", "通常效果有限，很少能扭转趋势"],
+          [
+            ["Birth rates have doubled", "出生率翻了一倍"],
+            ["Families have stopped having children", "家庭不再生孩子了"],
+          ],
+          ['"The results have usually been modest ... they rarely turn the overall trend around."', "效果总体有限，很少能扭转整体趋势。"],
+        ],
+        [
+          ["What do many experts argue societies must do?", "许多专家认为社会应该怎么做？"],
+          ["Adapt to a future with fewer young people", "适应年轻人更少的未来"],
+          [
+            ["Return to the large families of the past", "回到过去的大家庭"],
+            ["Stop people from retiring", "不让人们退休"],
+          ],
+          ['"Societies must adapt to a future with less young people."', "社会必须适应年轻人更少的未来。"],
+        ],
+      ],
+    }),
   ],
 };
