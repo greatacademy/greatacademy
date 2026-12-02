@@ -2724,6 +2724,17 @@ export const notDrawn: readonly string[] = [
   "航班",
   "航空",
   "航线",
+  "托运",
+  "延误",
+  "抵达",
+  "靠窗",
+  "随身",
+  "返回",
+  "驾照",
+  "拐弯",
+  "靠边",
+  "距离",
+  "方向",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
