@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 174 topics (145 of vocabulary, 16 of grammar, 13 of writing) · 1560 headwords, 4408 by the end of the level
+- **Size:** 10 units · 179 topics (150 of vocabulary, 16 of grammar, 13 of writing) · 1605 headwords, 4453 by the end of the level
 
 ## Aim
 
@@ -31,6 +31,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-kingdoms-and-the-past` Kingdoms and the Past (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` War and Peace (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
 - `b2-words-politics` Politics (9): democracy (democracies), parliament (parliaments), minister (ministers), elect (elects, elected, electing), opposition, legislation, regime (regimes), monarchy (monarchies), political
+- `b2-words-people-parties-and-power` People, Parties and Power (9): communist (communists), socialist (socialists), liberation, premier (premiers), navy (navies), mankind, gender (genders), racial, fellow (fellows)
 - `b2-words-social-issues` Social Issues (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
 - `b2-words-trends` Describing Trends (11): widespread, increasingly, considerably, dramatically, relatively, largely, mainly, mostly, approximately, roughly, virtually
 - `b2-words-generations` Generations (11): youngster (youngsters), adolescent (adolescents), adolescence, infant (infants), toddler (toddlers), middle-aged, lifespan (lifespans), expectancy, caregiver (caregivers), nursing, aged
@@ -64,6 +65,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-work-conditions` Working Conditions (10): union (unions), maternity, paternity, harassment, hazard (hazards), compensation, exploitation, entitled, discriminate (discriminates, discriminated, discriminating), fairness
 - `b2-words-production` Production and Trade (11): manufacture (manufactures, manufactured, manufacturing), manufacturer (manufacturers), production, output (outputs), consumption, consume (consumes, consumed, consuming), supplier (suppliers), distribute (distributes, distributed, distributing), distribution, retail, wholesale
 - `b2-words-skills` Skills (12): expertise, competence, skilled, unskilled, versatile, innovative, resourceful, diligent, adaptable, analytical, persuasive, decisive
+- `b2-words-boosting-and-strengthening` Boosting and Strengthening (9): boost (boosts, boosted, boosting), enhance (enhances, enhanced, enhancing), strengthen (strengthens, strengthened, strengthening), stimulate (stimulates, stimulated, stimulating), sustain (sustains, sustained, sustaining), gain (gains, gained, gaining), attain (attains, attained, attaining), expansion (expansions), extension (extensions)
 - `b2-words-success` Success and Failure (10): accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
 - `b2-words-outstanding-and-superb` Outstanding and Superb (9): outstanding, remarkable, extraordinary, exceptional, incredible, splendid, superb, superior (superiors), worthy (worthier, worthiest)
 - `b2-words-linking-2` Words of Time and Sequence (11): regardless, accordingly, subsequently, previously, initially, ultimately, currently, presumably, apparently, evidently, undoubtedly
@@ -139,6 +141,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-cause-and-effect` Cause and Effect (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` The Future of the Earth (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` Materials (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
+- `b2-words-inner-tight-and-loose` Inner, Tight and Loose (9): inner, internal, core (cores), domestic, joint (joints), loose (looser, loosest), tight (tighter, tightest), delicate, respective
 - `b2-words-around-the-house` Around the House (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
 - `b2-words-sewing-and-mending` Sewing and Mending (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
 - `b2-words-pipes-wires-and-nails` Pipes, Wires and Nails (9): nail (nails, nailed), wire (wires), pipe (pipes), plug (plugs, plugged, plugging), tube (tubes), tank (tanks), net (nets), drill (drills, drilled, drilling), capsule (capsules)
@@ -203,6 +206,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-teaching` Teaching (11): curriculum (curricula), syllabus (syllabuses), instruct (instructs, instructed, instructing), instructor (instructors), mentor (mentors), discipline (disciplines), motivate (motivates, motivating), motivation, engage (engages, engaging), encouragement, attentive
 - `b2-words-growing-up` Growing Up (11): maturity, nurture (nurtures, nurtured, nurturing), foster (fosters, fostered, fostering), playful, obedient, rebellious, peer (peers), tantrum (tantrums), curiosity, milestone (milestones), formative
 - `b2-words-abstract-nouns` Abstract Nouns (9): concept (concepts), notion (notions), dimension (dimensions), framework (frameworks), perspective (perspectives), phenomenon (phenomena), kinds, category (categories), circumstance (circumstances)
+- `b2-words-proof-clues-and-reality` Proof, Clues and Reality (9): definition (definitions), emphasis (emphases), instance (instances), intention (intentions), expectation (expectations), ideal (ideals), reality (realities), proof (proofs), clue (clues)
 - `b2-words-thinking-verbs` Verbs of Thinking (12): interpret (interprets, interpreted, interpreting), clarify (clarifies, clarified, clarifying), elaborate (elaborates, elaborated, elaborating), categorize (categorizes, categorized, categorizing), classify (classifies, classified, classifying), distinguish (distinguishes, distinguished, distinguishing), differentiate (differentiates, differentiated, differentiating), integrate (integrates, integrated, integrating), synthesize (synthesizes, synthesized, synthesizing), formulate (formulates, formulated, formulating), generalize (generalizes, generalized, generalizing), infer (infers, inferred, inferring)
 - `b2-words-digital-learning` Digital Learning (12): e-learning, virtual, webinar (webinars), module (modules), interactive, self-paced, tutorial (tutorials), forum (forums), distraction (distractions), multitask (multitasks, multitasked, multitasking), bandwidth, hybrid
 - `b2-words-vocations` Vocations (12): vocational, profession (professions), occupation (occupations), apprenticeship (apprenticeships), aspire (aspires, aspired, aspiring), aspiration (aspirations), pursue (pursues, pursued, pursuing), fulfill (fulfills, fulfilled, fulfilling), devoted, rewarding, dedicated, vocation (vocations)
@@ -339,6 +343,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-behavior` Habits and Behavior (10): misbehave (misbehaves, misbehaved, misbehaving), tendency (tendencies), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
 - `b2-words-memory-and-sleep` Memory and Sleep (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert, refreshed
 - `b2-words-bonds` Bonds (12): bond (bonds), companionship, rapport, reconcile (reconciles, reconciled, reconciling), reconciliation, mutual, betray (betrays, betrayed, betraying), betrayal (betrayals), loyalty, jealousy, dependable, estranged
+- `b2-words-accompanying-and-appreciating` Accompanying and Appreciating (9): accompany (accompanies, accompanied, accompanying), accuse (accuses, accused, accusing), appreciate (appreciates, appreciated, appreciating), bless (blesses, blessed, blessing), dare (dares, dared, daring), devote (devotes, devoting), impress (impresses, impressed, impressing), participate (participates, participated, participating), encounter (encounters, encountered, encountering)
 - `b2-words-motivation` Motivation (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` Body Language (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-bending-grabbing-and-staring` Bending, Grabbing and Staring (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
@@ -375,6 +380,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-kingdoms-and-the-past` | vocabulary | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | vocabulary | 1 | none |
 | `b2-words-politics` | vocabulary | 1 | none |
+| `b2-words-people-parties-and-power` | vocabulary | 1 | `b2-words-politics` |
 | `b2-words-social-issues` | vocabulary | 1 | none |
 | `b2-words-trends` | vocabulary | 1 | none |
 | `b2-words-generations` | vocabulary | 1 | none |
@@ -391,6 +397,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-work-conditions` | vocabulary | 2 | none |
 | `b2-words-production` | vocabulary | 2 | none |
 | `b2-words-skills` | vocabulary | 2 | none |
+| `b2-words-boosting-and-strengthening` | vocabulary | 2 | `b2-words-skills` |
 | `b2-words-success` | vocabulary | 2 | none |
 | `b2-words-outstanding-and-superb` | vocabulary | 2 | `b2-words-success` |
 | `b2-words-linking-2` | vocabulary | 2 | none |
@@ -432,6 +439,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-cause-and-effect` | vocabulary | 4 | none |
 | `b2-words-the-future` | vocabulary | 4 | none |
 | `b2-words-materials-2` | vocabulary | 4 | none |
+| `b2-words-inner-tight-and-loose` | vocabulary | 4 | `b2-words-materials-2` |
 | `b2-words-around-the-house` | vocabulary | 4 | `b2-words-materials-2` |
 | `b2-words-sewing-and-mending` | vocabulary | 4 | `b2-words-around-the-house` |
 | `b2-words-pipes-wires-and-nails` | vocabulary | 4 | `b2-words-around-the-house` |
@@ -462,6 +470,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-teaching` | vocabulary | 6 | none |
 | `b2-words-growing-up` | vocabulary | 6 | none |
 | `b2-words-abstract-nouns` | vocabulary | 6 | none |
+| `b2-words-proof-clues-and-reality` | vocabulary | 6 | `b2-words-abstract-nouns` |
 | `b2-words-thinking-verbs` | vocabulary | 6 | none |
 | `b2-words-digital-learning` | vocabulary | 6 | none |
 | `b2-words-vocations` | vocabulary | 6 | none |
@@ -530,6 +539,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-behavior` | vocabulary | 10 | none |
 | `b2-words-memory-and-sleep` | vocabulary | 10 | none |
 | `b2-words-bonds` | vocabulary | 10 | none |
+| `b2-words-accompanying-and-appreciating` | vocabulary | 10 | `b2-words-bonds` |
 | `b2-words-motivation` | vocabulary | 10 | none |
 | `b2-words-body-language` | vocabulary | 10 | none |
 | `b2-words-bending-grabbing-and-staring` | vocabulary | 10 | `b2-words-body-language` |

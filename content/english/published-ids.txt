@@ -493,6 +493,7 @@ topic b2-speaking-work-and-the-economy read repeat
 topic b2-words-aboard-and-elsewhere complete meaning spell
 topic b2-words-abstract-nouns complete meaning spell
 topic b2-words-academic-adjectives complete meaning spell
+topic b2-words-accompanying-and-appreciating complete meaning spell
 topic b2-words-advertising complete meaning spell
 topic b2-words-ai complete meaning spell
 topic b2-words-animals-and-people complete meaning spell
@@ -507,6 +508,7 @@ topic b2-words-bending-grabbing-and-staring complete meaning spell
 topic b2-words-body-language complete meaning spell
 topic b2-words-bombs-traps-and-theft complete meaning spell
 topic b2-words-bonds complete meaning spell
+topic b2-words-boosting-and-strengthening complete meaning spell
 topic b2-words-cause-and-effect complete meaning spell
 topic b2-words-certainty complete meaning spell
 topic b2-words-change-verbs complete meaning spell
@@ -553,6 +555,7 @@ topic b2-words-higher-education complete meaning spell
 topic b2-words-history complete meaning spell
 topic b2-words-identity complete meaning spell
 topic b2-words-information complete meaning spell
+topic b2-words-inner-tight-and-loose complete meaning spell
 topic b2-words-innovation complete meaning spell
 topic b2-words-jobs-and-roles complete meaning spell
 topic b2-words-journalism complete meaning spell
@@ -585,6 +588,7 @@ topic b2-words-opportunity complete meaning spell
 topic b2-words-organs complete meaning spell
 topic b2-words-outstanding-and-superb complete meaning spell
 topic b2-words-parts-of-the-body complete meaning spell
+topic b2-words-people-parties-and-power complete meaning spell
 topic b2-words-personality-3 complete meaning spell
 topic b2-words-personality-types complete meaning spell
 topic b2-words-persuasion complete meaning spell
@@ -594,6 +598,7 @@ topic b2-words-politics complete meaning spell
 topic b2-words-population complete meaning spell
 topic b2-words-prediction complete meaning spell
 topic b2-words-production complete meaning spell
+topic b2-words-proof-clues-and-reality complete meaning spell
 topic b2-words-protest complete meaning spell
 topic b2-words-psychology complete meaning spell
 topic b2-words-public-opinion complete meaning spell

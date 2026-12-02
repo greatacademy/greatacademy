@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 174 个知识点（词汇 145 个，语法 16 个，写作 13 个）· 1560 个词条，本级结束时累计 4408 个
+- **规模：** 10 个单元 · 179 个知识点（词汇 150 个，语法 16 个，写作 13 个）· 1605 个词条，本级结束时累计 4453 个
 
 ## 目标
 
@@ -31,6 +31,7 @@
 - `b2-words-kingdoms-and-the-past` 王国和古代 (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` 战争与和平 (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
 - `b2-words-politics` 政治 (9): democracy (democracies), parliament (parliaments), minister (ministers), elect (elects, elected, electing), opposition, legislation, regime (regimes), monarchy (monarchies), political
+- `b2-words-people-parties-and-power` 人民、政党和权力 (9): communist (communists), socialist (socialists), liberation, premier (premiers), navy (navies), mankind, gender (genders), racial, fellow (fellows)
 - `b2-words-social-issues` 社会问题 (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
 - `b2-words-trends` 描述趋势 (11): widespread, increasingly, considerably, dramatically, relatively, largely, mainly, mostly, approximately, roughly, virtually
 - `b2-words-generations` 代际 (11): youngster (youngsters), adolescent (adolescents), adolescence, infant (infants), toddler (toddlers), middle-aged, lifespan (lifespans), expectancy, caregiver (caregivers), nursing, aged
@@ -64,6 +65,7 @@
 - `b2-words-work-conditions` 工作条件 (10): union (unions), maternity, paternity, harassment, hazard (hazards), compensation, exploitation, entitled, discriminate (discriminates, discriminated, discriminating), fairness
 - `b2-words-production` 生产与贸易 (11): manufacture (manufactures, manufactured, manufacturing), manufacturer (manufacturers), production, output (outputs), consumption, consume (consumes, consumed, consuming), supplier (suppliers), distribute (distributes, distributed, distributing), distribution, retail, wholesale
 - `b2-words-skills` 技能 (12): expertise, competence, skilled, unskilled, versatile, innovative, resourceful, diligent, adaptable, analytical, persuasive, decisive
+- `b2-words-boosting-and-strengthening` 促进和加强 (9): boost (boosts, boosted, boosting), enhance (enhances, enhanced, enhancing), strengthen (strengthens, strengthened, strengthening), stimulate (stimulates, stimulated, stimulating), sustain (sustains, sustained, sustaining), gain (gains, gained, gaining), attain (attains, attained, attaining), expansion (expansions), extension (extensions)
 - `b2-words-success` 成功与失败 (10): accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
 - `b2-words-outstanding-and-superb` 杰出和一流 (9): outstanding, remarkable, extraordinary, exceptional, incredible, splendid, superb, superior (superiors), worthy (worthier, worthiest)
 - `b2-words-linking-2` 时间与顺序词 (11): regardless, accordingly, subsequently, previously, initially, ultimately, currently, presumably, apparently, evidently, undoubtedly
@@ -139,6 +141,7 @@
 - `b2-words-cause-and-effect` 因果 (10): contribute (contributes, contributed, contributing), trigger (triggers, triggered, triggering), derive (derives, derived, deriving), consequence (consequences), implication (implications), accelerate (accelerates, accelerated, accelerating), intensify (intensifies, intensified, intensifying), worsen (worsens, worsened, worsening), diminish (diminishes, diminished, diminishing), alleviate (alleviates, alleviated, alleviating)
 - `b2-words-the-future` 地球的未来 (12): inevitable, irreversible, unprecedented, foreseeable, long-term, short-term, potential, potentially, projected, scenario (scenarios), prospect (prospects), outlook (outlooks)
 - `b2-words-materials-2` 材料 (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
+- `b2-words-inner-tight-and-loose` 内部、紧和松 (9): inner, internal, core (cores), domestic, joint (joints), loose (looser, loosest), tight (tighter, tightest), delicate, respective
 - `b2-words-around-the-house` 家居 (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
 - `b2-words-sewing-and-mending` 缝补和整理 (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
 - `b2-words-pipes-wires-and-nails` 管道、电线和钉子 (9): nail (nails, nailed), wire (wires), pipe (pipes), plug (plugs, plugged, plugging), tube (tubes), tank (tanks), net (nets), drill (drills, drilled, drilling), capsule (capsules)
@@ -203,6 +206,7 @@
 - `b2-words-teaching` 教学 (11): curriculum (curricula), syllabus (syllabuses), instruct (instructs, instructed, instructing), instructor (instructors), mentor (mentors), discipline (disciplines), motivate (motivates, motivating), motivation, engage (engages, engaging), encouragement, attentive
 - `b2-words-growing-up` 成长 (11): maturity, nurture (nurtures, nurtured, nurturing), foster (fosters, fostered, fostering), playful, obedient, rebellious, peer (peers), tantrum (tantrums), curiosity, milestone (milestones), formative
 - `b2-words-abstract-nouns` 抽象名词 (9): concept (concepts), notion (notions), dimension (dimensions), framework (frameworks), perspective (perspectives), phenomenon (phenomena), kinds, category (categories), circumstance (circumstances)
+- `b2-words-proof-clues-and-reality` 证据、线索和现实 (9): definition (definitions), emphasis (emphases), instance (instances), intention (intentions), expectation (expectations), ideal (ideals), reality (realities), proof (proofs), clue (clues)
 - `b2-words-thinking-verbs` 思维动词 (12): interpret (interprets, interpreted, interpreting), clarify (clarifies, clarified, clarifying), elaborate (elaborates, elaborated, elaborating), categorize (categorizes, categorized, categorizing), classify (classifies, classified, classifying), distinguish (distinguishes, distinguished, distinguishing), differentiate (differentiates, differentiated, differentiating), integrate (integrates, integrated, integrating), synthesize (synthesizes, synthesized, synthesizing), formulate (formulates, formulated, formulating), generalize (generalizes, generalized, generalizing), infer (infers, inferred, inferring)
 - `b2-words-digital-learning` 数字化学习 (12): e-learning, virtual, webinar (webinars), module (modules), interactive, self-paced, tutorial (tutorials), forum (forums), distraction (distractions), multitask (multitasks, multitasked, multitasking), bandwidth, hybrid
 - `b2-words-vocations` 志业 (12): vocational, profession (professions), occupation (occupations), apprenticeship (apprenticeships), aspire (aspires, aspired, aspiring), aspiration (aspirations), pursue (pursues, pursued, pursuing), fulfill (fulfills, fulfilled, fulfilling), devoted, rewarding, dedicated, vocation (vocations)
@@ -339,6 +343,7 @@
 - `b2-words-behavior` 习惯与行为 (10): misbehave (misbehaves, misbehaved, misbehaving), tendency (tendencies), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
 - `b2-words-memory-and-sleep` 记忆与睡眠 (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert, refreshed
 - `b2-words-bonds` 情感纽带 (12): bond (bonds), companionship, rapport, reconcile (reconciles, reconciled, reconciling), reconciliation, mutual, betray (betrays, betrayed, betraying), betrayal (betrayals), loyalty, jealousy, dependable, estranged
+- `b2-words-accompanying-and-appreciating` 陪伴和感激 (9): accompany (accompanies, accompanied, accompanying), accuse (accuses, accused, accusing), appreciate (appreciates, appreciated, appreciating), bless (blesses, blessed, blessing), dare (dares, dared, daring), devote (devotes, devoting), impress (impresses, impressed, impressing), participate (participates, participated, participating), encounter (encounters, encountered, encountering)
 - `b2-words-motivation` 动机 (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` 肢体语言 (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
 - `b2-words-bending-grabbing-and-staring` 弯腰、抓取和凝视 (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
@@ -375,6 +380,7 @@
 | `b2-words-kingdoms-and-the-past` | 词汇 | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | 词汇 | 1 | 无 |
 | `b2-words-politics` | 词汇 | 1 | 无 |
+| `b2-words-people-parties-and-power` | 词汇 | 1 | `b2-words-politics` |
 | `b2-words-social-issues` | 词汇 | 1 | 无 |
 | `b2-words-trends` | 词汇 | 1 | 无 |
 | `b2-words-generations` | 词汇 | 1 | 无 |
@@ -391,6 +397,7 @@
 | `b2-words-work-conditions` | 词汇 | 2 | 无 |
 | `b2-words-production` | 词汇 | 2 | 无 |
 | `b2-words-skills` | 词汇 | 2 | 无 |
+| `b2-words-boosting-and-strengthening` | 词汇 | 2 | `b2-words-skills` |
 | `b2-words-success` | 词汇 | 2 | 无 |
 | `b2-words-outstanding-and-superb` | 词汇 | 2 | `b2-words-success` |
 | `b2-words-linking-2` | 词汇 | 2 | 无 |
@@ -432,6 +439,7 @@
 | `b2-words-cause-and-effect` | 词汇 | 4 | 无 |
 | `b2-words-the-future` | 词汇 | 4 | 无 |
 | `b2-words-materials-2` | 词汇 | 4 | 无 |
+| `b2-words-inner-tight-and-loose` | 词汇 | 4 | `b2-words-materials-2` |
 | `b2-words-around-the-house` | 词汇 | 4 | `b2-words-materials-2` |
 | `b2-words-sewing-and-mending` | 词汇 | 4 | `b2-words-around-the-house` |
 | `b2-words-pipes-wires-and-nails` | 词汇 | 4 | `b2-words-around-the-house` |
@@ -462,6 +470,7 @@
 | `b2-words-teaching` | 词汇 | 6 | 无 |
 | `b2-words-growing-up` | 词汇 | 6 | 无 |
 | `b2-words-abstract-nouns` | 词汇 | 6 | 无 |
+| `b2-words-proof-clues-and-reality` | 词汇 | 6 | `b2-words-abstract-nouns` |
 | `b2-words-thinking-verbs` | 词汇 | 6 | 无 |
 | `b2-words-digital-learning` | 词汇 | 6 | 无 |
 | `b2-words-vocations` | 词汇 | 6 | 无 |
@@ -530,6 +539,7 @@
 | `b2-words-behavior` | 词汇 | 10 | 无 |
 | `b2-words-memory-and-sleep` | 词汇 | 10 | 无 |
 | `b2-words-bonds` | 词汇 | 10 | 无 |
+| `b2-words-accompanying-and-appreciating` | 词汇 | 10 | `b2-words-bonds` |
 | `b2-words-motivation` | 词汇 | 10 | 无 |
 | `b2-words-body-language` | 词汇 | 10 | 无 |
 | `b2-words-bending-grabbing-and-staring` | 词汇 | 10 | `b2-words-body-language` |
