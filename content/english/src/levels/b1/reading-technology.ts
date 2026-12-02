@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Technology in Our Lives: phones, drones, scams, data, robots, screens, codes and inventions.
+// The reading unit of the B1 theme Technology in Our Lives: phones, maps, data, robots, screens and inventions, and how they work.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -512,6 +512,57 @@ There is one danger, though. Thieves sometimes stick their own codes over real o
           [
             '"The code contains the same information more than once, so that the phone can repair the missing parts."',
             "二维码里同样的信息存了不止一次，手机能补上缺失的部分。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-technology-how-maps-on-your-phone-work",
+      title: ["How the Map on Your Phone Works", "手机地图是怎样工作的"],
+      body: `Not long ago, people who travelled to a new city carried paper maps, asked strangers for directions and often got lost. Today, most of us simply take out a phone, type the name of a place and follow the blue line. It feels easy, but a lot of technology is working together to make it happen.
+
+The first question is: where are you? Your phone answers it with the help of satellites. There are about thirty satellites going around the Earth for the system that most phones use, and each of them is always sending out a signal that says what time it is and where the satellite is. Your phone receives signals from at least four of them. Because the signals travel at a known speed, the phone can work out how far away each satellite is, and from these distances it can calculate your position, usually to within a few metres.
+
+In a city, tall towers can block the signals, so your phone also uses other information. It checks which wireless networks and phone towers are nearby, because their positions are already known. Inside a shopping centre or an underground station, this information is often more useful than the satellites.
+
+The second question is: how do you get where you want to go? The map company has collected information about every road: how long it is, how fast you can drive on it, and which way the traffic goes. When you ask for directions, a computer compares thousands of possible routes in less than a second and chooses the fastest one.
+
+Many apps also know about traffic jams. How? In part, from you. Millions of phones share their speed and position without giving their owners' names. If hundreds of phones on one road are suddenly moving very slowly, the system knows there is a jam and sends other drivers another way. So every time you use the map, you are also helping everyone else, and sharing a little information about yourself.`,
+      questions: [
+        [
+          ["How does your phone know how far away each satellite is?", "手机怎样知道每颗卫星有多远？"],
+          ["The signals travel at a known speed", "信号以已知的速度传播"],
+          [
+            ["Each satellite sends a picture of the phone", "每颗卫星都发送手机的照片"],
+            ["The phone measures the size of the satellite", "手机测量卫星的大小"],
+          ],
+          [
+            '"Because the signals travel at a known speed, the phone can work out how far away each satellite is."',
+            "因为信号的传播速度已知，手机就能算出每颗卫星有多远。",
+          ],
+        ],
+        [
+          ["Why does a phone use wireless networks in a city?", "在城市里，手机为什么要用无线网络？"],
+          ["Tall buildings can block the satellite signals", "高楼会挡住卫星信号"],
+          [
+            ["Satellites do not work above large cities", "卫星在大城市上空不工作"],
+            ["Wireless networks are cheaper than satellites", "无线网络比卫星便宜"],
+          ],
+          [
+            '"In a city, tall towers can block the signals, so your phone also uses other information."',
+            "在城市里，高楼会挡住信号，所以手机还会用别的线索。",
+          ],
+        ],
+        [
+          ["How do map apps learn about traffic jams?", "地图应用怎样得知交通堵塞？"],
+          ["From the speed and position of many phones", "通过许多手机的速度和位置"],
+          [
+            ["From the police, who call the company", "通过警察打电话给公司"],
+            ["From cameras on every road", "通过每条路上的摄像头"],
+          ],
+          [
+            '"Millions of phones share their speed and position ... If hundreds of phones on one road are suddenly moving very slowly, the system knows there is a jam."',
+            "数百万部手机共享速度和位置，如果一条路上几百部手机突然走得很慢，系统就知道堵车了。",
           ],
         ],
       ],

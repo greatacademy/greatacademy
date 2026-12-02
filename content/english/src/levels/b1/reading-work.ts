@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Work and Careers: first jobs, changing careers, shifts, companies, delivery work and retiring.
+// The reading unit of the B1 theme Work and Careers: finding, doing, changing and leaving work.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -511,6 +511,55 @@ In recent years, the government has asked the companies to give delivery workers
             '"The government has asked the companies to give delivery workers more time for each order and to make sure they are protected."',
             "政府要求公司给骑手每单更多时间，并确保他们受到保护。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-work-the-job-interview",
+      title: ["The Job Interview", "求职面试"],
+      body: `Li Na had applied for forty jobs since leaving university, and this was only her third interview. She arrived twenty minutes early, sat in the waiting room and read her notes for the last time. Her hands were cold, and she could hear her heart.
+
+The night before, she had followed the advice of an older friend who worked in a large company. "Learn everything you can about them," the friend had said. "What do they make? Who are their customers? What problems do they have? Then think of three stories from your own life that show what kind of worker you are." Li Na had chosen a story about organising a concert at university, a story about a summer job in a café, and a story about a mistake she had made and fixed.
+
+The interview began badly. The first question was one she had not expected: "Tell me about a time you disagreed with someone." For a moment, her mind went empty. Then she remembered the concert. She explained how she and another student had argued about the price of the tickets, how they had listened to each other and found an answer they both accepted. The two managers in front of her began to write notes.
+
+After that, things became easier. When they asked about her weak points, she did not say that she had none. She was honest and told them that she sometimes took on too much work, and she described how she had learned to plan her week more carefully. At the end, they asked if she had any questions. She had prepared two: one about training for new workers, and one about what the team hoped to achieve next year. One of the managers smiled.
+
+A week later, she got a phone call. They offered her the job. On her first day, one of the managers told her why they had chosen her. "Lots of people had better marks than you," she said. "But you had clearly done your homework, and you were honest about your mistakes. That is not common."`,
+      names: ["Li", "Na"],
+      questions: [
+        [
+          ["What did Li Na's friend advise her to do before the interview?", "李娜的朋友建议她面试前做什么？"],
+          ["Learn about the company and prepare stories from her own life", "了解这家公司，并准备自己经历中的故事"],
+          [
+            ["Practise answering questions in front of a mirror", "对着镜子练习回答问题"],
+            ["Ask for a higher salary than the other people", "要求比别人更高的工资"],
+          ],
+          [
+            '"Learn everything you can about them ... Then think of three stories from your own life."',
+            "尽量了解这家公司……再想三个自己经历中的故事。",
+          ],
+        ],
+        [
+          ["How did Li Na answer the question about her weak points?", "李娜怎样回答关于缺点的问题？"],
+          ["She was honest and said how she had improved", "她如实回答，并说了自己是怎样改进的"],
+          [
+            ["She said she had no weaknesses at all", "她说自己根本没有缺点"],
+            ["She changed the subject to the concert", "她把话题转到音乐会上"],
+          ],
+          [
+            '"She did not pretend to have none. She told them honestly that she sometimes took on too much work."',
+            "她没有假装没有缺点，而是如实说自己有时揽下太多工作。",
+          ],
+        ],
+        [
+          ["Why did the company choose Li Na?", "公司为什么选择了李娜？"],
+          ["She had prepared well and was honest about her mistakes", "她准备充分，并且坦诚面对自己的错误"],
+          [
+            ["She had the best marks of all the people they met", "她的成绩在所有面试者中最好"],
+            ["She had worked for the company before", "她以前在这家公司工作过"],
+          ],
+          ['"You had clearly done your homework, and you were honest about your mistakes."', "你显然做足了准备，而且坦诚面对自己的错误。"],
         ],
       ],
     }),

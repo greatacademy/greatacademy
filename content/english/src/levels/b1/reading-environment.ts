@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme The Environment: waste, the oceans, energy, wildlife, drought, deserts and taking action.
+// The reading unit of the B1 theme The Environment: waste, the oceans, energy, wildlife, water and land, and what people do to protect them.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -513,6 +513,56 @@ The Green Great Wall shows that people can change a whole landscape. It also sho
             '"In the driest areas, low bushes and grasses that need little water survive much better than tall trees."',
             "在最干旱的地方，需水少的低矮灌木和草比高大的树活得好得多。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-environment-the-return-of-the-wolves",
+      title: ["The Return of the Wolves", "狼的归来"],
+      body: `In 1995, a truck arrived in Yellowstone National Park in the United States. Inside were eight grey wolves from Canada. Wolves had once lived in the park, but by 1926 people had killed them all. For seventy years, there had been no wolves in Yellowstone at all. Now scientists wanted to see what would happen if they brought them back.
+
+What happened surprised almost everyone. Without wolves, the number of deer in the park had grown and grown. The deer ate the young trees and plants along the rivers, so very few trees could grow there. When the wolves returned, they hunted the deer. But they also changed the way the deer behaved. The deer began to stay away from open valleys and river banks, where they could easily be caught. In those places, trees started to grow again.
+
+As the trees grew, other animals came back. Birds built nests in them. Beavers, which need young trees for food and for building, returned to the rivers, and the small lakes behind their dams became homes for fish and frogs. The roots of the new trees held the river banks together, so less earth was washed into the water. Some scientists even say that the rivers themselves changed shape.
+
+Not everyone was happy, of course. Farmers near the park worried that wolves would kill their sheep and cows, and some animals were lost. Today the government pays farmers when this happens, and it helps them protect their animals with fences and dogs.
+
+Scientists still argue about how much of the change was caused by the wolves and how much by other things, such as dry weather. But the story of Yellowstone has changed the way many people think about nature. It shows that every animal plays a part, and that removing one of them can change a whole landscape. Several countries in Europe are now discussing whether to bring back their own wolves, bears and other large animals.`,
+      names: ["Yellowstone", "Canada", "United", "States"],
+      glossed: ["beavers", "dams"],
+      questions: [
+        [
+          ["What did the deer do after the wolves returned?", "狼回来后，鹿有什么变化？"],
+          ["They stayed away from open valleys and river banks", "它们远离开阔的山谷和河岸"],
+          [
+            ["They left the park and never came back", "它们离开公园，再也没有回来"],
+            ["They began to eat different kinds of plants", "它们开始吃别的植物"],
+          ],
+          [
+            '"The deer began to stay away from open valleys and river banks, where they could easily be caught."',
+            "鹿开始远离容易被捉住的开阔山谷和河岸。",
+          ],
+        ],
+        [
+          ["Why did beavers return to the rivers?", "河狸为什么回到了河边？"],
+          ["Young trees were growing there again", "那里又长出了小树"],
+          [
+            ["Scientists brought them from Canada with the wolves", "科学家把它们和狼一起从加拿大运来"],
+            ["The wolves hunted the fish that beavers fear", "狼捕食了河狸害怕的鱼"],
+          ],
+          [
+            '"Beavers, which need young trees for food and for building, returned to the rivers."',
+            "河狸需要小树作食物和建筑材料，于是回到了河边。",
+          ],
+        ],
+        [
+          ["How are farmers near the park helped today?", "如今公园附近的农民得到什么帮助？"],
+          ["They are paid when wolves kill their animals", "狼咬死他们的牲畜时，他们能得到补偿"],
+          [
+            ["They are allowed to hunt wolves at any time", "他们可以随时猎狼"],
+            ["They are given new land far from the park", "他们得到远离公园的新土地"],
+          ],
+          ['"Today the government pays farmers when this happens."', "现在有项目会在这种情况下给农民补偿。"],
         ],
       ],
     }),

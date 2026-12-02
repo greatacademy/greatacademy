@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Travel and Culture: customs, hostels, food, festivals, living abroad, languages and travel problems.
+// The reading unit of the B1 theme Travel and Culture: customs, festivals, food, travel and living between languages and countries.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -512,6 +512,56 @@ Whatever form it takes, the journey shows how much the holiday matters. As one y
           [
             '"Some parents now travel to the cities where their children live, instead of the other way round."',
             "有些父母现在去孩子居住的城市，而不是反过来。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-culture-the-dragon-boat-festival",
+      title: ["The Dragon Boat Festival", "端午节"],
+      body: `On the fifth day of the fifth month of the Chinese calendar, rivers and lakes across China fill with noise and colour. Long, narrow boats with the head of a dragon at the front and a tail at the back race through the water. On each boat, about twenty people row at the same time, while one person beats a large drum to keep them together. Crowds on the banks cheer as the boats race toward the finish.
+
+The Dragon Boat Festival is more than two thousand years old. The most popular story about its beginning is about a poet called Qu Yuan. He gave advice to a king, but the king did not listen to him and sent him away. Later, when he heard that the country had lost a war, he was so sad that he walked into a river. The local people loved him, and they went out in their boats to look for him. They beat drums and threw rice into the water so that the fish would eat the rice and not his body.
+
+Today, people still eat rice at the festival, but in a different form. Zongzi are made of sticky rice wrapped in large green leaves and tied with thin rope. In the north, people often fill them with sweet red beans or dates. In the south, they may have meat, eggs or other salty things inside. Families like to argue about which kind is best, and many make them together at home the day before.
+
+There are other customs, too. Some families hang plants over their doors, because they are believed to keep away illness. Children sometimes wear small bags of plants that smell sweet around their necks, or colourful rope around their arms.
+
+Dragon boat races have also spread far beyond China. Today, teams race in cities in Europe, North America and Australia, and there are international competitions. Many of the people who take part have no Chinese background at all. They simply enjoy the teamwork, the exercise and the sound of the drum on the water.`,
+      names: ["Qu", "Yuan", "Zongzi", "Australia"],
+      glossed: ["sticky"],
+      questions: [
+        [
+          ["What does the person with the drum do?", "打鼓的人起什么作用？"],
+          ["Keeps the people who are rowing together", "让划船的人动作一致"],
+          [
+            ["Tells the crowd which boat is winning", "告诉观众哪条船领先"],
+            ["Steers the boat towards the finish", "把船驾向终点"],
+          ],
+          ['"One person beats a large drum to keep them together."', "一个人敲大鼓，让大家动作一致。"],
+        ],
+        [
+          ["Why did people throw rice into the river, according to the story?", "根据传说，人们为什么把米扔进河里？"],
+          ["So that the fish would eat the rice and not the poet's body", "让鱼吃米，而不去吃诗人的身体"],
+          [
+            ["To thank the river for a good harvest", "感谢河流带来丰收"],
+            ["To feed the people in the dragon boats", "给龙舟上的人吃"],
+          ],
+          [
+            '"They ... threw rice into the water so that the fish would eat the rice and not his body."',
+            "他们把米扔进水里，让鱼吃米而不吃他的身体。",
+          ],
+        ],
+        [
+          ["Why do many people outside China take part in dragon boat racing?", "为什么许多中国以外的人参加龙舟比赛？"],
+          ["They enjoy the teamwork and the exercise", "他们喜欢团队合作和锻炼"],
+          [
+            ["They want to learn about Qu Yuan's poems", "他们想了解屈原的诗"],
+            ["They have all lived in China for many years", "他们都在中国住了很多年"],
+          ],
+          [
+            '"They simply enjoy the teamwork, the exercise and the sound of the drum on the water."',
+            "他们只是喜欢团队合作、锻炼和水上的鼓声。",
           ],
         ],
       ],

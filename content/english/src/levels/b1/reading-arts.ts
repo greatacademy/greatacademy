@@ -1,5 +1,4 @@
-// The reading unit of the B1 theme Arts and Entertainment: painting, music, theatre, writing, the circus, opera
-// and fame.
+// The reading unit of the B1 theme Arts and Entertainment: painting, music, theatre, writing and performance, and the people who make them.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -523,6 +522,59 @@ Today, Peking opera faces appear far beyond the stage. You can see them on T-shi
           [
             '"They... add the lines around the eyes, nose and mouth, which show the feelings of the character."',
             "演员会在眼、鼻、口周围画上线条，表现人物的情感。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-arts-the-woman-who-painted-flowers",
+      title: ["The Woman Who Painted Flowers", "画花的女画家"],
+      body: `Georgia O'Keeffe was born on a farm in the United States in 1887. From an early age, she knew she wanted to be an artist, which was not a common dream for a girl at that time. She studied art in Chicago and New York, where she learned to paint in the traditional way, copying the style of famous European painters. But she was not happy with her work. It did not feel like her own.
+
+When she was twenty-seven, she made a brave decision. She put away all her old pictures and started again, using only a pencil, black on white. She wanted to find out what she could make if she followed her own feelings instead of the rules of her teachers. The pictures she drew were simple and strange. A friend showed them to a famous photographer who ran a gallery in New York, and he decided to show them. Later, the two of them married.
+
+O'Keeffe became most famous for her pictures of flowers. But they were not like the flowers that other artists painted. She made them huge, so that a single flower filled the whole canvas. "Nobody sees a flower, really," she once said. "It is so small, and we haven't time." By making the flowers huge, she made busy people in the city stop and look carefully.
+
+Later in her life, she fell in love with the desert of New Mexico. She bought a house there and painted the red hills, the wide sky and the white bones of animals that she found on her walks. She lived there for more than forty years, working almost until she died at the age of ninety-eight. In her last years, when her eyes became weak, she continued to make art with clay, with the help of an assistant.
+
+Today, her pictures hang in many great museums around the world, and there is a museum in New Mexico just for her work. Many young artists, especially women, see her as an example of someone who had the courage to find her own way.`,
+      names: ["Georgia", "O'Keeffe", "Chicago", "New", "York", "Mexico", "United", "States"],
+      glossed: ["clay", "photographer"],
+      questions: [
+        [
+          ["Why did O'Keeffe put away her old pictures at twenty-seven?", "欧姬芙为什么在二十七岁时把旧作收了起来？"],
+          ["She wanted to follow her own feelings instead of her teachers' rules", "她想遵循自己的感受，而不是老师的规则"],
+          [
+            ["Nobody wanted to buy them", "没有人愿意买"],
+            ["Her teachers told her that they were too modern", "老师说她的画太现代"],
+          ],
+          [
+            '"She wanted to find out what she could make if she followed her own feelings instead of the rules of her teachers."',
+            "她想看看如果遵循自己的感受而不是老师的规则，能画出什么。",
+          ],
+        ],
+        [
+          ["Why did O'Keeffe paint flowers so large?", "欧姬芙为什么把花画得那么大？"],
+          ["To make busy people stop and look closely", "让忙碌的人停下来仔细看"],
+          [
+            ["Because she could not see small things well", "因为她看不清小东西"],
+            ["Because large pictures were cheaper to sell", "因为大幅画卖得便宜"],
+          ],
+          [
+            '"By making the flowers huge, she made busy people in the city stop and look carefully."',
+            "她把花画得巨大，迫使城里忙碌的人停下来仔细看。",
+          ],
+        ],
+        [
+          ["What did O'Keeffe do when her eyes became weak?", "欧姬芙视力衰退后做了什么？"],
+          ["She made art with clay with the help of an assistant", "在助手帮助下用黏土创作"],
+          [
+            ["She stopped working and left New Mexico", "她停止创作，离开了新墨西哥"],
+            ["She taught painting to young women", "她教年轻女性画画"],
+          ],
+          [
+            '"When her eyes became weak, she continued to make art with clay, with the help of an assistant."',
+            "她视力衰退后，在助手帮助下继续用黏土创作。",
           ],
         ],
       ],

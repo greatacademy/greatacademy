@@ -1,5 +1,4 @@
-// The reading unit of the B1 theme Cities and Transport: how people live, travel and build in cities, from
-// skyscrapers and rents to bike lanes, night buses and fast trains.
+// The reading unit of the B1 theme Cities and Transport: how people live, travel and build in cities, and the problems cities face.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -504,6 +503,58 @@ The network has also been expensive, and some lines in quiet areas carry few pas
           [
             '"Much of the track stands on long bridges, which keep it straight and level, so the trains can travel fast without shaking."',
             "很多轨道建在长桥上，保持笔直平整，火车可以又快又稳地行驶。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-cities-the-city-that-sinks",
+      title: ["The City That Is Sinking", "正在下沉的城市"],
+      body: `Every year, the ground under some of the largest cities in the world goes down a little. In some places it is so little that nobody notices. But in others, it is much more. Parts of Jakarta, the capital of Indonesia, have been going down by up to a quarter of a metre a year. Some streets that were once dry now flood every time the sea is high.
+
+Why is this happening? One reason is that cities are very heavy. Millions of tons of houses, towers, roads and bridges press down on the soil below. But the main reason is water. Many cities do not have enough clean water from rivers, so people and factories dig deep holes and take water up from under the ground. When this water is removed, the soil and sand that held it press together, and the land above goes down. Once this has happened, the ground cannot rise again.
+
+The problem is made worse by the rising sea. Many of these cities are on the coast, and as the oceans become warmer, the sea level is slowly going up. A city that goes down while the sea goes up is in serious danger.
+
+Cities are trying different answers. Some have built walls along the coast to keep the sea out, but walls are expensive and do not solve the problem below. A better answer for the future is to stop taking water from under the ground. Tokyo had a very serious problem in the twentieth century, but after the city made strict rules about digging for water and brought in water from rivers and lakes, the problem almost stopped. Shanghai has done something similar, and it even puts water back into the ground in some places.
+
+Indonesia has chosen a very different answer: it has begun building a new capital city on another island, hundreds of kilometres away. Millions of people will still live there. But its story is a warning to other cities about what can happen when we take too much from the ground beneath our feet.`,
+      names: ["Jakarta", "Indonesia", "Tokyo", "Shanghai"],
+      questions: [
+        [
+          ["What is the main reason why many cities are going down?", "许多城市下沉的主要原因是什么？"],
+          ["Water is taken up from under the ground", "地下水被抽了上来"],
+          [
+            ["The buildings are too old and weak", "建筑太旧太脆弱"],
+            ["Too many people walk on the streets", "走在街上的人太多"],
+          ],
+          [
+            '"The main reason is water ... When this water is removed ... the land above sinks."',
+            "主要原因是水，抽走地下水后，上面的土地就会下沉。",
+          ],
+        ],
+        [
+          ["How did Tokyo almost stop the problem?", "东京是怎样基本止住下沉的？"],
+          ["It made strict rules about digging for water and used water from rivers and lakes", "严格管理水井，改用河湖的水"],
+          [
+            ["It built a high wall around the whole city", "在全城周围修了高墙"],
+            ["It moved its government to another island", "把政府迁到了另一个岛"],
+          ],
+          [
+            '"After the city made strict rules about digging for water and brought in water from rivers and lakes, the problem almost stopped."',
+            "东京严格管理水井，并引入河湖之水后，下沉基本停止了。",
+          ],
+        ],
+        [
+          ["What has Indonesia decided to do?", "印度尼西亚决定怎么做？"],
+          ["Build a new capital on another island", "在另一个岛上建新首都"],
+          [
+            ["Move all the people out of Jakarta", "把所有人迁出雅加达"],
+            ["Pump sea water into the ground", "把海水抽到地下"],
+          ],
+          [
+            '"It has begun building a new capital city on another island, hundreds of kilometres away."',
+            "它已经开始在几百公里外的另一个岛上建设新首都。",
           ],
         ],
       ],

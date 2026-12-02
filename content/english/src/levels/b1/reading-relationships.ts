@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Relationships: brothers and sisters, saying sorry, friends, a new school, shyness, twins and chores.
+// The reading unit of the B1 theme Relationships: families, friends, classmates and the generations, and how people get along.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -506,6 +506,65 @@ A few months later, a new boy joined the class. Lily remembered how she had felt
             ["He was her cousin from her old city", "他是她老家的表哥"],
           ],
           ['"Lily remembered how she had felt on her first day."', "莉莉想起了自己第一天的感受。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-relationships-a-letter-to-my-grandfather",
+      title: ["A Letter to My Grandfather", "给爷爷的一封信"],
+      body: `Dear Grandpa,
+
+It has been three months since we moved to the city, and I still have not written you a real letter. I am sorry. We talk on the phone every Sunday, but it is hard to say important things on the phone when Mom and Dad are listening and the line keeps breaking. So I am writing this letter instead, with a pen, the way you taught me.
+
+I miss the village more than I expected. I miss the sound of the chickens in the morning and the smell of your cooking. Most of all, I miss our walks to the river after dinner, when you told me stories about your life. At the time, I did not always listen carefully. I thought there would always be another evening. Now I wish I had written them down.
+
+Do you remember the story about the winter when you were twelve, and the snow was so deep that you had to walk to school behind your father, putting your feet in his footprints? I told that story to my class last week, when the teacher asked us to talk about a person we admire. Everyone was quiet while I spoke. After that, a girl asked me if you had more stories like that. I said you had hundreds.
+
+So I have an idea. When we come to visit in the summer holidays, could you tell me your stories again? This time I will record them on my phone, and later I will write them down in a book. Then my children, and their children, will be able to read them too. I think they are too good to be lost.
+
+School here is fine. The work is harder than before, and the classes are bigger, but I have made two friends. One of them plays chess, so I am finally using everything you taught me. I have not lost a game yet.
+
+Please look after yourself, and do not work too hard in the garden. I will see you in July.
+
+With love,
+Xiao Ming`,
+      names: ["Xiao", "Ming"],
+      questions: [
+        [
+          ["Why did Xiao Ming decide to write a letter?", "小明为什么决定写信？"],
+          ["It is hard to say important things on the phone", "在电话里很难说重要的事"],
+          [
+            ["His grandfather does not have a phone", "爷爷没有电话"],
+            ["His teacher asked the class to write letters", "老师让全班写信"],
+          ],
+          [
+            '"It is hard to say important things on the phone when Mom and Dad are listening and the line keeps breaking."',
+            "爸妈在旁边听，线路又总是断，在电话里很难说重要的事。",
+          ],
+        ],
+        [
+          ["What happened when Xiao Ming told his grandfather's story at school?", "小明在学校讲了爷爷的故事后发生了什么？"],
+          ["The class listened quietly and a girl asked for more stories", "全班安静地听，一个女孩想听更多故事"],
+          [
+            ["The teacher said the story could not be true", "老师说这个故事不可能是真的"],
+            ["Nobody was interested because it was too long", "故事太长，没人感兴趣"],
+          ],
+          [
+            '"Everyone was quiet while I spoke. After that, a girl asked me if you had more stories like that."',
+            "我讲的时候大家都很安静，后来一个女孩问我爷爷是否还有这样的故事。",
+          ],
+        ],
+        [
+          ["What does Xiao Ming plan to do in the summer?", "小明打算暑假做什么？"],
+          ["Record his grandfather's stories and write them in a book", "把爷爷的故事录下来，再写成一本书"],
+          [
+            ["Teach his grandfather to play chess", "教爷爷下棋"],
+            ["Help his grandfather move to the city", "帮爷爷搬到城里"],
+          ],
+          [
+            '"This time I will record them on my phone, and later I will write them down in a book."',
+            "这次我要用手机录下来，以后写成一本书。",
+          ],
         ],
       ],
     }),

@@ -1,5 +1,4 @@
-// The reading unit of the B1 theme Science and Discovery: discoveries and how the world works, from the
-// telescope and penicillin to genes, sound and the colour of the sky.
+// The reading unit of the B1 theme Science and Discovery: discoveries and how the world works, in the sky, the body and the lab.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -510,6 +509,55 @@ The same science explains why the sky on Mars, which has very different air, loo
           [
             '"Its light must travel through much more air to reach us. On the way, most of the blue light is scattered away."',
             "光要穿过多得多的空气才能到达我们，途中大部分蓝光被散射掉了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-science-why-we-yawn",
+      title: ["Why Do We Yawn?", "我们为什么打哈欠？"],
+      body: `You open your mouth wide, breathe in deep, and then breathe out slowly. A yawn takes about six seconds, and almost everyone does it several times a day. Babies yawn even before they are born. Dogs, cats, fish and birds yawn, too. Yet scientists still do not completely agree about why we do it.
+
+For many years, the most popular explanation was that we yawn because we need more oxygen. When we are tired or bored, we breathe more slowly, so perhaps the body takes a big breath to get more air. It sounds reasonable, but experiments have not supported it. In one study, people breathed air with extra oxygen, and they did not yawn less. Others breathed air with less oxygen, and they did not yawn more.
+
+A newer idea is that yawning makes the brain cooler. Like a computer, the brain works best at a certain temperature. When we yawn, we take in a large amount of air, and the movement of the mouth sends more blood to the head. Some studies have found that people yawn more when the air is a little warm than when it is very hot or cold, which agrees with this explanation.
+
+Perhaps the most interesting thing about yawning is that it spreads. When you see someone yawn, or even read about yawning, you often want to yawn yourself. Are you yawning now? Scientists think this has something to do with empathy, our ability to understand what other people feel. People are more likely to catch a yawn from a family member or a close friend than from a stranger. Young children under four do not usually catch yawns, perhaps because this ability is still developing.
+
+Some animals catch yawns too, including dogs and some monkeys. Dogs can even catch yawns from their owners. So the next time you yawn in a meeting, you can explain that you are not bored. Your brain is simply getting cooler, and you are being a good friend.`,
+      glossed: ["yawn", "yawns", "yawning", "empathy"],
+      questions: [
+        [
+          ["What did experiments show about yawning and oxygen?", "实验对打哈欠和氧气的关系有什么发现？"],
+          ["Changing the amount of oxygen did not change how much people yawned", "改变氧气多少并不改变打哈欠的次数"],
+          [
+            ["People with less oxygen yawned much more", "氧气少的人打哈欠多得多"],
+            ["Extra oxygen stopped people from yawning", "额外的氧气让人不再打哈欠"],
+          ],
+          [
+            'People with extra oxygen "did not yawn less", and people with less oxygen "did not yawn more".',
+            "氧气多的人没少打哈欠，氧气少的人也没多打。",
+          ],
+        ],
+        [
+          ["According to the newer idea, what does yawning do?", "根据较新的观点，打哈欠有什么作用？"],
+          ["It makes the brain cooler", "给大脑降温"],
+          [
+            ["It wakes up the stomach", "唤醒胃"],
+            ["It cleans the air in the lungs", "清洁肺里的空气"],
+          ],
+          ['"A newer idea is that yawning makes the brain cooler."', "较新的观点认为，打哈欠可以给大脑降温。"],
+        ],
+        [
+          ["From whom are people most likely to catch a yawn?", "人们最容易被谁传染打哈欠？"],
+          ["A family member or a close friend", "家人或好朋友"],
+          [
+            ["A stranger on a train", "火车上的陌生人"],
+            ["A young child under four", "四岁以下的小孩"],
+          ],
+          [
+            '"People are more likely to catch a yawn from a family member or a close friend than from a stranger."',
+            "比起陌生人，人们更容易被家人或好朋友传染打哈欠。",
           ],
         ],
       ],

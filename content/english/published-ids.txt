@@ -2536,6 +2536,7 @@ passage b1-arts-learning-the-violin-as-an-adult
 passage b1-arts-the-faces-of-peking-opera
 passage b1-arts-the-painting-in-the-attic
 passage b1-arts-the-street-artist
+passage b1-arts-the-woman-who-painted-flowers
 passage b1-arts-why-we-love-sad-songs
 passage b1-cities-a-tunnel-under-the-river
 passage b1-cities-cities-without-cars
@@ -2543,6 +2544,7 @@ passage b1-cities-from-the-country-to-the-city
 passage b1-cities-life-in-a-skyscraper
 passage b1-cities-parks-in-the-sky
 passage b1-cities-the-bike-lanes
+passage b1-cities-the-city-that-sinks
 passage b1-cities-the-high-speed-train
 passage b1-cities-the-night-bus
 passage b1-cities-why-rents-are-rising
@@ -2552,6 +2554,7 @@ passage b1-culture-homesick-in-a-new-country
 passage b1-culture-learning-to-use-chopsticks
 passage b1-culture-table-manners-around-the-world
 passage b1-culture-the-biggest-journey-home
+passage b1-culture-the-dragon-boat-festival
 passage b1-culture-the-festival-i-didnt-understand
 passage b1-culture-when-the-flight-was-canceled
 passage b1-culture-why-tipping-differs
@@ -2560,6 +2563,7 @@ passage b1-education-a-school-without-exams
 passage b1-education-curious-minds
 passage b1-education-how-to-revise-for-a-test
 passage b1-education-learning-a-language-at-sixty
+passage b1-education-learning-by-teaching
 passage b1-education-life-in-a-dormitory
 passage b1-education-the-scholarship-letter
 passage b1-education-two-ways-to-learn-math
@@ -2572,12 +2576,14 @@ passage b1-environment-plastic-in-the-ocean
 passage b1-environment-saving-the-pandas
 passage b1-environment-the-coral-reef-in-danger
 passage b1-environment-the-petition-that-changed-a-law
+passage b1-environment-the-return-of-the-wolves
 passage b1-environment-where-our-trash-goes
 passage b1-health-a-day-in-a-hospital-ward
 passage b1-health-allergies-on-the-rise
 passage b1-health-how-vaccines-work
 passage b1-health-small-habits-big-changes
 passage b1-health-stress-and-the-body
+passage b1-health-the-power-of-walking
 passage b1-health-the-truth-about-sugar
 passage b1-health-training-for-a-first-marathon
 passage b1-health-why-we-need-sleep-and-naps
@@ -2587,6 +2593,7 @@ passage b1-media-can-we-trust-what-we-read
 passage b1-media-fake-photos
 passage b1-media-how-a-newspaper-is-made
 passage b1-media-the-podcast-that-started-in-a-bedroom
+passage b1-media-the-power-of-a-photograph
 passage b1-media-the-rise-of-podcasts
 passage b1-media-the-witness
 passage b1-media-voting-for-the-first-time
@@ -2596,10 +2603,12 @@ passage b1-money-how-interest-works
 passage b1-money-paying-with-a-phone
 passage b1-money-saving-or-spending
 passage b1-money-second-hand-is-the-new-new
+passage b1-money-the-first-budget
 passage b1-money-the-parcel-that-never-came
 passage b1-money-the-true-cost-of-cheap-clothes
 passage b1-money-why-we-buy-what-we-dont-need
 passage b1-money-your-first-bank-account
+passage b1-relationships-a-letter-to-my-grandfather
 passage b1-relationships-arguing-well
 passage b1-relationships-brothers-and-sisters
 passage b1-relationships-chores-and-pocket-money
@@ -2618,9 +2627,11 @@ passage b1-science-the-speed-of-sound
 passage b1-science-the-telescope
 passage b1-science-why-the-sky-has-layers
 passage b1-science-why-the-sky-is-blue
+passage b1-science-why-we-yawn
 passage b1-technology-a-week-without-a-smartphone
 passage b1-technology-how-a-qr-code-works
 passage b1-technology-how-drones-deliver
+passage b1-technology-how-maps-on-your-phone-work
 passage b1-technology-inventing-the-headphone
 passage b1-technology-teenagers-and-screen-time
 passage b1-technology-the-day-the-internet-stopped
@@ -2631,6 +2642,7 @@ passage b1-work-a-company-that-grew-from-a-garage
 passage b1-work-a-day-on-two-wheels
 passage b1-work-retiring-at-fifty
 passage b1-work-the-first-day-at-a-new-job
+passage b1-work-the-job-interview
 passage b1-work-the-plumber-who-became-a-boss
 passage b1-work-what-employers-look-for
 passage b1-work-why-people-change-careers

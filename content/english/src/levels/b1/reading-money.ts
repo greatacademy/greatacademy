@@ -1,5 +1,4 @@
-// The reading unit of the B1 theme Money and Consumers: earning, saving, spending and paying, from a first bank
-// account and interest to paying by phone, charity and the cost of cheap clothes.
+// The reading unit of the B1 theme Money and Consumers: earning, saving, spending and paying, and what things really cost.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -496,6 +495,56 @@ For these reasons, many countries say that shops must still accept cash. In Chin
           [
             '"Many countries say that shops must still accept cash." The central bank of China has said shops must not refuse it.',
             "许多国家规定商店仍须收现金，中国央行也提醒商店不得拒收。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-money-the-first-budget",
+      title: ["My First Budget", "我的第一份预算"],
+      body: `When I started university, I had more money in my bank account than ever before. My parents had given me enough for the whole term, and I also had a small amount from the university. For the first time in my life, nobody was telling me what to buy. It felt wonderful. Six weeks later, I had almost nothing left.
+
+I am still not sure exactly where it all went. There were meals in restaurants with new friends, a new phone case, concert tickets, taxis home late at night and dozens of coffees. None of these things was very expensive, but together they added up to a shocking amount. I had to call my parents and ask for help, and I felt embarrassed.
+
+My mother did not just send money. She sent me a simple plan, and it changed the way I think about spending. First, she said, write down everything you must pay for each month: rent, bills, travel and food. These come first. Then decide how much you want to save, even if it is only a little, and move that money to a second account on the day you receive it. Whatever is left is the money you can spend on fun.
+
+The second part of her advice was to write down everything I spent for one month. I discovered that I was spending more on coffee than on books, and more on taxis than on train tickets. Seeing the numbers on paper was a shock, and it made me change my habits much faster than any warning.
+
+I made a few simple rules. I cooked at home with friends instead of eating out every night. I bought a cup and made my own coffee. I walked home with other students instead of taking a taxi.
+
+At the end of the year, I had not only lived on my money, I had saved enough for a short trip in the summer. It was the best holiday I have ever had, because I had paid for it myself.`,
+      questions: [
+        [
+          ["What happened in the writer's first six weeks at university?", "作者上大学的头六周发生了什么？"],
+          ["The writer spent almost all of the money", "作者几乎把钱花光了"],
+          [
+            ["The writer lost a bank card", "作者丢了银行卡"],
+            ["The writer found a job in a restaurant", "作者在饭店找了份工作"],
+          ],
+          ['"Six weeks later, I had almost nothing left."', "六周以后，我几乎一分钱都不剩了。"],
+        ],
+        [
+          ["According to the mother's plan, what should come first?", "按照母亲的计划，什么应该放在第一位？"],
+          ["Rent, bills, travel and food", "房租、账单、交通和伙食"],
+          [
+            ["Concerts and meals with friends", "音乐会和与朋友聚餐"],
+            ["Savings for a summer holiday", "为暑假旅行存钱"],
+          ],
+          [
+            '"Write down everything you must pay for each month: rent, bills, travel and food. These come first."',
+            "写下每月必须支付的项目：房租、账单、交通和伙食，这些放在第一位。",
+          ],
+        ],
+        [
+          ["Why did writing down every purchase help the writer?", "记下每笔开支为什么对作者有帮助？"],
+          ["Seeing the numbers made the writer change habits quickly", "看到这些数字使作者很快改变了习惯"],
+          [
+            ["The bank paid the writer for keeping a record", "银行因为作者做记录而给钱"],
+            ["It showed that the writer was spending too little on fun", "它表明作者花在娱乐上的钱太少"],
+          ],
+          [
+            '"Seeing the numbers on paper was a shock, and it made me change my habits much faster than any warning."',
+            "在纸上看到这些数字让人震惊，比任何警告都更快地让我改了习惯。",
           ],
         ],
       ],

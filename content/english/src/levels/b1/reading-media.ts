@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Media and News: how news is made, fake photos, headlines, podcasts, trust, crime and elections.
+// The reading unit of the B1 theme Media and News: how news, photos and podcasts are made, and whether we can trust them.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -505,6 +505,55 @@ Used carefully, podcasts can be a great way to learn. Many language students lis
             '"Because no one checks what is said before it is published, some podcasts spread false information."',
             "由于发布前没人检查内容，有些播客会传播虚假信息。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-media-the-power-of-a-photograph",
+      title: ["The Power of a Photographgraph", "一张照片的力量"],
+      body: `Some photos are seen once and then forgotten. Others travel around the world in a few hours and people remember them for years. Why do some pictures have so much power?
+
+Part of the answer is that a photo can show in a second what a long article needs pages to explain. A report about a flood may give the number of homes that were lost and the amount of money needed to repair the damage. These facts are important, but many people forget them quickly. A single photo of a family standing on the roof of their house, with water all around them, makes the story real. We see faces, and we feel something.
+
+Because pictures have so much power, they can also change what happens next. After certain photos appeared in newspapers, people gave large amounts of money to help, and governments changed their plans. Photographers who work in dangerous places often say that this is why they do their job: they want the world to see what is happening and to act.
+
+But the power of a photo also brings difficult questions. Is it right to take a picture of a person who is hurt or crying? Should the photographer help instead? Many photographers have had to make these choices, and some have been strongly criticised for their decisions. Editors must also decide which pictures to publish. A photo that shows too much blood may upset people, but a photo that hides the truth may give them the wrong idea.
+
+Today, almost everyone has a camera in their pocket, and some of the most important pictures of recent years were taken by ordinary people, not by photographers. This means that more events are recorded than ever before. It also means that we need to ask more questions about every picture we see. Who took it? When and where? Has it been changed? A photo can tell the truth, but it can also be used to tell a lie.`,
+      glossed: ["photographer", "photographers"],
+      questions: [
+        [
+          ["Why can a photograph sometimes be more powerful than an article?", "为什么一张照片有时比一篇文章更有力量？"],
+          ["It makes a story feel real in a second", "它能在一瞬间让故事变得真实"],
+          [
+            ["It contains more facts than an article", "它比文章包含更多事实"],
+            ["It is always more accurate than words", "它总是比文字更准确"],
+          ],
+          [
+            '"A single photograph ... makes the story real. We see faces, and we feel something."',
+            "一张照片就能让故事变得真实，我们看到面孔，产生感受。",
+          ],
+        ],
+        [
+          ["What difficult question do photographers face?", "摄影师面临什么难题？"],
+          ["Whether to take a picture or help a person who is hurt", "是拍照还是去帮助受伤的人"],
+          [
+            ["Whether to sell their pictures to newspapers", "是否把照片卖给报纸"],
+            ["Whether to use an old camera or a new one", "用旧相机还是新相机"],
+          ],
+          [
+            '"Is it right to take a picture of a person who is hurt or crying? Should the photographer help instead?"',
+            "给受伤或哭泣的人拍照对吗？摄影师是不是应该去帮忙？",
+          ],
+        ],
+        [
+          ["According to the writer, what should we do now that everyone has a camera?", "作者认为，现在人人都有相机，我们应该怎样做？"],
+          ["Ask more questions about every picture we see", "对看到的每张照片多提问题"],
+          [
+            ["Stop sharing pictures with our friends", "不再和朋友分享照片"],
+            ["Only trust pictures taken by professionals", "只相信专业摄影师拍的照片"],
+          ],
+          ['"We need to ask more questions about every picture we see."', "我们需要对看到的每张照片多提一些问题。"],
         ],
       ],
     }),

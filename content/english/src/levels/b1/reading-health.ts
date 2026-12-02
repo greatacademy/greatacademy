@@ -506,5 +506,54 @@ The best drink is just water. Sweet drinks contain water too, but they also cont
         ],
       ],
     }),
+    passage({
+      id: "b1-health-the-power-of-walking",
+      title: ["The Power of Walking", "步行的力量"],
+      body: `When people decide to get fit, they often buy expensive running shoes, join a gym or sign up for a dance class. Many of them give up after a few weeks. But one of the best types of exercise costs nothing, needs no special clothes and can be done almost anywhere: walking.
+
+Doctors have known for a long time that walking is good for the heart. A walk of thirty minutes on most days of the week reduces the risk of heart disease and helps to control weight. More recent research has found other benefits. People who walk regularly tend to sleep better, and their bones and muscles stay stronger as they get older. Walking also seems to help the brain. In one study, older adults who walked three times a week for a year actually increased the size of the part of the brain that is important for memory.
+
+Walking is good for the mind, too. Many people say that a short walk is the best way to calm down after an argument or a hard day. Some of the most famous writers and scientists walked every day, because they found that new ideas came to them while they were moving. If you walk in a park or by the sea, the effect is even stronger. Being close to trees and water seems to lower stress.
+
+How much should you walk? You may have heard that everyone should take ten thousand steps a day. In fact, this number first appeared in an advertisement for a machine that counted steps, in Japan in 1965. Scientists now say that the benefits begin well below that. Even four thousand steps a day is much better than sitting still, and each extra thousand steps helps a little more.
+
+The easiest way to walk more is to make it part of your day. Get off the bus one stop early. Take the stairs instead of the lift. Walk to the shop instead of driving. Small changes like these are easy to keep, and over a year, they add up to hundreds of kilometres.`,
+      names: ["Japan"],
+      questions: [
+        [
+          ["What did one study find about older adults who walked regularly?", "一项研究对经常步行的老年人有什么发现？"],
+          ["A part of the brain important for memory grew larger", "大脑中对记忆很重要的部分变大了"],
+          [
+            ["They needed less sleep than before", "他们比以前需要更少的睡眠"],
+            ["They lost all their extra weight in a year", "他们一年内减掉了全部多余体重"],
+          ],
+          [
+            'They "actually increased the size of the part of the brain that is important for memory."',
+            "他们大脑中对记忆很重要的部分真的变大了。",
+          ],
+        ],
+        [
+          ["Where did the number of ten thousand steps come from?", "一万步这个数字是从哪里来的？"],
+          ["An advertisement for a step counter", "一则计步器广告"],
+          [
+            ["A study by doctors in a large hospital", "一家大医院医生做的研究"],
+            ["A famous writer who walked every day", "一位每天散步的著名作家"],
+          ],
+          [
+            '"This number first appeared in an advertisement for a machine that counted steps, in Japan in 1965."',
+            "这个数字最早出现在二十世纪六十年代日本的一则计步器广告里。",
+          ],
+        ],
+        [
+          ["What is the writer's advice for walking more?", "作者对多走路有什么建议？"],
+          ["Make small changes to your daily life", "在日常生活中做些小改变"],
+          [
+            ["Buy good shoes and join a walking club", "买双好鞋，加入步行俱乐部"],
+            ["Walk ten thousand steps at the weekend", "周末走一万步"],
+          ],
+          ['"The easiest way to walk more is to make it part of your day."', "多走路最简单的办法是把它变成日常生活的一部分。"],
+        ],
+      ],
+    }),
   ],
 };

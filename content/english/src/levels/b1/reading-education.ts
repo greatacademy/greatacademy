@@ -495,5 +495,51 @@ As one teacher puts it, "The forest is the best classroom I know. It changes eve
         ],
       ],
     }),
+    passage({
+      id: "b1-education-learning-by-teaching",
+      title: ["Learning by Teaching", "在教中学"],
+      body: `Imagine you have a test next week. You could read your notes again and again, or you could try something different: explain the lesson to a friend, a younger brother or even your cat. Many teachers now believe that the second way is much better. They call it "learning by teaching".
+
+The idea is very old. More than two thousand years ago, a writer in ancient Rome said that people learn while they teach. Modern research agrees with him. In one study, two groups of students read the same text about science. The first group were told that they would take a test on it. The second group were told that they would have to teach it to other students. In the end, nobody taught anything, and both groups took the same test. But the second group did better, simply because they had expected to teach.
+
+Why does it work? When you plan to explain something, you read in a different way. You look for the main points, you put them in order, and you think about the questions other people might ask. When you actually explain it, you quickly discover the parts you do not really understand. You might start a sentence and then stop, because you suddenly realise that you cannot finish it. That moment is useful: it shows you exactly what to study next.
+
+Some schools have turned this idea into a system. Older students help younger ones with reading or math once a week. The younger students get extra attention, and the older ones often learn as much as the children they are helping.
+
+You do not need a classroom to try it. After you finish a chapter, close the book and explain it out loud in your own words, as if to a person who has never heard of it. If you get stuck, open the book again and find the answer. It may feel strange at first, but it is one of the best ways to make knowledge stay in your head.`,
+      names: ["Rome"],
+      questions: [
+        [
+          ["In the study, which group did better on the test?", "在那项研究中，哪一组考得更好？"],
+          ["The students who expected to teach the text", "以为要讲授课文的学生"],
+          [
+            ["The students who read the text twice", "把课文读了两遍的学生"],
+            ["The students who actually taught other students", "真的给别的学生讲了课的学生"],
+          ],
+          [
+            'Nobody taught anything, but "the second group did better, simply because they had expected to teach."',
+            "其实没人真讲课，但第二组考得更好，只因为他们以为要讲。",
+          ],
+        ],
+        [
+          ["Why is the moment when you cannot finish a sentence useful?", "为什么说不出完整句子的那一刻有用？"],
+          ["It shows you what you need to study next", "它告诉你接下来该学什么"],
+          [
+            ["It makes the listener ask more questions", "它让听的人提出更多问题"],
+            ["It proves that you have studied enough", "它证明你已经学够了"],
+          ],
+          ['"That moment is useful: it shows you exactly what to study next."', "这一刻有用，因为它准确地告诉你接下来该学什么。"],
+        ],
+        [
+          ["What does the writer suggest you do after finishing a chapter?", "作者建议你读完一章后做什么？"],
+          ["Close the book and explain it out loud in your own words", "合上书，用自己的话大声讲出来"],
+          [
+            ["Read the chapter again from the beginning", "从头再读一遍这一章"],
+            ["Write down every sentence you remember", "把记得的每一句都写下来"],
+          ],
+          ['"Close the book and explain it out loud in your own words."', "合上书，用自己的话大声讲出来。"],
+        ],
+      ],
+    }),
   ],
 };
