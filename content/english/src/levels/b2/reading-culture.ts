@@ -1,6 +1,4 @@
-// The reading unit of the B2 theme Culture, Identity and Globalization: growing up between two cultures, whether the
-// world is becoming the same, a language that was nearly lost, superstitions, who owns a recipe, tourists who love a
-// place to death, stereotypes and humor, and diplomacy over dinner.
+// The reading unit of the B2 theme Culture, Identity and Globalization: languages, customs, food and identity in a connected world.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -482,6 +480,85 @@ Of course, a good dinner cannot solve every conflict. But as one ambassador rema
             'Some countries "have made food an official part of their foreign policy", such as Thailand with its restaurants abroad.',
             "一些国家把饮食作为外交政策的正式组成部分，比如泰国在海外推广泰国餐馆。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-culture-the-leaf-that-conquered-the-world",
+      title: ["The Leaf That Conquered the World", "征服世界的叶子"],
+      body: `After water, tea is the most consumed drink on Earth. Every day, people drink billions of cups of it, from the green tea of Hangzhou to the sweet tea with fresh leaves of Morocco and the spicy chai of India, made with milk. Yet all of these drinks come from the leaves of a single plant, Camellia sinensis, and their story begins in the south west of China.
+
+According to legend, tea was discovered almost five thousand years ago by the emperor Shennong, when a few leaves blew into a pot of water he was boiling. The evidence from history is more modest but still impressive: tea was certainly being drunk in China more than two thousand years ago, at first mainly as a medicine. By the Tang dynasty, it had become part of everyday life and of high culture. In the eighth century, the writer Lu Yu wrote "The Classic of Tea", a careful guide to growing, preparing and appreciating it, which is still read today.
+
+From China, tea travelled along trade routes in several directions. Buddhist monks brought it to Japan, where it developed into an elaborate ceremony. Caravans carried hard bricks of tea across the mountains to Tibet and Central Asia, where it was often mixed with butter or milk. The word for tea in many languages also reveals how it arrived. Countries that received it by land tend to use a word similar to "cha", the pronunciation used in much of China, while those that first received it by sea from the port of Xiamen, where the local pronunciation was "te", tend to say "tea", "thé" or "Tee".
+
+European ships brought tea to Europe in the seventeenth century, and it quickly became popular in Britain. The British appetite for tea had enormous consequences. To pay for it, British companies sold opium in China, which led to the Opium Wars of the nineteenth century. Later, determined to break the control China had over production, the British established vast plantations in India and Sri Lanka, transforming the landscapes and economies of those regions, often at great human cost to the workers.
+
+Today, tea is a global industry, but it has also returned to its roots in craft and culture. Specialist shops sell rare teas from single gardens at high prices, while in China a new generation is discovering traditional tea culture again alongside modern milk tea shops. A single leaf, it turns out, can carry thousands of years of history.`,
+      names: [
+        "Hangzhou",
+        "Morocco",
+        "India",
+        "Camellia",
+        "sinensis",
+        "China",
+        "Shennong",
+        "Tang",
+        "Lu",
+        "Yu",
+        "Buddhist",
+        "Japan",
+        "Tibet",
+        "Central",
+        "Asia",
+        "Xiamen",
+        "European",
+        "Europe",
+        "Britain",
+        "British",
+        "Opium",
+        "Wars",
+        "Sri",
+        "Lanka",
+        "Tee",
+        "thé",
+        "Classic",
+        "Tea",
+      ],
+      glossed: ["cha", "te", "chai", "monks", "caravans", "opium", "plantations"],
+      questions: [
+        [
+          ["Why was tea first drunk in China, according to the evidence?", "根据证据，中国人起初喝茶是为了什么？"],
+          ["Mainly as a medicine", "主要作为药物"],
+          [
+            ["Mainly as a drink for soldiers", "主要作为士兵的饮料"],
+            ["Mainly as a gift to foreign visitors", "主要作为送给外国客人的礼物"],
+          ],
+          [
+            '"Tea was certainly being drunk in China more than two thousand years ago, at first mainly as a medicine."',
+            "两千多年前中国人肯定已经喝茶了，起初主要是当作药物。",
+          ],
+        ],
+        [
+          ["What does the word for tea in a language often reveal?", '一种语言中"茶"的说法常常揭示什么？'],
+          ["Whether tea arrived by land or by sea", "茶是从陆路还是从海路传入的"],
+          [
+            ["How expensive tea was in that country", "茶在那个国家有多贵"],
+            ["Which emperor first drank tea", "哪位皇帝最先喝茶"],
+          ],
+          [
+            "\"Countries that received it by land tend to use a word similar to 'cha' ... while those that first received it by sea ... tend to say 'tea'.\"",
+            '从陆路传入的国家多用类似"cha"的词，从海路传入的多说"tea"。',
+          ],
+        ],
+        [
+          ["What did the British do to break China's control of tea production?", "英国为了打破中国对茶叶生产的控制做了什么？"],
+          ["Established large plantations in India and Sri Lanka", "在印度和斯里兰卡建立大型种植园"],
+          [
+            ["Stopped drinking tea for many years", "多年不喝茶"],
+            ["Bought all the tea gardens in Hangzhou", "买下了杭州所有的茶园"],
+          ],
+          ['"The British established vast plantations in India and Sri Lanka."', "英国人在印度和斯里兰卡建立了大片种植园。"],
         ],
       ],
     }),

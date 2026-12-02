@@ -1,6 +1,4 @@
-// The reading unit of the B2 theme Media and Persuasion: a rumor that spread online, a photo that fooled the world,
-// an investigative newsroom, why we believe what we already think, influencers and the law, the language of
-// advertising, the algorithms that choose what we see and a newspaper's last edition.
+// The reading unit of the B2 theme Media and Persuasion: how news and information are made and spread, and why we believe them.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -459,6 +457,58 @@ On the last morning, the coffee shop of the town ordered fifty copies, as it alw
           [
             "It was the newspaper's final edition, and one customer said it was the first newspaper they had bought to keep rather than to read.",
             "这是报纸的最后一期，一位顾客说这是他第一次买报纸是为了收藏而不是阅读。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-media-why-bad-news-sells",
+      title: ["Why Bad News Sells", "坏消息为什么好卖"],
+      body: `Open any news website and count the stories. Wars, crimes, disasters and economic fears are usually far more common than reports of good news. Many people complain about this, and surveys regularly find that people say they want more positive stories. Yet when news organisations have tried to give their audiences what they say they want, the results have often been disappointing.
+
+In one famous experiment, a Russian city news site decided to publish only good news for a single day. Its audience fell by about two out of three. The following day, it returned to its normal mix. The episode illustrates a puzzle that psychologists and journalists have long discussed: we say we do not like negative news, but our behaviour suggests that we cannot resist it.
+
+Psychologists call this tendency the "negativity bias". Throughout human evolution, paying close attention to threats was a matter of life and death. An ancestor who ignored a rustle in the grass might be eaten by a predator, while one who missed a beautiful evening sky lost nothing. As a result, our brains appear to react more strongly to bad news than to good. Studies using eye tracking have shown that people spend longer on negative headlines, and that such headlines are clicked on more often.
+
+The business models of modern media can amplify this tendency. When income depends on clicks, views and advertising, there is a strong incentive to publish whatever attracts the most attention. Social media algorithms, designed to increase engagement, may push stories that cause fear to the top of our feeds, regardless of how representative they are.
+
+This has consequences. Surveys in many countries find that people believe crime is rising when in fact it is falling, or that the worst poverty is increasing when it has fallen dramatically over recent decades. A constant diet of news that causes fear can also lead to anxiety and a feeling that nothing can be done. Many people now avoid the news on purpose, switching off altogether.
+
+Some journalists are trying a different approach, which they call reporting on solutions. Rather than simply reporting problems, they investigate how people are responding to them, and whether those responses work. This is not the same as publishing only cheerful stories; it is about giving a more complete picture. Early research suggests that people find such stories engaging and come away feeling more informed and less without hope. Whether this approach can compete with the instant appeal of bad news remains an open question.`,
+      names: ["Russian"],
+      glossed: ["negativity", "bias", "rustle", "predator", "amplify", "algorithms", "engagement", "feeds"],
+      questions: [
+        [
+          ["What happened when a news site published only good news for a day?", "一家新闻网站只发了一天好消息，结果怎样？"],
+          ["It lost about two thirds of its readers", "它失去了大约三分之二的读者"],
+          [
+            ["It became the most popular site in the city", "它成了城里最受欢迎的网站"],
+            ["Its readers asked for more good news", "它的读者要求更多好消息"],
+          ],
+          ['"Its audience fell by about two out of three."', "它的读者减少了大约三分之二。"],
+        ],
+        [
+          ["How does the writer explain the negativity bias?", "作者怎样解释负面偏差？"],
+          ["Paying attention to threats helped our ancestors survive", "关注威胁帮助我们的祖先生存下来"],
+          [
+            ["Journalists are trained to prefer bad news", "记者被训练成偏爱坏消息"],
+            ["Good news is always less accurate", "好消息总是不够准确"],
+          ],
+          [
+            '"Throughout human evolution, paying close attention to threats was a matter of life and death."',
+            "在人类进化过程中，密切关注威胁关乎生存。",
+          ],
+        ],
+        [
+          ["What is reporting on solutions?", "什么是解决方案报道？"],
+          ["Reporting how people respond to problems and whether it works", "报道人们如何应对问题以及效果如何"],
+          [
+            ["Publishing only cheerful stories", "只发表令人愉快的故事"],
+            ["Letting readers write the news themselves", "让读者自己写新闻"],
+          ],
+          [
+            '"They investigate how people are responding to them, and whether those responses work."',
+            "他们调查人们如何应对这些问题，以及应对是否有效。",
           ],
         ],
       ],

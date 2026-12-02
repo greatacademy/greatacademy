@@ -1,6 +1,4 @@
-// The reading unit of the B2 theme Technology and the Future: robots and jobs, the car that drives itself, living on
-// Mars, a hack that shut a city down, an algorithm that was wrong, predictions that came true and some that did not, a
-// better battery and a day without the network.
+// The reading unit of the B2 theme Technology and the Future: the machines, networks and discoveries that shape modern life, and their risks.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -466,6 +464,72 @@ For most people, life returned to normal by the next morning. But many said they
             '"The outage revealed how dependent modern life has become on a few networks."',
             "这次故障揭示了现代生活已经多么依赖少数几个网络。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-technology-the-cables-under-the-sea",
+      title: ["The Internet Under the Sea", "海底的互联网"],
+      body: `When you send a message to a friend on another continent, it is tempting to imagine it flying through space by satellite. In reality, about ninety-nine percent of international data travels through cables lying on the floor of the ocean. More than five hundred of these cables, with a total length of over a million kilometres, connect every continent where people live. Without them, the global internet as we know it would simply stop working.
+
+The idea is not new. The first telegraph cable across the Atlantic was completed in 1858, allowing Queen Victoria to send a message to the American president. It took sixteen hours to transmit her ninety-eight words, and the cable failed within a month. Modern cables are rather more capable. Inside each one, a few pairs of glass fibres, each thinner than a human hair, carry pulses of light that can transmit hundreds of terabits per second, enough to stream millions of films at once.
+
+Laying a cable is a remarkable engineering operation. Special ships carry thousands of kilometres of cable coiled in enormous tanks and release it slowly as they cross the ocean, sometimes for months. In deep water, the cable is no thicker than a garden hose and simply rests on the seabed. Near the coast, where it is more vulnerable, it is strongly armoured and buried in a trench.
+
+Despite these precautions, cables are damaged more often than you might think, roughly two hundred times a year. The most common culprits are not sharks, despite a few famous videos, but boats dragging nets to catch fish and ships dropping anchors. Earthquakes and landslides under the sea can also cause damage. In 2006, an earthquake near Taiwan broke several cables at once, cutting internet access across much of East Asia for weeks. Repair ships must find the break, lift the cable to the surface and join the fibres together by hand.
+
+The cables have also become a matter of international politics. Because they carry so much sensitive information, governments worry about espionage and sabotage, and several countries have accused others of damaging cables in their seas. At the same time, the owners have changed. Whereas cables were once built mainly by groups of telephone companies, many new ones are now financed by a small number of large technology firms, which need enormous capacity to connect their data centres.
+
+These cables are among the most important and least visible pieces of infrastructure in the modern world. Every video call, online payment and search depends on them, quietly lying in the dark at the bottom of the sea.`,
+      names: ["Atlantic", "Queen", "Victoria", "American", "Taiwan", "East", "Asia"],
+      glossed: [
+        "telegraph",
+        "fibres",
+        "pulses",
+        "terabits",
+        "coiled",
+        "hose",
+        "seabed",
+        "armoured",
+        "trench",
+        "culprits",
+        "anchors",
+        "espionage",
+        "sabotage",
+      ],
+      questions: [
+        [
+          ["How does most international data travel?", "大部分国际数据是怎样传输的？"],
+          ["Through cables on the ocean floor", "通过海底的电缆"],
+          [
+            ["Through satellites in space", "通过太空中的卫星"],
+            ["Through radio towers on islands", "通过岛上的无线电塔"],
+          ],
+          [
+            '"About ninety-nine percent of international data travels through cables lying on the floor of the ocean."',
+            "大约百分之九十九的国际数据通过海底电缆传输。",
+          ],
+        ],
+        [
+          ["What most often damages undersea cables?", "海底电缆最常因什么受损？"],
+          ["Fishing nets and ship anchors", "渔网和船锚"],
+          [
+            ["Sharks biting them", "鲨鱼咬"],
+            ["Very cold water", "冰冷的海水"],
+          ],
+          [
+            '"The most common culprits are not sharks ... but boats dragging nets to catch fish and ships dropping anchors."',
+            '最常见的"罪魁"不是鲨鱼，而是拖网的渔船和抛锚的船只。',
+          ],
+        ],
+        [
+          ["How has the ownership of cables changed?", "海底电缆的所有权发生了什么变化？"],
+          ["Large technology firms now finance many new cables", "大型科技公司现在为许多新电缆出资"],
+          [
+            ["Governments now own all the cables", "政府现在拥有全部电缆"],
+            ["Fishing companies have bought them", "渔业公司买下了它们"],
+          ],
+          ['"Many new ones are now financed by a small number of large technology firms."', "许多新电缆现在由少数几家大型科技公司出资。"],
         ],
       ],
     }),

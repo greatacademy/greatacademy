@@ -1,5 +1,4 @@
-// The reading unit of the B2 theme Science, Ethics and Medicine: antibiotics that stop working, the first heart
-// transplant, editing genes, placebos, loneliness, a trial that went wrong, animals in laboratories and burnout.
+// The reading unit of the B2 theme Science, Ethics and Medicine: how illness is understood and treated, and the costs and choices of care.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -471,6 +470,56 @@ Maya took three months off work and saw a therapist, who helped her understand w
           [
             '"The work didn\'t change... What changed was that I stopped believing I had to do all of it."',
             "工作本身没变，变的是她不再认为所有事都得自己做。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-medicine-the-long-road-to-a-new-medicine",
+      title: ["The Long Road to a New Medicine", "新药的漫长之路"],
+      body: `When a new medicine appears on a pharmacy shelf, it is easy to forget the enormous effort that lies behind it. On average, developing a new drug takes between ten and fifteen years and costs well over a billion dollars. Most attempts fail. Of every ten thousand chemical compounds that scientists investigate in the early stages, perhaps one will eventually be approved for use in patients.
+
+The process usually begins in the laboratory. Researchers identify a target, such as a protein that plays a role in a disease, and then search for molecules that might affect it. Today, computers can screen millions of possible compounds, predicting which ones are most likely to work. The most promising candidates are tried on cells and then on animals, to see whether they work and, just as important, whether they are safe.
+
+Only then can trials in humans begin, in a series of clinical trials. In the first phase, a small group of healthy volunteers receive the drug, mainly to check for side effects and to find a safe dose. In the second phase, it is given to a few hundred patients who have the disease, to see whether it actually helps. The third phase involves thousands of patients, often in several countries. Many of these trials are "randomised" and "blind": patients are divided by chance into groups, some receiving the new drug and others an existing treatment or a placebo, and neither they nor their doctors know which they are getting. This design prevents expectations from influencing the results.
+
+If the evidence is convincing, the company applies to a regulator, a government agency that examines all the data before deciding whether the drug may be sold. Even after approval, monitoring continues, because some rare side effects only become visible when millions of people take a medicine.
+
+This slow, expensive system is often criticised. Patients with serious illnesses argue that they cannot wait a decade for new treatments, and high development costs contribute to high prices. During the COVID-19 pandemic, however, vaccines were developed in less than a year. This was possible not because steps were skipped, but because governments provided enormous funding, trials ran at the same time instead of one after another, and regulators reviewed the data as it arrived. Many experts hope that some of these lessons can make the road to future medicines a little shorter, without making it less safe.`,
+      names: ["COVID"],
+      glossed: ["pharmacy", "compounds", "molecules", "randomised", "placebo", "regulator", "regulators"],
+      questions: [
+        [
+          ["Roughly how many of ten thousand compounds are eventually approved?", "一万种化合物中大约有多少最终获批？"],
+          ["Perhaps one", "也许一种"],
+          [
+            ["About a hundred", "大约一百种"],
+            ["About half of them", "大约一半"],
+          ],
+          [
+            '"Of every ten thousand chemical compounds ... perhaps one will eventually be approved for use in patients."',
+            "每一万种化合物中，也许只有一种最终获批用于病人。",
+          ],
+        ],
+        [
+          ["Why do doctors and patients not know who is getting the new drug?", "为什么医生和病人都不知道谁在用新药？"],
+          ["So that expectations do not influence the results", "避免预期影响结果"],
+          [
+            ["Because the drug has no name yet", "因为药还没有名字"],
+            ["Because the company wants to keep it secret", "因为公司想保密"],
+          ],
+          ['"This design prevents expectations from influencing the results."', "这种设计防止预期影响结果。"],
+        ],
+        [
+          ["How were COVID-19 vaccines developed so quickly?", "新冠疫苗为什么研发得这么快？"],
+          ["Large funding, trials in parallel and fast reviews of data", "大量资金、并行试验和快速审查数据"],
+          [
+            ["Some safety steps were skipped", "跳过了一些安全步骤"],
+            ["They were tested only on animals", "只在动物身上做了试验"],
+          ],
+          [
+            '"This was possible not because steps were skipped, but because governments provided enormous funding, trials ran in parallel ... and regulators reviewed the data as it arrived."',
+            "这并非因为跳过了步骤，而是因为政府提供了巨额资金、试验并行开展、监管机构随到随审。",
           ],
         ],
       ],

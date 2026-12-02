@@ -1,6 +1,4 @@
-// The reading unit of the B2 theme Law, Rights and Justice: how a jury decides, an innocent man who was freed, prisons
-// that punish or rehabilitate, freedoms won by protest, the first fingerprint, laws that disagree, breaking the law
-// for a cause, and a small lawsuit that changed a great deal.
+// The reading unit of the B2 theme Law, Rights and Justice: courts, rights, crime and punishment, and the hard cases where laws meet life.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -459,6 +457,79 @@ Today, coffee cups in many countries carry a small warning that what is inside i
           [
             '"Most people who made jokes about it never heard about the burns, the complaints or the offer of eight hundred dollars."',
             "大多数拿这件事开玩笑的人从没听说过烫伤、投诉以及八百美元的提议。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-law-can-you-own-a-song",
+      title: ["Can You Own a Song?", "一首歌能被拥有吗？"],
+      body: `In 2015, a jury in Los Angeles ordered the singers of the hit song "Blurred Lines" to pay more than seven million dollars to the family of Marvin Gaye. The jury decided that the song had copied Gaye's 1977 song "Got to Give It Up". What made the case controversial was that the two songs did not share the same melody or lyrics. What they shared was a "feel": a similar rhythm, a similar party atmosphere, similar background sounds. Many musicians were worried. If a feel could be owned, they asked, how could anyone write anything new?
+
+The case highlights a difficult question at the heart of copyright law. Copyright gives creators exclusive rights to their work for a long period, in many countries for the whole life of the author plus seventy years. During that time, nobody else may copy, perform or sell the work without being allowed to. The purpose is to reward creativity: if anyone could copy a song for free or a novel, it would be much harder for artists to earn a living.
+
+But copyright protects only the specific expression of an idea, not the idea itself. Nobody can own the idea of a love song or a detective story. The challenge is deciding where the line falls. Western popular music uses a limited number of notes and chords, and many hit songs are built on the same few patterns of chords. Similar melodies can appear on their own, simply because there are only so many ways of putting notes together that sound good.
+
+Courts have struggled with this. In some famous cases, writers of songs have been found guilty of "subconscious copying", meaning that they had heard a song years earlier and unknowingly copied it. In 2020, however, an American appeals court decided in favour of the band Led Zeppelin in a long dispute over their song "Stairway to Heaven", adding that the basic building blocks of music belong to everyone.
+
+Technology has added new problems. Sampling, in which a short piece of an existing recording is reused in a new one, must be allowed and paid for, even if the sample is only a second or two long. More recently, artificial intelligence systems that can generate music in the style of a particular artist have raised questions that existing laws were not designed to answer. Can a style be protected? Who owns a song written by a machine that learned from thousands of others?
+
+There is no simple answer. Too little protecting, and artists cannot earn a living. Too much, and the shared language of music, which every musician learns by copying others, becomes a minefield.`,
+      names: [
+        "Los",
+        "Angeles",
+        "Blurred",
+        "Lines",
+        "Marvin",
+        "Gaye",
+        "Gaye's",
+        "Got",
+        "Give",
+        "It",
+        "Up",
+        "Western",
+        "American",
+        "Led",
+        "Zeppelin",
+        "Stairway",
+        "Heaven",
+      ],
+      glossed: ["lyrics", "copyright", "chords", "chord", "subconscious", "unknowingly", "sampling", "minefield"],
+      questions: [
+        [
+          ['Why was the "Blurred Lines" case controversial?', '"Blurred Lines"一案为什么有争议？'],
+          ["The songs shared a feel, not the same melody or lyrics", "两首歌只是感觉相似，旋律和歌词并不相同"],
+          [
+            ["The singers admitted copying every word", "歌手承认抄袭了每一个字"],
+            ["The jury did not listen to the songs", "陪审团没有听这两首歌"],
+          ],
+          [
+            "\"The two songs did not share the same melody or lyrics. What they shared was a 'feel'.\"",
+            '两首歌的旋律和歌词并不相同，相同的是一种"感觉"。',
+          ],
+        ],
+        [
+          ["What does copyright protect?", "版权保护什么？"],
+          ["The specific expression of an idea", "一个想法的具体表达"],
+          [
+            ["Any idea for a song or story", "任何歌曲或故事的创意"],
+            ["Every chord sequence in popular music", "流行音乐中的每一种和弦进行"],
+          ],
+          [
+            '"Copyright protects only the specific expression of an idea, not the idea itself."',
+            "版权只保护想法的具体表达，不保护想法本身。",
+          ],
+        ],
+        [
+          ["What new question has artificial intelligence raised?", "人工智能提出了什么新问题？"],
+          ["Who owns music made by a machine that learned from other songs", "由用其他歌曲训练的机器创作的音乐归谁所有"],
+          [
+            ["Whether musicians should stop using computers", "音乐人是否应该停止使用电脑"],
+            ["Whether old songs should be deleted", "是否应该删除老歌"],
+          ],
+          [
+            '"Who owns a song written by a machine that learned from thousands of others?"',
+            "一首由用成千上万首歌训练出来的机器写的歌归谁所有？",
           ],
         ],
       ],

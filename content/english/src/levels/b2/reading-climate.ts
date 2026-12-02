@@ -1,5 +1,4 @@
-// The reading unit of the B2 theme Climate and Sustainability: what ice remembers, an island that went carbon
-// neutral, nuclear power, farming in heat, a cyclone, fast fashion, drinking the sea and two pictures of 2050.
+// The reading unit of the B2 theme Climate and Sustainability: a warming world, energy, water, farming and cities, and how people adapt.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -471,6 +470,61 @@ The year 2050 may seem a long way off. But a child born today will be an adult b
           [
             '"The technology for the first scenario is already here... What is missing, many experts argue, is the will of leaders."',
             "实现第一种情景的技术已经存在，许多专家认为缺少的是领导者的意愿。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-climate-the-sponge-city",
+      title: ["Cities That Drink the Rain", "会喝雨水的城市"],
+      body: `In the summer of 2012, a single day of very heavy rain put large parts of Beijing under water. Streets became rivers, cars were trapped in underpasses and dozens of people died. The disaster exposed a problem shared by cities all over the world. Modern cities are covered in concrete and asphalt, surfaces that water cannot pass through. When heavy rain falls, it has nowhere to go except into drains, which are quickly overwhelmed.
+
+In the past, engineers have responded by building bigger pipes and channels to carry water away as fast as possible. But as the climate gets warmer and very heavy rain becomes more common, this approach is reaching its limits. Pipes cannot be made larger and larger for ever, and the water they carry away is lost, even though many of the same cities suffer from shortages during dry periods.
+
+In 2015, China launched an ambitious alternative: the "sponge city" plan. The idea, developed by the landscape architect Yu Kongjian and others, is to make cities behave more like natural landscapes, absorbing rain where it falls, keeping it and releasing it slowly. Thirty cities were initially chosen as pilots, with the goal that by 2030 most urban areas in China would collect and reuse the majority of their rain.
+
+The methods are varied and often very simple. Roads and car parks can be built with permeable materials that allow water to sink into the ground. Roofs can be covered with plants, which hold water and keep houses and offices cool. Parks can be designed to flood without danger, with lower areas that fill with water during storms and dry out afterwards. Rivers that were once pushed into concrete channels can be given back their natural banks, with wetlands that slow down and clean the water. The water that is kept can be used to irrigate parks or fill up the underground supply again.
+
+The results have been mixed. Some districts have seen dramatic improvements, while severe floods in other cities, including Zhengzhou in 2021, showed that even sponge cities can be overwhelmed by really exceptional rain. Critics point out that the work is expensive and that progress has not been equal, with some projects more about looks than function.
+
+Nevertheless, the idea has attracted worldwide interest. Cities from Berlin to Copenhagen to New York are adopting similar strategies under different names. As climate change brings both heavier rain and longer droughts, working with water rather than against it may become one of the most important skills a city can have.`,
+      names: ["Beijing", "China", "Yu", "Kongjian", "Zhengzhou", "Berlin", "Copenhagen", "New", "York"],
+      glossed: ["underpasses", "asphalt", "drains", "sponge", "permeable", "irrigate", "wetlands"],
+      questions: [
+        [
+          ["What problem did the 2012 flood in Beijing expose?", "2012 年北京的洪水暴露了什么问题？"],
+          ["City surfaces do not let water pass through", "城市地面不能让水渗透"],
+          [
+            ["Beijing had too many rivers", "北京的河流太多"],
+            ["The weather forecast was wrong", "天气预报出错了"],
+          ],
+          [
+            '"Modern cities are covered in concrete and asphalt, surfaces that water cannot pass through."',
+            "现代城市被混凝土和沥青覆盖，水无法渗透。",
+          ],
+        ],
+        [
+          ["What is the main idea of a sponge city?", "海绵城市的主要理念是什么？"],
+          ["To absorb rain where it falls, store it and release it slowly", "就地吸收雨水，储存起来，再慢慢释放"],
+          [
+            ["To carry all rainwater to the sea as fast as possible", "尽快把所有雨水排入大海"],
+            ["To stop people from living near rivers", "不让人们住在河边"],
+          ],
+          [
+            '"To make cities behave more like natural landscapes, absorbing rain where it falls, keeping it and releasing it slowly."',
+            "让城市像自然景观一样，就地吸收雨水、储存起来并慢慢释放。",
+          ],
+        ],
+        [
+          ["What did the floods in Zhengzhou in 2021 show?", "2021 年郑州的洪水说明了什么？"],
+          ["Even sponge cities can be overwhelmed by exceptional rain", "即使是海绵城市也可能被极端降雨压垮"],
+          [
+            ["Sponge cities make floods worse", "海绵城市让洪水更严重"],
+            ["The programme had been stopped", "这个项目已经停止了"],
+          ],
+          [
+            '"Severe floods in other cities, including Zhengzhou in 2021, showed that even sponge cities can be overwhelmed by really exceptional rain."',
+            "包括 2021 年郑州在内的其他城市的严重洪灾表明，海绵城市也可能被真正极端的降雨压垮。",
           ],
         ],
       ],

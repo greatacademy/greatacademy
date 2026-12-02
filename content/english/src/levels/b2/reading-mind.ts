@@ -1,5 +1,4 @@
-// The reading unit of the B2 theme Mind and Behavior: why we put things off, first impressions, how habits form,
-// what dreams might be for, introverts, gratitude, body language across cultures and making better decisions.
+// The reading unit of the B2 theme Mind and Behavior: habits, decisions, feelings and the science of why people act as they do.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -419,6 +418,60 @@ Not only does making good decisions need clear thinking; it also needs us to be 
           [
             '"For people with long experience in an area, such as nurses or firefighters, a quick feeling often comes from real knowledge."',
             "对于在某个领域经验丰富的人，比如护士或消防员，快速的感觉往往建立在真实的知识之上。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-mind-the-benefits-of-boredom",
+      title: ["In Praise of Boredom", "为无聊正名"],
+      body: `When was the last time you were really bored? For many people, the answer is harder than you might think. Waiting for a bus, standing in a queue or sitting in the waiting room of a doctor used to involve long stretches of doing nothing in particular. Today, most of us fill every empty moment by reaching for our phones. Boredom, it seems, has almost disappeared. Some psychologists believe this may be a loss.
+
+Boredom is usually seen as not pleasant, and in its worst forms it certainly is. People who are chronically bored are more likely to suffer from depression and to engage in dangerous behaviour. In one remarkable experiment, participants were left alone in an empty room for fifteen minutes with nothing to do except press a button that gave them a mild electric shock. A significant number, particularly men, chose to shock themselves rather than sit quietly and think.
+
+Yet many researchers now argue that ordinary, everyday boredom serves a useful purpose. It acts as a signal, telling us that what we are currently doing is not satisfying and motivating us to look for something with more meaning. Without that feeling, we might never change direction.
+
+Boredom may also encourage creativity. When the mind has nothing external to focus on, it begins to wander, making unexpected connections between ideas. In a frequently cited study, one group of participants was first asked to complete a dull task on purpose: copying numbers from a telephone directory. Afterwards, they were asked to think of as many uses as possible for a pair of plastic cups. The bored group produced more ideas, and more original ones, than a group that had not done the dull task. Many writers and scientists have described ideas that came to them not at their desks, but in the shower or on a long walk.
+
+The concern is that smartphones offer an instant escape from boredom, so we never stay with it long enough for these benefits to appear. Each time we check a feed, we receive a small, sudden reward, and our tolerance for quiet moments decreases. Some parents and teachers worry that children who are always entertained never learn to create their own fun.
+
+None of this means that we should seek out tedious experiences. But it may be worth sometimes resisting the urge to fill every gap. Leave your phone in your pocket on the train, take a walk without headphones or simply look out of the window. You may feel restless at first. Then, if the researchers are right, your mind may begin to surprise you.`,
+      glossed: ["boredom", "chronically", "participants", "directory", "tedious", "restless"],
+      questions: [
+        [
+          ["What happened in the experiment with the empty room?", "空房间实验中发生了什么？"],
+          ["Many people chose to give themselves an electric shock", "许多人选择电击自己"],
+          [
+            ["Everyone fell asleep within fifteen minutes", "所有人十五分钟内都睡着了"],
+            ["Most people left the room early", "大多数人提前离开了房间"],
+          ],
+          [
+            '"A significant number, particularly men, chose to shock themselves rather than sit quietly and think."',
+            "相当一部分人，尤其是男性，宁愿电击自己也不愿安静地独自思考。",
+          ],
+        ],
+        [
+          ["What useful purpose does ordinary boredom serve?", "普通的无聊有什么用处？"],
+          ["It signals that we should look for something more meaningful", "它提示我们去寻找更有意义的事情"],
+          [
+            ["It helps us sleep better at night", "它帮助我们晚上睡得更好"],
+            ["It makes us remember facts more easily", "它让我们更容易记住事实"],
+          ],
+          [
+            '"It acts as a signal, telling us that what we are currently doing is not satisfying and motivating us to look for something with more meaning."',
+            "它是一种信号，告诉我们眼下做的事不能令人满足，促使我们去找更有意义的事。",
+          ],
+        ],
+        [
+          ["What did the bored group do better in the study?", "研究中无聊的那组在什么方面表现更好？"],
+          ["Thinking of uses for plastic cups", "想出塑料杯的用途"],
+          [
+            ["Copying numbers from a directory", "从电话簿上抄号码"],
+            ["Sitting quietly in an empty room", "安静地坐在空房间里"],
+          ],
+          [
+            '"The bored group produced more ideas, and more original ones, than a group that had not done the dull task."',
+            "无聊的那组比没做枯燥任务的那组想出了更多、更有创意的点子。",
           ],
         ],
       ],

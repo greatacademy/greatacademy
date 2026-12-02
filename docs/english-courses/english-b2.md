@@ -47,7 +47,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-thesis-statement` Writing a Thesis Statement (judged by a model; after `claims`, `writing-an-opinion-paragraph`, *existing*). State a position and the reasons for it in one sentence.
 
-**Reading:** `b2-reading-society`, 8 passages: Why cities grow; The village that emptied; Living longer, working longer; A century of change in one family; The end of an empire; Refugees who rebuilt a town; Measuring equality; How a law changed daily life.
+**Reading:** `b2-reading-society`, 9 passages: Why cities grow; The village that emptied; Living longer, working longer; A century of change in one family; The end of an empire; Refugees who rebuilt a town; Measuring equality; How a law changed daily life; The rise of living alone.
 
 **Conversation:** `debating-a-social-change`. The tutor is a classmate in a discussion group. Task: Argue whether a recent change in society has done more good than harm, answer the tutor's counterarguments, and find one point you agree on.
 
@@ -84,7 +84,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-report` Writing a Report (judged by a model; after `summarizing-a-text`, `writing-a-formal-email`). Write a report of 200 to 250 words with headings for a manager or a committee: its purpose, what was found, and recommendations, in a neutral tone.
 
-**Reading:** `b2-reading-economy`, 8 passages: What causes inflation; The startup that failed and tried again; Working four days a week; Why some countries export more; The rise of freelance work; A factory town after the factory closed; Who owns a company?; The cost of a cup of coffee.
+**Reading:** `b2-reading-economy`, 9 passages: What causes inflation; The startup that failed and tried again; Working four days a week; Why some countries export more; The rise of freelance work; A factory town after the factory closed; Who owns a company?; The cost of a cup of coffee; How supermarkets set their prices.
 
 **Conversation:** `negotiating-a-pay-rise`. The tutor is your manager. Task: Ask for a pay rise or better conditions, support your case with achievements, and reach a compromise.
 
@@ -118,7 +118,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `introductions-and-conclusions` Introductions and Conclusions (judged by a model; after `writing-a-thesis-statement`, *existing*). Open an essay toward its thesis and close by restating it.
 
-**Reading:** `b2-reading-medicine`, 8 passages: How antibiotics stopped working; The first heart transplant; Should we edit genes?; Why placebos work; Loneliness as a health risk; The trial that went wrong; Animals in laboratories; Burnout at work.
+**Reading:** `b2-reading-medicine`, 9 passages: How antibiotics stopped working; The first heart transplant; Should we edit genes?; Why placebos work; Loneliness as a health risk; The trial that went wrong; Animals in laboratories; Burnout at work; The long road to a new medicine.
 
 **Conversation:** `a-hospital-ethics-panel`. The tutor chairs a panel that must decide a hard medical case. Task: Give your view on the case with reasons, consider the other side, and propose what should be done.
 
@@ -156,7 +156,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-an-opinion-essay` Writing an Opinion Essay (judged by a model; after `introductions-and-conclusions`). Write an essay of 250 to 300 words that states a clear opinion on a question the task gives, supports it in two body paragraphs, answers an opposing view, and concludes.
 
-**Reading:** `b2-reading-climate`, 8 passages: How a glacier remembers; The island that went carbon neutral; Nuclear power: friend or foe?; Farming in a hotter world; The aftermath of a cyclone; Fast fashion and the planet; Can we make seawater drinkable?; What 2050 might look like.
+**Reading:** `b2-reading-climate`, 9 passages: How a glacier remembers; The island that went carbon neutral; Nuclear power: friend or foe?; Farming in a hotter world; The aftermath of a cyclone; Fast fashion and the planet; Can we make seawater drinkable?; What 2050 might look like; Cities that drink the rain.
 
 **Conversation:** `a-town-hall-on-energy`. The tutor is a town official at a public meeting about a new wind farm. Task: State your position, raise one concern and one benefit, and respond to the official's answers.
 
@@ -191,7 +191,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-an-evidence-paragraph` Writing a Body Paragraph with Evidence (judged by a model; after `outlining-an-argument`, `reasoning`, *existing*). Support a claim with evidence and explain how it supports it.
 - `varying-sentence-openings` Varying Sentence Openings (judged by rules; after `prepositional-phrases`, `participial-phrases`, *existing*). Open sentences with phrases and clauses, not always the subject.
 
-**Reading:** `b2-reading-media`, 8 passages: How a rumor spreads online; The photo that fooled the world; Inside an investigative newsroom; Why we believe what we already think; Influencers and the law; The language of advertising; Who decides what we see?; A newspaper's last edition.
+**Reading:** `b2-reading-media`, 9 passages: How a rumor spreads online; The photo that fooled the world; Inside an investigative newsroom; Why we believe what we already think; Influencers and the law; The language of advertising; Who decides what we see?; A newspaper's last edition; Why bad news sells.
 
 **Conversation:** `analyzing-an-advert`. The tutor is a media studies classmate. Task: Analyze how an advertisement you describe tries to persuade, judge whether it is fair, and answer the tutor's challenge.
 
@@ -227,7 +227,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-a-counterclaim-paragraph` Writing a Counterclaim Paragraph (judged by a model; after `counterclaims-and-rebuttals`, `writing-an-evidence-paragraph`, *existing*). State an opposing view fairly and answer it.
 - `writing-a-for-and-against-essay` Writing a For-and-Against Essay (judged by a model; after `writing-an-opinion-essay`, `writing-a-counterclaim-paragraph`). Write an essay of 250 to 300 words that weighs the arguments on both sides of a question the task gives and reaches a balanced conclusion.
 
-**Reading:** `b2-reading-education`, 8 passages: Should university be free?; Learning by doing; The test that decides a future; Why boys and girls choose different subjects; A school that abolished homework; Online degrees; The first in the family to go to university; What schools are for.
+**Reading:** `b2-reading-education`, 9 passages: Should university be free?; Learning by doing; The test that decides a future; Why boys and girls choose different subjects; A school that abolished homework; Online degrees; The first in the family to go to university; What schools are for; The myth of learning styles.
 
 **Conversation:** `a-university-interview`. The tutor interviews you for a place at a university. Task: Explain why you chose the subject, discuss a question about it in depth, and show what you would bring.
 
@@ -261,7 +261,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-proposal` Writing a Proposal (judged by a model; after `writing-a-report`). Write a proposal of 200 to 250 words for a project the task names: the need, what you propose, how it would work and why it should be chosen.
 
-**Reading:** `b2-reading-culture`, 8 passages: Growing up between two cultures; Is the world becoming the same?; The language that was nearly lost; Why superstitions survive; Who owns a recipe?; Tourists who love a place to death; Stereotypes and humor; Diplomacy over dinner.
+**Reading:** `b2-reading-culture`, 9 passages: Growing up between two cultures; Is the world becoming the same?; The language that was nearly lost; Why superstitions survive; Who owns a recipe?; Tourists who love a place to death; Stereotypes and humor; Diplomacy over dinner; The leaf that conquered the world.
 
 **Conversation:** `explaining-your-culture`. The tutor is an exchange student who has just arrived in your country. Task: Explain a tradition and its meaning, correct a stereotype tactfully, and compare it with the student's culture.
 
@@ -294,7 +294,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `cutting-wordiness` Cutting Wordiness (judged by rules; after `active-and-passive-voice`, *existing*). Say the same thing in fewer words.
 - `writing-a-problem-solution-essay` Writing a Problem-Solution Essay (judged by a model; after `writing-an-opinion-essay`). Write an essay of 250 to 300 words that explains a problem the task names, proposes two solutions, and judges which would work better.
 
-**Reading:** `b2-reading-technology`, 8 passages: Will robots take our jobs?; The car that drives itself; Living on Mars; The hack that shut a city down; Who is responsible when an algorithm is wrong?; Predictions that came true, and some that didn't; Building a better battery; A day without the network.
+**Reading:** `b2-reading-technology`, 9 passages: Will robots take our jobs?; The car that drives itself; Living on Mars; The hack that shut a city down; Who is responsible when an algorithm is wrong?; Predictions that came true, and some that didn't; Building a better battery; A day without the network; The internet under the sea.
 
 **Conversation:** `pitching-an-invention`. The tutor is an investor hearing your pitch. Task: Present an invention, explain the problem it solves and how it works, and answer hard questions about risks.
 
@@ -329,7 +329,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-letter-to-an-editor` Writing a Letter to an Editor (judged by a model; after `writing-a-letter-of-complaint`, `writing-an-evidence-paragraph`). Write a letter of 200 to 250 words to a newspaper in response to an article the task summarizes: state your view, support it, and propose what should be done.
 
-**Reading:** `b2-reading-law`, 8 passages: How a jury decides; The innocent man who was freed; Should prisons punish or rehabilitate?; Rights that were won by protest; The detective and the fingerprint; When laws disagree; Is it ever right to break the law?; The smallest court case that changed everything.
+**Reading:** `b2-reading-law`, 9 passages: How a jury decides; The innocent man who was freed; Should prisons punish or rehabilitate?; Rights that were won by protest; The detective and the fingerprint; When laws disagree; Is it ever right to break the law?; The smallest court case that changed everything; Can you own a song?.
 
 **Conversation:** `a-mock-trial`. The tutor is a judge in a mock trial at school. Task: Present the case for one side, question the evidence of the other, and make a closing statement.
 
@@ -368,7 +368,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `revising-a-draft` Revising a Draft (judged by a model; after `writing-an-evidence-paragraph`, *existing*). Fix the problem a task names in a draft paragraph, keeping its point.
 
-**Reading:** `b2-reading-mind`, 8 passages: Why we put things off; The science of first impressions; How habits are formed; What dreams might be for; Introverts in a loud world; The power of saying thank you; Body language across cultures; Making better decisions.
+**Reading:** `b2-reading-mind`, 9 passages: Why we put things off; The science of first impressions; How habits are formed; What dreams might be for; Introverts in a loud world; The power of saying thank you; Body language across cultures; Making better decisions; In praise of boredom.
 
 **Conversation:** `coaching-a-procrastinator`. The tutor is a friend who keeps putting off an important task. Task: Find out why they delay, explain an idea from psychology that could help, and agree on a realistic plan.
 

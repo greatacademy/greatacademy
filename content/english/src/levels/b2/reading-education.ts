@@ -1,6 +1,4 @@
-// The reading unit of the B2 theme Education and Opportunity: free university, learning by doing, a test that decides
-// a future, the subjects boys and girls choose, a school without homework, online degrees, the first in the family to
-// go to university and what schools are for.
+// The reading unit of the B2 theme Education and Opportunity: what schools and universities are for, how people learn, and who gets the chance.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -464,6 +462,60 @@ These goals do not have to conflict. A history lesson can build knowledge, teach
           [
             '"Perhaps the most useful thing a society can do is to discuss those priorities in public, instead of letting them be decided by the next test."',
             "社会最有益的做法或许是公开讨论这些优先事项，而不是让下一次考试来决定。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-education-the-myth-of-learning-styles",
+      title: ["The Myth of Learning Styles", "学习风格的神话"],
+      body: `Do you learn best by seeing, by hearing or by doing? Millions of students around the world have been asked this question, often through a short questionnaire, and then told that they learn best when information is given in their preferred way. Students who learn by seeing should use diagrams, those who learn by hearing should listen to recorded speech, and those who learn by doing should move and touch. The idea is intuitive, popular and taught in many teacher training courses. According to most researchers who have examined it, it is also wrong.
+
+The theory makes a clear prediction that can be checked. If people really learn best in their preferred style, then a student who learns by seeing should do better when taught with pictures than when taught with spoken explanations, and the opposite should be true for a student who learns by hearing. Researchers call this the "meshing hypothesis". Over the past few decades, numerous studies have looked for this effect. A major review published in 2008 concluded that almost none of the studies that were designed well had found it, and several had found evidence against it.
+
+Why, then, has the idea survived so long? In part because it contains a grain of truth: people really do have preferences, and they may enjoy some kinds of lessons more than others. But enjoying something is not the same as learning from it. Another reason is that the theory is pleasant and comforting. It suggests that a student who struggles is not weak, but simply being taught in the wrong way.
+
+The more important insight from research is that the best way to present information depends mainly on the content, not the student. Geography is best learned with maps, music with sound and a dance with movement, whatever your "style". Furthermore, almost everyone benefits from combining words with pictures, because the two forms of information reinforce each other in memory.
+
+Critics argue that the myth is not harmless. Teachers spend time and money assessing styles and preparing different materials, time that could be spent on methods with stronger evidence. Students who believe they are "not visual" may avoid useful diagrams, and those told they learn "by doing" may conclude that reading is simply not for them.
+
+So what does work? Research again and again supports a few strategies that help almost all students: checking yourself instead of reading again, spreading study sessions over time instead of cramming, explaining ideas in your own words, and mixing different types of problems. They are less exciting than discovering your personal style, but they have the advantage of being supported by evidence.`,
+      glossed: ["questionnaire", "meshing", "hypothesis", "cramming"],
+      questions: [
+        [
+          ['What does the "meshing hypothesis" predict?', '"匹配假说"预测什么？'],
+          ["People learn better when teaching matches their preferred style", "教学与偏好风格一致时，人学得更好"],
+          [
+            ["All students learn best with pictures", "所有学生都最适合用图片学习"],
+            ["Students should change their style every year", "学生每年都应该改变风格"],
+          ],
+          [
+            '"If people really learn best in their preferred style, then a visual learner taught with pictures should outperform a visual learner taught with spoken explanations."',
+            "如果人们真的在偏好风格下学得最好，那么用图片教的视觉型学习者应该胜过用讲解教的视觉型学习者。",
+          ],
+        ],
+        [
+          ["According to research, what should mainly decide how information is given?", "根据研究，主要应由什么决定信息的呈现方式？"],
+          ["The content being taught", "所教的内容"],
+          [
+            ["The learner's favourite style", "学习者最喜欢的风格"],
+            ["The age of the teacher", "老师的年龄"],
+          ],
+          [
+            '"The best way to present information depends mainly on the content, not the student."',
+            "呈现信息的最佳方式主要取决于内容，而不是学习者。",
+          ],
+        ],
+        [
+          ["Which strategy does research support for almost all learners?", "研究支持哪种适用于几乎所有学习者的策略？"],
+          ["Testing yourself instead of rereading", "自我测试而不是反复重读"],
+          [
+            ["Studying everything the night before an exam", "考前一晚学完所有内容"],
+            ["Using only one type of problem at a time", "每次只做一种题型"],
+          ],
+          [
+            '"Testing yourself instead of rereading, spreading study sessions over time instead of cramming."',
+            "自我测试而不是重读，把学习分散在一段时间里而不是临时突击。",
           ],
         ],
       ],

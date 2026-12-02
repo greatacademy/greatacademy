@@ -1,5 +1,4 @@
-// The reading unit of the B2 theme Work and the Economy: inflation, a startup that failed, the four-day week, exports,
-// freelance work, a factory town, who owns a company and the cost of a cup of coffee.
+// The reading unit of the B2 theme Work and the Economy: prices, companies, jobs and trade, and who gains and loses from them.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -482,6 +481,59 @@ Some people argue that these schemes help only a small number of farmers and tha
           [
             'They "guarantee farmers a minimum price and pay an extra amount for community projects such as schools."',
             "它们保证农民的最低价格，并为学校等社区项目额外付钱。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-economy-how-supermarkets-set-prices",
+      title: ["How Supermarkets Set Their Prices", "超市怎样定价"],
+      body: `When you walk into a supermarket, almost nothing you see is there by accident. The position of every product, the colour of every label and the price of every item has been carefully calculated to persuade you to spend more than you planned. Understanding a few of these techniques can make you a more careful customer.
+
+Consider the prices themselves. Why do so many products cost 2.99 rather than 3.00? The difference is tiny, but research shows that customers tend to read prices from left to right and pay most attention to the first number. A price that starts with a 2 feels a lot cheaper than one that starts with a 3. Supermarkets also know that customers remember the prices of a small number of everyday items, such as milk, bread and bananas, much better than others. They therefore keep these "known value" items cheap, sometimes even selling them at a loss, to create the impression that the whole shop is good value. The profit is made on products whose prices nobody remembers.
+
+Special offers are another strong tool. "Buy one, get one free" sounds generous, but it often encourages people to buy food they will not eat before it goes bad. Large packs are not always cheaper per kilo than small ones, which is why many countries now require shops to display the unit price. Some offers simply move the price back to its normal level after it has been raised for a few weeks.
+
+The plan of the shop matters too. Essential items such as milk and eggs are often put at the back, so that customers must walk past hundreds of other products to reach them. The products that make the most profit are put at eye level, while cheaper alternatives are on the bottom shelf. Candy and chocolate wait by the checkout, where tired parents with bored children are least able to resist.
+
+More recently, technology has allowed prices to change far more quickly. Some shops now use electronic labels that can be updated from a central computer in seconds, raising or cutting prices depending on the time of day, the weather or the amount of stock. Online, prices may even differ from one customer to another, based on their shopping history.
+
+None of this is illegal, and supermarkets argue that competition keeps prices low overall. But a little awareness goes a long way. Make a list before you go, compare unit prices, look at the top and bottom shelves, and remember that the deal that looks cheapest is not always the best one.`,
+      questions: [
+        [
+          ["Why do supermarkets keep the prices of milk and bread low?", "超市为什么把牛奶和面包的价格定得很低？"],
+          ["Customers remember them, so the whole shop seems good value", "顾客记得这些价格，于是觉得整个超市都很划算"],
+          [
+            ["The government sets the price of these items", "这些商品的价格由政府规定"],
+            ["These items are the most profitable", "这些商品利润最高"],
+          ],
+          [
+            "\"They therefore keep these 'known value' items cheap ... to create the impression that the whole shop is good value.\"",
+            '因此它们让这些"熟知价格"的商品保持便宜，营造整个超市都很划算的印象。',
+          ],
+        ],
+        [
+          ["Why are essential items often placed at the back of the shop?", "必需品为什么常常放在超市后面？"],
+          ["So customers walk past many other products to reach them", "让顾客经过许多其他商品才能拿到"],
+          [
+            ["Because they need to be kept cold", "因为它们需要冷藏"],
+            ["Because they are delivered through the back door", "因为它们是从后门送进来的"],
+          ],
+          [
+            '"Essential items such as milk and eggs are often put at the back, so that customers must walk past hundreds of other products to reach them."',
+            "牛奶和鸡蛋等必需品常放在后面，顾客必须经过数百种其他商品才能拿到。",
+          ],
+        ],
+        [
+          ["What does the writer advise shoppers to do?", "作者建议购物者怎样做？"],
+          ["Make a list and compare unit prices", "列购物清单，比较单价"],
+          [
+            ["Always buy the largest packs", "总是买最大包装"],
+            ["Only shop when there are special offers", "只在有特价时购物"],
+          ],
+          [
+            '"Make a list before you go, compare unit prices, look at the top and bottom shelves."',
+            "去之前列好清单，比较单价，看看最上层和最下层的货架。",
           ],
         ],
       ],

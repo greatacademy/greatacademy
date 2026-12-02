@@ -1,5 +1,4 @@
-// The reading unit of the B2 theme Society and Change: cities, an emptied village, aging, four generations, the fall
-// of Rome, refugees, measuring equality and a law against smoking.
+// The reading unit of the B2 theme Society and Change: how people live together, and how families, towns and countries change.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -484,6 +483,60 @@ The story shows how a law can change not only behaviour but also social norms. T
           [
             '"Within a year, surveys showed that more than ninety percent of pubs were following the rules... a majority of people, and many people who smoked, came to support the ban."',
             "一年内九成以上的酒吧遵守规定，大多数人（包括许多吸烟者）转而支持禁令。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b2-society-the-rise-of-living-alone",
+      title: ["The Rise of Living Alone", "独居的兴起"],
+      body: `For most of human history, living alone was rare and usually seen as sad. People lived with their parents until they married, and then with their own children, often in houses shared by three generations. Today, in many wealthy countries, more than a quarter of all households consist of a single person. In some Scandinavian cities, the figure is close to half. The same trend is now visible in China, Japan and South Korea, where many millions of people live on their own.
+
+Several forces lie behind this change. The most obvious is money: living alone is expensive, and it only becomes common when large numbers of people can afford their own home. Another is the changing role of women. As more women have entered higher education and work that pays well, they have gained the freedom to delay marriage, to leave bad relationships and to live on their own. People are also living longer, and many elderly people, especially women whose husbands have died, now spend the last decades of their lives alone rather than moving in with their children.
+
+There are also cultural reasons. In many societies, independence has become a value in itself. For a young professional, having your own flat is a sign of being an adult and of success, not of failure. Technology has made living alone easier and less isolated: you can order dinner, watch a film and talk to your friends without leaving your sofa.
+
+Not everyone sees the trend as positive. Critics warn that living alone can lead to loneliness, which research has connected with depression, heart disease and early death. Elderly people who live alone may have nobody to notice if they fall ill. And households of one person use more energy, land and resources per person than larger ones.
+
+Yet researchers who have studied people who live alone often find a more complex picture. Many of them are not isolated at all. In fact, some studies suggest that people who live alone are more likely than married people to spend time with friends, go to public events and join clubs. Living alone, they argue, does not always mean being alone.
+
+Governments and cities are now starting to adapt. Some are building smaller flats with shared kitchens and gardens, designed to combine privacy with community. Others run plans that connect older people who live alone with volunteers or students. Whatever we think of it, the household of one seems likely to remain a permanent feature of modern life.`,
+      names: ["Scandinavian", "China", "Japan", "South", "Korea"],
+      questions: [
+        [
+          ["What is the most obvious reason for the rise of living alone?", "独居增多最明显的原因是什么？"],
+          ["More people can afford their own home", "更多人买得起或租得起自己的住处"],
+          [
+            ["Families have become less friendly", "家庭变得不那么友好了"],
+            ["Governments have encouraged it with laws", "政府用法律加以鼓励"],
+          ],
+          [
+            '"The most obvious is money: living alone is expensive, and it only becomes common when large numbers of people can afford their own home."',
+            "最明显的原因是钱：独居很贵，只有大量的人负担得起自己的住处时才会普遍。",
+          ],
+        ],
+        [
+          ["What worry do critics have about living alone?", "批评者对独居有什么担忧？"],
+          ["It can lead to loneliness and health problems", "它可能导致孤独和健康问题"],
+          [
+            ["It makes people work less hard", "它让人工作不努力"],
+            ["It causes the price of food to rise", "它导致食品价格上涨"],
+          ],
+          [
+            '"Critics warn that living alone can lead to loneliness, which research has connected with depression, heart disease and early death."',
+            "批评者警告，独居可能导致孤独，而研究把孤独与抑郁、心脏病和早亡联系在一起。",
+          ],
+        ],
+        [
+          ["What have some studies found about people who live alone?", "一些研究对独居者有什么发现？"],
+          ["They may spend more time with friends and at public events", "他们可能花更多时间和朋友相处、参加公共活动"],
+          [
+            ["They almost never leave their homes", "他们几乎从不出门"],
+            ["They are always younger than married people", "他们总是比已婚者年轻"],
+          ],
+          [
+            '"People who live alone are more likely than married people to spend time with friends, go to public events and join clubs."',
+            "独居者比已婚者更可能和朋友相处、参加公共活动和加入俱乐部。",
           ],
         ],
       ],
