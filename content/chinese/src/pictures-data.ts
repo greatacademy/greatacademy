@@ -3836,6 +3836,18 @@ export const notDrawn: readonly string[] = [
   "仪式",
   "礼仪",
   "祭祖",
+  "书法",
+  "戏曲",
+  "国旗",
+  "圆形",
+  "圆满",
+  "除了",
+  "除非",
+  "武器",
+  "征求",
+  "农历",
+  "阳历",
+  "节气",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
