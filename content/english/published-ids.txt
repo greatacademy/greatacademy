@@ -2451,6 +2451,7 @@ passage a2-animals-the-night-the-hamster-escaped
 passage a2-animals-the-oldest-animals-on-land
 passage a2-animals-the-panda-and-its-bamboo
 passage a2-animals-the-slowest-animal-in-the-trees
+passage a2-animals-the-smiling-axolotl
 passage a2-animals-the-snake-that-changes-its-skin
 passage a2-animals-the-snow-leopard
 passage a2-animals-the-tallest-animal
@@ -2463,6 +2464,7 @@ passage a2-cooking-a-bowl-of-rice-porridge
 passage a2-cooking-a-cake-for-grandpa
 passage a2-cooking-a-rainbow-fruit-salad
 passage a2-cooking-a-recipe-from-grandma
+passage a2-cooking-a-smoothie-for-breakfast
 passage a2-cooking-bread-from-three-ingredients
 passage a2-cooking-breakfast-around-the-world
 passage a2-cooking-cooking-without-an-oven
@@ -2526,6 +2528,7 @@ passage a2-festivals-qingming-a-day-to-remember
 passage a2-festivals-qixi-a-festival-of-love
 passage a2-festivals-remember-the-fifth-of-november
 passage a2-festivals-songkran-the-water-festival
+passage a2-festivals-spring-festival-in-london
 passage a2-festivals-thanksgiving
 passage a2-festivals-the-day-of-the-dead
 passage a2-festivals-the-double-ninth-festival
@@ -2579,6 +2582,7 @@ passage a2-health-why-we-get-hiccups
 passage a2-health-why-we-need-exercise
 passage a2-health-why-we-need-sleep
 passage a2-health-why-we-sneeze
+passage a2-health-why-we-yawn
 passage a2-health-your-lungs
 passage a2-jobs-a-bus-driver
 passage a2-jobs-a-day-as-a-translator
@@ -2607,6 +2611,7 @@ passage a2-jobs-the-carpenter
 passage a2-jobs-the-chef-who-was-a-scientist
 passage a2-jobs-the-delivery-driver
 passage a2-jobs-the-game-designer
+passage a2-jobs-the-island-doctor
 passage a2-jobs-the-lifeguard
 passage a2-jobs-the-mechanics-daughter
 passage a2-jobs-the-mountain-postman
@@ -2668,6 +2673,7 @@ passage a2-money-who-pays-for-dinner
 passage a2-money-why-a-piggy-bank
 passage a2-money-why-gold-costs-so-much
 passage a2-money-why-prices-change
+passage a2-money-why-tickets-cost-more-later
 passage a2-nature-a-night-under-the-stars
 passage a2-nature-a-world-under-the-ground
 passage a2-nature-astronauts-in-space
@@ -2685,6 +2691,7 @@ passage a2-nature-our-star
 passage a2-nature-reading-the-clouds
 passage a2-nature-rivers-of-ice
 passage a2-nature-stories-in-the-stone
+passage a2-nature-the-biggest-flower
 passage a2-nature-the-fast-growing-bamboo
 passage a2-nature-the-highest-mountain
 passage a2-nature-the-journey-of-water
@@ -2737,6 +2744,7 @@ passage a2-neighbors-the-garden-on-the-roof
 passage a2-neighbors-the-little-library-box
 passage a2-neighbors-the-morning-of-the-big-snow
 passage a2-neighbors-the-music-under-my-window
+passage a2-neighbors-the-neighbor-who-was-a-teacher
 passage a2-neighbors-the-new-bakery-on-the-square
 passage a2-neighbors-the-night-the-lights-went-out
 passage a2-neighbors-the-old-tree-on-our-street
@@ -2776,6 +2784,7 @@ passage a2-sports-tennis-on-the-grass
 passage a2-sports-the-big-men-of-sumo
 passage a2-sports-the-climbing-wall
 passage a2-sports-the-coachs-advice
+passage a2-sports-the-dragon-boat-race
 passage a2-sports-the-fastest-sport
 passage a2-sports-the-first-olympic-games
 passage a2-sports-the-long-race
@@ -2824,6 +2833,7 @@ passage a2-tech-the-internet-under-the-sea
 passage a2-tech-the-light-bulb
 passage a2-tech-the-password-problem
 passage a2-tech-the-speaker-that-listens
+passage a2-tech-the-washing-machine
 passage a2-tech-too-much-screen-time
 passage a2-tech-what-happens-to-old-phones
 passage a2-technology-a-robot-car-on-mars
@@ -2873,6 +2883,7 @@ passage a2-travel-the-wrong-room
 passage a2-travel-three-days-in-xian
 passage a2-travel-travel-in-the-future
 passage a2-travel-under-the-streets-of-london
+passage a2-travel-walking-on-the-glass-bridge
 passage a2-weekend-a-bike-ride-by-the-river
 passage a2-weekend-a-cooking-class
 passage a2-weekend-a-day-at-the-zoo
@@ -2895,6 +2906,7 @@ passage a2-weekend-my-first-big-match
 passage a2-weekend-my-first-bowl
 passage a2-weekend-my-first-sleepover
 passage a2-weekend-our-little-film
+passage a2-weekend-planting-a-vegetable-garden
 passage a2-weekend-sixty-minutes-to-get-out
 passage a2-weekend-teaching-my-brother-to-ride
 passage a2-weekend-the-board-game-afternoon

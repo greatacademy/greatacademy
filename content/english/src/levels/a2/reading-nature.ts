@@ -2074,5 +2074,69 @@ So soil is a treasure. We must look after it.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-biggest-flower",
+      title: ["The Biggest Flower in the World", "世界上最大的花"],
+      body: `Most flowers are small and smell sweet. But in the rainforests of Indonesia and Malaysia, there is a flower that is huge and smells terrible. It is called the rafflesia.
+
+The rafflesia is the biggest single flower in the world. It can be about one meter wide and weigh up to ten kilograms, as heavy as a small child. It has five thick red petals with white spots, and a big hole in the middle.
+
+The rafflesia is a very strange plant. It has no leaves, no stem and no roots. It lives inside another plant, a kind of vine, and takes all its food and water from it. For most of its life, you cannot see it at all. Then a small bud appears on the vine. The bud grows slowly for many months, until it opens into a giant flower.
+
+When it opens, it smells like old, bad meat. People call it the "corpse flower". This smell sounds horrible to us, but it is useful for the flower. It brings flies, and the flies carry pollen from one flower to another.
+
+The flower only lives for about a week. Then it turns black and dies. Because it is so rare, people travel a long way to see one in the forest.`,
+      names: ["Indonesia", "Malaysia"],
+      glossed: [
+        "rainforests",
+        "rafflesia",
+        "weigh",
+        "kilograms",
+        "petals",
+        "spots",
+        "stem",
+        "roots",
+        "vine",
+        "bud",
+        "giant",
+        "corpse",
+        "horrible",
+        "flies",
+        "pollen",
+        "rare",
+      ],
+      questions: [
+        [
+          ["How big can the rafflesia be?", "大王花能长多大？"],
+          ["About one meter wide", "大约一米宽"],
+          [
+            ["As small as a coin", "像硬币一样小"],
+            ["As tall as a house", "像房子一样高"],
+          ],
+          ['"It can be about one meter wide and weigh up to ten kilograms."', "它能有大约一米宽，重达十公斤。"],
+        ],
+        [
+          ["Where does the rafflesia get its food?", "大王花从哪里获得养分？"],
+          ["From the vine it lives inside", "从它寄生的藤蔓里"],
+          [
+            ["From its leaves", "从它的叶子"],
+            ["From the sun only", "只从太阳"],
+          ],
+          [
+            '"It lives inside another plant, a kind of vine, and takes all its food and water from it."',
+            "它寄生在一种藤蔓里，从中获取全部养分和水分。",
+          ],
+        ],
+        [
+          ["Why is the bad smell useful?", "难闻的气味有什么用？"],
+          ["It brings flies that carry pollen", "它引来传播花粉的苍蝇"],
+          [
+            ["It keeps people away", "让人走开"],
+            ["It makes it grow bigger", "让它长得更大"],
+          ],
+          ['"It brings flies, and the flies carry pollen from one flower to another."', "它引来苍蝇，苍蝇把花粉从一朵花带到另一朵花。"],
+        ],
+      ],
+    }),
   ],
 };

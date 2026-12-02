@@ -2234,5 +2234,64 @@ Today there are not as many monarchs, so many people grow milkweed in their gard
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-smiling-axolotl",
+      title: ["The Smiling Axolotl", "微笑的六角恐龙"],
+      body: `The axolotl is a strange and beautiful animal. It has a wide head, small eyes and a mouth that looks like it is always smiling. On each side of its head, there are three feathery parts that look like branches. These are its gills, and they help it breathe under the water.
+
+Axolotls come from only one place in the wild: the lakes and canals near Mexico City. They are a kind of salamander. Most salamanders start life in water and then move onto land when they grow up. But axolotls are different. They stay in the water all their lives, and they keep their baby features, like their gills, even as adults.
+
+Axolotls have an amazing power. If an axolotl loses a leg, it can grow a new one! It can even repair parts of its heart and brain. Scientists study axolotls to learn how this works. Maybe one day it will help doctors heal people.
+
+Sadly, there are very few axolotls left in the wild. The water near Mexico City has become dirty, and people have put other fish in the lakes that eat young axolotls. But axolotls are popular pets around the world, and people are working to protect the ones in Mexico.`,
+      names: ["Mexico", "City"],
+      glossed: [
+        "axolotl",
+        "axolotls",
+        "feathery",
+        "branches",
+        "gills",
+        "breathe",
+        "canals",
+        "salamander",
+        "salamanders",
+        "features",
+        "adults",
+        "amazing",
+        "repair",
+        "heal",
+        "sadly",
+        "pets",
+      ],
+      questions: [
+        [
+          ["What are the feathery parts on its head?", "它头上羽毛状的部分是什么？"],
+          ["Its gills", "它的鳃"],
+          [
+            ["Its ears", "它的耳朵"],
+            ["Its hair", "它的头发"],
+          ],
+          ['"These are its gills, and they help it breathe under the water."', "这些是它的鳃，帮助它在水下呼吸。"],
+        ],
+        [
+          ["How are axolotls different from most salamanders?", "六角恐龙和大多数蝾螈有什么不同？"],
+          ["They stay in the water all their lives", "它们一生都待在水里"],
+          [
+            ["They live in trees", "它们住在树上"],
+            ["They cannot swim", "它们不会游泳"],
+          ],
+          ['"They stay in the water all their lives."', "它们一生都待在水里。"],
+        ],
+        [
+          ["What amazing power do axolotls have?", "六角恐龙有什么惊人的能力？"],
+          ["They can grow a new leg", "它们能长出新腿"],
+          [
+            ["They can fly", "它们会飞"],
+            ["They can change color", "它们能变色"],
+          ],
+          ['"If an axolotl loses a leg, it can grow a new one!"', "如果六角恐龙失去一条腿，它能长出一条新的！"],
+        ],
+      ],
+    }),
   ],
 };

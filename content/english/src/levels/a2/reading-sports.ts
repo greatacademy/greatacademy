@@ -2207,5 +2207,49 @@ There are six big competitions every year, each fifteen days long. The best wres
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-dragon-boat-race",
+      title: ["The Dragon Boat Race", "龙舟赛"],
+      body: `Every year at the Dragon Boat Festival, our town has a dragon boat race on the river. This year, for the first time, my dad was on one of the teams.
+
+A dragon boat is long and narrow. At the front, there is a wooden dragon head, and at the back there is a tail. About twenty people sit in pairs and paddle. At the front, one person sits and beats a big drum. At the back, another person stands and steers the boat.
+
+For two months before the race, my dad and his team practiced three evenings a week. "The drum is the heart of the boat," he told me. "Everyone must paddle at the same time as the drum. If one person is late, the boat loses speed."
+
+On the day of the race, thousands of people stood along the river. The boats waited in a line. When the start signal came, the drums began to beat, and the boats shot forward. The water flew everywhere. Everyone on the bank shouted and cheered.
+
+Dad and his team came second. They were very happy, and that night we ate zongzi together, the traditional food of the festival. Next year, my dad wants to win. Maybe I will join the team for children.`,
+      names: ["Dragon", "Boat", "Festival"],
+      glossed: ["dragon", "narrow", "pairs", "paddle", "beats", "drum", "drums", "steers", "signal", "bank", "zongzi", "traditional"],
+      questions: [
+        [
+          ["What does the person at the front do?", "前面的人做什么？"],
+          ["Beats a big drum", "敲一面大鼓"],
+          [
+            ["Steers the boat", "掌舵"],
+            ["Sleeps", "睡觉"],
+          ],
+          ['"At the front, one person sits and beats a big drum."', "前面坐着一个人敲大鼓。"],
+        ],
+        [
+          ['What is "the heart of the boat"?', '什么是"船的心脏"？'],
+          ["The drum", "鼓"],
+          [
+            ["The dragon head", "龙头"],
+            ["The river", "河"],
+          ],
+          ['"The drum is the heart of the boat," he told me.', '他告诉我："鼓是船的心脏。"'],
+        ],
+        [
+          ["Where did the team finish?", "这个队得了第几名？"],
+          ["Second", "第二名"],
+          [
+            ["First", "第一名"],
+            ["Last", "最后一名"],
+          ],
+          ['"Dad and his team came second."', "爸爸的队得了第二名。"],
+        ],
+      ],
+    }),
   ],
 };

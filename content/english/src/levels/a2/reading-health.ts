@@ -2202,5 +2202,65 @@ If your hiccups last for more than two days, you should see a doctor.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-health-why-we-yawn",
+      title: ["Why We Yawn", "我们为什么打哈欠"],
+      body: `Have you ever seen someone yawn and then yawned too? It happens to almost everyone. Yawning is a strange thing that people and many animals do, but scientists still do not fully understand it.
+
+When you yawn, you open your mouth very wide and take a long, deep breath. Your eyes may close, and sometimes they fill with tears. A yawn usually takes about six seconds.
+
+We often yawn when we are tired or bored, and when we wake up in the morning. For a long time, people thought we yawned because our bodies needed more oxygen. But scientists tested this idea, and it does not seem to be true.
+
+One newer idea is that yawning cools the brain. When you take a big breath, cool air goes into your body, and this may help your brain work better. Some studies show that people yawn more when their head is warm.
+
+Yawns are also catching. If you see, hear or even read about yawning, you may start to yawn. Scientists think this is connected to how we feel what other people feel. Interestingly, people catch yawns more often from family and friends than from strangers. Dogs can even catch yawns from their owners!
+
+Are you yawning now?`,
+      glossed: [
+        "yawn",
+        "yawned",
+        "yawning",
+        "yawns",
+        "fully",
+        "breath",
+        "tears",
+        "oxygen",
+        "tested",
+        "cools",
+        "catching",
+        "interestingly",
+        "strangers",
+        "owners",
+      ],
+      questions: [
+        [
+          ["How long does a yawn usually last?", "一个哈欠通常持续多久？"],
+          ["About six seconds", "大约六秒"],
+          [
+            ["About one minute", "大约一分钟"],
+            ["About one second", "大约一秒"],
+          ],
+          ['"A yawn usually takes about six seconds."', "一个哈欠通常持续大约六秒。"],
+        ],
+        [
+          ["What is one newer idea about yawning?", "关于打哈欠的一个新观点是什么？"],
+          ["It cools the brain", "它给大脑降温"],
+          [
+            ["It gives us more oxygen", "它给我们更多氧气"],
+            ["It makes us hungry", "它让我们饿"],
+          ],
+          ['"One newer idea is that yawning cools the brain."', "一个较新的观点是，打哈欠能给大脑降温。"],
+        ],
+        [
+          ["Who do people catch yawns from most often?", "人们最常被谁传染哈欠？"],
+          ["Family and friends", "家人和朋友"],
+          [
+            ["Strangers", "陌生人"],
+            ["Teachers", "老师"],
+          ],
+          ['"People catch yawns more often from family and friends than from strangers."', "人们更常被家人和朋友而不是陌生人传染哈欠。"],
+        ],
+      ],
+    }),
   ],
 };

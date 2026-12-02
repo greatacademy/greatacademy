@@ -2098,5 +2098,51 @@ Grandma Zhou said, "Shouting does not move cars. Talking does."`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-neighbor-who-was-a-teacher",
+      title: ["The Neighbor Who Was a Teacher", "当过老师的邻居"],
+      body: `Mr Gao lives next door to us. He is eighty years old, and he walks with a stick. For a long time, I only said hello to him on the stairs. I did not know much about him.
+
+One day, I was sitting on the steps outside our building with my math homework. I was almost crying, because I could not understand it. Mr Gao came out with his newspaper. "What's wrong?" he asked. I showed him my homework.
+
+He sat down next to me and looked at it. Then he took a pencil and drew a picture. "Look," he said. "Think of it like this." Suddenly, I understood! He explained the next question too, and then he let me try the last one alone. I got it right.
+
+"How do you know so much about math?" I asked. He smiled. "I was a math teacher for forty years," he said.
+
+Now I visit Mr Gao every Wednesday after school. He helps me with my homework, and I help him with his phone, because he finds it difficult. Sometimes he tells me stories about his students long ago. Some of them are now doctors and engineers.
+
+My grades are better now. But the best thing is that I have a new friend.`,
+      names: ["Mr", "Gao"],
+      glossed: ["stairs", "steps", "grades"],
+      questions: [
+        [
+          ["Why was the writer almost crying?", "作者为什么快哭了？"],
+          ["The writer could not understand the math homework", "作者看不懂数学作业"],
+          [
+            ["The writer lost a key", "作者丢了钥匙"],
+            ["Mr Gao was angry", "高先生生气了"],
+          ],
+          ['"I was almost crying, because I could not understand it."', "我快哭了，因为我看不懂。"],
+        ],
+        [
+          ["What was Mr Gao's job before?", "高先生以前做什么工作？"],
+          ["A math teacher", "数学老师"],
+          [
+            ["A doctor", "医生"],
+            ["An engineer", "工程师"],
+          ],
+          ['"I was a math teacher for forty years," he said.', '他说："我当了四十年数学老师。"'],
+        ],
+        [
+          ["How does the writer help Mr Gao?", "作者怎样帮助高先生？"],
+          ["With his phone", "帮他用手机"],
+          [
+            ["With his math", "帮他做数学"],
+            ["With his shopping", "帮他买东西"],
+          ],
+          ['"I help him with his phone, because he finds it difficult."', "我帮他用手机，因为他觉得手机很难。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -2162,5 +2162,67 @@ Then sit down in the sun, eat and enjoy the smell of the smoke.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-a-smoothie-for-breakfast",
+      title: ["A Smoothie for Breakfast", "早餐奶昔"],
+      body: `Every morning, my brother and I are in a hurry. We often do not have time for a big breakfast. So last month, my mom bought a blender, and now we make smoothies.
+
+A smoothie is a thick, cold drink made from fruit. You put the fruit into the blender with some milk, yogurt or juice. The blender turns very fast and mixes everything until it is smooth. That is why it is called a smoothie.
+
+My favorite smoothie is banana and strawberry. Here is how I make it. I cut one banana into pieces. I wash six strawberries and take off the green leaves. I put the fruit into the blender with a cup of milk and two spoons of yogurt. Then I close the lid and press the button for about thirty seconds. It is ready!
+
+You can also add other things. My brother likes to add a spoon of peanut butter. My mom adds some oats, so the smoothie keeps her full until lunch. In summer, we add some ice to make it colder.
+
+Smoothies are a quick way to eat more fruit. But our doctor says it is still good to eat whole fruit too, because chewing is good for your teeth.`,
+      glossed: [
+        "smoothie",
+        "smoothies",
+        "blender",
+        "yogurt",
+        "banana",
+        "strawberry",
+        "strawberries",
+        "spoons",
+        "lid",
+        "peanut",
+        "oats",
+        "chewing",
+      ],
+      questions: [
+        [
+          ["Why did Mom buy a blender?", "妈妈为什么买了搅拌机？"],
+          ["They often did not have time for a big breakfast", "他们常常没时间吃丰盛的早餐"],
+          [
+            ["She wanted to make soup", "她想做汤"],
+            ["The old one was broken", "旧的坏了"],
+          ],
+          [
+            '"We often do not have time for a big breakfast. So last month, my mom bought a blender."',
+            "我们常常没时间吃丰盛的早餐，所以上个月妈妈买了一台搅拌机。",
+          ],
+        ],
+        [
+          ["Why does Mom add oats?", "妈妈为什么加燕麦？"],
+          ["So the smoothie keeps her full until lunch", "让奶昔使她饱到午饭"],
+          [
+            ["To make it sweet", "让它变甜"],
+            ["To make it cold", "让它变凉"],
+          ],
+          ['"My mom adds some oats, so the smoothie keeps her full until lunch."', "妈妈加一些燕麦，这样奶昔能让她饱到午饭。"],
+        ],
+        [
+          ["What does the doctor say?", "医生说了什么？"],
+          ["It is still good to eat whole fruit too", "吃完整的水果也很好"],
+          [
+            ["Never eat smoothies", "永远别喝奶昔"],
+            ["Only drink milk", "只喝牛奶"],
+          ],
+          [
+            '"Our doctor says it is still good to eat whole fruit too, because chewing is good for your teeth."',
+            "医生说吃完整的水果也很好，因为咀嚼对牙齿有益。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

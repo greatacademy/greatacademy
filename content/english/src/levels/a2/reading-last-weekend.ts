@@ -2011,5 +2011,48 @@ We got home at ten. I was tired but happy. That night, I dreamed that I was sail
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-planting-a-vegetable-garden",
+      title: ["Planting a Vegetable Garden", "种菜园"],
+      body: `Last Sunday was warm and sunny, so my grandpa and I planted a vegetable garden behind his house.
+
+In the morning, we got the ground ready. Grandpa used a big fork to turn the soil, and I took out the stones and the weeds. It was hard work, and soon my hands were dirty and my back was sore. Then we put some old leaves and food waste into the soil. "This is food for the plants," Grandpa said.
+
+Next, we planted the vegetables. We made long, straight lines in the soil with a stick. In the first line, we put small tomato plants that Grandpa had grown in pots. In the next lines, we planted beans, carrots and lettuce seeds. Grandpa showed me how deep to put each seed. "Carrot seeds are tiny," he said, "so don't put them too deep."
+
+At the end, we gave water to everything carefully. I made small signs from wood so that we would remember what was in each line.
+
+Every day after school, I go to the house of Grandpa to water the garden. Yesterday, I saw the first green shoots coming out of the ground! Grandpa says we will eat our first lettuce in about six weeks. I can't wait.`,
+      glossed: ["soil", "weeds", "sore", "waste", "straight", "beans", "carrots", "carrot", "lettuce", "seeds", "seed", "shoots"],
+      questions: [
+        [
+          ["What did Grandpa put into the soil?", "爷爷往土里放了什么？"],
+          ["Old leaves and food waste", "旧叶子和厨余"],
+          [
+            ["Sand and stones", "沙子和石头"],
+            ["Sugar and water", "糖和水"],
+          ],
+          ['"Then we put some old leaves and food waste into the soil."', "然后我们往土里放了一些旧叶子和厨余。"],
+        ],
+        [
+          ["Why should carrot seeds not go too deep?", "胡萝卜种子为什么不能埋太深？"],
+          ["They are tiny", "它们很小"],
+          [
+            ["They are very big", "它们很大"],
+            ["They need a lot of water", "它们需要很多水"],
+          ],
+          ['"Carrot seeds are tiny," he said, "so don\'t put them too deep."', '他说："胡萝卜种子很小，所以别埋太深。"'],
+        ],
+        [
+          ["What did the writer see yesterday?", "作者昨天看到了什么？"],
+          ["The first green shoots", "第一批绿芽"],
+          [
+            ["A big tomato", "一个大番茄"],
+            ["A rabbit", "一只兔子"],
+          ],
+          ['"Yesterday, I saw the first green shoots coming out of the ground!"', "昨天我看到第一批绿芽从地里冒出来了！"],
+        ],
+      ],
+    }),
   ],
 };

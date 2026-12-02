@@ -2104,5 +2104,52 @@ Leo loves his job. "I have the best view in the city," he says.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-island-doctor",
+      title: ["The Island Doctor", "海岛医生"],
+      body: `Dr Lin is the only doctor on a small island in the East China Sea. About two thousand people live on the island. Most of them are fishermen and their families. The nearest hospital is two hours away by boat.
+
+Every morning, Dr Lin opens her small clinic at eight o'clock. People come with colds, coughs, cuts and back pain. She also checks babies and visits old people at home. "I know everyone on the island," she says. "I know their families and their history. That helps me a lot."
+
+It is not easy to be the only doctor. She cannot ask a colleague for help when she is not sure. So she often talks to doctors in the city hospital on a video call. They look at photos and test results together.
+
+The hardest days are when there is an emergency, such as a heart attack or a bad accident. In good weather, a fast boat can take the patient to the hospital. But when there is a storm, boats cannot go out. Then Dr Lin must look after the patient alone until the storm ends. Sometimes a helicopter comes.
+
+Dr Lin grew up on the island. "When I was a child, we had no doctor here," she says. "I wanted to change that."`,
+      names: ["Dr", "Lin", "East", "China", "Sea"],
+      glossed: ["colds", "fishermen", "clinic", "coughs", "colleague", "emergency", "attack", "helicopter"],
+      questions: [
+        [
+          ["How far is the nearest hospital?", "最近的医院有多远？"],
+          ["Two hours away by boat", "坐船两个小时"],
+          [
+            ["Ten minutes on foot", "走路十分钟"],
+            ["On the island", "就在岛上"],
+          ],
+          ['"The nearest hospital is two hours away by boat."', "最近的医院坐船要两个小时。"],
+        ],
+        [
+          ["How does Dr Lin get help when she is not sure?", "林医生拿不准时怎样寻求帮助？"],
+          ["She talks to city doctors on a video call", "她通过视频电话和城里的医生交流"],
+          [
+            ["She asks the fishermen", "她问渔民"],
+            ["She reads old books only", "她只看旧书"],
+          ],
+          ['"She often talks to doctors in the city hospital on a video call."', "她常通过视频电话和城里医院的医生交流。"],
+        ],
+        [
+          ["Why did Dr Lin become the island doctor?", "林医生为什么成为海岛医生？"],
+          ["There was no doctor when she was a child", "她小时候岛上没有医生"],
+          [
+            ["She wanted to go fishing", "她想去钓鱼"],
+            ["The city was too noisy", "城市太吵"],
+          ],
+          [
+            '"When I was a child, we had no doctor here," she says. "I wanted to change that."',
+            '她说："我小时候这里没有医生，我想改变这一点。"',
+          ],
+        ],
+      ],
+    }),
   ],
 };

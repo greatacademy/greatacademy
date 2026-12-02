@@ -2108,5 +2108,49 @@ Remember these rules. Never share passwords or codes. Do not click links in stra
         ],
       ],
     }),
+    passage({
+      id: "a2-money-why-tickets-cost-more-later",
+      title: ["Why Tickets Cost More Later", "为什么票越晚买越贵"],
+      body: `In March, my family wanted to fly to Hainan for the summer holiday. My dad looked at tickets online. A ticket cost eight hundred yuan. "That's a bit expensive," he said. "Let's wait and see."
+
+We waited. In May, he looked again. Now the same ticket cost one thousand two hundred yuan! In June, it cost one thousand six hundred. Dad was not happy. "Why do prices go up like this?" I asked.
+
+My aunt works for an airline, so I asked her. She explained that airlines change their prices all the time. A plane has a fixed number of seats. When there are many empty seats, the airline sells them cheaply to fill them. As the seats are sold and the flight gets nearer, there are not many seats left, and the price goes up. Also, many people want to travel during the holidays, so prices are higher then.
+
+"So the best time to buy is early," my aunt said. "But sometimes, if a flight is not full, there are cheap tickets at the last minute. It is a bit like a game."
+
+Hotels, trains and concerts often work in the same way. Now my dad buys tickets as soon as we know our plans. Next year, we will book in March!`,
+      names: ["March", "Hainan", "May", "June"],
+      glossed: ["yuan", "airline", "airlines", "fixed", "cheaply", "flight", "concerts", "book"],
+      questions: [
+        [
+          ["What happened to the ticket price from March to June?", "从三月到六月票价怎样了？"],
+          ["It went up from 800 to 1,600 yuan", "从八百元涨到一千六百元"],
+          [
+            ["It went down", "降了"],
+            ["It stayed the same", "没变"],
+          ],
+          ['"In June, it cost one thousand six hundred."', "六月时，票价涨到一千六百元。"],
+        ],
+        [
+          ["Why do airlines sell seats cheaply at first?", "航空公司为什么一开始便宜卖座位？"],
+          ["To fill the many empty seats", "为了填满许多空座"],
+          [
+            ["Because the planes are old", "因为飞机旧了"],
+            ["Because nobody likes flying", "因为没人喜欢坐飞机"],
+          ],
+          ['"When there are many empty seats, the airline sells them cheaply to fill them."', "空座很多时，航空公司就便宜卖票来坐满。"],
+        ],
+        [
+          ["What does the family do now?", "这家人现在怎么做？"],
+          ["Buy tickets as soon as they know their plans", "一确定计划就买票"],
+          [
+            ["Always wait until the last minute", "总是等到最后一刻"],
+            ["Never fly again", "再也不坐飞机"],
+          ],
+          ['"Now my dad buys tickets as soon as we know our plans."', "现在我们一确定计划，爸爸就买票。"],
+        ],
+      ],
+    }),
   ],
 };

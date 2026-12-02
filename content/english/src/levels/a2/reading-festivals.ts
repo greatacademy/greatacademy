@@ -2108,5 +2108,64 @@ In 2023, Songkran joined a world list of special old festivals.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-spring-festival-in-london",
+      title: ["Spring Festival in London", "伦敦的春节"],
+      body: `Spring Festival is not only celebrated in China. In many cities around the world, people celebrate it too. One of the biggest celebrations outside Asia is in London.
+
+My cousin Amy lives in London, and this year she sent me photos and a long message about it.
+
+"The celebration was on the Sunday after the new year," she wrote. "It was cold, but there were thousands of people in the streets. Many of them were not Chinese. Everyone wanted to see the parade."
+
+The parade started in the morning. There were lion dancers, dragon dancers and people playing drums. Some children wore red clothes and carried lanterns. The dragon was very long, and about ten people held it up on sticks. It moved like a real animal.
+
+Then the parade arrived at Trafalgar Square, one of the most famous squares in London. There was a big stage there, with music, kung fu shows and singing. In Chinatown, near the square, red lanterns hung across the streets. The restaurants were full, and people waited in long lines for dumplings.
+
+"It felt like home," Amy wrote. "But it was also special to see people from so many countries enjoying our festival."`,
+      names: ["Spring", "Festival", "China", "Asia", "London", "Amy", "Sunday", "Chinese", "Trafalgar", "Square", "Chinatown"],
+      glossed: [
+        "celebrations",
+        "celebration",
+        "parade",
+        "lion",
+        "dancers",
+        "dragon",
+        "drums",
+        "lanterns",
+        "squares",
+        "kung",
+        "fu",
+        "dumplings",
+      ],
+      questions: [
+        [
+          ["Who went to the celebration in London?", "谁去了伦敦的庆祝活动？"],
+          ["Thousands of people, many of them not Chinese", "成千上万的人，很多不是中国人"],
+          [
+            ["Only Chinese people", "只有中国人"],
+            ["Only children", "只有孩子"],
+          ],
+          ['"There were thousands of people in the streets. Many of them were not Chinese."', "街上有成千上万的人，很多都不是中国人。"],
+        ],
+        [
+          ["How many people held up the dragon?", "多少人举着龙？"],
+          ["About ten", "大约十个"],
+          [
+            ["Two", "两个"],
+            ["One hundred", "一百个"],
+          ],
+          ['"The dragon was very long, and about ten people held it up on sticks."', "龙很长，大约十个人用杆子把它举起来。"],
+        ],
+        [
+          ["How did Amy feel?", "埃米感觉怎样？"],
+          ["It felt like home", "感觉像在家一样"],
+          [
+            ["She felt very cold and sad", "她感到又冷又难过"],
+            ["She was bored", "她觉得无聊"],
+          ],
+          ['"It felt like home," Amy wrote.', '埃米写道："感觉像在家一样。"'],
+        ],
+      ],
+    }),
   ],
 };

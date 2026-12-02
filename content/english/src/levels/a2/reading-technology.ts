@@ -2303,5 +2303,46 @@ But be careful. When you walk near roads, you need to hear cars and bikes. So ta
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-the-washing-machine",
+      title: ["The Machine That Gave Us Time", "给我们时间的机器"],
+      body: `Imagine washing all the clothes of your family by hand. A hundred years ago, that is what most people did. Washing day was usually once a week, and it was hard work. People had to carry water, heat it on a fire, rub the clothes on a board, then wring the water out by hand.
+
+The first washing machines were made of wood, and people turned them by hand. In the early twentieth century, inventors added electric motors. At first, these machines were expensive and sometimes dangerous. But they slowly became cheaper and safer. By the middle of the century, many families in rich countries had one.
+
+A modern washing machine does everything by itself. You put in the clothes and some soap and press a button. The machine fills with water, heats it, turns the clothes around and around, then empties the water. At the end, it spins very fast to push the water out of the clothes.
+
+Some people say the washing machine changed the world as much as the internet. Before it, many women spent many hours a week washing clothes. With a machine, they had more time for work, study and rest. Today, washing machines are still not common in some parts of the world, and many people still wash clothes by hand.`,
+      glossed: ["rub", "wring", "inventors", "electric", "motors", "soap", "empties", "spins"],
+      questions: [
+        [
+          ["How often was washing day a hundred years ago?", "一百年前多久洗一次衣服？"],
+          ["Usually once a week", "通常每周一次"],
+          [
+            ["Every day", "每天"],
+            ["Once a year", "一年一次"],
+          ],
+          ['"Washing day was usually once a week, and it was hard work."', "洗衣日通常每周一次，而且很辛苦。"],
+        ],
+        [
+          ["What does the machine do at the end?", "洗衣机最后做什么？"],
+          ["It spins very fast to push the water out", "高速旋转把水甩出"],
+          [
+            ["It heats the clothes", "加热衣服"],
+            ["It folds the clothes", "叠衣服"],
+          ],
+          ['"At the end, it spins very fast to push the water out of the clothes."', "最后它高速旋转，把水从衣服里甩出去。"],
+        ],
+        [
+          ["How did washing machines change life for many women?", "洗衣机怎样改变了许多女性的生活？"],
+          ["They had more time for work, study and rest", "她们有了更多时间工作、学习和休息"],
+          [
+            ["They had to work longer", "她们得工作更久"],
+            ["They stopped wearing clothes", "她们不再穿衣服"],
+          ],
+          ['"With a machine, they had more time for work, study and rest."', "有了洗衣机，她们有了更多时间工作、学习和休息。"],
+        ],
+      ],
+    }),
   ],
 };

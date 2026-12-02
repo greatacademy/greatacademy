@@ -2148,5 +2148,52 @@ When the clouds open, the view is wonderful.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-walking-on-the-glass-bridge",
+      title: ["Walking on the Glass Bridge", "走玻璃桥"],
+      body: `Last October, my family visited Zhangjiajie in Hunan. It is famous for its tall, thin stone mountains. Some people say they look like the mountains in the film "Avatar". But I was most excited about one thing: the glass bridge.
+
+The glass bridge goes across a deep valley between two mountains. It is about four hundred meters long and three hundred meters above the ground. The floor of the bridge is made of glass, so you can see straight down.
+
+Before we went onto the bridge, we had to put soft covers on our shoes to protect the glass. My little sister ran onto the bridge at once. She was not afraid at all. But when I looked down, my legs felt weak. I could see the tops of the trees far below me. I held the side of the bridge and walked very slowly.
+
+In the middle of the bridge, a man jumped up and down to scare his friends. I almost screamed! But the glass is very strong. Each piece has three layers, and the bridge can hold hundreds of people at the same time.
+
+When I reached the other side, I felt proud. I was scared, but I did it. My sister wanted to walk across again!`,
+      names: ["October", "Zhangjiajie", "Hunan", "Avatar"],
+      glossed: ["glass", "valley", "straight", "covers", "scare", "screamed", "layers", "scared"],
+      questions: [
+        [
+          ["Why did they put covers on their shoes?", "他们为什么给鞋子套上鞋套？"],
+          ["To protect the glass", "保护玻璃"],
+          [
+            ["To keep their feet warm", "让脚保暖"],
+            ["Because it was raining", "因为在下雨"],
+          ],
+          ['"We had to put soft covers on our shoes to protect the glass."', "我们得给鞋子套上软鞋套来保护玻璃。"],
+        ],
+        [
+          ["How did the writer feel when looking down?", "作者往下看时感觉怎样？"],
+          ["The writer's legs felt weak", "作者腿发软"],
+          [
+            ["The writer was not afraid at all", "作者一点也不怕"],
+            ["The writer wanted to jump", "作者想跳"],
+          ],
+          ['"When I looked down, my legs felt weak."', "我往下看时，腿发软。"],
+        ],
+        [
+          ["Why is the bridge safe?", "为什么这座桥是安全的？"],
+          ["Each piece of glass has three layers", "每块玻璃有三层"],
+          [
+            ["Nobody is allowed to walk on it", "不允许任何人在上面走"],
+            ["It is very low", "它很低"],
+          ],
+          [
+            '"Each piece has three layers, and the bridge can hold hundreds of people at the same time."',
+            "每块玻璃有三层，桥能同时承受几百人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
