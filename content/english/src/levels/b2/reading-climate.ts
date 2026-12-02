@@ -1509,5 +1509,101 @@ In Jakarta, the government has begun to reduce groundwater pumping and expand pi
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-great-rainforest",
+      title: ["The great rainforest", "伟大的雨林"],
+      body: `The Amazon rainforest covers more than five million square kilometres, mainly in Brazil but also in eight other countries. It is the largest tropical rainforest on Earth and home to perhaps one in ten of all known species of plants and animals. Millions of people live in the region, including hundreds of indigenous groups. The forest also plays a vital role in the climate of the whole planet.
+
+The trees of the Amazon store huge amounts of carbon, taken from the air as carbon dioxide while they grow. When forest is cleared or burned, that carbon returns to the atmosphere, adding to global warming. The forest also produces much of its own rain. Trees draw water from the soil and release it into the air through their leaves. This moisture forms clouds that carry rain further inland and even to farming regions in the south of Brazil and neighbouring countries. Scientists sometimes call these moving streams of moisture "flying rivers".
+
+Since about 1970, a large part of the Amazon has been cut down, mainly to create pasture for cattle and fields for crops such as soya, but also for roads, mining and logging. Roughly a fifth of the Brazilian Amazon has been lost.
+
+Scientists have warned of a possible "tipping point". If too much forest is lost, the region may produce too little rain to support rainforest, and large parts could gradually turn into dry grassland, releasing enormous amounts of carbon. Some researchers estimate that this could happen if a fifth to a quarter of the forest is destroyed.
+
+But there is hope. Between 2004 and 2012, Brazil reduced deforestation in its part of the Amazon by around eighty percent. It used satellite monitoring to detect clearing quickly, increased law enforcement, created protected areas and recognised the land rights of indigenous groups, whose territories have some of the lowest rates of deforestation. Deforestation later rose again as policies changed, then fell once more after 2023, showing how much depends on political decisions.
+
+Protecting the Amazon also depends on the people who live there. Many are poor, and clearing land can seem like the only way to earn a living. Programmes that help communities earn money from the standing forest, through products such as nuts and fruits, sustainable fishing or payments for protecting trees, aim to make the forest worth more alive than dead.
+
+What happens to the Amazon in the coming decades will matter not only to Brazil and its neighbours, but to the climate of the whole world.`,
+      names: ["Amazon", "Brazil", "Earth", "Brazilian"],
+      glossed: [
+        "rainforest",
+        "tropical",
+        "species",
+        "indigenous",
+        "vital",
+        "carbon",
+        "dioxide",
+        "atmosphere",
+        "global",
+        "soil",
+        "moisture",
+        "inland",
+        "farming",
+        "neighbouring",
+        "streams",
+        "pasture",
+        "cattle",
+        "soya",
+        "mining",
+        "logging",
+        "roughly",
+        "clearing",
+        "cleared",
+        "tipping",
+        "grassland",
+        "threshold",
+        "absorb",
+        "deforestation",
+        "satellite",
+        "monitoring",
+        "detect",
+        "enforcement",
+        "territories",
+        "purchase",
+        "programmes",
+        "sustainable",
+        "fishing",
+        "payments",
+      ],
+      questions: [
+        [
+          ['What are "flying rivers"?', '什么是"飞行的河流"？'],
+          ["Moving streams of moisture from the forest that carry rain", "森林散发的水汽流，能带来降雨"],
+          [
+            ["Rivers that flood every year", "每年泛滥的河流"],
+            ["Birds that follow rivers", "沿着河流飞行的鸟"],
+          ],
+          [
+            "\"This moisture forms clouds that carry rain further inland ... Scientists sometimes call these moving streams of moisture 'flying rivers'.\"",
+            '这些水汽形成云，把雨带到更远的内陆，科学家有时称之为"飞行的河流"。',
+          ],
+        ],
+        [
+          ['What is the "tipping point" that scientists fear?', '科学家担心的"临界点"是什么？'],
+          ["Parts of the forest turning into dry grassland", "部分森林变成干燥的草原"],
+          [
+            ["The trees growing too tall", "树长得太高"],
+            ["Too much rain falling", "降雨太多"],
+          ],
+          [
+            '"Large parts could gradually turn into dry grassland, releasing enormous amounts of carbon."',
+            "大片地区可能逐渐变成干燥的草原，释放大量碳。",
+          ],
+        ],
+        [
+          ["How did Brazil reduce deforestation between 2004 and 2012?", "2004 年至 2012 年巴西怎样减少了森林砍伐？"],
+          ["Satellite monitoring, enforcement, protected areas and indigenous land rights", "卫星监测、执法、保护区和原住民土地权"],
+          [
+            ["By cutting more trees", "砍更多的树"],
+            ["By moving people into the forest", "让人们搬进森林"],
+          ],
+          [
+            '"It used satellite monitoring to detect clearing quickly, increased law enforcement, created protected areas and recognised the land rights of indigenous groups."',
+            "它用卫星监测迅速发现砍伐，加强执法，设立保护区，并承认原住民的土地权。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

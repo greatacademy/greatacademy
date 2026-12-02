@@ -1365,5 +1365,88 @@ Today, there are many thousands of universities around the world, and in many co
         ],
       ],
     }),
+    passage({
+      id: "b2-education-grouping-by-ability",
+      title: ["Grouping by ability", "按能力分组"],
+      body: `Should children who learn quickly be taught separately from those who learn more slowly? Schools around the world have answered this question in very different ways, and the debate about grouping by ability is one of the oldest in education.
+
+There are several forms of ability grouping. In some systems, students are sent to different schools at a young age based on tests or teacher recommendations. Germany, for example, has traditionally sent children at around ten years old to different types of secondary school, some leading to university and others to vocational training. Other systems keep all students in the same school but put them in separate classes, sometimes called streaming or tracking. A milder form, often called setting, groups students by ability in particular subjects, such as mathematics, while they stay together for others.
+
+People who support it argue that grouping allows teachers to match the pace and difficulty of lessons to students' needs. Students who learn fast are not bored, and students who need more time are not left behind.
+
+Research, however, has produced findings that concern many educators. On average, ability grouping seems to have little overall effect on achievement. Students in higher groups may gain slightly, but students in lower groups often fall further behind. Lower groups are more often taught by less experienced teachers, receive less challenging work and develop lower expectations of themselves. Because placement often reflects family background as much as ability, grouping can increase inequality. Students from poorer families and from minority groups are often overrepresented in lower groups. And once in a group, students rarely move up.
+
+The experience of Finland is often mentioned in this debate. From 1972, Finland replaced a system that divided students at around eleven with a comprehensive school that keeps all children together until the age of sixteen. Finland later achieved some of the best and most equal results in international tests, although many other factors, such as excellent teachers, also played a role. Studies of the reform suggest that it raised achievement among students from poorer families without making it worse for others.
+
+Many researchers now favour more flexible approaches. Teachers can keep mixed classes while providing extra support for students who are struggling and more challenging tasks for those who are ready. Short term groups for particular skills, which change frequently, seem to work better than permanent tracks.
+
+The debate continues because it touches on deep questions about fairness and the purpose of school. Should schools help every student go as far as possible, reduce differences between them, or both? Most educators agree on one thing: whatever the system, every student deserves high expectations and good teaching.`,
+      names: ["Germany", "Finland"],
+      glossed: [
+        "grouping",
+        "findings",
+        "separately",
+        "recommendations",
+        "traditionally",
+        "secondary",
+        "vocational",
+        "streaming",
+        "tracking",
+        "milder",
+        "setting",
+        "mathematics",
+        "pace",
+        "educators",
+        "overall",
+        "achievement",
+        "challenging",
+        "expectations",
+        "placement",
+        "inequality",
+        "minority",
+        "overrepresented",
+        "comprehensive",
+        "reform",
+        "flexible",
+        "frequently",
+        "permanent",
+        "tracks",
+      ],
+      questions: [
+        [
+          ['What is "setting"?', '什么是"分科分组"？'],
+          ["Grouping students by ability in particular subjects", "在特定科目中按能力分组"],
+          [
+            ["Sending children to different schools", "把孩子送到不同学校"],
+            ["Putting all students together for every subject", "所有科目都把学生放在一起"],
+          ],
+          [
+            '"A milder form, often called setting, groups students by ability in particular subjects, such as mathematics."',
+            "一种较温和的形式叫分科分组，在数学等特定科目中按能力分组。",
+          ],
+        ],
+        [
+          ["What happens to students in lower groups, according to research?", "研究显示，低水平组的学生会怎样？"],
+          ["They often fall further behind", "他们常常落得更远"],
+          [
+            ["They always move up quickly", "他们总是很快升组"],
+            ["They get the best teachers", "他们有最好的老师"],
+          ],
+          ['"Students in lower groups often fall further behind."', "低水平组的学生常常落得更远。"],
+        ],
+        [
+          ["What did Finland do?", "芬兰做了什么？"],
+          ["It kept all children together until sixteen", "让所有孩子在十六岁前一起上学"],
+          [
+            ["It divided children at age eleven", "它在十一岁时把孩子分流"],
+            ["It closed its schools", "它关闭了学校"],
+          ],
+          [
+            '"Finland replaced a system that divided students at around eleven with a comprehensive school that keeps all children together until the age of sixteen."',
+            "芬兰用一种让所有孩子在十六岁前一起上学的综合学校，取代了在十一岁左右分流的制度。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

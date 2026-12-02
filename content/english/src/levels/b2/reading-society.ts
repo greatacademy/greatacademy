@@ -1350,5 +1350,112 @@ In 1874, countries created the General Postal Union, later called the Universal 
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-invention-of-retirement",
+      title: ["The invention of retirement", "退休的发明"],
+      body: `For most of history, people did not retire. They worked as long as they were able, and when they could no longer work, they depended on their children, their savings or charity. The idea that most people should stop working at a fixed age and receive an income for the rest of their lives is less than one hundred and fifty years old.
+
+The first national pension system was introduced in Germany in 1889, under the chancellor Otto von Bismarck. Bismarck was not a radical reformer; he was a conservative who hoped that social insurance would reduce support for socialist parties among industrial workers. His system paid a pension to workers who reached the age of seventy, later reduced to sixty-five. At the time, relatively few workers lived that long, so the cost was limited.
+
+Other countries followed. Britain introduced a modest pension for poor people over seventy in 1908. In the United States, the Social Security system was created in 1935, during the Great Depression, when many older people had lost their savings and jobs. After the Second World War, pension systems expanded across Europe and beyond, and retirement became a normal stage of life.
+
+But life has changed since then. When Germany chose the age of seventy, average life expectancy at birth was around forty, although those who survived childhood often lived longer. Today, in many rich countries, a person who reaches sixty-five can expect to live another twenty years or more. At the same time, families are smaller. This means that the number of retired people is growing faster than the number of workers whose taxes pay for their pensions. In Japan, Italy and South Korea, the ratio of older people to working age people is already very high, and China is ageing rapidly too.
+
+Governments have responded in several ways. Many have raised the age at which people can receive a state pension, often linking it to life expectancy. Others have encouraged people to save more for themselves through private or workplace pensions. These changes are often unpopular. In France, plans to raise the pension age have led to large strikes and protests, most recently in 2023.
+
+Some experts argue that the very idea of a fixed retirement age should change. Many older people want to keep working, perhaps part time, because they enjoy their jobs or need the money. Others, especially those in hard physical work, may need to stop earlier.
+
+Retirement was a social invention, created to meet the needs of a particular time. As societies age, each generation will have to decide again what a fair balance between work and rest should be.`,
+      names: [
+        "Germany",
+        "Otto",
+        "von",
+        "Bismarck",
+        "Britain",
+        "United",
+        "States",
+        "Social",
+        "Security",
+        "Great",
+        "Depression",
+        "Second",
+        "World",
+        "War",
+        "Europe",
+        "Japan",
+        "Italy",
+        "South",
+        "Korea",
+        "China",
+        "France",
+      ],
+      glossed: [
+        "retire",
+        "retired",
+        "retirement",
+        "charity",
+        "pension",
+        "pensions",
+        "chancellor",
+        "radical",
+        "reformer",
+        "conservative",
+        "insurance",
+        "socialist",
+        "industrial",
+        "relatively",
+        "modest",
+        "expanded",
+        "decades",
+        "expectancy",
+        "childhood",
+        "ratio",
+        "ageing",
+        "rapidly",
+        "linking",
+        "workplace",
+        "unpopular",
+        "strikes",
+        "protests",
+      ],
+      questions: [
+        [
+          ["Why did Bismarck introduce a pension system?", "俾斯麦为什么建立养老金制度？"],
+          ["He hoped to reduce support for socialist parties", "他希望减少对社会主义政党的支持"],
+          [
+            ["He was a radical reformer", "他是激进的改革者"],
+            ["Workers asked him to stop working", "工人们要求停止工作"],
+          ],
+          [
+            '"He was a conservative who hoped that social insurance would reduce support for socialist parties among industrial workers."',
+            "他是保守派，希望社会保险能减少产业工人对社会主义政党的支持。",
+          ],
+        ],
+        [
+          ["Why are pension systems under pressure today?", "为什么养老金制度如今面临压力？"],
+          ["Retired people are growing faster than workers who pay taxes", "退休人口增长快于纳税的劳动者"],
+          [
+            ["People are retiring at seventy", "人们在七十岁退休"],
+            ["Nobody wants to retire", "没人想退休"],
+          ],
+          [
+            '"The number of retired people is growing faster than the number of workers whose taxes pay for their pensions."',
+            "退休人口增长得比用税款支付其养老金的劳动者更快。",
+          ],
+        ],
+        [
+          ["How have many governments responded?", "许多政府是怎样应对的？"],
+          ["By raising the pension age and encouraging saving", "提高领取养老金的年龄，并鼓励储蓄"],
+          [
+            ["By ending all pensions", "取消所有养老金"],
+            ["By lowering the pension age", "降低养老金年龄"],
+          ],
+          [
+            '"Many have raised the age at which people can receive a state pension ... Others have encouraged people to save more for themselves."',
+            "许多政府提高了领取国家养老金的年龄，另一些鼓励人们多为自己储蓄。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

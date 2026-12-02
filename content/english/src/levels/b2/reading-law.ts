@@ -1556,5 +1556,108 @@ Historians point out that the original charter was a practical agreement between
         ],
       ],
     }),
+    passage({
+      id: "b2-law-trial-by-fire-and-water",
+      title: ["Trial by fire and water", "火与水的审判"],
+      body: `Today, when a person is accused of a crime, a court examines the evidence and decides whether they are guilty. But for centuries in medieval Europe, some difficult cases were decided in a very different way: by the trial by ordeal. The accused person was made to undergo a hard and dangerous test, and the result was believed to reveal the judgment of God.
+
+There were several kinds of ordeal. In the ordeal of hot iron, the accused carried a piece of red hot iron for a few steps. The hand was then bandaged, and after three days a priest examined it. If the wound was healing cleanly, the person was considered innocent; if it was infected, they were guilty. In the ordeal of cold water, the accused was tied and put into a pool that had been blessed by a priest. If they sank, the water was believed to have accepted them, and they were innocent. If they floated, they were guilty.
+
+To modern eyes, these tests seem cruel and irrational. The ordeals were based on the religious belief that God would not allow an innocent person to be punished. They were used mainly when there was no other evidence, such as witnesses or a confession.
+
+Some historians have suggested that ordeals may have worked better than they seem. The economist Peter Leeson has argued that, because people believed in them, ordeals could help to sort the guilty from the innocent. A guilty person who believed that God would reveal the truth might confess rather than face the ordeal, while an innocent person would agree to take it. Priests, who controlled the tests, may also have influenced the results, for example by making the iron less hot.
+
+The end of the ordeals came from the Church itself. In 1215, the Fourth Lateran Council, a great meeting of church leaders called by Pope Innocent the Third, banned priests from taking part in them. Without the blessing of a priest, the ordeal lost its meaning, and it quickly disappeared. Courts had to find other ways to decide cases. In England, this encouraged the growth of trial by jury, in which a group of local people judged the facts. In much of continental Europe, courts developed a system in which judges investigated cases and examined witnesses, which also led to the use of torture to obtain confessions.
+
+The trial by ordeal reminds us that ideas of justice and evidence are not fixed. Methods that seemed reasonable to people in one age can seem unthinkable in another, which may lead us to wonder how future generations will judge our own courts.`,
+      names: [
+        "Europe",
+        "God",
+        "Hungary",
+        "Church",
+        "Fourth",
+        "Lateran",
+        "Council",
+        "Pope",
+        "Innocent",
+        "Third",
+        "England",
+        "Peter",
+        "Leeson",
+      ],
+      glossed: [
+        "medieval",
+        "ordeal",
+        "ordeals",
+        "undergo",
+        "underwent",
+        "reveal",
+        "judgment",
+        "iron",
+        "bandaged",
+        "priest",
+        "priests",
+        "healing",
+        "cleanly",
+        "infected",
+        "tied",
+        "blessed",
+        "blessing",
+        "floated",
+        "cruel",
+        "irrational",
+        "burns",
+        "witnesses",
+        "confession",
+        "confessions",
+        "confess",
+        "historians",
+        "economist",
+        "jury",
+        "continental",
+        "investigated",
+        "torture",
+        "obtain",
+        "unthinkable",
+      ],
+      questions: [
+        [
+          ["What happened in the ordeal of cold water if the accused sank?", "冷水审判中被告沉下去意味着什么？"],
+          ["They were considered innocent", "他们被认为是无辜的"],
+          [
+            ["They were considered guilty", "他们被认为有罪"],
+            ["The test was repeated", "测试要重做"],
+          ],
+          [
+            '"If they sank, the water was believed to have accepted them, and they were innocent."',
+            "如果他们沉下去，就认为水接纳了他们，他们是无辜的。",
+          ],
+        ],
+        [
+          ["Why might ordeals have helped sort the guilty from the innocent?", "为什么神判可能有助于区分有罪和无辜者？"],
+          ["Guilty people who believed in them might confess instead", "相信神判的罪人可能会选择认罪"],
+          [
+            ["The tests were scientific", "测试是科学的"],
+            ["Only innocent people were tested", "只有无辜的人接受测试"],
+          ],
+          [
+            '"A guilty person who believed that God would reveal the truth might confess rather than face the ordeal."',
+            "相信上帝会揭示真相的罪人可能宁愿认罪，也不接受神判。",
+          ],
+        ],
+        [
+          ["What ended the trial by ordeal?", "是什么终结了神判？"],
+          ["The Church banned priests from taking part", "教会禁止神父参与"],
+          [
+            ["A king made it illegal", "一位国王宣布它违法"],
+            ["People stopped believing in God", "人们不再信上帝"],
+          ],
+          [
+            '"In 1215, the Fourth Lateran Council ... banned priests from taking part in them."',
+            "1215 年，第四次拉特兰会议禁止神父参与神判。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

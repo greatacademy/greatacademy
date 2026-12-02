@@ -1646,5 +1646,125 @@ When in doubt, a good rule is to watch what others do and follow their lead. Mos
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-instrument-that-plays-soft-and-loud",
+      title: ["The instrument that plays soft and loud", "能弹奏强弱的乐器"],
+      body: `The piano is one of the most popular musical instruments in the world. It is used in classical concerts, jazz clubs, pop songs and school music rooms. China alone has many millions of piano students. Yet the piano is a relatively recent invention, and its name tells the story of what made it special.
+
+Before the piano, the main keyboard instruments were the organ, the harpsichord and the clavichord. The harpsichord, popular in the sixteenth to eighteenth centuries, produced sound by plucking its strings with small points. It had a bright, clear sound, but it had a serious limitation: a player could not make a note louder or softer by hitting the key harder or more gently. Every note was played at the same volume.
+
+Around 1700, Bartolomeo Cristofori, who made instruments for the rich Medici family in Florence, solved this problem. Instead of plucking the strings, his instrument hit them with small hammers covered in leather. A clever mechanism allowed the hammer to fall back immediately after hitting the string, so that it could vibrate freely. The harder the player hit a key, the louder the note. Cristofori called his invention "gravicembalo col piano e forte", meaning "harpsichord with soft and loud". The name later became "pianoforte" and then simply "piano".
+
+At first, the new instrument developed slowly. But by the late eighteenth century, composers such as Mozart were writing music specially for it, and the piano had begun to replace the harpsichord. In the nineteenth century, the piano became much larger and stronger. Iron frames allowed thicker strings under higher tension, producing a stronger sound that could fill large concert halls. Composers and performers such as Beethoven, Chopin and Liszt wrote music that explored its full range, from the softest whisper to thunderous chords.
+
+The piano also became a symbol of middle class life. In Europe and North America, owning a piano showed that a family had money and culture, and many young people, especially girls, were expected to learn to play. Before radio and recordings, the piano was the main way to hear music at home, and sheet music for popular songs sold in huge numbers.
+
+In the twentieth century, the piano was central to new forms of music, including jazz, blues and rock and roll. Today, cheaper digital pianos are common. Yet traditional acoustic pianos, with their thousands of moving parts, are still prized by professional musicians.
+
+More than three hundred years after Cristofori, the basic idea of his invention remains the same: a player can express feeling through touch, making the music soft or loud.`,
+      names: [
+        "China",
+        "Bartolomeo",
+        "Cristofori",
+        "Medici",
+        "Florence",
+        "Mozart",
+        "Beethoven",
+        "Chopin",
+        "Liszt",
+        "Europe",
+        "North",
+        "America",
+        "United",
+        "States",
+        "Germany",
+        "Japan",
+      ],
+      glossed: [
+        "musical",
+        "pop",
+        "classical",
+        "concerts",
+        "jazz",
+        "relatively",
+        "keyboard",
+        "organ",
+        "harpsichord",
+        "clavichord",
+        "plucking",
+        "strings",
+        "limitation",
+        "gently",
+        "volume",
+        "employed",
+        "hammers",
+        "hammer",
+        "leather",
+        "mechanism",
+        "vibrate",
+        "freely",
+        "gravicembalo",
+        "col",
+        "piano",
+        "e",
+        "forte",
+        "pianoforte",
+        "composers",
+        "specially",
+        "iron",
+        "frames",
+        "tension",
+        "performers",
+        "whisper",
+        "thunderous",
+        "chords",
+        "symbol",
+        "recordings",
+        "sheet",
+        "quantities",
+        "blues",
+        "digital",
+        "electronically",
+        "acoustic",
+        "prized",
+        "professional",
+        "musicians",
+      ],
+      questions: [
+        [
+          ["What was the main limitation of the harpsichord?", "羽管键琴的主要局限是什么？"],
+          ["A player could not make notes louder or softer", "演奏者无法让音变强或变弱"],
+          [
+            ["It was too loud", "它太响了"],
+            ["It had no keys", "它没有琴键"],
+          ],
+          [
+            '"A player could not make a note louder or softer by hitting the key harder or more gently."',
+            "演奏者无法通过用力或轻按琴键让音变强或变弱。",
+          ],
+        ],
+        [
+          ["How did Cristofori's instrument produce sound?", "克里斯托弗里的乐器怎样发声？"],
+          ["Small hammers struck the strings", "小锤敲击琴弦"],
+          [
+            ["Points plucked the strings", "尖片拨动琴弦"],
+            ["Air was blown through pipes", "空气吹过管子"],
+          ],
+          [
+            '"Instead of plucking the strings, his instrument hit them with small hammers covered in leather."',
+            "他的乐器不是拨弦，而是用包着皮革的小锤击弦。",
+          ],
+        ],
+        [
+          ["What did owning a piano show in the nineteenth century?", "在十九世纪，拥有钢琴说明什么？"],
+          ["That a family had money and culture", "家庭有钱又有文化"],
+          [
+            ["That a family was poor", "家庭很穷"],
+            ["That a family worked in a factory", "家庭在工厂工作"],
+          ],
+          ['"Owning a piano showed that a family had money and culture."', "拥有钢琴说明这个家庭有钱有文化。"],
+        ],
+      ],
+    }),
   ],
 };

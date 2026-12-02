@@ -1304,5 +1304,84 @@ Optimism bias reminds us that the mind does not simply record reality. It shapes
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-first-and-last",
+      title: ["First and last", "开头和结尾"],
+      body: `Try this experiment. Ask a friend to listen to a list of fifteen ordinary words, read aloud at a steady pace, and then to write down as many as they can remember, in any order. Most people will remember the first few words and the last few words well, but forget many in the middle. This pattern is called the serial position effect, and it is one of the most reliable results in the psychology of memory.
+
+The effect has two parts. The advantage for the first items is called the primacy effect. The advantage for the last items is called the recency effect. When the results of many people are plotted on a graph, with the position of each word on one axis and the share of people who remembered it on the other, the line forms a U shape: high at the beginning, low in the middle, and high again at the end.
+
+Psychologists explain the two effects in different ways. The primacy effect is thought to occur because the first items receive more attention and rehearsal. When you hear the first word, you can repeat it to yourself several times. As more words arrive, there is less time to rehearse each one, so the early words are more likely to enter long term memory. The recency effect, by contrast, is thought to reflect short term memory. The last few words are still fresh in your mind when you start writing, so you can recall them easily.
+
+Experiments support these explanations. If people are asked to do a short task, such as counting backwards, for half a minute before writing their list, the recency effect disappears, because the last words fade from short term memory, while the primacy effect remains.
+
+The serial position effect matters outside the laboratory. In job interviews, the first and last candidates may be remembered more clearly than those in the middle. In competitions such as singing contests, some studies have found that performers who appear later tend to receive higher scores.
+
+Teachers and students can also use the effect. Important information is best put at the beginning and end of a lesson. A long period of study may work better if it is broken into shorter sessions, since each session creates a new beginning and end.
+
+Memory, it seems, is not a simple recording of everything we experience. Our minds give special weight to the start and the end of things, which is perhaps why we remember the first day at a new school and the last day of a holiday so clearly.`,
+      names: ["U"],
+      glossed: [
+        "pace",
+        "serial",
+        "reliable",
+        "psychology",
+        "primacy",
+        "recency",
+        "plotted",
+        "graph",
+        "axis",
+        "rehearsal",
+        "rehearse",
+        "recall",
+        "backwards",
+        "fade",
+        "laboratory",
+        "interviews",
+        "candidates",
+        "contests",
+        "performers",
+        "impact",
+        "juries",
+      ],
+      questions: [
+        [
+          ["Which words do most people remember from a list?", "大多数人记得列表中的哪些词？"],
+          ["The first few and the last few", "最前面几个和最后几个"],
+          [
+            ["Only the words in the middle", "只记得中间的词"],
+            ["Every word equally", "每个词都一样"],
+          ],
+          [
+            '"Most people will remember the first few words and the last few words well, but forget many in the middle."',
+            "大多数人能记住最前面和最后面几个词，却忘掉中间的许多词。",
+          ],
+        ],
+        [
+          ["Why does the recency effect disappear after counting backwards?", "为什么倒着数数后近因效应消失了？"],
+          ["The last words fade from short term memory", "最后几个词从短期记忆中消退了"],
+          [
+            ["Counting makes people tired", "数数让人疲惫"],
+            ["The first words are forgotten", "前面的词被忘掉了"],
+          ],
+          [
+            '"The recency effect disappears, because the last words fade from short term memory."',
+            "近因效应消失了，因为最后几个词从短期记忆中消退了。",
+          ],
+        ],
+        [
+          ["How can students use the serial position effect?", "学生可以怎样利用系列位置效应？"],
+          ["Break long study into shorter sessions", "把长时间的学习分成几段"],
+          [
+            ["Study only the middle of a text", "只学课文的中间部分"],
+            ["Never review anything", "从不复习"],
+          ],
+          [
+            '"A long period of study may work better if it is broken into shorter sessions, since each session creates a new beginning and end."',
+            "长时间学习若分成几段可能更有效，因为每一段都有新的开头和结尾。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

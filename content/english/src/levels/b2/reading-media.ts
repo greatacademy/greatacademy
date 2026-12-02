@@ -1481,5 +1481,112 @@ For three centuries, newspapers were the main way most people learned about the 
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-book-of-all-words",
+      title: ["The book of all words", "收录所有词语的书"],
+      body: `Today, if you want to know what a word means, you can look it up on your phone in seconds. But behind every good dictionary lies an enormous amount of work, and the history of English dictionaries includes some remarkable stories.
+
+Early English dictionaries, in the seventeenth century, mainly explained "hard words", such as terms borrowed from Latin. The first great dictionary of English was published in 1755 by Samuel Johnson. Working mostly alone, with a few assistants, he spent about nine years writing definitions for more than forty thousand words. His great innovation was to illustrate the meaning of each word with quotations from respected writers, showing how the word was actually used. His dictionary remained the most respected dictionary of English for more than a century.
+
+In 1857, members of the Philological Society in London decided that a much larger dictionary was needed, one that would record every word in the English language since about 1150, with its full history: when it first appeared, how its meaning changed and how it was used in different periods. Their plan became the Oxford English Dictionary. The task was so large that it could only be done with help from the public. Volunteers across Britain, the United States and other countries were asked to read books and send in slips of paper, each showing a word in a sentence, with the source and date. Millions of slips arrived.
+
+The editor who did most to complete the work was James Murray, a Scottish teacher who took charge in 1879. He built a special iron shed in his garden, called the Scriptorium, filled with shelves for the slips, and worked there for decades. One of the most productive volunteers was an American doctor, William Chester Minor, who sent in thousands of slips. Murray later discovered that Minor was a patient in a hospital for criminal lunatics, held there after killing a man while mentally ill. The two men became friends.
+
+The dictionary was published in parts, starting in 1884. Murray died in 1915, while working on the letter T. The first complete edition finally appeared in 1928, more than seventy years after the project began. It contained over four hundred thousand words in ten large volumes.
+
+Today, dictionaries are made in a different way. Instead of slips of paper, editors use huge computer databases of real texts, called corpora, containing billions of words from books, newspapers, websites and speech. These show how often words are used and in what contexts. New words, such as "selfie" and "emoji", are added once there is evidence that many people use them. A dictionary is never finished, because language never stops changing.`,
+      names: [
+        "English",
+        "Latin",
+        "Samuel",
+        "Johnson",
+        "Dictionary",
+        "Philological",
+        "Society",
+        "London",
+        "Oxford",
+        "Britain",
+        "United",
+        "States",
+        "James",
+        "Murray",
+        "Scottish",
+        "Scriptorium",
+        "American",
+        "William",
+        "Chester",
+        "Minor",
+        "T",
+      ],
+      glossed: [
+        "dictionary",
+        "dictionaries",
+        "enormous",
+        "assistants",
+        "definitions",
+        "innovation",
+        "illustrate",
+        "quotations",
+        "defined",
+        "lexicographer",
+        "harmless",
+        "drudge",
+        "slips",
+        "editor",
+        "editors",
+        "iron",
+        "shed",
+        "decades",
+        "productive",
+        "criminal",
+        "lunatics",
+        "mentally",
+        "edition",
+        "volumes",
+        "databases",
+        "corpora",
+        "contexts",
+        "selfie",
+        "emoji",
+      ],
+      questions: [
+        [
+          ["What was Samuel Johnson's great innovation?", "塞缪尔·约翰逊的重大创新是什么？"],
+          ["Using quotations from writers to show how words were used", "用作家的引文展示词语的用法"],
+          [
+            ["Writing the dictionary on a computer", "用电脑编写词典"],
+            ["Including only hard words", "只收录难词"],
+          ],
+          [
+            '"His great innovation was to illustrate the meaning of each word with quotations from respected writers."',
+            "他的重大创新是用知名作家的引文来说明每个词的意义。",
+          ],
+        ],
+        [
+          ["How did volunteers help the Oxford English Dictionary?", "志愿者怎样帮助编写《牛津英语词典》？"],
+          ["They sent slips of paper showing words in sentences", "他们寄来写有例句的纸条"],
+          [
+            ["They wrote the definitions", "他们撰写释义"],
+            ["They printed the books", "他们印刷书籍"],
+          ],
+          [
+            '"Volunteers ... were asked to read books and send in slips of paper, each showing a word in a sentence, with the source and date."',
+            "志愿者被要求读书，并寄来纸条，每张写一个词所在的句子、出处和日期。",
+          ],
+        ],
+        [
+          ["How are dictionaries made today?", "如今的词典是怎样编写的？"],
+          ["Using huge computer databases of real texts", "使用由真实文本构成的巨大电脑数据库"],
+          [
+            ["Using slips of paper", "使用纸条"],
+            ["By one person working alone", "由一个人单独完成"],
+          ],
+          [
+            '"Editors use huge computer databases of real texts, called corpora, containing billions of words."',
+            "编者使用由真实文本构成的巨大电脑数据库，即语料库，其中有数十亿个词。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

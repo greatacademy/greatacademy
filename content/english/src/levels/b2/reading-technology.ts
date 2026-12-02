@@ -1546,5 +1546,110 @@ Many countries have now banned the sale of most traditional bulbs to save energy
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-tunnel-under-the-sea",
+      title: ["The tunnel under the sea", "海底隧道"],
+      body: `For centuries, people dreamed of a fixed link between Britain and France across the English Channel, the narrow sea that separates them. The idea was proposed as early as 1802, when a French engineer suggested a tunnel lit by oil lamps, with an island in the middle where horses could be changed. Work actually began on tunnels around 1880, but it was stopped, partly because of British fears that an enemy army could use it to invade. It was not until 1994 that the Channel Tunnel finally opened.
+
+The tunnel is about fifty kilometres long, and around thirty-eight kilometres of it lie under the sea, more than any other tunnel in the world. It is not one tunnel but three: two for trains running in opposite directions, and a smaller service tunnel between them, used for maintenance and as a safe escape route in an emergency. At its deepest, the tunnel lies about seventy-five metres below sea level.
+
+The engineers chose the route carefully. Under the Channel is a layer of chalk marl, a type of rock that is soft enough to dig through easily but firm enough to resist water. The tunnel was designed to follow this layer. Eleven huge tunnel boring machines, some longer than two football fields, cut through the rock from both sides. As they advanced, they lined the tunnels with concrete segments. In December 1990, workers from Britain and France met in the middle of the service tunnel. The two halves were less than half a metre out of line, a remarkable achievement of precision.
+
+Building the tunnel took about thirteen thousand workers and cost almost twice the original estimate. Ten workers died during construction. The project was financed by private investors rather than governments, and the company that ran it had serious debt problems for years.
+
+Today, the tunnel carries high speed passenger trains between London, Paris and Brussels, as well as shuttle trains that carry cars, buses and lorries. A journey from London to Paris takes about two and a quarter hours, compared with much longer by road and ferry. Millions of passengers and large amounts of freight pass through every year.
+
+The tunnel has also had difficulties. Fires on lorry shuttles in 1996, 2008 and 2015 closed parts of it for weeks. It is considered one of the great engineering achievements of the twentieth century.
+
+The Channel Tunnel showed that large international projects are possible when countries cooperate. It changed the way people travel between Britain and the rest of Europe, and it connected the island of Britain to the continent by land for the first time since the end of the last ice age.`,
+      names: [
+        "Britain",
+        "France",
+        "English",
+        "Channel",
+        "French",
+        "British",
+        "Tunnel",
+        "December",
+        "London",
+        "Paris",
+        "Brussels",
+        "Europe",
+      ],
+      glossed: [
+        "proposed",
+        "lit",
+        "partly",
+        "invade",
+        "maintenance",
+        "route",
+        "chalk",
+        "marl",
+        "firm",
+        "resist",
+        "boring",
+        "advanced",
+        "lined",
+        "concrete",
+        "segments",
+        "lasers",
+        "satellite",
+        "positioning",
+        "precision",
+        "estimate",
+        "construction",
+        "financed",
+        "investors",
+        "debt",
+        "shuttle",
+        "shuttles",
+        "lorries",
+        "lorry",
+        "ferry",
+        "freight",
+        "migrants",
+        "security",
+        "cooperate",
+        "continent",
+      ],
+      questions: [
+        [
+          ["Why was the early tunnel work stopped?", "早期的隧道工程为什么被叫停？"],
+          ["British people feared an enemy army could use it", "英国人担心敌军可能利用它"],
+          [
+            ["There was no money", "没有钱"],
+            ["The rock was too hard", "岩石太硬"],
+          ],
+          [
+            '"It was stopped, partly because of British fears that an enemy army could use it to invade."',
+            "工程被叫停，部分原因是英国人担心敌军可能利用它入侵。",
+          ],
+        ],
+        [
+          ["Why did the engineers follow the layer of chalk marl?", "工程师为什么沿着白垩泥灰岩层挖掘？"],
+          ["It is soft enough to dig but firm enough to resist water", "它软得易挖，又硬得能防水"],
+          [
+            ["It contains gold", "它含有黄金"],
+            ["It is the hardest rock", "它是最硬的岩石"],
+          ],
+          [
+            '"Chalk marl, a type of rock that is soft enough to dig through easily but firm enough to resist water."',
+            "白垩泥灰岩软得易于挖掘，又坚固得足以防水。",
+          ],
+        ],
+        [
+          ["How many tunnels make up the Channel Tunnel?", "英吉利海峡隧道由几条隧道组成？"],
+          ["Three: two for trains and one service tunnel", "三条：两条走火车，一条服务隧道"],
+          [
+            ["One", "一条"],
+            ["Five", "五条"],
+          ],
+          [
+            '"It is not one tunnel but three: two for trains running in opposite directions, and a smaller service tunnel between them."',
+            "它不是一条而是三条隧道：两条供相反方向的火车行驶，中间一条较小的服务隧道。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1487,5 +1487,121 @@ The story also teaches a lesson about history itself. A dramatic tale, repeated 
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-great-depression",
+      title: ["The Great Depression", "大萧条"],
+      body: `In October 1929, prices on the New York Stock Exchange collapsed. In a few days, shares lost billions of dollars in value, and many investors who had borrowed money to buy them were ruined. The crash was the beginning of the Great Depression, the worst economic crisis of the twentieth century.
+
+The crash itself did not cause the whole Depression, but it set off a chain of events. People and businesses who had lost money spent less. Factories produced less and dismissed workers, who then had less to spend. Thousands of banks failed, and because there was no insurance for deposits, many families lost their savings. Frightened people withdrew money from other banks, causing more to fail. In the United States, the economy became about a quarter smaller between 1929 and 1933, and around one worker in four was unemployed.
+
+The crisis spread around the world. Many countries were connected through trade and loans, and when American banks called back their loans, economies in Europe and Latin America suffered. Governments made things worse by raising taxes on imports to protect their own industries. In 1930, the United States passed the Smoot Hawley Tariff, and other countries responded with their own tariffs. World trade fell by more than half. In Germany, mass unemployment and poverty helped the Nazi party rise to power in 1933.
+
+At first, most governments followed the accepted view that they should balance their budgets and wait for the economy to recover by itself. The British economist John Maynard Keynes disagreed. In his General Theory, published in 1936, he argued that when people and businesses stop spending, the economy can remain stuck with high unemployment for a long time. In such a situation, he said, governments should spend more, even if they have to borrow, to create demand and jobs.
+
+In the United States, President Franklin D. Roosevelt introduced the New Deal from 1933. It included public works programmes that employed millions of people to build roads, bridges, schools and dams, as well as new rules for banks, insurance for bank deposits and, in 1935, the Social Security system. Historians still debate how much the New Deal helped, but the economy grew strongly after 1933. Full recovery, however, came only with the huge government spending of the Second World War.
+
+The Depression left lasting lessons. Many countries created systems to support the unemployed, protect deposits and regulate banks. Central banks learned that they should act quickly to prevent banks from failing. During the financial crisis of 2008, leaders who had studied the Depression cut interest rates, rescued banks and increased spending, hoping to avoid repeating the mistakes of the Depression.`,
+      names: [
+        "October",
+        "New",
+        "York",
+        "Stock",
+        "Exchange",
+        "Great",
+        "Depression",
+        "United",
+        "States",
+        "American",
+        "Europe",
+        "Latin",
+        "America",
+        "Smoot",
+        "Hawley",
+        "Tariff",
+        "World",
+        "Germany",
+        "Nazi",
+        "British",
+        "John",
+        "Maynard",
+        "Keynes",
+        "General",
+        "Theory",
+        "President",
+        "Franklin",
+        "D",
+        "Roosevelt",
+        "Deal",
+        "Social",
+        "Security",
+        "Second",
+        "War",
+        "Central",
+      ],
+      glossed: [
+        "collapsed",
+        "shares",
+        "investors",
+        "crash",
+        "dismissed",
+        "insurance",
+        "deposits",
+        "withdrew",
+        "debts",
+        "repay",
+        "unemployed",
+        "unemployment",
+        "imports",
+        "tariffs",
+        "budgets",
+        "economist",
+        "programmes",
+        "employed",
+        "dams",
+        "historians",
+        "recovery",
+        "lasting",
+        "regulate",
+        "rescued",
+      ],
+      questions: [
+        [
+          ["Why did failing banks make the crisis worse?", "银行倒闭为什么让危机加重？"],
+          ["Families lost savings, and frightened people withdrew money from other banks", "家庭失去积蓄，惊慌的人们又从其他银行取钱"],
+          [
+            ["Banks gave away too much money", "银行送出太多钱"],
+            ["Banks raised prices", "银行抬高物价"],
+          ],
+          [
+            '"Many families lost their savings. Frightened people withdrew money from other banks, causing more to fail."',
+            "许多家庭失去积蓄，惊慌的人们从其他银行取钱，导致更多银行倒闭。",
+          ],
+        ],
+        [
+          ["What did Keynes argue governments should do?", "凯恩斯认为政府应该怎么做？"],
+          ["Spend more, even if they have to borrow", "增加开支，即使需要借钱"],
+          [
+            ["Balance their budgets and wait", "平衡预算并等待"],
+            ["Close all banks", "关闭所有银行"],
+          ],
+          [
+            '"Governments should spend more, even if they have to borrow, to create demand and jobs."',
+            "政府应该增加开支，即使需要借钱，以创造需求和就业。",
+          ],
+        ],
+        [
+          ["How did leaders respond in 2008?", "2008 年领导人是如何应对的？"],
+          ["They cut interest rates, rescued banks and increased spending", "他们降息、救助银行并增加开支"],
+          [
+            ["They raised taxes on imports", "他们提高进口税"],
+            ["They let all banks fail", "他们让所有银行倒闭"],
+          ],
+          [
+            '"Leaders who had studied the Depression cut interest rates, rescued banks and increased spending."',
+            "研究过大萧条的领导人降低了利率、救助了银行并增加了开支。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
