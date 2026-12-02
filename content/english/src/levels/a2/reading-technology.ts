@@ -945,5 +945,106 @@ The first printer like this was made more than forty years ago. Today, a small o
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-can-you-believe-that-photo",
+      title: ["Can You Believe That Photo?", "你能相信那张照片吗？"],
+      body: `Last week, Li Hao saw a photo online of a shark swimming down a street in his city after heavy rain. He almost sent it to all his friends. But then he stopped and thought, "Is this real?"
+
+Today, it is very easy to change photos. With free apps, anyone can make a person look thinner, change the sky or put a shark in a street. New computer programs can even make photos and videos of things that never happened. They can look completely real.
+
+So how can we check? Here are some ideas.
+
+First, look carefully. Are there strange shadows? Do hands have the wrong number of fingers?
+
+Second, ask where it came from. Who shared it first? Is it from a news company that people trust?
+
+Third, search for it. You can search for a photo online to see where else it has appeared. Li Hao did this. He found the same shark photo in a different city, from five years ago. It was a joke.
+
+Finally, think before you share. If a photo makes you very angry or very surprised, be careful. Some people make these photos on purpose because they want lots of shares.
+
+Li Hao did not send it. Instead, he told his friends how to check.`,
+      names: ["Li", "Hao"],
+      glossed: ["shark", "programs", "completely", "shadows", "purpose", "shares"],
+      questions: [
+        [
+          ["What did Li Hao see online?", "李浩在网上看到了什么？"],
+          ["A photo of a shark in a street", "一张街上有鲨鱼的照片"],
+          [
+            ["A video of his school", "一段他学校的视频"],
+            ["A message from his friend", "一条朋友发来的信息"],
+          ],
+          [
+            '"Li Hao saw a photo online of a shark swimming down a street in his city after heavy rain."',
+            "李浩在网上看到一张照片，照片上大雨后一条鲨鱼在他所在城市的街上游。",
+          ],
+        ],
+        [
+          ["What did Li Hao find when he searched for the photo?", "李浩搜索这张照片时发现了什么？"],
+          ["The same photo from a different city five years ago", "五年前另一座城市的同一张照片"],
+          [
+            ["The shark was in a zoo", "鲨鱼在动物园里"],
+            ["Nobody else had the photo", "别人都没有这张照片"],
+          ],
+          ['"He found the same shark photo in a different city, from five years ago."', "他找到了五年前另一座城市的同一张鲨鱼照片。"],
+        ],
+        [
+          ["What should you do if a photo makes you very angry or surprised?", "如果一张照片让你非常生气或惊讶，你应该怎么做？"],
+          ["Be careful before you share it", "分享前要小心"],
+          [
+            ["Share it at once", "立刻分享"],
+            ["Delete your phone apps", "删除手机应用"],
+          ],
+          ['"If a photo makes you very angry or very surprised, be careful."', "如果一张照片让你非常生气或非常惊讶，就要小心。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-the-speaker-that-listens",
+      title: ["The Speaker That Listens", "会听话的音箱"],
+      body: `For her birthday, Grandma Liu got a smart speaker from her grandson. It is a small, round machine that you can talk to. At first, she did not want it. "I do not need a machine to talk to," she said. But now she uses it every day.
+
+In the morning, she asks, "What is the weather today?" and the speaker tells her. Then she asks it to play her favorite old songs or the news on the radio. When she cooks, she says, "Set a timer for ten minutes," so she does not burn the rice.
+
+How does it work? The speaker has small microphones, and it is always listening for a special word, like its name. When it hears this word, it starts to record what you say. It sends your voice through the internet to big computers. They change your voice into words, find the answer and send it back in less than a second.
+
+Smart speakers are useful, especially for people who cannot see well or cannot use a phone easily. But some people worry about privacy. The speaker hears everything in the room, so it is important to check the settings and turn off the microphone when you do not need it.`,
+      names: ["Liu"],
+      glossed: ["smart", "speaker", "speakers", "timer", "microphones", "microphone", "record", "privacy", "settings"],
+      questions: [
+        [
+          ["How did Grandma Liu feel about the speaker at first?", "刘奶奶一开始对音箱有什么看法？"],
+          ["She did not want it", "她不想要"],
+          [
+            ["She loved it at once", "她马上就爱上了"],
+            ["She was afraid of it", "她害怕它"],
+          ],
+          ['"At first, she did not want it."', "起初她并不想要。"],
+        ],
+        [
+          ["Why does she set a timer when she cooks?", "她做饭时为什么设定时器？"],
+          ["So she does not burn the rice", "这样米饭不会烧焦"],
+          [
+            ["So she can sleep", "这样她可以睡觉"],
+            ["So the speaker can cook", "这样音箱能做饭"],
+          ],
+          [
+            "\"When she cooks, she says, 'Set a timer for ten minutes,' so she does not burn the rice.\"",
+            "做饭时她说“定时十分钟”，这样就不会把米饭烧焦。",
+          ],
+        ],
+        [
+          ["Why do some people worry about smart speakers?", "为什么有些人担心智能音箱？"],
+          ["The speaker hears everything in the room", "音箱能听到房间里的一切"],
+          [
+            ["They are too expensive", "它们太贵了"],
+            ["They play music too loudly", "它们放音乐太响"],
+          ],
+          [
+            '"The speaker hears everything in the room, so it is important to check the settings."',
+            "音箱能听到房间里的一切，所以检查设置很重要。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

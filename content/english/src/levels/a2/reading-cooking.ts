@@ -926,5 +926,106 @@ We made fifty rolls. My family ate them for dinner that night, and they were all
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-a-cake-for-grandpa",
+      title: ["A Cake for Grandpa", "给爷爷的蛋糕"],
+      body: `Grandpa was turning seventy, and Anna wanted to make him a cake. She had never baked a cake before, but she found an easy recipe online.
+
+On Saturday morning, she put everything on the kitchen table: flour, sugar, butter, eggs, milk and a little baking powder. Her mother said she would help only if Anna asked.
+
+First, Anna mixed the soft butter and the sugar in a big bowl until it was light and smooth. Then she added the eggs one by one. Next, she added the flour, the baking powder and the milk, a little at a time.
+
+She put it into a round tin and put it in the oven at one hundred and eighty degrees. "Do not open the door for the first twenty minutes," the recipe said, "or the cake will fall." Anna watched through the glass. Slowly, the cake grew tall and brown.
+
+After forty minutes, she pushed a thin stick into the middle. It came out clean, so the cake was ready.
+
+When it was cool, she covered it with cream and wrote "70" on top with strawberries.
+
+At the party, Grandpa ate two big pieces. "This is the best cake I have ever eaten," he said. Anna was very happy.`,
+      names: ["Anna"],
+      glossed: ["flour", "powder", "tin"],
+      questions: [
+        [
+          ["Did Anna ask her mother for help?", "安娜请妈妈帮忙了吗？"],
+          ["Her mother would help only if Anna asked", "妈妈说只有安娜开口才帮忙"],
+          [
+            ["Her mother made the whole cake", "妈妈做了整个蛋糕"],
+            ["Anna went to a cake shop", "安娜去了蛋糕店"],
+          ],
+          ['"Her mother said she would help only if Anna asked."', "妈妈说只有安娜开口她才帮忙。"],
+        ],
+        [
+          ["Why should you not open the oven door for the first twenty minutes?", "为什么头二十分钟不能开烤箱门？"],
+          ["The cake will fall", "蛋糕会塌下去"],
+          [
+            ["The oven will stop", "烤箱会停"],
+            ["The cream will melt", "奶油会化"],
+          ],
+          [
+            '"Do not open the door for the first twenty minutes," the recipe said, "or the cake will fall."',
+            "食谱上说：“头二十分钟不要开门，否则蛋糕会塌。”",
+          ],
+        ],
+        [
+          ["How did Anna know the cake was ready?", "安娜怎么知道蛋糕烤好了？"],
+          ["A thin stick came out clean", "细棍插进去拔出来是干净的"],
+          [
+            ["The oven made a noise", "烤箱发出了声音"],
+            ["Grandpa told her", "爷爷告诉她的"],
+          ],
+          [
+            '"She pushed a thin stick into the middle. It came out clean, so the cake was ready."',
+            "她把一根细棍插进中间，拔出来是干净的，说明蛋糕好了。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-noodles-in-the-north-rice-in-the-south",
+      title: ["Noodles in the North, Rice in the South", "北方面食，南方米饭"],
+      body: `China is a very big country, and people eat very different food in different places. One of the biggest differences is between the north and the south.
+
+In the north, the weather is dry, and winters are cold. It is too dry for rice in many places, so farmers grow wheat. Wheat becomes flour. People use flour to make noodles, dumplings, buns and pancakes. Many families in the north eat noodles or buns almost every day.
+
+In the south, the weather is warm and wet, with lots of rain. This is perfect for rice. Rice grows in fields full of water. So people in the south eat rice with most meals. They also make rice into many other things, like rice noodles and rice cakes. In Guangzhou, people love small dishes for breakfast, called dim sum.
+
+There are other differences too. Many people say that the north likes salty food, and the south likes sweet food. In Sichuan and Hunan, people love very spicy food.
+
+Today, of course, you can find noodles in the south and rice in the north. But when people from the north and the south eat together, they still enjoy talking about which is better!`,
+      names: ["Guangzhou", "Sichuan", "Hunan"],
+      glossed: ["wheat", "flour", "buns", "dim", "sum"],
+      questions: [
+        [
+          ["Why do farmers in the north grow wheat?", "北方的农民为什么种小麦？"],
+          ["It is too dry for rice in many places", "许多地方对种水稻来说太干"],
+          [
+            ["Wheat grows in water", "小麦长在水里"],
+            ["People in the north do not like rice", "北方人不喜欢米饭"],
+          ],
+          ['"It is too dry for rice in many places, so farmers grow wheat."', "许多地方对水稻来说太干，所以农民种小麦。"],
+        ],
+        [
+          ["Why is the south good for rice?", "为什么南方适合种水稻？"],
+          ["The weather is warm and wet", "天气温暖湿润"],
+          [
+            ["The winters are very cold", "冬天非常冷"],
+            ["There are no fields", "那里没有田"],
+          ],
+          [
+            '"In the south, the weather is warm and wet, with lots of rain. This is perfect for rice."',
+            "南方天气温暖湿润，雨水多，非常适合种水稻。",
+          ],
+        ],
+        [
+          ["Where do people love very spicy food?", "哪里的人特别爱吃辣？"],
+          ["Sichuan and Hunan", "四川和湖南"],
+          [
+            ["Guangzhou", "广州"],
+            ["The far north", "最北方"],
+          ],
+          ['"In Sichuan and Hunan, people love very spicy food."', "在四川和湖南，人们非常爱吃辣。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -934,5 +934,97 @@ Camels are still very important to many families today. People drink their milk,
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-from-egg-to-frog",
+      title: ["From Egg to Frog", "从卵到青蛙"],
+      body: `Frogs live on every continent except Antarctica. There are more than seven thousand types. But all frogs begin their lives in a very surprising way.
+
+In spring, a mother frog lays hundreds or even thousands of eggs in a pond. The eggs are small and black, inside a soft, clear jelly. They stick together and float in the water.
+
+After one or two weeks, tiny animals come out of the eggs. They are called tadpoles. A tadpole does not look like a frog at all. It looks more like a little fish, with a round head and a long tail. It lives only in the water and gets air from the water like a fish. It eats tiny plants.
+
+Then, slowly, the tadpole begins to change. First, it grows back legs. Then it grows front legs. Its tail gets shorter and shorter. Its body changes inside too, so it can take in air. After about twelve to sixteen weeks, it becomes a young frog and can climb out of the water.
+
+Adult frogs eat insects. They catch them with a long, sticky tongue that moves very fast.
+
+But today, many types of frog are in danger, because of dirty water and the loss of the places where they live. Ponds are very important for them.`,
+      names: ["Antarctica"],
+      glossed: ["continent", "except", "jelly", "float", "tadpoles", "tadpole", "adult", "sticky", "tongue", "loss", "surprising"],
+      questions: [
+        [
+          ["Where does a mother frog lay her eggs?", "青蛙妈妈在哪里产卵？"],
+          ["In a pond", "在池塘里"],
+          [
+            ["In a tree", "在树上"],
+            ["In the sand", "在沙子里"],
+          ],
+          ['"In spring, a mother frog lays hundreds or even thousands of eggs in a pond."', "春天，青蛙妈妈在池塘里产下几百甚至几千个卵。"],
+        ],
+        [
+          ["What does a tadpole look like?", "蝌蚪长什么样？"],
+          ["A little fish with a round head and a long tail", "像一条有圆脑袋和长尾巴的小鱼"],
+          [
+            ["A small frog with four legs", "一只有四条腿的小青蛙"],
+            ["A small black bird", "一只小黑鸟"],
+          ],
+          ['"It looks more like a little fish, with a round head and a long tail."', "它更像一条小鱼，有圆圆的脑袋和长长的尾巴。"],
+        ],
+        [
+          ["What grows first on a tadpole?", "蝌蚪先长出什么？"],
+          ["Back legs", "后腿"],
+          [
+            ["Front legs", "前腿"],
+            ["A long tongue", "长舌头"],
+          ],
+          ['"First, it grows back legs. Then it grows front legs."', "它先长后腿，再长前腿。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-spiders-and-their-silk",
+      title: ["Spiders and Their Silk", "蜘蛛和蛛丝"],
+      body: `Many people are afraid of spiders. But spiders are amazing animals, and most of them are not dangerous to people at all.
+
+Spiders are not insects. Insects have six legs, but spiders have eight. There are about fifty thousand types of spider, and they live everywhere except Antarctica.
+
+All spiders can make silk. The silk comes out of the back of their bodies. It starts as a liquid and becomes a thin, strong line in the air. For its size, spider silk is stronger than steel, and it can stretch a lot without breaking.
+
+Many spiders use silk to make webs. A web is like a net. When a fly or another insect flies into it, the insect gets stuck. The spider feels the web move and runs to catch it.
+
+Spiders also use silk in other ways. They use it to protect their eggs. Some baby spiders even use silk to fly! They let out a long line of silk, and the wind carries them far away.
+
+Spiders are very useful for people. They eat huge numbers of insects, like flies and mosquitoes, every year. So next time you see a spider in your home, maybe you can let it live.`,
+      names: ["Antarctica"],
+      glossed: ["silk", "except", "liquid", "steel", "stretch", "webs", "web", "net", "stuck", "mosquitoes"],
+      questions: [
+        [
+          ["How many legs do spiders have?", "蜘蛛有几条腿？"],
+          ["Eight", "八条"],
+          [
+            ["Six", "六条"],
+            ["Ten", "十条"],
+          ],
+          ['"Insects have six legs, but spiders have eight."', "昆虫有六条腿，蜘蛛有八条。"],
+        ],
+        [
+          ["How strong is spider silk?", "蛛丝有多结实？"],
+          ["For its size, it is stronger than steel", "按粗细算，它比钢还结实"],
+          [
+            ["It breaks very easily", "它很容易断"],
+            ["It is as soft as water", "它像水一样软"],
+          ],
+          ['"For its size, spider silk is stronger than steel."', "按粗细比，蛛丝比钢还结实。"],
+        ],
+        [
+          ["How can some baby spiders fly?", "一些小蜘蛛怎样飞起来？"],
+          ["The wind carries them on a long line of silk", "风带着它们和一根长长的蛛丝飞走"],
+          [
+            ["They have small wings", "它们有小翅膀"],
+            ["Birds carry them", "鸟儿带着它们"],
+          ],
+          ['"They let out a long line of silk, and the wind carries them far away."', "它们放出一根长长的丝，风就把它们带到远方。"],
+        ],
+      ],
+    }),
   ],
 };

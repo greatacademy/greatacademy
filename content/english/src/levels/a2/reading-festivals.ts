@@ -937,5 +937,106 @@ Today, young people give each other flowers and chocolate, and many couples go o
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-eggs-at-easter",
+      title: ["Eggs at Easter", "复活节的彩蛋"],
+      body: `Easter is an important festival in many countries. It is big in Europe, America and Australia. It comes in spring, in March or April. The date changes every year, because it depends on the moon.
+
+Easter is a religious festival for Christians. But for many families, it is also a happy spring holiday.
+
+Eggs are a big part of Easter. An egg is a sign of new life, just like spring. In the past, people painted real eggs in bright colors. Many children still do this today. In some countries, people roll painted eggs down a hill. The egg that goes the farthest without breaking wins.
+
+Today, most Easter eggs are made of chocolate. Children love Easter egg hunts. Early in the morning, parents hide small chocolate eggs in the garden or around the house. Then the children run around with baskets and try to find as many as they can.
+
+In many countries, children believe that a rabbit brings the eggs. In Australia, rabbits cause problems for farmers. So some people use a different animal, the bilby.
+
+Easter is also a time for family meals. In England, people eat hot cross buns. These are sweet bread with fruit and a cross on top.`,
+      names: ["Easter", "Europe", "Christians", "Australia", "England"],
+      glossed: ["religious", "farthest", "baskets", "bilby", "cross", "buns"],
+      questions: [
+        [
+          ["Why does the date of Easter change every year?", "复活节的日期为什么每年都变？"],
+          ["It depends on the moon", "它取决于月亮"],
+          [
+            ["Each country chooses a date", "每个国家自己选日期"],
+            ["It depends on the weather", "它取决于天气"],
+          ],
+          ['"The date changes every year, because it depends on the moon."', "日期每年都不同，因为它取决于月亮。"],
+        ],
+        [
+          ["What is an egg a sign of?", "蛋象征着什么？"],
+          ["New life", "新生命"],
+          [
+            ["Money", "钱"],
+            ["Winter", "冬天"],
+          ],
+          ['"An egg is a sign of new life, just like spring."', "蛋象征新生命，就像春天一样。"],
+        ],
+        [
+          ["What do children do in an Easter egg hunt?", "复活节寻蛋游戏中孩子们做什么？"],
+          ["Try to find hidden chocolate eggs", "寻找藏起来的巧克力蛋"],
+          [
+            ["Paint pictures of rabbits", "画兔子"],
+            ["Cook eggs for breakfast", "做鸡蛋早餐"],
+          ],
+          [
+            '"Then the children run around with baskets and try to find as many as they can."',
+            "然后孩子们提着篮子跑来跑去，尽量多找些蛋。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-naadam-on-the-grassland",
+      title: ["Naadam on the Grassland", "草原上的那达慕"],
+      body: `Naadam is the biggest festival in Mongolia. It also takes place in Inner Mongolia in China. In Mongolia, it is every year from the eleventh to the fifteenth of July. That is the middle of summer, when the grass is green.
+
+The festival is famous for three sports, often called the "three games of men". Today, women take part in two of them too.
+
+The first is wrestling. Two strong men in special clothes try to push each other to the ground. If any part of the body above the knee touches the ground, that person loses. The winner does a special dance, like a big bird.
+
+The second is horse races. Mongolia is a country of horses. The races are very long, often more than fifteen kilometers. The riders are children, usually between five and thirteen years old, because they are light. The horses are the stars of the race.
+
+The third is archery. People shoot arrows at small targets far away. Both men and women take part.
+
+During Naadam, families travel from far away and stay in tents. They wear their best traditional clothes, meet old friends and eat lots of meat and dairy food. There is music and dancing everywhere.`,
+      names: ["Naadam", "Mongolia", "Inner"],
+      glossed: ["grassland", "wrestling", "knee", "riders", "archery", "arrows", "targets", "tents", "dairy", "cultures"],
+      questions: [
+        [
+          ["When is the main Naadam festival in Mongolia?", "蒙古国那达慕主要在什么时候？"],
+          ["From the eleventh to the fifteenth of July", "七月十一日到十五日"],
+          [
+            ["In the middle of winter", "隆冬时节"],
+            ["In early January", "一月初"],
+          ],
+          ['"In Mongolia, it is every year from the eleventh to the fifteenth of July."', "在蒙古国，它每年在七月十一日到十五日举行。"],
+        ],
+        [
+          ["Why are the riders in the horse races children?", "赛马的骑手为什么是孩子？"],
+          ["They are light", "他们体重轻"],
+          [
+            ["Adults are not allowed to ride", "成年人不许骑马"],
+            ["Children know the way better", "孩子更认识路"],
+          ],
+          [
+            '"The riders are children, usually between five and thirteen years old, because they are light."',
+            "骑手是孩子，通常五到十三岁，因为他们体重轻。",
+          ],
+        ],
+        [
+          ["How does a wrestler lose?", "摔跤手怎样算输？"],
+          ["Any part of the body above the knee touches the ground", "膝盖以上任何部位着地"],
+          [
+            ["He leaves the tent", "他离开帐篷"],
+            ["He stops dancing", "他停止跳舞"],
+          ],
+          [
+            '"If any part of the body above the knee touches the ground, that person loses."',
+            "如果膝盖以上身体任何部位着地，这个人就输了。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -927,5 +927,104 @@ With the money she saved, Lily bought two books and a scarf. Now, before she buy
         ],
       ],
     }),
+    passage({
+      id: "a2-money-when-grandpa-was-young",
+      title: ["When Grandpa Was Young", "爷爷年轻的时候"],
+      body: `Last week, I asked my grandpa about money when he was young. He told me many surprising things.
+
+Grandpa was born in 1955 in a small town. When he was a boy, his family did not have much money, but things were also very cheap. A big bowl of noodles cost about one jiao, which is one tenth of a yuan. His father earned about forty yuan a month, and that was a normal pay.
+
+But money was not enough to buy everything. To buy rice, flour, oil or cloth, people also needed special tickets from the government. Each family got a certain number every month. If you had money but no tickets, you could not buy rice. People used these tickets in China until about 1993.
+
+Grandpa got his first watch when he was twenty-two. It cost more than one hundred yuan, about three months of pay. "It was the most valuable thing I had," he said.
+
+Today, prices are much higher, but people also earn much more. And now, Grandpa pays for almost everything with his phone. "When I was young, I could not even imagine this," he laughed.
+
+He gave me a one jiao note from 1980. I keep it in my diary.`,
+      glossed: ["jiao", "yuan", "earned", "flour", "cloth", "government", "certain", "valuable", "imagine", "surprising"],
+      questions: [
+        [
+          ["How much did a big bowl of noodles cost when Grandpa was a boy?", "爷爷小时候一大碗面多少钱？"],
+          ["About one jiao", "大约一角"],
+          [
+            ["About ten yuan", "大约十元"],
+            ["About forty yuan", "大约四十元"],
+          ],
+          ['"A big bowl of noodles cost about one jiao, which is one tenth of a yuan."', "一大碗面大约一角钱，也就是一元的十分之一。"],
+        ],
+        [
+          ["What else did people need to buy rice?", "人们买米还需要什么？"],
+          ["Special tickets from the government", "政府发的专用票证"],
+          [
+            ["A letter from the school", "学校的信"],
+            ["A passport", "护照"],
+          ],
+          [
+            '"To buy rice, flour, oil or cloth, people also needed special tickets from the government."',
+            "买米、面、油或布，人们还需要政府发的专用票证。",
+          ],
+        ],
+        [
+          ["How long did it take Grandpa to pay for his first watch?", "爷爷的第一块手表相当于他多久的工资？"],
+          ["About three months of pay", "大约三个月的工资"],
+          [
+            ["One week of pay", "一周的工资"],
+            ["One year of pay", "一年的工资"],
+          ],
+          ['"It cost more than one hundred yuan, about three months of pay."', "它花了一百多元，相当于大约三个月的工资。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-the-surprise-phone-bill",
+      title: ["The Surprise Phone Bill", "意外的手机账单"],
+      body: `Last month, Mr. Huang opened the family phone bill and almost dropped his cup of tea. The bill was not one hundred yuan as usual. It was more than two thousand yuan!
+
+He looked at the list. There were dozens of small payments: six yuan, thirty yuan, sixty-eight yuan. They were all for the same game. His son, Xiao Ming, was eleven.
+
+Xiao Ming went red. He loved a game on his tablet. The game was free to download. But inside the game, players could buy special clothes, stronger heroes and more lives. Each time, he just touched a button. It did not feel like real money. It felt like part of the game.
+
+"Did you know you were spending money?" his father asked. "A little," Xiao Ming said quietly. "But I did not think it was so much."
+
+Mr. Huang called the game company and explained. They gave back part of the money, but not all of it.
+
+The family made new rules. Now, the tablet asks for a password before anyone can buy anything, and only the parents know it. Xiao Ming also agreed to pay back three hundred yuan from his pocket money.
+
+"Free games are not always free," his father said. "Always ask yourself: is it worth real money?"`,
+      names: ["Huang", "Xiao", "Ming"],
+      glossed: ["yuan", "dozens", "payments", "tablet", "download", "heroes", "worth"],
+      questions: [
+        [
+          ["Why was the phone bill so high?", "手机账单为什么这么高？"],
+          ["Xiao Ming spent money in a game", "小明在游戏里花了钱"],
+          [
+            ["Mr. Huang called another country", "黄先生给国外打了电话"],
+            ["The company made a mistake", "公司搞错了"],
+          ],
+          ['"There were dozens of small payments ... They were all for the same game."', "有几十笔小额付款……都是同一个游戏的。"],
+        ],
+        [
+          ["Why did spending in the game not feel like real money?", "为什么在游戏里花钱感觉不像真钱？"],
+          ["He just touched a button, and it felt like part of the game", "他只是点一下按钮，感觉像游戏的一部分"],
+          [
+            ["The game used paper money", "游戏用纸币"],
+            ["His father said it was free", "他爸爸说那是免费的"],
+          ],
+          ['"Each time, he just touched a button. It did not feel like real money."', "每次他只是点一下按钮，感觉不像是真钱。"],
+        ],
+        [
+          ["What is one new rule?", "有什么新规定？"],
+          ["The tablet asks for a password before buying", "买东西前平板电脑要输入密码"],
+          [
+            ["Xiao Ming can never play games", "小明再也不能玩游戏"],
+            ["The family will not pay phone bills", "家里不再交电话费"],
+          ],
+          [
+            '"Now, the tablet asks for a password before anyone can buy anything, and only the parents know it."',
+            "现在平板电脑在买东西前要输密码，只有父母知道密码。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

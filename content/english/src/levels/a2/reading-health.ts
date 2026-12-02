@@ -922,5 +922,100 @@ Never leave a child or a pet in a car on a hot day, not even for a few minutes. 
         ],
       ],
     }),
+    passage({
+      id: "a2-health-clean-hands-stop-illness",
+      title: ["Clean Hands Stop Illness", "干净的手能防病"],
+      body: `Our hands touch many things every day: doors, phones, money, desks and other people. On many of these things, there are tiny living things called germs. They are too small to see, but some of them can make us ill.
+
+When we touch our eyes, nose or mouth with dirty hands, germs can get inside our bodies. This is one of the most common ways that people catch a cold, the flu or illnesses of the stomach.
+
+Washing your hands is one of the easiest ways to stay healthy. But you need to do it the right way. Water alone is not enough. First, make your hands wet. Then use soap and rub your hands together for at least twenty seconds. That is about as long as singing the "Happy Birthday" song two times. Do not forget the back of your hands, between your fingers and under your nails. Then wash off the soap with clean water and dry your hands with a clean towel.
+
+When should you wash your hands? Always before you eat or cook, after you use the toilet, after you play outside or touch animals, and after you cough or blow your nose.
+
+Doctors say that washing hands well can stop many illnesses.`,
+      glossed: ["germs", "soap", "rub", "nails", "towel"],
+      questions: [
+        [
+          ["How do germs get inside our bodies?", "细菌是怎样进入我们身体的？"],
+          ["When we touch our eyes, nose or mouth with dirty hands", "我们用脏手摸眼睛、鼻子或嘴巴时"],
+          [
+            ["When we drink clean water", "我们喝干净的水时"],
+            ["When we sleep too much", "我们睡得太多时"],
+          ],
+          [
+            '"When we touch our eyes, nose or mouth with dirty hands, germs can get inside our bodies."',
+            "我们用脏手摸眼睛、鼻子或嘴巴时，细菌就可能进入身体。",
+          ],
+        ],
+        [
+          ["How long should you rub your hands with soap?", "应该用肥皂搓手多长时间？"],
+          ["At least twenty seconds", "至少二十秒"],
+          [
+            ["Two seconds", "两秒"],
+            ["Ten minutes", "十分钟"],
+          ],
+          ['"Then use soap and rub your hands together for at least twenty seconds."', "然后用肥皂搓手至少二十秒。"],
+        ],
+        [
+          ["Which is one time you should wash your hands?", "下面哪个时候应该洗手？"],
+          ["Before you eat", "吃饭前"],
+          [
+            ["Before you go to sleep only", "只在睡觉前"],
+            ["After you read a book only", "只在读书后"],
+          ],
+          [
+            '"Always before you eat or cook, after you use the toilet, after you play outside or touch animals."',
+            "吃饭或做饭前、上厕所后、在外面玩或摸动物后，都要洗手。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-do-not-sit-too-long",
+      title: ["Do Not Sit Too Long", "别久坐"],
+      body: `How many hours do you sit every day? Think about it. You sit at breakfast, on the bus, in class, while you do your homework and while you watch TV or play games. Many students sit for more than ten hours a day.
+
+Our bodies are made to move. When we sit for a long time without a break, our blood moves more slowly, and our muscles do not work. Over many years, sitting too much can make people gain weight, and it can cause problems with the heart.
+
+Sitting in a bad way can also hurt your back and neck. Many people bend forward to look at their phones or computers. This puts a lot of pressure on the neck.
+
+So what can you do? First, stand up and move around every thirty minutes. Walk to get a drink of water, or stretch your arms and legs. Second, sit up straight, with your feet flat on the floor and your back against the chair. Third, keep your screen at the same height as your eyes, so you do not need to look down.
+
+Finally, try to walk or ride a bike to school, and spend some of your free time outside.`,
+      glossed: ["muscles", "gain", "weight", "bend", "forward", "stretch", "height"],
+      questions: [
+        [
+          ["How long do many students sit every day?", "许多学生每天坐多久？"],
+          ["More than ten hours", "超过十个小时"],
+          [
+            ["About one hour", "大约一个小时"],
+            ["Less than three hours", "不到三个小时"],
+          ],
+          ['"Many students sit for more than ten hours a day."', "许多学生每天坐超过十个小时。"],
+        ],
+        [
+          ["Why can looking at your phone hurt your neck?", "为什么看手机会伤脖子？"],
+          ["People bend forward, which puts pressure on the neck", "人们向前低头，给脖子带来压力"],
+          [
+            ["Phones are too heavy", "手机太重"],
+            ["The light from phones is too bright", "手机的光太亮"],
+          ],
+          [
+            '"Many people bend forward to look at their phones or computers. This puts a lot of pressure on the neck."',
+            "很多人向前低头看手机或电脑，这给脖子带来很大压力。",
+          ],
+        ],
+        [
+          ["How often should you stand up and move?", "应该多久起身活动一次？"],
+          ["Every thirty minutes", "每三十分钟"],
+          [
+            ["Every three hours", "每三个小时"],
+            ["Once a day", "每天一次"],
+          ],
+          ['"First, stand up and move around every thirty minutes."', "第一，每三十分钟站起来走动一下。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -900,5 +900,104 @@ Before we left, Kevin gave me a book from his boxes. "Thank you for your help," 
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-first-snow",
+      title: ["The First Snow", "第一场雪"],
+      body: `On Friday night, I looked out of my window before bed. It was raining, and it was very cold. When I woke up on Saturday morning, everything was quiet. I opened the curtains and shouted, "Snow!"
+
+The whole world was white. The cars, the trees and the roofs were all covered. It was the first snow of the winter, and it was Saturday, so there was no school.
+
+I ate my breakfast very fast. Then I put on two pairs of socks, my warmest coat, a hat and gloves, and ran outside with my little sister. Many children from our building were already there.
+
+First, we made a snow person. We rolled three big balls of snow, one for the body, one for the middle and a small one for the head. My sister found two black stones for the eyes, and I took a carrot from the kitchen for the nose.
+
+Then the boys from the fourth floor started to throw snow at us. Soon there was a big snow fight. Everyone was laughing and shouting. Even some parents joined in!
+
+After two hours, my hands and feet were very cold. We went home, and Mom made us hot chocolate. We sat by the window and watched the snow fall again.`,
+      glossed: ["curtains"],
+      questions: [
+        [
+          ["Why was there no school?", "为什么不用上学？"],
+          ["It was Saturday", "那天是星期六"],
+          [
+            ["The snow closed the school", "大雪让学校停课"],
+            ["The teacher was ill", "老师生病了"],
+          ],
+          [
+            '"It was the first snow of the winter, and it was Saturday, so there was no school."',
+            "那是冬天的第一场雪，又是星期六，所以不用上学。",
+          ],
+        ],
+        [
+          ["What did they use for the eyes of the snow person?", "他们用什么做雪人的眼睛？"],
+          ["Two black stones", "两块黑石头"],
+          [
+            ["A carrot", "一根胡萝卜"],
+            ["An old hat", "一顶旧帽子"],
+          ],
+          ['"My sister found two black stones for the eyes."', "妹妹找到两块黑石头做眼睛。"],
+        ],
+        [
+          ["What did they do when they went home?", "他们回家后做了什么？"],
+          ["Drank hot chocolate and watched the snow", "喝热巧克力，看雪"],
+          [
+            ["Went to bed", "上床睡觉"],
+            ["Did their homework", "写作业"],
+          ],
+          [
+            '"Mom made us hot chocolate. We sat by the window and watched the snow fall again."',
+            "妈妈给我们做了热巧克力，我们坐在窗边看雪又下了起来。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-music-in-the-park",
+      title: ["Music in the Park", "公园里的音乐会"],
+      body: `Every summer, our city has free concerts in the big park on Saturday evenings. Last weekend, my family went for the first time.
+
+We arrived at six o'clock, an hour before the music started, but the grass in front of the stage was already full of people. Families were sitting on mats and eating picnics. We found a place near a big tree and put down our mat.
+
+My mother had made sandwiches, and my dad bought cold drinks from a small shop. While we waited, my little brother made friends with a boy from the next family. They shared their crisps and played with a ball.
+
+At seven, the music began. First, there was a band of young students from the music school. They played famous songs from films, and everyone sang along. Then an orchestra came on stage. I had never heard an orchestra in real life before. There were violins, big drums and a piano. The music was so beautiful that people stopped talking.
+
+When the sun went down, the lights on the stage came on. The last song was a fast dance song, and many people stood up and danced on the grass, even my parents!
+
+We got home at ten. My brother fell asleep in the car.`,
+      glossed: ["mats", "mat", "crisps", "orchestra"],
+      questions: [
+        [
+          ["What did the writer see when they arrived?", "作者到达时看到了什么？"],
+          ["The grass in front of the stage was already full of people", "舞台前的草地上已经坐满了人"],
+          [
+            ["Nobody was there yet", "那里还没人"],
+            ["The music had finished", "音乐已经结束了"],
+          ],
+          ['"The grass in front of the stage was already full of people."', "舞台前的草地上已经满是人了。"],
+        ],
+        [
+          ["What did the band of students play?", "学生乐队演奏了什么？"],
+          ["Famous songs from films", "电影里的著名歌曲"],
+          [
+            ["Very old Chinese music", "很古老的中国音乐"],
+            ["Only piano music", "只有钢琴曲"],
+          ],
+          ['"They played famous songs from films, and everyone sang along."', "他们演奏电影里的著名歌曲，大家都跟着唱。"],
+        ],
+        [
+          ["What happened during the last song?", "最后一首歌时发生了什么？"],
+          ["Many people stood up and danced", "很多人站起来跳舞"],
+          [
+            ["Everyone went home", "大家都回家了"],
+            ["The lights went off", "灯灭了"],
+          ],
+          [
+            '"The last song was a fast dance song, and many people stood up and danced on the grass."',
+            "最后一首是快节奏的舞曲，很多人站起来在草地上跳舞。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

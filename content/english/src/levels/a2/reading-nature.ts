@@ -934,5 +934,107 @@ Many rare animals live in it too, such as the finless porpoise. People are worki
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-reading-the-clouds",
+      title: ["Reading the Clouds", "看云识天气"],
+      body: `Look up at the sky. What can you see? Clouds can tell us a lot about the weather, if we know how to read them.
+
+A cloud is made of millions of tiny drops of water or tiny pieces of ice. When warm air goes up, it gets colder. The water in the air turns into tiny drops, and these drops make a cloud.
+
+There are many types of clouds, but here are three of the most common.
+
+Cumulus clouds look like big pieces of white cotton. They usually appear on sunny days, and they mean good weather. But if they grow very tall and dark in the afternoon, a storm may come.
+
+Stratus clouds are flat and gray. They cover the sky like a blanket. They often bring light rain, and when they are very low, we call them fog.
+
+Cirrus clouds are thin and white, very high in the sky. They look like long hairs. They do not bring rain, but they often mean the weather will change in a day or two.
+
+The darkest and tallest cloud is the cumulonimbus. It brings heavy rain, thunder and lightning, and sometimes ice.
+
+There is an old saying: "Red sky at night, good weather in the morning." It is often right.`,
+      names: ["Cumulus", "Stratus", "Cirrus"],
+      glossed: ["cumulus", "stratus", "cirrus", "cumulonimbus", "cotton", "blanket", "hairs", "lightning"],
+      questions: [
+        [
+          ["What is a cloud made of?", "云由什么组成？"],
+          ["Tiny drops of water or tiny pieces of ice", "小水滴或小冰晶"],
+          [
+            ["Smoke from factories", "工厂的烟"],
+            ["Dust from the ground", "地上的灰尘"],
+          ],
+          ['"A cloud is made of millions of tiny drops of water or tiny pieces of ice."', "云是由无数小水滴或小冰晶组成的。"],
+        ],
+        [
+          ["What do cumulus clouds usually mean?", "积云通常意味着什么？"],
+          ["Good weather", "好天气"],
+          [
+            ["Heavy snow", "大雪"],
+            ["A long storm", "长时间的暴风雨"],
+          ],
+          ['"They usually appear on sunny days, and they mean good weather."', "它们通常出现在晴天，意味着好天气。"],
+        ],
+        [
+          ["Which cloud brings thunder and lightning?", "哪种云会带来雷电？"],
+          ["The cumulonimbus", "积雨云"],
+          [
+            ["Cirrus clouds", "卷云"],
+            ["Stratus clouds", "层云"],
+          ],
+          [
+            '"The darkest and tallest cloud is the cumulonimbus. ... It brings heavy rain, thunder and lightning."',
+            "最黑最高的云是积雨云……它带来大雨和雷电。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-why-we-have-seasons",
+      title: ["Why We Have Seasons", "为什么有四季"],
+      body: `In many places in the world, there are four seasons: spring, summer, autumn and winter. But why does the weather change during the year?
+
+Many people think that summer comes when the Earth is nearer to the sun. But this is not true. In fact, the Earth is nearest to the sun in early January, which is winter in China!
+
+The real reason is that the Earth leans a little to one side. As the Earth goes around the sun, this lean stays the same. So for half of the year, the north half of the Earth leans toward the sun. For the other half of the year, it leans away from the sun.
+
+When the north half leans toward the sun, the sun is high in the sky, and the days are long. It is hot. This is summer. When the north half leans away, the sun is low, the days are short, and it is cold. This is winter.
+
+The south half of the Earth has the opposite seasons. So when it is summer in China, it is winter in Australia.
+
+Near the middle of the Earth, the sun is always high, so it is hot all year. Instead of four seasons, many places there have a wet season and a dry season.`,
+      names: ["Earth", "Australia"],
+      glossed: ["leans", "lean", "sunlight", "opposite"],
+      questions: [
+        [
+          ["When is the Earth nearest to the sun?", "地球什么时候离太阳最近？"],
+          ["In early January", "一月初"],
+          [
+            ["In July", "七月"],
+            ["In April", "四月"],
+          ],
+          [
+            '"In fact, the Earth is nearest to the sun in early January, which is winter in China!"',
+            "事实上，地球在一月初离太阳最近，那时中国正是冬天！",
+          ],
+        ],
+        [
+          ["What is the real reason for the seasons?", "季节变化的真正原因是什么？"],
+          ["The Earth leans a little to one side", "地球稍微向一侧倾斜"],
+          [
+            ["The sun gets bigger in summer", "太阳在夏天变大"],
+            ["The moon moves closer", "月亮靠得更近"],
+          ],
+          ['"The real reason is that the Earth leans a little to one side."', "真正的原因是地球稍微向一侧倾斜。"],
+        ],
+        [
+          ["What season is it in Australia when it is summer in China?", "中国是夏天时，澳大利亚是什么季节？"],
+          ["Winter", "冬天"],
+          [
+            ["Summer", "夏天"],
+            ["Spring", "春天"],
+          ],
+          ['"So when it is summer in China, it is winter in Australia."', "所以中国是夏天时，澳大利亚是冬天。"],
+        ],
+      ],
+    }),
   ],
 };

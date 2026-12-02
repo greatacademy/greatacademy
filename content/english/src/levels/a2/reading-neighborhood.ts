@@ -956,5 +956,98 @@ Now the shop is busy again. Mr. Sun has a new sign above the door. It says, "Tha
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-four-bins-for-rubbish",
+      title: ["Four Bins for Rubbish", "四个垃圾桶"],
+      body: `Last year, our building got four new bins for rubbish, in four different colors. There was a sign with the rules. Blue was for things we can use again, like paper, glass and plastic bottles. Green was for food waste. Red was for dangerous things, like old batteries and medicine. Gray was for everything else.
+
+At first, many people did not follow the rules. They were busy, or they did not understand. Every morning, the bins were a mess. Food was in the blue bin, and bottles were in the green one.
+
+So a group of neighbors had an idea. Every evening from seven to eight, someone stood next to the bins to help. Old Mrs. Liu was there on Mondays, my father on Wednesdays, and my friend Jun and I on Saturdays. We showed people where to put things. "Is a dirty pizza box paper or rubbish?" someone asked. (The answer: if it is very dirty, it goes in the gray bin.)
+
+After three months, almost everyone did it right, and we did not need to stand there any more.
+
+Now our building makes much less rubbish. The food waste goes to a farm and becomes food for plants. Jun and I are proud that we helped.`,
+      names: ["Liu", "Jun"],
+      glossed: ["bins", "waste", "mess"],
+      questions: [
+        [
+          ["What goes in the red bin?", "红色桶里放什么？"],
+          ["Dangerous things like batteries and medicine", "电池和药品之类的危险物品"],
+          [
+            ["Food waste", "厨余垃圾"],
+            ["Paper and glass", "纸和玻璃"],
+          ],
+          ['"Red was for dangerous things, like old batteries and medicine."', "红色的放危险物品，比如旧电池和药。"],
+        ],
+        [
+          ["How did the neighbors help people follow the rules?", "邻居们怎样帮助大家遵守规则？"],
+          ["Someone stood next to the bins every evening to help", "每天晚上有人站在垃圾桶旁边帮忙"],
+          [
+            ["They wrote angry letters", "他们写了生气的信"],
+            ["They took the bins away", "他们把垃圾桶拿走了"],
+          ],
+          ['"Every evening from seven to eight, someone stood next to the bins to help."', "每天晚上七点到八点，都有人站在垃圾桶旁帮忙。"],
+        ],
+        [
+          ["Where does the food waste go now?", "现在厨余垃圾去哪里？"],
+          ["To a farm, where it becomes food for plants", "运到农场，变成植物的养料"],
+          [
+            ["Into the sea", "倒进海里"],
+            ["Into the blue bin", "放进蓝色桶"],
+          ],
+          ['"The food waste goes to a farm and becomes food for plants."', "厨余垃圾运到农场，变成植物的养料。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-wallet-on-the-path",
+      title: ["The Wallet on the Path", "小路上的钱包"],
+      body: `On Tuesday afternoon, Zhou Yang was walking home from school through the small park in his neighborhood. Next to the path, he saw a brown wallet on the ground.
+
+He picked it up and looked inside. There were four hundred yuan, two bank cards and an ID card with a photo of an old man. Zhou Yang had seen this man before.
+
+For a moment, Zhou Yang thought about the money. He wanted new football boots, and four hundred yuan was a lot. But he knew it was wrong.
+
+The address on the ID card was in the building next to his. So Zhou Yang went there and knocked on the door. A woman opened it. Behind her, the old man was looking everywhere, under the sofa and in his coat.
+
+"Is this yours?" Zhou Yang asked. The face of the old man changed. He was so happy that he could not speak at first. The wallet had a photo of his late wife in it too.
+
+He tried to give Zhou Yang one hundred yuan, but Zhou Yang said no. So the next day, the old man came to the park with a bag of oranges for him. Now, they often feed the birds together.`,
+      names: ["Zhou", "Yang"],
+      glossed: ["wallet", "yuan", "ID", "address"],
+      questions: [
+        [
+          ["What was in the wallet?", "钱包里有什么？"],
+          ["Money, bank cards and an ID card", "钱、银行卡和身份证"],
+          [
+            ["Only some photos", "只有一些照片"],
+            ["Football boots", "足球鞋"],
+          ],
+          [
+            '"There were four hundred yuan, two bank cards and an ID card with a photo of an old man."',
+            "里面有四百元、两张银行卡和一张印着一位老人照片的身份证。",
+          ],
+        ],
+        [
+          ["How did Zhou Yang find the old man?", "周阳是怎样找到老人的？"],
+          ["He used the address on the ID card", "他根据身份证上的地址"],
+          [
+            ["He asked the police", "他问了警察"],
+            ["He waited in the park all night", "他在公园等了一整夜"],
+          ],
+          ['"The address on the ID card was in the building next to his."', "身份证上的地址就在他家隔壁那栋楼。"],
+        ],
+        [
+          ["What did the old man bring the next day?", "第二天老人带来了什么？"],
+          ["A bag of oranges", "一袋橙子"],
+          [
+            ["One hundred yuan", "一百元"],
+            ["New football boots", "新足球鞋"],
+          ],
+          ['"So the next day, the old man came to the park with a bag of oranges for him."', "于是第二天，老人带着一袋橙子来公园给他。"],
+        ],
+      ],
+    }),
   ],
 };

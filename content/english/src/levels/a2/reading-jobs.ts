@@ -929,5 +929,109 @@ Every year, from May to August, nobody is allowed to fish in this part of the se
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-mountain-postman",
+      title: ["The Mountain Postman", "山里的邮递员"],
+      body: `Every Monday morning, Mr. Yang leaves the post office in a small mountain town with a big green bag on his back. He is a postman, and he takes letters, newspapers and packages to six villages in the mountains.
+
+There is no road to some of these villages, only a narrow path. So Mr. Yang walks. Each trip takes four days, and he walks more than one hundred kilometers. At night, he stays with families in the villages.
+
+The path is not easy. In summer, it is hot, and there can be snakes. In the rainy season, the path is wet and slippery. In winter, it is very cold, and sometimes there is snow.
+
+The people in the villages are always happy to see him. He brings them letters from children who work in faraway cities, medicine and newspapers. Some old people cannot read, so he reads their letters to them. Sometimes he helps them write back.
+
+Today, many people use phones, so there are not as many letters. But people now buy things online, so Mr. Yang carries more packages than before.
+
+Mr. Yang has done this job for twenty years. "My legs are getting old," he says. "But the people need me. When they smile, I forget I am tired."`,
+      names: ["Yang"],
+      glossed: ["postman", "packages", "slippery", "faraway"],
+      questions: [
+        [
+          ["Why does Mr. Yang walk to some villages?", "杨师傅为什么步行去一些村子？"],
+          ["There is no road, only a narrow path", "没有公路，只有一条小路"],
+          [
+            ["He does not have a car", "他没有车"],
+            ["Walking is faster", "步行更快"],
+          ],
+          [
+            '"There is no road to some of these villages, only a narrow path. So Mr. Yang walks."',
+            "去其中一些村子没有公路，只有一条小路，所以杨师傅步行。",
+          ],
+        ],
+        [
+          ["How does he help old people who cannot read?", "他怎样帮助不识字的老人？"],
+          ["He reads their letters to them", "他给他们读信"],
+          [
+            ["He teaches them at school", "他在学校教他们"],
+            ["He gives them a phone", "他给他们一部手机"],
+          ],
+          ['"Some old people cannot read, so he reads their letters to them."', "有些老人不识字，他就把信读给他们听。"],
+        ],
+        [
+          ["Why does he carry more packages than before?", "为什么他现在带的包裹比以前多？"],
+          ["People now buy things online", "人们现在网购"],
+          [
+            ["People write more letters", "人们写更多的信"],
+            ["The villages are bigger", "村子变大了"],
+          ],
+          [
+            '"But people now buy things online, so Mr. Yang carries more packages than before."',
+            "但现在人们网购，所以杨师傅带的包裹比以前多。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-working-at-the-bottom-of-the-world",
+      title: ["Working at the Bottom of the World", "在世界尽头工作"],
+      body: `Wu Jing is a scientist who studies ice. Last year, she spent fourteen months in Antarctica, the coldest place on Earth.
+
+China has several research stations in Antarctica. Wu Jing lived at one of them with about twenty other people: scientists, doctors, cooks and engineers.
+
+Her job was to take long pieces of ice from deep under the ground. The ice in Antarctica is very old. Some of it is hundreds of thousands of years old. Tiny bubbles of air are inside it. By studying this old air, scientists can learn about the weather of the past and understand how the earth is changing today.
+
+Life in Antarctica is not easy. In winter, it can be colder than minus sixty degrees, and the wind is very strong. In the middle of winter, the sun does not come up for weeks. In summer, it does not go down at all.
+
+There is no shop, no cinema and no family. Fresh fruit and vegetables come only a few times a year, by ship. So people grow some vegetables inside the station.
+
+"The hardest part was missing my family," Wu Jing says. "But when I saw the penguins and the light in the sky, I knew I was very lucky."`,
+      names: ["Wu", "Jing", "Antarctica", "Earth"],
+      glossed: ["research", "engineers", "bubbles", "minus"],
+      questions: [
+        [
+          ["How long did Wu Jing spend in Antarctica?", "吴静在南极待了多久？"],
+          ["Fourteen months", "十四个月"],
+          [
+            ["Four months", "四个月"],
+            ["Forty months", "四十个月"],
+          ],
+          [
+            '"Last year, she spent fourteen months in Antarctica, the coldest place on Earth."',
+            "去年，她在地球上最冷的地方南极待了十四个月。",
+          ],
+        ],
+        [
+          ["Why do scientists study the air in old ice?", "科学家为什么研究古老冰层里的空气？"],
+          ["To learn about the weather of the past", "了解过去的气候"],
+          [
+            ["To make drinking water", "制造饮用水"],
+            ["To find new animals", "寻找新动物"],
+          ],
+          [
+            '"By studying this old air, scientists can learn about the weather of the past."',
+            "通过研究这些古老的空气，科学家能了解过去的气候。",
+          ],
+        ],
+        [
+          ["How do people at the station get fresh vegetables?", "站里的人怎样得到新鲜蔬菜？"],
+          ["They grow some inside the station", "他们在站里种一些"],
+          [
+            ["They buy them at a shop", "他们在商店买"],
+            ["They find them in the snow", "他们在雪里找到"],
+          ],
+          ['"So people grow some vegetables inside the station."', "所以人们在站里种些蔬菜。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -931,5 +931,102 @@ Learning kung fu takes a long time. Students practice the same moves again and a
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-fastest-sport",
+      title: ["The Fastest Sport", "最快的运动"],
+      body: `In the park on a summer evening, you can often see people playing badminton. It is one of the most popular sports in China. Millions of people play it around the world.
+
+Badminton is easy to start. You need two light rackets and a shuttlecock. A shuttlecock is a small round piece of cork with about sixteen feathers. You can play it in a garden, on a beach or in a park, if there is not much wind.
+
+But at the top level, badminton is very fast and very hard. In fact, it is the fastest sport with a racket in the world. Top players can hit the shuttlecock very hard. It can fly at more than four hundred kilometers an hour! The feathers make it slow down quickly, so players must run, jump and turn all the time.
+
+The game got its name from a big house in England, Badminton House. People played it there about one hundred and fifty years ago. It became an Olympic sport in 1992 in Barcelona.
+
+Since then, players from Asia have won most of the medals.
+
+Badminton is also a great way to stay fit.`,
+      names: ["Badminton", "House", "Barcelona", "Asia"],
+      glossed: ["badminton", "rackets", "racket", "shuttlecock", "cork", "feathers"],
+      questions: [
+        [
+          ["What is a shuttlecock made of?", "羽毛球是用什么做的？"],
+          ["Cork with about sixteen feathers", "软木加大约十六根羽毛"],
+          [
+            ["Hard plastic only", "只有硬塑料"],
+            ["Glass and metal", "玻璃和金属"],
+          ],
+          [
+            '"A shuttlecock is a small round piece of cork with about sixteen feathers."',
+            "羽毛球是一小块圆形软木，上面插着大约十六根羽毛。",
+          ],
+        ],
+        [
+          ["How fast can a shuttlecock fly?", "羽毛球能飞多快？"],
+          ["More than four hundred kilometers an hour", "每小时四百多公里"],
+          [
+            ["About forty kilometers an hour", "每小时约四十公里"],
+            ["About four kilometers an hour", "每小时约四公里"],
+          ],
+          ['"It can fly at more than four hundred kilometers an hour!"', "它的速度可以超过每小时四百公里！"],
+        ],
+        [
+          ["When did badminton become an Olympic sport?", "羽毛球什么时候成为奥运项目？"],
+          ["In 1992", "1992年"],
+          [
+            ["In 1870", "1870年"],
+            ["In 2008", "2008年"],
+          ],
+          ['"It became an Olympic sport in 1992 in Barcelona."', "它在1992年巴塞罗那奥运会上成为奥运项目。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-only-girl-on-the-team",
+      title: ["The Only Girl on the Team", "队里唯一的女孩"],
+      body: `When Lucy was ten, she wanted to join the football team at her school. But there was no team for girls, only one for boys.
+
+Lucy asked the coach, Mr. Grant, if she could try. Some of the boys laughed. "Girls cannot play football," one of them said. Mr. Grant did not laugh. "Come to practice on Tuesday," he said. "Everyone gets the same chance."
+
+On Tuesday, Lucy was nervous. The boys did not pass the ball to her. But she did not give up. She ran faster than anyone, and she never stopped trying. At the end, she took the ball from the best player and scored a goal.
+
+Mr. Grant put Lucy on the team. At first, some boys still did not pass to her. But after she scored two goals in her first match, everything changed.
+
+By the end of the year, Lucy was one of the best players. The boy who laughed at her first was now her best friend on the team.
+
+The next year, six more girls from the school asked to play. Mr. Grant started a team for girls, and Lucy became its captain.
+
+Today, football for women is growing fast all over the world. "One day," Lucy says, "I want to play for my country."`,
+      names: ["Lucy", "Grant"],
+      glossed: ["scored", "captain"],
+      questions: [
+        [
+          ["What did Mr. Grant say when Lucy asked to try?", "露西请求试训时格兰特老师说了什么？"],
+          ["Come to practice on Tuesday; everyone gets the same chance", "星期二来训练，每个人机会一样"],
+          [
+            ["Girls cannot play football", "女孩不能踢足球"],
+            ["The team is already full", "队里已经满了"],
+          ],
+          ['"Come to practice on Tuesday," he said. "Everyone gets the same chance."', "他说：“星期二来训练吧，每个人的机会都一样。”"],
+        ],
+        [
+          ["When did everything change for Lucy on the team?", "露西在队里的情况什么时候改变了？"],
+          ["After she scored two goals in her first match", "她在第一场比赛进了两个球之后"],
+          [
+            ["After the coach shouted at the boys", "教练对男孩们大喊之后"],
+            ["After she bought new boots", "她买了新球鞋之后"],
+          ],
+          ['"But after she scored two goals in her first match, everything changed."', "但她在第一场比赛进了两个球后，一切都变了。"],
+        ],
+        [
+          ["What happened the next year?", "第二年发生了什么？"],
+          ["A team for girls started, and Lucy was captain", "成立了女子队，露西当了队长"],
+          [
+            ["Lucy left the school", "露西离开了学校"],
+            ["Lucy stopped playing football", "露西不再踢足球了"],
+          ],
+          ['"Mr. Grant started a team for girls, and Lucy became its captain."', "格兰特老师成立了女子队，露西当了队长。"],
+        ],
+      ],
+    }),
   ],
 };

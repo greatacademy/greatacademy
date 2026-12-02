@@ -940,5 +940,103 @@ Finally, be patient. Things may be different from home. The bus may be late, or 
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-my-first-passport",
+      title: ["My First Passport", "我的第一本护照"],
+      body: `Last summer, my family decided to visit my aunt in Singapore. It was my first trip to another country, so I needed a passport.
+
+A passport is a small book that shows who you are and which country you are from. You need it to leave your country and to enter another one. My mother took me to an office in the city to get one. A woman took my photo and checked my information. Two weeks later, my passport arrived. It had a red cover, my name and a photo of me with a very serious face.
+
+At the airport, we showed our passports and tickets at the first desk. Then we went to passport control. An officer looked at my passport, then at my face, then at my passport again. I was nervous, but he smiled and put a stamp in it. It was my first stamp!
+
+When we arrived in Singapore, another officer checked our passports and gave us another stamp.
+
+Before we left home, my mother made photos of our passports and put them on her phone. "If we lose them, the photos will help," she said. "And never put your passport in your back pocket."
+
+Now my passport has three stamps. I want to fill every page.`,
+      names: ["Singapore"],
+      glossed: ["passport", "passports", "enter", "information", "officer", "stamp", "stamps"],
+      questions: [
+        [
+          ["Why did the writer need a passport?", "作者为什么需要护照？"],
+          ["It was the first trip to another country", "这是第一次出国旅行"],
+          [
+            ["It was needed for school", "学校需要它"],
+            ["Aunt wanted to see it", "阿姨想看看"],
+          ],
+          ['"It was my first trip to another country, so I needed a passport."', "这是我第一次出国，所以我需要一本护照。"],
+        ],
+        [
+          ["What did the officer do at passport control?", "边检官员做了什么？"],
+          ["Looked at the passport and the face, then put a stamp in it", "看了护照和脸，然后盖了章"],
+          [
+            ["Took the passport away", "把护照收走了"],
+            ["Asked the writer to sing", "让作者唱歌"],
+          ],
+          [
+            '"An officer looked at my passport, then at my face, then at my passport again."',
+            "一位官员看了看我的护照，又看看我的脸，再看看护照。",
+          ],
+        ],
+        [
+          ["Why did the mother make photos of the passports?", "妈妈为什么给护照拍照？"],
+          ["The photos will help if they lose the passports", "万一护照丢了，照片能帮上忙"],
+          [
+            ["She wanted to post them online", "她想发到网上"],
+            ["The airport asked her to", "机场要求她这么做"],
+          ],
+          ['"If we lose them, the photos will help," she said.', "她说：“万一丢了，照片能帮上忙。”"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-under-the-streets-of-london",
+      title: ["Under the Streets of London", "伦敦街道下面"],
+      body: `On our first morning in London, my parents and I decided to take the Underground. In London, people call it "the Tube".
+
+The London Underground is the oldest underground railway in the world. The first part opened in 1863. Today, it has eleven lines and more than two hundred and seventy stations, and millions of people use it every day.
+
+At first, the map looked very confusing. Each line had its own color and name: the red Central line, the yellow Circle line, the black Northern line. But my dad showed me how to read it. "Find where we are, find where we want to go, and follow the colors," he said.
+
+We used bank cards to pay at the gates. Then we went down a very long moving staircase. Everyone stood on the right, so people in a hurry could walk past on the left.
+
+Every time the doors opened, a voice said, "Mind the gap." This means "be careful of the space between the train and the platform."
+
+After twenty minutes, we came up into the sun next to a big, old museum. "The Tube is fast," my mother said. "But next time, let us take the red bus, so we can see the city!"`,
+      names: ["London", "Tube", "Central", "Circle", "Northern"],
+      glossed: ["railway", "confusing", "gates", "staircase", "hurry", "gap", "platform"],
+      questions: [
+        [
+          ["When did the first part of the London Underground open?", "伦敦地铁第一段是什么时候开通的？"],
+          ["In 1863", "1863年"],
+          [
+            ["In 1963", "1963年"],
+            ["In 1803", "1803年"],
+          ],
+          ['"The first part opened in 1863."', "第一段于1863年开通。"],
+        ],
+        [
+          ["How did the dad help the writer read the map?", "爸爸怎样帮作者看懂地图？"],
+          ["Find where you are and where you want to go, and follow the colors", "找到现在的位置和目的地，跟着颜色走"],
+          [
+            ["Ask every person on the train", "问车上的每一个人"],
+            ["Use the phone to call a taxi", "用手机叫出租车"],
+          ],
+          [
+            '"Find where we are, find where we want to go, and follow the colors," he said.',
+            "他说：“找到我们在哪儿，找到要去哪儿，然后跟着颜色走。”",
+          ],
+        ],
+        [
+          ['What does "Mind the gap" mean?', "“Mind the gap”是什么意思？"],
+          ["Be careful of the space between the train and the platform", "小心列车与站台之间的空隙"],
+          [
+            ["Please buy a ticket", "请买票"],
+            ["The train is late", "列车晚点了"],
+          ],
+          ["\"This means 'be careful of the space between the train and the platform.'\"", "意思是“小心列车与站台之间的空隙”。"],
+        ],
+      ],
+    }),
   ],
 };
