@@ -70,6 +70,14 @@ service LearningService {
   rpc GetTopic(GetTopicRequest) returns (GetTopicResponse);
   // ListSessions lists the learner's finished sessions in a course, newest first.
   rpc ListSessions(ListSessionsRequest) returns (ListSessionsResponse);
+  // ReportContent reports a problem with one step the learner was shown: an explanation, a worked example, a question
+  // with its answer and solution, a passage, or a line of a conversation. The server rebuilds what was shown from the
+  // session; a step reported again while its report is open changes that report.
+  rpc ReportContent(ReportContentRequest) returns (ReportContentResponse);
+  // ListFixedReports lists the learner's reports fixed since they last dismissed the news, to thank them.
+  rpc ListFixedReports(ListFixedReportsRequest) returns (ListFixedReportsResponse);
+  // DismissFixedReports records that the learner saw the news that their reports were fixed.
+  rpc DismissFixedReports(DismissFixedReportsRequest) returns (DismissFixedReportsResponse);
 }
 
 message GetProfileRequest {
@@ -962,6 +970,10 @@ message ResultItem {
   optional ga.common.v1.Text knowledge_point_title = 13;
   // solution_figures are drawings placed inside the solution, each by a line "{{figure N}}", N being its index.
   repeated ga.common.v1.Figure solution_figures = 14;
+  // question is the item's place among the session's questions, and part its part of a multistep question, by which
+  // it is reported (ReportContent).
+  int32 question = 15;
+  optional int32 part = 16;
 }
 
 message SetSpeakingRequest {
@@ -982,3 +994,57 @@ message SaveDraftRequest {
 }
 
 message SaveDraftResponse {}
+
+// ReportContentRequest places the step reported. In a session, session_id with step "question" and index (and part,
+// for a part of a multistep question) is a question; step "explanation" or "example" with knowledge_point is a
+// knowledge point's lesson; step "passage" is the session's reading passage. On a topic's page (GetTopic), topic_id,
+// knowledge_point and example_seed place an explanation or a worked example. Step "conversation" with session_id a
+// conversation's session, and index a line of it, is a line of a conversation.
+message ReportContentRequest {
+  string course_id = 1;
+  // step is "explanation", "example", "question", "passage" or "conversation".
+  string step = 2;
+  // session_id is the session the step was shown in, or the conversation's id; empty on a topic's page.
+  string session_id = 3;
+  // index is a question's place in the session (Question.index, ResultItem.question) or a conversation's line.
+  int32 index = 4;
+  // part is the part of a multistep question; unset for the question as a whole.
+  optional int32 part = 5;
+  // topic_id, with example_seed, places a step of a topic's page (GetTopic).
+  string topic_id = 6;
+  // knowledge_point is the index of an explanation's or worked example's knowledge point in its topic.
+  int32 knowledge_point = 7;
+  int32 example_seed = 8;
+  // kind is "wrong-verdict" (an answer was marked wrongly), "wrong-content" (an answer or a solution is wrong),
+  // "unclear", "typo", "media" (a picture or a recording) or "other".
+  string kind = 9;
+  // comment is what the learner adds, at most 500 characters; it may be empty.
+  string comment = 10;
+}
+
+message ReportContentResponse {
+  string report_id = 1;
+}
+
+message ListFixedReportsRequest {}
+
+// FixedReport is a report of the learner's that was fixed.
+message FixedReport {
+  string id = 1;
+  string course_id = 2;
+  string step = 3;
+  // place names where the step is: its topic, passage or conversation.
+  ga.common.v1.Text place = 4;
+  int64 reported_at = 5;
+  int64 fixed_at = 6;
+}
+
+message ListFixedReportsResponse {
+  repeated FixedReport reports = 1;
+}
+
+message DismissFixedReportsRequest {
+  repeated string ids = 1;
+}
+
+message DismissFixedReportsResponse {}

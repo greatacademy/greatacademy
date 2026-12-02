@@ -38,6 +38,8 @@ export interface Config {
   readonly apple: AppleKeys | undefined;
   /** voice is the voice service of English; without it no conversation is offered. */
   readonly voice: VoiceConfig | undefined;
+  /** version is the commit the server's image was built from, GA_VERSION, recorded with learners' reports. */
+  readonly version: string | undefined;
 }
 
 /** Env is an environment of strings, as process.env is. */
@@ -108,5 +110,6 @@ export function readConfig(env: Env): Config {
         : undefined,
     apple: appleKeyId && appleIssuer && appleKey ? { keyId: appleKeyId, issuerId: appleIssuer, privateKey: appleKey } : undefined,
     voice: voiceUrl && voiceKey && voiceCredential ? { url: voiceUrl, privateKey: voiceKey, credential: voiceCredential } : undefined,
+    version: value("GA_VERSION"),
   };
 }

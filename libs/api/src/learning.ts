@@ -12,9 +12,11 @@ import {
   type Db,
   decidePlacement,
   deleteDraft,
+  dismissReports,
   draftOf,
   draftTopics,
   essaySessions,
+  fixedReports,
   getSession,
   guardiansOf,
   isGuardian,
@@ -67,6 +69,7 @@ import { ESSAY_NOTICE_MS, essayRun, essayTopics, finishEssay, judgeEssay } from 
 import { forLearner, type JudgingDeps, judgedCriteria, runJudgment, viewJudgment } from "./judging.ts";
 import { courseStats, strengthOf, topicStatus, unitStats } from "./progress.ts";
 import type { CourseEntry, Registry } from "./registry.ts";
+import { placeOf, reportContent } from "./reports.ts";
 import {
   answerRun,
   canSkip,
@@ -168,6 +171,8 @@ export interface LearningDeps {
    * outlives the request. Without it a judgment runs when GetJudgment first asks after it.
    */
   readonly defer?: (work: Promise<unknown>) => void;
+  /** version is the build of the server, recorded with each report of the content. */
+  readonly version?: string;
 }
 
 /**
@@ -671,6 +676,37 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
         prerequisites: topic.prerequisites.map(link),
         dependents: dependents.map(link),
       };
+    },
+
+    async reportContent(req, ctx) {
+      const { db, learnerId } = await learner(ctx);
+      const row = await reportContent(db, deps, learnerId, req, deps.now());
+      return { reportId: row.id };
+    },
+
+    async listFixedReports(_req, ctx) {
+      const { db, learnerId } = await learner(ctx);
+      const rows = await fixedReports(db, learnerId);
+      const reports = await Promise.all(
+        rows.map(async (r) => {
+          const place = await placeOf(registry, r);
+          return {
+            id: r.id,
+            courseId: r.courseId,
+            step: r.step,
+            ...(place && { place: text(place) }),
+            reportedAt: BigInt(r.createdAt.getTime()),
+            fixedAt: BigInt(r.resolvedAt?.getTime() ?? 0),
+          };
+        }),
+      );
+      return { reports };
+    },
+
+    async dismissFixedReports(req, ctx) {
+      const { db, learnerId } = await learner(ctx);
+      await dismissReports(db, learnerId, req.ids, new Date(deps.now()));
+      return {};
     },
 
     async listSessions(req, ctx) {

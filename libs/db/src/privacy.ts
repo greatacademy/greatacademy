@@ -2,7 +2,18 @@ import { and, desc, eq, gt, inArray, isNull, lt, lte, or, sql } from "drizzle-or
 
 import type { Db } from "./db.ts";
 import { session, user } from "./schema/auth.ts";
-import { type AgeBand, answer, draft, enrollment, event, guardian, judgment, learner, taskSession } from "./schema/learning.ts";
+import {
+  type AgeBand,
+  answer,
+  contentReport,
+  draft,
+  enrollment,
+  event,
+  guardian,
+  judgment,
+  learner,
+  taskSession,
+} from "./schema/learning.ts";
 import { type ConsentScope, consent, guardianVerification } from "./schema/privacy.ts";
 
 /** LearnerAge is what the age question left on a learner. */
@@ -383,8 +394,15 @@ export async function noticedBefore(db: Db, before: Date): Promise<string[]> {
   return rows.map((r) => r.userId);
 }
 
-/** deleteUserData deletes an account with everything under it through the foreign keys, returning storage keys of forms that must go too. */
+/**
+ * deleteUserData deletes an account with everything under it through the foreign keys, returning storage keys of forms
+ * that must go too. Its learner's reports of the content remain, unlinked and without their comments.
+ */
 export async function deleteUserData(db: Db, userId: string): Promise<string[]> {
+  await db
+    .update(contentReport)
+    .set({ comment: "" })
+    .where(inArray(contentReport.learnerId, db.select({ id: learner.id }).from(learner).where(eq(learner.userId, userId))));
   const forms = await db
     .select({ key: guardianVerification.formKey })
     .from(guardianVerification)
@@ -400,11 +418,12 @@ export interface LearnerExport {
   readonly events: unknown[];
   readonly answers: unknown[];
   readonly consents: unknown[];
+  readonly reports: unknown[];
 }
 
 /** exportLearner gathers a learner's data for their own copy. */
 export async function exportLearner(db: Db, learnerId: string): Promise<LearnerExport> {
-  const [age, enrollments, events, answers, consents] = await Promise.all([
+  const [age, enrollments, events, answers, consents, reports] = await Promise.all([
     learnerAge(db, learnerId),
     db.select().from(enrollment).where(eq(enrollment.learnerId, learnerId)),
     db
@@ -416,8 +435,18 @@ export async function exportLearner(db: Db, learnerId: string): Promise<LearnerE
       .from(answer)
       .where(eq(answer.learnerId, learnerId)),
     consentsOf(db, learnerId),
+    db
+      .select({
+        at: contentReport.createdAt,
+        target: contentReport.target,
+        kind: contentReport.kind,
+        comment: contentReport.comment,
+        status: contentReport.status,
+      })
+      .from(contentReport)
+      .where(eq(contentReport.learnerId, learnerId)),
   ]);
-  return { age, enrollments, events, answers, consents };
+  return { age, enrollments, events, answers, consents, reports };
 }
 
 /** assentConsent records a child's agreement on the grants in force for a scope. */

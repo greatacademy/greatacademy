@@ -2211,6 +2211,517 @@ export declare type CheckTryResponse = Message<"ga.admin.v1.CheckTryResponse"> &
 export declare const CheckTryResponseSchema: GenMessage<CheckTryResponse>;
 
 /**
+ * @generated from message ga.admin.v1.WhoAmIRequest
+ */
+export declare type WhoAmIRequest = Message<"ga.admin.v1.WhoAmIRequest"> & {
+};
+
+/**
+ * Describes the message ga.admin.v1.WhoAmIRequest.
+ * Use `create(WhoAmIRequestSchema)` to create a new message.
+ */
+export declare const WhoAmIRequestSchema: GenMessage<WhoAmIRequest>;
+
+/**
+ * @generated from message ga.admin.v1.WhoAmIResponse
+ */
+export declare type WhoAmIResponse = Message<"ga.admin.v1.WhoAmIResponse"> & {
+  /**
+   * @generated from field: string user_id = 1;
+   */
+  userId: string;
+
+  /**
+   * @generated from field: string email = 2;
+   */
+  email: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.WhoAmIResponse.
+ * Use `create(WhoAmIResponseSchema)` to create a new message.
+ */
+export declare const WhoAmIResponseSchema: GenMessage<WhoAmIResponse>;
+
+/**
+ * ReportFilter narrows reports; an empty field leaves it open. since is in milliseconds since the epoch.
+ *
+ * @generated from message ga.admin.v1.ReportFilter
+ */
+export declare type ReportFilter = Message<"ga.admin.v1.ReportFilter"> & {
+  /**
+   * status is "open", "fixed", "wontfix" or "duplicate".
+   *
+   * @generated from field: string status = 1;
+   */
+  status: string;
+
+  /**
+   * @generated from field: string subject_id = 2;
+   */
+  subjectId: string;
+
+  /**
+   * @generated from field: string course_id = 3;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string topic_id = 4;
+   */
+  topicId: string;
+
+  /**
+   * kind is "wrong-verdict", "wrong-content", "unclear", "typo", "media" or "other".
+   *
+   * @generated from field: string kind = 5;
+   */
+  kind: string;
+
+  /**
+   * step is "explanation", "example", "question", "passage" or "conversation".
+   *
+   * @generated from field: string step = 6;
+   */
+  step: string;
+
+  /**
+   * @generated from field: string target = 7;
+   */
+  target: string;
+
+  /**
+   * @generated from field: int64 since = 8;
+   */
+  since: bigint;
+};
+
+/**
+ * Describes the message ga.admin.v1.ReportFilter.
+ * Use `create(ReportFilterSchema)` to create a new message.
+ */
+export declare const ReportFilterSchema: GenMessage<ReportFilter>;
+
+/**
+ * ContentReport is a learner's report of a step of the content. target is the step's stable address:
+ * "<course>/<topic>/<kp>/explanation", "<course>/<topic>/<kp>/example/<seed>", "<course>/<topic>/<kp>/question/<seed>"
+ * with "/<part>" for a part, "<course>/passage/<id>" or "<course>/conversation/<id>/<line>". reports counts all the
+ * reports of the target, this one included. Times are in milliseconds since the epoch.
+ *
+ * @generated from message ga.admin.v1.ContentReport
+ */
+export declare type ContentReport = Message<"ga.admin.v1.ContentReport"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: string subject_id = 2;
+   */
+  subjectId: string;
+
+  /**
+   * @generated from field: string course_id = 3;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string topic_id = 4;
+   */
+  topicId: string;
+
+  /**
+   * @generated from field: string step = 5;
+   */
+  step: string;
+
+  /**
+   * @generated from field: string target = 6;
+   */
+  target: string;
+
+  /**
+   * @generated from field: string kind = 7;
+   */
+  kind: string;
+
+  /**
+   * @generated from field: string comment = 8;
+   */
+  comment: string;
+
+  /**
+   * @generated from field: string status = 9;
+   */
+  status: string;
+
+  /**
+   * @generated from field: string note = 10;
+   */
+  note: string;
+
+  /**
+   * @generated from field: string commit = 11;
+   */
+  commit: string;
+
+  /**
+   * version is the build that showed the step.
+   *
+   * @generated from field: string version = 12;
+   */
+  version: string;
+
+  /**
+   * @generated from field: int64 created_at = 13;
+   */
+  createdAt: bigint;
+
+  /**
+   * @generated from field: int64 resolved_at = 14;
+   */
+  resolvedAt: bigint;
+
+  /**
+   * @generated from field: int32 reports = 15;
+   */
+  reports: number;
+
+  /**
+   * learner is true while the learner's account remains, so that a fix is told to them.
+   *
+   * @generated from field: bool learner = 16;
+   */
+  learner: boolean;
+};
+
+/**
+ * Describes the message ga.admin.v1.ContentReport.
+ * Use `create(ContentReportSchema)` to create a new message.
+ */
+export declare const ContentReportSchema: GenMessage<ContentReport>;
+
+/**
+ * @generated from message ga.admin.v1.ListReportsRequest
+ */
+export declare type ListReportsRequest = Message<"ga.admin.v1.ListReportsRequest"> & {
+  /**
+   * @generated from field: ga.admin.v1.ReportFilter filter = 1;
+   */
+  filter?: ReportFilter | undefined;
+
+  /**
+   * limit is at most 200; 50 when zero.
+   *
+   * @generated from field: int32 limit = 2;
+   */
+  limit: number;
+
+  /**
+   * cursor is the next of the page before; empty for the first page.
+   *
+   * @generated from field: string cursor = 3;
+   */
+  cursor: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.ListReportsRequest.
+ * Use `create(ListReportsRequestSchema)` to create a new message.
+ */
+export declare const ListReportsRequestSchema: GenMessage<ListReportsRequest>;
+
+/**
+ * @generated from message ga.admin.v1.ListReportsResponse
+ */
+export declare type ListReportsResponse = Message<"ga.admin.v1.ListReportsResponse"> & {
+  /**
+   * @generated from field: repeated ga.admin.v1.ContentReport reports = 1;
+   */
+  reports: ContentReport[];
+
+  /**
+   * next is the cursor of the next page; empty after the last.
+   *
+   * @generated from field: string next = 2;
+   */
+  next: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.ListReportsResponse.
+ * Use `create(ListReportsResponseSchema)` to create a new message.
+ */
+export declare const ListReportsResponseSchema: GenMessage<ListReportsResponse>;
+
+/**
+ * @generated from message ga.admin.v1.CountReportsRequest
+ */
+export declare type CountReportsRequest = Message<"ga.admin.v1.CountReportsRequest"> & {
+  /**
+   * @generated from field: ga.admin.v1.ReportFilter filter = 1;
+   */
+  filter?: ReportFilter | undefined;
+
+  /**
+   * by is "subject", "course", "topic", "kind", "step", "target" or "status".
+   *
+   * @generated from field: string by = 2;
+   */
+  by: string;
+
+  /**
+   * limit is at most 500; 50 when zero.
+   *
+   * @generated from field: int32 limit = 3;
+   */
+  limit: number;
+};
+
+/**
+ * Describes the message ga.admin.v1.CountReportsRequest.
+ * Use `create(CountReportsRequestSchema)` to create a new message.
+ */
+export declare const CountReportsRequestSchema: GenMessage<CountReportsRequest>;
+
+/**
+ * @generated from message ga.admin.v1.ReportCount
+ */
+export declare type ReportCount = Message<"ga.admin.v1.ReportCount"> & {
+  /**
+   * @generated from field: string key = 1;
+   */
+  key: string;
+
+  /**
+   * @generated from field: int32 count = 2;
+   */
+  count: number;
+};
+
+/**
+ * Describes the message ga.admin.v1.ReportCount.
+ * Use `create(ReportCountSchema)` to create a new message.
+ */
+export declare const ReportCountSchema: GenMessage<ReportCount>;
+
+/**
+ * @generated from message ga.admin.v1.CountReportsResponse
+ */
+export declare type CountReportsResponse = Message<"ga.admin.v1.CountReportsResponse"> & {
+  /**
+   * @generated from field: repeated ga.admin.v1.ReportCount counts = 1;
+   */
+  counts: ReportCount[];
+};
+
+/**
+ * Describes the message ga.admin.v1.CountReportsResponse.
+ * Use `create(CountReportsResponseSchema)` to create a new message.
+ */
+export declare const CountReportsResponseSchema: GenMessage<CountReportsResponse>;
+
+/**
+ * @generated from message ga.admin.v1.GetReportRequest
+ */
+export declare type GetReportRequest = Message<"ga.admin.v1.GetReportRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.GetReportRequest.
+ * Use `create(GetReportRequestSchema)` to create a new message.
+ */
+export declare const GetReportRequestSchema: GenMessage<GetReportRequest>;
+
+/**
+ * @generated from message ga.admin.v1.GetReportResponse
+ */
+export declare type GetReportResponse = Message<"ga.admin.v1.GetReportResponse"> & {
+  /**
+   * @generated from field: ga.admin.v1.ContentReport report = 1;
+   */
+  report?: ContentReport | undefined;
+
+  /**
+   * shown is what the learner was shown, as JSON: the step's reference, its texts and, for a question, the learner's
+   * response and its verdict.
+   *
+   * @generated from field: string shown = 2;
+   */
+  shown: string;
+
+  /**
+   * now is the same step as the current content shows it, as JSON in the same form; empty when the step is gone.
+   *
+   * @generated from field: string now = 3;
+   */
+  now: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.GetReportResponse.
+ * Use `create(GetReportResponseSchema)` to create a new message.
+ */
+export declare const GetReportResponseSchema: GenMessage<GetReportResponse>;
+
+/**
+ * @generated from message ga.admin.v1.ResolveReportsRequest
+ */
+export declare type ResolveReportsRequest = Message<"ga.admin.v1.ResolveReportsRequest"> & {
+  /**
+   * @generated from field: repeated string ids = 1;
+   */
+  ids: string[];
+
+  /**
+   * status is "fixed", "wontfix", "duplicate" or "open".
+   *
+   * @generated from field: string status = 2;
+   */
+  status: string;
+
+  /**
+   * note says what was done and why, for whoever reads the report later.
+   *
+   * @generated from field: string note = 3;
+   */
+  note: string;
+
+  /**
+   * commit is the change that fixed the step, when there is one.
+   *
+   * @generated from field: string commit = 4;
+   */
+  commit: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.ResolveReportsRequest.
+ * Use `create(ResolveReportsRequestSchema)` to create a new message.
+ */
+export declare const ResolveReportsRequestSchema: GenMessage<ResolveReportsRequest>;
+
+/**
+ * @generated from message ga.admin.v1.ResolveReportsResponse
+ */
+export declare type ResolveReportsResponse = Message<"ga.admin.v1.ResolveReportsResponse"> & {
+  /**
+   * resolved are the ids of the reports changed; an id not found is left out.
+   *
+   * @generated from field: repeated string resolved = 1;
+   */
+  resolved: string[];
+};
+
+/**
+ * Describes the message ga.admin.v1.ResolveReportsResponse.
+ * Use `create(ResolveReportsResponseSchema)` to create a new message.
+ */
+export declare const ResolveReportsResponseSchema: GenMessage<ResolveReportsResponse>;
+
+/**
+ * @generated from message ga.admin.v1.ListCliSessionsRequest
+ */
+export declare type ListCliSessionsRequest = Message<"ga.admin.v1.ListCliSessionsRequest"> & {
+};
+
+/**
+ * Describes the message ga.admin.v1.ListCliSessionsRequest.
+ * Use `create(ListCliSessionsRequestSchema)` to create a new message.
+ */
+export declare const ListCliSessionsRequestSchema: GenMessage<ListCliSessionsRequest>;
+
+/**
+ * @generated from message ga.admin.v1.CliSession
+ */
+export declare type CliSession = Message<"ga.admin.v1.CliSession"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: string client = 2;
+   */
+  client: string;
+
+  /**
+   * @generated from field: string email = 3;
+   */
+  email: string;
+
+  /**
+   * @generated from field: int64 created_at = 4;
+   */
+  createdAt: bigint;
+
+  /**
+   * @generated from field: int64 last_used_at = 5;
+   */
+  lastUsedAt: bigint;
+
+  /**
+   * @generated from field: int64 expires_at = 6;
+   */
+  expiresAt: bigint;
+};
+
+/**
+ * Describes the message ga.admin.v1.CliSession.
+ * Use `create(CliSessionSchema)` to create a new message.
+ */
+export declare const CliSessionSchema: GenMessage<CliSession>;
+
+/**
+ * @generated from message ga.admin.v1.ListCliSessionsResponse
+ */
+export declare type ListCliSessionsResponse = Message<"ga.admin.v1.ListCliSessionsResponse"> & {
+  /**
+   * @generated from field: repeated ga.admin.v1.CliSession sessions = 1;
+   */
+  sessions: CliSession[];
+};
+
+/**
+ * Describes the message ga.admin.v1.ListCliSessionsResponse.
+ * Use `create(ListCliSessionsResponseSchema)` to create a new message.
+ */
+export declare const ListCliSessionsResponseSchema: GenMessage<ListCliSessionsResponse>;
+
+/**
+ * @generated from message ga.admin.v1.RevokeCliSessionRequest
+ */
+export declare type RevokeCliSessionRequest = Message<"ga.admin.v1.RevokeCliSessionRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+};
+
+/**
+ * Describes the message ga.admin.v1.RevokeCliSessionRequest.
+ * Use `create(RevokeCliSessionRequestSchema)` to create a new message.
+ */
+export declare const RevokeCliSessionRequestSchema: GenMessage<RevokeCliSessionRequest>;
+
+/**
+ * @generated from message ga.admin.v1.RevokeCliSessionResponse
+ */
+export declare type RevokeCliSessionResponse = Message<"ga.admin.v1.RevokeCliSessionResponse"> & {
+};
+
+/**
+ * Describes the message ga.admin.v1.RevokeCliSessionResponse.
+ * Use `create(RevokeCliSessionResponseSchema)` to create a new message.
+ */
+export declare const RevokeCliSessionResponseSchema: GenMessage<RevokeCliSessionResponse>;
+
+/**
  * AdminService runs the admin console; every call checks the role on the
  * server and answers not found to anyone else.
  *
@@ -2569,6 +3080,77 @@ export declare const AdminService: GenService<{
     methodKind: "unary";
     input: typeof CheckTryRequestSchema;
     output: typeof CheckTryResponseSchema;
+  },
+  /**
+   * WhoAmI says who is signed in, so that a program can check its session.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.WhoAmI
+   */
+  whoAmI: {
+    methodKind: "unary";
+    input: typeof WhoAmIRequestSchema;
+    output: typeof WhoAmIResponseSchema;
+  },
+  /**
+   * ListReports lists learners' reports of steps of the content that a filter keeps, newest first, a page at a time.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.ListReports
+   */
+  listReports: {
+    methodKind: "unary";
+    input: typeof ListReportsRequestSchema;
+    output: typeof ListReportsResponseSchema;
+  },
+  /**
+   * CountReports counts the reports a filter keeps by a field, the most reported first.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.CountReports
+   */
+  countReports: {
+    methodKind: "unary";
+    input: typeof CountReportsRequestSchema;
+    output: typeof CountReportsResponseSchema;
+  },
+  /**
+   * GetReport returns a report with what the learner was shown and what the same step shows now.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.GetReport
+   */
+  getReport: {
+    methodKind: "unary";
+    input: typeof GetReportRequestSchema;
+    output: typeof GetReportResponseSchema;
+  },
+  /**
+   * ResolveReports records what was decided about reports: fixed, wontfix, duplicate, or open again. The learner of a
+   * report fixed is thanked in the app.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.ResolveReports
+   */
+  resolveReports: {
+    methodKind: "unary";
+    input: typeof ResolveReportsRequestSchema;
+    output: typeof ResolveReportsResponseSchema;
+  },
+  /**
+   * ListCliSessions lists the sessions granted to programs, such as the admin command line, by device authorization.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.ListCliSessions
+   */
+  listCliSessions: {
+    methodKind: "unary";
+    input: typeof ListCliSessionsRequestSchema;
+    output: typeof ListCliSessionsResponseSchema;
+  },
+  /**
+   * RevokeCliSession ends a session granted to a program.
+   *
+   * @generated from rpc ga.admin.v1.AdminService.RevokeCliSession
+   */
+  revokeCliSession: {
+    methodKind: "unary";
+    input: typeof RevokeCliSessionRequestSchema;
+    output: typeof RevokeCliSessionResponseSchema;
   },
 }>;
 

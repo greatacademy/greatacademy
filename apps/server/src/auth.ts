@@ -1,10 +1,11 @@
 import { Code, ConnectError } from "@connectrpc/connect";
 import { type ChildAccounts, usernamePattern } from "@ga/api";
-import { type Db, isManagedUser, schema, soleManagedChildren } from "@ga/db";
+import { type Db, isManagedUser, isPlatformAdmin, logChange, markCliSession, schema, soleManagedChildren } from "@ga/db";
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
-import { APIError } from "better-auth/api";
-import { bearer, username } from "better-auth/plugins";
+import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
+import { setSessionCookie } from "better-auth/cookies";
+import { bearer, deviceAuthorization, username } from "better-auth/plugins";
 import { eq } from "drizzle-orm";
 
 import type { SendEmail } from "./email.ts";
@@ -12,6 +13,15 @@ import { type Locale, requestLocale, resetPasswordEmail, verifyEmail } from "./t
 
 /** usernameForm is the form a username is stored and looked up in: Unicode NFC, lowercase. */
 const usernameForm = (name: string) => name.trim().normalize("NFC").toLowerCase();
+
+/** CLI_CLIENT is the client id of the admin command line, the one program that may sign in with a device code. */
+export const CLI_CLIENT = "ga-admin-cli";
+
+/** CLI_SESSION_LIFE is how long a session of the admin command line lasts from its sign-in, however much it is used. */
+export const CLI_SESSION_LIFE = 30 * 24 * 60 * 60 * 1000;
+
+/** DEVICE_REVIEW are the paths where a person signed in on the site reviews a device code: only platform admins may. */
+const DEVICE_REVIEW = new Set(["/device", "/device/approve", "/device/deny"]);
 
 /** emailLocale is the language of an email a person asked for: that of their request, else the one they last used, else English. */
 const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
@@ -30,6 +40,10 @@ const emailLocale = (request: Request | undefined, stored: unknown): Locale =>
  *
  * The API is served under the site's own /api, so its cookies are the site's. The learner's address is the one
  * Cloudflare's edge saw.
+ *
+ * The admin command line signs in with a device code (RFC 8628, docs/admin.md §8): it shows a code, a platform admin
+ * approves it on the site's /device page, and the command line gets a signed bearer token in set-auth-token. Its
+ * session is marked with the client and lasts CLI_SESSION_LIFE from the sign-in.
  */
 export function createAuth(
   db: Db,
@@ -71,7 +85,37 @@ export function createAuth(
         validationOrder: { username: "post-normalization" },
       }),
       bearer({ requireSignature: true }),
+      deviceAuthorization({
+        verificationUri: `${site}/device`,
+        validateClient: (id) => id === CLI_CLIENT,
+        expiresIn: "10m",
+        interval: "5s",
+      }),
     ],
+    hooks: {
+      before: createAuthMiddleware(async (ctx) => {
+        if (!DEVICE_REVIEW.has(ctx.path)) return;
+        const signedIn = await getSessionFromCtx(ctx);
+        if (signedIn && !(await isPlatformAdmin(db, signedIn.user.id)))
+          throw new APIError("FORBIDDEN", { error: "access_denied", error_description: "only an admin may approve a sign-in" });
+      }),
+      after: createAuthMiddleware(async (ctx) => {
+        if (ctx.path === "/device/approve" && ctx.context.returned && !(ctx.context.returned instanceof Error)) {
+          const signedIn = await getSessionFromCtx(ctx);
+          if (signedIn) await logChange(db, { actor: signedIn.user.id, action: "cli.approve", target: CLI_CLIENT, at: new Date() });
+          return;
+        }
+        if (ctx.path !== "/device/token") return;
+        const created = ctx.context.newSession;
+        if (!created) return;
+        const expiresAt = new Date(new Date(created.session.createdAt).getTime() + CLI_SESSION_LIFE);
+        await markCliSession(db, created.session.token, CLI_CLIENT, expiresAt);
+        await logChange(db, { actor: created.user.id, action: "cli.login", target: created.session.id, at: new Date() });
+        // The bearer plugin, which runs after this, hands the signed cookie on as set-auth-token: the token the command
+        // line sends, since an unsigned one is refused.
+        await setSessionCookie(ctx, { session: { ...created.session, client: CLI_CLIENT, expiresAt }, user: created.user });
+      }),
+    },
     databaseHooks: {
       user: {
         create: {
@@ -104,7 +148,11 @@ export function createAuth(
         },
       },
     },
-    session: { expiresIn: 60 * 60 * 24 * 30, updateAge: 60 * 60 * 24 },
+    session: {
+      expiresIn: 60 * 60 * 24 * 30,
+      updateAge: 60 * 60 * 24,
+      additionalFields: { client: { type: "string", required: false, input: false } },
+    },
   });
 }
 

@@ -295,7 +295,7 @@ function answeredParts(c: CourseEntry, a: Asked, feedback: boolean) {
 }
 
 /** workedExample is the worked example of a lesson's knowledge point: a multistep one shows its last part, whose prompt carries the earlier parts with their answers. */
-async function workedExample(c: CourseEntry, topic: string, kp: number, seed: number): Promise<Problem> {
+export async function workedExample(c: CourseEntry, topic: string, kp: number, seed: number): Promise<Problem> {
   const [first] = await c.source.problems([{ topic, kp, seed }]);
   const steps = first!.part;
   if (!steps || steps.index + 1 >= steps.count) return first!;
@@ -432,16 +432,26 @@ async function result(
   const listed = run.kind !== "diagnostic" || guardian;
   // A multistep problem is listed part by part.
   const rows = listed
-    ? run.asked.flatMap((a) =>
+    ? run.asked.flatMap((a, question) =>
         a.parts
           ? a.parts.map((p, part) => ({
               a,
+              question,
               part: part as number | undefined,
               response: p.response,
               correct: p.correct,
               elapsedMs: p.elapsedMs,
             }))
-          : [{ a, part: undefined as number | undefined, response: a.response, correct: a.correct, elapsedMs: a.elapsedMs }],
+          : [
+              {
+                a,
+                question,
+                part: undefined as number | undefined,
+                response: a.response,
+                correct: a.correct,
+                elapsedMs: a.elapsedMs,
+              },
+            ],
       )
     : [];
   const problems = await c.source.problems(
@@ -458,7 +468,7 @@ async function result(
   const kps = topic ? [...new Set(run.asked.map((a) => a.kp))] : [];
   const kpTitles = new Map(await Promise.all(kps.map(async (kp) => [kp, text((await c.source.lesson(topic!, kp)).title)] as const)));
   const unanswered = run.kind === "quiz" ? Math.max(0, run.topics.length - run.asked.length) : 0;
-  const items = rows.map(({ a, response, correct, elapsedMs }, i) => {
+  const items = rows.map(({ a, question, part, response, correct, elapsedMs }, i) => {
     const p = problems[i]!;
     // A part that practices another topic is listed under that topic.
     const topicId = p.part?.topic && c.subject.topics.has(p.part.topic) ? p.part.topic : a.topic;
@@ -477,6 +487,8 @@ async function result(
       late: a.late === true,
       knowledgePoint: a.kp,
       ...(kpTitles.has(a.kp) && { knowledgePointTitle: kpTitles.get(a.kp) }),
+      question,
+      ...(part !== undefined && { part }),
     };
   });
   const passage = run.kind === "reading" ? await c.source.passage(run.passage) : undefined;

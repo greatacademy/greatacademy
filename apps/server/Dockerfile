@@ -2,7 +2,8 @@
 FROM node:26.11.1-trixie-slim
 WORKDIR /app
 COPY dist ./
-ENV NODE_ENV=production MIGRATIONS=/app/drizzle
+ARG VERSION=""
+ENV NODE_ENV=production MIGRATIONS=/app/drizzle GA_VERSION=$VERSION
 USER 10001
 EXPOSE 8080
 STOPSIGNAL SIGTERM

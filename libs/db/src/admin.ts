@@ -1,7 +1,7 @@
-import { and, asc, desc, eq, sql } from "drizzle-orm";
+import { and, asc, desc, eq, isNotNull, sql } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
-import { user } from "./schema/auth.ts";
+import { session, user } from "./schema/auth.ts";
 import { learner } from "./schema/learning.ts";
 import {
   adminLog,
@@ -275,4 +275,46 @@ export async function grantAdminByEmail(db: Db, email: string, at: Date): Promis
   if (found.band !== "adult") throw new Error("only an account in the adult band can be an administrator; answer the age question first");
   await grantAdmin(db, found.id, null, at);
   await logChange(db, { actor: "system", action: "admin.grant", target: found.id, detail: "command line", at });
+}
+
+/** CliSession is a session granted to a program by device authorization, with whose it is. */
+export interface CliSession {
+  readonly id: string;
+  readonly client: string;
+  readonly email: string;
+  readonly createdAt: Date;
+  readonly updatedAt: Date;
+  readonly expiresAt: Date;
+}
+
+/** cliSessions lists the sessions granted to programs, such as the admin command line, newest first. */
+export async function cliSessions(db: Db): Promise<CliSession[]> {
+  const rows = await db
+    .select({
+      id: session.id,
+      client: session.client,
+      email: user.email,
+      createdAt: session.createdAt,
+      updatedAt: session.updatedAt,
+      expiresAt: session.expiresAt,
+    })
+    .from(session)
+    .innerJoin(user, eq(user.id, session.userId))
+    .where(isNotNull(session.client))
+    .orderBy(desc(session.createdAt));
+  return rows.map((r) => ({ ...r, client: r.client ?? "" }));
+}
+
+/** revokeCliSession ends a session granted to a program; it tells whether there was one. */
+export async function revokeCliSession(db: Db, id: string): Promise<boolean> {
+  const rows = await db
+    .delete(session)
+    .where(and(eq(session.id, id), isNotNull(session.client)))
+    .returning({ id: session.id });
+  return rows.length > 0;
+}
+
+/** markCliSession marks a session as granted to a program and sets when it ends. */
+export async function markCliSession(db: Db, token: string, client: string, expiresAt: Date): Promise<void> {
+  await db.update(session).set({ client, expiresAt }).where(eq(session.token, token));
 }

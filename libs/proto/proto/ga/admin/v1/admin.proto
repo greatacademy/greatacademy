@@ -82,6 +82,21 @@ service AdminService {
   // CheckTry checks a response to a problem of TryProblem by the subject's rules, as a learner's answer is checked.
   // Answers judged by a model or heard by a speech service are not checked here.
   rpc CheckTry(CheckTryRequest) returns (CheckTryResponse);
+  // WhoAmI says who is signed in, so that a program can check its session.
+  rpc WhoAmI(WhoAmIRequest) returns (WhoAmIResponse);
+  // ListReports lists learners' reports of steps of the content that a filter keeps, newest first, a page at a time.
+  rpc ListReports(ListReportsRequest) returns (ListReportsResponse);
+  // CountReports counts the reports a filter keeps by a field, the most reported first.
+  rpc CountReports(CountReportsRequest) returns (CountReportsResponse);
+  // GetReport returns a report with what the learner was shown and what the same step shows now.
+  rpc GetReport(GetReportRequest) returns (GetReportResponse);
+  // ResolveReports records what was decided about reports: fixed, wontfix, duplicate, or open again. The learner of a
+  // report fixed is thanked in the app.
+  rpc ResolveReports(ResolveReportsRequest) returns (ResolveReportsResponse);
+  // ListCliSessions lists the sessions granted to programs, such as the admin command line, by device authorization.
+  rpc ListCliSessions(ListCliSessionsRequest) returns (ListCliSessionsResponse);
+  // RevokeCliSession ends a session granted to a program.
+  rpc RevokeCliSession(RevokeCliSessionRequest) returns (RevokeCliSessionResponse);
 }
 
 message GetOverviewRequest {}
@@ -616,3 +631,130 @@ message CheckTryRequest {
 message CheckTryResponse {
   ga.learning.v1.Feedback feedback = 1;
 }
+
+message WhoAmIRequest {}
+
+message WhoAmIResponse {
+  string user_id = 1;
+  string email = 2;
+}
+
+// ReportFilter narrows reports; an empty field leaves it open. since is in milliseconds since the epoch.
+message ReportFilter {
+  // status is "open", "fixed", "wontfix" or "duplicate".
+  string status = 1;
+  string subject_id = 2;
+  string course_id = 3;
+  string topic_id = 4;
+  // kind is "wrong-verdict", "wrong-content", "unclear", "typo", "media" or "other".
+  string kind = 5;
+  // step is "explanation", "example", "question", "passage" or "conversation".
+  string step = 6;
+  string target = 7;
+  int64 since = 8;
+}
+
+// ContentReport is a learner's report of a step of the content. target is the step's stable address:
+// "<course>/<topic>/<kp>/explanation", "<course>/<topic>/<kp>/example/<seed>", "<course>/<topic>/<kp>/question/<seed>"
+// with "/<part>" for a part, "<course>/passage/<id>" or "<course>/conversation/<id>/<line>". reports counts all the
+// reports of the target, this one included. Times are in milliseconds since the epoch.
+message ContentReport {
+  string id = 1;
+  string subject_id = 2;
+  string course_id = 3;
+  string topic_id = 4;
+  string step = 5;
+  string target = 6;
+  string kind = 7;
+  string comment = 8;
+  string status = 9;
+  string note = 10;
+  string commit = 11;
+  // version is the build that showed the step.
+  string version = 12;
+  int64 created_at = 13;
+  int64 resolved_at = 14;
+  int32 reports = 15;
+  // learner is true while the learner's account remains, so that a fix is told to them.
+  bool learner = 16;
+}
+
+message ListReportsRequest {
+  ReportFilter filter = 1;
+  // limit is at most 200; 50 when zero.
+  int32 limit = 2;
+  // cursor is the next of the page before; empty for the first page.
+  string cursor = 3;
+}
+
+message ListReportsResponse {
+  repeated ContentReport reports = 1;
+  // next is the cursor of the next page; empty after the last.
+  string next = 2;
+}
+
+message CountReportsRequest {
+  ReportFilter filter = 1;
+  // by is "subject", "course", "topic", "kind", "step", "target" or "status".
+  string by = 2;
+  // limit is at most 500; 50 when zero.
+  int32 limit = 3;
+}
+
+message ReportCount {
+  string key = 1;
+  int32 count = 2;
+}
+
+message CountReportsResponse {
+  repeated ReportCount counts = 1;
+}
+
+message GetReportRequest {
+  string id = 1;
+}
+
+message GetReportResponse {
+  ContentReport report = 1;
+  // shown is what the learner was shown, as JSON: the step's reference, its texts and, for a question, the learner's
+  // response and its verdict.
+  string shown = 2;
+  // now is the same step as the current content shows it, as JSON in the same form; empty when the step is gone.
+  string now = 3;
+}
+
+message ResolveReportsRequest {
+  repeated string ids = 1;
+  // status is "fixed", "wontfix", "duplicate" or "open".
+  string status = 2;
+  // note says what was done and why, for whoever reads the report later.
+  string note = 3;
+  // commit is the change that fixed the step, when there is one.
+  string commit = 4;
+}
+
+message ResolveReportsResponse {
+  // resolved are the ids of the reports changed; an id not found is left out.
+  repeated string resolved = 1;
+}
+
+message ListCliSessionsRequest {}
+
+message CliSession {
+  string id = 1;
+  string client = 2;
+  string email = 3;
+  int64 created_at = 4;
+  int64 last_used_at = 5;
+  int64 expires_at = 6;
+}
+
+message ListCliSessionsResponse {
+  repeated CliSession sessions = 1;
+}
+
+message RevokeCliSessionRequest {
+  string id = 1;
+}
+
+message RevokeCliSessionResponse {}

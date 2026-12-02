@@ -3231,6 +3231,19 @@ export declare type ResultItem = Message<"ga.learning.v1.ResultItem"> & {
    * @generated from field: repeated ga.common.v1.Figure solution_figures = 14;
    */
   solutionFigures: Figure[];
+
+  /**
+   * question is the item's place among the session's questions, and part its part of a multistep question, by which
+   * it is reported (ReportContent).
+   *
+   * @generated from field: int32 question = 15;
+   */
+  question: number;
+
+  /**
+   * @generated from field: optional int32 part = 16;
+   */
+  part?: number | undefined;
 };
 
 /**
@@ -3320,6 +3333,207 @@ export declare type SaveDraftResponse = Message<"ga.learning.v1.SaveDraftRespons
  * Use `create(SaveDraftResponseSchema)` to create a new message.
  */
 export declare const SaveDraftResponseSchema: GenMessage<SaveDraftResponse>;
+
+/**
+ * ReportContentRequest places the step reported. In a session, session_id with step "question" and index (and part,
+ * for a part of a multistep question) is a question; step "explanation" or "example" with knowledge_point is a
+ * knowledge point's lesson; step "passage" is the session's reading passage. On a topic's page (GetTopic), topic_id,
+ * knowledge_point and example_seed place an explanation or a worked example. Step "conversation" with session_id a
+ * conversation's session, and index a line of it, is a line of a conversation.
+ *
+ * @generated from message ga.learning.v1.ReportContentRequest
+ */
+export declare type ReportContentRequest = Message<"ga.learning.v1.ReportContentRequest"> & {
+  /**
+   * @generated from field: string course_id = 1;
+   */
+  courseId: string;
+
+  /**
+   * step is "explanation", "example", "question", "passage" or "conversation".
+   *
+   * @generated from field: string step = 2;
+   */
+  step: string;
+
+  /**
+   * session_id is the session the step was shown in, or the conversation's id; empty on a topic's page.
+   *
+   * @generated from field: string session_id = 3;
+   */
+  sessionId: string;
+
+  /**
+   * index is a question's place in the session (Question.index, ResultItem.question) or a conversation's line.
+   *
+   * @generated from field: int32 index = 4;
+   */
+  index: number;
+
+  /**
+   * part is the part of a multistep question; unset for the question as a whole.
+   *
+   * @generated from field: optional int32 part = 5;
+   */
+  part?: number | undefined;
+
+  /**
+   * topic_id, with example_seed, places a step of a topic's page (GetTopic).
+   *
+   * @generated from field: string topic_id = 6;
+   */
+  topicId: string;
+
+  /**
+   * knowledge_point is the index of an explanation's or worked example's knowledge point in its topic.
+   *
+   * @generated from field: int32 knowledge_point = 7;
+   */
+  knowledgePoint: number;
+
+  /**
+   * @generated from field: int32 example_seed = 8;
+   */
+  exampleSeed: number;
+
+  /**
+   * kind is "wrong-verdict" (an answer was marked wrongly), "wrong-content" (an answer or a solution is wrong),
+   * "unclear", "typo", "media" (a picture or a recording) or "other".
+   *
+   * @generated from field: string kind = 9;
+   */
+  kind: string;
+
+  /**
+   * comment is what the learner adds, at most 500 characters; it may be empty.
+   *
+   * @generated from field: string comment = 10;
+   */
+  comment: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.ReportContentRequest.
+ * Use `create(ReportContentRequestSchema)` to create a new message.
+ */
+export declare const ReportContentRequestSchema: GenMessage<ReportContentRequest>;
+
+/**
+ * @generated from message ga.learning.v1.ReportContentResponse
+ */
+export declare type ReportContentResponse = Message<"ga.learning.v1.ReportContentResponse"> & {
+  /**
+   * @generated from field: string report_id = 1;
+   */
+  reportId: string;
+};
+
+/**
+ * Describes the message ga.learning.v1.ReportContentResponse.
+ * Use `create(ReportContentResponseSchema)` to create a new message.
+ */
+export declare const ReportContentResponseSchema: GenMessage<ReportContentResponse>;
+
+/**
+ * @generated from message ga.learning.v1.ListFixedReportsRequest
+ */
+export declare type ListFixedReportsRequest = Message<"ga.learning.v1.ListFixedReportsRequest"> & {
+};
+
+/**
+ * Describes the message ga.learning.v1.ListFixedReportsRequest.
+ * Use `create(ListFixedReportsRequestSchema)` to create a new message.
+ */
+export declare const ListFixedReportsRequestSchema: GenMessage<ListFixedReportsRequest>;
+
+/**
+ * FixedReport is a report of the learner's that was fixed.
+ *
+ * @generated from message ga.learning.v1.FixedReport
+ */
+export declare type FixedReport = Message<"ga.learning.v1.FixedReport"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+
+  /**
+   * @generated from field: string course_id = 2;
+   */
+  courseId: string;
+
+  /**
+   * @generated from field: string step = 3;
+   */
+  step: string;
+
+  /**
+   * place names where the step is: its topic, passage or conversation.
+   *
+   * @generated from field: ga.common.v1.Text place = 4;
+   */
+  place?: Text | undefined;
+
+  /**
+   * @generated from field: int64 reported_at = 5;
+   */
+  reportedAt: bigint;
+
+  /**
+   * @generated from field: int64 fixed_at = 6;
+   */
+  fixedAt: bigint;
+};
+
+/**
+ * Describes the message ga.learning.v1.FixedReport.
+ * Use `create(FixedReportSchema)` to create a new message.
+ */
+export declare const FixedReportSchema: GenMessage<FixedReport>;
+
+/**
+ * @generated from message ga.learning.v1.ListFixedReportsResponse
+ */
+export declare type ListFixedReportsResponse = Message<"ga.learning.v1.ListFixedReportsResponse"> & {
+  /**
+   * @generated from field: repeated ga.learning.v1.FixedReport reports = 1;
+   */
+  reports: FixedReport[];
+};
+
+/**
+ * Describes the message ga.learning.v1.ListFixedReportsResponse.
+ * Use `create(ListFixedReportsResponseSchema)` to create a new message.
+ */
+export declare const ListFixedReportsResponseSchema: GenMessage<ListFixedReportsResponse>;
+
+/**
+ * @generated from message ga.learning.v1.DismissFixedReportsRequest
+ */
+export declare type DismissFixedReportsRequest = Message<"ga.learning.v1.DismissFixedReportsRequest"> & {
+  /**
+   * @generated from field: repeated string ids = 1;
+   */
+  ids: string[];
+};
+
+/**
+ * Describes the message ga.learning.v1.DismissFixedReportsRequest.
+ * Use `create(DismissFixedReportsRequestSchema)` to create a new message.
+ */
+export declare const DismissFixedReportsRequestSchema: GenMessage<DismissFixedReportsRequest>;
+
+/**
+ * @generated from message ga.learning.v1.DismissFixedReportsResponse
+ */
+export declare type DismissFixedReportsResponse = Message<"ga.learning.v1.DismissFixedReportsResponse"> & {
+};
+
+/**
+ * Describes the message ga.learning.v1.DismissFixedReportsResponse.
+ * Use `create(DismissFixedReportsResponseSchema)` to create a new message.
+ */
+export declare const DismissFixedReportsResponseSchema: GenMessage<DismissFixedReportsResponse>;
 
 /**
  * TopicStatus is a learner's standing on a topic.
@@ -3624,6 +3838,38 @@ export declare const LearningService: GenService<{
     methodKind: "unary";
     input: typeof ListSessionsRequestSchema;
     output: typeof ListSessionsResponseSchema;
+  },
+  /**
+   * ReportContent reports a problem with one step the learner was shown: an explanation, a worked example, a question
+   * with its answer and solution, a passage, or a line of a conversation. The server rebuilds what was shown from the
+   * session; a step reported again while its report is open changes that report.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.ReportContent
+   */
+  reportContent: {
+    methodKind: "unary";
+    input: typeof ReportContentRequestSchema;
+    output: typeof ReportContentResponseSchema;
+  },
+  /**
+   * ListFixedReports lists the learner's reports fixed since they last dismissed the news, to thank them.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.ListFixedReports
+   */
+  listFixedReports: {
+    methodKind: "unary";
+    input: typeof ListFixedReportsRequestSchema;
+    output: typeof ListFixedReportsResponseSchema;
+  },
+  /**
+   * DismissFixedReports records that the learner saw the news that their reports were fixed.
+   *
+   * @generated from rpc ga.learning.v1.LearningService.DismissFixedReports
+   */
+  dismissFixedReports: {
+    methodKind: "unary";
+    input: typeof DismissFixedReportsRequestSchema;
+    output: typeof DismissFixedReportsResponseSchema;
   },
 }>;
 

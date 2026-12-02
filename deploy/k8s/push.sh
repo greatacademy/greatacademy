@@ -34,6 +34,7 @@ for image in "${images[@]}"; do
     --provenance=false \
     --tag "$repository:$tag" \
     --metadata-file "$metadata" \
+    --build-arg "VERSION=$tag" \
     --push \
     "$context"
   digest="$(sed -n 's/.*"containerimage.digest": *"\(sha256:[0-9a-f]*\)".*/\1/p' "$metadata")"

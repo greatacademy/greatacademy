@@ -4,6 +4,7 @@ import {
   clearOldHeard,
   clearOldResponses,
   clearOldSessionTraces,
+  clearReportComments,
   contactsOf,
   type Db,
   deleteUserData,
@@ -32,6 +33,8 @@ export const RETENTION = {
   inactiveNotice: 30 * DAY,
   /** lapseWindow is how far back a run looks for consents that ran out, so that runs missed for a while still clear them. */
   lapseWindow: 30 * DAY,
+  /** reportComments is how long a report's comment is kept once the report is resolved; it goes at once with its learner's account. */
+  reportComments: 180 * DAY,
 } as const;
 
 /** RETENTION_ACTION is the action a retention run logs, which the admin overview reads. */
@@ -49,6 +52,8 @@ export interface RetentionResult {
   readonly lapsed: number;
   readonly notices: number;
   readonly deleted: number;
+  /** comments counts the reports whose comments were cleared. */
+  readonly comments: number;
 }
 
 /** runRetention applies the retention rules at a time; running it twice in a day changes nothing further. */
@@ -81,6 +86,9 @@ export async function runRetention(db: Db, at: number, deps: { forms: FormStore;
     await markInactiveNotice(db, learnerId, date);
   }
 
+  // After the accounts deleted above, whose reports remain without their comments.
+  const comments = await clearReportComments(db, new Date(at - RETENTION.reportComments));
+
   const result = {
     responses: child + teen,
     traces,
@@ -90,6 +98,7 @@ export async function runRetention(db: Db, at: number, deps: { forms: FormStore;
     lapsed: lapsed.length,
     notices: inactive.length,
     deleted: due.length,
+    comments,
   };
   await logChange(db, { actor: "system", action: RETENTION_ACTION, detail: JSON.stringify(result), at: date });
   return result;

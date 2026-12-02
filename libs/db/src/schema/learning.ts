@@ -381,3 +381,50 @@ export const conversationSession = pgTable(
   },
   (t) => [index("conversation_learner").on(t.learnerId, t.startedAt), index("conversation_ended").on(t.endedAt)],
 );
+
+/** ReportKind is what a learner says is wrong with a step of the content. */
+export type ReportKind = "wrong-verdict" | "wrong-content" | "unclear" | "typo" | "media" | "other";
+
+/** ReportStatus is where a report stands: open until it is fixed, left as it is, or found to repeat another. */
+export type ReportStatus = "open" | "fixed" | "wontfix" | "duplicate";
+
+/** ReportStep is the kind of step a report is about. */
+export type ReportStep = "explanation" | "example" | "question" | "passage" | "conversation";
+
+/**
+ * contentReport is a learner's report of a problem with one step of the content: an explanation, a worked example, a
+ * question with its answer and solution, a passage, or a line of a conversation. target is the step's stable address,
+ * so that reports of one step group together; snapshot is what the learner saw, rebuilt by the server, and version
+ * the build that showed it. A report outlives its learner's account, with its comment cleared (docs/admin.md §7).
+ */
+export const contentReport = pgTable(
+  "content_report",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id").references(() => learner.id, { onDelete: "set null" }),
+    subjectId: text("subject_id").notNull(),
+    courseId: text("course_id").notNull(),
+    topicId: text("topic_id").notNull().default(""),
+    step: text("step").$type<ReportStep>().notNull(),
+    target: text("target").notNull(),
+    kind: text("kind").$type<ReportKind>().notNull(),
+    comment: text("comment").notNull().default(""),
+    snapshot: jsonb("snapshot").$type<Readonly<Record<string, unknown>>>().notNull(),
+    version: text("version").notNull().default(""),
+    status: text("status").$type<ReportStatus>().notNull().default("open"),
+    /** note says what was done about the report, for whoever reads it later; commit is the change that fixed it. */
+    note: text("note").notNull().default(""),
+    commit: text("commit").notNull().default(""),
+    resolvedBy: text("resolved_by"),
+    resolvedAt: at("resolved_at"),
+    /** seenAt is when the learner dismissed the news that their report was fixed. */
+    seenAt: at("seen_at"),
+    createdAt: at("created_at").notNull(),
+    updatedAt: at("updated_at").notNull(),
+  },
+  (t) => [
+    index("content_report_status").on(t.status, t.createdAt),
+    index("content_report_target").on(t.target),
+    index("content_report_learner").on(t.learnerId, t.createdAt),
+  ],
+);

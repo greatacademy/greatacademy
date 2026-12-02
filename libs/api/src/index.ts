@@ -16,6 +16,7 @@ export * from "./learning.ts";
 export * from "./markets.ts";
 export * from "./privacy.ts";
 export * from "./registry.ts";
+export * from "./reports.ts";
 export * from "./retention.ts";
 export * from "./runner.ts";
 export * from "./secrets.ts";

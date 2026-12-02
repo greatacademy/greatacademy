@@ -1,4 +1,4 @@
-import { boolean, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+import { boolean, integer, pgTable, text, timestamp } from "drizzle-orm/pg-core";
 
 // The tables of better-auth's core schema. Property names are the field names
 // better-auth expects; column names are snake case.
@@ -42,6 +42,8 @@ export const session = pgTable("session", {
   userId: text("user_id")
     .notNull()
     .references(() => user.id, { onDelete: "cascade" }),
+  /** client names the program a session was granted to by device authorization, such as ga-admin-cli; empty for a browser or an app. */
+  client: text("client"),
 });
 
 /** account is a way to sign in: a password, or an external provider. */
@@ -69,6 +71,25 @@ export const verification = pgTable("verification", {
   identifier: text("identifier").notNull(),
   value: text("value").notNull(),
   expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+  createdAt: createdAt(),
+  updatedAt: updatedAt(),
+});
+
+/**
+ * deviceCode is a sign-in asked for by a program without a browser, such as the admin command line, through device
+ * authorization: the program shows a code, a person signed in on the site approves it, and the program gets a session.
+ */
+export const deviceCode = pgTable("device_code", {
+  id: text("id").primaryKey(),
+  deviceCode: text("device_code").notNull().unique(),
+  userCode: text("user_code").notNull().unique(),
+  userId: text("user_id").references(() => user.id, { onDelete: "cascade" }),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+  status: text("status").notNull(),
+  lastPolledAt: timestamp("last_polled_at", { withTimezone: true }),
+  pollingInterval: integer("polling_interval"),
+  clientId: text("client_id"),
+  scope: text("scope"),
   createdAt: createdAt(),
   updatedAt: updatedAt(),
 });

@@ -42,7 +42,7 @@ import { LearningService } from "@ga/proto/learning/v1/learning_pb";
 import { PrivacyService } from "@ga/proto/privacy/v1/privacy_pb";
 
 import { appStore, notifiedTransaction } from "./apple.ts";
-import { childAccounts, createAuth } from "./auth.ts";
+import { CLI_SESSION_LIFE, childAccounts, createAuth } from "./auth.ts";
 import type { Config } from "./config.ts";
 import { emailSender, type SendEmail } from "./email.ts";
 import { r2Forms } from "./forms.ts";
@@ -126,7 +126,14 @@ export function createApi(services: Services): Api {
   router.service(AccountService, accountService({ registry, now: Date.now }));
   router.service(
     LearningService,
-    learningService({ registry, now: Date.now, seed: () => Math.floor(Math.random() * 0x7fffffff), billing, ...judging }),
+    learningService({
+      registry,
+      now: Date.now,
+      seed: () => Math.floor(Math.random() * 0x7fffffff),
+      billing,
+      ...judging,
+      ...(config.version && { version: config.version }),
+    }),
   );
   router.service(PrivacyService, privacyService({ now: Date.now, forms, notify, billing }));
   router.service(
@@ -158,6 +165,12 @@ export function createApi(services: Services): Api {
     const handler = handlers.get(pathname.slice(RPC_PREFIX.length));
     if (!handler) return new Response("Not Found", { status: 404 });
     const session = await auth.api.getSession({ headers: request.headers });
+    // A program's session, such as the admin command line's, reaches the admin service only, and no longer than its life
+    // from the sign-in, however often it was refreshed.
+    if (session?.session.client) {
+      const expired = new Date(session.session.createdAt).getTime() + CLI_SESSION_LIFE < Date.now();
+      if (expired || !pathname.startsWith(`${RPC_PREFIX}/${AdminService.typeName}/`)) return unauthenticated(expired);
+    }
     // The language a person uses is the one their scheduled email is written in.
     const locale = requestLocale(request.headers);
     if (session && locale && session.user.locale !== locale) await setUserLocale(db, session.user.id, locale);
@@ -165,6 +178,12 @@ export function createApi(services: Services): Api {
     req.contextValues = createContextValues().set(dbKey, db).set(userIdKey, session?.user.id).set(accountsKey, accounts);
     return universalServerResponseToFetch(await handler(req));
   };
+}
+
+/** unauthenticated answers a program's request its session does not allow, as Connect answers an unknown session. */
+function unauthenticated(expired: boolean): Response {
+  const message = expired ? "the session has ended; sign in again" : "this session reaches the admin service only";
+  return Response.json({ code: "unauthenticated", message }, { status: 401 });
 }
 
 /** webhook records a Stripe event; a failure answers 500 so that Stripe sends it again. */

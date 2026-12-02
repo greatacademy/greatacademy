@@ -64,6 +64,7 @@ import { ALARM_ACTION, monthStart, providerSpend } from "./costs.ts";
 import { AI_SCOPES, MARKETS, marketOf, missingLanguages } from "./markets.ts";
 import type { FormStore, Notify } from "./privacy.ts";
 import type { Registry } from "./registry.ts";
+import { reportMethods } from "./report-admin.ts";
 import { RETENTION_ACTION } from "./retention.ts";
 import { encryptSecret } from "./secrets.ts";
 
@@ -169,6 +170,7 @@ export function adminService(deps: AdminDeps): ServiceImpl<typeof AdminService> 
 
   return {
     ...contentMethods(deps.registry, admin),
+    ...reportMethods(deps.registry, admin),
     async getOverview(_req, ctx) {
       const { db, at } = await admin(ctx);
       const [waiting, checks, list, all, last, bands, priceList, alarms] = await Promise.all([
