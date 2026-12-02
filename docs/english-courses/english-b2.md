@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 149 topics (120 of vocabulary, 16 of grammar, 13 of writing) · 1335 headwords, 4183 by the end of the level
+- **Size:** 10 units · 154 topics (125 of vocabulary, 16 of grammar, 13 of writing) · 1380 headwords, 4228 by the end of the level
 
 ## Aim
 
@@ -65,6 +65,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-success` Success and Failure (10): accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
 - `b2-words-linking-2` Words of Time and Sequence (11): regardless, accordingly, subsequently, previously, initially, ultimately, currently, presumably, apparently, evidently, undoubtedly
 - `b2-words-quantity` Describing Quantity (11): abundant, scarce, insufficient, adequate, excessive, substantial, minimal, numerous, countless, enormous, modest
+- `b2-words-measuring` Measuring (9): centimetre (centimeter, centimetres, centimeters), millimetre (millimeter, millimetres, millimeters), inch (inches), angle (angles), depth (depths), sum (sums), quantity (quantities), capacity (capacities), duration
+- `b2-words-charts-ranks-and-stages` Charts, Ranks and Stages (9): chart (charts), multiple (multiples), monthly, weekly, phase (phases), pace (paces), rank (ranks, ranked, ranking), rating (ratings), variation (variations)
 
 **Grammar**
 
@@ -161,6 +163,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-logic` Logic (11): premise (premises), assumption (assumptions), logic, logical, illogical, fallacy (fallacies), flawed, contradict (contradicts, contradicted, contradicting), contradiction (contradictions), counterargument (counterarguments), refute (refutes, refuted, refuting)
 - `b2-words-tone` Tone and Attitude (11): sarcastic, ironic, sincere, cynical, optimistic, pessimistic, skeptical, critical, enthusiastic, indifferent, sympathetic
 - `b2-words-film-and-tv` Film and Television (13): sitcom (sitcoms), thriller (thrillers), horror, animation, cast (casts), screenplay (screenplays), sequel (sequels), subtitle (subtitles), dub (dubs, dubbed, dubbing), genre (genres), blockbuster (blockbusters), trailer (trailers), critic (critics)
+- `b2-words-music-poems-and-riddles` Music, Poems and Riddles (9): jazz, chorus (choruses), symphony (symphonies), compose (composes, composed, composing), composition (compositions), rhyme (rhymes, rhymed, rhyming), riddle (riddles), recite (recites, recited, reciting), novelist (novelists)
 - `b2-words-public-opinion` Public Opinion (12): poll (polls), referendum (referendums), consensus, outrage (outrages), backlash (backlashes), criticism, approval, disapproval, sentiment (sentiments), stance (stances), perception (perceptions), perceive (perceives, perceived, perceiving)
 - `b2-words-linking-3` Linking Words 4 (12): albeit, notwithstanding, conversely, alternatively, additionally, admittedly, arguably, inevitably, essentially, specifically, notably, particularly
 
@@ -312,6 +315,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b2-words-psychology` Psychology (12): psychologist (psychologists), psychological, subconscious, conscious, consciousness, instinct (instincts), instinctive, cognition, behavioral, temperament (temperaments), disposition (dispositions), mindset (mindsets)
 - `b2-words-strong-feelings` Strong Feelings (12): overwhelmed, ecstatic, thrilled, delighted, furious, irritated, satisfied, dissatisfied, resentful, nostalgic, envious, desperate
+- `b2-words-annoyance-surprise-and-fear` Annoyance, Surprise and Fear (9): annoy (annoys, annoying), amuse (amuses, amused, amusing), astonish (astonishes, astonished, astonishing), bother (bothers, bothered, bothering), disturb (disturbs, disturbed, disturbing), envy (envies, envied), panic (panics, panicked, panicking), scream (screams, screamed, screaming), weep (weeps, wept, weeping)
+- `b2-words-love-sorrow-and-sympathy` Love, Sorrow and Sympathy (9): adorable, awesome, fond (fonder, fondest), greedy (greedier, greediest), mercy, passion (passions), sorrow (sorrows), sympathy (sympathies), tension (tensions)
 - `b2-words-decisions` Making Decisions (11): deliberate (deliberates, deliberated, deliberating), hesitation, impulse (impulses), rational, irrational, intuition, intuitive, judgment (judgments), preference (preferences), alternative (alternatives), trade-off (trade-offs)
 - `b2-words-behavior` Habits and Behavior (10): misbehave (misbehaves, misbehaved, misbehaving), tendency (tendencies), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
 - `b2-words-memory-and-sleep` Memory and Sleep (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert, refreshed
@@ -367,6 +372,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-success` | vocabulary | 2 | none |
 | `b2-words-linking-2` | vocabulary | 2 | none |
 | `b2-words-quantity` | vocabulary | 2 | none |
+| `b2-words-measuring` | vocabulary | 2 | `b2-words-quantity` |
+| `b2-words-charts-ranks-and-stages` | vocabulary | 2 | `b2-words-measuring` |
 | `passive-with-modals-and-perfect-forms` | grammar | 2 | `active-and-passive-voice`, `present-perfect-or-past-simple` |
 | `causative-have-and-get` | grammar | 2 | `active-and-passive-voice` |
 | `writing-a-report` | writing | 2 | `summarizing-a-text`, `writing-a-formal-email` |
@@ -412,6 +419,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-logic` | vocabulary | 5 | none |
 | `b2-words-tone` | vocabulary | 5 | none |
 | `b2-words-film-and-tv` | vocabulary | 5 | none |
+| `b2-words-music-poems-and-riddles` | vocabulary | 5 | `b2-words-film-and-tv` |
 | `b2-words-public-opinion` | vocabulary | 5 | none |
 | `b2-words-linking-3` | vocabulary | 5 | none |
 | `reporting-verbs` | grammar | 5 | `reported-speech`, `gerunds-and-infinitives` |
@@ -478,6 +486,8 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `writing-a-letter-to-an-editor` | writing | 9 | `writing-a-letter-of-complaint`, `writing-an-evidence-paragraph` |
 | `b2-words-psychology` | vocabulary | 10 | none |
 | `b2-words-strong-feelings` | vocabulary | 10 | none |
+| `b2-words-annoyance-surprise-and-fear` | vocabulary | 10 | `b2-words-strong-feelings` |
+| `b2-words-love-sorrow-and-sympathy` | vocabulary | 10 | `b2-words-annoyance-surprise-and-fear` |
 | `b2-words-decisions` | vocabulary | 10 | none |
 | `b2-words-behavior` | vocabulary | 10 | none |
 | `b2-words-memory-and-sleep` | vocabulary | 10 | none |

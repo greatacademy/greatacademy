@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 149 个知识点（词汇 120 个，语法 16 个，写作 13 个）· 1335 个词条，本级结束时累计 4183 个
+- **规模：** 10 个单元 · 154 个知识点（词汇 125 个，语法 16 个，写作 13 个）· 1380 个词条，本级结束时累计 4228 个
 
 ## 目标
 
@@ -65,6 +65,8 @@
 - `b2-words-success` 成功与失败 (10): accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
 - `b2-words-linking-2` 时间与顺序词 (11): regardless, accordingly, subsequently, previously, initially, ultimately, currently, presumably, apparently, evidently, undoubtedly
 - `b2-words-quantity` 描述数量 (11): abundant, scarce, insufficient, adequate, excessive, substantial, minimal, numerous, countless, enormous, modest
+- `b2-words-measuring` 测量 (9): centimetre (centimeter, centimetres, centimeters), millimetre (millimeter, millimetres, millimeters), inch (inches), angle (angles), depth (depths), sum (sums), quantity (quantities), capacity (capacities), duration
+- `b2-words-charts-ranks-and-stages` 图表、排名和阶段 (9): chart (charts), multiple (multiples), monthly, weekly, phase (phases), pace (paces), rank (ranks, ranked, ranking), rating (ratings), variation (variations)
 
 **语法**
 
@@ -161,6 +163,7 @@
 - `b2-words-logic` 逻辑 (11): premise (premises), assumption (assumptions), logic, logical, illogical, fallacy (fallacies), flawed, contradict (contradicts, contradicted, contradicting), contradiction (contradictions), counterargument (counterarguments), refute (refutes, refuted, refuting)
 - `b2-words-tone` 语气与态度 (11): sarcastic, ironic, sincere, cynical, optimistic, pessimistic, skeptical, critical, enthusiastic, indifferent, sympathetic
 - `b2-words-film-and-tv` 电影与电视 (13): sitcom (sitcoms), thriller (thrillers), horror, animation, cast (casts), screenplay (screenplays), sequel (sequels), subtitle (subtitles), dub (dubs, dubbed, dubbing), genre (genres), blockbuster (blockbusters), trailer (trailers), critic (critics)
+- `b2-words-music-poems-and-riddles` 音乐、诗歌和谜语 (9): jazz, chorus (choruses), symphony (symphonies), compose (composes, composed, composing), composition (compositions), rhyme (rhymes, rhymed, rhyming), riddle (riddles), recite (recites, recited, reciting), novelist (novelists)
 - `b2-words-public-opinion` 舆论 (12): poll (polls), referendum (referendums), consensus, outrage (outrages), backlash (backlashes), criticism, approval, disapproval, sentiment (sentiments), stance (stances), perception (perceptions), perceive (perceives, perceived, perceiving)
 - `b2-words-linking-3` 连接词 4 (12): albeit, notwithstanding, conversely, alternatively, additionally, admittedly, arguably, inevitably, essentially, specifically, notably, particularly
 
@@ -312,6 +315,8 @@
 
 - `b2-words-psychology` 心理学 (12): psychologist (psychologists), psychological, subconscious, conscious, consciousness, instinct (instincts), instinctive, cognition, behavioral, temperament (temperaments), disposition (dispositions), mindset (mindsets)
 - `b2-words-strong-feelings` 强烈的情感 (12): overwhelmed, ecstatic, thrilled, delighted, furious, irritated, satisfied, dissatisfied, resentful, nostalgic, envious, desperate
+- `b2-words-annoyance-surprise-and-fear` 烦恼、惊讶和恐惧 (9): annoy (annoys, annoying), amuse (amuses, amused, amusing), astonish (astonishes, astonished, astonishing), bother (bothers, bothered, bothering), disturb (disturbs, disturbed, disturbing), envy (envies, envied), panic (panics, panicked, panicking), scream (screams, screamed, screaming), weep (weeps, wept, weeping)
+- `b2-words-love-sorrow-and-sympathy` 爱、悲伤和同情 (9): adorable, awesome, fond (fonder, fondest), greedy (greedier, greediest), mercy, passion (passions), sorrow (sorrows), sympathy (sympathies), tension (tensions)
 - `b2-words-decisions` 做决定 (11): deliberate (deliberates, deliberated, deliberating), hesitation, impulse (impulses), rational, irrational, intuition, intuitive, judgment (judgments), preference (preferences), alternative (alternatives), trade-off (trade-offs)
 - `b2-words-behavior` 习惯与行为 (10): misbehave (misbehaves, misbehaved, misbehaving), tendency (tendencies), compulsive, procrastinate (procrastinates, procrastinated, procrastinating), procrastination, willpower, self-control, temptation (temptations), tempt (tempts, tempted, tempting), reinforce (reinforces, reinforced, reinforcing)
 - `b2-words-memory-and-sleep` 记忆与睡眠 (12): recollection (recollections), nostalgia, forgetful, reminisce (reminisces, reminisced, reminiscing), nightmare (nightmares), insomnia, drowsy, doze (dozes, dozed, dozing), fatigue, exhausted, alert, refreshed
@@ -367,6 +372,8 @@
 | `b2-words-success` | 词汇 | 2 | 无 |
 | `b2-words-linking-2` | 词汇 | 2 | 无 |
 | `b2-words-quantity` | 词汇 | 2 | 无 |
+| `b2-words-measuring` | 词汇 | 2 | `b2-words-quantity` |
+| `b2-words-charts-ranks-and-stages` | 词汇 | 2 | `b2-words-measuring` |
 | `passive-with-modals-and-perfect-forms` | 语法 | 2 | `active-and-passive-voice`、`present-perfect-or-past-simple` |
 | `causative-have-and-get` | 语法 | 2 | `active-and-passive-voice` |
 | `writing-a-report` | 写作 | 2 | `summarizing-a-text`、`writing-a-formal-email` |
@@ -412,6 +419,7 @@
 | `b2-words-logic` | 词汇 | 5 | 无 |
 | `b2-words-tone` | 词汇 | 5 | 无 |
 | `b2-words-film-and-tv` | 词汇 | 5 | 无 |
+| `b2-words-music-poems-and-riddles` | 词汇 | 5 | `b2-words-film-and-tv` |
 | `b2-words-public-opinion` | 词汇 | 5 | 无 |
 | `b2-words-linking-3` | 词汇 | 5 | 无 |
 | `reporting-verbs` | 语法 | 5 | `reported-speech`、`gerunds-and-infinitives` |
@@ -478,6 +486,8 @@
 | `writing-a-letter-to-an-editor` | 写作 | 9 | `writing-a-letter-of-complaint`、`writing-an-evidence-paragraph` |
 | `b2-words-psychology` | 词汇 | 10 | 无 |
 | `b2-words-strong-feelings` | 词汇 | 10 | 无 |
+| `b2-words-annoyance-surprise-and-fear` | 词汇 | 10 | `b2-words-strong-feelings` |
+| `b2-words-love-sorrow-and-sympathy` | 词汇 | 10 | `b2-words-annoyance-surprise-and-fear` |
 | `b2-words-decisions` | 词汇 | 10 | 无 |
 | `b2-words-behavior` | 词汇 | 10 | 无 |
 | `b2-words-memory-and-sleep` | 词汇 | 10 | 无 |

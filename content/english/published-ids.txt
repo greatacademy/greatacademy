@@ -495,6 +495,7 @@ topic b2-words-academic-adjectives complete meaning spell
 topic b2-words-advertising complete meaning spell
 topic b2-words-ai complete meaning spell
 topic b2-words-animals-and-people complete meaning spell
+topic b2-words-annoyance-surprise-and-fear complete meaning spell
 topic b2-words-around-the-house complete meaning spell
 topic b2-words-assessment complete meaning spell
 topic b2-words-behavior complete meaning spell
@@ -505,6 +506,7 @@ topic b2-words-cause-and-effect complete meaning spell
 topic b2-words-certainty complete meaning spell
 topic b2-words-change-verbs complete meaning spell
 topic b2-words-character complete meaning spell
+topic b2-words-charts-ranks-and-stages complete meaning spell
 topic b2-words-climate-change complete meaning spell
 topic b2-words-coasts-and-borders complete meaning spell
 topic b2-words-companies complete meaning spell
@@ -550,14 +552,17 @@ topic b2-words-linking-1 complete meaning spell
 topic b2-words-linking-2 complete meaning spell
 topic b2-words-linking-3 complete meaning spell
 topic b2-words-logic complete meaning spell
+topic b2-words-love-sorrow-and-sympathy complete meaning spell
 topic b2-words-making-things complete meaning spell
 topic b2-words-management complete meaning spell
 topic b2-words-materials-2 complete meaning spell
+topic b2-words-measuring complete meaning spell
 topic b2-words-meat-and-meals complete meaning spell
 topic b2-words-medicine complete meaning spell
 topic b2-words-memory-and-sleep complete meaning spell
 topic b2-words-mental-health complete meaning spell
 topic b2-words-motivation complete meaning spell
+topic b2-words-music-poems-and-riddles complete meaning spell
 topic b2-words-networks complete meaning spell
 topic b2-words-on-the-field-and-at-sea complete meaning spell
 topic b2-words-online-media complete meaning spell
