@@ -23,7 +23,7 @@
 | [docs/impact-assessment.zh-CN.md](docs/impact-assessment.zh-CN.md) | 针对未成年人的数据保护影响评估，含市场附件；待批准的草稿 |
 | [docs/breach-response.zh-CN.md](docs/breach-response.zh-CN.md) | 个人数据泄露的应对计划：角色、最初几小时、评估、各市场时限、通知 |
 | [docs/billing.zh-CN.md](docs/billing.zh-CN.md) | 方案与价格、谁来付款、Stripe 账户、退款、访问，以及通过付款验证监护人 |
-| [docs/admin.zh-CN.md](docs/admin.zh-CN.md) | `/admin` 管理后台：谁能进入、各页面、市场、AI 服务、供应商登记表和通知 |
+| [docs/admin.zh-CN.md](docs/admin.zh-CN.md) | `/admin` 管理后台：谁能进入、各页面、市场、AI 服务、供应商登记表和通知、内容报告，以及管理命令行 |
 | [docs/the-math-academy-way.zh-CN.md](docs/the-math-academy-way.zh-CN.md)、[docs/math-academy-website.zh-CN.md](docs/math-academy-website.zh-CN.md) | 设计所依据的研究笔记 |
 
 ## 项目概述
@@ -37,6 +37,7 @@ apps/web/            TanStack Start on Cloudflare Workers：页面、静态文�
 apps/server/         Node 上的 API 服务器：Connect API、better-auth、webhook，在进程内承载所有学科
 apps/nsh/            Native Shell 的 TSX 应用：iOS、Android、macOS、Windows、Linux
 apps/voice/          英语的语音服务：基于 Pipecat 的 Python，由 uv 管理
+apps/admin-cli/      管理命令行 `pnpm ga-admin`：在终端中调用 AdminService，用设备验证码登录
 libs/content/        内容模型、编译器、题目运行时、判定器（与学科无关）
 libs/engine/         学习引擎（纯函数，与学科无关）
 libs/subject-math/   数学判定器和生成器辅助函数
@@ -90,6 +91,18 @@ pnpm format                                # 用 Biome 格式化并修复
 - 每个生成器都是确定性的，在 `wrong` 中列出常见错误答案，并通过 `sampleGenerators` 检查（由各内容包的测试运行）。
 - 绝不降低标准：不给泄露答案的提示；需要的铺垫放进讲解、例题和额外的 knowledge point。
 - 多个 agent 同时编写内容时，通过 [content/math/PROGRESS.md](content/math/PROGRESS.md) 认领课程、交接工作。
+
+## 处理内容报告
+
+学习者可以在任何一步报告内容错误；这些报告通过管理命令行修正（[docs/admin.zh-CN.md](docs/admin.zh-CN.md) 第 7、8 节）。每个命令都输出 JSON；`pnpm ga-admin <命令> --help` 和 `pnpm ga-admin schema <命令>` 说明它的用法和输出。
+
+1. 先运行一次 `pnpm ga-admin login`，由管理员在浏览器中批准（30 天有效）；退出码 3 表示需要重新登录。
+2. `pnpm ga-admin reports stats --by topic` 找出报告集中在哪里；`reports list --status open` 列出待处理的报告。
+3. `pnpm ga-admin reports show <id>` 给出学习者当时看到的内容、这一步现在的内容、此后是否改过，以及定义它的源文件（定义所在的文件排在最前）。`content problem` 和 `content topic` 按服务端的渲染预览某一步。
+4. 对照课程内容和学校的课程标准判断报告是否成立。在 `content/<学科>` 下修改源文件（绝不改已发布的 id），不降低标准、两种语言都要改，并按任何内容修改的方式提交。不是每条报告都是错误：内容正确而学习者看错了，就设为 `wontfix`，并在备注中说明理由。
+5. 修正部署之后，运行 `pnpm ga-admin reports resolve <id>... --status fixed --note "<改了什么>" --commit <sha>`；报告过这一步的学习者会收到感谢。已经处理过的同一步的报告设为 `duplicate`。
+
+说明是学习者自己写的话，其中也有未成年人的：只用来修正内容，绝不复制到提交、文档或其他工具中。
 
 ## 测试约定
 

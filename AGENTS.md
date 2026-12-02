@@ -23,7 +23,7 @@ This is the working guide for AI coding agents and contributors. It summarizes t
 | [docs/impact-assessment.md](docs/impact-assessment.md) | The data protection impact assessment for minors, with market annexes; a draft awaiting approval |
 | [docs/breach-response.md](docs/breach-response.md) | The plan for a personal data breach: roles, the first hours, assessment, each market's deadlines, notices |
 | [docs/billing.md](docs/billing.md) | Plans and prices, who pays, the Stripe account, refunds, access and guardian verification by payment |
-| [docs/admin.md](docs/admin.md) | The admin console at `/admin`: who gets in, its pages, markets, AI services, the vendor register and notices |
+| [docs/admin.md](docs/admin.md) | The admin console at `/admin`: who gets in, its pages, markets, AI services, the vendor register and notices, content reports, and the admin command line |
 | [docs/the-math-academy-way.md](docs/the-math-academy-way.md), [docs/math-academy-website.md](docs/math-academy-website.md) | Research notes the design is based on |
 
 ## Project Overview
@@ -37,6 +37,7 @@ apps/web/            TanStack Start on Cloudflare Workers: pages, static files, 
 apps/server/         The API server on Node: Connect API, better-auth, webhooks, every subject in-process
 apps/nsh/            Native Shell app in TSX: iOS, Android, macOS, Windows, Linux
 apps/voice/          The voice service of English: Python on Pipecat, managed by uv
+apps/admin-cli/      The admin command line, `pnpm ga-admin`: AdminService from a terminal, signed in by device code
 libs/content/        Content model, compiler, problem runtime, checkers (subject-agnostic)
 libs/engine/         Learning engine (pure, subject-agnostic)
 libs/subject-math/   Mathematics checkers and generator helpers
@@ -90,6 +91,18 @@ Every package declares its targets as `package.json` scripts (`typecheck`, `test
 - Every generator is deterministic, lists plausible wrong responses in `wrong`, and passes `sampleGenerators` (run by each content package's tests).
 - Never lower the bar: no hints that give away answers; scaffolding goes into explanations, worked examples and extra knowledge points.
 - When several agents write content at once, claim courses and hand work over through [content/math/PROGRESS.md](content/math/PROGRESS.md).
+
+## Handling Content Reports
+
+Learners report mistakes in the content from any step; the reports are fixed through the admin command line ([docs/admin.md](docs/admin.md) §7, §8). Every command prints JSON; `pnpm ga-admin <command> --help` and `pnpm ga-admin schema <command>` describe it.
+
+1. `pnpm ga-admin login` once, which an administrator approves in the browser (30 days); exit code 3 means it is needed again.
+2. `pnpm ga-admin reports stats --by topic` finds where reports gather; `reports list --status open` lists them.
+3. `pnpm ga-admin reports show <id>` gives what the learner was shown, the step now, whether it changed since, and the source files that define it, the defining file first. `content problem` and `content topic` preview a step as the server renders it.
+4. Judge the report against the content and the school standard. Fix the source under `content/<subject>` (never a published id), keeping the bar and both locales, and commit as for any content change. Not every report is a mistake: a correct step the learner misread is `wontfix`, with a note saying why.
+5. After the fix is deployed, `pnpm ga-admin reports resolve <id>... --status fixed --note "<what changed>" --commit <sha>`; the learners who reported it are thanked. Use `duplicate` for reports of a step already handled.
+
+Comments are learners' own words, minors' among them: use them only to fix the content, and never copy them into commits, docs or other tools.
 
 ## Testing Conventions
 

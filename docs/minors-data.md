@@ -227,6 +227,7 @@ Korea lists student evaluation as high-impact. The same logic is why AI that sco
 | Free text in `answer.response`, and in `judgment` with its quotations, notes and feedback | 90 days *starting* | 1 year *starting* | Emptied; correct or not, and each criterion met or not, remain |
 | Essays and feedback quoting them | 1 year *starting* | 1 year *starting* | Deleted; scores remain |
 | Drafts of essays not yet handed in (`draft`), from when last written | 90 days *starting* | 1 year *starting* | Deleted |
+| Comment on a report of the content ([Admin §7](admin.md#7-content-reports)); a written or spoken answer is not copied into the report, nor the learner's lines of a conversation | 180 days after the report is resolved, or until the account is deleted | The same | Emptied; the report remains, linked to no one |
 | Progress: events, state, whether answers were right | While active | While active | Deleted with the account |
 | IP addresses in logs | 30 days | 30 days | Deleted |
 | Consent records | Account's life, plus a period counsel sets per market | The same | Deleted |

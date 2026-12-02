@@ -67,6 +67,7 @@ apps/web/             TanStack Start on Workers: pages, static files and recordi
 apps/server/          The API server on Node: libs/api, better-auth, notifications, every subject compiled in-process (§6.1)
 apps/nsh/             Native Shell app in TSX (iOS, Android, macOS, Windows, Linux)
 apps/voice/           The voice service of English in Python on Pipecat: turn taking, barge-in, tickets, drain
+apps/admin-cli/       The admin command line: AdminService from a terminal, for administrators and agents, signed in by device code
 libs/proto/           Contracts: proto/ga/<domain>/v1/*.proto, buf config, gen/ (generated, committed)
 libs/api/             Connect service implementations and the session runner; transport- and host-agnostic
 libs/engine/          Learning engine: graph, frontier, FIRe, task selection, diagnostic, XP, quizzes (pure)
@@ -107,6 +108,7 @@ tools/pilot ──► libs/db, libs/engine, content/math, content/english
 tools/calibrate ──► libs/judge, libs/db, libs/api, libs/subject-english, libs/subject-chinese
 tools/audio ──► libs/content, content/english, content/chinese
 apps/voice ╌╌► apps/server over HTTP (no package dependency)
+apps/admin-cli ──► libs/proto; ╌╌► apps/server over HTTP
 ```
 
 - `libs/content` depends on nothing in the repository. It defines the types every subject implements.
@@ -142,7 +144,7 @@ The full model of content is in [Content](content.md). The derived learner state
 
 ## 5. Request Flow
 
-1. The client calls a Connect service under `/api/rpc/ga.<domain>.v1.*` with the session cookie on the web, or a signed bearer token in the native apps, which better-auth's `bearer` plugin issues in the `set-auth-token` header at sign-in. better-auth itself is served under `/api/auth/*`.
+1. The client calls a Connect service under `/api/rpc/ga.<domain>.v1.*` with the session cookie on the web, or a signed bearer token in the native apps, which better-auth's `bearer` plugin issues in the `set-auth-token` header at sign-in. better-auth itself is served under `/api/auth/*`. The admin command line signs in by device code (better-auth's `deviceAuthorization` plugin, approved at `/device` on the site) and carries the same signed bearer token; its session, marked with its client, reaches `AdminService` alone and ends 30 days after the sign-in ([Admin Console §8](admin.md#8-admin-command-line)).
 2. The API server authenticates with better-auth and loads the learner's state from PostgreSQL, through a pool of connections that the process's requests share.
 3. The service calls the engine with:
    - the subject graph, read from the subject's manifest and cached in the process;
@@ -158,7 +160,7 @@ The API server (`apps/server`) answers everything under `/api` and `/voice/v1` w
 
 `/` depends on who is asking. Signed out, it is the landing page, also at `/landing` for everyone, and rendered on the server. Signed in, it opens on the next task of the course most recently worked on; an account with no course and a guarded learner goes to `/guardian`, and any other account with no course is asked who will be learning. A session cookie is enough to choose between the two on the server, so a signed-in learner never sees the landing page flash. The catalog is its own public page, `/courses`.
 
-`apps/web/src/server.ts` is the Worker's entry, where TanStack Start serves pages, static files and recordings. `apps/server/src/main.ts` is the API server's: `job daily` runs the retention rules of `libs/api/src/retention.ts` and the plans' reminders, and `job quarter`, every 15 minutes, runs the cost check of `libs/api/src/costs.ts`, which emails alarms to administrators, and judges submitted essays (§6). `PrivacyService` carries the age question, consent, verification and deletion ([Minors' Data](minors-data.md)), and `requireStudy` in `libs/api/src/capabilities.ts` is the gate in front of `StartTask`. `AdminService` serves the console at `/admin` ([Admin Console](admin.md)) and refuses anyone without the role. `BillingService` sells plans and manages them ([Billing](billing.md)); while billing is on, `requirePlan` in `libs/api/src/billing.ts` refuses to choose a course or start a session in a subject no plan covers. Stripe's events arrive at `/api/stripe`; the handler checks each signature, reads the event into a `BillingEvent` (`apps/server/src/stripe.ts`), and `applyBillingEvent` records it, so that a repeated or late event changes nothing. App Store Server Notifications arrive at `/api/apple` ([Billing](billing.md) §8).
+`apps/web/src/server.ts` is the Worker's entry, where TanStack Start serves pages, static files and recordings. `apps/server/src/main.ts` is the API server's: `job daily` runs the retention rules of `libs/api/src/retention.ts` and the plans' reminders, and `job quarter`, every 15 minutes, runs the cost check of `libs/api/src/costs.ts`, which emails alarms to administrators, and judges submitted essays (§6). `PrivacyService` carries the age question, consent, verification and deletion ([Minors' Data](minors-data.md)), and `requireStudy` in `libs/api/src/capabilities.ts` is the gate in front of `StartTask`. `AdminService` serves the console at `/admin` ([Admin Console](admin.md)) and the admin command line, and refuses anyone without the role. `ReportContent` records a learner's report of a step, rebuilt from the content with the server's build, `GA_VERSION`, which `deploy/k8s/push.sh` bakes into the image as the image's tag ([Admin Console §7](admin.md#7-content-reports)). `BillingService` sells plans and manages them ([Billing](billing.md)); while billing is on, `requirePlan` in `libs/api/src/billing.ts` refuses to choose a course or start a session in a subject no plan covers. Stripe's events arrive at `/api/stripe`; the handler checks each signature, reads the event into a `BillingEvent` (`apps/server/src/stripe.ts`), and `applyBillingEvent` records it, so that a repeated or late event changes nothing. App Store Server Notifications arrive at `/api/apple` ([Billing](billing.md) §8).
 
 A guardian reads a learner through the same read-only calls a learner uses: `GetDashboard`, `GetCourseProgress`, `ListCourseProgress` and `ListSessions` take an optional `learner_id`, which is honored only for a learner the caller follows. The supervisor's decisions, `ChooseCourse`, `KeepCourse`, `SetGoals` and `SetEndDate`, take one too, and are refused to a learner whom a guardian supervises ([Experience §5](experience.md#5-supervision)). Other calls that change anything take no `learner_id`. `GetSession` takes one to open a finished task, read-only: its result, as the learner sees it, and for a diagnostic its questions listed besides, which the learner's own result does not list. A task in progress does not open.
 
@@ -216,6 +218,8 @@ Each content package groups its topics in `content/<id>/src/shards/`, and `index
 | `league_group`, `league_member` | A week's groups by tier and who is in them; weekly XP and outcomes are computed from `event` |
 | `guardian`, `guardian_invite` | Who follows which learner; single-use invitation codes that expire after 7 days |
 | `consent`, `guardian_verification` | Append-only consents per learner and scope; who proved they are a guardian, with the form's key only while it awaits a decision |
+| `content_report` | Learners' reports of steps of the content: the step's address, the kind, the comment, the step as shown, the build, and how it was resolved; kept without the learner once their account is gone |
+| `device_code` | Codes of the admin command line's sign-ins awaiting approval (better-auth); `session.client` marks the sessions they create |
 | `platform_admin`, `market_launch`, `admin_log` | The console's role, each market's switch with who signed off, and the append-only log of changes |
 | `ai_provider`, `ai_route`, `calibration`, `vendor_check`, `notice` | AI vendors with encrypted keys and budgets, routes per use and target, passing calibrations, the vendor register, and notice versions |
 | `ai_price`, `ai_call` | The price of each model per million tokens, and every call to a model with its tokens, cost and learner, and for a recording heard what came of it (asked again, right or wrong), never what was said |

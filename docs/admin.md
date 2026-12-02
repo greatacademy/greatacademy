@@ -7,7 +7,7 @@ The admin console is where platform administrators run what must not need a code
 ## 1. Principles
 
 1. **Configuration chooses; it does not relax.** The server checks calibration, the vendor register and the market rules on every save and every use. No screen has a way around them.
-2. **Learners' text and recordings never appear here.** The console shows counts, not what anyone wrote or said. Impersonation does not exist.
+2. **Learners' text and recordings never appear here.** The console shows counts, not what anyone wrote or said. The one exception is the comment a learner adds to a report of the content (§7): written to us on purpose, under a reminder not to name themselves, and cleared on a schedule. Impersonation does not exist.
 3. **Secrets go in and do not come out.** An API key can be replaced but never read back; screens show its last four characters.
 4. **Everything that changes is logged,** with who, when, and what changed, excluding secrets.
 5. **The least data about people.** A guardian's email and signed form appear only while the form awaits a decision, and the form is deleted once decided.
@@ -20,6 +20,7 @@ A platform administrator is a row in `platform_admin`. It is separate from guard
 - **Later ones** are added and removed on the Administrators page, by the email of an existing adult account. An administrator cannot remove themselves, so the role is never left empty by accident.
 - **Every `AdminService` call checks the role on the server.** The pages only hide what the server would refuse. A signed-in non-administrator sees a not-found page, so the console's existence reveals nothing more than this document does.
 - **Minors cannot be administrators.** Only an account in the adult band qualifies.
+- **The admin command line** signs in as an administrator through the browser and reaches `AdminService` only (§8).
 
 ## 3. Pages
 
@@ -34,7 +35,9 @@ A platform administrator is a row in `platform_admin`. It is separate from guard
 | `/admin/register` | Vendor register | For each vendor and market, what was checked and when |
 | `/admin/notices` | Notices | Notice versions and the vendors each one names |
 | `/admin/content` | Content | Every course whole, retired ones too, whatever anyone has learned: its outline, the foundations it relies on and its passages. A topic shows its lessons with worked examples and its links; each knowledge point and passage question can be tried as a learner meets it, checked by the subject's rules, with its solution. Nothing is recorded, and answers a model judges or a speech service hears are shown but not checked |
+| `/admin/reports` | Reports | Learners' reports of mistakes in the content, newest first, by status, with the most reported topics. Open one to see what the learner was shown beside the step as it is now, then resolve it (§7) |
 | `/admin/admins` | Administrators | Who holds the role; granting a plan without payment for a number of days, for testers, reviewers and the pilot ([Billing](billing.md) §6) |
+| `/admin/sessions` | Command-line sessions | The admin command line's sessions: who, when signed in, last used and when each ends; any can be signed out (§8) |
 | `/admin/log` | Change log | Every change, newest first, filterable by kind |
 
 The console follows the product's design tokens and locales, and works at phone width: a form waiting on a guardian should not need a desk.
@@ -102,7 +105,29 @@ A minor's data reaches a vendor only if all of these hold:
 4. The consent's notice version names the vendor.
 5. The route is live, or is the calibrated backup.
 
-## 7. Outside the Console
+## 7. Content Reports
+
+The content is written with the help of models and checked by people and tests, yet mistakes slip through. Every step a learner meets has a small **Report a problem** button: an explanation, a worked example, a question (each part of a multistep one), a reading passage, and, once a conversation has ended, each line of the tutor, or the conversation as a whole when its transcript was not kept. The topic pages of a course have it too, for the explanation and the worked example.
+
+- **What the learner says.** One kind: the answer was judged wrongly (questions only), the content is wrong, unclear, a typo or formatting problem, a picture or recording is wrong, or something else; and, if they like, a comment of at most 500 characters. Minors may comment too: the form reminds everyone not to write their name, email or other personal details.
+- **What is stored.** The server finds the step in the learner's own session, refusing a step they were not shown, and rebuilds it from the content: the problem with its answer and solution, the explanation, the example, the passage, or the conversation's title and task with the tutor's lines just before the reported one. With a question it keeps whether the answer was right and the answer itself, unless it was a text the learner wrote or said, whose verdict alone is kept. It also keeps the build of the server (`GA_VERSION`), the course, the topic and the step's address, `target`, by which reports of the same step group together.
+- **Limits.** A learner makes at most 20 reports in 24 hours. A second report of a step whose report by the same learner is still open updates that report instead of adding one.
+- **Resolving.** A report is `open` until an administrator sets it `fixed`, `wontfix` or `duplicate`, with a note and the commit that fixed it. Each resolution is in the change log.
+- **Telling the learner.** A learner whose report was fixed sees, on their Learn page, which steps were fixed and a thank-you, until they dismiss it. A guardian looking at a learner's pages does not see it.
+- **Retention.** A comment is cleared 180 days after the report is resolved, and at once when the learner's account is deleted; the report remains without it, unlinked from anyone. A learner's copy of their data includes their reports ([Minors' Data §10](minors-data.md#10-retention-and-deletion)).
+
+The console's Reports page handles one report at a time. Fixing many is a job for the admin command line (§8), which an agent can run: `ga-admin reports stats` finds the most reported topics, `reports show` gives what was shown, the step now, whether the content changed since, and the source files that define it, and `reports resolve` closes several at once with the commit.
+
+## 8. Admin Command Line
+
+`apps/admin-cli`, run as `pnpm ga-admin <command>`, calls `AdminService` from a terminal, for an administrator or an agent working for one. It prints JSON (lists as JSON Lines) on stdout and errors as JSON on stderr, with exit codes 0 ok, 2 usage, 3 not signed in, 4 not found and 5 server or network; `ga-admin schema <command>` prints the shape of a command's output. Its commands cover reports, previewing a topic or a problem with its answer, the change log, costs and routes, and its own sessions.
+
+- **Signing in** follows the device authorization grant (RFC 8628, better-auth's `deviceAuthorization` plugin). `ga-admin login` gets a code and opens `/device?user_code=…` on the site; an administrator signed in there approves or denies it. Only an administrator may look up, approve or deny a code, and the plugin accepts only the client `ga-admin-cli`. Each code lasts 10 minutes and the command line polls every 5 seconds.
+- **The token** is the signed one the server returns in the `set-auth-token` header; the bare session token is refused. It is stored in `greatacademy/admin.json` under `XDG_CONFIG_HOME` or `~/.config`, readable by its owner only. `ga-admin logout` signs it out.
+- **The session** is marked with its client, lasts 30 days from the sign-in however often it is used, and reaches `AdminService` alone: any other service answers 401. Every call still checks the administrator role, so removing an administrator ends their command line's access too.
+- **Watching.** Approving a code (`cli.approve`), each sign-in (`cli.login`) and each sign-out from the console (`cli.revoke`) are in the change log, and the Command-line sessions page lists the sessions alive.
+
+## 9. Outside the Console
 
 - **Reading learners' text, recordings or answers.** Any such tool must be separate, approved and audited ([Minors' Data §13](minors-data.md#13-enforcement-in-code-and-what-comes-when)).
 - **Changing a learner's age band,** and any other act that widens what a minor can do.

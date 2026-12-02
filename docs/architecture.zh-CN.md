@@ -67,6 +67,7 @@ apps/web/             TanStack Start on Workers：页面、静态文件和录音
 apps/server/          Node 上的 API 服务器：libs/api、better-auth、通知，所有学科在进程内编译（§6.1）
 apps/nsh/             Native Shell 的 TSX 应用（iOS、Android、macOS、Windows、Linux）
 apps/voice/           英语的语音服务，用 Python 基于 Pipecat 编写：轮流说话、打断、票据、排空
+apps/admin-cli/       管理命令行：在终端中调用 AdminService，供管理员和智能体使用，用设备验证码登录
 libs/proto/           契约：proto/ga/<domain>/v1/*.proto、buf 配置、gen/（生成代码，提交入库）
 libs/api/             Connect 服务实现与会话执行器；与传输方式和宿主无关
 libs/engine/          学习引擎：图谱、知识前沿、FIRe、任务选择、诊断、XP、测验（纯函数）
@@ -107,6 +108,7 @@ tools/pilot ──► libs/db, libs/engine, content/math, content/english
 tools/calibrate ──► libs/judge, libs/db, libs/api, libs/subject-english, libs/subject-chinese
 tools/audio ──► libs/content, content/english, content/chinese
 apps/voice ╌╌► apps/server，经 HTTP（没有包依赖）
+apps/admin-cli ──► libs/proto；╌╌► apps/server，经 HTTP
 ```
 
 - `libs/content` 不依赖仓库内任何库，它定义所有学科都要实现的类型。
@@ -142,7 +144,7 @@ apps/voice ╌╌► apps/server，经 HTTP（没有包依赖）
 
 ## 5. 请求流程
 
-1. 客户端调用 `/api/rpc/ga.<domain>.v1.*` 下的 Connect 服务。Web 端携带会话 cookie，原生应用携带签名的 bearer token，由 better-auth 的 `bearer` 插件在登录时通过 `set-auth-token` 响应头签发。better-auth 本身位于 `/api/auth/*`。
+1. 客户端调用 `/api/rpc/ga.<domain>.v1.*` 下的 Connect 服务。Web 端携带会话 cookie，原生应用携带签名的 bearer token，由 better-auth 的 `bearer` 插件在登录时通过 `set-auth-token` 响应头签发。better-auth 本身位于 `/api/auth/*`。管理命令行用设备验证码登录（better-auth 的 `deviceAuthorization` 插件，在网站的 `/device` 上批准），携带同样的签名 bearer token；它的会话标明了客户端，只能访问 `AdminService`，从登录起 30 天后结束（[管理后台第 8 节](admin.zh-CN.md#8-管理命令行)）。
 2. API 服务器用 better-auth 完成认证，再从 PostgreSQL 读取学习者状态，所用的连接池由进程内的请求共用。
 3. 服务调用引擎，传入：
    - 学科图谱（从学科的 manifest 读取，并在进程内缓存）；
@@ -158,7 +160,7 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 
 `/` 取决于访问者。未登录时是落地页，落地页也可通过 `/landing` 供所有人访问，并在服务端渲染。登录后，打开最近学习的课程的下一个任务；没有课程但有监护学习者的账号转到 `/guardian`，其他没有课程的账号会被问到谁来学习。服务端只凭会话 cookie 就能在两者之间选择，所以已登录的学习者不会看到落地页闪现。课程目录是单独的公开页面 `/courses`。
 
-`apps/web/src/server.ts` 是 Worker 的入口，TanStack Start 在这里提供页面、静态文件和录音。`apps/server/src/main.ts` 是 API 服务器的入口：`job daily` 运行 `libs/api/src/retention.ts` 中的保存期限规则和方案提醒，`job quarter` 每 15 分钟运行一次 `libs/api/src/costs.ts` 中的费用检查，把告警用电子邮件发给管理员，并判定已交上的文章（§6）。`PrivacyService` 负责年龄问题、同意、验证和删除（[未成年人数据](minors-data.zh-CN.md)），`libs/api/src/capabilities.ts` 中的 `requireStudy` 是 `StartTask` 之前的关口。`AdminService` 为 `/admin` 的后台提供服务（[管理后台](admin.zh-CN.md)），并拒绝没有该角色的人。`BillingService` 出售并管理方案（[计费](billing.zh-CN.md)）；计费开启时，`libs/api/src/billing.ts` 中的 `requirePlan` 拒绝在没有方案覆盖的学科中选择课程或开始学习。Stripe 的事件到达 `/api/stripe`；处理程序校验每个签名，把事件读成 `BillingEvent`（`apps/server/src/stripe.ts`），再由 `applyBillingEvent` 记录，重复或迟到的事件不会造成改变。App Store Server Notifications 到达 `/api/apple`（[计费](billing.zh-CN.md) §8）。
+`apps/web/src/server.ts` 是 Worker 的入口，TanStack Start 在这里提供页面、静态文件和录音。`apps/server/src/main.ts` 是 API 服务器的入口：`job daily` 运行 `libs/api/src/retention.ts` 中的保存期限规则和方案提醒，`job quarter` 每 15 分钟运行一次 `libs/api/src/costs.ts` 中的费用检查，把告警用电子邮件发给管理员，并判定已交上的文章（§6）。`PrivacyService` 负责年龄问题、同意、验证和删除（[未成年人数据](minors-data.zh-CN.md)），`libs/api/src/capabilities.ts` 中的 `requireStudy` 是 `StartTask` 之前的关口。`AdminService` 为 `/admin` 的后台和管理命令行提供服务（[管理后台](admin.zh-CN.md)），并拒绝没有该角色的人。`ReportContent` 记录学习者对某一步的报告，按课程内容重建这一步，并记下服务端的构建版本 `GA_VERSION`；`deploy/k8s/push.sh` 把镜像标签作为这个版本写进镜像（[管理后台第 7 节](admin.zh-CN.md#7-内容报告)）。`BillingService` 出售并管理方案（[计费](billing.zh-CN.md)）；计费开启时，`libs/api/src/billing.ts` 中的 `requirePlan` 拒绝在没有方案覆盖的学科中选择课程或开始学习。Stripe 的事件到达 `/api/stripe`；处理程序校验每个签名，把事件读成 `BillingEvent`（`apps/server/src/stripe.ts`），再由 `applyBillingEvent` 记录，重复或迟到的事件不会造成改变。App Store Server Notifications 到达 `/api/apple`（[计费](billing.zh-CN.md) §8）。
 
 监护人读取学习者数据时，使用与学习者相同的只读调用：`GetDashboard`、`GetCourseProgress`、`ListCourseProgress` 和 `ListSessions` 接受可选的 `learner_id`，只有调用者关注了该学习者才生效。监督人的决定 `ChooseCourse`、`KeepCourse`、`SetGoals` 和 `SetEndDate` 也接受它；由监护人监督的学习者自己调用这些会被拒绝（[体验 §5](experience.zh-CN.md#5-监督)）。其他会改变数据的调用不接受 `learner_id`。`GetSession` 接受它来只读地打开已完成的任务：显示与学习者看到的相同的结果；诊断还会逐题列出，而学习者自己的结果不列。进行中的任务不能打开。
 
@@ -215,6 +217,8 @@ API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v
 | `league_group`、`league_member` | 一周内按段位划分的小组及其成员；每周 XP 和结果都由 `event` 计算 |
 | `guardian`、`guardian_invite` | 谁在关注哪位学习者；一次性且 7 天后过期的邀请码 |
 | `consent`、`guardian_verification` | 按学习者和范围只追加的同意记录；谁证明了自己是监护人，表格的键只在等待决定时保留 |
+| `content_report` | 学习者对内容某一步的报告：这一步的地址、问题种类、说明、当时显示的内容、构建版本，以及处理结果；账号删除后保留，但不再关联学习者 |
+| `device_code` | 等待批准的管理命令行登录验证码（better-auth）；由它创建的会话用 `session.client` 标明 |
 | `platform_admin`、`market_launch`、`admin_log` | 后台角色、各市场的开关及签字人、只追加的修改日志 |
 | `judgment` | 每篇交给模型的文本：按键（`id@version`）列出的标准、状态、带引用的判定结果、分数、模型、提示词版本、token、成本、尝试次数和最近一次失败的原因，从不保存供应商的报错内容 |
 | `ai_provider`、`ai_route`、`calibration`、`vendor_check`、`notice` | 带加密密钥和预算的 AI 供应商、按用途和对象的路由、通过的校准、供应商登记表和通知版本 |
