@@ -53,7 +53,7 @@ import { checkKeyLabel } from "../../lib/keys.ts";
 import { isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
-/** SessionSearch names, for a guardian, the learner whose finished diagnostic is opened. */
+/** SessionSearch names, for a guardian, the learner whose finished task is opened. */
 type SessionSearch = { learner?: string };
 
 export const Route = createFileRoute("/session/$sessionId")({
@@ -129,13 +129,15 @@ interface Pending {
  */
 function Player() {
   const { sessionId } = Route.useParams();
-  // A guardian opens a learner's finished diagnostic read-only, and goes back to the learner's page.
+  // A guardian opens a learner's finished task read-only, and goes back to the learner's page.
   const { learner } = Route.useSearch();
   const { m } = useI18n();
   const qc = useQueryClient();
   const auth = useRequireSession();
+  // The key is shared with what keeps the session as it moves on, so that coming back shows it as it is now.
+  const queryKey = ["session", sessionId, learner ?? ""];
   const loaded = useQuery({
-    queryKey: ["session", sessionId, learner ?? ""],
+    queryKey,
     queryFn: () => learning.getSession({ id: sessionId, learnerId: learner ?? "" }),
     enabled: !!auth,
     staleTime: Number.POSITIVE_INFINITY,
@@ -161,7 +163,7 @@ function Player() {
     return loaded.isError ? <LoadError error={loaded.error} onRetry={() => loaded.refetch()} /> : <Spinner label={m.preparingTask} />;
   }
   // The cached session follows the answers, so that coming back to the page shows where the session is, not where it began.
-  const keep = (next: Session) => qc.setQueryData(["session", sessionId], (old: typeof loaded.data) => old && { ...old, session: next });
+  const keep = (next: Session) => qc.setQueryData(queryKey, (old: typeof loaded.data) => old && { ...old, session: next });
   const moveTo = (next: Session) => {
     keep(next);
     if (next.step.case === "result") {
