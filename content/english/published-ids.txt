@@ -2898,9 +2898,11 @@ passage b2-climate-the-return-of-the-wolves
 passage b2-climate-the-rising-sea
 passage b2-climate-the-sponge-city
 passage b2-climate-what-2050-might-look-like
+passage b2-climate-when-ice-covered-the-world
 passage b2-climate-why-bees-matter
 passage b2-culture-diplomacy-over-dinner
 passage b2-culture-eating-with-sticks
+passage b2-culture-festivals-of-light
 passage b2-culture-growing-up-between-two-cultures
 passage b2-culture-is-the-world-becoming-the-same
 passage b2-culture-languages-of-the-hands
@@ -2936,6 +2938,7 @@ passage b2-economy-what-causes-inflation
 passage b2-economy-who-owns-a-company
 passage b2-economy-why-homes-cost-so-much
 passage b2-economy-why-some-countries-export-more
+passage b2-economy-why-some-jobs-pay-more
 passage b2-economy-working-four-days-a-week
 passage b2-education-a-school-that-abolished-homework
 passage b2-education-a-year-between
@@ -2945,6 +2948,7 @@ passage b2-education-learning-by-doing
 passage b2-education-learning-from-failure
 passage b2-education-learning-in-two-languages
 passage b2-education-online-degrees
+passage b2-education-pen-or-keyboard
 passage b2-education-reading-for-pleasure
 passage b2-education-should-every-child-learn-to-code
 passage b2-education-should-school-start-later
@@ -2966,6 +2970,7 @@ passage b2-law-owning-an-idea
 passage b2-law-rights-that-were-won-by-protest
 passage b2-law-should-prisons-punish-or-rehabilitate
 passage b2-law-should-voting-be-required
+passage b2-law-the-belt-that-saves-lives
 passage b2-law-the-detective-and-the-fingerprint
 passage b2-law-the-innocent-man-who-was-freed
 passage b2-law-the-laws-on-the-stone
@@ -2979,6 +2984,7 @@ passage b2-media-a-newspapers-last-edition
 passage b2-media-how-a-rumor-spreads-online
 passage b2-media-influencers-and-the-law
 passage b2-media-inside-an-investigative-newsroom
+passage b2-media-subtitles-or-dubbing
 passage b2-media-the-encyclopedia-anyone-can-edit
 passage b2-media-the-first-photographs
 passage b2-media-the-headline-trap
@@ -3008,6 +3014,7 @@ passage b2-medicine-the-end-of-pain-in-surgery
 passage b2-medicine-the-fight-against-malaria
 passage b2-medicine-the-first-heart-transplant
 passage b2-medicine-the-long-road-to-a-new-medicine
+passage b2-medicine-the-map-that-stopped-cholera
 passage b2-medicine-the-trial-that-went-wrong
 passage b2-medicine-the-world-inside-us
 passage b2-medicine-why-allergies-are-rising
@@ -3028,6 +3035,7 @@ passage b2-mind-the-science-of-first-impressions
 passage b2-mind-the-song-that-will-not-leave
 passage b2-mind-what-dreams-might-be-for
 passage b2-mind-what-sleep-does-for-memory
+passage b2-mind-why-people-do-not-help
 passage b2-mind-why-time-flies
 passage b2-mind-why-we-laugh
 passage b2-mind-why-we-put-things-off
@@ -3044,6 +3052,7 @@ passage b2-society-starting-again-abroad
 passage b2-society-the-art-of-the-queue
 passage b2-society-the-end-of-an-empire
 passage b2-society-the-falling-birth-rate
+passage b2-society-the-free-library
 passage b2-society-the-invention-of-the-weekend
 passage b2-society-the-rise-of-living-alone
 passage b2-society-the-village-that-emptied
@@ -3053,6 +3062,7 @@ passage b2-society-why-people-volunteer
 passage b2-society-why-we-keep-pets
 passage b2-technology-a-day-without-the-network
 passage b2-technology-building-a-better-battery
+passage b2-technology-headphones-that-make-silence
 passage b2-technology-how-a-fridge-keeps-food-cold
 passage b2-technology-how-a-search-engine-works
 passage b2-technology-how-a-touch-screen-feels-your-finger

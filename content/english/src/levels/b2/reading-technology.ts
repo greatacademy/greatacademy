@@ -1342,5 +1342,98 @@ The barcode is a good example of how a simple idea can take decades to succeed. 
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-headphones-that-make-silence",
+      title: ["Headphones that make silence", "制造安静的耳机"],
+      body: `On a plane, a train or a busy street, many people now put on headphones and the noise around them seems to disappear. Noise cancelling headphones have become one of the most popular electronic products of recent years. But they do not simply block sound. They fight sound with more sound.
+
+To understand how they work, it helps to know what sound is. Sound travels through the air as waves of pressure. When two sound waves meet, they combine. If the high points of one wave meet the high points of another, the sound becomes louder. But if the high points of one wave meet the low points of another, they cancel each other out, and the result is silence, or something close to it. This effect is called destructive interference.
+
+Noise cancelling headphones use this principle. Small microphones on the outside of each ear cup listen to the sound around you. A tiny computer chip analyses the sound and produces an opposite wave, sometimes called "antinoise", which is played through the speakers along with your music. When the noise and the antinoise reach your ear together, they largely cancel each other out.
+
+This method works best with steady, low sounds, such as the roar of a plane engine, the hum of an air conditioner or the rumble of a train. These sounds are regular and predictable, so the chip can produce the opposite wave accurately. It works less well with sudden or high sounds, such as voices or a crying baby, which change too quickly. For these, headphones rely on the physical barrier of the ear cups and soft cushions, which block high sounds better than low ones. The two methods together can reduce noise dramatically.
+
+The idea is not new. Patents for active noise control were filed as early as 1934. In 1978, Amar Bose, an engineer and professor, began working on noise cancelling headphones after finding that the headphones provided on a flight could not block the engine noise. Early versions were used by pilots, for whom the constant noise of engines made them tired and caused hearing damage. As computer chips became smaller and cheaper, the technology reached ordinary consumers.
+
+Noise cancelling has benefits beyond comfort. It allows people to listen to music at lower volume in noisy places, which may help protect their hearing. But there are also risks. People walking or cycling with headphones may fail to hear traffic. For this reason, many headphones now offer a "transparency" mode that lets in sounds from the outside world.
+
+In a noisy world, the ability to create a little silence has become very valuable.`,
+      names: ["Amar", "Bose"],
+      glossed: [
+        "cancelling",
+        "electronic",
+        "waves",
+        "wave",
+        "destructive",
+        "interference",
+        "microphones",
+        "microphone",
+        "cup",
+        "cups",
+        "chip",
+        "chips",
+        "analyses",
+        "antinoise",
+        "speakers",
+        "signal",
+        "fraction",
+        "roar",
+        "hum",
+        "conditioner",
+        "rumble",
+        "predictable",
+        "accurately",
+        "barrier",
+        "cushions",
+        "dramatically",
+        "patents",
+        "filed",
+        "pilots",
+        "constant",
+        "consumers",
+        "volume",
+        "cycling",
+        "transparency",
+        "mode",
+      ],
+      questions: [
+        [
+          ["How do noise cancelling headphones fight noise?", "降噪耳机怎样对抗噪音？"],
+          ["They produce an opposite sound wave", "它们产生相反的声波"],
+          [
+            ["They make the music louder", "它们把音乐调大"],
+            ["They stop air from entering the ear", "它们阻止空气进入耳朵"],
+          ],
+          [
+            "\"A tiny computer chip analyses the sound and produces an opposite wave, sometimes called 'antinoise'.\"",
+            '一块小芯片分析声音，并产生相反的声波，有时称为"反噪音"。',
+          ],
+        ],
+        [
+          ["Which sounds do these headphones cancel best?", "这种耳机最能消除哪些声音？"],
+          ["Steady, low sounds like a plane engine", "稳定的低音，比如飞机引擎声"],
+          [
+            ["Sudden voices", "突然的说话声"],
+            ["A crying baby", "婴儿的哭声"],
+          ],
+          [
+            '"This method works best with steady, low sounds, such as the roar of a plane engine."',
+            "这种方法对稳定的低音最有效，比如飞机引擎的轰鸣。",
+          ],
+        ],
+        [
+          ['What is the "transparency" mode for?', '"通透"模式有什么用？'],
+          ["To let in sounds from the outside world, such as traffic", "让外界声音（比如车声）进来"],
+          [
+            ["To make the headphones invisible", "让耳机变得看不见"],
+            ["To play music more loudly", "把音乐放得更响"],
+          ],
+          [
+            "\"Many headphones now offer a 'transparency' mode that lets in sounds from the outside world.\"",
+            '许多耳机现在提供"通透"模式，让外界的声音进来。',
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1432,5 +1432,94 @@ Small amounts of the virus are still kept in two high security laboratories, one
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-map-that-stopped-cholera",
+      title: ["The map that stopped cholera", "阻止霍乱的地图"],
+      body: `In late August 1854, a terrible outbreak of cholera hit the Soho area of London. Within ten days, more than five hundred people living within a few streets of each other had died. Cholera causes severe diarrhoea, and without treatment, victims can die within hours from loss of water. At the time, nobody knew what caused it.
+
+Most doctors believed in the "miasma" theory: that diseases such as cholera were spread by bad air, produced by rotting rubbish. This seemed reasonable, because cholera was most common in poor, dirty and smelly areas. But a London doctor called John Snow had a different idea. He had noticed that cholera affected the stomach and intestines first, not the lungs, and he suspected that it was spread through something people swallowed, most likely water.
+
+When the Soho outbreak began, Snow investigated. He collected the addresses of people who had died and put them on a map of the area. The deaths were concentrated around a public water pump on Broad Street, from which local people collected their drinking water. Snow also looked carefully at cases that did not seem to fit. A nearby workhouse with hundreds of residents had very few deaths; it had its own well. Workers at a brewery on the same street were not affected; they drank beer provided by their employer. Meanwhile, a woman who lived several kilometres away died of cholera. She had liked the taste of the Broad Street water and had it delivered to her home.
+
+Snow showed his evidence to local officials, and on 8 September they removed the handle of the pump so that it could no longer be used. The outbreak, which was already declining, came to an end. It was later discovered that the well had been dug near an old cesspit, into which the nappies of a sick baby had been washed.
+
+Yet the ideas of Snow were not accepted during his life. He died in 1858. It was only later, after the work of scientists such as Louis Pasteur and Robert Koch, who identified the bacterium that causes cholera in 1883, that the germ theory of disease was accepted. London built a huge new sewage system over the next ten years, which ended cholera in the city.
+
+Snow is now considered one of the founders of epidemiology, the study of how diseases spread in populations. His map remains a famous example of how careful collection of data can reveal the cause of a problem. Cholera itself still affects millions of people each year in places without clean water and sanitation.`,
+      names: ["August", "Soho", "London", "John", "Snow", "Broad", "Street", "September", "Thames", "Louis", "Pasteur", "Robert", "Koch"],
+      glossed: [
+        "outbreak",
+        "cholera",
+        "severe",
+        "diarrhoea",
+        "victims",
+        "miasma",
+        "rotting",
+        "rubbish",
+        "smelly",
+        "intestines",
+        "lungs",
+        "swallowed",
+        "concentrated",
+        "pump",
+        "workhouse",
+        "residents",
+        "well",
+        "brewery",
+        "employer",
+        "officials",
+        "handle",
+        "declining",
+        "cesspit",
+        "nappies",
+        "households",
+        "downstream",
+        "sewage",
+        "intake",
+        "upstream",
+        "bacterium",
+        "germ",
+        "founders",
+        "epidemiology",
+        "populations",
+        "reveal",
+        "sanitation",
+      ],
+      questions: [
+        [
+          ["What did most doctors believe caused cholera?", "大多数医生认为霍乱是由什么引起的？"],
+          ["Bad air from rotting rubbish", "腐烂垃圾和污物产生的坏空气"],
+          [
+            ["Dirty water", "脏水"],
+            ["Eating too much", "吃得太多"],
+          ],
+          [
+            '"Diseases such as cholera were spread by bad air, produced by rotting rubbish."',
+            "霍乱等疾病是由腐烂垃圾和污物产生的坏空气传播的。",
+          ],
+        ],
+        [
+          ["Why were the brewery workers not affected?", "为什么酿酒厂工人没有被感染？"],
+          ["They drank beer provided by their employer", "他们喝雇主提供的啤酒"],
+          [
+            ["They lived far away", "他们住得很远"],
+            ["They had been vaccinated", "他们打过疫苗"],
+          ],
+          [
+            '"Workers at a brewery on the same street were not affected; they drank beer provided by their employer."',
+            "同一条街上酿酒厂的工人没有被感染，他们喝的是雇主提供的啤酒。",
+          ],
+        ],
+        [
+          ["What did officials do after seeing Snow's evidence?", "官员看到斯诺的证据后做了什么？"],
+          ["They removed the handle of the pump", "他们拆掉了水泵的把手"],
+          [
+            ["They closed the brewery", "他们关闭了酿酒厂"],
+            ["They burned the houses", "他们烧掉了房子"],
+          ],
+          ['"They removed the handle of the pump so that it could no longer be used."', "他们拆掉了水泵把手，让它不能再用。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1178,5 +1178,77 @@ The lesson from Saint-Lambert is that children are remarkable at learning langua
         ],
       ],
     }),
+    passage({
+      id: "b2-education-pen-or-keyboard",
+      title: ["Pen or keyboard?", "用笔还是用键盘？"],
+      body: `Walk into a university lecture today and you will see rows of students typing on laptops. Typing is fast, notes can be searched and shared. Yet some teachers ask students to put their laptops away and take notes by hand. Are they simply old-fashioned, or is there evidence that the pen is better for learning?
+
+A much discussed study, published in 2014 by the psychologists Pam Mueller and Daniel Oppenheimer, compared students who took notes on laptops with students who wrote by hand. Both groups watched recorded talks and then answered questions. On factual questions, the two groups did about equally well. But on questions that required understanding of ideas, the students who had written by hand did better. The researchers found that the students using laptops wrote down many more words, often copying the speaker almost word for word. Because handwriting is slower, the other students had to decide what was important and put it in their own words, which seemed to help them understand and remember.
+
+The study received enormous attention, but later research has made the picture less clear. When other scientists repeated the experiment, some found a smaller advantage for handwriting, and some found almost none. The way students take notes, whether they summarise or simply copy, may matter more than the tool they use.
+
+There is clearer evidence about one problem with laptops: distraction. Studies in real classrooms have found that students with laptops often spend part of the lesson on messages, social media and shopping. In one experiment, students who used laptops for other tasks during a lecture did worse on a test, and so did students sitting near them who could see their screens. Distraction affects not only the person using it but also the people around them.
+
+Research on young children suggests that handwriting has particular value when learning to read and write. Some studies have found that children who write letters by hand recognise them better than children who learn by typing, perhaps because forming each letter with the hand helps the brain to remember its shape. For this reason, many education experts recommend that young children continue to learn handwriting, even as they also learn to type.
+
+Laptops and tablets also have real benefits. They help students with certain disabilities, such as difficulties with handwriting or eyesight.
+
+The best answer may be not "pen or keyboard" but "how and when". Writing by hand may help when the goal is to think and understand. Typing may be more useful for collecting information quickly. And whatever the tool, closing other windows and turning off notifications is probably the best advice of all.`,
+      names: ["Pam", "Mueller", "Daniel", "Oppenheimer"],
+      glossed: [
+        "lecture",
+        "laptops",
+        "laptop",
+        "old-fashioned",
+        "factual",
+        "equally",
+        "handwriting",
+        "enormous",
+        "summarise",
+        "summarising",
+        "distraction",
+        "recognise",
+        "forming",
+        "tablets",
+        "disabilities",
+        "eyesight",
+        "notifications",
+      ],
+      questions: [
+        [
+          ["What did the 2014 study find about laptop users?", "2014 年的研究发现了笔记本电脑用户的什么特点？"],
+          ["They often copied the speaker almost word for word", "他们常常几乎逐字照抄讲话内容"],
+          [
+            ["They wrote fewer words than others", "他们写的字比别人少"],
+            ["They did better on every question", "他们每道题都做得更好"],
+          ],
+          [
+            '"The students using laptops wrote down many more words, often copying the speaker almost word for word."',
+            "用笔记本电脑的学生写下的字多得多，常常几乎逐字照抄讲话内容。",
+          ],
+        ],
+        [
+          ["How does laptop distraction affect other students?", "笔记本电脑分心怎样影响其他学生？"],
+          ["Students sitting nearby who could see the screens did worse", "坐在附近能看到屏幕的学生成绩更差"],
+          [
+            ["It has no effect on others", "对别人没有影响"],
+            ["It helps them concentrate", "它帮助他们集中注意力"],
+          ],
+          ['"So did students sitting near them who could see their screens."', "坐在他们附近、能看到他们屏幕的学生也考得更差。"],
+        ],
+        [
+          ["Why might handwriting help young children recognise letters?", "为什么手写可能帮助幼儿认字母？"],
+          ["Forming each letter by hand may help the brain remember its shape", "用手写出每个字母可能帮助大脑记住形状"],
+          [
+            ["Pens are cheaper than computers", "笔比电脑便宜"],
+            ["Children do not like typing", "孩子们不喜欢打字"],
+          ],
+          [
+            '"Perhaps because forming each letter with the hand helps the brain to remember its shape."',
+            "也许是因为用手写出每个字母有助于大脑记住它的形状。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

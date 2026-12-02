@@ -1146,5 +1146,80 @@ The marshmallow test still teaches useful lessons. Self control matters, and it 
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-why-people-do-not-help",
+      title: ["Why people do not help", "人们为什么不伸出援手"],
+      body: `Imagine that you see someone fall down in a busy street. Would you help? Most people believe they would. But a famous line of research suggests that the presence of other people can make each of us less likely to act. This is known as the bystander effect.
+
+The research was inspired by a crime in New York in 1964. A young woman called Kitty Genovese was attacked and killed outside her apartment building late at night. A newspaper reported that thirty-eight neighbours had watched or heard the attack without calling the police. Later investigations showed that the report was exaggerated: not as many people saw the attack, some did not realise what was happening, and at least one person did call the police. But the story led two psychologists, John Darley and Bibb Latané, to ask why people sometimes fail to help.
+
+In one experiment in 1968, students sat alone in a room and talked through an intercom to what they believed were other students. Suddenly, one of the voices appeared to have a seizure. When students believed they were the only person listening, most went for help quickly. When they believed four other people were also listening, a much smaller number acted, and those who did took longer.
+
+Darley and Latané suggested two main explanations. The first is "diffusion of responsibility": when many people are present, each person feels less personally responsible, assuming that someone else will act. The second is that in uncertain situations, people look to others to decide what is happening. If everyone else seems calm, each person concludes that there is no emergency, even though everyone is privately not sure.
+
+More recent research has added something important. In 2019, an international team studied real conflicts in public places, recorded by security cameras in three cities in different countries. They found that in about nine out of ten cases, at least one bystander intervened, and that the more people were present, the more likely it was that someone would help.
+
+Knowing about the bystander effect can itself make people more likely to help. Research suggests some simple steps. If you see an emergency, do not assume others have acted. If you need help, point to a specific person and give a clear instruction, such as "You in the blue coat, call an ambulance", which removes the uncertainty about who is responsible.
+
+The lesson is not that people are cold or selfish. It is that social situations shape our behaviour in ways we often do not notice, and that understanding them can help us do what we already believe is right.`,
+      names: ["New", "York", "Kitty", "Genovese", "John", "Darley", "Bibb", "Latané"],
+      glossed: [
+        "presence",
+        "bystander",
+        "apartment",
+        "investigations",
+        "exaggerated",
+        "intercom",
+        "seizure",
+        "questionnaires",
+        "ignore",
+        "diffusion",
+        "personally",
+        "privately",
+        "security",
+        "intervened",
+        "individual",
+        "specific",
+        "instruction",
+        "ambulance",
+        "uncertainty",
+        "selfish",
+      ],
+      questions: [
+        [
+          ["What happened when students believed four others were also listening?", "学生以为另有四人在听时发生了什么？"],
+          ["Many fewer acted, and those who did took longer", "采取行动的人少得多，行动的人也更慢"],
+          [
+            ["Everyone went for help at once", "所有人立刻去求助"],
+            ["They all left the building", "他们都离开了大楼"],
+          ],
+          [
+            '"When they believed four other people were also listening, a much smaller number acted, and those who did took longer."',
+            "当他们以为另外四人也在听时，采取行动的人少得多，行动的人也花了更长时间。",
+          ],
+        ],
+        [
+          ['What is "diffusion of responsibility"?', '什么是"责任分散"？'],
+          ["Each person feels less responsible when many people are present", "人多时每个人感到的责任减少"],
+          [
+            ["Everyone feels more responsible in a crowd", "人群中每个人都觉得责任更大"],
+            ["Only the police are responsible", "只有警察负责"],
+          ],
+          [
+            '"When many people are present, each person feels less personally responsible, assuming that someone else will act."',
+            "人多时，每个人觉得自己的责任减少，以为别人会行动。",
+          ],
+        ],
+        [
+          ["What did the 2019 study of security cameras find?", "2019 年对监控录像的研究发现了什么？"],
+          ["In about nine out of ten cases, someone helped", "大约十分之九的情况下有人出手相助"],
+          [
+            ["Nobody ever helped", "从来没人帮忙"],
+            ["Only police officers helped", "只有警察帮忙"],
+          ],
+          ['"In about nine out of ten cases, at least one bystander intervened."', "大约十分之九的情况下，至少有一名旁观者出手干预。"],
+        ],
+      ],
+    }),
   ],
 };

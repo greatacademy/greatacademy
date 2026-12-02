@@ -1273,5 +1273,109 @@ Emojis have not replaced words. But they have given written conversation somethi
         ],
       ],
     }),
+    passage({
+      id: "b2-media-subtitles-or-dubbing",
+      title: ["Subtitles or dubbing?", "字幕还是配音？"],
+      body: `When a film or television series made in one language is shown in another country, there are two main ways to make it understandable. It can be dubbed, which means that the original voices are replaced by actors speaking the local language. Or it can be subtitled, with a translation shown as text at the bottom of the screen. Which method a country chooses says a lot about its history and has interesting effects on its people.
+
+In Europe, countries are divided. Germany, France, Italy and Spain have strong traditions of dubbing. Many German viewers have heard the same German voice actor speak for a particular Hollywood star for decades. In contrast, the Netherlands, the Scandinavian countries and Portugal mainly use subtitles, except for programmes for young children who cannot yet read.
+
+The reasons are in part economic. Dubbing is expensive: it requires translators, voice actors, directors and studios, and the cost is only worth paying when the audience is large. Countries with big populations speaking one language can afford it; smaller language communities usually cannot. Subtitles are much cheaper.
+
+History also played a role. When sound films arrived around 1930, some governments preferred dubbing because it gave them control. In Italy under Mussolini, a law required foreign films to be dubbed into Italian, in part to promote the national language and in part so that dialogue could be changed to remove ideas the government did not like. Once audiences became used to dubbing, the habit continued.
+
+Each method has advantages and disadvantages. Dubbing allows viewers to watch the pictures without reading, which is easier for children, people with poor eyesight and those who find reading difficult. But it loses the original voices, and the movements of the lips do not match the words. Subtitles keep the original performance, but they must shorten what is said, since people read more slowly than actors speak, and they take attention away from the images.
+
+Researchers have found an interesting connection with language learning. People in countries that use subtitles for English language films and television tend to speak better English than those in countries that dub. Of course, other factors also matter, such as the similarity of the local language to English and the way it is taught at school. But studies suggest that years of hearing English while reading a translation helps people learn, especially with listening.
+
+Streaming services have changed the picture. They often offer both dubbed and subtitled versions in many languages, allowing viewers to choose. The global success of series from South Korea, Spain and other countries has shown that many viewers are now ready to read subtitles to enjoy a good story.`,
+      names: [
+        "Europe",
+        "Germany",
+        "France",
+        "Italy",
+        "Spain",
+        "German",
+        "Hollywood",
+        "Netherlands",
+        "Scandinavian",
+        "Portugal",
+        "Mussolini",
+        "Italian",
+        "Franco",
+        "English",
+        "South",
+        "Korea",
+        "Korean",
+        "Bong",
+        "Joon",
+        "Ho",
+        "Parasite",
+      ],
+      glossed: [
+        "series",
+        "understandable",
+        "dubbed",
+        "dubbing",
+        "subtitled",
+        "subtitles",
+        "translation",
+        "translators",
+        "viewers",
+        "decades",
+        "programmes",
+        "studios",
+        "populations",
+        "promote",
+        "dialogue",
+        "disadvantages",
+        "eyesight",
+        "lips",
+        "shorten",
+        "similarity",
+        "streaming",
+        "global",
+        "overcome",
+        "barrier",
+      ],
+      questions: [
+        [
+          ["Why do smaller language communities usually use subtitles?", "为什么较小的语言群体通常使用字幕？"],
+          ["Dubbing is expensive and only pays when the audience is large", "配音很贵，只有观众多时才划算"],
+          [
+            ["Their governments ban dubbing", "他们的政府禁止配音"],
+            ["Their people cannot hear well", "他们的人听力不好"],
+          ],
+          [
+            '"Dubbing is expensive ... and the cost is only worth paying when the audience is large."',
+            "配音很贵，只有观众多的时候才值得付这笔钱。",
+          ],
+        ],
+        [
+          ["Why did Mussolini's government require dubbing?", "墨索里尼政府为什么要求配音？"],
+          ["To promote Italian and to change dialogue it did not like", "推广意大利语，并修改它不喜欢的对白"],
+          [
+            ["To help children read", "帮助孩子阅读"],
+            ["Because subtitles were too expensive", "因为字幕太贵"],
+          ],
+          [
+            '"In part to promote the national language and in part so that dialogue could be changed to remove ideas the government did not like."',
+            "部分是为了推广国语，部分是为了修改对白、删去政府不喜欢的思想。",
+          ],
+        ],
+        [
+          ["What connection have researchers found with language learning?", "研究人员发现与语言学习有什么联系？"],
+          ["People in countries that use subtitles tend to speak better English", "使用字幕国家的人往往英语更好"],
+          [
+            ["Dubbing makes people better at English", "配音让人英语更好"],
+            ["Watching films stops people learning languages", "看电影妨碍人们学语言"],
+          ],
+          [
+            '"People in countries that use subtitles for English language films and television tend to speak better English than those in countries that dub."',
+            "英语影视用字幕的国家的人，英语往往比配音国家的人好。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1167,5 +1167,93 @@ Yet access to green space is still not equal. In many cities, richer areas have 
         ],
       ],
     }),
+    passage({
+      id: "b2-society-the-free-library",
+      title: ["The free library", "免费的图书馆"],
+      body: `Today, in most towns and cities, anyone can walk into a public library, read newspapers, use a computer and borrow books for free. This seems so ordinary that it is easy to forget how radical the idea once was. For most of history, books were rare and expensive, and libraries belonged to kings, temples, monasteries, universities and wealthy individuals.
+
+Some ancient libraries were famous. The Library of Alexandria in Egypt, built in the third century BC, tried to collect copies of every book in the known world. But it was a place for scholars, not for the general public. Even after printing made books cheaper in Europe from the fifteenth century onwards, most people could not afford to buy many. In the eighteenth century, "subscription libraries" appeared, in which members paid a fee to borrow books, but they were too expensive for most working people.
+
+The modern public library, paid for by taxes and open to all, developed in the nineteenth century. In Britain, the Public Libraries Act of 1850 allowed towns to raise money for free libraries. In the United States, the Boston Public Library, opened in 1854, was one of the first large free public libraries. Those in favour argued that libraries would help ordinary people teach themselves, become better citizens and spend their free time on improving activities rather than in bars.
+
+The greatest boost came from an unusual source. Andrew Carnegie, who had arrived in the United States from Scotland as a poor boy and became one of the richest men in the world through the steel industry, believed that the wealthy had a duty to use their money for the public good. Between 1883 and 1929, Carnegie paid for more than two thousand five hundred libraries around the world, most of them in the United States and Britain.
+
+Libraries were not always open to everyone equally. In parts of the United States, black citizens were excluded from many public libraries for much of the twentieth century, and protests against this were part of the civil rights movement.
+
+Today, libraries face new questions. As more information moves online, some people ask whether they are still needed. Yet libraries have changed their role. They lend electronic books, offer free internet access, help people apply for jobs and government services, run reading groups for children and provide a warm, safe place to study. For people without computers or quiet space at home, they can be essential. At the same time, many libraries have closed or reduced their hours because of budget cuts.
+
+The idea behind the public library remains strong: that knowledge should be available to everyone, whatever their income.`,
+      names: [
+        "Library",
+        "Alexandria",
+        "Egypt",
+        "BC",
+        "Europe",
+        "Britain",
+        "Public",
+        "Libraries",
+        "Act",
+        "United",
+        "States",
+        "Boston",
+        "Andrew",
+        "Carnegie",
+        "Scotland",
+      ],
+      glossed: [
+        "radical",
+        "temples",
+        "monasteries",
+        "individuals",
+        "ancient",
+        "scholars",
+        "onwards",
+        "subscription",
+        "fee",
+        "citizens",
+        "boost",
+        "steel",
+        "staff",
+        "equally",
+        "excluded",
+        "protests",
+        "civil",
+        "electronic",
+        "essential",
+        "budget",
+      ],
+      questions: [
+        [
+          ["Who could use ancient libraries like the one in Alexandria?", "谁能使用像亚历山大图书馆这样的古代图书馆？"],
+          ["Scholars, not the general public", "学者，而不是普通大众"],
+          [
+            ["Everyone in the city", "城里的每个人"],
+            ["Only children", "只有儿童"],
+          ],
+          ['"It was a place for scholars, not for the general public."', "它是学者的地方，而不是给普通大众的。"],
+        ],
+        [
+          ["Why did Andrew Carnegie pay for libraries?", "安德鲁·卡内基为什么出资建图书馆？"],
+          ["He believed the wealthy should use money for the public good", "他认为富人应该把钱用于公益"],
+          [
+            ["He wanted to sell more books", "他想卖更多书"],
+            ["The government ordered him to", "政府命令他这样做"],
+          ],
+          ['"He believed that the wealthy had a duty to use their money for the public good."', "他认为富人有义务把钱用于公共利益。"],
+        ],
+        [
+          ["What do libraries offer today, besides books?", "除了书，图书馆如今还提供什么？"],
+          ["Internet access, help with jobs and a safe place to study", "上网、求职帮助和安全的学习场所"],
+          [
+            ["Free meals for everyone", "给所有人的免费餐食"],
+            ["Only newspapers", "只有报纸"],
+          ],
+          [
+            '"They lend electronic books, offer free internet access, help people apply for jobs ... and provide a warm, safe place to study."',
+            "它们出借电子书，提供免费上网，帮人求职，并提供温暖安全的学习场所。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1420,5 +1420,126 @@ Today, the Gregorian calendar is used for international business, travel and sci
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-festivals-of-light",
+      title: ["Festivals of light", "光的节日"],
+      body: `In many cultures, the darkest time of the year, or an important moment in the religious calendar, is celebrated with a festival of light. Lamps, candles, lanterns and fireworks fill the night, and families gather to eat, give gifts and celebrate. Although these festivals come from very different traditions, they share a strong image: light overcoming darkness.
+
+Diwali, celebrated by hundreds of millions of Hindus, Sikhs and Jains in India and around the world, is one of the largest. It usually falls in October or November and goes on for several days. For many Hindus, it celebrates the return of the god Rama to his kingdom after defeating the demon king Ravana, and people lit lamps to welcome him home. Today, families clean and decorate their homes, place small clay oil lamps called diyas in windows and doorways, make patterns of colourful powder on the ground, share sweets and set off fireworks.
+
+Hanukkah, the Jewish festival of lights, continues for eight days in December. It remembers the rededication of the Temple in Jerusalem in the second century BC. According to tradition, there was only enough pure oil to keep the temple lamp burning for one day, but it burned for eight. Families light a special candleholder, adding one candle each night until all eight are burning, and eat foods fried in oil, such as potato pancakes and doughnuts.
+
+In China, the Lantern Festival takes place on the fifteenth day of the first month of the lunar calendar, at the end of the Spring Festival celebrations. People hang colourful lanterns, many with riddles written on them for visitors to solve, and eat sweet rice balls called yuanxiao or tangyuan, whose round shape represents family unity.
+
+In Thailand, during the festival of Loy Krathong, people float small decorated baskets with candles on rivers and lakes, to thank the water goddess and let go of bad luck. In Sweden, on 13 December, the festival of Saint Lucia is celebrated with processions of children in white, led by a girl wearing a crown of candles, bringing light to the darkest part of the Scandinavian winter.
+
+Why are festivals of light so widespread? Before electricity, the long nights of winter were dark, cold and sometimes dangerous, and fire was precious. Light became a symbol of life, hope, knowledge and goodness. Lighting lamps together is also a simple way to bring a community together.
+
+Today, many cities celebrate the festivals of other communities, and people of different backgrounds join in. A festival of light can be a reminder that, whatever our beliefs, we share the same hope that the darkness will pass.`,
+      names: [
+        "Diwali",
+        "Hindus",
+        "Sikhs",
+        "Jains",
+        "India",
+        "October",
+        "November",
+        "Rama",
+        "Ravana",
+        "Indian",
+        "Hanukkah",
+        "Jewish",
+        "December",
+        "Temple",
+        "Jerusalem",
+        "BC",
+        "China",
+        "Lantern",
+        "Festival",
+        "Spring",
+        "Thailand",
+        "Loy",
+        "Krathong",
+        "Sweden",
+        "Saint",
+        "Lucia",
+        "Scandinavian",
+      ],
+      glossed: [
+        "darkness",
+        "lit",
+        "lighting",
+        "sweets",
+        "float",
+        "goodness",
+        "candles",
+        "lanterns",
+        "fireworks",
+        "overcoming",
+        "demon",
+        "clay",
+        "diyas",
+        "doorways",
+        "powder",
+        "pollution",
+        "restrictions",
+        "rededication",
+        "temple",
+        "candleholder",
+        "fried",
+        "pancakes",
+        "doughnuts",
+        "lunar",
+        "calendar",
+        "riddles",
+        "yuanxiao",
+        "tangyuan",
+        "unity",
+        "goddess",
+        "processions",
+        "crown",
+        "widespread",
+        "precious",
+        "symbol",
+      ],
+      questions: [
+        [
+          ["What does Diwali celebrate for many Hindus?", "对许多印度教徒来说，排灯节庆祝什么？"],
+          ["The return of the god Rama to his kingdom", "罗摩神回到他的王国"],
+          [
+            ["The end of the harvest", "收获季的结束"],
+            ["The new year in China", "中国的新年"],
+          ],
+          [
+            '"It celebrates the return of the god Rama to his kingdom after defeating the demon king Ravana."',
+            "它庆祝罗摩神打败魔王罗波那后回到自己的王国。",
+          ],
+        ],
+        [
+          ["Why does Hanukkah last eight days?", "光明节为什么持续八天？"],
+          ["Oil for one day burned for eight days", "只够一天的油烧了八天"],
+          [
+            ["The temple took eight days to build", "神殿用了八天建成"],
+            ["There are eight Jewish gods", "犹太人有八位神"],
+          ],
+          [
+            '"There was only enough pure oil to keep the temple lamp burning for one day, but it burned for eight."',
+            "纯油只够神殿的灯烧一天，却烧了八天。",
+          ],
+        ],
+        [
+          ["Why did light become a symbol of hope?", "光为什么成为希望的象征？"],
+          ["Before electricity, winter nights were dark and dangerous", "在有电之前，冬夜黑暗而危险"],
+          [
+            ["Lamps were very cheap", "灯很便宜"],
+            ["People were afraid of the sun", "人们害怕太阳"],
+          ],
+          [
+            '"Before electricity, the long nights of winter were dark, cold and sometimes dangerous, and fire was precious."',
+            "在有电之前，冬天漫长的夜晚黑暗、寒冷，有时还很危险，火很珍贵。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

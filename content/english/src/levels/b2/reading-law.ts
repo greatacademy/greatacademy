@@ -1350,5 +1350,88 @@ Whether compulsory voting is a good idea depends in part on what people believe 
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-belt-that-saves-lives",
+      title: ["The belt that saves lives", "救命的安全带"],
+      body: `Every time you get into a car, you probably fasten your seat belt without thinking. It is one of the simplest safety devices ever invented, and one of the most useful. Yet for decades, many drivers refused to wear one, and it took laws, campaigns and fines to change their behaviour.
+
+Early cars had no seat belts. Some were offered at extra cost by the middle of the century, but they were simple belts across the lap, which could cause serious internal injuries in a crash. In 1959, a Swedish engineer at Volvo, Nils Bohlin, designed the three point seat belt, which crosses both the chest and the lap and is fastened beside the hip with one hand. It spread the force of a crash across the strongest parts of the body. Volvo made an unusual decision: it made the design freely available to other car companies, believing that its value for safety was too great to keep to itself.
+
+But having seat belts in cars was not enough; people had to wear them. For years, many people did not. They found belts uncomfortable, thought they would be trapped in a burning car, or believed that careful drivers did not need them. In 1970, the state of Victoria in Australia became the first place in the world to make wearing seat belts compulsory. Britain made it compulsory for front seat passengers in 1983, and later for those in the back.
+
+The laws worked. In many countries, the share of people wearing seat belts rose from a minority to well over ninety percent. Research suggests that wearing a seat belt reduces the risk of death for people in the front seats of a car by about forty-five percent.
+
+The debate about seat belt laws raised an important legal question. Some people argued that the state had no right to force adults to protect themselves, since a driver who does not wear a belt mainly risks his or her own life. Those in favour replied that injuries also affect others: passengers in the back can be thrown forward and kill the people in front, and society pays for hospitals and lost work.
+
+Seat belt laws became a model for other public health measures, such as laws on motorcycle helmets, smoking in public places and child car seats. They show how law can change behaviour, and how behaviour, once changed, can become a habit that people no longer question.
+
+Today, cars have many other safety features, such as airbags. But airbags are designed to work together with seat belts, not to replace them. The simple belt invented in 1959 remains the most important safety device in the car.`,
+      names: ["Swedish", "Volvo", "Nils", "Bohlin", "Victoria", "Australia", "Britain", "World", "Health", "Organization"],
+      glossed: [
+        "fasten",
+        "fastened",
+        "devices",
+        "device",
+        "decades",
+        "campaigns",
+        "fines",
+        "lap",
+        "internal",
+        "injuries",
+        "crash",
+        "crashes",
+        "chest",
+        "hip",
+        "freely",
+        "uncomfortable",
+        "trapped",
+        "compulsory",
+        "passengers",
+        "minority",
+        "estimates",
+        "measure",
+        "measures",
+        "legal",
+        "attitudes",
+        "motorcycle",
+        "helmets",
+        "airbags",
+      ],
+      questions: [
+        [
+          ["What was special about Nils Bohlin's seat belt?", "尼尔斯·博林的安全带有什么特别之处？"],
+          ["It crossed the chest and lap and spread the force of a crash", "它斜跨胸部和腰部，分散撞击力"],
+          [
+            ["It was made of metal", "它是金属做的"],
+            ["It only crossed the lap", "它只系在腰部"],
+          ],
+          [
+            '"The three point seat belt, which crosses both the chest and the lap ... spread the force of a crash across the strongest parts of the body."',
+            "三点式安全带斜跨胸部和腰部，把撞击力分散到身体最结实的部位。",
+          ],
+        ],
+        [
+          ["What did Volvo do with the design?", "沃尔沃怎样处理这个设计？"],
+          ["It made it freely available to other car companies", "免费提供给其他汽车厂商"],
+          [
+            ["It kept it secret", "把它保密"],
+            ["It sold it at a high price", "高价出售"],
+          ],
+          ['"It made the design freely available to other car companies."', "它把设计免费提供给其他汽车厂商。"],
+        ],
+        [
+          [
+            "How did those in favour answer those who said adults should decide for themselves?",
+            '支持者怎样回应"成年人应自己决定"的观点？',
+          ],
+          ["Injuries also affect others, such as passengers and society", "伤害也会影响他人，比如乘客和社会"],
+          [
+            ["Seat belts are cheap", "安全带很便宜"],
+            ["Cars are too fast", "汽车太快"],
+          ],
+          ['"Those in favour replied that injuries also affect others."', "支持者回应说，伤害也会影响他人。"],
+        ],
+      ],
+    }),
   ],
 };

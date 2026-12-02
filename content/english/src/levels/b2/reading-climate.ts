@@ -1321,5 +1321,100 @@ Some researchers have explored the idea of using tiny robots to pollinate crops,
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-when-ice-covered-the-world",
+      title: ["When ice covered the world", "冰雪覆盖世界的时候"],
+      body: `About twenty thousand years ago, the world looked very different. Huge sheets of ice, in places more than three kilometres thick, covered most of Canada, northern Europe and parts of Asia. So much water was locked up in ice that the sea was about one hundred and twenty metres lower than today. People could walk from Asia to North America across what is now the Bering Strait. This period is known as the Last Glacial Maximum, the coldest point of the most recent ice age.
+
+Over the past two and a half million years, the Earth has gone through dozens of cycles of ice ages, called glacials, separated by warmer periods, called interglacials. We live in an interglacial that began about eleven thousand seven hundred years ago.
+
+What causes these cycles? In the early twentieth century, the Serbian scientist Milutin Milanković calculated that regular changes in the orbit of the Earth around the sun affect how much sunlight reaches different parts of the planet in different seasons. The shape of the orbit changes slowly, the tilt of the Earth changes, and the direction of its axis moves in a slow circle. These changes repeat over many thousands of years. When summers in the far north become cooler, some of the winter snow does not melt, and ice sheets can grow. Scientists confirmed this theory in 1976 by studying layers of mud from the bottom of the ocean.
+
+But the changes in sunlight alone are too small to explain the huge differences between ice ages and warm periods. They are strengthened by feedbacks. Ice reflects sunlight back into space, so more ice makes the planet colder. Colder oceans absorb more carbon dioxide from the air, reducing the greenhouse effect. Air trapped in bubbles in the ice of Antarctica shows that, through the ice ages, carbon dioxide and temperature rose and fell together.
+
+These natural cycles help scientists understand the climate today. The difference between the coldest point of the last ice age and the period before industry was about five or six degrees Celsius in global average temperature, yet it changed the planet completely. Today, human activity has raised carbon dioxide to more than four hundred and twenty parts per million, far above anything seen in at least eight hundred thousand years, and much faster than any natural change in the record.
+
+The orbit of the Earth suggests that, without human influence, the next ice age would not begin for many thousands of years. Human emissions have probably delayed it even further. The real question for this century is not a coming ice age, but how much warmer the planet will become.`,
+      names: [
+        "Canada",
+        "Europe",
+        "Asia",
+        "Britain",
+        "North",
+        "America",
+        "Bering",
+        "Strait",
+        "Last",
+        "Glacial",
+        "Maximum",
+        "Earth",
+        "Serbian",
+        "Milutin",
+        "Milanković",
+        "Antarctica",
+        "Celsius",
+      ],
+      glossed: [
+        "sheets",
+        "glacials",
+        "interglacials",
+        "interglacial",
+        "cycles",
+        "cycle",
+        "roughly",
+        "orbit",
+        "sunlight",
+        "seasons",
+        "tilt",
+        "axis",
+        "ocean",
+        "oceans",
+        "strengthened",
+        "feedbacks",
+        "reflects",
+        "absorb",
+        "carbon",
+        "dioxide",
+        "greenhouse",
+        "bubbles",
+        "global",
+        "emissions",
+      ],
+      questions: [
+        [
+          ["Why was the sea lower twenty thousand years ago?", "两万年前海平面为什么更低？"],
+          ["So much water was locked up in ice", "大量的水被冻结在冰里"],
+          [
+            ["The sun was hotter", "太阳更热"],
+            ["There was less rain", "降雨更少"],
+          ],
+          [
+            '"So much water was locked up in ice that the sea was about one hundred and twenty metres lower than today."',
+            "大量的水被锁在冰里，海平面比今天低约一百二十米。",
+          ],
+        ],
+        [
+          ["What did Milanković show causes ice age cycles?", "米兰科维奇发现冰期循环的原因是什么？"],
+          ["Regular changes in the orbit of the Earth", "地球轨道的规律性变化"],
+          [
+            ["Volcanoes", "火山"],
+            ["Changes in the size of the moon", "月球大小的变化"],
+          ],
+          [
+            '"Regular changes in the orbit of the Earth around the sun affect how much sunlight reaches different parts of the planet."',
+            "地球绕日轨道的规律性变化影响到达地球各地的阳光多少。",
+          ],
+        ],
+        [
+          ["How does ice make cooling stronger?", "冰怎样加剧降温？"],
+          ["It reflects sunlight back into space", "它把阳光反射回太空"],
+          [
+            ["It produces carbon dioxide", "它产生二氧化碳"],
+            ["It makes the sea rise", "它让海平面上升"],
+          ],
+          ['"Ice reflects sunlight back into space, so more ice makes the planet colder."', "冰把阳光反射回太空，所以冰越多，降温越多。"],
+        ],
+      ],
+    }),
   ],
 };

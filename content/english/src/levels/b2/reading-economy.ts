@@ -1289,5 +1289,89 @@ The container also changed cities and work. Old ports in city centres, such as t
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-why-some-jobs-pay-more",
+      title: ["Why some jobs pay more", "为什么有些工作收入更高"],
+      body: `A surgeon may earn ten times as much as a nurse, and a successful football player may earn more in a week than a teacher earns in a year. To many people, these differences seem unfair. Why do some jobs pay so much more than others? Experts have several explanations, although none of them completely answers the question of what is fair.
+
+The most basic explanation is supply and demand. Wages, like prices, tend to be high when many employers want a particular skill and few people have it. Only a small number of people can play football at the highest level, and millions of fans will pay to watch them, so the best players can demand huge salaries. Many people can do jobs that need little training, so those jobs tend to pay less, even when the work is hard.
+
+A second explanation is education and training. Becoming a surgeon takes many years of study and practice, during which a person earns little and may build up debts. Higher wages later may be needed to persuade people to make this investment. Experts call the skills and knowledge that people gain "human capital". On average, workers with more education earn more, although the size of the difference varies between countries.
+
+A third factor is the nature of the work itself. Jobs that are dangerous, dirty, stressful or performed at night often pay more than similar jobs without these disadvantages, to attract enough workers. This is known as a "compensating differential". Workers on oil platforms at sea, for example, are well paid in part because of the risks and the long periods away from home.
+
+But markets are not the whole story. Wages are also affected by institutions and power. Trade unions can bargain for higher pay. Governments set minimum wages and pay many public sector workers, such as teachers and nurses, according to fixed scales. Discrimination also plays a role: in almost every country, women earn less on average than men, in part because jobs done mainly by women have usually been paid less, and in part because women more often reduce their working hours to care for children.
+
+Some jobs pay less than their social value might suggest. Care workers who look after elderly people, for example, do essential work but are often among the lowest paid. Some experts argue that because the benefits of this work are shared by society, the market alone does not reward it enough.
+
+So wages reflect a mixture of skill, scarcity, risk, education, institutions and history. Whether the differences that result are fair is not only an economic question, but also a moral and political one.`,
+      names: ["Covid"],
+      glossed: [
+        "stressful",
+        "surgeon",
+        "nurse",
+        "nurses",
+        "employers",
+        "salaries",
+        "debts",
+        "persuade",
+        "investment",
+        "capital",
+        "disadvantages",
+        "compensating",
+        "differential",
+        "platforms",
+        "institutions",
+        "unions",
+        "bargain",
+        "sector",
+        "scales",
+        "alternatives",
+        "discrimination",
+        "elderly",
+        "essential",
+        "pandemic",
+        "reward",
+        "scarcity",
+      ],
+      questions: [
+        [
+          ["Why can the best football players demand huge salaries?", "为什么顶尖足球运动员能要求高薪？"],
+          ["Few can play at that level, and millions will pay to watch them", "能达到那个水平的人很少，而数百万人愿意付钱观看"],
+          [
+            ["Football is a dangerous job", "足球是危险的工作"],
+            ["The government sets their pay", "政府决定他们的工资"],
+          ],
+          [
+            '"Only a small number of people can play football at the highest level, and millions of fans will pay to watch them."',
+            "只有很少人能踢到最高水平，而数百万球迷愿意付钱看他们比赛。",
+          ],
+        ],
+        [
+          ['What is a "compensating differential"?', '什么是"补偿性工资差异"？'],
+          ["Extra pay for jobs that are dangerous, dirty or stressful", "对危险、肮脏或高压工作的额外报酬"],
+          [
+            ["A tax on high wages", "对高工资征的税"],
+            ["Pay for working fewer hours", "为工作时间更短而付的钱"],
+          ],
+          [
+            '"Jobs that are dangerous, dirty, stressful or performed at night often pay more than similar jobs without these disadvantages."',
+            "危险、肮脏、高压或夜间的工作，往往比没有这些缺点的类似工作工资更高。",
+          ],
+        ],
+        [
+          ["What does the writer say about care workers?", "作者对护理人员有什么看法？"],
+          ["They do essential work but are often among the lowest paid", "他们做必不可少的工作，却常常收入最低"],
+          [
+            ["They are paid too much", "他们的工资太高"],
+            ["Their work is not important", "他们的工作不重要"],
+          ],
+          [
+            '"Care workers who look after elderly people, for example, do essential work but are often among the lowest paid."',
+            "例如照顾老人的护理人员做的是必不可少的工作，但常常收入最低。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
