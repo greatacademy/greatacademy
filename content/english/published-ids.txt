@@ -499,6 +499,7 @@ topic b2-words-animals-and-people complete meaning spell
 topic b2-words-annoyance-surprise-and-fear complete meaning spell
 topic b2-words-around-the-house complete meaning spell
 topic b2-words-assessment complete meaning spell
+topic b2-words-barely-merely-and-somewhat complete meaning spell
 topic b2-words-before-and-after complete meaning spell
 topic b2-words-behavior complete meaning spell
 topic b2-words-belief complete meaning spell
@@ -515,6 +516,8 @@ topic b2-words-climate-change complete meaning spell
 topic b2-words-coasts-and-borders complete meaning spell
 topic b2-words-companies complete meaning spell
 topic b2-words-comparing-and-contrasting complete meaning spell
+topic b2-words-complex-rare-and-intense complete meaning spell
+topic b2-words-consisting-and-concluding complete meaning spell
 topic b2-words-court complete meaning spell
 topic b2-words-crime-2 complete meaning spell
 topic b2-words-cyber complete meaning spell
@@ -522,6 +525,8 @@ topic b2-words-decisions complete meaning spell
 topic b2-words-digital-learning complete meaning spell
 topic b2-words-diplomacy complete meaning spell
 topic b2-words-disasters complete meaning spell
+topic b2-words-drafts-phrases-and-antiques complete meaning spell
+topic b2-words-drugs-and-disability complete meaning spell
 topic b2-words-economy complete meaning spell
 topic b2-words-ecosystems complete meaning spell
 topic b2-words-employment complete meaning spell

@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 169 topics (140 of vocabulary, 16 of grammar, 13 of writing) · 1515 headwords, 4363 by the end of the level
+- **Size:** 10 units · 174 topics (145 of vocabulary, 16 of grammar, 13 of writing) · 1560 headwords, 4408 by the end of the level
 
 ## Aim
 
@@ -100,6 +100,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-science-verbs` Verbs of Science (9): demonstrate (demonstrates, demonstrated, demonstrating), assess (assesses, assessed, assessing), identify (identifies, identified, identifying), detect (detects, detected, detecting), monitor (monitors, monitored, monitoring), simulate (simulates, simulated, simulating), combine (combines, combined, combining), react (reacts, reacted, reacting), expand (expands, expanded, expanding)
 - `b2-words-mental-health` Mental Health (12): wellbeing, anxiety (anxieties), depression, therapist (therapists), counseling, cope (copes, coped, coping), trauma (traumas), burnout, resilience, resilient, self-esteem, loneliness
 - `b2-words-health-systems` Health Systems (12): healthcare, physician (physicians), paramedic (paramedics), pharmaceutical (pharmaceuticals), medication (medications), discharge (discharges, discharged, discharging), intensive, rehabilitation, preventive, screening (screenings), checkup (checkups), insured
+- `b2-words-drugs-and-disability` Drugs and Disability (9): drug (drugs), disability (disabilities), disabled, abnormal, breast (breasts), tobacco, mosquito (mosquitoes), depress (depresses, depressing), intervention (interventions)
 - `b2-words-scientific-adjectives` Describing Evidence (12): theoretical, empirical, experimental, subjective, precise, rigorous, consistent, inconsistent, conclusive, inconclusive, plausible, hypothetical
 - `b2-words-animals-and-people` Animals and People (12): cruelty, cruel, humane, captivity, captive (captives), sanctuary (sanctuaries), poacher (poachers), conservation, conserve (conserves, conserved, conserving), predator (predators), prey, veterinary
 - `b2-words-risk` Risk and Safety (11): precaution (precautions), safeguard (safeguards, safeguarded, safeguarding), hazardous, harmless, lethal, fatal, contaminate (contaminates, contaminated, contaminating), contamination, exposure (exposures), expose (exposes, exposed, exposing), minimize (minimizes, minimized, minimizing)
@@ -234,6 +235,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-language` Language (10): linguistic, idiom (idioms), slang, jargon, proverb (proverbs), fluency, vocabulary (vocabularies), translation (translations), interpreter (interpreters), multilingual
 - `b2-words-traditions` Traditions (12): ritual (rituals), folklore, myth (myths), mythology, superstition (superstitions), superstitious, taboo (taboos), etiquette, celebration (celebrations), commemorate (commemorates, commemorated, commemorating), ancestral, sacred
 - `b2-words-heritage` Heritage (11): preserve (preserves, preserved, preserving), preservation, artifact (artifacts), archive (archives), curator (curators), restoration, authentic, replica (replicas), craftsman (craftsmen), craftsmanship, exhibit (exhibits, exhibited, exhibiting)
+- `b2-words-drafts-phrases-and-antiques` Drafts, Phrases and Antiques (9): literary, phrase (phrases), draft (drafts, drafted), handwriting, carve (carves, carved, carving), antique (antiques), contemporary (contemporaries), grand (grander, grandest), beauty (beauties)
 - `b2-words-belief` Belief (12): faith, spiritual, religious, ideology (ideologies), conviction (convictions), worship (worships, worshiped, worshiping), pray (prays, prayed, praying), prayer (prayers), atheist (atheists), secular, tolerant, devout
 - `b2-words-stereotypes` Stereotypes (12): stereotype (stereotypes), stereotypical, prejudiced, narrow-minded, open-minded, ignorance, ignorant, misunderstanding (misunderstandings), misconception (misconceptions), judgmental, empathy, empathize (empathizes, empathized, empathizing)
 - `b2-words-tourism` Tourism (12): tourism, ecotourism, overtourism, attraction (attractions), excursion (excursions), expedition (expeditions), voyage (voyages), pilgrimage (pilgrimages), hospitality, resort (resorts), trek (treks, trekked, trekking), backpacker (backpackers)
@@ -306,7 +308,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-government` Government (12): govern (governs, governed, governing), governance, federal, municipal, bureaucracy (bureaucracies), bureaucratic, servant (servants), administration, administrative, jurisdiction, decree (decrees), veto (vetoes, vetoed, vetoing)
 - `b2-words-protest` Protest (12): activism, demonstration (demonstrations), demonstrator (demonstrators), rally (rallies), boycott (boycotts, boycotted, boycotting), disobedience, resistance, resist (resists, resisted, resisting), uprising (uprisings), riot (riots), mobilize (mobilizes, mobilized, mobilizing), grassroots
 - `b2-words-formal-verbs` Formal Verbs (10): obtain (obtains, obtained, obtaining), constitute (constitutes, constituted, constituting), exceed (exceeds, exceeded, exceeding), comply (complies, complied, complying), compliance, terminate (terminates, terminated, terminating), commence (commences, commenced, commencing), endeavor (endeavors, endeavored, endeavoring), facilitate (facilitates, facilitated, facilitating), undertake (undertakes, undertook, undertaken, undertaking)
+- `b2-words-consisting-and-concluding` Consisting and Concluding (9): conclude (concludes, concluded, concluding), comprise (comprises, comprised), consist (consists, consisted, consisting), involve (involves, involved, involving), relate (relates, relating), resolve (resolves, resolved, resolving), assign (assigns, assigned, assigning), inquire (inquires, inquired, inquiring, enquire, enquires, enquired, enquiring), pretend (pretends, pretended, pretending)
 - `b2-words-certainty` Certainty and Doubt (10): undeniable, indisputable, questionable, doubtful, debatable, allegedly, supposedly, reportedly, seemingly, surely
+- `b2-words-barely-merely-and-somewhat` Barely, Merely and Somewhat (9): barely, merely, somewhat, altogether, literally, precisely, overall, anyhow, aside
 
 **Grammar**
 
@@ -343,6 +347,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-on-the-field-and-at-sea` On the Field and at Sea (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` Personality Types (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
 - `b2-words-academic-adjectives` Weighing Ideas (12): fundamental, crucial, vital, integral, inherent, prominent, predominant, relevant, irrelevant, comprehensive, extensive, explicit
+- `b2-words-complex-rare-and-intense` Complex, Rare and Intense (9): complex (complexes), complicated, straightforward, thorough, intense, massive, rare (rarer, rarest), unusual, random
 
 **Grammar**
 
@@ -405,6 +410,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-science-verbs` | vocabulary | 3 | none |
 | `b2-words-mental-health` | vocabulary | 3 | none |
 | `b2-words-health-systems` | vocabulary | 3 | none |
+| `b2-words-drugs-and-disability` | vocabulary | 3 | `b2-words-health-systems` |
 | `b2-words-scientific-adjectives` | vocabulary | 3 | none |
 | `b2-words-animals-and-people` | vocabulary | 3 | none |
 | `b2-words-risk` | vocabulary | 3 | none |
@@ -471,6 +477,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-language` | vocabulary | 7 | none |
 | `b2-words-traditions` | vocabulary | 7 | none |
 | `b2-words-heritage` | vocabulary | 7 | none |
+| `b2-words-drafts-phrases-and-antiques` | vocabulary | 7 | `b2-words-heritage` |
 | `b2-words-belief` | vocabulary | 7 | none |
 | `b2-words-stereotypes` | vocabulary | 7 | none |
 | `b2-words-tourism` | vocabulary | 7 | none |
@@ -509,7 +516,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-government` | vocabulary | 9 | none |
 | `b2-words-protest` | vocabulary | 9 | none |
 | `b2-words-formal-verbs` | vocabulary | 9 | none |
+| `b2-words-consisting-and-concluding` | vocabulary | 9 | `b2-words-formal-verbs` |
 | `b2-words-certainty` | vocabulary | 9 | none |
+| `b2-words-barely-merely-and-somewhat` | vocabulary | 9 | `b2-words-certainty` |
 | `linking-words-of-contrast` | grammar | 9 | `subordinating-conjunctions`, `b2-words-linking-1` |
 | `misplaced-modifiers` (existing) | grammar | 9 | `participial-phrases` |
 | `writing-a-letter-to-an-editor` | writing | 9 | `writing-a-letter-of-complaint`, `writing-an-evidence-paragraph` |
@@ -529,6 +538,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-on-the-field-and-at-sea` | vocabulary | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | vocabulary | 10 | none |
 | `b2-words-academic-adjectives` | vocabulary | 10 | none |
+| `b2-words-complex-rare-and-intense` | vocabulary | 10 | `b2-words-academic-adjectives` |
 | `inversion-after-negative-adverbs` | grammar | 10 | `present-perfect-or-past-simple` |
 | `parallel-structure` (existing) | grammar | 10 | `coordinating-conjunctions` |
 | `revising-a-draft` (existing) | writing | 10 | `writing-an-evidence-paragraph` |

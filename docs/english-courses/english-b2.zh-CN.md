@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 169 个知识点（词汇 140 个，语法 16 个，写作 13 个）· 1515 个词条，本级结束时累计 4363 个
+- **规模：** 10 个单元 · 174 个知识点（词汇 145 个，语法 16 个，写作 13 个）· 1560 个词条，本级结束时累计 4408 个
 
 ## 目标
 
@@ -100,6 +100,7 @@
 - `b2-words-science-verbs` 科学动词 (9): demonstrate (demonstrates, demonstrated, demonstrating), assess (assesses, assessed, assessing), identify (identifies, identified, identifying), detect (detects, detected, detecting), monitor (monitors, monitored, monitoring), simulate (simulates, simulated, simulating), combine (combines, combined, combining), react (reacts, reacted, reacting), expand (expands, expanded, expanding)
 - `b2-words-mental-health` 心理健康 (12): wellbeing, anxiety (anxieties), depression, therapist (therapists), counseling, cope (copes, coped, coping), trauma (traumas), burnout, resilience, resilient, self-esteem, loneliness
 - `b2-words-health-systems` 医疗体系 (12): healthcare, physician (physicians), paramedic (paramedics), pharmaceutical (pharmaceuticals), medication (medications), discharge (discharges, discharged, discharging), intensive, rehabilitation, preventive, screening (screenings), checkup (checkups), insured
+- `b2-words-drugs-and-disability` 药物和残疾 (9): drug (drugs), disability (disabilities), disabled, abnormal, breast (breasts), tobacco, mosquito (mosquitoes), depress (depresses, depressing), intervention (interventions)
 - `b2-words-scientific-adjectives` 描述证据 (12): theoretical, empirical, experimental, subjective, precise, rigorous, consistent, inconsistent, conclusive, inconclusive, plausible, hypothetical
 - `b2-words-animals-and-people` 动物与人 (12): cruelty, cruel, humane, captivity, captive (captives), sanctuary (sanctuaries), poacher (poachers), conservation, conserve (conserves, conserved, conserving), predator (predators), prey, veterinary
 - `b2-words-risk` 风险与安全 (11): precaution (precautions), safeguard (safeguards, safeguarded, safeguarding), hazardous, harmless, lethal, fatal, contaminate (contaminates, contaminated, contaminating), contamination, exposure (exposures), expose (exposes, exposed, exposing), minimize (minimizes, minimized, minimizing)
@@ -234,6 +235,7 @@
 - `b2-words-language` 语言 (10): linguistic, idiom (idioms), slang, jargon, proverb (proverbs), fluency, vocabulary (vocabularies), translation (translations), interpreter (interpreters), multilingual
 - `b2-words-traditions` 传统 (12): ritual (rituals), folklore, myth (myths), mythology, superstition (superstitions), superstitious, taboo (taboos), etiquette, celebration (celebrations), commemorate (commemorates, commemorated, commemorating), ancestral, sacred
 - `b2-words-heritage` 遗产 (11): preserve (preserves, preserved, preserving), preservation, artifact (artifacts), archive (archives), curator (curators), restoration, authentic, replica (replicas), craftsman (craftsmen), craftsmanship, exhibit (exhibits, exhibited, exhibiting)
+- `b2-words-drafts-phrases-and-antiques` 草稿、短语和古董 (9): literary, phrase (phrases), draft (drafts, drafted), handwriting, carve (carves, carved, carving), antique (antiques), contemporary (contemporaries), grand (grander, grandest), beauty (beauties)
 - `b2-words-belief` 信仰 (12): faith, spiritual, religious, ideology (ideologies), conviction (convictions), worship (worships, worshiped, worshiping), pray (prays, prayed, praying), prayer (prayers), atheist (atheists), secular, tolerant, devout
 - `b2-words-stereotypes` 刻板印象 (12): stereotype (stereotypes), stereotypical, prejudiced, narrow-minded, open-minded, ignorance, ignorant, misunderstanding (misunderstandings), misconception (misconceptions), judgmental, empathy, empathize (empathizes, empathized, empathizing)
 - `b2-words-tourism` 旅游业 (12): tourism, ecotourism, overtourism, attraction (attractions), excursion (excursions), expedition (expeditions), voyage (voyages), pilgrimage (pilgrimages), hospitality, resort (resorts), trek (treks, trekked, trekking), backpacker (backpackers)
@@ -306,7 +308,9 @@
 - `b2-words-government` 政府 (12): govern (governs, governed, governing), governance, federal, municipal, bureaucracy (bureaucracies), bureaucratic, servant (servants), administration, administrative, jurisdiction, decree (decrees), veto (vetoes, vetoed, vetoing)
 - `b2-words-protest` 抗议 (12): activism, demonstration (demonstrations), demonstrator (demonstrators), rally (rallies), boycott (boycotts, boycotted, boycotting), disobedience, resistance, resist (resists, resisted, resisting), uprising (uprisings), riot (riots), mobilize (mobilizes, mobilized, mobilizing), grassroots
 - `b2-words-formal-verbs` 正式动词 (10): obtain (obtains, obtained, obtaining), constitute (constitutes, constituted, constituting), exceed (exceeds, exceeded, exceeding), comply (complies, complied, complying), compliance, terminate (terminates, terminated, terminating), commence (commences, commenced, commencing), endeavor (endeavors, endeavored, endeavoring), facilitate (facilitates, facilitated, facilitating), undertake (undertakes, undertook, undertaken, undertaking)
+- `b2-words-consisting-and-concluding` 组成和得出结论 (9): conclude (concludes, concluded, concluding), comprise (comprises, comprised), consist (consists, consisted, consisting), involve (involves, involved, involving), relate (relates, relating), resolve (resolves, resolved, resolving), assign (assigns, assigned, assigning), inquire (inquires, inquired, inquiring, enquire, enquires, enquired, enquiring), pretend (pretends, pretended, pretending)
 - `b2-words-certainty` 确定与怀疑 (10): undeniable, indisputable, questionable, doubtful, debatable, allegedly, supposedly, reportedly, seemingly, surely
+- `b2-words-barely-merely-and-somewhat` 勉强、仅仅和有点 (9): barely, merely, somewhat, altogether, literally, precisely, overall, anyhow, aside
 
 **语法**
 
@@ -343,6 +347,7 @@
 - `b2-words-on-the-field-and-at-sea` 赛场和海上 (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
 - `b2-words-personality-types` 性格类型 (12): conscientious, agreeable, neurotic, reserved, spontaneous, meticulous, perfectionist (perfectionists), optimist (optimists), pessimist (pessimists), introvert (introverts), extrovert (extroverts), sensible
 - `b2-words-academic-adjectives` 权衡观点 (12): fundamental, crucial, vital, integral, inherent, prominent, predominant, relevant, irrelevant, comprehensive, extensive, explicit
+- `b2-words-complex-rare-and-intense` 复杂、罕见和强烈 (9): complex (complexes), complicated, straightforward, thorough, intense, massive, rare (rarer, rarest), unusual, random
 
 **语法**
 
@@ -405,6 +410,7 @@
 | `b2-words-science-verbs` | 词汇 | 3 | 无 |
 | `b2-words-mental-health` | 词汇 | 3 | 无 |
 | `b2-words-health-systems` | 词汇 | 3 | 无 |
+| `b2-words-drugs-and-disability` | 词汇 | 3 | `b2-words-health-systems` |
 | `b2-words-scientific-adjectives` | 词汇 | 3 | 无 |
 | `b2-words-animals-and-people` | 词汇 | 3 | 无 |
 | `b2-words-risk` | 词汇 | 3 | 无 |
@@ -471,6 +477,7 @@
 | `b2-words-language` | 词汇 | 7 | 无 |
 | `b2-words-traditions` | 词汇 | 7 | 无 |
 | `b2-words-heritage` | 词汇 | 7 | 无 |
+| `b2-words-drafts-phrases-and-antiques` | 词汇 | 7 | `b2-words-heritage` |
 | `b2-words-belief` | 词汇 | 7 | 无 |
 | `b2-words-stereotypes` | 词汇 | 7 | 无 |
 | `b2-words-tourism` | 词汇 | 7 | 无 |
@@ -509,7 +516,9 @@
 | `b2-words-government` | 词汇 | 9 | 无 |
 | `b2-words-protest` | 词汇 | 9 | 无 |
 | `b2-words-formal-verbs` | 词汇 | 9 | 无 |
+| `b2-words-consisting-and-concluding` | 词汇 | 9 | `b2-words-formal-verbs` |
 | `b2-words-certainty` | 词汇 | 9 | 无 |
+| `b2-words-barely-merely-and-somewhat` | 词汇 | 9 | `b2-words-certainty` |
 | `linking-words-of-contrast` | 语法 | 9 | `subordinating-conjunctions`、`b2-words-linking-1` |
 | `misplaced-modifiers`（已有） | 语法 | 9 | `participial-phrases` |
 | `writing-a-letter-to-an-editor` | 写作 | 9 | `writing-a-letter-of-complaint`、`writing-an-evidence-paragraph` |
@@ -529,6 +538,7 @@
 | `b2-words-on-the-field-and-at-sea` | 词汇 | 10 | `b2-words-sports-and-competitions` |
 | `b2-words-personality-types` | 词汇 | 10 | 无 |
 | `b2-words-academic-adjectives` | 词汇 | 10 | 无 |
+| `b2-words-complex-rare-and-intense` | 词汇 | 10 | `b2-words-academic-adjectives` |
 | `inversion-after-negative-adverbs` | 语法 | 10 | `present-perfect-or-past-simple` |
 | `parallel-structure`（已有） | 语法 | 10 | `coordinating-conjunctions` |
 | `revising-a-draft`（已有） | 写作 | 10 | `writing-an-evidence-paragraph` |
