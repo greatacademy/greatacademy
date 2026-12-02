@@ -5,6 +5,7 @@ import {
   type AnsweredQuestion,
   type Feedback,
   type KnowledgePointIntro,
+  type Passage,
   type ProblemView,
   type Question,
   type Result,
@@ -41,6 +42,7 @@ import { LoadError } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { PassageCard } from "../../components/PassageCard.tsx";
 import { AnswerText, ProblemPrompt } from "../../components/Problem.tsx";
+import { type ReportPlace, ReportProblem } from "../../components/ReportProblem.tsx";
 import { ReadAloud, Sounds } from "../../components/Sounds.tsx";
 import { SpeechFlow } from "../../components/SpeechFlow.tsx";
 import { StepsBar } from "../../components/StepsBar.tsx";
@@ -403,6 +405,11 @@ function StepsFlow({
   } else {
     body = <QuestionFlow session={session} question={question} pending={pending} onAnswered={onAnswered} onContinue={onContinue} />;
   }
+  const place = stepPlace(
+    session,
+    question,
+    viewing ?? (stage === "question" ? undefined : { kind: stage, knowledgePoint: intro?.index ?? 0 }),
+  );
   return (
     <div className="space-y-5">
       <SessionBar subject={subject}>
@@ -420,6 +427,34 @@ function StepsFlow({
         </div>
       )}
       {body}
+      <div className="flex justify-end">
+        <ReportProblem place={place} />
+      </div>
+    </div>
+  );
+}
+
+/**
+ * stepPlace is where the step looked at is, for a report: a knowledge point's explanation or worked example, a
+ * question answered before, or the question asked now and, of a multistep one, its part.
+ */
+function stepPlace(session: Session, question: Question, looking: StepTarget | undefined): ReportPlace {
+  const base = { courseId: session.courseId, sessionId: session.id };
+  if (looking?.kind === "intro") return { ...base, step: "explanation", knowledgePoint: looking.knowledgePoint };
+  if (looking?.kind === "example") return { ...base, step: "example", knowledgePoint: looking.knowledgePoint };
+  if (looking?.kind === "answered") return { ...base, step: "question", index: looking.index };
+  const multistep = (question.problem?.parts ?? 0) > 1;
+  return { ...base, step: "question", index: question.index, ...(multistep && { part: question.earlier.length }) };
+}
+
+/** ReportedPassage is a reading task's passage with its own report button. */
+function ReportedPassage({ session, passage }: { session: Session; passage: Passage }) {
+  return (
+    <div className="space-y-1">
+      <PassageCard passage={passage} />
+      <div className="flex justify-end">
+        <ReportProblem place={{ courseId: session.courseId, sessionId: session.id, step: "passage" }} />
+      </div>
     </div>
   );
 }
@@ -734,7 +769,7 @@ function QuestionFlow({
   const label = question.lesson && <div className="text-xs font-medium tracking-wide text-muted uppercase">{m.practice}</div>;
   const above = (
     <>
-      {question.passage && <PassageCard passage={question.passage} />}
+      {question.passage && <ReportedPassage session={session} passage={question.passage} />}
       {scenario && <ScenarioCard scenario={scenario} />}
       <EarlierParts parts={question.earlier} />
     </>
@@ -979,6 +1014,9 @@ function QuizFlow({
           </Button>
         </div>
       </Card>
+      <div className="flex justify-end">
+        <ReportProblem place={stepPlace(session, question, undefined)} />
+      </div>
       {confirming && (
         <HandInDialog
           unanswered={unanswered}
@@ -1216,7 +1254,8 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
           <TopicLinks subject={subjectId} links={result.prerequisites} />
         </Card>
       )}
-      {result.passage && <PassageCard passage={result.passage} />}
+      {result.passage &&
+        (learner ? <PassageCard passage={result.passage} /> : <ReportedPassage session={session} passage={result.passage} />)}
       {result.feedback && result.items[0] && (
         <>
           <Card>
@@ -1283,6 +1322,19 @@ function ResultView({ session, result, learner, fresh }: { session: Session; res
                   <FigureView figure={item.solutionFigure} className="mt-3" />
                   <Sounds sounds={item.solutionSounds} className="mt-3" />
                 </details>
+              )}
+              {!learner && (
+                <div className="flex justify-end">
+                  <ReportProblem
+                    place={{
+                      courseId: session.courseId,
+                      sessionId: session.id,
+                      step: "question",
+                      index: item.question,
+                      ...(item.part !== undefined && { part: item.part }),
+                    }}
+                  />
+                </div>
               )}
             </Card>
           </div>

@@ -19,7 +19,9 @@ const pages = [
   ["register", "/admin/register"],
   ["notices", "/admin/notices"],
   ["content", "/admin/content"],
+  ["reports", "/admin/reports"],
   ["admins", "/admin/admins"],
+  ["sessions", "/admin/sessions"],
   ["log", "/admin/log"],
 ] as const;
 

@@ -14,6 +14,7 @@ import { Route as SubjectRouteRouteImport } from './routes/$subject/route'
 import { Route as AccessRouteImport } from './routes/access'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AgeRouteImport } from './routes/age'
+import { Route as DeviceRouteImport } from './routes/device'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LandingRouteImport } from './routes/landing'
 import { Route as LeagueRouteImport } from './routes/league'
@@ -35,6 +36,8 @@ import { Route as AdminLogRouteImport } from './routes/admin/log'
 import { Route as AdminMarketsRouteImport } from './routes/admin/markets'
 import { Route as AdminNoticesRouteImport } from './routes/admin/notices'
 import { Route as AdminRegisterRouteImport } from './routes/admin/register'
+import { Route as AdminReportsRouteImport } from './routes/admin/reports'
+import { Route as AdminSessionsRouteImport } from './routes/admin/sessions'
 import { Route as AdminVerificationsRouteImport } from './routes/admin/verifications'
 import { Route as AudioSplatRouteImport } from './routes/audio/$'
 import { Route as CoursesIndexRouteImport } from './routes/courses/index'
@@ -77,6 +80,11 @@ const AdminRouteRoute = AdminRouteRouteImport.update({
 const AgeRoute = AgeRouteImport.update({
   id: '/age',
   path: '/age',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeviceRoute = DeviceRouteImport.update({
+  id: '/device',
+  path: '/device',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -184,6 +192,16 @@ const AdminRegisterRoute = AdminRegisterRouteImport.update({
   path: '/register',
   getParentRoute: () => AdminRouteRoute,
 } as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminSessionsRoute = AdminSessionsRouteImport.update({
+  id: '/sessions',
+  path: '/sessions',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
 const AdminVerificationsRoute = AdminVerificationsRouteImport.update({
   id: '/verifications',
   path: '/verifications',
@@ -286,6 +304,7 @@ export interface FileRoutesByFullPath {
   '/settings': typeof SettingsRouteRouteWithChildren
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
+  '/device': typeof DeviceRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
@@ -304,6 +323,8 @@ export interface FileRoutesByFullPath {
   '/admin/markets': typeof AdminMarketsRoute
   '/admin/notices': typeof AdminNoticesRoute
   '/admin/register': typeof AdminRegisterRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
@@ -329,6 +350,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
+  '/device': typeof DeviceRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
@@ -347,6 +369,8 @@ export interface FileRoutesByTo {
   '/admin/markets': typeof AdminMarketsRoute
   '/admin/notices': typeof AdminNoticesRoute
   '/admin/register': typeof AdminRegisterRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
@@ -376,6 +400,7 @@ export interface FileRoutesById {
   '/settings': typeof SettingsRouteRouteWithChildren
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
+  '/device': typeof DeviceRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
@@ -394,6 +419,8 @@ export interface FileRoutesById {
   '/admin/markets': typeof AdminMarketsRoute
   '/admin/notices': typeof AdminNoticesRoute
   '/admin/register': typeof AdminRegisterRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
@@ -424,6 +451,7 @@ export interface FileRouteTypes {
     | '/settings'
     | '/access'
     | '/age'
+    | '/device'
     | '/forgot-password'
     | '/landing'
     | '/league'
@@ -442,6 +470,8 @@ export interface FileRouteTypes {
     | '/admin/markets'
     | '/admin/notices'
     | '/admin/register'
+    | '/admin/reports'
+    | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
     | '/courses/$courseId'
@@ -467,6 +497,7 @@ export interface FileRouteTypes {
     | '/'
     | '/access'
     | '/age'
+    | '/device'
     | '/forgot-password'
     | '/landing'
     | '/league'
@@ -485,6 +516,8 @@ export interface FileRouteTypes {
     | '/admin/markets'
     | '/admin/notices'
     | '/admin/register'
+    | '/admin/reports'
+    | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
     | '/courses/$courseId'
@@ -513,6 +546,7 @@ export interface FileRouteTypes {
     | '/settings'
     | '/access'
     | '/age'
+    | '/device'
     | '/forgot-password'
     | '/landing'
     | '/league'
@@ -531,6 +565,8 @@ export interface FileRouteTypes {
     | '/admin/markets'
     | '/admin/notices'
     | '/admin/register'
+    | '/admin/reports'
+    | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
     | '/courses/$courseId'
@@ -560,6 +596,7 @@ export interface RootRouteChildren {
   SettingsRouteRoute: typeof SettingsRouteRouteWithChildren
   AccessRoute: typeof AccessRoute
   AgeRoute: typeof AgeRoute
+  DeviceRoute: typeof DeviceRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   LandingRoute: typeof LandingRoute
   LeagueRoute: typeof LeagueRoute
@@ -611,6 +648,13 @@ declare module '@tanstack/react-router' {
       path: '/age'
       fullPath: '/age'
       preLoaderRoute: typeof AgeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/device': {
+      id: '/device'
+      path: '/device'
+      fullPath: '/device'
+      preLoaderRoute: typeof DeviceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -758,6 +802,20 @@ declare module '@tanstack/react-router' {
       path: '/register'
       fullPath: '/admin/register'
       preLoaderRoute: typeof AdminRegisterRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/sessions': {
+      id: '/admin/sessions'
+      path: '/sessions'
+      fullPath: '/admin/sessions'
+      preLoaderRoute: typeof AdminSessionsRouteImport
       parentRoute: typeof AdminRouteRoute
     }
     '/admin/verifications': {
@@ -920,6 +978,8 @@ interface AdminRouteRouteChildren {
   AdminMarketsRoute: typeof AdminMarketsRoute
   AdminNoticesRoute: typeof AdminNoticesRoute
   AdminRegisterRoute: typeof AdminRegisterRoute
+  AdminReportsRoute: typeof AdminReportsRoute
+  AdminSessionsRoute: typeof AdminSessionsRoute
   AdminVerificationsRoute: typeof AdminVerificationsRoute
   AdminIndexRoute: typeof AdminIndexRoute
   AdminContentIndexRoute: typeof AdminContentIndexRoute
@@ -937,6 +997,8 @@ const AdminRouteRouteChildren: AdminRouteRouteChildren = {
   AdminMarketsRoute: AdminMarketsRoute,
   AdminNoticesRoute: AdminNoticesRoute,
   AdminRegisterRoute: AdminRegisterRoute,
+  AdminReportsRoute: AdminReportsRoute,
+  AdminSessionsRoute: AdminSessionsRoute,
   AdminVerificationsRoute: AdminVerificationsRoute,
   AdminIndexRoute: AdminIndexRoute,
   AdminContentIndexRoute: AdminContentIndexRoute,
@@ -975,6 +1037,7 @@ const rootRouteChildren: RootRouteChildren = {
   SettingsRouteRoute: SettingsRouteRouteWithChildren,
   AccessRoute: AccessRoute,
   AgeRoute: AgeRoute,
+  DeviceRoute: DeviceRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   LandingRoute: LandingRoute,
   LeagueRoute: LeagueRoute,

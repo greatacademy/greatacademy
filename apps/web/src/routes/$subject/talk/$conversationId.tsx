@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { conversationsNote, conversationsQuery } from "../../../components/Conversations.tsx";
 import { Illustration } from "../../../components/Illustration.tsx";
 import { LoadError } from "../../../components/LoadError.tsx";
+import { ReportProblem } from "../../../components/ReportProblem.tsx";
 import { Bar, Button, buttonClass, Card, ErrorNote, Spinner } from "../../../components/ui.tsx";
 import { useI18n } from "../../../lib/i18n.tsx";
 import { conversation } from "../../../lib/rpc.ts";
@@ -141,6 +142,8 @@ function Talk() {
   const shown: readonly Caption[] =
     lines.length > 0 ? lines.map((l, n) => ({ n, speaker: l.speaker === "tutor" ? "tutor" : "learner", text: l.text })) : captions;
   const ended = session?.status === "ended" ? session.reason : reason;
+  // A conversation that ended may be reported, line by line where its transcript was kept.
+  const reportable = phase === "over" && session?.status === "ended" ? sessionId : "";
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
@@ -217,6 +220,9 @@ function Talk() {
                 <div className={`inline-block rounded-xl px-3 py-2 ${c.speaker === "tutor" ? "bg-accent-soft" : "bg-line/50"}`}>
                   {c.text}
                 </div>
+                {reportable && c.speaker === "tutor" && lines.length > 0 && (
+                  <ReportProblem compact place={{ courseId, step: "conversation", sessionId: reportable, index: c.n }} className="ml-1" />
+                )}
               </div>
             ))}
             <div ref={end} />
@@ -245,6 +251,9 @@ function Talk() {
               <Link to="/$subject" params={{ subject }} className={buttonClass("ghost")}>
                 {m.backToLearn}
               </Link>
+              {reportable && lines.length === 0 && (
+                <ReportProblem place={{ courseId, step: "conversation", sessionId: reportable, index: 0 }} className="ml-auto" />
+              )}
             </div>
           )}
         </Card>

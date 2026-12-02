@@ -13,6 +13,7 @@ import { CourseBar } from "./CourseBar.tsx";
 import { LoadError } from "./LoadError.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { CourseDone, PlacementReport, Promoted, StartEarlier, usePromotion } from "./PlacementReport.tsx";
+import { FixedReports } from "./ReportProblem.tsx";
 import { ForecastCard, GoalsCard } from "./SubjectDecisions.tsx";
 import { sameTask, TaskCard } from "./TaskCard.tsx";
 import { Button, Card, ErrorNote, Ring, Spinner } from "./ui.tsx";
@@ -348,6 +349,7 @@ export function LearnDashboard({
       <div className="grid items-start gap-x-6 gap-y-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0 space-y-6">
           {notes}
+          {!guarded && <FixedReports />}
           <Promoted d={d} />
           <PlacementReport d={d} learnerId={learnerId || undefined} />
           <StartEarlier d={d} learnerId={learnerId || undefined} />

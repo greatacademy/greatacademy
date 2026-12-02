@@ -7,6 +7,7 @@ import { useState } from "react";
 import { LessonStep } from "../../../components/LessonStep.tsx";
 import { LoadError } from "../../../components/LoadError.tsx";
 import { Markdown } from "../../../components/Markdown.tsx";
+import { ReportProblem } from "../../../components/ReportProblem.tsx";
 import { Button, buttonClass, Card, Spinner } from "../../../components/ui.tsx";
 import { useI18n } from "../../../lib/i18n.tsx";
 import { learning } from "../../../lib/rpc.ts";
@@ -77,9 +78,17 @@ function Topic() {
         <Markdown source={tx(topic.data.summary)} className="text-muted" />
       </div>
       <Links title={m.buildsOn} subject={subject} topics={topic.data.prerequisites} />
-      {topic.data.knowledgePoints.map((step) => (
-        <LessonStep key={`${exampleSeed}-${step.index}`} step={step} />
-      ))}
+      {topic.data.knowledgePoints.map((step) => {
+        const place = { courseId, topicId, knowledgePoint: step.index, exampleSeed } as const;
+        return (
+          <div key={`${exampleSeed}-${step.index}`} className="space-y-1">
+            <LessonStep step={step} />
+            <div className="flex justify-end">
+              <ReportProblem place={{ ...place, step: "explanation" }} {...(step.example && { example: { ...place, step: "example" } })} />
+            </div>
+          </div>
+        );
+      })}
       <div className="flex justify-end">
         <Button variant="secondary" onClick={() => setExampleSeed((n) => n + 1)}>
           {m.otherExamples}
