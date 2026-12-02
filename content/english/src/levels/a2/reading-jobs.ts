@@ -828,5 +828,106 @@ Many people think that computers will do this job soon. Wang Fang uses translati
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-a-teacher-in-the-mountains",
+      title: ["A Teacher in the Mountains", "山里的老师"],
+      body: `After Zhou Lan finished university, all her friends looked for jobs in big cities. But Zhou Lan had a different plan. She went to teach at a small school in the mountains of Yunnan.
+
+The school is in a village two hours by car from the nearest town. The last part of the road is very narrow, and in the rainy season it is often closed. The school has only forty students and four teachers. Zhou Lan teaches English and music.
+
+Life is simple there. Her room is next to the school. There is no shop in the village, so every Saturday she takes a bus to the town to buy food. In winter, the classrooms are cold, and the children wear their coats in class.
+
+At first, many children were shy, and some had never heard English before. Zhou Lan used songs and games to help them. Now they sing English songs every morning, and they love to talk to her.
+
+Some of her students walk for an hour to get to school. Many of their parents work in faraway cities, so the children live with their grandparents.
+
+"Some days are very hard," Zhou Lan says. "But when a child understands something new and smiles at me, I know why I am here."`,
+      names: ["Zhou", "Lan", "Yunnan"],
+      glossed: ["faraway"],
+      questions: [
+        [
+          ["Where did Zhou Lan go to teach?", "周兰去哪里教书？"],
+          ["A small school in the mountains of Yunnan", "云南山区的一所小学校"],
+          [
+            ["A big school in the city", "城里的一所大学校"],
+            ["A university abroad", "国外的一所大学"],
+          ],
+          ['"She went to teach at a small school in the mountains of Yunnan."', "她去了云南山区的一所小学校教书。"],
+        ],
+        [
+          ["How did Zhou Lan help the shy children learn English?", "周兰怎样帮助害羞的孩子学英语？"],
+          ["She used songs and games", "她用歌曲和游戏"],
+          [
+            ["She gave them long tests", "她给他们做长测验"],
+            ["She took them to the city", "她带他们去城里"],
+          ],
+          ['"Zhou Lan used songs and games to help them."', "周兰用歌曲和游戏帮助他们。"],
+        ],
+        [
+          ["Why do many children live with their grandparents?", "为什么许多孩子和祖父母住在一起？"],
+          ["Their parents work in faraway cities", "他们的父母在遥远的城市工作"],
+          [
+            ["Their parents are teachers", "他们的父母是老师"],
+            ["Their grandparents live next to the school", "他们的祖父母住在学校旁边"],
+          ],
+          [
+            '"Many of their parents work in faraway cities, so the children live with their grandparents."',
+            "他们的许多父母在遥远的城市打工，所以孩子们和祖父母住在一起。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-life-on-the-sea",
+      title: ["A Life on the Sea", "海上的生活"],
+      body: `Lao Chen is a fisherman in a small town on the coast of Fujian. His father and his grandfather were fishermen too.
+
+His day starts very early. At three in the morning, when the town is still asleep, he and two other men take his boat out to sea. They put out long nets and wait. At about eight, they pull the nets in. On a good day, the nets are full of fish, crabs and shrimps. On a bad day, there is almost nothing.
+
+The work is hard and sometimes dangerous. The boat moves up and down on the waves, and the nets are very heavy. When a storm is coming, they must get back to the coast quickly. Lao Chen always checks the weather before he goes out.
+
+In the afternoon, his wife sells the fish at the market. People come early, because they know the fish is very fresh.
+
+Every year, from May to August, nobody is allowed to fish in this part of the sea. This gives young fish time to grow. During these months, Lao Chen fixes his boat and his nets.
+
+"There are not as many fish now as when I was young," he says. "If we take too many, there will be none for our children."`,
+      names: ["Lao", "Chen", "Fujian"],
+      glossed: ["coast", "fishermen", "nets", "crabs", "shrimps"],
+      questions: [
+        [
+          ["When does Lao Chen go out to sea?", "老陈什么时候出海？"],
+          ["At three in the morning", "凌晨三点"],
+          [
+            ["At eight in the morning", "早上八点"],
+            ["In the afternoon", "下午"],
+          ],
+          [
+            '"At three in the morning, when the town is still asleep, he and two other men take his boat out to sea."',
+            "凌晨三点，镇上的人还在睡觉，他和另外两个人就开船出海了。",
+          ],
+        ],
+        [
+          ["Why do people come early to buy his fish?", "人们为什么一早来买他的鱼？"],
+          ["The fish is very fresh", "鱼非常新鲜"],
+          [
+            ["The fish is very cheap", "鱼非常便宜"],
+            ["The market closes at nine", "市场九点关门"],
+          ],
+          ['"People come early, because they know the fish is very fresh."', "人们来得很早，因为他们知道鱼非常新鲜。"],
+        ],
+        [
+          ["Why is nobody allowed to fish from May to August?", "为什么五月到八月不许捕鱼？"],
+          ["To give young fish time to grow", "让小鱼有时间长大"],
+          [
+            ["The weather is too hot", "天气太热"],
+            ["The boats are too old", "船太旧了"],
+          ],
+          [
+            '"Every year, from May to August, nobody is allowed to fish in this part of the sea. This gives young fish time to grow."',
+            "每年五月到八月，这片海域禁止捕鱼，好让小鱼有时间长大。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

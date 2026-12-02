@@ -808,5 +808,97 @@ At about eleven o'clock, I let go of the seat, but I did not tell him. Tom rode 
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-day-without-phones",
+      title: ["A Day Without Phones", "没有手机的一天"],
+      body: `Last Saturday, my mother had an idea. "This weekend, nobody in this house will use a phone, a computer or the TV for one whole day," she said. My brother and I looked at each other. We were not happy.
+
+At eight in the morning, we put all our phones in a box on the kitchen table. My dad put his in too, but he did not look happy.
+
+The morning was very slow. I did not know what to do. I wanted to check messages from my friends.
+
+Then my mother found an old board game in a cupboard. We had not played it for years. At first, we played only because there was nothing else to do. But soon we were laughing and shouting. My dad lost three times, and he was very funny about it.
+
+In the afternoon, we went for a long walk by the river and fed the ducks. In the evening, we cooked dinner together and talked for two hours at the table. My brother told us about a girl he likes at school.
+
+At eight o'clock on Sunday morning, we opened the box. I had forty new messages. But nothing important had happened. "Can we do this again next month?" my brother asked.`,
+      questions: [
+        [
+          ["How did the children feel about the idea at first?", "孩子们一开始对这个主意感觉怎样？"],
+          ["They were not happy", "他们不高兴"],
+          [
+            ["They were very excited", "他们非常兴奋"],
+            ["They did not care", "他们不在乎"],
+          ],
+          ['"My brother and I looked at each other. We were not happy."', "我和弟弟互相看了看，我们不高兴。"],
+        ],
+        [
+          ["What did the family do in the afternoon?", "一家人下午做了什么？"],
+          ["Walked by the river and fed the ducks", "沿着河边散步并喂鸭子"],
+          [
+            ["Played the board game again", "又玩了那个棋盘游戏"],
+            ["Watched a film", "看了一部电影"],
+          ],
+          ['"In the afternoon, we went for a long walk by the river and fed the ducks."', "下午，我们沿着河边散了很久的步，还喂了鸭子。"],
+        ],
+        [
+          ["What did the brother want at the end?", "最后弟弟想要什么？"],
+          ["To do it again next month", "下个月再来一次"],
+          [
+            ["To get a new phone", "买一部新手机"],
+            ["To never do it again", "再也不这样做"],
+          ],
+          ['"Can we do this again next month?" my brother asked.', "弟弟问：“我们下个月能再这样过一天吗？”"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-helping-my-cousin-move",
+      title: ["Helping My Cousin Move", "帮表哥搬家"],
+      body: `Last Saturday, my cousin Kevin moved to a new apartment, and my family went to help him.
+
+We arrived at his old apartment at eight o'clock. There were boxes everywhere. Kevin had packed some things, but not all of them. "I thought I had more time," he said. My mother shook her head and started to pack the kitchen.
+
+My job was the books. Kevin has hundreds of books, and books are very heavy. I put them in small boxes, so they were easier to carry. My dad and Kevin carried the bed, the table and a big sofa down three floors. There was no lift, and the sofa almost did not fit through the door.
+
+At eleven, a small truck came, and we put everything inside. Then we drove across the city to the new apartment. Good news: it had a lift! Bad news: the sofa did not fit in the lift. So we carried it up five floors.
+
+By four o'clock, everything was inside. Kevin ordered pizza for everyone, and we ate it on the floor, because the table was still under the boxes.
+
+Before we left, Kevin gave me a book from his boxes. "Thank you for your help," he said. "Come and visit me any time."`,
+      names: ["Kevin"],
+      questions: [
+        [
+          ["Why were the books packed in small boxes?", "为什么书装在小箱子里？"],
+          ["Books are heavy, so small boxes were easier to carry", "书很重，小箱子好搬"],
+          [
+            ["Kevin did not have big boxes", "凯文没有大箱子"],
+            ["The books were very small", "书很小"],
+          ],
+          ['"I put them in small boxes, so they were easier to carry."', "我把它们装在小箱子里，这样更好搬。"],
+        ],
+        [
+          ["What was the problem with the sofa in the new building?", "新楼里沙发有什么问题？"],
+          ["It did not fit in the lift", "电梯装不下它"],
+          [
+            ["It was broken", "它坏了"],
+            ["It was too small", "它太小了"],
+          ],
+          [
+            '"Bad news: the sofa did not fit in the lift. So we carried it up five floors."',
+            "坏消息是：沙发进不了电梯，所以我们把它抬上了五楼。",
+          ],
+        ],
+        [
+          ["Why did they eat pizza on the floor?", "他们为什么坐在地上吃披萨？"],
+          ["The table was under the boxes", "桌子被箱子压着"],
+          [
+            ["There were no chairs in the city", "城里没有椅子"],
+            ["Kevin likes eating on the floor", "凯文喜欢坐在地上吃饭"],
+          ],
+          ['"We ate it on the floor, because the table was still under the boxes."', "我们坐在地上吃，因为桌子还被一堆箱子压着。"],
+        ],
+      ],
+    }),
   ],
 };

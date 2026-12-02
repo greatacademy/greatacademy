@@ -830,5 +830,97 @@ You do not need to do all your exercise at one time. Ten minutes in the morning,
         ],
       ],
     }),
+    passage({
+      id: "a2-health-take-care-of-your-ears",
+      title: ["Take Care of Your Ears", "保护你的耳朵"],
+      body: `We use our ears all day long, to talk with friends, listen to music and hear danger, like a car behind us. But many people do not take care of them.
+
+Inside your ear, there are thousands of very small hairs. When sound comes into your ear, these hairs move and send messages to your brain. Very loud sounds can hurt these hairs. If they are hurt too much or too often, they cannot grow back. Then you lose some of your hearing forever.
+
+How loud is too loud? But loud music, very busy roads and some machines can be dangerous if you hear them for a long time. Many young people listen to music in their ears for hours every day, often very loudly.
+
+Here is a simple rule. If someone one meter away cannot hear you when you speak in a normal voice, the music is too loud. Doctors also say you should not listen at more than about sixty percent of the top level, and you should give your ears a rest after an hour.
+
+If you go to a concert, do not stand next to the big speakers. And if your ears ring after a loud noise, it means they need a rest.`,
+      glossed: ["hairs", "speakers"],
+      questions: [
+        [
+          ["What happens to the small hairs in your ear when they are hurt too often?", "耳朵里的细毛常常受伤会怎样？"],
+          ["They cannot grow back", "它们不能再长出来"],
+          [
+            ["They grow longer", "它们会长得更长"],
+            ["They move to the brain", "它们会移到大脑"],
+          ],
+          ['"If they are hurt too much or too often, they cannot grow back."', "如果它们受伤太重或太频繁，就不能再长出来。"],
+        ],
+        [
+          ["How can you tell if your music is too loud?", "怎样判断音乐太响了？"],
+          ["Someone one meter away cannot hear your normal voice", "一米外的人听不见你正常说话"],
+          [
+            ["The music makes you want to dance", "音乐让你想跳舞"],
+            ["Your phone battery goes down quickly", "手机电量下降得很快"],
+          ],
+          [
+            '"If someone one meter away cannot hear you when you speak in a normal voice, the music is too loud."',
+            "如果一米外的人听不见你正常说话，那音乐就太响了。",
+          ],
+        ],
+        [
+          ["What does it mean if your ears ring after a loud noise?", "很响的声音后耳朵嗡嗡响说明什么？"],
+          ["Your ears need a rest", "耳朵需要休息"],
+          [
+            ["Your ears are very healthy", "耳朵非常健康"],
+            ["You need to clean your ears", "你需要清洁耳朵"],
+          ],
+          ['"And if your ears ring after a loud noise, it means they need a rest."', "如果很响的声音后耳朵嗡嗡响，说明它们需要休息了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-keeping-cool-on-hot-days",
+      title: ["Keeping Cool on Hot Days", "炎热天气如何保持凉爽"],
+      body: `In many places, summers are getting hotter. Very hot weather can be dangerous, especially for babies, old people and people who work or play sports outside.
+
+Our bodies need to stay at about thirty-seven degrees. When it is hot, we lose water through our skin, and this helps us to cool down. But if we lose too much water and do not drink enough, the body gets too hot. A person may get a bad headache, feel weak or sick, or even fall down. This can be very serious.
+
+Here are some ways to stay safe. First, drink water often, even when you are not thirsty. Sweet drinks are not as good. Second, wear light clothes in light colors. Dark colors take in more heat. Third, try to stay inside in the hottest part of the day, from about noon to four o'clock. If you go out, wear a hat.
+
+At home, close the curtains during the day to keep the sun out, and open the windows at night when the air is cooler. A cool shower can also help.
+
+Never leave a child or a pet in a car on a hot day, not even for a few minutes. A car can become very hot inside very quickly.`,
+      glossed: ["curtains"],
+      questions: [
+        [
+          ["Who is very hot weather especially dangerous for?", "酷热天气对谁特别危险？"],
+          ["Babies, old people and people who work or play sports outside", "婴儿、老人和在户外工作或运动的人"],
+          [
+            ["Only teenagers", "只有青少年"],
+            ["People who live near the sea", "住在海边的人"],
+          ],
+          [
+            '"Very hot weather can be dangerous, especially for babies, old people and people who work or play sports outside."',
+            "它还可能有危险，尤其是对婴儿、老人和在户外工作或运动的人。",
+          ],
+        ],
+        [
+          ["Why should you wear clothes in light colors?", "为什么要穿浅色衣服？"],
+          ["Dark colors take in more heat", "深色吸收更多热量"],
+          [
+            ["Light colors are cheaper", "浅色更便宜"],
+            ["Light colors keep you dry", "浅色让你保持干燥"],
+          ],
+          ['"Second, wear light clothes in light colors. Dark colors take in more heat."', "第二，穿浅色的轻薄衣服，深色会吸收更多热量。"],
+        ],
+        [
+          ["When should you open the windows?", "什么时候应该开窗？"],
+          ["At night when the air is cooler", "晚上空气凉一些的时候"],
+          [
+            ["In the middle of the day", "正午"],
+            ["Never", "永远不要"],
+          ],
+          ['"Open the windows at night when the air is cooler."', "晚上空气凉一些时把窗户打开。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -827,5 +827,105 @@ Grandma almost cried. "This is the best present I have ever had," she said.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-walking-dogs-for-money",
+      title: ["Walking Dogs for Money", "遛狗赚钱"],
+      body: `Emma is fifteen, and she wanted to save money for a summer music camp. The camp cost three hundred dollars. Her parents said they could pay half, but she had to find the other half.
+
+Emma loves animals, so she had an idea. Many people in her street work all day, and their dogs stay at home alone. So she made a small poster: "Dog walking after school. Five dollars for thirty minutes." She put it on the board at the supermarket.
+
+At first, nobody called. Then, after a week, Mrs. Hill called. She had a big, friendly dog called Max. Emma walked Max every day after school. Mrs. Hill was happy, and she told her friends. Soon Emma was walking four dogs a week.
+
+The job was not always easy. One day it rained hard, and Emma came home wet. Another day, a small dog ran after a cat, and Emma had to run fast too.
+
+Emma wrote everything in a notebook: which dog, which day and how much money. Every Sunday, she put her money in the bank.
+
+After three months, she had one hundred and sixty dollars. It was more than she needed. She paid for the camp and still had some money left.`,
+      names: ["Emma", "Hill", "Max"],
+      glossed: ["poster"],
+      questions: [
+        [
+          ["How much money did Emma need to find herself?", "艾玛自己需要挣多少钱？"],
+          ["Half of three hundred dollars", "三百美元的一半"],
+          [
+            ["Three hundred dollars", "三百美元"],
+            ["Five dollars", "五美元"],
+          ],
+          ['"Her parents said they could pay half, but she had to find the other half."', "她父母说可以付一半，但另一半她得自己想办法。"],
+        ],
+        [
+          ["How did more people learn about her job?", "更多的人是怎样知道她这份工作的？"],
+          ["Mrs. Hill told her friends", "希尔太太告诉了她的朋友"],
+          [
+            ["Emma called every house", "艾玛给每户人家打电话"],
+            ["Max ran to other houses", "麦克斯跑到别人家去了"],
+          ],
+          ['"Mrs. Hill was happy, and she told her friends."', "希尔太太很满意，就告诉了她的朋友们。"],
+        ],
+        [
+          ["What did Emma write in her notebook?", "艾玛在笔记本上记了什么？"],
+          ["Which dog, which day and how much money", "哪只狗、哪天、多少钱"],
+          [
+            ["The names of her teachers", "老师们的名字"],
+            ["The songs for the music camp", "音乐营的歌"],
+          ],
+          [
+            '"Emma wrote everything in a notebook: which dog, which day and how much money."',
+            "艾玛把一切都记在笔记本上：哪只狗、哪天、挣了多少钱。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-the-second-hand-shop",
+      title: ["The Second-Hand Shop", "二手商店"],
+      body: `Lily needed a jacket for the winter. In the shopping center, the jackets she liked cost more than eight hundred yuan. She only had two hundred.
+
+"Let us try the second-hand shop," her aunt said. Lily was not sure. "Clothes that other people wore? That sounds dirty." But her aunt smiled and took her there anyway.
+
+The shop was bigger than Lily expected, and it was clean and bright. The clothes were washed and hung neatly by size and color.
+
+After half an hour, Lily found a dark blue jacket. It was warm and almost new, and it was from a good brand. The price was one hundred and twenty yuan. In a normal shop, it cost six times more.
+
+The woman at the counter told them about the shop. People give things they do not need any more, and the shop sells them. Some of the money goes to help poor families.
+
+Lily learned that buying second-hand is also good for the planet. Making new clothes uses a lot of water and energy. When we use old things again, we make less rubbish.
+
+With the money she saved, Lily bought two books and a scarf. Now, before she buys anything new, she checks the second-hand shop first.`,
+      names: ["Lily"],
+      glossed: ["second-hand", "yuan", "neatly", "brand", "counter"],
+      questions: [
+        [
+          ["How much money did Lily have?", "莉莉有多少钱？"],
+          ["Two hundred yuan", "两百元"],
+          [
+            ["Eight hundred yuan", "八百元"],
+            ["One hundred and twenty yuan", "一百二十元"],
+          ],
+          ['"She only had two hundred."', "她只有两百元。"],
+        ],
+        [
+          ["What did Lily think of second-hand clothes at first?", "莉莉一开始怎样看待二手衣服？"],
+          ["She thought they sounded dirty", "她觉得听起来很脏"],
+          [
+            ["She loved them", "她很喜欢"],
+            ["She thought they were too expensive", "她觉得太贵"],
+          ],
+          ['"Clothes that other people wore? That sounds dirty."', "别人穿过的衣服？听起来很脏。"],
+        ],
+        [
+          ["Why is buying second-hand good for the planet?", "为什么买二手东西对地球有好处？"],
+          ["We make less rubbish and save water and energy", "我们产生更少垃圾，节约水和能源"],
+          [
+            ["Second-hand shops use no electricity", "二手店不用电"],
+            ["Old clothes are warmer", "旧衣服更暖和"],
+          ],
+          [
+            '"Making new clothes uses a lot of water and energy. When we use old things again, we make less rubbish."',
+            "做新衣服要用大量的水和能源，旧物再利用就能减少垃圾。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

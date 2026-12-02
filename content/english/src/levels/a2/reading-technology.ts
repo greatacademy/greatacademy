@@ -842,5 +842,108 @@ Before you fly a drone, always check the rules where you live.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-maps-on-your-phone-work",
+      title: ["How Maps on Your Phone Work", "手机地图是怎样工作的"],
+      body: `Today, many people never get lost. They open a map on their phone, and a little blue dot shows exactly where they are. But how does the phone know?
+
+The answer is high up in space. About twenty thousand kilometers above the Earth, there are many satellites going around our planet. The American one, called GPS, has about thirty of them. China has its own too, called BeiDou.
+
+Each satellite sends out signals all the time. Each signal says, "I am here, and this is the time now." Your phone listens for these signals. Some satellites are nearer to you than others. So their signals take different times to arrive. Your phone uses this to work out how far away each satellite is.
+
+With signals from at least four satellites, the phone can find your place on Earth.
+
+The phone then puts your place on a map. It can also find the fastest road, tell you when to turn and even warn you about traffic.
+
+Inside some big shopping centers or under the ground, the signals are weak. That is why your blue dot sometimes jumps around.
+
+Before this, people used paper maps and asked other people the way.`,
+      names: ["GPS", "BeiDou", "Earth"],
+      glossed: ["satellites", "satellite", "signals", "signal", "dot"],
+      questions: [
+        [
+          ["Where are the satellites?", "卫星在哪里？"],
+          ["About twenty thousand kilometers above the Earth", "地球上空大约两万公里处"],
+          [
+            ["On top of tall buildings", "在高楼顶上"],
+            ["Inside your phone", "在你的手机里"],
+          ],
+          [
+            '"About twenty thousand kilometers above the Earth, there are many satellites going around our planet."',
+            "在地球上空大约两万公里处，有许多卫星绕着地球转。",
+          ],
+        ],
+        [
+          ["How many satellites does a phone need to find your place?", "手机需要几颗卫星才能找到你的位置？"],
+          ["At least four", "至少四颗"],
+          [
+            ["Only one", "只要一颗"],
+            ["About thirty", "大约三十颗"],
+          ],
+          [
+            '"With signals from at least four satellites, the phone can find your place on Earth."',
+            "有了至少四颗卫星的信号，手机就能找到你在地球上的位置。",
+          ],
+        ],
+        [
+          ["Why does the blue dot sometimes jump around?", "蓝点为什么有时会乱跳？"],
+          ["The signals are weak in some places", "在某些地方信号很弱"],
+          [
+            ["The map is too old", "地图太旧了"],
+            ["The phone battery is low", "手机快没电了"],
+          ],
+          ['"Inside some big shopping centers or under the ground, the signals are weak."', "在一些大商场里或地下，信号很弱。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-printing-in-three-dimensions",
+      title: ["Printing Things You Can Hold", "打印出能拿在手里的东西"],
+      body: `Most printers print on paper. But some printers are different. It can make real things that you can hold in your hand, like a cup, a toy or a part for a machine.
+
+How does it work? First, someone makes a design of the object on a computer. Then the computer cuts the design into hundreds of very thin layers, like the pages of a book. The printer makes the object one layer at a time. Usually, it melts plastic and puts it down in very thin lines, a little like toothpaste coming out of a tube. Each layer goes on top of the last one, and the plastic quickly becomes hard again. A small toy can take an hour. A bigger object can take a whole day.
+
+These printers are used in many ways. Doctors use them to make new teeth and special parts for people who have lost an arm or a leg. These parts can fit each person perfectly. Engineers use them to test new ideas quickly. Some companies have even printed small houses with special concrete.
+
+At school, students can design and print their own things.
+
+The first printer like this was made more than forty years ago. Today, a small one costs about the same as a phone.`,
+      glossed: ["printer", "printers", "design", "object", "layers", "layer", "toothpaste", "tube", "engineers", "concrete"],
+      questions: [
+        [
+          ["What can these printers make?", "这种打印机能做出什么？"],
+          ["Real things you can hold, like a cup or a toy", "能拿在手里的真实物品，比如杯子或玩具"],
+          [
+            ["Only pictures on paper", "只有纸上的图片"],
+            ["Only food", "只有食物"],
+          ],
+          [
+            '"It can make real things that you can hold in your hand, like a cup, a toy or a part for a machine."',
+            "它能做出能拿在手里的真实物品，比如杯子、玩具或机器零件。",
+          ],
+        ],
+        [
+          ["How does the printer make an object?", "打印机怎样做出物品？"],
+          ["One thin layer at a time", "一次做一薄层"],
+          [
+            ["All at once in one second", "一秒钟一下子做完"],
+            ["By cutting a big piece of wood", "通过切割一大块木头"],
+          ],
+          ['"The printer makes the object one layer at a time."', "打印机一次做一层。"],
+        ],
+        [
+          ["How do doctors use these printers?", "医生怎样使用这种打印机？"],
+          ["To make new teeth and special parts for people", "为人们制作新牙齿和特殊部件"],
+          [
+            ["To print medicine", "打印药品"],
+            ["To print hospital beds", "打印病床"],
+          ],
+          [
+            '"Doctors use them to make new teeth and special parts for people who have lost an arm or a leg."',
+            "医生用它们制作新牙齿，并给失去手臂或腿的人做特殊部件。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

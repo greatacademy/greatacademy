@@ -836,5 +836,106 @@ If you go, wear very warm clothes, two pairs of socks and a good hat. And keep y
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-holi-the-festival-of-colors",
+      title: ["Holi, the Festival of Colors", "洒红节"],
+      body: `Holi is a festival in India and Nepal. It takes place every spring, usually in March, when the full moon comes. People call it the festival of colors. When you see it, you will know why.
+
+At Holi, people say goodbye to winter and hello to spring. It is also about good winning over bad. On the evening before Holi, people make big fires outside, sing and dance around them.
+
+The next morning, the fun begins. People go out into the streets in old white clothes. They carry bags of powder in bright colors: pink, yellow, green, blue and red. Then they throw the powder at each other! They also use water guns and buckets of colored water. Nobody is safe. Soon everyone is covered in color from head to feet: children, parents, friends and strangers.
+
+During Holi, people forget their problems for a day. Rich and poor, young and old, everyone plays together. It is also a time to forgive people and make friends again.
+
+In the afternoon, people wash, put on clean clothes and visit friends and family. They share special sweet drinks and snacks.
+
+Today, people also enjoy Holi in many other countries. But be careful: the color can stay on your skin and hair for days!`,
+      names: ["Holi", "Nepal"],
+      glossed: ["powder", "buckets", "colored", "forgive"],
+      questions: [
+        [
+          ["When does Holi usually take place?", "洒红节通常在什么时候？"],
+          ["In spring, usually in March", "春天，通常在三月"],
+          [
+            ["In winter, usually in December", "冬天，通常在十二月"],
+            ["In summer, usually in July", "夏天，通常在七月"],
+          ],
+          ['"It takes place every spring, usually in March, when the full moon comes."', "它每年春天举行，通常在三月月圆时。"],
+        ],
+        [
+          ["What do people throw at each other during Holi?", "洒红节时人们互相扔什么？"],
+          ["Powder in bright colors", "鲜艳的彩粉"],
+          [
+            ["Flowers and fruit", "鲜花和水果"],
+            ["Snow", "雪"],
+          ],
+          [
+            '"They carry bags of powder in bright colors ... Then they throw the powder at each other!"',
+            "他们带着一袋袋鲜艳的彩粉……然后互相抛洒！",
+          ],
+        ],
+        [
+          ["Why do people wear old white clothes?", "人们为什么穿旧的白衣服？"],
+          ["They will soon be covered in color", "衣服很快会被染满颜色"],
+          [
+            ["White is the color of winter", "白色是冬天的颜色"],
+            ["It is very hot in March", "三月非常热"],
+          ],
+          [
+            '"Soon everyone is covered in color from head to feet: children, parents, friends and strangers."',
+            "很快每个人都从头到脚沾满了颜色：孩子、父母、朋友和陌生人。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-qixi-a-festival-of-love",
+      title: ["Qixi, a Festival of Love", "七夕"],
+      body: `Qixi is a Chinese festival on the seventh day of the seventh month of the Chinese calendar. It usually comes in August. Today, many people call it the Chinese day of love, but it has a very old story.
+
+Long ago, a poor young man looked after cows. One day, he met a beautiful young woman from the sky. She was a goddess who made beautiful cloth. They fell in love, got married and had two children.
+
+But the queen of the sky was very angry. She took the young woman back to the sky. The young man followed her with the children. When he almost reached her, the queen drew a wide river of stars across the sky between them. That river is the Milky Way.
+
+Once a year, on the seventh day of the seventh month, thousands of birds fly up into the sky and make a bridge across the river with their bodies. Then the two lovers can meet on the bridge for one night.
+
+On a clear Qixi night, you can see two bright stars on each side of the Milky Way. People say these are the two lovers.
+
+Today, young people give each other flowers and chocolate, and many couples go out for dinner.`,
+      names: ["Qixi", "Milky", "Way"],
+      glossed: ["calendar", "goddess", "cloth", "lovers", "couples"],
+      questions: [
+        [
+          ["When does Qixi usually come?", "七夕通常在什么时候？"],
+          ["In August", "八月"],
+          [
+            ["In February", "二月"],
+            ["In December", "十二月"],
+          ],
+          ['"It usually comes in August."', "它通常在八月。"],
+        ],
+        [
+          ["What did the queen of the sky do to keep them apart?", "天上的王母怎样把他们分开？"],
+          ["She drew a river of stars between them", "她在他们之间划出一条星河"],
+          [
+            ["She built a high wall", "她建了一堵高墙"],
+            ["She sent the young man to the sea", "她把年轻人送到海边"],
+          ],
+          ['"The queen drew a wide river of stars across the sky between them."', "王母在天上划出一条宽宽的星河，把他们隔开。"],
+        ],
+        [
+          ["How do the two lovers meet once a year?", "两个恋人每年怎样相会？"],
+          ["Birds make a bridge across the river of stars", "鸟儿在星河上搭起一座桥"],
+          [
+            ["They take a boat across the river", "他们坐船过河"],
+            ["The young man flies to the moon", "年轻人飞到月亮上"],
+          ],
+          [
+            '"Thousands of birds fly up into the sky and make a bridge across the river with their bodies."',
+            "成千上万只鸟飞上天空，用身体在河上搭起一座桥。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

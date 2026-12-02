@@ -841,5 +841,104 @@ When she woke up, it was light outside. The train was already near Shanghai. She
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-boat-on-the-li-river",
+      title: ["A Boat on the Li River", "漓江上的船"],
+      body: `Last October, Sun Mei and her parents went to Guilin, in the south of China.
+
+On the second day, they took a boat on the Li River from Guilin to a small town called Yangshuo. The trip took about four hours. The river was clear and green, and on both sides there were strange, tall hills. Some looked like animals. One looked like an elephant drinking water. The guide told them stories about the names of the hills.
+
+At one place, the guide asked everyone to take out a twenty yuan note. "Look at the picture on the back," he said. Sun Mei looked. Then she looked up at the river. The picture on the money showed the same hills in front of her! Everyone on the boat laughed and took photos with their money.
+
+They also saw farmers working in the rice fields and a man catching fish from a small boat made of bamboo, with two birds that helped him.
+
+In Yangshuo, they stayed in a small hotel and got bikes the next day. They rode through the fields between the hills.
+
+"This is like a picture," Sun Mei said. Her father smiled. "In Guilin, the pictures are real."`,
+      names: ["Sun", "Mei", "Guilin", "Yangshuo", "Li"],
+      glossed: ["yuan", "bamboo"],
+      questions: [
+        [
+          ["How long did the boat trip take?", "船程用了多长时间？"],
+          ["About four hours", "大约四个小时"],
+          [
+            ["About one hour", "大约一个小时"],
+            ["Two days", "两天"],
+          ],
+          ['"The trip took about four hours."', "这趟旅程大约用了四个小时。"],
+        ],
+        [
+          ["What is on the back of the twenty yuan note?", "二十元纸币背面印的是什么？"],
+          ["The hills by the Li River", "漓江边的山"],
+          [
+            ["An elephant drinking water", "一头喝水的大象"],
+            ["A man on a bike", "一个骑自行车的人"],
+          ],
+          ['"The picture on the money showed the same hills in front of her!"', "钱上的图案就是她眼前的这些山！"],
+        ],
+        [
+          ["What did they do the next day in Yangshuo?", "第二天他们在阳朔做了什么？"],
+          ["They rode bikes through the fields", "他们骑车穿过田野"],
+          [
+            ["They took another boat", "他们又坐了一趟船"],
+            ["They went fishing with birds", "他们带着鸟去打鱼"],
+          ],
+          ['"In Yangshuo, they stayed in a small hotel and got bikes the next day."', "在阳朔，他们住在一家小旅馆，第二天租了自行车。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-how-to-be-a-good-tourist",
+      title: ["How to Be a Good Tourist", "如何做个好游客"],
+      body: `Every year, more than one billion people travel to other countries. Traveling is a wonderful way to learn about the world. But tourists can also cause problems for the places they visit. Here are some ways to be a good tourist.
+
+First, learn a little about the place before you go. Find out about the rules and customs there. In some countries, you must take off your shoes before you go into a house or a temple. In others, you should cover your arms and legs in religious places.
+
+Second, learn a few words of the language, like "hello", "please" and "thank you". People are usually very happy when you try, even if they make mistakes.
+
+Third, take care of the place. Do not leave rubbish, do not write your name on old walls, and do not take stones or plants home. If everyone takes a small piece, soon there will be nothing left.
+
+Fourth, ask before you take a photo of someone.
+
+Fifth, try to spend your money in small local shops and restaurants. This helps the people who live there.
+
+Finally, be patient. Things may be different from home. The bus may be late, or the food may be strange. That is part of the fun!`,
+      glossed: ["billion", "customs", "temple", "religious", "local"],
+      questions: [
+        [
+          ["What should you do before you go to a new place?", "去一个新地方之前应该做什么？"],
+          ["Learn a little about its rules and customs", "了解一点当地的规矩和习俗"],
+          [
+            ["Buy lots of new clothes", "买很多新衣服"],
+            ["Tell everyone your plans online", "在网上告诉所有人你的计划"],
+          ],
+          [
+            '"First, learn a little about the place before you go. Find out about the rules and customs there."',
+            "第一，出发前了解一下那个地方，弄清当地的规矩和习俗。",
+          ],
+        ],
+        [
+          ["Why should you not take stones or plants home?", "为什么不应该把石头或植物带回家？"],
+          ["If everyone takes a piece, soon there will be nothing left", "如果每人拿一点，很快就什么都不剩了"],
+          [
+            ["They are too heavy for planes", "它们对飞机来说太重了"],
+            ["They will die at home", "它们在家里会死"],
+          ],
+          ['"If everyone takes a small piece, soon there will be nothing left."', "如果每个人都拿走一小块，很快就什么都不剩了。"],
+        ],
+        [
+          ["Why is it good to spend money in small local shops?", "为什么在当地小店花钱好？"],
+          ["It helps the people who live there", "这能帮助当地人"],
+          [
+            ["The things there are always cheaper", "那里的东西总是更便宜"],
+            ["Big shops do not take cards", "大商店不收银行卡"],
+          ],
+          [
+            '"Fifth, try to spend your money in small local shops and restaurants. This helps the people who live there."',
+            "第五，尽量在当地的小店和餐馆消费，这能帮助住在那里的人。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

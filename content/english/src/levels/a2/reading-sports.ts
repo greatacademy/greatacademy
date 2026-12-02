@@ -838,5 +838,98 @@ The athletes train just as hard as Olympic athletes. Their message to the world 
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-world-loves-football",
+      title: ["The World Loves Football", "全世界都爱足球"],
+      body: `Football is the most popular sport in the world. Huge numbers of people watch it and play it in more than two hundred countries. In America, people call it soccer.
+
+Why do so many people love it? One reason is that it is easy to start. You do not need expensive things. You only need a ball, and even that can be made of old paper or plastic bags. Children play it on streets, beaches and in fields everywhere.
+
+The rules are also simple. Two teams of eleven players try to kick the ball into the goal of the other team. Only one player in each team, the goalkeeper, can touch the ball with their hands.
+
+The modern rules of football were written in England in 1863. But people played games with a ball and their feet much earlier. In China, more than two thousand years ago, people played a game called cuju.
+
+The biggest football event is the World Cup. It takes place every four years, and the first one was in Uruguay in 1930. Brazil has won it more times than any other country: five times.
+
+Football can bring people together. When their country plays, strangers in the street cheer and sing together, even if they speak different languages.`,
+      names: ["Uruguay", "Brazil", "cuju"],
+      glossed: ["soccer", "goalkeeper"],
+      questions: [
+        [
+          ["What do you need to start playing football?", "开始踢足球需要什么？"],
+          ["Only a ball", "只要一个球"],
+          [
+            ["Expensive shoes and clothes", "昂贵的鞋子和衣服"],
+            ["A big stadium", "一个大体育场"],
+          ],
+          ['"You do not need expensive things. You only need a ball."', "你不需要昂贵的东西，只需要一个球。"],
+        ],
+        [
+          ["Who can touch the ball with their hands?", "谁能用手碰球？"],
+          ["Only the goalkeeper", "只有守门员"],
+          [
+            ["Every player", "每个队员"],
+            ["Nobody", "没人能"],
+          ],
+          [
+            '"Only one player in each team, the goalkeeper, can touch the ball with their hands."',
+            "每队只有一名队员，也就是守门员，可以用手碰球。",
+          ],
+        ],
+        [
+          ["Which country has won the World Cup the most times?", "哪个国家赢得世界杯的次数最多？"],
+          ["Brazil", "巴西"],
+          [
+            ["Uruguay", "乌拉圭"],
+            ["England", "英格兰"],
+          ],
+          ['"Brazil has won it more times than any other country: five times."', "巴西赢得世界杯的次数比任何国家都多，一共五次。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-story-of-kung-fu",
+      title: ["The Story of Kung Fu", "功夫的故事"],
+      body: `Kung fu is the name that many people around the world use for Chinese fighting arts. In Chinese, it is often called wushu. There are hundreds of different styles. Some are fast and strong. Others, like tai chi, are slow and soft.
+
+The most famous place for kung fu is the Shaolin Temple in Henan. It was built about one thousand five hundred years ago. The people who lived there spent many hours every day sitting still and thinking. To keep their bodies strong, they began to practice exercises. Over many years, these exercises became Shaolin kung fu. Today, the temple is visited by millions of people.
+
+Kung fu became famous around the world through films about fifty years ago. Bruce Lee and, later, Jackie Chan made millions of people want to learn it.
+
+But kung fu is not only about fighting. Teachers say that it is about controlling your body and your mind. Students learn to be patient, to work hard and to respect others. A good student never uses kung fu to hurt people without a reason.
+
+Learning kung fu takes a long time. Students practice the same moves again and again, for months or years.`,
+      names: ["Shaolin", "Henan", "Bruce", "Lee", "Jackie", "Chan", "wushu"],
+      glossed: ["kung", "fu", "tai", "chi", "temple"],
+      questions: [
+        [
+          ["What are two kinds of kung fu styles?", "功夫有哪两类风格？"],
+          ["Fast and strong, or slow and soft like tai chi", "快而有力的，或像太极那样慢而柔的"],
+          [
+            ["Only fast and strong styles", "只有快而有力的风格"],
+            ["Styles with balls and nets", "用球和网的风格"],
+          ],
+          ['"Some are fast and strong. Others, like tai chi, are slow and soft."', "有的快而有力，有的像太极一样慢而柔。"],
+        ],
+        [
+          ["Why did the people at the Shaolin Temple begin to practice exercises?", "少林寺里的人为什么开始练功？"],
+          ["To keep their bodies strong", "为了保持身体强壮"],
+          [
+            ["To win prizes in films", "为了在电影里得奖"],
+            ["To fight other countries", "为了和别的国家打仗"],
+          ],
+          ['"To keep their bodies strong, they began to practice exercises."', "为了保持身体强壮，他们开始练功。"],
+        ],
+        [
+          ["What do teachers say kung fu is about?", "老师们说功夫的意义是什么？"],
+          ["Controlling your body and your mind", "控制自己的身体和心"],
+          [
+            ["Hurting other people", "伤害别人"],
+            ["Becoming famous in films", "在电影里成名"],
+          ],
+          ['"Teachers say that it is about controlling your body and your mind."', "老师们说，功夫在于控制自己的身体和心。"],
+        ],
+      ],
+    }),
   ],
 };

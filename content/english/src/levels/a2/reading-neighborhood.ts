@@ -853,5 +853,108 @@ One night, the box was almost empty. Mr. Zhao was worried. But the next morning,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-week-the-lift-broke",
+      title: ["The Week the Lift Broke", "电梯坏了的那一周"],
+      body: `Our building has eighteen floors, and we live on the fifteenth. Last Monday morning, there was a sign on the lift: "Out of order. We are sorry." A part had to come from another city, so the lift would not work for a week.
+
+For young people, the stairs were just good exercise. But for some neighbors, it was a real problem. Old Mrs. Wang lives on the twelfth floor, and she has a bad leg. Mr. and Mrs. Gao on the tenth floor had a baby only two months old.
+
+On the first evening, my father knocked on doors. He wrote a list of everyone who needed help. Then the young people in the building made a plan. Every day after school, my friend Leo and I carried bags of shopping up the stairs for Mrs. Wang. A student on the ninth floor helped the Gao family carry things for the baby. Someone else took out the rubbish.
+
+Mrs. Wang could not go out all week, so we visited her every afternoon. She made us tea and told us about the city when she was young.
+
+On Saturday, the lift worked again. That evening, Mrs. Wang left a big plate of cakes in it, with a note: "For all my neighbors. Thank you."`,
+      names: ["Wang", "Gao", "Leo"],
+      questions: [
+        [
+          ["Why did the lift not work for a week?", "电梯为什么一周都不能用？"],
+          ["A part had to come from another city", "零件要从另一座城市运来"],
+          [
+            ["Nobody knew how to fix it", "没人会修"],
+            ["There was no power in the building", "楼里停电了"],
+          ],
+          [
+            '"A part had to come from another city, so the lift would not work for a week."',
+            "一个零件要从别的城市运来，所以电梯一周都不能用。",
+          ],
+        ],
+        [
+          ["What did the writer and Leo do for Mrs. Wang?", "作者和利奥为王奶奶做了什么？"],
+          ["Carried her shopping up the stairs", "帮她把买的东西搬上楼"],
+          [
+            ["Took her to the hospital", "带她去医院"],
+            ["Fixed the lift", "修好了电梯"],
+          ],
+          [
+            '"Every day after school, my friend Leo and I carried bags of shopping up the stairs for Mrs. Wang."',
+            "每天放学后，我和朋友利奥帮王奶奶把一袋袋买的东西搬上楼。",
+          ],
+        ],
+        [
+          ["What did Mrs. Wang leave in the lift?", "王奶奶在电梯里留下了什么？"],
+          ["A plate of cakes and a thank-you note", "一盘蛋糕和一张感谢纸条"],
+          [
+            ["Some flowers", "一些花"],
+            ["A bag of shopping", "一袋买的东西"],
+          ],
+          [
+            "\"Mrs. Wang left a big plate of cakes in it, with a note: 'For all my neighbors. Thank you.'\"",
+            "王奶奶在电梯里放了一大盘蛋糕，附上纸条：“送给所有邻居，谢谢你们。”",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-corner-shop",
+      title: ["The Corner Shop", "街角小店"],
+      body: `On the corner of our street, there is a small shop. It sells everything: milk, bread, rice, batteries, pens and even birthday cards. The owner, Mr. Sun, has run it for thirty years.
+
+Mr. Sun knows everyone in the street. He knows that Mrs. Fang likes one kind of tea and that the boy at number six loves orange ice cream. When old Mr. Ma cannot walk to the shop, Mr. Sun takes his shopping to his door.
+
+The shop is also a place for news. People stop to talk to Mr. Sun and to each other. If you lose your keys, you can ask at the shop.
+
+Last month, there was bad news. A big supermarket opened near the station, and not as many people came to the shop. Mr. Sun told us that he might have to close.
+
+The neighbors had a meeting. "We cannot lose our shop," everyone agreed. So people made a plan. They decided to buy their milk, bread and fruit from Mr. Sun every week, not from the supermarket. Some young people helped him to sell things online too.
+
+Now the shop is busy again. Mr. Sun has a new sign above the door. It says, "Thank you, neighbors. This shop is yours too."`,
+      names: ["Sun", "Fang", "Ma"],
+      questions: [
+        [
+          ["How long has Mr. Sun run the shop?", "孙先生经营这家店多久了？"],
+          ["Thirty years", "三十年"],
+          [
+            ["Three years", "三年"],
+            ["Thirteen years", "十三年"],
+          ],
+          ['"The owner, Mr. Sun, has run it for thirty years."', "店主孙先生已经经营它三十年了。"],
+        ],
+        [
+          ["Why did fewer people come to the shop?", "为什么来小店的人变少了？"],
+          ["A big supermarket opened near the station", "车站附近开了一家大超市"],
+          [
+            ["Mr. Sun was often ill", "孙先生经常生病"],
+            ["The shop sold only milk", "小店只卖牛奶"],
+          ],
+          [
+            '"A big supermarket opened near the station, and not as many people came to the shop."',
+            "车站附近开了一家大超市，来小店的人就少了。",
+          ],
+        ],
+        [
+          ["What did the neighbors decide to do?", "邻居们决定做什么？"],
+          ["Buy their milk, bread and fruit from Mr. Sun every week", "每周在孙先生的店里买牛奶、面包和水果"],
+          [
+            ["Close the supermarket", "关掉超市"],
+            ["Open a new shop", "开一家新店"],
+          ],
+          [
+            '"They decided to buy their milk, bread and fruit from Mr. Sun every week, not from the supermarket."',
+            "他们决定每周在孙先生那儿买牛奶、面包和水果，而不是去超市买。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

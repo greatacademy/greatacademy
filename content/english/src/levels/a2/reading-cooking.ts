@@ -825,5 +825,106 @@ Using chopsticks takes practice. If you are learning, hold them near the top, ke
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-breakfast-around-the-world",
+      title: ["Breakfast Around the World", "世界各地的早餐"],
+      body: `Breakfast is the first meal of the day, but people around the world eat very different things in the morning.
+
+In many parts of China, people eat hot soy milk with long fried bread sticks. In the south, rice porridge is popular, often with eggs or vegetables. Many people also buy steamed buns from small shops on their way to work.
+
+In England, a traditional breakfast is large and heavy. It can have eggs, meat, beans in tomato sauce, mushrooms and bread. Today, most people only eat it at weekends. On weekdays, they often have something quick, like bread and butter.
+
+In Japan, a traditional breakfast looks a lot like dinner. People eat rice, fish, miso soup and some vegetables.
+
+
+
+In France, breakfast is usually small and sweet. Many people just have coffee and a piece of bread with butter, or a croissant.
+
+In Turkey, breakfast can be a big meal with friends or family. There are many small plates of cheese, olives, eggs and bread. People drink black tea.
+
+What do you eat for breakfast? Doctors say a good breakfast gives you energy for the morning. It does not matter if it is noodles, eggs or rice.`,
+      names: ["Japan", "France", "Turkey"],
+      glossed: ["soy", "steamed", "buns", "mushrooms", "miso", "croissant", "olives"],
+      questions: [
+        [
+          ["What is popular for breakfast in the south of China?", "中国南方早餐流行吃什么？"],
+          ["Rice porridge", "粥"],
+          [
+            ["Fish and miso soup", "鱼和味噌汤"],
+            ["Eggs with spicy sauce", "加辣酱的鸡蛋"],
+          ],
+          ['"In the south, rice porridge is popular, often with eggs or vegetables."', "在南方，粥很流行，常常配鸡蛋或蔬菜。"],
+        ],
+        [
+          ["When do most English people eat a traditional breakfast today?", "如今大多数英国人什么时候吃传统早餐？"],
+          ["At weekends", "周末"],
+          [
+            ["Every day", "每天"],
+            ["Only at Christmas", "只在圣诞节"],
+          ],
+          ['"Today, most people only eat it at weekends."', "如今大多数人只在周末吃。"],
+        ],
+        [
+          ["Which country has a breakfast that looks a lot like dinner?", "哪个国家的早餐很像晚饭？"],
+          ["Japan", "日本"],
+          [
+            ["France", "法国"],
+            ["Mexico", "墨西哥"],
+          ],
+          ['"In Japan, a traditional breakfast looks a lot like dinner."', "在日本，传统早餐看起来很像晚饭。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-spring-rolls-with-grandma",
+      title: ["Spring Rolls with Grandma", "和奶奶做春卷"],
+      body: `Every year before the Spring Festival, I go to the house of my grandma to make spring rolls with her. This year, she let me do everything myself.
+
+First, we made the filling. Grandma cut cabbage, carrots and mushrooms into very thin pieces. I cut some pork into small pieces too, but more slowly. We cooked everything in a hot pan with a little oil, salt and soy sauce.
+
+Next came the hard part. Spring roll skins are very thin, almost like paper. Grandma showed me how to put a spoon of filling near the bottom of a skin. Then I turned the bottom up, put the two sides in and rolled it up. At the end, I put a little water on the edge to close it.
+
+My first rolls looked terrible. One was too fat, and another one broke. But Grandma just laughed. "My first rolls looked worse," she said. By the tenth one, mine looked almost like hers.
+
+Then Grandma fried them in hot oil until they were brown. They are called spring rolls because people eat them in spring, at the start of the new year.
+
+We made fifty rolls. My family ate them for dinner that night, and they were all gone in ten minutes.`,
+      glossed: ["filling", "cabbage", "mushrooms", "pork", "soy", "skins", "edge"],
+      questions: [
+        [
+          ["What did they put in the filling?", "馅里放了什么？"],
+          ["Cabbage, carrots, mushrooms and pork", "白菜、胡萝卜、蘑菇和猪肉"],
+          [
+            ["Rice and eggs", "米饭和鸡蛋"],
+            ["Fish and potatoes", "鱼和土豆"],
+          ],
+          [
+            '"Grandma cut cabbage, carrots and mushrooms into very thin pieces. I cut some pork into small pieces too."',
+            "奶奶把白菜、胡萝卜和蘑菇切得很细，我也把一些猪肉切成小块。",
+          ],
+        ],
+        [
+          ["What did Grandma say when the first rolls looked terrible?", "第一批春卷很难看时奶奶说了什么？"],
+          ["Her first rolls looked worse", "她最初包的更难看"],
+          [
+            ["They should stop and buy some", "他们该停下来去买"],
+            ["The writer was too young", "作者年纪太小"],
+          ],
+          ['"My first rolls looked worse," she said.', "她说：“我最初包的春卷还要难看。”"],
+        ],
+        [
+          ["Why are they called spring rolls?", "为什么叫春卷？"],
+          ["People eat them in spring, at the start of the new year", "人们在春天、新年开始时吃"],
+          [
+            ["They are green like spring leaves", "它们像春天的叶子一样绿"],
+            ["They are made only in the south", "它们只在南方做"],
+          ],
+          [
+            '"They are called spring rolls because people eat them in spring, at the start of the new year."',
+            "它们叫春卷，是因为人们在春天、新年伊始时吃。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

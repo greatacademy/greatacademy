@@ -836,5 +836,103 @@ In Chinese art and poems, bamboo is a sign of a strong and honest person, becaus
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-no-two-snowflakes-are-the-same",
+      title: ["No Two Snowflakes Are the Same", "没有两片相同的雪花"],
+      body: `When it is very cold, the rain in the clouds does not fall as water. It falls as snow. But how does snow happen?
+
+High in the sky, the air is very cold. There, tiny drops of water freeze around very small pieces of dust or other things in the air. This makes a tiny piece of ice. As it falls through the cloud, more water freezes on it, and it slowly grows into a snowflake.
+
+Almost every snowflake has six sides or six arms. This is because of the way water freezes. But the shape of each arm depends on the temperature and the water in the air. As a snowflake falls, it passes through a lot of different air, so it grows in its own way. This is why people say that no two snowflakes are the same.
+
+
+
+Snow looks white, but each tiny piece is clear, like glass. It looks white because of the way light moves through all the pieces together.
+
+Fresh snow is also very quiet. It has a lot of air inside, so it takes in sound. That is why the world seems so quiet after a snowy night.
+
+The first person who photographed a snowflake was an American farmer, Wilson Bentley, in 1885.`,
+      names: ["Wilson", "Bentley"],
+      glossed: ["snowflake", "snowflakes", "dust", "photographed"],
+      questions: [
+        [
+          ["How many sides or arms does almost every snowflake have?", "几乎每片雪花有几条边或几个分支？"],
+          ["Six", "六个"],
+          [
+            ["Four", "四个"],
+            ["Eight", "八个"],
+          ],
+          ['"Almost every snowflake has six sides or six arms."', "几乎每片雪花都有六条边或六个分支。"],
+        ],
+        [
+          ["Why are no two snowflakes the same?", "为什么没有两片雪花是相同的？"],
+          ["Each one passes through different air as it falls", "每片落下时穿过不同的空气"],
+          [
+            ["Each one comes from a different cloud", "每片来自不同的云"],
+            ["People cut them in different shapes", "人们把它们剪成不同的形状"],
+          ],
+          [
+            '"As a snowflake falls, it passes through a lot of different air, so it grows in its own way."',
+            "雪花下落时穿过许多不同的空气，所以每片都长成自己的样子。",
+          ],
+        ],
+        [
+          ["Why is the world quiet after a snowy night?", "为什么下雪后的世界很安静？"],
+          ["Fresh snow takes in sound", "新雪会吸收声音"],
+          [
+            ["Everyone stays in bed", "所有人都待在床上"],
+            ["Birds fly to warm places", "鸟儿都飞到暖和的地方去了"],
+          ],
+          ['"It has a lot of air inside, so it takes in sound."', "它里面有很多空气，所以会吸收声音。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-long-river",
+      title: ["The Long River", "长江"],
+      body: `The Yangtze is the longest river in China and in Asia. It is about six thousand three hundred kilometers long. Only two rivers in the world are longer: the Nile in Africa and the Amazon in South America. In Chinese, its name means "Long River".
+
+The Yangtze starts high in the mountains of Qinghai, where the snow melts. Then it travels east across China and goes into the sea near Shanghai. On its way, it passes through many big cities, such as Chongqing, Wuhan and Nanjing.
+
+The river is very important for China. About one third of the people in China live near it. Farmers use its water for rice and other crops. Big ships carry goods up and down the river every day.
+
+In some places, the river goes between very high mountains. The most famous part is the Three Gorges. There, the cliffs on both sides rise hundreds of meters into the sky. Today, there is a huge dam there. It is the biggest power station in the world. It makes electric power for millions of homes.
+
+Many rare animals live in it too, such as the finless porpoise. People are working hard to keep the river clean.`,
+      names: ["Yangtze", "Asia", "Nile", "Africa", "Amazon", "Qinghai", "Shanghai", "Chongqing", "Wuhan", "Nanjing", "Three", "Gorges"],
+      glossed: ["crops", "goods", "cliffs", "dam", "rare", "finless", "porpoise"],
+      questions: [
+        [
+          ["How long is the Yangtze?", "长江有多长？"],
+          ["About six thousand three hundred kilometers", "大约六千三百公里"],
+          [
+            ["About six hundred kilometers", "大约六百公里"],
+            ["About sixty thousand kilometers", "大约六万公里"],
+          ],
+          ['"It is about six thousand three hundred kilometers long."', "它大约有六千三百公里长。"],
+        ],
+        [
+          ["Where does the Yangtze go into the sea?", "长江在哪里入海？"],
+          ["Near Shanghai", "上海附近"],
+          [
+            ["Near Chongqing", "重庆附近"],
+            ["In Qinghai", "在青海"],
+          ],
+          ['"Then it travels east across China and goes into the sea near Shanghai."', "然后它向东流过中国，在上海附近入海。"],
+        ],
+        [
+          ["What is at the Three Gorges today?", "如今三峡有什么？"],
+          ["A huge dam and power station", "一座巨大的大坝和电站"],
+          [
+            ["A new airport", "一座新机场"],
+            ["A big desert", "一大片沙漠"],
+          ],
+          [
+            '"Today, there is a huge dam there. It is the biggest power station in the world."',
+            "如今那里有一座巨大的大坝，它是世界上最大的电站。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

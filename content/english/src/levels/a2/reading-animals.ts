@@ -839,5 +839,100 @@ Today, most types of sea turtle are in danger. Plastic in the sea, boats and bri
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-owls-hunt-at-night",
+      title: ["Owls Hunt at Night", "夜里捕猎的猫头鹰"],
+      body: `Owls are birds that live almost everywhere in the world, from cold forests to hot deserts. There are more than two hundred types. Most of them sleep during the day and hunt at night.
+
+How can owls hunt in the dark? First, they have very big eyes, which help them to see in very little light. But their eyes cannot move like ours. So an owl turns its whole head instead. It can turn its head about three quarters of the way around!
+
+Second, owls have amazing ears. Some owls can find a mouse under the snow only by listening to it. Their faces are round and flat, and they help to bring sound to their ears. In some owls, one ear is a little higher than the other. This helps them to know exactly where a sound comes from.
+
+Third, owls fly almost without any sound. The edges of their wings are soft, so the air moves over them quietly. A mouse does not hear the owl until it is too late.
+
+Owls usually eat mice, insects, small birds and fish. They often eat small animals whole.
+
+Farmers often like owls, because one owl can eat more than a thousand mice in a year.`,
+      glossed: ["edges"],
+      questions: [
+        [
+          ["Why does an owl turn its whole head?", "猫头鹰为什么转动整个头？"],
+          ["Its eyes cannot move", "它的眼睛不能转动"],
+          [
+            ["It wants to sleep", "它想睡觉"],
+            ["It cannot hear well", "它听力不好"],
+          ],
+          [
+            '"But their eyes cannot move like ours. So an owl turns its whole head instead."',
+            "但它们的眼睛不能像我们的那样转动，所以猫头鹰转动整个头。",
+          ],
+        ],
+        [
+          ["Why does a mouse not hear the owl?", "老鼠为什么听不见猫头鹰？"],
+          ["Owls fly almost without any sound", "猫头鹰飞行几乎没有声音"],
+          [
+            ["Mice cannot hear at all", "老鼠根本听不见"],
+            ["Owls only hunt in the rain", "猫头鹰只在下雨时捕猎"],
+          ],
+          ['"Owls fly almost without any sound."', "猫头鹰飞行时几乎没有声音。"],
+        ],
+        [
+          ["Why do farmers often like owls?", "农民为什么常常喜欢猫头鹰？"],
+          ["One owl can eat more than a thousand mice a year", "一只猫头鹰一年能吃掉一千多只老鼠"],
+          [
+            ["Owls help to plant seeds", "猫头鹰帮忙播种"],
+            ["Owls wake them up in the morning", "猫头鹰早上叫醒他们"],
+          ],
+          [
+            '"Farmers often like owls, because one owl can eat more than a thousand mice in a year."',
+            "农民常常喜欢猫头鹰，因为一只猫头鹰一年能吃掉一千多只老鼠。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-ships-of-the-desert",
+      title: ["Ships of the Desert", "沙漠之舟"],
+      body: `Camels are sometimes called the ships of the desert. For thousands of years, people have used them to carry things and people across hot, dry deserts in Africa, Arabia and Asia.
+
+Camels are perfect for desert life. Many people think a camel keeps water in its hump, but this is not true. The hump is full of fat. When there is no food, the camel can use the fat for energy. A camel can go for a week or more without drinking. When it finds water, it can drink more than one hundred liters in about ten minutes!
+
+Camels have long legs, so their bodies are far from the hot sand. They have big, wide feet that do not go down into the sand. They also have very long eyelashes and can close their noses, so the sand cannot get in during strong winds.
+
+There are two main types of camel. Camels from Arabia have one hump. Camels from Asia have two humps. You can see camels with two humps in the deserts in the north-west of China, such as the Gobi.
+
+Camels are still very important to many families today. People drink their milk, use their hair to make warm clothes, and ride them. Some countries even have camel races!`,
+      names: ["Africa", "Arabia", "Asia", "Gobi"],
+      glossed: ["camels", "camel", "hump", "humps", "liters", "eyelashes", "north-west"],
+      questions: [
+        [
+          ["What is in the hump of a camel?", "骆驼的驼峰里是什么？"],
+          ["Fat", "脂肪"],
+          [
+            ["Water", "水"],
+            ["Sand", "沙子"],
+          ],
+          ['"The hump is full of fat."', "驼峰里全是脂肪。"],
+        ],
+        [
+          ["Why can camels walk easily on sand?", "为什么骆驼能在沙子上轻松行走？"],
+          ["They have big, wide feet", "它们有又大又宽的脚"],
+          [
+            ["They have small, hard feet", "它们的脚又小又硬"],
+            ["They walk only at night", "它们只在夜里走"],
+          ],
+          ['"They have big, wide feet that do not go down into the sand."', "它们有又大又宽的脚，不会陷进沙子里。"],
+        ],
+        [
+          ["How many humps do camels from Asia have?", "亚洲的骆驼有几个驼峰？"],
+          ["Two", "两个"],
+          [
+            ["One", "一个"],
+            ["Three", "三个"],
+          ],
+          ['"Camels from Asia have two humps."', "亚洲的骆驼有两个驼峰。"],
+        ],
+      ],
+    }),
   ],
 };
