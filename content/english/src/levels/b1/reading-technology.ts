@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Technology in Our Lives: phones, drones, scams, data, robots, screens and inventions.
+// The reading unit of the B1 theme Technology in Our Lives: phones, drones, scams, data, robots, screens, codes and inventions.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -457,6 +457,61 @@ If Baldwin could see the headphones of today, he would probably be very surprise
           [
             'For many years almost only pilots and radio workers used them. "Only about forty years ago, when small music players that you could carry came out, did they become part of the lives of normal people."',
             "很长时间里只有飞行员和无线电员使用耳机，直到大约四十年前便携式播放器出现才普及。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-technology-how-a-qr-code-works",
+      title: ["How a QR Code Works", "二维码是怎样工作的"],
+      body: `You see them everywhere: on menus, bus stops, posters and products. You hold up your phone, and in less than a second a website opens, a payment is made or a ticket appears. But what is a QR code, and how does it work?
+
+QR stands for "quick response". The code was invented in Japan in 1994 by an engineer at a company that made car parts. Factories already used barcodes, the lines of black and white that you see on products in supermarkets, but a barcode can hold only about twenty numbers. The engineer wanted a code that could hold much more information and could be read very fast, from any side.
+
+His idea was to use a square instead of lines. A QR code is a grid of small black and white squares. Each square stands for a 0 or a 1, the language that computers use. A large code can hold more than four thousand letters or seven thousand numbers. The three big squares in the corners tell the camera where the code is and which way up it is, so you can scan it from any side.
+
+QR codes have another clever feature: they still work when part of them is damaged. The code contains the same information more than once, so that the phone can repair the missing parts. This is why some companies can put their logo in the middle of a code.
+
+For many years, QR codes were not very popular, because people needed a special app to read them. Then phone cameras began to recognise them by themselves, and in China they became the main way to pay in shops.
+
+There is one danger, though. Thieves sometimes stick their own codes over real ones, sending people to fake websites. Before you scan a code in a public place, check that it has not been changed.`,
+      names: ["Japan", "China"],
+      glossed: ["barcodes", "barcode", "grid", "logo", "QR", "code", "codes", "scan"],
+      questions: [
+        [
+          ["Why was the QR code invented?", "为什么发明二维码？"],
+          ["Barcodes could not hold enough information", "条形码能存的信息不够多"],
+          [
+            ["Supermarkets wanted to stop using paper tickets", "超市想不再使用纸质小票"],
+            ["Phone companies needed a new kind of camera", "手机公司需要一种新相机"],
+          ],
+          [
+            '"A barcode can hold only about twenty numbers. The engineer wanted a code that could hold much more information."',
+            "条形码只能存大约二十个数字，这位工程师想要能存更多信息的码。",
+          ],
+        ],
+        [
+          ["What do the three big squares in the corners do?", "角上的三个大方块有什么作用？"],
+          ["They show the camera where the code is and which way up it is", "告诉相机码在哪里、哪边朝上"],
+          [
+            ["They hold the name of the company that made it", "存着制作它的公司名称"],
+            ["They make the code look nicer on posters", "让码在海报上更好看"],
+          ],
+          [
+            '"The three big squares in the corners tell the camera where the code is and which way up it is."',
+            "角上的三个大方块告诉相机码在哪里、朝向如何。",
+          ],
+        ],
+        [
+          ["Why can a QR code still work when part of it is damaged?", "为什么二维码部分损坏后还能用？"],
+          ["It contains the same information more than once", "它把同样的信息存了不止一次"],
+          [
+            ["The phone looks up the missing part on the internet", "手机会在网上查找缺失的部分"],
+            ["The black squares are printed twice as thick", "黑色方块印得加倍粗"],
+          ],
+          [
+            '"The code contains the same information more than once, so that the phone can repair the missing parts."',
+            "二维码里同样的信息存了不止一次，手机能补上缺失的部分。",
           ],
         ],
       ],

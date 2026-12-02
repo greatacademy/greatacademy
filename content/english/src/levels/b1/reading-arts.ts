@@ -1,5 +1,5 @@
-// The reading unit of the B1 theme Arts and Entertainment: a lost painting, sad songs, a school play, a street artist,
-// writing a novel, the violin, the circus and fame.
+// The reading unit of the B1 theme Arts and Entertainment: painting, music, theatre, writing, the circus, opera
+// and fame.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -473,6 +473,56 @@ Perhaps the question is not whether fame is good or bad, but what type of fame y
           [
             '"Fame should come after the work. If it\'s the only thing you want, you will never have enough of it."',
             "她认为名气应该随作品而来；如果只追求名气，就永远不会满足。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-arts-the-faces-of-peking-opera",
+      title: ["The Faces of Peking Opera", "京剧的脸谱"],
+      body: `In Peking opera, you can often tell who a character is before he says a single word. You only need to look at his face. Many actors paint their faces with bright colours and strong patterns, and each colour sends a message to the audience.
+
+Red usually stands for loyalty and courage. The most famous red face belongs to Guan Yu, a general who lived about eighteen hundred years ago and became a symbol of loyalty. Black stands for being honest and a strong, direct character, and it is the colour of Bao Zheng, a judge famous for being fair. White often shows a character who is clever but cannot be trusted. Blue can mean that a character is brave and wild, while gold and silver are often used for gods and spirits.
+
+These painted faces began hundreds of years ago, when operas were performed outside in markets and temples. The audience stood far from the stage, and the lights were poor, so the actors needed faces that could be seen and understood from a distance. Over time, the patterns became a language of their own.
+
+Painting the face is a skill that takes years to learn. Actors usually paint their own faces before each performance, which can take more than an hour. They begin with the main colour and then add the lines around the eyes, nose and mouth, which show the feelings of the character.
+
+Today, Peking opera faces appear far beyond the stage. You can see them on T-shirts, phone cases, posters and in art classes for children. Many young people who have never seen a whole opera know the meaning of a red or a black face. In this way, an old art continues to speak to a new audience.`,
+      names: ["Guan", "Yu", "Bao", "Zheng", "Peking"],
+      glossed: ["loyalty"],
+      questions: [
+        [
+          ["What does a red face usually stand for?", "红脸通常代表什么？"],
+          ["Loyalty and courage", "忠诚和勇敢"],
+          [
+            ["A clever character who cannot be trusted", "聪明但不可信的人物"],
+            ["Gods and spirits", "神仙和鬼怪"],
+          ],
+          ['"Red usually stands for loyalty and courage."', "红色通常代表忠诚和勇敢。"],
+        ],
+        [
+          ["Why did the painted faces begin?", "脸谱是怎样开始的？"],
+          ["Audiences far from the stage needed to see and understand the actors", "远离舞台的观众需要看清、看懂演员"],
+          [
+            ["Actors did not want people to recognise them", "演员不想被人认出"],
+            ["Paint was cheaper than masks", "颜料比面具便宜"],
+          ],
+          [
+            '"The audience stood far from the stage, and the lights were poor, so the actors needed faces that could be seen and understood from a distance."',
+            "观众站得远，灯光又暗，演员需要远处也能看清、看懂的脸。",
+          ],
+        ],
+        [
+          ["What do the lines around the eyes, nose and mouth show?", "眼睛、鼻子和嘴周围的线条表现什么？"],
+          ["The character's feelings", "人物的情感"],
+          [
+            ["The actor's age", "演员的年龄"],
+            ["Which city the opera comes from", "这出戏来自哪个城市"],
+          ],
+          [
+            '"They... add the lines around the eyes, nose and mouth, which show the feelings of the character."',
+            "演员会在眼、鼻、口周围画上线条，表现人物的情感。",
           ],
         ],
       ],

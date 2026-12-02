@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme The Environment: waste, the oceans, energy, wildlife, drought and taking action.
+// The reading unit of the B1 theme The Environment: waste, the oceans, energy, wildlife, drought, deserts and taking action.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -457,6 +457,61 @@ But even the best landfill is not a real answer. It takes up a lot of land, and 
           [
             '"It takes up a lot of land, and the trash in it stays there for hundreds of years. That is why it is better to reduce, reuse and recycle first."',
             "填埋场占地多、垃圾要存留几百年，所以最好先减少、再利用、再回收。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-environment-a-green-wall-against-the-desert",
+      title: ["A Green Wall Against the Desert", "抵御沙漠的绿色长城"],
+      body: `Every spring, strong winds used to carry huge clouds of sand from the deserts of northern China to Beijing. The sky turned yellow, people covered their faces, and cars and windows were covered in sand. At the same time, the deserts were slowly growing, and farms and villages near them were disappearing under the sand.
+
+In 1978, China started one of the biggest projects in history to protect the land: a belt of trees, bushes and grass across the north of the country, more than four thousand kilometres long. It is often called the Green Great Wall. The plan is to keep planting until 2050.
+
+The idea is that plants hold the soil in place with their roots and slow down the wind, so that the sand cannot move so easily. Over the years, local people, soldiers and students have planted billions of trees. In some places, farmers have also learned to plant grass in squares of straw, which stops the sand from blowing away while the grass grows.
+
+The results have been mixed. In many areas, the forest has grown, storms of sand have become less common and the land has become green again. But in other places, the young trees died, because there was not enough rain for them. Scientists have learned that the right plants must grow in the right place: in the driest areas, low bushes and grasses that need little water survive much better than tall trees.
+
+Today the project pays more attention to these lessons. The people who plan it choose local plants, and they protect the land from too many sheep and goats, so that nature can recover by itself.
+
+The Green Great Wall shows that people can change a whole landscape. It also shows that we must work with nature, not against it.`,
+      names: ["Beijing", "China"],
+      glossed: ["straw"],
+      questions: [
+        [
+          ["Why were the trees, bushes and grass planted?", "为什么要种这些树、灌木和草？"],
+          ["To hold the soil and slow the wind so the sand moves less", "固定土壤、减缓风速，让沙子少移动"],
+          [
+            ["To give the soldiers and students something to do", "让士兵和学生有事可做"],
+            ["To grow wood that could be sold to other countries", "种植可卖给其他国家的木材"],
+          ],
+          [
+            '"Plants hold the soil in place with their roots and slow down the wind, so that the sand cannot move so easily."',
+            "植物用根固住土壤，减缓风速，沙子就不容易移动了。",
+          ],
+        ],
+        [
+          ["Why did many young trees die in some places?", "为什么有些地方的小树死了？"],
+          ["There was not enough rain for them", "那里雨水不够"],
+          [
+            ["The sheep and goats ate all of them", "羊把它们全吃了"],
+            ["The winter was too cold for them", "冬天对它们来说太冷了"],
+          ],
+          [
+            '"In other places, the young trees died, because there was not enough rain for them."',
+            "在另一些地方，小树因为雨水不足而死了。",
+          ],
+        ],
+        [
+          ["What have scientists learned from the project?", "科学家从这个工程中学到了什么？"],
+          ["In the driest areas, low plants that need little water do best", "在最干旱的地方，需水少的低矮植物长得最好"],
+          [
+            ["Tall trees grow well everywhere if enough are planted", "只要种得够多，高大的树到处都能长好"],
+            ["Sandstorms cannot be stopped by plants at all", "植物根本挡不住沙尘暴"],
+          ],
+          [
+            '"In the driest areas, low bushes and grasses that need little water survive much better than tall trees."',
+            "在最干旱的地方，需水少的低矮灌木和草比高大的树活得好得多。",
           ],
         ],
       ],

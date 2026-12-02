@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Education and Learning: how people learn, remember and study, at school and after.
+// The reading unit of the B1 theme Education and Learning: how people learn, remember and study, at school, outdoors and after.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -443,6 +443,54 @@ And all of us can try something small. Every day, notice one thing that you don'
           [
             "The passage says parents can say: \"That's a good question. I don't know. Let's find out together.\"",
             "家长可以和孩子一起寻找答案。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-education-a-school-in-the-forest",
+      title: ["A School in the Forest", "森林里的学校"],
+      body: `In a small town in Denmark, a group of children of five are having their lessons. There are no desks, no walls and no board. The children are sitting on the ground under the trees, and their teacher is showing them how to make a fire without getting hurt. This is a forest school, and the children spend almost every day outside, whatever the weather.
+
+Forest schools began in Scandinavia about seventy years ago, and today there are thousands of them around the world. The idea is simple: children learn best when they can explore, touch and try things for themselves. In the forest, they count leaves instead of numbers on a page, they learn about animals by following their tracks, and they get better at speaking by telling each other stories around the fire.
+
+Teachers say that the children become more confident and more independent. They learn to judge risks for themselves: how high is too high to climb, and how thin is too thin to walk on the ice. They also learn to work together, because building a little house from sticks is too hard for one child alone.
+
+Parents were worried at first. Would their children be cold? Would they get hurt? Would they fall behind in reading and numbers? But research has shown that most forest school children do as well as other children when they start primary school, and many of them are healthier, because they spend so much time moving.
+
+Not everyone agrees, of course. Some experts say that young children also need quiet time inside with books, and that a forest is not the right place for every child. Many schools now try to mix the two: a few hours in the classroom, and a few hours in the woods.
+
+As one teacher puts it, "The forest is the best classroom I know. It changes every day, and it never gets boring."`,
+      names: ["Denmark", "Scandinavia"],
+      questions: [
+        [
+          ["Where do the children of a forest school spend most of their time?", "森林学校的孩子大部分时间在哪里？"],
+          ["Outside, whatever the weather", "在户外，不管天气如何"],
+          [
+            ["In a classroom with a view of the trees", "在能看到树的教室里"],
+            ["Indoors when it rains and outside when it is sunny", "下雨待在室内，晴天待在户外"],
+          ],
+          ['"The children spend almost every day outside, whatever the weather."', "孩子们几乎每天都在户外，不管天气如何。"],
+        ],
+        [
+          ["Why do the children learn to work together?", "孩子们为什么学会合作？"],
+          ["Some jobs, such as building a little house, are too hard for one child", "有些事情，比如搭建棚子，一个孩子做不了"],
+          [
+            ["Their teachers give them a prize for working in groups", "老师会奖励分组合作的孩子"],
+            ["They are not allowed to play alone in the forest", "他们不准在森林里独自玩耍"],
+          ],
+          ['"Building a shelter is too hard for one child alone."', "用树枝搭小房子，一个孩子做不了。"],
+        ],
+        [
+          ["What did research show about forest-school children?", "研究对森林学校的孩子有什么发现？"],
+          ["Most do as well as other children at primary school", "大多数在小学里和其他孩子一样好"],
+          [
+            ["Most of them fall behind in reading and maths", "大多数在阅读和数学上落后"],
+            ["They all prefer to stay in the forest after the age of six", "他们六岁以后都更愿意留在森林里"],
+          ],
+          [
+            'Research "has shown that most forest school children do as well as other children when they start primary school."',
+            "研究表明，大多数森林学校的孩子上小学后和其他孩子一样好。",
           ],
         ],
       ],

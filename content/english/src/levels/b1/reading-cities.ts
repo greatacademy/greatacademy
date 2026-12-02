@@ -1,5 +1,5 @@
-// The reading unit of the B1 theme Cities and Transport: skyscrapers, moving to the city, bike lanes, rents, a tunnel,
-// car-free centers, a night bus and parks on roofs.
+// The reading unit of the B1 theme Cities and Transport: how people live, travel and build in cities, from
+// skyscrapers and rents to bike lanes, night buses and fast trains.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -450,6 +450,60 @@ But as cities grow, the people who live in them need nature more than ever. If t
           [
             '"The structure under them must be strong enough to carry the weight." The earth is heavy and the plants need a lot of water.',
             "泥土很重，植物需要大量的水，所以下面的结构必须能承受重量。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-cities-the-high-speed-train",
+      title: ["Four Hours from Beijing to Shanghai", "北京到上海四小时"],
+      body: `In 2008, a train journey from Beijing to Shanghai took about ten hours. Many people travelled at night in sleeping cars, or they took a plane. Today the fastest trains do the journey in around four and a half hours, at speeds of up to 350 kilometres an hour.
+
+China opened its first fast railway line in 2008, just before the Beijing Olympics. Since then it has built the largest fast railway network in the world, with more than forty thousand kilometres of track. It connects almost every big city in the country, and new lines are still being built.
+
+For many passengers, the train is now better than flying. Stations are usually in or near the city centre, while airports are often far outside it. There is no need to arrive an hour early, and the train is rarely delayed by bad weather. Passengers have more space, they can walk around, and they can use their phones and laptops for the whole journey.
+
+The railways have changed the lives of many people. Some people now live in one city and work in another, travelling every day. Smaller cities along the lines have attracted new businesses and tourists, because they are easier to reach.
+
+Building the network was not easy. Engineers had to cross rivers, mountains and soft ground. Much of the track stands on long bridges, which keep it straight and level, so the trains can travel fast without shaking. One bridge on the Beijing to Shanghai line is more than 160 kilometres long, one of the longest in the world.
+
+The network has also been expensive, and some lines in quiet areas carry few passengers. But for the hundreds of millions of people who use it every year, the fast train has made the country feel much smaller.`,
+      names: ["Beijing", "Shanghai", "China", "Olympics"],
+      questions: [
+        [
+          ["Why do many travellers prefer the train to flying?", "为什么很多旅客更愿意坐火车而不是飞机？"],
+          ["Stations are near the city centre and trains are rarely delayed", "车站靠近市中心，火车很少延误"],
+          [
+            ["Trains are always cheaper than planes", "火车总是比飞机便宜"],
+            ["Trains go faster than planes", "火车比飞机快"],
+          ],
+          [
+            '"Stations are usually in or near the city centre, while airports are often far outside it... the train is rarely delayed by bad weather."',
+            "车站通常在市中心或附近，火车也很少因天气延误。",
+          ],
+        ],
+        [
+          ["How have the railways changed smaller cities?", "铁路给小城市带来了什么变化？"],
+          ["They have attracted new businesses and tourists", "吸引了新的企业和游客"],
+          [
+            ["Their people have all moved to big cities", "那里的人都搬到了大城市"],
+            ["They have closed their old stations", "它们关闭了旧车站"],
+          ],
+          [
+            '"Smaller cities along the lines have attracted new businesses and tourists, because they are easier to reach."',
+            "沿线小城市更容易到达，吸引了新企业和游客。",
+          ],
+        ],
+        [
+          ["Why does much of the track stand on long bridges?", "为什么很多轨道建在长桥上？"],
+          ["Bridges keep the track straight and level for fast trains", "桥让轨道又直又平，火车能跑得快"],
+          [
+            ["Bridges are cheaper than building on the ground", "建桥比在地面建便宜"],
+            ["Bridges keep the trains away from animals", "桥让火车远离动物"],
+          ],
+          [
+            '"Much of the track stands on long bridges, which keep it straight and level, so the trains can travel fast without shaking."',
+            "很多轨道建在长桥上，保持笔直平整，火车可以又快又稳地行驶。",
           ],
         ],
       ],

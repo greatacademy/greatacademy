@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Travel and Culture: customs, hostels, food, living abroad, languages and travel problems.
+// The reading unit of the B1 theme Travel and Culture: customs, hostels, food, festivals, living abroad, languages and travel problems.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -458,6 +458,60 @@ For people who travel, the best idea is to check before you go. A guidebook or a
           [
             '"For people who travel, the best idea is to check before you go." A guidebook or a local friend can help.',
             "最好的办法是出发前通过旅行指南或当地朋友了解习惯。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-culture-the-biggest-journey-home",
+      title: ["The Biggest Journey Home", "最大规模的回家之旅"],
+      body: `Every year, in the weeks around the Spring Festival, hundreds of millions of people in China travel home to see their families. It is the largest movement of people on Earth, and it has its own name in Chinese: chunyun, which means "the Spring Festival transport season".
+
+Why do so many people travel at the same time? Over the last forty years, millions of young people have left their villages and small towns to work and study in big cities, often far away. For most of the year they are too busy to go home. But the Spring Festival is the most important family holiday of the year, and everyone wants to share the big dinner on the last night of the old year with their parents and grandparents.
+
+For many years, the journey was very hard. Tickets sold out in minutes, and people waited in long lines all night at railway stations. Some stood for twenty hours or more on crowded trains, because they could not get a seat. Workers carried huge bags full of presents for their families.
+
+Things have changed a lot. Tickets are now sold online, fast railways have cut many journeys from a day to a few hours, and more people drive their own cars. But the roads and stations are still very busy, and getting a ticket for the most popular days still needs luck and time.
+
+Recently, something new has started to happen too. Some parents now travel to the cities where their children live, instead of the other way round, and spend the holiday there. Others choose to celebrate with a trip somewhere warm.
+
+Whatever form it takes, the journey shows how much the holiday matters. As one young worker said after a long trip home, "When I see my mother at the door, I forget how tired I am."`,
+      names: ["China", "chunyun"],
+      questions: [
+        [
+          ["Why do so many people travel at the same time?", "为什么那么多人在同一时间出行？"],
+          ["They want to share the big dinner on the last night of the old year with their families", "他们想和家人一起吃年夜饭"],
+          [
+            ["Companies send all their workers on business trips", "公司派所有员工出差"],
+            ["Tickets are cheapest during the Spring Festival", "春节期间车票最便宜"],
+          ],
+          [
+            '"Everyone wants to share the big dinner on the last night of the old year with their parents and grandparents."',
+            "每个人都想和父母、祖父母一起吃年夜饭。",
+          ],
+        ],
+        [
+          ["How has the journey changed?", "这段旅程发生了什么变化？"],
+          ["Tickets are sold online and high-speed trains are faster", "车票在网上卖，高铁更快了"],
+          [
+            ["Nobody travels by train any more", "再也没人坐火车了"],
+            ["The holiday has been moved to the summer", "节日被移到了夏天"],
+          ],
+          [
+            '"Tickets are now sold online, fast railways have cut many journeys from a day to a few hours."',
+            "现在车票在网上卖，高铁把许多一天的旅程缩短到几个小时。",
+          ],
+        ],
+        [
+          ["What new change does the passage describe?", "文章描述了什么新变化？"],
+          ["Some parents travel to the cities where their children live", "有些父母去孩子生活的城市过节"],
+          [
+            ["Young people stay at work during the holiday", "年轻人节日期间留在单位工作"],
+            ["Families now celebrate on video calls only", "家庭现在只通过视频通话庆祝"],
+          ],
+          [
+            '"Some parents now travel to the cities where their children live, instead of the other way round."',
+            "有些父母现在去孩子居住的城市，而不是反过来。",
           ],
         ],
       ],

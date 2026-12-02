@@ -42,7 +42,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `identifying-topic-sentences` Identifying Topic Sentences (judged by rules; after `combining-with-conjunctions`, *existing*). Find the sentence that states what a paragraph is about.
 - `writing-an-informal-email` Writing an Informal Email (judged by a model; after `writing-an-email-to-a-friend`, `present-perfect-or-past-simple`). Write an email of 100 to 150 words to a friend that answers their questions, gives your news and suggests a plan, in a friendly tone.
 
-**Reading:** `b1-reading-education`, 8 passages: Learning a language at sixty; Why we forget; A school without exams; The scholarship letter; How to revise for a test; Two ways to learn math; Life in a dormitory; Curious minds.
+**Reading:** `b1-reading-education`, 9 passages: Learning a language at sixty; Why we forget; A school without exams; The scholarship letter; How to revise for a test; Two ways to learn math; Life in a dormitory; Curious minds; A school in the forest.
 
 **Conversation:** `choosing-a-course`. The tutor is a school counselor. Task: Explain what you are interested in and good at, ask about two courses, and say which one you prefer and why.
 
@@ -74,7 +74,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-formal-email` Writing a Formal Email (judged by a model; after `writing-an-informal-email`). Write an email of 120 to 180 words to someone you do not know, such as an employer, with a formal opening and closing, a clear purpose and polite requests.
 
-**Reading:** `b1-reading-work`, 8 passages: The first day at a new job; Why people change careers; Working night shifts; A company that grew from a garage; What employers look for; Working from home; The plumber who became a boss; Retiring at fifty.
+**Reading:** `b1-reading-work`, 9 passages: The first day at a new job; Why people change careers; Working night shifts; A company that grew from a garage; What employers look for; Working from home; The plumber who became a boss; Retiring at fifty; A day on two wheels.
 
 **Conversation:** `a-job-interview`. The tutor interviews you for a job you choose. Task: Describe your experience and qualities with examples, answer questions about difficult situations, and ask two questions about the job.
 
@@ -102,7 +102,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `ordering-sentences-in-a-paragraph` Ordering Sentences in a Paragraph (judged by rules; after `identifying-topic-sentences`, *existing*). Put the sentences of a paragraph in a logical order.
 - `removing-off-topic-sentences` Removing Off-Topic Sentences (judged by rules; after `identifying-topic-sentences`, *existing*). Find the sentence that does not belong in a paragraph.
 
-**Reading:** `b1-reading-health`, 8 passages: How vaccines work; The truth about sugar; Training for a first marathon; Why we need sleep and naps; Allergies on the rise; A day in a hospital ward; Stress and the body; Small habits, big changes.
+**Reading:** `b1-reading-health`, 9 passages: How vaccines work; The truth about sugar; Training for a first marathon; Why we need sleep and naps; Allergies on the rise; A day in a hospital ward; Stress and the body; Small habits, big changes; Why we need water.
 
 **Conversation:** `talking-to-a-fitness-coach`. The tutor is a fitness coach at a gym. Task: Describe your habits and a goal, ask for advice, and agree on a weekly plan.
 
@@ -130,7 +130,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `choosing-transitions` Choosing Transitions (judged by rules; after `ordering-sentences-in-a-paragraph`, *existing*). Choose the word that shows how two ideas connect: *however*, *for example*, *as a result*.
 - `writing-a-paragraph` Writing a Paragraph (judged by a model; after `removing-off-topic-sentences`, `choosing-transitions`, *existing*). Write paragraphs with a topic sentence, details that support it and a closing sentence.
 
-**Reading:** `b1-reading-environment`, 8 passages: Where our trash goes; The coral reef in danger; A town that runs on the sun; Plastic in the ocean; Saving the pandas; Living through a drought; The petition that changed a law; How a landfill works.
+**Reading:** `b1-reading-environment`, 9 passages: Where our trash goes; The coral reef in danger; A town that runs on the sun; Plastic in the ocean; Saving the pandas; Living through a drought; The petition that changed a law; How a landfill works; A green wall against the desert.
 
 **Conversation:** `planning-a-green-project`. The tutor is a classmate in the school's green club. Task: Suggest a project to reduce waste at school, explain why it would work, and agree on the first steps.
 
@@ -160,7 +160,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `writing-an-opinion-paragraph` Writing an Opinion Paragraph (judged by a model; after `writing-a-paragraph`, *existing*). State an opinion, back it with reasons and close by returning to it.
 - `writing-an-article` Writing an Article (judged by a model; after `writing-a-paragraph`). Write an article of 150 to 200 words for a school magazine or website, with a title, an opening that catches the reader, and two or three paragraphs.
 
-**Reading:** `b1-reading-media`, 8 passages: How a newspaper is made; Fake photos; The podcast that started in a bedroom; Why headlines shout; A day with a local reporter; Can we trust what we read?; The witness; Voting for the first time.
+**Reading:** `b1-reading-media`, 9 passages: How a newspaper is made; Fake photos; The podcast that started in a bedroom; Why headlines shout; A day with a local reporter; Can we trust what we read?; The witness; Voting for the first time; The rise of podcasts.
 
 **Conversation:** `discussing-a-news-story`. The tutor is a friend who read the same story. Task: Summarize the story, give your opinion with a reason, and respond to your friend's different view.
 
@@ -186,7 +186,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `combining-with-relative-clauses` Combining with Relative Clauses (judged by rules; after `relative-clauses`, `combining-with-conjunctions`, *existing*). Join two sentences with *who*, *which* or *that*.
 
-**Reading:** `b1-reading-technology`, 8 passages: A week without a smartphone; How drones deliver; The scam email; Who owns your data?; The robot in the laboratory; Teenagers and screen time; The day the internet stopped; Inventing the headphone.
+**Reading:** `b1-reading-technology`, 9 passages: A week without a smartphone; How drones deliver; The scam email; Who owns your data?; The robot in the laboratory; Teenagers and screen time; The day the internet stopped; Inventing the headphone; How a QR code works.
 
 **Conversation:** `solving-a-tech-problem`. The tutor is a customer service worker on a help line. Task: Describe a problem with a device, follow the advice step by step, and say what happens.
 
@@ -213,7 +213,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-story` Writing a Story (judged by a model; after `writing-about-a-past-event`, `past-continuous`). Write a story of 150 to 200 words from a first line the task gives, with a beginning, a problem and an ending, in the past tenses.
 
-**Reading:** `b1-reading-culture`, 8 passages: Table manners around the world; A night in a mountain hostel; Learning to use chopsticks; Homesick in a new country; The festival I didn't understand; Bilingual families; When the flight was cancelled; Why tipping differs.
+**Reading:** `b1-reading-culture`, 9 passages: Table manners around the world; A night in a mountain hostel; Learning to use chopsticks; Homesick in a new country; The festival I didn't understand; Bilingual families; When the flight was cancelled; Why tipping differs; The biggest journey home.
 
 **Conversation:** `asking-about-local-customs`. The tutor is a local person you meet in a café abroad. Task: Ask about a custom that surprised you, explain how it is done in your country, and ask for a recommendation.
 
@@ -243,7 +243,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `fixing-run-ons` Fixing Run-ons (judged by rules; after `run-ons-and-comma-splices`, *existing*). Correct run-ons and comma splices with a period, a conjunction or a semicolon.
 - `writing-a-letter-of-advice` Writing a Letter of Advice (judged by a model; after `writing-an-informal-email`, `first-conditional`). Reply to a letter from someone with a problem with a friend or family member: show you understand, give two pieces of advice with reasons, and end kindly.
 
-**Reading:** `b1-reading-relationships`, 8 passages: Brothers and sisters; How to say sorry; Friends across generations; The class reunion; Shy or quiet?; Twins who grew up apart; Chores and pocket money; Arguing well.
+**Reading:** `b1-reading-relationships`, 9 passages: Brothers and sisters; How to say sorry; Friends across generations; The class reunion; Shy or quiet?; Twins who grew up apart; Chores and pocket money; Arguing well; The new student.
 
 **Conversation:** `giving-a-friend-advice`. The tutor is a friend who has argued with their best friend. Task: Find out what happened, show you understand, and suggest what they could do.
 
@@ -270,7 +270,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-how-to-paragraph` Writing a How-To Paragraph (judged by a model; after `writing-a-paragraph`, *existing*). Explain how to do something, with the steps in order and transitions.
 
-**Reading:** `b1-reading-cities`, 8 passages: Life in a skyscraper; Moving from the country to the city; The bike lanes that changed a city; Why rents are rising; A tunnel under the river; Cities that banned cars; The night bus; Parks in the sky.
+**Reading:** `b1-reading-cities`, 9 passages: Life in a skyscraper; Moving from the country to the city; The bike lanes that changed a city; Why rents are rising; A tunnel under the river; Cities that banned cars; The night bus; Parks in the sky; Four hours from Beijing to Shanghai.
 
 **Conversation:** `finding-your-way-across-town`. The tutor is a resident you ask for help in a city you are visiting. Task: Ask how to get to a place across town, compare two ways to go, and check the fare and the time it takes.
 
@@ -299,7 +299,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `summarizing-a-text` Writing a Summary (judged by a model; after `writing-a-paragraph`). Summarize a short text the task gives in 50 to 80 words, in your own words, with its main point and key details only.
 
-**Reading:** `b1-reading-science`, 8 passages: How the telescope changed what we know; The accidental discovery; Why the sky has layers; A mission to a comet; Genes and families; The scientist who doubted herself; Measuring the speed of sound; From prototype to product.
+**Reading:** `b1-reading-science`, 9 passages: How the telescope changed what we know; The accidental discovery; Why the sky has layers; A mission to a comet; Genes and families; The scientist who doubted herself; Measuring the speed of sound; From prototype to product; Why is the sky blue?.
 
 **Conversation:** `asking-a-scientist-questions`. The tutor is a scientist visiting your school. Task: Ask about their research, check that you understood with your own words, and ask what young people can do to start.
 
@@ -323,7 +323,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-letter-of-complaint` Writing a Letter of Complaint (judged by a model; after `writing-a-formal-email`). Write a formal letter of 120 to 180 words about a product or service: what happened, why it is a problem, and what you want done, firmly but politely.
 
-**Reading:** `b1-reading-money`, 8 passages: Your first bank account; Why we buy what we don't need; The parcel that never came; Saving or spending?; A charity that grew from one coin; How interest works; Second-hand is the new new; The true cost of cheap clothes.
+**Reading:** `b1-reading-money`, 9 passages: Your first bank account; Why we buy what we don't need; The parcel that never came; Saving or spending?; A charity that grew from one coin; How interest works; Second-hand is the new new; The true cost of cheap clothes; Paying with a phone.
 
 **Conversation:** `making-a-complaint`. The tutor is a customer service manager. Task: Explain the problem with a product, say what you have already tried, and agree on a solution.
 
@@ -349,7 +349,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `writing-a-review` Writing a Review (judged by a model; after `writing-an-opinion-paragraph`). Write a review of 150 to 200 words of a film, a book, a show or an exhibition: what it is, what is good and bad about it, and whether you recommend it.
 
-**Reading:** `b1-reading-arts`, 8 passages: The painting that was found in an attic; Why we love sad songs; Behind the scenes of a school play; The street artist; How a novel is written; Learning the violin as an adult; A night at the circus; Is fame worth it?.
+**Reading:** `b1-reading-arts`, 9 passages: The painting that was found in an attic; Why we love sad songs; Behind the scenes of a school play; The street artist; How a novel is written; Learning the violin as an adult; A night at the circus; Is fame worth it?; The faces of Peking opera.
 
 **Conversation:** `planning-a-night-out`. The tutor is a friend choosing what to do on Saturday night. Task: Suggest two events, compare them, persuade your friend, and agree on one.
 

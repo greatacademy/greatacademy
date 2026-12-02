@@ -1,5 +1,5 @@
-// The reading unit of the B1 theme Money and Consumers: a first bank account, buying on impulse, a lost parcel,
-// saving against spending, a charity, interest, second-hand goods and the cost of cheap clothes.
+// The reading unit of the B1 theme Money and Consumers: earning, saving, spending and paying, from a first bank
+// account and interest to paying by phone, charity and the cost of cheap clothes.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -441,6 +441,61 @@ Not one of these answers is easy. Clothes from fair companies are often more exp
           [
             '"Clothes from fair companies are often more expensive, and not everyone can afford them."',
             "公平贸易公司的衣服往往更贵，不是每个人都买得起。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-money-paying-with-a-phone",
+      title: ["Paying with a Phone", "用手机付钱"],
+      body: `In many Chinese cities today, it is not common to see someone pay with cash. People buy breakfast, take the bus, pay their rent and even give money to street musicians by scanning a code with their phones. Some young people have not used a coin for years.
+
+Mobile payment grew very fast after about 2014. Two big apps made it simple: you link the app to your bank account, and then you can pay anyone who shows you a QR code, or show your own code to a shop. Small shops liked it because they did not need an expensive card machine, only a printed code. Customers liked it because they did not need to carry a wallet or wait for change.
+
+There are many advantages. Payments are fast, and you have a record of everything you spend, which can help you plan your budget. It is also safer in some ways: you cannot lose a lot of notes, and if your phone is stolen, it is protected by a password or your face.
+
+But there are problems too. When you do not see or touch money, it is easy to spend more than you mean to. Some older people find the apps hard to use, and people without smartphones can find themselves left out. If your battery runs out, you may not be able to pay for anything at all.
+
+Privacy is another concern. Every payment you make is recorded, so the companies know a great deal about where you go and what you buy.
+
+For these reasons, many countries say that shops must still accept cash. In China too, the central bank has reminded shops that they must not refuse it. Cash may become less common, but for now, it is still a useful thing to carry.`,
+      names: ["China"],
+      glossed: ["smartphones", "QR", "code", "codes", "scanning"],
+      questions: [
+        [
+          ["Why did small shops like mobile payment?", "小商店为什么喜欢移动支付？"],
+          ["They needed only a printed code, not a card machine", "他们只需要一张打印的码，不需要刷卡机"],
+          [
+            ["The apps gave them free phones", "应用给了他们免费手机"],
+            ["Customers had to pay more by phone", "顾客用手机付款要多付钱"],
+          ],
+          [
+            '"Small shops liked it because they did not need an expensive card machine, only a printed code."',
+            "小商店喜欢它，因为不需要昂贵的刷卡机，只要一张打印的码。",
+          ],
+        ],
+        [
+          ["Why can mobile payment make people spend more?", "为什么移动支付会让人花更多钱？"],
+          ["When you do not see or touch money, it is easy to overspend", "看不见摸不着钱，很容易多花"],
+          [
+            ["Apps add extra money to every payment", "应用每笔付款都加收额外费用"],
+            ["Shops raise their prices for phone payments", "商店对手机支付提高价格"],
+          ],
+          [
+            '"When you do not see or touch money, it is easy to spend more than you mean to."',
+            "看不到也摸不到钱时，很容易花得比打算的多。",
+          ],
+        ],
+        [
+          ["What have many countries said about cash?", "许多国家对现金有什么规定？"],
+          ["Shops must still accept it", "商店仍必须接受现金"],
+          [
+            ["It will no longer be printed after 2030", "2030 年后将不再印制"],
+            ["Only older people may use it", "只有老年人可以使用"],
+          ],
+          [
+            '"Many countries say that shops must still accept cash." The central bank of China has said shops must not refuse it.',
+            "许多国家规定商店仍须收现金，中国央行也提醒商店不得拒收。",
           ],
         ],
       ],

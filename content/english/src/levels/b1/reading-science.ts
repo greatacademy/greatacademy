@@ -1,5 +1,5 @@
-// The reading unit of the B1 theme Science and Discovery: the telescope, penicillin, the layers of the air, a comet,
-// genes, doubt, the speed of sound and the way from a prototype to a product.
+// The reading unit of the B1 theme Science and Discovery: discoveries and how the world works, from the
+// telescope and penicillin to genes, sound and the colour of the sky.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -458,6 +458,58 @@ Experts estimate that only a small percentage of new ideas ever get to the shops
           [
             '"For about twenty years, nobody else may make or sell the invention unless the inventor agrees."',
             "专利规定大约二十年内，未经许可别人不得制造或出售这项发明。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-science-why-the-sky-is-blue",
+      title: ["Why Is the Sky Blue?", "天空为什么是蓝色的？"],
+      body: `It is one of the first questions that young children ask, and many adults cannot answer it. Why is the sky blue on a sunny day, and why does it turn red and orange when the sun goes down?
+
+The answer begins with the light of the sun. It looks white, but it is really a mix of all the colours of the rainbow. You can see this when light passes through a glass prism or through drops of rain: the white light is split into red, orange, yellow, green, blue and violet. Each colour travels as a wave, and each has a different length. Red light has long waves, and blue and violet light have short ones.
+
+When this light enters the air around the Earth, it hits the tiny particles of gas in the air. These particles are much smaller than the waves of light, and they scatter short waves far more than long ones. So blue light is scattered in every direction across the sky, and wherever we look, some of it reaches our eyes. That is why the sky looks blue.
+
+But violet waves are even shorter than blue ones. Why isn't the sky violet? Part of the reason is that the sun gives out less violet light than blue light, and our eyes are much more sensitive to blue.
+
+Early in the morning and late in the evening, the sun is low in the sky, and its light must travel through much more air to reach us. On the way, most of the blue light is scattered away, and only the longer red and orange waves are left. That is why the sky shines in warm colours at the beginning and end of the day.
+
+The same science explains why the sky on Mars, which has very different air, looks pink during the day and blue in the evening.`,
+      names: ["Mars"],
+      glossed: ["prism", "violet", "particles", "scatter", "scattered"],
+      questions: [
+        [
+          ["What is sunlight really made of?", "阳光实际上是由什么组成的？"],
+          ["A mix of all the colours of the rainbow", "彩虹所有颜色的混合"],
+          [
+            ["Only blue and white light", "只有蓝光和白光"],
+            ["Tiny particles of gas", "微小的气体颗粒"],
+          ],
+          ['"It looks white, but it is really a mix of all the colours of the rainbow."', "阳光看起来是白色的，其实是彩虹所有颜色的混合。"],
+        ],
+        [
+          ["Why does the sky look blue?", "天空为什么看起来是蓝色的？"],
+          ["The gas in the air scatters blue light in every direction", "空气中的气体把蓝光散射到各个方向"],
+          [
+            ["The sky reflects the colour of the sea", "天空反射了海洋的颜色"],
+            ["Blue light has the longest waves", "蓝光的波长最长"],
+          ],
+          [
+            'The particles "scatter short waves far more than long ones. So blue light is scattered in every direction across the sky."',
+            "气体颗粒对短波的散射远多于长波，所以蓝光被散射到整个天空。",
+          ],
+        ],
+        [
+          ["Why is the sky red and orange at sunset?", "为什么日落时天空是红色和橙色的？"],
+          ["The light travels through more air and the blue is scattered away", "光要穿过更多空气，蓝光被散射掉了"],
+          [
+            ["The sun becomes colder in the evening", "太阳在傍晚变冷了"],
+            ["Clouds turn red when the air cools down", "空气变凉时云会变红"],
+          ],
+          [
+            '"Its light must travel through much more air to reach us. On the way, most of the blue light is scattered away."',
+            "光要穿过多得多的空气才能到达我们，途中大部分蓝光被散射掉了。",
           ],
         ],
       ],

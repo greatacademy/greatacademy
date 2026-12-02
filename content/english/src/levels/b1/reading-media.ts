@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Media and News: how news is made, fake photos, headlines, trust, crime and elections.
+// The reading unit of the B1 theme Media and News: how news is made, fake photos, headlines, podcasts, trust, crime and elections.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -454,6 +454,56 @@ My candidate didn't win. But I am not sorry I voted. I expressed my opinion, and
           [
             '"My candidate didn\'t win. But I am not sorry I voted." She will vote again and persuade her friends.',
             "她支持的候选人没赢，但她不后悔投票，下次还要投，并劝朋友们也去投。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-media-the-rise-of-podcasts",
+      title: ["The Rise of Podcasts", "播客的兴起"],
+      body: `Twenty years ago, if you wanted to listen to a show, you had to turn on the radio at the right time. Today, millions of people listen to podcasts: recorded shows that you can download or stream whenever you like, on your phone, in the car or while you cook.
+
+The word "podcast" was invented in 2004. It joined the name of a popular music player of the time with the word "broadcast". At first, podcasts were made by a small number of fans with a microphone and a computer. Now there are millions of them, on almost every subject you can imagine: news, history, science, sport, comedy, true crime and language learning.
+
+Why have they become so popular? One reason is that they fit into busy lives. You cannot read a book while you are driving or running, but you can listen. Another reason is that podcasts feel personal. The hosts often speak in a relaxed way, as if they were talking to a friend, and the people who listen feel that they know them.
+
+Podcasts are also cheap to make. Anyone with a good idea and a quiet room can start one, so many voices that are rarely heard on radio or television can find an audience. Some small shows have grown into businesses with millions of fans, earning money from advertising.
+
+But there are concerns as well. Because no one checks what is said before it is published, some podcasts spread false information. People need to ask the same questions they would ask about any other source: Who is speaking? What do they know about the subject? Do they give evidence for what they say?
+
+Used carefully, podcasts can be a great way to learn. Many language students listen to them every day to improve their listening skills.`,
+      questions: [
+        [
+          ["How is a podcast different from a radio programme in the past?", "播客和过去的广播节目有什么不同？"],
+          ["You can listen to it whenever you like", "你可以随时收听"],
+          [
+            ["It is only about music and sport", "它只讲音乐和体育"],
+            ["You must listen at the right time", "你必须在固定时间收听"],
+          ],
+          [
+            'Podcasts are "recorded shows that you can download or stream whenever you like."',
+            "播客是录好的节目，你想什么时候听都可以下载或在线播放。",
+          ],
+        ],
+        [
+          ["Why do listeners often feel that they know the hosts?", "为什么听众常觉得自己认识主持人？"],
+          ["The hosts speak in a relaxed way, like talking to a friend", "主持人说话很随意，像在和朋友聊天"],
+          [
+            ["The hosts answer every listener's emails", "主持人回复每位听众的邮件"],
+            ["The hosts are usually famous television stars", "主持人通常是有名的电视明星"],
+          ],
+          ['"The hosts often speak in a relaxed way, as if they were talking to a friend."', "主持人说话往往很放松，就像在和朋友聊天。"],
+        ],
+        [
+          ["Why can some podcasts spread false information?", "为什么有些播客会传播虚假信息？"],
+          ["No one checks what is said before it is published", "发布前没有人核查内容"],
+          [
+            ["They are made by people with no microphone", "它们由没有麦克风的人制作"],
+            ["Advertisers pay them to tell lies", "广告商付钱让他们撒谎"],
+          ],
+          [
+            '"Because no one checks what is said before it is published, some podcasts spread false information."',
+            "由于发布前没人检查内容，有些播客会传播虚假信息。",
           ],
         ],
       ],

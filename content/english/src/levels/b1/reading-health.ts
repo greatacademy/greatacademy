@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Health and Fitness: illness and treatment, food, exercise, sleep and stress.
+// The reading unit of the B1 theme Health and Fitness: illness and treatment, food, water, exercise, sleep and stress.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -448,6 +448,60 @@ Small habits may not look important. But if you do a little more every week, aft
           [
             '"If you skip a day, don\'t think that you have failed. Just start again the next day."',
             "错过一天不代表失败，第二天接着做就行。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-health-why-we-need-water",
+      title: ["Why We Need Water", "我们为什么需要水"],
+      body: `About sixty per cent of the body of an adult is water. It is in our blood, our muscles and even our bones. We cannot store it, and we lose some every day when we breathe, sweat and go to the toilet. That is why a person can live for weeks without food, but only for a few days without water.
+
+Water does many jobs in the body. It carries food and oxygen to every cell. It helps us break down our meals. It helps our body move easily, and it controls our temperature: when we get hot, we sweat, and as the sweat dries on our skin, it takes the heat away.
+
+When we do not drink enough, we become dehydrated. The first signs are easy to miss: a dry mouth, a headache, feeling tired or finding it hard to concentrate. Students who drink nothing during the morning often do worse in tests in the afternoon. In hot weather or during sport, people can lose more than a litre of water an hour, and serious dehydration can be dangerous.
+
+So how much should we drink? You may have heard that everyone needs eight glasses a day, but there is little scientific evidence for this number. The amount depends on your size, how active you are and how hot it is. Food also contains water: fruit and vegetables such as watermelon, oranges and cucumbers are almost all water.
+
+A simple test is the colour of your urine. If it is pale yellow, you are probably drinking enough. If it is dark, you need more.
+
+The best drink is just water. Sweet drinks contain water too, but they also contain a lot of sugar, which is bad for your teeth and your weight. Keeping a bottle of water on your desk is an easy habit that can make a real difference.`,
+      glossed: ["dehydrated", "dehydration", "urine", "cucumbers", "watermelon"],
+      questions: [
+        [
+          ["Why can a person live longer without food than without water?", "为什么人不吃饭比不喝水活得久？"],
+          ["The body cannot store water and loses some every day", "身体无法储存水，每天都会失去一些"],
+          [
+            ["Food contains more water than drinks do", "食物比饮料含有更多的水"],
+            ["The body makes its own water from food", "身体能用食物自己造水"],
+          ],
+          [
+            '"We cannot store it, and we lose some every day when we breathe, sweat and go to the toilet."',
+            "我们无法储存水，而且每天呼吸、出汗、上厕所时都在失去水。",
+          ],
+        ],
+        [
+          ["What does the passage say about eight glasses a day?", "关于每天八杯水，文章怎么说？"],
+          ["There is little scientific evidence for that number", "这个数字几乎没有科学依据"],
+          [
+            ["Doctors agree it is the right amount for everyone", "医生都认为这对每个人都合适"],
+            ["It is the amount needed only in hot weather", "这只是天热时需要的量"],
+          ],
+          [
+            '"There is little scientific evidence for this number. The amount depends on your size, how active you are and how hot it is."',
+            "这个数字缺乏科学证据，需要的量取决于体型、活动量和天气。",
+          ],
+        ],
+        [
+          ["Why is water better than sweet drinks?", "为什么白开水比甜饮料好？"],
+          ["Sweet drinks contain a lot of sugar", "甜饮料含有大量的糖"],
+          [
+            ["Sweet drinks contain no water at all", "甜饮料完全不含水"],
+            ["Plain water has more vitamins", "白开水含有更多的维生素"],
+          ],
+          [
+            '"Sweet drinks contain water too, but they also contain a lot of sugar, which is bad for your teeth and your weight."',
+            "甜饮料也含水，但糖很多，对牙齿和体重不好。",
           ],
         ],
       ],

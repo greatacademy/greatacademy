@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Relationships: brothers and sisters, saying sorry, friends, shyness, twins and chores.
+// The reading unit of the B1 theme Relationships: brothers and sisters, saying sorry, friends, a new school, shyness, twins and chores.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -458,6 +458,54 @@ These ideas don't only work for couples. They help with friends, siblings and co
             'The passage suggests "Can you tell me why this is so important to you?" In an indirect question the order is that of a statement: why this is, not why is this.',
             "间接问句用陈述语序：why this is，而不是 why is this。",
           ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-relationships-the-new-student",
+      title: ["The New Student", "新同学"],
+      body: `When the family of Lily moved to a new city in the middle of the school year, she was very scared. At her old school she had a group of close friends she had known since she was six. Now she had to walk into a classroom of thirty strangers who had all known each other for years.
+
+On her first day, the teacher introduced her, and everyone looked at her. She smiled, but nobody spoke to her during the break. At lunch she sat alone with a book. That evening she told her mother she wanted to go back to her old school.
+
+Her mother listened, and then she gave her some advice. "Don't wait for them to come to you," she said. "Everyone is a little shy with someone new. Ask questions. People like talking about themselves."
+
+The next day Lily noticed a girl in her class drawing cartoons in her notebook. Lily loved drawing too. At break, she took a deep breath and asked the girl about her pictures. The girl, whose name was Mei, was surprised and pleased. She showed Lily her whole notebook, full of characters she had invented.
+
+After that, things got easier. Mei introduced Lily to her friends, and they invited her to join the art club at school. Lily discovered that some students had been too shy to speak to her, and others had thought that she wanted to be alone because she was always reading.
+
+A few months later, a new boy joined the class. Lily remembered how she had felt on her first day. At lunch, she went over to his table and sat down. "Hi," she said. "I'm Lily. I was new here too, not long ago."`,
+      names: ["Lily", "Mei", "Lily's"],
+      questions: [
+        [
+          ["How did Lily feel on her first day?", "莉莉第一天感觉怎么样？"],
+          ["Lonely, because nobody spoke to her", "很孤单，因为没人跟她说话"],
+          [
+            ["Happy, because she met her old friends", "很高兴，因为见到了老朋友"],
+            ["Angry with the teacher who introduced her", "生介绍她的老师的气"],
+          ],
+          [
+            '"Nobody spoke to her during the break. At lunch she sat alone." That evening she wanted to go back to her old school.',
+            "课间没人和她说话，午饭时她一个人坐，晚上她想回原来的学校。",
+          ],
+        ],
+        [
+          ["How did Lily start talking to Mei?", "莉莉是怎样开始和梅交谈的？"],
+          ["She asked Mei about her drawings", "她问梅关于画的事"],
+          [
+            ["Mei asked her to read her book aloud", "梅请她大声读书"],
+            ["The teacher asked them to work together", "老师让她们一起做作业"],
+          ],
+          ['"At break, she took a deep breath and asked the girl about her pictures."', "课间，她深吸一口气，问那个女孩关于画的事。"],
+        ],
+        [
+          ["Why did Lily sit with the new boy at lunch?", "为什么莉莉午饭时坐到新同学旁边？"],
+          ["She remembered how she had felt when she was new", "她记得自己刚来时的感受"],
+          [
+            ["The teacher told her to look after him", "老师让她照顾他"],
+            ["He was her cousin from her old city", "他是她老家的表哥"],
+          ],
+          ['"Lily remembered how she had felt on her first day."', "莉莉想起了自己第一天的感受。"],
         ],
       ],
     }),

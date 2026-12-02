@@ -1,4 +1,4 @@
-// The reading unit of the B1 theme Work and Careers: first jobs, changing careers, shifts, companies and retiring.
+// The reading unit of the B1 theme Work and Careers: first jobs, changing careers, shifts, companies, delivery work and retiring.
 
 import { type ReadingUnitDef, t } from "@ga/content";
 import { passageMaker } from "../pre-a1/reading-kit.ts";
@@ -459,6 +459,57 @@ Helen and Mark understand this. Mark gives free advice to young architects, and 
           [
             "Mark gives free advice to young architects and Helen teaches drawing: they are still busy, but money is not the reason.",
             "马克免费指导年轻建筑师，海伦在学校教画画，他们依然在工作，只是不为赚钱。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "b1-work-a-day-on-two-wheels",
+      title: ["A Day on Two Wheels", "两个轮子上的一天"],
+      body: `At ten o'clock in the morning, Zhang Wei checks the battery of his electric bike, puts on a hard hat and opens the app on his phone. He is one of millions of delivery workers in China who bring meals, medicine and shopping to the doors of their customers.
+
+His working day has no fixed hours. He chooses when to start and when to stop, and he is paid for each order he delivers, not for the time he spends working. Lunch and dinner are the busiest times, when the orders arrive one after another. On a good day he makes more than thirty deliveries and rides over a hundred kilometres.
+
+The job has clear advantages. Zhang Wei came to the city from a village three years ago, with no degree and no experience. Delivery work was easy to find, and he could start the next day. He likes being free: there is no boss watching him, and he can take a day off whenever he needs to.
+
+But the job is also hard and sometimes dangerous. The app gives each order a fixed time, and if he is late, he earns less. Delivery workers often feel they must hurry through traffic, in the rain, the heat or the snow. Many have had accidents. Because they are not employees of the companies, they often have no paid holidays and no insurance if they are hurt.
+
+In recent years, the government has asked the companies to give delivery workers more time for each order and to make sure they are protected. Some apps now let customers add a few minutes to the time, and some cities have opened rest stations where the workers can drink water and charge their phones.
+
+"People think we just ride around," says Zhang Wei. "But we know every street in this city."`,
+      names: ["Zhang", "Wei", "China"],
+      questions: [
+        [
+          ["How is Zhang Wei paid?", "张伟的报酬怎么算？"],
+          ["For each order he delivers", "按每单配送计算"],
+          [
+            ["For each hour he works", "按每小时工作计算"],
+            ["A fixed amount every month", "每月固定数额"],
+          ],
+          ['"He is paid for each order he delivers, not for the time he spends working."', "他按送的每一单拿钱，而不是按工作的时间。"],
+        ],
+        [
+          ["Why did Zhang Wei choose this job?", "张伟为什么选择这份工作？"],
+          ["It was easy to find and he likes being free", "工作容易找，而且他喜欢自由"],
+          [
+            ["He had studied business at university", "他在大学学过商科"],
+            ["The company gave him a free scooter", "公司送了他一辆电动车"],
+          ],
+          [
+            '"Delivery work was easy to find, and he could start the next day. He likes being free."',
+            "送外卖的工作很好找，第二天就能开始；他也喜欢这种自由。",
+          ],
+        ],
+        [
+          ["What has the government asked the companies to do?", "政府要求公司做什么？"],
+          ["Give the workers more time for each order and protect them", "给骑手每单更多时间，并保障他们"],
+          [
+            ["Pay riders for every hour they wait", "按骑手等待的每小时付钱"],
+            ["Stop delivering in the rain and snow", "雨雪天停止配送"],
+          ],
+          [
+            '"The government has asked the companies to give delivery workers more time for each order and to make sure they are protected."',
+            "政府要求公司给骑手每单更多时间，并确保他们受到保护。",
           ],
         ],
       ],
