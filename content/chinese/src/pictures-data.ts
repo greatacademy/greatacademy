@@ -3264,6 +3264,20 @@ export const notDrawn: readonly string[] = [
   "抗旱",
   "雨水",
   "水土",
+  "风力",
+  "寒冷",
+  "严寒",
+  "寒风",
+  "冻伤",
+  "冷冻",
+  "热带",
+  "温带",
+  "寒带",
+  "太平洋",
+  "大西洋",
+  "深海",
+  "深度",
+  "洋流",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
