@@ -3848,6 +3848,21 @@ export const notDrawn: readonly string[] = [
   "农历",
   "阳历",
   "节气",
+  "立春",
+  "冬至",
+  "属相",
+  "吉日",
+  "正月",
+  "夕阳",
+  "通宵",
+  "宴请",
+  "夜宵",
+  "忌口",
+  "礼节",
+  "茶道",
+  "寿宴",
+  "祭拜",
+  "寿命",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
