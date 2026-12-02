@@ -1,4 +1,4 @@
-// Following and judging a speaker's argument by ear (CCSS SL.6.3, SL.8.3 and SL.9-10.3): the device reads a talk
+// Following and judging a speaker's argument by ear (CCSS SL.6.3, SL.7.3, SL.8.3, SL.9-10.3 and SL.11-12.3): the device reads a talk
 // aloud without showing it, and each question asks about its claims, reasons, evidence and reasoning. The solution
 // shows what was said, so that a learner can check what they heard against it.
 

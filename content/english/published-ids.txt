@@ -661,6 +661,7 @@ topic dangling-modifiers fixing-a-dangling-modifier spotting-a-dangling-modifier
 topic dashes-parentheses-and-ellipses dashes-and-parentheses ellipses
 topic defining-a-term-in-a-sentence defining-it-in-the-explanation the-better-definition
 topic defining-a-term-in-an-argument the-definition-that-works what-kind-of-definition
+topic delineating-a-speakers-argument judging-the-support-for-each-claim the-argument-and-its-claims-heard
 topic delivering-a-persuasive-speech make-the-key-point-stand-out
 topic describing-with-details describe-out-loud
 topic describing-words finding-the-describing-word naming-action-or-describing
@@ -688,6 +689,7 @@ topic evaluating-a-recorded-speech exaggerated-or-distorted-evidence point-of-vi
 topic evaluating-a-review the-best-supported-judgment what-the-sentence-does
 topic evaluating-a-scientific-argument does-the-conclusion-follow is-the-test-sound
 topic evaluating-a-speakers-argument relevant-and-irrelevant-evidence-heard sound-reasoning-and-sufficient-evidence
+topic evaluating-a-speakers-stance-and-rhetoric stance-premises-and-links-heard word-choice-emphasis-and-tone-heard
 topic evaluating-an-argument-as-a-whole the-part-of-the-argument the-weakest-link
 topic evaluating-sources the-credible-source the-weakness-of-a-source
 topic evidence relevant-evidence stronger-evidence
