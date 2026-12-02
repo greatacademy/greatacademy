@@ -4346,6 +4346,17 @@ export const notDrawn: readonly string[] = [
   "作品集",
   "醋",
   "咸",
+  "厨艺",
+  "配方",
+  "火候",
+  "刀工",
+  "家常菜",
+  "煮熟",
+  "生吃",
+  "酱油",
+  "味精",
+  "白糖",
+  "清淡",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
