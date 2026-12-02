@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 154 个知识点（词汇 125 个，语法 16 个，写作 13 个）· 1380 个词条，本级结束时累计 4228 个
+- **规模：** 10 个单元 · 159 个知识点（词汇 130 个，语法 16 个，写作 13 个）· 1425 个词条，本级结束时累计 4273 个
 
 ## 目标
 
@@ -28,6 +28,7 @@
 - `b2-words-population` 人口 (11): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` 表示变化的动词 (11): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
 - `b2-words-history` 历史 (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
+- `b2-words-kingdoms-and-the-past` 王国和古代 (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` 战争与和平 (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
 - `b2-words-politics` 政治 (9): democracy (democracies), parliament (parliaments), minister (ministers), elect (elects, elected, electing), opposition, legislation, regime (regimes), monarchy (monarchies), political
 - `b2-words-social-issues` 社会问题 (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
@@ -135,6 +136,7 @@
 - `b2-words-materials-2` 材料 (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
 - `b2-words-around-the-house` 家居 (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
 - `b2-words-sewing-and-mending` 缝补和整理 (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
+- `b2-words-pipes-wires-and-nails` 管道、电线和钉子 (9): nail (nails, nailed), wire (wires), pipe (pipes), plug (plugs, plugged, plugging), tube (tubes), tank (tanks), net (nets), drill (drills, drilled, drilling), capsule (capsules)
 
 **语法**
 
@@ -197,6 +199,7 @@
 - `b2-words-thinking-verbs` 思维动词 (12): interpret (interprets, interpreted, interpreting), clarify (clarifies, clarified, clarifying), elaborate (elaborates, elaborated, elaborating), categorize (categorizes, categorized, categorizing), classify (classifies, classified, classifying), distinguish (distinguishes, distinguished, distinguishing), differentiate (differentiates, differentiated, differentiating), integrate (integrates, integrated, integrating), synthesize (synthesizes, synthesized, synthesizing), formulate (formulates, formulated, formulating), generalize (generalizes, generalized, generalizing), infer (infers, inferred, inferring)
 - `b2-words-digital-learning` 数字化学习 (12): e-learning, virtual, webinar (webinars), module (modules), interactive, self-paced, tutorial (tutorials), forum (forums), distraction (distractions), multitask (multitasks, multitasked, multitasking), bandwidth, hybrid
 - `b2-words-vocations` 志业 (12): vocational, profession (professions), occupation (occupations), apprenticeship (apprenticeships), aspire (aspires, aspired, aspiring), aspiration (aspirations), pursue (pursues, pursued, pursuing), fulfill (fulfills, fulfilled, fulfilling), devoted, rewarding, dedicated, vocation (vocations)
+- `b2-words-jobs-and-roles` 职业和角色 (9): chairman (chairmen, chairwoman, chairwomen), salesman (salesmen, saleswoman, saleswomen), clerk (clerks), chemist (chemists), operator (operators), photographer (photographers), politician (politicians), consultant (consultants), applicant (applicants)
 - `b2-words-character` 品格 (11): determination, persistence, patience, integrity, humility, humble (humbler, humblest), arrogant, courageous, self-discipline, compassion, compassionate
 
 **语法**
@@ -285,6 +288,7 @@
 - `b2-words-law` 法律 (11): legal, illegal, lawful, unlawful, statute (statutes), constitution (constitutions), constitutional, clause (clauses), legalize (legalizes, legalized, legalizing), prohibit (prohibits, prohibited, prohibiting), prohibition
 - `b2-words-court` 法庭 (12): defendant (defendants), prosecutor (prosecutors), prosecute (prosecutes, prosecuted, prosecuting), plaintiff (plaintiffs), jury (juries), verdict (verdicts), guilty, innocent, testify (testifies, testified, testifying), testimony (testimonies), lawsuit (lawsuits), attorney (attorneys)
 - `b2-words-crime-2` 犯罪 (12): offense (offenses), offender (offenders), criminal, fraud, burglary (burglaries), burglar (burglars), assault (assaults, assaulted, assaulting), kidnap (kidnaps, kidnapped, kidnapping), smuggle (smuggles, smuggled, smuggling), bribe (bribes), bribery, arson
+- `b2-words-bombs-traps-and-theft` 炸弹、陷阱和盗窃 (9): bomb (bombs, bombed, bombing), explode (explodes, exploded, exploding), murder (murders, murdered, murdering), theft (thefts), trap (traps, trapped, trapping), trick (tricks, tricked, tricking), threaten (threatens, threatened, threatening), spy (spies, spied, spying), incident (incidents)
 - `b2-words-punishment` 惩罚 (11): punishment (punishments), penalty (penalties), imprison (imprisons, imprisoned, imprisoning), imprisonment, parole, probation, rehabilitate (rehabilitates, rehabilitated, rehabilitating), deter (deters, deterred, deterring), deterrent (deterrents), execution (executions), custody
 - `b2-words-rights` 权利 (13): freedom (freedoms), liberty (liberties), oppress (oppresses, oppressed, oppressing), oppression, persecute (persecutes, persecuted, persecuting), persecution, asylum, civil, humanitarian, violate (violates, violated, violating), violation (violations), entitlement (entitlements), rights
 - `b2-words-justice` 正义 (11): injustice, unfair, corrupt, compensate (compensates, compensated, compensating), grievance (grievances), uphold (upholds, upheld, upholding), overturn (overturns, overturned, overturning), retribution, wrongful, equitable, impartiality
@@ -323,6 +327,7 @@
 - `b2-words-bonds` 情感纽带 (12): bond (bonds), companionship, rapport, reconcile (reconciles, reconciled, reconciling), reconciliation, mutual, betray (betrays, betrayed, betraying), betrayal (betrayals), loyalty, jealousy, dependable, estranged
 - `b2-words-motivation` 动机 (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` 肢体语言 (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
+- `b2-words-bending-grabbing-and-staring` 弯腰、抓取和凝视 (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
 - `b2-words-wellbeing` 身心健康 (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
 - `b2-words-sports-and-competitions` 运动和比赛 (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
 - `b2-words-on-the-field-and-at-sea` 赛场和海上 (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
@@ -352,6 +357,7 @@
 | `b2-words-population` | 词汇 | 1 | 无 |
 | `b2-words-change-verbs` | 词汇 | 1 | 无 |
 | `b2-words-history` | 词汇 | 1 | 无 |
+| `b2-words-kingdoms-and-the-past` | 词汇 | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | 词汇 | 1 | 无 |
 | `b2-words-politics` | 词汇 | 1 | 无 |
 | `b2-words-social-issues` | 词汇 | 1 | 无 |
@@ -408,6 +414,7 @@
 | `b2-words-materials-2` | 词汇 | 4 | 无 |
 | `b2-words-around-the-house` | 词汇 | 4 | `b2-words-materials-2` |
 | `b2-words-sewing-and-mending` | 词汇 | 4 | `b2-words-around-the-house` |
+| `b2-words-pipes-wires-and-nails` | 词汇 | 4 | `b2-words-around-the-house` |
 | `future-continuous-and-future-perfect` | 语法 | 4 | `will-for-the-future`、`present-perfect-or-past-simple` |
 | `writing-an-opinion-essay` | 写作 | 4 | `introductions-and-conclusions` |
 | `b2-words-journalism` | 词汇 | 5 | 无 |
@@ -436,6 +443,7 @@
 | `b2-words-thinking-verbs` | 词汇 | 6 | 无 |
 | `b2-words-digital-learning` | 词汇 | 6 | 无 |
 | `b2-words-vocations` | 词汇 | 6 | 无 |
+| `b2-words-jobs-and-roles` | 词汇 | 6 | `b2-words-vocations` |
 | `b2-words-character` | 词汇 | 6 | 无 |
 | `appositives`（已有） | 语法 | 6 | `relative-clauses` |
 | `mixed-conditionals` | 语法 | 6 | `third-conditional` |
@@ -473,6 +481,7 @@
 | `b2-words-law` | 词汇 | 9 | 无 |
 | `b2-words-court` | 词汇 | 9 | 无 |
 | `b2-words-crime-2` | 词汇 | 9 | 无 |
+| `b2-words-bombs-traps-and-theft` | 词汇 | 9 | `b2-words-crime-2` |
 | `b2-words-punishment` | 词汇 | 9 | 无 |
 | `b2-words-rights` | 词汇 | 9 | 无 |
 | `b2-words-justice` | 词汇 | 9 | 无 |
@@ -494,6 +503,7 @@
 | `b2-words-bonds` | 词汇 | 10 | 无 |
 | `b2-words-motivation` | 词汇 | 10 | 无 |
 | `b2-words-body-language` | 词汇 | 10 | 无 |
+| `b2-words-bending-grabbing-and-staring` | 词汇 | 10 | `b2-words-body-language` |
 | `b2-words-wellbeing` | 词汇 | 10 | 无 |
 | `b2-words-sports-and-competitions` | 词汇 | 10 | `b2-words-wellbeing` |
 | `b2-words-on-the-field-and-at-sea` | 词汇 | 10 | `b2-words-sports-and-competitions` |

@@ -500,7 +500,9 @@ topic b2-words-around-the-house complete meaning spell
 topic b2-words-assessment complete meaning spell
 topic b2-words-behavior complete meaning spell
 topic b2-words-belief complete meaning spell
+topic b2-words-bending-grabbing-and-staring complete meaning spell
 topic b2-words-body-language complete meaning spell
+topic b2-words-bombs-traps-and-theft complete meaning spell
 topic b2-words-bonds complete meaning spell
 topic b2-words-cause-and-effect complete meaning spell
 topic b2-words-certainty complete meaning spell
@@ -542,8 +544,10 @@ topic b2-words-history complete meaning spell
 topic b2-words-identity complete meaning spell
 topic b2-words-information complete meaning spell
 topic b2-words-innovation complete meaning spell
+topic b2-words-jobs-and-roles complete meaning spell
 topic b2-words-journalism complete meaning spell
 topic b2-words-justice complete meaning spell
+topic b2-words-kingdoms-and-the-past complete meaning spell
 topic b2-words-kitchens-canteens-and-shops complete meaning spell
 topic b2-words-language complete meaning spell
 topic b2-words-law complete meaning spell
@@ -573,6 +577,7 @@ topic b2-words-parts-of-the-body complete meaning spell
 topic b2-words-personality-3 complete meaning spell
 topic b2-words-personality-types complete meaning spell
 topic b2-words-persuasion complete meaning spell
+topic b2-words-pipes-wires-and-nails complete meaning spell
 topic b2-words-policing complete meaning spell
 topic b2-words-politics complete meaning spell
 topic b2-words-population complete meaning spell

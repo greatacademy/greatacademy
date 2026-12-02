@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 154 topics (125 of vocabulary, 16 of grammar, 13 of writing) · 1380 headwords, 4228 by the end of the level
+- **Size:** 10 units · 159 topics (130 of vocabulary, 16 of grammar, 13 of writing) · 1425 headwords, 4273 by the end of the level
 
 ## Aim
 
@@ -28,6 +28,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-population` Population (11): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` Verbs of Change (11): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
 - `b2-words-history` History (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
+- `b2-words-kingdoms-and-the-past` Kingdoms and the Past (9): kingdom (kingdoms), royal, noble (nobles), Confucius, Confucianism, BC, memorial (memorials), arrow (arrows), bow (bows, bowed, bowing)
 - `b2-words-war-and-peace` War and Peace (9): conflict (conflicts), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), missile (missiles), civilian (civilians)
 - `b2-words-politics` Politics (9): democracy (democracies), parliament (parliaments), minister (ministers), elect (elects, elected, electing), opposition, legislation, regime (regimes), monarchy (monarchies), political
 - `b2-words-social-issues` Social Issues (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
@@ -135,6 +136,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-materials-2` Materials (12): timber, fabric (fabrics), textile (textiles), synthetic, ceramic (ceramics), mineral (minerals), ore (ores), iron, copper, alloy (alloys), crude, polyester
 - `b2-words-around-the-house` Around the House (9): blanket (blankets), carpet (carpets), ceiling (ceilings), curtain (curtains), furniture, vase (vases), cottage (cottages), washroom (washrooms), basin (basins)
 - `b2-words-sewing-and-mending` Sewing and Mending (9): needle (needles), sew (sews, sewed, sewn, sewing), tailor (tailors), cloth (cloths), collar (collars), handkerchief (handkerchiefs), string (strings), fold (folds, folded, folding), polish (polishes, polished, polishing)
+- `b2-words-pipes-wires-and-nails` Pipes, Wires and Nails (9): nail (nails, nailed), wire (wires), pipe (pipes), plug (plugs, plugged, plugging), tube (tubes), tank (tanks), net (nets), drill (drills, drilled, drilling), capsule (capsules)
 
 **Grammar**
 
@@ -197,6 +199,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-thinking-verbs` Verbs of Thinking (12): interpret (interprets, interpreted, interpreting), clarify (clarifies, clarified, clarifying), elaborate (elaborates, elaborated, elaborating), categorize (categorizes, categorized, categorizing), classify (classifies, classified, classifying), distinguish (distinguishes, distinguished, distinguishing), differentiate (differentiates, differentiated, differentiating), integrate (integrates, integrated, integrating), synthesize (synthesizes, synthesized, synthesizing), formulate (formulates, formulated, formulating), generalize (generalizes, generalized, generalizing), infer (infers, inferred, inferring)
 - `b2-words-digital-learning` Digital Learning (12): e-learning, virtual, webinar (webinars), module (modules), interactive, self-paced, tutorial (tutorials), forum (forums), distraction (distractions), multitask (multitasks, multitasked, multitasking), bandwidth, hybrid
 - `b2-words-vocations` Vocations (12): vocational, profession (professions), occupation (occupations), apprenticeship (apprenticeships), aspire (aspires, aspired, aspiring), aspiration (aspirations), pursue (pursues, pursued, pursuing), fulfill (fulfills, fulfilled, fulfilling), devoted, rewarding, dedicated, vocation (vocations)
+- `b2-words-jobs-and-roles` Jobs and Roles (9): chairman (chairmen, chairwoman, chairwomen), salesman (salesmen, saleswoman, saleswomen), clerk (clerks), chemist (chemists), operator (operators), photographer (photographers), politician (politicians), consultant (consultants), applicant (applicants)
 - `b2-words-character` Character (11): determination, persistence, patience, integrity, humility, humble (humbler, humblest), arrogant, courageous, self-discipline, compassion, compassionate
 
 **Grammar**
@@ -285,6 +288,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-law` The Law (11): legal, illegal, lawful, unlawful, statute (statutes), constitution (constitutions), constitutional, clause (clauses), legalize (legalizes, legalized, legalizing), prohibit (prohibits, prohibited, prohibiting), prohibition
 - `b2-words-court` The Court (12): defendant (defendants), prosecutor (prosecutors), prosecute (prosecutes, prosecuted, prosecuting), plaintiff (plaintiffs), jury (juries), verdict (verdicts), guilty, innocent, testify (testifies, testified, testifying), testimony (testimonies), lawsuit (lawsuits), attorney (attorneys)
 - `b2-words-crime-2` Crime (12): offense (offenses), offender (offenders), criminal, fraud, burglary (burglaries), burglar (burglars), assault (assaults, assaulted, assaulting), kidnap (kidnaps, kidnapped, kidnapping), smuggle (smuggles, smuggled, smuggling), bribe (bribes), bribery, arson
+- `b2-words-bombs-traps-and-theft` Bombs, Traps and Theft (9): bomb (bombs, bombed, bombing), explode (explodes, exploded, exploding), murder (murders, murdered, murdering), theft (thefts), trap (traps, trapped, trapping), trick (tricks, tricked, tricking), threaten (threatens, threatened, threatening), spy (spies, spied, spying), incident (incidents)
 - `b2-words-punishment` Punishment (11): punishment (punishments), penalty (penalties), imprison (imprisons, imprisoned, imprisoning), imprisonment, parole, probation, rehabilitate (rehabilitates, rehabilitated, rehabilitating), deter (deters, deterred, deterring), deterrent (deterrents), execution (executions), custody
 - `b2-words-rights` Rights (13): freedom (freedoms), liberty (liberties), oppress (oppresses, oppressed, oppressing), oppression, persecute (persecutes, persecuted, persecuting), persecution, asylum, civil, humanitarian, violate (violates, violated, violating), violation (violations), entitlement (entitlements), rights
 - `b2-words-justice` Justice (11): injustice, unfair, corrupt, compensate (compensates, compensated, compensating), grievance (grievances), uphold (upholds, upheld, upholding), overturn (overturns, overturned, overturning), retribution, wrongful, equitable, impartiality
@@ -323,6 +327,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-bonds` Bonds (12): bond (bonds), companionship, rapport, reconcile (reconciles, reconciled, reconciling), reconciliation, mutual, betray (betrays, betrayed, betraying), betrayal (betrayals), loyalty, jealousy, dependable, estranged
 - `b2-words-motivation` Motivation (11): intrinsic, extrinsic, purposeful, fulfillment, recognition, self-motivated, apathy, apathetic, complacent, inspiration, enthusiasm
 - `b2-words-body-language` Body Language (12): articulate (articulates, articulated, articulating), convey (conveys, conveyed, conveying), gesture (gestures), nonverbal, verbal, posture (postures), facial, expression (expressions), tone (tones), misinterpret (misinterprets, misinterpreted, misinterpreting), clarification (clarifications), eloquent
+- `b2-words-bending-grabbing-and-staring` Bending, Grabbing and Staring (9): chew (chews, chewed, chewing), choke (chokes, choked, choking), shave (shaves, shaved, shaving), bend (bends, bent, bending), stare (stares, stared, staring), grab (grabs, grabbed, grabbing), drag (drags, dragged, dragging), fetch (fetches, fetched, fetching), seize (seizes, seized, seizing)
 - `b2-words-wellbeing` Wellbeing (11): mindfulness, meditate (meditates, meditated, meditating), relaxation, therapeutic, holistic, harmony, tranquil, soothing, rejuvenate (rejuvenates, rejuvenated, rejuvenating), self-care, gratitude
 - `b2-words-sports-and-competitions` Sports and Competitions (9): golf, rugby, bowling, skateboard (skateboards, skateboarding), league (leagues), tournament (tournaments), relay (relays), wrestle (wrestles, wrestled, wrestling), opponent (opponents)
 - `b2-words-on-the-field-and-at-sea` On the Field and at Sea (9): tackle (tackles, tackled, tackling), dive (dives, dived, dove, diving), swing (swings, swung, swinging), bounce (bounces, bounced, bouncing), amateur (amateurs), kit (kits), sail (sails, sailed, sailing), crew (crews), captain (captains)
@@ -352,6 +357,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-population` | vocabulary | 1 | none |
 | `b2-words-change-verbs` | vocabulary | 1 | none |
 | `b2-words-history` | vocabulary | 1 | none |
+| `b2-words-kingdoms-and-the-past` | vocabulary | 1 | `b2-words-history` |
 | `b2-words-war-and-peace` | vocabulary | 1 | none |
 | `b2-words-politics` | vocabulary | 1 | none |
 | `b2-words-social-issues` | vocabulary | 1 | none |
@@ -408,6 +414,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-materials-2` | vocabulary | 4 | none |
 | `b2-words-around-the-house` | vocabulary | 4 | `b2-words-materials-2` |
 | `b2-words-sewing-and-mending` | vocabulary | 4 | `b2-words-around-the-house` |
+| `b2-words-pipes-wires-and-nails` | vocabulary | 4 | `b2-words-around-the-house` |
 | `future-continuous-and-future-perfect` | grammar | 4 | `will-for-the-future`, `present-perfect-or-past-simple` |
 | `writing-an-opinion-essay` | writing | 4 | `introductions-and-conclusions` |
 | `b2-words-journalism` | vocabulary | 5 | none |
@@ -436,6 +443,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-thinking-verbs` | vocabulary | 6 | none |
 | `b2-words-digital-learning` | vocabulary | 6 | none |
 | `b2-words-vocations` | vocabulary | 6 | none |
+| `b2-words-jobs-and-roles` | vocabulary | 6 | `b2-words-vocations` |
 | `b2-words-character` | vocabulary | 6 | none |
 | `appositives` (existing) | grammar | 6 | `relative-clauses` |
 | `mixed-conditionals` | grammar | 6 | `third-conditional` |
@@ -473,6 +481,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-law` | vocabulary | 9 | none |
 | `b2-words-court` | vocabulary | 9 | none |
 | `b2-words-crime-2` | vocabulary | 9 | none |
+| `b2-words-bombs-traps-and-theft` | vocabulary | 9 | `b2-words-crime-2` |
 | `b2-words-punishment` | vocabulary | 9 | none |
 | `b2-words-rights` | vocabulary | 9 | none |
 | `b2-words-justice` | vocabulary | 9 | none |
@@ -494,6 +503,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-bonds` | vocabulary | 10 | none |
 | `b2-words-motivation` | vocabulary | 10 | none |
 | `b2-words-body-language` | vocabulary | 10 | none |
+| `b2-words-bending-grabbing-and-staring` | vocabulary | 10 | `b2-words-body-language` |
 | `b2-words-wellbeing` | vocabulary | 10 | none |
 | `b2-words-sports-and-competitions` | vocabulary | 10 | `b2-words-wellbeing` |
 | `b2-words-on-the-field-and-at-sea` | vocabulary | 10 | `b2-words-sports-and-competitions` |
