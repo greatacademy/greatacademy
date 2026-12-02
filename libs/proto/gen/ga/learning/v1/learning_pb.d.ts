@@ -1543,7 +1543,9 @@ export declare type Question = Message<"ga.learning.v1.Question"> & {
   feedback: boolean;
 
   /**
-   * can_skip is true where "I don't know" is allowed (the diagnostic only).
+   * can_skip is true where "I don't know" is allowed: everywhere but a quiz, whose
+   * questions may be left unanswered, and an essay. Outside the diagnostic it counts
+   * as a wrong answer.
    *
    * @generated from field: bool can_skip = 5;
    */

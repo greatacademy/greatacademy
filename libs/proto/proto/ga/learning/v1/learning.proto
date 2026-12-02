@@ -497,7 +497,9 @@ message Question {
   // feedback is true when each answer is judged at once (lessons, reviews);
   // false when results come at the end (quizzes, the diagnostic). Reading is judged at once.
   bool feedback = 4;
-  // can_skip is true where "I don't know" is allowed (the diagnostic only).
+  // can_skip is true where "I don't know" is allowed: everywhere but a quiz, whose
+  // questions may be left unanswered, and an essay. Outside the diagnostic it counts
+  // as a wrong answer.
   bool can_skip = 5;
   // lesson is the lesson's progress, for lessons only.
   optional LessonProgress lesson = 6;

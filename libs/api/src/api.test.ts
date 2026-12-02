@@ -433,6 +433,18 @@ describe("LearningService", () => {
     expect(after.stats?.learned).toBe(1);
   });
 
+  it("lets a lesson question be skipped with I don't know, counted as wrong and showing the solution", async () => {
+    await skipToLessons();
+    const dash = await learning.getDashboard({ courseId: COURSE });
+    const { session } = await learning.startTask({ courseId: COURSE, task: dash.tasks.find((t) => t.kind.case === "lesson")! });
+    expect(question(session).canSkip).toBe(true);
+    const skipped = await learning.submitAnswer({ sessionId: session!.id, index: 0, response: "", skip: true });
+    expect(skipped.feedback).toMatchObject({ correct: false });
+    expect(skipped.feedback?.answer).not.toBe("");
+    expect(skipped.feedback?.solution?.values.en).not.toBe("");
+    expect(question(skipped.session).lesson).toMatchObject({ knowledgePoint: 0, streak: 0 });
+  });
+
   it("only starts offered tasks", async () => {
     await skipToLessons();
     const task = { kind: { case: "lesson" as const, value: { topicId: "two-step-equations" } } };

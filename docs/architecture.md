@@ -27,7 +27,7 @@ This document describes the system as built: technology choices, repository stru
 3. **Never lower the bar.** These are pedagogical rules from the book, enforced by the engine, not left to UI choices:
    - a knowledge point is passed only by demonstrated performance;
    - students cannot edit their knowledge profile;
-   - no "I don't know" button outside the diagnostic.
+   - "I don't know" counts as a wrong answer everywhere but the diagnostic, so it never spares the learner a question.
 4. **Event log first.** Every answer, task and diagnostic response is appended to an immutable event log.
    - The student model (repetition state, ability, XP) is derived state that can be rebuilt by replaying the log through the engine.
    - Changing a parameter of the engine is therefore a replay, not a data migration.

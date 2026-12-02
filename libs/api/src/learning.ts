@@ -194,9 +194,12 @@ async function speakingOf(db: Db, learnerId: string, now: number) {
   };
 }
 
-/** feedbackOf is the feedback on an answer, with a model's verdict when one judged it; a text sent back for a rewrite shows no model answer. */
-function feedbackOf(problem: Problem, verdict: Verdict, judged?: { readonly row: JudgmentRow; readonly revise: boolean }) {
-  const hide = judged?.revise || (!verdict.correct && problem.answer.judged !== undefined && !judged);
+/**
+ * feedbackOf is the feedback on an answer, with a model's verdict when one judged it; a text sent back for a rewrite
+ * shows no model answer. A question skipped with "I don't know" shows its solution, the question being over.
+ */
+function feedbackOf(problem: Problem, verdict: Verdict, judged?: { readonly row: JudgmentRow; readonly revise: boolean }, skipped = false) {
+  const hide = judged?.revise || (!verdict.correct && problem.answer.judged !== undefined && !judged && !skipped);
   return {
     correct: verdict.correct,
     ...(verdict.feedback && { message: text(verdict.feedback) }),
@@ -912,7 +915,10 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       const run = out.row.state as RunState;
       return {
         ...(answersAtOnce(run) && {
-          feedback: { ...feedbackOf(out.answered.problem, out.answered.verdict), ...(heard && { heard: heard.text }) },
+          feedback: {
+            ...feedbackOf(out.answered.problem, out.answered.verdict, undefined, out.answered.skipped),
+            ...(heard && { heard: heard.text }),
+          },
         }),
         session,
       };

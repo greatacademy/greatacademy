@@ -131,6 +131,8 @@ A passed lesson:
 
 **Reference.** Before answering a review question, the learner may look at the lesson of the knowledge point it asks. The server marks the question when the reference is opened, so the mark does not depend on the client. A correct answer after it counts fully toward passing, but earns `referenceCredit` of a correct answer's share of the repetition's result and of the XP, and the review earns no perfect bonus; the event counts these answers as `referenced`. Looking something up is better than guessing, and costs less than a failed review.
 
+**"I don't know".** A question of a lesson, a review or a reading may be answered "I don't know". It counts as a wrong answer, with the same consequences, and shows the answer and its solution at once; in a multistep problem it ends the problem. It spares a learner who cannot answer from making one up, such as drawing every stroke of a character not remembered before the answer can be checked, and keeps guesses out of the record: the answer is stored as skipped. A quiz has none, since its questions may be left unanswered, and neither has an essay, which is set aside instead.
+
 ## 7. Quizzes
 
 After every 150 XP, once at least four topics are learned, the learner is offered a quiz: eight questions, one per topic, with no hints and no feedback until the end. Three quarters of the topics are the most recently learned, and the rest are sampled from older topics. Topics the last quiz asked are left out while there are enough others, and so is a topic that another chosen topic encompasses with weight at least `minCoverWeight`, since that question already tests it.

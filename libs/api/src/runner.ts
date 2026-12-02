@@ -272,9 +272,13 @@ export interface Answered {
   readonly event?: TaskEvent;
 }
 
-/** canSkip tells whether a run allows "I don't know": only the diagnostic does. */
+/**
+ * canSkip tells whether a run allows "I don't know": every run but a quiz, whose questions may be left unanswered, and
+ * the lesson of an essay, which is set aside instead. Outside the diagnostic it counts as a wrong answer, and spares a
+ * learner who cannot answer a made-up one, such as the strokes of a character not remembered.
+ */
 export function canSkip(run: RunState): boolean {
-  return run.kind === "diagnostic";
+  return run.kind !== "quiz" && !(run.kind === "lesson" && run.lesson.essay === true);
 }
 
 /** Given is a verdict reached outside the checkers, such as a model's on a judged answer, with its score. */
