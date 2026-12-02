@@ -45,7 +45,7 @@ const STAGES = [
     packs: [preA1, a1, a2, b1],
     most: 0,
   },
-  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 184 },
+  { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 139 },
 ] as const;
 
 describe("the Ministry's word lists", () => {

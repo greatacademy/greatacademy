@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 164 topics (135 of vocabulary, 16 of grammar, 13 of writing) · 1470 headwords, 4318 by the end of the level
+- **Size:** 10 units · 169 topics (140 of vocabulary, 16 of grammar, 13 of writing) · 1515 headwords, 4363 by the end of the level
 
 ## Aim
 
@@ -58,6 +58,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-economy` The Economy (10): economic, recession (recessions), inflation, investment (investments), investor (investors), shareholder (shareholders), boom (booms), deficit (deficits), wealthy, prosperity
 - `b2-words-companies` Companies (10): corporation (corporations), firm (firms), enterprise (enterprises), startup (startups), franchise (franchises), merger (mergers), competitor (competitors), monopoly (monopolies), partnership (partnerships), multinational (multinationals)
 - `b2-words-management` Management (9): objective (objectives), priority (priorities), delegate (delegates, delegated, delegating), supervise (supervises, supervised, supervising), coordinate (coordinates, coordinated, coordinating), negotiate (negotiates, negotiated, negotiating), negotiation (negotiations), implement (implements, implemented, implementing), evaluate (evaluates, evaluated, evaluating)
+- `b2-words-groups-and-members` Groups and Members (9): agency (agencies), association (associations), institute (institutes), membership (memberships), leadership, panel (panels), representative (representatives), register (registers, registered, registering), foundation (foundations)
 - `b2-words-employment` Employment (12): workforce (workforces), recruit (recruits, recruited, recruiting), recruitment, dismiss (dismisses, dismissed, dismissing), redundant, layoff (layoffs), freelance, trainee (trainees), internship (internships), apprentice (apprentices), promotion (promotions), workload (workloads)
 - `b2-words-finance` Finance (11): revenue (revenues), expenditure (expenditures), asset (assets), funding, grant (grants), subsidy (subsidies), mortgage (mortgages), bankrupt, dividend (dividends), savings, audit (audits)
 - `b2-words-work-conditions` Working Conditions (10): union (unions), maternity, paternity, harassment, hazard (hazards), compensation, exploitation, entitled, discriminate (discriminates, discriminated, discriminating), fairness
@@ -165,7 +166,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-information` Information and Trust (12): misinformation, disinformation, censorship, censor (censors, censored, censoring), transparency, transparent, credible, credibility, biased, impartial, fact-check (fact-checks, fact-checked, fact-checking), hoax (hoaxes)
 - `b2-words-reporting-verbs` Reporting Verbs (11): allege (alleges, alleged, alleging), disclose (discloses, disclosed, disclosing), imply (implies, implied, implying), speculate (speculates, speculated, speculating), quote (quotes, quoted, quoting), cite (cites, cited, citing), condemn (condemns, condemned, condemning), urge (urges, urged, urging), confess (confesses, confessed, confessing), remark (remarks, remarked, remarking), reiterate (reiterates, reiterated, reiterating)
 - `b2-words-online-media` Online Media (11): algorithm (algorithms), trending, hashtag (hashtags), meme (memes), livestream (livestreams), creator (creators), moderator (moderators), engagement, notification (notifications), troll (trolls), subscriber (subscribers)
+- `b2-words-seeing-and-showing` Seeing and Showing (9): visible, vision (visions), visual, display (displays, displayed, displaying), blank (blanks), spot (spots, spotted, spotting), plain (plains, plainer, plainest), version (versions), format (formats)
 - `b2-words-logic` Logic (11): premise (premises), assumption (assumptions), logic, logical, illogical, fallacy (fallacies), flawed, contradict (contradicts, contradicted, contradicting), contradiction (contradictions), counterargument (counterarguments), refute (refutes, refuted, refuting)
+- `b2-words-comparing-and-contrasting` Comparing and Contrasting (9): comparison (comparisons), contrast (contrasts, contrasted), differ (differs, differed), distinct, identical, vary (varies, varied, varying), contrary, contradictory, correspond (corresponds, corresponded, corresponding)
 - `b2-words-tone` Tone and Attitude (11): sarcastic, ironic, sincere, cynical, optimistic, pessimistic, skeptical, critical, enthusiastic, indifferent, sympathetic
 - `b2-words-film-and-tv` Film and Television (13): sitcom (sitcoms), thriller (thrillers), horror, animation, cast (casts), screenplay (screenplays), sequel (sequels), subtitle (subtitles), dub (dubs, dubbed, dubbing), genre (genres), blockbuster (blockbusters), trailer (trailers), critic (critics)
 - `b2-words-music-poems-and-riddles` Music, Poems and Riddles (9): jazz, chorus (choruses), symphony (symphonies), compose (composes, composed, composing), composition (compositions), rhyme (rhymes, rhymed, rhyming), riddle (riddles), recite (recites, recited, reciting), novelist (novelists)
@@ -270,6 +273,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-networks` Networks (12): telecommunications, broadband, transmit (transmits, transmitted, transmitting), transmission, frequency (frequencies), antenna (antennas), streaming, latency, server (servers), database (databases), interface (interfaces), compatible
 - `b2-words-tech-ethics` Technology and Ethics (12): accountability, accountable, misuse (misuses, misused, misusing), discriminatory, unintended, oversight, liability (liabilities), liable, ethically, manipulative, exploitative, trustworthy
 - `b2-words-transitions` Transitions (12): transition (transitions), transformation, progression, advancement, upheaval, disruption, stagnation, stagnant, momentum, trajectory (trajectories), modernize (modernizes, modernized, modernizing), modernization
+- `b2-words-before-and-after` Before and After (9): afterward (afterwards), initial (initials), prior, subsequent, instant (instants), proceed (proceeds, proceeded, proceeding), session (sessions), secondary, extend (extends, extended, extending)
 
 **Grammar**
 
@@ -296,6 +300,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-bombs-traps-and-theft` Bombs, Traps and Theft (9): bomb (bombs, bombed, bombing), explode (explodes, exploded, exploding), murder (murders, murdered, murdering), theft (thefts), trap (traps, trapped, trapping), trick (tricks, tricked, tricking), threaten (threatens, threatened, threatening), spy (spies, spied, spying), incident (incidents)
 - `b2-words-punishment` Punishment (11): punishment (punishments), penalty (penalties), imprison (imprisons, imprisoned, imprisoning), imprisonment, parole, probation, rehabilitate (rehabilitates, rehabilitated, rehabilitating), deter (deters, deterred, deterring), deterrent (deterrents), execution (executions), custody
 - `b2-words-rights` Rights (13): freedom (freedoms), liberty (liberties), oppress (oppresses, oppressed, oppressing), oppression, persecute (persecutes, persecuted, persecuting), persecution, asylum, civil, humanitarian, violate (violates, violated, violating), violation (violations), entitlement (entitlements), rights
+- `b2-words-rules-and-limits` Rules and Limits (9): restrict (restricts, restricted, restricting), limit (limits, limiting), tolerate (tolerates, tolerated, tolerating), approve (approves, approved, approving), entitle (entitles, entitling), license (licence, licenses, licences, licensed), appropriate, suitable, rigid
 - `b2-words-justice` Justice (11): injustice, unfair, corrupt, compensate (compensates, compensated, compensating), grievance (grievances), uphold (upholds, upheld, upholding), overturn (overturns, overturned, overturning), retribution, wrongful, equitable, impartiality
 - `b2-words-policing` Policing (12): patrol (patrols, patrolled, patrolling), investigation (investigations), detective (detectives), suspect (suspects, suspected, suspecting), forensic, fingerprint (fingerprints), interrogate (interrogates, interrogated, interrogating), warrant (warrants), raid (raids), informant (informants), alibi (alibis), motive (motives)
 - `b2-words-government` Government (12): govern (governs, governed, governing), governance, federal, municipal, bureaucracy (bureaucracies), bureaucratic, servant (servants), administration, administrative, jurisdiction, decree (decrees), veto (vetoes, vetoed, vetoing)
@@ -375,6 +380,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-economy` | vocabulary | 2 | none |
 | `b2-words-companies` | vocabulary | 2 | none |
 | `b2-words-management` | vocabulary | 2 | none |
+| `b2-words-groups-and-members` | vocabulary | 2 | `b2-words-management` |
 | `b2-words-employment` | vocabulary | 2 | none |
 | `b2-words-finance` | vocabulary | 2 | none |
 | `b2-words-work-conditions` | vocabulary | 2 | none |
@@ -431,7 +437,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-information` | vocabulary | 5 | none |
 | `b2-words-reporting-verbs` | vocabulary | 5 | none |
 | `b2-words-online-media` | vocabulary | 5 | none |
+| `b2-words-seeing-and-showing` | vocabulary | 5 | `b2-words-online-media` |
 | `b2-words-logic` | vocabulary | 5 | none |
+| `b2-words-comparing-and-contrasting` | vocabulary | 5 | `b2-words-logic` |
 | `b2-words-tone` | vocabulary | 5 | none |
 | `b2-words-film-and-tv` | vocabulary | 5 | none |
 | `b2-words-music-poems-and-riddles` | vocabulary | 5 | `b2-words-film-and-tv` |
@@ -485,6 +493,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-networks` | vocabulary | 8 | none |
 | `b2-words-tech-ethics` | vocabulary | 8 | none |
 | `b2-words-transitions` | vocabulary | 8 | none |
+| `b2-words-before-and-after` | vocabulary | 8 | `b2-words-transitions` |
 | `wish-and-if-only` | grammar | 8 | `third-conditional` |
 | `cutting-wordiness` (existing) | writing | 8 | `active-and-passive-voice` |
 | `writing-a-problem-solution-essay` | writing | 8 | `writing-an-opinion-essay` |
@@ -494,6 +503,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-bombs-traps-and-theft` | vocabulary | 9 | `b2-words-crime-2` |
 | `b2-words-punishment` | vocabulary | 9 | none |
 | `b2-words-rights` | vocabulary | 9 | none |
+| `b2-words-rules-and-limits` | vocabulary | 9 | `b2-words-rights` |
 | `b2-words-justice` | vocabulary | 9 | none |
 | `b2-words-policing` | vocabulary | 9 | none |
 | `b2-words-government` | vocabulary | 9 | none |

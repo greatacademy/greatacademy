@@ -499,6 +499,7 @@ topic b2-words-animals-and-people complete meaning spell
 topic b2-words-annoyance-surprise-and-fear complete meaning spell
 topic b2-words-around-the-house complete meaning spell
 topic b2-words-assessment complete meaning spell
+topic b2-words-before-and-after complete meaning spell
 topic b2-words-behavior complete meaning spell
 topic b2-words-belief complete meaning spell
 topic b2-words-bending-grabbing-and-staring complete meaning spell
@@ -513,6 +514,7 @@ topic b2-words-charts-ranks-and-stages complete meaning spell
 topic b2-words-climate-change complete meaning spell
 topic b2-words-coasts-and-borders complete meaning spell
 topic b2-words-companies complete meaning spell
+topic b2-words-comparing-and-contrasting complete meaning spell
 topic b2-words-court complete meaning spell
 topic b2-words-crime-2 complete meaning spell
 topic b2-words-cyber complete meaning spell
@@ -538,6 +540,7 @@ topic b2-words-genetics complete meaning spell
 topic b2-words-gentle-genuine-and-wise complete meaning spell
 topic b2-words-globalization complete meaning spell
 topic b2-words-government complete meaning spell
+topic b2-words-groups-and-members complete meaning spell
 topic b2-words-growing-up complete meaning spell
 topic b2-words-health-systems complete meaning spell
 topic b2-words-heritage complete meaning spell
@@ -597,8 +600,10 @@ topic b2-words-research-2 complete meaning spell
 topic b2-words-rights complete meaning spell
 topic b2-words-risk complete meaning spell
 topic b2-words-ruin-chaos-and-loss complete meaning spell
+topic b2-words-rules-and-limits complete meaning spell
 topic b2-words-science-verbs complete meaning spell
 topic b2-words-scientific-adjectives complete meaning spell
+topic b2-words-seeing-and-showing complete meaning spell
 topic b2-words-sewing-and-mending complete meaning spell
 topic b2-words-skills complete meaning spell
 topic b2-words-social-issues complete meaning spell
