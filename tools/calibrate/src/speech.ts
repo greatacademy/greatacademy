@@ -1,5 +1,5 @@
 import { decryptSecret } from "@ga/api";
-import { type Heard, heardResponse, MIN_ACCURACY, referencePhrases, speechChecker, spokenWords } from "@ga/content";
+import { type Heard, heardResponse, referencePhrases, speechChecker, spokenWords } from "@ga/content";
 import { type Db, type NewCall, prices, providers, recordCalibration, recordCalls } from "@ga/db";
 import { callCost, readWav, type SpeechConfig, SpeechFailed, type SpeechProvider, speechProvider } from "@ga/judge";
 
@@ -24,6 +24,17 @@ const RETRIED = new Set(["status-429", "status-401"]);
  * missing one changed sound.
  */
 export const MIN_CAUGHT = 0.8;
+
+/**
+ * ZH_MIN_KEPT and ZH_MIN_CAUGHT are the bars of pronunciation in Chinese, lenient by the owner's choice: a reading right
+ * is failed almost never, in each group of speakers (people, synthetic voices) and of lengths (two characters or fewer,
+ * three or more), and at least a quarter of the clips changed, in each group of lengths, fail.
+ */
+export const ZH_MIN_KEPT = 0.97;
+export const ZH_MIN_CAUGHT = 0.25;
+
+/** lengthOf groups a clip by its reference: "word" for two Han characters or fewer, else "text". */
+const lengthOf = (c: SpeechClip) => (((c.reference ?? c.said).match(/\p{Script=Han}/gu) ?? []).length <= 2 ? "word" : "text");
 
 /** MAX_WER is the share of words a speech-to-text route may get wrong in recordings said correctly (*starting*). */
 export const MAX_WER = 0.05;
@@ -138,6 +149,8 @@ export interface SpeechReport {
   readonly accepted?: number;
   /** caught is, for pronunciation labeled by construction, the share of clips read with one sound changed that fail. */
   readonly caught?: number;
+  /** groups are, for pronunciation in Chinese, each group's share: of its clips read right passed, or changed failed. */
+  readonly groups?: readonly { readonly name: string; readonly clips: number; readonly share: number }[];
   /** corrected are the ids of clips whose errors were heard as the correct sentence: the silent correction E4.5 looks for. */
   readonly corrected: readonly string[];
   /** agreement compares, for pronunciation, the checker's verdicts on what was heard with the people's ratings. */
@@ -250,7 +263,8 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
         heardWords[i] = spokenWords(heard.lexical ?? heard.text);
         heardAs[i] = heard;
         if (clip.reference) {
-          const expected = { mode: "read", reference: clip.reference, minAccuracy: MIN_ACCURACY };
+          // The checker's own bar for the reference.
+          const expected = { mode: "read", reference: clip.reference };
           verdicts[i] = speechChecker.check(expected, heardResponse(heard)).correct;
         }
       } catch (e) {
@@ -315,8 +329,37 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
     const verdictOf = (c: SpeechClip) => verdicts[index.get(c.id)!];
     const made = part.filter((c) => c.label === true);
     const changed = part.filter((c) => c.label === false);
-    const madeShare = made.length ? made.filter((c) => verdictOf(c) === true).length / made.length : 0;
-    const caughtShare = changed.length ? changed.filter((c) => verdictOf(c) === false).length / changed.length : 0;
+    // In Chinese, the least share among the groups of speakers and lengths, each judged apart.
+    const lenient = run.language.startsWith("zh");
+    const groups = (of: readonly SpeechClip[], by: (c: SpeechClip) => string) => {
+      const out = new Map<string, SpeechClip[]>();
+      for (const c of of) out.set(by(c), [...(out.get(by(c)) ?? []), c]);
+      return [...out.values()];
+    };
+    const least = (of: readonly SpeechClip[][], ok: (c: SpeechClip) => boolean) =>
+      of.length ? Math.min(...of.map((g) => g.filter(ok).length / g.length)) : 0;
+    const named: { name: string; clips: number; share: number }[] = [];
+    if (lenient) {
+      for (const g of groups(made, (c) => `${c.source} ${lengthOf(c)}`))
+        named.push({
+          name: `read right, ${g[0]!.source}, ${lengthOf(g[0]!)}`,
+          clips: g.length,
+          share: least([g], (c) => verdictOf(c) === true),
+        });
+      for (const g of groups(changed, lengthOf))
+        named.push({ name: `changed, ${lengthOf(g[0]!)}`, clips: g.length, share: least([g], (c) => verdictOf(c) === false) });
+    }
+    const madeShare = lenient
+      ? least(
+          groups(made, (c) => `${c.source} ${lengthOf(c)}`),
+          (c) => verdictOf(c) === true,
+        )
+      : least([made], (c) => verdictOf(c) === true);
+    const caughtShare = lenient
+      ? least(groups(changed, lengthOf), (c) => verdictOf(c) === false)
+      : least([changed], (c) => verdictOf(c) === false);
+    const keptBar = lenient ? ZH_MIN_KEPT : MIN_KEPT;
+    const caughtBar = lenient ? ZH_MIN_CAUGHT : MIN_CAUGHT;
     const agreed =
       run.use === "pronunciation" && !labeled
         ? agreement(
@@ -329,7 +372,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
     const verbatimRun = judged(criterion);
     // With phrases, a set that holds errors must also show that the phrases do not hide them.
     const passed = labeled
-      ? part.length >= minClips && madeShare >= MIN_KEPT && caughtShare >= MIN_CAUGHT
+      ? part.length >= minClips && madeShare >= keptBar && caughtShare >= caughtBar
       : agreed
         ? agreed.passed
         : verbatimRun
@@ -344,7 +387,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       model: run.model,
       promptVersion: "",
       measured: labeled ? madeShare : agreed ? agreed.kappa : verbatimRun ? Math.min(keptShare, acceptedShare) : 1 - wer,
-      bar: labeled ? MIN_KEPT : agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
+      bar: labeled ? keptBar : agreed ? agreed.humanKappa : verbatimRun ? MIN_KEPT : 1 - MAX_WER,
       passed,
       at,
     });
@@ -356,6 +399,7 @@ export async function runSpeechCalibration(db: Db, run: SpeechRun, at: Date): Pr
       wordErrorRate: wer,
       ...(verbatimRun && { kept: keptShare, accepted: acceptedShare }),
       ...(labeled && { accepted: madeShare, caught: caughtShare }),
+      ...(named.length > 0 && { groups: named }),
       ...(withPhrases && errorClips > 0 && { kept: keptShare }),
       corrected,
       ...(agreed && { agreement: agreed }),
@@ -386,7 +430,9 @@ export function renderSpeechReport(r: SpeechReport, route: { providerName: strin
       : r.criterion.startsWith("stt:")
         ? `Clips heard with the sentence meant as phrases, as repeating and reading aloud hear them; passed when at most ${(MAX_WER * 100).toFixed(0)}% of the words of the correct ones are heard wrong and, when the set holds errors, at least ${(MIN_KEPT * 100).toFixed(0)}% of those, read against the sentence meant, are still marked wrong.`
         : r.caught !== undefined
-          ? `Clips read right and with one sound changed, labeled by how they were made; passed when the checker passes at least ${(MIN_KEPT * 100).toFixed(0)}% of those read right and fails ${(MIN_CAUGHT * 100).toFixed(0)}% of those changed.`
+          ? r.criterion.startsWith("pronunciation:zh")
+            ? `Clips read right and with one sound changed, labeled by how they were made; passed when the checker passes at least ${(ZH_MIN_KEPT * 100).toFixed(0)}% of those read right in each group of speakers and lengths, and fails ${(ZH_MIN_CAUGHT * 100).toFixed(0)}% of those changed in each group of lengths.`
+            : `Clips read right and with one sound changed, labeled by how they were made; passed when the checker passes at least ${(MIN_KEPT * 100).toFixed(0)}% of those read right and fails ${(MIN_CAUGHT * 100).toFixed(0)}% of those changed.`
           : "Clips rated by two people, passed when the checker agrees with them as they agree with each other.",
     "",
     "| Clips | By people | Word for word | Word error rate | Passed |",
@@ -395,6 +441,14 @@ export function renderSpeechReport(r: SpeechReport, route: { providerName: strin
     "",
     ...(r.caught !== undefined && r.accepted !== undefined
       ? [`Read right and passed: ${(r.accepted * 100).toFixed(1)}%. One sound changed and failed: ${(r.caught * 100).toFixed(1)}%.`, ""]
+      : []),
+    ...(r.groups
+      ? [
+          "| Group | Clips | Share |",
+          "| :--- | ---: | ---: |",
+          ...r.groups.map((g) => `| ${g.name} | ${g.clips} | ${(g.share * 100).toFixed(1)}% |`),
+          "",
+        ]
       : []),
     ...(r.kept !== undefined && r.accepted !== undefined
       ? [`Errors still marked wrong: ${(r.kept * 100).toFixed(1)}%. Correct sentences marked right: ${(r.accepted * 100).toFixed(1)}%.`, ""]

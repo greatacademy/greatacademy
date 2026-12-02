@@ -181,6 +181,52 @@ describe("runSpeechCalibration", () => {
     expect(strict).toMatchObject({ accepted: 0.5, caught: 1, passed: false });
   });
 
+  it("holds Chinese pronunciation to lenient bars, each group of speakers and lengths apart", async () => {
+    // 40 words and 40 sentences, half read right; a person reads right sentences 0, 4, 8, ...
+    const clips = Array.from({ length: 80 }, (_, i) => {
+      const word = i < 40;
+      const text = word ? "买书" : "下午我们去买书";
+      return clip(i, { said: text, reference: text, label: i % 2 === 0, source: !word && i % 4 === 0 ? "person" : "synthetic" });
+    });
+    const run = (accuracy: (i: number) => number) => {
+      let at = 0;
+      return runSpeechCalibration(
+        db,
+        {
+          use: "pronunciation",
+          language: "zh-CN",
+          providerId,
+          model: "default",
+          clips,
+          aiKeysSecret: SECRET,
+          read: () => second,
+          minClips: 80,
+          concurrency: 1,
+          hear: () =>
+            fakeSpeech(() => {
+              const i = at++;
+              return { text: clips[i]!.said, confidence: 0.9, seconds: 1, accuracy: accuracy(i) };
+            }),
+        },
+        AT,
+      );
+    };
+    // Right readings all pass; a quarter of the changed ones in each length fail.
+    const [lenient] = await run((i) => (i % 2 === 0 ? 90 : i % 8 === 1 ? 50 : 85));
+    expect(lenient).toMatchObject({ criterion: "pronunciation:zh-CN", accepted: 1, caught: 0.25, passed: true });
+    expect(lenient!.groups?.map((g) => g.name)).toEqual([
+      "read right, synthetic, word",
+      "read right, person, text",
+      "read right, synthetic, text",
+      "changed, word",
+      "changed, text",
+    ]);
+    expect(renderSpeechReport(lenient!, { providerName: "Speech", model: "default" })).toContain("| changed, text | 20 | 25.0% |");
+    // One person's sentence read right and failed is a tenth of that group: the route fails, though the rest pass.
+    const [strict] = await run((i) => (i === 40 ? 50 : i % 2 === 0 ? 90 : 50));
+    expect(strict).toMatchObject({ accepted: 0.9, caught: 1, passed: false });
+  });
+
   it("compares pronunciation verdicts with people's ratings", async () => {
     const clips = Array.from({ length: 10 }, (_, i) =>
       clip(i, { said: "sheep", reference: "sheep", ratings: i < 5 ? [true, true] : [false, false], source: "person" }),
