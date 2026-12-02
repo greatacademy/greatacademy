@@ -350,6 +350,13 @@ const communication = vocabularyTopic({
       "Is it {true} that you're moving to Shanghai? | That's not {true}! I didn't eat your cake! | It's a {true} story. It happened to my grandpa.",
       "social electric",
     ),
+    word(
+      "communication communications",
+      "sharing information or ideas, by talking, writing or in other ways",
+      "交流；通讯",
+      "Good {communication} between parents and children is important. | The storm cut all {communications}, so we had no phone or internet.|addresses passwords | Email is a quick form of {communication}.",
+      "information address",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -378,6 +385,7 @@ const communication = vocabularyTopic({
       explain|a word made clear;the rules of a game from a teacher;why someone was late|explain means making something clear to someone; mean means having a meaning|explain 是向别人解释清楚；mean 是意思是|mean/meant=mean is what a word does, not what a person does to make it clear to someone=mean 是词语的意思，不是人向别人解释;reply/replied=reply means answering a message, not making rules or a word clear=reply 是回复消息，不是把规则或词语讲清楚|ex · plain|ai for the long a sound|ai 发长 a 音
       mean|the meaning of a word;"huge" and very big;not wanting to hurt someone|mean means having a meaning or wanting to do something; explain means making it clear|mean 是意思是或本意；explain 是解释清楚|explain/explains=explain is what a person does to make something clear, and a word does not explain itself=explain 是人把事情讲清楚，词语不会自己解释;reply/replies=reply means answering a message, not having a meaning=reply 是回复消息，不是表示某种意思|mean|past *meant*, with ea said like short e|过去式 *meant*，ea 读短元音 e
       true|moving to Shanghai;not eating someone's cake;a story that happened to a grandpa|true means right and not false; social means about meeting people|true 是真的；social 是社交的|social=social means about meeting and spending time with people, not right or not false=social 是社交的，不是真实的;electric=electric means working with electricity, not right or not false=electric 是用电的，不是真实的|true|-ue at the end, said like *oo*|结尾 -ue 读作 *oo*
+      communication|parents and children understanding each other;phone and internet cut by a storm;email as a quick way|communication is sharing ideas and information; information is the facts themselves|communication 是交流；information 是信息本身|information=information is facts, not the sharing between parents and children=information 是信息，不是交流;address/addresses=an address is where someone lives or gets email, not the way people talk=address 是地址，不是交流;password/passwords=a password is a secret word, not phones and internet=password 是密码，不是通讯|good communication · a form of communication|*communication* has a double m, from *communicate*|*communication* 有两个 m，来自 *communicate*
     `,
   },
 });

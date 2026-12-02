@@ -448,6 +448,20 @@ const peopleTogether = vocabularyTopic({
       "Our {host} invited us to her home and cooked a wonderful dinner. | Beijing was the {host} city of the 2008 Olympic Games, so the Games were held there. | Thank your {host} for the party before you leave her home.",
       "guest joke",
     ),
+    word(
+      "discussion discussions",
+      "a talk about something, where people share ideas",
+      "讨论",
+      "We had a long {discussion} about where to go on holiday. | After the film, the class had a {discussion} about its ending. | There was a lot of {discussion} at the meeting, but no one agreed.|friendship kiss",
+      "joke hug",
+    ),
+    word(
+      "introduction introductions",
+      "the first part of a book or a talk; telling people each other's names",
+      "介绍；引言",
+      "Read the {introduction} first: it tells you what the book is about. | After the {introductions}, everyone at the party knew each other's names.|jokes hugs | The teacher gave a short {introduction} to the new lesson.",
+      "friendship joke",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -476,6 +490,8 @@ const peopleTogether = vocabularyTopic({
       introduce|telling Tom the name of a friend Lisa;meeting someone's parents;telling a class your own name|you introduce people by telling them each other's names; you agree when you have the same idea|introduce 是介绍彼此的名字；agree 是想法相同|agree=agree means having the same idea, and you cannot agree a person to someone=agree 是想法相同，不能把一个人 agree 给别人;argue=argue means talking angrily, not telling people each other's names=argue 是生气地争吵，不是介绍彼此的名字|introduce someone to someone · introduce yourself|in · tro · duce, with -duce said like *dyoos*|in · tro · duce，-duce 读作 *dyoos*
       everybody|all the children listening to a story;all the students in the room;all your friends and their parents|everybody means every person; nobody means no person|everybody 是每个人；nobody 是没有人|nobody=nobody means no person, not all the people=nobody 是没有人，不是所有的人;somebody=somebody means one person you do not name, not all the people=somebody 是某一个没说出是谁的人，不是所有的人|everybody · say goodbye to everybody|every + body, one word, and it takes *is*, not *are*|every + body 合成一个词，后面用 *is*，不用 *are*
       host|a woman who invited us and cooked dinner;the city where the 2008 Games were held;the person whose home a party is in|a host has the guests; a guest visits the host|host 是招待客人的主人；guest 是来访的客人|guest=guest is a person who visits someone's home or an event, not the person or place that holds it=guest 是去别人家或参加活动的客人，不是举办的人或地方;joke=joke is something funny you say, not a person or place that holds an event=joke 是好笑的话，不是举办活动的人或地方|thank your host · the host city|the h is said, and -st at the end|h 要发音，结尾是 -st
+      discussion|where to go on holiday;a film's ending;a meeting where no one agreed|a discussion is a talk where people share ideas; a joke is something said to make people laugh|discussion 是讨论；joke 是笑话|joke=a joke makes people laugh, not a long talk about plans=joke 是笑话，不是讨论;hug=a hug is holding someone in your arms, not talking=hug 是拥抱，不是谈话;friendship=friendship is being friends, not a talk at a meeting=friendship 是友谊;kiss=a kiss is not a talk at a meeting=kiss 是亲吻，不是谈话|have a discussion about · a class discussion|*discussion* is *discuss* + -ion, with ss said like sh|*discussion* 是 *discuss* 加 -ion
+      introduction|the first part of a book;learning names at a party;the start of a lesson|an introduction is the start of a book or telling people each other's names; a joke is said to make people laugh|introduction 是介绍、引言；joke 是笑话|joke/jokes=a joke makes people laugh, it doesn't tell you what a book is about or people's names=joke 是笑话;hug/hugs=a hug is holding someone, it doesn't tell you names=hug 是拥抱;friendship=friendship is being friends, not the first part of a book or lesson=friendship 是友谊|the introduction to a book · make the introductions|*introduction* is *introduce* without the e, + -tion|*introduction* 是 *introduce* 去 e 加 -tion
     `,
   },
 });

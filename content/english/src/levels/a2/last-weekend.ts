@@ -93,6 +93,13 @@ const pastTime = vocabularyTopic({
       "Once {upon} a time, there was a little girl. | Once {upon} a time, an old man lived in a small house. | The cat jumped {upon} the table.",
       "during until",
     ),
+    word(
+      "twice",
+      "two times",
+      "两次",
+      "I brush my teeth {twice} a day, in the morning and at night. | She has been to Beijing {twice}: once in 2019 and again last year. | This room is {twice} as big as my old one.",
+      "once never",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -119,6 +126,7 @@ const pastTime = vocabularyTopic({
       while|doing two things at the same time;a call when you were out;watching children when I'm in a shop|while means in the same time as another action; until means up to a time|while 是在另一个动作进行的同时；until 是直到|during=during comes before a noun like *the film*, not before an action like *I cook* or *you were out*=during 后面接 *the film* 这样的名词，不接 *I cook*、*you were out* 这样的动作;until=until means up to the moment something happens and then stopping, not at the same time as it=until 是到某事发生为止，不是和它同时|while I cook · while you were out|wh said like w, and the silent e at the end|wh 读作 w，词尾 e 不发音
       until|waiting for someone to come back;nine o'clock closing;going home when it got dark|until means up to a time and then stopping; since means from a time in the past|until 是到某时为止；since 是从过去某时起|while=while means at the same time as an action, not up to a time and then stopping=while 是与某个动作同时，不是到某时为止;since=since means from a time in the past until now, not up to a time ahead=since 是从过去某时到现在，不是到将来某时为止|until nine o'clock · wait until|one l at the end: un · til|结尾只有一个 l：un · til
       upon|a story about a little girl;a story about an old man;a cat on a table|upon means on, and starts many stories; during means all through a time|upon 是在……上，常用于故事开头；during 是在……期间|during=during means all through a time, and *once during a time* is not English=during 是在……期间，没有 *once during a time* 的说法;until=until means up to a time, not on=until 是直到，不是在……上|up · on|*up* and *on* in one word|*up* 和 *on* 合成一个词
+      twice|morning and night;once in 2019 and again last year;two times as big|twice means two times; once means one time|twice 是两次；once 是一次|once=once means one time, but morning and night, or 2019 and last year, are two times=once 是一次，而这里是两次;never=never means not at any time, but she has been there=never 是从不，但她去过|twice a day · twice as big|*twice* has the i of *nice* and ends in -ce|*twice* 的 i 读 *nice* 的音，以 -ce 结尾
     `,
   },
 });
@@ -199,6 +207,20 @@ const relatives = vocabularyTopic({
       "Will you {marry} me?|wife son | My aunt is going to {marry} a doctor next year. | Tom wants to {marry} Lucy, and she wants to be his wife.|born son",
       "born wife",
     ),
+    word(
+      "grandson grandsons",
+      "the son of your son or daughter",
+      "孙子；外孙",
+      "My grandmother loves her {grandson}: he visits her every week. | Grandpa took his {grandson} to the zoo. | They have two {grandsons} and one granddaughter.|husbands uncles",
+      "husband uncle",
+    ),
+    word(
+      "granddaughter granddaughters",
+      "the daughter of your son or daughter",
+      "孙女；外孙女",
+      "Grandma reads stories to her {granddaughter} every night. | Their {granddaughter} is getting married next month, and the whole family is coming. | My grandfather has three {granddaughters} but no grandsons.|wives aunts",
+      "wife aunt",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -225,6 +247,8 @@ const relatives = vocabularyTopic({
       married|a sister's kind husband;this is my husband;an uncle with no wife|married means having a husband or a wife; born means come into the world|married 是已婚；born 是出生|born=born means coming into the world as a baby, not having a husband or a wife=born 是出生，不是有丈夫或妻子;ill=ill means not well, not having a husband or a wife=ill 是生病，不是有丈夫或妻子|get married · be married|the double r, and -ied at the end|双写 r，结尾是 -ied
       born|a birthday at two in the morning;a young cat born in May;a brother only three days old|born means come into the world as a baby; married means having a husband or a wife|born 是出生；married 是已婚|married=married means having a husband or a wife, not coming into the world=married 是有丈夫或妻子，不是出生;ill=ill means not well, and it does not tell how old someone is or when their birthday is=ill 是生病，不表示几岁或哪天生日|be born in May|always *was born* or *were born*, never *borned*|总是说 *was born* 或 *were born*，没有 *borned*
       marry|asking someone to be your husband or wife;an aunt and a doctor;Tom and Lucy|marry means to become husband and wife; born means to come into the world|marry 是结婚；born 是出生|born=born is about coming into the world as a baby, not about a husband and a wife=born 是出生，和结婚无关;wife=wife is a woman with a husband, not something you do=wife 是妻子，不是动作;son=son is a boy child, not something you do=son 是儿子，不是动作|mar · ry|two r's, and y changes to i in *marries*|两个 r，*marries* 变 y 为 i
+      grandson|a boy who visits his grandmother;a trip to the zoo with Grandpa;two of them and one granddaughter|a grandson is the son of your child; a son is your own child|grandson 是孙子、外孙；son 是儿子|husband/husbands=a husband is the man you are married to, not your child's son=husband 是丈夫;uncle/uncles=an uncle is your parent's brother, not your child's son=uncle 是叔叔、舅舅|my grandson · a grandson and a granddaughter|*grandson* is *grand* + *son*|*grandson* 是 *grand* 加 *son*
+      granddaughter|stories every night from Grandma;a wedding next month;three of them but no grandsons|a granddaughter is the daughter of your child; a daughter is your own child|granddaughter 是孙女、外孙女；daughter 是女儿|wife/wives=a wife is the woman a man is married to, not his child's daughter=wife 是妻子;aunt/aunts=an aunt is your parent's sister, not your child's daughter=aunt 是阿姨、姑姑|my granddaughter · grandsons and granddaughters|*granddaughter* has a double d: grand + daughter|*granddaughter* 有两个 d
     `,
   },
 });

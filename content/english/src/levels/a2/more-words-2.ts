@@ -252,6 +252,13 @@ const learning = vocabularyTopic({
       "I {trust} my best friend with all my secrets. | Don't {trust} or believe everything you read online. | She has always {trusted} her doctor and believes what he says.|proved claimed",
       "prove claim",
     ),
+    word(
+      "difficulty difficulties",
+      "a problem; something that makes it hard to do something",
+      "困难",
+      "She had {difficulty} finding a job after school.|truth focus | The plan ran into {difficulties} when the money ran out.|truths opinions | He reads with {difficulty} because his eyes are weak.|truth knowledge",
+      "effort truth",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -282,6 +289,7 @@ const learning = vocabularyTopic({
       opinion|a film that was too long in my view;something different each person thinks;saying what I think|an opinion is what you think; a fact is true for everyone|opinion 是观点；fact 是事实|fact/facts=a fact is something true for everyone, not what one person thinks=fact 是对谁都成立的事实，不是一个人的想法;rumor/rumors=a rumor is a story people pass on, not what you yourself think=rumor 是人们传的说法，不是你自己的想法|in my opinion · give your opinion|*in my opinion*, not *in my opinion I think*|说 *in my opinion*，不要再加 *I think*
       prove|being at home and showing it;photos that showed he was there;many tests about smoking|to prove is to show something is true; to claim is to say it without showing it|prove 是证明；claim 是声称|claim/claimed=to claim is to say something without showing it, not to show it with photos or tests=claim 是只说不证明，不是用照片或实验证明;trust/trusted=to trust is to believe someone, not to show that something is true=trust 是相信，不是证明|prove that · prove it|noun *proof*|名词 *proof*
       trust|secrets told to a best friend;believing what you read online;believing a doctor|to trust is to believe someone is honest; to prove is to show something is true|trust 是信任；prove 是证明|prove/proved=to prove is to show that something is true, not to believe someone is honest=prove 是证明，不是相信别人诚实;claim/claimed=to claim is to say something is true, not to believe someone=claim 是声称，不是相信别人|trust someone · trust your doctor|noun too: *trust* between friends|也可作名词：朋友之间的 *trust*
+      difficulty|finding a job;money running out;weak eyes|a difficulty is a problem, something hard; an effort is trying hard|difficulty 是困难；effort 是努力|effort=effort is how hard you try, but you don't have effort finding a job=effort 是努力;truth/truths=truth is what is true, not a problem=truth 是真相，不是问题;focus=focus is paying attention, not a problem=focus 是专注;opinion/opinions=an opinion is what you think, not a problem with money=opinion 是看法;knowledge=knowledge is what you know, not reading slowly with weak eyes=knowledge 是知识|have difficulty doing · with difficulty|*difficulty* is *difficult* + -y, and *difficulties* in the plural|*difficulty* 是 *difficult* 加 -y，复数 *difficulties*
     `,
   },
 });

@@ -169,6 +169,7 @@ topic a2-words-around-the-house complete meaning spell
 topic a2-words-at-the-doctor complete meaning spell
 topic a2-words-body-2 complete meaning spell
 topic a2-words-body-and-health complete meaning spell
+topic a2-words-britain-and-europe complete meaning spell
 topic a2-words-business-and-work complete meaning spell
 topic a2-words-causes-and-effects complete meaning spell
 topic a2-words-clothes-sizes-and-weights complete meaning spell
@@ -177,8 +178,10 @@ topic a2-words-common-words complete meaning spell
 topic a2-words-communication complete meaning spell
 topic a2-words-community-actions complete meaning spell
 topic a2-words-competition complete meaning spell
+topic a2-words-continents-and-oceans complete meaning spell
 topic a2-words-cooking complete meaning spell
 topic a2-words-countries-and-directions complete meaning spell
+topic a2-words-countries-and-nationalities complete meaning spell
 topic a2-words-describing-places complete meaning spell
 topic a2-words-eating-out-and-meeting-people complete meaning spell
 topic a2-words-events complete meaning spell

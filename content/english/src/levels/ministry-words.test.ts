@@ -18,11 +18,11 @@ import { pack as preA1 } from "./pre-a1/index.ts";
 const taughtBy = (packs: readonly Pack[]) =>
   new Set(packs.flatMap((p) => p.vocabulary.flatMap((b) => b.words.map((w) => w.toLowerCase()))));
 
-/** untaught are the entries of a list none of whose spellings the packs teach; an entry of several words, such as "ice cream", is taught by teaching each word. */
+/** untaught are the entries of a list none of whose spellings the packs teach; an entry of several words, such as "ice cream" or "ice-cream", is taught by teaching each word. */
 const untaught = (list: readonly string[], packs: readonly Pack[]) => {
   const taught = taughtBy(packs);
   return list.filter(
-    (entry) => !entryForms(entry).some((f) => taught.has(f) || (f.includes(" ") && f.split(" ").every((w) => taught.has(w)))),
+    (entry) => !entryForms(entry).some((f) => taught.has(f) || (/[ -]/u.test(f) && f.split(/[ -]/u).every((w) => taught.has(w)))),
   );
 };
 
@@ -43,7 +43,7 @@ const STAGES = [
     level: "B1",
     list: [...SENIOR_REQUIRED_WORDS, ...beyond(SENIOR_BASE_WORDS, known([LEVEL_3_WORDS]))],
     packs: [preA1, a1, a2, b1],
-    most: 125,
+    most: 79,
   },
   { stage: "senior selective", level: "B2", list: SENIOR_SELECTIVE_WORDS, packs: [preA1, a1, a2, b1, b2], most: 410 },
 ] as const;

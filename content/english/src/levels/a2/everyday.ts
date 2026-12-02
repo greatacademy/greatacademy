@@ -189,6 +189,13 @@ const sounds = vocabularyTopic({
       "The school {bell} rings at eight.|voice secret | Ring the {bell} on your bike! | I heard the {bell}, so I opened the door.",
       "secret mistake",
     ),
+    word(
+      "silence",
+      "no sound at all",
+      "寂静；沉默",
+      "There was {silence} in the room: nobody said a word. | The teacher asked for {silence} during the test. | We stood in {silence} for one minute to remember the dead.",
+      "noise voice",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -215,6 +222,7 @@ const sounds = vocabularyTopic({
       mistake|wrong answers in a spelling test;taking someone's bag by error;something everyone makes while learning|a mistake is something not right; a secret is something you do not tell|mistake 是错误；secret 是不告诉别人的事|secret=secret is something you tell nobody, not something that is wrong=secret 是不告诉别人的事，不是做错的事;guess=guess is an answer you are not sure of, not something you got wrong=guess 是没有把握的回答，不是做错的事|mis · take|mis- + take|mis- 加 take
       secret|something not to tell anyone;a party Mom does not know about;what best friends tell only each other;something not to tell Tom|a secret is something you tell nobody; a mistake is something wrong|secret 是不告诉别人的事；mistake 是做错的事|mistake=mistake is something that is not right, not something you keep from other people=mistake 是做错的事，不是瞒着别人的事;noise=noise is a loud sound, not something you keep from other people=noise 是吵闹的声响，不是瞒着别人的事|se · cret|e that says its name, as in *see*|e 读字母本音，和 *see* 一样
       bell|the school day starting;a bike;the door|a bell rings; a voice is the sound you make when you speak|bell 会响；voice 是说话的声音|voice=voice is the sound a person makes when speaking, not something that rings at school=voice 是人说话的声音，学校里响的不是它;secret=secret is something you don't tell, it cannot ring=secret 是秘密，不会响;mistake=mistake is something wrong, you cannot hear it at the door=mistake 是错误，门口听不到|bell|a short e, and two l's|短元音 e，两个 l
+      silence|nobody saying a word;quiet during a test;standing for one minute|silence is no sound at all; noise is loud sound|silence 是寂静、沉默；noise 是噪音|noise=noise is loud sound, but nobody said a word=noise 是吵闹声，和寂静相反;voice=a voice is the sound a person makes, not no sound at all=voice 是人的声音，不是没有声音|in silence · break the silence|*silence* is the noun of *silent*: SI · lence|*silence* 是 *silent* 的名词
     `,
   },
 });

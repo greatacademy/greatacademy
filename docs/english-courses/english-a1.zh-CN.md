@@ -6,7 +6,7 @@
 - **级别：** CEFR A1，面向以英语为外语的学习者
 - **先修：** 入门级，或掌握其中的词以及用 *be*、*have*、*can* 造的句子
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 12 个单元 · 82 个知识点（词汇 52 个，语法 19 个，写作 11 个）· 579 个词条，本级结束时累计 743 个
+- **规模：** 12 个单元 · 82 个知识点（词汇 52 个，语法 19 个，写作 11 个）· 580 个词条，本级结束时累计 744 个
 
 ## 目标
 
@@ -179,7 +179,7 @@
 **词汇**
 
 - `a1-words-sports-and-music` 运动与音乐 (13): sport (sports), game (games), ball (balls), music, song (songs), dance (dances, danced, dancing), sing (sings, sang, sung, singing), ride (rides, rode, ridden, riding), bike (bikes), football, basketball, movie (movies), film (films)
-- `a1-words-hobbies` 爱好 (12): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite (favorites), team (teams), park (parks), free (freer, freest)
+- `a1-words-hobbies` 爱好 (13): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite (favorites), team (teams), park (parks), free (freer, freest), crayon (crayons)
 - `a1-words-parties` 聚会 (10): party (parties), gift (gifts), invite (invites, invited, inviting), concert (concerts), club (clubs), enjoy (enjoys, enjoyed, enjoying), laugh (laughs, laughed, laughing), chess, drum (drums), kite (kites)
 - `a1-words-actions` 说和想 (12): say (says, said, saying), tell (tells, told, telling), think (thinks, thought, thinking), hear (hears, heard, hearing), talk (talks, talked, talking), stay (stays, stayed, staying), hope (hopes, hoped, hoping), let (lets, letting), begin (begins, began, begun, beginning), end (ends, ended, ending), wish (wishes, wished, wishing), move (moves, moved, moving)
 

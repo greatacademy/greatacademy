@@ -351,6 +351,13 @@ const thingsWeBuy = vocabularyTopic({
       "I put my keys in the {pocket} of my jeans. | This jacket has four {pockets}.|wallets bags | There's a hole in the {pocket} of my coat, so I lost my coins.",
       "wallet bag",
     ),
+    word(
+      "handbag handbags",
+      "a small bag for money, keys and other things, often carried by women",
+      "手提包",
+      "She took her wallet out of her {handbag} and paid. | She carries her phone and keys in a small red {handbag}.|necklace ring | I can't find my keys. Are they in your {handbag}?",
+      "scarf necklace",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -378,6 +385,7 @@ const thingsWeBuy = vocabularyTopic({
       uniform|the same clothes for all students every day;blue clothes that show someone is police;a white shirt and black trousers for school|a uniform is the same clothes for a school or a job; a costume is for a play or a party|uniform 是学校或工作的统一服装；costume 是演出或派对的装扮服|costume=costume is clothes for a play or a party that make you look like someone else, not clothes worn every day for school or work=costume 是演出或派对时装扮成别人的服装，不是上学或工作天天穿的;sweater=sweater is one warm piece of clothing, not the special clothes everyone at a school or job wears=sweater 是一件保暖的衣服，不是学校或工作里人人都穿的统一服装|u · ni · form|uni- with u that says its name|uni- 里的 u 读字母本音
       jeans|blue things on the legs with a T-shirt;something too long for the legs;blue things with a hole in the knee|jeans are blue cotton trousers; a sweater is warm with long arms|jeans 是蓝色棉布裤；sweater 是有长袖的保暖衣|sweater=sweater is warm clothing with long arms for your body, not trousers for your legs=sweater 是有长袖、穿在身上的保暖衣，不是穿在腿上的裤子;belt=belt goes around your middle, and it has no legs or knees=belt 系在腰间，没有裤腿，也没有膝盖|jeans|always plural: *my jeans are*|总用复数：*my jeans are*
       pocket|keys in a part of jeans;four of them on a jacket;a hole in a part of a coat|a pocket is part of your clothes; a wallet is a small case you carry|pocket 是衣服的一部分；wallet 是随身带的小钱夹|wallet/wallets=wallet is a small case for money and cards, not part of your clothes=wallet 是装钱和卡的小夹子，不是衣服的一部分;bag/bags=bag is something you carry, not part of your clothes=bag 是拎着的包，不是衣服的一部分|pock · et|ck in the middle, and -et at the end|中间是 ck，结尾是 -et
+      handbag|a wallet taken out to pay;phone and keys in a small red one;keys that are lost|a handbag is a small bag for carrying things; a scarf is worn around the neck|handbag 是手提包；scarf 是围巾|scarf=a scarf is worn around the neck, and you can't keep a wallet or keys in it=scarf 是围巾，不能装钱包或钥匙;necklace=a necklace is worn on the neck, not a bag for keys=necklace 是项链，不是装钥匙的包;ring=a ring is worn on a finger, and it is too small for a phone=ring 是戒指，装不下手机|in my handbag · a leather handbag|*handbag* is *hand* + *bag*|*handbag* 是 *hand* 加 *bag*
     `,
   },
 });

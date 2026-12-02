@@ -14,6 +14,7 @@ import * as moreWords2 from "./more-words-2.ts";
 import * as moreWords3 from "./more-words-3.ts";
 import * as moreWords4 from "./more-words-4.ts";
 import * as moreWords5 from "./more-words-5.ts";
+import * as moreWords6 from "./more-words-6.ts";
 import * as nature from "./nature.ts";
 import * as neighbors from "./neighbors.ts";
 import * as shopping from "./shopping.ts";
@@ -40,6 +41,7 @@ const units = [
   moreWords3,
   moreWords4,
   moreWords5,
+  moreWords6,
 ];
 
 /** topics are the topics of A2. */

@@ -358,6 +358,13 @@ const ambitions = vocabularyTopic({
       "She's very {hard-working}. She's always the last to leave. | {Hard-working} students usually do well.|Part-time Lazy | My grandparents were {hard-working} farmers who worked in the fields from morning to night.",
       "part-time lazy",
     ),
+    word(
+      "successful",
+      "having done what you wanted to do; making money or becoming famous",
+      "成功的",
+      "Her first book was very {successful}: a million people bought it. | He is a {successful} businessman with three companies. | The test was {successful}, and the rocket flew into space.|careless lazy",
+      "lazy careless",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -386,6 +393,7 @@ const ambitions = vocabularyTopic({
       course|cooking on Saturdays;ten weeks;photography online|a course is a set of lessons; an ambition is what you want in life|course 是一套课程；ambition 是人生目标|ambition=ambition is something you want to do in life, not lessons you take=ambition 是人生想做的事，不是要上的课;success=success is something that went well, not lessons you take=success 是办成的事，不是要上的课|take a course · an online course|our said like *or*: course|our 读作 *or*：course
       ambition|becoming a pilot;wanting a company to be the best;working hard to reach it|an ambition is what you really want to do; a success is what went well|ambition 是很想做成的事；success 是已经办成的事|course=course is a set of lessons, not something you really want to do in life=course 是一套课，不是人生很想做的事;success=success is something that already went well, not what you want to do in the future=success 是已经办成的事，不是将来想做的事|my ambition is to · big ambitions|-tion at the end, said like *shun*|结尾 -tion 读作 *shun*
       hard-working|the last to leave;doing well;farming from morning to night|hard-working means working a lot and with care; lazy means not wanting to work|hard-working 是勤奋；lazy 是懒|part-time=part-time means working only some of the day or week, not working a lot with care=part-time 是只工作一部分时间，不是勤奋认真;lazy=lazy means not wanting to work, the opposite of hard-working=lazy 是不想干活，和 hard-working 意思相反|a hard-working student|hard + working with a hyphen|hard 和 working 之间有连字符
+      successful|a book a million people bought;a businessman with three companies;a rocket flying into space|successful means having done well; lazy means not wanting to work|successful 是成功的；lazy 是懒惰的|lazy=lazy means not wanting to work, and lazy people don't build three companies=lazy 是懒惰的;careless=careless means not paying attention, not doing well=careless 是粗心的|a successful businessman · very successful|*successful* has a double c, a double s and one l at the end|*successful* 有两个 c、两个 s，结尾只有一个 l
     `,
   },
 });

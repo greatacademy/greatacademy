@@ -89,6 +89,13 @@ const health = vocabularyTopic({
       "I go to the {dentist} twice a year. | The {dentist} looked at my teeth. | My uncle is a {dentist}, so he always tells me to brush my teeth.",
       "medicine fever",
     ),
+    word(
+      "stomachache stomachaches",
+      "a pain in your stomach",
+      "胃痛；肚子痛",
+      "I ate too much at dinner, and now I have a {stomachache}. | He has a {stomachache} because he drank some bad milk. | The doctor pressed on his stomach to find out why he had a {stomachache}.",
+      "headache toothache",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -115,6 +122,7 @@ const health = vocabularyTopic({
       fever|a very hot head;feeling hot and then cold;a high one that needs medicine|a fever is a hot body; a cough is a noise from your throat|fever 是发烧；cough 是咳嗽|cough=cough is a noise from your throat, not a hot head or a high temperature=cough 是喉咙发出的咳嗽声，不是头发烫或体温高;toothache=toothache is a pain in a tooth, not a hot body=toothache 是牙疼，不是身体发烫|have a fever · a high fever|-er at the end|结尾是 -er
       medicine|three times a day;a bad taste that works;bottles kept from small children|medicine is what you take to get better; a dentist is a doctor for teeth|medicine 是药；dentist 是牙医|dentist=dentist is a doctor for teeth, a person you cannot take or keep in a bottle=dentist 是牙医，是人，不能服用，也不能装进瓶子;pain=pain is the feeling when something hurts, not something you take or keep in a bottle=pain 是疼的感觉，不能服用，也不能装进瓶子|take medicine · medicine bottles|med · i · cine, with c said like s|med · i · cine，c 读作 s
       dentist|a visit twice a year;someone looking at teeth;an uncle who tells me to brush|a dentist is a doctor for your teeth; medicine is what you take|dentist 是牙医；medicine 是吃的药|medicine=medicine is something you take to get better, not a person who looks at teeth=medicine 是治病的药，不是看牙的人;fever=fever is a hot body, not a person=fever 是发烧，不是人|go to the dentist|dent + -ist|dent 加 -ist
+      stomachache|too much dinner;drinking bad milk;a doctor pressing on the stomach|a stomachache is a pain in your stomach; a headache is a pain in your head|stomachache 是胃痛；headache 是头痛|headache=a headache is a pain in your head, not in your stomach=headache 是头痛，不是胃痛;toothache=a toothache is a pain in a tooth, not from too much dinner or bad milk=toothache 是牙痛|have a stomachache · a bad stomachache|*stomachache* is *stomach* + *ache*, with ch said like k twice|*stomachache* 是 *stomach* 加 *ache*，两处 ch 都读 k
     `,
   },
 });

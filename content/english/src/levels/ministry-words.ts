@@ -5141,7 +5141,7 @@ zone
 
 /**
  * entryForms are the spellings that teach an entry, in lower case: each word of "a / b", the American spelling, and
- * a second form in parentheses such as "until (till)".
+ * a second form in parentheses such as "until (till)", with a curly apostrophe read as a straight one.
  */
 export function entryForms(entry: string): readonly string[] {
   const forms = entry
@@ -5151,5 +5151,5 @@ export function entryForms(entry: string): readonly string[] {
   for (const m of entry.matchAll(/AmE ([A-Za-z.\- ]+)/gu)) forms.push((m[1] ?? "").trim());
   const alone = /\(([a-z][a-z\- ]*)\)$/u.exec(entry);
   if (alone?.[1]) forms.push(alone[1]);
-  return forms.filter((s) => s !== "").map((s) => s.toLowerCase());
+  return forms.filter((s) => s !== "").map((s) => s.toLowerCase().replaceAll("’", "'"));
 }

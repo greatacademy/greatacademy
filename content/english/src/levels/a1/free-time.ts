@@ -243,6 +243,13 @@ const hobbies = vocabularyTopic({
       "Are you {free} on Saturday? — Yes, I have no plans. | In my {free} time, I read comics. | The museum is {free}. You don't pay.",
       "fun favorite",
     ),
+    word(
+      "crayon crayons",
+      "a stick of color that children use for drawing",
+      "蜡笔",
+      "The little girl drew a red flower with a {crayon}. | Children love to draw pictures with {crayons}.|cameras guitars | My little brother has a box of twelve {crayons} in different colors.|cameras pianos",
+      "camera guitar",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -272,6 +279,7 @@ const hobbies = vocabularyTopic({
       team|eleven football players;winners of a game;the red one|a team is a group of players; a hobby is something you like to do|team 是一队人；hobby 是爱好|hobby=hobby is something you like to do, not a group of players who win games=hobby 是爱好，不是一队赢比赛的人;park=park is a garden with grass and trees, not a group of players=park 是有草和树的公园，不是一队人|team|ea said like *eat*|ea 读作 *eat* 里的音
       park|football on the grass;many trees;walking the dog|a park is a public garden; a party is a time to eat and have fun|park 是公共花园；party 是聚会|team=team is a group of players, not a place with grass and trees to walk a dog=team 是一队人，不是有草和树、能遛狗的地方;party=party is a time when people eat and have fun, not a place with grass and trees=party 是吃东西、玩乐的聚会，不是有草和树的地方|park|ar said like *car*, and k at the end|ar 读作 *car* 里的音，结尾是 k
       free|a Saturday with no plans;time after work or school;a museum you don't pay for|free means not busy or not costing money; fun means enjoyable|free 是有空或免费；fun 是好玩|fun=fun means enjoyable, but here the point is having no plans or not paying=fun 是好玩，可这里说的是没有安排或不用付钱;favorite=favorite means liked most, not having no plans or not paying=favorite 是最喜欢的，不是没安排或不用付钱|free|a double e at the end|结尾双写 e
+      crayon|a red flower drawn by a little girl;children drawing pictures;a box of twelve colors|a crayon is a stick of color for drawing; a camera takes photos|crayon 是蜡笔；camera 是照相机|camera/cameras=a camera takes photos, and you can't draw a flower with it=camera 是拍照的，不能用来画画;guitar/guitars=a guitar is for playing music, not for drawing=guitar 是弹奏音乐的，不能画画;piano/pianos=a piano is for playing music, and it doesn't come in a box of twelve colors=piano 是乐器，不是十二色一盒的|draw with a crayon · a box of crayons|*crayon* has ay: CRAY · on|*crayon* 里有 ay
     `,
   },
 });

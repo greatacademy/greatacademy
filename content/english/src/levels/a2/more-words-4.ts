@@ -469,6 +469,13 @@ const body = vocabularyTopic({
       "The doctor {treated} his cut, and it soon got better.|weighed ached | Please {treat} the animals kindly. | This new medicine can {treat} many illnesses.",
       "weigh ache",
     ),
+    word(
+      "sleepy sleepier sleepiest",
+      "tired and wanting to sleep",
+      "困倦的",
+      "After a big lunch, I always feel {sleepy}. | The baby is {sleepy}, so put her to bed. | I was so {sleepy} that I fell asleep on the bus.|awake slim",
+      "awake pale",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -498,6 +505,7 @@ const body = vocabularyTopic({
       asleep|a baby and quiet;falling in front of the TV;eyes closed|asleep means sleeping; awake means not sleeping|asleep 是睡着的；awake 是醒着的|pale=pale is a color of the face, not sleeping=pale 是脸色，不是睡着;slim=slim means thin, and being thin does not need quiet=slim 是苗条，和安静无关;blind=you go blind, not fall blind in front of the TV=blind 是失明，不说 fall blind;deaf=deaf is about not hearing, not closed eyes=deaf 是听不见，和闭眼无关|fall asleep · fast asleep|*asleep* comes after a verb: *the baby is asleep*, not *an asleep baby*|*asleep* 放在动词后：*the baby is asleep*
       aid|first help at home;food after a flood;helping hurt people|aid is help; height is how tall something is|aid 是援助；height 是高度|height=height is how tall you are, not help after a flood=height 是身高，不是灾后援助;ache=an ache is a pain, not food sent to help=ache 是疼痛，不是援助;wound=a wound is a cut, not something every family should know=wound 是伤口，不是知识|first aid · food aid|*aid* is close to *help*, and is said like *aide*|*aid* 和 *help* 意思相近
       treat|a cut that soon got better;animals kindly;new medicine|to treat is to care for someone or act toward them; to weigh is to find how heavy|treat 是治疗、对待；weigh 是称重|weigh/weighed=to weigh is to find how heavy something is, and it does not make a cut better=weigh 是称重，治不好伤;ache/ached=to ache is to hurt, and medicine does not ache an illness=ache 是疼，药不会“疼”病|treat a patient · treat someone kindly|*treat* has ea said like *ee*|*treat* 的 ea 读 ee
+      sleepy|feeling this after a big lunch;a baby put to bed;falling asleep on the bus|sleepy means wanting to sleep; awake means not sleeping|sleepy 是困倦的；awake 是醒着的|awake=awake means not sleeping, but a baby going to bed or someone falling asleep is not awake=awake 是醒着，和想睡相反;pale=pale means having a white face, not wanting to sleep=pale 是脸色苍白，不是困;slim=slim means thin, not tired=slim 是苗条，不是困|feel sleepy · a sleepy baby|*sleepy* is *sleep* + -y|*sleepy* 是 *sleep* 加 -y
     `,
   },
 });
@@ -592,6 +600,13 @@ const people = vocabularyTopic({
       "She {nodded} to say yes. | He {nodded} at me and smiled when I came in. | If you agree, {nod} your head.|fool greet",
       "fooled greeted",
     ),
+    word(
+      "fisherman fishermen",
+      "a person who catches fish as a job",
+      "渔民",
+      "The {fisherman} went out in his boat early in the morning. | The {fishermen} sold their fish at the market by the sea.|postmen policemen | My grandfather was a {fisherman} and caught fish all his life.|postman fireman",
+      "postman policeman",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -620,6 +635,7 @@ const people = vocabularyTopic({
       postman|a letter from a pen friend;letters at ten;bikes and letters for a village|a postman brings letters; a policeman keeps people safe|postman 是邮递员；policeman 是警察|fireman/firemen=firemen fight fires, not bring letters=fireman 救火，不送信;policeman/policemen=policemen catch thieves, not bring letters=policeman 抓小偷，不送信;fool=a fool does silly things, not bring letters every morning=fool 是傻瓜，不每天送信|the postman comes · postmen on bikes|*postman* changes to *postmen*; Americans also say *mail carrier*|复数是 *postmen*；美国人也说 *mail carrier*
       fool|swimming a winter river;getting on the wrong bus;eating the cake and saying no|a fool is a silly person, and to fool someone is to trick them; a gentleman is polite and kind|fool 是傻瓜、愚弄；gentleman 是绅士|lady=a lady is a woman, not someone who does something silly=lady 是女士，不是做傻事的人;gentleman=a gentleman is polite, not silly=gentleman 是彬彬有礼的人，不是傻瓜;nod=to nod is to move your head up and down, not to trick someone=nod 是点头，不是骗人;greet=to greet is to say hello, not to trick=greet 是打招呼，不是骗人|don't be a fool · fool someone|*fool* has double o, like *food* and *cool*|*fool* 有两个 o
       nod|saying yes;smiling when I came in;agreeing|to nod is to move your head up and down; to greet is to say hello|nod 是点头；greet 是打招呼|fooled/fool=to fool is to trick, and it cannot say yes=fool 是愚弄，不能表示同意;greeted/greet=you greet a person, not greet your head or greet to say yes=greet 后接人，不接 head|nod your head · nod and smile|*nod* doubles the d: *nodded*, *nodding*|*nod* 双写 d：*nodded*、*nodding*
+      fisherman|going out in a boat;selling fish at the market;catching fish all his life|a fisherman catches fish as a job; a postman brings letters|fisherman 是渔民；postman 是邮递员|postman/postmen=a postman brings letters, he doesn't go out in a boat or sell fish=postman 送信，不出海捕鱼;policeman/policemen=a policeman keeps people safe, he doesn't catch or sell fish=policeman 是警察，不捕鱼卖鱼;fireman=a fireman fights fires, he doesn't catch fish=fireman 是消防员，不捕鱼|a fisherman's boat · two fishermen|*fisherman* is *fisher* + *man*, and two are *fishermen*|*fisherman* 复数是 *fishermen*
     `,
   },
 });

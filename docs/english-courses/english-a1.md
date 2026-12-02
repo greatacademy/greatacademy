@@ -6,7 +6,7 @@
 - **Level:** CEFR A1, for learners of English as a foreign language
 - **Prerequisite(s):** Pre-A1, or knowing its words and sentences with *be*, *have* and *can*
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 82 topics (52 of vocabulary, 19 of grammar, 11 of writing) · 579 headwords, 743 by the end of the level
+- **Size:** 12 units · 82 topics (52 of vocabulary, 19 of grammar, 11 of writing) · 580 headwords, 744 by the end of the level
 
 ## Aim
 
@@ -179,7 +179,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 **Vocabulary**
 
 - `a1-words-sports-and-music` Sports and Music (13): sport (sports), game (games), ball (balls), music, song (songs), dance (dances, danced, dancing), sing (sings, sang, sung, singing), ride (rides, rode, ridden, riding), bike (bikes), football, basketball, movie (movies), film (films)
-- `a1-words-hobbies` Hobbies (12): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite (favorites), team (teams), park (parks), free (freer, freest)
+- `a1-words-hobbies` Hobbies (13): hobby (hobbies), guitar (guitars), piano (pianos), paint (paints, painted, painting), photo (photos), camera (cameras), fun, together, favorite (favorites), team (teams), park (parks), free (freer, freest), crayon (crayons)
 - `a1-words-parties` Parties (10): party (parties), gift (gifts), invite (invites, invited, inviting), concert (concerts), club (clubs), enjoy (enjoys, enjoyed, enjoying), laugh (laughs, laughed, laughing), chess, drum (drums), kite (kites)
 - `a1-words-actions` Saying and Thinking (12): say (says, said, saying), tell (tells, told, telling), think (thinks, thought, thinking), hear (hears, heard, hearing), talk (talks, talked, talking), stay (stays, stayed, staying), hope (hopes, hoped, hoping), let (lets, letting), begin (begins, began, begun, beginning), end (ends, ended, ending), wish (wishes, wished, wishing), move (moves, moved, moving)
 

@@ -240,6 +240,14 @@ const great = vocabularyTopic({
       "Our teacher is very {strict}: we can't talk in class. | My parents are {strict} about bedtime: lights out at nine. | The school has {strict} rules about phones.",
       "curious energetic",
     ),
+    word(
+      "stupid",
+      "not clever; showing bad thinking",
+      "愚蠢的",
+      "It was {stupid} of me to leave my keys at home again. | Don't ask {stupid} questions!|excellent fantastic | That was a {stupid} mistake: you forgot to add two numbers.",
+      "clever excellent",
+      "silly",
+    ),
   ],
   teaching: {
     watchOut: {
@@ -270,6 +278,7 @@ const great = vocabularyTopic({
       curious|children and everything;what was in a box;cats and bags|curious means wanting to know; familiar means known before|curious 是好奇的；familiar 是熟悉的|familiar=familiar means known before, but you want to see what is in the box because you do not know=familiar 是熟悉的;strict=strict is about rules, not wanting to look into bags=strict 是严格的|curious about · curious to know|*curious* ends in -ous; the noun is *curiosity*|*curious* 以 -ous 结尾，名词是 *curiosity*
       energetic|a boy who never stops;a teacher who makes lessons fun;after a good sleep|energetic means full of energy; strict means making people follow rules|energetic 是精力充沛的；strict 是严格的|strict=a strict teacher is about rules, and you do not feel strict after sleep=strict 是严格的;familiar=familiar means known before, not full of energy=familiar 是熟悉的|feel energetic · an energetic boy|*energetic* is *energy* + -etic|*energetic* 来自 *energy*
       strict|no talking in class;bedtime at nine;rules about phones|strict means making people follow rules; energetic means full of energy|strict 是严格的；energetic 是精力充沛的|curious=curious means wanting to know, not making rules=curious 是好奇的;energetic=energetic means full of energy, and it does not stop you from talking=energetic 是精力充沛的|strict rules · strict about|*strict* ends in -ct|*strict* 以 -ct 结尾
+      stupid|keys left at home again;questions you shouldn't ask;forgetting to add two numbers|stupid means not clever; clever means quick to learn and think|stupid 是愚蠢的；clever 是聪明的|clever=clever is the opposite, and leaving keys at home or making a mistake is not clever=clever 意思相反;excellent=excellent means very good, not a bad mistake or a bad question=excellent 是极好的，不是糟糕的错误;fantastic=fantastic means wonderful, not a question you shouldn't ask=fantastic 是极好的|a stupid mistake · it was stupid of me|*stupid* is rude about a person: say *That was a silly mistake* to be kind|*stupid* 说人很不礼貌，委婉时用 *silly*
     `,
   },
 });
@@ -614,10 +623,10 @@ const clubs = vocabularyTopic({
       "general proper",
     ),
     word(
-      "Olympic",
-      "of the Olympic Games",
-      "奥林匹克的",
-      "Beijing held the {Olympic} Games in 2008. | She won an {Olympic} gold medal for swimming. | The {Olympic} rings have five colors.",
+      "Olympic Olympics",
+      "of the Olympic Games; the Olympics are the Games themselves",
+      "奥林匹克的；奥运会",
+      "Beijing held the {Olympic} Games in 2008. | She won an {Olympic} gold medal for swimming.|general central | Athletes from more than 200 countries took part in the 2008 {Olympics} in Beijing.|medals prizes",
       "general central",
     ),
     word(
@@ -657,7 +666,7 @@ const clubs = vocabularyTopic({
       award|paintings;a film;a medal for saving a child|an award is a prize; a duty is something you must do|award 是奖；duty 是职责|duty/duties=a duty is what you must do, and you do not win a duty for paintings=duty 是职责;aim=an aim is what you try to do, not a prize=aim 是目标;activities=activities are things you do, not prizes a film gets=activity 是活动|win an award · be awarded|*award* has a said like *or*: a · WORD|*award* 读作 a · WORD
       duty|helping old people;a doctor;cleaning the classroom|a duty is something you must do; an aim is something you want to do|duty 是职责；aim 是目标|aim=an aim is a goal, and you are not on aim today=aim 是目标;award=an award is a prize, not something you must do=award 是奖|on duty · our duty to|*duty* changes y to i: *duties*|*duty* 的复数 y 变 i
       voluntary|weekends at the hospital;joining a club;a reading program|voluntary means done because you want to, often without pay; proper means right|voluntary 是自愿的；proper 是恰当的|general=general means for most people, but you don't have to is about choosing=general 是一般的;proper=proper means right or correct, not done because you want to=proper 是恰当的|voluntary work · it's voluntary|*voluntary* ends in -ary; a person who does it is a *volunteer*|*voluntary* 以 -ary 结尾，志愿者是 *volunteer*
-      Olympic|Beijing 2008;a gold medal for swimming;five rings|Olympic means of the Olympic Games; general means for most things|Olympic 是奥林匹克的；general 是一般的|general=general means for most things, not the Games in Beijing=general 是一般的;central=central means in the middle, not a gold medal=central 是中心的|the Olympic Games · an Olympic medal|*Olympic* starts with a capital O|*Olympic* 首字母大写
+      Olympic|Beijing 2008;a gold medal for swimming;athletes from 200 countries|Olympic means of the Olympic Games; general means for most things|Olympic 是奥林匹克的；general 是一般的|general=general means for most things, not the Games in Beijing=general 是一般的;central=central means in the middle, not a gold medal=central 是中心的;medal/medals=medals are what winners get, not the Games that athletes take part in=medal 是奖牌，不是运动会;prize/prizes=prizes are what winners get, not the Games themselves=prize 是奖品，不是运动会|the Olympic Games · an Olympic medal|*Olympic* starts with a capital O|*Olympic* 首字母大写
       aim|running 5 km;the ball at the goal;finishing by Friday|an aim is what you want to do, and to aim is to point at; a duty is what you must do|aim 是目标、瞄准；duty 是职责|duty=a duty is what you must do, not what you want to reach in a race=duty 是职责;award/awarded=to award is to give a prize, not to point a ball at a goal=award 是授予;train/trained=to train is to practice, and you do not train the ball at a goal=train 是训练|aim to · aim at|*aim* has ai, like *rain*|*aim* 和 *rain* 一样是 ai
       forward|one step;the holidays;a bus in traffic|forward means toward the front; aloud means in a voice others hear|forward 是向前；aloud 是出声地|aloud=aloud is about your voice, not about moving to the front=aloud 是出声地;absent=absent means not there, and a bus does not move absent=absent 是缺席的;ahead=you look forward to the holidays, not look ahead to them=期待要说 look forward to|look forward to · step forward|*forward* is *for* + *ward*; *backward* is its opposite|*forward* 的反义词是 *backward*
     `,
