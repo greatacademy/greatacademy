@@ -226,6 +226,8 @@ A learner new to a course is placed by an adaptive diagnostic over the topics of
 
 The next question is the unresolved topic that maximizes min(topics resolved if correct, topics resolved if wrong), a binary search over the graph. The diagnostic asks at most min(n, 4 + ⌈2·log₂(n+1)⌉) questions for n topics. Each question uses the topic's diagnostic knowledge point ([Content §3](content.md#3-topics)).
 
+**No feedback.** The diagnostic measures, it does not teach. It says nothing about an answer while it runs, and its result, unlike a lesson's or a review's, does not list its questions, answers and solutions: only how many topics it placed as known. Searching for the edge of what the learner knows, it asks many questions they cannot answer yet; those topics are taught in order by lessons, and a list of mostly wrong answers would only discourage.
+
 Course topics left unresolved count as **not known**: placement errs on the side of teaching, since a lesson on something already known costs minutes, while a gap costs much more later. Foundations are different: a broad course has hundreds, and no affordable number of questions resolves them, so a learner who knows them all would sit through hundreds of lessons they do not need. Foundations left unresolved are therefore placed as known when the answers on foundations show the learner has them: at least `inferFoundationsMinAnswers` answers, of which at least `inferFoundationsRate` are correct. Otherwise they count as not known, and a foundation an answer showed is not known is never placed.
 
 Placed topics start at `placedRepNum`, so they come back for review soon and a lucky placement is corrected by the first review.
