@@ -1721,5 +1721,97 @@ When we got off, my legs were shaking. But I was smiling. "Again?" Tom asked. "A
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-a-cooking-class",
+      title: ["A Cooking Class", "一堂烹饪课"],
+      body: `Last Saturday, my aunt took me to a cooking class for children. It was in a big kitchen at the top of a shopping center. There were eight children and one teacher, a chef called Marco. He came from Italy.
+
+"Today we are going to make pasta," Marco said. "Not from a packet. From flour and eggs!" We all washed our hands and put on white aprons and hats.
+
+First, we made a small mountain of flour on the table. Then we made a hole in the top and broke two eggs into it. We mixed the eggs and flour with our fingers. It was very messy! My hands were yellow and sticky. Marco laughed and showed us how to push the dough with our hands for ten minutes until it was smooth.
+
+Next, we used a machine to roll the dough very thin. Then we cut it into long strips. While the pasta was drying, Marco made a simple tomato sauce with garlic and fresh basil.
+
+At the end, we cooked our pasta in hot water for only three minutes. Then we all sat at a long table and ate together. It was the best pasta I have ever eaten, because I made it myself. Next month, I want to learn to make pizza.`,
+      names: ["Marco", "Italy"],
+      glossed: ["chef", "pasta", "packet", "flour", "aprons", "messy", "sticky", "dough", "roll", "strips", "sauce", "garlic", "basil"],
+      questions: [
+        [
+          ["What did the children make the pasta from?", "孩子们用什么做意大利面？"],
+          ["Flour and eggs", "面粉和鸡蛋"],
+          [
+            ["Rice and milk", "米和牛奶"],
+            ["A packet from the shop", "商店买的一包面"],
+          ],
+          ['"Not from a packet. From flour and eggs!"', "不是用袋装的，是用面粉和鸡蛋！"],
+        ],
+        [
+          ["How long did they cook the pasta?", "他们煮了多久意大利面？"],
+          ["Only three minutes", "只有三分钟"],
+          [
+            ["Ten minutes", "十分钟"],
+            ["One hour", "一个小时"],
+          ],
+          ['"We cooked our pasta in hot water for only three minutes."', "我们把意大利面在热水里只煮了三分钟。"],
+        ],
+        [
+          ["Why was it the best pasta the writer had eaten?", "为什么这是作者吃过最好吃的意大利面？"],
+          ["Because the writer made it", "因为是作者自己做的"],
+          [
+            ["Because it was free", "因为是免费的"],
+            ["Because it was very spicy", "因为很辣"],
+          ],
+          ['"It was the best pasta I have ever eaten, because I made it myself."', "这是我吃过最好吃的意大利面，因为是我自己做的。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-saturday-at-the-animal-shelter",
+      title: ["A Saturday at the Animal Shelter", "在动物收容所的星期六"],
+      body: `Last Saturday, my friend Nina and I helped at the animal shelter for the first time. The shelter looks after dogs and cats that have no home.
+
+A woman called Kate met us at the door. "There is a lot of work," she said. "But the animals will love you."
+
+First, we cleaned the dog rooms. We took out the old beds, washed the floor and put in clean blankets. It was not fun, and it smelled bad. But Kate said that a clean room keeps the animals healthy.
+
+Next, we fed the cats. There were about thirty of them. Some ran to us at once. Others hid in the corner. A small black cat was very scared. Kate told us he was found in the rain two weeks ago. I sat on the floor and did not move. After ten minutes, he came and smelled my hand.
+
+In the afternoon, we took two dogs for a walk in the park. One was an old dog called Max.
+
+At four o'clock, a family came and took a young dog home. Everyone at the shelter was happy.
+
+I want to go back next Saturday. I hope the black cat remembers me.`,
+      names: ["Nina", "Kate", "Max"],
+      glossed: ["shelter", "blankets", "smelled"],
+      questions: [
+        [
+          ["What does the shelter do?", "收容所是做什么的？"],
+          ["It looks after dogs and cats with no home", "照顾无家可归的猫狗"],
+          [
+            ["It sells pets", "卖宠物"],
+            ["It is a hospital for people", "是给人看病的医院"],
+          ],
+          ['"The shelter looks after dogs and cats that have no home."', "收容所照顾无家可归的猫狗。"],
+        ],
+        [
+          ["Why did the writer sit on the floor without moving?", "作者为什么坐在地上一动不动？"],
+          ["The small black cat was very scared", "那只小黑猫很害怕"],
+          [
+            ["She was tired", "她累了"],
+            ["The floor was clean", "地板很干净"],
+          ],
+          ['"A small black cat was very scared."', "一只小黑猫非常害怕。"],
+        ],
+        [
+          ["What happened at four o'clock?", "四点钟发生了什么？"],
+          ["A family took a young dog home", "一家人把一只小狗带回了家"],
+          [
+            ["The shelter closed", "收容所关门了"],
+            ["The dogs ran away", "狗跑了"],
+          ],
+          ['"At four o\'clock, a family came and took a young dog home."', "四点钟，一家人来把一只小狗带回了家。"],
+        ],
+      ],
+    }),
   ],
 };

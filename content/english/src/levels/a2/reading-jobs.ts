@@ -1772,5 +1772,101 @@ The job can be dangerous. David wears glasses and ear protectors, and he is alwa
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-train-driver",
+      title: ["The Train Driver", "火车司机"],
+      body: `Wang Lei is a train driver. He drives fast trains between two big cities. The journey is about five hundred kilometers, and the train goes at three hundred kilometers an hour.
+
+His day often starts very early. Before every trip, he checks the train with other workers. They look at the brakes, the doors and the computer screens. Then Wang Lei sits in the cab at the front of the train. He talks to the control center on the radio. When the light is green, he starts the train.
+
+"People think the computer drives the train," he says. "The computer helps a lot, but I must watch everything all the time. I look at the track, the signals and the weather. If there is a problem, I have to act in a second."
+
+To become a fast train driver, Wang Lei studied for many years. First, he drove slow trains. Then he took difficult tests and practiced on a special machine that is like a real cab. He still has tests every year.
+
+The job is not always easy. He often works at night and at weekends, and he is sometimes away from his family during holidays. But he loves it. "Every day, I take hundreds of people home safely," he says. "That makes me happy."`,
+      names: ["Wang", "Lei"],
+      glossed: ["brakes", "cab", "track", "signals", "safely"],
+      questions: [
+        [
+          ["What does Wang Lei check before every trip?", "王磊每次出车前检查什么？"],
+          ["The brakes, the doors and the computer screens", "刹车、车门和电脑屏幕"],
+          [
+            ["The tickets of the passengers", "乘客的车票"],
+            ["The food on the train", "车上的食物"],
+          ],
+          ['"They look at the brakes, the doors and the computer screens."', "他们检查刹车、车门和电脑屏幕。"],
+        ],
+        [
+          ["Does the computer drive the train alone?", "是电脑独自开火车吗？"],
+          ["No, he must watch everything all the time", "不是，他必须时刻注意一切"],
+          [
+            ["Yes, he only sits and rests", "是的，他只是坐着休息"],
+            ["Yes, there is no driver", "是的，没有司机"],
+          ],
+          ['"The computer helps a lot, but I must watch everything all the time."', "电脑帮了很多忙，但我必须时刻注意一切。"],
+        ],
+        [
+          ["What makes Wang Lei happy?", "什么让王磊开心？"],
+          ["Taking hundreds of people home safely", "每天把数百人安全送回家"],
+          [
+            ["Working at night", "晚上工作"],
+            ["Being away from his family", "不在家人身边"],
+          ],
+          [
+            '"Every day, I take hundreds of people home safely," he says. "That makes me happy."',
+            '他说："每天我把几百人安全地送回家，这让我很开心。"',
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-taxi-driver-who-knows-every-street",
+      title: ["The Driver Who Knows Every Street", "认得每条街的司机"],
+      body: `Peter drives a black taxi in London. He never uses a map on his phone at work. He knows every street in the center of the city.
+
+To drive a black taxi in London, you must pass one of the hardest tests in the world. It is called "the Knowledge". Drivers must learn about twenty-five thousand streets, and thousands of famous places, hotels, hospitals, theaters and restaurants. They must know the quickest way between any two places, without looking at a map.
+
+Peter studied for almost four years. Every day, he rode around London on a small motorbike in the rain and the cold. He learned the streets one by one. At night, he studied maps at the kitchen table. Many people stop before they finish.
+
+Scientists have studied London taxi drivers. They found that one part of the brain, the part that helps us remember places, gets bigger while the drivers learn the Knowledge.
+
+Today, many people use phones to find their way. But Peter says a phone cannot think like a driver. "I know where the traffic is bad at five o'clock. I know which street is closed for a market on Saturday," he says.
+
+"In my taxi, the map is in my head."`,
+      names: ["Peter", "London"],
+      glossed: ["theaters", "quickest", "motorbike", "scientists", "traffic"],
+      questions: [
+        [
+          ['What is "the Knowledge"?', "“伦敦知识”是什么？"],
+          ["A very hard test for London taxi drivers", "伦敦出租车司机的一项很难的考试"],
+          [
+            ["A famous school", "一所有名的学校"],
+            ["A map on a phone", "手机上的地图"],
+          ],
+          ['"It is called "the Knowledge"."', "它叫“伦敦知识”。"],
+        ],
+        [
+          ["How long did Peter study?", "彼得学了多久？"],
+          ["Almost four years", "将近四年"],
+          [
+            ["Four weeks", "四周"],
+            ["Twenty-five years", "二十五年"],
+          ],
+          ['"Peter studied for almost four years."', "彼得学了将近四年。"],
+        ],
+        [
+          ["What did scientists find about the drivers?", "科学家对司机们有什么发现？"],
+          ["One part of their brain gets bigger", "大脑的某一部分会变大"],
+          [
+            ["They sleep less", "他们睡得更少"],
+            ["They forget their names", "他们会忘记名字"],
+          ],
+          [
+            '"They found that one part of the brain, the part that helps us remember places, gets bigger while the drivers learn the Knowledge."',
+            "他们发现，司机们学习“伦敦知识”时，大脑中帮助我们记住地点的那部分会变大。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

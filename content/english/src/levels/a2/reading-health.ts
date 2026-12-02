@@ -1843,5 +1843,137 @@ Exercise is good for your lungs. When you run, swim or dance, you breathe deeper
         ],
       ],
     }),
+    passage({
+      id: "a2-health-why-we-sneeze",
+      title: ["Why We Sneeze", "我们为什么打喷嚏"],
+      body: `Achoo! Everyone sneezes. But why do we do it?
+
+A sneeze is the way your body cleans your nose. The inside of your nose has very small hairs and a wet layer. They catch dust, pollen and germs from the air before they go into your lungs. When something annoys the inside of your nose, a message goes to your brain. The brain tells the muscles in your chest to push air out very fast through your nose and mouth. This is a sneeze.
+
+A sneeze is very fast. The air can leave your nose at more than fifty kilometers an hour. When you sneeze, tiny drops of water fly out too, and they can travel a few meters. If you have a cold, these drops carry germs, and other people can get ill. That is why you should sneeze into a tissue or into your arm, not into your hands. Then wash your hands.
+
+Some people sneeze when they go out into bright sunlight. Scientists are not sure why this happens. People with allergies sneeze a lot in spring, because there is a lot of pollen in the air.
+
+Here is one more interesting fact: you cannot keep your eyes open when you sneeze. Try it next time!`,
+      glossed: [
+        "hairs",
+        "achoo",
+        "sneeze",
+        "sneezes",
+        "layer",
+        "dust",
+        "pollen",
+        "germs",
+        "lungs",
+        "annoys",
+        "muscles",
+        "chest",
+        "tissue",
+        "sunlight",
+        "allergies",
+      ],
+      questions: [
+        [
+          ["What is a sneeze for?", "打喷嚏有什么作用？"],
+          ["To clean your nose", "清洁鼻子"],
+          [
+            ["To make you sleep", "让你睡觉"],
+            ["To warm your body", "让身体变暖"],
+          ],
+          ['"A sneeze is the way your body cleans your nose."', "打喷嚏是身体清洁鼻子的方式。"],
+        ],
+        [
+          ["Where should you sneeze?", "应该往哪里打喷嚏？"],
+          ["Into a tissue or into your arm", "打在纸巾里或手臂上"],
+          [
+            ["Into your hands", "打在手里"],
+            ["At other people", "对着别人"],
+          ],
+          [
+            '"That is why you should sneeze into a tissue or into your arm, not into your hands."',
+            "所以你应该把喷嚏打在纸巾里或手臂上，而不是手里。",
+          ],
+        ],
+        [
+          ["Why do people with allergies sneeze a lot in spring?", "过敏的人为什么在春天常打喷嚏？"],
+          ["There is a lot of pollen in the air", "空气中有很多花粉"],
+          [
+            ["It is very cold", "天气很冷"],
+            ["They eat too much", "他们吃得太多"],
+          ],
+          [
+            '"People with allergies sneeze a lot in spring, because there is a lot of pollen in the air."',
+            "过敏的人春天常打喷嚏，因为空气中有很多花粉。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-when-your-nose-bleeds",
+      title: ["When Your Nose Bleeds", "流鼻血的时候"],
+      body: `A nosebleed can be scary. But most nosebleeds are not serious, and they stop in a few minutes.
+
+The inside of your nose has many tiny blood vessels very close to the surface. They break easily. Nosebleeds often happen when the air is very dry, for example in winter when the heating is on. They can also happen when you pick your nose.
+
+Here is what to do.
+
+Sit down and lean forward a little. Do not lean back or lie down. That makes the blood run down your throat, and it can make you feel sick.
+
+Then pinch the soft part of your nose, just below the hard bone, with your finger and thumb. Breathe through your mouth. Keep pinching for ten to fifteen minutes without stopping to look.
+
+If it is still bleeding, pinch for ten more minutes.
+
+After it stops, do not pick or blow your nose for a day.
+
+When should you see a doctor? Go if the bleeding does not stop after twenty minutes, if there is a lot of blood, or if it started after a hard hit on the head. Also see a doctor if you get nosebleeds very often.`,
+      glossed: [
+        "nosebleed",
+        "nosebleeds",
+        "scary",
+        "vessels",
+        "surface",
+        "heating",
+        "pick",
+        "lean",
+        "throat",
+        "pinch",
+        "pinching",
+        "thumb",
+        "breathe",
+        "bleeding",
+      ],
+      questions: [
+        [
+          ["When do nosebleeds often happen?", "什么时候常流鼻血？"],
+          ["When the air is very dry", "空气很干燥时"],
+          [
+            ["When you eat too much", "吃太多时"],
+            ["When you sleep", "睡觉时"],
+          ],
+          [
+            '"Nosebleeds often happen when the air is very dry, for example in winter when the heating is on."',
+            "空气很干燥时常常会流鼻血，比如冬天开暖气的时候。",
+          ],
+        ],
+        [
+          ["Why should you not lean back?", "为什么不要往后仰？"],
+          ["The blood runs down your throat", "血会流进喉咙"],
+          [
+            ["Your nose will get bigger", "鼻子会变大"],
+            ["You will fall asleep", "你会睡着"],
+          ],
+          ['"That makes the blood run down your throat, and it can make you feel sick."', "这样会让血流进喉咙，让你觉得恶心。"],
+        ],
+        [
+          ["How long should you pinch your nose?", "应该捏鼻子多久？"],
+          ["Ten to fifteen minutes", "十到十五分钟"],
+          [
+            ["One minute", "一分钟"],
+            ["One hour", "一个小时"],
+          ],
+          ['"Keep pinching for ten to fifteen minutes without stopping to look."', "持续捏十到十五分钟，中间不要停下来看。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1772,5 +1772,106 @@ Now every neighbor knows where the main tap is. My father put a sign on the cupb
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-community-kitchen",
+      title: ["The Community Kitchen", "社区厨房"],
+      body: `In our neighborhood, there is an old building next to the park. For many years, it was empty. Last year, some people decided to turn it into a community kitchen.
+
+A community kitchen is a place where neighbors cook and eat together. Anyone can come. Some people bring vegetables from their gardens. Some bring rice, flour or eggs. Shops near the kitchen also give food that they cannot sell, such as bread from yesterday.
+
+Every Wednesday and Sunday, volunteers cook a big meal. My mom helps on Sundays, and sometimes I go with her. I wash the vegetables and put out the plates. The cooks come from many different countries, so the food is different every week. One week we had Indian curry, and the next week we had Mexican beans.
+
+Dinner costs nothing, but people can give money if they want. Old people who live alone come to eat and talk. Students come too, and families with small children. Before the kitchen opened, many of these people did not know each other. Now they say hello in the street.
+
+Last month, the kitchen started cooking classes for teenagers. I learned to make bread. I think the kitchen has made our neighborhood a warmer place.`,
+      names: ["Indian", "Mexican"],
+      glossed: ["community", "flour", "volunteers", "curry", "teenagers"],
+      questions: [
+        [
+          ["Where does the food come from?", "食物从哪里来？"],
+          ["From neighbors and shops near the kitchen", "来自邻居和厨房附近的商店"],
+          [
+            ["From a big hotel", "来自一家大酒店"],
+            ["Only from the government", "只来自政府"],
+          ],
+          [
+            '"Some people bring vegetables from their gardens ... Shops near the kitchen also give food that they cannot sell."',
+            "有人带来自家菜园的蔬菜，厨房附近的商店也送来卖不掉的食物。",
+          ],
+        ],
+        [
+          ["Why is the food different every week?", "为什么每周的饭菜都不一样？"],
+          ["The cooks come from many different countries", "厨师来自许多不同的国家"],
+          [
+            ["The kitchen has no money", "厨房没有钱"],
+            ["Nobody likes the same food", "没人喜欢同样的食物"],
+          ],
+          [
+            '"The cooks come from many different countries, so the food is different every week."',
+            "厨师来自许多不同的国家，所以每周的饭菜都不一样。",
+          ],
+        ],
+        [
+          ["How much does dinner cost?", "晚饭多少钱？"],
+          ["Nothing, but people can give money if they want", "免费，但想给钱也可以"],
+          [
+            ["Ten yuan", "十元"],
+            ["It is only for students", "只给学生吃"],
+          ],
+          ['"Dinner costs nothing, but people can give money if they want."', "晚饭免费，但想给钱也可以。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-big-clean-up",
+      title: ["The Big Clean-Up", "大扫除"],
+      body: `Behind our building, there is a small river. When my grandfather was young, people swam in it. But last year, it was full of rubbish. There were plastic bottles, bags, old shoes and even a shopping trolley.
+
+One day, a girl from our building, Rosa, posted a message in the neighbors' group: "Who wants to clean the river with me on Saturday?" She was only fourteen. Most people did not answer. Five people said yes.
+
+On Saturday morning, eight people came, with gloves and big black bags. We started at the old bridge and walked slowly along the river, step by step.
+
+People walking past stopped to look. Then an old man went home and came back with his own gloves. Two teenagers joined us after their football game. By lunchtime, there were twenty-five of us.
+
+We filled forty-two bags. The shopping trolley took four people to pull out.
+
+After that day, the city put new bins near the river, and a sign that says "Keep our river clean". Now we clean the river together on the first Saturday of every month.
+
+Last week, I saw a small fish in the water. My grandfather smiled when I told him.`,
+      names: ["Rosa"],
+      glossed: ["plastic", "trolley", "posted", "message", "gloves", "teenagers", "lunchtime", "bins"],
+      questions: [
+        [
+          ["What was in the river last year?", "去年河里有什么？"],
+          ["A lot of rubbish", "很多垃圾"],
+          [
+            ["Many fish", "很多鱼"],
+            ["Boats", "船"],
+          ],
+          ['"But last year, it was full of rubbish."', "但去年河里全是垃圾。"],
+        ],
+        [
+          ["How many people were there by lunchtime?", "到午饭时有多少人？"],
+          ["Twenty-five", "二十五人"],
+          [
+            ["Five", "五人"],
+            ["Eight", "八人"],
+          ],
+          ['"By lunchtime, there were twenty-five of us."', "到午饭时，我们已经有二十五个人了。"],
+        ],
+        [
+          ["What did the city do after that day?", "那天以后市里做了什么？"],
+          ["It put new bins and a sign near the river", "在河边放了新垃圾桶和标牌"],
+          [
+            ["It closed the river", "把河封了"],
+            ["It built a restaurant", "建了一家饭店"],
+          ],
+          [
+            '"After that day, the city put new bins near the river, and a sign that says "Keep our river clean"."',
+            "那天以后，市里在河边放了新的垃圾桶，还立了一块写着“保持河流清洁”的牌子。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

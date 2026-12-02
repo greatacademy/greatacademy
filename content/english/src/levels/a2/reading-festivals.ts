@@ -1799,5 +1799,98 @@ The United Nations also has a day for all the children of the world, on the twen
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-chuseok-in-korea",
+      title: ["Chuseok in Korea", "韩国的中秋节"],
+      body: `In China, people celebrate the Mid-Autumn Festival in September or October. In South Korea, there is a festival at the same time. It is called Chuseok, and it is one of the most important holidays of the year.
+
+Chuseok is a harvest festival. People say thank you for the food from the fields. Most people have three days off work and school. Many families travel back to their home towns, so the roads and trains are very busy.
+
+On the morning of Chuseok, families prepare a table with food for family members who have died. They put rice, fruit, meat and cakes on the table, and they bow to remember them. Later, many families visit the graves of their family members and clean them.
+
+The most famous Chuseok food is songpyeon. These are small rice cakes in the shape of a half moon. Inside, there are sweet things such as sesame seeds, honey or beans. Families make them together the night before. People say that if you make beautiful songpyeon, you will have a beautiful daughter or son one day.
+
+In the evening, people look at the full moon and make a wish. Some people also play traditional games and wear hanbok, the traditional Korean clothes.`,
+      names: ["China", "Mid-Autumn", "Festival", "September", "October", "South", "Korea", "Chuseok", "Korean"],
+      glossed: ["harvest", "prepare", "bow", "graves", "songpyeon", "sesame", "seeds", "honey", "traditional", "hanbok"],
+      questions: [
+        [
+          ["What kind of festival is Chuseok?", "秋夕是什么样的节日？"],
+          ["A harvest festival", "一个丰收节"],
+          [
+            ["A spring festival", "一个春节"],
+            ["A festival of lights", "一个灯节"],
+          ],
+          ['"Chuseok is a harvest festival."', "秋夕是一个丰收节。"],
+        ],
+        [
+          ["What is songpyeon?", "松饼是什么？"],
+          ["Small rice cakes in the shape of a half moon", "半月形的小米糕"],
+          [
+            ["A kind of traditional clothes", "一种传统服装"],
+            ["A game for children", "一种儿童游戏"],
+          ],
+          ['"These are small rice cakes in the shape of a half moon."', "它们是半月形的小米糕。"],
+        ],
+        [
+          ["What do people do in the evening?", "人们晚上做什么？"],
+          ["Look at the full moon and make a wish", "赏满月并许愿"],
+          [
+            ["Go back to work", "回去上班"],
+            ["Clean the roads", "打扫道路"],
+          ],
+          ['"In the evening, people look at the full moon and make a wish."', "晚上，人们赏满月并许愿。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-a-day-for-mothers",
+      title: ["A Day for Mothers", "母亲节"],
+      body: `In many countries, there is a special day for mothers on the second Sunday in May. China, the United States and Australia all have it. It is a day to thank mothers for everything they do.
+
+The modern day for mothers began in the United States. A woman called Anna Jarvis wanted a special day to remember her own mother, who died in 1905. She wrote many letters to important people. In 1914, the day became a holiday in the whole country. Soon, many other countries started it too.
+
+On this day, children make cards, cook breakfast or give flowers. The most loved flower is the carnation. On the first day for mothers, Anna Jarvis gave white carnations. Her mother had loved them.
+
+But later, Anna Jarvis was not happy. She saw shops selling cards, flowers and chocolates for a lot of money. She thought this was wrong. She wanted people to write a letter by hand and spend time with their mothers, not just buy things.
+
+Not every country has this day in May. In Britain, it comes in March, three weeks before Easter.
+
+What can you do? A present is nice, but maybe Anna Jarvis was right. A few kind words and some time together can mean the most.`,
+      names: ["China", "United", "States", "Australia", "Anna", "Jarvis", "Britain", "Easter"],
+      glossed: ["modern", "carnation", "carnations", "chocolates"],
+      questions: [
+        [
+          ["When is the day for mothers in China and the United States?", "中国和美国的母亲节在什么时候？"],
+          ["On the second Sunday in May", "五月的第二个星期日"],
+          [
+            ["On the first of March", "三月一日"],
+            ["In August", "八月"],
+          ],
+          [
+            '"In many countries, there is a special day for mothers on the second Sunday in May. China, the United States and Australia all have it."',
+            "在包括中国、美国和澳大利亚在内的许多国家，母亲节是五月的第二个星期日。",
+          ],
+        ],
+        [
+          ["Why did Anna Jarvis give white carnations?", "安娜·贾维斯为什么送白色康乃馨？"],
+          ["Her mother had loved them", "她母亲生前很喜欢"],
+          [
+            ["They were cheap", "它们便宜"],
+            ["They were the only flowers", "那是唯一的花"],
+          ],
+          ['"Anna Jarvis gave white carnations. Her mother had loved them."', "安娜·贾维斯送了白色康乃馨，她母亲生前很喜欢这种花。"],
+        ],
+        [
+          ["Why was Anna Jarvis not happy later?", "安娜·贾维斯后来为什么不高兴？"],
+          ["Shops were selling things for a lot of money", "商店借机高价卖东西"],
+          [
+            ["Nobody remembered the day", "没人记得这一天"],
+            ["Her mother was angry", "她母亲生气了"],
+          ],
+          ['"She saw shops selling cards, flowers and chocolates for a lot of money."', "她看到商店把贺卡、鲜花和巧克力卖得很贵。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1746,5 +1746,106 @@ Many mushrooms are delicious and healthy. But some are very poisonous, and they 
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-the-life-of-a-tree",
+      title: ["The Life of a Tree", "一棵树的一生"],
+      body: `Every big tree was once a small seed.
+
+When a seed falls into the ground and gets water and warmth, it begins to grow. First, a small root goes down into the soil. Then a little green shoot comes up toward the light. The young tree is very weak, and animals can easily eat it. Only a few seeds become big trees.
+
+A tree makes its own food. Its leaves take in sunlight, water and air, and they make sugar. The tree uses this sugar to grow. At the same time, the leaves give out oxygen, the gas that we need to breathe.
+
+Every year, a tree grows a little wider. Inside the trunk, it makes a new ring of wood. If you cut a tree down, you can count the rings to find out how old it was. Wide rings show good years with lots of rain. Thin rings show dry years.
+
+Some trees live for a very long time. A pine tree in California is more than four thousand years old. Trees give homes to birds, insects and many other animals. When an old tree dies and falls, it becomes food for new plants and small animals. In this way, the life of a tree never really ends.`,
+      names: ["California"],
+      glossed: ["seed", "seeds", "warmth", "root", "soil", "shoot", "sunlight", "oxygen", "breathe", "trunk", "ring", "rings", "pine"],
+      questions: [
+        [
+          ["What goes down into the soil first?", "什么先往土里长？"],
+          ["A small root", "一条小根"],
+          [
+            ["A green leaf", "一片绿叶"],
+            ["A flower", "一朵花"],
+          ],
+          ['"First, a small root goes down into the soil."', "首先，一条小根往下长进土里。"],
+        ],
+        [
+          ["How can you find out how old a tree was?", "怎样知道一棵树有多老？"],
+          ["Count the rings in the trunk", "数树干上的年轮"],
+          [
+            ["Count the leaves", "数叶子"],
+            ["Measure the root", "量树根"],
+          ],
+          ['"If you cut a tree down, you can count the rings to find out how old it was."', "如果把树砍倒，可以数年轮来知道它有多老。"],
+        ],
+        [
+          ["What do thin rings show?", "窄的年轮说明什么？"],
+          ["Dry years", "干旱的年份"],
+          [
+            ["Years with lots of rain", "雨水多的年份"],
+            ["Very cold winters only", "只有很冷的冬天"],
+          ],
+          ['"Thin rings show dry years."', "窄的年轮说明是干旱的年份。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-the-sea-where-nobody-sinks",
+      title: ["The Sea Where Nobody Sinks", "淹不死人的海"],
+      body: `Imagine lying on your back in the water and reading a newspaper. You just float. This is possible in the Dead Sea.
+
+The Dead Sea is not really a sea. It is a large lake between Israel and Jordan. Its shore is the lowest place on land in the world, more than four hundred meters below the level of the oceans.
+
+The water of the Dead Sea is about ten times saltier than the water in the ocean. All that salt makes the water very heavy, so people float on it very easily.
+
+Why is it so salty? Rivers bring water and a little salt into the lake. But no rivers go out of it. In the hot, dry weather, the water goes up into the air, and the salt stays behind. This has happened for thousands of years.
+
+The name "Dead Sea" comes from the fact that no fish or plants can live in such salty water.
+
+If you visit, be careful. Do not put your head under the water. The salty water hurts your eyes very badly.
+
+Sadly, the Dead Sea is getting smaller every year, because people take water from the river that feeds it.`,
+      names: ["Dead", "Sea", "Israel", "Jordan"],
+      glossed: ["imagine", "float", "possible", "shore", "meters", "level", "oceans", "ocean", "saltier", "salty", "sadly"],
+      questions: [
+        [
+          ["What is special about the shore of the Dead Sea?", "死海的岸边有什么特别？"],
+          ["It is the lowest place on land in the world", "是世界上陆地的最低点"],
+          [
+            ["It is the highest place in the world", "是世界最高的地方"],
+            ["It is always cold", "一直很冷"],
+          ],
+          [
+            '"Its shore is the lowest place on land in the world, more than four hundred meters below the level of the oceans."',
+            "它的岸边是世界上陆地的最低点，比海平面低四百多米。",
+          ],
+        ],
+        [
+          ["Why do people float easily in the Dead Sea?", "为什么人在死海里很容易浮起来？"],
+          ["All the salt makes the water very heavy", "大量的盐让水变得很重"],
+          [
+            ["The water is very hot", "水很热"],
+            ["The water is not deep", "水不深"],
+          ],
+          [
+            '"All that salt makes the water very heavy, so people float on it very easily."',
+            "那么多盐让水变得很重，所以人很容易浮在上面。",
+          ],
+        ],
+        [
+          ["Why is it called the Dead Sea?", "为什么叫死海？"],
+          ["No fish or plants can live in it", "鱼和植物都不能在里面生存"],
+          [
+            ["Many people died there", "很多人死在那里"],
+            ["It has no water", "没有水"],
+          ],
+          [
+            '"The name "Dead Sea" comes from the fact that no fish or plants can live in such salty water."',
+            "“死海”这个名字的由来是，鱼和植物都不能在这么咸的水里生存。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

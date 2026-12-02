@@ -1802,5 +1802,114 @@ Pour the hot jam into the jars and close them.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-the-perfect-sandwich",
+      title: ["The Perfect Sandwich", "完美的三明治"],
+      body: `On Saturday, our class had a picnic in the park, and everyone had to bring a sandwich. I wanted to make the best sandwich in the class, so on Friday evening I asked my dad for help.
+
+"A good sandwich needs four things," Dad said. "Good bread, something soft, something tasty and something fresh."
+
+We went to the shop together. We bought brown bread, cheese, chicken and a big red tomato. At home, Dad showed me how to put a thin layer of butter on the bread. "The butter stops the bread from getting wet," he said.
+
+Next, I put on the chicken and the cheese. Then I cut the tomato into thin pieces. Dad said, "Don't put the tomato next to the bread. Put it between the cheese and the chicken." Last, I added some green leaves. I closed the sandwich and cut it into four triangles.
+
+The next day at the picnic, my friends looked at my sandwich. "It looks great!" said Lily. I gave her one triangle. She tried it and smiled. "Can you make one for me next time?" she asked.
+
+Now I make sandwiches every weekend. It is easy, but it is also a kind of art.`,
+      names: ["Lily"],
+      glossed: ["triangle", "sandwich", "sandwiches", "layer", "triangles", "tasty"],
+      questions: [
+        [
+          ["Why did Dad put butter on the bread?", "爸爸为什么在面包上抹黄油？"],
+          ["To stop the bread from getting wet", "防止面包变湿"],
+          [
+            ["To make it sweet", "让它变甜"],
+            ["To make it hot", "让它变热"],
+          ],
+          ['"The butter stops the bread from getting wet," he said.', '他说："黄油能防止面包变湿。"'],
+        ],
+        [
+          ["Where did the writer put the tomato?", "作者把番茄放在哪里？"],
+          ["Between the cheese and the chicken", "在奶酪和鸡肉之间"],
+          [
+            ["Next to the bread", "紧挨着面包"],
+            ["On top of the leaves", "在菜叶上面"],
+          ],
+          ['"Put it between the cheese and the chicken."', "把它放在奶酪和鸡肉之间。"],
+        ],
+        [
+          ["What did Lily ask?", "莉莉问了什么？"],
+          ["If the writer could make one for her next time", "作者下次能不能给她做一个"],
+          [
+            ["Where the shop was", "商店在哪里"],
+            ["If she could have the bread", "她能不能要那块面包"],
+          ],
+          ['"Can you make one for me next time?" she asked.', '她问："下次你能给我做一个吗？"'],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-the-perfect-boiled-egg",
+      title: ["The Perfect Boiled Egg", "完美的煮鸡蛋"],
+      body: `A boiled egg seems like the easiest food in the world. But many people get it wrong.
+
+Here is how to get it right.
+
+First, take the eggs out of the fridge a few minutes before you start. A very cold egg can break when it goes into hot water.
+
+Fill a pot with water and bring it to the boil. Then use a big spoon to put the eggs in gently, one by one. Turn the heat down a little, so the water bubbles softly.
+
+Now watch the clock. The time depends on how you like your egg. For a soft egg, with a runny yellow middle, cook it for about six minutes. For a hard egg, cook it for about ten minutes.
+
+Do not cook it for too long. If you do, the yellow gets dry, and a grey-green ring forms around it.
+
+When the time is up, take the eggs out and put them in a bowl of very cold water. This stops the cooking at once. It also makes the shell easier to take off.
+
+There is one more secret: eggs that are a week or two old are easier to peel than very fresh ones.`,
+      glossed: [
+        "boiled",
+        "fridge",
+        "boil",
+        "gently",
+        "bubbles",
+        "softly",
+        "depends",
+        "runny",
+        "grey-green",
+        "ring",
+        "forms",
+        "shell",
+        "peel",
+      ],
+      questions: [
+        [
+          ["Why should you take the eggs out of the fridge first?", "为什么要先把鸡蛋从冰箱里拿出来？"],
+          ["A very cold egg can break in hot water", "很冰的鸡蛋放进热水会裂开"],
+          [
+            ["Cold eggs taste bad", "冷鸡蛋不好吃"],
+            ["Cold eggs cook too fast", "冷鸡蛋熟得太快"],
+          ],
+          ['"A very cold egg can break when it goes into hot water."', "很冰的鸡蛋放进热水里会裂开。"],
+        ],
+        [
+          ["How long should you cook a soft egg?", "溏心蛋要煮多久？"],
+          ["About six minutes", "大约六分钟"],
+          [
+            ["About ten minutes", "大约十分钟"],
+            ["About one minute", "大约一分钟"],
+          ],
+          ['"For a soft egg, with a runny yellow middle, cook it for about six minutes."', "想吃蛋黄流心的溏心蛋，就煮大约六分钟。"],
+        ],
+        [
+          ["Why do you put the eggs in cold water?", "为什么要把鸡蛋放进冷水？"],
+          ["It stops the cooking", "让鸡蛋停止继续变熟"],
+          [
+            ["It makes them sweet", "让它们变甜"],
+            ["It cleans them", "把它们洗干净"],
+          ],
+          ['"This stops the cooking at once."', "这样可以让鸡蛋不再继续变熟。"],
+        ],
+      ],
+    }),
   ],
 };

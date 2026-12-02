@@ -1803,5 +1803,101 @@ I also learned that money takes time to earn, but very little time to spend.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-lemonade-stand",
+      title: ["The Lemonade Stand", "柠檬水摊"],
+      body: `Last summer, my sister Mia and I wanted to buy a new football. It cost two hundred yuan, and we only had fifty. "Let's sell lemonade," Mia said.
+
+First, we made a plan. We needed lemons, sugar, water, ice and cups. Mom said she would lend us the money for these things, but we had to pay her back. We spent eighty yuan at the market.
+
+On Saturday morning, we put a small table in front of our building. Mia made a sign: "Cold Lemonade, 5 Yuan." It was a hot day, but for the first hour, only two people stopped. We were worried.
+
+Then I had an idea. I said to people, "Try a little for free!" When people tasted it, many of them bought a cup. Our neighbor, Mr Chen, bought three cups for his family. By the afternoon, we had sold sixty cups.
+
+We counted the money: three hundred yuan. We paid Mom back her eighty yuan, so we had two hundred and twenty yuan left. With our fifty yuan, we had more than enough for the football.
+
+We learned something important. Making money is not only about selling. You have to think about your costs, too.`,
+      names: ["Mia", "Mr", "Chen"],
+      glossed: ["yuan", "lemonade", "lemons", "stand"],
+      questions: [
+        [
+          ["How much did they spend at the market?", "他们在市场上花了多少钱？"],
+          ["Eighty yuan", "八十元"],
+          [
+            ["Fifty yuan", "五十元"],
+            ["Two hundred yuan", "两百元"],
+          ],
+          ['"We spent eighty yuan at the market."', "我们在市场上花了八十元。"],
+        ],
+        [
+          ["What idea helped them sell more?", "什么主意帮他们卖得更多？"],
+          ["Letting people try a little for free", "让人们免费尝一点"],
+          [
+            ["Making the price higher", "提高价格"],
+            ["Moving to another street", "换到另一条街"],
+          ],
+          [
+            "\"I said to people, 'Try a little for free!' When people tasted it, many of them bought a cup.\"",
+            '我对人们说："免费尝一点吧！"尝过的人很多都买了一杯。',
+          ],
+        ],
+        [
+          ["What did they learn?", "他们学到了什么？"],
+          ["You have to think about your costs", "你得考虑成本"],
+          [
+            ["Lemonade is bad for you", "柠檬水对身体不好"],
+            ["Footballs are too expensive", "足球太贵了"],
+          ],
+          ['"Making money is not only about selling. You have to think about your costs, too."', "赚钱不只是卖东西，你还得考虑成本。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-what-adverts-want",
+      title: ["What Adverts Want", "广告想要什么"],
+      body: `Every day, we see hundreds of adverts. They are on TV, on buses, on websites, in games and in videos. Companies spend huge amounts of money on them. They do this for one reason: they want us to buy.
+
+Adverts use many clever tricks. It helps to know them.
+
+First, they show happy people. The family eating the cereal is always smiling. The person with the new phone has lots of friends. The message is: buy this, and you will be happy too.
+
+Second, they use famous people. When a famous footballer wears some shoes, many young people want the same ones. But the footballer is paid to wear them.
+
+Third, they say "only today" or "only a few left". This makes us feel we must buy quickly, before we have time to think.
+
+Fourth, some adverts do not look like adverts. A video maker may say that a toy is great, but the toy company may have paid for the video. In many countries, the video must tell you this, but the message can be very small.
+
+Adverts are not all bad. They can tell us about new things. But before you buy, ask yourself: Do I really need this? Or does the advert just make me feel that I do?`,
+      glossed: ["adverts", "advert", "websites", "amounts", "tricks", "cereal", "message", "footballer", "maker"],
+      questions: [
+        [
+          ["Why do companies make adverts?", "公司为什么做广告？"],
+          ["They want us to buy", "想让我们买东西"],
+          [
+            ["They want to make art", "想创作艺术"],
+            ["They want to help us sleep", "想帮我们睡觉"],
+          ],
+          ['"They do this for one reason: they want us to buy."', "他们这样做只有一个原因：想让我们买东西。"],
+        ],
+        [
+          ["Why does a famous footballer wear some shoes in an advert?", "有名的足球运动员为什么在广告里穿某款鞋？"],
+          ["He is paid to wear them", "他是拿了钱才穿的"],
+          [
+            ["They are his favorite", "那是他最喜欢的"],
+            ["He made them", "是他做的"],
+          ],
+          ['"But the footballer is paid to wear them."', "但这位足球运动员是拿了钱才穿的。"],
+        ],
+        [
+          ["What should you ask yourself before you buy?", "买东西前应该问自己什么？"],
+          ["Do I really need this?", "我真的需要这个吗？"],
+          [
+            ["Is it on TV?", "电视上有吗？"],
+            ["Is it red?", "它是红色的吗？"],
+          ],
+          ['"But before you buy, ask yourself: Do I really need this?"', "但买之前问问自己：我真的需要它吗？"],
+        ],
+      ],
+    }),
   ],
 };

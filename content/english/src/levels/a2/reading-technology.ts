@@ -1924,5 +1924,119 @@ Since then, computers have become smaller, faster and cheaper every year. Today,
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-how-a-microwave-heats-food",
+      title: ["How a Microwave Heats Food", "微波炉怎样加热食物"],
+      body: `Many kitchens have a microwave oven. You put in cold food, press a button, and two minutes later the food is hot. But how does it work?
+
+A microwave oven makes a kind of invisible wave called a microwave. These waves move around inside the oven. When they go into food, they make the very small pieces of water inside the food move very fast. When these tiny pieces move, they rub against each other, and this makes heat.
+
+This is why food with more water, such as soup or vegetables, heats up quickly. It is also why a plate can stay cool while the food on it gets hot. Sometimes the outside of the food is hot but the middle is still cold, so it is a good idea to stir food and wait a minute before you eat it.
+
+You must never put metal in a microwave oven. Metal sends the waves back, and it can make sparks and start a fire. Use glass or special plastic dishes instead.
+
+The microwave oven was invented by accident. In 1945, an American engineer, Percy Spencer, was working with radar machines. He noticed that some chocolate in his pocket had melted. He began to test the idea, and soon the first microwave oven was made.`,
+      names: ["American", "Percy", "Spencer"],
+      glossed: [
+        "microwave",
+        "microwaves",
+        "oven",
+        "invisible",
+        "wave",
+        "waves",
+        "tiny",
+        "rub",
+        "stir",
+        "metal",
+        "sparks",
+        "plastic",
+        "radar",
+        "melted",
+      ],
+      questions: [
+        [
+          ["What makes the food hot?", "是什么让食物变热？"],
+          ["Tiny pieces of water moving and rubbing against each other", "微小的水分子运动并互相摩擦"],
+          [
+            ["Fire inside the oven", "炉子里的火"],
+            ["The hot plate", "热盘子"],
+          ],
+          [
+            '"When these tiny pieces move, they rub against each other, and this makes heat."',
+            "这些微小的颗粒运动时互相摩擦，就产生了热。",
+          ],
+        ],
+        [
+          ["Why must you never put metal in a microwave?", "为什么绝不能把金属放进微波炉？"],
+          ["It can make sparks and start a fire", "它会产生火花并引起火灾"],
+          [
+            ["It makes the food cold", "它让食物变冷"],
+            ["It makes the oven too quiet", "它让微波炉太安静"],
+          ],
+          ['"Metal sends the waves back, and it can make sparks and start a fire."', "金属会把微波反射回去，可能产生火花并引起火灾。"],
+        ],
+        [
+          ["What did Percy Spencer notice?", "珀西·斯宾塞注意到了什么？"],
+          ["Some chocolate in his pocket had melted", "他口袋里的巧克力化了"],
+          [
+            ["His radar machine was broken", "他的雷达坏了"],
+            ["His soup was cold", "他的汤凉了"],
+          ],
+          ['"He noticed that some chocolate in his pocket had melted."', "他注意到口袋里的巧克力化了。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-from-eight-hours-to-one-click",
+      title: ["From Eight Hours to One Click", "从八小时到一按"],
+      body: `Today, you can take a photo in less than a second with your phone. But the first photos took a very long time.
+
+The oldest photo that we still have is from France. A man called Nicephore Niepce made it in about 1827. To make it, he left his camera open for many hours, perhaps more than eight. The picture is not clear. But for the first time, a camera kept a picture of the world.
+
+Over the next years, cameras got better and faster. But for a long time, they were big, heavy and cost a lot. Only experts used them.
+
+In 1888, an American company called Kodak sold a small, cheap camera. It came with film for one hundred photos. When the film was finished, you sent the whole camera back to the company. They made your photos. Then they sent the camera back with new film. Soon, ordinary families could take photos of birthdays, holidays and their children.
+
+Later came color film, and then, around the year 2000, digital cameras. You could see your photo at once on a small screen.
+
+Today, most photos are taken with phones. Billions are taken every single day.`,
+      names: ["France", "Nicephore", "Niepce", "American", "Kodak"],
+      glossed: ["perhaps", "experts", "film", "ordinary", "digital", "screen", "billions", "single"],
+      questions: [
+        [
+          ["How long did Niepce leave his camera open?", "尼埃普斯让相机开了多久？"],
+          ["Many hours, perhaps more than eight", "好几个小时，也许超过八小时"],
+          [
+            ["One second", "一秒钟"],
+            ["Ten minutes", "十分钟"],
+          ],
+          [
+            '"To make it, he left his camera open for many hours, perhaps more than eight."',
+            "为了拍这张照片，他让相机开了好几个小时，也许超过八个小时。",
+          ],
+        ],
+        [
+          ["What happened when the Kodak film was finished?", "柯达胶卷用完后会怎样？"],
+          ["You sent the whole camera back to the company", "把整台相机寄回公司"],
+          [
+            ["You threw the camera away", "把相机扔掉"],
+            ["You bought a new phone", "买一部新手机"],
+          ],
+          ['"When the film was finished, you sent the whole camera back to the company."', "胶卷用完后，你要把整台相机寄回公司。"],
+        ],
+        [
+          ["When did digital cameras come?", "数码相机什么时候出现的？"],
+          ["Around the year 2000", "大约2000年"],
+          [
+            ["In 1888", "1888年"],
+            ["In 1827", "1827年"],
+          ],
+          [
+            '"Later came color film, and then, around the year 2000, digital cameras."',
+            "后来有了彩色胶卷，然后在2000年左右出现了数码相机。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1876,5 +1876,104 @@ Chameleons are slow animals. They hold on to branches with their feet and tail.`
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-busy-beaver",
+      title: ["The Busy Beaver", "忙碌的河狸"],
+      body: `The beaver is a large animal with brown fur, a flat tail and very strong orange teeth. It lives in rivers and lakes in North America, Europe and the north of Asia. Beavers are famous for one thing: they are excellent builders.
+
+A beaver can cut down a tree with its teeth. It does not eat the wood, but it eats the soft parts under the bark, and leaves too. Its teeth never stop growing, so chewing wood keeps them the right size.
+
+Beavers use branches, stones and mud to build a wall across a river. This wall is called a dam. Behind the dam, the water becomes deep and quiet, and a small lake appears. In the middle of the lake, the beavers build their home. It is called a lodge. The door of the lodge is under the water, so wolves and other animals cannot get in easily.
+
+Beaver dams are good for many other animals too. Fish, frogs, birds and insects live in the new lakes. The water also helps plants grow. In some countries, beavers had almost gone, but people have brought them back to help nature.
+
+A beaver family usually has two parents and their young. They work together all night, because beavers are most active in the dark.`,
+      names: ["North", "America", "Europe", "Asia"],
+      glossed: ["beaver", "beavers", "fur", "builders", "bark", "chewing", "branches", "mud", "dam", "dams", "lodge", "wolves", "active"],
+      questions: [
+        [
+          ["Why do beavers chew wood?", "河狸为什么啃木头？"],
+          ["It keeps their teeth the right size", "能让牙齿保持合适的长度"],
+          [
+            ["They eat all the wood", "它们把木头全吃掉"],
+            ["They are hungry for stones", "它们想吃石头"],
+          ],
+          [
+            '"Its teeth never stop growing, so chewing wood keeps them the right size."',
+            "它的牙齿一直在长，所以啃木头能让牙齿保持合适的长度。",
+          ],
+        ],
+        [
+          ["Why is the door of the lodge under the water?", "巢穴的门为什么在水下？"],
+          ["So other animals cannot get in easily", "这样其他动物就不容易进去"],
+          [
+            ["Because beavers cannot climb", "因为河狸不会爬"],
+            ["To keep the lodge warm", "为了让巢穴保暖"],
+          ],
+          [
+            '"The door of the lodge is under the water, so wolves and other animals cannot get in easily."',
+            "巢穴的门在水下，所以狼和其他动物不容易进去。",
+          ],
+        ],
+        [
+          ["When are beavers most active?", "河狸什么时候最活跃？"],
+          ["In the dark", "在夜里"],
+          [
+            ["In the morning", "在早上"],
+            ["At lunch time", "在中午"],
+          ],
+          ['"They work together all night, because beavers are most active in the dark."', "它们整夜一起干活，因为河狸在夜里最活跃。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-oldest-animals-on-land",
+      title: ["Slow and Very Old", "又慢又长寿"],
+      body: `Tortoises can live for a very long time. Some live for more than one hundred years.
+
+A tortoise is a turtle that lives on land. It cannot swim like a sea turtle. It has thick, strong legs, like small elephant legs, and a hard, round shell. When it is in danger, it pulls its head and legs inside the shell.
+
+The biggest tortoises live on the Galapagos Islands, in the Pacific Ocean. They can weigh more than two hundred kilos. In fact, the islands got their name from the old Spanish word for these tortoises.
+
+Tortoises are very slow. A giant tortoise walks at less than half a kilometer an hour. But they do not need to be fast. Their shell keeps them safe. They also use very little energy, so they can live for a long time without food or water.
+
+The oldest known tortoise is called Jonathan. He lives on the island of St Helena in the Atlantic Ocean. People think he came out of his egg in about 1832. That makes him one of the oldest living animals on land.
+
+Many tortoises are in danger today, because people have taken their land. Some islands now protect them carefully.`,
+      names: ["Galapagos", "Islands", "Pacific", "Ocean", "Spanish", "Jonathan", "St", "Helena", "Atlantic"],
+      glossed: ["tortoises", "tortoise", "turtle", "thick", "shell", "weigh", "kilos", "islands", "giant", "energy", "island", "protect"],
+      questions: [
+        [
+          ["What does a tortoise do when it is in danger?", "陆龟遇到危险时怎么做？"],
+          ["It pulls its head and legs inside the shell", "把头和腿缩进壳里"],
+          [
+            ["It runs away fast", "飞快跑开"],
+            ["It swims away", "游走"],
+          ],
+          ['"When it is in danger, it pulls its head and legs inside the shell."', "遇到危险时，它把头和腿缩进壳里。"],
+        ],
+        [
+          ["Where did the Galapagos Islands get their name from?", "加拉帕戈斯群岛的名字从哪里来？"],
+          ["The old Spanish word for these tortoises", "西班牙语中对这种陆龟的古称"],
+          [
+            ["A famous sailor", "一位有名的水手"],
+            ["A kind of tree", "一种树"],
+          ],
+          [
+            '"In fact, the islands got their name from the old Spanish word for these tortoises."',
+            "事实上，这些岛的名字来自西班牙语对这种陆龟的古称。",
+          ],
+        ],
+        [
+          ["When did Jonathan probably come out of his egg?", "乔纳森大约哪一年出生？"],
+          ["In about 1832", "大约1832年"],
+          [
+            ["In about 1932", "大约1932年"],
+            ["In about 2000", "大约2000年"],
+          ],
+          ['"People think he came out of his egg in about 1832."', "人们认为他大约在1832年破壳而出。"],
+        ],
+      ],
+    }),
   ],
 };

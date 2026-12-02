@@ -1819,5 +1819,116 @@ On the third day, they all felt better. They visited the Potala Palace, a huge w
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-the-big-clock-in-london",
+      title: ["The Big Clock in London", "伦敦的大钟"],
+      body: `When people think of London, many of them think of a tall clock tower next to the River Thames. Most people call it Big Ben. But Big Ben is not really the name of the tower. It is the name of the great bell inside it.
+
+The tower is part of the Palace of Westminster, where the British Parliament meets. It was finished in 1859, after an old palace burned down. In 2012, it got a new name: the Elizabeth Tower, for Queen Elizabeth the Second.
+
+The tower is about ninety-six meters tall. There are four clock faces, one on each side, so people can see the time from every side. Each face is seven meters wide. The bell, Big Ben, is very heavy, more than thirteen tons. It rings every hour, and people can hear it far away.
+
+The clock is famous because it is very correct. To keep it right, workers sometimes put an old coin on the long arm that swings inside the clock. One coin can change the time by a little bit every day.
+
+People cannot usually go inside the tower, but they can take photos from the bridge across the river. At night, the clock faces are lit, and the view is beautiful.`,
+      names: [
+        "London",
+        "River",
+        "Thames",
+        "Big",
+        "Ben",
+        "Palace",
+        "Westminster",
+        "British",
+        "Parliament",
+        "Elizabeth",
+        "Tower",
+        "Queen",
+        "Second",
+      ],
+      glossed: ["bell", "tons", "correct", "coin", "swings", "lit"],
+      questions: [
+        [
+          ["What is Big Ben?", "大本钟是什么？"],
+          ["The great bell inside the tower", "塔里的大钟（铃）"],
+          [
+            ["The name of the river", "河的名字"],
+            ["The name of the palace", "宫殿的名字"],
+          ],
+          [
+            '"Big Ben is not really the name of the tower. It is the name of the great bell inside it."',
+            "大本钟其实不是塔的名字，而是塔里那口大钟的名字。",
+          ],
+        ],
+        [
+          ["Why are there four clock faces?", "为什么有四个钟面？"],
+          ["So people can see the time from every side", "这样人们从各个方向都能看到时间"],
+          [
+            ["Because the clock is broken", "因为钟坏了"],
+            ["To make it heavy", "为了让它更重"],
+          ],
+          [
+            '"There are four clock faces, one on each side, so people can see the time from every side."',
+            "四面各有一个钟面，人们从各个方向都能看到时间。",
+          ],
+        ],
+        [
+          ["How do workers keep the clock right?", "工人怎样让钟保持准确？"],
+          ["They put an old coin on the long arm inside", "他们在里面的长摆上放一枚旧硬币"],
+          [
+            ["They ring the bell more often", "他们更频繁地敲钟"],
+            ["They change the clock faces", "他们更换钟面"],
+          ],
+          [
+            '"To keep it right, workers sometimes put an old coin on the long arm that swings inside the clock."',
+            "为了保持准确，工人有时在钟里摆动的长臂上放一枚旧硬币。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-a-sea-of-clouds",
+      title: ["A Sea of Clouds", "云海"],
+      body: `Huangshan, or the Yellow Mountain, is in Anhui, in the east of China. Millions of visitors come here every year.
+
+The mountain is famous for four things, and visitors try to see them all. The first is its strange granite peaks, tall and sharp, with names like "Flying Rock". The second is its pine trees. They grow out of the rock in strange shapes, bent by the wind. The third is its hot springs at the bottom of the mountain. The fourth is the sea of clouds.
+
+On many mornings, clouds fill the valleys below the peaks. If you stand on the top, you look down on a white sea, and the peaks look like islands.
+
+To see this, many visitors stay the night in a hotel near the top. They get up at four o'clock in the morning and walk to a good place in the dark. They wear warm coats, because it is cold even in summer. Then they wait quietly for the sun.
+
+There are thousands of stone steps, and climbing up takes many hours. Cable cars can help you. But the steps go down too, so wear good shoes, and save some energy for the way back.`,
+      names: ["Huangshan", "Yellow", "Mountain", "Anhui", "China", "Flying", "Rock"],
+      glossed: ["visitors", "granite", "peaks", "sharp", "pine", "bent", "springs", "valleys", "islands", "cable", "energy"],
+      questions: [
+        [
+          ["What grows out of the rock in strange shapes?", "什么从岩石里长出奇怪的形状？"],
+          ["Pine trees", "松树"],
+          [
+            ["Flowers", "花"],
+            ["Bamboo", "竹子"],
+          ],
+          ['"They grow out of the rock in strange shapes, bent by the wind."', "它们从岩石里长出来，被风吹成奇怪的形状。"],
+        ],
+        [
+          ["What is the sea of clouds?", "云海是什么？"],
+          ["Clouds that fill the valleys below the peaks", "填满山峰下山谷的云"],
+          [
+            ["A lake on the mountain", "山上的一个湖"],
+            ["The sea near Anhui", "安徽附近的海"],
+          ],
+          ['"On many mornings, clouds fill the valleys below the peaks."', "很多早上，云会填满山峰下面的山谷。"],
+        ],
+        [
+          ["Why do visitors wear warm coats?", "游客为什么穿暖和的外套？"],
+          ["It is cold even in summer", "即使夏天也很冷"],
+          [
+            ["It always snows", "总是下雪"],
+            ["The hotel has no beds", "酒店没有床"],
+          ],
+          ['"They wear warm coats, because it is cold even in summer."', "他们穿上暖和的外套，因为即使在夏天也很冷。"],
+        ],
+      ],
+    }),
   ],
 };

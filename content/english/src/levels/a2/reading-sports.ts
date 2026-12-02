@@ -1868,5 +1868,111 @@ Most of all, be patient.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-the-tug-of-war",
+      title: ["The Tug of War", "拔河"],
+      body: `Every year at our school sports day, the most exciting event is not running or jumping. It is the tug of war.
+
+The rules are simple. Two teams hold a long, thick rope. In the middle of the rope, there is a red mark. On the ground, there are two lines. When the teacher blows the whistle, both teams pull as hard as they can. If a team pulls the red mark over the line on its side, it wins.
+
+This year, our class had to pull against the class next door. They were bigger and stronger than us. Everyone said we would lose. But our PE teacher, Mr Zhou, gave us some advice. "Strength is not everything," he said. "Hold the rope low. Put your feet in front of you and lean back. And most important, pull together at the same time."
+
+During the match, our captain shouted, "One, two, pull! One, two, pull!" We all pulled at the same moment. Slowly, the red mark moved toward our side. The other team pulled hard, but they did not pull together. After two minutes, we won!
+
+Did you know that the tug of war was once an Olympic sport? It was part of the Olympic Games from 1900 to 1920.`,
+      names: ["PE", "Mr", "Zhou", "Olympic", "Games"],
+      glossed: ["tug", "rope", "mark", "whistle", "strength", "lean", "captain"],
+      questions: [
+        [
+          ["How does a team win the tug of war?", "拔河怎样算赢？"],
+          ["By pulling the red mark over the line on its side", "把红色标记拉过自己一方的线"],
+          [
+            ["By running faster", "跑得更快"],
+            ["By dropping the rope", "松开绳子"],
+          ],
+          ['"If a team pulls the red mark over the line on its side, it wins."', "如果一队把红色标记拉过自己这边的线，就赢了。"],
+        ],
+        [
+          ["What was the most important advice from Mr Zhou?", "周老师最重要的建议是什么？"],
+          ["Pull together at the same time", "同时一起用力"],
+          [
+            ["Hold the rope high", "把绳子举高"],
+            ["Shout as loudly as possible", "尽量大声喊"],
+          ],
+          ['"And most important, pull together at the same time."', "最重要的是，大家同时一起拉。"],
+        ],
+        [
+          ["When was the tug of war an Olympic sport?", "拔河什么时候是奥运会项目？"],
+          ["From 1900 to 1920", "1900 年到 1920 年"],
+          [
+            ["From 1990 to 2000", "1990 年到 2000 年"],
+            ["It was never an Olympic sport", "从来不是奥运项目"],
+          ],
+          ['"It was part of the Olympic Games from 1900 to 1920."', "1900 年到 1920 年，它是奥运会的项目。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-tennis-on-the-grass",
+      title: ["Tennis on the Grass", "草地上的网球"],
+      body: `Every summer, the best tennis players in the world go to a small part of London called Wimbledon. There, they play in the oldest tennis competition in the world. It started in 1877.
+
+Wimbledon is special for many reasons. It is the only one of the four biggest tennis competitions that is played on grass. Grass is fast and low, so the ball moves quickly and does not bounce high. Players must be quick on their feet.
+
+Wimbledon also has old rules about clothes. Players must wear almost all white. Even their shoes and socks must be white.
+
+Another famous tradition is the food. Every year, visitors eat strawberries with cream while they watch. They eat more than one hundred and fifty thousand bowls of them in two weeks.
+
+Tennis has a strange way of counting points. The first point is fifteen, the second is thirty, and the third is forty. If you win the next point, you win the game. Nobody is completely sure why the numbers are like this.
+
+The weather in London is often wet. When it rains, workers quickly cover the grass. Today, the two biggest courts also have roofs that can close.
+
+Winning Wimbledon is the dream of almost every young tennis player.`,
+      names: ["London", "Wimbledon"],
+      glossed: [
+        "tennis",
+        "competition",
+        "competitions",
+        "bounce",
+        "quick",
+        "rules",
+        "socks",
+        "tradition",
+        "visitors",
+        "strawberries",
+        "cream",
+        "completely",
+        "courts",
+      ],
+      questions: [
+        [
+          ["When did Wimbledon start?", "温布尔登网球赛是哪一年开始的？"],
+          ["In 1877", "1877年"],
+          [
+            ["In 1977", "1977年"],
+            ["In 1817", "1817年"],
+          ],
+          ['"It started in 1877."', "它开始于1877年。"],
+        ],
+        [
+          ["What color must players wear?", "球员必须穿什么颜色？"],
+          ["Almost all white", "几乎全白"],
+          [
+            ["Green", "绿色"],
+            ["Any color", "任何颜色"],
+          ],
+          ['"Players must wear almost all white."', "球员必须几乎全身穿白色。"],
+        ],
+        [
+          ["What is the first point in tennis called?", "网球的第一分叫什么？"],
+          ["Fifteen", "十五"],
+          [
+            ["One", "一"],
+            ["Forty", "四十"],
+          ],
+          ['"The first point is fifteen, the second is thirty, and the third is forty."', "第一分是十五，第二分是三十，第三分是四十。"],
+        ],
+      ],
+    }),
   ],
 };
