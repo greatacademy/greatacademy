@@ -142,7 +142,7 @@ function App() {
             case "history":
               return <History courseId={route.courseId} learnerId={route.learnerId} />;
             case "session":
-              return <Player sessionId={route.sessionId} />;
+              return <Player sessionId={route.sessionId} learnerId={route.learnerId} />;
             case "talk":
               return <Talk courseId={route.courseId} conversationId={route.conversationId} />;
             case "sign-in":

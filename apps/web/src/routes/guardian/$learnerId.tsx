@@ -87,7 +87,10 @@ function StuckNotes({ learnerId, courseId }: { learnerId: string; courseId: stri
   );
 }
 
-/** GuardedHistory is what the learner did, day by day. Sessions are not opened: their answers stay the learner's. */
+/**
+ * GuardedHistory is what the learner did, day by day. Only a diagnostic opens, its questions listed: it says where the
+ * learner was placed. Other sessions' answers stay the learner's.
+ */
 function GuardedHistory({ learnerId, courseId }: { learnerId: string; courseId: string }) {
   const { m, locale } = useI18n();
   const label = useTaskLabel();
@@ -115,7 +118,18 @@ function GuardedHistory({ learnerId, courseId }: { learnerId: string; courseId: 
                 )}
                 <div className="min-w-0 flex-1">
                   <div className="truncate">
-                    <TaskName task={s.task} />
+                    {s.task?.kind.case === "diagnostic" ? (
+                      <Link
+                        to="/session/$sessionId"
+                        params={{ sessionId: s.id }}
+                        search={{ learner: learnerId }}
+                        className="text-accent hover:underline"
+                      >
+                        <TaskName task={s.task} />
+                      </Link>
+                    ) : (
+                      <TaskName task={s.task} />
+                    )}
                   </div>
                   <div className="text-xs text-muted">
                     {label(s.task)} · {time.format(new Date(Number(s.completedAt)))}

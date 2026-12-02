@@ -1282,6 +1282,14 @@ export declare type GetSessionRequest = Message<"ga.learning.v1.GetSessionReques
    * @generated from field: string id = 1;
    */
   id: string;
+
+  /**
+   * learner_id opens a finished diagnostic of a learner the caller follows, read-only,
+   * its questions listed; a guardian opens no other session.
+   *
+   * @generated from field: string learner_id = 2;
+   */
+  learnerId: string;
 };
 
 /**

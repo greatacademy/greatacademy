@@ -1418,8 +1418,11 @@ function WorkLine(props: { passage: Passage }) {
   );
 }
 
-export function Player(props: { sessionId: string }) {
-  const loaded = resource(({ signal: abort }) => learning.getSession({ id: props.sessionId }, { signal: abort }));
+/** Player runs a session; with learnerId, a guardian reads a learner's finished diagnostic, its questions listed. */
+export function Player(props: { sessionId: string; learnerId?: string }) {
+  const loaded = resource(({ signal: abort }) =>
+    learning.getSession({ id: props.sessionId, learnerId: props.learnerId ?? "" }, { signal: abort }),
+  );
   // The session as of the last answer; feedback is shown before moving on to it.
   const latest = signal<Session | undefined>(undefined);
   const answered = signal<Answered | undefined>(undefined);

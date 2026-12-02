@@ -342,6 +342,23 @@ describe("guardians", () => {
     expect(await code(read("u2", learnerId))).toBe(Code.NotFound);
   });
 
+  it("open the learner's finished diagnostic with its questions, and no other session", async () => {
+    await learning("u1").chooseCourse({ courseId: COURSE });
+    const { tasks } = await learning("u1").getDashboard({ courseId: COURSE, timeZone: "UTC" });
+    let diagnostic = (await learning("u1").startTask({ courseId: COURSE, task: tasks[0]! })).session!;
+    for (let index = 0; diagnostic.step.case === "question"; index++)
+      diagnostic = (await learning("u1").submitAnswer({ sessionId: diagnostic.id, index, response: "", skip: true })).session!;
+    const lesson = await finishLesson("u1");
+    const { code: invite } = await account("u1").createGuardianInvite({});
+    const { learnerId } = await account("u2").acceptGuardianInvite({ code: invite });
+
+    const items = (session: Session | undefined) => (session?.step.case === "result" ? session.step.value.items.length : -1);
+    expect(items((await learning("u2").getSession({ id: diagnostic.id, learnerId })).session)).toBeGreaterThan(0);
+    expect(items((await learning("u1").getSession({ id: diagnostic.id })).session)).toBe(0);
+    expect(await code(learning("u2").getSession({ id: lesson.id, learnerId }))).toBe(Code.NotFound);
+    expect(await code(learning("u3").getSession({ id: diagnostic.id, learnerId }))).toBe(Code.NotFound);
+  });
+
   it("can be removed by either side", async () => {
     const add = async () =>
       (await account("u2").acceptGuardianInvite({ code: (await account("u1").createGuardianInvite({})).code })).learnerId;

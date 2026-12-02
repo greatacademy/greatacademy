@@ -15,6 +15,7 @@ import {
 } from "@ga/proto/learning/v1/learning_pb";
 import {
   ArrowArcLeft,
+  ArrowLeft,
   ArrowRight,
   BookOpen,
   CaretLeft,
@@ -51,7 +52,13 @@ import { useI18n } from "../../lib/i18n.tsx";
 import { isMovedOn, learning } from "../../lib/rpc.ts";
 import { SubjectMark, useShowSubject, useSubjectOfCourse } from "../../lib/subject.tsx";
 
-export const Route = createFileRoute("/session/$sessionId")({ component: Player });
+/** SessionSearch names, for a guardian, the learner whose finished diagnostic is opened. */
+type SessionSearch = { learner?: string };
+
+export const Route = createFileRoute("/session/$sessionId")({
+  component: Player,
+  validateSearch: (s: Record<string, unknown>): SessionSearch => (typeof s.learner === "string" ? { learner: s.learner } : {}),
+});
 
 /** useNow is the time, updated every second while ticking. */
 function useNow(ticking: boolean): number {
@@ -121,12 +128,14 @@ interface Pending {
  */
 function Player() {
   const { sessionId } = Route.useParams();
+  // A guardian opens a learner's finished diagnostic read-only, and goes back to the learner's page.
+  const { learner } = Route.useSearch();
   const { m } = useI18n();
   const qc = useQueryClient();
   const auth = useRequireSession();
   const loaded = useQuery({
-    queryKey: ["session", sessionId],
-    queryFn: () => learning.getSession({ id: sessionId }),
+    queryKey: ["session", sessionId, learner ?? ""],
+    queryFn: () => learning.getSession({ id: sessionId, learnerId: learner ?? "" }),
     enabled: !!auth,
     staleTime: Number.POSITIVE_INFINITY,
   });
@@ -166,9 +175,9 @@ function Player() {
     <div data-subject={subject.id} className="mx-auto max-w-3xl">
       {session.step.case === "result" ? (
         <div className="space-y-6">
-          <SessionBar subject={subject} />
+          <SessionBar subject={subject} learner={learner} />
           {header}
-          <ResultView session={session} result={session.step.value} />
+          <ResultView session={session} result={session.step.value} learner={learner} />
         </div>
       ) : session.step.case === "submitted" ? (
         <div className="space-y-6">
@@ -226,19 +235,21 @@ function taskTitle(
  * SessionBar is the bar a session keeps at the top of the screen in place of the site's header, so that nothing else
  * calls while a task is under way: the way out to the subject, and the session's progress, which stays in view.
  */
-function SessionBar({ subject, children }: { subject: Subject; children?: ReactNode }) {
+function SessionBar({ subject, learner, children }: { subject: Subject; learner?: string; children?: ReactNode }) {
   const { m, tx } = useI18n();
+  const leave = m.leaveTask(tx(subject.title));
+  const look = "flex size-9 shrink-0 items-center justify-center rounded-full text-muted transition hover:bg-line/60 hover:text-ink";
   return (
     <div className="sticky top-0 z-20 -mx-4 flex min-h-14 items-center gap-2 border-b border-line/70 bg-page/90 px-4 py-2 backdrop-blur sm:gap-3">
-      <Link
-        to="/$subject"
-        params={{ subject: subject.id }}
-        aria-label={m.leaveTask(tx(subject.title))}
-        title={m.leaveTask(tx(subject.title))}
-        className="flex size-9 shrink-0 items-center justify-center rounded-full text-muted transition hover:bg-line/60 hover:text-ink"
-      >
-        <X size={20} weight="bold" />
-      </Link>
+      {learner ? (
+        <Link to="/guardian/$learnerId" params={{ learnerId: learner }} aria-label={leave} title={leave} className={look}>
+          <X size={20} weight="bold" />
+        </Link>
+      ) : (
+        <Link to="/$subject" params={{ subject: subject.id }} aria-label={leave} title={leave} className={look}>
+          <X size={20} weight="bold" />
+        </Link>
+      )}
       <div className="min-w-0 flex-1">{children}</div>
     </div>
   );
@@ -1112,7 +1123,7 @@ function EarnedTile({ result }: { result: Result }) {
   );
 }
 
-function ResultView({ session, result }: { session: Session; result: Result }) {
+function ResultView({ session, result, learner }: { session: Session; result: Result; learner?: string }) {
   const { m, tx } = useI18n();
   const subjectId = useSubjectOfCourse(session.courseId)?.id ?? "";
   const kind = session.task?.kind.case;
@@ -1165,9 +1176,15 @@ function ResultView({ session, result }: { session: Session; result: Result }) {
           <p className="mx-auto max-w-lg text-sm text-muted">{m.quizFollowUps}</p>
         )}
         <div className="pt-1">
-          <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-8 py-2.5 text-base")}>
-            {m.continueLearning} <ArrowRight size={18} />
-          </Link>
+          {learner ? (
+            <Link to="/guardian/$learnerId" params={{ learnerId: learner }} className={buttonClass("secondary", "px-8 py-2.5 text-base")}>
+              <ArrowLeft size={18} /> {m.backToLearner}
+            </Link>
+          ) : (
+            <Link to="/$subject" params={{ subject: subjectId }} className={buttonClass("primary", "px-8 py-2.5 text-base")}>
+              {m.continueLearning} <ArrowRight size={18} />
+            </Link>
+          )}
         </div>
       </Card>
       {result.remedial.length > 0 && (

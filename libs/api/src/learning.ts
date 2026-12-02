@@ -798,6 +798,18 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     },
 
     async getSession(req, ctx) {
+      if (req.learnerId) {
+        // A guardian opens only a finished diagnostic, which says where the learner was placed; the answers of other
+        // sessions stay the learner's own.
+        const { db, learnerId } = await learner(ctx, req.learnerId);
+        const found = await getSession(db, learnerId, req.id);
+        const run = found?.state as RunState | undefined;
+        if (!found || !run || found.status !== "completed" || run.kind !== "diagnostic" || !run.result)
+          throw new ConnectError("no such session", Code.NotFound);
+        const c = await course(found.courseId);
+        const { state: s } = await state(db, learnerId, c);
+        return { session: await sessionMessage(c, found.id, run, s, undefined, undefined, true) };
+      }
       const { db, userId } = auth(ctx);
       const learnerId = await learnerFor(db, userId);
       await requireStudy(db, learnerId, deps.now());

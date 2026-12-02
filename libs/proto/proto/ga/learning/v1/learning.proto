@@ -422,6 +422,9 @@ message ResetKnowledgeResponse {}
 
 message GetSessionRequest {
   string id = 1;
+  // learner_id opens a finished diagnostic of a learner the caller follows, read-only,
+  // its questions listed; a guardian opens no other session.
+  string learner_id = 2;
 }
 
 message GetSessionResponse {

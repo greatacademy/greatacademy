@@ -417,6 +417,7 @@ async function result(
   run: RunState,
   state: LearnerState,
   feedback: MessageInitShape<typeof FeedbackSchema> | undefined,
+  guardian = false,
 ): Promise<MessageInitShape<typeof ResultSchema>> {
   const r = run.result!;
   const link = (id: string) => {
@@ -426,7 +427,9 @@ async function result(
   const lessonTopic = run.kind === "lesson" ? c.subject.topics.get(run.topic) : undefined;
   const prerequisites = lessonTopic ? lessonTopic.prerequisites.flatMap(link) : [];
   const remedial = lessonTopic && !r.passed ? pendingRemedial(c.planner, state, lessonTopic.id).flatMap(link) : [];
-  const listed = run.kind !== "diagnostic";
+  // The diagnostic, which measures rather than teaches, lists its questions to a guardian only: to the learner, mostly
+  // wrong answers on topics not taught yet would only discourage.
+  const listed = run.kind !== "diagnostic" || guardian;
   // A multistep problem is listed part by part.
   const rows = listed
     ? run.asked.flatMap((a) =>
@@ -514,11 +517,12 @@ export async function sessionMessage(
   state: LearnerState,
   judging?: { readonly delayed: boolean; readonly failed: boolean },
   essay?: EssayView,
+  guardian = false,
 ): Promise<MessageInitShape<typeof SessionSchema>> {
   const answered = run.kind === "quiz" && !run.result ? quizRun(run).slots.filter((s) => s.answer).length : run.asked.length;
   const base = { id, courseId: c.id, task: taskMessage(c, runTask(run), state), answered };
   if (essay?.submitted) return { ...base, step: { case: "submitted", value: essay.submitted } };
-  if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback) } };
+  if (run.result) return { ...base, step: { case: "result", value: await result(c, run, state, essay?.feedback, guardian) } };
   const [q, behind] = await Promise.all([question(c, run, judging), trail(c, run)]);
   const value = essay?.draft ? { ...q, saved: essay.draft } : q;
   return { ...base, step: { case: "question", value }, trail: behind };
