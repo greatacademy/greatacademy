@@ -1221,5 +1221,88 @@ The lesson is not that people are cold or selfish. It is that social situations 
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-why-we-expect-the-best",
+      title: ["Why we expect the best", "我们为什么总往好处想"],
+      body: `Ask a group of couples who have just married how likely it is that their marriage will end in divorce, and most will say that the chance is close to zero, even though they know that a large share of marriages do end that way. This tendency to believe that good things are more likely, and bad things less likely, to happen to us than to other people is known as optimism bias.
+
+The neuroscientist Tali Sharot, who has studied optimism bias for many years, estimates that about eighty percent of people show it. In her experiments, people were asked to estimate their chances of having various bad events, such as being robbed or getting cancer. They were then told the real average chance. When the real figure was better than they had expected, people changed their estimates a lot. When it was worse, they changed them only a little. In other words, people learn more from good news than from bad news about their own future.
+
+Optimism bias has clear benefits. People who expect good outcomes tend to be less stressed, more motivated and often healthier. Believing that success is possible makes people more likely to try, to keep going after failure and to take on challenges. People with depression, by contrast, often show little or no optimism bias; their estimates may be more realistic, but they suffer from a lack of hope.
+
+But optimism bias can also be costly. People may fail to save enough money for retirement, skip medical checks or take on debts they cannot repay. A connected error is the planning fallacy, first described by the psychologists Daniel Kahneman and Amos Tversky: the tendency to underestimate how long tasks will take and how much they will cost. Large building projects often go far over budget and schedule. The Sydney Opera House, for example, was planned to open in 1963 at a cost of seven million Australian dollars. It opened in 1973 and cost one hundred and two million.
+
+How can we keep the benefits of optimism while avoiding its dangers? One method is to look at what happened in similar cases rather than imagining our own special case. Before starting a project, ask how long similar projects actually took. Another is to plan for problems: imagine that the project has failed and ask why, then prepare for those risks.
+
+Optimism bias reminds us that the mind does not simply record reality. It shapes our view of the future in ways that help us keep going. The goal is not to remove hope, but to combine it with a clear look at the evidence.`,
+      names: ["Tali", "Sharot", "Daniel", "Kahneman", "Amos", "Tversky", "Sydney", "Opera", "House", "Australian"],
+      glossed: [
+        "couples",
+        "divorce",
+        "smokers",
+        "lung",
+        "tendency",
+        "optimism",
+        "bias",
+        "neuroscientist",
+        "estimates",
+        "estimate",
+        "robbed",
+        "cancer",
+        "outcomes",
+        "stressed",
+        "motivated",
+        "ancestors",
+        "depression",
+        "realistic",
+        "costly",
+        "retirement",
+        "skip",
+        "debts",
+        "repay",
+        "fallacy",
+        "underestimate",
+        "essays",
+        "budget",
+        "schedule",
+        "insurance",
+        "reality",
+      ],
+      questions: [
+        [
+          ["What is optimism bias?", "什么是乐观偏差？"],
+          ["Believing good things are more likely to happen to us than to others", "认为好事更可能发生在自己身上"],
+          [
+            ["Always expecting the worst", "总是做最坏的打算"],
+            ["Being happy all the time", "一直很快乐"],
+          ],
+          [
+            '"This tendency to believe that good things are more likely, and bad things less likely, to happen to us than to other people is known as optimism bias."',
+            "认为好事更可能、坏事更不可能发生在自己身上的倾向被称为乐观偏差。",
+          ],
+        ],
+        [
+          ["What did Sharot find about how people update their estimates?", "沙罗特发现人们怎样更新自己的估计？"],
+          ["They learn more from good news than from bad news", "他们从好消息中学得比坏消息多"],
+          [
+            ["They learn more from bad news", "他们从坏消息中学得更多"],
+            ["They never change their estimates", "他们从不改变估计"],
+          ],
+          [
+            '"People learn more from good news than from bad news about their own future."',
+            "关于自己的未来，人们从好消息中学到的比从坏消息中学到的多。",
+          ],
+        ],
+        [
+          ["What is the planning fallacy?", "什么是计划谬误？"],
+          ["Underestimating how long tasks will take and how much they will cost", "低估任务所需的时间和花费"],
+          [
+            ["Planning too far ahead", "计划得太远"],
+            ["Refusing to make any plans", "拒绝做任何计划"],
+          ],
+          ['"The tendency to underestimate how long tasks will take and how much they will cost."', "低估任务所需时间和成本的倾向。"],
+        ],
+      ],
+    }),
   ],
 };

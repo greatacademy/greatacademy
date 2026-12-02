@@ -1250,5 +1250,120 @@ The best answer may be not "pen or keyboard" but "how and when". Writing by hand
         ],
       ],
     }),
+    passage({
+      id: "b2-education-the-oldest-universities",
+      title: ["The oldest universities", "最古老的大学"],
+      body: `Universities are among the oldest institutions in the world that still exist. Some have been teaching students without a break for nearly a thousand years. Their history shows how the idea of higher learning developed, and how it spread across cultures.
+
+Centres of advanced learning existed long before the word "university". In ancient India, Nalanda was a great Buddhist centre of study that attracted scholars from across Asia, including China, for several centuries until it was destroyed around the end of the twelfth century. In China, the imperial academy taught future officials of the state, and later, private academies such as the White Deer Grotto Academy became famous centres of Confucian scholarship.
+
+The University of al-Qarawiyyin in Fez, Morocco, is often described as the oldest existing institution of higher learning. It was started in 859 as a mosque by Fatima al-Fihri, the daughter of a wealthy merchant, and it developed into a centre for the study of religion, law, grammar, mathematics and astronomy.
+
+The university in the European sense developed in the late eleventh and twelfth centuries. The University of Bologna in Italy, which is said to have begun in 1088, grew out of groups of students who came to study law. In fact, at Bologna the students themselves created associations that hired the teachers and set rules for them, fining them if they started late or skipped difficult parts of the course. The word "university" comes from the Latin universitas, which at first meant a group or association of people, not a place.
+
+The University of Oxford developed in the late twelfth century, and Cambridge began in 1209 by scholars who had left Oxford after a conflict with the townspeople. Students in these early universities were usually young men, often as young as fourteen, who studied Latin grammar, logic and rhetoric before moving on to arithmetic, geometry, music and astronomy. All teaching was in Latin, which allowed students and teachers to move between universities in different countries.
+
+Many features of modern universities date from this period: degrees, examinations, lectures, gowns worn at ceremonies and the idea that a university should have some independence from kings and churches. Women, however, were excluded for centuries. They were not able to receive degrees at Oxford until 1920 and at Cambridge until 1948.
+
+Today, there are many thousands of universities around the world, and in many countries, more than half of young people go on to higher education. Yet the basic idea remains the one that brought students to Bologna and Fez long ago: a community of people who come together to learn and to question.`,
+      names: [
+        "India",
+        "Nalanda",
+        "Buddhist",
+        "Asia",
+        "China",
+        "White",
+        "Deer",
+        "Grotto",
+        "Academy",
+        "Confucian",
+        "University",
+        "al-Qarawiyyin",
+        "Fez",
+        "Morocco",
+        "Fatima",
+        "al-Fihri",
+        "Al-Azhar",
+        "Cairo",
+        "European",
+        "Bologna",
+        "Italy",
+        "Paris",
+        "Latin",
+        "universitas",
+        "Oxford",
+        "Cambridge",
+      ],
+      glossed: [
+        "institutions",
+        "institution",
+        "advanced",
+        "ancient",
+        "scholars",
+        "imperial",
+        "academy",
+        "academies",
+        "officials",
+        "scholarship",
+        "mosque",
+        "merchant",
+        "mathematics",
+        "astronomy",
+        "associations",
+        "association",
+        "fining",
+        "skipped",
+        "cathedral",
+        "townspeople",
+        "logic",
+        "rhetoric",
+        "arithmetic",
+        "geometry",
+        "theology",
+        "examinations",
+        "lectures",
+        "gowns",
+        "ceremonies",
+        "excluded",
+      ],
+      questions: [
+        [
+          ["Who founded al-Qarawiyyin?", "卡鲁因大学是谁创立的？"],
+          ["Fatima al-Fihri, the daughter of a merchant", "商人之女法蒂玛·菲赫里"],
+          [
+            ["A king of Morocco", "摩洛哥国王"],
+            ["A group of students from Bologna", "博洛尼亚的一群学生"],
+          ],
+          [
+            '"It was started in 859 as a mosque by Fatima al-Fihri, the daughter of a wealthy merchant."',
+            "它于 859 年由富商之女法蒂玛·菲赫里作为清真寺创立。",
+          ],
+        ],
+        [
+          ["What was unusual about the University of Bologna?", "博洛尼亚大学有什么不寻常之处？"],
+          ["Students hired the teachers and set rules for them", "学生雇用老师并为他们定规矩"],
+          [
+            ["Only teachers could vote", "只有老师能投票"],
+            ["It had no students", "它没有学生"],
+          ],
+          [
+            '"At Bologna the students themselves created associations that hired the teachers and set rules for them."',
+            "在博洛尼亚，学生自己组成团体，雇用老师并为他们制定规则。",
+          ],
+        ],
+        [
+          ["Why could students move between universities in different countries?", "学生为什么能在不同国家的大学之间流动？"],
+          ["All teaching was in Latin", "所有教学都用拉丁语"],
+          [
+            ["Travel was free", "旅行免费"],
+            ["All universities were in one city", "所有大学都在同一个城市"],
+          ],
+          [
+            '"All teaching was in Latin, which allowed students and teachers to move between universities in different countries."',
+            "所有教学都用拉丁语，所以学生和老师能在不同国家的大学之间流动。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

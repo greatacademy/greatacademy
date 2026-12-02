@@ -1373,5 +1373,119 @@ So wages reflect a mixture of skill, scarcity, risk, education, institutions and
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-flower-that-cost-a-house",
+      title: ["The flower that cost a house", "价值一栋房子的花"],
+      body: `In the winter of 1636 to 1637, people in the Dutch Republic paid extraordinary prices for tulip bulbs. A single bulb of a rare variety was said to have been sold for more than the price of a house in Amsterdam. Then, in February 1637, prices suddenly collapsed. The episode, known as "tulip mania", is often described as the first great speculative bubble in history. But historians now believe the popular story is not entirely accurate.
+
+Tulips had arrived in Europe from the Ottoman Empire in the sixteenth century. Their bright colours made them fashionable among wealthy Dutch collectors. The most prized were "broken" tulips, whose petals had striking stripes or flames of colour. Nobody knew at the time that these patterns were caused by a virus, which also weakened the plants. Because the patterns could not be reliably reproduced, the rarest varieties were extremely valuable.
+
+The Dutch Republic at that time was one of the richest places in the world, and many merchants had money to spend. Trade in tulips grew. Because bulbs are in the ground for most of the year, people often signed contracts to buy bulbs in the future, when they could be dug up. These contracts were then traded among people who never intended to plant the flowers, hoping to sell at a higher price. Prices rose rapidly through the winter. In early February 1637, at an auction in Haarlem, nobody came to buy, and within days the market collapsed.
+
+The traditional story, popularised by the Scottish writer Charles Mackay in 1841, describes a whole nation gripped by madness, with chimney sweeps and servants selling everything to buy bulbs and ruined families throwing themselves into canals. Recent research by the historian Anne Goldgar and others has challenged this picture. Studying the original records, Goldgar found that most of the people involved were quite wealthy merchants and craftsmen, that few people were ruined, and that the wider Dutch economy was hardly affected.
+
+Even so, tulip mania remains a useful example. Prices of the rarest bulbs did rise to levels far above any reasonable value of the flowers, driven by the hope of selling to someone else at a higher price, and then fell suddenly. Experts use the word "bubble" for this pattern, and similar episodes have occurred many times since, from railway shares in the nineteenth century to internet companies around 2000 and some digital currencies more recently.
+
+The story also teaches a lesson about history itself. A dramatic tale, repeated for nearly two centuries, can become accepted as fact, even when the evidence tells a quieter story.`,
+      names: [
+        "Dutch",
+        "Republic",
+        "Amsterdam",
+        "February",
+        "Europe",
+        "Ottoman",
+        "Empire",
+        "Haarlem",
+        "Scottish",
+        "Charles",
+        "Mackay",
+        "Anne",
+        "Goldgar",
+      ],
+      glossed: [
+        "weakened",
+        "tulip",
+        "tulips",
+        "bulbs",
+        "bulb",
+        "variety",
+        "varieties",
+        "collapsed",
+        "episode",
+        "episodes",
+        "mania",
+        "speculative",
+        "bubble",
+        "historians",
+        "historian",
+        "accurate",
+        "fashionable",
+        "collectors",
+        "prized",
+        "petals",
+        "striking",
+        "stripes",
+        "flames",
+        "virus",
+        "reliably",
+        "reproduced",
+        "merchants",
+        "contracts",
+        "traded",
+        "trading",
+        "taverns",
+        "rapidly",
+        "auction",
+        "popularised",
+        "gripped",
+        "madness",
+        "chimney",
+        "sweeps",
+        "servants",
+        "canals",
+        "craftsmen",
+        "pamphlets",
+        "greed",
+        "railway",
+        "shares",
+        "digital",
+        "currencies",
+      ],
+      questions: [
+        [
+          ['What made "broken" tulips so valuable?', '是什么让"碎色"郁金香如此昂贵？'],
+          ["Their striking patterns could not be reliably reproduced", "它们醒目的花纹无法稳定复制"],
+          [
+            ["They grew very fast", "它们长得很快"],
+            ["They could be eaten", "它们可以吃"],
+          ],
+          [
+            '"Because the patterns could not be reliably reproduced, the rarest varieties were extremely valuable."',
+            "因为这种花纹无法稳定复制，最稀有的品种极其昂贵。",
+          ],
+        ],
+        [
+          ["What did Anne Goldgar find in the original records?", "安妮·戈德加在原始记录中发现了什么？"],
+          ["Few people were ruined and the economy was hardly affected", "破产的人很少，经济几乎没受影响"],
+          [
+            ["The whole nation went mad", "全国都疯了"],
+            ["Tulips were never sold", "郁金香从未被出售过"],
+          ],
+          ['"Few people were ruined, and ... the wider Dutch economy was hardly affected."', "破产的人很少，荷兰整体经济几乎没受影响。"],
+        ],
+        [
+          ["What lesson about history does the story teach?", "这个故事给了我们什么关于历史的教训？"],
+          ["A dramatic tale can be accepted as fact even when the evidence differs", "戏剧性的故事即使与证据不符也可能被当作事实"],
+          [
+            ["History never repeats itself", "历史从不重演"],
+            ["Flowers are a good investment", "花是好的投资"],
+          ],
+          [
+            '"A dramatic tale, repeated for nearly two centuries, can become accepted as fact, even when the evidence tells a quieter story."',
+            "一个被重复了近两百年的戏剧性故事可能被当作事实，即使证据讲的是更平淡的故事。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1416,5 +1416,98 @@ The orbit of the Earth suggests that, without human influence, the next ice age 
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-cities-that-are-sinking",
+      title: ["The cities that are sinking", "正在下沉的城市"],
+      body: `When people think about cities threatened by the sea, they usually think of rising sea levels caused by climate change. But in many places, a second problem is just as serious: the land itself is sinking. Some parts of the great cities of the world are going down much faster than the sea is rising.
+
+Jakarta, the capital of Indonesia and home to more than ten million people, is one of the most dramatic examples. Parts of the north of the city have been sinking by as much as twenty-five centimetres a year, and large areas are now below sea level. A long wall has been built along the coast to keep out the sea, and some houses near the shore have been abandoned. The main cause is the pumping of groundwater. Many homes and businesses do not have access to piped water, so they dig wells and pump water from under the ground. As water is removed, the soft soil beneath the city compresses, and the ground sinks.
+
+This process is known as subsidence, and it affects many cities built on soft ground near rivers and coasts, including Bangkok, Manila, Ho Chi Minh City and Mexico City. In Mexico City, which was built on the bed of an ancient lake, some areas have sunk by more than ten metres over the past century. Houses lean, pipes crack and streets become uneven.
+
+Subsidence makes flooding worse. When land sinks, rivers and the sea can flood areas that were once safe, and drainage systems stop working because water cannot flow downhill to the sea. Combined with rising sea levels and heavier rain caused by climate change, the risk to millions of people is growing.
+
+Rising sea levels are hard to stop, but subsidence can be reduced or even stopped. Tokyo provides an encouraging example. In the middle of the twentieth century, parts of the city were sinking rapidly because of groundwater pumping. The government introduced strict limits on pumping and supplied piped water instead, and the sinking almost stopped. Shanghai has used similar methods, and it even puts water back into the ground to restore pressure.
+
+In Jakarta, the government has begun to reduce groundwater pumping and expand piped water, but progress has been slow. In 2019, Indonesia announced that it would move its capital to a new city, Nusantara, on the island of Borneo, in part because of the problems of Jakarta. Moving a capital, however, does not save the millions who will remain. For cities on sinking ground, the best answer is to stop taking too much water from beneath their own feet.`,
+      names: [
+        "Jakarta",
+        "Indonesia",
+        "Bangkok",
+        "Manila",
+        "Ho",
+        "Chi",
+        "Minh",
+        "City",
+        "Mexico",
+        "Metropolitan",
+        "Cathedral",
+        "Tokyo",
+        "Shanghai",
+        "Nusantara",
+        "Borneo",
+        "Venice",
+        "Italy",
+      ],
+      glossed: [
+        "crack",
+        "abandoned",
+        "pumping",
+        "pump",
+        "groundwater",
+        "piped",
+        "wells",
+        "soil",
+        "compresses",
+        "subsidence",
+        "ancient",
+        "lean",
+        "uneven",
+        "tilting",
+        "flooding",
+        "flood",
+        "drainage",
+        "downhill",
+        "rapidly",
+        "restore",
+        "expand",
+        "barriers",
+        "lagoon",
+        "tides",
+        "permanent",
+      ],
+      questions: [
+        [
+          ["What is the main cause of sinking in Jakarta?", "雅加达下沉的主要原因是什么？"],
+          ["Pumping water from under the ground", "抽取地下水"],
+          [
+            ["Heavy buildings", "沉重的建筑"],
+            ["Earthquakes", "地震"],
+          ],
+          ['"The main cause is the pumping of groundwater."', "主要原因是抽取地下水。"],
+        ],
+        [
+          ["How did Tokyo stop its sinking?", "东京是怎样阻止下沉的？"],
+          ["Strict limits on pumping and piped water instead", "严格限制抽水，改供自来水"],
+          [
+            ["Building a wall around the city", "在城市周围修墙"],
+            ["Moving the capital", "迁都"],
+          ],
+          [
+            '"The government introduced strict limits on pumping and supplied piped water instead, and the sinking almost stopped."',
+            "政府严格限制抽水并改为供应自来水，下沉几乎停止了。",
+          ],
+        ],
+        [
+          ["Why does subsidence make flooding worse?", "地面沉降为什么会加重洪水？"],
+          ["Water cannot flow downhill to the sea", "水无法顺势流入大海"],
+          [
+            ["It makes the rain heavier", "它让雨下得更大"],
+            ["It brings the sea further away", "它让海离得更远"],
+          ],
+          ['"Drainage systems stop working because water cannot flow downhill to the sea."', "排水系统失灵，因为水无法向低处流入大海。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1377,5 +1377,109 @@ Streaming services have changed the picture. They often offer both dubbed and su
         ],
       ],
     }),
+    passage({
+      id: "b2-media-the-first-newspapers",
+      title: ["The first newspapers", "最早的报纸"],
+      body: `People have always wanted news: about wars, prices, rulers, disasters and the lives of their neighbours. For most of history, news travelled by word of mouth, through visitors, merchants and messengers. Written news, however, has a long history, and the newspaper as we know it is about four hundred years old.
+
+In ancient Rome, the government posted daily notices called the Acta Diurna in public places, recording events such as trials, births, marriages and deaths. In China, during the Han dynasty and later, court reports, often called dibao, were copied and sent to officials around the empire to keep them informed about government decisions. These were not newspapers in the modern sense, because they were produced by the state and intended mainly for officials.
+
+The printing press, developed in Europe by Johannes Gutenberg around 1450, made it possible to produce many copies cheaply. At first, news appeared in single sheets or small pamphlets describing a particular event, such as a battle or a disaster. Merchants also exchanged newsletters written by hand with information about prices, ships and politics.
+
+The first regular printed newspaper is usually considered to be the Relation, published by Johann Carolus in Strasbourg from 1605. Carolus had been producing newsletters written by hand for wealthy customers, and he bought a printing press to produce them more efficiently. Soon, weekly newspapers appeared in other European cities, including Amsterdam, which became an important centre of news because of its trade. The first daily newspaper in English, the Daily Courant, began in London in 1702.
+
+Early newspapers looked very different from modern ones. They had no headlines or photographs, and reports were often arranged by the city from which the news came, sometimes weeks old. Governments watched them with care. In many countries, printers needed a licence, and those who criticised the authorities could be punished. The struggle for freedom of the press became part of the wider struggle for political freedom. In 1791, the First Amendment to the United States Constitution protected the freedom of the press.
+
+In the nineteenth century, new technology transformed newspapers. Printing machines driven by steam could print thousands of copies an hour, the telegraph carried news across continents in minutes, and cheaper paper and rising literacy created a mass audience. Newspapers costing a single penny were sold to working people, and some sold hundreds of thousands of copies a day.
+
+For three centuries, newspapers were the main way most people learned about the world. Today, as people move online and advertising income falls, many newspapers have closed or reduced their staff. But the basic purpose that Carolus served in Strasbourg, collecting news and sharing it regularly with the public, continues in new forms.`,
+      names: [
+        "Rome",
+        "Acta",
+        "Diurna",
+        "China",
+        "Han",
+        "Europe",
+        "Johannes",
+        "Gutenberg",
+        "Relation",
+        "Johann",
+        "Carolus",
+        "Strasbourg",
+        "European",
+        "Amsterdam",
+        "English",
+        "Daily",
+        "Courant",
+        "London",
+        "England",
+        "First",
+        "Amendment",
+        "United",
+        "States",
+        "Constitution",
+      ],
+      glossed: [
+        "penny",
+        "merchants",
+        "messengers",
+        "ancient",
+        "trials",
+        "dynasty",
+        "dibao",
+        "officials",
+        "empire",
+        "informed",
+        "cheaply",
+        "sheets",
+        "pamphlets",
+        "newsletters",
+        "efficiently",
+        "headlines",
+        "photographs",
+        "licence",
+        "criticised",
+        "authorities",
+        "licensing",
+        "lapse",
+        "transformed",
+        "telegraph",
+        "continents",
+        "literacy",
+        "staff",
+      ],
+      questions: [
+        [
+          ["Why were the Acta Diurna and dibao not newspapers in the modern sense?", "为什么《每日纪闻》和邸报不算现代意义上的报纸？"],
+          ["They were produced by the state mainly for officials", "它们由国家制作，主要给官员看"],
+          [
+            ["They were written in secret", "它们是秘密写成的"],
+            ["They only reported sports", "它们只报道体育"],
+          ],
+          ['"They were produced by the state and intended mainly for officials."', "它们由国家制作，主要给官员看。"],
+        ],
+        [
+          ["Why did Johann Carolus buy a printing press?", "约翰·卡罗卢斯为什么买印刷机？"],
+          ["To produce his newsletters more efficiently", "为了更高效地制作他的新闻信"],
+          [
+            ["To print books about religion", "为了印宗教书籍"],
+            ["To print money", "为了印钱"],
+          ],
+          ['"He bought a printing press to produce them more efficiently."', "他买了一台印刷机，以便更高效地制作新闻信。"],
+        ],
+        [
+          ["What changed newspapers in the nineteenth century?", "十九世纪是什么改变了报纸？"],
+          ["Faster presses, the telegraph and a larger reading public", "更快的印刷机、电报和更多的读者"],
+          [
+            ["The invention of the radio", "收音机的发明"],
+            ["A ban on advertising", "禁止广告"],
+          ],
+          [
+            '"Printing machines driven by steam could print thousands of copies an hour, the telegraph carried news across continents in minutes, and ... rising literacy created a mass audience."',
+            "蒸汽印刷机每小时能印数千份，电报几分钟内就把新闻传过大洲，识字率提高造就了大众读者。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

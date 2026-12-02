@@ -1255,5 +1255,100 @@ The idea behind the public library remains strong: that knowledge should be avai
         ],
       ],
     }),
+    passage({
+      id: "b2-society-a-stamp-for-a-penny",
+      title: ["A stamp for a penny", "一便士一张邮票"],
+      body: `Today, sending a letter is simple: you write the address, put a stamp on the envelope and drop it in a postbox. But before 1840, sending a letter in Britain was complicated, expensive and often unfair. The story of how that changed shows how a simple reform can transform society.
+
+Under the old system, the cost of a letter depended on the distance it travelled and the number of sheets of paper it contained. A single letter from London to Edinburgh could cost more than a working man earned in a day. What is more, the person who received the letter, not the sender, usually paid. People found clever ways to avoid paying. Some wrote secret messages in code on the outside of the envelope; the person who received it would read the message and then refuse to accept the letter.
+
+In 1837, a teacher and reformer called Rowland Hill published a pamphlet arguing that the system should be completely changed. He showed that the real cost of the post was not carrying a letter from one town to another, but handling and collecting the payment. He proposed a single low price for any letter within Britain, whatever the distance, paid in advance by the sender. To show that a letter had been paid for, the sender would attach a small printed label with glue on the back.
+
+Many officials at the Post Office opposed the plan, arguing that it would lose money. But Hill had strong public support, especially among merchants and reformers. On 6 May 1840, the first stamp, the Penny Black, came into use. It showed the head of the young Queen Victoria and cost one penny. Envelopes and letter boxes on doors soon became common.
+
+The effect was dramatic. The number of letters sent in Britain more than doubled in the first year and continued to grow. Families separated by work or migration could stay in touch. Businesses could send bills, orders and advertisements cheaply. Ordinary people began to write letters as never before, which encouraged more of them to learn to read and write. Other countries soon copied the idea: Switzerland and Brazil issued their first stamps in 1843, and the United States in 1847.
+
+In 1874, countries created the General Postal Union, later called the Universal Postal Union, so that letters could cross borders under common rules. Today, email and messaging have replaced many letters, and the number sent has fallen in many countries. Yet parcels from online shopping have given postal services a new role. And the simple idea of Rowland Hill, one low price paid in advance, still shapes how we pay for many services today.`,
+      names: [
+        "Britain",
+        "London",
+        "Edinburgh",
+        "Parliament",
+        "Rowland",
+        "Hill",
+        "Post",
+        "Office",
+        "May",
+        "Penny",
+        "Black",
+        "Queen",
+        "Victoria",
+        "Switzerland",
+        "Brazil",
+        "United",
+        "States",
+        "General",
+        "Postal",
+        "Union",
+        "Universal",
+      ],
+      glossed: [
+        "sender",
+        "envelope",
+        "envelopes",
+        "postbox",
+        "reform",
+        "transform",
+        "sheets",
+        "code",
+        "reformer",
+        "reformers",
+        "pamphlet",
+        "handling",
+        "proposed",
+        "label",
+        "glue",
+        "officials",
+        "opposed",
+        "merchants",
+        "migration",
+        "cheaply",
+        "issued",
+        "parcels",
+        "postal",
+      ],
+      questions: [
+        [
+          ["Who usually paid for a letter under the old system?", "旧制度下通常由谁付信的邮费？"],
+          ["The person who received it", "收信人"],
+          [
+            ["The person who sent it", "寄信人"],
+            ["The government", "政府"],
+          ],
+          ['"The person who received the letter, not the sender, usually paid."', "通常由收信人而不是寄信人付钱。"],
+        ],
+        [
+          ["What did Rowland Hill propose?", "罗兰·希尔提出了什么建议？"],
+          ["A single low price paid in advance by the sender", "由寄信人预付的统一低价"],
+          [
+            ["Higher prices for longer distances", "距离越远价格越高"],
+            ["Free letters for everyone", "所有人免费寄信"],
+          ],
+          [
+            '"He proposed a single low price for any letter within Britain, whatever the distance, paid in advance by the sender."',
+            "他建议英国境内的任何信件不论远近都收统一的低价，由寄信人预付。",
+          ],
+        ],
+        [
+          ["What happened in the first year after the Penny Black?", "黑便士邮票发行后的第一年发生了什么？"],
+          ["The number of letters more than doubled", "信件数量增加了一倍多"],
+          [
+            ["People stopped writing letters", "人们不再写信"],
+            ["The Post Office closed", "邮局关门了"],
+          ],
+          ['"The number of letters sent in Britain more than doubled in the first year."', "英国寄出的信件数量在第一年增加了一倍多。"],
+        ],
+      ],
+    }),
   ],
 };

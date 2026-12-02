@@ -1521,5 +1521,124 @@ Snow is now considered one of the founders of epidemiology, the study of how dis
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-the-rays-that-see-through-skin",
+      title: ["The rays that see through skin", "能看穿皮肤的射线"],
+      body: `On the evening of 8 November 1895, the German physicist Wilhelm Röntgen was working in his laboratory in Würzburg with a glass tube through which he passed an electric current. He had covered the tube with black card, so no light could escape. Yet he noticed that a screen coated with a special chemical, lying on a bench nearby, began to glow. Something invisible was coming from the tube and passing through the card.
+
+Röntgen spent the next weeks investigating these mysterious rays. He found that they passed through paper, wood and even thin metal, but were stopped by thicker metal and by bone. Because he did not know what they were, he called them "X-rays", using the letter that stands for a value that is not known in mathematics. On 22 December, he asked his wife, Anna Bertha, to place her hand on a photographic plate and exposed it to the rays for several minutes. The image showed the bones of her hand and her wedding ring. On seeing it, she is reported to have said, "I have seen my death."
+
+Röntgen published his discovery at the end of December, and the news spread around the world within weeks. Doctors understood at once how important it was. For the first time, they could see inside the living body without cutting it open. Within months, X-rays were being used to find broken bones and bullets in wounded soldiers. In 1901, Röntgen received the first Nobel Prize in Physics. He refused to patent his discovery, believing that it should benefit everyone.
+
+The early enthusiasm had a dark side. Nobody understood that X-rays could damage living tissue. Shops used X-ray machines for entertainment, and, for several decades, some shoe shops used them to show customers how well new shoes fit. Many early researchers and technicians suffered severe burns, lost fingers or developed cancer from repeated exposure. Over time, scientists learned that the rays damage the cells of the body, and strict safety rules were introduced, including lead aprons, limits on exposure and the use of the lowest dose needed.
+
+X-ray technology has developed a great deal since then. Around 1971, the British engineer Godfrey Hounsfield and the South African physicist Allan Cormack developed computed tomography, known as CT scanning, which combines many X-ray images taken from different angles to produce clear pictures of slices through the body. X-rays are also used to treat cancer, to check bags at airports and to study the structure of molecules.
+
+Today, an X-ray is one of the most common medical tests in the world. The image that began with a glowing screen in a dark laboratory changed medicine forever.`,
+      names: [
+        "November",
+        "German",
+        "Wilhelm",
+        "Röntgen",
+        "Würzburg",
+        "X-rays",
+        "X-ray",
+        "December",
+        "Anna",
+        "Bertha",
+        "Nobel",
+        "Prize",
+        "Physics",
+        "British",
+        "Godfrey",
+        "Hounsfield",
+        "South",
+        "African",
+        "Allan",
+        "Cormack",
+        "CT",
+        "Rosalind",
+        "Franklin",
+        "DNA",
+      ],
+      glossed: [
+        "physicist",
+        "laboratory",
+        "tube",
+        "current",
+        "coated",
+        "bench",
+        "glow",
+        "glowing",
+        "invisible",
+        "investigating",
+        "mysterious",
+        "rays",
+        "mathematics",
+        "photographic",
+        "plate",
+        "exposed",
+        "bullets",
+        "patent",
+        "enthusiasm",
+        "tissue",
+        "decades",
+        "technicians",
+        "severe",
+        "burns",
+        "cancer",
+        "exposure",
+        "cells",
+        "lead",
+        "aprons",
+        "dose",
+        "computed",
+        "tomography",
+        "scanning",
+        "angles",
+        "slices",
+        "molecules",
+        "reveal",
+        "structure",
+      ],
+      questions: [
+        [
+          ["What did Röntgen first notice?", "伦琴最初注意到了什么？"],
+          ["A coated screen nearby began to glow", "附近一块涂了药剂的屏幕开始发光"],
+          [
+            ["The glass tube broke", "玻璃管碎了"],
+            ["His hand became invisible", "他的手变得看不见了"],
+          ],
+          [
+            '"A screen coated with a special chemical, lying on a bench nearby, began to glow."',
+            "附近长凳上一块涂了特殊化学品的屏幕开始发光。",
+          ],
+        ],
+        [
+          ['Why did Röntgen call them "X-rays"?', '伦琴为什么把它们叫作"X 射线"？'],
+          ["X stands for something not known", "X 代表未知的东西"],
+          [
+            ["They were shaped like an X", "它们的形状像 X"],
+            ["It was the name of his wife", "那是他妻子的名字"],
+          ],
+          [
+            "\"Because he did not know what they were, he called them 'X-rays', using the letter that stands for a value that is not known in mathematics.\"",
+            '因为不知道它们是什么，他就用数学中代表未知数的字母称之为"X 射线"。',
+          ],
+        ],
+        [
+          ["What happened to many early X-ray researchers?", "许多早期研究 X 射线的人怎样了？"],
+          ["They suffered burns, lost fingers or developed cancer", "他们被烧伤、失去手指或患上癌症"],
+          [
+            ["They all became rich", "他们都发了财"],
+            ["They could see in the dark", "他们能在黑暗中看见东西"],
+          ],
+          [
+            '"Many early researchers and technicians suffered severe burns, lost fingers or developed cancer from repeated exposure."',
+            "许多早期研究人员和技术员因反复受照射而严重烧伤、失去手指或患上癌症。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

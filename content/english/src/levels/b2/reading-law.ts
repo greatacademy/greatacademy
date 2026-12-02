@@ -1433,5 +1433,128 @@ Today, cars have many other safety features, such as airbags. But airbags are de
         ],
       ],
     }),
+    passage({
+      id: "b2-law-the-great-charter",
+      title: ["The great charter", "大宪章"],
+      body: `In June 1215, in a meadow called Runnymede beside the River Thames, King John of England met a group of rebellious barons and agreed to a document that would later become one of the most famous in the history of law. It was called Magna Carta, Latin for "Great Charter". Its central idea, that even the king must obey the law, has inspired people around the world for eight hundred years.
+
+King John was very unpopular. He had lost most of his lands in France in a series of military defeats, and to pay for his wars he made his barons, the rich landowners of the kingdom, pay heavy taxes. He also used his power badly, seizing property and imprisoning people without trial. In 1215, a group of barons rebelled and took London. John had to negotiate.
+
+The charter they agreed contained sixty-three clauses. Most dealt with specific complaints of the time: taxes, inheritance, the rights of widows, forests, fish traps in rivers and the standard measures for wine and cloth. But a few clauses expressed principles of lasting value. The most famous, clause thirty-nine, stated that no free man should be arrested, imprisoned, have his property taken or be harmed "except by the lawful judgment of his equals or by the law of the land".
+
+In the short term, Magna Carta failed. Within weeks, John persuaded the Pope to declare it invalid, and civil war broke out. But the charter did not disappear. It was reissued, with changes, by later kings, and a version from 1225 became part of English law. Over the following centuries, it was used again and again by people who wanted to limit the power of rulers. In the seventeenth century, lawyers and members of Parliament who opposed the Stuart kings argued that Magna Carta protected the ancient liberties of all English people, not only the barons.
+
+The charter also influenced the founders of the United States. Its ideas can be seen in the Constitution and the Bill of Rights, including the right to a fair trial and the principle that government must follow the law.
+
+Historians point out that the original charter was a practical agreement between a king and his richest subjects, not a declaration of rights for everyone. Most people in England at the time were not free men and gained little from it. Yet its value lies less in what it first said than in what later generations made of it. Today, only three of its clauses remain part of English law, but the idea that no one is above the law remains at the heart of democratic government.`,
+      names: [
+        "June",
+        "Runnymede",
+        "River",
+        "Thames",
+        "King",
+        "John",
+        "England",
+        "Magna",
+        "Carta",
+        "Latin",
+        "Great",
+        "Charter",
+        "France",
+        "London",
+        "Pope",
+        "English",
+        "Parliament",
+        "Stuart",
+        "United",
+        "States",
+        "Constitution",
+        "Bill",
+        "Rights",
+        "Eleanor",
+        "Roosevelt",
+        "Universal",
+        "Declaration",
+        "Human",
+      ],
+      glossed: [
+        "equals",
+        "meadow",
+        "rebellious",
+        "barons",
+        "charter",
+        "obey",
+        "unpopular",
+        "military",
+        "defeats",
+        "landowners",
+        "kingdom",
+        "seizing",
+        "imprisoning",
+        "imprisoned",
+        "rebelled",
+        "negotiate",
+        "clauses",
+        "clause",
+        "specific",
+        "inheritance",
+        "widows",
+        "traps",
+        "measures",
+        "lasting",
+        "lawful",
+        "judgment",
+        "deny",
+        "invalid",
+        "civil",
+        "reissued",
+        "opposed",
+        "ancient",
+        "liberties",
+        "founders",
+        "declaration",
+        "historians",
+        "subjects",
+        "democratic",
+      ],
+      questions: [
+        [
+          ["Why were the barons angry with King John?", "贵族们为什么对约翰王不满？"],
+          ["He made them pay heavy taxes and used his power badly", "他征收重税，滥用权力"],
+          [
+            ["He gave them too much land", "他给了他们太多土地"],
+            ["He refused to fight any wars", "他拒绝打任何仗"],
+          ],
+          [
+            '"He made his barons, the rich landowners of the kingdom, pay heavy taxes. He also used his power badly."',
+            "他让贵族缴纳重税，还滥用权力。",
+          ],
+        ],
+        [
+          ["What did clause thirty-nine say?", "第三十九条说了什么？"],
+          ["No free man could be punished except by lawful judgment or the law of the land", "除非经合法判决或依国法，任何自由人不得受罚"],
+          [
+            ["The king could arrest anyone", "国王可以逮捕任何人"],
+            ["All taxes were cancelled", "所有税收被取消"],
+          ],
+          [
+            "\"No free man should be arrested, imprisoned, have his property taken or be harmed 'except by the lawful judgment of his equals or by the law of the land'.\"",
+            '任何自由人都不得被逮捕、监禁、剥夺财产或伤害，"除非经其同侪的合法判决或依据国法"。',
+          ],
+        ],
+        [
+          ["Where does the value of Magna Carta mainly lie, according to historians?", "历史学家认为大宪章的重要性主要在哪里？"],
+          ["In what later generations made of it", "在于后人对它的发挥"],
+          [
+            ["In the rules about fish traps", "在于关于捕鱼器的规定"],
+            ["In making the barons rich", "在于让贵族富起来"],
+          ],
+          [
+            '"Its value lies less in what it first said than in what later generations made of it."',
+            "它的重要性与其说在于原文，不如说在于后人对它的发挥。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -1541,5 +1541,110 @@ Today, many cities celebrate the festivals of other communities, and people of d
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-how-we-say-hello",
+      title: ["How we say hello", "我们怎样打招呼"],
+      body: `Every culture has ways of greeting people, and most of them involve more than words. A handshake, a bow, a kiss on the cheek or a hand on the heart can say a great deal about respect, how close people are and social position. For visitors and people who work across cultures, understanding these customs can prevent embarrassing mistakes.
+
+The handshake is common in many parts of the world today, especially in business. Its origins are uncertain. One popular explanation is that it began as a way of showing that neither person was holding a weapon, but there is little evidence for this. Images of people shaking hands appear in ancient Greek art, where they often symbolise agreement or friendship. How people shake hands also varies. In some countries, a firm handshake is seen as a sign of confidence; in others, a gentle handshake is more polite, and a strong grip may seem aggressive.
+
+In Japan, bowing is the traditional greeting. The depth of the bow shows the level of respect: a slight bow for a colleague or friend, a deeper bow for a senior person or to apologise. People who bow to each other often adjust their bows to match. In Thailand, people greet each other with the wai, putting the palms together near the chest or face and bowing the head slightly; the higher the hands, the greater the respect. In India and Nepal, a similar gesture is used with the word namaste.
+
+In much of southern Europe and Latin America, friends and family often greet each other with kisses on the cheek. The number varies by country and even by region. In parts of France, people exchange two kisses, in other parts three or even four. In Britain and the United States, kissing on the cheek is less common and usually reserved for close friends.
+
+Some greetings reflect particular beliefs. In many Muslim communities, men and women who are not family may avoid touching, so a hand on the heart can replace a handshake. Among the Maori of New Zealand, the hongi, in which two people press their noses and foreheads together, represents the sharing of the breath of life.
+
+Greetings also change over time. During the Covid pandemic, many people stopped shaking hands to avoid spreading the virus and instead touched elbows or waved.
+
+When in doubt, a good rule is to watch what others do and follow their lead. Most people are forgiving when visitors make an effort, even if they get the details wrong. What matters most is the message that every greeting carries: I see you, and I respect you.`,
+      names: [
+        "Greek",
+        "Japan",
+        "Thailand",
+        "India",
+        "Nepal",
+        "Europe",
+        "Latin",
+        "America",
+        "France",
+        "Netherlands",
+        "Britain",
+        "United",
+        "States",
+        "Muslim",
+        "Maori",
+        "New",
+        "Zealand",
+        "Covid",
+      ],
+      glossed: [
+        "greeting",
+        "greetings",
+        "handshake",
+        "bow",
+        "bows",
+        "bowing",
+        "cheek",
+        "embarrassing",
+        "origins",
+        "weapon",
+        "ancient",
+        "symbolise",
+        "firm",
+        "gentle",
+        "grip",
+        "aggressive",
+        "slight",
+        "senior",
+        "apologise",
+        "adjust",
+        "wai",
+        "palms",
+        "chest",
+        "gesture",
+        "namaste",
+        "reserved",
+        "hongi",
+        "noses",
+        "foreheads",
+        "breath",
+        "pandemic",
+        "virus",
+        "elbows",
+        "forgiving",
+      ],
+      questions: [
+        [
+          ["What does the depth of a bow show in Japan?", "在日本，鞠躬的深浅表示什么？"],
+          ["The level of respect", "尊敬的程度"],
+          [
+            ["How old the person is", "对方的年龄"],
+            ["How tired the person is", "对方有多累"],
+          ],
+          ['"The depth of the bow shows the level of respect."', "鞠躬的深浅表示尊敬的程度。"],
+        ],
+        [
+          ["Why might a hand on the heart replace a handshake in some Muslim communities?", "在一些穆斯林社区，为什么手放胸前会代替握手？"],
+          ["Men and women who are not family may avoid touching", "非亲属的男女可能避免身体接触"],
+          [
+            ["Handshakes are against the law", "握手是违法的"],
+            ["Their hands are always busy", "他们的手总是没空"],
+          ],
+          [
+            '"Men and women who are not family may avoid touching, so a hand on the heart can replace a handshake."',
+            "非亲属的男女可能避免接触，所以手放胸前可以代替握手。",
+          ],
+        ],
+        [
+          ["What does the writer advise when you are not sure how to greet someone?", "不确定怎样打招呼时，作者建议怎么做？"],
+          ["Watch what others do and follow their lead", "看别人怎么做，跟着做"],
+          [
+            ["Always shake hands firmly", "总是用力握手"],
+            ["Avoid greeting anyone", "不和任何人打招呼"],
+          ],
+          ['"A good rule is to watch what others do and follow their lead."', "一个好办法是看别人怎么做，跟着做。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1435,5 +1435,116 @@ In a noisy world, the ability to create a little silence has become very valuabl
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-the-story-of-the-light-bulb",
+      title: ["The story of the light bulb", "电灯泡的故事"],
+      body: `For most of human history, the night was dark. People used fires, candles and oil lamps, which gave weak light, produced smoke and caused many fires. In the nineteenth century, gas lamps lit the streets of large cities, but they were still dim and dangerous. The electric light bulb changed daily life more than almost any other invention.
+
+The basic idea was known early in the nineteenth century: when an electric current passes through a thin material, it heats up and glows. The problem was to find a material that would glow brightly for a long time without burning out or melting. In Britain, Joseph Swan demonstrated a working bulb in 1878 and 1879, and his house in Newcastle became one of the first in the world to be lit by electric light.
+
+In the United States, Thomas Edison and his team at Menlo Park tried thousands of materials for the filament, the thin thread inside the bulb that glows. In 1879, they produced a bulb with a filament made of carbonised thread that burned for about thirteen hours, and they soon improved it to last hundreds of hours using carbonised bamboo. Edison is often called the inventor of the light bulb, but his real achievement was broader. He developed a whole system: power stations, cables, meters and switches that made electric light practical for homes and businesses. In 1882, his Pearl Street Station in New York began supplying electricity to customers.
+
+In the early twentieth century, filaments made of tungsten, a metal with a very high melting point, replaced carbon, and these bulbs remained the standard for nearly a hundred years. But they had a serious problem: about ninety percent of the energy they used became heat rather than light.
+
+The biggest change, however, came with light emitting diodes, or LEDs. Red and green LEDs had existed for some time, but producing white light required a bright blue LED, which scientists struggled for decades to make. Around 1993, Isamu Akasaki, Hiroshi Amano and Shuji Nakamura in Japan finally succeeded, and they received the Nobel Prize in Physics in 2014. LEDs use a small part of the energy of traditional bulbs and can last for many years.
+
+Many countries have now banned the sale of most traditional bulbs to save energy. Because lighting uses a large share of the electricity in the world, the change to LEDs has made a real contribution to reducing energy use. Yet cheap, bright light has also created a new problem, light pollution, which hides the stars and affects animals that depend on darkness.`,
+      names: [
+        "Britain",
+        "Joseph",
+        "Swan",
+        "Newcastle",
+        "United",
+        "States",
+        "Thomas",
+        "Edison",
+        "Menlo",
+        "Park",
+        "Pearl",
+        "Street",
+        "Station",
+        "New",
+        "York",
+        "Isamu",
+        "Akasaki",
+        "Hiroshi",
+        "Amano",
+        "Shuji",
+        "Nakamura",
+        "Japan",
+        "Nobel",
+        "Prize",
+        "Physics",
+      ],
+      glossed: [
+        "lit",
+        "glow",
+        "thread",
+        "lighting",
+        "candles",
+        "dim",
+        "bulb",
+        "bulbs",
+        "current",
+        "glows",
+        "brightly",
+        "demonstrated",
+        "filament",
+        "filaments",
+        "carbonised",
+        "bamboo",
+        "cables",
+        "meters",
+        "switches",
+        "patents",
+        "tungsten",
+        "carbon",
+        "fluorescent",
+        "coating",
+        "efficient",
+        "emitting",
+        "diodes",
+        "LEDs",
+        "LED",
+        "contribution",
+        "pollution",
+        "darkness",
+      ],
+      questions: [
+        [
+          ["What was Edison's real achievement, according to the passage?", "根据文章，爱迪生真正的成就是什么？"],
+          ["A whole system that made electric light practical", "一整套让电灯实用的系统"],
+          [
+            ["The first idea that electricity can produce light", "电能发光的最初想法"],
+            ["The LED", "发光二极管"],
+          ],
+          [
+            '"He developed a whole system: power stations, cables, meters and switches that made electric light practical for homes and businesses."',
+            "他开发了一整套系统：电站、电缆、电表和开关，让电灯在家庭和企业中变得实用。",
+          ],
+        ],
+        [
+          ["What was the main weakness of traditional bulbs?", "传统灯泡的主要缺点是什么？"],
+          ["Most of their energy became heat rather than light", "大部分能量变成了热而不是光"],
+          [
+            ["They were too bright", "它们太亮了"],
+            ["They could only be used outdoors", "它们只能在户外使用"],
+          ],
+          ['"About ninety percent of the energy they used became heat rather than light."', "它们消耗的能量约九成变成了热而不是光。"],
+        ],
+        [
+          ["Why did Akasaki, Amano and Nakamura receive the Nobel Prize?", "赤崎勇、天野浩和中村修二为什么获得诺贝尔奖？"],
+          ["They made a bright blue LED, which allowed white LED light", "他们做出了明亮的蓝色 LED，使白光 LED 成为可能"],
+          [
+            ["They invented the first bulb", "他们发明了第一个灯泡"],
+            ["They discovered electricity", "他们发现了电"],
+          ],
+          [
+            '"Producing white light required a bright blue LED ... Isamu Akasaki, Hiroshi Amano and Shuji Nakamura in Japan finally succeeded."',
+            "产生白光需要明亮的蓝色 LED，日本的赤崎勇、天野浩和中村修二最终成功了。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
