@@ -140,6 +140,12 @@ export interface Problem {
    * learner hears them but does not see what they say, which the solution may show.
    */
   readonly listen?: readonly string[];
+  /**
+   * hear is a text the device reads aloud with its own voice for the learner to answer about without seeing it, such as
+   * a speech a question asks about: it is read in every locale, in the language its `speak` names there, and the
+   * solution may show it.
+   */
+  readonly hear?: Text;
   readonly answer: AnswerSpec;
   /** solution is the worked solution, shown after an answer and in worked examples. */
   readonly solution: Text;

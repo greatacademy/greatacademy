@@ -4,7 +4,7 @@ import { useI18n } from "../lib/i18n.tsx";
 import { FigureView } from "./Figure.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { Markdown, Tex } from "./Markdown.tsx";
-import { ReadAloud, Sounds } from "./Sounds.tsx";
+import { Hear, ReadAloud, Sounds } from "./Sounds.tsx";
 import { heardText } from "./SpeechFlow.tsx";
 import { StrokesDrawing } from "./StrokesField.tsx";
 
@@ -39,6 +39,7 @@ export function ProblemPrompt({ problem, answering, apart }: { problem?: Problem
       <Markdown source={tx(apart && problem?.ask ? problem.ask : problem?.prompt)} className="text-lg" />
       <ReadAloud text={apart && problem?.ask ? problem.ask : problem?.prompt} />
       <Sounds sounds={listenTo(problem?.listen ?? [], m.listen)} />
+      <Hear text={problem?.hear} />
       <FigureView figure={figure} />
       {items.length > 0 && (
         <ul className="list-disc space-y-1 pl-5">

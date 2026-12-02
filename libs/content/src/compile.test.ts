@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { CompileError, compileSubject } from "./compile.ts";
 import { explanationParts, type Figure, figureIssue, plottedPoints } from "./figure.ts";
 import { readManifest, subjectListing, subjectManifest } from "./manifest.ts";
-import { MAX_TALK_SECONDS, sampleGenerators } from "./problems.ts";
+import { MAX_TALK_SECONDS, sampleGenerators, viewOf } from "./problems.ts";
 import { topicSource } from "./source.ts";
 import { same, t } from "./text.ts";
 import type { CourseDef, Problem, SubjectDef, TopicDef, UnitDef } from "./types.ts";
@@ -227,9 +227,18 @@ describe("sampleGenerators", () => {
       () => ({ ...problem(1), solutionFigures: [{ svg: '<svg viewBox="0 0 1 1"><line/></svg>', alt: same("x") }] }),
       "solution must place each of its 1 figures once",
     ],
+    ["texts to hear that the device does not read", () => ({ ...problem(1), hear: same("Listen.") }), "read by the device in every locale"],
+    ["empty texts to hear", () => ({ ...problem(1), hear: { ...same(""), speak: { en: "en-US", "zh-CN": "en-US" } } }), "non-empty"],
   ] as const)("reports %s", (_, generate, message) => {
     const issues = sampleGenerators(withGenerator(generate as TopicDef["knowledgePoints"][number]["generate"]), { samples: 5 });
     expect(issues.map((i) => i.message).join("\n")).toContain(message);
+  });
+
+  it("accepts a text the device reads aloud to hear, and shows it before the answer", () => {
+    const heard = { ...same("Our town needs a park."), speak: { en: "en-US", "zh-CN": "en-US" } };
+    const s = withGenerator((rng) => ({ ...problem(rng.int(1, 100)), hear: heard }));
+    expect(sampleGenerators(s, { samples: 20 })).toEqual([]);
+    expect(viewOf({ ...problem(1), hear: heard }).hear).toEqual(heard);
   });
 
   it("samples only the topics of a shard", () => {

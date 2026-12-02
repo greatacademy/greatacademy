@@ -17,9 +17,10 @@ const START_MS = 4000;
 /**
  * ReadAloud offers a text read aloud as a button that reads its paragraphs in turn: its recordings when it has them in
  * the language shown, else the device's own voice when the text asks for it (docs/content.md §2) and the device has one.
- * Pressed while reading, it stops, and it stops when the view goes. Compact, it shows only its sign, as beside an option.
+ * Pressed while reading, it stops, and it stops when the view goes. Compact, it shows only its sign, as beside an option;
+ * label names the button in place of "Read it to me".
  */
-export function ReadAloud(props: { text: Localized | undefined; compact?: boolean }) {
+export function ReadAloud(props: { text: Localized | undefined; compact?: boolean; label?: string }) {
   let player: AudioPlayer | undefined;
   let poll: ReturnType<typeof setInterval> | undefined;
   /** reading counts the readings started, so that a reading stopped does not end the one after it. */
@@ -93,7 +94,10 @@ export function ReadAloud(props: { text: Localized | undefined; compact?: boolea
     <If when={ax(props.text).length > 0 || voiced()}>
       <View style={{ gap: 4 }}>
         <View style={{ flexDirection: "row" }}>
-          <Quiet label={props.compact ? (playing() ? "■" : "▶") : `${playing() ? "■" : "▶"} ${m().readToMe}`} onPress={toggle} />
+          <Quiet
+            label={props.compact ? (playing() ? "■" : "▶") : `${playing() ? "■" : "▶"} ${props.label ?? m().readToMe}`}
+            onPress={toggle}
+          />
         </View>
         <If when={failed()}>
           <Text style={{ color: colors().bad, fontSize: 14 }}>{m().listenFailed}</Text>

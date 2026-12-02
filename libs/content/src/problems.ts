@@ -106,6 +106,8 @@ export interface ProblemView {
   readonly figure?: Figure;
   /** listen are the recordings played to answer. */
   readonly listen?: readonly string[];
+  /** hear is the text the device reads aloud to answer, unseen. */
+  readonly hear?: Text;
   readonly input: Problem["answer"]["input"];
 }
 
@@ -115,6 +117,7 @@ export function viewOf(problem: Problem): ProblemView {
     prompt: problem.prompt,
     ...(problem.figure && { figure: problem.figure }),
     ...(problem.listen && { listen: problem.listen }),
+    ...(problem.hear && { hear: problem.hear }),
     input: problem.answer.input,
   };
 }
@@ -175,7 +178,7 @@ export function sampleGenerators(subject: CompiledSubject, options: SampleOption
           return;
         }
         const p = generateProblem(subject, { topic: topic.id, kp: index, seed });
-        prompts.add(JSON.stringify([p.prompt, p.figure?.svg, p.listen, optionsOf(p), spokenTextOf(p)]));
+        prompts.add(JSON.stringify([p.prompt, p.figure?.svg, p.listen, p.hear?.en, optionsOf(p), spokenTextOf(p)]));
         if (p.answer.input.kind === "choice")
           positions.set(p.answer.expected as number, (positions.get(p.answer.expected as number) ?? 0) + 1);
       }
@@ -321,6 +324,10 @@ function problemIssue(subject: CompiledSubject, topic: TopicDef, a: Problem, tex
     if (!RECORDING.test(sound.audio)) return `a sound's path is not a recording's: ${sound.audio}`;
   }
   for (const path of a.listen ?? []) if (!RECORDING.test(path)) return `a recording to listen to has no recording's path: ${path}`;
+  if (a.hear) {
+    if (!isText(a.hear)) return "a text to hear must be non-empty in every locale";
+    if (!locales.every((locale) => a.hear?.speak?.[locale])) return "a text to hear must be read by the device in every locale";
+  }
   const { answer } = a;
   if (!subject.checkers.has(answer.checker)) return `unknown checker ${answer.checker}`;
   if (answer.input.kind === "choice") {

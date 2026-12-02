@@ -132,6 +132,7 @@ export function problemView(p: Problem): MessageInitShape<typeof ProblemViewSche
     parts: p.part?.count ?? 0,
     ...(p.part?.scenario && { scenario: text(p.part.scenario) }),
     ...(p.part?.ask && { ask: text(p.part.ask) }),
+    ...(p.hear && { hear: text(p.hear) }),
   };
 }
 

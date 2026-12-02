@@ -8,7 +8,7 @@ import { recordings } from "./recordings.ts";
 const listening = english.topics.filter((topic) => topic.strand === "listening");
 
 describe("listening", () => {
-  it("plays only recordings that are made, since a problem cannot be answered without them", () => {
+  it("plays only recordings that are made, or has the device read its text, since a problem cannot be answered unheard", () => {
     expect(listening.length).toBeGreaterThan(0);
     const made = new Set(recordings.map((file) => file.replace(/\.mp3$/u, "")));
     const missing = new Set<string>();
@@ -17,7 +17,9 @@ describe("listening", () => {
         for (let seed = 0; seed < 200; seed++)
           for (const path of kp.generate(createRng(seed)).listen ?? [])
             if (!made.has(path.slice("audio/english/".length))) missing.add(path);
-        expect(kp.generate(createRng(0)).listen?.length, `${topic.id} ${kp.id}`).toBeGreaterThan(0);
+        // A problem is heard from its recordings, or from the text the device reads aloud.
+        const first = kp.generate(createRng(0));
+        expect((first.listen?.length ?? 0) + (first.hear ? 1 : 0), `${topic.id} ${kp.id}`).toBeGreaterThan(0);
       });
     expect([...missing]).toEqual([]);
   });

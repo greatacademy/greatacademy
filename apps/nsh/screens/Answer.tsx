@@ -1,8 +1,10 @@
+import type { Text as Localized } from "@ga/proto/common/v1/text_pb";
 import type { Feedback, ProblemView } from "@ga/proto/learning/v1/learning_pb";
+import { Speaker } from "ga/speech";
 import { effect, keymap, signal, Text, View } from "nsh";
 import { Input } from "nsh/base";
 
-import { m, tx } from "../lib/i18n.ts";
+import { m, sx, tx } from "../lib/i18n.ts";
 import { Card, colors, fieldStyle, Muted } from "../lib/ui.tsx";
 import { Illustration } from "./Illustration.tsx";
 import { MathField } from "./MathField.tsx";
@@ -46,6 +48,7 @@ export function Prompt(props: { problem: ProblemView; answering?: boolean; apart
       <Rich source={tx(props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt)} fontSize={18} />
       <ReadAloud text={props.apart && props.problem.ask ? props.problem.ask : props.problem.prompt} />
       <Sounds sounds={listenTo(props.problem.listen)} />
+      <Hear text={props.problem.hear} />
       <If when={figure}>{(drawn) => <FigureView figure={drawn()} />}</If>
       <If when={!props.answering && input?.case === "order"}>
         <View style={{ gap: 4 }}>
@@ -303,4 +306,28 @@ export function AnswerInput(props: {
       );
     }
   }
+}
+
+/**
+ * Hear offers a text the problem asks about, such as a speech, read aloud by the device without showing it. On a
+ * device with no voice to read it, it says so and shows the text, so that the problem can still be answered.
+ */
+export function Hear(props: { text: Localized | undefined }) {
+  return (
+    <If when={props.text && sx(props.text) !== undefined ? props.text : undefined}>
+      {(text) => (
+        <If
+          when={Speaker.available()}
+          else={
+            <Card>
+              <Muted>{m().noVoice}</Muted>
+              <Rich source={tx(text())} />
+            </Card>
+          }
+        >
+          <ReadAloud text={text()} label={m().hearIt} />
+        </If>
+      )}
+    </If>
+  );
 }

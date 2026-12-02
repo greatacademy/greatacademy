@@ -4,6 +4,7 @@ import { SpeakerHigh } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 
 import { type Localized, useI18n } from "../lib/i18n.tsx";
+import { Markdown } from "./Markdown.tsx";
 
 /** deviceVoice is the browser's speech synthesis, where it has one. */
 const deviceVoice = (): SpeechSynthesis | undefined =>
@@ -13,9 +14,19 @@ const deviceVoice = (): SpeechSynthesis | undefined =>
  * ReadAloud offers a text read aloud, as a button that reads its paragraphs in turn; pressed while reading, it stops.
  * It plays the text's recordings in the locale shown, or, where the text is to be read by the device and has none,
  * says its paragraphs with the browser's own voice in the text's language. Compact, it shows only its icon, as beside an
- * option of a choice.
+ * option of a choice; label names the button in place of "Read it to me".
  */
-export function ReadAloud({ text, className = "", compact = false }: { text?: Localized; className?: string; compact?: boolean }) {
+export function ReadAloud({
+  text,
+  className = "",
+  compact = false,
+  label,
+}: {
+  text?: Localized;
+  className?: string;
+  compact?: boolean;
+  label?: string;
+}) {
   const { ax, sx, tx, m } = useI18n();
   const player = useRef<HTMLAudioElement | null>(null);
   const reading = useRef(0);
@@ -98,9 +109,28 @@ export function ReadAloud({ text, className = "", compact = false }: { text?: Lo
         }`}
       >
         <SpeakerHigh size={16} weight={playing ? "fill" : "regular"} aria-hidden />
-        {compact ? <span className="sr-only">{m.readToMe}</span> : <span>{m.readToMe}</span>}
+        {compact ? <span className="sr-only">{label ?? m.readToMe}</span> : <span>{label ?? m.readToMe}</span>}
       </button>
       {failed && <p className="mt-1 text-sm text-bad">{m.listenFailed}</p>}
+    </div>
+  );
+}
+
+/**
+ * Hear offers a text the problem asks about, such as a speech, read aloud by the device without showing it. On a
+ * browser with no voice to read it, it says so and shows the text, so that the problem can still be answered.
+ */
+export function Hear({ text }: { text?: Localized }) {
+  const { sx, tx, m } = useI18n();
+  const [voiced, setVoiced] = useState(true);
+  // The voice is looked for once mounted, so that the page drawn on the server matches the first one drawn here.
+  useEffect(() => setVoiced(deviceVoice() !== undefined), []);
+  if (!text || !sx(text)) return null;
+  if (voiced) return <ReadAloud text={text} label={m.hearIt} />;
+  return (
+    <div className="space-y-2 rounded-lg border border-line p-3">
+      <p className="text-sm text-muted">{m.noVoice}</p>
+      <Markdown source={tx(text)} />
     </div>
   );
 }

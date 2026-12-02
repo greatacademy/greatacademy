@@ -2189,6 +2189,14 @@ export declare type ProblemView = Message<"ga.learning.v1.ProblemView"> & {
    * @generated from field: optional ga.common.v1.Text ask = 10;
    */
   ask?: Text | undefined;
+
+  /**
+   * hear is a text the device reads aloud with its own voice, in the language its speak names, for the learner to
+   * answer about without seeing it, such as a speech; a client offers a button to hear it and never shows it.
+   *
+   * @generated from field: optional ga.common.v1.Text hear = 11;
+   */
+  hear?: Text | undefined;
 };
 
 /**

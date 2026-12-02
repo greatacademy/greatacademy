@@ -681,6 +681,9 @@ message ProblemView {
   // before it.
   optional ga.common.v1.Text scenario = 9;
   optional ga.common.v1.Text ask = 10;
+  // hear is a text the device reads aloud with its own voice, in the language its speak names, for the learner to
+  // answer about without seeing it, such as a speech; a client offers a button to hear it and never shows it.
+  optional ga.common.v1.Text hear = 11;
 }
 
 message Input {

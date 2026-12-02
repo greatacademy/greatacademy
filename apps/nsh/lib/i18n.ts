@@ -300,6 +300,8 @@ const messages = {
     workPart: (title: string, author: string, published: string, part: number, parts: number) =>
       `From ${title} by ${author} (${published}) · Part ${part} of ${parts}`,
     readToMe: "Read it to me",
+    hearIt: "Listen to it",
+    noVoice: "This device has no voice to read it aloud, so here it is to read instead.",
     pause: "Pause",
     listenFailed: "The recording could not be played.",
     essays: "Your essays",
@@ -866,6 +868,8 @@ const messages = {
     workPart: (title: string, author: string, published: string, part: number, parts: number) =>
       `选自${author}的《${title}》（${published}）· 第 ${part} 部分，共 ${parts} 部分`,
     readToMe: "读给我听",
+    hearIt: "播放听力",
+    noVoice: "这台设备没有能朗读的声音，所以把原文放在这里，请改为阅读。",
     pause: "暂停",
     listenFailed: "录音无法播放。",
     essays: "你的文章",
