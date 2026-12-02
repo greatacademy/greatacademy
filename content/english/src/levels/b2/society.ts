@@ -525,30 +525,15 @@ const warAndPeace = vocabularyTopic({
   id: "b2-words-war-and-peace",
   title: t("War and Peace", "战争与和平"),
   summary: t(
-    "War, peace and conflict; battles, armies and soldiers; weapons, enemies and allies; treaties, surrender and victory.",
-    "战争、和平和冲突；战役、军队和士兵；武器、敌人和盟友；条约、投降和胜利。",
+    "Conflicts, battles and weapons; allies and treaties; surrendering, defeating and defending; the military.",
+    "冲突、战役和武器；盟友和条约；投降、打败和保卫；军队。",
   ),
   intro: t(
-    "My grandfather was a young **soldier** in the **war**. He told me about a terrible **battle**, the day the **enemy** **surrendered**, and the joy when the **treaty** was signed and **peace** finally came. These words help you talk about war and how it ends.",
-    "我爷爷在 **war**（战争）中是一名年轻的 **soldier**（士兵）。他给我讲过一场可怕的 **battle**（战役），讲过 **enemy**（敌人）**surrendered**（投降）的那一天，还有 **treaty**（条约）签订、**peace**（和平）终于到来时的喜悦。这些词帮你谈论战争以及战争如何结束。",
+    "The **conflict** lasted four years: the **military** **defended** the coast, won some **battles** and lost others, until the enemy **surrendered** and both sides signed a **treaty**. These words help you read about wars in history and in the news.",
+    "这场 **conflict**（冲突）持续了四年：**military**（军队）**defended**（保卫）海岸，有的 **battles**（战役）赢了，有的输了，直到敌人 **surrendered**（投降），双方签订了 **treaty**（条约）。这些词帮你读懂历史上和新闻里的战争。",
   ),
   prerequisites: ["b1-words-news"],
   words: [
-    word(
-      "war wars",
-      "fighting between countries or groups, with armies and weapons",
-      "战争",
-      "My grandfather fought in the {war} as a young soldier. | Millions of people died in the {war} that ended in 1945 | The {war} lasted six years, and many cities were destroyed.",
-      "treaty peace",
-      "conflict battle",
-    ),
-    word(
-      "peace",
-      "a time when there is no war or fighting; calm and quiet",
-      "和平；安宁",
-      "After years of fighting, the two countries made {peace}. | The children just want to live in {peace}, without fighting. | Please leave me in {peace}: I need to work.",
-      "war battle",
-    ),
     word(
       "conflict conflicts",
       "a serious disagreement or fighting between groups or countries",
@@ -566,31 +551,10 @@ const warAndPeace = vocabularyTopic({
       "war conflict",
     ),
     word(
-      "army armies",
-      "the soldiers of a country who fight on land",
-      "军队；陆军",
-      "He joined the {army} when he was eighteen. | The {army} marched toward the capital. | Both {armies} were tired after weeks of fighting.|weapons treaties",
-      "weapon treaty",
-    ),
-    word(
-      "soldier soldiers",
-      "a member of an army",
-      "士兵；军人",
-      "The {soldiers} guarded the bridge day and night.|weapons treaties | My brother is a {soldier} in the army. | A young {soldier} wrote letters home from the war.",
-      "weapon treaty",
-    ),
-    word(
       "weapon weapons",
       "a thing used to hurt or kill people, such as a gun or a knife",
       "武器",
       "Guns and knives are {weapons}.|allies treaties | Nuclear {weapons} could destroy whole cities.|allies treaties | The police found the {weapon}, a knife, under the bed.",
-      "ally treaty",
-    ),
-    word(
-      "enemy enemies",
-      "a person or country that you are fighting against or that hates you",
-      "敌人",
-      "The two countries were {enemies} for centuries and fought many wars.|allies treaties | The {enemy} attacked our camp at night. | Don't make an {enemy} of your boss: he could make your life difficult.",
       "ally treaty",
     ),
     word(
@@ -615,41 +579,52 @@ const warAndPeace = vocabularyTopic({
       "conquer attack",
     ),
     word(
-      "victory victories",
-      "success in a war, a fight or a game",
-      "胜利",
-      "The team celebrated its {victory} with a party. | The election was a big {victory} for the party. | After a long battle, the army won a great {victory}.",
-      "defeat treaty",
+      "defeat defeats defeated defeating",
+      "to win against someone in a war or a game; a loss in a war or a game",
+      "打败；失败",
+      "Our team {defeated} the champions 3–0.|surrendered rescued | The army suffered a terrible {defeat} and went home.|treaty weapon | In the end, the enemy was {defeated} and the war was over.|surrendered rescued",
+      "surrender rescue",
+    ),
+    word(
+      "defend defends defended defending",
+      "to protect someone or something from attack",
+      "保卫；防守",
+      "The soldiers {defended} the city for three months.|surrendered decreased | Dogs will {defend} their owners if someone attacks them. | In football, the goalkeeper {defends} the goal.|surrenders decreases",
+      "surrender decrease",
+    ),
+    word(
+      "military",
+      "of soldiers or an army; a country's armed forces",
+      "军事的；军队",
+      "He did two years of {military} service in the army. | The {military} sent planes and soldiers to help after the flood. | There is a {military} base near the coast with ships and soldiers.",
+      "artificial automatic",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "An *ally* fights on your side, while an *enemy* fights against you. Look for words such as *on the same side*, *supporting me* or *attacked* that show which side someone is on.",
-        "*ally* 和你站在同一边，*enemy* 和你作对。找找 *on the same side*、*supporting me* 或 *attacked* 这类词，看对方站在哪一边。",
+        "You *win* or *lose* a *battle*, *sign* a *treaty*, and *surrender to* an enemy. Look at the verb before the gap or the small word after it.",
+        "说 *win* 或 *lose* a *battle*，*sign* a *treaty*，*surrender to* 敌人。看空格前的动词或空格后的小词。",
       ),
       meaning: t(
-        "A *battle* is one fight, while a *war* is the whole long period of fighting. Check whether the meaning is about one fight or about many over years.",
-        "*battle* 是一场战斗，*war* 是整个长期的战争。看释义说的是一场仗，还是多年的许多仗。",
+        "To *defeat* is to win against someone, to *surrender* is to give up, and to *defend* is to protect from attack. An *ally* fights on your side.",
+        "*defeat* 是打败对手，*surrender* 是投降，*defend* 是防守保卫。*ally* 是和你站在一边的盟友。",
       ),
       spell: t(
-        "*Soldier* has -dier at the end; *peace* (no war) has ea, unlike *piece*; *weapon* has ea too.",
-        "*soldier* 以 -dier 结尾；*peace*（和平）是 ea，和 *piece* 不同；*weapon* 也是 ea。",
+        "*Ally* and *treaty* change y to ies in the plural: *allies*, *treaties*. *Weapon* has ea said like e in *wet*.",
+        "*ally* 和 *treaty* 复数 y 变 ies：*allies*、*treaties*。*weapon* 里的 ea 读作 *wet* 中的 e。",
       ),
     },
     notes: `
-      war|a grandfather who fought as a soldier;millions dead by 1945;six years of destroyed cities|a war is fighting between countries; a treaty is an agreement to stop|war 是战争；treaty 是条约|treaty=a treaty is an agreement, and people do not fight or die in it=treaty 是协议，人们不会在条约里打仗或死去;peace=peace is a time without fighting, the opposite of soldiers and destroyed cities=peace 是没有战事的时期，和士兵、被毁的城市正相反|war|w + ar, said "wore"|w + ar，读作 "wore"
-      peace|countries that stop fighting;life without fighting;being left alone to work|peace is a time without war, or calm; war is fighting|peace 是和平、安宁；war 是战争|war=war is fighting, but here fighting ends or is avoided=war 是战争，而这里战斗结束或避免了;battle=a battle is a fight, not calm or the end of fighting=battle 是战斗，不是安宁或停战|peace|ea, not *piece*|ea 的拼法，不要写成 *piece*
       conflict|years of trouble between two groups;fighting that talks may stop;a judge who knew the man|a conflict is a serious disagreement or fighting; peace is a time without it|conflict 是冲突；peace 是和平|peace=peace is a time without fighting, so it would not need to be ended=peace 是没有争斗的时期，不需要去结束它;treaty=a treaty is an agreement that ends fighting, not the fighting itself=treaty 是结束战斗的协议，不是战斗本身|con · flict|con + flict|con + flict
       battle|thousands of soldiers dying;a struggle with cancer;a fight near a river|a battle is one fight; a treaty is a written agreement|battle 是战役、斗争；treaty 是条约|treaty=a treaty is a written agreement, not a fight where soldiers die=treaty 是书面协议，不是让士兵丧命的战斗;ally=an ally is a friend who helps, not a fight or a struggle=ally 是帮助你的盟友，不是战斗或斗争|bat · tle|a double t, and -le at the end|双写 t，以 -le 结尾
-      army|joining at eighteen;marching toward a capital;tired after weeks of fighting|an army is the soldiers of a country; a weapon is a thing used to hurt|army 是军队；weapon 是武器|weapon/weapons=a weapon is a thing, and you cannot join it or watch it march=weapon 是物品，不能加入，也不会行军;treaty/treaties=a treaty is an agreement, not a group of soldiers=treaty 是协议，不是一群士兵|ar · my|arm + y|arm + y
-      soldier|guards at a bridge;a brother in the army;letters home from the war|a soldier is a member of an army; a weapon is what a soldier uses|soldier 是士兵；weapon 是武器|weapon/weapons=a weapon is a thing, which cannot guard, write letters or be your brother=weapon 是物品，不会站岗、写信，也不会是你的兄弟;treaty/treaties=a treaty is an agreement, not a person in the army=treaty 是协议，不是军人|sol · dier|sol + dier, with -dier|sol + dier，以 -dier 结尾
       weapon|guns and knives;bombs that destroy cities;a knife under a bed|a weapon is a thing used to hurt; an ally is a friend who helps|weapon 是武器；ally 是盟友|ally/allies=an ally is a friend who helps, not a gun, a knife or a bomb=ally 是帮忙的朋友，不是枪、刀或炸弹;treaty/treaties=a treaty is an agreement, not something that hurts or destroys=treaty 是协议，不会伤人或毁物|weap · on|ea, then -pon|ea，再接 -pon
-      enemy|countries that fought many wars;an attack on a camp at night;a boss who could make life difficult|an enemy fights against you; an ally helps you|enemy 是敌人；ally 是盟友|ally/allies=an ally helps you, but here they fight wars, attack or make life difficult=ally 帮助你，而这里对方打仗、进攻或刁难你;treaty/treaties=a treaty is an agreement, not someone who attacks or causes trouble=treaty 是协议，不会进攻或制造麻烦|en · e · my|en + e + my; plural *enemies*|en + e + my；复数 *enemies*
       ally|fighting on the same side;support at work;help asked for by a country|an ally is a friend who supports you; an enemy fights against you|ally 是盟友；enemy 是敌人|enemy/enemies=an enemy fights against you, but here they are on the same side and give support=enemy 与你为敌，而这里双方同一阵营、互相支持;weapon/weapons=a weapon is a thing, which cannot be on your side or be asked for help like a friend=weapon 是物品，不会像朋友那样站在你这边或被求助|al · ly|al + ly, double l; plural *allies*|al + ly，双写 l；复数 *allies*
       treaty|a peace agreement signed by two countries;a paper signed in Paris;both sides agreeing to fewer weapons|a treaty is a written agreement between countries; a battle is a fight|treaty 是条约；battle 是战役|weapon=a weapon is a thing used to hurt, not something you sign=weapon 是伤人的物品，不是用来签署的;battle=a battle is a fight, and you cannot sign a battle=battle 是战斗，不能签署|trea · ty|treat + y|treat + y
       surrender|an army that stopped fighting;weapons given to the police;soldiers who would not give up|to surrender is to stop fighting and accept defeat, or to give something up; to conquer is to win by force|surrender 是投降、交出；conquer 是征服|conquer/conquered=conquer means to win by force, but here the army stopped and gave up=conquer 是用武力征服，而这里军队停战并放弃;attack/attacked=attack means to start fighting, the opposite of stopping and giving weapons away=attack 是发起进攻，和停战、交出武器正相反|sur · ren · der|sur + render, with a double r|sur + render，双写 r
-      victory|a team's party;a big win in an election;a great win after a battle|a victory is a win; a defeat is a loss|victory 是胜利；defeat 是失败|defeat=a defeat is a loss, but people celebrate and win here=defeat 是失败，而这里人们在庆祝、在获胜;treaty=a treaty is an agreement, not a win in a game, an election or a battle=treaty 是协议，不是比赛、选举或战斗中的胜利|vic · to · ry|victor + y|victor + y
+      defeat|beating the champions 3–0;an army going home;the end of a war|to defeat is to win against someone; to surrender is to stop fighting and give up|defeat 是打败；surrender 是投降|surrender/surrendered=to surrender is to give up, the opposite of winning against the champions=surrender 是投降，和打败冠军正相反;rescue/rescued=to rescue is to save someone, not to win against them=rescue 是营救，不是战胜;treaty=a treaty is a written agreement between countries, not a loss an army suffers=treaty 是条约，不是军队遭受的失败;weapon=a weapon is a thing for fighting, not a loss in a war=weapon 是武器，不是战败|suffer a defeat · defeat the enemy|*defeat* has ea: de · feat|*defeat* 里是 ea：de · feat
+      defend|soldiers and a city;dogs and their owners;a goalkeeper and the goal|to defend is to protect from attack; to surrender is to give up|defend 是保卫；surrender 是投降|surrender/surrendered/surrenders=to surrender is to give up and stop fighting, the opposite of protecting=surrender 是投降，和保卫相反;decrease/decreased/decreases=to decrease is to become less, not to protect someone=decrease 是减少，不是保护|defend the city · defend yourself|American *defense* and British *defence* are the noun; the verb is always *defend*|名词美式 *defense*、英式 *defence*；动词总是 *defend*
+      military|two years in the army;planes and soldiers after a flood;a base with ships and soldiers|military means of soldiers and armies; artificial means made by people, not natural|military 是军事的；artificial 是人造的|artificial=artificial means made by people instead of natural, not to do with soldiers=artificial 是人造的，和军人无关;automatic=automatic means working by itself, which has nothing to do with an army=automatic 是自动的，和军队无关|military service · a military base|*military* has i three times: m · i · l · i · t · a · r · y|*military* 里有三个 i
     `,
   },
 });

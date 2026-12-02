@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 139 topics (110 of vocabulary, 16 of grammar, 13 of writing) · 1301 headwords, 3677 by the end of the level
+- **Size:** 10 units · 139 topics (110 of vocabulary, 16 of grammar, 13 of writing) · 1298 headwords, 3734 by the end of the level
 
 ## Aim
 
@@ -28,7 +28,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-population` Population (12): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settle (settles, settled, settling), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` Verbs of Change (12): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adapt (adapts, adapted, adapting), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
 - `b2-words-history` History (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
-- `b2-words-war-and-peace` War and Peace (12): war (wars), peace, conflict (conflicts), battle (battles), army (armies), soldier (soldiers), weapon (weapons), enemy (enemies), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), victory (victories)
+- `b2-words-war-and-peace` War and Peace (9): conflict (conflicts), battle (battles), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), military
 - `b2-words-politics` Politics (11): democracy (democracies), parliament (parliaments), minister (ministers), policy (policies), elect (elects, elected, electing), opposition, legislation, authority (authorities), regime (regimes), republic (republics), monarchy (monarchies)
 - `b2-words-social-issues` Social Issues (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
 - `b2-words-trends` Describing Trends (11): widespread, increasingly, considerably, dramatically, relatively, largely, mainly, mostly, approximately, roughly, virtually

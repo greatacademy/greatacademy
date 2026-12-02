@@ -6,7 +6,7 @@
 - **Level:** CEFR B1, for learners of English as a foreign language
 - **Prerequisite(s):** A2, or the past simple and continuous, the future with *will* and *going to*, the present perfect, and about 1,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 915 headwords, 2376 by the end of the level
+- **Size:** 12 units · 118 topics (82 of vocabulary, 18 of grammar, 18 of writing) · 863 headwords, 2436 by the end of the level
 
 ## Aim
 
@@ -24,11 +24,11 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `b1-words-school-life` School Life (12): education, semester (semesters), term (terms), grade (grades), exam (exams), mark (marks), pass (passes, passed, passing), revise (revises, revised, revising), assignment (assignments), essay (essays), presentation (presentations), deadline (deadlines)
-- `b1-words-learning` How We Learn (12): knowledge, memory (memories), memorize (memorizes, memorized, memorizing), concentrate (concentrates, concentrated, concentrating), focus (focuses, focused, focusing), progress, improvement (improvements), effort (efforts), method (methods), attention, explanation (explanations), ability (abilities)
+- `b1-words-school-life` School Life (9): semester (semesters), revise (revises, revised, revising), assignment (assignments), essay (essays), presentation (presentations), deadline (deadlines), section (sections), sheet (sheets), poster (posters)
+- `b1-words-learning` How We Learn (9): memory (memories), memorize (memorizes, memorized, memorizing), concentrate (concentrates, concentrated, concentrating), improvement (improvements), explanation (explanations), detail (details), summary (summaries), process (processes), solution (solutions)
 - `b1-words-school-people` People at School (11): principal (principals), tutor (tutors), professor (professors), pupil (pupils), lecturer (lecturers), counselor (counselors), scholarship (scholarships), certificate (certificates), diploma (diplomas), campus (campuses), dormitory (dormitories)
-- `b1-words-subjects-2` More Subjects (12): geography, biology, chemistry, physics, literature, economics, philosophy, psychology, engineering, law (laws), politics, drama
-- `b1-words-qualities` Qualities (11): creative, intelligent, wise (wiser, wisest), talent (talents), talented, confident, independent, responsible, thoughtful, lazy (lazier, laziest), brave (braver, bravest)
+- `b1-words-subjects-2` More Subjects (9): economics, philosophy, psychology, engineering, politics, geometry, calligraphy, ballet, gymnastics
+- `b1-words-qualities` Qualities (9): intelligent, talented, confident, independent, thoughtful, neat (neater, neatest), eager, capable, frank
 - `b1-words-study-skills` Study Skills (12): enroll (enrolls, enrolled, enrolling), define (defines, defined, defining), underline (underlines, underlined, underlining), summarize (summarizes, summarized, summarizing), outline (outlines), highlight (highlights, highlighted, highlighting), repeat (repeats, repeated, repeating), correct (corrects, corrected, correcting), copy (copies, copied, copying), submit (submits, submitted, submitting), note (notes), instruction (instructions)
 
 **Grammar**
@@ -53,12 +53,12 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-applying` Applying for a Job (10): apply (applies, applied, applying), application (applications), candidate (candidates), employer (employers), employee (employees), qualification (qualifications), reference (references), vacancy (vacancies), advertisement (advertisements), contract (contracts)
 - `b1-words-workplace` The Workplace (10): department (departments), client (clients), schedule (schedules), shift (shifts), overtime, workplace (workplaces), equipment, headquarters, agenda (agendas), conference (conferences)
-- `b1-words-business` Business (12): business (businesses), industry (industries), product (products), service (services), trade (trades, traded, trading), profit (profits), loss (losses), income (incomes), tax (taxes), budget (budgets), invest (invests, invested, investing), brand (brands)
-- `b1-words-work-verbs` Getting Things Done (12): manage (manages, managed, managing), employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), lead (leads, led, leading), deal (deals, dealt, dealing), handle (handles, handled, handling), arrange (arranges, arranged, arranging), attend (attends, attended, attending), complete (completes, completed, completing), prepare (prepares, prepared, preparing)
+- `b1-words-business` Business (9): profit (profits), income (incomes), tax (taxes), invest (invests, invested, investing), brand (brands), organization (organizations), committee (committees), chief (chiefs), proposal (proposals)
+- `b1-words-work-verbs` Getting Things Done (9): employ (employs, employed, employing), retire (retires, retired, retiring), resign (resigns, resigned, resigning), promote (promotes, promoted, promoting), handle (handles, handled, handling), arrange (arranges, arranged, arranging), postpone (postpones, postponed, postponing), seek (seeks, sought, seeking), represent (represents, represented, representing)
 - `b1-words-jobs-3` Professions (11): accountant (accountants), journalist (journalists), architect (architects), designer (designers), programmer (programmers), secretary (secretaries), receptionist (receptionists), electrician (electricians), plumber (plumbers), pharmacist (pharmacists), assistant (assistants)
 - `b1-words-work-qualities` Qualities at Work (10): reliable, flexible, punctual, efficient, ambitious, experienced, professional, motivated, practical, interested
 - `b1-words-office` The Office (12): document (documents), folder (folders), form (forms), signature (signatures), sign (signs, signed, signing), stamp (stamps), memo (memos), calendar (calendars), reminder (reminders), invoice (invoices), stapler (staplers), drawer (drawers)
-- `b1-words-little-words-5` Linking Words 2 (13): whenever, wherever, anyway, otherwise, besides, therefore, meanwhile, actually, especially, exactly, simply, rarely, according
+- `b1-words-little-words-5` Linking Words 2 (9): wherever, otherwise, besides, meanwhile, simply, rarely, according, indeed, somehow
 
 **Grammar**
 
@@ -81,10 +81,10 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-illness` Illness (9): infection (infections), allergy (allergies), injury (injuries), symptom (symptoms), treatment (treatments), cure (cures, cured, curing), recover (recovers, recovered, recovering), operation (operations), surgery (surgeries)
 - `b1-words-healthcare` Healthcare (11): clinic (clinics), surgeon (surgeons), prescription (prescriptions), vaccine (vaccines), insurance, therapy (therapies), ward (wards), specialist (specialists), bandage (bandages), wheelchair (wheelchairs), diagnose (diagnoses, diagnosed, diagnosing)
-- `b1-words-fitness` Fitness (12): gym (gyms), muscle (muscles), weight (weights), workout (workouts), jog (jogs, jogged, jogging), stretch (stretches, stretched, stretching), yoga, marathon (marathons), athlete (athletes), energy (energies), sweat (sweats, sweated, sweating), active
+- `b1-words-fitness` Fitness (9): muscle (muscles), workout (workouts), stretch (stretches, stretched, stretching), yoga, marathon (marathons), sweat (sweats, sweated, sweating), boxing, surf (surfs, surfed, surfing), lap (laps)
 - `b1-words-nutrition` Nutrition (10): vitamin (vitamins), protein (proteins), calorie (calories), nutrition, vegetarian (vegetarians), balanced, junk, portion (portions), organic, fiber
 - `b1-words-body-and-mind` Body and Mind (11): chest (chests), lung (lungs), nerve (nerves), mental, physical, tense (tenser, tensest), anxious, depressed, mood (moods), breathe (breathes, breathed, breathing), pulse (pulses)
-- `b1-words-health-verbs` Causes and Effects (12): avoid (avoids, avoided, avoiding), prevent (prevents, prevented, preventing), reduce (reduces, reduced, reducing), increase (increases, increased, increasing), suffer (suffers, suffered, suffering), affect (affects, affected, affecting), cause (causes, caused, causing), harm (harms, harmed, harming), damage (damages, damaged, damaging), risk (risks), effect (effects), benefit (benefits)
+- `b1-words-health-verbs` Harm and Recovery (9): prevent (prevents, prevented, preventing), affect (affects, affected, affecting), damage (damages, damaged, damaging), occur (occurs, occurred, occurring), remove (removes, removed, removing), reaction (reactions), relief, strength, sight
 - `b1-words-symptoms` Symptoms (10): examine (examines, examined, examining), injection (injections), faint (faints, fainted, fainting), swallow (swallows, swallowed, swallowing), sneeze (sneezes, sneezed, sneezing), itch (itches, itched, itching), scratch (scratches, scratched, scratching), bruise (bruises), swollen, dizzy (dizzier, dizziest)
 - `b1-words-healthy-habits` Healthy Habits (11): routine (routines), lifestyle (lifestyles), alcohol, cigarette (cigarettes), overweight, skip (skips, skipped, skipping), regular (regularly), nap (naps), meditation, hygiene, quit (quits, quitting)
 
@@ -107,10 +107,10 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 **Vocabulary**
 
-- `b1-words-environment` The Environment (12): environment (environments), pollution, pollute (pollutes, polluted, polluting), climate (climates), waste (wastes, wasted, wasting), trash, recycle (recycles, recycled, recycling), litter (litters), global, resource (resources), fuel (fuels), coal
+- `b1-words-environment` The Environment (9): pollution, trash, global, resource (resources), fuel (fuels), coal, extinction, petrol, system (systems)
 - `b1-words-nature-2` Living Things (11): species, habitat (habitats), wildlife, rainforest (rainforests), coral (corals), extinct, endangered, ecosystem (ecosystems), creature (creatures), drought (droughts), wildfire (wildfires)
 - `b1-words-green-living` Green Living (10): solar, renewable, electricity, container (containers), reuse (reuses, reused, reusing), carbon, emission (emissions), footprint (footprints), sustainable, compost (composts)
-- `b1-words-change` Damage and Rescue (13): rise (rises, risen, rising), disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), burn (burns, burned, burning), spread (spreads, spreading), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), disaster (disasters), impact (impacts), survive (survives, survived, surviving), rescue (rescues, rescued, rescuing), appear (appears, appeared, appearing)
+- `b1-words-change` Damage and Rescue (9): disappear (disappears, disappeared, disappearing), destroy (destroys, destroyed, destroying), decrease (decreases, decreased, decreasing), threat (threats), crisis (crises), impact (impacts), rescue (rescues, rescued, rescuing), erupt (erupts, erupted, erupting), escape (escapes, escaped, escaping)
 - `b1-words-taking-action` Taking Action (12): campaign (campaigns), protest (protests, protested, protesting), petition (petitions), government (governments), ban (bans, banned, banning), encourage (encourages, encouraged, encouraging), persuade (persuades, persuaded, persuading), public, community (communities), awareness, responsibility (responsibilities), action (actions)
 - `b1-words-weather-and-climate` Weather and Climate (10): forecast (forecasts), humid, mild (milder, mildest), heatwave (heatwaves), hurricane (hurricanes), tornado (tornadoes), volcano (volcanoes), tsunami (tsunamis), rainfall, breeze (breezes)
 - `b1-words-waste` Materials and Waste (11): cardboard, aluminum, rubber, packaging, toxic, dump (dumps, dumped, dumping), landfill (landfills), sewage, leak (leaks, leaked, leaking), spill (spills, spilled, spilling), poison (poisons)
@@ -136,10 +136,10 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-news` The News (12): bulletin (bulletins), newspaper (newspapers), magazine (magazines), article (articles), headline (headlines), reporter (reporters), editor (editors), channel (channels), broadcast (broadcasts, broadcasting), announce (announces, announced, announcing), publish (publishes, published, publishing), press
 - `b1-words-media` Media (11): media, audience (audiences), viewer (viewers), series, episode (episodes), documentary (documentaries), podcast (podcasts), blog (blogs), comment (comments, commented, commenting), follower (followers), subscribe (subscribes, subscribed, subscribing)
-- `b1-words-truth` Truth and Lies (12): opinion (opinions), truth, lie (lies, lied, lying), false, rumor (rumors), fake, source (sources), evidence, trust (trusts, trusted, trusting), accurate, claim (claims, claimed, claiming), prove (proves, proved, proving)
+- `b1-words-truth` Truth and Lies (9): rumor (rumors), fake, source (sources), evidence, accurate, claim (claims, claimed, claiming), declare (declares, declared, declaring), regard (regards, regarded, regarding), concern (concerns, concerned, concerning)
 - `b1-words-crime` Crime and Elections (9): crime (crimes), thief (thieves), rob (robs, robbed, robbing), arrest (arrests, arrested, arresting), victim (victims), witness (witnesses), court (courts), prison (prisons), election (elections)
 - `b1-words-describing-events` Describing Events (12): recent, current, national, international, official, shocking, unexpected, major, minor, sudden, positive, negative
-- `b1-words-communicating` Communicating (13): inform (informs, informed, informing), mention (mentions, mentioned, mentioning), express (expresses, expressed, expressing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggest (suggests, suggested, suggesting), suggestion (suggestions), warn (warns, warned, warning), advise (advises, advised, advising), speech (speeches)
+- `b1-words-communicating` Communicating (9): inform (informs, informed, informing), respond (responds, responded, responding), response (responses), debate (debates), interrupt (interrupts, interrupted, interrupting), whisper (whispers, whispered, whispering), suggestion (suggestions), request (requests, requested, requesting), refer (refers, referred, referring)
 - `b1-words-opinions` Opinions (10): oppose (opposes, opposed, opposing), favor (favors), convince (convinces, convinced, convincing), uncertain, obvious, personally, definitely, totally, strongly, absolutely
 
 **Grammar**
@@ -163,9 +163,9 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 
 - `b1-words-digital` Digital Life (10): device (devices), software, hardware, data, profile (profiles), username (usernames), browser (browsers), link (links), update (updates, updated, updating), install (installs, installed, installing)
 - `b1-words-online-safety` Online Safety (10): privacy, security, hacker (hackers), spam, scam (scams), cyberbullying, addicted, addiction (addictions), identity (identities), anonymous
-- `b1-words-research-and-design` Research and Design (12): technology (technologies), scientific, research (researches), experiment (experiments), laboratory (laboratories), discover (discovers, discovered, discovering), discovery (discoveries), develop (develops, developed, developing), development (developments), design (designs, designed, designing), create (creates, created, creating), artificial
+- `b1-words-research-and-design` Research and Design (9): scientific, experiment (experiments), laboratory (laboratories), discovery (discoveries), development (developments), artificial, diagram (diagrams), pattern (patterns), function (functions, functioned, functioning)
 - `b1-words-gadgets` Gadgets (12): smartphone (smartphones), headphones, speaker (speakers), charger (chargers), cable (cables), drone (drones), printer (printers), microphone (microphones), remote (remotes), console (consoles), gadget (gadgets), wireless
-- `b1-words-tech-verbs` What Machines Do (12): access (accesses, accessed, accessing), operate (operates, operated, operating), replace (replaces, replaced, replacing), depend (depends, depended, depending), rely (relies, relied, relying), allow (allows, allowed, allowing), enable (enables, enabled, enabling), communicate (communicates, communicated, communicating), record (records, recorded, recording), measure (measures, measured, measuring), control (controls, controlled, controlling), automatic
+- `b1-words-tech-verbs` What Machines Do (9): access (accesses, accessed, accessing), replace (replaces, replaced, replacing), rely (relies, relied, relying), enable (enables, enabled, enabling), measure (measures, measured, measuring), automatic, attach (attaches, attached, attaching), select (selects, selected, selecting), contain (contains, contained, containing)
 - `b1-words-tech-problems` Tech Problems (12): crash (crashes, crashed, crashing), error (errors), bug (bugs), restart (restarts, restarted, restarting), backup (backups), signal (signals), connection (connections), wifi, offline, upgrade (upgrades, upgraded, upgrading), setting (settings), manual (manuals)
 
 **Grammar**
@@ -347,7 +347,7 @@ Words so common that passages of every theme need them, taught in an extra batch
 
 **Vocabulary**
 
-- `b1-words-common-words` Common Words (14): expert (experts), completely, similar, common, strange, ordinary, hardly, being (beings), feelings, act (acts, acted, acting), behave (behaves, behaved, behaving), recognize (recognizes, recognized, recognizing), human (humans), case (cases)
+- `b1-words-common-words` Common Words (9): completely, ordinary, being (beings), feelings, typical, particular, various, odd, individual (individuals)
 
 ## Topics and Prerequisites
 

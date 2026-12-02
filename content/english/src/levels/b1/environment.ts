@@ -11,22 +11,15 @@ const environment = vocabularyTopic({
   id: "b1-words-environment",
   title: t("The Environment", "环境"),
   summary: t(
-    "The environment, pollution and polluting; the climate, waste and trash; recycling and litter; global resources, fuel and coal.",
-    "环境、污染和造成污染；气候、浪费和垃圾；回收和乱扔的垃圾；全球的资源、燃料和煤。",
+    "Pollution and trash; global resources; fuel, coal and petrol; extinction; systems.",
+    "污染和垃圾；全球的资源；燃料、煤和汽油；灭绝；系统。",
   ),
   intro: t(
-    "Factories **pollute** the river, people drop **litter** on the beach, and the **climate** keeps getting warmer, so we must **recycle** more and **waste** less. These words help you talk about the problems of the **environment** and what we can do about them.",
-    "工厂 **pollute**（污染）河流，人们在海滩上乱扔 **litter**（垃圾），**climate**（气候）越来越暖，所以我们必须多 **recycle**（回收），少 **waste**（浪费）。这些词帮你谈论 **environment**（环境）问题以及我们能做些什么。",
+    "Burning **coal** and **petrol** causes **pollution**, and too much **trash** harms the land and the sea; some animals now face **extinction**. These words help you talk about the **global** problems of our planet.",
+    "燃烧 **coal**（煤）和 **petrol**（汽油）会造成 **pollution**（污染），太多 **trash**（垃圾）会伤害陆地和海洋；一些动物正面临 **extinction**（灭绝）。这些词帮你谈论地球面临的 **global**（全球性的）问题。",
   ),
   prerequisites: ["a2-words-landscape"],
   words: [
-    word(
-      "environment environments",
-      "the air, water and land in which people, animals and plants live",
-      "环境",
-      "We must keep the air, rivers and forests clean and protect the {environment} for our children. | Plastic bags that end up in rivers and seas are bad for the {environment}. | Animals need a safe {environment} with clean water and land to live in.",
-      "climate pollution",
-    ),
     word(
       "pollution",
       "dirty or harmful things in the air, water or land",
@@ -35,46 +28,11 @@ const environment = vocabularyTopic({
       "waste environment",
     ),
     word(
-      "pollute pollutes polluted polluting",
-      "to make air, water or land dirty and harmful",
-      "污染",
-      "Factories {pollute} the river with chemicals. | The sea is {polluted} with plastic and is dirty everywhere.|recycled wasted | Cars {pollute} the air we breathe with dirty smoke.",
-      "recycle waste",
-    ),
-    word(
-      "climate climates",
-      "the usual weather of a place",
-      "气候",
-      "The {climate} here is hot and dry for most of the year, every year. | {Climate} change is making summers hotter.|Weather Environment | Bananas grow only where the {climate} is warm year after year.",
-      "weather environment",
-    ),
-    word(
-      "waste wastes wasted wasting",
-      "to use more of something than you need; things that are thrown away",
-      "浪费；废物",
-      "Don't {waste} water. Turn off the tap. | Factories produce a lot of {waste} that they have to throw away.|fuel coal | You're {wasting} your time. He won't change his mind.|recycling polluting",
-      "recycle pollute",
-    ),
-    word(
       "trash",
       "things that you throw away because you do not want them",
       "垃圾",
       "Please take out the {trash}. The bin is full. | We put old food in the {trash} because we don't have a garden. | Don't put glass in the {trash}. Recycle it.",
       "litter compost",
-    ),
-    word(
-      "recycle recycles recycled recycling",
-      "to use something again, or to make something new from it",
-      "回收利用",
-      "We {recycle} paper, glass and plastic so they can be made into new things. | This bag is made of {recycled} bottles.|polluted wasted | {Recycling} old cans saves energy, because making new metal uses more.|Polluting Wasting",
-      "pollute waste",
-    ),
-    word(
-      "litter litters",
-      "paper, cans and other trash left on the ground in a public place",
-      "（公共场所的）垃圾",
-      "Please don't drop {litter} such as paper and cans in the park. | The streets were full of {litter}: cans and papers people had dropped after the match. | There's a fine for leaving {litter} such as bottles on the beach.",
-      "fuel smoke",
     ),
     word(
       "global",
@@ -104,35 +62,53 @@ const environment = vocabularyTopic({
       "Old steam trains ran on {coal}, which men threw into the fire with shovels. | Burning black {coal} from the mines pollutes the air. | This power station burns {coal} dug from the mine nearby.",
       "oil gas",
     ),
+    word(
+      "extinction",
+      "the end of a kind of animal or plant, when none of them are left alive",
+      "灭绝",
+      "Many tigers are hunted, so they are in danger of {extinction}. | The {extinction} of the dinosaurs happened millions of years ago. | Without help, this bird will face {extinction}: only fifty are left.",
+      "pollution coal",
+    ),
+    word(
+      "petrol",
+      "a liquid burned in car engines, called gas in American English",
+      "汽油",
+      "We stopped at a garage to buy {petrol} for the car. | This car uses less {petrol}, so it is better for the air. | The price of {petrol} has gone up again.",
+      "coal trash",
+    ),
+    word(
+      "system systems",
+      "a set of things or parts that work together",
+      "系统；体系",
+      "The city has a good bus {system}, so we don't need a car. | Our computer {system} stopped working this morning. | The heart pumps blood around the body through a {system} of tubes.",
+      "resource fuel",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Trash* and *litter* are both things thrown away, but *trash* goes in a bin or the kitchen, and *litter* is what people drop on the ground in public places. Ask where the thing is: in a bin, or on a street, beach or park.",
-        "*trash* 和 *litter* 都是丢弃的东西，但 *trash* 是放进垃圾桶或厨房里的，*litter* 是人们在公共场所乱扔在地上的。想想东西在哪儿：在垃圾桶里，还是在街上、海滩、公园里。",
+        "*Pollution*, *trash*, *coal* and *petrol* take no *a*: *a lot of pollution*, *some coal*. Look for *a lot of*, *much* or *less* before the gap.",
+        "*pollution*、*trash*、*coal*、*petrol* 前不加 *a*：*a lot of pollution*、*some coal*。看空格前有没有 *a lot of*、*much* 或 *less*。",
       ),
       meaning: t(
-        "*Climate* is not today's weather: it is the usual weather of a place over many years. Check whether the meaning talks about one day or a long time.",
-        "*climate* 不是今天的天气，而是一个地方多年来的通常天气。看清释义说的是一天，还是很长的时间。",
+        "*Fuel* is anything burned for power, and *petrol* and *coal* are kinds of fuel. *Extinction* is the end of a kind of animal, and a *resource* is something useful, like water or wood.",
+        "*fuel* 是用来燃烧产生能量的东西，*petrol* 和 *coal* 都是燃料。*extinction* 是一种动物的灭绝，*resource* 是水、木头这样有用的东西。",
       ),
       spell: t(
-        "*Environment* hides an n before -ment: envi-**ron**-ment, and *pollute* has a double l.",
-        "*environment* 在 -ment 前藏着一个 n：envi-**ron**-ment；*pollute* 里 l 双写。",
+        "*Pollution* has double l, *resource* has ou, and British *petrol* is American *gas*.",
+        "*pollution* 的 l 双写，*resource* 里是 ou；英式 *petrol* 在美式英语里叫 *gas*。",
       ),
     },
     notes: `
-      environment|clean air, rivers and forests for our children;plastic bags in rivers and seas;clean water and land for animals|the environment is the air, water and land around us; the climate is the usual weather|environment 是周围的空气、水和土地；climate 是通常的天气|climate=climate is the usual weather of a place, not the air, water and land that living things share=climate 是一个地方通常的天气，不是生物共享的空气、水和土地;pollution=pollution is the dirt that harms the air and water, not the world we protect=pollution 是危害空气和水的脏东西，不是要保护的世界|en · vi · ron · ment|-ron- before -ment, with an n|-ment 前有 -ron-，别漏 n
       pollution|dirty air in cities;dirty air from cars;chemicals in a river|pollution is harmful dirt in air, water or land; waste is things thrown away|pollution 是污染；waste 是废物|waste=waste is things that are thrown away, not the harm that makes air and water dirty=waste 是扔掉的东西，不是让空气和水变脏的危害;environment=environment is the air, water and land we live in, not the dirt that harms them=environment 是我们生活的空气、水和土地，不是危害它们的脏东西|pol · lu · tion|double l; no plural|双写 l；没有复数
-      pollute|chemicals in a river;plastic in the sea;dirty smoke in the air|to pollute is to make air, water or land dirty; to recycle is to use things again|pollute 是污染；recycle 是回收|recycle/recycled=recycle means to make something new from old things, not to make the air or water dirty=recycle 是回收再造，不是让空气或水变脏;waste/wasted=waste means to use too much of something, not to make it dirty and harmful=waste 是浪费，不是使之变脏有害|pol · lute|pollute something with something|pollute A with B
-      climate|hot, dry weather every year;climate change and hotter summers;warm weather year after year|climate is the usual weather over many years; weather is what it is like today|climate 是长期的气候；weather 是当天的天气|weather/Weather=weather is what the sky is like today or this week, not the usual pattern over many years=weather 是今天或这几天的天气，不是多年的规律;environment/Environment=environment is the air, water and land, not the usual weather=environment 是空气、水和土地，不是通常的天气|cli · mate|-ate at the end, said like *it*; climate change|结尾 -ate 读作 *it*
-      waste|water from the tap;things factories throw away;time spent for nothing|to waste is to use more than you need; waste is things thrown away|waste 是浪费或废物|recycle/recycling=recycle means to use old things again, the opposite of using too much=recycle 是回收再用，正好和浪费相反;pollute/polluting=pollute means to make dirty, not to use more than you need=pollute 是弄脏，不是用得太多;fuel=fuel is something burned for power, not things thrown away=fuel 是燃烧取能的东西，不是扔掉的东西;coal=coal is a black stone burned for heat, not things thrown away=coal 是烧来取暖的黑石头，不是扔掉的东西|waste|waste time · waste money; *waist* is the middle of your body|*waist* 是“腰”
       trash|a full bin to take out;old food with no garden;glass that should be recycled|trash goes in a bin; litter is dropped on the ground|trash 放进垃圾桶；litter 是扔在地上的|litter=litter is trash dropped on the ground in a public place, not what you put in the kitchen bin=litter 是扔在公共场所地上的垃圾，不是放进厨房垃圾桶的;compost=compost is plant waste that rots in a garden to feed soil, not trash in a bin=compost 是在花园里腐烂肥土的堆肥，不是桶里的垃圾|trash|American English; British English says *rubbish*|美式说法；英式说 *rubbish*
-      recycle|paper, glass and plastic made into new things;a bag made of old bottles;cans that save energy|to recycle is to make something new from old things; to reuse is to use the same thing again|recycle 是回收再造；reuse 是重复使用|pollute/polluted/Polluting=pollute means to make dirty, not to make new things from old ones=pollute 是弄脏，不是旧物再造;waste/wasted/Wasting=waste means to use too much, the opposite of making new things from old ones=waste 是浪费，正好和旧物再造相反|re · cy · cle|re- + cycle; y said like *eye*|re- 加 cycle；y 读作 *eye*
-      litter|paper and cans in the park;cans and papers dropped after a match;bottles left on the beach|litter is trash left on the ground in public places; trash is anything thrown away|litter 是公共场所地上的垃圾；trash 是扔掉的东西|fuel=fuel is something burned for heat or power, not cans and papers dropped on the ground=fuel 是燃烧取能的东西，不是丢在地上的罐子和纸;smoke=smoke is gray gas from a fire, not trash on the ground=smoke 是火冒出的灰色烟，不是地上的垃圾|lit · ter|double t; no plural for trash: some litter|双写 t；指垃圾时不用复数
       global|a problem for every country;temperatures all over the world;customers in sixty countries|global means of the whole world; local means of one small area|global 是全球的；local 是本地的|local=local means of one small area, the opposite of the whole world=local 是本地的，正好和全世界相反;national=national means of one country, not the whole world=national 是一国的，不是全世界的|glob · al|globe + -al|globe 去 e 加 -al
       resource|water every country needs;oil and gold;water, forests and money used carefully|a resource is something useful a country or person has; fuel is only what you burn|resource 是资源；fuel 只是燃料|fuel/fuels=fuel is something you burn for power, not water, gold or money=fuel 是燃烧取能的东西，不是水、金子或钱;environment/environments=environment is the world around us, not one useful thing we own and use=environment 是周围的世界，不是拥有并使用的某样东西|re · source|natural resources; usually plural|natural resources，常用复数
       fuel|what cars use a lot of;wood burned to keep warm;a stop at a gas station|fuel is anything burned for heat or power; coal is one kind of fuel|fuel 是燃料；coal 是其中一种|coal=coal is one black stone, not wood or what a car runs on=coal 是一种黑石头，不是木头或汽车用的燃料;energy=energy is the power you get, not the thing you burn to get it=energy 是得到的能量，不是为得到能量而烧的东西|fu · el|run out of fuel|run out of fuel 是“燃料用完”
       coal|shovels feeding old steam trains;black stones from the mines;a power station by the mine|coal is a black stone burned for heat; oil is a thick liquid|coal 是煤；oil 是油|oil=oil is a thick liquid, not hard black stones from a mine=oil 是浓稠的液体，不是矿里挖出的黑石头;gas=gas is like air, not hard black stones you can hold=gas 是像空气一样的气体，不是能拿在手里的黑石头|coal|no plural: a lot of coal, a piece of coal|没有复数：a piece of coal
+      extinction|hunted tigers;the dinosaurs;only fifty birds left|extinction is when none of a kind of animal are left; pollution is dirt in the air, water or land|extinction 是灭绝；pollution 是污染|pollution=pollution is dirt in the air and water, not the end of a kind of animal=pollution 是污染，不是一种动物的灭绝;coal=coal is a black rock that is burned for heat, not the end of the dinosaurs=coal 是煤，不是恐龙的消亡|in danger of extinction · face extinction|*extinction* comes from *extinct*: ex · tinc · tion|*extinction* 来自 *extinct*：ex · tinc · tion
+      petrol|a garage and a car;a car better for the air;a price going up|petrol is the liquid that makes a car go; coal is a black rock burned for heat|petrol 是汽油；coal 是煤|coal=coal is a black rock burned for heat, and cars do not run on it=coal 是煤，汽车不烧煤;trash=trash is things you throw away, not something a car uses to go=trash 是垃圾，不是汽车用来跑的东西|buy petrol · run out of petrol|British *petrol* is American *gas* or *gasoline*|英式 *petrol* 在美式英语里叫 *gas* 或 *gasoline*
+      system|buses in a city;a computer that stopped;blood through tubes|a system is a set of parts that work together; a resource is something useful that people use|system 是系统；resource 是资源|resource=a resource is something useful like water or oil, not a set of buses that work together=resource 是资源，不是一套配合运行的公交;fuel=fuel is what is burned to make power, not a set of parts that work together=fuel 是燃料，不是协同工作的一套部件|a bus system · a computer system|*system* has y after the s: s · y · s · t · e · m|*system* 的 s 后面是 y
     `,
   },
 });
@@ -377,22 +353,15 @@ const change = vocabularyTopic({
   id: "b1-words-change",
   title: t("Damage and Rescue", "破坏和救援"),
   summary: t(
-    "Rising, appearing, disappearing and decreasing; destroying, burning and spreading; threats, crises and disasters; impact; surviving and rescuing.",
-    "上升、出现、消失和减少；摧毁、燃烧和蔓延；威胁、危机和灾难；冲击；幸存和救援。",
+    "Disappearing, destroying and decreasing; threats, crises and impacts; rescuing; erupting and escaping.",
+    "消失、摧毁和减少；威胁、危机和冲击；营救；喷发和逃脱。",
   ),
   intro: t(
-    "As temperatures **rise**, forests **burn**, ice **disappears** and floods **destroy** towns; the climate **crisis** is a **threat** to us all, but people still work to **rescue** what they can. These words help you talk about how the world changes and the dangers that come with it.",
-    "随着气温 **rise**（上升），森林 **burn**（燃烧），冰川 **disappears**（消失），洪水 **destroy**（摧毁）城镇；气候 **crisis**（危机）是对所有人的 **threat**（威胁），但人们仍在努力 **rescue**（营救）能救的一切。这些词帮你谈论世界的变化和随之而来的危险。",
+    "When the volcano **erupted**, it **destroyed** the village, but most people **escaped** and soldiers **rescued** the rest. The **impact** of the **crisis** lasted for years. These words help you talk about disasters and how people survive them.",
+    "火山 **erupted**（喷发）时 **destroyed**（摧毁）了村庄，但大多数人 **escaped**（逃了出来），其余的人被士兵 **rescued**（救出）。这场 **crisis**（危机）的 **impact**（影响）持续了好多年。这些词帮你谈论灾难和人们怎样挺过去。",
   ),
   prerequisites: ["b1-words-environment"],
   words: [
-    word(
-      "rise rises risen rising",
-      "to go up; to increase",
-      "上升；升起",
-      "The sun {rises} in the east.|falls drops | Sea levels are {rising} higher every year because the ice is melting.|falling dropping | Prices have {risen} by ten percent this year, so everything costs more.|fallen dropped",
-      "fall drop",
-    ),
     word(
       "disappear disappears disappeared disappearing",
       "to stop being seen; to stop existing",
@@ -406,20 +375,6 @@ const change = vocabularyTopic({
       "摧毁；破坏",
       "The earthquake {destroyed} the old bridge so badly that nothing was left.|rescued built | Pollution is {destroying} the coral reefs, and soon nothing will be left of them.|rescuing building | The fire {destroyed} everything in the house.|rescued built",
       "rescue build",
-    ),
-    word(
-      "burn burns burned burning",
-      "to be on fire; to damage or destroy with fire",
-      "燃烧；烧毁",
-      "The forest {burned} for a week, and the smoke could be seen from far away.|melted destroyed | Don't touch the hot oven. You'll {burn} your hand! | {Burning} coal in a fire releases carbon.|Melting Destroying",
-      "melt destroy",
-    ),
-    word(
-      "spread spreads spreading",
-      "to move to more places or people",
-      "传播；蔓延",
-      "The fire {spread} quickly through the dry forest.|rose disappeared | Wash your hands to stop germs from {spreading}.|rising disappearing | News {spreads} fast on the internet, from one person to thousands.|rises disappears",
-      "rise disappear",
     ),
     word(
       "decrease decreases decreased decreasing",
@@ -443,25 +398,11 @@ const change = vocabularyTopic({
       "disaster threat",
     ),
     word(
-      "disaster disasters",
-      "something terrible that causes a lot of damage, such as a flood or an earthquake",
-      "灾难",
-      "The earthquake was a terrible {disaster} that destroyed the city. | Natural {disasters} such as floods and earthquakes kill thousands of people every year.|crises threats | The party was a {disaster}. Nobody came!",
-      "crisis threat",
-    ),
-    word(
       "impact impacts",
       "a strong effect",
       "影响；冲击",
       "Plastic has a terrible {impact} on sea life. | What is the {impact} of tourism on the island? | We studied the {impacts} that climate change has already had.|threats crises",
       "threat crisis",
-    ),
-    word(
-      "survive survives survived surviving",
-      "to stay alive after something dangerous",
-      "幸存；存活",
-      "Only two people {survived} the crash.|rescued disappeared | Camels can {survive} and stay alive for days without water. | Very few trees {survived} the fire.|rescued disappeared",
-      "rescue disappear",
     ),
     word(
       "rescue rescues rescued rescuing",
@@ -471,42 +412,45 @@ const change = vocabularyTopic({
       "survive destroy",
     ),
     word(
-      "appear appears appeared appearing",
-      "to start to be seen; to seem",
-      "出现；似乎",
-      "The sun {appeared} from behind the clouds.|disappeared happened | A strange man suddenly {appeared} at the door, and we all saw him.|disappeared happened | She {appears} to be happy in her new job: she smiles all the time.|disappears happens",
-      "disappear happen",
+      "erupt erupts erupted erupting",
+      "of a volcano, to throw out fire, hot rock and smoke suddenly",
+      "（火山）喷发",
+      "The volcano {erupted} last night, and hot rock ran down its sides.|decreased disappeared | When a volcano {erupts}, people nearby must leave their homes.|decreases rescues | Nobody can say exactly when the volcano will {erupt} again.",
+      "decrease rescue",
+    ),
+    word(
+      "escape escapes escaped escaping",
+      "to get away from a place or a danger",
+      "逃脱；逃跑",
+      "The bird {escaped} from its cage and flew out of the window.|destroyed decreased | Everyone {escaped} from the burning house before the roof fell.|decreased rescued | He tried to {escape}, but the door was locked.",
+      "decrease rescue",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        '*Threat* and *disaster* both bring bad news, but a *threat* is harm that might come later, and a *disaster* is harm that has already happened. Look for "might", "could" or "one day", or for damage that is already done.',
-        "*threat* 和 *disaster* 都是坏消息，但 *threat* 是将来可能出现的危害，*disaster* 是已经发生的灾难。留意 “might”“could”“one day”，还是已经造成的破坏。",
+        "*Escape* goes with *from*, *rescue* goes with a person and *from*, and *impact* goes with *on*: *an impact on our lives*. Look at the small words around the gap.",
+        "*escape* 搭配 *from*，*rescue* 后接人再接 *from*，*impact* 搭配 *on*：*an impact on our lives*。看空格前后的小词。",
       ),
       meaning: t(
-        "*Survive* and *rescue* are often mixed up: you *survive* when you stay alive yourself, and you *rescue* someone else by saving them. Check whether the meaning is staying alive or saving another person.",
-        "*survive* 和 *rescue* 常被混淆：*survive* 是自己活了下来，*rescue* 是救出别人。看清释义说的是自己存活，还是救别人。",
+        "To *escape* is to get away yourself, and to *rescue* is to save someone else. To *destroy* is to break completely, and to *decrease* is to become less.",
+        "*escape* 是自己逃走，*rescue* 是救别人。*destroy* 是彻底毁坏，*decrease* 是变少。",
       ),
       spell: t(
-        "*Rise* is irregular: rise, rose, **risen**, with a single s; and *crisis* becomes *crises* for more than one, with -es said like *eez*.",
-        "*rise* 是不规则动词：rise, rose, **risen**，只有一个 s；*crisis* 的复数是 *crises*，-es 读作 *eez*。",
+        "*Crisis* becomes *crises* in the plural. *Erupt* has one r, and *escape* starts with es-, not ex-.",
+        "*crisis* 的复数是 *crises*。*erupt* 只有一个 r；*escape* 以 es- 开头，不是 ex-。",
       ),
     },
     notes: `
-      rise|the sun in the east;sea levels as the ice melts;prices that make everything cost more|to rise is to go up; to fall is to go down|rise 是上升；fall 是下降|fall/falls/falling/fallen=fall means to go down, the opposite of going up=fall 是下降，正好和上升相反;drop/drops/dropping/dropped=drop means to go down or let something fall, not to go up=drop 是下降或掉落，不是上升|rise|rise, rose, risen; *raise* is to lift something up|rise, rose, risen；*raise* 是“举起”
       disappear|the sun behind a cloud;forests where trees are cut down;keys nobody can find|to disappear is to stop being seen or stop existing; to appear is to start being seen|disappear 是消失；appear 是出现|appear/appeared/appearing=appear means to start to be seen, the opposite of stopping being seen=appear 是出现，正好和消失相反;grow/grew/growing/grown=grow means to get bigger, not to stop being seen=grow 是变大，不是消失|dis · ap · pear|dis- + appear: one s, double p|dis- 加 appear：一个 s，双写 p
       destroy|an old bridge with nothing left;coral reefs with nothing left soon;everything in the house|to destroy is to damage something so badly it cannot be repaired; to build is to make it|destroy 是摧毁；build 是建造|rescue/rescued/rescuing=rescue means to save from danger, not to damage something badly=rescue 是救出，不是严重损坏;build/built/building=build means to make something, the opposite of damaging it so nothing is left=build 是建造，正好和摧毁相反|de · stroy|destroy, destroyed: oy keeps the y|oy 保留 y
-      burn|a forest with smoke seen from far;a hand on a hot oven;coal in a fire|to burn is to be on fire or hurt with fire; to melt is to turn into liquid with heat|burn 是燃烧、烧伤；melt 是融化|melt/melted/Melting=melt means to turn into liquid with heat, like ice, not to be on fire=melt 是受热化成液体，像冰那样，不是着火;destroy/destroyed/Destroying=destroy means to damage badly in any way, not to be on fire=destroy 是以任何方式严重损坏，不一定是着火|burn|burned or burnt|过去式 burned 或 burnt
-      spread|fire through a dry forest;germs stopped by washing hands;news from one person to thousands|to spread is to move to more places or people; to rise is to go up|spread 是蔓延、传播；rise 是上升|rise/rose/rising/rises=rise means to go up, not to move to more places=rise 是上升，不是向更多地方扩散;disappear/disappeared/disappearing/disappears=disappear means to stop being seen, not to reach more places=disappear 是消失，不是传到更多地方|spread|spread, spread, spread: the same in every form|spread 三种形式相同
       decrease|far fewer tigers than before;cheaper things after the holidays;less and less energy every year|to decrease is to become less; to increase is to become more|decrease 是减少；increase 是增加|rise/risen/rising=rise means to go up, the opposite of becoming less=rise 是上升，正好和减少相反;increase/increased/increasing=increase means to become more, the opposite of becoming less=increase 是增加，正好和减少相反|de · crease|de- + crease; *increase* is the opposite|de- 加 crease；反义词 *increase*
       threat|harm that might come to many animals;great harm in the future;seas that could one day flood towns|a threat is harm that might come; a disaster is harm that has already happened|threat 是可能的危害；disaster 是已发生的灾难|crisis=crisis is a difficult time that is happening now, not harm that might come later=crisis 是正在经历的困难时期，不是将来可能的危害;disaster=disaster is terrible damage that has already happened, not something that might happen=disaster 是已经发生的严重破坏，不是可能发生的事|threat|th said as in *think*, ea said like *e*|th 读 *think* 的音，ea 读短 e
       crisis|lost jobs in a difficult time;climate leaders meeting;long and difficult times for a country|a crisis is a difficult or dangerous time; a disaster is one terrible event|crisis 是危机时期；disaster 是一次灾难|disaster/disasters=disaster is one terrible event such as an earthquake, not a long difficult time=disaster 是一次可怕的事件，比如地震，不是一段漫长的困难时期;threat/threats=threat is harm that might come, not a difficult time already here=threat 是可能到来的危害，不是已经到来的困难时期|cri · sis|one crisis, two crises|单数 crisis，复数 crises
-      disaster|an earthquake that destroyed a city;floods and earthquakes;a party nobody came to|a disaster is a terrible event that causes damage; a threat is something that might cause harm|disaster 是灾难；threat 是威胁|crisis/crises=crisis is a long difficult time, not one event such as an earthquake=crisis 是漫长的困难时期，不是地震这样的一次事件;threat/threats=threat is harm that might happen, not damage that has already happened=threat 是可能的危害，不是已经造成的破坏|dis · as · ter|-er at the end; natural disasters|结尾是 -er
       impact|plastic and sea life;tourism on the island;climate change already felt|an impact is a strong effect; a threat is something that might cause harm|impact 是强烈的影响；threat 是威胁|threat/threats=threat is something that might cause harm later, not an effect something has had=threat 是将来可能的危害，不是已经产生的影响;crisis/crises=crisis is a difficult time, not the effect one thing has on another=crisis 是困难时期，不是一件事对另一件事的影响|im · pact|have an impact on something|have an impact on…，用 on
-      survive|two people from a crash;camels without water;trees after a fire|to survive is to stay alive yourself; to rescue is to save someone else|survive 是幸存；rescue 是救别人|rescue/rescued=rescue means to save someone else from danger, not to stay alive yourself=rescue 是救出别人，不是自己活下来;disappear/disappeared=disappear means to stop being seen, not to stay alive=disappear 是消失，不是活下来|sur · vive|survive something, with no *from*|survive sth，不加 from
       rescue|a family from a burning house;a crew taken by helicopter;animals from floods|to rescue is to save someone from danger; to survive is to stay alive yourself|rescue 是营救；survive 是幸存|survive/survived=survive means to stay alive yourself, not to save someone else=survive 是自己活下来，不是救别人;destroy/destroyed=destroy means to damage badly, the opposite of saving=destroy 是摧毁，正好和拯救相反|res · cue|rescue someone from something|rescue sb from…
-      appear|the sun from behind the clouds;a strange man seen at the door;a smiling worker in a new job|to appear is to start to be seen or to seem; to disappear is to stop being seen|appear 是出现或似乎；disappear 是消失|disappear/disappeared/disappears=disappear means to stop being seen, the opposite of starting to be seen=disappear 是消失，正好和出现相反;happen/happened/happens=happen means to take place, not to be seen or to seem=happen 是发生，不是出现或似乎|ap · pear|double p; appear to be…|双写 p；appear to be…
+      erupt|hot rock down its sides;people leaving their homes;when it will happen again|to erupt is for a volcano to throw out fire and rock; to decrease is to become less|erupt 是喷发；decrease 是减少|decrease/decreased/decreases=to decrease is to become less, not to throw out hot rock=decrease 是减少，不是喷出岩浆;disappear/disappeared=to disappear is to go where nobody can see, not to throw out fire and rock=disappear 是消失，不是喷发;rescue/rescues=to rescue is to save someone, which a volcano does not do=rescue 是营救，火山不会救人|a volcano erupts · erupt again|*erupt* has one r and ends in -upt, like *interrupt*|*erupt* 只有一个 r，以 -upt 结尾，和 *interrupt* 一样
+      escape|a bird out of its cage;people out of a burning house;a locked door|to escape is to get away; to rescue is to save someone else|escape 是逃脱；rescue 是营救|destroy/destroyed=to destroy is to break something completely, not to fly away from a cage=destroy 是摧毁，不是飞出笼子;decrease/decreased=to decrease is to become less, not to get away from a place=decrease 是减少，不是逃离;rescue/rescued=to rescue is to save someone else, and it needs a person after it=rescue 是救别人，后面要接被救的人|escape from · try to escape|*escape* starts with es-, not ex-|*escape* 以 es- 开头，不是 ex-
     `,
   },
 });

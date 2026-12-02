@@ -246,22 +246,15 @@ const fitness = vocabularyTopic({
   id: "b1-words-fitness",
   title: t("Fitness", "健身"),
   summary: t(
-    "Gyms, muscles and weights; workouts, jogging and stretching; yoga, marathons and athletes; energy, sweat and being active.",
-    "健身房、肌肉和重量；锻炼、慢跑和拉伸；瑜伽、马拉松和运动员；精力、出汗和积极活动。",
+    "Muscles and workouts; stretching, yoga and sweat; marathons and laps; boxing and surfing.",
+    "肌肉和锻炼；拉伸、瑜伽和出汗；马拉松和一圈；拳击和冲浪。",
   ),
   intro: t(
-    "At the **gym** I **stretch**, lift **weights** and **jog** on a machine, and after a good **workout** my **muscles** feel strong. These words help you talk about exercise and keeping fit.",
-    "在 **gym**（健身房）里，我先 **stretch**（拉伸），再举 **weights**（哑铃），然后在跑步机上 **jog**（慢跑）；一次好的 **workout**（锻炼）之后，我的 **muscles**（肌肉）感觉很有力。这些词帮你谈论锻炼和保持健康。",
+    "Before a **workout** I **stretch**, then I run ten **laps** of the track until I **sweat**; at the weekend I **surf** or go to **boxing**, and my **muscles** feel strong. These words help you talk about exercise and keeping fit.",
+    "**workout**（锻炼）前我先 **stretch**（拉伸），然后绕跑道跑十 **laps**（圈），直到 **sweat**（出汗）；周末我去 **surf**（冲浪）或练 **boxing**（拳击），**muscles**（肌肉）感觉很有力。这些词帮你谈论锻炼和保持健康。",
   ),
   prerequisites: ["a2-words-sports"],
   words: [
-    word(
-      "gym gyms",
-      "a room or a building with equipment for exercise",
-      "健身房；体育馆",
-      "I go to the {gym} three times a week to lift weights on the machines. | Our school {gym} has new running machines. | There are lots of {gyms} with exercise machines in the city center.|pools parks",
-      "pool park",
-    ),
     word(
       "muscle muscles",
       "one of the parts inside the body that make it move",
@@ -270,25 +263,11 @@ const fitness = vocabularyTopic({
       "bone nerve",
     ),
     word(
-      "weight weights",
-      "how heavy someone or something is; a heavy piece of metal lifted for exercise",
-      "体重；重量；哑铃",
-      "He's trying to lose {weight} by eating less, because he's too heavy. | She lifts heavy metal {weights} at the gym.|energies muscles | What is the {weight} of this box? Is it too heavy to carry?",
-      "energy muscle",
-    ),
-    word(
       "workout workouts",
       "a period of physical exercise",
       "锻炼",
       "I do a twenty-minute {workout} every morning. | After a hard {workout} at home in my room, I feel great. | These ten-minute {workouts} are good for beginners.|marathons gyms",
       "marathon gym",
-    ),
-    word(
-      "jog jogs jogged jogging",
-      "to run slowly for exercise",
-      "慢跑",
-      "I {jog} five kilometers at a slow run before breakfast. | She goes {jogging} in the park every evening, running slowly.|walking cycling | We {jogged} slowly around the lake, running side by side.|walked cycled",
-      "walk cycle",
     ),
     word(
       "stretch stretches stretched stretching",
@@ -312,20 +291,6 @@ const fitness = vocabularyTopic({
       "workout match",
     ),
     word(
-      "athlete athletes",
-      "a person who is good at sport, especially running and jumping",
-      "运动员",
-      "Olympic {athletes} run and jump to win medals.|coaches fans | She's a fast {athlete} who wins every race. | The {athlete} won three gold medals for running.",
-      "coach fan",
-    ),
-    word(
-      "energy energies",
-      "the strength to be active without feeling tired; power that makes machines work",
-      "精力；能量",
-      "Children have so much {energy} that they run around all day! | Bananas give you {energy} so you don't feel tired. | Solar {energy} comes from the sun.",
-      "weight muscle",
-    ),
-    word(
       "sweat sweats sweated sweating",
       "to have water come out through your skin when you are hot",
       "出汗；汗水",
@@ -333,41 +298,52 @@ const fitness = vocabularyTopic({
       "sneeze cough",
     ),
     word(
-      "active",
-      "doing a lot of things, especially physical things",
-      "活跃的；积极的",
-      "My grandma is very {active}. She swims every day. | Try to stay {active} and keep moving as you get older. | Children should be {active}, running and playing, for an hour a day.",
-      "lazy tired",
+      "boxing",
+      "a sport in which two people fight with their hands in big gloves",
+      "拳击",
+      "In {boxing}, you wear big gloves and try to hit the other person. | He hurt his nose in a {boxing} match last week. | Two fighters in big gloves stood in the {boxing} ring.",
+      "yoga marathon",
+    ),
+    word(
+      "surf surfs surfed surfing",
+      "to ride on waves in the sea while standing on a board",
+      "冲浪",
+      "We learned to {surf} at the beach, standing on a board on the waves. | He {surfs} every morning when the waves are big.|stretches sweats | The waves were too small to {surf} today.",
+      "stretch sweat",
+    ),
+    word(
+      "lap laps",
+      "one time around a race track or along a pool and back",
+      "（跑道或泳池的）一圈",
+      "She ran ten {laps} of the track.|muscles workouts | On the last {lap}, he passed the other runners and won. | I swam twenty {laps} of the pool this morning.|muscles workouts",
+      "muscle workout",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Jog* and *walk* are both ways of moving on foot, but you *jog* when you run slowly, and you *walk* when you don't run at all. Look for words about running.",
-        "*jog* 和 *walk* 都是用脚移动，但 *jog* 是慢慢地跑，*walk* 是根本不跑。留意句中有没有和跑有关的词。",
+        "You *do yoga*, *go surfing*, *run a lap* and *run a marathon*. Look at the verb before the gap.",
+        "说 *do yoga*、*go surfing*、*run a lap*、*run a marathon*。看空格前的动词。",
       ),
       meaning: t(
-        "*Workout* and *marathon* are both about exercise, but a *workout* is any time you exercise, often short, and a *marathon* is one long race of about 42 kilometers. Check whether the meaning is a race or a time of exercise.",
-        "*workout* 和 *marathon* 都和运动有关，但 *workout* 是任何一段锻炼，常常不长，*marathon* 是约 42 公里的长跑比赛。看清释义说的是比赛，还是一段锻炼。",
+        "*Workout* and *marathon* are both about exercise, but a *workout* is any time you exercise, and a *marathon* is one long race of about 42 kilometers. A *lap* is one time around a track.",
+        "*workout* 和 *marathon* 都和运动有关，但 *workout* 是任何一段锻炼，*marathon* 是约 42 公里的长跑比赛。*lap* 是跑道上的一圈。",
       ),
       spell: t(
-        "*Athlete* has no extra e in the middle: ath-lete, not *athelete*; *muscle* has a silent c after the s.",
-        "*athlete* 中间没有多余的 e：ath-lete，不是 *athelete*；*muscle* 在 s 后面有一个不发音的 c。",
+        "*Muscle* has a silent c after the s, and *sweat* has ea said like e in *wet*.",
+        "*muscle* 在 s 后有一个不发音的 c；*sweat* 里的 ea 读作 *wet* 中的 e。",
       ),
     },
     notes: `
-      gym|lifting weights on the machines;new running machines at school;exercise machines in the city center|a gym is a room with exercise machines; a pool is water for swimming|gym 是健身房；pool 是游泳池|pool/pools=a pool is water for swimming, not a room with weights and machines=pool 是游泳的水池，不是有器械的房间;park/parks=a park is an outdoor green space, not a room with exercise machines=park 是户外绿地，不是有健身器械的房间|go to the gym · a school gym|y said like i: *jim*|y 读作 i：*jim*
       muscle|lifting weights that make them bigger;something pulled when stretching too far;the heart|a muscle moves the body; a bone is the hard part inside|muscle 是肌肉；bone 是骨头|bone/bones=a bone is the hard part inside you, and it doesn't grow big from weights or pull when you stretch=bone 是体内硬的部分，不会因举重变大，也不会拉伤;nerve/nerves=a nerve carries messages to the brain and is not what moves or pulls when you exercise=nerve 给大脑传信息，不是锻炼时用力或拉伤的部分|pull a muscle · build muscle|the c is silent: *MUS-ul*|c 不发音：*MUS-ul*
-      weight|eating less because he's too heavy;heavy metal things lifted at the gym;how heavy a box is|weight is how heavy something is; energy is strength to be active|weight 是重量；energy 是精力|energy/energies=energy is strength to be active, not how heavy something is or metal you lift=energy 是活动的力气，不是重量或举的铁块;muscle/muscles=a muscle is a part of the body that moves it, not how heavy something is or a piece of metal=muscle 是让身体动的部分，不是重量或铁块|lose weight · lift weights|*weight* is the noun, *weigh* the verb; *wait* sounds the same|名词 *weight*，动词 *weigh*；*wait* 读音相同
       workout|twenty minutes every morning;a hard time of exercise at home;ten minutes for beginners|a workout is a time of exercise; a marathon is a 42-kilometer race|workout 是一次锻炼；marathon 是马拉松|marathon/marathons=a marathon is a long race of 42 kilometers, not a short time of exercise at home=marathon 是 42 公里的长跑，不是在家的短时间锻炼;gym/gyms=a gym is a place, not a time of exercise that lasts minutes=gym 是地方，不是几分钟的锻炼|do a workout · a hard workout|the verb is two words: *work out*|动词是两个词：*work out*
-      jog|five kilometers at a slow run;running slowly in the park;running side by side around a lake|to jog is to run slowly; to walk is not to run at all|jog 是慢跑；walk 是走|walk/walking/walked=to walk is to move on foot without running=walk 是走路，不是跑;cycle/cycling/cycled=to cycle is to ride a bike, not to run on your feet=cycle 是骑车，不是用脚跑|go jogging · jog in the park|double the g: *jogged, jogging*|双写 g：*jogged、jogging*
       stretch|legs made long before a run;a cat making its legs long;slow movements of arms and legs after a workout|to stretch is to make your body long; to jog is to run slowly|stretch 是伸展；jog 是慢跑|jog/jogged/jogging=to jog is to run slowly, not to make your arms and legs long=jog 是慢跑，不是把手脚伸长;sweat/sweated/sweating=to sweat is to have water come out of your skin, not to make your body long=sweat 是出汗，不是把身体伸长|stretch your legs · do some stretching|*stretch your legs* can also mean go for a short walk|*stretch your legs* 也可以指出去走一走
       yoga|a mat at home and slow breathing;sitting on a mat and stretching;slow poses on mats|yoga is slow movement and breathing; jogging is running slowly|yoga 是瑜伽；jogging 是慢跑|jogging=jogging is running slowly, not slow movements on a mat=jogging 是慢跑，不是在垫子上的缓慢动作;swimming=swimming happens in water, not on a mat=swimming 在水里，不在垫子上|do yoga · a yoga class|we *do* yoga, not *play* yoga|说 *do* yoga，不说 *play* yoga
       marathon|all 42 kilometers;a race about 42 kilometers long;ten races of 42 kilometers each|a marathon is a 42-kilometer race; a match is a game between teams|marathon 是马拉松；match 是比赛|workout/workouts=a workout is exercise that often lasts minutes, not a 42-kilometer race=workout 是常常只有几分钟的锻炼，不是 42 公里的比赛;match/matches=a match is a game between two teams, not a long running race=match 是两队之间的比赛，不是长跑|run a marathon · a marathon runner|*marathon* can also mean any very long activity: a TV marathon|*marathon* 也可指很长的活动：a TV marathon
-      athlete|people who run and jump to win medals;someone who wins every race;three gold medals for running|an athlete runs and competes; a coach trains others|athlete 是运动员；coach 是教练|coach/coaches=a coach trains players but does not run the race=coach 训练运动员，自己不参赛;fan/fans=a fan watches and cheers, and is not the person who runs and wins=fan 是看比赛加油的人，不是参赛获胜的人|a top athlete · Olympic athletes|two parts: *ATH-leet*|两个音节：*ATH-leet*
-      energy|children who run around all day;bananas that stop you feeling tired;power from the sun|energy is strength to be active; weight is how heavy you are|energy 是精力；weight 是体重|weight=weight is how heavy you are, not strength to keep going=weight 是有多重，不是坚持下去的力气;muscle=muscle is a part of the body, not the power that stops you feeling tired=muscle 是身体的一部分，不是让你不累的力量|full of energy · solar energy|adjective *energetic*|形容词 *energetic*
       sweat|a lot in hot weather;being hot after a long walk;something running down a face after a hot run|to sweat is to have water come out of your skin; to sneeze is to blow air out of your nose|sweat 是出汗；sneeze 是打喷嚏|sneeze/sneezing=to sneeze is to blow air out of your nose, not water on hot skin=sneeze 是鼻子喷气，不是热时皮肤出水;cough/coughing=coughing comes from the throat, not water on your skin when you are hot=cough 来自喉咙，不是热时皮肤出的水;blood=blood comes from a cut, not from being hot after running=blood 是伤口流的，不是跑热了出的;oil=oil is used for cooking, not water from your skin=oil 是做饭用的，不是皮肤出的水|sweat a lot · covered in sweat|ea said like e in *wet*: *swet*|ea 读作 *wet* 里的 e：*swet*
-      active|swimming every day;keeping moving when older;running and playing for an hour|active means moving and doing a lot; lazy means not wanting to move|active 是活跃的；lazy 是懒惰的|lazy=lazy means not wanting to work or move, the opposite of moving a lot=lazy 是不想动，和经常活动相反;tired=tired means needing rest, not doing lots of things=tired 是需要休息，不是做很多事|stay active · an active life|the opposite is *inactive*|反义词是 *inactive*
+      boxing|big gloves;a hurt nose in a match;two fighters in a ring|boxing is a sport of fighting with gloves; yoga is gentle stretching and breathing|boxing 是拳击；yoga 是瑜伽|yoga=yoga is gentle stretching and breathing, with no gloves and no hitting=yoga 是舒缓的拉伸和呼吸，不戴拳套，也不打人;marathon=a marathon is a long running race, not a fight in a ring=marathon 是马拉松长跑，不是拳台上的比赛|a boxing match · a boxing ring|*boxing* is *box* + -ing: to *box* is to fight in this sport|*boxing* 是 *box* 加 -ing：*box* 作动词就是打拳
+      surf|standing on a board on the waves;big waves every morning;waves too small|to surf is to ride the waves on a board; to stretch is to make your body long|surf 是冲浪；stretch 是拉伸|stretch/stretches=to stretch is to make your arms and legs long, which needs no waves or board=stretch 是拉伸身体，用不着海浪和冲浪板;sweat/sweats=to sweat is to get wet with water from your skin, not to ride on waves=sweat 是出汗，不是乘浪|surf the waves · go surfing|*surf* sounds like *serf*, but it is spelled with ur|*surf* 拼写是 ur
+      lap|ten times around a track;passing runners at the end;twenty times along a pool|a lap is one time around a track; a workout is any time of exercise|lap 是一圈；workout 是一次锻炼|muscle/muscles=a muscle is a part of the body, not one time around a track=muscle 是肌肉，不是跑道上的一圈;workout/workouts=a workout is a time of exercise, but you count times around a track or a pool in laps=workout 是一次锻炼，绕跑道或泳池的次数要用 lap 来数|run a lap · the last lap|*lap* also means the top of your legs when you sit: the cat sat on my *lap*|*lap* 也指坐着时的大腿上面：the cat sat on my *lap*
     `,
   },
 });
@@ -612,24 +588,17 @@ const bodyAndMind = vocabularyTopic({
 
 const healthVerbs = vocabularyTopic({
   id: "b1-words-health-verbs",
-  title: t("Causes and Effects", "原因和结果"),
+  title: t("Harm and Recovery", "伤害和恢复"),
   summary: t(
-    "Avoiding, preventing and reducing; increasing, suffering and affecting; causing, harming and damaging; risks, effects and benefits.",
-    "避免、预防和减少；增加、患病和影响；导致、伤害和损害；风险、效果和好处。",
+    "Preventing, affecting and damaging; occurring and removing; reactions and relief; strength and sight.",
+    "预防、影响和损害；发生和去除；反应和缓解；力气和视力。",
   ),
   intro: t(
-    "Healthy habits **reduce** the **risk** of illness and **prevent** many problems, while smoking **causes** **harm** and **increases** the chance of disease. These words help you talk about what is good or bad for your health.",
-    "健康的习惯能 **reduce**（降低）生病的 **risk**（风险），**prevent**（预防）很多问题，而吸烟会 **causes**（造成）**harm**（伤害），**increases**（增加）患病的可能。这些词帮你谈论什么对健康有好处、什么有坏处。",
+    "Accidents **occur** every day, but a seat belt can **prevent** serious harm. When the doctor **removed** the glass from my foot, I felt great **relief**, and soon my **strength** came back. These words help you talk about what happens to the body and how it gets better.",
+    "事故每天都会 **occur**（发生），但安全带能 **prevent**（防止）重伤。医生把玻璃从我脚里 **removed**（取出）时，我感到很大的 **relief**（宽慰），很快 **strength**（力气）也恢复了。这些词帮你谈论身体遇到的事和怎样恢复。",
   ),
   prerequisites: ["b1-words-illness"],
   words: [
-    word(
-      "avoid avoids avoided avoiding",
-      "to stay away from something; to try not to do something",
-      "避免",
-      "Try to {avoid} sugary drinks and drink water instead. | She {avoided} my eyes and looked at the floor.|increased enjoyed | We left early to {avoid} the traffic.",
-      "increase enjoy",
-    ),
     word(
       "prevent prevents prevented preventing",
       "to stop something from happening",
@@ -638,47 +607,11 @@ const healthVerbs = vocabularyTopic({
       "cause increase",
     ),
     word(
-      "reduce reduces reduced reducing",
-      "to make something smaller or less",
-      "减少",
-      "Exercise can {reduce} stress and help you feel calm. | The shop has {reduced} its prices by twenty percent in the sale, so everything is cheaper.|increased caused | Turn off the lights to {reduce} your electricity bill.",
-      "increase cause",
-    ),
-    word(
-      "increase increases increased increasing",
-      "to make or become larger",
-      "增加",
-      "The number of students has {increased} from 300 to 500.|reduced prevented | Smoking {increases} the risk of heart disease.|reduces prevents | Prices {increase} every year, so things cost more and more.",
-      "reduce prevent",
-    ),
-    word(
-      "suffer suffers suffered suffering",
-      "to feel pain or be ill",
-      "受苦；患病",
-      "She often {suffers} from bad headaches that hurt for hours.|recovers benefits | Many old people {suffered} terribly in the hot summer.|recovered benefited | He's {suffering} from a bad cold and feels awful.|recovering benefiting",
-      "recover benefit",
-    ),
-    word(
       "affect affects affected affecting",
       "to change something or someone",
       "影响",
       "Too little sleep can {affect} your memory and make it worse. | The storm {affected} thousands of homes, breaking windows and roofs.|improved helped | Does the weather {affect} your mood, making you sad when it rains?",
       "improve help",
-    ),
-    word(
-      "cause causes caused causing",
-      "to make something happen; the reason something happens",
-      "导致；原因",
-      "Smoking {causes} many diseases, such as lung cancer.|prevents cures | What was the {cause} of the fire? Was it an old cooker?|effect benefit | The storm {caused} a lot of damage.|prevented cured",
-      "prevent cure",
-    ),
-    word(
-      "harm harms harmed harming",
-      "to hurt or damage; damage or hurt",
-      "伤害",
-      "Too much sun can {harm} your skin and burn it. | No animals were {harmed} or hurt in the film.|benefited helped | Smoking does a lot of {harm}.|benefit good",
-      "benefit help",
-      "damage",
     ),
     word(
       "damage damages damaged damaging",
@@ -689,55 +622,73 @@ const healthVerbs = vocabularyTopic({
       "harm",
     ),
     word(
-      "risk risks",
-      "the chance that something bad will happen",
-      "风险",
-      "Smoking increases the {risk} of lung disease. | Don't take {risks} when you drive.|benefits effects | There's a small {risk} that the river will flood tonight.",
-      "benefit effect",
+      "occur occurs occurred occurring",
+      "to happen",
+      "发生",
+      "Most accidents {occur} at home. | The earthquake {occurred} at night, while people slept.|prevented affected | Colds {occur} more often in winter.",
+      "prevent affect",
     ),
     word(
-      "effect effects",
-      "a change that something causes",
-      "效果；影响",
-      "The medicine had a strange {effect}: it made my hair turn green! | One {effect} of too much screen time is bad sleep. | What are the side {effects} of this medicine?|causes benefits",
-      "cause benefit",
+      "remove removes removed removing",
+      "to take something away from a place",
+      "去除；拿走",
+      "The doctor {removed} the glass from my foot.|damaged affected | Please {remove} your shoes before you come in. | This soap {removes} dirt and oil from your skin.|damages affects",
+      "damage affect",
     ),
     word(
-      "benefit benefits",
-      "a good thing that something gives you",
-      "好处",
-      "The {benefits} of exercise, like a strong heart, are clear.|risks harms | Regular sleep has many {benefits} for your health and mood.|risks harms | One {benefit} of cycling is that it's free.",
-      "risk harm",
+      "reaction reactions",
+      "what you do or feel because of something; a bad effect of a food or a medicine on the body",
+      "反应",
+      "Her {reaction} to the news was to laugh. | Some people have a bad {reaction} to nuts and find it hard to breathe. | What was your first {reaction} when you saw the snake?",
+      "damage pollution",
+    ),
+    word(
+      "relief",
+      "the good feeling when pain or worry ends",
+      "宽慰；（痛苦的）缓解",
+      "It was a {relief} to hear that everyone was safe. | This medicine gives quick {relief} from headaches. | When the exam ended, I felt huge {relief}.",
+      "damage threat",
+    ),
+    word(
+      "strength",
+      "how strong someone or something is",
+      "力气；力量",
+      "Lifting weights builds your {strength}. | After the illness, she slowly got her {strength} back. | He didn't have the {strength} to open the heavy door.",
+      "memory threat",
+    ),
+    word(
+      "sight",
+      "the ability to see",
+      "视力",
+      "She lost her {sight} after the accident and now uses a white stick. | Without his glasses, his {sight} is so bad he can't read the clock. | My grandfather's {sight} is poor, so he wears thick glasses.",
+      "memory muscle",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Affect* and *effect* sound alike, but *affect* is usually the verb, to change something, and *effect* is the noun, the change itself. Look for a word like *a*, *the* or *no* before the gap.",
-        "*affect* 和 *effect* 读音相近，但 *affect* 通常是动词，表示影响，*effect* 是名词，指影响本身。留意空格前有没有 *a*、*the*、*no* 这样的词。",
+        "*Affect* is the verb and *effect* is the noun; *prevent* goes with *from*: *prevent someone from doing*. *Occur* takes no object: accidents *occur*. Look at what comes after the gap.",
+        "*affect* 是动词，*effect* 是名词；*prevent* 搭配 *from*：*prevent someone from doing*。*occur* 不带宾语：accidents *occur*。看空格后面是什么。",
       ),
       meaning: t(
-        "*Prevent* and *avoid* both keep you from something bad, but you *prevent* a thing from happening at all, and you *avoid* it by staying away from it. Check whether the meaning stops it or stays away from it.",
-        "*prevent* 和 *avoid* 都能让你远离坏事，但 *prevent* 是让事情根本不发生，*avoid* 是躲开它。看清释义是阻止它，还是避开它。",
+        "*Prevent* stops something before it happens, and *remove* takes something away after it is there. *Relief* is the good feeling when pain or worry ends, and a *reaction* is what you do or feel because of something.",
+        "*prevent* 是事前阻止，*remove* 是事后拿走。*relief* 是痛苦或担心结束时的轻松，*reaction* 是对某事的反应。",
       ),
       spell: t(
-        "*Benefit* adds -ed without doubling the t: *benefited*; *damage* drops its e before -ing: *damaging*.",
-        "*benefit* 加 -ed 时 t 不双写：*benefited*；*damage* 加 -ing 时去掉 e：*damaging*。",
+        "*Occur* doubles the r: *occurred*, *occurring*. *Damage* drops its e before -ing: *damaging*. *Strength* ends in ngth.",
+        "*occur* 的 r 要双写：*occurred*、*occurring*。*damage* 加 -ing 时去掉 e：*damaging*。*strength* 以 ngth 结尾。",
       ),
     },
     notes: `
-      avoid|water instead of sugary drinks;eyes on the floor;leaving early before the traffic|to avoid is to stay away from something; to enjoy is to like it|avoid 是避开；enjoy 是喜欢|increase/increased=to increase is to make bigger, not to stay away from something=increase 是增加，不是避开;enjoy/enjoyed=to enjoy is to like something, not to stay away from it=enjoy 是喜欢，不是避开|avoid sugar · avoid the traffic|followed by -ing: avoid eating, not avoid to eat|后面用 -ing：avoid eating，不说 avoid to eat
       prevent|handwashing against illness;a fence so nobody was hurt;keeping children safe|to prevent is to stop something happening; to cause is to make it happen|prevent 是预防；cause 是导致|cause/caused=to cause is to make something happen, the opposite of stopping it=cause 是让事情发生，和阻止相反;increase/increased=to increase is to make more, not to stop something happening=increase 是变多，不是阻止|prevent illness · prevent someone from doing|prevent someone *from* doing something|prevent someone *from* doing something
-      reduce|stress lowered so you feel calm;prices cheaper in a sale;a lower electricity bill|to reduce is to make less; to increase is to make more|reduce 是减少；increase 是增加|increase/increased=to increase is to make bigger, not smaller or cheaper=increase 是变大，不是变小或变便宜;cause/caused=to cause is to make something happen, not to make it less=cause 是让事情发生，不是减少|reduce stress · reduce prices|noun *reduction*|名词 *reduction*
-      increase|300 students becoming 500;a higher risk from smoking;things that cost more and more|to increase is to make bigger; to reduce is to make smaller|increase 是增加；reduce 是减少|reduce/reduced/reduces=to reduce is to make smaller, not bigger=reduce 是变小，不是变大;prevent/prevented/prevents=to prevent is to stop something, not to make it bigger=prevent 是阻止，不是变大|increase the risk · prices increase|noun stressed on *IN-*, verb on *-CREASE*|名词重音在 *IN-*，动词重音在 *-CREASE*
-      suffer|headaches that hurt for hours;old people in a hot summer;a cold that makes him feel awful|to suffer is to feel pain or be ill; to recover is to get well|suffer 是受苦、患病；recover 是康复|recover/recovers/recovered/recovering=to recover is to get well again, not to feel pain=recover 是恢复健康，不是受苦;benefit/benefits/benefited/benefiting=to benefit is to get something good, not to feel pain or illness=benefit 是得到好处，不是受苦或生病|suffer from headaches · suffer pain|use *from*: suffer from a cold|用 *from*：suffer from a cold
       affect|a memory made worse;broken windows and roofs;feeling sad when it rains|to affect is to change something; to improve is to make it better|affect 是影响；improve 是改善|improve/improved=to improve is to make better, not worse or broken=improve 是变好，不是变坏或损坏;help/helped=to help is to make things easier or better, not worse or broken=help 是让事情更容易或更好，不是变坏或损坏|affect your mood · be affected by|*affect* is the verb, *effect* the noun|*affect* 是动词，*effect* 是名词
-      cause|diseases like lung cancer;the reason for a fire;damage from a storm|to cause is to make something happen; to prevent is to stop it|cause 是导致、原因；prevent 是预防|prevent/prevents/prevented=to prevent is to stop something happening, not to make it happen=prevent 是阻止事情发生，不是让它发生;cure/cures/cured=to cure is to make an illness go away, not to make damage or illness happen=cure 是治好病，不是造成损害或疾病;effect=an effect is what happens after, not the reason before=effect 是之后的结果，不是之前的原因;benefit=a benefit is a good thing, not the reason for a fire=benefit 是好处，不是起火的原因|the cause of · cause damage|*because* has *cause* inside it|*because* 里面就有 *cause*
-      harm|sun that burns your skin;animals not hurt in a film;the damage that smoking does|to harm is to hurt or damage; to benefit is to do good|harm 是伤害；benefit 是好处|benefit/benefited=a benefit is something good, not hurt or damage=benefit 是好处，不是伤害;help/helped=to help is to make better, not to hurt=help 是帮忙变好，不是伤害;good=doing good means helping, not hurting=do good 是有益，不是伤害|do harm · harm your skin|adjective *harmful*, opposite *harmless*|形容词 *harmful*，反义词 *harmless*
       damage|a roof that now lets water in;ears hurt by loud music;what a fire caused|to damage is to harm a thing; to repair is to fix it|damage 是损坏；repair 是修理|repair/repaired=to repair is to fix something, the opposite of breaking it=repair 是修好，和弄坏相反;protect/protected=to protect is to keep something safe, not to harm it=protect 是保护，不是损坏;benefit=a benefit is a good thing, not what a fire leaves=benefit 是好处，不是火灾留下的东西|cause damage · damage your ears|no plural for harm to things: a lot of damage|表示损坏时没有复数：a lot of damage
-      risk|lung disease from smoking;dangerous driving;a river that might flood|a risk is the chance of something bad; a benefit is something good|risk 是风险；benefit 是好处|benefit/benefits=a benefit is a good thing, not the chance of something bad=benefit 是好处，不是坏事发生的可能;effect/effects=an effect is a change that has already happened, not the chance of something bad=effect 是已经发生的变化，不是坏事发生的可能|take a risk · the risk of|adjective *risky*|形容词 *risky*
-      effect|hair that turned green;bad sleep from screen time;side effects of medicine|an effect is the change something causes; a cause is the reason|effect 是效果、影响；cause 是原因|cause/causes=a cause is the reason something happens, not the change that comes after it=cause 是原因，不是之后的变化;benefit/benefits=a benefit is a good thing, not a bad or strange change=benefit 是好处，不是坏的或奇怪的变化|side effects · have an effect on|have an effect *on* something|have an effect *on* something
-      benefit|a strong heart from exercise;good things for health and mood from sleep;cycling for free|a benefit is a good thing; a risk is the chance of something bad|benefit 是好处；risk 是风险|risk/risks=a risk is the chance of something bad, not a good thing=risk 是坏事的可能，不是好处;harm/harms=harm is damage, not a good thing=harm 是伤害，不是好处|the benefits of · benefit from|verb *benefit from*: you benefit from sleep|动词 *benefit from*：you benefit from sleep
+      occur|accidents at home;an earthquake at night;colds in winter|to occur is to happen; to prevent is to stop something happening|occur 是发生；prevent 是预防|prevent/prevented=to prevent is to stop something happening, and it needs something after it=prevent 是阻止发生，后面要接宾语;affect/affected=to affect is to change something, and it needs something after it=affect 是影响，后面要接宾语|occur at home · occur in winter|double the r: *occurred*, *occurring*|r 要双写：*occurred*、*occurring*
+      remove|glass in a foot;shoes at the door;dirt and oil on skin|to remove is to take away; to damage is to harm|remove 是拿走；damage 是损坏|damage/damaged/damages=to damage is to harm something, not to take it away=damage 是损坏，不是拿走;affect/affected/affects=to affect is to change something, not to take it off or away=affect 是影响，不是拿掉|remove your shoes · remove something from|*remove* is *re* + *move*|*remove* 是 *re* 加 *move*
+      reaction|laughing at the news;nuts making it hard to breathe;seeing a snake|a reaction is what you do or feel because of something; damage is harm to a thing|reaction 是反应；damage 是损坏|damage=damage is harm done to a thing, not what a person feels or does=damage 是对东西的损坏，不是人的感受或做法;pollution=pollution is dirt in the air, water or land, not what you feel or how your body answers=pollution 是污染，不是人的感受或身体的反应|a reaction to · a first reaction|*reaction* is *re* + *action*|*reaction* 是 *re* 加 *action*
+      relief|everyone safe;medicine for headaches;the end of an exam|relief is the good feeling when worry or pain ends; a threat is a danger that may come|relief 是宽慰；threat 是威胁|damage=damage is harm, the opposite of the good feeling when pain stops=damage 是损害，和痛苦停止时的轻松相反;threat=a threat is a danger that may come, not the good feeling when the danger is gone=threat 是可能到来的危险，不是危险过去后的轻松|a relief to hear · relief from pain|*relief* has ie: i before e|*relief* 里是 ie，i 在 e 前
+      strength|lifting weights;getting better after an illness;a heavy door|strength is how strong you are; memory is how well you remember|strength 是力气；memory 是记忆|memory=memory is how well you remember, which weights do not build and a heavy door does not need=memory 是记忆力，举重练不出来，开重门也用不上;threat=a threat is a danger, not how strong a body is=threat 是威胁，不是身体有多强壮|build your strength · get your strength back|*strength* comes from *strong*, with ng + th at the end|*strength* 来自 *strong*，结尾是 ng 加 th
+      sight|a white stick after an accident;a clock too far to read;thick glasses|sight is the ability to see; memory is the ability to remember|sight 是视力；memory 是记忆|memory=memory is how you remember things, but a white stick and glasses help people who cannot see well=memory 是记忆，可白手杖和眼镜是帮看不清的人的;muscle=a muscle is a part of the body that moves it, not the ability to see=muscle 是肌肉，不是视力|lose your sight · poor sight|*sight* sounds like *site*, but it is spelled with igh|*sight* 和 *site* 同音，拼写是 igh
     `,
   },
 });

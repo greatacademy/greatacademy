@@ -6,7 +6,7 @@
 - **级别：** CEFR B2，面向以英语为外语的学习者
 - **先修：** 中级，或掌握各种时态、条件句、被动语态和间接引语以及约 2,200 个词
 - **讲解语言：** 界面语言：中文或英语
-- **规模：** 10 个单元 · 139 个知识点（词汇 110 个，语法 16 个，写作 13 个）· 1301 个词条，本级结束时累计 3677 个
+- **规模：** 10 个单元 · 139 个知识点（词汇 110 个，语法 16 个，写作 13 个）· 1298 个词条，本级结束时累计 3734 个
 
 ## 目标
 
@@ -28,7 +28,7 @@
 - `b2-words-population` 人口 (12): demographic, census, migrate (migrates, migrated, migrating), migration, emigrate (emigrates, emigrated, emigrating), refugee (refugees), settle (settles, settled, settling), settlement (settlements), inhabitant (inhabitants), density (densities), urbanization, decline (declines, declined, declining)
 - `b2-words-change-verbs` 表示变化的动词 (12): transform (transforms, transformed, transforming), evolve (evolves, evolved, evolving), adapt (adapts, adapted, adapting), adjust (adjusts, adjusted, adjusting), convert (converts, converted, converting), modify (modifies, modified, modifying), abolish (abolishes, abolished, abolishing), reform (reforms, reformed, reforming), revolutionize (revolutionizes, revolutionized, revolutionizing), undergo (undergoes, underwent, undergone, undergoing), emerge (emerges, emerged, emerging), restore (restores, restored, restoring)
 - `b2-words-history` 历史 (10): decade (decades), empire (empires), dynasty (dynasties), civilization (civilizations), revolution (revolutions), colony (colonies), independence, conquer (conquers, conquered, conquering), invade (invades, invaded, invading), invasion (invasions)
-- `b2-words-war-and-peace` 战争与和平 (12): war (wars), peace, conflict (conflicts), battle (battles), army (armies), soldier (soldiers), weapon (weapons), enemy (enemies), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), victory (victories)
+- `b2-words-war-and-peace` 战争与和平 (9): conflict (conflicts), battle (battles), weapon (weapons), ally (allies), treaty (treaties), surrender (surrenders, surrendered, surrendering), defeat (defeats, defeated, defeating), defend (defends, defended, defending), military
 - `b2-words-politics` 政治 (11): democracy (democracies), parliament (parliaments), minister (ministers), policy (policies), elect (elects, elected, electing), opposition, legislation, authority (authorities), regime (regimes), republic (republics), monarchy (monarchies)
 - `b2-words-social-issues` 社会问题 (12): hunger, corruption, violence, abuse (abuses, abused, abusing), exploit (exploits, exploited, exploiting), homelessness, neglect (neglects, neglected, neglecting), isolation, unemployed, deprived, vulnerable, marginalized
 - `b2-words-trends` 描述趋势 (11): widespread, increasingly, considerably, dramatically, relatively, largely, mainly, mostly, approximately, roughly, virtually

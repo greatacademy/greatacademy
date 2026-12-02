@@ -264,43 +264,15 @@ const truth = vocabularyTopic({
   id: "b1-words-truth",
   title: t("Truth and Lies", "真相和谎言"),
   summary: t(
-    "Opinions, the truth and lies; false stories, rumors and fakes; sources and evidence; trusting; accurate claims; proving.",
-    "观点、真相和谎言；虚假的报道、谣言和假货；消息来源和证据；信任；准确的说法；证明。",
+    "Rumors and fakes; sources and evidence; accurate claims; declaring, regarding and concerns.",
+    "谣言和假的东西；来源和证据；准确的说法；宣布、看待和担忧。",
   ),
   intro: t(
-    "Before you **trust** a story online, check its **source**, look for **evidence** and ask if it is **accurate**, because a **rumor** or a **fake** photo can spread fast. These words help you tell the **truth** from a **lie**.",
-    "在 **trust**（相信）网上的消息之前，先查它的 **source**（来源），找 **evidence**（证据），问问它是否 **accurate**（准确），因为 **rumor**（谣言）或 **fake**（假的）照片传得很快。这些词帮你分辨 **truth**（真相）和 **lie**（谎言）。",
+    "A **rumor** spread that the photo was **fake**, but the newspaper checked its **source**, found **evidence**, and **declared** that the story was **accurate**. These words help you talk about what is true and what is not.",
+    "有 **rumor**（谣言）说那张照片是 **fake**（假的），但报社核查了 **source**（来源），找到了 **evidence**（证据），并 **declared**（宣布）报道是 **accurate**（准确的）。这些词帮你谈论什么是真的，什么不是。",
   ),
   prerequisites: ["b1-words-news"],
   words: [
-    word(
-      "opinion opinions",
-      "what you think about something",
-      "观点；意见",
-      "In my {opinion}, the film was too long. | Everyone thinks something different: we each have our own {opinion} about it. | Can I give my {opinion} and say what I think?",
-      "fact rumor",
-    ),
-    word(
-      "truth",
-      "what is true; the real facts",
-      "真相；事实",
-      "Please tell me the {truth}. Did you break the window? | Nobody knows the {truth}, the real facts, about what happened. | There is some {truth} in what he says: part of it is really true.",
-      "opinion rumor",
-    ),
-    word(
-      "lie lies lied lying",
-      "something you say that you know is not true; to say something that is not true",
-      "谎言；说谎",
-      "Don't {lie} to me: I know you took it, so stop saying you didn't.|shout whisper | He told a {lie} about his age: he said he was 18, but he's 15. | She was {lying} when she said she was ill: she was at the beach.|shouting whispering",
-      "rumor fact",
-    ),
-    word(
-      "false",
-      "not true; not real",
-      "虚假的；错误的",
-      '"The sun goes around the earth." True or {false}? | He told the police his name was Bob, but that was {false}: his real name is Tom. | Many stories online are {false}, so don\'t believe everything you read.',
-      "accurate certain",
-    ),
     word(
       "rumor rumors",
       "a story that people tell, which may not be true",
@@ -330,13 +302,6 @@ const truth = vocabularyTopic({
       "opinion rumor",
     ),
     word(
-      "trust trusts trusted trusting",
-      "to believe that someone is honest or that something is true",
-      "信任；相信",
-      "I {trust} my best friend with all my secrets. | Don't {trust} or believe everything you read online. | She has always {trusted} her doctor and believes what he says.|proved claimed",
-      "prove claim",
-    ),
-    word(
       "accurate",
       "correct and exact",
       "准确的",
@@ -351,41 +316,52 @@ const truth = vocabularyTopic({
       "prove trust",
     ),
     word(
-      "prove proves proved proving",
-      "to show that something is true",
-      "证明",
-      "Can you {prove} that you were at home? Show me. | The photos {proved} that he was there.|claimed trusted | Scientists have {proved}, with many tests, that smoking causes cancer.|claimed trusted",
-      "claim trust",
+      "declare declares declared declaring",
+      "to say something officially or firmly in public",
+      "宣布；声明",
+      "The country {declared} its independence in 1947. | The judge {declared} that the man was free to go. | The teacher {declared} Lily the winner of the contest.",
+      "rescue retire",
+    ),
+    word(
+      "regard regards regarded regarding",
+      "to think of someone or something in a certain way",
+      "把……看作；认为",
+      "I {regard} her as my best friend. | He is {regarded} as the best player on the team.|rescued retired | They {regard} the old tree as a symbol of the village.",
+      "rescue retire",
+    ),
+    word(
+      "concern concerns concerned concerning",
+      "a worry; to worry someone, or to be about something",
+      "担心；关于",
+      "There is growing {concern} about the air in our city. | My main {concern} is that we will be late. | This story {concerns} a boy and his dog.|rescues retires",
+      "deadline semester",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Claim* and *prove* both say something is true, but you *claim* it without showing it, and you *prove* it with evidence. Look for evidence, photos or tests in the sentence.",
-        "*claim* 和 *prove* 都是说某事是真的，但 *claim* 是只说不拿出证明，*prove* 是用证据证明。留意句中有没有证据、照片或实验。",
+        "You *regard* someone *as* something, *make* a *claim*, and have *evidence of* or *for* something. Look at the small word after the gap.",
+        "说 *regard* 某人 *as* 某物，*make* a *claim*，有 *evidence of* 或 *for* 某事。看空格后的小词。",
       ),
       meaning: t(
-        "*Rumor* and *lie* are both stories that may be untrue, but a *rumor* is passed from person to person and may be true or not, and a *lie* is something you say knowing it is false. Check whether the speaker knows it is false.",
-        "*rumor* 和 *lie* 都可能不真实，但 *rumor* 是人传人的说法，可能真也可能假，*lie* 是明知是假还要说的话。看清释义里说话的人是否知道它是假的。",
+        "A *rumor* is a story that may not be true, *evidence* is what shows something is true, and a *source* is where information comes from. To *declare* is to say something officially.",
+        "*rumor* 是可能不真实的传言，*evidence* 是证明事情真实的东西，*source* 是信息的来源。*declare* 是正式宣布。",
       ),
       spell: t(
-        "*Rumor* ends in -or in American English and *rumour* in -our in British English; *evidence* has no plural: some evidence.",
-        "美式 *rumor* 以 -or 结尾，英式 *rumour* 以 -our 结尾；*evidence* 没有复数：some evidence。",
+        "*Accurate* has double c, *evidence* takes no plural, and British *rumour* has ou.",
+        "*accurate* 的 c 双写；*evidence* 没有复数；英式 *rumour* 里是 ou。",
       ),
     },
     notes: `
-      opinion|a film that was too long in my view;something different each person thinks;saying what I think|an opinion is what you think; a fact is true for everyone|opinion 是观点；fact 是事实|fact/facts=a fact is something true for everyone, not what one person thinks=fact 是对谁都成立的事实，不是一个人的想法;rumor/rumors=a rumor is a story people pass on, not what you yourself think=rumor 是人们传的说法，不是你自己的想法|in my opinion · give your opinion|*in my opinion*, not *in my opinion I think*|说 *in my opinion*，不要再加 *I think*
-      truth|who broke the window;the real facts about what happened;the part that is really true|the truth is the real facts; an opinion is what someone thinks|truth 是真相；opinion 是观点|opinion=an opinion is what someone thinks, not the real facts=opinion 是某人的想法，不是真实情况;rumor=a rumor may not be true, so it is not the real facts=rumor 不一定真实，不是真实情况|tell the truth · the truth about|adjective *true*|形容词 *true*
-      lie|saying you didn't take it;a wrong age;being at the beach while saying she was ill|a lie is something you say knowing it is false; a rumor is a story people pass on|lie 是谎言；rumor 是谣言|rumor=a rumor is a story people pass around, not something one person says knowing it is false=rumor 是大家传的说法，不是一个人明知是假还说的话;fact=a fact is true, not something untrue=fact 是真的，不是假话;shout/shouting=to shout is to speak loudly, not to say something untrue=shout 是大声说话，不是说假话;whisper/whispering=to whisper is to speak quietly, not to say something untrue=whisper 是小声说话，不是说假话|tell a lie · lie to someone|*lying* also means lying down: *lie, lay, lain*|*lie* 也有“躺”的意思，过去式 *lay*，过去分词 *lain*
-      false|true or not true;a name that wasn't his real one;stories online you shouldn't believe|false means not true; accurate means correct|false 是假的、错误的；accurate 是准确的|accurate=accurate means correct and exact, the opposite of not true=accurate 是正确准确，和不真实相反;certain=certain means sure, not untrue=certain 是确定，不是不真实|true or false · false information|*false* can mean wrong, *fake* means made to look real|*false* 指错误、不真实，*fake* 指仿造的
       rumor|news passed on that may not be true;stories you should check;a story passed from person to person|a rumor may not be true; a fact is true|rumor 是谣言；fact 是事实|fact/facts=a fact is known to be true, not a story that may not be=fact 是确定为真的，不是可能不真实的说法;opinion/opinions=an opinion is what one person thinks, not a story people pass around=opinion 是一个人的想法，不是人们传来传去的说法|spread a rumor · a rumor that|British spelling *rumour*|英式拼写 *rumour*
       fake|a diamond that is not real;a photo changed on a computer;money printed at home|fake means made to look real; accurate means correct|fake 是假的、赝品；accurate 是准确的|accurate=accurate means correct and exact, not made to look real=accurate 是准确，不是仿造的;certain=certain means sure, not not real=certain 是确定，不是不真的;fact=a fact is something true, not a thing made to look real=fact 是事实，不是仿造品;source=a source is where information comes from, not a thing made to look real=source 是信息来源，不是仿造品|fake money · fake news|*fake* can also be a verb: to fake an illness|*fake* 也能当动词：to fake an illness
       source|who wrote a story and where it came from;fruit for vitamins;people who told a reporter the story|a source is where something comes from; a rumor is a story that may be untrue|source 是来源；rumor 是谣言|rumor/rumors=a rumor is a story that may not be true, not where information comes from=rumor 是可能不真实的说法，不是信息来源;lie/lies=a lie is something untrue, not where information comes from=lie 是假话，不是信息来源|check the source · a good source of|*source* sounds like *sauce* in British English|英式英语里 *source* 和 *sauce* 读音相同
       evidence|fingerprints or a video about a car;water found on Mars;fingerprints the police look for|evidence is facts that show something is true; an opinion is what someone thinks|evidence 是证据；opinion 是观点|opinion=an opinion is what someone thinks, not facts that show something is true=opinion 是想法，不是证明真相的事实;rumor=a rumor is a story that may not be true, not something that shows the truth=rumor 是可能不真实的说法，不能证明真相|no evidence · evidence of|no plural: *a piece of evidence*|没有复数：*a piece of evidence*
-      trust|secrets told to a best friend;believing what you read online;believing a doctor|to trust is to believe someone is honest; to prove is to show something is true|trust 是信任；prove 是证明|prove/proved=to prove is to show that something is true, not to believe someone is honest=prove 是证明，不是相信别人诚实;claim/claimed=to claim is to say something is true, not to believe someone=claim 是声称，不是相信别人|trust someone · trust your doctor|noun too: *trust* between friends|也可作名词：朋友之间的 *trust*
       accurate|information correct in every detail;a report's picture correct in every way;a watch never a second wrong|accurate means correct and exact; false means not true|accurate 是准确的；false 是错误的|false=false means not true, the opposite of correct=false 是不对，和正确相反;obvious=obvious means easy to see, not correct and exact=obvious 是明显，不是准确|accurate information · very accurate|double c: *ac-cu-rate*|双写 c：*ac-cu-rate*
       claim|ten languages he can't show;a healthy drink without any evidence;a ghost with no evidence|to claim is to say something is true without showing it; to prove is to show it|claim 是声称；prove 是证明|prove/proves/proved=to prove is to show something is true, which he cannot do=prove 是拿出证明，而他做不到;trust/trusts/trusted=to trust is to believe someone, not to say something without evidence=trust 是相信别人，不是没有证据地声称;truth=the truth is the real facts, not something said without evidence=truth 是真实情况，不是没有证据的说法|claim that · make a claim|*claim* also means to ask for money you are owed|*claim* 也指索要应得的钱
-      prove|being at home and showing it;photos that showed he was there;many tests about smoking|to prove is to show something is true; to claim is to say it without showing it|prove 是证明；claim 是声称|claim/claimed=to claim is to say something without showing it, not to show it with photos or tests=claim 是只说不证明，不是用照片或实验证明;trust/trusted=to trust is to believe someone, not to show that something is true=trust 是相信，不是证明|prove that · prove it|noun *proof*|名词 *proof*
+      declare|a country and its independence;a judge and a free man;the winner of a contest|to declare is to say something officially; to rescue is to save someone|declare 是宣布；rescue 是营救|rescue/rescued=to rescue is to save someone from danger, not to say something officially=rescue 是营救，不是正式宣布;retire/retired=to retire is to stop working, and it does not take a winner or a free man after it=retire 是退休，后面不能接获胜者或获释的人|declare war · declare the winner|*declare* ends in -are, like *care*|*declare* 以 -are 结尾，和 *care* 一样
+      regard|her as a best friend;the best player on the team;an old tree and a village|to regard as is to think of in a certain way; to rescue is to save|regard 是看作；rescue 是营救|rescue/rescued=to rescue is to save someone, and it does not go with *as* like this=rescue 是营救，不这样和 *as* 连用;retire/retired=to retire is to stop working, not to think of someone in a certain way=retire 是退休，不是把某人看作什么|regard as · be regarded as|*regard* goes with *as*: regard her *as* a friend|*regard* 后接 *as*：regard her *as* a friend
+      concern|the air in a city;being late;a boy and his dog|a concern is a worry; a deadline is the last day to finish something|concern 是担心；deadline 是截止日期|deadline=a deadline is the last day to finish, not a worry that grows about the air=deadline 是截止日期，不是对空气的担忧;semester=a semester is half a school year, not a worry about being late=semester 是学期，不是怕迟到的担心;rescue/rescues=to rescue is to save someone, but a story does not save a boy and his dog=rescue 是营救，故事不会救人;retire/retires=to retire is to stop working, not what a story is about=retire 是退休，不是故事讲的内容|a concern about · be concerned about|*concerned about* means worried about|*concerned about* 意为担心
     `,
   },
 });
@@ -630,12 +606,12 @@ const communicating = vocabularyTopic({
   id: "b1-words-communicating",
   title: t("Communicating", "交流"),
   summary: t(
-    "Informing, mentioning and expressing; responding and responses; debates; interrupting and whispering; suggesting and suggestions; warning and advising; speeches.",
-    "通知、提到和表达；回应和答复；辩论；打断和低声说；建议和提议；警告和劝告；演讲。",
+    "Informing, responding and responses; debates; interrupting and whispering; suggestions; requesting and referring.",
+    "通知、回应和答复；辩论；打断和低声说；建议；请求和提到。",
   ),
   intro: t(
-    "In a class **debate**, one student gave a **speech**, another kept **interrupting**, and the teacher **suggested** a better way to **respond**. These words help you talk about how people share ideas and feelings.",
-    "在一场班级 **debate**（辩论）中，一个学生做了 **speech**（演讲），另一个总是 **interrupting**（打断），老师 **suggested**（建议）了更好的 **respond**（回应）方式。这些词帮你谈论人们怎样交流想法和感受。",
+    "In a class **debate**, one student kept **interrupting**, another **whispered** a **suggestion**, and the teacher **requested** that everyone **respond** politely. These words help you talk about how people share ideas and feelings.",
+    "在一场班级 **debate**（辩论）中，一个学生总是 **interrupting**（打断），另一个 **whispered**（低声说）了一条 **suggestion**（建议），老师 **requested**（要求）大家礼貌地 **respond**（回应）。这些词帮你谈论人们怎样交流想法和感受。",
   ),
   prerequisites: ["a2-words-communication"],
   words: [
@@ -645,20 +621,6 @@ const communicating = vocabularyTopic({
       "通知；告知",
       "Please {inform} us in writing if you change your address. | We were {informed} by letter that our new passports were ready.|warned asked | The letter {informs} parents of the date and time of the school trip.|warns asks",
       "warn ask",
-    ),
-    word(
-      "mention mentions mentioned mentioning",
-      "to talk or write about something in a few words",
-      "提到",
-      "Did she {mention} her new job when she talked to you, even in a few words? | He {mentioned}, in just a few words, that he was tired.|hid forgot | Don't {mention} the party or even say its name. It's a surprise.",
-      "hide forget",
-    ),
-    word(
-      "express expresses expressed expressing",
-      "to show a feeling or an opinion in words or actions",
-      "表达",
-      "She {expresses} her feelings through music, showing everyone how she feels.|hides forgets | It's hard to {express} in words how happy I am. | Many people {expressed} their anger about the decision by writing letters.|hid forgot",
-      "hide forget",
     ),
     word(
       "respond responds responded responding",
@@ -696,13 +658,6 @@ const communicating = vocabularyTopic({
       "shout sing",
     ),
     word(
-      "suggest suggests suggested suggesting",
-      "to give an idea for someone to think about",
-      "建议；提议",
-      "I {suggest} that we take the train, but it's only an idea. | My friend {suggested} a good restaurant for us to think about.|ordered forgot | What do you {suggest}? Give me an idea.",
-      "order forget",
-    ),
-    word(
       "suggestion suggestions",
       "an idea that someone gives for others to think about",
       "建议",
@@ -710,56 +665,45 @@ const communicating = vocabularyTopic({
       "response question",
     ),
     word(
-      "warn warns warned warning",
-      "to tell someone about a danger",
-      "警告",
-      "I {warned} you that the ice was thin and dangerous, but you didn't listen!|promised taught | The red sign {warns} drivers that the bend ahead is dangerous.|promises teaches | They {warned} us that the river was dangerous for swimming.|promised taught",
-      "promise teach",
+      "request requests requested requesting",
+      "to ask for something politely; a polite act of asking",
+      "请求；要求",
+      "You can {request} a window seat when you book the flight. | Visitors are {requested} to stay quiet in the library.|interrupted whispered | The hotel sent breakfast to our room at our {request}.|debate whisper",
+      "interrupt whisper",
     ),
     word(
-      "advise advises advised advising",
-      "to tell someone what you think they should do",
-      "劝告；建议",
-      "The doctor {advised} me to rest for a week because it would be best for me.|invited taught | I'd {advise} you to book early, because tickets sell out. | My teacher {advises} us to read every day, because she thinks it's best.|invites teaches",
-      "invite teach",
-    ),
-    word(
-      "speech speeches",
-      "a formal talk to a group of people; the ability to speak",
-      "演讲；言语",
-      "The head teacher gave her {speech} to the whole school in the hall at the start of the year. | She was nervous before her {speech} in front of five hundred people. | The mayor's {speeches}, which he gives to big crowds, are always short.|lessons interviews",
-      "lesson interview",
+      "refer refers referred referring",
+      "to talk about or mean someone or something; to look at something for information",
+      "提到；指的是；参考",
+      'When I said "the boss", I was {referring} to our teacher.|informing debating | Please {refer} to page ten for the map. | The word "it" in line two {refers} to the cat.|interrupts responds',
+      "interrupt respond",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Whisper* and *shout* are opposites: you *whisper* very quietly so that few people hear, and you *shout* very loudly. Look for words like *quietly*, *so nobody could hear* or *don't wake the baby*.",
-        "*whisper* 和 *shout* 意思相反：*whisper* 是很小声地说，只有很少人听得到，*shout* 是大声喊。留意句中的 *quietly*、*so nobody could hear* 或 *don't wake the baby*。",
+        "*Respond* and *refer* go with *to*: *respond to a letter*, *refer to page ten*. *Inform* goes with a person and *of* or *about*. Look at the small word after the gap.",
+        "*respond* 和 *refer* 搭配 *to*：*respond to a letter*、*refer to page ten*。*inform* 后接人，再接 *of* 或 *about*。看空格后的小词。",
       ),
       meaning: t(
-        "*Response* and *suggestion* are both things you say, but a *response* is an answer to something, and a *suggestion* is a new idea for others to think about. Check whether the meaning answers or offers an idea.",
-        "*response* 和 *suggestion* 都是说出来的话，但 *response* 是对某事的回答，*suggestion* 是提给别人考虑的新想法。看清释义是在回答，还是在提想法。",
+        "A *response* is an answer to something, and a *suggestion* is a new idea for others to think about. To *request* is to ask politely, and to *whisper* is to speak very quietly.",
+        "*response* 是对某事的回答，*suggestion* 是提给别人考虑的新想法。*request* 是礼貌地请求，*whisper* 是很小声地说。",
       ),
       spell: t(
-        "*Advise* with s is the verb and *advice* with c is the noun: I *advise* you; that's good *advice*.",
-        "带 s 的 *advise* 是动词，带 c 的 *advice* 是名词：I *advise* you；that's good *advice*。",
+        "*Interrupt* has double r: in · ter · rupt. *Refer* doubles its r before -ed and -ing: *referred*.",
+        "*interrupt* 的 r 双写：in · ter · rupt。*refer* 加 -ed、-ing 时 r 双写：*referred*。",
       ),
     },
     notes: `
       inform|a change of address in writing;a letter saying passports were ready;the date and time of a school trip|to inform is to tell someone facts, often officially; to warn is to tell about a danger|inform 是通知；warn 是警告|warn/warned/warns=to warn is to tell someone about a danger, and here there is no danger=warn 是提醒危险，这里没有危险;ask/asked/asks=to ask is to want an answer from someone, not to give them facts=ask 是向人要答案，不是告诉对方事实|inform someone of · keep someone informed|noun *information*|名词 *information*
-      mention|a new job said in a few words;being tired said briefly;a party whose name you shouldn't say|to mention is to talk about something in a few words; to hide is to keep it secret|mention 是提到；hide 是隐瞒|hide/hid=to hide is to keep something secret, not to talk about it=hide 是藏起来不说，不是提到;forget/forgot=to forget is not to remember, not to talk about something briefly=forget 是忘记，不是简单提一下|mention that · don't mention it|*Don't mention it* is a polite answer to *thank you*|*Don't mention it* 是回答“谢谢”的客气话
-      express|feelings shown through music;how happy I am in words;anger shown by writing letters|to express is to show a feeling or an opinion; to hide is to keep it inside|express 是表达；hide 是隐藏|hide/hides/hid=to hide is to keep a feeling inside where nobody can see, not to show it=hide 是把感受藏起来，不是表现出来;forget/forgets/forgot=to forget is not to remember, not to show a feeling=forget 是忘记，不是表达感受|express your feelings · express an opinion|noun *expression*|名词 *expression*
       respond|a message still waiting for an answer;what she said back;a letter in a day about a complaint|to respond is to answer or react; to listen is only to hear|respond 是回应；listen 是听|listen/listened=to listen is only to hear, not to answer=listen 只是听，不是回答;agree/agreed=to agree is to have the same opinion, not to answer=agree 是意见相同，不是回答|respond to · respond quickly|use *to*: respond to a message|用 *to*：respond to a message
       response|an answer to my email;a smile when I asked;hundreds answering a survey|a response is an answer; a suggestion is a new idea|response 是回应；suggestion 是建议|suggestion/suggestions=a suggestion is an idea for others to think about, not an answer to what you asked=suggestion 是供人考虑的想法，不是对问题的回答;question/questions=a question asks for an answer and is not the answer=question 是提问，不是回答|in response to · get a response|noun of *respond*|是 *respond* 的名词
       debate|two teams with different opinions;people arguing for and against;arguing better than the other side|a debate is a discussion with different opinions; a speech is one person talking|debate 是辩论；speech 是演讲|response/responses=a response is an answer, not people giving different opinions=response 是回答，不是双方各执一词;speech/speeches=a speech is one person talking to a group, not two sides arguing=speech 是一个人对大家讲话，不是两方辩论|have a debate · a lot of debate|*debate* can be a verb: to debate a question|*debate* 也能当动词：to debate a question
       interrupt|talking before I finish;a phone call while you're speaking;a teacher who couldn't finish|to interrupt is to start talking while someone else is; to listen is to hear them|interrupt 是打断；listen 是听|whisper/whispering=to whisper is to speak quietly, which does not stop someone finishing=whisper 是小声说话，不会让人说不完;listen/listening=to listen is to hear someone, not to stop them talking=listen 是听人说，不是打断|don't interrupt · sorry to interrupt|double r: *in-ter-rupt*|双写 r：*in-ter-rupt*
       whisper|not waking the baby;quiet talk to a friend in class;an answer the teacher couldn't hear|to whisper is to speak very quietly; to shout is to speak very loudly|whisper 是低声说；shout 是大喊|shout/shouted/shouting=to shout is to speak very loudly, not quietly=shout 是大声喊，不是小声说;sing/sang/singing=to sing is to make music with your voice, not to speak quietly=sing 是唱歌，不是小声说话|whisper to someone · in a whisper|the h is silent: *WIS-per*|h 不发音：*WIS-per*
-      suggest|taking the train as only an idea;a restaurant to think about;an idea someone gives|to suggest is to give an idea; to order is to say someone must do it|suggest 是建议；order 是命令|order/ordered=to order is to tell someone they must do something, not to give an idea to think about=order 是命令必须做，不是提出供考虑的想法;forget/forgot=to forget is not to remember, not to give an idea=forget 是忘记，不是提出想法|suggest that · suggest a place|*suggest that we go*, not *suggest us to go*|说 *suggest that we go*，不说 *suggest us to go*
       suggestion|going to the beach;ideas for the party;an idea to do|a suggestion is an idea for others; a response is an answer|suggestion 是建议；response 是回应|response/responses=a response is an answer, not an idea for others to think about=response 是回答，不是供人考虑的想法;question/questions=a question asks something and does not give an idea=question 是提问，不是提出想法|make a suggestion · a good suggestion|*make* a suggestion, not *do* a suggestion|说 *make* a suggestion，不说 *do*
-      warn|thin and dangerous ice;a dangerous bend ahead;a river dangerous for swimming|to warn is to tell someone about a danger; to promise is to say you will surely do something|warn 是警告；promise 是承诺|promise/promised/promises=to promise is to say you will surely do something, not to tell someone about a danger=promise 是保证会做某事，不是提醒危险;teach/taught/teaches=to teach is to give lessons, not to tell someone about a danger just before it happens=teach 是上课教东西，不是在危险前提醒|warn someone about · a warning sign|noun *warning*|名词 *warning*
-      advise|resting for a week as best;booking early before tickets sell out;reading every day as best|to advise is to say what someone should do; to invite is to ask someone to come|advise 是劝告；invite 是邀请|invite/invited/invites=to invite is to ask someone to come to an event, not to tell them what they should do=invite 是请人来参加活动，不是告诉他该怎么做;teach/taught/teaches=to teach is to give lessons, not to say what you think is best=teach 是上课教东西，不是说你觉得怎样最好|advise someone to · I'd advise you|noun *advice*, with c|名词 *advice*，用 c
-      speech|a talk to the whole school in the hall;five hundred people listening;talks to big crowds|a speech is a formal talk to a group; a lesson is teaching in a class|speech 是演讲；lesson 是课|lesson/lessons=a lesson is teaching in a class, not a formal talk to a big crowd=lesson 是课堂上课，不是对一大群人的正式讲话;interview/interviews=an interview is questions and answers between a few people, not one person talking to a big group=interview 是几个人之间的问答，不是一个人对一大群人讲话|give a speech · make a speech|*speech* also means the power to speak|*speech* 也指说话的能力
+      request|a window seat on a flight;quiet in a library;breakfast sent to a room|to request is to ask for something politely; to interrupt is to stop someone while they speak|request 是请求；interrupt 是打断|interrupt/interrupted=to interrupt is to stop someone while they are speaking, not to ask for a seat or for quiet=interrupt 是打断别人，不是要求座位或安静;whisper/whispered=to whisper is to speak very quietly, not to ask politely for something=whisper 是低声说话，不是礼貌地请求;debate=a debate is a talk where people argue, and a hotel does not send breakfast because of one=debate 是辩论，酒店不会因为辩论送早餐|at your request · request a seat|*request* has qu: re · quest|*request* 里有 qu：re · quest
+      refer|the boss meaning the teacher;a map on page ten;a word that means the cat|to refer to is to mean or talk about something; to respond is to answer|refer 是指的是；respond 是回应|inform/informing=to inform is to tell someone something, and it does not go with *to* like this=inform 是告知，不这样和 *to* 连用;debate/debating=to debate is to argue about something, not to mean someone with a word=debate 是辩论，不是用一个词指某人;interrupt/interrupts=to interrupt is to stop someone speaking, not to look at a page or to mean a word=interrupt 是打断，不是翻看某页或指某个词;respond/responds=to respond is to answer, but a page is not something you answer=respond 是回答，可书页不是回答的对象|refer to · refer to page ten|double r before -ed and -ing: *referred*, *referring*|加 -ed、-ing 时 r 双写：*referred*、*referring*
     `,
   },
 });

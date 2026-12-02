@@ -12,22 +12,15 @@ const schoolLife = vocabularyTopic({
   id: "b1-words-school-life",
   title: t("School Life", "校园生活"),
   summary: t(
-    "Education, semesters and terms; grades, marks and exams; passing and revising; assignments, essays, presentations and deadlines.",
-    "教育、学期；成绩、分数和考试；通过和复习；作业、短文、演示和截止日期。",
+    "Semesters and revising; assignments, essays and presentations; deadlines; sections, sheets and posters.",
+    "学期和复习；作业、论文和展示；截止日期；部分、纸张和海报。",
   ),
   intro: t(
-    "This **semester** I have an **essay** to write, a **presentation** to give and an **exam** in June, and each one has a strict **deadline**. These words help you talk about the work, the tests and the calendar of school and university.",
-    "这个 **semester**（学期）我要写一篇 **essay**（论文），做一次 **presentation**（展示），六月还有一场 **exam**（考试），每一项都有严格的 **deadline**（截止日期）。这些词帮你谈论学校和大学里的作业、考试和日程。",
+    "This **semester** I have an **essay**, a **presentation** with a **poster**, and an **assignment** with a **deadline** on Friday, so I need to **revise** every evening. These words help you talk about school and university life.",
+    "这个 **semester**（学期）我有一篇 **essay**（论文）、一次配 **poster**（海报）的 **presentation**（展示），还有一份周五 **deadline**（截止）的 **assignment**（作业），所以每晚都得 **revise**（复习）。这些词帮你谈论中学和大学生活。",
   ),
   prerequisites: ["a1-words-schoolwork"],
   words: [
-    word(
-      "education",
-      "the teaching and learning that happens at school and university",
-      "教育",
-      "Years of good {education} at school and university help you find a good job. | In many countries, children get free {education} at school until they are eighteen. | She went to the USA for her university {education}.",
-      "homework knowledge",
-    ),
     word(
       "semester semesters",
       "one of the two parts of a school or university year",
@@ -35,44 +28,6 @@ const schoolLife = vocabularyTopic({
       "The spring {semester}, the second half of the university year, starts in February. | I'm taking four classes this {semester}. | Our university year is split into two {semesters}.|deadlines exams",
       "deadline exam",
       "term",
-    ),
-    word(
-      "term terms",
-      "one of the parts of the school year, often three",
-      "（一年三段的）学期",
-      "The summer {term}, with twelve weeks of lessons, ends in July. | We have exams at the end of every {term}. | A British school year is split into three {terms}.|exams deadlines",
-      "exam deadline",
-      "semester",
-    ),
-    word(
-      "grade grades",
-      "a letter or number that shows how good a piece of work is; a year at school",
-      "成绩；年级",
-      "She got a good {grade}, an A, in math. | My brother is in the fifth {grade}. | You need good {grades}, mostly A's, to go to that university.|deadlines presentations",
-      "deadline presentation",
-      "mark",
-    ),
-    word(
-      "exam exams",
-      "an important test of what you know",
-      "考试",
-      "I have a history {exam} in the big hall tomorrow, with two hours to answer the questions. | Did you pass all your {exams}?|essays grades | We can't use our phones during the {exam}.",
-      "essay grade",
-    ),
-    word(
-      "mark marks",
-      "a number or letter given for a piece of school work",
-      "分数",
-      "I got full {marks} on the spelling test.|terms essays | What {mark} did you get for your essay? | The pass {mark} is sixty.",
-      "term essay",
-      "grade",
-    ),
-    word(
-      "pass passes passed passing",
-      "to be successful in an exam or test",
-      "通过（考试）",
-      "If you study hard, you'll {pass} the exam. | Only half of the class {passed} the driving test and got their licenses.|failed revised | You {passed} with a grade of A.|failed revised",
-      "fail revise",
     ),
     word(
       "revise revises revised revising",
@@ -109,35 +64,53 @@ const schoolLife = vocabularyTopic({
       "The {deadline} for the essay is next Monday. | I always hand in my essays a day before the {deadline}, never late. | If you hand in your essay after the {deadline}, you'll lose marks.",
       "semester exam",
     ),
+    word(
+      "section sections",
+      "one part of something",
+      "部分；（报纸、图书馆等的）区",
+      "The test has three {sections}: reading, writing and listening.|deadlines semesters | You can find cookbooks in the food {section} of the library. | Read the first {section} of the chapter for homework.",
+      "deadline semester",
+    ),
+    word(
+      "sheet sheets",
+      "a flat, thin piece of paper; a large cloth put on a bed",
+      "（一张）纸；床单",
+      "Write your name at the top of the {sheet}. | Each student got a {sheet} of paper and a pencil. | I put clean {sheets} on the bed.|essays deadlines",
+      "deadline semester",
+    ),
+    word(
+      "poster posters",
+      "a large printed picture or notice that you put on a wall",
+      "海报；招贴",
+      "She has a {poster} of her favorite band on her bedroom wall. | We made a {poster} to tell everyone about the school fair. | There's a {poster} on the door with the times of the show.",
+      "semester deadline",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Semester* and *term* both name parts of a school year, but a *semester* is one of two halves, often at university, and a *term* is one of three parts in a British school. Count the parts the sentence gives.",
-        "*semester* 和 *term* 都是学年的一部分，但 *semester* 是两个学期之一，多用于大学；*term* 是英国学校三个学期之一。数一数句子里说的学年分几段。",
+        "You *write* an *essay*, *give* a *presentation*, *meet* a *deadline* and *revise for* a test. Look at the verb before the gap.",
+        "说 *write* an *essay*、*give* a *presentation*、*meet* a *deadline*、*revise for* 考试。看空格前的动词。",
       ),
       meaning: t(
-        "*Revise* in school English is not to change a text: it means to study again what you learned before an exam. Check whether the meaning is about studying for a test.",
-        "学校英语里的 *revise* 不是修改文章，而是考试前把学过的内容再学一遍。看清释义是不是在说为考试复习。",
+        "A *deadline* is the last day to finish something, and a *semester* is half of a school year. An *assignment* is any work you are given, and an *essay* is a piece of writing on one subject.",
+        "*deadline* 是最后期限，*semester* 是半个学年。*assignment* 是布置的任何作业，*essay* 是就一个题目写的文章。",
       ),
       spell: t(
-        "*Assignment* keeps a silent g from *assign*: as-**sign**-ment. *Semester* has e three times, s-e-m-e-s-t-e-r, with no a.",
-        "*assignment* 保留了 *assign* 里不发音的 g：as-**sign**-ment。*semester* 里没有 a，三个元音都是 e。",
+        "*Assignment* has a silent g: as · sign · ment. *Revise* ends in -ise in both British and American English.",
+        "*assignment* 里的 g 不发音：as · sign · ment。*revise* 在英美英语里都以 -ise 结尾。",
       ),
     },
     notes: `
-      education|school and university that help you find a job;free schooling until eighteen;university in the USA|education is all the teaching and learning at school; knowledge is what you know|education 是学校的教与学；knowledge 是所知道的东西|homework=homework is the work you do at home for one lesson, not years of teaching at school and university=homework 是为某节课在家做的作业，不是学校和大学多年的教育;knowledge=knowledge is what you know, not the teaching you get at school=knowledge 是知道的东西，不是在学校接受的教学|ed · u · ca · tion|-tion at the end, and d said like j: *ej-oo-KAY-shun*|结尾 -tion；d 读作 j
       semester|the second half of the university year;four classes;a year split into two parts|a semester is one of two halves of the year; a term is often one of three|semester 是一学年的两段之一；term 常是三段之一|deadline/deadlines=deadline is the last day to hand in work, not months of classes=deadline 是交作业的最后期限，不是几个月的课程;exam/exams=exam is one test on one day, not a long part of the school year=exam 是某天的一场考试，不是学年中的一大段|se · mes · ter|three e's and no a|三个元音都是 e，没有 a
-      term|twelve weeks of lessons in summer;exams at the end of each one;three parts of a British school year|a term is one of the parts of the school year; an exam is one test|term 是学年中的一个学期；exam 是一次考试|exam/exams=exam is one test, not weeks of lessons in a school year=exam 是一次考试，不是学年中几周的课;deadline/deadlines=deadline is the last day to finish work, not a part of the school year=deadline 是完成作业的最后一天，不是学年的一部分|term|the summer term · the end of term · three terms a year|at the end of term 常不加 the
-      grade|an A in math;the fifth year at school;mostly A's for university|a grade is a letter or number for how good work is; a presentation is a talk|grade 是成绩等级；presentation 是展示讲解|deadline/deadlines=deadline is the last day to hand in work, not the letter that shows how good it was=deadline 是交作业的最后一天，不是表示好坏的字母;presentation/presentations=presentation is a talk you give, not a letter or number you get=presentation 是你做的讲解，不是你得到的字母或分数|grade|get a good grade · be in the fifth grade|in the fifth grade 也表示“五年级”
-      exam|two hours in the big hall to answer questions;passing all of them;no phones allowed|an exam is an important test; an essay is a piece of writing you do at home|exam 是重要的考试；essay 是写的文章|essay/essays=essay is a piece of writing about a subject, not a test of questions you pass or fail=essay 是就某个话题写的文章，不是要通过的一套试题;grade/grades=grade is the letter you get for your work, not the test itself=grade 是得到的成绩，不是考试本身|ex · am|take an exam · pass an exam · fail an exam|take an exam 是参加考试，pass 是通过
-      mark|full points on a spelling test;a score for an essay;sixty to pass|a mark is the number you get for work; a term is a part of the year|mark 是得的分数；term 是学期|term/terms=term is a part of the school year, not a number given for work=term 是学年的一段，不是给作业打的分;essay/essays=essay is the writing you hand in, not the number you get for it=essay 是交的文章，不是得到的分数|mark|full marks · get a mark for… · the pass mark|full marks 用复数
-      pass|studying hard for the exam;a driving test that gave licenses;a grade of A|to pass is to be successful in a test; to fail is to not be successful|pass 是考试通过；fail 是不及格|fail/failed=fail means to not be successful in a test, the opposite of getting through with a good result=fail 是没通过，正好和顺利通过相反;revise/revised=revise means to study before a test, not to get through it=revise 是考前复习，不是通过考试|pass|pass an exam, with no *in*; *pass* is also to go past something|pass an exam，不加 in
       revise|a chemistry exam;two weeks of evening study before the test;the library after school|to revise is to study again before an exam; to pass is to be successful in it|revise 是复习；pass 是通过|pass/passed=pass means to be successful in an exam, not to study for it again and again=pass 是考试通过，不是一遍遍复习;submit/submitted=submit means to hand in your work, not to study what you learned before=submit 是交作业，不是复习学过的内容|re · vise|revise for an exam, with *for*|revise for…，用 for
       assignment|reading to do at home this week;history writing due tomorrow;work handed in by Friday|an assignment is work a teacher gives you to do; an exam is a test you take|assignment 是老师布置的作业；exam 是要参加的考试|exam/exams=exam is a test you sit in a hall, not work you do at home and hand in=exam 是在考场参加的考试，不是在家做完交上去的作业;grade/grades=grade is the letter you get for work, not the work itself=grade 是作业得的成绩，不是作业本身|as · sign · ment|silent g from *assign*|保留 *assign* 里不发音的 g
       essay|300 words about your hometown;ten pages of careful writing on climate change;writing for an English class|an essay is a piece of writing; a presentation is a talk you give|essay 是写的文章；presentation 是讲的展示|presentation/presentations=presentation is a talk you give to a group, not a piece of writing=presentation 是对一群人做的讲解，不是一篇文章;exam/exams=exam is a test you take, not writing you plan and finish at home=exam 是参加的考试，不是在家写完的文章|es · say|double s; *essay on* or *essay about* a subject|双写 s；essay on/about 某话题
       presentation|a project talk to classmates by each student;photos and a map about Italy;five minutes for each student|a presentation is a talk a student gives with things to show; a lesson is a teacher teaching a class|presentation 是学生展示讲解；lesson 是老师上的课|lesson/lessons=lesson is a time when a teacher teaches the class, not a talk each student gives=lesson 是老师给全班上课，不是每个学生做的讲解;deadline/deadlines=deadline is the last day to finish work, not a talk you give=deadline 是完成作业的最后一天，不是你做的讲解|pres · en · ta · tion|give a presentation · make a presentation|give a presentation，不说 do a presentation
       deadline|an essay due next Monday;essays never handed in late;marks lost for late work|a deadline is the last day to finish work; an exam is a test on a day|deadline 是最后期限；exam 是某天的考试|semester=semester is half of a university year, not the last day to hand in work=semester 是半个学年，不是交作业的最后一天;exam=exam is a test you sit, not the last moment to hand in work=exam 是参加的考试，不是交作业的最后时刻|dead · line|miss a deadline · meet a deadline|meet a deadline 是按时完成
+      section|reading, writing and listening;cookbooks in a library;the start of a chapter|a section is one part of something; a deadline is the last time to finish something|section 是部分；deadline 是截止时间|deadline/deadlines=a deadline is the last day to finish, not a part of a test or a book=deadline 是截止日期，不是试卷或书的一部分;semester/semesters=a semester is half of a school year, not a part of a library or a chapter=semester 是学期，不是图书馆或章节的一部分|the first section · the food section|*section* ends in -tion: sec · tion|*section* 以 -tion 结尾：sec · tion
+      sheet|a name at the top;paper and a pencil;clean cloth on a bed|a sheet is a flat piece of paper or a cloth for a bed; an essay is a piece of writing|sheet 是一张纸或床单；essay 是文章|deadline=a deadline is the last day to finish something, not a piece of paper you write on=deadline 是截止日期，不是可以写字的纸;semester=a semester is half a school year, not paper given out with a pencil=semester 是学期，不是和铅笔一起发的纸;essay/essays=an essay is writing on a subject, and it does not go on a bed=essay 是文章，不会铺在床上|a sheet of paper · clean sheets|*sheet* has ee, *seat* has ea, and they sound different|*sheet* 是 ee，*seat* 是 ea，读音也不同
+      poster|a band on a bedroom wall;telling everyone about a fair;show times on a door|a poster is a big picture or notice on a wall; a semester is half a school year|poster 是海报；semester 是学期|semester=a semester is half a school year, not a picture you put on a wall=semester 是学期，不是贴在墙上的画;deadline=a deadline is the last day to finish, not a notice on a door=deadline 是截止日期，不是门上的告示|put up a poster · a poster of|*poster* comes from *post*, to put up a notice|*poster* 来自 *post*，张贴
     `,
   },
 });
@@ -146,22 +119,15 @@ const learning = vocabularyTopic({
   id: "b1-words-learning",
   title: t("How We Learn", "我们怎样学习"),
   summary: t(
-    "Knowledge and memory; memorizing, concentrating and focusing; progress, improvements and effort; methods, attention, explanations and ability.",
-    "知识和记忆；背诵、集中注意力；进步、改进和努力；方法、注意力、解释和能力。",
+    "Memory and memorizing; concentrating; improvements and explanations; details, summaries and processes; solutions.",
+    "记忆和背诵；集中注意力；改进和解释；细节、摘要和过程；解决办法。",
   ),
   intro: t(
-    "To make real **progress**, you need **effort**, good **attention** in class and a **method** that helps your **memory**. These words help you talk about how you learn and how you get better.",
-    "想取得真正的 **progress**（进步），你需要 **effort**（努力）、课上的 **attention**（注意力），还要有帮助 **memory**（记忆）的 **method**（方法）。这些词帮你谈论怎样学习、怎样进步。",
+    "Learning is a slow **process**: you **concentrate**, **memorize** the key **details**, write a short **summary**, and look for a **solution** when you are stuck. These words help you talk about how you learn and how you get better.",
+    "学习是一个缓慢的 **process**（过程）：你要 **concentrate**（集中注意力），**memorize**（记住）关键的 **details**（细节），写一段简短的 **summary**（摘要），卡住时去找 **solution**（解决办法）。这些词帮你谈论怎样学习、怎样进步。",
   ),
   prerequisites: ["b1-words-school-life"],
   words: [
-    word(
-      "knowledge",
-      "what you know about something",
-      "知识",
-      "He has a lot of {knowledge} about old cars. | Reading is a great way to get {knowledge}. | My {knowledge} of Spanish is small: I know only a few words.",
-      "memory method",
-    ),
     word(
       "memory memories",
       "the ability to remember things; something you remember",
@@ -185,48 +151,12 @@ const learning = vocabularyTopic({
       "focus",
     ),
     word(
-      "focus focuses focused focusing",
-      "to give your attention to one thing; the main thing you look at",
-      "集中；焦点",
-      "Today's lesson will {focus} only on the past simple, not on other tenses. | Put your phone away and {focus} on the lesson. | The main {focus} of this book is family life: almost every page is about it.|method mistake",
-      "agree depend",
-      "concentrate",
-    ),
-    word(
-      "progress",
-      "the act of getting better or nearer to a goal",
-      "进步；进展",
-      "Your English is getting better. You're making good {progress}. | The doctor is happy with his {progress} after the operation: he is getting stronger every day. | We've made a lot of {progress} on the project this week, and it's almost finished.",
-      "effort method",
-    ),
-    word(
       "improvement improvements",
       "a change that makes something better",
       "改进；进步",
       "There has been a big {improvement} in your writing this term: it's much better now. | The new library is a great {improvement} on the old one. | We made some {improvements} to the essay, so it was better when we handed it in.|efforts mistakes",
       "effort mistake",
       "progress",
-    ),
-    word(
-      "effort efforts",
-      "hard work to do something",
-      "努力",
-      "Learning a language takes years of time and {effort}: you have to work hard every day. | She made a big {effort} to arrive on time. | Thank you for all the {effort} you put into this hard work.",
-      "attention ability",
-    ),
-    word(
-      "method methods",
-      "a way of doing something",
-      "方法",
-      "What's the best {method} for learning new words? | Our teacher uses a new {method} to teach reading. | There are many {methods} of cooking rice: boiling, steaming and frying.|efforts abilities",
-      "effort ability",
-    ),
-    word(
-      "attention",
-      "the act of watching, listening or thinking about something carefully",
-      "注意；注意力",
-      "Please pay {attention}. This is important. | The children listened with great {attention}, watching every move the teacher made. | The loud music got everyone's {attention}.",
-      "effort memory",
     ),
     word(
       "explanation explanations",
@@ -236,41 +166,59 @@ const learning = vocabularyTopic({
       "method knowledge",
     ),
     word(
-      "ability abilities",
-      "the power or skill to do something",
-      "能力",
-      "She has the {ability} to learn languages very quickly. | The test checks your {ability} to read and write. | Dogs have an amazing {ability} to find lost people.",
-      "effort attention",
+      "detail details",
+      "a small fact or part of something",
+      "细节",
+      "Tell me every {detail} of your trip! | The map shows the streets in great {detail}. | Read the question carefully: don't miss any important {details}.|methods abilities",
+      "method ability",
+    ),
+    word(
+      "summary summaries",
+      "a short telling of the main points of something longer",
+      "摘要；总结",
+      "Write a {summary} of the story in fifty words. | At the end of the news there is a short {summary} of the main stories. | My {summary} of the book is just three sentences long.",
+      "method memory",
+    ),
+    word(
+      "process processes",
+      "a set of things you do, one after another, to get a result",
+      "过程；步骤",
+      "Learning a language is a slow {process}. | The {process} of making paper starts with cutting down trees. | Getting a passport is a long {process} with many forms.",
+      "memory muscle",
+    ),
+    word(
+      "solution solutions",
+      "a way to solve a problem; an answer",
+      "解决办法；答案",
+      "We need to find a {solution} to the traffic problem. | Is there an easy {solution} to this puzzle? | The best {solution} is to start earlier.",
+      "memory weight",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Progress* and *effort* travel together but are not the same: *effort* is the hard work you put in, and *progress* is getting better because of it. Ask whether the gap is the work or the result.",
-        "*progress* 和 *effort* 常一起出现，但不一样：*effort* 是付出的努力，*progress* 是因此变好的结果。想想空格说的是付出，还是结果。",
+        "*Concentrate* goes with *on*, and *solution* goes with *to*: *concentrate on your work*, *a solution to the problem*. Look at the small word after the gap.",
+        "*concentrate* 搭配 *on*，*solution* 搭配 *to*：*concentrate on your work*、*a solution to the problem*。看空格后的小词。",
       ),
       meaning: t(
-        "*Memorize* is not *remember*: you *memorize* when you learn something on purpose so well that you can say it without looking. Check whether the meaning is learning by heart.",
-        "*memorize* 不等于 *remember*：*memorize* 是有意把东西学到不看也能说出来，即背熟。看清释义是不是“背下来”。",
+        "*Memorize* is not *remember*: you *memorize* when you learn something on purpose so well that you can say it without looking. A *summary* gives the main points, and a *detail* is one small fact.",
+        "*memorize* 不等于 *remember*：*memorize* 是有意把东西背熟，不看也能说出来。*summary* 讲要点，*detail* 是一个小细节。",
       ),
       spell: t(
-        "*Knowledge* starts with a silent k and has a d before the g: knowl-**edge**. *Progress* has no plural when it means getting better.",
-        "*knowledge* 开头的 k 不发音，g 前还有 d：knowl-**edge**。*progress* 表示进步时没有复数。",
+        "*Summary* has double m, *process* has double s, and *explanation* drops the i of *explain*: ex · pla · na · tion.",
+        "*summary* 的 m 双写，*process* 的 s 双写；*explanation* 去掉了 *explain* 里的 i：ex · pla · na · tion。",
       ),
     },
     notes: `
-      knowledge|a lot about old cars;reading;only a few words of Spanish|knowledge is what you know; memory is your power to remember|knowledge 是所知道的东西；memory 是记忆力|memory=memory is your power to keep things in your mind, not the facts you know about a subject=memory 是记住东西的能力，不是关于某个话题的知识;method=method is a way of doing something, not what you know=method 是做事的方法，不是你知道的东西|knowl · edge|a silent k, and no plural: a lot of knowledge|k 不发音；没有复数：a lot of knowledge
       memory|never forgetting a birthday;a teacher's smile from the first day at school;a poem without the book|memory is the power to remember, or something you remember; knowledge is what you have learned|memory 是记忆力或回忆；knowledge 是学到的东西|knowledge=knowledge is what you have learned about a subject, not the power to remember or one thing you remember=knowledge 是学到的知识，不是记忆力或某段回忆;mistake=mistake is something done wrong, not something you remember=mistake 是做错的事，不是记得的事|mem · o · ry|from memory · a good memory · happy memories|from memory 是“凭记忆”
       memorize|lines said without the script;twenty words said without looking;a phone number not written down|to memorize is to learn by heart; to concentrate is to think hard about one thing|memorize 是背熟；concentrate 是集中注意力|concentrate/concentrated/concentrating=concentrate means to give all your thinking to one thing, not to learn words so you can say them without looking=concentrate 是全神贯注，不是背熟到不看也能说;explain/explained/explaining=explain means to make something clear to someone, not to learn it by heart=explain 是给别人讲清楚，不是自己背熟|mem · o · rize|memory, y to i, + -ze; British English also writes *memorise*|memory 把 y 变 i 加 -ze；英式也写 *memorise*
       concentrate|thinking hard about a problem;keeping your mind on homework;not hearing the phone ring|to concentrate is to give all your thinking to one thing; to relax is to rest|concentrate 是集中注意力；relax 是放松|relax/relaxing=relax means to rest and stop thinking hard, the opposite of giving all your mind to one thing=relax 是放松休息，正好和全神贯注相反;remember/remembering=remember means to keep something in your mind from before, not to give all your thinking to something now=remember 是记得以前的事，不是此刻全神贯注|con · cen · trate|concentrate on something, with *on*|concentrate on…，用 on
-      focus|the past simple only in today's lesson;the lesson with the phone put away;family life on almost every page|to focus is to give your attention to one thing; to agree is to have the same opinion|focus 是集中于某事；agree 是同意|agree=agree means to have the same opinion as someone, not to give your attention to one thing=agree 是看法相同，不是把注意力放在一件事上;depend=depend means to need something or be decided by it, not to give your attention to it=depend 是依靠或取决于，不是集中注意力;method=method is a way of doing something, not the main thing a book is about=method 是做事的方法，不是书的重点;mistake=mistake is something wrong, not the main thing a book is about=mistake 是错误，不是书的重点|fo · cus|focus on · the focus of · focused or focussed|focus on…；名词 the focus of…
-      progress|English getting better;getting stronger after an operation;a project almost finished|progress is getting better or nearer to a goal; effort is the hard work you do|progress 是进步、进展；effort 是付出的努力|effort=effort is the hard work you put in, not the getting better that comes from it=effort 是付出的努力，不是因此变好的结果;method=method is a way of doing something, not getting better=method 是做事的方法，不是变好|prog · ress|no plural: make progress, not make a progress|没有复数：make progress，不加 a
       improvement|writing much better this term;a new library better than the old;an essay made better before handing in|an improvement is a change that makes something better; a mistake makes it worse|improvement 是改进；mistake 是错误|effort/efforts=effort is the hard work you do, not the change that makes something better=effort 是付出的努力，不是让东西变好的改变;mistake/mistakes=mistake is something wrong, the opposite of a change that makes it better=mistake 是错误，正好和改进相反|im · prove · ment|improve + -ment, keeping the e|improve 保留 e 加 -ment
-      effort|years of hard daily work for a language;arriving on time;putting a lot into hard work|effort is the hard work you put in; ability is the power to do something|effort 是努力；ability 是能力|attention=attention is watching or listening carefully, not hard work over time=attention 是认真看、认真听，不是长期的辛苦付出;ability=ability is the power you already have to do something, not the work you put in=ability 是本来就有的能力，不是付出的努力|ef · fort|make an effort · take effort|make an effort，不说 do an effort
-      method|learning new words;teaching reading;boiling, steaming and frying rice|a method is a way of doing something; an ability is the power to do it|method 是方法；ability 是能力|effort/efforts=effort is the hard work you put in, not the way you do something=effort 是努力，不是做事的方式;ability/abilities=ability is the power to do something, not a way of doing it=ability 是能力，不是做事的方式|meth · od|th said as in *think*; a method for or of doing something|th 读 *think* 的音；a method for/of doing
-      attention|something important;children watching every move of the teacher;loud music|attention is watching or listening carefully; memory is keeping things in your mind|attention 是注意力；memory 是记忆|effort=effort is hard work to do something, not watching and listening carefully=effort 是努力做事，不是认真看和听;memory=memory is keeping things in your mind from before, not watching something now=memory 是记住以前的事，不是此刻的注意|at · ten · tion|double t; pay attention to something|双写 t；pay attention to…
       explanation|a rule in simple words;the reason for a strange noise;why he left|an explanation makes something clear or gives a reason; a method is a way of doing something|explanation 是解释或原因；method 是方法|method=method is a way of doing something, not words that make it clear or give its reason=method 是做事的方法，不是讲清楚或说明原因的话;knowledge=knowledge is what you know, not words that tell someone why=knowledge 是所知道的，不是告诉别人原因的话|ex · pla · na · tion|*explain* has ai, but *explanation* has only a: ex-pla-na-tion|*explain* 有 ai，*explanation* 只有 a
-      ability|learning languages quickly;reading and writing on a test;dogs finding lost people|ability is the power or skill to do something; effort is trying hard|ability 是能力；effort 是努力|effort=effort is trying hard, not the power or skill you have=effort 是努力，不是拥有的能力或技能;attention=attention is watching or listening carefully, not a skill to do something=attention 是注意力，不是做事的技能|a · bil · i · ty|the ability to do something, with *to*|the ability to do…，用 to
+      detail|everything about a trip;streets on a map;reading a question carefully|a detail is a small fact; a method is a way of doing something|detail 是细节；method 是方法|method/methods=a method is a way of doing something, not a small fact about it=method 是做事的方法，不是小事实;ability/abilities=an ability is being able to do something, not a small part of a story or a map=ability 是能力，不是故事或地图的细节|in detail · every detail|*detail* is said *DEE-tail*|*detail* 读作 *DEE-tail*
+      summary|a story in fifty words;the end of the news;a book in three sentences|a summary is a short telling of the main points; a memory is something you remember|summary 是总结；memory 是记忆|method=a method is a way of doing something, not a short telling of a story=method 是方法，不是故事的简短概括;memory=a memory is something you remember, not a short text you write=memory 是记忆，不是写出来的简短概括|write a summary · a short summary|double m: *summary*, from *sum*|m 双写：*summary*，来自 *sum*
+      process|learning a language;making paper;getting a passport|a process is a set of steps that leads to a result; a memory is something you remember|process 是过程；memory 是记忆|memory=a memory is something you remember, not a set of steps that leads to a result=memory 是记得的事，不是一步步的过程;muscle=a muscle is a part of the body, not steps that lead to a result=muscle 是肌肉，不是一系列步骤|a slow process · the process of|*process* has one c and double s|*process* 有一个 c 和两个 s
+      solution|a traffic problem;an easy puzzle;starting earlier|a solution is an answer to a problem; a memory is something you remember|solution 是解决办法；memory 是记忆|memory=a memory is something from the past you remember, not an answer to a problem=memory 是记得的往事，不是解决问题的办法;weight=weight is how heavy something is, not a way to fix a problem=weight 是重量，不是解决问题的办法|a solution to · find a solution|*solution* goes with *to*: a solution *to* the problem|*solution* 后接 *to*：a solution *to* the problem
     `,
   },
 });
@@ -405,50 +353,15 @@ const subjects = vocabularyTopic({
   id: "b1-words-subjects-2",
   title: t("More Subjects", "更多学科"),
   summary: t(
-    "Geography, biology, chemistry and physics; literature, economics, philosophy and psychology; engineering, law, politics and drama.",
-    "地理、生物、化学和物理；文学、经济学、哲学和心理学；工程、法律、政治和戏剧。",
+    "Economics, philosophy and psychology; engineering and politics; geometry and calligraphy; ballet and gymnastics.",
+    "经济学、哲学和心理学；工程和政治；几何和书法；芭蕾和体操。",
   ),
   intro: t(
-    "In **geography** we study rivers, in **chemistry** we mix liquids, and in **psychology** we ask why people act as they do; my brother chose **law** and **economics** at university. These words help you name school and university subjects and say what each one studies.",
-    "在 **geography**（地理）课上我们学河流，在 **chemistry**（化学）课上我们混合液体，在 **psychology**（心理学）课上我们探究人为什么这样做；我哥哥在大学选了 **law**（法律）和 **economics**（经济学）。这些词帮你说出中学和大学的科目，以及每门学什么。",
+    "In **geometry** we draw shapes, in **calligraphy** we write with a brush, and in **psychology** we ask why people act as they do; my sister does **ballet** and **gymnastics** after school. These words help you name school and university subjects and say what each one studies.",
+    "在 **geometry**（几何）课上我们画图形，在 **calligraphy**（书法）课上我们用毛笔写字，在 **psychology**（心理学）课上我们探究人为什么这样做；我妹妹放学后练 **ballet**（芭蕾）和 **gymnastics**（体操）。这些词帮你说出中学和大学的科目，以及每门学什么。",
   ),
   prerequisites: ["a1-words-school-subjects"],
   words: [
-    word(
-      "geography",
-      "the study of countries, mountains, rivers and weather",
-      "地理",
-      "In {geography}, we learned about the longest rivers in the world. | Maps of mountains and rivers are very important in {geography}. | Our {geography} teacher showed us photos of volcanoes.",
-      "history biology",
-    ),
-    word(
-      "biology",
-      "the study of living things",
-      "生物",
-      "In {biology}, we studied how plants grow. | She wants to study {biology} because she loves animals. | Our {biology} class went to the zoo to watch how animals live.",
-      "chemistry geography",
-    ),
-    word(
-      "chemistry",
-      "the study of what things are made of and how they change when they are mixed",
-      "化学",
-      "In {chemistry}, we mixed two liquids and they turned blue. | My {chemistry} teacher wears a white coat in the lab when she mixes acids. | Water is H2O: you learn that in {chemistry}.",
-      "physics biology",
-    ),
-    word(
-      "physics",
-      "the study of energy, light, heat, movement and forces",
-      "物理",
-      "In {physics}, we learned why things fall to the ground. | Einstein is famous for his work in {physics}. | Our {physics} teacher showed us how light moves.",
-      "chemistry engineering",
-    ),
-    word(
-      "literature",
-      "books, plays and poems, and the study of them",
-      "文学",
-      "We read a play by Shakespeare in {literature} class. | She studied English {literature} at university and read hundreds of novels and poems. | Chinese {literature} has many famous poems.",
-      "history philosophy",
-    ),
     word(
       "economics",
       "the study of how money, work and trade work in a country",
@@ -478,13 +391,6 @@ const subjects = vocabularyTopic({
       "physics economics",
     ),
     word(
-      "law laws",
-      "the rules of a country; the study of these rules",
-      "法律",
-      "Stealing is against the {law}. | She studied {law} for five years and now helps people in court. | A new {law} says that cyclists must wear helmets.",
-      "politics drama",
-    ),
-    word(
       "politics",
       "the activities of governments and of the people who want to be in power",
       "政治",
@@ -492,11 +398,32 @@ const subjects = vocabularyTopic({
       "law economics",
     ),
     word(
-      "drama",
-      "the study and acting of plays; an exciting event",
-      "戏剧",
-      "In {drama} class, we act out stories. | She joined the school {drama} club and acted in three plays. | The {drama} teacher helped us learn our lines for the play.",
-      "literature music",
+      "geometry",
+      "the part of mathematics about shapes, lines and angles",
+      "几何",
+      "In {geometry} we learn about circles, triangles and angles. | A square has four equal sides: that's one of the first things you learn in {geometry}. | I'm good at numbers, but {geometry} is hard because I can't picture the shapes.",
+      "psychology economics",
+    ),
+    word(
+      "calligraphy",
+      "the art of beautiful writing with a brush or a special pen",
+      "书法",
+      "In {calligraphy} class we write Chinese characters with a brush. | My grandmother practices {calligraphy} every morning with ink and paper. | Good {calligraphy} takes years to learn because every line must be just right.",
+      "politics engineering",
+    ),
+    word(
+      "ballet",
+      "a kind of dance that tells a story with music, often danced on the toes",
+      "芭蕾舞",
+      "She has danced {ballet} since she was four, and she can stand on her toes. | We went to see the {ballet} Swan Lake at the theater. | In {ballet} class, we learn to move beautifully to music.",
+      "psychology politics",
+    ),
+    word(
+      "gymnastics",
+      "a sport of jumping, turning and balancing, often on bars, rings or mats",
+      "体操",
+      "In {gymnastics} you need strong arms to hold yourself up on the bars. | She won a gold medal in {gymnastics} at the Olympics. | We do {gymnastics} on soft mats in the school hall.",
+      "economics philosophy",
     ),
   ],
   teaching: {
@@ -506,27 +433,24 @@ const subjects = vocabularyTopic({
         "*philosophy* 和 *psychology* 都和人的思想有关，但 *philosophy* 探讨人生、真理等大问题，*psychology* 研究心智如何运作、人为什么这样做。留意 “big questions” 或 “why people behave”。",
       ),
       meaning: t(
-        "*Economics* is the study of money and trade, but *politics* is about governments and power, and learners often swap them because both appear in the news. Check whether the meaning is money or power.",
-        "*economics* 是研究金钱和贸易的学科，*politics* 是关于政府和权力的；两者都常见于新闻，容易混淆。看清释义说的是钱，还是权力。",
+        "*Economics* is the study of money and trade, but *politics* is about governments and power. *Geometry* is the part of mathematics about shapes, and *calligraphy* is the art of beautiful writing.",
+        "*economics* 研究金钱和贸易，*politics* 是关于政府和权力的。*geometry* 是研究图形的数学，*calligraphy* 是写漂亮字的艺术。",
       ),
       spell: t(
-        "*Psychology* starts with a silent p, said like *sy-KOL-o-jee*, and *physics*, *economics* and *politics* end in -s but take a singular verb: physics **is** hard.",
-        "*psychology* 开头的 p 不发音，读作 *sy-KOL-o-jee*；*physics*、*economics*、*politics* 虽以 -s 结尾，却用单数动词：physics **is** hard。",
+        "*Psychology* starts with a silent p, *ballet* ends with a silent t, and *politics*, *economics* and *gymnastics* end in -s but take a singular verb: gymnastics **is** hard.",
+        "*psychology* 开头的 p 不发音，*ballet* 结尾的 t 不发音；*politics*、*economics*、*gymnastics* 以 -s 结尾，却用单数动词：gymnastics **is** hard。",
       ),
     },
     notes: `
-      geography|the longest rivers in the world;maps of mountains and rivers;photos of volcanoes|geography studies places, land and weather; history studies the past|geography 研究地方、地形和天气；history 研究过去|history=history is the study of the past, not of rivers, mountains and volcanoes=history 研究过去发生的事，不是河流、山脉和火山;biology=biology is the study of living things, not of maps and rivers=biology 研究生物，不是地图和河流|ge · og · ra · phy|ph said like f|ph 读作 f
-      biology|how plants grow;a love of animals;how animals live at the zoo|biology studies living things; chemistry studies what things are made of|biology 研究生物；chemistry 研究物质组成|chemistry=chemistry is the study of what things are made of and how they mix, not plants and animals=chemistry 研究物质组成和混合，不是植物和动物;geography=geography is the study of places and land, not how living things grow=geography 研究地方和地形，不是生物怎样生长|bi · ol · o · gy|bio- means life|bio- 表示“生命”
-      chemistry|two liquids turning blue;acids mixed in the lab;H2O for water|chemistry studies what things are made of and how they change; physics studies energy and forces|chemistry 研究物质及其变化；physics 研究能量和力|physics=physics is the study of energy, light and forces, not of what things are made of and how they mix=physics 研究能量、光和力，不是物质组成和混合;biology=biology is the study of living things, not of liquids and acids=biology 研究生物，不是液体和酸|chem · is · try|ch said like *k*|ch 读作 *k*
-      physics|why things fall to the ground;Einstein's work;how light moves|physics studies energy, light and forces; chemistry studies what things are made of|physics 研究能量、光和力；chemistry 研究物质组成|chemistry=chemistry is the study of what things are made of and how they mix, not of why things fall and how light moves=chemistry 研究物质及其混合，不是物体为何下落、光怎样传播;engineering=engineering is designing and building machines and bridges, not studying light and falling things=engineering 是设计建造机器和桥梁，不是研究光和下落|phys · ics|ends in -s but takes a singular verb: physics is…|以 -s 结尾却用单数动词
-      literature|a play by Shakespeare;hundreds of novels and poems;famous Chinese poems|literature is books, plays and poems; history is what happened in the past|literature 是文学作品；history 是历史|history=history is the study of what happened in the past, not novels, plays and poems=history 研究过去的事件，不是小说、戏剧和诗歌;philosophy=philosophy is asking big questions about life, not reading novels and poems=philosophy 是探讨人生大问题，不是读小说和诗歌|lit · er · a · ture|-ture at the end, said like *cher*|结尾 -ture 读作 *cher*
       economics|prices going up and down;work at a bank;jobs, prices and money|economics studies money, work and trade; politics is about governments and power|economics 研究金钱、工作和贸易；politics 关乎政府和权力|politics=politics is about governments and power, not why prices change=politics 关乎政府和权力，不是价格为何变化;law=law is the rules of a country, not how money and trade work=law 是国家的法规，不是金钱和贸易怎样运作|ec · o · nom · ics|*economy* is a country's money system; *economics* is the subject|*economy* 是经济；*economics* 是经济学
       philosophy|what makes a good life;Confucius and his ideas about how to live;big questions about life and truth|philosophy asks big questions about life and truth; psychology studies how the mind works|philosophy 探讨人生与真理；psychology 研究心智运作|psychology=psychology is the study of how the mind works and why people behave, not big questions about truth and a good life=psychology 研究心智和行为，不是真理和美好人生这类大问题;literature=literature is books, plays and poems, not questions about how we should live=literature 是书、戏剧和诗歌，不是探讨该怎样生活|phi · los · o · phy|ph said like f, twice|两个 ph 都读作 f
       psychology|how the mind works and why people behave;memory and dreams and the way people behave;how children's minds grow|psychology studies the mind and behavior; philosophy asks big questions about life|psychology 研究心智和行为；philosophy 探讨人生大问题|philosophy=philosophy asks big questions about life and truth, not how the mind works=philosophy 探讨人生和真理，不是心智怎样运作;biology=biology is the study of living bodies and plants, not why people behave as they do=biology 研究生物的身体和植物，不是人为什么这样做|psy · chol · o · gy|a silent p, and ch said like *k*|p 不发音，ch 读作 *k*
       engineering|building bridges;designing and building machines;a love of designing machines|engineering is designing and building machines and roads; physics studies forces and energy|engineering 是设计建造；physics 研究力和能量|physics=physics is studying energy, light and forces, not designing and building machines and bridges=physics 研究能量、光和力，不是设计建造机器和桥梁;economics=economics is about money and trade, not building machines=economics 关乎金钱和贸易，不是建造机器|en · gi · neer · ing|engineer + -ing, with double e|engineer 加 -ing，ee 双写
-      law|stealing;helping people in court;helmets for cyclists|law is the rules of a country; politics is about who is in power|law 是国家的法律；politics 关乎谁掌权|politics=politics is about who is in power and how they win it, not the rules that say what you must not do=politics 关乎谁掌权，不是规定你不能做什么的条文;drama=drama is acting in plays, not the rules of a country=drama 是演戏，不是国家的规则|law|against the law · break the law · study law|against the law 是“违法”
       politics|becoming mayor of the city;the people in government;who is in power and how the country is run|politics is about governments and power; economics is about money and trade|politics 关乎政府和权力；economics 关乎金钱和贸易|law=law is the rules of a country, not who is in power and how they win it=law 是国家的规则，不是谁掌权、怎样得到权力;economics=economics is about money, prices and trade, not who runs the country=economics 关乎金钱、价格和贸易，不是谁治理国家|pol · i · tics|ends in -s but takes a singular verb: politics is…|以 -s 结尾却用单数动词
-      drama|acting out stories;a club that acts in plays;learning lines for the play|drama is the study and acting of plays; literature is reading books and poems|drama 是表演戏剧；literature 是阅读文学作品|literature=literature is reading books and poems, not acting out stories on a stage=literature 是阅读书和诗，不是在台上表演;music=music is singing and playing songs, not acting in plays=music 是唱歌和演奏，不是演戏|dra · ma|*drama* can also mean an exciting event in real life|*drama* 也可指现实中戏剧性的事件
+      geometry|circles, triangles and angles;a square's four sides;picturing shapes|geometry is the mathematics of shapes; psychology is the study of the mind|geometry 是几何；psychology 是心理学|psychology=psychology studies the mind and why people behave as they do, not shapes and angles=psychology 研究心智和行为，不研究形状和角;economics=economics is the study of money and trade, not of squares and circles=economics 研究金钱和贸易，不研究正方形和圆|learn geometry · a geometry class|*geo* means the earth and *metry* means measuring: ge · om · e · try|*geo* 指大地，*metry* 指测量：ge · om · e · try
+      calligraphy|Chinese characters with a brush;ink and paper every morning;every line just right|calligraphy is the art of beautiful writing; engineering is building machines, roads and bridges|calligraphy 是书法；engineering 是工程|politics=politics is about governments and power, not writing with a brush=politics 是政治，不是用毛笔写字;engineering=engineering is about building machines and bridges, not beautiful writing with ink=engineering 是工程，不是用墨写漂亮的字|practice calligraphy · Chinese calligraphy|*calli* means beautiful and *graphy* means writing, with double l|*calli* 意为美，*graphy* 意为书写；l 双写
+      ballet|standing on her toes;Swan Lake;moving to music|ballet is a kind of dance; psychology is the study of the mind|ballet 是芭蕾舞；psychology 是心理学|psychology=psychology is the study of the mind, not something you dance on your toes=psychology 是心理学，不能踮着脚跳;politics=politics is about governments and power, not a dance you watch at a theater=politics 是政治，不是剧院里看的舞蹈|ballet class · a ballet dancer|the t is silent: *ballet* is said *BAL-ay*|t 不发音：*ballet* 读作 *BAL-ay*
+      gymnastics|holding yourself up on the bars;a gold medal at the Olympics;soft mats in the hall|gymnastics is a sport of jumping and balancing; philosophy asks big questions about life|gymnastics 是体操；philosophy 是哲学|economics=economics is the study of money and trade, which needs no strong arms or soft mats=economics 研究经济，用不着有力的手臂或软垫;philosophy=philosophy asks big questions about life, and nobody wins a gold medal in it at the Olympics=philosophy 是哲学，奥运会上没有哲学金牌|do gymnastics · a gymnastics team|*gymnastics* ends in -s but is one sport: gymnastics **is** hard|*gymnastics* 以 -s 结尾，却是一项运动：gymnastics **is** hard
     `,
   },
 });
@@ -535,22 +459,15 @@ const qualities = vocabularyTopic({
   id: "b1-words-qualities",
   title: t("Qualities", "品质"),
   summary: t(
-    "Creative, intelligent, clever and wise; talent and talented; confident, independent, responsible and thoughtful; lazy and brave.",
-    "有创造力的、聪明的、机灵的和明智的；天赋和有天赋的；自信的、独立的、负责的和体贴的；懒惰的和勇敢的。",
+    "Intelligent, talented and confident; independent and thoughtful; neat, eager, capable and frank.",
+    "聪明、有天赋和自信；独立和体贴；整洁、热切、能干和坦率。",
   ),
   intro: t(
-    "Our class is a mix: one girl is **creative**, one boy is **talented** at music, another is **responsible** and **independent**, and our **wise** teacher helps everyone feel **confident**. These words help you describe what people are like and what they are good at.",
-    "我们班什么人都有：一个女孩 **creative**（有创造力），一个男孩在音乐上很 **talented**（有天赋），还有人 **responsible**（负责任）又 **independent**（独立），我们那位 **wise**（睿智的）老师让每个人都 **confident**（自信）。这些词帮你描述人的性格和特长。",
+    "My best friend is **intelligent**, **confident** and **eager** to learn; she is **capable** of doing hard things on her own, and she is **frank** with me when I make a mistake. These words help you describe people's good qualities.",
+    "我最好的朋友 **intelligent**（聪明）、**confident**（自信），**eager**（渴望）学习；她 **capable**（能够）独自做难事，我犯错时她会 **frank**（坦率）地告诉我。这些词帮你描述人的好品质。",
   ),
   prerequisites: ["a1-words-describing-people"],
   words: [
-    word(
-      "creative",
-      "good at thinking of new ideas and making things",
-      "有创造力的",
-      "She's very {creative}. She paints, writes songs and makes her own clothes. | We need a {creative} idea for the school poster: something new that nobody has drawn before. | Art class helps children to be {creative} and make new things of their own.",
-      "confident responsible",
-    ),
     word(
       "intelligent",
       "able to learn and understand things quickly",
@@ -558,22 +475,6 @@ const qualities = vocabularyTopic({
       "Dolphins are very {intelligent} animals that learn new tricks quickly. | She's {intelligent} and learns quickly, but she doesn't always work hard. | He asked some very {intelligent} questions that showed he understood the lesson quickly.",
       "creative confident",
       "clever wise",
-    ),
-    word(
-      "wise wiser wisest",
-      "able to make good decisions because of knowledge and experience",
-      "明智的；有智慧的",
-      "My grandfather is a {wise} old man who knows so much that people often ask him for advice. | It was {wise} to take an umbrella. It rained all day. | It's not {wise} to swim after a big meal; doctors say it's a bad decision.",
-      "brave kind",
-      "clever intelligent",
-    ),
-    word(
-      "talent talents",
-      "a natural ability to do something well",
-      "天赋；才能",
-      "She has a real {talent} for music that she was born with. | The show is looking for young people with {talent} who can sing or dance well. | He has many {talents}: he sings, dances and paints.|efforts memories",
-      "effort memory",
-      "talented",
     ),
     word(
       "talented",
@@ -598,13 +499,6 @@ const qualities = vocabularyTopic({
       "confident responsible",
     ),
     word(
-      "responsible",
-      "having the job of looking after something; able to be trusted",
-      "负责任的；负责的",
-      "Who is {responsible} for feeding the cat this week? | Her parents can trust her to stay home alone, because she is {responsible} and always does what she promises. | Drivers are {responsible} for the safety of their passengers.",
-      "independent confident",
-    ),
-    word(
       "thoughtful",
       "kind and always thinking of what other people need",
       "体贴的",
@@ -612,47 +506,59 @@ const qualities = vocabularyTopic({
       "creative confident",
     ),
     word(
-      "lazy lazier laziest",
-      "not wanting to work or do anything",
-      "懒惰的",
-      "He's too {lazy} to make his bed, though he has nothing else to do. | On Sunday I felt {lazy} and stayed on the sofa all morning, doing nothing. | Our cat is the {laziest} animal I know. It sleeps all day.|busiest bravest",
-      "busy brave",
+      "neat neater neatest",
+      "tidy and in good order",
+      "整洁的",
+      "Her room is always {neat}: everything is in its place. | Write your answers in {neat} handwriting so the teacher can read them. | He keeps his desk clean and {neat}.",
+      "talented confident",
     ),
     word(
-      "brave braver bravest",
-      "not afraid of danger",
-      "勇敢的",
-      "The {brave} firefighter ran into the burning house. | Be {brave}. The doctor won't hurt you. | It was {brave} of her to speak in front of the whole school, though she was afraid.",
-      "lazy thoughtful",
+      "eager",
+      "wanting very much to do something",
+      "渴望的；热切的",
+      "The children were {eager} to open their presents. | She is {eager} to learn and always asks questions. | Fans waited outside, {eager} to see the singer.",
+      "talented thoughtful",
+    ),
+    word(
+      "capable",
+      "able to do something well",
+      "有能力的；能干的",
+      "She is {capable} of running ten kilometers. | My little brother is {capable} of reading books on his own now. | Is this old computer {capable} of playing the game?",
+      "intelligent talented",
+    ),
+    word(
+      "frank",
+      "honest and saying what you really think",
+      "坦率的；直言的",
+      "To be {frank}, I didn't like the film. | She gave me her {frank} opinion: my essay was too long. | Thank you for being so {frank} with me.",
+      "independent talented",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Clever* and *wise* both praise the mind, but *clever* means quick at learning, and *wise* means making good decisions because of experience. Look for speed and marks, or for advice and good choices.",
-        "*clever* 和 *wise* 都是夸头脑，但 *clever* 是学得快，*wise* 是凭经验做出好的判断。留意句中说的是速度和分数，还是建议和明智的选择。",
+        "*Capable* goes with *of*, *eager* goes with *to*, and *confident* often goes with *about*. Look at the small word after the gap.",
+        "*capable* 搭配 *of*，*eager* 搭配 *to*，*confident* 常搭配 *about*。看空格后的小词。",
       ),
       meaning: t(
-        "*Talent* and *talented* are a pair learners mix up: *talent* is the noun, the natural ability, and *talented* is the adjective, having it. Check whether the meaning is the ability itself or a person who has it.",
-        "*talent* 和 *talented* 常被混用：*talent* 是名词，指天赋本身；*talented* 是形容词，指有天赋的。看清释义说的是能力本身，还是拥有能力的人。",
+        "*Intelligent* means clever, *talented* means very good at one thing, and *capable* means able to do something well. *Frank* means saying what you really think, and *neat* means tidy.",
+        "*intelligent* 是聪明，*talented* 是在某方面很有天赋，*capable* 是有能力做好。*frank* 是说真心话，*neat* 是整洁。",
       ),
       spell: t(
-        "*Independent* ends in -ent, never -ant, and *responsible* ends in -ible, never -able.",
-        "*independent* 以 -ent 结尾，不是 -ant；*responsible* 以 -ible 结尾，不是 -able。",
+        "*Independent* ends in -ent, not -ant; *intelligent* has double l; *capable* ends in -able.",
+        "*independent* 以 -ent 结尾，不是 -ant；*intelligent* 的 l 双写；*capable* 以 -able 结尾。",
       ),
     },
     notes: `
-      creative|painting, songs and her own clothes;something new for a poster;new things of their own in art class|creative means good at new ideas and making things; confident means sure of yourself|creative 是有创造力的；confident 是自信的|confident=confident means sure you can do something well, not good at making new things=confident 是相信自己能做好，不是擅长创造新东西;responsible=responsible means able to be trusted, not good at new ideas=responsible 是可靠负责的，不是擅长新点子|cre · a · tive|create + -ive, dropping the e|create 去 e 加 -ive
       intelligent|dolphins learning tricks quickly;learning quickly without always working hard;questions showing quick understanding|intelligent means able to learn and understand quickly; creative means good at new ideas|intelligent 是聪明、理解快；creative 是有创造力|creative=creative means good at making new things, not quick at learning and understanding=creative 是擅长创造，不是学得快、理解快;confident=confident means sure of yourself, not quick at understanding=confident 是自信的，不是理解得快|in · tel · li · gent|double l, and -ent at the end|双写 l，结尾是 -ent
-      wise|an old man people ask for advice;an umbrella on a rainy day;swimming after a big meal|wise means making good decisions from experience; clever means quick at learning|wise 是明智的、有智慧的；clever 是学得快|brave=brave means not afraid of danger, not making good decisions=brave 是不怕危险，不是做出明智的决定;kind=kind means nice to others, not making good decisions from experience=kind 是对人好，不是凭经验做出好决定|wise|the noun is *wisdom*, with the i said short|名词 *wisdom* 里 i 读短音
-      talent|music she was born with;young people who sing or dance well;singing, dancing and painting|a talent is a natural ability; effort is hard work you do|talent 是天赋；effort 是努力|effort/efforts=effort is the hard work you put in, not an ability you were born with=effort 是付出的努力，不是天生的能力;memory/memories=memory is remembering things, not a natural skill such as music or dance=memory 是记忆，不是音乐、舞蹈这样的天赋|tal · ent|a talent for something, with *for*|a talent for…，用 for
       talented|a singer born with a wonderful voice;young dancers born to dance;pictures that look real|talented means having a natural ability; confident means sure of yourself|talented 是有天赋的；confident 是自信的|confident=confident means feeling sure, not having a natural ability=confident 是感到有把握，不是有天赋;brave=brave means not afraid of danger, not born with a skill=brave 是勇敢的，不是生来有某种本领|tal · ent · ed|talent + -ed; talented at or in something|talent 加 -ed
       confident|practice before an exam;a speaker not afraid of big groups;knowing the answers|confident means sure you can do something well; responsible means able to be trusted|confident 是自信的；responsible 是负责任的|responsible=responsible means you can be trusted to do your job, not that you feel sure of yourself=responsible 是可靠、尽责，不是对自己有信心;thoughtful=thoughtful means thinking of what others need, not feeling sure of yourself=thoughtful 是体贴别人，不是对自己有信心|con · fi · dent|-ent at the end; *confidence* is the noun|结尾 -ent；名词是 *confidence*
       independent|eighteen-year-olds and their parents;cooking, cleaning and paying bills without help;a country in 1960|independent means doing things without help; responsible means able to be trusted|independent 是独立的；responsible 是负责任的|confident=confident means sure you can do something, not doing things without help=confident 是有信心，不是不靠别人;responsible=responsible means you can be trusted, not that you do everything without help=responsible 是靠得住，不是凡事不靠别人|in · de · pend · ent|independent of or from something; -ent at the end|independent of/from；结尾 -ent
-      responsible|feeding the cat this week;doing what she promises when home alone;the safety of passengers|responsible means having a job to look after or able to be trusted; independent means needing no help|responsible 是负责的、可靠的；independent 是独立的|independent=independent means needing no help from others, not having the job of looking after something=independent 是不需要别人帮助，不是负责照看某事;confident=confident means sure of yourself, not trusted to look after things=confident 是自信的，不是被托付照看某事|re · spon · si · ble|responsible for something, with *for*|responsible for…，用 for
       thoughtful|flowers you brought;a son who calls his mother every day;a gift that was exactly what I needed|thoughtful means kind and thinking of others; creative means full of new ideas|thoughtful 是体贴的；creative 是有创造力的|creative=creative means good at new ideas, not thinking of what other people need=creative 是有创意，不是想到别人需要什么;confident=confident means sure of yourself, not thinking of others=confident 是自信，不是体贴别人|thought · ful|thought + -ful, one l|thought 加 -ful，只有一个 l
-      lazy|a bed not made with nothing else to do;a Sunday doing nothing on the sofa;a cat that sleeps all day|lazy means not wanting to work; busy means having a lot to do|lazy 是懒惰的；busy 是忙的|busy/busiest=busy means having a lot to do, the opposite of not wanting to do anything=busy 是有很多事要做，正好和什么都不想做相反;brave/bravest=brave means not afraid of danger, not wanting to do nothing=brave 是勇敢的，不是什么都不想做|la · zy|lazy, lazier, laziest: y to i|lazy → lazier → laziest，y 变 i
-      brave|a firefighter in a burning house;a visit to the doctor;speaking to the whole school while afraid|brave means not afraid of danger; thoughtful means thinking of others|brave 是勇敢的；thoughtful 是体贴的|lazy=lazy means not wanting to do anything, not facing danger=lazy 是懒惰的，不是敢于面对危险;thoughtful=thoughtful means thinking of what others need, not facing something frightening=thoughtful 是体贴别人，不是面对可怕的事|brave|brave of you to… · the bravest|it was brave of you to…
+      neat|everything in its place;handwriting a teacher can read;a clean desk|neat means tidy; talented means very good at something|neat 是整洁的；talented 是有天赋的|talented=talented means very good at something, which a room or a desk cannot be=talented 是有天赋，房间和桌子谈不上;confident=confident means sure of yourself, not tidy=confident 是自信的，不是整洁的|neat handwriting · clean and neat|*neat* has ea, like *eat*|*neat* 里是 ea，和 *eat* 一样
+      eager|opening presents;always asking questions;fans waiting outside|eager means wanting very much to do something; talented means good at something|eager 是渴望的；talented 是有天赋的|talented=talented means good at something, and it is not followed by *to* like this=talented 是有天赋，不这样后接 *to*;thoughtful=thoughtful means kind and thinking of others, not wanting very much to do something=thoughtful 是体贴的，不是渴望做某事|eager to learn · eager to see|*eager* ends in -er but is not a person: it means keen|*eager* 以 -er 结尾，但不是指人，意为渴望的
+      capable|running ten kilometers;a brother reading on his own;an old computer and a game|capable means able to do something, and it goes with *of*; talented means very good at something|capable 是有能力的，后接 *of*；talented 是有天赋的|intelligent=intelligent means clever, and it is not followed by *of* and an -ing word=intelligent 是聪明的，后面不接 *of* 加 -ing;talented=talented means very good at something, but it does not go with *of* like this=talented 是有天赋的，不和 *of* 这样连用|capable of · capable of doing|*capable* goes with *of*: capable *of* running|*capable* 后接 *of*：capable *of* running
+      frank|not liking a film;an essay too long;thanks for honesty|frank means saying what you really think; independent means not needing others|frank 是坦率的；independent 是独立的|independent=independent means not needing help from others, not saying what you really think=independent 是独立的，不是说真心话;talented=talented means very good at something, and an opinion cannot be talented=talented 是有天赋的，意见谈不上有天赋|to be frank · a frank opinion|*to be frank* starts a sentence that may not be nice to hear|*to be frank* 后面常是不太好听的真话
     `,
   },
 });

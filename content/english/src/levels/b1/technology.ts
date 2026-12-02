@@ -240,35 +240,21 @@ const research = vocabularyTopic({
   id: "b1-words-research-and-design",
   title: t("Research and Design", "研究和设计"),
   summary: t(
-    "Technology and scientific research; experiments and laboratories; discovering and discoveries; developing and development; designing, creating and artificial things.",
-    "技术和科学研究；实验和实验室；发现；发展和开发；设计、创造和人造的东西。",
+    "Scientific experiments and laboratories; discoveries and developments; artificial things; diagrams, patterns and functions.",
+    "科学实验和实验室；发现和发展；人造的东西；示意图、图案和功能。",
   ),
   intro: t(
-    "Scientists do **research** and **experiments** in a **laboratory** to **discover** new facts, and engineers **design** and **develop** new products. These words help you talk about science, technology and making new things.",
-    "科学家在 **laboratory**（实验室）里做 **research**（研究）和 **experiments**（实验），以 **discover**（发现）新事实；工程师则 **design**（设计）并 **develop**（开发）新产品。这些词帮你谈论科学、技术和创造新事物。",
+    "In the **laboratory** we did an **experiment**, drew a **diagram** of what happened, and saw a **pattern** in the results; it felt like a real **scientific** **discovery**. These words help you talk about how scientists and designers work.",
+    "我们在 **laboratory**（实验室）里做了一个 **experiment**（实验），画了 **diagram**（示意图），在结果里发现了一个 **pattern**（规律）；感觉像是一项真正的 **scientific**（科学的）**discovery**（发现）。这些词帮你谈论科学家和设计师怎样工作。",
   ),
   prerequisites: ["a2-words-machines"],
   words: [
-    word(
-      "technology technologies",
-      "the use of science to make machines and tools; machines and tools made this way",
-      "技术；科技",
-      "{Technology} has changed the way we work.|Laboratory Discovery | Schools use new {technologies} to help students learn.|laboratories discoveries | Phone {technology} improves every year.|laboratory discovery",
-      "science research",
-    ),
     word(
       "scientific",
       "of science, or done in the careful way of science",
       "科学的",
       "Our {scientific} experiment must be done carefully, step by step.|artificial anonymous | There is no {scientific} evidence for this.|artificial automatic | {Scientific} research takes many years.|Artificial Automatic",
       "artificial technology",
-    ),
-    word(
-      "research researches",
-      "careful study of a subject to find new facts",
-      "研究",
-      "She does {research} on brain diseases.|laboratory discovery | {Research} shows that sleep helps memory.|Laboratory Development | The university spends millions on {research}.|discovery experiment",
-      "experiment discovery",
     ),
     word(
       "experiment experiments",
@@ -285,25 +271,11 @@ const research = vocabularyTopic({
       "experiment research",
     ),
     word(
-      "discover discovers discovered discovering",
-      "to find or learn something for the first time",
-      "发现",
-      "Who {discovered} penicillin?|operated recorded | Scientists have {discovered} a new kind of frog living in the forest.|designed created | I {discovered} a great café near my house that I had never noticed before.|designed created",
-      "invent find",
-    ),
-    word(
       "discovery discoveries",
       "finding or learning something for the first time; something found or learned",
       "发现",
       "The {discovery} of fire changed human life.|technology laboratory | Scientists made an important {discovery}: they found a new planet.|development design | The museum shows great {discoveries}, like electricity and penicillin.|laboratories designs",
       "invention development",
-    ),
-    word(
-      "develop develops developed developing",
-      "to grow or change into something bigger or better; to make a new product or idea",
-      "发展；开发",
-      "The company is {developing} and testing a new kind of battery that it will sell next year.|discovering recording | Children {develop} very quickly, growing and learning every day.|discover design | Reading helps you {develop} your English.|discover create",
-      "create grow",
     ),
     word(
       "development developments",
@@ -313,55 +285,59 @@ const research = vocabularyTopic({
       "discovery research",
     ),
     word(
-      "design designs designed designing",
-      "to plan how something will look and work; a plan or a drawing of this",
-      "设计",
-      "She {designs} clothes for a famous brand.|discovers develops | The bridge was {designed} by a young engineer.|discovered researched | I like the {design} of your new phone.|research laboratory",
-      "create develop",
-    ),
-    word(
-      "create creates created creating",
-      "to make something new",
-      "创造；创建",
-      "The students {created} a website for their school.|discovered researched | This game was {created} by two teenagers.|discovered researched | The new factory will {create} 500 jobs.|discover research",
-      "design develop",
-    ),
-    word(
       "artificial",
       "made by people; not natural",
       "人造的；人工的",
       "The football pitch has {artificial} grass, not real grass.|scientific digital | These flowers are {artificial}. They're made of plastic.|scientific digital | {Artificial} intelligence can write and draw.|Scientific Digital",
       "fake scientific",
     ),
+    word(
+      "diagram diagrams",
+      "a simple drawing that shows how something works or where things are",
+      "图表；示意图",
+      "The {diagram} shows how water moves from the sea to the clouds. | Draw a {diagram} of the plant and name each part. | Follow the {diagram} to put the bed together.",
+      "laboratory discovery",
+    ),
+    word(
+      "pattern patterns",
+      "a design of shapes or lines that repeat; the way something usually happens",
+      "图案；模式；规律",
+      "The shirt has a {pattern} of red and white stripes. | Can you see the {pattern} in 2, 4, 6, 8? | Scientists study the {patterns} of the weather to make better forecasts.|laboratories developments",
+      "laboratory development",
+    ),
+    word(
+      "function functions functioned functioning",
+      "what something is for; to work in the right way",
+      "功能；运转",
+      "What is the {function} of this button? | The {function} of the heart is to pump blood. | The machine doesn't {function} when it gets too hot.|discover develop",
+      "laboratory development",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Discover* and *create* are different: you *discover* something that already exists but nobody knew about, and you *create* something that did not exist before. Ask whether the thing was already there.",
-        "*discover* 和 *create* 不同：*discover* 是找到本来就存在但没人知道的东西，*create* 是造出原本没有的东西。想一想那个东西是否本来就在。",
+        "You *do* or *carry out* an *experiment*, *make* a *discovery* and *draw* a *diagram*. Look at the verb before the gap.",
+        "说 *do* 或 *carry out* an *experiment*，*make* a *discovery*，*draw* a *diagram*。看空格前的动词。",
       ),
       meaning: t(
-        "*Research* is the careful study of a subject; an *experiment* is one scientific test inside that study. Check whether the meaning talks about a whole study or a single test.",
-        "*research* 是对一个课题的认真研究；*experiment* 是研究中的一次科学测试。看释义说的是整个研究还是一次测试。",
+        "A *discovery* is finding something new, and a *development* is a change or a step forward. A *pattern* is something that repeats, and a *function* is what a thing is for.",
+        "*discovery* 是新发现，*development* 是变化或进展。*pattern* 是重复出现的规律，*function* 是东西的用途。",
       ),
       spell: t(
-        "*Laboratory* ends in -ory: l-a-b-o-r-a-t-o-r-y; people often shorten it to *lab*.",
-        "*laboratory* 以 -ory 结尾：l-a-b-o-r-a-t-o-r-y；人们常简称 *lab*。",
+        "*Laboratory* is often shortened to *lab*; *scientific* has c twice: sci · en · tif · ic.",
+        "*laboratory* 常缩写成 *lab*；*scientific* 里有两个 c：sci · en · tif · ic。",
       ),
     },
     notes: `
-      technology|how we work;new tools for students;phones improving every year|technology is science used to make machines; a laboratory is a room|technology 是科技；laboratory 是实验室|Laboratory/laboratory/laboratories=a laboratory is a room where scientists work, not the use of science to make tools=laboratory 是实验室，不是科技;Discovery/discovery/discoveries=a discovery is finding something, not machines and tools=discovery 是发现，不是机器和工具|new technology · phone technology|adjective *technological*|形容词 *technological*
       scientific|an experiment done step by step;evidence;research that takes years|scientific means of science; artificial means made by people|scientific 是科学的；artificial 是人造的|artificial/Artificial=artificial means made by people, not done in the careful way of science=artificial 是人造的，不是科学的;anonymous=anonymous means with no name, not of science=anonymous 是匿名的，不是科学的;automatic/Automatic=automatic means working by itself, not of science=automatic 是自动的，不是科学的|scientific research · scientific evidence|from *science*|来自 *science*
-      research|brain diseases;sleep and memory;millions spent by a university|research is careful study to find facts; a laboratory is a room|research 是研究；laboratory 是实验室|laboratory/Laboratory=a laboratory is a room, not careful study=laboratory 是实验室，不是研究;discovery=a discovery is something found, not the study itself=discovery 是发现，不是研究本身;Development=development is growth or change, not careful study=development 是发展，不是研究;experiment=an experiment is one test, not all the careful study=experiment 是一次实验，不是全部研究|do research · research on|usually no plural|通常不用复数
       experiment|ice and salt;plants needing light;testing ideas|an experiment is a scientific test; a laboratory is a room|experiment 是实验；laboratory 是实验室|laboratory/laboratories=a laboratory is a room, not a test you do=laboratory 是实验室，不是做的测试;development/developments=development is growth or change, not a test=development 是发展，不是测试|do an experiment · a science experiment|verb too: experiment with|也是动词：experiment with
       laboratory|the third floor;a new science one;samples sent there|a laboratory is a room where scientists work; a discovery is something found|laboratory 是实验室；discovery 是发现|discovery=a discovery is something found, not a room where scientists work=discovery 是发现，不是工作的房间;experiment=an experiment is a test, not a room=experiment 是实验，不是房间;development=development is growth or change, not a room=development 是发展，不是房间|a science laboratory · in the laboratory|short form *lab*|简称 *lab*
-      discover|penicillin;a new frog in the forest;a café never noticed before|to discover is to find something for the first time; to create is to make something new|discover 是发现；create 是创造|operated=to operate is to use a machine or do surgery, not to find something first=operate 是操作或做手术，不是发现;recorded=to record is to store sound or pictures, not to find something first=record 是录制，不是发现;designed=to design is to plan something new, not to find something that was there=design 是设计新东西，不是发现已有的;created=to create is to make something new, not to find what was there=create 是创造，不是发现|discover a new species · discover that|noun *discovery*|名词 *discovery*
       discovery|fire;a new planet;electricity and penicillin|a discovery is something found for the first time; a development is a growth or change|discovery 是发现；development 是发展|technology=technology is machines and tools, not finding fire=technology 是科技，不是发现火;laboratory/laboratories=a laboratory is a room, not something found=laboratory 是实验室，不是发现;development=a development is growth or change, not finding a planet=development 是发展，不是发现行星;design/designs=a design is a plan or drawing, not something found=design 是设计，不是发现|make a discovery · the discovery of|from *discover*|来自 *discover*
-      develop|a battery tested to sell next year;children growing and learning;your English|to develop is to grow or make a new product; to discover is to find|develop 是发展、开发；discover 是发现|discovering/discover=to discover is to find something that was there, not to make or grow it=discover 是找到已有的，不是开发或成长;recording=to record is to store sound or pictures, not to make a new product=record 是录制，不是开发;design=to design is to plan how something looks, not to grow=design 是设计，不是成长;create=to create is to make something new, not to grow a skill=create 是创造，不是提高能力|develop a product · develop quickly|noun *development*|名词 *development*
       development|a child's growth;news in a story;ten years for a drug|development is growth or change; a discovery is something found|development 是发展；discovery 是发现|discovery/discoveries=a discovery is something found, not growth=discovery 是发现，不是成长;laboratory/laboratories=a laboratory is a room, not growth or change=laboratory 是实验室，不是发展变化;experiment=an experiment is one test, not the ten years of making a drug=experiment 是一次实验，不是十年的研发|a child's development · new developments|from *develop* + *-ment*|由 *develop* 加 *-ment* 构成
-      design|clothes for a famous brand;a bridge by an engineer;a new phone's look|to design is to plan how something looks and works; to discover is to find|design 是设计；discover 是发现|discovers/discovered=to discover is to find something that was there, not to plan how it looks=discover 是发现，不是设计;develops=to develop is to grow or work on a product over time, not to plan how clothes look=develop 是开发，不是设计服装;researched=to research is to study, not to plan how a bridge looks=research 是研究，不是设计;research=research is careful study, not how a phone looks=research 是研究，不是外观设计;laboratory=a laboratory is a room, not how a phone looks=laboratory 是实验室，不是外观|design clothes · the design of|the g is silent|g 不发音
-      create|a school website;a game by two teenagers;500 jobs|to create is to make something new; to discover is to find|create 是创造；discover 是发现|discovered/discover=to discover is to find something that was there, not to make something new=discover 是发现已有的，不是创造新的;researched/research=to research is to study, not to make something new=research 是研究，不是创造|create a website · create jobs|noun *creation*|名词 *creation*
       artificial|grass that isn't real;plastic flowers;intelligence that can write and draw|artificial means made by people; scientific means of science|artificial 是人造的；scientific 是科学的|scientific/Scientific=scientific means of science, not made by people instead of nature=scientific 是科学的，不是人造的;digital/Digital=digital means using computers, not made of plastic instead of nature=digital 是数字的，不是人造代替天然的|artificial grass · artificial intelligence|opposite *natural*|反义词 *natural*
+      diagram|water from sea to clouds;parts of a plant;putting a bed together|a diagram is a simple drawing that explains something; a laboratory is a room for experiments|diagram 是示意图；laboratory 是实验室|laboratory=a laboratory is a room for experiments, not a drawing you follow or draw=laboratory 是实验室，不是可以照着做或画的图;discovery=a discovery is finding something new, not a drawing that shows the parts of a plant=discovery 是发现，不是标出植物各部分的图|draw a diagram · the diagram shows|*diagram* ends in -gram, like *program*|*diagram* 以 -gram 结尾，和 *program* 一样
+      pattern|red and white stripes;the numbers 2, 4, 6, 8;weather forecasts|a pattern is something that repeats; a development is a change or a step forward|pattern 是图案或规律；development 是发展|laboratory/laboratories=a laboratory is a room for experiments, not stripes on a shirt or a way the weather repeats=laboratory 是实验室，不是衬衫上的条纹或天气的规律;development/developments=a development is a change or a new step, not lines that repeat on a shirt=development 是发展变化，不是衬衫上重复的线条|a pattern of stripes · see a pattern|*pattern* has double t: pat · tern|*pattern* 的 t 双写：pat · tern
+      function|a button;the heart pumping blood;a machine that gets too hot|a function is what something is for; a laboratory is a room for experiments|function 是功能；laboratory 是实验室|laboratory=a laboratory is a room for experiments, not what a button or a heart is for=laboratory 是实验室，不是按钮或心脏的作用;development=a development is a change or a step forward, not what a button is for=development 是发展，不是按钮的用途;discover=to discover is to find something new, not to work in the right way=discover 是发现，不是正常运转;develop=to develop is to grow or make something new, and a hot machine does not stop doing that=develop 是发展或研制，不是机器正常工作|the function of · function well|*function* ends in -tion, said *shun*|*function* 以 -tion 结尾，读作 *shun*
     `,
   },
 });
@@ -500,12 +476,12 @@ const machines = vocabularyTopic({
   id: "b1-words-tech-verbs",
   title: t("What Machines Do", "机器能做什么"),
   summary: t(
-    "Accessing, operating and replacing; depending and relying; allowing and enabling; communicating and recording; measuring, controlling and automatic machines.",
-    "访问、操作和取代；依靠和依赖；允许和使能够；交流和记录；测量、控制和自动的机器。",
+    "Accessing and replacing; relying and enabling; measuring and automatic machines; attaching, selecting and containing.",
+    "访问和替换；依赖和使能够；测量和自动的机器；附上、选择和包含。",
   ),
   intro: t(
-    "An app may **allow** you to **access** your files, **enable** you to **control** the lights, or **record** and **measure** how far you walk. These words help you talk about what technology lets you do.",
-    "一个应用可能 **allow**（允许）你 **access**（访问）文件，**enable**（使能够）你 **control**（控制）灯光，或者 **record**（记录）、**measure**（测量）你走了多远。这些词帮你谈论科技能让你做什么。",
+    "An app may **enable** you to **access** your files, **select** a photo and **attach** it to an email, or **measure** how far you walk. These words help you talk about what technology lets you do.",
+    "一个应用可能 **enable**（使能够）你 **access**（访问）文件，**select**（选择）一张照片 **attach**（附加）到邮件里，或者 **measure**（测量）你走了多远。这些词帮你谈论科技能让你做什么。",
   ),
   prerequisites: ["b1-words-digital"],
   words: [
@@ -517,26 +493,11 @@ const machines = vocabularyTopic({
       "measure record",
     ),
     word(
-      "operate operates operated operating",
-      "to make a machine work; (of a doctor) to do an operation",
-      "操作；做手术",
-      "Can you {operate} this machine and make it work? | The doctors {operated} on her knee.|depended relied | The lift is {operated} by a button.",
-      "measure record",
-    ),
-    word(
       "replace replaces replaced replacing",
       "to take the place of something; to put something new in place of something old",
       "取代；替换",
       "Robots may {replace} some workers in the future and do their jobs instead. | I need to {replace} the old battery in my watch with a new one. | The old bridge was {replaced} by a new one.|controlled recorded",
       "control record",
-    ),
-    word(
-      "depend depends depended depending",
-      "to need someone or something; to change because of something else",
-      "依靠；取决于",
-      '"Are you coming?" "It {depends} on the weather: if it rains, I\'ll stay home."|operates focuses | Many old people {depend} on their families for food and money. | We humans {depend} on electricity for almost everything we do.',
-      "operate focus",
-      "rely",
     ),
     word(
       "rely relies relied relying",
@@ -547,32 +508,11 @@ const machines = vocabularyTopic({
       "depend",
     ),
     word(
-      "allow allows allowed allowing",
-      "to let someone do something; to make something possible",
-      "允许",
-      "Phones are not {allowed} in the exam room: leave them outside.|controlled replaced | My parents don't {allow} me to stay out late: I must be home by nine. | The app {allows} you to send money to friends: it makes it possible.|tells asks",
-      "tell ask",
-    ),
-    word(
       "enable enables enabled enabling",
       "to make it possible for someone to do something",
       "使能够",
       "The internet {enables} us to work from home: it makes it possible.|tells asks | This money will {enable} the school to buy new computers. | Glasses {enable} me to see clearly.",
       "tell ask",
-    ),
-    word(
-      "communicate communicates communicated communicating",
-      "to share information or feelings with someone",
-      "交流；沟通",
-      "We {communicate} by email: we write to each other every day. | Dolphins {communicate} with sounds, talking to each other. | It's hard to {communicate} when you don't speak the language.|operate measure",
-      "operate travel",
-    ),
-    word(
-      "record records recorded recording",
-      "to store sounds or pictures so they can be heard or seen again; to write down information",
-      "录制；记录",
-      "We {recorded} a song in a real studio.|measured controlled | Can you {record} the match for me? I'll be out. | The nurse {records} your weight by writing it in a book.|measures controls",
-      "measure control",
     ),
     word(
       "measure measures measured measuring",
@@ -582,48 +522,59 @@ const machines = vocabularyTopic({
       "control replace",
     ),
     word(
-      "control controls controlled controlling",
-      "to make something or someone do what you want; the power to do this",
-      "控制",
-      "You can {control} the lights with your phone: turn them on and off. | The driver lost {control} of the car, and it went off the road.|track help | The pilot {controlled} the plane through the storm.|measured recorded",
-      "measure record",
-    ),
-    word(
       "automatic",
       "working by itself, without a person controlling it",
       "自动的",
       "The doors are {automatic}. They open when you walk up to them.|wireless anonymous | The {automatic} gearbox in my car changes gear by itself.|wireless anonymous | The heating is {automatic}. It comes on at six.|wireless anonymous",
       "digital wireless",
     ),
+    word(
+      "attach attaches attached attaching",
+      "to fix or join one thing to another; to add a file to an email",
+      "附上；把……固定",
+      "Please {attach} a photo to your form. | I {attached} the file to the email before I sent it.|replaced measured | The lamp is {attached} to the wall with two screws.|replaced measured",
+      "replace measure",
+    ),
+    word(
+      "select selects selected selecting",
+      "to choose",
+      "选择；挑选",
+      "You can {select} a song from the list. | She was {selected} to play for the national team.|measured relied | Click to {select} the file you want to open.",
+      "measure rely",
+    ),
+    word(
+      "contain contains contained containing",
+      "to have something inside",
+      "包含；装有",
+      "This box {contains} old photos. | Orange juice {contains} a lot of sugar. | The bottle can {contain} two liters of water.",
+      "rely access",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Depend* and *rely* are always followed by *on*: *depend on*, *rely on*. *Allow* and *enable* are followed by a person and *to*: *allow* me *to* go. Look at the words after the gap.",
-        "*depend* 和 *rely* 后面总接 *on*：*depend on*、*rely on*。*allow* 和 *enable* 后面接人再接 *to*：*allow* me *to* go。看空格后面的词。",
+        "*Rely* is always followed by *on*, *attach* by *to*, and *enable* by a person and *to*: *enable* me *to* go. Look at the words after the gap.",
+        "*rely* 后面总接 *on*，*attach* 接 *to*，*enable* 接人再接 *to*：*enable* me *to* go。看空格后面的词。",
       ),
       meaning: t(
-        "*Record* and *measure* both deal with information, but you *measure* to find a size or an amount, and you *record* to store it so it can be seen or heard again. Check whether the meaning says find or store.",
-        "*record* 和 *measure* 都和信息有关，但 *measure* 是测出大小或数量，*record* 是存下来以后再看再听。看释义说的是测出还是存下。",
+        "To *replace* is to put a new thing in the place of an old one, and to *select* is to choose. To *contain* is to have something inside.",
+        "*replace* 是用新的换掉旧的，*select* 是挑选。*contain* 是里面装有。",
       ),
       spell: t(
-        "*Rely* changes y to i before -es and -ed: *relies*, *relied*, but keeps it in *relying*.",
-        "*rely* 加 -es 和 -ed 时 y 变 i：*relies*、*relied*；但 *relying* 保留 y。",
+        "*Rely* changes y to i before -es and -ed: *relies*, *relied*, but keeps it in *relying*. *Attach* has double t.",
+        "*rely* 加 -es 和 -ed 时 y 变 i：*relies*、*relied*；但 *relying* 保留 y。*attach* 的 t 双写。",
       ),
     },
     notes: `
       access|email from any computer;a room only staff can enter;a website that is down|to access is to get into or use; to measure is to find a size|access 是访问、进入；measure 是测量|measure=to measure is to find a size or amount, not to get into a website=measure 是测量，不是进入网站;record=to record is to store sound or pictures, not to get into a website=record 是录制，不是访问网站;control=control is power over something, not the way into a room=control 是控制权，不是进门的权利;help=help is support from others, not the way into a room=help 是帮助，不是进门的权利|access a website · have access to|noun and verb|既是名词也是动词
-      operate|a machine that works;surgery on a knee;a lift run by a button|to operate is to make a machine work or to do surgery; to measure is to find a size|operate 是操作、做手术；measure 是测量|measure/measured=to measure is to find a size, not to make a machine work=measure 是测量，不是操作机器;record/recorded=to record is to store sound or pictures, not to make a machine work=record 是录制，不是操作机器;depended=to depend on is to need, not to do surgery=depend on 是依靠，不是做手术;relied=to rely on is to trust, not to do surgery=rely on 是依赖，不是做手术|operate a machine · operate on a patient|noun *operation*|名词 *operation*
       replace|robots doing workers' jobs;a new watch battery;a new bridge for an old one|to replace is to put something new in place of the old; to control is to make something do what you want|replace 是替换；control 是控制|control/controlled=to control is to make something do what you want, not to put a new one in its place=control 是控制，不是替换;record/recorded=to record is to store sound or pictures, not to put something new in place=record 是录制，不是替换|replace a battery · replace with|*re-* + *place*: put in place again|*re-* 加 *place*：重新放置
-      depend|weather and staying home;food and money from families;electricity for everything|to depend on is to need; to focus on is to give attention to|depend 是依靠、取决于；focus 是集中注意力|operate/operates=to operate is to make a machine work, not to need someone or change because of something=operate 是操作，不是依靠或取决于;focus/focuses=to focus on is to give your attention to, not to need or change because of=focus 是专注于，不是依靠或取决于|depend on · it depends|always with *on*|总是和 *on* 连用
       rely|me being there to help;phones for sums;rain for crops|to rely on is to need or trust; to focus on is to pay attention to|rely 是依赖；focus 是专注|operate=to operate is to make a machine work, not to need or trust someone=operate 是操作机器，不是依赖;focus=to focus on is to pay attention to, not to trust that someone will help=focus 是专注，不是信赖|rely on · you can rely on me|*relies*, *relied*: y becomes i|*relies*、*relied*：y 变 i
-      allow|phones left outside an exam;home by nine;an app making payments possible|to allow is to let someone do something; to tell is to give an instruction|allow 是允许；tell 是告诉|controlled=to control is to make something do what you want, not to let it be somewhere=control 是控制，不是允许;replaced=to replace is to put something new instead, not to let it be somewhere=replace 是替换，不是允许;tell/tells=to tell someone to do something is to order it, not to let them=tell 是叫人做，不是允许;ask/asks=to ask someone to do something is to request it, not to let them=ask 是请求，不是允许|allow someone to · not allowed|*allow* rhymes with *now*|*allow* 和 *now* 押韵
       enable|working from home;money for new computers;seeing clearly with glasses|to enable is to make something possible; to ask is to request|enable 是使能够；ask 是请求|tell/tells=to tell someone to do something is to give an order, not to make it possible=tell 是吩咐，不是使能够;ask/asks=to ask someone to do something is to request it, not to make it possible=ask 是请求，不是使能够|enable someone to · enable you to|*en-* + *able*: make able|*en-* 加 *able*：使能够
-      communicate|writing by email every day;dolphins and sounds;not speaking the language|to communicate is to share information; to travel is to go from place to place|communicate 是交流；travel 是旅行|operate=to operate is to make a machine work, not to share information=operate 是操作机器，不是交流;travel=to travel is to go from place to place, not to share information=travel 是旅行，不是交流;measure=to measure is to find a size, not to share feelings=measure 是测量，不是交流|communicate by email · communicate with|noun *communication*|名词 *communication*
-      record|a song in a studio;a match while I'm out;weight written in a book|to record is to store sound, pictures or information; to measure is to find a size|record 是录制、记录；measure 是测量|measure/measured/measures=to measure is to find a size or amount, not to store it to see again=measure 是测量，不是存下来;control/controlled/controls=to control is to make something do what you want, not to store it=control 是控制，不是记录|record a song · record the match|noun *record*: stress on *REC*; verb: stress on *CORD*|名词重音在 *REC*，动词重音在 *CORD*
       measure|height with a ruler;kilometers walked;a room before buying a carpet|to measure is to find the size or amount; to control is to make something do what you want|measure 是测量；control 是控制|controlled/controls/Control=to control is to make something do what you want, not to find its size=control 是控制，不是测量;replaced/replaces/Replace=to replace is to put something new instead, not to find its size=replace 是替换，不是测量|measure the room · measure your height|noun *measurement*|名词 *measurement*
-      control|lights turned on and off by phone;a car going off the road;a plane through a storm|to control is to make something do what you want; to measure is to find a size|control 是控制；measure 是测量|measure/measured=to measure is to find a size, not to make something do what you want=measure 是测量，不是控制;record/recorded=to record is to store sound or pictures, not to make something do what you want=record 是录制，不是控制;track=to lose track of something is to stop knowing where it is, not to stop steering it=lose track 是不知道在哪儿，不是失控;help=help is support from others, not the power to steer a car=help 是帮助，不是驾驶的控制力|lose control · control the lights|double l in *controlled*|*controlled* 双写 l
       automatic|doors that open by themselves;a gearbox changing gear itself;heating that comes on at six|automatic means working by itself; wireless means without wires|automatic 是自动的；wireless 是无线的|wireless=wireless means without wires, not working by itself=wireless 是无线的，不是自动的;anonymous=anonymous means with no name, not working by itself=anonymous 是匿名的，不是自动的|automatic doors · an automatic car|adverb *automatically*|副词 *automatically*
+      attach|a photo on a form;a file with an email;a lamp on a wall|to attach is to join one thing to another; to replace is to put a new thing in place of an old one|attach 是附上；replace 是替换|replace/replaced=to replace is to put a new thing in the place of an old one, and it does not go with *to* like this=replace 是替换，不这样和 *to* 连用;measure/measured=to measure is to find a size, not to fix one thing to another=measure 是测量，不是把东西固定上|attach a file · attach something to|*attach* has tt and ends in -ch|*attach* 有两个 t，以 -ch 结尾
+      select|a song from a list;a place on the national team;a file to open|to select is to choose; to measure is to find a size|select 是选择；measure 是测量|measure/measured=to measure is to find a size or an amount, not to choose one from many=measure 是测量，不是从许多中挑一个;rely/relied=to rely on is to need someone, and it does not take a song or a file after it=rely 是依靠，后面不能直接接歌或文件|select from a list · be selected for|*select* is se + *lect*, like *collect*|*select* 是 se 加 *lect*，和 *collect* 一样
+      contain|a box of old photos;sugar in orange juice;two liters in a bottle|to contain is to have something inside; to access is to get into something|contain 是包含；access 是访问|rely/relies=to rely on is to need someone or something, and a box cannot need photos=rely 是依靠，盒子不会依靠照片;access/accesses=to access is to get into a place or a file, not to have something inside=access 是进入或访问，不是里面装着|contain sugar · contain water|*contain* ends in -ain, like *rain*|*contain* 以 -ain 结尾，和 *rain* 一样
     `,
   },
 });

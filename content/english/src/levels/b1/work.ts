@@ -243,63 +243,21 @@ const business = vocabularyTopic({
   id: "b1-words-business",
   title: t("Business", "商业"),
   summary: t(
-    "Business and industry; products and services; trade, profit and loss; income, tax and budgets; investing and brands.",
-    "商业和工业；产品和服务；贸易、利润和亏损；收入、税和预算；投资和品牌。",
+    "Profit, income and tax; investing and brands; organizations, committees and chiefs; proposals.",
+    "利润、收入和税；投资和品牌；组织、委员会和负责人；提议。",
   ),
   intro: t(
-    "A **business** sells a **product** or a **service**, pays **tax** on its **income**, and hopes to make a **profit**, not a **loss**. These words help you talk about how companies make and spend money.",
-    "一家 **business**（企业）出售 **product**（产品）或 **service**（服务），为 **income**（收入）缴 **tax**（税），希望获得 **profit**（利润）而不是 **loss**（亏损）。这些词帮你谈论公司怎样赚钱、花钱。",
+    "The **committee** of our sports club heard a **proposal** from the **chief** coach: to **invest** our **income** in a new field. These words help you talk about how companies and organizations make and spend money.",
+    "我们体育俱乐部的 **committee**（委员会）听取了 **chief**（总）教练的一项 **proposal**（提议）：把 **income**（收入）**invest**（投资）到一块新场地上。这些词帮你谈论公司和组织怎样赚钱、花钱。",
   ),
   prerequisites: ["b1-words-workplace"],
   words: [
-    word(
-      "business businesses",
-      "the work of buying and selling; a company",
-      "商业；企业",
-      "My aunt runs a small {business}: she sells cakes from her shop.|profit tax | Is your trip for {business} or pleasure?|industry brand | Many {businesses} closed during the storm.|profits taxes",
-      "industry brand",
-    ),
-    word(
-      "industry industries",
-      "the businesses that make one kind of thing, or that make things in factories",
-      "工业；行业",
-      "The car {industry} employs thousands of people.|profit budget | Tourism is the biggest {industry} on the island: most people work in hotels.|budget tax | New {industries}, with factories making cars and phones, are growing in the area.|budgets incomes",
-      "business product",
-    ),
-    word(
-      "product products",
-      "a thing that is made to be sold",
-      "产品",
-      "This shop sells local {products}.|taxes losses | Our new {product} will be in shops next month.|service income | Milk and cheese are dairy {products}.|services incomes",
-      "service brand",
-    ),
-    word(
-      "service services",
-      "work that a company does for people, not a thing it makes",
-      "服务",
-      "The food was good, but the {service} was slow.|product brand | The bus {service} stops at midnight.|product tax | The bank offers many {services}, such as advice about money.|taxes profits",
-      "product trade",
-    ),
-    word(
-      "trade trades traded trading",
-      "the buying and selling of goods, often between countries; to exchange one thing for another",
-      "贸易；交换",
-      "{Trade}, the buying and selling of goods between the two countries, has grown.|Brand Profit | The city grew rich from the silk {trade}.|budget income | The two boys {traded} stickers at lunch.|invested budgeted",
-      "invest service",
-    ),
     word(
       "profit profits",
       "the money a business makes after it has paid what things cost",
       "利润",
       "The shop made a {profit} of 5,000 yuan last month.|brand budget | We sold the car at a {profit}.|brand service | The company's {profits} rose by ten percent.|brands services",
       "loss income",
-    ),
-    word(
-      "loss losses",
-      "money that a business loses; the act of losing something",
-      "亏损；损失",
-      "The company made a {loss} this year, so nobody got a bonus.|profit brand | The {loss} of his job, when the factory closed, was a shock.|profit income | The storm caused heavy {losses} to farmers.|profits brands",
-      "profit tax",
     ),
     word(
       "income incomes",
@@ -316,13 +274,6 @@ const business = vocabularyTopic({
       "income budget",
     ),
     word(
-      "budget budgets",
-      "the amount of money you have to spend, and a plan for it",
-      "预算",
-      "We're on a tight {budget}, so we can't eat out.|brand tax | The school's {budget} for books is very small.|brand product | Every department plans its {budget} for the year.|brand product",
-      "income tax",
-    ),
-    word(
       "invest invests invested investing",
       "to put money or time into something to get more back later",
       "投资",
@@ -336,35 +287,60 @@ const business = vocabularyTopic({
       "What {brand} of phone do you have?|service budget | This is my favorite {brand} of tea.|service tax | Some {brands} of shoes are very expensive.|services budgets",
       "product industry",
     ),
+    word(
+      "organization organizations",
+      "a group of people who work together for a purpose, such as a company, a club or a charity",
+      "组织；机构",
+      "The Red Cross is a large {organization} that helps people after wars and disasters. | Our school has a student {organization} that plans the spring festival. | Many {organizations} sent food after the earthquake.|profits brands",
+      "profit brand",
+    ),
+    word(
+      "committee committees",
+      "a small group of people chosen to make decisions for a bigger group",
+      "委员会",
+      "The {committee} meets every Monday to plan the school festival. | She was chosen to join the sports {committee}. | The {committee} voted to build a new playground.",
+      "brand income",
+    ),
+    word(
+      "chief chiefs",
+      "the head or leader of a group; most important",
+      "首领；主要的",
+      "The fire {chief} told everyone to leave the building. | Cost is our {chief} problem: we don't have enough money. | The police {chief} spoke to reporters about the crime.",
+      "profit income",
+    ),
+    word(
+      "proposal proposals",
+      "a plan or an idea put forward for people to decide on",
+      "提议；建议",
+      "The class voted on her {proposal} for a trip to the zoo. | The city has a {proposal} to build a new bridge. | We sent our {proposal} to the head teacher, and she said yes.",
+      "income tax",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Make* goes with *a profit* and *a loss*; *pay* goes with *tax*; *invest* is followed by *in*. Look at the verb before the gap or the small word after it.",
-        "*make* 和 *a profit*、*a loss* 搭配；*pay* 和 *tax* 搭配；*invest* 后面接 *in*。看空格前的动词或空格后的小词。",
+        "*Make* goes with *a profit*; *pay* goes with *tax*; *invest* is followed by *in*. Look at the verb before the gap or the small word after it.",
+        "*make* 和 *a profit* 搭配；*pay* 和 *tax* 搭配；*invest* 后面接 *in*。看空格前的动词或空格后的小词。",
       ),
       meaning: t(
-        "*Income* is all the money that comes in, while *profit* is what is left after a business has paid its costs. Check whether the meaning takes the costs away.",
-        "*income* 是进来的全部钱，*profit* 是企业付完成本后剩下的钱。看释义有没有减去成本。",
+        "*Income* is all the money that comes in, while *profit* is what is left after a business has paid its costs. A *committee* is a small group that decides, and a *proposal* is the plan it decides on.",
+        "*income* 是进来的全部钱，*profit* 是付完成本后剩下的钱。*committee* 是做决定的小组，*proposal* 是交给它决定的方案。",
       ),
       spell: t(
-        "*Business* has an *i* you don't hear: *bus-i-ness*. *Industry* ends in *-y*, which becomes *-ies* in the plural.",
-        "*business* 中间有一个不发音的 *i*：*bus-i-ness*。*industry* 结尾的 *-y* 复数变 *-ies*。",
+        "*Committee* doubles m, t and e; *chief* is i before e; American *organization* has z, British *organisation* has s.",
+        "*committee* 的 m、t、e 都双写；*chief* 是 i 在 e 前；美式 *organization* 用 z，英式 *organisation* 用 s。",
       ),
     },
     notes: `
-      business|an aunt's cake shop;a trip for work;companies closed by a storm|a business is a company or the work of buying and selling; an industry is all the businesses of one kind|business 是企业、商业；industry 是行业|profit/profits=a profit is money a business makes, not a company you run=profit 是利润，不是你经营的公司;tax/taxes=a tax is money paid to the government, not a company=tax 是税，不是公司;industry=an industry is all the businesses of one kind, not the reason for one trip=industry 是整个行业，不是出行目的;brand=a brand is the name of a product, not the reason for a trip=brand 是品牌，不是出行目的|run a business · on business|silent *i*: *bus-i-ness*|不发音的 *i*：*bus-i-ness*
-      industry|cars and thousands of jobs;tourism and hotels;factories making phones|an industry is the businesses that make one kind of thing; a business is one company|industry 是工业、行业；business 是一家企业|profit=a profit is money a business makes, it does not employ people=profit 是利润，不雇人;budget/budgets=a budget is money to spend, not businesses where people work=budget 是预算，不是行业;tax=a tax is paid to the government, people do not work in it=tax 是税，人们不在其中工作;incomes=incomes are money people get, not businesses with factories=income 是收入，不是有工厂的行业|the car industry · heavy industry|plural *industries*|复数 *industries*
-      product|local things sold in a shop;something new in shops;milk and cheese|a product is a thing made to be sold; a service is work done for people|product 是产品；service 是服务|taxes=taxes are money paid to the government, not things a shop sells=tax 是税，不是商品;losses=losses are money a business loses, not things in a shop=loss 是亏损，不是商品;service/services=a service is work done for people, not a thing you can put in shops or eat=service 是服务，不是能摆上货架或吃的东西;income/incomes=income is money you get, not a thing made to be sold=income 是收入，不是产品|a new product · dairy products|verb *produce*|动词 *produce*
-      service|slow waiters;buses until midnight;advice from a bank|a service is work a company does for people; a product is a thing it makes|service 是服务；product 是产品|product=a product is a thing that is made, not work done for people=product 是产品，不是服务;brand=a brand is the name of a product, it is not slow or fast=brand 是品牌，没有快慢;tax=a tax is money paid to the government, not buses that run=tax 是税，不是公交服务;taxes=taxes are paid to the government, not things a bank offers=tax 是税，不是银行的业务;profits=profits are money a business makes, not help it gives people=profit 是利润，不是提供的服务|good service · a bus service|verb *serve*|动词 *serve*
-      trade|buying and selling between countries;silk;stickers at lunch|trade is buying and selling, or exchanging; to invest is to put money in to get more back|trade 是贸易、交换；invest 是投资|Brand=a brand is the name of a product, not the buying and selling between countries=brand 是品牌，不是国家间的买卖;Profit=profit is money one business makes, not buying and selling between countries=profit 是利润，不是贸易;budget=a budget is money to spend, a city does not grow rich from it=budget 是预算，城市不会靠它致富;income=income is money you get, not the buying and selling of silk=income 是收入，不是丝绸贸易;invested=to invest is to put money in to get more back, not to swap stickers=invest 是投资，不是交换贴纸;budgeted=to budget is to plan spending, not to swap stickers=budget 是做预算，不是交换|the silk trade · trade with|noun and verb|既是名词也是动词
       profit|5,000 yuan last month;selling a car for more;a rise of ten percent|a profit is money made after costs are paid; income is all the money that comes in|profit 是利润；income 是收入|brand/brands=a brand is the name of a product, not money a shop makes=brand 是品牌，不是赚的钱;budget=a budget is money to spend, not money you make from selling=budget 是预算，不是利润;service/services=a service is work done for people, not money made after costs=service 是服务，不是利润|make a profit · at a profit|opposite of *loss*|反义词 *loss*
-      loss|no bonus this year;losing a job when a factory closed;farmers after a storm|a loss is money a business loses, or losing something; a profit is money it makes|loss 是亏损、损失；profit 是利润|profit/profits=a profit is money made, so it would not stop a bonus or hurt farmers=profit 是赚的钱，不会让人拿不到奖金或让农民受损;brand/brands=a brand is the name of a product, not money a business loses=brand 是品牌，不是亏损;income=income is money you get, not losing your job=income 是收入，不是失业|make a loss · heavy losses|verb *lose*|动词 *lose*
       income|half on rent;families with little money;double after changing jobs|income is money you get from work; tax is money you pay to the government|income 是收入；tax 是税|tax/taxes=tax is money you pay to the government, not money you get from work=tax 是要交的税，不是收入;brand=a brand is the name of a product, not money you get=brand 是品牌，不是收入;products/product=products are things made to be sold, not money you get from work=product 是产品，不是收入|a low income · income tax|*in* + *come*: money coming in|*in* 加 *come*：进来的钱
       tax|included in a price;paid by everyone who works;raised on cigarettes|tax is money you must pay to the government; income is money you get|tax 是税；income 是收入|income/incomes=income is money you get, not money you pay to the government=income 是收入，不是交给政府的税;brand/brands=a brand is the name of a product, not money paid to the government=brand 是品牌，不是税|pay tax · tax on cigarettes|plural *taxes*|复数 *taxes*
-      budget|not eating out;money for school books;each department's plan for the year|a budget is the money you have to spend and a plan for it; tax is money you pay to the government|budget 是预算；tax 是税|brand=a brand is the name of a product, not money you plan to spend=brand 是品牌，不是预算;tax=tax is money you pay to the government, not money you have to spend=tax 是交给政府的钱，不是可支配的预算;product=a product is a thing made to be sold, not money you plan to spend=product 是产品，不是预算|on a tight budget · a budget for|also a verb: to plan spending|也是动词：做预算
       invest|savings in a restaurant;time in education;a city and new bus lanes|to invest is to put money or time in to get more back; to trade is to buy and sell|invest 是投资；trade 是贸易、交换|traded/trade/trading=to trade is to buy and sell or swap, not to put money in to get more back later=trade 是买卖、交换，不是投资;budgeted/budget/budgeting=to budget is to plan how to spend money, not to put it into something to get more back=budget 是规划开支，不是投资|invest in · invest money|noun *investment*|名词 *investment*
       brand|phones;a favorite tea;expensive shoes|a brand is the name of a product made by one company; a product is the thing itself|brand 是品牌；product 是产品本身|service/services=a service is work done for people, not the name of a phone or a tea=service 是服务，不是手机或茶叶的牌子;budget/budgets=a budget is money to spend, not the name of a product=budget 是预算，不是品牌;tax=a tax is money paid to the government, not a name on a tea=tax 是税，不是茶叶的牌子|a brand of · a famous brand|*brand-new*: completely new|*brand-new*：全新的
+      organization|helping after wars and disasters;planning the spring festival;sending food after an earthquake|an organization is a group of people working together; a brand is the name of a company's products|organization 是组织；brand 是品牌|profit/profits=a profit is money left after costs, and it cannot help people or plan a festival=profit 是利润，不能帮人，也不能筹办节日;brand/brands=a brand is the name a company puts on its products, not a group of people who help others=brand 是品牌名，不是一群帮助别人的人|a large organization · a student organization|American *organization* has z; British *organisation* has s|美式拼写 *organization* 用 z，英式 *organisation* 用 s
+      committee|meeting every Monday;being chosen to join;a vote for a playground|a committee is a small group that decides things; a brand is a name for a company's products|committee 是委员会；brand 是品牌|brand=a brand is the name of a company's products, and it cannot meet, vote or be joined=brand 是品牌，不会开会、投票，也不能加入;income=income is money that comes in, not a group of people who decide things=income 是收入，不是做决定的一群人|join a committee · the committee meets|double m, double t and double e: *committee*|m、t、e 都要双写：*committee*
+      chief|telling everyone to leave a burning building;not enough money;speaking to reporters about a crime|a chief is a leader, or the most important one; a profit is money left after costs|chief 是首领，或主要的；profit 是利润|profit=a profit is money left after costs, and it cannot tell people what to do or speak to reporters=profit 是利润，不会指挥别人，也不会对记者讲话;income=income is money that comes in, not the person who leads the police or the firefighters=income 是收入，不是警察或消防员的头|the fire chief · the chief problem|i before e: *chief*|i 在 e 前：*chief*
+      proposal|a class trip to the zoo;a new bridge;the head teacher saying yes|a proposal is a plan put forward for others to decide on; tax is money paid to the government|proposal 是提议；tax 是税|income=income is money that comes in, not a plan people vote on=income 是收入，不是让人表决的计划;tax=tax is money paid to the government, not an idea a teacher can say yes to=tax 是税，不是老师能同意的想法|a proposal for · put forward a proposal|*proposal* comes from *propose*: drop the e and add -al|*proposal* 来自 *propose*：去 e 加 -al
     `,
   },
 });
@@ -373,23 +349,15 @@ const workVerbs = vocabularyTopic({
   id: "b1-words-work-verbs",
   title: t("Getting Things Done", "把事情做好"),
   summary: t(
-    "Managing and employing; retiring, resigning and being promoted; leading, dealing and handling; arranging, attending, completing and preparing.",
-    "管理和雇用；退休、辞职和晋升；领导、应对和处理；安排、出席、完成和准备。",
+    "Employing, retiring and resigning; promoting, handling and arranging; postponing, seeking and representing.",
+    "雇用、退休和辞职；提拔、处理和安排；推迟、寻求和代表。",
   ),
   intro: t(
-    "At work you may **manage** a team, **handle** a problem, **arrange** a meeting and **attend** it, and one day be **promoted** or **retire**. These words help you talk about what people do in their jobs.",
-    "工作中你可能要 **manage**（管理）一个团队、**handle**（处理）问题、**arrange**（安排）会议并 **attend**（出席），有一天还会被 **promoted**（提升）或 **retire**（退休）。这些词帮你谈论人们在工作中做什么。",
+    "The company **employs** two hundred people. This year my uncle was **promoted**, his boss **retired**, and he now **represents** the company abroad; he even had to **postpone** his holiday to **handle** a problem. These words help you talk about jobs and getting work done.",
+    "这家公司 **employs**（雇用）了两百人。今年我叔叔被 **promoted**（提拔），他的老板 **retired**（退休）了，他现在在国外 **represents**（代表）公司；他甚至不得不 **postpone**（推迟）休假去 **handle**（处理）一个问题。这些词帮你谈论工作和把事情做好。",
   ),
   prerequisites: ["b1-words-workplace"],
   words: [
-    word(
-      "manage manages managed managing",
-      "to be in charge of a business or a group of people; to succeed in doing something difficult",
-      "管理；设法做到",
-      "She {manages} a team of ten people and tells them what to do each day.|promotes attends | The homework was very hard, but she {managed} to finish it in the end.|arranged prepared | He {managed} the hotel for twenty years.|promoted attended",
-      "promote attend",
-      "handle",
-    ),
     word(
       "employ employs employed employing",
       "to pay someone to work for you",
@@ -421,21 +389,6 @@ const workVerbs = vocabularyTopic({
       "employ train",
     ),
     word(
-      "lead leads led leading",
-      "to be in charge of a group; to go first and show the way",
-      "领导；带领",
-      "As captain, she {led} the team to victory.|followed sent | Who will {lead} the walk tomorrow and go first to show us the way?|follow join | The guide {leads} the tourists through the old town, walking in front.|follows sends",
-      "follow send",
-    ),
-    word(
-      "deal deals dealt dealing",
-      "to do what is needed about a problem or a person",
-      "处理；应付",
-      "I'll {deal} with the problem tomorrow and find a way to fix it. | She {dealt} with the angry customer very well.|agreed played | How do you {deal} with stress?",
-      "agree play",
-      "handle",
-    ),
-    word(
       "handle handles handled handling",
       "to deal with a situation, a person or a job",
       "处理；对付",
@@ -451,55 +404,52 @@ const workVerbs = vocabularyTopic({
       "attend complete",
     ),
     word(
-      "attend attends attended attending",
-      "to go to an event, a school or a meeting",
-      "出席；参加；上（学）",
-      "Over 200 people {attended} the conference.|promoted employed | Which school does your son {attend}?|arrange employ | Please {attend} all your classes and don't stay at home.|arrange complete",
+      "postpone postpones postponed postponing",
+      "to move an event to a later time",
+      "推迟；延期",
+      "The match was {postponed} because of rain.|promoted employed | We had to {postpone} the party until next week. | They {postponed} the meeting to Friday.|promoted handled",
       "promote employ",
     ),
     word(
-      "complete completes completed completing",
-      "to finish doing or making something",
-      "完成",
-      "Please {complete} the form in black ink. | The new bridge will be {completed} next year.|attended arranged | She {completed} her studies in 2020 and got her degree.|attended arranged",
-      "attend arrange",
+      "seek seeks sought seeking",
+      "to look for or try to get something",
+      "寻找；寻求",
+      "Many young people move to cities to {seek} work. | If you feel ill, {seek} help from a doctor. | They {sought} shelter from the storm under a bridge.|retired resigned",
+      "retire resign",
     ),
     word(
-      "prepare prepares prepared preparing",
-      "to make something or someone ready",
-      "准备",
-      "I need to {prepare} for my interview by reading about the company.|arrange wait | Dad is {preparing} dinner in the kitchen.|completing attending | She {prepared} a short speech for the party.|attended employed",
-      "complete attend",
+      "represent represents represented representing",
+      "to speak or act for someone; to stand for something",
+      "代表；象征",
+      "She will {represent} our school at the science contest. | On this map, blue lines {represent} rivers. | Each player {represents} a different country.|retires promotes",
+      "retire resign",
     ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Deal* is followed by *with*: *deal with a problem*. *Manage* is followed by *to* when it means succeed: *manage to finish*. *Promote* and *employ* often come after *be*: *she was promoted*. Look at the small words around the gap.",
-        "*deal* 后面接 *with*：*deal with a problem*。*manage* 表示设法做成时后接 *to*：*manage to finish*。*promote* 和 *employ* 常用在 *be* 后面：*she was promoted*。看空格前后的小词。",
+        "You *resign from* a job, *retire from* work, *seek* help and *postpone* something *until* later. Look at the small words around the gap.",
+        "说 *resign from* 工作、*retire from* 工作、*seek* 帮助、把某事 *postpone* 到 *until* 以后。看空格前后的小词。",
       ),
       meaning: t(
-        "You *retire* because you are old and stop working for good, but you *resign* to leave one job, at any age. Check whether the meaning talks about age.",
-        "*retire* 是因为年纪大而彻底不再工作，*resign* 是辞去某份工作，什么年纪都可以。看释义有没有提到年龄。",
+        "To *retire* is to stop working because you are older, and to *resign* is to choose to leave a job. To *postpone* is to move something to later, and to *arrange* is to plan it.",
+        "*retire* 是因年纪大而退休，*resign* 是主动辞职。*postpone* 是推迟，*arrange* 是安排。",
       ),
       spell: t(
-        "*Lead* and *deal* change in the past: *led*, *dealt*. *Manage*, *arrange* and *prepare* drop the *e* before *-ing*: *managing*, *arranging*, *preparing*.",
-        "*lead* 和 *deal* 的过去式不规则：*led*、*dealt*。*manage*、*arrange*、*prepare* 加 *-ing* 时去掉 *e*：*managing*、*arranging*、*preparing*。",
+        "*Seek* is irregular: *sought*, *sought*. *Arrange* has double r and drops its e before -ing: *arranging*.",
+        "*seek* 不规则：*sought*、*sought*。*arrange* 的 r 双写，加 -ing 时去掉 e：*arranging*。",
       ),
     },
     notes: `
-      manage|a team of ten;hard homework finished;a hotel for twenty years|to manage is to be in charge, or to succeed in doing something hard; to attend is to go to an event|manage 是管理、设法做成；attend 是出席|promote/promotes/promoted=to promote is to give someone a better job, not to be in charge of a team or a hotel=promote 是提拔，不是管理团队或酒店;attend/attends/attended=to attend is to go to an event, not to be in charge of a team or a hotel=attend 是出席，不是管理;arranged=to arrange to do something is to plan it, not to succeed in doing it=arrange 是安排，不是设法做成;prepared=to be prepared to do something is to be ready, not to succeed in doing it=prepare 是准备，不是做成|manage a team · manage to do|noun *manager*|名词 *manager*
       employ|300 factory workers;a teacher paid well;two new shop assistants|to employ is to pay someone to work for you; to retire is to stop working|employ 是雇用；retire 是退休|attend/attends/attended=to attend is to go to an event, not to pay people to work=attend 是出席，不是雇用;arrange/arranges/arranged=to arrange is to plan something, not to pay people to work=arrange 是安排，不是雇用;promoted=to be promoted is to get a better job, not to be paid as a teacher=promote 是被提拔，不是被雇用;retired=to be retired is to have stopped working, so a school does not pay you=retire 是已退休，学校不再付钱|employ workers · be employed as|nouns *employer*, *employee*|名词 *employer*、*employee*
       retire|stopping at sixty-five;stopping work and traveling;forty years at a bank|to retire is to stop working because you are old; to resign is to leave one job|retire 是退休；resign 是辞职|graduate/graduated/graduating=to graduate is to finish school or university, not to stop working for good=graduate 是毕业，不是彻底停止工作;move/moved/moving=to move is to go and live somewhere else, not to stop working=move 是搬家，不是退休|retire at sixty · retire from|noun *retirement*|名词 *retirement*
       resign|leaving at 30 because of a boss;a young minister after a scandal;starting a business at 28|to resign is to leave your job officially; to retire is to stop working because you are old|resign 是辞职；retire 是退休|retire/retired=to retire is to stop working because you are old, not to leave a job at 28 or 30=retire 是因年老退休，不是二三十岁辞职;graduate/graduated=to graduate is to finish school, not to leave a job or the government=graduate 是毕业，不是辞职|resign from · resign as|the *g* is silent|*g* 不发音
       promote|a more important job after two years;working hard here;five years and a bigger job|to promote is to give someone a more important job; to employ is to give someone a job|promote 是提升；employ 是雇用|employ/employed=to employ is to give someone a job at the start, not a more important one later=employ 是雇用，不是提拔;train/trained=to train someone is to teach them a skill, not to give them a more important job=train 是培训，不是提拔|be promoted to · get promoted|noun *promotion*|名词 *promotion*
-      lead|a captain and a team;going first on a walk;a guide in front|to lead is to be in charge or go first; to follow is to go after|lead 是带领；follow 是跟随|followed/follow/follows=to follow is to go after someone, not to be in front or in charge=follow 是跟在后面，不是带头;sent/sends=to send is to make someone go somewhere, not to go first yourself=send 是派去，不是自己带路;join=to join a walk is to go with the others, not to go first=join 是参加，不是带头|lead a team · lead the way|past *led*|过去式 *led*
-      deal|a problem fixed tomorrow;an angry customer;stress|to deal with is to do what is needed about a problem; to agree with is to have the same opinion|deal with 是处理；agree with 是同意|agree/agreed=to agree with is to have the same opinion, not to do something about a problem=agree with 是同意，不是处理;play/played=to play with is to have fun with, not to do something about a problem=play with 是玩，不是处理|deal with · deal with stress|past *dealt*|过去式 *dealt*
       handle|a problem solved calmly;work done alone;bills paid for a club|to handle is to deal with a situation or a job; to attend is to go to an event|handle 是处理；attend 是出席|attended/attend/attends=to attend is to go to an event, not to deal with a problem or money=attend 是出席，不是处理;ignored/ignore/ignores=to ignore is to pay no attention, not to deal with something and solve it=ignore 是不理会，不是处理|handle a problem · handle money|noun *handle*: the part you hold|名词 *handle*：把手
       arrange|a meeting next Monday;a taxi to the airport;flowers in a vase|to arrange is to plan something or put it in order; to attend is to go to it|arrange 是安排；attend 是出席|attended/attend=to attend is to go to an event, not to plan something or put it in order=attend 是出席，不是安排;completed/complete=to complete is to finish something, not to plan it or put it in order=complete 是完成，不是安排|arrange a meeting · arrange flowers|noun *arrangement*|名词 *arrangement*
-      attend|200 people at a conference;a son's school;classes instead of staying home|to attend is to go to an event or a school; to arrange is to plan it|attend 是出席、上学；arrange 是安排|promoted=to promote is to give a better job, not to go to a conference=promote 是提拔，不是出席;employed=to employ is to pay people to work, not to go to a conference=employ 是雇用，不是出席;arrange=to arrange is to plan something, not to go to it=arrange 是安排，不是去参加;employ=to employ is to pay someone to work, a son does not employ a school=employ 是雇用，不是上学;complete=to complete is to finish something, not to go to classes instead of staying home=complete 是完成，不是去上课|attend a meeting · attend school|no *to*: *attend the meeting*|不加 *to*：*attend the meeting*
-      complete|a form in black ink;a bridge next year;studies and a degree|to complete is to finish; to attend is to go to something|complete 是完成；attend 是出席|attend/attended=to attend is to go to something, not to finish it=attend 是出席，不是完成;arrange/arranged=to arrange is to plan something, not to finish it=arrange 是安排，不是完成|complete a form · be completed|adjective *complete*: whole|形容词 *complete*：完整的
-      prepare|reading before an interview;dinner in the kitchen;a short speech|to prepare is to make something or someone ready; to complete is to finish|prepare 是准备；complete 是完成|arrange=to arrange for something is to plan it for others, not to get yourself ready by reading=arrange 是安排，不是自己做准备;wait=to wait for an interview is to stay until it starts, not to get ready by reading=wait 是等待，不是准备;completing=to complete is to finish, not to make dinner=complete 是完成，不是做饭;attending=to attend is to go to an event, not to make dinner=attend 是出席，不是做饭;attended=to attend is to go to an event, not to write a speech for it=attend 是出席，不是准备讲稿;employed=to employ is to pay someone to work, not to write a speech=employ 是雇用，不是准备讲稿|prepare for · prepare dinner|noun *preparation*|名词 *preparation*
+      postpone|a match and the rain;a party until next week;a meeting moved to Friday|to postpone is to move something to a later time; to promote is to give someone a better job|postpone 是推迟；promote 是提拔|promote/promoted=to promote is to give someone a higher job, not to move an event later=promote 是提拔，不是把活动改到以后;employ/employed=to employ is to give someone a job, not to move a match to another day=employ 是雇用，不是改期;handle/handled=to handle is to deal with something, but *to Friday* shows the meeting was moved=handle 是处理，可 *to Friday* 说明会议改期了|postpone until · postpone a meeting|*post* means after: to *postpone* is to put it after|*post* 意为之后：*postpone* 就是往后放
+      seek|moving to cities for work;help from a doctor;shelter under a bridge|to seek is to look for something; to retire is to stop working because you are old|seek 是寻找；retire 是退休|retire/retired=to retire is to stop working because you are older, not to look for work or help=retire 是退休，不是找工作或求助;resign/resigned=to resign is to leave your job, and it cannot take work, help or shelter after it=resign 是辞职，后面不能接工作、帮助或避难处|seek help · seek work|*seek* is irregular: seek, *sought*, *sought*|*seek* 不规则：seek、*sought*、*sought*
+      represent|a school at a contest;blue lines on a map;players from different countries|to represent is to act for someone or to stand for something; to resign is to leave your job|represent 是代表；resign 是辞职|retire/retires=to retire is to stop working when you are older, not to stand for a river or a country=retire 是退休，不能代表河流或国家;resign=to resign is to leave a job, not to act for a school=resign 是辞职，不是代表学校;promote/promotes=to promote is to give someone a higher job, not to play for a country=promote 是提拔，不是代表国家比赛|represent a country · represent a school|*represent* is *re* + *present*|*represent* 是 *re* 加 *present*
     `,
   },
 });
@@ -877,23 +827,15 @@ const linking = vocabularyTopic({
   id: "b1-words-little-words-5",
   title: t("Linking Words 2", "连接词 2"),
   summary: t(
-    "Whenever and wherever; anyway and otherwise; besides, therefore and meanwhile; actually, especially and exactly; simply, rarely and according to.",
-    "whenever 和 wherever；anyway 和 otherwise；besides、therefore 和 meanwhile；actually、especially 和 exactly；simply、rarely 和 according to。",
+    "Wherever and otherwise; besides and meanwhile; simply and rarely; according to; indeed and somehow.",
+    "wherever 和 otherwise；besides 和 meanwhile；simply 和 rarely；according to；indeed 和 somehow。",
   ),
   intro: t(
-    "Little words like **therefore**, **otherwise**, **meanwhile** and **besides** link one idea to the next, and **actually** or **especially** add a small change of meaning. These words help you join sentences and say how ideas fit together.",
-    "**therefore**（因此）、**otherwise**（否则）、**meanwhile**（与此同时）、**besides**（此外）这样的小词把一个意思接到下一个，**actually**（其实）或 **especially**（尤其）则给意思加一点变化。这些词帮你连接句子，说明想法之间的关系。",
+    "Little words like **otherwise**, **meanwhile** and **besides** link one idea to the next, and **indeed** or **somehow** add a small change of meaning. These words help you join sentences and say how ideas fit together.",
+    "**otherwise**（否则）、**meanwhile**（与此同时）、**besides**（此外）这样的小词把一个意思接到下一个，**indeed**（确实）或 **somehow**（不知怎么地）则给意思加一点变化。这些词帮你连接句子，说明想法之间的关系。",
   ),
   prerequisites: ["b1-words-little-words-4"],
   words: [
-    word(
-      "whenever",
-      "every time that; at any time",
-      "每当；无论何时",
-      "{Whenever} I hear this song, I think of you.|Unless Although | Come and visit us {whenever} you're free. | She likes him a lot: she smiles {whenever} she sees him.",
-      "unless although",
-      "wherever",
-    ),
     word(
       "wherever",
       "in or to any place",
@@ -901,13 +843,6 @@ const linking = vocabularyTopic({
       "Sit {wherever} there is a free seat. | My dog follows me {wherever} I go. | The tower is very tall: {wherever} you stand in the city, from north to south, you can see it.|Unless Although",
       "unless although",
       "whenever",
-    ),
-    word(
-      "anyway",
-      "but this is not important; still",
-      "不管怎样；反正",
-      "It was raining, but we went out {anyway}. | I don't really like cake, but I'll have a piece {anyway}. | Well, that's not important. {Anyway}, let's talk about something else.|Otherwise Meanwhile",
-      "meanwhile therefore",
     ),
     word(
       "otherwise",
@@ -924,39 +859,11 @@ const linking = vocabularyTopic({
       "without except",
     ),
     word(
-      "therefore",
-      "for that reason",
-      "因此",
-      "It was snowing. {Therefore}, the school was closed.|Otherwise Besides | She studied hard and {therefore} passed the exam. | The road is dangerous. Drivers must {therefore} go slowly.",
-      "otherwise meanwhile",
-    ),
-    word(
       "meanwhile",
       "while something else is happening",
       "与此同时",
       "Dad cooked dinner for an hour. {Meanwhile}, during that time, I set the table. | The film starts in an hour. {Meanwhile}, until it starts, let's get something to eat.|Besides Otherwise | I'll call the doctor. {Meanwhile}, while I'm on the phone, you should rest.",
       "Therefore Otherwise",
-    ),
-    word(
-      "actually",
-      "really; in fact, often when saying something surprising",
-      "实际上；其实",
-      "He looks young, but he's {actually} fifty. | You think I love coffee, but {actually}, I don't like it. | Did she {actually} say that? I can't believe it's true.",
-      "therefore meanwhile",
-    ),
-    word(
-      "especially",
-      "more than usual; more than others",
-      "尤其；特别",
-      "I love all fruit, {especially} apples: I like them more than any other fruit. | It's cold here all winter, {especially} in January, the coldest month. | This book was written {especially} for children, with big pictures and easy words.|rarely therefore",
-      "except actually",
-    ),
-    word(
-      "exactly",
-      "with no mistake; not more or less",
-      "确切地；正好",
-      "It's {exactly} three o'clock: not one minute more or less. | That's {exactly} what I wanted, in the right color and size! | Tell me his words: what {exactly} did he say?|therefore meanwhile",
-      "nearly rarely",
     ),
     word(
       "simply",
@@ -979,36 +886,46 @@ const linking = vocabularyTopic({
       "{According} to the weather forecast, it will rain tomorrow. | {According} to my teacher, who told us this morning, the test will be easy. | The students were put in groups {according} to their age.|next thanks",
       "Next Thanks",
     ),
+    word(
+      "indeed",
+      "really; used to make what you say stronger",
+      "确实；真正地",
+      'It was {indeed} a very cold winter. | "Was the film good?" "Very good {indeed}!" | A friend in need is a friend {indeed}.',
+      "besides otherwise",
+    ),
+    word(
+      "somehow",
+      "in some way, though you don't know how",
+      "不知怎么地；设法",
+      "We lost the map, but {somehow} we found the way home. | The door was locked, but the cat {somehow} got in. | I'll finish the work {somehow}, even if it takes all night.",
+      "rarely otherwise",
+    ),
   ],
   teaching: {
     watchOut: {
       complete: t(
-        "*Whenever* and *wherever* start a part of the sentence with its own verb: *whenever I hear it*. *According* is always followed by *to*. Look at what comes right after the gap.",
-        "*whenever* 和 *wherever* 引出带自己动词的部分：*whenever I hear it*。*according* 后面总接 *to*。看紧跟空格的是什么。",
+        "*Wherever* starts a part of the sentence with its own verb: *wherever I go*. *According* is always followed by *to*. Look at what comes right after the gap.",
+        "*wherever* 引出带自己动词的部分：*wherever I go*。*according* 后面总接 *to*。看紧跟空格的是什么。",
       ),
       meaning: t(
-        "*Therefore* gives a result, *otherwise* says what happens if not, and *meanwhile* says what happens at the same time. Check whether the meaning talks about a result, an if not, or the same time.",
-        "*therefore* 表示结果，*otherwise* 说“如果不这样会怎样”，*meanwhile* 说同一时间发生的事。看释义说的是结果、否则，还是同时。",
+        "*Otherwise* says what happens if not, *meanwhile* says what happens at the same time, and *besides* adds one more thing. *Somehow* means in a way nobody knows.",
+        "*otherwise* 说“如果不这样会怎样”，*meanwhile* 说同一时间发生的事，*besides* 再补充一点。*somehow* 是不知怎么地。",
       ),
       spell: t(
-        "*Actually* and *especially* end in double *l* + *y*: *actual* + *-ly*, *especial* + *-ly*. *Rarely* keeps the *e*: *rare* + *-ly*.",
-        "*actually* 和 *especially* 结尾是双 *l* 加 *y*：*actual* 加 *-ly*、*especial* 加 *-ly*。*rarely* 保留 *e*：*rare* 加 *-ly*。",
+        "*Rarely* keeps the e: *rare* + *-ly*. *Somehow* and *indeed* are each one word.",
+        "*rarely* 保留 e：*rare* 加 *-ly*。*somehow* 和 *indeed* 都是一个词。",
       ),
     },
     notes: `
-      whenever|a song that brings back memories;visiting when free;smiling at him|whenever means every time that; wherever means in any place|whenever 是每当；wherever 是无论在哪里|Unless/unless=unless means if not, but here one thing happens every time the other does=unless 是除非，可这里是每次都会发生;Although/although=although shows a surprise, but here one thing simply happens every time the other does=although 表示让步，可这里是每次都会发生|whenever you like · whenever I can|*when* + *ever*|*when* 加 *ever*
       wherever|a free seat;a dog that follows;a tall tower seen from anywhere|wherever means in or to any place; whenever means every time|wherever 是无论在哪里；whenever 是每当|unless/Unless=unless means if not, but here any place is fine=unless 是除非，这里任何地方都可以;although/Although=although shows a surprise, but here the meaning is in any place=although 表示让步，这里的意思是无论在哪里|wherever you go · sit wherever|*where* + *ever*|*where* 加 *ever*
-      anyway|going out in the rain;a piece of cake not liked;changing the subject|anyway means still, or that something is not important; therefore means for that reason|anyway 是不管怎样；therefore 是因此|meanwhile/Meanwhile=meanwhile means at the same time, but here something is still done or is not important=meanwhile 是同时，可这里是照样做或无关紧要;therefore=therefore gives a result, but here something is done even though there was a reason against it=therefore 表示结果，可这里是有理由不做却照样做;Otherwise=otherwise means if not, but here we leave the last point because it is not important=otherwise 是否则，这里是因为不重要而转话题|but ... anyway · anyway, let's|one word: *anyway*|连写：*anyway*
       otherwise|missing the bus;forgetting;getting cold|otherwise means if not; therefore means for that reason|otherwise 是否则；therefore 是因此|therefore/Therefore=therefore means for that reason, but hurrying or writing it down would not cause the bad result=therefore 是因此，可赶快或记下来不会导致坏结果;meanwhile/Meanwhile=meanwhile means at the same time, not what happens if you don't=meanwhile 是同时，不是“不然会怎样”|..., otherwise ... · or else|*other* + *wise*|*other* 加 *wise*
       besides|too late to go out;three languages;others at the party|besides means also, or as well as; instead means in place of|besides 是此外、除……之外还；instead 是代替|Otherwise=otherwise means if not, but here I add one more reason=otherwise 是否则，这里是再加一个理由;Instead=instead means in place of, but here I add one more reason=instead 是代替，这里是再加一个理由;without=without means not having, but here someone or something is added=without 是没有，可这里是再加上;except=except leaves English out, but she knows three languages, English too=except 是除去，可她会三种语言，包括英语;against=against means opposing, but the question asks who else came as well=against 是反对，这里问的是还有谁来了|besides English · besides, it's late|*besides* (also) vs *beside* (next to)|*besides* 是此外，*beside* 是在旁边
-      therefore|snow and a closed school;hard study and a passed exam;a dangerous road|therefore means for that reason; otherwise means if not|therefore 是因此；otherwise 是否则|Otherwise/otherwise=otherwise means if not, but the second part is the result of the first=otherwise 是否则，可后半句是前半句的结果;Besides=besides adds another point, but the school closed because of the snow=besides 是此外，可学校停课正是因为下雪;meanwhile=meanwhile means at the same time, but passing and going slowly are results=meanwhile 是同时，可通过考试和慢行都是结果|and therefore · therefore, ...|*there* + *fore*|*there* 加 *fore*
       meanwhile|setting the table during cooking;eating until a film starts;resting during a phone call|meanwhile means at the same time; therefore means for that reason|meanwhile 是与此同时；therefore 是因此|Therefore=therefore means for that reason, but these things happen during the same time=therefore 是因此，可这些事发生在同一时间;Otherwise=otherwise means if not, but these things happen during the same time=otherwise 是否则，可这些事发生在同一时间;Besides=besides adds another point, but here two things happen during the same time=besides 是此外，可这里两件事同时发生|in the meantime · meanwhile, ...|*mean* + *while*|*mean* 加 *while*
-      actually|looking young but being fifty;not liking coffee;not believing it|actually means really or in fact; especially means more than others|actually 是实际上；especially 是尤其|therefore=therefore means for that reason, but here the fact is a surprise=therefore 是因此，可这里是意外的事实;meanwhile=meanwhile means at the same time, but here the fact is a surprise=meanwhile 是同时，可这里是意外的事实|but actually · actually, I ...|does not mean *now*: that is *currently*|不是“现在”的意思，“目前”是 *currently*
-      especially|apples more than other fruit;January the coldest month;a book for children|especially means more than others, or for one purpose; actually means in fact|especially 是尤其、特别；actually 是实际上|except=except leaves something out, but here one thing is picked out as the most=except 是除去，可这里是挑出最突出的一个;actually=actually corrects what came before, but here one thing is picked out of many=actually 是更正，这里是从多个中挑出一个;rarely=rarely means not often, but the book was written for children on purpose=rarely 是很少，可这本书是专为孩子写的;therefore=therefore gives a result, but here the book has a purpose=therefore 表示结果，这里说的是目的|especially for · especially in|*-ally*: double *l*|*-ally*：双写 *l*
-      exactly|a time not one minute more or less;the right color and size;his words|exactly means with no mistake, not more or less; nearly means almost|exactly 是正好、确切地；nearly 是几乎|nearly=nearly means almost, but here it is just right, not more or less=nearly 是几乎，可这里刚好不多不少;rarely=rarely means not often, but the time and the thing are exact=rarely 是很少，可这里时间和东西都刚好;therefore=therefore gives a result, but here I want his words exactly=therefore 表示结果，这里要的是他的原话;meanwhile=meanwhile means at the same time, but here I want his words exactly=meanwhile 是同时，这里要的是他的原话|exactly what · at exactly three|*exact* + *-ly*|*exact* 加 *-ly*
       simply|having no time and being too busy;easy words;ice on a lake|simply means just, or in an easy way; exactly means with no mistake|simply 是只是、简单地；exactly 是确切地|meanwhile=meanwhile means at the same time, but here the meaning is just or only=meanwhile 是同时，这里的意思是“就是、只是”;otherwise=otherwise means if not, but here I just have no time=otherwise 是否则，这里只是没时间;rarely=rarely means not often, but today it is too cold and I want easy words=rarely 是很少，可今天就是太冷，我要的是简单的话;exactly=exactly means with no mistake, but I asked for easy words=exactly 是精确地，可我要的是简单的话|simply too · put simply|*simple* drops *-le*: *simply*|*simple* 去掉 *-le* 加 *-ly*
       rarely|TV once a month;snow every few years;seeing each other once a year|rarely means not often; often means many times|rarely 是很少；often 是经常|often=often means many times, but once a month or once a year is not many=often 是经常，可一个月或一年一次并不多;always=always means every time, but once a month or once a year is far from always=always 是总是，可一月或一年一次远不是总是|rarely see · very rarely|*rare* + *-ly*: keep the *e*|*rare* 加 *-ly*：保留 *e*
       according|a weather forecast;a teacher who told us;groups by age|according to means as said or shown by; thanks to means because of something good|according to 是根据；thanks to 是多亏|Next/next=next to means beside, but a forecast or a teacher tells us something=next to 是在旁边，可天气预报或老师在告诉我们信息;Thanks/thanks=thanks to means because of, but the forecast and the teacher only tell us something=thanks to 是多亏，可预报和老师只是告诉我们|according to · according to her|always with *to*|总是和 *to* 连用
+      indeed|a very cold winter;a film that was very good;a friend in need|indeed makes what you say stronger; besides adds one more thing|indeed 是确实；besides 是此外|besides=besides adds another point, and it does not make *very good* stronger=besides 是此外，不能加强 *very good*;otherwise=otherwise says what happens if not, not that something is really true=otherwise 是否则，不是确实如此|very good indeed · indeed it was|*indeed* is *in* + *deed*|*indeed* 是 *in* 加 *deed*
+      somehow|finding the way home with no map;a cat through a locked door;finishing the work all night|somehow means in some way nobody knows; rarely means not often|somehow 是不知怎么地；rarely 是很少|rarely=rarely means not often, but this happened, and nobody knows how=rarely 是很少，可这事确实发生了，只是不知道怎样发生的;otherwise=otherwise means if not, not in a way nobody knows=otherwise 是否则，不是不知怎么地|somehow we found it · somehow or other|*somehow* is one word: *some* + *how*|*somehow* 是一个词：*some* 加 *how*
     `,
   },
 });
