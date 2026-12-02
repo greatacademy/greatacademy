@@ -3248,6 +3248,22 @@ export const notDrawn: readonly string[] = [
   "信任",
   "感动",
   "燥",
+  "碳",
+  "阵",
+  "湿润",
+  "干燥",
+  "湿度",
+  "打雷",
+  "阵雨",
+  "一阵",
+  "雨季",
+  "台风",
+  "洪水",
+  "防洪",
+  "干旱",
+  "抗旱",
+  "雨水",
+  "水土",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
