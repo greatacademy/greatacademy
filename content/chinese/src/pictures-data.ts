@@ -3324,6 +3324,20 @@ export const notDrawn: readonly string[] = [
   "短跑",
   "脚步",
   "操场",
+  "下棋",
+  "象棋",
+  "拳击",
+  "太极拳",
+  "奥运会",
+  "世界杯",
+  "联赛",
+  "赛季",
+  "主场",
+  "客场",
+  "球迷",
+  "强大",
+  "加强",
+  "坚强",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
