@@ -4473,6 +4473,14 @@ export const notDrawn: readonly string[] = [
   "担当",
   "个人",
   "集体",
+  "个人主义",
+  "集体主义",
+  "无私",
+  "奉献",
+  "社会责任",
+  "一视同仁",
+  "以人为本",
+  "自强",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
