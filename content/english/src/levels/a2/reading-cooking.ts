@@ -1911,5 +1911,122 @@ There is one more secret: eggs that are a week or two old are easier to peel tha
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-the-secret-of-good-rice",
+      title: ["The Secret of Good Rice", "煮好米饭的秘诀"],
+      body: `Rice is the most important food for more than half of the people in the world. Many people cook it badly. My grandmother cooks perfect rice every day, so I asked her for her secret.
+
+"There are three steps," she said. "Wash, measure and wait."
+
+First, she puts the rice in a bowl and washes it in cold water. She moves it around with her hand, and the water turns white. She pours the water away and does it two or three more times, until the water is almost clear. "This takes away the dust and makes the rice less sticky," she said.
+
+Next, she measures the water. For white rice, she uses a little more water than rice. She has an old trick: she puts her finger on top of the rice, and the water should come up to the first line on her finger.
+
+Then she cooks it. When the water boils, she turns the heat down very low and puts the lid on. "Never open the lid," she said. After fifteen minutes, she turns off the heat. But she still does not open it. She waits ten more minutes. This is the most important step, because the rice finishes cooking in its own steam.
+
+When she opens the lid, the rice is soft, white and perfect.`,
+      glossed: ["measure", "measures", "pours", "dust", "sticky", "trick", "boils", "lid", "steam"],
+      questions: [
+        [
+          ["Why does Grandma wash the rice?", "奶奶为什么要洗米？"],
+          ["To take away the dust and make it less sticky", "去掉灰尘，让米饭不那么黏"],
+          [
+            ["To make it cook faster", "让它熟得更快"],
+            ["To make it sweet", "让它变甜"],
+          ],
+          ['"This takes away the dust and makes the rice less sticky," she said.', '她说："这样能去掉灰尘，让米饭不那么黏。"'],
+        ],
+        [
+          ["How does she measure the water?", "她怎样量水？"],
+          ["With her finger on top of the rice", "把手指放在米上量"],
+          [
+            ["With a big cup", "用一个大杯子"],
+            ["She does not measure it", "她不量"],
+          ],
+          [
+            '"She puts her finger on top of the rice, and the water should come up to the first line on her finger."',
+            "她把手指放在米上，水应该到手指的第一道纹。",
+          ],
+        ],
+        [
+          ["What is the most important step?", "最重要的一步是什么？"],
+          ["Waiting ten more minutes with the lid on", "盖着盖子再等十分钟"],
+          [
+            ["Opening the lid many times", "多次打开盖子"],
+            ["Adding salt", "加盐"],
+          ],
+          [
+            '"She waits ten more minutes. This is the most important step, because the rice finishes cooking in its own steam."',
+            "她再等十分钟。这是最重要的一步，因为米饭靠自己的蒸汽焖熟。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-making-yogurt-at-home",
+      title: ["Making Yogurt at Home", "在家做酸奶"],
+      body: `Yogurt is milk that has been changed by tiny living things called bacteria. These are good bacteria. They eat the sugar in milk and turn it into an acid. The acid makes the milk thick and gives yogurt its sour taste.
+
+People have eaten yogurt for thousands of years, especially in central Asia, the Middle East and India. Today it is popular all over the world.
+
+You can make yogurt at home. You only need milk and a little yogurt from the shop. The shop yogurt has the bacteria you need.
+
+First, heat one liter of milk in a pot until it is almost boiling. Then let it cool until it is warm, but not hot. If you can keep your finger in it for ten seconds, it is right. If the milk is too hot, it will kill the bacteria.
+
+Next, mix two big spoons of yogurt into the warm milk. Pour it into a clean jar and close it.
+
+Now the bacteria need time and warmth. Wrap the jar in a towel and leave it in a warm place for about eight hours, or overnight.
+
+In the morning, the milk will be thick. Put it in the fridge. Save two spoons of your yogurt to make the next jar.`,
+      names: ["Asia", "Middle", "East", "India"],
+      glossed: [
+        "yogurt",
+        "bacteria",
+        "acid",
+        "thick",
+        "sour",
+        "especially",
+        "central",
+        "popular",
+        "liter",
+        "boiling",
+        "pour",
+        "jar",
+        "warmth",
+        "wrap",
+        "towel",
+        "overnight",
+        "fridge",
+      ],
+      questions: [
+        [
+          ["What do the bacteria do?", "细菌有什么作用？"],
+          ["They turn the sugar in milk into an acid", "把牛奶里的糖变成酸"],
+          [
+            ["They make the milk sweet", "让牛奶变甜"],
+            ["They make the milk hot", "让牛奶变热"],
+          ],
+          ['"They eat the sugar in milk and turn it into an acid."', "它们吃掉牛奶里的糖，把它变成酸。"],
+        ],
+        [
+          ["What happens if the milk is too hot?", "牛奶太热会怎样？"],
+          ["It will kill the bacteria", "会杀死细菌"],
+          [
+            ["It will be sweeter", "会更甜"],
+            ["It will be ready faster", "会更快做好"],
+          ],
+          ['"If the milk is too hot, it will kill the bacteria."', "如果牛奶太热，会杀死细菌。"],
+        ],
+        [
+          ["Why should you save two spoons of yogurt?", "为什么要留两勺酸奶？"],
+          ["To make the next jar", "用来做下一瓶"],
+          [
+            ["To give to a friend", "送给朋友"],
+            ["To clean the jar", "洗瓶子"],
+          ],
+          ['"Save two spoons of your yogurt to make the next jar."', "留两勺你做的酸奶，用来做下一瓶。"],
+        ],
+      ],
+    }),
   ],
 };

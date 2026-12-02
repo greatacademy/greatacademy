@@ -2038,5 +2038,136 @@ Today, most photos are taken with phones. Billions are taken every single day.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-cameras-in-our-pockets",
+      title: ["Cameras in Our Pockets", "口袋里的相机"],
+      body: `Today, almost everyone has a camera in their pocket, because almost every phone has one. People take a huge number of photos every day. But taking a photo was not always so easy.
+
+The first photo that we still have was made in France in about 1826. The camera had to look at the same place for many hours to make one picture. For a long time after that, cameras were big and heavy, and taking photos was expensive. People usually went to a special shop to have their photo taken.
+
+In 1888, an American company called Kodak sold a small, cheap camera. Its message was: "You press the button, we do the rest." People took photos on film, and then they sent the camera back to the company. The company printed the photos and sent them back. Suddenly, normal families could take their own pictures.
+
+For more than one hundred years, people used film. You could not see your photo until it was printed. Then, around 1995, digital cameras arrived. People could see their photos at once on a small screen. In 2000, the first phones with cameras appeared in Japan.
+
+Now we can take as many photos as we want. Some people say that photos are less special today, because there are so many.`,
+      names: ["France", "American", "Kodak", "Japan"],
+      glossed: ["film", "printed", "digital"],
+      questions: [
+        [
+          ["Why was it hard to make the first photo?", "为什么拍第一张照片很难？"],
+          ["The camera had to look at the same place for many hours", "相机得对着同一个地方很多个小时"],
+          [
+            ["There was no light", "没有光"],
+            ["Phones were too expensive", "手机太贵"],
+          ],
+          [
+            '"The camera had to look at the same place for many hours to make one picture."',
+            "相机得对着同一个地方很多个小时才能拍出一张照片。",
+          ],
+        ],
+        [
+          ["What did Kodak promise?", "柯达承诺了什么？"],
+          ['"You press the button, we do the rest"', '"你按快门，其余的我们来做"'],
+          [
+            ["Free phones for everyone", "人人免费手机"],
+            ["Photos in one second", "一秒钟出照片"],
+          ],
+          ["\"Its message was: 'You press the button, we do the rest.'\"", '它的口号是："你按快门，其余的我们来做。"'],
+        ],
+        [
+          ["What could people do with digital cameras?", "有了数码相机，人们能做什么？"],
+          ["See their photos at once on a small screen", "立刻在小屏幕上看到照片"],
+          [
+            ["Print photos without paper", "不用纸打印照片"],
+            ["Take only one photo a day", "每天只能拍一张"],
+          ],
+          ['"People could see their photos at once on a small screen."', "人们可以立刻在小屏幕上看到照片。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-talking-to-a-computer",
+      title: ["Talking to a Computer", "和电脑聊天"],
+      body: `Today, you can type a question to a computer and get an answer in a few seconds. You can ask it to explain a maths problem, write a poem or plan a trip. These programs are called chatbots, and they use artificial intelligence, or AI.
+
+How do they work? A chatbot learns from a huge amount of text: books, websites, articles and more. It does not understand the world like a person. Instead, it learns patterns in language. When you ask a question, it guesses which words should come next, one after another, very fast. The answers often sound clever and natural.
+
+Chatbots can be very useful. They can explain hard ideas in simple words, help you practice a new language or give you ideas when you are stuck.
+
+But they also have problems. Sometimes a chatbot gives an answer that is completely wrong, but it sounds very sure. It may even invent facts, names or books that do not exist. So always check important facts in other places.
+
+Do not give a chatbot private information, like your address, your password or your phone number. And if you use one for homework, tell your teacher. Copying an answer is not learning.
+
+A chatbot is a tool. You still need your own brain.`,
+      glossed: [
+        "type",
+        "explain",
+        "maths",
+        "poem",
+        "programs",
+        "chatbots",
+        "chatbot",
+        "artificial",
+        "intelligence",
+        "AI",
+        "amount",
+        "text",
+        "websites",
+        "articles",
+        "patterns",
+        "guesses",
+        "natural",
+        "stuck",
+        "completely",
+        "invent",
+        "facts",
+        "exist",
+        "private",
+        "information",
+        "address",
+        "password",
+        "homework",
+        "copying",
+        "tool",
+      ],
+      questions: [
+        [
+          ["How does a chatbot learn?", "聊天机器人怎么学习？"],
+          ["From a huge amount of text", "从海量的文字中"],
+          [
+            ["From a teacher in a school", "从学校的老师那里"],
+            ["From watching TV", "从看电视中"],
+          ],
+          [
+            '"A chatbot learns from a huge amount of text: books, websites, articles and more."',
+            "聊天机器人从海量的文字中学习：书、网站、文章等等。",
+          ],
+        ],
+        [
+          ["What is one problem with chatbots?", "聊天机器人有什么问题？"],
+          ["They can give wrong answers that sound very sure", "会给出听起来很肯定的错误答案"],
+          [
+            ["They are very slow", "它们很慢"],
+            ["They only speak one language", "它们只会说一种语言"],
+          ],
+          [
+            '"Sometimes a chatbot gives an answer that is completely wrong, but it sounds very sure."',
+            "有时聊天机器人给出的答案完全错误，听起来却很肯定。",
+          ],
+        ],
+        [
+          ["What should you not give a chatbot?", "不应该告诉聊天机器人什么？"],
+          ["Private information, like your address", "私人信息，比如你的地址"],
+          [
+            ["Your questions", "你的问题"],
+            ["The name of a book", "一本书的名字"],
+          ],
+          [
+            '"Do not give a chatbot private information, like your address, your password or your phone number."',
+            "不要把私人信息告诉聊天机器人，比如你的地址、密码或电话号码。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

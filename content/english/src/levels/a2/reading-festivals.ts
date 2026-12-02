@@ -1892,5 +1892,126 @@ What can you do? A present is nice, but maybe Anna Jarvis was right. A few kind 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-kite-festival",
+      title: ["The Kite Festival", "风筝节"],
+      body: `Every April, the city of Weifang in Shandong holds a famous kite festival. People call Weifang "the kite capital of the world". People who make and fly kites come from many countries to take part.
+
+Kites have a very long history in China. People say that more than two thousand years ago, a man made a bird out of wood that could fly. Later, people made kites from paper and bamboo. At first, kites were sometimes used to send messages. Later, flying kites became a game for children and adults in spring.
+
+At the Weifang festival, the sky is full of colour. There are kites in the shape of dragons, fish, butterflies and birds. Some dragon kites are very long, with more than one hundred parts, and they need several people to fly them. There are also very small kites, no bigger than your hand.
+
+In Weifang, people still make kites by hand. They cut thin pieces of bamboo, bend them over a small fire and tie them together. Then they cover them with paper or silk and paint them in bright colours. A good kite must be light and balanced, or it will not fly well.
+
+There is also a kite museum in the city. People can learn about the history of kites and even make their own.`,
+      names: ["April", "Weifang", "Shandong", "China"],
+      glossed: [
+        "kite",
+        "kites",
+        "capital",
+        "flyers",
+        "bamboo",
+        "adults",
+        "colour",
+        "colours",
+        "dragons",
+        "dragon",
+        "butterflies",
+        "bend",
+        "tie",
+        "silk",
+        "balanced",
+        "museum",
+      ],
+      questions: [
+        [
+          ["What do people call Weifang?", "人们怎样称呼潍坊？"],
+          ["The kite capital of the world", "世界风筝之都"],
+          [
+            ["The city of dragons", "龙之城"],
+            ["The capital of China", "中国的首都"],
+          ],
+          ["\"People call Weifang 'the kite capital of the world'.\"", '人们称潍坊为"世界风筝之都"。'],
+        ],
+        [
+          ["What were kites sometimes used for at first?", "起初风筝有时用来做什么？"],
+          ["To send messages", "传递信息"],
+          [
+            ["To catch fish", "捕鱼"],
+            ["To carry people", "载人"],
+          ],
+          ['"At first, kites were sometimes used to send messages."', "起初，风筝有时用来传递信息。"],
+        ],
+        [
+          ["What must a good kite be?", "好风筝必须怎样？"],
+          ["Light and balanced", "轻而平衡"],
+          [
+            ["Heavy and big", "又重又大"],
+            ["Made of metal", "用金属做"],
+          ],
+          ['"A good kite must be light and balanced, or it will not fly well."', "好风筝必须轻而平衡，否则飞不好。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-longest-night",
+      title: ["The Longest Night", "最长的夜晚"],
+      body: `In the north of the world, the shortest day and the longest night of the year come around the twenty-first or twenty-second of December. In China, this day is called Dongzhi, the Winter Solstice. It is one of the twenty-four solar terms of the old Chinese calendar. For a long time, it was a big festival.
+
+After Dongzhi, the days slowly get longer again. In the past, people saw this as the start of warm weather. Families gathered together and ate a big meal.
+
+Food is still the most important part of the day. In the north of China, people eat dumplings. An old saying goes: "If you do not eat dumplings at Dongzhi, your ears will freeze." In the south, many families eat tangyuan. These are small balls of sticky rice in sweet soup. Their round shape means the family is together.
+
+Dongzhi also starts the coldest time of the year. People in the north count nine periods of nine days, eighty-one days in all. They say that after the ninth nine, spring has come. Some children used to draw a picture with eighty-one parts and color one part every day.
+
+So even on the darkest night, Dongzhi reminds people that light and spring will return.`,
+      names: ["China", "Dongzhi", "Winter", "Solstice", "Chinese"],
+      glossed: [
+        "solar",
+        "terms",
+        "calendar",
+        "return",
+        "gathered",
+        "saying",
+        "freeze",
+        "tangyuan",
+        "sticky",
+        "periods",
+        "ninth",
+        "reminds",
+      ],
+      questions: [
+        [
+          ["When is Dongzhi?", "冬至在什么时候？"],
+          ["Around the twenty-first or twenty-second of December", "十二月二十一日或二十二日前后"],
+          [
+            ["On the first of January", "一月一日"],
+            ["In the middle of summer", "夏天中间"],
+          ],
+          [
+            '"In the north of the world, the shortest day and the longest night of the year come around the twenty-first or twenty-second of December."',
+            "在北半球，一年中白天最短、夜晚最长的一天在十二月二十一日或二十二日前后。",
+          ],
+        ],
+        [
+          ["What do people in the north of China eat at Dongzhi?", "中国北方人冬至吃什么？"],
+          ["Dumplings", "饺子"],
+          [
+            ["Mooncakes", "月饼"],
+            ["Rice balls in soup", "汤圆"],
+          ],
+          ['"In the north of China, people eat dumplings."', "在中国北方，人们吃饺子。"],
+        ],
+        [
+          ["How many days do people in the north count after Dongzhi?", "北方人从冬至开始数多少天？"],
+          ["Eighty-one", "八十一天"],
+          [
+            ["Nine", "九天"],
+            ["Twenty-four", "二十四天"],
+          ],
+          ['"People in the north count nine periods of nine days, eighty-one days in all."', "北方人数九个九天，一共八十一天。"],
+        ],
+      ],
+    }),
   ],
 };

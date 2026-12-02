@@ -1847,5 +1847,115 @@ Sadly, the Dead Sea is getting smaller every year, because people take water fro
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-why-some-animals-sleep-all-winter",
+      title: ["Sleeping Through the Winter", "睡过整个冬天"],
+      body: `In winter, it is cold and there is little food. Some animals travel to warmer places. Others stay and sleep for most of the winter. This long, deep sleep is called hibernation.
+
+Before winter, animals that hibernate eat a lot of food. They become fat, and this fat gives their bodies energy during the long sleep. Then they find a safe place, such as a hole in the ground, a cave or a hollow tree.
+
+During hibernation, the body of an animal changes a lot. Its heart beats much more slowly. Its breathing becomes slow too. Its body becomes much colder than usual. Some small animals, such as hedgehogs, get almost as cold as the air around them. In this way, they use very little energy, and their fat can last for months.
+
+Bears are famous for sleeping in winter, but their sleep is a little different. Their bodies do not get very cold, and they can wake up quickly. Mother bears even have their babies in the middle of winter, while they are still in their winter homes.
+
+When spring comes and the weather gets warmer, the animals wake up. They are thin and very hungry, so the first thing they do is look for food.
+
+Frogs, some snakes, bats and some squirrels also hibernate.`,
+      glossed: ["hibernation", "hibernate", "energy", "cave", "hollow", "breathing", "hedgehogs", "bears", "snakes", "bats", "squirrels"],
+      questions: [
+        [
+          ["Why do animals eat a lot before winter?", "动物为什么在冬天前吃很多？"],
+          ["The fat gives them energy during the long sleep", "脂肪在长眠中给它们提供能量"],
+          [
+            ["Because they like to be fat", "因为它们喜欢胖"],
+            ["To make their fur longer", "让毛更长"],
+          ],
+          [
+            '"They become fat, and this fat gives their bodies energy during the long sleep."',
+            "它们变胖，这些脂肪在长眠中为身体提供能量。",
+          ],
+        ],
+        [
+          ["How is the sleep of bears different?", "熊的冬眠有什么不同？"],
+          ["Their bodies do not get very cold, and they can wake up quickly", "体温降得不多，能很快醒来"],
+          [
+            ["They sleep in trees", "它们在树上睡"],
+            ["They do not eat before winter", "冬天前它们不吃东西"],
+          ],
+          ['"Their bodies do not get very cold, and they can wake up quickly."', "它们的身体不会变得很冷，而且能很快醒来。"],
+        ],
+        [
+          ["What do animals do first in spring?", "春天动物首先做什么？"],
+          ["Look for food", "寻找食物"],
+          [
+            ["Go back to sleep", "继续睡觉"],
+            ["Build a new home", "建新家"],
+          ],
+          ['"They are thin and very hungry, so the first thing they do is look for food."', "它们又瘦又饿，所以第一件事就是找吃的。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-water-that-shoots-into-the-sky",
+      title: ["Water That Shoots into the Sky", "冲上天空的水"],
+      body: `In a few places in the world, hot water suddenly shoots out of the ground, high into the air. Then it stops. A few minutes or hours later, it happens again. These are geysers.
+
+The word "geyser" comes from Geysir, a famous hot spring in Iceland. Its name means "the one that gushes".
+
+How does a geyser work? Deep under the ground, there is very hot rock. Rain water goes down through cracks and collects in small holes near this rock. The water gets hotter and hotter, much hotter than boiling, but the weight of the water above it holds it down. At last, some of it turns into steam. The steam pushes the water above it out of the ground with great force. When the holes are empty, the geyser rests and fills up again.
+
+Geysers are rare. About half of all the geysers in the world are in Yellowstone National Park in the United States. The most famous one there is called Old Faithful. It shoots water up to fifty meters high about every ninety minutes, and visitors wait on benches to watch it.
+
+Be careful near geysers. The water is boiling, and the ground around them can be thin. People must stay on the paths.`,
+      names: ["Geysir", "Iceland", "Yellowstone", "National", "Park", "United", "States", "Old", "Faithful"],
+      glossed: [
+        "suddenly",
+        "geysers",
+        "geyser",
+        "spring",
+        "gushes",
+        "deep",
+        "cracks",
+        "collects",
+        "boiling",
+        "weight",
+        "steam",
+        "force",
+        "rests",
+        "rare",
+        "meters",
+        "visitors",
+        "benches",
+      ],
+      questions: [
+        [
+          ['Where does the word "geyser" come from?', "“geyser”这个词从哪里来？"],
+          ["A famous hot spring in Iceland", "冰岛一个有名的温泉"],
+          [
+            ["A city in America", "美国的一个城市"],
+            ["A kind of rock", "一种岩石"],
+          ],
+          ['"The word "geyser" comes from Geysir, a famous hot spring in Iceland."', "“geyser”这个词来自冰岛一个有名的温泉“盖歇尔”。"],
+        ],
+        [
+          ["What pushes the water out of the ground?", "是什么把水推出地面？"],
+          ["Steam", "蒸汽"],
+          [
+            ["Wind", "风"],
+            ["Animals", "动物"],
+          ],
+          ['"The steam pushes the water above it out of the ground with great force."', "蒸汽用巨大的力量把上面的水推出地面。"],
+        ],
+        [
+          ["How often does Old Faithful shoot water?", "老忠实泉多久喷一次水？"],
+          ["About every ninety minutes", "大约每九十分钟"],
+          [
+            ["Once a year", "一年一次"],
+            ["Every second", "每秒钟"],
+          ],
+          ['"It shoots water up to fifty meters high about every ninety minutes."', "它大约每九十分钟把水喷到五十米高。"],
+        ],
+      ],
+    }),
   ],
 };

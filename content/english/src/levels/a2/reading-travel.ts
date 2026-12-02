@@ -1930,5 +1930,133 @@ There are thousands of stone steps, and climbing up takes many hours. Cable cars
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-the-train-to-the-roof-of-the-world",
+      title: ["The Train to the Roof of the World", "开往世界屋脊的列车"],
+      body: `Tibet is sometimes called "the roof of the world", because it is so high. For a long time, it was very hard to get there. Then, in 2006, a new railway opened between Xining in Qinghai and Lhasa in Tibet. It is one of the highest railways in the world.
+
+The railway is almost two thousand kilometers long. At its highest point, the Tanggula Pass, it is more than five thousand meters above the sea. Building it was very difficult. Much of the ground is frozen all year, and in summer the top of the ice can melt and move. The engineers had to find special ways to keep the ground cold under the railway.
+
+The air at the top is very thin, so there is less oxygen. Some passengers feel ill, with headaches. That is why the trains have extra oxygen. Passengers can use a small tube to breathe it if they need it.
+
+The journey from Xining to Lhasa takes about twenty hours. Through the windows, passengers can see snowy mountains, blue lakes and wide grasslands. If they are lucky, they can also see wild animals such as Tibetan antelopes and yaks. The engineers built special paths under the railway so that the animals can cross safely.`,
+      names: ["Tibet", "Xining", "Qinghai", "Lhasa", "Tanggula", "Pass", "Tibetan"],
+      glossed: [
+        "railway",
+        "railways",
+        "frozen",
+        "melt",
+        "engineers",
+        "oxygen",
+        "headaches",
+        "tube",
+        "breathe",
+        "snowy",
+        "grasslands",
+        "antelopes",
+        "yaks",
+        "safely",
+      ],
+      questions: [
+        [
+          ["Why was building the railway difficult?", "为什么修这条铁路很难？"],
+          ["Much of the ground is frozen and can move in summer", "很多地方常年冻结，夏天会移动"],
+          [
+            ["There was too much rain", "雨太多"],
+            ["There were no trains", "没有火车"],
+          ],
+          [
+            '"Much of the ground is frozen all year, and in summer the top of the ice can melt and move."',
+            "很多地面常年冻结，夏天表层的冰会融化并移动。",
+          ],
+        ],
+        [
+          ["Why do the trains have extra oxygen?", "火车上为什么有额外的氧气？"],
+          ["Some passengers feel ill because the air is thin", "空气稀薄，有些乘客会不舒服"],
+          [
+            ["To make the train go faster", "让火车开得更快"],
+            ["For the animals", "给动物用"],
+          ],
+          [
+            '"The air at the top is very thin, so there is less oxygen. Some passengers feel ill."',
+            "高处空气稀薄，氧气少，有些乘客会感到不适。",
+          ],
+        ],
+        [
+          ["Why did engineers build paths under the railway?", "工程师为什么在铁路下修通道？"],
+          ["So that animals can cross safely", "让动物安全通过"],
+          [
+            ["For people to walk", "供人行走"],
+            ["To keep water out", "为了挡水"],
+          ],
+          [
+            '"The engineers built special paths under the railway so that the animals can cross safely."',
+            "工程师在铁路下修了专门的通道，让动物能安全通过。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-white-sails-of-sydney",
+      title: ["The White Sails of Sydney", "悉尼的白帆"],
+      body: `The Sydney Opera House in Australia is one of the most famous places in the world. It stands by the water in Sydney Harbour. Its white roofs look like the sails of a big ship, or like shells on a beach.
+
+In 1957, the city had a competition for the design. More than two hundred architects sent ideas. The winner was Jorn Utzon, a young architect from Denmark. His design was beautiful, but nobody knew how to build it. The roofs were a very difficult shape.
+
+Building it took fourteen years, much longer than planned, and it cost much more money too. Utzon had arguments with the government and left Australia in 1966. He never came back to see the building finished. It opened in 1973.
+
+The roofs are covered with more than one million tiles from Sweden. From far away, they look white. Up close, they are white and cream. The roofs clean themselves when it rains.
+
+Today, the Opera House has more than one thousand five hundred shows a year: opera, music, dance and theater. You can take a tour inside, or simply walk around it and look at the harbour. In 2007, it became a World Heritage Site.
+
+At night, the roofs sometimes shine with lights of many colors.`,
+      names: ["Sydney", "Opera", "House", "Australia", "Harbour", "Jorn", "Utzon", "Denmark", "Sweden", "World", "Heritage", "Site"],
+      glossed: [
+        "sails",
+        "harbour",
+        "shells",
+        "competition",
+        "design",
+        "architects",
+        "architect",
+        "arguments",
+        "government",
+        "tiles",
+        "cream",
+        "opera",
+        "theater",
+        "simply",
+        "shine",
+      ],
+      questions: [
+        [
+          ["What do the roofs look like?", "屋顶看起来像什么？"],
+          ["The sails of a big ship", "大船的帆"],
+          [
+            ["A mountain", "一座山"],
+            ["A big tree", "一棵大树"],
+          ],
+          ['"Its white roofs look like the sails of a big ship, or like shells on a beach."', "它白色的屋顶像大船的帆，又像海滩上的贝壳。"],
+        ],
+        [
+          ["Where was the architect from?", "建筑师来自哪里？"],
+          ["Denmark", "丹麦"],
+          [
+            ["Australia", "澳大利亚"],
+            ["Sweden", "瑞典"],
+          ],
+          ['"The winner was Jorn Utzon, a young architect from Denmark."', "获胜者是来自丹麦的年轻建筑师约恩·乌松。"],
+        ],
+        [
+          ["When did the Opera House open?", "悉尼歌剧院哪一年开放？"],
+          ["In 1973", "1973年"],
+          [
+            ["In 1957", "1957年"],
+            ["In 2007", "2007年"],
+          ],
+          ['"It opened in 1973."', "它在1973年开放。"],
+        ],
+      ],
+    }),
   ],
 };

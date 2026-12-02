@@ -1975,5 +1975,134 @@ Many tortoises are in danger today, because people have taken their land. Some i
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-llama",
+      title: ["The Llama", "美洲驼"],
+      body: `High in the Andes mountains of South America, you can see a strange animal with a long neck, big ears and thick wool. It looks a little like a camel without a hump. It is a llama.
+
+Llamas are cousins of camels. People in Peru and Bolivia have kept them for thousands of years. Llamas can live high in the mountains, where the air is thin and cold. Their thick wool keeps them warm, and people use it to make warm clothes and blankets.
+
+For a long time, llamas were very important for carrying things. A strong llama can carry about twenty-five to thirty kilograms on its back for many kilometers a day. But if you put too much on its back, it will lie down and refuse to move!
+
+Llamas are usually calm and friendly, but they have one famous habit. When they are angry, they can spit. Usually, they spit at other llamas, not at people.
+
+Today, some farmers in other countries keep llamas to protect their sheep. A llama will chase dogs and foxes away from the sheep. Llamas are also used in some hospitals and schools, where people can touch them and feel calm.
+
+Llamas live for about fifteen to twenty-five years. A baby llama is called a cria.`,
+      names: ["Andes", "South", "America", "Peru", "Bolivia"],
+      glossed: [
+        "kilograms",
+        "llama",
+        "llamas",
+        "neck",
+        "wool",
+        "camel",
+        "camels",
+        "hump",
+        "cousins",
+        "blankets",
+        "refuse",
+        "calm",
+        "spit",
+        "chase",
+        "foxes",
+        "cria",
+      ],
+      questions: [
+        [
+          ["What happens if a llama has too much on its back?", "如果美洲驼背上东西太多会怎样？"],
+          ["It lies down and refuses to move", "它会趴下不肯走"],
+          [
+            ["It runs away", "它会跑掉"],
+            ["It starts to sing", "它会唱歌"],
+          ],
+          ['"If you put too much on its back, it will lie down and refuse to move!"', "如果你在它背上放太多东西，它就会趴下不肯走！"],
+        ],
+        [
+          ["What can llamas do when they are angry?", "美洲驼生气时会做什么？"],
+          ["Spit", "吐口水"],
+          [
+            ["Bite people", "咬人"],
+            ["Climb trees", "爬树"],
+          ],
+          ['"When they are angry, they can spit."', "它们生气时会吐口水。"],
+        ],
+        [
+          ["Why do some farmers keep llamas?", "为什么有些农民养美洲驼？"],
+          ["To protect their sheep", "保护羊群"],
+          [
+            ["To give milk", "产奶"],
+            ["To pull cars", "拉车"],
+          ],
+          ['"Some farmers in other countries keep llamas to protect their sheep."', "其他国家的一些农民养美洲驼来保护羊群。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-the-snake-that-changes-its-skin",
+      title: ["A New Skin", "一身新皮"],
+      body: `When you grow, your skin grows with you. But the skin of a snake does not grow. So, as a snake gets bigger, it must change its skin. This is called shedding.
+
+Young snakes grow fast, so they shed their skin often, sometimes every few weeks. Adult snakes shed a few times a year.
+
+Before shedding, a snake looks different. Its colors become dull, and its eyes turn a cloudy blue. This is because a liquid is forming between the old skin and the new one. During this time, the snake cannot see well, so it often hides and does not eat.
+
+After a few days, its eyes become clear again. Then the snake rubs its nose against a rock or a branch until the old skin breaks. Slowly, it crawls forward and out of the old skin. The skin comes off in one long piece, inside out, like a sock that you pull off your foot. The snake even sheds the clear skin over its eyes.
+
+The new skin underneath is bright and shiny. It looks clean.
+
+If you are walking in the countryside, you may find an old snake skin on the ground. It is thin and dry, like paper. You can even see the pattern of the scales on it.`,
+      glossed: [
+        "shedding",
+        "shed",
+        "sheds",
+        "adult",
+        "dull",
+        "cloudy",
+        "liquid",
+        "forming",
+        "rubs",
+        "branch",
+        "crawls",
+        "sock",
+        "underneath",
+        "shiny",
+        "countryside",
+        "pattern",
+        "scales",
+      ],
+      questions: [
+        [
+          ["Why must a snake change its skin?", "蛇为什么要蜕皮？"],
+          ["Its skin does not grow", "它的皮不会长大"],
+          [
+            ["Its skin gets dirty", "它的皮脏了"],
+            ["It wants a new color", "它想换颜色"],
+          ],
+          ['"But the skin of a snake does not grow."', "但蛇的皮不会长大。"],
+        ],
+        [
+          ["What happens to the eyes of a snake before shedding?", "蜕皮前蛇的眼睛会怎样？"],
+          ["They turn a cloudy blue", "变成浑浊的蓝色"],
+          [
+            ["They turn red", "变红"],
+            ["They close for a month", "闭上一个月"],
+          ],
+          ['"Its colors become dull, and its eyes turn a cloudy blue."', "它的颜色变暗，眼睛变成浑浊的蓝色。"],
+        ],
+        [
+          ["How does the old skin come off?", "旧皮是怎么脱下来的？"],
+          ["In one long piece, inside out", "整张脱下，里面翻到外面"],
+          [
+            ["In many small pieces", "碎成很多小块"],
+            ["It falls off in the water", "在水里掉下来"],
+          ],
+          [
+            '"The skin comes off in one long piece, inside out, like a sock that you pull off your foot."',
+            "皮整张脱下来，里面翻到外面，就像你从脚上扯下来的袜子。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

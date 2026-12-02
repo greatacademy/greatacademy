@@ -1813,5 +1813,97 @@ I want to go back next Saturday. I hope the black cat remembers me.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-the-night-at-the-museum",
+      title: ["A Night at the Museum", "博物馆之夜"],
+      body: `Last Friday, something very unusual happened. My class spent the night at the natural history museum! The museum has a special program for schools. Children can sleep there and explore the museum after it closes.
+
+We arrived at seven in the evening with our sleeping bags. A guide called Anna met us. First, she gave each of us a torch. Then she turned off the big lights, and we walked through the dark rooms. The animals in the glass boxes looked almost real in the light of our torches.
+
+Next, we did a dinosaur hunt. Anna gave us a list of questions, and we had to find the answers in the dinosaur room. How long were the teeth of the T. rex? Which dinosaur had a long neck and ate only plants? My team found all the answers first.
+
+At ten o'clock, we put our sleeping bags on the floor in the big hall. Above us was the skeleton of a huge whale, twenty-five meters long. I lay on my back and looked up at it for a long time. It was hard to sleep, because everyone was talking and laughing.
+
+In the morning, we had breakfast in the museum café. I was very tired, but it was one of the best nights of my life.`,
+      names: ["Anna", "T", "rex"],
+      glossed: ["unusual", "museum", "explore", "torch", "torches", "scary", "dinosaur", "skeleton", "whale", "café"],
+      questions: [
+        [
+          ["What did Anna give each child first?", "安娜首先给每个孩子什么？"],
+          ["A torch", "一个手电筒"],
+          [
+            ["A sleeping bag", "一个睡袋"],
+            ["A book", "一本书"],
+          ],
+          ['"First, she gave each of us a torch."', "首先，她给我们每人一个手电筒。"],
+        ],
+        [
+          ["What was above the children in the big hall?", "大厅里孩子们上方是什么？"],
+          ["The skeleton of a huge whale", "一头巨大鲸鱼的骨架"],
+          [
+            ["A dinosaur", "一只恐龙"],
+            ["A big light", "一盏大灯"],
+          ],
+          ['"Above us was the skeleton of a huge whale, twenty-five meters long."', "我们上方是一头二十五米长的巨鲸骨架。"],
+        ],
+        [
+          ["Why was it hard to sleep?", "为什么难以入睡？"],
+          ["Everyone was talking and laughing", "大家都在说笑"],
+          [
+            ["It was too cold", "太冷了"],
+            ["The floor was wet", "地板是湿的"],
+          ],
+          ['"It was hard to sleep, because everyone was talking and laughing."', "很难入睡，因为大家都在说笑。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-my-first-big-match",
+      title: ["My First Big Match", "我的第一场大比赛"],
+      body: `For my twelfth birthday, my dad gave me a surprise: two tickets to see the football team of our city. Last Saturday, we went to the stadium together. I had only watched football on TV before.
+
+We took the subway. The train was full of fans in blue shirts and scarves. Some were singing. An old man next to us said he had watched the team for fifty years.
+
+The stadium was huge. More than forty thousand people were there. When the players came out, everyone stood up and shouted. The noise was so loud that I could feel it in my chest.
+
+For the first half, nobody scored. Then, ten minutes into the second half, the other team scored a goal. The stadium went very quiet. My dad said, "Don't worry. There is still time."
+
+He was right. With five minutes left, our best player ran past two defenders and kicked the ball into the top corner. Everyone jumped up. My dad hugged me, and the old man hugged us both. The game ended one to one.
+
+On the way home, my voice was gone from shouting. My dad bought me a blue scarf at the gate. I wore it to school on Monday, and I told everyone about the match.`,
+      glossed: ["twelfth", "stadium", "subway", "scarves", "scarf", "chest", "scored", "defenders", "hugged", "gate"],
+      questions: [
+        [
+          ["What did the dad give the writer for his birthday?", "爸爸送了作者什么生日礼物？"],
+          ["Two tickets to a football match", "两张足球赛门票"],
+          [
+            ["A football", "一个足球"],
+            ["A new shirt", "一件新衬衫"],
+          ],
+          [
+            '"For my twelfth birthday, my dad gave me a surprise: two tickets to see the football team of our city."',
+            "我十二岁生日时，爸爸给了我一个惊喜：两张看我们城市足球队比赛的门票。",
+          ],
+        ],
+        [
+          ["How many people were at the stadium?", "体育场里有多少人？"],
+          ["More than forty thousand", "四万多人"],
+          [
+            ["About fifty", "大约五十人"],
+            ["About four hundred", "大约四百人"],
+          ],
+          ['"More than forty thousand people were there."', "那里有四万多人。"],
+        ],
+        [
+          ["What was the final score?", "最后比分是多少？"],
+          ["It ended one to one", "一比一"],
+          [
+            ["Our team won two to one", "我们队二比一赢了"],
+            ["Nobody scored", "都没进球"],
+          ],
+          ['"The game ended one to one."', "比赛以一比一结束。"],
+        ],
+      ],
+    }),
   ],
 };

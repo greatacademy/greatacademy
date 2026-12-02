@@ -1975,5 +1975,117 @@ When should you see a doctor? Go if the bleeding does not stop after twenty minu
         ],
       ],
     }),
+    passage({
+      id: "a2-health-the-power-of-walking",
+      title: ["The Power of Walking", "走路的力量"],
+      body: `Many people think that exercise means running, swimming or going to the gym. But one of the best ways to exercise is free, easy and good for almost everyone: walking.
+
+Doctors say that walking for about thirty minutes a day is very good for your health. It makes your heart and lungs stronger. It helps you keep a healthy weight. It also makes your bones and muscles strong, which is important when you get older.
+
+Walking is good for your mind, too. Studies show that people who walk often feel happier and less worried. A short walk outside can help you think more clearly. Some famous writers and scientists liked to walk when they had a difficult problem to solve.
+
+It is easy to walk more every day. You can walk to school instead of taking the car. You can use the stairs instead of the lift. You can get off the bus one stop early. After dinner, you can go for a walk with your family. This is also a good time to talk together.
+
+Some people like to count their steps with a phone or a watch. Many people try to walk ten thousand steps a day. But you do not need to walk that many. Every walk, even a short one, is better than sitting still.`,
+      glossed: ["gym", "lungs", "weight", "muscles", "solve", "stairs", "lift"],
+      questions: [
+        [
+          ["How long do doctors say you should walk each day?", "医生说每天应该走多久？"],
+          ["About thirty minutes", "大约三十分钟"],
+          [
+            ["About five hours", "大约五个小时"],
+            ["Ten minutes a week", "每周十分钟"],
+          ],
+          [
+            '"Doctors say that walking for about thirty minutes a day is very good for your health."',
+            "医生说每天走大约三十分钟对健康很有好处。",
+          ],
+        ],
+        [
+          ["How does walking help your mind?", "走路怎样帮助你的头脑？"],
+          ["People feel happier and think more clearly", "人们感觉更快乐，思路更清晰"],
+          [
+            ["It makes you sleep in class", "让你在课上睡觉"],
+            ["It makes you forget things", "让你忘记事情"],
+          ],
+          [
+            '"People who walk often feel happier and less worried. A short walk outside can help you think more clearly."',
+            "常走路的人感觉更快乐、更少焦虑。到户外短短走一走能帮你思路更清晰。",
+          ],
+        ],
+        [
+          ["What is one easy way to walk more?", "多走路的一个简单方法是什么？"],
+          ["Use the stairs instead of the lift", "走楼梯而不坐电梯"],
+          [
+            ["Take the car everywhere", "到哪儿都坐车"],
+            ["Sit after dinner", "晚饭后坐着"],
+          ],
+          ['"You can use the stairs instead of the lift."', "你可以走楼梯而不坐电梯。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-keeping-food-safe",
+      title: ["Keeping Food Safe", "食品安全"],
+      body: `Food can make you ill if it is not stored or cooked in the right way. Tiny living things called bacteria grow on food, and some of them are dangerous. You cannot always see them or smell them. But a few simple rules can keep you and your family safe.
+
+Clean. Wash your hands with soap before you cook and before you eat. Wash fruit and vegetables under running water. Keep the kitchen table and your knives clean.
+
+Separate. Raw meat, chicken and fish can carry bacteria. Keep them away from food that you will not cook, like bread and salad. Use a different board and knife for raw meat, or wash them well after you use them.
+
+Cook. Cook meat and chicken all the way through. Chicken should not be pink in the middle. Heat food until it is very hot, not just warm.
+
+Chill. Bacteria grow fastest in warm food. So put leftovers in the fridge within two hours. On a hot day, do it sooner. Keep your fridge colder than five degrees.
+
+When you are not sure if food is still good, do not taste it to check. Remember this simple saying: "If in doubt, throw it out."`,
+      glossed: [
+        "stored",
+        "bacteria",
+        "smell",
+        "rules",
+        "soap",
+        "separate",
+        "raw",
+        "pink",
+        "chill",
+        "fastest",
+        "leftovers",
+        "fridge",
+        "within",
+        "sooner",
+        "degrees",
+        "saying",
+        "doubt",
+      ],
+      questions: [
+        [
+          ["Why is raw meat a problem?", "生肉有什么问题？"],
+          ["It can carry bacteria", "它可能带有细菌"],
+          [
+            ["It is too expensive", "太贵了"],
+            ["It tastes bad", "味道不好"],
+          ],
+          ['"Raw meat, chicken and fish can carry bacteria."', "生肉、鸡肉和鱼可能带有细菌。"],
+        ],
+        [
+          ["When should you put leftovers in the fridge?", "剩菜应该什么时候放进冰箱？"],
+          ["Within two hours", "两个小时之内"],
+          [
+            ["The next day", "第二天"],
+            ["After a week", "一周以后"],
+          ],
+          ['"So put leftovers in the fridge within two hours."', "所以要在两小时内把剩菜放进冰箱。"],
+        ],
+        [
+          ["What should you do if you are not sure food is good?", "如果不确定食物是否还能吃，应该怎么做？"],
+          ["Throw it out", "扔掉"],
+          [
+            ["Taste it to check", "尝一尝"],
+            ["Give it to a friend", "给朋友"],
+          ],
+          ['"If in doubt, throw it out."', "拿不准，就扔掉。"],
+        ],
+      ],
+    }),
   ],
 };

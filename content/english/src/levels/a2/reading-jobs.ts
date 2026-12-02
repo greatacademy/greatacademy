@@ -1868,5 +1868,128 @@ Today, many people use phones to find their way. But Peter says a phone cannot t
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-the-game-designer",
+      title: ["The Game Designer", "游戏设计师"],
+      body: `Many children love playing video games, and some dream of making them. Zhang Yu is a game designer. He works for a company that makes games for phones.
+
+"People think I play games all day," he says, laughing. "That is not true! I spend most of my time thinking, writing and talking to people."
+
+A new game starts with an idea. Zhang Yu and his team ask questions. Who will play the game? What is the goal? What makes it fun? Then he writes a long plan called a design document. It explains the rules, the levels and the characters.
+
+Next, artists draw the characters and the world, and programmers write the code that makes the game work. Zhang Yu checks everything. He plays early versions of the game many times. Often, something is too easy or too difficult, so the team changes it.
+
+Before a game comes out, the company asks real players to test it. "Players always surprise us," says Zhang Yu. "They do things we never imagined." Making one game can take one or two years.
+
+To become a game designer, he studied computer science at university. "But you also need to know about people," he says. "A good game is like a good story. It makes people feel something."`,
+      names: ["Zhang", "Yu"],
+      glossed: [
+        "designer",
+        "goal",
+        "design",
+        "document",
+        "characters",
+        "artists",
+        "programmers",
+        "code",
+        "versions",
+        "imagined",
+        "science",
+      ],
+      questions: [
+        [
+          ["How does Zhang Yu spend most of his time?", "张宇大部分时间在做什么？"],
+          ["Thinking, writing and talking to people", "思考、写作和与人交谈"],
+          [
+            ["Playing games all day", "整天玩游戏"],
+            ["Drawing characters", "画角色"],
+          ],
+          ['"I spend most of my time thinking, writing and talking to people."', "我大部分时间在思考、写作和与人交谈。"],
+        ],
+        [
+          ["Who writes the code?", "谁写代码？"],
+          ["Programmers", "程序员"],
+          [
+            ["Artists", "美术师"],
+            ["Players", "玩家"],
+          ],
+          ['"Programmers write the code that makes the game work."', "程序员编写让游戏运行的代码。"],
+        ],
+        [
+          ["What does Zhang Yu say a good game is like?", "张宇说好游戏像什么？"],
+          ["A good story", "一个好故事"],
+          [
+            ["A hard test", "一场难考试"],
+            ["A long holiday", "一个长假"],
+          ],
+          ['"A good game is like a good story. It makes people feel something."', "好游戏就像一个好故事，能让人有所感受。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-the-pharmacist",
+      title: ["More Than Selling Medicine", "不只是卖药"],
+      body: `Many people think a pharmacist just gives out medicine. Sophie works in a hospital pharmacy. She says her job is about keeping people safe.
+
+When a doctor writes a prescription, it comes to Sophie. She checks it very carefully. Is it the right medicine for the illness? Is the amount right for the age and weight of the patient? Is the patient taking other medicines? Some medicines are dangerous when you take them together. If Sophie finds a problem, she calls the doctor at once.
+
+"Doctors are very busy," she says. "Sometimes they make small mistakes. My job is to catch them before they reach the patient."
+
+Sophie also talks to patients. She explains how and when to take their medicine. Should they take it before or after food? Can they drive after they take it? What should they do if they forget a dose?
+
+To become a pharmacist, Sophie studied at university for five years. She learned about the body, about illnesses and about how every medicine works. Then she worked for one more year as a trainee.
+
+"Every day, I learn about new medicines," she says. "It never gets boring."
+
+So the next time you collect medicine, remember that someone has checked it carefully for you.`,
+      names: ["Sophie"],
+      glossed: [
+        "pharmacist",
+        "pharmacy",
+        "prescription",
+        "illness",
+        "amount",
+        "patient",
+        "patients",
+        "weight",
+        "medicines",
+        "reach",
+        "explains",
+        "dose",
+        "illnesses",
+        "trainee",
+        "boring",
+        "collect",
+      ],
+      questions: [
+        [
+          ["What does Sophie check on a prescription?", "索菲在处方上检查什么？"],
+          ["If the medicine and amount are right", "药和剂量是否正确"],
+          [
+            ["If the paper is clean", "纸是否干净"],
+            ["The price", "价格"],
+          ],
+          ['"Is it the right medicine for the illness?"', "这是治这种病的正确的药吗？"],
+        ],
+        [
+          ["What does Sophie do if she finds a problem?", "索菲发现问题时怎么做？"],
+          ["She calls the doctor at once", "马上给医生打电话"],
+          [
+            ["She throws the medicine away", "把药扔掉"],
+            ["She tells the patient to go home", "让病人回家"],
+          ],
+          ['"If Sophie finds a problem, she calls the doctor at once."', "如果索菲发现问题，她会马上给医生打电话。"],
+        ],
+        [
+          ["How long did Sophie study at university?", "索菲在大学学了多久？"],
+          ["Five years", "五年"],
+          [
+            ["One year", "一年"],
+            ["Ten years", "十年"],
+          ],
+          ['"To become a pharmacist, Sophie studied at university for five years."', "为了成为药剂师，索菲在大学学了五年。"],
+        ],
+      ],
+    }),
   ],
 };

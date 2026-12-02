@@ -1899,5 +1899,99 @@ Adverts are not all bad. They can tell us about new things. But before you buy, 
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-price-of-a-mistake",
+      title: ["The Price of a Mistake", "一个错误的代价"],
+      body: `Last month, I wanted a new game for my computer. The game cost one hundred and fifty yuan in the shop, but I found a website that sold it for only thirty yuan.
+
+"That's very cheap," my mom said. "Be careful. If something looks too good to be true, it usually is."
+
+I didn't listen. I typed the card number of my mom into the website. I waited for the game, but nothing came. Two days later, my mom got a message from the bank. Someone had used her card to buy things in another country, more than one thousand yuan!
+
+My mom called the bank at once. The bank stopped the card and sent her a new one. Luckily, the bank gave the money back, because she called quickly. But I felt terrible.
+
+My dad sat down with me and explained some rules. Only buy from shops and websites that you know. Look for reviews from other buyers. Never give card numbers or passwords to a website that you do not trust. And always ask a parent before you pay for anything online.
+
+In the end, I bought the game in the real shop with my own money. It cost more, but I learned something that was worth much more than one hundred and fifty yuan.`,
+      glossed: ["yuan", "savings", "website", "websites", "luckily", "reviews", "buyers", "passwords"],
+      questions: [
+        [
+          ["What did Mom say about the cheap website?", "妈妈对那个便宜的网站说了什么？"],
+          ["If something looks too good to be true, it usually is", "好得难以置信的东西，通常就是假的"],
+          [
+            ["It was a very good website", "那是个很好的网站"],
+            ["The game was free", "游戏是免费的"],
+          ],
+          ['"If something looks too good to be true, it usually is."', "看起来好得难以置信的东西，通常就是假的。"],
+        ],
+        [
+          ["Why did the bank give the money back?", "银行为什么把钱退了回来？"],
+          ["Because Mom called quickly", "因为妈妈很快打了电话"],
+          [
+            ["Because the game was good", "因为游戏很好"],
+            ["Because the writer asked", "因为作者要求"],
+          ],
+          ['"Luckily, the bank gave the money back, because she called quickly."', "幸好妈妈很快打了电话，银行把钱退了回来。"],
+        ],
+        [
+          ["What is one of Dad's rules?", "爸爸的规则之一是什么？"],
+          ["Ask a parent before you pay for anything online", "网上付钱前先问父母"],
+          [
+            ["Always buy the cheapest game", "总是买最便宜的游戏"],
+            ["Never use a computer", "永远别用电脑"],
+          ],
+          ['"Always ask a parent before you pay for anything online."', "网上付钱前一定要先问父母。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-when-shells-were-money",
+      title: ["When Shells Were Money", "贝壳当钱的时候"],
+      body: `Before there were coins and paper money, people used many different things to buy and sell. One of the most common was a small, shiny shell called a cowrie.
+
+Cowrie shells come from the warm seas of the Indian Ocean. For thousands of years, people used them as money in China, India and many parts of Africa. They were small and light, so people could carry them easily. They were hard and did not break. And they were difficult to copy, because you could not make them. You had to find them in the sea.
+
+In China, shells were so important that you can still see them in the Chinese language. The old character for "shell" is part of many characters about money. You can find it in "buy", "sell" and "expensive".
+
+People also used other things as money: salt, cows, rice and even large stones. But these were not always easy. You cannot cut a cow in half to buy something small!
+
+Slowly, people started to use metal coins instead. Metal was strong, and coins could be made in exact sizes. Later came paper money, and today many people pay with their phones.
+
+In some places, people still wear cowrie shells. They remind us of a time when shells were money.`,
+      names: ["Indian", "Ocean", "China", "India", "Africa", "Chinese"],
+      glossed: ["shell", "shells", "shiny", "cowrie", "copy", "character", "characters", "metal", "exact", "remind"],
+      questions: [
+        [
+          ["Where do cowrie shells come from?", "货贝来自哪里？"],
+          ["The warm seas of the Indian Ocean", "印度洋温暖的海域"],
+          [
+            ["Rivers in China", "中国的河流"],
+            ["Cold seas in the north", "北方寒冷的海"],
+          ],
+          ['"Cowrie shells come from the warm seas of the Indian Ocean."', "货贝来自印度洋温暖的海域。"],
+        ],
+        [
+          ["Why were shells difficult to copy?", "为什么贝壳很难仿造？"],
+          ["You could not make them; you had to find them", "人造不出来，只能在海里找"],
+          [
+            ["They were too big", "太大了"],
+            ["They were too expensive", "太贵了"],
+          ],
+          ['"And they were difficult to copy, because you could not make them."', "而且它们很难仿造，因为人造不出来。"],
+        ],
+        [
+          ["Where can you still see shells in China today?", "今天在中国哪里还能看到贝壳的影子？"],
+          ["In the Chinese characters about money", "在和钱有关的汉字里"],
+          [
+            ["On every coin", "在每枚硬币上"],
+            ["In every bank", "在每家银行里"],
+          ],
+          [
+            '"In China, shells were so important that you can still see them in the Chinese language."',
+            "在中国，贝壳非常重要，今天在汉语里还能看到它们。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

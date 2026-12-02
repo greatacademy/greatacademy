@@ -2445,10 +2445,12 @@ passage a2-animals-the-fastest-runner-on-land
 passage a2-animals-the-fox-in-the-garden
 passage a2-animals-the-gardeners-under-the-ground
 passage a2-animals-the-king-of-the-ice
+passage a2-animals-the-llama
 passage a2-animals-the-night-the-hamster-escaped
 passage a2-animals-the-oldest-animals-on-land
 passage a2-animals-the-panda-and-its-bamboo
 passage a2-animals-the-slowest-animal-in-the-trees
+passage a2-animals-the-snake-that-changes-its-skin
 passage a2-animals-the-tallest-animal
 passage a2-animals-the-tiny-helicopter-birds
 passage a2-animals-the-truth-about-sharks
@@ -2468,6 +2470,7 @@ passage a2-cooking-hot-pot-with-friends
 passage a2-cooking-how-to-make-pancakes
 passage a2-cooking-ice-cream-in-a-bag
 passage a2-cooking-lemon-and-honey
+passage a2-cooking-making-yogurt-at-home
 passage a2-cooking-noodles-in-the-north-rice-in-the-south
 passage a2-cooking-pizza-night
 passage a2-cooking-rolling-sushi
@@ -2480,6 +2483,7 @@ passage a2-cooking-the-black-cookies
 passage a2-cooking-the-noodle-shop-window
 passage a2-cooking-the-perfect-boiled-egg
 passage a2-cooking-the-perfect-sandwich
+passage a2-cooking-the-secret-of-good-rice
 passage a2-cooking-the-spicy-soup-contest
 passage a2-cooking-the-story-of-chopsticks
 passage a2-cooking-the-travels-of-the-potato
@@ -2522,7 +2526,9 @@ passage a2-festivals-the-double-ninth-festival
 passage a2-festivals-the-dragon-boat-festival
 passage a2-festivals-the-ice-and-snow-festival
 passage a2-festivals-the-invitation-that-got-lost
+passage a2-festivals-the-kite-festival
 passage a2-festivals-the-lantern-festival
+passage a2-festivals-the-longest-night
 passage a2-festivals-the-tomato-fight
 passage a2-festivals-the-torch-festival
 passage a2-festivals-the-water-festival
@@ -2541,6 +2547,7 @@ passage a2-health-grandpas-new-diet
 passage a2-health-healthy-habits-for-school-days
 passage a2-health-how-vaccines-protect-you
 passage a2-health-keeping-cool-on-hot-days
+passage a2-health-keeping-food-safe
 passage a2-health-small-cuts-and-scrapes
 passage a2-health-smoke-hurts-everyone
 passage a2-health-staying-safe-in-the-sun
@@ -2553,6 +2560,7 @@ passage a2-health-the-bike-accident
 passage a2-health-the-hardest-working-muscle
 passage a2-health-the-most-dangerous-insect
 passage a2-health-the-night-of-the-ambulance
+passage a2-health-the-power-of-walking
 passage a2-health-too-much-sugar
 passage a2-health-two-minutes-twice-a-day
 passage a2-health-using-medicine-the-right-way
@@ -2589,11 +2597,13 @@ passage a2-jobs-the-baker-who-starts-at-three
 passage a2-jobs-the-carpenter
 passage a2-jobs-the-chef-who-was-a-scientist
 passage a2-jobs-the-delivery-driver
+passage a2-jobs-the-game-designer
 passage a2-jobs-the-lifeguard
 passage a2-jobs-the-mechanics-daughter
 passage a2-jobs-the-mountain-postman
 passage a2-jobs-the-news-reporter
 passage a2-jobs-the-old-hair-shop
+passage a2-jobs-the-pharmacist
 passage a2-jobs-the-school-librarian
 passage a2-jobs-the-taxi-driver-who-knows-every-street
 passage a2-jobs-the-train-driver
@@ -2630,6 +2640,7 @@ passage a2-money-the-coin-collector
 passage a2-money-the-first-paper-money
 passage a2-money-the-lemonade-stand
 passage a2-money-the-power-bill-challenge
+passage a2-money-the-price-of-a-mistake
 passage a2-money-the-red-envelope
 passage a2-money-the-scarf-that-was-too-short
 passage a2-money-the-second-hand-shop
@@ -2641,6 +2652,7 @@ passage a2-money-walking-dogs-for-money
 passage a2-money-what-a-dog-really-costs
 passage a2-money-what-adverts-want
 passage a2-money-when-grandpa-was-young
+passage a2-money-when-shells-were-money
 passage a2-money-who-pays-for-dinner
 passage a2-money-why-gold-costs-so-much
 passage a2-money-why-prices-change
@@ -2672,11 +2684,13 @@ passage a2-nature-the-spinning-storm
 passage a2-nature-the-waterfall-path
 passage a2-nature-thunder-and-lightning
 passage a2-nature-tree-planting-day
+passage a2-nature-water-that-shoots-into-the-sky
 passage a2-nature-when-the-ground-shakes
 passage a2-nature-when-the-pond-froze
 passage a2-nature-where-rain-comes-from
 passage a2-nature-where-wind-comes-from
 passage a2-nature-why-leaves-change-color
+passage a2-nature-why-some-animals-sleep-all-winter
 passage a2-nature-why-the-moon-changes-shape
 passage a2-nature-why-the-sea-is-salty
 passage a2-nature-why-the-sky-is-blue
@@ -2702,6 +2716,7 @@ passage a2-neighbors-the-building-chat-group
 passage a2-neighbors-the-cat-on-the-roof
 passage a2-neighbors-the-community-kitchen
 passage a2-neighbors-the-corner-shop
+passage a2-neighbors-the-fruit-seller
 passage a2-neighbors-the-garden-on-the-roof
 passage a2-neighbors-the-little-library-box
 passage a2-neighbors-the-morning-of-the-big-snow
@@ -2711,6 +2726,7 @@ passage a2-neighbors-the-night-the-lights-went-out
 passage a2-neighbors-the-old-tree-on-our-street
 passage a2-neighbors-the-playground-volunteers
 passage a2-neighbors-the-quietest-place-in-town
+passage a2-neighbors-the-repair-cafe
 passage a2-neighbors-the-street-party
 passage a2-neighbors-the-swap-day
 passage a2-neighbors-the-wallet-on-the-path
@@ -2718,6 +2734,7 @@ passage a2-neighbors-the-week-the-lift-broke
 passage a2-neighbors-the-wrong-parcel
 passage a2-neighbors-water-in-the-stairs
 passage a2-neighbors-welcome-to-the-neighborhood
+passage a2-sports-a-game-that-lasts-five-days
 passage a2-sports-a-medal-for-the-slowest-runner
 passage a2-sports-a-race-in-the-rain
 passage a2-sports-before-you-start-to-run
@@ -2735,6 +2752,7 @@ passage a2-sports-learning-to-swim
 passage a2-sports-our-school-sports-day
 passage a2-sports-our-teams-last-match
 passage a2-sports-riding-the-waves
+passage a2-sports-rowing-together
 passage a2-sports-skating-on-the-lake
 passage a2-sports-surfing-on-the-street
 passage a2-sports-swimming-at-sixty
@@ -2760,6 +2778,7 @@ passage a2-tech-a-robot-in-the-kitchen
 passage a2-tech-a-robot-that-cleans-floors
 passage a2-tech-a-town-without-internet
 passage a2-tech-a-translator-in-your-pocket
+passage a2-tech-cameras-in-our-pockets
 passage a2-tech-can-video-games-be-good
 passage a2-tech-can-you-believe-that-photo
 passage a2-tech-cars-that-drive-themselves
@@ -2775,6 +2794,7 @@ passage a2-tech-paying-with-a-phone
 passage a2-tech-power-from-the-sun
 passage a2-tech-printing-in-three-dimensions
 passage a2-tech-school-on-a-screen
+passage a2-tech-talking-to-a-computer
 passage a2-tech-the-black-and-white-squares
 passage a2-tech-the-chocolate-that-melted
 passage a2-tech-the-computer-that-filled-a-room
@@ -2825,6 +2845,8 @@ passage a2-travel-the-big-clock-in-london
 passage a2-travel-the-great-pyramid
 passage a2-travel-the-night-ferry
 passage a2-travel-the-palace-in-the-middle-of-beijing
+passage a2-travel-the-train-to-the-roof-of-the-world
+passage a2-travel-the-white-sails-of-sydney
 passage a2-travel-the-wrong-room
 passage a2-travel-three-days-in-xian
 passage a2-travel-travel-in-the-future
@@ -2846,6 +2868,7 @@ passage a2-weekend-camping-by-the-lake
 passage a2-weekend-cousins-at-the-beach
 passage a2-weekend-helping-my-cousin-move
 passage a2-weekend-music-in-the-park
+passage a2-weekend-my-first-big-match
 passage a2-weekend-my-first-bowl
 passage a2-weekend-my-first-sleepover
 passage a2-weekend-our-little-film
@@ -2856,6 +2879,7 @@ passage a2-weekend-the-day-i-forgot-my-keys
 passage a2-weekend-the-family-photo
 passage a2-weekend-the-first-snow
 passage a2-weekend-the-lost-tent
+passage a2-weekend-the-night-at-the-museum
 passage a2-weekend-the-roller-coaster
 passage a2-weekend-the-talent-show
 passage a2-weekend-the-water-park

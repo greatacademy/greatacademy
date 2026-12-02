@@ -1974,5 +1974,121 @@ Winning Wimbledon is the dream of almost every young tennis player.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-rowing-together",
+      title: ["Rowing Together", "齐心划船"],
+      body: `Last summer, I joined the rowing club at our school.
+
+On my first day, the coach, Ms Li, showed us the boat. It was long and thin, with eight seats for rowers and one small seat at the back for the cox. The cox does not row. She steers the boat and tells the rowers what to do.
+
+"Rowing is not about your arms," Ms Li said. "The power comes from your legs." She showed us how to push with our legs, then pull with our bodies and finally with our arms.
+
+The hardest thing was rowing at the same time as everyone else. If one person was too early or too late, the boat moved from side to side, and sometimes our oars hit the water badly and made a big splash. The cox called "In, out, in, out" to help us.
+
+We practiced three mornings a week, starting at six o'clock, when the river was quiet. My hands got sore, and I was often tired at school. But slowly, we got better. The boat began to move smoothly and quickly, like a fish.
+
+In October, we took part in our first race. We did not win, but we finished third. Ms Li said she was proud of us, because we rowed as one team.`,
+      names: ["Ms", "Li", "October"],
+      glossed: ["rowing", "rowers", "row", "rowed", "cox", "steers", "oars", "splash", "sore", "smoothly"],
+      questions: [
+        [
+          ["What does the cox do?", "舵手做什么？"],
+          ["Steers the boat and tells the rowers what to do", "掌舵并指挥划手"],
+          [
+            ["Rows faster than everyone", "比所有人划得都快"],
+            ["Sits at the front and sleeps", "坐在前面睡觉"],
+          ],
+          ['"She steers the boat and tells the rowers what to do."', "她掌舵并告诉划手们该怎么做。"],
+        ],
+        [
+          ["Where does the power in rowing come from?", "划船的力量来自哪里？"],
+          ["Your legs", "腿"],
+          [
+            ["Your arms", "手臂"],
+            ["Your hands", "手"],
+          ],
+          ['"The power comes from your legs."', "力量来自你的腿。"],
+        ],
+        [
+          ["Why was Ms Li proud of the team?", "李老师为什么为队伍骄傲？"],
+          ["They rowed as one team", "他们像一个整体一样划船"],
+          [
+            ["They won the race", "他们赢了比赛"],
+            ["They practiced in the evening", "他们在晚上训练"],
+          ],
+          ['"Ms Li said she was proud of us, because we rowed as one team."', "李老师说她为我们骄傲，因为我们像一个整体一样划船。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-a-game-that-lasts-five-days",
+      title: ["A Game That Lasts Five Days", "一场比赛打五天"],
+      body: `Cricket is one of the most popular sports in the world. More than a billion people follow it, mostly in India, Pakistan, England, Australia, South Africa and the Caribbean.
+
+Cricket is played with a bat and a hard ball by two teams of eleven players. In the middle of a big grass field, there is a long strip called the pitch. At each end of the pitch, there are three wooden sticks in the ground, called the wicket.
+
+One player, the bowler, runs and throws the ball toward the wicket. A player from the other team, the batter, stands in front of the wicket and tries to hit the ball. If the batter hits it far, he can run between the two ends and score runs. If the ball hits the wicket, or someone catches the ball before it touches the ground, the batter is out.
+
+The most surprising thing about cricket is time. The oldest kind of match, called a Test match, can last for five days. The players stop for lunch and for tea every day. And after five days, the game can still end with no winner!
+
+Shorter games are popular today. A game called Twenty20 takes only about three hours, and it is fast and exciting.`,
+      names: ["India", "Pakistan", "England", "Australia", "South", "Africa", "Caribbean", "Test", "Twenty20"],
+      glossed: [
+        "cricket",
+        "popular",
+        "billion",
+        "mostly",
+        "bat",
+        "field",
+        "strip",
+        "pitch",
+        "wooden",
+        "sticks",
+        "wicket",
+        "bowler",
+        "toward",
+        "batter",
+        "score",
+        "runs",
+        "surprising",
+        "shorter",
+        "exciting",
+      ],
+      questions: [
+        [
+          ["How many players are on a cricket team?", "板球队有多少名队员？"],
+          ["Eleven", "十一名"],
+          [
+            ["Nine", "九名"],
+            ["Five", "五名"],
+          ],
+          [
+            '"Cricket is played with a bat and a hard ball by two teams of eleven players."',
+            "板球由两支各十一名队员的球队用球拍和硬球进行比赛。",
+          ],
+        ],
+        [
+          ["How long can a Test match last?", "板球对抗赛能打多久？"],
+          ["Five days", "五天"],
+          [
+            ["Three hours", "三个小时"],
+            ["One week", "一周"],
+          ],
+          ['"The oldest kind of match, called a Test match, can last for five days."', "最古老的比赛形式叫对抗赛，可以打五天。"],
+        ],
+        [
+          ["How long does a Twenty20 game take?", "二十二十赛打多久？"],
+          ["About three hours", "大约三个小时"],
+          [
+            ["About twenty minutes", "大约二十分钟"],
+            ["Five days", "五天"],
+          ],
+          [
+            '"A game called Twenty20 takes only about three hours, and it is fast and exciting."',
+            "一种叫“二十二十赛”的比赛只需要大约三个小时，节奏快又刺激。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

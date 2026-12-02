@@ -1873,5 +1873,132 @@ Last week, I saw a small fish in the water. My grandfather smiled when I told hi
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-the-repair-cafe",
+      title: ["The Repair Café", "修理咖啡馆"],
+      body: `On the first Saturday of every month, something special happens in the hall of our community center. It is called the Repair Café.
+
+People bring things that are broken: lamps, toasters, chairs, bikes, toys and clothes. Volunteers who are good at fixing things sit at tables with their tools. They help people repair their things for free. While people wait, they can drink tea or coffee and eat cake.
+
+The idea started in Amsterdam in 2009. A woman called Martine Postma thought that people threw away too many things that could be fixed. Now there are thousands of Repair Café groups around the world.
+
+Last month, I took the old radio of my grandma. It stopped working a year ago, and she was very sad, because my grandpa gave it to her. A volunteer called Mr Liu opened it and looked inside. "A small wire is broken," he said. He showed me how to fix it, and I helped him. After twenty minutes, the radio played music again!
+
+When I gave it back to my grandma, she cried, but she was happy.
+
+The volunteers do not only fix things. They also teach people how to do it themselves. And because people repair things instead of buying new ones, there is less rubbish. Everyone wins.`,
+      names: ["Amsterdam", "Martine", "Postma", "Mr", "Liu"],
+      glossed: [
+        "repair",
+        "café",
+        "community",
+        "lamps",
+        "toasters",
+        "volunteers",
+        "volunteer",
+        "fixing",
+        "fixed",
+        "tools",
+        "wire",
+        "rubbish",
+      ],
+      questions: [
+        [
+          ["Who fixes the broken things?", "谁来修坏了的东西？"],
+          ["Volunteers who are good at fixing things", "擅长修理的志愿者"],
+          [
+            ["A big company", "一家大公司"],
+            ["Only the owners", "只有物主自己"],
+          ],
+          ['"Volunteers who are good at fixing things sit at tables with their tools."', "擅长修理的志愿者带着工具坐在桌旁。"],
+        ],
+        [
+          ["Why did Martine Postma start the idea?", "马蒂娜·波斯特马为什么想出这个主意？"],
+          ["People threw away too many things that could be fixed", "人们扔掉了太多可以修好的东西"],
+          [
+            ["She wanted to sell coffee", "她想卖咖啡"],
+            ["She had a broken radio", "她有一台坏收音机"],
+          ],
+          [
+            '"A woman called Martine Postma thought that people threw away too many things that could be fixed."',
+            "一位名叫马蒂娜·波斯特马的女士认为，人们扔掉了太多可以修好的东西。",
+          ],
+        ],
+        [
+          ["What was wrong with the radio?", "收音机出了什么问题？"],
+          ["A small wire was broken", "一根小电线断了"],
+          [
+            ["It had no batteries", "没有电池"],
+            ["It was too old to fix", "太旧修不好了"],
+          ],
+          ['"A small wire is broken," he said.', '他说："一根小电线断了。"'],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-fruit-seller",
+      title: ["The Fruit Seller", "水果摊主"],
+      body: `On the corner near my school, there is a small fruit stall. Mr. Huang has sold fruit there for twenty years. His stall is not big, but it is always full of color: red apples, yellow bananas, green grapes and orange mangoes.
+
+Mr. Huang knows the seasons better than anyone. "In spring I have strawberries," he says. "In summer, watermelons and peaches. In autumn, pears and oranges. In winter, apples and dates." He says fruit tastes best in its own season.
+
+He gets up at four every morning to go to the big market in the city. He chooses every box himself. "If I would not eat it, I do not sell it," he says.
+
+Mr. Huang is kind to everyone. When students come after school, he sometimes gives them a small piece of melon to try. When old Mrs. Fang cannot carry her bag, he carries it home for her.
+
+Last month, he was ill for a week, and the stall was closed. The street felt empty. Many neighbors asked where he was. When he came back, people brought him soup and cards. One child drew a picture of him with a big smile and a pile of fruit.
+
+He put the picture on his stall. It is still there today.`,
+      names: ["Mr", "Huang", "Mrs", "Fang"],
+      glossed: [
+        "stall",
+        "bananas",
+        "grapes",
+        "orange",
+        "mangoes",
+        "seasons",
+        "season",
+        "strawberries",
+        "watermelons",
+        "peaches",
+        "pears",
+        "oranges",
+        "dates",
+        "melon",
+        "pile",
+      ],
+      questions: [
+        [
+          ["How long has Mr. Huang sold fruit there?", "黄先生在那里卖水果多久了？"],
+          ["Twenty years", "二十年"],
+          [
+            ["Two years", "两年"],
+            ["Four years", "四年"],
+          ],
+          ['"Mr. Huang has sold fruit there for twenty years."', "黄先生在那里卖了二十年水果。"],
+        ],
+        [
+          ["When does fruit taste best, says Mr. Huang?", "黄先生说水果什么时候最好吃？"],
+          ["In its own season", "在它自己的季节"],
+          [
+            ["In winter", "冬天"],
+            ["When it is cold", "冰的时候"],
+          ],
+          ['"He says fruit tastes best in its own season."', "他说水果在当季时最好吃。"],
+        ],
+        [
+          ["What did one child give Mr. Huang?", "一个孩子送给黄先生什么？"],
+          ["A picture of him", "一幅他的画像"],
+          [
+            ["Some soup", "一些汤"],
+            ["A box of fruit", "一箱水果"],
+          ],
+          [
+            '"One child drew a picture of him with a big smile and a pile of fruit."',
+            "一个孩子画了一幅他的画，画上他笑得很开心，旁边是一堆水果。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
