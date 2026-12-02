@@ -656,5 +656,74 @@ Most experts agree that there is no single solution. But almost all agree on one
         ],
       ],
     }),
+    passage({
+      id: "b2-economy-the-strange-world-of-tipping",
+      title: ["The strange world of tipping", "小费的奇特世界"],
+      body: `A visitor from Japan eating in a restaurant in New York may be surprised when the bill arrives. On top of the price of the meal and the tax, the customer is expected to add a tip of around twenty percent for the waiter. Leaving nothing would be considered extremely rude. Yet in Japan, leaving a tip may be seen as strange, and a waiter may run after the customer to return the money they left on the table. How did the same simple act come to mean such different things?
+
+Tipping is believed to have started in Europe several centuries ago, when wealthy guests in large houses gave small sums to the servants who had looked after them. The custom spread to inns and coffee houses. In the nineteenth century, rich Americans who had travelled in Europe brought the habit home, in part to show that they were sophisticated. At first, many Americans opposed it, arguing that it created a class of servants who depended on the generosity of others, which was not suitable for a democracy.
+
+Tipping survived, however, and in the United States it became built into how restaurants pay their staff. In many states, employers are allowed to pay waiters a much lower minimum wage, on the condition that tips bring their total pay up to the normal minimum. For many waiters, tips make up most of their income. This is why a customer who does not tip is, in effect, not paying for the service.
+
+Experts have studied tipping as a puzzle. Since most customers will never return to the same restaurant, why pay more than they have to? Part of the answer is social pressure and the wish to be seen as fair. Research also suggests that tips depend less on the quality of service than one might expect. Waiters who smile, introduce themselves by name or draw a small picture on the bill tend to receive larger tips, while how fast and how accurate the service is seems to matter very little.
+
+In many other countries, the system is different. In much of Europe and in China, Japan and South Korea, service is usually included in the price, and staff are paid a regular wage.
+
+In recent years, tipping has spread to new places. Payment screens in cafés and shops now often suggest a tip of fifteen, twenty or twenty-five percent, even for a cup of coffee taken away. Many customers are not comfortable with this "tip creep", and some restaurants have tried removing tips completely and raising prices instead. The results have been mixed, which suggests that, for now, the strange custom of tipping is here to stay.`,
+      names: ["Japan", "New", "York", "Europe", "Americans", "United", "States", "China", "South", "Korea"],
+      glossed: [
+        "tip",
+        "tips",
+        "tipping",
+        "waiter",
+        "waiters",
+        "inns",
+        "sophisticated",
+        "generosity",
+        "minimum",
+        "wage",
+        "rounding",
+        "cafés",
+        "creep",
+      ],
+      questions: [
+        [
+          ["Why did some Americans first oppose tipping?", "为什么一些美国人起初反对小费？"],
+          ["They thought it made workers depend on others, which did not suit a democracy", "他们认为小费让工人依赖别人，不适合民主国家"],
+          [
+            ["They thought it was too cheap", "他们认为小费太少"],
+            ["They did not like European food", "他们不喜欢欧洲食物"],
+          ],
+          [
+            '"Arguing that it created a class of servants who depended on the generosity of others, which was not suitable for a democracy."',
+            "他们认为小费造就了一个依赖他人施舍的仆人阶层，不适合民主国家。",
+          ],
+        ],
+        [
+          ["What seems to affect the size of a tip, according to research?", "研究表明什么似乎会影响小费多少？"],
+          ["Friendly acts such as smiling or giving a name", "微笑、介绍自己名字等友好举动"],
+          [
+            ["How fast the food arrives", "上菜有多快"],
+            ["How accurate the bill is", "账单有多准确"],
+          ],
+          [
+            '"Waiters who smile, introduce themselves by name or draw a small picture on the bill tend to receive larger tips."',
+            "会微笑、报上名字或在账单上画个小图的服务员，往往能得到更多小费。",
+          ],
+        ],
+        [
+          ['What is "tip creep"?', '"小费蔓延"是指什么？'],
+          ["Tips being suggested in more and more places", "越来越多的地方建议给小费"],
+          [
+            ["Waiters asking for tips secretly", "服务员偷偷要小费"],
+            ["Prices slowly falling in restaurants", "餐馆价格慢慢下降"],
+          ],
+          [
+            '"Payment screens in cafés and shops now often suggest a tip ... even for a cup of coffee taken away."',
+            "咖啡馆和商店的付款屏幕现在常常建议给小费，哪怕只是外带一杯咖啡。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

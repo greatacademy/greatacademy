@@ -2697,6 +2697,7 @@ passage b2-climate-nuclear-power-friend-or-foe
 passage b2-climate-the-aftermath-of-a-cyclone
 passage b2-climate-the-heat-island
 passage b2-climate-the-island-that-went-carbon-neutral
+passage b2-climate-the-return-of-the-wolves
 passage b2-climate-the-sponge-city
 passage b2-climate-what-2050-might-look-like
 passage b2-culture-diplomacy-over-dinner
@@ -2707,6 +2708,7 @@ passage b2-culture-many-new-years
 passage b2-culture-stereotypes-and-humor
 passage b2-culture-the-language-that-was-nearly-lost
 passage b2-culture-the-leaf-that-conquered-the-world
+passage b2-culture-the-roads-of-silk
 passage b2-culture-tourists-who-love-a-place-to-death
 passage b2-culture-who-owns-a-recipe
 passage b2-culture-why-superstitions-survive
@@ -2716,12 +2718,14 @@ passage b2-economy-made-to-break
 passage b2-economy-the-cost-of-a-cup-of-coffee
 passage b2-economy-the-rise-of-freelance-work
 passage b2-economy-the-startup-that-failed-and-tried-again
+passage b2-economy-the-strange-world-of-tipping
 passage b2-economy-what-causes-inflation
 passage b2-economy-who-owns-a-company
 passage b2-economy-why-homes-cost-so-much
 passage b2-economy-why-some-countries-export-more
 passage b2-economy-working-four-days-a-week
 passage b2-education-a-school-that-abolished-homework
+passage b2-education-is-younger-better-for-languages
 passage b2-education-learning-by-doing
 passage b2-education-learning-from-failure
 passage b2-education-online-degrees
@@ -2734,6 +2738,7 @@ passage b2-education-what-schools-are-for
 passage b2-education-why-boys-and-girls-choose-different-subjects
 passage b2-law-can-you-own-a-song
 passage b2-law-how-a-jury-decides
+passage b2-law-how-old-is-old-enough
 passage b2-law-is-it-ever-right-to-break-the-law
 passage b2-law-rights-that-were-won-by-protest
 passage b2-law-should-prisons-punish-or-rehabilitate
@@ -2750,6 +2755,7 @@ passage b2-media-inside-an-investigative-newsroom
 passage b2-media-the-language-of-advertising
 passage b2-media-the-photo-that-fooled-the-world
 passage b2-media-when-local-news-disappears
+passage b2-media-who-checks-the-facts
 passage b2-media-who-decides-what-we-see
 passage b2-media-why-bad-news-sells
 passage b2-media-why-we-believe-what-we-already-think
@@ -2757,6 +2763,7 @@ passage b2-media-why-we-share
 passage b2-medicine-animals-in-laboratories
 passage b2-medicine-burnout-at-work
 passage b2-medicine-how-antibiotics-stopped-working
+passage b2-medicine-how-vaccines-teach-the-body
 passage b2-medicine-loneliness-as-a-health-risk
 passage b2-medicine-should-we-edit-genes
 passage b2-medicine-the-fight-against-malaria
@@ -2775,8 +2782,10 @@ passage b2-mind-the-myth-of-multitasking
 passage b2-mind-the-power-of-saying-thank-you
 passage b2-mind-the-science-of-first-impressions
 passage b2-mind-what-dreams-might-be-for
+passage b2-mind-what-sleep-does-for-memory
 passage b2-mind-why-we-put-things-off
 passage b2-society-a-century-in-one-family
+passage b2-society-grandparents-who-raise-children
 passage b2-society-how-a-law-changed-daily-life
 passage b2-society-living-longer-working-longer
 passage b2-society-measuring-equality
@@ -2790,6 +2799,7 @@ passage b2-society-why-people-volunteer
 passage b2-technology-a-day-without-the-network
 passage b2-technology-building-a-better-battery
 passage b2-technology-how-a-search-engine-works
+passage b2-technology-how-your-phone-knows-where-you-are
 passage b2-technology-living-on-mars
 passage b2-technology-predictions-that-came-true
 passage b2-technology-printing-in-three-dimensions

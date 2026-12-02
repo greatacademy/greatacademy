@@ -656,5 +656,89 @@ The questions may seem distant, but decisions made in the coming decades could s
         ],
       ],
     }),
+    passage({
+      id: "b2-law-how-old-is-old-enough",
+      title: ["How old is old enough?", "多大才算够大？"],
+      body: `At what age should a person be held responsible for breaking the law? Every legal system has to answer this question, and the answers differ a great deal. In England and Wales, a child of ten can be charged with a crime and taken to court. In most of Europe, the minimum age of criminal responsibility is fourteen or fifteen. In China it is sixteen for most crimes, with a lower age for a few very serious ones. The United Nations Committee on the Rights of the Child has recommended that no country should set the age lower than fourteen.
+
+The idea that children should be treated in a different way from adults is ancient. Roman law and medieval law both recognised that very young children could not be guilty of crimes, because they could not understand right and wrong in the way adults do. The question has always been where to draw the line, and on what basis.
+
+Modern brain science has added to the debate. Research has shown that the brain continues to develop until about the age of twenty-five. The parts responsible for controlling impulses, planning and understanding consequences develop later than the parts connected with emotion and reward. Many experts argue that this means young people are less to blame for their actions and more able to change, and that the law should take this into account.
+
+Courts in several countries have accepted this argument. In a series of decisions between 2005 and 2012, the Supreme Court of the United States decided that people who committed crimes before the age of eighteen could not be sentenced to death and could not be sentenced to life in prison without the chance of release.
+
+Others urge caution. They point out that some young people commit very serious crimes, and that victims and their families deserve justice. Raising the age of responsibility, they argue, does not mean that nothing happens; it means that young offenders are dealt with by welfare and education systems rather than by criminal courts. Those who want a higher age reply that putting young children through criminal courts rarely reduces crime, and that early contact with the justice system makes it more likely that they will offend again.
+
+Most legal systems have tried to find a middle way. Many have special youth courts with different procedures, protect the identity of young defendants, and focus on rehabilitation, education and repairing harm rather than on punishment. Whatever age a country chooses, the basic question remains the same: how can society both protect the public and give young people the chance to grow into responsible adults?`,
+      names: [
+        "England",
+        "Wales",
+        "Europe",
+        "China",
+        "United",
+        "Nations",
+        "Committee",
+        "Rights",
+        "Child",
+        "Roman",
+        "Supreme",
+        "Court",
+        "States",
+      ],
+      glossed: [
+        "minimum",
+        "criminal",
+        "medieval",
+        "impulses",
+        "sentenced",
+        "adolescent",
+        "caution",
+        "offenders",
+        "offend",
+        "welfare",
+        "procedures",
+        "defendants",
+        "rehabilitation",
+        "amends",
+      ],
+      questions: [
+        [
+          ["What has the United Nations committee recommended?", "联合国委员会建议了什么？"],
+          ["No country should set the age lower than fourteen", "任何国家都不应把年龄定在十四岁以下"],
+          [
+            ["Every child of ten should go to court", "每个十岁的孩子都应上法庭"],
+            ["The age should be eighteen everywhere", "各地都应定为十八岁"],
+          ],
+          ['"No country should set the age lower than fourteen."', "任何国家都不应把年龄定在十四岁以下。"],
+        ],
+        [
+          ["What does brain science show about teenagers?", "脑科学对青少年有什么发现？"],
+          ["The parts that control impulses develop later", "控制冲动的部分发育得更晚"],
+          [
+            ["Their brains stop growing at twelve", "他们的大脑十二岁就停止发育"],
+            ["They understand risks better than adults", "他们比成人更懂风险"],
+          ],
+          [
+            '"The parts responsible for controlling impulses, planning and understanding consequences develop later than the parts connected with emotion and reward."',
+            "负责控制冲动、计划和理解后果的部分，比与情绪和奖励相关的部分发育得更晚。",
+          ],
+        ],
+        [
+          [
+            "What do people who want a higher age say about criminal courts for young children?",
+            "支持提高年龄的人怎样看待让幼童上刑事法庭？",
+          ],
+          ["It rarely reduces crime and makes offending again more likely", "很少能减少犯罪，还让再犯更可能发生"],
+          [
+            ["It is the best way to teach them", "这是教育他们的最好方法"],
+            ["It always protects the victims", "它总能保护受害者"],
+          ],
+          [
+            '"Putting young children through criminal courts rarely reduces crime, and early contact with the justice system makes it more likely that they will offend again."',
+            "让幼童经历刑事审判很少能减少犯罪，过早接触司法系统反而让他们更可能再犯。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

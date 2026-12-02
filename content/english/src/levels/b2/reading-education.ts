@@ -627,5 +627,69 @@ For now, sleep experts offer advice that students can follow whatever time their
         ],
       ],
     }),
+    passage({
+      id: "b2-education-is-younger-better-for-languages",
+      title: ["Is younger better for languages?", "学语言越早越好吗？"],
+      body: `Many parents believe that the earlier a child starts learning a foreign language, the better. In many countries, English lessons now begin in the first years of primary school, and some families send toddlers to bilingual nurseries. But what does the research actually say?
+
+The idea of a "critical period" for language has a long history. It suggests that there is a window in childhood during which the brain is especially ready to learn languages, and that after this window closes, usually thought to be around puberty, learning becomes much harder. There is good evidence for something like this in certain areas. People who learn a language as young children in an environment where it is spoken all around them usually reach a level, especially in pronunciation, that very few adult students achieve. A large study published in 2018, based on the grammar test results of more than half a million people, suggested that the ability to learn grammar to a native level remains strong until about seventeen or eighteen and then declines.
+
+However, this applies to immersion: living in the language every day for many years. The situation in schools is very different. A child who has two or three English lessons a week receives perhaps a hundred hours of the language in a year, far less than a child living abroad. Studies comparing students in Spain who started English at eight with those who started at eleven or later found that, after the same number of hours of teaching, the older starters were often ahead. Older children and teenagers can use their knowledge of their first language, their memory and their ability to understand rules, which allow them to learn faster at first.
+
+This does not mean that early lessons are of no use. Young children often enjoy languages and are less afraid of making mistakes, and an early start can create positive attitudes that last. But researchers argue that the number of hours, the quality of teaching and the amount of contact with the language outside class matter far more than the age at which lessons begin. A good teacher who speaks the language well is more important than an early start with a poor one.
+
+For adults, the message is encouraging. Although few adult students will sound exactly like native speakers, many reach very high levels of fluency and accuracy. Motivation, regular practice and real conversation can achieve a great deal at any age. As one researcher put it, "It is never too late to learn a language. It is only too late to learn it in exactly the same way as a baby."`,
+      names: ["English", "Spain"],
+      glossed: [
+        "accuracy",
+        "toddlers",
+        "bilingual",
+        "nurseries",
+        "critical",
+        "puberty",
+        "pronunciation",
+        "immersion",
+        "starters",
+        "fluency",
+      ],
+      questions: [
+        [
+          ["What did the large study of 2018 suggest?", "2018年的大型研究表明了什么？"],
+          ["The ability to learn grammar stays strong until about seventeen or eighteen", "学习语法的能力一直很强，到十七八岁左右才下降"],
+          [
+            ["Adults learn grammar better than children", "成人比儿童更擅长学语法"],
+            ["Grammar cannot be learned after the age of five", "五岁以后就学不会语法了"],
+          ],
+          [
+            '"The ability to learn grammar to a native level remains strong until about seventeen or eighteen and then declines."',
+            "把语法学到母语水平的能力一直很强，到十七八岁左右才开始下降。",
+          ],
+        ],
+        [
+          ["What did studies in Spain find?", "西班牙的研究发现了什么？"],
+          ["After the same number of hours, older starters were often ahead", "学习同样的课时后，开始得晚的学生往往领先"],
+          [
+            ["Children who started at eight were always better", "八岁开始的孩子总是更好"],
+            ["Nobody learned any English at school", "没人在学校学会英语"],
+          ],
+          [
+            '"After the same number of hours of teaching, the older starters were often ahead."',
+            "在同样的教学课时之后，开始得晚的学生往往领先。",
+          ],
+        ],
+        [
+          ["What matters most for learning a language at school, according to researchers?", "研究人员认为，在学校学语言什么最重要？"],
+          ["The number of hours, the quality of teaching and contact outside class", "课时多少、教学质量和课外接触"],
+          [
+            ["Starting before the age of three", "三岁以前开始"],
+            ["Having a teacher who is very young", "有一位很年轻的老师"],
+          ],
+          [
+            '"The number of hours, the quality of teaching and the amount of contact with the language outside class matter far more than the age."',
+            "课时多少、教学质量和课外接触语言的多少，比开始的年龄重要得多。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

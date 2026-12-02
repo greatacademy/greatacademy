@@ -623,5 +623,69 @@ New models are emerging. Some local news organisations have become non-profits, 
         ],
       ],
     }),
+    passage({
+      id: "b2-media-who-checks-the-facts",
+      title: ["Who checks the facts?", "谁来核查事实？"],
+      body: `A politician claims in a speech that crime has doubled in the last five years. A post shared millions of times says that a common food causes cancer. A video appears to show a famous person saying something shocking. Are they true? Increasingly, the job of finding out falls to a growing group of experts: fact-checkers.
+
+Checking facts is not new. For much of the twentieth century, major magazines employed researchers whose job was to check every name, date and number in an article before it was printed. But this work happened quietly, before an article appeared. Modern fact-checking is different. It looks at claims that are already public, usually made by politicians or spread on social media, and publishes a verdict on whether they are true. The first organisations of this kind appeared in the United States in the early years of this century; today there are hundreds of them in more than a hundred countries.
+
+The work follows a careful method. A fact-checker first chooses a claim that is important and can actually be checked; opinions and predictions cannot. They then look for the original source, contact the person who made the claim, and look at official data and independent experts. Finally, they publish an explanation of what they found, with links to their sources, so that the public can judge for themselves.
+
+Does it work? Research suggests that fact-checks do help to correct what people believe, at least a little. Earlier fears that correcting a false belief could make people hold it more strongly, known as the "backfire effect", have not been confirmed by larger studies. However, the effect of a correction is often small and may become weaker over time. Corrections also reach a much smaller number of people than the original false claims, which tend to spread faster because they are shocking or emotional.
+
+Fact-checkers face other challenges. They are frequently accused of bias, especially when they check one political side more often than another. Fact-checkers reply that they check anyone who makes the most important false claims. The huge volume of false information online also makes it impossible to check everything. Some technology companies have paid fact-checkers to label false posts on their platforms, but in recent years several have reduced or ended these plans, preferring to let the public add notes themselves.
+
+New tools such as artificial intelligence can produce convincing false images and voices in seconds, making the work even harder. Most experts agree that fact-checkers alone cannot solve the problem. Teaching people to stop, check the source and think before they share may matter just as much.`,
+      names: ["United", "States"],
+      glossed: [
+        "correction",
+        "corrections",
+        "fact-checkers",
+        "fact-checker",
+        "fact-checking",
+        "fact-checks",
+        "verdict",
+        "misleading",
+        "backfire",
+        "bias",
+        "platforms",
+      ],
+      questions: [
+        [
+          ["How is modern fact-checking different from older checking at magazines?", "现代事实核查和过去杂志的核查有什么不同？"],
+          ["It checks claims that are already public", "它核查已经公开的说法"],
+          [
+            ["It checks only names and dates", "它只核查名字和日期"],
+            ["It is done before an article is printed", "它在文章印刷之前进行"],
+          ],
+          [
+            '"It looks at claims that are already public, usually made by politicians or spread on social media."',
+            "它关注已经公开的说法，这些说法通常出自政客或在社交媒体上传播。",
+          ],
+        ],
+        [
+          ['What has larger research found about the "backfire effect"?', '更大规模的研究对"逆火效应"有什么发现？'],
+          ["It has not been confirmed", "它没有得到证实"],
+          [
+            ["It happens to almost everyone", "几乎每个人都会这样"],
+            ["It makes fact-checks useless", "它使事实核查毫无用处"],
+          ],
+          ['"Earlier fears ... have not been confirmed by larger studies."', "早先的担忧没有被更大规模的研究证实。"],
+        ],
+        [
+          ["Why do false claims often spread further than corrections?", "为什么虚假说法往往比更正传播得更远？"],
+          ["They are shocking or emotional", "它们令人吃惊或激发情绪"],
+          [
+            ["They are always written by experts", "它们总是由专家撰写"],
+            ["Corrections are not allowed online", "网上不允许更正"],
+          ],
+          [
+            '"False claims ... tend to spread faster because they are shocking or emotional."',
+            "虚假说法往往传播得更快，因为它们令人吃惊或激发情绪。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

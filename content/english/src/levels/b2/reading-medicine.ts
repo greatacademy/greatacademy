@@ -678,5 +678,83 @@ The fight is far from over. Parasites in parts of Asia and Africa are showing si
         ],
       ],
     }),
+    passage({
+      id: "b2-medicine-how-vaccines-teach-the-body",
+      title: ["How vaccines teach the body", "疫苗如何训练身体"],
+      body: `In 1796, an English doctor called Edward Jenner took material from a cowpox sore on the hand of a milkmaid and scratched it into the arm of a boy of eight. A few weeks later, he exposed the boy to smallpox, a disease that killed around a third of those it infected. The boy did not become ill. Jenner had shown that a mild infection could protect against a dangerous one, and the word "vaccine" comes from vacca, the Latin word for cow. Less than two hundred years later, in 1980, smallpox became the first human disease to be completely removed from the planet.
+
+To understand how vaccines work, we need to understand the immune system. When a virus or bacterium enters the body, the immune system recognises it as foreign by the shape of molecules on its surface, called antigens. It then produces antibodies and special cells that attack the invader. But after it is over, the body keeps "memory cells" that recognise the same invader. If it returns, the immune system can respond within days, often before the person even feels ill.
+
+A vaccine gives the immune system the chance to learn without the danger of the real disease. Some vaccines contain a weak form of the virus, which can grow only a little. Others contain a killed virus, or just one piece of it, such as a protein from its surface. The newest type, mRNA vaccines, which were first used by millions of people during the COVID-19 pandemic, give the body instructions to make one harmless protein itself. In each case, the immune system learns what the enemy looks like and is ready if it ever meets it.
+
+Vaccines protect not only the people who receive them but also those around them. When enough people in a community are immune, a disease cannot spread easily, which protects babies too young to be vaccinated and people whose immune systems are weak. This is known as herd immunity. The share needed depends on how infectious the disease is; for measles, one of the most infectious, around ninety-five percent of people need to be immune.
+
+Vaccines can have side effects, usually mild, such as a sore arm or a slight fever. Serious reactions are rare, and vaccines are tried on many thousands of volunteers before they are approved and watched carefully afterwards. The World Health Organisation estimates that vaccines prevent several million deaths every year.
+
+Some diseases remain difficult: flu viruses change so fast that a new vaccine is needed every year. But the principle that Jenner discovered more than two centuries ago remains one of the most important ideas in medicine.`,
+      names: ["English", "Edward", "Jenner", "Latin", "COVID-19", "World", "Health", "Organisation", "HIV"],
+      glossed: [
+        "covid",
+        "vacca",
+        "vaccine",
+        "vaccines",
+        "vaccinated",
+        "cowpox",
+        "milkmaid",
+        "smallpox",
+        "infection",
+        "infected",
+        "immune",
+        "immunity",
+        "virus",
+        "viruses",
+        "bacterium",
+        "molecules",
+        "antigens",
+        "antibodies",
+        "invader",
+        "mRNA",
+        "pandemic",
+        "herd",
+        "measles",
+        "infectious",
+        "flu",
+      ],
+      questions: [
+        [
+          ["What did Jenner show with the boy?", "詹纳通过那个男孩证明了什么？"],
+          ["A mild infection could protect against a dangerous one", "轻微的感染可以预防致命的感染"],
+          [
+            ["Cows could catch smallpox from people", "牛会被人传染天花"],
+            ["Smallpox could be cured with milk", "天花可以用牛奶治好"],
+          ],
+          ['"Jenner had shown that a mild infection could protect against a dangerous one."', "詹纳证明了轻微的感染可以预防致命的感染。"],
+        ],
+        [
+          ["What do memory cells do?", "记忆细胞有什么作用？"],
+          ["They help the body respond quickly if the same invader returns", "同样的入侵者再来时，帮助身体快速反应"],
+          [
+            ["They help people remember facts", "它们帮助人记住知识"],
+            ["They make the first infection last longer", "它们让第一次感染持续更久"],
+          ],
+          [
+            '"If it returns, the immune system can respond within days, often before the person even feels ill."',
+            "如果它再来，免疫系统几天内就能反应，人往往还没感到不适。",
+          ],
+        ],
+        [
+          ["How does herd immunity protect babies?", "群体免疫怎样保护婴儿？"],
+          ["When enough people are immune, the disease cannot spread easily", "足够多的人有免疫力时，疾病不易传播"],
+          [
+            ["Babies receive more vaccines than adults", "婴儿比成人接种更多疫苗"],
+            ["Babies cannot catch any diseases", "婴儿不会得任何病"],
+          ],
+          [
+            '"When enough people in a community are immune, a disease cannot spread easily, which protects babies too young to be vaccinated."',
+            "社区里足够多的人有免疫力时，疾病就不易传播，从而保护还太小不能接种的婴儿。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

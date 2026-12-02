@@ -689,5 +689,106 @@ For a long time, many deaf children around the world were told not to sign, or e
         ],
       ],
     }),
+    passage({
+      id: "b2-culture-the-roads-of-silk",
+      title: ["The roads of silk", "丝绸之路"],
+      body: `For more than fifteen hundred years, a network of trade routes connected China with Central Asia, India, Persia, the Middle East and the Mediterranean. Camels carried silk, tea and porcelain west across deserts and mountains, while horses, glass, silver, spices and new crops travelled east. In 1877, a German geographer gave these routes a name that has stuck ever since: the Silk Road.
+
+The name can give the wrong idea. There was never a single road, but rather many routes on land and sea that changed over time, depending on wars, politics and the weather. Few merchants travelled the whole distance. Instead, goods passed from hand to hand through many markets, increasing in price at each step. A piece of Chinese silk might be bought and sold a dozen times before reaching a wealthy family in Rome.
+
+The routes are often said to have opened in the second century BC, when the Han emperor sent a diplomat called Zhang Qian to Central Asia to find allies against enemies in the north. Zhang was caught and held for more than ten years, but he returned with knowledge of kingdoms and groups of people that the Chinese court had never heard of, including horses that the emperor wanted very much. Trade and diplomatic contact grew in the following centuries, reaching a peak under the Tang dynasty, when the capital, Chang'an, was home to merchants, monks and musicians from across Asia.
+
+The most important things carried along the Silk Road were not always goods. Buddhism travelled from India to China along these routes, and later spread to Korea and Japan. Islam and Christianity also moved along them. Knowledge spread too: Chinese inventions such as papermaking eventually reached the Middle East and Europe, while astronomy and medicine travelled in several directions. Music, styles of art and foods, from grapes to noodles, crossed from one culture to another. Diseases, too, travelled along the routes. The Black Death, which killed a large part of the population of Europe in the fourteenth century, is believed to have spread in part along trade routes from Central Asia.
+
+The land routes declined after the fifteenth century, as sea travel became faster and cheaper and the empires along the way broke apart. But the idea of the Silk Road has never disappeared. Many experts on history now see it as an early example of globalisation, showing that the world was connected long before modern times. Today, the ruins of its cities, its cave temples and its caravan inns attract visitors from around the world, and several sections of the routes are World Heritage sites.`,
+      names: [
+        "China",
+        "Central",
+        "Asia",
+        "India",
+        "Persia",
+        "Middle",
+        "East",
+        "Mediterranean",
+        "German",
+        "Silk",
+        "Road",
+        "Chinese",
+        "Rome",
+        "Roman",
+        "BC",
+        "Han",
+        "Zhang",
+        "Qian",
+        "Tang",
+        "Chang'an",
+        "Buddhism",
+        "Korea",
+        "Japan",
+        "Islam",
+        "Christianity",
+        "Europe",
+        "Black",
+        "Death",
+        "World",
+        "Heritage",
+      ],
+      glossed: [
+        "camels",
+        "porcelain",
+        "spices",
+        "crops",
+        "geographer",
+        "diplomat",
+        "diplomatic",
+        "allies",
+        "dynasty",
+        "merchants",
+        "monks",
+        "papermaking",
+        "astronomy",
+        "globalisation",
+        "caravan",
+        "inns",
+      ],
+      questions: [
+        [
+          ['Why can the name "Silk Road" give the wrong idea?', '为什么"丝绸之路"这个名字有点误导？'],
+          ["There were many routes, not a single road", "那里有许多路线，而不是一条路"],
+          [
+            ["No silk was ever carried on it", "上面从没运过丝绸"],
+            ["It was built only in the nineteenth century", "它直到十九世纪才修建"],
+          ],
+          [
+            '"There was never a single road, but rather many routes on land and sea that changed over time."',
+            "从来没有一条单一的路，而是许多随时间变化的陆路和海路。",
+          ],
+        ],
+        [
+          ["Why did Zhang Qian travel to Central Asia?", "张骞为什么去中亚？"],
+          ["To find allies against enemies in the north", "寻找对抗北方敌人的盟友"],
+          [
+            ["To sell silk in Rome", "去罗马卖丝绸"],
+            ["To study Buddhism", "去学习佛教"],
+          ],
+          [
+            '"The Han emperor sent a diplomat called Zhang Qian to Central Asia to find allies against enemies in the north."',
+            "汉朝皇帝派使者张骞前往中亚，寻找对抗北方敌人的盟友。",
+          ],
+        ],
+        [
+          ["What else besides goods travelled along the Silk Road?", "除了货物，还有什么沿丝绸之路传播？"],
+          ["Religions, knowledge and diseases", "宗教、知识和疾病"],
+          [
+            ["Only soldiers", "只有士兵"],
+            ["Only letters between kings", "只有国王之间的书信"],
+          ],
+          [
+            '"Buddhism travelled from India to China along these routes ... Knowledge spread too ... Diseases, too, travelled along the routes."',
+            "佛教沿这些路线从印度传入中国，知识也随之传播，不幸的是，疾病也传开了。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

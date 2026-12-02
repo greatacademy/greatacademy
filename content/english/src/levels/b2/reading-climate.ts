@@ -639,5 +639,71 @@ Some experts point out that keeping seeds frozen is not enough. Crops also need 
         ],
       ],
     }),
+    passage({
+      id: "b2-climate-the-return-of-the-wolves",
+      title: ["The return of the wolves", "狼的回归"],
+      body: `In January 1995, a group of wolves caught in Canada was released into Yellowstone National Park in the United States. Wolves had once been common there, but by about 1930 they had been hunted and killed until none were left. For seventy years, the park had no large predator at the top of its food chain. What happened after their return has become one of the most famous, and most argued about, stories in ecology.
+
+Without wolves, the number of elk in the park had grown a great deal. The elk ate young trees, such as willow and aspen, especially along rivers, where they could feed without fear. Scientists observed that in some areas, almost no young trees had grown for decades. When the wolves came back, they began to hunt the elk. Elk numbers fell, and, according to some researchers, the surviving elk also changed their behaviour, avoiding open river valleys where they could easily be caught.
+
+In some places, young trees began to grow again. Their roots held the soil of the river banks, and their branches provided food and building material for beavers, which returned to areas where they had been absent. The dams built by beavers created ponds that supported fish, frogs and birds. This chain of effects, starting from a predator at the top of the food chain and reaching all the way down to plants and rivers, is called a trophic cascade.
+
+The story has been told in books, articles and a popular online video, which claimed that wolves had "changed the rivers". More recent research suggests that the reality is more complicated. The fall in elk numbers was also caused by hunting by humans, by bears and cougars, and by years of dry weather. The return of trees has been limited in many areas. Some scientists argue that the earlier studies chose places where change was most visible. Most agree that wolves played a real part, but not the only one.
+
+The wider idea behind the story, known as rewilding, has spread around the world. It aims to restore natural processes by bringing back missing species and then largely leaving nature to manage itself. In Europe, wolves have returned on their own to many countries, including Germany and France, where they had been absent for a century.
+
+Rewilding is not always welcome. Farmers whose sheep are killed by wolves are often strongly opposed, and governments have had to pay compensation and help farmers protect their animals. But the return of the wolves has changed how many people think about nature: not as a collection of separate species, but as a network in which each part affects the others.`,
+      names: ["Canada", "Yellowstone", "National", "Park", "United", "States", "Europe", "Germany", "France", "Britain"],
+      glossed: [
+        "wolves",
+        "predator",
+        "ecology",
+        "elk",
+        "willow",
+        "aspen",
+        "beavers",
+        "dams",
+        "ponds",
+        "trophic",
+        "cascade",
+        "cougars",
+        "rewilding",
+        "species",
+        "reintroduced",
+        "compensation",
+      ],
+      questions: [
+        [
+          ["Why had young trees stopped growing in parts of the park?", "公园部分地区为什么没有小树长出来？"],
+          ["Too many elk were eating them", "太多的马鹿在吃它们"],
+          [
+            ["The wolves had destroyed them", "狼毁坏了它们"],
+            ["The rivers had dried up", "河流干涸了"],
+          ],
+          [
+            '"The elk ate young trees, such as willow and aspen, especially along rivers, where they could feed without fear."',
+            "马鹿吃柳树、白杨等小树，特别是在河边，在那里它们可以毫无顾忌地进食。",
+          ],
+        ],
+        [
+          ["What does more recent research say about the story?", "较新的研究对这个故事怎么说？"],
+          ["It is more complicated, and wolves were not the only cause", "情况更复杂，狼并不是唯一的原因"],
+          [
+            ["The wolves had no effect at all", "狼根本没有作用"],
+            ["The wolves really did change the rivers by themselves", "狼确实独自改变了河流"],
+          ],
+          ['"More recent research suggests that the reality is more complicated."', "较新的研究表明，现实情况更复杂。"],
+        ],
+        [
+          ["What is one problem with rewilding?", "野化有什么问题？"],
+          ["Wolves sometimes kill farmers' sheep", "狼有时会咬死农民的羊"],
+          [
+            ["Beavers cause more floods", "河狸造成更多洪水"],
+            ["Nobody wants to visit wild places", "没人想去野外"],
+          ],
+          ['"Farmers whose sheep are killed by wolves are often strongly opposed."', "羊被狼咬死的农民往往强烈反对。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -641,5 +641,57 @@ Some critics warn that governments may come to depend too much on free work to p
         ],
       ],
     }),
+    passage({
+      id: "b2-society-grandparents-who-raise-children",
+      title: ["Grandparents who raise children", "抚养孩子的祖父母"],
+      body: `In a small village in the hills of Sichuan, a woman of seventy wakes at six every morning to cook breakfast for her two grandchildren, walks them to school and then spends the day working in her fields. Her son and his wife live more than a thousand kilometres away, working in a factory in a coastal city. They come home once a year, for the Spring Festival. The children talk to them by video call on Sunday evenings.
+
+Her situation is far from unusual. Over the past forty years, hundreds of millions of people in China have moved from the countryside to the cities in search of work. For many of them, bringing their children with them has been difficult. City housing is expensive, working hours are long, and until recently, children without local registration often found it hard to get a place in a city school. As a result, millions of children have grown up in their home villages, cared for mainly by their grandparents. They are often called "left-behind children".
+
+China is not the only country where this happens. In the Philippines, Mexico, Moldova and many other countries, large numbers of parents work abroad and send money home, while grandparents or other relatives look after the children. The money they send can make a great difference, paying for better food, school fees and new houses.
+
+But researchers have found that growing up apart from their parents can also have costs. Studies in China have found that left-behind children, on average, are more likely to feel lonely and anxious and to have difficulties at school, although many do well. A great deal depends on the quality of care at home and on how often the children can speak to their parents. Grandparents themselves face heavy demands. Many are old and in poor health, and some have had little education, which makes it hard for them to help with homework.
+
+Governments and communities have responded in various ways. In China, rules on city school places have been relaxed in many areas, and some villages have opened centres where children can do homework, play and talk to volunteers after school. Cheaper phones and video calls have made it much easier for families to stay in touch. Some parents have chosen to return to work in towns nearer home, as new factories have opened in inland provinces.
+
+The story of left-behind children is, in many ways, the story of modern development: of families making hard choices so that the next generation can have a better life. It is also a reminder of the quiet work done by grandparents, who in many parts of the world are holding families together.`,
+      names: ["Sichuan", "Spring", "Festival", "China", "Philippines", "Mexico", "Moldova"],
+      glossed: ["coastal", "registration", "left-behind", "inland", "provinces"],
+      questions: [
+        [
+          ["Why did many parents leave their children in the village?", "为什么许多父母把孩子留在村里？"],
+          ["City housing was expensive and school places were hard to get", "城市住房贵，学位难找"],
+          [
+            ["The children did not want to go to the city", "孩子们不想去城里"],
+            ["Village schools were better than city schools", "村里的学校比城里的好"],
+          ],
+          [
+            '"City housing is expensive, working hours are long, and until recently, children without local registration often found it hard to get a place in a city school."',
+            "城市住房贵，工作时间长，而且直到最近，没有本地户籍的孩子往往很难在城里上学。",
+          ],
+        ],
+        [
+          ["What have studies found about left-behind children?", "研究对留守儿童有什么发现？"],
+          ["On average, they are more likely to feel lonely and anxious", "平均来说，他们更容易感到孤独和焦虑"],
+          [
+            ["They always do worse at school", "他们在学校总是表现更差"],
+            ["They are happier than other children", "他们比其他孩子更快乐"],
+          ],
+          [
+            '"Left-behind children, on average, are more likely to feel lonely and anxious and to have difficulties at school, although many do well."',
+            "平均来说，留守儿童更容易感到孤独焦虑、在学习上遇到困难，不过许多孩子表现很好。",
+          ],
+        ],
+        [
+          ["Why do some grandparents find it hard to help with homework?", "为什么一些祖父母很难辅导作业？"],
+          ["Some have had little education", "有些人受教育很少"],
+          [
+            ["They do not live with the children", "他们不和孩子住在一起"],
+            ["The schools do not give homework", "学校不布置作业"],
+          ],
+          ['"Some have had little education, which makes it hard for them to help with homework."', "有些人受教育很少，很难辅导作业。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -663,5 +663,89 @@ There are also concerns. Printed guns, which can be made without serial numbers,
         ],
       ],
     }),
+    passage({
+      id: "b2-technology-how-your-phone-knows-where-you-are",
+      title: ["How your phone knows where you are", "手机怎样知道你在哪里"],
+      body: `When you open a map on your phone, a small blue spot shows your position, often to within a few metres. It seems almost like magic, but it depends on a system of satellites orbiting about twenty thousand kilometres above the Earth, on extremely accurate clocks, and even on the theory of relativity developed by Einstein.
+
+The best known of these systems is GPS, the Global Positioning System, developed by the United States military and working in full since 1995. Others include GLONASS from Russia, Galileo from Europe and BeiDou from China, which completed its global network in 2020.
+
+The basic principle is simple. Each satellite carries an atomic clock and keeps sending out a signal that says, in effect, "I am satellite number twelve, this is my precise position, and this is the precise time." The signal travels at the speed of light. Your phone receives the signal a moment later and works out how long it took to arrive. Multiplying that time by the speed of light gives the distance to the satellite. With distances to at least four satellites, the phone can calculate its position in three dimensions.
+
+Time is everything. Light travels about thirty centimetres in a billionth of a second, so an error in time of just one millionth of a second would put your position off by three hundred metres. This is where Einstein comes in. Because the satellites move fast and are further from the gravity of the Earth, their clocks run at a slightly different speed from clocks on the ground: about thirty-eight millionths of a second faster each day. If engineers did not correct for this, errors would grow by around ten kilometres a day.
+
+Satellites are not the only source of information. In cities, tall office towers can block or reflect signals, making positions less reliable. Phones therefore also use nearby wifi networks and mobile phone towers, whose locations are known, and sensors inside the phone that measure movement and direction.
+
+Satellite positioning is now built into modern life in ways most people never notice. Farmers use it to guide tractors, ships and planes use it to navigate, and banks and phone networks rely on the precise time signals to coordinate their systems. This dependence also creates risks. Satellite signals are weak and can be jammed or replaced by false ones, and there have been many reports of interference affecting ships and planes in recent years. For this reason, engineers are working on backup systems, so that a world that relies on knowing exactly where and when it is never loses its way.`,
+      names: [
+        "Einstein",
+        "GPS",
+        "Global",
+        "Positioning",
+        "System",
+        "United",
+        "States",
+        "Russia",
+        "GLONASS",
+        "Europe",
+        "Galileo",
+        "China",
+        "BeiDou",
+      ],
+      glossed: [
+        "multiplying",
+        "billionth",
+        "millionth",
+        "millionths",
+        "satellites",
+        "satellite",
+        "orbiting",
+        "relativity",
+        "atomic",
+        "gravity",
+        "wifi",
+        "sensors",
+        "tractors",
+        "navigate",
+        "coordinate",
+        "jammed",
+        "interference",
+      ],
+      questions: [
+        [
+          ["How does a phone work out its distance to a satellite?", "手机怎样算出它到卫星的距离？"],
+          ["It multiplies the time the signal took by the speed of light", "用信号传输的时间乘以光速"],
+          [
+            ["It measures how strong the signal is", "它测量信号有多强"],
+            ["It asks the nearest phone tower", "它询问最近的基站"],
+          ],
+          [
+            '"Multiplying that time by the speed of light gives the distance to the satellite."',
+            "用这段时间乘以光速，就得到到卫星的距离。",
+          ],
+        ],
+        [
+          ["Why must engineers correct the satellite clocks?", "工程师为什么必须校正卫星上的时钟？"],
+          ["They run at a slightly different speed from clocks on the ground", "它们的走速和地面上的钟略有不同"],
+          [
+            ["They are broken by the cold", "它们被冻坏了"],
+            ["They show the time of a different country", "它们显示的是别国的时间"],
+          ],
+          ['"Their clocks run at a slightly different speed from clocks on the ground."', "它们的钟和地面上的钟走得快慢略有不同。"],
+        ],
+        [
+          ["What else do phones use when tall towers block the signals?", "高楼挡住信号时，手机还用什么？"],
+          ["Wifi networks, phone towers and sensors inside the phone", "无线网络、基站和手机内的传感器"],
+          [
+            ["The light of the Sun", "太阳光"],
+            ["Paper maps", "纸质地图"],
+          ],
+          [
+            '"Phones therefore also use nearby wifi networks and mobile phone towers ... and sensors inside the phone."',
+            "因此手机还会利用附近的无线网络、基站和手机里的传感器。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -580,5 +580,74 @@ The practical lesson is simple, though not always easy. When you need to concent
         ],
       ],
     }),
+    passage({
+      id: "b2-mind-what-sleep-does-for-memory",
+      title: ["What sleep does for memory", "睡眠对记忆的作用"],
+      body: `Students preparing for an exam sometimes stay up all night, believing that every extra hour of study will help. Research on sleep and memory suggests that this may be one of the worst strategies they could choose. Sleep is not simply a time when the brain switches off. It is a time when the brain is busy organising what it has learned during the day.
+
+Scientists have long known that people remember things better after sleeping. In a classic experiment in 1924, two American psychologists asked students to learn lists of nonsense syllables and checked them after periods of sleep or of being awake. The students forgot much less when they had slept.
+
+During the day, new memories are kept for a short time in a region of the brain called the hippocampus. During deep sleep, the hippocampus appears to "replay" the experiences of the day, sending them to the outside layer of the brain, the cortex, where they can be kept for the long term. Experiments with rats have shown this clearly: patterns of brain activity recorded as a rat ran through a maze during the day were repeated, at higher speed, while it slept. In humans, experiments have found that playing a sound or a smell during sleep that was present during learning can strengthen the memory of what was learned.
+
+Different stages of sleep seem to help with different kinds of memory. Deep sleep, which is more common early in the night, appears especially important for facts and events. Dream sleep, which is more common in the early morning, seems to help with skills, such as playing the piano, and with finding connections between ideas. In one famous study, people who slept were more than twice as likely as those who stayed awake to discover a hidden shortcut in a task with numbers.
+
+Lack of sleep, by contrast, damages learning in two ways. It makes it harder to form new memories the next day, as the hippocampus becomes less able to take in new information. It also means that what was learned the day before is not kept well. A student who stays up all night may feel that they have covered more material, but they are likely to remember less of it.
+
+The practical advice is simple. Spread study over several days rather than cramming it into one night. Sleep after learning, and sleep well on the night before an exam. As one sleep researcher put it, sleep is not the enemy of hard work; it is the part of hard work that happens while we are not looking.`,
+      names: ["American"],
+      glossed: [
+        "nonsense",
+        "replay",
+        "rat",
+        "syllables",
+        "interference",
+        "temporarily",
+        "hippocampus",
+        "cortex",
+        "rats",
+        "maze",
+        "shortcut",
+        "cramming",
+        "nap",
+      ],
+      questions: [
+        [
+          ["What does the brain do during deep sleep?", "深度睡眠时大脑在做什么？"],
+          ["It replays the day and moves memories to long-term storage", "它重放白天的经历，把记忆转入长期储存"],
+          [
+            ["It completely switches off", "它完全关闭"],
+            ["It forgets everything learned that day", "它忘掉当天学的一切"],
+          ],
+          [
+            "\"During deep sleep, the hippocampus appears to 'replay' the experiences of the day, sending them to ... the cortex.\"",
+            "深度睡眠时，海马体似乎会重放白天的经历，把它们送往大脑皮层。",
+          ],
+        ],
+        [
+          ["What did the study with the task with numbers find?", "数学任务的研究发现了什么？"],
+          ["People who slept were more likely to find a hidden shortcut", "睡过觉的人更可能发现隐藏的捷径"],
+          [
+            ["People who stayed awake did better", "熬夜的人做得更好"],
+            ["Nobody found the shortcut", "没人发现捷径"],
+          ],
+          [
+            '"People who slept were more than twice as likely as those who stayed awake to discover a hidden shortcut."',
+            "睡过觉的人发现隐藏捷径的可能性是熬夜者的两倍多。",
+          ],
+        ],
+        [
+          ["What is the best advice for studying, according to the text?", "根据本文，学习的最好建议是什么？"],
+          ["Spread study over several days and sleep after learning", "把学习分散到几天里，学完要睡觉"],
+          [
+            ["Study all night before the exam", "考试前通宵学习"],
+            ["Never take a nap", "从不午睡"],
+          ],
+          [
+            '"Spread study over several days rather than cramming it into one night. Sleep after learning."',
+            "把学习分散到几天，而不是挤在一个晚上。学完之后要睡觉。",
+          ],
+        ],
+      ],
+    }),
   ],
 };
