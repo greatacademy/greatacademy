@@ -3356,6 +3356,16 @@ export const notDrawn: readonly string[] = [
   "人类",
   "神经",
   "生物学",
+  "宇宙",
+  "太空",
+  "太阳系",
+  "引力",
+  "测试",
+  "检测",
+  "预测",
+  "显示",
+  "数据",
+  "指数",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
