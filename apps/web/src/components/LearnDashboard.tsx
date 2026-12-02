@@ -184,9 +184,20 @@ function PathLabel({ children }: { children: ReactNode }) {
 
 /**
  * RecentSteps ends the path: the learner's last finished tasks in the course, the latest first, each opening its result.
- * A followed learner's open too, read-only, for their guardian; their whole history is on their Progress page.
+ * A followed learner's open too, read-only, for their guardian, whose See all, `onSeeAll`, turns to the learner's whole
+ * history on their Progress page.
  */
-function RecentSteps({ courseId, subject, learnerId = "" }: { courseId: string; subject: string; learnerId?: string }) {
+function RecentSteps({
+  courseId,
+  subject,
+  learnerId = "",
+  onSeeAll,
+}: {
+  courseId: string;
+  subject: string;
+  learnerId?: string;
+  onSeeAll?: () => void;
+}) {
   const { m, tx } = useI18n();
   const history = useQuery({
     queryKey: historyKey(courseId, learnerId),
@@ -200,10 +211,16 @@ function RecentSteps({ courseId, subject, learnerId = "" }: { courseId: string; 
     <div className="space-y-3 pt-12">
       <PathLabel>
         <span>{m.recentTasks}</span>
-        {!learnerId && (
+        {!learnerId ? (
           <Link to="/$subject/history" params={{ subject }} className="font-medium tracking-normal text-accent normal-case">
             {m.seeAll}
           </Link>
+        ) : (
+          onSeeAll && (
+            <button type="button" onClick={onSeeAll} className="font-medium tracking-normal text-accent normal-case">
+              {m.seeAll}
+            </button>
+          )
         )}
       </PathLabel>
       <ol className="space-y-3">
@@ -265,11 +282,13 @@ export function LearnDashboard({
   subjectId,
   learnerId = "",
   notes,
+  onSeeAll,
 }: {
   courseId: string;
   subjectId: string;
   learnerId?: string;
   notes?: ReactNode;
+  onSeeAll?: () => void;
 }) {
   const { m, tx } = useI18n();
   const session = useRequireSession();
@@ -385,7 +404,7 @@ export function LearnDashboard({
                 </li>
               )}
             </ol>
-            <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} />
+            <RecentSteps courseId={courseId} subject={subjectId} learnerId={learnerId} onSeeAll={onSeeAll} />
           </section>
           {/* A learner's essays and conversations open their answers, which stay theirs. */}
           {!guarded && <EssaysCard essays={d.essays} />}

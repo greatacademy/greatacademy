@@ -181,15 +181,15 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
         label={
           <PathLabel
             action={
-              props.learnerId ? undefined : (
-                <Text
-                  role="button"
-                  onPress={() => nav.push({ name: "history", courseId: props.courseId })}
-                  style={{ color: colors().accent, fontSize: 13 }}
-                >
-                  {m().seeAll}
-                </Text>
-              )
+              <Text
+                role="button"
+                onPress={() =>
+                  nav.push({ name: "history", courseId: props.courseId, ...(props.learnerId && { learnerId: props.learnerId }) })
+                }
+                style={{ color: colors().accent, fontSize: 13 }}
+              >
+                {m().seeAll}
+              </Text>
             }
           >
             {m().recentTasks}

@@ -2,7 +2,7 @@ import type { FinishedSession, Task } from "@ga/proto/learning/v1/learning_pb";
 import { ArrowLeft, BookOpen, ChartLineUp, CheckCircle, PlayCircle, Warning, XCircle } from "@phosphor-icons/react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 
 import { ChooseCourse } from "../../components/ChooseCourse.tsx";
 import { CourseView } from "../../components/CourseView.tsx";
@@ -88,13 +88,17 @@ function StuckNotes({ learnerId, courseId }: { learnerId: string; courseId: stri
 }
 
 /**
- * GuardedHistory is what the learner did, day by day. Only a diagnostic opens, its questions listed: it says where the
- * learner was placed. Other sessions' answers stay the learner's.
+ * GuardedHistory is what the learner did, day by day; each task opens its result, read-only, a diagnostic with its
+ * questions listed. With `onShown`, it is called once the list is drawn.
  */
-function GuardedHistory({ learnerId, courseId }: { learnerId: string; courseId: string }) {
+function GuardedHistory({ learnerId, courseId, onShown }: { learnerId: string; courseId: string; onShown?: () => void }) {
   const { m, locale } = useI18n();
   const label = useTaskLabel();
   const history = useGuardedHistory(learnerId, courseId);
+  const drawn = !history.isPending;
+  useEffect(() => {
+    if (drawn) onShown?.();
+  }, [drawn, onShown]);
   if (history.isPending) return <Spinner label={m.loading} />;
   if (history.isError) return <LoadError error={history.error} onRetry={() => history.refetch()} />;
   const time = new Intl.DateTimeFormat(locale, { timeStyle: "short" });
@@ -163,6 +167,8 @@ function GuardedLearner() {
   const consents = useQuery({ queryKey: ["consents", learnerId], queryFn: () => privacy.listConsents({ learnerId }), enabled: !!session });
   const [picked, setPicked] = useState<string>();
   const [page, setPage] = useState<GuardedPage>("learn");
+  // See all on the Learn page turns to Progress and scrolls to the history once it is drawn.
+  const [seeking, setSeeking] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const detail = useQuery({
     queryKey: ["guarded", learnerId],
@@ -269,6 +275,11 @@ function GuardedLearner() {
                 subjectId={subject.id}
                 learnerId={learnerId}
                 notes={<StuckNotes learnerId={learnerId} courseId={courseId} />}
+                onSeeAll={() => {
+                  // The learner's whole history is on their Progress page, under the map.
+                  setPage("progress");
+                  setSeeking(true);
+                }}
               />
             )}
             {page === "progress" && (
@@ -276,7 +287,20 @@ function GuardedLearner() {
                 courseId={courseId}
                 subjectId={subject.id}
                 learnerId={learnerId}
-                history={<GuardedHistory learnerId={learnerId} courseId={courseId} />}
+                history={
+                  <GuardedHistory
+                    learnerId={learnerId}
+                    courseId={courseId}
+                    onShown={
+                      seeking
+                        ? () => {
+                            setSeeking(false);
+                            document.getElementById("history")?.scrollIntoView({ behavior: "smooth" });
+                          }
+                        : undefined
+                    }
+                  />
+                }
               />
             )}
             {page === "course" && (

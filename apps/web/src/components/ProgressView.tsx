@@ -88,7 +88,7 @@ export function ProgressView({
             subject={viewed === courseId && !guarded ? subjectId : undefined}
           />
           {history && (
-            <section className="space-y-4 pt-6">
+            <section id="history" className="scroll-mt-4 space-y-4 pt-6">
               <h2 className="flex items-center gap-2 text-lg font-semibold">
                 <ClockCounterClockwise size={20} /> {m.history}
               </h2>
