@@ -1147,5 +1147,105 @@ After an hour, the street was clear. Mrs. Green opened her door and invited ever
         ],
       ],
     }),
+    passage({
+      id: "a2-neighbors-a-new-friend-from-brazil",
+      title: ["A New Friend from Brazil", "来自巴西的新朋友"],
+      body: `In September, a new family moved into the apartment across from ours. They came from Brazil, because the father had a new job at a university in our city. They had a son called Lucas, who was ten, the same age as me.
+
+On the first day, I said hello to Lucas in Chinese. He looked at me and said something in Portuguese. I did not understand anything. He spoke a little English, and so did I, so we tried that.
+
+Lucas went to my school, but he could not understand the lessons. At lunch, he sat alone. I felt sorry for him, so I sat next to him. I taught him Chinese words: "rice", "water", "teacher", "friend". He taught me Portuguese words. We laughed a lot at our mistakes.
+
+After school, I helped him with his homework, and he taught me to play football the Brazilian way. He was amazing. Soon, other boys wanted to play with us too.
+
+My mother invited his family for dinner. His mother brought a Brazilian cake made with corn. My parents made dumplings. We used phone apps, English and our hands to talk.
+
+Now, a year later, Lucas speaks good Chinese. "You were my first friend here," he says. "I will never forget it."`,
+      names: ["Brazil", "Lucas", "Portuguese", "Brazilian"],
+      questions: [
+        [
+          ["Why did the family come to the city?", "这家人为什么来这座城市？"],
+          ["The father had a new job at a university", "爸爸在一所大学找到了新工作"],
+          [
+            ["They wanted to learn Chinese", "他们想学中文"],
+            ["They were on holiday", "他们在度假"],
+          ],
+          [
+            '"They came from Brazil, because the father had a new job at a university in our city."',
+            "他们来自巴西，因为爸爸在我们城市的一所大学找到了新工作。",
+          ],
+        ],
+        [
+          ["Which language did the two boys use first?", "两个男孩最先用哪种语言交流？"],
+          ["A little English", "一点英语"],
+          [
+            ["Only Chinese", "只用中文"],
+            ["Only Portuguese", "只用葡萄牙语"],
+          ],
+          ['"He spoke a little English, and so did I, so we tried that."', "他会说一点英语，我也会，所以我们就用英语试试。"],
+        ],
+        [
+          ["What did Lucas teach the writer?", "卢卡斯教了作者什么？"],
+          ["Portuguese words and football the Brazilian way", "葡萄牙语单词和巴西式踢法"],
+          [
+            ["How to make dumplings", "怎样包饺子"],
+            ["How to use phone apps", "怎样用手机软件"],
+          ],
+          ['"He taught me Portuguese words."', "他教我葡萄牙语单词。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-neighbors-the-music-under-my-window",
+      title: ["The Music Under My Window", "窗下的音乐"],
+      body: `Every evening at seven, an old man sits on a small chair at the corner of our street and plays the erhu. The erhu is a Chinese instrument with only two strings. You play it with a long bow, and it can sound happy or very sad.
+
+His name is Mr. Qian, and he is seventy-five. He used to play in an orchestra, but now he plays just for fun. He does not ask for money. Sometimes people try to give him some, but he always says no. "Music is free," he tells them.
+
+At first, some neighbors were not happy. "It is too loud," one man said. But Mr. Qian moved his chair a little further from the windows, and he stopped playing at eight o'clock every night. Soon, people began to come out and listen.
+
+Now, every evening, a small crowd sits around him. Old people ask for songs from when they were young. Children dance.
+
+Last month, Mr. Qian was ill and stayed at home for a week. The street was very quiet. Many neighbors visited him with fruit and soup. One girl brought him a picture of him playing, with the words: "We miss your music."
+
+When he came back, everyone clapped. He smiled and played their favorite song.`,
+      names: ["Qian"],
+      glossed: ["erhu", "instrument", "strings", "bow", "orchestra", "further", "crowd", "clapped"],
+      questions: [
+        [
+          ["How many strings does an erhu have?", "二胡有几根弦？"],
+          ["Two", "两根"],
+          [
+            ["Four", "四根"],
+            ["Six", "六根"],
+          ],
+          ['"The erhu is a Chinese instrument with only two strings."', "二胡是一种只有两根弦的中国乐器。"],
+        ],
+        [
+          ["What did Mr. Qian do when some neighbors said it was too loud?", "有邻居说太吵时，钱先生怎么做？"],
+          ["He moved further from the windows and stopped at eight", "他离窗户远一点，八点就停"],
+          [
+            ["He stopped playing forever", "他再也不拉了"],
+            ["He played louder", "他拉得更响"],
+          ],
+          [
+            '"Mr. Qian moved his chair a little further from the windows, and he stopped playing at eight o\'clock every night."',
+            "钱先生把椅子挪得离窗户远一些，每晚八点就停止演奏。",
+          ],
+        ],
+        [
+          ["What did a girl bring him when he was ill?", "他生病时一个女孩带给他什么？"],
+          ["A picture of him playing", "一幅他演奏的画"],
+          [
+            ["A new erhu", "一把新二胡"],
+            ["Some money", "一些钱"],
+          ],
+          [
+            "\"One girl brought him a picture of him playing, with the words: 'We miss your music.'\"",
+            "一个女孩给他带来一幅他演奏的画，上面写着：“我们想念你的音乐。”",
+          ],
+        ],
+      ],
+    }),
   ],
 };

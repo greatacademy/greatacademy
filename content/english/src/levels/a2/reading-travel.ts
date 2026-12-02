@@ -1133,5 +1133,103 @@ That evening, they sat by the lake and watched the sun go down. "I came here six
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-stuck-in-holiday-traffic",
+      title: ["Stuck in Holiday Traffic", "假期堵车"],
+      body: `On the first day of the National Day holiday, the Zhou family left home at six in the morning. They wanted to drive to the coast, about four hundred kilometers away. "If we leave early, we will miss the traffic," said Mr. Zhou.
+
+They were wrong. Millions of other families had the same idea. After only one hour, the cars on the big road stopped. Then they moved a little. Then they stopped again.
+
+At first, the children, Mei and Bo, played games in the back of the car. Then they got bored. "Are we there yet?" Bo asked every ten minutes. A man in the next car shared some oranges with them through the window.
+
+The National Day holiday, from the first to the seventh of October, is one of the busiest times to travel in China. Hundreds of millions of people travel in that week. Roads, trains and famous places are all very crowded.
+
+The trip took eleven hours instead of five. When they finally arrived, it was dark. But the next morning, they woke up and saw the sea from their window. The sun was shining, and the beach was beautiful.
+
+"Next year," said Mrs. Zhou, "let us take the train." Everyone agreed.`,
+      names: ["Zhou", "Mei", "Bo", "National", "Day"],
+      glossed: ["coast", "bored", "crowded"],
+      questions: [
+        [
+          ["Why did the family leave at six in the morning?", "这家人为什么早上六点出发？"],
+          ["They wanted to miss the traffic", "他们想避开车流"],
+          [
+            ["The beach closed early", "海滩很早关门"],
+            ["Their car was slow", "他们的车很慢"],
+          ],
+          ['"If we leave early, we will miss the traffic," said Mr. Zhou.', "周先生说：“早点出发就能避开堵车。”"],
+        ],
+        [
+          ["How long did the trip take?", "这趟路程花了多久？"],
+          ["Eleven hours", "十一个小时"],
+          [
+            ["Five hours", "五个小时"],
+            ["One hour", "一个小时"],
+          ],
+          ['"The trip took eleven hours instead of five."', "这趟路程花了十一个小时，而不是五个小时。"],
+        ],
+        [
+          ["When is the National Day holiday?", "国庆假期是什么时候？"],
+          ["From the first to the seventh of October", "十月一日到七日"],
+          [
+            ["In early January", "一月初"],
+            ["In the middle of August", "八月中旬"],
+          ],
+          [
+            '"The National Day holiday, from the first to the seventh of October, is one of the busiest times to travel in China."',
+            "十月一日到七日的国庆假期，是中国最繁忙的出行时间之一。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-travel-the-best-souvenir",
+      title: ["The Best Souvenir", "最好的纪念品"],
+      body: `When Ruby went to Italy with her parents, she wanted to buy a souvenir for everyone at home. On the first day in Rome, she visited a souvenir shop near the Colosseum. There were key rings, cups, T-shirts and small plastic copies of famous places.
+
+She bought ten key rings for her friends. Then she looked at the label on one of them: "Made in China". Ruby laughed. "I came all the way to Italy to buy something made in my own country!"
+
+Her mother had an idea. "A good souvenir does not have to come from a shop," she said. "It should help you remember the place."
+
+So Ruby changed her plan. In Florence, she bought a small notebook made by hand by an old man in a little shop. In a market, she bought a bag of special Italian pasta for her grandmother. On a beach, she picked up three small white stones. In Venice, she drew a picture of the canal and the boats in her notebook.
+
+She also kept her train tickets in it.
+
+At home, her friends liked their key rings. But the thing Ruby loves most is her notebook. Every page tells a story from the trip.`,
+      names: ["Ruby", "Italy", "Rome", "Colosseum", "Florence", "Italian", "Venice"],
+      glossed: ["souvenir", "label", "pasta", "canal"],
+      questions: [
+        [
+          ["Why did Ruby laugh when she looked at the label?", "露比看标签时为什么笑了？"],
+          ["The key ring was made in China", "钥匙圈是中国制造的"],
+          [
+            ["The key ring was very expensive", "钥匙圈很贵"],
+            ["The label had a funny picture", "标签上有一幅滑稽的画"],
+          ],
+          [
+            "\"Then she looked at the label on one of them: 'Made in China'. Ruby laughed.\"",
+            "然后她看了其中一个的标签：“中国制造”。露比笑了。",
+          ],
+        ],
+        [
+          ["What did her mother say about a good souvenir?", "妈妈怎样评价好的纪念品？"],
+          ["It should help you remember the place", "它应该帮你记住那个地方"],
+          [
+            ["It must be expensive", "它必须很贵"],
+            ["It must come from a big shop", "它必须来自大商店"],
+          ],
+          ['"It should help you remember the place."', "它应该帮你记住那个地方。"],
+        ],
+        [
+          ["What does Ruby love most from the trip?", "露比最喜欢这次旅行带回的什么？"],
+          ["Her notebook", "她的笔记本"],
+          [
+            ["The key rings", "钥匙圈"],
+            ["The pasta", "意大利面"],
+          ],
+          ['"But the thing Ruby loves most is her notebook."', "但露比最喜欢的是她的笔记本。"],
+        ],
+      ],
+    }),
   ],
 };

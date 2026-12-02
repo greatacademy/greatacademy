@@ -1121,5 +1121,101 @@ The job is tiring. She walks more than fifteen kilometers on some days, and she 
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-building-a-bridge-across-the-sea",
+      title: ["Building a Bridge Across the Sea", "在海上造桥"],
+      body: `Lin Feng is an engineer. For eight years, he worked on one of the longest bridges across the sea in the world: the Hong Kong–Zhuhai–Macao Bridge. It opened in 2018, and it is about fifty-five kilometers long.
+
+The bridge connects three cities in the south of China. Before it opened, the trip from Hong Kong to Zhuhai took about four hours by car. Now it takes less than one hour.
+
+Building the bridge was very difficult. Big ships use that part of the sea, so the bridge could not block them. The answer was a tunnel. In the middle, the road goes down onto an island made by people, then under the sea for almost seven kilometers, and then up onto another island and back onto the bridge.
+
+The engineers also had to think about typhoons, strong waves and even big ships hitting the bridge. They made it strong enough to last for one hundred and twenty years.
+
+Lin Feng worked on the tunnel. "Everything had to be perfect," he says. "A small mistake could be a big disaster."
+
+The best day was when the bridge opened. Lin Feng drove across it with his wife and daughter. "When I looked at the sea from the bridge," he says, "I felt very proud."`,
+      names: ["Lin", "Feng", "Hong", "Kong", "Zhuhai", "Macao"],
+      glossed: ["engineer", "engineers", "connects", "block", "tunnel", "typhoons", "last", "disaster"],
+      questions: [
+        [
+          ["How long is the bridge?", "这座桥有多长？"],
+          ["About fifty-five kilometers", "大约五十五公里"],
+          [
+            ["About five kilometers", "大约五公里"],
+            ["About five hundred kilometers", "大约五百公里"],
+          ],
+          ['"It opened in 2018, and it is about fifty-five kilometers long."', "它于2018年通车，全长约五十五公里。"],
+        ],
+        [
+          ["Why did the road go under the sea in the middle?", "为什么中间的路要走海底？"],
+          ["So big ships could pass", "让大船能通过"],
+          [
+            ["Because it was cheaper", "因为更便宜"],
+            ["Because the bridge was too heavy", "因为桥太重了"],
+          ],
+          [
+            '"Big ships use that part of the sea, so the bridge could not block them. The answer was a tunnel."',
+            "大船要经过那片海域，桥不能挡住它们，于是办法就是修隧道。",
+          ],
+        ],
+        [
+          ["What did Lin Feng do when the bridge opened?", "大桥通车时林峰做了什么？"],
+          ["He drove across it with his family", "他和家人开车过桥"],
+          [
+            ["He went on holiday alone", "他独自去度假"],
+            ["He started a new bridge", "他开始建另一座桥"],
+          ],
+          ['"Lin Feng drove across it with his wife and daughter."', "林峰和妻子、女儿一起开车过了桥。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-jobs-a-tea-farmer",
+      title: ["A Tea Farmer", "茶农"],
+      body: `Mrs. He grows tea on a hill in Fujian, in the south-east of China. Her family has grown tea here for more than a hundred years. The hill is covered with long green rows of tea plants, and on misty mornings it looks like a painting.
+
+Tea comes from the leaves of a plant. The best tea is made from the young leaves at the very top of each plant, usually two leaves and a bud. In spring, when the new leaves grow, Mrs. He and the workers start picking very early in the morning. They pick by hand, quickly and carefully.
+
+Then the leaves must be made into tea. This is a skill that takes many years to learn. For green tea, the leaves are heated quickly in a big hot pan to stop them from changing. For black tea, the leaves are left for some time before heating, so they turn dark. Mrs. He does much of this work by hand, at night, with her husband.
+
+The work is hard, and the weather is always a worry. Too much rain or a late frost can damage the young leaves.
+
+But Mrs. He loves her job. "When people drink my tea," she says, "they taste the spring on our hill."`,
+      names: ["He", "Fujian"],
+      glossed: ["south-east", "misty", "bud", "skill", "heated", "heating", "husband", "frost", "damage"],
+      questions: [
+        [
+          ["Which leaves make the best tea?", "哪些叶子能做出最好的茶？"],
+          ["The young leaves at the top of each plant", "每株茶树顶端的嫩叶"],
+          [
+            ["The old leaves at the bottom", "底部的老叶"],
+            ["Leaves that fall on the ground", "落在地上的叶子"],
+          ],
+          ['"The best tea is made from the young leaves at the very top of each plant."', "最好的茶是用每株茶树最顶端的嫩叶做的。"],
+        ],
+        [
+          ["How is green tea made?", "绿茶是怎样制作的？"],
+          ["The leaves are heated quickly in a hot pan", "叶子在热锅里快速加热"],
+          [
+            ["The leaves are left until they turn dark", "叶子放到变深色"],
+            ["The leaves are put in cold water", "叶子放进冷水里"],
+          ],
+          [
+            '"For green tea, the leaves are heated quickly in a big hot pan to stop them from changing."',
+            "做绿茶时，叶子在大热锅里快速加热，以阻止它们变化。",
+          ],
+        ],
+        [
+          ["What can damage the young leaves?", "什么会损害嫩叶？"],
+          ["Too much rain or a late frost", "雨太多或晚霜"],
+          [
+            ["Too many visitors", "游客太多"],
+            ["Bright sunlight", "强烈的阳光"],
+          ],
+          ['"Too much rain or a late frost can damage the young leaves."', "雨太多或晚霜都会损害嫩叶。"],
+        ],
+      ],
+    }),
   ],
 };

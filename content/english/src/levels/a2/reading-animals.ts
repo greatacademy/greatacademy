@@ -1121,5 +1121,100 @@ With good care, a pet rabbit can live for eight to twelve years. That is a long 
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-truth-about-sharks",
+      title: ["The Truth About Sharks", "关于鲨鱼的真相"],
+      body: `In many films, sharks are terrible monsters that hunt people. But the truth is very different.
+
+Sharks have lived in the oceans for more than four hundred million years. That is much longer than trees! Today, there are more than five hundred types of shark. The biggest, the whale shark, can be more than twelve meters long. But it only eats tiny animals and plants, and it is gentle with divers.
+
+Sharks have some amazing skills. Many can smell a small drop of blood in the water from far away. They can also feel tiny electric signals from the bodies of other animals. Many sharks lose thousands of teeth in their lives, but new ones always grow.
+
+Are sharks dangerous to people? A few types, like the great white shark, can be. But shark attacks are very rare. Every year, only about five to ten people in the world are killed by sharks.
+
+People are much more dangerous to sharks. Every year, people kill about one hundred million sharks. Many are caught for their fins, which are used in soup. Because sharks grow slowly and have few babies, many types are now in danger.
+
+Sharks are important for the ocean. They eat sick and weak fish, which helps to keep the ocean healthy.`,
+      glossed: ["sharks", "shark", "monsters", "truth", "gentle", "divers", "skills", "signals", "attacks", "rare", "fins"],
+      questions: [
+        [
+          ["How long have sharks lived in the oceans?", "鲨鱼在海洋里生活了多久？"],
+          ["More than four hundred million years", "四亿多年"],
+          [
+            ["About four thousand years", "大约四千年"],
+            ["About forty years", "大约四十年"],
+          ],
+          ['"Sharks have lived in the oceans for more than four hundred million years."', "鲨鱼在海洋里已经生活了四亿多年。"],
+        ],
+        [
+          ["What does the whale shark eat?", "鲸鲨吃什么？"],
+          ["Tiny animals and plants", "微小的动物和植物"],
+          [
+            ["People", "人"],
+            ["Big fish and birds", "大鱼和鸟"],
+          ],
+          ['"But it only eats tiny animals and plants, and it is gentle with divers."', "但它只吃微小的动植物，对潜水员也很温和。"],
+        ],
+        [
+          ["Why are many types of shark in danger?", "为什么许多种类的鲨鱼面临危险？"],
+          ["People kill many, and sharks grow slowly and have few babies", "人类大量捕杀，而鲨鱼生长慢、幼崽少"],
+          [
+            ["They eat too much plastic", "它们吃了太多塑料"],
+            ["The oceans are too cold", "海洋太冷了"],
+          ],
+          [
+            '"Because sharks grow slowly and have few babies, many types are now in danger."',
+            "因为鲨鱼生长缓慢、幼崽很少，许多种类正面临危险。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-animals-jumping-kangaroos",
+      title: ["Jumping Kangaroos", "跳跃的袋鼠"],
+      body: `Kangaroos are one of the most famous animals of Australia. They are found in the wild only in Australia and nearby islands. There are about forty to fifty million of them, more than the number of people in Australia!
+
+Kangaroos do not walk or run like most animals. They jump on their big, strong back legs. They can move at more than fifty kilometers an hour, and one jump can be about eight meters long. Their long, thick tail helps them keep their balance.
+
+Kangaroo mothers have a pocket of skin on their stomachs, called a pouch. When a baby kangaroo is born, it is only about the size of a bean. It cannot see, and it has no hair. It climbs into the pouch and stays there, drinking milk and growing. After about six months, it starts to look out of the pouch. It leaves the pouch for good at about eight to ten months old.
+
+Kangaroos live in groups and eat grass and leaves. They usually rest in the heat of the day and eat in the evening and early morning.
+
+Male kangaroos sometimes fight each other. They stand up on their tails and kick with their back legs, almost like boxers!`,
+      names: ["Australia"],
+      glossed: ["kangaroos", "kangaroo", "wild", "nearby", "balance", "pouch", "male", "boxers"],
+      questions: [
+        [
+          ["How do kangaroos move fast?", "袋鼠怎样快速移动？"],
+          ["They jump on their strong back legs", "用强壮的后腿跳跃"],
+          [
+            ["They run on four legs", "用四条腿跑"],
+            ["They swim", "游泳"],
+          ],
+          ['"They jump on their big, strong back legs."', "它们用又大又壮的后腿跳跃。"],
+        ],
+        [
+          ["How big is a baby kangaroo when it is born?", "小袋鼠出生时有多大？"],
+          ["About the size of a bean", "大约一颗豆子那么大"],
+          [
+            ["About the size of a cat", "大约一只猫那么大"],
+            ["About the size of a dog", "大约一只狗那么大"],
+          ],
+          ['"When a baby kangaroo is born, it is only about the size of a bean."', "小袋鼠出生时只有一颗豆子那么大。"],
+        ],
+        [
+          ["When do kangaroos usually eat?", "袋鼠通常什么时候吃东西？"],
+          ["In the evening and early morning", "傍晚和清晨"],
+          [
+            ["In the heat of the day", "一天中最热的时候"],
+            ["Only at night", "只在夜里"],
+          ],
+          [
+            '"They usually rest in the heat of the day and eat in the evening and early morning."',
+            "它们通常在一天最热的时候休息，在傍晚和清晨进食。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

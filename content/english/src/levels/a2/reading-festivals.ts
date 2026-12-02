@@ -1145,5 +1145,99 @@ In China, many cities have light shows and countdowns too. But for most Chinese 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-laba-porridge",
+      title: ["Laba Porridge", "腊八粥"],
+      body: `The Laba Festival comes on the eighth day of the twelfth month of the Chinese calendar. It is usually in January, about three or four weeks before the Spring Festival. Many people say Laba is the start of the new year.
+
+The most important thing on Laba is a special porridge. People cook rice with many other things: different beans, nuts, dried fruit and seeds. Many families use at least eight things, because "ba" means eight in Chinese. The porridge cooks for many hours until it is thick, soft and sweet. In the cold weather, a hot bowl of Laba porridge is wonderful.
+
+There are many stories about the porridge. One famous story is about the Buddha. Today, many temples cook huge pots of it. They give it to people for free.
+
+In the north of China, people do one more thing. People put garlic into vinegar on Laba day. After about three weeks, the garlic turns green. Then, at the Spring Festival, people eat it with their dumplings.
+
+There is an old saying: "After Laba, comes the new year." When Laba comes, children know the biggest holiday is near. They can almost taste the dumplings.`,
+      names: ["Laba", "Buddha", "ba"],
+      glossed: ["calendar", "porridge", "nuts", "dried", "seeds", "temples", "vinegar"],
+      questions: [
+        [
+          ["When is the Laba Festival?", "腊八节是什么时候？"],
+          ["On the eighth day of the twelfth month of the Chinese calendar", "农历十二月初八"],
+          [
+            ["On the first day of the new year", "新年第一天"],
+            ["In the middle of summer", "盛夏"],
+          ],
+          ['"The Laba Festival comes on the eighth day of the twelfth month of the Chinese calendar."', "腊八节在农历十二月初八。"],
+        ],
+        [
+          ["Why do many families use at least eight things in the porridge?", "为什么很多家庭在粥里放至少八样东西？"],
+          ['"Ba" means eight in Chinese', "“八”在中文里是八的意思"],
+          [
+            ["Eight people eat it", "有八个人吃"],
+            ["It cooks for eight hours", "要煮八个小时"],
+          ],
+          [
+            "\"Many families use at least eight things, because 'ba' means eight in Chinese.\"",
+            "很多家庭至少放八样东西，因为“八”在中文里就是八。",
+          ],
+        ],
+        [
+          ["What happens to garlic in vinegar after about three weeks?", "大蒜泡在醋里约三周后会怎样？"],
+          ["It turns green", "变绿"],
+          [
+            ["It turns black", "变黑"],
+            ["It disappears", "消失"],
+          ],
+          ['"After about three weeks, the garlic turns green."', "大约三周后，大蒜变成绿色。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-festivals-the-torch-festival",
+      title: ["The Festival of Fire", "火把节"],
+      body: `The Torch Festival is the biggest festival of the Yi people. They live mainly in the mountains of the south-west of China, in Sichuan, Yunnan and Guizhou. It takes place on the twenty-fourth day of the sixth month of the Chinese calendar, usually in July or August. It lasts for three days.
+
+There are many stories about how the festival began. One story says that long ago, insects came and ate the crops. The people lit torches, long sticks with fire at the top, and walked through the fields. The insects flew away, and the crops were saved. Since then, people use fire to keep bad things away. They also wish for a good harvest.
+
+During the day, people wear beautiful traditional clothes, often in black, red and yellow. There are horse races, bull fights and singing contests.
+
+When night comes, the fun really begins. Everyone lights a torch. Thousands of people walk through the villages and fields with them. The hills shine with fire. Then they make huge fires in the center of the village. People hold hands and dance around them, singing all night.
+
+Today, many tourists come to see it.`,
+      names: ["Yi", "Sichuan", "Yunnan", "Guizhou"],
+      glossed: ["torch", "torches", "mainly", "south-west", "calendar", "lasts", "crops", "lit", "harvest", "bull", "contests"],
+      questions: [
+        [
+          ["Where do the Yi people mainly live?", "彝族人主要住在哪里？"],
+          ["In the mountains of the south-west of China", "中国西南部的山区"],
+          [
+            ["Near the sea in the east", "东部沿海"],
+            ["In the deserts of the north", "北方的沙漠"],
+          ],
+          [
+            '"They live mainly in the mountains of the south-west of China, in Sichuan, Yunnan and Guizhou."',
+            "他们主要居住在中国西南部的山区，在四川、云南和贵州。",
+          ],
+        ],
+        [
+          ["According to the story, why did people first use torches?", "据传说，人们最初为什么用火把？"],
+          ["To make insects leave the fields", "赶走田里的虫子"],
+          [
+            ["To cook food", "做饭"],
+            ["To see the stars", "看星星"],
+          ],
+          ['"The people lit torches ... and walked through the fields. The insects flew away."', "人们点起火把……走过田野，虫子就飞走了。"],
+        ],
+        [
+          ["What do people do around the big fires at night?", "晚上人们围着大火做什么？"],
+          ["Hold hands, dance and sing", "手拉手跳舞唱歌"],
+          [
+            ["Sleep", "睡觉"],
+            ["Watch TV", "看电视"],
+          ],
+          ['"People hold hands and dance around them, singing all night."', "人们手拉手围着火堆跳舞，整夜唱歌。"],
+        ],
+      ],
+    }),
   ],
 };

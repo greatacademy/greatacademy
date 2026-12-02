@@ -1122,5 +1122,105 @@ His father ate two bowls of rice. And Mom just smiled. "Next Friday," she said, 
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-why-we-cook-food",
+      title: ["Why We Cook Food", "我们为什么要烹饪食物"],
+      body: `Most animals eat their food raw. Humans are different. We boil, fry, bake and steam almost everything. Scientists think people started to cook with fire about one million years ago. Why is cooking so important?
+
+First, cooking makes food safer. Raw meat, fish and eggs can have tiny living things in them that make us ill. Heat kills most of them.
+
+Second, cooking makes food easier to eat. Many foods, like rice, beans and potatoes, are very hard when they are raw. Cooking makes them soft. Our bodies can also get more energy from cooked food than from raw food. Some scientists believe that this extra energy helped the human brain grow bigger over time.
+
+Third, cooking changes the taste. When you cook meat or bread, the outside turns brown, and new tastes and smells appear. This is why fried onions smell so good, and why bread from the oven is so delicious.
+
+But cooking can also take good things away. If you boil vegetables for too long, some of the good things inside them go into the water. So it is better to cook vegetables quickly, or steam them.
+
+Some foods, like most fruit, are best when they are raw. A healthy diet has both raw and cooked foods.`,
+      glossed: ["raw", "humans", "human", "boil", "steam", "extra", "delicious", "diet"],
+      questions: [
+        [
+          ["Why does cooking make meat safer?", "为什么烹饪能让肉更安全？"],
+          ["Heat kills the tiny living things that make us ill", "高温能杀死让人生病的微生物"],
+          [
+            ["Heat makes the meat bigger", "高温让肉变大"],
+            ["Heat makes the meat sweet", "高温让肉变甜"],
+          ],
+          [
+            '"Raw meat, fish and eggs can have tiny living things in them that make us ill. Heat kills most of them."',
+            "生肉、生鱼和生蛋里可能有让人生病的微生物，高温能杀死大部分。",
+          ],
+        ],
+        [
+          ["What do some scientists believe cooked food helped?", "一些科学家认为熟食促进了什么？"],
+          ["The human brain grow bigger", "人类大脑变大"],
+          [
+            ["People grow taller", "人们长高"],
+            ["Animals become friendly", "动物变得友好"],
+          ],
+          [
+            '"Some scientists believe that this extra energy helped the human brain grow bigger over time."',
+            "一些科学家认为，这些额外的能量帮助人类大脑随着时间变大。",
+          ],
+        ],
+        [
+          ["How should you cook vegetables?", "应该怎样烹饪蔬菜？"],
+          ["Quickly, or steam them", "快速地煮，或者蒸"],
+          [
+            ["Boil them for a long time", "长时间水煮"],
+            ["Never cook them", "永远不要煮"],
+          ],
+          ['"So it is better to cook vegetables quickly, or steam them."', "所以最好快速烹饪蔬菜，或者蒸。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-cooking-why-bread-gets-bigger",
+      title: ["Why Bread Gets Bigger", "面包为什么会变大"],
+      body: `Have you ever made bread? If you have, you know something strange happens. You make a small ball of dough, leave it in a warm place, and after an hour it is twice as big. How does that happen?
+
+The answer is yeast. Yeast is a tiny living thing, so small that you cannot see one without a microscope. Bakers usually buy it dry, in small packets. When you mix it with warm water and flour, it wakes up.
+
+Yeast eats the sugar in the flour. As it eats, it makes a gas. The gas makes thousands of tiny bubbles inside the dough. The dough is strong and stretchy, so the bubbles stay inside it. As more gas is made, the dough grows bigger and bigger.
+
+When you bake the bread, the heat kills the yeast, and the bubbles stay in the bread. That is why bread has lots of little holes when you cut it.
+
+Temperature is very important. If the water is too cold, the yeast stays asleep. If it is too hot, more than about fifty degrees, the yeast dies. Warm water, like a bath, is best.
+
+People have used yeast to make bread for thousands of years. The people of ancient Egypt were some of the first.`,
+      names: ["Egypt"],
+      glossed: ["dough", "yeast", "microscope", "bakers", "packets", "flour", "gas", "bubbles", "stretchy", "ancient"],
+      questions: [
+        [
+          ["What makes the dough get bigger?", "是什么让面团变大？"],
+          ["Gas made by yeast", "酵母产生的气体"],
+          [
+            ["Cold water", "冷水"],
+            ["Too much salt", "太多盐"],
+          ],
+          ['"Yeast eats the sugar in the flour. As it eats, it makes a gas."', "酵母吃面粉里的糖，吃的时候会产生气体。"],
+        ],
+        [
+          ["Why does bread have lots of little holes?", "面包里为什么有很多小孔？"],
+          ["The bubbles stay in the bread after baking", "烘烤后气泡留在面包里"],
+          [
+            ["Bakers make holes with a stick", "面包师用棍子戳出来的"],
+            ["Insects eat the bread", "虫子吃了面包"],
+          ],
+          [
+            '"When you bake the bread, the heat kills the yeast, and the bubbles stay in the bread."',
+            "烤面包时，高温杀死酵母，气泡就留在了面包里。",
+          ],
+        ],
+        [
+          ["What happens if the water is too hot?", "水太热会怎样？"],
+          ["The yeast dies", "酵母会死"],
+          [
+            ["The yeast stays asleep", "酵母一直沉睡"],
+            ["The bread gets sweeter", "面包变得更甜"],
+          ],
+          ['"If it is too hot, more than about fifty degrees, the yeast dies."', "如果水太热，超过大约五十度，酵母就会死掉。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1094,5 +1094,101 @@ We rode home slowly in the late afternoon. My legs were very tired, but I was pr
         ],
       ],
     }),
+    passage({
+      id: "a2-weekend-our-little-film",
+      title: ["Our Little Film", "我们的小电影"],
+      body: `Our English teacher gave us a fun project: make a short film in English, five minutes long. So last weekend, my friends Ella, Kai and I met at my house to make it.
+
+On Saturday morning, we wrote the story. It was about a girl who finds a magic pen. Everything she draws with it becomes real. Ella wanted to be the girl, Kai wanted to hold the camera, and I was the director. That means I told everyone what to do.
+
+We used my phone as the camera. We filmed in my bedroom, in the kitchen and in the park. It was much harder than we thought. Kai laughed in the middle of many scenes, so we had to start again. Once, my mother walked into the kitchen while we were filming and asked, "Who wants noodles?"
+
+On Sunday, we put the film together on my computer. We chose the best parts, added music and wrote the words at the bottom of the screen. It took six hours.
+
+On Monday, we showed our film to the class. Everyone laughed at the right moments, and even the teacher clapped. We kept the part with my mother at the end, and it was the funniest part of all!`,
+      names: ["Ella", "Kai"],
+      glossed: ["project", "director", "filmed", "filming", "scenes", "scene", "moments", "clapped"],
+      questions: [
+        [
+          ["What was the film about?", "电影讲的是什么？"],
+          ["A girl who finds a magic pen", "一个找到魔法笔的女孩"],
+          [
+            ["A dog in the park", "公园里的一只狗"],
+            ["A family that makes noodles", "做面条的一家人"],
+          ],
+          ['"It was about a girl who finds a magic pen."', "讲的是一个女孩找到一支魔法笔的故事。"],
+        ],
+        [
+          ["Why did they have to start again many times?", "他们为什么要重拍很多次？"],
+          ["Kai laughed in the middle of many scenes", "凯在很多场景中间笑场"],
+          [
+            ["The phone stopped working", "手机坏了"],
+            ["It started to rain", "下雨了"],
+          ],
+          ['"Kai laughed in the middle of many scenes, so we had to start again."', "凯在很多场景中间笑场，所以我们只好重来。"],
+        ],
+        [
+          ["What was the funniest part of the film?", "电影最好笑的部分是什么？"],
+          ["The part with the mother at the end", "结尾妈妈出现的那段"],
+          [
+            ["The part with the magic pen", "魔法笔那段"],
+            ["The music at the start", "开头的音乐"],
+          ],
+          [
+            '"We kept the part with my mother at the end, and it was the funniest part of all!"',
+            "我们把妈妈那段放在结尾，那是最好笑的部分！",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-weekend-a-day-with-the-dogs",
+      title: ["A Day with the Dogs", "和狗狗们的一天"],
+      body: `I have always wanted a dog, but we live in a small apartment, so my parents say no. Last Saturday, my aunt had an idea. She is a volunteer at an animal home on the edge of the city, and she took me with her.
+
+The animal home looks after dogs and cats that have no owners. Some were found on the streets. Some were left there by families who could not keep them any more. There are about eighty dogs, and they all need food, water, walks and love.
+
+First, we cleaned the rooms where the dogs sleep. It was hard, dirty work, but nobody complained. Then we gave the dogs their food.
+
+In the afternoon, I took a dog called Bean for a walk. Bean is old, with one bad leg and gray hair around his nose. He walked slowly, but he was so happy to be outside. When we sat down on the grass, he put his head on my knee.
+
+Before we left, a young couple came to meet the dogs. They chose a small brown puppy and took her home. Everyone at the animal home cheered.
+
+I want to go back every Saturday. And I hope that one day, someone will take Bean home too.`,
+      names: ["Bean"],
+      glossed: ["volunteer", "edge", "complained", "knee", "couple"],
+      questions: [
+        [
+          ["Why can the writer not have a dog?", "作者为什么不能养狗？"],
+          ["They live in a small apartment", "他们住在小公寓里"],
+          [
+            ["The writer is afraid of dogs", "作者怕狗"],
+            ["Dogs are too expensive", "狗太贵了"],
+          ],
+          ['"We live in a small apartment, so my parents say no."', "我们住在小公寓里，所以父母不同意。"],
+        ],
+        [
+          ["What is Bean like?", "宾是什么样的狗？"],
+          ["Old, with one bad leg and gray hair around his nose", "年老，一条腿不好，鼻子周围毛发灰白"],
+          [
+            ["Young and very fast", "年轻，跑得很快"],
+            ["Small and brown", "小小的，棕色的"],
+          ],
+          ['"Bean is old, with one bad leg and gray hair around his nose."', "宾很老了，一条腿不好，鼻子周围的毛是灰的。"],
+        ],
+        [
+          ["Why did everyone cheer before the writer left?", "作者离开前大家为什么欢呼？"],
+          ["A young couple took a puppy home", "一对年轻夫妇把一只小狗带回了家"],
+          [
+            ["Bean ate all his food", "宾吃完了所有食物"],
+            ["The rooms were clean", "房间打扫干净了"],
+          ],
+          [
+            '"They chose a small brown puppy and took her home. Everyone at the animal home cheered."',
+            "他们选了一只棕色小狗带回家，动物之家的每个人都欢呼起来。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

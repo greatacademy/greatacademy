@@ -1117,5 +1117,110 @@ No single fruit or vegetable has everything you need. That is why color is a sim
         ],
       ],
     }),
+    passage({
+      id: "a2-health-tai-chi-in-the-morning",
+      title: ["Tai Chi in the Morning", "清晨打太极"],
+      body: `Early in the morning, in parks all over China, you can see groups of people moving slowly and quietly together. They are doing tai chi, a kind of exercise that started in China hundreds of years ago.
+
+Tai chi looks very easy. People move their arms and legs slowly, like water, and they breathe deeply. But it is not as easy as it looks. You need to control your body carefully and stand on one leg for a long time.
+
+Doctors around the world have studied tai chi. It is very good for health, especially for older people.
+
+First, it helps balance. As people get older, they often fall more easily. Falls can be very dangerous for old people, because their bones break more easily. Tai chi helps to make the legs stronger and improves balance, so people fall less.
+
+Second, it is gentle. People with weak knees or a bad back can usually do it, because there is no running or jumping.
+
+Third, it helps the mind. The movements are slow, and you think about each one. So many people feel calm after tai chi.
+
+Many parks have free groups. Why not join one?`,
+      glossed: ["tai", "chi", "breathe", "deeply", "balance", "improves", "gentle", "knees", "movements", "calm", "relaxed"],
+      questions: [
+        [
+          ["How do people move when they do tai chi?", "打太极时人们怎样运动？"],
+          ["Slowly, like water", "慢慢地，像水一样"],
+          [
+            ["Very fast, like runners", "很快，像跑步者一样"],
+            ["By jumping high", "高高跳起"],
+          ],
+          [
+            '"People move their arms and legs slowly, like water, and they breathe deeply."',
+            "人们慢慢地移动手臂和腿，像水一样，并深深地呼吸。",
+          ],
+        ],
+        [
+          ["Why is tai chi especially good for older people?", "为什么太极对老年人特别好？"],
+          ["It helps balance, so they fall less", "它有助于平衡，让他们少摔跤"],
+          [
+            ["It makes them run faster", "它让他们跑得更快"],
+            ["It helps them sleep all day", "它让他们整天睡觉"],
+          ],
+          [
+            '"Tai chi helps to make the legs stronger and improves balance, so people fall less."',
+            "太极能让腿更有力，改善平衡，所以人们摔跤更少。",
+          ],
+        ],
+        [
+          ["Why can people with weak knees do tai chi?", "为什么膝盖不好的人也能打太极？"],
+          ["There is no running or jumping", "没有跑跳动作"],
+          [
+            ["They can sit down all the time", "他们可以一直坐着"],
+            ["They use special shoes", "他们穿特殊的鞋"],
+          ],
+          [
+            '"People with weak knees or a bad back can usually do it, because there is no running or jumping."',
+            "膝盖不好或背不好的人通常也能打，因为没有跑跳动作。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-health-why-we-cough",
+      title: ["Why We Cough", "我们为什么咳嗽"],
+      body: `Everyone coughs sometimes. But a cough is actually your body protecting you.
+
+When something gets into your throat or the tubes that carry air to your chest, your body wants to push it out. It could be a small piece of food or some smoke. So your body pushes air out very fast, at more than one hundred kilometers an hour. That is a cough.
+
+Many coughs come with a cold or the flu. When you are ill, your body makes extra liquid in your nose and throat. Coughing helps to clear it. These coughs usually go away by themselves in one to three weeks. Drinking warm water and honey can help. But never give honey to babies under one year old.
+
+When you cough, tiny drops fly out of your mouth. They can carry illness to other people. So always cover your mouth. The best way is to cough into a tissue or into the inside of your arm, not into your hand. If you use your hand, you can pass the illness to everything you touch. Then wash your hands.
+
+See a doctor if your cough lasts more than three weeks, if you cough up blood, or if it is hard to breathe.`,
+      glossed: ["actually", "throat", "tubes", "chest", "extra", "liquid", "coughing", "tissue", "lasts", "breathe"],
+      questions: [
+        [
+          ["What is a cough really doing?", "咳嗽实际上在做什么？"],
+          ["Protecting your body by pushing things out", "通过把东西排出来保护身体"],
+          [
+            ["Making you hungry", "让你饥饿"],
+            ["Making your throat bigger", "让喉咙变大"],
+          ],
+          ['"But a cough is actually your body protecting you."', "但咳嗽其实是身体在保护你。"],
+        ],
+        [
+          ["Where is the best place to cough?", "咳嗽时最好对着哪里？"],
+          ["Into a tissue or the inside of your arm", "对着纸巾或手臂内侧"],
+          [
+            ["Into your hand", "对着手"],
+            ["Into the air", "对着空中"],
+          ],
+          [
+            '"The best way is to cough into a tissue or into the inside of your arm, not into your hand."',
+            "最好对着纸巾或手臂内侧咳嗽，而不是对着手。",
+          ],
+        ],
+        [
+          ["When should you see a doctor?", "什么时候应该去看医生？"],
+          ["If your cough lasts more than three weeks", "如果咳嗽超过三周"],
+          [
+            ["After every cough", "每次咳嗽后"],
+            ["Only if you cough at night", "只在晚上咳嗽时"],
+          ],
+          [
+            '"See a doctor if your cough lasts more than three weeks, if you cough up blood, or if it is hard to breathe."',
+            "如果咳嗽超过三周、咳血或呼吸困难，就要去看医生。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

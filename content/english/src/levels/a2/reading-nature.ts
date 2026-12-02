@@ -1131,5 +1131,99 @@ Today, hundreds of people try to climb Everest every year. But it is still very 
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-gardens-under-the-sea",
+      title: ["Gardens Under the Sea", "海底花园"],
+      body: `In warm, clear seas, there are places that look like beautiful gardens under the water. They are called coral reefs. But coral is not a plant or a stone. It is made of millions of tiny animals.
+
+Each tiny coral animal lives in a hard shell that it makes itself. When many of these animals live together for hundreds or thousands of years, their shells build up into huge reefs. The biggest is the Great Barrier Reef near Australia. It is about two thousand three hundred kilometers long, and you can even see it from space.
+
+Coral reefs cover less than one percent of the ocean floor. But about one quarter of all the animals in the sea live in or near them. There are bright fish, turtles, sharks, crabs and many more. Reefs also protect the coast from big waves, and millions of people get food from them.
+
+Today, coral reefs are in danger. When the sea gets too warm, the coral turns white and can die. In the last thirty years, the world has lost a large part of its coral. Dirty water also hurts reefs.
+
+Scientists are working to protect them. Some are even growing new coral in special gardens under the sea and planting it on old reefs.`,
+      names: ["Great", "Barrier", "Reef", "Australia"],
+      glossed: ["coral", "reefs", "reef", "shell", "shells", "turtles", "sharks", "crabs", "coast"],
+      questions: [
+        [
+          ["What is coral made of?", "珊瑚是由什么组成的？"],
+          ["Millions of tiny animals", "数百万微小的动物"],
+          [
+            ["Plants", "植物"],
+            ["Stones", "石头"],
+          ],
+          [
+            '"But coral is not a plant or a stone. It is made of millions of tiny animals."',
+            "但珊瑚既不是植物也不是石头，它由数百万微小的动物组成。",
+          ],
+        ],
+        [
+          ["How many sea animals live in or near coral reefs?", "有多少海洋动物生活在珊瑚礁里或附近？"],
+          ["About one quarter of all the animals in the sea", "大约海洋所有动物的四分之一"],
+          [
+            ["Almost none", "几乎没有"],
+            ["Only a few fish", "只有几条鱼"],
+          ],
+          [
+            '"But about one quarter of all the animals in the sea live in or near them."',
+            "但海洋里大约四分之一的动物生活在珊瑚礁里或附近。",
+          ],
+        ],
+        [
+          ["What happens when the sea gets too warm?", "海水太热会怎样？"],
+          ["The coral turns white and can die", "珊瑚变白，可能死亡"],
+          [
+            ["The coral grows faster", "珊瑚长得更快"],
+            ["The fish change color", "鱼会变色"],
+          ],
+          ['"When the sea gets too warm, the coral turns white and can die."', "海水太热时，珊瑚会变白，并可能死去。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-nature-hot-days-and-cold-nights-in-the-desert",
+      title: ["Hot Days and Cold Nights in the Desert", "沙漠里的热昼冷夜"],
+      body: `Most people think deserts are always hot. But a desert is a place where very little rain falls. Some deserts are very cold. In fact, the biggest desert in the world is Antarctica!
+
+Hot deserts, like the Sahara in Africa and the Taklamakan in the north-west of China, have a surprising secret: they can be very cold at night. In the Sahara, it can be more than forty degrees during the day and close to zero at night.
+
+Why does this happen? The answer is water. In most places, there is water in the air and clouds in the sky. They act like a blanket. During the day, they stop some heat from the sun from reaching the ground. At night, they keep the heat in.
+
+But in a desert, the air is very dry, and there are almost no clouds. So in the day, the sun makes the sand and rocks very hot. At night, nothing holds the heat in, and it goes quickly back into the sky.
+
+Many animals hide under the ground during the hot day and come out at night. People who live in deserts often wear long, loose clothes. These protect them from the sun in the day and keep them warm at night.`,
+      names: ["Antarctica", "Sahara", "Africa", "Taklamakan"],
+      glossed: ["north-west", "surprising", "secret", "blanket", "loose"],
+      questions: [
+        [
+          ["What is a desert?", "什么是沙漠？"],
+          ["A place where very little rain falls", "降雨很少的地方"],
+          [
+            ["A place that is always hot", "总是很热的地方"],
+            ["A place with many trees", "有很多树的地方"],
+          ],
+          ['"A desert is a place where very little rain falls."', "沙漠是降雨极少的地方。"],
+        ],
+        [
+          ["Why do deserts get cold at night?", "沙漠夜里为什么会变冷？"],
+          ["There are no clouds or water in the air to keep the heat in", "没有云和空气中的水分保住热量"],
+          [
+            ["The sand is always cold", "沙子总是冷的"],
+            ["The wind comes from the sea", "风从海上吹来"],
+          ],
+          ['"At night, nothing holds the heat in, and it goes quickly back into the sky."', "夜里没有东西保住热量，热量很快散回天空。"],
+        ],
+        [
+          ["Why do people in deserts wear long, loose clothes?", "沙漠里的人为什么穿宽松的长衣服？"],
+          ["They protect them from the sun and keep them warm at night", "白天防晒，晚上保暖"],
+          [
+            ["They are cheaper", "它们更便宜"],
+            ["They help them run faster", "帮他们跑得更快"],
+          ],
+          ['"These protect them from the sun in the day and keep them warm at night."', "这些衣服白天能防晒，晚上能保暖。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -1160,5 +1160,105 @@ Finally, before you buy a new phone, ask yourself: do I really need it?`,
         ],
       ],
     }),
+    passage({
+      id: "a2-tech-the-internet-under-the-sea",
+      title: ["The Internet Under the Sea", "海底的互联网"],
+      body: `When you send a message to a friend in another country, how does it get there? Many people think it goes through space, by satellite. But in fact, almost all of it travels under the sea.
+
+On the floor of the oceans, there are long cables that connect the countries of the world. There are more than five hundred of them, and together they are more than one million kilometers long. That is long enough to go around the Earth twenty-five times!
+
+These cables are about as thick as a garden hose. Inside, there are very thin glass lines. Your message travels through them as light, very, very fast. A message can go from China to America in less than a tenth of a second.
+
+Special ships put the cables on the sea floor. In deep water, the cables just lie on the bottom. Near the coast, they are put under the sand, so ships and boats do not hurt them.
+
+Sometimes, cables break. Earthquakes, ships and even sharks have damaged them! When this happens, a special ship goes out to find and fix the broken part.
+
+The first cable under the sea for messages was laid in 1850, between England and France. Today, these cables carry almost everything we do online.`,
+      names: ["Earth", "England", "France"],
+      glossed: ["satellite", "cables", "cable", "connect", "hose", "coast", "sharks", "damaged", "laid"],
+      questions: [
+        [
+          ["How do most international messages travel?", "大多数国际信息是怎样传输的？"],
+          ["Through cables under the sea", "通过海底电缆"],
+          [
+            ["By satellite in space", "通过太空中的卫星"],
+            ["By plane", "通过飞机"],
+          ],
+          ['"But in fact, almost all of it travels under the sea."', "但事实上，几乎所有信息都是通过海底传输的。"],
+        ],
+        [
+          ["How thick are the cables?", "电缆有多粗？"],
+          ["About as thick as a garden hose", "和花园浇水管差不多粗"],
+          [
+            ["As thick as a tree", "和树一样粗"],
+            ["As thin as a hair", "和头发一样细"],
+          ],
+          ['"These cables are about as thick as a garden hose."', "这些电缆和花园浇水管差不多粗。"],
+        ],
+        [
+          ["Why are cables put under the sand near the coast?", "为什么近岸的电缆要埋在沙子里？"],
+          ["So ships and boats do not hurt them", "免得被船只损坏"],
+          [
+            ["So fish can live on them", "让鱼住在上面"],
+            ["So they stay warm", "让它们保暖"],
+          ],
+          [
+            '"Near the coast, they are put under the sand, so ships and boats do not hurt them."',
+            "在近岸处，电缆埋在沙子里，这样船只和渔船就不会损坏它们。",
+          ],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-tech-cars-that-drive-themselves",
+      title: ["Cars That Drive Themselves", "自动驾驶汽车"],
+      body: `Think about this. You get into a car and tell it where to go. Then you read a book while it drives. This is not a dream any more. In some cities in China and America, taxis with no driver already carry people.
+
+How can a car drive itself? It uses many cameras and other special parts that "see" everything around it: other cars, people, bikes, traffic lights and signs. A computer in the car looks at all of this many times a second. Then it decides when to go, stop, turn or slow down.
+
+People who make these cars say they can be safer than human drivers. Computers do not get tired, they do not look at their phones, and they do not drink and drive. Most car accidents happen because of human mistakes.
+
+But there are still problems. Heavy rain, snow and fog can make it hard for the cameras to see. Busy roads with lots of people are hard too. And if there is an accident, who must pay: the passenger or the company?
+
+There are also questions about jobs. Millions of people work as drivers of taxis, buses and trucks.
+
+Many people think these cars will be common one day. But it will take many years.`,
+      glossed: ["human", "accidents"],
+      questions: [
+        [
+          ["Where are taxis with no driver already working?", "无人驾驶出租车已经在哪里运营？"],
+          ["In some cities in China and America", "在中国和美国的一些城市"],
+          [
+            ["Only in films", "只在电影里"],
+            ["In every city in the world", "在世界上每座城市"],
+          ],
+          [
+            '"In some cities in China and America, taxis with no driver already carry people."',
+            "在中国和美国的一些城市，无人驾驶出租车已经在载客了。",
+          ],
+        ],
+        [
+          ["Why might computers be safer than human drivers?", "为什么电脑可能比人类司机更安全？"],
+          ["They do not get tired or look at phones", "它们不会疲劳，也不会看手机"],
+          [
+            ["They drive very fast", "它们开得很快"],
+            ["They never need power", "它们从不需要电"],
+          ],
+          [
+            '"Computers do not get tired, they do not look at their phones, and they do not drink and drive."',
+            "电脑不会累，不会看手机，也不会酒驾。",
+          ],
+        ],
+        [
+          ["What can make it hard for the cameras to see?", "什么会让摄像头难以看清？"],
+          ["Heavy rain, snow and fog", "大雨、大雪和雾"],
+          [
+            ["Bright sunny days", "明亮的晴天"],
+            ["Traffic lights", "红绿灯"],
+          ],
+          ['"Heavy rain, snow and fog can make it hard for the cameras to see."', "大雨、大雪和雾会让摄像头难以看清。"],
+        ],
+      ],
+    }),
   ],
 };

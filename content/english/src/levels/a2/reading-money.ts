@@ -1128,5 +1128,105 @@ Next month, the five friends plan to eat together again. This time, they will de
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-power-bill-challenge",
+      title: ["The Power Bill Challenge", "电费挑战"],
+      body: `In January, the power bill for the Ma family was very high: six hundred yuan for one month. Mr. Ma was shocked. "We need to use less power," he said. "If the bill is lower next month, I will give the money we save to you children."
+
+His children, Ma Jun and Ma Li, were excited. They made a plan and looked for ways to save power.
+
+First, they turned off lights when they left a room. Ma Li made small signs for every door: "Lights off!" Second, they turned off the TV, the computer and the game box at the wall at night, not only with the button. Machines still use power when they are on standby. Third, they put on warmer clothes at home and set the heating two degrees lower.
+
+They also stopped leaving the fridge door open, took shorter hot showers and only used the washing machine when it was full.
+
+In February, the bill came. It was four hundred and fifty yuan. They had saved one hundred and fifty yuan! Mr. Ma kept his promise and gave the money to the children.
+
+"Using less power is good for our money," said Ma Jun. "And it is good for the planet too."`,
+      names: ["Ma", "Jun", "Li"],
+      glossed: ["yuan", "shocked", "standby", "heating", "showers"],
+      questions: [
+        [
+          ["What did Mr. Ma promise the children?", "马先生答应了孩子们什么？"],
+          ["To give them the money they saved", "把省下的钱给他们"],
+          [
+            ["To buy them a new TV", "给他们买新电视"],
+            ["To take them on holiday", "带他们去度假"],
+          ],
+          [
+            '"If the bill is lower next month, I will give the money we save to you children."',
+            "如果下个月电费降低了，我就把省下的钱给你们。",
+          ],
+        ],
+        [
+          ["Why should you turn off machines at the wall?", "为什么要在插座处关掉电器？"],
+          ["They still use power on standby", "待机时它们仍在用电"],
+          [
+            ["The button is broken", "按钮坏了"],
+            ["The wall gets too hot", "墙会变得太热"],
+          ],
+          ['"Machines still use power when they are on standby."', "电器待机时仍在用电。"],
+        ],
+        [
+          ["How much did the family save?", "这家人省了多少钱？"],
+          ["One hundred and fifty yuan", "一百五十元"],
+          [
+            ["Six hundred yuan", "六百元"],
+            ["Four hundred and fifty yuan", "四百五十元"],
+          ],
+          ['"They had saved one hundred and fifty yuan!"', "他们省下了一百五十元！"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-money-how-savings-grow",
+      title: ["How Savings Grow", "存款怎样增长"],
+      body: `When Leo was ten, his grandfather gave him one thousand yuan for his birthday. "Do not spend it," said Grandpa. "Put it in the bank, and watch it grow."
+
+"How can money grow? It is not a plant!"
+
+So Grandpa explained. When you put money in a bank, the bank uses it. It lends the money to other people, for example to buy a house or start a business. Those people pay the bank extra for using the money. The bank then pays you a small part of that extra. This is called interest.
+
+"Let us say the bank pays three percent a year," said Grandpa. "After one year, you have one thousand and thirty yuan. The next year, you get three percent of one thousand and thirty, not just of one thousand. So your interest also earns interest. That makes your money grow faster and faster over time."
+
+Grandpa showed Leo on paper. If he kept the money in the bank for twenty years at three percent, it would become about one thousand eight hundred yuan, without him doing anything.
+
+"The secret is time," said Grandpa. "The earlier you start saving, the more your money can grow."
+
+Leo decided to put half of his pocket money in the bank every month too.`,
+      names: ["Leo"],
+      glossed: ["yuan", "lends", "business", "extra", "interest", "percent", "earns", "secret"],
+      questions: [
+        [
+          ["What did Grandpa tell Leo to do with the money?", "爷爷让利奥怎样处理这笔钱？"],
+          ["Put it in the bank", "存进银行"],
+          [
+            ["Spend it on toys", "买玩具"],
+            ["Give it to his friends", "送给朋友"],
+          ],
+          ['"Put it in the bank, and watch it grow."', "把它存进银行，看着它增长。"],
+        ],
+        [
+          ["What is interest?", "什么是利息？"],
+          ["The money the bank pays you for using your money", "银行因使用你的钱而付给你的钱"],
+          [
+            ["Money you pay for a house", "你买房付的钱"],
+            ["A kind of plant", "一种植物"],
+          ],
+          [
+            '"The bank then pays you a small part of that extra. This is called interest."',
+            "然后银行把其中一小部分额外的钱付给你，这就叫利息。",
+          ],
+        ],
+        [
+          ["What is the secret of saving, according to Grandpa?", "爷爷说存钱的秘诀是什么？"],
+          ["Time", "时间"],
+          [
+            ["Luck", "运气"],
+            ["A big bank", "一家大银行"],
+          ],
+          ['"The secret is time," said Grandpa.', "爷爷说：“秘诀是时间。”"],
+        ],
+      ],
+    }),
   ],
 };

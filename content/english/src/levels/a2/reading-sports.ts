@@ -1122,5 +1122,101 @@ You do not need to eat like an Olympic athlete. But if you play sports, eat well
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-swimming-at-sixty",
+      title: ["Swimming at Sixty", "六十岁学游泳"],
+      body: `My grandmother, Wang Hua, was sixty years old when she learned to swim. When she was young, there was no pool in her village, and the river was too dangerous. So she never learned. For many years, she was afraid of deep water.
+
+Last year, her doctor told her that she needed more exercise for her back. "Swimming is perfect," he said. "It is easy on the body." Grandma was nervous, but she decided to try.
+
+She joined a class for adults at the pool near our home. The teacher, a young man called Mr. Deng, was very patient. On the first day, Grandma only stood in the water and held the side. On the second day, she put her face in the water and blew bubbles. Everyone cheered.
+
+Step by step, she learned to float, then to kick, and then to move her arms. It took her three months to swim from one side of the pool to the other. When she did it, she cried, and so did I.
+
+Now Grandma swims three times a week. Her back feels much better, and she has made new friends at the pool.
+
+"It is never too late to learn something new," she tells me. "The only thing you need is to start."`,
+      names: ["Wang", "Hua", "Deng"],
+      glossed: ["adults", "bubbles", "float"],
+      questions: [
+        [
+          ["Why did Grandma never learn to swim when she was young?", "奶奶年轻时为什么没学游泳？"],
+          ["There was no pool, and the river was too dangerous", "没有游泳池，河又太危险"],
+          [
+            ["She did not like water", "她不喜欢水"],
+            ["She was too busy at school", "她上学太忙"],
+          ],
+          [
+            '"When she was young, there was no pool in her village, and the river was too dangerous."',
+            "她年轻时，村里没有游泳池，河又太危险。",
+          ],
+        ],
+        [
+          ["Why did her doctor tell her to swim?", "医生为什么让她游泳？"],
+          ["She needed more exercise for her back", "她的背需要更多锻炼"],
+          [
+            ["She wanted to win a race", "她想赢一场比赛"],
+            ["She wanted to be a teacher", "她想当老师"],
+          ],
+          ['"Her doctor told her that she needed more exercise for her back."', "医生告诉她，她的背需要更多锻炼。"],
+        ],
+        [
+          ["How long did it take her to swim across the pool?", "她用了多久才能游过整个泳池？"],
+          ["Three months", "三个月"],
+          [
+            ["Three days", "三天"],
+            ["Three years", "三年"],
+          ],
+          ['"It took her three months to swim from one side of the pool to the other."', "她花了三个月才能从泳池一边游到另一边。"],
+        ],
+      ],
+    }),
+    passage({
+      id: "a2-sports-the-long-race",
+      title: ["The Long Race", "长跑比赛"],
+      body: `The marathon is one of the hardest races in the world. Runners must run 42.195 kilometers.
+
+The name comes from an old Greek story. About two and a half thousand years ago, there was a big battle near a town called Marathon. After the battle, a man ran all the way to Athens to tell people the good news. When he arrived, he said, "We won!" and then he fell down and died. Historians are not sure that this story is true, but it is very famous.
+
+The first modern marathon was at the Olympic Games in Athens in 1896. At first, the distance was about forty kilometers. Then, at the 1908 Olympics in London, the race was made a little longer, so it could finish in front of the royal family. Later, this became the official distance.
+
+Today, there are marathons in hundreds of cities. In some big cities, like Beijing, Shanghai, London and New York, many thousands of people run every year. The best runners finish in about two hours. Most people take four or five hours.
+
+Many people train for months for their first marathon. For them, the goal is not to win. It is just to finish.`,
+      names: ["Marathon", "Greek", "Athens", "London", "Beijing", "Shanghai", "New", "York"],
+      glossed: ["marathon", "marathons", "runners", "distance", "battle", "historians", "royal", "official"],
+      questions: [
+        [
+          ["How long is a marathon?", "马拉松有多长？"],
+          ["42.195 kilometers", "42.195公里"],
+          [
+            ["4.2 kilometers", "4.2公里"],
+            ["100 kilometers", "100公里"],
+          ],
+          ['"Runners must run 42.195 kilometers."', "选手必须跑42.195公里。"],
+        ],
+        [
+          ["Why was the race made longer in 1908?", "1908年比赛为什么加长了？"],
+          ["So it could finish in front of the royal family", "好让终点在王室成员面前"],
+          [
+            ["The runners asked for it", "选手们要求的"],
+            ["The road was too short", "路太短了"],
+          ],
+          [
+            '"The race was made a little longer, so it could finish in front of the royal family."',
+            "比赛稍微加长了，好在王室成员面前结束。",
+          ],
+        ],
+        [
+          ["What is the goal for many people in their first marathon?", "许多人跑第一个马拉松的目标是什么？"],
+          ["Just to finish", "只是跑完"],
+          [
+            ["To win a prize", "赢得奖品"],
+            ["To finish in two hours", "两小时内跑完"],
+          ],
+          ['"For them, the goal is not to win. It is just to finish."', "对他们来说，目标不是获胜，而只是跑完。"],
+        ],
+      ],
+    }),
   ],
 };
