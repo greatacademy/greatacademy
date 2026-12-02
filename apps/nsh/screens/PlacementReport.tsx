@@ -46,14 +46,15 @@ function useCourseTitle() {
 /**
  * PlacementReport sums up a course's diagnostic: how much is known, the foundations
  * to fill in, when the course may be finished, and the course recommended. Whoever
- * chooses the course keeps it or takes the recommended one.
+ * chooses the course keeps it or takes the recommended one. A learner who does not choose their course does not see it,
+ * as on the web.
  */
 export function PlacementReport(props: { dash: GetDashboardResponse; learnerId?: string; onAnswered: () => void }) {
   const title = useCourseTitle();
   const choice = useCourseChoice(props.learnerId, props.onAnswered);
   const date = (xpPerDay: number) => dayText(new Date(Date.now() + Math.ceil(props.dash.remainingXp / xpPerDay) * DAY), language());
   return (
-    <If when={props.dash.report}>
+    <If when={props.dash.canDecide ? props.dash.report : undefined}>
       {(r) => (
         <Card>
           <Text style={{ color: colors().ink, fontSize: 17, fontWeight: "600" }}>{m().reportTitle}</Text>
@@ -72,20 +73,18 @@ export function PlacementReport(props: { dash: GetDashboardResponse; learnerId?:
           <If when={choice.error()}>
             <ErrorNote message={choice.error()} />
           </If>
-          <If when={props.dash.canDecide} else={<Muted>{m().reportAskGuardian}</Muted>}>
-            <If when={r().recommended}>
-              <Action
-                label={m().reportSwitch(title(r().recommended))}
-                disabled={choice.busy()}
-                onPress={() => void choice.choose(r().recommended)}
-              />
-            </If>
-            <If
-              when={r().recommended}
-              else={<Action label={m().reportOk} disabled={choice.busy()} onPress={() => void choice.keep(props.dash.courseId)} />}
-            >
-              <Quiet label={m().reportKeep} disabled={choice.busy()} onPress={() => void choice.keep(props.dash.courseId)} />
-            </If>
+          <If when={r().recommended}>
+            <Action
+              label={m().reportSwitch(title(r().recommended))}
+              disabled={choice.busy()}
+              onPress={() => void choice.choose(r().recommended)}
+            />
+          </If>
+          <If
+            when={r().recommended}
+            else={<Action label={m().reportOk} disabled={choice.busy()} onPress={() => void choice.keep(props.dash.courseId)} />}
+          >
+            <Quiet label={m().reportKeep} disabled={choice.busy()} onPress={() => void choice.keep(props.dash.courseId)} />
           </If>
         </Card>
       )}

@@ -488,7 +488,6 @@ const messages = {
     reportSwitch: (title: string) => `Switch to ${title}`,
     reportKeep: "Keep this course",
     reportOk: "Start learning",
-    reportAskGuardian: "Your guardian sees this report and may change your course.",
     earlierTitle: "New to the subject?",
     earlierBody: (n: number, title: string) =>
       `This course also needs ${n} topics of earlier courses. The diagnostic finds the ones already known so they are skipped; without it, all of them are taught first. To start from the beginning, ${title} is the better place.`,
@@ -1054,7 +1053,6 @@ const messages = {
     reportSwitch: (title: string) => `换到「${title}」`,
     reportKeep: "保留这门课",
     reportOk: "开始学习",
-    reportAskGuardian: "监护人会看到这份报告，并可能为你换课。",
     earlierTitle: "刚开始学这个科目？",
     earlierBody: (n: number, title: string) =>
       `这门课还需要前面课程的 ${n} 个知识点。诊断会找出已经掌握的，把它们跳过；不做诊断的话，这些都要先学一遍。如果从零开始，「${title}」是更好的起点。`,

@@ -34,14 +34,15 @@ function useCourseChoice(learnerId?: string) {
 /**
  * PlacementReport sums up a course's diagnostic: how much is known, the foundations
  * to fill in, when the course may be finished, and the course recommended. Whoever
- * chooses the course keeps it or takes the recommended one.
+ * chooses the course keeps it or takes the recommended one. A learner who does not choose their course does not see it:
+ * nothing on it is theirs to do, and it would stay until their guardian answers it.
  */
 export function PlacementReport({ d, learnerId }: { d: GetDashboardResponse; learnerId?: string }) {
   const { m, locale } = useI18n();
   const title = useCourseTitle();
   const { choose, keep, busy, failed } = useCourseChoice(learnerId);
   const r = d.report;
-  if (!r) return null;
+  if (!r || !d.canDecide) return null;
   const advice = r.recommended ? (r.earlier ? m.reportEarlier : m.reportLater)(title(r.recommended)) : m.reportStay;
   return (
     <Card className="space-y-4 border-accent/40">
@@ -69,20 +70,16 @@ export function PlacementReport({ d, learnerId }: { d: GetDashboardResponse; lea
       )}
       <p className="font-medium">{advice}</p>
       {failed && <ErrorNote message={m.error} />}
-      {d.canDecide ? (
-        <div className="flex flex-wrap gap-3">
-          {r.recommended && (
-            <Button onClick={() => choose.mutate(r.recommended)} disabled={busy}>
-              {m.reportSwitch(title(r.recommended))}
-            </Button>
-          )}
-          <Button variant={r.recommended ? "secondary" : "primary"} onClick={() => keep.mutate(d.courseId)} disabled={busy}>
-            {r.recommended ? m.reportKeep : m.reportOk}
+      <div className="flex flex-wrap gap-3">
+        {r.recommended && (
+          <Button onClick={() => choose.mutate(r.recommended)} disabled={busy}>
+            {m.reportSwitch(title(r.recommended))}
           </Button>
-        </div>
-      ) : (
-        <p className="text-sm text-muted">{m.reportAskGuardian}</p>
-      )}
+        )}
+        <Button variant={r.recommended ? "secondary" : "primary"} onClick={() => keep.mutate(d.courseId)} disabled={busy}>
+          {r.recommended ? m.reportKeep : m.reportOk}
+        </Button>
+      </div>
     </Card>
   );
 }
