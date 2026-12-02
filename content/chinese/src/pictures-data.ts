@@ -3749,6 +3749,14 @@ export const notDrawn: readonly string[] = [
   "辐",
   "域",
   "驱",
+  "航天",
+  "轨道",
+  "遥远",
+  "探测器",
+  "登月",
+  "控制",
+  "自动",
+  "驱动",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
