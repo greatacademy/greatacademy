@@ -60,7 +60,7 @@ export function writtenCharactersTopic(level: number): TopicDef {
     // The latest word of the levels that holds the character, and the latest whose sentence holds it nowhere else.
     const holding = words.filter((w) => w.word !== char && w.word.includes(char) && count(w.word, char) === 1);
     const word = holding.at(-1);
-    if (word) inWords.push(wordTask(char, syllableOf(word, char), { text: word.word, reading: syllableOf(word, char) }));
+    if (word) inWords.push(wordTask(char, { text: word.word, reading: syllableOf(word, char) }));
     const said = words.filter(
       (w) => w.word.includes(char) && count(w.word, char) === 1 && w.sentence.includes(GAP) && count(w.sentence, char) === 0,
     );

@@ -17,6 +17,22 @@ describe("writing characters", () => {
     );
   });
 
+  it("shows a character's reading in the word it is traced in, such as mò in 沉没", () => {
+    let wrong = 0;
+    let shown = "";
+    for (const g of handwritingByGrade)
+      for (const b of g.batches)
+        for (let seed = 0; seed < b.entries.length * 3; seed++) {
+          const e = b.entries[seed % b.entries.length]!;
+          const word = e.words[Math.floor(seed / b.entries.length)]!;
+          const prompt = b.topic.knowledgePoints[0]!.generate(createRng(seed)).prompt["zh-CN"];
+          if (!prompt.includes(`“${e.char}”（${word.reading}）`)) wrong++;
+          if (e.char === "没" && word.text === "沉没") shown = prompt;
+        }
+    expect(wrong).toBe(0);
+    expect(shown).toContain("“没”（mò）");
+  });
+
   it.each([
     ["traced", TOLERANCE],
     ["from memory", MEMORY_TOLERANCE],

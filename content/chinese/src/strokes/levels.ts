@@ -149,7 +149,7 @@ function tasksOf(c: LevelOneCharacter, level: number): readonly HandTask[] {
     .slice(0, TASKS)
     .map((w) => w.word);
   return [
-    ...words.map((w) => wordTask(c.char, readingIn(w, c.char), { text: w.word, reading: readingIn(w, c.char) })),
+    ...words.map((w) => wordTask(c.char, { text: w.word, reading: readingIn(w, c.char) })),
     ...Array.from({ length: TASKS - words.length }, (_, k) => fillTask(c, k)),
   ];
 }

@@ -146,8 +146,12 @@ export function handSteps(find: Text, char: string, back: Text): Text {
 /** gap shows a word with the character to write as its pinyin. */
 export const gap = (w: CharacterWord, char: string): string => w.text.replaceAll(char, `（${w.reading}）`);
 
-/** wordTask writes a character in one of its words: traced in it, or written where the word shows its pinyin. */
-export function wordTask(char: string, reading: string, word: CharacterWord): HandTask {
+/**
+ * wordTask writes a character in one of its words: traced in it, or written where the word shows its pinyin. The reading
+ * shown is the character's in that word, word.reading, such as mò in 沉没, not its usual one.
+ */
+export function wordTask(char: string, word: CharacterWord): HandTask {
+  const reading = word.reading;
   return {
     char,
     cue: t(`in ${word.text}`, `在“${word.text}”里`),

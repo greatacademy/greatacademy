@@ -42,7 +42,7 @@ const listed = (entries: readonly CharacterEntry[]): string =>
 
 /** nativeTasks are the writing tasks of a batch of native characters, character by character within each round of words. */
 const nativeTasks = (entries: readonly CharacterEntry[]) =>
-  ([0, 1, 2] as const).flatMap((r) => entries.map((e) => wordTask(e.char, e.reading, e.words[r])));
+  ([0, 1, 2] as const).flatMap((r) => entries.map((e) => wordTask(e.char, e.words[r])));
 
 /** nativeTopic builds the writing topic of a batch of native characters, each written in each of its three words. */
 function nativeTopic(id: string, title: TopicDef["title"], entries: readonly CharacterEntry[], prerequisites: readonly string[]): TopicDef {
