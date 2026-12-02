@@ -416,5 +416,53 @@ Still, the world needs more food every year, and machines will probably be an im
         ],
       ],
     }),
+    passage({
+      id: "a2-technology-a-video-call-from-canada",
+      title: ["A Video Call from Canada", "来自加拿大的视频通话"],
+      body: `Sun Hao has an older brother called Kai. Last year, Kai went to study at a university in Canada. Canada is very far from China, and the time there is different. When it is evening in China, it is early morning where Kai lives.
+
+The family misses him a lot, so every Saturday evening they have a video call. Their mom puts the tablet on the table, and everyone sits in front of it. Kai is usually still in bed, with his hair in a mess. They all laugh at him.
+
+During the call, Kai tells them about his classes and his new friends. Hao tells him about his school and shows him his new bike.
+
+Sometimes the internet is slow. Then the picture stops, and Kai looks like a statue with his mouth open. Everyone waits until it starts again.
+
+Grandpa does not understand computers, but he loves these calls. He always sits very close to the screen and speaks very loudly, as if Kai cannot hear him. "You can use your normal voice, Grandpa," Hao tells him. "Kai is far away, but the tablet is not."
+
+At the end of every call, they all wave goodbye. It is not the same as a real hug, but it helps a lot.`,
+      names: ["Sun", "Hao", "Kai"],
+      questions: [
+        [
+          ["Why is Kai usually still in bed during the call?", "视频通话时凯为什么通常还在床上？"],
+          ["It is early morning where he lives", "他那里是清晨"],
+          [
+            ["He is ill and cannot get up", "他病了起不来"],
+            ["He studies all night", "他整夜学习"],
+          ],
+          ['"When it is evening in China, it is early morning where Kai lives."', "中国是晚上时，凯那里是清晨。"],
+        ],
+        [
+          ["What happens when the internet is slow?", "网速慢的时候会怎样？"],
+          ["The picture stops and everyone waits", "画面卡住，大家都等着"],
+          [
+            ["Kai sends them a message instead", "凯改发消息给他们"],
+            ["Grandpa turns off the tablet", "爷爷把平板关掉"],
+          ],
+          [
+            '"Then the picture stops, and Kai looks like a statue ... Everyone waits until it starts again."',
+            "画面停住，凯看上去像一座雕像……大家等到它恢复。",
+          ],
+        ],
+        [
+          ["Why does Hao tell Grandpa to use his normal voice?", "浩为什么让爷爷用平常的声音说话？"],
+          ["Grandpa speaks too loudly, but Kai can hear him well", "爷爷说话太大声，其实凯听得很清楚"],
+          [
+            ["Grandpa speaks too quietly for Kai to hear", "爷爷声音太小，凯听不见"],
+            ["The tablet does not work when people shout", "人一喊平板就不工作了"],
+          ],
+          ['"He ... speaks very loudly, as if Kai cannot hear him."', "他说话很大声，好像凯听不见似的。"],
+        ],
+      ],
+    }),
   ],
 };

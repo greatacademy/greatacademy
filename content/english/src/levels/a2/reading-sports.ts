@@ -403,5 +403,51 @@ Coach Anna`,
         ],
       ],
     }),
+    passage({
+      id: "a2-sports-learning-to-swim",
+      title: ["Learning to Swim", "学游泳"],
+      body: `When Anna was nine, she still could not swim. Most of her friends could, so she felt embarrassed. At the pool, she always stayed in the part where the water was not deep, and she never put her face in the water.
+
+One summer, her mom found a swimming class at the sports center. The teacher was a young man called Mr. Hill. On the first day, he did not ask anyone to swim. Instead, he asked them to hold the side of the pool and blow into the water. "Make lots of noise," he said. Anna laughed. It was easy.
+
+Every lesson, they learned one new skill. First, they learned to put their faces in the water. Then they learned to lie on top of the water with their arms open. After that, they learned to kick their legs.
+
+After four weeks, the class had a small test. Each child had to swim from one side of the pool to the other. Anna was nervous. Her arms felt heavy, and she drank some water by mistake. But she did not stop. When she touched the other side, everyone cheered.
+
+Now Anna is eleven, and she swims twice a week. "The hardest part was not the swimming," she says. "It was starting to try."`,
+      names: ["Anna", "Hill"],
+      questions: [
+        [
+          ["How did Anna feel because she could not swim?", "安娜因为不会游泳有什么感受？"],
+          ["Embarrassed", "难为情"],
+          [
+            ["Excited", "兴奋"],
+            ["Angry", "生气"],
+          ],
+          ['"Most of her friends could, so she felt embarrassed."', "她的大多数朋友都会游泳，所以她觉得难为情。"],
+        ],
+        [
+          ["What did Mr. Hill ask the children to do on the first day?", "第一天希尔老师让孩子们做什么？"],
+          ["Hold the side of the pool and blow into the water", "扶着泳池边往水里吹气"],
+          [
+            ["Swim from one side of the pool to the other", "从泳池一边游到另一边"],
+            ["Jump into the deep part of the pool", "跳进泳池的深水区"],
+          ],
+          ['"He asked them to hold the side of the pool and blow into the water."', "他让他们扶着泳池边往水里吹气。"],
+        ],
+        [
+          ["What happened during the test?", "测试时发生了什么？"],
+          ["Anna drank some water but kept swimming to the other side", "安娜呛了些水，但坚持游到了对面"],
+          [
+            ["Anna stopped in the middle and held the side", "安娜游到一半停下来扶住池边"],
+            ["Mr. Hill had to help Anna finish", "希尔老师不得不帮安娜游完"],
+          ],
+          [
+            '"She drank some water by mistake. But she did not stop. When she touched the other side, everyone cheered."',
+            "她不小心喝了些水，但没有停下来。她碰到对面时，大家都欢呼起来。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

@@ -391,5 +391,51 @@ So what should young people do? Scientists say: learn to work with other people,
         ],
       ],
     }),
+    passage({
+      id: "a2-jobs-a-day-with-a-nurse",
+      title: ["A Day with a Nurse", "护士的一天"],
+      body: `Zhang Li is a nurse at a hospital for children. Her day starts at seven in the morning, when she meets the nurses from the night team. They tell her about each patient: who slept well, who had a fever, and who needs special care.
+
+Then she visits her patients. She checks their temperature and gives them their medicine. Many of the children are scared, so she always smiles and talks to them first. Sometimes she tells a joke. "When a child laughs, the pain often feels smaller," she says.
+
+A nurse also writes a lot. After she does anything for a patient, Zhang Li must write it down. The doctors read her notes before they decide what to do next.
+
+The job is not easy. She is on her feet for most of the day, and she often has no time for lunch. Some days are sad, when a child is very ill. But other days are wonderful. Last week, a girl who had been in the hospital for two months finally went home. Before she left, she gave Zhang Li a picture she had drawn.
+
+"That picture is on my fridge now," Zhang Li says. "It reminds me why I do this job."`,
+      names: ["Zhang", "Li"],
+      questions: [
+        [
+          ["What does Zhang Li do at the start of her day?", "张丽一天开始时做什么？"],
+          ["She meets the night nurses and hears about each patient", "她和夜班护士见面，了解每位病人的情况"],
+          [
+            ["She gives every child a funny video", "她给每个孩子放搞笑视频"],
+            ["She reads the notes of the doctors", "她看医生写的记录"],
+          ],
+          [
+            '"Her day starts at seven in the morning, when she meets the nurses from the night team. They tell her about each patient."',
+            "她早上七点开始工作，和夜班护士见面，她们告诉她每位病人的情况。",
+          ],
+        ],
+        [
+          ["Why does Zhang Li tell jokes to the children?", "张丽为什么给孩子们讲笑话？"],
+          ["Laughing makes the pain feel smaller", "笑能让疼痛感觉轻一些"],
+          [
+            ["The doctors ask her to do it", "医生要求她这样做"],
+            ["She wants to become a famous actor", "她想成为有名的演员"],
+          ],
+          ['"When a child laughs, the pain often feels smaller."', "孩子笑的时候，疼痛往往感觉轻一些。"],
+        ],
+        [
+          ["Why are the notes of a nurse important?", "护士的记录为什么重要？"],
+          ["The doctors read them before they decide what to do", "医生在做决定前要看这些记录"],
+          [
+            ["The parents need them to pay the hospital", "家长要靠它们付医院的费用"],
+            ["The children read them before bed", "孩子们睡前要读它们"],
+          ],
+          ['"The doctors read her notes before they decide what to do next."', "医生在决定下一步怎么做之前会看她的记录。"],
+        ],
+      ],
+    }),
   ],
 };

@@ -408,5 +408,53 @@ Mr. Brown hugged his old friend for a long time. Then George gave him a gift: a 
         ],
       ],
     }),
+    passage({
+      id: "a2-festivals-the-dragon-boat-festival",
+      title: ["The Dragon Boat Festival", "端午节"],
+      body: `The Dragon Boat Festival is one of the oldest festivals in China. It comes on the fifth day of the fifth month of the traditional Chinese calendar, usually in June.
+
+Many people say that the festival began with a famous poet called Qu Yuan, who lived more than two thousand years ago. He loved his country, but the king did not listen to him. In the end, he was very sad, and he jumped into a river and died. The local people loved him. They went out in boats to look for him. They also threw rice into the water, so the fish would eat the rice and not his body.
+
+Today, the festival has two famous traditions. The first is dragon boat races. A dragon boat is long and narrow, with a dragon head at the front. Twenty or more people sit in two rows. They all work together to push the boat through the water, while one person beats a big drum.
+
+The second tradition is eating zongzi. Zongzi are rice dumplings wrapped in bamboo leaves. Some have meat inside, and some have sweet beans. Families often make them together at home a few days before the festival. Making them is not easy, but eating them is a lot of fun.`,
+      names: ["Qu", "Yuan"],
+      glossed: ["zongzi"],
+      questions: [
+        [
+          ["When is the Dragon Boat Festival?", "端午节在什么时候？"],
+          ["On the fifth day of the fifth month of the Chinese calendar", "农历五月初五"],
+          [
+            ["On the first day of the first month of the Chinese calendar", "农历正月初一"],
+            ["On the fifteenth day of the eighth month", "八月十五"],
+          ],
+          ['"It comes on the fifth day of the fifth month of the traditional Chinese calendar."', "它在传统农历的五月初五。"],
+        ],
+        [
+          ["Why did the local people throw rice into the river?", "当地人为什么往河里扔米？"],
+          ["So the fish would eat the rice and not Qu Yuan's body", "让鱼吃米，而不去吃屈原的身体"],
+          [
+            ["To feed the dragon that lived in the river", "喂河里的龙"],
+            ["To make the river water clean", "让河水变干净"],
+          ],
+          [
+            '"They also threw rice into the water, so the fish would eat the rice and not his body."',
+            "他们还往水里扔米，让鱼吃米而不吃他的身体。",
+          ],
+        ],
+        [
+          ["What does one person in a dragon boat do?", "龙舟上有一个人做什么？"],
+          ["Beats a big drum", "敲大鼓"],
+          [
+            ["Sells zongzi to the crowd", "向人群卖粽子"],
+            ["Swims next to the boat", "在船旁边游泳"],
+          ],
+          [
+            '"They all work together to push the boat through the water, while one person beats a big drum."',
+            "大家一起合力推船前进，同时有一个人敲大鼓。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

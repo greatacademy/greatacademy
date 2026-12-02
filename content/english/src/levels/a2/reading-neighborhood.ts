@@ -414,5 +414,56 @@ Ana and Luis Ortiz`,
         ],
       ],
     }),
+    passage({
+      id: "a2-neighborhood-where-is-lucky",
+      title: ["Where Is Lucky?", "“幸运”在哪里？"],
+      body: `On Monday morning, Lin Tao saw a notice on the wall next to the bus stop. It had a photo of a white cat with one black ear. "Lost cat," it said. "Her name is Lucky. She is very shy. Please call Mrs. Wang."
+
+Lin Tao read the notice twice. He felt sorry for Mrs. Wang. She was an old woman who lived alone on the third floor of his building.
+
+After school, he walked around the neighborhood and looked for the cat. He looked under cars, behind trees and near the rubbish bins. He called her name, but nothing happened. When it began to get dark, he went home.
+
+That night, he heard a strange noise. It came from the stairs below his apartment. He opened the door quietly. There, in the corner, was a white cat with one black ear. She was shaking and very hungry.
+
+Lin Tao did not try to catch her. Instead, he put some fish on a plate and went to get his mom. Then they called Mrs. Wang. Five minutes later, she came down the stairs as fast as she could. When she saw Lucky, she smiled and held her close.
+
+"Thank you," she said to Lin Tao. "Tomorrow I will make you some dumplings."`,
+      names: ["Lin", "Tao", "Wang"],
+      questions: [
+        [
+          ["How could people recognize the lost cat?", "人们怎样认出这只走失的猫？"],
+          ["She was white with one black ear", "她是白色的，有一只黑耳朵"],
+          [
+            ["She was black with one white ear", "她是黑色的，有一只白耳朵"],
+            ["She was very big and friendly", "她个子很大，很友好"],
+          ],
+          ['"It had a photo of a white cat with one black ear."', "通知上有一张照片，是一只长着一只黑耳朵的白猫。"],
+        ],
+        [
+          ["Where did Lin Tao find the cat?", "林涛在哪里找到了猫？"],
+          ["On the stairs below his apartment", "在他家楼下的楼梯上"],
+          [
+            ["Under a car near the bus stop", "在公交站旁的一辆车下面"],
+            ["Near the rubbish bins in the street", "在街上的垃圾桶旁边"],
+          ],
+          [
+            '"It came from the stairs below his apartment ... There, in the corner, was a white cat."',
+            "声音来自他家楼下的楼梯……角落里有一只白猫。",
+          ],
+        ],
+        [
+          ["Why did Lin Tao not try to catch the cat?", "林涛为什么没有去抓猫？"],
+          ["The cat was shy and scared, so he gave her food instead", "猫胆小又害怕，所以他改为给她喂吃的"],
+          [
+            ["He was afraid that the cat would hurt him", "他怕猫会伤到他"],
+            ["His mom told him not to touch cats", "妈妈告诉他不要碰猫"],
+          ],
+          [
+            'The notice said "She is very shy," and she "was shaking." "Instead, he put some fish on a plate."',
+            "通知上说她很胆小，她当时在发抖，所以他没抓她，而是放了一盘鱼。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

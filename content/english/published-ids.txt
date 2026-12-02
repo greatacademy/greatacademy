@@ -2423,6 +2423,7 @@ passage a2-animals-how-a-bird-builds-its-nest
 passage a2-animals-life-on-a-goat-farm
 passage a2-animals-the-fox-in-the-garden
 passage a2-animals-the-night-the-hamster-escaped
+passage a2-animals-the-panda-and-its-bamboo
 passage a2-animals-why-whales-sing
 passage a2-cooking-a-recipe-from-grandma
 passage a2-cooking-bread-from-three-ingredients
@@ -2431,6 +2432,7 @@ passage a2-cooking-dumplings-for-the-new-year
 passage a2-cooking-how-to-make-pancakes
 passage a2-cooking-lemon-and-honey
 passage a2-cooking-the-spicy-soup-contest
+passage a2-cooking-tomato-and-egg
 passage a2-cooking-too-much-salt
 passage a2-festivals-a-surprise-party-that-wasnt-a-surprise
 passage a2-festivals-a-wedding-in-the-village
@@ -2438,16 +2440,19 @@ passage a2-festivals-birthdays-around-the-world
 passage a2-festivals-costumes-for-the-parade
 passage a2-festivals-fireworks-at-midnight
 passage a2-festivals-mooncakes-and-the-moon
+passage a2-festivals-the-dragon-boat-festival
 passage a2-festivals-the-invitation-that-got-lost
 passage a2-festivals-the-lantern-festival
 passage a2-health-a-fever-before-the-big-game
 passage a2-health-a-visit-to-the-dentist
+passage a2-health-drinking-enough-water
 passage a2-health-grandpas-new-diet
 passage a2-health-healthy-habits-for-school-days
 passage a2-health-strong-bones
 passage a2-health-the-bike-accident
 passage a2-health-the-night-of-the-ambulance
 passage a2-health-why-we-need-sleep
+passage a2-jobs-a-day-with-a-nurse
 passage a2-jobs-a-dream-that-came-true
 passage a2-jobs-a-pilots-long-day
 passage a2-jobs-firefighters-at-work
@@ -2456,6 +2461,7 @@ passage a2-jobs-jobs-that-robots-cant-do
 passage a2-jobs-my-first-interview
 passage a2-jobs-the-chef-who-was-a-scientist
 passage a2-jobs-the-mechanics-daughter
+passage a2-last-weekend-picking-strawberries-on-the-farm
 passage a2-money-a-bargain-at-the-market
 passage a2-money-cash-or-card
 passage a2-money-lending-money-to-a-friend
@@ -2463,6 +2469,7 @@ passage a2-money-saving-for-a-bike
 passage a2-money-shopping-online
 passage a2-money-the-coin-collector
 passage a2-money-the-scarf-that-was-too-short
+passage a2-money-the-wrong-change
 passage a2-money-why-gold-costs-so-much
 passage a2-nature-a-night-under-the-stars
 passage a2-nature-astronauts-in-space
@@ -2471,7 +2478,9 @@ passage a2-nature-life-in-the-jungle
 passage a2-nature-the-rainbow-after-the-storm
 passage a2-nature-the-waterfall-path
 passage a2-nature-when-the-pond-froze
+passage a2-nature-why-leaves-change-color
 passage a2-nature-why-the-sky-is-blue
+passage a2-neighborhood-where-is-lucky
 passage a2-neighbors-a-stranger-at-the-door
 passage a2-neighbors-a-village-that-shares
 passage a2-neighbors-mrs-lees-garden
@@ -2482,6 +2491,7 @@ passage a2-neighbors-the-quietest-place-in-town
 passage a2-neighbors-welcome-to-the-neighborhood
 passage a2-sports-a-medal-for-the-slowest-runner
 passage a2-sports-a-race-in-the-rain
+passage a2-sports-learning-to-swim
 passage a2-sports-our-teams-last-match
 passage a2-sports-skating-on-the-lake
 passage a2-sports-the-coachs-advice
@@ -2496,8 +2506,10 @@ passage a2-tech-machines-that-help-farmers
 passage a2-tech-the-first-telephone
 passage a2-tech-the-password-problem
 passage a2-tech-too-much-screen-time
+passage a2-technology-a-video-call-from-canada
 passage a2-travel-a-castle-on-the-coast
 passage a2-travel-a-tour-of-the-temple
+passage a2-travel-a-trip-on-the-fast-train
 passage a2-travel-lost-luggage
 passage a2-travel-our-flight-was-late
 passage a2-travel-packing-for-a-trip

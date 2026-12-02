@@ -404,5 +404,50 @@ Last week the doctor checked him again. "Your heart is stronger," she said. Gran
         ],
       ],
     }),
+    passage({
+      id: "a2-health-drinking-enough-water",
+      title: ["Drinking Enough Water", "喝足够的水"],
+      body: `More than half of your body is water. It is in your blood, your brain, your skin and even your bones. Every day, you lose some of this water. You lose it when you go to the toilet, and you lose a lot through your skin when you are hot or when you exercise. So you need to drink again and again during the day.
+
+If you do not drink enough, you may get a headache. You may feel tired, and it may be hard to focus in class. Some people think they are hungry when they are really thirsty.
+
+How much should you drink? Doctors say that most children need about six to eight cups a day. You need more on hot days and after sports. Food helps too. Fruit and vegetables such as watermelon, oranges and cucumbers have lots of water in them. Soup is also a good choice.
+
+What is the best drink? Usually it is just water. Sweet drinks and juice have a lot of sugar, and sugar is bad for your teeth. Milk is a healthy choice too.
+
+Here is an easy habit. Keep a bottle of water on your desk at school, and drink a little at every break. If your mouth feels dry, do not wait. Drink something!`,
+      questions: [
+        [
+          ["What may happen if you do not drink enough water?", "如果喝水不够，可能会怎样？"],
+          ["You may get a headache and feel tired", "你可能会头疼、感到疲倦"],
+          [
+            ["You may feel very full after meals", "你饭后可能会觉得很撑"],
+            ["Your teeth may become weak", "你的牙齿可能会变坏"],
+          ],
+          ['"If you do not drink enough, you may get a headache. You may feel tired."', "如果喝得不够，你可能会头疼，可能会觉得累。"],
+        ],
+        [
+          ["Which food is given as an example of food with lots of water?", "文中举了哪种食物作为含水多的例子？"],
+          ["Watermelon", "西瓜"],
+          [
+            ["Bread", "面包"],
+            ["Rice", "米饭"],
+          ],
+          [
+            '"Fruit and vegetables such as watermelon, oranges and cucumbers have lots of water in them."',
+            "西瓜、橙子和黄瓜这类水果蔬菜含有大量水分。",
+          ],
+        ],
+        [
+          ["Why are sweet drinks not the best choice?", "为什么甜饮料不是最好的选择？"],
+          ["They have a lot of sugar, which is bad for your teeth", "它们含糖多，对牙齿不好"],
+          [
+            ["They make you hungry very quickly", "它们会让你很快就饿"],
+            ["They have less water than milk", "它们含的水比牛奶少"],
+          ],
+          ['"Sweet drinks and juice have a lot of sugar, and sugar is bad for your teeth."', "甜饮料和果汁含糖多，糖对牙齿不好。"],
+        ],
+      ],
+    }),
   ],
 };

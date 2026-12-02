@@ -401,5 +401,51 @@ Here is some advice. Buy from websites you know. Read what other customers say. 
         ],
       ],
     }),
+    passage({
+      id: "a2-money-the-wrong-change",
+      title: ["The Wrong Change", "找错的零钱"],
+      body: `Last Sunday, Ben went to the shop on the corner to buy bread and milk for his mother. The total was four dollars and fifty cents. He gave the cashier twenty dollars. She was a young woman who looked very busy. There was a long line of customers behind Ben.
+
+She gave him his change quickly, and he put it in his pocket without looking. On the way home, he counted it. There were twenty-five dollars and fifty cents! She had given him ten dollars too much.
+
+Ben stopped in the street. Ten dollars was a lot of money for him. He could buy a new comic with it, and nobody would know. But then he thought about the cashier. "At the end of the day, she will count the money," he thought. "Maybe she will have to pay for it herself."
+
+He walked back to the shop. When the line was gone, he showed her the money. "I think you gave me too much," he said. The woman looked surprised. Then she checked and smiled. "Thank you so much," she said. "Not everyone would come back."
+
+At home, Ben told his mom the story. She did not say much, but she gave him a big hug. That evening, she cooked his favorite dinner.`,
+      names: ["Ben"],
+      questions: [
+        [
+          ["How much change should Ben have received?", "本应该找回多少钱？"],
+          ["Fifteen dollars and fifty cents", "十五美元五十美分"],
+          [
+            ["Twenty-five dollars and fifty cents", "二十五美元五十美分"],
+            ["Four dollars and fifty cents", "四美元五十美分"],
+          ],
+          [
+            'He paid twenty dollars for things that cost four dollars and fifty cents, and "she had given him ten dollars too much."',
+            "他付二十美元买四美元五十美分的东西，收银员多找了十美元。",
+          ],
+        ],
+        [
+          ["What made Ben decide to return the money?", "是什么让本决定把钱还回去？"],
+          ["He thought the cashier might have to pay for it herself", "他想到收银员可能得自己赔这笔钱"],
+          [
+            ["His mother told him to take it back", "他妈妈让他还回去"],
+            ["He did not want to buy a comic", "他不想买漫画书"],
+          ],
+          ['"Maybe she will have to pay for it herself."', "也许她得自己赔这笔钱。"],
+        ],
+        [
+          ["Why did Ben wait before he showed the cashier the money?", "本为什么等了一会儿才把钱给收银员看？"],
+          ["He waited until there were no customers in line", "他等到排队的顾客都走了"],
+          [
+            ["He waited for his mother to come", "他等妈妈来"],
+            ["He waited until the shop closed", "他一直等到商店关门"],
+          ],
+          ['"When the line was gone, he showed her the money."', "等队伍散了，他才把钱拿给她看。"],
+        ],
+      ],
+    }),
   ],
 };

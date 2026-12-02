@@ -411,5 +411,50 @@ The rainbow stayed for ten minutes. Then it was gone. But my sister wasn't scare
         ],
       ],
     }),
+    passage({
+      id: "a2-nature-why-leaves-change-color",
+      title: ["Why Leaves Change Color", "树叶为什么会变色"],
+      body: `In summer, the leaves on most trees are green. But in autumn, in many parts of the world, they turn yellow, orange, red and brown. Then they fall to the ground. Why does this happen?
+
+A leaf is like a small factory. It uses light from the sun, water and air to make food for the tree. To do this, it needs something green inside it. This green material gives the leaf its color in spring and summer.
+
+In autumn, the days become shorter and colder. There is less light, so the tree stops making food. The green material in the leaves slowly breaks down and goes away. When the green goes, we can see other colors. The yellow and orange were in the leaves all summer, but the green was too strong, so we could not see them. Some trees also make new red colors in autumn.
+
+Finally, the tree closes the place where each leaf joins the branch. The leaf cannot get water any more, so it dries and falls. In this way, the tree saves water and energy for the long, cold winter. In spring, new green leaves grow again.
+
+Not all trees lose their leaves. Some trees, like the ones people use at Christmas, stay green all year.`,
+      questions: [
+        [
+          ["What does a leaf use to make food for the tree?", "树叶用什么为树制造养分？"],
+          ["Sunlight, water and air", "阳光、水和空气"],
+          [
+            ["Soil, rain and wind", "泥土、雨和风"],
+            ["Only water from the ground", "只用地下的水"],
+          ],
+          ['"It uses sunlight, water and air to make food for the tree."', "它利用阳光、水和空气为树制造养分。"],
+        ],
+        [
+          ["Why can we see yellow and orange in autumn?", "为什么秋天能看到黄色和橙色？"],
+          ["The green goes away, so the other colors can be seen", "绿色消失了，其他颜色就显现出来"],
+          [
+            ["The cold weather paints the leaves", "寒冷的天气给叶子上了色"],
+            ["The tree takes these colors from the soil", "树从泥土里吸收了这些颜色"],
+          ],
+          [
+            '"The yellow and orange were in the leaves all summer, but the green was too strong, so we could not see them."',
+            "黄色和橙色整个夏天都在叶子里，只是绿色太浓，我们看不见。",
+          ],
+        ],
+        [
+          ["Why do trees let their leaves fall?", "树为什么让叶子落下？"],
+          ["To save water and energy for winter", "为冬天节省水分和能量"],
+          [
+            ["To make room for flowers in autumn", "为秋天开花腾出地方"],
+            ["Because animals eat the leaves", "因为动物吃了叶子"],
+          ],
+          ['"In this way, the tree saves water and energy for the long, cold winter."', "这样，树就能为漫长寒冷的冬天节省水分和能量。"],
+        ],
+      ],
+    }),
   ],
 };

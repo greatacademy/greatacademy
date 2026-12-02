@@ -402,5 +402,50 @@ Lemon and honey is not medicine, and it can't stop a cold. If you have a high fe
         ],
       ],
     }),
+    passage({
+      id: "a2-cooking-tomato-and-egg",
+      title: ["Tomato and Egg", "西红柿炒鸡蛋"],
+      body: `If you ask people in China which dish they learned to cook first, many of them will give the same answer: tomato and egg. It is cheap and quick, and almost every family has these foods in the kitchen.
+
+Here is a simple way to make it for two people. You need three eggs, two tomatoes, a little oil, salt and sugar. Some people also add an onion.
+
+First, cut the tomatoes into pieces. Break the eggs into a bowl, add a little salt and mix them well. Next, heat some oil in a pan. Pour in the eggs and cook them for about one minute, until they are soft but not dry. Take them out and put them on a plate.
+
+Then put a little more oil in the pan and add the tomatoes. Cook them until they are soft and there is red juice in the pan. Add some salt and a little sugar. The sugar makes the dish less sour. Finally, put the eggs back in, mix everything together and cook for one more minute.
+
+Serve it hot with rice. The sweet and sour sauce is delicious on the rice. Every family cooks this dish in its own way, so ask your parents how they make it. Then try it yourself!`,
+      questions: [
+        [
+          ["Why do many people in China learn this dish first?", "为什么很多中国人最先学做这道菜？"],
+          ["It is cheap and quick, and the foods are easy to find at home", "它便宜又快，而且家里一般都有这些食材"],
+          [
+            ["It is the most expensive dish in China", "它是中国最贵的菜"],
+            ["It does not need any oil or salt", "它不需要油和盐"],
+          ],
+          [
+            '"It is cheap and quick, and almost every family has these foods in the kitchen."',
+            "它便宜又快，而且几乎每家厨房里都有这些食材。",
+          ],
+        ],
+        [
+          ["What should you do with the eggs after you cook them for one minute?", "鸡蛋炒了一分钟之后应该怎么做？"],
+          ["Take them out and put them on a plate", "把它们盛出来放在盘子里"],
+          [
+            ["Add the tomatoes to them at once", "马上把西红柿加进去"],
+            ["Add sugar to them and cook them longer", "加糖再多炒一会儿"],
+          ],
+          ['"Take them out and put them on a plate."', "把鸡蛋盛出来，放到盘子里。"],
+        ],
+        [
+          ["Why do you add a little sugar?", "为什么要加一点糖？"],
+          ["It makes the dish less sour", "它让菜不那么酸"],
+          [
+            ["It makes the eggs soft", "它让鸡蛋变软"],
+            ["It makes the tomatoes more red", "它让西红柿更红"],
+          ],
+          ['"The sugar makes the dish less sour."', "糖能让这道菜不那么酸。"],
+        ],
+      ],
+    }),
   ],
 };

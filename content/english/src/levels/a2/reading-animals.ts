@@ -408,5 +408,51 @@ I put him back in his cage and closed the door carefully. Now I check the door o
         ],
       ],
     }),
+    passage({
+      id: "a2-animals-the-panda-and-its-bamboo",
+      title: ["The Panda and Its Bamboo", "大熊猫和竹子"],
+      body: `The panda is one of the most famous animals in the world. It lives only in China, in the forests of a few high mountains. It is easy to recognize because of its black and white fur.
+
+A panda eats almost nothing but bamboo. Bamboo is not very good food, so a panda must eat a lot of it. An adult panda can eat more than twelve kilos of bamboo in a day. It spends ten to sixteen hours a day eating! The rest of the time, it usually sleeps.
+
+A baby panda is very small when it is born. It weighs only about one hundred grams, less than an apple. It is pink and has almost no fur, and it cannot see. Its mother holds it close and keeps it warm. After a few weeks, its black and white fur appears.
+
+In the past, people cut down many of the forests where pandas lived, so the number of pandas went down. Then China created many nature parks to protect them, and people planted new bamboo forests. Today there are more wild pandas than there were forty years ago. But pandas still need our help, and scientists are working hard to keep them safe.`,
+      questions: [
+        [
+          ["How long does a panda spend eating each day?", "熊猫每天花多长时间吃东西？"],
+          ["Ten to sixteen hours", "十到十六个小时"],
+          [
+            ["About two hours", "大约两个小时"],
+            ["Twelve hours at night only", "只在夜里吃十二个小时"],
+          ],
+          ['"It spends ten to sixteen hours a day eating!"', "它每天要花十到十六个小时吃东西！"],
+        ],
+        [
+          ["What is a baby panda like when it is born?", "熊猫宝宝刚出生时是什么样子？"],
+          ["Small, pink and unable to see", "很小，粉红色，看不见东西"],
+          [
+            ["Black and white, and as big as a cat", "黑白相间，像猫一样大"],
+            ["Able to eat bamboo at once", "一出生就能吃竹子"],
+          ],
+          [
+            '"It weighs only about one hundred grams ... It is pink and has almost no fur, and it cannot see."',
+            "它只有大约一百克重……全身粉红，几乎没毛，也看不见。",
+          ],
+        ],
+        [
+          ["Why did the number of pandas go down in the past?", "过去熊猫数量为什么减少了？"],
+          ["People cut down many of the forests where they lived", "人们砍掉了它们生活的许多森林"],
+          [
+            ["Pandas stopped eating bamboo", "熊猫不再吃竹子了"],
+            ["Too many pandas moved to other countries", "太多熊猫搬到了别的国家"],
+          ],
+          [
+            '"In the past, people cut down many of the forests where pandas lived, so the number of pandas went down."',
+            "过去人们砍掉了熊猫生活的许多森林，所以熊猫数量减少了。",
+          ],
+        ],
+      ],
+    }),
   ],
 };

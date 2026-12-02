@@ -405,5 +405,51 @@ But some things will stay the same. People will still want to see new places, me
         ],
       ],
     }),
+    passage({
+      id: "a2-travel-a-trip-on-the-fast-train",
+      title: ["A Trip on the Fast Train", "坐高铁旅行"],
+      body: `Last summer, Chen Yu and her dad went from Beijing to Shanghai to visit her aunt. Her dad wanted to fly, but Chen Yu wanted to take the fast train. "I have never been on it," she said.
+
+The station in Beijing was as big as an airport. They showed their tickets and went through a check, just like at an airport. Then they waited on the platform. The train arrived exactly on time. It was white and long, with a nose like a bird.
+
+Inside, the seats were soft and wide, and there was a lot of space for their legs. When the train started, it was very quiet. Soon it was moving at more than three hundred kilometers an hour. A small screen at the end of the car showed the speed. Chen Yu took a photo of it.
+
+Out of the window, she saw fields, rivers, villages and cities. A woman walked through the train selling snacks and drinks. Chen Yu bought noodles for lunch.
+
+The trip took about four and a half hours. "That is longer than a flight," her dad said, "but we did not have to go to the airport early." Chen Yu smiled. "And I could see half of the country on the way!"`,
+      names: ["Chen", "Yu", "Beijing", "Shanghai"],
+      questions: [
+        [
+          ["Who wanted to take the fast train?", "谁想坐高铁？"],
+          ["Chen Yu", "陈雨"],
+          [
+            ["Her dad", "她爸爸"],
+            ["Her aunt", "她姑姑"],
+          ],
+          ['"Her dad wanted to fly, but Chen Yu wanted to take the fast train."', "爸爸想坐飞机，可陈雨想坐高铁。"],
+        ],
+        [
+          ["How did Chen Yu know how fast the train was going?", "陈雨怎么知道火车开得多快？"],
+          ["A screen in the train showed the speed", "车厢里的屏幕显示着速度"],
+          [
+            ["The woman selling snacks told her", "卖零食的女士告诉了她"],
+            ["Her dad checked it on his phone", "她爸爸在手机上查的"],
+          ],
+          ['"A small screen at the end of the car showed the speed."', "车厢一头的小屏幕显示着速度。"],
+        ],
+        [
+          ["What did her dad like about the train?", "爸爸觉得坐火车有什么好处？"],
+          ["They did not have to go to the airport early", "他们不用早早去机场"],
+          [
+            ["It was faster than a flight", "它比飞机快"],
+            ["The tickets were free for children", "儿童票免费"],
+          ],
+          [
+            '"That is longer than a flight," her dad said, "but we did not have to go to the airport early."',
+            '爸爸说："这比坐飞机时间长，但我们不用早早去机场。"',
+          ],
+        ],
+      ],
+    }),
   ],
 };

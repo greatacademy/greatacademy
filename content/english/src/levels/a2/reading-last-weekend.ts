@@ -390,5 +390,48 @@ It was a great party, and Dad says it was the best birthday of his life.`,
         ],
       ],
     }),
+    passage({
+      id: "a2-last-weekend-picking-strawberries-on-the-farm",
+      title: ["Picking Strawberries on the Farm", "在农场摘草莓"],
+      body: `Last Saturday, my family drove to a strawberry farm outside the city. It took about an hour. My little sister, Mei, sang songs in the car the whole way.
+
+When we arrived, a farmer gave each of us a small basket. "Only pick the red ones," she said. "The white and green ones are not ready yet." Then she showed us how to hold the fruit and turn it a little. "Don't pull too hard, or you will hurt the plant."
+
+The strawberries grew in long rows under a plastic roof. It was warm inside, and the air smelled sweet. At first I picked very slowly, because I wanted to find the biggest ones. Mei was much faster than me, but she ate almost half of hers! Her face and hands were red, and we all laughed.
+
+After two hours, our baskets were full. We paid for them at a small shop near the gate. Dad said they cost more than strawberries at the supermarket. "But these are fresher," Mom said, "and we picked them ourselves."
+
+That evening, Mom made a strawberry cake with the fruit. It was the best cake I have ever eaten. Next spring, I want to go back to the farm and pick even more.`,
+      names: ["Mei"],
+      questions: [
+        [
+          ["What did the farmer tell the family to pick?", "农场主让这家人摘什么样的草莓？"],
+          ["Only the red strawberries", "只摘红色的草莓"],
+          [
+            ["Only the biggest strawberries", "只摘最大的草莓"],
+            ["The white and green strawberries", "白色和绿色的草莓"],
+          ],
+          ['"Only pick the red ones," she said. "The white and green ones are not ready yet."', '她说："只摘红的，白的和绿的还没熟。"'],
+        ],
+        [
+          ["Why did Mei have less fruit in her basket?", "为什么美美篮子里的草莓少？"],
+          ["She ate almost half of the strawberries she picked", "她把摘的草莓吃掉了将近一半"],
+          [
+            ["She picked more slowly than everyone else", "她摘得比别人都慢"],
+            ["She only looked for the biggest ones", "她只找最大的草莓"],
+          ],
+          ['"Mei was much faster than me, but she ate almost half of hers!"', "美美摘得比我快多了，可她把自己摘的吃掉了将近一半。"],
+        ],
+        [
+          ["Why did Mom think the strawberries were worth the price?", "妈妈为什么觉得这些草莓值这个价？"],
+          ["They were fresher, and the family picked them", "它们更新鲜，而且是全家自己摘的"],
+          [
+            ["They were cheaper than at the supermarket", "它们比超市的便宜"],
+            ["The farmer gave them a strawberry cake", "农场主送了他们一个草莓蛋糕"],
+          ],
+          ['"But these are fresher," Mom said, "and we picked them ourselves."', '妈妈说："可这些更新鲜，而且是我们自己摘的。"'],
+        ],
+      ],
+    }),
   ],
 };
