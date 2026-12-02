@@ -342,7 +342,7 @@ describe("guardians", () => {
     expect(await code(read("u2", learnerId))).toBe(Code.NotFound);
   });
 
-  it("open the learner's finished diagnostic with its questions, and no other session", async () => {
+  it("open the learner's finished tasks, the diagnostic with its questions, and no task in progress", async () => {
     await learning("u1").chooseCourse({ courseId: COURSE });
     const { tasks } = await learning("u1").getDashboard({ courseId: COURSE, timeZone: "UTC" });
     let diagnostic = (await learning("u1").startTask({ courseId: COURSE, task: tasks[0]! })).session!;
@@ -355,7 +355,10 @@ describe("guardians", () => {
     const items = (session: Session | undefined) => (session?.step.case === "result" ? session.step.value.items.length : -1);
     expect(items((await learning("u2").getSession({ id: diagnostic.id, learnerId })).session)).toBeGreaterThan(0);
     expect(items((await learning("u1").getSession({ id: diagnostic.id })).session)).toBe(0);
-    expect(await code(learning("u2").getSession({ id: lesson.id, learnerId }))).toBe(Code.NotFound);
+    expect(items((await learning("u2").getSession({ id: lesson.id, learnerId })).session)).toBeGreaterThan(0);
+    const { tasks: next } = await learning("u1").getDashboard({ courseId: COURSE, timeZone: "UTC" });
+    const active = (await learning("u1").startTask({ courseId: COURSE, task: next[0]! })).session!;
+    expect(await code(learning("u2").getSession({ id: active.id, learnerId }))).toBe(Code.NotFound);
     expect(await code(learning("u3").getSession({ id: diagnostic.id, learnerId }))).toBe(Code.NotFound);
   });
 

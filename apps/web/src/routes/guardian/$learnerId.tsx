@@ -118,18 +118,14 @@ function GuardedHistory({ learnerId, courseId }: { learnerId: string; courseId: 
                 )}
                 <div className="min-w-0 flex-1">
                   <div className="truncate">
-                    {s.task?.kind.case === "diagnostic" ? (
-                      <Link
-                        to="/session/$sessionId"
-                        params={{ sessionId: s.id }}
-                        search={{ learner: learnerId }}
-                        className="text-accent hover:underline"
-                      >
-                        <TaskName task={s.task} />
-                      </Link>
-                    ) : (
+                    <Link
+                      to="/session/$sessionId"
+                      params={{ sessionId: s.id }}
+                      search={{ learner: learnerId }}
+                      className="text-accent hover:underline"
+                    >
                       <TaskName task={s.task} />
-                    )}
+                    </Link>
                   </div>
                   <div className="text-xs text-muted">
                     {label(s.task)} · {time.format(new Date(Number(s.completedAt)))}

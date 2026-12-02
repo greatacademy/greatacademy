@@ -341,7 +341,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
     return spoken ? { ...session, speechMinutesLeft: (await speakingTime(db, learnerId, deps.now())).minutes } : session;
   };
 
-  const described = async (db: Db, learnerId: string, row: SessionRow) => {
+  /** described describes a session; for a guardian, a finished diagnostic lists its questions, which its learner's does not. */
+  const described = async (db: Db, learnerId: string, row: SessionRow, guardian = false) => {
     const c = await course(row.courseId);
     const { state: s } = await state(db, learnerId, c);
     const run = row.state as RunState;
@@ -354,7 +355,7 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       if (j?.status === "done") {
         const [problem] = await c.source.problems([{ topic: j.topicId, kp: j.kp, seed: j.seed }]);
         const feedback = feedbackOf(problem!, { correct: viewJudgment(j).passed }, { row: j, revise: false });
-        return sessionMessage(c, row.id, run, s, undefined, { feedback });
+        return sessionMessage(c, row.id, run, s, undefined, { feedback }, guardian);
       }
     }
     // An essay being written starts from its kept draft.
@@ -363,7 +364,8 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
       if (draft) return sessionMessage(c, row.id, run, s, undefined, { draft });
     }
     const j = run.pending ? await latestJudgment(db, row.id, questionIndex(run)) : undefined;
-    return sessionMessage(c, row.id, run, s, j && { delayed: j.status === "pending" && j.error !== null, failed: j.status === "failed" });
+    const judging = j && { delayed: j.status === "pending" && j.error !== null, failed: j.status === "failed" };
+    return sessionMessage(c, row.id, run, s, judging, undefined, guardian);
   };
 
   /**
@@ -799,16 +801,13 @@ export function learningService(deps: LearningDeps): ServiceImpl<typeof Learning
 
     async getSession(req, ctx) {
       if (req.learnerId) {
-        // A guardian opens only a finished diagnostic, which says where the learner was placed; the answers of other
-        // sessions stay the learner's own.
+        // A guardian opens a finished task's result, read-only, as the learner's history lists it; a task in progress
+        // stays the learner's until it is done.
         const { db, learnerId } = await learner(ctx, req.learnerId);
         const found = await getSession(db, learnerId, req.id);
         const run = found?.state as RunState | undefined;
-        if (!found || !run || found.status !== "completed" || run.kind !== "diagnostic" || !run.result)
-          throw new ConnectError("no such session", Code.NotFound);
-        const c = await course(found.courseId);
-        const { state: s } = await state(db, learnerId, c);
-        return { session: await sessionMessage(c, found.id, run, s, undefined, undefined, true) };
+        if (!found || !run || found.status !== "completed" || !run.result) throw new ConnectError("no such session", Code.NotFound);
+        return { session: await described(db, learnerId, found, true) };
       }
       const { db, userId } = auth(ctx);
       const learnerId = await learnerFor(db, userId);

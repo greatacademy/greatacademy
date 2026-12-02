@@ -1261,9 +1261,9 @@ function ResultTile(props: { lead: JSX.Element; value: string; label: string; co
 /**
  * ResultView sums a task up. Fresh, just finished in this visit, it greets the learner with a motion and XP that counts
  * up; opened again later, by the learner or a guardian, it shows the same still, since the motion is feedback on
- * having just finished.
+ * having just finished. A guardian reads it with no way on into the learner's next task, only back.
  */
-function ResultView(props: { session: Session; result: Result; subject: Subject | undefined; fresh: boolean }) {
+function ResultView(props: { session: Session; result: Result; subject: Subject | undefined; fresh: boolean; guardian: boolean }) {
   const { result } = props;
   const kind = props.session.task?.kind.case;
   const task = props.session.task?.kind;
@@ -1304,7 +1304,7 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
       busy.set(false);
     }
   };
-  keymap.bind("enter", () => void next(), { when: "notEditing" });
+  keymap.bind("enter", () => (props.guardian ? nav.pop() : void next()), { when: "notEditing" });
   const total = result.asked + result.unanswered;
   const passed = kind === "diagnostic" || result.passed;
   const xp = props.fresh ? countUp(result.xp) : () => result.xp;
@@ -1405,11 +1405,18 @@ function ResultView(props: { session: Session; result: Result; subject: Subject 
       <If when={error()}>
         <ErrorNote message={error()} />
       </If>
-      <Buttons
-        quiet={{ label: m().backToDashboard, onPress: () => nav.pop() }}
-        main={{ label: m().nextTask, onPress: () => void next() }}
-        disabled={busy()}
-      />
+      <If
+        when={props.guardian}
+        else={
+          <Buttons
+            quiet={{ label: m().backToDashboard, onPress: () => nav.pop() }}
+            main={{ label: m().nextTask, onPress: () => void next() }}
+            disabled={busy()}
+          />
+        }
+      >
+        <Buttons main={{ label: m().back, onPress: () => nav.pop() }} />
+      </If>
     </Body>
   );
 }
@@ -1430,7 +1437,7 @@ function WorkLine(props: { passage: Passage }) {
   );
 }
 
-/** Player runs a session; with learnerId, a guardian reads a learner's finished diagnostic, its questions listed. */
+/** Player runs a session; with learnerId, a guardian reads a learner's finished task, a diagnostic with its questions listed. */
 export function Player(props: { sessionId: string; learnerId?: string }) {
   const loaded = resource(({ signal: abort }) =>
     learning.getSession({ id: props.sessionId, learnerId: props.learnerId ?? "" }, { signal: abort }),
@@ -1545,7 +1552,13 @@ export function Player(props: { sessionId: string; learnerId?: string }) {
               <If when={session()?.step.case === "result" ? (session()?.step.value as Result) : undefined}>
                 {(result) => (
                   // A result reached by an answer in this visit is fresh; one the page opened on was finished before.
-                  <ResultView session={session() as Session} result={result()} subject={subject()} fresh={latest() !== undefined} />
+                  <ResultView
+                    session={session() as Session}
+                    result={result()}
+                    subject={subject()}
+                    fresh={latest() !== undefined}
+                    guardian={!!props.learnerId}
+                  />
                 )}
               </If>
             </View>

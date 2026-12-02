@@ -106,4 +106,4 @@ A guardian makes these decisions on the learner's page, which has the same subje
 
 The guardian's list shows each learner with their subjects' chips and, per subject, today's and this week's XP against the goals. A learner's page opens on the subject most recently worked in.
 
-In the learner's history a guardian opens a finished diagnostic, read-only: its result lists each question with the answer given and the solution, which the learner's own result does not ([Learning engine §9](learning-engine.md#9-diagnostic)). Other tasks do not open: their answers stay the learner's.
+From the learner's recent tasks and history a guardian opens any finished task, read-only, with only a way back: its result as the learner saw it, and for a diagnostic each question with the answer given and the solution, which the learner's own result does not list ([Learning engine §9](learning-engine.md#9-diagnostic)). A task in progress does not open.

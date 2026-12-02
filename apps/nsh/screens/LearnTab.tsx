@@ -164,7 +164,7 @@ function Path(props: { label: JSX.Element; children: JSX.Element }) {
 
 /**
  * RecentSteps ends the path with the learner's last three tasks in the course, the latest first, and opens the whole
- * history. A followed learner's, with learnerId, open only a diagnostic: other answers stay theirs.
+ * history. A followed learner's, with learnerId, open read-only for their guardian.
  */
 function RecentSteps(props: { courseId: string; learnerId: string; visible: () => boolean }) {
   const shown = computed(() => (props.visible() && props.courseId) || undefined);
@@ -174,7 +174,6 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
     (courseId, { signal: abort }) => learning.listSessions({ courseId, learnerId: props.learnerId }, { signal: abort }),
   );
   const recent = () => rpc()?.sessions.slice(0, 3) ?? [];
-  const closed = (s: FinishedSession) => !!props.learnerId && s.task?.kind.case !== "diagnostic";
   // A path of its own, apart from what comes next: the order runs back in time here.
   return (
     <If when={recent().length > 0}>
@@ -202,11 +201,9 @@ function RecentSteps(props: { courseId: string; learnerId: string; visible: () =
             const about = () => (session().task ? describeTask(session().task as Task) : undefined);
             return (
               <View
-                role={closed(session()) ? undefined : "button"}
-                onPress={
-                  closed(session())
-                    ? undefined
-                    : () => nav.push({ name: "session", sessionId: session().id, ...(props.learnerId && { learnerId: props.learnerId }) })
+                role="button"
+                onPress={() =>
+                  nav.push({ name: "session", sessionId: session().id, ...(props.learnerId && { learnerId: props.learnerId }) })
                 }
               >
                 <PathRow node={<PathNode state="done" passed={session().passed} />}>
