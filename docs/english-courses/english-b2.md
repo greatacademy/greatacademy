@@ -6,7 +6,7 @@
 - **Level:** CEFR B2, for learners of English as a foreign language
 - **Prerequisite(s):** B1, or the tenses, conditionals, the passive and reported speech, and about 2,200 words
 - **Language of explanation:** The interface language: Chinese or English
-- **Size:** 10 units · 159 topics (130 of vocabulary, 16 of grammar, 13 of writing) · 1425 headwords, 4273 by the end of the level
+- **Size:** 10 units · 164 topics (135 of vocabulary, 16 of grammar, 13 of writing) · 1470 headwords, 4318 by the end of the level
 
 ## Aim
 
@@ -64,6 +64,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-production` Production and Trade (11): manufacture (manufactures, manufactured, manufacturing), manufacturer (manufacturers), production, output (outputs), consumption, consume (consumes, consumed, consuming), supplier (suppliers), distribute (distributes, distributed, distributing), distribution, retail, wholesale
 - `b2-words-skills` Skills (12): expertise, competence, skilled, unskilled, versatile, innovative, resourceful, diligent, adaptable, analytical, persuasive, decisive
 - `b2-words-success` Success and Failure (10): accomplish (accomplishes, accomplished, accomplishing), accomplishment (accomplishments), setback (setbacks), obstacle (obstacles), overcome (overcomes, overcame, overcoming), persevere (perseveres, persevered, persevering), perseverance, triumph (triumphs), thrive (thrives, thrived, thriving), collapse (collapses, collapsed, collapsing)
+- `b2-words-outstanding-and-superb` Outstanding and Superb (9): outstanding, remarkable, extraordinary, exceptional, incredible, splendid, superb, superior (superiors), worthy (worthier, worthiest)
 - `b2-words-linking-2` Words of Time and Sequence (11): regardless, accordingly, subsequently, previously, initially, ultimately, currently, presumably, apparently, evidently, undoubtedly
 - `b2-words-quantity` Describing Quantity (11): abundant, scarce, insufficient, adequate, excessive, substantial, minimal, numerous, countless, enormous, modest
 - `b2-words-measuring` Measuring (9): centimetre (centimeter, centimetres, centimeters), millimetre (millimeter, millimetres, millimeters), inch (inches), angle (angles), depth (depths), sum (sums), quantity (quantities), capacity (capacities), duration
@@ -93,6 +94,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-parts-of-the-body` Parts of the Body (9): ankle (ankles), beard (beards), cheek (cheeks), forehead (foreheads), jaw (jaws), waist (waists), wrist (wrists), fist (fists), wrinkle (wrinkles)
 - `b2-words-ethics` Ethics (12): ethics, ethical, moral, morality, principle (principles), dilemma (dilemmas), justify (justifies, justified, justifying), justification (justifications), controversial, controversy (controversies), consent (consents, consented, consenting), dignity
 - `b2-words-research-2` Research Methods (12): clinical, trial (trials), placebo (placebos), variable (variables), statistic (statistics), statistical, correlation (correlations), replicate (replicates, replicated, replicating), verify (verifies, verified, verifying), methodology (methodologies), valid, bias (biases)
+- `b2-words-rays-acids-and-mixtures` Rays, Acids and Mixtures (9): acid (acids), radiation, radium, ray (rays), mixture (mixtures), pure (purer, purest), circuit (circuits), botanical, diamond (diamonds)
 - `b2-words-genetics` Genetics and Life (12): genetic, DNA, inherit (inherits, inherited, inheriting), mutation (mutations), organism (organisms), bacteria, microbe (microbes), clone (clones, cloned, cloning), embryo (embryos), breed (breeds, bred, breeding), trait (traits), biological
 - `b2-words-science-verbs` Verbs of Science (9): demonstrate (demonstrates, demonstrated, demonstrating), assess (assesses, assessed, assessing), identify (identifies, identified, identifying), detect (detects, detected, detecting), monitor (monitors, monitored, monitoring), simulate (simulates, simulated, simulating), combine (combines, combined, combining), react (reacts, reacted, reacting), expand (expands, expanded, expanding)
 - `b2-words-mental-health` Mental Health (12): wellbeing, anxiety (anxieties), depression, therapist (therapists), counseling, cope (copes, coped, coping), trauma (traumas), burnout, resilience, resilient, self-esteem, loneliness
@@ -128,6 +130,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-fields-and-trees` Fields and Trees (9): wheat, grain (grains), weed (weeds), sow (sows, sowed, sown, sowing), ripe (riper, ripest), log (logs, logged, logging), trunk (trunks), bark (barks, barked, barking), hatch (hatches, hatched, hatching)
 - `b2-words-environmental-action` Policy and Action (11): regulation (regulations), regulate (regulates, regulated, regulating), enforce (enforces, enforced, enforcing), impose (imposes, imposed, imposing), incentive (incentives), initiative (initiatives), pledge (pledges, pledged, pledging), commitment (commitments), commit (commits, committed, committing), summit (summits), activist (activists)
 - `b2-words-disasters` Natural Disasters (12): catastrophe (catastrophes), catastrophic, devastate (devastates, devastated, devastating), shelter (shelters), evacuate (evacuates, evacuated, evacuating), evacuation (evacuations), aftermath, casualty (casualties), debris, landslide (landslides), avalanche (avalanches), cyclone (cyclones)
+- `b2-words-ruin-chaos-and-loss` Ruin, Chaos and Loss (9): abandon (abandons, abandoned, abandoning), bury (buries, buried, burying), ruin (ruins, ruined, ruining), sink (sinks, sank, sunk, sinking), starve (starves, starved, starving), cease (ceases, ceased, ceasing), chaos, severe, urgent
 - `b2-words-frost-mist-and-mud` Frost, Mist and Mud (9): frost (frosts), mist (mists), typhoon (typhoons), mud, clay, dust, damp, shade (shades), shadow (shadows)
 - `b2-words-water` Water (12): freshwater, groundwater, reservoir (reservoirs), dam (dams), flooding, scarcity, drinkable, purify (purifies, purified, purifying), filter (filters, filtered, filtering), sanitation, desalination, tide (tides)
 - `b2-words-coasts-and-borders` Coasts and Borders (9): bay (bays), shore (shores), strait (straits), canal (canals), equator, globe (globes), peak (peaks), boundary (boundaries), frontier (frontiers)
@@ -201,6 +204,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-vocations` Vocations (12): vocational, profession (professions), occupation (occupations), apprenticeship (apprenticeships), aspire (aspires, aspired, aspiring), aspiration (aspirations), pursue (pursues, pursued, pursuing), fulfill (fulfills, fulfilled, fulfilling), devoted, rewarding, dedicated, vocation (vocations)
 - `b2-words-jobs-and-roles` Jobs and Roles (9): chairman (chairmen, chairwoman, chairwomen), salesman (salesmen, saleswoman, saleswomen), clerk (clerks), chemist (chemists), operator (operators), photographer (photographers), politician (politicians), consultant (consultants), applicant (applicants)
 - `b2-words-character` Character (11): determination, persistence, patience, integrity, humility, humble (humbler, humblest), arrogant, courageous, self-discipline, compassion, compassionate
+- `b2-words-gentle-genuine-and-wise` Gentle, Genuine and Wise (9): gentle (gentler, gentlest), decent, genuine, pleasant, sincerely, gifted, harmonious, virtue (virtues), wisdom
 
 **Grammar**
 
@@ -230,6 +234,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 - `b2-words-belief` Belief (12): faith, spiritual, religious, ideology (ideologies), conviction (convictions), worship (worships, worshiped, worshiping), pray (prays, prayed, praying), prayer (prayers), atheist (atheists), secular, tolerant, devout
 - `b2-words-stereotypes` Stereotypes (12): stereotype (stereotypes), stereotypical, prejudiced, narrow-minded, open-minded, ignorance, ignorant, misunderstanding (misunderstandings), misconception (misconceptions), judgmental, empathy, empathize (empathizes, empathized, empathizing)
 - `b2-words-tourism` Tourism (12): tourism, ecotourism, overtourism, attraction (attractions), excursion (excursions), expedition (expeditions), voyage (voyages), pilgrimage (pilgrimages), hospitality, resort (resorts), trek (treks, trekked, trekking), backpacker (backpackers)
+- `b2-words-aboard-and-elsewhere` Aboard and Elsewhere (9): aboard, airline (airlines), distant, elsewhere, zone (zones), edge (edges), arch (arches), apart, alongside
 - `b2-words-food-2` Food and Taste (12): gourmet, culinary, staple (staples), delicacy (delicacies), savory, bland, aroma (aromas), texture (textures), garnish (garnishes, garnished, garnishing), ferment (ferments, fermented, fermenting), marinate (marinates, marinated, marinating), nutritious
 - `b2-words-meat-and-meals` Meat and Meals (9): bacon, ham (hams), sausage (sausages), steak (steaks), mushroom (mushrooms), roast (roasts, roasted, roasting), toast (toasts), barbecue (barbecues), buffet (buffets)
 - `b2-words-kitchens-canteens-and-shops` Kitchens, Canteens and Shops (9): kettle (kettles), teapot (teapots), saucer (saucers), cafeteria (cafeterias), canteen (canteens), grocery (groceries), butcher (butchers), pub (pubs), herb (herbs)
@@ -376,6 +381,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-production` | vocabulary | 2 | none |
 | `b2-words-skills` | vocabulary | 2 | none |
 | `b2-words-success` | vocabulary | 2 | none |
+| `b2-words-outstanding-and-superb` | vocabulary | 2 | `b2-words-success` |
 | `b2-words-linking-2` | vocabulary | 2 | none |
 | `b2-words-quantity` | vocabulary | 2 | none |
 | `b2-words-measuring` | vocabulary | 2 | `b2-words-quantity` |
@@ -388,6 +394,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-parts-of-the-body` | vocabulary | 3 | `b2-words-organs` |
 | `b2-words-ethics` | vocabulary | 3 | none |
 | `b2-words-research-2` | vocabulary | 3 | none |
+| `b2-words-rays-acids-and-mixtures` | vocabulary | 3 | `b2-words-research-2` |
 | `b2-words-genetics` | vocabulary | 3 | none |
 | `b2-words-science-verbs` | vocabulary | 3 | none |
 | `b2-words-mental-health` | vocabulary | 3 | none |
@@ -406,6 +413,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-fields-and-trees` | vocabulary | 4 | `b2-words-farming` |
 | `b2-words-environmental-action` | vocabulary | 4 | none |
 | `b2-words-disasters` | vocabulary | 4 | none |
+| `b2-words-ruin-chaos-and-loss` | vocabulary | 4 | `b2-words-disasters` |
 | `b2-words-frost-mist-and-mud` | vocabulary | 4 | `b2-words-disasters` |
 | `b2-words-water` | vocabulary | 4 | none |
 | `b2-words-coasts-and-borders` | vocabulary | 4 | `b2-words-water` |
@@ -445,6 +453,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-vocations` | vocabulary | 6 | none |
 | `b2-words-jobs-and-roles` | vocabulary | 6 | `b2-words-vocations` |
 | `b2-words-character` | vocabulary | 6 | none |
+| `b2-words-gentle-genuine-and-wise` | vocabulary | 6 | `b2-words-character` |
 | `appositives` (existing) | grammar | 6 | `relative-clauses` |
 | `mixed-conditionals` | grammar | 6 | `third-conditional` |
 | `writing-a-counterclaim-paragraph` (existing) | writing | 6 | `counterclaims-and-rebuttals`, `writing-an-evidence-paragraph` |
@@ -457,6 +466,7 @@ Each unit lists its topics by strand. A vocabulary topic teaches its batch of he
 | `b2-words-belief` | vocabulary | 7 | none |
 | `b2-words-stereotypes` | vocabulary | 7 | none |
 | `b2-words-tourism` | vocabulary | 7 | none |
+| `b2-words-aboard-and-elsewhere` | vocabulary | 7 | `b2-words-tourism` |
 | `b2-words-food-2` | vocabulary | 7 | none |
 | `b2-words-meat-and-meals` | vocabulary | 7 | `b2-words-food-2` |
 | `b2-words-kitchens-canteens-and-shops` | vocabulary | 7 | `b2-words-meat-and-meals` |

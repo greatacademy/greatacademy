@@ -490,6 +490,7 @@ topic b2-speaking-science-ethics-and-medicine read repeat
 topic b2-speaking-society-and-change read repeat
 topic b2-speaking-technology-and-the-future read repeat
 topic b2-speaking-work-and-the-economy read repeat
+topic b2-words-aboard-and-elsewhere complete meaning spell
 topic b2-words-abstract-nouns complete meaning spell
 topic b2-words-academic-adjectives complete meaning spell
 topic b2-words-advertising complete meaning spell
@@ -534,6 +535,7 @@ topic b2-words-formal-verbs complete meaning spell
 topic b2-words-frost-mist-and-mud complete meaning spell
 topic b2-words-generations complete meaning spell
 topic b2-words-genetics complete meaning spell
+topic b2-words-gentle-genuine-and-wise complete meaning spell
 topic b2-words-globalization complete meaning spell
 topic b2-words-government complete meaning spell
 topic b2-words-growing-up complete meaning spell
@@ -573,6 +575,7 @@ topic b2-words-online-media complete meaning spell
 topic b2-words-opinion-verbs complete meaning spell
 topic b2-words-opportunity complete meaning spell
 topic b2-words-organs complete meaning spell
+topic b2-words-outstanding-and-superb complete meaning spell
 topic b2-words-parts-of-the-body complete meaning spell
 topic b2-words-personality-3 complete meaning spell
 topic b2-words-personality-types complete meaning spell
@@ -588,10 +591,12 @@ topic b2-words-psychology complete meaning spell
 topic b2-words-public-opinion complete meaning spell
 topic b2-words-punishment complete meaning spell
 topic b2-words-quantity complete meaning spell
+topic b2-words-rays-acids-and-mixtures complete meaning spell
 topic b2-words-reporting-verbs complete meaning spell
 topic b2-words-research-2 complete meaning spell
 topic b2-words-rights complete meaning spell
 topic b2-words-risk complete meaning spell
+topic b2-words-ruin-chaos-and-loss complete meaning spell
 topic b2-words-science-verbs complete meaning spell
 topic b2-words-scientific-adjectives complete meaning spell
 topic b2-words-sewing-and-mending complete meaning spell
