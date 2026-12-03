@@ -116,6 +116,8 @@ API 服务器从环境变量读取以下密钥（`apps/server/src/config.ts`）�
 
 端点监听 `checkout.session.completed`、`checkout.session.async_payment_succeeded`、`invoice.paid`、`invoice.payment_failed`、`customer.subscription.updated`、`customer.subscription.deleted`、`charge.refunded`、`charge.dispute.created` 和 `radar.early_fraud_warning.created`。客户门户允许更换银行卡和查看发票；取消和退款通过“设置”进行，以保证 30 天规则。设置 `STRIPE_WALLET` 之前，先在账户的支付方式中开通支付宝和微信支付。服务条款在 `/legal/terms`；退款政策在 `/legal/refunds`，它用同一份文本重述服务条款的退款规则；网站底部链接这两页，这是支付服务商的要求。删除账号会立即结束其付费的银行卡方案。
 
-此外，在 Stripe 账户中：把账单显示名（statement descriptor）设为 `GREATACADEMY.DEV`，并在公开信息中填写客服地址，让付款人认得这笔扣款；开启智能重试（Smart Retries）和银行卡扣款失败的邮件；添加 Radar 规则，拒绝 CVC 或邮编校验失败的付款，并在风险偏高时要求 3D Secure，因为经过验证的付款的欺诈损失由发卡行承担。
+端点固定使用服务器 Stripe 库的 API 版本，使事件的结构与服务器读取的一致；升级库的版本需要新建端点。服务器的密钥是受限密钥，拥有除敏感操作（提现、转账、发卡）之外的所有权限。
+
+此外，在 Stripe 账户中：把账单显示名（statement descriptor）设为 `GREATACADEMY.DEV`，并在公开信息中填写客服地址、服务条款地址和隐私政策地址，让付款人认得这笔扣款；开启智能重试（Smart Retries）、银行卡扣款失败和银行卡即将到期的邮件，以及在所有重试失败后取消订阅。账户保持 Radar Lite，它在标准费率下免费，用 Stripe 的模型审查银行卡付款；自定义规则（例如拒绝 CVC 或邮编校验失败的付款，或在风险偏高时要求 3D Secure）需要按审查笔数收费的 Radar Plus，等出现争议或欺诈预警时再开启。
 
 在 App Store Connect 中：签署付费应用协议并填写银行和税务信息；为 `dev.greatacademy.app` 创建应用记录；按 §1 的价格创建订阅群组及其六个产品；创建内购密钥；并把生产和沙盒环境的 App Store 服务器通知 V2 地址设为 `https://greatacademy.dev/api/apple`。沙盒测试员在登录沙盒账号的设备上购买。
