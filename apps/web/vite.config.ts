@@ -4,6 +4,7 @@ import { cloudflare } from "@cloudflare/vite-plugin";
 import tailwindcss from "@tailwindcss/vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import react from "@vitejs/plugin-react";
+import { fumadocsMdx } from "fumadocs-mdx/vite";
 import { defineConfig, type Plugin } from "vite";
 
 /**
@@ -82,7 +83,9 @@ export default defineConfig({
     host: process.env.DEV_HOST,
     proxy: { "/api": { target: process.env.API_URL ?? "http://localhost:4701", xfwd: true } },
   },
+  // fumadocsMdx compiles the documentation and the blog, content/docs and content/blog (src/lib/docs.ts).
   plugins: [
+    fumadocsMdx(),
     embedAssets(),
     illustrationAssets(),
     audioFiles(),

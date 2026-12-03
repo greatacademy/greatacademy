@@ -17,8 +17,8 @@ import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
 const descriptions = {
-  en: "Adaptive mathematics, English and Chinese from first grade to university: start where you are, learn in small steps, and review just before you would forget. Parents see the progress and set the pace.",
-  zh: "从小学一年级到大学的自适应数学、英语和语文：从真实水平开始，小步学习，在快要忘记之前复习。家长看得见进度，定得了节奏。",
+  en: "AI-native learning from first grade to university, for self-study, homeschooling and alongside school: mathematics, English and Chinese, with more subjects on the way. Start where you are, learn in small steps, and review just before you would forget.",
+  zh: "从小学一年级到大学的 AI 原生学习，适合自学、在家上学，也能配合学校：数学、英语、语文，更多学科陆续加入。从真实水平开始，小步学习，在快要忘记之前复习。",
 };
 
 /** organization describes Great Academy to search engines, as structured data. */
@@ -31,7 +31,7 @@ const organization = JSON.stringify({
 });
 
 /** MARKETING_ROUTES are the pages that introduce Great Academy: edge to edge, in the logo's colors, without a sidebar. */
-const MARKETING_ROUTES = ["/landing", "/subjects/$subject"];
+const MARKETING_ROUTES = ["/landing", "/subjects/$subject", "/about", "/pricing", "/blog/", "/blog/$slug"];
 
 export const Route = createRootRoute({
   loader: async () => ({ locale: await getLocale() }),
@@ -111,9 +111,11 @@ function Root() {
   const brand = landing || (index && !session && (!isPending || signedInHint !== true));
   // A task fills the screen: no header and no sidebar, only its own bar with the way out (docs/experience.md §3).
   const task = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/session/$sessionId") });
+  // The documentation has fumadocs' own layout, with its own bar (routes/docs/$.tsx).
+  const docs = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/docs/$") });
   // The page leaves room for the sidebar only once it is drawn, which waits for the session: room left empty would push
   // the page, and its "Loading…", off center.
-  const sidebar = !!session && !landing && !task;
+  const sidebar = !!session && !landing && !task && !docs;
   const [queryClient] = useState(
     () => new QueryClient({ defaultOptions: { queries: { staleTime: 10_000, retry: shouldRetry, refetchOnWindowFocus: false } } }),
   );
@@ -125,11 +127,11 @@ function Root() {
         <SubjectStyles />
         {/* The wrapper only carries the landing pages' colors to the header and the page; it lays nothing out. */}
         <div className={brand ? "brand contents" : "contents"}>
-          {!task && <Header sidebar={sidebar} />}
+          {!task && !docs && <Header sidebar={sidebar} marketing={brand} />}
           <div className={sidebar ? "lg:pl-[var(--sidebar-width,200px)]" : ""}>
             <main
               className={
-                task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`
+                task ? "mx-auto max-w-3xl px-4 pb-24" : bare || docs ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`
               }
             >
               <Outlet />

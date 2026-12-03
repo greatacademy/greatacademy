@@ -1,5 +1,20 @@
 import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
-import { ArrowRight, Bell, CaretDown, Check, CheckCircle, type Icon, LockKey, ShieldCheck, Target, XCircle } from "@phosphor-icons/react";
+import {
+  ArrowRight,
+  Bell,
+  CaretDown,
+  ChalkboardTeacher,
+  Check,
+  CheckCircle,
+  HouseLine,
+  type Icon,
+  LockKey,
+  Plus,
+  ShieldCheck,
+  Student,
+  Target,
+  XCircle,
+} from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { type ReactNode, useState } from "react";
@@ -257,7 +272,40 @@ function SubjectCards({ subjects }: { subjects: readonly Subject[] }) {
           </Link>
         );
       })}
+      <div className="flex items-start gap-3 rounded-2xl border border-dashed border-line px-6 py-4 text-sm text-muted md:col-span-3">
+        <Plus size={18} weight="bold" className="mt-0.5 shrink-0 text-accent" />
+        {t.moreSubjects}
+      </div>
     </div>
+  );
+}
+
+/** AudienceSection says why Great Academy exists in the age of AI, and whom it serves. */
+function AudienceSection() {
+  const t = useLandingText();
+  const icons: readonly Icon[] = [Student, HouseLine, ChalkboardTeacher];
+  return (
+    <Section id="why" title={t.audienceTitle} intro={t.audienceIntro}>
+      <div className="space-y-8">
+        <div className="grid gap-5 md:grid-cols-3">
+          {t.audiences.map((a, i) => {
+            const AudienceIcon = icons[i] ?? Student;
+            return (
+              <div key={a.title} className="space-y-3 rounded-2xl border border-line bg-surface p-6 shadow-card">
+                <span className="flex size-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
+                  <AudienceIcon size={24} weight="duotone" />
+                </span>
+                <h3 className="text-lg font-semibold">{a.title}</h3>
+                <p className="text-muted">{a.body}</p>
+              </div>
+            );
+          })}
+        </div>
+        <Link to="/about" className="inline-flex items-center gap-1.5 font-semibold text-accent">
+          {t.readApproach} <ArrowRight size={16} weight="bold" />
+        </Link>
+      </div>
+    </Section>
   );
 }
 
@@ -375,8 +423,8 @@ function ParentsSection({ subjects }: { subjects: readonly Subject[] }) {
   );
 }
 
-/** PricingSection shows the plans' prices, monthly or yearly, with the refund that stands in for a trial. */
-export function PricingSection() {
+/** PricingPlans shows the plans' prices, monthly or yearly, with the refund that stands in for a trial. */
+export function PricingPlans() {
   const t = useLandingText();
   const prices = usePrices();
   const [yearly, setYearly] = useState(false);
@@ -386,67 +434,65 @@ export function PricingSection() {
     { title: t.allSubjects, body: t.allSubjectsBody, cents: price(prices?.allMonth ?? 0, prices?.allYear ?? 0), best: true },
   ];
   return (
-    <Section id="pricing" eyebrow={t.nav.pricing} title={t.pricingTitle} intro={t.pricingIntro}>
-      <div className="space-y-6">
-        <fieldset className="inline-flex rounded-xl border border-line bg-page p-1">
-          <legend className="sr-only">{t.nav.pricing}</legend>
-          {[false, true].map((y) => (
-            <label
-              key={String(y)}
-              className={`relative cursor-pointer rounded-lg px-4 py-1.5 text-sm font-medium transition has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${yearly === y ? "bg-surface text-ink shadow-card" : "text-muted hover:text-ink"}`}
-            >
-              <input type="radio" name="interval" className="sr-only" checked={yearly === y} onChange={() => setYearly(y)} />
-              {y ? t.yearly : t.monthly}
-              {y && <span className="ml-1.5 text-xs text-good">{t.yearlySaving}</span>}
-            </label>
-          ))}
-        </fieldset>
-        <div className="grid max-w-4xl gap-5 md:grid-cols-2">
-          {plans.map((p) => (
-            <div
-              key={p.title}
-              className={`flex flex-col gap-5 rounded-2xl border bg-surface p-6 ${p.best ? "border-accent shadow-lift ring-1 ring-accent" : "border-line shadow-card"}`}
-            >
-              <div className="space-y-1.5">
-                <h3 className="text-lg font-semibold">{p.title}</h3>
-                <p className="text-sm text-muted">{p.body}</p>
-              </div>
-              <div className="text-4xl font-semibold tracking-tight">
-                {p.cents} <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>
-              </div>
-              <ul className="space-y-2 text-sm">
-                {t.included.map((line) => (
-                  <li key={line} className="flex gap-2">
-                    <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-good" />
-                    {line}
-                  </li>
-                ))}
-              </ul>
-              <StartLink variant={p.best ? "primary" : "secondary"} className="mt-auto w-full" />
+    <div className="space-y-6">
+      <fieldset className="inline-flex rounded-xl border border-line bg-page p-1">
+        <legend className="sr-only">{t.nav.pricing}</legend>
+        {[false, true].map((y) => (
+          <label
+            key={String(y)}
+            className={`relative cursor-pointer rounded-lg px-4 py-1.5 text-sm font-medium transition has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${yearly === y ? "bg-surface text-ink shadow-card" : "text-muted hover:text-ink"}`}
+          >
+            <input type="radio" name="interval" className="sr-only" checked={yearly === y} onChange={() => setYearly(y)} />
+            {y ? t.yearly : t.monthly}
+            {y && <span className="ml-1.5 text-xs text-good">{t.yearlySaving}</span>}
+          </label>
+        ))}
+      </fieldset>
+      <div className="grid max-w-4xl gap-5 md:grid-cols-2">
+        {plans.map((p) => (
+          <div
+            key={p.title}
+            className={`flex flex-col gap-5 rounded-2xl border bg-surface p-6 ${p.best ? "border-accent shadow-lift ring-1 ring-accent" : "border-line shadow-card"}`}
+          >
+            <div className="space-y-1.5">
+              <h3 className="text-lg font-semibold">{p.title}</h3>
+              <p className="text-sm text-muted">{p.body}</p>
             </div>
-          ))}
-        </div>
-        <p className="flex max-w-3xl items-start gap-2 text-sm text-muted">
-          <ShieldCheck size={18} weight="duotone" className="mt-0.5 shrink-0 text-good" />
-          <span>
-            {t.refund}{" "}
-            <Link to="/legal/$page" params={{ page: "refunds" }} className="font-medium text-accent underline-offset-2 hover:underline">
-              {t.refundLink}
-            </Link>
-          </span>
-        </p>
+            <div className="text-4xl font-semibold tracking-tight">
+              {p.cents} <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>
+            </div>
+            <ul className="space-y-2 text-sm">
+              {t.included.map((line) => (
+                <li key={line} className="flex gap-2">
+                  <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-good" />
+                  {line}
+                </li>
+              ))}
+            </ul>
+            <StartLink variant={p.best ? "primary" : "secondary"} className="mt-auto w-full" />
+          </div>
+        ))}
       </div>
-    </Section>
+      <p className="flex max-w-3xl items-start gap-2 text-sm text-muted">
+        <ShieldCheck size={18} weight="duotone" className="mt-0.5 shrink-0 text-good" />
+        <span>
+          {t.refund}{" "}
+          <Link to="/legal/$page" params={{ page: "refunds" }} className="font-medium text-accent underline-offset-2 hover:underline">
+            {t.refundLink}
+          </Link>
+        </span>
+      </p>
+    </div>
   );
 }
 
-/** Faq lists the questions a landing page answers, each opening in place. */
-function Faq() {
+/** Faq lists questions and their answers, each opening in place: the landing page's own unless given. */
+export function Faq({ title, items }: { title?: string; items?: readonly { q: string; a: string }[] }) {
   const t = useLandingText();
   return (
-    <Section id="faq" title={t.faqTitle}>
+    <Section id="faq" title={title ?? t.faqTitle}>
       <div className="max-w-3xl divide-y divide-line border-y border-line">
-        {t.faq.map((item) => (
+        {(items ?? t.faq).map((item) => (
           <details key={item.q} className="group py-4">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
               {item.q}
@@ -516,11 +562,17 @@ export function LandingFooter() {
                 {m.courses}
               </Link>
             </li>
+            <li className="text-sm text-muted/80">{t.footer.moreSoon}</li>
           </ul>
         </nav>
         <nav aria-label={t.footer.product}>
           <div className={head}>{t.footer.product}</div>
           <ul className="space-y-2">
+            <li>
+              <Link to="/about" className={link}>
+                {t.nav.about}
+              </Link>
+            </li>
             <li>
               <Link to={home} hash="how" className={link}>
                 {t.nav.how}
@@ -532,8 +584,18 @@ export function LandingFooter() {
               </Link>
             </li>
             <li>
-              <Link to={home} hash="pricing" className={link}>
+              <Link to="/pricing" className={link}>
                 {t.nav.pricing}
+              </Link>
+            </li>
+            <li>
+              <Link to="/blog" className={link}>
+                {t.nav.blog}
+              </Link>
+            </li>
+            <li>
+              <Link to="/docs/$" params={{ _splat: "" }} className={link}>
+                {t.nav.docs}
               </Link>
             </li>
             <li>
@@ -571,13 +633,12 @@ export function LandingFooter() {
 /** StickyStart keeps the main action at the foot of a phone's screen while a visitor reads, signed out only. */
 export function StickyStart() {
   const t = useLandingText();
-  const prices = usePrices();
   const { data: session } = useSession();
   if (session) return null;
   return (
     <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-page/95 px-4 py-3 backdrop-blur sm:hidden">
       <div className="flex items-center gap-3">
-        <p className="min-w-0 flex-1 text-xs text-muted">{t.promise(prices ? dollars(prices.subjectMonth) : undefined)}</p>
+        <p className="min-w-0 flex-1 text-sm font-medium">{t.endTitle}</p>
         <Link to="/sign-up" className={buttonClass("primary", "shrink-0")}>
           {t.nav.start}
         </Link>
@@ -589,7 +650,6 @@ export function StickyStart() {
 /** Landing introduces Great Academy to someone who has not used it, and lets them try it before signing up. */
 export function Landing() {
   const t = useLandingText();
-  const prices = usePrices();
   const catalog = useCatalog().data;
   const subjects = catalog?.subjects ?? [];
   const courses = catalog?.courses.filter((c) => !c.retired).length ?? 0;
@@ -617,7 +677,7 @@ export function Landing() {
             <div className="space-y-1.5 text-sm text-muted">
               <p className="flex items-start gap-2">
                 <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-good" />
-                {t.promise(prices ? dollars(prices.subjectMonth) : undefined)}
+                {t.promise}
               </p>
               <p className="pl-[26px]">{t.facts}</p>
             </div>
@@ -639,19 +699,19 @@ export function Landing() {
         </dl>
       </div>
 
-      <Section id="subjects" title={t.subjectsTitle} intro={t.subjectsIntro}>
+      <AudienceSection />
+
+      <Section id="subjects" tint title={t.subjectsTitle} intro={t.subjectsIntro}>
         <SubjectCards subjects={subjects} />
       </Section>
 
-      <Section id="how" tint title={t.howTitle} intro={t.howIntro}>
+      <Section id="how" title={t.howTitle} intro={t.howIntro}>
         <HowSteps />
       </Section>
 
       <TrySection subjects={subjects} />
 
       <ParentsSection subjects={subjects} />
-
-      <PricingSection />
 
       <CatalogSection subjects={subjects} />
 

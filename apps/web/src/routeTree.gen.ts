@@ -11,14 +11,17 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SubjectRouteRouteImport } from './routes/$subject/route'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccessRouteImport } from './routes/access'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AgeRouteImport } from './routes/age'
 import { Route as DeviceRouteImport } from './routes/device'
+import { Route as DocsSearchRouteImport } from './routes/docs-search'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LandingRouteImport } from './routes/landing'
 import { Route as LeagueRouteImport } from './routes/league'
 import { Route as PlansRouteImport } from './routes/plans'
+import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SettingsRouteRouteImport } from './routes/settings/route'
 import { Route as SignInRouteImport } from './routes/sign-in'
@@ -40,8 +43,11 @@ import { Route as AdminReportsRouteImport } from './routes/admin/reports'
 import { Route as AdminSessionsRouteImport } from './routes/admin/sessions'
 import { Route as AdminVerificationsRouteImport } from './routes/admin/verifications'
 import { Route as AudioSplatRouteImport } from './routes/audio/$'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as CoursesIndexRouteImport } from './routes/courses/index'
 import { Route as CoursesCourseIdRouteImport } from './routes/courses/$courseId'
+import { Route as DocsSplatRouteImport } from './routes/docs/$'
 import { Route as GuardianIndexRouteImport } from './routes/guardian/index'
 import { Route as GuardianLearnerIdRouteImport } from './routes/guardian/$learnerId'
 import { Route as LegalPageRouteImport } from './routes/legal/$page'
@@ -68,6 +74,11 @@ const SubjectRouteRoute = SubjectRouteRouteImport.update({
   path: '/$subject',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AccessRoute = AccessRouteImport.update({
   id: '/access',
   path: '/access',
@@ -88,6 +99,11 @@ const DeviceRoute = DeviceRouteImport.update({
   path: '/device',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DocsSearchRoute = DocsSearchRouteImport.update({
+  id: '/docs-search',
+  path: '/docs-search',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
   id: '/forgot-password',
   path: '/forgot-password',
@@ -106,6 +122,11 @@ const LeagueRoute = LeagueRouteImport.update({
 const PlansRoute = PlansRouteImport.update({
   id: '/plans',
   path: '/plans',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PricingRoute = PricingRouteImport.update({
+  id: '/pricing',
+  path: '/pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ResetPasswordRoute = ResetPasswordRouteImport.update({
@@ -213,6 +234,16 @@ const AudioSplatRoute = AudioSplatRouteImport.update({
   path: '/audio/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CoursesIndexRoute = CoursesIndexRouteImport.update({
   id: '/courses/',
   path: '/courses/',
@@ -221,6 +252,11 @@ const CoursesIndexRoute = CoursesIndexRouteImport.update({
 const CoursesCourseIdRoute = CoursesCourseIdRouteImport.update({
   id: '/courses/$courseId',
   path: '/courses/$courseId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocsSplatRoute = DocsSplatRouteImport.update({
+  id: '/docs/$',
+  path: '/docs/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GuardianIndexRoute = GuardianIndexRouteImport.update({
@@ -308,13 +344,16 @@ export interface FileRoutesByFullPath {
   '/$subject': typeof SubjectRouteRouteWithChildren
   '/admin': typeof AdminRouteRouteWithChildren
   '/settings': typeof SettingsRouteRouteWithChildren
+  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
+  '/docs-search': typeof DocsSearchRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
+  '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
@@ -333,7 +372,9 @@ export interface FileRoutesByFullPath {
   '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
+  '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
@@ -343,6 +384,7 @@ export interface FileRoutesByFullPath {
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/courses/': typeof CoursesIndexRoute
   '/guardian/': typeof GuardianIndexRoute
   '/settings/': typeof SettingsIndexRoute
@@ -355,13 +397,16 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
+  '/docs-search': typeof DocsSearchRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
+  '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
@@ -380,7 +425,9 @@ export interface FileRoutesByTo {
   '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
+  '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
@@ -390,6 +437,7 @@ export interface FileRoutesByTo {
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject': typeof SubjectIndexRoute
   '/admin': typeof AdminIndexRoute
+  '/blog': typeof BlogIndexRoute
   '/courses': typeof CoursesIndexRoute
   '/guardian': typeof GuardianIndexRoute
   '/settings': typeof SettingsIndexRoute
@@ -406,13 +454,16 @@ export interface FileRoutesById {
   '/$subject': typeof SubjectRouteRouteWithChildren
   '/admin': typeof AdminRouteRouteWithChildren
   '/settings': typeof SettingsRouteRouteWithChildren
+  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
+  '/docs-search': typeof DocsSearchRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
+  '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
@@ -431,7 +482,9 @@ export interface FileRoutesById {
   '/admin/sessions': typeof AdminSessionsRoute
   '/admin/verifications': typeof AdminVerificationsRoute
   '/audio/$': typeof AudioSplatRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/courses/$courseId': typeof CoursesCourseIdRoute
+  '/docs/$': typeof DocsSplatRoute
   '/guardian/$learnerId': typeof GuardianLearnerIdRoute
   '/legal/$page': typeof LegalPageRoute
   '/session/$sessionId': typeof SessionSessionIdRoute
@@ -441,6 +494,7 @@ export interface FileRoutesById {
   '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/courses/': typeof CoursesIndexRoute
   '/guardian/': typeof GuardianIndexRoute
   '/settings/': typeof SettingsIndexRoute
@@ -458,13 +512,16 @@ export interface FileRouteTypes {
     | '/$subject'
     | '/admin'
     | '/settings'
+    | '/about'
     | '/access'
     | '/age'
     | '/device'
+    | '/docs-search'
     | '/forgot-password'
     | '/landing'
     | '/league'
     | '/plans'
+    | '/pricing'
     | '/reset-password'
     | '/sign-in'
     | '/sign-up'
@@ -483,7 +540,9 @@ export interface FileRouteTypes {
     | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
+    | '/blog/$slug'
     | '/courses/$courseId'
+    | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
     | '/session/$sessionId'
@@ -493,6 +552,7 @@ export interface FileRouteTypes {
     | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
+    | '/blog/'
     | '/courses/'
     | '/guardian/'
     | '/settings/'
@@ -505,13 +565,16 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
     | '/access'
     | '/age'
     | '/device'
+    | '/docs-search'
     | '/forgot-password'
     | '/landing'
     | '/league'
     | '/plans'
+    | '/pricing'
     | '/reset-password'
     | '/sign-in'
     | '/sign-up'
@@ -530,7 +593,9 @@ export interface FileRouteTypes {
     | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
+    | '/blog/$slug'
     | '/courses/$courseId'
+    | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
     | '/session/$sessionId'
@@ -540,6 +605,7 @@ export interface FileRouteTypes {
     | '/subjects/$subject'
     | '/$subject'
     | '/admin'
+    | '/blog'
     | '/courses'
     | '/guardian'
     | '/settings'
@@ -555,13 +621,16 @@ export interface FileRouteTypes {
     | '/$subject'
     | '/admin'
     | '/settings'
+    | '/about'
     | '/access'
     | '/age'
     | '/device'
+    | '/docs-search'
     | '/forgot-password'
     | '/landing'
     | '/league'
     | '/plans'
+    | '/pricing'
     | '/reset-password'
     | '/sign-in'
     | '/sign-up'
@@ -580,7 +649,9 @@ export interface FileRouteTypes {
     | '/admin/sessions'
     | '/admin/verifications'
     | '/audio/$'
+    | '/blog/$slug'
     | '/courses/$courseId'
+    | '/docs/$'
     | '/guardian/$learnerId'
     | '/legal/$page'
     | '/session/$sessionId'
@@ -590,6 +661,7 @@ export interface FileRouteTypes {
     | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
+    | '/blog/'
     | '/courses/'
     | '/guardian/'
     | '/settings/'
@@ -606,22 +678,28 @@ export interface RootRouteChildren {
   SubjectRouteRoute: typeof SubjectRouteRouteWithChildren
   AdminRouteRoute: typeof AdminRouteRouteWithChildren
   SettingsRouteRoute: typeof SettingsRouteRouteWithChildren
+  AboutRoute: typeof AboutRoute
   AccessRoute: typeof AccessRoute
   AgeRoute: typeof AgeRoute
   DeviceRoute: typeof DeviceRoute
+  DocsSearchRoute: typeof DocsSearchRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   LandingRoute: typeof LandingRoute
   LeagueRoute: typeof LeagueRoute
   PlansRoute: typeof PlansRoute
+  PricingRoute: typeof PricingRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   SignInRoute: typeof SignInRoute
   SignUpRoute: typeof SignUpRoute
   AudioSplatRoute: typeof AudioSplatRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   CoursesCourseIdRoute: typeof CoursesCourseIdRoute
+  DocsSplatRoute: typeof DocsSplatRoute
   GuardianLearnerIdRoute: typeof GuardianLearnerIdRoute
   LegalPageRoute: typeof LegalPageRoute
   SessionSessionIdRoute: typeof SessionSessionIdRoute
   SubjectsSubjectRoute: typeof SubjectsSubjectRoute
+  BlogIndexRoute: typeof BlogIndexRoute
   CoursesIndexRoute: typeof CoursesIndexRoute
   GuardianIndexRoute: typeof GuardianIndexRoute
 }
@@ -640,6 +718,13 @@ declare module '@tanstack/react-router' {
       path: '/$subject'
       fullPath: '/$subject'
       preLoaderRoute: typeof SubjectRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/access': {
@@ -670,6 +755,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeviceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/docs-search': {
+      id: '/docs-search'
+      path: '/docs-search'
+      fullPath: '/docs-search'
+      preLoaderRoute: typeof DocsSearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/forgot-password': {
       id: '/forgot-password'
       path: '/forgot-password'
@@ -696,6 +788,13 @@ declare module '@tanstack/react-router' {
       path: '/plans'
       fullPath: '/plans'
       preLoaderRoute: typeof PlansRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pricing': {
+      id: '/pricing'
+      path: '/pricing'
+      fullPath: '/pricing'
+      preLoaderRoute: typeof PricingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reset-password': {
@@ -845,6 +944,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AudioSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/courses/': {
       id: '/courses/'
       path: '/courses'
@@ -857,6 +970,13 @@ declare module '@tanstack/react-router' {
       path: '/courses/$courseId'
       fullPath: '/courses/$courseId'
       preLoaderRoute: typeof CoursesCourseIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/docs/$': {
+      id: '/docs/$'
+      path: '/docs/$'
+      fullPath: '/docs/$'
+      preLoaderRoute: typeof DocsSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guardian/': {
@@ -1055,22 +1175,28 @@ const rootRouteChildren: RootRouteChildren = {
   SubjectRouteRoute: SubjectRouteRouteWithChildren,
   AdminRouteRoute: AdminRouteRouteWithChildren,
   SettingsRouteRoute: SettingsRouteRouteWithChildren,
+  AboutRoute: AboutRoute,
   AccessRoute: AccessRoute,
   AgeRoute: AgeRoute,
   DeviceRoute: DeviceRoute,
+  DocsSearchRoute: DocsSearchRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   LandingRoute: LandingRoute,
   LeagueRoute: LeagueRoute,
   PlansRoute: PlansRoute,
+  PricingRoute: PricingRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   SignInRoute: SignInRoute,
   SignUpRoute: SignUpRoute,
   AudioSplatRoute: AudioSplatRoute,
+  BlogSlugRoute: BlogSlugRoute,
   CoursesCourseIdRoute: CoursesCourseIdRoute,
+  DocsSplatRoute: DocsSplatRoute,
   GuardianLearnerIdRoute: GuardianLearnerIdRoute,
   LegalPageRoute: LegalPageRoute,
   SessionSessionIdRoute: SessionSessionIdRoute,
   SubjectsSubjectRoute: SubjectsSubjectRoute,
+  BlogIndexRoute: BlogIndexRoute,
   CoursesIndexRoute: CoursesIndexRoute,
   GuardianIndexRoute: GuardianIndexRoute,
 }

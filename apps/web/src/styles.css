@@ -2,6 +2,29 @@
 @import "katex/dist/katex.min.css";
 @import "mathlive/fonts.css";
 @import "@ga/design/theme.css";
+/* fumadocs' layouts of the documentation (routes/docs), in the site's colors below. */
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+
+/* The documentation's colors are the site's, in the visitor's palette and scheme. */
+@theme {
+  --color-fd-background: var(--color-page);
+  --color-fd-foreground: var(--color-ink);
+  --color-fd-muted: var(--color-page);
+  --color-fd-muted-foreground: var(--color-muted);
+  --color-fd-popover: var(--color-surface);
+  --color-fd-popover-foreground: var(--color-ink);
+  --color-fd-card: var(--color-surface);
+  --color-fd-card-foreground: var(--color-ink);
+  --color-fd-border: var(--color-line);
+  --color-fd-primary: var(--color-accent);
+  --color-fd-primary-foreground: var(--color-on-accent);
+  --color-fd-secondary: var(--color-surface);
+  --color-fd-secondary-foreground: var(--color-ink);
+  --color-fd-accent: var(--color-accent-soft);
+  --color-fd-accent-foreground: var(--color-ink);
+  --color-fd-ring: var(--color-accent);
+}
 
 @theme {
   /* A loader that fades in late never flashes on loads that finish quickly. */

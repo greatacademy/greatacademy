@@ -9,6 +9,7 @@ import {
   ChartLineUp,
   Check,
   type Icon,
+  List,
   Monitor,
   Moon,
   PlayCircle,
@@ -170,6 +171,90 @@ function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }
         </Menu.Positioner>
       </Menu.Portal>
     </Menu.Root>
+  );
+}
+
+/**
+ * MarketingNav is the way around the pages that introduce Great Academy, for a visitor and on those pages for anyone:
+ * the subjects in a menu, then the approach, pricing, blog and docs. Below lg it folds into one menu.
+ */
+function MarketingNav() {
+  const { m, tx } = useI18n();
+  const lt = useLandingText();
+  const navigate = useNavigate();
+  const subjects = useCatalog().data?.subjects ?? [];
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const pages = [
+    { to: "/about", label: lt.nav.about },
+    { to: "/pricing", label: lt.nav.pricing },
+    { to: "/blog", label: lt.nav.blog },
+  ] as const;
+  const link = (active: boolean) =>
+    `rounded-lg px-2.5 py-1.5 text-sm font-medium transition outline-none focus-visible:ring-2 focus-visible:ring-accent/25 ${active ? "text-ink" : "text-muted hover:text-ink"}`;
+  const subjectItems = (
+    <>
+      {subjects.map((s) => (
+        <Menu.Item key={s.id} className={menuItem} onClick={() => navigate({ to: "/subjects/$subject", params: { subject: s.id } })}>
+          <span className="flex items-center gap-3">
+            <SubjectMark subject={s} size={24} />
+            {tx(s.title)}
+          </span>
+        </Menu.Item>
+      ))}
+      <div className="px-3 pt-1 pb-2 text-xs text-muted">{lt.footer.moreSoon}</div>
+      <div className="border-t border-line pt-1">
+        <Menu.Item className={menuItem} onClick={() => navigate({ to: "/courses" })}>
+          {m.courses}
+        </Menu.Item>
+      </div>
+    </>
+  );
+  return (
+    <>
+      <nav aria-label="Great Academy" className="ml-4 flex items-center gap-0.5 max-lg:hidden">
+        <Menu.Root>
+          <Menu.Trigger className={`${link(pathname.startsWith("/subjects"))} inline-flex items-center gap-1`}>
+            {lt.nav.subjects} <CaretDown size={12} weight="bold" />
+          </Menu.Trigger>
+          <Menu.Portal>
+            <Menu.Positioner sideOffset={6} align="start" className="z-30">
+              <Menu.Popup className={`${menuPopup} w-60`}>{subjectItems}</Menu.Popup>
+            </Menu.Positioner>
+          </Menu.Portal>
+        </Menu.Root>
+        {pages.map((p) => (
+          <Link key={p.to} to={p.to} className={link(pathname.startsWith(p.to))}>
+            {p.label}
+          </Link>
+        ))}
+        <Link to="/docs/$" params={{ _splat: "" }} className={link(false)}>
+          {lt.nav.docs}
+        </Link>
+      </nav>
+      <Menu.Root>
+        <Menu.Trigger className={buttonClass("ghost", "!p-2 lg:hidden")} aria-label={lt.nav.menu}>
+          <List size={20} />
+        </Menu.Trigger>
+        <Menu.Portal>
+          <Menu.Positioner sideOffset={6} align="start" className="z-30">
+            <Menu.Popup className={`${menuPopup} w-64 max-w-[calc(100vw-2rem)]`}>
+              <div className="px-3 pt-1.5 pb-1 text-xs font-medium text-muted">{lt.nav.subjects}</div>
+              {subjectItems}
+              <div className="mt-1 border-t border-line pt-1">
+                {pages.map((p) => (
+                  <Menu.Item key={p.to} className={menuItem} onClick={() => navigate({ to: p.to })}>
+                    {p.label}
+                  </Menu.Item>
+                ))}
+                <Menu.Item className={menuItem} onClick={() => navigate({ to: "/docs/$", params: { _splat: "" } })}>
+                  {lt.nav.docs}
+                </Menu.Item>
+              </div>
+            </Menu.Popup>
+          </Menu.Positioner>
+        </Menu.Portal>
+      </Menu.Root>
+    </>
   );
 }
 
@@ -395,7 +480,7 @@ function Sidebar({ guards }: { guards: boolean }) {
  * Header is the bar atop every page: the logo, the subject chip and its pages, and the account (docs/experience.md §4).
  * With sidebar, a wide screen shows the Sidebar in its place.
  */
-export function Header({ sidebar }: { sidebar?: boolean }) {
+export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: boolean }) {
   const { m } = useI18n();
   const lt = useLandingText();
   const { data: session } = useSession();
@@ -413,8 +498,10 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
   const guards = (guarded.data?.learners.length ?? 0) > 0;
   // A page of a subject, or a task, which belongs to the subject last shown.
   const subjectId = routeSubject ?? (pathname.startsWith("/session") ? shownSubject : undefined);
-  const subject = session ? subjects.find((s) => s.id === subjectId) : undefined;
-  const place = session && !subject ? placeName(pathname, m) : "";
+  // The pages that introduce Great Academy show their own way around, signed in or not.
+  const visitor = !session || marketing;
+  const subject = !visitor ? subjects.find((s) => s.id === subjectId) : undefined;
+  const place = !visitor && !subject ? placeName(pathname, m) : "";
   const navLink = (active: boolean) =>
     `flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium whitespace-nowrap transition ${active ? "bg-subject-soft text-on-subject-soft" : "text-muted hover:text-ink"}`;
   const base = subject ? `/${subject.id}` : "";
@@ -435,7 +522,7 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
         </>
       )}
       <header className={`sticky top-0 z-20 border-b border-line bg-page/85 backdrop-blur ${sidebar && session ? "lg:hidden" : ""}`}>
-        <div className={`mx-auto flex h-14 items-center justify-between gap-2 px-4 ${session ? "max-w-5xl" : "max-w-6xl sm:px-6"}`}>
+        <div className={`mx-auto flex h-14 items-center justify-between gap-2 px-4 ${visitor ? "max-w-6xl sm:px-6" : "max-w-5xl"}`}>
           <div className="flex min-w-0 items-center gap-1 sm:gap-3">
             <Link
               to="/"
@@ -443,7 +530,7 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
               aria-label="Great Academy"
             >
               <Logo size={26} />
-              <span className={session ? "hidden lg:inline" : ""}>Great Academy</span>
+              <span className={visitor ? "max-[380px]:hidden" : "hidden lg:inline"}>Great Academy</span>
             </Link>
             {subject && (
               <div data-subject={subject.id} className="flex min-w-0 items-center gap-1 sm:gap-2">
@@ -471,32 +558,15 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
                 <span className="truncate text-sm font-semibold">{place}</span>
               </>
             )}
-            {!session && (
-              // A visitor's way around the landing page, whose sections these are (components/Landing.tsx).
-              <nav aria-label="Great Academy" className="ml-4 flex items-center gap-0.5 max-lg:hidden">
-                {(["subjects", "how", "parents", "pricing"] as const).map((hash) => (
-                  <Link
-                    key={hash}
-                    to="/"
-                    hash={hash}
-                    className="rounded-lg px-2.5 py-1.5 text-sm font-medium text-muted transition hover:text-ink"
-                  >
-                    {lt.nav[hash]}
-                  </Link>
-                ))}
-                <Link to="/courses" className="rounded-lg px-2.5 py-1.5 text-sm font-medium text-muted transition hover:text-ink">
-                  {m.courses}
-                </Link>
-              </nav>
-            )}
+            {visitor && <MarketingNav />}
           </div>
           <nav className="flex shrink-0 items-center gap-1">
-            {session && guards && (
+            {!visitor && guards && (
               <Link to="/guardian" className={buttonClass("ghost", "!p-2")} aria-label={m.navLearners} title={m.navLearners}>
                 <UsersThree size={20} />
               </Link>
             )}
-            {session && (
+            {!visitor && (
               <Link to="/league" className={buttonClass("ghost", "!p-2")} aria-label={m.league} title={m.league}>
                 <Trophy size={20} />
               </Link>
@@ -504,7 +574,11 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
             <span className={session ? "max-md:hidden" : ""}>
               <LanguageSelect />
             </span>
-            {session ? (
+            {session && visitor ? (
+              <Link to="/" className={buttonClass("primary", "max-sm:!px-3")}>
+                {lt.nav.goToLearning}
+              </Link>
+            ) : session ? (
               <AccountMenu>
                 <Menu.Trigger className={buttonClass("ghost", "!p-2")} aria-label={m.settings}>
                   <UserCircle size={20} />

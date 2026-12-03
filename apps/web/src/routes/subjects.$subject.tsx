@@ -6,18 +6,15 @@ import {
   HowSteps,
   inner,
   LandingFooter,
-  PricingSection,
   pitchOf,
   Section,
   Shelves,
   StartLink,
   StickyStart,
   TryCard,
-  usePrices,
 } from "../components/Landing.tsx";
 import { NotFoundNote } from "../components/LoadError.tsx";
 import { Spinner } from "../components/ui.tsx";
-import { dollars } from "../lib/billing-text.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { landingText, useLandingText } from "../lib/landing-text.ts";
 import { getLocale } from "../lib/locale.ts";
@@ -49,7 +46,6 @@ function SubjectPage() {
   const t = useLandingText();
   const { m, tx } = useI18n();
   const catalog = useCatalog();
-  const prices = usePrices();
   const subject = catalog.data?.subjects.find((s) => s.id === id);
   const pitch = pitchOf(t.subjects, id);
   if (catalog.isPending) return <Spinner label={m.loading} />;
@@ -88,7 +84,7 @@ function SubjectPage() {
             </div>
             <p className="flex items-start gap-2 text-sm text-muted">
               <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-good" />
-              {t.promise(prices ? dollars(prices.subjectMonth) : undefined)}
+              {t.promise}
             </p>
           </div>
           <TryCard question={pitch.question} label={t.tryLabel} />
@@ -108,7 +104,6 @@ function SubjectPage() {
         <HowSteps />
       </Section>
 
-      <PricingSection />
       <EndBand />
       <LandingFooter />
       <StickyStart />

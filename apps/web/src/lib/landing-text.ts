@@ -32,19 +32,23 @@ const en = {
     how: "How it works",
     parents: "For parents",
     pricing: "Pricing",
+    about: "Our approach",
+    blog: "Blog",
+    docs: "Docs",
+    courses: "Courses",
+    menu: "Menu",
     start: "Get started",
     goToLearning: "Go to my learning",
   },
-  eyebrow: "Mathematics, English and Chinese · from first grade to university",
+  eyebrow: "AI-native learning · from first grade to university",
   title: "Learn what you are ready for. Keep what you learn.",
-  body: "Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten.",
+  body: "When AI can answer anything, what you truly know and can do yourself matters more than ever. Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten.",
   seeHow: "See how it works",
-  promise: (price?: string) =>
-    `${price ? `From ${price} a month per subject · ` : ""}A first payment, if monthly, can be refunded in full within 30 days`,
+  promise: "For learners on their own, homeschooling families, and pupils alongside school",
   facts: "In English and 简体中文 · In any browser, on a computer, tablet or phone",
   stats: (courses: number, subjects: number) => [
     { value: courses.toLocaleString("en"), label: "courses, from first grade to university" },
-    { value: subjects.toLocaleString("en"), label: subjects === 1 ? "subject" : "subjects, each a space of its own" },
+    { value: subjects.toLocaleString("en"), label: "subjects so far, with more on the way" },
   ],
   standardsStat: { value: "School standards", label: "every grade course follows its curriculum" },
   preview: {
@@ -60,9 +64,29 @@ const en = {
       { kind: "Quiz", title: "Eight questions, old and new" },
     ],
   },
-  subjectsTitle: "Three subjects, one way of learning",
+  subjectsTitle: "Mathematics, English and Chinese, with more to come",
   subjectsIntro:
     "Each subject has its own courses, progress and goals, and every grade course follows the curriculum of its grade, so a learner can step back into class at any time.",
+  moreSubjects:
+    "More subjects are on the way. Each new one is taught the same way: placed by a diagnostic, taught in small steps, and reviewed before it fades.",
+  audienceTitle: "Learning for the age of AI",
+  audienceIntro:
+    "AI can now answer almost any question. That makes it more important, not less, that a learner understands and remembers for themselves. Great Academy uses AI to do what a great tutor does: know exactly what each learner knows, teach the next step, and make it last.",
+  audiences: [
+    {
+      title: "Learning on your own",
+      body: "Start in the right place, go at your own pace, and see how far you have come and when you will finish. No class to keep up with, and none to wait for.",
+    },
+    {
+      title: "Homeschooling",
+      body: "A full course for each grade, taught and reviewed step by step. You set the goals and see each child's progress; the course does the planning and the marking.",
+    },
+    {
+      title: "Alongside school",
+      body: "Grade courses follow the curriculum of their grade, so practice at home matches class. Gaps from earlier years are found and filled first, to catch up or to get ahead.",
+    },
+  ],
+  readApproach: "Read about our approach",
   explore: (subject: string) => `Explore ${subject}`,
   courseCount: (n: number) => (n === 1 ? "1 course" : `${n} courses`),
   topicCount: (n: number) => `${n.toLocaleString("en")} topics`,
@@ -171,7 +195,15 @@ const en = {
     },
     {
       q: "What does it cost, and can I get a refund?",
-      a: "The prices are under Pricing above, per learner, monthly or yearly. An account's first payment, if it is monthly, can be refunded in full within 30 days; yearly plans are not refunded.",
+      a: "Plans are per learner, for one subject or for all of them, paid monthly or yearly; the Pricing page has the details. An account's first payment, if it is monthly, can be refunded in full within 30 days; yearly plans are not refunded.",
+    },
+    {
+      q: "Can we use it for homeschooling?",
+      a: "Yes. Each grade course covers the curriculum of its grade, with lessons, reviews and quizzes planned for each learner. A guardian sets the goals and sees each child's progress, and since the courses follow school standards, a learner can join or return to school at any time.",
+    },
+    {
+      q: "Will there be more subjects?",
+      a: "Yes. We keep adding subjects, each a space of its own and taught the same way. The all-subjects plan includes the subjects added later.",
     },
     {
       q: "Is my child's data safe?",
@@ -197,6 +229,7 @@ const en = {
     privacy: "Privacy",
     appearance: "Appearance",
     signIn: "Sign in",
+    moreSoon: "More on the way",
   },
   subjectHow: "How a course teaches",
   subjectCourses: (subject: string) => `Courses of ${subject}`,
@@ -289,18 +322,23 @@ const zh: LandingText = {
     how: "学习方式",
     parents: "家长",
     pricing: "价格",
+    about: "我们的理念",
+    blog: "博客",
+    docs: "文档",
+    courses: "课程",
+    menu: "菜单",
     start: "开始学习",
     goToLearning: "进入我的学习",
   },
-  eyebrow: "数学、英语、语文 · 从小学一年级到大学",
+  eyebrow: "AI 原生的学习方式 · 从小学一年级到大学",
   title: "学你正好能学的，记住你学过的。",
-  body: "Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习。",
+  body: "当 AI 什么都能回答，自己真正懂了什么、会做什么，比以往任何时候都更重要。Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习。",
   seeHow: "了解学习方式",
-  promise: (price) => `${price ? `每个学科每月 ${price} 起 · ` : ""}首次付款如为月付，30 天内可全额退款`,
+  promise: "适合自学的人、在家上学的家庭，也能配合学校的学习",
   facts: "支持 English 和简体中文 · 电脑、平板和手机的浏览器都能用",
   stats: (courses, subjects) => [
     { value: courses.toLocaleString("zh-CN"), label: "门课程，从小学一年级到大学" },
-    { value: subjects.toLocaleString("zh-CN"), label: "个学科，各有自己的进度和目标" },
+    { value: subjects.toLocaleString("zh-CN"), label: "个学科，并在持续增加" },
   ],
   standardsStat: { value: "对齐课标", label: "每门年级课程都遵循本年级的课程标准" },
   preview: {
@@ -316,8 +354,27 @@ const zh: LandingText = {
       { kind: "测验", title: "八道题，新旧知识混合" },
     ],
   },
-  subjectsTitle: "三个学科，同一种学法",
+  subjectsTitle: "数学、英语、语文，更多学科陆续加入",
   subjectsIntro: "每个学科有自己的课程、进度和目标；每门年级课程都遵循本年级的课程标准，学习者随时可以回到学校的进度。",
+  moreSubjects: "更多学科正在陆续加入。每个新学科都用同样的方式来教：先诊断找到起点，再小步教学，在遗忘之前安排复习。",
+  audienceTitle: "为 AI 时代而设计的学习",
+  audienceIntro:
+    "如今 AI 几乎能回答任何问题。正因如此，学习者自己真正理解、真正记住，变得更加重要。Great Academy 用 AI 去做一位好导师会做的事：准确知道每位学习者会什么，教下一步，并让学到的东西留得住。",
+  audiences: [
+    {
+      title: "自学",
+      body: "从合适的地方开始，按自己的节奏学，随时看到学了多少、预计什么时候学完。不用追赶班级，也不用等别人。",
+    },
+    {
+      title: "在家上学",
+      body: "每个年级都有完整的课程，一步一步地教、一遍一遍地复习。你来设定目标、查看每个孩子的进度；排课和批改交给课程。",
+    },
+    {
+      title: "配合学校",
+      body: "年级课程遵循本年级的课程标准，在家的练习和课堂内容一致。先找出并补上以前年级留下的漏洞，再追上或超前。",
+    },
+  ],
+  readApproach: "了解我们的理念",
   explore: (subject) => `了解${subject}`,
   courseCount: (n) => `${n} 门课程`,
   topicCount: (n) => `${n.toLocaleString("zh-CN")} 个知识点`,
@@ -419,7 +476,15 @@ const zh: LandingText = {
     },
     {
       q: "价格是多少？可以退款吗？",
-      a: "价格见上方的“价格”部分，按每位学习者计算，可以按月或按年付费。账户的首次付款如为月付，30 天内可以全额退款；按年付费不退款。",
+      a: "方案按每位学习者计算，可以选一个学科或全部学科，按月或按年付费，详见“价格”页面。账户的首次付款如为月付，30 天内可以全额退款；按年付费不退款。",
+    },
+    {
+      q: "可以用来在家上学吗？",
+      a: "可以。每门年级课程覆盖本年级的课程标准，课程会为每位学习者安排新课、复习和测验。监护人设定目标、查看每个孩子的进度；因为课程遵循学校的标准，学习者随时可以进入或回到学校。",
+    },
+    {
+      q: "以后会有更多学科吗？",
+      a: "会。我们会持续添加学科，每个学科都有自己的空间，用同样的方式来教。“全部学科”方案包含以后加入的学科。",
     },
     {
       q: "孩子的数据安全吗？",
@@ -445,6 +510,7 @@ const zh: LandingText = {
     privacy: "隐私",
     appearance: "外观",
     signIn: "登录",
+    moreSoon: "更多学科陆续加入",
   },
   subjectHow: "课程如何教学",
   subjectCourses: (subject) => `${subject}的课程`,

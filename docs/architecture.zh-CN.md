@@ -47,7 +47,7 @@ Great Academy 是一个自适应学习平台，基于 [The Math Academy Way](the
 | Lint / 格式化 | **Biome** | 一个工具，根目录一份配置 |
 | 测试 | **Vitest** | 每个库都有单元测试；集成测试使用 PGlite |
 | 契约 / RPC | **Protobuf + buf + Connect**（`protobuf-es` v2、`connect-es` v2）、`protovalidate` | Web 与原生应用共用一份契约；原生应用走 JSON 传输 |
-| Web 应用 | **TanStack Start**（Router、Query、Form），运行于 **Cloudflare Workers**；**React 19** | 用 Cloudflare 的 **`cf`** 命令行构建、运行和部署，不用 wrangler；它渲染页面、提供静态文件和录音，不持有 secret |
+| Web 应用 | **TanStack Start**（Router、Query、Form），运行于 **Cloudflare Workers**；**React 19** | 用 Cloudflare 的 **`cf`** 命令行构建、运行和部署，不用 wrangler；它渲染页面、提供静态文件和录音，不持有 secret；文档和博客是由 **fumadocs**（fumadocs-mdx、fumadocs-ui）编译的 MDX |
 | API 服务器 | **Node.js 26**、`node:http`，由 **rolldown** 打包成一个文件；镜像 `ghcr.io/greatacademy/api` | 提供 Connect API、better-auth、Stripe 和 Apple 的通知以及语音服务的调用，所有学科都在进程内编译（§6.1） |
 | UI | **Base UI**、**Tailwind CSS v4**、Phosphor 图标 | 设计 token 来自 `libs/design` |
 | 数学渲染 / 输入 | **KaTeX**（渲染）、**MathLive**（输入）、**Compute Engine**（解析学生答案） | 组件在 `apps/web`；原生应用由应用自身渲染，再显示在 Native Shell 的 `WebView` 中，样式表、字体和 MathLive 从 Web Worker 的 `/embed` 加载 |
@@ -158,7 +158,7 @@ apps/admin-cli ──► libs/proto；╌╌► apps/server，经 HTTP
 
 API 服务器（`apps/server`）用 `src/handler.ts` 应答 `/api` 和 `/voice/v1` 下的一切请求。浏览器、原生应用和 webhook 在网站自己的源上访问 `/api`，即 `https://greatacademy.dev/api/...`：Web Worker（`apps/web/src/server.ts`）把 `/api/` 下的每个请求原样转发到 API 服务器的源站主机 `https://api.greatacademy.dev`，请求体以流传递，重定向原样返回。这个主机在同一个 Cloudflare 区域中，所以 Worker 的子请求在 `CF-Connecting-IP` 中保留学习者的地址。Web 应用的页面在服务端渲染时不含学习者数据，在浏览器中通过 Connect 客户端和 TanStack Query 从自己源上的 `/api` 获取，因此页面在服务端从不需要会话。没有跨源的调用，所以没有 CORS，也没有预检请求。页面语言在服务端决定（`ga-locale` cookie，否则看 `Accept-Language`），所以首屏即为该语言。
 
-`/` 取决于访问者。未登录时是落地页，落地页也可通过 `/landing` 供所有人访问，并在服务端渲染。登录后，打开最近学习的课程的下一个任务；没有课程但有监护学习者的账号转到 `/guardian`，其他没有课程的账号会被问到谁来学习。服务端只凭会话 cookie 就能在两者之间选择，所以已登录的学习者不会看到落地页闪现。课程目录是单独的公开页面 `/courses`，每个学科还有公开介绍页 `/subjects/{subject}`；`robots.txt` 和 `sitemap.xml` 向搜索引擎列出这些公开页面。
+`/` 取决于访问者。未登录时是落地页，落地页也可通过 `/landing` 供所有人访问，并在服务端渲染。登录后，打开最近学习的课程的下一个任务；没有课程但有监护学习者的账号转到 `/guardian`，其他没有课程的账号会被问到谁来学习。服务端只凭会话 cookie 就能在两者之间选择，所以已登录的学习者不会看到落地页闪现。课程目录是单独的公开页面 `/courses`，每个学科还有公开介绍页 `/subjects/{subject}`；理念、价格、博客和文档各有公开页面 `/about`、`/pricing`、`/blog` 和 `/docs`；`robots.txt` 和 `sitemap.xml` 向搜索引擎列出这些公开页面。文档和博客是 `apps/web/content/docs` 和 `apps/web/content/blog` 中的 MDX 文件，英文为 `<name>.mdx`，中文为 `<name>.zh-CN.mdx`，由 fumadocs-mdx 的 Vite 插件编译进 Worker（`src/lib/docs.ts`）；它们的语言取自请求，地址中不带语言。文档由 fumadocs-ui 排版，使用网站的配色；它的搜索是 fumadocs 自带的、覆盖两种语言的搜索，在 `/api/` 之外的 `/docs-search` 应答。
 
 `apps/web/src/server.ts` 是 Worker 的入口，TanStack Start 在这里提供页面、静态文件和录音。`apps/server/src/main.ts` 是 API 服务器的入口：`job daily` 运行 `libs/api/src/retention.ts` 中的保存期限规则和方案提醒，`job quarter` 每 15 分钟运行一次 `libs/api/src/costs.ts` 中的费用检查，把告警用电子邮件发给管理员，并判定已交上的文章（§6）。`PrivacyService` 负责年龄问题、同意、验证和删除（[未成年人数据](minors-data.zh-CN.md)），`libs/api/src/capabilities.ts` 中的 `requireStudy` 是 `StartTask` 之前的关口。`AdminService` 为 `/admin` 的后台和管理命令行提供服务（[管理后台](admin.zh-CN.md)），并拒绝没有该角色的人。`ReportContent` 记录学习者对某一步的报告，按课程内容重建这一步，并记下服务端的构建版本 `GA_VERSION`；`deploy/k8s/push.sh` 把镜像标签作为这个版本写进镜像（[管理后台第 7 节](admin.zh-CN.md#7-内容报告)）。`BillingService` 出售并管理方案（[计费](billing.zh-CN.md)）；计费开启时，`libs/api/src/billing.ts` 中的 `requirePlan` 拒绝在没有方案覆盖的学科中选择课程或开始学习。Stripe 的事件到达 `/api/stripe`；处理程序校验每个签名，把事件读成 `BillingEvent`（`apps/server/src/stripe.ts`），再由 `applyBillingEvent` 记录，重复或迟到的事件不会造成改变。App Store Server Notifications 到达 `/api/apple`（[计费](billing.zh-CN.md) §8）。
 
