@@ -6110,6 +6110,18 @@ export const notDrawn: readonly string[] = [
   "化验",
   "主治医生",
   "副院长",
+  "医嘱",
+  "挂号",
+  "经络",
+  "气血",
+  "食疗",
+  "补品",
+  "调理",
+  "上火",
+  "阴阳",
+  "中成药",
+  "殖",
+  "濒",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
