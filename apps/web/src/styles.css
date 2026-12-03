@@ -403,3 +403,40 @@ ruby rt {
 .figure-ga .result {
   color: var(--color-good);
 }
+
+/*
+ * .scroll-on-hover is a row that scrolls sideways, such as a session's steps bar: its scroll bar is drawn by the page, a
+ * thin line that never widens under the pointer as the system's does, shows only under the pointer and keeps its room
+ * while hidden, so the row never moves as it appears; a touch screen, which swipes, has none. Chrome and Safari draw it
+ * from the ::-webkit-scrollbar rules, which scrollbar-width or scrollbar-color would turn off, so those are Firefox's.
+ */
+.scroll-on-hover::-webkit-scrollbar {
+  height: 4px;
+}
+.scroll-on-hover::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-on-hover::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 9999px;
+}
+.scroll-on-hover:hover::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--color-muted) 55%, transparent);
+}
+@supports not selector(::-webkit-scrollbar) {
+  .scroll-on-hover {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+  .scroll-on-hover:hover {
+    scrollbar-color: color-mix(in oklab, var(--color-muted) 55%, transparent) transparent;
+  }
+}
+@media (hover: none) {
+  .scroll-on-hover {
+    scrollbar-width: none;
+  }
+  .scroll-on-hover::-webkit-scrollbar {
+    display: none;
+  }
+}

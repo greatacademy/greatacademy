@@ -1,5 +1,6 @@
 import { type Mark, type Step, type StepGroup, type StepTarget, sameTarget } from "@ga/design";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { useI18n } from "../lib/i18n.tsx";
 
@@ -11,27 +12,69 @@ const tone: Record<Mark, string> = {
   future: "bg-line",
 };
 
+/** Edges is which ways a scrolled row can still go. */
+type Edges = { left: boolean; right: boolean };
+
+/** fade is how wide the edge a row can scroll toward fades, about two segments. */
+const fade = 32;
+
 /**
  * StepsBar is a session's steps as a row of segments, a group per knowledge point in a lesson: each step gone through
- * opens to look back at, the step looked at is ringed, and the arrows move one step back or on. The segments are thin,
- * so that a short one, as in a session of many steps, still reads as a bar; the ring of the step looked at is inside
- * its segment, with no gap, as in the app.
+ * opens to look back at, and the step looked at is ringed, inside its segment, with no gap, as in the app. A segment is
+ * never narrower than it reads; a session of more steps than the bar holds, as a diagnostic of sixty questions, scrolls
+ * sideways, by a swipe, a wheel or the arrows, which are on only toward a way it can go. The edge it can scroll toward
+ * fades, and the step looked at is kept in view.
  */
 export function StepsBar({
   groups,
   looking,
   onOpen,
-  onPrevious,
-  onNext,
 }: {
   groups: readonly StepGroup[];
   /** looking is the step shown now. */
   looking: StepTarget;
   onOpen(target: StepTarget): void;
-  onPrevious?: () => void;
-  onNext?: () => void;
 }) {
   const { m } = useI18n();
+  const scroller = useRef<HTMLDivElement>(null);
+  const row = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState<Edges>({ left: false, right: false });
+  // The room a classic scroll bar keeps below the row is kept above it too, so the row stays level with the arrows.
+  const [gutter, setGutter] = useState(0);
+  const measure = useCallback(() => {
+    const el = scroller.current;
+    if (!el) return;
+    const left = el.scrollLeft > 1;
+    const right = el.scrollLeft + el.clientWidth < el.scrollWidth - 1;
+    setEdges((e) => (e.left === left && e.right === right ? e : { left, right }));
+    setGutter(el.offsetHeight - el.clientHeight);
+  }, []);
+  useEffect(() => {
+    const el = scroller.current;
+    if (!el || !row.current) return;
+    const watch = new ResizeObserver(measure);
+    watch.observe(el);
+    watch.observe(row.current);
+    return () => watch.disconnect();
+  }, [measure]);
+  // The step looked at, or the one asked now, scrolls into view clear of the fading edges.
+  const shown = useRef(false);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: on each step looked at and each change of the steps
+  useEffect(() => {
+    const el = scroller.current;
+    const step = el?.querySelector<HTMLElement>('[aria-current="step"]') ?? el?.querySelector<HTMLElement>("[data-now]");
+    if (!el || !step) return;
+    const box = el.getBoundingClientRect();
+    const at = step.getBoundingClientRect();
+    const by = at.left < box.left + fade ? at.left - box.left - fade : at.right > box.right - fade ? at.right - box.right + fade : 0;
+    if (by !== 0) el.scrollBy({ left: by, behavior: shown.current ? "smooth" : "instant" });
+    shown.current = true;
+    measure();
+  }, [looking, groups]);
+  const page = (way: -1 | 1) => {
+    const el = scroller.current;
+    if (el) el.scrollBy({ left: way * Math.max(el.clientWidth - 2 * fade, fade), behavior: "smooth" });
+  };
   const arrow = "flex size-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-line/50 disabled:opacity-30";
   let question = 0;
   const label = (step: Step) => {
@@ -42,52 +85,72 @@ export function StepsBar({
   };
   return (
     <nav aria-label={m.stepsBar} className="flex items-center gap-1">
-      <button type="button" className={arrow} onClick={onPrevious} disabled={!onPrevious} aria-label={m.previousStep}>
+      <button type="button" className={arrow} onClick={() => page(-1)} disabled={!edges.left} aria-label={m.scrollStepsBack}>
         <CaretLeft size={18} weight="bold" />
       </button>
-      <div className="flex min-w-0 flex-1 items-center gap-3">
-        {groups.map((g, gi) => (
-          <fieldset
-            // biome-ignore lint/suspicious/noArrayIndexKey: groups are positional
-            key={gi}
-            aria-label={g.knowledgePoint !== undefined ? m.step(g.knowledgePoint + 1, groups.length) : undefined}
-            className="m-0 flex min-w-0 flex-1 items-center gap-1 border-0 p-0"
-            style={{ flexGrow: g.steps.length }}
-          >
-            {g.steps.map((step, si) => {
-              const name = label(step);
-              const open = step.target;
-              const ringed = open && sameTarget(open, looking);
-              const now = step.marks.includes("current");
-              return (
-                <button
-                  // biome-ignore lint/suspicious/noArrayIndexKey: steps are positional
-                  key={si}
-                  type="button"
-                  disabled={!open}
-                  onClick={() => open && onOpen(open)}
-                  title={open ? name : `${name} · ${m.stepFuture}`}
-                  aria-label={open ? name : `${name} · ${m.stepFuture}`}
-                  aria-current={ringed ? "step" : undefined}
-                  className={`group flex h-6 min-w-2 flex-1 items-center rounded-full ${open ? "cursor-pointer" : "cursor-default"}`}
-                >
-                  <span
-                    className={`flex h-1.5 w-full gap-px overflow-hidden rounded-full transition-[height] ${open && !ringed ? "group-hover:h-2" : ""} ${
-                      ringed ? "h-2.5 border-2 border-ink" : now ? "h-2" : ""
-                    } ${step.kind === "question" ? "" : "opacity-80"}`}
-                  >
-                    {step.marks.map((mark, k) => (
-                      // biome-ignore lint/suspicious/noArrayIndexKey: parts are positional
-                      <span key={k} className={`h-full flex-1 ${tone[mark]}`} />
-                    ))}
-                  </span>
-                </button>
-              );
-            })}
-          </fieldset>
-        ))}
+      <div className="relative min-w-0 flex-1">
+        <div
+          ref={scroller}
+          onScroll={measure}
+          className="scroll-on-hover overflow-x-auto overflow-y-hidden overscroll-x-contain"
+          style={{ paddingTop: gutter }}
+        >
+          <div ref={row} className="flex items-center gap-3">
+            {groups.map((g, gi) => (
+              <fieldset
+                // biome-ignore lint/suspicious/noArrayIndexKey: groups are positional
+                key={gi}
+                aria-label={g.knowledgePoint !== undefined ? m.step(g.knowledgePoint + 1, groups.length) : undefined}
+                className="m-0 flex flex-1 items-center gap-1 border-0 p-0"
+                style={{ flexGrow: g.steps.length }}
+              >
+                {g.steps.map((step, si) => {
+                  const name = label(step);
+                  const open = step.target;
+                  const ringed = open && sameTarget(open, looking);
+                  const now = step.marks.includes("current");
+                  return (
+                    <button
+                      // biome-ignore lint/suspicious/noArrayIndexKey: steps are positional
+                      key={si}
+                      type="button"
+                      disabled={!open}
+                      onClick={() => open && onOpen(open)}
+                      title={open ? name : `${name} · ${m.stepFuture}`}
+                      aria-label={open ? name : `${name} · ${m.stepFuture}`}
+                      aria-current={ringed ? "step" : undefined}
+                      data-now={now || undefined}
+                      className={`group flex h-6 min-w-3 flex-1 items-center rounded-full ${open ? "cursor-pointer" : "cursor-default"}`}
+                    >
+                      <span
+                        className={`flex h-1.5 w-full gap-px overflow-hidden rounded-full transition-[height] ${open && !ringed ? "group-hover:h-2" : ""} ${
+                          ringed ? "h-2.5 border-2 border-ink" : now ? "h-2" : ""
+                        } ${step.kind === "question" ? "" : "opacity-80"}`}
+                      >
+                        {step.marks.map((mark, k) => (
+                          // biome-ignore lint/suspicious/noArrayIndexKey: parts are positional
+                          <span key={k} className={`h-full flex-1 ${tone[mark]}`} />
+                        ))}
+                      </span>
+                    </button>
+                  );
+                })}
+              </fieldset>
+            ))}
+          </div>
+        </div>
+        <span
+          aria-hidden
+          className={`pointer-events-none absolute left-0 h-6 w-8 bg-linear-to-r from-page to-transparent transition-opacity ${edges.left ? "opacity-100" : "opacity-0"}`}
+          style={{ top: gutter }}
+        />
+        <span
+          aria-hidden
+          className={`pointer-events-none absolute right-0 h-6 w-8 bg-linear-to-l from-page to-transparent transition-opacity ${edges.right ? "opacity-100" : "opacity-0"}`}
+          style={{ top: gutter }}
+        />
       </div>
-      <button type="button" className={arrow} onClick={onNext} disabled={!onNext} aria-label={m.nextStep}>
+      <button type="button" className={arrow} onClick={() => page(1)} disabled={!edges.right} aria-label={m.scrollStepsOn}>
         <CaretRight size={18} weight="bold" />
       </button>
     </nav>
