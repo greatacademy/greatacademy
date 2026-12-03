@@ -27,6 +27,7 @@ import { authClient, useSession } from "../lib/auth.ts";
 import { type Messages, useI18n } from "../lib/i18n.tsx";
 import { useLandingText } from "../lib/landing-text.ts";
 import { LOCALES, type Locale } from "../lib/locale.ts";
+import { usePagesText } from "../lib/pages-text.ts";
 import { account, timeZone } from "../lib/rpc.ts";
 import { SIDEBAR_WIDTH, SIDEBAR_WIDTHS, setSidebarWidth, sidebarWidth } from "../lib/sidebar.ts";
 import { SubjectChip, SubjectMark, useCatalog, useProfile, useShownSubject, useSubjects } from "../lib/subject.tsx";
@@ -176,16 +177,34 @@ function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }
 
 /**
  * MarketingNav is the way around the pages that introduce Great Academy, for a visitor and on those pages for anyone:
- * the subjects in a menu, then the approach, pricing, blog and docs. Below lg it folds into one menu.
+ * the subjects, the method and who it is for in menus, then pricing, blog and docs. Below lg it folds into one menu.
  */
 function MarketingNav() {
   const { m, tx } = useI18n();
   const lt = useLandingText();
+  const pt = usePagesText().nav;
   const navigate = useNavigate();
   const subjects = useCatalog().data?.subjects ?? [];
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const groups = [
+    {
+      label: pt.method,
+      pages: [
+        { to: "/how-it-works", label: pt.howItWorks, note: pt.howItWorksNote },
+        { to: "/science", label: pt.science, note: pt.scienceNote },
+        { to: "/about", label: pt.approach, note: pt.approachNote },
+        { to: "/faq", label: pt.faq, note: pt.faqNote },
+      ],
+    },
+    {
+      label: pt.forWhom,
+      pages: [
+        { to: "/adults", label: pt.adults, note: pt.adultsNote },
+        { to: "/families", label: pt.families, note: pt.familiesNote },
+      ],
+    },
+  ] as const;
   const pages = [
-    { to: "/about", label: lt.nav.about },
     { to: "/pricing", label: lt.nav.pricing },
     { to: "/blog", label: lt.nav.blog },
   ] as const;
@@ -222,6 +241,27 @@ function MarketingNav() {
             </Menu.Positioner>
           </Menu.Portal>
         </Menu.Root>
+        {groups.map((g) => (
+          <Menu.Root key={g.label}>
+            <Menu.Trigger className={`${link(g.pages.some((p) => pathname.startsWith(p.to)))} inline-flex items-center gap-1`}>
+              {g.label} <CaretDown size={12} weight="bold" />
+            </Menu.Trigger>
+            <Menu.Portal>
+              <Menu.Positioner sideOffset={6} align="start" className="z-30">
+                <Menu.Popup className={`${menuPopup} w-80`}>
+                  {g.pages.map((p) => (
+                    <Menu.Item key={p.to} className={menuItem} onClick={() => navigate({ to: p.to })}>
+                      <span className="block space-y-0.5 py-0.5">
+                        <span className={`block font-medium ${pathname.startsWith(p.to) ? "text-accent" : "text-ink"}`}>{p.label}</span>
+                        <span className="block text-xs text-muted">{p.note}</span>
+                      </span>
+                    </Menu.Item>
+                  ))}
+                </Menu.Popup>
+              </Menu.Positioner>
+            </Menu.Portal>
+          </Menu.Root>
+        ))}
         {pages.map((p) => (
           <Link key={p.to} to={p.to} className={link(pathname.startsWith(p.to))}>
             {p.label}
@@ -237,9 +277,19 @@ function MarketingNav() {
         </Menu.Trigger>
         <Menu.Portal>
           <Menu.Positioner sideOffset={6} align="start" className="z-30">
-            <Menu.Popup className={`${menuPopup} w-64 max-w-[calc(100vw-2rem)]`}>
+            <Menu.Popup className={`${menuPopup} max-h-[calc(100dvh-5rem)] w-64 max-w-[calc(100vw-2rem)] overflow-y-auto`}>
               <div className="px-3 pt-1.5 pb-1 text-xs font-medium text-muted">{lt.nav.subjects}</div>
               {subjectItems}
+              {groups.map((g) => (
+                <div key={g.label} className="mt-1 border-t border-line pt-1">
+                  <div className="px-3 pt-1.5 pb-1 text-xs font-medium text-muted">{g.label}</div>
+                  {g.pages.map((p) => (
+                    <Menu.Item key={p.to} className={menuItem} onClick={() => navigate({ to: p.to })}>
+                      {p.label}
+                    </Menu.Item>
+                  ))}
+                </div>
+              ))}
               <div className="mt-1 border-t border-line pt-1">
                 {pages.map((p) => (
                   <Menu.Item key={p.to} className={menuItem} onClick={() => navigate({ to: p.to })}>

@@ -30,7 +30,20 @@ const organization = JSON.stringify({
 });
 
 /** MARKETING_ROUTES are the pages that introduce Great Academy: edge to edge, in the logo's colors, without a sidebar. */
-const MARKETING_ROUTES = ["/landing", "/subjects/$subject", "/about", "/pricing", "/blog/", "/blog/$slug", "/legal/$page"];
+const MARKETING_ROUTES = [
+  "/landing",
+  "/subjects/$subject",
+  "/about",
+  "/how-it-works",
+  "/science",
+  "/adults",
+  "/families",
+  "/faq",
+  "/pricing",
+  "/blog/",
+  "/blog/$slug",
+  "/legal/$page",
+];
 
 export const Route = createRootRoute({
   loader: async () => ({ locale: await getLocale() }),

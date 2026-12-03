@@ -14,15 +14,20 @@ import { Route as SubjectRouteRouteImport } from './routes/$subject/route'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccessRouteImport } from './routes/access'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
+import { Route as AdultsRouteImport } from './routes/adults'
 import { Route as AgeRouteImport } from './routes/age'
 import { Route as DeviceRouteImport } from './routes/device'
 import { Route as DocsSearchRouteImport } from './routes/docs-search'
+import { Route as FamiliesRouteImport } from './routes/families'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
 import { Route as LandingRouteImport } from './routes/landing'
 import { Route as LeagueRouteImport } from './routes/league'
 import { Route as PlansRouteImport } from './routes/plans'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as ScienceRouteImport } from './routes/science'
 import { Route as SettingsRouteRouteImport } from './routes/settings/route'
 import { Route as SignInRouteImport } from './routes/sign-in'
 import { Route as SignUpRouteImport } from './routes/sign-up'
@@ -89,6 +94,11 @@ const AdminRouteRoute = AdminRouteRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdultsRoute = AdultsRouteImport.update({
+  id: '/adults',
+  path: '/adults',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AgeRoute = AgeRouteImport.update({
   id: '/age',
   path: '/age',
@@ -104,9 +114,24 @@ const DocsSearchRoute = DocsSearchRouteImport.update({
   path: '/docs-search',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FamiliesRoute = FamiliesRouteImport.update({
+  id: '/families',
+  path: '/families',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
   id: '/forgot-password',
   path: '/forgot-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LandingRoute = LandingRouteImport.update({
@@ -132,6 +157,11 @@ const PricingRoute = PricingRouteImport.update({
 const ResetPasswordRoute = ResetPasswordRouteImport.update({
   id: '/reset-password',
   path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ScienceRoute = ScienceRouteImport.update({
+  id: '/science',
+  path: '/science',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SettingsRouteRoute = SettingsRouteRouteImport.update({
@@ -346,15 +376,20 @@ export interface FileRoutesByFullPath {
   '/settings': typeof SettingsRouteRouteWithChildren
   '/about': typeof AboutRoute
   '/access': typeof AccessRoute
+  '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
+  '/families': typeof FamiliesRoute
+  '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -399,15 +434,20 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/access': typeof AccessRoute
+  '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
+  '/families': typeof FamiliesRoute
+  '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -456,15 +496,20 @@ export interface FileRoutesById {
   '/settings': typeof SettingsRouteRouteWithChildren
   '/about': typeof AboutRoute
   '/access': typeof AccessRoute
+  '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
+  '/families': typeof FamiliesRoute
+  '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
+  '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/science': typeof ScienceRoute
   '/sign-in': typeof SignInRoute
   '/sign-up': typeof SignUpRoute
   '/$subject/course': typeof SubjectCourseRoute
@@ -514,15 +559,20 @@ export interface FileRouteTypes {
     | '/settings'
     | '/about'
     | '/access'
+    | '/adults'
     | '/age'
     | '/device'
     | '/docs-search'
+    | '/families'
+    | '/faq'
     | '/forgot-password'
+    | '/how-it-works'
     | '/landing'
     | '/league'
     | '/plans'
     | '/pricing'
     | '/reset-password'
+    | '/science'
     | '/sign-in'
     | '/sign-up'
     | '/$subject/course'
@@ -567,15 +617,20 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/access'
+    | '/adults'
     | '/age'
     | '/device'
     | '/docs-search'
+    | '/families'
+    | '/faq'
     | '/forgot-password'
+    | '/how-it-works'
     | '/landing'
     | '/league'
     | '/plans'
     | '/pricing'
     | '/reset-password'
+    | '/science'
     | '/sign-in'
     | '/sign-up'
     | '/$subject/course'
@@ -623,15 +678,20 @@ export interface FileRouteTypes {
     | '/settings'
     | '/about'
     | '/access'
+    | '/adults'
     | '/age'
     | '/device'
     | '/docs-search'
+    | '/families'
+    | '/faq'
     | '/forgot-password'
+    | '/how-it-works'
     | '/landing'
     | '/league'
     | '/plans'
     | '/pricing'
     | '/reset-password'
+    | '/science'
     | '/sign-in'
     | '/sign-up'
     | '/$subject/course'
@@ -680,15 +740,20 @@ export interface RootRouteChildren {
   SettingsRouteRoute: typeof SettingsRouteRouteWithChildren
   AboutRoute: typeof AboutRoute
   AccessRoute: typeof AccessRoute
+  AdultsRoute: typeof AdultsRoute
   AgeRoute: typeof AgeRoute
   DeviceRoute: typeof DeviceRoute
   DocsSearchRoute: typeof DocsSearchRoute
+  FamiliesRoute: typeof FamiliesRoute
+  FaqRoute: typeof FaqRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
+  HowItWorksRoute: typeof HowItWorksRoute
   LandingRoute: typeof LandingRoute
   LeagueRoute: typeof LeagueRoute
   PlansRoute: typeof PlansRoute
   PricingRoute: typeof PricingRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
+  ScienceRoute: typeof ScienceRoute
   SignInRoute: typeof SignInRoute
   SignUpRoute: typeof SignUpRoute
   AudioSplatRoute: typeof AudioSplatRoute
@@ -741,6 +806,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/adults': {
+      id: '/adults'
+      path: '/adults'
+      fullPath: '/adults'
+      preLoaderRoute: typeof AdultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/age': {
       id: '/age'
       path: '/age'
@@ -762,11 +834,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DocsSearchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/families': {
+      id: '/families'
+      path: '/families'
+      fullPath: '/families'
+      preLoaderRoute: typeof FamiliesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/forgot-password': {
       id: '/forgot-password'
       path: '/forgot-password'
       fullPath: '/forgot-password'
       preLoaderRoute: typeof ForgotPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/landing': {
@@ -802,6 +895,13 @@ declare module '@tanstack/react-router' {
       path: '/reset-password'
       fullPath: '/reset-password'
       preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/science': {
+      id: '/science'
+      path: '/science'
+      fullPath: '/science'
+      preLoaderRoute: typeof ScienceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/settings': {
@@ -1177,15 +1277,20 @@ const rootRouteChildren: RootRouteChildren = {
   SettingsRouteRoute: SettingsRouteRouteWithChildren,
   AboutRoute: AboutRoute,
   AccessRoute: AccessRoute,
+  AdultsRoute: AdultsRoute,
   AgeRoute: AgeRoute,
   DeviceRoute: DeviceRoute,
   DocsSearchRoute: DocsSearchRoute,
+  FamiliesRoute: FamiliesRoute,
+  FaqRoute: FaqRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
+  HowItWorksRoute: HowItWorksRoute,
   LandingRoute: LandingRoute,
   LeagueRoute: LeagueRoute,
   PlansRoute: PlansRoute,
   PricingRoute: PricingRoute,
   ResetPasswordRoute: ResetPasswordRoute,
+  ScienceRoute: ScienceRoute,
   SignInRoute: SignInRoute,
   SignUpRoute: SignUpRoute,
   AudioSplatRoute: AudioSplatRoute,

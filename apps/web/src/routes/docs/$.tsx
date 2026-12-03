@@ -14,6 +14,7 @@ import { docs, i18n, source } from "../../lib/docs.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { useLandingText } from "../../lib/landing-text.ts";
 import { getLocale, type Locale } from "../../lib/locale.ts";
+import { usePagesText } from "../../lib/pages-text.ts";
 
 export const Route = createFileRoute("/docs/$")({
   loader: async ({ params }) => {
@@ -59,6 +60,7 @@ const localeNames = [
 function Docs() {
   const { locale, setLocale } = useI18n();
   const t = useLandingText();
+  const pt = usePagesText().nav;
   const data = useFumadocsLoader(Route.useLoaderData());
   // fumadocs' language menu switches the site's language, kept as the other pages keep it, at the same address.
   const i18nProps = {
@@ -80,7 +82,10 @@ function Docs() {
           url: "/",
         }}
         links={[
+          { text: pt.howItWorks, url: "/how-it-works" },
+          { text: pt.science, url: "/science" },
           { text: t.nav.about, url: "/about" },
+          { text: pt.faq, url: "/faq" },
           { text: t.nav.pricing, url: "/pricing" },
           { text: t.nav.blog, url: "/blog" },
         ]}

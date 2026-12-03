@@ -24,6 +24,7 @@ import { useSession } from "../lib/auth.ts";
 import { dollars } from "../lib/billing-text.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { type SubjectPitch, type TryQuestion, useLandingText } from "../lib/landing-text.ts";
+import { usePagesText } from "../lib/pages-text.ts";
 import { billing } from "../lib/rpc.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 import { GuardianPreview, PlacementArt, ProductPreview, QuizArt, ReviewArt, StepsArt } from "./LandingArt.tsx";
@@ -531,20 +532,19 @@ export function EndBand() {
   );
 }
 
-/** LandingFooter links the subjects, the catalog and the legal pages. */
+/** LandingFooter links the subjects, the catalog, the pages that explain Great Academy, and the legal pages. */
 export function LandingFooter() {
   const t = useLandingText();
   const { m, tx } = useI18n();
   const { data: session } = useSession();
   const subjects = useCatalog().data?.subjects ?? [];
-  // A signed-in learner's / is their learning, so the landing page's sections are reached at /landing.
-  const home = session ? "/landing" : "/";
+  const pt = usePagesText().nav;
   const head = "mb-3 text-sm font-semibold text-ink";
   const link = "text-sm text-muted transition hover:text-ink";
   return (
     <footer className="border-t border-line pb-24 sm:pb-0">
-      <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-[1.5fr_1fr_1fr_1fr]`}>
-        <div className="col-span-2 space-y-3 sm:col-span-1">
+      <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]`}>
+        <div className="col-span-2 space-y-3 sm:col-span-3 lg:col-span-1">
           <span className="flex items-center gap-2 font-semibold text-ink">
             <Logo size={24} /> Great Academy
           </span>
@@ -572,21 +572,6 @@ export function LandingFooter() {
           <div className={head}>{t.footer.product}</div>
           <ul className="space-y-2">
             <li>
-              <Link to="/about" className={link}>
-                {t.nav.about}
-              </Link>
-            </li>
-            <li>
-              <Link to={home} hash="how" className={link}>
-                {t.nav.how}
-              </Link>
-            </li>
-            <li>
-              <Link to={home} hash="parents" className={link}>
-                {t.nav.parents}
-              </Link>
-            </li>
-            <li>
               <Link to="/pricing" className={link}>
                 {t.nav.pricing}
               </Link>
@@ -608,6 +593,27 @@ export function LandingFooter() {
                 </Link>
               </li>
             )}
+          </ul>
+        </nav>
+        <nav aria-label={pt.learnMore}>
+          <div className={head}>{pt.learnMore}</div>
+          <ul className="space-y-2">
+            {(
+              [
+                ["/how-it-works", pt.howItWorks],
+                ["/science", pt.science],
+                ["/about", pt.approach],
+                ["/adults", pt.adults],
+                ["/families", pt.families],
+                ["/faq", pt.faq],
+              ] as const
+            ).map(([to, label]) => (
+              <li key={to}>
+                <Link to={to} className={link}>
+                  {label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </nav>
         <nav aria-label={t.footer.legal}>

@@ -286,3 +286,286 @@ export function IdeaArt({ index }: { index: number }) {
     </svg>
   );
 }
+
+/**
+ * LoopArt draws how a course runs: the diagnostic leads into a loop of lessons, reviews and quizzes. steps names them
+ * in that order: diagnostic, lessons, reviews, quizzes.
+ */
+export function LoopArt({ steps, label }: { steps: readonly string[]; label: string }) {
+  const cx = 200;
+  const cy = 186;
+  const r = 104;
+  const at = (deg: number) => [cx + r * Math.cos((deg * Math.PI) / 180), cy + r * Math.sin((deg * Math.PI) / 180)] as const;
+  const nodes = [-90, 30, 150].map(at);
+  const line = { fill: "none", strokeWidth: 2.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+  return (
+    <svg viewBox="0 0 380 340" className="h-auto w-full max-w-sm" role="img" aria-label={label}>
+      <circle cx={cx} cy={cy} r={r} strokeWidth="2.5" className="fill-none stroke-line" />
+      {[-30, 90, 210].map((deg) => {
+        const [x, y] = at(deg);
+        return (
+          <path
+            key={deg}
+            d="M-6 -7 L3 0 L-6 7"
+            transform={`translate(${x} ${y}) rotate(${deg + 90})`}
+            {...line}
+            className="stroke-accent"
+          />
+        );
+      })}
+      <rect x="8" y="14" width="118" height="44" rx="12" strokeWidth="2" className="fill-surface stroke-accent" />
+      <text x="67" y="42" textAnchor="middle" className="fill-accent text-[14px] font-semibold">
+        {steps[0]}
+      </text>
+      <path d="M126 36 C 150 36, 160 50, 162 62" strokeDasharray="3 6" {...line} className="stroke-accent" />
+      <path d="M155 56 l7 7 l5 -9" {...line} className="stroke-accent" />
+      {nodes.map(([x, y], i) => (
+        <g key={steps[i + 1]}>
+          <circle cx={x} cy={y} r="34" strokeWidth="2.5" className={i === 0 ? "fill-accent-fill" : "fill-surface stroke-accent"} />
+          {i === 0 && (
+            <path
+              d={`M${x - 14} ${y - 10} h12 v22 h-12 z M${x + 2} ${y - 10} h12 v22 h-12 z`}
+              {...line}
+              strokeWidth={2}
+              className="stroke-on-accent-fill"
+            />
+          )}
+          {i === 1 && (
+            <>
+              <path d={`M${x + 12} ${y - 4} a13 13 0 1 0 -3 12`} {...line} className="stroke-good" />
+              <path d={`M${x + 6} ${y - 6} l6 2 l2 -7`} {...line} className="stroke-good" />
+            </>
+          )}
+          {i === 2 && (
+            <>
+              <path d={`M${x - 13} ${y - 8} l4 4 l7 -8 M${x - 13} ${y + 8} l4 4 l7 -8`} {...line} className="stroke-good" />
+              <path d={`M${x + 3} ${y - 8} h10 M${x + 3} ${y + 8} h10`} {...line} className="stroke-muted" />
+            </>
+          )}
+          <text
+            x={x}
+            y={i === 0 ? y - 44 : y + 56}
+            textAnchor="middle"
+            className={`text-[15px] font-semibold ${i === 0 ? "fill-accent" : "fill-ink"}`}
+          >
+            {steps[i + 1]}
+          </text>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+/** CurveText is the wording of CurveArt. */
+export interface CurveText {
+  lesson: string;
+  review: string;
+  half: string;
+  time: string;
+  label: string;
+}
+
+/**
+ * CurveArt draws memory fading after a lesson and restored by each review, more slowly each time, so the reviews
+ * spread out. The gaps show the shape of the schedule, not its days.
+ */
+export function CurveArt({ text }: { text: CurveText }) {
+  const top = 40;
+  const half = 112;
+  const base = 184;
+  const xs = [40, 92, 162, 262, 410, 640];
+  let d = "";
+  for (let i = 0; i + 1 < xs.length; i++) {
+    const a = xs[i] ?? 0;
+    const b = xs[i + 1] ?? 0;
+    const w = b - a;
+    d += `${i === 0 ? "M" : "L"}${a} ${top} C ${a + w * 0.25} ${top + 46}, ${a + w * 0.6} ${half - 10}, ${b} ${half} `;
+  }
+  return (
+    <figure className="rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-7">
+      <svg viewBox="0 0 660 230" className="h-auto w-full" role="img" aria-label={text.label}>
+        <line x1="30" y1={base} x2="640" y2={base} strokeWidth="1.5" className="stroke-line" />
+        <path d={`M632 ${base - 5} l8 5 l-8 5`} fill="none" strokeWidth="1.5" className="stroke-line" />
+        <text x="640" y={base + 24} textAnchor="end" className="fill-muted text-[12px]">
+          {text.time}
+        </text>
+        <line x1="30" y1={half} x2="640" y2={half} strokeWidth="1.5" strokeDasharray="4 6" className="stroke-muted/60" />
+        <text x="636" y={half + 20} textAnchor="end" className="fill-muted text-[12px]">
+          {text.half}
+        </text>
+        <path d={d} fill="none" strokeWidth="3" strokeLinejoin="round" className="stroke-accent" />
+        {xs.slice(0, -1).map((x, i) => (
+          <circle key={x} cx={x} cy={top} r={i === 0 ? 8 : 6.5} className={i === 0 ? "fill-accent-fill" : "fill-good"} />
+        ))}
+        <text x="40" y={top - 16} textAnchor="middle" className="fill-accent text-[13px] font-semibold">
+          {text.lesson}
+        </text>
+        {xs.slice(1, -1).map((x) => (
+          <line key={x} x1={x} y1={top + 10} x2={x} y2={base} strokeWidth="1" strokeDasharray="2 4" className="stroke-good/60" />
+        ))}
+        <text x={xs[1]} y={base + 24} textAnchor="middle" className="fill-good text-[12px] font-medium">
+          {text.review}
+        </text>
+      </svg>
+    </figure>
+  );
+}
+
+/** GraphText is the wording of GraphArt. */
+export interface GraphText {
+  learned: string;
+  frontier: string;
+  later: string;
+  label: string;
+}
+
+/** GraphArt draws a course as a graph of topics: learned ones below, the frontier ready to learn, and those beyond it. */
+export function GraphArt({ text }: { text: GraphText }) {
+  // Each node is [x, y, state]: 0 learned, 1 frontier, 2 later.
+  const nodes = [
+    [60, 220, 0],
+    [150, 220, 0],
+    [240, 220, 0],
+    [320, 220, 0],
+    [100, 150, 0],
+    [200, 150, 1],
+    [290, 150, 0],
+    [60, 80, 1],
+    [150, 80, 2],
+    [250, 80, 1],
+    [200, 18, 2],
+  ] as const;
+  const edges = [
+    [0, 4],
+    [1, 4],
+    [1, 5],
+    [2, 5],
+    [2, 6],
+    [3, 6],
+    [4, 7],
+    [4, 8],
+    [5, 8],
+    [6, 9],
+    [8, 10],
+    [9, 10],
+  ] as const;
+  const fill = ["fill-good-soft stroke-good", "fill-accent-soft stroke-accent", "fill-surface stroke-line"];
+  const legend = [text.learned, text.frontier, text.later];
+  return (
+    <figure className="space-y-4 rounded-2xl border border-line bg-surface p-5 shadow-card">
+      <svg viewBox="0 -6 380 260" className="h-auto w-full" role="img" aria-label={text.label}>
+        {edges.map(([a, b]) => {
+          const [x1, y1] = nodes[a];
+          const [x2, y2, s] = nodes[b];
+          return (
+            <line
+              key={`${a}-${b}`}
+              x1={x1}
+              y1={y1}
+              x2={x2}
+              y2={y2}
+              strokeWidth="2"
+              strokeDasharray={s === 2 ? "4 5" : undefined}
+              className={s === 2 ? "stroke-line" : "stroke-muted/50"}
+            />
+          );
+        })}
+        {nodes.map(([x, y, s]) => (
+          <g key={`${x}-${y}`}>
+            <circle cx={x} cy={y} r="17" strokeWidth="2.5" className={fill[s]} />
+            {s === 0 && (
+              <path
+                d={`M${x - 6} ${y} l4 4 l8 -9`}
+                fill="none"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="stroke-good"
+              />
+            )}
+            {s === 1 && <circle cx={x} cy={y} r="6" className="fill-accent-fill" />}
+          </g>
+        ))}
+      </svg>
+      <figcaption className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+        {legend.map((name, i) => (
+          <span key={name} className="inline-flex items-center gap-2">
+            <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
+              <circle cx="8" cy="8" r="6" strokeWidth="2" className={fill[i]} />
+            </svg>
+            {name}
+          </span>
+        ))}
+      </figcaption>
+    </figure>
+  );
+}
+
+/** PathArt draws a winding path up through milestones of several subjects to a flag: coming back to learning. */
+export function PathArt() {
+  const stops = [
+    [60, 286, "½"],
+    [150, 236, "Aa"],
+    [96, 168, "x²"],
+    [196, 118, "字"],
+    [272, 150, "∫"],
+  ] as const;
+  return (
+    <svg viewBox="0 0 360 340" className="h-auto w-full max-w-sm" aria-hidden="true">
+      <circle cx="292" cy="58" r="40" className="fill-accent-soft" />
+      <path
+        d="M20 320 C 60 300, 40 290, 60 286 S 140 250, 150 236 S 70 190, 96 168 S 180 130, 196 118 S 262 160, 272 150 S 300 90, 300 74"
+        fill="none"
+        strokeWidth="3"
+        strokeDasharray="2 9"
+        strokeLinecap="round"
+        className="stroke-accent"
+      />
+      <line x1="300" y1="76" x2="300" y2="32" strokeWidth="2.5" strokeLinecap="round" className="stroke-ink" />
+      <path d="M300 32 l24 8 l-24 8 z" className="fill-accent-fill" />
+      {stops.map(([x, y, label], i) => (
+        <g key={label}>
+          <circle cx={x} cy={y} r="24" strokeWidth="2.5" className={i < 3 ? "fill-good-soft stroke-good" : "fill-surface stroke-accent"} />
+          <text x={x} y={y + 6} textAnchor="middle" className={`text-[16px] font-semibold ${i < 3 ? "fill-good" : "fill-accent"}`}>
+            {label}
+          </text>
+        </g>
+      ))}
+      <line x1="10" y1="324" x2="350" y2="324" strokeWidth="2" className="stroke-line" />
+    </svg>
+  );
+}
+
+/**
+ * FamilyArt draws a guardian beside their children's progress: each child's week against a goal mark. The bars are
+ * pictures, not anyone's numbers.
+ */
+export function FamilyArt() {
+  const rows = [
+    [0.82, "fill-good"],
+    [0.56, "fill-accent-fill"],
+  ] as const;
+  return (
+    <svg viewBox="0 0 360 260" className="h-auto w-full max-w-sm" aria-hidden="true">
+      <circle cx="300" cy="64" r="44" className="fill-accent-soft" />
+      <rect x="20" y="70" width="260" height="168" rx="18" strokeWidth="2" className="fill-surface stroke-line" />
+      <rect x="40" y="92" width="90" height="10" rx="5" className="fill-line" />
+      {rows.map(([share, color], i) => {
+        const y = 128 + i * 62;
+        return (
+          <g key={color}>
+            <circle cx="58" cy={y + 12} r="16" className={i === 0 ? "fill-good-soft" : "fill-accent-soft"} />
+            <circle cx="58" cy={y + 7} r="5.5" className={i === 0 ? "fill-good" : "fill-accent-fill"} />
+            <path d={`M48 ${y + 23} c0 -6 4 -9 10 -9 s10 3 10 9`} className={i === 0 ? "fill-good" : "fill-accent-fill"} />
+            <rect x="88" y={y + 2} width="168" height="20" rx="10" className="fill-page" />
+            <rect x="88" y={y + 2} width={168 * share} height="20" rx="10" className={color} />
+            <line x1="222" y1={y - 4} x2="222" y2={y + 28} strokeWidth="2.5" strokeLinecap="round" className="stroke-ink" />
+          </g>
+        );
+      })}
+      <circle cx="306" cy="182" r="14" className="fill-accent-fill" />
+      <path d="M282 238 c0 -22 10 -34 24 -34 s24 12 24 34 z" className="fill-accent-fill" />
+      <path d="M294 52 l6 6 l12 -14" fill="none" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" className="stroke-accent" />
+    </svg>
+  );
+}
