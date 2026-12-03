@@ -386,6 +386,8 @@ Stages 1 to 4 built every course and E9.1 holds every topic to the teaching stan
 
 E10.1 to E10.7 are done; a walk of every course, at least one lesson and ten questions each, in a lesson and in the admin preview, finds none of the problems above; and teachers of English as a native and as a foreign language (§8.3) read a sample of each course for self-study.
 
+**Walked.** On 2 December 2026 every one of the 24 English courses was walked in the admin preview: two topics of each, ten questions with their answers shown, and the last reading unit of each, 71 pages in all. Every recording a page names was found, every picture loaded, and no text was empty, undefined or left with a gap; a script over the same courses checked 240 questions offline, accepting each right answer and rejecting each listed wrong one. A Grade 8 lesson taken as a learner ran from explanation and worked example through practice, a wrong answer's feedback and the lesson's end. The walk found none of the problems above. The gate is not passed: E10.7 still lacks 1,506 pictures, 1,204 of words, 159 covers and 143 scenes, and until each is drawn the phonics words keep their line drawings and reading units show no cover. The teachers' reading is recorded as a review that does not hold back the courses.
+
 ## 8. Across All Stages
 
 ### 8.1 Testing
