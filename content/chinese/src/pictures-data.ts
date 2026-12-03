@@ -5534,6 +5534,23 @@ export const notDrawn: readonly string[] = [
   "二孩",
   "银发族",
   "四世同堂",
+  "简陋",
+  "房贷",
+  "租金",
+  "温饱",
+  "小康",
+  "脱贫",
+  "扶贫",
+  "贫富差距",
+  "富豪",
+  "饥饿",
+  "饥荒",
+  "微薄",
+  "宽裕",
+  "炫富",
+  "排场",
+  "铺张",
+  "超前消费",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
