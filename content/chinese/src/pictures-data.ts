@@ -6183,6 +6183,19 @@ export const notDrawn: readonly string[] = [
   "筑坝",
   "蓄水",
   "肥沃",
+  "沃土",
+  "沃野",
+  "腐烂",
+  "腐殖质",
+  "侵蚀",
+  "水土流失",
+  "风化",
+  "开垦",
+  "垦荒",
+  "退耕还林",
+  "春耕",
+  "深耕",
+  "精耕细作",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
