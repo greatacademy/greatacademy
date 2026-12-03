@@ -58,6 +58,22 @@ export const notDrawn: readonly string[] = [
   "the",
   "and",
   "not",
+  "who",
+  "my",
+  "your",
+  "his",
+  "her",
+  "its",
+  "our",
+  "their",
+  "me",
+  "him",
+  "us",
+  "them",
+  "have",
+  "love",
+  "with",
+  "too",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */

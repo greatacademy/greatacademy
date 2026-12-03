@@ -80,6 +80,7 @@ export const illustrations: readonly string[] = [
   "word-chain",
   "word-chest",
   "word-chick",
+  "word-child",
   "word-chimp",
   "word-chin",
   "word-chips",
@@ -156,6 +157,7 @@ export const illustrations: readonly string[] = [
   "word-lock",
   "word-log",
   "word-mail",
+  "word-man",
   "word-map",
   "word-mask",
   "word-mice",
@@ -185,6 +187,7 @@ export const illustrations: readonly string[] = [
   "word-paw",
   "word-peach",
   "word-pen",
+  "word-people",
   "word-pie",
   "word-pig",
   "word-pin",
@@ -263,6 +266,7 @@ export const illustrations: readonly string[] = [
   "word-wave",
   "word-web",
   "word-wheel",
+  "word-woman",
   "word-wood",
 ];
 
