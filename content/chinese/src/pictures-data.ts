@@ -5059,6 +5059,21 @@ export const notDrawn: readonly string[] = [
   "物美价廉",
   "廉价",
   "贵重",
+  "砍价",
+  "包邮",
+  "下单",
+  "推销",
+  "成交",
+  "进货",
+  "缺货",
+  "销量",
+  "欠债",
+  "还款",
+  "债务",
+  "欠款",
+  "借条",
+  "押金",
+  "分期",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
