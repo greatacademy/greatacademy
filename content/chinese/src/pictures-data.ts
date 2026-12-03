@@ -5518,6 +5518,22 @@ export const notDrawn: readonly string[] = [
   "时髦",
   "赶时髦",
   "落伍",
+  "昔日",
+  "今非昔比",
+  "与时俱进",
+  "抛弃",
+  "沿袭",
+  "守旧",
+  "少子化",
+  "生育率",
+  "人均寿命",
+  "独生子女",
+  "空巢老人",
+  "赡养",
+  "留守儿童",
+  "二孩",
+  "银发族",
+  "四世同堂",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
