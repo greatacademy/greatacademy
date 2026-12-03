@@ -1,16 +1,20 @@
 import { ArrowRight, Check, ShieldCheck } from "@phosphor-icons/react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { EndBand, HowSteps, inner, LandingFooter, pitchOf, Section, Shelves, StartLink, TryCard } from "../components/Landing.tsx";
 import { NotFoundNote } from "../components/LoadError.tsx";
 import { Spinner } from "../components/ui.tsx";
+import { subjectIds } from "../lib/catalog-figures.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { landingText, useLandingText } from "../lib/landing-text.ts";
 import { getLocale } from "../lib/locale.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 
 export const Route = createFileRoute("/subjects/$subject")({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ params }) => {
+    if (!subjectIds.includes(params.subject)) throw notFound();
+    return { locale: await getLocale() };
+  },
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ params, loaderData }) => {
     const pitch = pitchOf(landingText(loaderData?.locale ?? "en").subjects, params.subject);

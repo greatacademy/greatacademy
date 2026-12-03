@@ -1,13 +1,23 @@
-import { createFileRoute, Outlet, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, notFound, Outlet, useNavigate } from "@tanstack/react-router";
 
 import { ChooseCourse } from "../../components/ChooseCourse.tsx";
 import { LoadError, NotFoundNote } from "../../components/LoadError.tsx";
 import { Card, Spinner } from "../../components/ui.tsx";
+import { subjectIds } from "../../lib/catalog-figures.ts";
 import { useRequireSession } from "../../lib/hooks.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { SubjectProvider, useCatalog, useProfile, useShowSubject } from "../../lib/subject.tsx";
 
-export const Route = createFileRoute("/$subject")({ component: SubjectLayout });
+/**
+ * Route is a subject's pages. Any single-part path reaches it, so a path naming no subject served is not found, with a
+ * 404, before anything loads.
+ */
+export const Route = createFileRoute("/$subject")({
+  beforeLoad: ({ params }) => {
+    if (!subjectIds.includes(params.subject)) throw notFound();
+  },
+  component: SubjectLayout,
+});
 
 /**
  * SubjectLayout holds the pages of one subject (docs/experience.md §3): it finds the subject and the learner's

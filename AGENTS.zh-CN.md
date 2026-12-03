@@ -90,7 +90,7 @@ pnpm format                                # 用 Biome 格式化并修复
 - 知识点、knowledge point 和课程的 id 使用 kebab case，一经发布不得更改，因为学习者状态引用它们。每个内容包把它们记录在 `published-ids.txt` 中并由测试检查；`pnpm nx run audit:ids` 补记新的 id。
 - 每个生成器都是确定性的，在 `wrong` 中列出常见错误答案，并通过 `sampleGenerators` 检查（由各内容包的测试运行）。
 - 绝不降低标准：不给泄露答案的提示；需要的铺垫放进讲解、例题和额外的 knowledge point。
-- 落地页显示的课程目录数字（学科、课程、主题、知识点）写死在 `apps/web/src/lib/catalog-figures.ts`。内容变动较多、足以改变这些数字时（如新增课程或一批主题），运行 `pnpm nx run audit:figures`（约十秒），把这个文件和内容一起提交；小的改动不必。
+- 落地页显示的课程目录数字（学科、课程、主题、知识点）写死在 `apps/web/src/lib/catalog-figures.ts`。内容变动较多、足以改变这些数字时（如新增课程或一批主题），运行 `pnpm nx run audit:figures`（约十秒），把这个文件和内容一起提交；小的改动不必。这个文件也列出各学科的 id，id 不在其中的学科路径都显示找不到页面，所以新增学科后一定要运行。
 - 多个 agent 同时编写内容时，通过 [content/math/PROGRESS.md](content/math/PROGRESS.md) 认领课程、交接工作。
 
 ## 处理内容报告
