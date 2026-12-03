@@ -1,23 +1,82 @@
+import { fromJsonString } from "@bufbuild/protobuf";
+import { GetCourseResponseSchema } from "@ga/proto/catalog/v1/catalog_pb";
 import { ArrowRight } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { LoadError, NotFoundNote } from "../../components/LoadError.tsx";
 import { Markdown } from "../../components/Markdown.tsx";
 import { buttonClass, Card, Spinner } from "../../components/ui.tsx";
 import { useSession } from "../../lib/auth.ts";
+import { courseSeed } from "../../lib/catalog-seed.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { catalog, learning, timeZone } from "../../lib/rpc.ts";
 import { SubjectChip, useSubjectOfCourse } from "../../lib/subject.tsx";
 
-export const Route = createFileRoute("/courses/$courseId")({ component: CoursePage });
+/** plain is a course's Markdown description as one line of text, for the page's description. */
+const plain = (md: string) =>
+  md
+    .replace(/[*_`#>]/g, "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+
+export const Route = createFileRoute("/courses/$courseId")({
+  // The server renders the course with its outline in it; a course that does not exist is not found, with a 404.
+  loader: async ({ params }) => {
+    const seed = await courseSeed({ data: params.courseId });
+    if (seed === "missing") throw notFound();
+    return { seed };
+  },
+  head: ({ params, loaderData, matches }) => {
+    const seed = loaderData?.seed;
+    const course = seed === undefined ? undefined : fromJsonString(GetCourseResponseSchema, seed).course;
+    if (!course) return {};
+    const locale = (matches[0]?.loaderData as { locale?: string } | undefined)?.locale ?? "en";
+    const zh = locale === "zh-CN";
+    const pick = (t: { values: Record<string, string> } | undefined) => t?.values[locale] ?? t?.values.en ?? "";
+    const title = `${pick(course.title)} · ${pick(course.subjectTitle)} · Great Academy`;
+    const description = plain(pick(course.description)).slice(0, 300);
+    const url = `https://greatacademy.dev/courses/${params.courseId}`;
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
+      ],
+      links: [{ rel: "canonical", href: url }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Course",
+            name: pick(course.title),
+            description,
+            url,
+            inLanguage: zh ? "zh-CN" : "en",
+            about: pick(course.subjectTitle),
+            provider: { "@type": "EducationalOrganization", name: "Great Academy", url: "https://greatacademy.dev/" },
+          }),
+        },
+      ],
+    };
+  },
+  component: CoursePage,
+});
 
 /** CoursePage introduces a course and names its subject. A course is chosen on its subject's Course page, not here. */
 function CoursePage() {
   const { courseId } = Route.useParams();
   const { m, tx } = useI18n();
   const { data: session } = useSession();
-  const course = useQuery({ queryKey: ["course", courseId], queryFn: () => catalog.getCourse({ courseId }) });
+  const { seed } = Route.useLoaderData();
+  const course = useQuery({
+    queryKey: ["course", courseId],
+    queryFn: () => catalog.getCourse({ courseId }),
+    initialData: seed === undefined ? undefined : () => fromJsonString(GetCourseResponseSchema, seed),
+  });
   const profile = useQuery({
     queryKey: ["profile"],
     queryFn: () => learning.getProfile({ timeZone: timeZone() }),

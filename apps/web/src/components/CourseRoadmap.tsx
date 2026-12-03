@@ -4,7 +4,8 @@ import { Link } from "@tanstack/react-router";
 import { useMemo, useRef, useState } from "react";
 import { useSession } from "../lib/auth.ts";
 import { useI18n } from "../lib/i18n.tsx";
-import { catalog, learning, timeZone } from "../lib/rpc.ts";
+import { learning, timeZone } from "../lib/rpc.ts";
+import { useCatalog } from "../lib/subject.tsx";
 
 /**
  * CourseRoadmap draws a subject's courses as a map, the first ones at the bottom and each course above the courses it
@@ -15,7 +16,7 @@ import { catalog, learning, timeZone } from "../lib/rpc.ts";
 export function CourseRoadmap({ subject }: { subject: string }) {
   const { m, tx } = useI18n();
   const { data: session } = useSession();
-  const courses = useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}) });
+  const courses = useCatalog();
   const profile = useQuery({
     queryKey: ["profile"],
     queryFn: () => learning.getProfile({ timeZone: timeZone() }),

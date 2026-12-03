@@ -8,6 +8,7 @@ import { NotFoundNote } from "../components/LoadError.tsx";
 import { useAccess } from "../lib/access.ts";
 import { keepAppearanceCurrent, publicAppearanceScript, showPublicPage } from "../lib/appearance.ts";
 import { useSession } from "../lib/auth.ts";
+import { catalogSeed } from "../lib/catalog-seed.ts";
 import { I18nProvider } from "../lib/i18n.tsx";
 import { getLocale } from "../lib/locale.ts";
 import { shouldRetry } from "../lib/rpc.ts";
@@ -51,8 +52,17 @@ const MARKETING_ROUTES = [
  */
 const AUTH_ROUTES = ["/sign-in", "/sign-up", "/forgot-password", "/reset-password"];
 
+/**
+ * CATALOG_PAGES are the public pages that show the catalog: the server renders them with it, so that their courses
+ * are in the page as it arrives.
+ */
+const CATALOG_PAGES = /^\/(?:|courses(?:\/[^/]+)?|subjects\/[^/]+|approach|adults|families|pricing|blog(?:\/[^/]+)?|legal\/[^/]+)$/;
+
 export const Route = createRootRoute({
-  loader: async () => ({ locale: await getLocale() }),
+  loader: async ({ location }) => {
+    const [locale, catalog] = await Promise.all([getLocale(), CATALOG_PAGES.test(location.pathname) ? catalogSeed() : undefined]);
+    return { locale, catalog };
+  },
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => ({
     meta: [

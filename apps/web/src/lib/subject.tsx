@@ -1,7 +1,9 @@
+import { fromJsonString } from "@bufbuild/protobuf";
 import { subjectCss } from "@ga/design";
-import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
+import { ListCoursesResponseSchema, type Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import type { Enrollment } from "@ga/proto/learning/v1/learning_pb";
 import { useQuery } from "@tanstack/react-query";
+import { getRouteApi } from "@tanstack/react-router";
 import { createContext, type ReactNode, useContext, useEffect, useMemo, useSyncExternalStore } from "react";
 
 import { useSession } from "./auth.ts";
@@ -30,19 +32,31 @@ export function rememberSubject(id: string) {
 
 const noSubscribe = () => () => {};
 
+const rootRoute = getRouteApi("__root__");
+
 /**
- * useCatalog reads the subjects and courses on offer, shared by every page. While a server-rendered page hydrates it
- * reports the catalog still loading, as the server rendered it, even when another part of the page has already fetched
- * it: a part that hydrates late, such as a lazily loaded page, then matches the server's markup and fills in just after.
+ * useCatalog reads the subjects and courses on offer, shared by every page. A public page that shows the catalog has it
+ * from the server's render (routes/__root.tsx), the same on the server and while hydrating. Elsewhere, while a
+ * server-rendered page hydrates it reports the catalog still loading, as the server rendered it, even when another part
+ * of the page has already fetched it: a part that hydrates late, such as a lazily loaded page, then matches the
+ * server's markup and fills in just after.
  */
 export function useCatalog() {
-  const query = useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}), staleTime: 5 * 60_000 });
+  const seed = rootRoute.useLoaderData({ select: (d) => d.catalog });
+  const query = useQuery({
+    queryKey: ["courses"],
+    queryFn: () => catalog.listCourses({}),
+    staleTime: 5 * 60_000,
+    initialData: seed === undefined ? undefined : () => fromJsonString(ListCoursesResponseSchema, seed),
+  });
   const hydrated = useSyncExternalStore(
     noSubscribe,
     () => true,
     () => false,
   );
-  return hydrated ? query : ({ ...query, data: undefined, isPending: true, isSuccess: false, status: "pending" } as typeof query);
+  return hydrated || seed !== undefined
+    ? query
+    : ({ ...query, data: undefined, isPending: true, isSuccess: false, status: "pending" } as typeof query);
 }
 
 /** useProfile reads the signed-in learner's current courses, one per subject, the one most recently worked in first. */

@@ -6,7 +6,8 @@ import { useMemo, useState } from "react";
 
 import { useSession } from "../lib/auth.ts";
 import { useI18n } from "../lib/i18n.tsx";
-import { catalog, learning, timeZone } from "../lib/rpc.ts";
+import { learning, timeZone } from "../lib/rpc.ts";
+import { useCatalog } from "../lib/subject.tsx";
 import { field } from "./AuthForm.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Bar, Button, ErrorNote, Spinner } from "./ui.tsx";
@@ -31,7 +32,7 @@ export function CourseCatalog({
   const { data: session } = useSession();
   const [query, setQuery] = useState("");
   const [shelf, setShelf] = useState<string>();
-  const courses = useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}) });
+  const courses = useCatalog();
   const profile = useQuery({
     queryKey: ["profile"],
     queryFn: () => learning.getProfile({ timeZone: timeZone() }),

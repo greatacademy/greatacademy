@@ -1,11 +1,6 @@
 import handler from "@tanstack/react-start/server-entry";
 
-/**
- * API_UPSTREAM is the API server's origin host (apps/server on the cluster), which only Cloudflare reaches. The site's
- * pages and the apps call the API under the site's own /api, so a page's calls need no CORS preflight; in development
- * Vite proxies /api to the server instead.
- */
-const API_UPSTREAM = "https://api.greatacademy.dev";
+import { API_UPSTREAM } from "./lib/upstream.ts";
 
 /** API_PREFIX is the part of the site the API serves. */
 const API_PREFIX = "/api/";

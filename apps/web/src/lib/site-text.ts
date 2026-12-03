@@ -97,6 +97,11 @@ const en = {
     ],
     closing: "Find out where to begin",
   },
+  courses: {
+    title: "Courses",
+    description:
+      "Every course of Great Academy, by subject: mathematics from first grade to university, SAT, ACT and AP Calculus; English from phonics to IELTS, TOEFL and the gaokao; Chinese from pinyin to HSK and the gaokao.",
+  },
   pricing: {
     title: "Pricing",
     description:
@@ -233,6 +238,11 @@ const zh: SiteText = {
       "假装学习很轻松。学习需要付出努力；我们确保每一分努力都算数。",
     ],
     closing: "看看该从哪里开始",
+  },
+  courses: {
+    title: "课程",
+    description:
+      "Great Academy 的全部课程，按学科排列：数学从小学一年级到大学，含 SAT、ACT 和 AP 微积分；英语从自然拼读到雅思、托福和高考；中文从拼音到 HSK 和高考。",
   },
   pricing: {
     title: "价格",
