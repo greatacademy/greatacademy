@@ -6174,6 +6174,15 @@ export const notDrawn: readonly string[] = [
   "枯水期",
   "水位",
   "旱灾",
+  "霜冻",
+  "霜降",
+  "寒潮",
+  "风霜",
+  "雪上加霜",
+  "无霜期",
+  "筑坝",
+  "蓄水",
+  "肥沃",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
