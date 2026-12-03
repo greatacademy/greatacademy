@@ -72,7 +72,7 @@ function SubjectPage() {
               </a>
             </div>
             <p className="flex items-start gap-2 text-sm text-muted">
-              <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-good" />
+              <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-accent" />
               {t.promise}
             </p>
           </div>

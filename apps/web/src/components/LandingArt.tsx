@@ -43,7 +43,11 @@ export function PlacementArt() {
             r="12"
             strokeWidth="2"
             className={
-              kind === "known" ? "fill-good stroke-good" : kind === "next" ? "fill-accent stroke-accent" : "fill-surface stroke-line"
+              kind === "known"
+                ? "fill-accent-fill stroke-accent-fill"
+                : kind === "next"
+                  ? "fill-accent-soft stroke-accent"
+                  : "fill-surface stroke-line"
             }
           />
         </g>
@@ -58,7 +62,7 @@ export function StepsArt() {
   return (
     <svg viewBox="0 0 350 220" className={frame} aria-hidden="true">
       <line x1="50" y1="90" x2="305" y2="90" className="stroke-line" strokeWidth="4" />
-      <line x1="50" y1="90" x2="220" y2="90" className="stroke-good" strokeWidth="4" />
+      <line x1="50" y1="90" x2="220" y2="90" className="stroke-accent-fill" strokeWidth="4" />
       {steps.map((x, i) => (
         <circle
           key={x}
@@ -66,7 +70,9 @@ export function StepsArt() {
           cy="90"
           r="20"
           strokeWidth="3"
-          className={i < 2 ? "fill-good stroke-good" : i === 2 ? "fill-accent-soft stroke-accent" : "fill-surface stroke-line"}
+          className={
+            i < 2 ? "fill-accent-fill stroke-accent-fill" : i === 2 ? "fill-accent-soft stroke-accent" : "fill-surface stroke-line"
+          }
         />
       ))}
       {steps.slice(0, 2).map((x) => (
@@ -77,10 +83,10 @@ export function StepsArt() {
           strokeWidth="3"
           strokeLinecap="round"
           strokeLinejoin="round"
-          className="stroke-surface"
+          className="stroke-on-accent-fill"
         />
       ))}
-      <circle cx="208" cy="140" r="7" className="fill-good" />
+      <circle cx="208" cy="140" r="7" className="fill-accent-fill" />
       <circle cx="232" cy="140" r="7" className="fill-line" />
     </svg>
   );
@@ -91,7 +97,7 @@ export function ReviewArt() {
   return (
     <svg viewBox="0 0 350 220" className={frame} aria-hidden="true">
       <line x1="20" y1="195" x2="335" y2="195" className="stroke-line" strokeWidth="2" />
-      <line x1="20" y1="130" x2="335" y2="130" className="stroke-warn" strokeWidth="2" strokeDasharray="5 6" />
+      <line x1="20" y1="130" x2="335" y2="130" className="stroke-muted/60" strokeWidth="2" strokeDasharray="5 6" />
       <path
         d="M20 30 C 32 80, 45 110, 62 126 L62 30 C 82 78, 104 108, 132 126 L132 30 C 165 74, 205 106, 250 126 L250 30 C 275 55, 305 78, 335 92"
         fill="none"
@@ -100,7 +106,7 @@ export function ReviewArt() {
         className="stroke-accent"
       />
       {[62, 132, 250].map((x) => (
-        <circle key={x} cx={x} cy="30" r="7" className="fill-good" />
+        <circle key={x} cx={x} cy="30" r="7" className="fill-accent-fill" />
       ))}
     </svg>
   );
@@ -124,10 +130,10 @@ export function QuizArt() {
               height="56"
               rx="10"
               strokeWidth="2"
-              className={miss ? "fill-warn-soft stroke-warn" : "fill-good-soft stroke-good"}
+              className={miss ? "fill-page stroke-muted/60" : "fill-accent-soft stroke-accent"}
             />
             {miss ? (
-              <path d={`M${x + 34} ${y + 22} a9 9 0 1 0 2 10`} fill="none" strokeWidth="3" strokeLinecap="round" className="stroke-warn" />
+              <path d={`M${x + 34} ${y + 22} a9 9 0 1 0 2 10`} fill="none" strokeWidth="3" strokeLinecap="round" className="stroke-muted" />
             ) : (
               <path
                 d={`M${x + 16} ${y + 28} l7 7 l13 -14`}
@@ -135,7 +141,7 @@ export function QuizArt() {
                 strokeWidth="3"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="stroke-good"
+                className="stroke-accent"
               />
             )}
           </g>
@@ -191,10 +197,10 @@ export function ProductPreview({ text, mark = "∑", subject = "math" }: { text:
             <div className="mt-2 grid grid-cols-7 gap-1">
               {[1, 1, 1, 1, 0.6, 0, 0].map((v, i) => (
                 // biome-ignore lint/suspicious/noArrayIndexKey: the seven days of a week, fixed
-                <span key={i} className={`h-6 rounded ${v === 1 ? "bg-good" : v > 0 ? "bg-good/45" : "bg-line"}`} />
+                <span key={i} className={`h-6 rounded ${v === 1 ? "bg-accent-fill" : v > 0 ? "bg-accent-fill/45" : "bg-line"}`} />
               ))}
             </div>
-            <div className="mt-2 text-xs text-good">{text.forecast}</div>
+            <div className="mt-2 text-xs text-accent">{text.forecast}</div>
           </div>
           <div className="space-y-2">
             <div className="text-xs font-medium tracking-wide text-muted uppercase">{text.next}</div>
@@ -265,7 +271,7 @@ export function GuardianPreview({ text, subjects }: { text: GuardianText; subjec
           </div>
         ))}
       </div>
-      <div className="mt-4 flex items-center gap-2 rounded-xl bg-warn-soft px-3 py-2 text-sm text-warn">
+      <div className="mt-4 flex items-center gap-2 rounded-xl bg-accent-soft px-3 py-2 text-sm text-accent">
         <span className="font-semibold">!</span> {text.sign}
       </div>
     </div>

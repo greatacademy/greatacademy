@@ -118,9 +118,9 @@ export function TryCard({ question, label, footer }: { question: TryQuestion; la
               ? "border-accent bg-accent-soft"
               : "border-line hover:border-accent/50"
             : i === question.correct
-              ? "border-good bg-good-soft"
+              ? "border-accent bg-accent-soft"
               : picked === i
-                ? "border-bad bg-bad-soft"
+                ? "border-muted bg-page"
                 : "border-line opacity-70";
           return (
             // biome-ignore lint/a11y/useSemanticElements: a styled option card with radio semantics, as in the session player
@@ -147,7 +147,7 @@ export function TryCard({ question, label, footer }: { question: TryQuestion; la
         </Button>
       ) : (
         <div className="space-y-3" aria-live="polite">
-          <div className={`flex items-center gap-2 font-semibold ${correct ? "text-good" : "text-bad"}`}>
+          <div className={`flex items-center gap-2 font-semibold ${correct ? "text-accent" : "text-muted"}`}>
             {correct ? <CheckCircle size={20} weight="fill" /> : <XCircle size={20} weight="fill" />}
             {correct ? t.right : t.wrong}
           </div>
@@ -448,7 +448,7 @@ export function PricingPlans() {
           >
             <input type="radio" name="interval" className="sr-only" checked={yearly === y} onChange={() => setYearly(y)} />
             {y ? t.yearly : t.monthly}
-            {y && <span className="ml-1.5 text-xs text-good">{t.yearlySaving}</span>}
+            {y && <span className="ml-1.5 text-xs text-accent">{t.yearlySaving}</span>}
           </label>
         ))}
       </fieldset>
@@ -468,7 +468,7 @@ export function PricingPlans() {
             <ul className="space-y-2 text-sm">
               {t.included.map((line) => (
                 <li key={line} className="flex gap-2">
-                  <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-good" />
+                  <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-accent" />
                   {line}
                 </li>
               ))}
@@ -478,7 +478,7 @@ export function PricingPlans() {
         ))}
       </div>
       <p className="flex max-w-3xl items-start gap-2 text-sm text-muted">
-        <ShieldCheck size={18} weight="duotone" className="mt-0.5 shrink-0 text-good" />
+        <ShieldCheck size={18} weight="duotone" className="mt-0.5 shrink-0 text-accent" />
         <span>
           {t.refund}{" "}
           <Link to="/legal/$page" params={{ page: "refunds" }} className="font-medium text-accent underline-offset-2 hover:underline">
@@ -668,7 +668,7 @@ export function Landing() {
             </div>
             <div className="space-y-1.5 text-sm text-muted">
               <p className="flex items-start gap-2">
-                <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-good" />
+                <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-accent" />
                 {t.promise}
               </p>
               <p className="pl-[26px]">{t.facts}</p>

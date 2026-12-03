@@ -144,7 +144,7 @@ function AboutPage() {
         <ul className="grid max-w-4xl gap-4 sm:grid-cols-2">
           {t.not.map((line) => (
             <li key={line} className="flex gap-3 rounded-2xl border border-line bg-surface p-5">
-              <Prohibit size={22} weight="duotone" className="mt-0.5 shrink-0 text-bad" />
+              <Prohibit size={22} weight="duotone" className="mt-0.5 shrink-0 text-muted" />
               <span>{line}</span>
             </li>
           ))}

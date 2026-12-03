@@ -13,11 +13,11 @@ export interface TimeText {
 type Kind = "new" | "review" | "known" | "reach" | "forgot" | "free";
 
 const KIND_CLASS: Record<Kind, string> = {
-  new: "fill-accent",
-  review: "fill-good",
+  new: "fill-accent-fill",
+  review: "fill-accent-fill/45",
   known: "fill-line",
-  reach: "fill-warn-soft stroke-warn",
-  forgot: "fill-bad-soft stroke-bad",
+  reach: "fill-surface stroke-muted/70",
+  forgot: "fill-muted/35 stroke-muted/35",
   free: "fill-accent-soft stroke-accent",
 };
 
@@ -175,13 +175,15 @@ export function FoundationArt() {
                 height={h}
                 rx="10"
                 strokeWidth="2"
-                className={top ? "fill-accent-soft stroke-accent" : r === 0 ? "fill-good-soft stroke-good" : "fill-surface stroke-line"}
+                className={
+                  top ? "fill-accent-soft stroke-accent" : r === 0 ? "fill-accent-fill stroke-accent-fill" : "fill-surface stroke-line"
+                }
               />
               <text
                 x={x + w / 2}
                 y={y + h / 2 + 6}
                 textAnchor="middle"
-                className={`text-[17px] font-semibold ${top ? "fill-accent" : r === 0 ? "fill-good" : "fill-muted"}`}
+                className={`text-[17px] font-semibold ${top ? "fill-accent" : r === 0 ? "fill-on-accent-fill" : "fill-muted"}`}
               >
                 {label}
               </text>
@@ -241,11 +243,11 @@ export function IdeaArt({ index }: { index: number }) {
               width="30"
               height={16 + i * 16}
               rx="5"
-              className={i < 3 ? "fill-good-soft" : "fill-accent-soft"}
+              className={i < 3 ? "fill-accent-fill" : "fill-accent-soft"}
             />
           ))}
           {[0, 1, 2].map((i) => (
-            <path key={i} d={`M${23 + i * 34} ${77 - i * 16} l5 5 l9 -10`} {...line} className="stroke-good" />
+            <path key={i} d={`M${23 + i * 34} ${77 - i * 16} l5 5 l9 -10`} {...line} className="stroke-on-accent-fill" />
           ))}
           <circle cx="133" cy="40" r="6" className="fill-accent" />
         </>
@@ -254,7 +256,7 @@ export function IdeaArt({ index }: { index: number }) {
         <>
           <line x1="12" y1="60" x2="150" y2="60" strokeWidth="2" className="stroke-line" />
           {[18, 34, 58, 96, 146].map((x, i) => (
-            <circle key={x} cx={x} cy="60" r={i === 0 ? 8 : 6} className={i === 0 ? "fill-accent" : "fill-good"} />
+            <circle key={x} cx={x} cy="60" r={i === 0 ? 8 : 6} className={i === 0 ? "fill-accent-fill" : "fill-accent-fill/45"} />
           ))}
           <path
             d="M18 42 q8 -14 16 0 M34 42 q12 -18 24 0 M58 42 q19 -24 38 0 M96 42 q25 -28 50 0"
@@ -271,15 +273,15 @@ export function IdeaArt({ index }: { index: number }) {
             ?
           </text>
           <path d="M96 48 h34 m-10 -10 l10 10 l-10 10" {...line} className="stroke-accent" />
-          <circle cx="140" cy="48" r="8" className="fill-good" />
+          <circle cx="140" cy="48" r="8" className="fill-accent-fill" />
         </>
       )}
       {index === 3 && (
         <>
-          <circle cx="26" cy="48" r="12" className="fill-accent" />
-          <rect x="48" y="36" width="24" height="24" rx="5" className="fill-good" />
-          <path d="M96 36 l13 24 h-26 z" className="fill-warn" />
-          <circle cx="132" cy="48" r="12" className="fill-good" />
+          <circle cx="26" cy="48" r="12" className="fill-accent-fill" />
+          <rect x="48" y="36" width="24" height="24" rx="5" className="fill-muted/50" />
+          <path d="M96 36 l13 24 h-26 z" className="fill-accent-fill/45" />
+          <circle cx="132" cy="48" r="12" className="fill-accent-fill" />
           <path d="M14 76 h132" strokeWidth="2" strokeDasharray="4 6" strokeLinecap="round" className="stroke-line" />
         </>
       )}
@@ -332,13 +334,13 @@ export function LoopArt({ steps, label }: { steps: readonly string[]; label: str
           )}
           {i === 1 && (
             <>
-              <path d={`M${x + 12} ${y - 4} a13 13 0 1 0 -3 12`} {...line} className="stroke-good" />
-              <path d={`M${x + 6} ${y - 6} l6 2 l2 -7`} {...line} className="stroke-good" />
+              <path d={`M${x + 12} ${y - 4} a13 13 0 1 0 -3 12`} {...line} className="stroke-accent" />
+              <path d={`M${x + 6} ${y - 6} l6 2 l2 -7`} {...line} className="stroke-accent" />
             </>
           )}
           {i === 2 && (
             <>
-              <path d={`M${x - 13} ${y - 8} l4 4 l7 -8 M${x - 13} ${y + 8} l4 4 l7 -8`} {...line} className="stroke-good" />
+              <path d={`M${x - 13} ${y - 8} l4 4 l7 -8 M${x - 13} ${y + 8} l4 4 l7 -8`} {...line} className="stroke-accent" />
               <path d={`M${x + 3} ${y - 8} h10 M${x + 3} ${y + 8} h10`} {...line} className="stroke-muted" />
             </>
           )}
@@ -395,15 +397,15 @@ export function CurveArt({ text }: { text: CurveText }) {
         </text>
         <path d={d} fill="none" strokeWidth="3" strokeLinejoin="round" className="stroke-accent" />
         {xs.slice(0, -1).map((x, i) => (
-          <circle key={x} cx={x} cy={top} r={i === 0 ? 8 : 6.5} className={i === 0 ? "fill-accent-fill" : "fill-good"} />
+          <circle key={x} cx={x} cy={top} r={i === 0 ? 8 : 6.5} className={i === 0 ? "fill-accent-fill" : "fill-accent-fill/55"} />
         ))}
         <text x="40" y={top - 16} textAnchor="middle" className="fill-accent text-[13px] font-semibold">
           {text.lesson}
         </text>
         {xs.slice(1, -1).map((x) => (
-          <line key={x} x1={x} y1={top + 10} x2={x} y2={base} strokeWidth="1" strokeDasharray="2 4" className="stroke-good/60" />
+          <line key={x} x1={x} y1={top + 10} x2={x} y2={base} strokeWidth="1" strokeDasharray="2 4" className="stroke-accent/40" />
         ))}
-        <text x={xs[1]} y={base + 24} textAnchor="middle" className="fill-good text-[12px] font-medium">
+        <text x={xs[1]} y={base + 24} textAnchor="middle" className="fill-accent text-[12px] font-medium">
           {text.review}
         </text>
       </svg>
@@ -449,7 +451,7 @@ export function GraphArt({ text }: { text: GraphText }) {
     [8, 10],
     [9, 10],
   ] as const;
-  const fill = ["fill-good-soft stroke-good", "fill-accent-soft stroke-accent", "fill-surface stroke-line"];
+  const fill = ["fill-accent-fill stroke-accent-fill", "fill-accent-soft stroke-accent", "fill-surface stroke-line"];
   const legend = [text.learned, text.frontier, text.later];
   return (
     <figure className="space-y-4 rounded-2xl border border-line bg-surface p-5 shadow-card">
@@ -480,7 +482,7 @@ export function GraphArt({ text }: { text: GraphText }) {
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="stroke-good"
+                className="stroke-on-accent-fill"
               />
             )}
             {s === 1 && <circle cx={x} cy={y} r="6" className="fill-accent-fill" />}
@@ -525,8 +527,19 @@ export function PathArt() {
       <path d="M300 32 l24 8 l-24 8 z" className="fill-accent-fill" />
       {stops.map(([x, y, label], i) => (
         <g key={label}>
-          <circle cx={x} cy={y} r="24" strokeWidth="2.5" className={i < 3 ? "fill-good-soft stroke-good" : "fill-surface stroke-accent"} />
-          <text x={x} y={y + 6} textAnchor="middle" className={`text-[16px] font-semibold ${i < 3 ? "fill-good" : "fill-accent"}`}>
+          <circle
+            cx={x}
+            cy={y}
+            r="24"
+            strokeWidth="2.5"
+            className={i < 3 ? "fill-accent-fill stroke-accent-fill" : "fill-surface stroke-accent"}
+          />
+          <text
+            x={x}
+            y={y + 6}
+            textAnchor="middle"
+            className={`text-[16px] font-semibold ${i < 3 ? "fill-on-accent-fill" : "fill-accent"}`}
+          >
             {label}
           </text>
         </g>
@@ -542,8 +555,8 @@ export function PathArt() {
  */
 export function FamilyArt() {
   const rows = [
-    [0.82, "fill-good"],
-    [0.56, "fill-accent-fill"],
+    [0.82, "fill-accent-fill"],
+    [0.56, "fill-accent-fill/55"],
   ] as const;
   return (
     <svg viewBox="0 0 360 260" className="h-auto w-full max-w-sm" aria-hidden="true">
@@ -553,10 +566,10 @@ export function FamilyArt() {
       {rows.map(([share, color], i) => {
         const y = 128 + i * 62;
         return (
-          <g key={color}>
-            <circle cx="58" cy={y + 12} r="16" className={i === 0 ? "fill-good-soft" : "fill-accent-soft"} />
-            <circle cx="58" cy={y + 7} r="5.5" className={i === 0 ? "fill-good" : "fill-accent-fill"} />
-            <path d={`M48 ${y + 23} c0 -6 4 -9 10 -9 s10 3 10 9`} className={i === 0 ? "fill-good" : "fill-accent-fill"} />
+          <g key={share}>
+            <circle cx="58" cy={y + 12} r="16" className="fill-accent-soft" />
+            <circle cx="58" cy={y + 7} r="5.5" className="fill-accent-fill" />
+            <path d={`M48 ${y + 23} c0 -6 4 -9 10 -9 s10 3 10 9`} className="fill-accent-fill" />
             <rect x="88" y={y + 2} width="168" height="20" rx="10" className="fill-page" />
             <rect x="88" y={y + 2} width={168 * share} height="20" rx="10" className={color} />
             <line x1="222" y1={y - 4} x2="222" y2={y + 28} strokeWidth="2.5" strokeLinecap="round" className="stroke-ink" />
@@ -591,8 +604,15 @@ export function QuestionArt() {
       <rect x="180" y="184" width="112" height="10" rx="5" className="fill-accent-fill" />
       <rect x="180" y="206" width="92" height="10" rx="5" className="fill-accent-fill/45" />
       <rect x="180" y="228" width="104" height="10" rx="5" className="fill-accent-fill/45" />
-      <circle cx="318" cy="160" r="18" className="fill-good" />
-      <path d="M309 160 l6 6 l12 -13" fill="none" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" className="stroke-white" />
+      <circle cx="318" cy="160" r="18" className="fill-accent-fill" />
+      <path
+        d="M309 160 l6 6 l12 -13"
+        fill="none"
+        strokeWidth="3.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="stroke-on-accent-fill"
+      />
       {(
         [
           [252, 34],

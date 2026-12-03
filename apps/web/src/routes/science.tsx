@@ -57,7 +57,7 @@ function SciencePage() {
           {t.avoid.map((item) => (
             <li key={item.title} className="space-y-2 rounded-2xl border border-line bg-surface p-6">
               <div className="flex items-center gap-2">
-                <Prohibit size={22} weight="duotone" className="shrink-0 text-bad" />
+                <Prohibit size={22} weight="duotone" className="shrink-0 text-muted" />
                 <h3 className="font-semibold">{item.title}</h3>
               </div>
               <p className="text-muted">{item.body}</p>

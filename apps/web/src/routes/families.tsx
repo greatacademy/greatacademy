@@ -65,7 +65,7 @@ function FamiliesPage() {
 
       <Section id="privacy" tint title={t.privacyTitle}>
         <div className="flex max-w-3xl gap-4">
-          <ShieldCheck size={28} weight="duotone" className="mt-0.5 shrink-0 text-good" />
+          <ShieldCheck size={28} weight="duotone" className="mt-0.5 shrink-0 text-accent" />
           <div className="space-y-4">
             <p className="text-lg text-pretty">{t.privacy}</p>
             <div className="flex flex-wrap gap-x-6 gap-y-2 font-semibold text-accent">
