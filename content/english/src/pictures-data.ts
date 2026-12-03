@@ -6,7 +6,30 @@
  * *think* or *idea*: the agent judges each word of a batch, makes the concrete ones and lists the rest here, in the
  * order the command prints them.
  */
-export const notDrawn: readonly string[] = ["hello", "hi", "goodbye"];
+export const notDrawn: readonly string[] = [
+  "hello",
+  "hi",
+  "goodbye",
+  "bye",
+  "name",
+  "yes",
+  "no",
+  "please",
+  "thank",
+  "sorry",
+  "i",
+  "you",
+  "he",
+  "she",
+  "it",
+  "we",
+  "they",
+  "am",
+  "is",
+  "are",
+  "one",
+  "two",
+];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES have every picture made; a test checks them. */
 export const finishedBatches = 0;

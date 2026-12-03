@@ -117,6 +117,7 @@ export const illustrations: readonly string[] = [
   "word-foot",
   "word-fork",
   "word-fox",
+  "word-friend",
   "word-frog",
   "word-gate",
   "word-gift",
