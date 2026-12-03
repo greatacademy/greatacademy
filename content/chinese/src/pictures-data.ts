@@ -6220,6 +6220,21 @@ export const notDrawn: readonly string[] = [
   "硅",
   "锂",
   "碱",
+  "铸",
+  "韧",
+  "径",
+  "弧",
+  "凹",
+  "凸",
+  "纤",
+  "缘",
+  "渗",
+  "鉴",
+  "颗粒",
+  "颗粒物",
+  "粒子",
+  "沸点",
+  "熔点",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
