@@ -6589,6 +6589,22 @@ export const notDrawn: readonly string[] = [
   "崇尚",
   "推崇",
   "尊崇",
+  "崇敬",
+  "虔诚",
+  "信徒",
+  "教徒",
+  "佛经",
+  "祈祷",
+  "祷告",
+  "祈求",
+  "祈福",
+  "道教",
+  "基督教",
+  "天主教",
+  "伊斯兰教",
+  "圣经",
+  "高僧",
+  "禅宗",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
