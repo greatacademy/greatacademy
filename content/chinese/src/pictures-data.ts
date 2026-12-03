@@ -5227,6 +5227,15 @@ export const notDrawn: readonly string[] = [
   "歌剧",
   "舞剧",
   "音乐剧",
+  "儿童剧",
+  "马戏",
+  "小品",
+  "昆曲",
+  "越剧",
+  "交响乐",
+  "乐队",
+  "伴奏",
+  "演奏家",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
