@@ -53,6 +53,7 @@ function Row({ s, title, upgrade }: { s: Subscription; title: string; upgrade: b
         </span>
       </div>
       {whose && <p className="text-sm text-muted">{whose}</p>}
+      {s.paymentFailed && <p className="text-sm text-warn">{t.paymentFailed}</p>}
       {s.payer && running && apple && <p className="text-sm text-muted">{t.appleManage}</p>}
       {s.payer && running && (
         <div className="flex flex-wrap items-center gap-2">

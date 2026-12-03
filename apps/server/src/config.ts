@@ -106,7 +106,13 @@ export function readConfig(env: Env): Config {
         : undefined,
     stripe:
       stripeSecret && stripeWebhook
-        ? { secret: stripeSecret, webhook: stripeWebhook, wallet: value("STRIPE_WALLET") === "on", tax: value("STRIPE_TAX") === "on" }
+        ? {
+            secret: stripeSecret,
+            webhook: stripeWebhook,
+            wallet: value("STRIPE_WALLET") === "on",
+            tax: value("STRIPE_TAX") === "on",
+            terms: value("STRIPE_TERMS") === "on",
+          }
         : undefined,
     apple: appleKeyId && appleIssuer && appleKey ? { keyId: appleKeyId, issuerId: appleIssuer, privateKey: appleKey } : undefined,
     voice: voiceUrl && voiceKey && voiceCredential ? { url: voiceUrl, privateKey: voiceKey, credential: voiceCredential } : undefined,

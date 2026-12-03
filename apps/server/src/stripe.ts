@@ -1,5 +1,5 @@
 import { Code, ConnectError } from "@connectrpc/connect";
-import type { BillingEvent, CheckoutRequest, Payments, PlanMeta } from "@ga/api";
+import type { BillingEvent, CheckoutRequest, DisputeEvidence, Payments, PlanMeta } from "@ga/api";
 import Stripe from "stripe";
 
 /** StripeKeys are the Stripe account's secrets and settings (docs/billing.md §3, §10). */
@@ -8,8 +8,10 @@ export interface StripeKeys {
   readonly webhook: string;
   /** wallet says Alipay and WeChat Pay are turned on in the account. */
   readonly wallet: boolean;
-  /** tax turns on Stripe Tax for card plans, once the company is registered somewhere. */
+  /** tax turns on Stripe Tax for every plan, once the company is registered somewhere. */
   readonly tax: boolean;
+  /** terms asks for the Terms of Service on Checkout, once their address is set in the account's public details. */
+  readonly terms: boolean;
 }
 
 const client = (key: string) => new Stripe(key, { httpClient: Stripe.createFetchHttpClient() });
@@ -31,80 +33,115 @@ function planMeta(md: Record<string, string> | null | undefined): PlanMeta | und
 
 const id = (x: string | { id: string } | null | undefined): string | undefined => (typeof x === "string" ? x : x?.id);
 
-/** stripePayments implements Payments with one Stripe account: cards renew, Alipay and WeChat Pay buy one period. */
-export function stripePayments(keys: StripeKeys): Payments {
+const missing = (e: unknown) => e instanceof Stripe.errors.StripeError && e.code === "resource_missing";
+const exists = (e: unknown) => e instanceof Stripe.errors.StripeError && e.code === "resource_already_exists";
+
+/**
+ * stripePayments implements Payments with one Stripe account: cards renew, Alipay and WeChat Pay buy one period.
+ * site is the site's origin, whose policies a dispute's evidence points to.
+ */
+export function stripePayments(keys: StripeKeys, site: string): Payments {
   const stripe = client(keys.secret);
+  const prices = new Map<string, { id: string; amount: number }>();
+
+  /** product returns the product of a scope, ga-<scope>, made or renamed as needed. */
+  async function product(scope: string, name: string): Promise<string> {
+    const productId = `ga-${scope}`;
+    try {
+      const found = await stripe.products.retrieve(productId);
+      if (found.name !== name || !found.active) await stripe.products.update(productId, { name, active: true });
+    } catch (e) {
+      if (!missing(e)) throw e;
+      await stripe.products.create({ id: productId, name }).catch((e2: unknown) => {
+        if (!exists(e2)) throw e2;
+      });
+    }
+    return productId;
+  }
+
+  /**
+   * price returns the price of a plan by its lookup key, ga.<scope>.<interval>, with .once for a wallet's single
+   * payment. The amounts in the code stay the only source: a price whose amount differs is replaced.
+   */
+  async function price(scope: string, interval: "month" | "year", recurring: boolean, amount: number, name: string): Promise<string> {
+    const key = `ga.${scope}.${interval}${recurring ? "" : ".once"}`;
+    const cached = prices.get(key);
+    if (cached?.amount === amount) return cached.id;
+    const [found] = (await stripe.prices.list({ lookup_keys: [key], active: true, limit: 1 })).data;
+    if (found && found.unit_amount === amount && found.currency === "usd" && !!found.recurring === recurring) {
+      prices.set(key, { id: found.id, amount });
+      return found.id;
+    }
+    const made = await stripe.prices.create({
+      product: await product(scope, name),
+      currency: "usd",
+      unit_amount: amount,
+      lookup_key: key,
+      transfer_lookup_key: true,
+      nickname: key,
+      ...(recurring && { recurring: { interval } }),
+    });
+    if (found) await stripe.prices.update(found.id, { active: false });
+    prices.set(key, { id: made.id, amount });
+    return made.id;
+  }
+
+  /** coupon returns the one-off credit of an amount, made once and used again for every upgrade worth the same. */
+  async function coupon(amount: number, name: string, locale: string): Promise<string> {
+    const couponId = `ga-credit-${locale}-${amount}`;
+    try {
+      await stripe.coupons.retrieve(couponId);
+    } catch (e) {
+      if (!missing(e)) throw e;
+      await stripe.coupons.create({ id: couponId, amount_off: amount, currency: "usd", duration: "once", name }).catch((e2: unknown) => {
+        if (!exists(e2)) throw e2;
+      });
+    }
+    return couponId;
+  }
 
   return {
     wallet: keys.wallet,
+    site,
 
     async checkout(method, req: CheckoutRequest) {
+      if (method === "wallet" && !keys.wallet) throw new ConnectError("Alipay and WeChat Pay are not set up", Code.FailedPrecondition);
       const md = metadata(req.meta);
+      const card = method === "card";
+      const line = { quantity: 1, price: await price(req.meta.scope, req.meta.interval, card, req.amount, req.productName) };
+      // An upgrade's credit comes off the first payment as a one-off coupon, on a card subscription and a wallet payment alike.
+      const discounts = req.credit > 0 ? [{ coupon: await coupon(req.credit, req.creditName, req.locale) }] : undefined;
       const common = {
         success_url: req.successUrl,
         cancel_url: req.cancelUrl,
         locale: req.locale === "zh" ? ("zh" as const) : ("en" as const),
         metadata: sessionMetadata(req.meta),
         client_reference_id: req.meta.payer,
+        line_items: [line],
+        ...(discounts && { discounts }),
+        // How the plan renews or ends stands above the pay button, as card networks ask of subscriptions.
+        custom_text: { submit: { message: req.note } },
+        ...(keys.terms && { consent_collection: { terms_of_service: "required" as const } }),
+        ...(keys.tax && { automatic_tax: { enabled: true } }),
       };
-      if (method === "wallet" && !keys.wallet) throw new ConnectError("Alipay and WeChat Pay are not set up", Code.FailedPrecondition);
-      const product = { name: req.productName };
-      // An upgrade's credit comes off the first card invoice as a one-off coupon, and straight off a wallet payment.
-      const coupon =
-        method === "card" && req.credit > 0
-          ? await stripe.coupons.create({
-              amount_off: req.credit,
-              currency: "usd",
-              duration: "once",
-              max_redemptions: 1,
-              name: req.creditName,
-            })
-          : undefined;
-      const session =
-        method === "card"
-          ? await stripe.checkout.sessions.create({
-              ...common,
-              mode: "subscription",
-              // Only a card renews, and its funding is what verifies a guardian (docs/billing.md §7).
-              allowed_payment_method_types: ["card"],
-              line_items: [
-                {
-                  quantity: 1,
-                  price_data: {
-                    currency: "usd",
-                    unit_amount: req.amount,
-                    product_data: product,
-                    recurring: { interval: req.meta.interval },
-                  },
-                },
-              ],
-              subscription_data: { metadata: md },
-              ...(coupon && { discounts: [{ coupon: coupon.id }] }),
-              ...(req.customer ? { customer: req.customer } : { customer_email: req.email }),
-              ...(keys.tax && {
-                automatic_tax: { enabled: true },
-                ...(req.customer && { customer_update: { address: "auto" as const } }),
-              }),
-            })
-          : await stripe.checkout.sessions.create({
-              ...common,
-              mode: "payment",
-              customer_email: req.email,
-              allowed_payment_method_types: ["alipay", "wechat_pay"],
-              payment_method_options: { wechat_pay: { client: "web" } },
-              line_items: [
-                {
-                  quantity: 1,
-                  price_data: {
-                    currency: "usd",
-                    unit_amount: req.amount - req.credit,
-                    product_data:
-                      req.credit > 0 ? { ...product, description: `${req.creditName}: -$${(req.credit / 100).toFixed(2)}` } : product,
-                  },
-                },
-              ],
-              payment_intent_data: { metadata: md },
-            });
+      const session = card
+        ? await stripe.checkout.sessions.create({
+            ...common,
+            mode: "subscription",
+            // Only a card renews, and its funding is what verifies a guardian (docs/billing.md §7).
+            allowed_payment_method_types: ["card"],
+            subscription_data: { metadata: md },
+            ...(req.customer ? { customer: req.customer } : { customer_email: req.email }),
+            ...(keys.tax && req.customer && { customer_update: { address: "auto" as const } }),
+          })
+        : await stripe.checkout.sessions.create({
+            ...common,
+            mode: "payment",
+            customer_email: req.email,
+            allowed_payment_method_types: ["alipay", "wechat_pay"],
+            payment_method_options: { wechat_pay: { client: "web" } },
+            payment_intent_data: { metadata: md },
+          });
       if (!session.url) throw new ConnectError("Stripe gave no Checkout page", Code.Unavailable);
       return { id: session.id, url: session.url };
     },
@@ -129,6 +166,24 @@ export function stripePayments(keys: StripeKeys): Payments {
 
     async portal(customer, returnUrl) {
       return (await stripe.billingPortal.sessions.create({ customer, return_url: returnUrl })).url;
+    },
+
+    async submitEvidence(dispute, e: DisputeEvidence) {
+      // A repeated event finds the dispute answered already, and Stripe refuses a second answer.
+      const { status } = await stripe.disputes.retrieve(dispute);
+      if (status !== "needs_response" && status !== "warning_needs_response") return;
+      await stripe.disputes.update(dispute, {
+        evidence: {
+          customer_email_address: e.customerEmail,
+          product_description: e.productDescription,
+          service_date: e.serviceDate,
+          ...(e.accessActivityLog && { access_activity_log: e.accessActivityLog }),
+          cancellation_policy_disclosure: e.cancellationPolicy,
+          refund_policy_disclosure: e.refundPolicy,
+          uncategorized_text: e.uncategorized,
+        },
+        submit: true,
+      });
     },
   };
 }
@@ -205,12 +260,33 @@ async function events(stripe: Stripe, event: Stripe.Event): Promise<BillingEvent
         },
       ];
     }
+    case "invoice.payment_failed": {
+      const subscription = id(event.data.object.parent?.subscription_details?.subscription);
+      return subscription ? [{ kind: "payment-failed", stripeSubscription: subscription }] : [];
+    }
     case "customer.subscription.updated": {
       const sub = event.data.object;
       return [{ kind: "renewal-changed", stripeSubscription: sub.id, renews: !sub.cancel_at_period_end && !sub.cancel_at }];
     }
     case "customer.subscription.deleted":
       return [{ kind: "subscription-ended", stripeSubscription: event.data.object.id }];
+    case "charge.dispute.created": {
+      const dispute = event.data.object;
+      const paymentIntent = id(dispute.payment_intent);
+      return paymentIntent ? [{ kind: "disputed", dispute: dispute.id, paymentIntent, fraud: dispute.reason === "fraudulent" }] : [];
+    }
+    case "radar.early_fraud_warning.created": {
+      const warning = event.data.object;
+      const charge = id(warning.charge);
+      const paymentIntent = id(warning.payment_intent) ?? (charge && id((await stripe.charges.retrieve(charge)).payment_intent));
+      return paymentIntent ? [{ kind: "fraud-warning", paymentIntent }] : [];
+    }
+    case "charge.refunded": {
+      // A part refunded, as an upgrade in the App Store refunds a plan's unused value, is settled by whoever refunded it.
+      const charge = event.data.object;
+      const paymentIntent = id(charge.payment_intent);
+      return charge.refunded && paymentIntent ? [{ kind: "refunded", paymentIntent }] : [];
+    }
     default:
       return [];
   }

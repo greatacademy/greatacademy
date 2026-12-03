@@ -105,7 +105,7 @@ export async function openServices(config: Config, db: Db, subjects: readonly Co
     forms: config.forms ? r2Forms(config.forms) : memoryForms(),
     mail,
     notify,
-    payments: config.stripe ? stripePayments(config.stripe) : undefined,
+    payments: config.stripe ? stripePayments(config.stripe, config.siteUrl) : undefined,
     appStore: config.apple ? appStore(config.apple) : undefined,
   };
 }

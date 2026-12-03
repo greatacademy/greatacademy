@@ -15,14 +15,18 @@ import {
   guardedLearners,
   hasPaid,
   isGuardian,
+  latestLog,
   learnerAge,
   learnerFor,
   logChange,
+  markDisputed,
   markPlanReminded,
   markRefunded,
   type PaymentAccount,
+  type PaymentRow,
   type PlanInterval,
   type PlanRow,
+  paymentByIntent,
   planByCheckout,
   planById,
   planByStripe,
@@ -30,7 +34,10 @@ import {
   plansOfPayer,
   plansToRemind,
   recordPayment,
+  refuseVerificationByPayment,
   setCancelled,
+  setPaymentFailed,
+  studiedMs,
   walletPlanToExtend,
 } from "@ga/db";
 import { Account, type BillingService, Interval } from "@ga/proto/billing/v1/billing_pb";
@@ -63,6 +70,12 @@ export const REMIND_YEAR_BEFORE = 30 * DAY;
 
 /** AGREED_ACTION is the logged record of the statements a payer ticked, kept as proof of their consent to the plan's terms. */
 export const AGREED_ACTION = "billing.agreed";
+
+/** DISPUTED_ACTION logs a charge the payer disputed with their bank, and the plan it ended. */
+export const DISPUTED_ACTION = "billing.disputed";
+
+/** FRAUD_WARNING_ACTION logs a charge its card's issuer reported as fraud, which was refunded at once. */
+export const FRAUD_WARNING_ACTION = "billing.fraud-warning";
 
 /** priceOf returns the price of a scope for an interval, in cents. */
 export function priceOf(scope: string, interval: PlanInterval): number {
@@ -145,14 +158,31 @@ export interface CheckoutRequest {
   readonly credit: number;
   /** creditName says what the credit is, in the payer's language. */
   readonly creditName: string;
+  /** productName names what the plan covers, the same for both intervals: "Great Academy: Mathematics". */
   readonly productName: string;
+  /** note is shown above the pay button: how the plan renews or ends, and links to the terms and the refund policy. */
+  readonly note: string;
   readonly successUrl: string;
   readonly cancelUrl: string;
   readonly locale: string;
 }
 
+/** DisputeEvidence is what a dispute is answered with, in Stripe's fields; it never holds what a learner wrote or said. */
+export interface DisputeEvidence {
+  readonly customerEmail: string;
+  readonly productDescription: string;
+  /** serviceDate is the day the charge paid for, as YYYY-MM-DD. */
+  readonly serviceDate: string;
+  readonly accessActivityLog: string;
+  readonly cancellationPolicy: string;
+  readonly refundPolicy: string;
+  readonly uncategorized: string;
+}
+
 /** Payments is the host's link to its Stripe account. */
 export interface Payments {
+  /** site is the site's origin, whose terms and refund policy a dispute's evidence points to. */
+  readonly site: string;
   /** wallet tells whether Alipay and WeChat Pay are turned on in the account. */
   readonly wallet: boolean;
   /** checkout opens a Checkout session: a subscription for a card, a single payment for Alipay or WeChat Pay. */
@@ -165,6 +195,8 @@ export interface Payments {
   refund(paymentIntent: string, amount?: number): Promise<void>;
   /** portal opens Stripe's customer portal. */
   portal(customer: string, returnUrl: string): Promise<string>;
+  /** submitEvidence answers a dispute; one already answered or closed stays as it is. */
+  submitEvidence(dispute: string, evidence: DisputeEvidence): Promise<void>;
 }
 
 /** BillingEvent is a Stripe event as the host's webhook reads it, after checking its signature. */
@@ -193,6 +225,14 @@ export type BillingEvent =
     }
   | { readonly kind: "renewal-changed"; readonly stripeSubscription: string; readonly renews: boolean }
   | { readonly kind: "subscription-ended"; readonly stripeSubscription: string }
+  /** payment-failed: a card subscription's renewal could not be charged; Stripe tries again. */
+  | { readonly kind: "payment-failed"; readonly stripeSubscription: string }
+  /** disputed: the payer disputed a charge with their bank; fraud says they claim they did not make it. */
+  | { readonly kind: "disputed"; readonly dispute: string; readonly paymentIntent: string; readonly fraud: boolean }
+  /** fraud-warning: the card's issuer reported a charge as fraud, which usually becomes a dispute within weeks. */
+  | { readonly kind: "fraud-warning"; readonly paymentIntent: string }
+  /** refunded: a charge was refunded in full, by this service or in Stripe's dashboard. */
+  | { readonly kind: "refunded"; readonly paymentIntent: string }
   | {
       /** wallet-paid: a Checkout session paid by Alipay or WeChat Pay. */
       readonly kind: "wallet-paid";
@@ -267,6 +307,7 @@ export async function applyBillingEvent(db: Db, e: BillingEvent, now: number, pa
         first: e.first,
       });
       await extendPlan(db, plan.id, new Date(e.periodEnd));
+      await setPaymentFailed(db, plan.id, null);
       return;
     }
     case "renewal-changed": {
@@ -279,6 +320,16 @@ export async function applyBillingEvent(db: Db, e: BillingEvent, now: number, pa
       if (plan) await endPlan(db, plan.id, at);
       return;
     }
+    case "payment-failed": {
+      const plan = await planByStripe(db, e.stripeSubscription);
+      if (plan && !plan.refundedAt) await setPaymentFailed(db, plan.id, at);
+      return;
+    }
+    case "disputed":
+      return disputed(db, e, at, payments);
+    case "fraud-warning":
+    case "refunded":
+      return refunded(db, e, at, payments);
     case "wallet-paid": {
       if (await planByCheckout(db, e.checkout)) return;
       const existing = await walletPlanToExtend(db, {
@@ -320,6 +371,110 @@ export async function applyBillingEvent(db: Db, e: BillingEvent, now: number, pa
 }
 
 /**
+ * stopPlan ends a plan at once and, for a card plan, its Stripe subscription, so that a disputed or refunded charge is
+ * not followed by another.
+ */
+async function stopPlan(db: Db, plan: PlanRow, at: Date, payments: Payments | undefined): Promise<void> {
+  if (plan.account === "card" && plan.stripeSubscription && plan.paidUntil > at) {
+    if (!payments) throw new Error("billing is off");
+    await payments.endNow(plan.stripeSubscription);
+  }
+  await endPlan(db, plan.id, at);
+}
+
+/**
+ * refunded ends the plan of a charge refunded in full, as in Stripe's dashboard. A fraud warning first refunds the
+ * charge, which costs less than the dispute it would become, and undoes the guardian verification the card gave.
+ */
+async function refunded(
+  db: Db,
+  e: { kind: "fraud-warning" | "refunded"; paymentIntent: string },
+  at: Date,
+  payments: Payments | undefined,
+): Promise<void> {
+  const found = await paymentByIntent(db, e.paymentIntent);
+  if (!found || found.payment.refundedAt) return;
+  const { plan } = found;
+  if (e.kind === "fraud-warning") {
+    // A disputed charge is settled by the dispute; refunding it as well would pay it back twice.
+    if (found.payment.disputedAt) return;
+    if (!payments) throw new Error("billing is off");
+    await payments.refund(e.paymentIntent);
+    await refuseVerificationByPayment(db, plan.payerId, at, "fraud-warning");
+  }
+  await stopPlan(db, plan, at, payments);
+  await markRefunded(db, plan.id, e.paymentIntent, at);
+  if (e.kind === "fraud-warning")
+    await logChange(db, { actor: "system", action: FRAUD_WARNING_ACTION, target: plan.id, detail: e.paymentIntent, at });
+}
+
+/**
+ * disputed ends the plan of a disputed charge and answers the dispute with what the payer agreed to and how the plan
+ * was used. A claim of fraud undoes the guardian verification the card gave.
+ */
+async function disputed(
+  db: Db,
+  e: { dispute: string; paymentIntent: string; fraud: boolean },
+  at: Date,
+  payments: Payments | undefined,
+): Promise<void> {
+  const found = await paymentByIntent(db, e.paymentIntent);
+  if (!found) return;
+  if (!payments) throw new Error("billing is off");
+  const { plan } = found;
+  await stopPlan(db, plan, at, payments);
+  if (e.fraud) await refuseVerificationByPayment(db, plan.payerId, at, "dispute");
+  await payments.submitEvidence(e.dispute, await disputeEvidence(db, found.payment, plan, payments.site));
+  if (await markDisputed(db, e.paymentIntent, at))
+    await logChange(db, {
+      actor: "system",
+      action: DISPUTED_ACTION,
+      target: plan.id,
+      detail: JSON.stringify({ dispute: e.dispute, paymentIntent: e.paymentIntent, fraud: e.fraud }),
+      at,
+    });
+}
+
+const day = (d: Date) => d.toISOString().slice(0, 10);
+
+/**
+ * disputeEvidence gathers what answers a dispute: the plan, the statements the payer ticked and when, the reminder
+ * before a renewal, the policies, and how long the covered learner studied. It names no learner and holds nothing a
+ * learner wrote or said.
+ */
+async function disputeEvidence(db: Db, p: PaymentRow, plan: PlanRow, site: string): Promise<DisputeEvidence> {
+  const dollars = `${(p.amount / 100).toFixed(2)} ${p.currency.toUpperCase()}`;
+  const what = plan.scope === ALL_SUBJECTS ? "all subjects" : `the subject ${plan.scope}`;
+  const renews = plan.account === "card";
+  const agreed = await latestLog(db, plan.payerId, AGREED_ACTION, plan.createdAt);
+  const statements = agreed ? (JSON.parse(agreed.detail) as { statements?: string[]; version?: string }) : undefined;
+  const minutes = plan.learnerId ? Math.round((await studiedMs(db, plan.learnerId, p.paidAt)) / 60_000) : 0;
+  const reminded = !p.first && plan.remindedFor !== null && Math.abs(plan.remindedFor.getTime() - p.paidAt.getTime()) < 3 * DAY;
+  const lines = [
+    agreed && statements
+      ? `Before paying, on ${agreed.at.toISOString()}, the payer ticked these statements on our plans page (texts of version ${statements.version ?? ""}): ${(statements.statements ?? []).join(", ")}. "terms" is agreement to the Terms of Service; "renewal" that the plan renews until cancelled online; "refund" that only a first monthly payment can be refunded, within 30 days.`
+      : "",
+    p.first
+      ? "This was the plan's first payment, made by the payer on Stripe Checkout."
+      : "This was a renewal of a plan the payer had not cancelled.",
+    reminded ? "A reminder that the plan would renew, with how to cancel online, was emailed to the payer before this renewal." : "",
+    "Only an adult account holder can pay; the payer bought the plan for one learner in their account.",
+  ];
+  return {
+    customerEmail: (await emailOf(db, plan.payerId)) ?? "",
+    productDescription: `Great Academy, an online learning service (${site}). A ${plan.interval}ly plan for ${what}, ${dollars}, for one learner; access starts as soon as it is paid.${renews ? " Paid by card, it renews each period until cancelled." : " Paid by wallet, it buys one period and does not renew."}`,
+    serviceDate: day(p.paidAt),
+    accessActivityLog:
+      minutes > 0
+        ? `After this payment, from ${day(p.paidAt)}, the learner covered by the plan studied for ${minutes} minutes in the account.`
+        : "",
+    cancellationPolicy: `Terms of Service, ${site}/legal/terms, agreed before paying: a card plan renews at the end of each period until cancelled online under Settings; cancelling stops renewal and the plan lasts to the end of the paid period. We email 7 days before a monthly plan renews and 30 days before a yearly one, saying how to cancel.`,
+    refundPolicy: `Refund policy, ${site}/legal/refunds, agreed before paying: an account's first payment, if it buys a month, can be refunded in full from Settings within 30 days; yearly payments and renewals are not refunded, except where the law requires.`,
+    uncategorized: lines.filter(Boolean).join(" "),
+  };
+}
+
+/**
  * refundableUntil returns when a plan's first payment stops being refundable, or 0 when it cannot be refunded.
  * Only a payer's first payment ever is refundable, and only if it bought a month (docs/billing.md §5).
  */
@@ -348,6 +503,23 @@ export async function endPlansOf(db: Db, payments: Payments, payerId: string, no
     await payments.endNow(plan.stripeSubscription);
     await endPlan(db, plan.id, new Date(now));
   }
+}
+
+/** checkoutNote says on Checkout, above the pay button, how the plan renews or ends, with links to the terms and the refund policy. */
+export function checkoutNote(method: "card" | "wallet", interval: PlanInterval, amount: number, zh: boolean, site: string): string {
+  const price = `$${(amount / 100).toFixed(2)}`;
+  const links = zh
+    ? `[服务条款](${site}/legal/terms) · [退款政策](${site}/legal/refunds)`
+    : `[Terms of Service](${site}/legal/terms) · [Refund Policy](${site}/legal/refunds)`;
+  const year = interval === "year";
+  const how = zh
+    ? method === "card"
+      ? `方案每${year ? "年" : "月"}按 ${price} 自动续费，直到你在“设置”中取消。`
+      : `这笔付款购买一${year ? "年" : "个月"}，不会自动续费。`
+    : method === "card"
+      ? `The plan renews every ${interval} at ${price} until you cancel it in Settings.`
+      : `This payment buys one ${interval} and does not renew.`;
+  return `${how} ${links}`;
 }
 
 /** recordAgreement logs what a payer agreed to at checkout, with the version of the texts, for as long as the log is kept. */
@@ -530,7 +702,8 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
         amount,
         credit: upgrade.credit,
         creditName: req.locale === "zh-CN" ? "未用时间抵扣" : "Credit for unused time",
-        productName: `${name} (${interval === "year" ? "yearly" : "monthly"})`,
+        productName: name,
+        note: checkoutNote(method, interval, amount, req.locale === "zh-CN", back.origin),
         // Stripe fills in the session id; the braces must reach it unescaped.
         successUrl: success.toString().replace("%7BCHECKOUT_SESSION_ID%7D", "{CHECKOUT_SESSION_ID}"),
         cancelUrl: back.toString(),
@@ -577,6 +750,7 @@ export function billingService(deps: BillingDeps): ServiceImpl<typeof BillingSer
           refunded: p.refundedAt !== null,
           refundableUntil: BigInt(payer ? await refundableUntil(db, p, now) : 0),
           payer,
+          paymentFailed: payer && p.paymentFailedAt !== null && !p.refundedAt && !p.cancelledAt,
         });
       }
       return { subscriptions: list };

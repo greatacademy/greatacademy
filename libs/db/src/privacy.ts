@@ -481,6 +481,25 @@ export async function isManagedUser(db: Db, userId: string): Promise<boolean> {
   return row?.managed ?? false;
 }
 
+/**
+ * refuseVerificationByPayment undoes a guardian's verification by a card payment, as when the card's issuer reports
+ * the charge as fraud: the charge no longer proves an adult. It returns whether there was one to undo.
+ */
+export async function refuseVerificationByPayment(db: Db, userId: string, at: Date, by: string): Promise<boolean> {
+  const rows = await db
+    .update(guardianVerification)
+    .set({ status: "refused", decidedAt: at, decidedBy: by })
+    .where(
+      and(
+        eq(guardianVerification.userId, userId),
+        eq(guardianVerification.status, "approved"),
+        eq(guardianVerification.decidedBy, "payment"),
+      ),
+    )
+    .returning({ id: guardianVerification.id });
+  return rows.length > 0;
+}
+
 /** approveByPayment records a guardian verified by a card payment, unless they are verified already. */
 export async function approveByPayment(db: Db, userId: string, at: Date): Promise<boolean> {
   if (await approvedVerification(db, userId)) return false;

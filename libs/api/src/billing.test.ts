@@ -16,7 +16,11 @@ import {
   type BillingEvent,
   billingService,
   type CheckoutRequest,
+  checkoutNote,
+  DISPUTED_ACTION,
+  type DisputeEvidence,
   endPlansOf,
+  FRAUD_WARNING_ACTION,
   type Payments,
   type PlanMeta,
   REFUND_WINDOW,
@@ -41,6 +45,7 @@ let seed: number;
 let calls: string[];
 let opened: { account: string; req: CheckoutRequest }[];
 let billing: boolean;
+let evidence: { dispute: string; e: DisputeEvidence }[];
 
 const payments: Payments = {
   wallet: true,
@@ -59,6 +64,10 @@ const payments: Payments = {
   },
   async portal(customer, back) {
     return `https://billing.stripe.com/${customer}?back=${back}`;
+  },
+  site: ORIGIN,
+  async submitEvidence(dispute, e) {
+    evidence.push({ dispute, e });
   },
 };
 
@@ -136,6 +145,7 @@ beforeEach(async () => {
   seed = 1;
   calls = [];
   opened = [];
+  evidence = [];
   billing = true;
 });
 afterEach(() => db.close());
@@ -169,6 +179,8 @@ describe("checkout", () => {
     expect(o?.req.meta).toEqual({ payer: "parent", learner: await learnerOf("parent"), scope: "all", interval: "year" });
     expect(o?.req.successUrl).toBe(`${ORIGIN}/plans?checkout={CHECKOUT_SESSION_ID}`);
     expect(o?.req.locale).toBe("zh");
+    expect(o?.req.note).toBe(checkoutNote("card", "year", 49900, true, ORIGIN));
+    expect(o?.req.note).toContain(`${ORIGIN}/legal/refunds`);
     const [agreed] = await db.select().from(schema.adminLog);
     expect(agreed).toMatchObject({ actor: "parent", action: AGREED_ACTION });
     expect(JSON.parse(agreed!.detail!)).toMatchObject({ version: "2026-11", statements: ["terms", "renewal", "refund"], interval: "year" });
@@ -527,5 +539,92 @@ describe("reminders", () => {
     expect(await runBillingReminders(db, end - 31 * DAY, remind)).toBe(0);
     expect(await runBillingReminders(db, end - 29 * DAY, remind)).toBe(1);
     expect(sent).toEqual(["parent@example.com renews-soon"]);
+  });
+});
+
+describe("disputes, fraud warnings and refunds made at Stripe", () => {
+  const plan = async () => (await planByStripe(db, "sub_1"))!;
+  const verified = async () => (await db.select().from(guardianVerification)).map((v) => v.status);
+
+  it("answers a dispute, ends the plan and its subscription, and undoes the verification on a claim of fraud", async () => {
+    await bill("parent").startCheckout({
+      scope: SUBJECT,
+      interval: Interval.MONTH,
+      account: Account.CARD,
+      agreedTerms: true,
+      agreedRenewal: true,
+      agreedRefund: true,
+      returnUrl: `${ORIGIN}/plans`,
+      locale: "en",
+    });
+    now += 1000;
+    await cardBought(meta({ learner: await learnerOf("parent") }));
+    expect(await verified()).toEqual(["approved"]);
+    now += 5 * DAY;
+    const event: BillingEvent = { kind: "disputed", dispute: "dp_1", paymentIntent: "pi_sub_1", fraud: true };
+    await applyBillingEvent(db, event, now, payments);
+    await applyBillingEvent(db, event, now, payments);
+    expect(calls).toEqual(["end sub_1"]);
+    expect((await plan()).paidUntil.getTime()).toBe(now);
+    expect(await verified()).toEqual(["refused"]);
+    expect((await db.select().from(payment))[0]?.disputedAt?.getTime()).toBe(now);
+    expect((await db.select().from(schema.adminLog)).filter((l) => l.action === DISPUTED_ACTION)).toHaveLength(1);
+    const [first] = evidence;
+    expect(first?.dispute).toBe("dp_1");
+    expect(first?.e).toMatchObject({ customerEmail: "parent@example.com", serviceDate: "2026-11-06" });
+    expect(first?.e.uncategorized).toContain("terms, renewal, refund");
+    expect(first?.e.refundPolicy).toContain(`${ORIGIN}/legal/refunds`);
+  });
+
+  it("refunds a charge its issuer warns of, once, and leaves a disputed one to its dispute", async () => {
+    await cardBought(meta());
+    const warning: BillingEvent = { kind: "fraud-warning", paymentIntent: "pi_sub_1" };
+    await applyBillingEvent(db, warning, now, payments);
+    await applyBillingEvent(db, warning, now, payments);
+    expect(calls).toEqual(["refund pi_sub_1", "end sub_1"]);
+    expect((await plan()).refundedAt?.getTime()).toBe(now);
+    expect(await verified()).toEqual(["refused"]);
+    expect((await db.select().from(schema.adminLog)).filter((l) => l.action === FRAUD_WARNING_ACTION)).toHaveLength(1);
+
+    await cardBought(meta(), "sub_2");
+    calls = [];
+    await applyBillingEvent(db, { kind: "disputed", dispute: "dp_2", paymentIntent: "pi_sub_2", fraud: false }, now, payments);
+    await applyBillingEvent(db, { kind: "fraud-warning", paymentIntent: "pi_sub_2" }, now, payments);
+    expect(calls).toEqual(["end sub_2"]);
+  });
+
+  it("ends a plan refunded in full at Stripe, as from its dashboard", async () => {
+    await cardBought(meta());
+    now += DAY;
+    await applyBillingEvent(db, { kind: "refunded", paymentIntent: "pi_sub_1" }, now, payments);
+    await applyBillingEvent(db, { kind: "refunded", paymentIntent: "pi_sub_1" }, now, payments);
+    expect(calls).toEqual(["end sub_1"]);
+    expect((await plan()).refundedAt?.getTime()).toBe(now);
+    expect(await verified()).toEqual(["approved"]);
+    await applyBillingEvent(db, { kind: "refunded", paymentIntent: "pi_unknown" }, now, payments);
+  });
+
+  it("tells the payer a renewal failed until a later charge succeeds", async () => {
+    await cardBought(meta());
+    const failed = async () => (await bill("parent").listSubscriptions({})).subscriptions[0]?.paymentFailed;
+    expect(await failed()).toBe(false);
+    await applyBillingEvent(db, { kind: "payment-failed", stripeSubscription: "sub_1" }, now);
+    expect(await failed()).toBe(true);
+    await applyBillingEvent(
+      db,
+      {
+        kind: "invoice-paid",
+        meta: meta(),
+        stripeSubscription: "sub_1",
+        customer: "cus_1",
+        paymentIntent: "pi_renewal",
+        amount: 1900,
+        currency: "usd",
+        periodEnd: addInterval(addInterval(now, "month"), "month"),
+        first: false,
+      },
+      now,
+    );
+    expect(await failed()).toBe(false);
   });
 });

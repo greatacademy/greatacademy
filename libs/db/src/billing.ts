@@ -1,8 +1,9 @@
-import { and, asc, eq, gt, gte, isNull, lt, or, sql } from "drizzle-orm";
+import { and, asc, desc, eq, gt, gte, isNull, lt, lte, or, sql } from "drizzle-orm";
 
 import type { Db } from "./db.ts";
 import { user } from "./schema/auth.ts";
 import { appleAccount, type PaymentAccount, type PlanInterval, type PlanScope, payment, subscription } from "./schema/billing.ts";
+import { adminLog } from "./schema/privacy.ts";
 
 // A Date inside a sql template reaches postgres.js unconverted, which refuses it (PGlite does not); pass an ISO string and cast.
 const timestamp = (d: Date) => sql`${d.toISOString()}::timestamptz`;
@@ -302,4 +303,41 @@ export async function customerOf(db: Db, payerId: string): Promise<string | unde
 /** emailOf returns a person's email address. */
 export async function emailOf(db: Db, userId: string): Promise<string | undefined> {
   return (await db.select({ email: user.email }).from(user).where(eq(user.id, userId)))[0]?.email;
+}
+
+/** paymentByIntent returns a stored charge and its plan by Stripe's id for the charge. */
+export async function paymentByIntent(db: Db, paymentIntent: string): Promise<{ payment: PaymentRow; plan: PlanRow } | undefined> {
+  const [row] = await db
+    .select({ payment, plan: subscription })
+    .from(payment)
+    .innerJoin(subscription, eq(payment.subscriptionId, subscription.id))
+    .where(eq(payment.paymentIntent, paymentIntent))
+    .limit(1);
+  return row;
+}
+
+/** setPaymentFailed marks a plan whose renewal could not be charged, or clears the mark with null. */
+export async function setPaymentFailed(db: Db, id: string, at: Date | null): Promise<void> {
+  await db.update(subscription).set({ paymentFailedAt: at }).where(eq(subscription.id, id));
+}
+
+/** markDisputed records that a charge was disputed; it returns false when it already was. */
+export async function markDisputed(db: Db, paymentIntent: string, at: Date): Promise<boolean> {
+  const rows = await db
+    .update(payment)
+    .set({ disputedAt: at })
+    .where(and(eq(payment.paymentIntent, paymentIntent), isNull(payment.disputedAt)))
+    .returning({ id: payment.id });
+  return rows.length > 0;
+}
+
+/** latestLog returns the newest entry of an action by an actor at or before a time, as the statements a payer agreed to. */
+export async function latestLog(db: Db, actor: string, action: string, before: Date): Promise<typeof adminLog.$inferSelect | undefined> {
+  const [row] = await db
+    .select()
+    .from(adminLog)
+    .where(and(eq(adminLog.actor, actor), eq(adminLog.action, action), lte(adminLog.at, before)))
+    .orderBy(desc(adminLog.at), desc(adminLog.id))
+    .limit(1);
+  return row;
 }

@@ -40,7 +40,9 @@ Stripe's Checkout cannot renew Alipay or WeChat Pay, so they buy periods. Seven 
 
 Apple charges and renews App Store plans and sends its own reminders; Stripe has no part in them.
 
-Prices are sent to Checkout as amounts, not as Stripe price ids, so the table above is the only source. Sales tax is computed by Stripe Tax where the company is registered; turning it on is a deployment setting.
+The table above is the only source of prices. The server keeps each plan as a Stripe price with the lookup key `ga.<scope>.<interval>`, and `ga.<scope>.<interval>.once` for a wallet's single payment, under a product `ga-<scope>`; when the amount in the code differs, it makes a new price and retires the old one, so Stripe's reports group payments by plan. Sales tax is computed by Stripe Tax, for card and wallet payments alike, where the company is registered; turning it on is a deployment setting.
+
+Above the pay button, Checkout says how the plan renews or ends, with its price, and links the Terms of Service and the refund policy; once the Terms' address is set in the account, Checkout also asks for them (`STRIPE_TERMS`).
 
 ## 4. Signing Up
 
@@ -56,10 +58,14 @@ The button stays off until all three are ticked. Opening Checkout writes what th
 
 - **Cancel.** A card plan stops renewing and lasts to the end of the period that was paid. A wallet plan has nothing to cancel.
 - **Refund.** Each account gets one refund: the first payment it ever makes, if it buys a month (one subject or all of them, by card or wallet), is refunded in full on request within 30 days of it, from the account's settings; access ends at once. Yearly payments, renewals and every later payment are not refunded, and nothing is prorated. One refund per payer caps what a refund can cost, the fees Stripe keeps and a month of use, and leaves no way to study free by buying and refunding again.
-- **Upgrade.** Buying all subjects for a learner with running subject plans the same payer pays for (not grants, not refunded) is an upgrade. Each such plan is worth the price of its last period times the share of that period still to come; the sum comes off the first payment, as a one-off Stripe coupon on a card subscription or straight off the amount of a wallet payment, and renewals cost the full price. When the payment arrives the old plans end: card subscriptions are cancelled at Stripe without proration, wallet plans end at once. An ended plan can no longer be refunded, so the preview says when an upgrade gives up the account's refund. When the credit leaves less than Stripe's least charge of $0.50, as with a yearly subject plan moving to a monthly bundle, the server refuses and the page asks for yearly. The credit is the only value given for the old plans.
+- **Upgrade.** Buying all subjects for a learner with running subject plans the same payer pays for (not grants, not refunded) is an upgrade. Each such plan is worth the price of its last period times the share of that period still to come; the sum comes off the first payment as a one-off Stripe coupon, on a card subscription and a wallet payment alike, and renewals cost the full price. A coupon is made once per amount and language and used again. When the payment arrives the old plans end: card subscriptions are cancelled at Stripe without proration, wallet plans end at once. An ended plan can no longer be refunded, so the preview says when an upgrade gives up the account's refund. When the credit leaves less than Stripe's least charge of $0.50, as with a yearly subject plan moving to a monthly bundle, the server refuses and the page asks for yearly. The credit is the only value given for the old plans.
 - **App Store.** Apple cancels and refunds App Store plans; Settings shows them as managed through the Apple account, and the one refund per account above does not apply to them. Buying all subjects in the app for a learner with subject plans the same payer pays on the web ends those plans and refunds their unused value, as an upgrade's credit, to the card or wallet that paid. A purchase on the web never ends an App Store plan, and an App Store subject plan moves to all subjects only in the App Store, where Apple prorates.
 - **Withdrawal.** The plan starts at the payer's request as soon as it is paid, and the third statement records that any legal period to withdraw ends then. The Terms keep every right that the payer's law does not allow them to give up; counsel reviews the wording per market before launch.
 - **Duplicates.** The server refuses a plan for a subject the learner already has, by itself or in all subjects.
+- **Refunds made at Stripe.** A charge refunded in full in Stripe's dashboard, as for a legal right the payer claims by email, ends its plan and its subscription, as a refund from Settings does. A partial refund, as the App Store upgrade above makes, changes nothing more.
+- **Fraud warnings.** When a card's issuer reports a charge as fraud, the server refunds it in full at once, ends the plan and its subscription, and undoes the guardian verification the card gave (§7). A refund costs less than the dispute a warning usually becomes, and is not counted as one. A charge already disputed is left to its dispute.
+- **Disputes.** When a payer disputes a charge with their bank, the plan and its subscription end at once, so that no further charge follows, and the server answers the dispute at Stripe: the plan and its price, the statements the payer ticked and when (§4), whether a renewal reminder was sent, the Terms' rules on cancelling and the refund policy, and how many minutes the covered learner studied after the charge. The answer names no learner and holds nothing a learner wrote or said. A dispute that claims fraud also undoes the verification. Each dispute and fraud warning is in the admin log.
+- **Failed renewals.** When a renewal cannot be charged, Settings tells the payer to update the card in the customer portal while Stripe tries again; the plan ends with its paid period, and Stripe ends the subscription when its retries run out.
 - Payment details and card changes go through Stripe's customer portal.
 
 ## 6. Access
@@ -70,7 +76,7 @@ Administrators can grant a plan for a set time without payment, for testers, rev
 
 ## 7. Guardian Verification
 
-The card transaction is the method [Minors' Data](minors-data.md) §6 prefers: the issuer notifies the holder of each charge. A guardian's first paid card payment approves their verification, unless the card is prepaid, which a child could hold. A wallet payment, a prepaid card or a grant does not verify; such a guardian sends the signed form, which stays the fallback. A later refund does not undo the verification, since the charge was made and notified; counsel is asked to confirm this.
+The card transaction is the method [Minors' Data](minors-data.md) §6 prefers: the issuer notifies the holder of each charge. A guardian's first paid card payment approves their verification, unless the card is prepaid, which a child could hold. A wallet payment, a prepaid card or a grant does not verify; such a guardian sends the signed form, which stays the fallback. A later refund does not undo the verification, since the charge was made and notified; counsel is asked to confirm this. A fraud warning from the issuer, or a dispute that claims fraud, does undo it (§5): the card may not be the payer's, so the charge proves nothing.
 
 ## 8. Mobile Apps
 
@@ -87,8 +93,8 @@ The iOS app sells plans as auto-renewing App Store subscriptions, as the App Sto
 
 | Table | Holds |
 | :--- | :--- |
-| `subscription` | One row per plan: payer, learner (empty while waiting for a child), scope (a subject id or `all`), interval, how it is paid (card, wallet, App Store or grant), Stripe subscription id, or the App Store's original transaction and product, paid-until time, cancellation, refund, last reminder |
-| `payment` | One row per charge: plan, how it was paid, Stripe payment intent or App Store transaction id, amount, currency, time, whether it was the plan's first, refund time |
+| `subscription` | One row per plan: payer, learner (empty while waiting for a child), scope (a subject id or `all`), interval, how it is paid (card, wallet, App Store or grant), Stripe subscription id, or the App Store's original transaction and product, paid-until time, cancellation, refund, last reminder, a renewal that failed to be charged |
+| `payment` | One row per charge: plan, how it was paid, Stripe payment intent or App Store transaction id, amount, currency, time, whether it was the plan's first, refund time, dispute time |
 | `apple_account` | One row per payer who started an App Store purchase: their account token, and the learner their last purchase was for |
 
 We store no card details. Stripe's events reach one webhook, whose signatures are checked before anything is read.
@@ -102,11 +108,14 @@ The API server reads these from its environment (`apps/server/src/config.ts`); i
 | `STRIPE_SECRET_KEY` | The account's secret key. Billing is on only when it and the webhook secret are set |
 | `STRIPE_WEBHOOK_SECRET` | The signing secret of the endpoint `https://greatacademy.dev/api/stripe` |
 | `STRIPE_WALLET` | `on` once Alipay and WeChat Pay are turned on in the account; until then the plans page offers cards only |
-| `STRIPE_TAX` | `on` turns on Stripe Tax for card plans |
+| `STRIPE_TAX` | `on` turns on Stripe Tax for every plan |
+| `STRIPE_TERMS` | `on` once the Terms' address, `https://greatacademy.dev/legal/terms`, is set in the account's public details; Checkout then asks for the Terms |
 | `APPLE_IAP_KEY_ID` | The id of the App Store Connect in-app purchase key. The app sells only once the three Apple secrets are set |
 | `APPLE_IAP_ISSUER_ID` | The issuer id shown with the key |
 | `APPLE_IAP_KEY` | The key's `.p8` file, as text |
 
-The endpoint listens for `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `invoice.paid`, `customer.subscription.updated` and `customer.subscription.deleted`. The customer portal allows updating the card and viewing invoices; cancelling and refunds go through Settings, which keeps the 30-day rule. Turn on Alipay and WeChat Pay in the account's payment methods before setting `STRIPE_WALLET`. The Terms of Service are at `/legal/terms`, and the refund policy, which repeats their refund rules from the same text, at `/legal/refunds`; the site's footer links both, as payment providers ask. Deleting an account ends the card plans it pays for at once.
+The endpoint listens for `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `invoice.paid`, `invoice.payment_failed`, `customer.subscription.updated`, `customer.subscription.deleted`, `charge.refunded`, `charge.dispute.created` and `radar.early_fraud_warning.created`. The customer portal allows updating the card and viewing invoices; cancelling and refunds go through Settings, which keeps the 30-day rule. Turn on Alipay and WeChat Pay in the account's payment methods before setting `STRIPE_WALLET`. The Terms of Service are at `/legal/terms`, and the refund policy, which repeats their refund rules from the same text, at `/legal/refunds`; the site's footer links both, as payment providers ask. Deleting an account ends the card plans it pays for at once.
+
+In the Stripe account, besides: set the statement descriptor to `GREATACADEMY.DEV` with the support address in the public details, so that payers know the charge; turn on Smart Retries and the emails for failed card payments; and add Radar rules that block a payment whose CVC or postal code check fails and ask for 3D Secure when the risk is elevated, since an issuer bears fraud on a payment it authenticated.
 
 In App Store Connect: sign the Paid Applications agreement with banking and tax; make the app record for `dev.greatacademy.app`; make the subscription group and its six products at the prices of §1; make the in-app purchase key; and set the App Store Server Notifications V2 URL, for production and the sandbox, to `https://greatacademy.dev/api/apple`. Sandbox testers buy on a device signed in to a sandbox account.

@@ -48,6 +48,8 @@ export const subscription = pgTable(
     refundedAt: at("refunded_at"),
     /** remindedFor is the paidUntil a reminder was sent for, so each period is reminded once. */
     remindedFor: at("reminded_for"),
+    /** paymentFailedAt marks a card plan whose renewal could not be charged, until a later charge succeeds. */
+    paymentFailedAt: at("payment_failed_at"),
   },
   (t) => [
     index("subscription_learner").on(t.learnerId),
@@ -86,6 +88,8 @@ export const payment = pgTable(
     /** first marks the plan's first payment, the only one that can be refunded. */
     first: boolean("first").notNull().default(false),
     refundedAt: at("refunded_at"),
+    /** disputedAt marks a charge the payer disputed with their bank. */
+    disputedAt: at("disputed_at"),
   },
   (t) => [index("payment_subscription").on(t.subscriptionId)],
 );

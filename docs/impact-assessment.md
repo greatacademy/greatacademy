@@ -32,6 +32,7 @@ This is the data protection impact assessment of Great Academy for learners unde
 | Research recordings | Speaker, with a signed form | Testing speech services | `research` form | Apart from accounts, under a number | The raters and speech service on the form | Date on the form, at most 12 months |
 | Signed guardian form | Guardian | Verifying the guardian | Legal duty | R2 (`ga-guardian-forms`) | Staff who decide | Until decided |
 | Card payment | Guardian or adult | Payment, verifying a guardian | Contract | Stripe; we keep no card number | Stripe | Stripe's terms |
+| Answer to a payment dispute | Payer; the covered learner's minutes of study, unnamed | Defending a disputed charge ([Billing](billing.md) §5) | Legitimate interest | Stripe | Stripe, the card's issuer | Stripe's terms |
 | Sign-in address and browser | Everyone | Security | Legitimate interest, legal duty | PostgreSQL | Hosting | 30 days |
 | Consent records, what a payer agreed to | Guardian, teen, payer | Proof of consent | Legal duty | PostgreSQL (`consent`, `admin_log`) | Hosting | Life of the account, plus what the market requires |
 

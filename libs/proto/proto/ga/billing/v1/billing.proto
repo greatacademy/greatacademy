@@ -135,6 +135,8 @@ message Subscription {
   int64 refundable_until = 10;
   // payer is true when the caller pays for it.
   bool payer = 11;
+  // payment_failed is true while a card plan's renewal could not be charged and Stripe tries again.
+  bool payment_failed = 12;
 }
 
 message ListSubscriptionsResponse {

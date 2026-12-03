@@ -344,6 +344,13 @@ export declare type Subscription = Message<"ga.billing.v1.Subscription"> & {
    * @generated from field: bool payer = 11;
    */
   payer: boolean;
+
+  /**
+   * payment_failed is true while a card plan's renewal could not be charged and Stripe tries again.
+   *
+   * @generated from field: bool payment_failed = 12;
+   */
+  paymentFailed: boolean;
 };
 
 /**

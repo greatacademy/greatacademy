@@ -46,6 +46,8 @@ const payments: Payments = {
   async portal() {
     return "";
   },
+  site: "https://greatacademy.dev",
+  async submitEvidence() {},
 };
 
 const bill = (user: string) => {
