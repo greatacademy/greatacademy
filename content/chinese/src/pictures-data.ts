@@ -6129,6 +6129,23 @@ export const notDrawn: readonly string[] = [
   "焚",
   "栖息地",
   "生态系统",
+  "食物链",
+  "候鸟",
+  "冬眠",
+  "濒危",
+  "稀有",
+  "偷猎",
+  "种群",
+  "自然保护区",
+  "救助",
+  "人工繁殖",
+  "外来物种",
+  "入侵",
+  "繁殖",
+  "生殖",
+  "猎物",
+  "食草动物",
+  "食肉动物",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
