@@ -4910,6 +4910,21 @@ export const notDrawn: readonly string[] = [
   "寻根",
   "追寻",
   "悠久",
+  "世界遗产",
+  "文化遗产",
+  "考古",
+  "博物院",
+  "吉祥物",
+  "对联",
+  "古都",
+  "周围",
+  "范围",
+  "包围",
+  "舆",
+  "刊",
+  "威",
+  "辨",
+  "曝",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
