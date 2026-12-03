@@ -6146,6 +6146,16 @@ export const notDrawn: readonly string[] = [
   "猎物",
   "食草动物",
   "食肉动物",
+  "群居",
+  "夜行",
+  "栖身",
+  "鼠疫",
+  "胆小如鼠",
+  "毒蛇",
+  "爬行动物",
+  "两栖动物",
+  "遍体鳞伤",
+  "打草惊蛇",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
