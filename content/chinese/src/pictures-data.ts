@@ -5299,6 +5299,20 @@ export const notDrawn: readonly string[] = [
   "徒",
   "疆",
   "泰",
+  "悬",
+  "半球",
+  "经度",
+  "纬度",
+  "赤道",
+  "北半球",
+  "南半球",
+  "方向感",
+  "方位",
+  "时区",
+  "地形",
+  "海拔",
+  "黄土高原",
+  "青藏高原",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
