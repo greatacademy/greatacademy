@@ -8,6 +8,7 @@
     "audit": "mise exec -- node src/main.ts",
     "stats": "mise exec -- node src/stats-main.ts",
     "ids": "mise exec -- node src/ids-main.ts",
+    "figures": "mise exec -- node src/figures-main.ts",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
     "lint": "biome check ."

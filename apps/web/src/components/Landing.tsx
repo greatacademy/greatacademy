@@ -18,10 +18,11 @@ import {
 } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 
 import { useSession } from "../lib/auth.ts";
 import { dollars } from "../lib/billing-text.ts";
+import { catalogFigures } from "../lib/catalog-figures.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { type SubjectPitch, type TryQuestion, useLandingText } from "../lib/landing-text.ts";
 import { usePagesText } from "../lib/pages-text.ts";
@@ -639,12 +640,58 @@ export function LandingFooter() {
   );
 }
 
+/**
+ * CountUp shows a number that counts up from zero to its value the first time it comes into view, easing as it nears it.
+ * It shows the value at once where motion is reduced; screen readers and search engines read the value itself.
+ */
+function CountUp({ value }: { value: number }) {
+  const { locale } = useI18n();
+  const ref = useRef<HTMLSpanElement>(null);
+  const [shown, setShown] = useState(0);
+  const done = useRef(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || done.current) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setShown(value);
+      return;
+    }
+    let frame = 0;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return;
+        observer.disconnect();
+        done.current = true;
+        const start = performance.now();
+        const step = (now: number) => {
+          const p = Math.min(1, (now - start) / 1400);
+          setShown(Math.round(value * (1 - (1 - p) ** 3)));
+          if (p < 1) frame = requestAnimationFrame(step);
+        };
+        frame = requestAnimationFrame(step);
+      },
+      { threshold: 0.4 },
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+      if (!done.current) setShown(value);
+    };
+  }, [value]);
+  return (
+    <span ref={ref}>
+      <span className="sr-only">{value.toLocaleString(locale)}</span>
+      <span aria-hidden="true">{shown.toLocaleString(locale)}</span>
+    </span>
+  );
+}
+
 /** Landing introduces Great Academy to someone who has not used it, and lets them try it before signing up. */
 export function Landing() {
   const t = useLandingText();
   const catalog = useCatalog().data;
   const subjects = catalog?.subjects ?? [];
-  const courses = catalog?.courses.filter((c) => !c.retired).length ?? 0;
   const first = subjects[0];
   return (
     <>
@@ -681,11 +728,13 @@ export function Landing() {
       </section>
 
       <div className="border-y border-line bg-surface">
-        <dl className={`${inner} grid grid-cols-3 gap-4 py-6 sm:gap-6 sm:py-8`}>
-          {[...(courses > 0 ? t.stats(courses, subjects.length) : []), t.standardsStat].map((s) => (
-            <div key={s.label} className="flex flex-col gap-0.5">
-              <dt className="order-2 text-xs text-muted sm:text-sm">{s.label}</dt>
-              <dd className="order-1 text-xl font-semibold tracking-tight text-accent sm:text-2xl">{s.value}</dd>
+        <dl className={`${inner} grid grid-cols-2 gap-x-6 gap-y-8 py-10 sm:py-12 lg:grid-cols-4`}>
+          {[catalogFigures.subjects, catalogFigures.courses, catalogFigures.topics, catalogFigures.knowledgePoints].map((value, i) => (
+            <div key={t.stats[i]} className="flex flex-col gap-1">
+              <dt className="order-2 text-sm text-pretty text-muted">{t.stats[i]}</dt>
+              <dd className="order-1 text-4xl font-semibold tracking-tight text-accent tabular-nums sm:text-5xl">
+                <CountUp value={value} />
+              </dd>
             </div>
           ))}
         </dl>

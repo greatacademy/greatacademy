@@ -90,6 +90,7 @@ Every package declares its targets as `package.json` scripts (`typecheck`, `test
 - Topic, knowledge point and course ids are kebab case and never change once published: learner state refers to them. Each content package records them in `published-ids.txt`, which its tests check; `pnpm nx run audit:ids` records new ones.
 - Every generator is deterministic, lists plausible wrong responses in `wrong`, and passes `sampleGenerators` (run by each content package's tests).
 - Never lower the bar: no hints that give away answers; scaffolding goes into explanations, worked examples and extra knowledge points.
+- The landing page shows fixed figures of the catalog (subjects, courses, topics, knowledge points) in `apps/web/src/lib/catalog-figures.ts`. After content changes enough to move them, such as new courses or a batch of topics, run `pnpm nx run audit:figures` (about ten seconds) and commit the file with the content; small changes need not.
 - When several agents write content at once, claim courses and hand work over through [content/math/PROGRESS.md](content/math/PROGRESS.md).
 
 ## Handling Content Reports

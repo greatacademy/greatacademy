@@ -46,11 +46,13 @@ const en = {
   seeHow: "See how it works",
   promise: "For children and adults: learning on your own, homeschooling, or alongside school",
   facts: "In English and 简体中文 · In any browser, on a computer, tablet or phone",
-  stats: (courses: number, subjects: number) => [
-    { value: courses.toLocaleString("en"), label: "courses, from first grade to university" },
-    { value: subjects.toLocaleString("en"), label: "subjects so far, with more on the way" },
+  /** stats name the figures of the catalog, in order: subjects, courses, topics, knowledge points. */
+  stats: [
+    "subjects so far, with more on the way",
+    "courses, from first grade to university",
+    "topics, each taught in small steps",
+    "knowledge points, the steps of those topics",
   ],
-  standardsStat: { value: "School standards", label: "every grade course follows its curriculum" },
   preview: {
     course: "Algebra I",
     progress: "42% of the course",
@@ -351,11 +353,7 @@ const zh: LandingText = {
   seeHow: "了解学习方式",
   promise: "孩子和成年人都适用：自学、在家上学，或配合学校",
   facts: "支持 English 和简体中文 · 电脑、平板和手机的浏览器都能用",
-  stats: (courses, subjects) => [
-    { value: courses.toLocaleString("zh-CN"), label: "门课程，从小学一年级到大学" },
-    { value: subjects.toLocaleString("zh-CN"), label: "个学科，并在持续增加" },
-  ],
-  standardsStat: { value: "对齐课标", label: "每门年级课程都遵循本年级的课程标准" },
+  stats: ["个学科，并在持续增加", "门课程，从小学一年级到大学", "个主题，每个都拆成小步来教", "个知识点，也就是这些主题里的一个个小步"],
   preview: {
     course: "代数 I",
     progress: "已完成课程的 42%",
