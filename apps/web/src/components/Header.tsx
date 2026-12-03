@@ -99,6 +99,46 @@ function ThemeButtons() {
   );
 }
 
+/**
+ * ThemeMenu is the theme for a signed-out visitor, beside the language: a button showing the current theme that opens
+ * the three to choose from. A signed-in learner finds the same choice in the account menu.
+ */
+function ThemeMenu() {
+  const { m } = useI18n();
+  const { theme } = useAppearance();
+  const names: Record<Theme, string> = { system: m.themeSystem, light: m.themeLight, dark: m.themeDark };
+  const Current = themeIcons[theme];
+  return (
+    <Menu.Root modal={false}>
+      <Menu.Trigger className={buttonClass("ghost", "!p-2")} aria-label={m.theme} title={m.theme}>
+        <Current size={18} />
+      </Menu.Trigger>
+      <Menu.Portal>
+        <Menu.Positioner side="bottom" align="end" sideOffset={4} className="z-30">
+          <Menu.Popup className={`${menuPopup} !min-w-36`}>
+            <Menu.RadioGroup value={theme} onValueChange={(value: Theme) => setAppearance({ theme: value })}>
+              {THEMES.map((t) => {
+                const Glyph = themeIcons[t];
+                return (
+                  <Menu.RadioItem key={t} value={t} closeOnClick className={menuItem}>
+                    <span className="flex items-center gap-2.5">
+                      <Glyph size={16} className="text-muted" />
+                      {names[t]}
+                    </span>
+                    <Menu.RadioItemIndicator className="ml-auto flex text-accent">
+                      <Check size={14} weight="bold" />
+                    </Menu.RadioItemIndicator>
+                  </Menu.RadioItem>
+                );
+              })}
+            </Menu.RadioGroup>
+          </Menu.Popup>
+        </Menu.Positioner>
+      </Menu.Portal>
+    </Menu.Root>
+  );
+}
+
 /** SubjectSwitcher is the subject chip of the header, which opens the list of subjects (docs/experience.md §3). */
 function SubjectSwitcher({ subject, wide }: { subject: Subject; wide?: boolean }) {
   const { m, tx } = useI18n();
@@ -624,6 +664,7 @@ export function Header({ sidebar, marketing }: { sidebar?: boolean; marketing?: 
             <span className={session ? "max-md:hidden" : ""}>
               <LanguageSelect />
             </span>
+            {!session && <ThemeMenu />}
             {session && visitor ? (
               <Link to="/" className={buttonClass("primary", "max-sm:!px-3")}>
                 {lt.nav.goToLearning}
