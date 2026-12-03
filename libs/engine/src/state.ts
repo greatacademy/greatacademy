@@ -19,6 +19,8 @@ export interface TopicState {
   /** failedKp is the knowledge point the last failed lesson stopped at, and failures how many lessons in a row failed there. */
   readonly failedKp?: number;
   readonly failures?: number;
+  /** failingSince is when the run of failures at failedKp began: the first of them. */
+  readonly failingSince?: number;
   /** reteach marks a learned topic to be taught again: a failed lesson's key prerequisite that a review or a second failure showed is not held. */
   readonly reteach?: boolean;
   /** passedAt is when a review of this topic was last passed: a key prerequisite passed since a run of failures began is held. */
@@ -98,6 +100,14 @@ export function isDue(p: Params, s: TopicState, now: number): boolean {
 /** dueAt is when a topic becomes due: memory reaches dueMemory. */
 export function dueAt(p: Params, s: TopicState): number {
   return s.last + intervalMs(p, s.repNum) * Math.log2(1 / p.dueMemory);
+}
+
+/**
+ * heldSince tells whether a topic was passed in a review after `since`, the start of a run of failures of a lesson that
+ * builds on it: it is held, so the lesson waits neither for its review nor for its being taught again.
+ */
+export function heldSince(s: TopicState | undefined, since: number): boolean {
+  return (s?.passedAt ?? Number.NEGATIVE_INFINITY) > since;
 }
 
 /** clampSpeed bounds a speed to the parameters' range. */

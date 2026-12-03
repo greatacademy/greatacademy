@@ -3,7 +3,7 @@ import { type EngineGraph, remedialSet } from "./graph.ts";
 import { lessonSpeed } from "./lesson.ts";
 import type { Params } from "./params.ts";
 import { creditedCorrect, reviewPassed, reviewResult } from "./review.ts";
-import { clampSpeed, type LearnerState, newTopicState, type TopicState } from "./state.ts";
+import { clampSpeed, heldSince, type LearnerState, newTopicState, type TopicState } from "./state.ts";
 import { eventXp, nextBlowOffs, readingPassed } from "./xp.ts";
 
 /** TaskEvent is a completed task, as recorded in the event log. */
@@ -150,21 +150,21 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
         }
         const again = e.kp !== undefined && failed.failedKp === e.kp;
         const failures = again ? (failed.failures ?? 1) + 1 : 1;
-        const at = e.kp === undefined ? {} : { failedKp: e.kp, failures };
+        const failingSince = again ? (failed.failingSince ?? failed.failedAt ?? e.at) : e.at;
+        const at = e.kp === undefined ? {} : { failedKp: e.kp, failures, failingSince };
         let next = setTopic(state, e.topic, { ...failed, failedAt: e.at, ...at });
         // Failing at the same knowledge point again shows that its key prerequisites may not be held: those not passed in
         // a review since the run of failures began are taught again, once; later failures there go back to remedial
         // reviews. One passed meanwhile is held, and the gap is in the knowledge point itself, which setting aside meets.
         if (failures === p.reteachAfterFailures) {
-          const began = again ? (failed.failedAt ?? e.at) : e.at;
-          const unheld = remedialSet(g, e.topic, e.kp).filter((k) => (next.topics[k]?.passedAt ?? -Infinity) < began);
+          const unheld = remedialSet(g, e.topic, e.kp).filter((k) => !heldSince(next.topics[k], failingSince));
           next = reteach(next, unheld);
         }
         return { ...next, xp, reviewsSinceLesson: 0 };
       }
       if (prev?.learned) {
         const after = applyRepetition(p, g, state, e.topic, 1, e.at);
-        const { reteach: _, failedAt: __, remedialMisses: ___, ...taught } = after.topics[e.topic]!;
+        const { reteach: _, failedAt: __, remedialMisses: ___, failingSince: ____, ...taught } = after.topics[e.topic]!;
         return { ...setTopic(after, e.topic, taught), xp, reviewsSinceLesson: 0 };
       }
       // One essay says nothing about how fast its writer learns.
@@ -233,9 +233,15 @@ function applyTask(ctx: EngineContext, state: LearnerState, e: TaskEvent): Learn
 
 /** remedialFor tells whether a review of topic k is a remedial one: k is a key prerequisite a failed lesson waits for. */
 function remedialFor(g: EngineGraph, state: LearnerState, k: string): boolean {
-  const last = state.topics[k]?.last ?? 0;
+  const p = state.topics[k];
+  const last = p?.last ?? 0;
   return Object.entries(state.topics).some(
-    ([t, s]) => !s.learned && s.failedAt !== undefined && last <= s.failedAt && remedialSet(g, t, s.failedKp).includes(k),
+    ([t, s]) =>
+      !s.learned &&
+      s.failedAt !== undefined &&
+      last <= s.failedAt &&
+      !heldSince(p, s.failingSince ?? s.failedAt) &&
+      remedialSet(g, t, s.failedKp).includes(k),
   );
 }
 

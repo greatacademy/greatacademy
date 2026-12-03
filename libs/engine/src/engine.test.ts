@@ -322,10 +322,13 @@ describe("events", () => {
     const once = applyEvent(ctx, s0, lesson(T0 + DAY));
     const reviewed = applyEvent(ctx, once, { type: "review", at: T0 + 2 * DAY, topic: "b", correct: 3, total: 3, passed: true });
     expect(reviewed.topics.b!.passedAt).toBe(T0 + 2 * DAY);
-    // The gap is in the knowledge point itself: nothing is taught again, and c is tried once more.
+    // The gap is in the knowledge point itself: nothing is taught again, and c is tried once more, at once, since b
+    // was passed in a review since the run began and needs no remedial review again.
     const twice = applyEvent(ctx, reviewed, lesson(T0 + 3 * DAY));
-    expect(twice.topics.c!.failures).toBe(2);
+    expect(twice.topics.c).toMatchObject({ failures: 2, failingSince: T0 + DAY });
     expect(twice.topics.b!.reteach).toBeUndefined();
+    expect(remedialTopics(planner, twice)).toEqual([]);
+    expect(frontier(planner, twice)).toContain("c");
     // A review passed before the run began does not count.
     const before = applyEvent(ctx, s0, { type: "review", at: T0, topic: "b", correct: 3, total: 3, passed: true });
     const missed = applyEvent(ctx, applyEvent(ctx, before, lesson(T0 + DAY)), {

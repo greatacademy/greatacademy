@@ -3,7 +3,7 @@ import type { GraphPassage, Rng } from "@ga/content";
 import type { EngineEvent } from "./events.ts";
 import { type CourseScope, type EngineGraph, remedialSet } from "./graph.ts";
 import type { Params } from "./params.ts";
-import { isDue, type LearnerState, memory } from "./state.ts";
+import { heldSince, isDue, type LearnerState, memory } from "./state.ts";
 
 /** Task is a unit of work offered to the learner. */
 export type Task =
@@ -37,16 +37,17 @@ function unlocked(pl: Planner, state: LearnerState, t: string): boolean {
 /**
  * pendingRemedial lists the key prerequisites that a failed lesson on topic t
  * waits for: of the knowledge point it failed at (remedialSet), those learned
- * (and not assumed) without a repetition since the failure, and those to be
- * taught again.
+ * (and not assumed) without a repetition since the failure, unless passed in a
+ * review since the run of failures began, and those to be taught again.
  */
 export function pendingRemedial(pl: Planner, state: LearnerState, t: string): string[] {
   const s = state.topics[t];
   if (s?.failedAt === undefined || s.learned) return [];
   const failedAt = s.failedAt;
+  const since = s.failingSince ?? failedAt;
   return remedialSet(pl.graph, t, s.failedKp).filter((k) => {
     const p = state.topics[k];
-    return !pl.scope.assumed.has(k) && p?.learned === true && (p.last <= failedAt || reteaching(pl, state, k));
+    return !pl.scope.assumed.has(k) && p?.learned === true && ((p.last <= failedAt && !heldSince(p, since)) || reteaching(pl, state, k));
   });
 }
 
