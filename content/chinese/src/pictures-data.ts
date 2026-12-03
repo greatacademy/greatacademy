@@ -6274,6 +6274,13 @@ export const notDrawn: readonly string[] = [
   "碳纤维",
   "支点",
   "中轴线",
+  "螺旋",
+  "拆开",
+  "拆卸",
+  "零件",
+  "铸造",
+  "弧线",
+  "弧形",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
