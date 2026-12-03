@@ -4867,6 +4867,15 @@ export const notDrawn: readonly string[] = [
   "精致",
   "古董",
   "丝绸之路",
+  "锦绣",
+  "年画",
+  "秦朝",
+  "秦始皇",
+  "甲骨文",
+  "科举",
+  "状元",
+  "秀才",
+  "典故",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
