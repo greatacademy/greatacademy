@@ -1,6 +1,7 @@
 import { compileSubject, type PassageDef, t } from "@ga/content";
 import { compileEnglish, english } from "@ga/content-english";
 import { compileMath } from "@ga/content-math";
+import { engineGraph } from "@ga/engine";
 import { describe, expect, it } from "vitest";
 
 import { simulate } from "./simulate.ts";
@@ -67,6 +68,27 @@ describe("simulated students with passages to read", () => {
 
   it("are deterministic for a seed", { timeout: 120_000 }, () => {
     expect(run(2)).toEqual(run(2));
+  });
+});
+
+describe("a student placed after an earlier course", () => {
+  // The student learned Algebra Foundations in lessons and knows the foundations of Algebra I but for one branch,
+  // feet and meters and what follows from it. The diagnostic seldom asks about foundations; what the state shows of
+  // them lets it infer the rest, so the student is taught the gap and not years of school they already know.
+  const graph = engineGraph(subject.graph);
+  const algebra = subject.courses.get("algebra-i")!;
+  const before = subject.courses.get("algebra-foundations")!;
+  const gap = new Set(["feet-and-meters", ...(graph.descendants.get("feet-and-meters") ?? [])]);
+  const student = {
+    ability: 0.85,
+    xpPerDay: 30,
+    learned: before.topics.filter((t) => algebra.foundations.includes(t)),
+    knows: algebra.foundations.filter((t) => !gap.has(t)),
+  };
+
+  it("starts the course after a few lessons on foundations", { timeout: 120_000 }, () => {
+    const runs = Array.from({ length: 8 }, (_, i) => simulate(subject, "algebra-i", student, i + 1, 10));
+    expect(Math.max(...runs.map((r) => r.foundationLessons))).toBeLessThanOrEqual(10);
   });
 });
 

@@ -13,6 +13,7 @@ import {
   compressReviews,
   diagnosticCandidates,
   diagnosticDue,
+  diagnosticStart,
   dueTopics,
   frontier,
   nextTasks,
@@ -237,6 +238,29 @@ describe("diagnostic", () => {
       expect(placement.known).toEqual(["a", "b", "c", "d", "e", "f"]);
       expect(finish(right(8)).known).not.toContain("g");
       expect(finish(right(8)).tested).toEqual([]);
+    });
+    it("count what the state shows of the foundations with the answers", () => {
+      const asked = [{ topic: "a", correct: true }];
+      const finishWith = (known: number, missed: number) =>
+        finishDiagnostic(scoped, { candidates, known: [], unknown: [], asked, maxQuestions: 30, evidence: { known, missed } }).known;
+      expect(finishWith(7, 0)).toEqual(["a", "b", "c", "d", "e"]);
+      expect(finishWith(6, 2)).toEqual([]);
+    });
+    it("are asked about at the end, as many times as the evidence falls short", () => {
+      const s = {
+        ...initialState,
+        topics: { a: newTopicState(T0, 0, 1, false), b: { ...newTopicState(T0, 0, 1, false), learned: false, failedAt: T0 } },
+      };
+      const d = diagnosticStart(scoped, s, ["b", "c", "d", "e", "f", "g", "s"]);
+      expect(d).toMatchObject({ foundations: ["b", "c", "d", "e"], foundationQuestions: 4, evidence: { known: 1, missed: 1 } });
+      const late = { ...d, maxQuestions: 3, foundationQuestions: 2, asked: [{ topic: "g", correct: false }] };
+      expect(["b", "c", "d", "e"]).toContain(nextDiagnosticTopic(graph, late));
+      const plenty = diagnosticStart(
+        scoped,
+        { ...initialState, topics: Object.fromEntries(["a", "b", "c", "d", "e"].map((t) => [t, newTopicState(T0, 0, 1, false)])) },
+        ["f", "g", "s"],
+      );
+      expect(plenty.foundationQuestions).toBeUndefined();
     });
     it("do not count answers on course topics", () => {
       const asked = right(8).map((correct) => ({ topic: "g", correct }));
@@ -489,6 +513,30 @@ describe("tasks", () => {
     const plan = quizPlan(planner, { ...s, topics }, createRng(3));
     expect(plan).toHaveLength(5);
     expect(plan).toContain("e");
+  });
+  it("counts as recent only topics taught in lessons, not those a diagnostic placed together", () => {
+    const placed = { ...newTopicState(T0 + DAY, 1, 1, false), placed: true };
+    const topics = {
+      a: newTopicState(T0, 0, 1, false),
+      s: newTopicState(T0, 0, 1, false),
+      b: placed,
+      c: placed,
+      d: placed,
+      e: placed,
+    };
+    const four = { ...planner, params: { ...p, quizQuestions: 4 } };
+    for (let seed = 1; seed <= 5; seed++) {
+      const plan = quizPlan(four, { ...initialState, diagnosed: ["course"], topics }, createRng(seed));
+      expect(plan).toHaveLength(4);
+      expect(plan).toEqual(expect.arrayContaining(["a", "s"]));
+    }
+  });
+  it("samples the older topics from the course's own before its foundations", () => {
+    const scoped = { ...planner, params: { ...p, quizQuestions: 2 }, scope: { ...planner.scope, inCourse: new Set(["f", "g", "s"]) } };
+    const placed = { ...newTopicState(T0 + DAY, 1, 1, false), placed: true };
+    const topics = { a: newTopicState(T0, 0, 1, false), b: placed, c: placed, s: placed };
+    for (let seed = 1; seed <= 5; seed++)
+      expect([...quizPlan(scoped, { ...initialState, diagnosed: ["course"], topics }, createRng(seed))].sort()).toEqual(["a", "s"]);
   });
   it("leaves the topics of the last quiz and the topics a chosen one tests for later", () => {
     const s = learnedState(["a", "b", "c", "d", "e", "f", "g"]);

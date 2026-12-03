@@ -7,19 +7,20 @@ import {
   DAY,
   defaultParams,
   diagnosticCandidates,
+  diagnosticStart,
   type EngineEvent,
   engineGraph,
   finishDiagnostic,
   initialState,
   type LearnerState,
   memory,
+  newTopicState,
   nextDiagnosticTopic,
   nextTasks,
   type Params,
   type Planner,
   quizPlan,
   reviewOutcome,
-  startDiagnostic,
   startLesson,
 } from "@ga/engine";
 
@@ -31,6 +32,8 @@ export interface Student {
   readonly xpPerDay: number;
   /** knows are topics the student knows before starting; the diagnostic should find them. */
   readonly knows?: readonly string[];
+  /** learned are topics the student learned in lessons of earlier courses, a week before starting; they also know them. */
+  readonly learned?: readonly string[];
 }
 
 /** Report summarizes a simulation. */
@@ -47,6 +50,10 @@ export interface Report {
   readonly taughtTopics: number;
   readonly reviewsPerTopic: number;
   readonly xp: number;
+  /** foundationLessons counts the lessons on foundations before the first lesson on a topic of the course. */
+  readonly foundationLessons: number;
+  /** firstQuizPlaced counts the topics of the first quiz that a diagnostic placed. */
+  readonly firstQuizPlaced: number;
 }
 
 /**
@@ -69,12 +76,18 @@ export function simulate(
   const pl: Planner = { params, graph, scope: courseScope(graph, course) };
   const ctx = { params, graph };
   const rng: Rng = createRng(seed);
-  const knows = new Set(student.knows ?? []);
-  let state: LearnerState = initialState;
+  const knows = new Set([...(student.knows ?? []), ...(student.learned ?? [])]);
+  const start = Date.UTC(2026, 0, 5, 16);
+  let state: LearnerState = {
+    ...initialState,
+    topics: Object.fromEntries((student.learned ?? []).map((t) => [t, newTopicState(start - 7 * DAY, 2, 1, false)])),
+  };
   let lessons = 0;
   let failedLessons = 0;
   let reviews = 0;
-  const start = Date.UTC(2026, 0, 5, 16);
+  let foundationLessons = 0;
+  let courseLessons = 0;
+  let firstQuizPlaced: number | undefined;
   const record = (e: EngineEvent) => {
     state = applyEvent(ctx, state, e);
   };
@@ -91,7 +104,7 @@ export function simulate(
       const task = nextTasks(pl, state, now, 6)[0];
       if (!task) break;
       if (task.kind === "diagnostic") {
-        let d = startDiagnostic(diagnosticCandidates(pl, state));
+        let d = diagnosticStart(pl, state, diagnosticCandidates(pl, state));
         for (let t = nextDiagnosticTopic(graph, d); t; t = nextDiagnosticTopic(graph, d))
           d = answerDiagnostic(graph, d, t, rng.bool(knows.has(t) ? 0.95 : 0.05));
         const placement = finishDiagnostic(pl, d);
@@ -105,6 +118,8 @@ export function simulate(
           l = answerLesson(params, l, rng.bool(student.ability));
         }
         lessons++;
+        if (pl.scope.inCourse.has(task.topic)) courseLessons++;
+        else if (courseLessons === 0) foundationLessons++;
         const passed = l.outcome === "passed";
         if (!passed) failedLessons++;
         record({ type: "lesson", at: now, topic: task.topic, passed, asked: l.asked, correct: l.correct, ...(!passed && { kp }) });
@@ -126,6 +141,7 @@ export function simulate(
         record({ type: "reading", at: now, passage: task.passage, correct, total });
       } else {
         const topics = quizPlan(pl, state, rng);
+        firstQuizPlaced ??= topics.filter((t) => state.topics[t]?.placed).length;
         record({ type: "quiz", at: now, results: topics.map((topic) => ({ topic, correct: rng.bool(chance(topic, now)) })) });
       }
       now += 20 * 60_000;
@@ -149,6 +165,8 @@ export function simulate(
       taughtTopics: taught,
       reviewsPerTopic: taught === 0 ? 0 : reviews / taught,
       xp: state.xp,
+      foundationLessons,
+      firstQuizPlaced: firstQuizPlaced ?? 0,
     };
   }
 }

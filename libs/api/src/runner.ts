@@ -4,6 +4,7 @@ import {
   answerLesson,
   type DiagnosticProgress,
   diagnosticCandidates,
+  diagnosticStart,
   eventXp,
   finishDiagnostic,
   fullXp,
@@ -20,7 +21,6 @@ import {
   reviewDifficulty,
   reviewOutcome,
   reviewPlan,
-  startDiagnostic,
   startLesson,
   supplementalCandidates,
   type Task,
@@ -254,7 +254,8 @@ export function startRun(c: CourseEntry, task: Task, state: LearnerState, now: n
     }
     case "diagnostic": {
       const supplemental = task.supplemental === true;
-      const diagnostic = startDiagnostic(supplemental ? supplementalCandidates(c.planner, state) : diagnosticCandidates(c.planner, state));
+      const candidates = supplemental ? supplementalCandidates(c.planner, state) : diagnosticCandidates(c.planner, state);
+      const diagnostic = diagnosticStart(c.planner, state, candidates);
       const first = nextDiagnosticTopic(c.ctx.graph, diagnostic);
       if (!first) throw new Error("the course has nothing to diagnose");
       return { kind: "diagnostic", diagnostic, ...(supplemental && { supplemental }), ...served, current: diagnosticRef(c, first, rng) };

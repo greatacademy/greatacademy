@@ -1,5 +1,6 @@
 import type { GraphPassage, Rng } from "@ga/content";
 
+import { type DiagnosticProgress, startDiagnostic } from "./diagnostic.ts";
 import type { EngineEvent } from "./events.ts";
 import { type CourseScope, type EngineGraph, remedialSet } from "./graph.ts";
 import type { Params } from "./params.ts";
@@ -194,6 +195,23 @@ export function diagnosticCandidates(pl: Planner, state: LearnerState): string[]
   return pl.scope.topics.filter((t) => !isKnown(pl, state, t) && !essayTopic(pl, t) && !spokenTopic(pl, t));
 }
 
+/**
+ * diagnosticStart begins a diagnostic over candidates: the foundations among
+ * them, and what the state shows of the course's foundations, let it infer the
+ * foundations it does not ask about (finishDiagnostic).
+ */
+export function diagnosticStart(pl: Planner, state: LearnerState, candidates: readonly string[]): DiagnosticProgress {
+  let known = 0;
+  let missed = 0;
+  for (const t of pl.scope.topics) {
+    if (pl.scope.inCourse.has(t)) continue;
+    if (isKnown(pl, state, t)) known++;
+    else if (state.topics[t]?.failedAt !== undefined) missed++;
+  }
+  const topics = candidates.filter((t) => !pl.scope.inCourse.has(t));
+  return startDiagnostic(candidates, { topics, evidence: { known, missed }, minAnswers: pl.params.inferFoundationsMinAnswers });
+}
+
 /** diagnosticDue tells whether the course's diagnostic is still to be offered: not yet taken or skipped, with topics left to place. */
 export function diagnosticDue(pl: Planner, state: LearnerState): boolean {
   return !state.diagnosed.includes(pl.scope.course) && diagnosticCandidates(pl, state).length > 0;
@@ -309,9 +327,10 @@ export function nextTasks(pl: Planner, state: LearnerState, now: number, limit =
 
 /**
  * quizPlan chooses the topics a quiz asks, one question each. A retake asks
- * the topics of the last quiz again. Otherwise the most recently learned
- * topics come first (the quiz checks what was learned since the last one),
- * then a random sample of older ones; topics the last quiz asked, and topics
+ * the topics of the last quiz again. Otherwise the topics most recently taught
+ * in lessons come first (the quiz checks what was learned since the last one),
+ * then a random sample of older ones and of those a diagnostic placed, the
+ * course's own before its foundations; topics the last quiz asked, and topics
  * another chosen topic encompasses and so already tests, are left for later
  * unless there are too few others.
  */
@@ -326,12 +345,24 @@ export function quizPlan(pl: Planner, state: LearnerState, rng: Rng, retake = fa
   const pool = fresh.length >= n ? fresh : [...fresh, ...learned.filter((t) => lastAsked.has(t))];
   const tested = (chosen: readonly string[], t: string) =>
     chosen.some((c) => (pl.graph.encompassed.get(c)?.get(t) ?? 0) >= pl.params.minCoverWeight);
+  // Recent means taught in a lesson: topics a diagnostic placed were learned together, not recently, and their own
+  // early reviews check them; they are sampled with the older topics.
   const recent: string[] = [];
-  for (const t of pool) if (recent.length < Math.ceil(n * 0.75) && !tested(recent, t)) recent.push(t);
+  for (const t of pool) if (recent.length < Math.ceil(n * 0.75) && !state.topics[t]!.placed && !tested(recent, t)) recent.push(t);
   const rest = pool.filter((t) => !recent.includes(t));
   const untested = rest.filter((t) => !tested(recent, t));
-  const older = rng.sample(untested, Math.min(untested.length, n - recent.length));
-  const filler = rest.filter((t) => !older.includes(t)).slice(0, n - recent.length - older.length);
+  // The quiz is about the course: older topics are sampled from the course's own first, then from its foundations.
+  const sample = (from: readonly string[], k: number) => {
+    const own = from.filter((t) => pl.scope.inCourse.has(t));
+    const first = rng.sample(own, Math.min(k, own.length));
+    const others = from.filter((t) => !pl.scope.inCourse.has(t));
+    return [...first, ...rng.sample(others, Math.min(k - first.length, others.length))];
+  };
+  const older = sample(untested, n - recent.length);
+  const filler = sample(
+    rest.filter((t) => !older.includes(t)),
+    n - recent.length - older.length,
+  );
   return rng.shuffle([...recent, ...older, ...filler]);
 }
 
