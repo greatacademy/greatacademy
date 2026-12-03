@@ -4716,6 +4716,17 @@ export const notDrawn: readonly string[] = [
   "症",
   "剂",
   "晕",
+  "罩",
+  "摩",
+  "头晕",
+  "晕车",
+  "症状",
+  "癌症",
+  "糖尿病",
+  "腰疼",
+  "药剂师",
+  "细菌",
+  "血液",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
