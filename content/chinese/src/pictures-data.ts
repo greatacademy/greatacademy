@@ -4893,6 +4893,23 @@ export const notDrawn: readonly string[] = [
   "孔庙",
   "楷书",
   "书法家",
+  "宣纸",
+  "古筝",
+  "民乐",
+  "辉煌",
+  "灿烂",
+  "宏伟",
+  "杰作",
+  "杰出",
+  "四大发明",
+  "造纸术",
+  "印刷术",
+  "火药",
+  "精华",
+  "寻找",
+  "寻根",
+  "追寻",
+  "悠久",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
