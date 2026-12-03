@@ -312,7 +312,7 @@ const en = {
       description:
         "Adaptive Chinese for native speakers, heritage learners and learners of Chinese: grade courses from grade 1 to senior high school, nine levels, and HSK 1 to 7–9.",
       question: {
-        prompt: "Which character fills the gap? The options are alike in form.\n\n你能分＿出这两个字的不同吗？",
+        prompt: "Which character fills the gap? The options are alike in form.\n\n这对双胞胎长得太像了，我分＿不出谁是哥哥。",
         options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
@@ -322,7 +322,7 @@ const en = {
           "瓣 has 瓜 in the middle: a petal or a segment. That does not fit the sentence, which needs 分辨, to tell apart.",
         ],
         solution:
-          "The gap must mean *to tell apart*: 分辨. 辨, with a dot and a stroke in the middle, means just that: 你能分辨出这两个字的不同吗？",
+          "The gap must mean *to tell apart*: 分辨. 辨, with a dot and a stroke in the middle, means just that: 这对双胞胎长得太像了，我分辨不出谁是哥哥。",
       },
     },
   } satisfies Record<string, SubjectPitch>,
@@ -593,7 +593,7 @@ const zh: LandingText = {
       title: "语文，从一年级到 HSK",
       description: "面向母语者、华裔家庭孩子和中文学习者的自适应语文：从小学一年级到高中的年级课程、九个级别，以及 HSK 1 到 7–9 级。",
       question: {
-        prompt: "选字填空，下面几个字字形相近。\n\n你能分＿出这两个字的不同吗？",
+        prompt: "选字填空，下面几个字字形相近。\n\n这对双胞胎长得太像了，我分＿不出谁是哥哥。",
         options: ["辨", "辩", "辫", "瓣"],
         correct: 0,
         why: [
@@ -602,7 +602,7 @@ const zh: LandingText = {
           "“辫”中间是绞丝，意思是编起来的头发，放进句子里讲不通，这里要的是“分辨”。",
           "“瓣”中间是瓜，意思是花或果实的一片，放进句子里讲不通，这里要的是“分辨”。",
         ],
-        solution: "空里要的是“分清楚”的意思，也就是“分辨”。“辨”中间是点撇，意思是分清楚：你能分辨出这两个字的不同吗？",
+        solution: "空里要的是“分清楚”的意思，也就是“分辨”。“辨”中间是点撇，意思是分清楚：这对双胞胎长得太像了，我分辨不出谁是哥哥。",
       },
     },
   },
