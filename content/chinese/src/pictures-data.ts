@@ -6248,6 +6248,22 @@ export const notDrawn: readonly string[] = [
   "裂变",
   "破裂",
   "断裂",
+  "四分五裂",
+  "核裂变",
+  "氮气",
+  "氯气",
+  "周期表",
+  "化学反应",
+  "酸性",
+  "碱性",
+  "中和",
+  "酸碱度",
+  "实验报告",
+  "对照组",
+  "样品",
+  "精度",
+  "合金",
+  "铝合金",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
