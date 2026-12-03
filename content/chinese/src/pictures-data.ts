@@ -6207,6 +6207,19 @@ export const notDrawn: readonly string[] = [
   "防腐剂",
   "腐败",
   "生态平衡",
+  "可持续",
+  "荒漠化",
+  "沙漠化",
+  "治沙",
+  "防风林",
+  "碳排放",
+  "节能减排",
+  "氮",
+  "氯",
+  "铝",
+  "硅",
+  "锂",
+  "碱",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
