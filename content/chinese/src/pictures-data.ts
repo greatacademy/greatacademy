@@ -6041,6 +6041,17 @@ export const notDrawn: readonly string[] = [
   "缝合",
   "缝针",
   "解剖",
+  "切除",
+  "术后",
+  "热敷",
+  "愈合",
+  "止血",
+  "红肿",
+  "副作用",
+  "用药",
+  "疗效",
+  "外用",
+  "疗程",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
