@@ -70,6 +70,8 @@ A topic's page and a session belong to the subject of their course and show its 
 | `/{subject}/course` | Course |
 | `/{subject}/topics/{topic}` | A topic to reread |
 | `/session/{id}` | A task |
+| `/landing` | The landing page, for everyone |
+| `/subjects/{subject}` | A subject's public page |
 | `/courses` | The public catalog, one tab per subject |
 | `/courses/{course}` | A course's public page |
 | `/settings` | The account |
@@ -83,6 +85,8 @@ The header holds the logo, the subject chip with the switcher, the subject's thr
 **Catalog.** The catalog shows one subject at a time, chosen by tabs at its top; its shelves (grades, exams, university) are the subject's own. Every course in it opens its course page, the learner's current ones too. A course page names its subject with the chip.
 
 **Course roadmap.** Below the shelves, on the web and in the apps, the catalog draws the subject's courses as a map: the first courses at the bottom, each course one row above the highest course it builds on, and a line from each course to the courses that build on it directly. A course is joined to one it reaches through another only through that one. Each box opens the course's page; pointing at a box lights the courses it builds on, and the learner's current courses are filled in. On a phone, which has no pointer, the first tap on a box lights it and a second opens the course. A map wider than the screen scrolls sideways inside its frame.
+
+**Landing pages.** The landing page speaks first to the guardian who pays and second to the learner who studies alone. In order: the promise, with the main action, the lowest monthly price and the refund of the first month (the only trial, [Billing §5](billing.md)), beside a Learn page in miniature; the number of courses and subjects, read from the live catalog; a card per subject with what it teaches, leading to its page; how a course decides for each learner; a question of each subject to answer, with what each answer shows; what a guardian sees and decides, beside a guardian's card in miniature; the prices, read from the server; the courses of each subject on their shelves; questions and answers; and a last call to begin. Every claim is one the product keeps: no reviews, ratings or figures it does not have. A subject's public page, `/subjects/{subject}`, says what the subject teaches and which standards it follows, offers its question, lists its courses, and repeats how a course teaches and the prices; it has its own title and description for search engines. The landing pages wear the logo's burgundy in place of the palette's accent, in both schemes; a signed-out visitor's header links their sections and holds Get started, which leads to sign-up, and on a phone that action stays at the foot of the screen.
 
 ## 5. Supervision
 

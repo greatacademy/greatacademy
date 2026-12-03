@@ -1,56 +1,109 @@
-import { ArrowRight, BookOpenText, CaretDown, CheckCircle, type Icon, Student, UsersThree, XCircle } from "@phosphor-icons/react";
+import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
+import { ArrowRight, Bell, CaretDown, Check, CheckCircle, type Icon, LockKey, ShieldCheck, Target, XCircle } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { type ReactNode, useState } from "react";
 
 import { useSession } from "../lib/auth.ts";
+import { dollars } from "../lib/billing-text.ts";
 import { useI18n } from "../lib/i18n.tsx";
-import { catalog } from "../lib/rpc.ts";
-import { PlacementArt, QuizArt, ReviewArt, StepsArt } from "./LandingArt.tsx";
+import { type SubjectPitch, type TryQuestion, useLandingText } from "../lib/landing-text.ts";
+import { billing } from "../lib/rpc.ts";
+import { SubjectMark, useCatalog } from "../lib/subject.tsx";
+import { GuardianPreview, PlacementArt, ProductPreview, QuizArt, ReviewArt, StepsArt } from "./LandingArt.tsx";
 import { Logo } from "./Logo.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Button, buttonClass } from "./ui.tsx";
 
-const inner = "mx-auto max-w-5xl px-4";
-const large = "px-5 py-2.5 text-base";
+/** inner is the width of a landing page's content. */
+export const inner = "mx-auto max-w-6xl px-4 sm:px-6";
+const large = "px-5 py-3 text-base";
 
-/** StartLink is the main action of the page: signing in, or going back to learning once signed in. */
-function StartLink({ className = "" }: { className?: string }) {
-  const { m } = useI18n();
+/** Prices are the plans' prices in US cents, as the server states them. */
+interface Prices {
+  subjectMonth: number;
+  subjectYear: number;
+  allMonth: number;
+  allYear: number;
+}
+
+/** usePrices reads the plans' prices from the server, which holds the only table of them (docs/billing.md §1). */
+export function usePrices(): Prices | undefined {
+  const plans = useQuery({ queryKey: ["plans", "public"], queryFn: () => billing.listPlans({}), staleTime: 60 * 60_000 });
+  const list = plans.data?.plans ?? [];
+  const one = list.find((p) => p.scope !== "all");
+  const all = list.find((p) => p.scope === "all");
+  if (!one || !all) return undefined;
+  return { subjectMonth: one.monthCents, subjectYear: one.yearCents, allMonth: all.monthCents, allYear: all.yearCents };
+}
+
+/** pitchOf finds what the landing pages say about a subject; a subject they do not know yet gets none. */
+export function pitchOf(subjects: Record<string, SubjectPitch>, id: string): SubjectPitch | undefined {
+  return subjects[id];
+}
+
+/** StartLink is the main action of a landing page: creating an account, or going back to learning once signed in. */
+export function StartLink({ className = "", variant = "primary" }: { className?: string; variant?: "primary" | "secondary" }) {
+  const t = useLandingText();
   const { data: session } = useSession();
-  return session ? (
-    <Link to="/" className={buttonClass("primary", `${large} ${className}`)}>
-      {m.landing.goToLearning} <ArrowRight size={18} />
-    </Link>
-  ) : (
-    <Link to="/sign-in" className={buttonClass("primary", `${large} ${className}`)}>
-      {m.signIn} <ArrowRight size={18} />
+  return (
+    <Link to={session ? "/" : "/sign-up"} className={buttonClass(variant, `${large} ${className}`)}>
+      {session ? t.nav.goToLearning : t.nav.start} <ArrowRight size={18} weight="bold" />
     </Link>
   );
 }
 
-/** TryProblem lets a visitor answer a real kind of question and see how the course responds to each answer. */
-function TryProblem() {
-  const { m } = useI18n();
-  const t = m.landing.tryIt;
+/** Section is a band of a landing page with its heading. */
+export function Section({
+  id,
+  tint,
+  eyebrow,
+  title,
+  intro,
+  children,
+}: {
+  id?: string;
+  tint?: boolean;
+  eyebrow?: string;
+  title: string;
+  intro?: string;
+  children: ReactNode;
+}) {
+  return (
+    <section id={id} className={`scroll-mt-16 py-16 sm:py-24 ${tint ? "border-y border-line bg-surface" : ""}`}>
+      <div className={`${inner} space-y-10`}>
+        <div className="max-w-2xl space-y-3">
+          {eyebrow && <p className="text-sm font-semibold tracking-wide text-accent uppercase">{eyebrow}</p>}
+          <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{title}</h2>
+          {intro && <p className="text-lg text-pretty text-muted">{intro}</p>}
+        </div>
+        {children}
+      </div>
+    </section>
+  );
+}
+
+/** TryCard lets a visitor answer a real kind of question and see how a lesson responds to each answer. */
+export function TryCard({ question, label, footer }: { question: TryQuestion; label: string; footer?: ReactNode }) {
+  const t = useLandingText();
   const [picked, setPicked] = useState<number>();
   const [checked, setChecked] = useState(false);
-  const correct = picked === t.correct;
+  const correct = picked === question.correct;
   return (
-    <div className="space-y-4 rounded-2xl border border-line bg-surface p-5 shadow-lg shadow-accent/5 sm:p-6">
-      <div className="text-xs font-medium tracking-wide text-accent uppercase">{t.label}</div>
-      <Markdown source={t.prompt} className="text-lg font-medium" />
-      <div role="radiogroup" aria-label={t.label} className="grid gap-2">
-        {t.options.map((option, i) => {
+    <div className="space-y-4 rounded-2xl border border-line bg-surface p-5 shadow-card sm:p-6">
+      <div className="text-xs font-semibold tracking-wide text-accent uppercase">{label}</div>
+      <Markdown source={question.prompt} className="text-lg font-medium" />
+      <div role="radiogroup" aria-label={label} className="grid gap-2 sm:grid-cols-2">
+        {question.options.map((option, i) => {
           const tone = !checked
             ? picked === i
               ? "border-accent bg-accent-soft"
               : "border-line hover:border-accent/50"
-            : i === t.correct
+            : i === question.correct
               ? "border-good bg-good-soft"
               : picked === i
                 ? "border-bad bg-bad-soft"
-                : "border-line";
+                : "border-line opacity-70";
           return (
             // biome-ignore lint/a11y/useSemanticElements: a styled option card with radio semantics, as in the session player
             <button
@@ -72,7 +125,7 @@ function TryProblem() {
       </div>
       {!checked ? (
         <Button onClick={() => setChecked(true)} disabled={picked === undefined} className="px-6">
-          {m.submit}
+          {t.check}
         </Button>
       ) : (
         <div className="space-y-3" aria-live="polite">
@@ -80,191 +133,533 @@ function TryProblem() {
             {correct ? <CheckCircle size={20} weight="fill" /> : <XCircle size={20} weight="fill" />}
             {correct ? t.right : t.wrong}
           </div>
-          <Markdown source={t.why[picked ?? 0] ?? ""} className="text-sm" />
-          <Markdown source={t.solution} className="rounded-xl bg-page px-4 py-3 text-sm" />
+          <Markdown source={question.why[picked ?? 0] ?? ""} className="text-sm" />
+          <Markdown source={question.solution} className="rounded-xl bg-page px-4 py-3 text-sm" />
           <p className="text-sm text-muted">{correct ? t.nextRight : t.nextWrong}</p>
-          <Button
-            variant="secondary"
-            onClick={() => {
-              setPicked(undefined);
-              setChecked(false);
-            }}
-          >
-            {t.again}
-          </Button>
+          <div className="flex flex-wrap items-center gap-3">
+            <Button
+              variant="secondary"
+              onClick={() => {
+                setPicked(undefined);
+                setChecked(false);
+              }}
+            >
+              {t.again}
+            </Button>
+            {footer}
+          </div>
         </div>
       )}
     </div>
   );
 }
 
-function Section({
-  id,
-  tint,
-  title,
-  intro,
-  children,
+/** SubjectTabs chooses one of the subjects on offer, as tabs over the panel that shows it. */
+function SubjectTabs({
+  subjects,
+  value,
+  onChange,
+  label,
 }: {
-  id?: string;
-  tint?: boolean;
-  title: string;
-  intro?: string;
-  children: ReactNode;
+  subjects: readonly Subject[];
+  value: string;
+  onChange: (id: string) => void;
+  label: string;
 }) {
+  const { tx } = useI18n();
   return (
-    <section id={id} className={`scroll-mt-16 py-16 sm:py-20 ${tint ? "border-y border-line bg-surface" : ""}`}>
-      <div className={`${inner} space-y-10`}>
-        <div className="max-w-2xl space-y-3">
-          <h2 className="text-3xl font-semibold tracking-tight text-balance">{title}</h2>
-          {intro && <p className="text-lg text-muted">{intro}</p>}
+    <div role="tablist" aria-label={label} className="inline-flex flex-wrap gap-1 rounded-xl border border-line bg-page p-1">
+      {subjects.map((s) => (
+        <button
+          key={s.id}
+          type="button"
+          role="tab"
+          aria-selected={s.id === value}
+          onClick={() => onChange(s.id)}
+          className={`flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm font-medium transition ${s.id === value ? "bg-surface text-ink shadow-card" : "text-muted hover:text-ink"}`}
+        >
+          <SubjectMark subject={s} size={22} />
+          {tx(s.title)}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** TrySection offers a question of each subject to answer. */
+function TrySection({ subjects }: { subjects: readonly Subject[] }) {
+  const t = useLandingText();
+  const { tx } = useI18n();
+  const offered = subjects.filter((s) => pitchOf(t.subjects, s.id));
+  const [chosen, setChosen] = useState<string>();
+  const id = chosen ?? offered[0]?.id ?? "math";
+  const pitch = pitchOf(t.subjects, id) ?? t.subjects.math;
+  return (
+    <Section id="try" eyebrow={t.tryTitle} title={t.tryIntro}>
+      <div className="max-w-3xl space-y-4">
+        {offered.length > 1 && <SubjectTabs subjects={offered} value={id} onChange={setChosen} label={t.tryLabel} />}
+        <div data-subject={id}>
+          <TryCard
+            key={id}
+            question={pitch.question}
+            label={tx(offered.find((s) => s.id === id)?.title) || t.tryLabel}
+            footer={
+              <Link to="/sign-up" className={buttonClass("primary")}>
+                {t.tryCta} <ArrowRight size={16} weight="bold" />
+              </Link>
+            }
+          />
         </div>
-        {children}
+      </div>
+    </Section>
+  );
+}
+
+/** SubjectCards shows each subject on offer with what it teaches and how many courses it has. */
+function SubjectCards({ subjects }: { subjects: readonly Subject[] }) {
+  const t = useLandingText();
+  const { tx } = useI18n();
+  const courses = useCatalog().data?.courses ?? [];
+  return (
+    <div className="grid gap-5 md:grid-cols-3">
+      {subjects.map((s) => {
+        const pitch = pitchOf(t.subjects, s.id);
+        const count = courses.filter((c) => c.subjectId === s.id && !c.retired).length;
+        return (
+          <Link
+            key={s.id}
+            to="/subjects/$subject"
+            params={{ subject: s.id }}
+            data-subject={s.id}
+            className="group flex flex-col gap-4 rounded-2xl border border-line bg-surface p-6 shadow-card transition hover:-translate-y-0.5 hover:border-subject/50 hover:shadow-lift"
+          >
+            <div className="flex items-center justify-between gap-3">
+              <SubjectMark subject={s} size={44} />
+              {count > 0 && <span className="text-sm text-muted">{t.courseCount(count)}</span>}
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="text-xl font-semibold">{tx(s.title)}</h3>
+              {pitch && <p className="font-medium text-subject">{pitch.tagline}</p>}
+            </div>
+            {pitch && (
+              <ul className="space-y-2 text-sm text-muted">
+                {pitch.points.map((p) => (
+                  <li key={p} className="flex gap-2">
+                    <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-subject" />
+                    {p}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-subject">
+              {t.explore(tx(s.title))} <ArrowRight size={14} weight="bold" className="transition group-hover:translate-x-0.5" />
+            </span>
+          </Link>
+        );
+      })}
+    </div>
+  );
+}
+
+/** HowSteps shows the four ways a course decides for each learner, each with its picture. */
+export function HowSteps() {
+  const t = useLandingText();
+  const art = [PlacementArt, StepsArt, ReviewArt, QuizArt];
+  return (
+    <ol className="grid gap-6 md:grid-cols-2">
+      {t.steps.map((step, i) => {
+        const Art = art[i] ?? PlacementArt;
+        return (
+          <li key={step.title} className="flex flex-col gap-5 rounded-2xl border border-line bg-page p-6">
+            <div className="flex h-40 items-center justify-center">
+              <Art />
+            </div>
+            <div className="space-y-2">
+              <div className="flex items-center gap-3">
+                <span className="flex size-7 items-center justify-center rounded-full bg-accent text-sm font-semibold text-on-accent">
+                  {i + 1}
+                </span>
+                <h3 className="text-lg font-semibold">{step.title}</h3>
+              </div>
+              <p className="text-muted">{step.body}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** Shelves shows one subject's courses on their shelves, from the live catalog, so what it lists is always true. */
+export function Shelves({ subject }: { subject: string }) {
+  const t = useLandingText();
+  const { m, tx } = useI18n();
+  const courses = useCatalog().data?.courses ?? [];
+  const shelves = new Map<string, { id: string; title: string }[]>();
+  for (const c of courses) {
+    if (c.retired || c.subjectId !== subject) continue;
+    const title = tx(c.group) || m.otherCourses;
+    shelves.set(title, [...(shelves.get(title) ?? []), { id: c.id, title: tx(c.title) }]);
+  }
+  return (
+    <div className="grid min-h-40 gap-4 sm:grid-cols-2 lg:grid-cols-3" data-subject={subject}>
+      {[...shelves].map(([title, list]) => (
+        <div key={title} className="space-y-3 rounded-2xl border border-line bg-surface p-5">
+          <div className="flex items-baseline justify-between gap-3">
+            <h3 className="font-semibold">{title}</h3>
+            <span className="shrink-0 text-xs text-muted">{t.courseCount(list.length)}</span>
+          </div>
+          <ul className="flex flex-wrap gap-1.5">
+            {list.map((c) => (
+              <li key={c.id}>
+                <Link
+                  to="/courses/$courseId"
+                  params={{ courseId: c.id }}
+                  className="inline-block rounded-lg bg-page px-2 py-1 text-sm text-muted transition hover:bg-subject-soft hover:text-on-subject-soft"
+                >
+                  {c.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** CatalogSection shows the courses of each subject, chosen by tabs. */
+function CatalogSection({ subjects }: { subjects: readonly Subject[] }) {
+  const t = useLandingText();
+  const [chosen, setChosen] = useState<string>();
+  const id = chosen ?? subjects[0]?.id ?? "math";
+  return (
+    <Section id="courses" tint title={t.catalogTitle} intro={t.catalogIntro}>
+      <div className="space-y-6">
+        {subjects.length > 1 && <SubjectTabs subjects={subjects} value={id} onChange={setChosen} label={t.nav.subjects} />}
+        <Shelves subject={id} />
+        <Link to="/courses" search={{ subject: id }} className={buttonClass("secondary")}>
+          {t.seeCourses} <ArrowRight size={16} />
+        </Link>
+      </div>
+    </Section>
+  );
+}
+
+/** ParentsSection says what a guardian sees and decides, beside a learner's card as a guardian sees it. */
+function ParentsSection({ subjects }: { subjects: readonly Subject[] }) {
+  const t = useLandingText();
+  const icons: readonly Icon[] = [Target, Bell, ShieldCheck, LockKey];
+  return (
+    <Section id="parents" tint eyebrow={t.nav.parents} title={t.parentsTitle} intro={t.parentsIntro}>
+      <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
+        <div className="grid gap-6 sm:grid-cols-2">
+          {t.parentPoints.map((p, i) => {
+            const PointIcon = icons[i] ?? Target;
+            return (
+              <div key={p.title} className="space-y-2">
+                <span className="flex size-10 items-center justify-center rounded-xl bg-accent-soft text-accent">
+                  <PointIcon size={22} weight="duotone" />
+                </span>
+                <h3 className="font-semibold">{p.title}</h3>
+                <p className="text-sm text-muted">{p.body}</p>
+              </div>
+            );
+          })}
+        </div>
+        <div className="mx-auto w-full max-w-md">
+          <GuardianPreview text={t.guardianPreview} subjects={subjects.map((s) => s.id)} />
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+/** PricingSection shows the plans' prices, monthly or yearly, with the refund that stands in for a trial. */
+export function PricingSection() {
+  const t = useLandingText();
+  const prices = usePrices();
+  const [yearly, setYearly] = useState(false);
+  const price = (month: number, year: number) => (prices ? dollars(yearly ? year : month) : "—");
+  const plans = [
+    { title: t.oneSubject, body: t.oneSubjectBody, cents: price(prices?.subjectMonth ?? 0, prices?.subjectYear ?? 0), best: false },
+    { title: t.allSubjects, body: t.allSubjectsBody, cents: price(prices?.allMonth ?? 0, prices?.allYear ?? 0), best: true },
+  ];
+  return (
+    <Section id="pricing" eyebrow={t.nav.pricing} title={t.pricingTitle} intro={t.pricingIntro}>
+      <div className="space-y-6">
+        <fieldset className="inline-flex rounded-xl border border-line bg-page p-1">
+          <legend className="sr-only">{t.nav.pricing}</legend>
+          {[false, true].map((y) => (
+            <label
+              key={String(y)}
+              className={`relative cursor-pointer rounded-lg px-4 py-1.5 text-sm font-medium transition has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent ${yearly === y ? "bg-surface text-ink shadow-card" : "text-muted hover:text-ink"}`}
+            >
+              <input type="radio" name="interval" className="sr-only" checked={yearly === y} onChange={() => setYearly(y)} />
+              {y ? t.yearly : t.monthly}
+              {y && <span className="ml-1.5 text-xs text-good">{t.yearlySaving}</span>}
+            </label>
+          ))}
+        </fieldset>
+        <div className="grid max-w-4xl gap-5 md:grid-cols-2">
+          {plans.map((p) => (
+            <div
+              key={p.title}
+              className={`flex flex-col gap-5 rounded-2xl border bg-surface p-6 ${p.best ? "border-accent shadow-lift ring-1 ring-accent" : "border-line shadow-card"}`}
+            >
+              <div className="space-y-1.5">
+                <h3 className="text-lg font-semibold">{p.title}</h3>
+                <p className="text-sm text-muted">{p.body}</p>
+              </div>
+              <div className="text-4xl font-semibold tracking-tight">
+                {p.cents} <span className="text-base font-normal text-muted">{yearly ? t.perYear : t.perMonth}</span>
+              </div>
+              <ul className="space-y-2 text-sm">
+                {t.included.map((line) => (
+                  <li key={line} className="flex gap-2">
+                    <Check size={16} weight="bold" className="mt-0.5 shrink-0 text-good" />
+                    {line}
+                  </li>
+                ))}
+              </ul>
+              <StartLink variant={p.best ? "primary" : "secondary"} className="mt-auto w-full" />
+            </div>
+          ))}
+        </div>
+        <p className="flex max-w-3xl items-start gap-2 text-sm text-muted">
+          <ShieldCheck size={18} weight="duotone" className="mt-0.5 shrink-0 text-good" />
+          <span>
+            {t.refund}{" "}
+            <Link to="/legal/$page" params={{ page: "refunds" }} className="font-medium text-accent underline-offset-2 hover:underline">
+              {t.refundLink}
+            </Link>
+          </span>
+        </p>
+      </div>
+    </Section>
+  );
+}
+
+/** Faq lists the questions a landing page answers, each opening in place. */
+function Faq() {
+  const t = useLandingText();
+  return (
+    <Section id="faq" title={t.faqTitle}>
+      <div className="max-w-3xl divide-y divide-line border-y border-line">
+        {t.faq.map((item) => (
+          <details key={item.q} className="group py-4">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
+              {item.q}
+              <CaretDown size={16} className="shrink-0 text-muted transition group-open:rotate-180" />
+            </summary>
+            <p className="mt-2 text-muted">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/** EndBand is the last call to begin, at the foot of a landing page, in the logo's own colors in either scheme. */
+export function EndBand() {
+  const t = useLandingText();
+  const { data: session } = useSession();
+  return (
+    <section className="bg-[#8a1f3f] py-16 text-white sm:py-20">
+      <div className={`${inner} flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between`}>
+        <div className="max-w-xl space-y-2">
+          <h2 className="text-3xl font-semibold tracking-tight text-balance">{t.endTitle}</h2>
+          <p className="text-white/85">{t.endBody}</p>
+        </div>
+        <Link
+          to={session ? "/" : "/sign-up"}
+          className={`${buttonClass("secondary", large)} shrink-0 !border-transparent !bg-white !text-[#8a1f3f] hover:!bg-white/90`}
+        >
+          {session ? t.nav.goToLearning : t.nav.start} <ArrowRight size={18} weight="bold" />
+        </Link>
       </div>
     </section>
   );
 }
 
-/** Shelves shows what can be learned from the live catalog, so its numbers are always true. */
-function Shelves() {
+/** LandingFooter links the subjects, the catalog and the legal pages. */
+export function LandingFooter() {
+  const t = useLandingText();
   const { m, tx } = useI18n();
-  const courses = useQuery({ queryKey: ["courses"], queryFn: () => catalog.listCourses({}) });
-  const shelves = new Map<string, string[]>();
-  for (const c of courses.data?.courses ?? []) {
-    if (c.retired) continue;
-    const title = tx(c.group) || m.otherCourses;
-    shelves.set(title, [...(shelves.get(title) ?? []), tx(c.title)]);
-  }
+  const { data: session } = useSession();
+  const subjects = useCatalog().data?.subjects ?? [];
+  // A signed-in learner's / is their learning, so the landing page's sections are reached at /landing.
+  const home = session ? "/landing" : "/";
+  const head = "mb-3 text-sm font-semibold text-ink";
+  const link = "text-sm text-muted transition hover:text-ink";
   return (
-    <div className="space-y-6">
-      <div className="grid min-h-40 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {[...shelves].map(([title, list]) => (
-          <div key={title} className="space-y-1.5 rounded-2xl border border-line bg-surface p-5">
-            <div className="flex items-baseline justify-between gap-3">
-              <h3 className="font-semibold">{title}</h3>
-              <span className="shrink-0 text-xs text-muted">{m.landing.courseCount(list.length)}</span>
-            </div>
-            <p className="line-clamp-2 text-sm text-muted">{list.join(m.landing.listSeparator)}</p>
-          </div>
-        ))}
+    <footer className="border-t border-line pb-24 sm:pb-0">
+      <div className={`${inner} grid grid-cols-2 gap-8 py-12 sm:grid-cols-[1.5fr_1fr_1fr_1fr]`}>
+        <div className="col-span-2 space-y-3 sm:col-span-1">
+          <span className="flex items-center gap-2 font-semibold text-ink">
+            <Logo size={24} /> Great Academy
+          </span>
+          <p className="max-w-xs text-sm text-muted">{t.title}</p>
+        </div>
+        <nav aria-label={t.footer.subjects}>
+          <div className={head}>{t.footer.subjects}</div>
+          <ul className="space-y-2">
+            {subjects.map((s) => (
+              <li key={s.id}>
+                <Link to="/subjects/$subject" params={{ subject: s.id }} className={link}>
+                  {tx(s.title)}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link to="/courses" className={link}>
+                {m.courses}
+              </Link>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label={t.footer.product}>
+          <div className={head}>{t.footer.product}</div>
+          <ul className="space-y-2">
+            <li>
+              <Link to={home} hash="how" className={link}>
+                {t.nav.how}
+              </Link>
+            </li>
+            <li>
+              <Link to={home} hash="parents" className={link}>
+                {t.nav.parents}
+              </Link>
+            </li>
+            <li>
+              <Link to={home} hash="pricing" className={link}>
+                {t.nav.pricing}
+              </Link>
+            </li>
+            <li>
+              <Link to="/settings/appearance" className={link}>
+                {t.footer.appearance}
+              </Link>
+            </li>
+            {!session && (
+              <li>
+                <Link to="/sign-in" className={link}>
+                  {t.footer.signIn}
+                </Link>
+              </li>
+            )}
+          </ul>
+        </nav>
+        <nav aria-label={t.footer.legal}>
+          <div className={head}>{t.footer.legal}</div>
+          <ul className="space-y-2">
+            {(["terms", "refunds", "privacy"] as const).map((page) => (
+              <li key={page}>
+                <Link to="/legal/$page" params={{ page }} className={link}>
+                  {t.footer[page]}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
-      <Link to="/courses" className={buttonClass("secondary")}>
-        {m.landing.seeCourses} <ArrowRight size={16} />
-      </Link>
+      <div className={`${inner} border-t border-line py-6 text-xs text-muted`}>© Great Academy</div>
+    </footer>
+  );
+}
+
+/** StickyStart keeps the main action at the foot of a phone's screen while a visitor reads, signed out only. */
+export function StickyStart() {
+  const t = useLandingText();
+  const prices = usePrices();
+  const { data: session } = useSession();
+  if (session) return null;
+  return (
+    <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-page/95 px-4 py-3 backdrop-blur sm:hidden">
+      <div className="flex items-center gap-3">
+        <p className="min-w-0 flex-1 text-xs text-muted">{t.promise(prices ? dollars(prices.subjectMonth) : undefined)}</p>
+        <Link to="/sign-up" className={buttonClass("primary", "shrink-0")}>
+          {t.nav.start}
+        </Link>
+      </div>
     </div>
   );
 }
 
 /** Landing introduces Great Academy to someone who has not used it, and lets them try it before signing up. */
 export function Landing() {
-  const { m, locale } = useI18n();
-  const { data: session } = useSession();
-  const l = m.landing;
-  const art = [PlacementArt, StepsArt, ReviewArt, QuizArt];
-  const audienceIcons: readonly Icon[] = [BookOpenText, Student, UsersThree];
+  const t = useLandingText();
+  const prices = usePrices();
+  const catalog = useCatalog().data;
+  const subjects = catalog?.subjects ?? [];
+  const courses = catalog?.courses.filter((c) => !c.retired).length ?? 0;
+  const first = subjects[0];
   return (
     <>
-      <section className={`${inner} grid items-center gap-10 py-12 sm:py-20 lg:grid-cols-[1.15fr_1fr]`}>
-        <div className="space-y-6">
-          <p className="text-sm font-medium text-accent">{l.eyebrow}</p>
-          <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{l.title}</h1>
-          <p className="max-w-xl text-lg text-muted">{l.body}</p>
-          <div className="flex flex-wrap items-center gap-3">
-            <StartLink />
-            <a href="#how" className={buttonClass("secondary", large)}>
-              {l.seeHow}
-            </a>
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-x-0 top-0 -z-10 h-[32rem] bg-gradient-to-b from-accent-soft/60 to-transparent" />
+        <div className={`${inner} grid items-center gap-12 pt-12 pb-16 sm:pt-20 sm:pb-24 lg:grid-cols-[1.1fr_1fr]`}>
+          <div className="space-y-7">
+            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm font-medium text-accent shadow-card">
+              {subjects.map((s) => (
+                <SubjectMark key={s.id} subject={s} size={18} />
+              ))}
+              <span className="text-pretty">{t.eyebrow}</span>
+            </p>
+            <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-6xl">{t.title}</h1>
+            <p className="max-w-xl text-lg text-pretty text-muted sm:text-xl">{t.body}</p>
+            <div className="flex flex-wrap items-center gap-3">
+              <StartLink />
+              <a href="#how" className={buttonClass("secondary", large)}>
+                {t.seeHow}
+              </a>
+            </div>
+            <div className="space-y-1.5 text-sm text-muted">
+              <p className="flex items-start gap-2">
+                <ShieldCheck size={18} weight="duotone" className="mt-px shrink-0 text-good" />
+                {t.promise(prices ? dollars(prices.subjectMonth) : undefined)}
+              </p>
+              <p className="pl-[26px]">{t.facts}</p>
+            </div>
           </div>
-          <p className="text-sm text-muted">{l.facts}</p>
+          <div className="mx-auto w-full max-w-md lg:max-w-none">
+            <ProductPreview text={t.preview} mark={first?.mark} subject={first?.id} />
+          </div>
         </div>
-        <TryProblem />
       </section>
 
-      <Section id="how" tint title={l.howTitle} intro={l.howIntro}>
-        <ol className="space-y-14">
-          {l.steps.map((step, i) => {
-            const Art = art[i] ?? PlacementArt;
-            return (
-              <li key={step.title} className="grid items-center gap-6 md:grid-cols-2 md:gap-12">
-                <div className={`space-y-3 ${i % 2 === 1 ? "md:order-2" : ""}`}>
-                  <div className="flex size-8 items-center justify-center rounded-full bg-accent-soft text-sm font-semibold text-accent">
-                    {i + 1}
-                  </div>
-                  <h3 className="text-xl font-semibold">{step.title}</h3>
-                  <p className="text-muted">{step.body}</p>
-                </div>
-                <div className={`flex justify-center rounded-2xl bg-page p-6 ${i % 2 === 1 ? "md:order-1" : ""}`}>
-                  <Art />
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-      </Section>
-
-      <Section title={l.audienceTitle}>
-        <div className="grid gap-4 md:grid-cols-3">
-          {l.audiences.map((a, i) => {
-            const AudienceIcon = audienceIcons[i] ?? Student;
-            return (
-              <div key={a.title} className="space-y-3 rounded-2xl border border-line bg-surface p-6">
-                <AudienceIcon size={28} weight="duotone" className="text-accent" />
-                <h3 className="font-semibold">{a.title}</h3>
-                <p className="text-sm text-muted">{a.body}</p>
-              </div>
-            );
-          })}
-        </div>
-      </Section>
-
-      <Section tint title={l.pathTitle} intro={l.pathIntro}>
-        <Shelves />
-      </Section>
-
-      <Section title={l.faqTitle}>
-        <div className="max-w-3xl divide-y divide-line border-y border-line">
-          {l.faq.map((item) => (
-            <details key={item.q} className="group py-4">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium [&::-webkit-details-marker]:hidden">
-                {item.q}
-                <CaretDown size={16} className="shrink-0 text-muted transition group-open:rotate-180" />
-              </summary>
-              <p className="mt-2 text-muted">{item.a}</p>
-            </details>
+      <div className="border-y border-line bg-surface">
+        <dl className={`${inner} grid grid-cols-3 gap-4 py-6 sm:gap-6 sm:py-8`}>
+          {[...(courses > 0 ? t.stats(courses, subjects.length) : []), t.standardsStat].map((s) => (
+            <div key={s.label} className="flex flex-col gap-0.5">
+              <dt className="order-2 text-xs text-muted sm:text-sm">{s.label}</dt>
+              <dd className="order-1 text-xl font-semibold tracking-tight text-accent sm:text-2xl">{s.value}</dd>
+            </div>
           ))}
-        </div>
+        </dl>
+      </div>
+
+      <Section id="subjects" title={t.subjectsTitle} intro={t.subjectsIntro}>
+        <SubjectCards subjects={subjects} />
       </Section>
 
-      <section className="bg-accent py-16 text-on-accent">
-        <div className={`${inner} flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between`}>
-          <div className="max-w-xl space-y-2">
-            <h2 className="text-3xl font-semibold tracking-tight text-balance">{l.endTitle}</h2>
-            <p className="text-on-accent/85">{l.endBody}</p>
-          </div>
-          <Link to={session ? "/" : "/sign-in"} className={`${buttonClass("secondary", large)} shrink-0 border-transparent`}>
-            {session ? l.goToLearning : m.signIn} <ArrowRight size={18} />
-          </Link>
-        </div>
-      </section>
+      <Section id="how" tint title={t.howTitle} intro={t.howIntro}>
+        <HowSteps />
+      </Section>
 
-      <footer className={`${inner} flex flex-wrap items-center justify-between gap-3 py-8 text-sm text-muted`}>
-        <span className="flex items-center gap-2 font-medium text-ink">
-          <Logo size={20} /> Great Academy
-        </span>
-        <span className="flex gap-4">
-          <Link to="/courses">{m.courses}</Link>
-          <Link to="/settings/appearance">{m.appearance}</Link>
-          <Link to="/legal/$page" params={{ page: "terms" }}>
-            {locale === "zh-CN" ? "条款" : "Terms"}
-          </Link>
-          <Link to="/legal/$page" params={{ page: "refunds" }}>
-            {locale === "zh-CN" ? "退款" : "Refunds"}
-          </Link>
-          <Link to="/legal/$page" params={{ page: "privacy" }}>
-            {locale === "zh-CN" ? "隐私" : "Privacy"}
-          </Link>
-          {!session && <Link to="/sign-in">{m.signIn}</Link>}
-        </span>
-      </footer>
+      <TrySection subjects={subjects} />
+
+      <ParentsSection subjects={subjects} />
+
+      <PricingSection />
+
+      <CatalogSection subjects={subjects} />
+
+      <Faq />
+
+      <EndBand />
+      <LandingFooter />
+      <StickyStart />
     </>
   );
 }

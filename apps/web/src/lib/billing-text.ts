@@ -1,5 +1,8 @@
 import { useI18n } from "./i18n.tsx";
 
+/** dollars writes a price in US cents. */
+export const dollars = (cents: number) => `$${(cents / 100).toFixed(cents % 100 ? 2 : 0)}`;
+
 const en = {
   plansTitle: "Choose a plan",
   plansBody: "Prices are per learner.",

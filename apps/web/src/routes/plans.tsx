@@ -8,7 +8,7 @@ import { type ReactNode, useEffect, useState } from "react";
 import { LoadError } from "../components/LoadError.tsx";
 import { Button, buttonClass, Card, ErrorNote, Spinner } from "../components/ui.tsx";
 import { useAccess } from "../lib/access.ts";
-import { type BillingText, useBillingText } from "../lib/billing-text.ts";
+import { type BillingText, dollars, useBillingText } from "../lib/billing-text.ts";
 import { useRequireSession } from "../lib/hooks.ts";
 import { useI18n } from "../lib/i18n.tsx";
 import { errorText } from "../lib/privacy-text.ts";
@@ -31,9 +31,6 @@ export const Route = createFileRoute("/plans")({
   }),
   component: Plans,
 });
-
-/** dollars writes a price in US cents. */
-export const dollars = (cents: number) => `$${(cents / 100).toFixed(cents % 100 ? 2 : 0)}`;
 
 function Toggle<T extends string>({
   label,

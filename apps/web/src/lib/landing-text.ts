@@ -1,0 +1,524 @@
+import { useI18n } from "./i18n.tsx";
+
+/** TryQuestion is a question a visitor answers on the landing page, with what the course would say to each answer. */
+export interface TryQuestion {
+  /** prompt is the question, in Markdown. */
+  prompt: string;
+  options: readonly string[];
+  correct: number;
+  /** why says, for each option, what choosing it shows. */
+  why: readonly string[];
+  solution: string;
+}
+
+/** SubjectPitch is what the landing pages say about one subject. */
+export interface SubjectPitch {
+  /** tagline is the subject's promise in a line. */
+  tagline: string;
+  body: string;
+  /** standards names what the subject's courses follow. */
+  standards: string;
+  /** points are what the subject teaches, three short lines. */
+  points: readonly string[];
+  /** title and description are the subject page's title and its description for search engines. */
+  title: string;
+  description: string;
+  question: TryQuestion;
+}
+
+const en = {
+  nav: {
+    subjects: "Subjects",
+    how: "How it works",
+    parents: "For parents",
+    pricing: "Pricing",
+    start: "Get started",
+    goToLearning: "Go to my learning",
+  },
+  eyebrow: "Mathematics, English and Chinese · from first grade to university",
+  title: "Learn what you are ready for. Keep what you learn.",
+  body: "Great Academy finds out what you, or your child, already know, teaches the next step in small pieces, and brings each topic back just before it would be forgotten.",
+  seeHow: "See how it works",
+  promise: (price?: string) =>
+    `${price ? `From ${price} a month per subject · ` : ""}A first payment, if monthly, can be refunded in full within 30 days`,
+  facts: "In English and 简体中文 · In any browser, on a computer, tablet or phone",
+  stats: (courses: number, subjects: number) => [
+    { value: courses.toLocaleString("en"), label: "courses, from first grade to university" },
+    { value: subjects.toLocaleString("en"), label: subjects === 1 ? "subject" : "subjects, each a space of its own" },
+  ],
+  standardsStat: { value: "School standards", label: "every grade course follows its curriculum" },
+  preview: {
+    course: "Algebra I",
+    progress: "42% of the course",
+    goal: "This week",
+    goalValue: "96 / 120 XP",
+    forecast: "On pace to finish by 12 June",
+    next: "Up next",
+    tasks: [
+      { kind: "Lesson", title: "Solving two-step equations" },
+      { kind: "Review", title: "Order of operations" },
+      { kind: "Quiz", title: "Eight questions, old and new" },
+    ],
+  },
+  subjectsTitle: "Three subjects, one way of learning",
+  subjectsIntro:
+    "Each subject has its own courses, progress and goals, and every grade course follows the curriculum of its grade, so a learner can step back into class at any time.",
+  explore: (subject: string) => `Explore ${subject}`,
+  courseCount: (n: number) => (n === 1 ? "1 course" : `${n} courses`),
+  topicCount: (n: number) => `${n.toLocaleString("en")} topics`,
+  tryTitle: "Try a question",
+  tryIntro: "This is how a lesson answers: what your answer shows, then the full solution.",
+  tryLabel: "Try a question",
+  check: "Check",
+  right: "Correct",
+  wrong: "Not quite",
+  nextRight: "In a lesson, a second correct answer in a row on a new question of this kind finishes the step.",
+  nextWrong:
+    "In a lesson, you would get the solution and then a new question of this kind. If a lesson keeps not working, it stops early, and you review what it builds on before trying again.",
+  again: "Try again",
+  tryCta: "Find where to start",
+  howTitle: "How it works",
+  howIntro: "Every decision below is made for each learner from their own answers: no fixed pace and no busywork.",
+  steps: [
+    {
+      title: "Start where you actually are",
+      body: "A diagnostic checks what is known across the course and the topics it builds on. Mastered topics are skipped, and the gaps nobody knew about are filled.",
+    },
+    {
+      title: "Learn in small steps",
+      body: "Each topic is split into short steps, with an explanation and a worked example. Practice starts right away, and two correct answers in a row move on to the next step.",
+    },
+    {
+      title: "Review just before you forget",
+      body: "A model of memory schedules each review, further apart as a topic gets stronger. Harder topics practice earlier ones, and that counts, so fewer reviews are needed.",
+    },
+    {
+      title: "Find out what really stuck",
+      body: "About every 150 XP, a quiz of eight questions mixes recent and older topics, with no hints or feedback until the end. Anything missed is reviewed right away, and the quiz may then be retaken.",
+    },
+  ],
+  parentsTitle: "Parents see the progress and set the pace",
+  parentsIntro:
+    "Add each child from your own account, or follow a teen who already learns here with their invitation code. You decide; they learn.",
+  parentPoints: [
+    {
+      title: "Goals and a finish date",
+      body: "Set the XP for each weekday and when the course should be done. The forecast says whether the pace is enough, and what would be.",
+    },
+    {
+      title: "Warning signs, early",
+      body: "Lessons failed often, tasks rushed, a lesson stuck, or days away from the course: each child's card shows it as soon as it happens.",
+    },
+    {
+      title: "Your decisions",
+      body: "Changing course, retaking the diagnostic and resetting progress are the guardian's to make. A child sees each decision and who makes it.",
+    },
+    {
+      title: "Private by design",
+      body: "A child signs in with a username, with no email or phone. Their data teaches them and nothing else: it trains no model and is never used for advertising. You can download or delete it at any time.",
+    },
+  ],
+  guardianPreview: {
+    title: "My learners",
+    name: "Mia",
+    today: "Today",
+    week: "This week",
+    sign: "Some tasks were rushed. Encourage slowing down.",
+    subjects: [
+      { mark: "∑", name: "Mathematics", today: "32 / 30 XP", week: "118 / 120 XP", share: 0.98 },
+      { mark: "Aa", name: "English", today: "0 / 20 XP", week: "45 / 80 XP", share: 0.56 },
+    ],
+  },
+  catalogTitle: "Find the course to start with",
+  catalogIntro: "Courses connect through their prerequisites, so what is learned in one counts in the next.",
+  seeCourses: "See every course",
+  pricingTitle: "Simple pricing",
+  pricingIntro: "Prices are per learner. A plan renews until you cancel, and runs to the end of what was paid.",
+  monthly: "Monthly",
+  yearly: "Yearly",
+  yearlySaving: "about 15% less",
+  perMonth: "/ month",
+  perYear: "/ year",
+  oneSubject: "One subject",
+  oneSubjectBody: "Mathematics, English or Chinese, with every course of the subject.",
+  allSubjects: "All subjects",
+  allSubjectsBody: "Every subject, including those added later. Best for learning more than one.",
+  included: [
+    "Every course of the plan's subjects, from first grade to university",
+    "Diagnostic, lessons, reviews and quizzes",
+    "A guardian's view, goals and warning signs",
+  ],
+  refund:
+    "An account's first payment, if it is monthly, can be refunded in full within 30 days, from Settings. Yearly plans are not refunded: to try first, start monthly.",
+  refundLink: "Refund policy",
+  faqTitle: "Questions",
+  faq: [
+    {
+      q: "Which course should my child start with?",
+      a: "Choose the course of their grade, or the one you want them to finish. The diagnostic finds what they already know, including gaps from earlier grades, and the course fills those gaps first.",
+    },
+    {
+      q: "Does it follow what school teaches?",
+      a: "Yes. Grade courses follow the published standards: the Common Core in mathematics and in English for native speakers, the CEFR for learners of English, and the Ministry of Education's curriculum standards in Chinese. Exam courses follow their exams, such as the SAT, IELTS and HSK.",
+    },
+    {
+      q: "How much time does it take?",
+      a: "One XP is about a minute of focused work. A good place to start is 20 to 40 XP a day, 3 to 5 days a week. The goals are yours to set, and the course shows when it is likely to be finished.",
+    },
+    {
+      q: "Are there hints?",
+      a: "No. Hints that give away the answer make practice feel easier without making anyone better. When help is needed, there are explanations, worked examples and full solutions instead.",
+    },
+    {
+      q: "What does it cost, and can I get a refund?",
+      a: "The prices are under Pricing above, per learner, monthly or yearly. An account's first payment, if it is monthly, can be refunded in full within 30 days; yearly plans are not refunded.",
+    },
+    {
+      q: "Is my child's data safe?",
+      a: "A child's account has no email, phone or real name. Their data is used to teach them and nothing else, and you can download or delete it from Settings. The privacy policy says what is kept and for how long.",
+    },
+    {
+      q: "Do learners have to compete with others?",
+      a: "No. Weekly leagues are optional and off by default. Those who join are seen by others only by their username and their XP for the week.",
+    },
+    {
+      q: "Which devices does it work on?",
+      a: "Any modern browser on a computer, tablet or phone, in English or Simplified Chinese.",
+    },
+  ],
+  endTitle: "Find out where to begin",
+  endBody: "Create an account, choose a course, and the diagnostic shows where to start.",
+  footer: {
+    subjects: "Subjects",
+    product: "Great Academy",
+    legal: "Legal",
+    terms: "Terms",
+    refunds: "Refunds",
+    privacy: "Privacy",
+    appearance: "Appearance",
+    signIn: "Sign in",
+  },
+  subjectHow: "How a course teaches",
+  subjectCourses: (subject: string) => `Courses of ${subject}`,
+  subjectStandards: "Follows",
+  subjects: {
+    math: {
+      tagline: "From counting to calculus, and on to university",
+      body: "Grade courses from first grade through high school, exam preparation for the SAT, ACT and AP Calculus, refreshers for adults, and university courses from calculus to real analysis.",
+      standards: "Common Core State Standards; SAT, ACT and AP Calculus",
+      points: [
+        "Every answer gets a full, step-by-step solution",
+        "Multistep problems, graphs and a math keyboard",
+        "Integrated and honors courses",
+      ],
+      title: "Mathematics, from first grade to university",
+      description:
+        "Adaptive mathematics from first grade to university: a diagnostic finds where to start, lessons teach in small steps, and reviews come just before you would forget.",
+      question: {
+        prompt: "Solve $3x + 5 = 20$.",
+        options: ["$x = 5$", "$x = 15$", "$x = \\frac{25}{3}$", "$x = \\frac{5}{2}$"],
+        correct: 0,
+        why: [
+          "You undid the addition, then the multiplication.",
+          "This is $3x$, not $x$: the last step, dividing by 3, is still to do.",
+          "This adds 5 to both sides, but undoing $+5$ takes subtracting 5.",
+          "This treats $3x + 5$ as $8x$, but $3x$ and $5$ are not like terms.",
+        ],
+        solution: "$3x + 5 = 20$, so $3x = 15$, so $x = 5$.",
+      },
+    },
+    english: {
+      tagline: "Listening, speaking, reading and writing, together",
+      body: "Phonics and grade courses for native speakers through college writing, levels Pre-A1 to B2 for learners of English, and courses for IELTS, TOEFL, Cambridge B2 First and Gaokao English.",
+      standards: "Common Core ELA, the CEFR, and China's English curriculum standards",
+      points: [
+        "Units built on themes, with passages read aloud",
+        "Speaking and writing practiced, not only grammar",
+        "Exam courses with the exams' own tasks",
+      ],
+      title: "English, from phonics to IELTS and TOEFL",
+      description:
+        "Adaptive English for native speakers and learners: phonics, grade courses, CEFR levels Pre-A1 to B2, and IELTS, TOEFL and Gaokao English.",
+      question: {
+        prompt: "Choose the word that completes the sentence: *She ___ to school by bus every day.*",
+        options: ["goes", "go", "going", "gone"],
+        correct: 0,
+        why: [
+          "With *she* and a habit, the present simple takes *-s*: *goes*.",
+          "*Go* fits *I*, *you*, *we* and *they*, but *she* takes *goes*.",
+          "*Going* needs a form of *be* before it, as in *she is going*.",
+          "*Gone* needs *has* before it, as in *she has gone*.",
+        ],
+        solution: "*Every day* tells of a habit, so the present simple: *she goes*.",
+      },
+    },
+    chinese: {
+      tagline: "Characters, reading and recitation, from grade 1 to HSK",
+      body: "Native Chinese from grade 1 through senior high school, pinyin and courses for heritage learners, nine levels for learners of Chinese, and HSK 1 to 7–9 and Gaokao Chinese.",
+      standards: "China's national Chinese curriculum standards; HSK 3.0",
+      points: [
+        "Characters learned by their parts, with stroke order",
+        "Recited texts brought back before they fade",
+        "Heritage courses for children who speak it at home",
+      ],
+      title: "Chinese, from grade 1 to HSK",
+      description:
+        "Adaptive Chinese for native speakers, heritage learners and learners of Chinese: grade courses from grade 1 to senior high school, nine levels, and HSK 1 to 7–9.",
+      question: {
+        prompt: "Which character means *mountain*?",
+        options: ["山", "水", "火", "田"],
+        correct: 0,
+        why: [
+          "山 (shān) draws three peaks rising from the ground.",
+          "水 (shuǐ) means water: a stream with drops on both sides.",
+          "火 (huǒ) means fire: flames rising.",
+          "田 (tián) means field: plots divided by paths.",
+        ],
+        solution: "山 (shān), *mountain*, began as a picture of three peaks.",
+      },
+    },
+  } satisfies Record<string, SubjectPitch>,
+};
+
+/** LandingText is the wording of the landing page and the subjects' pages. */
+export type LandingText = typeof en;
+
+const zh: LandingText = {
+  nav: {
+    subjects: "学科",
+    how: "学习方式",
+    parents: "家长",
+    pricing: "价格",
+    start: "开始学习",
+    goToLearning: "进入我的学习",
+  },
+  eyebrow: "数学、英语、语文 · 从小学一年级到大学",
+  title: "学你正好能学的，记住你学过的。",
+  body: "Great Academy 先弄清你或孩子已经会什么，再把下一步拆成小块来教，并在快要忘记之前安排复习。",
+  seeHow: "了解学习方式",
+  promise: (price) => `${price ? `每个学科每月 ${price} 起 · ` : ""}首次付款如为月付，30 天内可全额退款`,
+  facts: "支持 English 和简体中文 · 电脑、平板和手机的浏览器都能用",
+  stats: (courses, subjects) => [
+    { value: courses.toLocaleString("zh-CN"), label: "门课程，从小学一年级到大学" },
+    { value: subjects.toLocaleString("zh-CN"), label: "个学科，各有自己的进度和目标" },
+  ],
+  standardsStat: { value: "对齐课标", label: "每门年级课程都遵循本年级的课程标准" },
+  preview: {
+    course: "代数 I",
+    progress: "已完成课程的 42%",
+    goal: "本周",
+    goalValue: "96 / 120 XP",
+    forecast: "按当前进度，6 月 12 日前学完",
+    next: "接下来",
+    tasks: [
+      { kind: "课程", title: "解两步方程" },
+      { kind: "复习", title: "运算顺序" },
+      { kind: "测验", title: "八道题，新旧知识混合" },
+    ],
+  },
+  subjectsTitle: "三个学科，同一种学法",
+  subjectsIntro: "每个学科有自己的课程、进度和目标；每门年级课程都遵循本年级的课程标准，学习者随时可以回到学校的进度。",
+  explore: (subject) => `了解${subject}`,
+  courseCount: (n) => `${n} 门课程`,
+  topicCount: (n) => `${n.toLocaleString("zh-CN")} 个知识点`,
+  tryTitle: "试做一题",
+  tryIntro: "课程就是这样回应每个答案的：先说明这个答案说明了什么，再给出完整解答。",
+  tryLabel: "试做一题",
+  check: "检查",
+  right: "正确",
+  wrong: "不太对",
+  nextRight: "在课程中，同类新题连续第二次答对，就完成这一步。",
+  nextWrong: "在课程中，你会先看到解答，再做一道同类新题。如果一节课一直学不会，它会提前结束，先复习它所依赖的内容，再重新尝试。",
+  again: "再试一次",
+  tryCta: "找到起点",
+  howTitle: "学习方式",
+  howIntro: "下面的每个决定，都是根据每位学习者自己的作答做出的：没有固定的进度，也没有无用的重复。",
+  steps: [
+    {
+      title: "从真实的水平开始",
+      body: "诊断测试检查整门课程及其前置知识点的掌握情况。已经掌握的内容直接跳过，连自己都不知道的漏洞会被补上。",
+    },
+    {
+      title: "小步学习",
+      body: "每个知识点都拆成几个小步骤，配有讲解和例题。学完马上练习，连续答对两题就进入下一步。",
+    },
+    {
+      title: "在快要忘记之前复习",
+      body: "记忆模型安排每一次复习，知识点掌握得越牢，复习间隔越长。更难的知识点会练到之前的内容，这也算作复习，所以需要的复习更少。",
+    },
+    {
+      title: "检验真正记住了什么",
+      body: "大约每获得 150 XP，会有一次八道题的测验，混合新旧知识点，结束前没有提示和反馈。答错的内容会立即复习，之后可以重新测验。",
+    },
+  ],
+  parentsTitle: "家长看得见进度，定得了节奏",
+  parentsIntro: "在自己的账户里添加每个孩子，或者用已经在这里学习的青少年的邀请码关注他们。你来决定，他们来学习。",
+  parentPoints: [
+    {
+      title: "目标和完成日期",
+      body: "为每个工作日设定 XP 目标，并设定课程的完成日期。进度预测会告诉你当前节奏够不够，以及需要多少才够。",
+    },
+    {
+      title: "及早发现预警",
+      body: "课程经常没通过、做题敷衍、某节课卡住，或者连续几天没有学习：一旦出现，孩子的卡片上就会显示。",
+    },
+    {
+      title: "由你来决定",
+      body: "换课、重新诊断和重置进度都由监护人决定。孩子能看到每个决定，以及由谁来做。",
+    },
+    {
+      title: "从设计上保护隐私",
+      body: "孩子用用户名登录，不需要邮箱或手机号。孩子的数据只用于教孩子本人：不训练任何模型，也绝不用于广告。你随时可以下载或删除这些数据。",
+    },
+  ],
+  guardianPreview: {
+    title: "我的学习者",
+    name: "小米",
+    today: "今天",
+    week: "本周",
+    sign: "有些任务做得太匆忙，建议提醒放慢速度。",
+    subjects: [
+      { mark: "∑", name: "数学", today: "32 / 30 XP", week: "118 / 120 XP", share: 0.98 },
+      { mark: "Aa", name: "英语", today: "0 / 20 XP", week: "45 / 80 XP", share: 0.56 },
+    ],
+  },
+  catalogTitle: "找到从哪门课开始",
+  catalogIntro: "课程之间通过前置知识相连，在一门课中学会的内容，在下一门课中同样算数。",
+  seeCourses: "查看全部课程",
+  pricingTitle: "价格简单透明",
+  pricingIntro: "价格按每位学习者计算。方案会自动续费，直到你取消；取消后可以用到已付费期限结束。",
+  monthly: "按月",
+  yearly: "按年",
+  yearlySaving: "约省 15%",
+  perMonth: "/ 月",
+  perYear: "/ 年",
+  oneSubject: "单个学科",
+  oneSubjectBody: "数学、英语或语文任选其一，包含这个学科的所有课程。",
+  allSubjects: "全部学科",
+  allSubjectsBody: "所有学科，包括以后新增的学科。适合学习不止一个学科。",
+  included: ["方案所含学科的全部课程，从小学一年级到大学", "诊断、课程、复习和测验", "家长视图、目标和预警"],
+  refund: "账户的首次付款如为月付，30 天内可以在“设置”中申请全额退款。按年付费不退款：想先试试，请从按月开始。",
+  refundLink: "退款政策",
+  faqTitle: "常见问题",
+  faq: [
+    {
+      q: "孩子应该从哪门课开始？",
+      a: "选择孩子所在年级的课程，或者你希望孩子学完的那门课。诊断会找出孩子已经掌握的内容，包括前面年级留下的漏洞，课程会先补上这些漏洞。",
+    },
+    {
+      q: "和学校教的一致吗？",
+      a: "一致。年级课程遵循公开的课程标准：数学和英语母语课程遵循美国共同核心标准，英语外语课程遵循欧洲语言共同参考框架（CEFR），语文遵循教育部的课程标准。考试课程遵循各自的考试，例如 SAT、雅思和 HSK。",
+    },
+    {
+      q: "每天需要多少时间？",
+      a: "1 XP 大约相当于一分钟专注的学习。建议从每天 20 到 40 XP、每周 3 到 5 天开始。目标由你来定，课程会显示预计什么时候学完。",
+    },
+    {
+      q: "有提示吗？",
+      a: "没有。直接透露答案的提示会让练习看起来更容易，却不会让人真正进步。需要帮助时，有讲解、例题和完整的解答。",
+    },
+    {
+      q: "价格是多少？可以退款吗？",
+      a: "价格见上方的“价格”部分，按每位学习者计算，可以按月或按年付费。账户的首次付款如为月付，30 天内可以全额退款；按年付费不退款。",
+    },
+    {
+      q: "孩子的数据安全吗？",
+      a: "孩子的账户没有邮箱、手机号或真实姓名。孩子的数据只用于教孩子本人，你可以在“设置”中下载或删除。隐私政策说明了保存哪些数据、保存多久。",
+    },
+    {
+      q: "必须和别人比赛吗？",
+      a: "不必。每周排行榜是可选的，默认关闭。加入后，别人只能看到你的用户名和本周的 XP。",
+    },
+    {
+      q: "支持哪些设备？",
+      a: "电脑、平板和手机上的任何现代浏览器都可以使用，支持英文和简体中文。",
+    },
+  ],
+  endTitle: "看看该从哪里开始",
+  endBody: "创建账户，选择一门课程，诊断会告诉你从哪里开始。",
+  footer: {
+    subjects: "学科",
+    product: "Great Academy",
+    legal: "法律",
+    terms: "条款",
+    refunds: "退款",
+    privacy: "隐私",
+    appearance: "外观",
+    signIn: "登录",
+  },
+  subjectHow: "课程如何教学",
+  subjectCourses: (subject) => `${subject}的课程`,
+  subjectStandards: "遵循",
+  subjects: {
+    math: {
+      tagline: "从数数到微积分，一直到大学",
+      body: "从小学一年级到高中的年级课程，SAT、ACT 和 AP 微积分的备考课程，面向成年人的复习课程，以及从微积分到实分析的大学课程。",
+      standards: "美国共同核心州立标准；SAT、ACT 和 AP 微积分",
+      points: ["每道题都有完整的分步解答", "多步骤问题、函数图像和数学键盘", "整合数学和荣誉课程"],
+      title: "数学，从小学一年级到大学",
+      description: "从小学一年级到大学的自适应数学：诊断找到起点，课程小步教学，在快要忘记之前安排复习。",
+      question: {
+        prompt: "解方程 $3x + 5 = 20$。",
+        options: ["$x = 5$", "$x = 15$", "$x = \\frac{25}{3}$", "$x = \\frac{5}{2}$"],
+        correct: 0,
+        why: [
+          "你先消去了加法，再消去了乘法。",
+          "这是 $3x$ 的值，不是 $x$：最后一步除以 3 还没做。",
+          "这是两边同时加 5，但消去 $+5$ 需要减去 5。",
+          "这把 $3x + 5$ 当成了 $8x$，但 $3x$ 和 $5$ 不是同类项。",
+        ],
+        solution: "$3x + 5 = 20$，所以 $3x = 15$，所以 $x = 5$。",
+      },
+    },
+    english: {
+      tagline: "听、说、读、写一起学",
+      body: "面向母语者的自然拼读和年级课程，一直到大学写作；面向外语学习者的 Pre-A1 到 B2 级别；以及雅思、托福、剑桥 B2 First 和高考英语课程。",
+      standards: "美国共同核心英语标准、CEFR，以及中国的英语课程标准",
+      points: ["按主题组织单元，课文配有朗读", "练习口语和写作，而不只是语法", "考试课程使用考试本身的题型"],
+      title: "英语，从自然拼读到雅思和托福",
+      description: "面向母语者和外语学习者的自适应英语：自然拼读、年级课程、CEFR Pre-A1 到 B2，以及雅思、托福和高考英语。",
+      question: {
+        prompt: "选择能补全句子的词：*She ___ to school by bus every day.*",
+        options: ["goes", "go", "going", "gone"],
+        correct: 0,
+        why: [
+          "主语是 *she*，又是习惯性动作，一般现在时要加 *-s*：*goes*。",
+          "*go* 用于 *I*、*you*、*we* 和 *they*，*she* 要用 *goes*。",
+          "*going* 前面需要 *be* 的某种形式，例如 *she is going*。",
+          "*gone* 前面需要 *has*，例如 *she has gone*。",
+        ],
+        solution: "*every day* 表示习惯，所以用一般现在时：*she goes*。",
+      },
+    },
+    chinese: {
+      tagline: "识字、阅读和背诵，从一年级到 HSK",
+      body: "从小学一年级到高中的语文课程，拼音课程和面向华裔家庭孩子的继承语课程，面向中文学习者的九个级别，以及 HSK 1 到 7–9 级和高考语文。",
+      standards: "教育部语文课程标准；HSK 3.0",
+      points: ["按部件和笔顺学汉字", "背过的课文在遗忘之前重新出现", "为在家说中文的孩子设计的继承语课程"],
+      title: "语文，从一年级到 HSK",
+      description: "面向母语者、华裔家庭孩子和中文学习者的自适应语文：从小学一年级到高中的年级课程、九个级别，以及 HSK 1 到 7–9 级。",
+      question: {
+        prompt: "哪个字的意思是“山”？",
+        options: ["山", "水", "火", "田"],
+        correct: 0,
+        why: [
+          "“山”（shān）画的是从地面升起的三座山峰。",
+          "“水”（shuǐ）是水：中间一道水流，两边是水滴。",
+          "“火”（huǒ）是火：向上升起的火苗。",
+          "“田”（tián）是田地：被小路分开的一块块地。",
+        ],
+        solution: "“山”（shān）最初就是三座山峰的图画。",
+      },
+    },
+  },
+};
+
+/** useLandingText returns the wording of the landing pages in the current locale. */
+export function useLandingText(): LandingText {
+  return useI18n().locale === "zh-CN" ? zh : en;
+}
+
+/** landingText returns the wording of the landing pages in a locale, for a page's head, which is written outside React. */
+export function landingText(locale: string): LandingText {
+  return locale === "zh-CN" ? zh : en;
+}

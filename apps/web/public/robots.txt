@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /session/
+Disallow: /settings
+Disallow: /guardian
+
+Sitemap: https://greatacademy.dev/sitemap.xml

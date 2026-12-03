@@ -17,9 +17,21 @@ import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
 const descriptions = {
-  en: "Adaptive mathematics from first grade to university: start where you are, learn in small steps, and review just before you would forget.",
-  zh: "从小学到大学的自适应数学课程：从你现在的水平开始，小步学习，在快要忘记之前复习。",
+  en: "Adaptive mathematics, English and Chinese from first grade to university: start where you are, learn in small steps, and review just before you would forget. Parents see the progress and set the pace.",
+  zh: "从小学一年级到大学的自适应数学、英语和语文：从真实水平开始，小步学习，在快要忘记之前复习。家长看得见进度，定得了节奏。",
 };
+
+/** organization describes Great Academy to search engines, as structured data. */
+const organization = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  name: "Great Academy",
+  url: "https://greatacademy.dev/",
+  logo: "https://greatacademy.dev/apple-touch-icon.png",
+});
+
+/** MARKETING_ROUTES are the pages that introduce Great Academy: edge to edge, in the logo's colors, without a sidebar. */
+const MARKETING_ROUTES = ["/landing", "/subjects/$subject"];
 
 export const Route = createRootRoute({
   loader: async () => ({ locale: await getLocale() }),
@@ -32,13 +44,18 @@ export const Route = createRootRoute({
       { name: "description", content: loaderData?.locale === "zh-CN" ? descriptions.zh : descriptions.en },
       { property: "og:title", content: "Great Academy" },
       { property: "og:description", content: loaderData?.locale === "zh-CN" ? descriptions.zh : descriptions.en },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Great Academy" },
+      { property: "og:image", content: "https://greatacademy.dev/apple-touch-icon.png" },
+      { property: "og:locale", content: loaderData?.locale === "zh-CN" ? "zh_CN" : "en_US" },
+      { name: "theme-color", content: "#8a1f3f" },
     ],
     links: [
       { rel: "stylesheet", href: css },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
-    scripts: [{ children: appearanceScript() }, { children: sidebarScript() }],
+    scripts: [{ children: appearanceScript() }, { children: sidebarScript() }, { type: "application/ld+json", children: organization }],
   }),
   shellComponent: Shell,
   component: Root,
@@ -82,11 +99,16 @@ function AccessGate() {
 
 function Root() {
   const { locale } = Route.useLoaderData();
-  const { data: session } = useSession();
-  // The landing page runs edge to edge, and / lays out its own width since it may be the landing page.
+  const { data: session, isPending } = useSession();
+  // The landing pages run edge to edge, and / lays out its own width since it may be the landing page.
   // Matches, not the location: the location changes before the next page is ready, and would move the page still shown.
-  const bare = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/" || r.routeId === "/landing") });
-  const landing = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/landing") });
+  const bare = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/" || MARKETING_ROUTES.includes(r.routeId)) });
+  const landing = useRouterState({ select: (s) => s.matches.some((r) => MARKETING_ROUTES.includes(r.routeId)) });
+  // / is the landing page for a visitor known to be signed out: by the session, or on the server's first render by the
+  // missing session cookie.
+  const signedInHint = useRouterState({ select: (s) => s.matches.find((r) => r.routeId === "/")?.loaderData });
+  const index = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/") });
+  const brand = landing || (index && !session && (!isPending || signedInHint !== true));
   // A task fills the screen: no header and no sidebar, only its own bar with the way out (docs/experience.md §3).
   const task = useRouterState({ select: (s) => s.matches.some((r) => r.routeId === "/session/$sessionId") });
   // The page leaves room for the sidebar only once it is drawn, which waits for the session: room left empty would push
@@ -101,13 +123,18 @@ function Root() {
       <I18nProvider initial={locale}>
         <AccessGate />
         <SubjectStyles />
-        {!task && <Header sidebar={sidebar} />}
-        <div className={sidebar ? "lg:pl-[var(--sidebar-width,200px)]" : ""}>
-          <main
-            className={task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`}
-          >
-            <Outlet />
-          </main>
+        {/* The wrapper only carries the landing pages' colors to the header and the page; it lays nothing out. */}
+        <div className={brand ? "brand contents" : "contents"}>
+          {!task && <Header sidebar={sidebar} />}
+          <div className={sidebar ? "lg:pl-[var(--sidebar-width,200px)]" : ""}>
+            <main
+              className={
+                task ? "mx-auto max-w-3xl px-4 pb-24" : bare ? "" : `mx-auto max-w-5xl px-4 pt-8 pb-24 ${sidebar ? "lg:pt-14" : ""}`
+              }
+            >
+              <Outlet />
+            </main>
+          </div>
         </div>
       </I18nProvider>
     </QueryClientProvider>

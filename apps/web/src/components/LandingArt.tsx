@@ -144,3 +144,130 @@ export function QuizArt() {
     </svg>
   );
 }
+
+/** PreviewText is the wording of ProductPreview. */
+export interface PreviewText {
+  course: string;
+  progress: string;
+  goal: string;
+  goalValue: string;
+  forecast: string;
+  next: string;
+  tasks: readonly { kind: string; title: string }[];
+}
+
+/**
+ * ProductPreview draws a subject's Learn page in miniature, as a learner sees it: the course and how far it is, the
+ * week's goal with its forecast, and the tasks that come next. It is a picture, hidden from assistive technology.
+ */
+export function ProductPreview({ text, mark = "∑", subject = "math" }: { text: PreviewText; mark?: string; subject?: string }) {
+  return (
+    <div aria-hidden className="relative select-none">
+      <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-accent-soft/70 blur-2xl" />
+      <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-lift">
+        <div className="flex items-center gap-1.5 border-b border-line bg-page px-4 py-2.5">
+          <span className="size-2.5 rounded-full bg-line" />
+          <span className="size-2.5 rounded-full bg-line" />
+          <span className="size-2.5 rounded-full bg-line" />
+        </div>
+        <div className="space-y-4 p-5" data-subject={subject}>
+          <div className="flex items-center gap-3">
+            <span className="inline-flex size-9 items-center justify-center rounded-lg bg-subject text-base font-semibold text-on-subject">
+              {mark}
+            </span>
+            <div className="min-w-0 flex-1">
+              <div className="font-semibold">{text.course}</div>
+              <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-line">
+                <div className="h-full w-[42%] rounded-full bg-subject" />
+              </div>
+            </div>
+            <span className="shrink-0 text-xs text-muted">{text.progress}</span>
+          </div>
+          <div className="rounded-xl border border-line p-3">
+            <div className="flex items-baseline justify-between text-sm">
+              <span className="text-muted">{text.goal}</span>
+              <span className="font-semibold">{text.goalValue}</span>
+            </div>
+            <div className="mt-2 grid grid-cols-7 gap-1">
+              {[1, 1, 1, 1, 0.6, 0, 0].map((v, i) => (
+                // biome-ignore lint/suspicious/noArrayIndexKey: the seven days of a week, fixed
+                <span key={i} className={`h-6 rounded ${v === 1 ? "bg-good" : v > 0 ? "bg-good/45" : "bg-line"}`} />
+              ))}
+            </div>
+            <div className="mt-2 text-xs text-good">{text.forecast}</div>
+          </div>
+          <div className="space-y-2">
+            <div className="text-xs font-medium tracking-wide text-muted uppercase">{text.next}</div>
+            {text.tasks.map((task, i) => (
+              <div
+                key={task.title}
+                className={`flex items-center gap-3 rounded-xl border px-3 py-2.5 ${i === 0 ? "border-subject bg-subject-soft" : "border-line"}`}
+              >
+                <span
+                  className={`flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${i === 0 ? "bg-subject text-on-subject" : "bg-line text-muted"}`}
+                >
+                  {i + 1}
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-xs text-muted">{task.kind}</span>
+                  <span className="block truncate text-sm font-medium">{task.title}</span>
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** GuardianText is the wording of GuardianPreview. */
+export interface GuardianText {
+  title: string;
+  name: string;
+  today: string;
+  week: string;
+  sign: string;
+  subjects: readonly { mark: string; name: string; today: string; week: string; share: number }[];
+}
+
+/** GuardianPreview draws a learner's card on a guardian's page in miniature: each subject against its goals, and a warning sign. */
+export function GuardianPreview({ text, subjects }: { text: GuardianText; subjects: readonly string[] }) {
+  return (
+    <div aria-hidden className="select-none rounded-2xl border border-line bg-surface p-5 shadow-lift">
+      <div className="mb-4 text-xs font-medium tracking-wide text-muted uppercase">{text.title}</div>
+      <div className="flex items-center gap-3">
+        <span className="flex size-10 items-center justify-center rounded-full bg-accent-soft font-semibold text-accent">
+          {text.name.slice(0, 1)}
+        </span>
+        <span className="font-semibold">{text.name}</span>
+      </div>
+      <div className="mt-4 space-y-3">
+        {text.subjects.map((s, i) => (
+          <div key={s.name} data-subject={subjects[i]} className="space-y-1.5">
+            <div className="flex items-center gap-2 text-sm">
+              <span className="inline-flex size-6 items-center justify-center rounded-md bg-subject text-xs font-semibold text-on-subject">
+                {s.mark}
+              </span>
+              <span className="font-medium">{s.name}</span>
+              <span className="ml-auto text-xs text-muted">
+                {text.today} {s.today}
+              </span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="h-2 flex-1 overflow-hidden rounded-full bg-line">
+                <div className="h-full rounded-full bg-subject" style={{ width: `${Math.round(s.share * 100)}%` }} />
+              </div>
+              <span className="shrink-0 text-right text-xs whitespace-nowrap text-muted">
+                {text.week} {s.week}
+              </span>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-4 flex items-center gap-2 rounded-xl bg-warn-soft px-3 py-2 text-sm text-warn">
+        <span className="font-semibold">!</span> {text.sign}
+      </div>
+    </div>
+  );
+}

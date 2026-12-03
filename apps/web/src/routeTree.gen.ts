@@ -50,6 +50,7 @@ import { Route as SettingsIndexRouteImport } from './routes/settings/index'
 import { Route as SettingsAppearanceRouteImport } from './routes/settings/appearance'
 import { Route as SettingsDeleteRouteImport } from './routes/settings/delete'
 import { Route as SettingsPasswordRouteImport } from './routes/settings/password'
+import { Route as SubjectsSubjectRouteImport } from './routes/subjects.$subject'
 import { Route as SubjectTalkConversationIdRouteImport } from './routes/$subject/talk/$conversationId'
 import { Route as SubjectTopicsTopicIdRouteImport } from './routes/$subject/topics/$topicId'
 import { Route as AdminContentIndexRouteImport } from './routes/admin/content/index'
@@ -262,6 +263,11 @@ const SettingsPasswordRoute = SettingsPasswordRouteImport.update({
   path: '/password',
   getParentRoute: () => SettingsRouteRoute,
 } as any)
+const SubjectsSubjectRoute = SubjectsSubjectRouteImport.update({
+  id: '/subjects/$subject',
+  path: '/subjects/$subject',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SubjectTalkConversationIdRoute =
   SubjectTalkConversationIdRouteImport.update({
     id: '/talk/$conversationId',
@@ -334,6 +340,7 @@ export interface FileRoutesByFullPath {
   '/settings/appearance': typeof SettingsAppearanceRoute
   '/settings/delete': typeof SettingsDeleteRoute
   '/settings/password': typeof SettingsPasswordRoute
+  '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
   '/courses/': typeof CoursesIndexRoute
@@ -380,6 +387,7 @@ export interface FileRoutesByTo {
   '/settings/appearance': typeof SettingsAppearanceRoute
   '/settings/delete': typeof SettingsDeleteRoute
   '/settings/password': typeof SettingsPasswordRoute
+  '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject': typeof SubjectIndexRoute
   '/admin': typeof AdminIndexRoute
   '/courses': typeof CoursesIndexRoute
@@ -430,6 +438,7 @@ export interface FileRoutesById {
   '/settings/appearance': typeof SettingsAppearanceRoute
   '/settings/delete': typeof SettingsDeleteRoute
   '/settings/password': typeof SettingsPasswordRoute
+  '/subjects/$subject': typeof SubjectsSubjectRoute
   '/$subject/': typeof SubjectIndexRoute
   '/admin/': typeof AdminIndexRoute
   '/courses/': typeof CoursesIndexRoute
@@ -481,6 +490,7 @@ export interface FileRouteTypes {
     | '/settings/appearance'
     | '/settings/delete'
     | '/settings/password'
+    | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
     | '/courses/'
@@ -527,6 +537,7 @@ export interface FileRouteTypes {
     | '/settings/appearance'
     | '/settings/delete'
     | '/settings/password'
+    | '/subjects/$subject'
     | '/$subject'
     | '/admin'
     | '/courses'
@@ -576,6 +587,7 @@ export interface FileRouteTypes {
     | '/settings/appearance'
     | '/settings/delete'
     | '/settings/password'
+    | '/subjects/$subject'
     | '/$subject/'
     | '/admin/'
     | '/courses/'
@@ -609,6 +621,7 @@ export interface RootRouteChildren {
   GuardianLearnerIdRoute: typeof GuardianLearnerIdRoute
   LegalPageRoute: typeof LegalPageRoute
   SessionSessionIdRoute: typeof SessionSessionIdRoute
+  SubjectsSubjectRoute: typeof SubjectsSubjectRoute
   CoursesIndexRoute: typeof CoursesIndexRoute
   GuardianIndexRoute: typeof GuardianIndexRoute
 }
@@ -902,6 +915,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SettingsPasswordRouteImport
       parentRoute: typeof SettingsRouteRoute
     }
+    '/subjects/$subject': {
+      id: '/subjects/$subject'
+      path: '/subjects/$subject'
+      fullPath: '/subjects/$subject'
+      preLoaderRoute: typeof SubjectsSubjectRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$subject/talk/$conversationId': {
       id: '/$subject/talk/$conversationId'
       path: '/talk/$conversationId'
@@ -1050,6 +1070,7 @@ const rootRouteChildren: RootRouteChildren = {
   GuardianLearnerIdRoute: GuardianLearnerIdRoute,
   LegalPageRoute: LegalPageRoute,
   SessionSessionIdRoute: SessionSessionIdRoute,
+  SubjectsSubjectRoute: SubjectsSubjectRoute,
   CoursesIndexRoute: CoursesIndexRoute,
   GuardianIndexRoute: GuardianIndexRoute,
 }

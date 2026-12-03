@@ -24,6 +24,7 @@ import { hasInbox, useAccess } from "../lib/access.ts";
 import { setAppearance, useAppearance } from "../lib/appearance.ts";
 import { authClient, useSession } from "../lib/auth.ts";
 import { type Messages, useI18n } from "../lib/i18n.tsx";
+import { useLandingText } from "../lib/landing-text.ts";
 import { LOCALES, type Locale } from "../lib/locale.ts";
 import { account, timeZone } from "../lib/rpc.ts";
 import { SIDEBAR_WIDTH, SIDEBAR_WIDTHS, setSidebarWidth, sidebarWidth } from "../lib/sidebar.ts";
@@ -396,6 +397,7 @@ function Sidebar({ guards }: { guards: boolean }) {
  */
 export function Header({ sidebar }: { sidebar?: boolean }) {
   const { m } = useI18n();
+  const lt = useLandingText();
   const { data: session } = useSession();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const routeSubject = useRouterState({
@@ -433,7 +435,7 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
         </>
       )}
       <header className={`sticky top-0 z-20 border-b border-line bg-page/85 backdrop-blur ${sidebar && session ? "lg:hidden" : ""}`}>
-        <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-4">
+        <div className={`mx-auto flex h-14 items-center justify-between gap-2 px-4 ${session ? "max-w-5xl" : "max-w-6xl sm:px-6"}`}>
           <div className="flex min-w-0 items-center gap-1 sm:gap-3">
             <Link
               to="/"
@@ -469,13 +471,26 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
                 <span className="truncate text-sm font-semibold">{place}</span>
               </>
             )}
+            {!session && (
+              // A visitor's way around the landing page, whose sections these are (components/Landing.tsx).
+              <nav aria-label="Great Academy" className="ml-4 flex items-center gap-0.5 max-lg:hidden">
+                {(["subjects", "how", "parents", "pricing"] as const).map((hash) => (
+                  <Link
+                    key={hash}
+                    to="/"
+                    hash={hash}
+                    className="rounded-lg px-2.5 py-1.5 text-sm font-medium text-muted transition hover:text-ink"
+                  >
+                    {lt.nav[hash]}
+                  </Link>
+                ))}
+                <Link to="/courses" className="rounded-lg px-2.5 py-1.5 text-sm font-medium text-muted transition hover:text-ink">
+                  {m.courses}
+                </Link>
+              </nav>
+            )}
           </div>
           <nav className="flex shrink-0 items-center gap-1">
-            {!session && (
-              <Link to="/courses" className={buttonClass("ghost", "max-sm:hidden")}>
-                {m.courses}
-              </Link>
-            )}
             {session && guards && (
               <Link to="/guardian" className={buttonClass("ghost", "!p-2")} aria-label={m.navLearners} title={m.navLearners}>
                 <UsersThree size={20} />
@@ -496,9 +511,14 @@ export function Header({ sidebar }: { sidebar?: boolean }) {
                 </Menu.Trigger>
               </AccountMenu>
             ) : (
-              <Link to="/sign-in" className={buttonClass("ghost")}>
-                {m.signIn}
-              </Link>
+              <>
+                <Link to="/sign-in" className={buttonClass("ghost")}>
+                  {m.signIn}
+                </Link>
+                <Link to="/sign-up" className={buttonClass("primary", "max-sm:hidden")}>
+                  {lt.nav.start}
+                </Link>
+              </>
             )}
           </nav>
         </div>
