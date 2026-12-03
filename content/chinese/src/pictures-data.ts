@@ -5268,6 +5268,23 @@ export const notDrawn: readonly string[] = [
   "歌星",
   "影星",
   "影迷",
+  "戏迷",
+  "偶像",
+  "票房",
+  "喝彩",
+  "一举成名",
+  "家喻户晓",
+  "歌迷",
+  "民族舞",
+  "独舞",
+  "群舞",
+  "领舞",
+  "变脸",
+  "魔法",
+  "舞蹈家",
+  "上映",
+  "首映",
+  "放映",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
