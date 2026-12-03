@@ -97,6 +97,10 @@ spec:
                     name: api
                 - secretRef:
                     name: api
+              env:
+                # Judging essays compiles every subject, as the API server does, which outgrows V8's default heap.
+                - name: NODE_OPTIONS
+                  value: --max-old-space-size=1536
               resources:
                 requests:
                   cpu: 100m
