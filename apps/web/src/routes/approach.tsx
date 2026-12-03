@@ -20,7 +20,7 @@ import { useLandingText } from "../lib/landing-text.ts";
 import { getLocale } from "../lib/locale.ts";
 import { siteText, useSiteText } from "../lib/site-text.ts";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/approach")({
   loader: async () => ({ locale: await getLocale() }),
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ loaderData }) => {
@@ -33,14 +33,14 @@ export const Route = createFileRoute("/about")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
-      links: [{ rel: "canonical", href: "https://greatacademy.dev/about" }],
+      links: [{ rel: "canonical", href: "https://greatacademy.dev/approach" }],
     };
   },
-  component: AboutPage,
+  component: ApproachPage,
 });
 
-/** AboutPage says why Great Academy exists, how it saves a learner's time, and the principles of its courses. */
-function AboutPage() {
+/** ApproachPage says why Great Academy exists, how it saves a learner's time, and the principles of its courses. */
+function ApproachPage() {
   const t = useSiteText().about;
   const lt = useLandingText();
   const nativeIcons: readonly Icon[] = [MapTrifold, Path, NotePencil, HandPalm];

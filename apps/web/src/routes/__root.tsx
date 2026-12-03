@@ -33,7 +33,7 @@ const organization = JSON.stringify({
 const MARKETING_ROUTES = [
   "/landing",
   "/subjects/$subject",
-  "/about",
+  "/approach",
   "/how-it-works",
   "/science",
   "/adults",

@@ -92,7 +92,7 @@ function Docs() {
         links={[
           { text: pt.howItWorks, url: "/how-it-works" },
           { text: pt.science, url: "/science" },
-          { text: t.nav.about, url: "/about" },
+          { text: t.nav.about, url: "/approach" },
           { text: pt.faq, url: "/faq" },
           { text: t.nav.pricing, url: "/pricing" },
           { text: t.nav.blog, url: "/blog" },

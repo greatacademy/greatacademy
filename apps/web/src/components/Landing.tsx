@@ -306,7 +306,7 @@ function AudienceSection() {
             );
           })}
         </div>
-        <Link to="/about" className="inline-flex items-center gap-1.5 font-semibold text-accent">
+        <Link to="/approach" className="inline-flex items-center gap-1.5 font-semibold text-accent">
           {t.readApproach} <ArrowRight size={16} weight="bold" />
         </Link>
       </div>
@@ -608,7 +608,7 @@ export function LandingFooter() {
               [
                 ["/how-it-works", pt.howItWorks],
                 ["/science", pt.science],
-                ["/about", pt.approach],
+                ["/approach", pt.approach],
                 ["/adults", pt.adults],
                 ["/families", pt.families],
                 ["/faq", pt.faq],

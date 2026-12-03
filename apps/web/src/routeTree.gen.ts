@@ -11,11 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SubjectRouteRouteImport } from './routes/$subject/route'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccessRouteImport } from './routes/access'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AdultsRouteImport } from './routes/adults'
 import { Route as AgeRouteImport } from './routes/age'
+import { Route as ApproachRouteImport } from './routes/approach'
 import { Route as DeviceRouteImport } from './routes/device'
 import { Route as DocsSearchRouteImport } from './routes/docs-search'
 import { Route as FamiliesRouteImport } from './routes/families'
@@ -79,11 +79,6 @@ const SubjectRouteRoute = SubjectRouteRouteImport.update({
   path: '/$subject',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const AccessRoute = AccessRouteImport.update({
   id: '/access',
   path: '/access',
@@ -102,6 +97,11 @@ const AdultsRoute = AdultsRouteImport.update({
 const AgeRoute = AgeRouteImport.update({
   id: '/age',
   path: '/age',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApproachRoute = ApproachRouteImport.update({
+  id: '/approach',
+  path: '/approach',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DeviceRoute = DeviceRouteImport.update({
@@ -374,10 +374,10 @@ export interface FileRoutesByFullPath {
   '/$subject': typeof SubjectRouteRouteWithChildren
   '/admin': typeof AdminRouteRouteWithChildren
   '/settings': typeof SettingsRouteRouteWithChildren
-  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
+  '/approach': typeof ApproachRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
   '/families': typeof FamiliesRoute
@@ -432,10 +432,10 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
+  '/approach': typeof ApproachRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
   '/families': typeof FamiliesRoute
@@ -494,10 +494,10 @@ export interface FileRoutesById {
   '/$subject': typeof SubjectRouteRouteWithChildren
   '/admin': typeof AdminRouteRouteWithChildren
   '/settings': typeof SettingsRouteRouteWithChildren
-  '/about': typeof AboutRoute
   '/access': typeof AccessRoute
   '/adults': typeof AdultsRoute
   '/age': typeof AgeRoute
+  '/approach': typeof ApproachRoute
   '/device': typeof DeviceRoute
   '/docs-search': typeof DocsSearchRoute
   '/families': typeof FamiliesRoute
@@ -557,10 +557,10 @@ export interface FileRouteTypes {
     | '/$subject'
     | '/admin'
     | '/settings'
-    | '/about'
     | '/access'
     | '/adults'
     | '/age'
+    | '/approach'
     | '/device'
     | '/docs-search'
     | '/families'
@@ -615,10 +615,10 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/about'
     | '/access'
     | '/adults'
     | '/age'
+    | '/approach'
     | '/device'
     | '/docs-search'
     | '/families'
@@ -676,10 +676,10 @@ export interface FileRouteTypes {
     | '/$subject'
     | '/admin'
     | '/settings'
-    | '/about'
     | '/access'
     | '/adults'
     | '/age'
+    | '/approach'
     | '/device'
     | '/docs-search'
     | '/families'
@@ -738,10 +738,10 @@ export interface RootRouteChildren {
   SubjectRouteRoute: typeof SubjectRouteRouteWithChildren
   AdminRouteRoute: typeof AdminRouteRouteWithChildren
   SettingsRouteRoute: typeof SettingsRouteRouteWithChildren
-  AboutRoute: typeof AboutRoute
   AccessRoute: typeof AccessRoute
   AdultsRoute: typeof AdultsRoute
   AgeRoute: typeof AgeRoute
+  ApproachRoute: typeof ApproachRoute
   DeviceRoute: typeof DeviceRoute
   DocsSearchRoute: typeof DocsSearchRoute
   FamiliesRoute: typeof FamiliesRoute
@@ -785,13 +785,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SubjectRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/access': {
       id: '/access'
       path: '/access'
@@ -818,6 +811,13 @@ declare module '@tanstack/react-router' {
       path: '/age'
       fullPath: '/age'
       preLoaderRoute: typeof AgeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/approach': {
+      id: '/approach'
+      path: '/approach'
+      fullPath: '/approach'
+      preLoaderRoute: typeof ApproachRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/device': {
@@ -1275,10 +1275,10 @@ const rootRouteChildren: RootRouteChildren = {
   SubjectRouteRoute: SubjectRouteRouteWithChildren,
   AdminRouteRoute: AdminRouteRouteWithChildren,
   SettingsRouteRoute: SettingsRouteRouteWithChildren,
-  AboutRoute: AboutRoute,
   AccessRoute: AccessRoute,
   AdultsRoute: AdultsRoute,
   AgeRoute: AgeRoute,
+  ApproachRoute: ApproachRoute,
   DeviceRoute: DeviceRoute,
   DocsSearchRoute: DocsSearchRoute,
   FamiliesRoute: FamiliesRoute,

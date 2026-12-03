@@ -232,7 +232,7 @@ function MarketingNav() {
       pages: [
         { to: "/how-it-works", label: pt.howItWorks, note: pt.howItWorksNote },
         { to: "/science", label: pt.science, note: pt.scienceNote },
-        { to: "/about", label: pt.approach, note: pt.approachNote },
+        { to: "/approach", label: pt.approach, note: pt.approachNote },
         { to: "/faq", label: pt.faq, note: pt.faqNote },
       ],
     },
