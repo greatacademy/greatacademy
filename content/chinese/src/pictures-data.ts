@@ -4792,6 +4792,22 @@ export const notDrawn: readonly string[] = [
   "天文",
   "固体",
   "气体",
+  "熔化",
+  "融化",
+  "溶解",
+  "凝固",
+  "蒸发",
+  "水蒸气",
+  "冰点",
+  "浮力",
+  "下沉",
+  "振动",
+  "重力",
+  "惯性",
+  "牛顿",
+  "磁力",
+  "毫米",
+  "厘米",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
