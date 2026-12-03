@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { LandingFooter } from "../../components/Landing.tsx";
+import { EndBand, LandingFooter, StickyStart } from "../../components/Landing.tsx";
 import { NotFoundNote } from "../../components/LoadError.tsx";
 import { useI18n } from "../../lib/i18n.tsx";
 import { legalPage } from "../../lib/legal.ts";
@@ -12,7 +12,7 @@ function Legal() {
   const { locale } = useI18n();
   const content = legalPage(page, locale);
   if (!content) return <NotFoundNote />;
-  // A public page like the landing pages: their header and colors (routes/__root.tsx), and their footer.
+  // A public page like the landing pages: their header and colors (routes/__root.tsx), and their call to begin and footer.
   return (
     <>
       <article className="mx-auto max-w-2xl space-y-6 px-4 pt-10 pb-20 sm:px-6 sm:pt-14">
@@ -36,7 +36,9 @@ function Legal() {
           </section>
         ))}
       </article>
+      <EndBand />
       <LandingFooter />
+      <StickyStart />
     </>
   );
 }
