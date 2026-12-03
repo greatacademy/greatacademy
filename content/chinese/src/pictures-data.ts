@@ -5449,6 +5449,22 @@ export const notDrawn: readonly string[] = [
   "换位思考",
   "举一反三",
   "学以致用",
+  "一分为二",
+  "思路",
+  "批判性",
+  "全面",
+  "一针见血",
+  "本质",
+  "由此可见",
+  "综上所述",
+  "从而",
+  "进而",
+  "反之",
+  "倘若",
+  "归根到底",
+  "与此同时",
+  "偶然",
+  "实践",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
