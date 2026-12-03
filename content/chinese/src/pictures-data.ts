@@ -5313,6 +5313,17 @@ export const notDrawn: readonly string[] = [
   "海拔",
   "黄土高原",
   "青藏高原",
+  "山腰",
+  "山脚",
+  "源头",
+  "流域",
+  "上游",
+  "下游",
+  "长江",
+  "对岸",
+  "上岸",
+  "停泊",
+  "海南岛",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
