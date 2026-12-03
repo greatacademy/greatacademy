@@ -9,7 +9,18 @@ import { pagesText, usePagesText } from "../lib/pages-text.ts";
 export const Route = createFileRoute("/faq")({
   loader: async ({ location }) => ({ locale: await pageLocale(location) }),
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData }) => pageMeta(pagesText(loaderData?.locale ?? "en").faq),
+  head: ({ loaderData }) => {
+    const t = pagesText(loaderData?.locale ?? "en").faq;
+    // The questions and answers for search engines, word for word as the page shows them.
+    const faq = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: t.groups.flatMap((g) =>
+        g.items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })),
+      ),
+    };
+    return { ...pageMeta(t), scripts: [{ type: "application/ld+json", children: JSON.stringify(faq) }] };
+  },
   component: FaqPage,
 });
 

@@ -8,6 +8,7 @@ import { EndBand, LandingFooter } from "../../components/Landing.tsx";
 import { postIn, postsIn, slugOf } from "../../lib/blog.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { pageLocale } from "../../lib/locale.ts";
+import { localizedPath, SITE } from "../../lib/locale-path.ts";
 import { useSiteText } from "../../lib/site-text.ts";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -16,7 +17,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const post = postIn(params.slug, locale);
     if (!post) throw notFound();
     await post.preload();
-    return { locale, title: post.title, description: post.description ?? "", date: post.date };
+    return { locale, title: post.title, description: post.description ?? "", date: post.date, author: post.author };
   },
   staleTime: Number.POSITIVE_INFINITY,
   head: ({ params, loaderData }) => {
@@ -30,6 +31,22 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: loaderData.description },
         { property: "article:published_time", content: loaderData.date },
+      ],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: loaderData.title,
+            description: loaderData.description,
+            datePublished: loaderData.date,
+            inLanguage: loaderData.locale,
+            url: `${SITE}${localizedPath(`/blog/${params.slug}`, loaderData.locale)}`,
+            author: { "@type": "Organization", name: loaderData.author, url: `${SITE}/` },
+            publisher: { "@type": "Organization", name: "Great Academy", url: `${SITE}/` },
+          }),
+        },
       ],
     };
   },

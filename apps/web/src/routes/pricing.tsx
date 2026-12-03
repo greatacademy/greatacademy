@@ -1,15 +1,24 @@
+import { fromJsonString } from "@bufbuild/protobuf";
+import { ListPlansResponseSchema } from "@ga/proto/billing/v1/billing_pb";
 import { createFileRoute } from "@tanstack/react-router";
 
 import { EndBand, Faq, inner, LandingFooter, PricingPlans } from "../components/Landing.tsx";
-import { pageLocale } from "../lib/locale.ts";
+import { plansSeed } from "../lib/catalog-seed.ts";
+import { type Locale, pageLocale } from "../lib/locale.ts";
+import { localizedPath, SITE } from "../lib/locale-path.ts";
 import { siteText, useSiteText } from "../lib/site-text.ts";
 
 export const Route = createFileRoute("/pricing")({
-  loader: async ({ location }) => ({ locale: await pageLocale(location) }),
-  staleTime: Number.POSITIVE_INFINITY,
+  loader: async ({ location }) => {
+    const [locale, plans] = await Promise.all([pageLocale(location), plansSeed()]);
+    return { locale, plans };
+  },
+  staleTime: 60 * 60_000,
   head: ({ loaderData }) => {
-    const t = siteText(loaderData?.locale ?? "en").pricing;
+    const locale = loaderData?.locale ?? "en";
+    const t = siteText(locale).pricing;
     const title = `${t.title} · Great Academy`;
+    const offers = offersOf(loaderData?.plans, locale);
     return {
       meta: [
         { title },
@@ -17,6 +26,7 @@ export const Route = createFileRoute("/pricing")({
         { property: "og:title", content: title },
         { property: "og:description", content: t.description },
       ],
+      scripts: offers ? [{ type: "application/ld+json", children: JSON.stringify(offers) }] : [],
     };
   },
   component: PricingPage,
@@ -35,7 +45,7 @@ function PricingPage() {
             <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{t.heading}</h1>
             <p className="text-lg text-pretty text-muted">{t.lead}</p>
           </div>
-          <PricingPlans />
+          <PricingPlans seed={Route.useLoaderData().plans} />
         </div>
       </section>
       <Faq title={t.faqTitle} items={t.faq} />
@@ -43,4 +53,42 @@ function PricingPage() {
       <LandingFooter />
     </>
   );
+}
+
+/**
+ * offersOf describes the plans for search engines as a product with an offer per plan and billing period, at the prices
+ * the server states; without them there is nothing to describe.
+ */
+function offersOf(seed: string | undefined, locale: Locale) {
+  if (seed === undefined) return undefined;
+  const plans = fromJsonString(ListPlansResponseSchema, seed).plans;
+  if (plans.length === 0) return undefined;
+  const zh = locale === "zh-CN";
+  const url = `${SITE}${localizedPath("/pricing", zh ? "zh-CN" : "en")}`;
+  const offer = (name: string, cents: number, period: "P1M" | "P1Y") => ({
+    "@type": "Offer",
+    name,
+    url,
+    price: (cents / 100).toFixed(2),
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price: (cents / 100).toFixed(2),
+      priceCurrency: "USD",
+      billingDuration: period,
+    },
+  });
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: "Great Academy",
+    description: siteText(locale).pricing.description,
+    url,
+    brand: { "@type": "Brand", name: "Great Academy" },
+    offers: plans.flatMap((p) => {
+      const name = p.title?.values[locale] || p.title?.values.en || p.scope;
+      return [offer(name, p.monthCents, "P1M"), offer(name, p.yearCents, "P1Y")];
+    }),
+  };
 }

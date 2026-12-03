@@ -1,21 +1,21 @@
 import { toJsonString } from "@bufbuild/protobuf";
 import { Code, ConnectError, createClient } from "@connectrpc/connect";
 import { createConnectTransport } from "@connectrpc/connect-web";
+import { BillingService, ListPlansResponseSchema } from "@ga/proto/billing/v1/billing_pb";
 import { CatalogService, GetCourseResponseSchema, ListCoursesResponseSchema } from "@ga/proto/catalog/v1/catalog_pb";
 import { createServerFn } from "@tanstack/react-start";
 
 import { API_DEV, API_UPSTREAM } from "./upstream.ts";
 
-// The server's own client of the catalog, straight to the API server: the pages that introduce Great Academy are
-// rendered with their courses in them, for visitors and for search engines alike (docs/architecture.md §5).
-const serverCatalog = createClient(
-  CatalogService,
-  createConnectTransport({
-    baseUrl: `${import.meta.env.PROD ? API_UPSTREAM : (globalThis.process?.env?.API_URL ?? API_DEV)}/api/rpc`,
-    // Workers refuse the "error" redirect mode Connect asks for; the catalog never redirects.
-    fetch: (input, init) => fetch(input, { ...init, redirect: "manual" }),
-  }),
-);
+// The server's own transport, straight to the API server: the pages that introduce Great Academy are rendered with their
+// courses and prices in them, for visitors and for search engines alike (docs/architecture.md §5).
+const serverTransport = createConnectTransport({
+  baseUrl: `${import.meta.env.PROD ? API_UPSTREAM : (globalThis.process?.env?.API_URL ?? API_DEV)}/api/rpc`,
+  // Workers refuse the "error" redirect mode Connect asks for; the catalog and the plans never redirect.
+  fetch: (input, init) => fetch(input, { ...init, redirect: "manual" }),
+});
+const serverCatalog = createClient(CatalogService, serverTransport);
+const serverBilling = createClient(BillingService, serverTransport);
 
 /** CATALOG_TTL is how long a server keeps the catalog it fetched: it changes only with a release of the API server. */
 const CATALOG_TTL = 5 * 60_000;
@@ -53,3 +53,17 @@ export const courseSeed = createServerFn({ method: "GET" })
       return ConnectError.from(e).code === Code.NotFound ? "missing" : undefined;
     }
   });
+
+let keptPlans: { at: number; json: string } | undefined;
+
+/** plansSeed is the plans and their prices as a JSON string, for the first render of the pricing page; undefined without the API server. */
+export const plansSeed = createServerFn({ method: "GET" }).handler(async (): Promise<string | undefined> => {
+  if (keptPlans && Date.now() - keptPlans.at < CATALOG_TTL) return keptPlans.json;
+  try {
+    const json = toJsonString(ListPlansResponseSchema, await serverBilling.listPlans({}));
+    keptPlans = { at: Date.now(), json };
+    return json;
+  } catch {
+    return undefined;
+  }
+});

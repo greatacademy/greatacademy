@@ -24,6 +24,7 @@ import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as HowItWorksRouteImport } from './routes/how-it-works'
 import { Route as LandingRouteImport } from './routes/landing'
 import { Route as LeagueRouteImport } from './routes/league'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as PlansRouteImport } from './routes/plans'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
@@ -143,6 +144,11 @@ const LandingRoute = LandingRouteImport.update({
 const LeagueRoute = LeagueRouteImport.update({
   id: '/league',
   path: '/league',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlansRoute = PlansRouteImport.update({
@@ -392,6 +398,7 @@ export interface FileRoutesByFullPath {
   '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
@@ -451,6 +458,7 @@ export interface FileRoutesByTo {
   '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
@@ -514,6 +522,7 @@ export interface FileRoutesById {
   '/how-it-works': typeof HowItWorksRoute
   '/landing': typeof LandingRoute
   '/league': typeof LeagueRoute
+  '/llms.txt': typeof LlmsDottxtRoute
   '/plans': typeof PlansRoute
   '/pricing': typeof PricingRoute
   '/reset-password': typeof ResetPasswordRoute
@@ -578,6 +587,7 @@ export interface FileRouteTypes {
     | '/how-it-works'
     | '/landing'
     | '/league'
+    | '/llms.txt'
     | '/plans'
     | '/pricing'
     | '/reset-password'
@@ -637,6 +647,7 @@ export interface FileRouteTypes {
     | '/how-it-works'
     | '/landing'
     | '/league'
+    | '/llms.txt'
     | '/plans'
     | '/pricing'
     | '/reset-password'
@@ -699,6 +710,7 @@ export interface FileRouteTypes {
     | '/how-it-works'
     | '/landing'
     | '/league'
+    | '/llms.txt'
     | '/plans'
     | '/pricing'
     | '/reset-password'
@@ -762,6 +774,7 @@ export interface RootRouteChildren {
   HowItWorksRoute: typeof HowItWorksRoute
   LandingRoute: typeof LandingRoute
   LeagueRoute: typeof LeagueRoute
+  LlmsDottxtRoute: typeof LlmsDottxtRoute
   PlansRoute: typeof PlansRoute
   PricingRoute: typeof PricingRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
@@ -887,6 +900,13 @@ declare module '@tanstack/react-router' {
       path: '/league'
       fullPath: '/league'
       preLoaderRoute: typeof LeagueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plans': {
@@ -1307,6 +1327,7 @@ const rootRouteChildren: RootRouteChildren = {
   HowItWorksRoute: HowItWorksRoute,
   LandingRoute: LandingRoute,
   LeagueRoute: LeagueRoute,
+  LlmsDottxtRoute: LlmsDottxtRoute,
   PlansRoute: PlansRoute,
   PricingRoute: PricingRoute,
   ResetPasswordRoute: ResetPasswordRoute,

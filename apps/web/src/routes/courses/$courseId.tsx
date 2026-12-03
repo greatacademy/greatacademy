@@ -12,15 +12,8 @@ import { courseSeed } from "../../lib/catalog-seed.ts";
 import { useI18n } from "../../lib/i18n.tsx";
 import { localizedPath, SITE } from "../../lib/locale-path.ts";
 import { catalog, learning, timeZone } from "../../lib/rpc.ts";
+import { plainText } from "../../lib/site-summary.ts";
 import { SubjectChip, useSubjectOfCourse } from "../../lib/subject.tsx";
-
-/** plain is a course's Markdown description as one line of text, for the page's description. */
-const plain = (md: string) =>
-  md
-    .replace(/[*_`#>]/g, "")
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
-    .replace(/\s+/g, " ")
-    .trim();
 
 export const Route = createFileRoute("/courses/$courseId")({
   // The server renders the course with its outline in it; a course that does not exist is not found, with a 404.
@@ -37,7 +30,7 @@ export const Route = createFileRoute("/courses/$courseId")({
     const zh = locale === "zh-CN";
     const pick = (t: { values: Record<string, string> } | undefined) => t?.values[locale] ?? t?.values.en ?? "";
     const title = `${pick(course.title)} · ${pick(course.subjectTitle)} · Great Academy`;
-    const description = plain(pick(course.description)).slice(0, 300);
+    const description = plainText(pick(course.description)).slice(0, 300);
     const url = `${SITE}${localizedPath(`/courses/${params.courseId}`, zh ? "zh-CN" : "en")}`;
     return {
       meta: [

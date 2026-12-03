@@ -10,6 +10,9 @@ import { landingText, useLandingText } from "../lib/landing-text.ts";
 import { pageLocale } from "../lib/locale.ts";
 import { SubjectMark, useCatalog } from "../lib/subject.tsx";
 
+/** SHARE_PICTURES are the subjects with a share picture of their own in public/og; another shows the home page's. */
+const SHARE_PICTURES = new Set(["math", "english", "chinese"]);
+
 export const Route = createFileRoute("/subjects/$subject")({
   loader: async ({ params, location }) => {
     if (!subjectIds.includes(params.subject)) throw notFound();
@@ -26,6 +29,10 @@ export const Route = createFileRoute("/subjects/$subject")({
         { name: "description", content: pitch.description },
         { property: "og:title", content: title },
         { property: "og:description", content: pitch.description },
+        {
+          property: "og:image",
+          content: `https://greatacademy.dev/og/${SHARE_PICTURES.has(params.subject) ? params.subject : "home"}${loaderData?.locale === "zh-CN" ? ".zh-CN" : ""}.png`,
+        },
       ],
     };
   },

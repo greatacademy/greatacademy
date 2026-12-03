@@ -1,3 +1,5 @@
+import { fromJsonString } from "@bufbuild/protobuf";
+import { ListPlansResponseSchema } from "@ga/proto/billing/v1/billing_pb";
 import type { Subject } from "@ga/proto/catalog/v1/catalog_pb";
 import {
   ArrowRight,
@@ -46,9 +48,14 @@ interface Prices {
   allYear: number;
 }
 
-/** usePrices reads the plans' prices from the server, which holds the only table of them (docs/billing.md §1). */
-export function usePrices(): Prices | undefined {
-  const plans = useQuery({ queryKey: ["plans", "public"], queryFn: () => billing.listPlans({}), staleTime: 60 * 60_000 });
+/** usePrices reads the plans' prices from the server, which holds the only table of them (docs/billing.md §1), starting from the seed the page was rendered with. */
+export function usePrices(seed?: string): Prices | undefined {
+  const plans = useQuery({
+    queryKey: ["plans", "public"],
+    queryFn: () => billing.listPlans({}),
+    staleTime: 60 * 60_000,
+    initialData: seed === undefined ? undefined : () => fromJsonString(ListPlansResponseSchema, seed),
+  });
   const list = plans.data?.plans ?? [];
   const one = list.find((p) => p.scope !== "all");
   const all = list.find((p) => p.scope === "all");
@@ -429,9 +436,9 @@ function ParentsSection({ subjects }: { subjects: readonly Subject[] }) {
 }
 
 /** PricingPlans shows the plans' prices, monthly or yearly, with the refund that stands in for a trial. */
-export function PricingPlans() {
+export function PricingPlans({ seed }: { seed?: string }) {
   const t = useLandingText();
-  const prices = usePrices();
+  const prices = usePrices(seed);
   const [yearly, setYearly] = useState(false);
   const price = (month: number, year: number) => (prices ? dollars(yearly ? year : month) : "—");
   const plans = [

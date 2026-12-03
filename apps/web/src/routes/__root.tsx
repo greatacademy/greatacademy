@@ -14,13 +14,11 @@ import { pageLocale } from "../lib/locale.ts";
 import { alternateLinks } from "../lib/locale-path.ts";
 import { shouldRetry } from "../lib/rpc.ts";
 import { sidebarScript } from "../lib/sidebar.ts";
+import { homeTitles, siteDescriptions } from "../lib/site-summary.ts";
 import { SubjectStyles } from "../lib/subject.tsx";
 import css from "../styles.css?url";
 
-const descriptions = {
-  en: "Learn faster and remember what you learn, from first grade to university, for children and adults: on your own, homeschooling or alongside school. Mathematics, English and Chinese, with more subjects on the way. Start where you are, learn in small steps, and review just before you would forget.",
-  zh: "学得更快，记得更牢：从小学一年级到大学，孩子和成年人都适用，自学、在家上学或配合学校。数学、英语、语文，更多学科陆续加入。从真实水平开始，小步学习，在快要忘记之前复习。",
-};
+const descriptions = siteDescriptions;
 
 /** organization describes Great Academy to search engines, as structured data. */
 const organization = JSON.stringify({
@@ -65,33 +63,43 @@ export const Route = createRootRoute({
     return { locale, catalog };
   },
   staleTime: Number.POSITIVE_INFINITY,
-  head: ({ loaderData, matches }) => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Great Academy" },
-      { name: "description", content: loaderData?.locale === "zh-CN" ? descriptions.zh : descriptions.en },
-      { property: "og:title", content: "Great Academy" },
-      { property: "og:description", content: loaderData?.locale === "zh-CN" ? descriptions.zh : descriptions.en },
-      { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Great Academy" },
-      { property: "og:image", content: "https://greatacademy.dev/apple-touch-icon.png" },
-      { property: "og:locale", content: loaderData?.locale === "zh-CN" ? "zh_CN" : "en_US" },
-      { name: "theme-color", content: "#8a1f3f" },
-    ],
-    links: [
-      { rel: "stylesheet", href: css },
-      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
-      // A public page's canonical address and its address in each language.
-      ...alternateLinks(matches.at(-1)?.pathname ?? "/", loaderData?.locale ?? "en"),
-    ],
-    scripts: [
-      { children: publicAppearanceScript() },
-      { children: sidebarScript() },
-      { type: "application/ld+json", children: organization },
-    ],
-  }),
+  head: ({ loaderData, matches }) => {
+    const zh = loaderData?.locale === "zh-CN";
+    const path = matches.at(-1)?.pathname ?? "/";
+    // The home page's title says what it teaches; every other page names itself, or is Great Academy.
+    const title = path === "/" || path === "/landing" ? (zh ? homeTitles.zh : homeTitles.en) : "Great Academy";
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title },
+        { name: "description", content: zh ? descriptions.zh : descriptions.en },
+        { property: "og:title", content: title },
+        { property: "og:description", content: zh ? descriptions.zh : descriptions.en },
+        { property: "og:type", content: "website" },
+        { property: "og:site_name", content: "Great Academy" },
+        // The share picture is the home page's in the page's language; a subject's page shows its own.
+        { property: "og:image", content: `https://greatacademy.dev/og/home${zh ? ".zh-CN" : ""}.png` },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { name: "twitter:card", content: "summary_large_image" },
+        { property: "og:locale", content: zh ? "zh_CN" : "en_US" },
+        { name: "theme-color", content: "#8a1f3f" },
+      ],
+      links: [
+        { rel: "stylesheet", href: css },
+        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+        { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+        // A public page's canonical address and its address in each language.
+        ...alternateLinks(path, loaderData?.locale ?? "en"),
+      ],
+      scripts: [
+        { children: publicAppearanceScript() },
+        { children: sidebarScript() },
+        { type: "application/ld+json", children: organization },
+      ],
+    };
+  },
   shellComponent: Shell,
   component: Root,
   notFoundComponent: NotFoundNote,
