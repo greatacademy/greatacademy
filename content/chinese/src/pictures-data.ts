@@ -6264,6 +6264,16 @@ export const notDrawn: readonly string[] = [
   "精度",
   "合金",
   "铝合金",
+  "不锈钢",
+  "单晶硅",
+  "锂电池",
+  "韧性",
+  "坚韧",
+  "柔韧",
+  "纤维",
+  "碳纤维",
+  "支点",
+  "中轴线",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
