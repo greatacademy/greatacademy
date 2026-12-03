@@ -6314,6 +6314,19 @@ export const notDrawn: readonly string[] = [
   "云计算",
   "操作系统",
   "宽带",
+  "输入法",
+  "自动驾驶",
+  "新材料",
+  "气凝胶",
+  "失重",
+  "真空",
+  "天体",
+  "科研",
+  "攻关",
+  "科技成果",
+  "试验",
+  "知识产权",
+  "技术革新",
 ];
 
 /** finishedBatches is how many batches of PICTURE_BATCHES, from the first, have every picture drawn or judged not drawn. */
